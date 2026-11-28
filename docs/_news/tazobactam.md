@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Tazobactam?">
-<strong>Tazobactam</strong> currently has <strong>24 news articles</strong>, with 0 predicted indications.
+<strong>Tazobactam</strong> currently has <strong>25 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Tazobactam with the latest h
 <p><a href="{{ '/drugs/tazobactam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
 
 ### [Artrite reumatoide, quando si sta meglio si possono ridurre i farmaci biologici? Cosa accade dopo tre anni](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPYm1YbFpnSnFxTW9fV1pUMm5HR3JGZ3B6M1lyYzBoNnhfa0d0Q3Q4bF82bmpaZUcwRFd2MUVycjFyWHg3cU9vZHVHaXUtdkpzNkkzU1VMYS16bGdVVExtVkpKRTQzZ3gzSUtwZ2xQNHU0eUxCdjZDb0cxTmxubmxHN2tkWVAxVXVOZFRmRmd6MDc5RHhfU1RQQWJLT2k1WV9aU0dvNm5uWUVyUjhZWC1PbHNZQXpYakRBTklRdUlwTVEtY2h2dzJDSVhPTWtfQmZUYjZWamJqT0JKckJxMF9ZT01zTDAzc25mOHhJRGhOVTY3d1pndkRZ?oc=5)
 
@@ -45,6 +45,14 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPYm1Y
 2026-11-27 <span class="news-indication-tag">artrite</span>
 
 Source: [Tv2000](https://news.google.com/rss/articles/CBMivgFBVV95cUxQUnMyWGhETE83d0tmU3JXVjJJN1dxNk80ZjNsNEZfaFlOZ2tEdlk0VUxjakRTbm16Q1pWTFN1dzRBOEM3X3R1OW9MaGk1dTZfZkg3UElUN1R5SkJsNzMtYjFVeUx6WWdrZnBhWHFtYlhLN3FiQU0xUFNNaTJSMTJyTnJIOTA1NGstOVdzcHBxemw5LW9sSG44LXJMVWdWVlVuU3hGQ3dyZlR1U1VlUVVIbUhDZU5PSjBrSmI4d25R?oc=5)
+
+---
+
+### [Espondiloartritis, la enfermedad inflamatoria que aparece a los 24 años y tarda años en diagnosticarse - La Nueva España](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYkhBSDN1RFN6R3ZLX1VIZTY3M0N5a1VsWlF6MVZHeVVxTy1vc1hHMnlRdS11QmpUdnVzTjdURFpHTlJuT19vckRibF94MXpxTnZPMDFsMmU5LTBZUFBsYXk0WkJWWXg3elJaLUZaVk9WWnpFbHYzeWh6UGRyRHh4VEhpNHpZRTlXVDNKNHRraENHdS0tX0NkWkppQXFqeUExejk5UC1PWHhQUkVUV016RV81MERDWTgyVlh1WTJsbUZNY0HSAcgBQVVfeXFMTmpzbkxLNGNla1M2M2R0UFZBd1Npc0J6XzJIR2tpdkJPbHpUdUdYX1dxbVIyUkRnMEF4VGdwUWtoNE5UTkpwYml5U3ZidWdiZDhaU1ZkT3V1Y3ZEWER3LTRmLU4yTW9uSFZjbElpeGJSLWNJWkN5ODIzSGNOc2x6azZmV3Z5VlpOc1dkWW15M3g2Mmlaamx1Vzd0ZHNqbUxoSzhFZVZxSUZaLVdRb094bzVpc25BT1EtVXh2ekswTkNLZ3A2YURWWS0?oc=5)
+
+2026-11-27 <span class="news-indication-tag">artritis</span>
+
+Source: [La Nueva España](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYkhBSDN1RFN6R3ZLX1VIZTY3M0N5a1VsWlF6MVZHeVVxTy1vc1hHMnlRdS11QmpUdnVzTjdURFpHTlJuT19vckRibF94MXpxTnZPMDFsMmU5LTBZUFBsYXk0WkJWWXg3elJaLUZaVk9WWnpFbHYzeWh6UGRyRHh4VEhpNHpZRTlXVDNKNHRraENHdS0tX0NkWkppQXFqeUExejk5UC1PWHhQUkVUV016RV81MERDWTgyVlh1WTJsbUZNY0HSAcgBQVVfeXFMTmpzbkxLNGNla1M2M2R0UFZBd1Npc0J6XzJIR2tpdkJPbHpUdUdYX1dxbVIyUkRnMEF4VGdwUWtoNE5UTkpwYml5U3ZidWdiZDhaU1ZkT3V1Y3ZEWER3LTRmLU4yTW9uSFZjbElpeGJSLWNJWkN5ODIzSGNOc2x6azZmV3Z5VlpOc1dkWW15M3g2Mmlaamx1Vzd0ZHNqbUxoSzhFZVZxSUZaLVdRb094bzVpc25BT1EtVXh2ekswTkNLZ3A2YURWWS0?oc=5)
 
 ---
 

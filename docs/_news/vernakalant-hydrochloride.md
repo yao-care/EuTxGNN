@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Vernakalant Hydrochloride?">
-<strong>Vernakalant Hydrochloride</strong> currently has <strong>323 news articles</strong>, with 0 predicted indications.
+<strong>Vernakalant Hydrochloride</strong> currently has <strong>326 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,13 +29,29 @@ This page combines the AI-predicted indications for Vernakalant Hydrochloride wi
 <p><a href="{{ '/drugs/vernakalant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (323)
+## Related News (326)
+
+### [Fast alle Herzinfarkte und Schlaganfälle stehen mit vier Risikofaktoren in Verbindung](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY2VjOEtpUHZLeGlpNVVtT29Kb1hBQ0VZeEVHaTBtRWFWc291UE1KTXhNcWlfbURQMlQ1NzlhVTR6cGU3R0tfeFlYNFJUcG5HMEFBUzlmZnNrSmpKM09taTUxbERyZldwYzhXcUlFSFhTVlFmQW9TcUMzSjhEWUxsTkowZTNhekxFdWd3Y0lrWXdIMlBwZS12aEZ1NkdKR3UyRDBoWVc3dmFPU1RkTnJLbmZkejlJRkJmZ1dzdHRZTVQ?oc=5)
+
+2026-11-28 <span class="news-indication-tag">Schlaganfall</span>
+
+Source: [scinexx](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY2VjOEtpUHZLeGlpNVVtT29Kb1hBQ0VZeEVHaTBtRWFWc291UE1KTXhNcWlfbURQMlQ1NzlhVTR6cGU3R0tfeFlYNFJUcG5HMEFBUzlmZnNrSmpKM09taTUxbERyZldwYzhXcUlFSFhTVlFmQW9TcUMzSjhEWUxsTkowZTNhekxFdWd3Y0lrWXdIMlBwZS12aEZ1NkdKR3UyRDBoWVc3dmFPU1RkTnJLbmZkejlJRkJmZ1dzdHRZTVQ?oc=5)
+
+---
 
 ### [Farmaci anti-obesità e mammografia, perdere peso rischia di far raddoppiare i richiami per controlli al seno - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMirwFBVV95cUxNN2dsNFRvSU5UZW4weW12YUlJZ05udHlIRGMxLU5IZnA0TTVpWEpraWRMeEd3Uk1zQmR2OEdPV2luUXl1UVIxalRuN1cxbmNqWXgzU0FBTzNoZ2hFYV9kV0w5dkIzTkNnRXZIS2lmcDJMSmExZ1dpd1QyaDJDRjlIbVRCT1hmR2JjTy02SmQ2VHVCNGhkVTl1dm9kcFNKTzhjdEYzNWZhMzFmeVliMGFZ?oc=5)
 
 2026-11-28 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">obesità</span>
 
 Source: [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMirwFBVV95cUxNN2dsNFRvSU5UZW4weW12YUlJZ05udHlIRGMxLU5IZnA0TTVpWEpraWRMeEd3Uk1zQmR2OEdPV2luUXl1UVIxalRuN1cxbmNqWXgzU0FBTzNoZ2hFYV9kV0w5dkIzTkNnRXZIS2lmcDJMSmExZ1dpd1QyaDJDRjlIbVRCT1hmR2JjTy02SmQ2VHVCNGhkVTl1dm9kcFNKTzhjdEYzNWZhMzFmeVliMGFZ?oc=5)
+
+---
+
+### [Diabete di tipo 1 e obesità, con tirzepatide si può ridurre il fabbisogno di insulina? Cosa dice la ricerca](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWWtTNlZfSVpTU1Z2WmxEZHVodEJzT2tXVmVpZlNxdVhsemIzbVR2V2JnZ0sxcHcyVHhCTDI2cThSVU5HbDh2SEFNLURlVnJQZUk2Y1FQcUdYR3htQ2F0Y1JaZTNxSjVaWEJFQkRvbE9JQjdIRUVLdDVmWW5wUmV6VmxFalhrck9YeGFMV1YtdjlGNFB4aF9qY2E3OFZaWE9NQURfS0lnclk3VGY4UkhiNnFDV2JQS24yQVJvUEM5dEo3WHNpUnVVaW5KZF9EN2R3TnBLbEVKQm8yZGE3cEVmV3ZBVlhBeWtScjNrUUJ3eW5NSW5fWW9XTA?oc=5)
+
+2026-11-27 <span class="news-drug-tag">Tirzepatide</span> <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">obesità</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWWtTNlZfSVpTU1Z2WmxEZHVodEJzT2tXVmVpZlNxdVhsemIzbVR2V2JnZ0sxcHcyVHhCTDI2cThSVU5HbDh2SEFNLURlVnJQZUk2Y1FQcUdYR3htQ2F0Y1JaZTNxSjVaWEJFQkRvbE9JQjdIRUVLdDVmWW5wUmV6VmxFalhrck9YeGFMV1YtdjlGNFB4aF9qY2E3OFZaWE9NQURfS0lnclk3VGY4UkhiNnFDV2JQS24yQVJvUEM5dEo3WHNpUnVVaW5KZF9EN2R3TnBLbEVKQm8yZGE3cEVmV3ZBVlhBeWtScjNrUUJ3eW5NSW5fWW9XTA?oc=5)
 
 ---
 
@@ -116,6 +132,14 @@ Source: [franceinfo](https://news.google.com/rss/articles/CBMiogJBVV95cUxNQmxOUW
 2026-11-27 <span class="news-indication-tag">obesidad</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYTBMSTItNUEwZnlXdjNLODU5cW1Ob1BSZG02TVNIbG45bnpMd1FGeHlDOFlMYW9Ybmo5RTdhUjJCaF9nMnNWa09RWlNuck9mV2VOY0hQVkJLdFdMdkhCZE9BTTlFYVFaUEFUczAxV1J1eF9CRFF5a1cyMllmc2dGOGlKRlFXRmpyWnFpRlAzamt5OUZtUDlndEFsZTRHOUU5SERfUXhITXJoTGs?oc=5)
+
+---
+
+### [La semaglutida baja un 13,5% el IMC de niños de 6 a 11 años con obesidad en el estudio STEP Young](https://news.google.com/rss/articles/CBMipwFBVV95cUxPVDdIbEwxNmhzX3ZyYVlzWUtnNHlIenZCLUc1UDN6MEVIY1NyUjg0Wmpiano3bVJOZDNWX3VzMmJaeWgwemFlNmdNejFtNDVucThfZEdRUVJGX0Q3MVE4R0lWNVpuUmdabTRhVVBzOE4yZ01Vd1FQd1FqcFFyaUlSbmFhUkdLZ3V3NGdMZ0JoTkN6bGJqVmxvWWhxSVVKTkFVcXB0SlB1SQ?oc=5)
+
+2026-11-26 <span class="news-indication-tag">obesidad</span>
+
+Source: [CardioTeca](https://news.google.com/rss/articles/CBMipwFBVV95cUxPVDdIbEwxNmhzX3ZyYVlzWUtnNHlIenZCLUc1UDN6MEVIY1NyUjg0Wmpiano3bVJOZDNWX3VzMmJaeWgwemFlNmdNejFtNDVucThfZEdRUVJGX0Q3MVE4R0lWNVpuUmdabTRhVVBzOE4yZ01Vd1FQd1FqcFFyaUlSbmFhUkdLZ3V3NGdMZ0JoTkN6bGJqVmxvWWhxSVVKTkFVcXB0SlB1SQ?oc=5)
 
 ---
 
@@ -316,6 +340,14 @@ Source: [food-monitor](https://news.google.com/rss/articles/CBMilAFBVV95cUxNNXQz
 2026-11-24 <span class="news-indication-tag">ictus</span> <span class="news-indication-tag">migraña</span>
 
 Source: [diarioeuskadi.eus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZkdxWGUyUWxKa3djM3JNclR3c3ljakN5MlJpTExsYzVzQjczbk1Ha3pITWtDWWc1VW02THBDcldfSVh0SVRSLVR3SjdYbTEzb0NZZHRNZ0lYUXhPakFzWTViTXpmRlJjS3JVNGNMdTZManRBZm80RnR6WEdjMUJUSVpsZW5XWTJ0Z29VZnNTTkZVVjVJQXdpZUhRdWk5MkhvNldmS2NkTG9Bc3lMd1FzNnZtQWJKZlZpdnN5OU9QcHkwU1A3elVSdF8wLWtITnE5V3hlQWM0YnFpU1ot?oc=5)
+
+---
+
+### [Retatrutid reduziert bei Adipositas den Schweregrad der obstruktiven Schlafapnoe - Gelbe Liste](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeWpJZ2ViZnBqc2l3SHg3dUVydGt2eGlWUGRUSlNkMWZSbGowRGdsYW9hWVFBV1FxSlJwVkFDODNlZlc2UzFILVB6TEFMZlJ0X2dzSFlkRHVuX09tUTRWZnBFaGVjbWRJUEtrT1JVVndGV0pxb0RjeEQ1aXM4YUtDZDR4ZmJmNFNXV1F4clV0MkVreDlDc1E?oc=5)
+
+2026-11-24 <span class="news-indication-tag">Adipositas</span>
+
+Source: [Gelbe Liste](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeWpJZ2ViZnBqc2l3SHg3dUVydGt2eGlWUGRUSlNkMWZSbGowRGdsYW9hWVFBV1FxSlJwVkFDODNlZlc2UzFILVB6TEFMZlJ0X2dzSFlkRHVuX09tUTRWZnBFaGVjbWRJUEtrT1JVVndGV0pxb0RjeEQ1aXM4YUtDZDR4ZmJmNFNXV1F4clV0MkVreDlDc1E?oc=5)
 
 ---
 
@@ -2604,14 +2636,6 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xR0FQV2lkQXVMd
 2026-10-30 <span class="news-indication-tag">obesity</span>
 
 Source: [The Guardian](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTzZyRnJTdTc5dURoeE5PUVEzSXA1NXN3WkRZRlZFT3ZqZzZuc1ctOXEtQnNvd0dUZmw1dEtuN2Fjc0NQZVQ4Qmxsc0pLV283ZW5BOTg2eEhoa0JxRlJiWXZiSVNrdVJpYU5HQzFhcXZ3MGloc2UzSmgzanRJaU1RUjR5MlFVbG1xSkktM01BMm10UWNS?oc=5)
-
----
-
-### [Los casos de ictus crecen un 73% desde 1990 pese a caer las tasas de incidencia y mortalidad por edad](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcTRybFpFdTk2WENHOGh1b2dRWDgtY0IzMjVNZURrZ3pDU0N4NnF0WUk2b2NmbWNreV9wRnpObVNmOUFSTm0zaXNfM1dGbHNabklZbmhqZDgtbE5iNTExNmdpcDh2NTQ2TWh0MWhLNXNZR25xTzRsTDg3bHhXMFhjTlNoQnNtbFdueXVNT1FJMHc5UTRnWWhTYlRFbW8yd3l6R3hwWEZZMzc4bW5SSU1Oc1h6NklUbFV1cFBzS2tNNFgxbHNzY19GaQ?oc=5)
-
-2026-10-29 <span class="news-indication-tag">ictus</span>
-
-Source: [iSanidad](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcTRybFpFdTk2WENHOGh1b2dRWDgtY0IzMjVNZURrZ3pDU0N4NnF0WUk2b2NmbWNreV9wRnpObVNmOUFSTm0zaXNfM1dGbHNabklZbmhqZDgtbE5iNTExNmdpcDh2NTQ2TWh0MWhLNXNZR25xTzRsTDg3bHhXMFhjTlNoQnNtbFdueXVNT1FJMHc5UTRnWWhTYlRFbW8yd3l6R3hwWEZZMzc4bW5SSU1Oc1h6NklUbFV1cFBzS2tNNFgxbHNzY19GaQ?oc=5)
 
 ---
 

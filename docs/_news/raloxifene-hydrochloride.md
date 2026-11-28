@@ -31,6 +31,14 @@ This page combines the AI-predicted indications for Raloxifene Hydrochloride wit
 
 ## Related News (150)
 
+### [Fast alle Herzinfarkte und Schlaganfälle stehen mit vier Risikofaktoren in Verbindung](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY2VjOEtpUHZLeGlpNVVtT29Kb1hBQ0VZeEVHaTBtRWFWc291UE1KTXhNcWlfbURQMlQ1NzlhVTR6cGU3R0tfeFlYNFJUcG5HMEFBUzlmZnNrSmpKM09taTUxbERyZldwYzhXcUlFSFhTVlFmQW9TcUMzSjhEWUxsTkowZTNhekxFdWd3Y0lrWXdIMlBwZS12aEZ1NkdKR3UyRDBoWVc3dmFPU1RkTnJLbmZkejlJRkJmZ1dzdHRZTVQ?oc=5)
+
+2026-11-28 <span class="news-indication-tag">Schlaganfall</span>
+
+Source: [scinexx](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY2VjOEtpUHZLeGlpNVVtT29Kb1hBQ0VZeEVHaTBtRWFWc291UE1KTXhNcWlfbURQMlQ1NzlhVTR6cGU3R0tfeFlYNFJUcG5HMEFBUzlmZnNrSmpKM09taTUxbERyZldwYzhXcUlFSFhTVlFmQW9TcUMzSjhEWUxsTkowZTNhekxFdWd3Y0lrWXdIMlBwZS12aEZ1NkdKR3UyRDBoWVc3dmFPU1RkTnJLbmZkejlJRkJmZ1dzdHRZTVQ?oc=5)
+
+---
+
 ### [Un infarto no ocurre de la noche a la mañana: la tensión arterial y una proteína en sangre ya dan señales silenciosas 30 años antes](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWEU1RG1aczIwUXE5Qy1JUlZfR05taVZTME1KMUU1YzBDX0RsN1hzQzJpN1JxcmZSQ2JuVGFfdFVlN1lYN0piUURrOHlqMGEtc29rb0t4R3ZOdldENWpBcmFzZ25vdFJjckVFWE1KeFFSR0p5aDRlUGNhU2txdkFBSE15dDJYNWZnc0lON2FOaENCVm5Hd0prSndFZ24xb016dnJsV0t4ZGVISVNDUTR3dkt3cFBZWGFhanBWSS1WQkl0Sk1nWHhYWExiRnk2amRPZGFhbjFaWEZ1MzDSAeABQVVfeXFMT2V6amthYUlOSXFvaGlkMnpZMy1GRlRsbkl5THZZNl84VzBnVzhwOXUxeWt5N1ZQQzI1VFVqdTI0UTJxVzNVeGxHMXA4V1l5RWNIelNzUU5xZnhYbU5zQ3VVcGFDVEM1UUdpN0RSOVpjMUNnVWhYb2RaaGRnZ0tjYzhycmtJenM3bDNPRl9aUEtMZXpqaGxCM3lmSVhXMFBYVUt6eDVieUZESlpVRWg3QklCWlM0VW54cXhXaUlRSkxUV21kUTREdHJ6akxFNDRrd1NiN2JjRTNDZGJoM3BSeFE?oc=5)
 
 2026-11-27 <span class="news-indication-tag">ictus</span>
@@ -1220,14 +1228,6 @@ Source: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi1gFBV
 2026-10-30 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xR0FQV2lkQXVMdkpmeDE4VHN6b3VLY0hzUEJ0bEVPRkZlSnhaLVRpTGhZTDVpWnFqNVV3bWRBQnFORF9tV2VxNVpudmUxbjhwY01vZmRLMGhSSHRiYVE?oc=5)
-
----
-
-### [Los casos de ictus crecen un 73% desde 1990 pese a caer las tasas de incidencia y mortalidad por edad](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcTRybFpFdTk2WENHOGh1b2dRWDgtY0IzMjVNZURrZ3pDU0N4NnF0WUk2b2NmbWNreV9wRnpObVNmOUFSTm0zaXNfM1dGbHNabklZbmhqZDgtbE5iNTExNmdpcDh2NTQ2TWh0MWhLNXNZR25xTzRsTDg3bHhXMFhjTlNoQnNtbFdueXVNT1FJMHc5UTRnWWhTYlRFbW8yd3l6R3hwWEZZMzc4bW5SSU1Oc1h6NklUbFV1cFBzS2tNNFgxbHNzY19GaQ?oc=5)
-
-2026-10-29 <span class="news-indication-tag">ictus</span>
-
-Source: [iSanidad](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcTRybFpFdTk2WENHOGh1b2dRWDgtY0IzMjVNZURrZ3pDU0N4NnF0WUk2b2NmbWNreV9wRnpObVNmOUFSTm0zaXNfM1dGbHNabklZbmhqZDgtbE5iNTExNmdpcDh2NTQ2TWh0MWhLNXNZR25xTzRsTDg3bHhXMFhjTlNoQnNtbFdueXVNT1FJMHc5UTRnWWhTYlRFbW8yd3l6R3hwWEZZMzc4bW5SSU1Oc1h6NklUbFV1cFBzS2tNNFgxbHNzY19GaQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "epatite (hepatitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about epatite (hepatitis). 15 articles, 25 related drugs."
+description: "Health news about epatite (hepatitis). 14 articles, 25 related drugs."
 permalink: /news/hepatitis/
-last_modified_at: 2026-11-26
+last_modified_at: 2026-11-28
 ---
 
 # epatite (hepatitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-26
 ---
 
 <p class="key-answer" data-question="What news is there about epatite (hepatitis)?">
-<strong>epatite (hepatitis)</strong> currently has <strong>15 news articles</strong> and 25 related drugs.
+<strong>epatite (hepatitis)</strong> currently has <strong>14 news articles</strong> and 25 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -50,7 +50,7 @@ This page brings together the latest health news about “epatite” and lists t
 </ul>
 </div>
 
-## Related News (15)
+## Related News (14)
 
 ### [Patients in Wales wrongly told they were clear of serious infection after test error - South Wales Argus](https://news.google.com/rss/articles/CBMipgFBVV95cUxNNVhUcDdlVWNTQzY1OVREdTlaRGM4VWNzNVRXNHA2Y3VveWtkZjNLTFRaQ2FpNVRmTVcwM2VzWTBCYkJpeTA5T2ZpR2tsSWJhSjBXbEQ3aWtaTnJDVWZ2MlVnVUtDSkZBWXpHNUY3aVd0SWxkQWNaT3BKc3QwMk1IbUxJWEk4aTNWY051aUNWQnNmS3dBSlc5LXNYVXlabVh0QnVKcVF3?oc=5)
 
@@ -161,14 +161,6 @@ Source: [Business Insider Africa](https://news.google.com/rss/articles/CBMi2wFBV
 2026-11-05
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE43SGpXaUwxdWtPeF9NUWctM0xrdlc5S0xNNmJGVXVMbTc5MDF1WThWa20xQlczRmJuejgxWjVuX0kzaHVuUGh6VFVCLUxodDBDalFLNE80MFFwQWJHTmc?oc=5)
-
----
-
-### [Centre dentaire suspendu à Orléans : des dépistages des virus du VIH et des hépatites B et C recommandés pour 500 patients - La République du Centre](https://news.google.com/rss/articles/CBMihwJBVV95cUxQRms3Z1BVSEVrMjFIRGdhb2gxZ1VRRjhNZmNGY1hzMnZhdlB3Y2lGUmg1VWhqU0lVZUJ0bTVPWnVBd2Z2d1ZQaGRwZkFxd0lIWENkNFhqdW1jLWhyWktSbEszZkk2X1laMkpQNFhEbzJqRjZRbDJZYlRhOFRVWWM0V1FDOTlOZUV4QS1lVW04VVRLWUUwYzNDTkdIOGd4MnA5U0pGMnpTMnlKY2tMZlBoNGdyaGJJMzdSQVBVSHVSOHVBdlc3Q1ZnQjlpd2pJUDVFQkpraHlQd2w4dlIwaGJybXkwT2gzVjR3Z2tobnVsZllLT0cyWGhNbkRFeFZ3SVlkN0RQQWFJbw?oc=5)
-
-2026-10-29
-
-Source: [La République du Centre](https://news.google.com/rss/articles/CBMihwJBVV95cUxQRms3Z1BVSEVrMjFIRGdhb2gxZ1VRRjhNZmNGY1hzMnZhdlB3Y2lGUmg1VWhqU0lVZUJ0bTVPWnVBd2Z2d1ZQaGRwZkFxd0lIWENkNFhqdW1jLWhyWktSbEszZkk2X1laMkpQNFhEbzJqRjZRbDJZYlRhOFRVWWM0V1FDOTlOZUV4QS1lVW04VVRLWUUwYzNDTkdIOGd4MnA5U0pGMnpTMnlKY2tMZlBoNGdyaGJJMzdSQVBVSHVSOHVBdlc3Q1ZnQjlpd2pJUDVFQkpraHlQd2w4dlIwaGJybXkwT2gzVjR3Z2tobnVsZllLT0cyWGhNbkRFeFZ3SVlkN0RQQWFJbw?oc=5)
 
 ---
 

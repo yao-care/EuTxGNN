@@ -3,7 +3,7 @@ layout: default
 title: "obesità (obesity) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about obesità (obesity). 161 articles, 8 related drugs."
+description: "Health news about obesità (obesity). 164 articles, 8 related drugs."
 permalink: /news/obesity/
 last_modified_at: 2026-11-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about obesità (obesity)?">
-<strong>obesità (obesity)</strong> currently has <strong>161 news articles</strong> and 8 related drugs.
+<strong>obesità (obesity)</strong> currently has <strong>164 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,13 +37,21 @@ This page brings together the latest health news about “obesità” and lists 
 </ul>
 </div>
 
-## Related News (161)
+## Related News (164)
 
 ### [Farmaci anti-obesità e mammografia, perdere peso rischia di far raddoppiare i richiami per controlli al seno - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMirwFBVV95cUxNN2dsNFRvSU5UZW4weW12YUlJZ05udHlIRGMxLU5IZnA0TTVpWEpraWRMeEd3Uk1zQmR2OEdPV2luUXl1UVIxalRuN1cxbmNqWXgzU0FBTzNoZ2hFYV9kV0w5dkIzTkNnRXZIS2lmcDJMSmExZ1dpd1QyaDJDRjlIbVRCT1hmR2JjTy02SmQ2VHVCNGhkVTl1dm9kcFNKTzhjdEYzNWZhMzFmeVliMGFZ?oc=5)
 
 2026-11-28
 
 Source: [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMirwFBVV95cUxNN2dsNFRvSU5UZW4weW12YUlJZ05udHlIRGMxLU5IZnA0TTVpWEpraWRMeEd3Uk1zQmR2OEdPV2luUXl1UVIxalRuN1cxbmNqWXgzU0FBTzNoZ2hFYV9kV0w5dkIzTkNnRXZIS2lmcDJMSmExZ1dpd1QyaDJDRjlIbVRCT1hmR2JjTy02SmQ2VHVCNGhkVTl1dm9kcFNKTzhjdEYzNWZhMzFmeVliMGFZ?oc=5)
+
+---
+
+### [Diabete di tipo 1 e obesità, con tirzepatide si può ridurre il fabbisogno di insulina? Cosa dice la ricerca](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWWtTNlZfSVpTU1Z2WmxEZHVodEJzT2tXVmVpZlNxdVhsemIzbVR2V2JnZ0sxcHcyVHhCTDI2cThSVU5HbDh2SEFNLURlVnJQZUk2Y1FQcUdYR3htQ2F0Y1JaZTNxSjVaWEJFQkRvbE9JQjdIRUVLdDVmWW5wUmV6VmxFalhrck9YeGFMV1YtdjlGNFB4aF9qY2E3OFZaWE9NQURfS0lnclk3VGY4UkhiNnFDV2JQS24yQVJvUEM5dEo3WHNpUnVVaW5KZF9EN2R3TnBLbEVKQm8yZGE3cEVmV3ZBVlhBeWtScjNrUUJ3eW5NSW5fWW9XTA?oc=5)
+
+2026-11-27
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWWtTNlZfSVpTU1Z2WmxEZHVodEJzT2tXVmVpZlNxdVhsemIzbVR2V2JnZ0sxcHcyVHhCTDI2cThSVU5HbDh2SEFNLURlVnJQZUk2Y1FQcUdYR3htQ2F0Y1JaZTNxSjVaWEJFQkRvbE9JQjdIRUVLdDVmWW5wUmV6VmxFalhrck9YeGFMV1YtdjlGNFB4aF9qY2E3OFZaWE9NQURfS0lnclk3VGY4UkhiNnFDV2JQS24yQVJvUEM5dEo3WHNpUnVVaW5KZF9EN2R3TnBLbEVKQm8yZGE3cEVmV3ZBVlhBeWtScjNrUUJ3eW5NSW5fWW9XTA?oc=5)
 
 ---
 
@@ -108,6 +116,14 @@ Source: [franceinfo](https://news.google.com/rss/articles/CBMiogJBVV95cUxNQmxOUW
 2026-11-27
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYTBMSTItNUEwZnlXdjNLODU5cW1Ob1BSZG02TVNIbG45bnpMd1FGeHlDOFlMYW9Ybmo5RTdhUjJCaF9nMnNWa09RWlNuck9mV2VOY0hQVkJLdFdMdkhCZE9BTTlFYVFaUEFUczAxV1J1eF9CRFF5a1cyMllmc2dGOGlKRlFXRmpyWnFpRlAzamt5OUZtUDlndEFsZTRHOUU5SERfUXhITXJoTGs?oc=5)
+
+---
+
+### [La semaglutida baja un 13,5% el IMC de niños de 6 a 11 años con obesidad en el estudio STEP Young](https://news.google.com/rss/articles/CBMipwFBVV95cUxPVDdIbEwxNmhzX3ZyYVlzWUtnNHlIenZCLUc1UDN6MEVIY1NyUjg0Wmpiano3bVJOZDNWX3VzMmJaeWgwemFlNmdNejFtNDVucThfZEdRUVJGX0Q3MVE4R0lWNVpuUmdabTRhVVBzOE4yZ01Vd1FQd1FqcFFyaUlSbmFhUkdLZ3V3NGdMZ0JoTkN6bGJqVmxvWWhxSVVKTkFVcXB0SlB1SQ?oc=5)
+
+2026-11-26
+
+Source: [CardioTeca](https://news.google.com/rss/articles/CBMipwFBVV95cUxPVDdIbEwxNmhzX3ZyYVlzWUtnNHlIenZCLUc1UDN6MEVIY1NyUjg0Wmpiano3bVJOZDNWX3VzMmJaeWgwemFlNmdNejFtNDVucThfZEdRUVJGX0Q3MVE4R0lWNVpuUmdabTRhVVBzOE4yZ01Vd1FQd1FqcFFyaUlSbmFhUkdLZ3V3NGdMZ0JoTkN6bGJqVmxvWWhxSVVKTkFVcXB0SlB1SQ?oc=5)
 
 ---
 
@@ -244,6 +260,14 @@ Source: [Sky TG24](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZW9hTnEy
 2026-11-24
 
 Source: [food-monitor](https://news.google.com/rss/articles/CBMilAFBVV95cUxNNXQzMHMyX1o1ZE9mQnRYemxfMlc3WW1Kc2ozTGdBejlDSGhqSl9TZDMwZU1NdVFsaVhQcUUyTlRlbHhSaDBoZGVOcXpLWmRRYmNMZE9ILVRFd3VhYlJ0d0Y1VVBFcjM5Q3FnNkVTOUxBbXI1OXpMZF9YMGRwc3RtQ3M2LVpyUUN2Y0dtWklSNW9EX3Fv?oc=5)
+
+---
+
+### [Retatrutid reduziert bei Adipositas den Schweregrad der obstruktiven Schlafapnoe - Gelbe Liste](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeWpJZ2ViZnBqc2l3SHg3dUVydGt2eGlWUGRUSlNkMWZSbGowRGdsYW9hWVFBV1FxSlJwVkFDODNlZlc2UzFILVB6TEFMZlJ0X2dzSFlkRHVuX09tUTRWZnBFaGVjbWRJUEtrT1JVVndGV0pxb0RjeEQ1aXM4YUtDZDR4ZmJmNFNXV1F4clV0MkVreDlDc1E?oc=5)
+
+2026-11-24
+
+Source: [Gelbe Liste](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeWpJZ2ViZnBqc2l3SHg3dUVydGt2eGlWUGRUSlNkMWZSbGowRGdsYW9hWVFBV1FxSlJwVkFDODNlZlc2UzFILVB6TEFMZlJ0X2dzSFlkRHVuX09tUTRWZnBFaGVjbWRJUEtrT1JVVndGV0pxb0RjeEQ1aXM4YUtDZDR4ZmJmNFNXV1F4clV0MkVreDlDc1E?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "epilepsia (epilepsy) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about epilepsia (epilepsy). 7 articles, 10 related drugs."
+description: "Health news about epilepsia (epilepsy). 6 articles, 10 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-11-24
+last_modified_at: 2026-11-28
 ---
 
 # epilepsia (epilepsy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-24
 ---
 
 <p class="key-answer" data-question="What news is there about epilepsia (epilepsy)?">
-<strong>epilepsia (epilepsy)</strong> currently has <strong>7 news articles</strong> and 10 related drugs.
+<strong>epilepsia (epilepsy)</strong> currently has <strong>6 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page brings together the latest health news about “epilepsia” and lists
 </ul>
 </div>
 
-## Related News (7)
+## Related News (6)
 
 ### [Un hallazgo sobre la proteína CDKL5 arroja luz sobre una forma rara de epilepsia infantil](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdUtyU0sxdC1tTlh2SDdoc3dON0xZbUsxMzdpMkgwRmp0eWQ5dWVZUmhBajZ4WVppSk13djMtdE5SMTJvNllnT1pFbm1ObHpxV2lmeUt2U3dYSHd1WDJtREExVC1oZUtlWG1BMjJJcjctei02S0dReUF1VGxjLWJuWG1ORXp4ZExsVzkwTEdVYlY1TnNiaWZrWUxUSTJYSXMyclIyZFdnVFdLc2Z2TGRtSlBPby1ma1NLVmEyX1dhWFd5YmNYaV9yUkpVMThuZ2JLYXM0MA?oc=5)
 
@@ -82,14 +82,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ1RvTl9O
 2026-11-05
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xdVprV3pDSFNwNHNPV2RYVHJmRTFfck1kYm9kcTdaa2FaZ0FzUllMb0ZCMlppLVFIVEk1QnhaZGdBeWEzamw1aEQ0MUo1X3FBYmtCOFRGOVA5S0F2aE9N?oc=5)
-
----
-
-### [Epilepsie und Wechseljahre: Was Hormone bewirken - Medical Tribune](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUkVkSnQ5Nzh3d0VyZW5BQjJ6Tk51OVVsS2htNkRBYjVUOUxSSnZ3QlQwelVIZWxvNW1CcVlidFRBR2hPX3NWYXhlR241NnJNbGVjN2FUWkJUTC1rUHc4N29jd3lWRDhRQnhIQWRzNlAtWkE2WVlYLUJaWTZlOGExU0lFSGwwanpqcDVmX3h6UQ?oc=5)
-
-2026-10-29
-
-Source: [Medical Tribune](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUkVkSnQ5Nzh3d0VyZW5BQjJ6Tk51OVVsS2htNkRBYjVUOUxSSnZ3QlQwelVIZWxvNW1CcVlidFRBR2hPX3NWYXhlR241NnJNbGVjN2FUWkJUTC1rUHc4N29jd3lWRDhRQnhIQWRzNlAtWkE2WVlYLUJaWTZlOGExU0lFSGwwanpqcDVmX3h6UQ?oc=5)
 
 ---
 

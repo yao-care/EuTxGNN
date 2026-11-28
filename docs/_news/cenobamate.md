@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cenobamate. 0 predicted indications."
 permalink: /news/cenobamate/
-last_modified_at: 2026-11-24
+last_modified_at: 2026-11-28
 ---
 
 # Cenobamate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-24
 ---
 
 <p class="key-answer" data-question="What news is there about Cenobamate?">
-<strong>Cenobamate</strong> currently has <strong>7 news articles</strong>, with 0 predicted indications.
+<strong>Cenobamate</strong> currently has <strong>6 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Cenobamate with the latest h
 <p><a href="{{ '/drugs/cenobamate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (6)
 
 ### [Un hallazgo sobre la proteína CDKL5 arroja luz sobre una forma rara de epilepsia infantil](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdUtyU0sxdC1tTlh2SDdoc3dON0xZbUsxMzdpMkgwRmp0eWQ5dWVZUmhBajZ4WVppSk13djMtdE5SMTJvNllnT1pFbm1ObHpxV2lmeUt2U3dYSHd1WDJtREExVC1oZUtlWG1BMjJJcjctei02S0dReUF1VGxjLWJuWG1ORXp4ZExsVzkwTEdVYlY1TnNiaWZrWUxUSTJYSXMyclIyZFdnVFdLc2Z2TGRtSlBPby1ma1NLVmEyX1dhWFd5YmNYaV9yUkpVMThuZ2JLYXM0MA?oc=5)
 
@@ -77,14 +77,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ1RvTl9O
 2026-11-05 <span class="news-indication-tag">epilepsy</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xdVprV3pDSFNwNHNPV2RYVHJmRTFfck1kYm9kcTdaa2FaZ0FzUllMb0ZCMlppLVFIVEk1QnhaZGdBeWEzamw1aEQ0MUo1X3FBYmtCOFRGOVA5S0F2aE9N?oc=5)
-
----
-
-### [Epilepsie und Wechseljahre: Was Hormone bewirken - Medical Tribune](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUkVkSnQ5Nzh3d0VyZW5BQjJ6Tk51OVVsS2htNkRBYjVUOUxSSnZ3QlQwelVIZWxvNW1CcVlidFRBR2hPX3NWYXhlR241NnJNbGVjN2FUWkJUTC1rUHc4N29jd3lWRDhRQnhIQWRzNlAtWkE2WVlYLUJaWTZlOGExU0lFSGwwanpqcDVmX3h6UQ?oc=5)
-
-2026-10-29 <span class="news-indication-tag">Epilepsie</span>
-
-Source: [Medical Tribune](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUkVkSnQ5Nzh3d0VyZW5BQjJ6Tk51OVVsS2htNkRBYjVUOUxSSnZ3QlQwelVIZWxvNW1CcVlidFRBR2hPX3NWYXhlR241NnJNbGVjN2FUWkJUTC1rUHc4N29jd3lWRDhRQnhIQWRzNlAtWkE2WVlYLUJaWTZlOGExU0lFSGwwanpqcDVmX3h6UQ?oc=5)
 
 ---
 
