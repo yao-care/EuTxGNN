@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Asenapine Maleate. 0 predicted indications."
 permalink: /news/asenapine-maleate/
-last_modified_at: 2026-11-27
+last_modified_at: 2026-11-28
 ---
 
 # Asenapine Maleate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-27
 ---
 
 <p class="key-answer" data-question="What news is there about Asenapine Maleate?">
-<strong>Asenapine Maleate</strong> currently has <strong>37 news articles</strong>, with 0 predicted indications.
+<strong>Asenapine Maleate</strong> currently has <strong>38 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,15 @@ This page combines the AI-predicted indications for Asenapine Maleate with the l
 <p><a href="{{ '/drugs/asenapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (38)
+
+### [Il writer «Cibo» arrestato per droga, dopo il patteggiamento arriva il crowdfunding: «La cannabis è la mia terapia contro la sclerosi multipla» - Corriere del Veneto](https://news.google.com/rss/articles/CBMi5gJBVV95cUxOaDRUUjY0eHJObGd1TmxSOTB5UG5lRS1mUjZKOXczQmE4a2owTnJJRnNWdElRbkYtOEk2U1hOcE1DR2p4LWhCSmU0Ul83WTdmQ3hHaTlfSGYyajg5V0J1MFFXWkdhVkFiX2RvN1hQMk9WQW9QNHRKQlRtWnJGUlFUTnFaUGNTZkdfcTBOQ1huS0ZGdXJvdGJDcXUxaFR6N1FzMV9rOW9JbTdxTkZVaTVEWW45emJwb0VTNU5IZDJzUGNHNUZGcEJCMmdzSFFxcEV2aWctTHhSdGtIaDBrUGU4WkV6dzdXWnlRZE9kUUhBSjEzY1NFb01TWWZUdV9lclFnY0htdUk0WVRuUm5lcnB3LXh5V00xSFVhNlQ4SlFKVjhHWTRLaE9VdEFMOTdhRVRfbHVmcTBDeE8zX2VZQ3VnRURROTcweDczV216QmVpRHBkYWRqYzcwWVJ5cmlEdWp6enVfM0p30gHrAkFVX3lxTE8tQ1lnQlotR1NYSWxLWk9BS2kwZFBfeEg0OTh1azFWblhaNEYwa1ZlUUlnVWV5V2kzUDR2YUc4bEpOb2lMM0lVejFER0ZIbmNyR1h4R1Bra1VfcFlWTXluRnFVdFdPdmtKSUl2T01va0dfc3ppckVZZzZsU0d5R1FzZlZudm15QVNsRXZHaks1UDZMbTgxQjlhQkMtY2xoZ1VlN19Fal8zUUFvOEl0eWNwdFh4LXE5eUJIVHJBQ1B4b0lUaTFVcl9YZmkwUmt5YW0tWXNKcF9YWVRZdTZxdG92aFptS2xFVjNnWXU1dG5CLTh1d0R1TEZkR2NFbk1QYnFoTHZONDRwdkFMVjU5RkZpZ3NYZnJ5UVRBcDF0aGVLcm0tX24tQklnRzBVY0NyaXJPaUxaeU1GdGRPTXhPdlQwZUdMckppX2tMNl9ZX1FQNHVHVXhFeEotQjlqTzJublhaMnk4cUxMYnlUbw?oc=5)
+
+2026-11-26 <span class="news-indication-tag">sclerosi multipla</span>
+
+Source: [Corriere del Veneto](https://news.google.com/rss/articles/CBMi5gJBVV95cUxOaDRUUjY0eHJObGd1TmxSOTB5UG5lRS1mUjZKOXczQmE4a2owTnJJRnNWdElRbkYtOEk2U1hOcE1DR2p4LWhCSmU0Ul83WTdmQ3hHaTlfSGYyajg5V0J1MFFXWkdhVkFiX2RvN1hQMk9WQW9QNHRKQlRtWnJGUlFUTnFaUGNTZkdfcTBOQ1huS0ZGdXJvdGJDcXUxaFR6N1FzMV9rOW9JbTdxTkZVaTVEWW45emJwb0VTNU5IZDJzUGNHNUZGcEJCMmdzSFFxcEV2aWctTHhSdGtIaDBrUGU4WkV6dzdXWnlRZE9kUUhBSjEzY1NFb01TWWZUdV9lclFnY0htdUk0WVRuUm5lcnB3LXh5V00xSFVhNlQ4SlFKVjhHWTRLaE9VdEFMOTdhRVRfbHVmcTBDeE8zX2VZQ3VnRURROTcweDczV216QmVpRHBkYWRqYzcwWVJ5cmlEdWp6enVfM0p30gHrAkFVX3lxTE8tQ1lnQlotR1NYSWxLWk9BS2kwZFBfeEg0OTh1azFWblhaNEYwa1ZlUUlnVWV5V2kzUDR2YUc4bEpOb2lMM0lVejFER0ZIbmNyR1h4R1Bra1VfcFlWTXluRnFVdFdPdmtKSUl2T01va0dfc3ppckVZZzZsU0d5R1FzZlZudm15QVNsRXZHaks1UDZMbTgxQjlhQkMtY2xoZ1VlN19Fal8zUUFvOEl0eWNwdFh4LXE5eUJIVHJBQ1B4b0lUaTFVcl9YZmkwUmt5YW0tWXNKcF9YWVRZdTZxdG92aFptS2xFVjNnWXU1dG5CLTh1d0R1TEZkR2NFbk1QYnFoTHZONDRwdkFMVjU5RkZpZ3NYZnJ5UVRBcDF0aGVLcm0tX24tQklnRzBVY0NyaXJPaUxaeU1GdGRPTXhPdlQwZUdMckppX2tMNl9ZX1FQNHVHVXhFeEotQjlqTzJublhaMnk4cUxMYnlUbw?oc=5)
+
+---
 
 ### [CAR-T-Zellen bei Multipler Sklerose: Vielversprechendes Prinzip mit ungewisser Zukunft](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQblp5bXRhY1ZkZjdFOEVsdTQwanlRbjBrNGFlYVJTU01odWhBc2xBZVo2bk9GNHozQjhZOWg5VG44Y1MyVVM1Ujk4Y3FXMkpxTUptV2lnYlhVbFZyY2I2ZWF3ZlpaVWNEa24zMTBtZVltR25NMzJWUjF5Xzk1OXI2QzNYamVFWHZYVUQ4NFdDYS14YWJiMHBCNUZ2Y2V2b2FvVW5CR1l6MHpLZ1RkTXZYZFVuMUNqcTMtaHZEemcyeEZVX3Y2ek5wSUpkUHpKMVlNVmsybg?oc=5)
 

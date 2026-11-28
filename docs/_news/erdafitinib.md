@@ -40,6 +40,14 @@ This page combines the AI-predicted indications for Erdafitinib with the latest 
 
 ## Related News (121)
 
+### [Artrite reumatoide, quando si sta meglio si possono ridurre i farmaci biologici? Cosa accade dopo tre anni](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPYm1YbFpnSnFxTW9fV1pUMm5HR3JGZ3B6M1lyYzBoNnhfa0d0Q3Q4bF82bmpaZUcwRFd2MUVycjFyWHg3cU9vZHVHaXUtdkpzNkkzU1VMYS16bGdVVExtVkpKRTQzZ3gzSUtwZ2xQNHU0eUxCdjZDb0cxTmxubmxHN2tkWVAxVXVOZFRmRmd6MDc5RHhfU1RQQWJLT2k1WV9aU0dvNm5uWUVyUjhZWC1PbHNZQXpYakRBTklRdUlwTVEtY2h2dzJDSVhPTWtfQmZUYjZWamJqT0JKckJxMF9ZT01zTDAzc25mOHhJRGhOVTY3d1pndkRZ?oc=5)
+
+2026-11-27 <span class="news-indication-tag">artrite</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPYm1YbFpnSnFxTW9fV1pUMm5HR3JGZ3B6M1lyYzBoNnhfa0d0Q3Q4bF82bmpaZUcwRFd2MUVycjFyWHg3cU9vZHVHaXUtdkpzNkkzU1VMYS16bGdVVExtVkpKRTQzZ3gzSUtwZ2xQNHU0eUxCdjZDb0cxTmxubmxHN2tkWVAxVXVOZFRmRmd6MDc5RHhfU1RQQWJLT2k1WV9aU0dvNm5uWUVyUjhZWC1PbHNZQXpYakRBTklRdUlwTVEtY2h2dzJDSVhPTWtfQmZUYjZWamJqT0JKckJxMF9ZT01zTDAzc25mOHhJRGhOVTY3d1pndkRZ?oc=5)
+
+---
+
 ### [Cannabiskonsum: Studie warnt vor Herzerkrankungen und Schlaganfällen - mgo medizin](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUXZrMEYwYmlnbk1jWWsydTU4SVFTSnhYQTY1MTA5NGdBYTV3aDZRbFJzcl8tTC1ic01uak1waVFQRkhHNjRGclRLNnVaZlpjNWwxMUJheGZMRkFMdXgtTExYTkRTRko4OHhFaThzeHUzMDBoaUE2emRSSXUtNkpkcndKMXpvbUVrdFp4TQ?oc=5)
 
 2026-11-27 <span class="news-indication-tag">Herzerkrankung</span>
@@ -997,14 +1005,6 @@ Source: [EatingWell](https://news.google.com/rss/articles/CBMid0FVX3lxTE52NkFySk
 2026-10-29 <span class="news-indication-tag">cardiopatía</span>
 
 Source: [Demócrata](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNFgtUDUzQ1N3NnNpc2lYSmcwTTYzQ1M1amZKSkdlSGtIckNmd0lidGtCRUNpa3RDZDFvMmk5QXNFbE4xTlZ2Qnh2TGk1UXlXTkxSd2dNODZlbmRGLVQ3aWN2cXp3MkpTclhfMWowd3dtS1QyT0VQak9OQ09kQVJwSVh6NHhndFJtQ3pWRThaZkxvTTMzTThac2ljVVBpV2pwQmw0VWFQRWVYUEhuTTdwdW1kVjRGVFFqdzQ1d2pBb3Jyak5SSVVPM1dmYlZESFFlY1FOMnBZakg2NVXSAeABQVVfeXFMUFQxZTJobTVvWHV5cnRrRlZtdlQwaTVSQW5CZTUzU2dSLWFycjBIaXZYR2trd1R6Mzlfd1NHV0tMc3RDcHZPa1l0b2dTRExXeFEwYU9fd1RrekgtVUJ6dFFFSktVQ1RTVk5YSi1UUUtpdWNPdUt6WDM4Sl8wR09NMDlObVhqemx4WXA5LU1kbTRQZzVGRWUyRFFpWURmUkRwUGIyM29pZFk4dmZyYTN0c29naUxiNnBKM1R2ck5WQ2x6Ri0xcnlUbkd0elgtRkdxU3JBQl9ILUlvX0FBbVlUaWk?oc=5)
-
----
-
-### [Klinik an der Weißenburg klärt über weitgehend unbekannte Krankheit auf - Ostthüringer Zeitung](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRi1GWTJMM0ZnWWZtY0ZjaXRhTF9YWjI1b3c3SE55UThEVHJ0UWNwSjhuR2NseE1YeVV2ZVlIcHlDb2FybXZFejdOc2wyaWduazZIdGd2b2NxTGVUWU1UdG5zX3kyYWZCT0lZXzNZRFFhd21UQl9OdUNmTjZ5eGdpOTktdkpLWkM3NHhiU3J2Qk1UOHl5WV9oY2U4dnpVNjFaR2EyakluRzZhQnJYeVoteGtDWkF0NzhuR3lKU1ljbTFUakx3RmwwckoybmM1SGZKQmpYUTZ0OExZR00?oc=5)
-
-2026-10-29 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">psoriasis</span>
-
-Source: [Ostthüringer Zeitung](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRi1GWTJMM0ZnWWZtY0ZjaXRhTF9YWjI1b3c3SE55UThEVHJ0UWNwSjhuR2NseE1YeVV2ZVlIcHlDb2FybXZFejdOc2wyaWduazZIdGd2b2NxTGVUWU1UdG5zX3kyYWZCT0lZXzNZRFFhd21UQl9OdUNmTjZ5eGdpOTktdkpLWkM3NHhiU3J2Qk1UOHl5WV9oY2U4dnpVNjFaR2EyakluRzZhQnJYeVoteGtDWkF0NzhuR3lKU1ljbTFUakx3RmwwckoybmM1SGZKQmpYUTZ0OExZR00?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Semaglutide?">
-<strong>Semaglutide</strong> currently has <strong>72 news articles</strong>, with 0 predicted indications.
+<strong>Semaglutide</strong> currently has <strong>74 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,23 @@ This page combines the AI-predicted indications for Semaglutide with the latest 
 
 </div>
 
-## Related News (72)
+## Related News (74)
+
+### [Farmaci anti-obesità e mammografia, perdere peso rischia di far raddoppiare i richiami per controlli al seno - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMirwFBVV95cUxNN2dsNFRvSU5UZW4weW12YUlJZ05udHlIRGMxLU5IZnA0TTVpWEpraWRMeEd3Uk1zQmR2OEdPV2luUXl1UVIxalRuN1cxbmNqWXgzU0FBTzNoZ2hFYV9kV0w5dkIzTkNnRXZIS2lmcDJMSmExZ1dpd1QyaDJDRjlIbVRCT1hmR2JjTy02SmQ2VHVCNGhkVTl1dm9kcFNKTzhjdEYzNWZhMzFmeVliMGFZ?oc=5)
+
+2026-11-28 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">obesità</span>
+
+Source: [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMirwFBVV95cUxNN2dsNFRvSU5UZW4weW12YUlJZ05udHlIRGMxLU5IZnA0TTVpWEpraWRMeEd3Uk1zQmR2OEdPV2luUXl1UVIxalRuN1cxbmNqWXgzU0FBTzNoZ2hFYV9kV0w5dkIzTkNnRXZIS2lmcDJMSmExZ1dpd1QyaDJDRjlIbVRCT1hmR2JjTy02SmQ2VHVCNGhkVTl1dm9kcFNKTzhjdEYzNWZhMzFmeVliMGFZ?oc=5)
+
+---
+
+### [Isère. Une femme pense acheter du Wegovy sur internet pour maigrir, elle termine à l'hôpital - Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMixwFBVV95cUxPOXVpNHBEanJGQ1JSY0swMmw5b3NUczloNDdiWHVCVGJjYkxrRkdDcFpRQTE0aFo2ZXhIRDZPQ2VBWHNMWldaOC1OaXpVNDgyRUdqNE4yNWNPbXpvZGlkWFF1MXV6aEx0dG94QUhmczdIRG9RSEpNU2FRLTNJVTVOcUVqckRrazVHZF9QTlhDY0JrSVpZeWVFOUczTDhrUmRkcVVkR1VZX3pmQzlqUkU1SnA1RHkwdU4tQ2RnZmZRbFNBaGkxMUdn?oc=5)
+
+2026-11-27 <span class="news-drug-tag">Semaglutide</span> <span class="news-drug-tag">Tirzepatide</span> <span class="news-indication-tag">obésité</span>
+
+Source: [Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMixwFBVV95cUxPOXVpNHBEanJGQ1JSY0swMmw5b3NUczloNDdiWHVCVGJjYkxrRkdDcFpRQTE0aFo2ZXhIRDZPQ2VBWHNMWldaOC1OaXpVNDgyRUdqNE4yNWNPbXpvZGlkWFF1MXV6aEx0dG94QUhmczdIRG9RSEpNU2FRLTNJVTVOcUVqckRrazVHZF9QTlhDY0JrSVpZeWVFOUczTDhrUmRkcVVkR1VZX3pmQzlqUkU1SnA1RHkwdU4tQ2RnZmZRbFNBaGkxMUdn?oc=5)
+
+---
 
 ### [El uso de fármacos como Ozempic se desplaza de diabetes a la obesidad en Europa, según EMA - SWI swissinfo.ch](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNGNKbWNxYzYyTU9DNmRpcEFFUXRQckFkekFHN0hwUHhGQnM1S05Qc3lYbElReDNVSnVwNUwzUFAwR1NhbzhNVzBtOTNLSmtGV1AybnlmeFA2UU9TUElWczNMMUV5V2JtR3Vpb3ZJN0lZU1FCSnMzcTlIandYcHkwcnZVaC0yeFlNQlRfdk9WMERLQ1VyZkl3TE9hS1VGNlhOSmFiRXhxalg1TEcwUGozNHRUWndjYXJHeDFxcVVSVXNMX3NicVBSdFBRYU51WEpTSl91SXR4WQ?oc=5)
 

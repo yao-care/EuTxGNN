@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Metformin?">
-<strong>Metformin</strong> currently has <strong>318 news articles</strong>, with 5 predicted indications.
+<strong>Metformin</strong> currently has <strong>323 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,39 @@ This page combines the AI-predicted indications for Metformin with the latest he
 <p><a href="{{ '/drugs/metformin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (318)
+## Related News (323)
+
+### [🎄 BÄRT1 besucht den Weihnachtsmarkt 🐻✨](https://news.google.com/rss/articles/CBMie0FVX3lxTE8tRVlDcnJ3ekpqbE5WOVZDWnZUbG9BamxEWWpQN1FwQ3VEdGprOUo5NENLR0VwNmw3UXIzazk0T0E2OWtZWHVLWFNGY1dDVUZsSzRjTjZuV3ZGTnBlT093LWRPcy1ib3hsNktxV3AwV2E5UmRsTUNOWDVtTQ?oc=5)
+
+2026-11-28 <span class="news-indication-tag">diabetes</span>
+
+Source: [Diabetes-Kids.de](https://news.google.com/rss/articles/CBMie0FVX3lxTE8tRVlDcnJ3ekpqbE5WOVZDWnZUbG9BamxEWWpQN1FwQ3VEdGprOUo5NENLR0VwNmw3UXIzazk0T0E2OWtZWHVLWFNGY1dDVUZsSzRjTjZuV3ZGTnBlT093LWRPcy1ib3hsNktxV3AwV2E5UmRsTUNOWDVtTQ?oc=5)
+
+---
+
+### [M. Liesa, bioquímico: Si fuera tan fácil como solo dieta y deporte, la diabetes no subiría](https://news.google.com/rss/articles/CBMikgFBVV95cUxQVE8yZlFwcS1UYnE3WXVYLVBQb3p0VGpuMWpPYmhKUTJvUy02ZjhFblh3el9pSXV1UURkZElKc0FEaDBhYUFob3FFU2tMMlN6V2V0dURPeXZKemdMUHhROGVTX1lYUVMyZ1dtTlZRRjNxSk1Gb1Q3QTVYTnJhRzNmWjdPRk9Dakw2MlhQTE5PUS1vdw?oc=5)
+
+2026-11-28 <span class="news-indication-tag">diabetes</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMikgFBVV95cUxQVE8yZlFwcS1UYnE3WXVYLVBQb3p0VGpuMWpPYmhKUTJvUy02ZjhFblh3el9pSXV1UURkZElKc0FEaDBhYUFob3FFU2tMMlN6V2V0dURPeXZKemdMUHhROGVTX1lYUVMyZ1dtTlZRRjNxSk1Gb1Q3QTVYTnJhRzNmWjdPRk9Dakw2MlhQTE5PUS1vdw?oc=5)
+
+---
+
+### [Patienten mit Typ-2-Diabetes haben ein höheres Risiko, an Alzheimer zu erkranken.](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTnhwakRtYk9rcllqNENwVVNYQ05DZmpFdDZMRzZsZTBTem1aQ2RSbERYajYxcG1iV3pKeDZ6cG5MT0hpR2VXRm5oZHFrVFFITEI5dmVIOFNYZDVZam83Snl0SlN2TDBFRHQ4czk2cDl2eC1Kc0tBdnk3ZHJ3NktfaXR0Wm95SUQ3U0FRXzRB?oc=5)
+
+2026-11-28 <span class="news-indication-tag">diabetes</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTnhwakRtYk9rcllqNENwVVNYQ05DZmpFdDZMRzZsZTBTem1aQ2RSbERYajYxcG1iV3pKeDZ6cG5MT0hpR2VXRm5oZHFrVFFITEI5dmVIOFNYZDVZam83Snl0SlN2TDBFRHQ4czk2cDl2eC1Kc0tBdnk3ZHJ3NktfaXR0Wm95SUQ3U0FRXzRB?oc=5)
+
+---
+
+### [Morgendlicher Mundtrockenheit: Wann ist sie ein subtiles Warnsignal für Diabetes?](https://news.google.com/rss/articles/CBMijwFBVV95cUxNX2t6UmtrN1B2Z1UxaU5KaEQ5Q3RJazlWV0ZtMTE1VDNOempGWlJ0bXZFU0RfYWFSdjIyYmpxeG5aYi1ZZU02N19EQnN3REJMMU1RZ1g0cVVNX3lPbk1zS2lrNm1ENzlqUG5vcDRnTjdMTlM0aEVNa0JLTjQ5YjF5UUlWUUZJSDBqRHhOaHgtOA?oc=5)
+
+2026-11-27 <span class="news-indication-tag">diabetes</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNX2t6UmtrN1B2Z1UxaU5KaEQ5Q3RJazlWV0ZtMTE1VDNOempGWlJ0bXZFU0RfYWFSdjIyYmpxeG5aYi1ZZU02N19EQnN3REJMMU1RZ1g0cVVNX3lPbk1zS2lrNm1ENzlqUG5vcDRnTjdMTlM0aEVNa0JLTjQ5YjF5UUlWUUZJSDBqRHhOaHgtOA?oc=5)
+
+---
 
 ### [El uso de fármacos como Ozempic se desplaza de diabetes a la obesidad en Europa, según EMA - SWI swissinfo.ch](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNGNKbWNxYzYyTU9DNmRpcEFFUXRQckFkekFHN0hwUHhGQnM1S05Qc3lYbElReDNVSnVwNUwzUFAwR1NhbzhNVzBtOTNLSmtGV1AybnlmeFA2UU9TUElWczNMMUV5V2JtR3Vpb3ZJN0lZU1FCSnMzcTlIandYcHkwcnZVaC0yeFlNQlRfdk9WMERLQ1VyZkl3TE9hS1VGNlhOSmFiRXhxalg1TEcwUGozNHRUWndjYXJHeDFxcVVSVXNMX3NicVBSdFBRYU51WEpTSl91SXR4WQ?oc=5)
 
@@ -52,6 +84,14 @@ Source: [SWI swissinfo.ch](https://news.google.com/rss/articles/CBMi1wFBVV95cUxP
 2026-11-27 <span class="news-indication-tag">diabetes</span>
 
 Source: [IM Médico](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbEZpUjJRR2VtazhkMHdxVjkxSXlzWmZncHF4OHE2SkN5QnRoajhPaDFQbm5OQ1VBZWExN3RyemdkZDJBeXZOSjJxZTc5Xy1WS0oxOF9pVmN3S004NEVGbjktLWFiZlM1c3FYR2xacmljal9KXzl2ell4TkgwYXpsQnNxSkJOem9mUWR3REVyWmgyZnROOTVlOVVQU3UwRkRRaTNrcXp0Q2ZrWTcxdzcxOFRDQkloUFMz0gGzAUFVX3lxTE9PWENjLV9KN2ItSXlHWUxMOGtJWWFWNEwzSEpBazJObkRZLWVvMlNIQ29FSHIzc0dTQzdLSFU0UWNCeURraFdJRG1mWFdFeEtkNERIdDR5b1B6MkczQnlZMUpKeXF6Q0hiS3hCaGItcjJSdXhqSUJQRTY0a1RoNE9tOS1JYXExM0dNRlBOMkhzT1VZbks4bjl0SUlBanptajM4Ym10Q3o0OEYwYW1yX3dPQTRz?oc=5)
+
+---
+
+### [Los ultraprocesados aumentan hasta un 12% el riesgo cardiovascular por cada 10% más de consumo - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbEVKOEpRUDR4cGRHLU1Ka1psQzAzMkV4Z1g2ZTNYUktmRjF0OU4tejBnb28wVHdCemVmbVFGbHpsV3EzcjBsTFJ0YnphRVdYY2tqVXQ2N3RkQjFlbzJwNkh2b2QyUlFjcTlQOU1KMXJnOXNlQk0yLU9xS0xLSkhyd0FWdU9IYmlMcXZReUhGV2l0VXVRMWlHMURqZXRGNHNXaHMwNnF3QkxZeXhhd2JCcXhpeGFENXhsOWhyQlhxN2xhUdIBvAFBVV95cUxPbEg4TzM2YWtCM2Vlc01pX2pmemRVRkR5U2JQcktXQVlYMzFmXzd5UzBfalJXdEdJZXN0eXdCSEVjck0yTFZ5UXRYVW5vQ3ExMzJBTTJ6RVdPc3ZsTkFUNER2c2lQODBHZWFHWXFhbDBlS2Y3VHRTcGNjQ01kc2xCWnpxX1dCek44bVh3c2FjNkJ4RFdLMW4yWV9xOXJQRE1GMms4WHphU0xaR3ZTNFlLRUJMRXlqZmNtUFJiRA?oc=5)
+
+2026-11-27 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesidad</span>
+
+Source: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbEVKOEpRUDR4cGRHLU1Ka1psQzAzMkV4Z1g2ZTNYUktmRjF0OU4tejBnb28wVHdCemVmbVFGbHpsV3EzcjBsTFJ0YnphRVdYY2tqVXQ2N3RkQjFlbzJwNkh2b2QyUlFjcTlQOU1KMXJnOXNlQk0yLU9xS0xLSkhyd0FWdU9IYmlMcXZReUhGV2l0VXVRMWlHMURqZXRGNHNXaHMwNnF3QkxZeXhhd2JCcXhpeGFENXhsOWhyQlhxN2xhUdIBvAFBVV95cUxPbEg4TzM2YWtCM2Vlc01pX2pmemRVRkR5U2JQcktXQVlYMzFmXzd5UzBfalJXdEdJZXN0eXdCSEVjck0yTFZ5UXRYVW5vQ3ExMzJBTTJ6RVdPc3ZsTkFUNER2c2lQODBHZWFHWXFhbDBlS2Y3VHRTcGNjQ01kc2xCWnpxX1dCek44bVh3c2FjNkJ4RFdLMW4yWV9xOXJQRE1GMms4WHphU0xaR3ZTNFlLRUJMRXlqZmNtUFJiRA?oc=5)
 
 ---
 
@@ -175,11 +215,11 @@ Source: [Midi Libre](https://news.google.com/rss/articles/CBMikwJBVV95cUxOVWZqOV
 
 ---
 
-### [Diabetes und Luftverschmutzung: Neue Studie zeigt Zusammenhang mit schlechteren Stoffwechselwerten - idw – Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0NWI1bEp6VGVBYXVDWm50Wm9lQjMxYUtFYVBwWmJBLWNLM2hQSUVqdS15OE5kWld4TFF6X0NSSVpkX3pnS1VmT3RhUQ?oc=5)
+### [Diabetes und Luftverschmutzung: Neue Studie zeigt Zusammenhang mit schlechteren Stoffwechselwerten - idw - Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0NWI1bEp6VGVBYXVDWm50Wm9lQjMxYUtFYVBwWmJBLWNLM2hQSUVqdS15OE5kWld4TFF6X0NSSVpkX3pnS1VmT3RhUQ?oc=5)
 
 2026-11-24 <span class="news-indication-tag">diabetes</span>
 
-Source: [idw – Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0NWI1bEp6VGVBYXVDWm50Wm9lQjMxYUtFYVBwWmJBLWNLM2hQSUVqdS15OE5kWld4TFF6X0NSSVpkX3pnS1VmT3RhUQ?oc=5)
+Source: [idw - Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0NWI1bEp6VGVBYXVDWm50Wm9lQjMxYUtFYVBwWmJBLWNLM2hQSUVqdS15OE5kWld4TFF6X0NSSVpkX3pnS1VmT3RhUQ?oc=5)
 
 ---
 
@@ -260,6 +300,14 @@ Source: [ladepeche.fr](https://news.google.com/rss/articles/CBMijwJBVV95cUxOWE9t
 2026-11-23 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">diabetes</span>
 
 Source: [aponet.de](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWjNPdzJCSTM1VmJhNlB3SloxM0lBNnpnNGo3amlpMkxRbERMTGVGbS1SeDlrVzlUbk5UMFhaMWlVZGdnUTdwMHVld1Z0YkhDcjZVOE9vOFFhMWg4QUdIcHVwb2F6V3BMUlNUR1Z4eUtieGxZQVdRUUJpaXg4MzYzNzBvSUp2LWtzOW9QS1p5RzlkdV85ZFc2eHp6UEhXc2x6RHBqZ1EwUW5OTERld0cySmdnaXJoZHUydlNxdlpEZw?oc=5)
+
+---
+
+### [« Personne n’avait fait le lien » : elle meurt d’un cancer du pancréas deux heures après le diagnostic - Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeHk1NGxqbUR0NHAwYmdsWFIwVk51U0k5ZWpZWDB4R2RscE9xbEs0dWJuZ3oyRlFZR1NNYmh4bTNIR1g0RF9IVDZNWHZNTkFxY0xLUDhqbUZPYS1JRlpTRDVhRkJaMDJCWTVzXzFCMlo3cnhpUUZhZ1M4U3dnQnRMZDljeWI2OWx6RDlqbnZUWUpGSWRNdHpqOVFSSmVzWkt1NnFCcW95bFRxUk84RGRhVjl5cEUwYnVnM0UtV1ZFSHFseHRkMWI2YlZNeUlkU3ZuX1NEZkJXZkNXcEpXSmkwZ1gtbGd5STBSd1hJ?oc=5)
+
+2026-11-23 <span class="news-indication-tag">diabète</span> <span class="news-indication-tag">cancer</span>
+
+Source: [Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeHk1NGxqbUR0NHAwYmdsWFIwVk51U0k5ZWpZWDB4R2RscE9xbEs0dWJuZ3oyRlFZR1NNYmh4bTNIR1g0RF9IVDZNWHZNTkFxY0xLUDhqbUZPYS1JRlpTRDVhRkJaMDJCWTVzXzFCMlo3cnhpUUZhZ1M4U3dnQnRMZDljeWI2OWx6RDlqbnZUWUpGSWRNdHpqOVFSSmVzWkt1NnFCcW95bFRxUk84RGRhVjl5cEUwYnVnM0UtV1ZFSHFseHRkMWI2YlZNeUlkU3ZuX1NEZkJXZkNXcEpXSmkwZ1gtbGd5STBSd1hJ?oc=5)
 
 ---
 
@@ -2572,14 +2620,6 @@ Source: [Medical Tribune](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ
 2026-10-29 <span class="news-indication-tag">diabetes</span>
 
 Source: [iSanidad](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSzFUNnN3NVFZM2ltdWhvcDRUY3dfODV2NUJsVjJ2eXFPZHYzSTJFR3N3aExHYXBUTi1MLWlxcEJxQ3RNeGJnZUduaTUzeUNjSllCSlY4WW9HRndOYmNzTHE4WnNUckloc05WNUlFNUQwVl9BOU5TWW03ZmRidWEyTGxzQkE5UVQ1bWtkaE5OV1N3NUQwbnRNSjRzVlNqWjZoVXE2bU9ZYjB4a19VTFJWR2pmRTYxczQ4dFB2bHo4NlYwUFEydEotTDZ0eVBvN19PTnE0?oc=5)
-
----
-
-### [Adipositas und Typ-1-Diabetes: Operation schlägt Medikamente bei Gewichtsverlust](https://news.google.com/rss/articles/CBMioAFBVV95cUxNemZEV013VkdyRmg1SDBnVHNZdHlaOVFSU0dPNDRQMHJhWjVBNXRRY3BiMk5ZejFZM0VpM2VhdXRzQ3ZtdGxzTlBFZXFCVkJRR2F0Z003dDdtUTZNOEMxOU9fQTc2UDNZTDlfQzJPeWREcGM5eG8xS0xTejFLblpBRTk2eTVZcmJKUlBWZmtQTDdTa2FuQmhBbE0tdm5VVmNE?oc=5)
-
-2026-10-29 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">Adipositas</span>
-
-Source: [AerzteZeitung.de](https://news.google.com/rss/articles/CBMioAFBVV95cUxNemZEV013VkdyRmg1SDBnVHNZdHlaOVFSU0dPNDRQMHJhWjVBNXRRY3BiMk5ZejFZM0VpM2VhdXRzQ3ZtdGxzTlBFZXFCVkJRR2F0Z003dDdtUTZNOEMxOU9fQTc2UDNZTDlfQzJPeWREcGM5eG8xS0xTejFLblpBRTk2eTVZcmJKUlBWZmtQTDdTa2FuQmhBbE0tdm5VVmNE?oc=5)
 
 ---
 

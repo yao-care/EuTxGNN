@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Naltrexone?">
-<strong>Naltrexone</strong> currently has <strong>157 news articles</strong>, with 0 predicted indications.
+<strong>Naltrexone</strong> currently has <strong>161 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ This page combines the AI-predicted indications for Naltrexone with the latest h
 <p><a href="{{ '/drugs/naltrexone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (157)
+## Related News (161)
+
+### [Farmaci anti-obesità e mammografia, perdere peso rischia di far raddoppiare i richiami per controlli al seno - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMirwFBVV95cUxNN2dsNFRvSU5UZW4weW12YUlJZ05udHlIRGMxLU5IZnA0TTVpWEpraWRMeEd3Uk1zQmR2OEdPV2luUXl1UVIxalRuN1cxbmNqWXgzU0FBTzNoZ2hFYV9kV0w5dkIzTkNnRXZIS2lmcDJMSmExZ1dpd1QyaDJDRjlIbVRCT1hmR2JjTy02SmQ2VHVCNGhkVTl1dm9kcFNKTzhjdEYzNWZhMzFmeVliMGFZ?oc=5)
+
+2026-11-28 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">obesità</span>
+
+Source: [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMirwFBVV95cUxNN2dsNFRvSU5UZW4weW12YUlJZ05udHlIRGMxLU5IZnA0TTVpWEpraWRMeEd3Uk1zQmR2OEdPV2luUXl1UVIxalRuN1cxbmNqWXgzU0FBTzNoZ2hFYV9kV0w5dkIzTkNnRXZIS2lmcDJMSmExZ1dpd1QyaDJDRjlIbVRCT1hmR2JjTy02SmQ2VHVCNGhkVTl1dm9kcFNKTzhjdEYzNWZhMzFmeVliMGFZ?oc=5)
+
+---
 
 ### [La mayoría de las personas con obesidad se culpa por no perder peso - El Correo](https://news.google.com/rss/articles/CBMipwFBVV95cUxQN05oM2VWZmtXSmtSVkdJYkpRU3JteEgxS0JMOS1zdWtZenZOU1RsODBjcmNvQ1NzVjZaejQ5T3dGQjl3NHc2V0J4WTNVYml4ODVFcHQzUFZXZzd1Rk9RS0Z5ZjhvcHRNUWtrWG1LNGo2NVFiRy10cUxJVWhnM1JWNmc1ZEd5a3BQMjU4Z0lqaVlaRHp5NEdjVWk0Vi0tZlo3UFlLXzBrRdIBrAFBVV95cUxQREpSTXozcVU2b1M0ZkUtVnAxa1dqaHcxQkRnU1ZrcmI2S2x1Q0FxVGhYZzR6TDRPMGlVdDRZa0hFbFEzczhpOHMtLTFPRV9hTGx3bWJYRUg2WXczQUxNdzRVQVlwZEQ0SGlCcFFXSllmNmJVekdRT2pNNWtkZmdaUFZ2ZWhHTGw1UmdVZUFtVnIxMFpQbmlBRWt2VFRSNXBVM1pDNjJIcjljTTZG?oc=5)
 
 2026-11-27 <span class="news-indication-tag">obesidad</span>
 
 Source: [El Correo](https://news.google.com/rss/articles/CBMipwFBVV95cUxQN05oM2VWZmtXSmtSVkdJYkpRU3JteEgxS0JMOS1zdWtZenZOU1RsODBjcmNvQ1NzVjZaejQ5T3dGQjl3NHc2V0J4WTNVYml4ODVFcHQzUFZXZzd1Rk9RS0Z5ZjhvcHRNUWtrWG1LNGo2NVFiRy10cUxJVWhnM1JWNmc1ZEd5a3BQMjU4Z0lqaVlaRHp5NEdjVWk0Vi0tZlo3UFlLXzBrRdIBrAFBVV95cUxQREpSTXozcVU2b1M0ZkUtVnAxa1dqaHcxQkRnU1ZrcmI2S2x1Q0FxVGhYZzR6TDRPMGlVdDRZa0hFbFEzczhpOHMtLTFPRV9hTGx3bWJYRUg2WXczQUxNdzRVQVlwZEQ0SGlCcFFXSllmNmJVekdRT2pNNWtkZmdaUFZ2ZWhHTGw1UmdVZUFtVnIxMFpQbmlBRWt2VFRSNXBVM1pDNjJIcjljTTZG?oc=5)
+
+---
+
+### [Isère. Une femme pense acheter du Wegovy sur internet pour maigrir, elle termine à l'hôpital - Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMixwFBVV95cUxPOXVpNHBEanJGQ1JSY0swMmw5b3NUczloNDdiWHVCVGJjYkxrRkdDcFpRQTE0aFo2ZXhIRDZPQ2VBWHNMWldaOC1OaXpVNDgyRUdqNE4yNWNPbXpvZGlkWFF1MXV6aEx0dG94QUhmczdIRG9RSEpNU2FRLTNJVTVOcUVqckRrazVHZF9QTlhDY0JrSVpZeWVFOUczTDhrUmRkcVVkR1VZX3pmQzlqUkU1SnA1RHkwdU4tQ2RnZmZRbFNBaGkxMUdn?oc=5)
+
+2026-11-27 <span class="news-drug-tag">Semaglutide</span> <span class="news-drug-tag">Tirzepatide</span> <span class="news-indication-tag">obésité</span>
+
+Source: [Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMixwFBVV95cUxPOXVpNHBEanJGQ1JSY0swMmw5b3NUczloNDdiWHVCVGJjYkxrRkdDcFpRQTE0aFo2ZXhIRDZPQ2VBWHNMWldaOC1OaXpVNDgyRUdqNE4yNWNPbXpvZGlkWFF1MXV6aEx0dG94QUhmczdIRG9RSEpNU2FRLTNJVTVOcUVqckRrazVHZF9QTlhDY0JrSVpZeWVFOUczTDhrUmRkcVVkR1VZX3pmQzlqUkU1SnA1RHkwdU4tQ2RnZmZRbFNBaGkxMUdn?oc=5)
 
 ---
 
@@ -61,6 +77,14 @@ Source: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX21yd1
 2026-11-27 <span class="news-indication-tag">obesidad</span>
 
 Source: [Salud a Diario](https://news.google.com/rss/articles/CBMipwJBVV95cUxOQlZvbDB2bGFMYjB0WHBrdTFOcXZsZGJzSTlqVmZZVEZmX05IZHAwWmxmWEdVcFRscGdjd2l5cGF2N0JQWTE0Sk5CbWl2cGI1VXFQeFNUdllvMWVsWmlEQnh1aV9CbDJHdkw1N01HOUpadS1RYWtELXd6djU4Z1Q3aEFYeUF0TDhxcHZyLW1tSUFXS2ctcGtrUDVXN1htemxoOG1XcWY2TVZQdHZna1U4VUsyVW9wNzJXQnZMaTQtV2RfQ0piTFFjSTJ4ZWpiV3FJYk5tbFZXc3FKclNIazRRMFJDNldwY29ETi16dTloeklLOXVKTzhPWlNNOEhHZzBRLU9jdG5DWGtJNXV3VU1IVi1GdGh6RlJxSXJoRTZhajJLOTBpWV9r?oc=5)
+
+---
+
+### [Los ultraprocesados aumentan hasta un 12% el riesgo cardiovascular por cada 10% más de consumo - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbEVKOEpRUDR4cGRHLU1Ka1psQzAzMkV4Z1g2ZTNYUktmRjF0OU4tejBnb28wVHdCemVmbVFGbHpsV3EzcjBsTFJ0YnphRVdYY2tqVXQ2N3RkQjFlbzJwNkh2b2QyUlFjcTlQOU1KMXJnOXNlQk0yLU9xS0xLSkhyd0FWdU9IYmlMcXZReUhGV2l0VXVRMWlHMURqZXRGNHNXaHMwNnF3QkxZeXhhd2JCcXhpeGFENXhsOWhyQlhxN2xhUdIBvAFBVV95cUxPbEg4TzM2YWtCM2Vlc01pX2pmemRVRkR5U2JQcktXQVlYMzFmXzd5UzBfalJXdEdJZXN0eXdCSEVjck0yTFZ5UXRYVW5vQ3ExMzJBTTJ6RVdPc3ZsTkFUNER2c2lQODBHZWFHWXFhbDBlS2Y3VHRTcGNjQ01kc2xCWnpxX1dCek44bVh3c2FjNkJ4RFdLMW4yWV9xOXJQRE1GMms4WHphU0xaR3ZTNFlLRUJMRXlqZmNtUFJiRA?oc=5)
+
+2026-11-27 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesidad</span>
+
+Source: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbEVKOEpRUDR4cGRHLU1Ka1psQzAzMkV4Z1g2ZTNYUktmRjF0OU4tejBnb28wVHdCemVmbVFGbHpsV3EzcjBsTFJ0YnphRVdYY2tqVXQ2N3RkQjFlbzJwNkh2b2QyUlFjcTlQOU1KMXJnOXNlQk0yLU9xS0xLSkhyd0FWdU9IYmlMcXZReUhGV2l0VXVRMWlHMURqZXRGNHNXaHMwNnF3QkxZeXhhd2JCcXhpeGFENXhsOWhyQlhxN2xhUdIBvAFBVV95cUxPbEg4TzM2YWtCM2Vlc01pX2pmemRVRkR5U2JQcktXQVlYMzFmXzd5UzBfalJXdEdJZXN0eXdCSEVjck0yTFZ5UXRYVW5vQ3ExMzJBTTJ6RVdPc3ZsTkFUNER2c2lQODBHZWFHWXFhbDBlS2Y3VHRTcGNjQ01kc2xCWnpxX1dCek44bVh3c2FjNkJ4RFdLMW4yWV9xOXJQRE1GMms4WHphU0xaR3ZTNFlLRUJMRXlqZmNtUFJiRA?oc=5)
 
 ---
 
@@ -152,6 +176,14 @@ Source: [ANSA](https://news.google.com/rss/articles/CBMilwJBVV95cUxOYU82LTQwMUF2
 
 ---
 
+### [Perché i giovani italiani rischiano di invecchiare prima e peggio dei loro genitori](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMHFrREU4YzY2YnRmRTFDSWFXWGF5dmxnVC1kdVN4bkRoSTgweXkwaUxxblpZVnM4bXE0U0lJRFAxVU9SS0drY04tRTMyZWhIWW9WMFlUZi1HMF9jNGE0X3R0MjVmMHMzZ0RjM1RkNFFtV0VWZWhiWlpDWW51OHRpNTlBNVE4T3c4cXE5UExWNTA?oc=5)
+
+2026-11-25 <span class="news-indication-tag">obesità</span>
+
+Source: [Open](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMHFrREU4YzY2YnRmRTFDSWFXWGF5dmxnVC1kdVN4bkRoSTgweXkwaUxxblpZVnM4bXE0U0lJRFAxVU9SS0drY04tRTMyZWhIWW9WMFlUZi1HMF9jNGE0X3R0MjVmMHMzZ0RjM1RkNFFtV0VWZWhiWlpDWW51OHRpNTlBNVE4T3c4cXE5UExWNTA?oc=5)
+
+---
+
 ### [I nati dopo il 2000 rischiano di invecchiare prima. I motivi](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeDNXaGltYjFpX3ludnNhYk1Nei14U2xNZGNxM1F1aDBsTVIwLW4tUXlBVFNWWHhNNWt1LV9wMkJoSExvVGlVUmdqVE5JNkJLQVJSY3JqUXZLN1J3OFZubXdsTG92d1VsREgxelVoSmtfQ2NNN25ZNHdNcXV3OGRiSk5EcnVXSGlzMkF30gGQAUFVX3lxTE1WOWhPOXZTTUVYTHFkYVhPVHRxNTBjOUtsc1RqY19IQzZtN3lfbzdrRmh3ajhQVC1LS0ZVNDF1Z3diVFMwSlRrb3ZlY014Uy1ibllLZVVQWlhjMXR6MjNBZE5WajEzejdXbVVYUDhHMlh0bHpTalNFSXBGaEFIalg4MFdwVlJJOWtGX1J6V0pSMw?oc=5)
 
 2026-11-25 <span class="news-indication-tag">obesità</span>
@@ -173,6 +205,14 @@ Source: [MARCA](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZGVGVXFFbHE
 2026-11-24 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">obesity</span>
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMingFBVV95cUxQY0RvbGdOWllUQkJGV2Y2X0pGaHhLU0xUVGkzR2NLY3NObDhlbWZoUnJlWk9jQ000S2xmdUhpUmRHWkZYS0EtYXVrenhpOGNKX1NSMUdJRUdqZDFVOWo1SEp5SUVWNGxDSENwMktyZU55Wkp2S2VVUzhqRXVJVGg1ZURMQk93U3BnTTZIazI2VFVSZ0ZqRUIzTlVUR3VrUQ?oc=5)
+
+---
+
+### [Medikament statt Maske: Neue Ansätze bei Schlafapnoe - Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMiggFBVV95cUxPQldKbjNKZ0g0QTNkWU9KQXUxb2RBX0Jvd19ITTF6NmtwNDlBRWtaanFGUVMyNUJjMUZJRl8xemp3SVVhU25fVWgtQS1ZUTNaVmRzVXMwLUxrUy0wcGRhYW5KMUdDb3dkWVE2cTBEbzI2TE5rVDJodUxMOXBGSWZaMVhn?oc=5)
+
+2026-11-24 <span class="news-indication-tag">Adipositas</span>
+
+Source: [Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMiggFBVV95cUxPQldKbjNKZ0g0QTNkWU9KQXUxb2RBX0Jvd19ITTF6NmtwNDlBRWtaanFGUVMyNUJjMUZJRl8xemp3SVVhU25fVWgtQS1ZUTNaVmRzVXMwLUxrUy0wcGRhYW5KMUdDb3dkWVE2cTBEbzI2TE5rVDJodUxMOXBGSWZaMVhn?oc=5)
 
 ---
 
@@ -242,7 +282,7 @@ Source: [BFM](https://news.google.com/rss/articles/CBMi6gJBVV95cUxPSFhOd1l2eDI5b
 
 ### [GLP-1 weight-loss drugs could change far more than waistlines, study suggests](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc3pZdy1WRUc4b2Ric2llc25LOUZQeFljZmQ5TzY2Q2I2WUJHcFJ6b01iZG0wbXliZldWZC1PMVdHbVoyQ095VktPR0pQaGNiZGxBRWE0M1pOdEFHOVAtRklFRXdnV3FBUTZCRGl3X25EYXQ1SXhfekp3QjlmeTdoM1hvcmRWMXliRVFXblpxRTR0UXctQmdTMDluOFZpeEVIVEQ0WjczMTdmZ0dtUmJsbVFJQjZPQzd2VXVGM1J3cFBKQQ?oc=5)
 
-2026-11-23 <span class="news-indication-tag">obesity</span> <span class="news-drug-tag">Tirzepatide</span>
+2026-11-23 <span class="news-indication-tag">obesity</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc3pZdy1WRUc4b2Ric2llc25LOUZQeFljZmQ5TzY2Q2I2WUJHcFJ6b01iZG0wbXliZldWZC1PMVdHbVoyQ095VktPR0pQaGNiZGxBRWE0M1pOdEFHOVAtRklFRXdnV3FBUTZCRGl3X25EYXQ1SXhfekp3QjlmeTdoM1hvcmRWMXliRVFXblpxRTR0UXctQmdTMDluOFZpeEVIVEQ0WjczMTdmZ0dtUmJsbVFJQjZPQzd2VXVGM1J3cFBKQQ?oc=5)
 
@@ -1277,14 +1317,6 @@ Source: [My-personaltrainer](https://news.google.com/rss/articles/CBMi5wFBVV95cU
 2026-10-30 <span class="news-indication-tag">obesity</span>
 
 Source: [The Guardian](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTzZyRnJTdTc5dURoeE5PUVEzSXA1NXN3WkRZRlZFT3ZqZzZuc1ctOXEtQnNvd0dUZmw1dEtuN2Fjc0NQZVQ4Qmxsc0pLV283ZW5BOTg2eEhoa0JxRlJiWXZiSVNrdVJpYU5HQzFhcXZ3MGloc2UzSmgzanRJaU1RUjR5MlFVbG1xSkktM01BMm10UWNS?oc=5)
-
----
-
-### [Adipositas und Typ-1-Diabetes: Operation schlägt Medikamente bei Gewichtsverlust](https://news.google.com/rss/articles/CBMioAFBVV95cUxNemZEV013VkdyRmg1SDBnVHNZdHlaOVFSU0dPNDRQMHJhWjVBNXRRY3BiMk5ZejFZM0VpM2VhdXRzQ3ZtdGxzTlBFZXFCVkJRR2F0Z003dDdtUTZNOEMxOU9fQTc2UDNZTDlfQzJPeWREcGM5eG8xS0xTejFLblpBRTk2eTVZcmJKUlBWZmtQTDdTa2FuQmhBbE0tdm5VVmNE?oc=5)
-
-2026-10-29 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">Adipositas</span>
-
-Source: [AerzteZeitung.de](https://news.google.com/rss/articles/CBMioAFBVV95cUxNemZEV013VkdyRmg1SDBnVHNZdHlaOVFSU0dPNDRQMHJhWjVBNXRRY3BiMk5ZejFZM0VpM2VhdXRzQ3ZtdGxzTlBFZXFCVkJRR2F0Z003dDdtUTZNOEMxOU9fQTc2UDNZTDlfQzJPeWREcGM5eG8xS0xTejFLblpBRTk2eTVZcmJKUlBWZmtQTDdTa2FuQmhBbE0tdm5VVmNE?oc=5)
 
 ---
 

@@ -36,11 +36,27 @@ This page combines the AI-predicted indications for Vortioxetine with the latest
 
 ## Related News (48)
 
+### [Relacionan los efectos de un fármaco contra el VIH en la microbiota intestinal con la depresión - Fundación Descubre](https://news.google.com/rss/articles/CBMizwFBVV95cUxQY3ZuN2xOdFlkM1djWEdnQ2VVTzRtNjU2b3hXN242NWZzc0NhbzM3TmRncEFUYWllWnA2XzhYdmR3TUZxYTRDZTdDWm81V3lremN3YmppMHRrdlhCM09LcUoxVHVHQTNFUUJoYWtEcDJWNWVaYV9XSm5nM21LbnRJeXNBUHFqZnRYWjRBeDQ3a1l0US11bmpXa093bkJfcVhYWTV4V2gwZTNoOXVmMGZtRnN2R1dzdV8tU1lNUXNuVUdMTnREWEhiR2xGN2ZVMDg?oc=5)
+
+2026-11-28 <span class="news-indication-tag">depresión</span>
+
+Source: [Fundación Descubre](https://news.google.com/rss/articles/CBMizwFBVV95cUxQY3ZuN2xOdFlkM1djWEdnQ2VVTzRtNjU2b3hXN242NWZzc0NhbzM3TmRncEFUYWllWnA2XzhYdmR3TUZxYTRDZTdDWm81V3lremN3YmppMHRrdlhCM09LcUoxVHVHQTNFUUJoYWtEcDJWNWVaYV9XSm5nM21LbnRJeXNBUHFqZnRYWjRBeDQ3a1l0US11bmpXa093bkJfcVhYWTV4V2gwZTNoOXVmMGZtRnN2R1dzdV8tU1lNUXNuVUdMTnREWEhiR2xGN2ZVMDg?oc=5)
+
+---
+
+### [IQS abre una nueva vía para llevar terapias contra la depresión al cerebro - The New Barcelona Post](https://news.google.com/rss/articles/CBMinAFBVV95cUxOR1l0Yko5X3hYY0Y5Xy1qWEJ4VHBvNGVmYUVtRkozblRrSG5lWWpWdGR3eFRSRnltcF9UeWg4cTUzcDNDcERGWXRxd2Q2LVpTQWpSby1hZHQ3Nk5GeGRwWW9DdTdKVDB5N2NKUXJlaU5hd3dnQWxoQTh6aEVrcC1zeDRfV2M5S0psODlidDFMNlJNRGV5dGwybm9qSnc?oc=5)
+
+2026-11-28 <span class="news-indication-tag">depresión</span>
+
+Source: [The New Barcelona Post](https://news.google.com/rss/articles/CBMinAFBVV95cUxOR1l0Yko5X3hYY0Y5Xy1qWEJ4VHBvNGVmYUVtRkozblRrSG5lWWpWdGR3eFRSRnltcF9UeWg4cTUzcDNDcERGWXRxd2Q2LVpTQWpSby1hZHQ3Nk5GeGRwWW9DdTdKVDB5N2NKUXJlaU5hd3dnQWxoQTh6aEVrcC1zeDRfV2M5S0psODlidDFMNlJNRGV5dGwybm9qSnc?oc=5)
+
+---
+
 ### ["J'ai vraiment l'impression de pouvoir aller mieux" : des champignons hallucinogènes testés pour guérir dépression et addiction](https://news.google.com/rss/articles/CBMirgJBVV95cUxPVXFxUVQ3MlZrVWZveW42U0pQblV2MUVRakp0RnE0RWdRQVBGZURIYl9mN0VBbVc1TXZXdHp3WmJwMUlURlFoczNjVTZDSjR1SVlDQjRlOS05bFhLbGY2djVMekEwQ0Z0Q1hZaWpJeVRvY2dyOEc5cTAtRy01SjBRNVgwdDdocnB6QjZ6dnR0QzFBRmE3OUJHdEF6RUU0aGM1Yjd5MjdxNllZMnNxYVlJNDdXTHctNFdmbEhVMUFNbDJJTlpLUDhJTm9ScUhXbEpJQmctcFB6Q1BxcnJvbFZJRGVZVmhjOXJqUlNycC00ZDRaUTRIam1OR0hCWDlTTGw3bmVzWVFXYXVvT2x4OElpMXJLVUhfMG1wRlRfYldDTk80c2tfazZHTjI3NTVzdw?oc=5)
 
 2026-11-27 <span class="news-indication-tag">dépression</span>
 
-Source: [Franceinfo](https://news.google.com/rss/articles/CBMirgJBVV95cUxPVXFxUVQ3MlZrVWZveW42U0pQblV2MUVRakp0RnE0RWdRQVBGZURIYl9mN0VBbVc1TXZXdHp3WmJwMUlURlFoczNjVTZDSjR1SVlDQjRlOS05bFhLbGY2djVMekEwQ0Z0Q1hZaWpJeVRvY2dyOEc5cTAtRy01SjBRNVgwdDdocnB6QjZ6dnR0QzFBRmE3OUJHdEF6RUU0aGM1Yjd5MjdxNllZMnNxYVlJNDdXTHctNFdmbEhVMUFNbDJJTlpLUDhJTm9ScUhXbEpJQmctcFB6Q1BxcnJvbFZJRGVZVmhjOXJqUlNycC00ZDRaUTRIam1OR0hCWDlTTGw3bmVzWVFXYXVvT2x4OElpMXJLVUhfMG1wRlRfYldDTk80c2tfazZHTjI3NTVzdw?oc=5)
+Source: [franceinfo](https://news.google.com/rss/articles/CBMirgJBVV95cUxPVXFxUVQ3MlZrVWZveW42U0pQblV2MUVRakp0RnE0RWdRQVBGZURIYl9mN0VBbVc1TXZXdHp3WmJwMUlURlFoczNjVTZDSjR1SVlDQjRlOS05bFhLbGY2djVMekEwQ0Z0Q1hZaWpJeVRvY2dyOEc5cTAtRy01SjBRNVgwdDdocnB6QjZ6dnR0QzFBRmE3OUJHdEF6RUU0aGM1Yjd5MjdxNllZMnNxYVlJNDdXTHctNFdmbEhVMUFNbDJJTlpLUDhJTm9ScUhXbEpJQmctcFB6Q1BxcnJvbFZJRGVZVmhjOXJqUlNycC00ZDRaUTRIam1OR0hCWDlTTGw3bmVzWVFXYXVvT2x4OElpMXJLVUhfMG1wRlRfYldDTk80c2tfazZHTjI3NTVzdw?oc=5)
 
 ---
 
@@ -49,6 +65,14 @@ Source: [Franceinfo](https://news.google.com/rss/articles/CBMirgJBVV95cUxPVXFxUV
 2026-11-26 <span class="news-indication-tag">depression</span>
 
 Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUjNMeGxFdlozSUFUV2dPdE9YMU8xcm5qakVXY2ExT091OWJlb3ppRDIwSWJVNVlldUJZejhCRlRrQUxmYU5UTGtWOXQ4RElid0U5VHN5TXk3QWoxZWwwUmxGNF9SRV9nWXpjYkNmb2FTZU5qQ29YRVpEcWdWcEM2dnhNUGl2MFVCY1dfNXFXeDFWdVA2MGZjUzk3YlRGTTlPc1RoZjJScHR1eEhHbnNYa2tuQjlXMG9m?oc=5)
+
+---
+
+### [Alzheimer, scoperto collegamento tra ipotalamo e sintomi precoci - Federazione Nazionale degli Ordini dei Biologi](https://news.google.com/rss/articles/CBMimwFBVV95cUxNYlhaVmR1NUk0WVVoQzBtUnR1SGJadEpLZTlqWTNzLW1LaGVGMGlPX1VuOFV1LWZUUHc0NUhJUUpqTEtWR2hwcDJjQzd2MHBFaGNONzlCQzdsUzNUNGxpRFRkaDJDVGVicVdmVGVCN0pUZC0zWkt2NE1CMVhwaEZ1bDRjay0wOTEyM1hWWjZlbTlCbjVMLUVZZk1idw?oc=5)
+
+2026-11-26 <span class="news-indication-tag">depression</span>
+
+Source: [Federazione Nazionale degli Ordini dei Biologi](https://news.google.com/rss/articles/CBMimwFBVV95cUxNYlhaVmR1NUk0WVVoQzBtUnR1SGJadEpLZTlqWTNzLW1LaGVGMGlPX1VuOFV1LWZUUHc0NUhJUUpqTEtWR2hwcDJjQzd2MHBFaGNONzlCQzdsUzNUNGxpRFRkaDJDVGVicVdmVGVCN0pUZC0zWkt2NE1CMVhwaEZ1bDRjay0wOTEyM1hWWjZlbTlCbjVMLUVZZk1idw?oc=5)
 
 ---
 
@@ -65,14 +89,6 @@ Source: [ma-sante.news](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNXl
 2026-11-25 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">Alzheimer's</span>
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNUVuVVd6N3Q3NDNEcXAwYTNPdzluZXlENHpDYi1Sazk5M3FucUVIUG9NbGxnNXpYWlVwRWRtYU1vTUZRV2l5NXQzRVNFRTRjT0hORGlWZUtjMWEtM3FQSmZaNmpDUmloRXkteDRrSjhLeGh2dThVTGlmVkE0VE91MVZ1VDhfWkhLMkRyQ3ln?oc=5)
-
----
-
-### [The brain keeps the score: how trauma leaves molecular scars in cells](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kWllBOW1TM3FIazFnVlhqWGFjZXFiOGp3dHMtYlNlV2dONTlENmZDaERYSzhFalRUdjFROE9DTlNzZmMxSGJJbDYyUVUzc0otRnNrTVR3dmpCTE1NdWhz?oc=5)
-
-2026-11-24 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">depression</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kWllBOW1TM3FIazFnVlhqWGFjZXFiOGp3dHMtYlNlV2dONTlENmZDaERYSzhFalRUdjFROE9DTlNzZmMxSGJJbDYyUVUzc0otRnNrTVR3dmpCTE1NdWhz?oc=5)
 
 ---
 
@@ -97,14 +113,6 @@ Source: [ScienceDaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9xaTBn
 2026-11-24 <span class="news-indication-tag">depression</span>
 
 Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUW5qeTAtM3lMWGdqWEtUdnlHeGFUOFQxeTVsSFdlTXAwOHdGZTlSdmh5MGtsb3UtZ2xyVE5UVzh0T3ZUQU1LQ2o3c19PZFl3NjByVmdqcEhUOGlLbWRLM2I2Qk9sUFlvblVNSmV6YzdQcjFxLTBVWklaY0tuSkxjcWh2c2tmZzFPNWk5STM1SW9ZWmlWd1JXZjFwWXJfRDBHUGt5RDFWTy1OVHhTZk1FNDBNZ3lKSEt0YXVGSUJkRWNJdFBhV29jcHJ5UDZWQUQwb0Fmc29rOF9Pb3FB?oc=5)
-
----
-
-### [Mehr Menschen fürchten sich vor Krebs, Demenz und Unfall - Yahoo Nachrichten](https://news.google.com/rss/articles/CBMikgFBVV95cUxQVFJFcUdlTExRVXdBMjFOV3p2dnRuLXBCTVdTMTBVWDNQQ2lXZUpaYkhLQl9EeGdWSVhtSFVnYlR2MFZvZGY1WE9pZzlQM1Q5aEs1Yzd3aGdjQ0g1V01fUklHM01STlFKQmFqMVR2QmlLdE9zTVJfSTRQU09SRE45UGtnMWxTSEkwRExpSXRmMXhVdw?oc=5)
-
-2026-11-23 <span class="news-indication-tag">Krebs</span> <span class="news-indication-tag">depression</span>
-
-Source: [Yahoo Nachrichten](https://news.google.com/rss/articles/CBMikgFBVV95cUxQVFJFcUdlTExRVXdBMjFOV3p2dnRuLXBCTVdTMTBVWDNQQ2lXZUpaYkhLQl9EeGdWSVhtSFVnYlR2MFZvZGY1WE9pZzlQM1Q5aEs1Yzd3aGdjQ0g1V01fUklHM01STlFKQmFqMVR2QmlLdE9zTVJfSTRQU09SRE45UGtnMWxTSEkwRExpSXRmMXhVdw?oc=5)
 
 ---
 
@@ -409,14 +417,6 @@ Source: [Redacción médica](https://news.google.com/rss/articles/CBMi6wFBVV95cU
 2026-10-30 <span class="news-indication-tag">depression</span>
 
 Source: [Mondosanità](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRVc0V0htdlBVdjU4cUFzSFA3VzZySmswd01qZ01kMEhFR2xzRVMzbjkzZ1ZGOVdObDVYZGVPZlpyZlF5b3U3SjVLcUtGU1pXeFkwcEFyQ1paUHl5dlI2cUpZRmNSc0c3ZkREZnRtbklEUGxFVHRKNHhaNnZEbFBhQ2hMRGhKUGpEWjZYRjlFYVdicnBvR0NMSndjSlVEb1JtVnNVNzBqUVRZZHVlRlYyb2tjQzRQcHZteC1ya29JOXozcllieFFKUkx1T3dyTnlxU0JhR3hlMzVDR1U?oc=5)
-
----
-
-### [Depression: Ein Präparat mit Lavendelöl überrascht im Vergleich zu Sertralin](https://news.google.com/rss/articles/CBMiswFBVV95cUxPV091TnFPVnlFWVZDTS1wWTBiVGxsYmVlNXBNR3pycUJHem1BZ0FuQU1IRDdVMV8wZjdhZE1PMmFaS1F4cVJCVnA1QkVhZHpmWVo0MWdpLUN2RkFWUmhReDRLNnlUQi1kZjIxSmZUNHdoRmJ4TFRtVVFIdmhFVjZnVUFRTjVRaVk4MnNkMjVIVFRSWWo5YW5XbUlrWkFMZngyMEZJN0N6bEFXOG01N0I4LTI2RQ?oc=5)
-
-2026-10-29 <span class="news-indication-tag">depression</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiswFBVV95cUxPV091TnFPVnlFWVZDTS1wWTBiVGxsYmVlNXBNR3pycUJHem1BZ0FuQU1IRDdVMV8wZjdhZE1PMmFaS1F4cVJCVnA1QkVhZHpmWVo0MWdpLUN2RkFWUmhReDRLNnlUQi1kZjIxSmZUNHdoRmJ4TFRtVVFIdmhFVjZnVUFRTjVRaVk4MnNkMjVIVFRSWWo5YW5XbUlrWkFMZngyMEZJN0N6bEFXOG01N0I4LTI2RQ?oc=5)
 
 ---
 

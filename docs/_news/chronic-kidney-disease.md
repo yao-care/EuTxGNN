@@ -3,7 +3,7 @@ layout: default
 title: "enfermedad renal crónica (chronic kidney disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about enfermedad renal crónica (chronic kidney disease). 21 articles, 1 related drugs."
+description: "Health news about enfermedad renal crónica (chronic kidney disease). 22 articles, 1 related drugs."
 permalink: /news/chronic-kidney-disease/
 last_modified_at: 2026-11-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about enfermedad renal crónica (chronic kidney disease)?">
-<strong>enfermedad renal crónica (chronic kidney disease)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
+<strong>enfermedad renal crónica (chronic kidney disease)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “enfermedad renal crón
 </ul>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [Salud renal, cardiovascular y metabólica van de la mano: claves del mayor estudio sobre enfermedad renal crónica en España - La Vanguardia](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUjZXSEtJWXhOdVQwQk1GY3hYZGFvZnRCS08xb0VaVmFFeEg0bnBlRTlfRHZtbWtuOG53WUIwMFpfTzk4RFhxUlllUUh0d2ZCVlhUMy1xYlZ3Qk44U2RMRWRzWEpvQW5FOXhNUzZHSEtTRV91OGR6aE9uU0MxQVJmZEh5Q18wNG95eDBRTEZObklkbERqVDRkbzBLVERVZXZSSkdhRk5mZTlRZlpwSTJLbVRveHUyS1lpRzRXekh0N1J1YnRna3ZISkdYNkNnWHkyQkxiMHJaM1ZNRnFPQkx0dnFidFhEenZ4Rkp3S2xXNNIB9AFBVV95cUxNY05vYXVVVjc4ZjAtOU9nTkcwUTlTVF9NTGZjV0w2RFc0dlB3M0NOdzdFYVNEYXV1RkxVOEpjQUxNVHMxcXFJMmctXzN6cmtWZTZHbGhhUUFRbE11OUwyZzM5MGZWWnJ4ZFFLenNpRkdseTRpN0dzWTN4T2wxOHBJcW5PWEFlTU5YYjlEY0FCS3RWcTVTRGZrOVB3YkQyd3VWUmZuS2F6VzVqR3Y4V0I5SGdvd0ZFOVhockFNSGNLczhNNkhmYm9nNHdjb2F0bnQ0NUh5dWRJRzV6ZzFjQ1hoX00ybGs0TExvbDB0aGZnMDNqTi1F?oc=5)
+
+2026-11-28
+
+Source: [La Vanguardia](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUjZXSEtJWXhOdVQwQk1GY3hYZGFvZnRCS08xb0VaVmFFeEg0bnBlRTlfRHZtbWtuOG53WUIwMFpfTzk4RFhxUlllUUh0d2ZCVlhUMy1xYlZ3Qk44U2RMRWRzWEpvQW5FOXhNUzZHSEtTRV91OGR6aE9uU0MxQVJmZEh5Q18wNG95eDBRTEZObklkbERqVDRkbzBLVERVZXZSSkdhRk5mZTlRZlpwSTJLbVRveHUyS1lpRzRXekh0N1J1YnRna3ZISkdYNkNnWHkyQkxiMHJaM1ZNRnFPQkx0dnFidFhEenZ4Rkp3S2xXNNIB9AFBVV95cUxNY05vYXVVVjc4ZjAtOU9nTkcwUTlTVF9NTGZjV0w2RFc0dlB3M0NOdzdFYVNEYXV1RkxVOEpjQUxNVHMxcXFJMmctXzN6cmtWZTZHbGhhUUFRbE11OUwyZzM5MGZWWnJ4ZFFLenNpRkdseTRpN0dzWTN4T2wxOHBJcW5PWEFlTU5YYjlEY0FCS3RWcTVTRGZrOVB3YkQyd3VWUmZuS2F6VzVqR3Y4V0I5SGdvd0ZFOVhockFNSGNLczhNNkhmYm9nNHdjb2F0bnQ0NUh5dWRJRzV6ZzFjQ1hoX00ybGs0TExvbDB0aGZnMDNqTi1F?oc=5)
+
+---
 
 ### [Foamy urine or puffy eyes after waking up? When these everyday changes could be a warning sign that your kidneys need attention, doctors explain - The Times of India](https://news.google.com/rss/articles/CBMitAJBVV95cUxNLUp0aWNXRzhOMXY5eElqbkZZeU5jeExld0ExNGo0RDFBWHlKQUNNdk5JdjA2d1dGRmY3cUJsZUwzRk9WM1Rxd2FSOGJybUlVRWJtTGZQRVF6U2RVdWFKcXRpSTZmMy00RGFnUnd1ZlJsMk1iaWR3TjhhbDB0b0VLZDJteTkyZGNhbFIzZVdWOVgwdEpDbFpnMk13TGdsbFBQRE9KOFQ3eFBTc2RSWXk0a3plOGpzT0FaQ2NwUmNUVkhlMURabXVEUkZrNVVmUklKNG9KbXBmdVRtdFdlWlBFZmJGaUFkaUc0eGpzajZGVmRRRFpELV9UOFNjeUV6N2FjRG9IUW9jMHZxTnlWZjhrT0lTZEhJdHJNNEVTQV9LNm1oTEJYRWxjSlEzcE4tdUZrSnlvNtIBvAJBVV95cUxQR0MxZU5WZjV4LVVsdU52eTZueWM3ZlJwYmRaT2JPTkpyNlM3VnhwSlMzeDYxNXAxMjgxbU05S2RTMFVzTDhwTjkzSThqcHNSLUtCWTBmR0MwcUFaeEhRRVJZdy1udDZaVGs5SjJYM1VBSDlVbFU1ZUk5UDBYQlJvYzRNZFA0VzVkUV91aFB6LWtFT21xOVp5TnpEVWw5TTdPRjNIQUR3M2Uxd0xac2EwLVhFLXk4OHVpeEFTZTdQdDQyVHFjOTBLWTJXN1E4SnZLMnJ1eHJLRGNNTVFtUUxmcW0ycEJtaWhZUDRhWEo2TlJlNzhwdmwxTHNoNzlGTzFEYWtxNl9tWFhmZVJxY1R1TFpfNm5KcFlYWnFhNjZHS0FaQ05QRi1hbFFZTUk2c294NEhORjRrbmZMb3JF?oc=5)
 
