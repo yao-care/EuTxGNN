@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Prasugrel?">
-<strong>Prasugrel</strong> currently has <strong>129 news articles</strong>, with 9 predicted indications.
+<strong>Prasugrel</strong> currently has <strong>131 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Prasugrel with the latest he
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (129)
+## Related News (131)
 
 ### [Kaffeetrinken zu den falschen Zeiten kann dem Herzen unbemerkt schaden.](https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkY4N2JhZFRlZjNVN1o2TTU4bzZJUWtoYTJWOFBNNnNsUDRFRlNDQjNTNEcxRGIwcHdVU0c1dkw1bVhQemNmVTF0cmh1NzBOWDhUUFJRVGpZZnF6QTRoanFjNml4dnU4N2NPUzhjLWxrRGFiOGp1WjVtaTJKYWUzR0d2empBREZuMXc?oc=5)
 
@@ -56,6 +56,14 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkY4N2
 2026-11-28 <span class="news-indication-tag">hypertension</span>
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMikAFBVV95cUxQLUJJSTQ5Qmp4NmRObF9MYWNhUHh0bk9fSF9mczQxdlZLQTRXRzF2VDlmV2FnV3R5SHhfRkxBUHYwR2E0VFM1NFF4ZFlFMWdlSW0wNmFfT3UzcXlZcl9WSm8xTV8wX0ZRc281SE5fN2pUMmFSeUNuRm9oQTRGRjBGZmpBTzBDT0YtNzY1QlZzWFc?oc=5)
+
+---
+
+### [Mantener un horario fijo para dormir puede ser clave para proteger el corazón](https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3ZQVnRvX1JlUXd2NGRNNHM4aWtuY3E0YXdndEpkb3hsVHc1XzRmT3RWTllLZHlZOEZYWXp1QWlxU25tYXJ2cUVraWtHZzNnalh6RVdxWXFBMnMxRl93RzdqZ2lpNXFrYmNKZXhmNkNPTVdLY0cwUjVsNmxkaktZU2E0cHpGQnYxbW5SWUJjdE5qZnNMZUhJLU1oZjlQT1hPRXVFTXJwQlF6ZnU2RXdRZF9aYzRQdzA?oc=5)
+
+2026-11-28 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">cardiopatía</span>
+
+Source: [ConSalud](https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3ZQVnRvX1JlUXd2NGRNNHM4aWtuY3E0YXdndEpkb3hsVHc1XzRmT3RWTllLZHlZOEZYWXp1QWlxU25tYXJ2cUVraWtHZzNnalh6RVdxWXFBMnMxRl93RzdqZ2lpNXFrYmNKZXhmNkNPTVdLY0cwUjVsNmxkaktZU2E0cHpGQnYxbW5SWUJjdE5qZnNMZUhJLU1oZjlQT1hPRXVFTXJwQlF6ZnU2RXdRZF9aYzRQdzA?oc=5)
 
 ---
 
@@ -104,6 +112,14 @@ Source: [Tv2000](https://news.google.com/rss/articles/CBMivgFBVV95cUxQUnMyWGhETE
 2026-11-27 <span class="news-indication-tag">artritis</span>
 
 Source: [La Nueva España](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYkhBSDN1RFN6R3ZLX1VIZTY3M0N5a1VsWlF6MVZHeVVxTy1vc1hHMnlRdS11QmpUdnVzTjdURFpHTlJuT19vckRibF94MXpxTnZPMDFsMmU5LTBZUFBsYXk0WkJWWXg3elJaLUZaVk9WWnpFbHYzeWh6UGRyRHh4VEhpNHpZRTlXVDNKNHRraENHdS0tX0NkWkppQXFqeUExejk5UC1PWHhQUkVUV016RV81MERDWTgyVlh1WTJsbUZNY0HSAcgBQVVfeXFMTmpzbkxLNGNla1M2M2R0UFZBd1Npc0J6XzJIR2tpdkJPbHpUdUdYX1dxbVIyUkRnMEF4VGdwUWtoNE5UTkpwYml5U3ZidWdiZDhaU1ZkT3V1Y3ZEWER3LTRmLU4yTW9uSFZjbElpeGJSLWNJWkN5ODIzSGNOc2x6azZmV3Z5VlpOc1dkWW15M3g2Mmlaamx1Vzd0ZHNqbUxoSzhFZVZxSUZaLVdRb094bzVpc25BT1EtVXh2ekswTkNLZ3A2YURWWS0?oc=5)
+
+---
+
+### [Clermont-Ferrand : vaincre la migraine sans médicament - Orange Actualités](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGxfLURUYTVTaXl0UHptcFFoMGNqcGswcTJ3UnhMbm5iYUh1TUNvOERVVE9XcE94V1FsZXBGSHZNTXZocllyeU8zbTNpNU1yZ0E3al9panNaakE3VUdNMHpFR1FYZ0dUcFVlc3M1NXZYS0FlR0F0RGppNW43TFFMdUpjVUhxYWJWc2IwTm5iWDM5anl4WHBiTXZBekJPd3VqdW45NTl5a2dyT3dYWWc?oc=5)
+
+2026-11-27 <span class="news-indication-tag">migraine</span>
+
+Source: [Orange Actualités](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGxfLURUYTVTaXl0UHptcFFoMGNqcGswcTJ3UnhMbm5iYUh1TUNvOERVVE9XcE94V1FsZXBGSHZNTXZocllyeU8zbTNpNU1yZ0E3al9panNaakE3VUdNMHpFR1FYZ0dUcFVlc3M1NXZYS0FlR0F0RGppNW43TFFMdUpjVUhxYWJWc2IwTm5iWDM5anl4WHBiTXZBekJPd3VqdW45NTl5a2dyT3dYWWc?oc=5)
 
 ---
 

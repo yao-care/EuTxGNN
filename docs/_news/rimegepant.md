@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Rimegepant?">
-<strong>Rimegepant</strong> currently has <strong>38 news articles</strong>, with 5 predicted indications.
+<strong>Rimegepant</strong> currently has <strong>40 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Rimegepant with the latest h
 <p><a href="{{ '/drugs/rimegepant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (40)
 
 ### [Kaffeetrinken zu den falschen Zeiten kann dem Herzen unbemerkt schaden.](https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkY4N2JhZFRlZjNVN1o2TTU4bzZJUWtoYTJWOFBNNnNsUDRFRlNDQjNTNEcxRGIwcHdVU0c1dkw1bVhQemNmVTF0cmh1NzBOWDhUUFJRVGpZZnF6QTRoanFjNml4dnU4N2NPUzhjLWxrRGFiOGp1WjVtaTJKYWUzR0d2empBREZuMXc?oc=5)
 
@@ -47,11 +47,27 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkY4N2
 
 ---
 
+### [Mantener un horario fijo para dormir puede ser clave para proteger el corazón](https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3ZQVnRvX1JlUXd2NGRNNHM4aWtuY3E0YXdndEpkb3hsVHc1XzRmT3RWTllLZHlZOEZYWXp1QWlxU25tYXJ2cUVraWtHZzNnalh6RVdxWXFBMnMxRl93RzdqZ2lpNXFrYmNKZXhmNkNPTVdLY0cwUjVsNmxkaktZU2E0cHpGQnYxbW5SWUJjdE5qZnNMZUhJLU1oZjlQT1hPRXVFTXJwQlF6ZnU2RXdRZF9aYzRQdzA?oc=5)
+
+2026-11-28 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">cardiopatía</span>
+
+Source: [ConSalud](https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3ZQVnRvX1JlUXd2NGRNNHM4aWtuY3E0YXdndEpkb3hsVHc1XzRmT3RWTllLZHlZOEZYWXp1QWlxU25tYXJ2cUVraWtHZzNnalh6RVdxWXFBMnMxRl93RzdqZ2lpNXFrYmNKZXhmNkNPTVdLY0cwUjVsNmxkaktZU2E0cHpGQnYxbW5SWUJjdE5qZnNMZUhJLU1oZjlQT1hPRXVFTXJwQlF6ZnU2RXdRZF9aYzRQdzA?oc=5)
+
+---
+
 ### [Cannabiskonsum: Studie warnt vor Herzerkrankungen und Schlaganfällen - mgo medizin](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUXZrMEYwYmlnbk1jWWsydTU4SVFTSnhYQTY1MTA5NGdBYTV3aDZRbFJzcl8tTC1ic01uak1waVFQRkhHNjRGclRLNnVaZlpjNWwxMUJheGZMRkFMdXgtTExYTkRTRko4OHhFaThzeHUzMDBoaUE2emRSSXUtNkpkcndKMXpvbUVrdFp4TQ?oc=5)
 
 2026-11-27 <span class="news-indication-tag">Herzerkrankung</span>
 
 Source: [mgo medizin](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUXZrMEYwYmlnbk1jWWsydTU4SVFTSnhYQTY1MTA5NGdBYTV3aDZRbFJzcl8tTC1ic01uak1waVFQRkhHNjRGclRLNnVaZlpjNWwxMUJheGZMRkFMdXgtTExYTkRTRko4OHhFaThzeHUzMDBoaUE2emRSSXUtNkpkcndKMXpvbUVrdFp4TQ?oc=5)
+
+---
+
+### [Clermont-Ferrand : vaincre la migraine sans médicament - Orange Actualités](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGxfLURUYTVTaXl0UHptcFFoMGNqcGswcTJ3UnhMbm5iYUh1TUNvOERVVE9XcE94V1FsZXBGSHZNTXZocllyeU8zbTNpNU1yZ0E3al9panNaakE3VUdNMHpFR1FYZ0dUcFVlc3M1NXZYS0FlR0F0RGppNW43TFFMdUpjVUhxYWJWc2IwTm5iWDM5anl4WHBiTXZBekJPd3VqdW45NTl5a2dyT3dYWWc?oc=5)
+
+2026-11-27 <span class="news-indication-tag">migraine</span>
+
+Source: [Orange Actualités](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGxfLURUYTVTaXl0UHptcFFoMGNqcGswcTJ3UnhMbm5iYUh1TUNvOERVVE9XcE94V1FsZXBGSHZNTXZocllyeU8zbTNpNU1yZ0E3al9panNaakE3VUdNMHpFR1FYZ0dUcFVlc3M1NXZYS0FlR0F0RGppNW43TFFMdUpjVUhxYWJWc2IwTm5iWDM5anl4WHBiTXZBekJPd3VqdW45NTl5a2dyT3dYWWc?oc=5)
 
 ---
 

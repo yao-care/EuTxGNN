@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "maladie de Parkinson (parkinson disease) News"
+title: "parkinsonism (parkinson disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about maladie de Parkinson (parkinson disease). 11 articles, 7 related drugs."
+description: "Health news about parkinsonism (parkinson disease). 11 articles, 7 related drugs."
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-11-17
+last_modified_at: 2026-11-29
 ---
 
-# maladie de Parkinson (parkinson disease) News
+# parkinsonism (parkinson disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about maladie de Parkinson (parkinson disease)?">
-<strong>maladie de Parkinson (parkinson disease)</strong> currently has <strong>11 news articles</strong> and 7 related drugs.
+<p class="key-answer" data-question="What news is there about parkinsonism (parkinson disease)?">
+<strong>parkinsonism (parkinson disease)</strong> currently has <strong>11 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “maladie de Parkinson” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “parkinsonism” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -36,6 +36,14 @@ This page brings together the latest health news about “maladie de Parkinson�
 </div>
 
 ## Related News (11)
+
+### [Parkinson e parkinsonismi: sapete quali sono le differenze?Ecco come riconoscerli - Corriere della Sera](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZUxkblRWaUVIRW5zRGN4UXdONUxpck1JTC0teDBtV202VGU2QmdyTXNTaE5GRlNXRUxQSElqMUtKMElIQVZjRFF4YkpObC1CVTlfd1dvQVFLd182eERyaGtJbWU0RU9NZUZ2SW41OE1IRTNoYWJZQmtEZTJVX3lsMlJzVTV3di1pN3NUd2tMLUE3b1BheVJvZm4yZFdNdWQ3OWNmNVYtYlpFWDM4LXlZS3N2MWF1UEVIX3VJNnVqcGZtQkNnN3QwOWdrYlZGTmR2Nk83eWhjMzlSMDduOUhBV1NzTi1zNHE1WWJqcjVzR0h4Y2dGM29RLTJmV3NDQdIBgwJBVV95cUxPOGlCZ2c2OU1XUDZMYnRoLThocVNzQnE3dWdpYkljOVRYVG5QX0thVE1SSVp4TGVUNkVzTjZSa09BbXZxYW5VYlk3c1NWUnQ1QkxWLXFNajBILUVSRkpKdEU0SElURnRPQng4c0ZmZFc4eWdUanNDRFFfS3dEOGxtZG9qNnZwRDRtZzFrcG51ZEVJNEZzc2tMQzFkM2oyNUFPOHgxb0FSOU5adVVOd3pLRThhb1FqSFlPQ1hRZUliY05IMkgyejdNNjFvTG1KYTlVcVFUbU5kVkdKTnlfN3ZwSlQzRWV0UTA0M2d5Skc2VE5iZXpJcWJIVFlRVHV4OGtBZUZF?oc=5)
+
+2026-11-28
+
+Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZUxkblRWaUVIRW5zRGN4UXdONUxpck1JTC0teDBtV202VGU2QmdyTXNTaE5GRlNXRUxQSElqMUtKMElIQVZjRFF4YkpObC1CVTlfd1dvQVFLd182eERyaGtJbWU0RU9NZUZ2SW41OE1IRTNoYWJZQmtEZTJVX3lsMlJzVTV3di1pN3NUd2tMLUE3b1BheVJvZm4yZFdNdWQ3OWNmNVYtYlpFWDM4LXlZS3N2MWF1UEVIX3VJNnVqcGZtQkNnN3QwOWdrYlZGTmR2Nk83eWhjMzlSMDduOUhBV1NzTi1zNHE1WWJqcjVzR0h4Y2dGM29RLTJmV3NDQdIBgwJBVV95cUxPOGlCZ2c2OU1XUDZMYnRoLThocVNzQnE3dWdpYkljOVRYVG5QX0thVE1SSVp4TGVUNkVzTjZSa09BbXZxYW5VYlk3c1NWUnQ1QkxWLXFNajBILUVSRkpKdEU0SElURnRPQng4c0ZmZFc4eWdUanNDRFFfS3dEOGxtZG9qNnZwRDRtZzFrcG51ZEVJNEZzc2tMQzFkM2oyNUFPOHgxb0FSOU5adVVOd3pLRThhb1FqSFlPQ1hRZUliY05IMkgyejdNNjFvTG1KYTlVcVFUbU5kVkdKTnlfN3ZwSlQzRWV0UTA0M2d5Skc2VE5iZXpJcWJIVFlRVHV4OGtBZUZF?oc=5)
+
+---
 
 ### [Pourquoi La maladie de Parkinson touche plus certains départements](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOV21DYkR3Z01CN1FPQVRQRHpMODc3M25iRFFBRFE2YkxkMWxkV0FFbGV1Q2hjeWhGblBlYUVZQ3FGTFVsVzV5aDAzNEtJWmNDTmgwY3NESGlaSDZGN1doOERkcXJaMERVNF81dk9nYUlGV1BVeENJVjJtVmRYb1ZXWW50MEpCWGFoanZGT25vUFNJTi1ieHlpNTZHVGc2bTQyRTJXTWVGUzQ3QjBCWU5ZaGV1Uk81WU1oUW5sU2tLNTkxVGNrZjQ2alBYbHk3djIwdlZabVUwdHdGbUZfeDVXdzBDeTVNdDc2NEoxcEw2QjJDeVNxdkREdkkzTFhlQQ?oc=5)
 
@@ -114,14 +122,6 @@ Source: [HuffPost UK](https://news.google.com/rss/articles/CBMingFBVV95cUxOeFl5a
 2026-11-02
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxNaGVoUjhMeHlDT1NEOVVfeHFod3VPUjJrOGVfTG1QNkg0bXZLajd3R2VjUHpJVm8xWndFYmg1VjgzTWlGaC0xOHpIQ0VTVm9CNUJiQnBkT3dOZ09ub2hxU0NVWnZFRXo1a0NJa0pVTm55R1c3Wlh2dGtGdzZybF9CY0pVVTlNcWh2VGlkeDNkcjFlT0lmX3c?oc=5)
-
----
-
-### [First patient undergoes pioneering stem-cell treatment for Parkinson's - Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUU5iNnJ4dTk5Z3c5TGN3VXloVmtaMUJROXh1YWZSdkNYcDMwaTRIVjZrN0FsYUw0S2phakh0SFFKZHlUeDE4X3ByVUNUZG5CUHRuV0dkR3AxY2tqVUZaSG5VNXJMUFFtaExWcUNvSnNlMGxpam9PUzlqR0syX21vYXN5cjNLM2Vk?oc=5)
-
-2026-10-30
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUU5iNnJ4dTk5Z3c5TGN3VXloVmtaMUJROXh1YWZSdkNYcDMwaTRIVjZrN0FsYUw0S2phakh0SFFKZHlUeDE4X3ByVUNUZG5CUHRuV0dkR3AxY2tqVUZaSG5VNXJMUFFtaExWcUNvSnNlMGxpam9PUzlqR0syX21vYXN5cjNLM2Vk?oc=5)
 
 ---
 

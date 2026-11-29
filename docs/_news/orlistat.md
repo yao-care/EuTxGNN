@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Orlistat?">
-<strong>Orlistat</strong> currently has <strong>314 news articles</strong>, with 1 predicted indications.
+<strong>Orlistat</strong> currently has <strong>315 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Orlistat with the latest hea
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (314)
+## Related News (315)
 
 ### [Una misma dieta, resultados diferentes: la ciencia avanza hacia una nutrición personalizada frente a la obesidad - Salud a Diario](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNV2JLamY3SjVCWDRpYjBkcXNRdlFwU3NScnhTY3VWbTJ4UHlTODR5aHAxX0pvRkJKbmp4ZWhHUGx0QTNYXzAzbFNlb01uZ0dnNjhlUFRlMlRXQ1Y1UHpsYlp1ay15dEhOZkFkT1ZRMXdwamNxdzlRcmRBbEhtNUt1c3JPRUQzVHZ3YjhPRWNKVzBlVG1rSk5qSWlGLUdEWkhxU19YN2F2S1NySEtpejBVcEZ2ZngwakNSV2lYUXFpNUlCblEyVmd2SklER3RkVmxwOUVkMkxJWXowZ19NM0JJUWI4cWJJVnFT?oc=5)
 
@@ -83,7 +83,7 @@ Source: [My-personaltrainer](https://news.google.com/rss/articles/CBMi6wFBVV95cU
 
 ---
 
-### [Farmaci anti-obesità e mammografia, perdere peso rischia di far raddoppiare i richiami per controlli al seno - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMirwFBVV95cUxNN2dsNFRvSU5UZW4weW12YUlJZ05udHlIRGMxLU5IZnA0TTVpWEpraWRMeEd3Uk1zQmR2OEdPV2luUXl1UVIxalRuN1cxbmNqWXgzU0FBTzNoZ2hFYV9kV0w5dkIzTkNnRXZIS2lmcDJMSmExZ1dpd1QyaDJDRjlIbVRCT1hmR2JjTy02SmQ2VHVCNGhkVTl1dm9kcFNKTzhjdEYzNWZhMzFmeVliMGFZ?oc=5)
+### [Farmaci anti-obesità: perdere peso cambia la mammografia - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMirwFBVV95cUxNN2dsNFRvSU5UZW4weW12YUlJZ05udHlIRGMxLU5IZnA0TTVpWEpraWRMeEd3Uk1zQmR2OEdPV2luUXl1UVIxalRuN1cxbmNqWXgzU0FBTzNoZ2hFYV9kV0w5dkIzTkNnRXZIS2lmcDJMSmExZ1dpd1QyaDJDRjlIbVRCT1hmR2JjTy02SmQ2VHVCNGhkVTl1dm9kcFNKTzhjdEYzNWZhMzFmeVliMGFZ?oc=5)
 
 2026-11-28 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">obesità</span>
 
@@ -128,6 +128,14 @@ Source: [SWI swissinfo.ch](https://news.google.com/rss/articles/CBMi1wFBVV95cUxP
 2026-11-27 <span class="news-indication-tag">obesidad</span>
 
 Source: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX21yd1B3ZUs3ZnI1bG1uMmRUUmlrUEJ6blk3SU1pcHZCRXhneV9Gb2NxM0x0TGJuWTBBUjE5bm53cTdTdXhCQ3BEWXpKQjNxR19hRDNWVW9QLW1DcWxFcksxeVlLNXljT2JHekJ3WVFMbnJSVDY3Z3FzV2Z3YVpSckZ1c2Z2Y3dvTWZDYU10aF81NzlIM3lPNEVqbGU5bzZVVmQ4em1SaFVnNVNnSkJwUTdOeGlDQmg0R20yWVlpenrSAbsBQVVfeXFMTlUxVDl4MHl4QmhjUmtlT2swV1RlNUYxTFViVVF2anZ0X0NENzVnckNuT1pxbWlqV085ejktZ2FnaV9FdVNBU1VEY0tqMjhvcExhbnRhemxoWDBFdEpTX1NVSXJTTmcyTmExNnFjWnFicWVnVUNENnF3dmlpTWl1aEJPUldjc0VtN1p0NXRXVmVjX0FreTZQTlJUZ1RHNUIzRGZFbHF6NzBSbVhpcmVPbm1BRmlVcUZaVGZrWQ?oc=5)
+
+---
+
+### [La 'Guía Flora' resalta los retos del abordaje de la obesidad en mujeres y propone marco específico de recomendaciones](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUG1ROTRFX0VTVU93U2ZiQnZieUZQbXprdlFFOUpaN3hab2g0bi1WSnNTR0ZNeVkxZlNtVHhXTXdSaXFyNUs0T1RIcUJqYW5JajRqZWtMeHNyNGNqLWw4anRTaTdXYzRGb1hfTUpUTDJuUFVaelMwTHdJcGdTMmFFSWxramdLd0FhYS1Zei1VS0Y2RWNCNHpRYV8wX0MzUmFqQktTazR0SFg5VGZlTDRibkNuUDlDdUtWRF9wTnpCYnRjZEFUMzd6NWxtN08zajI1VU9aem9zeTd3WkxfeFhKMVJZNzBWWndJOERJMUNweHY?oc=5)
+
+2026-11-27 <span class="news-indication-tag">obesidad</span>
+
+Source: [ConSalud](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUG1ROTRFX0VTVU93U2ZiQnZieUZQbXprdlFFOUpaN3hab2g0bi1WSnNTR0ZNeVkxZlNtVHhXTXdSaXFyNUs0T1RIcUJqYW5JajRqZWtMeHNyNGNqLWw4anRTaTdXYzRGb1hfTUpUTDJuUFVaelMwTHdJcGdTMmFFSWxramdLd0FhYS1Zei1VS0Y2RWNCNHpRYV8wX0MzUmFqQktTazR0SFg5VGZlTDRibkNuUDlDdUtWRF9wTnpCYnRjZEFUMzd6NWxtN08zajI1VU9aem9zeTd3WkxfeFhKMVJZNzBWWndJOERJMUNweHY?oc=5)
 
 ---
 
@@ -192,6 +200,14 @@ Source: [CardioTeca](https://news.google.com/rss/articles/CBMipwFBVV95cUxPVDdIbE
 2026-11-26 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesidad</span>
 
 Source: [Radio Televisión Canaria](https://news.google.com/rss/articles/CBMixgFBVV95cUxNM0swUWt4V0dXeWFpbnNkcEpFOVc0MUk3UXQtMF9rMmV5aFF5WTFFOXhCRm1oUVptZmk4Zk5EQ3NnSk9TZVFNaV9vQmdEOE1YX2lTY2w1RldxS0VxYTV0cHlUdXNfYmRWcnptczY2ZWpHNUc2a3o4T2tka1Z1NmFfRUV3dkllNGpZUkhBOUhIaWQ5STJ5b1VQc2hqVUg4bko4RTByX2Y5N0JkclBwaTFlYTZxM3c5YXpMcUNXd2pfX1B4SllqOUE?oc=5)
+
+---
+
+### [¿Comes alimentos ultraprocesados? Así influye su consumo en el riesgo cardiovascular - La Razón](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdkh2NHdoZElFdkVvLVBTSjFGMFM4TTl3R0pvRWdfamlEVGZDRWxhTWEzZmZxMHNPdWFCY0N0czBMUGJXSWZ2NEpLR0ZrYzZsVXZQamtxR2JEZldodFFwdjRxdDNnVm1QV3NHd0NxUS1DZlhYdk9XT0laamVmSlFyYWdweUJlSnE4Qlc0UDRmTzUtcG5ySEZURXhCaTJYbVByMW96OTRZMDU4dWZpZkhkUS1WWkNLa1FKLWxHY2xpLXdsZ2lpcjQ1c0Y0QXg1WGtuanMtTDVnTdIB6wFBVV95cUxQSjRsMmdkdmdwTnJST3l1c2xocGtueTBtc2JyVnRPUFZPQnhEeWZJT2FQVzFNTGItME9janRnMGhuS3NmTWVNUG9SQWlZZHJzdWJicm02cEZ1aGlDMExZM0J5bnBINDNmSnVEc25jdXFyYUdReGMyZllPR0lWVjBaWEZnSGdOcld3bnFJYllJWWFETnN5b0JqV1QzR1dmaGZDUW9UcDd5Tno0THdLa3dLV3dvRnFhWEFlTWUxU3QxWno5aHBVTDVSR0xkNWJmU2FyZXNGR1BuNDRPVlJhRWVJNjFmdkVyTjNmdHVj?oc=5)
+
+2026-11-26 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesidad</span>
+
+Source: [La Razón](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdkh2NHdoZElFdkVvLVBTSjFGMFM4TTl3R0pvRWdfamlEVGZDRWxhTWEzZmZxMHNPdWFCY0N0czBMUGJXSWZ2NEpLR0ZrYzZsVXZQamtxR2JEZldodFFwdjRxdDNnVm1QV3NHd0NxUS1DZlhYdk9XT0laamVmSlFyYWdweUJlSnE4Qlc0UDRmTzUtcG5ySEZURXhCaTJYbVByMW96OTRZMDU4dWZpZkhkUS1WWkNLa1FKLWxHY2xpLXdsZ2lpcjQ1c0Y0QXg1WGtuanMtTDVnTdIB6wFBVV95cUxQSjRsMmdkdmdwTnJST3l1c2xocGtueTBtc2JyVnRPUFZPQnhEeWZJT2FQVzFNTGItME9janRnMGhuS3NmTWVNUG9SQWlZZHJzdWJicm02cEZ1aGlDMExZM0J5bnBINDNmSnVEc25jdXFyYUdReGMyZllPR0lWVjBaWEZnSGdOcld3bnFJYllJWWFETnN5b0JqV1QzR1dmaGZDUW9UcDd5Tno0THdLa3dLV3dvRnFhWEFlTWUxU3QxWno5aHBVTDVSR0xkNWJmU2FyZXNGR1BuNDRPVlJhRWVJNjFmdkVyTjNmdHVj?oc=5)
 
 ---
 
@@ -2536,14 +2552,6 @@ Source: [Daily Express](https://news.google.com/rss/articles/CBMilAFBVV95cUxQbG1
 2026-10-31 <span class="news-indication-tag">ictus</span>
 
 Source: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUnVGT3BqWURGdE9xTGtPOXoxQ3dkZktsYU5ET2JNSEFSZXotXzlpZkFNMWtEMG82V2pRa0N6U2RCVXdyOENEMFBZNHBVdVZsTFRXNjl3R0lUWWVvU2dmQkZWRmg3NUNLZlJEQzVKLWNWZ2psRm1pN0ZyVVQ5NmJYNEVkaUpFU1NNZGkyZnhYUlJHeWxJd1RIY19HdXI3a1lVRUFjdjM3a0hyNkV1R1RaTGpKMzVkQThUcGlhV0RhMlRkblFkY28zc0NzWDhRbzdsWFJyOGtNODAwVHFL?oc=5)
-
----
-
-### [Cibi ultraprocessati, non contano solo le calorie: cosa succede al cervello e all'insulina - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi1gFBVV95cUxObmFaYVFsdi04QXdIVDZkX1RTWVI0MTBTUjJoRXVYMTdkTkZNR3JVOGJFVjdHem9DNGg2dmxuRWY1SE5hRG9aNXdaYlJfTDE2MmIzdTJ1V093c29lOGJ6a2pPakxoR1FBVnl5eFFtNElLLXp1OWxWc1VGOU5ySXFVbTFFNlNlRXh6LURiQkRnOFVhemJXd3FRdG1xN0N6Zm9Qb2d3ZE44M0VrTjk2MkF3bHFrUk5XZ3lfaG5jNkduRDFQTThvajRHNTVhWVFPZno1SzhxLUt30gG8AUFVX3lxTE85MkFzRVRhcHd5ZGxrdTBxX0pQZDdpUUVPelhHU1pLOFJKY2hMLUFyb2ZNZ0RyU1czbGdUTXhWcjBfSzVMYjJ6c2JoOUpVMVVwWmNMSU5nSlFiUmZrdENHenp2NHhtODBhR1ZQbW9xRXlpVWxMeC1nWnl0SFgxSUZrdjZOTEtXN3VDdWhYNnVReTVmS3p3cDdHNDhhcEVWakl6RloyX01xcXZGOUs3UU02S291bHljSk1jNV9o?oc=5)
-
-2026-10-30 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">ictus</span>
-
-Source: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi1gFBVV95cUxObmFaYVFsdi04QXdIVDZkX1RTWVI0MTBTUjJoRXVYMTdkTkZNR3JVOGJFVjdHem9DNGg2dmxuRWY1SE5hRG9aNXdaYlJfTDE2MmIzdTJ1V093c29lOGJ6a2pPakxoR1FBVnl5eFFtNElLLXp1OWxWc1VGOU5ySXFVbTFFNlNlRXh6LURiQkRnOFVhemJXd3FRdG1xN0N6Zm9Qb2d3ZE44M0VrTjk2MkF3bHFrUk5XZ3lfaG5jNkduRDFQTThvajRHNTVhWVFPZno1SzhxLUt30gG8AUFVX3lxTE85MkFzRVRhcHd5ZGxrdTBxX0pQZDdpUUVPelhHU1pLOFJKY2hMLUFyb2ZNZ0RyU1czbGdUTXhWcjBfSzVMYjJ6c2JoOUpVMVVwWmNMSU5nSlFiUmZrdENHenp2NHhtODBhR1ZQbW9xRXlpVWxMeC1nWnl0SFgxSUZrdjZOTEtXN3VDdWhYNnVReTVmS3p3cDdHNDhhcEVWakl6RloyX01xcXZGOUs3UU02S291bHljSk1jNV9o?oc=5)
 
 ---
 

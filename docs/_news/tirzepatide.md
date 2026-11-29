@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tirzepatide. 0 predicted indications."
 permalink: /news/tirzepatide/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # Tirzepatide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Tirzepatide?">
-<strong>Tirzepatide</strong> currently has <strong>48 news articles</strong>, with 0 predicted indications.
+<strong>Tirzepatide</strong> currently has <strong>49 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page combines the AI-predicted indications for Tirzepatide with the latest 
 <p><a href="{{ '/drugs/tirzepatide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (49)
+
+### [Anyone taking Mounjaro or Wegovy told ‘pay attention’ to 1 symptom - The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQRDJFZU5VbElXMm52eG95WGh1MUJveFNTbG5IQmwxVkpfcWxWdUY3R3dEYjRCVlpJamRMbFNpQ1JSdnhhN1lKT0NEX2dFZ1d6dUtHaFFIUnhXa0ZDVlVnclJzdHZnaFVNeWFza3R1TXUwRWVSLTRoZWN1YUNLV29DTmxhMTl5ZzDSAYwBQVVfeXFMT3cxYm1xejJxUnB1RTllUWIyZEp3ZjY1WWFPOV9qa0t2WHF1QnJ4V1VFYS1pWF8wZEpsR3RGVlBJWWwwSnprR3N1WU1yTk5uaUpXUzMtOHNWa3FzTy1LYWdDWkxZbWZRd0RwWWc2YmR5V013UVlHU1pvTmw5UW5YTVR2VUE2ZFJSV1gyUEY?oc=5)
+
+2026-11-29 <span class="news-drug-tag">Semaglutide</span> <span class="news-drug-tag">Tirzepatide</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQRDJFZU5VbElXMm52eG95WGh1MUJveFNTbG5IQmwxVkpfcWxWdUY3R3dEYjRCVlpJamRMbFNpQ1JSdnhhN1lKT0NEX2dFZ1d6dUtHaFFIUnhXa0ZDVlVnclJzdHZnaFVNeWFza3R1TXUwRWVSLTRoZWN1YUNLV29DTmxhMTl5ZzDSAYwBQVVfeXFMT3cxYm1xejJxUnB1RTllUWIyZEp3ZjY1WWFPOV9qa0t2WHF1QnJ4V1VFYS1pWF8wZEpsR3RGVlBJWWwwSnprR3N1WU1yTk5uaUpXUzMtOHNWa3FzTy1LYWdDWkxZbWZRd0RwWWc2YmR5V013UVlHU1pvTmw5UW5YTVR2VUE2ZFJSV1gyUEY?oc=5)
+
+---
 
 ### [Diabete di tipo 1 e obesità, con tirzepatide si può ridurre il fabbisogno di insulina? Cosa dice la ricerca](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWWtTNlZfSVpTU1Z2WmxEZHVodEJzT2tXVmVpZlNxdVhsemIzbVR2V2JnZ0sxcHcyVHhCTDI2cThSVU5HbDh2SEFNLURlVnJQZUk2Y1FQcUdYR3htQ2F0Y1JaZTNxSjVaWEJFQkRvbE9JQjdIRUVLdDVmWW5wUmV6VmxFalhrck9YeGFMV1YtdjlGNFB4aF9qY2E3OFZaWE9NQURfS0lnclk3VGY4UkhiNnFDV2JQS24yQVJvUEM5dEo3WHNpUnVVaW5KZF9EN2R3TnBLbEVKQm8yZGE3cEVmV3ZBVlhBeWtScjNrUUJ3eW5NSW5fWW9XTA?oc=5)
 

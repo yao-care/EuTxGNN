@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Sarilumab?">
-<strong>Sarilumab</strong> currently has <strong>70 news articles</strong>, with 0 predicted indications.
+<strong>Sarilumab</strong> currently has <strong>72 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ This page combines the AI-predicted indications for Sarilumab with the latest he
 <p><a href="{{ '/drugs/sarilumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (70)
+## Related News (72)
+
+### [Welche Lebensmittel schon in der Jugend dem Darm schaden – und welche ihm nützen](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcnk2Nmt4alF1NTBnbWZJcTgtQ2p4UXRuaklET19KMEp2bXJodUFsVGlpZE1WRGZsVHZiYk1TSlhuaTB4OG9NLWhIOFlKUjdMMFc0bHRrekVsSjE0YW94REFzV0YyVC1YY0ttUkt5d2UxdGJyUnFKUTFDeXMyVmpjcTEycVE?oc=5)
+
+2026-11-29 <span class="news-indication-tag">Morbus Crohn</span>
+
+Source: [WEB.DE](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcnk2Nmt4alF1NTBnbWZJcTgtQ2p4UXRuaklET19KMEp2bXJodUFsVGlpZE1WRGZsVHZiYk1TSlhuaTB4OG9NLWhIOFlKUjdMMFc0bHRrekVsSjE0YW94REFzV0YyVC1YY0ttUkt5d2UxdGJyUnFKUTFDeXMyVmpjcTEycVE?oc=5)
+
+---
 
 ### [In Vietnam gibt es 2,2 Millionen Menschen mit COPD, und die Präventionsbemühungen müssen verstärkt werden.](https://news.google.com/rss/articles/CBMijwFBVV95cUxQX2tUamV5c1o5c2gxLWxUV25LRVV2WGxxNDlpREIycVZJa0l3al85LUlBVjhrQnR6azRtdzRlUU5MTUg3V0k1aDAyVVlORGdUN2hBaURxc2JxUjA3QlNxOWhZbUVKSkVjYVJUTlFmdFdoVUp3TkhOY3Z4UHRfRXZjaUNVRVhZX0wyUVBFVWVTMA?oc=5)
 
 2026-11-29 <span class="news-indication-tag">copd</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxQX2tUamV5c1o5c2gxLWxUV25LRVV2WGxxNDlpREIycVZJa0l3al85LUlBVjhrQnR6azRtdzRlUU5MTUg3V0k1aDAyVVlORGdUN2hBaURxc2JxUjA3QlNxOWhZbUVKSkVjYVJUTlFmdFdoVUp3TkhOY3Z4UHRfRXZjaUNVRVhZX0wyUVBFVWVTMA?oc=5)
+
+---
+
+### [Farmaci per dimagrire e malattia di Crohn, meno infiammazione e meno interventi chirurgici? La scienza esplora un nuovo possibile beneficio](https://news.google.com/rss/articles/CBMiowJBVV95cUxPSksyalVuYWJxemNqdjVxNEM1T1c2Q21vSW5sT1FBcG4xalhUSWNMb0dNSGxRQWFaMmRGaGNTaDFqU1ppb2FMdHBLWE1HNDd4RmRPRmtJcXJ0M1JnbTR0ZXBRbHU4Q1ZKdUcydmZjR1RPM0ZWTlRDajljWE9iaVlpRGprNVR2QzVoUk9udWp3WDF6TFc1X0kwS0NwNEJmOEsxTVBURGtfaXd3UmdXWXN5U2xIY0tuNUE5ZEUxVTRWSDBDSW9QU1FoUzc4bGxGRFR3Q0gyN1ZXVVFNM3JydGUwcnN4MWN2V0M3czBwLU03VVhFQzZtSGlmbndNSlZ1SlhoVGVTSUswYmV2a1JfMjNpZXVOMWlPMUxVb21VOWd3TW1HZEE?oc=5)
+
+2026-11-29 <span class="news-indication-tag">malattia di Crohn</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMiowJBVV95cUxPSksyalVuYWJxemNqdjVxNEM1T1c2Q21vSW5sT1FBcG4xalhUSWNMb0dNSGxRQWFaMmRGaGNTaDFqU1ppb2FMdHBLWE1HNDd4RmRPRmtJcXJ0M1JnbTR0ZXBRbHU4Q1ZKdUcydmZjR1RPM0ZWTlRDajljWE9iaVlpRGprNVR2QzVoUk9udWp3WDF6TFc1X0kwS0NwNEJmOEsxTVBURGtfaXd3UmdXWXN5U2xIY0tuNUE5ZEUxVTRWSDBDSW9QU1FoUzc4bGxGRFR3Q0gyN1ZXVVFNM3JydGUwcnN4MWN2V0M3czBwLU03VVhFQzZtSGlmbndNSlZ1SlhoVGVTSUswYmV2a1JfMjNpZXVOMWlPMUxVb21VOWd3TW1HZEE?oc=5)
 
 ---
 

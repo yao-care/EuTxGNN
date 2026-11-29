@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Elbasvir. 10 predicted indications."
 permalink: /news/elbasvir/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # Elbasvir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Elbasvir?">
-<strong>Elbasvir</strong> currently has <strong>35 news articles</strong>, with 10 predicted indications.
+<strong>Elbasvir</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Elbasvir with the latest hea
 <p><a href="{{ '/drugs/elbasvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (34)
 
 ### [Il writer «Cibo» arrestato per droga, dopo il patteggiamento arriva il crowdfunding: «La cannabis è la mia terapia contro la sclerosi multipla» - Corriere del Veneto](https://news.google.com/rss/articles/CBMi5gJBVV95cUxOaDRUUjY0eHJObGd1TmxSOTB5UG5lRS1mUjZKOXczQmE4a2owTnJJRnNWdElRbkYtOEk2U1hOcE1DR2p4LWhCSmU0Ul83WTdmQ3hHaTlfSGYyajg5V0J1MFFXWkdhVkFiX2RvN1hQMk9WQW9QNHRKQlRtWnJGUlFUTnFaUGNTZkdfcTBOQ1huS0ZGdXJvdGJDcXUxaFR6N1FzMV9rOW9JbTdxTkZVaTVEWW45emJwb0VTNU5IZDJzUGNHNUZGcEJCMmdzSFFxcEV2aWctTHhSdGtIaDBrUGU4WkV6dzdXWnlRZE9kUUhBSjEzY1NFb01TWWZUdV9lclFnY0htdUk0WVRuUm5lcnB3LXh5V00xSFVhNlQ4SlFKVjhHWTRLaE9VdEFMOTdhRVRfbHVmcTBDeE8zX2VZQ3VnRURROTcweDczV216QmVpRHBkYWRqYzcwWVJ5cmlEdWp6enVfM0p30gHrAkFVX3lxTE8tQ1lnQlotR1NYSWxLWk9BS2kwZFBfeEg0OTh1azFWblhaNEYwa1ZlUUlnVWV5V2kzUDR2YUc4bEpOb2lMM0lVejFER0ZIbmNyR1h4R1Bra1VfcFlWTXluRnFVdFdPdmtKSUl2T01va0dfc3ppckVZZzZsU0d5R1FzZlZudm15QVNsRXZHaks1UDZMbTgxQjlhQkMtY2xoZ1VlN19Fal8zUUFvOEl0eWNwdFh4LXE5eUJIVHJBQ1B4b0lUaTFVcl9YZmkwUmt5YW0tWXNKcF9YWVRZdTZxdG92aFptS2xFVjNnWXU1dG5CLTh1d0R1TEZkR2NFbk1QYnFoTHZONDRwdkFMVjU5RkZpZ3NYZnJ5UVRBcDF0aGVLcm0tX24tQklnRzBVY0NyaXJPaUxaeU1GdGRPTXhPdlQwZUdMckppX2tMNl9ZX1FQNHVHVXhFeEotQjlqTzJublhaMnk4cUxMYnlUbw?oc=5)
 
@@ -313,14 +313,6 @@ Source: [Gaceta Médica](https://news.google.com/rss/articles/CBMirAFBVV95cUxPej
 2026-10-31 <span class="news-indication-tag">sclérose en plaques</span>
 
 Source: [Yahoo Actualités](https://news.google.com/rss/articles/CBMidEFVX3lxTE9EM2FEOVR1Sk5KZW1EckhBNW5KYjNrYkx4dVpwMURfSV9abnNtYWI3cUxPWUplNDZMZFJHUWJLdG0yMExFTF9FU2RRNVpoUTNwT2xoa0VMMUVVNm9tZWxSVHQ4anVjdXFIdEwyd010YUJ3V2h3?oc=5)
-
----
-
-### [Sclerosi multipla, una molecola sperimentale stimola la riparazione nervosa](https://news.google.com/rss/articles/CBMizwFBVV95cUxNN1hGTFllc1lrYmJnS3Q4c1hTeWJhMEV3SkxmanV0RkUyaHd1dURlZGxUc2tRUzE0S2MxVFJ2b0hwdE11eGxwMzJvSFVVY3VDZFdTZkFUc3gybnh1TlFZckJoMzJzZm82RFhkOUtGcHVnZUNWMjY2UC11eWJIUmhrSHhrLUo4ZkZtM0FTX0IyU1EzNG5Wa2Voams5VEhRQU1RRnNsM3VlRG15NVJybGp5OGIyTWxFYU0xU2prSTc4NXZtdGcxdl9YNWkzVWE0bXc?oc=5)
-
-2026-10-30 <span class="news-indication-tag">sclerosi multipla</span>
-
-Source: [Mondosanità](https://news.google.com/rss/articles/CBMizwFBVV95cUxNN1hGTFllc1lrYmJnS3Q4c1hTeWJhMEV3SkxmanV0RkUyaHd1dURlZGxUc2tRUzE0S2MxVFJ2b0hwdE11eGxwMzJvSFVVY3VDZFdTZkFUc3gybnh1TlFZckJoMzJzZm82RFhkOUtGcHVnZUNWMjY2UC11eWJIUmhrSHhrLUo4ZkZtM0FTX0IyU1EzNG5Wa2Voams5VEhRQU1RRnNsM3VlRG15NVJybGp5OGIyTWxFYU0xU2prSTc4NXZtdGcxdl9YNWkzVWE0bXc?oc=5)
 
 ---
 

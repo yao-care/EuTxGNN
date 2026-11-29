@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Prilocaine?">
-<strong>Prilocaine</strong> currently has <strong>66 news articles</strong>, with 10 predicted indications.
+<strong>Prilocaine</strong> currently has <strong>67 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (66)
+## Related News (67)
 
 ### [In Vietnam gibt es 2,2 Millionen Menschen mit COPD, und die Präventionsbemühungen müssen verstärkt werden.](https://news.google.com/rss/articles/CBMijwFBVV95cUxQX2tUamV5c1o5c2gxLWxUV25LRVV2WGxxNDlpREIycVZJa0l3al85LUlBVjhrQnR6azRtdzRlUU5MTUg3V0k1aDAyVVlORGdUN2hBaURxc2JxUjA3QlNxOWhZbUVKSkVjYVJUTlFmdFdoVUp3TkhOY3Z4UHRfRXZjaUNVRVhZX0wyUVBFVWVTMA?oc=5)
 
@@ -57,6 +57,14 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxQX2tUam
 2026-11-27 <span class="news-indication-tag">copd</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPSjhoSDliTnhkQ1Q4MHFXaEMxcVNkV3c1Q2k1cVYxOWxuVzhxSUcyTml4UmJNQzJoVDQweVdZMnZsaE96QkV5NnlMa1RSMWgwbmU3cW9RcXUzVms0NHNKN09CN1BXeXNKZ2VSTWY2alJCVW5va1hPMnJ1Zy1oWXBiZTgtdGJubjFaUGNiTVhMZw?oc=5)
+
+---
+
+### [Clermont-Ferrand : vaincre la migraine sans médicament - Orange Actualités](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGxfLURUYTVTaXl0UHptcFFoMGNqcGswcTJ3UnhMbm5iYUh1TUNvOERVVE9XcE94V1FsZXBGSHZNTXZocllyeU8zbTNpNU1yZ0E3al9panNaakE3VUdNMHpFR1FYZ0dUcFVlc3M1NXZYS0FlR0F0RGppNW43TFFMdUpjVUhxYWJWc2IwTm5iWDM5anl4WHBiTXZBekJPd3VqdW45NTl5a2dyT3dYWWc?oc=5)
+
+2026-11-27 <span class="news-indication-tag">migraine</span>
+
+Source: [Orange Actualités](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGxfLURUYTVTaXl0UHptcFFoMGNqcGswcTJ3UnhMbm5iYUh1TUNvOERVVE9XcE94V1FsZXBGSHZNTXZocllyeU8zbTNpNU1yZ0E3al9panNaakE3VUdNMHpFR1FYZ0dUcFVlc3M1NXZYS0FlR0F0RGppNW43TFFMdUpjVUhxYWJWc2IwTm5iWDM5anl4WHBiTXZBekJPd3VqdW45NTl5a2dyT3dYWWc?oc=5)
 
 ---
 

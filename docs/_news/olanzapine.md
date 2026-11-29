@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Olanzapine?">
-<strong>Olanzapine</strong> currently has <strong>67 news articles</strong>, with 2 predicted indications.
+<strong>Olanzapine</strong> currently has <strong>66 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Olanzapine with the latest h
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (67)
+## Related News (66)
 
 ### [Serotonina, scoperto un nuovo meccanismo che ne regola il rilascio: perché interessa la ricerca sulla depressione](https://news.google.com/rss/articles/CBMigAJBVV95cUxQSEJSRmpiSU5XZFBJSXAtc0JGdDcxZW1TaWlpM1ZxVU9NaFozaTJtWXVkTW50SnlwQWUwV2FhTTJ1VzN1dHNzaXA3ZXdvb0doR0dOOG9UR0MwN0Fhdm1mNkF6eWJ2WmcyV3gyU1llSHZsMWRUR2NldlBQbngzSk9Ubi1sSEszYnpjdlpEQWZ6bHMtT01hMVhPZ3lLc0RieW04MUVqUVFnQkoyeFdBMWNQX0h5N0tQb0tfZmt2RjFPWWd2enJScVVwblRXME9hT2FIQTdET1pRVXlkVm10SExtRHJhcDBKcHNiUGxIa3Z5U3lLVVN4VlotcVdkUGFmelJj?oc=5)
 
@@ -561,14 +561,6 @@ Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMivwFBVV95cUxPcE
 2026-10-31 <span class="news-indication-tag">Vorhofflimmern</span>
 
 Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMivAFBVV95cUxNek55eW9yeVNjOU5LZEd6Sm1RWFdyYnI4eWJtSE45NHk4eTNGclYxTHRpQ1Z2SGcyQWtVOGJ0MkRKb0dmUjh1dE9lbldsd2V3TnZYckxOTWktb0pmSGE3ZGdVNHN0R1M4X0R2aDZ3N0xlZC1KOGtaOEUwOTVzN2syRXh6REJ6MWxzTTBOZHpnVHFBRjY3U0VjMG83cmNPaExMYTExNUdDNHhpX3A4WWxDekFaMlNnQUJOS3J1RA?oc=5)
-
----
-
-### [Depressione, disturbo bipolare e schizofrenia: il segnale comune nelle onde cerebrali](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRVc0V0htdlBVdjU4cUFzSFA3VzZySmswd01qZ01kMEhFR2xzRVMzbjkzZ1ZGOVdObDVYZGVPZlpyZlF5b3U3SjVLcUtGU1pXeFkwcEFyQ1paUHl5dlI2cUpZRmNSc0c3ZkREZnRtbklEUGxFVHRKNHhaNnZEbFBhQ2hMRGhKUGpEWjZYRjlFYVdicnBvR0NMSndjSlVEb1JtVnNVNzBqUVRZZHVlRlYyb2tjQzRQcHZteC1ya29JOXozcllieFFKUkx1T3dyTnlxU0JhR3hlMzVDR1U?oc=5)
-
-2026-10-30 <span class="news-indication-tag">depression</span>
-
-Source: [Mondosanità](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRVc0V0htdlBVdjU4cUFzSFA3VzZySmswd01qZ01kMEhFR2xzRVMzbjkzZ1ZGOVdObDVYZGVPZlpyZlF5b3U3SjVLcUtGU1pXeFkwcEFyQ1paUHl5dlI2cUpZRmNSc0c3ZkREZnRtbklEUGxFVHRKNHhaNnZEbFBhQ2hMRGhKUGpEWjZYRjlFYVdicnBvR0NMSndjSlVEb1JtVnNVNzBqUVRZZHVlRlYyb2tjQzRQcHZteC1ya29JOXozcllieFFKUkx1T3dyTnlxU0JhR3hlMzVDR1U?oc=5)
 
 ---
 

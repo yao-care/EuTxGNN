@@ -3,7 +3,7 @@ layout: default
 title: "Morbus Crohn (crohn disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Morbus Crohn (crohn disease). 14 articles, 1 related drugs."
+description: "Health news about Morbus Crohn (crohn disease). 16 articles, 1 related drugs."
 permalink: /news/crohn-disease/
 last_modified_at: 2026-11-29
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Morbus Crohn (crohn disease)?">
-<strong>Morbus Crohn (crohn disease)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>Morbus Crohn (crohn disease)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “Morbus Crohn” and li
 </ul>
 </div>
 
-## Related News (14)
+## Related News (16)
+
+### [Welche Lebensmittel schon in der Jugend dem Darm schaden – und welche ihm nützen](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcnk2Nmt4alF1NTBnbWZJcTgtQ2p4UXRuaklET19KMEp2bXJodUFsVGlpZE1WRGZsVHZiYk1TSlhuaTB4OG9NLWhIOFlKUjdMMFc0bHRrekVsSjE0YW94REFzV0YyVC1YY0ttUkt5d2UxdGJyUnFKUTFDeXMyVmpjcTEycVE?oc=5)
+
+2026-11-29
+
+Source: [WEB.DE](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcnk2Nmt4alF1NTBnbWZJcTgtQ2p4UXRuaklET19KMEp2bXJodUFsVGlpZE1WRGZsVHZiYk1TSlhuaTB4OG9NLWhIOFlKUjdMMFc0bHRrekVsSjE0YW94REFzV0YyVC1YY0ttUkt5d2UxdGJyUnFKUTFDeXMyVmpjcTEycVE?oc=5)
+
+---
+
+### [Farmaci per dimagrire e malattia di Crohn, meno infiammazione e meno interventi chirurgici? La scienza esplora un nuovo possibile beneficio](https://news.google.com/rss/articles/CBMiowJBVV95cUxPSksyalVuYWJxemNqdjVxNEM1T1c2Q21vSW5sT1FBcG4xalhUSWNMb0dNSGxRQWFaMmRGaGNTaDFqU1ppb2FMdHBLWE1HNDd4RmRPRmtJcXJ0M1JnbTR0ZXBRbHU4Q1ZKdUcydmZjR1RPM0ZWTlRDajljWE9iaVlpRGprNVR2QzVoUk9udWp3WDF6TFc1X0kwS0NwNEJmOEsxTVBURGtfaXd3UmdXWXN5U2xIY0tuNUE5ZEUxVTRWSDBDSW9QU1FoUzc4bGxGRFR3Q0gyN1ZXVVFNM3JydGUwcnN4MWN2V0M3czBwLU03VVhFQzZtSGlmbndNSlZ1SlhoVGVTSUswYmV2a1JfMjNpZXVOMWlPMUxVb21VOWd3TW1HZEE?oc=5)
+
+2026-11-29
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMiowJBVV95cUxPSksyalVuYWJxemNqdjVxNEM1T1c2Q21vSW5sT1FBcG4xalhUSWNMb0dNSGxRQWFaMmRGaGNTaDFqU1ppb2FMdHBLWE1HNDd4RmRPRmtJcXJ0M1JnbTR0ZXBRbHU4Q1ZKdUcydmZjR1RPM0ZWTlRDajljWE9iaVlpRGprNVR2QzVoUk9udWp3WDF6TFc1X0kwS0NwNEJmOEsxTVBURGtfaXd3UmdXWXN5U2xIY0tuNUE5ZEUxVTRWSDBDSW9QU1FoUzc4bGxGRFR3Q0gyN1ZXVVFNM3JydGUwcnN4MWN2V0M3czBwLU03VVhFQzZtSGlmbndNSlZ1SlhoVGVTSUswYmV2a1JfMjNpZXVOMWlPMUxVb21VOWd3TW1HZEE?oc=5)
+
+---
 
 ### [Ursache von chronischen Darmentzündungen: Welche Rolle spielt die Ernährung?](https://news.google.com/rss/articles/CBMizAFBVV95cUxQZUlhZk15SnFLX3RvWV9Qb0JaVHdUX3REUVV0VEpVUGUwNmFxTnNDajhLOUdLbG9NUU5DYmZDRlMtRG42Rnh5ZS01N1Ztc010aFl3VER6ZUFjRnpYVzV4UHZuMGlrNVM2OU9NODJfdmltNndCcjg0akFNUHdFelp3UjlZbFUtNTQ0Rlhla3FDSFVCVENpODczSndrOEg4S0VJbE9JVk5uMVR6SmNEMm9IX3prVldJRVJneVJrV3dYajV5eDI1U1hzNjUtVVU?oc=5)
 

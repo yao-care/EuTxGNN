@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Treosulfan?">
-<strong>Treosulfan</strong> currently has <strong>324 news articles</strong>, with 1 predicted indications.
+<strong>Treosulfan</strong> currently has <strong>326 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,23 @@ This page combines the AI-predicted indications for Treosulfan with the latest h
 <p><a href="{{ '/drugs/treosulfan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (324)
+## Related News (326)
+
+### [Diabetes: Die Kontrolle des Blutzuckerspiegels allein reicht nicht aus; achten Sie auch darauf.](https://news.google.com/rss/articles/CBMiogFBVV95cUxOa21XZTZvM0JncC1ScjRXblZlVlJLdG9XV2x3TTFNR3M2eEV5Wjk3bUtmVkY3UVpxY3RSRHFOTGpSdHlrWkZjdVptRUd1akd6M1ltNlpWb1puZk1MeUJtN0syeDkySEkwWmptTWF5RWo0WUtvc1pEaDJ3bkhRd19CY3hIMVA4UjdsTjB3b0RrRTVBVGFPekVZNnlFa0RMVUVsWFE?oc=5)
+
+2026-11-29 <span class="news-indication-tag">diabetes</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOa21XZTZvM0JncC1ScjRXblZlVlJLdG9XV2x3TTFNR3M2eEV5Wjk3bUtmVkY3UVpxY3RSRHFOTGpSdHlrWkZjdVptRUd1akd6M1ltNlpWb1puZk1MeUJtN0syeDkySEkwWmptTWF5RWo0WUtvc1pEaDJ3bkhRd19CY3hIMVA4UjdsTjB3b0RrRTVBVGFPekVZNnlFa0RMVUVsWFE?oc=5)
+
+---
+
+### [RF-409: l'IA crea una molecola che imita l'insulina per il diabete - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSEkzS0ZjbTJpaWk3a0dXUEZMOThRWDEwLTQ4N2UwbW12WF9LZlZIcnVmSDdodjhmUDlXdmVaUTRRX2JjRlE3WVBaLUx4VmdaX3lycnZQeTYtRHBBdGQ1S1RJclduZml6Slo0NXhScjkxOTVuZE1UWEE2RnVWemVPX3M2RzZ6bkxaNFN1aTBpbVZ3MEpyV1Z0WF9rd3M2SndsU2V6YkdyYw?oc=5)
+
+2026-11-29 <span class="news-indication-tag">diabete</span>
+
+Source: [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSEkzS0ZjbTJpaWk3a0dXUEZMOThRWDEwLTQ4N2UwbW12WF9LZlZIcnVmSDdodjhmUDlXdmVaUTRRX2JjRlE3WVBaLUx4VmdaX3lycnZQeTYtRHBBdGQ1S1RJclduZml6Slo0NXhScjkxOTVuZE1UWEE2RnVWemVPX3M2RzZ6bkxaNFN1aTBpbVZ3MEpyV1Z0WF9rd3M2SndsU2V6YkdyYw?oc=5)
+
+---
 
 ### [RF-409: l'IA crea una molecola che imita l'insulina per il diabete - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMic0FVX3lxTE1QUTJMZC1penlZZmZfZ3dMNllzY2k4QjR2S0V0RzI3QV9CYnZUU24zb0s5SkJ3anlKLWd5dWRtTFlVQzNGc1BUYUJTc094TzRKSVpUUVpEZmtWa19aNjdtU1VTTC1yTk1GOVJpZUE0SThhTlE?oc=5)
 
@@ -64,6 +80,14 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkY4N2
 2026-11-28 <span class="news-indication-tag">diabetes</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMioAJBVV95cUxNWnRpUHBPTEVydEN4SFV6a1N1ZXNpMzlWbXNWaDZ1azNPVFpFQTY5aGhZZk1fN3ZsUkRkalJINzk0YVpfWWFGeWx3ZHFuNW9ySjNyZjdkUURrUk9ZY3FvR1doUFdObHhwTG1wMEdqRGV2VmcwZXpQN1ZHRE5fVllOeE5rdzRSSVExeURxdkJMTFhnZk5ZZUhjR1VrMUNSOWxsN3FRQ1lnbkdwdzNXVk84Snl1b0tJdmRld1UzellCaWI3bmtYNHBIRkFyRkFyVUtYNl84WVdqMkZIT0xRS3RINFlSb293M1RxTXdXVWMzYnRfWTMzQjJZa2otUjNObkRyT2YwSVp2dGJlUWhybDdxRnZVZEU2MVJ3NVpNeDdDT1XSAagCQVVfeXFMTURndUFrbXllVVMwNUYtXzlUN284bGpITFNmdzdrVE5jaHJNbk9PMHZ4M3VXVWwtR01kSHZZUWVtU25yVGRQb3RNY0U4ajNINUFuZERJaVdudmstV1ZuOFA3eVJRSHE1bEdzeFlRT1lwZlRfbWtiRmZfSnJFSEdhS0NfMHZwQVZRTTNZMk91bDVIZTIzSFgyblJMUDRRajUtaXZ2WWd0cXRMR3p4dVJDUURpZFBaU2FUcHltZzVQYnpfaEY2OHpCTmZ1c2d0UlRmN0VmeTVQVmdKZGxJQkFWaWtlS1NsVW42eGswQ0NTcnRxNk9na2ZTNHpockNIMUgwcFZhZFEwQzFKQ01WSDhKTkNGVXNJWVpySTY3cHpZcW1SVEhSOHBmcXY?oc=5)
+
+---
+
+### [Mantener un horario fijo para dormir puede ser clave para proteger el corazón](https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3ZQVnRvX1JlUXd2NGRNNHM4aWtuY3E0YXdndEpkb3hsVHc1XzRmT3RWTllLZHlZOEZYWXp1QWlxU25tYXJ2cUVraWtHZzNnalh6RVdxWXFBMnMxRl93RzdqZ2lpNXFrYmNKZXhmNkNPTVdLY0cwUjVsNmxkaktZU2E0cHpGQnYxbW5SWUJjdE5qZnNMZUhJLU1oZjlQT1hPRXVFTXJwQlF6ZnU2RXdRZF9aYzRQdzA?oc=5)
+
+2026-11-28 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">cardiopatía</span>
+
+Source: [ConSalud](https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3ZQVnRvX1JlUXd2NGRNNHM4aWtuY3E0YXdndEpkb3hsVHc1XzRmT3RWTllLZHlZOEZYWXp1QWlxU25tYXJ2cUVraWtHZzNnalh6RVdxWXFBMnMxRl93RzdqZ2lpNXFrYmNKZXhmNkNPTVdLY0cwUjVsNmxkaktZU2E0cHpGQnYxbW5SWUJjdE5qZnNMZUhJLU1oZjlQT1hPRXVFTXJwQlF6ZnU2RXdRZF9aYzRQdzA?oc=5)
 
 ---
 
@@ -160,6 +184,14 @@ Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMihgFBVV95cUxN
 2026-11-26 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesidad</span>
 
 Source: [Radio Televisión Canaria](https://news.google.com/rss/articles/CBMixgFBVV95cUxNM0swUWt4V0dXeWFpbnNkcEpFOVc0MUk3UXQtMF9rMmV5aFF5WTFFOXhCRm1oUVptZmk4Zk5EQ3NnSk9TZVFNaV9vQmdEOE1YX2lTY2w1RldxS0VxYTV0cHlUdXNfYmRWcnptczY2ZWpHNUc2a3o4T2tka1Z1NmFfRUV3dkllNGpZUkhBOUhIaWQ5STJ5b1VQc2hqVUg4bko4RTByX2Y5N0JkclBwaTFlYTZxM3c5YXpMcUNXd2pfX1B4SllqOUE?oc=5)
+
+---
+
+### [¿Comes alimentos ultraprocesados? Así influye su consumo en el riesgo cardiovascular - La Razón](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdkh2NHdoZElFdkVvLVBTSjFGMFM4TTl3R0pvRWdfamlEVGZDRWxhTWEzZmZxMHNPdWFCY0N0czBMUGJXSWZ2NEpLR0ZrYzZsVXZQamtxR2JEZldodFFwdjRxdDNnVm1QV3NHd0NxUS1DZlhYdk9XT0laamVmSlFyYWdweUJlSnE4Qlc0UDRmTzUtcG5ySEZURXhCaTJYbVByMW96OTRZMDU4dWZpZkhkUS1WWkNLa1FKLWxHY2xpLXdsZ2lpcjQ1c0Y0QXg1WGtuanMtTDVnTdIB6wFBVV95cUxQSjRsMmdkdmdwTnJST3l1c2xocGtueTBtc2JyVnRPUFZPQnhEeWZJT2FQVzFNTGItME9janRnMGhuS3NmTWVNUG9SQWlZZHJzdWJicm02cEZ1aGlDMExZM0J5bnBINDNmSnVEc25jdXFyYUdReGMyZllPR0lWVjBaWEZnSGdOcld3bnFJYllJWWFETnN5b0JqV1QzR1dmaGZDUW9UcDd5Tno0THdLa3dLV3dvRnFhWEFlTWUxU3QxWno5aHBVTDVSR0xkNWJmU2FyZXNGR1BuNDRPVlJhRWVJNjFmdkVyTjNmdHVj?oc=5)
+
+2026-11-26 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesidad</span>
+
+Source: [La Razón](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdkh2NHdoZElFdkVvLVBTSjFGMFM4TTl3R0pvRWdfamlEVGZDRWxhTWEzZmZxMHNPdWFCY0N0czBMUGJXSWZ2NEpLR0ZrYzZsVXZQamtxR2JEZldodFFwdjRxdDNnVm1QV3NHd0NxUS1DZlhYdk9XT0laamVmSlFyYWdweUJlSnE4Qlc0UDRmTzUtcG5ySEZURXhCaTJYbVByMW96OTRZMDU4dWZpZkhkUS1WWkNLa1FKLWxHY2xpLXdsZ2lpcjQ1c0Y0QXg1WGtuanMtTDVnTdIB6wFBVV95cUxQSjRsMmdkdmdwTnJST3l1c2xocGtueTBtc2JyVnRPUFZPQnhEeWZJT2FQVzFNTGItME9janRnMGhuS3NmTWVNUG9SQWlZZHJzdWJicm02cEZ1aGlDMExZM0J5bnBINDNmSnVEc25jdXFyYUdReGMyZllPR0lWVjBaWEZnSGdOcld3bnFJYllJWWFETnN5b0JqV1QzR1dmaGZDUW9UcDd5Tno0THdLa3dLV3dvRnFhWEFlTWUxU3QxWno5aHBVTDVSR0xkNWJmU2FyZXNGR1BuNDRPVlJhRWVJNjFmdkVyTjNmdHVj?oc=5)
 
 ---
 
@@ -275,6 +307,14 @@ Source: [Midi Libre](https://news.google.com/rss/articles/CBMikwJBVV95cUxOVWZqOV
 
 ---
 
+### [Diabetes und Luftverschmutzung: Neue Studie zeigt Zusammenhang mit schlechteren Stoffwechselwerten - idw – Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvRW8zWDVMLTVOU3FUaDhkdlROV0FtWlJoMWJ1c2dYLXBHeXNHZ0lsZFhFZHZWbHo4SGl5bnBTRXpqdkpYMC1ydDJGZw?oc=5)
+
+2026-11-24 <span class="news-indication-tag">diabetes</span>
+
+Source: [idw – Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvRW8zWDVMLTVOU3FUaDhkdlROV0FtWlJoMWJ1c2dYLXBHeXNHZ0lsZFhFZHZWbHo4SGl5bnBTRXpqdkpYMC1ydDJGZw?oc=5)
+
+---
+
 ### [Diabetes und Luftverschmutzung: Neue Studie zeigt Zusammenhang mit schlechteren Stoffwechselwerten - idw - Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0NWI1bEp6VGVBYXVDWm50Wm9lQjMxYUtFYVBwWmJBLWNLM2hQSUVqdS15OE5kWld4TFF6X0NSSVpkX3pnS1VmT3RhUQ?oc=5)
 
 2026-11-24 <span class="news-indication-tag">diabetes</span>
@@ -360,14 +400,6 @@ Source: [ladepeche.fr](https://news.google.com/rss/articles/CBMijwJBVV95cUxOWE9t
 2026-11-23 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">diabetes</span>
 
 Source: [aponet.de](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWjNPdzJCSTM1VmJhNlB3SloxM0lBNnpnNGo3amlpMkxRbERMTGVGbS1SeDlrVzlUbk5UMFhaMWlVZGdnUTdwMHVld1Z0YkhDcjZVOE9vOFFhMWg4QUdIcHVwb2F6V3BMUlNUR1Z4eUtieGxZQVdRUUJpaXg4MzYzNzBvSUp2LWtzOW9QS1p5RzlkdV85ZFc2eHp6UEhXc2x6RHBqZ1EwUW5OTERld0cySmdnaXJoZHUydlNxdlpEZw?oc=5)
-
----
-
-### [« Personne n’avait fait le lien » : elle meurt d’un cancer du pancréas deux heures après le diagnostic - Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeHk1NGxqbUR0NHAwYmdsWFIwVk51U0k5ZWpZWDB4R2RscE9xbEs0dWJuZ3oyRlFZR1NNYmh4bTNIR1g0RF9IVDZNWHZNTkFxY0xLUDhqbUZPYS1JRlpTRDVhRkJaMDJCWTVzXzFCMlo3cnhpUUZhZ1M4U3dnQnRMZDljeWI2OWx6RDlqbnZUWUpGSWRNdHpqOVFSSmVzWkt1NnFCcW95bFRxUk84RGRhVjl5cEUwYnVnM0UtV1ZFSHFseHRkMWI2YlZNeUlkU3ZuX1NEZkJXZkNXcEpXSmkwZ1gtbGd5STBSd1hJ?oc=5)
-
-2026-11-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">diabète</span>
-
-Source: [Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeHk1NGxqbUR0NHAwYmdsWFIwVk51U0k5ZWpZWDB4R2RscE9xbEs0dWJuZ3oyRlFZR1NNYmh4bTNIR1g0RF9IVDZNWHZNTkFxY0xLUDhqbUZPYS1JRlpTRDVhRkJaMDJCWTVzXzFCMlo3cnhpUUZhZ1M4U3dnQnRMZDljeWI2OWx6RDlqbnZUWUpGSWRNdHpqOVFSSmVzWkt1NnFCcW95bFRxUk84RGRhVjl5cEUwYnVnM0UtV1ZFSHFseHRkMWI2YlZNeUlkU3ZuX1NEZkJXZkNXcEpXSmkwZ1gtbGd5STBSd1hJ?oc=5)
 
 ---
 
@@ -2608,22 +2640,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi5AFBVV95cU
 2026-10-31 <span class="news-indication-tag">diabetes</span>
 
 Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcXpPT256YTdrOUdKWlI5QmROUmZyeWtFQ0xseGVaRjBpMzlGTTNweTlraXRta0V5UGJvcllPdjRNcFlUN0g3bjZSNGc3OWtiR1luTmp2TkpoS2JVTjdlSzl6OGFLN3l2SURHaUMyelR4VnQ4eWlURGVuRThJeEZhNEJ5eldyeWM0OERuYk5uY1o3cjQ0NjVPd0dlWG1fYXJjVlQ1MVQtQXBpQi1YTThVMExOVFNnZw?oc=5)
-
----
-
-### [Dietitians Reveal the Dinner Formula They Recommend Most for Better Blood Sugar](https://news.google.com/rss/articles/CBMifkFVX3lxTFA3MzM0cjJPSnkwd0tXSnpGRGRXaHJLMUQ4b1JxZTl1R2h5Z29kbVp1Q2Q2MGl5RjdsTWNfRGdpUDVmZTZSX21yaVp5XzROQVpFMzJTNVBwbDVLMk9DRVE0RmtDaEZlbEtSLVNNaHJwRnVMLUZTczZLWEFSVGwtUQ?oc=5)
-
-2026-10-30 <span class="news-indication-tag">diabetes</span>
-
-Source: [EatingWell](https://news.google.com/rss/articles/CBMifkFVX3lxTFA3MzM0cjJPSnkwd0tXSnpGRGRXaHJLMUQ4b1JxZTl1R2h5Z29kbVp1Q2Q2MGl5RjdsTWNfRGdpUDVmZTZSX21yaVp5XzROQVpFMzJTNVBwbDVLMk9DRVE0RmtDaEZlbEtSLVNNaHJwRnVMLUZTczZLWEFSVGwtUQ?oc=5)
-
----
-
-### [Studie RESET for Remission: 54% erreichen nach 6 Monaten Remission - it boltwise](https://news.google.com/rss/articles/CBMinAFBVV95cUxOMl9OazFZVzljSDdvM3Q4WFRpa1dHeFVUeHg4WjJrOVNMUk45TlhPTnloemM3YXNSUmlCSENYcjI1VlNXZlVHYTVIS3hLMjYyZ0JvTjFuVnB0RXV6VEVoMG5SVlJ3MVl0N1EzTWsyRWxKa0IzZkhWYnlTNGJlQV81Z3VtclQ4VnhjdlNKcU85YmwxbG5hWEE5eHBFR0k?oc=5)
-
-2026-10-30 <span class="news-indication-tag">diabetes</span>
-
-Source: [it boltwise](https://news.google.com/rss/articles/CBMinAFBVV95cUxOMl9OazFZVzljSDdvM3Q4WFRpa1dHeFVUeHg4WjJrOVNMUk45TlhPTnloemM3YXNSUmlCSENYcjI1VlNXZlVHYTVIS3hLMjYyZ0JvTjFuVnB0RXV6VEVoMG5SVlJ3MVl0N1EzTWsyRWxKa0IzZkhWYnlTNGJlQV81Z3VtclQ4VnhjdlNKcU85YmwxbG5hWEE5eHBFR0k?oc=5)
 
 ---
 

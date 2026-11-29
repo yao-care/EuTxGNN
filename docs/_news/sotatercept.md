@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Sotatercept?">
-<strong>Sotatercept</strong> currently has <strong>868 news articles</strong>, with 10 predicted indications.
+<strong>Sotatercept</strong> currently has <strong>869 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,23 @@ This page combines the AI-predicted indications for Sotatercept with the latest 
 <p><a href="{{ '/drugs/sotatercept/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (868)
+## Related News (869)
+
+### [Diabetes: Die Kontrolle des Blutzuckerspiegels allein reicht nicht aus; achten Sie auch darauf.](https://news.google.com/rss/articles/CBMiogFBVV95cUxOa21XZTZvM0JncC1ScjRXblZlVlJLdG9XV2x3TTFNR3M2eEV5Wjk3bUtmVkY3UVpxY3RSRHFOTGpSdHlrWkZjdVptRUd1akd6M1ltNlpWb1puZk1MeUJtN0syeDkySEkwWmptTWF5RWo0WUtvc1pEaDJ3bkhRd19CY3hIMVA4UjdsTjB3b0RrRTVBVGFPekVZNnlFa0RMVUVsWFE?oc=5)
+
+2026-11-29 <span class="news-indication-tag">diabetes</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOa21XZTZvM0JncC1ScjRXblZlVlJLdG9XV2x3TTFNR3M2eEV5Wjk3bUtmVkY3UVpxY3RSRHFOTGpSdHlrWkZjdVptRUd1akd6M1ltNlpWb1puZk1MeUJtN0syeDkySEkwWmptTWF5RWo0WUtvc1pEaDJ3bkhRd19CY3hIMVA4UjdsTjB3b0RrRTVBVGFPekVZNnlFa0RMVUVsWFE?oc=5)
+
+---
+
+### ['You're going to die with this tumor in your head': The Israeli Air Force officer who refused to take no for an answer](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0UUdCb203X1lzTmdLYThwRVdGNE94S3gzYXlDVWw0SG1HUk1JWWNXWHlJWW5EVjM2MFZsbmVlbVFKaUtxQkI4ZE9tOHRjUEZOa0NoTHdGYkxESlo0bVg5VkdmOA?oc=5)
+
+2026-11-29 <span class="news-indication-tag">tumor</span>
+
+Source: [Ynetnews](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0UUdCb203X1lzTmdLYThwRVdGNE94S3gzYXlDVWw0SG1HUk1JWWNXWHlJWW5EVjM2MFZsbmVlbVFKaUtxQkI4ZE9tOHRjUEZOa0NoTHdGYkxESlo0bVg5VkdmOA?oc=5)
+
+---
 
 ### [Krebs: Checken Sie hier, wie gut Sie sich schützen und was Sie noch tun können](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVzNKaVpnbXIyZVZlM1BDU2JTbTlNU2c1TFk4NkFiSlpKUmpJSW9MNVFGcjgtNUhFX05wN0ZZbmlCY0VBYXhmSWtzdWVJd3dEZTRWWFUzMkZmbkczb0JCWnowTDU0N243azVIcksxSElXRE9YSm9KdkhwSlZjbnpTVGtKMVg5aEdnRkpqcWQ2ZExPcHU2dWh0WkRmemdvN0Z2Ty1PbGl3NFBWcXk1TjlyUFRZU29ySURVZEQ2N2g4TDZ2UGJDaWhUN0FpV2trVFpITWc?oc=5)
 
@@ -60,11 +76,35 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMiigJBVV95cUxPTXFn
 
 ---
 
+### [Tumore al pancreas, trattativa con la casa farmaceutica in stallo. Le Regioni ora promettono la cura - la Repubblica](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTS1FcWJDeGJDZHFPbDVnUUxlTkNsaVpfU1RMRjVlT3owNHB6N0pJR0VMZklBQTZtYk5yWlRRLVZPZGxGUTZyTjFCZThWZWVjTnJYSFBLZ2RFY1ZKbzRKUHJ4RUF1Rk8waGtESW5FNzh6RDAxdjNLaE55aHl6c3I2LThIOHVXZHhFM3c0TkhQY21qOWQ4MDhucVpLbmVUaWZpVWpTUkNfa1lXUm54ejUtbVA3MUtwOC14Yk1Ta0E2ZnRQaVJvUm9FWS1YT1RZZ2hMSmZFdndWZWhvNWdFVXpGanVYWGgwcXpXSHZaOE00NTU?oc=5)
+
+2026-11-29 <span class="news-indication-tag">tumor</span>
+
+Source: [la Repubblica](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTS1FcWJDeGJDZHFPbDVnUUxlTkNsaVpfU1RMRjVlT3owNHB6N0pJR0VMZklBQTZtYk5yWlRRLVZPZGxGUTZyTjFCZThWZWVjTnJYSFBLZ2RFY1ZKbzRKUHJ4RUF1Rk8waGtESW5FNzh6RDAxdjNLaE55aHl6c3I2LThIOHVXZHhFM3c0TkhQY21qOWQ4MDhucVpLbmVUaWZpVWpTUkNfa1lXUm54ejUtbVA3MUtwOC14Yk1Ta0E2ZnRQaVJvUm9FWS1YT1RZZ2hMSmZFdndWZWhvNWdFVXpGanVYWGgwcXpXSHZaOE00NTU?oc=5)
+
+---
+
+### [RF-409: l'IA crea una molecola che imita l'insulina per il diabete - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSEkzS0ZjbTJpaWk3a0dXUEZMOThRWDEwLTQ4N2UwbW12WF9LZlZIcnVmSDdodjhmUDlXdmVaUTRRX2JjRlE3WVBaLUx4VmdaX3lycnZQeTYtRHBBdGQ1S1RJclduZml6Slo0NXhScjkxOTVuZE1UWEE2RnVWemVPX3M2RzZ6bkxaNFN1aTBpbVZ3MEpyV1Z0WF9rd3M2SndsU2V6YkdyYw?oc=5)
+
+2026-11-29 <span class="news-indication-tag">diabete</span>
+
+Source: [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSEkzS0ZjbTJpaWk3a0dXUEZMOThRWDEwLTQ4N2UwbW12WF9LZlZIcnVmSDdodjhmUDlXdmVaUTRRX2JjRlE3WVBaLUx4VmdaX3lycnZQeTYtRHBBdGQ1S1RJclduZml6Slo0NXhScjkxOTVuZE1UWEE2RnVWemVPX3M2RzZ6bkxaNFN1aTBpbVZ3MEpyV1Z0WF9rd3M2SndsU2V6YkdyYw?oc=5)
+
+---
+
 ### [RF-409: l'IA crea una molecola che imita l'insulina per il diabete - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMic0FVX3lxTE1QUTJMZC1penlZZmZfZ3dMNllzY2k4QjR2S0V0RzI3QV9CYnZUU24zb0s5SkJ3anlKLWd5dWRtTFlVQzNGc1BUYUJTc094TzRKSVpUUVpEZmtWa19aNjdtU1VTTC1yTk1GOVJpZUE0SThhTlE?oc=5)
 
 2026-11-29 <span class="news-indication-tag">diabete</span>
 
 Source: [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMic0FVX3lxTE1QUTJMZC1penlZZmZfZ3dMNllzY2k4QjR2S0V0RzI3QV9CYnZUU24zb0s5SkJ3anlKLWd5dWRtTFlVQzNGc1BUYUJTc094TzRKSVpUUVpEZmtWa19aNjdtU1VTTC1yTk1GOVJpZUE0SThhTlE?oc=5)
+
+---
+
+### [Grand format Des ultrasons en 2027 et un projet à 45 millions d’euros : Montpellier innove face au cancer de la prostate](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaHRmVzRDQzc3RXFRRU5jYU5OZllBVjN5WFY3eFFTQ1A0YU5HamM5eXBmZGJ2OWMydTNwd2phRmdSNm5Kd0hDR3BjOS1ZWjV2V0dkQTB1dFpLeWU4V25jczNIQXE4OVlfTlh0M0tJTWFyRlRHbVRXSmVRWWJnZzR3S1dxWWVkTFpXUTBtemd3Q25aZlk0eGhBNi1RZTNQaGEzNTJPdlg4RzU5VVhLeklyak9YaFJNM0t2d045SnZjSHo1RnpDTGw1X2JXUVByTmtfTzNQWGdDMGI2cGkzTzk2TEVTS3pXX3E3a1dfR1FVMGdTc2YxV0E?oc=5)
+
+2026-11-29 <span class="news-indication-tag">cancer</span>
+
+Source: [Actu.fr](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaHRmVzRDQzc3RXFRRU5jYU5OZllBVjN5WFY3eFFTQ1A0YU5HamM5eXBmZGJ2OWMydTNwd2phRmdSNm5Kd0hDR3BjOS1ZWjV2V0dkQTB1dFpLeWU4V25jczNIQXE4OVlfTlh0M0tJTWFyRlRHbVRXSmVRWWJnZzR3S1dxWWVkTFpXUTBtemd3Q25aZlk0eGhBNi1RZTNQaGEzNTJPdlg4RzU5VVhLeklyak9YaFJNM0t2d045SnZjSHo1RnpDTGw1X2JXUVByTmtfTzNQWGdDMGI2cGkzTzk2TEVTS3pXX3E3a1dfR1FVMGdTc2YxV0E?oc=5)
 
 ---
 
@@ -172,11 +212,27 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMioAJBVV95cU
 
 ---
 
+### [A college student was exhausted and losing weight. Doctors found a golf ball-sized brain tumor. - CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPZmIxdUJ6VjVWeDVMdnNENndPZzJMMkktTjVCWWFidndsRjR4VUstdVF3RHZ1SE9HaXotbTlTdlNScTlQVXNnampFYkY1Q0c2Y3pZVFFyR2xyMy1GYVZoR2pja19PeWlLSGFQR1NiZTUtSFVMMUJ4VjdOdjYxb2Fpdmo1ZW1PSkVuSU1aZlJUc1Y0SUdxOFVB?oc=5)
+
+2026-11-28 <span class="news-indication-tag">tumor</span>
+
+Source: [CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPZmIxdUJ6VjVWeDVMdnNENndPZzJMMkktTjVCWWFidndsRjR4VUstdVF3RHZ1SE9HaXotbTlTdlNScTlQVXNnampFYkY1Q0c2Y3pZVFFyR2xyMy1GYVZoR2pja19PeWlLSGFQR1NiZTUtSFVMMUJ4VjdOdjYxb2Fpdmo1ZW1PSkVuSU1aZlJUc1Y0SUdxOFVB?oc=5)
+
+---
+
 ### ['How ill do you have to be?' Cancer patient denied PIP despite being in agony - Wales Online](https://news.google.com/rss/articles/CBMiggFBVV95cUxPUjBHLVRkeTVvSkZacDkwTEdjOXgzbEo1b1J3UVFLR3MtdXZ4SzRRbmRVMGV1blRiaTBBb2pmSUZsZ1l1UFJrV0Z6Z0MyQ3VVQnFWNnVLYUdCN3RHbGNMb0dzQ2QzbWQ3QXZSVHRnSVNsVlpkN0EtNThsbFl3Y3IxYS1n0gGHAUFVX3lxTFBHQ1FTUHM0MkwyUzBWdVpsQVdWaVI5cHdoaE5oaWsyNDFvME1OdHY4QjVwbWMwZDc2b2pxanNWUjN3ejlzYmxQYW11MzgzM1RIa25XazRtSHRXSU9Va0dTMm81VVJlSmdvRlBXeFpYU2czT3JsdXhMSHN6T0RDTTVDUXdseVpaQQ?oc=5)
 
 2026-11-28 <span class="news-indication-tag">cancer</span>
 
 Source: [Wales Online](https://news.google.com/rss/articles/CBMiggFBVV95cUxPUjBHLVRkeTVvSkZacDkwTEdjOXgzbEo1b1J3UVFLR3MtdXZ4SzRRbmRVMGV1blRiaTBBb2pmSUZsZ1l1UFJrV0Z6Z0MyQ3VVQnFWNnVLYUdCN3RHbGNMb0dzQ2QzbWQ3QXZSVHRnSVNsVlpkN0EtNThsbFl3Y3IxYS1n0gGHAUFVX3lxTFBHQ1FTUHM0MkwyUzBWdVpsQVdWaVI5cHdoaE5oaWsyNDFvME1OdHY4QjVwbWMwZDc2b2pxanNWUjN3ejlzYmxQYW11MzgzM1RIa25XazRtSHRXSU9Va0dTMm81VVJlSmdvRlBXeFpYU2czT3JsdXhMSHN6T0RDTTVDUXdseVpaQQ?oc=5)
+
+---
+
+### [Mantener un horario fijo para dormir puede ser clave para proteger el corazón](https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3ZQVnRvX1JlUXd2NGRNNHM4aWtuY3E0YXdndEpkb3hsVHc1XzRmT3RWTllLZHlZOEZYWXp1QWlxU25tYXJ2cUVraWtHZzNnalh6RVdxWXFBMnMxRl93RzdqZ2lpNXFrYmNKZXhmNkNPTVdLY0cwUjVsNmxkaktZU2E0cHpGQnYxbW5SWUJjdE5qZnNMZUhJLU1oZjlQT1hPRXVFTXJwQlF6ZnU2RXdRZF9aYzRQdzA?oc=5)
+
+2026-11-28 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">cardiopatía</span>
+
+Source: [ConSalud](https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3ZQVnRvX1JlUXd2NGRNNHM4aWtuY3E0YXdndEpkb3hsVHc1XzRmT3RWTllLZHlZOEZYWXp1QWlxU25tYXJ2cUVraWtHZzNnalh6RVdxWXFBMnMxRl93RzdqZ2lpNXFrYmNKZXhmNkNPTVdLY0cwUjVsNmxkaktZU2E0cHpGQnYxbW5SWUJjdE5qZnNMZUhJLU1oZjlQT1hPRXVFTXJwQlF6ZnU2RXdRZF9aYzRQdzA?oc=5)
 
 ---
 
@@ -457,6 +513,22 @@ Source: [Daily Echo](https://news.google.com/rss/articles/CBMimAFBVV95cUxPNnRWVF
 2026-11-26 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesidad</span>
 
 Source: [Radio Televisión Canaria](https://news.google.com/rss/articles/CBMixgFBVV95cUxNM0swUWt4V0dXeWFpbnNkcEpFOVc0MUk3UXQtMF9rMmV5aFF5WTFFOXhCRm1oUVptZmk4Zk5EQ3NnSk9TZVFNaV9vQmdEOE1YX2lTY2w1RldxS0VxYTV0cHlUdXNfYmRWcnptczY2ZWpHNUc2a3o4T2tka1Z1NmFfRUV3dkllNGpZUkhBOUhIaWQ5STJ5b1VQc2hqVUg4bko4RTByX2Y5N0JkclBwaTFlYTZxM3c5YXpMcUNXd2pfX1B4SllqOUE?oc=5)
+
+---
+
+### [¿Comes alimentos ultraprocesados? Así influye su consumo en el riesgo cardiovascular - La Razón](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdkh2NHdoZElFdkVvLVBTSjFGMFM4TTl3R0pvRWdfamlEVGZDRWxhTWEzZmZxMHNPdWFCY0N0czBMUGJXSWZ2NEpLR0ZrYzZsVXZQamtxR2JEZldodFFwdjRxdDNnVm1QV3NHd0NxUS1DZlhYdk9XT0laamVmSlFyYWdweUJlSnE4Qlc0UDRmTzUtcG5ySEZURXhCaTJYbVByMW96OTRZMDU4dWZpZkhkUS1WWkNLa1FKLWxHY2xpLXdsZ2lpcjQ1c0Y0QXg1WGtuanMtTDVnTdIB6wFBVV95cUxQSjRsMmdkdmdwTnJST3l1c2xocGtueTBtc2JyVnRPUFZPQnhEeWZJT2FQVzFNTGItME9janRnMGhuS3NmTWVNUG9SQWlZZHJzdWJicm02cEZ1aGlDMExZM0J5bnBINDNmSnVEc25jdXFyYUdReGMyZllPR0lWVjBaWEZnSGdOcld3bnFJYllJWWFETnN5b0JqV1QzR1dmaGZDUW9UcDd5Tno0THdLa3dLV3dvRnFhWEFlTWUxU3QxWno5aHBVTDVSR0xkNWJmU2FyZXNGR1BuNDRPVlJhRWVJNjFmdkVyTjNmdHVj?oc=5)
+
+2026-11-26 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesidad</span>
+
+Source: [La Razón](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdkh2NHdoZElFdkVvLVBTSjFGMFM4TTl3R0pvRWdfamlEVGZDRWxhTWEzZmZxMHNPdWFCY0N0czBMUGJXSWZ2NEpLR0ZrYzZsVXZQamtxR2JEZldodFFwdjRxdDNnVm1QV3NHd0NxUS1DZlhYdk9XT0laamVmSlFyYWdweUJlSnE4Qlc0UDRmTzUtcG5ySEZURXhCaTJYbVByMW96OTRZMDU4dWZpZkhkUS1WWkNLa1FKLWxHY2xpLXdsZ2lpcjQ1c0Y0QXg1WGtuanMtTDVnTdIB6wFBVV95cUxQSjRsMmdkdmdwTnJST3l1c2xocGtueTBtc2JyVnRPUFZPQnhEeWZJT2FQVzFNTGItME9janRnMGhuS3NmTWVNUG9SQWlZZHJzdWJicm02cEZ1aGlDMExZM0J5bnBINDNmSnVEc25jdXFyYUdReGMyZllPR0lWVjBaWEZnSGdOcld3bnFJYllJWWFETnN5b0JqV1QzR1dmaGZDUW9UcDd5Tno0THdLa3dLV3dvRnFhWEFlTWUxU3QxWno5aHBVTDVSR0xkNWJmU2FyZXNGR1BuNDRPVlJhRWVJNjFmdkVyTjNmdHVj?oc=5)
+
+---
+
+### [Infosalus.- Las mujeres ya representan el 30% de los casos de cáncer de pulmón registrados por el GECP](https://news.google.com/rss/articles/CBMizAFBVV95cUxPVGpib0JUWlZfLXhLR0tQdjlpTGVodkRPREVNVlMyS0VEcFloTEhWYUNZMlR4UzVRU0xlOHp4VnVpem1KbXpneWdlR0o4c1J2V0tRQmU3dUhXZlZSeUlUejJJbjE4N250Q2FCTjZ3Rk5NXzdoS3dQa0gwN3dmSF92ZjVBS0dQZWJCNjZzTkxwb2FnNG5ncndBbzl1dnhud2VfM0pFSlN5WUVodUZRMTNWellrOEpOdlBZdUxkeHdqVUxyREpkdzJFb0xxdTk?oc=5)
+
+2026-11-26 <span class="news-indication-tag">tumor</span>
+
+Source: [Notimérica](https://news.google.com/rss/articles/CBMizAFBVV95cUxPVGpib0JUWlZfLXhLR0tQdjlpTGVodkRPREVNVlMyS0VEcFloTEhWYUNZMlR4UzVRU0xlOHp4VnVpem1KbXpneWdlR0o4c1J2V0tRQmU3dUhXZlZSeUlUejJJbjE4N250Q2FCTjZ3Rk5NXzdoS3dQa0gwN3dmSF92ZjVBS0dQZWJCNjZzTkxwb2FnNG5ncndBbzl1dnhud2VfM0pFSlN5WUVodUZRMTNWellrOEpOdlBZdUxkeHdqVUxyREpkdzJFb0xxdTk?oc=5)
 
 ---
 
@@ -828,6 +900,14 @@ Source: [Midi Libre](https://news.google.com/rss/articles/CBMikwJBVV95cUxOVWZqOV
 
 ---
 
+### [Diabetes und Luftverschmutzung: Neue Studie zeigt Zusammenhang mit schlechteren Stoffwechselwerten - idw – Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvRW8zWDVMLTVOU3FUaDhkdlROV0FtWlJoMWJ1c2dYLXBHeXNHZ0lsZFhFZHZWbHo4SGl5bnBTRXpqdkpYMC1ydDJGZw?oc=5)
+
+2026-11-24 <span class="news-indication-tag">diabetes</span>
+
+Source: [idw – Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvRW8zWDVMLTVOU3FUaDhkdlROV0FtWlJoMWJ1c2dYLXBHeXNHZ0lsZFhFZHZWbHo4SGl5bnBTRXpqdkpYMC1ydDJGZw?oc=5)
+
+---
+
 ### [Diabetes und Luftverschmutzung: Neue Studie zeigt Zusammenhang mit schlechteren Stoffwechselwerten - idw - Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0NWI1bEp6VGVBYXVDWm50Wm9lQjMxYUtFYVBwWmJBLWNLM2hQSUVqdS15OE5kWld4TFF6X0NSSVpkX3pnS1VmT3RhUQ?oc=5)
 
 2026-11-24 <span class="news-indication-tag">diabetes</span>
@@ -857,14 +937,6 @@ Source: [The New York Times](https://news.google.com/rss/articles/CBMidkFVX3lxTE
 2026-11-24 <span class="news-indication-tag">diabetes</span>
 
 Source: [Donaukurier](https://news.google.com/rss/articles/CBMizgFBVV95cUxQWDFMNlVsX2FjQ1M1dERSU21ucks3V0xETWdfQnBfUEczRFh5Tkt4ZzdockQ5Y3RzcGNJSlRTOHljbzdNTHRJZWdlR1B4cEQ2Zmo5VVA0eW5vQXVkN0VnekU0ejRWRzBoM2ZUcFVINlZmaHNjMGNlMnpId1dhbm9VaHdSQ3hwRmVGcWdsSUZQUy0zM0ZWTHBvRFZjblJNQnhLRTV0UjUtTmN5UDB6UUJFbVJkMzVWOWs1UUJoMF93RUFHY1VlTmh6cVNtOFRwQQ?oc=5)
-
----
-
-### [Tube Girl: Sabrina Bahsoon on being 'written off' as psychotic](https://news.google.com/rss/articles/CBMiW0FVX3lxTE10OUU1dHB4X05iZV9ndzdLWTBxUV94Y3pXbmx0TWRWVk5HcHBmbjNxOFRmT1ZmRUJiVUJYUXgtVFB4dUwyM0hKd09LTFZGQlBpdTBmaUpWb2Q3OVE?oc=5)
-
-2026-11-24 <span class="news-indication-tag">tumor</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE10OUU1dHB4X05iZV9ndzdLWTBxUV94Y3pXbmx0TWRWVk5HcHBmbjNxOFRmT1ZmRUJiVUJYUXgtVFB4dUwyM0hKd09LTFZGQlBpdTBmaUpWb2Q3OVE?oc=5)
 
 ---
 
@@ -1230,7 +1302,7 @@ Source: [Slate.fr](https://news.google.com/rss/articles/CBMivgFBVV95cUxQN3FmVEhj
 
 ### [« Personne n’avait fait le lien » : elle meurt d’un cancer du pancréas deux heures après le diagnostic - Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeHk1NGxqbUR0NHAwYmdsWFIwVk51U0k5ZWpZWDB4R2RscE9xbEs0dWJuZ3oyRlFZR1NNYmh4bTNIR1g0RF9IVDZNWHZNTkFxY0xLUDhqbUZPYS1JRlpTRDVhRkJaMDJCWTVzXzFCMlo3cnhpUUZhZ1M4U3dnQnRMZDljeWI2OWx6RDlqbnZUWUpGSWRNdHpqOVFSSmVzWkt1NnFCcW95bFRxUk84RGRhVjl5cEUwYnVnM0UtV1ZFSHFseHRkMWI2YlZNeUlkU3ZuX1NEZkJXZkNXcEpXSmkwZ1gtbGd5STBSd1hJ?oc=5)
 
-2026-11-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">diabète</span>
+2026-11-23 <span class="news-indication-tag">cancer</span>
 
 Source: [Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeHk1NGxqbUR0NHAwYmdsWFIwVk51U0k5ZWpZWDB4R2RscE9xbEs0dWJuZ3oyRlFZR1NNYmh4bTNIR1g0RF9IVDZNWHZNTkFxY0xLUDhqbUZPYS1JRlpTRDVhRkJaMDJCWTVzXzFCMlo3cnhpUUZhZ1M4U3dnQnRMZDljeWI2OWx6RDlqbnZUWUpGSWRNdHpqOVFSSmVzWkt1NnFCcW95bFRxUk84RGRhVjl5cEUwYnVnM0UtV1ZFSHFseHRkMWI2YlZNeUlkU3ZuX1NEZkJXZkNXcEpXSmkwZ1gtbGd5STBSd1hJ?oc=5)
 
@@ -6921,70 +6993,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi5AFBVV95cU
 2026-10-31 <span class="news-indication-tag">diabetes</span>
 
 Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcXpPT256YTdrOUdKWlI5QmROUmZyeWtFQ0xseGVaRjBpMzlGTTNweTlraXRta0V5UGJvcllPdjRNcFlUN0g3bjZSNGc3OWtiR1luTmp2TkpoS2JVTjdlSzl6OGFLN3l2SURHaUMyelR4VnQ4eWlURGVuRThJeEZhNEJ5eldyeWM0OERuYk5uY1o3cjQ0NjVPd0dlWG1fYXJjVlQ1MVQtQXBpQi1YTThVMExOVFNnZw?oc=5)
-
----
-
-### [Pontypool boy to go to US for cancer vaccine after drug withdrawn](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kWFNEWGNoSkNEQ0ZXNjFndjR1cGl0YVl4bTlYWGdxMnBBcjVISGVtb1BPRTFfVmhVR215TWZVZG5jOVJEbDMzLTlNMDZkWDZHWjc5NFVvaGtMVzhTS2c?oc=5)
-
-2026-10-30 <span class="news-indication-tag">cancer</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kWFNEWGNoSkNEQ0ZXNjFndjR1cGl0YVl4bTlYWGdxMnBBcjVISGVtb1BPRTFfVmhVR215TWZVZG5jOVJEbDMzLTlNMDZkWDZHWjc5NFVvaGtMVzhTS2c?oc=5)
-
----
-
-### [Dietitians Reveal the Dinner Formula They Recommend Most for Better Blood Sugar](https://news.google.com/rss/articles/CBMifkFVX3lxTFA3MzM0cjJPSnkwd0tXSnpGRGRXaHJLMUQ4b1JxZTl1R2h5Z29kbVp1Q2Q2MGl5RjdsTWNfRGdpUDVmZTZSX21yaVp5XzROQVpFMzJTNVBwbDVLMk9DRVE0RmtDaEZlbEtSLVNNaHJwRnVMLUZTczZLWEFSVGwtUQ?oc=5)
-
-2026-10-30 <span class="news-indication-tag">diabetes</span>
-
-Source: [EatingWell](https://news.google.com/rss/articles/CBMifkFVX3lxTFA3MzM0cjJPSnkwd0tXSnpGRGRXaHJLMUQ4b1JxZTl1R2h5Z29kbVp1Q2Q2MGl5RjdsTWNfRGdpUDVmZTZSX21yaVp5XzROQVpFMzJTNVBwbDVLMk9DRVE0RmtDaEZlbEtSLVNNaHJwRnVMLUZTczZLWEFSVGwtUQ?oc=5)
-
----
-
-### [Studie RESET for Remission: 54% erreichen nach 6 Monaten Remission - it boltwise](https://news.google.com/rss/articles/CBMinAFBVV95cUxOMl9OazFZVzljSDdvM3Q4WFRpa1dHeFVUeHg4WjJrOVNMUk45TlhPTnloemM3YXNSUmlCSENYcjI1VlNXZlVHYTVIS3hLMjYyZ0JvTjFuVnB0RXV6VEVoMG5SVlJ3MVl0N1EzTWsyRWxKa0IzZkhWYnlTNGJlQV81Z3VtclQ4VnhjdlNKcU85YmwxbG5hWEE5eHBFR0k?oc=5)
-
-2026-10-30 <span class="news-indication-tag">diabetes</span>
-
-Source: [it boltwise](https://news.google.com/rss/articles/CBMinAFBVV95cUxOMl9OazFZVzljSDdvM3Q4WFRpa1dHeFVUeHg4WjJrOVNMUk45TlhPTnloemM3YXNSUmlCSENYcjI1VlNXZlVHYTVIS3hLMjYyZ0JvTjFuVnB0RXV6VEVoMG5SVlJ3MVl0N1EzTWsyRWxKa0IzZkhWYnlTNGJlQV81Z3VtclQ4VnhjdlNKcU85YmwxbG5hWEE5eHBFR0k?oc=5)
-
----
-
-### ["Prendre soin de l’aidant, c’est prendre soin du malade" : le combat de Pierrick au côté de son épouse atteinte du cancer](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPeHQ2THVGcFFKVjZRbWlobGJBZVRXcXMycHJtUGFueWVKLTZLTV94X01HQjJSZThpMmkzWkluc2VDeUtXQTBiOGFGaElnRHR4b0pzTUVKTERVNS1UWURUeTZzOWt6UVlYaFp5ay12cW10dTR1NF9nZVFYUkFNMllPNlJCTEhZRi04RHFyZF9aVEtTQmt4TTBEYlZHdTNldGpTV21yNWoyYkp5Z1l3aGhPZVVRT1hsanRYckVQaVFwOGtydk1jR3ZueVBTVTlaS1NqSzdDMjE0WHltVmtDX3RyRWJjbS1CVXJkNlpFVnRMOV9JZVk3V1UyWE4tWnVRZw?oc=5)
-
-2026-10-30 <span class="news-indication-tag">cancer</span>
-
-Source: [lanouvellerepublique.fr](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPeHQ2THVGcFFKVjZRbWlobGJBZVRXcXMycHJtUGFueWVKLTZLTV94X01HQjJSZThpMmkzWkluc2VDeUtXQTBiOGFGaElnRHR4b0pzTUVKTERVNS1UWURUeTZzOWt6UVlYaFp5ay12cW10dTR1NF9nZVFYUkFNMllPNlJCTEhZRi04RHFyZF9aVEtTQmt4TTBEYlZHdTNldGpTV21yNWoyYkp5Z1l3aGhPZVVRT1hsanRYckVQaVFwOGtydk1jR3ZueVBTVTlaS1NqSzdDMjE0WHltVmtDX3RyRWJjbS1CVXJkNlpFVnRMOV9JZVk3V1UyWE4tWnVRZw?oc=5)
-
----
-
-### [Tumore al seno, 470 nuovi casi l’anno e 104 decessi: in 25 anni lo screening ne ha scoperti 3.800 in fase precoce](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNN2JrRlNxUm1VblY3bnBmdExKVHFXRkNTZGZFWGJrX3hGbGNIZ3VzZjNleEV3dnJaVERGQnJYeGc3TnFiUVY4bjdrbThHakxYZUpwb0NLMmhLcnhWX3pBNWdTR255cXFHT3I4UmVLTkJ6OEtQSFJ6dnljYUowcUZxdVlsWWNSNlNkZXh2SkczMUpSc2lQN0hqQVgzVmYweVFPd0ZseV93SHFlVEw3c19HLVhybkt6X2MxM1AwVGtVNEtNVEN6ZWpjSFE4aFZDWVRyR1hmaFVyQW1QS05ibk5BZk53?oc=5)
-
-2026-10-30 <span class="news-indication-tag">tumor</span>
-
-Source: [L'Adige](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNN2JrRlNxUm1VblY3bnBmdExKVHFXRkNTZGZFWGJrX3hGbGNIZ3VzZjNleEV3dnJaVERGQnJYeGc3TnFiUVY4bjdrbThHakxYZUpwb0NLMmhLcnhWX3pBNWdTR255cXFHT3I4UmVLTkJ6OEtQSFJ6dnljYUowcUZxdVlsWWNSNlNkZXh2SkczMUpSc2lQN0hqQVgzVmYweVFPd0ZseV93SHFlVEw3c19HLVhybkt6X2MxM1AwVGtVNEtNVEN6ZWpjSFE4aFZDWVRyR1hmaFVyQW1QS05ibk5BZk53?oc=5)
-
----
-
-### [Study Links Drinking 2 Sugary Sodas a Week to Higher Pancreatic Cancer Risk](https://news.google.com/rss/articles/CBMifkFVX3lxTFBROGtNc1lVcnhnc2hrSFdhX01PMHFuaElkRFJhSUFoX0RvWnByMm5Yc2gwc3VZUU5Hd3pteUtHclA0OF83RkpRazZyY2tpMzgzRXlXanl0QTMtZHlNRVdoaFZiS0JYZTk1Z3JCSXhuVnR0ZWdPbmdLWjhtOV9qZw?oc=5)
-
-2026-10-30 <span class="news-indication-tag">cancer</span>
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMifkFVX3lxTFBROGtNc1lVcnhnc2hrSFdhX01PMHFuaElkRFJhSUFoX0RvWnByMm5Yc2gwc3VZUU5Hd3pteUtHclA0OF83RkpRazZyY2tpMzgzRXlXanl0QTMtZHlNRVdoaFZiS0JYZTk1Z3JCSXhuVnR0ZWdPbmdLWjhtOV9qZw?oc=5)
-
----
-
-### [Cibi ultraprocessati, non contano solo le calorie: cosa succede al cervello e all'insulina - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi1gFBVV95cUxObmFaYVFsdi04QXdIVDZkX1RTWVI0MTBTUjJoRXVYMTdkTkZNR3JVOGJFVjdHem9DNGg2dmxuRWY1SE5hRG9aNXdaYlJfTDE2MmIzdTJ1V093c29lOGJ6a2pPakxoR1FBVnl5eFFtNElLLXp1OWxWc1VGOU5ySXFVbTFFNlNlRXh6LURiQkRnOFVhemJXd3FRdG1xN0N6Zm9Qb2d3ZE44M0VrTjk2MkF3bHFrUk5XZ3lfaG5jNkduRDFQTThvajRHNTVhWVFPZno1SzhxLUt30gG8AUFVX3lxTE85MkFzRVRhcHd5ZGxrdTBxX0pQZDdpUUVPelhHU1pLOFJKY2hMLUFyb2ZNZ0RyU1czbGdUTXhWcjBfSzVMYjJ6c2JoOUpVMVVwWmNMSU5nSlFiUmZrdENHenp2NHhtODBhR1ZQbW9xRXlpVWxMeC1nWnl0SFgxSUZrdjZOTEtXN3VDdWhYNnVReTVmS3p3cDdHNDhhcEVWakl6RloyX01xcXZGOUs3UU02S291bHljSk1jNV9o?oc=5)
-
-2026-10-30 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">ictus</span>
-
-Source: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi1gFBVV95cUxObmFaYVFsdi04QXdIVDZkX1RTWVI0MTBTUjJoRXVYMTdkTkZNR3JVOGJFVjdHem9DNGg2dmxuRWY1SE5hRG9aNXdaYlJfTDE2MmIzdTJ1V093c29lOGJ6a2pPakxoR1FBVnl5eFFtNElLLXp1OWxWc1VGOU5ySXFVbTFFNlNlRXh6LURiQkRnOFVhemJXd3FRdG1xN0N6Zm9Qb2d3ZE44M0VrTjk2MkF3bHFrUk5XZ3lfaG5jNkduRDFQTThvajRHNTVhWVFPZno1SzhxLUt30gG8AUFVX3lxTE85MkFzRVRhcHd5ZGxrdTBxX0pQZDdpUUVPelhHU1pLOFJKY2hMLUFyb2ZNZ0RyU1czbGdUTXhWcjBfSzVMYjJ6c2JoOUpVMVVwWmNMSU5nSlFiUmZrdENHenp2NHhtODBhR1ZQbW9xRXlpVWxMeC1nWnl0SFgxSUZrdjZOTEtXN3VDdWhYNnVReTVmS3p3cDdHNDhhcEVWakl6RloyX01xcXZGOUs3UU02S291bHljSk1jNV9o?oc=5)
-
----
-
-### [Tumore al pancreas, dalla Toscana l’appello di Ilenia: «Salvate mio padre col farmaco innovativo» - Il Tirreno](https://news.google.com/rss/articles/CBMisAFBVV95cUxObVNrNGFSX1d1NHRKaXlKcjk2R1gwZk9aZ3hDWEpkMUxQQWxKXzA2bkdHTU9la0ZNNUtGZ1B0S3piTHNhTW1TOEpIMllhSXhaSTRTSy1aU2JDSXBmWXByR2hKQTIteDk0N1Etel9DbWVIQnl4empqQndxaHp0WFFtdDVMeVoxWElCN092VmxSYThMRUV4S0p5em9XS2RTYzRENlBFYmY2MG92QlBicXBVQw?oc=5)
-
-2026-10-30 <span class="news-indication-tag">tumor</span>
-
-Source: [Il Tirreno](https://news.google.com/rss/articles/CBMisAFBVV95cUxObVNrNGFSX1d1NHRKaXlKcjk2R1gwZk9aZ3hDWEpkMUxQQWxKXzA2bkdHTU9la0ZNNUtGZ1B0S3piTHNhTW1TOEpIMllhSXhaSTRTSy1aU2JDSXBmWXByR2hKQTIteDk0N1Etel9DbWVIQnl4empqQndxaHp0WFFtdDVMeVoxWElCN092VmxSYThMRUV4S0p5em9XS2RTYzRENlBFYmY2MG92QlBicXBVQw?oc=5)
 
 ---
 
