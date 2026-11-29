@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Naltrexone. 0 predicted indications."
 permalink: /news/naltrexone/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # Naltrexone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Naltrexone?">
-<strong>Naltrexone</strong> currently has <strong>164 news articles</strong>, with 0 predicted indications.
+<strong>Naltrexone</strong> currently has <strong>163 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Naltrexone with the latest h
 <p><a href="{{ '/drugs/naltrexone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (164)
+## Related News (163)
 
 ### [Farmaci anti-obesità e mammografia, perdere peso rischia di far raddoppiare i richiami per controlli al seno - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMirwFBVV95cUxNN2dsNFRvSU5UZW4weW12YUlJZ05udHlIRGMxLU5IZnA0TTVpWEpraWRMeEd3Uk1zQmR2OEdPV2luUXl1UVIxalRuN1cxbmNqWXgzU0FBTzNoZ2hFYV9kV0w5dkIzTkNnRXZIS2lmcDJMSmExZ1dpd1QyaDJDRjlIbVRCT1hmR2JjTy02SmQ2VHVCNGhkVTl1dm9kcFNKTzhjdEYzNWZhMzFmeVliMGFZ?oc=5)
 
@@ -189,14 +189,6 @@ Source: [it boltwise](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaVYxO
 2026-11-25 <span class="news-indication-tag">obesità</span>
 
 Source: [ANSA](https://news.google.com/rss/articles/CBMilwJBVV95cUxOYU82LTQwMUF2YkQ5TTl6b2N4dGZxMDlPR0ZqczRHaFNwOERQT3VGQ0xnOU1UaWg2MzJtLWtEWVF5SHFLazg0ZTYwTW9EN2FoMk15dGdYc1RrNEw4d0d4X3VzS1FjMGxWYk9JbEt3YnBUSjJ1a1NXSUxKT2FYaE5xVmJWX1N4ZEpVbkN4UzBCaFMyUklUZGFFNDlRRUZaNlUzYkxRSDZBeEpSSFpISUdLTUpmbnp6dE13N2M4bG9Ed1ZCaTM1Sm8zeTZJR08wd1AyVXpmR1hpaWpFM014UzhmRzJfZWNNanZERGdkWHZqZmhmd3A2eFRtSlpuSTgtWU1aWU10VktMV2ZvMHIzTnhMQmZSVXpJT2_SAZwCQVVfeXFMUFM2NHRrbFZMUzdhbVRBM29rN3FmX09lSE8wcGlOQXFzdzJxelZsTlBKM0lvNjZyT2d2Z1VocXVTbVk5YktrWFZYSzZQRi1YQ19NQjhXMl9wb3NNUjlEaUhsOTEzd3U3UlFGeWZ3dDJUekNKMGx3UG9ncy1OSU5YSlFSUE41WDQ5YlhuVTNpSmVfWHlGaWFkRkd4ZUpJOVYtWTZyV2ZXLU43UDZaYlFubl9WS1JzTVdXWGRsTXNXc0lJU2FFSDktV21kSUh0aGNhV01HVzlRbGRyclJSN3BkUDFNbWJ3Q2d4dFkzQzFFWThrbVgyZjNBSGZwSGYxdjJwdEJDaVlITjhzc05uMnJXRFN4RGZ6SDhTTjhIeDk?oc=5)
-
----
-
-### [Perché i giovani italiani rischiano di invecchiare prima e peggio dei loro genitori](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMHFrREU4YzY2YnRmRTFDSWFXWGF5dmxnVC1kdVN4bkRoSTgweXkwaUxxblpZVnM4bXE0U0lJRFAxVU9SS0drY04tRTMyZWhIWW9WMFlUZi1HMF9jNGE0X3R0MjVmMHMzZ0RjM1RkNFFtV0VWZWhiWlpDWW51OHRpNTlBNVE4T3c4cXE5UExWNTA?oc=5)
-
-2026-11-25 <span class="news-indication-tag">obesità</span>
-
-Source: [Open](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMHFrREU4YzY2YnRmRTFDSWFXWGF5dmxnVC1kdVN4bkRoSTgweXkwaUxxblpZVnM4bXE0U0lJRFAxVU9SS0drY04tRTMyZWhIWW9WMFlUZi1HMF9jNGE0X3R0MjVmMHMzZ0RjM1RkNFFtV0VWZWhiWlpDWW51OHRpNTlBNVE4T3c4cXE5UExWNTA?oc=5)
 
 ---
 

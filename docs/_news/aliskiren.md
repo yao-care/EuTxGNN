@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Aliskiren. 6 predicted indications."
 permalink: /news/aliskiren/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # Aliskiren News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Aliskiren?">
-<strong>Aliskiren</strong> currently has <strong>773 news articles</strong>, with 6 predicted indications.
+<strong>Aliskiren</strong> currently has <strong>774 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page combines the AI-predicted indications for Aliskiren with the latest he
 <p><a href="{{ '/drugs/aliskiren/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (773)
+## Related News (774)
+
+### [Logran preservar la habilidad para programar de un ingeniero informático con un tumor cerebral - La Región](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeTRRX1ZjSFd3clpHcjVVdmFydEVfc0VXQndOSTViellqdTd4cGM3Tjd5Z2t6OVBhMzMwa0xBVGJ1T01TZkdMVHdDYVhpNVVQV3lhWGY0aWxwYnhWbTJjTmJaYzc5LUZoWUhsR3Rfa19ST25ha2ljZUZFdkVQNldFMHhQUXFjVUJVTHAtWkJXOUN1eXdoUWc4WFpFWVJ0RWlvNmViRzgwSVFHR18yUUdXb19Gbw?oc=5)
+
+2026-11-29 <span class="news-indication-tag">tumor</span>
+
+Source: [La Región](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeTRRX1ZjSFd3clpHcjVVdmFydEVfc0VXQndOSTViellqdTd4cGM3Tjd5Z2t6OVBhMzMwa0xBVGJ1T01TZkdMVHdDYVhpNVVQV3lhWGY0aWxwYnhWbTJjTmJaYzc5LUZoWUhsR3Rfa19ST25ha2ljZUZFdkVQNldFMHhQUXFjVUJVTHAtWkJXOUN1eXdoUWc4WFpFWVJ0RWlvNmViRzgwSVFHR18yUUdXb19Gbw?oc=5)
+
+---
 
 ### [Fast alle Herzinfarkte und Schlaganfälle stehen mit vier Risikofaktoren in Verbindung](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY2VjOEtpUHZLeGlpNVVtT29Kb1hBQ0VZeEVHaTBtRWFWc291UE1KTXhNcWlfbURQMlQ1NzlhVTR6cGU3R0tfeFlYNFJUcG5HMEFBUzlmZnNrSmpKM09taTUxbERyZldwYzhXcUlFSFhTVlFmQW9TcUMzSjhEWUxsTkowZTNhekxFdWd3Y0lrWXdIMlBwZS12aEZ1NkdKR3UyRDBoWVc3dmFPU1RkTnJLbmZkejlJRkJmZ1dzdHRZTVQ?oc=5)
 
@@ -85,6 +93,14 @@ Source: [Linternaute.com](https://news.google.com/rss/articles/CBMigAFBVV95cUxPR
 2026-11-28 <span class="news-indication-tag">cancer</span>
 
 Source: [The Courier](https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ3VKWVFWdnVrd3o4T3B2NmlOdG5vT3BGbFVpSElQTVZpenJ3Ny1JNlRyM1BZaVpXTzdaUjZkdUdzcHUxMU9Hcmg4OVBpc3JBU2NTdGtTNnd6ME5fWHZsbjd2bW9oVU5mZzVBVUtTanpXcjVEVTZfMjZud0RsMHh0R1E2OU1PdkV3Z2JaLUJKYWhUTWlSV29yVXp1SE90LW84bnIwcHVNNW5jN0VVVjRTQ3ZybEo?oc=5)
+
+---
+
+### [Un análisis de sangre puede revelar qué pacientes con cáncer colorrectal se benefician más de la quimioterapia](https://news.google.com/rss/articles/CBMiggJBVV95cUxPLUtnU1JmU3RQREJUOEpXUmZjOUs2OS1DR3diZGFUa3BIUHN6OGU2UkI4dm96NXpQLU1TblJQM0NVcFI3UTByemM3Z0NEWURGS0lZcklSUDRSMk9mNWhMZUIyM3JaZnczQXZsazloOXV5TzFKNWNaV1dVM19yTzVla0dPbDdRaTdqTWJPYlFnVk80Zm5KVnZ2cWdCU1pySDQyTnh2bVJDRk9mS0FwQ0VrNjBfSUhtajZnUlMyUnRlVTk5aVFSNy1ybXFqbjkxdGd6dXBqd3RjcjBnMEZSaDhwa1QwN3dwUjZoRFo2cTJmZWt2c2RSUzEtNDVmSG1QWnBybmc?oc=5)
+
+2026-11-28 <span class="news-indication-tag">tumor</span>
+
+Source: [ConSalud](https://news.google.com/rss/articles/CBMiggJBVV95cUxPLUtnU1JmU3RQREJUOEpXUmZjOUs2OS1DR3diZGFUa3BIUHN6OGU2UkI4dm96NXpQLU1TblJQM0NVcFI3UTByemM3Z0NEWURGS0lZcklSUDRSMk9mNWhMZUIyM3JaZnczQXZsazloOXV5TzFKNWNaV1dVM19yTzVla0dPbDdRaTdqTWJPYlFnVk80Zm5KVnZ2cWdCU1pySDQyTnh2bVJDRk9mS0FwQ0VrNjBfSUhtajZnUlMyUnRlVTk5aVFSNy1ybXFqbjkxdGd6dXBqd3RjcjBnMEZSaDhwa1QwN3dwUjZoRFo2cTJmZWt2c2RSUzEtNDVmSG1QWnBybmc?oc=5)
 
 ---
 
@@ -248,19 +264,19 @@ Source: [WELT](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSDBrTjZIUXFJ
 
 ---
 
-### [Caffè, ictus e infarto: a fare la differenza, nel bene e nel male, è il numero di tazzine](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeWFDOUVpVGtyVDNVejJuMHg3ZGtTRENaX2htUWl3S1NiZUVWZ0k4emxSQkFOd3BlVmdfRjR1b1hreThTSkJ6dUJEOGlMS1VTbTB4NjFPNDRIY3dXSmlmZ05pVWVjbS0yQzNzU3JGdnJqWGJpdUJHT2Nab0VjdS1DaGhEcDVJZm93NGNid1JyYUsyNjFyZmdKaUZmVjJlMDNLY3pybkdWc0VYVGRkdFBleWprazQzZWhlckVGb3R3cUFOSmxlRHJXemNhaWQ5ejBTY3c?oc=5)
-
-2026-11-27 <span class="news-indication-tag">ictus</span>
-
-Source: [Mondosanità](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeWFDOUVpVGtyVDNVejJuMHg3ZGtTRENaX2htUWl3S1NiZUVWZ0k4emxSQkFOd3BlVmdfRjR1b1hreThTSkJ6dUJEOGlMS1VTbTB4NjFPNDRIY3dXSmlmZ05pVWVjbS0yQzNzU3JGdnJqWGJpdUJHT2Nab0VjdS1DaGhEcDVJZm93NGNid1JyYUsyNjFyZmdKaUZmVjJlMDNLY3pybkdWc0VYVGRkdFBleWprazQzZWhlckVGb3R3cUFOSmxlRHJXemNhaWQ5ejBTY3c?oc=5)
-
----
-
 ### [«Je ne suis plus en mode survie, je vis» : l’attente grandit autour du daraxonrasib, un traitement prometteur contre le cancer du pancréas](https://news.google.com/rss/articles/CBMiqgJBVV95cUxNMzhJY2NZM3JZUkV5ZW9sQUJDQ1hRRXIwVjVGYlhFTXVRMU1tMVphZDdNMXpNVHFxckZITDA3ckxyZXVYNlF3OTV6MVRqcTMtMlVBbW9mQmtIMHlJS2xmOXk1Z1FPQ0VlRzdvSEhVRDRyaHNodkJDYnpZNmw2SGp5SG9sLTZpcjJsYS1JdzdnSjdhMkRRSVRYaGJnOGZ2OGFqelplNEFvUkMyNWg1eWo5R2Q5TzV4TzR3THp4NjNVNktzOHNuWERrVWk0Sk91MmJCemNya1JtSG1td0dJQzJaYVFfZ0RFWk9MbkxHYWdTNWJiZmM1Q2dKZnFjQWRldzdoRjBKc2JVUHV2Vmx4bWRhVm5ZRUgzQjVHZURmMXNzMnpMTUFSUWJHQmh3?oc=5)
 
 2026-11-27 <span class="news-indication-tag">cancer</span>
 
 Source: [Libération](https://news.google.com/rss/articles/CBMiqgJBVV95cUxNMzhJY2NZM3JZUkV5ZW9sQUJDQ1hRRXIwVjVGYlhFTXVRMU1tMVphZDdNMXpNVHFxckZITDA3ckxyZXVYNlF3OTV6MVRqcTMtMlVBbW9mQmtIMHlJS2xmOXk1Z1FPQ0VlRzdvSEhVRDRyaHNodkJDYnpZNmw2SGp5SG9sLTZpcjJsYS1JdzdnSjdhMkRRSVRYaGJnOGZ2OGFqelplNEFvUkMyNWg1eWo5R2Q5TzV4TzR3THp4NjNVNktzOHNuWERrVWk0Sk91MmJCemNya1JtSG1td0dJQzJaYVFfZ0RFWk9MbkxHYWdTNWJiZmM1Q2dKZnFjQWRldzdoRjBKc2JVUHV2Vmx4bWRhVm5ZRUgzQjVHZURmMXNzMnpMTUFSUWJHQmh3?oc=5)
+
+---
+
+### [Caffè, ictus e infarto: a fare la differenza, nel bene e nel male, è il numero di tazzine](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeWFDOUVpVGtyVDNVejJuMHg3ZGtTRENaX2htUWl3S1NiZUVWZ0k4emxSQkFOd3BlVmdfRjR1b1hreThTSkJ6dUJEOGlMS1VTbTB4NjFPNDRIY3dXSmlmZ05pVWVjbS0yQzNzU3JGdnJqWGJpdUJHT2Nab0VjdS1DaGhEcDVJZm93NGNid1JyYUsyNjFyZmdKaUZmVjJlMDNLY3pybkdWc0VYVGRkdFBleWprazQzZWhlckVGb3R3cUFOSmxlRHJXemNhaWQ5ejBTY3c?oc=5)
+
+2026-11-27 <span class="news-indication-tag">ictus</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeWFDOUVpVGtyVDNVejJuMHg3ZGtTRENaX2htUWl3S1NiZUVWZ0k4emxSQkFOd3BlVmdfRjR1b1hreThTSkJ6dUJEOGlMS1VTbTB4NjFPNDRIY3dXSmlmZ05pVWVjbS0yQzNzU3JGdnJqWGJpdUJHT2Nab0VjdS1DaGhEcDVJZm93NGNid1JyYUsyNjFyZmdKaUZmVjJlMDNLY3pybkdWc0VYVGRkdFBleWprazQzZWhlckVGb3R3cUFOSmxlRHJXemNhaWQ5ejBTY3c?oc=5)
 
 ---
 
@@ -6213,14 +6229,6 @@ Source: [My-personaltrainer](https://news.google.com/rss/articles/CBMiwwFBVV95cU
 2026-10-30 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xR0FQV2lkQXVMdkpmeDE4VHN6b3VLY0hzUEJ0bEVPRkZlSnhaLVRpTGhZTDVpWnFqNVV3bWRBQnFORF9tV2VxNVpudmUxbjhwY01vZmRLMGhSSHRiYVE?oc=5)
-
----
-
-### [Manuel Albi, ginecólogo: "El cáncer de cuello de útero es uno de los pocos tumores potencialmente eliminables a escala global" - El Confidencial](https://news.google.com/rss/articles/CBMitwFBVV95cUxNUnppXzFMODM1REkzR3NPeHE1eXN3dnByTVBJTU9tc2d6UFV1clp5RGpOS2Z1Z092RlBmazh0TFZ6SkN4a0Qxam02T0U5cW5iUTNFUkVWNHR5cU5UYXgxU1BwYXFKZWZTLVdQeHoxSEtQeDk1RVQ5Qjl4Wk4yLUE3eVhvaV9KMmpBaHJjVjA4SUR1am11a0dHaGpvYnNsSklvbzBLLUxKb3Rmd25JRGM2Rm1mblJHd0k?oc=5)
-
-2026-10-30 <span class="news-indication-tag">tumor</span>
-
-Source: [El Confidencial](https://news.google.com/rss/articles/CBMitwFBVV95cUxNUnppXzFMODM1REkzR3NPeHE1eXN3dnByTVBJTU9tc2d6UFV1clp5RGpOS2Z1Z092RlBmazh0TFZ6SkN4a0Qxam02T0U5cW5iUTNFUkVWNHR5cU5UYXgxU1BwYXFKZWZTLVdQeHoxSEtQeDk1RVQ5Qjl4Wk4yLUE3eVhvaV9KMmpBaHJjVjA4SUR1am11a0dHaGpvYnNsSklvbzBLLUxKb3Rmd25JRGM2Rm1mblJHd0k?oc=5)
 
 ---
 

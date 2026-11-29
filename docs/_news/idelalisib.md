@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Idelalisib. 6 predicted indications."
 permalink: /news/idelalisib/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # Idelalisib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Idelalisib?">
-<strong>Idelalisib</strong> currently has <strong>544 news articles</strong>, with 6 predicted indications.
+<strong>Idelalisib</strong> currently has <strong>545 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page combines the AI-predicted indications for Idelalisib with the latest h
 <p><a href="{{ '/drugs/idelalisib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (544)
+## Related News (545)
+
+### [Logran preservar la habilidad para programar de un ingeniero informático con un tumor cerebral - La Región](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeTRRX1ZjSFd3clpHcjVVdmFydEVfc0VXQndOSTViellqdTd4cGM3Tjd5Z2t6OVBhMzMwa0xBVGJ1T01TZkdMVHdDYVhpNVVQV3lhWGY0aWxwYnhWbTJjTmJaYzc5LUZoWUhsR3Rfa19ST25ha2ljZUZFdkVQNldFMHhQUXFjVUJVTHAtWkJXOUN1eXdoUWc4WFpFWVJ0RWlvNmViRzgwSVFHR18yUUdXb19Gbw?oc=5)
+
+2026-11-29 <span class="news-indication-tag">tumor</span>
+
+Source: [La Región](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeTRRX1ZjSFd3clpHcjVVdmFydEVfc0VXQndOSTViellqdTd4cGM3Tjd5Z2t6OVBhMzMwa0xBVGJ1T01TZkdMVHdDYVhpNVVQV3lhWGY0aWxwYnhWbTJjTmJaYzc5LUZoWUhsR3Rfa19ST25ha2ljZUZFdkVQNldFMHhQUXFjVUJVTHAtWkJXOUN1eXdoUWc4WFpFWVJ0RWlvNmViRzgwSVFHR18yUUdXb19Gbw?oc=5)
+
+---
 
 ### [Krebs: Checken Sie hier, wie gut Sie sich schützen und was Sie noch tun können](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVzNKaVpnbXIyZVZlM1BDU2JTbTlNU2c1TFk4NkFiSlpKUmpJSW9MNVFGcjgtNUhFX05wN0ZZbmlCY0VBYXhmSWtzdWVJd3dEZTRWWFUzMkZmbkczb0JCWnowTDU0N243azVIcksxSElXRE9YSm9KdkhwSlZjbnpTVGtKMVg5aEdnRkpqcWQ2ZExPcHU2dWh0WkRmemdvN0Z2Ty1PbGl3NFBWcXk1TjlyUFRZU29ySURVZEQ2N2g4TDZ2UGJDaWhUN0FpV2trVFpITWc?oc=5)
 
@@ -77,6 +85,14 @@ Source: [Linternaute.com](https://news.google.com/rss/articles/CBMigAFBVV95cUxPR
 2026-11-28 <span class="news-indication-tag">cancer</span>
 
 Source: [The Courier](https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ3VKWVFWdnVrd3o4T3B2NmlOdG5vT3BGbFVpSElQTVZpenJ3Ny1JNlRyM1BZaVpXTzdaUjZkdUdzcHUxMU9Hcmg4OVBpc3JBU2NTdGtTNnd6ME5fWHZsbjd2bW9oVU5mZzVBVUtTanpXcjVEVTZfMjZud0RsMHh0R1E2OU1PdkV3Z2JaLUJKYWhUTWlSV29yVXp1SE90LW84bnIwcHVNNW5jN0VVVjRTQ3ZybEo?oc=5)
+
+---
+
+### [Un análisis de sangre puede revelar qué pacientes con cáncer colorrectal se benefician más de la quimioterapia](https://news.google.com/rss/articles/CBMiggJBVV95cUxPLUtnU1JmU3RQREJUOEpXUmZjOUs2OS1DR3diZGFUa3BIUHN6OGU2UkI4dm96NXpQLU1TblJQM0NVcFI3UTByemM3Z0NEWURGS0lZcklSUDRSMk9mNWhMZUIyM3JaZnczQXZsazloOXV5TzFKNWNaV1dVM19yTzVla0dPbDdRaTdqTWJPYlFnVk80Zm5KVnZ2cWdCU1pySDQyTnh2bVJDRk9mS0FwQ0VrNjBfSUhtajZnUlMyUnRlVTk5aVFSNy1ybXFqbjkxdGd6dXBqd3RjcjBnMEZSaDhwa1QwN3dwUjZoRFo2cTJmZWt2c2RSUzEtNDVmSG1QWnBybmc?oc=5)
+
+2026-11-28 <span class="news-indication-tag">tumor</span>
+
+Source: [ConSalud](https://news.google.com/rss/articles/CBMiggJBVV95cUxPLUtnU1JmU3RQREJUOEpXUmZjOUs2OS1DR3diZGFUa3BIUHN6OGU2UkI4dm96NXpQLU1TblJQM0NVcFI3UTByemM3Z0NEWURGS0lZcklSUDRSMk9mNWhMZUIyM3JaZnczQXZsazloOXV5TzFKNWNaV1dVM19yTzVla0dPbDdRaTdqTWJPYlFnVk80Zm5KVnZ2cWdCU1pySDQyTnh2bVJDRk9mS0FwQ0VrNjBfSUhtajZnUlMyUnRlVTk5aVFSNy1ybXFqbjkxdGd6dXBqd3RjcjBnMEZSaDhwa1QwN3dwUjZoRFo2cTJmZWt2c2RSUzEtNDVmSG1QWnBybmc?oc=5)
 
 ---
 
@@ -4381,14 +4397,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3
 2026-10-30 <span class="news-indication-tag">tumor</span>
 
 Source: [My-personaltrainer](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRXU0NE1yTEctV0tVUFoySHVTS0RfRllIV2hzLWZBc1g3LXFYMU0ybzA0ZDBhalFsLU9tSm80RkZqd2dKRlVmMXJ5WXhqdzF4dWx2U1k1YlRaeExueHdkWmM3dXV1T19GVjRrVFJESDNmR2QyQm5JX3NWRlFDb0VqR3FxVldzMGxUNlFGYTZQY2Zuc2RtRGtnVmNsR05RR1g3dFlsSFUwMWd0SjdrNGxnLXZUMjF1ZndiNHZ4S21nUU5JdG8?oc=5)
-
----
-
-### [Manuel Albi, ginecólogo: "El cáncer de cuello de útero es uno de los pocos tumores potencialmente eliminables a escala global" - El Confidencial](https://news.google.com/rss/articles/CBMitwFBVV95cUxNUnppXzFMODM1REkzR3NPeHE1eXN3dnByTVBJTU9tc2d6UFV1clp5RGpOS2Z1Z092RlBmazh0TFZ6SkN4a0Qxam02T0U5cW5iUTNFUkVWNHR5cU5UYXgxU1BwYXFKZWZTLVdQeHoxSEtQeDk1RVQ5Qjl4Wk4yLUE3eVhvaV9KMmpBaHJjVjA4SUR1am11a0dHaGpvYnNsSklvbzBLLUxKb3Rmd25JRGM2Rm1mblJHd0k?oc=5)
-
-2026-10-30 <span class="news-indication-tag">tumor</span>
-
-Source: [El Confidencial](https://news.google.com/rss/articles/CBMitwFBVV95cUxNUnppXzFMODM1REkzR3NPeHE1eXN3dnByTVBJTU9tc2d6UFV1clp5RGpOS2Z1Z092RlBmazh0TFZ6SkN4a0Qxam02T0U5cW5iUTNFUkVWNHR5cU5UYXgxU1BwYXFKZWZTLVdQeHoxSEtQeDk1RVQ5Qjl4Wk4yLUE3eVhvaV9KMmpBaHJjVjA4SUR1am11a0dHaGpvYnNsSklvbzBLLUxKb3Rmd25JRGM2Rm1mblJHd0k?oc=5)
 
 ---
 
