@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Semaglutide. 0 predicted indications."
 permalink: /news/semaglutide/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # Semaglutide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Semaglutide?">
-<strong>Semaglutide</strong> currently has <strong>74 news articles</strong>, with 0 predicted indications.
+<strong>Semaglutide</strong> currently has <strong>73 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Semaglutide with the latest 
 
 </div>
 
-## Related News (74)
+## Related News (73)
 
 ### [Farmaci anti-obesità e mammografia, perdere peso rischia di far raddoppiare i richiami per controlli al seno - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMirwFBVV95cUxNN2dsNFRvSU5UZW4weW12YUlJZ05udHlIRGMxLU5IZnA0TTVpWEpraWRMeEd3Uk1zQmR2OEdPV2luUXl1UVIxalRuN1cxbmNqWXgzU0FBTzNoZ2hFYV9kV0w5dkIzTkNnRXZIS2lmcDJMSmExZ1dpd1QyaDJDRjlIbVRCT1hmR2JjTy02SmQ2VHVCNGhkVTl1dm9kcFNKTzhjdEYzNWZhMzFmeVliMGFZ?oc=5)
 
@@ -612,14 +612,6 @@ Source: [Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMi0gFBVV9
 2026-11-01 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">obésité</span>
 
 Source: [Les Echos](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQMHVuOHhHa0xjT0pFczU0X2hPRVZKLTRqOUQ3NEItNEpJak84b3BVSnhuYTJNbnNmN19qckRxR096ZzZSRFphellBV1NpejA5bmNJVUhwMVhVZ01wOWJ4dlFEYXBCdDJCbWpwYndwTi1jNzNvMmRudE53VEhqbW85TVRjSjladEN3bTlIbEttMHozRldJZEpwNzA0UGFiYndRcUthb2V0dTZnamFDWGpiM2FNTU1WR2FUdFBMM2RCbmFqdGFJWm02enlKZ1NfM280VjJYRGZONWJCeWt3Ry0zdVJsQUV1OVFGbnAwc1BCVWZaeWs?oc=5)
-
----
-
-### [Il farmaco anti-obesità Wegovy in compresse: data, prezzo, rimborso… tutto sull’arrivo del trattamento in Italia.](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdjVVNy1oRzNIdDVtNkxsQ1lQbVUtQXJtWTZoSXg3a0xOdVBjaGRmNk92Vy01ZHhsSnBJMjl2ME9mSElncjBYNnJwQlF5c0twQ2o4c1RQTkYzeEZZd0Y0d1R6VFAzMHRfaFBrakRCbXFmNzZOako3bEc1VEl6MEZmalJ0RnR1WTNKZ0ZOWEpCcVhONDdNYVZHN1ZIMjBDWFJuTzVBOTNVM1JmT2dzXzNHaU9LOFE4dXZvd3dCcFYwbE14a3NWcERfX1g5RmdxR00zV2o5cUZ4SzVmWTA2ZlZ1QjlLLXRELUE?oc=5)
-
-2026-10-30 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">obesità</span>
-
-Source: [My-personaltrainer](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdjVVNy1oRzNIdDVtNkxsQ1lQbVUtQXJtWTZoSXg3a0xOdVBjaGRmNk92Vy01ZHhsSnBJMjl2ME9mSElncjBYNnJwQlF5c0twQ2o4c1RQTkYzeEZZd0Y0d1R6VFAzMHRfaFBrakRCbXFmNzZOako3bEc1VEl6MEZmalJ0RnR1WTNKZ0ZOWEpCcVhONDdNYVZHN1ZIMjBDWFJuTzVBOTNVM1JmT2dzXzNHaU9LOFE4dXZvd3dCcFYwbE14a3NWcERfX1g5RmdxR00zV2o5cUZ4SzVmWTA2ZlZ1QjlLLXRELUE?oc=5)
 
 ---
 

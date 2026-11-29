@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Lonafarnib. 1 predicted indications."
 permalink: /news/lonafarnib/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # Lonafarnib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Lonafarnib?">
-<strong>Lonafarnib</strong> currently has <strong>115 news articles</strong>, with 1 predicted indications.
+<strong>Lonafarnib</strong> currently has <strong>116 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,23 @@ This page combines the AI-predicted indications for Lonafarnib with the latest h
 <p><a href="{{ '/drugs/lonafarnib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (115)
+## Related News (116)
+
+### [Kaffeetrinken zu den falschen Zeiten kann dem Herzen unbemerkt schaden.](https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkY4N2JhZFRlZjNVN1o2TTU4bzZJUWtoYTJWOFBNNnNsUDRFRlNDQjNTNEcxRGIwcHdVU0c1dkw1bVhQemNmVTF0cmh1NzBOWDhUUFJRVGpZZnF6QTRoanFjNml4dnU4N2NPUzhjLWxrRGFiOGp1WjVtaTJKYWUzR0d2empBREZuMXc?oc=5)
+
+2026-11-29 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">Herzerkrankung</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkY4N2JhZFRlZjNVN1o2TTU4bzZJUWtoYTJWOFBNNnNsUDRFRlNDQjNTNEcxRGIwcHdVU0c1dkw1bVhQemNmVTF0cmh1NzBOWDhUUFJRVGpZZnF6QTRoanFjNml4dnU4N2NPUzhjLWxrRGFiOGp1WjVtaTJKYWUzR0d2empBREZuMXc?oc=5)
+
+---
+
+### [Exact date TWO common blood pressure tablets are set to be discontinued in UK as urgent supply statement issued - The Sun](https://news.google.com/rss/articles/CBMikAFBVV95cUxQLUJJSTQ5Qmp4NmRObF9MYWNhUHh0bk9fSF9mczQxdlZLQTRXRzF2VDlmV2FnV3R5SHhfRkxBUHYwR2E0VFM1NFF4ZFlFMWdlSW0wNmFfT3UzcXlZcl9WSm8xTV8wX0ZRc281SE5fN2pUMmFSeUNuRm9oQTRGRjBGZmpBTzBDT0YtNzY1QlZzWFc?oc=5)
+
+2026-11-28 <span class="news-indication-tag">hypertension</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMikAFBVV95cUxQLUJJSTQ5Qmp4NmRObF9MYWNhUHh0bk9fSF9mczQxdlZLQTRXRzF2VDlmV2FnV3R5SHhfRkxBUHYwR2E0VFM1NFF4ZFlFMWdlSW0wNmFfT3UzcXlZcl9WSm8xTV8wX0ZRc281SE5fN2pUMmFSeUNuRm9oQTRGRjBGZmpBTzBDT0YtNzY1QlZzWFc?oc=5)
+
+---
 
 ### [Artrite reumatoide, quando si sta meglio si possono ridurre i farmaci biologici? Cosa accade dopo tre anni](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPYm1YbFpnSnFxTW9fV1pUMm5HR3JGZ3B6M1lyYzBoNnhfa0d0Q3Q4bF82bmpaZUcwRFd2MUVycjFyWHg3cU9vZHVHaXUtdkpzNkkzU1VMYS16bGdVVExtVkpKRTQzZ3gzSUtwZ2xQNHU0eUxCdjZDb0cxTmxubmxHN2tkWVAxVXVOZFRmRmd6MDc5RHhfU1RQQWJLT2k1WV9aU0dvNm5uWUVyUjhZWC1PbHNZQXpYakRBTklRdUlwTVEtY2h2dzJDSVhPTWtfQmZUYjZWamJqT0JKckJxMF9ZT01zTDAzc25mOHhJRGhOVTY3d1pndkRZ?oc=5)
 
@@ -944,14 +960,6 @@ Source: [The Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZzh2ZDlCN
 2026-10-31 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">psoriasis</span>
 
 Source: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5EbTN6NmltakVfS3U2SVdEdkFzSU1lSGM5RFBjOHFyNU13V213MDl5aUxtV1lVdTVORDZHUnB1ZjJjQQ?oc=5)
-
----
-
-### [Cardiologists Agree—This Common Food Is Fantastic for Lowering Blood Pressure](https://news.google.com/rss/articles/CBMid0FVX3lxTE5VdEY0RVNyTXVDM1dfeExMRGJfZXpWZVlHMWpqV1Rlamw2ZmFaX1ZEb1Zrc3JCQTVvbDktMENQSU14bjJRelFPTHBUUDl5MGdtUXB1Q2R2aU56THpYV1F1TmVZaUYzaktZRWFrWlhneW4wVm43cXc4?oc=5)
-
-2026-10-30 <span class="news-indication-tag">high blood pressure</span>
-
-Source: [EatingWell](https://news.google.com/rss/articles/CBMid0FVX3lxTE5VdEY0RVNyTXVDM1dfeExMRGJfZXpWZVlHMWpqV1Rlamw2ZmFaX1ZEb1Zrc3JCQTVvbDktMENQSU14bjJRelFPTHBUUDl5MGdtUXB1Q2R2aU56THpYV1F1TmVZaUYzaktZRWFrWlhneW4wVm43cXc4?oc=5)
 
 ---
 

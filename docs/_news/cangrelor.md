@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cangrelor. 0 predicted indications."
 permalink: /news/cangrelor/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # Cangrelor News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Cangrelor?">
-<strong>Cangrelor</strong> currently has <strong>24 news articles</strong>, with 0 predicted indications.
+<strong>Cangrelor</strong> currently has <strong>25 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page combines the AI-predicted indications for Cangrelor with the latest he
 <p><a href="{{ '/drugs/cangrelor/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [Kaffeetrinken zu den falschen Zeiten kann dem Herzen unbemerkt schaden.](https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkY4N2JhZFRlZjNVN1o2TTU4bzZJUWtoYTJWOFBNNnNsUDRFRlNDQjNTNEcxRGIwcHdVU0c1dkw1bVhQemNmVTF0cmh1NzBOWDhUUFJRVGpZZnF6QTRoanFjNml4dnU4N2NPUzhjLWxrRGFiOGp1WjVtaTJKYWUzR0d2empBREZuMXc?oc=5)
+
+2026-11-29 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">Herzerkrankung</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkY4N2JhZFRlZjNVN1o2TTU4bzZJUWtoYTJWOFBNNnNsUDRFRlNDQjNTNEcxRGIwcHdVU0c1dkw1bVhQemNmVTF0cmh1NzBOWDhUUFJRVGpZZnF6QTRoanFjNml4dnU4N2NPUzhjLWxrRGFiOGp1WjVtaTJKYWUzR0d2empBREZuMXc?oc=5)
+
+---
 
 ### [Cannabiskonsum: Studie warnt vor Herzerkrankungen und Schlaganfällen - mgo medizin](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUXZrMEYwYmlnbk1jWWsydTU4SVFTSnhYQTY1MTA5NGdBYTV3aDZRbFJzcl8tTC1ic01uak1waVFQRkhHNjRGclRLNnVaZlpjNWwxMUJheGZMRkFMdXgtTExYTkRTRko4OHhFaThzeHUzMDBoaUE2emRSSXUtNkpkcndKMXpvbUVrdFp4TQ?oc=5)
 

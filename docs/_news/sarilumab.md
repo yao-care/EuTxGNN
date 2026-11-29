@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Sarilumab?">
-<strong>Sarilumab</strong> currently has <strong>68 news articles</strong>, with 0 predicted indications.
+<strong>Sarilumab</strong> currently has <strong>70 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page combines the AI-predicted indications for Sarilumab with the latest he
 <p><a href="{{ '/drugs/sarilumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (68)
+## Related News (70)
+
+### [In Vietnam gibt es 2,2 Millionen Menschen mit COPD, und die Präventionsbemühungen müssen verstärkt werden.](https://news.google.com/rss/articles/CBMijwFBVV95cUxQX2tUamV5c1o5c2gxLWxUV25LRVV2WGxxNDlpREIycVZJa0l3al85LUlBVjhrQnR6azRtdzRlUU5MTUg3V0k1aDAyVVlORGdUN2hBaURxc2JxUjA3QlNxOWhZbUVKSkVjYVJUTlFmdFdoVUp3TkhOY3Z4UHRfRXZjaUNVRVhZX0wyUVBFVWVTMA?oc=5)
+
+2026-11-29 <span class="news-indication-tag">copd</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxQX2tUamV5c1o5c2gxLWxUV25LRVV2WGxxNDlpREIycVZJa0l3al85LUlBVjhrQnR6azRtdzRlUU5MTUg3V0k1aDAyVVlORGdUN2hBaURxc2JxUjA3QlNxOWhZbUVKSkVjYVJUTlFmdFdoVUp3TkhOY3Z4UHRfRXZjaUNVRVhZX0wyUVBFVWVTMA?oc=5)
+
+---
+
+### [Ursache von chronischen Darmentzündungen: Welche Rolle spielt die Ernährung?](https://news.google.com/rss/articles/CBMizAFBVV95cUxQZUlhZk15SnFLX3RvWV9Qb0JaVHdUX3REUVV0VEpVUGUwNmFxTnNDajhLOUdLbG9NUU5DYmZDRlMtRG42Rnh5ZS01N1Ztc010aFl3VER6ZUFjRnpYVzV4UHZuMGlrNVM2OU9NODJfdmltNndCcjg0akFNUHdFelp3UjlZbFUtNTQ0Rlhla3FDSFVCVENpODczSndrOEg4S0VJbE9JVk5uMVR6SmNEMm9IX3prVldJRVJneVJrV3dYajV5eDI1U1hzNjUtVVU?oc=5)
+
+2026-11-29 <span class="news-indication-tag">Morbus Crohn</span>
+
+Source: [T-Online](https://news.google.com/rss/articles/CBMizAFBVV95cUxQZUlhZk15SnFLX3RvWV9Qb0JaVHdUX3REUVV0VEpVUGUwNmFxTnNDajhLOUdLbG9NUU5DYmZDRlMtRG42Rnh5ZS01N1Ztc010aFl3VER6ZUFjRnpYVzV4UHZuMGlrNVM2OU9NODJfdmltNndCcjg0akFNUHdFelp3UjlZbFUtNTQ0Rlhla3FDSFVCVENpODczSndrOEg4S0VJbE9JVk5uMVR6SmNEMm9IX3prVldJRVJneVJrV3dYajV5eDI1U1hzNjUtVVU?oc=5)
+
+---
 
 ### [Artrite reumatoide, quando si sta meglio si possono ridurre i farmaci biologici? Cosa accade dopo tre anni](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPYm1YbFpnSnFxTW9fV1pUMm5HR3JGZ3B6M1lyYzBoNnhfa0d0Q3Q4bF82bmpaZUcwRFd2MUVycjFyWHg3cU9vZHVHaXUtdkpzNkkzU1VMYS16bGdVVExtVkpKRTQzZ3gzSUtwZ2xQNHU0eUxCdjZDb0cxTmxubmxHN2tkWVAxVXVOZFRmRmd6MDc5RHhfU1RQQWJLT2k1WV9aU0dvNm5uWUVyUjhZWC1PbHNZQXpYakRBTklRdUlwTVEtY2h2dzJDSVhPTWtfQmZUYjZWamJqT0JKckJxMF9ZT01zTDAzc25mOHhJRGhOVTY3d1pndkRZ?oc=5)
 

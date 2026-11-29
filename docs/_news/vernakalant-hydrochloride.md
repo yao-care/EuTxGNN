@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Vernakalant Hydrochloride?">
-<strong>Vernakalant Hydrochloride</strong> currently has <strong>325 news articles</strong>, with 0 predicted indications.
+<strong>Vernakalant Hydrochloride</strong> currently has <strong>328 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,13 +29,53 @@ This page combines the AI-predicted indications for Vernakalant Hydrochloride wi
 <p><a href="{{ '/drugs/vernakalant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (325)
+## Related News (328)
+
+### [Una misma dieta, resultados diferentes: la ciencia avanza hacia una nutrición personalizada frente a la obesidad - Salud a Diario](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNV2JLamY3SjVCWDRpYjBkcXNRdlFwU3NScnhTY3VWbTJ4UHlTODR5aHAxX0pvRkJKbmp4ZWhHUGx0QTNYXzAzbFNlb01uZ0dnNjhlUFRlMlRXQ1Y1UHpsYlp1ay15dEhOZkFkT1ZRMXdwamNxdzlRcmRBbEhtNUt1c3JPRUQzVHZ3YjhPRWNKVzBlVG1rSk5qSWlGLUdEWkhxU19YN2F2S1NySEtpejBVcEZ2ZngwakNSV2lYUXFpNUlCblEyVmd2SklER3RkVmxwOUVkMkxJWXowZ19NM0JJUWI4cWJJVnFT?oc=5)
+
+2026-11-29 <span class="news-indication-tag">obesidad</span>
+
+Source: [Salud a Diario](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNV2JLamY3SjVCWDRpYjBkcXNRdlFwU3NScnhTY3VWbTJ4UHlTODR5aHAxX0pvRkJKbmp4ZWhHUGx0QTNYXzAzbFNlb01uZ0dnNjhlUFRlMlRXQ1Y1UHpsYlp1ay15dEhOZkFkT1ZRMXdwamNxdzlRcmRBbEhtNUt1c3JPRUQzVHZ3YjhPRWNKVzBlVG1rSk5qSWlGLUdEWkhxU19YN2F2S1NySEtpejBVcEZ2ZngwakNSV2lYUXFpNUlCblEyVmd2SklER3RkVmxwOUVkMkxJWXowZ19NM0JJUWI4cWJJVnFT?oc=5)
+
+---
+
+### [La estigmatización y las barreras económicas dificultan la atención a las personas con obesidad en España](https://news.google.com/rss/articles/CBMizwFBVV95cUxOTGo1X1lUSFFMNV9ILVN4T3I5UE1MNGFXS0RlUlRJMlJSTGUySGVwZWgyWHIzbmQ2UlZsUGlEdmtrU1dyWUdpY1lPOEVrLVdtcDVWOUhyMDFPS3dhVlh3TUhGUkU3T3gzQVJ0akxfRGlCSmpqcnNUQ2g5RUU3clVFd0sxVFVRRGctaXMyOEw5cEwwdFNHUlNuOVVRU2xiMEg1V3F3dk51SjRoNXBQQmV6eDl6TnBReTRfQWliUVdjN19ySjVPYlY5QXJXSFROaDg?oc=5)
+
+2026-11-29 <span class="news-indication-tag">obesidad</span>
+
+Source: [iSanidad](https://news.google.com/rss/articles/CBMizwFBVV95cUxOTGo1X1lUSFFMNV9ILVN4T3I5UE1MNGFXS0RlUlRJMlJSTGUySGVwZWgyWHIzbmQ2UlZsUGlEdmtrU1dyWUdpY1lPOEVrLVdtcDVWOUhyMDFPS3dhVlh3TUhGUkU3T3gzQVJ0akxfRGlCSmpqcnNUQ2g5RUU3clVFd0sxVFVRRGctaXMyOEw5cEwwdFNHUlNuOVVRU2xiMEg1V3F3dk51SjRoNXBQQmV6eDl6TnBReTRfQWliUVdjN19ySjVPYlY5QXJXSFROaDg?oc=5)
+
+---
+
+### [Niedrige Temperaturen können gefährlich für das Herz sein – Symptome, die Sie nicht ignorieren sollten.](https://news.google.com/rss/articles/CBMidkFVX3lxTE90bHJDQzZ4MDQ2SWRBZFc5cW1PVHlUZ3FSVTh5MVdWblNtQjRPT2ZaVk5oemdBak9sZUJyUDd6UEU3U2UzMlpsb3llaEdMVWhZaDhxcUdJUVR4X3N4ZXFuVmhEMmViclF3QTJVNDM3c1ZvQUpIaEE?oc=5)
+
+2026-11-29 <span class="news-indication-tag">Schlaganfall</span>
+
+Source: [KoSSev](https://news.google.com/rss/articles/CBMidkFVX3lxTE90bHJDQzZ4MDQ2SWRBZFc5cW1PVHlUZ3FSVTh5MVdWblNtQjRPT2ZaVk5oemdBak9sZUJyUDd6UEU3U2UzMlpsb3llaEdMVWhZaDhxcUdJUVR4X3N4ZXFuVmhEMmViclF3QTJVNDM3c1ZvQUpIaEE?oc=5)
+
+---
+
+### [Patienten betrachten Magnesium als „Wundermittel“ gegen Schlaflosigkeit; ein Arzt warnt eindringlich.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQVM3YUxWWGlyWEhBZDh1TEt0czJIT25DU1UtaTZwWUNQX3ZBRllJOFdwakNadTZvb08xZDFyVFJ0UjZveFY5MVYwTUR3dWp5U1F3Tm1yTDFqRUN5UkpSdHpRTmp1ZU01bXd0TDYyYUw1a3ljZm5FaExGeWNNTzNjNmNNWDZoRzFXbWc1MS1UYTk0LVJiLWJV?oc=5)
+
+2026-11-28 <span class="news-indication-tag">Schlaganfall</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQVM3YUxWWGlyWEhBZDh1TEt0czJIT25DU1UtaTZwWUNQX3ZBRllJOFdwakNadTZvb08xZDFyVFJ0UjZveFY5MVYwTUR3dWp5U1F3Tm1yTDFqRUN5UkpSdHpRTmp1ZU01bXd0TDYyYUw1a3ljZm5FaExGeWNNTzNjNmNNWDZoRzFXbWc1MS1UYTk0LVJiLWJV?oc=5)
+
+---
 
 ### [Fast alle Herzinfarkte und Schlaganfälle stehen mit vier Risikofaktoren in Verbindung](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY2VjOEtpUHZLeGlpNVVtT29Kb1hBQ0VZeEVHaTBtRWFWc291UE1KTXhNcWlfbURQMlQ1NzlhVTR6cGU3R0tfeFlYNFJUcG5HMEFBUzlmZnNrSmpKM09taTUxbERyZldwYzhXcUlFSFhTVlFmQW9TcUMzSjhEWUxsTkowZTNhekxFdWd3Y0lrWXdIMlBwZS12aEZ1NkdKR3UyRDBoWVc3dmFPU1RkTnJLbmZkejlJRkJmZ1dzdHRZTVQ?oc=5)
 
 2026-11-28 <span class="news-indication-tag">Schlaganfall</span>
 
 Source: [scinexx](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY2VjOEtpUHZLeGlpNVVtT29Kb1hBQ0VZeEVHaTBtRWFWc291UE1KTXhNcWlfbURQMlQ1NzlhVTR6cGU3R0tfeFlYNFJUcG5HMEFBUzlmZnNrSmpKM09taTUxbERyZldwYzhXcUlFSFhTVlFmQW9TcUMzSjhEWUxsTkowZTNhekxFdWd3Y0lrWXdIMlBwZS12aEZ1NkdKR3UyRDBoWVc3dmFPU1RkTnJLbmZkejlJRkJmZ1dzdHRZTVQ?oc=5)
+
+---
+
+### [L'«ora d'oro» dell'ictus: i 3 sintomi neurologici da riconoscere subito per limitare i danni cerebrali](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOXlldEhSQWxKS2JfVVYyZlBNRDNBTlR3b0RPN2RFOFhXSGhYeVZ6NFVGU1hYeWhSeGNGVW9vNkZPYkZMRVhlYTJYVW5WR1hxcDVOOEgzUmlDdWdWS1F6ZzFGZjRfSGp2aFVKc0VjUzhQb0dLczFUUERoYi1pdW9Xa3lwbS1BbHBpdnNTdHBhQjFkSFMxQzQ2bmJkNTE0dmhiVjA3QVRwZ3M5YTFvV0hFQVZCTHBHQVVkWllTU3hjb3pKX1pGOWhiempjM1FCYnQ0VVdVLTlHdUVXUmNQTktTcE1TM3ViSmhqdlhB?oc=5)
+
+2026-11-28 <span class="news-indication-tag">ictus</span>
+
+Source: [My-personaltrainer](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOXlldEhSQWxKS2JfVVYyZlBNRDNBTlR3b0RPN2RFOFhXSGhYeVZ6NFVGU1hYeWhSeGNGVW9vNkZPYkZMRVhlYTJYVW5WR1hxcDVOOEgzUmlDdWdWS1F6ZzFGZjRfSGp2aFVKc0VjUzhQb0dLczFUUERoYi1pdW9Xa3lwbS1BbHBpdnNTdHBhQjFkSFMxQzQ2bmJkNTE0dmhiVjA3QVRwZ3M5YTFvV0hFQVZCTHBHQVVkWllTU3hjb3pKX1pGOWhiempjM1FCYnQ0VVdVLTlHdUVXUmNQTktTcE1TM3ViSmhqdlhB?oc=5)
 
 ---
 
@@ -444,6 +484,14 @@ Source: [Orange Actualités](https://news.google.com/rss/articles/CBMimwJBVV95cU
 2026-11-23 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">obesidad</span>
 
 Source: [IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQME0tZVNsQU9UV2NjQ1dwbDJ5dWVzSmFVRGVIZ0pQRHJOYlg3dEhET0h0SzZyM0F0SldwZEJLVGg3ZlN0OWljVXVIS0VzaVA1VUFnQ1Y1Qnppdm5ZZEhfdXBSS2lueUZ1TWF0NlNrRDVWWm14UWdIRDB2eTNLSzJBRFp1Um1DdHg4eG4zS1M2ZHJlN3pOZk4xX3oyUER4REVrWU44TlJHVU8tSjZHQkp2SzdvZFZWamlDMXk0REw1Ty01UTjSAb4BQVVfeXFMTWRQWkgydklIV2I2R2NMMkZadXFkaDFtM2N2T2dhZDY5ZTFqWjdVcHhFU0dGZTlWZ1llS3I1V0gxdGlqSE1ab2dpb3JyblUwaVdHcVoxWmlEaVkwRzZmMjRWUlhKLUhvNnhGbUFEdHcwRTI1N25hUXllOWNZS3RYWjFiTmMwWEJkNDh3Zy1lOXZnUnlTeU8wSEpTa1hOT1RKZUZ0MlRyUDR5RnBXVDdLWUw1RzUxWTlfU29mWnhadw?oc=5)
+
+---
+
+### [Adipositas: Semaglutid senkt auch Gewicht von Kindern zwischen sechs und zwölf Jahren](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQejFnS1hnRjhpcndvajhyREdVaUZLUEI1a2ZOMW9Va3ljSnB5U0pQSVBKY3d4WDQ4ZFRpMDNVOXFvc0FUTGQ0R2JpVDJiMHROLWVnYmg4SE40cGYteG91emZIcVhJUDNrN2ZVYkhXYnEtU3ZFSXljdnllcjFpVmlzcDE3dGlLT0ZxM01tcHpxUjFXUmEzNGp2S0FOY3JRUFZoZXY4SnpMcVVWRnFSTkJrU2FFQlI2LWstNkFFam01al80U0VjQ3NZSm1CYTRyc01LcFAwd1FhVnVYTkF5TlBGOXFJX2J1YTFm?oc=5)
+
+2026-11-23 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">Adipositas</span>
+
+Source: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQejFnS1hnRjhpcndvajhyREdVaUZLUEI1a2ZOMW9Va3ljSnB5U0pQSVBKY3d4WDQ4ZFRpMDNVOXFvc0FUTGQ0R2JpVDJiMHROLWVnYmg4SE40cGYteG91emZIcVhJUDNrN2ZVYkhXYnEtU3ZFSXljdnllcjFpVmlzcDE3dGlLT0ZxM01tcHpxUjFXUmEzNGp2S0FOY3JRUFZoZXY4SnpMcVVWRnFSTkJrU2FFQlI2LWstNkFFam01al80U0VjQ3NZSm1CYTRyc01LcFAwd1FhVnVYTkF5TlBGOXFJX2J1YTFm?oc=5)
 
 ---
 
@@ -2604,30 +2652,6 @@ Source: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi3AFBVV95cUx
 2026-10-30 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">ictus</span>
 
 Source: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi1gFBVV95cUxObmFaYVFsdi04QXdIVDZkX1RTWVI0MTBTUjJoRXVYMTdkTkZNR3JVOGJFVjdHem9DNGg2dmxuRWY1SE5hRG9aNXdaYlJfTDE2MmIzdTJ1V093c29lOGJ6a2pPakxoR1FBVnl5eFFtNElLLXp1OWxWc1VGOU5ySXFVbTFFNlNlRXh6LURiQkRnOFVhemJXd3FRdG1xN0N6Zm9Qb2d3ZE44M0VrTjk2MkF3bHFrUk5XZ3lfaG5jNkduRDFQTThvajRHNTVhWVFPZno1SzhxLUt30gG8AUFVX3lxTE85MkFzRVRhcHd5ZGxrdTBxX0pQZDdpUUVPelhHU1pLOFJKY2hMLUFyb2ZNZ0RyU1czbGdUTXhWcjBfSzVMYjJ6c2JoOUpVMVVwWmNMSU5nSlFiUmZrdENHenp2NHhtODBhR1ZQbW9xRXlpVWxMeC1nWnl0SFgxSUZrdjZOTEtXN3VDdWhYNnVReTVmS3p3cDdHNDhhcEVWakl6RloyX01xcXZGOUs3UU02S291bHljSk1jNV9o?oc=5)
-
----
-
-### [Il farmaco anti-obesità Wegovy in compresse: data, prezzo, rimborso… tutto sull’arrivo del trattamento in Italia.](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdjVVNy1oRzNIdDVtNkxsQ1lQbVUtQXJtWTZoSXg3a0xOdVBjaGRmNk92Vy01ZHhsSnBJMjl2ME9mSElncjBYNnJwQlF5c0twQ2o4c1RQTkYzeEZZd0Y0d1R6VFAzMHRfaFBrakRCbXFmNzZOako3bEc1VEl6MEZmalJ0RnR1WTNKZ0ZOWEpCcVhONDdNYVZHN1ZIMjBDWFJuTzVBOTNVM1JmT2dzXzNHaU9LOFE4dXZvd3dCcFYwbE14a3NWcERfX1g5RmdxR00zV2o5cUZ4SzVmWTA2ZlZ1QjlLLXRELUE?oc=5)
-
-2026-10-30 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">obesità</span>
-
-Source: [My-personaltrainer](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdjVVNy1oRzNIdDVtNkxsQ1lQbVUtQXJtWTZoSXg3a0xOdVBjaGRmNk92Vy01ZHhsSnBJMjl2ME9mSElncjBYNnJwQlF5c0twQ2o4c1RQTkYzeEZZd0Y0d1R6VFAzMHRfaFBrakRCbXFmNzZOako3bEc1VEl6MEZmalJ0RnR1WTNKZ0ZOWEpCcVhONDdNYVZHN1ZIMjBDWFJuTzVBOTNVM1JmT2dzXzNHaU9LOFE4dXZvd3dCcFYwbE14a3NWcERfX1g5RmdxR00zV2o5cUZ4SzVmWTA2ZlZ1QjlLLXRELUE?oc=5)
-
----
-
-### ['A stroke aged 43 changed my sense of who I was,' says Oxford man](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xR0FQV2lkQXVMdkpmeDE4VHN6b3VLY0hzUEJ0bEVPRkZlSnhaLVRpTGhZTDVpWnFqNVV3bWRBQnFORF9tV2VxNVpudmUxbjhwY01vZmRLMGhSSHRiYVE?oc=5)
-
-2026-10-30 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xR0FQV2lkQXVMdkpmeDE4VHN6b3VLY0hzUEJ0bEVPRkZlSnhaLVRpTGhZTDVpWnFqNVV3bWRBQnFORF9tV2VxNVpudmUxbjhwY01vZmRLMGhSSHRiYVE?oc=5)
-
----
-
-### [UK government’s obesity plan ‘doomed to fail’, MPs warn - The Guardian](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTzZyRnJTdTc5dURoeE5PUVEzSXA1NXN3WkRZRlZFT3ZqZzZuc1ctOXEtQnNvd0dUZmw1dEtuN2Fjc0NQZVQ4Qmxsc0pLV283ZW5BOTg2eEhoa0JxRlJiWXZiSVNrdVJpYU5HQzFhcXZ3MGloc2UzSmgzanRJaU1RUjR5MlFVbG1xSkktM01BMm10UWNS?oc=5)
-
-2026-10-30 <span class="news-indication-tag">obesity</span>
-
-Source: [The Guardian](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTzZyRnJTdTc5dURoeE5PUVEzSXA1NXN3WkRZRlZFT3ZqZzZuc1ctOXEtQnNvd0dUZmw1dEtuN2Fjc0NQZVQ4Qmxsc0pLV283ZW5BOTg2eEhoa0JxRlJiWXZiSVNrdVJpYU5HQzFhcXZ3MGloc2UzSmgzanRJaU1RUjR5MlFVbG1xSkktM01BMm10UWNS?oc=5)
 
 ---
 

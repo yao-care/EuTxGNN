@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Olanzapine. 2 predicted indications."
 permalink: /news/olanzapine/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # Olanzapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Olanzapine?">
-<strong>Olanzapine</strong> currently has <strong>65 news articles</strong>, with 2 predicted indications.
+<strong>Olanzapine</strong> currently has <strong>67 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,23 @@ This page combines the AI-predicted indications for Olanzapine with the latest h
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (65)
+## Related News (67)
+
+### [Serotonina, scoperto un nuovo meccanismo che ne regola il rilascio: perché interessa la ricerca sulla depressione](https://news.google.com/rss/articles/CBMigAJBVV95cUxQSEJSRmpiSU5XZFBJSXAtc0JGdDcxZW1TaWlpM1ZxVU9NaFozaTJtWXVkTW50SnlwQWUwV2FhTTJ1VzN1dHNzaXA3ZXdvb0doR0dOOG9UR0MwN0Fhdm1mNkF6eWJ2WmcyV3gyU1llSHZsMWRUR2NldlBQbngzSk9Ubi1sSEszYnpjdlpEQWZ6bHMtT01hMVhPZ3lLc0RieW04MUVqUVFnQkoyeFdBMWNQX0h5N0tQb0tfZmt2RjFPWWd2enJScVVwblRXME9hT2FIQTdET1pRVXlkVm10SExtRHJhcDBKcHNiUGxIa3Z5U3lLVVN4VlotcVdkUGFmelJj?oc=5)
+
+2026-11-29 <span class="news-indication-tag">depression</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMigAJBVV95cUxQSEJSRmpiSU5XZFBJSXAtc0JGdDcxZW1TaWlpM1ZxVU9NaFozaTJtWXVkTW50SnlwQWUwV2FhTTJ1VzN1dHNzaXA3ZXdvb0doR0dOOG9UR0MwN0Fhdm1mNkF6eWJ2WmcyV3gyU1llSHZsMWRUR2NldlBQbngzSk9Ubi1sSEszYnpjdlpEQWZ6bHMtT01hMVhPZ3lLc0RieW04MUVqUVFnQkoyeFdBMWNQX0h5N0tQb0tfZmt2RjFPWWd2enJScVVwblRXME9hT2FIQTdET1pRVXlkVm10SExtRHJhcDBKcHNiUGxIa3Z5U3lLVVN4VlotcVdkUGFmelJj?oc=5)
+
+---
+
+### [Relacionan los efectos de un fármaco contra el VIH en la microbiota intestinal con la depresión - Junta de Andalucía](https://news.google.com/rss/articles/CBMiywFBVV95cUxQa2NLRDFvaFZPQXI4MXk4MHUyeVZEMzd1OEp5N1p1LUZsRjNSM1VRUldGS3BObFJaZmk0Q2dkeXVuT3dfNEsyRWQ1c3ZEM1BfTU5wV0YxQ3NvaWJpdmZINUl4Uk1Jd0gwZmlZT3hkVnlRSEV3dE9MaTRrYl9WdGVLNF9VaHg0R29DQzh6VE5rT1lKOHFmREFlV2tKZkNQT25GaklMdDhaSi1hSTBFaG5zMWRsakpxUC1MM3JZc2dwTVJSeWhwNndOUVJhWQ?oc=5)
+
+2026-11-28 <span class="news-indication-tag">depresión</span>
+
+Source: [Junta de Andalucía](https://news.google.com/rss/articles/CBMiywFBVV95cUxQa2NLRDFvaFZPQXI4MXk4MHUyeVZEMzd1OEp5N1p1LUZsRjNSM1VRUldGS3BObFJaZmk0Q2dkeXVuT3dfNEsyRWQ1c3ZEM1BfTU5wV0YxQ3NvaWJpdmZINUl4Uk1Jd0gwZmlZT3hkVnlRSEV3dE9MaTRrYl9WdGVLNF9VaHg0R29DQzh6VE5rT1lKOHFmREFlV2tKZkNQT25GaklMdDhaSi1hSTBFaG5zMWRsakpxUC1MM3JZc2dwTVJSeWhwNndOUVJhWQ?oc=5)
+
+---
 
 ### [Relacionan los efectos de un fármaco contra el VIH en la microbiota intestinal con la depresión - Fundación Descubre](https://news.google.com/rss/articles/CBMizwFBVV95cUxQY3ZuN2xOdFlkM1djWEdnQ2VVTzRtNjU2b3hXN242NWZzc0NhbzM3TmRncEFUYWllWnA2XzhYdmR3TUZxYTRDZTdDWm81V3lremN3YmppMHRrdlhCM09LcUoxVHVHQTNFUUJoYWtEcDJWNWVaYV9XSm5nM21LbnRJeXNBUHFqZnRYWjRBeDQ3a1l0US11bmpXa093bkJfcVhYWTV4V2gwZTNoOXVmMGZtRnN2R1dzdV8tU1lNUXNuVUdMTnREWEhiR2xGN2ZVMDg?oc=5)
 

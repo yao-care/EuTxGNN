@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Ixekizumab?">
-<strong>Ixekizumab</strong> currently has <strong>567 news articles</strong>, with 0 predicted indications.
+<strong>Ixekizumab</strong> currently has <strong>573 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,55 @@ This page combines the AI-predicted indications for Ixekizumab with the latest h
 <p><a href="{{ '/drugs/ixekizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (567)
+## Related News (573)
+
+### [Krebs: Checken Sie hier, wie gut Sie sich schützen und was Sie noch tun können](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVzNKaVpnbXIyZVZlM1BDU2JTbTlNU2c1TFk4NkFiSlpKUmpJSW9MNVFGcjgtNUhFX05wN0ZZbmlCY0VBYXhmSWtzdWVJd3dEZTRWWFUzMkZmbkczb0JCWnowTDU0N243azVIcksxSElXRE9YSm9KdkhwSlZjbnpTVGtKMVg5aEdnRkpqcWQ2ZExPcHU2dWh0WkRmemdvN0Z2Ty1PbGl3NFBWcXk1TjlyUFRZU29ySURVZEQ2N2g4TDZ2UGJDaWhUN0FpV2trVFpITWc?oc=5)
+
+2026-11-29 <span class="news-indication-tag">Krebs</span>
+
+Source: [BILD](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVzNKaVpnbXIyZVZlM1BDU2JTbTlNU2c1TFk4NkFiSlpKUmpJSW9MNVFGcjgtNUhFX05wN0ZZbmlCY0VBYXhmSWtzdWVJd3dEZTRWWFUzMkZmbkczb0JCWnowTDU0N243azVIcksxSElXRE9YSm9KdkhwSlZjbnpTVGtKMVg5aEdnRkpqcWQ2ZExPcHU2dWh0WkRmemdvN0Z2Ty1PbGl3NFBWcXk1TjlyUFRZU29ySURVZEQ2N2g4TDZ2UGJDaWhUN0FpV2trVFpITWc?oc=5)
+
+---
+
+### [Tumore del seno, anche gli uomini si ammalano ma rischiano di più nel lungo periodo: lo studio su oltre 150mila pazienti](https://news.google.com/rss/articles/CBMiigJBVV95cUxPTXFnU0EwME1taVNjcWpOb3pROWF6TG9HLVhieUtwcWpyVU9jUmNOci1nVTlralg4em9ZR3cxU0ZsTWJJdVNxQW5aM3NHcFFMOUh5aFlVT3Z6Ylk2c2lzbWJaZXhwQ2JHb3dXQUY0dEdOS2dGcktpVy0zbnRNbHgtY1lCUC1fbUFqU0hkWGMxSU0xZm1DcF81bVVRdmozdll0M1k0elBQaE10N2NSMDB3ckpxRllXM3BKQWIyb2hSZGFwZ3plN3dWeUExQU1EU3BaUEs3SGNEN3hHdjhyanFlaWo2T0JCd2NzOUNsMGZHeUdkUHc0RmhSalFEUU9DZ0RnRG9YbkVNMVBfQQ?oc=5)
+
+2026-11-29 <span class="news-indication-tag">tumor</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMiigJBVV95cUxPTXFnU0EwME1taVNjcWpOb3pROWF6TG9HLVhieUtwcWpyVU9jUmNOci1nVTlralg4em9ZR3cxU0ZsTWJJdVNxQW5aM3NHcFFMOUh5aFlVT3Z6Ylk2c2lzbWJaZXhwQ2JHb3dXQUY0dEdOS2dGcktpVy0zbnRNbHgtY1lCUC1fbUFqU0hkWGMxSU0xZm1DcF81bVVRdmozdll0M1k0elBQaE10N2NSMDB3ckpxRllXM3BKQWIyb2hSZGFwZ3plN3dWeUExQU1EU3BaUEs3SGNEN3hHdjhyanFlaWo2T0JCd2NzOUNsMGZHeUdkUHc0RmhSalFEUU9DZ0RnRG9YbkVNMVBfQQ?oc=5)
+
+---
+
+### [I’m a lung cancer specialist. You don’t have to be a smoker to be at risk - The Telegraph](https://news.google.com/rss/articles/CBMilgFBVV95cUxQVHhuWDNIMHZSRGFBRkZ6dm51RGxNeS1mV2sxdjZyQjJBSTFINEtpc3B6WjFabmJhN052dEVwT3RqVEtWN0ZYc3JRem5aZHVwaXBGRHlvNk5TbHdiYzhrMk1EblNtYVkzTnZMMnl3VlR0UGZ4TmhhSGhBUVZYajR3Y1pMc0ZGZmMzaU5VVWxCSlp2NVlibEE?oc=5)
+
+2026-11-29 <span class="news-indication-tag">cancer</span>
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMilgFBVV95cUxQVHhuWDNIMHZSRGFBRkZ6dm51RGxNeS1mV2sxdjZyQjJBSTFINEtpc3B6WjFabmJhN052dEVwT3RqVEtWN0ZYc3JRem5aZHVwaXBGRHlvNk5TbHdiYzhrMk1EblNtYVkzTnZMMnl3VlR0UGZ4TmhhSGhBUVZYajR3Y1pMc0ZGZmMzaU5VVWxCSlp2NVlibEE?oc=5)
+
+---
+
+### [Berrino e Villarini, il libro su cosa mangiare per prevenire i tumori: «No cibi ultraprocessati. Sì cereali integrali e verdura di stagione. A Natale? Preferite il panettone artigianale» - Corriere della Sera](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOajg3UGFkelRGN0ZTQlhCZjRVX0dmakhObExadEg4Z2h2cWdzbGphQTBBUGttcGxKZEI0bFplcl90aGJOTnJfY0U4MnpLalV1Y016QUYwSDQwUldjNWpTSXBqMGtsaTRSRXN6M29jejZiSTg5Z3FKSXpEWVFxMlZjNVN1OWcxajZPSnhodF9aSzlRSW4yTU9oTXNJdDBwUFIxZXRfT0hmUHE5QUpqZm9EZlBOSHhQT09uRVNoNnJDNUVCTTAyV01yNFEwd0dHWG1pOXVmS0lycVFDTTBBeDVKM2Zfa0lxdHBvdldVeXVRMDh1U2s0QmtqMW95Y1FKbFI1bElsaFRTQ3BxSzd3ZERWRnJIa3A3YzhyeHFaUnAyUS0tNkpqT3lscGctckZuZC1YM2tTa1Fxa1fSAb4CQVVfeXFMT3REMWlVMXdlaWJQcGhHMmhualhmYlRRNkQtRTRoZW5ST3NveXJ4anpIUzViU1FUbzZrRlllSkduSDFmMVhwQ2JXNWc3LUFJWWpuV2NuMUlURFRZYWxhZVNuYTh2bFhHTVU3ckY4OWdjV0VJdVF6ckU5ekZFRndZbGtGMk5JYTZOQU9Kc1I4TlEzMW13djJwMDRHbjU1ZTI2QjJHcFJxdmdGbkUwdGhEM1JXbFJWWE9TNE9GMnVvbjBxb1hxcDM5dEJ2NFNRdlJzd253SlJ5cE9xSzlaYmdGanBpdnFtUjF5RWNKeWZleDE4SWhBWThPRktRYV9nc3R4WkZBbk1xQmpMclF3RjZ5NXNNTlZXaUpNeXh1YUZTaUpwOHppbEJxOWhjZ2NoTmdPbHFvallwQUhqOVQ0VXZB?oc=5)
+
+2026-11-29 <span class="news-indication-tag">tumor</span>
+
+Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOajg3UGFkelRGN0ZTQlhCZjRVX0dmakhObExadEg4Z2h2cWdzbGphQTBBUGttcGxKZEI0bFplcl90aGJOTnJfY0U4MnpLalV1Y016QUYwSDQwUldjNWpTSXBqMGtsaTRSRXN6M29jejZiSTg5Z3FKSXpEWVFxMlZjNVN1OWcxajZPSnhodF9aSzlRSW4yTU9oTXNJdDBwUFIxZXRfT0hmUHE5QUpqZm9EZlBOSHhQT09uRVNoNnJDNUVCTTAyV01yNFEwd0dHWG1pOXVmS0lycVFDTTBBeDVKM2Zfa0lxdHBvdldVeXVRMDh1U2s0QmtqMW95Y1FKbFI1bElsaFRTQ3BxSzd3ZERWRnJIa3A3YzhyeHFaUnAyUS0tNkpqT3lscGctckZuZC1YM2tTa1Fxa1fSAb4CQVVfeXFMT3REMWlVMXdlaWJQcGhHMmhualhmYlRRNkQtRTRoZW5ST3NveXJ4anpIUzViU1FUbzZrRlllSkduSDFmMVhwQ2JXNWc3LUFJWWpuV2NuMUlURFRZYWxhZVNuYTh2bFhHTVU3ckY4OWdjV0VJdVF6ckU5ekZFRndZbGtGMk5JYTZOQU9Kc1I4TlEzMW13djJwMDRHbjU1ZTI2QjJHcFJxdmdGbkUwdGhEM1JXbFJWWE9TNE9GMnVvbjBxb1hxcDM5dEJ2NFNRdlJzd253SlJ5cE9xSzlaYmdGanBpdnFtUjF5RWNKeWZleDE4SWhBWThPRktRYV9nc3R4WkZBbk1xQmpMclF3RjZ5NXNNTlZXaUpNeXh1YUZTaUpwOHppbEJxOWhjZ2NoTmdPbHFvallwQUhqOVQ0VXZB?oc=5)
+
+---
+
+### [Los microrobots podrían sortear el "escudo" del cerebro, abriendo nuevas vías para el tratamiento de los tumores cerebrales.](https://news.google.com/rss/articles/CBMinAFBVV95cUxOeUVqdFczUTJmaXIwUHJLZUpJQlhNS09ULW1rZi1zUURxbHMydWoxSXo4QjdHYzQ3YXYtVV9abkwzRFlzSnVzMzJ2WFhhaldFeE9NZVZvQzdvUmFlMHZFSEV5THpFNnV1VUlaQ3NKbWIzR0NwU05OYzUyYVNZYUwxUjFJU1gwaXNVTmxVOHJNbFZINE5oMkxNMWpFWno?oc=5)
+
+2026-11-29 <span class="news-indication-tag">tumor</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOeUVqdFczUTJmaXIwUHJLZUpJQlhNS09ULW1rZi1zUURxbHMydWoxSXo4QjdHYzQ3YXYtVV9abkwzRFlzSnVzMzJ2WFhhaldFeE9NZVZvQzdvUmFlMHZFSEV5THpFNnV1VUlaQ3NKbWIzR0NwU05OYzUyYVNZYUwxUjFJU1gwaXNVTmxVOHJNbFZINE5oMkxNMWpFWno?oc=5)
+
+---
+
+### [« Les agriculteurs sont les premières victimes des pesticides » : au CHU de Brest, il prend en charge les patients atteints de cancers environnementaux - Le Télégramme](https://news.google.com/rss/articles/CBMirwJBVV95cUxOZnQwel9TR01SbzVub2NnSGhhSmlKTm16bW1iMGl6eGZZMGtqOHVBLWozM1BFOUpoUTJtaUhQSWIwUHhZbHlEWk1BTGY1TGdvTUNwakh1VGNySjRJbUxLNlgyX0plUWJPeTZLdnJmcENncGRNb3pOQms2Y2pQNDVqR2Vsb1pXN0dLZ01XQkRGMWpQM0J4YUNpTFd4dm95WUhYR29yQWZiLUJONm40cmVtU0dYRXRTRHpibUY1cjhVWEpueHpLWmZiR19rNUh3V2pQVUp4RU5Rc1c2cy1Bd3djYjVqTGZGMHZNYkZkSE96VFVNUTdYanBlMTJ3cDVDSEJlc19pOEYtSFpacHZRT3oyRFFlZUlMLUpvTUhScVVIdVRqdHExMy1TN1pscUN3MUk?oc=5)
+
+2026-11-29 <span class="news-indication-tag">cancer</span>
+
+Source: [Le Télégramme](https://news.google.com/rss/articles/CBMirwJBVV95cUxOZnQwel9TR01SbzVub2NnSGhhSmlKTm16bW1iMGl6eGZZMGtqOHVBLWozM1BFOUpoUTJtaUhQSWIwUHhZbHlEWk1BTGY1TGdvTUNwakh1VGNySjRJbUxLNlgyX0plUWJPeTZLdnJmcENncGRNb3pOQms2Y2pQNDVqR2Vsb1pXN0dLZ01XQkRGMWpQM0J4YUNpTFd4dm95WUhYR29yQWZiLUJONm40cmVtU0dYRXRTRHpibUY1cjhVWEpueHpLWmZiR19rNUh3V2pQVUp4RU5Rc1c2cy1Bd3djYjVqTGZGMHZNYkZkSE96VFVNUTdYanBlMTJ3cDVDSEJlc19pOEYtSFpacHZRT3oyRFFlZUlMLUpvTUhScVVIdVRqdHExMy1TN1pscUN3MUk?oc=5)
+
+---
 
 ### [Logran preservar la habilidad para programar de un ingeniero informático con un tumor cerebral - La Región](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeTRRX1ZjSFd3clpHcjVVdmFydEVfc0VXQndOSTViellqdTd4cGM3Tjd5Z2t6OVBhMzMwa0xBVGJ1T01TZkdMVHdDYVhpNVVQV3lhWGY0aWxwYnhWbTJjTmJaYzc5LUZoWUhsR3Rfa19ST25ha2ljZUZFdkVQNldFMHhQUXFjVUJVTHAtWkJXOUN1eXdoUWc4WFpFWVJ0RWlvNmViRzgwSVFHR18yUUdXb19Gbw?oc=5)
 
@@ -40,11 +88,35 @@ Source: [La Región](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeTRRX1
 
 ---
 
-### [Krebs: Checken Sie hier, wie gut Sie sich schützen und was Sie noch tun können](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVzNKaVpnbXIyZVZlM1BDU2JTbTlNU2c1TFk4NkFiSlpKUmpJSW9MNVFGcjgtNUhFX05wN0ZZbmlCY0VBYXhmSWtzdWVJd3dEZTRWWFUzMkZmbkczb0JCWnowTDU0N243azVIcksxSElXRE9YSm9KdkhwSlZjbnpTVGtKMVg5aEdnRkpqcWQ2ZExPcHU2dWh0WkRmemdvN0Z2Ty1PbGl3NFBWcXk1TjlyUFRZU29ySURVZEQ2N2g4TDZ2UGJDaWhUN0FpV2trVFpITWc?oc=5)
+### [:newstime - Nanoroboter könnten Gehirntumore heilen](https://news.google.com/rss/articles/CBMinAFBVV95cUxPaWRZLUtGY0wwdk03d3F3aWpEOElMYnpPTmpKY2hHUXJwMVI5eVBrVFUtQURybnJBbFotN2lIOGFmbjlJLWF5a2ZDY3RxdHR4SVRSa09iRldDRFd0Vm9RMjRtb3ZBTE9ERlBKaHFMUm8waFVyYmZIaDIxaldtdEhORFdEVkRNcmtocW16VUpsSlE0aFo2Y2NWeVRRWmc?oc=5)
 
-2026-11-28 <span class="news-indication-tag">Krebs</span>
+2026-11-29 <span class="news-indication-tag">tumor</span>
 
-Source: [BILD](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVzNKaVpnbXIyZVZlM1BDU2JTbTlNU2c1TFk4NkFiSlpKUmpJSW9MNVFGcjgtNUhFX05wN0ZZbmlCY0VBYXhmSWtzdWVJd3dEZTRWWFUzMkZmbkczb0JCWnowTDU0N243azVIcksxSElXRE9YSm9KdkhwSlZjbnpTVGtKMVg5aEdnRkpqcWQ2ZExPcHU2dWh0WkRmemdvN0Z2Ty1PbGl3NFBWcXk1TjlyUFRZU29ySURVZEQ2N2g4TDZ2UGJDaWhUN0FpV2trVFpITWc?oc=5)
+Source: [Joyn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPaWRZLUtGY0wwdk03d3F3aWpEOElMYnpPTmpKY2hHUXJwMVI5eVBrVFUtQURybnJBbFotN2lIOGFmbjlJLWF5a2ZDY3RxdHR4SVRSa09iRldDRFd0Vm9RMjRtb3ZBTE9ERlBKaHFMUm8waFVyYmZIaDIxaldtdEhORFdEVkRNcmtocW16VUpsSlE0aFo2Y2NWeVRRWmc?oc=5)
+
+---
+
+### [« La pire des choses serait de ne jamais venir » : l’appel d’un urologue de Nice dans notre émission santé sur le cancer de la prostate](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPLUlsaUlFTExPZi1SRTFiNEthTmlDRUFUTnJtamRjeHJ6SGlLTWlXV016ZnVIb2FxVUIzMmV1RmJfZDREenpLMEstNW9kMzB2NmlJYXRRT0RFVkJzT2gxckxXaG5HNjNBeUQ3NktFTC1OZ2hYUW5iZEpzbl9ZaHNZbVZ2M0RoWG5hNEI2TzJQeWZyMEUwYV9jRldfd3Rkamh6SW9teTk1S0d3M0ZBWXlVU0ctcXpjR1MzblhVbWhrMWhyc2t6eEVEb1NQZi1XWmhHWnh3MFRuQWhPVWJtTGF0MlF0WTV3X3k1Um0zVE5DeTlaU2p0dmR0RWlQZXowRzg?oc=5)
+
+2026-11-28 <span class="news-indication-tag">cancer</span>
+
+Source: [Nice-Matin](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPLUlsaUlFTExPZi1SRTFiNEthTmlDRUFUTnJtamRjeHJ6SGlLTWlXV016ZnVIb2FxVUIzMmV1RmJfZDREenpLMEstNW9kMzB2NmlJYXRRT0RFVkJzT2gxckxXaG5HNjNBeUQ3NktFTC1OZ2hYUW5iZEpzbl9ZaHNZbVZ2M0RoWG5hNEI2TzJQeWZyMEUwYV9jRldfd3Rkamh6SW9teTk1S0d3M0ZBWXlVU0ctcXpjR1MzblhVbWhrMWhyc2t6eEVEb1NQZi1XWmhHWnh3MFRuQWhPVWJtTGF0MlF0WTV3X3k1Um0zVE5DeTlaU2p0dmR0RWlQZXowRzg?oc=5)
+
+---
+
+### [Tumore al pancreas, nel Lazio accesso gratuito al farmaco sperimentale Daraxonrasib](https://news.google.com/rss/articles/CBMikwFBVV95cUxObW1VTjcwUks2cGkydzBpS1RqcF9VUjlNWklBeFhLMUNTYkNYb1l3dlJEWGk3aXhaZU0xcmVYU1h0Q044a3VLaFRIWjVDa1JwOEdBYXR3cEs5aHJUTTV5Yy1XeHpDaEtjSEdCdDQ1WjBZRnd2aGRCTlg4WFhYNVVKNkZNWHVYanlDLVVMVVFwNWxYQUXSAZgBQVVfeXFMT0R3YUlYMGxPV3RRTkhPYmMzZDlnT1FqcHdwbVdySW4zNWk4N1Y3MTJwOTJDR25KSGZjdml1NTcxYXVCV3hxeGNMeEpISXNkNVNjLW52eVZHTWt6eW5uZjEwbVJxV05qNHIzOGxJcnd3Zm8yYV8xT210UUpGUE1MNVJISHUtUzl4UExfb1U5UHd2SVRQRkNvQms?oc=5)
+
+2026-11-28 <span class="news-indication-tag">tumor</span>
+
+Source: [QuiFinanza](https://news.google.com/rss/articles/CBMikwFBVV95cUxObW1VTjcwUks2cGkydzBpS1RqcF9VUjlNWklBeFhLMUNTYkNYb1l3dlJEWGk3aXhaZU0xcmVYU1h0Q044a3VLaFRIWjVDa1JwOEdBYXR3cEs5aHJUTTV5Yy1XeHpDaEtjSEdCdDQ1WjBZRnd2aGRCTlg4WFhYNVVKNkZNWHVYanlDLVVMVVFwNWxYQUXSAZgBQVVfeXFMT0R3YUlYMGxPV3RRTkhPYmMzZDlnT1FqcHdwbVdySW4zNWk4N1Y3MTJwOTJDR25KSGZjdml1NTcxYXVCV3hxeGNMeEpISXNkNVNjLW52eVZHTWt6eW5uZjEwbVJxV05qNHIzOGxJcnd3Zm8yYV8xT210UUpGUE1MNVJISHUtUzl4UExfb1U5UHd2SVRQRkNvQms?oc=5)
+
+---
+
+### [Chirurgia senologica, il futuro è senza protesi e a misura di donna: a Pisa nasce il Consorzio di Ricerca](https://news.google.com/rss/articles/CBMirwFBVV95cUxOSW5NX1FWdG1HRm10T3c5d2JlOF9SUlNKQzZhbzRpZEZsOWxYODhEZWZrMjMzN2pjdm9jcmlMQ2RWLTNnYmFMY0Fhd2xTN1lCTHY2N25FaC1acTFuYmt2WUlfSHJsajlGazYwQWZGWnJXTklYN0pUNDA3M0RuLW9OLXFNNTdfa1puaTQ5R1lJc2dKaEtHaHYweWF1c2hKTmlDaEpEWUxnNVZzUUZWV2RB?oc=5)
+
+2026-11-28 <span class="news-indication-tag">tumor</span>
+
+Source: [PisaToday](https://news.google.com/rss/articles/CBMirwFBVV95cUxOSW5NX1FWdG1HRm10T3c5d2JlOF9SUlNKQzZhbzRpZEZsOWxYODhEZWZrMjMzN2pjdm9jcmlMQ2RWLTNnYmFMY0Fhd2xTN1lCTHY2N25FaC1acTFuYmt2WUlfSHJsajlGazYwQWZGWnJXTklYN0pUNDA3M0RuLW9OLXFNNTdfa1puaTQ5R1lJc2dKaEtHaHYweWF1c2hKTmlDaEpEWUxnNVZzUUZWV2RB?oc=5)
 
 ---
 
@@ -53,6 +125,14 @@ Source: [BILD](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVzNKaVpnbXIy
 2026-11-28 <span class="news-indication-tag">tumor</span>
 
 Source: [Mondosanità](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdDdQNm1Sb0M1OUJmRGgyYWN1SGNzS1hFck12cmhGTFQyOG9NeC1UUmxWR1R1dktKbF90VVp0TTZwc3dzekx2WUJYd1FuM1Nld3RRNGgwaVlFTGNDeHlVVW1pSHVYblpreUJfWkRBNGw2dm8yUkFCdmlyRHNZTWk0Y0dOWkNHWDZ3MWowcHNaaEJqNVZZTXRhQjc3bi1IMm9tbmJ4a1JjRnBRV3pERXVqeUtmUmR1MXJNMUwwUWNHNGY1WjNCRUVxZmFVS0ZIUHBlTEdsMTJEdGNKNm4wSEMzUURVcFNNUVQtM2FuOUh6WUJ5ak52VE5qdg?oc=5)
+
+---
+
+### ['How ill do you have to be?' Cancer patient denied PIP despite being in agony - Wales Online](https://news.google.com/rss/articles/CBMiggFBVV95cUxPUjBHLVRkeTVvSkZacDkwTEdjOXgzbEo1b1J3UVFLR3MtdXZ4SzRRbmRVMGV1blRiaTBBb2pmSUZsZ1l1UFJrV0Z6Z0MyQ3VVQnFWNnVLYUdCN3RHbGNMb0dzQ2QzbWQ3QXZSVHRnSVNsVlpkN0EtNThsbFl3Y3IxYS1n0gGHAUFVX3lxTFBHQ1FTUHM0MkwyUzBWdVpsQVdWaVI5cHdoaE5oaWsyNDFvME1OdHY4QjVwbWMwZDc2b2pxanNWUjN3ejlzYmxQYW11MzgzM1RIa25XazRtSHRXSU9Va0dTMm81VVJlSmdvRlBXeFpYU2czT3JsdXhMSHN6T0RDTTVDUXdseVpaQQ?oc=5)
+
+2026-11-28 <span class="news-indication-tag">cancer</span>
+
+Source: [Wales Online](https://news.google.com/rss/articles/CBMiggFBVV95cUxPUjBHLVRkeTVvSkZacDkwTEdjOXgzbEo1b1J3UVFLR3MtdXZ4SzRRbmRVMGV1blRiaTBBb2pmSUZsZ1l1UFJrV0Z6Z0MyQ3VVQnFWNnVLYUdCN3RHbGNMb0dzQ2QzbWQ3QXZSVHRnSVNsVlpkN0EtNThsbFl3Y3IxYS1n0gGHAUFVX3lxTFBHQ1FTUHM0MkwyUzBWdVpsQVdWaVI5cHdoaE5oaWsyNDFvME1OdHY4QjVwbWMwZDc2b2pxanNWUjN3ejlzYmxQYW11MzgzM1RIa25XazRtSHRXSU9Va0dTMm81VVJlSmdvRlBXeFpYU2czT3JsdXhMSHN6T0RDTTVDUXdseVpaQQ?oc=5)
 
 ---
 
@@ -874,7 +954,7 @@ Source: [Slate.fr](https://news.google.com/rss/articles/CBMivgFBVV95cUxQN3FmVEhj
 
 ### [« Personne n’avait fait le lien » : elle meurt d’un cancer du pancréas deux heures après le diagnostic - Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeHk1NGxqbUR0NHAwYmdsWFIwVk51U0k5ZWpZWDB4R2RscE9xbEs0dWJuZ3oyRlFZR1NNYmh4bTNIR1g0RF9IVDZNWHZNTkFxY0xLUDhqbUZPYS1JRlpTRDVhRkJaMDJCWTVzXzFCMlo3cnhpUUZhZ1M4U3dnQnRMZDljeWI2OWx6RDlqbnZUWUpGSWRNdHpqOVFSSmVzWkt1NnFCcW95bFRxUk84RGRhVjl5cEUwYnVnM0UtV1ZFSHFseHRkMWI2YlZNeUlkU3ZuX1NEZkJXZkNXcEpXSmkwZ1gtbGd5STBSd1hJ?oc=5)
 
-2026-11-23 <span class="news-indication-tag">diabète</span> <span class="news-indication-tag">cancer</span>
+2026-11-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">diabète</span>
 
 Source: [Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeHk1NGxqbUR0NHAwYmdsWFIwVk51U0k5ZWpZWDB4R2RscE9xbEs0dWJuZ3oyRlFZR1NNYmh4bTNIR1g0RF9IVDZNWHZNTkFxY0xLUDhqbUZPYS1JRlpTRDVhRkJaMDJCWTVzXzFCMlo3cnhpUUZhZ1M4U3dnQnRMZDljeWI2OWx6RDlqbnZUWUpGSWRNdHpqOVFSSmVzWkt1NnFCcW95bFRxUk84RGRhVjl5cEUwYnVnM0UtV1ZFSHFseHRkMWI2YlZNeUlkU3ZuX1NEZkJXZkNXcEpXSmkwZ1gtbGd5STBSd1hJ?oc=5)
 
@@ -4533,38 +4613,6 @@ Source: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi1gFBV
 2026-10-30 <span class="news-indication-tag">tumor</span>
 
 Source: [Il Tirreno](https://news.google.com/rss/articles/CBMisAFBVV95cUxObVNrNGFSX1d1NHRKaXlKcjk2R1gwZk9aZ3hDWEpkMUxQQWxKXzA2bkdHTU9la0ZNNUtGZ1B0S3piTHNhTW1TOEpIMllhSXhaSTRTSy1aU2JDSXBmWXByR2hKQTIteDk0N1Etel9DbWVIQnl4empqQndxaHp0WFFtdDVMeVoxWElCN092VmxSYThMRUV4S0p5em9XS2RTYzRENlBFYmY2MG92QlBicXBVQw?oc=5)
-
----
-
-### [Ein Foto soll verraten, wie lange Krebspatienten leben - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXhFRWVEVlliSDdWYWk3aVJqbUhSQUw2akJNQTB5UU5MdWpiNTBVWVVlVzJ5bEpQTVo5MlR4MmRwdElKMDJWdzNKQ2NMU2pQeTRsOHRuSUUyZHJNdzJKTTNPSHc0NG91ak96b0JqclUwOXhRT2xJSXUzMDlIR3VLQktKSWJ4MUtrVG5PR2Zpdmh3b1h6LW5PYkJ4Yw?oc=5)
-
-2026-10-30 <span class="news-indication-tag">Krebs</span>
-
-Source: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXhFRWVEVlliSDdWYWk3aVJqbUhSQUw2akJNQTB5UU5MdWpiNTBVWVVlVzJ5bEpQTVo5MlR4MmRwdElKMDJWdzNKQ2NMU2pQeTRsOHRuSUUyZHJNdzJKTTNPSHc0NG91ak96b0JqclUwOXhRT2xJSXUzMDlIR3VLQktKSWJ4MUtrVG5PR2Zpdmh3b1h6LW5PYkJ4Yw?oc=5)
-
----
-
-### [NEWSLETTER: Rise in US colon cancer rates not limited to young adults, analysis finds](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMTBnaUt4NS1DVko2SjFqSnlOUVNKbzJTLTlqYWp3eUFta0NpX0RXR0RWRkdDUUhpY05pWDR6bEx3WElKbTJKcEE0U0lidF81TkJWZVZRblM3eF9MZUtsb25lVVEwR1YxY0pNYUkyTHRfbmlXSm1qeXNVTmFnTFExRHN1cTdzVDg5X2VNRnZiMVZtSW1YT2hJeE1zakI0T1JJVGFsdUY5TzZSR2FiZUtfSmpVMGItM0ZDb0NRSEtVSDk4OTI4RExXTmdPaW5yREc5V3dQOQ?oc=5)
-
-2026-10-30 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">cancer</span>
-
-Source: [Reuters](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMTBnaUt4NS1DVko2SjFqSnlOUVNKbzJTLTlqYWp3eUFta0NpX0RXR0RWRkdDUUhpY05pWDR6bEx3WElKbTJKcEE0U0lidF81TkJWZVZRblM3eF9MZUtsb25lVVEwR1YxY0pNYUkyTHRfbmlXSm1qeXNVTmFnTFExRHN1cTdzVDg5X2VNRnZiMVZtSW1YT2hJeE1zakI0T1JJVGFsdUY5TzZSR2FiZUtfSmpVMGItM0ZDb0NRSEtVSDk4OTI4RExXTmdPaW5yREc5V3dQOQ?oc=5)
-
----
-
-### [Cholesterol-sharing mechanism points to potential new target for pancreatic cancer treatment - Medical Xpress](https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3VjUUhEcGVidGJHRnpzdEJjYmFlSGNBcTI1Qm0yZl9mUXZuTWFrLWVEaHpzdUZ1SmxtSkM2NmVWS2NpTmZnR29Jb2RQZXF0UFA0ME1vd1EtdXQzSzJlZEItWWwzcVBpTjZTSHcwQW5mTVNheVkxVVc3MDk2MTBLWFdSRElQb28yR3oyOHlpRDVJNXZUU051Tg?oc=5)
-
-2026-10-30 <span class="news-indication-tag">cancer</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3VjUUhEcGVidGJHRnpzdEJjYmFlSGNBcTI1Qm0yZl9mUXZuTWFrLWVEaHpzdUZ1SmxtSkM2NmVWS2NpTmZnR29Jb2RQZXF0UFA0ME1vd1EtdXQzSzJlZEItWWwzcVBpTjZTSHcwQW5mTVNheVkxVVc3MDk2MTBLWFdSRElQb28yR3oyOHlpRDVJNXZUU051Tg?oc=5)
-
----
-
-### [Tumore al pancreas, dai segnali che sembrano banali alla svolta delle nuove cure: ecco come la ricerca sta cambiando le prospettive di sopravvivenza](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRXU0NE1yTEctV0tVUFoySHVTS0RfRllIV2hzLWZBc1g3LXFYMU0ybzA0ZDBhalFsLU9tSm80RkZqd2dKRlVmMXJ5WXhqdzF4dWx2U1k1YlRaeExueHdkWmM3dXV1T19GVjRrVFJESDNmR2QyQm5JX3NWRlFDb0VqR3FxVldzMGxUNlFGYTZQY2Zuc2RtRGtnVmNsR05RR1g3dFlsSFUwMWd0SjdrNGxnLXZUMjF1ZndiNHZ4S21nUU5JdG8?oc=5)
-
-2026-10-30 <span class="news-indication-tag">tumor</span>
-
-Source: [My-personaltrainer](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRXU0NE1yTEctV0tVUFoySHVTS0RfRllIV2hzLWZBc1g3LXFYMU0ybzA0ZDBhalFsLU9tSm80RkZqd2dKRlVmMXJ5WXhqdzF4dWx2U1k1YlRaeExueHdkWmM3dXV1T19GVjRrVFJESDNmR2QyQm5JX3NWRlFDb0VqR3FxVldzMGxUNlFGYTZQY2Zuc2RtRGtnVmNsR05RR1g3dFlsSFUwMWd0SjdrNGxnLXZUMjF1ZndiNHZ4S21nUU5JdG8?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Alzheimer's (alzheimer disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Alzheimer's (alzheimer disease). 66 articles, 16 related drugs."
+description: "Health news about Alzheimer's (alzheimer disease). 67 articles, 16 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # Alzheimer's (alzheimer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Alzheimer's (alzheimer disease)?">
-<strong>Alzheimer's (alzheimer disease)</strong> currently has <strong>66 news articles</strong> and 16 related drugs.
+<strong>Alzheimer's (alzheimer disease)</strong> currently has <strong>67 news articles</strong> and 16 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,15 @@ This page brings together the latest health news about “Alzheimer's” and lis
 </ul>
 </div>
 
-## Related News (66)
+## Related News (67)
+
+### [Missing man with Alzheimer’s drives 100 miles and is found playing lawn piano - The Independent](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRFhjNlpVVHRnR19Kbk5QWU5FdmdRY3A3LWFpbzlTMVpVZllNZmc2UlZ4a3p1RnZtX2JPcGtFWGFmWXBHS3FhRDdWQlJ5OENrNWRPNll0UXA0SnYzdnJLSkJ5eEpaS29fUGlYdHJBd3BtVDFhcFBWOThsZE1oUVh1akNsV0VZZHU5TXVDVHVNOEoyclhPMjFFTm1OZEVQMUU?oc=5)
+
+2026-11-27
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRFhjNlpVVHRnR19Kbk5QWU5FdmdRY3A3LWFpbzlTMVpVZllNZmc2UlZ4a3p1RnZtX2JPcGtFWGFmWXBHS3FhRDdWQlJ5OENrNWRPNll0UXA0SnYzdnJLSkJ5eEpaS29fUGlYdHJBd3BtVDFhcFBWOThsZE1oUVh1akNsV0VZZHU5TXVDVHVNOEoyclhPMjFFTm1OZEVQMUU?oc=5)
+
+---
 
 ### [Missing Maryland man with Alzheimer’s found in Philadelphia playing a piano - The Independent](https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGRwaUJHWjJYVEw4OTBmNjU2N2FqeGpjWVdIaWhqa01ORVdpU3JIZHdCTk9RSldmeG1sUnlBU2w4WkdCTDByNHgwM0VLU0o1bFJXeVp1YXhaRENwS2lVVEY4N0w1d3lRQXlTQUQ3TU1KVnVJWlhYVG94YlVudmtlWmFVSU85S0dxRUo2SHpjSjR2SHhQTUdSckZ1aG1IeV9pWGFrQUl4SVE0TE9MNDZsYXBn?oc=5)
 

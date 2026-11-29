@@ -31,6 +31,22 @@ This page combines the AI-predicted indications for Lasmiditan Succinate with th
 
 ## Related News (177)
 
+### [Una misma dieta, resultados diferentes: la ciencia avanza hacia una nutrición personalizada frente a la obesidad - Salud a Diario](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNV2JLamY3SjVCWDRpYjBkcXNRdlFwU3NScnhTY3VWbTJ4UHlTODR5aHAxX0pvRkJKbmp4ZWhHUGx0QTNYXzAzbFNlb01uZ0dnNjhlUFRlMlRXQ1Y1UHpsYlp1ay15dEhOZkFkT1ZRMXdwamNxdzlRcmRBbEhtNUt1c3JPRUQzVHZ3YjhPRWNKVzBlVG1rSk5qSWlGLUdEWkhxU19YN2F2S1NySEtpejBVcEZ2ZngwakNSV2lYUXFpNUlCblEyVmd2SklER3RkVmxwOUVkMkxJWXowZ19NM0JJUWI4cWJJVnFT?oc=5)
+
+2026-11-29 <span class="news-indication-tag">obesidad</span>
+
+Source: [Salud a Diario](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNV2JLamY3SjVCWDRpYjBkcXNRdlFwU3NScnhTY3VWbTJ4UHlTODR5aHAxX0pvRkJKbmp4ZWhHUGx0QTNYXzAzbFNlb01uZ0dnNjhlUFRlMlRXQ1Y1UHpsYlp1ay15dEhOZkFkT1ZRMXdwamNxdzlRcmRBbEhtNUt1c3JPRUQzVHZ3YjhPRWNKVzBlVG1rSk5qSWlGLUdEWkhxU19YN2F2S1NySEtpejBVcEZ2ZngwakNSV2lYUXFpNUlCblEyVmd2SklER3RkVmxwOUVkMkxJWXowZ19NM0JJUWI4cWJJVnFT?oc=5)
+
+---
+
+### [La estigmatización y las barreras económicas dificultan la atención a las personas con obesidad en España](https://news.google.com/rss/articles/CBMizwFBVV95cUxOTGo1X1lUSFFMNV9ILVN4T3I5UE1MNGFXS0RlUlRJMlJSTGUySGVwZWgyWHIzbmQ2UlZsUGlEdmtrU1dyWUdpY1lPOEVrLVdtcDVWOUhyMDFPS3dhVlh3TUhGUkU3T3gzQVJ0akxfRGlCSmpqcnNUQ2g5RUU3clVFd0sxVFVRRGctaXMyOEw5cEwwdFNHUlNuOVVRU2xiMEg1V3F3dk51SjRoNXBQQmV6eDl6TnBReTRfQWliUVdjN19ySjVPYlY5QXJXSFROaDg?oc=5)
+
+2026-11-29 <span class="news-indication-tag">obesidad</span>
+
+Source: [iSanidad](https://news.google.com/rss/articles/CBMizwFBVV95cUxOTGo1X1lUSFFMNV9ILVN4T3I5UE1MNGFXS0RlUlRJMlJSTGUySGVwZWgyWHIzbmQ2UlZsUGlEdmtrU1dyWUdpY1lPOEVrLVdtcDVWOUhyMDFPS3dhVlh3TUhGUkU3T3gzQVJ0akxfRGlCSmpqcnNUQ2g5RUU3clVFd0sxVFVRRGctaXMyOEw5cEwwdFNHUlNuOVVRU2xiMEg1V3F3dk51SjRoNXBQQmV6eDl6TnBReTRfQWliUVdjN19ySjVPYlY5QXJXSFROaDg?oc=5)
+
+---
+
 ### [Farmaci anti-obesità e mammografia, perdere peso rischia di far raddoppiare i richiami per controlli al seno - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMirwFBVV95cUxNN2dsNFRvSU5UZW4weW12YUlJZ05udHlIRGMxLU5IZnA0TTVpWEpraWRMeEd3Uk1zQmR2OEdPV2luUXl1UVIxalRuN1cxbmNqWXgzU0FBTzNoZ2hFYV9kV0w5dkIzTkNnRXZIS2lmcDJMSmExZ1dpd1QyaDJDRjlIbVRCT1hmR2JjTy02SmQ2VHVCNGhkVTl1dm9kcFNKTzhjdEYzNWZhMzFmeVliMGFZ?oc=5)
 
 2026-11-28 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">obesità</span>
@@ -292,6 +308,14 @@ Source: [Univadis](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbjJjYUpV
 2026-11-23 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">obesidad</span>
 
 Source: [IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQME0tZVNsQU9UV2NjQ1dwbDJ5dWVzSmFVRGVIZ0pQRHJOYlg3dEhET0h0SzZyM0F0SldwZEJLVGg3ZlN0OWljVXVIS0VzaVA1VUFnQ1Y1Qnppdm5ZZEhfdXBSS2lueUZ1TWF0NlNrRDVWWm14UWdIRDB2eTNLSzJBRFp1Um1DdHg4eG4zS1M2ZHJlN3pOZk4xX3oyUER4REVrWU44TlJHVU8tSjZHQkp2SzdvZFZWamlDMXk0REw1Ty01UTjSAb4BQVVfeXFMTWRQWkgydklIV2I2R2NMMkZadXFkaDFtM2N2T2dhZDY5ZTFqWjdVcHhFU0dGZTlWZ1llS3I1V0gxdGlqSE1ab2dpb3JyblUwaVdHcVoxWmlEaVkwRzZmMjRWUlhKLUhvNnhGbUFEdHcwRTI1N25hUXllOWNZS3RYWjFiTmMwWEJkNDh3Zy1lOXZnUnlTeU8wSEpTa1hOT1RKZUZ0MlRyUDR5RnBXVDdLWUw1RzUxWTlfU29mWnhadw?oc=5)
+
+---
+
+### [Adipositas: Semaglutid senkt auch Gewicht von Kindern zwischen sechs und zwölf Jahren](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQejFnS1hnRjhpcndvajhyREdVaUZLUEI1a2ZOMW9Va3ljSnB5U0pQSVBKY3d4WDQ4ZFRpMDNVOXFvc0FUTGQ0R2JpVDJiMHROLWVnYmg4SE40cGYteG91emZIcVhJUDNrN2ZVYkhXYnEtU3ZFSXljdnllcjFpVmlzcDE3dGlLT0ZxM01tcHpxUjFXUmEzNGp2S0FOY3JRUFZoZXY4SnpMcVVWRnFSTkJrU2FFQlI2LWstNkFFam01al80U0VjQ3NZSm1CYTRyc01LcFAwd1FhVnVYTkF5TlBGOXFJX2J1YTFm?oc=5)
+
+2026-11-23 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">Adipositas</span>
+
+Source: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQejFnS1hnRjhpcndvajhyREdVaUZLUEI1a2ZOMW9Va3ljSnB5U0pQSVBKY3d4WDQ4ZFRpMDNVOXFvc0FUTGQ0R2JpVDJiMHROLWVnYmg4SE40cGYteG91emZIcVhJUDNrN2ZVYkhXYnEtU3ZFSXljdnllcjFpVmlzcDE3dGlLT0ZxM01tcHpxUjFXUmEzNGp2S0FOY3JRUFZoZXY4SnpMcVVWRnFSTkJrU2FFQlI2LWstNkFFam01al80U0VjQ3NZSm1CYTRyc01LcFAwd1FhVnVYTkF5TlBGOXFJX2J1YTFm?oc=5)
 
 ---
 
@@ -1420,30 +1444,6 @@ Source: [BR](https://news.google.com/rss/articles/CBMipgFBVV95cUxPOXRtTHNOZ25DR0
 2026-10-31 <span class="news-indication-tag">migraine</span>
 
 Source: [The Telegraph](https://news.google.com/rss/articles/CBMinwFBVV95cUxQOHkzVFJFeGphVXlON0k5UHZVM0RjWWxZQjU5VDhJUktsdU1waGt4bDBXVGx3TG5hRmtoRm1uRXdMVjFuR0x1OWpKQU8zWHRlZkdFaUZvRzRRNlNZMHhVUmd1UnI5R210TUd6V0c5Szk1d3ZBWDl3amRuOGNwQ2YxYk5yeXlwc1pkSjJRZDFYejgzeEJSdVRTR1pGYkt3YTQ?oc=5)
-
----
-
-### [Il farmaco anti-obesità Wegovy in compresse: data, prezzo, rimborso… tutto sull’arrivo del trattamento in Italia.](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdjVVNy1oRzNIdDVtNkxsQ1lQbVUtQXJtWTZoSXg3a0xOdVBjaGRmNk92Vy01ZHhsSnBJMjl2ME9mSElncjBYNnJwQlF5c0twQ2o4c1RQTkYzeEZZd0Y0d1R6VFAzMHRfaFBrakRCbXFmNzZOako3bEc1VEl6MEZmalJ0RnR1WTNKZ0ZOWEpCcVhONDdNYVZHN1ZIMjBDWFJuTzVBOTNVM1JmT2dzXzNHaU9LOFE4dXZvd3dCcFYwbE14a3NWcERfX1g5RmdxR00zV2o5cUZ4SzVmWTA2ZlZ1QjlLLXRELUE?oc=5)
-
-2026-10-30 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">obesità</span>
-
-Source: [My-personaltrainer](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdjVVNy1oRzNIdDVtNkxsQ1lQbVUtQXJtWTZoSXg3a0xOdVBjaGRmNk92Vy01ZHhsSnBJMjl2ME9mSElncjBYNnJwQlF5c0twQ2o4c1RQTkYzeEZZd0Y0d1R6VFAzMHRfaFBrakRCbXFmNzZOako3bEc1VEl6MEZmalJ0RnR1WTNKZ0ZOWEpCcVhONDdNYVZHN1ZIMjBDWFJuTzVBOTNVM1JmT2dzXzNHaU9LOFE4dXZvd3dCcFYwbE14a3NWcERfX1g5RmdxR00zV2o5cUZ4SzVmWTA2ZlZ1QjlLLXRELUE?oc=5)
-
----
-
-### ['A stroke aged 43 changed my sense of who I was,' says Oxford man](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xR0FQV2lkQXVMdkpmeDE4VHN6b3VLY0hzUEJ0bEVPRkZlSnhaLVRpTGhZTDVpWnFqNVV3bWRBQnFORF9tV2VxNVpudmUxbjhwY01vZmRLMGhSSHRiYVE?oc=5)
-
-2026-10-30 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xR0FQV2lkQXVMdkpmeDE4VHN6b3VLY0hzUEJ0bEVPRkZlSnhaLVRpTGhZTDVpWnFqNVV3bWRBQnFORF9tV2VxNVpudmUxbjhwY01vZmRLMGhSSHRiYVE?oc=5)
-
----
-
-### [UK government’s obesity plan ‘doomed to fail’, MPs warn - The Guardian](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTzZyRnJTdTc5dURoeE5PUVEzSXA1NXN3WkRZRlZFT3ZqZzZuc1ctOXEtQnNvd0dUZmw1dEtuN2Fjc0NQZVQ4Qmxsc0pLV283ZW5BOTg2eEhoa0JxRlJiWXZiSVNrdVJpYU5HQzFhcXZ3MGloc2UzSmgzanRJaU1RUjR5MlFVbG1xSkktM01BMm10UWNS?oc=5)
-
-2026-10-30 <span class="news-indication-tag">obesity</span>
-
-Source: [The Guardian](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTzZyRnJTdTc5dURoeE5PUVEzSXA1NXN3WkRZRlZFT3ZqZzZuc1ctOXEtQnNvd0dUZmw1dEtuN2Fjc0NQZVQ4Qmxsc0pLV283ZW5BOTg2eEhoa0JxRlJiWXZiSVNrdVJpYU5HQzFhcXZ3MGloc2UzSmgzanRJaU1RUjR5MlFVbG1xSkktM01BMm10UWNS?oc=5)
 
 ---
 

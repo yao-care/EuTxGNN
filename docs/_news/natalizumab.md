@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # Natalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Natalizumab?">
-<strong>Natalizumab</strong> currently has <strong>362 news articles</strong>, with 5 predicted indications.
+<strong>Natalizumab</strong> currently has <strong>366 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,47 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (362)
+## Related News (366)
+
+### [In Vietnam gibt es 2,2 Millionen Menschen mit COPD, und die Präventionsbemühungen müssen verstärkt werden.](https://news.google.com/rss/articles/CBMijwFBVV95cUxQX2tUamV5c1o5c2gxLWxUV25LRVV2WGxxNDlpREIycVZJa0l3al85LUlBVjhrQnR6azRtdzRlUU5MTUg3V0k1aDAyVVlORGdUN2hBaURxc2JxUjA3QlNxOWhZbUVKSkVjYVJUTlFmdFdoVUp3TkhOY3Z4UHRfRXZjaUNVRVhZX0wyUVBFVWVTMA?oc=5)
+
+2026-11-29 <span class="news-indication-tag">copd</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxQX2tUamV5c1o5c2gxLWxUV25LRVV2WGxxNDlpREIycVZJa0l3al85LUlBVjhrQnR6azRtdzRlUU5MTUg3V0k1aDAyVVlORGdUN2hBaURxc2JxUjA3QlNxOWhZbUVKSkVjYVJUTlFmdFdoVUp3TkhOY3Z4UHRfRXZjaUNVRVhZX0wyUVBFVWVTMA?oc=5)
+
+---
+
+### [RF-409: l'IA crea una molecola che imita l'insulina per il diabete - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMic0FVX3lxTE1QUTJMZC1penlZZmZfZ3dMNllzY2k4QjR2S0V0RzI3QV9CYnZUU24zb0s5SkJ3anlKLWd5dWRtTFlVQzNGc1BUYUJTc094TzRKSVpUUVpEZmtWa19aNjdtU1VTTC1yTk1GOVJpZUE0SThhTlE?oc=5)
+
+2026-11-29 <span class="news-indication-tag">diabete</span>
+
+Source: [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMic0FVX3lxTE1QUTJMZC1penlZZmZfZ3dMNllzY2k4QjR2S0V0RzI3QV9CYnZUU24zb0s5SkJ3anlKLWd5dWRtTFlVQzNGc1BUYUJTc094TzRKSVpUUVpEZmtWa19aNjdtU1VTTC1yTk1GOVJpZUE0SThhTlE?oc=5)
+
+---
+
+### [Ein scheinbar harmloses Symptom, das viele Menschen erleben, könnte durchaus ein Anzeichen für Diabetes sein.](https://news.google.com/rss/articles/CBMivgFBVV95cUxPbWpUY25pTmRBdEtmb3NaRGI4SURlRi1PT2Z5NS11NmZBSnNoTnlWSExBbFVBYmQ4MTBwOTVLREdoclpzOWtlRGxUQko5bXZMdEx6SVhrYjVpY1hLWEhzX2szcWtPRFdlMHlzTjR3ZHhiRVI3TndodkNMNlBzWWxabGpXaU84Vk5RZnVjb3l0VWRKV3lobXE4Sm5mRFVvZlIxdXhQVmFBcXB5YS1QRHNZS1ZNQkdTUE04N1pIcml3?oc=5)
+
+2026-11-29 <span class="news-indication-tag">diabetes</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMivgFBVV95cUxPbWpUY25pTmRBdEtmb3NaRGI4SURlRi1PT2Z5NS11NmZBSnNoTnlWSExBbFVBYmQ4MTBwOTVLREdoclpzOWtlRGxUQko5bXZMdEx6SVhrYjVpY1hLWEhzX2szcWtPRFdlMHlzTjR3ZHhiRVI3TndodkNMNlBzWWxabGpXaU84Vk5RZnVjb3l0VWRKV3lobXE4Sm5mRFVvZlIxdXhQVmFBcXB5YS1QRHNZS1ZNQkdTUE04N1pIcml3?oc=5)
+
+---
+
+### [Kaffeetrinken zu den falschen Zeiten kann dem Herzen unbemerkt schaden.](https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkY4N2JhZFRlZjNVN1o2TTU4bzZJUWtoYTJWOFBNNnNsUDRFRlNDQjNTNEcxRGIwcHdVU0c1dkw1bVhQemNmVTF0cmh1NzBOWDhUUFJRVGpZZnF6QTRoanFjNml4dnU4N2NPUzhjLWxrRGFiOGp1WjVtaTJKYWUzR0d2empBREZuMXc?oc=5)
+
+2026-11-29 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">Herzerkrankung</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkY4N2JhZFRlZjNVN1o2TTU4bzZJUWtoYTJWOFBNNnNsUDRFRlNDQjNTNEcxRGIwcHdVU0c1dkw1bVhQemNmVTF0cmh1NzBOWDhUUFJRVGpZZnF6QTRoanFjNml4dnU4N2NPUzhjLWxrRGFiOGp1WjVtaTJKYWUzR0d2empBREZuMXc?oc=5)
+
+---
+
+### [Is your daily chai pushing you toward diabetes? What cutting added sugar can (and can't) do for the 1 in 6 Indians with prediabetes - The Times of India](https://news.google.com/rss/articles/CBMioAJBVV95cUxNWnRpUHBPTEVydEN4SFV6a1N1ZXNpMzlWbXNWaDZ1azNPVFpFQTY5aGhZZk1fN3ZsUkRkalJINzk0YVpfWWFGeWx3ZHFuNW9ySjNyZjdkUURrUk9ZY3FvR1doUFdObHhwTG1wMEdqRGV2VmcwZXpQN1ZHRE5fVllOeE5rdzRSSVExeURxdkJMTFhnZk5ZZUhjR1VrMUNSOWxsN3FRQ1lnbkdwdzNXVk84Snl1b0tJdmRld1UzellCaWI3bmtYNHBIRkFyRkFyVUtYNl84WVdqMkZIT0xRS3RINFlSb293M1RxTXdXVWMzYnRfWTMzQjJZa2otUjNObkRyT2YwSVp2dGJlUWhybDdxRnZVZEU2MVJ3NVpNeDdDT1XSAagCQVVfeXFMTURndUFrbXllVVMwNUYtXzlUN284bGpITFNmdzdrVE5jaHJNbk9PMHZ4M3VXVWwtR01kSHZZUWVtU25yVGRQb3RNY0U4ajNINUFuZERJaVdudmstV1ZuOFA3eVJRSHE1bEdzeFlRT1lwZlRfbWtiRmZfSnJFSEdhS0NfMHZwQVZRTTNZMk91bDVIZTIzSFgyblJMUDRRajUtaXZ2WWd0cXRMR3p4dVJDUURpZFBaU2FUcHltZzVQYnpfaEY2OHpCTmZ1c2d0UlRmN0VmeTVQVmdKZGxJQkFWaWtlS1NsVW42eGswQ0NTcnRxNk9na2ZTNHpockNIMUgwcFZhZFEwQzFKQ01WSDhKTkNGVXNJWVpySTY3cHpZcW1SVEhSOHBmcXY?oc=5)
+
+2026-11-28 <span class="news-indication-tag">diabetes</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMioAJBVV95cUxNWnRpUHBPTEVydEN4SFV6a1N1ZXNpMzlWbXNWaDZ1azNPVFpFQTY5aGhZZk1fN3ZsUkRkalJINzk0YVpfWWFGeWx3ZHFuNW9ySjNyZjdkUURrUk9ZY3FvR1doUFdObHhwTG1wMEdqRGV2VmcwZXpQN1ZHRE5fVllOeE5rdzRSSVExeURxdkJMTFhnZk5ZZUhjR1VrMUNSOWxsN3FRQ1lnbkdwdzNXVk84Snl1b0tJdmRld1UzellCaWI3bmtYNHBIRkFyRkFyVUtYNl84WVdqMkZIT0xRS3RINFlSb293M1RxTXdXVWMzYnRfWTMzQjJZa2otUjNObkRyT2YwSVp2dGJlUWhybDdxRnZVZEU2MVJ3NVpNeDdDT1XSAagCQVVfeXFMTURndUFrbXllVVMwNUYtXzlUN284bGpITFNmdzdrVE5jaHJNbk9PMHZ4M3VXVWwtR01kSHZZUWVtU25yVGRQb3RNY0U4ajNINUFuZERJaVdudmstV1ZuOFA3eVJRSHE1bEdzeFlRT1lwZlRfbWtiRmZfSnJFSEdhS0NfMHZwQVZRTTNZMk91bDVIZTIzSFgyblJMUDRRajUtaXZ2WWd0cXRMR3p4dVJDUURpZFBaU2FUcHltZzVQYnpfaEY2OHpCTmZ1c2d0UlRmN0VmeTVQVmdKZGxJQkFWaWtlS1NsVW42eGswQ0NTcnRxNk9na2ZTNHpockNIMUgwcFZhZFEwQzFKQ01WSDhKTkNGVXNJWVpySTY3cHpZcW1SVEhSOHBmcXY?oc=5)
+
+---
 
 ### [🎄 BÄRT1 besucht den Weihnachtsmarkt 🐻✨](https://news.google.com/rss/articles/CBMie0FVX3lxTE8tRVlDcnJ3ekpqbE5WOVZDWnZUbG9BamxEWWpQN1FwQ3VEdGprOUo5NENLR0VwNmw3UXIzazk0T0E2OWtZWHVLWFNGY1dDVUZsSzRjTjZuV3ZGTnBlT093LWRPcy1ib3hsNktxV3AwV2E5UmRsTUNOWDVtTQ?oc=5)
 
@@ -76,6 +116,14 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWWtT
 2026-11-27 <span class="news-indication-tag">diabetes</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNX2t6UmtrN1B2Z1UxaU5KaEQ5Q3RJazlWV0ZtMTE1VDNOempGWlJ0bXZFU0RfYWFSdjIyYmpxeG5aYi1ZZU02N19EQnN3REJMMU1RZ1g0cVVNX3lPbk1zS2lrNm1ENzlqUG5vcDRnTjdMTlM0aEVNa0JLTjQ5YjF5UUlWUUZJSDBqRHhOaHgtOA?oc=5)
+
+---
+
+### [Metformina e carenza di vitamina B12: i segnali che si confondono con il diabete e quali esami fare](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYUFDM2tqRWpBTmlOakJha0ZpWjdPZV9GalZKVEo5WWhWS2dRUnNpREZIdldJa2hzZnp5clRwV25ia0tzVXMweXJLbjFweHoycDZZU2U4SzdFRlhMaFBjVUNvZnNvaDBrbnJxb0VUYzJpUXl1UFpqTjdpeFFtYWlkVUFURXd3ZjBFUGlhbmZKV1g0NS0wS05oQjFVam9iZGJWTGk2cktTRFQtNGhCVFRjLU9ieG1GTEFtUE9MaUoyOEN5WkwydlBDa0RTVWpEYWx2X3RqQ2FEeUJLRWxp?oc=5)
+
+2026-11-27 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">diabete</span>
+
+Source: [My-personaltrainer](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYUFDM2tqRWpBTmlOakJha0ZpWjdPZV9GalZKVEo5WWhWS2dRUnNpREZIdldJa2hzZnp5clRwV25ia0tzVXMweXJLbjFweHoycDZZU2U4SzdFRlhMaFBjVUNvZnNvaDBrbnJxb0VUYzJpUXl1UFpqTjdpeFFtYWlkVUFURXd3ZjBFUGlhbmZKV1g0NS0wS05oQjFVam9iZGJWTGk2cktTRFQtNGhCVFRjLU9ieG1GTEFtUE9MaUoyOEN5WkwydlBDa0RTVWpEYWx2X3RqQ2FEeUJLRWxp?oc=5)
 
 ---
 
@@ -121,7 +169,7 @@ Source: [Luzerner Kantonsspital](https://news.google.com/rss/articles/CBMihwFBVV
 
 ### [Forschung weist auf langfristige Gesundheitsrisiken bei Gestationsdiabetes hin - Biermann Medizin](https://news.google.com/rss/articles/CBMihgFBVV95cUxNdHhRZWdDMWlOYzNzbHBJbjQ4ZDhBVGY4bFp3TnV0N1JIYmpsdWpzWDBoZU41N3Fod2c5ME93SUFJRjdIelNqWG9nckMwbUNXbnBFMDF3OWpSM0Y5bHRUZ1VhT0VNRGdCYWtOR1I1UEw1Q0N5bE93bTdKOVJUbVJ2dE1VWTdIUQ?oc=5)
 
-2026-11-27 <span class="news-indication-tag">diabetes mellitus</span>
+2026-11-27 <span class="news-indication-tag">diabetes</span>
 
 Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMihgFBVV95cUxNdHhRZWdDMWlOYzNzbHBJbjQ4ZDhBVGY4bFp3TnV0N1JIYmpsdWpzWDBoZU41N3Fod2c5ME93SUFJRjdIelNqWG9nckMwbUNXbnBFMDF3OWpSM0Y5bHRUZ1VhT0VNRGdCYWtOR1I1UEw1Q0N5bE93bTdKOVJUbVJ2dE1VWTdIUQ?oc=5)
 
@@ -321,7 +369,7 @@ Source: [ARD Mediathek](https://news.google.com/rss/articles/CBMickFVX3lxTFBRcFR
 
 ### [Neue Leitlinie zur Behandlung von Schwangerschaftsdiabetes](https://news.google.com/rss/articles/CBMingFBVV95cUxNb2NpeHBXYkhIUW5QUF84ZzBvdG1pc0NNcTlZM3k1X0M5NWxCVDIzQU1XZzROLUVDWDgxMS1YOXdiVmtXSU9hdzhmbEZsSjg4bFJocXdiOHJYVWNjendyX3RrYjlTdFBRcEJkYmwwSThzelFEQmlkbUh1Mzl5V1g0OTlULWFMSFRzZVlKTTA3UkZJRFlLb3pEUEM1ekhfZw?oc=5)
 
-2026-11-24 <span class="news-indication-tag">diabetes mellitus</span>
+2026-11-24 <span class="news-indication-tag">diabetes</span>
 
 Source: [Journalmed.de](https://news.google.com/rss/articles/CBMingFBVV95cUxNb2NpeHBXYkhIUW5QUF84ZzBvdG1pc0NNcTlZM3k1X0M5NWxCVDIzQU1XZzROLUVDWDgxMS1YOXdiVmtXSU9hdzhmbEZsSjg4bFJocXdiOHJYVWNjendyX3RrYjlTdFBRcEJkYmwwSThzelFEQmlkbUh1Mzl5V1g0OTlULWFMSFRzZVlKTTA3UkZJRFlLb3pEUEM1ekhfZw?oc=5)
 
@@ -351,6 +399,14 @@ Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMilgJBVV9
 
 ---
 
+### [Adipositas: Semaglutid senkt auch Gewicht von Kindern zwischen sechs und zwölf Jahren](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQejFnS1hnRjhpcndvajhyREdVaUZLUEI1a2ZOMW9Va3ljSnB5U0pQSVBKY3d4WDQ4ZFRpMDNVOXFvc0FUTGQ0R2JpVDJiMHROLWVnYmg4SE40cGYteG91emZIcVhJUDNrN2ZVYkhXYnEtU3ZFSXljdnllcjFpVmlzcDE3dGlLT0ZxM01tcHpxUjFXUmEzNGp2S0FOY3JRUFZoZXY4SnpMcVVWRnFSTkJrU2FFQlI2LWstNkFFam01al80U0VjQ3NZSm1CYTRyc01LcFAwd1FhVnVYTkF5TlBGOXFJX2J1YTFm?oc=5)
+
+2026-11-23 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">Adipositas</span>
+
+Source: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQejFnS1hnRjhpcndvajhyREdVaUZLUEI1a2ZOMW9Va3ljSnB5U0pQSVBKY3d4WDQ4ZFRpMDNVOXFvc0FUTGQ0R2JpVDJiMHROLWVnYmg4SE40cGYteG91emZIcVhJUDNrN2ZVYkhXYnEtU3ZFSXljdnllcjFpVmlzcDE3dGlLT0ZxM01tcHpxUjFXUmEzNGp2S0FOY3JRUFZoZXY4SnpMcVVWRnFSTkJrU2FFQlI2LWstNkFFam01al80U0VjQ3NZSm1CYTRyc01LcFAwd1FhVnVYTkF5TlBGOXFJX2J1YTFm?oc=5)
+
+---
+
 ### [Ses brûlures d'estomac ont été ignorées pendant quatre ans : elle meurt deux heures après avoir reçu un diagnostic de cancer du pancréas](https://news.google.com/rss/articles/CBMijwJBVV95cUxOWE9tR3V0V2xvckx5SGpQckZTQXRKZmQ1M0Q3c0hkWmd0U1NMRUdEVllwTEpNOHRMaXdxMnZtU2ZHLTNIenVlLWFKTE1nMkdGaWt6UzZjZnRnQmIyak1Zb0JETjg0ekJsT2dnc1FYT1c0Q0VqZVpkVGt6OGZMSVBqRk42ZEt1aTNTYkRyX3I4cWFEd0ZvcTdjT3JlQWZ3QUw4ZlZjcjF6RlBSWWlLSUxRczJyc2J5VGhnWXMyd0xPUXZQX3p0bTJNazdXdjk5OTNkeE1WVXVFNllaZFpVTWRTTnUyZGJpc3BjUU9DN1Q2QUVzZy1VRm5JVkV6ZDFmNHA4OGZBWFhPMUJoYi1mYVQw?oc=5)
 
 2026-11-23 <span class="news-indication-tag">diabète</span> <span class="news-indication-tag">cancer</span>
@@ -369,7 +425,7 @@ Source: [aponet.de](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWjNPdzJ
 
 ### [« Personne n’avait fait le lien » : elle meurt d’un cancer du pancréas deux heures après le diagnostic - Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeHk1NGxqbUR0NHAwYmdsWFIwVk51U0k5ZWpZWDB4R2RscE9xbEs0dWJuZ3oyRlFZR1NNYmh4bTNIR1g0RF9IVDZNWHZNTkFxY0xLUDhqbUZPYS1JRlpTRDVhRkJaMDJCWTVzXzFCMlo3cnhpUUZhZ1M4U3dnQnRMZDljeWI2OWx6RDlqbnZUWUpGSWRNdHpqOVFSSmVzWkt1NnFCcW95bFRxUk84RGRhVjl5cEUwYnVnM0UtV1ZFSHFseHRkMWI2YlZNeUlkU3ZuX1NEZkJXZkNXcEpXSmkwZ1gtbGd5STBSd1hJ?oc=5)
 
-2026-11-23 <span class="news-indication-tag">diabète</span> <span class="news-indication-tag">cancer</span>
+2026-11-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">diabète</span>
 
 Source: [Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeHk1NGxqbUR0NHAwYmdsWFIwVk51U0k5ZWpZWDB4R2RscE9xbEs0dWJuZ3oyRlFZR1NNYmh4bTNIR1g0RF9IVDZNWHZNTkFxY0xLUDhqbUZPYS1JRlpTRDVhRkJaMDJCWTVzXzFCMlo3cnhpUUZhZ1M4U3dnQnRMZDljeWI2OWx6RDlqbnZUWUpGSWRNdHpqOVFSSmVzWkt1NnFCcW95bFRxUk84RGRhVjl5cEUwYnVnM0UtV1ZFSHFseHRkMWI2YlZNeUlkU3ZuX1NEZkJXZkNXcEpXSmkwZ1gtbGd5STBSd1hJ?oc=5)
 
@@ -2908,30 +2964,6 @@ Source: [EatingWell](https://news.google.com/rss/articles/CBMifkFVX3lxTFA3MzM0cj
 2026-10-30 <span class="news-indication-tag">diabetes</span>
 
 Source: [it boltwise](https://news.google.com/rss/articles/CBMinAFBVV95cUxOMl9OazFZVzljSDdvM3Q4WFRpa1dHeFVUeHg4WjJrOVNMUk45TlhPTnloemM3YXNSUmlCSENYcjI1VlNXZlVHYTVIS3hLMjYyZ0JvTjFuVnB0RXV6VEVoMG5SVlJ3MVl0N1EzTWsyRWxKa0IzZkhWYnlTNGJlQV81Z3VtclQ4VnhjdlNKcU85YmwxbG5hWEE5eHBFR0k?oc=5)
-
----
-
-### [Psoriasi, non solo pelle: lo studio su 2 milioni di persone rivela una rete di rischi per la salute](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPN25YSDZNRzZBOTJXLVhFdl9YclhrQTVBbnp5aUtmcjc1b3NENlFXYjhGUXlsM1lwb2lkS29tZmdEZ3FIaTBaQWxMQ3c2UVJKbDV0WDRDeUkzVEZkLThsbnBUNVNCNlBIeTVSakViMnl2Uk5QLXpGVFl5ZUhjdWw2V25zSU5idU1pSkZJUGJhRW9SNkphUFdrWmFsMlg1UFRyWE9aWTZRVDFTUDZ5eFJqWnFIT2FyeGhmMFlWN3F1YzNOYkdWY3JIZkdwSkE3eUJUSGZmNTRBZVFqeUxCVmhvOUJEZG55R0V5alRZZE5n?oc=5)
-
-2026-10-30 <span class="news-indication-tag">soriasi</span>
-
-Source: [Mondosanità](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPN25YSDZNRzZBOTJXLVhFdl9YclhrQTVBbnp5aUtmcjc1b3NENlFXYjhGUXlsM1lwb2lkS29tZmdEZ3FIaTBaQWxMQ3c2UVJKbDV0WDRDeUkzVEZkLThsbnBUNVNCNlBIeTVSakViMnl2Uk5QLXpGVFl5ZUhjdWw2V25zSU5idU1pSkZJUGJhRW9SNkphUFdrWmFsMlg1UFRyWE9aWTZRVDFTUDZ5eFJqWnFIT2FyeGhmMFlWN3F1YzNOYkdWY3JIZkdwSkE3eUJUSGZmNTRBZVFqeUxCVmhvOUJEZG55R0V5alRZZE5n?oc=5)
-
----
-
-### [Type 2 diabetes breakthrough as 54% achieve remission in just 6 months - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFAtUWlYZGRHWW5LY2g5Nk1uLV9OVmN5MU9MbWJZMTE4UlJIQi1SQkYtcDlWa3g2YTFsN3JSRjZYb2c0QjJscEtXUUFOR2RfS3kwVnBUREw4bVhXbkN5RWJHZlFmNlpzeHVBaWNvZWIzTQ?oc=5)
-
-2026-10-30 <span class="news-indication-tag">diabetes</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFAtUWlYZGRHWW5LY2g5Nk1uLV9OVmN5MU9MbWJZMTE4UlJIQi1SQkYtcDlWa3g2YTFsN3JSRjZYb2c0QjJscEtXUUFOR2RfS3kwVnBUREw4bVhXbkN5RWJHZlFmNlpzeHVBaWNvZWIzTQ?oc=5)
-
----
-
-### [Mit Strom: Schweizer Forscher filtern überschüssigen Zucker aus Blut](https://news.google.com/rss/articles/CBMitgFBVV95cUxOR1p2a3FuY0gwN3pwU0ZVS3JPbV9xTzNJYjRlTFNaTFZ2ZDdqR1FpN2M3VlZETHNwdTZnWG5mRm1hSHZxRDI3aEF6U093cE1uVmkxVVI0UjdxVG1Pd3p2WEJUbDZHbkVEaVFOaEJOOUFpSFFvcjR1MThISVdUM2RaY004RVNqenhyMUdYU2tQRmhEZC1ZY3VxUHU2djRRTkVKWi1nVFZYcERzOC1hRklOYmRmVU5tQQ?oc=5)
-
-2026-10-30 <span class="news-indication-tag">diabetes</span>
-
-Source: [TARA24](https://news.google.com/rss/articles/CBMitgFBVV95cUxOR1p2a3FuY0gwN3pwU0ZVS3JPbV9xTzNJYjRlTFNaTFZ2ZDdqR1FpN2M3VlZETHNwdTZnWG5mRm1hSHZxRDI3aEF6U093cE1uVmkxVVI0UjdxVG1Pd3p2WEJUbDZHbkVEaVFOaEJOOUFpSFFvcjR1MThISVdUM2RaY004RVNqenhyMUdYU2tQRmhEZC1ZY3VxUHU2djRRTkVKWi1nVFZYcERzOC1hRklOYmRmVU5tQQ?oc=5)
 
 ---
 

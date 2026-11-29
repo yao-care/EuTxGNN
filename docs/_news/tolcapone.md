@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tolcapone. 10 predicted indications."
 permalink: /news/tolcapone/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # Tolcapone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Tolcapone?">
-<strong>Tolcapone</strong> currently has <strong>76 news articles</strong>, with 10 predicted indications.
+<strong>Tolcapone</strong> currently has <strong>77 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ This page combines the AI-predicted indications for Tolcapone with the latest he
 <p><a href="{{ '/drugs/tolcapone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (76)
+## Related News (77)
+
+### [Missing man with Alzheimer’s drives 100 miles and is found playing lawn piano - The Independent](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRFhjNlpVVHRnR19Kbk5QWU5FdmdRY3A3LWFpbzlTMVpVZllNZmc2UlZ4a3p1RnZtX2JPcGtFWGFmWXBHS3FhRDdWQlJ5OENrNWRPNll0UXA0SnYzdnJLSkJ5eEpaS29fUGlYdHJBd3BtVDFhcFBWOThsZE1oUVh1akNsV0VZZHU5TXVDVHVNOEoyclhPMjFFTm1OZEVQMUU?oc=5)
+
+2026-11-27 <span class="news-indication-tag">Alzheimer's</span>
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRFhjNlpVVHRnR19Kbk5QWU5FdmdRY3A3LWFpbzlTMVpVZllNZmc2UlZ4a3p1RnZtX2JPcGtFWGFmWXBHS3FhRDdWQlJ5OENrNWRPNll0UXA0SnYzdnJLSkJ5eEpaS29fUGlYdHJBd3BtVDFhcFBWOThsZE1oUVh1akNsV0VZZHU5TXVDVHVNOEoyclhPMjFFTm1OZEVQMUU?oc=5)
+
+---
 
 ### [Missing Maryland man with Alzheimer’s found in Philadelphia playing a piano - The Independent](https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGRwaUJHWjJYVEw4OTBmNjU2N2FqeGpjWVdIaWhqa01ORVdpU3JIZHdCTk9RSldmeG1sUnlBU2w4WkdCTDByNHgwM0VLU0o1bFJXeVp1YXhaRENwS2lVVEY4N0w1d3lRQXlTQUQ3TU1KVnVJWlhYVG94YlVudmtlWmFVSU85S0dxRUo2SHpjSjR2SHhQTUdSckZ1aG1IeV9pWGFrQUl4SVE0TE9MNDZsYXBn?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Raloxifene Hydrochloride. 0 predicted indications."
 permalink: /news/raloxifene-hydrochloride/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # Raloxifene Hydrochloride News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Raloxifene Hydrochloride?">
-<strong>Raloxifene Hydrochloride</strong> currently has <strong>150 news articles</strong>, with 0 predicted indications.
+<strong>Raloxifene Hydrochloride</strong> currently has <strong>152 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,13 +29,37 @@ This page combines the AI-predicted indications for Raloxifene Hydrochloride wit
 <p><a href="{{ '/drugs/raloxifene/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (150)
+## Related News (152)
+
+### [Niedrige Temperaturen können gefährlich für das Herz sein – Symptome, die Sie nicht ignorieren sollten.](https://news.google.com/rss/articles/CBMidkFVX3lxTE90bHJDQzZ4MDQ2SWRBZFc5cW1PVHlUZ3FSVTh5MVdWblNtQjRPT2ZaVk5oemdBak9sZUJyUDd6UEU3U2UzMlpsb3llaEdMVWhZaDhxcUdJUVR4X3N4ZXFuVmhEMmViclF3QTJVNDM3c1ZvQUpIaEE?oc=5)
+
+2026-11-29 <span class="news-indication-tag">Schlaganfall</span>
+
+Source: [KoSSev](https://news.google.com/rss/articles/CBMidkFVX3lxTE90bHJDQzZ4MDQ2SWRBZFc5cW1PVHlUZ3FSVTh5MVdWblNtQjRPT2ZaVk5oemdBak9sZUJyUDd6UEU3U2UzMlpsb3llaEdMVWhZaDhxcUdJUVR4X3N4ZXFuVmhEMmViclF3QTJVNDM3c1ZvQUpIaEE?oc=5)
+
+---
+
+### [Patienten betrachten Magnesium als „Wundermittel“ gegen Schlaflosigkeit; ein Arzt warnt eindringlich.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQVM3YUxWWGlyWEhBZDh1TEt0czJIT25DU1UtaTZwWUNQX3ZBRllJOFdwakNadTZvb08xZDFyVFJ0UjZveFY5MVYwTUR3dWp5U1F3Tm1yTDFqRUN5UkpSdHpRTmp1ZU01bXd0TDYyYUw1a3ljZm5FaExGeWNNTzNjNmNNWDZoRzFXbWc1MS1UYTk0LVJiLWJV?oc=5)
+
+2026-11-28 <span class="news-indication-tag">Schlaganfall</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQVM3YUxWWGlyWEhBZDh1TEt0czJIT25DU1UtaTZwWUNQX3ZBRllJOFdwakNadTZvb08xZDFyVFJ0UjZveFY5MVYwTUR3dWp5U1F3Tm1yTDFqRUN5UkpSdHpRTmp1ZU01bXd0TDYyYUw1a3ljZm5FaExGeWNNTzNjNmNNWDZoRzFXbWc1MS1UYTk0LVJiLWJV?oc=5)
+
+---
 
 ### [Fast alle Herzinfarkte und Schlaganfälle stehen mit vier Risikofaktoren in Verbindung](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY2VjOEtpUHZLeGlpNVVtT29Kb1hBQ0VZeEVHaTBtRWFWc291UE1KTXhNcWlfbURQMlQ1NzlhVTR6cGU3R0tfeFlYNFJUcG5HMEFBUzlmZnNrSmpKM09taTUxbERyZldwYzhXcUlFSFhTVlFmQW9TcUMzSjhEWUxsTkowZTNhekxFdWd3Y0lrWXdIMlBwZS12aEZ1NkdKR3UyRDBoWVc3dmFPU1RkTnJLbmZkejlJRkJmZ1dzdHRZTVQ?oc=5)
 
 2026-11-28 <span class="news-indication-tag">Schlaganfall</span>
 
 Source: [scinexx](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY2VjOEtpUHZLeGlpNVVtT29Kb1hBQ0VZeEVHaTBtRWFWc291UE1KTXhNcWlfbURQMlQ1NzlhVTR6cGU3R0tfeFlYNFJUcG5HMEFBUzlmZnNrSmpKM09taTUxbERyZldwYzhXcUlFSFhTVlFmQW9TcUMzSjhEWUxsTkowZTNhekxFdWd3Y0lrWXdIMlBwZS12aEZ1NkdKR3UyRDBoWVc3dmFPU1RkTnJLbmZkejlJRkJmZ1dzdHRZTVQ?oc=5)
+
+---
+
+### [L'«ora d'oro» dell'ictus: i 3 sintomi neurologici da riconoscere subito per limitare i danni cerebrali](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOXlldEhSQWxKS2JfVVYyZlBNRDNBTlR3b0RPN2RFOFhXSGhYeVZ6NFVGU1hYeWhSeGNGVW9vNkZPYkZMRVhlYTJYVW5WR1hxcDVOOEgzUmlDdWdWS1F6ZzFGZjRfSGp2aFVKc0VjUzhQb0dLczFUUERoYi1pdW9Xa3lwbS1BbHBpdnNTdHBhQjFkSFMxQzQ2bmJkNTE0dmhiVjA3QVRwZ3M5YTFvV0hFQVZCTHBHQVVkWllTU3hjb3pKX1pGOWhiempjM1FCYnQ0VVdVLTlHdUVXUmNQTktTcE1TM3ViSmhqdlhB?oc=5)
+
+2026-11-28 <span class="news-indication-tag">ictus</span>
+
+Source: [My-personaltrainer](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOXlldEhSQWxKS2JfVVYyZlBNRDNBTlR3b0RPN2RFOFhXSGhYeVZ6NFVGU1hYeWhSeGNGVW9vNkZPYkZMRVhlYTJYVW5WR1hxcDVOOEgzUmlDdWdWS1F6ZzFGZjRfSGp2aFVKc0VjUzhQb0dLczFUUERoYi1pdW9Xa3lwbS1BbHBpdnNTdHBhQjFkSFMxQzQ2bmJkNTE0dmhiVjA3QVRwZ3M5YTFvV0hFQVZCTHBHQVVkWllTU3hjb3pKX1pGOWhiempjM1FCYnQ0VVdVLTlHdUVXUmNQTktTcE1TM3ViSmhqdlhB?oc=5)
 
 ---
 
@@ -1220,14 +1244,6 @@ Source: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi3AFBVV95cUx
 2026-10-30 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">ictus</span>
 
 Source: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi1gFBVV95cUxObmFaYVFsdi04QXdIVDZkX1RTWVI0MTBTUjJoRXVYMTdkTkZNR3JVOGJFVjdHem9DNGg2dmxuRWY1SE5hRG9aNXdaYlJfTDE2MmIzdTJ1V093c29lOGJ6a2pPakxoR1FBVnl5eFFtNElLLXp1OWxWc1VGOU5ySXFVbTFFNlNlRXh6LURiQkRnOFVhemJXd3FRdG1xN0N6Zm9Qb2d3ZE44M0VrTjk2MkF3bHFrUk5XZ3lfaG5jNkduRDFQTThvajRHNTVhWVFPZno1SzhxLUt30gG8AUFVX3lxTE85MkFzRVRhcHd5ZGxrdTBxX0pQZDdpUUVPelhHU1pLOFJKY2hMLUFyb2ZNZ0RyU1czbGdUTXhWcjBfSzVMYjJ6c2JoOUpVMVVwWmNMSU5nSlFiUmZrdENHenp2NHhtODBhR1ZQbW9xRXlpVWxMeC1nWnl0SFgxSUZrdjZOTEtXN3VDdWhYNnVReTVmS3p3cDdHNDhhcEVWakl6RloyX01xcXZGOUs3UU02S291bHljSk1jNV9o?oc=5)
-
----
-
-### ['A stroke aged 43 changed my sense of who I was,' says Oxford man](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xR0FQV2lkQXVMdkpmeDE4VHN6b3VLY0hzUEJ0bEVPRkZlSnhaLVRpTGhZTDVpWnFqNVV3bWRBQnFORF9tV2VxNVpudmUxbjhwY01vZmRLMGhSSHRiYVE?oc=5)
-
-2026-10-30 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xR0FQV2lkQXVMdkpmeDE4VHN6b3VLY0hzUEJ0bEVPRkZlSnhaLVRpTGhZTDVpWnFqNVV3bWRBQnFORF9tV2VxNVpudmUxbjhwY01vZmRLMGhSSHRiYVE?oc=5)
 
 ---
 

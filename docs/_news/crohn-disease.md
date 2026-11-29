@@ -3,9 +3,9 @@ layout: default
 title: "Morbus Crohn (crohn disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Morbus Crohn (crohn disease). 13 articles, 1 related drugs."
+description: "Health news about Morbus Crohn (crohn disease). 14 articles, 1 related drugs."
 permalink: /news/crohn-disease/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # Morbus Crohn (crohn disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Morbus Crohn (crohn disease)?">
-<strong>Morbus Crohn (crohn disease)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<strong>Morbus Crohn (crohn disease)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “Morbus Crohn” and li
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Ursache von chronischen Darmentzündungen: Welche Rolle spielt die Ernährung?](https://news.google.com/rss/articles/CBMizAFBVV95cUxQZUlhZk15SnFLX3RvWV9Qb0JaVHdUX3REUVV0VEpVUGUwNmFxTnNDajhLOUdLbG9NUU5DYmZDRlMtRG42Rnh5ZS01N1Ztc010aFl3VER6ZUFjRnpYVzV4UHZuMGlrNVM2OU9NODJfdmltNndCcjg0akFNUHdFelp3UjlZbFUtNTQ0Rlhla3FDSFVCVENpODczSndrOEg4S0VJbE9JVk5uMVR6SmNEMm9IX3prVldJRVJneVJrV3dYajV5eDI1U1hzNjUtVVU?oc=5)
+
+2026-11-29
+
+Source: [T-Online](https://news.google.com/rss/articles/CBMizAFBVV95cUxQZUlhZk15SnFLX3RvWV9Qb0JaVHdUX3REUVV0VEpVUGUwNmFxTnNDajhLOUdLbG9NUU5DYmZDRlMtRG42Rnh5ZS01N1Ztc010aFl3VER6ZUFjRnpYVzV4UHZuMGlrNVM2OU9NODJfdmltNndCcjg0akFNUHdFelp3UjlZbFUtNTQ0Rlhla3FDSFVCVENpODczSndrOEg4S0VJbE9JVk5uMVR6SmNEMm9IX3prVldJRVJneVJrV3dYajV5eDI1U1hzNjUtVVU?oc=5)
+
+---
 
 ### [Salzige Snacks im Teenageralter: Höheres Risiko für entzündliche Darmerkrankungen - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdXVzdm1CbDZxNkZXQmFlbndPZEktTDNtejNnVWt0N01BV0pObVdMbjVObndyR2JYWktDOXBWZlBpbk13WEhHSE8yaGNVWWpFaGt5a2FDLU5DOXFzaVJtdDJJMVZqeVJScUJyZExVLWpUaWVKc0tLYmdZZU9PeWVqbGhIRkplRkgyWm1PWkZqSktodmFTRUZ2VFh3VlJQbnNsVzloUE1TY1o1UXJ5akZ3VjFVUHJKVE1sLWVHaXMzZks5U0k?oc=5)
 
