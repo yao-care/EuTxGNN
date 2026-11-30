@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "diabetes (diabetes mellitus) News"
+title: "diabetic (diabetes mellitus) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 327 articles, 86 related drugs."
+description: "Health news about diabetic (diabetes mellitus). 332 articles, 86 related drugs."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-11-30
 ---
 
-# diabetes (diabetes mellitus) News
+# diabetic (diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>327 news articles</strong> and 86 related drugs.
+<p class="key-answer" data-question="What news is there about diabetic (diabetes mellitus)?">
+<strong>diabetic (diabetes mellitus)</strong> currently has <strong>332 news articles</strong> and 86 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “diabetes” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “diabetic” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -65,7 +65,39 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (327)
+## Related News (332)
+
+### [Un estudio clínico avala el potencial de Glucube para medir la glucosa sin pinchazos](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLTdYeDBhMFJOcE56SC1ralBMNUkxWElHYXg2c29RbE1weHFlOUlDZncyMnY4NFotZXNPdHZWcV9MckJfT3REVFZfQkNFQ2lhTDdQcEZGMEhVZjBQNWxyUDdkUGpuVjd4SmNXMW9ZUlhjWTYwUHE4YWhmSjVWa2xfNHF5WmduNmI5RmhwbHJ0ZWNjN1VJOTF2TE9JVlUzbUdrOGNzeEdiX0RZSkZKX0xYanA0WWJKRXp4aWJyZTFFZGQ1aHN6blUwSWtkMlZUVnZsQktrMQ?oc=5)
+
+2026-11-30
+
+Source: [www.infodiabetico.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLTdYeDBhMFJOcE56SC1ralBMNUkxWElHYXg2c29RbE1weHFlOUlDZncyMnY4NFotZXNPdHZWcV9MckJfT3REVFZfQkNFQ2lhTDdQcEZGMEhVZjBQNWxyUDdkUGpuVjd4SmNXMW9ZUlhjWTYwUHE4YWhmSjVWa2xfNHF5WmduNmI5RmhwbHJ0ZWNjN1VJOTF2TE9JVlUzbUdrOGNzeEdiX0RZSkZKX0xYanA0WWJKRXp4aWJyZTFFZGQ1aHN6blUwSWtkMlZUVnZsQktrMQ?oc=5)
+
+---
+
+### [Nace una red de apoyo para el diagnóstico precoz de la diabetes tipo 1 - Canal Diabetes](https://news.google.com/rss/articles/CBMingFBVV95cUxNeWVqcUVwYktFanRNdkZ1a3RMWVFNVWdvcXV2Uk1NTk94LXI5UENCdFhjdHFDTmpnbUNwcElid2l6S2htYTRUYzVJaU9aeFVoNUJqakZjaWp6MmVQY0dmdEpDc3UzNFpjNHFvazM1QXBEYVdFUGFtM1k2cXk0Ukl6SUhTYXltaFV6djU0ZHVyUXR6TXpLS3ZiQWR6bXI0Zw?oc=5)
+
+2026-11-30
+
+Source: [Canal Diabetes](https://news.google.com/rss/articles/CBMingFBVV95cUxNeWVqcUVwYktFanRNdkZ1a3RMWVFNVWdvcXV2Uk1NTk94LXI5UENCdFhjdHFDTmpnbUNwcElid2l6S2htYTRUYzVJaU9aeFVoNUJqakZjaWp6MmVQY0dmdEpDc3UzNFpjNHFvazM1QXBEYVdFUGFtM1k2cXk0Ukl6SUhTYXltaFV6djU0ZHVyUXR6TXpLS3ZiQWR6bXI0Zw?oc=5)
+
+---
+
+### [S3-Leitlinie zur Behandlung von Schwangeren mit Gestationsdiabetes mellitus aktualisiert - Biermann Medizin](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdXZCeE1Bck55dmNSSHpDUlVfMVFSTWFIOTJXZUduaXk1SGdlTWFyMEF6dWJzYWM3MTNQSXN6emhKQnQ3Y2dEZ0ZIaEpiNlVoU3dsU0kwbWNldlhOQlFleHlQQXMtMDNrZkQ1MU1sWkZKSVpPOXFoMDhXNEEyQkhlcW9ORDlkUnEtU2szSTlNUF80Q2JwQWgwYzljcUFVSVZfOUZpSC1mY284YzNnUFYzTjdINDR0NGVE?oc=5)
+
+2026-11-30
+
+Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdXZCeE1Bck55dmNSSHpDUlVfMVFSTWFIOTJXZUduaXk1SGdlTWFyMEF6dWJzYWM3MTNQSXN6emhKQnQ3Y2dEZ0ZIaEpiNlVoU3dsU0kwbWNldlhOQlFleHlQQXMtMDNrZkQ1MU1sWkZKSVpPOXFoMDhXNEEyQkhlcW9ORDlkUnEtU2szSTlNUF80Q2JwQWgwYzljcUFVSVZfOUZpSC1mY284YzNnUFYzTjdINDR0NGVE?oc=5)
+
+---
+
+### [El ayuno intermitente podría ser de gran valor para controlar la diabetes tipo 2, según nuevos estudios - Directo al Paladar](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVERXaVQyaUUxb0pmV1dSakRMaHRNYUN1WDNWVzlxYkxQVFRqUGFSV3lhajF2TFJFa2xmM0JxMlgycVduZTVnSDhJNVMtY09leE1ZQVhZR3BuRHJuRTRPZkx6aWNFQkVuank5MVFLb3BjUl85cFlxT1FoOGtsZGpGcV81azhoeGFMMXBkejVVc25pWGFpSXF0OVRmbjVacV9rSzZpR1k1ajI5VUZEbzB5ODVZUUVHNGtMSE5HemR4MVlqMDItZ2xhMtIBzgFBVV95cUxOLV93dXdIaVRzY2xwelFyZzZnQ0sxWGhXSlBfSTUzdmNZTHZyc2dic3lFaXE3YWVtODJrcF95WUpoUE5tVW45akZDOWFGOHFPSkZiRzZ3M3V1Y3NYNXMxYVI2b1o2ZWU2R0FJTDBnTy1JUXM0ODhDcjF5SjlXQ0hHR2ZtaUJ6WjVaekJOdm93cGJiMTh2T2E2RTNuS21URDFXZHRqczgxZDVhOXBoOC1mTEZwQlZ2SE9BdGpKaG9mZFpsbndueTVTSWFqUVNidw?oc=5)
+
+2026-11-30
+
+Source: [Directo al Paladar](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVERXaVQyaUUxb0pmV1dSakRMaHRNYUN1WDNWVzlxYkxQVFRqUGFSV3lhajF2TFJFa2xmM0JxMlgycVduZTVnSDhJNVMtY09leE1ZQVhZR3BuRHJuRTRPZkx6aWNFQkVuank5MVFLb3BjUl85cFlxT1FoOGtsZGpGcV81azhoeGFMMXBkejVVc25pWGFpSXF0OVRmbjVacV9rSzZpR1k1ajI5VUZEbzB5ODVZUUVHNGtMSE5HemR4MVlqMDItZ2xhMtIBzgFBVV95cUxOLV93dXdIaVRzY2xwelFyZzZnQ0sxWGhXSlBfSTUzdmNZTHZyc2dic3lFaXE3YWVtODJrcF95WUpoUE5tVW45akZDOWFGOHFPSkZiRzZ3M3V1Y3NYNXMxYVI2b1o2ZWU2R0FJTDBnTy1JUXM0ODhDcjF5SjlXQ0hHR2ZtaUJ6WjVaekJOdm93cGJiMTh2T2E2RTNuS21URDFXZHRqczgxZDVhOXBoOC1mTEZwQlZ2SE9BdGpKaG9mZFpsbndueTVTSWFqUVNidw?oc=5)
+
+---
 
 ### [Medicamentos tipo Ozempic pasan cada vez más desde el tratamiento de diabetes a obesidad en Europa](https://news.google.com/rss/articles/CBMihwJBVV95cUxPbTFwUnNncHE0OGVtRGFGMGpVREhWY1l5NDZfVkV0YVljUlJ6dWs3My1wdWFqdGh3VDItNHdXRk85eTZIOUx0a3Q2Q2ltTjlFeDNtd2RwRU83Q1Rpc0RUZjFRRUxOQlphVXpqQWFUTmtFelBtRk41RWhJUmptOUNHWWlSWWN6U2pOa0dwbHN4TWg3ZlU1MmdsWjNJTHZ5Zm0yc2t0UFNDSnFwMm5kbUNUZnNKbEE5eTNRSG12OHo5Rk8tNldSc1h4dlMzaEctZUdQUDdvOThTLWFLRk9fUGpOYjBmamVFTzNTNURkaG56QkdQT0hyTTRRZVh4SzJCcmF1UmdVb0NtVQ?oc=5)
 
@@ -83,7 +115,7 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOa21XZT
 
 ---
 
-### [RF-409: l'IA crea una molecola che imita l'insulina per il diabete - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSEkzS0ZjbTJpaWk3a0dXUEZMOThRWDEwLTQ4N2UwbW12WF9LZlZIcnVmSDdodjhmUDlXdmVaUTRRX2JjRlE3WVBaLUx4VmdaX3lycnZQeTYtRHBBdGQ1S1RJclduZml6Slo0NXhScjkxOTVuZE1UWEE2RnVWemVPX3M2RzZ6bkxaNFN1aTBpbVZ3MEpyV1Z0WF9rd3M2SndsU2V6YkdyYw?oc=5)
+### [Diabete e insulino-resistenza, l’IA progetta RF-409: la molecola che imita l’insulina. Lo studio - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSEkzS0ZjbTJpaWk3a0dXUEZMOThRWDEwLTQ4N2UwbW12WF9LZlZIcnVmSDdodjhmUDlXdmVaUTRRX2JjRlE3WVBaLUx4VmdaX3lycnZQeTYtRHBBdGQ1S1RJclduZml6Slo0NXhScjkxOTVuZE1UWEE2RnVWemVPX3M2RzZ6bkxaNFN1aTBpbVZ3MEpyV1Z0WF9rd3M2SndsU2V6YkdyYw?oc=5)
 
 2026-11-29
 
@@ -123,6 +155,14 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMioAJBVV95cU
 
 ---
 
+### [One Simple Dietary Change Can Reduce Blood Sugar Spikes by 27%](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUWVtUThRLUQtLTJYMzRyRUpBd25OTnFNcHBTRkFZams4VTRYdGxsdmFQRVlUR3ZzN0k2b0gyQmk0UEdzWFc5cTNYRU9wb3NvNWpEUkp0WVNjRlFRNU9sZlNMVElneTJza2lSUjJQOXVvNWx6Q0tTbkhLLUlSaUc4d29XYnlXbm80MlpraUFHeVF1WkJV?oc=5)
+
+2026-11-28
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUWVtUThRLUQtLTJYMzRyRUpBd25OTnFNcHBTRkFZams4VTRYdGxsdmFQRVlUR3ZzN0k2b0gyQmk0UEdzWFc5cTNYRU9wb3NvNWpEUkp0WVNjRlFRNU9sZlNMVElneTJza2lSUjJQOXVvNWx6Q0tTbkhLLUlSaUc4d29XYnlXbm80MlpraUFHeVF1WkJV?oc=5)
+
+---
+
 ### [Mantener un horario fijo para dormir puede ser clave para proteger el corazón](https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3ZQVnRvX1JlUXd2NGRNNHM4aWtuY3E0YXdndEpkb3hsVHc1XzRmT3RWTllLZHlZOEZYWXp1QWlxU25tYXJ2cUVraWtHZzNnalh6RVdxWXFBMnMxRl93RzdqZ2lpNXFrYmNKZXhmNkNPTVdLY0cwUjVsNmxkaktZU2E0cHpGQnYxbW5SWUJjdE5qZnNMZUhJLU1oZjlQT1hPRXVFTXJwQlF6ZnU2RXdRZF9aYzRQdzA?oc=5)
 
 2026-11-28
@@ -144,6 +184,14 @@ Source: [Diabetes-Kids.de](https://news.google.com/rss/articles/CBMie0FVX3lxTE8t
 2026-11-28
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMikgFBVV95cUxQVE8yZlFwcS1UYnE3WXVYLVBQb3p0VGpuMWpPYmhKUTJvUy02ZjhFblh3el9pSXV1UURkZElKc0FEaDBhYUFob3FFU2tMMlN6V2V0dURPeXZKemdMUHhROGVTX1lYUVMyZ1dtTlZRRjNxSk1Gb1Q3QTVYTnJhRzNmWjdPRk9Dakw2MlhQTE5PUS1vdw?oc=5)
+
+---
+
+### [Neue Wege bei Diabetes Typ 2 - Wie die automatische Zuckermessung den Alltag verbessern kann - Magdeburger News](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEQW1kVl80LUh2UU5YVWdEM1VWN29Dam1TSHdBWDgyc1VXcnVMVk1IRHhQNHZNSjNKZkljakhrWG1PMlRxaEtaQkYxYmdFZzdRVEN0YTlJYWtRZm5FUEE?oc=5)
+
+2026-11-28
+
+Source: [Magdeburger News](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEQW1kVl80LUh2UU5YVWdEM1VWN29Dam1TSHdBWDgyc1VXcnVMVk1IRHhQNHZNSjNKZkljakhrWG1PMlRxaEtaQkYxYmdFZzdRVEN0YTlJYWtRZm5FUEE?oc=5)
 
 ---
 
@@ -355,19 +403,19 @@ Source: [Midi Libre](https://news.google.com/rss/articles/CBMikwJBVV95cUxOVWZqOV
 
 ---
 
-### [Diabetes und Luftverschmutzung: Neue Studie zeigt Zusammenhang mit schlechteren Stoffwechselwerten - idw – Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvRW8zWDVMLTVOU3FUaDhkdlROV0FtWlJoMWJ1c2dYLXBHeXNHZ0lsZFhFZHZWbHo4SGl5bnBTRXpqdkpYMC1ydDJGZw?oc=5)
-
-2026-11-24
-
-Source: [idw – Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvRW8zWDVMLTVOU3FUaDhkdlROV0FtWlJoMWJ1c2dYLXBHeXNHZ0lsZFhFZHZWbHo4SGl5bnBTRXpqdkpYMC1ydDJGZw?oc=5)
-
----
-
 ### [Diabetes und Luftverschmutzung: Neue Studie zeigt Zusammenhang mit schlechteren Stoffwechselwerten - idw - Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0NWI1bEp6VGVBYXVDWm50Wm9lQjMxYUtFYVBwWmJBLWNLM2hQSUVqdS15OE5kWld4TFF6X0NSSVpkX3pnS1VmT3RhUQ?oc=5)
 
 2026-11-24
 
 Source: [idw - Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0NWI1bEp6VGVBYXVDWm50Wm9lQjMxYUtFYVBwWmJBLWNLM2hQSUVqdS15OE5kWld4TFF6X0NSSVpkX3pnS1VmT3RhUQ?oc=5)
+
+---
+
+### [Diabetes und Luftverschmutzung: Neue Studie zeigt Zusammenhang mit schlechteren Stoffwechselwerten - idw – Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvRW8zWDVMLTVOU3FUaDhkdlROV0FtWlJoMWJ1c2dYLXBHeXNHZ0lsZFhFZHZWbHo4SGl5bnBTRXpqdkpYMC1ydDJGZw?oc=5)
+
+2026-11-24
+
+Source: [idw – Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvRW8zWDVMLTVOU3FUaDhkdlROV0FtWlJoMWJ1c2dYLXBHeXNHZ0lsZFhFZHZWbHo4SGl5bnBTRXpqdkpYMC1ydDJGZw?oc=5)
 
 ---
 
@@ -2672,14 +2720,6 @@ Source: [Denkstrom](https://news.google.com/rss/articles/CBMimgFBVV95cUxNWUQ1R0Z
 2026-10-31
 
 Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMisAFBVV95cUxQLTNBMTRGYUJ3SHd2eG9Rb3RJUzU0NkFpNXpmTW9YMnhRaXk5ZFJkZUhMTGRnZXZUa3ZTOEFGaC1nVThROFlFSFRqQmRrOHFSX2s1bkM2Ykp6Ti1tQnVHdEFuVk1XNFhvTm9wQi1nMXVzQW8ydWxGeksyd3hnRG1BOW5kNTF2d3VTaVhCZzFDem5zMUc2RHd0TF9FMjNqTlo3cVdtMmhEY1ZjOGo4eWl4LQ?oc=5)
-
----
-
-### [Diabetes doesn't stop at the pancreas: 7 organs that pay when blood sugar stays high - The Times of India](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQUhKZUEzTTBmU0V2dUFOZG13bXFLZGpnb215U0VUZ0ZhbF9ORWxadGhFQ19XcGV0WUVsRXVpUHRZM0RpSThzMmgxQ3lhZkhqbDZLdV80WGV0eFIxRGpyckRpNFBzNUVkeXJmVWhGXzJOdm5kRlRNNGxQWG5sRHF1VnZtMHpyaXExVjJ2aFl4bC0xYi1vNjdkWGJ3Q3BfUDNiUUNNU3RtU1MySUhmYnBvY3ZHZFNnTkdoU2tUNjJMaFh2cTFQS3EwZHd6aEMydnAybGZxWVg2V2x4b3VOMkFXLTZDWlTSAewBQVVfeXFMTVRZdFZvZlJ5RDFUMVJIeE1nQWNMQ0YxZ005R29mam5scXgta3NEcm44MWdwZUFSemo1eVNPam91OVI1eXZEY2x6UElseTNJOWhidWFIaHFKRkhzVDIwRFpianllTFRJbV9VNHJkbnlJZWQ1cnlULTQxUTZqX2ptbmNENFAwOHFTLVI1Z2dyeXg0amRGNkRBZ0FnazRBYmcwVWFKUE50RlpkQk1yRndqc1ZvQ3ZmSHZMSUxZdVVfcjI2dmZMcXBvSXBVSEowY0lKcjF3NVZpTTVyeGRoczN1Z20yN0ttNzBETW1SZGU?oc=5)
-
-2026-10-31
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQUhKZUEzTTBmU0V2dUFOZG13bXFLZGpnb215U0VUZ0ZhbF9ORWxadGhFQ19XcGV0WUVsRXVpUHRZM0RpSThzMmgxQ3lhZkhqbDZLdV80WGV0eFIxRGpyckRpNFBzNUVkeXJmVWhGXzJOdm5kRlRNNGxQWG5sRHF1VnZtMHpyaXExVjJ2aFl4bC0xYi1vNjdkWGJ3Q3BfUDNiUUNNU3RtU1MySUhmYnBvY3ZHZFNnTkdoU2tUNjJMaFh2cTFQS3EwZHd6aEMydnAybGZxWVg2V2x4b3VOMkFXLTZDWlTSAewBQVVfeXFMTVRZdFZvZlJ5RDFUMVJIeE1nQWNMQ0YxZ005R29mam5scXgta3NEcm44MWdwZUFSemo1eVNPam91OVI1eXZEY2x6UElseTNJOWhidWFIaHFKRkhzVDIwRFpianllTFRJbV9VNHJkbnlJZWQ1cnlULTQxUTZqX2ptbmNENFAwOHFTLVI1Z2dyeXg0amRGNkRBZ0FnazRBYmcwVWFKUE50RlpkQk1yRndqc1ZvQ3ZmSHZMSUxZdVVfcjI2dmZMcXBvSXBVSEowY0lKcjF3NVZpTTVyeGRoczN1Z20yN0ttNzBETW1SZGU?oc=5)
 
 ---
 

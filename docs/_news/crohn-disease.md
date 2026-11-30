@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Morbus Crohn (crohn disease) News"
+title: "Crohn's disease (crohn disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Morbus Crohn (crohn disease). 17 articles, 1 related drugs."
+description: "Health news about Crohn's disease (crohn disease). 17 articles, 1 related drugs."
 permalink: /news/crohn-disease/
 last_modified_at: 2026-11-30
 ---
 
-# Morbus Crohn (crohn disease) News
+# Crohn's disease (crohn disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Morbus Crohn (crohn disease)?">
-<strong>Morbus Crohn (crohn disease)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about Crohn's disease (crohn disease)?">
+<strong>Crohn's disease (crohn disease)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Morbus Crohn” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Crohn's disease” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">

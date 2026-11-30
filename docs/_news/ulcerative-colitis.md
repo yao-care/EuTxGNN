@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "colitis ulcerosa (ulcerative colitis) News"
+title: "colite ulcerosa (ulcerative colitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about colitis ulcerosa (ulcerative colitis). 3 articles, 4 related drugs."
+description: "Health news about colite ulcerosa (ulcerative colitis). 4 articles, 4 related drugs."
 permalink: /news/ulcerative-colitis/
-last_modified_at: 2026-11-27
+last_modified_at: 2026-11-30
 ---
 
-# colitis ulcerosa (ulcerative colitis) News
+# colite ulcerosa (ulcerative colitis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about colitis ulcerosa (ulcerative colitis)?">
-<strong>colitis ulcerosa (ulcerative colitis)</strong> currently has <strong>3 news articles</strong> and 4 related drugs.
+<p class="key-answer" data-question="What news is there about colite ulcerosa (ulcerative colitis)?">
+<strong>colite ulcerosa (ulcerative colitis)</strong> currently has <strong>4 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “colitis ulcerosa” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “colite ulcerosa” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “colitis ulcerosa” an
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Crohn e colite ulcerosa, più terapie per un numero crescente di pazienti](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRHU3cTVxdGUxcUFhYkZlLV9kbUNucnNxWEdiR2xlenVrS0ZpQ1ZZTEZjNUJqX3NOaTlFTWdOemlZSXFwNGRhT0hOU250amZJTTlpQzJEb1BjdldZcXdRNEhEekJhbG91XzdQYWsxNm8zZG5veng1LU9tY2NRenRiQjNpQS1ZbWMxMEtuckw2SW1pbGJwbzVlcnUwZ0xad29qeC1IS3Fqb0trb2dPLTVzLVBKdkZrSGNiRVNpNktCNkFDamdmQ1Q3U0tNSUdKcXZoaHk0?oc=5)
+
+2026-11-30
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRHU3cTVxdGUxcUFhYkZlLV9kbUNucnNxWEdiR2xlenVrS0ZpQ1ZZTEZjNUJqX3NOaTlFTWdOemlZSXFwNGRhT0hOU250amZJTTlpQzJEb1BjdldZcXdRNEhEekJhbG91XzdQYWsxNm8zZG5veng1LU9tY2NRenRiQjNpQS1ZbWMxMEtuckw2SW1pbGJwbzVlcnUwZ0xad29qeC1IS3Fqb0trb2dPLTVzLVBKdkZrSGNiRVNpNktCNkFDamdmQ1Q3U0tNSUdKcXZoaHk0?oc=5)
+
+---
 
 ### [Colitis ulcerosa: Oraler IL-23-Rezeptorblocker zeigt Wirksamkeit in Phase-2b-Studie](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaXJybXNyN19JRkJ5dGhPbGt6bTgxd04zLXlSZk9HTU1MMVBYSU5DMFgtWjl1SWVPLXdyZWdhMjk0bUxwdW02eXFkQ2RkblQ2emREUUd6Vko1akRlUlRoeGxfWjRHc3ZBNlpfZjBaTy1lOVBydVJTYWZyVzNfOGZEOENrcExMZS1MWFFSSEVTUkdacndjUUdoTHFsaFIzVXlTaUs2Rk1lcjVTQ05zaGxxQVpPb0tocnhONjhEcnlZRWtvb3dCSWdXaFNiZnpjYlgteUU1US1LalNwbmUtTHY0WmFhcC0tQQ?oc=5)
 

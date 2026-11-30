@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Glecaprevir. 10 predicted indications."
 permalink: /news/glecaprevir/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-11-30
 ---
 
 # Glecaprevir News
@@ -43,6 +43,14 @@ This page combines the AI-predicted indications for Glecaprevir with the latest 
 </div>
 
 ## Related News (34)
+
+### [Una variante genética se asocia a una menor progresión de la esclerosis múltiple - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZkpDclhvR0RGTm9MOE41LWkwcW1CVTdwN0hrSlk0NTlFU3dRZXJKLUZxZS1XcVBaRWpPOUdQenNIeTNOUDJlQ0tQWUhFZFpVc0hZX0pHOEdsNGRjMnJtbUVnRFBqTi1GOVlRNEVjc05RM1FNbmp6YUFQc1pOeU9Nc1RHMmxhUlEyUU5JWnYzaTBLdUV6OFdfb044aEJQZGtXVW11Z0o3dnZ2eEpGQVF2WDhIYjRiNGVKSEc3VV9NVWTSAbsBQVVfeXFMTTdnSkFDaHl1bWstWEx2QTBFbWpVWG9oM1F5X2V5MW56S3JJRnVUdF9aTzF5eUpGcFdqamx5QVJKaEFRT3NSdEFONVZ1LTlvbTA2bm95bkVxd3pNYkhrcmxGRXJ4eElhc2dRMTk3U2VFWndWTVRZSDY0S05wNVRabmVPRk8zQVcxV0M2MGVpVE8teWMxRVJPd2ZPNHV5ZDR1UHc5SXNtOFB1akZKa01TOTdTN2xLS1M4TnhCcw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">esclerosis múltiple</span>
+
+Source: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZkpDclhvR0RGTm9MOE41LWkwcW1CVTdwN0hrSlk0NTlFU3dRZXJKLUZxZS1XcVBaRWpPOUdQenNIeTNOUDJlQ0tQWUhFZFpVc0hZX0pHOEdsNGRjMnJtbUVnRFBqTi1GOVlRNEVjc05RM1FNbmp6YUFQc1pOeU9Nc1RHMmxhUlEyUU5JWnYzaTBLdUV6OFdfb044aEJQZGtXVW11Z0o3dnZ2eEpGQVF2WDhIYjRiNGVKSEc3VV9NVWTSAbsBQVVfeXFMTTdnSkFDaHl1bWstWEx2QTBFbWpVWG9oM1F5X2V5MW56S3JJRnVUdF9aTzF5eUpGcFdqamx5QVJKaEFRT3NSdEFONVZ1LTlvbTA2bm95bkVxd3pNYkhrcmxGRXJ4eElhc2dRMTk3U2VFWndWTVRZSDY0S05wNVRabmVPRk8zQVcxV0M2MGVpVE8teWMxRVJPd2ZPNHV5ZDR1UHc5SXNtOFB1akZKa01TOTdTN2xLS1M4TnhCcw?oc=5)
+
+---
 
 ### [Il writer «Cibo» arrestato per droga, dopo il patteggiamento arriva il crowdfunding: «La cannabis è la mia terapia contro la sclerosi multipla» - Corriere del Veneto](https://news.google.com/rss/articles/CBMi5gJBVV95cUxOaDRUUjY0eHJObGd1TmxSOTB5UG5lRS1mUjZKOXczQmE4a2owTnJJRnNWdElRbkYtOEk2U1hOcE1DR2p4LWhCSmU0Ul83WTdmQ3hHaTlfSGYyajg5V0J1MFFXWkdhVkFiX2RvN1hQMk9WQW9QNHRKQlRtWnJGUlFUTnFaUGNTZkdfcTBOQ1huS0ZGdXJvdGJDcXUxaFR6N1FzMV9rOW9JbTdxTkZVaTVEWW45emJwb0VTNU5IZDJzUGNHNUZGcEJCMmdzSFFxcEV2aWctTHhSdGtIaDBrUGU4WkV6dzdXWnlRZE9kUUhBSjEzY1NFb01TWWZUdV9lclFnY0htdUk0WVRuUm5lcnB3LXh5V00xSFVhNlQ4SlFKVjhHWTRLaE9VdEFMOTdhRVRfbHVmcTBDeE8zX2VZQ3VnRURROTcweDczV216QmVpRHBkYWRqYzcwWVJ5cmlEdWp6enVfM0p30gHrAkFVX3lxTE8tQ1lnQlotR1NYSWxLWk9BS2kwZFBfeEg0OTh1azFWblhaNEYwa1ZlUUlnVWV5V2kzUDR2YUc4bEpOb2lMM0lVejFER0ZIbmNyR1h4R1Bra1VfcFlWTXluRnFVdFdPdmtKSUl2T01va0dfc3ppckVZZzZsU0d5R1FzZlZudm15QVNsRXZHaks1UDZMbTgxQjlhQkMtY2xoZ1VlN19Fal8zUUFvOEl0eWNwdFh4LXE5eUJIVHJBQ1B4b0lUaTFVcl9YZmkwUmt5YW0tWXNKcF9YWVRZdTZxdG92aFptS2xFVjNnWXU1dG5CLTh1d0R1TEZkR2NFbk1QYnFoTHZONDRwdkFMVjU5RkZpZ3NYZnJ5UVRBcDF0aGVLcm0tX24tQklnRzBVY0NyaXJPaUxaeU1GdGRPTXhPdlQwZUdMckppX2tMNl9ZX1FQNHVHVXhFeEotQjlqTzJublhaMnk4cUxMYnlUbw?oc=5)
 
@@ -305,14 +313,6 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE43SGpXaUwxdWtPe
 2026-11-04 <span class="news-indication-tag">esclerosis múltiple</span>
 
 Source: [Gaceta Médica](https://news.google.com/rss/articles/CBMirAFBVV95cUxPejI3MVZHZG1PUUpnSFJwb0RaaXRDQksxalN2VU1xNHhsWWp5eXNrS28wMHlVeDZQbHhBZ0sxY1doRnRUQ0EzenRQckdzclBQa2k5a3U3LUlwdkc0WFJMTVRuVmFRWTVncUIzeE43MldYcXlLOUk0d3hhSzdYNHRKT0Y2cmIwQkZ1UmNrb2hrZHJpQXBxdnVlSFZkNldnbGM1bXAtNjZvcXlEZlRC?oc=5)
-
----
-
-### [Après 18 ans de traitements, une femme apprend qu'elle n'a jamais été atteinte de sclérose en plaques - Yahoo Actualités](https://news.google.com/rss/articles/CBMidEFVX3lxTE9EM2FEOVR1Sk5KZW1EckhBNW5KYjNrYkx4dVpwMURfSV9abnNtYWI3cUxPWUplNDZMZFJHUWJLdG0yMExFTF9FU2RRNVpoUTNwT2xoa0VMMUVVNm9tZWxSVHQ4anVjdXFIdEwyd010YUJ3V2h3?oc=5)
-
-2026-10-31 <span class="news-indication-tag">sclérose en plaques</span>
-
-Source: [Yahoo Actualités](https://news.google.com/rss/articles/CBMidEFVX3lxTE9EM2FEOVR1Sk5KZW1EckhBNW5KYjNrYkx4dVpwMURfSV9abnNtYWI3cUxPWUplNDZMZFJHUWJLdG0yMExFTF9FU2RRNVpoUTNwT2xoa0VMMUVVNm9tZWxSVHQ4anVjdXFIdEwyd010YUJ3V2h3?oc=5)
 
 ---
 

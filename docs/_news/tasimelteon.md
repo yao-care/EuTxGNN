@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tasimelteon. 9 predicted indications."
 permalink: /news/tasimelteon/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-11-30
 ---
 
 # Tasimelteon News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Tasimelteon?">
-<strong>Tasimelteon</strong> currently has <strong>49 news articles</strong>, with 9 predicted indications.
+<strong>Tasimelteon</strong> currently has <strong>51 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,23 @@ This page combines the AI-predicted indications for Tasimelteon with the latest 
 <p><a href="{{ '/drugs/tasimelteon/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (51)
+
+### [La exposición al frío podría ayudar a aliviar los síntomas de la depresión como complemento a los antidepresivos - Science Media Centre España](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNDRwdFI0UHhXMnFaS0loWFZvT05zTDQ4VVd3YTVlWi01OG1pcS14R0dxSUFkU29NTXRIYkdQRHNMX3VET05VN2QzcjVHT1VYZzRUQ2M5Mkg2cTFDMWtQY2dQSVZWZ1FFZklvRUl5bG1Id1hXcnRlbmQ1WlRHZ2FZbHlkby10Q2U2UFQxX0F3dGJ0VFJGbzJ4UXJkUE9fRDZfYTdpeDhiMEdNU1R2MkZFV21NNVZqUTQxSFFiRHpZYTlKdnMzME5Xbw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">depresión</span>
+
+Source: [Science Media Centre España](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNDRwdFI0UHhXMnFaS0loWFZvT05zTDQ4VVd3YTVlWi01OG1pcS14R0dxSUFkU29NTXRIYkdQRHNMX3VET05VN2QzcjVHT1VYZzRUQ2M5Mkg2cTFDMWtQY2dQSVZWZ1FFZklvRUl5bG1Id1hXcnRlbmQ1WlRHZ2FZbHlkby10Q2U2UFQxX0F3dGJ0VFJGbzJ4UXJkUE9fRDZfYTdpeDhiMEdNU1R2MkZFV21NNVZqUTQxSFFiRHpZYTlKdnMzME5Xbw?oc=5)
+
+---
+
+### [Un estudio de la UMA relaciona un fármaco contra el VIH con la depresión - Interempresas Media](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNlBxRWlCckpyLVlHZ1VUdjBRbUJkOUlkWGlaemFKcE5UQmtjNW51NGFTY3NubzJKTm9PWjljOXdPcV84cHBPZHd6WmhQTVFjT2h2Z21jRHpXVHRBRDk0TXVSWHVucWYtSTZnZm1qYkJ0VTRaWk80UEQyRGM1Y1NUVGNrcUVnMHhaWVF1eHo2ZXF0c25rUmpqQVEyNmowcmp5TmR6NkxEUzlNU21XRkRwU3p3T2tTTFFRRGN6VEpYVko?oc=5)
+
+2026-11-30 <span class="news-drug-tag">Efavirenz</span> <span class="news-indication-tag">depresión</span>
+
+Source: [Interempresas Media](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNlBxRWlCckpyLVlHZ1VUdjBRbUJkOUlkWGlaemFKcE5UQmtjNW51NGFTY3NubzJKTm9PWjljOXdPcV84cHBPZHd6WmhQTVFjT2h2Z21jRHpXVHRBRDk0TXVSWHVucWYtSTZnZm1qYkJ0VTRaWk80UEQyRGM1Y1NUVGNrcUVnMHhaWVF1eHo2ZXF0c25rUmpqQVEyNmowcmp5TmR6NkxEUzlNU21XRkRwU3p3T2tTTFFRRGN6VEpYVko?oc=5)
+
+---
 
 ### [Serotonina, scoperto un nuovo meccanismo che ne regola il rilascio: perché interessa la ricerca sulla depressione](https://news.google.com/rss/articles/CBMigAJBVV95cUxQSEJSRmpiSU5XZFBJSXAtc0JGdDcxZW1TaWlpM1ZxVU9NaFozaTJtWXVkTW50SnlwQWUwV2FhTTJ1VzN1dHNzaXA3ZXdvb0doR0dOOG9UR0MwN0Fhdm1mNkF6eWJ2WmcyV3gyU1llSHZsMWRUR2NldlBQbngzSk9Ubi1sSEszYnpjdlpEQWZ6bHMtT01hMVhPZ3lLc0RieW04MUVqUVFnQkoyeFdBMWNQX0h5N0tQb0tfZmt2RjFPWWd2enJScVVwblRXME9hT2FIQTdET1pRVXlkVm10SExtRHJhcDBKcHNiUGxIa3Z5U3lLVVN4VlotcVdkUGFmelJj?oc=5)
 

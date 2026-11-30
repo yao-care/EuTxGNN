@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="What news is there about Orlistat?">
-<strong>Orlistat</strong> currently has <strong>316 news articles</strong>, with 1 predicted indications.
+<strong>Orlistat</strong> currently has <strong>322 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,63 @@ This page combines the AI-predicted indications for Orlistat with the latest hea
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (316)
+## Related News (322)
+
+### [El Hospital Universitario Rey Juan Carlos aborda la obesidad infantil desde la prevención hasta los nuevos tratamientos](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVEpob21tcjBRWW5DaGNvZElwQjV5RDB1b2d1R29iZF9wRlpiOXFEV2U3U3BnSTVFcjE4THUzWXdWdmVGcG9oMmpxWFRpRFlHcnpEVWVUZkIwME1qVVZhQ2NyV3NJU0FwU240NEFydkxBYmN5UFJ1ZDNUenNuTWF4Y2RRYXJSdEJaR2NFU2ViLUQyU0haMlUyRUp1VmJKWThldG1zMnM1ei1sNERmQ3l1Ujd4eHA?oc=5)
+
+2026-11-30 <span class="news-indication-tag">obesidad</span>
+
+Source: [Quirónsalud](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVEpob21tcjBRWW5DaGNvZElwQjV5RDB1b2d1R29iZF9wRlpiOXFEV2U3U3BnSTVFcjE4THUzWXdWdmVGcG9oMmpxWFRpRFlHcnpEVWVUZkIwME1qVVZhQ2NyV3NJU0FwU240NEFydkxBYmN5UFJ1ZDNUenNuTWF4Y2RRYXJSdEJaR2NFU2ViLUQyU0haMlUyRUp1VmJKWThldG1zMnM1ei1sNERmQ3l1Ujd4eHA?oc=5)
+
+---
+
+### [El trabajo puede favorecer el desarrollo de la obesidad y convertirse en un espacio para prevenirla - Revista Pharma Market](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQVZJU2JtN05rX1BOeU9aUWpfamp0RkhUbV8welFkd012QWh5dE9IS25aVVNMQ1Y1S2ptMWxjc1RESHJQU29MS0lCZ3ZTUHNHTHhMaWNGa2pRNkZldDZIMktoakZXdXdJQ3FUQjJUZVJJZHNKM0R4akdJT3F1LUZvckVvbk16bmhTaGczUzN2MWcwbWsyYk11aTV2TTFsU2hfdTNaSl9uNWRKNzI4NXkyR1ZKTHpnNUVacU8xLU84clg?oc=5)
+
+2026-11-30 <span class="news-indication-tag">obesidad</span>
+
+Source: [Revista Pharma Market](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQVZJU2JtN05rX1BOeU9aUWpfamp0RkhUbV8welFkd012QWh5dE9IS25aVVNMQ1Y1S2ptMWxjc1RESHJQU29MS0lCZ3ZTUHNHTHhMaWNGa2pRNkZldDZIMktoakZXdXdJQ3FUQjJUZVJJZHNKM0R4akdJT3F1LUZvckVvbk16bmhTaGczUzN2MWcwbWsyYk11aTV2TTFsU2hfdTNaSl9uNWRKNzI4NXkyR1ZKTHpnNUVacU8xLU84clg?oc=5)
+
+---
+
+### [El vídeo con lo mejor de la jornada 'Avances en Riesgo Cardiovascular: Innovación y estrategias para su prevención' - Gaceta Médica](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdUh4N3BPQVpOQWRDYnRGZTZJU3N0ODRNZDI4SGxwTHV4bDBVMk8wSElpNkh5bmNQb1ZQajM3NFkzZXVEY2kwRHFMOE8ybG5mbUFxVkVLY0tNM00zLUJYbGltdXY3U0Z6SnVSTE9XTTk1a0pnclAyTzJBdWxPVTdkeFpvNWQxMzA5M3NvWlJ1NEs0UWdOdHpZSzFOUFVlVm5aVEZTem1NU1JfUGt5b2E5X01xTUtiRksyTlNYWTdSUzg?oc=5)
+
+2026-11-30 <span class="news-indication-tag">obesidad</span>
+
+Source: [Gaceta Médica](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdUh4N3BPQVpOQWRDYnRGZTZJU3N0ODRNZDI4SGxwTHV4bDBVMk8wSElpNkh5bmNQb1ZQajM3NFkzZXVEY2kwRHFMOE8ybG5mbUFxVkVLY0tNM00zLUJYbGltdXY3U0Z6SnVSTE9XTTk1a0pnclAyTzJBdWxPVTdkeFpvNWQxMzA5M3NvWlJ1NEs0UWdOdHpZSzFOUFVlVm5aVEZTem1NU1JfUGt5b2E5X01xTUtiRksyTlNYWTdSUzg?oc=5)
+
+---
+
+### [Douleurs, carences, allergies… Enza Linxe, 24 ans, raconte son enfer après une chirurgie de l’obésité et plus de 60 kilos perdus - Midi Libre](https://news.google.com/rss/articles/CBMigAJBVV95cUxNTXlFMWFUWFViSDVZc19YMjh2bmU3OWRhakYxR25MR2NhTDBfNWgzM3dLaDNhVHJXSFREb2FSVjZPSHhwUzZlbkQ3dmtHaDE5WEh6djZfVXJBSTY5eHhlZHlaUVdsOFhMeW9qRFFkLXoxUlJ1ZHJnTk5fNVJ0UFIxMWY2QnpnR0FpZ0tSRTNTNlNyUnlHQm5fNmgwcWhPNFpkclNBbGJ3bDN4R2kyZlh4bTFWak9hS0NnM1daYnhIY0FOSVRYV19LREIwRGFEbmdxRTc1S2dodWZKVDMwdHJyTk5saWcxQm9WMEUydVRBbWl4MklMUU9Ud3Btazd5UnU0?oc=5)
+
+2026-11-30 <span class="news-indication-tag">obésité</span>
+
+Source: [Midi Libre](https://news.google.com/rss/articles/CBMigAJBVV95cUxNTXlFMWFUWFViSDVZc19YMjh2bmU3OWRhakYxR25MR2NhTDBfNWgzM3dLaDNhVHJXSFREb2FSVjZPSHhwUzZlbkQ3dmtHaDE5WEh6djZfVXJBSTY5eHhlZHlaUVdsOFhMeW9qRFFkLXoxUlJ1ZHJnTk5fNVJ0UFIxMWY2QnpnR0FpZ0tSRTNTNlNyUnlHQm5fNmgwcWhPNFpkclNBbGJ3bDN4R2kyZlh4bTFWak9hS0NnM1daYnhIY0FOSVRYV19LREIwRGFEbmdxRTc1S2dodWZKVDMwdHJyTk5saWcxQm9WMEUydVRBbWl4MklMUU9Ud3Btazd5UnU0?oc=5)
+
+---
+
+### [The number of cups of tea you should drink each day to boost your heart, bones and brain - The Telegraph](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjBVZTBqSC1VY1JVSlJpT1Jkenk2czdRdmxBMHN1S1kwT0E4Z2JTazRtSEVwWGZlNE9VOWZXR2k2cmcwc08xTzMyUTU2ODdLQ19ac3VYQjlXa2psUTVGSGV3WThBNFJnc1ozUktTcUhGSHNvSi1vQ0dWUVBBVy15b3M1X1hQYWhRbFl1N2lJcHZLWlNiTGJjYkp5RjN1WXRKVS1mOHBGVkg?oc=5)
+
+2026-11-30 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">stroke</span>
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjBVZTBqSC1VY1JVSlJpT1Jkenk2czdRdmxBMHN1S1kwT0E4Z2JTazRtSEVwWGZlNE9VOWZXR2k2cmcwc08xTzMyUTU2ODdLQ19ac3VYQjlXa2psUTVGSGV3WThBNFJnc1ozUktTcUhGSHNvSi1vQ0dWUVBBVy15b3M1X1hQYWhRbFl1N2lJcHZLWlNiTGJjYkp5RjN1WXRKVS1mOHBGVkg?oc=5)
+
+---
+
+### [Herzinfarkt und Schlaganfall: frühe Unterschiede beim Blutdruck - Berliner Zeitung](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUzdleGpVNW9qUG1tNlVKWXRyQlhfSVhwZDV1bEhHTHp0YVJvZUlPaVRVX0doemxrNl9nSFl4SFhiUnNvcmljZXNqUzJLc3lpRVVwV0s2Nmd0NzFreXNrWjQwRFBiNEhYZXZKX0U1M2J4VjFoeV9iOEJqbXV6UmlWUEhaRU9DRXlreHZFLWRPS3RrbHZGRmdqOG0tcHpYWUVEb1NJT1c5V01kZHlKQnFR?oc=5)
+
+2026-11-30 <span class="news-indication-tag">Schlaganfall</span>
+
+Source: [Berliner Zeitung](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUzdleGpVNW9qUG1tNlVKWXRyQlhfSVhwZDV1bEhHTHp0YVJvZUlPaVRVX0doemxrNl9nSFl4SFhiUnNvcmljZXNqUzJLc3lpRVVwV0s2Nmd0NzFreXNrWjQwRFBiNEhYZXZKX0U1M2J4VjFoeV9iOEJqbXV6UmlWUEhaRU9DRXlreHZFLWRPS3RrbHZGRmdqOG0tcHpYWUVEb1NJT1c5V01kZHlKQnFR?oc=5)
+
+---
+
+### [Racionar la medicación contra la obesidad para ahorrar: «Se puede echar a perder dentro del dispositivo de administración» - La Voz de Galicia](https://news.google.com/rss/articles/CBMiowJBVV95cUxNbWVQZW9ZYTVlakpTSm53NHIzSlY3UE1ETEV0QUxUSFM0djY1VXYyd3ZjQ2RhaHdFcGJmRlAwcTA1bHRoQnAyYVJRS3VKdGdEaG15RlQ3ckdvaWxBd1JieXdjdWFESF95TmU5ZFZOVXFkVHdVbmJVaE96Y3JJM0VwYWo2WUtlSXdRZjlmSkFDbXJLWjdNd1BSeldYOGd4ekV2S3Qwbl8wQ0M4dzJGU1Y2SXRpa2tQZnVnVUpvTU54dldEbGR6SlBDa2VJaW9MS0M1SFgwSFRqYzlPQS1PNGxsT3hKOU5scGpER2M4TmRvaW14d3lNdnVoN0JpbDkxU3BGRzFjQm5mc1RVa3BiSlFQVWpHdWYyb0VpUldiLURETlowb0HSAagCQVVfeXFMT2FaMmVNYlVXYWRQVnRhaFdsSVNWNHZpUXZTT3NoaWtWVUx1VHdneTRHaXFFNm1QWmg5M2YwLVFreXBVN1RRaHZWQ1Jxd3VQdEQzOUtPYmZiMW16a1JVUHA0aGoxbk9yUU1JVVFwQ2s2OVB1T0I2T19abE81X2JsS2NYems3TDFpYnIwbmJRM3RMOXBsZEM1QlU2Z0FiMzRxUzByWmljaG5RbTUtSkFEWVJ0M1NYQXptS0I0TnJFUGdxWnhFakliaWJxYzJRVlNhb25WMWkyYl82UjRteHFWdV9GamVPTzNsVXhmT1NyX0I0bExjSTBuMmtXZ3lQNExzNS1IMXh2b2RvcS0wZkxBOGt1OFFrbGIxMU5WVWtYaW1lWXZGZ1EtN0Q?oc=5)
+
+2026-11-30 <span class="news-indication-tag">obesidad</span>
+
+Source: [La Voz de Galicia](https://news.google.com/rss/articles/CBMiowJBVV95cUxNbWVQZW9ZYTVlakpTSm53NHIzSlY3UE1ETEV0QUxUSFM0djY1VXYyd3ZjQ2RhaHdFcGJmRlAwcTA1bHRoQnAyYVJRS3VKdGdEaG15RlQ3ckdvaWxBd1JieXdjdWFESF95TmU5ZFZOVXFkVHdVbmJVaE96Y3JJM0VwYWo2WUtlSXdRZjlmSkFDbXJLWjdNd1BSeldYOGd4ekV2S3Qwbl8wQ0M4dzJGU1Y2SXRpa2tQZnVnVUpvTU54dldEbGR6SlBDa2VJaW9MS0M1SFgwSFRqYzlPQS1PNGxsT3hKOU5scGpER2M4TmRvaW14d3lNdnVoN0JpbDkxU3BGRzFjQm5mc1RVa3BiSlFQVWpHdWYyb0VpUldiLURETlowb0HSAagCQVVfeXFMT2FaMmVNYlVXYWRQVnRhaFdsSVNWNHZpUXZTT3NoaWtWVUx1VHdneTRHaXFFNm1QWmg5M2YwLVFreXBVN1RRaHZWQ1Jxd3VQdEQzOUtPYmZiMW16a1JVUHA0aGoxbk9yUU1JVVFwQ2s2OVB1T0I2T19abE81X2JsS2NYems3TDFpYnIwbmJRM3RMOXBsZEM1QlU2Z0FiMzRxUzByWmljaG5RbTUtSkFEWVJ0M1NYQXptS0I0TnJFUGdxWnhFakliaWJxYzJRVlNhb25WMWkyYl82UjRteHFWdV9GamVPTzNsVXhmT1NyX0I0bExjSTBuMmtXZ3lQNExzNS1IMXh2b2RvcS0wZkxBOGt1OFFrbGIxMU5WVWtYaW1lWXZGZ1EtN0Q?oc=5)
+
+---
 
 ### [Medicamentos tipo Ozempic pasan cada vez más desde el tratamiento de diabetes a obesidad en Europa](https://news.google.com/rss/articles/CBMihwJBVV95cUxPbTFwUnNncHE0OGVtRGFGMGpVREhWY1l5NDZfVkV0YVljUlJ6dWs3My1wdWFqdGh3VDItNHdXRk85eTZIOUx0a3Q2Q2ltTjlFeDNtd2RwRU83Q1Rpc0RUZjFRRUxOQlphVXpqQWFUTmtFelBtRk41RWhJUmptOUNHWWlSWWN6U2pOa0dwbHN4TWg3ZlU1MmdsWjNJTHZ5Zm0yc2t0UFNDSnFwMm5kbUNUZnNKbEE5eTNRSG12OHo5Rk8tNldSc1h4dlMzaEctZUdQUDdvOThTLWFLRk9fUGpOYjBmamVFTzNTNURkaG56QkdQT0hyTTRRZVh4SzJCcmF1UmdVb0NtVQ?oc=5)
 
@@ -80,6 +136,14 @@ Source: [KoSSev](https://news.google.com/rss/articles/CBMidkFVX3lxTE90bHJDQzZ4MD
 2026-11-28 <span class="news-indication-tag">Schlaganfall</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQVM3YUxWWGlyWEhBZDh1TEt0czJIT25DU1UtaTZwWUNQX3ZBRllJOFdwakNadTZvb08xZDFyVFJ0UjZveFY5MVYwTUR3dWp5U1F3Tm1yTDFqRUN5UkpSdHpRTmp1ZU01bXd0TDYyYUw1a3ljZm5FaExGeWNNTzNjNmNNWDZoRzFXbWc1MS1UYTk0LVJiLWJV?oc=5)
+
+---
+
+### [Javier Camiña, neurólogo: "Cenar después de las nueve de la noche aumenta casi un 30% el riesgo de ictus" - El HuffPost](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa3FteE9hbHd3Qk1OdkZRNWVsUDA2OWFZZVFfRGlqMnh0alJOcE0tSlRFUFJCbjROeklaX1JuS2gtZXNJLTgzMEtjTUkyd3JvTmwyejA3TkZmZnptTjY2ZTlCOUxLeWxPU0NEanVySklDUXAzRDJnSVNlSWxQT3FPTUtyYWRJREFmUGZRaGJqaXg2LW11YWZ2MjBrSFAzdGd1bVNjY0o5em5TV0s1QmRPWDZIR2hxblpwQ1FJ0gHPAUFVX3lxTE9zTFNIWW5nNVBNQjZlQ1BKRUU1eERCdVZzYkNDeVdjbW5yMFdaWGNNZGtSOS1UNWp4a3ljcHJKY0dPOFFHTkJZbGUtTWVfS1lDLUlZUFhzNmtZY25XbllyT1VRMlpJNHl2RldDRlVIT2xlc0xONXBEc0JGaEMwWEgteEVIbGVwYmRrN1UtaXJQZ0FsZ1BlU0FCNG9TRE9ZU0UyV2FTU2hQV1VtT0ZZMlJWM3hKcDhyTVkzd1FDVTVBWlk0SGxYaWV5dldLeGF4VQ?oc=5)
+
+2026-11-28 <span class="news-indication-tag">ictus</span>
+
+Source: [El HuffPost](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa3FteE9hbHd3Qk1OdkZRNWVsUDA2OWFZZVFfRGlqMnh0alJOcE0tSlRFUFJCbjROeklaX1JuS2gtZXNJLTgzMEtjTUkyd3JvTmwyejA3TkZmZnptTjY2ZTlCOUxLeWxPU0NEanVySklDUXAzRDJnSVNlSWxQT3FPTUtyYWRJREFmUGZRaGJqaXg2LW11YWZ2MjBrSFAzdGd1bVNjY0o5em5TV0s1QmRPWDZIR2hxblpwQ1FJ0gHPAUFVX3lxTE9zTFNIWW5nNVBNQjZlQ1BKRUU1eERCdVZzYkNDeVdjbW5yMFdaWGNNZGtSOS1UNWp4a3ljcHJKY0dPOFFHTkJZbGUtTWVfS1lDLUlZUFhzNmtZY25XbllyT1VRMlpJNHl2RldDRlVIT2xlc0xONXBEc0JGaEMwWEgteEVIbGVwYmRrN1UtaXJQZ0FsZ1BlU0FCNG9TRE9ZU0UyV2FTU2hQV1VtT0ZZMlJWM3hKcDhyTVkzd1FDVTVBWlk0SGxYaWV5dldLeGF4VQ?oc=5)
 
 ---
 
@@ -2544,22 +2608,6 @@ Source: [it boltwise](https://news.google.com/rss/articles/CBMisgFBVV95cUxPS01wa
 2026-10-31 <span class="news-indication-tag">AVC</span>
 
 Source: [Le HuffPost](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWmpoZ1NFMmJfVmNsR0NpVk9tU1hYdHFzUUlTQUdSeGZsTEtxU3BUUEw4NHpvRXExdXBhNHlWaENoOGMtNFlnYmdSdU5naG1UMFJXRzRpRnRiYWxLcEc4QjkzeFZNdW1VbzRNdTVhR1RibllTbFRERjJ3M21xLTNzaFNhZlFzS2lDcUttNG40M042Z2h5NkVZOU9lQmplNjZ6TzdMLVE5RkgyU2hvaTB3MTU3YXBUMEtyVF9YU015Wk5NdEFueDRnTXZ4dkMwOUZKMU9n?oc=5)
-
----
-
-### [Neue Generation von Abnehm-Medikamenten: Das sollen sie können](https://news.google.com/rss/articles/CBMipgFBVV95cUxPOXRtTHNOZ25DR0ZHd3ZkUEEwZml4M0ppdW5KRE1PanI5NnRLanA4WVV3ZEtJTkd1Nlg0WXBDTUpJaE1JZVFwMmJQU0ZaSWk0ako0aVRHOS1WbXBRQkstY3VKUGFUdmtXU0dXWUpjcWRkcDhxWmFiVmNYNU9nQlZoMlRvZGpyTzBHNkE4TjVMaS0tWTdzWlpiRE85aXp1c3ozc2xKWHZ3?oc=5)
-
-2026-10-31 <span class="news-indication-tag">Adipositas</span>
-
-Source: [BR](https://news.google.com/rss/articles/CBMipgFBVV95cUxPOXRtTHNOZ25DR0ZHd3ZkUEEwZml4M0ppdW5KRE1PanI5NnRLanA4WVV3ZEtJTkd1Nlg0WXBDTUpJaE1JZVFwMmJQU0ZaSWk0ako0aVRHOS1WbXBRQkstY3VKUGFUdmtXU0dXWUpjcWRkcDhxWmFiVmNYNU9nQlZoMlRvZGpyTzBHNkE4TjVMaS0tWTdzWlpiRE85aXp1c3ozc2xKWHZ3?oc=5)
-
----
-
-### [Horror blood pressure warning issued to older adults as doctor reveals 7 simple fixes - Daily Express](https://news.google.com/rss/articles/CBMilAFBVV95cUxQbG1lWUJfZjQ0aGVUemszdXo1UXg5SzA1eVh5UWxxVURPRzZ5Ny05SUlsTkxfTWsxc1AwQ3ozeDBlRTh0QV91eEViSU4yQlBnVkFlTzJIQnQxWmhLb3pPRG1Lb1Y3aGo5VkdSX1FPRVhqVHFib3JzWkhpYmR6YnE5SS1wY3FhQ19kaXlET2FySDFaZEV40gGaAUFVX3lxTE93ZDVPMmZhV3lqR0hPS2dCQnJuOFJ4VGpwemdDVlNFa2JpM2MyTUxxZm5RVkRlcUQ4bGRVSE1Xb292OUpsT2pFZTNqWFVxYm40RVphVDZJRF8xeWUtdkJSWnVWYk1kMmVQS2pIQWRNS25rNUlrSWR3QUthb3dvMzFIa2hrSXAwQlZMdndtVWRvRkhyWDM2STV5MEE?oc=5)
-
-2026-10-31 <span class="news-indication-tag">stroke</span>
-
-Source: [Daily Express](https://news.google.com/rss/articles/CBMilAFBVV95cUxQbG1lWUJfZjQ0aGVUemszdXo1UXg5SzA1eVh5UWxxVURPRzZ5Ny05SUlsTkxfTWsxc1AwQ3ozeDBlRTh0QV91eEViSU4yQlBnVkFlTzJIQnQxWmhLb3pPRG1Lb1Y3aGo5VkdSX1FPRVhqVHFib3JzWkhpYmR6YnE5SS1wY3FhQ19kaXlET2FySDFaZEV40gGaAUFVX3lxTE93ZDVPMmZhV3lqR0hPS2dCQnJuOFJ4VGpwemdDVlNFa2JpM2MyTUxxZm5RVkRlcUQ4bGRVSE1Xb292OUpsT2pFZTNqWFVxYm40RVphVDZJRF8xeWUtdkJSWnVWYk1kMmVQS2pIQWRNS25rNUlrSWR3QUthb3dvMzFIa2hrSXAwQlZMdndtVWRvRkhyWDM2STV5MEE?oc=5)
 
 ---
 

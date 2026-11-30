@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "dementia (alzheimer disease) News"
+title: "Alzheimer's (alzheimer disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about dementia (alzheimer disease). 68 articles, 16 related drugs."
+description: "Health news about Alzheimer's (alzheimer disease). 71 articles, 16 related drugs."
 permalink: /news/alzheimer-disease/
 last_modified_at: 2026-11-30
 ---
 
-# dementia (alzheimer disease) News
+# Alzheimer's (alzheimer disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about dementia (alzheimer disease)?">
-<strong>dementia (alzheimer disease)</strong> currently has <strong>68 news articles</strong> and 16 related drugs.
+<p class="key-answer" data-question="What news is there about Alzheimer's (alzheimer disease)?">
+<strong>Alzheimer's (alzheimer disease)</strong> currently has <strong>71 news articles</strong> and 16 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “dementia” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Alzheimer's” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -44,13 +44,37 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (68)
+## Related News (71)
+
+### [The Alzheimer’s sign that shows up long before memory loss revealed - The Independent](https://news.google.com/rss/articles/CBMingFBVV95cUxQdHFzOGpKWmxoU0dDR2lyQThvTktWY1lBN215S3JGbWF0aWM3dTZhSWk4emNrZ1FmdXZuaEQ5cGFhQndjenRkY2U5WkQ3NEFibUFwREF5YUk0QUV6TzBUX014aW81Ymk0Q2Y4Q2p5ZDVibkM1M2ZmR0FMZ2ZCZTdIa2V6TWt6cGJVc0xPV2wwS1hUaUZvbkhYNWp0TmRxUQ?oc=5)
+
+2026-11-30
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMingFBVV95cUxQdHFzOGpKWmxoU0dDR2lyQThvTktWY1lBN215S3JGbWF0aWM3dTZhSWk4emNrZ1FmdXZuaEQ5cGFhQndjenRkY2U5WkQ3NEFibUFwREF5YUk0QUV6TzBUX014aW81Ymk0Q2Y4Q2p5ZDVibkM1M2ZmR0FMZ2ZCZTdIa2V6TWt6cGJVc0xPV2wwS1hUaUZvbkhYNWp0TmRxUQ?oc=5)
+
+---
+
+### ["Ralentir la progression de la maladie d'Alzheimer et peut-être la stopper grâce à des cellules souches adultes" : un essai innovant a démarré au CHU de Toulouse](https://news.google.com/rss/articles/CBMiogJBVV95cUxNNU9aWGRvaDZNWEh6MjVfeXhNNDV5LTBHVUl3ZFByWFJsbnZ1WjdCYUtiMC0yRHlVZC1FczlUVTlaY01UaWs3b0lyMVBFeDF5WVVHSS01TUZmdHFZWlZLdExZZzhyZXJtQnkzWjV3MDM5RkRHZUYxeE5fVm9vOGFJNENBbDZnakVIVlltckw4UE8ySEthc2FIUmVHdmhVRGlpVkVYM3ZGalltbUNIYXRiZE1IUVdyLTJsS3hoU3hZNU8yUUNMZTBNUnZySzRqczVUZFoyYVByOG1wR1piX2JSNjF1Y0pEYmdwY3dtUFpsRmdJblY4SlpYbEdiUlBFT2xEeXBfbzBYeVRiaWdaMzd1aGFOVV9EOUhqQVJLenppX3NVZw?oc=5)
+
+2026-11-30
+
+Source: [ladepeche.fr](https://news.google.com/rss/articles/CBMiogJBVV95cUxNNU9aWGRvaDZNWEh6MjVfeXhNNDV5LTBHVUl3ZFByWFJsbnZ1WjdCYUtiMC0yRHlVZC1FczlUVTlaY01UaWs3b0lyMVBFeDF5WVVHSS01TUZmdHFZWlZLdExZZzhyZXJtQnkzWjV3MDM5RkRHZUYxeE5fVm9vOGFJNENBbDZnakVIVlltckw4UE8ySEthc2FIUmVHdmhVRGlpVkVYM3ZGalltbUNIYXRiZE1IUVdyLTJsS3hoU3hZNU8yUUNMZTBNUnZySzRqczVUZFoyYVByOG1wR1piX2JSNjF1Y0pEYmdwY3dtUFpsRmdJblY4SlpYbEdiUlBFT2xEeXBfbzBYeVRiaWdaMzd1aGFOVV9EOUhqQVJLenppX3NVZw?oc=5)
+
+---
 
 ### [Dr Amir Khan claims ear symptom could be 'early sign of dementia' - The Mirror](https://news.google.com/rss/articles/CBMieEFVX3lxTFBzZVphbzBLa1liZE5iTWpGUlY3bGIyVDZTRWM4a01IXzQtTzdnalRPamF0QjVmc2YybTB3Q1cyTUdaY0VVTTcxWGphZ1ZaNF9KV0FZeTcwMU8xTXNoWFJJUVFNd1JkUkFfRGhyWGczOVY4LXBINlBIUdIBfkFVX3lxTFAzOHBMOFFoSE9abzh0YzNfV1RWZnFfdW40MnA5S0lmdERpQmRGdnRrSlRnQXEtZmQ0dV9pN3J2U2c4LVVGTkJOcHdycV96SmFxMmRaUzUxaExNZ0ZVY19kSFBzRjFPT085cjhJbHp2SUthQlhVeURzNmh1ZVFvdw?oc=5)
 
 2026-11-29
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMieEFVX3lxTFBzZVphbzBLa1liZE5iTWpGUlY3bGIyVDZTRWM4a01IXzQtTzdnalRPamF0QjVmc2YybTB3Q1cyTUdaY0VVTTcxWGphZ1ZaNF9KV0FZeTcwMU8xTXNoWFJJUVFNd1JkUkFfRGhyWGczOVY4LXBINlBIUdIBfkFVX3lxTFAzOHBMOFFoSE9abzh0YzNfV1RWZnFfdW40MnA5S0lmdERpQmRGdnRrSlRnQXEtZmQ0dV9pN3J2U2c4LVVGTkJOcHdycV96SmFxMmRaUzUxaExNZ0ZVY19kSFBzRjFPT085cjhJbHp2SUthQlhVeURzNmh1ZVFvdw?oc=5)
+
+---
+
+### [Heart surgeon shares the exact blood pressure numbers to help keep dementia at bay - Wales Online](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQUFrczE3N2J3ZGxvN2FkMGh6aE12bGpnSVYwb1FQV25QM08xdEJzbXAzcUJiVkJMUXBTM1pUR09zMGdLV1h1c01fQW5QX3lKbzFhLTZYdjR6MllWS3hLMUtOeFpaNnBTdmswZmoybnllRjBLWlJiWjUyWW93MXA5YXpsaEVQbXd1YWlZ0gGQAUFVX3lxTE9uUnNFT0pxZTFXZmh6YUNPdnFUYy1mcmhaM1VsMHFRdDNOTUZ3SnI0R1liQ0twcmVuRHltcm9BdlJLT1JiM0M1VFZobVRoNFdKX25SUTVSWDFxelQ2RFctU29iN1QzQVJuMC1iZFFqME50SHI0LTJXMkh3dTg4MVZGOXU4V2Y2V2wzWnZCNHl6cA?oc=5)
+
+2026-11-29
+
+Source: [Wales Online](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQUFrczE3N2J3ZGxvN2FkMGh6aE12bGpnSVYwb1FQV25QM08xdEJzbXAzcUJiVkJMUXBTM1pUR09zMGdLV1h1c01fQW5QX3lKbzFhLTZYdjR6MllWS3hLMUtOeFpaNnBTdmswZmoybnllRjBLWlJiWjUyWW93MXA5YXpsaEVQbXd1YWlZ0gGQAUFVX3lxTE9uUnNFT0pxZTFXZmh6YUNPdnFUYy1mcmhaM1VsMHFRdDNOTUZ3SnI0R1liQ0twcmVuRHltcm9BdlJLT1JiM0M1VFZobVRoNFdKX25SUTVSWDFxelQ2RFctU29iN1QzQVJuMC1iZFFqME50SHI0LTJXMkh3dTg4MVZGOXU4V2Y2V2wzWnZCNHl6cA?oc=5)
 
 ---
 

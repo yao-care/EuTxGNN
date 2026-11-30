@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="What news is there about Telmisartan?">
-<strong>Telmisartan</strong> currently has <strong>237 news articles</strong>, with 9 predicted indications.
+<strong>Telmisartan</strong> currently has <strong>239 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,23 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (237)
+## Related News (239)
+
+### [The number of cups of tea you should drink each day to boost your heart, bones and brain - The Telegraph](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjBVZTBqSC1VY1JVSlJpT1Jkenk2czdRdmxBMHN1S1kwT0E4Z2JTazRtSEVwWGZlNE9VOWZXR2k2cmcwc08xTzMyUTU2ODdLQ19ac3VYQjlXa2psUTVGSGV3WThBNFJnc1ozUktTcUhGSHNvSi1vQ0dWUVBBVy15b3M1X1hQYWhRbFl1N2lJcHZLWlNiTGJjYkp5RjN1WXRKVS1mOHBGVkg?oc=5)
+
+2026-11-30 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">stroke</span>
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjBVZTBqSC1VY1JVSlJpT1Jkenk2czdRdmxBMHN1S1kwT0E4Z2JTazRtSEVwWGZlNE9VOWZXR2k2cmcwc08xTzMyUTU2ODdLQ19ac3VYQjlXa2psUTVGSGV3WThBNFJnc1ozUktTcUhGSHNvSi1vQ0dWUVBBVy15b3M1X1hQYWhRbFl1N2lJcHZLWlNiTGJjYkp5RjN1WXRKVS1mOHBGVkg?oc=5)
+
+---
+
+### [Herzinfarkt und Schlaganfall: frühe Unterschiede beim Blutdruck - Berliner Zeitung](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUzdleGpVNW9qUG1tNlVKWXRyQlhfSVhwZDV1bEhHTHp0YVJvZUlPaVRVX0doemxrNl9nSFl4SFhiUnNvcmljZXNqUzJLc3lpRVVwV0s2Nmd0NzFreXNrWjQwRFBiNEhYZXZKX0U1M2J4VjFoeV9iOEJqbXV6UmlWUEhaRU9DRXlreHZFLWRPS3RrbHZGRmdqOG0tcHpYWUVEb1NJT1c5V01kZHlKQnFR?oc=5)
+
+2026-11-30 <span class="news-indication-tag">Schlaganfall</span>
+
+Source: [Berliner Zeitung](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUzdleGpVNW9qUG1tNlVKWXRyQlhfSVhwZDV1bEhHTHp0YVJvZUlPaVRVX0doemxrNl9nSFl4SFhiUnNvcmljZXNqUzJLc3lpRVVwV0s2Nmd0NzFreXNrWjQwRFBiNEhYZXZKX0U1M2J4VjFoeV9iOEJqbXV6UmlWUEhaRU9DRXlreHZFLWRPS3RrbHZGRmdqOG0tcHpYWUVEb1NJT1c5V01kZHlKQnFR?oc=5)
+
+---
 
 ### [Most people with deadly high blood pressure have no clue, says important new study. This is how you fix it](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWDBpczRkdTVnckRFcUg1THVvU2RnQ3lHU3VKZVNrNEJxendZQ284Q1BNSllLYjdNZVhSRjhZd1hVQW8wVTFzaWRQeWtZTWo5aGZydk1TenJHZWtsaDhrS0NWaGxsekwxejRycUx3U0hrN0oyT1NQRV9JQlFUd1hDZ3kxZw?oc=5)
 
@@ -80,6 +96,14 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkY4N2
 2026-11-28 <span class="news-indication-tag">Schlaganfall</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQVM3YUxWWGlyWEhBZDh1TEt0czJIT25DU1UtaTZwWUNQX3ZBRllJOFdwakNadTZvb08xZDFyVFJ0UjZveFY5MVYwTUR3dWp5U1F3Tm1yTDFqRUN5UkpSdHpRTmp1ZU01bXd0TDYyYUw1a3ljZm5FaExGeWNNTzNjNmNNWDZoRzFXbWc1MS1UYTk0LVJiLWJV?oc=5)
+
+---
+
+### [Javier Camiña, neurólogo: "Cenar después de las nueve de la noche aumenta casi un 30% el riesgo de ictus" - El HuffPost](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa3FteE9hbHd3Qk1OdkZRNWVsUDA2OWFZZVFfRGlqMnh0alJOcE0tSlRFUFJCbjROeklaX1JuS2gtZXNJLTgzMEtjTUkyd3JvTmwyejA3TkZmZnptTjY2ZTlCOUxLeWxPU0NEanVySklDUXAzRDJnSVNlSWxQT3FPTUtyYWRJREFmUGZRaGJqaXg2LW11YWZ2MjBrSFAzdGd1bVNjY0o5em5TV0s1QmRPWDZIR2hxblpwQ1FJ0gHPAUFVX3lxTE9zTFNIWW5nNVBNQjZlQ1BKRUU1eERCdVZzYkNDeVdjbW5yMFdaWGNNZGtSOS1UNWp4a3ljcHJKY0dPOFFHTkJZbGUtTWVfS1lDLUlZUFhzNmtZY25XbllyT1VRMlpJNHl2RldDRlVIT2xlc0xONXBEc0JGaEMwWEgteEVIbGVwYmRrN1UtaXJQZ0FsZ1BlU0FCNG9TRE9ZU0UyV2FTU2hQV1VtT0ZZMlJWM3hKcDhyTVkzd1FDVTVBWlk0SGxYaWV5dldLeGF4VQ?oc=5)
+
+2026-11-28 <span class="news-indication-tag">ictus</span>
+
+Source: [El HuffPost](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa3FteE9hbHd3Qk1OdkZRNWVsUDA2OWFZZVFfRGlqMnh0alJOcE0tSlRFUFJCbjROeklaX1JuS2gtZXNJLTgzMEtjTUkyd3JvTmwyejA3TkZmZnptTjY2ZTlCOUxLeWxPU0NEanVySklDUXAzRDJnSVNlSWxQT3FPTUtyYWRJREFmUGZRaGJqaXg2LW11YWZ2MjBrSFAzdGd1bVNjY0o5em5TV0s1QmRPWDZIR2hxblpwQ1FJ0gHPAUFVX3lxTE9zTFNIWW5nNVBNQjZlQ1BKRUU1eERCdVZzYkNDeVdjbW5yMFdaWGNNZGtSOS1UNWp4a3ljcHJKY0dPOFFHTkJZbGUtTWVfS1lDLUlZUFhzNmtZY25XbllyT1VRMlpJNHl2RldDRlVIT2xlc0xONXBEc0JGaEMwWEgteEVIbGVwYmRrN1UtaXJQZ0FsZ1BlU0FCNG9TRE9ZU0UyV2FTU2hQV1VtT0ZZMlJWM3hKcDhyTVkzd1FDVTVBWlk0SGxYaWV5dldLeGF4VQ?oc=5)
 
 ---
 
@@ -1928,14 +1952,6 @@ Source: [it boltwise](https://news.google.com/rss/articles/CBMisgFBVV95cUxPS01wa
 2026-10-31 <span class="news-indication-tag">AVC</span>
 
 Source: [Le HuffPost](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWmpoZ1NFMmJfVmNsR0NpVk9tU1hYdHFzUUlTQUdSeGZsTEtxU3BUUEw4NHpvRXExdXBhNHlWaENoOGMtNFlnYmdSdU5naG1UMFJXRzRpRnRiYWxLcEc4QjkzeFZNdW1VbzRNdTVhR1RibllTbFRERjJ3M21xLTNzaFNhZlFzS2lDcUttNG40M042Z2h5NkVZOU9lQmplNjZ6TzdMLVE5RkgyU2hvaTB3MTU3YXBUMEtyVF9YU015Wk5NdEFueDRnTXZ4dkMwOUZKMU9n?oc=5)
-
----
-
-### [Horror blood pressure warning issued to older adults as doctor reveals 7 simple fixes - Daily Express](https://news.google.com/rss/articles/CBMilAFBVV95cUxQbG1lWUJfZjQ0aGVUemszdXo1UXg5SzA1eVh5UWxxVURPRzZ5Ny05SUlsTkxfTWsxc1AwQ3ozeDBlRTh0QV91eEViSU4yQlBnVkFlTzJIQnQxWmhLb3pPRG1Lb1Y3aGo5VkdSX1FPRVhqVHFib3JzWkhpYmR6YnE5SS1wY3FhQ19kaXlET2FySDFaZEV40gGaAUFVX3lxTE93ZDVPMmZhV3lqR0hPS2dCQnJuOFJ4VGpwemdDVlNFa2JpM2MyTUxxZm5RVkRlcUQ4bGRVSE1Xb292OUpsT2pFZTNqWFVxYm40RVphVDZJRF8xeWUtdkJSWnVWYk1kMmVQS2pIQWRNS25rNUlrSWR3QUthb3dvMzFIa2hrSXAwQlZMdndtVWRvRkhyWDM2STV5MEE?oc=5)
-
-2026-10-31 <span class="news-indication-tag">stroke</span>
-
-Source: [Daily Express](https://news.google.com/rss/articles/CBMilAFBVV95cUxQbG1lWUJfZjQ0aGVUemszdXo1UXg5SzA1eVh5UWxxVURPRzZ5Ny05SUlsTkxfTWsxc1AwQ3ozeDBlRTh0QV91eEViSU4yQlBnVkFlTzJIQnQxWmhLb3pPRG1Lb1Y3aGo5VkdSX1FPRVhqVHFib3JzWkhpYmR6YnE5SS1wY3FhQ19kaXlET2FySDFaZEV40gGaAUFVX3lxTE93ZDVPMmZhV3lqR0hPS2dCQnJuOFJ4VGpwemdDVlNFa2JpM2MyTUxxZm5RVkRlcUQ4bGRVSE1Xb292OUpsT2pFZTNqWFVxYm40RVphVDZJRF8xeWUtdkJSWnVWYk1kMmVQS2pIQWRNS25rNUlrSWR3QUthb3dvMzFIa2hrSXAwQlZMdndtVWRvRkhyWDM2STV5MEE?oc=5)
 
 ---
 

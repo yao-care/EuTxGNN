@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="What news is there about Lasmiditan Succinate?">
-<strong>Lasmiditan Succinate</strong> currently has <strong>181 news articles</strong>, with 0 predicted indications.
+<strong>Lasmiditan Succinate</strong> currently has <strong>184 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,47 @@ This page combines the AI-predicted indications for Lasmiditan Succinate with th
 <p><a href="{{ '/drugs/lasmiditan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (181)
+## Related News (184)
+
+### [El Hospital Universitario Rey Juan Carlos aborda la obesidad infantil desde la prevención hasta los nuevos tratamientos](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVEpob21tcjBRWW5DaGNvZElwQjV5RDB1b2d1R29iZF9wRlpiOXFEV2U3U3BnSTVFcjE4THUzWXdWdmVGcG9oMmpxWFRpRFlHcnpEVWVUZkIwME1qVVZhQ2NyV3NJU0FwU240NEFydkxBYmN5UFJ1ZDNUenNuTWF4Y2RRYXJSdEJaR2NFU2ViLUQyU0haMlUyRUp1VmJKWThldG1zMnM1ei1sNERmQ3l1Ujd4eHA?oc=5)
+
+2026-11-30 <span class="news-indication-tag">obesidad</span>
+
+Source: [Quirónsalud](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVEpob21tcjBRWW5DaGNvZElwQjV5RDB1b2d1R29iZF9wRlpiOXFEV2U3U3BnSTVFcjE4THUzWXdWdmVGcG9oMmpxWFRpRFlHcnpEVWVUZkIwME1qVVZhQ2NyV3NJU0FwU240NEFydkxBYmN5UFJ1ZDNUenNuTWF4Y2RRYXJSdEJaR2NFU2ViLUQyU0haMlUyRUp1VmJKWThldG1zMnM1ei1sNERmQ3l1Ujd4eHA?oc=5)
+
+---
+
+### [El trabajo puede favorecer el desarrollo de la obesidad y convertirse en un espacio para prevenirla - Revista Pharma Market](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQVZJU2JtN05rX1BOeU9aUWpfamp0RkhUbV8welFkd012QWh5dE9IS25aVVNMQ1Y1S2ptMWxjc1RESHJQU29MS0lCZ3ZTUHNHTHhMaWNGa2pRNkZldDZIMktoakZXdXdJQ3FUQjJUZVJJZHNKM0R4akdJT3F1LUZvckVvbk16bmhTaGczUzN2MWcwbWsyYk11aTV2TTFsU2hfdTNaSl9uNWRKNzI4NXkyR1ZKTHpnNUVacU8xLU84clg?oc=5)
+
+2026-11-30 <span class="news-indication-tag">obesidad</span>
+
+Source: [Revista Pharma Market](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQVZJU2JtN05rX1BOeU9aUWpfamp0RkhUbV8welFkd012QWh5dE9IS25aVVNMQ1Y1S2ptMWxjc1RESHJQU29MS0lCZ3ZTUHNHTHhMaWNGa2pRNkZldDZIMktoakZXdXdJQ3FUQjJUZVJJZHNKM0R4akdJT3F1LUZvckVvbk16bmhTaGczUzN2MWcwbWsyYk11aTV2TTFsU2hfdTNaSl9uNWRKNzI4NXkyR1ZKTHpnNUVacU8xLU84clg?oc=5)
+
+---
+
+### [El vídeo con lo mejor de la jornada 'Avances en Riesgo Cardiovascular: Innovación y estrategias para su prevención' - Gaceta Médica](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdUh4N3BPQVpOQWRDYnRGZTZJU3N0ODRNZDI4SGxwTHV4bDBVMk8wSElpNkh5bmNQb1ZQajM3NFkzZXVEY2kwRHFMOE8ybG5mbUFxVkVLY0tNM00zLUJYbGltdXY3U0Z6SnVSTE9XTTk1a0pnclAyTzJBdWxPVTdkeFpvNWQxMzA5M3NvWlJ1NEs0UWdOdHpZSzFOUFVlVm5aVEZTem1NU1JfUGt5b2E5X01xTUtiRksyTlNYWTdSUzg?oc=5)
+
+2026-11-30 <span class="news-indication-tag">obesidad</span>
+
+Source: [Gaceta Médica](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdUh4N3BPQVpOQWRDYnRGZTZJU3N0ODRNZDI4SGxwTHV4bDBVMk8wSElpNkh5bmNQb1ZQajM3NFkzZXVEY2kwRHFMOE8ybG5mbUFxVkVLY0tNM00zLUJYbGltdXY3U0Z6SnVSTE9XTTk1a0pnclAyTzJBdWxPVTdkeFpvNWQxMzA5M3NvWlJ1NEs0UWdOdHpZSzFOUFVlVm5aVEZTem1NU1JfUGt5b2E5X01xTUtiRksyTlNYWTdSUzg?oc=5)
+
+---
+
+### [Douleurs, carences, allergies… Enza Linxe, 24 ans, raconte son enfer après une chirurgie de l’obésité et plus de 60 kilos perdus - Midi Libre](https://news.google.com/rss/articles/CBMigAJBVV95cUxNTXlFMWFUWFViSDVZc19YMjh2bmU3OWRhakYxR25MR2NhTDBfNWgzM3dLaDNhVHJXSFREb2FSVjZPSHhwUzZlbkQ3dmtHaDE5WEh6djZfVXJBSTY5eHhlZHlaUVdsOFhMeW9qRFFkLXoxUlJ1ZHJnTk5fNVJ0UFIxMWY2QnpnR0FpZ0tSRTNTNlNyUnlHQm5fNmgwcWhPNFpkclNBbGJ3bDN4R2kyZlh4bTFWak9hS0NnM1daYnhIY0FOSVRYV19LREIwRGFEbmdxRTc1S2dodWZKVDMwdHJyTk5saWcxQm9WMEUydVRBbWl4MklMUU9Ud3Btazd5UnU0?oc=5)
+
+2026-11-30 <span class="news-indication-tag">obésité</span>
+
+Source: [Midi Libre](https://news.google.com/rss/articles/CBMigAJBVV95cUxNTXlFMWFUWFViSDVZc19YMjh2bmU3OWRhakYxR25MR2NhTDBfNWgzM3dLaDNhVHJXSFREb2FSVjZPSHhwUzZlbkQ3dmtHaDE5WEh6djZfVXJBSTY5eHhlZHlaUVdsOFhMeW9qRFFkLXoxUlJ1ZHJnTk5fNVJ0UFIxMWY2QnpnR0FpZ0tSRTNTNlNyUnlHQm5fNmgwcWhPNFpkclNBbGJ3bDN4R2kyZlh4bTFWak9hS0NnM1daYnhIY0FOSVRYV19LREIwRGFEbmdxRTc1S2dodWZKVDMwdHJyTk5saWcxQm9WMEUydVRBbWl4MklMUU9Ud3Btazd5UnU0?oc=5)
+
+---
+
+### [Racionar la medicación contra la obesidad para ahorrar: «Se puede echar a perder dentro del dispositivo de administración» - La Voz de Galicia](https://news.google.com/rss/articles/CBMiowJBVV95cUxNbWVQZW9ZYTVlakpTSm53NHIzSlY3UE1ETEV0QUxUSFM0djY1VXYyd3ZjQ2RhaHdFcGJmRlAwcTA1bHRoQnAyYVJRS3VKdGdEaG15RlQ3ckdvaWxBd1JieXdjdWFESF95TmU5ZFZOVXFkVHdVbmJVaE96Y3JJM0VwYWo2WUtlSXdRZjlmSkFDbXJLWjdNd1BSeldYOGd4ekV2S3Qwbl8wQ0M4dzJGU1Y2SXRpa2tQZnVnVUpvTU54dldEbGR6SlBDa2VJaW9MS0M1SFgwSFRqYzlPQS1PNGxsT3hKOU5scGpER2M4TmRvaW14d3lNdnVoN0JpbDkxU3BGRzFjQm5mc1RVa3BiSlFQVWpHdWYyb0VpUldiLURETlowb0HSAagCQVVfeXFMT2FaMmVNYlVXYWRQVnRhaFdsSVNWNHZpUXZTT3NoaWtWVUx1VHdneTRHaXFFNm1QWmg5M2YwLVFreXBVN1RRaHZWQ1Jxd3VQdEQzOUtPYmZiMW16a1JVUHA0aGoxbk9yUU1JVVFwQ2s2OVB1T0I2T19abE81X2JsS2NYems3TDFpYnIwbmJRM3RMOXBsZEM1QlU2Z0FiMzRxUzByWmljaG5RbTUtSkFEWVJ0M1NYQXptS0I0TnJFUGdxWnhFakliaWJxYzJRVlNhb25WMWkyYl82UjRteHFWdV9GamVPTzNsVXhmT1NyX0I0bExjSTBuMmtXZ3lQNExzNS1IMXh2b2RvcS0wZkxBOGt1OFFrbGIxMU5WVWtYaW1lWXZGZ1EtN0Q?oc=5)
+
+2026-11-30 <span class="news-indication-tag">obesidad</span>
+
+Source: [La Voz de Galicia](https://news.google.com/rss/articles/CBMiowJBVV95cUxNbWVQZW9ZYTVlakpTSm53NHIzSlY3UE1ETEV0QUxUSFM0djY1VXYyd3ZjQ2RhaHdFcGJmRlAwcTA1bHRoQnAyYVJRS3VKdGdEaG15RlQ3ckdvaWxBd1JieXdjdWFESF95TmU5ZFZOVXFkVHdVbmJVaE96Y3JJM0VwYWo2WUtlSXdRZjlmSkFDbXJLWjdNd1BSeldYOGd4ekV2S3Qwbl8wQ0M4dzJGU1Y2SXRpa2tQZnVnVUpvTU54dldEbGR6SlBDa2VJaW9MS0M1SFgwSFRqYzlPQS1PNGxsT3hKOU5scGpER2M4TmRvaW14d3lNdnVoN0JpbDkxU3BGRzFjQm5mc1RVa3BiSlFQVWpHdWYyb0VpUldiLURETlowb0HSAagCQVVfeXFMT2FaMmVNYlVXYWRQVnRhaFdsSVNWNHZpUXZTT3NoaWtWVUx1VHdneTRHaXFFNm1QWmg5M2YwLVFreXBVN1RRaHZWQ1Jxd3VQdEQzOUtPYmZiMW16a1JVUHA0aGoxbk9yUU1JVVFwQ2s2OVB1T0I2T19abE81X2JsS2NYems3TDFpYnIwbmJRM3RMOXBsZEM1QlU2Z0FiMzRxUzByWmljaG5RbTUtSkFEWVJ0M1NYQXptS0I0TnJFUGdxWnhFakliaWJxYzJRVlNhb25WMWkyYl82UjRteHFWdV9GamVPTzNsVXhmT1NyX0I0bExjSTBuMmtXZ3lQNExzNS1IMXh2b2RvcS0wZkxBOGt1OFFrbGIxMU5WVWtYaW1lWXZGZ1EtN0Q?oc=5)
+
+---
 
 ### [Medicamentos tipo Ozempic pasan cada vez más desde el tratamiento de diabetes a obesidad en Europa](https://news.google.com/rss/articles/CBMihwJBVV95cUxPbTFwUnNncHE0OGVtRGFGMGpVREhWY1l5NDZfVkV0YVljUlJ6dWs3My1wdWFqdGh3VDItNHdXRk85eTZIOUx0a3Q2Q2ltTjlFeDNtd2RwRU83Q1Rpc0RUZjFRRUxOQlphVXpqQWFUTmtFelBtRk41RWhJUmptOUNHWWlSWWN6U2pOa0dwbHN4TWg3ZlU1MmdsWjNJTHZ5Zm0yc2t0UFNDSnFwMm5kbUNUZnNKbEE5eTNRSG12OHo5Rk8tNldSc1h4dlMzaEctZUdQUDdvOThTLWFLRk9fUGpOYjBmamVFTzNTNURkaG56QkdQT0hyTTRRZVh4SzJCcmF1UmdVb0NtVQ?oc=5)
 
@@ -1460,22 +1500,6 @@ Source: [Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMi0gFBVV9
 2026-11-01 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">obésité</span>
 
 Source: [Les Echos](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQMHVuOHhHa0xjT0pFczU0X2hPRVZKLTRqOUQ3NEItNEpJak84b3BVSnhuYTJNbnNmN19qckRxR096ZzZSRFphellBV1NpejA5bmNJVUhwMVhVZ01wOWJ4dlFEYXBCdDJCbWpwYndwTi1jNzNvMmRudE53VEhqbW85TVRjSjladEN3bTlIbEttMHozRldJZEpwNzA0UGFiYndRcUthb2V0dTZnamFDWGpiM2FNTU1WR2FUdFBMM2RCbmFqdGFJWm02enlKZ1NfM280VjJYRGZONWJCeWt3Ry0zdVJsQUV1OVFGbnAwc1BCVWZaeWs?oc=5)
-
----
-
-### [Neue Generation von Abnehm-Medikamenten: Das sollen sie können](https://news.google.com/rss/articles/CBMipgFBVV95cUxPOXRtTHNOZ25DR0ZHd3ZkUEEwZml4M0ppdW5KRE1PanI5NnRLanA4WVV3ZEtJTkd1Nlg0WXBDTUpJaE1JZVFwMmJQU0ZaSWk0ako0aVRHOS1WbXBRQkstY3VKUGFUdmtXU0dXWUpjcWRkcDhxWmFiVmNYNU9nQlZoMlRvZGpyTzBHNkE4TjVMaS0tWTdzWlpiRE85aXp1c3ozc2xKWHZ3?oc=5)
-
-2026-10-31 <span class="news-indication-tag">Adipositas</span>
-
-Source: [BR](https://news.google.com/rss/articles/CBMipgFBVV95cUxPOXRtTHNOZ25DR0ZHd3ZkUEEwZml4M0ppdW5KRE1PanI5NnRLanA4WVV3ZEtJTkd1Nlg0WXBDTUpJaE1JZVFwMmJQU0ZaSWk0ako0aVRHOS1WbXBRQkstY3VKUGFUdmtXU0dXWUpjcWRkcDhxWmFiVmNYNU9nQlZoMlRvZGpyTzBHNkE4TjVMaS0tWTdzWlpiRE85aXp1c3ozc2xKWHZ3?oc=5)
-
----
-
-### [My agonising migraines left me bedbound for decades and broke my marriage - The Telegraph](https://news.google.com/rss/articles/CBMinwFBVV95cUxQOHkzVFJFeGphVXlON0k5UHZVM0RjWWxZQjU5VDhJUktsdU1waGt4bDBXVGx3TG5hRmtoRm1uRXdMVjFuR0x1OWpKQU8zWHRlZkdFaUZvRzRRNlNZMHhVUmd1UnI5R210TUd6V0c5Szk1d3ZBWDl3amRuOGNwQ2YxYk5yeXlwc1pkSjJRZDFYejgzeEJSdVRTR1pGYkt3YTQ?oc=5)
-
-2026-10-31 <span class="news-indication-tag">migraine</span>
-
-Source: [The Telegraph](https://news.google.com/rss/articles/CBMinwFBVV95cUxQOHkzVFJFeGphVXlON0k5UHZVM0RjWWxZQjU5VDhJUktsdU1waGt4bDBXVGx3TG5hRmtoRm1uRXdMVjFuR0x1OWpKQU8zWHRlZkdFaUZvRzRRNlNZMHhVUmd1UnI5R210TUd6V0c5Szk1d3ZBWDl3amRuOGNwQ2YxYk5yeXlwc1pkSjJRZDFYejgzeEJSdVRTR1pGYkt3YTQ?oc=5)
 
 ---
 
