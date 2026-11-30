@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Isavuconazole. 0 predicted indications."
 permalink: /news/isavuconazole/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-11-30
 ---
 
 # Isavuconazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Isavuconazole?">
-<strong>Isavuconazole</strong> currently has <strong>131 news articles</strong>, with 0 predicted indications.
+<strong>Isavuconazole</strong> currently has <strong>132 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page combines the AI-predicted indications for Isavuconazole with the lates
 <p><a href="{{ '/drugs/isavuconazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (131)
+## Related News (132)
+
+### [Most people with deadly high blood pressure have no clue, says important new study. This is how you fix it](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWDBpczRkdTVnckRFcUg1THVvU2RnQ3lHU3VKZVNrNEJxendZQ284Q1BNSllLYjdNZVhSRjhZd1hVQW8wVTFzaWRQeWtZTWo5aGZydk1TenJHZWtsaDhrS0NWaGxsekwxejRycUx3U0hrN0oyT1NQRV9JQlFUd1hDZ3kxZw?oc=5)
+
+2026-11-29 <span class="news-indication-tag">high blood pressure</span>
+
+Source: [BikeRadar](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWDBpczRkdTVnckRFcUg1THVvU2RnQ3lHU3VKZVNrNEJxendZQ284Q1BNSllLYjdNZVhSRjhZd1hVQW8wVTFzaWRQeWtZTWo5aGZydk1TenJHZWtsaDhrS0NWaGxsekwxejRycUx3U0hrN0oyT1NQRV9JQlFUd1hDZ3kxZw?oc=5)
+
+---
 
 ### [Kaffeetrinken zu den falschen Zeiten kann dem Herzen unbemerkt schaden.](https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkY4N2JhZFRlZjNVN1o2TTU4bzZJUWtoYTJWOFBNNnNsUDRFRlNDQjNTNEcxRGIwcHdVU0c1dkw1bVhQemNmVTF0cmh1NzBOWDhUUFJRVGpZZnF6QTRoanFjNml4dnU4N2NPUzhjLWxrRGFiOGp1WjVtaTJKYWUzR0d2empBREZuMXc?oc=5)
 

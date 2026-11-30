@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Aliskiren. 6 predicted indications."
 permalink: /news/aliskiren/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-11-30
 ---
 
 # Aliskiren News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Aliskiren?">
-<strong>Aliskiren</strong> currently has <strong>782 news articles</strong>, with 6 predicted indications.
+<strong>Aliskiren</strong> currently has <strong>788 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,13 +38,45 @@ This page combines the AI-predicted indications for Aliskiren with the latest he
 <p><a href="{{ '/drugs/aliskiren/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (782)
+## Related News (788)
+
+### [El nuevo perfil del cáncer de pulmón en España tras analizar 43.600 casos: más mujeres, mayores de 60 años y un 11,5% de no fumadores](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQN0t4UVZEalREVWlQY3ZsVFMzTjJycy01T1AwcEwtNXNGclRHZTlTMm5FbXNPcEt2azJyMzFYM3RSR1RoSlNJR29sYTFWRm5TWmpaaS1HLU1hS1p1OS1sbUxvYkYyaGR4R1JoSjJtN3BaV3hmX1pyaGxBUURpWjFXZVIycUZTbVozOEpGelBYMk9YVUtrRklQbVRzcDc2TXpIb2xjNlZkM1VPeS1sVzlzdG5mbGdfTEtsMUVMZ19Wa0RObXREMFBXT1NlaWlNc01EQ213Tk90eTNDMlhLWXdMWFRSZkxxUElPYW9pRExic3lkc01oczcwZl9BVTdfQdIBgwJBVV95cUxQOHJIRVNrRTlVck9vcmpqLW82djZnRFJ5N1YzSFQxVHJ0SmtYZFJPN0ZCN21ULVZRaUxtQW1OZTNPTGUwRGsxSlp0QTZCbDQ0UEJGWEFKWnN5bjhrYktDMXNIVVQtQzVtbHVwWE94RGlmUVNjVF9YTlJrN3p4VzJOUk5pVmtLcGZFaE12aWlZTkdDaVg5Q3puYmpwWTdNaUdCc3BtQ3I0b1FnZm1JZUlKdzFTY1h1UUVtZkpMTk8yWUU4NWlFTkJNajZoRXk3bzRNdE5iNVhtY3ppUzlycHdXY0dDb1pwajBtUDdDb2VzanQteVQ1b0N2X2ctcWxxWDRDb2l3?oc=5)
+
+2026-11-30 <span class="news-indication-tag">tumor</span>
+
+Source: [Vozpopuli](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQN0t4UVZEalREVWlQY3ZsVFMzTjJycy01T1AwcEwtNXNGclRHZTlTMm5FbXNPcEt2azJyMzFYM3RSR1RoSlNJR29sYTFWRm5TWmpaaS1HLU1hS1p1OS1sbUxvYkYyaGR4R1JoSjJtN3BaV3hmX1pyaGxBUURpWjFXZVIycUZTbVozOEpGelBYMk9YVUtrRklQbVRzcDc2TXpIb2xjNlZkM1VPeS1sVzlzdG5mbGdfTEtsMUVMZ19Wa0RObXREMFBXT1NlaWlNc01EQ213Tk90eTNDMlhLWXdMWFRSZkxxUElPYW9pRExic3lkc01oczcwZl9BVTdfQdIBgwJBVV95cUxQOHJIRVNrRTlVck9vcmpqLW82djZnRFJ5N1YzSFQxVHJ0SmtYZFJPN0ZCN21ULVZRaUxtQW1OZTNPTGUwRGsxSlp0QTZCbDQ0UEJGWEFKWnN5bjhrYktDMXNIVVQtQzVtbHVwWE94RGlmUVNjVF9YTlJrN3p4VzJOUk5pVmtLcGZFaE12aWlZTkdDaVg5Q3puYmpwWTdNaUdCc3BtQ3I0b1FnZm1JZUlKdzFTY1h1UUVtZkpMTk8yWUU4NWlFTkJNajZoRXk3bzRNdE5iNVhtY3ppUzlycHdXY0dDb1pwajBtUDdDb2VzanQteVQ1b0N2X2ctcWxxWDRDb2l3?oc=5)
+
+---
+
+### [Cancer-finding blood tests for patients with baffling disease](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xQjBuZG9LbXd0Z3NsdVpEQkFaMlZpclQxeGtueWxXSHR2YTlGWks0aE1odEt5NnBtcC1Fb2Nqc0o0UWFxaGZSNVA1bUJyMUlHWHFJN2ZUTDBaX0YwYWc?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cancer</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xQjBuZG9LbXd0Z3NsdVpEQkFaMlZpclQxeGtueWxXSHR2YTlGWks0aE1odEt5NnBtcC1Fb2Nqc0o0UWFxaGZSNVA1bUJyMUlHWHFJN2ZUTDBaX0YwYWc?oc=5)
+
+---
+
+### [Most people with deadly high blood pressure have no clue, says important new study. This is how you fix it](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWDBpczRkdTVnckRFcUg1THVvU2RnQ3lHU3VKZVNrNEJxendZQ284Q1BNSllLYjdNZVhSRjhZd1hVQW8wVTFzaWRQeWtZTWo5aGZydk1TenJHZWtsaDhrS0NWaGxsekwxejRycUx3U0hrN0oyT1NQRV9JQlFUd1hDZ3kxZw?oc=5)
+
+2026-11-29 <span class="news-indication-tag">high blood pressure</span>
+
+Source: [BikeRadar](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWDBpczRkdTVnckRFcUg1THVvU2RnQ3lHU3VKZVNrNEJxendZQ284Q1BNSllLYjdNZVhSRjhZd1hVQW8wVTFzaWRQeWtZTWo5aGZydk1TenJHZWtsaDhrS0NWaGxsekwxejRycUx3U0hrN0oyT1NQRV9JQlFUd1hDZ3kxZw?oc=5)
+
+---
 
 ### ['You're going to die with this tumor in your head': The Israeli Air Force officer who refused to take no for an answer](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0UUdCb203X1lzTmdLYThwRVdGNE94S3gzYXlDVWw0SG1HUk1JWWNXWHlJWW5EVjM2MFZsbmVlbVFKaUtxQkI4ZE9tOHRjUEZOa0NoTHdGYkxESlo0bVg5VkdmOA?oc=5)
 
 2026-11-29 <span class="news-indication-tag">tumor</span>
 
 Source: [Ynetnews](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0UUdCb203X1lzTmdLYThwRVdGNE94S3gzYXlDVWw0SG1HUk1JWWNXWHlJWW5EVjM2MFZsbmVlbVFKaUtxQkI4ZE9tOHRjUEZOa0NoTHdGYkxESlo0bVg5VkdmOA?oc=5)
+
+---
+
+### [Dad, 41, who reported 'sore arm' during kitchen renovation dies of 'silent killer' - Bristol Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxOM2hkM213cDk4YU1jY3hyVXlaVTJaSG9SbVlJUkdCVVZvell5WWIyTEhmU3d4MWxsZ19BUkpaazV1LTdUZE5KT0EyeGhHbjZjWE43ZDJFN2dnSTFhY2RWcFhRVjdkVng0RVBJQk45QmRzWl9ieTd3YzBldXRRb1N1ZmRRMzFUZDVHNUE?oc=5)
+
+2026-11-29 <span class="news-indication-tag">cancer</span>
+
+Source: [Bristol Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxOM2hkM213cDk4YU1jY3hyVXlaVTJaSG9SbVlJUkdCVVZvell5WWIyTEhmU3d4MWxsZ19BUkpaazV1LTdUZE5KT0EyeGhHbjZjWE43ZDJFN2dnSTFhY2RWcFhRVjdkVng0RVBJQk45QmRzWl9ieTd3YzBldXRRb1N1ZmRRMzFUZDVHNUE?oc=5)
 
 ---
 
@@ -61,6 +93,14 @@ Source: [BILD](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVzNKaVpnbXIy
 2026-11-29 <span class="news-indication-tag">tumor</span>
 
 Source: [Mondosanità](https://news.google.com/rss/articles/CBMiigJBVV95cUxPTXFnU0EwME1taVNjcWpOb3pROWF6TG9HLVhieUtwcWpyVU9jUmNOci1nVTlralg4em9ZR3cxU0ZsTWJJdVNxQW5aM3NHcFFMOUh5aFlVT3Z6Ylk2c2lzbWJaZXhwQ2JHb3dXQUY0dEdOS2dGcktpVy0zbnRNbHgtY1lCUC1fbUFqU0hkWGMxSU0xZm1DcF81bVVRdmozdll0M1k0elBQaE10N2NSMDB3ckpxRllXM3BKQWIyb2hSZGFwZ3plN3dWeUExQU1EU3BaUEs3SGNEN3hHdjhyanFlaWo2T0JCd2NzOUNsMGZHeUdkUHc0RmhSalFEUU9DZ0RnRG9YbkVNMVBfQQ?oc=5)
+
+---
+
+### [My newborn baby suffered a stroke at days old - now every naptime terrifies me - The Sun](https://news.google.com/rss/articles/CBMihgFBVV95cUxPekZkSnQyU3V2eTQ2eG1weExwdXhQU2QwSC1HM2IyVUYyYVE1cXZSUUdlSUdRWTlNVmNHblM2bEtXVzlnejgzVjAwNEN2eWhDbzBoeTJHU0RQS3ZfeGJZb3dWVWxGdzhIUUg2UkozQW5LNXUwVEpBMnYxR3BKUGEzeWpBbW8xZw?oc=5)
+
+2026-11-29 <span class="news-indication-tag">stroke</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMihgFBVV95cUxPekZkSnQyU3V2eTQ2eG1weExwdXhQU2QwSC1HM2IyVUYyYVE1cXZSUUdlSUdRWTlNVmNHblM2bEtXVzlnejgzVjAwNEN2eWhDbzBoeTJHU0RQS3ZfeGJZb3dWVWxGdzhIUUg2UkozQW5LNXUwVEpBMnYxR3BKUGEzeWpBbW8xZw?oc=5)
 
 ---
 
@@ -136,6 +176,14 @@ Source: [La Región](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeTRRX1
 
 ---
 
+### [Popular Teenage Snacks Linked to 32% Higher Risk of Chronic Bowel Disease Later in Life](https://news.google.com/rss/articles/CBMisgFBVV95cUxOSzA4SUpYajlRRFR1R3BtVmhEWkhXalkxdTdVSnp2c09XVHl0M3Z1bndORHVYQzVwckNONlZpQk9jajk4Y3hWMWd1b2pRNmlva3Y0UVVCQTJjOWY3S05IMDZxS0lpY1JYTE5UNWNUNi10Mnd2a2FHUGtEZUF3bVpSS3RPRUtBUTNxcjF3dWVXR1pPQkVpSGFFVWtUV2poUVF0MEtrRnpRZ3l1RC1SSmM5Ni1R?oc=5)
+
+2026-11-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Crohn's disease</span>
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMisgFBVV95cUxOSzA4SUpYajlRRFR1R3BtVmhEWkhXalkxdTdVSnp2c09XVHl0M3Z1bndORHVYQzVwckNONlZpQk9jajk4Y3hWMWd1b2pRNmlva3Y0UVVCQTJjOWY3S05IMDZxS0lpY1JYTE5UNWNUNi10Mnd2a2FHUGtEZUF3bVpSS3RPRUtBUTNxcjF3dWVXR1pPQkVpSGFFVWtUV2poUVF0MEtrRnpRZ3l1RC1SSmM5Ni1R?oc=5)
+
+---
+
 ### [:newstime - Nanoroboter könnten Gehirntumore heilen](https://news.google.com/rss/articles/CBMinAFBVV95cUxPaWRZLUtGY0wwdk03d3F3aWpEOElMYnpPTmpKY2hHUXJwMVI5eVBrVFUtQURybnJBbFotN2lIOGFmbjlJLWF5a2ZDY3RxdHR4SVRSa09iRldDRFd0Vm9RMjRtb3ZBTE9ERlBKaHFMUm8waFVyYmZIaDIxaldtdEhORFdEVkRNcmtocW16VUpsSlE0aFo2Y2NWeVRRWmc?oc=5)
 
 2026-11-29 <span class="news-indication-tag">tumor</span>
@@ -164,7 +212,7 @@ Source: [Nice-Matin](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPLUlsaU
 
 2026-11-28 <span class="news-indication-tag">Schlaganfall</span>
 
-Source: [scinexx](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY2VjOEtpUHZLeGlpNVVtT29Kb1hBQ0VZeEVHaTBtRWFWc291UE1KTXhNcWlfbURQMlQ1NzlhVTR6cGU3R0tfeFlYNFJUcG5HMEFBUzlmZnNrSmpKM09taTUxbERyZldwYzhXcUlFSFhTVlFmQW9TcUMzSjhEWUxsTkowZTNhekxFdWd3Y0lrWXdIMlBwZS12aEZ1NkdKR3UyRDBoWVc3dmFPU1RkTnJLbmZkejlJRkJmZ1dzdHRZTVQ?oc=5)
+Source: [Scinexx](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY2VjOEtpUHZLeGlpNVVtT29Kb1hBQ0VZeEVHaTBtRWFWc291UE1KTXhNcWlfbURQMlQ1NzlhVTR6cGU3R0tfeFlYNFJUcG5HMEFBUzlmZnNrSmpKM09taTUxbERyZldwYzhXcUlFSFhTVlFmQW9TcUMzSjhEWUxsTkowZTNhekxFdWd3Y0lrWXdIMlBwZS12aEZ1NkdKR3UyRDBoWVc3dmFPU1RkTnJLbmZkejlJRkJmZ1dzdHRZTVQ?oc=5)
 
 ---
 
@@ -213,6 +261,14 @@ Source: [The Sun](https://news.google.com/rss/articles/CBMikAFBVV95cUxQLUJJSTQ5Q
 2026-11-28 <span class="news-indication-tag">tumor</span>
 
 Source: [CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPZmIxdUJ6VjVWeDVMdnNENndPZzJMMkktTjVCWWFidndsRjR4VUstdVF3RHZ1SE9HaXotbTlTdlNScTlQVXNnampFYkY1Q0c2Y3pZVFFyR2xyMy1GYVZoR2pja19PeWlLSGFQR1NiZTUtSFVMMUJ4VjdOdjYxb2Fpdmo1ZW1PSkVuSU1aZlJUc1Y0SUdxOFVB?oc=5)
+
+---
+
+### [Una muestra de sangre para ajustar la quimioterapia del cáncer de colon: el avance con participación catalana](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNHBYYUNpTXhoOEpRNkRXSnc4VDdjc0JhSWY4WUUtN21iOW13ZU1EU2RvQjdQZGxLRldabmtTQmQ5UXVPTmRGbWlRVGFIS1VDeHNjbzBIeDU3dmk3a1JJdXNBYkw2bzFrbVFOQXNfaWNScXNyMzNRMjhieEkxeV8wdVRnUmNKYTc1M2ZEUDZRMWZaSl9GelZhNllxbTFSZEpSQlJXUjhDcDNCTEU1OEhlelp4bG9xN1FkSHhqUlNpeDlvNndCRnpjblZnbUVkX0Q2NzRlenIwRXFrSkVfbUlSNlNvWENUdVNBTWh5czlMaXJ1bzA?oc=5)
+
+2026-11-28 <span class="news-indication-tag">tumor</span>
+
+Source: [CatalunyaPress](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNHBYYUNpTXhoOEpRNkRXSnc4VDdjc0JhSWY4WUUtN21iOW13ZU1EU2RvQjdQZGxLRldabmtTQmQ5UXVPTmRGbWlRVGFIS1VDeHNjbzBIeDU3dmk3a1JJdXNBYkw2bzFrbVFOQXNfaWNScXNyMzNRMjhieEkxeV8wdVRnUmNKYTc1M2ZEUDZRMWZaSl9GelZhNllxbTFSZEpSQlJXUjhDcDNCTEU1OEhlelp4bG9xN1FkSHhqUlNpeDlvNndCRnpjblZnbUVkX0Q2NzRlenIwRXFrSkVfbUlSNlNvWENUdVNBTWh5czlMaXJ1bzA?oc=5)
 
 ---
 
@@ -418,7 +474,7 @@ Source: [The Telegraph](https://news.google.com/rss/articles/CBMimAFBVV95cUxORlQ
 
 ### [Krebs: Forscher entwickeln Nanoroboter, die Medikamente direkt ins Gehirn liefern](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSDBrTjZIUXFJNkZZd25Wa3lwWEU2dFdpX1pGOWRwZHhiVFpucjlKdDZsekR3UjJBRFZVR0lTdHB2NnZQT2h5Sm5RSmFZQ2JNQnhBQmVKMG9zM1lhTXNNZ0c1T1Q3Wk1oMDVkTGlZSm93Y0hnczdjLTIwOGtXN1U5bUxPa2dJU3FvZ3VhWUhFbm05VzVtSmdRb1dJaVo5ME8tUUZtT0htdTNqWFFaV3pnSm9vVEYwc0xmazlhWDF4d2lVeEt5X2tza1QzN21yTkptVVZncFQ4UDR0R0N4NDhLU1hQdw?oc=5)
 
-2026-11-27 <span class="news-indication-tag">Krebs</span>
+2026-11-27 <span class="news-indication-tag">tumor</span>
 
 Source: [WELT](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSDBrTjZIUXFJNkZZd25Wa3lwWEU2dFdpX1pGOWRwZHhiVFpucjlKdDZsekR3UjJBRFZVR0lTdHB2NnZQT2h5Sm5RSmFZQ2JNQnhBQmVKMG9zM1lhTXNNZ0c1T1Q3Wk1oMDVkTGlZSm93Y0hnczdjLTIwOGtXN1U5bUxPa2dJU3FvZ3VhWUhFbm05VzVtSmdRb1dJaVo5ME8tUUZtT0htdTNqWFFaV3pnSm9vVEYwc0xmazlhWDF4d2lVeEt5X2tza1QzN21yTkptVVZncFQ4UDR0R0N4NDhLU1hQdw?oc=5)
 
@@ -1146,7 +1202,7 @@ Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbG
 
 ### [Cardiovascular Risk Factors and Biomarkers in the Decades Prior to a Cardiovascular Event](https://news.google.com/rss/articles/CBMid0FVX3lxTFAtZ2dnbE1yVVlJS1ZCSFhnMzU3OUVDX2NrekE5RUktc3FrMjhQY3Zza1Z0VDVRS0w0Q21DN3ZoNjdyTXJsd0hGY2hnbXJtMnpoSlEteUlHT2c0SENIdGIzbjFieTBGNnlVYlRvQkg3T1puakRrUnlz?oc=5)
 
-2026-11-23 <span class="news-indication-tag">stroke</span>
+2026-11-23 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">stroke</span>
 
 Source: [JAMA](https://news.google.com/rss/articles/CBMid0FVX3lxTFAtZ2dnbE1yVVlJS1ZCSFhnMzU3OUVDX2NrekE5RUktc3FrMjhQY3Zza1Z0VDVRS0w0Q21DN3ZoNjdyTXJsd0hGY2hnbXJtMnpoSlEteUlHT2c0SENIdGIzbjFieTBGNnlVYlRvQkg3T1puakRrUnlz?oc=5)
 
@@ -6285,14 +6341,6 @@ Source: [Daily Express](https://news.google.com/rss/articles/CBMilAFBVV95cUxQbG1
 2026-10-31 <span class="news-indication-tag">cancer</span>
 
 Source: [Actu.fr](https://news.google.com/rss/articles/CBMijAJBVV95cUxPUmpwdFlpeEUxUTVxQWhrdjdhQVNJU1E0ZFNFcnd6UGM0c21UanlBNTNCS2NqM3JjQU4zRlRfdDJRenhWa245Tm1GcmRlSWZvUW5ZM3dIWkNJcTJxQjhEYzRhcnFWRWVVNU1ZdjlkSlI1cVRHUWw1MW9EdGtxbVpIZDNBVVI1dHZJZHB5MzY1UlRFOHgtcUNqQVd2WmxNYTkxZUllZDllc2hKNE1rbmM0Q0ttMWpiSE10R0NlVnNhNjBfWFExa3VJekQyTVBxc29LaXpGVTBSN1lSeV9yLVNSTmxMc2ZFbWpaNURJbnlacmpBR3FQWFlvZ2p6YkVJWElPc3RCT1U5QXNfbER0?oc=5)
-
----
-
-### [Mar Freijo, neuróloga: «Entre un 80 y un 90 % de los ictus se podrían evitar» - La Voz de Galicia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUnVGT3BqWURGdE9xTGtPOXoxQ3dkZktsYU5ET2JNSEFSZXotXzlpZkFNMWtEMG82V2pRa0N6U2RCVXdyOENEMFBZNHBVdVZsTFRXNjl3R0lUWWVvU2dmQkZWRmg3NUNLZlJEQzVKLWNWZ2psRm1pN0ZyVVQ5NmJYNEVkaUpFU1NNZGkyZnhYUlJHeWxJd1RIY19HdXI3a1lVRUFjdjM3a0hyNkV1R1RaTGpKMzVkQThUcGlhV0RhMlRkblFkY28zc0NzWDhRbzdsWFJyOGtNODAwVHFL?oc=5)
-
-2026-10-31 <span class="news-indication-tag">ictus</span>
-
-Source: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUnVGT3BqWURGdE9xTGtPOXoxQ3dkZktsYU5ET2JNSEFSZXotXzlpZkFNMWtEMG82V2pRa0N6U2RCVXdyOENEMFBZNHBVdVZsTFRXNjl3R0lUWWVvU2dmQkZWRmg3NUNLZlJEQzVKLWNWZ2psRm1pN0ZyVVQ5NmJYNEVkaUpFU1NNZGkyZnhYUlJHeWxJd1RIY19HdXI3a1lVRUFjdjM3a0hyNkV1R1RaTGpKMzVkQThUcGlhV0RhMlRkblFkY28zc0NzWDhRbzdsWFJyOGtNODAwVHFL?oc=5)
 
 ---
 

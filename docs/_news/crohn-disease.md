@@ -3,9 +3,9 @@ layout: default
 title: "Morbus Crohn (crohn disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Morbus Crohn (crohn disease). 16 articles, 1 related drugs."
+description: "Health news about Morbus Crohn (crohn disease). 17 articles, 1 related drugs."
 permalink: /news/crohn-disease/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-11-30
 ---
 
 # Morbus Crohn (crohn disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Morbus Crohn (crohn disease)?">
-<strong>Morbus Crohn (crohn disease)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
+<strong>Morbus Crohn (crohn disease)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “Morbus Crohn” and li
 </ul>
 </div>
 
-## Related News (16)
+## Related News (17)
 
 ### [Welche Lebensmittel schon in der Jugend dem Darm schaden – und welche ihm nützen](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcnk2Nmt4alF1NTBnbWZJcTgtQ2p4UXRuaklET19KMEp2bXJodUFsVGlpZE1WRGZsVHZiYk1TSlhuaTB4OG9NLWhIOFlKUjdMMFc0bHRrekVsSjE0YW94REFzV0YyVC1YY0ttUkt5d2UxdGJyUnFKUTFDeXMyVmpjcTEycVE?oc=5)
 
@@ -53,6 +53,14 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMiowJBVV95cUxPSksy
 2026-11-29
 
 Source: [T-Online](https://news.google.com/rss/articles/CBMizAFBVV95cUxQZUlhZk15SnFLX3RvWV9Qb0JaVHdUX3REUVV0VEpVUGUwNmFxTnNDajhLOUdLbG9NUU5DYmZDRlMtRG42Rnh5ZS01N1Ztc010aFl3VER6ZUFjRnpYVzV4UHZuMGlrNVM2OU9NODJfdmltNndCcjg0akFNUHdFelp3UjlZbFUtNTQ0Rlhla3FDSFVCVENpODczSndrOEg4S0VJbE9JVk5uMVR6SmNEMm9IX3prVldJRVJneVJrV3dYajV5eDI1U1hzNjUtVVU?oc=5)
+
+---
+
+### [Popular Teenage Snacks Linked to 32% Higher Risk of Chronic Bowel Disease Later in Life](https://news.google.com/rss/articles/CBMisgFBVV95cUxOSzA4SUpYajlRRFR1R3BtVmhEWkhXalkxdTdVSnp2c09XVHl0M3Z1bndORHVYQzVwckNONlZpQk9jajk4Y3hWMWd1b2pRNmlva3Y0UVVCQTJjOWY3S05IMDZxS0lpY1JYTE5UNWNUNi10Mnd2a2FHUGtEZUF3bVpSS3RPRUtBUTNxcjF3dWVXR1pPQkVpSGFFVWtUV2poUVF0MEtrRnpRZ3l1RC1SSmM5Ni1R?oc=5)
+
+2026-11-29
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMisgFBVV95cUxOSzA4SUpYajlRRFR1R3BtVmhEWkhXalkxdTdVSnp2c09XVHl0M3Z1bndORHVYQzVwckNONlZpQk9jajk4Y3hWMWd1b2pRNmlva3Y0UVVCQTJjOWY3S05IMDZxS0lpY1JYTE5UNWNUNi10Mnd2a2FHUGtEZUF3bVpSS3RPRUtBUTNxcjF3dWVXR1pPQkVpSGFFVWtUV2poUVF0MEtrRnpRZ3l1RC1SSmM5Ni1R?oc=5)
 
 ---
 

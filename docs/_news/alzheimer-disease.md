@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Alzheimer's (alzheimer disease) News"
+title: "dementia (alzheimer disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Alzheimer's (alzheimer disease). 67 articles, 16 related drugs."
+description: "Health news about dementia (alzheimer disease). 68 articles, 16 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-11-30
 ---
 
-# Alzheimer's (alzheimer disease) News
+# dementia (alzheimer disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Alzheimer's (alzheimer disease)?">
-<strong>Alzheimer's (alzheimer disease)</strong> currently has <strong>67 news articles</strong> and 16 related drugs.
+<p class="key-answer" data-question="What news is there about dementia (alzheimer disease)?">
+<strong>dementia (alzheimer disease)</strong> currently has <strong>68 news articles</strong> and 16 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Alzheimer's” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “dementia” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -44,7 +44,15 @@ This page brings together the latest health news about “Alzheimer's” and lis
 </ul>
 </div>
 
-## Related News (67)
+## Related News (68)
+
+### [Dr Amir Khan claims ear symptom could be 'early sign of dementia' - The Mirror](https://news.google.com/rss/articles/CBMieEFVX3lxTFBzZVphbzBLa1liZE5iTWpGUlY3bGIyVDZTRWM4a01IXzQtTzdnalRPamF0QjVmc2YybTB3Q1cyTUdaY0VVTTcxWGphZ1ZaNF9KV0FZeTcwMU8xTXNoWFJJUVFNd1JkUkFfRGhyWGczOVY4LXBINlBIUdIBfkFVX3lxTFAzOHBMOFFoSE9abzh0YzNfV1RWZnFfdW40MnA5S0lmdERpQmRGdnRrSlRnQXEtZmQ0dV9pN3J2U2c4LVVGTkJOcHdycV96SmFxMmRaUzUxaExNZ0ZVY19kSFBzRjFPT085cjhJbHp2SUthQlhVeURzNmh1ZVFvdw?oc=5)
+
+2026-11-29
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMieEFVX3lxTFBzZVphbzBLa1liZE5iTWpGUlY3bGIyVDZTRWM4a01IXzQtTzdnalRPamF0QjVmc2YybTB3Q1cyTUdaY0VVTTcxWGphZ1ZaNF9KV0FZeTcwMU8xTXNoWFJJUVFNd1JkUkFfRGhyWGczOVY4LXBINlBIUdIBfkFVX3lxTFAzOHBMOFFoSE9abzh0YzNfV1RWZnFfdW40MnA5S0lmdERpQmRGdnRrSlRnQXEtZmQ0dV9pN3J2U2c4LVVGTkJOcHdycV96SmFxMmRaUzUxaExNZ0ZVY19kSFBzRjFPT085cjhJbHp2SUthQlhVeURzNmh1ZVFvdw?oc=5)
+
+---
 
 ### [Missing man with Alzheimer’s drives 100 miles and is found playing lawn piano - The Independent](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRFhjNlpVVHRnR19Kbk5QWU5FdmdRY3A3LWFpbzlTMVpVZllNZmc2UlZ4a3p1RnZtX2JPcGtFWGFmWXBHS3FhRDdWQlJ5OENrNWRPNll0UXA0SnYzdnJLSkJ5eEpaS29fUGlYdHJBd3BtVDFhcFBWOThsZE1oUVh1akNsV0VZZHU5TXVDVHVNOEoyclhPMjFFTm1OZEVQMUU?oc=5)
 
@@ -110,11 +118,11 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSMTVNTnp5ZG
 
 ---
 
-### [Neurologist who diagnosed himself with Alzheimer's shares his little-known warning sign](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMm9VYU54cmlfUnNlVnpDZ1R0bl8xVVJqRkJnc1dSaGJ5eGdUa19LaGc2NHl4R3NpMzRFeExHR3VkaWV1aEFqLTN4aWUyRDdFaU80M29qdXYzbVg2RHI2WEtaZi1fS0dCX0pCbXhVTmtFMm9WdUZTTlhJVUZLRk1LeFNUQmNyZEhORXBfb2JUd2p4WHpF0gGaAUFVX3lxTFBhT3VfRGNJdXJIbUtwOXNNbzdVcENsaUZYUWgtSUl4ejZoT2ludk9vRm9jT0gtRWRBNS00V1IzSE00MVFyWExscmY3SmFEVldPbFFzdXI2dTNXbEcyQ1ZSMjFHdElJMV9SSy0tS2pjTE5VMW9Hd2dZSVBkREFpd1lIVXBNQXNpMFJrWkEtU2V0VzZZWHM3OGxobEE?oc=5)
+### [Neurologist who diagnosed himself with Alzheimer's shares his little-known warning sign - The Mirror](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMm9VYU54cmlfUnNlVnpDZ1R0bl8xVVJqRkJnc1dSaGJ5eGdUa19LaGc2NHl4R3NpMzRFeExHR3VkaWV1aEFqLTN4aWUyRDdFaU80M29qdXYzbVg2RHI2WEtaZi1fS0dCX0pCbXhVTmtFMm9WdUZTTlhJVUZLRk1LeFNUQmNyZEhORXBfb2JUd2p4WHpF0gGaAUFVX3lxTFBhT3VfRGNJdXJIbUtwOXNNbzdVcENsaUZYUWgtSUl4ejZoT2ludk9vRm9jT0gtRWRBNS00V1IzSE00MVFyWExscmY3SmFEVldPbFFzdXI2dTNXbEcyQ1ZSMjFHdElJMV9SSy0tS2pjTE5VMW9Hd2dZSVBkREFpd1lIVXBNQXNpMFJrWkEtU2V0VzZZWHM3OGxobEE?oc=5)
 
 2026-11-23
 
-Source: [Mirror](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMm9VYU54cmlfUnNlVnpDZ1R0bl8xVVJqRkJnc1dSaGJ5eGdUa19LaGc2NHl4R3NpMzRFeExHR3VkaWV1aEFqLTN4aWUyRDdFaU80M29qdXYzbVg2RHI2WEtaZi1fS0dCX0pCbXhVTmtFMm9WdUZTTlhJVUZLRk1LeFNUQmNyZEhORXBfb2JUd2p4WHpF0gGaAUFVX3lxTFBhT3VfRGNJdXJIbUtwOXNNbzdVcENsaUZYUWgtSUl4ejZoT2ludk9vRm9jT0gtRWRBNS00V1IzSE00MVFyWExscmY3SmFEVldPbFFzdXI2dTNXbEcyQ1ZSMjFHdElJMV9SSy0tS2pjTE5VMW9Hd2dZSVBkREFpd1lIVXBNQXNpMFJrWkEtU2V0VzZZWHM3OGxobEE?oc=5)
+Source: [The Mirror](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMm9VYU54cmlfUnNlVnpDZ1R0bl8xVVJqRkJnc1dSaGJ5eGdUa19LaGc2NHl4R3NpMzRFeExHR3VkaWV1aEFqLTN4aWUyRDdFaU80M29qdXYzbVg2RHI2WEtaZi1fS0dCX0pCbXhVTmtFMm9WdUZTTlhJVUZLRk1LeFNUQmNyZEhORXBfb2JUd2p4WHpF0gGaAUFVX3lxTFBhT3VfRGNJdXJIbUtwOXNNbzdVcENsaUZYUWgtSUl4ejZoT2ludk9vRm9jT0gtRWRBNS00V1IzSE00MVFyWExscmY3SmFEVldPbFFzdXI2dTNXbEcyQ1ZSMjFHdElJMV9SSy0tS2pjTE5VMW9Hd2dZSVBkREFpd1lIVXBNQXNpMFJrWkEtU2V0VzZZWHM3OGxobEE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Lasmiditan Succinate. 0 predicted indications."
 permalink: /news/lasmiditan-succinate/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-11-30
 ---
 
 # Lasmiditan Succinate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Lasmiditan Succinate?">
-<strong>Lasmiditan Succinate</strong> currently has <strong>180 news articles</strong>, with 0 predicted indications.
+<strong>Lasmiditan Succinate</strong> currently has <strong>181 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,15 @@ This page combines the AI-predicted indications for Lasmiditan Succinate with th
 <p><a href="{{ '/drugs/lasmiditan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (180)
+## Related News (181)
+
+### [Medicamentos tipo Ozempic pasan cada vez más desde el tratamiento de diabetes a obesidad en Europa](https://news.google.com/rss/articles/CBMihwJBVV95cUxPbTFwUnNncHE0OGVtRGFGMGpVREhWY1l5NDZfVkV0YVljUlJ6dWs3My1wdWFqdGh3VDItNHdXRk85eTZIOUx0a3Q2Q2ltTjlFeDNtd2RwRU83Q1Rpc0RUZjFRRUxOQlphVXpqQWFUTmtFelBtRk41RWhJUmptOUNHWWlSWWN6U2pOa0dwbHN4TWg3ZlU1MmdsWjNJTHZ5Zm0yc2t0UFNDSnFwMm5kbUNUZnNKbEE5eTNRSG12OHo5Rk8tNldSc1h4dlMzaEctZUdQUDdvOThTLWFLRk9fUGpOYjBmamVFTzNTNURkaG56QkdQT0hyTTRRZVh4SzJCcmF1UmdVb0NtVQ?oc=5)
+
+2026-11-30 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesidad</span>
+
+Source: [BioBioChile](https://news.google.com/rss/articles/CBMihwJBVV95cUxPbTFwUnNncHE0OGVtRGFGMGpVREhWY1l5NDZfVkV0YVljUlJ6dWs3My1wdWFqdGh3VDItNHdXRk85eTZIOUx0a3Q2Q2ltTjlFeDNtd2RwRU83Q1Rpc0RUZjFRRUxOQlphVXpqQWFUTmtFelBtRk41RWhJUmptOUNHWWlSWWN6U2pOa0dwbHN4TWg3ZlU1MmdsWjNJTHZ5Zm0yc2t0UFNDSnFwMm5kbUNUZnNKbEE5eTNRSG12OHo5Rk8tNldSc1h4dlMzaEctZUdQUDdvOThTLWFLRk9fUGpOYjBmamVFTzNTNURkaG56QkdQT0hyTTRRZVh4SzJCcmF1UmdVb0NtVQ?oc=5)
+
+---
 
 ### [Una misma dieta, resultados diferentes: la ciencia avanza hacia una nutrición personalizada frente a la obesidad - Salud a Diario](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNV2JLamY3SjVCWDRpYjBkcXNRdlFwU3NScnhTY3VWbTJ4UHlTODR5aHAxX0pvRkJKbmp4ZWhHUGx0QTNYXzAzbFNlb01uZ0dnNjhlUFRlMlRXQ1Y1UHpsYlp1ay15dEhOZkFkT1ZRMXdwamNxdzlRcmRBbEhtNUt1c3JPRUQzVHZ3YjhPRWNKVzBlVG1rSk5qSWlGLUdEWkhxU19YN2F2S1NySEtpejBVcEZ2ZngwakNSV2lYUXFpNUlCblEyVmd2SklER3RkVmxwOUVkMkxJWXowZ19NM0JJUWI4cWJJVnFT?oc=5)
 
@@ -47,7 +55,7 @@ Source: [iSanidad](https://news.google.com/rss/articles/CBMizwFBVV95cUxOTGo1X1lU
 
 ---
 
-### [Farmaci anti-obesità: perdere peso cambia la mammografia - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMirwFBVV95cUxNN2dsNFRvSU5UZW4weW12YUlJZ05udHlIRGMxLU5IZnA0TTVpWEpraWRMeEd3Uk1zQmR2OEdPV2luUXl1UVIxalRuN1cxbmNqWXgzU0FBTzNoZ2hFYV9kV0w5dkIzTkNnRXZIS2lmcDJMSmExZ1dpd1QyaDJDRjlIbVRCT1hmR2JjTy02SmQ2VHVCNGhkVTl1dm9kcFNKTzhjdEYzNWZhMzFmeVliMGFZ?oc=5)
+### [Farmaci anti-obesità e mammografia, perdere peso rischia di far raddoppiare i richiami per controlli al seno - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMirwFBVV95cUxNN2dsNFRvSU5UZW4weW12YUlJZ05udHlIRGMxLU5IZnA0TTVpWEpraWRMeEd3Uk1zQmR2OEdPV2luUXl1UVIxalRuN1cxbmNqWXgzU0FBTzNoZ2hFYV9kV0w5dkIzTkNnRXZIS2lmcDJMSmExZ1dpd1QyaDJDRjlIbVRCT1hmR2JjTy02SmQ2VHVCNGhkVTl1dm9kcFNKTzhjdEYzNWZhMzFmeVliMGFZ?oc=5)
 
 2026-11-28 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">obesità</span>
 
@@ -217,7 +225,7 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdlRQ
 
 ### [Novo Nordisk: Semaglutid-Erfolg bei Kindern, Frehemgo-Zulassung und DKK-15-Mio. NAION-Ausgleich - it boltwise](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaVYxOWpOR0tzdXNwUVV2X1FRV0hzemh3d2MteFdQdWRaWDBaVjhDeDBWZGU2WHJYZzBteEU1RVpyWHlCNW5SS1dOVC1LdXJmQU9sT3ZqNUJNaGg3QUJZM0V6SXZDSjBWY0pwb0Y2ZjdxVEFmTHY4cUUzQ01sUHpzY3p1ZHRTYVMySi1jdnR4c1QtMERpcDlmUlZxdVl5T3RzTllkR2dqcndIaUJPbVVzWGNSQ0ZsX1lSNWV1a1RTTUhjZw?oc=5)
 
-2026-11-25 <span class="news-indication-tag">Adipositas</span>
+2026-11-25 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">Adipositas</span>
 
 Source: [it boltwise](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaVYxOWpOR0tzdXNwUVV2X1FRV0hzemh3d2MteFdQdWRaWDBaVjhDeDBWZGU2WHJYZzBteEU1RVpyWHlCNW5SS1dOVC1LdXJmQU9sT3ZqNUJNaGg3QUJZM0V6SXZDSjBWY0pwb0Y2ZjdxVEFmTHY4cUUzQ01sUHpzY3p1ZHRTYVMySi1jdnR4c1QtMERpcDlmUlZxdVl5T3RzTllkR2dqcndIaUJPbVVzWGNSQ0ZsX1lSNWV1a1RTTUhjZw?oc=5)
 

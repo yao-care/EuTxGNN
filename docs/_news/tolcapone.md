@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tolcapone. 10 predicted indications."
 permalink: /news/tolcapone/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-11-30
 ---
 
 # Tolcapone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Tolcapone?">
-<strong>Tolcapone</strong> currently has <strong>77 news articles</strong>, with 10 predicted indications.
+<strong>Tolcapone</strong> currently has <strong>78 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ This page combines the AI-predicted indications for Tolcapone with the latest he
 <p><a href="{{ '/drugs/tolcapone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (77)
+## Related News (78)
+
+### [Dr Amir Khan claims ear symptom could be 'early sign of dementia' - The Mirror](https://news.google.com/rss/articles/CBMieEFVX3lxTFBzZVphbzBLa1liZE5iTWpGUlY3bGIyVDZTRWM4a01IXzQtTzdnalRPamF0QjVmc2YybTB3Q1cyTUdaY0VVTTcxWGphZ1ZaNF9KV0FZeTcwMU8xTXNoWFJJUVFNd1JkUkFfRGhyWGczOVY4LXBINlBIUdIBfkFVX3lxTFAzOHBMOFFoSE9abzh0YzNfV1RWZnFfdW40MnA5S0lmdERpQmRGdnRrSlRnQXEtZmQ0dV9pN3J2U2c4LVVGTkJOcHdycV96SmFxMmRaUzUxaExNZ0ZVY19kSFBzRjFPT085cjhJbHp2SUthQlhVeURzNmh1ZVFvdw?oc=5)
+
+2026-11-29 <span class="news-indication-tag">dementia</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMieEFVX3lxTFBzZVphbzBLa1liZE5iTWpGUlY3bGIyVDZTRWM4a01IXzQtTzdnalRPamF0QjVmc2YybTB3Q1cyTUdaY0VVTTcxWGphZ1ZaNF9KV0FZeTcwMU8xTXNoWFJJUVFNd1JkUkFfRGhyWGczOVY4LXBINlBIUdIBfkFVX3lxTFAzOHBMOFFoSE9abzh0YzNfV1RWZnFfdW40MnA5S0lmdERpQmRGdnRrSlRnQXEtZmQ0dV9pN3J2U2c4LVVGTkJOcHdycV96SmFxMmRaUzUxaExNZ0ZVY19kSFBzRjFPT085cjhJbHp2SUthQlhVeURzNmh1ZVFvdw?oc=5)
+
+---
 
 ### [Parkinson e parkinsonismi: sapete quali sono le differenze?Ecco come riconoscerli - Corriere della Sera](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZUxkblRWaUVIRW5zRGN4UXdONUxpck1JTC0teDBtV202VGU2QmdyTXNTaE5GRlNXRUxQSElqMUtKMElIQVZjRFF4YkpObC1CVTlfd1dvQVFLd182eERyaGtJbWU0RU9NZUZ2SW41OE1IRTNoYWJZQmtEZTJVX3lsMlJzVTV3di1pN3NUd2tMLUE3b1BheVJvZm4yZFdNdWQ3OWNmNVYtYlpFWDM4LXlZS3N2MWF1UEVIX3VJNnVqcGZtQkNnN3QwOWdrYlZGTmR2Nk83eWhjMzlSMDduOUhBV1NzTi1zNHE1WWJqcjVzR0h4Y2dGM29RLTJmV3NDQdIBgwJBVV95cUxPOGlCZ2c2OU1XUDZMYnRoLThocVNzQnE3dWdpYkljOVRYVG5QX0thVE1SSVp4TGVUNkVzTjZSa09BbXZxYW5VYlk3c1NWUnQ1QkxWLXFNajBILUVSRkpKdEU0SElURnRPQng4c0ZmZFc4eWdUanNDRFFfS3dEOGxtZG9qNnZwRDRtZzFrcG51ZEVJNEZzc2tMQzFkM2oyNUFPOHgxb0FSOU5adVVOd3pLRThhb1FqSFlPQ1hRZUliY05IMkgyejdNNjFvTG1KYTlVcVFUbU5kVkdKTnlfN3ZwSlQzRWV0UTA0M2d5Skc2VE5iZXpJcWJIVFlRVHV4OGtBZUZF?oc=5)
 
@@ -116,11 +124,11 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSMTVNTnp5ZG
 
 ---
 
-### [Neurologist who diagnosed himself with Alzheimer's shares his little-known warning sign](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMm9VYU54cmlfUnNlVnpDZ1R0bl8xVVJqRkJnc1dSaGJ5eGdUa19LaGc2NHl4R3NpMzRFeExHR3VkaWV1aEFqLTN4aWUyRDdFaU80M29qdXYzbVg2RHI2WEtaZi1fS0dCX0pCbXhVTmtFMm9WdUZTTlhJVUZLRk1LeFNUQmNyZEhORXBfb2JUd2p4WHpF0gGaAUFVX3lxTFBhT3VfRGNJdXJIbUtwOXNNbzdVcENsaUZYUWgtSUl4ejZoT2ludk9vRm9jT0gtRWRBNS00V1IzSE00MVFyWExscmY3SmFEVldPbFFzdXI2dTNXbEcyQ1ZSMjFHdElJMV9SSy0tS2pjTE5VMW9Hd2dZSVBkREFpd1lIVXBNQXNpMFJrWkEtU2V0VzZZWHM3OGxobEE?oc=5)
+### [Neurologist who diagnosed himself with Alzheimer's shares his little-known warning sign - The Mirror](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMm9VYU54cmlfUnNlVnpDZ1R0bl8xVVJqRkJnc1dSaGJ5eGdUa19LaGc2NHl4R3NpMzRFeExHR3VkaWV1aEFqLTN4aWUyRDdFaU80M29qdXYzbVg2RHI2WEtaZi1fS0dCX0pCbXhVTmtFMm9WdUZTTlhJVUZLRk1LeFNUQmNyZEhORXBfb2JUd2p4WHpF0gGaAUFVX3lxTFBhT3VfRGNJdXJIbUtwOXNNbzdVcENsaUZYUWgtSUl4ejZoT2ludk9vRm9jT0gtRWRBNS00V1IzSE00MVFyWExscmY3SmFEVldPbFFzdXI2dTNXbEcyQ1ZSMjFHdElJMV9SSy0tS2pjTE5VMW9Hd2dZSVBkREFpd1lIVXBNQXNpMFJrWkEtU2V0VzZZWHM3OGxobEE?oc=5)
 
 2026-11-23 <span class="news-indication-tag">Alzheimer's</span>
 
-Source: [Mirror](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMm9VYU54cmlfUnNlVnpDZ1R0bl8xVVJqRkJnc1dSaGJ5eGdUa19LaGc2NHl4R3NpMzRFeExHR3VkaWV1aEFqLTN4aWUyRDdFaU80M29qdXYzbVg2RHI2WEtaZi1fS0dCX0pCbXhVTmtFMm9WdUZTTlhJVUZLRk1LeFNUQmNyZEhORXBfb2JUd2p4WHpF0gGaAUFVX3lxTFBhT3VfRGNJdXJIbUtwOXNNbzdVcENsaUZYUWgtSUl4ejZoT2ludk9vRm9jT0gtRWRBNS00V1IzSE00MVFyWExscmY3SmFEVldPbFFzdXI2dTNXbEcyQ1ZSMjFHdElJMV9SSy0tS2pjTE5VMW9Hd2dZSVBkREFpd1lIVXBNQXNpMFJrWkEtU2V0VzZZWHM3OGxobEE?oc=5)
+Source: [The Mirror](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMm9VYU54cmlfUnNlVnpDZ1R0bl8xVVJqRkJnc1dSaGJ5eGdUa19LaGc2NHl4R3NpMzRFeExHR3VkaWV1aEFqLTN4aWUyRDdFaU80M29qdXYzbVg2RHI2WEtaZi1fS0dCX0pCbXhVTmtFMm9WdUZTTlhJVUZLRk1LeFNUQmNyZEhORXBfb2JUd2p4WHpF0gGaAUFVX3lxTFBhT3VfRGNJdXJIbUtwOXNNbzdVcENsaUZYUWgtSUl4ejZoT2ludk9vRm9jT0gtRWRBNS00V1IzSE00MVFyWExscmY3SmFEVldPbFFzdXI2dTNXbEcyQ1ZSMjFHdElJMV9SSy0tS2pjTE5VMW9Hd2dZSVBkREFpd1lIVXBNQXNpMFJrWkEtU2V0VzZZWHM3OGxobEE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cabotegravir. 5 predicted indications."
 permalink: /news/cabotegravir/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-11-30
 ---
 
 # Cabotegravir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Cabotegravir?">
-<strong>Cabotegravir</strong> currently has <strong>379 news articles</strong>, with 5 predicted indications.
+<strong>Cabotegravir</strong> currently has <strong>380 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,15 @@ This page combines the AI-predicted indications for Cabotegravir with the latest
 <p><a href="{{ '/drugs/cabotegravir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (379)
+## Related News (380)
+
+### [Medicamentos tipo Ozempic pasan cada vez más desde el tratamiento de diabetes a obesidad en Europa](https://news.google.com/rss/articles/CBMihwJBVV95cUxPbTFwUnNncHE0OGVtRGFGMGpVREhWY1l5NDZfVkV0YVljUlJ6dWs3My1wdWFqdGh3VDItNHdXRk85eTZIOUx0a3Q2Q2ltTjlFeDNtd2RwRU83Q1Rpc0RUZjFRRUxOQlphVXpqQWFUTmtFelBtRk41RWhJUmptOUNHWWlSWWN6U2pOa0dwbHN4TWg3ZlU1MmdsWjNJTHZ5Zm0yc2t0UFNDSnFwMm5kbUNUZnNKbEE5eTNRSG12OHo5Rk8tNldSc1h4dlMzaEctZUdQUDdvOThTLWFLRk9fUGpOYjBmamVFTzNTNURkaG56QkdQT0hyTTRRZVh4SzJCcmF1UmdVb0NtVQ?oc=5)
+
+2026-11-30 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesidad</span>
+
+Source: [BioBioChile](https://news.google.com/rss/articles/CBMihwJBVV95cUxPbTFwUnNncHE0OGVtRGFGMGpVREhWY1l5NDZfVkV0YVljUlJ6dWs3My1wdWFqdGh3VDItNHdXRk85eTZIOUx0a3Q2Q2ltTjlFeDNtd2RwRU83Q1Rpc0RUZjFRRUxOQlphVXpqQWFUTmtFelBtRk41RWhJUmptOUNHWWlSWWN6U2pOa0dwbHN4TWg3ZlU1MmdsWjNJTHZ5Zm0yc2t0UFNDSnFwMm5kbUNUZnNKbEE5eTNRSG12OHo5Rk8tNldSc1h4dlMzaEctZUdQUDdvOThTLWFLRk9fUGpOYjBmamVFTzNTNURkaG56QkdQT0hyTTRRZVh4SzJCcmF1UmdVb0NtVQ?oc=5)
+
+---
 
 ### [Diabetes: Die Kontrolle des Blutzuckerspiegels allein reicht nicht aus; achten Sie auch darauf.](https://news.google.com/rss/articles/CBMiogFBVV95cUxOa21XZTZvM0JncC1ScjRXblZlVlJLdG9XV2x3TTFNR3M2eEV5Wjk3bUtmVkY3UVpxY3RSRHFOTGpSdHlrWkZjdVptRUd1akd6M1ltNlpWb1puZk1MeUJtN0syeDkySEkwWmptTWF5RWo0WUtvc1pEaDJ3bkhRd19CY3hIMVA4UjdsTjB3b0RrRTVBVGFPekVZNnlFa0RMVUVsWFE?oc=5)
 
@@ -284,6 +292,14 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUmF6eH
 2026-11-25 <span class="news-indication-tag">diabetes</span>
 
 Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZEtxQ0lCNHFRMmdwUEx5cnFGQWI4M1hYZHdxRlZIQU1ISmJlck11dXBPQ0pBVG9kcTFWWWk5VVFOd0tSQkZMT1BVWXBCdmNtZzExemxkWHhLd2NLNkZzZlIxRW12MFFBanBUM2toYXZyN0c0eG5BWEY3VlNMWjJBVjdvVUk1RzV4QzhpQlln?oc=5)
+
+---
+
+### [Novo Nordisk: Semaglutid-Erfolg bei Kindern, Frehemgo-Zulassung und DKK-15-Mio. NAION-Ausgleich - it boltwise](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaVYxOWpOR0tzdXNwUVV2X1FRV0hzemh3d2MteFdQdWRaWDBaVjhDeDBWZGU2WHJYZzBteEU1RVpyWHlCNW5SS1dOVC1LdXJmQU9sT3ZqNUJNaGg3QUJZM0V6SXZDSjBWY0pwb0Y2ZjdxVEFmTHY4cUUzQ01sUHpzY3p1ZHRTYVMySi1jdnR4c1QtMERpcDlmUlZxdVl5T3RzTllkR2dqcndIaUJPbVVzWGNSQ0ZsX1lSNWV1a1RTTUhjZw?oc=5)
+
+2026-11-25 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">Adipositas</span>
+
+Source: [it boltwise](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaVYxOWpOR0tzdXNwUVV2X1FRV0hzemh3d2MteFdQdWRaWDBaVjhDeDBWZGU2WHJYZzBteEU1RVpyWHlCNW5SS1dOVC1LdXJmQU9sT3ZqNUJNaGg3QUJZM0V6SXZDSjBWY0pwb0Y2ZjdxVEFmTHY4cUUzQ01sUHpzY3p1ZHRTYVMySi1jdnR4c1QtMERpcDlmUlZxdVl5T3RzTllkR2dqcndIaUJPbVVzWGNSQ0ZsX1lSNWV1a1RTTUhjZw?oc=5)
 
 ---
 
@@ -3060,14 +3076,6 @@ Source: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5EbT
 2026-10-31 <span class="news-indication-tag">diabetes</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQUhKZUEzTTBmU0V2dUFOZG13bXFLZGpnb215U0VUZ0ZhbF9ORWxadGhFQ19XcGV0WUVsRXVpUHRZM0RpSThzMmgxQ3lhZkhqbDZLdV80WGV0eFIxRGpyckRpNFBzNUVkeXJmVWhGXzJOdm5kRlRNNGxQWG5sRHF1VnZtMHpyaXExVjJ2aFl4bC0xYi1vNjdkWGJ3Q3BfUDNiUUNNU3RtU1MySUhmYnBvY3ZHZFNnTkdoU2tUNjJMaFh2cTFQS3EwZHd6aEMydnAybGZxWVg2V2x4b3VOMkFXLTZDWlTSAewBQVVfeXFMTVRZdFZvZlJ5RDFUMVJIeE1nQWNMQ0YxZ005R29mam5scXgta3NEcm44MWdwZUFSemo1eVNPam91OVI1eXZEY2x6UElseTNJOWhidWFIaHFKRkhzVDIwRFpianllTFRJbV9VNHJkbnlJZWQ1cnlULTQxUTZqX2ptbmNENFAwOHFTLVI1Z2dyeXg0amRGNkRBZ0FnazRBYmcwVWFKUE50RlpkQk1yRndqc1ZvQ3ZmSHZMSUxZdVVfcjI2dmZMcXBvSXBVSEowY0lKcjF3NVZpTTVyeGRoczN1Z20yN0ttNzBETW1SZGU?oc=5)
-
----
-
-### [Typ-2-Diabetes: Herzinsuffizienzrisiko liegt bis zu doppelt so hoch](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcXpPT256YTdrOUdKWlI5QmROUmZyeWtFQ0xseGVaRjBpMzlGTTNweTlraXRta0V5UGJvcllPdjRNcFlUN0g3bjZSNGc3OWtiR1luTmp2TkpoS2JVTjdlSzl6OGFLN3l2SURHaUMyelR4VnQ4eWlURGVuRThJeEZhNEJ5eldyeWM0OERuYk5uY1o3cjQ0NjVPd0dlWG1fYXJjVlQ1MVQtQXBpQi1YTThVMExOVFNnZw?oc=5)
-
-2026-10-31 <span class="news-indication-tag">diabetes</span>
-
-Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcXpPT256YTdrOUdKWlI5QmROUmZyeWtFQ0xseGVaRjBpMzlGTTNweTlraXRta0V5UGJvcllPdjRNcFlUN0g3bjZSNGc3OWtiR1luTmp2TkpoS2JVTjdlSzl6OGFLN3l2SURHaUMyelR4VnQ4eWlURGVuRThJeEZhNEJ5eldyeWM0OERuYk5uY1o3cjQ0NjVPd0dlWG1fYXJjVlQ1MVQtQXBpQi1YTThVMExOVFNnZw?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "tumor (cancer) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about tumor (cancer). 549 articles, 229 related drugs."
+description: "Health news about tumor (cancer). 554 articles, 229 related drugs."
 permalink: /news/cancer/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-11-30
 ---
 
 # tumor (cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about tumor (cancer)?">
-<strong>tumor (cancer)</strong> currently has <strong>549 news articles</strong> and 229 related drugs.
+<strong>tumor (cancer)</strong> currently has <strong>554 news articles</strong> and 229 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -204,13 +204,37 @@ This page brings together the latest health news about “tumor” and lists the
 </ul>
 </div>
 
-## Related News (549)
+## Related News (554)
+
+### [El nuevo perfil del cáncer de pulmón en España tras analizar 43.600 casos: más mujeres, mayores de 60 años y un 11,5% de no fumadores](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQN0t4UVZEalREVWlQY3ZsVFMzTjJycy01T1AwcEwtNXNGclRHZTlTMm5FbXNPcEt2azJyMzFYM3RSR1RoSlNJR29sYTFWRm5TWmpaaS1HLU1hS1p1OS1sbUxvYkYyaGR4R1JoSjJtN3BaV3hmX1pyaGxBUURpWjFXZVIycUZTbVozOEpGelBYMk9YVUtrRklQbVRzcDc2TXpIb2xjNlZkM1VPeS1sVzlzdG5mbGdfTEtsMUVMZ19Wa0RObXREMFBXT1NlaWlNc01EQ213Tk90eTNDMlhLWXdMWFRSZkxxUElPYW9pRExic3lkc01oczcwZl9BVTdfQdIBgwJBVV95cUxQOHJIRVNrRTlVck9vcmpqLW82djZnRFJ5N1YzSFQxVHJ0SmtYZFJPN0ZCN21ULVZRaUxtQW1OZTNPTGUwRGsxSlp0QTZCbDQ0UEJGWEFKWnN5bjhrYktDMXNIVVQtQzVtbHVwWE94RGlmUVNjVF9YTlJrN3p4VzJOUk5pVmtLcGZFaE12aWlZTkdDaVg5Q3puYmpwWTdNaUdCc3BtQ3I0b1FnZm1JZUlKdzFTY1h1UUVtZkpMTk8yWUU4NWlFTkJNajZoRXk3bzRNdE5iNVhtY3ppUzlycHdXY0dDb1pwajBtUDdDb2VzanQteVQ1b0N2X2ctcWxxWDRDb2l3?oc=5)
+
+2026-11-30
+
+Source: [Vozpopuli](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQN0t4UVZEalREVWlQY3ZsVFMzTjJycy01T1AwcEwtNXNGclRHZTlTMm5FbXNPcEt2azJyMzFYM3RSR1RoSlNJR29sYTFWRm5TWmpaaS1HLU1hS1p1OS1sbUxvYkYyaGR4R1JoSjJtN3BaV3hmX1pyaGxBUURpWjFXZVIycUZTbVozOEpGelBYMk9YVUtrRklQbVRzcDc2TXpIb2xjNlZkM1VPeS1sVzlzdG5mbGdfTEtsMUVMZ19Wa0RObXREMFBXT1NlaWlNc01EQ213Tk90eTNDMlhLWXdMWFRSZkxxUElPYW9pRExic3lkc01oczcwZl9BVTdfQdIBgwJBVV95cUxQOHJIRVNrRTlVck9vcmpqLW82djZnRFJ5N1YzSFQxVHJ0SmtYZFJPN0ZCN21ULVZRaUxtQW1OZTNPTGUwRGsxSlp0QTZCbDQ0UEJGWEFKWnN5bjhrYktDMXNIVVQtQzVtbHVwWE94RGlmUVNjVF9YTlJrN3p4VzJOUk5pVmtLcGZFaE12aWlZTkdDaVg5Q3puYmpwWTdNaUdCc3BtQ3I0b1FnZm1JZUlKdzFTY1h1UUVtZkpMTk8yWUU4NWlFTkJNajZoRXk3bzRNdE5iNVhtY3ppUzlycHdXY0dDb1pwajBtUDdDb2VzanQteVQ1b0N2X2ctcWxxWDRDb2l3?oc=5)
+
+---
+
+### [Cancer-finding blood tests for patients with baffling disease](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xQjBuZG9LbXd0Z3NsdVpEQkFaMlZpclQxeGtueWxXSHR2YTlGWks0aE1odEt5NnBtcC1Fb2Nqc0o0UWFxaGZSNVA1bUJyMUlHWHFJN2ZUTDBaX0YwYWc?oc=5)
+
+2026-11-30
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xQjBuZG9LbXd0Z3NsdVpEQkFaMlZpclQxeGtueWxXSHR2YTlGWks0aE1odEt5NnBtcC1Fb2Nqc0o0UWFxaGZSNVA1bUJyMUlHWHFJN2ZUTDBaX0YwYWc?oc=5)
+
+---
 
 ### ['You're going to die with this tumor in your head': The Israeli Air Force officer who refused to take no for an answer](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0UUdCb203X1lzTmdLYThwRVdGNE94S3gzYXlDVWw0SG1HUk1JWWNXWHlJWW5EVjM2MFZsbmVlbVFKaUtxQkI4ZE9tOHRjUEZOa0NoTHdGYkxESlo0bVg5VkdmOA?oc=5)
 
 2026-11-29
 
 Source: [Ynetnews](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0UUdCb203X1lzTmdLYThwRVdGNE94S3gzYXlDVWw0SG1HUk1JWWNXWHlJWW5EVjM2MFZsbmVlbVFKaUtxQkI4ZE9tOHRjUEZOa0NoTHdGYkxESlo0bVg5VkdmOA?oc=5)
+
+---
+
+### [Dad, 41, who reported 'sore arm' during kitchen renovation dies of 'silent killer' - Bristol Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxOM2hkM213cDk4YU1jY3hyVXlaVTJaSG9SbVlJUkdCVVZvell5WWIyTEhmU3d4MWxsZ19BUkpaazV1LTdUZE5KT0EyeGhHbjZjWE43ZDJFN2dnSTFhY2RWcFhRVjdkVng0RVBJQk45QmRzWl9ieTd3YzBldXRRb1N1ZmRRMzFUZDVHNUE?oc=5)
+
+2026-11-29
+
+Source: [Bristol Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxOM2hkM213cDk4YU1jY3hyVXlaVTJaSG9SbVlJUkdCVVZvell5WWIyTEhmU3d4MWxsZ19BUkpaazV1LTdUZE5KT0EyeGhHbjZjWE43ZDJFN2dnSTFhY2RWcFhRVjdkVng0RVBJQk45QmRzWl9ieTd3YzBldXRRb1N1ZmRRMzFUZDVHNUE?oc=5)
 
 ---
 
@@ -286,6 +310,14 @@ Source: [La Región](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeTRRX1
 
 ---
 
+### [Popular Teenage Snacks Linked to 32% Higher Risk of Chronic Bowel Disease Later in Life](https://news.google.com/rss/articles/CBMisgFBVV95cUxOSzA4SUpYajlRRFR1R3BtVmhEWkhXalkxdTdVSnp2c09XVHl0M3Z1bndORHVYQzVwckNONlZpQk9jajk4Y3hWMWd1b2pRNmlva3Y0UVVCQTJjOWY3S05IMDZxS0lpY1JYTE5UNWNUNi10Mnd2a2FHUGtEZUF3bVpSS3RPRUtBUTNxcjF3dWVXR1pPQkVpSGFFVWtUV2poUVF0MEtrRnpRZ3l1RC1SSmM5Ni1R?oc=5)
+
+2026-11-29
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMisgFBVV95cUxOSzA4SUpYajlRRFR1R3BtVmhEWkhXalkxdTdVSnp2c09XVHl0M3Z1bndORHVYQzVwckNONlZpQk9jajk4Y3hWMWd1b2pRNmlva3Y0UVVCQTJjOWY3S05IMDZxS0lpY1JYTE5UNWNUNi10Mnd2a2FHUGtEZUF3bVpSS3RPRUtBUTNxcjF3dWVXR1pPQkVpSGFFVWtUV2poUVF0MEtrRnpRZ3l1RC1SSmM5Ni1R?oc=5)
+
+---
+
 ### [:newstime - Nanoroboter könnten Gehirntumore heilen](https://news.google.com/rss/articles/CBMinAFBVV95cUxPaWRZLUtGY0wwdk03d3F3aWpEOElMYnpPTmpKY2hHUXJwMVI5eVBrVFUtQURybnJBbFotN2lIOGFmbjlJLWF5a2ZDY3RxdHR4SVRSa09iRldDRFd0Vm9RMjRtb3ZBTE9ERlBKaHFMUm8waFVyYmZIaDIxaldtdEhORFdEVkRNcmtocW16VUpsSlE0aFo2Y2NWeVRRWmc?oc=5)
 
 2026-11-29
@@ -331,6 +363,14 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdDdQ
 2026-11-28
 
 Source: [CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPZmIxdUJ6VjVWeDVMdnNENndPZzJMMkktTjVCWWFidndsRjR4VUstdVF3RHZ1SE9HaXotbTlTdlNScTlQVXNnampFYkY1Q0c2Y3pZVFFyR2xyMy1GYVZoR2pja19PeWlLSGFQR1NiZTUtSFVMMUJ4VjdOdjYxb2Fpdmo1ZW1PSkVuSU1aZlJUc1Y0SUdxOFVB?oc=5)
+
+---
+
+### [Una muestra de sangre para ajustar la quimioterapia del cáncer de colon: el avance con participación catalana](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNHBYYUNpTXhoOEpRNkRXSnc4VDdjc0JhSWY4WUUtN21iOW13ZU1EU2RvQjdQZGxLRldabmtTQmQ5UXVPTmRGbWlRVGFIS1VDeHNjbzBIeDU3dmk3a1JJdXNBYkw2bzFrbVFOQXNfaWNScXNyMzNRMjhieEkxeV8wdVRnUmNKYTc1M2ZEUDZRMWZaSl9GelZhNllxbTFSZEpSQlJXUjhDcDNCTEU1OEhlelp4bG9xN1FkSHhqUlNpeDlvNndCRnpjblZnbUVkX0Q2NzRlenIwRXFrSkVfbUlSNlNvWENUdVNBTWh5czlMaXJ1bzA?oc=5)
+
+2026-11-28
+
+Source: [CatalunyaPress](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNHBYYUNpTXhoOEpRNkRXSnc4VDdjc0JhSWY4WUUtN21iOW13ZU1EU2RvQjdQZGxLRldabmtTQmQ5UXVPTmRGbWlRVGFIS1VDeHNjbzBIeDU3dmk3a1JJdXNBYkw2bzFrbVFOQXNfaWNScXNyMzNRMjhieEkxeV8wdVRnUmNKYTc1M2ZEUDZRMWZaSl9GelZhNllxbTFSZEpSQlJXUjhDcDNCTEU1OEhlelp4bG9xN1FkSHhqUlNpeDlvNndCRnpjblZnbUVkX0Q2NzRlenIwRXFrSkVfbUlSNlNvWENUdVNBTWh5czlMaXJ1bzA?oc=5)
 
 ---
 

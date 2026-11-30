@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Raloxifene Hydrochloride. 0 predicted indications."
 permalink: /news/raloxifene-hydrochloride/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-11-30
 ---
 
 # Raloxifene Hydrochloride News
@@ -31,6 +31,14 @@ This page combines the AI-predicted indications for Raloxifene Hydrochloride wit
 
 ## Related News (151)
 
+### [My newborn baby suffered a stroke at days old - now every naptime terrifies me - The Sun](https://news.google.com/rss/articles/CBMihgFBVV95cUxPekZkSnQyU3V2eTQ2eG1weExwdXhQU2QwSC1HM2IyVUYyYVE1cXZSUUdlSUdRWTlNVmNHblM2bEtXVzlnejgzVjAwNEN2eWhDbzBoeTJHU0RQS3ZfeGJZb3dWVWxGdzhIUUg2UkozQW5LNXUwVEpBMnYxR3BKUGEzeWpBbW8xZw?oc=5)
+
+2026-11-29 <span class="news-indication-tag">stroke</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMihgFBVV95cUxPekZkSnQyU3V2eTQ2eG1weExwdXhQU2QwSC1HM2IyVUYyYVE1cXZSUUdlSUdRWTlNVmNHblM2bEtXVzlnejgzVjAwNEN2eWhDbzBoeTJHU0RQS3ZfeGJZb3dWVWxGdzhIUUg2UkozQW5LNXUwVEpBMnYxR3BKUGEzeWpBbW8xZw?oc=5)
+
+---
+
 ### [Niedrige Temperaturen können gefährlich für das Herz sein – Symptome, die Sie nicht ignorieren sollten.](https://news.google.com/rss/articles/CBMidkFVX3lxTE90bHJDQzZ4MDQ2SWRBZFc5cW1PVHlUZ3FSVTh5MVdWblNtQjRPT2ZaVk5oemdBak9sZUJyUDd6UEU3U2UzMlpsb3llaEdMVWhZaDhxcUdJUVR4X3N4ZXFuVmhEMmViclF3QTJVNDM3c1ZvQUpIaEE?oc=5)
 
 2026-11-29 <span class="news-indication-tag">Schlaganfall</span>
@@ -51,7 +59,7 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQVM3YU
 
 2026-11-28 <span class="news-indication-tag">Schlaganfall</span>
 
-Source: [scinexx](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY2VjOEtpUHZLeGlpNVVtT29Kb1hBQ0VZeEVHaTBtRWFWc291UE1KTXhNcWlfbURQMlQ1NzlhVTR6cGU3R0tfeFlYNFJUcG5HMEFBUzlmZnNrSmpKM09taTUxbERyZldwYzhXcUlFSFhTVlFmQW9TcUMzSjhEWUxsTkowZTNhekxFdWd3Y0lrWXdIMlBwZS12aEZ1NkdKR3UyRDBoWVc3dmFPU1RkTnJLbmZkejlJRkJmZ1dzdHRZTVQ?oc=5)
+Source: [Scinexx](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY2VjOEtpUHZLeGlpNVVtT29Kb1hBQ0VZeEVHaTBtRWFWc291UE1KTXhNcWlfbURQMlQ1NzlhVTR6cGU3R0tfeFlYNFJUcG5HMEFBUzlmZnNrSmpKM09taTUxbERyZldwYzhXcUlFSFhTVlFmQW9TcUMzSjhEWUxsTkowZTNhekxFdWd3Y0lrWXdIMlBwZS12aEZ1NkdKR3UyRDBoWVc3dmFPU1RkTnJLbmZkejlJRkJmZ1dzdHRZTVQ?oc=5)
 
 ---
 
@@ -225,7 +233,7 @@ Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbG
 
 ### [Cardiovascular Risk Factors and Biomarkers in the Decades Prior to a Cardiovascular Event](https://news.google.com/rss/articles/CBMid0FVX3lxTFAtZ2dnbE1yVVlJS1ZCSFhnMzU3OUVDX2NrekE5RUktc3FrMjhQY3Zza1Z0VDVRS0w0Q21DN3ZoNjdyTXJsd0hGY2hnbXJtMnpoSlEteUlHT2c0SENIdGIzbjFieTBGNnlVYlRvQkg3T1puakRrUnlz?oc=5)
 
-2026-11-23 <span class="news-indication-tag">stroke</span>
+2026-11-23 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">stroke</span>
 
 Source: [JAMA](https://news.google.com/rss/articles/CBMid0FVX3lxTFAtZ2dnbE1yVVlJS1ZCSFhnMzU3OUVDX2NrekE5RUktc3FrMjhQY3Zza1Z0VDVRS0w0Q21DN3ZoNjdyTXJsd0hGY2hnbXJtMnpoSlEteUlHT2c0SENIdGIzbjFieTBGNnlVYlRvQkg3T1puakRrUnlz?oc=5)
 
@@ -1228,14 +1236,6 @@ Source: [Le HuffPost](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWmpoZ
 2026-10-31 <span class="news-indication-tag">stroke</span>
 
 Source: [Daily Express](https://news.google.com/rss/articles/CBMilAFBVV95cUxQbG1lWUJfZjQ0aGVUemszdXo1UXg5SzA1eVh5UWxxVURPRzZ5Ny05SUlsTkxfTWsxc1AwQ3ozeDBlRTh0QV91eEViSU4yQlBnVkFlTzJIQnQxWmhLb3pPRG1Lb1Y3aGo5VkdSX1FPRVhqVHFib3JzWkhpYmR6YnE5SS1wY3FhQ19kaXlET2FySDFaZEV40gGaAUFVX3lxTE93ZDVPMmZhV3lqR0hPS2dCQnJuOFJ4VGpwemdDVlNFa2JpM2MyTUxxZm5RVkRlcUQ4bGRVSE1Xb292OUpsT2pFZTNqWFVxYm40RVphVDZJRF8xeWUtdkJSWnVWYk1kMmVQS2pIQWRNS25rNUlrSWR3QUthb3dvMzFIa2hrSXAwQlZMdndtVWRvRkhyWDM2STV5MEE?oc=5)
-
----
-
-### [Mar Freijo, neuróloga: «Entre un 80 y un 90 % de los ictus se podrían evitar» - La Voz de Galicia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUnVGT3BqWURGdE9xTGtPOXoxQ3dkZktsYU5ET2JNSEFSZXotXzlpZkFNMWtEMG82V2pRa0N6U2RCVXdyOENEMFBZNHBVdVZsTFRXNjl3R0lUWWVvU2dmQkZWRmg3NUNLZlJEQzVKLWNWZ2psRm1pN0ZyVVQ5NmJYNEVkaUpFU1NNZGkyZnhYUlJHeWxJd1RIY19HdXI3a1lVRUFjdjM3a0hyNkV1R1RaTGpKMzVkQThUcGlhV0RhMlRkblFkY28zc0NzWDhRbzdsWFJyOGtNODAwVHFL?oc=5)
-
-2026-10-31 <span class="news-indication-tag">ictus</span>
-
-Source: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUnVGT3BqWURGdE9xTGtPOXoxQ3dkZktsYU5ET2JNSEFSZXotXzlpZkFNMWtEMG82V2pRa0N6U2RCVXdyOENEMFBZNHBVdVZsTFRXNjl3R0lUWWVvU2dmQkZWRmg3NUNLZlJEQzVKLWNWZ2psRm1pN0ZyVVQ5NmJYNEVkaUpFU1NNZGkyZnhYUlJHeWxJd1RIY19HdXI3a1lVRUFjdjM3a0hyNkV1R1RaTGpKMzVkQThUcGlhV0RhMlRkblFkY28zc0NzWDhRbzdsWFJyOGtNODAwVHFL?oc=5)
 
 ---
 
