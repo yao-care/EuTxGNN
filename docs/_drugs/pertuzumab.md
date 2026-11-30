@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 483
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-20
+last_modified_at: 2026-11-30
 monitor_inn: "Pertuzumab"
 predicted_indications: ["ectomesenchymoma", "malignant cutaneous granular cell skin tumor", "human herpesvirus 8-related tumor", "middle ear neuroendocrine tumor", "prostatic urethra urothelial carcinoma", "kidney pelvis sarcomatoid transitional cell carcinoma"]
 description: "Pertuzumab: predicted new indication Ectomesenchymoma (evidence level L5). Approved use: Metastatic Breast Cancer: Perjeta is indicated for use in combination…"
@@ -49,8 +49,8 @@ This is best understood as a subpopulation of the already approved HER2-positive
 | Predicted New Indication | Ectomesenchymoma |
 | TxGNN Prediction Score | 0.9971 |
 | Evidence Level | L5 |
-| EU Market Status | Marketed (valid licences: 3 of 3) |
-| Number of Authorizations | 3 (valid: 3) |
+| EU Market Status | Marketed (valid licences: 4 of 4) |
+| Number of Authorizations | 4 (valid: 4) |
 | Recommended Decision | Proceed with Guardrails |
 
 ## Why is This Prediction Reasonable?
@@ -88,6 +88,7 @@ HER2-positive tumors that also express PR (HR+/HER2+) are covered by this mechan
 |------|------|------|------|
 | EMEA/H/C/002547 | Perjeta | pertuzumab | Valid |
 | EMEA/H/C/006583 | Poherdy | pertuzumab | Valid |
+| EMEA/H/C/006844 | Pebrilzo | pertuzumab | Valid |
 | EMEA/H/C/005386 | Phesgo | pertuzumab; trastuzumab | Valid |
 
 <!-- licenses:end -->

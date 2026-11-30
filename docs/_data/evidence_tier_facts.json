@@ -6,8 +6,8 @@
    "L1": 7,
    "L2": 16
   },
-  "with_current": 23,
-  "none_current": 0,
+  "with_current": 22,
+  "none_current": 1,
   "without_data": 0,
   "with_reviews": 22,
   "rows": [
@@ -226,7 +226,7 @@
     "l": "L2",
     "i": "insomnia (disease)",
     "lt": 1,
-    "lv": 1,
+    "lv": 0,
     "r": 3,
     "rs": "Removed: \"given that the EU authorisation is cancelled\"",
     "x": 0
@@ -265,7 +265,12 @@
     "x": 0
    }
   ],
-  "none_current_list": [],
+  "none_current_list": [
+   {
+    "t": "Sodium Oxybate",
+    "u": "/drugs/sodium-oxybate/"
+   }
+  ],
   "cross": {
    "median_share": 5.5,
    "unique_drugs": 0
@@ -1028,17 +1033,6 @@
     "x": 0
    },
    {
-    "t": "Entacapone",
-    "u": "/drugs/entacapone/",
-    "l": "L5",
-    "i": "PLA2G6-associated neurodegeneration",
-    "lt": 7,
-    "lv": 7,
-    "r": 3,
-    "rs": "Removed: \"All four EU authorizations are valid, and t\"",
-    "x": 0
-   },
-   {
     "t": "Filgrastim",
     "u": "/drugs/filgrastim/",
     "l": "L5",
@@ -1212,6 +1206,17 @@
     "lv": 5,
     "r": 3,
     "rs": "Removed: \"Clarification of the regulatory and market situation, given that the drug is marketed and all five…",
+    "x": 0
+   },
+   {
+    "t": "Entacapone",
+    "u": "/drugs/entacapone/",
+    "l": "L5",
+    "i": "PLA2G6-associated neurodegeneration",
+    "lt": 7,
+    "lv": 5,
+    "r": 3,
+    "rs": "Removed: \"All four EU authorizations are valid, and t\"",
     "x": 0
    },
    {
@@ -1399,6 +1404,17 @@
     "lv": 4,
     "r": 1,
     "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "x": 0
+   },
+   {
+    "t": "Pertuzumab",
+    "u": "/drugs/pertuzumab/",
+    "l": "L5",
+    "i": "ectomesenchymoma",
+    "lt": 4,
+    "lv": 4,
+    "r": 2,
+    "rs": "Removed: \"since the only EU authorization on record is cancelled\"",
     "x": 0
    },
    {
@@ -1608,17 +1624,6 @@
     "lv": 3,
     "r": 3,
     "rs": "Removed: \"that all three EU centrally authorized products are cancelled\"",
-    "x": 0
-   },
-   {
-    "t": "Pertuzumab",
-    "u": "/drugs/pertuzumab/",
-    "l": "L5",
-    "i": "ectomesenchymoma",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "Removed: \"since the only EU authorization on record is cancelled\"",
     "x": 0
    },
    {

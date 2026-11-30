@@ -5,7 +5,7 @@ parent: High Evidence (L1-L2)
 nav_order: 567
 evidence_level: L2
 indication_count: 6
-last_modified_at: 2026-11-20
+last_modified_at: 2026-11-30
 description: "Sodium Oxybate: predicted new indication Insomnia (evidence level L2). Approved use: Treatment of narcolepsy with cataplexy in adult patients"
 monitor_inn: "Sodium oxybate"
 predicted_indications: ["insomnia (disease)", "obsolete neurogenic bladder (disease)", "sleep disorder, initiating and maintaining sleep", "cauda equina syndrome", "Wernicke-Korsakoff syndrome", "restless legs syndrome"]
@@ -49,8 +49,8 @@ The TxGNN model predicts it may be effective for **insomnia**, but the supportin
 | Predicted New Indication | Insomnia |
 | TxGNN Prediction Score | 1.0000 |
 | Evidence Level | L2 |
-| EU Market Status | Marketed (valid licences: 1 of 1) |
-| Number of Authorizations | 1 (valid: 1) |
+| EU Market Status | No valid EMA central authorisation (withdrawn, lapsed or expired: 1 of 1) – national authorisations in EU member states are not included in this data |
+| Number of Authorizations | 1 (valid: 0) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -90,7 +90,7 @@ Other predicted indications are much weaker. "Sleep disorder, initiating and mai
 
 | Authorization Number | Product Name | Active Substance | Status |
 |------|------|------|------|
-| EMEA/H/C/000593 | Xyrem | sodium oxybate | Valid |
+| EMEA/H/C/000593 | Xyrem | sodium oxybate | Withdrawn |
 
 <!-- licenses:end -->
 
