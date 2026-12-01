@@ -714,3 +714,12 @@ gate（`src/eutxgnn/regulatory/licenses.py` 第 5 項）擋「公開頁快照有
   量測說的「新 20 筆」其餘 17 筆是 EMA 狀態 Opinion（意見已出、執委會尚未核准，例 Garzulys、Neuzafy、Adcomfo）或 Application withdrawn（從未核准），rebuild 規則本來就不收，核准後每週排程會補進來。
 - 頁面：4 頁概覽狀態列／張數列（sync_market_rows）、程式表（build_license_snapshot → sync_license_tables）由程式同步；證據包 local_regulatory 重算 4 個；正文沒有跟新事實矛盾的句子，沒有新查核紀錄；4 頁 last_modified_at 改 2026-11-25。證據包經 data-overlay 推進 Release。
 - 驗證：checker 全量前後都是 0、--row-status 0；gate exit 0；apply --check、rewrite_license_counts --check 0；exclude、add 第二次跑都 0 筆；rebuild --dry-run 用新報表對 fluticasone 兩頁不再改（只剩 sufentanil 的 KemSu 006395 變 Refused，照 add-only 規則保留、由狀態欄顯示）。
+
+## 正文寫死的許可證狀態改成不寫死（2026-12-01）
+
+用戶 2026-12-01 決定（DE、ES 試點後，其餘站照同做法分批做）：每週主管機關資料一改某張許可的狀態，正文寫死狀態或張數的句子（「全部有效」「唯一一張已註銷」「N 張中 N 張有效」「沒有註銷」等）就跟新事實矛盾，checker 擋頁、排程失敗；程式張數改寫（count_prose）管不到這類全稱／唯一／在市說法。
+- 找法：母目錄 `.claude/status_claim_sim.py <站> <輸出.json>` 模擬「每頁許可證狀態變一張（一張失效，或多一張新許可）」，先套 count_prose、再跑 checker M3，留下會被擋的句子（程式區塊不算）；另寫獨立寬掃（全稱／唯一＋許可＋狀態字樣）逐句讀過。
+- 2026-12-01 處理：新紀錄 `eu-lic-20261201s-*` 78 筆、既有紀錄同 id 重發約 6 筆（前版存 history）。只拿掉寫死的狀態與張數，其他事實保留，改成指向概覽表與程式許可證表；待辦與決策理由只拿掉前提，模型預測、證據等級、決策不動。
+- 部分收錄頁：逐頁掃過，沒有沒保留語的全稱或寫死張數的狀態句（「至少 N」這類保留句不動）。
+- 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0（另註明者除外）；full_check.sh 通過。
+- 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
