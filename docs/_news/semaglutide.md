@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Semaglutide. 0 predicted indications."
 permalink: /news/semaglutide/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
 # Semaglutide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="What news is there about Semaglutide?">
-<strong>Semaglutide</strong> currently has <strong>75 news articles</strong>, with 0 predicted indications.
+<strong>Semaglutide</strong> currently has <strong>78 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,31 @@ This page combines the AI-predicted indications for Semaglutide with the latest 
 
 </div>
 
-## Related News (75)
+## Related News (78)
+
+### [Besser als Wegovy: Neuer Wirkstoff gegen Fettleber schlägt Semaglutid - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMipgFBVV95cUxNaGpKb2E4RXVHMDhwTW5Sb3hwYTF2M0kwalBDMGpWSnhvby1vdWN4SFhGYWMwQTRtejljdnpiSVlXbnZybC0wNTZLZXRzcXBoY2U2NHYyenljZHFUU2htcWtZd0haa2lmSmFwYkZMN21sNzdtVVluUUJJRGdZaVNwQkh4YlZSYlpnQ1JXcDVkU0lzaElzUVJxZ1JhV2dNY1UxRzNSSGp3?oc=5)
+
+2026-12-01 <span class="news-drug-tag">Semaglutide</span>
+
+Source: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMipgFBVV95cUxNaGpKb2E4RXVHMDhwTW5Sb3hwYTF2M0kwalBDMGpWSnhvby1vdWN4SFhGYWMwQTRtejljdnpiSVlXbnZybC0wNTZLZXRzcXBoY2U2NHYyenljZHFUU2htcWtZd0haa2lmSmFwYkZMN21sNzdtVVluUUJJRGdZaVNwQkh4YlZSYlpnQ1JXcDVkU0lzaElzUVJxZ1JhV2dNY1UxRzNSSGp3?oc=5)
+
+---
+
+### [Obésité : derrière la ruée sur les nouveaux traitements, des détournements préoccupants - Le Monde.fr](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPalhPVDdVeGlzNUw0ZFBiZThHWVFwaXRtbVZ1Qi1uUE9tellMWExzVG1YMDlXY0NNWFA3di1uSmZ6al90eTdzOFd4RGhENHRDb3A2cHlGOWdWaUZ4bjFGRk14aVZOTy1tSXZQam9ubEZxbmc2OHAycWU2ek1JalNlSlFKdXZOcC1BV051WjBpY2tvTHhUMWtZMDdJTXVxdlpiYXlxVXRoTmM2cU5MZTNvU1YyU3ZwbW5TTjdIODhBczFYX0N4LTl3NC14UzFCZmJ3TXYxaUVhVWVOVDY5RlBlY3FsT2c4dkVObTk1ag?oc=5)
+
+2026-11-30 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">obésité</span>
+
+Source: [Le Monde.fr](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPalhPVDdVeGlzNUw0ZFBiZThHWVFwaXRtbVZ1Qi1uUE9tellMWExzVG1YMDlXY0NNWFA3di1uSmZ6al90eTdzOFd4RGhENHRDb3A2cHlGOWdWaUZ4bjFGRk14aVZOTy1tSXZQam9ubEZxbmc2OHAycWU2ek1JalNlSlFKdXZOcC1BV051WjBpY2tvTHhUMWtZMDdJTXVxdlpiYXlxVXRoTmM2cU5MZTNvU1YyU3ZwbW5TTjdIODhBczFYX0N4LTl3NC14UzFCZmJ3TXYxaUVhVWVOVDY5RlBlY3FsT2c4dkVObTk1ag?oc=5)
+
+---
+
+### [Da farmaci per il diabete a scorciatoie per dimagrire: anche in Romagna arriva la "Ozempic mania"](https://news.google.com/rss/articles/CBMilgFBVV95cUxOc1MtVGx2dTJYbXpsUEh2UEEzU3hqbFZwejZ5QXlxZ1d2YzRlMUc5Yl9KWC16Vk16N1hOcGVwN3ZMV0wyUDFlZlFzRDRYVU12NDRyem9NUXRuODZJdms0cHk4WlZkcmFCZFBQbWE3cGdKdUZFX1V5b181c18xSDdZTkNTNG1VWVJaUGtBX0xVUVF5U3JzV1E?oc=5)
+
+2026-11-30 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">obesità</span>
+
+Source: [ForlìToday](https://news.google.com/rss/articles/CBMilgFBVV95cUxOc1MtVGx2dTJYbXpsUEh2UEEzU3hqbFZwejZ5QXlxZ1d2YzRlMUc5Yl9KWC16Vk16N1hOcGVwN3ZMV0wyUDFlZlFzRDRYVU12NDRyem9NUXRuODZJdms0cHk4WlZkcmFCZFBQbWE3cGdKdUZFX1V5b181c18xSDdZTkNTNG1VWVJaUGtBX0xVUVF5U3JzV1E?oc=5)
+
+---
 
 ### [Medicamentos tipo Ozempic pasan cada vez más desde el tratamiento de diabetes a obesidad en Europa](https://news.google.com/rss/articles/CBMihwJBVV95cUxPbTFwUnNncHE0OGVtRGFGMGpVREhWY1l5NDZfVkV0YVljUlJ6dWs3My1wdWFqdGh3VDItNHdXRk85eTZIOUx0a3Q2Q2ltTjlFeDNtd2RwRU83Q1Rpc0RUZjFRRUxOQlphVXpqQWFUTmtFelBtRk41RWhJUmptOUNHWWlSWWN6U2pOa0dwbHN4TWg3ZlU1MmdsWjNJTHZ5Zm0yc2t0UFNDSnFwMm5kbUNUZnNKbEE5eTNRSG12OHo5Rk8tNldSc1h4dlMzaEctZUdQUDdvOThTLWFLRk9fUGpOYjBmamVFTzNTNURkaG56QkdQT0hyTTRRZVh4SzJCcmF1UmdVb0NtVQ?oc=5)
 

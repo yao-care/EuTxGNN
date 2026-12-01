@@ -3,9 +3,9 @@ layout: default
 title: "depresión (depression) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about depresión (depression). 51 articles, 7 related drugs."
+description: "Health news about depresión (depression). 52 articles, 7 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
 # depresión (depression) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="What news is there about depresión (depression)?">
-<strong>depresión (depression)</strong> currently has <strong>51 news articles</strong> and 7 related drugs.
+<strong>depresión (depression)</strong> currently has <strong>52 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,29 @@ This page brings together the latest health news about “depresión” and list
 </ul>
 </div>
 
-## Related News (51)
+## Related News (52)
+
+### [Relacionan un fármaco contra el VIH con cambios en la microbiota intestinal y la depresión](https://news.google.com/rss/articles/CBMitAFBVV95cUxOWFNrcXdtYmNJOXIwRmJmNTZpVXBRZDUyTEZiTXpwbU05V0diN2NLcDJJam1rUTl1ZVl2X3VIOVY0dHg5NVVGb1RyMFlKVzNsQ3BkcHFEWjRGVnNfSlBsSWRrRXRPT2dSWjdZb0U5aGd6VEUyeHhWV05pNzJleGRQSGs2a3p3cklSc1VIdTFzRnVDS3QwOEFIRHNwZG1SRm9uS2x2S1h0Y2hLNVFiS2lqUmxoR3Y?oc=5)
+
+2026-11-30
+
+Source: [Novaciencia](https://news.google.com/rss/articles/CBMitAFBVV95cUxOWFNrcXdtYmNJOXIwRmJmNTZpVXBRZDUyTEZiTXpwbU05V0diN2NLcDJJam1rUTl1ZVl2X3VIOVY0dHg5NVVGb1RyMFlKVzNsQ3BkcHFEWjRGVnNfSlBsSWRrRXRPT2dSWjdZb0U5aGd6VEUyeHhWV05pNzJleGRQSGs2a3p3cklSc1VIdTFzRnVDS3QwOEFIRHNwZG1SRm9uS2x2S1h0Y2hLNVFiS2lqUmxoR3Y?oc=5)
+
+---
 
 ### [La exposición al frío podría ayudar a aliviar los síntomas de la depresión como complemento a los antidepresivos - Science Media Centre España](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNDRwdFI0UHhXMnFaS0loWFZvT05zTDQ4VVd3YTVlWi01OG1pcS14R0dxSUFkU29NTXRIYkdQRHNMX3VET05VN2QzcjVHT1VYZzRUQ2M5Mkg2cTFDMWtQY2dQSVZWZ1FFZklvRUl5bG1Id1hXcnRlbmQ1WlRHZ2FZbHlkby10Q2U2UFQxX0F3dGJ0VFJGbzJ4UXJkUE9fRDZfYTdpeDhiMEdNU1R2MkZFV21NNVZqUTQxSFFiRHpZYTlKdnMzME5Xbw?oc=5)
 
 2026-11-30
 
 Source: [Science Media Centre España](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNDRwdFI0UHhXMnFaS0loWFZvT05zTDQ4VVd3YTVlWi01OG1pcS14R0dxSUFkU29NTXRIYkdQRHNMX3VET05VN2QzcjVHT1VYZzRUQ2M5Mkg2cTFDMWtQY2dQSVZWZ1FFZklvRUl5bG1Id1hXcnRlbmQ1WlRHZ2FZbHlkby10Q2U2UFQxX0F3dGJ0VFJGbzJ4UXJkUE9fRDZfYTdpeDhiMEdNU1R2MkZFV21NNVZqUTQxSFFiRHpZYTlKdnMzME5Xbw?oc=5)
+
+---
+
+### [Multi-ancestry genome-wide association study of adolescent-onset depression](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHdTktd2MxdEdNejdXY1RZSGdjWTNSMzBKYVhKNmxRVGdHM3ltcE1Ba3hUV1Y4RnJQcDNjZ0pyZnFnWkg2dmpKZ3NibVVKNmJyMUlQVi00YU1nbWdWVkFV?oc=5)
+
+2026-11-30
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHdTktd2MxdEdNejdXY1RZSGdjWTNSMzBKYVhKNmxRVGdHM3ltcE1Ba3hUV1Y4RnJQcDNjZ0pyZnFnWkg2dmpKZ3NibVVKNmJyMUlQVi00YU1nbWdWVkFV?oc=5)
 
 ---
 
@@ -99,14 +115,6 @@ Source: [franceinfo](https://news.google.com/rss/articles/CBMirgJBVV95cUxPVXFxUV
 2026-11-26
 
 Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUjNMeGxFdlozSUFUV2dPdE9YMU8xcm5qakVXY2ExT091OWJlb3ppRDIwSWJVNVlldUJZejhCRlRrQUxmYU5UTGtWOXQ4RElid0U5VHN5TXk3QWoxZWwwUmxGNF9SRV9nWXpjYkNmb2FTZU5qQ29YRVpEcWdWcEM2dnhNUGl2MFVCY1dfNXFXeDFWdVA2MGZjUzk3YlRGTTlPc1RoZjJScHR1eEhHbnNYa2tuQjlXMG9m?oc=5)
-
----
-
-### [Alzheimer, scoperto collegamento tra ipotalamo e sintomi precoci - Federazione Nazionale degli Ordini dei Biologi](https://news.google.com/rss/articles/CBMimwFBVV95cUxNYlhaVmR1NUk0WVVoQzBtUnR1SGJadEpLZTlqWTNzLW1LaGVGMGlPX1VuOFV1LWZUUHc0NUhJUUpqTEtWR2hwcDJjQzd2MHBFaGNONzlCQzdsUzNUNGxpRFRkaDJDVGVicVdmVGVCN0pUZC0zWkt2NE1CMVhwaEZ1bDRjay0wOTEyM1hWWjZlbTlCbjVMLUVZZk1idw?oc=5)
-
-2026-11-26
-
-Source: [Federazione Nazionale degli Ordini dei Biologi](https://news.google.com/rss/articles/CBMimwFBVV95cUxNYlhaVmR1NUk0WVVoQzBtUnR1SGJadEpLZTlqWTNzLW1LaGVGMGlPX1VuOFV1LWZUUHc0NUhJUUpqTEtWR2hwcDJjQzd2MHBFaGNONzlCQzdsUzNUNGxpRFRkaDJDVGVicVdmVGVCN0pUZC0zWkt2NE1CMVhwaEZ1bDRjay0wOTEyM1hWWjZlbTlCbjVMLUVZZk1idw?oc=5)
 
 ---
 

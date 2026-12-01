@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "diabetic (diabetes mellitus) News"
+title: "diabetes (diabetes mellitus) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about diabetic (diabetes mellitus). 332 articles, 86 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 334 articles, 86 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
-# diabetic (diabetes mellitus) News
+# diabetes (diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about diabetic (diabetes mellitus)?">
-<strong>diabetic (diabetes mellitus)</strong> currently has <strong>332 news articles</strong> and 86 related drugs.
+<p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>334 news articles</strong> and 86 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “diabetic” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “diabetes” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -65,13 +65,21 @@ This page brings together the latest health news about “diabetic” and lists 
 </ul>
 </div>
 
-## Related News (332)
+## Related News (334)
 
-### [Un estudio clínico avala el potencial de Glucube para medir la glucosa sin pinchazos](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLTdYeDBhMFJOcE56SC1ralBMNUkxWElHYXg2c29RbE1weHFlOUlDZncyMnY4NFotZXNPdHZWcV9MckJfT3REVFZfQkNFQ2lhTDdQcEZGMEhVZjBQNWxyUDdkUGpuVjd4SmNXMW9ZUlhjWTYwUHE4YWhmSjVWa2xfNHF5WmduNmI5RmhwbHJ0ZWNjN1VJOTF2TE9JVlUzbUdrOGNzeEdiX0RZSkZKX0xYanA0WWJKRXp4aWJyZTFFZGQ1aHN6blUwSWtkMlZUVnZsQktrMQ?oc=5)
+### [Typ-2-Diabetes: Auch das Gehör kann betroffen sein](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnFEMjk4MVdrNy1IOGVHXzU2djlTMzlGVlVibnlyaWc1T3ROWC1TT0tCdUU5MDhsaktCYUd3OW9QV3FrdTltZmpiQ2hBU2l1SnR5QTVyMnF4Ui1GbllNTTlpdkcwMWlUWVhHM1VOUmtXdEJkeUlrY1h0UEhlVV9BY0kta1VaYTVJZWtJREd5VnJ6bXl5MGpBWGJkSFU?oc=5)
 
-2026-11-30
+2026-12-01
 
-Source: [www.infodiabetico.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLTdYeDBhMFJOcE56SC1ralBMNUkxWElHYXg2c29RbE1weHFlOUlDZncyMnY4NFotZXNPdHZWcV9MckJfT3REVFZfQkNFQ2lhTDdQcEZGMEhVZjBQNWxyUDdkUGpuVjd4SmNXMW9ZUlhjWTYwUHE4YWhmSjVWa2xfNHF5WmduNmI5RmhwbHJ0ZWNjN1VJOTF2TE9JVlUzbUdrOGNzeEdiX0RZSkZKX0xYanA0WWJKRXp4aWJyZTFFZGQ1aHN6blUwSWtkMlZUVnZsQktrMQ?oc=5)
+Source: [TARA24](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnFEMjk4MVdrNy1IOGVHXzU2djlTMzlGVlVibnlyaWc1T3ROWC1TT0tCdUU5MDhsaktCYUd3OW9QV3FrdTltZmpiQ2hBU2l1SnR5QTVyMnF4Ui1GbllNTTlpdkcwMWlUWVhHM1VOUmtXdEJkeUlrY1h0UEhlVV9BY0kta1VaYTVJZWtJREd5VnJ6bXl5MGpBWGJkSFU?oc=5)
+
+---
+
+### [Diabetes: Man who lost dad and grandad to disease reverses prediabetic diagnosis](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1SVFBNmhFbWwyN3k4bkV6RmFUQ0RReFJiM3E0NG1BekVpZGxTa3h2ZFpSdkJzaDJkOVRRY2tTbVgtY0hWck9lejhNX1V3RnpoQ1ZrcF9PNkkxYTdtZlE?oc=5)
+
+2026-12-01
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1SVFBNmhFbWwyN3k4bkV6RmFUQ0RReFJiM3E0NG1BekVpZGxTa3h2ZFpSdkJzaDJkOVRRY2tTbVgtY0hWck9lejhNX1V3RnpoQ1ZrcF9PNkkxYTdtZlE?oc=5)
 
 ---
 
@@ -80,6 +88,14 @@ Source: [www.infodiabetico.com](https://news.google.com/rss/articles/CBMi1AFBVV9
 2026-11-30
 
 Source: [Canal Diabetes](https://news.google.com/rss/articles/CBMingFBVV95cUxNeWVqcUVwYktFanRNdkZ1a3RMWVFNVWdvcXV2Uk1NTk94LXI5UENCdFhjdHFDTmpnbUNwcElid2l6S2htYTRUYzVJaU9aeFVoNUJqakZjaWp6MmVQY0dmdEpDc3UzNFpjNHFvazM1QXBEYVdFUGFtM1k2cXk0Ukl6SUhTYXltaFV6djU0ZHVyUXR6TXpLS3ZiQWR6bXI0Zw?oc=5)
+
+---
+
+### [María Merino, nutricionista sobre cómo hacer ayuno intermitente sin sacrificios](https://news.google.com/rss/articles/CBMivwFBVV95cUxOdEdnWUJ5bWRGc1p0RGpqWkhOZTBlT0h1VkpWQzc3bDNieXdIU3Q3NE1PdkxJbDZiNFdpZVZnNDdqZXBGSXVGVjB0bk1GQ19JZlNUWGxZM1VlWmxBRHhQLWJ0V2hyMTdjbWRDUFh0eE5CYXg2U3QtR2ZuXzRvRVZlbFdXTUtUTW5tLWVrdVFrWHhIX0hRV1FFVFJWTGxfZEt5bVhMQ1ZNU0VfYlRNLXFWc29BMVVRWVhaU1VYZzJkNA?oc=5)
+
+2026-11-30
+
+Source: [ELLE](https://news.google.com/rss/articles/CBMivwFBVV95cUxOdEdnWUJ5bWRGc1p0RGpqWkhOZTBlT0h1VkpWQzc3bDNieXdIU3Q3NE1PdkxJbDZiNFdpZVZnNDdqZXBGSXVGVjB0bk1GQ19JZlNUWGxZM1VlWmxBRHhQLWJ0V2hyMTdjbWRDUFh0eE5CYXg2U3QtR2ZuXzRvRVZlbFdXTUtUTW5tLWVrdVFrWHhIX0hRV1FFVFJWTGxfZEt5bVhMQ1ZNU0VfYlRNLXFWc29BMVVRWVhaU1VYZzJkNA?oc=5)
 
 ---
 
@@ -96,6 +112,22 @@ Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQ
 2026-11-30
 
 Source: [Directo al Paladar](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVERXaVQyaUUxb0pmV1dSakRMaHRNYUN1WDNWVzlxYkxQVFRqUGFSV3lhajF2TFJFa2xmM0JxMlgycVduZTVnSDhJNVMtY09leE1ZQVhZR3BuRHJuRTRPZkx6aWNFQkVuank5MVFLb3BjUl85cFlxT1FoOGtsZGpGcV81azhoeGFMMXBkejVVc25pWGFpSXF0OVRmbjVacV9rSzZpR1k1ajI5VUZEbzB5ODVZUUVHNGtMSE5HemR4MVlqMDItZ2xhMtIBzgFBVV95cUxOLV93dXdIaVRzY2xwelFyZzZnQ0sxWGhXSlBfSTUzdmNZTHZyc2dic3lFaXE3YWVtODJrcF95WUpoUE5tVW45akZDOWFGOHFPSkZiRzZ3M3V1Y3NYNXMxYVI2b1o2ZWU2R0FJTDBnTy1JUXM0ODhDcjF5SjlXQ0hHR2ZtaUJ6WjVaekJOdm93cGJiMTh2T2E2RTNuS21URDFXZHRqczgxZDVhOXBoOC1mTEZwQlZ2SE9BdGpKaG9mZFpsbndueTVTSWFqUVNidw?oc=5)
+
+---
+
+### [Da farmaci per il diabete a scorciatoie per dimagrire: anche in Romagna arriva la "Ozempic mania"](https://news.google.com/rss/articles/CBMilgFBVV95cUxOc1MtVGx2dTJYbXpsUEh2UEEzU3hqbFZwejZ5QXlxZ1d2YzRlMUc5Yl9KWC16Vk16N1hOcGVwN3ZMV0wyUDFlZlFzRDRYVU12NDRyem9NUXRuODZJdms0cHk4WlZkcmFCZFBQbWE3cGdKdUZFX1V5b181c18xSDdZTkNTNG1VWVJaUGtBX0xVUVF5U3JzV1E?oc=5)
+
+2026-11-30
+
+Source: [ForlìToday](https://news.google.com/rss/articles/CBMilgFBVV95cUxOc1MtVGx2dTJYbXpsUEh2UEEzU3hqbFZwejZ5QXlxZ1d2YzRlMUc5Yl9KWC16Vk16N1hOcGVwN3ZMV0wyUDFlZlFzRDRYVU12NDRyem9NUXRuODZJdms0cHk4WlZkcmFCZFBQbWE3cGdKdUZFX1V5b181c18xSDdZTkNTNG1VWVJaUGtBX0xVUVF5U3JzV1E?oc=5)
+
+---
+
+### [Ultraprocesados y metabolismo en la infancia - Consumer Eroski](https://news.google.com/rss/articles/CBMingFBVV95cUxNUlNyR2J6WVBvTTh2ZWFULW5XZGFHeThQYUNwWHVMM1dDWjltZVcySlY2WHFucW5kTnhUeGN0dHhEWUw0RlpGV3JKLVZWcW13ckdHVzExeDlUd19CaEpfVkNpckhTXzkzak1FaHFyUU9oYWpncUJtYnRWXzktM1QwOExPQjAtQTBXblRKMmJ6aVFKdDBmd2pSa2Y0RFZRZw?oc=5)
+
+2026-11-30
+
+Source: [Consumer Eroski](https://news.google.com/rss/articles/CBMingFBVV95cUxNUlNyR2J6WVBvTTh2ZWFULW5XZGFHeThQYUNwWHVMM1dDWjltZVcySlY2WHFucW5kTnhUeGN0dHhEWUw0RlpGV3JKLVZWcW13ckdHVzExeDlUd19CaEpfVkNpckhTXzkzak1FaHFyUU9oYWpncUJtYnRWXzktM1QwOExPQjAtQTBXblRKMmJ6aVFKdDBmd2pSa2Y0RFZRZw?oc=5)
 
 ---
 
@@ -403,19 +435,19 @@ Source: [Midi Libre](https://news.google.com/rss/articles/CBMikwJBVV95cUxOVWZqOV
 
 ---
 
-### [Diabetes und Luftverschmutzung: Neue Studie zeigt Zusammenhang mit schlechteren Stoffwechselwerten - idw - Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0NWI1bEp6VGVBYXVDWm50Wm9lQjMxYUtFYVBwWmJBLWNLM2hQSUVqdS15OE5kWld4TFF6X0NSSVpkX3pnS1VmT3RhUQ?oc=5)
-
-2026-11-24
-
-Source: [idw - Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0NWI1bEp6VGVBYXVDWm50Wm9lQjMxYUtFYVBwWmJBLWNLM2hQSUVqdS15OE5kWld4TFF6X0NSSVpkX3pnS1VmT3RhUQ?oc=5)
-
----
-
 ### [Diabetes und Luftverschmutzung: Neue Studie zeigt Zusammenhang mit schlechteren Stoffwechselwerten - idw – Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvRW8zWDVMLTVOU3FUaDhkdlROV0FtWlJoMWJ1c2dYLXBHeXNHZ0lsZFhFZHZWbHo4SGl5bnBTRXpqdkpYMC1ydDJGZw?oc=5)
 
 2026-11-24
 
 Source: [idw – Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvRW8zWDVMLTVOU3FUaDhkdlROV0FtWlJoMWJ1c2dYLXBHeXNHZ0lsZFhFZHZWbHo4SGl5bnBTRXpqdkpYMC1ydDJGZw?oc=5)
+
+---
+
+### [Diabetes und Luftverschmutzung: Neue Studie zeigt Zusammenhang mit schlechteren Stoffwechselwerten - idw - Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0NWI1bEp6VGVBYXVDWm50Wm9lQjMxYUtFYVBwWmJBLWNLM2hQSUVqdS15OE5kWld4TFF6X0NSSVpkX3pnS1VmT3RhUQ?oc=5)
+
+2026-11-24
+
+Source: [idw - Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0NWI1bEp6VGVBYXVDWm50Wm9lQjMxYUtFYVBwWmJBLWNLM2hQSUVqdS15OE5kWld4TFF6X0NSSVpkX3pnS1VmT3RhUQ?oc=5)
 
 ---
 
@@ -2704,22 +2736,6 @@ Source: [La Región](https://news.google.com/rss/articles/CBMikwFBVV95cUxNOWJ6dj
 2026-11-01
 
 Source: [Xataka](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPblBFand6WGQ5SlJaVmxRd2ZwMWFjTGllWWdXaEozdGRRUXE2Mm5TY0I0WGE0TnBXWkRvXzF2WUNNUm5zeFNxSFRnT0wwV0dkNFAyS05ieHg0aC1sMjVLd1RuaVFmaWdoT3dGMkRfQTJVR1o2V0pFVDkyVkstUllBMThhVDMySzh4N3Q0MjUwc0I2U1ktUUpqSnFva2V6M0pxa0xWZE5pVlRraFg2TDFTSmMtdWFOdldOSVBHS2l2M0lvNEZGbnVCbXNIcjVwTmpTV04wQlZnMmhaM0U1NWtVamk3d1Z3SVg1Y2930gHwAUFVX3lxTE9NSm1aMEU1dktYNHZmSkpnRGhPcjZMX1J0bXFwUV9tYVhTcDI0SmFPU0FGbkZkVkdCaVhWazZGSk9iam9iMHN3TTB6eVJjbnJjdm5oMkg5cWpETGdlUThFREFBT0Z6dHdzTV93bkUyOWR4UnhqQm5jYklzT1VqUGhUSG5jY010a1dPZ0ZGUUFDa0VWODBGM0M1U2dhWXpobjdZMVlWMGEzaUhlMFlScDhsNUZBQTZ1M1ZtNHl3c0Fjd0VBUXRQaER2em9KMEdKUVVpd3JjVGFJQ0lQRzF0VEFfWEFHNjREOG1lOG1UY1I5RA?oc=5)
-
----
-
-### [Diät und Sport: 27 von 50 jungen Typ-2-Diabetikern in Remission](https://news.google.com/rss/articles/CBMimgFBVV95cUxNWUQ1R0Z0RTVlZTlsTVRNTFlHbW43aTh0WF9keFhJaS1ZTG4wMDNpOF9rN2ZrRzhWTVlvVXp1R1FQODMzXy1Va0NkUEcxTmJvUTYxZGdTNlZoOWpReUZJZmFNbW02RDVPM2xkaHljZTk5dDBDRjJFX2tfckw3YXg0UnJfandxN2JfMHltb25xanJ4Y1NPZEZSbXZR?oc=5)
-
-2026-10-31
-
-Source: [Denkstrom](https://news.google.com/rss/articles/CBMimgFBVV95cUxNWUQ1R0Z0RTVlZTlsTVRNTFlHbW43aTh0WF9keFhJaS1ZTG4wMDNpOF9rN2ZrRzhWTVlvVXp1R1FQODMzXy1Va0NkUEcxTmJvUTYxZGdTNlZoOWpReUZJZmFNbW02RDVPM2xkaHljZTk5dDBDRjJFX2tfckw3YXg0UnJfandxN2JfMHltb25xanJ4Y1NPZEZSbXZR?oc=5)
-
----
-
-### [Fettleber: Jeder vierte Erwachsene in Deutschland ist betroffen](https://news.google.com/rss/articles/CBMisAFBVV95cUxQLTNBMTRGYUJ3SHd2eG9Rb3RJUzU0NkFpNXpmTW9YMnhRaXk5ZFJkZUhMTGRnZXZUa3ZTOEFGaC1nVThROFlFSFRqQmRrOHFSX2s1bkM2Ykp6Ti1tQnVHdEFuVk1XNFhvTm9wQi1nMXVzQW8ydWxGeksyd3hnRG1BOW5kNTF2d3VTaVhCZzFDem5zMUc2RHd0TF9FMjNqTlo3cVdtMmhEY1ZjOGo4eWl4LQ?oc=5)
-
-2026-10-31
-
-Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMisAFBVV95cUxQLTNBMTRGYUJ3SHd2eG9Rb3RJUzU0NkFpNXpmTW9YMnhRaXk5ZFJkZUhMTGRnZXZUa3ZTOEFGaC1nVThROFlFSFRqQmRrOHFSX2s1bkM2Ykp6Ti1tQnVHdEFuVk1XNFhvTm9wQi1nMXVzQW8ydWxGeksyd3hnRG1BOW5kNTF2d3VTaVhCZzFDem5zMUc2RHd0TF9FMjNqTlo3cVdtMmhEY1ZjOGo4eWl4LQ?oc=5)
 
 ---
 

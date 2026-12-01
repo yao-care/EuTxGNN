@@ -3,9 +3,9 @@ layout: default
 title: "Alzheimer's (alzheimer disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Alzheimer's (alzheimer disease). 71 articles, 16 related drugs."
+description: "Health news about Alzheimer's (alzheimer disease). 72 articles, 16 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
 # Alzheimer's (alzheimer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="What news is there about Alzheimer's (alzheimer disease)?">
-<strong>Alzheimer's (alzheimer disease)</strong> currently has <strong>71 news articles</strong> and 16 related drugs.
+<strong>Alzheimer's (alzheimer disease)</strong> currently has <strong>72 news articles</strong> and 16 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,7 @@ This page brings together the latest health news about “Alzheimer's” and lis
 </ul>
 </div>
 
-## Related News (71)
+## Related News (72)
 
 ### [The Alzheimer’s sign that shows up long before memory loss revealed - The Independent](https://news.google.com/rss/articles/CBMingFBVV95cUxQdHFzOGpKWmxoU0dDR2lyQThvTktWY1lBN215S3JGbWF0aWM3dTZhSWk4emNrZ1FmdXZuaEQ5cGFhQndjenRkY2U5WkQ3NEFibUFwREF5YUk0QUV6TzBUX014aW81Ymk0Q2Y4Q2p5ZDVibkM1M2ZmR0FMZ2ZCZTdIa2V6TWt6cGJVc0xPV2wwS1hUaUZvbkhYNWp0TmRxUQ?oc=5)
 
@@ -67,6 +67,14 @@ Source: [ladepeche.fr](https://news.google.com/rss/articles/CBMiogJBVV95cUxNNU9a
 2026-11-29
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMieEFVX3lxTFBzZVphbzBLa1liZE5iTWpGUlY3bGIyVDZTRWM4a01IXzQtTzdnalRPamF0QjVmc2YybTB3Q1cyTUdaY0VVTTcxWGphZ1ZaNF9KV0FZeTcwMU8xTXNoWFJJUVFNd1JkUkFfRGhyWGczOVY4LXBINlBIUdIBfkFVX3lxTFAzOHBMOFFoSE9abzh0YzNfV1RWZnFfdW40MnA5S0lmdERpQmRGdnRrSlRnQXEtZmQ0dV9pN3J2U2c4LVVGTkJOcHdycV96SmFxMmRaUzUxaExNZ0ZVY19kSFBzRjFPT085cjhJbHp2SUthQlhVeURzNmh1ZVFvdw?oc=5)
+
+---
+
+### [Scientists Discover a Speech Trait That Can Foreshadow Cognitive Decline](https://news.google.com/rss/articles/CBMiowFBVV95cUxQemgwbDg5c3hWNGFZTDBRcUlVbEJOMTBhb0dSOEcxejI3TXdYVExCMl90bG9WdXVmajlYempsUzZYaklnYUozRTJNNEF4Z3RIdmx2RENpT21kZFQtWHlOQnFsbF9hSHlUZ2MxMlZLclhrZjNuZFVmNF9uNnFCY1lJWWFCc09lcF84bnlnaTM4SlFyQU5hUVFWdG9rcUR3WEZDTkU4?oc=5)
+
+2026-11-29
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiowFBVV95cUxQemgwbDg5c3hWNGFZTDBRcUlVbEJOMTBhb0dSOEcxejI3TXdYVExCMl90bG9WdXVmajlYempsUzZYaklnYUozRTJNNEF4Z3RIdmx2RENpT21kZFQtWHlOQnFsbF9hSHlUZ2MxMlZLclhrZjNuZFVmNF9uNnFCY1lJWWFCc09lcF84bnlnaTM4SlFyQU5hUVFWdG9rcUR3WEZDTkU4?oc=5)
 
 ---
 

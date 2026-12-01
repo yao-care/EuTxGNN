@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tacrolimus. 2 predicted indications."
 permalink: /news/tacrolimus/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
 # Tacrolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="What news is there about Tacrolimus?">
-<strong>Tacrolimus</strong> currently has <strong>27 news articles</strong>, with 2 predicted indications.
+<strong>Tacrolimus</strong> currently has <strong>28 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,13 +34,29 @@ This page combines the AI-predicted indications for Tacrolimus with the latest h
 <p><a href="{{ '/drugs/tacrolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [Pantethin bremst Immunzellen bei Psoriasis - Biermann Medizin](https://news.google.com/rss/articles/CBMie0FVX3lxTE9UM01BVVRkck5MQXoxSmx2dDg1b2diWkpMZFpWMGx2ZldtaGw1Szg1NXRmcmZmUktfTjV1TWRmNE1FU3VvRWc4YU5ZV0hYS0poOVo2eUU1bDVjNk10SHFka0pCdlR6azJPMTNVcXBMV0hkREpaRXcyeTltQQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">psoriasis</span>
+
+Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMie0FVX3lxTE9UM01BVVRkck5MQXoxSmx2dDg1b2diWkpMZFpWMGx2ZldtaGw1Szg1NXRmcmZmUktfTjV1TWRmNE1FU3VvRWc4YU5ZV0hYS0poOVo2eUU1bDVjNk10SHFka0pCdlR6azJPMTNVcXBMV0hkREpaRXcyeTltQQ?oc=5)
+
+---
 
 ### [Composite Scores sind in Spondyloarthritis-Studien besser - Medical Tribune](https://news.google.com/rss/articles/CBMirwFBVV95cUxNODA3amlrY3ZvWkJsVERoVkhSSF9VakRvTWJ4TFhhZGhLUXlMWER1bE95c0RaaWIzbDMzMzJ1NkZIbXZHODR0SGxyeEdUVk1OaVdQdkFyakFWeW9BbWFrMHF1eUdTNGZ6Q0poQXg3LVRkNTZhVWdjdGhOMTZVQnJtNlFteXhwLUNlUGxRbmxiaTlPb3JJTkdrU2NoTm84TEZSSFp6RXJaRVlPR0ctbXE0?oc=5)
 
 2026-11-30 <span class="news-indication-tag">arthritis</span>
 
 Source: [Medical Tribune](https://news.google.com/rss/articles/CBMirwFBVV95cUxNODA3amlrY3ZvWkJsVERoVkhSSF9VakRvTWJ4TFhhZGhLUXlMWER1bE95c0RaaWIzbDMzMzJ1NkZIbXZHODR0SGxyeEdUVk1OaVdQdkFyakFWeW9BbWFrMHF1eUdTNGZ6Q0poQXg3LVRkNTZhVWdjdGhOMTZVQnJtNlFteXhwLUNlUGxRbmxiaTlPb3JJTkdrU2NoTm84TEZSSFp6RXJaRVlPR0ctbXE0?oc=5)
+
+---
+
+### [A single injection could help stop osteoarthritis in its tracks - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ob2lMQW1KX1R0ZzczQW11Z2s5Y0drMTBlOC1rQU9Xa2Z0X2FSY3BSU1d3TjZ3bmhBb3JMZnlNMXdFQ1RZV3ZvX3BTUlBwaGZNR0NjUURveEhISWRnbURub3ZxalNpdlF2Ul9aTU5YZw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">arthritis</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ob2lMQW1KX1R0ZzczQW11Z2s5Y0drMTBlOC1rQU9Xa2Z0X2FSY3BSU1d3TjZ3bmhBb3JMZnlNMXdFQ1RZV3ZvX3BTUlBwaGZNR0NjUURveEhISWRnbURub3ZxalNpdlF2Ul9aTU5YZw?oc=5)
 
 ---
 
@@ -241,14 +257,6 @@ Source: [Gaceta Médica](https://news.google.com/rss/articles/CBMiygFBVV95cUxOeE
 2026-11-02 <span class="news-drug-tag">Tofacitinib</span> <span class="news-indication-tag">artritis</span>
 
 Source: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaFk5TGFSVGVWUUNiU1B1SFBoVGw4UkhJbjhNY1hWYnpGQXlETGE2YjlaUnVXUE9QeGgzbmpfODhEbS1PSEYtR0RiWkNqaUpMaEh0aURENDJTZFFwRnFfQnV2ZmZReUoxRWZhOHJ3RUVXN29HbEkwSjBKNmhxNmJCWktMeFBYNF92TGQ4OHIyUmR3bkwxM0JlcjVwcEItd3F2YzBIYnE4MkRtWHMzcmRqYjZGWlprWFkxTVlCRFljb3jSAbsBQVVfeXFMTm5BT3ZtS3lac3pRN0JCRlNzdVA3YlMtSVhqTkZ5clBNSGlTTlZYWkZDblpaRlNiZ2lTeVhlZEZEbkVXUXEzaWlHb0tyZjBVY0llTGxGYXlETWtFaFQ2Mmh6b0lISTFXcXZYSmtlZXVCY3U3TzMtcmRlWjFsUGdfOFZZTVpBQXVOTVpOdzJKRzlVM2s5QXhwU3N6VzhtU2YxSGpVSkFMeDZ1NXlrNzFQMy1TZHl2UkRHN0R6cw?oc=5)
-
----
-
-### [Artritis psoriásica: más allá de la piel - Diario Sanitario](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JYzNfeDcwVUYyU0RGbFRLMWhHNEJUSGZXM3NEXzJMRlZvR2p5bUF6ckozY2M1SmpqUHhzZFlXUmlIWWZwdkpZZUczQ0FCLXRocXg0bDhhZkk5SXozTFpN?oc=5)
-
-2026-11-01 <span class="news-indication-tag">artritis</span> <span class="news-indication-tag">psoriasis</span>
-
-Source: [Diario Sanitario](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JYzNfeDcwVUYyU0RGbFRLMWhHNEJUSGZXM3NEXzJMRlZvR2p5bUF6ckozY2M1SmpqUHhzZFlXUmlIWWZwdkpZZUczQ0FCLXRocXg0bDhhZkk5SXozTFpN?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "esclerosis múltiple (multiple sclerosis) News"
+title: "MS (multiple sclerosis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about esclerosis múltiple (multiple sclerosis). 20 articles, 26 related drugs."
+description: "Health news about MS (multiple sclerosis). 21 articles, 26 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
-# esclerosis múltiple (multiple sclerosis) News
+# MS (multiple sclerosis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about esclerosis múltiple (multiple sclerosis)?">
-<strong>esclerosis múltiple (multiple sclerosis)</strong> currently has <strong>20 news articles</strong> and 26 related drugs.
+<p class="key-answer" data-question="What news is there about MS (multiple sclerosis)?">
+<strong>MS (multiple sclerosis)</strong> currently has <strong>21 news articles</strong> and 26 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “esclerosis múltiple” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “MS” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -48,7 +48,15 @@ This page brings together the latest health news about “esclerosis múltiple�
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Saarländisches Konsortium NIKOS: KI durchsucht Bakteriengene nach MS-Wirkstoffen](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzJsQ21RaXdNQTRqdmFKRTNWWVhIZ3BtTHFvOGo1S0c2N3VJLXRiSnM0ZXV1TnBnUldJSVYtLXlsbEY4RmRKcnNPdGRTektkNHdtMmJVellVR2lkanRaRUdtLXVqNjlsMS1SNFBZN0thRGtIckVaTFV2QVREZ3NsY2JrQlpqMmRROHV3UlpoV3k4ZHpjc3ZIM1pB?oc=5)
+
+2026-12-01
+
+Source: [Wissen.de](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzJsQ21RaXdNQTRqdmFKRTNWWVhIZ3BtTHFvOGo1S0c2N3VJLXRiSnM0ZXV1TnBnUldJSVYtLXlsbEY4RmRKcnNPdGRTektkNHdtMmJVellVR2lkanRaRUdtLXVqNjlsMS1SNFBZN0thRGtIckVaTFV2QVREZ3NsY2JrQlpqMmRROHV3UlpoV3k4ZHpjc3ZIM1pB?oc=5)
+
+---
 
 ### [Una variante genética se asocia a una menor progresión de la esclerosis múltiple - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZkpDclhvR0RGTm9MOE41LWkwcW1CVTdwN0hrSlk0NTlFU3dRZXJKLUZxZS1XcVBaRWpPOUdQenNIeTNOUDJlQ0tQWUhFZFpVc0hZX0pHOEdsNGRjMnJtbUVnRFBqTi1GOVlRNEVjc05RM1FNbmp6YUFQc1pOeU9Nc1RHMmxhUlEyUU5JWnYzaTBLdUV6OFdfb044aEJQZGtXVW11Z0o3dnZ2eEpGQVF2WDhIYjRiNGVKSEc3VV9NVWTSAbsBQVVfeXFMTTdnSkFDaHl1bWstWEx2QTBFbWpVWG9oM1F5X2V5MW56S3JJRnVUdF9aTzF5eUpGcFdqamx5QVJKaEFRT3NSdEFONVZ1LTlvbTA2bm95bkVxd3pNYkhrcmxGRXJ4eElhc2dRMTk3U2VFWndWTVRZSDY0S05wNVRabmVPRk8zQVcxV0M2MGVpVE8teWMxRVJPd2ZPNHV5ZDR1UHc5SXNtOFB1akZKa01TOTdTN2xLS1M4TnhCcw?oc=5)
 

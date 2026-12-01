@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Telmisartan. 9 predicted indications."
 permalink: /news/telmisartan/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
 # Telmisartan News
@@ -43,9 +43,41 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 
 ## Related News (239)
 
+### [Können bestimmte Vitamine vor einem Schlaganfall schützen? - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMivAFBVV95cUxOY0RBZEJHSkNEdHhtekZ2OXpMQnpZdlp2amJQbFJ4NUU0QjBjVnVUVGkzTFNZZ1lPdDRNRmphN0pjcU81QzE5NlpKc3BCZ01QdUd3Y2t5eVVkNTlGcXkxbjRMeVNkVkZfNV91VmlGTHRTc1RVWTJJbVJ2TktHbnRBMXJCdGJBVVV3NG5WcGx4OFVFeDZjdE1ZQXJ3MU9OenVhWGQwWnE2MWk0NENaTXNIbXRjY25CT1VlSkhVeQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">Schlaganfall</span>
+
+Source: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMivAFBVV95cUxOY0RBZEJHSkNEdHhtekZ2OXpMQnpZdlp2amJQbFJ4NUU0QjBjVnVUVGkzTFNZZ1lPdDRNRmphN0pjcU81QzE5NlpKc3BCZ01QdUd3Y2t5eVVkNTlGcXkxbjRMeVNkVkZfNV91VmlGTHRTc1RVWTJJbVJ2TktHbnRBMXJCdGJBVVV3NG5WcGx4OFVFeDZjdE1ZQXJ3MU9OenVhWGQwWnE2MWk0NENaTXNIbXRjY25CT1VlSkhVeQ?oc=5)
+
+---
+
+### [Urgent warning issued to anyone taking common blood pressure medications - Daily Express](https://news.google.com/rss/articles/CBMikAFBVV95cUxOZHozcGxldlpxaHo3OVRLdkZDalNyRnNreThCdXVqc2d6Q05va3RNU1A1Mnd3ZmFTVTdUZTdUai1hOFNBYzRpWGVkZGxaVmFJV2VEWEkydEFCOTRlckpKLTBEU0J3T2xGa1RGN1RfRnQ0Z2FzVDB0VThlZ0dMTElNN0x5OHR0MHdOMElJMFdsR03SAZYBQVVfeXFMTlM0cXNpZGMwUTRMcDFjZks5LU83b3JiVU5CYTdJblg1UHVDdmxJV3dIRWVRZm1pSWE2SVI0QVBnSnhwQ2txQWNjZ3pud0RFUW9jeWt1MU1IVFpuWlZ5RkFBT2VvVTFjVVlZVG52RGF3clVnOVNEU3p4aGJ6OWktcXAxNl9tV2tELWZYSFV6dHhVckhFRzR3?oc=5)
+
+2026-11-30 <span class="news-indication-tag">hypertension</span>
+
+Source: [Daily Express](https://news.google.com/rss/articles/CBMikAFBVV95cUxOZHozcGxldlpxaHo3OVRLdkZDalNyRnNreThCdXVqc2d6Q05va3RNU1A1Mnd3ZmFTVTdUZTdUai1hOFNBYzRpWGVkZGxaVmFJV2VEWEkydEFCOTRlckpKLTBEU0J3T2xGa1RGN1RfRnQ0Z2FzVDB0VThlZ0dMTElNN0x5OHR0MHdOMElJMFdsR03SAZYBQVVfeXFMTlM0cXNpZGMwUTRMcDFjZks5LU83b3JiVU5CYTdJblg1UHVDdmxJV3dIRWVRZm1pSWE2SVI0QVBnSnhwQ2txQWNjZ3pud0RFUW9jeWt1MU1IVFpuWlZ5RkFBT2VvVTFjVVlZVG52RGF3clVnOVNEU3p4aGJ6OWktcXAxNl9tV2tELWZYSFV6dHhVckhFRzR3?oc=5)
+
+---
+
+### [Schlaganfall: Grenzen der endovaskulären Thrombektomie getestet](https://news.google.com/rss/articles/CBMiywFBVV95cUxNMldxUzNsZVo5OURNbFhydHV2QksxbWVEODF6cGJoTFFsYXNoc0hKVnBGRFNoTldkbllDX0JMLU1pU2VkWDFaV1pid3RZdTlJd3JRSTFqMk10dHVPVER6dmc4cEV3YlJUUi1fRktvOHl5R0ZMeVhmd1g4Y1FKaS05el90dDdnR0huMWNLNTNzREtKZ1JWVGZ5cU1XVl9OMDlrMFp4bXgybDNNaXlRWk12RlVZeV9nM0FTQ09vRjY2SnRKcnE5ZUxsYnd3MA?oc=5)
+
+2026-11-30 <span class="news-indication-tag">Schlaganfall</span>
+
+Source: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMiywFBVV95cUxNMldxUzNsZVo5OURNbFhydHV2QksxbWVEODF6cGJoTFFsYXNoc0hKVnBGRFNoTldkbllDX0JMLU1pU2VkWDFaV1pid3RZdTlJd3JRSTFqMk10dHVPVER6dmc4cEV3YlJUUi1fRktvOHl5R0ZMeVhmd1g4Y1FKaS05el90dDdnR0huMWNLNTNzREtKZ1JWVGZ5cU1XVl9OMDlrMFp4bXgybDNNaXlRWk12RlVZeV9nM0FTQ09vRjY2SnRKcnE5ZUxsYnd3MA?oc=5)
+
+---
+
+### [Extreme sleep loss and stroke risk: Unpaid carers share their struggles](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rS1J0bXlNWlp0YklrSF9TTnZMMFloZ3FxU1lQVjF0YUh0NHlVNmhlOEpZM1pWV2NlSThOd0FXbUMtQXQxN2lqakJvX2ttU195ZmRtYkVvb1pPR1lUVEE?oc=5)
+
+2026-11-30 <span class="news-indication-tag">stroke</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rS1J0bXlNWlp0YklrSF9TTnZMMFloZ3FxU1lQVjF0YUh0NHlVNmhlOEpZM1pWV2NlSThOd0FXbUMtQXQxN2lqakJvX2ttU195ZmRtYkVvb1pPR1lUVEE?oc=5)
+
+---
+
 ### [The number of cups of tea you should drink each day to boost your heart, bones and brain - The Telegraph](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjBVZTBqSC1VY1JVSlJpT1Jkenk2czdRdmxBMHN1S1kwT0E4Z2JTazRtSEVwWGZlNE9VOWZXR2k2cmcwc08xTzMyUTU2ODdLQ19ac3VYQjlXa2psUTVGSGV3WThBNFJnc1ozUktTcUhGSHNvSi1vQ0dWUVBBVy15b3M1X1hQYWhRbFl1N2lJcHZLWlNiTGJjYkp5RjN1WXRKVS1mOHBGVkg?oc=5)
 
-2026-11-30 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">stroke</span>
+2026-11-30 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">heart disease</span>
 
 Source: [The Telegraph](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjBVZTBqSC1VY1JVSlJpT1Jkenk2czdRdmxBMHN1S1kwT0E4Z2JTazRtSEVwWGZlNE9VOWZXR2k2cmcwc08xTzMyUTU2ODdLQ19ac3VYQjlXa2psUTVGSGV3WThBNFJnc1ozUktTcUhGSHNvSi1vQ0dWUVBBVy15b3M1X1hQYWhRbFl1N2lJcHZLWlNiTGJjYkp5RjN1WXRKVS1mOHBGVkg?oc=5)
 
@@ -1920,38 +1952,6 @@ Source: [Hamburger Abendblatt](https://news.google.com/rss/articles/CBMisAFBVV95
 2026-11-01 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">ictus</span>
 
 Source: [L'Eco di Bergamo](https://news.google.com/rss/articles/CBMizAFBVV95cUxQVlFZNVppUWZtT01DWmE5ajN2ZEFoNUxERDNVZXZTQklLTWFtdkhaQXVoWkZIbzVOeTBTVHJoQnJJY3FDeEczQWNDVmZaOXJvcy11RnVPZ2FZZHJ5SU1HSG1XdzJ3eHhiT3NkNkxjYmc1azFaRzBzMDhvTmN0aVJJYWR0dmNGRXgxZHBJa21vakhHZzNoRllnOFdtVWQ4WFEtblhOYUhDcnRrZV82cHRRdGp2Z29PWE1RMElVQ1pEZk5KMTd5ZnJTcllhZFI?oc=5)
-
----
-
-### [Herpes zoster: Erhöhtes Schlaganfallrisiko nach Virusreaktivierung - Gelbe Liste](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjU3OF9RRlF4MkZ2MGRabk1UZXM2ZDB2XzBsWmkwUkdjbTV6NTJBNVI3T1FoQ3dod2FsalNOb0pxZnlsUHhYajNUdWxFRkdnMHEyYlNaRmdZQTN5RnFSM3RSRVlwTlpWaHppRjFPMHBjWFNGeFlCc1FKeVEzS0RfendFeF91RVdmT2l1cExaWHU0NTdpU0g2R1IzWEZORzA?oc=5)
-
-2026-11-01 <span class="news-indication-tag">Schlaganfall</span>
-
-Source: [Gelbe Liste](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjU3OF9RRlF4MkZ2MGRabk1UZXM2ZDB2XzBsWmkwUkdjbTV6NTJBNVI3T1FoQ3dod2FsalNOb0pxZnlsUHhYajNUdWxFRkdnMHEyYlNaRmdZQTN5RnFSM3RSRVlwTlpWaHppRjFPMHBjWFNGeFlCc1FKeVEzS0RfendFeF91RVdmT2l1cExaWHU0NTdpU0g2R1IzWEZORzA?oc=5)
-
----
-
-### [Three ways to keep your heart healthy and cut the risk of cardiovascular disease - The Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZzh2ZDlCN254SkVWTUt1SzJ4eURET3Y0Sm1XNVd5c1ItUGFkZWpHUkpUT1RtU3RlU3RrNUdJZDh5MEJTaC1RREF1MFl6cE94OWtQdWt2Rks4eUgtVWhFWHUwUTRhOEdmZ29jMUMxcGcyR1Y2bVBVc3BSbUVuM283YWoxVVM5dkpZYnZTRnFLanpwQ2FIXzA0?oc=5)
-
-2026-10-31 <span class="news-indication-tag">heart disease</span>
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZzh2ZDlCN254SkVWTUt1SzJ4eURET3Y0Sm1XNVd5c1ItUGFkZWpHUkpUT1RtU3RlU3RrNUdJZDh5MEJTaC1RREF1MFl6cE94OWtQdWt2Rks4eUgtVWhFWHUwUTRhOEdmZ29jMUMxcGcyR1Y2bVBVc3BSbUVuM283YWoxVVM5dkpZYnZTRnFLanpwQ2FIXzA0?oc=5)
-
----
-
-### [Vietnam senkt Salz: neue Leitlinie für Herzgesundheit und Nährwertkennzeichnung - it boltwise](https://news.google.com/rss/articles/CBMisgFBVV95cUxPS01waEdPZU9jMGdyM1VpQk1EVlppMFZ1TUxSeHBRaVNFczJla3p3SFlQVU0zUVZUTUVZalJ4NVVXNy1OTG93ZGxxZXQxX2phUUJBeGR0QWNOS29ubmRxR3MyanNCV1hjcGRWUnVVTGQzLUR0bm01YmVVVy1KRmtUcl9ubWxfelc5ZGFWUFcwclhIVnZiYVFEbmFsdUVfN0V0Y2ZONW5KZm5NNGtkS2RRS2h3?oc=5)
-
-2026-10-31 <span class="news-indication-tag">Schlaganfall</span>
-
-Source: [it boltwise](https://news.google.com/rss/articles/CBMisgFBVV95cUxPS01waEdPZU9jMGdyM1VpQk1EVlppMFZ1TUxSeHBRaVNFczJla3p3SFlQVU0zUVZUTUVZalJ4NVVXNy1OTG93ZGxxZXQxX2phUUJBeGR0QWNOS29ubmRxR3MyanNCV1hjcGRWUnVVTGQzLUR0bm01YmVVVy1KRmtUcl9ubWxfelc5ZGFWUFcwclhIVnZiYVFEbmFsdUVfN0V0Y2ZONW5KZm5NNGtkS2RRS2h3?oc=5)
-
----
-
-### [« Deux AVC à 28 ans, ça n’était pas du tout dans mon bingo de l’année 2026 » - TÉMOIGNAGE - Le HuffPost](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWmpoZ1NFMmJfVmNsR0NpVk9tU1hYdHFzUUlTQUdSeGZsTEtxU3BUUEw4NHpvRXExdXBhNHlWaENoOGMtNFlnYmdSdU5naG1UMFJXRzRpRnRiYWxLcEc4QjkzeFZNdW1VbzRNdTVhR1RibllTbFRERjJ3M21xLTNzaFNhZlFzS2lDcUttNG40M042Z2h5NkVZOU9lQmplNjZ6TzdMLVE5RkgyU2hvaTB3MTU3YXBUMEtyVF9YU015Wk5NdEFueDRnTXZ4dkMwOUZKMU9n?oc=5)
-
-2026-10-31 <span class="news-indication-tag">AVC</span>
-
-Source: [Le HuffPost](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWmpoZ1NFMmJfVmNsR0NpVk9tU1hYdHFzUUlTQUdSeGZsTEtxU3BUUEw4NHpvRXExdXBhNHlWaENoOGMtNFlnYmdSdU5naG1UMFJXRzRpRnRiYWxLcEc4QjkzeFZNdW1VbzRNdTVhR1RibllTbFRERjJ3M21xLTNzaFNhZlFzS2lDcUttNG40M042Z2h5NkVZOU9lQmplNjZ6TzdMLVE5RkgyU2hvaTB3MTU3YXBUMEtyVF9YU015Wk5NdEFueDRnTXZ4dkMwOUZKMU9n?oc=5)
 
 ---
 

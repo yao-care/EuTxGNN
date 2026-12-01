@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Olanzapine. 2 predicted indications."
 permalink: /news/olanzapine/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
 # Olanzapine News
@@ -36,11 +36,27 @@ This page combines the AI-predicted indications for Olanzapine with the latest h
 
 ## Related News (67)
 
+### [Relacionan un fármaco contra el VIH con cambios en la microbiota intestinal y la depresión](https://news.google.com/rss/articles/CBMitAFBVV95cUxOWFNrcXdtYmNJOXIwRmJmNTZpVXBRZDUyTEZiTXpwbU05V0diN2NLcDJJam1rUTl1ZVl2X3VIOVY0dHg5NVVGb1RyMFlKVzNsQ3BkcHFEWjRGVnNfSlBsSWRrRXRPT2dSWjdZb0U5aGd6VEUyeHhWV05pNzJleGRQSGs2a3p3cklSc1VIdTFzRnVDS3QwOEFIRHNwZG1SRm9uS2x2S1h0Y2hLNVFiS2lqUmxoR3Y?oc=5)
+
+2026-11-30 <span class="news-drug-tag">Efavirenz</span> <span class="news-indication-tag">depresión</span>
+
+Source: [Novaciencia](https://news.google.com/rss/articles/CBMitAFBVV95cUxOWFNrcXdtYmNJOXIwRmJmNTZpVXBRZDUyTEZiTXpwbU05V0diN2NLcDJJam1rUTl1ZVl2X3VIOVY0dHg5NVVGb1RyMFlKVzNsQ3BkcHFEWjRGVnNfSlBsSWRrRXRPT2dSWjdZb0U5aGd6VEUyeHhWV05pNzJleGRQSGs2a3p3cklSc1VIdTFzRnVDS3QwOEFIRHNwZG1SRm9uS2x2S1h0Y2hLNVFiS2lqUmxoR3Y?oc=5)
+
+---
+
 ### [La exposición al frío podría ayudar a aliviar los síntomas de la depresión como complemento a los antidepresivos - Science Media Centre España](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNDRwdFI0UHhXMnFaS0loWFZvT05zTDQ4VVd3YTVlWi01OG1pcS14R0dxSUFkU29NTXRIYkdQRHNMX3VET05VN2QzcjVHT1VYZzRUQ2M5Mkg2cTFDMWtQY2dQSVZWZ1FFZklvRUl5bG1Id1hXcnRlbmQ1WlRHZ2FZbHlkby10Q2U2UFQxX0F3dGJ0VFJGbzJ4UXJkUE9fRDZfYTdpeDhiMEdNU1R2MkZFV21NNVZqUTQxSFFiRHpZYTlKdnMzME5Xbw?oc=5)
 
 2026-11-30 <span class="news-indication-tag">depresión</span>
 
 Source: [Science Media Centre España](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNDRwdFI0UHhXMnFaS0loWFZvT05zTDQ4VVd3YTVlWi01OG1pcS14R0dxSUFkU29NTXRIYkdQRHNMX3VET05VN2QzcjVHT1VYZzRUQ2M5Mkg2cTFDMWtQY2dQSVZWZ1FFZklvRUl5bG1Id1hXcnRlbmQ1WlRHZ2FZbHlkby10Q2U2UFQxX0F3dGJ0VFJGbzJ4UXJkUE9fRDZfYTdpeDhiMEdNU1R2MkZFV21NNVZqUTQxSFFiRHpZYTlKdnMzME5Xbw?oc=5)
+
+---
+
+### [Multi-ancestry genome-wide association study of adolescent-onset depression](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHdTktd2MxdEdNejdXY1RZSGdjWTNSMzBKYVhKNmxRVGdHM3ltcE1Ba3hUV1Y4RnJQcDNjZ0pyZnFnWkg2dmpKZ3NibVVKNmJyMUlQVi00YU1nbWdWVkFV?oc=5)
+
+2026-11-30 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">depression</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHdTktd2MxdEdNejdXY1RZSGdjWTNSMzBKYVhKNmxRVGdHM3ltcE1Ba3hUV1Y4RnJQcDNjZ0pyZnFnWkg2dmpKZ3NibVVKNmJyMUlQVi00YU1nbWdWVkFV?oc=5)
 
 ---
 
@@ -97,14 +113,6 @@ Source: [franceinfo](https://news.google.com/rss/articles/CBMirgJBVV95cUxPVXFxUV
 2026-11-26 <span class="news-indication-tag">depression</span>
 
 Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUjNMeGxFdlozSUFUV2dPdE9YMU8xcm5qakVXY2ExT091OWJlb3ppRDIwSWJVNVlldUJZejhCRlRrQUxmYU5UTGtWOXQ4RElid0U5VHN5TXk3QWoxZWwwUmxGNF9SRV9nWXpjYkNmb2FTZU5qQ29YRVpEcWdWcEM2dnhNUGl2MFVCY1dfNXFXeDFWdVA2MGZjUzk3YlRGTTlPc1RoZjJScHR1eEhHbnNYa2tuQjlXMG9m?oc=5)
-
----
-
-### [Alzheimer, scoperto collegamento tra ipotalamo e sintomi precoci - Federazione Nazionale degli Ordini dei Biologi](https://news.google.com/rss/articles/CBMimwFBVV95cUxNYlhaVmR1NUk0WVVoQzBtUnR1SGJadEpLZTlqWTNzLW1LaGVGMGlPX1VuOFV1LWZUUHc0NUhJUUpqTEtWR2hwcDJjQzd2MHBFaGNONzlCQzdsUzNUNGxpRFRkaDJDVGVicVdmVGVCN0pUZC0zWkt2NE1CMVhwaEZ1bDRjay0wOTEyM1hWWjZlbTlCbjVMLUVZZk1idw?oc=5)
-
-2026-11-26 <span class="news-indication-tag">depression</span>
-
-Source: [Federazione Nazionale degli Ordini dei Biologi](https://news.google.com/rss/articles/CBMimwFBVV95cUxNYlhaVmR1NUk0WVVoQzBtUnR1SGJadEpLZTlqWTNzLW1LaGVGMGlPX1VuOFV1LWZUUHc0NUhJUUpqTEtWR2hwcDJjQzd2MHBFaGNONzlCQzdsUzNUNGxpRFRkaDJDVGVicVdmVGVCN0pUZC0zWkt2NE1CMVhwaEZ1bDRjay0wOTEyM1hWWjZlbTlCbjVMLUVZZk1idw?oc=5)
 
 ---
 
@@ -561,14 +569,6 @@ Source: [smart up news](https://news.google.com/rss/articles/CBMitAFBVV95cUxQT2F
 2026-11-01 <span class="news-indication-tag">depresión</span>
 
 Source: [Redacción médica](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZE9mYlZSbmNMbEVlMVZjY0xYMllWSmtyWGsyVjlXWGZrRzB5S2hOb1ZkTGNrd2gxbTJJMEU3QXlGTHJGVmxGd0J4WnFrLUFrOHVwU2E2bTlmWl9wZlJSMFBMWW5SU0RsZ2VMZmZrc1VQcnRWN1BydTc3T1RRbTZmR0RLbnE5YmtaYUVpMzltbGYxSGpXbUFLbVlOLUlOTnpoRkpVdGJpamllUUdPVUdWOWp6UmRibXpZUnY0SjNYd201X3VtbkthSlVHX1Y3b1MwWWd6b2lnY01HRHh4XzBCRFJWNGphRVZqcW440gHwAUFVX3lxTFBsZi03STVFZ2g3bkZyQ3FMc0ptcGswS1ZFanNiUFBoc19JTFgxakVhS3RCX1luMlBiY0RBa1RILUpmdlpBNHhCR3RnWkRSLTI2LXYzX0FMYjV4aGFCR2dYQmdtRW9kRmVGYzdXTGtpVFlNMDVkRGNmVHpWZXhTc2g0MHF5Z3NpM0RLS2RBSHFZeGtTbllWRHR6VVU5cklFU3ZJdV9rR0x5M0RSVTBvN0FpdVVFdWhkQ3pJdWVjekVwR1E3am5XU0gyVlhKdUwtQk1VSXU1WklBWnhTQnRfSkxIVEY2bTkwQVlZZWJiS3p2QQ?oc=5)
-
----
-
-### [Smartwatch-Warnungen: Über 90 Prozent Genauigkeit ersetzen keine Diagnose](https://news.google.com/rss/articles/CBMivwFBVV95cUxPcEVuN2ozR3hiUlFpTkVjMmRwanQxSk5iNGp4V2NQU2gyN2N5UTViejVsV3BTZkkzeWlObU9PcVlfeXZJUTVyQS0tanFoUFZmclhEdmZpQnlhUmhnX0dJVXZfX1hMVE9hbW5qaHlTZlpPVDJqbjJ5eE9HYVY3dTVDamJDalprUy14TEtnNllTcTQxWklYaGJYLVY0eFptOGRycjg2Z2FrblNHYjBwQnFlMlppSGlmTUlZMzhoQl9ZZw?oc=5)
-
-2026-10-31 <span class="news-indication-tag">Vorhofflimmern</span>
-
-Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMivwFBVV95cUxPcEVuN2ozR3hiUlFpTkVjMmRwanQxSk5iNGp4V2NQU2gyN2N5UTViejVsV3BTZkkzeWlObU9PcVlfeXZJUTVyQS0tanFoUFZmclhEdmZpQnlhUmhnX0dJVXZfX1hMVE9hbW5qaHlTZlpPVDJqbjJ5eE9HYVY3dTVDamJDalprUy14TEtnNllTcTQxWklYaGJYLVY0eFptOGRycjg2Z2FrblNHYjBwQnFlMlppSGlmTUlZMzhoQl9ZZw?oc=5)
 
 ---
 

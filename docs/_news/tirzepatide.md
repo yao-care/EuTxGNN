@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tirzepatide. 0 predicted indications."
 permalink: /news/tirzepatide/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
 # Tirzepatide News
@@ -37,6 +37,14 @@ This page combines the AI-predicted indications for Tirzepatide with the latest 
 2026-11-30 <span class="news-indication-tag">arthritis</span>
 
 Source: [Medical Tribune](https://news.google.com/rss/articles/CBMirwFBVV95cUxNODA3amlrY3ZvWkJsVERoVkhSSF9VakRvTWJ4TFhhZGhLUXlMWER1bE95c0RaaWIzbDMzMzJ1NkZIbXZHODR0SGxyeEdUVk1OaVdQdkFyakFWeW9BbWFrMHF1eUdTNGZ6Q0poQXg3LVRkNTZhVWdjdGhOMTZVQnJtNlFteXhwLUNlUGxRbmxiaTlPb3JJTkdrU2NoTm84TEZSSFp6RXJaRVlPR0ctbXE0?oc=5)
+
+---
+
+### [A single injection could help stop osteoarthritis in its tracks - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ob2lMQW1KX1R0ZzczQW11Z2s5Y0drMTBlOC1rQU9Xa2Z0X2FSY3BSU1d3TjZ3bmhBb3JMZnlNMXdFQ1RZV3ZvX3BTUlBwaGZNR0NjUURveEhISWRnbURub3ZxalNpdlF2Ul9aTU5YZw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">arthritis</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ob2lMQW1KX1R0ZzczQW11Z2s5Y0drMTBlOC1rQU9Xa2Z0X2FSY3BSU1d3TjZ3bmhBb3JMZnlNMXdFQ1RZV3ZvX3BTUlBwaGZNR0NjUURveEhISWRnbURub3ZxalNpdlF2Ul9aTU5YZw?oc=5)
 
 ---
 
@@ -413,14 +421,6 @@ Source: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaFk5TG
 2026-11-02 <span class="news-drug-tag">Tirzepatide</span>
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMidkFVX3lxTE1CMkwxYlZYQkEyWUNMQ2JtaEZXSk5KbENGMkJlY3phUzB5RkZOZUhzcllvOUppeEhJMlp6V2hiR2dBTHVCMFJZcnZ4WllkY2pQTVpNMTUtT0ItQkdmUE4xTm9IRUw2WnhPX2dNS01tWVRxSHFKVXc?oc=5)
-
----
-
-### [Artritis psoriásica: más allá de la piel - Diario Sanitario](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JYzNfeDcwVUYyU0RGbFRLMWhHNEJUSGZXM3NEXzJMRlZvR2p5bUF6ckozY2M1SmpqUHhzZFlXUmlIWWZwdkpZZUczQ0FCLXRocXg0bDhhZkk5SXozTFpN?oc=5)
-
-2026-11-01 <span class="news-indication-tag">artritis</span> <span class="news-indication-tag">psoriasis</span>
-
-Source: [Diario Sanitario](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JYzNfeDcwVUYyU0RGbFRLMWhHNEJUSGZXM3NEXzJMRlZvR2p5bUF6ckozY2M1SmpqUHhzZFlXUmlIWWZwdkpZZUczQ0FCLXRocXg0bDhhZkk5SXozTFpN?oc=5)
 
 ---
 

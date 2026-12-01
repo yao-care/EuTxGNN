@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Opicapone. 0 predicted indications."
 permalink: /news/opicapone/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
 # Opicapone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="What news is there about Opicapone?">
-<strong>Opicapone</strong> currently has <strong>81 news articles</strong>, with 0 predicted indications.
+<strong>Opicapone</strong> currently has <strong>82 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Opicapone with the latest he
 <p><a href="{{ '/drugs/opicapone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (81)
+## Related News (82)
 
 ### [The Alzheimer’s sign that shows up long before memory loss revealed - The Independent](https://news.google.com/rss/articles/CBMingFBVV95cUxQdHFzOGpKWmxoU0dDR2lyQThvTktWY1lBN215S3JGbWF0aWM3dTZhSWk4emNrZ1FmdXZuaEQ5cGFhQndjenRkY2U5WkQ3NEFibUFwREF5YUk0QUV6TzBUX014aW81Ymk0Q2Y4Q2p5ZDVibkM1M2ZmR0FMZ2ZCZTdIa2V6TWt6cGJVc0xPV2wwS1hUaUZvbkhYNWp0TmRxUQ?oc=5)
 
@@ -53,6 +53,14 @@ Source: [ladepeche.fr](https://news.google.com/rss/articles/CBMiogJBVV95cUxNNU9a
 2026-11-29 <span class="news-indication-tag">dementia</span>
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMieEFVX3lxTFBzZVphbzBLa1liZE5iTWpGUlY3bGIyVDZTRWM4a01IXzQtTzdnalRPamF0QjVmc2YybTB3Q1cyTUdaY0VVTTcxWGphZ1ZaNF9KV0FZeTcwMU8xTXNoWFJJUVFNd1JkUkFfRGhyWGczOVY4LXBINlBIUdIBfkFVX3lxTFAzOHBMOFFoSE9abzh0YzNfV1RWZnFfdW40MnA5S0lmdERpQmRGdnRrSlRnQXEtZmQ0dV9pN3J2U2c4LVVGTkJOcHdycV96SmFxMmRaUzUxaExNZ0ZVY19kSFBzRjFPT085cjhJbHp2SUthQlhVeURzNmh1ZVFvdw?oc=5)
+
+---
+
+### [Scientists Discover a Speech Trait That Can Foreshadow Cognitive Decline](https://news.google.com/rss/articles/CBMiowFBVV95cUxQemgwbDg5c3hWNGFZTDBRcUlVbEJOMTBhb0dSOEcxejI3TXdYVExCMl90bG9WdXVmajlYempsUzZYaklnYUozRTJNNEF4Z3RIdmx2RENpT21kZFQtWHlOQnFsbF9hSHlUZ2MxMlZLclhrZjNuZFVmNF9uNnFCY1lJWWFCc09lcF84bnlnaTM4SlFyQU5hUVFWdG9rcUR3WEZDTkU4?oc=5)
+
+2026-11-29 <span class="news-indication-tag">dementia</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiowFBVV95cUxQemgwbDg5c3hWNGFZTDBRcUlVbEJOMTBhb0dSOEcxejI3TXdYVExCMl90bG9WdXVmajlYempsUzZYaklnYUozRTJNNEF4Z3RIdmx2RENpT21kZFQtWHlOQnFsbF9hSHlUZ2MxMlZLclhrZjNuZFVmNF9uNnFCY1lJWWFCc09lcF84bnlnaTM4SlFyQU5hUVFWdG9rcUR3WEZDTkU4?oc=5)
 
 ---
 

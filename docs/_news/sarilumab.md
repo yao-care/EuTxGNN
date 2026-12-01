@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Sarilumab. 0 predicted indications."
 permalink: /news/sarilumab/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
 # Sarilumab News
@@ -32,11 +32,27 @@ This page combines the AI-predicted indications for Sarilumab with the latest he
 
 ## Related News (73)
 
+### [Darmgesundheit: Warum bestimmte Lebensmittel schon in der Jugend schädlich sind](https://news.google.com/rss/articles/CBMioAFBVV95cUxQM2tsNFVfN3pkSkhxVjFhQnZfbEZFbF9GRkd2c1dnMnFjdXNXQjBsYTBzODNSaExKZUw4Vi1WQXBDMXNIamplQ2NWcUVEeVIwNjh2NFZEZzVYdUJZc0gyMk1TWVFkbENXbGk1VndMdWplelFqVjhsWWxjVE1JYW9xa1pjVXpVcVJVMDdfQU1XVVQ4SC1vRkxmQ0x5VWh1T3Ju?oc=5)
+
+2026-12-01 <span class="news-indication-tag">Morbus Crohn</span>
+
+Source: [WEB.DE](https://news.google.com/rss/articles/CBMioAFBVV95cUxQM2tsNFVfN3pkSkhxVjFhQnZfbEZFbF9GRkd2c1dnMnFjdXNXQjBsYTBzODNSaExKZUw4Vi1WQXBDMXNIamplQ2NWcUVEeVIwNjh2NFZEZzVYdUJZc0gyMk1TWVFkbENXbGk1VndMdWplelFqVjhsWWxjVE1JYW9xa1pjVXpVcVJVMDdfQU1XVVQ4SC1vRkxmQ0x5VWh1T3Ju?oc=5)
+
+---
+
 ### [Composite Scores sind in Spondyloarthritis-Studien besser - Medical Tribune](https://news.google.com/rss/articles/CBMirwFBVV95cUxNODA3amlrY3ZvWkJsVERoVkhSSF9VakRvTWJ4TFhhZGhLUXlMWER1bE95c0RaaWIzbDMzMzJ1NkZIbXZHODR0SGxyeEdUVk1OaVdQdkFyakFWeW9BbWFrMHF1eUdTNGZ6Q0poQXg3LVRkNTZhVWdjdGhOMTZVQnJtNlFteXhwLUNlUGxRbmxiaTlPb3JJTkdrU2NoTm84TEZSSFp6RXJaRVlPR0ctbXE0?oc=5)
 
 2026-11-30 <span class="news-indication-tag">arthritis</span>
 
 Source: [Medical Tribune](https://news.google.com/rss/articles/CBMirwFBVV95cUxNODA3amlrY3ZvWkJsVERoVkhSSF9VakRvTWJ4TFhhZGhLUXlMWER1bE95c0RaaWIzbDMzMzJ1NkZIbXZHODR0SGxyeEdUVk1OaVdQdkFyakFWeW9BbWFrMHF1eUdTNGZ6Q0poQXg3LVRkNTZhVWdjdGhOMTZVQnJtNlFteXhwLUNlUGxRbmxiaTlPb3JJTkdrU2NoTm84TEZSSFp6RXJaRVlPR0ctbXE0?oc=5)
+
+---
+
+### [A single injection could help stop osteoarthritis in its tracks - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ob2lMQW1KX1R0ZzczQW11Z2s5Y0drMTBlOC1rQU9Xa2Z0X2FSY3BSU1d3TjZ3bmhBb3JMZnlNMXdFQ1RZV3ZvX3BTUlBwaGZNR0NjUURveEhISWRnbURub3ZxalNpdlF2Ul9aTU5YZw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">arthritis</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ob2lMQW1KX1R0ZzczQW11Z2s5Y0drMTBlOC1rQU9Xa2Z0X2FSY3BSU1d3TjZ3bmhBb3JMZnlNMXdFQ1RZV3ZvX3BTUlBwaGZNR0NjUURveEhISWRnbURub3ZxalNpdlF2Ul9aTU5YZw?oc=5)
 
 ---
 
@@ -69,14 +85,6 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMiowJBVV95cUxPSksy
 2026-11-29 <span class="news-indication-tag">Morbus Crohn</span>
 
 Source: [T-Online](https://news.google.com/rss/articles/CBMizAFBVV95cUxQZUlhZk15SnFLX3RvWV9Qb0JaVHdUX3REUVV0VEpVUGUwNmFxTnNDajhLOUdLbG9NUU5DYmZDRlMtRG42Rnh5ZS01N1Ztc010aFl3VER6ZUFjRnpYVzV4UHZuMGlrNVM2OU9NODJfdmltNndCcjg0akFNUHdFelp3UjlZbFUtNTQ0Rlhla3FDSFVCVENpODczSndrOEg4S0VJbE9JVk5uMVR6SmNEMm9IX3prVldJRVJneVJrV3dYajV5eDI1U1hzNjUtVVU?oc=5)
-
----
-
-### [Popular Teenage Snacks Linked to 32% Higher Risk of Chronic Bowel Disease Later in Life](https://news.google.com/rss/articles/CBMisgFBVV95cUxOSzA4SUpYajlRRFR1R3BtVmhEWkhXalkxdTdVSnp2c09XVHl0M3Z1bndORHVYQzVwckNONlZpQk9jajk4Y3hWMWd1b2pRNmlva3Y0UVVCQTJjOWY3S05IMDZxS0lpY1JYTE5UNWNUNi10Mnd2a2FHUGtEZUF3bVpSS3RPRUtBUTNxcjF3dWVXR1pPQkVpSGFFVWtUV2poUVF0MEtrRnpRZ3l1RC1SSmM5Ni1R?oc=5)
-
-2026-11-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Crohn's disease</span>
-
-Source: [SciTechDaily](https://news.google.com/rss/articles/CBMisgFBVV95cUxOSzA4SUpYajlRRFR1R3BtVmhEWkhXalkxdTdVSnp2c09XVHl0M3Z1bndORHVYQzVwckNONlZpQk9jajk4Y3hWMWd1b2pRNmlva3Y0UVVCQTJjOWY3S05IMDZxS0lpY1JYTE5UNWNUNi10Mnd2a2FHUGtEZUF3bVpSS3RPRUtBUTNxcjF3dWVXR1pPQkVpSGFFVWtUV2poUVF0MEtrRnpRZ3l1RC1SSmM5Ni1R?oc=5)
 
 ---
 
@@ -605,14 +613,6 @@ Source: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaFk5TG
 2026-11-01 <span class="news-indication-tag">Morbus Crohn</span>
 
 Source: [it boltwise](https://news.google.com/rss/articles/CBMilAFBVV95cUxNeElxN2VaanREN0IzZ2dVOUE3N2JlWGVuMGpjeFIxaUY0anhrSktVcmtDZmVqdEpWU2t2aElMbFh4VjdHdjk3ZkRseWRVdndXLTNDVWlQbkFPM3N6eTZXaUp0dkRMUlkzLTJfck41NFgxSGMtR29tOFRhOUhPUDF4cTljcGJlVUhjbWxOeVp6RWsycFpi?oc=5)
-
----
-
-### [Artritis psoriásica: más allá de la piel - Diario Sanitario](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JYzNfeDcwVUYyU0RGbFRLMWhHNEJUSGZXM3NEXzJMRlZvR2p5bUF6ckozY2M1SmpqUHhzZFlXUmlIWWZwdkpZZUczQ0FCLXRocXg0bDhhZkk5SXozTFpN?oc=5)
-
-2026-11-01 <span class="news-indication-tag">artritis</span> <span class="news-indication-tag">psoriasis</span>
-
-Source: [Diario Sanitario](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JYzNfeDcwVUYyU0RGbFRLMWhHNEJUSGZXM3NEXzJMRlZvR2p5bUF6ckozY2M1SmpqUHhzZFlXUmlIWWZwdkpZZUczQ0FCLXRocXg0bDhhZkk5SXozTFpN?oc=5)
 
 ---
 

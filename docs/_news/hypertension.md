@@ -3,9 +3,9 @@ layout: default
 title: "high blood pressure (hypertension) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about high blood pressure (hypertension). 75 articles, 55 related drugs."
+description: "Health news about high blood pressure (hypertension). 76 articles, 55 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
 # high blood pressure (hypertension) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="What news is there about high blood pressure (hypertension)?">
-<strong>high blood pressure (hypertension)</strong> currently has <strong>75 news articles</strong> and 55 related drugs.
+<strong>high blood pressure (hypertension)</strong> currently has <strong>76 news articles</strong> and 55 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -64,7 +64,15 @@ This page brings together the latest health news about “high blood pressure”
 </ul>
 </div>
 
-## Related News (75)
+## Related News (76)
+
+### [Urgent warning issued to anyone taking common blood pressure medications - Daily Express](https://news.google.com/rss/articles/CBMikAFBVV95cUxOZHozcGxldlpxaHo3OVRLdkZDalNyRnNreThCdXVqc2d6Q05va3RNU1A1Mnd3ZmFTVTdUZTdUai1hOFNBYzRpWGVkZGxaVmFJV2VEWEkydEFCOTRlckpKLTBEU0J3T2xGa1RGN1RfRnQ0Z2FzVDB0VThlZ0dMTElNN0x5OHR0MHdOMElJMFdsR03SAZYBQVVfeXFMTlM0cXNpZGMwUTRMcDFjZks5LU83b3JiVU5CYTdJblg1UHVDdmxJV3dIRWVRZm1pSWE2SVI0QVBnSnhwQ2txQWNjZ3pud0RFUW9jeWt1MU1IVFpuWlZ5RkFBT2VvVTFjVVlZVG52RGF3clVnOVNEU3p4aGJ6OWktcXAxNl9tV2tELWZYSFV6dHhVckhFRzR3?oc=5)
+
+2026-11-30
+
+Source: [Daily Express](https://news.google.com/rss/articles/CBMikAFBVV95cUxOZHozcGxldlpxaHo3OVRLdkZDalNyRnNreThCdXVqc2d6Q05va3RNU1A1Mnd3ZmFTVTdUZTdUai1hOFNBYzRpWGVkZGxaVmFJV2VEWEkydEFCOTRlckpKLTBEU0J3T2xGa1RGN1RfRnQ0Z2FzVDB0VThlZ0dMTElNN0x5OHR0MHdOMElJMFdsR03SAZYBQVVfeXFMTlM0cXNpZGMwUTRMcDFjZks5LU83b3JiVU5CYTdJblg1UHVDdmxJV3dIRWVRZm1pSWE2SVI0QVBnSnhwQ2txQWNjZ3pud0RFUW9jeWt1MU1IVFpuWlZ5RkFBT2VvVTFjVVlZVG52RGF3clVnOVNEU3p4aGJ6OWktcXAxNl9tV2tELWZYSFV6dHhVckhFRzR3?oc=5)
+
+---
 
 ### [Most people with deadly high blood pressure have no clue, says important new study. This is how you fix it](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWDBpczRkdTVnckRFcUg1THVvU2RnQ3lHU3VKZVNrNEJxendZQ284Q1BNSllLYjdNZVhSRjhZd1hVQW8wVTFzaWRQeWtZTWo5aGZydk1TenJHZWtsaDhrS0NWaGxsekwxejRycUx3U0hrN0oyT1NQRV9JQlFUd1hDZ3kxZw?oc=5)
 

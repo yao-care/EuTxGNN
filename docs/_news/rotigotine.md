@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
 # Rotigotine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="What news is there about Rotigotine?">
-<strong>Rotigotine</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
+<strong>Rotigotine</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Saarländisches Konsortium NIKOS: KI durchsucht Bakteriengene nach MS-Wirkstoffen](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzJsQ21RaXdNQTRqdmFKRTNWWVhIZ3BtTHFvOGo1S0c2N3VJLXRiSnM0ZXV1TnBnUldJSVYtLXlsbEY4RmRKcnNPdGRTektkNHdtMmJVellVR2lkanRaRUdtLXVqNjlsMS1SNFBZN0thRGtIckVaTFV2QVREZ3NsY2JrQlpqMmRROHV3UlpoV3k4ZHpjc3ZIM1pB?oc=5)
+
+2026-12-01 <span class="news-indication-tag">MS</span>
+
+Source: [Wissen.de](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzJsQ21RaXdNQTRqdmFKRTNWWVhIZ3BtTHFvOGo1S0c2N3VJLXRiSnM0ZXV1TnBnUldJSVYtLXlsbEY4RmRKcnNPdGRTektkNHdtMmJVellVR2lkanRaRUdtLXVqNjlsMS1SNFBZN0thRGtIckVaTFV2QVREZ3NsY2JrQlpqMmRROHV3UlpoV3k4ZHpjc3ZIM1pB?oc=5)
+
+---
 
 ### [Una variante genética se asocia a una menor progresión de la esclerosis múltiple - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZkpDclhvR0RGTm9MOE41LWkwcW1CVTdwN0hrSlk0NTlFU3dRZXJKLUZxZS1XcVBaRWpPOUdQenNIeTNOUDJlQ0tQWUhFZFpVc0hZX0pHOEdsNGRjMnJtbUVnRFBqTi1GOVlRNEVjc05RM1FNbmp6YUFQc1pOeU9Nc1RHMmxhUlEyUU5JWnYzaTBLdUV6OFdfb044aEJQZGtXVW11Z0o3dnZ2eEpGQVF2WDhIYjRiNGVKSEc3VV9NVWTSAbsBQVVfeXFMTTdnSkFDaHl1bWstWEx2QTBFbWpVWG9oM1F5X2V5MW56S3JJRnVUdF9aTzF5eUpGcFdqamx5QVJKaEFRT3NSdEFONVZ1LTlvbTA2bm95bkVxd3pNYkhrcmxGRXJ4eElhc2dRMTk3U2VFWndWTVRZSDY0S05wNVRabmVPRk8zQVcxV0M2MGVpVE8teWMxRVJPd2ZPNHV5ZDR1UHc5SXNtOFB1akZKa01TOTdTN2xLS1M4TnhCcw?oc=5)
 

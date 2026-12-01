@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Alirocumab. 10 predicted indications."
 permalink: /news/alirocumab/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-01
 ---
 
 # Alirocumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Alirocumab?">
-<strong>Alirocumab</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Alirocumab</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ This page combines the AI-predicted indications for Alirocumab with the latest h
 <p><a href="{{ '/drugs/alirocumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [El mayor estudio sobre enfermedad renal crónica en España pone de relieve su impacto económico y la carga que supone para el sistema sanitario](https://news.google.com/rss/articles/CBMikAJBVV95cUxNT3pxNU9XaHVYV1NvQTVxanNwRE5pMmczYVRuSlV1b0ZkbXVhVTYtc0V4dFYwYThXc2VpWFViR0dFVXpHSkpPcGZabDNyVVA0QTBQR2hNTFZhNmFNUGZ3cUlCTHN6N0hjeU5qMm1QanJ4ajRwd3M4RG1FNXFqc1NlYW5pUVU1RGdxX0lZX1FxN0NCbXFxY0xnWlBEa3B5ajV5TmFsaEFmQWpOaEJhT0N6dnUzNE5UNGZ4NmtDXzM2TTk3bDNSMEk3RGd2WDMtTlJwUzVOT1FiNTVUb21KaXlhVHl4VHlwQmpKV1p0aWFFZVl3OUFTVVF3QXBRT1g5TW1MZGViWkY4T3M0SXp1dGZuY9IBlgJBVV95cUxOS0lVc3ZuaENkdmwyTUpJV2tqWnoxQ3huSEtVWUpSMElucko0NWZiQ1A2N1BYVUJLUmFlS2hya001MmZqNXRSTzZCVDRValgxZENjTXphbThwZ2FGbldOWmtKMm92TnBxRkhnMGlhZGprN2pPZUVmaVlPT0xlXzM4bE1WZm1kRVM4UHJSU3Z2VXMwX2xxYzZueTNoT0xpSURMSDNmZThvcGs4cnNJYzFiLWljaE5aTXozTTlvRXp0aTNORG0xNEIxeC1tVHB5czJITDBOM0RFa3RSOTI2LW5kZzN3ejc4d1ljQ1JGWkhxeWc5TzBJZml5V3BTZDk3cXpMN3N0cnNZeWkya194WGhjVGhBYkw4Zw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">enfermedad renal crónica</span>
+
+Source: [Vozpopuli](https://news.google.com/rss/articles/CBMikAJBVV95cUxNT3pxNU9XaHVYV1NvQTVxanNwRE5pMmczYVRuSlV1b0ZkbXVhVTYtc0V4dFYwYThXc2VpWFViR0dFVXpHSkpPcGZabDNyVVA0QTBQR2hNTFZhNmFNUGZ3cUlCTHN6N0hjeU5qMm1QanJ4ajRwd3M4RG1FNXFqc1NlYW5pUVU1RGdxX0lZX1FxN0NCbXFxY0xnWlBEa3B5ajV5TmFsaEFmQWpOaEJhT0N6dnUzNE5UNGZ4NmtDXzM2TTk3bDNSMEk3RGd2WDMtTlJwUzVOT1FiNTVUb21KaXlhVHl4VHlwQmpKV1p0aWFFZVl3OUFTVVF3QXBRT1g5TW1MZGViWkY4T3M0SXp1dGZuY9IBlgJBVV95cUxOS0lVc3ZuaENkdmwyTUpJV2tqWnoxQ3huSEtVWUpSMElucko0NWZiQ1A2N1BYVUJLUmFlS2hya001MmZqNXRSTzZCVDRValgxZENjTXphbThwZ2FGbldOWmtKMm92TnBxRkhnMGlhZGprN2pPZUVmaVlPT0xlXzM4bE1WZm1kRVM4UHJSU3Z2VXMwX2xxYzZueTNoT0xpSURMSDNmZThvcGs4cnNJYzFiLWljaE5aTXozTTlvRXp0aTNORG0xNEIxeC1tVHB5czJITDBOM0RFa3RSOTI2LW5kZzN3ejc4d1ljQ1JGWkhxeWc5TzBJZml5V3BTZDk3cXpMN3N0cnNZeWkya194WGhjVGhBYkw4Zw?oc=5)
+
+---
 
 ### [Salud renal, cardiovascular y metabólica van de la mano: claves del mayor estudio sobre enfermedad renal crónica en España - La Vanguardia](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUjZXSEtJWXhOdVQwQk1GY3hYZGFvZnRCS08xb0VaVmFFeEg0bnBlRTlfRHZtbWtuOG53WUIwMFpfTzk4RFhxUlllUUh0d2ZCVlhUMy1xYlZ3Qk44U2RMRWRzWEpvQW5FOXhNUzZHSEtTRV91OGR6aE9uU0MxQVJmZEh5Q18wNG95eDBRTEZObklkbERqVDRkbzBLVERVZXZSSkdhRk5mZTlRZlpwSTJLbVRveHUyS1lpRzRXekh0N1J1YnRna3ZISkdYNkNnWHkyQkxiMHJaM1ZNRnFPQkx0dnFidFhEenZ4Rkp3S2xXNNIB9AFBVV95cUxNY05vYXVVVjc4ZjAtOU9nTkcwUTlTVF9NTGZjV0w2RFc0dlB3M0NOdzdFYVNEYXV1RkxVOEpjQUxNVHMxcXFJMmctXzN6cmtWZTZHbGhhUUFRbE11OUwyZzM5MGZWWnJ4ZFFLenNpRkdseTRpN0dzWTN4T2wxOHBJcW5PWEFlTU5YYjlEY0FCS3RWcTVTRGZrOVB3YkQyd3VWUmZuS2F6VzVqR3Y4V0I5SGdvd0ZFOVhockFNSGNLczhNNkhmYm9nNHdjb2F0bnQ0NUh5dWRJRzV6ZzFjQ1hoX00ybGs0TExvbDB0aGZnMDNqTi1F?oc=5)
 

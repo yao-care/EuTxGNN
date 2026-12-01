@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Trastuzumab Deruxtecan. 1 predicted indications."
 permalink: /news/trastuzumab-deruxtecan/
-last_modified_at: 2026-11-08
+last_modified_at: 2026-12-01
 ---
 
 # Trastuzumab Deruxtecan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-08
 ---
 
 <p class="key-answer" data-question="What news is there about Trastuzumab Deruxtecan?">
-<strong>Trastuzumab Deruxtecan</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
+<strong>Trastuzumab Deruxtecan</strong> currently has <strong>3 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Trastuzumab Deruxtecan with 
 
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [Un hito que acerca la cronificación del cáncer de mama metastásico: un nuevo avance en primera línea en más de una década](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdkhocHg4eWFsanloczN2MWdaUlNEQ3JVTDNlcEJ4QnNOZVpWdFVnaGE3ZmwwNEtocjdfZDB3aXFpdlhaNDZWMk5ab1FoY0s0Sm1sdmFndkpxTC1yU1RZOVFHcGx2ZTVoVHdFa2RTMVlwN0MxelBNR2FIN1lXY2k3NHlLbW1wbHBCelpSUnc1UHM4Qmtvb3lpLTlCY1JaRkg1VFR5Vk1LaDE5Y3gwWWlwLTZCUGZtaXliMmVzalh0WEhmdFNSbXFIcjlQT1FKWTZHeW5wNms0bXJnMGJSREQteQ?oc=5)
 
@@ -56,14 +56,6 @@ Source: [Redacción médica](https://news.google.com/rss/articles/CBMi3wFBVV95cU
 2026-11-04 <span class="news-drug-tag">Trastuzumab</span> <span class="news-drug-tag">Trastuzumab Deruxtecan</span>
 
 Source: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXVxUDZLNWctdmFVVkhMMzFRcV9UNzg4Y2ZlRUxoNGJCVV9WRTRqcy1sNzFYWHM3b2pQTXNuX0s5WEFpNWx1WUpLQ3pDclpGWkVJakJFZ0EyMVNWR2REdzU2QjZDcGU0YUg3R3ZQUTA5RVZHVEVQc1pteVY5RHRLYjJnSWFsNEMyM1lXMHFrR1loaGNaSFdib0ptTHVrejJzdlAyYi1GR0xnQzBpd3dRRmJJaS1IUUtjbjNJT01RSDfSAbsBQVVfeXFMTVJfem9OaTdYWW94clQwbFlPRklBZ3BoeHlJZFhmVi1JV3A3SXFtMnlaOFJJWnRkUWZRaHN4anZLYXJlRmdxRXk2WE15NXg1akppdkcxT3AwcTBBS0dPNWp0Nk9aV19kZUFMR09HTEZ4dXUzbjlYakk1b0d6Tlo3Rmh6VWNDUm5VZ0pwV3VPNGo1UTZXaktzeUd3bER4UHpvYmhZenRzQll3NVRoV2I1QlJ0cEJNYVJ5SEpqWQ?oc=5)
-
----
-
-### [Trastuzumab deruxtecan obtiene bajas tasas de respuesta patológica completa en cáncer de mama temprano HER2 bajo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQldRZlJOcUVIT3ZJT01GOE9jYkhpc2VwUUVsYW5oUkhqVE55ZW5fQ1h6ejhPd1RLbU5HZDlic3Q0NEJ6Sjg5M0NHYVAyc3U5eTlRQTdJOGZHSngzZjhsdUtKT0xGQ2llMGdGa1ZwT0RXTjNONm5Ub29BN09VUkJxQTNLUzR2alEtaXUwdUtiWEpHRWFaNDJsNUdWMHBubFdOTGN1RTFrSUU1dnZ4RXkxemJVMFVBMm5RVzNnVEEwWFJiMU11U1FXRndlME5iYmNWZXRtMjNuT2k?oc=5)
-
-2026-11-01 <span class="news-drug-tag">Trastuzumab</span> <span class="news-drug-tag">Trastuzumab Deruxtecan</span>
-
-Source: [iSanidad](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQldRZlJOcUVIT3ZJT01GOE9jYkhpc2VwUUVsYW5oUkhqVE55ZW5fQ1h6ejhPd1RLbU5HZDlic3Q0NEJ6Sjg5M0NHYVAyc3U5eTlRQTdJOGZHSngzZjhsdUtKT0xGQ2llMGdGa1ZwT0RXTjNONm5Ub29BN09VUkJxQTNLUzR2alEtaXUwdUtiWEpHRWFaNDJsNUdWMHBubFdOTGN1RTFrSUU1dnZ4RXkxemJVMFVBMm5RVzNnVEEwWFJiMU11U1FXRndlME5iYmNWZXRtMjNuT2k?oc=5)
 
 ---
 

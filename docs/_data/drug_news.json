@@ -15,12 +15,12 @@
     {
       "url": "/news/abaloparatide/",
       "title": "Abaloparatide News",
-      "count": 345
+      "count": 347
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     },
     {
       "url": "/news/migraine/",
@@ -44,12 +44,12 @@
     {
       "url": "/news/abemaciclib/",
       "title": "Abemaciclib News",
-      "count": 47
+      "count": 46
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/arthritis/",
@@ -61,12 +61,12 @@
     {
       "url": "/news/acalabrutinib/",
       "title": "Acalabrutinib News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/adalimumab/": [
@@ -85,77 +85,77 @@
     {
       "url": "/news/afatinib/",
       "title": "Afatinib News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/aflibercept/": [
     {
       "url": "/news/aflibercept/",
       "title": "Aflibercept News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/agomelatine/": [
     {
       "url": "/news/agomelatine/",
       "title": "Agomelatine News",
-      "count": 51
+      "count": 52
     },
     {
       "url": "/news/depression/",
       "title": "depresión (depression) News",
-      "count": 51
+      "count": 52
     }
   ],
   "/drugs/alemtuzumab/": [
     {
       "url": "/news/alemtuzumab/",
       "title": "Alemtuzumab News",
-      "count": 590
+      "count": 594
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/multiple-sclerosis/",
-      "title": "esclerosis múltiple (multiple sclerosis) News",
-      "count": 20
+      "title": "MS (multiple sclerosis) News",
+      "count": 21
     }
   ],
   "/drugs/alirocumab/": [
     {
       "url": "/news/alirocumab/",
       "title": "Alirocumab News",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/chronic-kidney-disease/",
       "title": "enfermedad renal crónica (chronic kidney disease) News",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/aliskiren/": [
     {
       "url": "/news/aliskiren/",
       "title": "Aliskiren News",
-      "count": 806
+      "count": 809
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/stroke/",
@@ -165,12 +165,12 @@
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     }
   ],
   "/drugs/alpelisib/": [
@@ -182,12 +182,12 @@
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/arthritis/",
@@ -204,24 +204,24 @@
     {
       "url": "/news/ambrisentan/",
       "title": "Ambrisentan News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     }
   ],
   "/drugs/amlodipine/": [
     {
       "url": "/news/amlodipine/",
       "title": "Amlodipine News",
-      "count": 858
+      "count": 863
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/stroke/",
@@ -231,24 +231,24 @@
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     }
   ],
   "/drugs/anagrelide/": [
     {
       "url": "/news/anagrelide/",
       "title": "Anagrelide News",
-      "count": 590
+      "count": 593
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/arthritis/",
@@ -272,12 +272,12 @@
     {
       "url": "/news/anifrolumab/",
       "title": "Anifrolumab News",
-      "count": 332
+      "count": 334
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     }
   ],
   "/drugs/apixaban/": [
@@ -289,12 +289,12 @@
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/arthritis/",
@@ -316,12 +316,12 @@
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/arthritis/",
@@ -338,34 +338,34 @@
     {
       "url": "/news/aprepitant/",
       "title": "Aprepitant News",
-      "count": 119
+      "count": 118
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/atrial-fibrillation/",
       "title": "Vorhofflimmern (atrial fibrillation) News",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/aripiprazole/": [
     {
       "url": "/news/aripiprazole/",
       "title": "Aripiprazole News",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/atrial-fibrillation/",
       "title": "Vorhofflimmern (atrial fibrillation) News",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/artenimol/": [
@@ -388,37 +388,37 @@
     },
     {
       "url": "/news/multiple-sclerosis/",
-      "title": "esclerosis múltiple (multiple sclerosis) News",
-      "count": 20
+      "title": "MS (multiple sclerosis) News",
+      "count": 21
     },
     {
       "url": "/news/atrial-fibrillation/",
       "title": "Vorhofflimmern (atrial fibrillation) News",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/atazanavir/": [
     {
       "url": "/news/atazanavir-as-sulfate/",
       "title": "Atazanavir (As Sulfate) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/atezolizumab/": [
     {
       "url": "/news/atezolizumab/",
       "title": "Atezolizumab News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/atropine/": [
@@ -437,48 +437,48 @@
     {
       "url": "/news/avelumab/",
       "title": "Avelumab News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/avibactam/": [
     {
       "url": "/news/avibactam/",
       "title": "Avibactam News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/axitinib/": [
     {
       "url": "/news/axitinib/",
       "title": "Axitinib News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/azacitidine/": [
     {
       "url": "/news/azacitidine/",
       "title": "Azacitidine News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/azathioprine/": [
@@ -502,12 +502,12 @@
     {
       "url": "/news/aztreonam/",
       "title": "Aztreonam News",
-      "count": 574
+      "count": 577
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/asthma/",
@@ -519,12 +519,12 @@
     {
       "url": "/news/baricitinib/",
       "title": "Baricitinib News",
-      "count": 594
+      "count": 597
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/arthritis/",
@@ -541,12 +541,12 @@
     {
       "url": "/news/basiliximab/",
       "title": "Basiliximab News",
-      "count": 606
+      "count": 609
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/copd/",
@@ -563,22 +563,22 @@
     {
       "url": "/news/belatacept/",
       "title": "Belatacept News",
-      "count": 619
+      "count": 622
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/multiple-sclerosis/",
-      "title": "esclerosis múltiple (multiple sclerosis) News",
-      "count": 20
+      "title": "MS (multiple sclerosis) News",
+      "count": 21
     },
     {
       "url": "/news/asthma/",
@@ -590,36 +590,36 @@
     {
       "url": "/news/belimumab/",
       "title": "Belimumab News",
-      "count": 333
+      "count": 335
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     }
   ],
   "/drugs/bevacizumab/": [
     {
       "url": "/news/bevacizumab/",
       "title": "Bevacizumab News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/bexarotene/": [
     {
       "url": "/news/bexarotene/",
       "title": "Bexarotene News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/bictegravir/": [
@@ -638,65 +638,65 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Bimatoprost News",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/atrial-fibrillation/",
       "title": "Vorhofflimmern (atrial fibrillation) News",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/binimetinib/": [
     {
       "url": "/news/binimetinib/",
       "title": "Binimetinib News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/bortezomib/": [
     {
       "url": "/news/bortezomib/",
       "title": "Bortezomib News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/brexpiprazole/": [
     {
       "url": "/news/brexpiprazole/",
       "title": "Brexpiprazole News",
-      "count": 51
+      "count": 52
     },
     {
       "url": "/news/depression/",
       "title": "depresión (depression) News",
-      "count": 51
+      "count": 52
     }
   ],
   "/drugs/brigatinib/": [
     {
       "url": "/news/brigatinib/",
       "title": "Brigatinib News",
-      "count": 641
+      "count": 645
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Alzheimer's (alzheimer disease) News",
-      "count": 71
+      "count": 72
     }
   ],
   "/drugs/brivaracetam/": [
@@ -732,36 +732,36 @@
     {
       "url": "/news/bupropion/",
       "title": "Bupropion News",
-      "count": 171
+      "count": 176
     },
     {
       "url": "/news/obesity/",
-      "title": "obesidad (obesity) News",
-      "count": 171
+      "title": "obésité (obesity) News",
+      "count": 176
     }
   ],
   "/drugs/burosumab/": [
     {
       "url": "/news/burosumab/",
       "title": "Burosumab News",
-      "count": 332
+      "count": 334
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     }
   ],
   "/drugs/cabazitaxel/": [
     {
       "url": "/news/cabazitaxel/",
       "title": "Cabazitaxel News",
-      "count": 590
+      "count": 593
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/arthritis/",
@@ -773,12 +773,12 @@
     {
       "url": "/news/cabotegravir/",
       "title": "Cabotegravir News",
-      "count": 385
+      "count": 387
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     },
     {
       "url": "/news/copd/",
@@ -795,48 +795,48 @@
     {
       "url": "/news/cabozantinib/",
       "title": "Cabozantinib News",
-      "count": 571
+      "count": 574
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/cangrelor/": [
     {
       "url": "/news/cangrelor/",
       "title": "Cangrelor News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     }
   ],
   "/drugs/capecitabine/": [
     {
       "url": "/news/capecitabine/",
       "title": "Capecitabine News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/carbidopa/": [
     {
       "url": "/news/carbidopa/",
       "title": "Carbidopa News",
-      "count": 81
+      "count": 82
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Alzheimer's (alzheimer disease) News",
-      "count": 71
+      "count": 72
     },
     {
       "url": "/news/parkinson-disease/",
@@ -848,12 +848,12 @@
     {
       "url": "/news/carfilzomib/",
       "title": "Carfilzomib News",
-      "count": 574
+      "count": 577
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/asthma/",
@@ -865,29 +865,29 @@
     {
       "url": "/news/carmustine/",
       "title": "Carmustine News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/catumaxomab/": [
     {
       "url": "/news/catumaxomab/",
       "title": "Catumaxomab News",
-      "count": 896
+      "count": 901
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     }
   ],
   "/drugs/ceftolozane/": [
@@ -906,12 +906,12 @@
     {
       "url": "/news/cemiplimab/",
       "title": "Cemiplimab News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/cenobamate/": [
@@ -930,29 +930,29 @@
     {
       "url": "/news/ceritinib/",
       "title": "Ceritinib News",
-      "count": 641
+      "count": 645
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Alzheimer's (alzheimer disease) News",
-      "count": 71
+      "count": 72
     }
   ],
   "/drugs/cetuximab/": [
     {
       "url": "/news/cetuximab/",
       "title": "Cetuximab News",
-      "count": 574
+      "count": 577
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/asthma/",
@@ -964,12 +964,12 @@
     {
       "url": "/news/cilastatin/",
       "title": "Cilastatin News",
-      "count": 622
+      "count": 625
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/copd/",
@@ -986,58 +986,58 @@
     {
       "url": "/news/cinacalcet-hydrochloride/",
       "title": "Cinacalcet Hydrochloride News",
-      "count": 645
+      "count": 649
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     }
   ],
   "/drugs/cladribine/": [
     {
       "url": "/news/cladribine/",
       "title": "Cladribine News",
-      "count": 590
+      "count": 594
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/multiple-sclerosis/",
-      "title": "esclerosis múltiple (multiple sclerosis) News",
-      "count": 20
+      "title": "MS (multiple sclerosis) News",
+      "count": 21
     }
   ],
   "/drugs/clofarabine/": [
     {
       "url": "/news/clofarabine/",
       "title": "Clofarabine News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/clopidogrel/": [
     {
       "url": "/news/clopidogrel/",
       "title": "Clopidogrel News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     }
   ],
   "/drugs/cobicistat/": [
@@ -1056,29 +1056,29 @@
     {
       "url": "/news/crizotinib/",
       "title": "Crizotinib News",
-      "count": 641
+      "count": 645
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Alzheimer's (alzheimer disease) News",
-      "count": 71
+      "count": 72
     }
   ],
   "/drugs/cytarabine/": [
     {
       "url": "/news/cytarabine/",
       "title": "Cytarabine News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/dacomitinib/": [
@@ -1090,12 +1090,12 @@
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/arthritis/",
@@ -1107,12 +1107,12 @@
     {
       "url": "/news/dalbavancin-hydrochloride/",
       "title": "Dalbavancin Hydrochloride News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     }
   ],
   "/drugs/daptomycin/": [
@@ -1131,12 +1131,12 @@
     {
       "url": "/news/daratumumab/",
       "title": "Daratumumab News",
-      "count": 574
+      "count": 577
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/asthma/",
@@ -1148,77 +1148,77 @@
     {
       "url": "/news/darolutamide/",
       "title": "Darolutamide News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/darunavir/": [
     {
       "url": "/news/darunavir/",
       "title": "Darunavir News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/dasatinib/": [
     {
       "url": "/news/dasatinib-monohydrate/",
       "title": "Dasatinib Monohydrate News",
-      "count": 641
+      "count": 645
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Alzheimer's (alzheimer disease) News",
-      "count": 71
+      "count": 72
     }
   ],
   "/drugs/daunorubicin/": [
     {
       "url": "/news/daunorubicin/",
       "title": "Daunorubicin News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/decitabine/": [
     {
       "url": "/news/decitabine/",
       "title": "Decitabine News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/deferasirox/": [
     {
       "url": "/news/deferasirox/",
       "title": "Deferasirox News",
-      "count": 584
+      "count": 587
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/hepatitis/",
@@ -1230,48 +1230,48 @@
     {
       "url": "/news/deferiprone/",
       "title": "Deferiprone News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     }
   ],
   "/drugs/degarelix/": [
     {
       "url": "/news/degarelix/",
       "title": "Degarelix News",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/atrial-fibrillation/",
       "title": "Vorhofflimmern (atrial fibrillation) News",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/denosumab/": [
     {
       "url": "/news/denosumab/",
       "title": "Denosumab News",
-      "count": 332
+      "count": 334
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     }
   ],
   "/drugs/dexmedetomidine/": [
     {
       "url": "/news/dexmedetomidine-hydrochloride/",
       "title": "Dexmedetomidine Hydrochloride News",
-      "count": 88
+      "count": 89
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/migraine/",
@@ -1295,12 +1295,12 @@
     {
       "url": "/news/docetaxel/",
       "title": "Docetaxel News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/dolutegravir/": [
@@ -1319,31 +1319,31 @@
     {
       "url": "/news/doravirine/",
       "title": "Doravirine News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin-hydrochloride/",
       "title": "Doxorubicin Hydrochloride News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/dronedarone/": [
     {
       "url": "/news/dronedarone/",
       "title": "Dronedarone News",
-      "count": 166
+      "count": 165
     },
     {
       "url": "/news/stroke/",
@@ -1353,7 +1353,7 @@
     {
       "url": "/news/atrial-fibrillation/",
       "title": "Vorhofflimmern (atrial fibrillation) News",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/drospirenone/": [
@@ -1377,12 +1377,12 @@
     {
       "url": "/news/duloxetine-hydrochloride/",
       "title": "Duloxetine Hydrochloride News",
-      "count": 51
+      "count": 52
     },
     {
       "url": "/news/depression/",
       "title": "depresión (depression) News",
-      "count": 51
+      "count": 52
     }
   ],
   "/drugs/dupilumab/": [
@@ -1401,82 +1401,82 @@
     {
       "url": "/news/durvalumab/",
       "title": "Durvalumab News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/duvelisib/": [
     {
       "url": "/news/duvelisib/",
       "title": "Duvelisib News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/efavirenz/": [
     {
       "url": "/news/efavirenz/",
       "title": "Efavirenz News",
-      "count": 571
+      "count": 575
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/eflornithine/": [
     {
       "url": "/news/eflornithine/",
       "title": "Eflornithine News",
-      "count": 586
+      "count": 588
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/atrial-fibrillation/",
       "title": "Vorhofflimmern (atrial fibrillation) News",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/elafibranor/": [
     {
       "url": "/news/elafibranor/",
       "title": "Elafibranor News",
-      "count": 586
+      "count": 588
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/atrial-fibrillation/",
       "title": "Vorhofflimmern (atrial fibrillation) News",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/elbasvir/": [
     {
       "url": "/news/elbasvir/",
       "title": "Elbasvir News",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/multiple-sclerosis/",
-      "title": "esclerosis múltiple (multiple sclerosis) News",
-      "count": 20
+      "title": "MS (multiple sclerosis) News",
+      "count": 21
     },
     {
       "url": "/news/hepatitis/",
@@ -1488,12 +1488,12 @@
     {
       "url": "/news/elotuzumab/",
       "title": "Elotuzumab News",
-      "count": 574
+      "count": 577
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/asthma/",
@@ -1505,12 +1505,12 @@
     {
       "url": "/news/eltrombopag/",
       "title": "Eltrombopag News",
-      "count": 590
+      "count": 593
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/arthritis/",
@@ -1534,12 +1534,12 @@
     {
       "url": "/news/empagliflozin/",
       "title": "Empagliflozin News",
-      "count": 332
+      "count": 334
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     }
   ],
   "/drugs/emtricitabine/": [
@@ -1558,36 +1558,36 @@
     {
       "url": "/news/encorafenib/",
       "title": "Encorafenib News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/enfuvirtide/": [
     {
       "url": "/news/enfuvirtide/",
       "title": "Enfuvirtide News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/entacapone/": [
     {
       "url": "/news/entacapone/",
       "title": "Entacapone News",
-      "count": 81
+      "count": 82
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Alzheimer's (alzheimer disease) News",
-      "count": 71
+      "count": 72
     },
     {
       "url": "/news/parkinson-disease/",
@@ -1611,29 +1611,29 @@
     {
       "url": "/news/entrectinib/",
       "title": "Entrectinib News",
-      "count": 645
+      "count": 649
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     }
   ],
   "/drugs/enzalutamide/": [
     {
       "url": "/news/enzalutamide/",
       "title": "Enzalutamide News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/epinephrine/": [
@@ -1657,12 +1657,12 @@
     {
       "url": "/news/eptifibatide/",
       "title": "Eptifibatide News",
-      "count": 590
+      "count": 593
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/arthritis/",
@@ -1691,12 +1691,12 @@
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/arthritis/",
@@ -1720,29 +1720,29 @@
     {
       "url": "/news/eribulin/",
       "title": "Eribulin News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/erlotinib/": [
     {
       "url": "/news/erlotinib/",
       "title": "Erlotinib News",
-      "count": 641
+      "count": 645
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Alzheimer's (alzheimer disease) News",
-      "count": 71
+      "count": 72
     }
   ],
   "/drugs/ertapenem/": [
@@ -1761,12 +1761,12 @@
     {
       "url": "/news/esketamine-hydrochloride/",
       "title": "Esketamine Hydrochloride News",
-      "count": 51
+      "count": 52
     },
     {
       "url": "/news/depression/",
       "title": "depresión (depression) News",
-      "count": 51
+      "count": 52
     }
   ],
   "/drugs/etanercept/": [
@@ -1785,53 +1785,53 @@
     {
       "url": "/news/etravirine/",
       "title": "Etravirine News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/everolimus/": [
     {
       "url": "/news/everolimus/",
       "title": "Everolimus News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/evinacumab/": [
     {
       "url": "/news/evinacumab/",
       "title": "Evinacumab News",
-      "count": 332
+      "count": 334
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     }
   ],
   "/drugs/faricimab/": [
     {
       "url": "/news/faricimab/",
       "title": "Faricimab News",
-      "count": 900
+      "count": 905
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     },
     {
       "url": "/news/asthma/",
@@ -1843,36 +1843,36 @@
     {
       "url": "/news/febuxostat/",
       "title": "Febuxostat News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     }
   ],
   "/drugs/fenfluramine/": [
     {
       "url": "/news/fenfluramine-hydrochloride/",
       "title": "Fenfluramine Hydrochloride News",
-      "count": 171
+      "count": 176
     },
     {
       "url": "/news/obesity/",
-      "title": "obesidad (obesity) News",
-      "count": 171
+      "title": "obésité (obesity) News",
+      "count": 176
     }
   ],
   "/drugs/fentanyl/": [
     {
       "url": "/news/fentanyl/",
       "title": "Fentanyl News",
-      "count": 29
+      "count": 28
     },
     {
       "url": "/news/atrial-fibrillation/",
       "title": "Vorhofflimmern (atrial fibrillation) News",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/migraine/",
@@ -1884,17 +1884,17 @@
     {
       "url": "/news/fingolimod/",
       "title": "Fingolimod News",
-      "count": 590
+      "count": 594
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/multiple-sclerosis/",
-      "title": "esclerosis múltiple (multiple sclerosis) News",
-      "count": 20
+      "title": "MS (multiple sclerosis) News",
+      "count": 21
     }
   ],
   "/drugs/fremanezumab/": [
@@ -1937,53 +1937,53 @@
     {
       "url": "/news/gefitinib/",
       "title": "Gefitinib News",
-      "count": 641
+      "count": 645
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Alzheimer's (alzheimer disease) News",
-      "count": 71
+      "count": 72
     }
   ],
   "/drugs/gilteritinib/": [
     {
       "url": "/news/gilteritinib-fumarate/",
       "title": "Gilteritinib Fumarate News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/gimeracil/": [
     {
       "url": "/news/gimeracil/",
       "title": "Gimeracil News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/givosiran/": [
     {
       "url": "/news/givosiran/",
       "title": "Givosiran News",
-      "count": 89
+      "count": 90
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/hepatitis/",
@@ -1995,24 +1995,24 @@
     {
       "url": "/news/glasdegib-maleate/",
       "title": "Glasdegib Maleate News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/glecaprevir/": [
     {
       "url": "/news/glecaprevir/",
       "title": "Glecaprevir News",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/multiple-sclerosis/",
-      "title": "esclerosis múltiple (multiple sclerosis) News",
-      "count": 20
+      "title": "MS (multiple sclerosis) News",
+      "count": 21
     },
     {
       "url": "/news/hepatitis/",
@@ -2024,12 +2024,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "Glimepiride News",
-      "count": 332
+      "count": 334
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     }
   ],
   "/drugs/glucagon/": [
@@ -2043,12 +2043,12 @@
     {
       "url": "/news/glucarpidase/",
       "title": "Glucarpidase News",
-      "count": 332
+      "count": 334
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     }
   ],
   "/drugs/golimumab/": [
@@ -2072,7 +2072,7 @@
     {
       "url": "/news/granisetron/",
       "title": "Granisetron News",
-      "count": 48
+      "count": 47
     },
     {
       "url": "/news/copd/",
@@ -2082,19 +2082,19 @@
     {
       "url": "/news/atrial-fibrillation/",
       "title": "Vorhofflimmern (atrial fibrillation) News",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/grazoprevir/": [
     {
       "url": "/news/grazoprevir/",
       "title": "Grazoprevir News",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/multiple-sclerosis/",
-      "title": "esclerosis múltiple (multiple sclerosis) News",
-      "count": 20
+      "title": "MS (multiple sclerosis) News",
+      "count": 21
     },
     {
       "url": "/news/hepatitis/",
@@ -2106,24 +2106,24 @@
     {
       "url": "/news/guanfacine-hydrochloride/",
       "title": "Guanfacine Hydrochloride News",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/atrial-fibrillation/",
       "title": "Vorhofflimmern (atrial fibrillation) News",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/guselkumab/": [
     {
       "url": "/news/guselkumab/",
       "title": "Guselkumab News",
-      "count": 345
+      "count": 347
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     },
     {
       "url": "/news/psoriasis/",
@@ -2140,22 +2140,22 @@
     {
       "url": "/news/hydrochlorothiazide/",
       "title": "Hydrochlorothiazide News",
-      "count": 667
+      "count": 670
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     }
   ],
   "/drugs/ibuprofen/": [
@@ -2191,72 +2191,72 @@
     {
       "url": "/news/idebenone/",
       "title": "Idebenone News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     }
   ],
   "/drugs/idelalisib/": [
     {
       "url": "/news/idelalisib/",
       "title": "Idelalisib News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/iloprost/": [
     {
       "url": "/news/iloprost/",
       "title": "Iloprost News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     }
   ],
   "/drugs/imatinib/": [
     {
       "url": "/news/imatinib/",
       "title": "Imatinib News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/imiglucerase/": [
     {
       "url": "/news/imiglucerase/",
       "title": "Imiglucerase News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/imipenem/": [
     {
       "url": "/news/imipenem/",
       "title": "Imipenem News",
-      "count": 590
+      "count": 593
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/arthritis/",
@@ -2268,12 +2268,12 @@
     {
       "url": "/news/imiquimod/",
       "title": "Imiquimod News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/inclisiran/": [
@@ -2304,17 +2304,17 @@
     {
       "url": "/news/inebilizumab/",
       "title": "Inebilizumab News",
-      "count": 913
+      "count": 918
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     },
     {
       "url": "/news/psoriasis/",
@@ -2348,51 +2348,51 @@
     {
       "url": "/news/ipilimumab/",
       "title": "Ipilimumab News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/irbesartan/": [
     {
       "url": "/news/irbesartan/",
       "title": "Irbesartan News",
-      "count": 980
+      "count": 985
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     }
   ],
   "/drugs/isatuximab/": [
     {
       "url": "/news/isatuximab/",
       "title": "Isatuximab News",
-      "count": 574
+      "count": 577
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/asthma/",
@@ -2409,12 +2409,12 @@
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/arthritis/",
@@ -2431,24 +2431,24 @@
     {
       "url": "/news/ivosidenib/",
       "title": "Ivosidenib News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/ixekizumab/": [
     {
       "url": "/news/ixekizumab/",
       "title": "Ixekizumab News",
-      "count": 592
+      "count": 595
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/arthritis/",
@@ -2472,12 +2472,12 @@
     {
       "url": "/news/lacosamide/",
       "title": "Lacosamide News",
-      "count": 29
+      "count": 28
     },
     {
       "url": "/news/atrial-fibrillation/",
       "title": "Vorhofflimmern (atrial fibrillation) News",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/migraine/",
@@ -2501,48 +2501,48 @@
     {
       "url": "/news/lapatinib/",
       "title": "Lapatinib News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/laronidase/": [
     {
       "url": "/news/laronidase/",
       "title": "Laronidase News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     }
   ],
   "/drugs/larotrectinib/": [
     {
       "url": "/news/larotrectinib-sulfate/",
       "title": "Larotrectinib Sulfate News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/lasmiditan/": [
     {
       "url": "/news/lasmiditan-succinate/",
       "title": "Lasmiditan Succinate News",
-      "count": 184
+      "count": 189
     },
     {
       "url": "/news/obesity/",
-      "title": "obesidad (obesity) News",
-      "count": 171
+      "title": "obésité (obesity) News",
+      "count": 176
     },
     {
       "url": "/news/migraine/",
@@ -2554,12 +2554,12 @@
     {
       "url": "/news/ledipasvir/",
       "title": "Ledipasvir News",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/multiple-sclerosis/",
-      "title": "esclerosis múltiple (multiple sclerosis) News",
-      "count": 20
+      "title": "MS (multiple sclerosis) News",
+      "count": 21
     },
     {
       "url": "/news/hepatitis/",
@@ -2571,12 +2571,12 @@
     {
       "url": "/news/lefamulin-acetate/",
       "title": "Lefamulin Acetate News",
-      "count": 574
+      "count": 577
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/asthma/",
@@ -2588,12 +2588,12 @@
     {
       "url": "/news/leflunomide/",
       "title": "Leflunomide News",
-      "count": 595
+      "count": 598
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/arthritis/",
@@ -2610,24 +2610,24 @@
     {
       "url": "/news/lenalidomide/",
       "title": "Lenalidomide News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/letermovir/": [
     {
       "url": "/news/letermovir/",
       "title": "Letermovir News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/levetiracetam/": [
@@ -2646,12 +2646,12 @@
     {
       "url": "/news/levodopa/",
       "title": "Levodopa News",
-      "count": 81
+      "count": 82
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Alzheimer's (alzheimer disease) News",
-      "count": 71
+      "count": 72
     },
     {
       "url": "/news/parkinson-disease/",
@@ -2663,36 +2663,36 @@
     {
       "url": "/news/levofloxacin/",
       "title": "Levofloxacin News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/lipegfilgrastim/": [
     {
       "url": "/news/lipegfilgrastim/",
       "title": "Lipegfilgrastim News",
-      "count": 332
+      "count": 334
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     }
   ],
   "/drugs/lixisenatide/": [
     {
       "url": "/news/lixisenatide/",
       "title": "Lixisenatide News",
-      "count": 332
+      "count": 334
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     }
   ],
   "/drugs/lonafarnib/": [
@@ -2704,12 +2704,12 @@
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/arthritis/",
@@ -2733,17 +2733,17 @@
     {
       "url": "/news/lorlatinib/",
       "title": "Lorlatinib News",
-      "count": 641
+      "count": 645
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Alzheimer's (alzheimer disease) News",
-      "count": 71
+      "count": 72
     }
   ],
   "/drugs/loxapine/": [
@@ -2754,13 +2754,13 @@
     },
     {
       "url": "/news/multiple-sclerosis/",
-      "title": "esclerosis múltiple (multiple sclerosis) News",
-      "count": 20
+      "title": "MS (multiple sclerosis) News",
+      "count": 21
     },
     {
       "url": "/news/atrial-fibrillation/",
       "title": "Vorhofflimmern (atrial fibrillation) News",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/lumacaftor/": [
@@ -2772,12 +2772,12 @@
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/arthritis/",
@@ -2798,54 +2798,54 @@
     },
     {
       "url": "/news/multiple-sclerosis/",
-      "title": "esclerosis múltiple (multiple sclerosis) News",
-      "count": 20
+      "title": "MS (multiple sclerosis) News",
+      "count": 21
     },
     {
       "url": "/news/atrial-fibrillation/",
       "title": "Vorhofflimmern (atrial fibrillation) News",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/mannitol/": [
     {
       "url": "/news/mannitol/",
       "title": "Mannitol News",
-      "count": 595
+      "count": 597
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     }
   ],
   "/drugs/maraviroc/": [
     {
       "url": "/news/maraviroc/",
       "title": "Maraviroc News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/melatonin/": [
     {
       "url": "/news/melatonin/",
       "title": "Melatonin News",
-      "count": 189
+      "count": 194
     },
     {
       "url": "/news/obesity/",
-      "title": "obesidad (obesity) News",
-      "count": 171
+      "title": "obésité (obesity) News",
+      "count": 176
     },
     {
       "url": "/news/migraine/",
@@ -2857,12 +2857,12 @@
     {
       "url": "/news/melphalan-hydrochloride/",
       "title": "Melphalan Hydrochloride News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/meropenem/": [
@@ -2881,24 +2881,24 @@
     {
       "url": "/news/metformin/",
       "title": "Metformin News",
-      "count": 336
+      "count": 338
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     }
   ],
   "/drugs/methotrexate/": [
     {
       "url": "/news/methotrexate/",
       "title": "Methotrexate News",
-      "count": 590
+      "count": 593
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/arthritis/",
@@ -2910,12 +2910,12 @@
     {
       "url": "/news/methylnaltrexone-bromide/",
       "title": "Methylnaltrexone Bromide News",
-      "count": 574
+      "count": 577
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/asthma/",
@@ -2927,29 +2927,29 @@
     {
       "url": "/news/metreleptin/",
       "title": "Metreleptin News",
-      "count": 586
+      "count": 588
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/atrial-fibrillation/",
       "title": "Vorhofflimmern (atrial fibrillation) News",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/micafungin/": [
     {
       "url": "/news/micafungin/",
       "title": "Micafungin News",
-      "count": 574
+      "count": 577
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/asthma/",
@@ -2961,72 +2961,72 @@
     {
       "url": "/news/midostaurin/",
       "title": "Midostaurin News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/miglustat/": [
     {
       "url": "/news/miglustat/",
       "title": "Miglustat News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/mogamulizumab/": [
     {
       "url": "/news/mogamulizumab/",
       "title": "Mogamulizumab News",
-      "count": 572
+      "count": 575
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/mometasone/": [
     {
       "url": "/news/mometasone/",
       "title": "Mometasone News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/naltrexone/": [
     {
       "url": "/news/naltrexone/",
       "title": "Naltrexone News",
-      "count": 171
+      "count": 176
     },
     {
       "url": "/news/obesity/",
-      "title": "obesidad (obesity) News",
-      "count": 171
+      "title": "obésité (obesity) News",
+      "count": 176
     }
   ],
   "/drugs/natalizumab/": [
     {
       "url": "/news/natalizumab/",
       "title": "Natalizumab News",
-      "count": 373
+      "count": 375
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     },
     {
       "url": "/news/copd/",
@@ -3043,77 +3043,77 @@
     {
       "url": "/news/nelarabine/",
       "title": "Nelarabine News",
-      "count": 590
+      "count": 594
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/multiple-sclerosis/",
-      "title": "esclerosis múltiple (multiple sclerosis) News",
-      "count": 20
+      "title": "MS (multiple sclerosis) News",
+      "count": 21
     }
   ],
   "/drugs/neratinib/": [
     {
       "url": "/news/neratinib/",
       "title": "Neratinib News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/nevirapine/": [
     {
       "url": "/news/nevirapine/",
       "title": "Nevirapine News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/nilotinib/": [
     {
       "url": "/news/nilotinib/",
       "title": "Nilotinib News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/nintedanib/": [
     {
       "url": "/news/nintedanib/",
       "title": "Nintedanib News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/nivolumab/": [
     {
       "url": "/news/nivolumab/",
       "title": "Nivolumab News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/norethisterone/": [
@@ -3132,36 +3132,36 @@
     {
       "url": "/news/obinutuzumab/",
       "title": "Obinutuzumab News",
-      "count": 573
+      "count": 576
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/ocrelizumab/": [
     {
       "url": "/news/ocrelizumab/",
       "title": "Ocrelizumab News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/ofatumumab/": [
     {
       "url": "/news/ofatumumab/",
       "title": "Ofatumumab News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/olanzapine/": [
@@ -3173,36 +3173,36 @@
     {
       "url": "/news/depression/",
       "title": "depresión (depression) News",
-      "count": 51
+      "count": 52
     },
     {
       "url": "/news/atrial-fibrillation/",
       "title": "Vorhofflimmern (atrial fibrillation) News",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/olaparib/": [
     {
       "url": "/news/olaparib/",
       "title": "Olaparib News",
-      "count": 572
+      "count": 575
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/omalizumab/": [
     {
       "url": "/news/omalizumab/",
       "title": "Omalizumab News",
-      "count": 606
+      "count": 609
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/copd/",
@@ -3219,12 +3219,12 @@
     {
       "url": "/news/opicapone/",
       "title": "Opicapone News",
-      "count": 81
+      "count": 82
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Alzheimer's (alzheimer disease) News",
-      "count": 71
+      "count": 72
     },
     {
       "url": "/news/parkinson-disease/",
@@ -3236,12 +3236,12 @@
     {
       "url": "/news/orlistat/",
       "title": "Orlistat News",
-      "count": 322
+      "count": 327
     },
     {
       "url": "/news/obesity/",
-      "title": "obesidad (obesity) News",
-      "count": 171
+      "title": "obésité (obesity) News",
+      "count": 176
     },
     {
       "url": "/news/stroke/",
@@ -3253,29 +3253,29 @@
     {
       "url": "/news/oteracil/",
       "title": "Oteracil News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/ozanimod/": [
     {
       "url": "/news/ozanimod-hydrochloride/",
       "title": "Ozanimod Hydrochloride News",
-      "count": 599
+      "count": 603
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/multiple-sclerosis/",
-      "title": "esclerosis múltiple (multiple sclerosis) News",
-      "count": 20
+      "title": "MS (multiple sclerosis) News",
+      "count": 21
     },
     {
       "url": "/news/psoriasis/",
@@ -3287,29 +3287,29 @@
     {
       "url": "/news/paclitaxel/",
       "title": "Paclitaxel News",
-      "count": 571
+      "count": 574
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/palbociclib/": [
     {
       "url": "/news/palbociclib/",
       "title": "Palbociclib News",
-      "count": 615
+      "count": 617
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/arthritis/",
@@ -3321,12 +3321,12 @@
     {
       "url": "/news/palivizumab/",
       "title": "Palivizumab News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/palonosetron/": [
@@ -3345,101 +3345,101 @@
     {
       "url": "/news/panitumumab/",
       "title": "Panitumumab News",
-      "count": 332
+      "count": 334
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     }
   ],
   "/drugs/pazopanib/": [
     {
       "url": "/news/pazopanib/",
       "title": "Pazopanib News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/pegaspargase/": [
     {
       "url": "/news/pegaspargase/",
       "title": "Pegaspargase News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/pegfilgrastim/": [
     {
       "url": "/news/pegfilgrastim/",
       "title": "Pegfilgrastim News",
-      "count": 332
+      "count": 334
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     }
   ],
   "/drugs/pegvaliase/": [
     {
       "url": "/news/pegvaliase/",
       "title": "Pegvaliase News",
-      "count": 332
+      "count": 334
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     }
   ],
   "/drugs/pembrolizumab/": [
     {
       "url": "/news/pembrolizumab/",
       "title": "Pembrolizumab News",
-      "count": 645
+      "count": 649
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Alzheimer's (alzheimer disease) News",
-      "count": 71
+      "count": 72
     }
   ],
   "/drugs/pemetrexed/": [
     {
       "url": "/news/pemetrexed/",
       "title": "Pemetrexed News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/pemigatinib/": [
     {
       "url": "/news/pemigatinib/",
       "title": "Pemigatinib News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/perampanel/": [
@@ -3458,24 +3458,24 @@
     {
       "url": "/news/pertuzumab/",
       "title": "Pertuzumab News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/pibrentasvir/": [
     {
       "url": "/news/pibrentasvir/",
       "title": "Pibrentasvir News",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/multiple-sclerosis/",
-      "title": "esclerosis múltiple (multiple sclerosis) News",
-      "count": 20
+      "title": "MS (multiple sclerosis) News",
+      "count": 21
     },
     {
       "url": "/news/hepatitis/",
@@ -3487,36 +3487,36 @@
     {
       "url": "/news/pioglitazone/",
       "title": "Pioglitazone News",
-      "count": 332
+      "count": 334
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     }
   ],
   "/drugs/pirfenidone/": [
     {
       "url": "/news/pirfenidone/",
       "title": "Pirfenidone News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/plerixafor/": [
     {
       "url": "/news/plerixafor/",
       "title": "Plerixafor News",
-      "count": 606
+      "count": 609
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/copd/",
@@ -3533,12 +3533,12 @@
     {
       "url": "/news/pomalidomide/",
       "title": "Pomalidomide News",
-      "count": 574
+      "count": 577
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/asthma/",
@@ -3550,41 +3550,41 @@
     {
       "url": "/news/ponatinib/",
       "title": "Ponatinib News",
-      "count": 641
+      "count": 645
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Alzheimer's (alzheimer disease) News",
-      "count": 71
+      "count": 72
     }
   ],
   "/drugs/posaconazole/": [
     {
       "url": "/news/posaconazole/",
       "title": "Posaconazole News",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/atrial-fibrillation/",
       "title": "Vorhofflimmern (atrial fibrillation) News",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/prasterone/": [
     {
       "url": "/news/prasterone/",
       "title": "Prasterone News",
-      "count": 332
+      "count": 334
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     }
   ],
   "/drugs/prasugrel/": [
@@ -3596,12 +3596,12 @@
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/arthritis/",
@@ -3635,19 +3635,19 @@
     {
       "url": "/news/pretomanid/",
       "title": "Pretomanid News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     }
   ],
   "/drugs/prilocaine/": [
     {
       "url": "/news/prilocaine/",
       "title": "Prilocaine News",
-      "count": 65
+      "count": 64
     },
     {
       "url": "/news/copd/",
@@ -3657,7 +3657,7 @@
     {
       "url": "/news/atrial-fibrillation/",
       "title": "Vorhofflimmern (atrial fibrillation) News",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/migraine/",
@@ -3674,17 +3674,17 @@
     {
       "url": "/news/propranolol-hydrochloride/",
       "title": "Propranolol Hydrochloride News",
-      "count": 595
+      "count": 597
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     }
   ],
   "/drugs/raloxifene/": [
@@ -3703,24 +3703,24 @@
     {
       "url": "/news/ramucirumab/",
       "title": "Ramucirumab News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/ranibizumab/": [
     {
       "url": "/news/ranibizumab/",
       "title": "Ranibizumab News",
-      "count": 332
+      "count": 334
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     }
   ],
   "/drugs/ranolazine/": [
@@ -3739,12 +3739,12 @@
     {
       "url": "/news/rasagiline/",
       "title": "Rasagiline News",
-      "count": 81
+      "count": 82
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Alzheimer's (alzheimer disease) News",
-      "count": 71
+      "count": 72
     },
     {
       "url": "/news/parkinson-disease/",
@@ -3756,12 +3756,12 @@
     {
       "url": "/news/rasburicase/",
       "title": "Rasburicase News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     }
   ],
   "/drugs/regadenoson/": [
@@ -3785,60 +3785,60 @@
     {
       "url": "/news/regorafenib/",
       "title": "Regorafenib News",
-      "count": 571
+      "count": 574
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/relebactam/": [
     {
       "url": "/news/relebactam/",
       "title": "Relebactam News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/remdesivir/": [
     {
       "url": "/news/remdesivir/",
       "title": "Remdesivir News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     }
   ],
   "/drugs/reteplase/": [
     {
       "url": "/news/reteplase/",
       "title": "Reteplase News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     }
   ],
   "/drugs/ribociclib/": [
     {
       "url": "/news/ribociclib-succinate/",
       "title": "Ribociclib Succinate News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/rilpivirine/": [
@@ -3857,12 +3857,12 @@
     {
       "url": "/news/rimegepant/",
       "title": "Rimegepant News",
-      "count": 40
+      "count": 39
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/migraine/",
@@ -3874,24 +3874,24 @@
     {
       "url": "/news/ripretinib/",
       "title": "Ripretinib News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/risankizumab/": [
     {
       "url": "/news/risankizumab/",
       "title": "Risankizumab News",
-      "count": 341
+      "count": 343
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     },
     {
       "url": "/news/psoriasis/",
@@ -3903,12 +3903,12 @@
     {
       "url": "/news/risdiplam/",
       "title": "Risdiplam News",
-      "count": 574
+      "count": 577
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/asthma/",
@@ -3920,12 +3920,12 @@
     {
       "url": "/news/risperidone/",
       "title": "Risperidone News",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/atrial-fibrillation/",
       "title": "Vorhofflimmern (atrial fibrillation) News",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/ritonavir/": [
@@ -3944,12 +3944,12 @@
     {
       "url": "/news/rituximab/",
       "title": "Rituximab News",
-      "count": 571
+      "count": 574
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/rivaroxaban/": [
@@ -3968,75 +3968,75 @@
     {
       "url": "/news/roflumilast/",
       "title": "Roflumilast News",
-      "count": 667
+      "count": 670
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     }
   ],
   "/drugs/romosozumab/": [
     {
       "url": "/news/romosozumab/",
       "title": "Romosozumab News",
-      "count": 332
+      "count": 334
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     }
   ],
   "/drugs/rotigotine/": [
     {
       "url": "/news/rotigotine/",
       "title": "Rotigotine News",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/multiple-sclerosis/",
-      "title": "esclerosis múltiple (multiple sclerosis) News",
-      "count": 20
+      "title": "MS (multiple sclerosis) News",
+      "count": 21
     }
   ],
   "/drugs/roxadustat/": [
     {
       "url": "/news/roxadustat/",
       "title": "Roxadustat News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/rufinamide/": [
     {
       "url": "/news/rufinamide/",
       "title": "Rufinamide News",
-      "count": 596
+      "count": 600
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/multiple-sclerosis/",
-      "title": "esclerosis múltiple (multiple sclerosis) News",
-      "count": 20
+      "title": "MS (multiple sclerosis) News",
+      "count": 21
     },
     {
       "url": "/news/epilepsy/",
@@ -4048,24 +4048,24 @@
     {
       "url": "/news/ruxolitinib-phosphate/",
       "title": "Ruxolitinib Phosphate News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/sacubitril/": [
     {
       "url": "/news/sacubitril/",
       "title": "Sacubitril News",
-      "count": 352
+      "count": 354
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     },
     {
       "url": "/news/arthritis/",
@@ -4091,7 +4091,7 @@
     },
     {
       "url": "/news/crohn-disease/",
-      "title": "Crohn's disease (crohn disease) News",
+      "title": "Morbus Crohn (crohn disease) News",
       "count": 17
     },
     {
@@ -4104,24 +4104,24 @@
     {
       "url": "/news/selexipag/",
       "title": "Selexipag News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     }
   ],
   "/drugs/selinexor/": [
     {
       "url": "/news/selinexor/",
       "title": "Selinexor News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/selpercatinib/": [
@@ -4133,12 +4133,12 @@
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/migraine/",
@@ -4150,41 +4150,41 @@
     {
       "url": "/news/selumetinib-sulfate/",
       "title": "Selumetinib Sulfate News",
-      "count": 586
+      "count": 588
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/atrial-fibrillation/",
       "title": "Vorhofflimmern (atrial fibrillation) News",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/silodosin/": [
     {
       "url": "/news/silodosin/",
       "title": "Silodosin News",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/atrial-fibrillation/",
       "title": "Vorhofflimmern (atrial fibrillation) News",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/siltuximab/": [
     {
       "url": "/news/siltuximab/",
       "title": "Siltuximab News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/simvastatin/": [
@@ -4203,46 +4203,46 @@
     {
       "url": "/news/sirolimus/",
       "title": "Sirolimus News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/sitagliptin/": [
     {
       "url": "/news/sitagliptin/",
       "title": "Sitagliptin News",
-      "count": 332
+      "count": 334
     },
     {
       "url": "/news/sitagliptin-hydrochloride/",
       "title": "Sitagliptin Hydrochloride News",
-      "count": 332
+      "count": 334
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     }
   ],
   "/drugs/sofosbuvir/": [
     {
       "url": "/news/sofosbuvir/",
       "title": "Sofosbuvir News",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/multiple-sclerosis/",
-      "title": "esclerosis múltiple (multiple sclerosis) News",
-      "count": 20
+      "title": "MS (multiple sclerosis) News",
+      "count": 21
     },
     {
       "url": "/news/hepatitis/",
@@ -4254,65 +4254,65 @@
     {
       "url": "/news/sorafenib/",
       "title": "Sorafenib News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/sotatercept/": [
     {
       "url": "/news/sotatercept/",
       "title": "Sotatercept News",
-      "count": 896
+      "count": 901
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     }
   ],
   "/drugs/spironolactone/": [
     {
       "url": "/news/spironolactone/",
       "title": "Spironolactone News",
-      "count": 645
+      "count": 649
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     }
   ],
   "/drugs/sunitinib/": [
     {
       "url": "/news/sunitinib/",
       "title": "Sunitinib News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/tacrolimus/": [
     {
       "url": "/news/tacrolimus/",
       "title": "Tacrolimus News",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/arthritis/",
@@ -4329,22 +4329,22 @@
     {
       "url": "/news/tadalafil/",
       "title": "Tadalafil News",
-      "count": 128
+      "count": 127
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/atrial-fibrillation/",
       "title": "Vorhofflimmern (atrial fibrillation) News",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/migraine/",
@@ -4356,12 +4356,12 @@
     {
       "url": "/news/tagraxofusp/",
       "title": "Tagraxofusp News",
-      "count": 574
+      "count": 577
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/asthma/",
@@ -4373,36 +4373,36 @@
     {
       "url": "/news/talazoparib/",
       "title": "Talazoparib News",
-      "count": 571
+      "count": 574
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/tasimelteon/": [
     {
       "url": "/news/tasimelteon/",
       "title": "Tasimelteon News",
-      "count": 51
+      "count": 52
     },
     {
       "url": "/news/depression/",
       "title": "depresión (depression) News",
-      "count": 51
+      "count": 52
     }
   ],
   "/drugs/tasonermin/": [
     {
       "url": "/news/tasonermin/",
       "title": "Tasonermin News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/tazobactam/": [
@@ -4426,24 +4426,24 @@
     {
       "url": "/news/tecovirimat/",
       "title": "Tecovirimat News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/tegafur/": [
     {
       "url": "/news/tegafur/",
       "title": "Tegafur News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/telmisartan/": [
@@ -4460,60 +4460,60 @@
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     }
   ],
   "/drugs/temoporfin/": [
     {
       "url": "/news/temoporfin/",
       "title": "Temoporfin News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/temozolomide/": [
     {
       "url": "/news/temozolomide/",
       "title": "Temozolomide News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/temsirolimus/": [
     {
       "url": "/news/temsirolimus/",
       "title": "Temsirolimus News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/tenecteplase/": [
     {
       "url": "/news/tenecteplase/",
       "title": "Tenecteplase News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     }
   ],
   "/drugs/teprotumumab/": [
@@ -4527,12 +4527,12 @@
     {
       "url": "/news/teriflunomide/",
       "title": "Teriflunomide News",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/multiple-sclerosis/",
-      "title": "esclerosis múltiple (multiple sclerosis) News",
-      "count": 20
+      "title": "MS (multiple sclerosis) News",
+      "count": 21
     },
     {
       "url": "/news/hepatitis/",
@@ -4544,12 +4544,12 @@
     {
       "url": "/news/tezacaftor/",
       "title": "Tezacaftor News",
-      "count": 590
+      "count": 593
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/arthritis/",
@@ -4561,12 +4561,12 @@
     {
       "url": "/news/thalidomide/",
       "title": "Thalidomide News",
-      "count": 594
+      "count": 597
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/arthritis/",
@@ -4583,70 +4583,70 @@
     {
       "url": "/news/thiotepa/",
       "title": "Thiotepa News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/tigecycline/": [
     {
       "url": "/news/tigecycline/",
       "title": "Tigecycline News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/tildrakizumab/": [
     {
       "url": "/news/tildrakizumab/",
       "title": "Tildrakizumab News",
-      "count": 332
+      "count": 334
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     }
   ],
   "/drugs/timolol/": [
     {
       "url": "/news/timolol/",
       "title": "Timolol News",
-      "count": 667
+      "count": 670
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     }
   ],
   "/drugs/tipranavir/": [
     {
       "url": "/news/tipranavir/",
       "title": "Tipranavir News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/tirzepatide/": [
@@ -4665,24 +4665,24 @@
     {
       "url": "/news/tivozanib/",
       "title": "Tivozanib News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/tobramycin/": [
     {
       "url": "/news/tobramycin/",
       "title": "Tobramycin News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     }
   ],
   "/drugs/tocilizumab/": [
@@ -4701,24 +4701,24 @@
     {
       "url": "/news/tocofersolan/",
       "title": "Tocofersolan News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/tofacitinib/": [
     {
       "url": "/news/tofacitinib/",
       "title": "Tofacitinib News",
-      "count": 594
+      "count": 597
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/arthritis/",
@@ -4735,12 +4735,12 @@
     {
       "url": "/news/tolcapone/",
       "title": "Tolcapone News",
-      "count": 81
+      "count": 82
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Alzheimer's (alzheimer disease) News",
-      "count": 71
+      "count": 72
     },
     {
       "url": "/news/parkinson-disease/",
@@ -4752,96 +4752,96 @@
     {
       "url": "/news/topotecan/",
       "title": "Topotecan News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/toremifene/": [
     {
       "url": "/news/toremifene/",
       "title": "Toremifene News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/trabectedin/": [
     {
       "url": "/news/trabectedin/",
       "title": "Trabectedin News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/trametinib/": [
     {
       "url": "/news/trametinib/",
       "title": "Trametinib News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/trastuzumab/": [
     {
       "url": "/news/trastuzumab/",
       "title": "Trastuzumab News",
-      "count": 575
+      "count": 577
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/travoprost/": [
     {
       "url": "/news/travoprost/",
       "title": "Travoprost News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     }
   ],
   "/drugs/treosulfan/": [
     {
       "url": "/news/treosulfan/",
       "title": "Treosulfan News",
-      "count": 332
+      "count": 334
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     }
   ],
   "/drugs/treprostinil/": [
     {
       "url": "/news/treprostinil-sodium/",
       "title": "Treprostinil Sodium News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     }
   ],
   "/drugs/tucatinib/": [
@@ -4853,12 +4853,12 @@
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/arthritis/",
@@ -4892,12 +4892,12 @@
     {
       "url": "/news/ustekinumab/",
       "title": "Ustekinumab News",
-      "count": 341
+      "count": 343
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     },
     {
       "url": "/news/psoriasis/",
@@ -4909,46 +4909,46 @@
     {
       "url": "/news/valsartan/",
       "title": "Valsartan News",
-      "count": 667
+      "count": 670
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     }
   ],
   "/drugs/vandetanib/": [
     {
       "url": "/news/vandetanib/",
       "title": "Vandetanib News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/varenicline/": [
     {
       "url": "/news/varenicline/",
       "title": "Varenicline News",
-      "count": 88
+      "count": 89
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 75
+      "count": 76
     },
     {
       "url": "/news/migraine/",
@@ -4960,12 +4960,12 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Velpatasvir News",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/multiple-sclerosis/",
-      "title": "esclerosis múltiple (multiple sclerosis) News",
-      "count": 20
+      "title": "MS (multiple sclerosis) News",
+      "count": 21
     },
     {
       "url": "/news/hepatitis/",
@@ -4977,24 +4977,24 @@
     {
       "url": "/news/venetoclax/",
       "title": "Venetoclax News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/vernakalant/": [
     {
       "url": "/news/vernakalant-hydrochloride/",
       "title": "Vernakalant Hydrochloride News",
-      "count": 335
+      "count": 339
     },
     {
       "url": "/news/obesity/",
-      "title": "obesidad (obesity) News",
-      "count": 171
+      "title": "obésité (obesity) News",
+      "count": 176
     },
     {
       "url": "/news/stroke/",
@@ -5004,19 +5004,19 @@
     {
       "url": "/news/atrial-fibrillation/",
       "title": "Vorhofflimmern (atrial fibrillation) News",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/vilanterol/": [
     {
       "url": "/news/vilanterol/",
       "title": "Vilanterol News",
-      "count": 606
+      "count": 609
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/copd/",
@@ -5033,84 +5033,84 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Vildagliptin News",
-      "count": 332
+      "count": 334
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     }
   ],
   "/drugs/vismodegib/": [
     {
       "url": "/news/vismodegib/",
       "title": "Vismodegib News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/voclosporin/": [
     {
       "url": "/news/voclosporin/",
       "title": "Voclosporin News",
-      "count": 332
+      "count": 334
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
-      "count": 332
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 334
     }
   ],
   "/drugs/voriconazole/": [
     {
       "url": "/news/voriconazole/",
       "title": "Voriconazole News",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/atrial-fibrillation/",
       "title": "Vorhofflimmern (atrial fibrillation) News",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/vortioxetine/": [
     {
       "url": "/news/vortioxetine/",
       "title": "Vortioxetine News",
-      "count": 51
+      "count": 52
     },
     {
       "url": "/news/depression/",
       "title": "depresión (depression) News",
-      "count": 51
+      "count": 52
     }
   ],
   "/drugs/zanubrutinib/": [
     {
       "url": "/news/zanubrutinib/",
       "title": "Zanubrutinib News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/ziconotide/": [
     {
       "url": "/news/ziconotide/",
       "title": "Ziconotide News",
-      "count": 184
+      "count": 189
     },
     {
       "url": "/news/obesity/",
-      "title": "obesidad (obesity) News",
-      "count": 171
+      "title": "obésité (obesity) News",
+      "count": 176
     },
     {
       "url": "/news/migraine/",
@@ -5122,12 +5122,12 @@
     {
       "url": "/news/zidovudine/",
       "title": "Zidovudine News",
-      "count": 570
+      "count": 573
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 570
+      "count": 573
     }
   ],
   "/drugs/zinc/": [
@@ -5141,17 +5141,17 @@
     {
       "url": "/news/zonisamide/",
       "title": "Zonisamide News",
-      "count": 49
+      "count": 47
     },
     {
       "url": "/news/heart-disease/",
       "title": "Herzerkrankung (heart disease) News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/atrial-fibrillation/",
       "title": "Vorhofflimmern (atrial fibrillation) News",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/epilepsy/",

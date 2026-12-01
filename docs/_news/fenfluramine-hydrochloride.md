@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Fenfluramine Hydrochloride. 0 predicted indications."
 permalink: /news/fenfluramine-hydrochloride/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
 # Fenfluramine Hydrochloride News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="What news is there about Fenfluramine Hydrochloride?">
-<strong>Fenfluramine Hydrochloride</strong> currently has <strong>171 news articles</strong>, with 0 predicted indications.
+<strong>Fenfluramine Hydrochloride</strong> currently has <strong>176 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,15 @@ This page combines the AI-predicted indications for Fenfluramine Hydrochloride w
 <p><a href="{{ '/drugs/fenfluramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (171)
+## Related News (176)
+
+### [Les nouveaux médicaments de l’obésité ciblent désormais les adolescents et les enfants de moins de 12 ans - Le Monde.fr](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOcVpaRUV2bVRtbjNsc1NkWEhVekNraURWOFl0YXN6SldLbzREVW9OX04xM1ctQlhKOUJTR2RQd2RfU1d6TzNsNTQxdklGTTNqLVNJeUM5NzRDWFpJRHpSbTA0U2VWLURFX0Zvd2lBdlBpQ2FsblhYTWVCVGV0cm85VGYyaEFPZG1pY3d2TENuMTl4WWJxaGNHd2gteFdETGc2NGRocXJmekZxbTlpTGYxME4xTzdLamp0SHZoaUNDaGVhaVN3S2xmNWp4V3FRbFlCaDZCWDRFWmxxSEJvX2FCOUpKYTBlQmRvYWE5bGxEbXd0N1JxbG95czYxU3hNNkhpUmlzQW10MTA?oc=5)
+
+2026-11-30 <span class="news-indication-tag">obésité</span>
+
+Source: [Le Monde.fr](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOcVpaRUV2bVRtbjNsc1NkWEhVekNraURWOFl0YXN6SldLbzREVW9OX04xM1ctQlhKOUJTR2RQd2RfU1d6TzNsNTQxdklGTTNqLVNJeUM5NzRDWFpJRHpSbTA0U2VWLURFX0Zvd2lBdlBpQ2FsblhYTWVCVGV0cm85VGYyaEFPZG1pY3d2TENuMTl4WWJxaGNHd2gteFdETGc2NGRocXJmekZxbTlpTGYxME4xTzdLamp0SHZoaUNDaGVhaVN3S2xmNWp4V3FRbFlCaDZCWDRFWmxxSEJvX2FCOUpKYTBlQmRvYWE5bGxEbXd0N1JxbG95czYxU3hNNkhpUmlzQW10MTA?oc=5)
+
+---
 
 ### [El Hospital Universitario Rey Juan Carlos aborda la obesidad infantil desde la prevención hasta los nuevos tratamientos](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVEpob21tcjBRWW5DaGNvZElwQjV5RDB1b2d1R29iZF9wRlpiOXFEV2U3U3BnSTVFcjE4THUzWXdWdmVGcG9oMmpxWFRpRFlHcnpEVWVUZkIwME1qVVZhQ2NyV3NJU0FwU240NEFydkxBYmN5UFJ1ZDNUenNuTWF4Y2RRYXJSdEJaR2NFU2ViLUQyU0haMlUyRUp1VmJKWThldG1zMnM1ei1sNERmQ3l1Ujd4eHA?oc=5)
 
@@ -55,6 +63,14 @@ Source: [Gaceta Médica](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdU
 
 ---
 
+### [Obésité : derrière la ruée sur les nouveaux traitements, des détournements préoccupants - Le Monde.fr](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPalhPVDdVeGlzNUw0ZFBiZThHWVFwaXRtbVZ1Qi1uUE9tellMWExzVG1YMDlXY0NNWFA3di1uSmZ6al90eTdzOFd4RGhENHRDb3A2cHlGOWdWaUZ4bjFGRk14aVZOTy1tSXZQam9ubEZxbmc2OHAycWU2ek1JalNlSlFKdXZOcC1BV051WjBpY2tvTHhUMWtZMDdJTXVxdlpiYXlxVXRoTmM2cU5MZTNvU1YyU3ZwbW5TTjdIODhBczFYX0N4LTl3NC14UzFCZmJ3TXYxaUVhVWVOVDY5RlBlY3FsT2c4dkVObTk1ag?oc=5)
+
+2026-11-30 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">obésité</span>
+
+Source: [Le Monde.fr](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPalhPVDdVeGlzNUw0ZFBiZThHWVFwaXRtbVZ1Qi1uUE9tellMWExzVG1YMDlXY0NNWFA3di1uSmZ6al90eTdzOFd4RGhENHRDb3A2cHlGOWdWaUZ4bjFGRk14aVZOTy1tSXZQam9ubEZxbmc2OHAycWU2ek1JalNlSlFKdXZOcC1BV051WjBpY2tvTHhUMWtZMDdJTXVxdlpiYXlxVXRoTmM2cU5MZTNvU1YyU3ZwbW5TTjdIODhBczFYX0N4LTl3NC14UzFCZmJ3TXYxaUVhVWVOVDY5RlBlY3FsT2c4dkVObTk1ag?oc=5)
+
+---
+
 ### [Douleurs, carences, allergies… Enza Linxe, 24 ans, raconte son enfer après une chirurgie de l’obésité et plus de 60 kilos perdus - Midi Libre](https://news.google.com/rss/articles/CBMigAJBVV95cUxNTXlFMWFUWFViSDVZc19YMjh2bmU3OWRhakYxR25MR2NhTDBfNWgzM3dLaDNhVHJXSFREb2FSVjZPSHhwUzZlbkQ3dmtHaDE5WEh6djZfVXJBSTY5eHhlZHlaUVdsOFhMeW9qRFFkLXoxUlJ1ZHJnTk5fNVJ0UFIxMWY2QnpnR0FpZ0tSRTNTNlNyUnlHQm5fNmgwcWhPNFpkclNBbGJ3bDN4R2kyZlh4bTFWak9hS0NnM1daYnhIY0FOSVRYV19LREIwRGFEbmdxRTc1S2dodWZKVDMwdHJyTk5saWcxQm9WMEUydVRBbWl4MklMUU9Ud3Btazd5UnU0?oc=5)
 
 2026-11-30 <span class="news-indication-tag">obésité</span>
@@ -63,11 +79,35 @@ Source: [Midi Libre](https://news.google.com/rss/articles/CBMigAJBVV95cUxNTXlFMW
 
 ---
 
+### [Da farmaci per il diabete a scorciatoie per dimagrire: anche in Romagna arriva la "Ozempic mania"](https://news.google.com/rss/articles/CBMilgFBVV95cUxOc1MtVGx2dTJYbXpsUEh2UEEzU3hqbFZwejZ5QXlxZ1d2YzRlMUc5Yl9KWC16Vk16N1hOcGVwN3ZMV0wyUDFlZlFzRDRYVU12NDRyem9NUXRuODZJdms0cHk4WlZkcmFCZFBQbWE3cGdKdUZFX1V5b181c18xSDdZTkNTNG1VWVJaUGtBX0xVUVF5U3JzV1E?oc=5)
+
+2026-11-30 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">obesità</span>
+
+Source: [ForlìToday](https://news.google.com/rss/articles/CBMilgFBVV95cUxOc1MtVGx2dTJYbXpsUEh2UEEzU3hqbFZwejZ5QXlxZ1d2YzRlMUc5Yl9KWC16Vk16N1hOcGVwN3ZMV0wyUDFlZlFzRDRYVU12NDRyem9NUXRuODZJdms0cHk4WlZkcmFCZFBQbWE3cGdKdUZFX1V5b181c18xSDdZTkNTNG1VWVJaUGtBX0xVUVF5U3JzV1E?oc=5)
+
+---
+
+### [Ultraprocesados y metabolismo en la infancia - Consumer Eroski](https://news.google.com/rss/articles/CBMingFBVV95cUxNUlNyR2J6WVBvTTh2ZWFULW5XZGFHeThQYUNwWHVMM1dDWjltZVcySlY2WHFucW5kTnhUeGN0dHhEWUw0RlpGV3JKLVZWcW13ckdHVzExeDlUd19CaEpfVkNpckhTXzkzak1FaHFyUU9oYWpncUJtYnRWXzktM1QwOExPQjAtQTBXblRKMmJ6aVFKdDBmd2pSa2Y0RFZRZw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesidad</span>
+
+Source: [Consumer Eroski](https://news.google.com/rss/articles/CBMingFBVV95cUxNUlNyR2J6WVBvTTh2ZWFULW5XZGFHeThQYUNwWHVMM1dDWjltZVcySlY2WHFucW5kTnhUeGN0dHhEWUw0RlpGV3JKLVZWcW13ckdHVzExeDlUd19CaEpfVkNpckhTXzkzak1FaHFyUU9oYWpncUJtYnRWXzktM1QwOExPQjAtQTBXblRKMmJ6aVFKdDBmd2pSa2Y0RFZRZw?oc=5)
+
+---
+
 ### [Racionar la medicación contra la obesidad para ahorrar: «Se puede echar a perder dentro del dispositivo de administración» - La Voz de Galicia](https://news.google.com/rss/articles/CBMiowJBVV95cUxNbWVQZW9ZYTVlakpTSm53NHIzSlY3UE1ETEV0QUxUSFM0djY1VXYyd3ZjQ2RhaHdFcGJmRlAwcTA1bHRoQnAyYVJRS3VKdGdEaG15RlQ3ckdvaWxBd1JieXdjdWFESF95TmU5ZFZOVXFkVHdVbmJVaE96Y3JJM0VwYWo2WUtlSXdRZjlmSkFDbXJLWjdNd1BSeldYOGd4ekV2S3Qwbl8wQ0M4dzJGU1Y2SXRpa2tQZnVnVUpvTU54dldEbGR6SlBDa2VJaW9MS0M1SFgwSFRqYzlPQS1PNGxsT3hKOU5scGpER2M4TmRvaW14d3lNdnVoN0JpbDkxU3BGRzFjQm5mc1RVa3BiSlFQVWpHdWYyb0VpUldiLURETlowb0HSAagCQVVfeXFMT2FaMmVNYlVXYWRQVnRhaFdsSVNWNHZpUXZTT3NoaWtWVUx1VHdneTRHaXFFNm1QWmg5M2YwLVFreXBVN1RRaHZWQ1Jxd3VQdEQzOUtPYmZiMW16a1JVUHA0aGoxbk9yUU1JVVFwQ2s2OVB1T0I2T19abE81X2JsS2NYems3TDFpYnIwbmJRM3RMOXBsZEM1QlU2Z0FiMzRxUzByWmljaG5RbTUtSkFEWVJ0M1NYQXptS0I0TnJFUGdxWnhFakliaWJxYzJRVlNhb25WMWkyYl82UjRteHFWdV9GamVPTzNsVXhmT1NyX0I0bExjSTBuMmtXZ3lQNExzNS1IMXh2b2RvcS0wZkxBOGt1OFFrbGIxMU5WVWtYaW1lWXZGZ1EtN0Q?oc=5)
 
 2026-11-30 <span class="news-indication-tag">obesidad</span>
 
 Source: [La Voz de Galicia](https://news.google.com/rss/articles/CBMiowJBVV95cUxNbWVQZW9ZYTVlakpTSm53NHIzSlY3UE1ETEV0QUxUSFM0djY1VXYyd3ZjQ2RhaHdFcGJmRlAwcTA1bHRoQnAyYVJRS3VKdGdEaG15RlQ3ckdvaWxBd1JieXdjdWFESF95TmU5ZFZOVXFkVHdVbmJVaE96Y3JJM0VwYWo2WUtlSXdRZjlmSkFDbXJLWjdNd1BSeldYOGd4ekV2S3Qwbl8wQ0M4dzJGU1Y2SXRpa2tQZnVnVUpvTU54dldEbGR6SlBDa2VJaW9MS0M1SFgwSFRqYzlPQS1PNGxsT3hKOU5scGpER2M4TmRvaW14d3lNdnVoN0JpbDkxU3BGRzFjQm5mc1RVa3BiSlFQVWpHdWYyb0VpUldiLURETlowb0HSAagCQVVfeXFMT2FaMmVNYlVXYWRQVnRhaFdsSVNWNHZpUXZTT3NoaWtWVUx1VHdneTRHaXFFNm1QWmg5M2YwLVFreXBVN1RRaHZWQ1Jxd3VQdEQzOUtPYmZiMW16a1JVUHA0aGoxbk9yUU1JVVFwQ2s2OVB1T0I2T19abE81X2JsS2NYems3TDFpYnIwbmJRM3RMOXBsZEM1QlU2Z0FiMzRxUzByWmljaG5RbTUtSkFEWVJ0M1NYQXptS0I0TnJFUGdxWnhFakliaWJxYzJRVlNhb25WMWkyYl82UjRteHFWdV9GamVPTzNsVXhmT1NyX0I0bExjSTBuMmtXZ3lQNExzNS1IMXh2b2RvcS0wZkxBOGt1OFFrbGIxMU5WVWtYaW1lWXZGZ1EtN0Q?oc=5)
+
+---
+
+### [Una enfermedad que avanza en silencio - La Vanguardia](https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ084V2NUNkpGSmdjYmRPRXJCNHdoOUkzRTBla09LNGNKQU95MmNEdmRMY3BjcnVSSlFHT1ota1hXb1ZFWnlrZGZzelBTRmpTMi1SMmJITGlEcFFmSzFMNGtMZDhjS09pM1M2QVpVUmRLR2hxR0JUQWU0bkdXSGhRTEF0UWtZS3pWeWxhSklQNUtkc0F2MDJSYzJraVBad05hTjcyRl9Wa9IBrAFBVV95cUxPbHloQlRXX3F5OWMtWjBFRGxYa3FreXpIcGI5MVhicWs5NHBxLUhPLUJOMHduSjZpZUxUbnowWXhzODc0VFdlTG1ZRzg3TnFTdjNLTnhmYVozUlR6eUZMMDk1NU5nNlJhNXJxX09BbU1ERmNLSWpoQ3czQlBoNmxQTk1maXlIWW9NNXF5TU1wOXd5dXZyZkM1QUMzcjRPYVhIUHgwczBNVll0UWc3?oc=5)
+
+2026-11-30 <span class="news-indication-tag">obesidad</span>
+
+Source: [La Vanguardia](https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ084V2NUNkpGSmdjYmRPRXJCNHdoOUkzRTBla09LNGNKQU95MmNEdmRMY3BjcnVSSlFHT1ota1hXb1ZFWnlrZGZzelBTRmpTMi1SMmJITGlEcFFmSzFMNGtMZDhjS09pM1M2QVpVUmRLR2hxR0JUQWU0bkdXSGhRTEF0UWtZS3pWeWxhSklQNUtkc0F2MDJSYzJraVBad05hTjcyRl9Wa9IBrAFBVV95cUxPbHloQlRXX3F5OWMtWjBFRGxYa3FreXpIcGI5MVhicWs5NHBxLUhPLUJOMHduSjZpZUxUbnowWXhzODc0VFdlTG1ZRzg3TnFTdjNLTnhmYVozUlR6eUZMMDk1NU5nNlJhNXJxX09BbU1ERmNLSWpoQ3czQlBoNmxQTk1maXlIWW9NNXF5TU1wOXd5dXZyZkM1QUMzcjRPYVhIUHgwczBNVll0UWc3?oc=5)
 
 ---
 
