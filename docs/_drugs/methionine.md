@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Methionine (Maapliv) is authorised in the EU for acute decompensation episodes of maple syrup urine disease (MSUD) in patients who cannot use an oral or enteral BCAA-free formulation.
+Methionine (Maapliv) has been authorised in the EU (current status: see the Quick Overview and the table under EU Market Information) for acute decompensation episodes of maple syrup urine disease (MSUD) in patients who cannot use an oral or enteral BCAA-free formulation.
 The TxGNN model predicts it may be effective for **acne (disease)**, but **no clinical trials** and only **2 loosely related publications** (a case report and a small cohort study) exist, and neither shows that methionine treats acne.
 The prediction should be treated as a computational hypothesis rather than an evidence-backed repurposing candidate.
+
+<!-- review:begin eu-lic-20261201e-methionine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Methionine (Maapliv) is authorised in the EU for acute" The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-methionine-1 -->
 
 ## Quick Overview
 
@@ -106,6 +112,19 @@ The prediction rests on a model score alone. No trials exist, and the two retrie
 - Label warnings and contraindications from the SmPC, followed by a safety review
 - Preclinical or clinical evidence that studies methionine directly in acne
 - A review of homocysteine-related risk before any supplementation hypothesis is pursued
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Methionine (Maapliv) is authorised in the EU for acute" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

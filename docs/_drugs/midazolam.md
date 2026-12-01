@@ -38,9 +38,15 @@ Evidence Level: **L3** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Midazolam is a benzodiazepine, authorised in the EU (as Buccolam) for prolonged, acute convulsive seizures in infants, children and adults.
+Midazolam is a benzodiazepine, which has been authorised in the EU (as Buccolam; current status: see the Quick Overview and the table under EU Market Information) for prolonged, acute convulsive seizures in infants, children and adults.
 The TxGNN model predicts it may be effective for **insomnia**, supported by **2 registered clinical trials** (both indirect) and **10 publications**, several of which are older studies of oral midazolam as a hypnotic.
 The evidence is suggestive but dated, and it does not yet support a development decision.
+
+<!-- review:begin eu-lic-20261201e-midazolam-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "authorised in the EU (as Buccolam) for" The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-midazolam-1 -->
 
 ---
 
@@ -144,6 +150,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The only EU authorisation is cancelled, and safety label data are missing" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Midazolam In Sodium Chloride (midazolam) prescribing information, WG Critical Care, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f051776f-94c5-4e34-80ed-f45b9c36881e) |
+| 2026-12-01 | "authorised in the EU (as Buccolam) for" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

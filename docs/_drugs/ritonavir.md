@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 ## One-Sentence Summary
 
-Ritonavir is an antiretroviral medicine approved in the EU, used together with other antiretroviral agents to treat HIV-1 infection.
+Ritonavir is an antiretroviral medicine that has been approved in the EU (current status: see the Quick Overview and the table under EU Market Information), used together with other antiretroviral agents to treat HIV-1 infection.
 The TxGNN model's top-ranked prediction is **feline acquired immunodeficiency syndrome**, a veterinary disease, and there are **0 clinical trials** and **0 publications** that directly study it.
 The evidence therefore rests on the model prediction alone.
+
+<!-- review:begin eu-lic-20261201e-ritonavir-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "medicine approved in the EU, used together" The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-ritonavir-1 -->
 
 ## Quick Overview
 
@@ -121,11 +127,12 @@ The predicted indication is a veterinary disease with no clinical trials and no 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Norvir (ritonavir) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2849298e-de6e-47bb-8194-56e075b33fc3) |
+| 2026-12-01 | "medicine approved in the EU, used together" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

@@ -668,9 +668,9 @@
    "file": "amlodipine.md",
    "action": "correct",
    "claim": "The drug is marketed in this country, with all 8 of 8 licences valid.",
-   "replacement": "The drug is marketed in this country.",
-   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
-   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 12 張，有效 8 張、撤銷／失效 4 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+   "replacement": "The current EU authorisation status is shown in the Quick Overview and in the table under EU Market Information.",
+   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Updated 2026-12-01: present-tense EU authorisation/marketing statement removed; current status in the Quick Overview and the table under EU Market Information.",
+   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 12 張，有效 8 張、撤銷／失效 4 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）；2026-12-01 寫死狀態句改寫：Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
    "sources": [
     {
      "title": "EMA – Medicines (centrally authorised)",
@@ -678,9 +678,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "Removed: \"with all 8 of 8 licences valid\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "eu-lic-20261106-amlodipine-3",
@@ -703,6 +703,28 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 EMA 許可張數（當日數字，之後會過期）改成指向概覽表與程式許可證表、不寫數字；更正內容不變"
+    },
+    {
+     "id": "eu-lic-20261106-amlodipine-3",
+     "drug": "amlodipine",
+     "file": "amlodipine.md",
+     "action": "correct",
+     "claim": "The drug is marketed in this country, with all 8 of 8 licences valid.",
+     "replacement": "The drug is marketed in this country.",
+     "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
+     "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 12 張，有效 8 張、撤銷／失效 4 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+     "sources": [
+      {
+       "title": "EMA – Medicines (centrally authorised)",
+       "url": "https://www.ema.europa.eu/en/medicines",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removed: \"with all 8 of 8 licences valid\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
    ]
   },
@@ -1044,9 +1066,9 @@
    "file": "arsenic_trioxide.md",
    "action": "correct",
    "claim": "The drug is marketed, with 3 of 3 licences valid.",
-   "replacement": "The drug is marketed.",
-   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
-   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 4 張，有效 3 張、撤銷／失效 1 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+   "replacement": "",
+   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Updated 2026-12-01: present-tense EU authorisation/marketing statement removed; current status in the Quick Overview and the table under EU Market Information.",
+   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 4 張，有效 3 張、撤銷／失效 1 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）；2026-12-01 寫死狀態句改寫：Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
    "sources": [
     {
      "title": "EMA – Medicines (centrally authorised)",
@@ -1054,9 +1076,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "Removed: \"with 3 of 3 licences valid\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "eu-lic-20261106-arsenic_trioxide-2",
@@ -1079,8 +1101,31 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 EMA 許可張數（當日數字，之後會過期）改成指向概覽表與程式許可證表、不寫數字；更正內容不變"
+    },
+    {
+     "id": "eu-lic-20261106-arsenic_trioxide-2",
+     "drug": "arsenic_trioxide",
+     "file": "arsenic_trioxide.md",
+     "action": "correct",
+     "claim": "The drug is marketed, with 3 of 3 licences valid.",
+     "replacement": "The drug is marketed.",
+     "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
+     "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 4 張，有效 3 張、撤銷／失效 1 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+     "sources": [
+      {
+       "title": "EMA – Medicines (centrally authorised)",
+       "url": "https://www.ema.europa.eu/en/medicines",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removed: \"with 3 of 3 licences valid\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
-   ]
+   ],
+   "anchor": "Advancing MDS as a research question is reasonable, but the current evidence does not justify progression for the exact term."
   },
   {
    "id": "eu-lic-20261106-arsenic_trioxide-3",
@@ -5417,9 +5462,9 @@
    "file": "entacapone.md",
    "action": "correct",
    "claim": "All four EU authorizations are valid, and the drug is marketed.",
-   "replacement": "The drug is marketed.",
-   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
-   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 7 張，有效 7 張、撤銷／失效 0 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+   "replacement": "",
+   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Updated 2026-12-01: present-tense EU authorisation/marketing statement removed; current status in the Quick Overview and the table under EU Market Information.",
+   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 7 張，有效 7 張、撤銷／失效 0 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）；2026-12-01 寫死狀態句改寫：Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
    "sources": [
     {
      "title": "EMA – Medicines (centrally authorised)",
@@ -5427,9 +5472,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "Removed: \"All four EU authorizations are valid, and t\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "eu-lic-20261106-entacapone-2",
@@ -5452,8 +5497,31 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 EMA 許可張數（當日數字，之後會過期）改成指向概覽表與程式許可證表、不寫數字；更正內容不變"
+    },
+    {
+     "id": "eu-lic-20261106-entacapone-2",
+     "drug": "entacapone",
+     "file": "entacapone.md",
+     "action": "correct",
+     "claim": "All four EU authorizations are valid, and the drug is marketed.",
+     "replacement": "The drug is marketed.",
+     "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
+     "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 7 張，有效 7 張、撤銷／失效 0 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+     "sources": [
+      {
+       "title": "EMA – Medicines (centrally authorised)",
+       "url": "https://www.ema.europa.eu/en/medicines",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removed: \"All four EU authorizations are valid, and t\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
-   ]
+   ],
+   "anchor": "only a speculative mechanistic link."
   },
   {
    "id": "eu-lic-20261031-epinephrine-1",
@@ -7120,9 +7188,9 @@
    "file": "indacaterol.md",
    "action": "correct",
    "claim": "The drug is marketed in this country, with 3 valid licences of 3.",
-   "replacement": "The drug is marketed in this country.",
-   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
-   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 10 張，有效 8 張、撤銷／失效 2 張；「N valid licences of N」的總數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+   "replacement": "",
+   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Updated 2026-12-01: present-tense EU authorisation/marketing statement removed; current status in the Quick Overview and the table under EU Market Information.",
+   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 10 張，有效 8 張、撤銷／失效 2 張；「N valid licences of N」的總數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）；2026-12-01 寫死狀態句改寫：Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
    "sources": [
     {
      "title": "EMA – Medicines (centrally authorised)",
@@ -7130,9 +7198,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "Removed: \"with 3 valid licences of 3\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：76948f4ff3（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "eu-lic-20261106-indacaterol-1",
@@ -7155,8 +7223,31 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：76948f4ff3（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 EMA 許可張數（當日數字，之後會過期）改成指向概覽表與程式許可證表、不寫數字；更正內容不變"
+    },
+    {
+     "id": "eu-lic-20261106-indacaterol-1",
+     "drug": "indacaterol",
+     "file": "indacaterol.md",
+     "action": "correct",
+     "claim": "The drug is marketed in this country, with 3 valid licences of 3.",
+     "replacement": "The drug is marketed in this country.",
+     "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
+     "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 10 張，有效 8 張、撤銷／失效 2 張；「N valid licences of N」的總數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+     "sources": [
+      {
+       "title": "EMA – Medicines (centrally authorised)",
+       "url": "https://www.ema.europa.eu/en/medicines",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removed: \"with 3 valid licences of 3\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：76948f4ff3（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
-   ]
+   ],
+   "anchor": "is driven by a V2 receptor defect."
   },
   {
    "id": "eu-lic-20261106-indacaterol-2",
@@ -7164,9 +7255,9 @@
    "file": "indacaterol.md",
    "action": "correct",
    "claim": "- Verification of current regulatory and availability status, given that the drug is marketed in this country with 3 valid licences of 3",
-   "replacement": "- Verification of current regulatory and availability status, given that the drug is marketed in this country",
-   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
-   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 10 張，有效 8 張、撤銷／失效 2 張；「N valid licences of N」的總數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+   "replacement": "- Verification of current regulatory and availability status",
+   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Updated 2026-12-01: present-tense EU authorisation/marketing statement removed; current status in the Quick Overview and the table under EU Market Information.",
+   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 10 張，有效 8 張、撤銷／失效 2 張；「N valid licences of N」的總數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）；2026-12-01 寫死狀態句改寫：Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
    "sources": [
     {
      "title": "EMA – Medicines (centrally authorised)",
@@ -7174,9 +7265,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "Removed: \"with 3 valid licences of 3\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：76948f4ff3（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "eu-lic-20261106-indacaterol-2",
@@ -7199,6 +7290,28 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：76948f4ff3（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 EMA 許可張數（當日數字，之後會過期）改成指向概覽表與程式許可證表、不寫數字；更正內容不變"
+    },
+    {
+     "id": "eu-lic-20261106-indacaterol-2",
+     "drug": "indacaterol",
+     "file": "indacaterol.md",
+     "action": "correct",
+     "claim": "- Verification of current regulatory and availability status, given that the drug is marketed in this country with 3 valid licences of 3",
+     "replacement": "- Verification of current regulatory and availability status, given that the drug is marketed in this country",
+     "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
+     "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 10 張，有效 8 張、撤銷／失效 2 張；「N valid licences of N」的總數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+     "sources": [
+      {
+       "title": "EMA – Medicines (centrally authorised)",
+       "url": "https://www.ema.europa.eu/en/medicines",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removed: \"with 3 valid licences of 3\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：76948f4ff3（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
    ]
   },
@@ -7610,9 +7723,9 @@
    "file": "insulin_lispro.md",
    "action": "correct",
    "claim": "The drug is marketed, with all 4 of 4 EU authorizations valid.",
-   "replacement": "The drug is marketed.",
-   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
-   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 6 張，有效 5 張、撤銷／失效 1 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+   "replacement": "",
+   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Updated 2026-12-01: present-tense EU authorisation/marketing statement removed; current status in the Quick Overview and the table under EU Market Information.",
+   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 6 張，有效 5 張、撤銷／失效 1 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）；2026-12-01 寫死狀態句改寫：Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
    "sources": [
     {
      "title": "EMA – Medicines (centrally authorised)",
@@ -7620,9 +7733,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "Removed: \"with all 4 of 4 EU authorizations valid\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "eu-lic-20261106-insulin_lispro-1",
@@ -7645,8 +7758,31 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 EMA 許可張數（當日數字，之後會過期）改成指向概覽表與程式許可證表、不寫數字；更正內容不變"
+    },
+    {
+     "id": "eu-lic-20261106-insulin_lispro-1",
+     "drug": "insulin_lispro",
+     "file": "insulin_lispro.md",
+     "action": "correct",
+     "claim": "The drug is marketed, with all 4 of 4 EU authorizations valid.",
+     "replacement": "The drug is marketed.",
+     "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
+     "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 6 張，有效 5 張、撤銷／失效 1 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+     "sources": [
+      {
+       "title": "EMA – Medicines (centrally authorised)",
+       "url": "https://www.ema.europa.eu/en/medicines",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removed: \"with all 4 of 4 EU authorizations valid\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
-   ]
+   ],
+   "anchor": "rather than a plausible treatment effect."
   },
   {
    "id": "eu-lic-20261106-insulin_lispro-2",
@@ -7654,9 +7790,9 @@
    "file": "insulin_lispro.md",
    "action": "correct",
    "claim": "- Clarification of the current EU regulatory status: the drug is marketed, with 4 of 4 licenses valid",
-   "replacement": "- Clarification of the current EU regulatory status: the drug is marketed",
-   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
-   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 6 張，有效 5 張、撤銷／失效 1 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+   "replacement": "- Clarification of the current EU regulatory status",
+   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Updated 2026-12-01: present-tense EU authorisation/marketing statement removed; current status in the Quick Overview and the table under EU Market Information.",
+   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 6 張，有效 5 張、撤銷／失效 1 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）；2026-12-01 寫死狀態句改寫：Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
    "sources": [
     {
      "title": "EMA – Medicines (centrally authorised)",
@@ -7664,9 +7800,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "Removed: \"with 4 of 4 licenses valid\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "eu-lic-20261106-insulin_lispro-2",
@@ -7689,6 +7825,28 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 EMA 許可張數（當日數字，之後會過期）改成指向概覽表與程式許可證表、不寫數字；更正內容不變"
+    },
+    {
+     "id": "eu-lic-20261106-insulin_lispro-2",
+     "drug": "insulin_lispro",
+     "file": "insulin_lispro.md",
+     "action": "correct",
+     "claim": "- Clarification of the current EU regulatory status: the drug is marketed, with 4 of 4 licenses valid",
+     "replacement": "- Clarification of the current EU regulatory status: the drug is marketed",
+     "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
+     "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 6 張，有效 5 張、撤銷／失效 1 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+     "sources": [
+      {
+       "title": "EMA – Medicines (centrally authorised)",
+       "url": "https://www.ema.europa.eu/en/medicines",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removed: \"with 4 of 4 licenses valid\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
    ]
   },
@@ -7788,9 +7946,9 @@
    "file": "irbesartan.md",
    "action": "correct",
    "claim": "The condition is a hypertensive emergency where ARBs carry notable renal and potassium risks, and the drug is marketed, with all 5 authorizations currently valid.",
-   "replacement": "The condition is a hypertensive emergency where ARBs carry notable renal and potassium risks, and the drug is marketed.",
-   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
-   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可的筆數／狀態與句中張數不符；只刪張數片段，臨床理由與下一步說明保留",
+   "replacement": "The condition is a hypertensive emergency where ARBs carry notable renal and potassium risks.",
+   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Updated 2026-12-01: present-tense EU authorisation/marketing statement removed; current status in the Quick Overview and the table under EU Market Information.",
+   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可的筆數／狀態與句中張數不符；只刪張數片段，臨床理由與下一步說明保留；2026-12-01 寫死狀態句改寫：Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
    "sources": [
     {
      "title": "EMA – Medicines (centrally authorised)",
@@ -7798,9 +7956,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "Removed: \"with all 5 authorizations currently valid\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：7a71842760（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "eu-lic-20261106-irbesartan-2",
@@ -7823,6 +7981,28 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：7a71842760（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 EMA 許可張數（當日數字，之後會過期）改成指向概覽表與程式許可證表、不寫數字；更正內容不變"
+    },
+    {
+     "id": "eu-lic-20261106-irbesartan-2",
+     "drug": "irbesartan",
+     "file": "irbesartan.md",
+     "action": "correct",
+     "claim": "The condition is a hypertensive emergency where ARBs carry notable renal and potassium risks, and the drug is marketed, with all 5 authorizations currently valid.",
+     "replacement": "The condition is a hypertensive emergency where ARBs carry notable renal and potassium risks, and the drug is marketed.",
+     "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
+     "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可的筆數／狀態與句中張數不符；只刪張數片段，臨床理由與下一步說明保留",
+     "sources": [
+      {
+       "title": "EMA – Medicines (centrally authorised)",
+       "url": "https://www.ema.europa.eu/en/medicines",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removed: \"with all 5 authorizations currently valid\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：7a71842760（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
    ]
   },
@@ -8676,9 +8856,9 @@
    "file": "memantine.md",
    "action": "correct",
    "claim": "In addition, the drug is marketed, with 8 valid licences out of 8.",
-   "replacement": "In addition, the drug is marketed.",
-   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
-   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 9 張，有效 8 張、撤銷／失效 1 張；「N valid licences of N」的總數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+   "replacement": "",
+   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Updated 2026-12-01: present-tense EU authorisation/marketing statement removed; current status in the Quick Overview and the table under EU Market Information.",
+   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 9 張，有效 8 張、撤銷／失效 1 張；「N valid licences of N」的總數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）；2026-12-01 寫死狀態句改寫：Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
    "sources": [
     {
      "title": "EMA – Medicines (centrally authorised)",
@@ -8686,9 +8866,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "Removed: \"with 8 valid licences out of 8\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：76948f4ff3（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "eu-lic-20261106-memantine-3",
@@ -8711,8 +8891,31 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：76948f4ff3（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 EMA 許可張數（當日數字，之後會過期）改成指向概覽表與程式許可證表、不寫數字；更正內容不變"
+    },
+    {
+     "id": "eu-lic-20261106-memantine-3",
+     "drug": "memantine",
+     "file": "memantine.md",
+     "action": "correct",
+     "claim": "In addition, the drug is marketed, with 8 valid licences out of 8.",
+     "replacement": "In addition, the drug is marketed.",
+     "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
+     "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 9 張，有效 8 張、撤銷／失效 1 張；「N valid licences of N」的總數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+     "sources": [
+      {
+       "title": "EMA – Medicines (centrally authorised)",
+       "url": "https://www.ema.europa.eu/en/medicines",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removed: \"with 8 valid licences out of 8\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：76948f4ff3（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
-   ]
+   ],
+   "anchor": "The evidence level is L5."
   },
   {
    "id": "eu-lic-20261106-mepolizumab-1",
@@ -10052,9 +10255,9 @@
    "file": "olanzapine.md",
    "action": "correct",
    "claim": "- Clarification of the regulatory status of olanzapine in the EU, which is currently marketed with 9 valid licences of 9.",
-   "replacement": "- Clarification of the regulatory status of olanzapine in the EU, which is currently marketed.",
-   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
-   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可的筆數／狀態與句中張數不符；只刪張數片段，臨床理由與下一步說明保留",
+   "replacement": "- Clarification of the regulatory status of olanzapine in the EU.",
+   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Updated 2026-12-01: present-tense EU authorisation/marketing statement removed; current status in the Quick Overview and the table under EU Market Information.",
+   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可的筆數／狀態與句中張數不符；只刪張數片段，臨床理由與下一步說明保留；2026-12-01 寫死狀態句改寫：Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
    "sources": [
     {
      "title": "EMA – Medicines (centrally authorised)",
@@ -10062,9 +10265,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "Removed: \"with 9 valid licences of 9\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：7a71842760（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "eu-lic-20261106-olanzapine-3",
@@ -10087,6 +10290,28 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：7a71842760（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 EMA 許可張數（當日數字，之後會過期）改成指向概覽表與程式許可證表、不寫數字；更正內容不變"
+    },
+    {
+     "id": "eu-lic-20261106-olanzapine-3",
+     "drug": "olanzapine",
+     "file": "olanzapine.md",
+     "action": "correct",
+     "claim": "- Clarification of the regulatory status of olanzapine in the EU, which is currently marketed with 9 valid licences of 9.",
+     "replacement": "- Clarification of the regulatory status of olanzapine in the EU, which is currently marketed.",
+     "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
+     "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可的筆數／狀態與句中張數不符；只刪張數片段，臨床理由與下一步說明保留",
+     "sources": [
+      {
+       "title": "EMA – Medicines (centrally authorised)",
+       "url": "https://www.ema.europa.eu/en/medicines",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removed: \"with 9 valid licences of 9\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：7a71842760（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
    ]
   },
@@ -11678,9 +11903,9 @@
    "file": "pioglitazone.md",
    "action": "correct",
    "claim": "Pioglitazone is marketed in this country, with 3 of 3 licences valid.",
-   "replacement": "Pioglitazone is marketed in this country.",
-   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
-   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 14 張，有效 6 張、撤銷／失效 8 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+   "replacement": "",
+   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Updated 2026-12-01: present-tense EU authorisation/marketing statement removed; current status in the Quick Overview and the table under EU Market Information.",
+   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 14 張，有效 6 張、撤銷／失效 8 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）；2026-12-01 寫死狀態句改寫：Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
    "sources": [
     {
      "title": "EMA – Medicines (centrally authorised)",
@@ -11688,9 +11913,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "Removed: \"with 3 of 3 licences valid\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "eu-lic-20261106-pioglitazone-1",
@@ -11713,8 +11938,31 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 EMA 許可張數（當日數字，之後會過期）改成指向概覽表與程式許可證表、不寫數字；更正內容不變"
+    },
+    {
+     "id": "eu-lic-20261106-pioglitazone-1",
+     "drug": "pioglitazone",
+     "file": "pioglitazone.md",
+     "action": "correct",
+     "claim": "Pioglitazone is marketed in this country, with 3 of 3 licences valid.",
+     "replacement": "Pioglitazone is marketed in this country.",
+     "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
+     "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 14 張，有效 6 張、撤銷／失效 8 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+     "sources": [
+      {
+       "title": "EMA – Medicines (centrally authorised)",
+       "url": "https://www.ema.europa.eu/en/medicines",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removed: \"with 3 of 3 licences valid\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
-   ]
+   ],
+   "anchor": "and the mechanistic link is speculative."
   },
   {
    "id": "eu-lic-20261106-pioglitazone-2",
@@ -11722,9 +11970,9 @@
    "file": "pioglitazone.md",
    "action": "correct",
    "claim": "- Clarification of current regulatory and supply status, given that the drug is marketed with 3 valid licences of 3",
-   "replacement": "- Clarification of current regulatory and supply status, given that the drug is marketed",
-   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
-   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 14 張，有效 6 張、撤銷／失效 8 張；「N valid licences of N」的總數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+   "replacement": "- Clarification of current regulatory and supply status",
+   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Updated 2026-12-01: present-tense EU authorisation/marketing statement removed; current status in the Quick Overview and the table under EU Market Information.",
+   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 14 張，有效 6 張、撤銷／失效 8 張；「N valid licences of N」的總數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）；2026-12-01 寫死狀態句改寫：Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
    "sources": [
     {
      "title": "EMA – Medicines (centrally authorised)",
@@ -11732,9 +11980,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "Removed: \"with 3 valid licences of 3\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：76948f4ff3（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "eu-lic-20261106-pioglitazone-2",
@@ -11757,6 +12005,28 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：76948f4ff3（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 EMA 許可張數（當日數字，之後會過期）改成指向概覽表與程式許可證表、不寫數字；更正內容不變"
+    },
+    {
+     "id": "eu-lic-20261106-pioglitazone-2",
+     "drug": "pioglitazone",
+     "file": "pioglitazone.md",
+     "action": "correct",
+     "claim": "- Clarification of current regulatory and supply status, given that the drug is marketed with 3 valid licences of 3",
+     "replacement": "- Clarification of current regulatory and supply status, given that the drug is marketed",
+     "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
+     "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 14 張，有效 6 張、撤銷／失效 8 張；「N valid licences of N」的總數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+     "sources": [
+      {
+       "title": "EMA – Medicines (centrally authorised)",
+       "url": "https://www.ema.europa.eu/en/medicines",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removed: \"with 3 valid licences of 3\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：76948f4ff3（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
    ]
   },
@@ -11948,9 +12218,9 @@
    "file": "posaconazole.md",
    "action": "correct",
    "claim": "Posaconazole is marketed, with 3 of 3 licences valid.",
-   "replacement": "Posaconazole is marketed.",
-   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
-   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 4 張，有效 3 張、撤銷／失效 1 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+   "replacement": "",
+   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Updated 2026-12-01: present-tense EU authorisation/marketing statement removed; current status in the Quick Overview and the table under EU Market Information.",
+   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 4 張，有效 3 張、撤銷／失效 1 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）；2026-12-01 寫死狀態句改寫：Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
    "sources": [
     {
      "title": "EMA – Medicines (centrally authorised)",
@@ -11958,9 +12228,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "Removed: \"with 3 of 3 licences valid\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "eu-lic-20261106-posaconazole-2",
@@ -11983,8 +12253,31 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 EMA 許可張數（當日數字，之後會過期）改成指向概覽表與程式許可證表、不寫數字；更正內容不變"
+    },
+    {
+     "id": "eu-lic-20261106-posaconazole-2",
+     "drug": "posaconazole",
+     "file": "posaconazole.md",
+     "action": "correct",
+     "claim": "Posaconazole is marketed, with 3 of 3 licences valid.",
+     "replacement": "Posaconazole is marketed.",
+     "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
+     "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 4 張，有效 3 張、撤銷／失效 1 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+     "sources": [
+      {
+       "title": "EMA – Medicines (centrally authorised)",
+       "url": "https://www.ema.europa.eu/en/medicines",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removed: \"with 3 of 3 licences valid\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
-   ]
+   ],
+   "anchor": "The only trial found tests a different drug."
   },
   {
    "id": "eu-lic-20261031-prasterone-1",
@@ -14055,9 +14348,9 @@
    "file": "rivastigmine.md",
    "action": "correct",
    "claim": "The drug is marketed in this country with 6 valid licences out of 6, and the knowledge graph flags several relevant contraindications, especially cardiac conduction and respiratory disease, which are common in older glaucoma patients.",
-   "replacement": "The drug is marketed in this country, and the knowledge graph flags several relevant contraindications, especially cardiac conduction and respiratory disease, which are common in older glaucoma patients.",
-   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
-   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可的筆數／狀態與句中張數不符；只刪張數片段，臨床理由與下一步說明保留",
+   "replacement": "The knowledge graph flags several relevant contraindications, especially cardiac conduction and respiratory disease, which are common in older glaucoma patients.",
+   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Updated 2026-12-01: present-tense EU authorisation/marketing statement removed; current status in the Quick Overview and the table under EU Market Information.",
+   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可的筆數／狀態與句中張數不符；只刪張數片段，臨床理由與下一步說明保留；2026-12-01 寫死狀態句改寫：Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
    "sources": [
     {
      "title": "EMA – Medicines (centrally authorised)",
@@ -14065,9 +14358,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "Removed: \"with 6 valid licences out of 6\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：7a71842760（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "eu-lic-20261106-rivastigmine-2",
@@ -14090,6 +14383,28 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：7a71842760（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 EMA 許可張數（當日數字，之後會過期）改成指向概覽表與程式許可證表、不寫數字；更正內容不變"
+    },
+    {
+     "id": "eu-lic-20261106-rivastigmine-2",
+     "drug": "rivastigmine",
+     "file": "rivastigmine.md",
+     "action": "correct",
+     "claim": "The drug is marketed in this country with 6 valid licences out of 6, and the knowledge graph flags several relevant contraindications, especially cardiac conduction and respiratory disease, which are common in older glaucoma patients.",
+     "replacement": "The drug is marketed in this country, and the knowledge graph flags several relevant contraindications, especially cardiac conduction and respiratory disease, which are common in older glaucoma patients.",
+     "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
+     "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可的筆數／狀態與句中張數不符；只刪張數片段，臨床理由與下一步說明保留",
+     "sources": [
+      {
+       "title": "EMA – Medicines (centrally authorised)",
+       "url": "https://www.ema.europa.eu/en/medicines",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removed: \"with 6 valid licences out of 6\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：7a71842760（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
    ]
   },
@@ -15785,9 +16100,9 @@
    "file": "tadalafil.md",
    "action": "correct",
    "claim": "The drug is marketed in this country: all 5 of 5 licences are valid.",
-   "replacement": "The drug is marketed in this country.",
-   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
-   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 6 張，有效 6 張、撤銷／失效 0 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+   "replacement": "The current EU authorisation status is shown in the Quick Overview and in the table under EU Market Information.",
+   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Updated 2026-12-01: present-tense EU authorisation/marketing statement removed; current status in the Quick Overview and the table under EU Market Information.",
+   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 6 張，有效 6 張、撤銷／失效 0 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）；2026-12-01 寫死狀態句改寫：Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
    "sources": [
     {
      "title": "EMA – Medicines (centrally authorised)",
@@ -15795,9 +16110,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "Removed: \": all 5 of 5 licences are valid\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "eu-lic-20261106-tadalafil-1",
@@ -15820,6 +16135,28 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 EMA 許可張數（當日數字，之後會過期）改成指向概覽表與程式許可證表、不寫數字；更正內容不變"
+    },
+    {
+     "id": "eu-lic-20261106-tadalafil-1",
+     "drug": "tadalafil",
+     "file": "tadalafil.md",
+     "action": "correct",
+     "claim": "The drug is marketed in this country: all 5 of 5 licences are valid.",
+     "replacement": "The drug is marketed in this country.",
+     "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
+     "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 6 張，有效 6 張、撤銷／失效 0 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+     "sources": [
+      {
+       "title": "EMA – Medicines (centrally authorised)",
+       "url": "https://www.ema.europa.eu/en/medicines",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removed: \": all 5 of 5 licences are valid\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
    ]
   },
@@ -16101,9 +16438,9 @@
    "file": "telmisartan.md",
    "action": "correct",
    "claim": "Telmisartan is marketed in this country, with 6 valid licences of 6, but label-based safety data is missing.",
-   "replacement": "Telmisartan is marketed in this country, but label-based safety data is missing.",
-   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
-   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可的筆數／狀態與句中張數不符；只刪張數片段，臨床理由與下一步說明保留",
+   "replacement": "Label-based safety data is missing.",
+   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Updated 2026-12-01: present-tense EU authorisation/marketing statement removed; current status in the Quick Overview and the table under EU Market Information.",
+   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可的筆數／狀態與句中張數不符；只刪張數片段，臨床理由與下一步說明保留；2026-12-01 寫死狀態句改寫：Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
    "sources": [
     {
      "title": "EMA – Medicines (centrally authorised)",
@@ -16111,9 +16448,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "Removed: \"with 6 valid licences of 6\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：7a71842760（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "eu-lic-20261106-telmisartan-2",
@@ -16136,6 +16473,28 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：7a71842760（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 EMA 許可張數（當日數字，之後會過期）改成指向概覽表與程式許可證表、不寫數字；更正內容不變"
+    },
+    {
+     "id": "eu-lic-20261106-telmisartan-2",
+     "drug": "telmisartan",
+     "file": "telmisartan.md",
+     "action": "correct",
+     "claim": "Telmisartan is marketed in this country, with 6 valid licences of 6, but label-based safety data is missing.",
+     "replacement": "Telmisartan is marketed in this country, but label-based safety data is missing.",
+     "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
+     "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可的筆數／狀態與句中張數不符；只刪張數片段，臨床理由與下一步說明保留",
+     "sources": [
+      {
+       "title": "EMA – Medicines (centrally authorised)",
+       "url": "https://www.ema.europa.eu/en/medicines",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removed: \"with 6 valid licences of 6\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：7a71842760（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
    ]
   },
@@ -16547,9 +16906,9 @@
    "file": "tenofovir_disoproxil.md",
    "action": "correct",
    "claim": "- Verification of current regional approvals and available formulations, given that the drug is marketed here with 3 valid licences out of 3",
-   "replacement": "- Verification of current regional approvals and available formulations, given that the drug is marketed here",
-   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
-   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 15 張，有效 14 張、撤銷／失效 1 張；「N valid licences of N」的總數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+   "replacement": "- Verification of current regional approvals and available formulations",
+   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Updated 2026-12-01: present-tense EU authorisation/marketing statement removed; current status in the Quick Overview and the table under EU Market Information.",
+   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 15 張，有效 14 張、撤銷／失效 1 張；「N valid licences of N」的總數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）；2026-12-01 寫死狀態句改寫：Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
    "sources": [
     {
      "title": "EMA – Medicines (centrally authorised)",
@@ -16557,9 +16916,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "Removed: \"with 3 valid licences out of 3\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：76948f4ff3（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "eu-lic-20261106-tenofovir_disoproxil-1",
@@ -16582,6 +16941,28 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：76948f4ff3（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 EMA 許可張數（當日數字，之後會過期）改成指向概覽表與程式許可證表、不寫數字；更正內容不變"
+    },
+    {
+     "id": "eu-lic-20261106-tenofovir_disoproxil-1",
+     "drug": "tenofovir_disoproxil",
+     "file": "tenofovir_disoproxil.md",
+     "action": "correct",
+     "claim": "- Verification of current regional approvals and available formulations, given that the drug is marketed here with 3 valid licences out of 3",
+     "replacement": "- Verification of current regional approvals and available formulations, given that the drug is marketed here",
+     "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
+     "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 15 張，有效 14 張、撤銷／失效 1 張；「N valid licences of N」的總數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+     "sources": [
+      {
+       "title": "EMA – Medicines (centrally authorised)",
+       "url": "https://www.ema.europa.eu/en/medicines",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removed: \"with 3 valid licences out of 3\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：76948f4ff3（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
    ]
   },
@@ -18445,9 +18826,9 @@
    "file": "valsartan.md",
    "action": "correct",
    "claim": "The drug is marketed in this country: 9 of 9 licences are valid.",
-   "replacement": "The drug is marketed in this country.",
-   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
-   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 11 張，有效 9 張、撤銷／失效 2 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+   "replacement": "The current EU authorisation status is shown in the Quick Overview and in the table under EU Market Information.",
+   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Updated 2026-12-01: present-tense EU authorisation/marketing statement removed; current status in the Quick Overview and the table under EU Market Information.",
+   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 11 張，有效 9 張、撤銷／失效 2 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）；2026-12-01 寫死狀態句改寫：Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
    "sources": [
     {
      "title": "EMA – Medicines (centrally authorised)",
@@ -18455,9 +18836,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "Removed: \": 9 of 9 licences are valid\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "eu-lic-20261106-valsartan-2",
@@ -18480,6 +18861,28 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 EMA 許可張數（當日數字，之後會過期）改成指向概覽表與程式許可證表、不寫數字；更正內容不變"
+    },
+    {
+     "id": "eu-lic-20261106-valsartan-2",
+     "drug": "valsartan",
+     "file": "valsartan.md",
+     "action": "correct",
+     "claim": "The drug is marketed in this country: 9 of 9 licences are valid.",
+     "replacement": "The drug is marketed in this country.",
+     "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
+     "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 11 張，有效 9 張、撤銷／失效 2 張；句子的總數／張數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+     "sources": [
+      {
+       "title": "EMA – Medicines (centrally authorised)",
+       "url": "https://www.ema.europa.eu/en/medicines",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removed: \": 9 of 9 licences are valid\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：ee5c125fb7（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
    ]
   },
@@ -19107,9 +19510,9 @@
    "file": "vildagliptin.md",
    "action": "correct",
    "claim": "Vildagliptin is marketed here, with 3 valid licences out of 3.",
-   "replacement": "Vildagliptin is marketed here.",
-   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
-   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 7 張，有效 7 張、撤銷／失效 0 張；「N valid licences of N」的總數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+   "replacement": "",
+   "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Updated 2026-12-01: present-tense EU authorisation/marketing statement removed; current status in the Quick Overview and the table under EU Market Information.",
+   "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 7 張，有效 7 張、撤銷／失效 0 張；「N valid licences of N」的總數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）；2026-12-01 寫死狀態句改寫：Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
    "sources": [
     {
      "title": "EMA – Medicines (centrally authorised)",
@@ -19117,9 +19520,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "Removed: \"with 3 valid licences out of 3\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：76948f4ff3（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "eu-lic-20261106-vildagliptin-2",
@@ -19142,8 +19545,31 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：76948f4ff3（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 EMA 許可張數（當日數字，之後會過期）改成指向概覽表與程式許可證表、不寫數字；更正內容不變"
+    },
+    {
+     "id": "eu-lic-20261106-vildagliptin-2",
+     "drug": "vildagliptin",
+     "file": "vildagliptin.md",
+     "action": "correct",
+     "claim": "Vildagliptin is marketed here, with 3 valid licences out of 3.",
+     "replacement": "Vildagliptin is marketed here.",
+     "note": "Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information.",
+     "finding": "依成分重建後（EMA medicines report 2026-11-06）本藥 EMA 集中許可 7 張，有效 7 張、撤銷／失效 0 張；「N valid licences of N」的總數說法與事實不符（checker 總數說法規則）；只刪張數子句，其餘保留（2026-11-06 逐句核對）",
+     "sources": [
+      {
+       "title": "EMA – Medicines (centrally authorised)",
+       "url": "https://www.ema.europa.eu/en/medicines",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removed: \"with 3 valid licences out of 3\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：76948f4ff3（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
-   ]
+   ],
+   "anchor": "no literature and no plausible mechanism."
   },
   {
    "id": "eu-lic-20261031-vismodegib-1",
@@ -31591,10 +32017,10 @@
    "file": "formoterol.md",
    "action": "correct",
    "claim": "Formoterol is marketed in the European Union (10 licences recorded).",
-   "replacement": "Formoterol is marketed in the European Union.",
+   "replacement": "The current EU authorisation status of formoterol-containing products is shown in the Quick Overview and in the table under EU Market Information.",
    "summary": "“marketed (10 licences recorded)” → marketed (count removed)",
-   "note": "Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information.",
-   "finding": "hard-coded licence count (10 valid of 14)",
+   "note": "Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Updated 2026-12-01: present-tense EU authorisation/marketing statement removed; current status in the Quick Overview and the table under EU Market Information.",
+   "finding": "hard-coded licence count (10 valid of 14)；2026-12-01 寫死狀態句改寫：Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
    "sources": [
     {
      "title": "EMA – Medicines (centrally authorised)",
@@ -31603,7 +32029,31 @@
     }
    ],
    "checked": "2026-12-01",
-   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "eu-lic-20261201s-formoterol-2",
+     "drug": "formoterol",
+     "file": "formoterol.md",
+     "action": "correct",
+     "claim": "Formoterol is marketed in the European Union (10 licences recorded).",
+     "replacement": "Formoterol is marketed in the European Union.",
+     "summary": "“marketed (10 licences recorded)” → marketed (count removed)",
+     "note": "Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information.",
+     "finding": "hard-coded licence count (10 valid of 14)",
+     "sources": [
+      {
+       "title": "EMA – Medicines (centrally authorised)",
+       "url": "https://www.ema.europa.eu/en/medicines",
+       "accessed": "2026-12-01"
+      }
+     ],
+     "checked": "2026-12-01",
+     "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "eu-lic-20261201s-lidocaine-1",
@@ -31836,6 +32286,1006 @@
    "summary": "“already authorised in the EU” → EU brand name Caprelsa",
    "note": "Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information.",
    "finding": "hard-coded EU authorised status (one authorisation); brand kept",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-adalimumab-1",
+   "drug": "adalimumab",
+   "file": "adalimumab.md",
+   "action": "correct",
+   "claim": "and is authorised in the European Union.",
+   "replacement": "and has been authorised in the European Union (current status: see the Quick Overview and the table under EU Market Information).",
+   "summary": "\"and is authorised in the European Union.\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-aliskiren-1",
+   "drug": "aliskiren",
+   "file": "aliskiren.md",
+   "action": "correct",
+   "claim": "authorised in the EU for the treatment of essential hypertension.",
+   "replacement": "which has been authorised in the EU for the treatment of essential hypertension (current status: see the Quick Overview and the table under EU Market Information).",
+   "summary": "\"authorised in the EU for the treatment of essential hypertension.\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-alpelisib-1",
+   "drug": "alpelisib",
+   "file": "alpelisib.md",
+   "action": "correct",
+   "claim": "Alpelisib is a drug authorized in the European Union for a breast cancer indication.",
+   "replacement": "Alpelisib is a drug that has been authorized in the European Union for a breast cancer indication (current status: see the Quick Overview and the table under EU Market Information).",
+   "summary": "\"Alpelisib is a drug authorized in the European Union for a breast cancer indication.\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-aripiprazole-1",
+   "drug": "aripiprazole",
+   "file": "aripiprazole.md",
+   "action": "correct",
+   "claim": "that is currently marketed in the European Union.",
+   "replacement": "that has been authorised in the European Union (current status: see the Quick Overview and the table under EU Market Information).",
+   "summary": "\"that is currently marketed in the European Union.\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-asenapine-1",
+   "drug": "asenapine",
+   "file": "asenapine.md",
+   "action": "correct",
+   "claim": "authorized in the EU as Sycrest for",
+   "replacement": "which has been authorized in the EU as Sycrest (current status: see the Quick Overview and the table under EU Market Information) for",
+   "summary": "\"authorized in the EU as Sycrest for\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-atazanavir-1",
+   "drug": "atazanavir",
+   "file": "atazanavir.md",
+   "action": "correct",
+   "claim": "authorized in the EU for treating",
+   "replacement": "which has been authorized in the EU (current status: see the Quick Overview and the table under EU Market Information) for treating",
+   "summary": "\"authorized in the EU for treating\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-bempedoic_acid-1",
+   "drug": "bempedoic_acid",
+   "file": "bempedoic_acid.md",
+   "action": "correct",
+   "claim": "(marketed in the EU as Nilemdo)",
+   "replacement": "(authorised in the EU as Nilemdo; current status: see the Quick Overview and the table under EU Market Information)",
+   "summary": "\"(marketed in the EU as Nilemdo)\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-capecitabine-1",
+   "drug": "capecitabine",
+   "file": "capecitabine.md",
+   "action": "correct",
+   "claim": "licensed in the EU for colon cancer",
+   "replacement": "that has been licensed in the EU (current status: see the Quick Overview and the table under EU Market Information) for colon cancer",
+   "summary": "\"licensed in the EU for colon cancer\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-ceftolozane-1",
+   "drug": "ceftolozane",
+   "file": "ceftolozane.md",
+   "action": "correct",
+   "claim": "authorised in the EU (as Zerbaxa) for",
+   "replacement": "which has been authorised in the EU (as Zerbaxa; current status: see the Quick Overview and the table under EU Market Information) for",
+   "summary": "\"authorised in the EU (as Zerbaxa) for\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-ceftolozane-2",
+   "drug": "ceftolozane",
+   "file": "ceftolozane.md",
+   "action": "correct",
+   "claim": "and is authorised in the EU for several serious infections.",
+   "replacement": "and has been authorised in the EU for several serious infections (current status: see the Quick Overview and the table under EU Market Information).",
+   "summary": "\"and is authorised in the EU for several serious infections.\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-cholecalciferol-1",
+   "drug": "cholecalciferol",
+   "file": "cholecalciferol.md",
+   "action": "correct",
+   "claim": "is authorised in the EU as a component",
+   "replacement": "has been authorised in the EU (current status: see the Quick Overview and the table under EU Market Information) as a component",
+   "summary": "\"is authorised in the EU as a component\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-cholic_acid-1",
+   "drug": "cholic_acid",
+   "file": "cholic_acid.md",
+   "action": "correct",
+   "claim": "authorised in the EU as Orphacol for",
+   "replacement": "which has been authorised in the EU as Orphacol (current status: see the Quick Overview and the table under EU Market Information) for",
+   "summary": "\"authorised in the EU as Orphacol for\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-cyclosporine-1",
+   "drug": "cyclosporine",
+   "file": "cyclosporine.md",
+   "action": "correct",
+   "claim": "authorized in the EU as an ophthalmic product for",
+   "replacement": "which has been authorized in the EU as an ophthalmic product (current status: see the Quick Overview and the table under EU Market Information) for",
+   "summary": "\"authorized in the EU as an ophthalmic product for\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-decitabine-1",
+   "drug": "decitabine",
+   "file": "decitabine.md",
+   "action": "correct",
+   "claim": "that is authorised in the EU for a form of acute myeloid leukaemia.",
+   "replacement": "that has been authorised in the EU for a form of acute myeloid leukaemia (current status: see the Quick Overview and the table under EU Market Information).",
+   "summary": "\"that is authorised in the EU for a form of acute myeloid leukaemia.\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-desloratadine-1",
+   "drug": "desloratadine",
+   "file": "desloratadine.md",
+   "action": "correct",
+   "claim": "licensed in the EU for allergy-related conditions.",
+   "replacement": "that has been licensed in the EU for allergy-related conditions (current status: see the Quick Overview and the table under EU Market Information).",
+   "summary": "\"licensed in the EU for allergy-related conditions.\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-doxorubicin-1",
+   "drug": "doxorubicin",
+   "file": "doxorubicin.md",
+   "action": "correct",
+   "claim": "and its liposomal forms are authorised in the EU for several cancers.",
+   "replacement": "and its liposomal forms have been authorised in the EU for several cancers (current status: see the Quick Overview and the table under EU Market Information).",
+   "summary": "\"and its liposomal forms are authorised in the EU for several cancers.\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-durvalumab-1",
+   "drug": "durvalumab",
+   "file": "durvalumab.md",
+   "action": "correct",
+   "claim": "Durvalumab holds an EU licence for advanced",
+   "replacement": "Durvalumab has been licensed in the EU (current status: see the Quick Overview and the table under EU Market Information) for advanced",
+   "summary": "\"Durvalumab holds an EU licence for advanced\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-duvelisib-1",
+   "drug": "duvelisib",
+   "file": "duvelisib.md",
+   "action": "correct",
+   "claim": "that is licensed in the EU for certain relapsed or refractory blood cancers.",
+   "replacement": "that has been licensed in the EU for certain relapsed or refractory blood cancers (current status: see the Quick Overview and the table under EU Market Information).",
+   "summary": "\"that is licensed in the EU for certain relapsed or refractory blood cancers.\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-enzalutamide-1",
+   "drug": "enzalutamide",
+   "file": "enzalutamide.md",
+   "action": "correct",
+   "claim": "that is already marketed in the European Union.",
+   "replacement": "that has been authorised in the European Union (current status: see the Quick Overview and the table under EU Market Information).",
+   "summary": "\"that is already marketed in the European Union.\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-etanercept-1",
+   "drug": "etanercept",
+   "file": "etanercept.md",
+   "action": "correct",
+   "claim": "and it is marketed in the EU in several products.",
+   "replacement": "and it has been authorised in the EU in several products (current status: see the Quick Overview and the table under EU Market Information).",
+   "summary": "\"and it is marketed in the EU in several products.\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-etravirine-1",
+   "drug": "etravirine",
+   "file": "etravirine.md",
+   "action": "correct",
+   "claim": "authorized in the EU for treating",
+   "replacement": "that has been authorized in the EU (current status: see the Quick Overview and the table under EU Market Information) for treating",
+   "summary": "\"authorized in the EU for treating\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-everolimus-1",
+   "drug": "everolimus",
+   "file": "everolimus.md",
+   "action": "correct",
+   "claim": "marketed in the EU under the brand names Afinitor and Votubia.",
+   "replacement": "authorised in the EU under the brand names Afinitor and Votubia (current status: see the Quick Overview and the table under EU Market Information).",
+   "summary": "\"marketed in the EU under the brand names Afinitor and Votubia.\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-fenofibrate-1",
+   "drug": "fenofibrate",
+   "file": "fenofibrate.md",
+   "action": "correct",
+   "claim": "lipid-lowering drug, authorised in the European Union in fixed-dose combination products",
+   "replacement": "lipid-lowering drug, which has been authorised in the European Union in fixed-dose combination products (current status: see the Quick Overview and the table under EU Market Information)",
+   "summary": "\"lipid-lowering drug, authorised in the European Union in fixed-dose combination products\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-hydroxocobalamin-1",
+   "drug": "hydroxocobalamin",
+   "file": "hydroxocobalamin.md",
+   "action": "correct",
+   "claim": "that is authorized in the EU as Cyanokit for",
+   "replacement": "that has been authorized in the EU as Cyanokit (current status: see the Quick Overview and the table under EU Market Information) for",
+   "summary": "\"that is authorized in the EU as Cyanokit for\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-icatibant-1",
+   "drug": "icatibant",
+   "file": "icatibant.md",
+   "action": "correct",
+   "claim": "and is currently marketed in the EU.",
+   "replacement": "and has been authorised in the EU (current status: see the Quick Overview and the table under EU Market Information).",
+   "summary": "\"and is currently marketed in the EU.\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-insulin_degludec-1",
+   "drug": "insulin_degludec",
+   "file": "insulin_degludec.md",
+   "action": "correct",
+   "claim": "that is marketed in the European Union.",
+   "replacement": "that has been authorised in the European Union (current status: see the Quick Overview and the table under EU Market Information).",
+   "summary": "\"that is marketed in the European Union.\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-lamivudine-1",
+   "drug": "lamivudine",
+   "file": "lamivudine.md",
+   "action": "correct",
+   "claim": "authorised in the EU for chronic hepatitis B and, as part of combination therapy, for HIV infection.",
+   "replacement": "which has been authorised in the EU for chronic hepatitis B and, as part of combination therapy, for HIV infection (current status: see the Quick Overview and the table under EU Market Information).",
+   "summary": "\"authorised in the EU for chronic hepatitis B and, as part of combination therapy, for HIV infection.\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-lamivudine-2",
+   "drug": "lamivudine",
+   "file": "lamivudine.md",
+   "action": "correct",
+   "claim": "Lamivudine is already authorised in the EU for HIV and hepatitis B,",
+   "replacement": "Lamivudine has already been authorised in the EU for HIV and hepatitis B,",
+   "summary": "\"Lamivudine is already authorised in the EU for HIV and hepatitis B,\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-lanadelumab-1",
+   "drug": "lanadelumab",
+   "file": "lanadelumab.md",
+   "action": "correct",
+   "claim": "and it is authorised in the EU for routine prevention",
+   "replacement": "and it has been authorised in the EU (current status: see the Quick Overview and the table under EU Market Information) for routine prevention",
+   "summary": "\"and it is authorised in the EU for routine prevention\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-lidocaine-1",
+   "drug": "lidocaine",
+   "file": "lidocaine.md",
+   "action": "correct",
+   "claim": "authorised in the EU (as Fortacin) for",
+   "replacement": "that has been authorised in the EU (as Fortacin; current status: see the Quick Overview and the table under EU Market Information) for",
+   "summary": "\"authorised in the EU (as Fortacin) for\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-metformin-1",
+   "drug": "metformin",
+   "file": "metformin.md",
+   "action": "correct",
+   "claim": "approved in the EU (mainly in fixed-dose combinations) for type 2 diabetes mellitus.",
+   "replacement": "which has been approved in the EU (mainly in fixed-dose combinations) for type 2 diabetes mellitus (current status: see the Quick Overview and the table under EU Market Information).",
+   "summary": "\"approved in the EU (mainly in fixed-dose combinations) for type 2 diabetes mellitus.\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-methionine-1",
+   "drug": "methionine",
+   "file": "methionine.md",
+   "action": "correct",
+   "claim": "Methionine (Maapliv) is authorised in the EU for acute",
+   "replacement": "Methionine (Maapliv) has been authorised in the EU (current status: see the Quick Overview and the table under EU Market Information) for acute",
+   "summary": "\"Methionine (Maapliv) is authorised in the EU for acute\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-midazolam-1",
+   "drug": "midazolam",
+   "file": "midazolam.md",
+   "action": "correct",
+   "claim": "authorised in the EU (as Buccolam) for",
+   "replacement": "which has been authorised in the EU (as Buccolam; current status: see the Quick Overview and the table under EU Market Information) for",
+   "summary": "\"authorised in the EU (as Buccolam) for\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-mycophenolate_mofetil-1",
+   "drug": "mycophenolate_mofetil",
+   "file": "mycophenolate_mofetil.md",
+   "action": "correct",
+   "claim": "and is marketed in the EU.",
+   "replacement": "and has been authorised in the EU (current status: see the Quick Overview and the table under EU Market Information).",
+   "summary": "\"and is marketed in the EU.\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-mycophenolate_mofetil-2",
+   "drug": "mycophenolate_mofetil",
+   "file": "mycophenolate_mofetil.md",
+   "action": "correct",
+   "claim": "Mycophenolate mofetil is marketed in the EU.",
+   "replacement": "The current EU authorisation status is shown in the Quick Overview and in the table under EU Market Information.",
+   "summary": "\"Mycophenolate mofetil is marketed in the EU.\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-nepafenac-1",
+   "drug": "nepafenac",
+   "file": "nepafenac.md",
+   "action": "correct",
+   "claim": ", though the registered EU product is now cancelled.",
+   "replacement": " (current EU authorisation status: see the Quick Overview and the table under EU Market Information).",
+   "summary": "\", though the registered EU product is now cancelled.\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-octreotide-1",
+   "drug": "octreotide",
+   "file": "octreotide.md",
+   "action": "correct",
+   "claim": "with a product authorized in the European Union.",
+   "replacement": "with a product that has been authorized in the European Union (current status: see the Quick Overview and the table under EU Market Information).",
+   "summary": "\"with a product authorized in the European Union.\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-ofatumumab-1",
+   "drug": "ofatumumab",
+   "file": "ofatumumab.md",
+   "action": "correct",
+   "claim": "antibody authorized in the EU for adults",
+   "replacement": "antibody that has been authorized in the EU (current status: see the Quick Overview and the table under EU Market Information) for adults",
+   "summary": "\"antibody authorized in the EU for adults\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-paclitaxel-1",
+   "drug": "paclitaxel",
+   "file": "paclitaxel.md",
+   "action": "correct",
+   "claim": "(marketed in the EU as albumin-bound nab-paclitaxel)",
+   "replacement": "(authorised in the EU as albumin-bound nab-paclitaxel; current status: see the Quick Overview and the table under EU Market Information)",
+   "summary": "\"(marketed in the EU as albumin-bound nab-paclitaxel)\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-ritonavir-1",
+   "drug": "ritonavir",
+   "file": "ritonavir.md",
+   "action": "correct",
+   "claim": "medicine approved in the EU, used together",
+   "replacement": "medicine that has been approved in the EU (current status: see the Quick Overview and the table under EU Market Information), used together",
+   "summary": "\"medicine approved in the EU, used together\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-selumetinib-1",
+   "drug": "selumetinib",
+   "file": "selumetinib.md",
+   "action": "correct",
+   "claim": "inhibitor authorised in the EU for symptomatic",
+   "replacement": "inhibitor that has been authorised in the EU (current status: see the Quick Overview and the table under EU Market Information) for symptomatic",
+   "summary": "\"inhibitor authorised in the EU for symptomatic\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-selumetinib-2",
+   "drug": "selumetinib",
+   "file": "selumetinib.md",
+   "action": "correct",
+   "claim": "Selumetinib is already authorised for a related",
+   "replacement": "Selumetinib has already been authorised for a related",
+   "summary": "\"Selumetinib is already authorised for a related\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-sofosbuvir-1",
+   "drug": "sofosbuvir",
+   "file": "sofosbuvir.md",
+   "action": "correct",
+   "claim": "and it is currently marketed in the EU.",
+   "replacement": "and it has been authorised in the EU (current status: see the Quick Overview and the table under EU Market Information).",
+   "summary": "\"and it is currently marketed in the EU.\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-sorafenib-1",
+   "drug": "sorafenib",
+   "file": "sorafenib.md",
+   "action": "correct",
+   "claim": "that is already marketed in the European Union as an anticancer drug.",
+   "replacement": "that has been authorised in the European Union as an anticancer drug (current status: see the Quick Overview and the table under EU Market Information).",
+   "summary": "\"that is already marketed in the European Union as an anticancer drug.\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-tecovirimat-1",
+   "drug": "tecovirimat",
+   "file": "tecovirimat.md",
+   "action": "correct",
+   "claim": "an antiviral licensed in the EU for",
+   "replacement": "an antiviral that has been licensed in the EU (current status: see the Quick Overview and the table under EU Market Information) for",
+   "summary": "\"an antiviral licensed in the EU for\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-ticagrelor-1",
+   "drug": "ticagrelor",
+   "file": "ticagrelor.md",
+   "action": "correct",
+   "claim": "drug authorised in the EU (as Brilique) to prevent",
+   "replacement": "drug that has been authorised in the EU (as Brilique; current status: see the Quick Overview and the table under EU Market Information) to prevent",
+   "summary": "\"drug authorised in the EU (as Brilique) to prevent\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-tolvaptan-1",
+   "drug": "tolvaptan",
+   "file": "tolvaptan.md",
+   "action": "correct",
+   "claim": "ADPKD is already an approved use of tolvaptan in the EU (Jinarc).",
+   "replacement": "ADPKD has already been an approved use of tolvaptan in the EU (Jinarc).",
+   "summary": "\"ADPKD is already an approved use of tolvaptan in the EU (Jinarc).\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-treprostinil-1",
+   "drug": "treprostinil",
+   "file": "treprostinil.md",
+   "action": "correct",
+   "claim": "authorised in the EU for inoperable",
+   "replacement": "which has been authorised in the EU (current status: see the Quick Overview and the table under EU Market Information) for inoperable",
+   "summary": "\"authorised in the EU for inoperable\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-venetoclax-1",
+   "drug": "venetoclax",
+   "file": "venetoclax.md",
+   "action": "correct",
+   "claim": "Venetoclax is already authorised in the EU for CLL,",
+   "replacement": "Venetoclax has already been authorised in the EU for CLL,",
+   "summary": "\"Venetoclax is already authorised in the EU for CLL,\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-lic-20261201e-busulfan-1",
+   "drug": "busulfan",
+   "file": "busulfan.md",
+   "action": "correct",
+   "claim": "In the EU it is authorised as conditioning treatment",
+   "replacement": "In the EU it has been authorised (current status: see the Quick Overview and the table under EU Market Information) as conditioning treatment",
+   "summary": "\"In the EU it is authorised as conditioning treatment\" → EU authorisation status no longer hard-coded",
+   "note": "The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information.",
+   "finding": "Present-tense statement that the drug is authorised/marketed in the EU hard-codes EMA status; rewritten to a status-neutral wording pointing to the Quick Overview and the program table (2026-12-01 user decision).",
    "sources": [
     {
      "title": "EMA – Medicines (centrally authorised)",

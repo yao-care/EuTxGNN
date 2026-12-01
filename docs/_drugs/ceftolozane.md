@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Ceftolozane is a cephalosporin antibiotic, authorised in the EU (as Zerbaxa) for complicated intra-abdominal infections, acute pyelonephritis, complicated urinary tract infections and hospital-acquired pneumonia.
+Ceftolozane is a cephalosporin antibiotic, which has been authorised in the EU (as Zerbaxa; current status: see the Quick Overview and the table under EU Market Information) for complicated intra-abdominal infections, acute pyelonephritis, complicated urinary tract infections and hospital-acquired pneumonia.
 The TxGNN model predicts it may be effective for **Ureaplasma urethritis**, but there are **no clinical trials and no publications** supporting this prediction, and the biological plausibility is low.
+
+<!-- review:begin eu-lic-20261201e-ceftolozane-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "authorised in the EU (as Zerbaxa) for" The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-ceftolozane-1 -->
 
 ## Quick Overview
 
@@ -55,7 +61,13 @@ The TxGNN model predicts it may be effective for **Ureaplasma urethritis**, but 
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data is not available in the data compiled for this report. Ceftolozane is a beta-lactam cephalosporin, a class that kills bacteria by inhibiting cell wall synthesis. It is used against Gram-negative bacteria, including resistant *Pseudomonas aeruginosa*, and is authorised in the EU for several serious infections.
+Detailed mechanism-of-action data is not available in the data compiled for this report. Ceftolozane is a beta-lactam cephalosporin, a class that kills bacteria by inhibiting cell wall synthesis. It is used against Gram-negative bacteria, including resistant *Pseudomonas aeruginosa*, and has been authorised in the EU for several serious infections (current status: see the Quick Overview and the table under EU Market Information).
+
+<!-- review:begin eu-lic-20261201e-ceftolozane-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "and is authorised in the EU for several serious infections." The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-ceftolozane-2 -->
 
 For the predicted indication, the mechanistic link is weak. *Ureaplasma* species have no cell wall, so beta-lactam antibiotics are expected to be intrinsically inactive against them. The very high score comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence or a real pharmacological signal.
 
@@ -113,6 +125,20 @@ The prediction rests on model output alone, with no trials or directly relevant 
 - Detailed mechanism-of-action data
 - Warnings and contraindications from the SmPC
 - If any urinary tract-related indication is pursued (for example xanthogranulomatous pyelonephritis), disease-specific clinical evidence
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "authorised in the EU (as Zerbaxa) for" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | "and is authorised in the EU for several serious infections." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

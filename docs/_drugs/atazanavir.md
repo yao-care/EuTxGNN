@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 ## One-Sentence Summary
 
-Atazanavir is an HIV protease inhibitor, authorized in the EU for treating HIV-1 infection in combination with low-dose ritonavir and other antiretrovirals.
+Atazanavir is an HIV protease inhibitor, which has been authorized in the EU (current status: see the Quick Overview and the table under EU Market Information) for treating HIV-1 infection in combination with low-dose ritonavir and other antiretrovirals.
 The TxGNN model predicts it may be relevant to **simian immunodeficiency virus (SIV) infection**, but there are **0 clinical trials** and only **1 publication** (a non-human primate study of combination antiretroviral therapy, not of atazanavir itself) on this topic.
 This is an animal-model disease rather than a human clinical indication, so the evidence is weak.
+
+<!-- review:begin eu-lic-20261201e-atazanavir-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "authorized in the EU for treating" The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-atazanavir-1 -->
 
 ## Quick Overview
 
@@ -115,11 +121,12 @@ The predicted indication is an animal-model infection, not a human disease. The 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data for atazanavir is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Reyataz (atazanavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=165cff62-b284-4a27-a65d-9ec8a5bfcdd8) |
+| 2026-12-01 | "authorized in the EU for treating" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

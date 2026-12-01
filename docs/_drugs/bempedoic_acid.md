@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Bempedoic acid (marketed in the EU as Nilemdo) is a lipid-lowering drug for adults with primary hypercholesterolaemia, mixed dyslipidaemia, or established or high-risk atherosclerotic cardiovascular disease.
+Bempedoic acid (authorised in the EU as Nilemdo; current status: see the Quick Overview and the table under EU Market Information) is a lipid-lowering drug for adults with primary hypercholesterolaemia, mixed dyslipidaemia, or established or high-risk atherosclerotic cardiovascular disease.
 The TxGNN model predicts it may be effective for **hyperthyroidism**, but **no clinical trials and no publications** currently support this prediction, so it rests on the model score alone.
+
+<!-- review:begin eu-lic-20261201e-bempedoic_acid-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "(marketed in the EU as Nilemdo)" The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-bempedoic_acid-1 -->
 
 ---
 
@@ -136,6 +142,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The EU authorization is also currently cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Clarification of the regulatory status of the cancelled EU authorization" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nexletol (bempedoic acid) prescribing information, Esperion Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=88d06d89-a3da-40b4-b273-8f4f7d56c4c9) |
+| 2026-12-01 | "(marketed in the EU as Nilemdo)" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

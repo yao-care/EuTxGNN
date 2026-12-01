@@ -38,8 +38,14 @@ Evidence Level: **L4** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Cholic acid is a primary bile acid, authorised in the EU as Orphacol for inborn errors of primary bile acid synthesis.
+Cholic acid is a primary bile acid, which has been authorised in the EU as Orphacol (current status: see the Quick Overview and the table under EU Market Information) for inborn errors of primary bile acid synthesis.
 The TxGNN model predicts it may be effective for **HIV infectious disease** with a very high score, but there are **no registered clinical trials** and only **5 publications**, and the most relevant of these are early laboratory studies, one of which points against benefit.
+
+<!-- review:begin eu-lic-20261201e-cholic_acid-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "authorised in the EU as Orphacol for" The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-cholic_acid-1 -->
 
 ## Quick Overview
 
@@ -139,6 +145,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The product's EU authorisation is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Clarification of why the authorisation was cancelled and whether a valid marketed product exists" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cholbam (cholic acid) prescribing information, Mirum Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5c6e4c9d-b85e-493f-9420-ab2fd0ff3723) |
+| 2026-12-01 | "authorised in the EU as Orphacol for" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

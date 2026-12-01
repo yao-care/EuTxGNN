@@ -38,8 +38,14 @@ Evidence Level: **L4** | Predicted Indications: **7**
 
 ## One-Sentence Summary
 
-Cyclosporine is a calcineurin inhibitor, authorized in the EU as an ophthalmic product for dry eye disease and vernal keratoconjunctivitis.
+Cyclosporine is a calcineurin inhibitor, which has been authorized in the EU as an ophthalmic product (current status: see the Quick Overview and the table under EU Market Information) for dry eye disease and vernal keratoconjunctivitis.
 The TxGNN model predicts it may be effective for **autosomal recessive chronic granulomatous disease (CGD)**, but there are currently **0 clinical trials** and only **1 publication**, which is indirect evidence.
+
+<!-- review:begin eu-lic-20261201e-cyclosporine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "authorized in the EU as an ophthalmic product for" The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-cyclosporine-1 -->
 
 ---
 
@@ -161,6 +167,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "Clarification of why the EU authorizations were cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available from the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cyclosporine, Modfied (cyclosporine) prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5baaf78c-90f6-abcf-52c8-814490f3cf9f) |
 | 2026-12-01 | “All three authorizations are currently valid” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | "authorized in the EU as an ophthalmic product for" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

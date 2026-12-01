@@ -119,11 +119,11 @@ For warnings and contraindications from the product label, please refer to the S
 **Decision: Hold**
 
 **Rationale:**
-The prediction rests on a computational score alone. There are no trials or publications, and the proposed mechanism is implausible given that NSIAD is driven by a V2 receptor defect. The drug is marketed in this country.
+The prediction rests on a computational score alone. There are no trials or publications, and the proposed mechanism is implausible given that NSIAD is driven by a V2 receptor defect. 
 
 <!-- review:begin eu-lic-20261106-indacaterol-1 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "The drug is marketed in this country, with 3 valid licences of 3." Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+> **Review correction (2026-12-01)**: Originally stated: "The drug is marketed in this country, with 3 valid licences of 3." Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Updated 2026-12-01: present-tense EU authorisation/marketing statement removed; current status in the Quick Overview and the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
 
 <!-- review:end eu-lic-20261106-indacaterol-1 -->
 
@@ -132,12 +132,12 @@ Among the other top-10 predictions, only **bronchial disease** (rank 7) has subs
 **To proceed, the following is needed:**
 - Mechanistic or preclinical evidence linking beta2-agonism to NSIAD pathophysiology
 - Mechanism of action data and warnings/contraindications from the SmPC
-- Verification of current regulatory and availability status, given that the drug is marketed in this country
+- Verification of current regulatory and availability status
 - A cardiovascular, metabolic and electrolyte (potassium) safety assessment for the target population
 
 <!-- review:begin eu-lic-20261106-indacaterol-2 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "Verification of current regulatory and availability status, given that the drug is marketed in this country with 3 valid licences of 3" Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+> **Review correction (2026-12-01)**: Originally stated: "Verification of current regulatory and availability status, given that the drug is marketed in this country with 3 valid licences of 3" Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Updated 2026-12-01: present-tense EU authorisation/marketing statement removed; current status in the Quick Overview and the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
 
 <!-- review:end eu-lic-20261106-indacaterol-2 -->
 
@@ -149,8 +149,8 @@ Below is the review log for this page: statements checked against official Europ
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-24 | Removed: "with 3 valid licences of 3" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
-| 2026-11-24 | Removed: "with 3 valid licences of 3" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | Removed: "with 3 valid licences of 3" | Corrected (revised 2026-12-01; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | Removed: "with 3 valid licences of 3" | Corrected (revised 2026-12-01; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

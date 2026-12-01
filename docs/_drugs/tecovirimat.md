@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Tecovirimat is an antiviral licensed in the EU for smallpox, monkeypox and cowpox, and for complications of vaccinia virus replication after smallpox vaccination.
+Tecovirimat is an antiviral that has been licensed in the EU (current status: see the Quick Overview and the table under EU Market Information) for smallpox, monkeypox and cowpox, and for complications of vaccinia virus replication after smallpox vaccination.
 The TxGNN model's top-ranked prediction is **hordeolum** (a stye of the eyelid), but **no clinical trials and no publications** support it, and the proposed use has no plausible antiviral target.
 The prediction is therefore a purely computational signal that should be put on hold.
+
+<!-- review:begin eu-lic-20261201e-tecovirimat-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "an antiviral licensed in the EU for" The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-tecovirimat-1 -->
 
 ---
 
@@ -122,11 +128,12 @@ The hordeolum prediction rests only on a model score. There are no trials or pub
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1257073 (tecovirimat): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257073) |
+| 2026-12-01 | "an antiviral licensed in the EU for" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

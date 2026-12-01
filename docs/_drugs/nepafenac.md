@@ -40,7 +40,13 @@ Evidence Level: **L1** | Predicted Indications: **10**
 
 Nepafenac is a topical NSAID eye drop, originally used to prevent and treat pain and inflammation after cataract surgery and to reduce the risk of macular oedema after cataract surgery in diabetic patients.
 The TxGNN model predicts it may be effective for **eye disease** (a broad category that largely overlaps with its approved use).
-The data compiled for this report include **43 clinical trials** and **20 publications**, though the registered EU product is now cancelled.
+The data compiled for this report include **43 clinical trials** and **20 publications** (current EU authorisation status: see the Quick Overview and the table under EU Market Information).
+
+<!-- review:begin eu-lic-20261201e-nepafenac-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: ", though the registered EU product is now cancelled." The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-nepafenac-1 -->
 
 ## Quick Overview
 
@@ -152,6 +158,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "Confirm current market availability in the EU, since the only registered authorization is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "The U authorization is cancelled, and e" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism-of-action data were not available in the drug record" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ilevro (nepafenac) prescribing information, Harrow Eye, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10f411d3-a81e-074a-e063-6294a90ab547) |
+| 2026-12-01 | ", though the registered EU product is now cancelled." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

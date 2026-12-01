@@ -38,8 +38,14 @@ Evidence Level: **L1** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Busulfan is an alkylating chemotherapy agent. In the EU it is authorised as conditioning treatment before haematopoietic progenitor cell transplantation (HPCT) in adults and children.
+Busulfan is an alkylating chemotherapy agent. In the EU it has been authorised (current status: see the Quick Overview and the table under EU Market Information) as conditioning treatment before haematopoietic progenitor cell transplantation (HPCT) in adults and children.
 The TxGNN model predicts it may be useful in **myelodysplastic syndrome (MDS)**, and the compiled data include **38 clinical trials** and **19 publications** on this direction, including two completed Phase 3 randomised trials. Almost all of this evidence concerns busulfan as part of transplant conditioning regimens, not as stand-alone therapy.
+
+<!-- review:begin eu-lic-20261201e-busulfan-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "In the EU it is authorised as conditioning treatment" The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-busulfan-1 -->
 
 ## Quick Overview
 
@@ -143,11 +149,12 @@ Two completed Phase 3 randomised trials and several Phase 2/3 trials directly st
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data were not included in the compiled data, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: busulfan prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=086a715e-4958-4bb5-9ebd-86171e6b6203) |
+| 2026-12-01 | "In the EU it is authorised as conditioning treatment" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

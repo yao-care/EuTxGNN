@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Asenapine is an antipsychotic, authorized in the EU as Sycrest for moderate to severe manic episodes associated with bipolar I disorder in adults.
+Asenapine is an antipsychotic, which has been authorized in the EU as Sycrest (current status: see the Quick Overview and the table under EU Market Information) for moderate to severe manic episodes associated with bipolar I disorder in adults.
 The TxGNN model predicts it may be effective for **retinal dystrophy with or without extraocular anomalies**, with a very high model score.
 However, there are **0 clinical trials** and **0 publications** supporting this specific prediction, so it rests on the model output alone.
+
+<!-- review:begin eu-lic-20261201e-asenapine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "authorized in the EU as Sycrest for" The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-asenapine-1 -->
 
 ---
 
@@ -142,6 +148,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The only authorization is cancelled, and the drug's safety profile (cardiovascular, metabolic and haematological signals, plus a heavy inter" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Verification of the current regulatory and availability status, since the only EU authorization is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism-of-action data for asenapine are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Saphris (asenapine maleate) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5429f134-839f-4ffc-9944-55f51238def8) |
+| 2026-12-01 | "authorized in the EU as Sycrest for" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

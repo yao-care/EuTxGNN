@@ -18,8 +18,8 @@
     "i": "myelodysplastic syndrome",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not included in the compiled data, but t\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"In the EU it is authorised as conditioning treatment\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -40,8 +40,8 @@
     "i": "Ewing sarcoma",
     "lt": 4,
     "lv": 3,
-    "r": 2,
-    "rs": "Replaced \"Both authorisations\" with \"All the authorisations in the table above\"",
+    "r": 3,
+    "rs": "\"and its liposomal forms are authorised in the EU for several cancers.\" → EU authorisation status no longer…",
     "x": 0
    },
    {
@@ -62,8 +62,8 @@
     "i": "eye disease",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Removed: \"The U authorization is cancelled, and e\"",
+    "r": 4,
+    "rs": "\", though the registered EU product is now cancelled.\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -117,8 +117,8 @@
     "i": "liposarcoma",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"marketed in the EU under the brand names Afinitor and Votubia.\" → EU authorisation status no longer…",
     "x": 0
    },
    {
@@ -172,7 +172,7 @@
     "i": "HIV infectious disease",
     "lt": 4,
     "lv": 4,
-    "r": 2,
+    "r": 4,
     "rs": "“All 4 authorisations are valid” → removed",
     "x": 0
    },
@@ -183,8 +183,8 @@
     "i": "follicular lymphoma",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data from the drug database is not available for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"antibody authorized in the EU for adults\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -364,8 +364,8 @@
     "i": "insomnia (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"The only EU authorisation is cancelled, and safety label data are missing\"",
+    "r": 3,
+    "rs": "\"authorised in the EU (as Buccolam) for\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -397,8 +397,8 @@
     "i": "hepatitis B virus infection",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"and it is currently marketed in the EU.\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -474,8 +474,8 @@
     "i": "HIV infectious disease",
     "lt": 2,
     "lv": 1,
-    "r": 3,
-    "rs": "Removed: \"Clarification of why the authorisation was cancelled and whether a valid marketed product exists\"",
+    "r": 4,
+    "rs": "\"authorised in the EU as Orphacol for\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -485,7 +485,7 @@
     "i": "granulomatous disease, chronic, autosomal recessive",
     "lt": 3,
     "lv": 3,
-    "r": 4,
+    "r": 5,
     "rs": "“All three authorizations are currently valid” → removed",
     "x": 0
    },
@@ -739,7 +739,7 @@
     "lt": 11,
     "lv": 9,
     "r": 4,
-    "rs": "Removed: \"and all EU authorizations for valsartan-containing products are cancelled\"",
+    "rs": "Removed: \": 9 of 9 licences are valid\"",
     "x": 0
    },
    {
@@ -788,7 +788,7 @@
   "with_current": 370,
   "none_current": 4,
   "without_data": 0,
-  "with_reviews": 368,
+  "with_reviews": 370,
   "rows": [
    {
     "t": "Denosumab",
@@ -808,8 +808,8 @@
     "i": "focal stiff limb syndrome",
     "lt": 23,
     "lv": 19,
-    "r": 3,
-    "rs": "Removed: \"In addition, all EU authorizations for metformin-containing products are currently cancelled\"",
+    "r": 4,
+    "rs": "\"approved in the EU (mainly in fixed-dose combinations) for type 2 diabetes mellitus.\" → EU authorisation…",
     "x": 0
    },
    {
@@ -863,8 +863,8 @@
     "i": "hypermobility of coccyx",
     "lt": 16,
     "lv": 11,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for adalimumab are not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "\"and is authorised in the European Union.\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -919,7 +919,7 @@
     "lt": 13,
     "lv": 10,
     "r": 5,
-    "rs": "Removed: \"cancelled\"",
+    "rs": "Removed: \"with 9 valid licences of 9\"",
     "x": 0
    },
    {
@@ -940,8 +940,8 @@
     "i": "feline acquired immunodeficiency syndrome",
     "lt": 12,
     "lv": 9,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "\"Lamivudine is already authorised in the EU for HIV and hepatitis B,\" → EU authorisation status no longer…",
     "x": 0
    },
    {
@@ -963,7 +963,7 @@
     "lt": 12,
     "lv": 8,
     "r": 5,
-    "rs": "Removed: \"with 8 valid licences out of 8\"",
+    "rs": "Removed: \"with all 8 of 8 licences valid\"",
     "x": 0
    },
    {
@@ -973,8 +973,8 @@
     "i": "nasal cavity disease",
     "lt": 10,
     "lv": 8,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"licensed in the EU for allergy-related conditions.\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -1007,7 +1007,7 @@
     "lt": 14,
     "lv": 8,
     "r": 5,
-    "rs": "Removed: \"given the cancelled EU authorizations\"",
+    "rs": "Removed: \"with 6 valid licences of 6\"",
     "x": 0
    },
    {
@@ -1062,7 +1062,7 @@
     "lt": 9,
     "lv": 7,
     "r": 5,
-    "rs": "Removed: \"of why the EU authorizations were cancelled, and\"",
+    "rs": "Removed: \"with 6 valid licences out of 6\"",
     "x": 0
    },
    {
@@ -1083,8 +1083,8 @@
     "i": "gaze palsy, familial horizontal, with progressive scoliosis",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data for aripiprazole is not available in the data compiled for this…",
+    "r": 2,
+    "rs": "\"that is currently marketed in the European Union.\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -1182,8 +1182,8 @@
     "i": "gastric adenocarcinoma and proximal polyposis of the stomach",
     "lt": 6,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"licensed in the EU for colon cancer\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -1226,8 +1226,8 @@
     "i": "hypermobility of coccyx",
     "lt": 6,
     "lv": 5,
-    "r": 2,
-    "rs": "Removed: \"All four are single-ingredient etanercept products (the originator and biosimilars)\"",
+    "r": 3,
+    "rs": "\"and it is marketed in the EU in several products.\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -1303,8 +1303,8 @@
     "i": "feline acquired immunodeficiency syndrome",
     "lt": 6,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"medicine approved in the EU, used together\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -1402,8 +1402,8 @@
     "i": "parameningeal embryonal rhabdomyosarcoma",
     "lt": 6,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"(marketed in the EU as albumin-bound nab-paclitaxel)\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -1469,7 +1469,7 @@
     "lt": 4,
     "lv": 3,
     "r": 4,
-    "rs": "Removed: \"(3 of 3 licences are valid)\"",
+    "rs": "Removed: \"with 3 of 3 licences valid\"",
     "x": 0
    },
    {
@@ -1479,8 +1479,8 @@
     "i": "simian immunodeficiency virus infection",
     "lt": 4,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data for atazanavir is not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "\"authorized in the EU for treating\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -1501,7 +1501,7 @@
     "i": "acromesomelic dysplasia, Campailla Martinelli type",
     "lt": 3,
     "lv": 3,
-    "r": 2,
+    "r": 3,
     "rs": "“All three authorisations … combine with alendronate” → the named products in the table combine with…",
     "x": 0
    },
@@ -1556,8 +1556,8 @@
     "i": "prostate leiomyoma",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"that is already marketed in the European Union.\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -1611,8 +1611,8 @@
     "i": "autoimmune oophoritis",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"that is marketed in the European Union.\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -1688,8 +1688,8 @@
     "i": "renal-hepatic-pancreatic dysplasia",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"ADPKD is already an approved use of tolvaptan in the EU (Jinarc).\" → EU authorisation status no longer…",
     "x": 0
    },
    {
@@ -1721,8 +1721,8 @@
     "i": "pulmonary hypertension",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Alpelisib is a drug authorized in the European Union for a breast cancer indication.\" → EU authorisation…",
     "x": 0
    },
    {
@@ -1798,8 +1798,8 @@
     "i": "hyperthyroidism",
     "lt": 2,
     "lv": 2,
-    "r": 3,
-    "rs": "Removed: \"Clarification of the regulatory status of the cancelled EU authorization\"",
+    "r": 4,
+    "rs": "\"(marketed in the EU as Nilemdo)\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -1886,8 +1886,8 @@
     "i": "refractory cytopenia of childhood",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"that is authorised in the EU for a form of acute myeloid leukaemia.\" → EU authorisation status no longer…",
     "x": 0
    },
    {
@@ -1941,8 +1941,8 @@
     "i": "cholesterol-ester transfer protein deficiency",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"lipid-lowering drug, authorised in the European Union in fixed-dose combination products\" → EU authorisation…",
     "x": 0
    },
    {
@@ -2007,8 +2007,8 @@
     "i": "serpinopathy with toxic serpin polymerization",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"A detailed mechanism-of-action record is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"and is currently marketed in the EU.\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -2216,8 +2216,8 @@
     "i": "liposarcoma",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"that is already marketed in the European Union as an anticancer drug.\" → EU authorisation status no longer…",
     "x": 0
    },
    {
@@ -2337,7 +2337,7 @@
     "i": "pulmonary hypertension with unclear multifactorial mechanism",
     "lt": 10,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "“a single-ingredient product with a valid status” → removed",
     "x": 0
    },
@@ -2392,8 +2392,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Removed: \"Verification of the current regulatory and availability status, since the only EU authorization is…",
+    "r": 4,
+    "rs": "\"authorized in the EU as Sycrest for\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -2678,8 +2678,8 @@
     "i": "Ureaplasma urethritis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "\"and is authorised in the EU for several serious infections.\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -2920,8 +2920,8 @@
     "i": "uterine ligament adenocarcinoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Durvalumab holds an EU licence for advanced\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -3074,8 +3074,8 @@
     "i": "simian immunodeficiency virus infection",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the compiled data, so this class assignment comes…",
+    "r": 2,
+    "rs": "\"authorized in the EU for treating\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -3338,8 +3338,8 @@
     "i": "esophageal varices without bleeding",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data for hydroxocobalamin is not available in the data compiled for this…",
+    "r": 2,
+    "rs": "\"that is authorized in the EU as Cyanokit for\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -3481,8 +3481,8 @@
     "i": "serpinopathy with toxic serpin polymerization",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"and it is authorised in the EU for routine prevention\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -3569,7 +3569,7 @@
     "i": "punctate epithelial keratoconjunctivitis",
     "lt": 2,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "“the only authorised product is for premature ejaculation” → the named products are for premature ejaculation",
     "x": 0
    },
@@ -3734,8 +3734,8 @@
     "i": "acne (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Methionine (Maapliv) is authorised in the EU for acute\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -3866,8 +3866,8 @@
     "i": "vulvar inverted follicular keratosis",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"with a product authorized in the European Union.\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -4372,8 +4372,8 @@
     "i": "familial generalized lentiginosis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "\"Selumetinib is already authorised for a related\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -4493,8 +4493,8 @@
     "i": "hordeolum",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"an antiviral licensed in the EU for\" → EU authorisation status no longer hard-coded",
     "x": 4
    },
    {
@@ -4581,8 +4581,8 @@
     "i": "intracranial arteriosclerosis",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"drug authorised in the EU (as Brilique) to prevent\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -4680,8 +4680,8 @@
     "i": "pulmonary arteriovenous malformation (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Removed: \"given the cancelled authorisation\"",
+    "r": 5,
+    "rs": "\"authorised in the EU for inoperable\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -4746,8 +4746,8 @@
     "i": "Hodgkins lymphoma",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"and the EU authorisation is recorded as cancelled\"",
+    "r": 3,
+    "rs": "\"Venetoclax is already authorised in the EU for CLL,\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {
@@ -4878,8 +4878,8 @@
     "i": "Hodgkins lymphoma",
     "lt": 1,
     "lv": 0,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"that is licensed in the EU for certain relapsed or refractory blood cancers.\" → EU authorisation status no…",
     "x": 0
    },
    {

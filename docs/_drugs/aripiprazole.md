@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **8**
 
 ## One-Sentence Summary
 
-Aripiprazole is an antipsychotic medicine that is currently marketed in the European Union. The TxGNN model predicts it may be relevant for **gaze palsy, familial horizontal, with progressive scoliosis**, a rare genetic disorder. **No clinical trials and no publications** were found for this prediction, so it rests on the model output alone.
+Aripiprazole is an antipsychotic medicine that has been authorised in the European Union (current status: see the Quick Overview and the table under EU Market Information). The TxGNN model predicts it may be relevant for **gaze palsy, familial horizontal, with progressive scoliosis**, a rare genetic disorder. **No clinical trials and no publications** were found for this prediction, so it rests on the model output alone.
+
+<!-- review:begin eu-lic-20261201e-aripiprazole-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "that is currently marketed in the European Union." The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-aripiprazole-1 -->
 
 ## Quick Overview
 
@@ -103,11 +109,12 @@ The prediction is supported only by a model score, with no trials, no publicatio
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data for aripiprazole is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Abilify Asimtufii (aripiprazole) prescribing information, Otsuka America Pharmaceutical, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=da4c07fd-1130-4341-bb44-63acfa4162be) |
+| 2026-12-01 | "that is currently marketed in the European Union." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

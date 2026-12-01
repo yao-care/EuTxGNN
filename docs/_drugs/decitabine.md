@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Decitabine is a hypomethylating agent that is authorised in the EU for a form of acute myeloid leukaemia.
+Decitabine is a hypomethylating agent that has been authorised in the EU for a form of acute myeloid leukaemia (current status: see the Quick Overview and the table under EU Market Information).
 The TxGNN model predicts it may be effective for **refractory cytopenia of childhood**,
 but so far only **2 publications** (one cohort study and one case report) and **no registered clinical trials** support this direction.
+
+<!-- review:begin eu-lic-20261201e-decitabine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "that is authorised in the EU for a form of acute myeloid leukaemia." The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-decitabine-1 -->
 
 ## Quick Overview
 
@@ -119,11 +125,12 @@ The model score is high, but no cited study is dedicated to refractory cytopenia
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: decitabine prescribing information, BluePoint Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5975fa81-1e29-4d56-e063-6394a90a9cd5) |
+| 2026-12-01 | "that is authorised in the EU for a form of acute myeloid leukaemia." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Paclitaxel (marketed in the EU as albumin-bound nab-paclitaxel) was originally approved for metastatic breast cancer, pancreatic adenocarcinoma and non-small cell lung cancer.
+Paclitaxel (authorised in the EU as albumin-bound nab-paclitaxel; current status: see the Quick Overview and the table under EU Market Information) was originally approved for metastatic breast cancer, pancreatic adenocarcinoma and non-small cell lung cancer.
 This prediction largely overlaps with the approved use, so it is closer to an on-label confirmation than a true repurposing.
+
+<!-- review:begin eu-lic-20261201e-paclitaxel-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "(marketed in the EU as albumin-bound nab-paclitaxel)" The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-paclitaxel-1 -->
 
 ---
 
@@ -163,11 +169,12 @@ Paclitaxel's use in metastatic breast cancer is established and consistent with 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Paclitaxel Protein-Bound Particles For Injectable Suspension (Albumin-Bound) (paclitaxel) prescribing information, NorthStar Rx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e9d5093-fbfc-470a-8520-811c46a8870c) |
+| 2026-12-01 | "(marketed in the EU as albumin-bound nab-paclitaxel)" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

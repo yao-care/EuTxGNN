@@ -63,7 +63,13 @@ For this top-ranked prediction, the data compiled for this report contain **no r
 
 According to the Mechanism of Action section of the US FDA-approved prescribing information for venetoclax: "Venetoclax is a selective and orally bioavailable small-molecule inhibitor of BCL-2, an anti-apoptotic protein. Overexpression of BCL-2 has been demonstrated in CLL and AML cells where it mediates tumor cell survival and has been associated with resistance to chemotherapeutics." ([DailyMed: Venclexta (venetoclax) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b118a40d-6b56-cee3-10f6-ded821a97018), label version 2026-05-20; accessed 2026-11-19.) Venetoclax is nonetheless known as a selective, oral BCL-2 inhibitor. CLL cells depend on BCL-2 overexpression to survive, and blocking BCL-2 restores apoptosis.
 
-The predicted indication is not a new disease. "Pregerminal center CLL/SLL" is the unmutated-IGHV subset of CLL, which is typically associated with a poorer prognosis. Venetoclax is already authorised in the EU for CLL, so this prediction is essentially a refinement of the existing indication. BCL-2 dependence is a general feature of CLL/SLL, and the approved CLL indication therefore applies directly.
+The predicted indication is not a new disease. "Pregerminal center CLL/SLL" is the unmutated-IGHV subset of CLL, which is typically associated with a poorer prognosis. Venetoclax has already been authorised in the EU for CLL, so this prediction is essentially a refinement of the existing indication. BCL-2 dependence is a general feature of CLL/SLL, and the approved CLL indication therefore applies directly.
+
+<!-- review:begin eu-lic-20261201e-venetoclax-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Venetoclax is already authorised in the EU for CLL," The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-venetoclax-1 -->
 
 The single publication identified (Forconi et al., 2022) is a review of tumour B-cell receptor structure and function in CLL. It explains the biology of the U-CLL and M-CLL subsets but does not test venetoclax.
 
@@ -147,6 +153,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "and the EU authorisation is recorded as cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism-of-action data from DrugBank are not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Venclexta (venetoclax) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b118a40d-6b56-cee3-10f6-ded821a97018) |
+| 2026-12-01 | "Venetoclax is already authorised in the EU for CLL," → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

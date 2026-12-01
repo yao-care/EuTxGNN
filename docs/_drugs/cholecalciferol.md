@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 ## One-Sentence Summary
 
-Cholecalciferol (vitamin D3) is authorised in the EU as a component of fixed-dose products for postmenopausal osteoporosis in patients at risk of vitamin D insufficiency.
+Cholecalciferol (vitamin D3) has been authorised in the EU (current status: see the Quick Overview and the table under EU Market Information) as a component of fixed-dose products for postmenopausal osteoporosis in patients at risk of vitamin D insufficiency.
 The TxGNN model predicts it may be effective for **acromesomelic dysplasia, Campailla Martinelli type**, a rare genetic skeletal disorder.
 **No clinical trials and no publications** currently support this prediction, which rests on the model score alone.
+
+<!-- review:begin eu-lic-20261201e-cholecalciferol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "is authorised in the EU as a component" The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-cholecalciferol-1 -->
 
 ---
 
@@ -146,6 +152,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data for cholecalciferol is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1042 (cholecalciferol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1042) |
 | 2026-12-01 | “All three authorisations … combine with alendronate” → the named products in the table combine with alendronate | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | "is authorised in the EU as a component" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

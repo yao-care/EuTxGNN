@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 ## One-Sentence Summary
 
-Etanercept is a soluble TNF receptor fusion protein that blocks tumour necrosis factor, and it is marketed in the EU in several products. The TxGNN model predicts it may be effective for **hypermobility of coccyx**. **No clinical trials** and **no publications** currently support this direction, so it is a computational prediction only.
+Etanercept is a soluble TNF receptor fusion protein that blocks tumour necrosis factor, and it has been authorised in the EU in several products (current status: see the Quick Overview and the table under EU Market Information). The TxGNN model predicts it may be effective for **hypermobility of coccyx**. **No clinical trials** and **no publications** currently support this direction, so it is a computational prediction only.
+
+<!-- review:begin eu-lic-20261201e-etanercept-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "and it is marketed in the EU in several products." The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-etanercept-1 -->
 
 ## Quick Overview
 
@@ -118,6 +124,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "All four are single-ingredient etanercept products (the originator and biosimilars)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Enbrel (etanercept) prescribing information, Immunex Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a002b40c-097d-47a5-957f-7a7b1807af7f) |
+| 2026-12-01 | "and it is marketed in the EU in several products." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

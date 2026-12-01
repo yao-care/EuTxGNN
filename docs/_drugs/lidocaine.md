@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Lidocaine is a local anaesthetic authorised in the EU (as Fortacin) for the treatment of primary premature ejaculation in adult men.
+Lidocaine is a local anaesthetic that has been authorised in the EU (as Fortacin; current status: see the Quick Overview and the table under EU Market Information) for the treatment of primary premature ejaculation in adult men.
 The TxGNN model predicts it may be effective for **punctate epithelial keratoconjunctivitis**, but **no clinical trials and no publications** directly study lidocaine in this disease, so the prediction rests on the model score alone.
+
+<!-- review:begin eu-lic-20261201e-lidocaine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "authorised in the EU (as Fortacin) for" The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-lidocaine-1 -->
 
 ## Quick Overview
 
@@ -121,6 +127,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lidocaine Hydrochloride And Dextrose (lidocaine hydrochloride) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f21512ea-c7c3-4766-b976-b2c0b5616bf0) |
 | 2026-12-01 | “the only authorised product is for premature ejaculation” → the named products are for premature ejaculation | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | "authorised in the EU (as Fortacin) for" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

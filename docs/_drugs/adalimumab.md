@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 ## One-Sentence Summary
 
-Adalimumab is a monoclonal antibody that blocks tumour necrosis factor alpha (TNF-α) and is authorised in the European Union.
+Adalimumab is a monoclonal antibody that blocks tumour necrosis factor alpha (TNF-α) and has been authorised in the European Union (current status: see the Quick Overview and the table under EU Market Information).
 The TxGNN model predicts it may be useful for **hypermobility of coccyx**, but **no clinical trials and no publications** in the compiled data directly support this prediction.
+
+<!-- review:begin eu-lic-20261201e-adalimumab-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "and is authorised in the European Union." The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-adalimumab-1 -->
 
 ## Quick Overview
 
@@ -121,11 +127,12 @@ The prediction score is high, but it is the only support. There are no trials or
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for adalimumab are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Simlandi (adalimumab-ryvk) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12f609c9-2088-bb05-e063-6394a90a9ecc) |
+| 2026-12-01 | "and is authorised in the European Union." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

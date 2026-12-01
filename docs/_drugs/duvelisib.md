@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 ## One-Sentence Summary
 
-Duvelisib is an oral dual PI3K-delta/gamma inhibitor that is licensed in the EU for certain relapsed or refractory blood cancers.
+Duvelisib is an oral dual PI3K-delta/gamma inhibitor that has been licensed in the EU for certain relapsed or refractory blood cancers (current status: see the Quick Overview and the table under EU Market Information).
 The TxGNN model predicts it may be effective for **Hodgkins lymphoma**, but none of the **10 clinical trials** and **17 publications** compiled for this report studies Hodgkin lymphoma itself; they cover other lymphomas and leukaemias.
+
+<!-- review:begin eu-lic-20261201e-duvelisib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "that is licensed in the EU for certain relapsed or refractory blood cancers." The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-duvelisib-1 -->
 
 ## Quick Overview
 
@@ -136,11 +142,12 @@ The TxGNN score is high (0.9994), but no trial or publication directly studies d
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Copiktra (duvelisib) prescribing information, Secura Bio, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e3c5ac56-e1f6-473a-bc73-687836534780) |
+| 2026-12-01 | "that is licensed in the EU for certain relapsed or refractory blood cancers." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

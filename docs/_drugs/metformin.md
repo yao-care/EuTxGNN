@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **5**
 
 ## One-Sentence Summary
 
-Metformin is a widely used oral glucose-lowering medicine, approved in the EU (mainly in fixed-dose combinations) for type 2 diabetes mellitus.
+Metformin is a widely used oral glucose-lowering medicine, which has been approved in the EU (mainly in fixed-dose combinations) for type 2 diabetes mellitus (current status: see the Quick Overview and the table under EU Market Information).
 The TxGNN model predicts it may be effective for **focal stiff limb syndrome**,
 but there are currently **0 clinical trials** and **0 publications** supporting this specific prediction, so it rests on the model score alone.
+
+<!-- review:begin eu-lic-20261201e-metformin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "approved in the EU (mainly in fixed-dose combinations) for type 2 diabetes mellitus." The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-metformin-1 -->
 
 ## Quick Overview
 
@@ -159,6 +165,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The drug is marketed: all 19 licences (19 of 19) are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "In addition, all EU authorizations for metformin-containing products are currently cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Metformin Hydrochloride Er (metformin hydrochloride) prescribing information, Leading Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dca884d-ec44-496f-9eeb-31fd8fa3f574) |
+| 2026-12-01 | "approved in the EU (mainly in fixed-dose combinations) for type 2 diabetes mellitus." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

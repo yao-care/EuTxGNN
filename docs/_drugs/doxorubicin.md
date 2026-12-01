@@ -38,7 +38,13 @@ Evidence Level: **L1** | Predicted Indications: **8**
 
 ## One-Sentence Summary
 
-Doxorubicin is an anthracycline chemotherapy drug that acts as a topoisomerase II inhibitor and DNA intercalator, and its liposomal forms are authorised in the EU for several cancers. The TxGNN model predicts it may be effective for **Ewing sarcoma**, with **28 clinical trials** and **20 publications** currently listed for this direction, including several large randomised Phase 3 trials of doxorubicin-containing regimens.
+Doxorubicin is an anthracycline chemotherapy drug that acts as a topoisomerase II inhibitor and DNA intercalator, and its liposomal forms have been authorised in the EU for several cancers (current status: see the Quick Overview and the table under EU Market Information). The TxGNN model predicts it may be effective for **Ewing sarcoma**, with **28 clinical trials** and **20 publications** currently listed for this direction, including several large randomised Phase 3 trials of doxorubicin-containing regimens.
+
+<!-- review:begin eu-lic-20261201e-doxorubicin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "and its liposomal forms are authorised in the EU for several cancers." The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-doxorubicin-1 -->
 
 ## Quick Overview
 
@@ -154,6 +160,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data were not available in the data compiled for this report, so this description draws on the drug's established pharmacology" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Oxderys (doxorubicin hydrochloride) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f280fb2e-5070-46e1-a4ed-ba191359cedd) |
 | 2026-11-24 | Replaced "Both authorisations" with "All the authorisations in the table above" | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | "and its liposomal forms are authorised in the EU for several cancers." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

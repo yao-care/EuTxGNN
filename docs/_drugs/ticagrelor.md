@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Ticagrelor is an antiplatelet drug authorised in the EU (as Brilique) to prevent atherothrombotic events in adults with acute coronary syndromes or a prior myocardial infarction.
+Ticagrelor is an antiplatelet drug that has been authorised in the EU (as Brilique; current status: see the Quick Overview and the table under EU Market Information) to prevent atherothrombotic events in adults with acute coronary syndromes or a prior myocardial infarction.
 The TxGNN model predicts it may be useful for **intracranial arteriosclerosis**.
 Evidence is early: **2 related clinical trials** (one large Phase 3 still ongoing) and **2 publications**, with no completed trial yet showing a ticagrelor benefit in this disease.
+
+<!-- review:begin eu-lic-20261201e-ticagrelor-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "drug authorised in the EU (as Brilique) to prevent" The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-ticagrelor-1 -->
 
 ## Quick Overview
 
@@ -117,11 +123,12 @@ The TxGNN model (deep learning) prediction score is very high, and the mechanism
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Brilinta (ticagrelor) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f7b3f443-e83d-4bf2-0e96-023448fed9a8) |
+| 2026-12-01 | "drug authorised in the EU (as Brilique) to prevent" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

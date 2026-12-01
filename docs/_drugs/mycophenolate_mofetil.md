@@ -38,9 +38,15 @@ Evidence Level: **L2** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Mycophenolate mofetil is an immunosuppressant that blocks lymphocyte purine synthesis and is marketed in the EU.
+Mycophenolate mofetil is an immunosuppressant that blocks lymphocyte purine synthesis and has been authorised in the EU (current status: see the Quick Overview and the table under EU Market Information).
 The TxGNN model predicts it may be useful for **HIV infectious disease**, with a score of 0.9986.
 The data compiled for this report include **4 registered clinical trials** and **20 retrieved publications**, but only a few directly test the drug in HIV and none show durable benefit.
+
+<!-- review:begin eu-lic-20261201e-mycophenolate_mofetil-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "and is marketed in the EU." The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-mycophenolate_mofetil-1 -->
 
 ## Quick Overview
 
@@ -87,7 +93,13 @@ According to the Mechanism of Action section of the US FDA-approved prescribing 
 
 ## EU Market Information
 
-Mycophenolate mofetil is marketed in the EU.
+The current EU authorisation status is shown in the Quick Overview and in the table under EU Market Information.
+
+<!-- review:begin eu-lic-20261201e-mycophenolate_mofetil-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Mycophenolate mofetil is marketed in the EU." The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-mycophenolate_mofetil-2 -->
 
 <!-- licenses:begin -->
 
@@ -142,6 +154,8 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data were not available beyond the IMPDH-based reasoning above" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Myhibbin (mycophenolate mofetil) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9af72d6-7b3e-4c08-94b9-1d8b499cb7f9) |
 | 2026-12-01 | “All 4 authorisations are valid” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | "and is marketed in the EU." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | "Mycophenolate mofetil is marketed in the EU." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

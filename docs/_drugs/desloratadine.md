@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 ## One-Sentence Summary
 
-Desloratadine is an antihistamine (H1 blocker) licensed in the EU for allergy-related conditions.
+Desloratadine is an antihistamine (H1 blocker) that has been licensed in the EU for allergy-related conditions (current status: see the Quick Overview and the table under EU Market Information).
 The TxGNN model predicts it may be useful for **nasal cavity disease**,
 but only **0 clinical trials** and **2 preclinical publications** (none testing desloratadine alone in humans) relate to this direction.
+
+<!-- review:begin eu-lic-20261201e-desloratadine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "licensed in the EU for allergy-related conditions." The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-desloratadine-1 -->
 
 ## Quick Overview
 
@@ -115,11 +121,12 @@ The prediction score is high (0.9987), but no human trials exist and the only li
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Desloratadine Oral Solution (desloratadine) prescribing information, INA Pharmaceutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=41d5e0d4-6188-847b-e063-6294a90a2e2f) |
+| 2026-12-01 | "licensed in the EU for allergy-related conditions." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

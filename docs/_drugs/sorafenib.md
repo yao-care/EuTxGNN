@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 ## One-Sentence Summary
 
-Sorafenib is an oral multi-kinase inhibitor that is already marketed in the European Union as an anticancer drug. The TxGNN model predicts it may be useful for **liposarcoma**. The evidence level is **L5**, because no clinical trial or publication tests sorafenib in liposarcoma itself. The one related trial enrolled advanced soft tissue sarcoma patients in general.
+Sorafenib is an oral multi-kinase inhibitor that has been authorised in the European Union as an anticancer drug (current status: see the Quick Overview and the table under EU Market Information). The TxGNN model predicts it may be useful for **liposarcoma**. The evidence level is **L5**, because no clinical trial or publication tests sorafenib in liposarcoma itself. The one related trial enrolled advanced soft tissue sarcoma patients in general.
+
+<!-- review:begin eu-lic-20261201e-sorafenib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "that is already marketed in the European Union as an anticancer drug." The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-sorafenib-1 -->
 
 ---
 
@@ -139,11 +145,12 @@ Warnings and contraindications from the label were not available in the data com
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data were not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nexavar (sorafenib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b50667e4-5ebc-4968-a646-d605058dbef0) |
+| 2026-12-01 | "that is already marketed in the European Union as an anticancer drug." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

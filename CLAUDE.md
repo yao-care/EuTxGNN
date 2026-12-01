@@ -723,3 +723,4 @@ gate（`src/eutxgnn/regulatory/licenses.py` 第 5 項）擋「公開頁快照有
 - 部分收錄頁：逐頁掃過，沒有沒保留語的全稱或寫死張數的狀態句（「至少 N」這類保留句不動）。
 - 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0（另註明者除外）；full_check.sh 通過。
 - 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
+- 2026-12-01 同日（用戶決定）：只講單張許可存在的現在式句子（「is authorised／licensed／marketed in the EU」「The drug is marketed (in this country)」，許可一註銷就不成立，模擬與 checker 抓不到）全量掃公開頁（另寫獨立寬掃逐句讀過），改成現在完成式「has been authorised in the EU」並附「current status: see the Quick Overview and the table under EU Market Information」，市場段落的單句改成站上既有的指向句，結論理由與待辦只拿掉「the drug is marketed」前提；新紀錄 `eu-lic-20261201e-*` 50 筆、既有紀錄同 id 重發 20 筆（前版存 history）。「originally authorised」、「basis of its EU authorisation」這類歷史說法與要求確認現況的待辦不動。duvelisib（1 張已撤回）、nepafenac（寫「已註銷」，實為有效）原本就不成立，一併更正。重掃剩 0 句，模擬 0 句。

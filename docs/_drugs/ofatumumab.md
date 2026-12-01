@@ -38,9 +38,15 @@ Evidence Level: **L2** | Predicted Indications: **4**
 
 ## One-Sentence Summary
 
-Ofatumumab (Kesimpta) is an anti-CD20 antibody authorized in the EU for adults with relapsing forms of multiple sclerosis (RMS) with active disease.
+Ofatumumab (Kesimpta) is an anti-CD20 antibody that has been authorized in the EU (current status: see the Quick Overview and the table under EU Market Information) for adults with relapsing forms of multiple sclerosis (RMS) with active disease.
 The TxGNN model predicts it may be effective for **follicular lymphoma**, with **11 clinical trials** and **20 publications** compiled for this direction.
 Of these, several Phase 2 studies directly address follicular lymphoma, but they use intravenous oncology dosing, not the subcutaneous MS regimen.
+
+<!-- review:begin eu-lic-20261201e-ofatumumab-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "antibody authorized in the EU for adults" The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-ofatumumab-1 -->
 
 ## Quick Overview
 
@@ -129,11 +135,12 @@ Several completed Phase 2 trials and publications, including randomized studies,
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data from the drug database is not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Kesimpta (ofatumumab) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a8a3f53-2062-48ff-9dbe-b939df133ca3) |
+| 2026-12-01 | "antibody authorized in the EU for adults" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

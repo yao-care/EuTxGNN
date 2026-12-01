@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **8**
 
 ## One-Sentence Summary
 
-Etravirine is an antiretroviral medicine authorized in the EU for treating HIV-1 infection in treatment-experienced patients.
+Etravirine is an antiretroviral medicine that has been authorized in the EU (current status: see the Quick Overview and the table under EU Market Information) for treating HIV-1 infection in treatment-experienced patients.
 The TxGNN model predicts it may be effective for **simian immunodeficiency virus infection**, but the data compiled for this report contain **0 clinical trials** and only **1 indirect publication** (a preclinical study of nanoparticle-based antiretroviral combinations for HIV).
+
+<!-- review:begin eu-lic-20261201e-etravirine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "authorized in the EU for treating" The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-etravirine-1 -->
 
 ## Quick Overview
 
@@ -109,11 +115,12 @@ The prediction rests on a high model score alone. No trial or publication direct
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data are not available in the compiled data, so this class assignment comes from general knowledge of the drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Intelence (etravirine) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a9cbc29-9f15-4b24-8d86-206b82887f3d) |
+| 2026-12-01 | "authorized in the EU for treating" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

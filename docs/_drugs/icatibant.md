@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 ## One-Sentence Summary
 
-Icatibant is a synthetic peptide that blocks bradykinin receptors and is currently marketed in the EU.
+Icatibant is a synthetic peptide that blocks bradykinin receptors and has been authorised in the EU (current status: see the Quick Overview and the table under EU Market Information).
 The TxGNN model predicts it may be effective for **serpinopathy with toxic serpin polymerization**.
 There are currently **no clinical trials** and **no publications** supporting this direction, so the prediction rests on the model alone.
+
+<!-- review:begin eu-lic-20261201e-icatibant-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "and is currently marketed in the EU." The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-icatibant-1 -->
 
 ## Quick Overview
 
@@ -104,11 +110,12 @@ The prediction has a high model score but no trials or publications behind it (e
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "A detailed mechanism-of-action record is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Firazyr (icatibant acetate) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ed6657ca-ab68-477a-9968-e12dc928b540) |
+| 2026-12-01 | "and is currently marketed in the EU." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

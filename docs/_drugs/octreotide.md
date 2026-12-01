@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Octreotide is a somatostatin analogue with a product authorized in the European Union. The TxGNN model predicts it may be relevant for **vulvar inverted follicular keratosis**, but the data compiled for this report contain **0 clinical trials** and **0 publications** supporting this direction, so the prediction remains computational only.
+Octreotide is a somatostatin analogue with a product that has been authorized in the European Union (current status: see the Quick Overview and the table under EU Market Information). The TxGNN model predicts it may be relevant for **vulvar inverted follicular keratosis**, but the data compiled for this report contain **0 clinical trials** and **0 publications** supporting this direction, so the prediction remains computational only.
+
+<!-- review:begin eu-lic-20261201e-octreotide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "with a product authorized in the European Union." The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-octreotide-1 -->
 
 ## Quick Overview
 
@@ -104,11 +110,12 @@ The prediction rests on a model score alone. No clinical trials or publications 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sandostatin (octreotide acetate) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4e2c9856-1836-49f0-9472-4dbeeb408f39) |
+| 2026-12-01 | "with a product authorized in the European Union." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

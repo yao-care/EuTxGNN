@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Fenofibrate is a lipid-lowering drug, authorised in the European Union in fixed-dose combination products for mixed dyslipidaemia in high cardiovascular risk adults.
+Fenofibrate is a lipid-lowering drug, which has been authorised in the European Union in fixed-dose combination products (current status: see the Quick Overview and the table under EU Market Information) for mixed dyslipidaemia in high cardiovascular risk adults.
 The TxGNN model predicts it may be relevant to **cholesterol-ester transfer protein (CETP) deficiency**, but there are **0 registered clinical trials** and only **3 preclinical or mechanistic publications**, none of which studies the disease itself in patients.
+
+<!-- review:begin eu-lic-20261201e-fenofibrate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "lipid-lowering drug, authorised in the European Union in fixed-dose combination products" The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-fenofibrate-1 -->
 
 ## Quick Overview
 
@@ -112,11 +118,12 @@ No clinical trial or human study directly addresses fenofibrate in CETP deficien
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Antara (fenofibrate) prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=24790a18-0291-4b88-a724-acac43b616ce) |
+| 2026-12-01 | "lipid-lowering drug, authorised in the European Union in fixed-dose combination products" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

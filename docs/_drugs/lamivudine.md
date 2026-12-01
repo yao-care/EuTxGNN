@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **5**
 
 ## One-Sentence Summary
 
-Lamivudine is a nucleoside reverse transcriptase inhibitor, authorised in the EU for chronic hepatitis B and, as part of combination therapy, for HIV infection.
+Lamivudine is a nucleoside reverse transcriptase inhibitor, which has been authorised in the EU for chronic hepatitis B and, as part of combination therapy, for HIV infection (current status: see the Quick Overview and the table under EU Market Information).
 The TxGNN model predicts it may be effective for **feline acquired immunodeficiency syndrome**, which is a veterinary condition rather than a human disease.
 Support is limited to **3 publications** (two cohort studies in cats and one in vitro study) and **no registered clinical trials**.
+
+<!-- review:begin eu-lic-20261201e-lamivudine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "authorised in the EU for chronic hepatitis B and, as part of combination therapy, for HIV infection." The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-lamivudine-1 -->
 
 ## Quick Overview
 
@@ -117,7 +123,13 @@ Please refer to the SmPC for authoritative warnings and contraindications.
 **Decision: Hold**
 
 **Rationale:**
-The prediction is for a veterinary disease. The only support is two feline cohort studies and one in vitro study, with no human trials. Lamivudine is already authorised in the EU for HIV and hepatitis B, so the prediction adds little new value for human medicine.
+The prediction is for a veterinary disease. The only support is two feline cohort studies and one in vitro study, with no human trials. Lamivudine has already been authorised in the EU for HIV and hepatitis B, so the prediction adds little new value for human medicine.
+
+<!-- review:begin eu-lic-20261201e-lamivudine-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Lamivudine is already authorised in the EU for HIV and hepatitis B," The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-lamivudine-2 -->
 
 **To proceed, the following is needed:**
 - Confirmation of whether the target is a human or a veterinary indication. If veterinary, a separate veterinary regulatory and development assessment is needed.
@@ -129,11 +141,13 @@ The prediction is for a veterinary disease. The only support is two feline cohor
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Epivir (lamivudine) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89226149-47fa-4f7d-bb1f-1aa7034486b8) |
+| 2026-12-01 | "authorised in the EU for chronic hepatitis B and, as part of combination therapy, for HIV infection." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | "Lamivudine is already authorised in the EU for HIV and hepatitis B," → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

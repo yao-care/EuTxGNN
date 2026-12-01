@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Selumetinib is a MEK1/2 inhibitor authorised in the EU for symptomatic, inoperable plexiform neurofibromas in children with neurofibromatosis type 1 (NF1).
+Selumetinib is a MEK1/2 inhibitor that has been authorised in the EU (current status: see the Quick Overview and the table under EU Market Information) for symptomatic, inoperable plexiform neurofibromas in children with neurofibromatosis type 1 (NF1).
 The TxGNN model ranks **familial generalized lentiginosis** as its top predicted new indication, but **no clinical trials and no publications** support this specific prediction.
 Among the other predictions, peripheral nerve schwannoma has the most supporting evidence (3 clinical trials, 6 publications) and is discussed below as a secondary lead.
+
+<!-- review:begin eu-lic-20261201e-selumetinib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "inhibitor authorised in the EU for symptomatic" The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-selumetinib-1 -->
 
 ## Quick Overview
 
@@ -62,9 +68,15 @@ Pigmentary lentiginosis syndromes can involve dysregulation of the RAS/MAPK path
 
 **Other predictions in the ranking**
 
-- **Peripheral nerve schwannoma** (score 0.9995, evidence level L3) has the strongest support. Schwannomas in NF2-related schwannomatosis involve loss of merlin and downstream RAS/RAF/MEK/ERK activation. Selumetinib is already authorised for a related Schwann-cell-lineage tumour (NF1 plexiform neurofibroma).
+- **Peripheral nerve schwannoma** (score 0.9995, evidence level L3) has the strongest support. Schwannomas in NF2-related schwannomatosis involve loss of merlin and downstream RAS/RAF/MEK/ERK activation. Selumetinib has already been authorised for a related Schwann-cell-lineage tumour (NF1 plexiform neurofibroma).
 - **Rhabdoid tumor** (score 0.9996) has only indirect preclinical support. A 2015 study suggests atypical teratoid rhabdoid tumours depend on the MAPK pathway.
 - **Other predictions** (gastrocutaneous syndrome, congenital multiple café-au-lait macules syndrome, acromelanosis, Moynahan syndrome, leukonychia totalis-acanthosis-nigricans-like lesions-abnormal hair syndrome, osteopathia striata-pigmentary dermopathy-white forelock syndrome, trigeminal schwannoma) have no trials or literature. They are model predictions only.
+
+<!-- review:begin eu-lic-20261201e-selumetinib-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Selumetinib is already authorised for a related" The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-selumetinib-2 -->
 
 ## Clinical Trial Evidence
 
@@ -159,11 +171,13 @@ Familial generalized lentiginosis rests on a model score alone (L5), with no tri
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Koselugo (selumetinib) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7d042c61-f28f-4ab5-ab10-d7558c0d49ff) |
+| 2026-12-01 | "inhibitor authorised in the EU for symptomatic" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | "Selumetinib is already authorised for a related" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

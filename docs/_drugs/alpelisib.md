@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Alpelisib is a drug authorized in the European Union for a breast cancer indication. The TxGNN model predicts it may be relevant to **pulmonary hypertension**, but the evidence is very thin: **0 clinical trials** and **1 publication** were found, and that publication is a case report of a lung adverse event rather than evidence of benefit.
+Alpelisib is a drug that has been authorized in the European Union for a breast cancer indication (current status: see the Quick Overview and the table under EU Market Information). The TxGNN model predicts it may be relevant to **pulmonary hypertension**, but the evidence is very thin: **0 clinical trials** and **1 publication** were found, and that publication is a case report of a lung adverse event rather than evidence of benefit.
+
+<!-- review:begin eu-lic-20261201e-alpelisib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Alpelisib is a drug authorized in the European Union for a breast cancer indication." The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-alpelisib-1 -->
 
 ## Quick Overview
 
@@ -116,11 +122,12 @@ The prediction score is high, but no clinical trial studies alpelisib in pulmona
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Piqray (alpelisib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b20b4e18-7a4b-4500-a08f-06c6dab0ee5b) |
+| 2026-12-01 | "Alpelisib is a drug authorized in the European Union for a breast cancer indication." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

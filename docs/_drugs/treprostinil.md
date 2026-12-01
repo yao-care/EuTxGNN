@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **5**
 
 ## One-Sentence Summary
 
-Treprostinil is a prostacyclin analogue, authorised in the EU for inoperable or persistent/recurrent chronic thromboembolic pulmonary hypertension (CTEPH).
+Treprostinil is a prostacyclin analogue, which has been authorised in the EU (current status: see the Quick Overview and the table under EU Market Information) for inoperable or persistent/recurrent chronic thromboembolic pulmonary hypertension (CTEPH).
 There are currently **no registered clinical trials** and **19 publications** (mostly reviews, plus two small cohort studies on prostacyclin therapy in CHD-PAH), so the evidence is indirect and preliminary.
+
+<!-- review:begin eu-lic-20261201e-treprostinil-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "authorised in the EU for inoperable" The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-treprostinil-1 -->
 
 ## Quick Overview
 
@@ -144,6 +150,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "This authorisation is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "given the cancelled authorisation" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tyvaso (treprostinil) prescribing information, United Therapeutics Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cbc31ab1-a80f-4b50-a3b1-39910b0fb609) |
+| 2026-12-01 | "authorised in the EU for inoperable" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

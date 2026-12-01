@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Capecitabine is an oral chemotherapy drug licensed in the EU for colon cancer, metastatic colorectal cancer, advanced gastric cancer and breast cancer.
+Capecitabine is an oral chemotherapy drug that has been licensed in the EU (current status: see the Quick Overview and the table under EU Market Information) for colon cancer, metastatic colorectal cancer, advanced gastric cancer and breast cancer.
 The TxGNN model predicts it may be useful for **gastric adenocarcinoma and proximal polyposis of the stomach (GAPPS)**,
 but the data compiled for this report contain **no clinical trials and no publications** on this condition, so the prediction rests on the model score alone.
+
+<!-- review:begin eu-lic-20261201e-capecitabine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "licensed in the EU for colon cancer" The statement that the drug is (currently) authorised or marketed in the EU was rewritten (review 2026-12-01) because EMA authorisation status changes with the weekly EMA data; the current status is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201e-capecitabine-1 -->
 
 ## Quick Overview
 
@@ -117,11 +123,12 @@ The prediction is supported only by a computational score. No trial or publicati
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xeloda (capecitabine) prescribing information, H2-Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e702d84d-7162-4751-bf37-d724cc7e45a5) |
+| 2026-12-01 | "licensed in the EU for colon cancer" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

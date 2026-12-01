@@ -80,7 +80,7 @@ None of the publications below directly studies respiratory malformation. They a
 
 ## EU Market Information
 
-Formoterol is marketed in the European Union. In the EMA data, formoterol appears in combination products (for example DuoResp Spiromax and Trimbow), and these do not describe the approval of formoterol as a single ingredient.
+The current EU authorisation status of formoterol-containing products is shown in the Quick Overview and in the table under EU Market Information. In the EMA data, formoterol appears in combination products (for example DuoResp Spiromax and Trimbow), and these do not describe the approval of formoterol as a single ingredient.
 
 <!-- review:begin eu-lic-20261201s-formoterol-1 -->
 
@@ -90,7 +90,7 @@ Formoterol is marketed in the European Union. In the EMA data, formoterol appear
 
 <!-- review:begin eu-lic-20261201s-formoterol-2 -->
 
-> **Review correction (2026-12-01)**: Originally stated: "Formoterol is marketed in the European Union (10 licences recorded)." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+> **Review correction (2026-12-01)**: Originally stated: "Formoterol is marketed in the European Union (10 licences recorded)." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Updated 2026-12-01: present-tense EU authorisation/marketing statement removed; current status in the Quick Overview and the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
 
 <!-- review:end eu-lic-20261201s-formoterol-2 -->
 
@@ -144,7 +144,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Formoterol Fumarate Inhalation Solution (formoterol fumarate dihydrate) prescribing information, Ritedose Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d9bf685-8886-4865-834b-2748af124b79) |
 | 2026-12-01 | “All licences listed are combinations” → formoterol appears in combination products (examples named) | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
-| 2026-12-01 | “marketed (10 licences recorded)” → marketed (count removed) | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | “marketed (10 licences recorded)” → marketed (count removed) | Corrected (revised 2026-12-01; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 
