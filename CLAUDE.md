@@ -738,3 +738,6 @@ gate（`src/eutxgnn/regulatory/licenses.py` 第 5 項）擋「公開頁快照有
 - `eu-rr-20261201-venetoclax-1`（rereview）→ `-1-result`：upgrade L5→L4。依據：venetoclax 對 5 株典型 Hodgkin lymphoma 細胞株有細胞毒性（PMID 33421528，前臨床＝L4）；人體只有一例合併用藥病例報告（PMID 42220531），不到 L3；ClinicalTrials.gov 查無 cHL 試驗（查詢記在 searches）。決策依據原是 CLL 的 Phase 3，對主預測不適用，table_updates 把決策改 Hold。
 - 內文講 CLL 亞型的四處（總覽註記、一句話總結、為什麼合理、結論理由）以 `eu-rr-20261201-venetoclax-note-1`～`-4` 加註，模型原文不改；description 等級以 `eu-dl-20261201-venetoclax` 跟著頁首。
 - 頁首、parent（Medium Evidence）由 page_format 同步；drug_stats、drugs.json、FHIR MedicationKnowledge、llms、README 由各自程式只對本站重產；搜尋索引只改 venetoclax 一筆的等級（沒跑母目錄 rebuild_search_index.py）。issue #882 未在 GitHub 上處理。
+- 證據包：重審查到的 PMID 33421528、42220531 補進 venetoclax 證據包 Hodgkins lymphoma 預測的 pubmed_articles（附 added、source），經 data-overlay（分支 claude/data-overlay-EuTxGNN-venetoclax-rr）推進 Release；本機證據包扣掉這兩篇與 data-20261130-153123 相同。
+- checker P4 原本擋下（證據包沒有 Hodgkin lymphoma 的直接研究）：一是證據包沒有這兩篇，二是母目錄 regen_run_20261021.py 的 direct_evidence 把 KG 病名「Hodgkins lymphoma」的核心詞 hodgkins 拿去比、文獻寫 Hodgkin。母 repo 70f1ed5c 在 SYNONYMS 加 Hodgkins lymphoma→Hodgkin('s) lymphoma／disease（排除 non-Hodgkin），30 站證據包量測 Hodgkin 預測 173 筆、29 筆由無變有（bendamustine、idelalisib、venetoclax，標題逐筆看過都是 Hodgkin lymphoma 研究），checker 只在 P4 用到它（只會少擋）；tools/txgnn 已同步。
+
