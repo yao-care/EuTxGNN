@@ -281,15 +281,15 @@
   }
  },
  "medium": {
-  "count": 43,
+  "count": 44,
   "by_level": {
    "L3": 13,
-   "L4": 30
+   "L4": 31
   },
-  "with_current": 42,
+  "with_current": 43,
   "none_current": 1,
   "without_data": 0,
-  "with_reviews": 43,
+  "with_reviews": 44,
   "rows": [
    {
     "t": "Abatacept",
@@ -743,6 +743,17 @@
     "x": 0
    },
    {
+    "t": "Venetoclax",
+    "u": "/drugs/venetoclax/",
+    "l": "L4",
+    "i": "Hodgkins lymphoma",
+    "lt": 1,
+    "lv": 1,
+    "r": 10,
+    "rs": "Decision rationale refers to CLL/SLL",
+    "x": null
+   },
+   {
     "t": "Voxilaprevir",
     "u": "/drugs/voxilaprevir/",
     "l": "L4",
@@ -781,14 +792,14 @@
   }
  },
  "low": {
-  "count": 374,
+  "count": 373,
   "by_level": {
-   "L5": 374
+   "L5": 373
   },
-  "with_current": 370,
+  "with_current": 369,
   "none_current": 4,
   "without_data": 0,
-  "with_reviews": 370,
+  "with_reviews": 369,
   "rows": [
    {
     "t": "Denosumab",
@@ -4737,17 +4748,6 @@
     "lv": 1,
     "r": 3,
     "rs": "Removed: \"Varenicline's EU authorization is cancelled, and t\"",
-    "x": 0
-   },
-   {
-    "t": "Venetoclax",
-    "u": "/drugs/venetoclax/",
-    "l": "L5",
-    "i": "Hodgkins lymphoma",
-    "lt": 1,
-    "lv": 1,
-    "r": 3,
-    "rs": "\"Venetoclax is already authorised in the EU for CLL,\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
    {

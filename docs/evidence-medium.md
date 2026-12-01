@@ -4,7 +4,7 @@ title: Medium Evidence (L3-L4)
 parent: Drug Reports
 nav_order: 2
 has_children: true
-description: "43 medicines at evidence level L3–L4 on this site (European Union), e.g. Abatacept, Brentuximab Vedotin, Cilastatin, with the main predicted new indication, local EMA central authorisations and review-log entries for each."
+description: "44 medicines at evidence level L3–L4 on this site (European Union), e.g. Abatacept, Brentuximab Vedotin, Cilastatin, with the main predicted new indication, local EMA central authorisations and review-log entries for each."
 permalink: /evidence-medium/
 ---
 

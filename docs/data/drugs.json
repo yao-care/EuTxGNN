@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-06",
+  "generated": "2026-12-01",
   "total_count": 560,
   "source": "EuTxGNN",
   "drugs": [
@@ -5396,7 +5396,7 @@
     {
       "slug": "venetoclax",
       "name": "Venetoclax",
-      "evidence_level": "L5",
+      "evidence_level": "L4",
       "indication_count": 6,
       "original_indication": "",
       "predicted_indication": "",

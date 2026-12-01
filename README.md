@@ -33,8 +33,8 @@ Drug repurposing predictions for European Union EMA-approved drugs using the TxG
 | **L1** | 7 | Multiple Phase 3 RCTs |
 | **L2** | 16 | Single RCT or multiple Phase 2 |
 | **L3** | 13 | Observational studies |
-| **L4** | 30 | Preclinical / mechanistic studies |
-| **L5** | 374 | Computational prediction only |
+| **L4** | 31 | Preclinical / mechanistic studies |
+| **L5** | 373 | Computational prediction only |
 | **N/A** | 120 | Known uses only (no new prediction) |
 
 ### By Source

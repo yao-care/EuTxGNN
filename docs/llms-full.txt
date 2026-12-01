@@ -14,17 +14,17 @@ Evidence levels range from L1 (stronger clinical evidence) to L5 (model predicti
 ## Site data
 
 - Drug dataset: EMA medicines report (centrally authorised medicines, Excel) — https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx
-- Evidence levels of the 560 drug reports: L1 7 · L2 16 · L3 13 · L4 30 · L5 374 · N/A 120 (N/A = Known Uses Only (No New Predictions))
+- Evidence levels of the 560 drug reports: L1 7 · L2 16 · L3 13 · L4 31 · L5 373 · N/A 120 (N/A = Known Uses Only (No New Predictions))
 <!-- site-data:end -->
 
 ## Main content
 
 - `/` Drug Repurposing Reports — AI-powered drug repurposing predictions for 560 EMA-approved drugs. TxGNN model identifies potential new therapeutic uses with evidence-based validation.
 - `/drugs/` Drug List — Complete list of EMA drugs with TxGNN repurposing predictions
-- `/evidence-high/` High Evidence (L1-L2) — L1-L2 level drug repurposing candidates with strong clinical evidence support.
+- `/evidence-high/` High Evidence (L1-L2) — 23 medicines at evidence level L1–L2 on this site (European Union), e.g. Busulfan, Clofarabine, Doxorubicin, with the main predicted new indication, local EMA central authorisations and review-log entries for each.
 - `/clinical-trial-evidence/` EU Medicines with Trial Evidence for a New Indication — EU medicines (EMA medicines report) whose TxGNN-predicted new indication has clinical-trial evidence (L1-L2): indication, level, registered trials.
-- `/evidence-medium/` Medium Evidence (L3-L4) — L3-L4 level drug repurposing candidates with observational or preclinical evidence.
-- `/evidence-low/` AI Predictions (L5) — L5 level drug repurposing candidates with AI prediction only, no clinical evidence yet.
+- `/evidence-medium/` Medium Evidence (L3-L4) — 44 medicines at evidence level L3–L4 on this site (European Union), e.g. Abatacept, Brentuximab Vedotin, Cilastatin, with the main predicted new indication, local EMA central authorisations and review-log entries for each.
+- `/evidence-low/` AI Predictions (L5) — 373 medicines at evidence level L5 on this site (European Union), e.g. Denosumab, Metformin, Clopidogrel, with the main predicted new indication, local EMA central authorisations and review-log entries for each.
 - `/methodology/` Methodology — EuTxGNN prediction and validation methodology
 - `/guide/` User Guide — How to use EuTxGNN drug repurposing reports
 - `/sources/` Data Sources — EuTxGNN data sources and references

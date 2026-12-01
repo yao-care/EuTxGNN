@@ -33295,6 +33295,210 @@
    ],
    "checked": "2026-12-01",
    "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "eu-rr-20261201-venetoclax-1",
+   "drug": "venetoclax",
+   "file": "venetoclax.md",
+   "checked": "2026-12-01",
+   "action": "rereview",
+   "section": "Quick Overview \"Predicted New Indication\"",
+   "summary": "Top prediction marked for re-review",
+   "prediction": "Hodgkins lymphoma",
+   "status": "rereviewed",
+   "claim": "| Predicted New Indication | Hodgkins lymphoma |",
+   "finding": "報告內文（一句話總結、為什麼合理、文獻、結論）是另一組預測（pregerminal center CLL/SLL）寫的，總覽格的等級註記又寫「The L1 level」，跟主預測 Hodgkins lymphoma 與等級格 L5 對不上（證據監測 issue #882，2026-11-16）；依 methodology 重審主預測",
+   "note": "The report text was written for a different prediction (pregerminal center CLL/SLL) and does not assess the top prediction shown in the Quick Overview (Hodgkins lymphoma); the top prediction was re-reviewed against the methodology.",
+   "sources": [
+    {
+     "title": "EuTxGNN – Methodology: evidence levels L1–L5",
+     "url": "https://eutxgnn.yao.care/methodology/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "resolved_by": "eu-rr-20261201-venetoclax-1-result"
+  },
+  {
+   "id": "eu-rr-20261201-venetoclax-1-result",
+   "drug": "venetoclax",
+   "file": "venetoclax.md",
+   "checked": "2026-12-01",
+   "action": "rereview_result",
+   "resolves": "eu-rr-20261201-venetoclax-1",
+   "summary": "Re-review result for the top prediction (Hodgkins lymphoma)",
+   "claim": "| Predicted New Indication | Hodgkins lymphoma |",
+   "prediction": "Hodgkins lymphoma",
+   "verdict": "upgrade",
+   "original_level": "L5",
+   "new_level": "L4",
+   "level_note": "L4",
+   "flawed_premises": [
+    "報告以 CLL 的 Phase 3 證據（MURANO）與 IGHV 亞型生物學說明等級與決策，對象不是 Hodgkin lymphoma"
+   ],
+   "remaining_support": [
+    "前臨床：venetoclax 對 5 株人類典型 Hodgkin lymphoma 細胞株有細胞毒性（PMID 33421528）",
+    "單一病例報告：R/R cHL 以 venetoclax＋chidamide＋decitabine 誘導緩解（PMID 42220531）；複方、單例，不到 L3"
+   ],
+   "contrary_evidence": [
+    "ClinicalTrials.gov 查無以 venetoclax 治療典型 Hodgkin lymphoma 的登錄試驗"
+   ],
+   "rationale": "扣掉 CLL 的前提後，Hodgkin lymphoma 有本藥的前臨床研究（cHL 細胞株），符合 methodology L4「前臨床／機轉研究」；人體只有一例合併用藥的病例報告，達不到 L3（觀察性研究／大型病例系列）。決策依據原本是 CLL 的 Phase 3 證據，對主預測不適用，改為 Hold。",
+   "note": "The top prediction in the Quick Overview is Hodgkins lymphoma. The report's L1 note and the Proceed with Guardrails decision rest on CLL evidence (for example the Phase 3 MURANO trial), which does not apply to Hodgkin lymphoma. For Hodgkin lymphoma there is preclinical evidence: venetoclax was cytotoxic in five human classical Hodgkin lymphoma cell lines ([PMID 33421528](https://pubmed.ncbi.nlm.nih.gov/33421528/)), which meets the methodology's L4 definition (preclinical or mechanistic studies). In humans there is only a single case report of venetoclax combined with chidamide and decitabine in relapsed or refractory classical Hodgkin lymphoma ([PMID 42220531](https://pubmed.ncbi.nlm.nih.gov/42220531/)), which does not meet L3. No registered trials of venetoclax for Hodgkin lymphoma were found on ClinicalTrials.gov. The evidence level is therefore L4 and the recommended decision is Hold",
+   "table_updates": [
+    {
+     "label": "Evidence Level",
+     "claim": "| Evidence Level | L5 (as assigned in the compiled data, based on the approved CLL indication; see note below) |",
+     "replacement": "| Evidence Level | L4 (re-review 2026-12-01: preclinical study in classical Hodgkin lymphoma cell lines; one case report) |"
+    },
+    {
+     "label": "Recommended Decision",
+     "claim": "| Recommended Decision | Proceed with Guardrails |",
+     "replacement": "| Recommended Decision | Hold |"
+    }
+   ],
+   "sources": [
+    {
+     "title": "PubMed: Apoptotic regulator BCL-2 blockade as a potential therapy in classical Hodgkin Lymphoma (PMID 33421528)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33421528/",
+     "excerpt": "Gamboa-Cedeño et al., Life Sci 2021: venetoclax was cytotoxic in five human cHL cell lines (U-HO1, KM-H2, L1236, SUPHD1, L540); high BCL-2 expression in HRS cells was associated with shorter survival in 112 untreated patients. Preclinical.",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "PubMed: Venetoclax combined with chidamide and decitabine successfully induced remission in relapsed/refractory classical Hodgkin lymphoma: a case report and literature review (PMID 42220531)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42220531/",
+     "excerpt": "Jin et al., Front Immunol 2026: a single patient with relapsed/refractory cHL treated with venetoclax plus chidamide and decitabine; single case report, combination therapy.",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "EuTxGNN – Methodology: evidence levels L1–L5",
+     "url": "https://eutxgnn.yao.care/methodology/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "searches": [
+    {
+     "db": "PubMed",
+     "query": "venetoclax[tiab] AND hodgkin[tiab] NOT non-hodgkin[tiab]（14 筆）",
+     "result": "相關 2 筆：PMID 33421528（cHL 細胞株，前臨床）、PMID 42220531（單一病例報告，合併用藥）；其餘為 MCL、DLBCL、Richter 轉化、流行病學",
+     "accessed": "2026-12-01"
+    },
+    {
+     "db": "ClinicalTrials.gov",
+     "query": "intervention venetoclax, condition Hodgkin（50 筆）",
+     "result": "全部是 non-Hodgkin lymphoma、CLL、MCL、FL、ALL 等；查無以典型 Hodgkin lymphoma 為對象的 venetoclax 試驗",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "decision_note": "Hold: preclinical evidence and one case report only; no registered trials for Hodgkin lymphoma."
+  },
+  {
+   "id": "eu-rr-20261201-venetoclax-note-1",
+   "drug": "venetoclax",
+   "file": "venetoclax.md",
+   "checked": "2026-12-01",
+   "action": "annotate",
+   "anchor": "*Note:* No trials are registered specifically for this predicted subtype. The L1 level reflects",
+   "summary": "Overview note refers to CLL, not the top prediction",
+   "note": "This note was written for a CLL/SLL subtype prediction and refers to an L1 level that is not the level of the top prediction shown above (Hodgkins lymphoma). See the re-review result in this table's evidence level for the top prediction",
+   "finding": "總覽格註記講的是 CLL 亞型與 L1",
+   "sources": [
+    {
+     "title": "EuTxGNN – Methodology: evidence levels L1–L5",
+     "url": "https://eutxgnn.yao.care/methodology/",
+     "accessed": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "eu-rr-20261201-venetoclax-note-2",
+   "drug": "venetoclax",
+   "file": "venetoclax.md",
+   "checked": "2026-12-01",
+   "action": "annotate",
+   "anchor": "For this top-ranked prediction, the data compiled for this report contain **no registered clinical trials**",
+   "summary": "Summary describes a CLL/SLL subtype prediction",
+   "note": "This summary sentence and the reasoning below were written for a CLL/SLL subtype prediction (pregerminal center CLL/SLL), not for the top prediction in the Quick Overview (Hodgkins lymphoma). The model text is kept unchanged; for Hodgkin lymphoma, see the re-review result in the Quick Overview",
+   "finding": "一句話總結講的是另一個預測",
+   "sources": [
+    {
+     "title": "EuTxGNN – Methodology: evidence levels L1–L5",
+     "url": "https://eutxgnn.yao.care/methodology/",
+     "accessed": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "eu-rr-20261201-venetoclax-note-3",
+   "drug": "venetoclax",
+   "file": "venetoclax.md",
+   "checked": "2026-12-01",
+   "action": "annotate",
+   "anchor": "The predicted indication is not a new disease. \"Pregerminal center CLL/SLL\" is the unmutated-IGHV subset of CLL",
+   "summary": "Reasoning addresses CLL/SLL, not Hodgkin lymphoma",
+   "note": "This paragraph discusses pregerminal center CLL/SLL, which is not the top prediction shown in the Quick Overview (Hodgkins lymphoma); the publication listed below (PMID 35158929) is also about CLL. Preclinical evidence for Hodgkin lymphoma is cited in the re-review result",
+   "finding": "「為什麼合理」討論的是 CLL 亞型",
+   "sources": [
+    {
+     "title": "EuTxGNN – Methodology: evidence levels L1–L5",
+     "url": "https://eutxgnn.yao.care/methodology/",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "PubMed: Apoptotic regulator BCL-2 blockade as a potential therapy in classical Hodgkin Lymphoma (PMID 33421528)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33421528/",
+     "excerpt": "Gamboa-Cedeño et al., Life Sci 2021: venetoclax was cytotoxic in five human cHL cell lines (U-HO1, KM-H2, L1236, SUPHD1, L540); high BCL-2 expression in HRS cells was associated with shorter survival in 112 untreated patients. Preclinical.",
+     "accessed": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "eu-rr-20261201-venetoclax-note-4",
+   "drug": "venetoclax",
+   "file": "venetoclax.md",
+   "checked": "2026-12-01",
+   "action": "annotate",
+   "anchor": "The predicted indication is a molecular subset of CLL/SLL, a disease for which venetoclax is already approved",
+   "summary": "Decision rationale refers to CLL/SLL",
+   "note": "This rationale refers to a CLL/SLL subtype prediction. For the top prediction (Hodgkins lymphoma) the re-review changed the recommended decision to Hold (preclinical evidence and one case report only).",
+   "finding": "結論理由講的是 CLL 亞型",
+   "sources": [
+    {
+     "title": "EuTxGNN – Methodology: evidence levels L1–L5",
+     "url": "https://eutxgnn.yao.care/methodology/",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "PubMed: Apoptotic regulator BCL-2 blockade as a potential therapy in classical Hodgkin Lymphoma (PMID 33421528)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33421528/",
+     "excerpt": "Gamboa-Cedeño et al., Life Sci 2021: venetoclax was cytotoxic in five human cHL cell lines (U-HO1, KM-H2, L1236, SUPHD1, L540); high BCL-2 expression in HRS cells was associated with shorter survival in 112 untreated patients. Preclinical.",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "PubMed: Venetoclax combined with chidamide and decitabine successfully induced remission in relapsed/refractory classical Hodgkin lymphoma: a case report and literature review (PMID 42220531)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42220531/",
+     "excerpt": "Jin et al., Front Immunol 2026: a single patient with relapsed/refractory cHL treated with venetoclax plus chidamide and decitabine; single case report, combination therapy.",
+     "accessed": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "eu-dl-20261201-venetoclax",
+   "drug": "venetoclax",
+   "file": "venetoclax.md",
+   "checked": "2026-12-01",
+   "action": "description_level",
+   "summary": "Evidence level in page description",
+   "original_level": "L5",
+   "new_level": "L4",
+   "original_description": "description: \"Venetoclax: predicted new indication Hodgkins lymphoma (evidence level L5). Approved use: Venclyxto in combination with obinutuzumab is indicated for the treat…\"",
+   "note": "front matter description 裡的「evidence level L5」換成頁首等級（重審後 L4），其他文字不動",
+   "sources": [
+    {
+     "title": "EuTxGNN – Methodology: evidence levels L1–L5",
+     "url": "https://eutxgnn.yao.care/methodology/",
+     "accessed": "2026-12-01"
+    }
+   ]
   }
  ]
 }

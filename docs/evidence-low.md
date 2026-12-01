@@ -4,7 +4,7 @@ title: AI Predictions (L5)
 parent: Drug Reports
 nav_order: 3
 has_children: true
-description: "374 medicines at evidence level L5 on this site (European Union), e.g. Denosumab, Metformin, Clopidogrel, with the main predicted new indication, local EMA central authorisations and review-log entries for each."
+description: "373 medicines at evidence level L5 on this site (European Union), e.g. Denosumab, Metformin, Clopidogrel, with the main predicted new indication, local EMA central authorisations and review-log entries for each."
 permalink: /evidence-low/
 ---
 

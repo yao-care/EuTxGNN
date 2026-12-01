@@ -5,8 +5,8 @@
   "L1": 7,
   "L2": 16,
   "L3": 13,
-  "L4": 30,
-  "L5": 374
+  "L4": 31,
+  "L5": 373
  },
  "level_na": 120,
  "public_pages": 560,
@@ -21,12 +21,16 @@
   "items_current": 1228
  },
  "reviews": {
-  "records": 992,
+  "records": 999,
   "pages": 447,
   "public_pages_with_records": 436,
   "by_action": {
+   "annotate": 4,
    "correct": 585,
-   "mechanism": 407
+   "description_level": 1,
+   "mechanism": 407,
+   "rereview": 1,
+   "rereview_result": 1
   }
  },
  "fhir": {
@@ -166,6 +170,15 @@
  "no_current_more": 0,
  "most_reviewed": [
   {
+   "t": "Venetoclax",
+   "u": "/drugs/venetoclax/",
+   "l": "L4",
+   "lt": 1,
+   "lv": 1,
+   "r": 10,
+   "i": "Hodgkins lymphoma"
+  },
+  {
    "t": "Amlodipine",
    "u": "/drugs/amlodipine/",
    "l": "L5",
@@ -209,15 +222,6 @@
    "lv": 7,
    "r": 5,
    "i": "glaucoma"
-  },
-  {
-   "t": "Telmisartan",
-   "u": "/drugs/telmisartan/",
-   "l": "L5",
-   "lt": 14,
-   "lv": 8,
-   "r": 5,
-   "i": "Prinzmetal angina"
   }
  ],
  "example": {
@@ -230,6 +234,12 @@
   "i": "seborrheic dermatitis"
  },
  "recent_reviews": [
+  {
+   "t": "Venetoclax",
+   "u": "/drugs/venetoclax/",
+   "s": "Decision rationale refers to CLL/SLL",
+   "d": "2026-12-01"
+  },
   {
    "t": "Zidovudine",
    "u": "/drugs/zidovudine/",
@@ -367,12 +377,6 @@
    "u": "/drugs/mometasone/",
    "s": "“marketed with 4 of 4 licences valid” → pointer",
    "d": "2026-12-01"
-  },
-  {
-   "t": "Miglustat",
-   "u": "/drugs/miglustat/",
-   "s": "“marketed with 5 valid authorizations of 5” → pointer",
-   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
@@ -443,12 +447,12 @@
    "current": 13
   },
   "L4": {
-   "n": 30,
-   "current": 29
+   "n": 31,
+   "current": 30
   },
   "L5": {
-   "n": 374,
-   "current": 370
+   "n": 373,
+   "current": 369
   }
  },
  "cross": {

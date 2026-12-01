@@ -5,9 +5,20 @@
    "source": "證據監測 issue #882（2026-11-16 判讀時發現）",
    "drug": "venetoclax",
    "file": "venetoclax.md",
-   "status": "open",
+   "status": "resolved",
    "claim": "快速總覽「Predicted New Indication」＝Hodgkins lymphoma、等級格 L5，但下方註記寫「The L1 level reflects…」，正文討論的是 pregerminal center CLL/SLL 與 IGHV 突變亞型，front matter predicted_indications 的 follicular lymphoma 等都沒有評估",
-   "note": "報告內文是另一組預測寫的，跟總覽與 front matter 對不上；要在本機重產藥師報告（batch_generate_reports.py）或依 methodology 重審 follicular lymphoma（例：CONTRALTO NCT02187861，venetoclax＋rituximab／BR 的 Phase 2）。重產或重審前不改頁面"
+   "note": "報告內文是另一組預測寫的，跟總覽與 front matter 對不上；要在本機重產藥師報告（batch_generate_reports.py）或依 methodology 重審 follicular lymphoma（例：CONTRALTO NCT02187861，venetoclax＋rituximab／BR 的 Phase 2）。重產或重審前不改頁面",
+   "resolved": "2026-12-01",
+   "resolution": "依 methodology 重審主預測 Hodgkins lymphoma：L5→L4（cHL 細胞株前臨床研究 PMID 33421528；人體僅一例合併用藥病例報告 PMID 42220531），決策改 Hold；內文講 CLL 亞型的段落加註（模型原文未改）",
+   "record_ids": [
+    "eu-rr-20261201-venetoclax-1",
+    "eu-rr-20261201-venetoclax-1-result",
+    "eu-rr-20261201-venetoclax-note-1",
+    "eu-rr-20261201-venetoclax-note-2",
+    "eu-rr-20261201-venetoclax-note-3",
+    "eu-rr-20261201-venetoclax-note-4",
+    "eu-dl-20261201-venetoclax"
+   ]
   },
   {
    "file": "alanine.md",

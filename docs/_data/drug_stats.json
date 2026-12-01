@@ -1,13 +1,13 @@
 {
-  "generated": "2026-11-04",
+  "generated": "2026-12-01",
   "total_drugs": 560,
   "total_indications": 2613,
   "level_counts": {
     "L1": 7,
     "L2": 16,
     "L3": 13,
-    "L4": 30,
-    "L5": 374
+    "L4": 31,
+    "L5": 373
   },
   "all_drugs": [
     {
@@ -3247,7 +3247,7 @@
     {
       "name": "Venetoclax",
       "slug": "venetoclax",
-      "level": "L5",
+      "level": "L4",
       "indication_count": 6
     },
     {

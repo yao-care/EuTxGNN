@@ -731,3 +731,10 @@ gate（`src/eutxgnn/regulatory/licenses.py` 第 5 項）擋「公開頁快照有
 - `scripts/sync_search_index_originals.py`：值＝頁面快速總覽「原適應症」列（列名照母目錄 drug_meta_description.py 的 ORIG_LABEL；原文照抄，只拿掉只有連結的「…PDF」與 markdown）；沒有這列用 front matter description 的「<原適應症標籤>：…」；都沒有＝空字串（SMART 顯示「—」）。截 50 字。母目錄 rebuild_search_index.py 會沿用既有 original，同步後重產不會被改回。
 - `scripts/apply_drug_reviews.py`（非 --check）結尾每次跑；`scripts/check_seo_docs.py` 擋索引跟頁面不一致。
 - 2026-12-01 套用：560 個藥中 552 個改變（頁面寫「本地資料未記載」的照抄那句；空字串 119 個）。頁面沒有改。
+
+## venetoclax 主預測重審（2026-12-01）
+
+用戶 2026-12-01 指示收掉待查清單非作用機轉的 open 項目（證據監測 issue #882）：venetoclax 報告內文是另一組預測（pregerminal center CLL/SLL）寫的，總覽格註記寫「The L1 level」，跟主預測 Hodgkins lymphoma 與等級格 L5 對不上。不重產報告，依 methodology 重審主預測：
+- `eu-rr-20261201-venetoclax-1`（rereview）→ `-1-result`：upgrade L5→L4。依據：venetoclax 對 5 株典型 Hodgkin lymphoma 細胞株有細胞毒性（PMID 33421528，前臨床＝L4）；人體只有一例合併用藥病例報告（PMID 42220531），不到 L3；ClinicalTrials.gov 查無 cHL 試驗（查詢記在 searches）。決策依據原是 CLL 的 Phase 3，對主預測不適用，table_updates 把決策改 Hold。
+- 內文講 CLL 亞型的四處（總覽註記、一句話總結、為什麼合理、結論理由）以 `eu-rr-20261201-venetoclax-note-1`～`-4` 加註，模型原文不改；description 等級以 `eu-dl-20261201-venetoclax` 跟著頁首。
+- 頁首、parent（Medium Evidence）由 page_format 同步；drug_stats、drugs.json、FHIR MedicationKnowledge、llms、README 由各自程式只對本站重產；搜尋索引只改 venetoclax 一筆的等級（沒跑母目錄 rebuild_search_index.py）。issue #882 未在 GitHub 上處理。
