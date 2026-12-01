@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 ## One-Sentence Summary
 
-Dantrolene is a muscle relaxant that acts on the skeletal muscle ryanodine receptor (RyR1) and is marketed in the European Union.
+Dantrolene is a muscle relaxant that acts on the skeletal muscle ryanodine receptor (RyR1); its EU brand name is Agilus.
 The TxGNN model predicts it may be relevant to **moderate multiminicore disease with hand involvement**, with a score of **0.9990**.
 The data compiled for this report contain **no clinical trials and no publications** for this disease, so the prediction rests on the model output alone.
+
+<!-- review:begin eu-lic-20261201s-dantrolene-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Dantrolene is a muscle relaxant that acts on the skeletal muscle ryanodine receptor (RyR1) and is marketed in the European Union." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-dantrolene-1 -->
 
 ## Quick Overview
 
@@ -78,13 +84,17 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
-Dantrolene currently has a marketed status in the European Union, based on the local regulatory records.
-
 <!-- review:begin eu-lic-20261124c-dantrolene-1 -->
 
 > **Review correction (2026-11-24)**: Originally stated: "The authorization details are provided separately by the site program." Removed: the sentence said the authorisation table would be added separately by the site program; the table generated from the EMA data now appears directly in this section. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
 
 <!-- review:end eu-lic-20261124c-dantrolene-1 -->
+
+<!-- review:begin eu-lic-20261201s-dantrolene-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Dantrolene currently has a marketed status in the European Union, based on the local regulatory records." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-dantrolene-2 -->
 
 ## Safety Considerations
 
@@ -116,7 +126,9 @@ Below is the review log for this page: statements checked against official Europ
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ryanodex Dantrolene Sodium (dantrolene sodium) prescribing information, Eagle Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8f7b3ac0-604d-4c78-b545-5e0f8ea3d698) |
-| 2026-11-24 | Removed: "The authorization details are provided separately by the site program." | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-11-24 | Removed: "The authorization details are provided separately by the site program." | Corrected (revised 2026-12-01; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | “marketed in the European Union” → EU brand name Agilus | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | “currently has a marketed status” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Tyrosine (marketed in the EU as Maapliv) was originally authorised for acute decompensation episodes of maple syrup urine disease (MSUD) in patients who cannot use an oral or enteral BCAA-free formulation.
+Tyrosine (EU product: Maapliv) was originally authorised for acute decompensation episodes of maple syrup urine disease (MSUD) in patients who cannot use an oral or enteral BCAA-free formulation.
 The TxGNN model predicts it may be effective for **cauda equina syndrome**, but **no clinical trials and no publications** currently support this prediction, so it is a computational hypothesis only.
+
+<!-- review:begin eu-lic-20261201s-tyrosine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Tyrosine (marketed in the EU as Maapliv) was originally authorised for acute decompensation episodes of maple syrup urine disease (MSUD) in patients who cannot use an oral or enteral BCAA-free formulation." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-tyrosine-1 -->
 
 ---
 
@@ -145,6 +151,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The only authorisation is cancelled, and safety data are missing" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "of why the Maapliv authorisation was cancelled, and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | “marketed in the EU as Maapliv” → EU product Maapliv | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

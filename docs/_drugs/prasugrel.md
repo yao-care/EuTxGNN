@@ -113,7 +113,13 @@ Literature for the migraine predictions (indirect):
 **Decision: Hold**
 
 **Rationale:**
-The top-ranked prediction, pulmonary hypertension, has only a model score with no prasugrel-specific trials or literature (L5). The migraine direction (evidence L3) is more promising as a research question, but its support is small, uncontrolled, and mostly from other P2Y12 agents. Prasugrel's bleeding risk and the lack of a currently valid EU authorization add further caution.
+The top-ranked prediction, pulmonary hypertension, has only a model score with no prasugrel-specific trials or literature (L5). The migraine direction (evidence L3) is more promising as a research question, but its support is small, uncontrolled, and mostly from other P2Y12 agents. Prasugrel's bleeding risk adds further caution.
+
+<!-- review:begin eu-lic-20261201s-prasugrel-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Prasugrel's bleeding risk and the lack of a currently valid EU authorization add further caution." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-prasugrel-1 -->
 
 **To proceed, the following is needed:**
 - Mechanism of action data and the SmPC warnings and contraindications (currently missing and blocking safety screening)
@@ -137,6 +143,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "(the sole authorization is cancelled)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Effient (prasugrel hydrochloride) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69ea2d58-5353-4222-b61f-cab976fa7e5e) |
+| 2026-12-01 | “bleeding risk and lack of a valid EU authorization” → bleeding risk | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

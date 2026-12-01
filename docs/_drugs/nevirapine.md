@@ -56,7 +56,13 @@ This is a veterinary condition, so it falls outside the scope of human drug repu
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action and Microbiology sections of the US FDA-approved prescribing information for nevirapine: "Nevirapine is an antiretroviral drug. […] Nevirapine is a non-nucleoside reverse transcriptase inhibitor (NNRTI) of HIV-1. Nevirapine binds directly to reverse transcriptase (RT) and blocks the RNA-dependent and DNA-dependent DNA polymerase activities by causing a disruption of the enzyme's catalytic site." ([DailyMed: nevirapine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f6c3eed-2a5d-46ed-9a7c-59715f338a15), label version 2026-10-08; accessed 2026-11-19.) From general pharmacology, nevirapine is an HIV-1 NNRTI that binds directly to the viral reverse transcriptase (RT) and blocks viral DNA synthesis. Its efficacy in HIV-1 infection is established and it is marketed in the EU.
+According to the Mechanism of Action and Microbiology sections of the US FDA-approved prescribing information for nevirapine: "Nevirapine is an antiretroviral drug. […] Nevirapine is a non-nucleoside reverse transcriptase inhibitor (NNRTI) of HIV-1. Nevirapine binds directly to reverse transcriptase (RT) and blocks the RNA-dependent and DNA-dependent DNA polymerase activities by causing a disruption of the enzyme's catalytic site." ([DailyMed: nevirapine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f6c3eed-2a5d-46ed-9a7c-59715f338a15), label version 2026-10-08; accessed 2026-11-19.) From general pharmacology, nevirapine is an HIV-1 NNRTI that binds directly to the viral reverse transcriptase (RT) and blocks viral DNA synthesis. Its efficacy in HIV-1 infection is established.
+
+<!-- review:begin eu-lic-20261201s-nevirapine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Its efficacy in HIV-1 infection is established and it is marketed in the EU." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-nevirapine-1 -->
 
 Feline immunodeficiency virus (FIV) is also a lentivirus that depends on a reverse transcriptase, which is the basis for the prediction. However, FIV RT differs structurally from HIV-1 RT, and NNRTIs bind a pocket specific to HIV-1 RT. The one directly relevant study (2023, PMID 38031646) compared nevirapine, efavirenz and rilpivirine against feline and human immunodeficiency virus RT using biochemical and structural methods. Its abstract, as provided, does not state the result, so whether nevirapine actually inhibits FIV RT cannot be concluded here.
 
@@ -122,11 +128,12 @@ The only direct evidence is a single preclinical structural study, with no clini
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: nevirapine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f6c3eed-2a5d-46ed-9a7c-59715f338a15) |
+| 2026-12-01 | “established and marketed in the EU” → established | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Dupilumab is a monoclonal antibody that blocks the IL-4 receptor alpha subunit and is marketed in the EU for several type 2 inflammatory diseases.
+Dupilumab is a monoclonal antibody that blocks the IL-4 receptor alpha subunit and is used for several type 2 inflammatory diseases (EU brand name Dupixent).
 The TxGNN model predicts it may be effective for **bronchitis**, with **1 clinical trial** (in a related upper-airway disease) and **11 publications** currently touching on this direction. None of them directly studies bronchitis as a standalone disease.
+
+<!-- review:begin eu-lic-20261201s-dupilumab-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Dupilumab is a monoclonal antibody that blocks the IL-4 receptor alpha subunit and is marketed in the EU for several type 2 inflammatory diseases." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-dupilumab-1 -->
 
 ## Quick Overview
 
@@ -114,11 +120,12 @@ The bronchitis prediction has a high TxGNN score (0.9992), but no cited study di
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data are not available in the data compiled for this report, so this description relies on the known pharmacology of the drug class" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Dupixent (dupilumab) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=595f437d-2729-40bb-9c62-c8ece1f82780) |
+| 2026-12-01 | “marketed in the EU for type 2 diseases” → used for type 2 diseases (EU brand name Dupixent) | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

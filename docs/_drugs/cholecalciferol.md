@@ -80,7 +80,13 @@ Currently no related literature available.
 
 ## EU Market Information
 
-All three authorisations are centralised EU products that, judging by their names and indication wording, combine cholecalciferol with alendronate. They show how cholecalciferol is used within these combinations, not how it is approved as a single ingredient.
+The authorisations in the table below (Fosavance, Adrovance and Vantavo) are centralised EU products that, judging by their names and indication wording, combine cholecalciferol with alendronate. They show how cholecalciferol is used within these combinations, not how it is approved as a single ingredient.
+
+<!-- review:begin eu-lic-20261201s-cholecalciferol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All three authorisations are centralised EU products that, judging by their names and indication wording, combine cholecalciferol with alendronate." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-cholecalciferol-1 -->
 
 <!-- licenses:begin -->
 
@@ -134,11 +140,12 @@ The prediction rests only on a high model score, with no trials or publications 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data for cholecalciferol is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1042 (cholecalciferol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1042) |
+| 2026-12-01 | “All three authorisations … combine with alendronate” → the named products in the table combine with alendronate | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Lasmiditan is a selective 5-HT1F receptor agonist that is currently marketed in the European Union.
+Lasmiditan is a selective 5-HT1F receptor agonist (EU brand name Rayvow).
 The TxGNN model predicts it may be relevant to **atrophoderma vermiculata**, a rare atrophic skin condition affecting hair follicles.
 There are **no clinical trials** and **no publications** supporting this prediction, so it rests on the computational score alone.
+
+<!-- review:begin eu-lic-20261201s-lasmiditan-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Lasmiditan is a selective 5-HT1F receptor agonist that is currently marketed in the European Union." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-lasmiditan-1 -->
 
 ---
 
@@ -127,11 +133,12 @@ The prediction has a high model score (0.9959) but no supporting clinical trials
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Reyvow (lasmiditan) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aea3358c-ff41-4490-9e6d-c7bf7b3de13f) |
+| 2026-12-01 | “marketed in the EU” → EU brand name Rayvow | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

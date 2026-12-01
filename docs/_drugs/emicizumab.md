@@ -77,7 +77,11 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
-This drug is marketed in this country, with 1 valid licence out of 1.
+<!-- review:begin eu-lic-20261201s-emicizumab-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This drug is marketed in this country, with 1 valid licence out of 1." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-emicizumab-1 -->
 
 ## Safety Considerations
 
@@ -122,6 +126,7 @@ Below is the review log for this page: statements checked against official Europ
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "Clarification of the cancelled EU authorization status" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | “marketed, 1 valid licence out of 1” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

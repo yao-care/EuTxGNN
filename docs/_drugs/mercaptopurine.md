@@ -38,9 +38,15 @@ Evidence Level: **L3** | Predicted Indications: **8**
 
 ## One-Sentence Summary
 
-Mercaptopurine is a purine antimetabolite chemotherapy drug that is already marketed in the EU.
+Mercaptopurine is a purine antimetabolite chemotherapy drug (EU brand name Xaluprine).
 The TxGNN model predicts it may be useful for **Myeloid leukemia**.
 The data compiled for this report include **15 registered clinical trials** and **20 publications**, but only a few of them test mercaptopurine directly in myeloid disease. Those few are observational or pilot studies.
+
+<!-- review:begin eu-lic-20261201s-mercaptopurine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Mercaptopurine is a purine antimetabolite chemotherapy drug that is already marketed in the EU." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-mercaptopurine-1 -->
 
 ---
 
@@ -159,11 +165,12 @@ The evidence level is L3. Direct support for myeloid leukaemia is limited to a c
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: mercaptopurine prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a366cf3-91f0-4aa4-8f34-a7a27cad8f15) |
+| 2026-12-01 | “marketed in the EU” → EU brand name Xaluprine | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

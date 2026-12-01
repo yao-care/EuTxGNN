@@ -38,9 +38,15 @@ Evidence Level: **L3** | Predicted Indications: **7**
 
 ## One-Sentence Summary
 
-Abatacept is a T-cell co-stimulation blocker that is currently marketed in the EU.
+Abatacept is a T-cell co-stimulation blocker (EU brand name Orencia).
 The TxGNN model predicts it may be useful for **ankylosing spondylitis**.
 Direct support is limited to **one small open-label Phase 2 pilot trial** and **one open-label 24-week pilot publication**, and several reviews describe abatacept as not effective in axial disease.
+
+<!-- review:begin eu-lic-20261201s-abatacept-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Abatacept is a T-cell co-stimulation blocker that is currently marketed in the EU." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-abatacept-1 -->
 
 ## Quick Overview
 
@@ -121,11 +127,12 @@ Evidence for ankylosing spondylitis is level L3. It rests on a small, uncontroll
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Orencia (abatacept) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0836c6ac-ee37-5640-2fed-a3185a0b16eb) |
+| 2026-12-01 | “marketed in the EU” → EU brand name Orencia | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

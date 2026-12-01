@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 ## One-Sentence Summary
 
-Zidovudine is an antiretroviral drug originally used in combination therapy for human HIV infection (marketed in the EU as Combivir and Trizivir).
+Zidovudine is an antiretroviral drug originally used in combination therapy for human HIV infection (EU brand names include Combivir and Trizivir).
 The TxGNN model predicts it may be effective for **feline acquired immunodeficiency syndrome**, a veterinary disease, but there are **no registered clinical trials** and only **animal and veterinary studies** among the publications reviewed.
+
+<!-- review:begin eu-lic-20261201s-zidovudine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Zidovudine is an antiretroviral drug originally used in combination therapy for human HIV infection (marketed in the EU as Combivir and Trizivir)." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-zidovudine-1 -->
 
 ## Quick Overview
 
@@ -117,11 +123,11 @@ The prediction is biologically plausible, but it concerns a veterinary disease a
 - Detailed mechanism of action data (MOA).
 - Label warnings and contraindications from the SmPC, which are currently missing.
 - For human use, attention to the other predicted HIV-related indications. Congenital HIV and AIDS-related complex are already supported by Phase 3 trials, but they fall within the existing HIV use and are not novel repurposing findings.
-- Verification of product availability: the drug is marketed.
+- Verification of product availability (see the Quick Overview and the table under EU Market Information).
 
 <!-- review:begin eu-lic-20261106-zidovudine-1 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "Verification of product availability: the drug is marketed, with 2 valid licences out of 2." Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+> **Review correction (2026-12-01)**: Originally stated: "Verification of product availability: the drug is marketed, with 2 valid licences out of 2." Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Updated 2026-12-01: fixed licence counts/status removed; the current state is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
 
 <!-- review:end eu-lic-20261106-zidovudine-1 -->
 
@@ -133,8 +139,9 @@ Below is the review log for this page: statements checked against official Europ
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-24 | Removed: "with 2 valid licences out of 2" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | Removed: "with 2 valid licences out of 2" | Corrected (revised 2026-12-01; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Retrovir (zidovudine) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6df09f15-b102-431c-adde-d7aeef6f5d84) |
+| 2026-12-01 | “marketed in the EU as Combivir and Trizivir” → EU brand names include Combivir and Trizivir | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

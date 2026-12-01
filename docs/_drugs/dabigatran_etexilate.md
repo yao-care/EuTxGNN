@@ -89,23 +89,37 @@ Please refer to the SmPC for the full warnings, contraindications, and drug inte
 **Decision: Hold**
 
 **Rationale:**
-The prediction has no supporting clinical trials, no direct literature, and no established mechanistic link. The only supporting element is the model score. Moreover, the drug is currently marketed in this country with 3 valid licences out of 3, and an anticoagulant carries bleeding risk that would need careful justification in patients with cholestatic liver disease.
+The prediction has no supporting clinical trials, no direct literature, and no established mechanistic link. The only supporting element is the model score. Moreover, an anticoagulant carries bleeding risk that would need careful justification in patients with cholestatic liver disease.
+
+<!-- review:begin eu-lic-20261201s-dabigatran_etexilate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Moreover, the drug is currently marketed in this country with 3 valid licences out of 3, and an anticoagulant carries bleeding risk that would need careful justification in patients with cholestatic liver disease." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-dabigatran_etexilate-1 -->
 
 **To proceed, the following is needed:**
 - Mechanism of action data and a plausible biological rationale linking thrombin inhibition to sclerosing cholangitis
 - Preclinical or observational studies in cholestatic or biliary disease models or patients
 - Official warnings and contraindications from the product information, so a safety screening can be completed
-- Confirmation of the current regulatory status: the drug is marketed, with 3 valid licences out of 3
+- Confirmation of the current regulatory status (see the Quick Overview and the table under EU Market Information)
+
+<!-- review:begin eu-lic-20261201s-dabigatran_etexilate-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Confirmation of the current regulatory status: the drug is marketed, with 3 valid licences out of 3" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-dabigatran_etexilate-2 -->
 
 <!-- review:begin log -->
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Dabigatran (dabigatran etexilate) prescribing information, AvPAK](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=39ac558a-b375-f3c1-e063-6394a90aa901) |
+| 2026-12-01 | “marketed with 3 valid licences out of 3, and bleeding risk” → bleeding risk only | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | “marketed, 3 valid licences out of 3” → pointer to Quick Overview and table | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

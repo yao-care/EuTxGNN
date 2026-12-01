@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Bexarotene is an oral rexinoid that selectively activates retinoid X receptors (RXRs) and is marketed in the EU as Targretin. The TxGNN model predicts it may be useful for **primary cutaneous B-cell lymphoma** (score 0.9944). However, **no clinical trials** and only **10 general publications** (reviews, case series and case reports, none testing bexarotene in this disease) are linked to this prediction, so it rests essentially on the model alone.
+Bexarotene is an oral rexinoid that selectively activates retinoid X receptors (RXRs); its EU brand name is Targretin. The TxGNN model predicts it may be useful for **primary cutaneous B-cell lymphoma** (score 0.9944). However, **no clinical trials** and only **10 general publications** (reviews, case series and case reports, none testing bexarotene in this disease) are linked to this prediction, so it rests essentially on the model alone.
+
+<!-- review:begin eu-lic-20261201s-bexarotene-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Bexarotene is an oral rexinoid that selectively activates retinoid X receptors (RXRs) and is marketed in the EU as Targretin." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-bexarotene-1 -->
 
 ---
 
@@ -91,8 +97,6 @@ None of these publications tests bexarotene in primary cutaneous B-cell lymphoma
 
 ## EU Market Information
 
-Bexarotene is currently marketed in the EU, with one valid licence.
-
 <!-- licenses:begin -->
 
 | Authorization Number | Product Name | Active Substance | Status |
@@ -100,6 +104,12 @@ Bexarotene is currently marketed in the EU, with one valid licence.
 | EMEA/H/C/000326 | Targretin | bexarotene | Valid |
 
 <!-- licenses:end -->
+
+<!-- review:begin eu-lic-20261201s-bexarotene-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Bexarotene is currently marketed in the EU, with one valid licence." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-bexarotene-2 -->
 
 ---
 
@@ -149,6 +159,8 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The only authorization is cancelled, and the label-level safety data were not available for review" | No longer present after the report was regenerated (2026-11-12: the report was regenerated in 2026-11 and no longer contains this statement; was: Corrected (revised 2026-11-24; earlier version kept in the record)) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism-of-action data were not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Targretin (bexarotene) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1d056725-0576-4338-8089-6336e768ccdc) |
+| 2026-12-01 | “marketed in the EU” → EU brand name Targretin | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | “marketed, with one valid licence” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

@@ -75,8 +75,6 @@ Currently no related clinical trials registered.
 
 ## EU Market Information
 
-All four authorizations below are valid.
-
 <!-- licenses:begin -->
 
 | Authorization Number | Product Name | Active Substance | Status |
@@ -87,6 +85,12 @@ All four authorizations below are valid.
 | EMEA/H/C/005518 | Zimbus Breezhaler | glycopyrronium bromide; Indacaterol (acetate); mometasone furoate | Valid |
 
 <!-- licenses:end -->
+
+<!-- review:begin eu-lic-20261201s-mometasone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All four authorizations below are valid." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-mometasone-1 -->
 
 ## Safety Considerations
 
@@ -99,24 +103,39 @@ Please refer to the SmPC for other safety information, including warnings and co
 **Decision: Hold**
 
 **Rationale:**
-The prediction score is high, but there are no registered clinical trials and the only literature is two case reports, neither showing a benefit of mometasone in cutaneous T-cell lymphoma. The drug is marketed in this country, with all 4 of 4 licences valid, and the approved products are inhaled asthma combinations, not skin-directed formulations. The evidence is at the L4 level and supports further research rather than development.
+The prediction score is high, but there are no registered clinical trials and the only literature is two case reports, neither showing a benefit of mometasone in cutaneous T-cell lymphoma. The EU authorisations in the table under EU Market Information (Enerzair, Atectura, Bemrist and Zimbus Breezhaler) are inhaled asthma combinations, not skin-directed formulations. The evidence is at the L4 level and supports further research rather than development.
+
+<!-- review:begin eu-lic-20261201s-mometasone-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The drug is marketed in this country, with all 4 of 4 licences valid, and the approved products are inhaled asthma combinations, not skin-directed formulations." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-mometasone-2 -->
 
 **To proceed, the following is needed:**
 - Mechanism of action data to support the mechanistic-link analysis
 - Warnings and contraindications from the SmPC, which are required for safety screening
 - Literature or trial data on topical mometasone in early-stage mycosis fungoides or other cutaneous T-cell lymphomas, compared with other topical corticosteroids
 - Assessment of route and formulation compatibility, since the authorized products are inhaled and a topical formulation would be needed
-- Clarification of the regulatory status given that the drug is marketed with 4 of 4 licences valid
+- Clarification of the regulatory status (see the Quick Overview and the table under EU Market Information)
+
+<!-- review:begin eu-lic-20261201s-mometasone-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Clarification of the regulatory status given that the drug is marketed with 4 of 4 licences valid" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-mometasone-3 -->
 
 <!-- review:begin log -->
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Asmanex Hfa (mometasone furoate) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c6d63da-41bc-4894-bead-198e66c848ac) |
+| 2026-12-01 | “All four authorizations below are valid” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | “all 4 of 4 licences valid; inhaled combinations” → the named Breezhaler products are inhaled combinations | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | “marketed with 4 of 4 licences valid” → pointer | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

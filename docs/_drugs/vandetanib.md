@@ -38,9 +38,15 @@ Evidence Level: **L3** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Vandetanib is an oral multi-kinase inhibitor that is already authorised in the EU.
+Vandetanib is an oral multi-kinase inhibitor (EU brand name Caprelsa).
 The TxGNN model predicts it may be useful for **renal cell carcinoma**, with a prediction score of 0.9992.
 Support so far is limited: **4 small Phase 1/2 or Phase 2 clinical trials** (two terminated early) and **5 publications**, mostly reviews and class-level safety analyses. The evidence level is **L3**.
+
+<!-- review:begin eu-lic-20261201s-vandetanib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Vandetanib is an oral multi-kinase inhibitor that is already authorised in the EU." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-vandetanib-1 -->
 
 ## Quick Overview
 
@@ -126,11 +132,12 @@ The mechanistic rationale is plausible and one completed Phase 2 trial exists in
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Caprelsa (vandetanib) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e5721cb8-4185-47b9-bbb3-1c587e558a03) |
+| 2026-12-01 | “already authorised in the EU” → EU brand name Caprelsa | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

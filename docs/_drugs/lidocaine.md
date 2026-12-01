@@ -102,18 +102,25 @@ The prediction score is very high, but there are no trials or publications on li
 - Mechanism of action data for lidocaine
 - Preclinical or clinical evidence in punctate epithelial keratoconjunctivitis, including ocular surface safety
 - EU SmPC warnings and contraindications
-- Assessment of whether an ophthalmic formulation and route would be feasible, since the only authorised product is for premature ejaculation
+- Assessment of whether an ophthalmic formulation and route would be feasible, since the EU lidocaine products in the table (Fortacin and Senstend, lidocaine with prilocaine) are for premature ejaculation
 - For context, among the other predictions only atopic conjunctivitis (mechanistic and physiological literature) and conjunctival disorder (procedural anaesthesia trials) have any related material. Neither directly supports treating a disease with lidocaine, so both remain research questions.
+
+<!-- review:begin eu-lic-20261201s-lidocaine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Assessment of whether an ophthalmic formulation and route would be feasible, since the only authorised product is for premature ejaculation" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-lidocaine-1 -->
 
 <!-- review:begin log -->
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lidocaine Hydrochloride And Dextrose (lidocaine hydrochloride) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f21512ea-c7c3-4766-b976-b2c0b5616bf0) |
+| 2026-12-01 | “the only authorised product is for premature ejaculation” → the named products are for premature ejaculation | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

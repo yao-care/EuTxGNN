@@ -126,7 +126,13 @@ Please refer to the SmPC for key warnings and contraindications.
 **Decision: Hold**
 
 **Rationale:**
-The prediction rests only on a score from the TxGNN model (deep learning), which may reflect similarities the model learned between related diseases, not biological evidence. There are no trials or publications, and no plausible mechanistic link between melatonin receptor agonism and a cortical malformation. The drug is marketed, with 1 valid licence of 1.
+The prediction rests only on a score from the TxGNN model (deep learning), which may reflect similarities the model learned between related diseases, not biological evidence. There are no trials or publications, and no plausible mechanistic link between melatonin receptor agonism and a cortical malformation. The current EU authorisation status is shown in the Quick Overview and in the table under EU Market Information.
+
+<!-- review:begin eu-lic-20261201s-tasimelteon-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The drug is marketed, with 1 valid licence of 1." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-tasimelteon-1 -->
 
 **To proceed, the following is needed:**
 - Mechanistic or preclinical evidence connecting MT1/MT2 signalling to the pathology of polymicrogyria
@@ -151,6 +157,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "Clarification of the regulatory status of the cancelled authorisation" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Hetlioz (tasimelteon) prescribing information, Vanda Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ca4a9b63-708e-49e9-8f9b-010625443b90) |
+| 2026-12-01 | “marketed, 1 valid licence of 1” → pointer | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

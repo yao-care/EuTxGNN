@@ -172,8 +172,8 @@
     "i": "HIV infectious disease",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available beyond the IMPDH-based reasoning above\" replaced with a…",
+    "r": 2,
+    "rs": "“All 4 authorisations are valid” → removed",
     "x": 0
    },
    {
@@ -298,8 +298,8 @@
     "i": "ankylosing spondylitis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“marketed in the EU” → EU brand name Orencia",
     "x": 0
    },
    {
@@ -331,8 +331,8 @@
     "i": "liposarcoma",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for the drug are not otherwise available in the data compiled for this…",
+    "r": 2,
+    "rs": "“Both authorizations are currently valid” → removed",
     "x": 0
    },
    {
@@ -342,8 +342,8 @@
     "i": "myeloid leukemia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "“marketed in the EU” → EU brand name Xaluprine",
     "x": 0
    },
    {
@@ -419,8 +419,8 @@
     "i": "renal cell carcinoma (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“already authorised in the EU” → EU brand name Caprelsa",
     "x": 0
    },
    {
@@ -441,8 +441,8 @@
     "i": "reactive thrombocytosis",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report, so this…",
+    "r": 2,
+    "rs": "“Neither EU authorisation is valid, …” → safety concerns only",
     "x": 0
    },
    {
@@ -485,8 +485,8 @@
     "i": "granulomatous disease, chronic, autosomal recessive",
     "lt": 3,
     "lv": 3,
-    "r": 3,
-    "rs": "Removed: \"Clarification of why the EU authorizations were cancelled\"",
+    "r": 4,
+    "rs": "“All three authorizations are currently valid” → removed",
     "x": 0
    },
    {
@@ -507,8 +507,8 @@
     "i": "HIV infectious disease",
     "lt": 3,
     "lv": 3,
-    "r": 2,
-    "rs": "Removed: \"Clarification of why the EU authorizations were cancelled and whether this affects feasibility\"",
+    "r": 4,
+    "rs": "“All three authorizations are listed as valid” → removed",
     "x": 0
    },
    {
@@ -562,8 +562,8 @@
     "i": "chronic hepatitis C virus infection",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "“(all 3 licenses shown as valid)” → pointer",
     "x": 0
    },
    {
@@ -584,8 +584,8 @@
     "i": "hypouricemia, renal",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "“all 3 of 3 licences valid” → pointer to Quick Overview and table",
     "x": 0
    },
    {
@@ -628,8 +628,8 @@
     "i": "bacterial arthritis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not currently available in the data compiled for this report\" replaced…",
+    "r": 3,
+    "rs": "“Vaborem valid (1 of 1), marketed” → pointer to Quick Overview and table",
     "x": 0
    },
    {
@@ -788,7 +788,7 @@
   "with_current": 370,
   "none_current": 4,
   "without_data": 0,
-  "with_reviews": 367,
+  "with_reviews": 368,
   "rows": [
    {
     "t": "Denosumab",
@@ -830,8 +830,8 @@
     "i": "esotropia",
     "lt": 14,
     "lv": 14,
-    "r": 2,
-    "rs": "Removed: \"and are also cancelled\"",
+    "r": 4,
+    "rs": "“marketed, 14 of 14 valid, …” → safety review point only",
     "x": 0
    },
    {
@@ -896,8 +896,8 @@
     "i": "respiratory malformation",
     "lt": 14,
     "lv": 10,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "“marketed (10 licences recorded)” → marketed (count removed)",
     "x": 0
    },
    {
@@ -1017,8 +1017,8 @@
     "i": "duodenal ulcer (disease)",
     "lt": 9,
     "lv": 8,
-    "r": 2,
-    "rs": "Removed: \"All seven EU centralized authorizations are valid\"",
+    "r": 3,
+    "rs": "“…, and all EU authorizations are currently valid” → evidence points only",
     "x": 0
    },
    {
@@ -1149,8 +1149,8 @@
     "i": "tendinitis",
     "lt": 9,
     "lv": 6,
-    "r": 4,
-    "rs": "Removed: \"All six authorisations are valid, and the drug is marketed\"",
+    "r": 5,
+    "rs": "“A sixth authorisation … is also cancelled” → the table includes EMEA/H/C/004078",
     "x": 0
    },
    {
@@ -1270,8 +1270,8 @@
     "i": "autosomal ichthyosis syndrome with fatal disease course",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "“marketed with 5 valid authorizations of 5” → pointer",
     "x": 0
    },
    {
@@ -1380,8 +1380,8 @@
     "i": "primary cutaneous T-cell lymphoma",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 4,
+    "rs": "“marketed with 4 of 4 licences valid” → pointer",
     "x": 0
    },
    {
@@ -1391,8 +1391,8 @@
     "i": "dermatofibrosarcoma protuberans",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data from DrugBank were not available for this report, so the description above…",
+    "r": 3,
+    "rs": "“marketed, 4 valid licences out of 4” → pointer",
     "x": 0
    },
    {
@@ -1424,8 +1424,8 @@
     "i": "rheumatoid arthritis",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 3,
+    "rs": "“all four EU authorizations currently valid” → pointer",
     "x": 0
    },
    {
@@ -1501,8 +1501,8 @@
     "i": "acromesomelic dysplasia, Campailla Martinelli type",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data for cholecalciferol is not available in the data compiled for…",
+    "r": 2,
+    "rs": "“All three authorisations … combine with alendronate” → the named products in the table combine with…",
     "x": 0
    },
    {
@@ -1512,8 +1512,8 @@
     "i": "sclerosing cholangitis",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "“marketed, 3 valid licences out of 3” → pointer to Quick Overview and table",
     "x": 0
    },
    {
@@ -1523,8 +1523,8 @@
     "i": "cyclic hematopoiesis",
     "lt": 3,
     "lv": 3,
-    "r": 2,
-    "rs": "Removed: \"the cancelled EU authorization status and\"",
+    "r": 3,
+    "rs": "“all three EU authorizations currently valid” → pointer to Quick Overview and table",
     "x": 0
    },
    {
@@ -1633,8 +1633,8 @@
     "i": "extracutaneous mastocytoma",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 3,
+    "rs": "“marketed, all three valid (3 of 3), and case reports …” → case reports call for caution",
     "x": 0
    },
    {
@@ -1655,8 +1655,8 @@
     "i": "PLA2G6-associated neurodegeneration",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 3,
+    "rs": "“marketed, 3 valid licences out of 3” → pointer",
     "x": 0
    },
    {
@@ -1666,8 +1666,8 @@
     "i": "Ambras type hypertrichosis universalis congenita",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "“marketed, 3 valid licences out of 3” → pointer",
     "x": 0
    },
    {
@@ -1677,8 +1677,8 @@
     "i": "HIV infectious disease",
     "lt": 3,
     "lv": 3,
-    "r": 2,
-    "rs": "Removed: \"Verification of the reason for the cancelled EU authorization status\"",
+    "r": 4,
+    "rs": "“marketed, 3 valid licences out of 3” → pointer",
     "x": 0
    },
    {
@@ -1875,8 +1875,8 @@
     "i": "osteoarthritis",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "“not authorized in the EU, and IV dosing …” → IV dosing point only",
     "x": 0
    },
    {
@@ -1908,8 +1908,8 @@
     "i": "alopecia mucinosa",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available for this drug\" replaced with a sourced…",
+    "r": 3,
+    "rs": "“Both authorizations are currently valid” → removed",
     "x": 0
    },
    {
@@ -1974,8 +1974,8 @@
     "i": "irritable bowel syndrome",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available for this drug\" replaced with a sourced…",
+    "r": 2,
+    "rs": "“Both authorizations are valid” → removed",
     "x": 0
    },
    {
@@ -2128,8 +2128,8 @@
     "i": "insomnia (disease)",
     "lt": 2,
     "lv": 2,
-    "r": 2,
-    "rs": "Removed: \"given the \"cancelled only\" EU market status\"",
+    "r": 3,
+    "rs": "“marketed, 2 valid licences out of 2” → pointer",
     "x": 0
    },
    {
@@ -2150,8 +2150,8 @@
     "i": "pulmonary hypertension",
     "lt": 2,
     "lv": 2,
-    "r": 2,
-    "rs": "Removed: \"(the sole authorization is cancelled)\"",
+    "r": 3,
+    "rs": "“bleeding risk and lack of a valid EU authorization” → bleeding risk",
     "x": 0
    },
    {
@@ -2337,8 +2337,8 @@
     "i": "pulmonary hypertension with unclear multifactorial mechanism",
     "lt": 10,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled records\" replaced with a…",
+    "r": 2,
+    "rs": "“a single-ingredient product with a valid status” → removed",
     "x": 0
    },
    {
@@ -2359,8 +2359,8 @@
     "i": "extracutaneous mastocytoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for anakinra is not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "“marketed in the EU” → EU brand name Kineret",
     "x": 0
    },
    {
@@ -2491,8 +2491,8 @@
     "i": "colobomatous microphthalmia-rhizomelic dysplasia syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“marketed in the EU” → EU brand name Olumiant",
     "x": 0
    },
    {
@@ -2535,8 +2535,8 @@
     "i": "primary cutaneous B-cell lymphoma",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"The only authorization is cancelled, and the label-level safety data were not available for review\"",
+    "r": 4,
+    "rs": "“marketed, with one valid licence” → removed",
     "x": 0
    },
    {
@@ -2733,8 +2733,8 @@
     "i": "hypertrichosis (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"the cancelled EU authorization status and\"",
+    "r": 3,
+    "rs": "“marketed, 1 valid licence of 1” → pointer to Quick Overview and table",
     "x": 0
    },
    {
@@ -2810,8 +2810,8 @@
     "i": "moderate multiminicore disease with hand involvement",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"The authorization details are provided separately by the site program.\"",
+    "r": 4,
+    "rs": "“currently has a marketed status” → removed",
     "x": 0
    },
    {
@@ -2909,8 +2909,8 @@
     "i": "bronchitis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report, so this…",
+    "r": 2,
+    "rs": "“marketed in the EU for type 2 diseases” → used for type 2 diseases (EU brand name Dupixent)",
     "x": 0
    },
    {
@@ -2986,8 +2986,8 @@
     "i": "pseudo-von Willebrand disease",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Removed: \"Clarification of the cancelled EU authorization status\"",
+    "r": 2,
+    "rs": "“marketed, 1 valid licence out of 1” → removed",
     "x": 0
    },
    {
@@ -3305,8 +3305,8 @@
     "i": "HIV infectious disease",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "“marketed in the EU as part of Zepatier” → component of the EU combination product Zepatier",
     "x": 0
    },
    {
@@ -3316,8 +3316,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“marketed in the EU” → EU brand name Tremfya",
     "x": 0
    },
    {
@@ -3437,8 +3437,8 @@
     "i": "thiamine-responsive dysfunction syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“marketed in the EU” → EU brand name Apidra",
     "x": 0
    },
    {
@@ -3459,8 +3459,8 @@
     "i": "choroideremia",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"Clarification of the cancelled EU authorization status and whether other valid products exist\"",
+    "r": 3,
+    "rs": "“recorded as valid … 1 valid licence out of 1” → removed",
     "x": 0
    },
    {
@@ -3525,8 +3525,8 @@
     "i": "atrophoderma vermiculata",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“marketed in the EU” → EU brand name Rayvow",
     "x": 0
    },
    {
@@ -3547,8 +3547,8 @@
     "i": "vulvovaginal candidiasis",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"Clarification of the cancelled EU authorization status\"",
+    "r": 3,
+    "rs": "“recorded as valid … 1 valid licence out of 1” → removed",
     "x": 0
    },
    {
@@ -3569,8 +3569,8 @@
     "i": "punctate epithelial keratoconjunctivitis",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "“the only authorised product is for premature ejaculation” → the named products are for premature ejaculation",
     "x": 0
    },
    {
@@ -3668,8 +3668,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for lurasidone are not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "“authorized in the European Union” → EU brand name Latuda",
     "x": 0
    },
    {
@@ -3679,8 +3679,8 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "“marketed in the EU as Bronchitol” → EU brand name Bronchitol",
     "x": 0
    },
    {
@@ -3822,8 +3822,8 @@
     "i": "feline acquired immunodeficiency syndrome",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "“established and marketed in the EU” → established",
     "x": 0
    },
    {
@@ -3833,8 +3833,8 @@
     "i": "malformation syndrome with odontal and/or periodontal component",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "“The list is complete (1 of 1)” → removed",
     "x": 0
    },
    {
@@ -4097,8 +4097,8 @@
     "i": "hypoalphalipoproteinemia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data was not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“marketed, 1 valid licence out of 1” → pointer",
     "x": 0
    },
    {
@@ -4240,8 +4240,8 @@
     "i": "gaze palsy, familial horizontal, with progressive scoliosis",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"The only EU authorization is cancelled, which adds regulatory uncertainty\"",
+    "r": 3,
+    "rs": "“marketed in the EU” → EU brand name Okedi",
     "x": 0
    },
    {
@@ -4471,8 +4471,8 @@
     "i": "bilateral parasagittal parieto-occipital polymicrogyria",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"Clarification of the regulatory status of the cancelled authorisation\"",
+    "r": 3,
+    "rs": "“marketed, 1 valid licence of 1” → pointer",
     "x": 0
    },
    {
@@ -4504,8 +4504,8 @@
     "i": "cecum villous adenoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for tegafur are not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "“one valid EU licence” → removed",
     "x": 0
    },
    {
@@ -4570,8 +4570,8 @@
     "i": "migraine disorder",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"given the cancelled authorization\"",
+    "r": 3,
+    "rs": "“…, and marketed (1 valid licence of 1)” → evidence points only",
     "x": 0
    },
    {
@@ -4713,8 +4713,8 @@
     "i": "cauda equina syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"of why the Maapliv authorisation was cancelled, and\"",
+    "r": 3,
+    "rs": "“marketed in the EU as Maapliv” → EU product Maapliv",
     "x": 0
    },
    {
@@ -4856,8 +4856,8 @@
     "i": "feline acquired immunodeficiency syndrome",
     "lt": 3,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"with 2 valid licences out of 2\"",
+    "r": 3,
+    "rs": "“marketed in the EU as Combivir and Trizivir” → EU brand names include Combivir and Trizivir",
     "x": 0
    },
    {
@@ -4889,8 +4889,8 @@
     "i": "hereditary thrombocytopenia with normal platelets",
     "lt": 1,
     "lv": 0,
-    "r": 2,
-    "rs": "Removed: \"No clinical trials or publications were found, the mechanism is plausible but unproven for this…",
+    "r": 3,
+    "rs": "“why the EU authorization was cancelled” → EU authorisation history (pointer)",
     "x": 0
    },
    {
@@ -4900,8 +4900,8 @@
     "i": "congenital coronary artery anomaly",
     "lt": 2,
     "lv": 0,
-    "r": 2,
-    "rs": "Removed: \"e sol\"",
+    "r": 3,
+    "rs": "“given the cancelled authorization” → pointer",
     "x": 0
    }
   ],

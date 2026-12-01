@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Mannitol (marketed in the EU as the inhaled product Bronchitol) is originally used as add-on therapy for cystic fibrosis in adults.
+Mannitol (EU brand name of the inhaled product: Bronchitol) is originally used as add-on therapy for cystic fibrosis in adults.
 The TxGNN model predicts it may be effective for **nephrogenic syndrome of inappropriate antidiuresis**, but there are **0 clinical trials** and only **1 general review** in the data compiled for this report, and that review does not study this disease directly. This is a computational prediction only.
+
+<!-- review:begin eu-lic-20261201s-mannitol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Mannitol (marketed in the EU as the inhaled product Bronchitol) is originally used as add-on therapy for cystic fibrosis in adults." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-mannitol-1 -->
 
 ## Quick Overview
 
@@ -105,11 +111,12 @@ The prediction has no clinical trials and no study that directly addresses nephr
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Osmitrol (mannitol) prescribing information, Baxter Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0d914965-7001-45cb-ba51-d7c5964b05bc) |
+| 2026-12-01 | “marketed in the EU as Bronchitol” → EU brand name Bronchitol | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

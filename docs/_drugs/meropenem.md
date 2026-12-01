@@ -121,7 +121,11 @@ For the related cUTI indication, higher-quality evidence exists:
 
 <!-- licenses:end -->
 
-This authorization has a **valid** status. The drug is marketed, with 1 valid licence out of 1.
+<!-- review:begin eu-lic-20261201s-meropenem-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This authorization has a **valid** status. The drug is marketed, with 1 valid licence out of 1." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-meropenem-1 -->
 
 ## Safety Considerations
 
@@ -150,7 +154,13 @@ This authorization has a **valid** status. The drug is marketed, with 1 valid li
 **Decision: Hold**
 
 **Rationale:**
-For bacterial arthritis, the top-ranked prediction, there are no clinical trials and only indirect evidence (case reports, retrospective series and susceptibility data), so the evidence level is L4. For several other predictions (laryngitis, *Ureaplasma* urethritis), the scores come from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence, and the rest have effective first-line alternatives. The one well-supported indication, complicated UTI, is already part of the original approved label and would merit "Proceed with Guardrails" (stewardship, reserve use for resistant or ESBL organisms, renal dosing, valproate interaction), but it is not repurposing. The authorization for Vaborem is valid (1 valid licence out of 1) and the drug is marketed.
+For bacterial arthritis, the top-ranked prediction, there are no clinical trials and only indirect evidence (case reports, retrospective series and susceptibility data), so the evidence level is L4. For several other predictions (laryngitis, *Ureaplasma* urethritis), the scores come from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence, and the rest have effective first-line alternatives. The one well-supported indication, complicated UTI, is already part of the original approved label and would merit "Proceed with Guardrails" (stewardship, reserve use for resistant or ESBL organisms, renal dosing, valproate interaction), but it is not repurposing. The current status of the Vaborem authorisation is shown in the Quick Overview and in the table under EU Market Information.
+
+<!-- review:begin eu-lic-20261201s-meropenem-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The authorization for Vaborem is valid (1 valid licence out of 1) and the drug is marketed." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-meropenem-2 -->
 
 **To proceed, the following is needed:**
 - Mechanism of action data to support the mechanistic-link analysis
@@ -164,11 +174,13 @@ For bacterial arthritis, the top-ranked prediction, there are no clinical trials
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: meropenem prescribing information, Civica, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0075b72-c3cc-f844-e053-2a95a90a417f) |
+| 2026-12-01 | “valid status … 1 valid licence out of 1” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | “Vaborem valid (1 of 1), marketed” → pointer to Quick Overview and table | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

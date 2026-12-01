@@ -99,7 +99,11 @@ Other predictions in the list (HPRT partial deficiency and Lesch-Nyhan syndrome)
 
 <!-- licenses:end -->
 
-All three authorizations are valid.
+<!-- review:begin eu-lic-20261201s-febuxostat-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All three authorizations are valid." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-febuxostat-1 -->
 
 ---
 
@@ -122,7 +126,13 @@ All three authorizations are valid.
 **Decision: Hold**
 
 **Rationale:**
-Renal hypouricaemia is a state of already low urate, so lowering urate further has no clear therapeutic logic. The supporting evidence is one weakly relevant trial and two literature items, including a single-patient case report. The high TxGNN score (deep learning model) may reflect similarities the model learned between related diseases, not biological evidence, rather than real therapeutic potential. The drug is marketed, and all 3 of 3 licences are currently valid.
+Renal hypouricaemia is a state of already low urate, so lowering urate further has no clear therapeutic logic. The supporting evidence is one weakly relevant trial and two literature items, including a single-patient case report. The high TxGNN score (deep learning model) may reflect similarities the model learned between related diseases, not biological evidence, rather than real therapeutic potential. The current EU authorisation status is shown in the Quick Overview and in the table under EU Market Information.
+
+<!-- review:begin eu-lic-20261201s-febuxostat-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The drug is marketed, and all 3 of 3 licences are currently valid." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-febuxostat-2 -->
 
 **To proceed, the following is needed:**
 - Detailed mechanism of action data and the SmPC safety information (warnings and contraindications)
@@ -134,11 +144,13 @@ Renal hypouricaemia is a state of already low urate, so lowering urate further h
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Uloric (febuxostat) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=54de10ef-fe5f-4930-b91d-6bbb04c664bd) |
+| 2026-12-01 | “All three authorizations are valid” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | “all 3 of 3 licences valid” → pointer to Quick Overview and table | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

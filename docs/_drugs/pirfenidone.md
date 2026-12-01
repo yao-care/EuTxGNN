@@ -103,25 +103,39 @@ For warnings and contraindications, please refer to the SmPC.
 **Decision: Hold**
 
 **Rationale:**
-The extracutaneous mastocytoma prediction has a very high model score but no trials, no literature and no defined mechanism, so it is Level L5. In addition, the drug is marketed, with all three authorisations for pirfenidone valid (3 of 3), and the case reports suggesting possible tumour-promoting signals call for caution.
+The extracutaneous mastocytoma prediction has a very high model score but no trials, no literature and no defined mechanism, so it is Level L5. In addition, the case reports suggesting possible tumour-promoting signals call for caution.
+
+<!-- review:begin eu-lic-20261201s-pirfenidone-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "In addition, the drug is marketed, with all three authorisations for pirfenidone valid (3 of 3), and the case reports suggesting possible tumour-promoting signals call for caution." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-pirfenidone-2 -->
 
 **To proceed, the following is needed:**
 - Mechanism of action data for pirfenidone (e.g., from DrugBank) and a mechanistic analysis linking it to mast cell disease
 - Warnings and contraindications from the SmPC or package insert
 - A targeted literature and trial search for extracutaneous mastocytoma and mast cell disorders
 - Preclinical studies in mast cell models before any clinical consideration
-- Clarification of current EU regulatory status, given that the drug is marketed and all 3 authorisations are valid
+- Clarification of current EU regulatory status (see the Quick Overview and the table under EU Market Information)
 - Review of the sarcoma and dermatofibroma case reports as a safety question for any oncology-related use
+
+<!-- review:begin eu-lic-20261201s-pirfenidone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Clarification of current EU regulatory status, given that the drug is marketed and all 3 authorisations are valid" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-pirfenidone-1 -->
 
 <!-- review:begin log -->
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Esbriet (pirfenidone) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e8c3537-36d7-4de5-9b5c-7a624b9a9e6e) |
+| 2026-12-01 | “marketed and all 3 authorisations valid” → pointer | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | “marketed, all three valid (3 of 3), and case reports …” → case reports call for caution | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

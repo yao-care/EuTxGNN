@@ -93,7 +93,11 @@ For context, the closest related literature (found for other predicted indicatio
 
 <!-- licenses:end -->
 
-All three authorizations are listed as valid.
+<!-- review:begin eu-lic-20261201s-rasagiline-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All three authorizations are listed as valid." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-rasagiline-1 -->
 
 ## Safety Considerations
 
@@ -109,7 +113,13 @@ Please refer to the SmPC for the official warnings and contraindications.
 **Decision: Hold**
 
 **Rationale:**
-The prediction for PLA2G6-associated neurodegeneration rests on model score alone (L5), with no trials or publications, and the mechanistic link is only inferred. In addition, rasagiline is marketed, with 3 valid licences out of 3.
+The prediction for PLA2G6-associated neurodegeneration rests on model score alone (L5), with no trials or publications, and the mechanistic link is only inferred. The current EU authorisation status is shown in the Quick Overview and in the table under EU Market Information.
+
+<!-- review:begin eu-lic-20261201s-rasagiline-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "In addition, rasagiline is marketed, with 3 valid licences out of 3." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-rasagiline-2 -->
 
 **To proceed, the following is needed:**
 - Mechanism of action data for rasagiline, which is currently missing
@@ -121,11 +131,13 @@ The prediction for PLA2G6-associated neurodegeneration rests on model score alon
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Azilect (rasagiline mesylate) prescribing information, Teva Neuroscience, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a40d0e73-3f9f-4b01-979d-402c9cdaeb60) |
+| 2026-12-01 | “All three authorizations are listed as valid” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | “marketed, 3 valid licences out of 3” → pointer | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

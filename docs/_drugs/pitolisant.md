@@ -130,7 +130,13 @@ Please refer to the SmPC for warnings and contraindications.
 **Decision: Hold**
 
 **Rationale:**
-The H3 inverse agonist mechanism promotes wakefulness, which runs counter to insomnia treatment, and insomnia is a known adverse effect of pitolisant. There are no trials and no literature on pitolisant for insomnia, and the high score is likely a TxGNN model (deep learning) artefact. The drug is marketed in this country, with 2 valid licences out of 2.
+The H3 inverse agonist mechanism promotes wakefulness, which runs counter to insomnia treatment, and insomnia is a known adverse effect of pitolisant. There are no trials and no literature on pitolisant for insomnia, and the high score is likely a TxGNN model (deep learning) artefact. The current EU authorisation status is shown in the Quick Overview and in the table under EU Market Information.
+
+<!-- review:begin eu-lic-20261201s-pitolisant-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The drug is marketed in this country, with 2 valid licences out of 2." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-pitolisant-1 -->
 
 **To proceed, the following is needed:**
 - Mechanistic reassessment that justifies a therapeutic direction for insomnia, or removal of this prediction as a false positive
@@ -156,6 +162,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "Both authorisations are currently recorded as cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "given the "cancelled only" EU market status" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | “marketed, 2 valid licences out of 2” → pointer | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

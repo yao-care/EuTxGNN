@@ -99,11 +99,11 @@ Warnings and contraindications were not available in the data compiled for this 
 **Decision: Hold**
 
 **Rationale:**
-The predicted indication is essentially a subtype of the approved ST-elevation MI indication. No registered trials exist, and the only supporting paper is an indirect case report. The EU authorization is cancelled, and label safety data are missing.
+The predicted indication is essentially a subtype of the approved ST-elevation MI indication. No registered trials exist, and the only supporting paper is an indirect case report. Label safety data are missing.
 
 <!-- review:begin eu-lic-20261106-reteplase-1 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "The sole EU authorization is cancelled, and label safety data are missing." Removed: it conflicted with the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+> **Review correction (2026-12-01)**: Originally stated: "The sole EU authorization is cancelled, and label safety data are missing." Removed: it conflicted with the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Updated 2026-12-01: fixed licence counts/status removed; the current state is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
 
 <!-- review:end eu-lic-20261106-reteplase-1 -->
 
@@ -111,8 +111,14 @@ The predicted indication is essentially a subtype of the approved ST-elevation M
 - Safety information from the SmPC (warnings and contraindications), currently a blocking gap
 - Mechanism of action data
 - Clarification of whether posterolateral MI is already covered by the existing STEMI label, which would make this a label-interpretation question rather than repurposing
-- Confirmation of the current regulatory status of reteplase in the EU, given the cancelled authorization
+- Confirmation of the current regulatory status of reteplase in the EU (see the Quick Overview and the table under EU Market Information)
 - Reteplase-specific clinical evidence for the specific MI subtype, such as subgroup analyses of existing STEMI trials (e.g., GUSTO-V)
+
+<!-- review:begin eu-lic-20261201s-reteplase-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Confirmation of the current regulatory status of reteplase in the EU, given the cancelled authorization" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-reteplase-1 -->
 
 <!-- review:begin log -->
 
@@ -122,8 +128,9 @@ Below is the review log for this page: statements checked against official Europ
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-24 | Removed: "e sol" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | Removed: "e sol" | Corrected (revised 2026-12-01; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2107885 (reteplase): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107885) |
+| 2026-12-01 | “given the cancelled authorization” → pointer | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

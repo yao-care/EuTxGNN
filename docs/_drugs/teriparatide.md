@@ -121,7 +121,13 @@ For label-based warnings and contraindications, please refer to the SmPC.
 **Decision: Hold**
 
 **Rationale:**
-The duodenal ulcer prediction rests on a model score alone. There are no trials or publications, no plausible mechanistic link to PTH1R-mediated bone biology, and all EU authorizations are currently valid. The evidence level is L5.
+The duodenal ulcer prediction rests on a model score alone. There are no trials or publications, and no plausible mechanistic link to PTH1R-mediated bone biology. The evidence level is L5.
+
+<!-- review:begin eu-lic-20261201s-teriparatide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "There are no trials or publications, no plausible mechanistic link to PTH1R-mediated bone biology, and all EU authorizations are currently valid." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-teriparatide-1 -->
 
 **To proceed, the following is needed:**
 - Detailed mechanism-of-action data and a credible biological hypothesis linking PTH1R signaling to duodenal ulcer
@@ -139,6 +145,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "All seven EU centralized authorizations are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Bonsity (teriparatide) prescribing information, Alvogen Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d0c89a2-3849-adf6-007d-aeca21cf417c) |
+| 2026-12-01 | “…, and all EU authorizations are currently valid” → evidence points only | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

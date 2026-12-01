@@ -75,8 +75,6 @@ Currently no related clinical trials registered.
 
 ## EU Market Information
 
-All four EU authorizations are valid.
-
 <!-- licenses:begin -->
 
 | Authorization Number | Product Name | Active Substance | Status |
@@ -87,6 +85,12 @@ All four EU authorizations are valid.
 | EMEA/H/C/006643 | Svariya | rivaroxaban | Valid |
 
 <!-- licenses:end -->
+
+<!-- review:begin eu-lic-20261201s-rivaroxaban-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All four EU authorizations are valid." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-rivaroxaban-1 -->
 
 ## Safety Considerations
 
@@ -100,7 +104,13 @@ Please also refer to the SmPC for full warnings and contraindications.
 **Decision: Hold**
 
 **Rationale:**
-The prediction score is very high, but there are no clinical trials and no study testing rivaroxaban in rheumatoid arthritis (Evidence Level L5). The mechanistic link is speculative, and the bleeding risk and the many interactions, including with commonly used anti-inflammatory drugs, add concern. The drug is marketed, and all four EU authorizations are currently valid.
+The prediction score is very high, but there are no clinical trials and no study testing rivaroxaban in rheumatoid arthritis (Evidence Level L5). The mechanistic link is speculative, and the bleeding risk and the many interactions, including with commonly used anti-inflammatory drugs, add concern. The current EU authorisation status is shown in the Quick Overview and in the table under EU Market Information.
+
+<!-- review:begin eu-lic-20261201s-rivaroxaban-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The drug is marketed, and all four EU authorizations are currently valid." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-rivaroxaban-2 -->
 
 **To proceed, the following is needed:**
 - Mechanism of action data and a clearer rationale for Factor Xa inhibition in rheumatoid arthritis
@@ -113,11 +123,13 @@ The prediction score is very high, but there are no clinical trials and no study
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xarelto (rivaroxaban) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610) |
+| 2026-12-01 | “All four EU authorizations are valid” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | “all four EU authorizations currently valid” → pointer | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

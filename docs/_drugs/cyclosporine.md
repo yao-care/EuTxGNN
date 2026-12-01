@@ -81,8 +81,6 @@ Currently no related clinical trials registered.
 
 ## EU Market Information
 
-All three authorizations are currently valid.
-
 <!-- licenses:begin -->
 
 | Authorization Number | Product Name | Active Substance | Status |
@@ -92,6 +90,12 @@ All three authorizations are currently valid.
 | EMEA/H/C/006250 | Vevizye | ciclosporin | Valid |
 
 <!-- licenses:end -->
+
+<!-- review:begin eu-lic-20261201s-cyclosporine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All three authorizations are currently valid." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-cyclosporine-1 -->
 
 ---
 
@@ -156,6 +160,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "he EU authorizations are all cancelled, and t" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Clarification of why the EU authorizations were cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available from the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cyclosporine, Modfied (cyclosporine) prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5baaf78c-90f6-abcf-52c8-814490f3cf9f) |
+| 2026-12-01 | “All three authorizations are currently valid” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

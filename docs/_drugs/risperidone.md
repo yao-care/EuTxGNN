@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 ## One-Sentence Summary
 
-Risperidone is an antipsychotic medicine marketed in the European Union as the long-acting product Okedi.
+Risperidone is an antipsychotic medicine (EU brand name of the long-acting product: Okedi).
 The TxGNN model predicts it may be relevant for **gaze palsy, familial horizontal, with progressive scoliosis**, but **no clinical trials and no publications** currently support this prediction, so it rests on the model score alone.
+
+<!-- review:begin eu-lic-20261201s-risperidone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Risperidone is an antipsychotic medicine marketed in the European Union as the long-acting product Okedi." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-risperidone-1 -->
 
 ## Quick Overview
 
@@ -108,6 +114,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The only EU authorization is cancelled, which adds regulatory uncertainty" | No longer present after the report was regenerated (2026-11-12: the report was regenerated in 2026-11 and no longer contains this statement; was: Corrected (revised 2026-11-24; earlier version kept in the record)) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Risperdal (risperidone) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e117c7e-02fc-4343-92a1-230061dfc5e0) |
+| 2026-12-01 | “marketed in the EU” → EU brand name Okedi | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

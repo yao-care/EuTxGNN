@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Nitric oxide (marketed in the EU as INOmax) is an inhaled gas licensed for hypoxic respiratory failure with pulmonary hypertension in newborns and for pulmonary hypertension around heart surgery.
+Nitric oxide (EU brand name INOmax) is an inhaled gas licensed for hypoxic respiratory failure with pulmonary hypertension in newborns and for pulmonary hypertension around heart surgery.
 The TxGNN model predicts it may be useful for a **malformation syndrome with an odontal and/or periodontal component**, with a score of 0.9957.
 There are **no registered clinical trials**. Of the **20 publications** retrieved, none studies this syndrome or inhaled nitric oxide as a treatment for it, so this is a model-only prediction.
+
+<!-- review:begin eu-lic-20261201s-nitric_oxide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Nitric oxide (marketed in the EU as INOmax) is an inhaled gas licensed for hypoxic respiratory failure with pulmonary hypertension in newborns and for pulmonary hypertension around heart surgery." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-nitric_oxide-1 -->
 
 ## Quick Overview
 
@@ -91,7 +97,11 @@ No retrieved paper directly studies the predicted syndrome. There are no RCTs, a
 
 <!-- licenses:end -->
 
-The list is complete (1 of 1 authorisation).
+<!-- review:begin eu-lic-20261201s-nitric_oxide-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The list is complete (1 of 1 authorisation)." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-nitric_oxide-2 -->
 
 ## Safety Considerations
 
@@ -122,11 +132,13 @@ For comparison, the same prediction list contains a better-supported candidate f
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Inomax (nitric oxide) prescribing information, INO Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=762b51be-1893-4cd1-9511-e645fc420d3a) |
+| 2026-12-01 | “marketed in the EU” → EU brand name INOmax | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | “The list is complete (1 of 1)” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

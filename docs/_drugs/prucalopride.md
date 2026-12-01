@@ -103,7 +103,13 @@ Please refer to the SmPC for label warnings and contraindications, which were no
 **Decision: Hold**
 
 **Rationale:**
-The top prediction, hypoalphalipoproteinemia, has no clinical trials, no literature and no plausible mechanistic link (Evidence Level L5). The high TxGNN score (0.9982) comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence. In addition, the drug is marketed in this country, with 1 valid licence out of 1.
+The top prediction, hypoalphalipoproteinemia, has no clinical trials, no literature and no plausible mechanistic link (Evidence Level L5). The high TxGNN score (0.9982) comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence. The current EU authorisation status is shown in the Quick Overview and in the table under EU Market Information.
+
+<!-- review:begin eu-lic-20261201s-prucalopride-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "In addition, the drug is marketed in this country, with 1 valid licence out of 1." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-prucalopride-1 -->
 
 **To proceed, the following is needed:**
 - Detailed mechanism of action data (MOA) from DrugBank
@@ -115,11 +121,12 @@ The top prediction, hypoalphalipoproteinemia, has no clinical trials, no literat
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data was not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Motegrity (prucalopride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bca1e4c6-4b2b-4876-8ab3-654629c4ff1b) |
+| 2026-12-01 | “marketed, 1 valid licence out of 1” → pointer | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

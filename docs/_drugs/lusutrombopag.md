@@ -114,7 +114,13 @@ The prediction is supported only by a model score (Evidence Level L5).
 - Warnings and contraindications from the EMA package insert, which are required before safety screening
 - A literature and trial search specific to inherited thrombocytopenias and TPO receptor agonists
 - Characterization of the genetic subtype and residual megakaryopoiesis in the target patient population
-- Clarification of why the EU authorization was cancelled, and of regulatory feasibility for a new indication
+- Clarification of the EU authorisation history (see the Quick Overview and the table under EU Market Information), and of regulatory feasibility for a new indication
+
+<!-- review:begin eu-lic-20261201s-lusutrombopag-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Clarification of why the EU authorization was cancelled, and of regulatory feasibility for a new indication" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-lusutrombopag-1 -->
 
 <!-- review:begin log -->
 
@@ -126,6 +132,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "No clinical trials or publications were found, the mechanism is plausible but unproven for this condition, and the only EU authorization is " | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Mulpleta (lusutrombopag) prescribing information, VANCOCIN ITALIA SRL](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a390aec3-6e77-45f8-95d3-d4b8c2eeee40) |
+| 2026-12-01 | “why the EU authorization was cancelled” → EU authorisation history (pointer) | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

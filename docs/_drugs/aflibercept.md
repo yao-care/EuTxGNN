@@ -73,7 +73,7 @@ Currently no related literature available.
 
 ## EU Market Information
 
-All 14 listed authorisations are valid. Dosage form was not recorded.
+ Dosage form was not recorded.
 
 <!-- licenses:begin -->
 
@@ -95,6 +95,12 @@ All 14 listed authorisations are valid. Dosage form was not recorded.
 | EMEA/H/C/006761 | Afiveg | aflibercept | Valid |
 
 <!-- licenses:end -->
+
+<!-- review:begin eu-lic-20261201s-aflibercept-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All 14 listed authorisations are valid." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-aflibercept-1 -->
 
 Nine further biosimilar authorisations (Afiveg, Afqlir, Yesafili, Vgenfli, Eydenzelt, Mynzepli, Eyluxvi, Eiyzey, Baiama) carry the same retinal indications.
 
@@ -126,7 +132,13 @@ Warnings and contraindications from the product information were not available. 
 **Decision: Hold**
 
 **Rationale:**
-The prediction for esotropia rests only on a model score, with no trials, no literature and no plausible VEGF-related mechanism. The drug is marketed, with 14 of 14 licences valid, and the safety review cannot proceed without the label warnings.
+The prediction for esotropia rests only on a model score, with no trials, no literature and no plausible VEGF-related mechanism. The safety review cannot proceed without the label warnings.
+
+<!-- review:begin eu-lic-20261201s-aflibercept-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The drug is marketed, with 14 of 14 licences valid, and the safety review cannot proceed without the label warnings." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-aflibercept-2 -->
 
 **To proceed, the following is needed:**
 - Product information (SmPC) warnings and contraindications
@@ -145,6 +157,8 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "and are also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pavblu (aflibercept-ayyh) prescribing information, Amgen, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c61062f3-80ec-4a20-8c28-46e468592a06) |
+| 2026-12-01 | “All 14 listed authorisations are valid” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | “marketed, 14 of 14 valid, …” → safety review point only | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

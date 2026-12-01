@@ -80,7 +80,11 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
-All three licences are valid, and the drug is marketed.
+<!-- review:begin eu-lic-20261201s-tezacaftor-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All three licences are valid, and the drug is marketed." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-tezacaftor-1 -->
 
 ## Safety Considerations
 
@@ -93,7 +97,13 @@ The only drug-interaction record in the compiled data is a pharmacological targe
 **Decision: Hold**
 
 **Rationale:**
-The prediction for HIV infectious disease rests only on a TxGNN model (deep learning) score. There are no clinical trials or publications, and no plausible mechanistic link between CFTR correction and antiviral activity. The drug is marketed, with 3 valid licences out of 3.
+The prediction for HIV infectious disease rests only on a TxGNN model (deep learning) score. There are no clinical trials or publications, and no plausible mechanistic link between CFTR correction and antiviral activity. The current EU authorisation status is shown in the Quick Overview and in the table under EU Market Information.
+
+<!-- review:begin eu-lic-20261201s-tezacaftor-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The drug is marketed, with 3 valid licences out of 3." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-tezacaftor-2 -->
 
 **To proceed, the following is needed:**
 - Mechanism of action data for tezacaftor (for example from DrugBank)
@@ -116,6 +126,8 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "Verification of the reason for the cancelled EU authorization status" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Alyftrek (vanzacaftor, tezacaftor, and deutivacaftor) prescribing information, Vertex Pharmaceuticals Incorporated](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e635909-c6fd-4f0d-ae77-cdff03653a20) |
+| 2026-12-01 | “All three licences are valid, marketed” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | “marketed, 3 valid licences out of 3” → pointer | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

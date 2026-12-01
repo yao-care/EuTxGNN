@@ -111,7 +111,13 @@ Please refer to the SmPC for label warnings and contraindications.
 
 **Rationale:**
 - Support for reactive thrombocytosis is model-derived, with no clinical trials and only reviews and case reports. Reactive thrombocytosis seldom requires platelet-lowering therapy, so the clinical need is doubtful.
-- Neither EU authorisation is currently valid, and the knowledge graph flags several cardiovascular, hepatic and renal safety concerns.
+- The knowledge graph flags several cardiovascular, hepatic and renal safety concerns.
+
+<!-- review:begin eu-lic-20261201s-anagrelide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Neither EU authorisation is currently valid, and the knowledge graph flags several cardiovascular, hepatic and renal safety concerns." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-anagrelide-1 -->
 
 **To proceed, the following is needed:**
 - The SmPC warnings and contraindications, to complete the safety screening
@@ -124,11 +130,12 @@ Please refer to the SmPC for label warnings and contraindications.
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data were not available in the data compiled for this report, so this description is based on general pharmacological knowledge" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Agrylin (anagrelide hydrochloride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb960074-99c1-4a73-941f-f0644a7ec219) |
+| 2026-12-01 | “Neither EU authorisation is valid, …” → safety concerns only | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

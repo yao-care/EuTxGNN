@@ -91,7 +91,11 @@ Currently no related clinical trials registered.
 
 <!-- licenses:end -->
 
-All three authorizations are listed as valid.
+<!-- review:begin eu-lic-20261201s-deferasirox-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All three authorizations are listed as valid." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-deferasirox-2 -->
 
 ## Safety Considerations
 
@@ -105,7 +109,13 @@ Please refer to the SmPC for label warnings and contraindications.
 **Decision: Hold**
 
 **Rationale:**
-The HIV prediction has a high model score but no clinical trials, and its only supporting study is an in vitro paper with an indirect iron-homeostasis link. The drug is marketed, and all three authorizations are currently valid. Label-level safety data are missing. The evidence supports a research question, not a development decision.
+The HIV prediction has a high model score but no clinical trials, and its only supporting study is an in vitro paper with an indirect iron-homeostasis link. The current EU authorisation status is shown in the Quick Overview and in the table under EU Market Information. Label-level safety data are missing. The evidence supports a research question, not a development decision.
+
+<!-- review:begin eu-lic-20261201s-deferasirox-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The drug is marketed, and all three authorizations are currently valid." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-deferasirox-1 -->
 
 **To proceed, the following is needed:**
 - Mechanism of action data (e.g., from DrugBank)
@@ -129,6 +139,8 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "Clarification of why the EU authorizations were cancelled and whether this affects feasibility" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Exjade (deferasirox) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3495a70c-870c-4968-940e-8baea152cf85) |
+| 2026-12-01 | “all three authorizations currently valid” → pointer to Quick Overview and table | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | “All three authorizations are listed as valid” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

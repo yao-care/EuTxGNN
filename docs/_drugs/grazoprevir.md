@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Grazoprevir is an antiviral that inhibits the NS3/4A protease of the hepatitis C virus and is marketed in the EU as part of the Zepatier combination. The TxGNN model predicts it may be effective for **HIV infectious disease**. The 10 clinical trials and 20 publications compiled for this report enrolled people with HIV, but they measured hepatitis C cure, not HIV control. This is therefore a model prediction without direct supporting evidence (**Evidence Level L5**).
+Grazoprevir is an antiviral that inhibits the NS3/4A protease of the hepatitis C virus and is a component of the EU combination product Zepatier. The TxGNN model predicts it may be effective for **HIV infectious disease**. The 10 clinical trials and 20 publications compiled for this report enrolled people with HIV, but they measured hepatitis C cure, not HIV control. This is therefore a model prediction without direct supporting evidence (**Evidence Level L5**).
+
+<!-- review:begin eu-lic-20261201s-grazoprevir-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Grazoprevir is an antiviral that inhibits the NS3/4A protease of the hepatitis C virus and is marketed in the EU as part of the Zepatier combination." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-grazoprevir-1 -->
 
 ## Quick Overview
 
@@ -120,6 +126,18 @@ The model score is high (0.9973), but no trial or publication tests grazoprevir 
 - Mechanism of action data and a structural rationale for any HIV target
 - A clinical question that differs from the co-infection studies, with HIV viral load as the endpoint
 - Interaction review with antiretroviral combinations if any HIV-directed use is considered
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “marketed in the EU as part of Zepatier” → component of the EU combination product Zepatier | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

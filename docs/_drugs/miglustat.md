@@ -129,24 +129,38 @@ Please refer to the SmPC for the full warnings and contraindications.
 **Decision: Hold**
 
 **Rationale:**
-The mechanistic rationale for Tay-Sachs disease is sound, but the clinical evidence is limited and mixed. The trials are small, mainly assess pharmacokinetics and safety, and two were terminated. The randomized study in late-onset disease showed no clear neurological benefit. The drug is marketed, with all 5 authorizations currently valid, and the other nine predictions have no supporting data.
+The mechanistic rationale for Tay-Sachs disease is sound, but the clinical evidence is limited and mixed. The trials are small, mainly assess pharmacokinetics and safety, and two were terminated. The randomized study in late-onset disease showed no clear neurological benefit. The other nine predictions have no supporting data.
+
+<!-- review:begin eu-lic-20261201s-miglustat-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The drug is marketed, with all 5 authorizations currently valid, and the other nine predictions have no supporting data." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-miglustat-1 -->
 
 **To proceed, the following is needed:**
 - Complete SmPC warnings and contraindications (not available in the data compiled for this report), including review of the peripheral neuropathy and renal function signals
 - Detailed mechanism of action data
 - Results of the terminated Phase 3 and Phase 4 trials (NCT03822013, NCT02030015) and an assessment of why they stopped
 - A critical review of the 2023 systematic review and the randomized study, to decide whether any subgroup (for example, by age at onset) warrants a new efficacy trial
-- Clarification of the regulatory pathway, given that the drug is marketed with 5 valid authorizations of 5
+- Clarification of the regulatory pathway (current EU authorisation status: see the Quick Overview and the table under EU Market Information)
+
+<!-- review:begin eu-lic-20261201s-miglustat-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Clarification of the regulatory pathway, given that the drug is marketed with 5 valid authorizations of 5" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-miglustat-2 -->
 
 <!-- review:begin log -->
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Yargesa (miglustat) prescribing information, Edenbridge Pharmaceuticals LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2b371dfe-e2b0-47fe-b677-a7bde7149f87) |
+| 2026-12-01 | “marketed, all 5 authorizations valid, …” → other predictions have no supporting data | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | “marketed with 5 valid authorizations of 5” → pointer | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

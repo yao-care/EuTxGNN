@@ -113,13 +113,19 @@ Currently no related clinical trials registered for tendinitis.
 
 <!-- licenses:end -->
 
-A sixth authorisation (EMEA/H/C/004078, Pregabalin Viatris, previously Pregabalin Mylan) is also cancelled, with the same three indications as above.
+The authorisations in the table above include EMEA/H/C/004078 (Pregabalin Viatris, previously Pregabalin Mylan).
 
 <!-- review:begin eu-lic-20261106-pregabalin-2 -->
 
 > **Review correction (2026-11-24)**: Originally stated: "All six authorisations are valid; the drug is marketed." Removed: the number or status of EU marketing authorisations stated here did not match the EMA data (the EMA medicines data as of 2026-11-06). The current number of EU marketing authorisations for this drug is shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
 
 <!-- review:end eu-lic-20261106-pregabalin-2 -->
+
+<!-- review:begin eu-lic-20261201s-pregabalin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "A sixth authorisation (EMEA/H/C/004078, Pregabalin Viatris, previously Pregabalin Mylan) is also cancelled, with the same three indications as above." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-pregabalin-1 -->
 
 ---
 
@@ -170,9 +176,10 @@ Below is the review log for this page: statements checked against official Europ
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "Confirmation of current EU marketing status, since the data show only cancelled authorisations" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
-| 2026-11-24 | Removed: "All six authorisations are valid; the drug is marketed" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-11-24 | Removed: "All six authorisations are valid; the drug is marketed" | Corrected (revised 2026-12-01; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "All six authorisations are valid, and the drug is marketed" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-20 | "Detailed mechanism of action data was not available in the data compiled for this report, so this description comes from the mechanistic rationale prepared for the predictions" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Lyrica Cr (pregabalin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f280bbd8-2af2-444a-bd96-e409337ca6dd) |
+| 2026-12-01 | “A sixth authorisation … is also cancelled” → the table includes EMEA/H/C/004078 | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

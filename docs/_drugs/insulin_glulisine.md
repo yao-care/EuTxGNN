@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Insulin glulisine is a rapid-acting insulin analogue marketed in the European Union as Apidra.
+Insulin glulisine is a rapid-acting insulin analogue (EU brand name Apidra).
 The TxGNN model predicts it may be relevant to **thiamine-responsive dysfunction syndrome**, but **0 clinical trials** and **0 publications** currently support this direction, so the prediction rests on the model alone.
+
+<!-- review:begin eu-lic-20261201s-insulin_glulisine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Insulin glulisine is a rapid-acting insulin analogue marketed in the European Union as Apidra." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-insulin_glulisine-1 -->
 
 ## Quick Overview
 
@@ -105,11 +111,12 @@ The prediction has a high model score (0.9947) but no clinical trials or publica
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Apidra (insulin glulisine) prescribing information, sanofi-aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e7af6a7a-8046-4fb4-9979-4ec4230b23aa) |
+| 2026-12-01 | “marketed in the EU” → EU brand name Apidra | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

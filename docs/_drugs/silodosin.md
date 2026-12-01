@@ -87,7 +87,13 @@ Please refer to the SmPC for warnings and contraindications from the product lab
 **Decision: Hold**
 
 **Rationale:**
-The prediction has no supporting clinical trials or literature (Evidence Level L5) and no plausible mechanistic link between alpha-1A antagonism and the condition. In addition, silodosin is marketed in this country, with 3 valid licences out of 3.
+The prediction has no supporting clinical trials or literature (Evidence Level L5) and no plausible mechanistic link between alpha-1A antagonism and the condition. The current EU authorisation status is shown in the Quick Overview and in the table under EU Market Information.
+
+<!-- review:begin eu-lic-20261201s-silodosin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "In addition, silodosin is marketed in this country, with 3 valid licences out of 3." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-silodosin-1 -->
 
 **To proceed, the following is needed:**
 - Mechanism of action data (DrugBank) and a mechanistic hypothesis for hair development pathways
@@ -99,11 +105,12 @@ The prediction has no supporting clinical trials or literature (Evidence Level L
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: silodosin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=94bca72c-c74a-4181-8b6a-a0a2f654a0a7) |
+| 2026-12-01 | “marketed, 3 valid licences out of 3” → pointer | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

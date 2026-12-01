@@ -74,8 +74,6 @@ Currently no related clinical trials registered.
 
 ## EU Market Information
 
-All four authorizations are currently valid.
-
 <!-- licenses:begin -->
 
 | Authorization Number | Product Name | Active Substance | Status |
@@ -86,6 +84,12 @@ All four authorizations are currently valid.
 | EMEA/H/C/006486 | Nintedanib Viatris | nintedanib | Valid |
 
 <!-- licenses:end -->
+
+<!-- review:begin eu-lic-20261201s-nintedanib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All four authorizations are currently valid." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-nintedanib-1 -->
 
 ## Cytotoxicity
 
@@ -111,7 +115,13 @@ Please refer to the SmPC for warnings and contraindications.
 **Decision: Hold**
 
 **Rationale:**
-The prediction score is high and the PDGFRB-driven biology of DFSP makes the mechanism plausible. However, there are no clinical trials and only one indirect review, and imatinib is already the established targeted therapy. In addition, nintedanib is currently marketed in this country, with 4 valid licences out of 4.
+The prediction score is high and the PDGFRB-driven biology of DFSP makes the mechanism plausible. However, there are no clinical trials and only one indirect review, and imatinib is already the established targeted therapy. The current EU authorisation status is shown in the Quick Overview and in the table under EU Market Information.
+
+<!-- review:begin eu-lic-20261201s-nintedanib-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "In addition, nintedanib is currently marketed in this country, with 4 valid licences out of 4." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-nintedanib-2 -->
 
 **To proceed, the following is needed:**
 - Nintedanib-specific preclinical data in DFSP models, particularly imatinib-resistant ones
@@ -124,11 +134,13 @@ The prediction score is high and the PDGFRB-driven biology of DFSP makes the mec
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data from DrugBank were not available for this report, so the description above is based on the known pharmacology of the drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Nintedanib Capsules, 100 Mg And 150 Mg (nintedanib) prescribing information, EXELAN PHARMACEUTICALS INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=60d8104e-cb6c-4f4f-8159-95ed57346ffa) |
+| 2026-12-01 | “All four authorizations are currently valid” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | “marketed, 4 valid licences out of 4” → pointer | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

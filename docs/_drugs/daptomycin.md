@@ -109,7 +109,13 @@ Please refer to the SmPC for the full warnings and contraindications.
 **Decision: Hold**
 
 **Rationale:**
-The osteoarthritis prediction is not supported by any clinical trial. The retrieved literature concerns bone and joint infections, where daptomycin acts as an antibacterial, not degenerative osteoarthritis. The other top predictions are likewise unsupported, apart from a preclinical signal in rheumatoid arthritis and an adverse-event report in gout. The product is also currently not authorized in the EU, and intravenous dosing with muscle toxicity risk makes chronic use unattractive.
+The osteoarthritis prediction is not supported by any clinical trial. The retrieved literature concerns bone and joint infections, where daptomycin acts as an antibacterial, not degenerative osteoarthritis. The other top predictions are likewise unsupported, apart from a preclinical signal in rheumatoid arthritis and an adverse-event report in gout. Intravenous dosing with muscle toxicity risk also makes chronic use unattractive.
+
+<!-- review:begin eu-lic-20261201s-daptomycin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The product is also currently not authorized in the EU, and intravenous dosing with muscle toxicity risk makes chronic use unattractive." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-daptomycin-1 -->
 
 **To proceed, the following is needed:**
 - Confirmation that the prediction reflects label confusion with osteoarticular infection, and exclusion of osteoarthritis as a repurposing target.
@@ -121,11 +127,12 @@ The osteoarthritis prediction is not supported by any clinical trial. The retrie
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Dapzura Rt (daptomycin) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb1283e1-35b8-425c-b338-d9ac0c7161f8) |
+| 2026-12-01 | “not authorized in the EU, and IV dosing …” → IV dosing point only | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

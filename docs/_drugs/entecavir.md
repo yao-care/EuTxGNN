@@ -108,7 +108,11 @@ The literature is centred on HBV and co-infection, and none of it shows entecavi
 
 <!-- licenses:end -->
 
-All three authorizations are recorded as valid, which should be verified against the current register.
+<!-- review:begin eu-lic-20261201s-entecavir-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All three authorizations are recorded as valid, which should be verified against the current register." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-entecavir-1 -->
 
 ---
 
@@ -137,9 +141,15 @@ Entecavir has no recognised activity against HCV, and the supporting trials and 
 
 **To proceed, the following is needed:**
 - Preclinical or in vitro evidence of anti-HCV activity, if any exists
-- Confirmation of EU market status (all 3 licenses shown as valid)
+- Confirmation of EU market status (see the Quick Overview and the table under EU Market Information)
 - Mechanism of action data and SmPC warnings and contraindications
 - Consideration of whether the HBV-reactivation-prophylaxis use in HCV/HBV co-infection should be assessed as a separate, supportive indication
+
+<!-- review:begin eu-lic-20261201s-entecavir-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Confirmation of EU market status (all 3 licenses shown as valid)" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly EMA data. The current number and status of EU marketing authorisations for this drug are shown in the Quick Overview and in the table under EU Market Information. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201s-entecavir-2 -->
 
 ---
 
@@ -154,11 +164,13 @@ The other predicted indications do not change this recommendation:
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Baraclude (entecavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046e61c9-9298-4b2e-b76e-b26b81fecd20) |
+| 2026-12-01 | “All three authorizations are recorded as valid” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | “(all 3 licenses shown as valid)” → pointer | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 
