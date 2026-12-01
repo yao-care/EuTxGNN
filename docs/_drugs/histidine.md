@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "histidine"
 predicted_indications: ["gastroparesis (disease)", "sclerosing cholangitis"]
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-01
 description: "Histidine: predicted new indication gastroparesis (disease) (evidence level L5). Approved use: Maapliv is indicated for the treatment of maple syrup urine disease (…"
 ---
 
@@ -45,13 +45,19 @@ The TxGNN model predicts it may be effective for **gastroparesis (disease)**, bu
 
 | Item | Content |
 |------|------|
-| Original Indication | Maapliv is indicated for the treatment of maple syrup urine disease (MSUD) presenting with an acute decompensation episode in patients from birth who are not eligible for an oral and enteral branched-chain amino acids free (BCAA- free) formulation. |
+| Original Indication | Not recorded in the local data |
 | Predicted New Indication | gastroparesis (disease) |
 | TxGNN Prediction Score | 0.9955 |
 | Evidence Level | L5 |
 | EU Market Status | Marketed (valid licences: 1 of 1) |
 | Number of Authorizations | 1 (valid: 1) |
 | Recommended Decision | Hold |
+
+<!-- review:begin eu-lic-20261201y-histidine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Original Indication / Maapliv is indicated for the treatment of maple syrup urine disease (MSUD) presenting with an acute decompensation episode in patients from birth who are not eligible for an oral and enteral branched-chain amino acids free (BCAA- free) formulation." The previous text was the indication of a multi-component product (Maapliv) in which Histidine is only one component; the local data contain no product of this drug on its own with indication text. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201y-histidine-1 -->
 
 ## Why is This Prediction Reasonable?
 
@@ -94,6 +100,19 @@ The prediction score is high, but there are no clinical trials and the only publ
 - Mechanism of action data for histidine
 - Preclinical or clinical studies that directly test histidine in gastroparesis or gastric motility
 - Warnings and contraindications from the SmPC to enable a safety review
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | Original Indication: «Maapliv is indicated for the treatment o» → «Not recorded in the local data» | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

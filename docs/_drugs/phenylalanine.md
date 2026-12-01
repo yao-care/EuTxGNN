@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 484
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-01
 description: "Phenylalanine: predicted new indication Sclerosing cholangitis (evidence level L5). Approved use: Maple syrup urine disease (MSUD) presenting with an acute decompensat…"
 monitor_inn: "phenylalanine"
 predicted_indications: ["sclerosing cholangitis", "congenital prothrombin deficiency"]
@@ -42,17 +42,29 @@ Phenylalanine (as the product Maapliv) was originally authorised in the EU for a
 The TxGNN model predicts it may be effective for **sclerosing cholangitis**, but there are **0 clinical trials** and only **3 tangential publications**, none of which tests phenylalanine as a treatment.
 This prediction is currently a computational hypothesis only.
 
+<!-- review:begin eu-lic-20261201y-phenylalanine-2 -->
+
+> **Review note (2026-12-01)**: The original indication cited here is that of a multi-component product (Maapliv) in which Phenylalanine is only one component, not an approved indication of the drug itself (see the Quick Overview). Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201y-phenylalanine-2 -->
+
 ## Quick Overview
 
 | Item | Content |
 |------|------|
-| Original Indication | Maple syrup urine disease (MSUD) presenting with an acute decompensation episode, in patients from birth who are not eligible for an oral or enteral BCAA-free formulation |
+| Original Indication | Not recorded in the local data |
 | Predicted New Indication | Sclerosing cholangitis |
 | TxGNN Prediction Score | 0.9943 |
 | Evidence Level | L5 |
 | EU Market Status | Marketed (valid licences: 1 of 1) |
 | Number of Authorizations | 1 (valid: 1) |
 | Recommended Decision | Hold |
+
+<!-- review:begin eu-lic-20261201y-phenylalanine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Original Indication / Maple syrup urine disease (MSUD) presenting with an acute decompensation episode, in patients from birth who are not eligible for an oral or enteral BCAA-free formulation" The previous text was the indication of a multi-component product (Maapliv) in which Phenylalanine is only one component; the local data contain no product of this drug on its own with indication text. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201y-phenylalanine-1 -->
 
 ## Why is This Prediction Reasonable?
 
@@ -128,6 +140,8 @@ Below is the review log for this page: statements checked against official Europ
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "and the EU authorisation is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | Original Indication: «Maple syrup urine disease (MSUD) present» → «Not recorded in the local data» | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | note: Phenylalanine (as the product Maapliv) w | Annotated | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

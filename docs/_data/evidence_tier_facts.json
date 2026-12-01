@@ -408,8 +408,8 @@
     "i": "restless legs syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"why the authorisation was cancelled and\"",
+    "r": 4,
+    "rs": "note: Tryptophan (marketed as Maapliv) was ori",
     "x": 0
    },
    {
@@ -799,7 +799,7 @@
   "with_current": 369,
   "none_current": 4,
   "without_data": 0,
-  "with_reviews": 369,
+  "with_reviews": 370,
   "rows": [
    {
     "t": "Denosumab",
@@ -3338,8 +3338,8 @@
     "i": "gastroparesis (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Original Indication: «Maapliv is indicated for the treatment o» → «Not recorded in the local data»",
     "x": 0
    },
    {
@@ -3745,8 +3745,8 @@
     "i": "acne (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Methionine (Maapliv) is authorised in the EU for acute\" → EU authorisation status no longer hard-coded",
+    "r": 3,
+    "rs": "note: Methionine (Maapliv) has been authorised",
     "x": 0
    },
    {
@@ -4020,8 +4020,8 @@
     "i": "sclerosing cholangitis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Removed: \"and the EU authorisation is cancelled\"",
+    "r": 3,
+    "rs": "note: Phenylalanine (as the product Maapliv) w",
     "x": 0
    },
    {
@@ -4394,8 +4394,8 @@
     "i": "familial visceral myopathy",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Removed: \"of why the authorization was cancelled, and\"",
+    "r": 2,
+    "rs": "Original Indication: «Maapliv is indicated for the treatment o» → «Not recorded in the local data»",
     "x": 0
    },
    {

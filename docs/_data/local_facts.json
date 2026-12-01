@@ -21,12 +21,12 @@
   "items_current": 1228
  },
  "reviews": {
-  "records": 999,
-  "pages": 447,
-  "public_pages_with_records": 436,
+  "records": 1007,
+  "pages": 448,
+  "public_pages_with_records": 437,
   "by_action": {
-   "annotate": 4,
-   "correct": 585,
+   "annotate": 7,
+   "correct": 590,
    "description_level": 1,
    "mechanism": 407,
    "rereview": 1,
@@ -241,6 +241,36 @@
    "d": "2026-12-01"
   },
   {
+   "t": "Tryptophan",
+   "u": "/drugs/tryptophan/",
+   "s": "note: Tryptophan (marketed as Maapliv) was ori",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Serine",
+   "u": "/drugs/serine/",
+   "s": "Original Indication: «Maapliv is indicated for the treatment o» → «Not recorded in the local data»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Phenylalanine",
+   "u": "/drugs/phenylalanine/",
+   "s": "note: Phenylalanine (as the product Maapliv) w",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Methionine",
+   "u": "/drugs/methionine/",
+   "s": "note: Methionine (Maapliv) has been authorised",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Histidine",
+   "u": "/drugs/histidine/",
+   "s": "Original Indication: «Maapliv is indicated for the treatment o» → «Not recorded in the local data»",
+   "d": "2026-12-01"
+  },
+  {
    "t": "Zidovudine",
    "u": "/drugs/zidovudine/",
    "s": "“marketed in the EU as Combivir and Trizivir” → EU brand names include Combivir and Trizivir",
@@ -347,39 +377,39 @@
    "u": "/drugs/pirfenidone/",
    "s": "“marketed, all three valid (3 of 3), and case reports …” → case reports call for caution",
    "d": "2026-12-01"
-  },
-  {
-   "t": "Nitric Oxide",
-   "u": "/drugs/nitric-oxide/",
-   "s": "“The list is complete (1 of 1)” → removed",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Nintedanib",
-   "u": "/drugs/nintedanib/",
-   "s": "“marketed, 4 valid licences out of 4” → pointer",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Nevirapine",
-   "u": "/drugs/nevirapine/",
-   "s": "“established and marketed in the EU” → established",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Mycophenolate Mofetil",
-   "u": "/drugs/mycophenolate-mofetil/",
-   "s": "“All 4 authorisations are valid” → removed",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Mometasone",
-   "u": "/drugs/mometasone/",
-   "s": "“marketed with 4 of 4 licences valid” → pointer",
-   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
+  {
+   "t": "Tryptophan",
+   "u": "/drugs/tryptophan/",
+   "s": "note: Tryptophan (marketed as Maapliv) was ori",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Serine",
+   "u": "/drugs/serine/",
+   "s": "Original Indication: «Maapliv is indicated for the treatment o» → «Not recorded in the local data»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Phenylalanine",
+   "u": "/drugs/phenylalanine/",
+   "s": "note: Phenylalanine (as the product Maapliv) w",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Methionine",
+   "u": "/drugs/methionine/",
+   "s": "note: Methionine (Maapliv) has been authorised",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Histidine",
+   "u": "/drugs/histidine/",
+   "s": "Original Indication: «Maapliv is indicated for the treatment o» → «Not recorded in the local data»",
+   "d": "2026-12-01"
+  },
   {
    "t": "Zidovudine",
    "u": "/drugs/zidovudine/",
@@ -396,36 +426,6 @@
    "t": "Tyrosine",
    "u": "/drugs/tyrosine/",
    "s": "“marketed in the EU as Maapliv” → EU product Maapliv",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Thyrotropin Alfa",
-   "u": "/drugs/thyrotropin-alfa/",
-   "s": "“…, and marketed (1 valid licence of 1)” → evidence points only",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tezacaftor",
-   "u": "/drugs/tezacaftor/",
-   "s": "“marketed, 3 valid licences out of 3” → pointer",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Teriparatide",
-   "u": "/drugs/teriparatide/",
-   "s": "“…, and all EU authorizations are currently valid” → evidence points only",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tegafur",
-   "u": "/drugs/tegafur/",
-   "s": "“one valid EU licence” → removed",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tasimelteon",
-   "u": "/drugs/tasimelteon/",
-   "s": "“marketed, 1 valid licence of 1” → pointer",
    "d": "2026-12-01"
   }
  ],

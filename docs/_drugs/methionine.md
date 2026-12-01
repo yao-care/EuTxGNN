@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "methionine"
 predicted_indications: ["acne (disease)", "severe nonproliferative diabetic retinopathy", "craniostenosis cataract", "mature cataract", "diabetes mellitus type 2 associated cataract", "nuclear senile cataract", "cortical cataract", "tetanic cataract", "immature cataract", "diabetic cataract"]
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-01
 description: "Methionine: predicted new indication Acne (disease) (evidence level L5). Approved use: Maple syrup urine disease (MSUD) presenting with an acute decompensat…"
 ---
 
@@ -48,17 +48,29 @@ The prediction should be treated as a computational hypothesis rather than an ev
 
 <!-- review:end eu-lic-20261201e-methionine-1 -->
 
+<!-- review:begin eu-lic-20261201y-methionine-2 -->
+
+> **Review note (2026-12-01)**: The original indication cited here is that of a multi-component product (Maapliv) in which Methionine is only one component, not an approved indication of the drug itself (see the Quick Overview). Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201y-methionine-2 -->
+
 ## Quick Overview
 
 | Item | Content |
 |------|------|
-| Original Indication | Maple syrup urine disease (MSUD) presenting with an acute decompensation episode, in patients from birth who are not eligible for an oral or enteral BCAA-free formulation |
+| Original Indication | Not recorded in the local data |
 | Predicted New Indication | Acne (disease) |
 | TxGNN Prediction Score | 1.0000 |
 | Evidence Level | L5 |
 | EU Market Status | Marketed (valid licences: 1 of 1) |
 | Number of Authorizations | 1 (valid: 1) |
 | Recommended Decision | Hold |
+
+<!-- review:begin eu-lic-20261201y-methionine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Original Indication / Maple syrup urine disease (MSUD) presenting with an acute decompensation episode, in patients from birth who are not eligible for an oral or enteral BCAA-free formulation" The previous text was the indication of a multi-component product (Maapliv) in which Methionine is only one component; the local data contain no product of this drug on its own with indication text. Source: [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines).
+
+<!-- review:end eu-lic-20261201y-methionine-1 -->
 
 *Note: the data compiled for this report rate the acne evidence as L4. Because no cited study directly examines methionine as a treatment for acne, the level is lowered to L5 here.*
 
@@ -122,6 +134,8 @@ Below is the review log for this page: statements checked against official Europ
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "Methionine (Maapliv) is authorised in the EU for acute" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | Original Indication: «Maple syrup urine disease (MSUD) present» → «Not recorded in the local data» | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | note: Methionine (Maapliv) has been authorised | Annotated | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 
 <!-- review:end log -->
 

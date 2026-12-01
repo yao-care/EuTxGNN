@@ -33499,6 +33499,163 @@
      "accessed": "2026-12-01"
     }
    ]
+  },
+  {
+   "drug": "methionine",
+   "file": "methionine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "eu-lic-20261201y-methionine-1",
+   "action": "correct",
+   "claim": "| Original Indication | Maple syrup urine disease (MSUD) presenting with an acute decompensation episode, in patients from birth who are not eligible for an oral or enteral BCAA-free formulation |",
+   "replacement": "| Original Indication | Not recorded in the local data |",
+   "summary": "Original Indication: «Maple syrup urine disease (MSUD) present» → «Not recorded in the local data»",
+   "note": "The previous text was the indication of a multi-component product (Maapliv) in which Methionine is only one component; the local data contain no product of this drug on its own with indication text."
+  },
+  {
+   "drug": "methionine",
+   "file": "methionine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "eu-lic-20261201y-methionine-2",
+   "action": "annotate",
+   "claim": "Methionine (Maapliv) has been authorised in the EU (current status: see the Quick Overview and the table under EU Market Information) for acute decompensation episodes of maple syrup urine disease (MSUD) in patients who cannot use an oral or enteral BCAA-free formulation.",
+   "summary": "note: Methionine (Maapliv) has been authorised",
+   "note": "The original indication cited here is that of a multi-component product (Maapliv) in which Methionine is only one component, not an approved indication of the drug itself (see the Quick Overview)."
+  },
+  {
+   "drug": "serine",
+   "file": "serine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "eu-lic-20261201y-serine-1",
+   "action": "correct",
+   "claim": "| Original Indication | Maapliv is indicated for the treatment of maple syrup urine disease (MSUD) presenting with an acute decompensation episode in patients from birth who are not eligible for an oral and enteral branched-chain amino acids free (BCAA- free) formulation. |",
+   "replacement": "| Original Indication | Not recorded in the local data |",
+   "summary": "Original Indication: «Maapliv is indicated for the treatment o» → «Not recorded in the local data»",
+   "note": "The previous text was the indication of a multi-component product (Maapliv) in which Serine is only one component; the local data contain no product of this drug on its own with indication text."
+  },
+  {
+   "drug": "tryptophan",
+   "file": "tryptophan.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "eu-lic-20261201y-tryptophan-1",
+   "action": "correct",
+   "claim": "| Original Indication | Maple syrup urine disease (MSUD) presenting with an acute decompensation episode, in patients from birth who are not eligible for an oral or enteral BCAA-free formulation |",
+   "replacement": "| Original Indication | Not recorded in the local data |",
+   "summary": "Original Indication: «Maple syrup urine disease (MSUD) present» → «Not recorded in the local data»",
+   "note": "The previous text was the indication of a multi-component product (Maapliv) in which Tryptophan is only one component; the local data contain no product of this drug on its own with indication text."
+  },
+  {
+   "drug": "tryptophan",
+   "file": "tryptophan.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "eu-lic-20261201y-tryptophan-2",
+   "action": "annotate",
+   "claim": "Tryptophan (marketed as Maapliv) was originally authorised in the EU for acute decompensation episodes of maple syrup urine disease (MSUD).",
+   "summary": "note: Tryptophan (marketed as Maapliv) was ori",
+   "note": "The original indication cited here is that of a multi-component product (Maapliv) in which Tryptophan is only one component, not an approved indication of the drug itself (see the Quick Overview)."
+  },
+  {
+   "drug": "phenylalanine",
+   "file": "phenylalanine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "eu-lic-20261201y-phenylalanine-1",
+   "action": "correct",
+   "claim": "| Original Indication | Maple syrup urine disease (MSUD) presenting with an acute decompensation episode, in patients from birth who are not eligible for an oral or enteral BCAA-free formulation |",
+   "replacement": "| Original Indication | Not recorded in the local data |",
+   "summary": "Original Indication: «Maple syrup urine disease (MSUD) present» → «Not recorded in the local data»",
+   "note": "The previous text was the indication of a multi-component product (Maapliv) in which Phenylalanine is only one component; the local data contain no product of this drug on its own with indication text."
+  },
+  {
+   "drug": "phenylalanine",
+   "file": "phenylalanine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "eu-lic-20261201y-phenylalanine-2",
+   "action": "annotate",
+   "claim": "Phenylalanine (as the product Maapliv) was originally authorised in the EU for acute decompensation episodes of maple syrup urine disease (MSUD).",
+   "summary": "note: Phenylalanine (as the product Maapliv) w",
+   "note": "The original indication cited here is that of a multi-component product (Maapliv) in which Phenylalanine is only one component, not an approved indication of the drug itself (see the Quick Overview)."
+  },
+  {
+   "drug": "histidine",
+   "file": "histidine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines (centrally authorised)",
+     "url": "https://www.ema.europa.eu/en/medicines",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "eu-lic-20261201y-histidine-1",
+   "action": "correct",
+   "claim": "| Original Indication | Maapliv is indicated for the treatment of maple syrup urine disease (MSUD) presenting with an acute decompensation episode in patients from birth who are not eligible for an oral and enteral branched-chain amino acids free (BCAA- free) formulation. |",
+   "replacement": "| Original Indication | Not recorded in the local data |",
+   "summary": "Original Indication: «Maapliv is indicated for the treatment o» → «Not recorded in the local data»",
+   "note": "The previous text was the indication of a multi-component product (Maapliv) in which Histidine is only one component; the local data contain no product of this drug on its own with indication text."
   }
  ]
 }
