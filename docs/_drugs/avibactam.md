@@ -55,7 +55,7 @@ The TxGNN model predicts it may be effective for **ureter tuberculosis**, but th
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Avibactam is a non-beta-lactam beta-lactamase inhibitor and is always given with a beta-lactam antibiotic. It has no antimycobacterial activity on its own.
+ChEMBL (EMBL-EBI) records the mechanism of action of avibactam as: Bacterial beta-lactamase TEM inhibitor ([ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817), CC BY-SA 3.0; accessed 2026-12-01.) Avibactam is a non-beta-lactam beta-lactamase inhibitor and is always given with a beta-lactam antibiotic. It has no antimycobacterial activity on its own.
 
 There is a plausible but indirect rationale. *Mycobacterium tuberculosis* produces a chromosomally encoded class A beta-lactamase (BlaC), and avibactam has been shown in vitro to inhibit it. This suggests a possible role for beta-lactam/inhibitor combinations against tuberculosis. The original indication (complicated urinary tract infection) also involves the urinary tract, which may partly explain the high model score for a urinary-site disease.
 
@@ -97,6 +97,19 @@ The prediction rests only on a model score and an indirect in vitro mechanistic 
 - Detailed mechanism of action data
 - Safety information from the SmPC, which was not available for this report
 - Any clinical or observational reports in genitourinary tuberculosis
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

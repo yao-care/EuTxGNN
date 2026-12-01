@@ -55,7 +55,7 @@ The TxGNN model predicts it may be effective for **stroke disorder**, but the da
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, vernakalant is an atrial-selective antiarrhythmic agent. Its efficacy in converting recent-onset atrial fibrillation to sinus rhythm is the basis of its original approval.
+ChEMBL (EMBL-EBI) records the mechanism of action of vernakalant as: Kir3.1/Kir3.4 blocker; Voltage-gated potassium channel subunit Kv1.5 blocker; HERG blocker; Voltage-gated potassium channel subunit Kv4.3 blocker ([ChEMBL CHEMBL2107383 (vernakalant hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107383), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, vernakalant is an atrial-selective antiarrhythmic agent. Its efficacy in converting recent-onset atrial fibrillation to sinus rhythm is the basis of its original approval.
 
 The link between the original and the new indication is indirect. Stroke is a major consequence of atrial fibrillation, so restoring sinus rhythm could in theory reduce thromboembolic risk. However, cardioversion itself carries a peri-cardioversion thromboembolic risk. No evidence shows that vernakalant prevents or treats stroke.
 
@@ -123,12 +123,13 @@ The stroke prediction rests on an indirect link through atrial fibrillation. The
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "he only EU marketing authorization has been cancelled, and t" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Clarification of why the EU authorization was cancelled and whether the drug is available in the EU" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2107383 (vernakalant hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107383) |
 
 <!-- review:end log -->
 

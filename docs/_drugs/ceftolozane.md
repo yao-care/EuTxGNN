@@ -61,7 +61,7 @@ The TxGNN model predicts it may be effective for **Ureaplasma urethritis**, but 
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data is not available in the data compiled for this report. Ceftolozane is a beta-lactam cephalosporin, a class that kills bacteria by inhibiting cell wall synthesis. It is used against Gram-negative bacteria, including resistant *Pseudomonas aeruginosa*, and has been authorised in the EU for several serious infections (current status: see the Quick Overview and the table under EU Market Information).
+ChEMBL (EMBL-EBI) records the mechanism of action of ceftolozane as: Bacterial penicillin-binding protein inhibitor ([ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250), CC BY-SA 3.0; accessed 2026-12-01.) Ceftolozane is a beta-lactam cephalosporin, a class that kills bacteria by inhibiting cell wall synthesis. It is used against Gram-negative bacteria, including resistant *Pseudomonas aeruginosa*, and has been authorised in the EU for several serious infections (current status: see the Quick Overview and the table under EU Market Information).
 
 <!-- review:begin eu-lic-20261201e-ceftolozane-2 -->
 
@@ -130,12 +130,13 @@ The prediction rests on model output alone, with no trials or directly relevant 
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "authorised in the EU (as Zerbaxa) for" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | "and is authorised in the EU for several serious infections." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250) |
 
 <!-- review:end log -->
 

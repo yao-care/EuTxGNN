@@ -194,7 +194,7 @@
     "i": "myeloid leukemia",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"given the cancelled EU authorisation\"",
     "x": 0
    },
@@ -799,7 +799,7 @@
   "with_current": 369,
   "none_current": 4,
   "without_data": 0,
-  "with_reviews": 370,
+  "with_reviews": 371,
   "rows": [
    {
     "t": "Denosumab",
@@ -995,7 +995,7 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 10,
     "lv": 8,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"with 3 valid licences of 3\"",
     "x": 0
    },
@@ -1787,8 +1787,8 @@
     "i": "ureter tuberculosis",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {
@@ -2689,7 +2689,7 @@
     "i": "Ureaplasma urethritis",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "\"and is authorised in the EU for several serious infections.\" → EU authorisation status no longer hard-coded",
     "x": 0
    },
@@ -3426,7 +3426,7 @@
     "i": "acute intermittent porphyria",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"Clarification of why the EU authorization was cancelled\"",
     "x": 0
    },
@@ -3547,7 +3547,7 @@
     "i": "leishmaniasis, diffuse cutaneous",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"given the cancelled EU authorization\"",
     "x": 0
    },
@@ -4119,7 +4119,7 @@
     "i": "nasal cavity disease",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"given the cancelled authorisation\"",
     "x": 0
    },
@@ -4757,7 +4757,7 @@
     "i": "stroke disorder",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"Clarification of why the EU authorization was cancelled and whether the drug is available in the EU\"",
     "x": 0
    },
@@ -4801,7 +4801,7 @@
     "i": "megaloblastic anemia (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 3,
+    "r": 4,
     "rs": "Removed: \"and the EU authorization has been cancelled\"",
     "x": 0
    },

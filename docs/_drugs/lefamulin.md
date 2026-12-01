@@ -56,7 +56,7 @@ but currently **0 clinical trials** and **0 publications** support this directio
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the data compiled for this report. Based on general pharmacological knowledge, lefamulin is a pleuromutilin antibacterial that inhibits bacterial protein synthesis by binding the peptidyl transferase center of the 50S ribosomal subunit. Its efficacy has been established in community-acquired pneumonia, a bacterial infection.
+ChEMBL (EMBL-EBI) records the mechanism of action of lefamulin as: Bacterial 70S ribosome inhibitor ([ChEMBL CHEMBL3545309 (lefamulin acetate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545309), CC BY-SA 3.0; accessed 2026-12-01.) Based on general pharmacological knowledge, lefamulin is a pleuromutilin antibacterial that inhibits bacterial protein synthesis by binding the peptidyl transferase center of the 50S ribosomal subunit. Its efficacy has been established in community-acquired pneumonia, a bacterial infection.
 
 The link to the predicted indication is weak. Leishmania is a eukaryotic protozoan parasite, and there is no established mechanistic basis for a bacterial ribosome inhibitor to act on it. The high score (0.9924) is a computational prediction only, with no supporting laboratory, animal or clinical data. The two diseases are both infections, which may partly explain the model output, but this is not evidence of activity.
 
@@ -121,12 +121,13 @@ The prediction is supported only by the TxGNN model score (Evidence Level L5). T
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "The product's only EU authorization has also been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "given the cancelled EU authorization" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3545309 (lefamulin acetate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545309) |
 
 <!-- review:end log -->
 

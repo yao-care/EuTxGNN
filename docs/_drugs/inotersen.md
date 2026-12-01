@@ -55,7 +55,7 @@ The TxGNN model predicts it may be effective for **acute intermittent porphyria*
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data was not available in the data compiled for this report. Inotersen is an antisense oligonucleotide that targets transthyretin (TTR) messenger RNA, reducing production of the TTR protein. This is the mechanism through which it treats hATTR polyneuropathy.
+ChEMBL (EMBL-EBI) records the mechanism of action of inotersen as: Transthyretin mRNA antisense inhibitor ([ChEMBL CHEMBL4297537 (inotersen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297537), CC BY-SA 3.0; accessed 2026-12-01.) Inotersen is an antisense oligonucleotide that targets transthyretin (TTR) messenger RNA, reducing production of the TTR protein. This is the mechanism through which it treats hATTR polyneuropathy.
 
 The link to acute intermittent porphyria (AIP) is only indirect. Both conditions can cause peripheral neuropathy, and the one retrieved publication is a review of genetic neuromuscular disorders and oligonucleotide-based therapies. Nothing in the data shows that lowering TTR affects heme biosynthesis or porphyria attacks. The very high TxGNN score is a computational output and should not be read as evidence of efficacy.
 
@@ -117,12 +117,13 @@ There are no clinical trials, and the only publication is a general review with 
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "The mechanism is not supported, and the only EU authorization has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Clarification of why the EU authorization was cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | "Detailed mechanism-of-action data was not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL4297537 (inotersen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297537) |
 
 <!-- review:end log -->
 

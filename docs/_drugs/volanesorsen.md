@@ -61,7 +61,7 @@ The TxGNN model predicts it may be effective for **megaloblastic anemia**, but *
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data is not available in the data compiled for this report. Volanesorsen is known to be an antisense oligonucleotide that targets APOC3 mRNA to lower triglycerides. Its efficacy in FCS relates to lipid metabolism.
+ChEMBL (EMBL-EBI) records the mechanism of action of volanesorsen as: Apolipoprotein C-III mRNA 3'UTR antisense inhibitor ([ChEMBL CHEMBL3544989 (volanesorsen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3544989), CC BY-SA 3.0; accessed 2026-12-01.) Volanesorsen is known to be an antisense oligonucleotide that targets APOC3 mRNA to lower triglycerides. Its efficacy in FCS relates to lipid metabolism.
 
 Megaloblastic anemia results from vitamin B12 or folate deficiency, which impairs DNA synthesis in blood-cell precursors. There is no known link between this process and APOC3 inhibition, and the data compiled for this report supports no mechanistic connection.
 
@@ -125,13 +125,14 @@ The prediction rests solely on a model score, with no clinical trials, no litera
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "the EU authorization is cancelled and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "given that the EU authorization is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "and the EU authorization has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3544989 (volanesorsen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3544989) |
 
 <!-- review:end log -->
 

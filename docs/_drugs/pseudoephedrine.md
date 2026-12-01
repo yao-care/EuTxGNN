@@ -59,7 +59,7 @@ The TxGNN model predicts it may be useful for **nasal cavity disease**, but ther
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on general pharmacology, pseudoephedrine is a sympathomimetic that stimulates alpha-adrenergic receptors in the nasal mucosa. This causes vasoconstriction and reduces mucosal swelling, which relieves nasal congestion.
+ChEMBL (EMBL-EBI) records the mechanism of action of pseudoephedrine as: Norepinephrine transporter releasing agent ([ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483), CC BY-SA 3.0; accessed 2026-12-01.) Based on general pharmacology, pseudoephedrine is a sympathomimetic that stimulates alpha-adrenergic receptors in the nasal mucosa. This causes vasoconstriction and reduces mucosal swelling, which relieves nasal congestion.
 
 The original indication (nasal congestion in seasonal allergic rhinitis) and the predicted indication (nasal cavity disease) overlap heavily. Congestion is a common symptom across many nasal conditions. The prediction is therefore better seen as an extension of the existing label than as a truly new use. The 0.9975 score is a computational prediction only and is not itself clinical evidence.
 
@@ -142,12 +142,13 @@ The prediction for nasal cavity disease is mechanistically plausible but largely
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "The EU authorisation is cancelled, and l" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "given the cancelled authorisation" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483) |
 
 <!-- review:end log -->
 

@@ -21,14 +21,14 @@
   "items_current": 1228
  },
  "reviews": {
-  "records": 1007,
-  "pages": 448,
-  "public_pages_with_records": 437,
+  "records": 1016,
+  "pages": 449,
+  "public_pages_with_records": 438,
   "by_action": {
    "annotate": 7,
    "correct": 590,
    "description_level": 1,
-   "mechanism": 407,
+   "mechanism": 416,
    "rereview": 1,
    "rereview_result": 1
   }

@@ -59,7 +59,7 @@ The TxGNN model predicts it may be effective for **myeloid leukemia**, with **17
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data is not available in the data compiled for this report. Panobinostat is, however, a well-known pan-HDAC inhibitor. In myeloid leukemia, especially acute myeloid leukemia (AML), abnormal epigenetic silencing blocks cell differentiation. Oncogenic fusion proteins such as AML1-ETO and PML-RARA recruit HDACs to do this. Inhibiting HDACs can restore histone acetylation, reactivate tumour-suppressor genes, and induce differentiation and cell death.
+ChEMBL (EMBL-EBI) records the mechanism of action of panobinostat as: Histone deacetylase inhibitor ([ChEMBL CHEMBL3545368 (panobinostat lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545368), CC BY-SA 3.0; accessed 2026-12-01.) Panobinostat is, however, a well-known pan-HDAC inhibitor. In myeloid leukemia, especially acute myeloid leukemia (AML), abnormal epigenetic silencing blocks cell differentiation. Oncogenic fusion proteins such as AML1-ETO and PML-RARA recruit HDACs to do this. Inhibiting HDACs can restore histone acetylation, reactivate tumour-suppressor genes, and induce differentiation and cell death.
 
 Multiple myeloma and myeloid leukemia are both haematological malignancies in which epigenetic dysregulation plays a role. Preclinical work supports this link:
 - Panobinostat drives plasmacytoid dendritic cell activation and IFNAR-dependent differentiation in AML models.
@@ -173,12 +173,13 @@ The evidence is L2: several completed Phase 1/2 trials of panobinostat in AML/MD
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "The EU authorisation has been cancelled, so no marketed product is currently available" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "given the cancelled EU authorisation" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-01 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3545368 (panobinostat lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545368) |
 
 <!-- review:end log -->
 
