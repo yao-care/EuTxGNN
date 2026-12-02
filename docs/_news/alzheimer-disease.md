@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Alzheimer's (alzheimer disease) News"
+title: "dementia (alzheimer disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Alzheimer's (alzheimer disease). 72 articles, 16 related drugs."
+description: "Health news about dementia (alzheimer disease). 71 articles, 16 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
-# Alzheimer's (alzheimer disease) News
+# dementia (alzheimer disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Alzheimer's (alzheimer disease)?">
-<strong>Alzheimer's (alzheimer disease)</strong> currently has <strong>72 news articles</strong> and 16 related drugs.
+<p class="key-answer" data-question="What news is there about dementia (alzheimer disease)?">
+<strong>dementia (alzheimer disease)</strong> currently has <strong>71 news articles</strong> and 16 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Alzheimer's” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “dementia” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -44,7 +44,15 @@ This page brings together the latest health news about “Alzheimer's” and lis
 </ul>
 </div>
 
-## Related News (72)
+## Related News (71)
+
+### [This 2p pill could help ward off dementia - The Telegraph](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVklzRlNPX2pjR0FRalB6dklaSVh1R0NMQVV1NjB0X0JjY3Z3WVZFeWlnMjAtWGdRekNWLWNFWnpNazJLN0E3djByS2VXb0Zqek9jUlItY0hnSWdYRnFTSE9xdlFfNml3amFUaE5PYWRmRGZMaThTQ2V6UnhSaDFwdzhwYndURmxoSjdLZFExRDV1OEJEUjU1MG8yWDU5YzhlZ2gwN0FyMlNSQ2lUY3I0LU5tdw?oc=5)
+
+2026-12-01
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVklzRlNPX2pjR0FRalB6dklaSVh1R0NMQVV1NjB0X0JjY3Z3WVZFeWlnMjAtWGdRekNWLWNFWnpNazJLN0E3djByS2VXb0Zqek9jUlItY0hnSWdYRnFTSE9xdlFfNml3amFUaE5PYWRmRGZMaThTQ2V6UnhSaDFwdzhwYndURmxoSjdLZFExRDV1OEJEUjU1MG8yWDU5YzhlZ2gwN0FyMlNSQ2lUY3I0LU5tdw?oc=5)
+
+---
 
 ### [The Alzheimer’s sign that shows up long before memory loss revealed - The Independent](https://news.google.com/rss/articles/CBMingFBVV95cUxQdHFzOGpKWmxoU0dDR2lyQThvTktWY1lBN215S3JGbWF0aWM3dTZhSWk4emNrZ1FmdXZuaEQ5cGFhQndjenRkY2U5WkQ3NEFibUFwREF5YUk0QUV6TzBUX014aW81Ymk0Q2Y4Q2p5ZDVibkM1M2ZmR0FMZ2ZCZTdIa2V6TWt6cGJVc0xPV2wwS1hUaUZvbkhYNWp0TmRxUQ?oc=5)
 
@@ -91,14 +99,6 @@ Source: [Wales Online](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQUFr
 2026-11-27
 
 Source: [The Independent](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRFhjNlpVVHRnR19Kbk5QWU5FdmdRY3A3LWFpbzlTMVpVZllNZmc2UlZ4a3p1RnZtX2JPcGtFWGFmWXBHS3FhRDdWQlJ5OENrNWRPNll0UXA0SnYzdnJLSkJ5eEpaS29fUGlYdHJBd3BtVDFhcFBWOThsZE1oUVh1akNsV0VZZHU5TXVDVHVNOEoyclhPMjFFTm1OZEVQMUU?oc=5)
-
----
-
-### [Missing Maryland man with Alzheimer’s found in Philadelphia playing a piano - The Independent](https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGRwaUJHWjJYVEw4OTBmNjU2N2FqeGpjWVdIaWhqa01ORVdpU3JIZHdCTk9RSldmeG1sUnlBU2w4WkdCTDByNHgwM0VLU0o1bFJXeVp1YXhaRENwS2lVVEY4N0w1d3lRQXlTQUQ3TU1KVnVJWlhYVG94YlVudmtlWmFVSU85S0dxRUo2SHpjSjR2SHhQTUdSckZ1aG1IeV9pWGFrQUl4SVE0TE9MNDZsYXBn?oc=5)
-
-2026-11-27
-
-Source: [The Independent](https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGRwaUJHWjJYVEw4OTBmNjU2N2FqeGpjWVdIaWhqa01ORVdpU3JIZHdCTk9RSldmeG1sUnlBU2w4WkdCTDByNHgwM0VLU0o1bFJXeVp1YXhaRENwS2lVVEY4N0w1d3lRQXlTQUQ3TU1KVnVJWlhYVG94YlVudmtlWmFVSU85S0dxRUo2SHpjSjR2SHhQTUdSckZ1aG1IeV9pWGFrQUl4SVE0TE9MNDZsYXBn?oc=5)
 
 ---
 
@@ -611,14 +611,6 @@ Source: [Liverpool Echo](https://news.google.com/rss/articles/CBMimgFBVV95cUxPd1
 2026-11-03
 
 Source: [HuffPost UK](https://news.google.com/rss/articles/CBMingFBVV95cUxOeFl5a1RzUkFOb2JybGw5M0xaeTdHRElMeklyMVR4bTVmR0hEb2VfWkxhemJVQVRwMGJxb20tSm1fMDgwX2hDTnA4MGh3T2xiUktsUXZCQ19ERTU1X2RfUlpTeU11bFB1MEd1Q2M3NXFYa2ppdU5abENaWFVDRW1mdnQtd3hWVGI0Z0szcWZuWF8zb2w5a0NQNEJxN3RUUQ?oc=5)
-
----
-
-### [The common nut that could protect against Alzheimer’s if eaten daily - The Independent](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNXBtbTc0OE1HOGJjN2k2N1FDeF9aSXBNVEdIWktHX3N1YUp3OFVzdGlUc1d2WHZvcXNyOUFkSGJwT1FPQlZnZUhhcnZjcDh3SzZ3TFdBMVc4NXBvaElPTUhpTVdqUWdjUGVPclpvQ3R5OXJoT0oyQm1leDlQSlVwWUoteTEwcmlUUlJFYjl2WHVXcGl1TC1CeGNCY1VvSkVmaGc?oc=5)
-
-2026-11-02
-
-Source: [The Independent](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNXBtbTc0OE1HOGJjN2k2N1FDeF9aSXBNVEdIWktHX3N1YUp3OFVzdGlUc1d2WHZvcXNyOUFkSGJwT1FPQlZnZUhhcnZjcDh3SzZ3TFdBMVc4NXBvaElPTUhpTVdqUWdjUGVPclpvQ3R5OXJoT0oyQm1leDlQSlVwWUoteTEwcmlUUlJFYjl2WHVXcGl1TC1CeGNCY1VvSkVmaGc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Telmisartan. 9 predicted indications."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # Telmisartan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="What news is there about Telmisartan?">
-<strong>Telmisartan</strong> currently has <strong>239 news articles</strong>, with 9 predicted indications.
+<strong>Telmisartan</strong> currently has <strong>234 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (239)
+## Related News (234)
+
+### [Preeclampsia e hipertensión gestacional: el riesgo para el corazón que puede aparecer años después del parto](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNenZyWVlHSUc1V3JSUUtHTml0Ym1sWjFDR2kxclNGdDZQOWsxNDJyM0NMZ3RyLW1iMmwyTmdQQjRNUVRMUGw3R1FMRDFOY05jMUljel9zbTlSY1A4SlZ5eU54dXpuekIxeXViMFZCbGJIeVR6NEU5dWVqOFFPRkN0YmxlUFJ5YnlSSEM1SWlqRmlFcFo1ZFNrTlk5bWdlRmxCME5RSG9Fbkt3M0NEclVEYVo2NUJvUW1UcWFWNnFrVHhSLUJRNEJFRllHeTgzd1Z6V3locFNhUVdJRllINlNj?oc=5)
+
+2026-12-02 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">ictus</span>
+
+Source: [Infosalus](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNenZyWVlHSUc1V3JSUUtHTml0Ym1sWjFDR2kxclNGdDZQOWsxNDJyM0NMZ3RyLW1iMmwyTmdQQjRNUVRMUGw3R1FMRDFOY05jMUljel9zbTlSY1A4SlZ5eU54dXpuekIxeXViMFZCbGJIeVR6NEU5dWVqOFFPRkN0YmxlUFJ5YnlSSEM1SWlqRmlFcFo1ZFNrTlk5bWdlRmxCME5RSG9Fbkt3M0NEclVEYVo2NUJvUW1UcWFWNnFrVHhSLUJRNEJFRllHeTgzd1Z6V3locFNhUVdJRllINlNj?oc=5)
+
+---
+
+### [Pre-eclampsia in pregnancy doubles risk of later-life heart attack – study - The Guardian](https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlRVcmd6aTUtd2RhMlBCOU5OenRQYnZfM1B4ZThVWks0MjRGd2RTSGl1SzRxdGxDeGw4Q3BFZlpZQXE2Q05FUU1HWUlaTXRWS09QbFFIY3dpWUstb2tiSmVlcnFqUV9tZEdpQ1g0ZWtQVU9kTXZkdlJSYWUxWlhxb3d3X01sSUthRlZST3VRZGZJV1diQnVRQTM3cTRfOFlKTU9YbkRrVklQdDNfZUJrclg2aw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">hypertension</span>
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlRVcmd6aTUtd2RhMlBCOU5OenRQYnZfM1B4ZThVWks0MjRGd2RTSGl1SzRxdGxDeGw4Q3BFZlpZQXE2Q05FUU1HWUlaTXRWS09QbFFIY3dpWUstb2tiSmVlcnFqUV9tZEdpQ1g0ZWtQVU9kTXZkdlJSYWUxWlhxb3d3X01sSUthRlZST3VRZGZJV1diQnVRQTM3cTRfOFlKTU9YbkRrVklQdDNfZUJrclg2aw?oc=5)
+
+---
+
+### [Freddo improvviso, cuore a rischio per infarti e ictus: sintomi, chi è più a rischio e come difendersi - Il Messaggero](https://news.google.com/rss/articles/CBMitwFBVV95cUxQbzVwWmV5TmtCZzB5NmQzc3pPYmtzWlBmSXROV1RFSmZDUWs2aHo1RU1iVmpzT01HTzNkSDNlOUhnQU9MUTlndzR1SEhBdlJVR1ZtMUlRbTlfT0xyX3BXV2RobE1fUkppQXhiRVNVUGhab0JfYlRfQVVIdnFGZjhMWkxJb3U3TU96ZU41TDItNi1WQ1o0eUdwaWJFdHZ0V1Bpa1pOVFhBRTZ4c0hLazdEakV3NWFSaTDSAbQBQVVfeXFMTVZQeF9ZTFg2RWxXVmN2UDB4angwWXNKTnhfN2RDZ3V0RTJjTjJLRE5ELXR6MDIySU9LaDh4T3c0SWY1NWdUQ1F6alNtUXZwZTRmcE1Ka2NNSWptWVZzMTB6RFpTUEhkbDdiYnhvNXVHa2tqaGduaHhnQ2dCVHFZZEFkOEptNEdTMTNLOTFPUk1mVURaTk5PUlp2YXlRV2YtU1owdkhHeFNWUVE2TV9MNjB3WDFz?oc=5)
+
+2026-12-01 <span class="news-indication-tag">ictus</span>
+
+Source: [Il Messaggero](https://news.google.com/rss/articles/CBMitwFBVV95cUxQbzVwWmV5TmtCZzB5NmQzc3pPYmtzWlBmSXROV1RFSmZDUWs2aHo1RU1iVmpzT01HTzNkSDNlOUhnQU9MUTlndzR1SEhBdlJVR1ZtMUlRbTlfT0xyX3BXV2RobE1fUkppQXhiRVNVUGhab0JfYlRfQVVIdnFGZjhMWkxJb3U3TU96ZU41TDItNi1WQ1o0eUdwaWJFdHZ0V1Bpa1pOVFhBRTZ4c0hLazdEakV3NWFSaTDSAbQBQVVfeXFMTVZQeF9ZTFg2RWxXVmN2UDB4angwWXNKTnhfN2RDZ3V0RTJjTjJLRE5ELXR6MDIySU9LaDh4T3c0SWY1NWdUQ1F6alNtUXZwZTRmcE1Ka2NNSWptWVZzMTB6RFpTUEhkbDdiYnhvNXVHa2tqaGduaHhnQ2dCVHFZZEFkOEptNEdTMTNLOTFPUk1mVURaTk5PUlp2YXlRV2YtU1owdkhHeFNWUVE2TV9MNjB3WDFz?oc=5)
+
+---
+
+### [L’incontinenza urinaria, ipertensione, fragilità ossea](https://news.google.com/rss/articles/CBMingFBVV95cUxQb2FRTG9VanZSWDY2czZ5NTY2NnNCeGp6NWJ4VTM5bVBZSHBwY2NRNkFQSllGLXkyWjZRd19IRDV0TTV0bE1NX2EtTW1VYkNkejR3SWZOZzFDakpjTG1TcW9fVDhJd1ZVSER5M0dZV0h6WjczNFNVZFluOTZGVnIxdkU2amJNLV9BYkwwYk1XVkFySW1pWG1lbGRyZ1FHdw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">ipertensione</span>
+
+Source: [Tv2000](https://news.google.com/rss/articles/CBMingFBVV95cUxQb2FRTG9VanZSWDY2czZ5NTY2NnNCeGp6NWJ4VTM5bVBZSHBwY2NRNkFQSllGLXkyWjZRd19IRDV0TTV0bE1NX2EtTW1VYkNkejR3SWZOZzFDakpjTG1TcW9fVDhJd1ZVSER5M0dZV0h6WjczNFNVZFluOTZGVnIxdkU2amJNLV9BYkwwYk1XVkFySW1pWG1lbGRyZ1FHdw?oc=5)
+
+---
+
+### [Typ-2-Diabetes: Intensive Blutdrucksenkung ohne signifikanten kardiovaskulären Zusatznutzen - Biermann Medizin](https://news.google.com/rss/articles/CBMivAFBVV95cUxQajlSMHg5OVVscXI0aWlEQWdoUjVjZXVVQmVDWkRHaHBPYTlsYnRZcXE2SXhWTjdndDVTNXUwRVpIOElwQXZUX1diTGt5ODhFN2VLQWZmbVFZYTNaWlIxYVRRcXd0d21LLUNtRm50alI0S0kyRGJfNEpxRDlpOUhaRWlFM0NrS1ZXNDBpazU3c0c5MXp0Q0E2dFQ5SnNqNzlGUGFRZ2JYQ0hyN2tPQThuUTRfRll5MU9FMEc3Zg?oc=5)
+
+2026-12-01 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">Bluthochdruck</span>
+
+Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMivAFBVV95cUxQajlSMHg5OVVscXI0aWlEQWdoUjVjZXVVQmVDWkRHaHBPYTlsYnRZcXE2SXhWTjdndDVTNXUwRVpIOElwQXZUX1diTGt5ODhFN2VLQWZmbVFZYTNaWlIxYVRRcXd0d21LLUNtRm50alI0S0kyRGJfNEpxRDlpOUhaRWlFM0NrS1ZXNDBpazU3c0c5MXp0Q0E2dFQ5SnNqNzlGUGFRZ2JYQ0hyN2tPQThuUTRfRll5MU9FMEc3Zg?oc=5)
+
+---
 
 ### [Können bestimmte Vitamine vor einem Schlaganfall schützen? - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMivAFBVV95cUxOY0RBZEJHSkNEdHhtekZ2OXpMQnpZdlp2amJQbFJ4NUU0QjBjVnVUVGkzTFNZZ1lPdDRNRmphN0pjcU81QzE5NlpKc3BCZ01QdUd3Y2t5eVVkNTlGcXkxbjRMeVNkVkZfNV91VmlGTHRTc1RVWTJJbVJ2TktHbnRBMXJCdGJBVVV3NG5WcGx4OFVFeDZjdE1ZQXJ3MU9OenVhWGQwWnE2MWk0NENaTXNIbXRjY25CT1VlSkhVeQ?oc=5)
 
@@ -77,7 +117,7 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rS1J0bXlNWlp0Y
 
 ### [The number of cups of tea you should drink each day to boost your heart, bones and brain - The Telegraph](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjBVZTBqSC1VY1JVSlJpT1Jkenk2czdRdmxBMHN1S1kwT0E4Z2JTazRtSEVwWGZlNE9VOWZXR2k2cmcwc08xTzMyUTU2ODdLQ19ac3VYQjlXa2psUTVGSGV3WThBNFJnc1ozUktTcUhGSHNvSi1vQ0dWUVBBVy15b3M1X1hQYWhRbFl1N2lJcHZLWlNiTGJjYkp5RjN1WXRKVS1mOHBGVkg?oc=5)
 
-2026-11-30 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">heart disease</span>
+2026-11-30 <span class="news-indication-tag">stroke</span>
 
 Source: [The Telegraph](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjBVZTBqSC1VY1JVSlJpT1Jkenk2czdRdmxBMHN1S1kwT0E4Z2JTazRtSEVwWGZlNE9VOWZXR2k2cmcwc08xTzMyUTU2ODdLQ19ac3VYQjlXa2psUTVGSGV3WThBNFJnc1ozUktTcUhGSHNvSi1vQ0dWUVBBVy15b3M1X1hQYWhRbFl1N2lJcHZLWlNiTGJjYkp5RjN1WXRKVS1mOHBGVkg?oc=5)
 
@@ -88,6 +128,14 @@ Source: [The Telegraph](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjB
 2026-11-30 <span class="news-indication-tag">Schlaganfall</span>
 
 Source: [Berliner Zeitung](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUzdleGpVNW9qUG1tNlVKWXRyQlhfSVhwZDV1bEhHTHp0YVJvZUlPaVRVX0doemxrNl9nSFl4SFhiUnNvcmljZXNqUzJLc3lpRVVwV0s2Nmd0NzFreXNrWjQwRFBiNEhYZXZKX0U1M2J4VjFoeV9iOEJqbXV6UmlWUEhaRU9DRXlreHZFLWRPS3RrbHZGRmdqOG0tcHpYWUVEb1NJT1c5V01kZHlKQnFR?oc=5)
+
+---
+
+### [Café filtré ou non, la différence pour le cholestérol est bien réelle selon une vaste étude - La Provence](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQXJsMFNRWHJLdk1iNHBiQm1zRjdyOHpGQTlKNURQS2s3U29lTHZUdzdjRzkzSmRWNXZIX3pQUGFqVEI5NFg4ZFB3ZnJnNkNnZjJnckMwbFlhbWd4LU8wT2s4VEJLNXpYMnRQeGYwa21JNFd2THJqcHMzckxKQ2RfTXdCcWhma2VzbDZrMnZaZHBRbkdmcEVoOUk0UENUZ21XNXRtT1k0Y0NCbTZRWGtFOGFDZ1VieFltbVpKNUhKNGhwWFFaUkdETF9UNDhTY0Q3bEthNlVkZ3U4UWtPRXp0ZzlB?oc=5)
+
+2026-11-29 <span class="news-indication-tag">AVC</span>
+
+Source: [La Provence](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQXJsMFNRWHJLdk1iNHBiQm1zRjdyOHpGQTlKNURQS2s3U29lTHZUdzdjRzkzSmRWNXZIX3pQUGFqVEI5NFg4ZFB3ZnJnNkNnZjJnckMwbFlhbWd4LU8wT2s4VEJLNXpYMnRQeGYwa21JNFd2THJqcHMzckxKQ2RfTXdCcWhma2VzbDZrMnZaZHBRbkdmcEVoOUk0UENUZ21XNXRtT1k0Y0NCbTZRWGtFOGFDZ1VieFltbVpKNUhKNGhwWFFaUkdETF9UNDhTY0Q3bEthNlVkZ3U4UWtPRXp0ZzlB?oc=5)
 
 ---
 
@@ -1864,94 +1912,6 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1OeHM
 2026-11-02 <span class="news-indication-tag">cardiopatía</span>
 
 Source: [Univadis](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZmxXdllwSm54V1JBUzBWbS1fNmNfTmlPYkNFcWpxY0tMZUxOZmxYRDlnUzVWVEQ0WndldzlvaHhiMkh3Rm5CLWxfNWIzVFpWOUttLWtVMURiY1dnUE1RdTlvQmp0OWRzTWZaa0xySzFRWVFGRGxKT3NTdTlaUHl5VlFpNG00aXFMSHlYUVF3Z2pmUnJoZVhIemplSW1EVFVpRXBZTUdvZjAzRUo3a2xDYWs0b2tGRWlUa1lHRFlXOUdweTRzQnJLQUYyd1FNWnNvWE1URk80clJPd2R6ZzhfSzdBTQ?oc=5)
-
----
-
-### [Blutdruck im Blick: Welche Werte als gut gelten – und was Sie selbst dafür tun können](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSTBIQ2I1SXM5Z3VTMmhqWDRfSXZDUF9fUkcwZDJlbThoRTBzNmZTRzNDR1o3VjJIc2JYMDBDaGl0ZWh6OUY2N2JVRVVieUYzZTg1VjdVRzRoSHJSVTJRbXVIM2ZDXzE5QW5ReWJ2UTVZam9fVHB6MHdkcUZGeWdsbFVtMWpWVVRNSkJtejd3S0lsaExGZlMxVWNyYUpydVp3d3VqSjZiUnBMOUlUNWJsZmVLaGhONUFEZm9kMHlRTldxWVZWVHlWc2RtVmlWT216Y3lQcEFEQ2tzSHgzekE?oc=5)
-
-2026-11-02 <span class="news-indication-tag">Bluthochdruck</span>
-
-Source: [oekotest.de](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSTBIQ2I1SXM5Z3VTMmhqWDRfSXZDUF9fUkcwZDJlbThoRTBzNmZTRzNDR1o3VjJIc2JYMDBDaGl0ZWh6OUY2N2JVRVVieUYzZTg1VjdVRzRoSHJSVTJRbXVIM2ZDXzE5QW5ReWJ2UTVZam9fVHB6MHdkcUZGeWdsbFVtMWpWVVRNSkJtejd3S0lsaExGZlMxVWNyYUpydVp3d3VqSjZiUnBMOUlUNWJsZmVLaGhONUFEZm9kMHlRTldxWVZWVHlWc2RtVmlWT216Y3lQcEFEQ2tzSHgzekE?oc=5)
-
----
-
-### [Cholestérol, tension, cœur : ces 9 fruits que les cardiologues conseillent de mettre plus souvent au menu - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOandPWEM0R282MV9Pd3NSeGVwZFpiT25nLWpkTjZCQmVseDhkMVU0b1lSWXVrOGI1WHdpS2hKMmdpWVdpUVpzSTlGLXBka3ZiMmhvdnl2endfMDh4Qk9Nc2tmX0VOSUVkUG1mRGV5ZDlOaFJWaE84SGlhNE13SXJuUzJEWF9RV3BEQ0ZRUVdwd1hJcHJPTDFIb2tuSmhJMHN3dk5DaFhUSEhzOGhkaDFVRHUzdE5ZVGQ1bEFDVmNnSXpXWGE3QUp6UUU1dVI2ck40aThtX042aHBzSnd4ZTVTcnRJbzFPZkVycXpuY2kxSlNsSjk0bFRBc3lMLTdLYlhDSEFvZk5VTEs?oc=5)
-
-2026-11-02 <span class="news-indication-tag">hypertension</span>
-
-Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOandPWEM0R282MV9Pd3NSeGVwZFpiT25nLWpkTjZCQmVseDhkMVU0b1lSWXVrOGI1WHdpS2hKMmdpWVdpUVpzSTlGLXBka3ZiMmhvdnl2endfMDh4Qk9Nc2tmX0VOSUVkUG1mRGV5ZDlOaFJWaE84SGlhNE13SXJuUzJEWF9RV3BEQ0ZRUVdwd1hJcHJPTDFIb2tuSmhJMHN3dk5DaFhUSEhzOGhkaDFVRHUzdE5ZVGQ1bEFDVmNnSXpXWGE3QUp6UUU1dVI2ck40aThtX042aHBzSnd4ZTVTcnRJbzFPZkVycXpuY2kxSlNsSjk0bFRBc3lMLTdLYlhDSEFvZk5VTEs?oc=5)
-
----
-
-### [Hypertonie: Wann können Blutdrucksenker im hohen Alter abgesetzt werden?](https://news.google.com/rss/articles/CBMivAFBVV95cUxNVjA1Mm40V3ZtYVRVcmJQVGxRR2RHTjA5Ymt4S1lxTXl6TEVMTnoxLUJvNndhaVRyVmxnQkd3TVVHQ2dvd1dVS2tsU1ItVklPS0ZwS3RtNTVSaGtLdmI1UWJIMVE1SDlEbGl0Ym44RlVQcWhzMWQ4S0wxSTdmS3hPUm9sVjNnQnA4NVI1c1pKMk9nVjRzakFLRi1CTTFyVFlua1JOSEhzYm9IRlN0cXN5RzVFeVBDSnlQVnp5Uw?oc=5)
-
-2026-11-02 <span class="news-indication-tag">Bluthochdruck</span>
-
-Source: [AerzteZeitung.de](https://news.google.com/rss/articles/CBMivAFBVV95cUxNVjA1Mm40V3ZtYVRVcmJQVGxRR2RHTjA5Ymt4S1lxTXl6TEVMTnoxLUJvNndhaVRyVmxnQkd3TVVHQ2dvd1dVS2tsU1ItVklPS0ZwS3RtNTVSaGtLdmI1UWJIMVE1SDlEbGl0Ym44RlVQcWhzMWQ4S0wxSTdmS3hPUm9sVjNnQnA4NVI1c1pKMk9nVjRzakFLRi1CTTFyVFlua1JOSEhzYm9IRlN0cXN5RzVFeVBDSnlQVnp5Uw?oc=5)
-
----
-
-### [I'm a GP – here are three ways to reduce your risk of deadly coronary heart disease - Daily Express](https://news.google.com/rss/articles/CBMimwFBVV95cUxOZTgwMWNxUDZpX2ppM21IY3ZFMDRCQklMRS1DQWZyckVfbktVaV9mY1J6dERSSV92LTJ6aTNfVmxPNExmTGswSmpEWXVoSElQckNUM2hGRkNfMXlTWGF3Q0xlMkZyQ1dUaDVDZm9yZ0lmWnd6YnZCNWtoTDNCUV90ZjEyTGl1LW5LcnRtc2t4azNRTEdRc1BHN1kxTdIBoAFBVV95cUxOYi1zbjJSLTVTMGdGbGhFSnU3ZklzWTVRN0diWEQ0VTIwejNuTXNNQkRPU3EzNXR6eTNRUkRDN090RDl4N1NkcHd1UE8zZGtseEZ6SjhuYU8wVGQ5TnFnb1E2YVBQT2tmcWtfUWpmYktCYWc3ZkcwWmtXdktldzFEcEQ0Y3VYNXBzLWo4dHFubTJ1MGlvdDEyUk1zVGNVT3Rk?oc=5)
-
-2026-11-02 <span class="news-indication-tag">heart disease</span>
-
-Source: [Daily Express](https://news.google.com/rss/articles/CBMimwFBVV95cUxOZTgwMWNxUDZpX2ppM21IY3ZFMDRCQklMRS1DQWZyckVfbktVaV9mY1J6dERSSV92LTJ6aTNfVmxPNExmTGswSmpEWXVoSElQckNUM2hGRkNfMXlTWGF3Q0xlMkZyQ1dUaDVDZm9yZ0lmWnd6YnZCNWtoTDNCUV90ZjEyTGl1LW5LcnRtc2t4azNRTEdRc1BHN1kxTdIBoAFBVV95cUxOYi1zbjJSLTVTMGdGbGhFSnU3ZklzWTVRN0diWEQ0VTIwejNuTXNNQkRPU3EzNXR6eTNRUkRDN090RDl4N1NkcHd1UE8zZGtseEZ6SjhuYU8wVGQ5TnFnb1E2YVBQT2tmcWtfUWpmYktCYWc3ZkcwWmtXdktldzFEcEQ0Y3VYNXBzLWo4dHFubTJ1MGlvdDEyUk1zVGNVT3Rk?oc=5)
-
----
-
-### ['I'm glad my stroke happened, I wouldn't change it'](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsanN4VTFEWlp6UzR1VDdPNmNBcFoxOHJDdFJueWV6WV9rMmE2cVlVbGZOa01pOXgydjY3cUR2QWFTelBFUmRjUkFuMnkxX0YxMW15X0hkR0hEajNTM3c?oc=5)
-
-2026-11-02 <span class="news-indication-tag">stroke</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsanN4VTFEWlp6UzR1VDdPNmNBcFoxOHJDdFJueWV6WV9rMmE2cVlVbGZOa01pOXgydjY3cUR2QWFTelBFUmRjUkFuMnkxX0YxMW15X0hkR0hEajNTM3c?oc=5)
-
----
-
-### [Testosteron bei Postmenopause: Studie zeigt erhöhtes Risiko für Herzinfarkt und Schlaganfall - it boltwise](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMV9LUmh6UlVkRVlITFZMU2NNc0IzZjdkOFpUUEVtVkkwNWFjZnJQOWRZUHZmWjZoaDN0YVZhbEU0Skl5T1RDUF8ySDFVbUpxeHVNTHBXQjhxdWVtdTJSSk5ZQk5QMlV5bGV3UlliMVh3U3dBcDJ4VU81ZWxkdzkwVjd0elYzMUZ5Y1NOQ0FtbnZhLTZvQ3Zxd0wzWE0wNDhUeThtRTE3UU9jZUQ1X1pyQ2RjeGp4UDV1NzNHcnZkSlZXT2c?oc=5)
-
-2026-11-01 <span class="news-indication-tag">Schlaganfall</span>
-
-Source: [it boltwise](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMV9LUmh6UlVkRVlITFZMU2NNc0IzZjdkOFpUUEVtVkkwNWFjZnJQOWRZUHZmWjZoaDN0YVZhbEU0Skl5T1RDUF8ySDFVbUpxeHVNTHBXQjhxdWVtdTJSSk5ZQk5QMlV5bGV3UlliMVh3U3dBcDJ4VU81ZWxkdzkwVjd0elYzMUZ5Y1NOQ0FtbnZhLTZvQ3Zxd0wzWE0wNDhUeThtRTE3UU9jZUQ1X1pyQ2RjeGp4UDV1NzNHcnZkSlZXT2c?oc=5)
-
----
-
-### [Clot removal days after a stroke could help more patients recover, but the procedure is not without risks - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxOX0ZVV3pJZmtxX0pZQWN5dmF3czFpYVNVNFNHdlg5aFFXcjA3cUVYZzU4VnRoSTdDd0thUXpIeFUwSnJOYW9hUnFnbXZNY1phbTRiNmMxN2k5dlJNU1MzbWtFQ0k3LXR1VDZTRHQ3ZzB0N2x1TkdMNGd4T2RTRVdYd0poS1UwcVk?oc=5)
-
-2026-11-01 <span class="news-indication-tag">stroke</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxOX0ZVV3pJZmtxX0pZQWN5dmF3czFpYVNVNFNHdlg5aFFXcjA3cUVYZzU4VnRoSTdDd0thUXpIeFUwSnJOYW9hUnFnbXZNY1phbTRiNmMxN2k5dlJNU1MzbWtFQ0k3LXR1VDZTRHQ3ZzB0N2x1TkdMNGd4T2RTRVdYd0poS1UwcVk?oc=5)
-
----
-
-### [Nueve de cada diez ictus podrían prevenirse controlando los factores de riesgo - Cadena SER](https://news.google.com/rss/articles/CBMizAFBVV95cUxOSW1rQjdDS0hINk4xTWZwZ1NqVEdwdFRwOUJKZnJKRm0xQjdZNHF5QUlmeXlBYnppWlphWV8wQmxqZEtxaXNKWElLSkVwSlJ5ejZVcmM1UFZvTzhQSEVWZ2U2UmxXc0dlcjR3a2t4eHFOeWo4STlJV2RzTEp3eXJlRjNoZTcxTllyQ2RsRXJ0WFdhd1UyWFZWSXQ3WGh4blFVQndHRWVBYkVBWk5sQ1J3b3B2Rkh6ek0xaExxQ3RGNWJWQkV0ZmQ0dld0M2fSAeABQVVfeXFMUGlhLUdUVC0zcC12RXBxUUFyQ0tRbHN2RjV5QThwQ05TUjNOU3QyMjJHQkgtaHhIcE5EMmNQX3A4bnE0cGpQSWlsaWd3N3BldW9DeDlwb0ZxeHpEOUt1R1Zsd2xnWXhVeXliOWJ6d0ZMd3JMN0ItdU4ycGZET0E3aFlSalUyNTlsUFBxdUp6aTFqMTBtVEpwZ3VYRE1LTWxsek51eFhMcU0zV1VuQTVhUnlQSEVGblhpQWJQT2M4Qi1DbDZqbUFTSGs4UHVxYVJEV2xKVF9idFRFREVvQ1JjbEc?oc=5)
-
-2026-11-01 <span class="news-indication-tag">ictus</span>
-
-Source: [Cadena SER](https://news.google.com/rss/articles/CBMizAFBVV95cUxOSW1rQjdDS0hINk4xTWZwZ1NqVEdwdFRwOUJKZnJKRm0xQjdZNHF5QUlmeXlBYnppWlphWV8wQmxqZEtxaXNKWElLSkVwSlJ5ejZVcmM1UFZvTzhQSEVWZ2U2UmxXc0dlcjR3a2t4eHFOeWo4STlJV2RzTEp3eXJlRjNoZTcxTllyQ2RsRXJ0WFdhd1UyWFZWSXQ3WGh4blFVQndHRWVBYkVBWk5sQ1J3b3B2Rkh6ek0xaExxQ3RGNWJWQkV0ZmQ0dld0M2fSAeABQVVfeXFMUGlhLUdUVC0zcC12RXBxUUFyQ0tRbHN2RjV5QThwQ05TUjNOU3QyMjJHQkgtaHhIcE5EMmNQX3A4bnE0cGpQSWlsaWd3N3BldW9DeDlwb0ZxeHpEOUt1R1Zsd2xnWXhVeXliOWJ6d0ZMd3JMN0ItdU4ycGZET0E3aFlSalUyNTlsUFBxdUp6aTFqMTBtVEpwZ3VYRE1LTWxsek51eFhMcU0zV1VuQTVhUnlQSEVGblhpQWJQT2M4Qi1DbDZqbUFTSGs4UHVxYVJEV2xKVF9idFRFREVvQ1JjbEc?oc=5)
-
----
-
-### [Tre pazienti con ictus in contemporanea: il Santa Croce li salva con un grande lavoro di squadra](https://news.google.com/rss/articles/CBMiigJBVV95cUxPODNISUJwNHFFaHdsU2JrYXZ1SGNwNC00MHdQd2lBYUVneEYyeHpVaGlRVlBISThSVmRuellIRmtURFNMa3d4VGE0WExZMUp1dTRLUnlkaXpfOTBSMUJQX0E5RVV0OGxWT2tka1hPNGpsSHA0bFhNTGpVN0FmbDhnQlowSmhybVcwdm1qU0pUa3FtdW5lY20zbmJadnYteFY0cWRtSDRudV9KYjhrZUlraFNrb0hSN0Z5SUFtTGZEVGQ5VmJURE9Vb1g4cXJHekJTUk9qTkFIRDlvMUxjQ05JWVBhQTFlM2NwWS1VNTl3UHo3Wm1NRUdCUFpSQjNUdkNFNnBUZmRWMWgzQdIBigJBVV95cUxPODNISUJwNHFFaHdsU2JrYXZ1SGNwNC00MHdQd2lBYUVneEYyeHpVaGlRVlBISThSVmRuellIRmtURFNMa3d4VGE0WExZMUp1dTRLUnlkaXpfOTBSMUJQX0E5RVV0OGxWT2tka1hPNGpsSHA0bFhNTGpVN0FmbDhnQlowSmhybVcwdm1qU0pUa3FtdW5lY20zbmJadnYteFY0cWRtSDRudV9KYjhrZUlraFNrb0hSN0Z5SUFtTGZEVGQ5VmJURE9Vb1g4cXJHekJTUk9qTkFIRDlvMUxjQ05JWVBhQTFlM2NwWS1VNTl3UHo3Wm1NRUdCUFpSQjNUdkNFNnBUZmRWMWgzQQ?oc=5)
-
-2026-11-01 <span class="news-indication-tag">ictus</span>
-
-Source: [TargatoCN](https://news.google.com/rss/articles/CBMiigJBVV95cUxPODNISUJwNHFFaHdsU2JrYXZ1SGNwNC00MHdQd2lBYUVneEYyeHpVaGlRVlBISThSVmRuellIRmtURFNMa3d4VGE0WExZMUp1dTRLUnlkaXpfOTBSMUJQX0E5RVV0OGxWT2tka1hPNGpsSHA0bFhNTGpVN0FmbDhnQlowSmhybVcwdm1qU0pUa3FtdW5lY20zbmJadnYteFY0cWRtSDRudV9KYjhrZUlraFNrb0hSN0Z5SUFtTGZEVGQ5VmJURE9Vb1g4cXJHekJTUk9qTkFIRDlvMUxjQ05JWVBhQTFlM2NwWS1VNTl3UHo3Wm1NRUdCUFpSQjNUdkNFNnBUZmRWMWgzQdIBigJBVV95cUxPODNISUJwNHFFaHdsU2JrYXZ1SGNwNC00MHdQd2lBYUVneEYyeHpVaGlRVlBISThSVmRuellIRmtURFNMa3d4VGE0WExZMUp1dTRLUnlkaXpfOTBSMUJQX0E5RVV0OGxWT2tka1hPNGpsSHA0bFhNTGpVN0FmbDhnQlowSmhybVcwdm1qU0pUa3FtdW5lY20zbmJadnYteFY0cWRtSDRudV9KYjhrZUlraFNrb0hSN0Z5SUFtTGZEVGQ5VmJURE9Vb1g4cXJHekJTUk9qTkFIRDlvMUxjQ05JWVBhQTFlM2NwWS1VNTl3UHo3Wm1NRUdCUFpSQjNUdkNFNnBUZmRWMWgzQQ?oc=5)
-
----
-
-### [Longevity: Zwei Werte zeigen, wie gut Sie altern – und jeder kann sie selbst messen - Hamburger Abendblatt](https://news.google.com/rss/articles/CBMisAFBVV95cUxQenVaY2VhVlo5TUt3R2V1UlcyeXRza3d6ZVotRUpQazcyTTdXRHhDWkNxMUJ4TVVNRjNEejJISzlfNWVmTnc5eHV6d3cwSXFEQjVPd3pnYlZrVkVWcnplMS1ycE5XdERtbFhEOU9yWVZrVUUzZmg3V0tzUzhaR2Rza0RwaG83RDdQZm9iNjRnWG1uTlZMX0xHTDk1cHNZYmxDUFhRSldKOUpIWTdOYVJrZg?oc=5)
-
-2026-11-01 <span class="news-indication-tag">Bluthochdruck</span>
-
-Source: [Hamburger Abendblatt](https://news.google.com/rss/articles/CBMisAFBVV95cUxQenVaY2VhVlo5TUt3R2V1UlcyeXRza3d6ZVotRUpQazcyTTdXRHhDWkNxMUJ4TVVNRjNEejJISzlfNWVmTnc5eHV6d3cwSXFEQjVPd3pnYlZrVkVWcnplMS1ycE5XdERtbFhEOU9yWVZrVUUzZmg3V0tzUzhaR2Rza0RwaG83RDdQZm9iNjRnWG1uTlZMX0xHTDk1cHNZYmxDUFhRSldKOUpIWTdOYVJrZg?oc=5)
-
----
-
-### [Ictus, troppo sale e ipertensione. Gli italiani non si controllano - L'Eco di Bergamo](https://news.google.com/rss/articles/CBMizAFBVV95cUxQVlFZNVppUWZtT01DWmE5ajN2ZEFoNUxERDNVZXZTQklLTWFtdkhaQXVoWkZIbzVOeTBTVHJoQnJJY3FDeEczQWNDVmZaOXJvcy11RnVPZ2FZZHJ5SU1HSG1XdzJ3eHhiT3NkNkxjYmc1azFaRzBzMDhvTmN0aVJJYWR0dmNGRXgxZHBJa21vakhHZzNoRllnOFdtVWQ4WFEtblhOYUhDcnRrZV82cHRRdGp2Z29PWE1RMElVQ1pEZk5KMTd5ZnJTcllhZFI?oc=5)
-
-2026-11-01 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">ictus</span>
-
-Source: [L'Eco di Bergamo](https://news.google.com/rss/articles/CBMizAFBVV95cUxQVlFZNVppUWZtT01DWmE5ajN2ZEFoNUxERDNVZXZTQklLTWFtdkhaQXVoWkZIbzVOeTBTVHJoQnJJY3FDeEczQWNDVmZaOXJvcy11RnVPZ2FZZHJ5SU1HSG1XdzJ3eHhiT3NkNkxjYmc1azFaRzBzMDhvTmN0aVJJYWR0dmNGRXgxZHBJa21vakhHZzNoRllnOFdtVWQ4WFEtblhOYUhDcnRrZV82cHRRdGp2Z29PWE1RMElVQ1pEZk5KMTd5ZnJTcllhZFI?oc=5)
 
 ---
 

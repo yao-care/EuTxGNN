@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Fentanyl. 2 predicted indications."
 permalink: /news/fentanyl/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # Fentanyl News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="What news is there about Fentanyl?">
-<strong>Fentanyl</strong> currently has <strong>28 news articles</strong>, with 2 predicted indications.
+<strong>Fentanyl</strong> currently has <strong>29 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page combines the AI-predicted indications for Fentanyl with the latest hea
 <p><a href="{{ '/drugs/fentanyl/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (29)
+
+### [Stent plus Vorhofflimmern: Zusätzlicher Thrombozytenhemmer erhöht Blutungsrisiken](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaGVockMyY2FBakI5R0ZlekR3UmtYY2R3c3lXei1Ea21NelNpZUgyUjR2NXdQWVcwVVN5SU0yWjdmLXlWTVY4c0FjbzMyYzJFbVlTejY5dTF3Z3ZHOGtEQ0lKVVh4RjNjeXNWMWtXclZCeE0tSy1saGREcmVQekRHd19DTnBZUU9xRzVpeFhyek4yUnlpck5pLXR6eUFnd1FfeDRieUpITE9Zc2FSVm56S1ZkMmM3YXVfZ3M0NjluNHpoZjQtYmFTMkNJZUZSTXpVZ3M5N2xyblhUWWY3TndGaUFWMzl5Sl9BWFpyS2FnUUc0RWtHaEE?oc=5)
+
+2026-12-01 <span class="news-indication-tag">Vorhofflimmern</span>
+
+Source: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaGVockMyY2FBakI5R0ZlekR3UmtYY2R3c3lXei1Ea21NelNpZUgyUjR2NXdQWVcwVVN5SU0yWjdmLXlWTVY4c0FjbzMyYzJFbVlTejY5dTF3Z3ZHOGtEQ0lKVVh4RjNjeXNWMWtXclZCeE0tSy1saGREcmVQekRHd19DTnBZUU9xRzVpeFhyek4yUnlpck5pLXR6eUFnd1FfeDRieUpITE9Zc2FSVm56S1ZkMmM3YXVfZ3M0NjluNHpoZjQtYmFTMkNJZUZSTXpVZ3M5N2xyblhUWWY3TndGaUFWMzl5Sl9BWFpyS2FnUUc0RWtHaEE?oc=5)
+
+---
 
 ### [Clermont-Ferrand : vaincre la migraine sans médicament - Orange Actualités](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGxfLURUYTVTaXl0UHptcFFoMGNqcGswcTJ3UnhMbm5iYUh1TUNvOERVVE9XcE94V1FsZXBGSHZNTXZocllyeU8zbTNpNU1yZ0E3al9panNaakE3VUdNMHpFR1FYZ0dUcFVlc3M1NXZYS0FlR0F0RGppNW43TFFMdUpjVUhxYWJWc2IwTm5iWDM5anl4WHBiTXZBekJPd3VqdW45NTl5a2dyT3dYWWc?oc=5)
 

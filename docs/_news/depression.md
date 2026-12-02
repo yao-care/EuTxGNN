@@ -3,9 +3,9 @@ layout: default
 title: "depresión (depression) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about depresión (depression). 52 articles, 7 related drugs."
+description: "Health news about depresión (depression). 50 articles, 7 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # depresión (depression) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="What news is there about depresión (depression)?">
-<strong>depresión (depression)</strong> currently has <strong>52 news articles</strong> and 7 related drugs.
+<strong>depresión (depression)</strong> currently has <strong>50 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page brings together the latest health news about “depresión” and list
 </ul>
 </div>
 
-## Related News (52)
+## Related News (50)
 
 ### [Relacionan un fármaco contra el VIH con cambios en la microbiota intestinal y la depresión](https://news.google.com/rss/articles/CBMitAFBVV95cUxOWFNrcXdtYmNJOXIwRmJmNTZpVXBRZDUyTEZiTXpwbU05V0diN2NLcDJJam1rUTl1ZVl2X3VIOVY0dHg5NVVGb1RyMFlKVzNsQ3BkcHFEWjRGVnNfSlBsSWRrRXRPT2dSWjdZb0U5aGd6VEUyeHhWV05pNzJleGRQSGs2a3p3cklSc1VIdTFzRnVDS3QwOEFIRHNwZG1SRm9uS2x2S1h0Y2hLNVFiS2lqUmxoR3Y?oc=5)
 
@@ -435,22 +435,6 @@ Source: [The Conversation](https://news.google.com/rss/articles/CBMirgFBVV95cUxQ
 2026-11-02
 
 Source: [Le Tribunal du Net](https://news.google.com/rss/articles/CBMilgFBVV95cUxPb20xWGU2a00wVklWWmpOcGVCb19ZRnZPQXhmak1qbkV2R0R4Q05sTkVlaTdsbnlyWmxtNWI2OWtOWEFub3hzcG9fTVZVeVlHeTJfTXY4U0cxLWFBNVJhWWRaV2xlYjNaQXFJWWVtVzVON1pmNmRqbjhsQ1hLdFlkWDVEeEFtRUgya0I4d3pGYzRIdlA1b2c?oc=5)
-
----
-
-### [Depression bei Kindern: Was mehr über das spätere Risiko verrät als die Gene - smart up news](https://news.google.com/rss/articles/CBMitAFBVV95cUxQT2FXdmZqNVd1UlFOX1VHOUFUS0dPd25YVk54c2FzdjIxSk14TEVueFFKUmVBX0hZbUh1NTFDVTFZX0ZhZVU5RnhfOWZZdmJEcFpERS1HRU5uQlBHVzd1c1NzazdYS0d4QmtBTlFHYV8tY29DTnZ0ZE5ldFQ2bk5WUVpEUXZoWWVMOFJHWFBDU3pkSFdMUG1EVWMtLXB5N3FXaEVvYzZselRudm5TcVJCb1ptVVI?oc=5)
-
-2026-11-02
-
-Source: [smart up news](https://news.google.com/rss/articles/CBMitAFBVV95cUxQT2FXdmZqNVd1UlFOX1VHOUFUS0dPd25YVk54c2FzdjIxSk14TEVueFFKUmVBX0hZbUh1NTFDVTFZX0ZhZVU5RnhfOWZZdmJEcFpERS1HRU5uQlBHVzd1c1NzazdYS0d4QmtBTlFHYV8tY29DTnZ0ZE5ldFQ2bk5WUVpEUXZoWWVMOFJHWFBDU3pkSFdMUG1EVWMtLXB5N3FXaEVvYzZselRudm5TcVJCb1ptVVI?oc=5)
-
----
-
-### [La depresión eleva un 81% la mortalidad por cualquier causa y un 101% por enfermedad cardiovascular - Redacción médica](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZE9mYlZSbmNMbEVlMVZjY0xYMllWSmtyWGsyVjlXWGZrRzB5S2hOb1ZkTGNrd2gxbTJJMEU3QXlGTHJGVmxGd0J4WnFrLUFrOHVwU2E2bTlmWl9wZlJSMFBMWW5SU0RsZ2VMZmZrc1VQcnRWN1BydTc3T1RRbTZmR0RLbnE5YmtaYUVpMzltbGYxSGpXbUFLbVlOLUlOTnpoRkpVdGJpamllUUdPVUdWOWp6UmRibXpZUnY0SjNYd201X3VtbkthSlVHX1Y3b1MwWWd6b2lnY01HRHh4XzBCRFJWNGphRVZqcW440gHwAUFVX3lxTFBsZi03STVFZ2g3bkZyQ3FMc0ptcGswS1ZFanNiUFBoc19JTFgxakVhS3RCX1luMlBiY0RBa1RILUpmdlpBNHhCR3RnWkRSLTI2LXYzX0FMYjV4aGFCR2dYQmdtRW9kRmVGYzdXTGtpVFlNMDVkRGNmVHpWZXhTc2g0MHF5Z3NpM0RLS2RBSHFZeGtTbllWRHR6VVU5cklFU3ZJdV9rR0x5M0RSVTBvN0FpdVVFdWhkQ3pJdWVjekVwR1E3am5XU0gyVlhKdUwtQk1VSXU1WklBWnhTQnRfSkxIVEY2bTkwQVlZZWJiS3p2QQ?oc=5)
-
-2026-11-01
-
-Source: [Redacción médica](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZE9mYlZSbmNMbEVlMVZjY0xYMllWSmtyWGsyVjlXWGZrRzB5S2hOb1ZkTGNrd2gxbTJJMEU3QXlGTHJGVmxGd0J4WnFrLUFrOHVwU2E2bTlmWl9wZlJSMFBMWW5SU0RsZ2VMZmZrc1VQcnRWN1BydTc3T1RRbTZmR0RLbnE5YmtaYUVpMzltbGYxSGpXbUFLbVlOLUlOTnpoRkpVdGJpamllUUdPVUdWOWp6UmRibXpZUnY0SjNYd201X3VtbkthSlVHX1Y3b1MwWWd6b2lnY01HRHh4XzBCRFJWNGphRVZqcW440gHwAUFVX3lxTFBsZi03STVFZ2g3bkZyQ3FMc0ptcGswS1ZFanNiUFBoc19JTFgxakVhS3RCX1luMlBiY0RBa1RILUpmdlpBNHhCR3RnWkRSLTI2LXYzX0FMYjV4aGFCR2dYQmdtRW9kRmVGYzdXTGtpVFlNMDVkRGNmVHpWZXhTc2g0MHF5Z3NpM0RLS2RBSHFZeGtTbllWRHR6VVU5cklFU3ZJdV9rR0x5M0RSVTBvN0FpdVVFdWhkQ3pJdWVjekVwR1E3am5XU0gyVlhKdUwtQk1VSXU1WklBWnhTQnRfSkxIVEY2bTkwQVlZZWJiS3p2QQ?oc=5)
 
 ---
 

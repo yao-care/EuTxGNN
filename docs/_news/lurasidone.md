@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Lurasidone. 9 predicted indications."
 permalink: /news/lurasidone/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # Lurasidone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="What news is there about Lurasidone?">
-<strong>Lurasidone</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
+<strong>Lurasidone</strong> currently has <strong>38 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,23 @@ This page combines the AI-predicted indications for Lurasidone with the latest h
 <p><a href="{{ '/drugs/lurasidone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (38)
+
+### [Stent plus Vorhofflimmern: Zusätzlicher Thrombozytenhemmer erhöht Blutungsrisiken](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaGVockMyY2FBakI5R0ZlekR3UmtYY2R3c3lXei1Ea21NelNpZUgyUjR2NXdQWVcwVVN5SU0yWjdmLXlWTVY4c0FjbzMyYzJFbVlTejY5dTF3Z3ZHOGtEQ0lKVVh4RjNjeXNWMWtXclZCeE0tSy1saGREcmVQekRHd19DTnBZUU9xRzVpeFhyek4yUnlpck5pLXR6eUFnd1FfeDRieUpITE9Zc2FSVm56S1ZkMmM3YXVfZ3M0NjluNHpoZjQtYmFTMkNJZUZSTXpVZ3M5N2xyblhUWWY3TndGaUFWMzl5Sl9BWFpyS2FnUUc0RWtHaEE?oc=5)
+
+2026-12-01 <span class="news-indication-tag">Vorhofflimmern</span>
+
+Source: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaGVockMyY2FBakI5R0ZlekR3UmtYY2R3c3lXei1Ea21NelNpZUgyUjR2NXdQWVcwVVN5SU0yWjdmLXlWTVY4c0FjbzMyYzJFbVlTejY5dTF3Z3ZHOGtEQ0lKVVh4RjNjeXNWMWtXclZCeE0tSy1saGREcmVQekRHd19DTnBZUU9xRzVpeFhyek4yUnlpck5pLXR6eUFnd1FfeDRieUpITE9Zc2FSVm56S1ZkMmM3YXVfZ3M0NjluNHpoZjQtYmFTMkNJZUZSTXpVZ3M5N2xyblhUWWY3TndGaUFWMzl5Sl9BWFpyS2FnUUc0RWtHaEE?oc=5)
+
+---
+
+### [Sclerosi multipla all'esordio: a Legnago torna a camminare in 13 giorni grazie all'aferesi selettiva](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSWplT3FWcXRKRVNUaEo5WmJYZWpCNUFOZGJHaHc4cnV2YllVcE05OGF4a0NrbVFHSl91OXRRbFotWWtXdzVOYzBFUDNfc1I4bkVVX3ZLM2w5cG0wNjhhQ2pya3JmeWdOdV9WX0U0UHc5VXIzRXpMY0ZvMER5LVE0N1ZVWjY4TU1jUnIyeU5VR3loQkpOTGdLcVNoZzRUT2lxc2txbEEybXl4ZW1TckZLWmp1R0lreE9lcnBwemJOemE0MHJoTV9JZUd4RVJCRmRwTUlhM3J0RVdoVlhDeDVuSV9UQ3E?oc=5)
+
+2026-12-01 <span class="news-indication-tag">sclerosi multipla</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSWplT3FWcXRKRVNUaEo5WmJYZWpCNUFOZGJHaHc4cnV2YllVcE05OGF4a0NrbVFHSl91OXRRbFotWWtXdzVOYzBFUDNfc1I4bkVVX3ZLM2w5cG0wNjhhQ2pya3JmeWdOdV9WX0U0UHc5VXIzRXpMY0ZvMER5LVE0N1ZVWjY4TU1jUnIyeU5VR3loQkpOTGdLcVNoZzRUT2lxc2txbEEybXl4ZW1TckZLWmp1R0lreE9lcnBwemJOemE0MHJoTV9JZUd4RVJCRmRwTUlhM3J0RVdoVlhDeDVuSV9UQ3E?oc=5)
+
+---
 
 ### [Saarländisches Konsortium NIKOS: KI durchsucht Bakteriengene nach MS-Wirkstoffen](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzJsQ21RaXdNQTRqdmFKRTNWWVhIZ3BtTHFvOGo1S0c2N3VJLXRiSnM0ZXV1TnBnUldJSVYtLXlsbEY4RmRKcnNPdGRTektkNHdtMmJVellVR2lkanRaRUdtLXVqNjlsMS1SNFBZN0thRGtIckVaTFV2QVREZ3NsY2JrQlpqMmRROHV3UlpoV3k4ZHpjc3ZIM1pB?oc=5)
 

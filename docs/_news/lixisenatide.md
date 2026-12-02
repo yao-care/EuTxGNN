@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Lixisenatide. 0 predicted indications."
 permalink: /news/lixisenatide/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # Lixisenatide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="What news is there about Lixisenatide?">
-<strong>Lixisenatide</strong> currently has <strong>334 news articles</strong>, with 0 predicted indications.
+<strong>Lixisenatide</strong> currently has <strong>337 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page combines the AI-predicted indications for Lixisenatide with the latest
 <p><a href="{{ '/drugs/lixisenatide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (334)
+## Related News (337)
+
+### [Neue Bildgebung macht Betazellverlust bei Typ-1-Diabetes sichtbar - Biermann Medizin](https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ1p3c3FwNm5iQXUwNVRWTFUzV1d4cm9oakgzVFg4N3MzOUtoZXhFTE52U3dxUHVRMVhvN0tkRWVQVllRMnBUR3lSY056NWpudUFvTi15OWh6YV9vek9VY2pXUXFmbHhSZEFBSXN5cVlSNklNa0FKUHlvWEhBS092Ukg1U1FabGh0Q2tsRWprcThQTVgxVVBTNlh3?oc=5)
+
+2026-12-02 <span class="news-indication-tag">diabetes</span>
+
+Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ1p3c3FwNm5iQXUwNVRWTFUzV1d4cm9oakgzVFg4N3MzOUtoZXhFTE52U3dxUHVRMVhvN0tkRWVQVllRMnBUR3lSY056NWpudUFvTi15OWh6YV9vek9VY2pXUXFmbHhSZEFBSXN5cVlSNklNa0FKUHlvWEhBS092Ukg1U1FabGh0Q2tsRWprcThQTVgxVVBTNlh3?oc=5)
+
+---
+
+### [Alert as diabetes medication used by over 40,000 Brits to be discontinued - The Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ0NGMXRULXJZWHY0QS1pUXpXQmFPQjdUTDA3Rkd1OGx3bFJRWHYxME1YZVpNQzZ0b0Z1TFExN2czcFd4VEE4YXZ2YVp6bzdTYUoxT2VVSWlBM3pGSm1Eblc3elJoV09zLV9RcC1INnpsRzl6cnpJY1hnV3BiZTAtRG1rTThhaEhsd1E?oc=5)
+
+2026-12-01 <span class="news-drug-tag">Insulin Detemir</span> <span class="news-indication-tag">diabetes</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ0NGMXRULXJZWHY0QS1pUXpXQmFPQjdUTDA3Rkd1OGx3bFJRWHYxME1YZVpNQzZ0b0Z1TFExN2czcFd4VEE4YXZ2YVp6bzdTYUoxT2VVSWlBM3pGSm1Eblc3elJoV09zLV9RcC1INnpsRzl6cnpJY1hnV3BiZTAtRG1rTThhaEhsd1E?oc=5)
+
+---
+
+### [EASD 2026 – Neue Daten praxisnah umgesetzt - Medical Tribune](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdm5mUjVwZUdVWXFTa1RsTVB0V3dBYmctdldWelVMRlB5YWJVOVBvU3dRWkdEV2xVZ1A5M1hKakJQNURNbW1jZGRFbE9GU0szV21xZW5hUXItS2dmbEdDT2Nyb0hSN2F5c1VVeDVjOTRwQXNITy1TbU4wVkhPZkpHZXloWU1vWExsTFNhQjVXRzI4UQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">diabetes</span>
+
+Source: [Medical Tribune](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdm5mUjVwZUdVWXFTa1RsTVB0V3dBYmctdldWelVMRlB5YWJVOVBvU3dRWkdEV2xVZ1A5M1hKakJQNURNbW1jZGRFbE9GU0szV21xZW5hUXItS2dmbEdDT2Nyb0hSN2F5c1VVeDVjOTRwQXNITy1TbU4wVkhPZkpHZXloWU1vWExsTFNhQjVXRzI4UQ?oc=5)
+
+---
+
+### [Diabete, come gestirlo in inverno: ecco il decalogo degli esperti - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMilwFBVV95cUxNN3V0Xy04eVM2WUZkTlREOE9QcVdzeUFJc0ZwekZxaVNvbWJQSGdWY19RVWNFaEZGbDhfeDlKOWxDbXBBa1ROb0ZlWHBRZmUyMlVRUU9Ma2FHV2dWcHBlaWtLVk1KSjltNEg3eEhYX3ZxR3B2UHJ1VTZTWGkteG9lQVhwaEVkM3llMjl5RUFEVWlnakIzN193?oc=5)
+
+2026-12-01 <span class="news-indication-tag">diabete</span>
+
+Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMilwFBVV95cUxNN3V0Xy04eVM2WUZkTlREOE9QcVdzeUFJc0ZwekZxaVNvbWJQSGdWY19RVWNFaEZGbDhfeDlKOWxDbXBBa1ROb0ZlWHBRZmUyMlVRUU9Ma2FHV2dWcHBlaWtLVk1KSjltNEg3eEhYX3ZxR3B2UHJ1VTZTWGkteG9lQVhwaEVkM3llMjl5RUFEVWlnakIzN193?oc=5)
+
+---
+
+### [Typ-2-Diabetes: Intensive Blutdrucksenkung ohne signifikanten kardiovaskulären Zusatznutzen - Biermann Medizin](https://news.google.com/rss/articles/CBMivAFBVV95cUxQajlSMHg5OVVscXI0aWlEQWdoUjVjZXVVQmVDWkRHaHBPYTlsYnRZcXE2SXhWTjdndDVTNXUwRVpIOElwQXZUX1diTGt5ODhFN2VLQWZmbVFZYTNaWlIxYVRRcXd0d21LLUNtRm50alI0S0kyRGJfNEpxRDlpOUhaRWlFM0NrS1ZXNDBpazU3c0c5MXp0Q0E2dFQ5SnNqNzlGUGFRZ2JYQ0hyN2tPQThuUTRfRll5MU9FMEc3Zg?oc=5)
+
+2026-12-01 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">Bluthochdruck</span>
+
+Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMivAFBVV95cUxQajlSMHg5OVVscXI0aWlEQWdoUjVjZXVVQmVDWkRHaHBPYTlsYnRZcXE2SXhWTjdndDVTNXUwRVpIOElwQXZUX1diTGt5ODhFN2VLQWZmbVFZYTNaWlIxYVRRcXd0d21LLUNtRm50alI0S0kyRGJfNEpxRDlpOUhaRWlFM0NrS1ZXNDBpazU3c0c5MXp0Q0E2dFQ5SnNqNzlGUGFRZ2JYQ0hyN2tPQThuUTRfRll5MU9FMEc3Zg?oc=5)
+
+---
 
 ### [Typ-2-Diabetes: Auch das Gehör kann betroffen sein](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnFEMjk4MVdrNy1IOGVHXzU2djlTMzlGVlVibnlyaWc1T3ROWC1TT0tCdUU5MDhsaktCYUd3OW9QV3FrdTltZmpiQ2hBU2l1SnR5QTVyMnF4Ui1GbllNTTlpdkcwMWlUWVhHM1VOUmtXdEJkeUlrY1h0UEhlVV9BY0kta1VaYTVJZWtJREd5VnJ6bXl5MGpBWGJkSFU?oc=5)
 
@@ -45,6 +85,14 @@ Source: [TARA24](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnFEMjk4MV
 2026-12-01 <span class="news-indication-tag">diabetes</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1SVFBNmhFbWwyN3k4bkV6RmFUQ0RReFJiM3E0NG1BekVpZGxTa3h2ZFpSdkJzaDJkOVRRY2tTbVgtY0hWck9lejhNX1V3RnpoQ1ZrcF9PNkkxYTdtZlE?oc=5)
+
+---
+
+### [Diabete, problemi cardiaci e salute del cervello: quanto conta per la sopravvivenza a lungo termine dormire bene](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbFExTE9vd0tLZlUtOXZSRGpRai1HS0tlR2kwR1NSelF6UWhVQ1JYRkJEb2RYVWFTS1lFLUVpMHFHcF90dEoweGNsVG04LUMtUDJya0x4SnhZeXY4Z2N6UnBHRDBLNFFpZHBDcEtOUy1tV3JPZ1VOOTJYTTFlMlFFd0xPSWZtMWlBR2V0cXVHQUFrVFhGeXVMSzVLR0pvVXowVXE4S0hkT2FYRTl0dk16dkxfNEd3MFo5M2xVQzROQnlsRDNtejJjdUN2MzdpRVp6UXFYbm1BcTM1ODlzU29kbzl0ZDYxekkzZ1VmV3Z4V2VhTjQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">obesità</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbFExTE9vd0tLZlUtOXZSRGpRai1HS0tlR2kwR1NSelF6UWhVQ1JYRkJEb2RYVWFTS1lFLUVpMHFHcF90dEoweGNsVG04LUMtUDJya0x4SnhZeXY4Z2N6UnBHRDBLNFFpZHBDcEtOUy1tV3JPZ1VOOTJYTTFlMlFFd0xPSWZtMWlBR2V0cXVHQUFrVFhGeXVMSzVLR0pvVXowVXE4S0hkT2FYRTl0dk16dkxfNEd3MFo5M2xVQzROQnlsRDNtejJjdUN2MzdpRVp6UXFYbm1BcTM1ODlzU29kbzl0ZDYxekkzZ1VmV3Z4V2VhTjQ?oc=5)
 
 ---
 
@@ -341,6 +389,14 @@ Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMipAFBVV95cUxO
 2026-11-25 <span class="news-indication-tag">diabetes</span>
 
 Source: [FAZ](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTWp2NFJ1bGhFQlZIOF9ybkF6eFJIbHlfNDZURDRNc1NTam8xSTNiQWExaUt3bjJvUUZHY2ZQaHN6N2tmWld1YXBENEpKVXF1ZEV0RndDMzRpeFB5Wlh1N2hhVjJNQ184TVBqVWZDLVVja2h2U3dzb09qWUhaZnp5X1pHd2loMTQxVXdOLWpuaHVCcHRwREVZZm40UDZXS3BjVE1ZNGt1V3ZkZ1JXa0F0b0dYb0NZb24xWWxfYXR3Y0NqdE5rN19scmxHN29iS2RSR1UxcXlsVQ?oc=5)
+
+---
+
+### [Perché i giovani italiani rischiano di invecchiare prima e peggio dei loro genitori](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMHFrREU4YzY2YnRmRTFDSWFXWGF5dmxnVC1kdVN4bkRoSTgweXkwaUxxblpZVnM4bXE0U0lJRFAxVU9SS0drY04tRTMyZWhIWW9WMFlUZi1HMF9jNGE0X3R0MjVmMHMzZ0RjM1RkNFFtV0VWZWhiWlpDWW51OHRpNTlBNVE4T3c4cXE5UExWNTA?oc=5)
+
+2026-11-25 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">obesità</span>
+
+Source: [Open](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMHFrREU4YzY2YnRmRTFDSWFXWGF5dmxnVC1kdVN4bkRoSTgweXkwaUxxblpZVnM4bXE0U0lJRFAxVU9SS0drY04tRTMyZWhIWW9WMFlUZi1HMF9jNGE0X3R0MjVmMHMzZ0RjM1RkNFFtV0VWZWhiWlpDWW51OHRpNTlBNVE4T3c4cXE5UExWNTA?oc=5)
 
 ---
 
@@ -2669,38 +2725,6 @@ Source: [El Economista](https://news.google.com/rss/articles/CBMitwJBVV95cUxQTjN
 2026-11-02 <span class="news-indication-tag">diabetes</span>
 
 Source: [El Economista](https://news.google.com/rss/articles/CBMitwJBVV95cUxQTjNBMVFyRGN3YmdleWw5NWNCc3AzZGl1MDY0emRub21wbDhIZlphVEpNVUh1cWx5SjNwazJ5aFVXdUNpNjJVdURSR2VnanV1dlM0YUJKV3ZjUXhoc1U3dnRfWHZBM1lLeFRFUExoUWx0dzBQZWRXWmJJSVVLYkJEanB4bUdZLWhMTHpBSzdfWFI1VzBGRXJhTGVldHpBRGtvd2pzOWtXbTBIeUpwU2NtOExDTmU3dHA1UVN3MjhZME9XS2Nfa2ZQY09nZW1Qc3AxeHFpVXBrbXkzeFh2VUlUcDYzeXozTVlMeDE1dTNYdWdqblRJSXYyczJqVXlnRkxkdTlNejB4bFJiNzhlM0dhblhoUlRaOE1jSzIxc2dlN2pBTUppel9udDNNTlhoZHB5RFhIeDVLRQ?oc=5)
-
----
-
-### [Herpes zoster: Später Gruß der Windpocken: 8 Fragen zur Gürtelrose](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd1ROaExGUnhMQTZ4UEplOHhqUVJlelJpWURNTElnMEs1Y1lhd1l5Y2M4aFdsWUlIdUsxdk8weUtCa19hcXVMR3BBT3gzSEdXRDNtY0hWUXZmTFY2dXhrN1drSHQ1dFZiZ3kxNWdwOUVEcGRaUjRnYVpkcWYtbEZTN0VzODhfTWRYRHpaR2ZnYnYzbGY3Q19RaXlnQlFhc1c2SHhRYS1Zbm01WHlnX0c2S3dBQVJIMTdwUzVjNlhTY2N3Zw?oc=5)
-
-2026-11-02 <span class="news-indication-tag">diabetes</span>
-
-Source: [WirtschaftsWoche](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd1ROaExGUnhMQTZ4UEplOHhqUVJlelJpWURNTElnMEs1Y1lhd1l5Y2M4aFdsWUlIdUsxdk8weUtCa19hcXVMR3BBT3gzSEdXRDNtY0hWUXZmTFY2dXhrN1drSHQ1dFZiZ3kxNWdwOUVEcGRaUjRnYVpkcWYtbEZTN0VzODhfTWRYRHpaR2ZnYnYzbGY3Q19RaXlnQlFhc1c2SHhRYS1Zbm01WHlnX0c2S3dBQVJIMTdwUzVjNlhTY2N3Zw?oc=5)
-
----
-
-### [Typ-2-Diabetes: Kombi-Training versetzt viele in Remission – was dahinter steckt - it boltwise](https://news.google.com/rss/articles/CBMirgFBVV95cUxNZnl2STBBazVRU2FlQ2FmSDZYSHU2WGQwdWw3dXJtOU9MLUZLSlVzWnotRWx1N3RYbzZrU1daNXJpOEtNZzJMWXpZcUozdHFHcGdOOHpjMFYxMjY3Y0M5NmZEMFU0SnkzUm5JR3RJaW9MR0pQdE1KZDV3TWZMVVQ1dnNXLV80bnFNMjdRRjB1UG5kRXphWlhaa0toN0swX1Frck94WWVqeGNRS3JKRkE?oc=5)
-
-2026-11-02 <span class="news-indication-tag">diabetes</span>
-
-Source: [it boltwise](https://news.google.com/rss/articles/CBMirgFBVV95cUxNZnl2STBBazVRU2FlQ2FmSDZYSHU2WGQwdWw3dXJtOU9MLUZLSlVzWnotRWx1N3RYbzZrU1daNXJpOEtNZzJMWXpZcUozdHFHcGdOOHpjMFYxMjY3Y0M5NmZEMFU0SnkzUm5JR3RJaW9MR0pQdE1KZDV3TWZMVVQ1dnNXLV80bnFNMjdRRjB1UG5kRXphWlhaa0toN0swX1Frck94WWVqeGNRS3JKRkE?oc=5)
-
----
-
-### [Sed, hambre y cansancio: señales de alerta para detectar la diabetes - La Región](https://news.google.com/rss/articles/CBMikwFBVV95cUxNOWJ6djBvalUweExFZmdnLXVXT0JRSXFZZGROcE1YVlMwem45YmVuQWRRQVJyV0FKVmpabk5IY3lPOXVkZmpRVVJPSzNYSURlNDhrS2dUTlVKS3BaenJZUDdGUlZubzJXVHhJVVZ2M1JpaTdNcHZRT3JZZndxLW1Nd0dFV29ZREY3a1BpQ0kwWDFyUDg?oc=5)
-
-2026-11-02 <span class="news-indication-tag">diabetes</span>
-
-Source: [La Región](https://news.google.com/rss/articles/CBMikwFBVV95cUxNOWJ6djBvalUweExFZmdnLXVXT0JRSXFZZGROcE1YVlMwem45YmVuQWRRQVJyV0FKVmpabk5IY3lPOXVkZmpRVVJPSzNYSURlNDhrS2dUTlVKS3BaenJZUDdGUlZubzJXVHhJVVZ2M1JpaTdNcHZRT3JZZndxLW1Nd0dFV29ZREY3a1BpQ0kwWDFyUDg?oc=5)
-
----
-
-### [Un nuevo aceite enriquecido promete frenar el daño renal en diabéticos: por qué es una buena noticia y por qué no sirve tu aceite del supermercado](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPblBFand6WGQ5SlJaVmxRd2ZwMWFjTGllWWdXaEozdGRRUXE2Mm5TY0I0WGE0TnBXWkRvXzF2WUNNUm5zeFNxSFRnT0wwV0dkNFAyS05ieHg0aC1sMjVLd1RuaVFmaWdoT3dGMkRfQTJVR1o2V0pFVDkyVkstUllBMThhVDMySzh4N3Q0MjUwc0I2U1ktUUpqSnFva2V6M0pxa0xWZE5pVlRraFg2TDFTSmMtdWFOdldOSVBHS2l2M0lvNEZGbnVCbXNIcjVwTmpTV04wQlZnMmhaM0U1NWtVamk3d1Z3SVg1Y2930gHwAUFVX3lxTE9NSm1aMEU1dktYNHZmSkpnRGhPcjZMX1J0bXFwUV9tYVhTcDI0SmFPU0FGbkZkVkdCaVhWazZGSk9iam9iMHN3TTB6eVJjbnJjdm5oMkg5cWpETGdlUThFREFBT0Z6dHdzTV93bkUyOWR4UnhqQm5jYklzT1VqUGhUSG5jY010a1dPZ0ZGUUFDa0VWODBGM0M1U2dhWXpobjdZMVlWMGEzaUhlMFlScDhsNUZBQTZ1M1ZtNHl3c0Fjd0VBUXRQaER2em9KMEdKUVVpd3JjVGFJQ0lQRzF0VEFfWEFHNjREOG1lOG1UY1I5RA?oc=5)
-
-2026-11-01 <span class="news-indication-tag">diabetes</span>
-
-Source: [Xataka](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPblBFand6WGQ5SlJaVmxRd2ZwMWFjTGllWWdXaEozdGRRUXE2Mm5TY0I0WGE0TnBXWkRvXzF2WUNNUm5zeFNxSFRnT0wwV0dkNFAyS05ieHg0aC1sMjVLd1RuaVFmaWdoT3dGMkRfQTJVR1o2V0pFVDkyVkstUllBMThhVDMySzh4N3Q0MjUwc0I2U1ktUUpqSnFva2V6M0pxa0xWZE5pVlRraFg2TDFTSmMtdWFOdldOSVBHS2l2M0lvNEZGbnVCbXNIcjVwTmpTV04wQlZnMmhaM0U1NWtVamk3d1Z3SVg1Y2930gHwAUFVX3lxTE9NSm1aMEU1dktYNHZmSkpnRGhPcjZMX1J0bXFwUV9tYVhTcDI0SmFPU0FGbkZkVkdCaVhWazZGSk9iam9iMHN3TTB6eVJjbnJjdm5oMkg5cWpETGdlUThFREFBT0Z6dHdzTV93bkUyOWR4UnhqQm5jYklzT1VqUGhUSG5jY010a1dPZ0ZGUUFDa0VWODBGM0M1U2dhWXpobjdZMVlWMGEzaUhlMFlScDhsNUZBQTZ1M1ZtNHl3c0Fjd0VBUXRQaER2em9KMEdKUVVpd3JjVGFJQ0lQRzF0VEFfWEFHNjREOG1lOG1UY1I5RA?oc=5)
 
 ---
 

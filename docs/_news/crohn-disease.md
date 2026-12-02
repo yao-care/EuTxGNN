@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about Morbus Crohn (crohn disease). 17 articles, 1 related drugs."
 permalink: /news/crohn-disease/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # Morbus Crohn (crohn disease) News
@@ -31,6 +31,14 @@ This page brings together the latest health news about “Morbus Crohn” and li
 </div>
 
 ## Related News (17)
+
+### [Morbus Crohn: Top-down-Strategie verhindert langfristig Komplikationen](https://news.google.com/rss/articles/CBMivwFBVV95cUxPUmEwdm1neGl3V0t3R1R1LU9XT3VfbTVDZTFqNTQzeEI3bnczam9URXlKX1hMaVJaSWRMZWFSMmJESjlfd3ZSYS1IYzNnamdKeWVxQ3YwWEtNUDgxNVZaNzZJMkFRYTYzMEVhLWo2V0JFNlR6NXQxTkFGZEVJcE5DRDNIZmlxcUJDNkM3bG15dXZpSkZlbWJFM1VvZ0t3LWNkT01zNnFVVnlyOHhaN19sZjdZbXd3RWZBUFhlSDM5WQ?oc=5)
+
+2026-12-01
+
+Source: [mgb-medizin.de](https://news.google.com/rss/articles/CBMivwFBVV95cUxPUmEwdm1neGl3V0t3R1R1LU9XT3VfbTVDZTFqNTQzeEI3bnczam9URXlKX1hMaVJaSWRMZWFSMmJESjlfd3ZSYS1IYzNnamdKeWVxQ3YwWEtNUDgxNVZaNzZJMkFRYTYzMEVhLWo2V0JFNlR6NXQxTkFGZEVJcE5DRDNIZmlxcUJDNkM3bG15dXZpSkZlbWJFM1VvZ0t3LWNkT01zNnFVVnlyOHhaN19sZjdZbXd3RWZBUFhlSDM5WQ?oc=5)
+
+---
 
 ### [Darmgesundheit: Warum bestimmte Lebensmittel schon in der Jugend schädlich sind](https://news.google.com/rss/articles/CBMioAFBVV95cUxQM2tsNFVfN3pkSkhxVjFhQnZfbEZFbF9GRkd2c1dnMnFjdXNXQjBsYTBzODNSaExKZUw4Vi1WQXBDMXNIamplQ2NWcUVEeVIwNjh2NFZEZzVYdUJZc0gyMk1TWVFkbENXbGk1VndMdWplelFqVjhsWWxjVE1JYW9xa1pjVXpVcVJVMDdfQU1XVVQ4SC1vRkxmQ0x5VWh1T3Ju?oc=5)
 
@@ -157,14 +165,6 @@ Source: [Noticias de Navarra](https://news.google.com/rss/articles/CBMiwAFBVV95c
 2026-11-05
 
 Source: [Le Progrès](https://news.google.com/rss/articles/CBMizAFBVV95cUxONG1vTWxvT0ZJUDA5VTk0TVhyZ3pSNWJzUTl4bnMyRGZnMWdEclgyY19ORzNSTFNWYW14eGZKTEMtbi1Ja0doX3hVYkNha0FweWF4dm9ZTFhzTGZqbHpBMGpDY3g1Y2VSWE1jTXF6ZGNMU1FNcWZFX0N2N0FYczFNbzZCd2R4OW04a3BuN0szNDZ0alYtVUM5OEJPOFVQSXFmdkhzWkhzbHdMT3N6Y08yM2Rsbk1aNHVucEhERy1wWFJBZzRGTVlMWTNXckE?oc=5)
-
----
-
-### [CED-Frühtests: Blutprofil erkennt Morbus Crohn mit AUC 0,90 - it boltwise](https://news.google.com/rss/articles/CBMilAFBVV95cUxNeElxN2VaanREN0IzZ2dVOUE3N2JlWGVuMGpjeFIxaUY0anhrSktVcmtDZmVqdEpWU2t2aElMbFh4VjdHdjk3ZkRseWRVdndXLTNDVWlQbkFPM3N6eTZXaUp0dkRMUlkzLTJfck41NFgxSGMtR29tOFRhOUhPUDF4cTljcGJlVUhjbWxOeVp6RWsycFpi?oc=5)
-
-2026-11-01
-
-Source: [it boltwise](https://news.google.com/rss/articles/CBMilAFBVV95cUxNeElxN2VaanREN0IzZ2dVOUE3N2JlWGVuMGpjeFIxaUY0anhrSktVcmtDZmVqdEpWU2t2aElMbFh4VjdHdjk3ZkRseWRVdndXLTNDVWlQbkFPM3N6eTZXaUp0dkRMUlkzLTJfck41NFgxSGMtR29tOFRhOUhPUDF4cTljcGJlVUhjbWxOeVp6RWsycFpi?oc=5)
 
 ---
 

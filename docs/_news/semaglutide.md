@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Semaglutide. 0 predicted indications."
 permalink: /news/semaglutide/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # Semaglutide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="What news is there about Semaglutide?">
-<strong>Semaglutide</strong> currently has <strong>78 news articles</strong>, with 0 predicted indications.
+<strong>Semaglutide</strong> currently has <strong>76 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,13 +29,29 @@ This page combines the AI-predicted indications for Semaglutide with the latest 
 
 </div>
 
-## Related News (78)
+## Related News (76)
+
+### [Un aliment naturel utilisé à la place de l'Ozempic ? "Certains arriveront peut-être à perdre quelques kilos, mais cela risque de stagner par la suite" - La Libre.be](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOU3R1T0VDUkQxY1ZBZ1hGaEJtdTR6UUdqX1V3ck51b0lfZU0xWTdQVDB4WHVzQjl1S0U1eG9vb0FOU0lmM0VZVDl6cXlhTkFqT1c2NW1uSXpKRkROWmZ3M25iRjhfU05wNF9MbVp5eTVUZ2hsMzZmWHRBRlpsVmZacVMzcmt4NXF0Wng5eXMtRE9jZUVoYWhDNXJPNTl6cEV3YjVhMmYyZ1JIUElobHBmbVIxRE1Da1J5ekZ1RkJrOEQ5Ym02ZzBrSHQ3am04b0RUbm9xWlU2aGNrNE41S1FLekpjc1plY0hXemktVUhpdUEtaFVySnlRbjRKcG41WkN2Zk0wYjhqUm53Z2NibVVTTHJRVG9iZ0l6TXlkMzZPbmtwMGtmQ3p5aUZKTFFuVjg4WEZPcjVFWXRmeXlmNW1ka1Q0UQ?oc=5)
+
+2026-12-01 <span class="news-drug-tag">Semaglutide</span> <span class="news-drug-tag">Tirzepatide</span> <span class="news-indication-tag">obésité</span>
+
+Source: [La Libre.be](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOU3R1T0VDUkQxY1ZBZ1hGaEJtdTR6UUdqX1V3ck51b0lfZU0xWTdQVDB4WHVzQjl1S0U1eG9vb0FOU0lmM0VZVDl6cXlhTkFqT1c2NW1uSXpKRkROWmZ3M25iRjhfU05wNF9MbVp5eTVUZ2hsMzZmWHRBRlpsVmZacVMzcmt4NXF0Wng5eXMtRE9jZUVoYWhDNXJPNTl6cEV3YjVhMmYyZ1JIUElobHBmbVIxRE1Da1J5ekZ1RkJrOEQ5Ym02ZzBrSHQ3am04b0RUbm9xWlU2aGNrNE41S1FLekpjc1plY0hXemktVUhpdUEtaFVySnlRbjRKcG41WkN2Zk0wYjhqUm53Z2NibVVTTHJRVG9iZ0l6TXlkMzZPbmtwMGtmQ3p5aUZKTFFuVjg4WEZPcjVFWXRmeXlmNW1ka1Q0UQ?oc=5)
+
+---
 
 ### [Besser als Wegovy: Neuer Wirkstoff gegen Fettleber schlägt Semaglutid - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMipgFBVV95cUxNaGpKb2E4RXVHMDhwTW5Sb3hwYTF2M0kwalBDMGpWSnhvby1vdWN4SFhGYWMwQTRtejljdnpiSVlXbnZybC0wNTZLZXRzcXBoY2U2NHYyenljZHFUU2htcWtZd0haa2lmSmFwYkZMN21sNzdtVVluUUJJRGdZaVNwQkh4YlZSYlpnQ1JXcDVkU0lzaElzUVJxZ1JhV2dNY1UxRzNSSGp3?oc=5)
 
 2026-12-01 <span class="news-drug-tag">Semaglutide</span>
 
 Source: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMipgFBVV95cUxNaGpKb2E4RXVHMDhwTW5Sb3hwYTF2M0kwalBDMGpWSnhvby1vdWN4SFhGYWMwQTRtejljdnpiSVlXbnZybC0wNTZLZXRzcXBoY2U2NHYyenljZHFUU2htcWtZd0haa2lmSmFwYkZMN21sNzdtVVluUUJJRGdZaVNwQkh4YlZSYlpnQ1JXcDVkU0lzaElzUVJxZ1JhV2dNY1UxRzNSSGp3?oc=5)
+
+---
+
+### [Les nouveaux médicaments de l’obésité ciblent désormais les adolescents et les enfants de moins de 12 ans - Le Monde.fr](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOcVpaRUV2bVRtbjNsc1NkWEhVekNraURWOFl0YXN6SldLbzREVW9OX04xM1ctQlhKOUJTR2RQd2RfU1d6TzNsNTQxdklGTTNqLVNJeUM5NzRDWFpJRHpSbTA0U2VWLURFX0Zvd2lBdlBpQ2FsblhYTWVCVGV0cm85VGYyaEFPZG1pY3d2TENuMTl4WWJxaGNHd2gteFdETGc2NGRocXJmekZxbTlpTGYxME4xTzdLamp0SHZoaUNDaGVhaVN3S2xmNWp4V3FRbFlCaDZCWDRFWmxxSEJvX2FCOUpKYTBlQmRvYWE5bGxEbXd0N1JxbG95czYxU3hNNkhpUmlzQW10MTA?oc=5)
+
+2026-11-30 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">obésité</span>
+
+Source: [Le Monde.fr](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOcVpaRUV2bVRtbjNsc1NkWEhVekNraURWOFl0YXN6SldLbzREVW9OX04xM1ctQlhKOUJTR2RQd2RfU1d6TzNsNTQxdklGTTNqLVNJeUM5NzRDWFpJRHpSbTA0U2VWLURFX0Zvd2lBdlBpQ2FsblhYTWVCVGV0cm85VGYyaEFPZG1pY3d2TENuMTl4WWJxaGNHd2gteFdETGc2NGRocXJmekZxbTlpTGYxME4xTzdLamp0SHZoaUNDaGVhaVN3S2xmNWp4V3FRbFlCaDZCWDRFWmxxSEJvX2FCOUpKYTBlQmRvYWE5bGxEbXd0N1JxbG95czYxU3hNNkhpUmlzQW10MTA?oc=5)
 
 ---
 
@@ -620,38 +636,6 @@ Source: [franceinfo](https://news.google.com/rss/articles/CBMisgFBVV95cUxQMWJDeX
 2026-11-02 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">obésité</span>
 
 Source: [Ouest-France](https://news.google.com/rss/articles/CBMihgJBVV95cUxOOTh0UGF5ZEpRbUVaenhMS1RuUDBwY0RuZEhSaVpjOXhDVnRTVVdGbkJ0ZENRN3dtYk80VzRvYjFTT0p0YmRQenBGOEtZVmQ5aHFGWm9zVG1XUktWRHR0dHdMbVBMZlVTS0F2SUdIZHJJcDc0bS1VZ0V2SWkwSEt4RkVnV2RvRFdZMGpsUUgxNG1kcG1YdG5lVi1WcTE5QzhiUm11UGRDN3lxMVpxakp1dGc1VDNsdXBOQXJkVFBJQkNUQlRBLVJ1cjNWSjV4RGN5ZDJEUGEyLS1FMmh1Qno0WnpuVlJWTFByZ25HU3dIMlE0Tk9maHBoVEZVdFF4dFlPZ3lzQmJ3?oc=5)
-
----
-
-### [Santé : le traitement anti-obésité Wegovy arrive en comprimé dans les pharmacies françaises, il ne sera pas remboursé - Sud Ouest](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZzdxQklyaXlRbjRYRUQ3RkNuWmFIS1J5THNxUTJHdHl2aTFtOXhxOGFRcm8xZE1Gd0Y4b2lZUmVOVFJwZWlaSEpLNE9RUWZmN3U0M2dSVk1nNi1xZnk4RldGOUtHbVhITXBjdUtXVkNlS3ptbDNocEFKYnJrUE9IaEVEbW12VXhnRzNLQ2JsZnpVajBYc053aWFkZmtnQ3N2OWFQTGswZ0g1MzZJTmdmX2JtOGlTWmt5NDVQd3l2NTBENzhON0lrRE9QTTBlbGp6bHJxTHBrRjU0MEJzY3FwaUhXdmRWamZiZG9Zejln?oc=5)
-
-2026-11-02 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">obésité</span>
-
-Source: [Sud Ouest](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZzdxQklyaXlRbjRYRUQ3RkNuWmFIS1J5THNxUTJHdHl2aTFtOXhxOGFRcm8xZE1Gd0Y4b2lZUmVOVFJwZWlaSEpLNE9RUWZmN3U0M2dSVk1nNi1xZnk4RldGOUtHbVhITXBjdUtXVkNlS3ptbDNocEFKYnJrUE9IaEVEbW12VXhnRzNLQ2JsZnpVajBYc053aWFkZmtnQ3N2OWFQTGswZ0g1MzZJTmdmX2JtOGlTWmt5NDVQd3l2NTBENzhON0lrRE9QTTBlbGp6bHJxTHBrRjU0MEJzY3FwaUhXdmRWamZiZG9Zejln?oc=5)
-
----
-
-### [Médicament anti-obésité : ce qu'il faut savoir sur le Wegovy en comprimé, disponible en pharmacie dès lundi - TF1 Info](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZW03eUpPdGY0Q1hsSzh4NHkzTnREelVMenN4Wl9xeDNBZFlQcndyQ19IWHlYeXJlVXZia2tubGIxbTJLc19vVkhWTmM5aVU1Nm42N1lCR09GRXRGOE5ndHF0dE5wajdJek9vcUxvTEwweDVNUUt4ZHNNdzBxR0JSSHp4eWlsOGl5djVIT0t2YzRlY25VRXhBTjhVMFBxUzVDRjdIcEF1ZWVtd29GYTVqSFZGdDdSUUZISGxjSnctbHU1bjV4TjE2YU14bGk4R29KU0JjRnVlT08zbnlqajJ3?oc=5)
-
-2026-11-01 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">obésité</span>
-
-Source: [TF1 Info](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZW03eUpPdGY0Q1hsSzh4NHkzTnREelVMenN4Wl9xeDNBZFlQcndyQ19IWHlYeXJlVXZia2tubGIxbTJLc19vVkhWTmM5aVU1Nm42N1lCR09GRXRGOE5ndHF0dE5wajdJek9vcUxvTEwweDVNUUt4ZHNNdzBxR0JSSHp4eWlsOGl5djVIT0t2YzRlY25VRXhBTjhVMFBxUzVDRjdIcEF1ZWVtd29GYTVqSFZGdDdSUUZISGxjSnctbHU1bjV4TjE2YU14bGk4R29KU0JjRnVlT08zbnlqajJ3?oc=5)
-
----
-
-### [Santé. Jusqu'à « 18 mois de délai » pour les médicaments anti-obésité : les consultations prises d’assaut - Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLUtCMlRnZWpGNHJJSHVFbWc5X3ZnNzF2U0R0X2lPOGl3TXR1aWVYOW4xaWN5WW5mTmVaRlpmalh2dXEyUnlDVFEzcjZNSGJ3SzJOa2xwOFRHWmE2YUhVQmVfZlgzTko2MzExemdfTC1xZ2pFN0lUdk9xTTExaTNyelZHMFhzMm03dHlWT2hXbENiS0N0Z1FJdDluUDg0SUd2d0hLQnFFbF9iOUpaS2tMdk4zVFFQdWdHX0xRZlJ2MUR3TkpOVkFSNW5jR2ZLSjJfT3c?oc=5)
-
-2026-11-01 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">obésité</span>
-
-Source: [Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLUtCMlRnZWpGNHJJSHVFbWc5X3ZnNzF2U0R0X2lPOGl3TXR1aWVYOW4xaWN5WW5mTmVaRlpmalh2dXEyUnlDVFEzcjZNSGJ3SzJOa2xwOFRHWmE2YUhVQmVfZlgzTko2MzExemdfTC1xZ2pFN0lUdk9xTTExaTNyelZHMFhzMm03dHlWT2hXbENiS0N0Z1FJdDluUDg0SUd2d0hLQnFFbF9iOUpaS2tMdk4zVFFQdWdHX0xRZlJ2MUR3TkpOVkFSNW5jR2ZLSjJfT3c?oc=5)
-
----
-
-### [Coupe-faim : non remboursable, le Wegovy oral arrive lundi dans les pharmacies et électrise le marché français - Les Echos](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQMHVuOHhHa0xjT0pFczU0X2hPRVZKLTRqOUQ3NEItNEpJak84b3BVSnhuYTJNbnNmN19qckRxR096ZzZSRFphellBV1NpejA5bmNJVUhwMVhVZ01wOWJ4dlFEYXBCdDJCbWpwYndwTi1jNzNvMmRudE53VEhqbW85TVRjSjladEN3bTlIbEttMHozRldJZEpwNzA0UGFiYndRcUthb2V0dTZnamFDWGpiM2FNTU1WR2FUdFBMM2RCbmFqdGFJWm02enlKZ1NfM280VjJYRGZONWJCeWt3Ry0zdVJsQUV1OVFGbnAwc1BCVWZaeWs?oc=5)
-
-2026-11-01 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">obésité</span>
-
-Source: [Les Echos](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQMHVuOHhHa0xjT0pFczU0X2hPRVZKLTRqOUQ3NEItNEpJak84b3BVSnhuYTJNbnNmN19qckRxR096ZzZSRFphellBV1NpejA5bmNJVUhwMVhVZ01wOWJ4dlFEYXBCdDJCbWpwYndwTi1jNzNvMmRudE53VEhqbW85TVRjSjladEN3bTlIbEttMHozRldJZEpwNzA0UGFiYndRcUthb2V0dTZnamFDWGpiM2FNTU1WR2FUdFBMM2RCbmFqdGFJWm02enlKZ1NfM280VjJYRGZONWJCeWt3Ry0zdVJsQUV1OVFGbnAwc1BCVWZaeWs?oc=5)
 
 ---
 

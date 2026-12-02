@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Olanzapine. 2 predicted indications."
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # Olanzapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="What news is there about Olanzapine?">
-<strong>Olanzapine</strong> currently has <strong>67 news articles</strong>, with 2 predicted indications.
+<strong>Olanzapine</strong> currently has <strong>66 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page combines the AI-predicted indications for Olanzapine with the latest h
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (67)
+## Related News (66)
+
+### [Stent plus Vorhofflimmern: Zusätzlicher Thrombozytenhemmer erhöht Blutungsrisiken](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaGVockMyY2FBakI5R0ZlekR3UmtYY2R3c3lXei1Ea21NelNpZUgyUjR2NXdQWVcwVVN5SU0yWjdmLXlWTVY4c0FjbzMyYzJFbVlTejY5dTF3Z3ZHOGtEQ0lKVVh4RjNjeXNWMWtXclZCeE0tSy1saGREcmVQekRHd19DTnBZUU9xRzVpeFhyek4yUnlpck5pLXR6eUFnd1FfeDRieUpITE9Zc2FSVm56S1ZkMmM3YXVfZ3M0NjluNHpoZjQtYmFTMkNJZUZSTXpVZ3M5N2xyblhUWWY3TndGaUFWMzl5Sl9BWFpyS2FnUUc0RWtHaEE?oc=5)
+
+2026-12-01 <span class="news-indication-tag">Vorhofflimmern</span>
+
+Source: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaGVockMyY2FBakI5R0ZlekR3UmtYY2R3c3lXei1Ea21NelNpZUgyUjR2NXdQWVcwVVN5SU0yWjdmLXlWTVY4c0FjbzMyYzJFbVlTejY5dTF3Z3ZHOGtEQ0lKVVh4RjNjeXNWMWtXclZCeE0tSy1saGREcmVQekRHd19DTnBZUU9xRzVpeFhyek4yUnlpck5pLXR6eUFnd1FfeDRieUpITE9Zc2FSVm56S1ZkMmM3YXVfZ3M0NjluNHpoZjQtYmFTMkNJZUZSTXpVZ3M5N2xyblhUWWY3TndGaUFWMzl5Sl9BWFpyS2FnUUc0RWtHaEE?oc=5)
+
+---
 
 ### [Relacionan un fármaco contra el VIH con cambios en la microbiota intestinal y la depresión](https://news.google.com/rss/articles/CBMitAFBVV95cUxOWFNrcXdtYmNJOXIwRmJmNTZpVXBRZDUyTEZiTXpwbU05V0diN2NLcDJJam1rUTl1ZVl2X3VIOVY0dHg5NVVGb1RyMFlKVzNsQ3BkcHFEWjRGVnNfSlBsSWRrRXRPT2dSWjdZb0U5aGd6VEUyeHhWV05pNzJleGRQSGs2a3p3cklSc1VIdTFzRnVDS3QwOEFIRHNwZG1SRm9uS2x2S1h0Y2hLNVFiS2lqUmxoR3Y?oc=5)
 
@@ -54,7 +62,7 @@ Source: [Science Media Centre España](https://news.google.com/rss/articles/CBMi
 
 ### [Multi-ancestry genome-wide association study of adolescent-onset depression](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHdTktd2MxdEdNejdXY1RZSGdjWTNSMzBKYVhKNmxRVGdHM3ltcE1Ba3hUV1Y4RnJQcDNjZ0pyZnFnWkg2dmpKZ3NibVVKNmJyMUlQVi00YU1nbWdWVkFV?oc=5)
 
-2026-11-30 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">depression</span>
+2026-11-30 <span class="news-indication-tag">depression</span> <span class="news-drug-tag">Amlodipine</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHdTktd2MxdEdNejdXY1RZSGdjWTNSMzBKYVhKNmxRVGdHM3ltcE1Ba3hUV1Y4RnJQcDNjZ0pyZnFnWkg2dmpKZ3NibVVKNmJyMUlQVi00YU1nbWdWVkFV?oc=5)
 
@@ -553,22 +561,6 @@ Source: [The Conversation](https://news.google.com/rss/articles/CBMirgFBVV95cUxQ
 2026-11-02 <span class="news-indication-tag">dépression</span>
 
 Source: [Le Tribunal du Net](https://news.google.com/rss/articles/CBMilgFBVV95cUxPb20xWGU2a00wVklWWmpOcGVCb19ZRnZPQXhmak1qbkV2R0R4Q05sTkVlaTdsbnlyWmxtNWI2OWtOWEFub3hzcG9fTVZVeVlHeTJfTXY4U0cxLWFBNVJhWWRaV2xlYjNaQXFJWWVtVzVON1pmNmRqbjhsQ1hLdFlkWDVEeEFtRUgya0I4d3pGYzRIdlA1b2c?oc=5)
-
----
-
-### [Depression bei Kindern: Was mehr über das spätere Risiko verrät als die Gene - smart up news](https://news.google.com/rss/articles/CBMitAFBVV95cUxQT2FXdmZqNVd1UlFOX1VHOUFUS0dPd25YVk54c2FzdjIxSk14TEVueFFKUmVBX0hZbUh1NTFDVTFZX0ZhZVU5RnhfOWZZdmJEcFpERS1HRU5uQlBHVzd1c1NzazdYS0d4QmtBTlFHYV8tY29DTnZ0ZE5ldFQ2bk5WUVpEUXZoWWVMOFJHWFBDU3pkSFdMUG1EVWMtLXB5N3FXaEVvYzZselRudm5TcVJCb1ptVVI?oc=5)
-
-2026-11-02 <span class="news-indication-tag">depression</span>
-
-Source: [smart up news](https://news.google.com/rss/articles/CBMitAFBVV95cUxQT2FXdmZqNVd1UlFOX1VHOUFUS0dPd25YVk54c2FzdjIxSk14TEVueFFKUmVBX0hZbUh1NTFDVTFZX0ZhZVU5RnhfOWZZdmJEcFpERS1HRU5uQlBHVzd1c1NzazdYS0d4QmtBTlFHYV8tY29DTnZ0ZE5ldFQ2bk5WUVpEUXZoWWVMOFJHWFBDU3pkSFdMUG1EVWMtLXB5N3FXaEVvYzZselRudm5TcVJCb1ptVVI?oc=5)
-
----
-
-### [La depresión eleva un 81% la mortalidad por cualquier causa y un 101% por enfermedad cardiovascular - Redacción médica](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZE9mYlZSbmNMbEVlMVZjY0xYMllWSmtyWGsyVjlXWGZrRzB5S2hOb1ZkTGNrd2gxbTJJMEU3QXlGTHJGVmxGd0J4WnFrLUFrOHVwU2E2bTlmWl9wZlJSMFBMWW5SU0RsZ2VMZmZrc1VQcnRWN1BydTc3T1RRbTZmR0RLbnE5YmtaYUVpMzltbGYxSGpXbUFLbVlOLUlOTnpoRkpVdGJpamllUUdPVUdWOWp6UmRibXpZUnY0SjNYd201X3VtbkthSlVHX1Y3b1MwWWd6b2lnY01HRHh4XzBCRFJWNGphRVZqcW440gHwAUFVX3lxTFBsZi03STVFZ2g3bkZyQ3FMc0ptcGswS1ZFanNiUFBoc19JTFgxakVhS3RCX1luMlBiY0RBa1RILUpmdlpBNHhCR3RnWkRSLTI2LXYzX0FMYjV4aGFCR2dYQmdtRW9kRmVGYzdXTGtpVFlNMDVkRGNmVHpWZXhTc2g0MHF5Z3NpM0RLS2RBSHFZeGtTbllWRHR6VVU5cklFU3ZJdV9rR0x5M0RSVTBvN0FpdVVFdWhkQ3pJdWVjekVwR1E3am5XU0gyVlhKdUwtQk1VSXU1WklBWnhTQnRfSkxIVEY2bTkwQVlZZWJiS3p2QQ?oc=5)
-
-2026-11-01 <span class="news-indication-tag">depresión</span>
-
-Source: [Redacción médica](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZE9mYlZSbmNMbEVlMVZjY0xYMllWSmtyWGsyVjlXWGZrRzB5S2hOb1ZkTGNrd2gxbTJJMEU3QXlGTHJGVmxGd0J4WnFrLUFrOHVwU2E2bTlmWl9wZlJSMFBMWW5SU0RsZ2VMZmZrc1VQcnRWN1BydTc3T1RRbTZmR0RLbnE5YmtaYUVpMzltbGYxSGpXbUFLbVlOLUlOTnpoRkpVdGJpamllUUdPVUdWOWp6UmRibXpZUnY0SjNYd201X3VtbkthSlVHX1Y3b1MwWWd6b2lnY01HRHh4XzBCRFJWNGphRVZqcW440gHwAUFVX3lxTFBsZi03STVFZ2g3bkZyQ3FMc0ptcGswS1ZFanNiUFBoc19JTFgxakVhS3RCX1luMlBiY0RBa1RILUpmdlpBNHhCR3RnWkRSLTI2LXYzX0FMYjV4aGFCR2dYQmdtRW9kRmVGYzdXTGtpVFlNMDVkRGNmVHpWZXhTc2g0MHF5Z3NpM0RLS2RBSHFZeGtTbllWRHR6VVU5cklFU3ZJdV9rR0x5M0RSVTBvN0FpdVVFdWhkQ3pJdWVjekVwR1E3am5XU0gyVlhKdUwtQk1VSXU1WklBWnhTQnRfSkxIVEY2bTkwQVlZZWJiS3p2QQ?oc=5)
 
 ---
 

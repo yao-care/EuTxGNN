@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tirzepatide. 0 predicted indications."
 permalink: /news/tirzepatide/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # Tirzepatide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="What news is there about Tirzepatide?">
-<strong>Tirzepatide</strong> currently has <strong>49 news articles</strong>, with 0 predicted indications.
+<strong>Tirzepatide</strong> currently has <strong>50 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page combines the AI-predicted indications for Tirzepatide with the latest 
 <p><a href="{{ '/drugs/tirzepatide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Un aliment naturel utilisé à la place de l'Ozempic ? "Certains arriveront peut-être à perdre quelques kilos, mais cela risque de stagner par la suite" - La Libre.be](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOU3R1T0VDUkQxY1ZBZ1hGaEJtdTR6UUdqX1V3ck51b0lfZU0xWTdQVDB4WHVzQjl1S0U1eG9vb0FOU0lmM0VZVDl6cXlhTkFqT1c2NW1uSXpKRkROWmZ3M25iRjhfU05wNF9MbVp5eTVUZ2hsMzZmWHRBRlpsVmZacVMzcmt4NXF0Wng5eXMtRE9jZUVoYWhDNXJPNTl6cEV3YjVhMmYyZ1JIUElobHBmbVIxRE1Da1J5ekZ1RkJrOEQ5Ym02ZzBrSHQ3am04b0RUbm9xWlU2aGNrNE41S1FLekpjc1plY0hXemktVUhpdUEtaFVySnlRbjRKcG41WkN2Zk0wYjhqUm53Z2NibVVTTHJRVG9iZ0l6TXlkMzZPbmtwMGtmQ3p5aUZKTFFuVjg4WEZPcjVFWXRmeXlmNW1ka1Q0UQ?oc=5)
+
+2026-12-01 <span class="news-drug-tag">Semaglutide</span> <span class="news-drug-tag">Tirzepatide</span> <span class="news-indication-tag">obésité</span>
+
+Source: [La Libre.be](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOU3R1T0VDUkQxY1ZBZ1hGaEJtdTR6UUdqX1V3ck51b0lfZU0xWTdQVDB4WHVzQjl1S0U1eG9vb0FOU0lmM0VZVDl6cXlhTkFqT1c2NW1uSXpKRkROWmZ3M25iRjhfU05wNF9MbVp5eTVUZ2hsMzZmWHRBRlpsVmZacVMzcmt4NXF0Wng5eXMtRE9jZUVoYWhDNXJPNTl6cEV3YjVhMmYyZ1JIUElobHBmbVIxRE1Da1J5ekZ1RkJrOEQ5Ym02ZzBrSHQ3am04b0RUbm9xWlU2aGNrNE41S1FLekpjc1plY0hXemktVUhpdUEtaFVySnlRbjRKcG41WkN2Zk0wYjhqUm53Z2NibVVTTHJRVG9iZ0l6TXlkMzZPbmtwMGtmQ3p5aUZKTFFuVjg4WEZPcjVFWXRmeXlmNW1ka1Q0UQ?oc=5)
+
+---
 
 ### [Composite Scores sind in Spondyloarthritis-Studien besser - Medical Tribune](https://news.google.com/rss/articles/CBMirwFBVV95cUxNODA3amlrY3ZvWkJsVERoVkhSSF9VakRvTWJ4TFhhZGhLUXlMWER1bE95c0RaaWIzbDMzMzJ1NkZIbXZHODR0SGxyeEdUVk1OaVdQdkFyakFWeW9BbWFrMHF1eUdTNGZ6Q0poQXg3LVRkNTZhVWdjdGhOMTZVQnJtNlFteXhwLUNlUGxRbmxiaTlPb3JJTkdrU2NoTm84TEZSSFp6RXJaRVlPR0ctbXE0?oc=5)
 

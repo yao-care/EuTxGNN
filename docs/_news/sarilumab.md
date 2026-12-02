@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Sarilumab. 0 predicted indications."
 permalink: /news/sarilumab/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # Sarilumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="What news is there about Sarilumab?">
-<strong>Sarilumab</strong> currently has <strong>73 news articles</strong>, with 0 predicted indications.
+<strong>Sarilumab</strong> currently has <strong>74 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ This page combines the AI-predicted indications for Sarilumab with the latest he
 <p><a href="{{ '/drugs/sarilumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (73)
+## Related News (74)
+
+### [Morbus Crohn: Top-down-Strategie verhindert langfristig Komplikationen](https://news.google.com/rss/articles/CBMivwFBVV95cUxPUmEwdm1neGl3V0t3R1R1LU9XT3VfbTVDZTFqNTQzeEI3bnczam9URXlKX1hMaVJaSWRMZWFSMmJESjlfd3ZSYS1IYzNnamdKeWVxQ3YwWEtNUDgxNVZaNzZJMkFRYTYzMEVhLWo2V0JFNlR6NXQxTkFGZEVJcE5DRDNIZmlxcUJDNkM3bG15dXZpSkZlbWJFM1VvZ0t3LWNkT01zNnFVVnlyOHhaN19sZjdZbXd3RWZBUFhlSDM5WQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">Morbus Crohn</span>
+
+Source: [mgb-medizin.de](https://news.google.com/rss/articles/CBMivwFBVV95cUxPUmEwdm1neGl3V0t3R1R1LU9XT3VfbTVDZTFqNTQzeEI3bnczam9URXlKX1hMaVJaSWRMZWFSMmJESjlfd3ZSYS1IYzNnamdKeWVxQ3YwWEtNUDgxNVZaNzZJMkFRYTYzMEVhLWo2V0JFNlR6NXQxTkFGZEVJcE5DRDNIZmlxcUJDNkM3bG15dXZpSkZlbWJFM1VvZ0t3LWNkT01zNnFVVnlyOHhaN19sZjdZbXd3RWZBUFhlSDM5WQ?oc=5)
+
+---
 
 ### [Darmgesundheit: Warum bestimmte Lebensmittel schon in der Jugend schädlich sind](https://news.google.com/rss/articles/CBMioAFBVV95cUxQM2tsNFVfN3pkSkhxVjFhQnZfbEZFbF9GRkd2c1dnMnFjdXNXQjBsYTBzODNSaExKZUw4Vi1WQXBDMXNIamplQ2NWcUVEeVIwNjh2NFZEZzVYdUJZc0gyMk1TWVFkbENXbGk1VndMdWplelFqVjhsWWxjVE1JYW9xa1pjVXpVcVJVMDdfQU1XVVQ4SC1vRkxmQ0x5VWh1T3Ju?oc=5)
 
 2026-12-01 <span class="news-indication-tag">Morbus Crohn</span>
 
 Source: [WEB.DE](https://news.google.com/rss/articles/CBMioAFBVV95cUxQM2tsNFVfN3pkSkhxVjFhQnZfbEZFbF9GRkd2c1dnMnFjdXNXQjBsYTBzODNSaExKZUw4Vi1WQXBDMXNIamplQ2NWcUVEeVIwNjh2NFZEZzVYdUJZc0gyMk1TWVFkbENXbGk1VndMdWplelFqVjhsWWxjVE1JYW9xa1pjVXpVcVJVMDdfQU1XVVQ4SC1vRkxmQ0x5VWh1T3Ju?oc=5)
+
+---
+
+### [Asma e Bpco: uno spray a RNA inalatorio prova a spegnere l’infiammazione direttamente nei polmoni](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdGt0emtRMzRWN0FISjU3eC1va01saVpmZnVrVVEtTnhKdUpWVG91RS1YMTlqSklKb1plQ3ZSM3c2N1E1SXpINDh4RGc3N1lRVS1ab1Z4bmRBMEVPME1CS3lRZ1NXbXhqS2pBUzhSamkxcGR1OU1kcnl1UFM3OFhDUDhLdXc2cU5wbHMzSVAydGM5Q1FueWpUWTg1eFVUby10bzJiVHk5N25EUGExdGtMUHN4VERXYzBQS0pjdjNINmV6cWZMUldTX1BGS0RxUm43UUk5d05rSC1UR28xRGJodTF6a2JSakhs?oc=5)
+
+2026-11-30 <span class="news-indication-tag">asma</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdGt0emtRMzRWN0FISjU3eC1va01saVpmZnVrVVEtTnhKdUpWVG91RS1YMTlqSklKb1plQ3ZSM3c2N1E1SXpINDh4RGc3N1lRVS1ab1Z4bmRBMEVPME1CS3lRZ1NXbXhqS2pBUzhSamkxcGR1OU1kcnl1UFM3OFhDUDhLdXc2cU5wbHMzSVAydGM5Q1FueWpUWTg1eFVUby10bzJiVHk5N25EUGExdGtMUHN4VERXYzBQS0pjdjNINmV6cWZMUldTX1BGS0RxUm43UUk5d05rSC1UR28xRGJodTF6a2JSakhs?oc=5)
 
 ---
 
@@ -605,14 +621,6 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcXA4
 2026-11-02 <span class="news-drug-tag">Tofacitinib</span> <span class="news-indication-tag">artritis</span>
 
 Source: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaFk5TGFSVGVWUUNiU1B1SFBoVGw4UkhJbjhNY1hWYnpGQXlETGE2YjlaUnVXUE9QeGgzbmpfODhEbS1PSEYtR0RiWkNqaUpMaEh0aURENDJTZFFwRnFfQnV2ZmZReUoxRWZhOHJ3RUVXN29HbEkwSjBKNmhxNmJCWktMeFBYNF92TGQ4OHIyUmR3bkwxM0JlcjVwcEItd3F2YzBIYnE4MkRtWHMzcmRqYjZGWlprWFkxTVlCRFljb3jSAbsBQVVfeXFMTm5BT3ZtS3lac3pRN0JCRlNzdVA3YlMtSVhqTkZ5clBNSGlTTlZYWkZDblpaRlNiZ2lTeVhlZEZEbkVXUXEzaWlHb0tyZjBVY0llTGxGYXlETWtFaFQ2Mmh6b0lISTFXcXZYSmtlZXVCY3U3TzMtcmRlWjFsUGdfOFZZTVpBQXVOTVpOdzJKRzlVM2s5QXhwU3N6VzhtU2YxSGpVSkFMeDZ1NXlrNzFQMy1TZHl2UkRHN0R6cw?oc=5)
-
----
-
-### [CED-Frühtests: Blutprofil erkennt Morbus Crohn mit AUC 0,90 - it boltwise](https://news.google.com/rss/articles/CBMilAFBVV95cUxNeElxN2VaanREN0IzZ2dVOUE3N2JlWGVuMGpjeFIxaUY0anhrSktVcmtDZmVqdEpWU2t2aElMbFh4VjdHdjk3ZkRseWRVdndXLTNDVWlQbkFPM3N6eTZXaUp0dkRMUlkzLTJfck41NFgxSGMtR29tOFRhOUhPUDF4cTljcGJlVUhjbWxOeVp6RWsycFpi?oc=5)
-
-2026-11-01 <span class="news-indication-tag">Morbus Crohn</span>
-
-Source: [it boltwise](https://news.google.com/rss/articles/CBMilAFBVV95cUxNeElxN2VaanREN0IzZ2dVOUE3N2JlWGVuMGpjeFIxaUY0anhrSktVcmtDZmVqdEpWU2t2aElMbFh4VjdHdjk3ZkRseWRVdndXLTNDVWlQbkFPM3N6eTZXaUp0dkRMUlkzLTJfck41NFgxSGMtR29tOFRhOUhPUDF4cTljcGJlVUhjbWxOeVp6RWsycFpi?oc=5)
 
 ---
 

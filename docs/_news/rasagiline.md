@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Rasagiline. 6 predicted indications."
 permalink: /news/rasagiline/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # Rasagiline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="What news is there about Rasagiline?">
-<strong>Rasagiline</strong> currently has <strong>82 news articles</strong>, with 6 predicted indications.
+<strong>Rasagiline</strong> currently has <strong>81 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page combines the AI-predicted indications for Rasagiline with the latest h
 <p><a href="{{ '/drugs/rasagiline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (82)
+## Related News (81)
+
+### [This 2p pill could help ward off dementia - The Telegraph](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVklzRlNPX2pjR0FRalB6dklaSVh1R0NMQVV1NjB0X0JjY3Z3WVZFeWlnMjAtWGdRekNWLWNFWnpNazJLN0E3djByS2VXb0Zqek9jUlItY0hnSWdYRnFTSE9xdlFfNml3amFUaE5PYWRmRGZMaThTQ2V6UnhSaDFwdzhwYndURmxoSjdLZFExRDV1OEJEUjU1MG8yWDU5YzhlZ2gwN0FyMlNSQ2lUY3I0LU5tdw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">dementia</span>
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVklzRlNPX2pjR0FRalB6dklaSVh1R0NMQVV1NjB0X0JjY3Z3WVZFeWlnMjAtWGdRekNWLWNFWnpNazJLN0E3djByS2VXb0Zqek9jUlItY0hnSWdYRnFTSE9xdlFfNml3amFUaE5PYWRmRGZMaThTQ2V6UnhSaDFwdzhwYndURmxoSjdLZFExRDV1OEJEUjU1MG8yWDU5YzhlZ2gwN0FyMlNSQ2lUY3I0LU5tdw?oc=5)
+
+---
 
 ### [The Alzheimer’s sign that shows up long before memory loss revealed - The Independent](https://news.google.com/rss/articles/CBMingFBVV95cUxQdHFzOGpKWmxoU0dDR2lyQThvTktWY1lBN215S3JGbWF0aWM3dTZhSWk4emNrZ1FmdXZuaEQ5cGFhQndjenRkY2U5WkQ3NEFibUFwREF5YUk0QUV6TzBUX014aW81Ymk0Q2Y4Q2p5ZDVibkM1M2ZmR0FMZ2ZCZTdIa2V6TWt6cGJVc0xPV2wwS1hUaUZvbkhYNWp0TmRxUQ?oc=5)
 
@@ -93,14 +101,6 @@ Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMi_gFBVV95c
 2026-11-27 <span class="news-indication-tag">Alzheimer's</span>
 
 Source: [The Independent](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRFhjNlpVVHRnR19Kbk5QWU5FdmdRY3A3LWFpbzlTMVpVZllNZmc2UlZ4a3p1RnZtX2JPcGtFWGFmWXBHS3FhRDdWQlJ5OENrNWRPNll0UXA0SnYzdnJLSkJ5eEpaS29fUGlYdHJBd3BtVDFhcFBWOThsZE1oUVh1akNsV0VZZHU5TXVDVHVNOEoyclhPMjFFTm1OZEVQMUU?oc=5)
-
----
-
-### [Missing Maryland man with Alzheimer’s found in Philadelphia playing a piano - The Independent](https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGRwaUJHWjJYVEw4OTBmNjU2N2FqeGpjWVdIaWhqa01ORVdpU3JIZHdCTk9RSldmeG1sUnlBU2w4WkdCTDByNHgwM0VLU0o1bFJXeVp1YXhaRENwS2lVVEY4N0w1d3lRQXlTQUQ3TU1KVnVJWlhYVG94YlVudmtlWmFVSU85S0dxRUo2SHpjSjR2SHhQTUdSckZ1aG1IeV9pWGFrQUl4SVE0TE9MNDZsYXBn?oc=5)
-
-2026-11-27 <span class="news-indication-tag">Alzheimer's</span>
-
-Source: [The Independent](https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGRwaUJHWjJYVEw4OTBmNjU2N2FqeGpjWVdIaWhqa01ORVdpU3JIZHdCTk9RSldmeG1sUnlBU2w4WkdCTDByNHgwM0VLU0o1bFJXeVp1YXhaRENwS2lVVEY4N0w1d3lRQXlTQUQ3TU1KVnVJWlhYVG94YlVudmtlWmFVSU85S0dxRUo2SHpjSjR2SHhQTUdSckZ1aG1IeV9pWGFrQUl4SVE0TE9MNDZsYXBn?oc=5)
 
 ---
 
@@ -685,14 +685,6 @@ Source: [HuffPost UK](https://news.google.com/rss/articles/CBMingFBVV95cUxOeFl5a
 2026-11-02 <span class="news-indication-tag">Parkinson's</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxNaGVoUjhMeHlDT1NEOVVfeHFod3VPUjJrOGVfTG1QNkg0bXZLajd3R2VjUHpJVm8xWndFYmg1VjgzTWlGaC0xOHpIQ0VTVm9CNUJiQnBkT3dOZ09ub2hxU0NVWnZFRXo1a0NJa0pVTm55R1c3Wlh2dGtGdzZybF9CY0pVVTlNcWh2VGlkeDNkcjFlT0lmX3c?oc=5)
-
----
-
-### [The common nut that could protect against Alzheimer’s if eaten daily - The Independent](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNXBtbTc0OE1HOGJjN2k2N1FDeF9aSXBNVEdIWktHX3N1YUp3OFVzdGlUc1d2WHZvcXNyOUFkSGJwT1FPQlZnZUhhcnZjcDh3SzZ3TFdBMVc4NXBvaElPTUhpTVdqUWdjUGVPclpvQ3R5OXJoT0oyQm1leDlQSlVwWUoteTEwcmlUUlJFYjl2WHVXcGl1TC1CeGNCY1VvSkVmaGc?oc=5)
-
-2026-11-02 <span class="news-indication-tag">Alzheimer's</span>
-
-Source: [The Independent](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNXBtbTc0OE1HOGJjN2k2N1FDeF9aSXBNVEdIWktHX3N1YUp3OFVzdGlUc1d2WHZvcXNyOUFkSGJwT1FPQlZnZUhhcnZjcDh3SzZ3TFdBMVc4NXBvaElPTUhpTVdqUWdjUGVPclpvQ3R5OXJoT0oyQm1leDlQSlVwWUoteTEwcmlUUlJFYjl2WHVXcGl1TC1CeGNCY1VvSkVmaGc?oc=5)
 
 ---
 
