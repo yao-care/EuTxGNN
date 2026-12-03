@@ -1,0 +1,148 @@
+---
+layout: default
+title: "AIDS (hiv infectious disease) News"
+parent: 📰 Health News
+nav_exclude: true
+description: "Health news about AIDS (hiv infectious disease). 10 articles, 27 related drugs."
+permalink: /news/hiv-infectious-disease/
+last_modified_at: 2026-12-03
+---
+
+# AIDS (hiv infectious disease) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about AIDS (hiv infectious disease)?">
+<strong>AIDS (hiv infectious disease)</strong> currently has <strong>10 news articles</strong> and 27 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “AIDS” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/busulfan/' | relative_url }}">Busulfan</a></li>
+<li><a href="{{ '/drugs/cabazitaxel/' | relative_url }}">Cabazitaxel</a></li>
+<li><a href="{{ '/drugs/darolutamide/' | relative_url }}">Darolutamide</a></li>
+<li><a href="{{ '/drugs/deferasirox/' | relative_url }}">Deferasirox</a></li>
+<li><a href="{{ '/drugs/elbasvir/' | relative_url }}">Elbasvir</a></li>
+<li><a href="{{ '/drugs/eltrombopag/' | relative_url }}">Eltrombopag</a></li>
+<li><a href="{{ '/drugs/entecavir/' | relative_url }}">Entecavir</a></li>
+<li><a href="{{ '/drugs/fulvestrant/' | relative_url }}">Fulvestrant</a></li>
+<li><a href="{{ '/drugs/glecaprevir/' | relative_url }}">Glecaprevir</a></li>
+<li><a href="{{ '/drugs/grazoprevir/' | relative_url }}">Grazoprevir</a></li>
+<li><a href="{{ '/drugs/ledipasvir/' | relative_url }}">Ledipasvir</a></li>
+<li><a href="{{ '/drugs/pibrentasvir/' | relative_url }}">Pibrentasvir</a></li>
+<li><a href="{{ '/drugs/pravastatin/' | relative_url }}">Pravastatin</a></li>
+<li><a href="{{ '/drugs/prucalopride/' | relative_url }}">Prucalopride</a></li>
+<li><a href="{{ '/drugs/remdesivir/' | relative_url }}">Remdesivir</a></li>
+<li><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Rivaroxaban</a></li>
+<li><a href="{{ '/drugs/simvastatin/' | relative_url }}">Simvastatin</a></li>
+<li><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">Sofosbuvir</a></li>
+<li><a href="{{ '/drugs/tezacaftor/' | relative_url }}">Tezacaftor</a></li>
+<li><a href="{{ '/drugs/toremifene/' | relative_url }}">Toremifene</a></li>
+<li><a href="{{ '/drugs/velpatasvir/' | relative_url }}">Velpatasvir</a></li>
+<li><a href="{{ '/drugs/voxilaprevir/' | relative_url }}">Voxilaprevir</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/abacavir/' | relative_url }}">Abacavir</a></li>
+<li><a href="{{ '/drugs/dolutegravir/' | relative_url }}">Dolutegravir</a></li>
+</ul>
+</div>
+
+## Related News (10)
+
+### [HIV/AIDS-Beratung und -Tests](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWFBVERGMVljQno5d2pkempxZ0hybE9wMjFuZmZsa3lVcVJ0YzB4OWJJcHhxSmJHczdrRDktWF9UMEp3bWR0S0pRVUVHRGJja1EzMzRPN2d4OF9CV0ZTSC1wRHVDV0pSNGMycGxUZEo4SGw3OXVNUlotS1hnY3lhdG1qMXNYcC1XLWVRakZNR2hPSk1vcUVlUDM4UzE3eGtEZGhUQnhqdDFLSEh3RmFfemtJRlBTcFo1eTZz?oc=5)
+
+2026-12-02
+
+Source: [maenner.media](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWFBVERGMVljQno5d2pkempxZ0hybE9wMjFuZmZsa3lVcVJ0YzB4OWJJcHhxSmJHczdrRDktWF9UMEp3bWR0S0pRVUVHRGJja1EzMzRPN2d4OF9CV0ZTSC1wRHVDV0pSNGMycGxUZEo4SGw3OXVNUlotS1hnY3lhdG1qMXNYcC1XLWVRakZNR2hPSk1vcUVlUDM4UzE3eGtEZGhUQnhqdDFLSEh3RmFfemtJRlBTcFo1eTZz?oc=5)
+
+---
+
+### [Leichte Sprache: Viele Menschen wissen zu wenig über Geschlechts-Krankheiten](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNTFmQmc4QmJhek1oT0FEa1MzVEtDNzIxS1BBNktySkZ4LTE0T2s5ZkpKSkVRVUQwTGkxZkxjMnA4Ml90SVBVV1UybmwySVhXV2ZTaExCaGt3bVc3RVI0NGlpV1FSdF9heDk5QVNZNXE3a09aQlZ0VzE0OEFqbzJSTG9KVlppNEVkTmJEbXJDYU5paDRQM3k2M1dJS1k2c1Q1eXNnY3BHUXJsSmxUMHc?oc=5)
+
+2026-12-02
+
+Source: [MDR.de](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNTFmQmc4QmJhek1oT0FEa1MzVEtDNzIxS1BBNktySkZ4LTE0T2s5ZkpKSkVRVUQwTGkxZkxjMnA4Ml90SVBVV1UybmwySVhXV2ZTaExCaGt3bVc3RVI0NGlpV1FSdF9heDk5QVNZNXE3a09aQlZ0VzE0OEFqbzJSTG9KVlppNEVkTmJEbXJDYU5paDRQM3k2M1dJS1k2c1Q1eXNnY3BHUXJsSmxUMHc?oc=5)
+
+---
+
+### [Aids und die 80er - Wie lebte mein queerer Onkel Fred? im TV Programm: 02.12. - 16:00 - ARD alpha](https://news.google.com/rss/articles/CBMiswFBVV95cUxPWjNDaFY3R2g5MHlvaGQxOFNOZjE2eHVycFQ0dUNRX1BQMlhueEgwSjl2d1djQmxoUk5waDh5V0NiODJ3ekJUQ1FoakV5QUxVaFdqODcwMDVycGFSWmJJLTZKcTd6eGFod1E1dl91QmN6elllOVRIY2JzWkVMdlBEYWtaa3A1eV93NndxQVlzcWE5TG9Za0hianhhbnJSbHcyeFJ6a19RWldKa3FmdDNjd1pOaw?oc=5)
+
+2026-12-02
+
+Source: [HÖRZU](https://news.google.com/rss/articles/CBMiswFBVV95cUxPWjNDaFY3R2g5MHlvaGQxOFNOZjE2eHVycFQ0dUNRX1BQMlhueEgwSjl2d1djQmxoUk5waDh5V0NiODJ3ekJUQ1FoakV5QUxVaFdqODcwMDVycGFSWmJJLTZKcTd6eGFod1E1dl91QmN6elllOVRIY2JzWkVMdlBEYWtaa3A1eV93NndxQVlzcWE5TG9Za0hianhhbnJSbHcyeFJ6a19RWldKa3FmdDNjd1pOaw?oc=5)
+
+---
+
+### [Infografik: Wie stark kann sich HIV in Europa ausbreiten?](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWEFXS0VZZERHMXVFSmtvcm1QTF81Z2hHcnlmVGZjLVRvOThLdzdpWnAyZG5HNy14VlZ5VE9BWVBmX1ZhNk9YNTc5M29aYlRMM3ZvQjBJZXhvZjhYd2JsY3RuVTJ1OVpaeldZUUkxQnFOTWo3SnpLWkRpdlloN0VzN09GLWdoaFpiajdrWGJqZk5OZ3BMNkRvV1laelM?oc=5)
+
+2026-12-02
+
+Source: [Statista](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWEFXS0VZZERHMXVFSmtvcm1QTF81Z2hHcnlmVGZjLVRvOThLdzdpWnAyZG5HNy14VlZ5VE9BWVBmX1ZhNk9YNTc5M29aYlRMM3ZvQjBJZXhvZjhYd2JsY3RuVTJ1OVpaeldZUUkxQnFOTWo3SnpLWkRpdlloN0VzN09GLWdoaFpiajdrWGJqZk5OZ3BMNkRvV1laelM?oc=5)
+
+---
+
+### [Stiftung Weltbevölkerung warnt vor Rückschritten im Kampf gegen Aids - Evangelische Zeitung](https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0hCQ3ozbXY5SWh0dFVIWW5kd2tEWktEa05kZmJQM19oV1NqZlN2VzFvcy03WEg2SWlSbDdZMHBRbEJlQV9US1RYUVh5MGhpaldhbTZDZGpWREJmMkF3cFVDOGRUb1k3WjRlLVhYYTlMNy1oaG41YlNTaU1zMDF6U3JwTlpXX2xOVjRBbnl3X0dFQWlvRUZlYmk0bHItMUxlRUhyajZn?oc=5)
+
+2026-12-01
+
+Source: [Evangelische Zeitung](https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0hCQ3ozbXY5SWh0dFVIWW5kd2tEWktEa05kZmJQM19oV1NqZlN2VzFvcy03WEg2SWlSbDdZMHBRbEJlQV9US1RYUVh5MGhpaldhbTZDZGpWREJmMkF3cFVDOGRUb1k3WjRlLVhYYTlMNy1oaG41YlNTaU1zMDF6U3JwTlpXX2xOVjRBbnl3X0dFQWlvRUZlYmk0bHItMUxlRUhyajZn?oc=5)
+
+---
+
+### [Meadowhall in Sheffield is illuminated for World Aids Day](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VSVNMZ1NoWUxWRDFlUTVWblRiUE9RX2IyaUdZMkZtWEF4eW5XWmpOR3BWblpOMWF0amgxNW5pR0tNRTJneEdMV0o5N1JKR0h6V3lmNm1wcV9RcnQ4MkE?oc=5)
+
+2026-12-01
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VSVNMZ1NoWUxWRDFlUTVWblRiUE9RX2IyaUdZMkZtWEF4eW5XWmpOR3BWblpOMWF0amgxNW5pR0tNRTJneEdMV0o5N1JKR0h6V3lmNm1wcV9RcnQ4MkE?oc=5)
+
+---
+
+### [Antikörpertherapie macht Hoffnung auf HIV-Heilung](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMXZJVmZ6a0VHNkdKRjBjVlh5Q3ZrYjc4ZktoZG5VR3J1NUVxelZ0aE1lQ0cwaWtwMUVVXy1CRmVIUzZHRDlYblU3Z2RhamNXY3Q2Ym5ZTFotMkswZFJySHRSbl9PcWk0RlRKeXRmUTZ3Q3luTFBkY25qSHlCV3VBU3VsUnRYUQ?oc=5)
+
+2026-12-01
+
+Source: [Steady](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMXZJVmZ6a0VHNkdKRjBjVlh5Q3ZrYjc4ZktoZG5VR3J1NUVxelZ0aE1lQ0cwaWtwMUVVXy1CRmVIUzZHRDlYblU3Z2RhamNXY3Q2Ym5ZTFotMkswZFJySHRSbl9PcWk0RlRKeXRmUTZ3Q3luTFBkY25qSHlCV3VBU3VsUnRYUQ?oc=5)
+
+---
+
+### [Diagnosi in (forte) ritardo e adolescenti fuori dalla rete di prevenzione. Perché Roma è maglia nera per Hiv e Aids](https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUNjWVRTQ1oyZlI1YXZuTU1Da2RXNXliaHZzX3ZKVjFmYWxpbWU4RFZ4clhsbTJZbFk1cTlxNS1YTXZFVnpkSGQyTDdTdjZMV3R1U0JoWC1yYUFwS1pnclRFYzM1dmEtNENEVGxFYzFDckNqMHJ6a1VpLW0yLWoxYzBDQ1U?oc=5)
+
+2026-11-30
+
+Source: [RomaToday](https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUNjWVRTQ1oyZlI1YXZuTU1Da2RXNXliaHZzX3ZKVjFmYWxpbWU4RFZ4clhsbTJZbFk1cTlxNS1YTXZFVnpkSGQyTDdTdjZMV3R1U0JoWC1yYUFwS1pnclRFYzM1dmEtNENEVGxFYzFDckNqMHJ6a1VpLW0yLWoxYzBDQ1U?oc=5)
+
+---
+
+### [Studie: Fortschritte bei HIV-Prävention in deutscher queerer Community – aber nicht für alle](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSVUd4eUotOGdxOU1yVkhSWHI3NDVNdlBfaDV6d0RXUzVQR3cyQzFjS3VLLTdSVUNsWnlWRUZ6RG9iYUFtQ3NPR2lsWjRmU2pTTDlSVllSZHVwWjFu?oc=5)
+
+2026-11-27
+
+Source: [Queer.de](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSVUd4eUotOGdxOU1yVkhSWHI3NDVNdlBfaDV6d0RXUzVQR3cyQzFjS3VLLTdSVUNsWnlWRUZ6RG9iYUFtQ3NPR2lsWjRmU2pTTDlSVllSZHVwWjFu?oc=5)
+
+---
+
+### [Würzburg: Rote Schleife und Aktionen zum Welt-Aids-Tag](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU2JiOWpUX1E2S0c0Z21uY1N2QllMYktnX1ZUQ056Y0pLN1FUQjlyM3BvRjRsc2ZpSGcyMWpUdzN1UGV2aUVINHZadWh2WUdsUXlqVEZfbTV5dWZjZTkwLTBEbGNEcDdMSjFZaHcxQWpCTVhwZXBubnNvZlBQeUNZSjdwbTk5OFNOU0pHS3JuTHZJYUczbmRJX01McDYweE1NcnZ6SGZUZU5vbGFkMmJDTk1HUQ?oc=5)
+
+2026-11-26
+
+Source: [Main-Post](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU2JiOWpUX1E2S0c0Z21uY1N2QllMYktnX1ZUQ056Y0pLN1FUQjlyM3BvRjRsc2ZpSGcyMWpUdzN1UGV2aUVINHZadWh2WUdsUXlqVEZfbTV5dWZjZTkwLTBEbGNEcDdMSjFZaHcxQWpCTVhwZXBubnNvZlBQeUNZSjdwbTk5OFNOU0pHS3JuTHZJYUczbmRJX01McDYweE1NcnZ6SGZUZU5vbGFkMmJDTk1HUQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

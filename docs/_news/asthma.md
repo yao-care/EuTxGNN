@@ -3,9 +3,9 @@ layout: default
 title: "asma (asthma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about asma (asthma). 5 articles, 47 related drugs."
+description: "Health news about asma (asthma). 5 articles, 3 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
 # asma (asthma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="What news is there about asma (asthma)?">
-<strong>asma (asthma)</strong> currently has <strong>5 news articles</strong> and 47 related drugs.
+<strong>asma (asthma)</strong> currently has <strong>5 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -23,44 +23,12 @@ This page brings together the latest health news about “asma” and lists the 
 </div>
 
 <div class="related-drugs-card">
-<strong>Related drug reports</strong>
-<p>The predicted indications of the following drugs may be related to this disease:</p>
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
 <ul>
-<li><a href="{{ '/drugs/aztreonam/' | relative_url }}">Aztreonam</a></li>
-<li><a href="{{ '/drugs/baricitinib/' | relative_url }}">Baricitinib</a></li>
-<li><a href="{{ '/drugs/basiliximab/' | relative_url }}">Basiliximab</a></li>
-<li><a href="{{ '/drugs/belatacept/' | relative_url }}">Belatacept</a></li>
-<li><a href="{{ '/drugs/budesonide/' | relative_url }}">Budesonide</a></li>
-<li><a href="{{ '/drugs/carfilzomib/' | relative_url }}">Carfilzomib</a></li>
-<li><a href="{{ '/drugs/ceftolozane/' | relative_url }}">Ceftolozane</a></li>
-<li><a href="{{ '/drugs/cetuximab/' | relative_url }}">Cetuximab</a></li>
-<li><a href="{{ '/drugs/daratumumab/' | relative_url }}">Daratumumab</a></li>
-<li><a href="{{ '/drugs/drospirenone/' | relative_url }}">Drospirenone</a></li>
-<li><a href="{{ '/drugs/elotuzumab/' | relative_url }}">Elotuzumab</a></li>
-<li><a href="{{ '/drugs/epinephrine/' | relative_url }}">Epinephrine</a></li>
-<li><a href="{{ '/drugs/faricimab/' | relative_url }}">Faricimab</a></li>
-<li><a href="{{ '/drugs/indacaterol/' | relative_url }}">Indacaterol Maleate</a></li>
-<li><a href="{{ '/drugs/inebilizumab/' | relative_url }}">Inebilizumab</a></li>
-<li><a href="{{ '/drugs/isatuximab/' | relative_url }}">Isatuximab</a></li>
-<li><a href="{{ '/drugs/ketoconazole/' | relative_url }}">Ketoconazole</a></li>
-<li><a href="{{ '/drugs/lefamulin/' | relative_url }}">Lefamulin Acetate</a></li>
-<li><a href="{{ '/drugs/leflunomide/' | relative_url }}">Leflunomide</a></li>
-<li><a href="{{ '/drugs/methylnaltrexone/' | relative_url }}">Methylnaltrexone Bromide</a></li>
-<li><a href="{{ '/drugs/micafungin/' | relative_url }}">Micafungin</a></li>
-<li><a href="{{ '/drugs/norethisterone/' | relative_url }}">Norethisterone</a></li>
+<li><a href="{{ '/drugs/formoterol/' | relative_url }}">Formoterol</a></li>
+<li><a href="{{ '/drugs/mometasone/' | relative_url }}">Mometasone</a></li>
 <li><a href="{{ '/drugs/omalizumab/' | relative_url }}">Omalizumab</a></li>
-<li><a href="{{ '/drugs/plerixafor/' | relative_url }}">Plerixafor</a></li>
-<li><a href="{{ '/drugs/pomalidomide/' | relative_url }}">Pomalidomide</a></li>
-<li><a href="{{ '/drugs/prilocaine/' | relative_url }}">Prilocaine</a></li>
-<li><a href="{{ '/drugs/regadenoson/' | relative_url }}">Regadenoson</a></li>
-<li><a href="{{ '/drugs/risdiplam/' | relative_url }}">Risdiplam</a></li>
-<li><a href="{{ '/drugs/sarilumab/' | relative_url }}">Sarilumab</a></li>
-<li><a href="{{ '/drugs/tagraxofusp/' | relative_url }}">Tagraxofusp</a></li>
-<li><a href="{{ '/drugs/tazobactam/' | relative_url }}">Tazobactam</a></li>
-<li><a href="{{ '/drugs/thalidomide/' | relative_url }}">Thalidomide</a></li>
-<li><a href="{{ '/drugs/tofacitinib/' | relative_url }}">Tofacitinib</a></li>
-<li><a href="{{ '/drugs/upadacitinib/' | relative_url }}">Upadacitinib</a></li>
-<li><a href="{{ '/drugs/vilanterol/' | relative_url }}">Vilanterol</a></li>
 </ul>
 </div>
 

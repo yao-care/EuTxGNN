@@ -1,0 +1,86 @@
+---
+layout: default
+title: "kidney cancer (renal carcinoma) News"
+parent: 📰 Health News
+nav_exclude: true
+description: "Health news about kidney cancer (renal carcinoma). 6 articles, 1 related drugs."
+permalink: /news/renal-carcinoma/
+last_modified_at: 2026-12-03
+---
+
+# kidney cancer (renal carcinoma) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about kidney cancer (renal carcinoma)?">
+<strong>kidney cancer (renal carcinoma)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “kidney cancer” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/vandetanib/' | relative_url }}">Vandetanib</a></li>
+</ul>
+</div>
+
+## Related News (6)
+
+### [NiKang’s HIF-2α inhibitor shows durable responses in kidney cancer study](https://news.google.com/rss/articles/CBMiigFBVV95cUxOc1I2ZFAwVXNFalNXakV1MGNfSnAzR0xPNkp0Y3J6UGZXdGVrOHUyVndqQzlZYUdvSGpZZElRSDljMnlaYWJEUmd3M2VPMVlqYlBWYm5BNldMYkgzc2VSXzlhYmE2RHlJd0R1NlMyc3ZHVy1ESU5ZQjhRcDd2a0J4Rk4za2Rkdm9UM3c?oc=5)
+
+2026-11-30
+
+Source: [AllSci](https://news.google.com/rss/articles/CBMiigFBVV95cUxOc1I2ZFAwVXNFalNXakV1MGNfSnAzR0xPNkp0Y3J6UGZXdGVrOHUyVndqQzlZYUdvSGpZZElRSDljMnlaYWJEUmd3M2VPMVlqYlBWYm5BNldMYkgzc2VSXzlhYmE2RHlJd0R1NlMyc3ZHVy1ESU5ZQjhRcDd2a0J4Rk4za2Rkdm9UM3c?oc=5)
+
+---
+
+### [Tributes to Huyton dad who died after noticing something was wrong when he had sore arm - Liverpool Echo](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdGxCQWpSdS0yOXpnZjNMVzJsUmFZaDQtY2IzLVBoVFJXZzZmQmdwVW9XdDFTVTVyZGNBN3JoNXlqc3hpSllDSk5KX19SQ0N2ZWtodXlPN041VVppczE0ZTFUZU8wUERtdFFIZHc1SVJ4RllFRFdUZGVDcklvdnllazl1eElRWHpUbkI5dWZZRVM0azDSAZgBQVVfeXFMTWxSVy14WDR0QkJZbmV1UTFLQm5uVzNXLXZqZXRGSENIa0FPWl9wRTUzQWkzMXk3U2NPZkxqckNGNXZKblNSOURfd3JNaEs0ZlVmQnE1b0p1cVRfTjYtM3d4SXJvamliZTdGYUE1ellpbjNTeV94OUthRGVKQ2lKLUVOUWp0UXZGaFQ1RDc0a3BYWFlzTEV0eW0?oc=5)
+
+2026-11-29
+
+Source: [Liverpool Echo](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdGxCQWpSdS0yOXpnZjNMVzJsUmFZaDQtY2IzLVBoVFJXZzZmQmdwVW9XdDFTVTVyZGNBN3JoNXlqc3hpSllDSk5KX19SQ0N2ZWtodXlPN041VVppczE0ZTFUZU8wUERtdFFIZHc1SVJ4RllFRFdUZGVDcklvdnllazl1eElRWHpUbkI5dWZZRVM0azDSAZgBQVVfeXFMTWxSVy14WDR0QkJZbmV1UTFLQm5uVzNXLXZqZXRGSENIa0FPWl9wRTUzQWkzMXk3U2NPZkxqckNGNXZKblNSOURfd3JNaEs0ZlVmQnE1b0p1cVRfTjYtM3d4SXJvamliZTdGYUE1ellpbjNTeV94OUthRGVKQ2lKLUVOUWp0UXZGaFQ1RDc0a3BYWFlzTEV0eW0?oc=5)
+
+---
+
+### [Dad, 41, dies after 'sore arm' fitting kitchen leads to tragic diagnosis - North Wales Live](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmU2Wk10ZXFqczdnbDRBUkFCZ1U4dmpFUXBTZTFDeFVNWnMwU3JwYmt4NmM5dHZaZUVucExjS2tYOTlNdnBsVXlqbWRPcjZOeXoyQXZlZXhRX3ppN0JBQTlkUkZpaVAxY0VxYmlqckl5dzIyV3RYU1NMd1h1bFU4TVBaZXd5WEFx?oc=5)
+
+2026-11-29
+
+Source: [North Wales Live](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmU2Wk10ZXFqczdnbDRBUkFCZ1U4dmpFUXBTZTFDeFVNWnMwU3JwYmt4NmM5dHZaZUVucExjS2tYOTlNdnBsVXlqbWRPcjZOeXoyQXZlZXhRX3ppN0JBQTlkUkZpaVAxY0VxYmlqckl5dzIyV3RYU1NMd1h1bFU4TVBaZXd5WEFx?oc=5)
+
+---
+
+### [Dad, 41, who reported 'sore arm' during kitchen renovation dies of 'silent killer' - Bristol Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxOM2hkM213cDk4YU1jY3hyVXlaVTJaSG9SbVlJUkdCVVZvell5WWIyTEhmU3d4MWxsZ19BUkpaazV1LTdUZE5KT0EyeGhHbjZjWE43ZDJFN2dnSTFhY2RWcFhRVjdkVng0RVBJQk45QmRzWl9ieTd3YzBldXRRb1N1ZmRRMzFUZDVHNUE?oc=5)
+
+2026-11-29
+
+Source: [Bristol Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxOM2hkM213cDk4YU1jY3hyVXlaVTJaSG9SbVlJUkdCVVZvell5WWIyTEhmU3d4MWxsZ19BUkpaazV1LTdUZE5KT0EyeGhHbjZjWE43ZDJFN2dnSTFhY2RWcFhRVjdkVng0RVBJQk45QmRzWl9ieTd3YzBldXRRb1N1ZmRRMzFUZDVHNUE?oc=5)
+
+---
+
+### [Novel oral drug delivers lasting responses in advanced kidney cancer](https://news.google.com/rss/articles/CBMitwFBVV95cUxPMFJKR3lvQ0xHYl94bS1OaFc5elFNSk5nTU9sUEtoYndSRE92TE85TVhMMlpBSFplVHFBZVNqZU50ZWdKU3RZcG5zdkFYY2o0d2hPQjBOSF9fd1RCRnVxUHZLWUhYY2pXVkdUQVNmenQ3UnhlV2EwYlFPLVR6QU9tS0Q5c1hMeThPWEVvVDNrWlRWbzBJQ1g3MzB1bjl1bkI5d29UUlgtTWdMd1NpMmM1d1NybndyTzQ?oc=5)
+
+2026-11-27
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxPMFJKR3lvQ0xHYl94bS1OaFc5elFNSk5nTU9sUEtoYndSRE92TE85TVhMMlpBSFplVHFBZVNqZU50ZWdKU3RZcG5zdkFYY2o0d2hPQjBOSF9fd1RCRnVxUHZLWUhYY2pXVkdUQVNmenQ3UnhlV2EwYlFPLVR6QU9tS0Q5c1hMeThPWEVvVDNrWlRWbzBJQ1g3MzB1bjl1bkI5d29UUlgtTWdMd1NpMmM1d1NybndyTzQ?oc=5)
+
+---
+
+### [NiKang reports first-in-human data for potential Welireg rival in kidney cancer - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oQlRjWEpTdGJaM2RPUU5WZzJlSi14VnFSSWQweVdkeTk4TEExdDdhTE1Yb1hZeENIRUpYTXMwMjFVYTBUVXdBbUFpOHRMOWZvX0pj?oc=5)
+
+2026-11-27
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oQlRjWEpTdGJaM2RPUU5WZzJlSi14VnFSSWQweVdkeTk4TEExdDdhTE1Yb1hZeENIRUpYTXMwMjFVYTBUVXdBbUFpOHRMOWZvX0pj?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

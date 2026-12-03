@@ -3,9 +3,9 @@ layout: default
 title: "psoriasis News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about psoriasis. 9 articles, 11 related drugs."
+description: "Health news about psoriasis. 10 articles, 5 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-03
 ---
 
 # psoriasis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="What news is there about psoriasis?">
-<strong>psoriasis</strong> currently has <strong>9 news articles</strong> and 11 related drugs.
+<strong>psoriasis</strong> currently has <strong>10 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -23,20 +23,33 @@ This page brings together the latest health news about “psoriasis” and lists
 </div>
 
 <div class="related-drugs-card">
-<strong>Related drug reports</strong>
-<p>The predicted indications of the following drugs may be related to this disease:</p>
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
-<li><a href="{{ '/drugs/guselkumab/' | relative_url }}">Guselkumab</a></li>
-<li><a href="{{ '/drugs/inebilizumab/' | relative_url }}">Inebilizumab</a></li>
 <li><a href="{{ '/drugs/natalizumab/' | relative_url }}">Natalizumab</a></li>
-<li><a href="{{ '/drugs/ozanimod/' | relative_url }}">Ozanimod Hydrochloride</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/brodalumab/' | relative_url }}">Brodalumab</a></li>
 <li><a href="{{ '/drugs/risankizumab/' | relative_url }}">Risankizumab</a></li>
-<li><a href="{{ '/drugs/tacrolimus/' | relative_url }}">Tacrolimus</a></li>
+<li><a href="{{ '/drugs/tildrakizumab/' | relative_url }}">Tildrakizumab</a></li>
 <li><a href="{{ '/drugs/ustekinumab/' | relative_url }}">Ustekinumab</a></li>
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Bimekizumab Sustains Psoriasis Clearance Over Four Years Across Phase 3 Extensions](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTA1VXhvalBaY2R5YVVNb2YzQTZzTHJmV2lUenM5TzVFTzZrUHlfbVJZRGljRGRpSTVxdmVDclRVNWE4M2RETFU0REVFWXZ4dkJ4T2xQaDFoZTlTVWI0dGRWdWc0dnBFWVdfbVNpNWpJMkNiYXU2X0tpRldwYkl1Y3hNQ3Y1anRRV1VxNE9Wd1FsdXFYMXdCNlRCMHR0d0ZTN3V0UnYxb2xOVzA?oc=5)
+
+2026-12-02
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTA1VXhvalBaY2R5YVVNb2YzQTZzTHJmV2lUenM5TzVFTzZrUHlfbVJZRGljRGRpSTVxdmVDclRVNWE4M2RETFU0REVFWXZ4dkJ4T2xQaDFoZTlTVWI0dGRWdWc0dnBFWVdfbVNpNWpJMkNiYXU2X0tpRldwYkl1Y3hNQ3Y1anRRV1VxNE9Wd1FsdXFYMXdCNlRCMHR0d0ZTN3V0UnYxb2xOVzA?oc=5)
+
+---
 
 ### [Pantethin bremst Immunzellen bei Psoriasis - Biermann Medizin](https://news.google.com/rss/articles/CBMie0FVX3lxTE9UM01BVVRkck5MQXoxSmx2dDg1b2diWkpMZFpWMGx2ZldtaGw1Szg1NXRmcmZmUktfTjV1TWRmNE1FU3VvRWc4YU5ZV0hYS0poOVo2eUU1bDVjNk10SHFka0pCdlR6azJPMTNVcXBMV0hkREpaRXcyeTltQQ?oc=5)
 

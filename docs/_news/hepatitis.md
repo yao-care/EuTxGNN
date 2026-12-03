@@ -3,9 +3,9 @@ layout: default
 title: "epatite (hepatitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about epatite (hepatitis). 15 articles, 25 related drugs."
+description: "Health news about epatite (hepatitis). 27 articles, 6 related drugs."
 permalink: /news/hepatitis/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
 # epatite (hepatitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="What news is there about epatite (hepatitis)?">
-<strong>epatite (hepatitis)</strong> currently has <strong>15 news articles</strong> and 25 related drugs.
+<strong>epatite (hepatitis)</strong> currently has <strong>27 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -23,40 +23,128 @@ This page brings together the latest health news about “epatite” and lists t
 </div>
 
 <div class="related-drugs-card">
-<strong>Related drug reports</strong>
-<p>The predicted indications of the following drugs may be related to this disease:</p>
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
 <ul>
-<li><a href="{{ '/drugs/abacavir/' | relative_url }}">Abacavir</a></li>
-<li><a href="{{ '/drugs/bictegravir/' | relative_url }}">Bictegravir</a></li>
-<li><a href="{{ '/drugs/cobicistat/' | relative_url }}">Cobicistat</a></li>
-<li><a href="{{ '/drugs/deferasirox/' | relative_url }}">Deferasirox</a></li>
-<li><a href="{{ '/drugs/dolutegravir/' | relative_url }}">Dolutegravir</a></li>
-<li><a href="{{ '/drugs/elbasvir/' | relative_url }}">Elbasvir</a></li>
-<li><a href="{{ '/drugs/elvitegravir/' | relative_url }}">Elvitegravir</a></li>
-<li><a href="{{ '/drugs/emtricitabine/' | relative_url }}">Emtricitabine</a></li>
 <li><a href="{{ '/drugs/entecavir/' | relative_url }}">Entecavir</a></li>
-<li><a href="{{ '/drugs/givosiran/' | relative_url }}">Givosiran</a></li>
-<li><a href="{{ '/drugs/glecaprevir/' | relative_url }}">Glecaprevir</a></li>
-<li><a href="{{ '/drugs/grazoprevir/' | relative_url }}">Grazoprevir</a></li>
 <li><a href="{{ '/drugs/lamivudine/' | relative_url }}">Lamivudine</a></li>
 <li><a href="{{ '/drugs/ledipasvir/' | relative_url }}">Ledipasvir</a></li>
-<li><a href="{{ '/drugs/lopinavir/' | relative_url }}">Lopinavir</a></li>
 <li><a href="{{ '/drugs/pibrentasvir/' | relative_url }}">Pibrentasvir</a></li>
-<li><a href="{{ '/drugs/rilpivirine/' | relative_url }}">Rilpivirine Hydrochloride</a></li>
-<li><a href="{{ '/drugs/ritonavir/' | relative_url }}">Ritonavir</a></li>
-<li><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">Sofosbuvir</a></li>
-<li><a href="{{ '/drugs/teriflunomide/' | relative_url }}">Teriflunomide</a></li>
 <li><a href="{{ '/drugs/velpatasvir/' | relative_url }}">Velpatasvir</a></li>
 </ul>
 </div>
 
-## Related News (15)
+## Related News (27)
+
+### [Decrease in hepatitis B newborn vaccination could lead to disease resurgence](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdWRjcEFLQ0xOeEVMT2xzUU1jMVlxZF9RanNFb3RlT3dzSDZOeTJmRWYzNGdvNWt4MEJFa3lBN25qeTk3b1h0SEFUdnR1aFNrTDBER2JMM2FRQVZjVTRad1FHdUxscDRYQkpibURTTnl2QklBUjMzblVTd3M2VFV2S09rRFRhNmIxSVY0?oc=5)
+
+2026-12-03
+
+Source: [Substack](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdWRjcEFLQ0xOeEVMT2xzUU1jMVlxZF9RanNFb3RlT3dzSDZOeTJmRWYzNGdvNWt4MEJFa3lBN25qeTk3b1h0SEFUdnR1aFNrTDBER2JMM2FRQVZjVTRad1FHdUxscDRYQkpibURTTnl2QklBUjMzblVTd3M2VFV2S09rRFRhNmIxSVY0?oc=5)
+
+---
+
+### [FDA approves Hibsago for chronic hepatitis B - Briefs Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0JJRUhhTV9mamlaWUtNU0N6TTlIWUFPWkpsS1lUaFNVcjdhMmZEUlZGMkpHZ28wa2JYVkJaSHl4enpUTWdsdzV5b0FaUlZ1SmI5MGFMR3d3c2pTcUM3ZDJmS3NHZURqbmhGcEE5Ni01WENjOWtpbS1Lb3g2T2M4YnRIQ2ZId3RHVlFYWjRXLTk?oc=5)
+
+2026-12-02
+
+Source: [Briefs Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0JJRUhhTV9mamlaWUtNU0N6TTlIWUFPWkpsS1lUaFNVcjdhMmZEUlZGMkpHZ28wa2JYVkJaSHl4enpUTWdsdzV5b0FaUlZ1SmI5MGFMR3d3c2pTcUM3ZDJmS3NHZURqbmhGcEE5Ni01WENjOWtpbS1Lb3g2T2M4YnRIQ2ZId3RHVlFYWjRXLTk?oc=5) · [Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVXZIRVFleERlMUJteGtQcDNpbGZzZjFZT19BVThacGRpeDVTMnVRYnlnQ0RPY3NfaHIyTFA1czE3eGpWNU5LdTVyQnctTHBzOUhLMWxlUUlpQ2xtNFpvLTdGUWk0UXZQTXdkOHVwQ0JFWVhaVy1EbEpsR011REtDUzhmZF9oRXRERUd6eUItVm1pZw?oc=5)
+
+---
+
+### [Growth in the Chronic Hepatitis B Market Driven by Innovation and Increasing Applications](https://news.google.com/rss/articles/CBMingFBVV95cUxNd0x1Tm54QWVTamNmWDJiMkVGXzVUTEtxQURYdGF3VUo3a3ptdnFoOGplLWRzS0drd3NFNU5ZWmNGTGpVZzJUdmJXVGlNaFF3Z3Z5LUFPaEFLS1pXQWluMklQN1RsMEp6eDAyWE1SZk9vRk51YTNKMzlGcTIyamlQOEo2b2t1SHVQUVlRQndfcm1TRXRNMHFqTHRFMFlnUQ?oc=5)
+
+2026-12-02
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxNd0x1Tm54QWVTamNmWDJiMkVGXzVUTEtxQURYdGF3VUo3a3ptdnFoOGplLWRzS0drd3NFNU5ZWmNGTGpVZzJUdmJXVGlNaFF3Z3Z5LUFPaEFLS1pXQWluMklQN1RsMEp6eDAyWE1SZk9vRk51YTNKMzlGcTIyamlQOEo2b2t1SHVQUVlRQndfcm1TRXRNMHFqTHRFMFlnUQ?oc=5)
+
+---
+
+### [Lower Nitric Oxide Linked to Liver Cancer After Antiviral Hepatitis C Cure](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
+
+2026-12-02
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
+
+---
+
+### [Four-antigen mRNA vaccine lowers hepatitis B markers in chronic mouse models](https://news.google.com/rss/articles/CBMiowFBVV95cUxQV3pUUWhpTlFxRjdZYm9hWE1KRy11UHBRYkxzNGdKSmd3OXo0MUdDMkxhM2RUNDBFYTY2dlQ2SUJ5UW9oTWR0b3N0cG9OcEd4cDZLVkp3dHJDbldkR3NXT2pqRU44d29TYUItcUVueGR1VmtJSkpxNi02cmpmSEE0LW1VVUNlZWtvNVl0V09HLWUzM3NmS09OblhtU1FGSnlnZF9V?oc=5)
+
+2026-12-02
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQV3pUUWhpTlFxRjdZYm9hWE1KRy11UHBRYkxzNGdKSmd3OXo0MUdDMkxhM2RUNDBFYTY2dlQ2SUJ5UW9oTWR0b3N0cG9OcEd4cDZLVkp3dHJDbldkR3NXT2pqRU44d29TYUItcUVueGR1VmtJSkpxNi02cmpmSEE0LW1VVUNlZWtvNVl0V09HLWUzM3NmS09OblhtU1FGSnlnZF9V?oc=5)
+
+---
+
+### [Diagnosing MASLD in Chronic Hepatitis B - Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxPSi1GcnowX2YzV3pxMTBDdk1JZDY1Y0ItVElFMG9ELXVXZXM1QWdfTXdwQUhGa2V1RTU0QVR2bDJ5RlF0Qzg3cWs4WTZ5bnZuZUxlUVRWeV9QSk5rV1NhY1Nna2JpS2ZrM2tqTjdTY0swNUg4d3V5cWFsaWJzQXJBREJ6Qk9IMDhrTUlPSi1GazRwS294NkFCUmlXdmluUQ?oc=5)
+
+2026-12-02
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxPSi1GcnowX2YzV3pxMTBDdk1JZDY1Y0ItVElFMG9ELXVXZXM1QWdfTXdwQUhGa2V1RTU0QVR2bDJ5RlF0Qzg3cWs4WTZ5bnZuZUxlUVRWeV9QSk5rV1NhY1Nna2JpS2ZrM2tqTjdTY0swNUg4d3V5cWFsaWJzQXJBREJ6Qk9IMDhrTUlPSi1GazRwS294NkFCUmlXdmluUQ?oc=5)
+
+---
+
+### [More states nix barriers to hepatitis C cure — but many people still don’t get treated - The Miami Times](https://news.google.com/rss/articles/CBMimgJBVV95cUxPVVNoTkwwVEt2dWV4VXRWTEIweHpfUGI5eVdELTZPQXU3T2V6ZDl0UnQ2Y0h2T09Xb1BrdVlodnJiWWg1Y3ZPdy1OSE9XcXkzZFlUSGZyelJVREtKUzQ2blJhR1otVnB0U3VhMmtFRmZ6bF8zSlNVajc2ZlU4NW9xTWs4SkNfREtwYTJVMDRJVGFPRG95eEtRYlRGQlFYV3E2WVBPLVRUaVlBMlRFRXdCekNHRndFWFJBWGp1ZVNYSGxzaVlORG13czlXRDNuWmdLZVJYN045RXZ0RVQwelRmM1Q5WGI5WFVTSVBzcWNNRzNXVjF4MEVEQ3oxQ2wzaVpVc3FTSk5BVHE5dE41anBXUG0wb1ZXTm02M1HSAZoCQVVfeXFMT1VTaE5MMFRLdnVleFV0VkxCMHh6X1BiOXlXRC02T0F1N09lemQ5dFJ0NmNIdk9PV29Qa3VZaHZyYlloNWN2T3ctTkhPV3F5M2RZVEhmcnpSVURLSlM0Nm5SYUdaLVZwdFN1YTJrRUZmemxfM0pTVWo3NmZVODVvcU1rOEpDX0RLcGEyVTA0SVRhT0RveXhLUWJURkJRWFdxNllQTy1UVGlZQTJURUV3QnpDR0Z3RVhSQVhqdWVTWEhsc2lZTkRtd3M5V0QzblpnS2VSWDdOOUV2dEVUMHpUZjNUOVhiOVhVU0lQc3FjTUczV1YxeDBFREN6MUNsM2laVXNxU0pOQVRxOXRONWpwV1BtMG9WV05tNjNR?oc=5)
+
+2026-12-01
+
+Source: [The Miami Times](https://news.google.com/rss/articles/CBMimgJBVV95cUxPVVNoTkwwVEt2dWV4VXRWTEIweHpfUGI5eVdELTZPQXU3T2V6ZDl0UnQ2Y0h2T09Xb1BrdVlodnJiWWg1Y3ZPdy1OSE9XcXkzZFlUSGZyelJVREtKUzQ2blJhR1otVnB0U3VhMmtFRmZ6bF8zSlNVajc2ZlU4NW9xTWs4SkNfREtwYTJVMDRJVGFPRG95eEtRYlRGQlFYV3E2WVBPLVRUaVlBMlRFRXdCekNHRndFWFJBWGp1ZVNYSGxzaVlORG13czlXRDNuWmdLZVJYN045RXZ0RVQwelRmM1Q5WGI5WFVTSVBzcWNNRzNXVjF4MEVEQ3oxQ2wzaVpVc3FTSk5BVHE5dE41anBXUG0wb1ZXTm02M1HSAZoCQVVfeXFMT1VTaE5MMFRLdnVleFV0VkxCMHh6X1BiOXlXRC02T0F1N09lemQ5dFJ0NmNIdk9PV29Qa3VZaHZyYlloNWN2T3ctTkhPV3F5M2RZVEhmcnpSVURLSlM0Nm5SYUdaLVZwdFN1YTJrRUZmemxfM0pTVWo3NmZVODVvcU1rOEpDX0RLcGEyVTA0SVRhT0RveXhLUWJURkJRWFdxNllQTy1UVGlZQTJURUV3QnpDR0Z3RVhSQVhqdWVTWEhsc2lZTkRtd3M5V0QzblpnS2VSWDdOOUV2dEVUMHpUZjNUOVhiOVhVU0lQc3FjTUczV1YxeDBFREN6MUNsM2laVXNxU0pOQVRxOXRONWpwV1BtMG9WV05tNjNR?oc=5)
+
+---
+
+### [Hepatitis B Vaccine Rate Drops in Newborns Following CDC Changes - Hep Treatment News](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ3lhOFJPN0MyVFV2OWhFRFRnaXgtdkFBREtMRlU5SG5scWdxcTZLRUZqSThfTUNVN1dtN0M0TUYwYTZUQmFwakd3eEEwZXBfTUozazFrdTN3OVZPTWRoTHo1X3ZoNk41RkV1M0pYd3c3NjF1elpOSmFLMC1heldOTHJSVUk4S0dySm81cDdnV0l0V1MzTGRF?oc=5)
+
+2026-12-01
+
+Source: [Hep Treatment News](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ3lhOFJPN0MyVFV2OWhFRFRnaXgtdkFBREtMRlU5SG5scWdxcTZLRUZqSThfTUNVN1dtN0M0TUYwYTZUQmFwakd3eEEwZXBfTUozazFrdTN3OVZPTWRoTHo1X3ZoNk41RkV1M0pYd3c3NjF1elpOSmFLMC1heldOTHJSVUk4S0dySm81cDdnV0l0V1MzTGRF?oc=5)
+
+---
+
+### [Liver Cancer Risk Varies by Up to Sixfold in Treated Hepatitis B Patients](https://news.google.com/rss/articles/CBMiS0FVX3lxTE93MDY5Q2h5dUxxYU1ST3A5TEt6emF5YmpyX3JtREtxRXBjUVYxbzdfbUF1OVJmbGZyLWlBR25td1l3ZnU3UnlNanRVZw?oc=5)
+
+2026-12-01
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE93MDY5Q2h5dUxxYU1ST3A5TEt6emF5YmpyX3JtREtxRXBjUVYxbzdfbUF1OVJmbGZyLWlBR25td1l3ZnU3UnlNanRVZw?oc=5)
+
+---
+
+### [Screening finds 351 new HIV and hepatitis cases](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TUENGcW80RjFOYnQtczNOd1hObW9pWFZneGVvNmpnN2lpMnZlQlFoVXVlRXhVbjBqenRYU3pnQ0IwaGJrbjgtNWpNbUVKQTA3WTg1UGNLdUE3R2c?oc=5)
+
+2026-12-01
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TUENGcW80RjFOYnQtczNOd1hObW9pWFZneGVvNmpnN2lpMnZlQlFoVXVlRXhVbjBqenRYU3pnQ0IwaGJrbjgtNWpNbUVKQTA3WTg1UGNLdUE3R2c?oc=5)
+
+---
 
 ### [Screening finds 351 new HIV and hepatitis cases](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SOU5UYnVpdXNNajEwekZfNWdERUlORmVSejlaSVk3dlhMZXJILWlJd3d3WEVra1VoUVhaS0FnaGRSQXo2WFFKY3A2OG1KTzFIXzRpcVBqNi12dV9YaEE?oc=5)
 
 2026-12-01
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SOU5UYnVpdXNNajEwekZfNWdERUlORmVSejlaSVk3dlhMZXJILWlJd3d3WEVra1VoUVhaS0FnaGRSQXo2WFFKY3A2OG1KTzFIXzRpcVBqNi12dV9YaEE?oc=5)
+
+---
+
+### [Serum hepatitis B virus markers reflect intrahepatic covalently closed circular DNA and transcriptional activity across chronic hepatitis B phases - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE16MllzVDd1NXMyQjMzQkcwWXpsREJYTnJLTnhXQWVnbE45MjZiejVramZvVzVzYW55NFBaaWxKUWd1azRlcHFFWFY0eU5saHpqS2lLZ3d2NXpUbzN3Z2VlemtidklzUU83ekE?oc=5)
+
+2026-12-01
+
+Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE16MllzVDd1NXMyQjMzQkcwWXpsREJYTnJLTnhXQWVnbE45MjZiejVramZvVzVzYW55NFBaaWxKUWd1azRlcHFFWFY0eU5saHpqS2lLZ3d2NXpUbzN3Z2VlemtidklzUU83ekE?oc=5)
+
+---
+
+### [More states nix barriers to hepatitis C cure — but many people still don’t get treated](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVJFTGEwbEtmZmJhcEZnMVZmOEw5MHZxZTRNdkZocExFZ3RLS25vSEI1MzZWRklZMVdPNFpSb0xua0stcTRlNVUyY0J2Z1hCTDhLTjJiRXpSRlZBMFAxUHN5VkVKUDhmc01uRllUN2hlUEJBLXNmSTNndzQtWTIxMEVObGVjVnJwODNWakp1QTJ3RGloT1dQblFZQ0l2dFVPOUF0TV9ZQjZvUlFvTURDTGJNc09PVXkt?oc=5)
+
+2026-11-30
+
+Source: [Stateline](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVJFTGEwbEtmZmJhcEZnMVZmOEw5MHZxZTRNdkZocExFZ3RLS25vSEI1MzZWRklZMVdPNFpSb0xua0stcTRlNVUyY0J2Z1hCTDhLTjJiRXpSRlZBMFAxUHN5VkVKUDhmc01uRllUN2hlUEJBLXNmSTNndzQtWTIxMEVObGVjVnJwODNWakp1QTJ3RGloT1dQblFZQ0l2dFVPOUF0TV9ZQjZvUlFvTURDTGJNc09PVXkt?oc=5)
+
+---
+
+### [Host Gene Interactions Influence Liver Cancer Risk in Chronic Hepatitis C](https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2FzTG5JNHhCTHlMeElVQjltVUNfeEJMRnZsOXd0SWN6U1ZGcm9ITHJBenFmSFZYdGFzSXNxSFhUWE9qV3JWbmxtTXBpLXlIUEloMXgxRl9LU1d1cWVDLTJTT1A3Z2F2c3JmeHF6YTZwaExMaTJRMURFcjI1dC1iLWdGTE8takltS2FmTzNLcVB6aGV5V3piMU5EUVRwWHM?oc=5)
+
+2026-11-28
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2FzTG5JNHhCTHlMeElVQjltVUNfeEJMRnZsOXd0SWN6U1ZGcm9ITHJBenFmSFZYdGFzSXNxSFhUWE9qV3JWbmxtTXBpLXlIUEloMXgxRl9LU1d1cWVDLTJTT1A3Z2F2c3JmeHF6YTZwaExMaTJRMURFcjI1dC1iLWdGTE8takltS2FmTzNLcVB6aGV5V3piMU5EUVRwWHM?oc=5)
 
 ---
 
@@ -97,14 +185,6 @@ Source: [https://mt-portal.de/](https://news.google.com/rss/articles/CBMiogFBVV9
 2026-11-19
 
 Source: [Tagesspiegel](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMDI5YmZVbDlGUHA3VTRVbHNiQ015M3JGeVF5Q2ZnLWxMNE1RTmJRcF9OOUdTczlGXzZpWVZxV0dBcFVHMlFQZG1HdXFfWmNUUTlTNTc1TEZpdjA1NWMxcDhCSjJNajc0dkY5RFU1Ni05a0twTlBfNlJXTzVkczVQOXdGbE1lLU9mVm9MaGc1dFBMbmh4dE5PVnJLWQ?oc=5)
-
----
-
-### [La efinopegdutida resuelve la esteatohepatitis metabólica en más de la mitad de los pacientes](https://news.google.com/rss/articles/CBMiywFBVV95cUxPdk0yNnVDRm1hWjRFNkNqamdLTjlGOXdnM0JrS2pJWjNnQ004bHNNSUZfaWEyNTF1R3AwUGotc1JTNmdsUG85XzlLaWNDbWhaeWgxcE5RYkw1dk9PazVYS016bWtfcTJueFA2aVJwWUNTNS13a3lqd1FacmRsS3lYSEp0QS1PM3V6SUhvUkNGSnBkZ0pWVzZna3pGYk5CTE12dHRsWE9lX2E4REs0b1FXVUpHYW0tNzlkS1B2SjNnbVk3azAzZTBuSDJHcw?oc=5)
-
-2026-11-19
-
-Source: [Univadis](https://news.google.com/rss/articles/CBMiywFBVV95cUxPdk0yNnVDRm1hWjRFNkNqamdLTjlGOXdnM0JrS2pJWjNnQ004bHNNSUZfaWEyNTF1R3AwUGotc1JTNmdsUG85XzlLaWNDbWhaeWgxcE5RYkw1dk9PazVYS016bWtfcTJueFA2aVJwWUNTNS13a3lqd1FacmRsS3lYSEp0QS1PM3V6SUhvUkNGSnBkZ0pWVzZna3pGYk5CTE12dHRsWE9lX2E4REs0b1FXVUpHYW0tNzlkS1B2SjNnbVk3azAzZTBuSDJHcw?oc=5)
 
 ---
 

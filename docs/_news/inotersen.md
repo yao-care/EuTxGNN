@@ -1,0 +1,111 @@
+---
+layout: default
+title: "Inotersen News"
+parent: 📰 Health News
+nav_exclude: true
+description: "Health news related to Inotersen. 10 predicted indications."
+permalink: /news/inotersen/
+last_modified_at: 2026-12-03
+---
+
+# Inotersen News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Inotersen?">
+<strong>Inotersen</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Inotersen with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (10)</strong>:<ul>
+<li>acute intermittent porphyria</li>
+<li>appendicitis</li>
+<li>IgG4-related pachymeningitis</li>
+<li>IgG4-related retroperitoneal fibrosis</li>
+<li>non-infectious meningitis</li>
+<li>peritonitis</li>
+<li class="indication-matched">infectious meningitis<span class="indication-tag">📰 meningitis</span></li>
+<li>IgG4-related mesenteritis</li>
+<li>IgG4-related mediastinitis</li>
+<li>eosinophilic angiocentric fibrosis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/inotersen/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (2)
+
+### [London meningitis outbreak ‘linked to special needs schools’ - The Times](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLWdLUXdUdGhkSnVJaXJvZmZIYXdZZ1JxS0tpRVAxdjRnNUFhYzVZdnVybVBLU2M1bXJFaFQ5cmZ0enFTQlVSRnZ3OURsaENnWVlWM1pNc1F4MDZfQkpJeEs5eHAxQ0oxcjE2UDBDbXJuZ0hxajZfemJHMEZtLTZ0c0pIUU5MRlc5SHlDSU1VZDJDblNSMEdlSnBuNVJ6Z25HYm9CWVFPczJVQVZiZ2lKME1ZZXdvYkNvXzd2ZnRnV0tMZw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [The Times](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLWdLUXdUdGhkSnVJaXJvZmZIYXdZZ1JxS0tpRVAxdjRnNUFhYzVZdnVybVBLU2M1bXJFaFQ5cmZ0enFTQlVSRnZ3OURsaENnWVlWM1pNc1F4MDZfQkpJeEs5eHAxQ0oxcjE2UDBDbXJuZ0hxajZfemJHMEZtLTZ0c0pIUU5MRlc5SHlDSU1VZDJDblNSMEdlSnBuNVJ6Z25HYm9CWVFPczJVQVZiZ2lKME1ZZXdvYkNvXzd2ZnRnV0tMZw?oc=5)
+
+---
+
+### [Teesside dentist 'not confused' before meningitis death](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KMEcybFdrQ0o4eEtna0t6RVk3S256LW10bC1XLTlZSUJIODJUMFlFYXBxMl8wVGx2Z0I2elhRZF9QdjJlTTA3eXh4RENiMkJ4S1RnZFZfZWlXeEk?oc=5)
+
+2026-12-02 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KMEcybFdrQ0o4eEtna0t6RVk3S256LW10bC1XLTlZSUJIODJUMFlFYXBxMl8wVGx2Z0I2elhRZF9QdjJlTTA3eXh4RENiMkJ4S1RnZFZfZWlXeEk?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -1,117 +1,16 @@
 ---
-layout: default
-title: "Ketoconazole News"
-parent: 📰 Health News
-nav_exclude: true
-description: "Health news related to Ketoconazole. 1 predicted indications."
+layout: id_redirect
 permalink: /news/ketoconazole/
-last_modified_at: 2026-12-02
+sitemap: false
+search_exclude: true
+nav_exclude: true
 ---
-
-# Ketoconazole News
-
-[← Back to News Overview]({{ '/news/' | relative_url }})
-
----
-
-<p class="key-answer" data-question="What news is there about Ketoconazole?">
-<strong>Ketoconazole</strong> currently has <strong>5 news articles</strong>, with 1 predicted indications.
-</p>
-
-<div class="key-takeaway">
-This page combines the AI-predicted indications for Ketoconazole with the latest health news. Indications highlighted in orange have recent news coverage.
-</div>
-
-<div class="drug-info-card">
-<strong>Drug Information</strong>
-<ul>
-<li><strong>Evidence level</strong>: L4</li>
-<li><strong>Predicted indications (1)</strong>:<ul>
-<li>acne (disease)</li>
-</ul></li>
-</ul>
-<p><a href="{{ '/drugs/ketoconazole/' | relative_url }}">View full drug report →</a></p>
-</div>
-
-## Related News (5)
-
-### [Asma e Bpco: uno spray a RNA inalatorio prova a spegnere l’infiammazione direttamente nei polmoni](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdGt0emtRMzRWN0FISjU3eC1va01saVpmZnVrVVEtTnhKdUpWVG91RS1YMTlqSklKb1plQ3ZSM3c2N1E1SXpINDh4RGc3N1lRVS1ab1Z4bmRBMEVPME1CS3lRZ1NXbXhqS2pBUzhSamkxcGR1OU1kcnl1UFM3OFhDUDhLdXc2cU5wbHMzSVAydGM5Q1FueWpUWTg1eFVUby10bzJiVHk5N25EUGExdGtMUHN4VERXYzBQS0pjdjNINmV6cWZMUldTX1BGS0RxUm43UUk5d05rSC1UR28xRGJodTF6a2JSakhs?oc=5)
-
-2026-11-30 <span class="news-indication-tag">asma</span>
-
-Source: [Mondosanità](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdGt0emtRMzRWN0FISjU3eC1va01saVpmZnVrVVEtTnhKdUpWVG91RS1YMTlqSklKb1plQ3ZSM3c2N1E1SXpINDh4RGc3N1lRVS1ab1Z4bmRBMEVPME1CS3lRZ1NXbXhqS2pBUzhSamkxcGR1OU1kcnl1UFM3OFhDUDhLdXc2cU5wbHMzSVAydGM5Q1FueWpUWTg1eFVUby10bzJiVHk5N25EUGExdGtMUHN4VERXYzBQS0pjdjNINmV6cWZMUldTX1BGS0RxUm43UUk5d05rSC1UR28xRGJodTF6a2JSakhs?oc=5)
-
----
-
-### [Pourquoi l'orage aggrave l'asthme : l'humidité fait éclater les grains de pollen en fragments qui entrent dans les bronches](https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2hzb1NKUDUxUDNJLVBzMUpueV92QU5VSDhlV3hBcGZ6SE90d2J0c0RNUDVnU3llQ0dKTzlEeVZIYnRUWHd6RzdjeTE0bFBabV84QUxqck4zWDY3cnpvWUFyeXFtdnF4Yk5waXo0eUwxWEd0THF5VTdnT3U3ODdSVlBBT0J1M3o2OTZfczA1S053TlN4Uk0zLU5KTnVxaXNtcjNJQjV2VkJBQWhrYzFCQUxaNWJZVFE?oc=5)
-
-2026-11-23 <span class="news-indication-tag">asthme</span>
-
-Source: [JeChange](https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2hzb1NKUDUxUDNJLVBzMUpueV92QU5VSDhlV3hBcGZ6SE90d2J0c0RNUDVnU3llQ0dKTzlEeVZIYnRUWHd6RzdjeTE0bFBabV84QUxqck4zWDY3cnpvWUFyeXFtdnF4Yk5waXo0eUwxWEd0THF5VTdnT3U3ODdSVlBBT0J1M3o2OTZfczA1S053TlN4Uk0zLU5KTnVxaXNtcjNJQjV2VkJBQWhrYzFCQUxaNWJZVFE?oc=5)
-
----
-
-### [Attention, les moisissures sur les murs sont dangereuses pour la santé - 20 Minutes](https://news.google.com/rss/articles/CBMiogFBVV95cUxOaVQ3bnhFNGhqeGhObThwdHFuTWt3MXZUSk5Pc01zS05XemJ2cFNRUmI3dWUyQ3lKMExmTkVPcmxuRk5ydzFrVG0tWDc5dmpGT0Jkc3R4cDFWeTE5ZVZySEQ5Z19rY0Z5RzRvNXdZYk92clplRE1ocHV3Vml0eWNKZ1l3VGtidU1PTk9ZanNFcTZqb3FsWFpFclByTmM5RVFEdXc?oc=5)
-
-2026-11-18 <span class="news-indication-tag">asthme</span>
-
-Source: [20 Minutes](https://news.google.com/rss/articles/CBMiogFBVV95cUxOaVQ3bnhFNGhqeGhObThwdHFuTWt3MXZUSk5Pc01zS05XemJ2cFNRUmI3dWUyQ3lKMExmTkVPcmxuRk5ydzFrVG0tWDc5dmpGT0Jkc3R4cDFWeTE5ZVZySEQ5Z19rY0Z5RzRvNXdZYk92clplRE1ocHV3Vml0eWNKZ1l3VGtidU1PTk9ZanNFcTZqb3FsWFpFclByTmM5RVFEdXc?oc=5)
-
----
-
-### [Les moisissures dans l’air intérieur des logements favorisent l’asthme. Pourtant, ce risque est évitable - Orange Actualités](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZFR1UDJ6NTR6eTU3X2hGQTN4cUxrZ2ZFeFJtZmpreXhwdFdqRURGb1lZTXg3TkJETlBvOWJoUDJndnFSc3dFTmZTaFdvX3FCcV9ZRHh3cTBNcmo0aWRicW5NclFoUVVlS0pFSnZuWTFhaUZEX2NnT3RZQU81R3YwcG4tcVRGLTVBeXZRMVdCaGNiaDJQSVhncC1zOG1RQm5SMzQzdFhEa0JwRGVkWkR3VFZka3oxMUw4UWwtMFB2RDlUSTZZZWdpR0MzRnZZcEl4SndVdGYzS0w1WXNTSklUZ2lsZTJuaVFPV3FUTkxSTGZpVC1mSkNWZEp5Y193Zw?oc=5)
-
-2026-11-13 <span class="news-indication-tag">asthme</span>
-
-Source: [Orange Actualités](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZFR1UDJ6NTR6eTU3X2hGQTN4cUxrZ2ZFeFJtZmpreXhwdFdqRURGb1lZTXg3TkJETlBvOWJoUDJndnFSc3dFTmZTaFdvX3FCcV9ZRHh3cTBNcmo0aWRicW5NclFoUVVlS0pFSnZuWTFhaUZEX2NnT3RZQU81R3YwcG4tcVRGLTVBeXZRMVdCaGNiaDJQSVhncC1zOG1RQm5SMzQzdFhEa0JwRGVkWkR3VFZka3oxMUw4UWwtMFB2RDlUSTZZZWdpR0MzRnZZcEl4SndVdGYzS0w1WXNTSklUZ2lsZTJuaVFPV3FUTkxSTGZpVC1mSkNWZEp5Y193Zw?oc=5)
-
----
-
-### [Mum, 40, woke up having a stroke after GP told her to ‘call back in the morning’ for asthma-like symptoms - The Sun](https://news.google.com/rss/articles/CBMilAFBVV95cUxPVXhQVUM3Yk9HREhnN2hEZ1JBS3hlbkN5TXluMDUwOUZEUWVWNEY4SGpuakw4c29FNldzbWlXTmt0OVBBZ2U5ZlkwTWl5U0dMMmNBbk9iUl8ybi1SU0RXRXdPX1hiSFNIcTRyVHh2LXVYM0l3US1oalJtaV9ILWZMblRNa1U1UndjcG0wekpSNmdzOXZn?oc=5)
-
-2026-11-10 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">stroke</span>
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMilAFBVV95cUxPVXhQVUM3Yk9HREhnN2hEZ1JBS3hlbkN5TXluMDUwOUZEUWVWNEY4SGpuakw4c29FNldzbWlXTmt0OVBBZ2U5ZlkwTWl5U0dMMmNBbk9iUl8ybi1SU0RXRXdPX1hiSFNIcTRyVHh2LXVYM0l3US1oalJtaV9ILWZMblRNa1U1UndjcG0wekpSNmdzOXZn?oc=5)
-
----
-
-
-<div class="disclaimer">
-<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
-</div>
-
-<style>
-.indication-matched {
-  background: #fff3e0;
-  padding: 4px 8px;
-  border-radius: 4px;
-  border-left: 3px solid #ff9800;
-}
-.indication-tag {
-  display: inline-block;
-  background: #ff9800;
-  color: white;
-  padding: 2px 8px;
-  border-radius: 12px;
-  font-size: 0.8em;
-  margin-left: 8px;
-}
-.news-indication-tag {
-  display: inline-block;
-  background: #ff9800;
-  color: white;
-  padding: 2px 10px;
-  border-radius: 12px;
-  font-size: 0.85em;
-  margin-left: 4px;
-}
-.news-drug-tag {
-  display: inline-block;
-  background: #1565c0;
-  color: white;
-  padding: 2px 10px;
-  border-radius: 12px;
-  font-size: 0.85em;
-  margin-left: 4px;
-}
-</style>
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/ketoconazole/">
+<meta http-equiv="refresh" content="0; url=/drugs/ketoconazole/">
+<script>location="/drugs/ketoconazole/"</script>
+<a href="/drugs/ketoconazole/">/drugs/ketoconazole/</a>
+</html>

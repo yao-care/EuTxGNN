@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/fondaparinux/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/fondaparinux/">
+<meta http-equiv="refresh" content="0; url=/drugs/fondaparinux/">
+<script>location="/drugs/fondaparinux/"</script>
+<a href="/drugs/fondaparinux/">/drugs/fondaparinux/</a>
+</html>

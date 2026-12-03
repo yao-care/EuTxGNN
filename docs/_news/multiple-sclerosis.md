@@ -1,68 +1,50 @@
 ---
 layout: default
-title: "sclerosi multipla (multiple sclerosis) News"
+title: "Multiple Sklerose (multiple sclerosis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about sclerosi multipla (multiple sclerosis). 22 articles, 26 related drugs."
+description: "Health news about Multiple Sklerose (multiple sclerosis). 18 articles, 2 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
-# sclerosi multipla (multiple sclerosis) News
+# Multiple Sklerose (multiple sclerosis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about sclerosi multipla (multiple sclerosis)?">
-<strong>sclerosi multipla (multiple sclerosis)</strong> currently has <strong>22 news articles</strong> and 26 related drugs.
+<p class="key-answer" data-question="What news is there about Multiple Sklerose (multiple sclerosis)?">
+<strong>Multiple Sklerose (multiple sclerosis)</strong> currently has <strong>18 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “sclerosi multipla” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Multiple Sklerose” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
-<strong>Related drug reports</strong>
-<p>The predicted indications of the following drugs may be related to this disease:</p>
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
 <ul>
-<li><a href="{{ '/drugs/alemtuzumab/' | relative_url }}">Alemtuzumab</a></li>
-<li><a href="{{ '/drugs/asenapine/' | relative_url }}">Asenapine Maleate</a></li>
-<li><a href="{{ '/drugs/belatacept/' | relative_url }}">Belatacept</a></li>
-<li><a href="{{ '/drugs/cladribine/' | relative_url }}">Cladribine</a></li>
-<li><a href="{{ '/drugs/elbasvir/' | relative_url }}">Elbasvir</a></li>
-<li><a href="{{ '/drugs/fingolimod/' | relative_url }}">Fingolimod</a></li>
-<li><a href="{{ '/drugs/glecaprevir/' | relative_url }}">Glecaprevir</a></li>
-<li><a href="{{ '/drugs/grazoprevir/' | relative_url }}">Grazoprevir</a></li>
-<li><a href="{{ '/drugs/ledipasvir/' | relative_url }}">Ledipasvir</a></li>
-<li><a href="{{ '/drugs/loxapine/' | relative_url }}">Loxapine</a></li>
-<li><a href="{{ '/drugs/lurasidone/' | relative_url }}">Lurasidone</a></li>
-<li><a href="{{ '/drugs/nelarabine/' | relative_url }}">Nelarabine</a></li>
-<li><a href="{{ '/drugs/ozanimod/' | relative_url }}">Ozanimod Hydrochloride</a></li>
-<li><a href="{{ '/drugs/pibrentasvir/' | relative_url }}">Pibrentasvir</a></li>
-<li><a href="{{ '/drugs/rotigotine/' | relative_url }}">Rotigotine</a></li>
-<li><a href="{{ '/drugs/rufinamide/' | relative_url }}">Rufinamide</a></li>
-<li><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">Sofosbuvir</a></li>
-<li><a href="{{ '/drugs/teriflunomide/' | relative_url }}">Teriflunomide</a></li>
-<li><a href="{{ '/drugs/velpatasvir/' | relative_url }}">Velpatasvir</a></li>
+<li><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">Ocrelizumab</a></li>
 </ul>
 </div>
 
-## Related News (22)
+## Related News (18)
+
+### [Neuroimmunologie: KI soll bakterielle Wirkstoffe gegen Multiple Sklerose entwerfen](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeVZQMk0xQ0VRUnFIS2trb2hzMDB2NzljWU0tbFB6aU1zUmR0WTZUMS1ZeF9aWXhzX0dXbTFURUpZeHV5MGtxWml4VFp4OGdQU1lEODdHSXE3cEg1MjNqUkpYX0FHQzB0Nmx2MjlYbzUzNlY4b1pJR2tfODBUXzd0cHh5NmU2OGlRR0RrSW9heEMwR3BFdXktWkVR?oc=5)
+
+2026-12-03
+
+Source: [https://mt-portal.de/](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeVZQMk0xQ0VRUnFIS2trb2hzMDB2NzljWU0tbFB6aU1zUmR0WTZUMS1ZeF9aWXhzX0dXbTFURUpZeHV5MGtxWml4VFp4OGdQU1lEODdHSXE3cEg1MjNqUkpYX0FHQzB0Nmx2MjlYbzUzNlY4b1pJR2tfODBUXzd0cHh5NmU2OGlRR0RrSW9heEMwR3BFdXktWkVR?oc=5)
+
+---
 
 ### [Sclerosi multipla all'esordio: a Legnago torna a camminare in 13 giorni grazie all'aferesi selettiva](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSWplT3FWcXRKRVNUaEo5WmJYZWpCNUFOZGJHaHc4cnV2YllVcE05OGF4a0NrbVFHSl91OXRRbFotWWtXdzVOYzBFUDNfc1I4bkVVX3ZLM2w5cG0wNjhhQ2pya3JmeWdOdV9WX0U0UHc5VXIzRXpMY0ZvMER5LVE0N1ZVWjY4TU1jUnIyeU5VR3loQkpOTGdLcVNoZzRUT2lxc2txbEEybXl4ZW1TckZLWmp1R0lreE9lcnBwemJOemE0MHJoTV9JZUd4RVJCRmRwTUlhM3J0RVdoVlhDeDVuSV9UQ3E?oc=5)
 
 2026-12-01
 
 Source: [Mondosanità](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSWplT3FWcXRKRVNUaEo5WmJYZWpCNUFOZGJHaHc4cnV2YllVcE05OGF4a0NrbVFHSl91OXRRbFotWWtXdzVOYzBFUDNfc1I4bkVVX3ZLM2w5cG0wNjhhQ2pya3JmeWdOdV9WX0U0UHc5VXIzRXpMY0ZvMER5LVE0N1ZVWjY4TU1jUnIyeU5VR3loQkpOTGdLcVNoZzRUT2lxc2txbEEybXl4ZW1TckZLWmp1R0lreE9lcnBwemJOemE0MHJoTV9JZUd4RVJCRmRwTUlhM3J0RVdoVlhDeDVuSV9UQ3E?oc=5)
-
----
-
-### [Saarländisches Konsortium NIKOS: KI durchsucht Bakteriengene nach MS-Wirkstoffen](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzJsQ21RaXdNQTRqdmFKRTNWWVhIZ3BtTHFvOGo1S0c2N3VJLXRiSnM0ZXV1TnBnUldJSVYtLXlsbEY4RmRKcnNPdGRTektkNHdtMmJVellVR2lkanRaRUdtLXVqNjlsMS1SNFBZN0thRGtIckVaTFV2QVREZ3NsY2JrQlpqMmRROHV3UlpoV3k4ZHpjc3ZIM1pB?oc=5)
-
-2026-12-01
-
-Source: [Wissen.de](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzJsQ21RaXdNQTRqdmFKRTNWWVhIZ3BtTHFvOGo1S0c2N3VJLXRiSnM0ZXV1TnBnUldJSVYtLXlsbEY4RmRKcnNPdGRTektkNHdtMmJVellVR2lkanRaRUdtLXVqNjlsMS1SNFBZN0thRGtIckVaTFV2QVREZ3NsY2JrQlpqMmRROHV3UlpoV3k4ZHpjc3ZIM1pB?oc=5)
 
 ---
 
@@ -82,14 +64,6 @@ Source: [Corriere del Veneto](https://news.google.com/rss/articles/CBMi5gJBVV95c
 
 ---
 
-### [CAR-T-Zellen bei Multipler Sklerose: Vielversprechendes Prinzip mit ungewisser Zukunft](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQblp5bXRhY1ZkZjdFOEVsdTQwanlRbjBrNGFlYVJTU01odWhBc2xBZVo2bk9GNHozQjhZOWg5VG44Y1MyVVM1Ujk4Y3FXMkpxTUptV2lnYlhVbFZyY2I2ZWF3ZlpaVWNEa24zMTBtZVltR25NMzJWUjF5Xzk1OXI2QzNYamVFWHZYVUQ4NFdDYS14YWJiMHBCNUZ2Y2V2b2FvVW5CR1l6MHpLZ1RkTXZYZFVuMUNqcTMtaHZEemcyeEZVX3Y2ek5wSUpkUHpKMVlNVmsybg?oc=5)
-
-2026-11-20
-
-Source: [springermedizin.de](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQblp5bXRhY1ZkZjdFOEVsdTQwanlRbjBrNGFlYVJTU01odWhBc2xBZVo2bk9GNHozQjhZOWg5VG44Y1MyVVM1Ujk4Y3FXMkpxTUptV2lnYlhVbFZyY2I2ZWF3ZlpaVWNEa24zMTBtZVltR25NMzJWUjF5Xzk1OXI2QzNYamVFWHZYVUQ4NFdDYS14YWJiMHBCNUZ2Y2V2b2FvVW5CR1l6MHpLZ1RkTXZYZFVuMUNqcTMtaHZEemcyeEZVX3Y2ek5wSUpkUHpKMVlNVmsybg?oc=5)
-
----
-
 ### [Reunión Anual SEN: Lo que comen, cómo se mueven y sus hábitos de vida influyen en los pacientes con esclerosis múltiple - IM Médico](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaUM4aEJQbVZHREloU0RVby1vb2FoTkpnam5TZDVKem9HOE9lYkswNEZWRDlEN1JpTlhBbWNOM1dZYncxVzlMRE1fVnZuS0ZlaHBqNEVKR0RjV285OF9Id2JJQTFHUmZ0N3lHY0dCbVp1cVp1ME9Eb252c3c2RkNyTy1MVm80bXNqYnBReHYxajhkTG04ZjVwb0RqRG5jYVBMTzF5QkQxeGlZQUo4RFVDRm8zVUhYYjJnOXfSAbQBQVVfeXFMTy1HS2c5a0Z2bE8xWVJpLVJWdFBPbHRFNmhiR0pHUk0zblV5akNPYk9wSUhqM1U4eVFBSUU5Z0NaMmcyYTVsMUpCNkEzVXQ0UDlYM2w2MW82eVB6dEtkc09EMFpYLTB3Rmg0WURsdGhmcUtCWTF3SHY5U1Z2NHRCX0NMZWo5M2pKaEhES1prZmRzZ2FvVzdvc2d1LVRaZTVsTmFES2NsZWxpYUdDdzAtbnJGNEpz?oc=5)
 
 2026-11-20
@@ -106,27 +80,11 @@ Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBM
 
 ---
 
-### [MS war lange Utopie: „Ich fühle mich wie ein Frosch in heißem Wasser“](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVXN3bHJlRkFRTnBHaW82UUdZajdGSlhjLXQtWGRwdW90c1VGT1lILTBOVVZrcFh0UE9NZlNodWN1alZRRTlpRGdlQkJMaENNcWtxOVl1cnYzQzJXSGdxbDVtS080OHoySmdzSkxCWE5qZXlKQjAtVHhMY3BZS0hGRmczaXZhZmxOT01mM3ctM2h1dWFXOHNHaVZ4T01HaGpjdEpSdVh0TDdyeW1adFFwVXZoOS1NcEN5S0ZUaWE5cHZtVnBZRnh2RW4yX09XbWNKZkZ0ZHRJLU1ac1Bo?oc=5)
-
-2026-11-19
-
-Source: [Come-on](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVXN3bHJlRkFRTnBHaW82UUdZajdGSlhjLXQtWGRwdW90c1VGT1lILTBOVVZrcFh0UE9NZlNodWN1alZRRTlpRGdlQkJMaENNcWtxOVl1cnYzQzJXSGdxbDVtS080OHoySmdzSkxCWE5qZXlKQjAtVHhMY3BZS0hGRmczaXZhZmxOT01mM3ctM2h1dWFXOHNHaVZ4T01HaGpjdEpSdVh0TDdyeW1adFFwVXZoOS1NcEN5S0ZUaWE5cHZtVnBZRnh2RW4yX09XbWNKZkZ0ZHRJLU1ac1Bo?oc=5)
-
----
-
 ### [Daily supplement may help ease MS fatigue, small trial suggests - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMivAFBVV95cUxOZHFiSVdydzFkSkJvQnY3ZGFCdWhjbmloZUZULURqaHBNNE5seWYybmRGcFk4R1ljR3Q1X19aUFZpMEJXal94ZURmZXQwelBGN05kLWdPckJWYjEyQ1pyd1lsWThfSmRpV1huNGc1a2c0anNwbnpoMlY5MDdoNEFMWEF4dF9nc1JManhpUGZGem9GeWQyeUNRb3ZnLTdnck95V1FoOWJVMkZVUGxhVnBDT3d0c0FwOGF5ckVBWA?oc=5)
 
 2026-11-18
 
 Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMivAFBVV95cUxOZHFiSVdydzFkSkJvQnY3ZGFCdWhjbmloZUZULURqaHBNNE5seWYybmRGcFk4R1ljR3Q1X19aUFZpMEJXal94ZURmZXQwelBGN05kLWdPckJWYjEyQ1pyd1lsWThfSmRpV1huNGc1a2c0anNwbnpoMlY5MDdoNEFMWEF4dF9nc1JManhpUGZGem9GeWQyeUNRb3ZnLTdnck95V1FoOWJVMkZVUGxhVnBDT3d0c0FwOGF5ckVBWA?oc=5)
-
----
-
-### [Pädiatrische MS: Hohe inflammatorische Aktivität spricht für hoch wirksame Erstlinientherapie](https://news.google.com/rss/articles/CBMizgFBVV95cUxQdUNJZGtPSUxnU0tsNE12eVBtSzV1VGJpdmpFZ2NMaGFaVU56YWZNY2ZQbkJ0VHpoRVpNdnNRSGQycWpMLXZIS3ZJc1hLWFBwcTVWdFR1YkFjYl9LNXhEc0pOY0pTT3BjNDJpUF9LTDJLVEUyOVYyX3dXQ2NtSDBuVlZ0aEQyV2JpYS1LcGR5UkVYb0puN3VyeU9tOVpjRXNTMEpnRlpIOEV2V0lRVFJKMExMbXNmZzJBVFEyQk81WWp2RjUtQjhDZU5WdzMtQQ?oc=5)
-
-2026-11-17
-
-Source: [springermedizin.de](https://news.google.com/rss/articles/CBMizgFBVV95cUxQdUNJZGtPSUxnU0tsNE12eVBtSzV1VGJpdmpFZ2NMaGFaVU56YWZNY2ZQbkJ0VHpoRVpNdnNRSGQycWpMLXZIS3ZJc1hLWFBwcTVWdFR1YkFjYl9LNXhEc0pOY0pTT3BjNDJpUF9LTDJLVEUyOVYyX3dXQ2NtSDBuVlZ0aEQyV2JpYS1LcGR5UkVYb0puN3VyeU9tOVpjRXNTMEpnRlpIOEV2V0lRVFJKMExMbXNmZzJBVFEyQk81WWp2RjUtQjhDZU5WdzMtQQ?oc=5)
 
 ---
 
@@ -183,14 +141,6 @@ Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBM
 2026-11-12
 
 Source: [Spektrum der Wissenschaft](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZENCZFBJd3pGTVR4WHZNTHNoV1Vid0Z5SlNuTU9pSWNGQnVEZER6Q2dtc2dpMVlOTjh4V2F2amVSaGxyaVZmZkpCdDhaQnAwa2RUa1d5dU5WYWVLS05MaUNNWGFObll3YTVBd0d0dHVrREhoVy00QlFDVkpmRWhVdHdPNm4wN3VZR0w3Sk0yNjVwbW1vV05N?oc=5)
-
----
-
-### [Wards at two Carmarthenshire hospitals shut due to scabies outbreak - Wales Online](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUd1S3pvT0p3LWtoYWMxcjZwZEdaMlNvZnhhdzdxXzcxNjhOd0FzanMtU2gxMzZUZUtRNmhzNFEyWUpLYktGSHd1UHNpcmNONlM2Wmc5Y25NYUgwYWVJbEV1cTlwUXpWc2NxbjRtQ0NGQXlodTY4MUtzQWJmSXlUOEhNWkkwUXBBT0t1QWZSX0wwbkxZeVpNN29pONIBoAFBVV95cUxOempXSWxNeXAtMFl0WnhhX1pibXVqcVdUWlpGSVVuWjBBdFh2OEN4NXRuS3UwYTd6YjA0S0NMaXhmamdqdHJMV0hDNUdjU3JTaVp1akNxY3pxR0RVbHAwOFhqV2FsbTVOTHBFdG9mTUY4YVJmQzhMX1A2ZUZydEN6RjRwV3pEV0dIYUhLWVo5OTYwSjJ4eHVTS2pmSnRza29z?oc=5)
-
-2026-11-06
-
-Source: [Wales Online](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUd1S3pvT0p3LWtoYWMxcjZwZEdaMlNvZnhhdzdxXzcxNjhOd0FzanMtU2gxMzZUZUtRNmhzNFEyWUpLYktGSHd1UHNpcmNONlM2Wmc5Y25NYUgwYWVJbEV1cTlwUXpWc2NxbjRtQ0NGQXlodTY4MUtzQWJmSXlUOEhNWkkwUXBBT0t1QWZSX0wwbkxZeVpNN29pONIBoAFBVV95cUxOempXSWxNeXAtMFl0WnhhX1pibXVqcVdUWlpGSVVuWjBBdFh2OEN4NXRuS3UwYTd6YjA0S0NMaXhmamdqdHJMV0hDNUdjU3JTaVp1akNxY3pxR0RVbHAwOFhqV2FsbTVOTHBFdG9mTUY4YVJmQzhMX1A2ZUZydEN6RjRwV3pEV0dIYUhLWVo5OTYwSjJ4eHVTS2pmSnRza29z?oc=5)
 
 ---
 

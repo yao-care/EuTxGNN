@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ledipasvir. 10 predicted indications."
 permalink: /news/ledipasvir/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
 # Ledipasvir News
@@ -44,11 +44,173 @@ This page combines the AI-predicted indications for Ledipasvir with the latest h
 
 ## Related News (37)
 
-### [Sclerosi multipla all'esordio: a Legnago torna a camminare in 13 giorni grazie all'aferesi selettiva](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSWplT3FWcXRKRVNUaEo5WmJYZWpCNUFOZGJHaHc4cnV2YllVcE05OGF4a0NrbVFHSl91OXRRbFotWWtXdzVOYzBFUDNfc1I4bkVVX3ZLM2w5cG0wNjhhQ2pya3JmeWdOdV9WX0U0UHc5VXIzRXpMY0ZvMER5LVE0N1ZVWjY4TU1jUnIyeU5VR3loQkpOTGdLcVNoZzRUT2lxc2txbEEybXl4ZW1TckZLWmp1R0lreE9lcnBwemJOemE0MHJoTV9JZUd4RVJCRmRwTUlhM3J0RVdoVlhDeDVuSV9UQ3E?oc=5)
+### [Decrease in hepatitis B newborn vaccination could lead to disease resurgence](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdWRjcEFLQ0xOeEVMT2xzUU1jMVlxZF9RanNFb3RlT3dzSDZOeTJmRWYzNGdvNWt4MEJFa3lBN25qeTk3b1h0SEFUdnR1aFNrTDBER2JMM2FRQVZjVTRad1FHdUxscDRYQkpibURTTnl2QklBUjMzblVTd3M2VFV2S09rRFRhNmIxSVY0?oc=5)
 
-2026-12-01 <span class="news-indication-tag">sclerosi multipla</span>
+2026-12-03 <span class="news-indication-tag">hepatitis</span>
 
-Source: [Mondosanità](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSWplT3FWcXRKRVNUaEo5WmJYZWpCNUFOZGJHaHc4cnV2YllVcE05OGF4a0NrbVFHSl91OXRRbFotWWtXdzVOYzBFUDNfc1I4bkVVX3ZLM2w5cG0wNjhhQ2pya3JmeWdOdV9WX0U0UHc5VXIzRXpMY0ZvMER5LVE0N1ZVWjY4TU1jUnIyeU5VR3loQkpOTGdLcVNoZzRUT2lxc2txbEEybXl4ZW1TckZLWmp1R0lreE9lcnBwemJOemE0MHJoTV9JZUd4RVJCRmRwTUlhM3J0RVdoVlhDeDVuSV9UQ3E?oc=5)
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Substack](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdWRjcEFLQ0xOeEVMT2xzUU1jMVlxZF9RanNFb3RlT3dzSDZOeTJmRWYzNGdvNWt4MEJFa3lBN25qeTk3b1h0SEFUdnR1aFNrTDBER2JMM2FRQVZjVTRad1FHdUxscDRYQkpibURTTnl2QklBUjMzblVTd3M2VFV2S09rRFRhNmIxSVY0?oc=5)
+
+---
+
+### [HIV/AIDS-Beratung und -Tests](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWFBVERGMVljQno5d2pkempxZ0hybE9wMjFuZmZsa3lVcVJ0YzB4OWJJcHhxSmJHczdrRDktWF9UMEp3bWR0S0pRVUVHRGJja1EzMzRPN2d4OF9CV0ZTSC1wRHVDV0pSNGMycGxUZEo4SGw3OXVNUlotS1hnY3lhdG1qMXNYcC1XLWVRakZNR2hPSk1vcUVlUDM4UzE3eGtEZGhUQnhqdDFLSEh3RmFfemtJRlBTcFo1eTZz?oc=5)
+
+2026-12-02 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [maenner.media](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWFBVERGMVljQno5d2pkempxZ0hybE9wMjFuZmZsa3lVcVJ0YzB4OWJJcHhxSmJHczdrRDktWF9UMEp3bWR0S0pRVUVHRGJja1EzMzRPN2d4OF9CV0ZTSC1wRHVDV0pSNGMycGxUZEo4SGw3OXVNUlotS1hnY3lhdG1qMXNYcC1XLWVRakZNR2hPSk1vcUVlUDM4UzE3eGtEZGhUQnhqdDFLSEh3RmFfemtJRlBTcFo1eTZz?oc=5)
+
+---
+
+### [FDA approves Hibsago for chronic hepatitis B - Briefs Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0JJRUhhTV9mamlaWUtNU0N6TTlIWUFPWkpsS1lUaFNVcjdhMmZEUlZGMkpHZ28wa2JYVkJaSHl4enpUTWdsdzV5b0FaUlZ1SmI5MGFMR3d3c2pTcUM3ZDJmS3NHZURqbmhGcEE5Ni01WENjOWtpbS1Lb3g2T2M4YnRIQ2ZId3RHVlFYWjRXLTk?oc=5)
+
+2026-12-02 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">chronic hepatitis B</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication; “chronic hepatitis B” → predicted indication “chronic hepatitis B virus infection” (L5)</span>
+
+Source: [Briefs Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0JJRUhhTV9mamlaWUtNU0N6TTlIWUFPWkpsS1lUaFNVcjdhMmZEUlZGMkpHZ28wa2JYVkJaSHl4enpUTWdsdzV5b0FaUlZ1SmI5MGFMR3d3c2pTcUM3ZDJmS3NHZURqbmhGcEE5Ni01WENjOWtpbS1Lb3g2T2M4YnRIQ2ZId3RHVlFYWjRXLTk?oc=5) · [Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVXZIRVFleERlMUJteGtQcDNpbGZzZjFZT19BVThacGRpeDVTMnVRYnlnQ0RPY3NfaHIyTFA1czE3eGpWNU5LdTVyQnctTHBzOUhLMWxlUUlpQ2xtNFpvLTdGUWk0UXZQTXdkOHVwQ0JFWVhaVy1EbEpsR011REtDUzhmZF9oRXRERUd6eUItVm1pZw?oc=5)
+
+---
+
+### [Growth in the Chronic Hepatitis B Market Driven by Innovation and Increasing Applications](https://news.google.com/rss/articles/CBMingFBVV95cUxNd0x1Tm54QWVTamNmWDJiMkVGXzVUTEtxQURYdGF3VUo3a3ptdnFoOGplLWRzS0drd3NFNU5ZWmNGTGpVZzJUdmJXVGlNaFF3Z3Z5LUFPaEFLS1pXQWluMklQN1RsMEp6eDAyWE1SZk9vRk51YTNKMzlGcTIyamlQOEo2b2t1SHVQUVlRQndfcm1TRXRNMHFqTHRFMFlnUQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxNd0x1Tm54QWVTamNmWDJiMkVGXzVUTEtxQURYdGF3VUo3a3ptdnFoOGplLWRzS0drd3NFNU5ZWmNGTGpVZzJUdmJXVGlNaFF3Z3Z5LUFPaEFLS1pXQWluMklQN1RsMEp6eDAyWE1SZk9vRk51YTNKMzlGcTIyamlQOEo2b2t1SHVQUVlRQndfcm1TRXRNMHFqTHRFMFlnUQ?oc=5)
+
+---
+
+### [Lower Nitric Oxide Linked to Liver Cancer After Antiviral Hepatitis C Cure](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
+
+2026-12-02 <span class="news-drug-tag">Nitric Oxide</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
+
+---
+
+### [Leichte Sprache: Viele Menschen wissen zu wenig über Geschlechts-Krankheiten](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNTFmQmc4QmJhek1oT0FEa1MzVEtDNzIxS1BBNktySkZ4LTE0T2s5ZkpKSkVRVUQwTGkxZkxjMnA4Ml90SVBVV1UybmwySVhXV2ZTaExCaGt3bVc3RVI0NGlpV1FSdF9heDk5QVNZNXE3a09aQlZ0VzE0OEFqbzJSTG9KVlppNEVkTmJEbXJDYU5paDRQM3k2M1dJS1k2c1Q1eXNnY3BHUXJsSmxUMHc?oc=5)
+
+2026-12-02 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [MDR.de](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNTFmQmc4QmJhek1oT0FEa1MzVEtDNzIxS1BBNktySkZ4LTE0T2s5ZkpKSkVRVUQwTGkxZkxjMnA4Ml90SVBVV1UybmwySVhXV2ZTaExCaGt3bVc3RVI0NGlpV1FSdF9heDk5QVNZNXE3a09aQlZ0VzE0OEFqbzJSTG9KVlppNEVkTmJEbXJDYU5paDRQM3k2M1dJS1k2c1Q1eXNnY3BHUXJsSmxUMHc?oc=5)
+
+---
+
+### [Aids und die 80er - Wie lebte mein queerer Onkel Fred? im TV Programm: 02.12. - 16:00 - ARD alpha](https://news.google.com/rss/articles/CBMiswFBVV95cUxPWjNDaFY3R2g5MHlvaGQxOFNOZjE2eHVycFQ0dUNRX1BQMlhueEgwSjl2d1djQmxoUk5waDh5V0NiODJ3ekJUQ1FoakV5QUxVaFdqODcwMDVycGFSWmJJLTZKcTd6eGFod1E1dl91QmN6elllOVRIY2JzWkVMdlBEYWtaa3A1eV93NndxQVlzcWE5TG9Za0hianhhbnJSbHcyeFJ6a19RWldKa3FmdDNjd1pOaw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [HÖRZU](https://news.google.com/rss/articles/CBMiswFBVV95cUxPWjNDaFY3R2g5MHlvaGQxOFNOZjE2eHVycFQ0dUNRX1BQMlhueEgwSjl2d1djQmxoUk5waDh5V0NiODJ3ekJUQ1FoakV5QUxVaFdqODcwMDVycGFSWmJJLTZKcTd6eGFod1E1dl91QmN6elllOVRIY2JzWkVMdlBEYWtaa3A1eV93NndxQVlzcWE5TG9Za0hianhhbnJSbHcyeFJ6a19RWldKa3FmdDNjd1pOaw?oc=5)
+
+---
+
+### [Four-antigen mRNA vaccine lowers hepatitis B markers in chronic mouse models](https://news.google.com/rss/articles/CBMiowFBVV95cUxQV3pUUWhpTlFxRjdZYm9hWE1KRy11UHBRYkxzNGdKSmd3OXo0MUdDMkxhM2RUNDBFYTY2dlQ2SUJ5UW9oTWR0b3N0cG9OcEd4cDZLVkp3dHJDbldkR3NXT2pqRU44d29TYUItcUVueGR1VmtJSkpxNi02cmpmSEE0LW1VVUNlZWtvNVl0V09HLWUzM3NmS09OblhtU1FGSnlnZF9V?oc=5)
+
+2026-12-02 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQV3pUUWhpTlFxRjdZYm9hWE1KRy11UHBRYkxzNGdKSmd3OXo0MUdDMkxhM2RUNDBFYTY2dlQ2SUJ5UW9oTWR0b3N0cG9OcEd4cDZLVkp3dHJDbldkR3NXT2pqRU44d29TYUItcUVueGR1VmtJSkpxNi02cmpmSEE0LW1VVUNlZWtvNVl0V09HLWUzM3NmS09OblhtU1FGSnlnZF9V?oc=5)
+
+---
+
+### [Infografik: Wie stark kann sich HIV in Europa ausbreiten?](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWEFXS0VZZERHMXVFSmtvcm1QTF81Z2hHcnlmVGZjLVRvOThLdzdpWnAyZG5HNy14VlZ5VE9BWVBmX1ZhNk9YNTc5M29aYlRMM3ZvQjBJZXhvZjhYd2JsY3RuVTJ1OVpaeldZUUkxQnFOTWo3SnpLWkRpdlloN0VzN09GLWdoaFpiajdrWGJqZk5OZ3BMNkRvV1laelM?oc=5)
+
+2026-12-02 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Statista](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWEFXS0VZZERHMXVFSmtvcm1QTF81Z2hHcnlmVGZjLVRvOThLdzdpWnAyZG5HNy14VlZ5VE9BWVBmX1ZhNk9YNTc5M29aYlRMM3ZvQjBJZXhvZjhYd2JsY3RuVTJ1OVpaeldZUUkxQnFOTWo3SnpLWkRpdlloN0VzN09GLWdoaFpiajdrWGJqZk5OZ3BMNkRvV1laelM?oc=5)
+
+---
+
+### [Diagnosing MASLD in Chronic Hepatitis B - Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxPSi1GcnowX2YzV3pxMTBDdk1JZDY1Y0ItVElFMG9ELXVXZXM1QWdfTXdwQUhGa2V1RTU0QVR2bDJ5RlF0Qzg3cWs4WTZ5bnZuZUxlUVRWeV9QSk5rV1NhY1Nna2JpS2ZrM2tqTjdTY0swNUg4d3V5cWFsaWJzQXJBREJ6Qk9IMDhrTUlPSi1GazRwS294NkFCUmlXdmluUQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxPSi1GcnowX2YzV3pxMTBDdk1JZDY1Y0ItVElFMG9ELXVXZXM1QWdfTXdwQUhGa2V1RTU0QVR2bDJ5RlF0Qzg3cWs4WTZ5bnZuZUxlUVRWeV9QSk5rV1NhY1Nna2JpS2ZrM2tqTjdTY0swNUg4d3V5cWFsaWJzQXJBREJ6Qk9IMDhrTUlPSi1GazRwS294NkFCUmlXdmluUQ?oc=5)
+
+---
+
+### [Stiftung Weltbevölkerung warnt vor Rückschritten im Kampf gegen Aids - Evangelische Zeitung](https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0hCQ3ozbXY5SWh0dFVIWW5kd2tEWktEa05kZmJQM19oV1NqZlN2VzFvcy03WEg2SWlSbDdZMHBRbEJlQV9US1RYUVh5MGhpaldhbTZDZGpWREJmMkF3cFVDOGRUb1k3WjRlLVhYYTlMNy1oaG41YlNTaU1zMDF6U3JwTlpXX2xOVjRBbnl3X0dFQWlvRUZlYmk0bHItMUxlRUhyajZn?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Evangelische Zeitung](https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0hCQ3ozbXY5SWh0dFVIWW5kd2tEWktEa05kZmJQM19oV1NqZlN2VzFvcy03WEg2SWlSbDdZMHBRbEJlQV9US1RYUVh5MGhpaldhbTZDZGpWREJmMkF3cFVDOGRUb1k3WjRlLVhYYTlMNy1oaG41YlNTaU1zMDF6U3JwTlpXX2xOVjRBbnl3X0dFQWlvRUZlYmk0bHItMUxlRUhyajZn?oc=5)
+
+---
+
+### [More states nix barriers to hepatitis C cure — but many people still don’t get treated - The Miami Times](https://news.google.com/rss/articles/CBMimgJBVV95cUxPVVNoTkwwVEt2dWV4VXRWTEIweHpfUGI5eVdELTZPQXU3T2V6ZDl0UnQ2Y0h2T09Xb1BrdVlodnJiWWg1Y3ZPdy1OSE9XcXkzZFlUSGZyelJVREtKUzQ2blJhR1otVnB0U3VhMmtFRmZ6bF8zSlNVajc2ZlU4NW9xTWs4SkNfREtwYTJVMDRJVGFPRG95eEtRYlRGQlFYV3E2WVBPLVRUaVlBMlRFRXdCekNHRndFWFJBWGp1ZVNYSGxzaVlORG13czlXRDNuWmdLZVJYN045RXZ0RVQwelRmM1Q5WGI5WFVTSVBzcWNNRzNXVjF4MEVEQ3oxQ2wzaVpVc3FTSk5BVHE5dE41anBXUG0wb1ZXTm02M1HSAZoCQVVfeXFMT1VTaE5MMFRLdnVleFV0VkxCMHh6X1BiOXlXRC02T0F1N09lemQ5dFJ0NmNIdk9PV29Qa3VZaHZyYlloNWN2T3ctTkhPV3F5M2RZVEhmcnpSVURLSlM0Nm5SYUdaLVZwdFN1YTJrRUZmemxfM0pTVWo3NmZVODVvcU1rOEpDX0RLcGEyVTA0SVRhT0RveXhLUWJURkJRWFdxNllQTy1UVGlZQTJURUV3QnpDR0Z3RVhSQVhqdWVTWEhsc2lZTkRtd3M5V0QzblpnS2VSWDdOOUV2dEVUMHpUZjNUOVhiOVhVU0lQc3FjTUczV1YxeDBFREN6MUNsM2laVXNxU0pOQVRxOXRONWpwV1BtMG9WV05tNjNR?oc=5)
+
+2026-12-01 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [The Miami Times](https://news.google.com/rss/articles/CBMimgJBVV95cUxPVVNoTkwwVEt2dWV4VXRWTEIweHpfUGI5eVdELTZPQXU3T2V6ZDl0UnQ2Y0h2T09Xb1BrdVlodnJiWWg1Y3ZPdy1OSE9XcXkzZFlUSGZyelJVREtKUzQ2blJhR1otVnB0U3VhMmtFRmZ6bF8zSlNVajc2ZlU4NW9xTWs4SkNfREtwYTJVMDRJVGFPRG95eEtRYlRGQlFYV3E2WVBPLVRUaVlBMlRFRXdCekNHRndFWFJBWGp1ZVNYSGxzaVlORG13czlXRDNuWmdLZVJYN045RXZ0RVQwelRmM1Q5WGI5WFVTSVBzcWNNRzNXVjF4MEVEQ3oxQ2wzaVpVc3FTSk5BVHE5dE41anBXUG0wb1ZXTm02M1HSAZoCQVVfeXFMT1VTaE5MMFRLdnVleFV0VkxCMHh6X1BiOXlXRC02T0F1N09lemQ5dFJ0NmNIdk9PV29Qa3VZaHZyYlloNWN2T3ctTkhPV3F5M2RZVEhmcnpSVURLSlM0Nm5SYUdaLVZwdFN1YTJrRUZmemxfM0pTVWo3NmZVODVvcU1rOEpDX0RLcGEyVTA0SVRhT0RveXhLUWJURkJRWFdxNllQTy1UVGlZQTJURUV3QnpDR0Z3RVhSQVhqdWVTWEhsc2lZTkRtd3M5V0QzblpnS2VSWDdOOUV2dEVUMHpUZjNUOVhiOVhVU0lQc3FjTUczV1YxeDBFREN6MUNsM2laVXNxU0pOQVRxOXRONWpwV1BtMG9WV05tNjNR?oc=5)
+
+---
+
+### [Meadowhall in Sheffield is illuminated for World Aids Day](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VSVNMZ1NoWUxWRDFlUTVWblRiUE9RX2IyaUdZMkZtWEF4eW5XWmpOR3BWblpOMWF0amgxNW5pR0tNRTJneEdMV0o5N1JKR0h6V3lmNm1wcV9RcnQ4MkE?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VSVNMZ1NoWUxWRDFlUTVWblRiUE9RX2IyaUdZMkZtWEF4eW5XWmpOR3BWblpOMWF0amgxNW5pR0tNRTJneEdMV0o5N1JKR0h6V3lmNm1wcV9RcnQ4MkE?oc=5)
+
+---
+
+### [Antikörpertherapie macht Hoffnung auf HIV-Heilung](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMXZJVmZ6a0VHNkdKRjBjVlh5Q3ZrYjc4ZktoZG5VR3J1NUVxelZ0aE1lQ0cwaWtwMUVVXy1CRmVIUzZHRDlYblU3Z2RhamNXY3Q2Ym5ZTFotMkswZFJySHRSbl9PcWk0RlRKeXRmUTZ3Q3luTFBkY25qSHlCV3VBU3VsUnRYUQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Steady](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMXZJVmZ6a0VHNkdKRjBjVlh5Q3ZrYjc4ZktoZG5VR3J1NUVxelZ0aE1lQ0cwaWtwMUVVXy1CRmVIUzZHRDlYblU3Z2RhamNXY3Q2Ym5ZTFotMkswZFJySHRSbl9PcWk0RlRKeXRmUTZ3Q3luTFBkY25qSHlCV3VBU3VsUnRYUQ?oc=5)
+
+---
+
+### [Hepatitis B Vaccine Rate Drops in Newborns Following CDC Changes - Hep Treatment News](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ3lhOFJPN0MyVFV2OWhFRFRnaXgtdkFBREtMRlU5SG5scWdxcTZLRUZqSThfTUNVN1dtN0M0TUYwYTZUQmFwakd3eEEwZXBfTUozazFrdTN3OVZPTWRoTHo1X3ZoNk41RkV1M0pYd3c3NjF1elpOSmFLMC1heldOTHJSVUk4S0dySm81cDdnV0l0V1MzTGRF?oc=5)
+
+2026-12-01 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Hep Treatment News](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ3lhOFJPN0MyVFV2OWhFRFRnaXgtdkFBREtMRlU5SG5scWdxcTZLRUZqSThfTUNVN1dtN0M0TUYwYTZUQmFwakd3eEEwZXBfTUozazFrdTN3OVZPTWRoTHo1X3ZoNk41RkV1M0pYd3c3NjF1elpOSmFLMC1heldOTHJSVUk4S0dySm81cDdnV0l0V1MzTGRF?oc=5)
+
+---
+
+### [Liver Cancer Risk Varies by Up to Sixfold in Treated Hepatitis B Patients](https://news.google.com/rss/articles/CBMiS0FVX3lxTE93MDY5Q2h5dUxxYU1ST3A5TEt6emF5YmpyX3JtREtxRXBjUVYxbzdfbUF1OVJmbGZyLWlBR25td1l3ZnU3UnlNanRVZw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE93MDY5Q2h5dUxxYU1ST3A5TEt6emF5YmpyX3JtREtxRXBjUVYxbzdfbUF1OVJmbGZyLWlBR25td1l3ZnU3UnlNanRVZw?oc=5)
+
+---
+
+### [Screening finds 351 new HIV and hepatitis cases](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TUENGcW80RjFOYnQtczNOd1hObW9pWFZneGVvNmpnN2lpMnZlQlFoVXVlRXhVbjBqenRYU3pnQ0IwaGJrbjgtNWpNbUVKQTA3WTg1UGNLdUE3R2c?oc=5)
+
+2026-12-01 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TUENGcW80RjFOYnQtczNOd1hObW9pWFZneGVvNmpnN2lpMnZlQlFoVXVlRXhVbjBqenRYU3pnQ0IwaGJrbjgtNWpNbUVKQTA3WTg1UGNLdUE3R2c?oc=5)
 
 ---
 
@@ -56,37 +218,77 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSWpl
 
 2026-12-01 <span class="news-indication-tag">hepatitis</span>
 
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
 Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SOU5UYnVpdXNNajEwekZfNWdERUlORmVSejlaSVk3dlhMZXJILWlJd3d3WEVra1VoUVhaS0FnaGRSQXo2WFFKY3A2OG1KTzFIXzRpcVBqNi12dV9YaEE?oc=5)
 
 ---
 
-### [Saarländisches Konsortium NIKOS: KI durchsucht Bakteriengene nach MS-Wirkstoffen](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzJsQ21RaXdNQTRqdmFKRTNWWVhIZ3BtTHFvOGo1S0c2N3VJLXRiSnM0ZXV1TnBnUldJSVYtLXlsbEY4RmRKcnNPdGRTektkNHdtMmJVellVR2lkanRaRUdtLXVqNjlsMS1SNFBZN0thRGtIckVaTFV2QVREZ3NsY2JrQlpqMmRROHV3UlpoV3k4ZHpjc3ZIM1pB?oc=5)
+### [Serum hepatitis B virus markers reflect intrahepatic covalently closed circular DNA and transcriptional activity across chronic hepatitis B phases - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE16MllzVDd1NXMyQjMzQkcwWXpsREJYTnJLTnhXQWVnbE45MjZiejVramZvVzVzYW55NFBaaWxKUWd1azRlcHFFWFY0eU5saHpqS2lLZ3d2NXpUbzN3Z2VlemtidklzUU83ekE?oc=5)
 
-2026-12-01 <span class="news-indication-tag">MS</span>
+2026-12-01 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">chronic hepatitis B</span>
 
-Source: [Wissen.de](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzJsQ21RaXdNQTRqdmFKRTNWWVhIZ3BtTHFvOGo1S0c2N3VJLXRiSnM0ZXV1TnBnUldJSVYtLXlsbEY4RmRKcnNPdGRTektkNHdtMmJVellVR2lkanRaRUdtLXVqNjlsMS1SNFBZN0thRGtIckVaTFV2QVREZ3NsY2JrQlpqMmRROHV3UlpoV3k4ZHpjc3ZIM1pB?oc=5)
+<span class="news-basis">Link: “hepatitis” → original (approved) indication; “chronic hepatitis B” → predicted indication “chronic hepatitis B virus infection” (L5)</span>
 
----
-
-### [Una variante genética se asocia a una menor progresión de la esclerosis múltiple - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZkpDclhvR0RGTm9MOE41LWkwcW1CVTdwN0hrSlk0NTlFU3dRZXJKLUZxZS1XcVBaRWpPOUdQenNIeTNOUDJlQ0tQWUhFZFpVc0hZX0pHOEdsNGRjMnJtbUVnRFBqTi1GOVlRNEVjc05RM1FNbmp6YUFQc1pOeU9Nc1RHMmxhUlEyUU5JWnYzaTBLdUV6OFdfb044aEJQZGtXVW11Z0o3dnZ2eEpGQVF2WDhIYjRiNGVKSEc3VV9NVWTSAbsBQVVfeXFMTTdnSkFDaHl1bWstWEx2QTBFbWpVWG9oM1F5X2V5MW56S3JJRnVUdF9aTzF5eUpGcFdqamx5QVJKaEFRT3NSdEFONVZ1LTlvbTA2bm95bkVxd3pNYkhrcmxGRXJ4eElhc2dRMTk3U2VFWndWTVRZSDY0S05wNVRabmVPRk8zQVcxV0M2MGVpVE8teWMxRVJPd2ZPNHV5ZDR1UHc5SXNtOFB1akZKa01TOTdTN2xLS1M4TnhCcw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">esclerosis múltiple</span>
-
-Source: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZkpDclhvR0RGTm9MOE41LWkwcW1CVTdwN0hrSlk0NTlFU3dRZXJKLUZxZS1XcVBaRWpPOUdQenNIeTNOUDJlQ0tQWUhFZFpVc0hZX0pHOEdsNGRjMnJtbUVnRFBqTi1GOVlRNEVjc05RM1FNbmp6YUFQc1pOeU9Nc1RHMmxhUlEyUU5JWnYzaTBLdUV6OFdfb044aEJQZGtXVW11Z0o3dnZ2eEpGQVF2WDhIYjRiNGVKSEc3VV9NVWTSAbsBQVVfeXFMTTdnSkFDaHl1bWstWEx2QTBFbWpVWG9oM1F5X2V5MW56S3JJRnVUdF9aTzF5eUpGcFdqamx5QVJKaEFRT3NSdEFONVZ1LTlvbTA2bm95bkVxd3pNYkhrcmxGRXJ4eElhc2dRMTk3U2VFWndWTVRZSDY0S05wNVRabmVPRk8zQVcxV0M2MGVpVE8teWMxRVJPd2ZPNHV5ZDR1UHc5SXNtOFB1akZKa01TOTdTN2xLS1M4TnhCcw?oc=5)
+Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE16MllzVDd1NXMyQjMzQkcwWXpsREJYTnJLTnhXQWVnbE45MjZiejVramZvVzVzYW55NFBaaWxKUWd1azRlcHFFWFY0eU5saHpqS2lLZ3d2NXpUbzN3Z2VlemtidklzUU83ekE?oc=5)
 
 ---
 
-### [Il writer «Cibo» arrestato per droga, dopo il patteggiamento arriva il crowdfunding: «La cannabis è la mia terapia contro la sclerosi multipla» - Corriere del Veneto](https://news.google.com/rss/articles/CBMi5gJBVV95cUxOaDRUUjY0eHJObGd1TmxSOTB5UG5lRS1mUjZKOXczQmE4a2owTnJJRnNWdElRbkYtOEk2U1hOcE1DR2p4LWhCSmU0Ul83WTdmQ3hHaTlfSGYyajg5V0J1MFFXWkdhVkFiX2RvN1hQMk9WQW9QNHRKQlRtWnJGUlFUTnFaUGNTZkdfcTBOQ1huS0ZGdXJvdGJDcXUxaFR6N1FzMV9rOW9JbTdxTkZVaTVEWW45emJwb0VTNU5IZDJzUGNHNUZGcEJCMmdzSFFxcEV2aWctTHhSdGtIaDBrUGU4WkV6dzdXWnlRZE9kUUhBSjEzY1NFb01TWWZUdV9lclFnY0htdUk0WVRuUm5lcnB3LXh5V00xSFVhNlQ4SlFKVjhHWTRLaE9VdEFMOTdhRVRfbHVmcTBDeE8zX2VZQ3VnRURROTcweDczV216QmVpRHBkYWRqYzcwWVJ5cmlEdWp6enVfM0p30gHrAkFVX3lxTE8tQ1lnQlotR1NYSWxLWk9BS2kwZFBfeEg0OTh1azFWblhaNEYwa1ZlUUlnVWV5V2kzUDR2YUc4bEpOb2lMM0lVejFER0ZIbmNyR1h4R1Bra1VfcFlWTXluRnFVdFdPdmtKSUl2T01va0dfc3ppckVZZzZsU0d5R1FzZlZudm15QVNsRXZHaks1UDZMbTgxQjlhQkMtY2xoZ1VlN19Fal8zUUFvOEl0eWNwdFh4LXE5eUJIVHJBQ1B4b0lUaTFVcl9YZmkwUmt5YW0tWXNKcF9YWVRZdTZxdG92aFptS2xFVjNnWXU1dG5CLTh1d0R1TEZkR2NFbk1QYnFoTHZONDRwdkFMVjU5RkZpZ3NYZnJ5UVRBcDF0aGVLcm0tX24tQklnRzBVY0NyaXJPaUxaeU1GdGRPTXhPdlQwZUdMckppX2tMNl9ZX1FQNHVHVXhFeEotQjlqTzJublhaMnk4cUxMYnlUbw?oc=5)
+### [Diagnosi in (forte) ritardo e adolescenti fuori dalla rete di prevenzione. Perché Roma è maglia nera per Hiv e Aids](https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUNjWVRTQ1oyZlI1YXZuTU1Da2RXNXliaHZzX3ZKVjFmYWxpbWU4RFZ4clhsbTJZbFk1cTlxNS1YTXZFVnpkSGQyTDdTdjZMV3R1U0JoWC1yYUFwS1pnclRFYzM1dmEtNENEVGxFYzFDckNqMHJ6a1VpLW0yLWoxYzBDQ1U?oc=5)
 
-2026-11-26 <span class="news-indication-tag">sclerosi multipla</span>
+2026-11-30 <span class="news-indication-tag">AIDS</span>
 
-Source: [Corriere del Veneto](https://news.google.com/rss/articles/CBMi5gJBVV95cUxOaDRUUjY0eHJObGd1TmxSOTB5UG5lRS1mUjZKOXczQmE4a2owTnJJRnNWdElRbkYtOEk2U1hOcE1DR2p4LWhCSmU0Ul83WTdmQ3hHaTlfSGYyajg5V0J1MFFXWkdhVkFiX2RvN1hQMk9WQW9QNHRKQlRtWnJGUlFUTnFaUGNTZkdfcTBOQ1huS0ZGdXJvdGJDcXUxaFR6N1FzMV9rOW9JbTdxTkZVaTVEWW45emJwb0VTNU5IZDJzUGNHNUZGcEJCMmdzSFFxcEV2aWctTHhSdGtIaDBrUGU4WkV6dzdXWnlRZE9kUUhBSjEzY1NFb01TWWZUdV9lclFnY0htdUk0WVRuUm5lcnB3LXh5V00xSFVhNlQ4SlFKVjhHWTRLaE9VdEFMOTdhRVRfbHVmcTBDeE8zX2VZQ3VnRURROTcweDczV216QmVpRHBkYWRqYzcwWVJ5cmlEdWp6enVfM0p30gHrAkFVX3lxTE8tQ1lnQlotR1NYSWxLWk9BS2kwZFBfeEg0OTh1azFWblhaNEYwa1ZlUUlnVWV5V2kzUDR2YUc4bEpOb2lMM0lVejFER0ZIbmNyR1h4R1Bra1VfcFlWTXluRnFVdFdPdmtKSUl2T01va0dfc3ppckVZZzZsU0d5R1FzZlZudm15QVNsRXZHaks1UDZMbTgxQjlhQkMtY2xoZ1VlN19Fal8zUUFvOEl0eWNwdFh4LXE5eUJIVHJBQ1B4b0lUaTFVcl9YZmkwUmt5YW0tWXNKcF9YWVRZdTZxdG92aFptS2xFVjNnWXU1dG5CLTh1d0R1TEZkR2NFbk1QYnFoTHZONDRwdkFMVjU5RkZpZ3NYZnJ5UVRBcDF0aGVLcm0tX24tQklnRzBVY0NyaXJPaUxaeU1GdGRPTXhPdlQwZUdMckppX2tMNl9ZX1FQNHVHVXhFeEotQjlqTzJublhaMnk4cUxMYnlUbw?oc=5)
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [RomaToday](https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUNjWVRTQ1oyZlI1YXZuTU1Da2RXNXliaHZzX3ZKVjFmYWxpbWU4RFZ4clhsbTJZbFk1cTlxNS1YTXZFVnpkSGQyTDdTdjZMV3R1U0JoWC1yYUFwS1pnclRFYzM1dmEtNENEVGxFYzFDckNqMHJ6a1VpLW0yLWoxYzBDQ1U?oc=5)
+
+---
+
+### [More states nix barriers to hepatitis C cure — but many people still don’t get treated](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVJFTGEwbEtmZmJhcEZnMVZmOEw5MHZxZTRNdkZocExFZ3RLS25vSEI1MzZWRklZMVdPNFpSb0xua0stcTRlNVUyY0J2Z1hCTDhLTjJiRXpSRlZBMFAxUHN5VkVKUDhmc01uRllUN2hlUEJBLXNmSTNndzQtWTIxMEVObGVjVnJwODNWakp1QTJ3RGloT1dQblFZQ0l2dFVPOUF0TV9ZQjZvUlFvTURDTGJNc09PVXkt?oc=5)
+
+2026-11-30 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Stateline](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVJFTGEwbEtmZmJhcEZnMVZmOEw5MHZxZTRNdkZocExFZ3RLS25vSEI1MzZWRklZMVdPNFpSb0xua0stcTRlNVUyY0J2Z1hCTDhLTjJiRXpSRlZBMFAxUHN5VkVKUDhmc01uRllUN2hlUEJBLXNmSTNndzQtWTIxMEVObGVjVnJwODNWakp1QTJ3RGloT1dQblFZQ0l2dFVPOUF0TV9ZQjZvUlFvTURDTGJNc09PVXkt?oc=5)
+
+---
+
+### [Host Gene Interactions Influence Liver Cancer Risk in Chronic Hepatitis C](https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2FzTG5JNHhCTHlMeElVQjltVUNfeEJMRnZsOXd0SWN6U1ZGcm9ITHJBenFmSFZYdGFzSXNxSFhUWE9qV3JWbmxtTXBpLXlIUEloMXgxRl9LU1d1cWVDLTJTT1A3Z2F2c3JmeHF6YTZwaExMaTJRMURFcjI1dC1iLWdGTE8takltS2FmTzNLcVB6aGV5V3piMU5EUVRwWHM?oc=5)
+
+2026-11-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2FzTG5JNHhCTHlMeElVQjltVUNfeEJMRnZsOXd0SWN6U1ZGcm9ITHJBenFmSFZYdGFzSXNxSFhUWE9qV3JWbmxtTXBpLXlIUEloMXgxRl9LU1d1cWVDLTJTT1A3Z2F2c3JmeHF6YTZwaExMaTJRMURFcjI1dC1iLWdGTE8takltS2FmTzNLcVB6aGV5V3piMU5EUVRwWHM?oc=5)
+
+---
+
+### [Studie: Fortschritte bei HIV-Prävention in deutscher queerer Community – aber nicht für alle](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSVUd4eUotOGdxOU1yVkhSWHI3NDVNdlBfaDV6d0RXUzVQR3cyQzFjS3VLLTdSVUNsWnlWRUZ6RG9iYUFtQ3NPR2lsWjRmU2pTTDlSVllSZHVwWjFu?oc=5)
+
+2026-11-27 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Queer.de](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSVUd4eUotOGdxOU1yVkhSWHI3NDVNdlBfaDV6d0RXUzVQR3cyQzFjS3VLLTdSVUNsWnlWRUZ6RG9iYUFtQ3NPR2lsWjRmU2pTTDlSVllSZHVwWjFu?oc=5)
+
+---
+
+### [Würzburg: Rote Schleife und Aktionen zum Welt-Aids-Tag](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU2JiOWpUX1E2S0c0Z21uY1N2QllMYktnX1ZUQ056Y0pLN1FUQjlyM3BvRjRsc2ZpSGcyMWpUdzN1UGV2aUVINHZadWh2WUdsUXlqVEZfbTV5dWZjZTkwLTBEbGNEcDdMSjFZaHcxQWpCTVhwZXBubnNvZlBQeUNZSjdwbTk5OFNOU0pHS3JuTHZJYUczbmRJX01McDYweE1NcnZ6SGZUZU5vbGFkMmJDTk1HUQ?oc=5)
+
+2026-11-26 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Main-Post](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU2JiOWpUX1E2S0c0Z21uY1N2QllMYktnX1ZUQ056Y0pLN1FUQjlyM3BvRjRsc2ZpSGcyMWpUdzN1UGV2aUVINHZadWh2WUdsUXlqVEZfbTV5dWZjZTkwLTBEbGNEcDdMSjFZaHcxQWpCTVhwZXBubnNvZlBQeUNZSjdwbTk5OFNOU0pHS3JuTHZJYUczbmRJX01McDYweE1NcnZ6SGZUZU5vbGFkMmJDTk1HUQ?oc=5)
 
 ---
 
 ### [Patients in Wales wrongly told they were clear of serious infection after test error - South Wales Argus](https://news.google.com/rss/articles/CBMipgFBVV95cUxNNVhUcDdlVWNTQzY1OVREdTlaRGM4VWNzNVRXNHA2Y3VveWtkZjNLTFRaQ2FpNVRmTVcwM2VzWTBCYkJpeTA5T2ZpR2tsSWJhSjBXbEQ3aWtaTnJDVWZ2MlVnVUtDSkZBWXpHNUY3aVd0SWxkQWNaT3BKc3QwMk1IbUxJWEk4aTNWY051aUNWQnNmS3dBSlc5LXNYVXlabVh0QnVKcVF3?oc=5)
 
 2026-11-25 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [South Wales Argus](https://news.google.com/rss/articles/CBMipgFBVV95cUxNNVhUcDdlVWNTQzY1OVREdTlaRGM4VWNzNVRXNHA2Y3VveWtkZjNLTFRaQ2FpNVRmTVcwM2VzWTBCYkJpeTA5T2ZpR2tsSWJhSjBXbEQ3aWtaTnJDVWZ2MlVnVUtDSkZBWXpHNUY3aVd0SWxkQWNaT3BKc3QwMk1IbUxJWEk4aTNWY051aUNWQnNmS3dBSlc5LXNYVXlabVh0QnVKcVF3?oc=5)
 
@@ -96,6 +298,8 @@ Source: [South Wales Argus](https://news.google.com/rss/articles/CBMipgFBVV95cUx
 
 2026-11-23 <span class="news-indication-tag">hepatitis</span>
 
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
 Source: [Diario de Sevilla](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTk5MbU9LQUpIbWN2NmlEdDdsYVJZNkpkOXRLdzZoY2RGQ2JPOVZHX0loRnpLN3lLSWhKNFF0SndYeU1HemM1OEFLNDFMUHIxVk93b2d5Rmdvejd0cm1mRXAtVXhYamFtTHhzYU95U2VPTnZ4UnBRb2UwNDRQQmN1T1ZIa1ZvdUgzemc2dzlORUR5bzF2b0VsQ3l30gGfAUFVX3lxTE1MWFhoZDVGb2x3WldMZUpCaFZqNk1hdmkyRHZoNjFzVl9kMjNhSlQyVzRrZkdzZTc1N19fbS1kTHUwZmRjYWdTZGt2THdQaWtkRU5fejQ3TE9qVzRtLS1VWW5zWUFzejdMZU5INk56Qjk4WWRDMlN0Y1NLWkNBMkRCaWc1VzN2S0hkYWo5Mk1DdlFNMzhzNjkwd3ctdnlxVQ?oc=5)
 
 ---
@@ -104,15 +308,9 @@ Source: [Diario de Sevilla](https://news.google.com/rss/articles/CBMimgFBVV95cUx
 
 2026-11-22 <span class="news-indication-tag">hepatitis</span>
 
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
 Source: [iSanidad](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaTREcTBRNkNxWDZWSmNidGFTX1J1dVdqVGtZMnNMUnlNOEFUVmxQeFVKUWFBQTY1MjRWN1lGM2Z3eWlCSDZycU9rY2VTSTR4NFJwT1BaUGtRWG9vcVcxNTc3dkNwVVd0TDZ4Z3BDUHhRYkxqUW5UMWxjQ2RPN1JuS3JxZi1jRmdKY0l6ZUtsbXJySEZycE14cVVfZFU3eHA3ajctRUZCR1M2RC1FSlhQV1NnaXZMUC1pYWlfazg4eUhQVl9GLTQ5MUUxTWp3MFZ3T2piVDN3?oc=5)
-
----
-
-### [CAR-T-Zellen bei Multipler Sklerose: Vielversprechendes Prinzip mit ungewisser Zukunft](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQblp5bXRhY1ZkZjdFOEVsdTQwanlRbjBrNGFlYVJTU01odWhBc2xBZVo2bk9GNHozQjhZOWg5VG44Y1MyVVM1Ujk4Y3FXMkpxTUptV2lnYlhVbFZyY2I2ZWF3ZlpaVWNEa24zMTBtZVltR25NMzJWUjF5Xzk1OXI2QzNYamVFWHZYVUQ4NFdDYS14YWJiMHBCNUZ2Y2V2b2FvVW5CR1l6MHpLZ1RkTXZYZFVuMUNqcTMtaHZEemcyeEZVX3Y2ek5wSUpkUHpKMVlNVmsybg?oc=5)
-
-2026-11-20 <span class="news-indication-tag">MS</span>
-
-Source: [springermedizin.de](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQblp5bXRhY1ZkZjdFOEVsdTQwanlRbjBrNGFlYVJTU01odWhBc2xBZVo2bk9GNHozQjhZOWg5VG44Y1MyVVM1Ujk4Y3FXMkpxTUptV2lnYlhVbFZyY2I2ZWF3ZlpaVWNEa24zMTBtZVltR25NMzJWUjF5Xzk1OXI2QzNYamVFWHZYVUQ4NFdDYS14YWJiMHBCNUZ2Y2V2b2FvVW5CR1l6MHpLZ1RkTXZYZFVuMUNqcTMtaHZEemcyeEZVX3Y2ek5wSUpkUHpKMVlNVmsybg?oc=5)
 
 ---
 
@@ -120,15 +318,9 @@ Source: [springermedizin.de](https://news.google.com/rss/articles/CBMi1AFBVV95cU
 
 2026-11-20 <span class="news-indication-tag">hepatitis</span>
 
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
 Source: [https://mt-portal.de/](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmo3NFZ0SXRwWGZ0SjFlUy1NaHpzamwyWWh2MW03djVRYnBIeUFuT0NxcURDU00wOXc0blJBdHpHSVlzSTdCOXRyLVBnUWdEQVVEMDhFS3ZoRjlidk0zdTR1TWY5YlU3aDA2U2RacVlhMmp1TkRvb2RBU2x4LWpHRWNSbVFPRlA0ekRyelZyaTdmVFZTblhEVUd2Y1BvazJ5Z0E?oc=5)
-
----
-
-### [Reunión Anual SEN: Lo que comen, cómo se mueven y sus hábitos de vida influyen en los pacientes con esclerosis múltiple - IM Médico](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaUM4aEJQbVZHREloU0RVby1vb2FoTkpnam5TZDVKem9HOE9lYkswNEZWRDlEN1JpTlhBbWNOM1dZYncxVzlMRE1fVnZuS0ZlaHBqNEVKR0RjV285OF9Id2JJQTFHUmZ0N3lHY0dCbVp1cVp1ME9Eb252c3c2RkNyTy1MVm80bXNqYnBReHYxajhkTG04ZjVwb0RqRG5jYVBMTzF5QkQxeGlZQUo4RFVDRm8zVUhYYjJnOXfSAbQBQVVfeXFMTy1HS2c5a0Z2bE8xWVJpLVJWdFBPbHRFNmhiR0pHUk0zblV5akNPYk9wSUhqM1U4eVFBSUU5Z0NaMmcyYTVsMUpCNkEzVXQ0UDlYM2w2MW82eVB6dEtkc09EMFpYLTB3Rmg0WURsdGhmcUtCWTF3SHY5U1Z2NHRCX0NMZWo5M2pKaEhES1prZmRzZ2FvVzdvc2d1LVRaZTVsTmFES2NsZWxpYUdDdzAtbnJGNEpz?oc=5)
-
-2026-11-20 <span class="news-indication-tag">esclerosis múltiple</span>
-
-Source: [IM Médico](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaUM4aEJQbVZHREloU0RVby1vb2FoTkpnam5TZDVKem9HOE9lYkswNEZWRDlEN1JpTlhBbWNOM1dZYncxVzlMRE1fVnZuS0ZlaHBqNEVKR0RjV285OF9Id2JJQTFHUmZ0N3lHY0dCbVp1cVp1ME9Eb252c3c2RkNyTy1MVm80bXNqYnBReHYxajhkTG04ZjVwb0RqRG5jYVBMTzF5QkQxeGlZQUo4RFVDRm8zVUhYYjJnOXfSAbQBQVVfeXFMTy1HS2c5a0Z2bE8xWVJpLVJWdFBPbHRFNmhiR0pHUk0zblV5akNPYk9wSUhqM1U4eVFBSUU5Z0NaMmcyYTVsMUpCNkEzVXQ0UDlYM2w2MW82eVB6dEtkc09EMFpYLTB3Rmg0WURsdGhmcUtCWTF3SHY5U1Z2NHRCX0NMZWo5M2pKaEhES1prZmRzZ2FvVzdvc2d1LVRaZTVsTmFES2NsZWxpYUdDdzAtbnJGNEpz?oc=5)
 
 ---
 
@@ -136,23 +328,9 @@ Source: [IM Médico](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaUM4aE
 
 2026-11-19 <span class="news-indication-tag">hepatitis</span>
 
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
 Source: [Tagesspiegel](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMDI5YmZVbDlGUHA3VTRVbHNiQ015M3JGeVF5Q2ZnLWxMNE1RTmJRcF9OOUdTczlGXzZpWVZxV0dBcFVHMlFQZG1HdXFfWmNUUTlTNTc1TEZpdjA1NWMxcDhCSjJNajc0dkY5RFU1Ni05a0twTlBfNlJXTzVkczVQOXdGbE1lLU9mVm9MaGc1dFBMbmh4dE5PVnJLWQ?oc=5)
-
----
-
-### [Scientists identify molecule that may boost brain repair in multiple sclerosis - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMisgFBVV95cUxOMnpQY2gyWWVoTHNrcTVsVmJ3T1dMTHZia2hJMFRFRDZGRnJoR1JUQ1FnYWJMMXVJR0xWZjI1Mk4wazBZU29HSjFKUWFlX21pNmNYcUt6TFpfYWh5ZEFzRHc2cHhSZWpGa015cVJUdFVSdEFDVlRuRm1SLVQ2dk9sYUlmak5kYWdVSVlFWUxSOUY2V0lmSVh5ZkJvZk9aVlVLSUh5b2VhWjRPTmtxNk9PM0VB?oc=5)
-
-2026-11-19 <span class="news-indication-tag">multiple sclerosis</span>
-
-Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMisgFBVV95cUxOMnpQY2gyWWVoTHNrcTVsVmJ3T1dMTHZia2hJMFRFRDZGRnJoR1JUQ1FnYWJMMXVJR0xWZjI1Mk4wazBZU29HSjFKUWFlX21pNmNYcUt6TFpfYWh5ZEFzRHc2cHhSZWpGa015cVJUdFVSdEFDVlRuRm1SLVQ2dk9sYUlmak5kYWdVSVlFWUxSOUY2V0lmSVh5ZkJvZk9aVlVLSUh5b2VhWjRPTmtxNk9PM0VB?oc=5)
-
----
-
-### [La efinopegdutida resuelve la esteatohepatitis metabólica en más de la mitad de los pacientes](https://news.google.com/rss/articles/CBMiywFBVV95cUxPdk0yNnVDRm1hWjRFNkNqamdLTjlGOXdnM0JrS2pJWjNnQ004bHNNSUZfaWEyNTF1R3AwUGotc1JTNmdsUG85XzlLaWNDbWhaeWgxcE5RYkw1dk9PazVYS016bWtfcTJueFA2aVJwWUNTNS13a3lqd1FacmRsS3lYSEp0QS1PM3V6SUhvUkNGSnBkZ0pWVzZna3pGYk5CTE12dHRsWE9lX2E4REs0b1FXVUpHYW0tNzlkS1B2SjNnbVk3azAzZTBuSDJHcw?oc=5)
-
-2026-11-19 <span class="news-indication-tag">hepatitis</span>
-
-Source: [Univadis](https://news.google.com/rss/articles/CBMiywFBVV95cUxPdk0yNnVDRm1hWjRFNkNqamdLTjlGOXdnM0JrS2pJWjNnQ004bHNNSUZfaWEyNTF1R3AwUGotc1JTNmdsUG85XzlLaWNDbWhaeWgxcE5RYkw1dk9PazVYS016bWtfcTJueFA2aVJwWUNTNS13a3lqd1FacmRsS3lYSEp0QS1PM3V6SUhvUkNGSnBkZ0pWVzZna3pGYk5CTE12dHRsWE9lX2E4REs0b1FXVUpHYW0tNzlkS1B2SjNnbVk3azAzZTBuSDJHcw?oc=5)
 
 ---
 
@@ -160,15 +338,9 @@ Source: [Univadis](https://news.google.com/rss/articles/CBMiywFBVV95cUxPdk0yNnVD
 
 2026-11-19 <span class="news-indication-tag">epatite</span>
 
+<span class="news-basis">Link: “epatite” → original (approved) indication</span>
+
 Source: [CataniaToday](https://news.google.com/rss/articles/CBMinAFBVV95cUxPZmxMUkZXQ3dPZ2lMSHhhM3dobURWaG8zdHpYT1h4NXRHMjYyOXFqNFFUSDRBdXYxcWpuMVByQkNOWU5PbVNtNnBlTTZaNmtjUzZBR0wzemJ4UTVmYm45NFBUWnlacGdMdTdzck5ncVNTcHc1YlNRUTdiaHFyTXo5N0RFOUV1TjZDRXNCdkcwMnZXdXNiQXY0UVJRWHg?oc=5)
-
----
-
-### [MS war lange Utopie: „Ich fühle mich wie ein Frosch in heißem Wasser“](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVXN3bHJlRkFRTnBHaW82UUdZajdGSlhjLXQtWGRwdW90c1VGT1lILTBOVVZrcFh0UE9NZlNodWN1alZRRTlpRGdlQkJMaENNcWtxOVl1cnYzQzJXSGdxbDVtS080OHoySmdzSkxCWE5qZXlKQjAtVHhMY3BZS0hGRmczaXZhZmxOT01mM3ctM2h1dWFXOHNHaVZ4T01HaGpjdEpSdVh0TDdyeW1adFFwVXZoOS1NcEN5S0ZUaWE5cHZtVnBZRnh2RW4yX09XbWNKZkZ0ZHRJLU1ac1Bo?oc=5)
-
-2026-11-19 <span class="news-indication-tag">MS</span>
-
-Source: [Come-on](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVXN3bHJlRkFRTnBHaW82UUdZajdGSlhjLXQtWGRwdW90c1VGT1lILTBOVVZrcFh0UE9NZlNodWN1alZRRTlpRGdlQkJMaENNcWtxOVl1cnYzQzJXSGdxbDVtS080OHoySmdzSkxCWE5qZXlKQjAtVHhMY3BZS0hGRmczaXZhZmxOT01mM3ctM2h1dWFXOHNHaVZ4T01HaGpjdEpSdVh0TDdyeW1adFFwVXZoOS1NcEN5S0ZUaWE5cHZtVnBZRnh2RW4yX09XbWNKZkZ0ZHRJLU1ac1Bo?oc=5)
 
 ---
 
@@ -176,31 +348,9 @@ Source: [Come-on](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVXN3bHJlR
 
 2026-11-18 <span class="news-indication-tag">hepatitis</span>
 
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
 Source: [idw - Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ETGpuRGtQZTFadWgxaE1QZHhVcmptTUJoQTZUMWRHMkdjU1VLUTA5alYtWjRSQ2pIRDhSek5KVDBCT3UtdkxXV29pQQ?oc=5)
-
----
-
-### [Daily supplement may help ease MS fatigue, small trial suggests - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMivAFBVV95cUxOZHFiSVdydzFkSkJvQnY3ZGFCdWhjbmloZUZULURqaHBNNE5seWYybmRGcFk4R1ljR3Q1X19aUFZpMEJXal94ZURmZXQwelBGN05kLWdPckJWYjEyQ1pyd1lsWThfSmRpV1huNGc1a2c0anNwbnpoMlY5MDdoNEFMWEF4dF9nc1JManhpUGZGem9GeWQyeUNRb3ZnLTdnck95V1FoOWJVMkZVUGxhVnBDT3d0c0FwOGF5ckVBWA?oc=5)
-
-2026-11-18 <span class="news-indication-tag">multiple sclerosis</span>
-
-Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMivAFBVV95cUxOZHFiSVdydzFkSkJvQnY3ZGFCdWhjbmloZUZULURqaHBNNE5seWYybmRGcFk4R1ljR3Q1X19aUFZpMEJXal94ZURmZXQwelBGN05kLWdPckJWYjEyQ1pyd1lsWThfSmRpV1huNGc1a2c0anNwbnpoMlY5MDdoNEFMWEF4dF9nc1JManhpUGZGem9GeWQyeUNRb3ZnLTdnck95V1FoOWJVMkZVUGxhVnBDT3d0c0FwOGF5ckVBWA?oc=5)
-
----
-
-### [Pädiatrische MS: Hohe inflammatorische Aktivität spricht für hoch wirksame Erstlinientherapie](https://news.google.com/rss/articles/CBMizgFBVV95cUxQdUNJZGtPSUxnU0tsNE12eVBtSzV1VGJpdmpFZ2NMaGFaVU56YWZNY2ZQbkJ0VHpoRVpNdnNRSGQycWpMLXZIS3ZJc1hLWFBwcTVWdFR1YkFjYl9LNXhEc0pOY0pTT3BjNDJpUF9LTDJLVEUyOVYyX3dXQ2NtSDBuVlZ0aEQyV2JpYS1LcGR5UkVYb0puN3VyeU9tOVpjRXNTMEpnRlpIOEV2V0lRVFJKMExMbXNmZzJBVFEyQk81WWp2RjUtQjhDZU5WdzMtQQ?oc=5)
-
-2026-11-17 <span class="news-indication-tag">MS</span>
-
-Source: [springermedizin.de](https://news.google.com/rss/articles/CBMizgFBVV95cUxQdUNJZGtPSUxnU0tsNE12eVBtSzV1VGJpdmpFZ2NMaGFaVU56YWZNY2ZQbkJ0VHpoRVpNdnNRSGQycWpMLXZIS3ZJc1hLWFBwcTVWdFR1YkFjYl9LNXhEc0pOY0pTT3BjNDJpUF9LTDJLVEUyOVYyX3dXQ2NtSDBuVlZ0aEQyV2JpYS1LcGR5UkVYb0puN3VyeU9tOVpjRXNTMEpnRlpIOEV2V0lRVFJKMExMbXNmZzJBVFEyQk81WWp2RjUtQjhDZU5WdzMtQQ?oc=5)
-
----
-
-### [Experimental MS therapy reduces damage, helps repair myelin in mice - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMitgFBVV95cUxQa1pBZzBPTVB6cDE2TXlxOEZvNUM3UUY0d3pVeVZPUE1UNEZiYW1EcUp3VUFLeHpscURmSjloZHRLa2pVaEkwdzlnZF9sZGdnWmd1WjZjLTlXaExob3RPR1NyV29LNDA3bTZ5TDVzS2lpWDlhZHNyNjhjT0FQVkNwMWQ1U0ptWUppYlQ5ZTd5VFd5Z3Y3eGh5WjBFRkR3TmFEc0tPT2pUNE9yQmpPUV9nclNjeFgyZw?oc=5)
-
-2026-11-17 <span class="news-indication-tag">multiple sclerosis</span>
-
-Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMitgFBVV95cUxQa1pBZzBPTVB6cDE2TXlxOEZvNUM3UUY0d3pVeVZPUE1UNEZiYW1EcUp3VUFLeHpscURmSjloZHRLa2pVaEkwdzlnZF9sZGdnWmd1WjZjLTlXaExob3RPR1NyV29LNDA3bTZ5TDVzS2lpWDlhZHNyNjhjT0FQVkNwMWQ1U0ptWUppYlQ5ZTd5VFd5Z3Y3eGh5WjBFRkR3TmFEc0tPT2pUNE9yQmpPUV9nclNjeFgyZw?oc=5)
 
 ---
 
@@ -208,15 +358,9 @@ Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBM
 
 2026-11-17 <span class="news-indication-tag">hepatitis</span>
 
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
 Source: [Madrid Norte 24 horas](https://news.google.com/rss/articles/CBMihgJBVV95cUxPRi10VUMtLW44amQ1QmlQTnBybVhnVkRKRkxURDl6eWJpaEtjTnJDSkg5Nk5YT1FubENwVnBlWVZYQU15UXBFTHplVk9sZWt4eWVpUG9YNVpLdkdTX0J1RlY1di1Lb2FIY2JIY1hHcFRiY19JOFJQY3BWQWwtZG5QVFB1bmljWlVjb1l6S0pnVW5rck8tNGFkRmtlWnZaRVRuaV9rNGQxZExrUmc2QTcyaVF0a2ZHMXY4XzdoY2JEWVE5aWk3Xy1MbEhsUWNTTGRiWS1lUGE0bnVHYzJIWV9VSW95dlhIUVhUdVpKX1EySUZlSjJpbW1xaWE5czd0T0xoMkdkZWh30gGLAkFVX3lxTE9EdEl2MHJxdy16YzJIZTU2bmhYOHREbk13R2o3VTlEMzBXenBqdExiTHR5czBpRW9CcnQ4S05ITXFUMUc2c3JDaFNWekdPREgzNUtickQ5WnlKU2M0QnV0SmU0cFFkVkNWbGpBcy1TZ2hJYS1PV0tULUYydGlpcnp4MGdMVVNSUFFjXzg5R1E5M0kyV2szaGNqWnRrVUg5SlQyb1ZrUlk3ejBkWWpNTy1mYUU5dEo0MHB1cnBRNHZRNWJTNFBwVFg2a1BJejNMS2VtaGQ2NDQ4MTdnLS1iQlVLY3hhamRIXzJ4Y0Nzb25nRkxFRkpUVFFhQ0dpcVhhS0Z4bjJFNHNrTTNESQ?oc=5)
-
----
-
-### [Cholesterol, inflammation shifts tied to disability in progressive MS - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVzRfNS12eTdUYnRTd3JrS0R4V1RtWUpGQ0t5ZERSeWotN3ZNU0FMS0FnUDJVd2JtVVMxSS1OeUpmSFFEb3c5ZjVjNkFYNlZtd0QtSFNWMGp4UUJuc0pyd3VCOC1KXzFiX3ZCMmFneWlxS3pwYThkZmJ6VDlmWGNiSWJxemhqWXlXNGUtU3pobmxuSzF0UzRaTjFPOEZGSUhRSzBBVGxzbllEdUZSU2F0eV9jdmFDZFdOVjhDbG41aUJWQQ?oc=5)
-
-2026-11-16 <span class="news-indication-tag">multiple sclerosis</span>
-
-Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVzRfNS12eTdUYnRTd3JrS0R4V1RtWUpGQ0t5ZERSeWotN3ZNU0FMS0FnUDJVd2JtVVMxSS1OeUpmSFFEb3c5ZjVjNkFYNlZtd0QtSFNWMGp4UUJuc0pyd3VCOC1KXzFiX3ZCMmFneWlxS3pwYThkZmJ6VDlmWGNiSWJxemhqWXlXNGUtU3pobmxuSzF0UzRaTjFPOEZGSUhRSzBBVGxzbllEdUZSU2F0eV9jdmFDZFdOVjhDbG41aUJWQQ?oc=5)
 
 ---
 
@@ -224,47 +368,9 @@ Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBM
 
 2026-11-13 <span class="news-indication-tag">hepatitis</span>
 
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
 Source: [Bristol Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxPVC11ZTlXVy01eDlZYk5uYTB1a2pHUnRnQnFnVVNjV1hpNGlwSHZMWk0xelp3cnBpYnphc0lwX2prV3JlSjNiR3YxVGVDSHlPdXNQdGtFbFlXdlZhWkxwTjZJdzZmMUJkbVB2MlpMRjhpTVloYlBZT3R2b0t1a3dteGNTdzlkaF84MERSX0F1M1BnbWxuR0tvbw?oc=5)
-
----
-
-### [Il neurologo Martino: «La sclerosi multipla si può tenere a lungo sotto controllo» - Corriere della Sera](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNV19nZ0c2SWpRZTJBN1VPa2Nud1lhNFRZeFJMU0ZWWHBIcGpkeG5ZZlVDSzJsMkRRT0pPRWpLdlVKXzExVm5jQ1g4bGEtVHZ3dVpzRUQ3NVh4aWFLcGQ0SXlFSl9idHdZVC1xN3gxQWVJZmUyYkhEYkRNMU9uREN4eE1uSXRGV2FoZllTdkd1d1pMd29EX2dsbVoybG5ObmljX3NGUUoyOXd4MDdWdS05enc0VG5JNnlsa0Nud09Qbm1XRnJwUXFZNF95VG1KU0RsYmp3aDBHQ0NQMGpmQndqNmZ4bWM3S0lBTFloN2RvcTdiVmY1dVVGS0VYRlNkZGsxLXVxajN1R3BTVjlpQUlIdzZMOThnalZQQUxDbE93dGxaQ0tQUWozUkU3cUFKSU8xX1cxMFowY0FoNjRScUlHedIBxgJBVV95cUxNYjBQYzBPUVRMaEpUdFUwRGxLVnV2SHRISW15RF8tOEItWVpYR0dSLXNtNDRfX3dTV05TTS1yTktObGdFQ25iQ01Dcl9ZY1Frdzc4SVp4OW1CSERoejVrNDNIWW1pY1ZJaHdueWhjdGxwUDBUcFM0ZG9hZUNvSkE1b3doaGdIN2pNMGFFS2hKV1cyR0lIZnVpaHpXZHU5bnBKLVlpSGdURVZSR05tZkVFSzBXQTk2YUYyQmx3QWZRU1V0Tkp5ME1tRmhCLUllbzhZRmk3dThKVDl6cU1wX0ZMVWNtTGNnLXkwVWgwbngtVXZSUFNMSlRONGxGVm9jTVFYNkpwSk5zOTgwUDFPakZWcnFHdWViWVE0S2ZGYm11Q3ZUUUktUmlXZ1pSTEZKelB2T1I5c29HT0wteUVIbkg3OXAwVzdKdw?oc=5)
-
-2026-11-13 <span class="news-indication-tag">sclerosi multipla</span>
-
-Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNV19nZ0c2SWpRZTJBN1VPa2Nud1lhNFRZeFJMU0ZWWHBIcGpkeG5ZZlVDSzJsMkRRT0pPRWpLdlVKXzExVm5jQ1g4bGEtVHZ3dVpzRUQ3NVh4aWFLcGQ0SXlFSl9idHdZVC1xN3gxQWVJZmUyYkhEYkRNMU9uREN4eE1uSXRGV2FoZllTdkd1d1pMd29EX2dsbVoybG5ObmljX3NGUUoyOXd4MDdWdS05enc0VG5JNnlsa0Nud09Qbm1XRnJwUXFZNF95VG1KU0RsYmp3aDBHQ0NQMGpmQndqNmZ4bWM3S0lBTFloN2RvcTdiVmY1dVVGS0VYRlNkZGsxLXVxajN1R3BTVjlpQUlIdzZMOThnalZQQUxDbE93dGxaQ0tQUWozUkU3cUFKSU8xX1cxMFowY0FoNjRScUlHedIBxgJBVV95cUxNYjBQYzBPUVRMaEpUdFUwRGxLVnV2SHRISW15RF8tOEItWVpYR0dSLXNtNDRfX3dTV05TTS1yTktObGdFQ25iQ01Dcl9ZY1Frdzc4SVp4OW1CSERoejVrNDNIWW1pY1ZJaHdueWhjdGxwUDBUcFM0ZG9hZUNvSkE1b3doaGdIN2pNMGFFS2hKV1cyR0lIZnVpaHpXZHU5bnBKLVlpSGdURVZSR05tZkVFSzBXQTk2YUYyQmx3QWZRU1V0Tkp5ME1tRmhCLUllbzhZRmk3dThKVDl6cU1wX0ZMVWNtTGNnLXkwVWgwbngtVXZSUFNMSlRONGxGVm9jTVFYNkpwSk5zOTgwUDFPakZWcnFHdWViWVE0S2ZGYm11Q3ZUUUktUmlXZ1pSTEZKelB2T1I5c29HT0wteUVIbkg3OXAwVzdKdw?oc=5)
-
----
-
-### [El remibrutinib reduce los brotes de esclerosis múltiple](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYndWWGRGc3h5U1RZTEtOeGNpanhaQlRwaXFhSzlzNEhtRXVQZnU5c3dWWmxoR01STWtNekhLRjFscFFEc0kydG80cEhTcWlZb1pBZ3BzdGFVRGE0Vk1nZW5oblRWbXQ1cENXOFRyMENIcFF0WE1kVWgxcEVzUGZJZ2JyUVphSGtjYXRPenhyQ2hTN0xHWGNZNURVY3FFeWpyaHc?oc=5)
-
-2026-11-13 <span class="news-drug-tag">Ibrutinib</span> <span class="news-indication-tag">esclerosis múltiple</span>
-
-Source: [Univadis](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYndWWGRGc3h5U1RZTEtOeGNpanhaQlRwaXFhSzlzNEhtRXVQZnU5c3dWWmxoR01STWtNekhLRjFscFFEc0kydG80cEhTcWlZb1pBZ3BzdGFVRGE0Vk1nZW5oblRWbXQ1cENXOFRyMENIcFF0WE1kVWgxcEVzUGZJZ2JyUVphSGtjYXRPenhyQ2hTN0xHWGNZNURVY3FFeWpyaHc?oc=5)
-
----
-
-### [El remibrutinib reduce los brotes de esclerosis múltiple](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTV9iTXZWQmFTNWh0ZktPbmxsaV9UdHc2bnA0WDBLRGdfT1RWa2J1NW4teHZ2X19qRFdJSm8xQzVCcU5ySTY1ZXdTSkY3LWZkTkZWWFR4Z2ZackJ5Z1R5SjQwMmRfVG5JTjNOVmRhQmZ1T1lJMXpwMFhrSzJmUHdYSzdUVVh6Smc2b2NucEcwY2FRd1NPZEczdy10V2l5ampla2FHdzFRNWRHV3JseDM3NVFwZXMzSDZYTmFxNDZUTmxmWjlSMkRsYWlhRWdwSnlBUncyUEZKdXE2UQ?oc=5)
-
-2026-11-13 <span class="news-drug-tag">Ibrutinib</span> <span class="news-indication-tag">esclerosis múltiple</span>
-
-Source: [Univadis](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTV9iTXZWQmFTNWh0ZktPbmxsaV9UdHc2bnA0WDBLRGdfT1RWa2J1NW4teHZ2X19qRFdJSm8xQzVCcU5ySTY1ZXdTSkY3LWZkTkZWWFR4Z2ZackJ5Z1R5SjQwMmRfVG5JTjNOVmRhQmZ1T1lJMXpwMFhrSzJmUHdYSzdUVVh6Smc2b2NucEcwY2FRd1NPZEczdy10V2l5ampla2FHdzFRNWRHV3JseDM3NVFwZXMzSDZYTmFxNDZUTmxmWjlSMkRsYWlhRWdwSnlBUncyUEZKdXE2UQ?oc=5)
-
----
-
-### [New MRI technique may reveal signs of myelin repair in multiple sclerosis - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDVLbV9pc1RpTXFTdTBLbU5rOFg1R1ROV0p4dWdCa3ZoY2QzREtKRGlDVXJNY2RQSW80TG5UUXN4YmNBYUYyZU1OY2ZGa2c4TndUZlg0QkQxdFBNT2U1VEduU082RnkwcUpGazJ4OHkwOHNBOTdoQnM4amkxcWUzQUFGeHpRenRwS2lzMzctM0Z6SndXWFVjQ2pHZm96MW0xQjYzMUdsdnVoZmJkNkZodzBwU0VXOGwtd0Voc1BlVUU?oc=5)
-
-2026-11-12 <span class="news-indication-tag">multiple sclerosis</span>
-
-Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDVLbV9pc1RpTXFTdTBLbU5rOFg1R1ROV0p4dWdCa3ZoY2QzREtKRGlDVXJNY2RQSW80TG5UUXN4YmNBYUYyZU1OY2ZGa2c4TndUZlg0QkQxdFBNT2U1VEduU082RnkwcUpGazJ4OHkwOHNBOTdoQnM4amkxcWUzQUFGeHpRenRwS2lzMzctM0Z6SndXWFVjQ2pHZm96MW0xQjYzMUdsdnVoZmJkNkZodzBwU0VXOGwtd0Voc1BlVUU?oc=5)
-
----
-
-### [Multiple Sklerose: Hochaktive Hirnregionen sind besonders gefährdet - Spektrum der Wissenschaft](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZENCZFBJd3pGTVR4WHZNTHNoV1Vid0Z5SlNuTU9pSWNGQnVEZER6Q2dtc2dpMVlOTjh4V2F2amVSaGxyaVZmZkpCdDhaQnAwa2RUa1d5dU5WYWVLS05MaUNNWGFObll3YTVBd0d0dHVrREhoVy00QlFDVkpmRWhVdHdPNm4wN3VZR0w3Sk0yNjVwbW1vV05N?oc=5)
-
-2026-11-12 <span class="news-indication-tag">Multiple Sklerose</span>
-
-Source: [Spektrum der Wissenschaft](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZENCZFBJd3pGTVR4WHZNTHNoV1Vid0Z5SlNuTU9pSWNGQnVEZER6Q2dtc2dpMVlOTjh4V2F2amVSaGxyaVZmZkpCdDhaQnAwa2RUa1d5dU5WYWVLS05MaUNNWGFObll3YTVBd0d0dHVrREhoVy00QlFDVkpmRWhVdHdPNm4wN3VZR0w3Sk0yNjVwbW1vV05N?oc=5)
 
 ---
 
@@ -272,23 +378,9 @@ Source: [Spektrum der Wissenschaft](https://news.google.com/rss/articles/CBMilwF
 
 2026-11-09 <span class="news-indication-tag">hepatitis</span>
 
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
 Source: [EL PAÍS](https://news.google.com/rss/articles/CBMikgJBVV95cUxQQ2NxeE9KMXJnM08ta3BoZGJ6TlBZS0dpdjNGYmhrb1I1akh2N2F0VWFZWmpRdGFSSGFkN0Jwd2R1eFhtUzJPeVVlbUxxVWJsMzluV083U1laSjdBa085OVZNajl6SDktNGluOUlWZmJ6V0hTRGktSXNMZ2lNQ2M3THdxd1VnbVZBQ0VpUzV6ZlQyYkJLTEliZTcxNWl0bkRBRGgwMjFIMTBrUnd0SnZTc0N6clZIbmk4R0JDYU4xUjhlNXBRR3lwTVc0WnAxZmttcUFCQXdPT0w5ZlJJZWlZeFZxS0V2Vmx6dXlucVlHQ1I0a1cyMktBeWNYRUlXWHFpRkNHV01DeG15OXBiMkRmUHN30gGmAkFVX3lxTFA2TzRtTUtwS1lURzE5aWlQUVpyNkJVc1JqV0RLRnE1UV9qSlBvOGxoU05NMk9oTEVESXBheE85ckVPTkhrMjlnY0Juc2c2ajNIUlJhMzRFaUFucEhwREFUODZyWW9WTFV2WDJ1WnA5ektBQkROMWxuVnR6NHFEcGRqOW1mYXdLTU1hR3ZLT2Jla1E2UGV0Z0lqZ0VNRVdYNnIydHhvcVhHLUxrTHE0TUVJWW1YM3A3N0JsSkpMT0ZhaEtDaE1zaUMzVWNvR2tHR25rbzdyMllwY2Q5ak1WdEhHaXNXMHFWamFHT29CWEVseDA1SUtPbEpLaHFBTy1QODg0RmoyREF1alNrRlBvdTlWQ2RiMHJHM0E2cTF1cldkR040N0Mtdw?oc=5)
-
----
-
-### [Wards at two Carmarthenshire hospitals shut due to scabies outbreak - Wales Online](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUd1S3pvT0p3LWtoYWMxcjZwZEdaMlNvZnhhdzdxXzcxNjhOd0FzanMtU2gxMzZUZUtRNmhzNFEyWUpLYktGSHd1UHNpcmNONlM2Wmc5Y25NYUgwYWVJbEV1cTlwUXpWc2NxbjRtQ0NGQXlodTY4MUtzQWJmSXlUOEhNWkkwUXBBT0t1QWZSX0wwbkxZeVpNN29pONIBoAFBVV95cUxOempXSWxNeXAtMFl0WnhhX1pibXVqcVdUWlpGSVVuWjBBdFh2OEN4NXRuS3UwYTd6YjA0S0NMaXhmamdqdHJMV0hDNUdjU3JTaVp1akNxY3pxR0RVbHAwOFhqV2FsbTVOTHBFdG9mTUY4YVJmQzhMX1A2ZUZydEN6RjRwV3pEV0dIYUhLWVo5OTYwSjJ4eHVTS2pmSnRza29z?oc=5)
-
-2026-11-06 <span class="news-indication-tag">MS</span>
-
-Source: [Wales Online](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUd1S3pvT0p3LWtoYWMxcjZwZEdaMlNvZnhhdzdxXzcxNjhOd0FzanMtU2gxMzZUZUtRNmhzNFEyWUpLYktGSHd1UHNpcmNONlM2Wmc5Y25NYUgwYWVJbEV1cTlwUXpWc2NxbjRtQ0NGQXlodTY4MUtzQWJmSXlUOEhNWkkwUXBBT0t1QWZSX0wwbkxZeVpNN29pONIBoAFBVV95cUxOempXSWxNeXAtMFl0WnhhX1pibXVqcVdUWlpGSVVuWjBBdFh2OEN4NXRuS3UwYTd6YjA0S0NMaXhmamdqdHJMV0hDNUdjU3JTaVp1akNxY3pxR0RVbHAwOFhqV2FsbTVOTHBFdG9mTUY4YVJmQzhMX1A2ZUZydEN6RjRwV3pEV0dIYUhLWVo5OTYwSjJ4eHVTS2pmSnRza29z?oc=5)
-
----
-
-### [Los probióticos, aliados para la esclerosis múltiple: reducen la fatiga, dolor e inflamación](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdFlxZjFJbW9KTG4xcGM1UThFUG5qcjMyWGNxTmNJNEJmdkEwWXAxMmQzcG5WNmlJNUxpSlRoOGxsZHJXWGEyTFo5YzRfeHZ0MURBX2FqeXhCaEp2NW96YTU1U1drVXNfSkphNmRDQnZ4NDhLVWtlTjFIVjBvUTdVN3ctX0lUQm50SUtfQlJ6NC04dDdMT2ZLXzF3OFdDVkVBeVJWTTEyZU13TmZ5OVQyeDh1SlBiUnhuLUpDUE5yQ0w0Y3BYUjlxalk1WEhLMXNGRzNHV2wtWGh3a1ltbHZB?oc=5)
-
-2026-11-06 <span class="news-indication-tag">esclerosis múltiple</span>
-
-Source: [ConSalud](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdFlxZjFJbW9KTG4xcGM1UThFUG5qcjMyWGNxTmNJNEJmdkEwWXAxMmQzcG5WNmlJNUxpSlRoOGxsZHJXWGEyTFo5YzRfeHZ0MURBX2FqeXhCaEp2NW96YTU1U1drVXNfSkphNmRDQnZ4NDhLVWtlTjFIVjBvUTdVN3ctX0lUQm50SUtfQlJ6NC04dDdMT2ZLXzF3OFdDVkVBeVJWTTEyZU13TmZ5OVQyeDh1SlBiUnhuLUpDUE5yQ0w0Y3BYUjlxalk1WEhLMXNGRzNHV2wtWGh3a1ltbHZB?oc=5)
 
 ---
 
@@ -296,29 +388,17 @@ Source: [ConSalud](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdFlxZjFJ
 
 2026-11-05 <span class="news-indication-tag">hepatitis</span>
 
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
 Source: [Al Jazeera](https://news.google.com/rss/articles/CBMitwFBVV95cUxNS1laRGZHY1N5OGs3Y1NVcDFzcFk1UVh5WlpSbllkaDZXSUE4TkQtY1lrM05PcVVhWjg4UlpWSjVJbGRwd0JHZnhaVkNPenpCX2lfUmFkTFVCY3B4NWdHdDFSTmJyeXhUZmduTzhRR21Ybmx0MllsODUzcjBlZHpZSnU4bGRGWFYtbDh5WDVIbVpqbHhVbW1LZlZpM2JPRDJpZ1FVT3IzTnp4YzVQVjRsb1pWOU4zelXSAbwBQVVfeXFMTnBNNVFHUFBrSGlHSjg1cjBYY09CTnJLa0tNRGpib3ZlTkM5ZEtia3dZbVFQcHJUa3J3dzZnU2k3cjdsR2puOVBXT3hnWHplcHN4OThuRm5JSUtWSE9maGxMckVFb1hrc3kxaXR3OTRoRnB6X2hlV3Z3aTRkdWVKbkZvTGRJMEhxWE5UX0FaSjI5cEdLc2tadkwzN29QeVJzQ2dnNGF3eGYwNVN3ZlFMaVItUUttWFRxTUdIYVE?oc=5)
-
----
-
-### [Los probióticos pueden ayudar a reducir la fatiga y el dolor en personas con esclerosis múltiple - Malaga Actualidad](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNekFnN3V5MFAxX3R3N2dmU3JmT3RKazhtRV80NGFzbWxwX0hkVmxCTGpQS1Byc1FXWWtSNXY4UFFlZjNacWd0b1VEWF9PcU04RHNMd1pmY1hVM0pxMnphODZ3ZlJlTGdqX1V0eVFfVHYyUnJtal9qaVBrZ2JKdTlFSGs5Ni1wLVN5VEQzUFQyNVh2azd5cGhVZHdiS3pyTkt6Ql9vSVdsZy12RXlXY3R3N1B0MENZZkRiNXlpUm5tTXdOV3dUcHBjaW5KQWJ5ckRPU1p3?oc=5)
-
-2026-11-05 <span class="news-indication-tag">esclerosis múltiple</span>
-
-Source: [Malaga Actualidad](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNekFnN3V5MFAxX3R3N2dmU3JmT3RKazhtRV80NGFzbWxwX0hkVmxCTGpQS1Byc1FXWWtSNXY4UFFlZjNacWd0b1VEWF9PcU04RHNMd1pmY1hVM0pxMnphODZ3ZlJlTGdqX1V0eVFfVHYyUnJtal9qaVBrZ2JKdTlFSGs5Ni1wLVN5VEQzUFQyNVh2azd5cGhVZHdiS3pyTkt6Ql9vSVdsZy12RXlXY3R3N1B0MENZZkRiNXlpUm5tTXdOV3dUcHBjaW5KQWJ5ckRPU1p3?oc=5)
-
----
-
-### [Los probióticos pueden ayudar a reducir la fatiga, el dolor y la inflamación de la esclerosis múltiple - Cadena SER](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSjdZZThWRXU0Mm5BdG51bEQxaEM1TTFoYmo1Uml5TDZscE9nUkFmSUwyazhUUGNlUFJCLXpnYUtJOE11TnI4Vjk0UE9MRk41UExVV2xZQzNqaVJwbzMtTXR0aW5RNjZJdkNUM0hieThHdmk2cFJtS0V6elFjeDh0b1U1RDhDLXg3RmIxaXNkMnBSTkFEMXpVVm9pZ25ITDkyUmI1N2M1VVF2ZzJoR1RGb0lOZ1ltX2ZFdXdVbm9lYWFYWmktejBkcTdhcFJvS05qeEhVWW5rN0tUb1JleW52bFZJTTRDRUM3RER6NdIBgAJBVV95cUxPdEdCY2FKMHN4elBSRzU5VU5IVUlROVNxZTBOY09nWldyYWNSbnRHTUo3VnliWGF6aERLR1ppVU1zS2JyY2Z0bTl0cy12XzNBY09FbFdUaFh3cHhabW1UUDlZb1R2TE1FTjQ0Skc1bHlYRHU4R0pVMFZvaEdtV0Y5T0FndHRvU2ExN21fSUpQNk50Yno5YmFxa0VFdm56Z3kyQUJnU0lKa3FfMHBSUkFnMUJGYlFNWTVNVTI5RDZqdzNabXo3NlhKTFBWbEF2aDZFVXR6OVQxLXdnYTBTdTRld1BVdy0yNmFuNjNfb09ta2lHZEhna1ZiaTZ3dXRNOEo0?oc=5)
-
-2026-11-05 <span class="news-indication-tag">esclerosis múltiple</span>
-
-Source: [Cadena SER](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSjdZZThWRXU0Mm5BdG51bEQxaEM1TTFoYmo1Uml5TDZscE9nUkFmSUwyazhUUGNlUFJCLXpnYUtJOE11TnI4Vjk0UE9MRk41UExVV2xZQzNqaVJwbzMtTXR0aW5RNjZJdkNUM0hieThHdmk2cFJtS0V6elFjeDh0b1U1RDhDLXg3RmIxaXNkMnBSTkFEMXpVVm9pZ25ITDkyUmI1N2M1VVF2ZzJoR1RGb0lOZ1ltX2ZFdXdVbm9lYWFYWmktejBkcTdhcFJvS05qeEhVWW5rN0tUb1JleW52bFZJTTRDRUM3RER6NdIBgAJBVV95cUxPdEdCY2FKMHN4elBSRzU5VU5IVUlROVNxZTBOY09nWldyYWNSbnRHTUo3VnliWGF6aERLR1ppVU1zS2JyY2Z0bTl0cy12XzNBY09FbFdUaFh3cHhabW1UUDlZb1R2TE1FTjQ0Skc1bHlYRHU4R0pVMFZvaEdtV0Y5T0FndHRvU2ExN21fSUpQNk50Yno5YmFxa0VFdm56Z3kyQUJnU0lKa3FfMHBSUkFnMUJGYlFNWTVNVTI5RDZqdzNabXo3NlhKTFBWbEF2aDZFVXR6OVQxLXdnYTBTdTRld1BVdy0yNmFuNjNfb09ta2lHZEhna1ZiaTZ3dXRNOEo0?oc=5)
 
 ---
 
 ### [A controversial US-backed $1.6 million vaccine trial involving 14,000 newborns in West Africa has been cancelled - Business Insider Africa](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQS3gxTFRSMTloZ1VlcVd5UTJRVi04WU5lYlhoTTZNTWRuNjVIOUdlakozcVBiaDNIblBKSzhuU2Viei0ySnpHUHJOQkwwSHV3eWFVYzJlcEhMT2M0UFJOcEtDb3ZUckJBNHNYNTZyTEVqUTRxa3VvVFlHU2pEMklUNDk2ckcybnZsRVVSM2dFQ3JZVFVRUmJIYjZHdkltck9MdHUxZTFHUjZ0TUo4MmtJV2F2WldZaGhIVEZYcVRiWnVQV0FuWFFteHF4eXhJaGZfSnVJYVBwYk1teGM?oc=5)
 
 2026-11-05 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Business Insider Africa](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQS3gxTFRSMTloZ1VlcVd5UTJRVi04WU5lYlhoTTZNTWRuNjVIOUdlakozcVBiaDNIblBKSzhuU2Viei0ySnpHUHJOQkwwSHV3eWFVYzJlcEhMT2M0UFJOcEtDb3ZUckJBNHNYNTZyTEVqUTRxa3VvVFlHU2pEMklUNDk2ckcybnZsRVVSM2dFQ3JZVFVRUmJIYjZHdkltck9MdHUxZTFHUjZ0TUo4MmtJV2F2WldZaGhIVEZYcVRiWnVQV0FuWFFteHF4eXhJaGZfSnVJYVBwYk1teGM?oc=5)
 
@@ -328,15 +408,9 @@ Source: [Business Insider Africa](https://news.google.com/rss/articles/CBMi2wFBV
 
 2026-11-05 <span class="news-indication-tag">hepatitis</span>
 
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
 Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE43SGpXaUwxdWtPeF9NUWctM0xrdlc5S0xNNmJGVXVMbTc5MDF1WThWa20xQlczRmJuejgxWjVuX0kzaHVuUGh6VFVCLUxodDBDalFLNE80MFFwQWJHTmc?oc=5)
-
----
-
-### [El seguimiento de los niveles de neurofilamento puede ayudar a detectar actividad de la esclerosis múltiple que no se ve en las pruebas convencionales - Gaceta Médica](https://news.google.com/rss/articles/CBMirAFBVV95cUxPejI3MVZHZG1PUUpnSFJwb0RaaXRDQksxalN2VU1xNHhsWWp5eXNrS28wMHlVeDZQbHhBZ0sxY1doRnRUQ0EzenRQckdzclBQa2k5a3U3LUlwdkc0WFJMTVRuVmFRWTVncUIzeE43MldYcXlLOUk0d3hhSzdYNHRKT0Y2cmIwQkZ1UmNrb2hrZHJpQXBxdnVlSFZkNldnbGM1bXAtNjZvcXlEZlRC?oc=5)
-
-2026-11-04 <span class="news-indication-tag">esclerosis múltiple</span>
-
-Source: [Gaceta Médica](https://news.google.com/rss/articles/CBMirAFBVV95cUxPejI3MVZHZG1PUUpnSFJwb0RaaXRDQksxalN2VU1xNHhsWWp5eXNrS28wMHlVeDZQbHhBZ0sxY1doRnRUQ0EzenRQckdzclBQa2k5a3U3LUlwdkc0WFJMTVRuVmFRWTVncUIzeE43MldYcXlLOUk0d3hhSzdYNHRKT0Y2cmIwQkZ1UmNrb2hrZHJpQXBxdnVlSFZkNldnbGM1bXAtNjZvcXlEZlRC?oc=5)
 
 ---
 
@@ -369,6 +443,11 @@ Source: [Gaceta Médica](https://news.google.com/rss/articles/CBMirAFBVV95cUxPej
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

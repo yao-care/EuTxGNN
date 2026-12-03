@@ -1,0 +1,59 @@
+---
+layout: default
+title: "butterfly skin (junctional epidermolysis bullosa) News"
+parent: 📰 Health News
+nav_exclude: true
+description: "Health news about butterfly skin (junctional epidermolysis bullosa). 2 articles, 6 related drugs."
+permalink: /news/junctional-epidermolysis-bullosa/
+last_modified_at: 2026-12-03
+---
+
+# butterfly skin (junctional epidermolysis bullosa) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about butterfly skin (junctional epidermolysis bullosa)?">
+<strong>butterfly skin (junctional epidermolysis bullosa)</strong> currently has <strong>2 news articles</strong> and 6 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “butterfly skin” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/alectinib/' | relative_url }}">Alectinib</a></li>
+<li><a href="{{ '/drugs/brigatinib/' | relative_url }}">Brigatinib</a></li>
+<li><a href="{{ '/drugs/ceritinib/' | relative_url }}">Ceritinib</a></li>
+<li><a href="{{ '/drugs/crizotinib/' | relative_url }}">Crizotinib</a></li>
+<li><a href="{{ '/drugs/gefitinib/' | relative_url }}">Gefitinib</a></li>
+<li><a href="{{ '/drugs/lorlatinib/' | relative_url }}">Lorlatinib</a></li>
+</ul>
+</div>
+
+## Related News (2)
+
+### [KC rallies again for Tucker, a 4-year-old with butterfly skin condition - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRXhpa1hJcTZsbmxwbU1VeVJGS25iSXBobDQyb0dmcVV0c0YzanM5U25jZGJVRkJPQ284bWd1XzVzZ3UyYmhTSy1adml1VjRSd2E4d2t1UnJTMFU3MDlFT2RLUFBiSUhBdmZSQVpONW01Tm1Dd21SSGFXOFJZSVZJQXB4RFpaYVR4WURmRU9OV2p5M0Q0MmVtQWY4bzIwWk1HZk9fT3dNdkhzUEJPVDdPdHQ0dTJ6LTZReU16WVA3LTEwRDVldlcxaU1DN1lBSFRBRVVv?oc=5)
+
+2026-12-03
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRXhpa1hJcTZsbmxwbU1VeVJGS25iSXBobDQyb0dmcVV0c0YzanM5U25jZGJVRkJPQ284bWd1XzVzZ3UyYmhTSy1adml1VjRSd2E4d2t1UnJTMFU3MDlFT2RLUFBiSUhBdmZSQVpONW01Tm1Dd21SSGFXOFJZSVZJQXB4RFpaYVR4WURmRU9OV2p5M0Q0MmVtQWY4bzIwWk1HZk9fT3dNdkhzUEJPVDdPdHQ0dTJ6LTZReU16WVA3LTEwRDVldlcxaU1DN1lBSFRBRVVv?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMif0FVX3lxTE43c0tHaVc2YVZHVEdiN0lKakRTTTFySVp6LUsxckVKTkhQakRBZHNPSURDS09wektuaFpfUUpKR1g4ZG80bWVpWmh3ekc0b3dSNjI3bjR0a3huaWNCY3c1VzVzV1A0VG10UXUxdEdmUnFtSEVZam83LWNaNXNMQ1E?oc=5) · [KSHB 41 Kansas City](https://news.google.com/rss/articles/CBMixwFBVV95cUxPX3dSdm9VQ2l6UTI5UkYxdTBVa2d2TS1fdWcxMUV0TXhydFk2cy11elVBenRxZ0JmdlQ2aTZHNjZ2T0VzT3puaE1RLVBOdVl0VDdXX2RibWVuVTVlNms4RVBEWDRqQm95TXBGVGJzZHlQSUlpbmc1STJ5WEYxSGhGUTMxbzhvUmxnSnVjTGJYSE90SFMzczNUS0twS1FodUpNaEdvaU52VUl3SDR6aFd1RDhNMlJqcnNLU25rRzdGa3RSajVfSmhV?oc=5)
+
+---
+
+### [Health authorities approve financing Vyjuvek to treat patients with butterfly skin](https://news.google.com/rss/articles/CBMivwFBVV95cUxOeE90UGFZakl5aVA0X08zblNLUS1Pa0ZUMl9JU1BZRF8wZXFqZVNaWHN4MmtwZXBsa0RvS2NZRnNYSXlNVENmMy0wa3ByX1ZXSXFOZmp2ekRSZjhEQk5OWnY2ZXFDUTFFb3lYUU41OHQwQUlnQWEwUlhzUl80NjA2VVdCWGtYUmFqSncwNFhMRjk1aks3X3l0eW5oVWV3eFMyYUxGelV3LTNSX201S25nR3dEdUZiXzB4cEFiQ2ptWdIBvwFBVV95cUxOeE90UGFZakl5aVA0X08zblNLUS1Pa0ZUMl9JU1BZRF8wZXFqZVNaWHN4MmtwZXBsa0RvS2NZRnNYSXlNVENmMy0wa3ByX1ZXSXFOZmp2ekRSZjhEQk5OWnY2ZXFDUTFFb3lYUU41OHQwQUlnQWEwUlhzUl80NjA2VVdCWGtYUmFqSncwNFhMRjk1aks3X3l0eW5oVWV3eFMyYUxGelV3LTNSX201S25nR3dEdUZiXzB4cEFiQ2ptWQ?oc=5)
+
+2026-11-30
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMivwFBVV95cUxOeE90UGFZakl5aVA0X08zblNLUS1Pa0ZUMl9JU1BZRF8wZXFqZVNaWHN4MmtwZXBsa0RvS2NZRnNYSXlNVENmMy0wa3ByX1ZXSXFOZmp2ekRSZjhEQk5OWnY2ZXFDUTFFb3lYUU41OHQwQUlnQWEwUlhzUl80NjA2VVdCWGtYUmFqSncwNFhMRjk1aks3X3l0eW5oVWV3eFMyYUxGelV3LTNSX201S25nR3dEdUZiXzB4cEFiQ2ptWdIBvwFBVV95cUxOeE90UGFZakl5aVA0X08zblNLUS1Pa0ZUMl9JU1BZRF8wZXFqZVNaWHN4MmtwZXBsa0RvS2NZRnNYSXlNVENmMy0wa3ByX1ZXSXFOZmp2ekRSZjhEQk5OWnY2ZXFDUTFFb3lYUU41OHQwQUlnQWEwUlhzUl80NjA2VVdCWGtYUmFqSncwNFhMRjk1aks3X3l0eW5oVWV3eFMyYUxGelV3LTNSX201S25nR3dEdUZiXzB4cEFiQ2ptWQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

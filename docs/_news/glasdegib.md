@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/glasdegib/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/glasdegib/">
+<meta http-equiv="refresh" content="0; url=/drugs/glasdegib/">
+<script>location="/drugs/glasdegib/"</script>
+<a href="/drugs/glasdegib/">/drugs/glasdegib/</a>
+</html>

@@ -1,42 +1,53 @@
 ---
 layout: default
-title: "depresión (depression) News"
+title: "depressione (depression) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about depresión (depression). 50 articles, 7 related drugs."
+description: "Health news about depressione (depression). 42 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
-# depresión (depression) News
+# depressione (depression) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about depresión (depression)?">
-<strong>depresión (depression)</strong> currently has <strong>50 news articles</strong> and 7 related drugs.
+<p class="key-answer" data-question="What news is there about depressione (depression)?">
+<strong>depressione (depression)</strong> currently has <strong>42 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “depresión” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “depressione” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
-<strong>Related drug reports</strong>
-<p>The predicted indications of the following drugs may be related to this disease:</p>
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
 <ul>
-<li><a href="{{ '/drugs/agomelatine/' | relative_url }}">Agomelatine</a></li>
-<li><a href="{{ '/drugs/brexpiprazole/' | relative_url }}">Brexpiprazole</a></li>
-<li><a href="{{ '/drugs/duloxetine/' | relative_url }}">Duloxetine Hydrochloride</a></li>
-<li><a href="{{ '/drugs/esketamine/' | relative_url }}">Esketamine Hydrochloride</a></li>
-<li><a href="{{ '/drugs/olanzapine/' | relative_url }}">Olanzapine</a></li>
-<li><a href="{{ '/drugs/tasimelteon/' | relative_url }}">Tasimelteon</a></li>
-<li><a href="{{ '/drugs/vortioxetine/' | relative_url }}">Vortioxetine</a></li>
+<li><a href="{{ '/drugs/duloxetine/' | relative_url }}">Duloxetine</a></li>
+<li><a href="{{ '/drugs/esketamine/' | relative_url }}">Esketamine</a></li>
 </ul>
 </div>
 
-## Related News (50)
+## Related News (42)
+
+### [Depressione adolescenti, identificati 56 geni associati: legami con le psicosi da adulti](https://news.google.com/rss/articles/CBMihgJBVV95cUxOdmc3UmxqZy1nWW42NmxidGNmb2JGeXYyRHhCQ1ZGWUtfS1NzU3BtSTRmSFc4cGlQVnljUnpucklvR3FVYzVOSWQ2c2hPOTJOZ1ZuSExQUDhOb2FaeUhmUmRRSURHbDNQX0U3Qy05MFh5SXd1OGpIV1IwZzdCcHhCNC1keGFaejVoMVNwbjZ2WXpmYUdFY3BqQ1ppZlBEVG9VWGhRNmhrT0FOa0N4anU5cGZHQ0FtbkpSbVNVeHZZNXNmQXRhcnlGZlFEaXBVdXNnREFmcDJWMUsxZE5seVRTQzFRaXR2Ymd0QzZycndBZG1TYjhObVVwNnZuVmVPU3NqN0Nsdl9R0gGLAkFVX3lxTE1aQU02SzMtLXh3YzBmQjB0WE5neW1HUWd3aGYybWlzUm54VnJSMXdjT1doS0lsU0V6T2RFREhaVjB1RU1MVUFHZmVRT1lNdHA5TFRBUkJmb29BUEZDSWZ1WnJOTFpvUDNRWEZZSXJuczhOZUNYY2dqWEw5ZEtTOFFJZVBwamgxaUFlOThXQVZGRUlJd2pfNDhNQTVybXp3NTdPd3pKQlBwUmlCQUVIOWs4c0VTSlRJSGx5TzJBSG5FWlpCYmZQX2QzOHplR2NGSUx3dGZ2S09LVXNrazFibU5iZkJzWFYtRXVDeVNaampFYkRHbnUzNElCNkttd096X3NJTFQ3WkQ5VE1yYw?oc=5)
+
+2026-12-03
+
+Source: [RaiNews](https://news.google.com/rss/articles/CBMihgJBVV95cUxOdmc3UmxqZy1nWW42NmxidGNmb2JGeXYyRHhCQ1ZGWUtfS1NzU3BtSTRmSFc4cGlQVnljUnpucklvR3FVYzVOSWQ2c2hPOTJOZ1ZuSExQUDhOb2FaeUhmUmRRSURHbDNQX0U3Qy05MFh5SXd1OGpIV1IwZzdCcHhCNC1keGFaejVoMVNwbjZ2WXpmYUdFY3BqQ1ppZlBEVG9VWGhRNmhrT0FOa0N4anU5cGZHQ0FtbkpSbVNVeHZZNXNmQXRhcnlGZlFEaXBVdXNnREFmcDJWMUsxZE5seVRTQzFRaXR2Ymd0QzZycndBZG1TYjhObVVwNnZuVmVPU3NqN0Nsdl9R0gGLAkFVX3lxTE1aQU02SzMtLXh3YzBmQjB0WE5neW1HUWd3aGYybWlzUm54VnJSMXdjT1doS0lsU0V6T2RFREhaVjB1RU1MVUFHZmVRT1lNdHA5TFRBUkJmb29BUEZDSWZ1WnJOTFpvUDNRWEZZSXJuczhOZUNYY2dqWEw5ZEtTOFFJZVBwamgxaUFlOThXQVZGRUlJd2pfNDhNQTVybXp3NTdPd3pKQlBwUmlCQUVIOWs4c0VTSlRJSGx5TzJBSG5FWlpCYmZQX2QzOHplR2NGSUx3dGZ2S09LVXNrazFibU5iZkJzWFYtRXVDeVNaampFYkRHbnUzNElCNkttd096X3NJTFQ3WkQ5VE1yYw?oc=5)
+
+---
+
+### [ConfAI Discovery, la spin-off del Hospital del Mar Research Institute para desarrollar nuevos fármacos](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaXJrTTZJdTBkdkhQLWZSVm1qbWtvUGdRV0kzdzE3V19yRWdwcXFhQl9DWE9HRmtHeC1wYXpwS05qR2Job01oLThMMmVmZ1RhMExHQ2ZBSFQwNjQ3Y1Juck5STFI3SWZSclduNzh1emJQX180ZWd5b0FFNHVfbkJnUG5EVmtZcV91T20teDhBZVQzVHZaY3BxWnRCeWhVZmRuVk9ZQVBmOEN2UVJlZzRpaDlMTGMxdmFRZFlHLTFITm94cEwzWWU0Zi1yVjYzVmRqZ1ZFSVZlemF5UmNfMFlF?oc=5)
+
+2026-12-03
+
+Source: [PMFarma](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaXJrTTZJdTBkdkhQLWZSVm1qbWtvUGdRV0kzdzE3V19yRWdwcXFhQl9DWE9HRmtHeC1wYXpwS05qR2Job01oLThMMmVmZ1RhMExHQ2ZBSFQwNjQ3Y1Juck5STFI3SWZSclduNzh1emJQX180ZWd5b0FFNHVfbkJnUG5EVmtZcV91T20teDhBZVQzVHZaY3BxWnRCeWhVZmRuVk9ZQVBmOEN2UVJlZzRpaDlMTGMxdmFRZFlHLTFITm94cEwzWWU0Zi1yVjYzVmRqZ1ZFSVZlemF5UmNfMFlF?oc=5)
+
+---
 
 ### [Relacionan un fármaco contra el VIH con cambios en la microbiota intestinal y la depresión](https://news.google.com/rss/articles/CBMitAFBVV95cUxOWFNrcXdtYmNJOXIwRmJmNTZpVXBRZDUyTEZiTXpwbU05V0diN2NLcDJJam1rUTl1ZVl2X3VIOVY0dHg5NVVGb1RyMFlKVzNsQ3BkcHFEWjRGVnNfSlBsSWRrRXRPT2dSWjdZb0U5aGd6VEUyeHhWV05pNzJleGRQSGs2a3p3cklSc1VIdTFzRnVDS3QwOEFIRHNwZG1SRm9uS2x2S1h0Y2hLNVFiS2lqUmxoR3Y?oc=5)
 
@@ -158,14 +169,6 @@ Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi3AFBVV9
 
 ---
 
-### [Bewegungsmuster: KI erkennt Leberfibrose und Depressionen am Gang](https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0pEaDZnU1NDOU5KUXl1cjYySDdVMjc3dU1neDJGVFFaby1LZDJuZFNETDJNWmNWLV82Sk5wUy1udHF2SnZtc09vaHhIbmZaSXAxTExiY1B2MzlzczM4S3N4U0xLX2dTcDhDYkQxNGF1dk5SVjZNTklVMjRJaUJBTVh5bjhWczJGZWtuQ24zUVp4Vm01UGNxbjcxMGVJeXlPZDdoTWE1bFNJTzZ4S1RENQ?oc=5)
-
-2026-11-20
-
-Source: [T-Online](https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0pEaDZnU1NDOU5KUXl1cjYySDdVMjc3dU1neDJGVFFaby1LZDJuZFNETDJNWmNWLV82Sk5wUy1udHF2SnZtc09vaHhIbmZaSXAxTExiY1B2MzlzczM4S3N4U0xLX2dTcDhDYkQxNGF1dk5SVjZNTklVMjRJaUJBTVh5bjhWczJGZWtuQ24zUVp4Vm01UGNxbjcxMGVJeXlPZDdoTWE1bFNJTzZ4S1RENQ?oc=5)
-
----
-
 ### [Coucher et réveil à heures variables : l’effet inattendu sur le moral, selon une étude - La Provence](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUmxON0FRYUZCcnJzb2I0WG9hYS1UOVFhU2c0NFdsUEJWcy1CZ04xQXNvTUpzY2M2Vl9EeTdId3pPel90eWM4WlNOX2UwazlSVlA4UXlxaW5HZXNjelhSWTNZbHlBeUgtUnhlWFJQVHhrVWktUDFjTHVUS2xMTktzaE5iYm5ockxyV2JXMnUxNlBtM25SZktYM1pRam91Uy1IaURKdDNxZmhlV1loYjJFTFZ2MVVXa0JEQ0tnamtjdzR3UVYwc2ZIWHFlYVdWSXdfQ2xKTA?oc=5)
 
 2026-11-19
@@ -246,14 +249,6 @@ Source: [it boltwise](https://news.google.com/rss/articles/CBMiugFBVV95cUxOamhQL
 
 ---
 
-### [Krötengift gegen Depressionen zeigt erstaunliche Wirkung](https://news.google.com/rss/articles/CBMixwFBVV95cUxNdzQyNHZ4Ul9JZkk3cVZ2WXBTdUtRSDJxdG1vTFd2YXgwalZtUkF4ekkxeWJ3di1RMU9sbURkbS1sc3ZYc1pDNUVnRE50c2dwa0FpQUNKS0ZVWEVRSGFMeEgwWXFEdFZtWWxhQUNkcEhrV3R3bXJHY0FYVVRrUFdyN2lkYnBfdDlRZFJDbDF4RF9BeUhRd2tpQlVFWUdZeW1IdGJiN19ZbXVlTDR0SzdMRlNiUWE3ZUU4NVl1RTFkVFZaM3VMLUww?oc=5)
-
-2026-11-12
-
-Source: [L'essentiel](https://news.google.com/rss/articles/CBMixwFBVV95cUxNdzQyNHZ4Ul9JZkk3cVZ2WXBTdUtRSDJxdG1vTFd2YXgwalZtUkF4ekkxeWJ3di1RMU9sbURkbS1sc3ZYc1pDNUVnRE50c2dwa0FpQUNKS0ZVWEVRSGFMeEgwWXFEdFZtWWxhQUNkcEhrV3R3bXJHY0FYVVRrUFdyN2lkYnBfdDlRZFJDbDF4RF9BeUhRd2tpQlVFWUdZeW1IdGJiN19ZbXVlTDR0SzdMRlNiUWE3ZUU4NVl1RTFkVFZaM3VMLUww?oc=5)
-
----
-
 ### [Ces mots spécifiques sont les plus souvent utilisés par les personnes souffrant de dépression. C'est ce qu'on appelle le langage de la dépression](https://news.google.com/rss/articles/CBMie0FVX3lxTE9xWEhqWWhFZUdSWUVMc3A5dm1TOEFoOXZoaEFQZGRBcGtHUk4wcHRmZ2xQYWVjR2JDNzBUT3NKWGFqeG5nQk5SSkltN1ZlMFB0MllYcUdTZlpKY09DZ05QQXA5YjhjVlRUN0FtVFIySmM4cjVVektBMHZMdw?oc=5)
 
 2026-11-12
@@ -262,35 +257,11 @@ Source: [Linternaute.com](https://news.google.com/rss/articles/CBMie0FVX3lxTE9xW
 
 ---
 
-### [Antidepressiva im Langzeit-Check: Drei Wirkstoffe erweisen sich als nachhaltig effektiv](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRWZTT2FzSlgwc1U4X3IzTThyVnBTLXZLazFUZmNPSi1nOE5rZmhSdmw5OWhpalNRM1NpR1MwVzY2MzFNbmFJYnk2TGYzWXlHbkVLN05hRklOLVB5WnlJdFpvLVRnV1hQYk5jay1fTWpnQWd0ZV8xZTI3QUxiQ2sxazhmVllLZVNjNjJNT0JXUk1XSzBSaFhjZER0bXUxZU9leE9qOXNvRXlzNHRWSTBqTTJYd1I3bkYza21YVEV4SXVjcmpITGt1RjRsdTdTT054NnVUOGxR?oc=5)
-
-2026-11-11
-
-Source: [Tagesspiegel](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRWZTT2FzSlgwc1U4X3IzTThyVnBTLXZLazFUZmNPSi1nOE5rZmhSdmw5OWhpalNRM1NpR1MwVzY2MzFNbmFJYnk2TGYzWXlHbkVLN05hRklOLVB5WnlJdFpvLVRnV1hQYk5jay1fTWpnQWd0ZV8xZTI3QUxiQ2sxazhmVllLZVNjNjJNT0JXUk1XSzBSaFhjZER0bXUxZU9leE9qOXNvRXlzNHRWSTBqTTJYd1I3bkYza21YVEV4SXVjcmpITGt1RjRsdTdTT054NnVUOGxR?oc=5)
-
----
-
 ### [How suddenly jerking awake at night could be a sign of hidden health issue - from anxiety to depression - The Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxNc2tXOGo1eEljSFNTcDhRd1c3b3ZjRUtINUhWQ1Ewb2t5c3FFQ3gzTVZ3OGcwSnU2bERYSzFkZGFfTjJoTzJIWVpmQkZ2TGpyUHVnS3hKN2xUVVNoYV9RX3ZFT0x6R1RuTzdCQ1UyZlltLXE5YjVoaVdUTllCd1dwcml5a0tlMFk?oc=5)
 
 2026-11-11
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxNc2tXOGo1eEljSFNTcDhRd1c3b3ZjRUtINUhWQ1Ewb2t5c3FFQ3gzTVZ3OGcwSnU2bERYSzFkZGFfTjJoTzJIWVpmQkZ2TGpyUHVnS3hKN2xUVVNoYV9RX3ZFT0x6R1RuTzdCQ1UyZlltLXE5YjVoaVdUTllCd1dwcml5a0tlMFk?oc=5)
-
----
-
-### [Diese Antidepressiva schneiden langfristig besser ab](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNHJPSlo2Zk5fNnI3TEtYRVU4WUF4cFVsOW55M1FFZmZibnhMUXFYUXNia2dxUUM4T0R3QlR3cjluekZXeXZQbnp4WUNIeU5tUktNNmVUZy1udkd0cnpKYUVVZ0hKSnVuZm55TFZzbjlST0hGQWpBSnFkSi02WXY2bXNFSXZ0MUk?oc=5)
-
-2026-11-11
-
-Source: [WEB.DE](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNHJPSlo2Zk5fNnI3TEtYRVU4WUF4cFVsOW55M1FFZmZibnhMUXFYUXNia2dxUUM4T0R3QlR3cjluekZXeXZQbnp4WUNIeU5tUktNNmVUZy1udkd0cnpKYUVVZ0hKSnVuZm55TFZzbjlST0hGQWpBSnFkSi02WXY2bXNFSXZ0MUk?oc=5)
-
----
-
-### [Krötengift gegen Depressionen: Neues Nasenspray wirkt nach nur einer Dosis - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ0pWTW5rQ1h3X090U1Bld2xDQ1RvOHNSMW5TWjV1ODlOdk5fVHhpNmhRN0szUzNpNWZkZGJjcTV4NUNINTdVNlRJc2hBNGxVcXhiTTdHeHpuUEhwSzhFZTlLcFNDbENvVks3Z3hlaG5KQ2dkMmhnUm1rSVhrTGpPNElwSjBWTndiNEUzWXVaZ1hzeHlScXd2WUxjcnlLNXUtTkI0N1JXY2FYRTZodElhR0pDcFZ6Qlk?oc=5)
-
-2026-11-11
-
-Source: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ0pWTW5rQ1h3X090U1Bld2xDQ1RvOHNSMW5TWjV1ODlOdk5fVHhpNmhRN0szUzNpNWZkZGJjcTV4NUNINTdVNlRJc2hBNGxVcXhiTTdHeHpuUEhwSzhFZTlLcFNDbENvVks3Z3hlaG5KQ2dkMmhnUm1rSVhrTGpPNElwSjBWTndiNEUzWXVaZ1hzeHlScXd2WUxjcnlLNXUtTkI0N1JXY2FYRTZodElhR0pDcFZ6Qlk?oc=5)
 
 ---
 
@@ -310,14 +281,6 @@ Source: [Journal des Femmes Santé](https://news.google.com/rss/articles/CBMihgF
 
 ---
 
-### [Was der Menstruationszyklus über Depressionen und ADHS verrät](https://news.google.com/rss/articles/CBMirgFBVV95cUxOb3NXV3g0bnRDaDBxUmJ5Y3N0NmRoWldITmVFa0YzS08wcXFPRkFUUjV3Qkp5UXVUNFJOUFhadGtmdjVBVEFaU19yZGQ5dTVjV2hicGxMc1hnaE02Nl9lRW1IUGg3eDRZOXhXYmlqc192dUlJWU9HV0lKMXprUzlrQmdfVHVWUF9JcTFfRTExMkdwd1Q4QU9RM1lTaXlQY014eWM4dXU4VzdsV0Vpcnc?oc=5)
-
-2026-11-09
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxOb3NXV3g0bnRDaDBxUmJ5Y3N0NmRoWldITmVFa0YzS08wcXFPRkFUUjV3Qkp5UXVUNFJOUFhadGtmdjVBVEFaU19yZGQ5dTVjV2hicGxMc1hnaE02Nl9lRW1IUGg3eDRZOXhXYmlqc192dUlJWU9HV0lKMXprUzlrQmdfVHVWUF9JcTFfRTExMkdwd1Q4QU9RM1lTaXlQY014eWM4dXU4VzdsV0Vpcnc?oc=5)
-
----
-
 ### [Depression bei Kindern: Was mehr über das spätere Risiko verrät als die Gene - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMivAFBVV95cUxPUTBud3V5RjlLQTJEX3BuUkpxTHh5UUZMa09Kdkk4VzZXaUpoZE04cmlkQXBFbUJidUdpeXNzZDRremw4cGRqSlZKRkgycGZVZmh1MXB2Nl8tZVIwbHVSSkdkT0RQdmpXYkY4YTdkMEZ1RlRybWowSDJLb1NYdk95V1BKS2ZqUkZINkFuNHVNZ19CMGNheHFsenY1SHhfRllRVHlockRLT2NtUnN2eGRpU1VNYXJHSXIyWl9fbA?oc=5)
 
 2026-11-08
@@ -331,14 +294,6 @@ Source: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMivAFBVV9
 2026-11-08
 
 Source: [65 y más](https://news.google.com/rss/articles/CBMisAFBVV95cUxNNVp3QnRwczhXRTNvMUpZdnhsZzhtRndFNm1hOGxmWFZnYVlPSzFYd0k4b2JGVTZpMDg5ZWduQjFYR2hlZGUwMzdKa25hWGZkcjZZS0stUWdHWmZnMmhoOUdpRVlJcldtUlZZeWFJUWd2OWhpY2xmbDhxbklrQldUV084Z3g2Mk1UYnNqTVg0dkVFVC11QWEyc2xTYUx1LWFMamdyS2tZaVltSU1fVTBYdQ?oc=5)
-
----
-
-### [Alzheimer, Depressionen, Ängste: So wirksam ist Ginseng](https://news.google.com/rss/articles/CBMirwFBVV95cUxNR19nN3NBLXBnVkZ3dFpvNzY1cmlueFo0bXFTejFVNmxMeERZYVBWWjNiaVotX0lhSDhURHdETXB5LVFlRDNOSGRmbUxWS3NRM2hUQUVNZVBqZ1U0X1RZbFZfdExZelo0LUNqb0lvdG5ncXA4VFh6bUdJbmx6T3lMTVJHalYyQ0RWSmxUZmlKWWYyYktkdTJJaWxkbFozMkJxNGV3ckk4WUM1ekRwOVJz?oc=5)
-
-2026-11-07
-
-Source: [Heilpraxis](https://news.google.com/rss/articles/CBMirwFBVV95cUxNR19nN3NBLXBnVkZ3dFpvNzY1cmlueFo0bXFTejFVNmxMeERZYVBWWjNiaVotX0lhSDhURHdETXB5LVFlRDNOSGRmbUxWS3NRM2hUQUVNZVBqZ1U0X1RZbFZfdExZelo0LUNqb0lvdG5ncXA4VFh6bUdJbmx6T3lMTVJHalYyQ0RWSmxUZmlKWWYyYktkdTJJaWxkbFozMkJxNGV3ckk4WUM1ekRwOVJz?oc=5)
 
 ---
 
@@ -411,30 +366,6 @@ Source: [National Geographic España](https://news.google.com/rss/articles/CBMiw
 2026-11-03
 
 Source: [Il Mattino](https://news.google.com/rss/articles/CBMijwFBVV95cUxNNVN0aFpTYXFQRG9mNWNZYVczRXdVQmU4WGp2WXZMOWo2c25mOUREMWtFa3BuOE9uYm5reWNjS0ZpRU54NnMtd05SMDBuLXZZSzI3WEc4cWsyTm01dk16RExjVVZZQkY2cXZ6NU5fWk5QYUtTV3FWMDBocm9tTlEySF9tOEE4MEhMMFMyU0llONIBlAFBVV95cUxNUlpBN3l4RjBMNGlDQU9FVG44Qjdfc2VSYTljeWRQU203TEgwaUxvV2h6UkJPTG9Ta3BaVWpfZUJkalR3SWc1S0EzeXA0dm9FYlNzSnIweG1nQ1BQOEh0dl9GUjRKRUprd2V3UmxuV2RkbEROWjRXLUpDOVV6cHRfTUZoWTljZFlxR3NfdlVZVWJVMW5y?oc=5)
-
----
-
-### [El ejercicio mejora la memoria y reduce los síntomas depresivos: expertos piden darle más peso en consulta](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcWI0MGZzYTFockJtTEc2dmJXLUl3NWdSaENJb1RDZGUxMFB0S004WEFSdzdVMXU4SUJZd2c3NzdkMm9pN0hqX21BSEZXTmhyX3VJaFE4ZFFFU3VIckpGR1RtQjNmdkIwME4yZVd4TVZuLVVwdVdTMl9CUWVrQ0s5Q1R4UFBkWTg3Sm5kZTZJVktEVXM2TGF4VDYyQkVyaGRNTFZWd2QxeHBOdHE0dWZxSm05eE9fVjBkLTVPRHJWeUIwWWp6d3M5VUlMWjVsM2c1aEhkUTFtRHFjaHVr?oc=5)
-
-2026-11-03
-
-Source: [ConSalud](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcWI0MGZzYTFockJtTEc2dmJXLUl3NWdSaENJb1RDZGUxMFB0S004WEFSdzdVMXU4SUJZd2c3NzdkMm9pN0hqX21BSEZXTmhyX3VJaFE4ZFFFU3VIckpGR1RtQjNmdkIwME4yZVd4TVZuLVVwdVdTMl9CUWVrQ0s5Q1R4UFBkWTg3Sm5kZTZJVktEVXM2TGF4VDYyQkVyaGRNTFZWd2QxeHBOdHE0dWZxSm05eE9fVjBkLTVPRHJWeUIwWWp6d3M5VUlMWjVsM2c1aEhkUTFtRHFjaHVr?oc=5)
-
----
-
-### [How your body clock affects your mental health and ways to keep it in sync - The Conversation](https://news.google.com/rss/articles/CBMirgFBVV95cUxQTEt5V016QVdoNWpvdzhicVEyOF9hS1NobVp1MEZ6SmpBVlN4Z3VXTlhMNjBwazNWRWxXaDk5TE8tQXE3TEhiakNRRGRwX2hOTVRnakFtOWFaQy10bXVhNTdnTFdNVDNLX3IyaUNOdnhQcVpNR3Vuc1I3STNSUDRkYkVXRUhreWVnNk1PWnRIZlpYdUpoS3Bpc2NHRzRYZ1kzNzExLUpRdXV1eTQ0LWc?oc=5)
-
-2026-11-02
-
-Source: [The Conversation](https://news.google.com/rss/articles/CBMirgFBVV95cUxQTEt5V016QVdoNWpvdzhicVEyOF9hS1NobVp1MEZ6SmpBVlN4Z3VXTlhMNjBwazNWRWxXaDk5TE8tQXE3TEhiakNRRGRwX2hOTVRnakFtOWFaQy10bXVhNTdnTFdNVDNLX3IyaUNOdnhQcVpNR3Vuc1I3STNSUDRkYkVXRUhreWVnNk1PWnRIZlpYdUpoS3Bpc2NHRzRYZ1kzNzExLUpRdXV1eTQ0LWc?oc=5)
-
----
-
-### [Nuits à 17h et moral en berne : la lampe qu'il faut allumer chaque matin pour retrouver la forme - Le Tribunal du Net](https://news.google.com/rss/articles/CBMilgFBVV95cUxPb20xWGU2a00wVklWWmpOcGVCb19ZRnZPQXhmak1qbkV2R0R4Q05sTkVlaTdsbnlyWmxtNWI2OWtOWEFub3hzcG9fTVZVeVlHeTJfTXY4U0cxLWFBNVJhWWRaV2xlYjNaQXFJWWVtVzVON1pmNmRqbjhsQ1hLdFlkWDVEeEFtRUgya0I4d3pGYzRIdlA1b2c?oc=5)
-
-2026-11-02
-
-Source: [Le Tribunal du Net](https://news.google.com/rss/articles/CBMilgFBVV95cUxPb20xWGU2a00wVklWWmpOcGVCb19ZRnZPQXhmak1qbkV2R0R4Q05sTkVlaTdsbnlyWmxtNWI2OWtOWEFub3hzcG9fTVZVeVlHeTJfTXY4U0cxLWFBNVJhWWRaV2xlYjNaQXFJWWVtVzVON1pmNmRqbjhsQ1hLdFlkWDVEeEFtRUgya0I4d3pGYzRIdlA1b2c?oc=5)
 
 ---
 

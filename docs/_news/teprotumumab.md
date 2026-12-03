@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Teprotumumab. 10 predicted indications."
 permalink: /news/teprotumumab/
-last_modified_at: 2026-11-23
+last_modified_at: 2026-12-03
 ---
 
 # Teprotumumab News
@@ -48,6 +48,8 @@ This page combines the AI-predicted indications for Teprotumumab with the latest
 
 2026-11-23 <span class="news-drug-tag">Teprotumumab</span>
 
+<span class="news-basis">Link: “teprotumumab” → the news mentions this drug</span>
+
 Source: [Farmacosalud](https://news.google.com/rss/articles/CBMivwFBVV95cUxQVkNDcmxYNFpOOWZFcDVUSDJEU2YtNl9lMG1Uc1ZNNURTeGVsUkt6VHhEeS1obnZkMElYeUc2YkNRUTE1aTFlMzItRFo5M21VeUtEU3pXYTNoQ1BHckR1U3hOSVBkamtpOVYwdEFsVkxRdGhLZ3M1cnFKRHh2M1pmckdFZ2J5aXAxQ0dtN3ZvMGFVWldkOWswRDVaWGc5UUQwLU1aQ2h0SUtJd3dPenJXbE5ibDFqMVFsdFp0NHdVMA?oc=5)
 
 ---
@@ -81,6 +83,11 @@ Source: [Farmacosalud](https://news.google.com/rss/articles/CBMivwFBVV95cUxQVkND
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

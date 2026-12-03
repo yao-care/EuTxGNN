@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Enfortumab Vedotin. 9 predicted indications."
 permalink: /news/enfortumab-vedotin/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-03
 ---
 
 # Enfortumab Vedotin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Enfortumab Vedotin?">
-<strong>Enfortumab Vedotin</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+<strong>Enfortumab Vedotin</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,11 +41,13 @@ This page combines the AI-predicted indications for Enfortumab Vedotin with the 
 
 </div>
 
-## Related News (3)
+## Related News (2)
 
 ### [Muskelinvasives Urothelkarzinom: Neue perioperative Therapieoption mit guten Ergebnissen - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeFd6VWZYM3FBbnk1VkpQTTdtVnRQSTd3ZXF3Ql9oamQ0QjdmcC0wYVhXSC12NktYLVU5MXVsdWpzdTNNcU5nT0V2Ml84cWlZMTV0QnNLd0l3WGRfd0RocUJnaE15dF84NWtPNFNqQk1Xd1J5QTR6RGo4Nzc0aG1GRy1oOGR0dWVfcW9oWl9FSzItVl9Zam5yTnFjcGZDZXpVOUFJdUQwTjkyUTR4aVRKWFljc2dpbnd0Qy1zOTduWUNOczlvaVdzdUNsblpwbndVemN5WkllUkNCU2xmNk5GNkowSmhIby1CSDdVTg?oc=5)
 
 2026-11-09 <span class="news-drug-tag">Enfortumab Vedotin</span> <span class="news-drug-tag">Pembrolizumab</span>
+
+<span class="news-basis">Link: “enfortumab vedotin” → the news mentions this drug</span>
 
 Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeFd6VWZYM3FBbnk1VkpQTTdtVnRQSTd3ZXF3Ql9oamQ0QjdmcC0wYVhXSC12NktYLVU5MXVsdWpzdTNNcU5nT0V2Ml84cWlZMTV0QnNLd0l3WGRfd0RocUJnaE15dF84NWtPNFNqQk1Xd1J5QTR6RGo4Nzc0aG1GRy1oOGR0dWVfcW9oWl9FSzItVl9Zam5yTnFjcGZDZXpVOUFJdUQwTjkyUTR4aVRKWFljc2dpbnd0Qy1zOTduWUNOczlvaVdzdUNsblpwbndVemN5WkllUkNCU2xmNk5GNkowSmhIby1CSDdVTg?oc=5)
 
@@ -55,15 +57,9 @@ Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi7AFBVV9
 
 2026-11-03 <span class="news-drug-tag">Enfortumab Vedotin</span> <span class="news-drug-tag">Pembrolizumab</span>
 
+<span class="news-basis">Link: “enfortumab vedotin” → the news mentions this drug</span>
+
 Source: [IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUldEdnJmajJDQ1doS0R4U1hNVGFVSEdNVWZXbVhhZktEQzhqcmlkTjVWb0Rfa3VIMER6eXhXNUo0R3pHS2JVYTltWGJWYVlLZm9RQlBTQkd3d0NHdEczZUt2dUoyRWxyYXotR3VHcUs0bTRid1lkME01T2NCMjZvN2F6S1I5dGpseWVfQmpIUjRJMjhQRnE1Ry1fU2NlQmw0NW1oOXhTelZyMjhKdGdkM3E2ay1FbFEyUjNEelJSSTZ2bFXSAb4BQVVfeXFMTUpHUk5paFlmalJHemNPRzRRSVp2dEVNOGNFOV94eDd5ZzR5YXYxY3A2TG9GRHJuZ1Z3UFp6WWlPN0dDelFLSEpuQjZEd1FyVFc1YVVxaWRBVWc1NFNsb2hUNnFmeXBNTzFLTE8xS2NGNkZJMks5a3A3bExIUXJtZWhZQXdsSEFIc1JKX1JjTkRFSFhvaGtRUFVaY3A2eDEzNUp3OTUtQ0dOUGt2TUo5R3hEQ2dVclRob0F4SG1rZw?oc=5)
-
----
-
-### [LA CE aprueba 'Keytruda' más 'Padcev' como tratamiento perioperatorio para cáncer de vejiga músculo-invasivo](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb3cxWU9KckQ4U0NQdGU2Y0NDdWZnajVpMHc1MnotUDZrTHhOU0N3d0MtSlZXR0NDbnh5YlUwdjBHRU56TExqNlNuT2Jpb2RXUUl2R0lfMTZkRTRXNS1adHFkNllZSjVuSUZDTktsa0xUZVRoSHB1OXdNU2sxeFVCVzNQX25FVXJvYXpsQTR5Wl9JbnNSeWtHQkl6MTc1Ukt2Y1B0SThNcF9STTl4SWQxbm9aYWl0X2dtY0xUS19jR1M4Vkl3eHFEVEctTXN1R0Y3WjQwQnRQOXNnZTBMeUxtY19jbmtTQ2xjTEswQkhnd2hOZw?oc=5)
-
-2026-11-03 <span class="news-drug-tag">Enfortumab Vedotin</span> <span class="news-drug-tag">Pembrolizumab</span>
-
-Source: [Infosalus](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb3cxWU9KckQ4U0NQdGU2Y0NDdWZnajVpMHc1MnotUDZrTHhOU0N3d0MtSlZXR0NDbnh5YlUwdjBHRU56TExqNlNuT2Jpb2RXUUl2R0lfMTZkRTRXNS1adHFkNllZSjVuSUZDTktsa0xUZVRoSHB1OXdNU2sxeFVCVzNQX25FVXJvYXpsQTR5Wl9JbnNSeWtHQkl6MTc1Ukt2Y1B0SThNcF9STTl4SWQxbm9aYWl0X2dtY0xUS19jR1M4Vkl3eHFEVEctTXN1R0Y3WjQwQnRQOXNnZTBMeUxtY19jbmtTQ2xjTEswQkhnd2hOZw?oc=5)
 
 ---
 
@@ -96,6 +92,11 @@ Source: [Infosalus](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb3cxWU9
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

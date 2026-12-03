@@ -3,9 +3,9 @@ layout: default
 title: "emicrania (migraine) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about emicrania (migraine). 13 articles, 49 related drugs."
+description: "Health news about emicrania (migraine). 10 articles, 1 related drugs."
 permalink: /news/migraine/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-03
 ---
 
 # emicrania (migraine) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="What news is there about emicrania (migraine)?">
-<strong>emicrania (migraine)</strong> currently has <strong>13 news articles</strong> and 49 related drugs.
+<strong>emicrania (migraine)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -23,41 +23,14 @@ This page brings together the latest health news about “emicrania” and lists
 </div>
 
 <div class="related-drugs-card">
-<strong>Related drug reports</strong>
-<p>The predicted indications of the following drugs may be related to this disease:</p>
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
 <ul>
-<li><a href="{{ '/drugs/abaloparatide/' | relative_url }}">Abaloparatide</a></li>
-<li><a href="{{ '/drugs/alpelisib/' | relative_url }}">Alpelisib</a></li>
-<li><a href="{{ '/drugs/apixaban/' | relative_url }}">Apixaban</a></li>
-<li><a href="{{ '/drugs/apremilast/' | relative_url }}">Apremilast</a></li>
-<li><a href="{{ '/drugs/atropine/' | relative_url }}">Atropine Sulfate</a></li>
-<li><a href="{{ '/drugs/dexmedetomidine/' | relative_url }}">Dexmedetomidine Hydrochloride</a></li>
-<li><a href="{{ '/drugs/eptinezumab/' | relative_url }}">Eptinezumab</a></li>
-<li><a href="{{ '/drugs/erenumab/' | relative_url }}">Erenumab</a></li>
-<li><a href="{{ '/drugs/fentanyl/' | relative_url }}">Fentanyl</a></li>
 <li><a href="{{ '/drugs/fremanezumab/' | relative_url }}">Fremanezumab</a></li>
-<li><a href="{{ '/drugs/galcanezumab/' | relative_url }}">Galcanezumab</a></li>
-<li><a href="{{ '/drugs/inclisiran/' | relative_url }}">Inclisiran</a></li>
-<li><a href="{{ '/drugs/isavuconazole/' | relative_url }}">Isavuconazole</a></li>
-<li><a href="{{ '/drugs/lacosamide/' | relative_url }}">Lacosamide</a></li>
-<li><a href="{{ '/drugs/lasmiditan/' | relative_url }}">Lasmiditan Succinate</a></li>
-<li><a href="{{ '/drugs/lumacaftor/' | relative_url }}">Lumacaftor</a></li>
-<li><a href="{{ '/drugs/melatonin/' | relative_url }}">Melatonin</a></li>
-<li><a href="{{ '/drugs/palonosetron/' | relative_url }}">Palonosetron Hydrochloride</a></li>
-<li><a href="{{ '/drugs/prasugrel/' | relative_url }}">Prasugrel</a></li>
-<li><a href="{{ '/drugs/pregabalin/' | relative_url }}">Pregabalin</a></li>
-<li><a href="{{ '/drugs/prilocaine/' | relative_url }}">Prilocaine</a></li>
-<li><a href="{{ '/drugs/regadenoson/' | relative_url }}">Regadenoson</a></li>
-<li><a href="{{ '/drugs/rimegepant/' | relative_url }}">Rimegepant</a></li>
-<li><a href="{{ '/drugs/selpercatinib/' | relative_url }}">Selpercatinib</a></li>
-<li><a href="{{ '/drugs/tadalafil/' | relative_url }}">Tadalafil</a></li>
-<li><a href="{{ '/drugs/tucatinib/' | relative_url }}">Tucatinib</a></li>
-<li><a href="{{ '/drugs/varenicline/' | relative_url }}">Varenicline</a></li>
-<li><a href="{{ '/drugs/ziconotide/' | relative_url }}">Ziconotide</a></li>
 </ul>
 </div>
 
-## Related News (13)
+## Related News (10)
 
 ### [Clermont-Ferrand : vaincre la migraine sans médicament - Orange Actualités](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGxfLURUYTVTaXl0UHptcFFoMGNqcGswcTJ3UnhMbm5iYUh1TUNvOERVVE9XcE94V1FsZXBGSHZNTXZocllyeU8zbTNpNU1yZ0E3al9panNaakE3VUdNMHpFR1FYZ0dUcFVlc3M1NXZYS0FlR0F0RGppNW43TFFMdUpjVUhxYWJWc2IwTm5iWDM5anl4WHBiTXZBekJPd3VqdW45NTl5a2dyT3dYWWc?oc=5)
 
@@ -99,22 +72,6 @@ Source: [Primera Hora](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWlRE
 
 ---
 
-### [Migraineuses et fumeuses : 3,6 fois plus d'AVC avant 60 ans, d'après le suivi de 1,7 million de Danoises sur 20 ans](https://news.google.com/rss/articles/CBMivAFBVV95cUxQOWdOQ1lsZmFEYWVuaFQ4a1VuaGxaM3NfNlhfT3VETXlMTXRMeXUzRnVYdjR6RmZpRmp1T1lrcUpNSGRfa2g2TVB0R1p5aGZTMFVFbmV2aE01Ynpoem4yUlpXakxEV3FOMEhBaENhSWNnNE1Ed0JYVmxQejBiZWdnZTVFVjRSSFd1dENieGhsNGJTdzh5RmlUdVF4RTNDcVhvWUEzbXJkX19xejFpMXg3MHNCZnlCbEg0bHZ5OQ?oc=5)
-
-2026-11-22
-
-Source: [JeChange](https://news.google.com/rss/articles/CBMivAFBVV95cUxQOWdOQ1lsZmFEYWVuaFQ4a1VuaGxaM3NfNlhfT3VETXlMTXRMeXUzRnVYdjR6RmZpRmp1T1lrcUpNSGRfa2g2TVB0R1p5aGZTMFVFbmV2aE01Ynpoem4yUlpXakxEV3FOMEhBaENhSWNnNE1Ed0JYVmxQejBiZWdnZTVFVjRSSFd1dENieGhsNGJTdzh5RmlUdVF4RTNDcVhvWUEzbXJkX19xejFpMXg3MHNCZnlCbEg0bHZ5OQ?oc=5)
-
----
-
-### [Suffering from migraines linked to an increased risk of deadly condition by the age of 60 - The Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaUFYanQ2NUFUUTRMZGhGZjJ4aHlwNk1Jam1NQlVxUjRJUWYwY2k0QWRzZnJqWkFhdV9SWkQtX1JESDJaekIxWk9PaXhkRGR1Z2lrcU80ODhCVnpuRUk1elFybXl1NC05YU81S2tDZ1ZzNmwyR2V4QURSQnkzbEt4Ni1LcWhPNmM?oc=5)
-
-2026-11-18
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaUFYanQ2NUFUUTRMZGhGZjJ4aHlwNk1Jam1NQlVxUjRJUWYwY2k0QWRzZnJqWkFhdV9SWkQtX1JESDJaekIxWk9PaXhkRGR1Z2lrcU80ODhCVnpuRUk1elFybXl1NC05YU81S2tDZ1ZzNmwyR2V4QURSQnkzbEt4Ni1LcWhPNmM?oc=5)
-
----
-
 ### [Reunión Anual SEN: La menopausia influye en la migraña, el riesgo de ictus y la salud cerebral - IM Médico](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ1I4SkM2VlpacUJCU0tjNm00SncyYVFXWUJKOE80WFpzQ2FlenFQZlRHYWNiNkdueTJUdzVjdHBtdXo1Vkp3TzdHUzAyWnZ5YzJMZnpsbmMyM3BBUUtpRDRzMUttRjNrNXljMEl6RUducHF1VnU3ZmxTU1BVYU52ODNxNjEwUlJwYl9BamkwbEhUekpBd1ZMcjVFMXBUdDZzcHE5a3pjRGx0WkpIcVU2Uk5Wb2FjNW1YcWhv0gG2AUFVX3lxTE9zTk9VZDNBZXFEelY5emU4OVlTM19WYzV3MW4yRDJkV3ZOT21DM0xkNFgtNmowOUZoLXptV2tZMjYyWnBZZGlEYXZZTnR6Wnc2YkVmREtJc29wN1RXYS1OSzRwM3A3SHY4R1hxdUVRN1NDU09MdUo3bTFnTGFaaHJ3c0Y4R0hfNXRMWHpkdmxpZWFCLVZJM1JkbzVaWkNYNThxNHdnTlM1UWg2cUhnNHVzNXRwaWFR?oc=5)
 
 2026-11-18
@@ -136,14 +93,6 @@ Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMikwJBVV95c
 2026-11-15
 
 Source: [65 y más](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNkFzbUx2VWdJSjhpRlFwTDEwQVR5LVg5eG92TTYxcXNKU1A1bUxaYUZiVUNxRGJrSVc0LW90cFVHcWNUOHlNcXNldjFrMTRZMHB6d2kxenpFZ3ZGa3UwejVCemU4bTZkYThCN1NPRV9JUUNqQUZEM2c5NnJ0ZzBNZU55X1pSWHo5TmNuSHBvYXRCV004RTBhdHlybEdHc3M1ZlNLRnVqWkE?oc=5)
-
----
-
-### [Uni explores link between migraines and hallucinations](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yY3hoNklEWVdHTUhxZnlZU040Q3FJbzJRU0FzVEFGWVVCWURKYWx6WVlrNDBsLWZ4MDUtcHo3NDVFZnNUeFVoMnRlRHhuay0yTG9WOXg3WGw4cFBpRmc?oc=5)
-
-2026-11-14
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yY3hoNklEWVdHTUhxZnlZU040Q3FJbzJRU0FzVEFGWVVCWURKYWx6WVlrNDBsLWZ4MDUtcHo3NDVFZnNUeFVoMnRlRHhuay0yTG9WOXg3WGw4cFBpRmc?oc=5)
 
 ---
 
