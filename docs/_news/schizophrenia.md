@@ -3,9 +3,9 @@ layout: default
 title: "schizophrenia News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about schizophrenia. 2 articles, 4 related drugs."
+description: "Health news about schizophrenia. 3 articles, 4 related drugs."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # schizophrenia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about schizophrenia?">
-<strong>schizophrenia</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
+<strong>schizophrenia</strong> currently has <strong>3 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “schizophrenia” and l
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Complex Psychiatric and Behavioral Management in a Patient With Schizophrenia, Intellectual Delay, Attention-Deficit/Hyperactivity Disorder, Trauma, and Cultural Factors](https://news.google.com/rss/articles/CBMiqwJBVV95cUxOemt4bF80TWNKemRRVDBkODFyaTNmN2R0N253QmhwV05LNlNxZWZ6cDRNYWFRWThfTnhyYnRwRGZQRlVCc2paQ0NVazFMbS1RME1WUzBnVjdaM1NKM2xONEU1WG56dXlYRG5lLWJXVmRnc19BRVBCdkZUMGRSYmpoYzNqWC1qczhXZldrVl9UT19rei1FZGRmcGVOTVBNaWlKSGVCNXZ0VDItTnV2MWt2ajJUdlYxajZTaE8tbWJwY1dVYzhobVRuUzlzdlF1QVRjU0c2dUhnRmtXRVZNcEVHVk1HS0pnWlY5SFpnRGhpbVk2TEE5Yjk5LUROTXN5VUVVTHh2Ukg5b3hHbFZhb296VTlNcW5RMHplZ0E4RkFVbElLdVJ5dWJjbmhSUQ?oc=5)
+
+2026-11-30
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxOemt4bF80TWNKemRRVDBkODFyaTNmN2R0N253QmhwV05LNlNxZWZ6cDRNYWFRWThfTnhyYnRwRGZQRlVCc2paQ0NVazFMbS1RME1WUzBnVjdaM1NKM2xONEU1WG56dXlYRG5lLWJXVmRnc19BRVBCdkZUMGRSYmpoYzNqWC1qczhXZldrVl9UT19rei1FZGRmcGVOTVBNaWlKSGVCNXZ0VDItTnV2MWt2ajJUdlYxajZTaE8tbWJwY1dVYzhobVRuUzlzdlF1QVRjU0c2dUhnRmtXRVZNcEVHVk1HS0pnWlY5SFpnRGhpbVk2TEE5Yjk5LUROTXN5VUVVTHh2Ukg5b3hHbFZhb296VTlNcW5RMHplZ0E4RkFVbElLdVJ5dWJjbmhSUQ?oc=5)
+
+---
 
 ### [Massive atlas of brain region linked to a host of diseases is the most detailed yet](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFbHBwWjlaTWpkYVVoeWRTWmhvY2VITnNwVHZjSG1PNUNvZE1nN3lHMHdnYlM3bEZCNXhuWTVtS05MS3dWZUFQdzFtb180MllqZjF2NW9GMEs3XzFiNHhR?oc=5)
 

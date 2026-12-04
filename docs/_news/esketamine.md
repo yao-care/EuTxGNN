@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Esketamine. 2 predicted indications."
 permalink: /news/esketamine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Esketamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Esketamine?">
-<strong>Esketamine</strong> currently has <strong>42 news articles</strong>, with 2 predicted indications.
+<strong>Esketamine</strong> currently has <strong>38 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Esketamine with the latest h
 <p><a href="{{ '/drugs/esketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (38)
 
 ### [Depressione adolescenti, identificati 56 geni associati: legami con le psicosi da adulti](https://news.google.com/rss/articles/CBMihgJBVV95cUxOdmc3UmxqZy1nWW42NmxidGNmb2JGeXYyRHhCQ1ZGWUtfS1NzU3BtSTRmSFc4cGlQVnljUnpucklvR3FVYzVOSWQ2c2hPOTJOZ1ZuSExQUDhOb2FaeUhmUmRRSURHbDNQX0U3Qy05MFh5SXd1OGpIV1IwZzdCcHhCNC1keGFaejVoMVNwbjZ2WXpmYUdFY3BqQ1ppZlBEVG9VWGhRNmhrT0FOa0N4anU5cGZHQ0FtbkpSbVNVeHZZNXNmQXRhcnlGZlFEaXBVdXNnREFmcDJWMUsxZE5seVRTQzFRaXR2Ymd0QzZycndBZG1TYjhObVVwNnZuVmVPU3NqN0Nsdl9R0gGLAkFVX3lxTE1aQU02SzMtLXh3YzBmQjB0WE5neW1HUWd3aGYybWlzUm54VnJSMXdjT1doS0lsU0V6T2RFREhaVjB1RU1MVUFHZmVRT1lNdHA5TFRBUkJmb29BUEZDSWZ1WnJOTFpvUDNRWEZZSXJuczhOZUNYY2dqWEw5ZEtTOFFJZVBwamgxaUFlOThXQVZGRUlJd2pfNDhNQTVybXp3NTdPd3pKQlBwUmlCQUVIOWs4c0VTSlRJSGx5TzJBSG5FWlpCYmZQX2QzOHplR2NGSUx3dGZ2S09LVXNrazFibU5iZkJzWFYtRXVDeVNaampFYkRHbnUzNElCNkttd096X3NJTFQ3WkQ5VE1yYw?oc=5)
 
@@ -413,46 +413,6 @@ Source: [Daily Bruin](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaFJRa
 <span class="news-basis">Link: “depressione” → original (approved) indication</span>
 
 Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMikgJBVV95cUxQTnlJd0h0ZnM1a1hPTjlCeVNGSXhtNlk4WjlrZFZDSkh2QVRQUUlKVDQ5eVA1Z1dCTFhwM3R1UThjdkJvQ0gwMUd1VW03OW5iakIyUU1YMlNDVGNNM3ZrR0ZVUkxEM2pzMFFmWjVhQnd6NXA1ZzFaVVhYZDNlTlZlV1Y3MjkweTIyNTVYeWVNajQ4R201bGVfOGc4MkxJbTdoR0syOGh5T0luZUt0X25pSGFlM3o4RndGNFpIaWU3c0hBd1d3S1Z5RFdkblpDUjJKLVJtUGdJTEFXZGtpUUJaX1FKVVY3Z0hzUWpySjAzUVhmbmkyRThFUkQ2LTdPWk9JWEhmdllRWV9nMlQ2dVltbnFR0gGXAkFVX3lxTE1HTHV4bnMtRy1EbF92bHJtcHlNNWMwMlNDWjJxTG1ncGFITGltNXo1RXhvRU1UdWhoaUVST1pXWWtVQTRmd2JYYXFsRlJKSzdWci1HSW1sT1JrVDU0OFF2WmJGY0llU3hkNERfUW0wbTBxS2diV1ljSWI4d0s1VTI4NmwxVDRkY3FqeXd1RlZYQzlRamlqd09ONUxCUkJQdGhmSy1pSngzUjNmUTFYb1ZEMVNBSjM0N0Fkdm5wYUhuckJ6Ukl5MS0wQmdRcVlVcW4xdFZkYXZRMnlLREhiOWUyZGNXQzNxUng2NU9QUlhNQUR3VkxERFloR2lqVlhUNjJoQjVlQzNUb1VWaVRmRVZUemRmZUNVdw?oc=5)
-
----
-
-### [Dépression résistante : un spray nasal psychédélique à l’essai](https://news.google.com/rss/articles/CBMiggFBVV95cUxQdEZpWlF6Ykt1LVpfVlpGZ2d0SlVscFRVeWNjeHd4dkhHci1zU3pBQmpEQVB4ZVR3WFpjcjBKSWc4dy1XQk5BdXI1LV9Xd3BydG1FaUV3QU1jN3JsRTd1bFQ0NjQ0VVVsREZFY1l0Yk8zY0Iza3d3N2Y2bVVoQzF2OEpR?oc=5)
-
-2026-11-04 <span class="news-indication-tag">dépression</span>
-
-<span class="news-basis">Link: “dépression” → original (approved) indication</span>
-
-Source: [ma-sante.news](https://news.google.com/rss/articles/CBMiggFBVV95cUxQdEZpWlF6Ykt1LVpfVlpGZ2d0SlVscFRVeWNjeHd4dkhHci1zU3pBQmpEQVB4ZVR3WFpjcjBKSWc4dy1XQk5BdXI1LV9Xd3BydG1FaUV3QU1jN3JsRTd1bFQ0NjQ0VVVsREZFY1l0Yk8zY0Iza3d3N2Y2bVVoQzF2OEpR?oc=5)
-
----
-
-### [Erwartungen beeinflussen Therapieerfolg bei Depression stärker als gedacht - Medical Tribune](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPU0FVSEdwT0c4RjQ0YUZHN3hkSEU0bHdZRFdoRnlDcGN5OGJ5c2FwVkppUEJsb2FjQWpqenVhVnVGcDZwV1NxR3RwS1RrSjhRN1dHU2ZlWnlXZXhRZ2sxZUxIX1RTRHFlTHpQWXFFYnBGbzFNQXUxSk96WGdnRXJYZWhHT0thN3VPdlBBZURNVTk1aVl2andCT2VTaEV4TDBqX1h4aHNRZzNkeFpveFB4OUxBSUxkXzZQUF9fU3RJV0x5RFNUSVVZUHRkRTBOX0ExOWZKVUdDZnhwYjBOdlJoNzJoc3o5amx3dWdwZFpJRTFiSmhIT1pKNktR?oc=5)
-
-2026-11-04 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Medical Tribune](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPU0FVSEdwT0c4RjQ0YUZHN3hkSEU0bHdZRFdoRnlDcGN5OGJ5c2FwVkppUEJsb2FjQWpqenVhVnVGcDZwV1NxR3RwS1RrSjhRN1dHU2ZlWnlXZXhRZ2sxZUxIX1RTRHFlTHpQWXFFYnBGbzFNQXUxSk96WGdnRXJYZWhHT0thN3VPdlBBZURNVTk1aVl2andCT2VTaEV4TDBqX1h4aHNRZzNkeFpveFB4OUxBSUxkXzZQUF9fU3RJV0x5RFNUSVVZUHRkRTBOX0ExOWZKVUdDZnhwYjBOdlJoNzJoc3o5amx3dWdwZFpJRTFiSmhIT1pKNktR?oc=5)
-
----
-
-### [Nicholas Fabiano, sobre el deporte para mejorar la salud: “El punto de partida no tiene por qué ser impresionante. Tiene que ser factible” - National Geographic España](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd0V6WXZyWlAwa1BCaVo1RWJIUUdzS3ppc2NVUy1HSlEwYUJCT1ItSzlsTENHT1NWUjhidGI1ZWlLX2xzcWR4eHVfdEZhYWFqUlk2R0tBaEd3b3RFTHhud2U0Qi04Wi1IY2ttTlhhNzJOYXpRNjhiZWJleElVNnl5RFpIcTZGZl9yUnV6NU9FVGRXQncyUi1zRFVCM2czQUp4UnNkbnJOMm1wc0Q2dl85NVk5SzJQLWZKOW83RGV6eUhfcE0?oc=5)
-
-2026-11-03 <span class="news-indication-tag">depresión</span>
-
-<span class="news-basis">Link: “depresión” → original (approved) indication</span>
-
-Source: [National Geographic España](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd0V6WXZyWlAwa1BCaVo1RWJIUUdzS3ppc2NVUy1HSlEwYUJCT1ItSzlsTENHT1NWUjhidGI1ZWlLX2xzcWR4eHVfdEZhYWFqUlk2R0tBaEd3b3RFTHhud2U0Qi04Wi1IY2ttTlhhNzJOYXpRNjhiZWJleElVNnl5RFpIcTZGZl9yUnV6NU9FVGRXQncyUi1zRFVCM2czQUp4UnNkbnJOMm1wc0Q2dl85NVk5SzJQLWZKOW83RGV6eUhfcE0?oc=5)
-
----
-
-### [«Il medico mi disse che ero troppo giovane per un tumore e riconduceva tutto alla depressione post parto» - Il Mattino](https://news.google.com/rss/articles/CBMijwFBVV95cUxNNVN0aFpTYXFQRG9mNWNZYVczRXdVQmU4WGp2WXZMOWo2c25mOUREMWtFa3BuOE9uYm5reWNjS0ZpRU54NnMtd05SMDBuLXZZSzI3WEc4cWsyTm01dk16RExjVVZZQkY2cXZ6NU5fWk5QYUtTV3FWMDBocm9tTlEySF9tOEE4MEhMMFMyU0llONIBlAFBVV95cUxNUlpBN3l4RjBMNGlDQU9FVG44Qjdfc2VSYTljeWRQU203TEgwaUxvV2h6UkJPTG9Ta3BaVWpfZUJkalR3SWc1S0EzeXA0dm9FYlNzSnIweG1nQ1BQOEh0dl9GUjRKRUprd2V3UmxuV2RkbEROWjRXLUpDOVV6cHRfTUZoWTljZFlxR3NfdlVZVWJVMW5y?oc=5)
-
-2026-11-03 <span class="news-indication-tag">depressione</span>
-
-<span class="news-basis">Link: “depressione” → original (approved) indication</span>
-
-Source: [Il Mattino](https://news.google.com/rss/articles/CBMijwFBVV95cUxNNVN0aFpTYXFQRG9mNWNZYVczRXdVQmU4WGp2WXZMOWo2c25mOUREMWtFa3BuOE9uYm5reWNjS0ZpRU54NnMtd05SMDBuLXZZSzI3WEc4cWsyTm01dk16RExjVVZZQkY2cXZ6NU5fWk5QYUtTV3FWMDBocm9tTlEySF9tOEE4MEhMMFMyU0llONIBlAFBVV95cUxNUlpBN3l4RjBMNGlDQU9FVG44Qjdfc2VSYTljeWRQU203TEgwaUxvV2h6UkJPTG9Ta3BaVWpfZUJkalR3SWc1S0EzeXA0dm9FYlNzSnIweG1nQ1BQOEh0dl9GUjRKRUprd2V3UmxuV2RkbEROWjRXLUpDOVV6cHRfTUZoWTljZFlxR3NfdlVZVWJVMW5y?oc=5)
 
 ---
 

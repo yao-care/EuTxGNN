@@ -3,9 +3,9 @@ layout: default
 title: "emicrania (migraine) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about emicrania (migraine). 10 articles, 1 related drugs."
+description: "Health news about emicrania (migraine). 11 articles, 1 related drugs."
 permalink: /news/migraine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # emicrania (migraine) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about emicrania (migraine)?">
-<strong>emicrania (migraine)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>emicrania (migraine)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “emicrania” and lists
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Can Qulipta and Ubrelvy Expand AbbVie's Reach in the Migraine Market?](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR3NzTzdZcTh5SUYtd2RHZnB6cG9GVm1sMEEzRTVicmt1ODdfblo5RlFuT20xSWxEOVhQcVBMcTV6eUNxN05hTnhYaEwwNXg1OUEzT3VsZnVHOEVITThqRDM4WDFLb21pM1JheG9zaHhPc0xGcFE5UDBrMWVFLUpHV3NWdFNEMXJCbmxVR0pfRGFhVTAtT3A1MGVKdlBJY2tXZEk3ZWNTOVp1ZXhaYVNHdkRUX3RORmtpTXdlX2Zod0dGQQ?oc=5)
+
+2026-12-03
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR3NzTzdZcTh5SUYtd2RHZnB6cG9GVm1sMEEzRTVicmt1ODdfblo5RlFuT20xSWxEOVhQcVBMcTV6eUNxN05hTnhYaEwwNXg1OUEzT3VsZnVHOEVITThqRDM4WDFLb21pM1JheG9zaHhPc0xGcFE5UDBrMWVFLUpHV3NWdFNEMXJCbmxVR0pfRGFhVTAtT3A1MGVKdlBJY2tXZEk3ZWNTOVp1ZXhaYVNHdkRUX3RORmtpTXdlX2Zod0dGQQ?oc=5)
+
+---
 
 ### [Clermont-Ferrand : vaincre la migraine sans médicament - Orange Actualités](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGxfLURUYTVTaXl0UHptcFFoMGNqcGswcTJ3UnhMbm5iYUh1TUNvOERVVE9XcE94V1FsZXBGSHZNTXZocllyeU8zbTNpNU1yZ0E3al9panNaakE3VUdNMHpFR1FYZ0dUcFVlc3M1NXZYS0FlR0F0RGppNW43TFFMdUpjVUhxYWJWc2IwTm5iWDM5anl4WHBiTXZBekJPd3VqdW45NTl5a2dyT3dYWWc?oc=5)
 

@@ -1,16 +1,127 @@
 ---
-layout: id_redirect
-permalink: /news/buprenorphine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Buprenorphine News"
+parent: 📰 Health News
 nav_exclude: true
+description: "Health news related to Buprenorphine. 6 predicted indications."
+permalink: /news/buprenorphine/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/buprenorphine/">
-<meta http-equiv="refresh" content="0; url=/drugs/buprenorphine/">
-<script>location="/drugs/buprenorphine/"</script>
-<a href="/drugs/buprenorphine/">/drugs/buprenorphine/</a>
-</html>
+
+# Buprenorphine News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Buprenorphine?">
+<strong>Buprenorphine</strong> currently has <strong>4 news articles</strong>, with 6 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Buprenorphine with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (6)</strong>:<ul>
+<li>acute intermittent porphyria</li>
+<li class="indication-matched">lingual-facial-buccal dyskinesia<span class="indication-tag">📰 tardive dyskinesia</span></li>
+<li>chronic tic disorder</li>
+<li>continuous spikes and waves during sleep</li>
+<li>benign shuddering attacks</li>
+<li class="indication-matched">extrapyramidal and movement disease<span class="indication-tag">📰 movement disorders</span></li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/buprenorphine/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (4)
+
+### [GeneMOV Masterclass 2027 – International Masterclass in Genetics of Movement Disorders - UCL | University College London](https://news.google.com/rss/articles/CBMiywFBVV95cUxNTF9DS1BXTy10NzhKakk5MUJCdWEwM2VvM0VyMDV3dlJGckNoekVBZXEtN2hOc01OcDU1OTNXMlVqRTZLYkNWbGlwcWxLa01leWhzcmlCd29yclcwZDRMNVpLNnVtN0djdWxrRGQ1Qm9TdmdpZlpMX2NCVUI2OWtNdmNBNEVZTnk5NWZFbDVjWHdkdFUweWtnTmdGZjRwNWdIb19qVkZkOUF3N05BYWVRUXdKM1NOb0VLdXFxcG9raFJ5NkFKU1Y2QTFtUQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">movement disorders</span>
+
+<span class="news-basis">Link: “movement disorders” → predicted indication “extrapyramidal and movement disease” (L5)</span>
+
+Source: [UCL | University College London](https://news.google.com/rss/articles/CBMiywFBVV95cUxNTF9DS1BXTy10NzhKakk5MUJCdWEwM2VvM0VyMDV3dlJGckNoekVBZXEtN2hOc01OcDU1OTNXMlVqRTZLYkNWbGlwcWxLa01leWhzcmlCd29yclcwZDRMNVpLNnVtN0djdWxrRGQ1Qm9TdmdpZlpMX2NCVUI2OWtNdmNBNEVZTnk5NWZFbDVjWHdkdFUweWtnTmdGZjRwNWdIb19qVkZkOUF3N05BYWVRUXdKM1NOb0VLdXFxcG9raFJ5NkFKU1Y2QTFtUQ?oc=5)
+
+---
+
+### [AIMS Tardive Dyskinesia Screening Increased by Pharmacists - Specialty Pharmacy Continuum](https://news.google.com/rss/articles/CBMizwFBVV95cUxPQjFsTVJQNTlXVGNkakVNa0MyVHRKZHo0Q0lWUHVKZmVOUVc5X09TR2ZTSkdZQmFTMzhSRng3TWUzakZIbUZwOVV1S2djaVh4S3JvbEY2d0Z2VHRVUG5vT0NRdUUxUkVwWDVOOGYzV1BiUFBoM0FZU0VobWx1T0tYbjItdVd2ZzNyaEZZaWRUWXU5bGJsT01uc1ozQlZEeDRzbmJwV0ZNLUJIYTVWVnIyWkJKMkhWem9EUFJQZkE5MkRYVlM4bDZlUzkzb2thSVE?oc=5)
+
+2026-12-01 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [Specialty Pharmacy Continuum](https://news.google.com/rss/articles/CBMizwFBVV95cUxPQjFsTVJQNTlXVGNkakVNa0MyVHRKZHo0Q0lWUHVKZmVOUVc5X09TR2ZTSkdZQmFTMzhSRng3TWUzakZIbUZwOVV1S2djaVh4S3JvbEY2d0Z2VHRVUG5vT0NRdUUxUkVwWDVOOGYzV1BiUFBoM0FZU0VobWx1T0tYbjItdVd2ZzNyaEZZaWRUWXU5bGJsT01uc1ozQlZEeDRzbmJwV0ZNLUJIYTVWVnIyWkJKMkhWem9EUFJQZkE5MkRYVlM4bDZlUzkzb2thSVE?oc=5)
+
+---
+
+### [Parkinson’s and Movement Disorders Increasingly Affect Younger People, Warns Neurologist - The Indian Practitioner](https://news.google.com/rss/articles/CBMivgFBVV95cUxPTUFqemh1S2hINkx3VF9PdDZCeTlGekg3Y1FiYmVyeFdZOVJxbGdaOHBjZnBpWk00Zll4OUhXZld6WnJJS3BhXzB1RG9IcEkxSGI4cjFVWkMwUlZFWTZBWG9xWXJJSnNaYTZCbjU4eUhDMXNHRUdScU10LU5oX1hkcUl5anBCTm9raHBPTHdsbzhkVGtKZElTdFkxd1pWaDhVZm05bDFNbWphNGRiNDI3TzhabVJ1Uk9KcEJlMlpR?oc=5)
+
+2026-11-30 <span class="news-indication-tag">movement disorders</span>
+
+<span class="news-basis">Link: “movement disorders” → predicted indication “extrapyramidal and movement disease” (L5)</span>
+
+Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMivgFBVV95cUxPTUFqemh1S2hINkx3VF9PdDZCeTlGekg3Y1FiYmVyeFdZOVJxbGdaOHBjZnBpWk00Zll4OUhXZld6WnJJS3BhXzB1RG9IcEkxSGI4cjFVWkMwUlZFWTZBWG9xWXJJSnNaYTZCbjU4eUhDMXNHRUdScU10LU5oX1hkcUl5anBCTm9raHBPTHdsbzhkVGtKZElTdFkxd1pWaDhVZm05bDFNbWphNGRiNDI3TzhabVJ1Uk9KcEJlMlpR?oc=5)
+
+---
+
+### [World Movement Disorders Day 2026: Parkinson’s, essential tremor and other conditions explained - The Week](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObGJlUGxyemhLX0g1YndrRW5IRDFDRFVwMEFmampTT1pDQ0JUYW1CX01QV2FCcHowbi1Zb3lwLU9rTGlaTEl1Q0psQURRanRwTGUwWTFoNUY0d1VLM3NfUG9OYnZxVlpQT3pyTkE5Y3dOOFRDWExpSkNldzViYWJmR1dPaUZFbFcxWlFfSWZlNU5WZURCSVNicW5zQjBYMWM5LUJfR2RXa05UMzZrak1KTGdtVW9ONnR2WF9rd3kta0R2WDV1Wlp0RjVabnpKZXBmZUpDT3cxZGF0dEnSAeABQVVfeXFMT0FramRhX0JTdWNsbm16TlpueXI3Rkl2MXB4eC1ObFFIbWJEUFlmY0MzUkx5eDEyVmFSQlVYVHZXNzlsU01yaWhkSE84VnREclNUb0hCZDNyWHBreTFITklLS0V3N0l3YlJxeGFxV3M1Rm02ZWZtS2c5OFQ5T0NVNEFIZ1VMN21YTEdsVEljb2x2eXpvV0dsMjR6SjAzVUNrb1FGdVczMmJYb2tOWUh3MzNKLWlCV0dxQl9tVzB0eFoycUJGcTZyWmczb2xqQXFwcXZWbDBfal9KRDNBMmliM3o?oc=5)
+
+2026-11-29 <span class="news-indication-tag">movement disorders</span>
+
+<span class="news-basis">Link: “movement disorders” → predicted indication “extrapyramidal and movement disease” (L5)</span>
+
+Source: [The Week](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObGJlUGxyemhLX0g1YndrRW5IRDFDRFVwMEFmampTT1pDQ0JUYW1CX01QV2FCcHowbi1Zb3lwLU9rTGlaTEl1Q0psQURRanRwTGUwWTFoNUY0d1VLM3NfUG9OYnZxVlpQT3pyTkE5Y3dOOFRDWExpSkNldzViYWJmR1dPaUZFbFcxWlFfSWZlNU5WZURCSVNicW5zQjBYMWM5LUJfR2RXa05UMzZrak1KTGdtVW9ONnR2WF9rd3kta0R2WDV1Wlp0RjVabnpKZXBmZUpDT3cxZGF0dEnSAeABQVVfeXFMT0FramRhX0JTdWNsbm16TlpueXI3Rkl2MXB4eC1ObFFIbWJEUFlmY0MzUkx5eDEyVmFSQlVYVHZXNzlsU01yaWhkSE84VnREclNUb0hCZDNyWHBreTFITklLS0V3N0l3YlJxeGFxV3M1Rm02ZWZtS2c5OFQ5T0NVNEFIZ1VMN21YTEdsVEljb2x2eXpvV0dsMjR6SjAzVUNrb1FGdVczMmJYb2tOWUh3MzNKLWlCV0dxQl9tVzB0eFoycUJGcTZyWmczb2xqQXFwcXZWbDBfal9KRDNBMmliM3o?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

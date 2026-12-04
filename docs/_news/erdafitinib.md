@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Erdafitinib. 6 predicted indications."
 permalink: /news/erdafitinib/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Erdafitinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Erdafitinib?">
-<strong>Erdafitinib</strong> currently has <strong>5 news articles</strong>, with 6 predicted indications.
+<strong>Erdafitinib</strong> currently has <strong>6 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,14 +31,24 @@ This page combines the AI-predicted indications for Erdafitinib with the latest 
 <li>kyphoscoliotic heart disease</li>
 <li>amenorrhea (disease)</li>
 <li>rheumatoid arthritis</li>
-<li>amyotrophic lateral sclerosis</li>
+<li class="indication-matched">amyotrophic lateral sclerosis<span class="indication-tag">📰 motor neurone disease</span></li>
 <li>brachydactyly-syndactyly syndrome</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Hailsham man living with motor neurone disease has voice recreated with AI](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNUZwZmJGOVRzeEhrV2d2QzR4NGEtVjVxVnJ6WDNJaFZ4TkhwR2I1UGdGcnNINU91QTVpNl9aZUNiUlQzLVJmX1MxemFPSjJpZnptUTRVRHBtZV9EX2d4LU1OX3hMWDNYYmJFRS1xck91emJ4ZWpEQmpOUnBiOFNyY3pwQUN1Z1BUTTZic1FxQkpMbVViSEtyaWZBdFl4cVJiSFFocUpBWGFUVUg0SGh2eHcwSlZaOG5CS1I2LUh0YWpoT3pM?oc=5)
+
+2026-12-04 <span class="news-indication-tag">motor neurone disease</span>
+
+<span class="news-basis">Link: “motor neurone disease” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
+
+Source: [SussexWorld](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNUZwZmJGOVRzeEhrV2d2QzR4NGEtVjVxVnJ6WDNJaFZ4TkhwR2I1UGdGcnNINU91QTVpNl9aZUNiUlQzLVJmX1MxemFPSjJpZnptUTRVRHBtZV9EX2d4LU1OX3hMWDNYYmJFRS1xck91emJ4ZWpEQmpOUnBiOFNyY3pwQUN1Z1BUTTZic1FxQkpMbVViSEtyaWZBdFl4cVJiSFFocUpBWGFUVUg0SGh2eHcwSlZaOG5CS1I2LUh0YWpoT3pM?oc=5)
+
+---
 
 ### [Un bulo de TikTok en EE.UU. sugiere tomar un fármaco contra un cáncer para ser más alto - La Vanguardia](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNnRpLUNTcWdHZTY1MUk2MGthbDI3X01uVXBtbmd4Q1FBUmc3T004Y0ZNSnppT25BejFiRlNPc2VoekpwZXFqY1hma1hRQUhJZ2Jvb050OHFHWjQwS25iOUNQc3dlYkNNM0dOZ2Q2NVhiZTlkZy1iOS0yeWVfWHpWNTdkSDc3dzY5ZzNTeFZDQTJBdE13NUpxSjlIU01vZlU0QWRWMUpQNjZERkxzTW50Tzln0gG3AUFVX3lxTE5FWHhOZkZZck92MjFJSXdEc3E5YXBXdkxwQVNDMmdJejV2eEZJV0JlZWlhU0JQejRVSU9DTUE2MEwwQkVKeEhvOVh1ZU56T2JWdnduRUtaSWdjSTBRZDd3OUw1UDM1ZXlldTdNUWt3X3pXYlBKajNYakpvYUxvODJmNWx6VVlGSFBLRTduMUdsdEw4VkgteHd5aUNzV0ZyR3oyZ3YzbnlkaUxsdUE3NmZ2YUNIN1ducw?oc=5)
 

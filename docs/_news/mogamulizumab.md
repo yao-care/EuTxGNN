@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Mogamulizumab. 7 predicted indications."
 permalink: /news/mogamulizumab/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Mogamulizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Mogamulizumab?">
-<strong>Mogamulizumab</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
+<strong>Mogamulizumab</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Mogamulizumab with the lates
 <p><a href="{{ '/drugs/mogamulizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Kyowa Kirin to Share New Mogamulizumab Dosing and Patient Experience Research in Cutaneous T-Cell Lymphoma at 2026 ASH - The Manila Times](https://news.google.com/rss/articles/CBMiogJBVV95cUxOZFVidVNTVlozdTlVVmVHR2U4emdhSUJ1aUVQRW5ZOXhMWVFhUUpNU3pEY0lIaDNtTmRaSnk4NzcxeUNQdUdhOXB2ZlVVTF9RNnlFREhsYkV3Tld2aVNDeGlXV0NOdC1fMDJZQlp3RHBaTEF6S0RnSjRkZkRCRUlaRUVWd1RHRWdtM2V3OG9wdmx5ZVdBVE9LM1NMcGw1Y2FLYlBERW9YTW9tNmdoZENJUjVsLXhoVkJvLWVmZ0J4czZKZkhkVVdTZXJPQUVSczNzTDA4UXJROEJ6XzBCN2pGMTJweWFMdTlJZnNNQnd3Tk85TjVMbk96czc4Z21MendPWlZTdV8wQXlTUl8yWkFnSElYczZubUUwTmRfb0dIRllNQdIBogJBVV95cUxOZFVidVNTVlozdTlVVmVHR2U4emdhSUJ1aUVQRW5ZOXhMWVFhUUpNU3pEY0lIaDNtTmRaSnk4NzcxeUNQdUdhOXB2ZlVVTF9RNnlFREhsYkV3Tld2aVNDeGlXV0NOdC1fMDJZQlp3RHBaTEF6S0RnSjRkZkRCRUlaRUVWd1RHRWdtM2V3OG9wdmx5ZVdBVE9LM1NMcGw1Y2FLYlBERW9YTW9tNmdoZENJUjVsLXhoVkJvLWVmZ0J4czZKZkhkVVdTZXJPQUVSczNzTDA4UXJROEJ6XzBCN2pGMTJweWFMdTlJZnNNQnd3Tk85TjVMbk96czc4Z21MendPWlZTdV8wQXlTUl8yWkFnSElYczZubUUwTmRfb0dIRllNQQ?oc=5)
+
+2026-12-01 <span class="news-drug-tag">Mogamulizumab</span>
+
+<span class="news-basis">Link: “mogamulizumab” → the news mentions this drug</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMiogJBVV95cUxOZFVidVNTVlozdTlVVmVHR2U4emdhSUJ1aUVQRW5ZOXhMWVFhUUpNU3pEY0lIaDNtTmRaSnk4NzcxeUNQdUdhOXB2ZlVVTF9RNnlFREhsYkV3Tld2aVNDeGlXV0NOdC1fMDJZQlp3RHBaTEF6S0RnSjRkZkRCRUlaRUVWd1RHRWdtM2V3OG9wdmx5ZVdBVE9LM1NMcGw1Y2FLYlBERW9YTW9tNmdoZENJUjVsLXhoVkJvLWVmZ0J4czZKZkhkVVdTZXJPQUVSczNzTDA4UXJROEJ6XzBCN2pGMTJweWFMdTlJZnNNQnd3Tk85TjVMbk96czc4Z21MendPWlZTdV8wQXlTUl8yWkFnSElYczZubUUwTmRfb0dIRllNQdIBogJBVV95cUxOZFVidVNTVlozdTlVVmVHR2U4emdhSUJ1aUVQRW5ZOXhMWVFhUUpNU3pEY0lIaDNtTmRaSnk4NzcxeUNQdUdhOXB2ZlVVTF9RNnlFREhsYkV3Tld2aVNDeGlXV0NOdC1fMDJZQlp3RHBaTEF6S0RnSjRkZkRCRUlaRUVWd1RHRWdtM2V3OG9wdmx5ZVdBVE9LM1NMcGw1Y2FLYlBERW9YTW9tNmdoZENJUjVsLXhoVkJvLWVmZ0J4czZKZkhkVVdTZXJPQUVSczNzTDA4UXJROEJ6XzBCN2pGMTJweWFMdTlJZnNNQnd3Tk85TjVMbk96czc4Z21MendPWlZTdV8wQXlTUl8yWkFnSElYczZubUUwTmRfb0dIRllNQQ?oc=5)
+
+---
 
 ### [El estudio PROSPER muestra resultados positivos de mogamulizumab en síntomas cutáneos, sueño y calidad de vida](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTUczUEl6bkV2aTRpTGE2cHJPMUVCaWhDYXozUEFsN1htQmNzbGZtRm01UjNkUldhLXNUa0NiVmFHOHFGS3dJT0NGZVItaGtPamU1cVFKTHFGVk42UkRTeDlqd0lGZWJwWWdRaG55MTRiNUhXX1gyMjBGbHVOUzNaQXROWm5vREU0U2UtTHBBNjNIeDNEZHVfa0wzZldxaU1UV1puRFh2RUZsSkFhN2p4VTNmeXRBb19hT1pKaW83dE5pQzJpdC1OX2g1V295RTVNdGQwZFIxRjJMQkNaSVAyRl9mLVBSVlUzWUE?oc=5)
 

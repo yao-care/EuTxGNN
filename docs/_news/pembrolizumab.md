@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pembrolizumab. 9 predicted indications."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Pembrolizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Pembrolizumab?">
-<strong>Pembrolizumab</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
+<strong>Pembrolizumab</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Pembrolizumab with the lates
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (6)
 
 ### [Melanoma, l'alta quota e la neve aumentano i rischi: ecco i 6 errori da non commettere](https://news.google.com/rss/articles/CBMilwFBVV95cUxONnMyVG13QWNKMXVpektWdHNMVjZaa3h1d1VycGMtQ3BqSjVmU1hydjdJejgzeGVWOHYwM2ZlSG5TTnR1VzZVWWxxTVVESGVUZUk2eWlqYWNNeUpENHpxMzlrd1VPbzBtQ193dHl4eDdySjB0WGVxdmFPS3RETHhqcklSVGUyNVBwdzJ3T0VaU25xZmxfazdN0gFoQVVfeXFMUHp2ZUp1cVluY09NZVlyOXJfQ2lFT2pPR0luS2tMQ3E5MkdiUktUNFBxU002cmd3U2RnZWZCWkF6ZnlMU2ZVZm9JUVFkSHBWX0tOcXh4NXAyVm9RU0ZaMVViLTZWdnBTeU0?oc=5)
 
@@ -100,16 +100,6 @@ Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi7AFBVV9
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [la Repubblica](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZ21IUk5aTHpWRlkzMEtieEpzVURSX2gzdDRYUlFsTXNDMFBPZ1dvT3ZIT3UwUDVpQXJVNUprSnhSZXdBUEZUbEh5SEF5RGkyMHkxNS1TaUdLbmw2NFB4THlUQlFTUzVNN1c5eUgzQXM4U1loQ3VFSFA2ZEJuczJucEpRQnJXWmQ1bEdKYXpUQjl0MUxnNGxCVG1mXzJ3NGxxeUNMWG52ampCYXRNbS0yQlkzSXJkdC0xSW5uSDFhUzFXa1hmbmRSTjNoeFBQRFBLakRkWk1ZblZiNGVSWldxRmswYnUyMkhBSjRtNkhZUE_SAfYBQVVfeXFMTXY5N0RIVzYxd0tQT3cyM3o5WHhIV0UtbkIwbzNrYkRKV2M1VkRGSGVvYzJGLWlDOWwtcXpHTUZ5U2RZWXd5UEptRGliSUJOR0ZLbFduOFFNX2lQVXFLV0lmUnZqVUpfZzJ0aEpwNzdNNkRuRFR1TDB6N0QwT3lZNmFjdkNfU3dRanVOX25PTVFpT3BBZDVfa29zQ05MeHRTVGtnZ3h2R2lqYkZ5WW9mUW5xNGdyN0s1Z1hkRWVSVGJvR0dSN2M2aHdkYmNkd1FQMGNpTTJLLVdGOVhnWGtqM2pQcTl1d3Z3UVlTaTJzQXlkODdHaVNR?oc=5)
-
----
-
-### [La CE aprueba pembrolizumab y enfortumab vedotin como tratamiento perioperatorio del cáncer de vejiga músculo-invasivo - IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUldEdnJmajJDQ1doS0R4U1hNVGFVSEdNVWZXbVhhZktEQzhqcmlkTjVWb0Rfa3VIMER6eXhXNUo0R3pHS2JVYTltWGJWYVlLZm9RQlBTQkd3d0NHdEczZUt2dUoyRWxyYXotR3VHcUs0bTRid1lkME01T2NCMjZvN2F6S1I5dGpseWVfQmpIUjRJMjhQRnE1Ry1fU2NlQmw0NW1oOXhTelZyMjhKdGdkM3E2ay1FbFEyUjNEelJSSTZ2bFXSAb4BQVVfeXFMTUpHUk5paFlmalJHemNPRzRRSVp2dEVNOGNFOV94eDd5ZzR5YXYxY3A2TG9GRHJuZ1Z3UFp6WWlPN0dDelFLSEpuQjZEd1FyVFc1YVVxaWRBVWc1NFNsb2hUNnFmeXBNTzFLTE8xS2NGNkZJMks5a3A3bExIUXJtZWhZQXdsSEFIc1JKX1JjTkRFSFhvaGtRUFVaY3A2eDEzNUp3OTUtQ0dOUGt2TUo5R3hEQ2dVclRob0F4SG1rZw?oc=5)
-
-2026-11-03 <span class="news-drug-tag">Enfortumab Vedotin</span> <span class="news-drug-tag">Pembrolizumab</span>
-
-<span class="news-basis">Link: “pembrolizumab” → the news mentions this drug</span>
-
-Source: [IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUldEdnJmajJDQ1doS0R4U1hNVGFVSEdNVWZXbVhhZktEQzhqcmlkTjVWb0Rfa3VIMER6eXhXNUo0R3pHS2JVYTltWGJWYVlLZm9RQlBTQkd3d0NHdEczZUt2dUoyRWxyYXotR3VHcUs0bTRid1lkME01T2NCMjZvN2F6S1I5dGpseWVfQmpIUjRJMjhQRnE1Ry1fU2NlQmw0NW1oOXhTelZyMjhKdGdkM3E2ay1FbFEyUjNEelJSSTZ2bFXSAb4BQVVfeXFMTUpHUk5paFlmalJHemNPRzRRSVp2dEVNOGNFOV94eDd5ZzR5YXYxY3A2TG9GRHJuZ1Z3UFp6WWlPN0dDelFLSEpuQjZEd1FyVFc1YVVxaWRBVWc1NFNsb2hUNnFmeXBNTzFLTE8xS2NGNkZJMks5a3A3bExIUXJtZWhZQXdsSEFIc1JKX1JjTkRFSFhvaGtRUFVaY3A2eDEzNUp3OTUtQ0dOUGt2TUo5R3hEQ2dVclRob0F4SG1rZw?oc=5)
 
 ---
 

@@ -1,0 +1,57 @@
+---
+layout: default
+title: "dermatitis News"
+parent: 📰 Health News
+nav_exclude: true
+description: "Health news about dermatitis. 1 articles, 5 related drugs."
+permalink: /news/dermatitis/
+last_modified_at: 2026-12-04
+---
+
+# dermatitis News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about dermatitis?">
+<strong>dermatitis</strong> currently has <strong>1 news articles</strong> and 5 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “dermatitis” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/benralizumab/' | relative_url }}">Benralizumab</a></li>
+<li><a href="{{ '/drugs/omalizumab/' | relative_url }}">Omalizumab</a></li>
+<li><a href="{{ '/drugs/risankizumab/' | relative_url }}">Risankizumab</a></li>
+<li><a href="{{ '/drugs/ustekinumab/' | relative_url }}">Ustekinumab</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/dupilumab/' | relative_url }}">Dupilumab</a></li>
+</ul>
+</div>
+
+## Related News (1)
+
+### [Considerations for Systemic Therapy in Adolescent Atopic Dermatitis](https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1N5bS1Bb2EtbGl1UlhIc19jMEdiLU14VzVvMGtoU3BMNDVQX1VIQ3hUV2Z2V1N6YjJxN3p0dk9TQ3BuNF90bW9WVjllN1AxdDY5YnpneWR6Ny1EZUlja21IamFoTlBCRlpzY2VXazlPLWlTeC1uME1tS3dBQXV5dDJDXzhRSm1NWkRrb1JoN2EydWJGWWFyeEpKa0didmc?oc=5)
+
+2026-12-01
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1N5bS1Bb2EtbGl1UlhIc19jMEdiLU14VzVvMGtoU3BMNDVQX1VIQ3hUV2Z2V1N6YjJxN3p0dk9TQ3BuNF90bW9WVjllN1AxdDY5YnpneWR6Ny1EZUlja21IamFoTlBCRlpzY2VXazlPLWlTeC1uME1tS3dBQXV5dDJDXzhRSm1NWkRrb1JoN2EydWJGWWFyeEpKa0didmc?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

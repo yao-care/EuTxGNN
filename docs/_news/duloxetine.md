@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Duloxetine News
@@ -44,6 +44,36 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 
 ## Related News (50)
 
+### [Diabete. Dal 31 dicembre cessa la commercializzazione dell’insulina NovoMix 50. L’avviso dell’Aifa - Quotidiano Sanità](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVkp0NDdlZWxOQThBMlJzWVJUSjVRRjZZZm0xc05KUThPX1B2dHN2M0VRZnZIYVZyYm5YQmhvSGZnOFg2R05KNjktcE95R2JpVkxLak1BOG9EYnZtNVJsNzFyRG43QWIxYUc5dkNDc2MwSlRiVWEwX2ZCWlBmZkFBdEZsQmk1am1VaEFVU2Q1dW0tdXdrY3NUMlk3Q003NnVqQUd1Y3lENE5ja1B1QmhDVGM5eTc1RU16X3JSOFJTb0NKTldSMzYxVUNVT1FnQTR5Zk12TTB2TXFScjBU?oc=5)
+
+2026-12-04 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVkp0NDdlZWxOQThBMlJzWVJUSjVRRjZZZm0xc05KUThPX1B2dHN2M0VRZnZIYVZyYm5YQmhvSGZnOFg2R05KNjktcE95R2JpVkxLak1BOG9EYnZtNVJsNzFyRG43QWIxYUc5dkNDc2MwSlRiVWEwX2ZCWlBmZkFBdEZsQmk1am1VaEFVU2Q1dW0tdXdrY3NUMlk3Q003NnVqQUd1Y3lENE5ja1B1QmhDVGM5eTc1RU16X3JSOFJTb0NKTldSMzYxVUNVT1FnQTR5Zk12TTB2TXFScjBU?oc=5)
+
+---
+
+### [Diabete, dieci regole per affrontare l'inverno - la Repubblica](https://news.google.com/rss/articles/CBMioAFBVV95cUxOX3JDbkg2VGVUUGZ6MTd3ckdoUUdkeV9DR2liUE9PeElMY09WYzJHVmlqUmxDOENsVUd5NXkyZ1NQcWR5X2w4a3NNSTRfcEhRZEtHOXRKdFQ5X2N2NExHTmEyYUtKd3dDQWV1ZENPS253Nzl3XzJGd3pETjNKZk9JTkkzNEc2ekN6MTlTWnFTelJYSFluUnhaTVd2NlpBeE5Q?oc=5)
+
+2026-12-03 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [la Repubblica](https://news.google.com/rss/articles/CBMioAFBVV95cUxOX3JDbkg2VGVUUGZ6MTd3ckdoUUdkeV9DR2liUE9PeElMY09WYzJHVmlqUmxDOENsVUd5NXkyZ1NQcWR5X2w4a3NNSTRfcEhRZEtHOXRKdFQ5X2N2NExHTmEyYUtKd3dDQWV1ZENPS253Nzl3XzJGd3pETjNKZk9JTkkzNEc2ekN6MTlTWnFTelJYSFluUnhaTVd2NlpBeE5Q?oc=5)
+
+---
+
+### [Anti-VEGF eye injections linked to hypertension risk in people without diabetes](https://news.google.com/rss/articles/CBMipwFBVV95cUxQcUJ6bml6b0lvNFYyUzRCdWN3NmFWSGlfak80UlQwTl9rZ2l4cmNmMndfaDJMTTNselZYcEVJeTFITUtYYjNqVkpya21BaXRVVXNraEJDNW9FNFljRVFXMGVlcTJYeTZNazE3OTJfNFpwalYyOE43MDlKSGJaeUtMVUZXT3dfMTYzQkp5YjhuRVNpdWJMTVpwbWhOV1BSUEs2TlRqUXM4aw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxQcUJ6bml6b0lvNFYyUzRCdWN3NmFWSGlfak80UlQwTl9rZ2l4cmNmMndfaDJMTTNselZYcEVJeTFITUtYYjNqVkpya21BaXRVVXNraEJDNW9FNFljRVFXMGVlcTJYeTZNazE3OTJfNFpwalYyOE43MDlKSGJaeUtMVUZXT3dfMTYzQkp5YjhuRVNpdWJMTVpwbWhOV1BSUEs2TlRqUXM4aw?oc=5)
+
+---
+
 ### [La fiebre por Ozempic alerta a Europa, que vigila su creciente uso fuera de las indicaciones autorizadas - 20 Minutos](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWjBjdE1SU3M3b19rVDFrLTZWa1h2UV9LY1ZUMXV4YUtINVJWXzEzT0ViUWQzems2XzdTZWphSGJpU1p0MGlZaGRoNjY3cml5dk1KejhzVFd1a25fUTJzdjM3R3lZNVRsdFZKY0M4MlRUMEZ0SF9VT0Y3Z2h6LWExeFhycVZOMnNGMGx6NFRQMnIxUG1fd2JOMGZwaXdWNVlMdEM2WlZDWXFCVEFjV29MQWlqcDdiU2Q2ZTZwWEQtLXROOW5VdlNQQ25PT0lTZ0lmU1JtQ2x6eHc?oc=5)
 
 2026-12-03 <span class="news-indication-tag">diabetes</span>
@@ -51,6 +81,16 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [20 Minutos](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWjBjdE1SU3M3b19rVDFrLTZWa1h2UV9LY1ZUMXV4YUtINVJWXzEzT0ViUWQzems2XzdTZWphSGJpU1p0MGlZaGRoNjY3cml5dk1KejhzVFd1a25fUTJzdjM3R3lZNVRsdFZKY0M4MlRUMEZ0SF9VT0Y3Z2h6LWExeFhycVZOMnNGMGx6NFRQMnIxUG1fd2JOMGZwaXdWNVlMdEM2WlZDWXFCVEFjV29MQWlqcDdiU2Q2ZTZwWEQtLXROOW5VdlNQQ25PT0lTZ0lmU1JtQ2x6eHc?oc=5)
+
+---
+
+### [Diabete, in Italia bene l'assistenza ma ancora lacune nell'organizzazione](https://news.google.com/rss/articles/CBMimAJBVV95cUxQaFdHRm1NSGwtVEZuQW8tNDBabGJ6bFNGMnVyR1RYRk0zZktIUzQ0ZjVOWXB5LVdpMUs0TFhDOGt5NnNmbjY1YUM4UmZ2aUlKa21lOWg3VkpMemFobFZMQVB3LWdBYS1lQXJGWWhtSVYyUEU5OFRPRkc0UEtvR09sYXlSZTl1YTZQVWMwMXJGbzltUHBpeEpULTMzUEFXRnNha0Nzd09vNjViUTlxaGd5QThFZ0RXOHJTck9jNlppdzl0eEl5WVM0bmhjLXlENTBDZkpZZmNPdk4yRkZDSU02em9HVk9SbzdQTEJWU2xETVlaWFRPZWhEbHBxZ09kcXRRaU9GQ241bHVVYnNaMFdzSGR3cHg5eVB5?oc=5)
+
+2026-12-03 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [ANSA](https://news.google.com/rss/articles/CBMimAJBVV95cUxQaFdHRm1NSGwtVEZuQW8tNDBabGJ6bFNGMnVyR1RYRk0zZktIUzQ0ZjVOWXB5LVdpMUs0TFhDOGt5NnNmbjY1YUM4UmZ2aUlKa21lOWg3VkpMemFobFZMQVB3LWdBYS1lQXJGWWhtSVYyUEU5OFRPRkc0UEtvR09sYXlSZTl1YTZQVWMwMXJGbzltUHBpeEpULTMzUEFXRnNha0Nzd09vNjViUTlxaGd5QThFZ0RXOHJTck9jNlppdzl0eEl5WVM0bmhjLXlENTBDZkpZZmNPdk4yRkZDSU02em9HVk9SbzdQTEJWU2xETVlaWFRPZWhEbHBxZ09kcXRRaU9GQ241bHVVYnNaMFdzSGR3cHg5eVB5?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [SWI swissinfo.ch](https://news.google.com/rss/articles/CBMi1wFBVV95cUxP
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [IM Médico](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbEZpUjJRR2VtazhkMHdxVjkxSXlzWmZncHF4OHE2SkN5QnRoajhPaDFQbm5OQ1VBZWExN3RyemdkZDJBeXZOSjJxZTc5Xy1WS0oxOF9pVmN3S004NEVGbjktLWFiZlM1c3FYR2xacmljal9KXzl2ell4TkgwYXpsQnNxSkJOem9mUWR3REVyWmgyZnROOTVlOVVQU3UwRkRRaTNrcXp0Q2ZrWTcxdzcxOFRDQkloUFMz0gGzAUFVX3lxTE9PWENjLV9KN2ItSXlHWUxMOGtJWWFWNEwzSEpBazJObkRZLWVvMlNIQ29FSHIzc0dTQzdLSFU0UWNCeURraFdJRG1mWFdFeEtkNERIdDR5b1B6MkczQnlZMUpKeXF6Q0hiS3hCaGItcjJSdXhqSUJQRTY0a1RoNE9tOS1JYXExM0dNRlBOMkhzT1VZbks4bjl0SUlBanptajM4Ym10Q3o0OEYwYW1yX3dPQTRz?oc=5)
-
----
-
-### [Los ultraprocesados aumentan hasta un 12% el riesgo cardiovascular por cada 10% más de consumo - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbEVKOEpRUDR4cGRHLU1Ka1psQzAzMkV4Z1g2ZTNYUktmRjF0OU4tejBnb28wVHdCemVmbVFGbHpsV3EzcjBsTFJ0YnphRVdYY2tqVXQ2N3RkQjFlbzJwNkh2b2QyUlFjcTlQOU1KMXJnOXNlQk0yLU9xS0xLSkhyd0FWdU9IYmlMcXZReUhGV2l0VXVRMWlHMURqZXRGNHNXaHMwNnF3QkxZeXhhd2JCcXhpeGFENXhsOWhyQlhxN2xhUdIBvAFBVV95cUxPbEg4TzM2YWtCM2Vlc01pX2pmemRVRkR5U2JQcktXQVlYMzFmXzd5UzBfalJXdEdJZXN0eXdCSEVjck0yTFZ5UXRYVW5vQ3ExMzJBTTJ6RVdPc3ZsTkFUNER2c2lQODBHZWFHWXFhbDBlS2Y3VHRTcGNjQ01kc2xCWnpxX1dCek44bVh3c2FjNkJ4RFdLMW4yWV9xOXJQRE1GMms4WHphU0xaR3ZTNFlLRUJMRXlqZmNtUFJiRA?oc=5)
-
-2026-11-27 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbEVKOEpRUDR4cGRHLU1Ka1psQzAzMkV4Z1g2ZTNYUktmRjF0OU4tejBnb28wVHdCemVmbVFGbHpsV3EzcjBsTFJ0YnphRVdYY2tqVXQ2N3RkQjFlbzJwNkh2b2QyUlFjcTlQOU1KMXJnOXNlQk0yLU9xS0xLSkhyd0FWdU9IYmlMcXZReUhGV2l0VXVRMWlHMURqZXRGNHNXaHMwNnF3QkxZeXhhd2JCcXhpeGFENXhsOWhyQlhxN2xhUdIBvAFBVV95cUxPbEg4TzM2YWtCM2Vlc01pX2pmemRVRkR5U2JQcktXQVlYMzFmXzd5UzBfalJXdEdJZXN0eXdCSEVjck0yTFZ5UXRYVW5vQ3ExMzJBTTJ6RVdPc3ZsTkFUNER2c2lQODBHZWFHWXFhbDBlS2Y3VHRTcGNjQ01kc2xCWnpxX1dCek44bVh3c2FjNkJ4RFdLMW4yWV9xOXJQRE1GMms4WHphU0xaR3ZTNFlLRUJMRXlqZmNtUFJiRA?oc=5)
-
----
-
-### [Diabetes Typ 2: Risiko erkennen, Gesundheit schützen - Luzerner Kantonsspital](https://news.google.com/rss/articles/CBMihwFBVV95cUxNNy1sc1BGT1pzVzRuWjBTVkxjNHl3N3BCczM4QWN2Y2RUV0tpRER2R3lHMmRVOFp2eUxZbUZxX1JDTllLQldCYzhHd19iZ1Z2RzJXUUE1VWRKX0RxOWcxblNlaXhaLWd6dFU2R3pITTBCNS1rTzRHX3htSHh4aXFSZ2tqeHlTMXM?oc=5)
-
-2026-11-27 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Luzerner Kantonsspital](https://news.google.com/rss/articles/CBMihwFBVV95cUxNNy1sc1BGT1pzVzRuWjBTVkxjNHl3N3BCczM4QWN2Y2RUV0tpRER2R3lHMmRVOFp2eUxZbUZxX1JDTllLQldCYzhHd19iZ1Z2RzJXUUE1VWRKX0RxOWcxblNlaXhaLWd6dFU2R3pITTBCNS1rTzRHX3htSHh4aXFSZ2tqeHlTMXM?oc=5)
-
----
-
-### ["J'ai vraiment l'impression de pouvoir aller mieux" : des champignons hallucinogènes testés pour guérir dépression et addiction](https://news.google.com/rss/articles/CBMirgJBVV95cUxPVXFxUVQ3MlZrVWZveW42U0pQblV2MUVRakp0RnE0RWdRQVBGZURIYl9mN0VBbVc1TXZXdHp3WmJwMUlURlFoczNjVTZDSjR1SVlDQjRlOS05bFhLbGY2djVMekEwQ0Z0Q1hZaWpJeVRvY2dyOEc5cTAtRy01SjBRNVgwdDdocnB6QjZ6dnR0QzFBRmE3OUJHdEF6RUU0aGM1Yjd5MjdxNllZMnNxYVlJNDdXTHctNFdmbEhVMUFNbDJJTlpLUDhJTm9ScUhXbEpJQmctcFB6Q1BxcnJvbFZJRGVZVmhjOXJqUlNycC00ZDRaUTRIam1OR0hCWDlTTGw3bmVzWVFXYXVvT2x4OElpMXJLVUhfMG1wRlRfYldDTk80c2tfazZHTjI3NTVzdw?oc=5)
-
-2026-11-27 <span class="news-indication-tag">dépression</span>
-
-<span class="news-basis">Link: “dépression” → original (approved) indication</span>
-
-Source: [franceinfo](https://news.google.com/rss/articles/CBMirgJBVV95cUxPVXFxUVQ3MlZrVWZveW42U0pQblV2MUVRakp0RnE0RWdRQVBGZURIYl9mN0VBbVc1TXZXdHp3WmJwMUlURlFoczNjVTZDSjR1SVlDQjRlOS05bFhLbGY2djVMekEwQ0Z0Q1hZaWpJeVRvY2dyOEc5cTAtRy01SjBRNVgwdDdocnB6QjZ6dnR0QzFBRmE3OUJHdEF6RUU0aGM1Yjd5MjdxNllZMnNxYVlJNDdXTHctNFdmbEhVMUFNbDJJTlpLUDhJTm9ScUhXbEpJQmctcFB6Q1BxcnJvbFZJRGVZVmhjOXJqUlNycC00ZDRaUTRIam1OR0hCWDlTTGw3bmVzWVFXYXVvT2x4OElpMXJLVUhfMG1wRlRfYldDTk80c2tfazZHTjI3NTVzdw?oc=5)
-
----
-
-### [El consumo de ultraprocesados se vincula con un mayor riesgo de obesidad, diabetes y enfermedades cardiovasculares - Radio Televisión Canaria](https://news.google.com/rss/articles/CBMixgFBVV95cUxNM0swUWt4V0dXeWFpbnNkcEpFOVc0MUk3UXQtMF9rMmV5aFF5WTFFOXhCRm1oUVptZmk4Zk5EQ3NnSk9TZVFNaV9vQmdEOE1YX2lTY2w1RldxS0VxYTV0cHlUdXNfYmRWcnptczY2ZWpHNUc2a3o4T2tka1Z1NmFfRUV3dkllNGpZUkhBOUhIaWQ5STJ5b1VQc2hqVUg4bko4RTByX2Y5N0JkclBwaTFlYTZxM3c5YXpMcUNXd2pfX1B4SllqOUE?oc=5)
-
-2026-11-26 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Radio Televisión Canaria](https://news.google.com/rss/articles/CBMixgFBVV95cUxNM0swUWt4V0dXeWFpbnNkcEpFOVc0MUk3UXQtMF9rMmV5aFF5WTFFOXhCRm1oUVptZmk4Zk5EQ3NnSk9TZVFNaV9vQmdEOE1YX2lTY2w1RldxS0VxYTV0cHlUdXNfYmRWcnptczY2ZWpHNUc2a3o4T2tka1Z1NmFfRUV3dkllNGpZUkhBOUhIaWQ5STJ5b1VQc2hqVUg4bko4RTByX2Y5N0JkclBwaTFlYTZxM3c5YXpMcUNXd2pfX1B4SllqOUE?oc=5)
 
 ---
 

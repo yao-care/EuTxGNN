@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Ocrelizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Ocrelizumab?">
-<strong>Ocrelizumab</strong> currently has <strong>18 news articles</strong>, with 5 predicted indications.
+<strong>Ocrelizumab</strong> currently has <strong>24 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,67 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (24)
+
+### [Actor Bagnato: "With Aism to defeat multiple sclerosis" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxPbS1wN2R0SGhXNjJac01lVUotM1NHZzBORUxDcG9kREpVWm9RVm10d1Y4SnhNa2p1eFVKbi1uRWEwT09HUHF1ZXFxUC1WRlA1OG45bEFJUFBOWUtsbzN1ZzFJN05pcDlBcnZSUjJZNTRGc2dJN1M5cjdDRlhhMVZxeERHSVE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxPbS1wN2R0SGhXNjJac01lVUotM1NHZzBORUxDcG9kREpVWm9RVm10d1Y4SnhNa2p1eFVKbi1uRWEwT09HUHF1ZXFxUC1WRlA1OG45bEFJUFBOWUtsbzN1ZzFJN05pcDlBcnZSUjJZNTRGc2dJN1M5cjdDRlhhMVZxeERHSVE?oc=5)
+
+---
+
+### [Multiple sclerosis, Šeredová and Laudadio: "With Aism to raise more funds" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFdWaWlBZHdlbEF1LU1HOUtqY2lFNGRBWXZrbmNTMDR2SEZiVUhtZERYa3lGbnRCaDZLSU5XVXl4OHhkX0ZfeXRKYjZlTUM4c0VPVTZZSkRZSUpCVUNwN2JQZmxmM0hsNkFyR2dJR0NwRk9icnJkRlY4UXZRbGV0SlJpUjM?oc=5)
+
+2026-12-04 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFdWaWlBZHdlbEF1LU1HOUtqY2lFNGRBWXZrbmNTMDR2SEZiVUhtZERYa3lGbnRCaDZLSU5XVXl4OHhkX0ZfeXRKYjZlTUM4c0VPVTZZSkRZSUpCVUNwN2JQZmxmM0hsNkFyR2dJR0NwRk9icnJkRlY4UXZRbGV0SlJpUjM?oc=5)
+
+---
+
+### [Vagus nerve disruption shifts immune cells toward gut and eases disease in multiple sclerosis model - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxPY1VyazQyM011NWptU1I2a2hSc3E2ekxEREtMQS1KWFhfVDNBbHR5c1g2bWlwLTBxMHI0eGJmUFlkZkFIeHoydjNJUk9vWkFmcVFXdXhEal9fSGJzZWVhR0oyTGstbU54eFRxekZ2YW9CakdnTVA3Q3FUQ0plM0ZFYmJ3RTRQeUE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxPY1VyazQyM011NWptU1I2a2hSc3E2ekxEREtMQS1KWFhfVDNBbHR5c1g2bWlwLTBxMHI0eGJmUFlkZkFIeHoydjNJUk9vWkFmcVFXdXhEal9fSGJzZWVhR0oyTGstbU54eFRxekZ2YW9CakdnTVA3Q3FUQ0plM0ZFYmJ3RTRQeUE?oc=5)
+
+---
+
+### [Brain Structure Genetics Linked to Risk of Multiple Sclerosis](https://news.google.com/rss/articles/CBMipwFBVV95cUxQb0JJSGpYY2NxSUdwU1FwM3JBVXhpUkxPX2Z4b05WNXdwLWcwMEktZlBMbE0wb0pkRVVrV21QNlN1LVZCMUVQcl9kbmdVclpmcWlTM1UwRlE1aDFEOXFpS0EtSThQYmJ6elp6NF84cE16RWFWbzZadlFpNjVVVjd2d3pmUGVxMi1Vc3FHZktLcFlMUEJCei1FS2NwanY4YVJYd3FCaWVxNA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxQb0JJSGpYY2NxSUdwU1FwM3JBVXhpUkxPX2Z4b05WNXdwLWcwMEktZlBMbE0wb0pkRVVrV21QNlN1LVZCMUVQcl9kbmdVclpmcWlTM1UwRlE1aDFEOXFpS0EtSThQYmJ6elp6NF84cE16RWFWbzZadlFpNjVVVjd2d3pmUGVxMi1Vc3FHZktLcFlMUEJCei1FS2NwanY4YVJYd3FCaWVxNA?oc=5)
+
+---
+
+### [Adaptive smartphone algorithm detects gait events in multiple sclerosis across settings](https://news.google.com/rss/articles/CBMisgFBVV95cUxPckIwNXJxUmE5aFlseHVoaXZVT3h3a1hoQkROUFFJWUNGSXN2NE44UXMyQ3BIQ19WZVZ0ZmFiRi1hWTR5YlhkWEZaWlBhOG5XQVcydndkUC1tUEVhcTJRTWZPWWh6MnFOV2FNdmdXdUZlNF83a1BPSlIxcDdyYksyMmFWdnFGOHRHMUttd3JkTFZxMGNjVGhnMGNJYXhOUE9kZWFzRE1xNmlSMmRCTlRXWG5R?oc=5)
+
+2026-12-04 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxPckIwNXJxUmE5aFlseHVoaXZVT3h3a1hoQkROUFFJWUNGSXN2NE44UXMyQ3BIQ19WZVZ0ZmFiRi1hWTR5YlhkWEZaWlBhOG5XQVcydndkUC1tUEVhcTJRTWZPWWh6MnFOV2FNdmdXdUZlNF83a1BPSlIxcDdyYksyMmFWdnFGOHRHMUttd3JkTFZxMGNjVGhnMGNJYXhOUE9kZWFzRE1xNmlSMmRCTlRXWG5R?oc=5)
+
+---
+
+### [Shared mechanisms in Alzheimer’s and multiple sclerosis may guide treatments](https://news.google.com/rss/articles/CBMilAFBVV95cUxOb0pZbGxsYXBHa1huUTFVUUZITXdDcU9zVGNBblZRT1hBZkxCY2hEa0V1V1UzMEpmYTRmbFJVTzE4NlBjWkd6MHVIN2FWdEFjdEZ3TGFqRjQxNllRdDVjbzRSRVlfYWFDZ0k5NjI1eHJKcUNEOXJqaXRKVy1feUYzcTAwTE51a01GbmpnekJaeHFEckZF0gGUAUFVX3lxTE5vSllsbGxhcEdrWG5RMVVRRkhNd0NxT3NUY0FuVlFPWEFmTEJjaERrRXVXVTMwSmZhNGZsUlVPMTg2UGNaR3owdUg3YVZ0QWN0RndMYWpGNDE2WVF0NWNvNFJFWV9hYUNnSTk2MjV4ckpxQ0Q5cmppdEpXLV95RjNxMDBMTnVrTUZuamd6Qlp4cURyRkU?oc=5)
+
+2026-12-04 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Chosunbiz](https://news.google.com/rss/articles/CBMilAFBVV95cUxOb0pZbGxsYXBHa1huUTFVUUZITXdDcU9zVGNBblZRT1hBZkxCY2hEa0V1V1UzMEpmYTRmbFJVTzE4NlBjWkd6MHVIN2FWdEFjdEZ3TGFqRjQxNllRdDVjbzRSRVlfYWFDZ0k5NjI1eHJKcUNEOXJqaXRKVy1feUYzcTAwTE51a01GbmpnekJaeHFEckZF0gGUAUFVX3lxTE5vSllsbGxhcEdrWG5RMVVRRkhNd0NxT3NUY0FuVlFPWEFmTEJjaERrRXVXVTMwSmZhNGZsUlVPMTg2UGNaR3owdUg3YVZ0QWN0RndMYWpGNDE2WVF0NWNvNFJFWV9hYUNnSTk2MjV4ckpxQ0Q5cmppdEpXLV95RjNxMDBMTnVrTUZuamd6Qlp4cURyRkU?oc=5)
+
+---
 
 ### [Neuroimmunologie: KI soll bakterielle Wirkstoffe gegen Multiple Sklerose entwerfen](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeVZQMk0xQ0VRUnFIS2trb2hzMDB2NzljWU0tbFB6aU1zUmR0WTZUMS1ZeF9aWXhzX0dXbTFURUpZeHV5MGtxWml4VFp4OGdQU1lEODdHSXE3cEg1MjNqUkpYX0FHQzB0Nmx2MjlYbzUzNlY4b1pJR2tfODBUXzd0cHh5NmU2OGlRR0RrSW9heEMwR3BFdXktWkVR?oc=5)
 

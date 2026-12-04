@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 10 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Tecovirimat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <li>coinfection</li>
 <li>escherichia coli infection</li>
 <li>hookworm infectious disease</li>
-<li>mumps infectious disease</li>
+<li class="indication-matched">mumps infectious disease<span class="indication-tag">📰 mumps</span></li>
 <li>polyomavirus infectious disease</li>
 <li>Proteus infectious disease</li>
 </ul></li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Trump wants to replace measles, mumps, rubella vaccine with single shots. Discussions are now underway.](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZWdNV1MzUXhvaGFubGhxNlNac1lfTDJIRXc2Y2N2YnZSektrSHJkQUpjaUtMRktsMENhZGFLMm1ReEJEanJTOTEwMmotOXBvUW1EaW9qTXJYOG9vVEtpVzE0UFdiTFJtQmxjZlIyRWhoeDFvXzhWMnIwX2V0eVhxTFpUSC1XOUpIUFNVb2w0Njl0OHo2ZTVOZ2RhZHY4OWs0YmpESElaS2o2R2I3S0hlN1RFMFdrdk1PbXpuZFRyQ0hrWkpvUi0wTjhCNmRDN1hqRnRmSllUT3RudmM?oc=5)
+
+2026-12-03 <span class="news-indication-tag">mumps</span>
+
+<span class="news-basis">Link: “mumps” → predicted indication “mumps infectious disease” (L5)</span>
+
+Source: [Politico](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZWdNV1MzUXhvaGFubGhxNlNac1lfTDJIRXc2Y2N2YnZSektrSHJkQUpjaUtMRktsMENhZGFLMm1ReEJEanJTOTEwMmotOXBvUW1EaW9qTXJYOG9vVEtpVzE0UFdiTFJtQmxjZlIyRWhoeDFvXzhWMnIwX2V0eVhxTFpUSC1XOUpIUFNVb2w0Njl0OHo2ZTVOZ2RhZHY4OWs0YmpESElaS2o2R2I3S0hlN1RFMFdrdk1PbXpuZFRyQ0hrWkpvUi0wTjhCNmRDN1hqRnRmSllUT3RudmM?oc=5)
+
+---
 
 ### [Sokoto Government Clarifies Noma Hospital Statistics Refute Surge Claims - Head Topics](https://news.google.com/rss/articles/CBMioAFBVV95cUxNTFo1cWJVZkJERVd5N0NHc2RzVm5xXy1DWkI2WTBpN3ZxaDFKZ0xmZUJOcXR5Y2lESTVFVUM3Y0ZIeWNVSGFWLVNfMng1eF80d21BcDZSODhVWHB2LVpPaHV1SzlJUUhfLTlvZ2FKSHVhU0NTMFlSeWpOZlpBMHlaWThnOTRrSXRldE5HanpCZzZud21WbWJ3SVRjYVJHRXdY?oc=5)
 

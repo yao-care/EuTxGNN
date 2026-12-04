@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Trastuzumab. 6 predicted indications."
 permalink: /news/trastuzumab/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Trastuzumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Trastuzumab?">
-<strong>Trastuzumab</strong> currently has <strong>22 news articles</strong>, with 6 predicted indications.
+<strong>Trastuzumab</strong> currently has <strong>21 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Trastuzumab with the latest 
 <p><a href="{{ '/drugs/trastuzumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (21)
 
 ### [How Holistic Care Helped Royal Marsden Patient Hasna de Four Through Triple-Negative Breast Cancer](https://news.google.com/rss/articles/CBMicEFVX3lxTE5MWElhY1c3MER0bDZUNDNNM3c0UnhfX0NydFNVdFNYZjhPMXpxNjdKTktVN1g4LUxXcXRSZVUwV2xyTm44aVBmUjFrRzZTakRxSkpEMjFSZGxRa1VVZGprVDRBRF8yaEFKRkxkX3lwdEc?oc=5)
 
@@ -247,16 +247,6 @@ Source: [Redacción médica](https://news.google.com/rss/articles/CBMi3wFBVV95cU
 <span class="news-basis">Link: “trastuzumab” → the news mentions this drug</span>
 
 Source: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXVxUDZLNWctdmFVVkhMMzFRcV9UNzg4Y2ZlRUxoNGJCVV9WRTRqcy1sNzFYWHM3b2pQTXNuX0s5WEFpNWx1WUpLQ3pDclpGWkVJakJFZ0EyMVNWR2REdzU2QjZDcGU0YUg3R3ZQUTA5RVZHVEVQc1pteVY5RHRLYjJnSWFsNEMyM1lXMHFrR1loaGNaSFdib0ptTHVrejJzdlAyYi1GR0xnQzBpd3dRRmJJaS1IUUtjbjNJT01RSDfSAbsBQVVfeXFMTVJfem9OaTdYWW94clQwbFlPRklBZ3BoeHlJZFhmVi1JV3A3SXFtMnlaOFJJWnRkUWZRaHN4anZLYXJlRmdxRXk2WE15NXg1akppdkcxT3AwcTBBS0dPNWp0Nk9aV19kZUFMR09HTEZ4dXUzbjlYakk1b0d6Tlo3Rmh6VWNDUm5VZ0pwV3VPNGo1UTZXaktzeUd3bER4UHpvYmhZenRzQll3NVRoV2I1QlJ0cEJNYVJ5SEpqWQ?oc=5)
-
----
-
-### [Moderate drinking carries health risks even within UK alcohol guidelines - The Conversation](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNTlOQU1BLTEwN2pCMUMteGJIMXpMdHpwVzJJWm9Dd2U4V3dVelFTQ0RrOHJDcjQ2QnZmUDllcmJFeEY5MzlfNGxNOXVuNFZKUUdBcy1zVEl6X21JdXRSS2gxT3BiT3Z2cElnYU1QLWFLbkFOM1prNmdkRlBwTWx5bEJST2NuWE5ROTJ3aE9FWXRJemt0Uk5wU1k0endjYTdnRG9icFByQWR1MkU?oc=5)
-
-2026-11-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [The Conversation](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNTlOQU1BLTEwN2pCMUMteGJIMXpMdHpwVzJJWm9Dd2U4V3dVelFTQ0RrOHJDcjQ2QnZmUDllcmJFeEY5MzlfNGxNOXVuNFZKUUdBcy1zVEl6X21JdXRSS2gxT3BiT3Z2cElnYU1QLWFLbkFOM1prNmdkRlBwTWx5bEJST2NuWE5ROTJ3aE9FWXRJemt0Uk5wU1k0endjYTdnRG9icFByQWR1MkU?oc=5)
 
 ---
 

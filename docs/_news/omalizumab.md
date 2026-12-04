@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Omalizumab. 9 predicted indications."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Omalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Omalizumab?">
-<strong>Omalizumab</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
+<strong>Omalizumab</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,8 +28,8 @@ This page combines the AI-predicted indications for Omalizumab with the latest h
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
-<li>atopic eczema</li>
-<li>dermatitis</li>
+<li class="indication-matched">atopic eczema<span class="indication-tag">📰 atopic dermatitis</span></li>
+<li class="indication-matched">dermatitis<span class="indication-tag">📰 dermatitis</span></li>
 <li>bronchial neoplasm (disease)</li>
 <li>acne keloid</li>
 <li>acrodermatitis chronica atrophicans</li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Omalizumab with the latest h
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Un fármaco contra el asma hace gastar más energía sin activar la grasa parda, y aún no se sabe qué la consume - Muy Interesante](https://news.google.com/rss/articles/CBMijgFBVV95cUxQNVZHd1dUcjNqX0l3YjQta2JzVlA1QTVSeFdRQzVHbC04cEpxZ3EzUWladnRESkRxck5QSTBnSUR2ejVzWmk4TF9rdF9BQVNBZnZwZmVvNWlBQ1VlWTdKSm1iNzZxVXdxREFjbWp4bWFpdlZQbUpUcnVoOUdXbFU3MnNrYlAxdUdvVlVlRWtR?oc=5)
+
+2026-12-03 <span class="news-indication-tag">asma</span>
+
+<span class="news-basis">Link: “asma” → original (approved) indication</span>
+
+Source: [Muy Interesante](https://news.google.com/rss/articles/CBMijgFBVV95cUxQNVZHd1dUcjNqX0l3YjQta2JzVlA1QTVSeFdRQzVHbC04cEpxZ3EzUWladnRESkRxck5QSTBnSUR2ejVzWmk4TF9rdF9BQVNBZnZwZmVvNWlBQ1VlWTdKSm1iNzZxVXdxREFjbWp4bWFpdlZQbUpUcnVoOUdXbFU3MnNrYlAxdUdvVlVlRWtR?oc=5)
+
+---
 
 ### [Amanda Marshall Postpones Kitchener, Hamilton Shows Due to Bronchitis](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMDFraDlpV0RpTHRLS2pQd09XYnhiUGV4RzlETEZJZmxjX2hDTHFRUUZhUVpIM29PLUI1NER2Z3IwVGpFSlVHQ0pJSmJrQi1xYlJfQlBfYy1jUHpEa2VaY2pCU3VBbF8zcU0tQ0luMk5iQmpzbkxITGFlYmlvMmdfZzFXaXJhQ3BlUUxEVy1WN29BeTJmeEdzbnJDS202U1VQVXNV?oc=5)
 
@@ -60,6 +70,16 @@ Source: [Exclaim!](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMDFraDlp
 <span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxNME9JMmJRZjUwXzlkdzZkcHlaWnFRV2hEa2gyaHA0dTNoQUxzSUhMVktTNWhUTmJoVklRNmhvYW03LUdxUlhVV0lsWmJIY3pMTmhJMHY3bFJBX1hPYzJaUnVCZ3VqWU5WeElGckJkT0VEdGJRX0RfcXhsN1ZJb0tKbmc5MVVNX2ROQVNCVVZNZnYzb3A3NUhxN1RYN0pPSVRJWkE?oc=5)
+
+---
+
+### [Considerations for Systemic Therapy in Adolescent Atopic Dermatitis](https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1N5bS1Bb2EtbGl1UlhIc19jMEdiLU14VzVvMGtoU3BMNDVQX1VIQ3hUV2Z2V1N6YjJxN3p0dk9TQ3BuNF90bW9WVjllN1AxdDY5YnpneWR6Ny1EZUlja21IamFoTlBCRlpzY2VXazlPLWlTeC1uME1tS3dBQXV5dDJDXzhRSm1NWkRrb1JoN2EydWJGWWFyeEpKa0didmc?oc=5)
+
+2026-12-01 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1N5bS1Bb2EtbGl1UlhIc19jMEdiLU14VzVvMGtoU3BMNDVQX1VIQ3hUV2Z2V1N6YjJxN3p0dk9TQ3BuNF90bW9WVjllN1AxdDY5YnpneWR6Ny1EZUlja21IamFoTlBCRlpzY2VXazlPLWlTeC1uME1tS3dBQXV5dDJDXzhRSm1NWkRrb1JoN2EydWJGWWFyeEpKa0didmc?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "epatite (hepatitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about epatite (hepatitis). 27 articles, 6 related drugs."
+description: "Health news about epatite (hepatitis). 28 articles, 6 related drugs."
 permalink: /news/hepatitis/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # epatite (hepatitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about epatite (hepatitis)?">
-<strong>epatite (hepatitis)</strong> currently has <strong>27 news articles</strong> and 6 related drugs.
+<strong>epatite (hepatitis)</strong> currently has <strong>28 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “epatite” and lists t
 </ul>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [Hepatitis B warning after record number diagnosed with deadly virus as health officials issue urgent alert - The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3VFcDRnMjRDUWxScVJvTDhybEhpMjZ6ODNxZURoRHBWcUV2R1plMWYtMDNoa2s2ZlZ4eEUxTlN1aVRTd1h2M0ItbW5rdUNSMFAzWXlyamgzdmhMRDdWQnk0d05SaTB2a21WQzZIbVZXY1hQSGR1Z1UyTUk0QVd4U1VNMGtTOEnSAYwBQVVfeXFMTldkc2V2VUxrUmRPd2VBUnhWcldwT1ZCVEwyUzJqXzh5ekdsU3VkYXNzLURSUk8xeDU0TFZsdTlJa1NTd1Eyci1NQnk4ZjhRSUxJbGh5WVZkNmxKSUpUTXBLNGE2WTI2VjJKTHBORXJBY2VkRzl0MTRGaVZveVMzdzA5YlFpN1FrNFktZGw?oc=5)
+
+2026-12-03
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3VFcDRnMjRDUWxScVJvTDhybEhpMjZ6ODNxZURoRHBWcUV2R1plMWYtMDNoa2s2ZlZ4eEUxTlN1aVRTd1h2M0ItbW5rdUNSMFAzWXlyamgzdmhMRDdWQnk0d05SaTB2a21WQzZIbVZXY1hQSGR1Z1UyTUk0QVd4U1VNMGtTOEnSAYwBQVVfeXFMTldkc2V2VUxrUmRPd2VBUnhWcldwT1ZCVEwyUzJqXzh5ekdsU3VkYXNzLURSUk8xeDU0TFZsdTlJa1NTd1Eyci1NQnk4ZjhRSUxJbGh5WVZkNmxKSUpUTXBLNGE2WTI2VjJKTHBORXJBY2VkRzl0MTRGaVZveVMzdzA5YlFpN1FrNFktZGw?oc=5)
+
+---
 
 ### [Decrease in hepatitis B newborn vaccination could lead to disease resurgence](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdWRjcEFLQ0xOeEVMT2xzUU1jMVlxZF9RanNFb3RlT3dzSDZOeTJmRWYzNGdvNWt4MEJFa3lBN25qeTk3b1h0SEFUdnR1aFNrTDBER2JMM2FRQVZjVTRad1FHdUxscDRYQkpibURTTnl2QklBUjMzblVTd3M2VFV2S09rRFRhNmIxSVY0?oc=5)
 
@@ -108,19 +116,19 @@ Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE93MDY5
 
 ---
 
-### [Screening finds 351 new HIV and hepatitis cases](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TUENGcW80RjFOYnQtczNOd1hObW9pWFZneGVvNmpnN2lpMnZlQlFoVXVlRXhVbjBqenRYU3pnQ0IwaGJrbjgtNWpNbUVKQTA3WTg1UGNLdUE3R2c?oc=5)
-
-2026-12-01
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TUENGcW80RjFOYnQtczNOd1hObW9pWFZneGVvNmpnN2lpMnZlQlFoVXVlRXhVbjBqenRYU3pnQ0IwaGJrbjgtNWpNbUVKQTA3WTg1UGNLdUE3R2c?oc=5)
-
----
-
 ### [Screening finds 351 new HIV and hepatitis cases](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SOU5UYnVpdXNNajEwekZfNWdERUlORmVSejlaSVk3dlhMZXJILWlJd3d3WEVra1VoUVhaS0FnaGRSQXo2WFFKY3A2OG1KTzFIXzRpcVBqNi12dV9YaEE?oc=5)
 
 2026-12-01
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SOU5UYnVpdXNNajEwekZfNWdERUlORmVSejlaSVk3dlhMZXJILWlJd3d3WEVra1VoUVhaS0FnaGRSQXo2WFFKY3A2OG1KTzFIXzRpcVBqNi12dV9YaEE?oc=5)
+
+---
+
+### [Screening finds 351 new HIV and hepatitis cases](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TUENGcW80RjFOYnQtczNOd1hObW9pWFZneGVvNmpnN2lpMnZlQlFoVXVlRXhVbjBqenRYU3pnQ0IwaGJrbjgtNWpNbUVKQTA3WTg1UGNLdUE3R2c?oc=5)
+
+2026-12-01
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TUENGcW80RjFOYnQtczNOd1hObW9pWFZneGVvNmpnN2lpMnZlQlFoVXVlRXhVbjBqenRYU3pnQ0IwaGJrbjgtNWpNbUVKQTA3WTg1UGNLdUE3R2c?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "meningitis (infectious meningitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about meningitis (infectious meningitis). 2 articles, 1 related drugs."
+description: "Health news about meningitis (infectious meningitis). 5 articles, 1 related drugs."
 permalink: /news/infectious-meningitis/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # meningitis (infectious meningitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about meningitis (infectious meningitis)?">
-<strong>meningitis (infectious meningitis)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>meningitis (infectious meningitis)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “meningitis” and list
 </ul>
 </div>
 
-## Related News (2)
+## Related News (5)
+
+### [Sanidad detecta dos brotes leves de meningitis vírica en Tenerife que afectan a nueve menores](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM0dPWkltak1qNWFQM0t4Sy05ckdrQ1ZleHFIRVdTdHNCRElqUjJlNkdLMU15dHg5NTN5UjdrdXRUUHNHVW1iWFZtLUtiX1lqNHgtQ2ptSEgyeEk5ZWl4b25QdjUxXzU0bWVSakx3N3dWX21tN21RaU1Ub2pJVExMbVY1TktFd2I5OURqU1c3SkxWMmVCS0JNZzU1TjRkZG11NVN3MXUyMUFLcWVQRWJtNkJSaFp3bjRTTU9FLVdudWNyN1ZoRUJYd2xKZU9aME0tMllMb001OWRiZw?oc=5)
+
+2026-12-04
+
+Source: [ConSalud](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM0dPWkltak1qNWFQM0t4Sy05ckdrQ1ZleHFIRVdTdHNCRElqUjJlNkdLMU15dHg5NTN5UjdrdXRUUHNHVW1iWFZtLUtiX1lqNHgtQ2ptSEgyeEk5ZWl4b25QdjUxXzU0bWVSakx3N3dWX21tN21RaU1Ub2pJVExMbVY1TktFd2I5OURqU1c3SkxWMmVCS0JNZzU1TjRkZG11NVN3MXUyMUFLcWVQRWJtNkJSaFp3bjRTTU9FLVdudWNyN1ZoRUJYd2xKZU9aME0tMllMb001OWRiZw?oc=5)
+
+---
+
+### [Teesside dentist 'did not recognise family' before meningitis death, inquest hears](https://news.google.com/rss/articles/CBMiW0FVX3lxTE02aDJBc1dCQk5zcjluNGpsU3BlbWZrQlRyVDlkSkRXMW1iM256WVFrZVAyTS1XejRmY0hYN2hIQWtKYVVEdUpoeUJNRFRwYlQ0aDJmZG9Sa2JFTG8?oc=5)
+
+2026-12-03
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE02aDJBc1dCQk5zcjluNGpsU3BlbWZrQlRyVDlkSkRXMW1iM256WVFrZVAyTS1XejRmY0hYN2hIQWtKYVVEdUpoeUJNRFRwYlQ0aDJmZG9Sa2JFTG8?oc=5)
+
+---
 
 ### [London meningitis outbreak ‘linked to special needs schools’ - The Times](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLWdLUXdUdGhkSnVJaXJvZmZIYXdZZ1JxS0tpRVAxdjRnNUFhYzVZdnVybVBLU2M1bXJFaFQ5cmZ0enFTQlVSRnZ3OURsaENnWVlWM1pNc1F4MDZfQkpJeEs5eHAxQ0oxcjE2UDBDbXJuZ0hxajZfemJHMEZtLTZ0c0pIUU5MRlc5SHlDSU1VZDJDblNSMEdlSnBuNVJ6Z25HYm9CWVFPczJVQVZiZ2lKME1ZZXdvYkNvXzd2ZnRnV0tMZw?oc=5)
 
@@ -45,6 +61,14 @@ Source: [The Times](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLWdLUXd
 2026-12-02
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KMEcybFdrQ0o4eEtna0t6RVk3S256LW10bC1XLTlZSUJIODJUMFlFYXBxMl8wVGx2Z0I2elhRZF9QdjJlTTA3eXh4RENiMkJ4S1RnZFZfZWlXeEk?oc=5)
+
+---
+
+### [Cluster of meningitis cases in south-east London](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyUTdhTkhlaTYyZDhmUFVyR1FtMk93VDU3ME9vclFKMTJQc0Y5SFR1S2U4dHlyS1FIZms2TlZsblpTcm5IQzlqMlI4RU1ma3llNHc4UGVSTVpuaUE?oc=5)
+
+2026-12-01
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyUTdhTkhlaTYyZDhmUFVyR1FtMk93VDU3ME9vclFKMTJQc0Y5SFR1S2U4dHlyS1FIZms2TlZsblpTcm5IQzlqMlI4RU1ma3llNHc4UGVSTVpuaUE?oc=5)
 
 ---
 

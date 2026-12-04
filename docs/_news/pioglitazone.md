@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pioglitazone. 9 predicted indications."
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Pioglitazone News
@@ -43,6 +43,36 @@ This page combines the AI-predicted indications for Pioglitazone with the latest
 
 ## Related News (50)
 
+### [Diabete. Dal 31 dicembre cessa la commercializzazione dell’insulina NovoMix 50. L’avviso dell’Aifa - Quotidiano Sanità](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVkp0NDdlZWxOQThBMlJzWVJUSjVRRjZZZm0xc05KUThPX1B2dHN2M0VRZnZIYVZyYm5YQmhvSGZnOFg2R05KNjktcE95R2JpVkxLak1BOG9EYnZtNVJsNzFyRG43QWIxYUc5dkNDc2MwSlRiVWEwX2ZCWlBmZkFBdEZsQmk1am1VaEFVU2Q1dW0tdXdrY3NUMlk3Q003NnVqQUd1Y3lENE5ja1B1QmhDVGM5eTc1RU16X3JSOFJTb0NKTldSMzYxVUNVT1FnQTR5Zk12TTB2TXFScjBU?oc=5)
+
+2026-12-04 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVkp0NDdlZWxOQThBMlJzWVJUSjVRRjZZZm0xc05KUThPX1B2dHN2M0VRZnZIYVZyYm5YQmhvSGZnOFg2R05KNjktcE95R2JpVkxLak1BOG9EYnZtNVJsNzFyRG43QWIxYUc5dkNDc2MwSlRiVWEwX2ZCWlBmZkFBdEZsQmk1am1VaEFVU2Q1dW0tdXdrY3NUMlk3Q003NnVqQUd1Y3lENE5ja1B1QmhDVGM5eTc1RU16X3JSOFJTb0NKTldSMzYxVUNVT1FnQTR5Zk12TTB2TXFScjBU?oc=5)
+
+---
+
+### [Diabete, dieci regole per affrontare l'inverno - la Repubblica](https://news.google.com/rss/articles/CBMioAFBVV95cUxOX3JDbkg2VGVUUGZ6MTd3ckdoUUdkeV9DR2liUE9PeElMY09WYzJHVmlqUmxDOENsVUd5NXkyZ1NQcWR5X2w4a3NNSTRfcEhRZEtHOXRKdFQ5X2N2NExHTmEyYUtKd3dDQWV1ZENPS253Nzl3XzJGd3pETjNKZk9JTkkzNEc2ekN6MTlTWnFTelJYSFluUnhaTVd2NlpBeE5Q?oc=5)
+
+2026-12-03 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [la Repubblica](https://news.google.com/rss/articles/CBMioAFBVV95cUxOX3JDbkg2VGVUUGZ6MTd3ckdoUUdkeV9DR2liUE9PeElMY09WYzJHVmlqUmxDOENsVUd5NXkyZ1NQcWR5X2w4a3NNSTRfcEhRZEtHOXRKdFQ5X2N2NExHTmEyYUtKd3dDQWV1ZENPS253Nzl3XzJGd3pETjNKZk9JTkkzNEc2ekN6MTlTWnFTelJYSFluUnhaTVd2NlpBeE5Q?oc=5)
+
+---
+
+### [Anti-VEGF eye injections linked to hypertension risk in people without diabetes](https://news.google.com/rss/articles/CBMipwFBVV95cUxQcUJ6bml6b0lvNFYyUzRCdWN3NmFWSGlfak80UlQwTl9rZ2l4cmNmMndfaDJMTTNselZYcEVJeTFITUtYYjNqVkpya21BaXRVVXNraEJDNW9FNFljRVFXMGVlcTJYeTZNazE3OTJfNFpwalYyOE43MDlKSGJaeUtMVUZXT3dfMTYzQkp5YjhuRVNpdWJMTVpwbWhOV1BSUEs2TlRqUXM4aw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxQcUJ6bml6b0lvNFYyUzRCdWN3NmFWSGlfak80UlQwTl9rZ2l4cmNmMndfaDJMTTNselZYcEVJeTFITUtYYjNqVkpya21BaXRVVXNraEJDNW9FNFljRVFXMGVlcTJYeTZNazE3OTJfNFpwalYyOE43MDlKSGJaeUtMVUZXT3dfMTYzQkp5YjhuRVNpdWJMTVpwbWhOV1BSUEs2TlRqUXM4aw?oc=5)
+
+---
+
 ### [La fiebre por Ozempic alerta a Europa, que vigila su creciente uso fuera de las indicaciones autorizadas - 20 Minutos](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWjBjdE1SU3M3b19rVDFrLTZWa1h2UV9LY1ZUMXV4YUtINVJWXzEzT0ViUWQzems2XzdTZWphSGJpU1p0MGlZaGRoNjY3cml5dk1KejhzVFd1a25fUTJzdjM3R3lZNVRsdFZKY0M4MlRUMEZ0SF9VT0Y3Z2h6LWExeFhycVZOMnNGMGx6NFRQMnIxUG1fd2JOMGZwaXdWNVlMdEM2WlZDWXFCVEFjV29MQWlqcDdiU2Q2ZTZwWEQtLXROOW5VdlNQQ25PT0lTZ0lmU1JtQ2x6eHc?oc=5)
 
 2026-12-03 <span class="news-indication-tag">diabetes</span>
@@ -50,6 +80,16 @@ This page combines the AI-predicted indications for Pioglitazone with the latest
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [20 Minutos](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWjBjdE1SU3M3b19rVDFrLTZWa1h2UV9LY1ZUMXV4YUtINVJWXzEzT0ViUWQzems2XzdTZWphSGJpU1p0MGlZaGRoNjY3cml5dk1KejhzVFd1a25fUTJzdjM3R3lZNVRsdFZKY0M4MlRUMEZ0SF9VT0Y3Z2h6LWExeFhycVZOMnNGMGx6NFRQMnIxUG1fd2JOMGZwaXdWNVlMdEM2WlZDWXFCVEFjV29MQWlqcDdiU2Q2ZTZwWEQtLXROOW5VdlNQQ25PT0lTZ0lmU1JtQ2x6eHc?oc=5)
+
+---
+
+### [Diabete, in Italia bene l'assistenza ma ancora lacune nell'organizzazione](https://news.google.com/rss/articles/CBMimAJBVV95cUxQaFdHRm1NSGwtVEZuQW8tNDBabGJ6bFNGMnVyR1RYRk0zZktIUzQ0ZjVOWXB5LVdpMUs0TFhDOGt5NnNmbjY1YUM4UmZ2aUlKa21lOWg3VkpMemFobFZMQVB3LWdBYS1lQXJGWWhtSVYyUEU5OFRPRkc0UEtvR09sYXlSZTl1YTZQVWMwMXJGbzltUHBpeEpULTMzUEFXRnNha0Nzd09vNjViUTlxaGd5QThFZ0RXOHJTck9jNlppdzl0eEl5WVM0bmhjLXlENTBDZkpZZmNPdk4yRkZDSU02em9HVk9SbzdQTEJWU2xETVlaWFRPZWhEbHBxZ09kcXRRaU9GQ241bHVVYnNaMFdzSGR3cHg5eVB5?oc=5)
+
+2026-12-03 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [ANSA](https://news.google.com/rss/articles/CBMimAJBVV95cUxQaFdHRm1NSGwtVEZuQW8tNDBabGJ6bFNGMnVyR1RYRk0zZktIUzQ0ZjVOWXB5LVdpMUs0TFhDOGt5NnNmbjY1YUM4UmZ2aUlKa21lOWg3VkpMemFobFZMQVB3LWdBYS1lQXJGWWhtSVYyUEU5OFRPRkc0UEtvR09sYXlSZTl1YTZQVWMwMXJGbzltUHBpeEpULTMzUEFXRnNha0Nzd09vNjViUTlxaGd5QThFZ0RXOHJTck9jNlppdzl0eEl5WVM0bmhjLXlENTBDZkpZZmNPdk4yRkZDSU02em9HVk9SbzdQTEJWU2xETVlaWFRPZWhEbHBxZ09kcXRRaU9GQ241bHVVYnNaMFdzSGR3cHg5eVB5?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMipAFBVV95cUxO
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [FAZ](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTWp2NFJ1bGhFQlZIOF9ybkF6eFJIbHlfNDZURDRNc1NTam8xSTNiQWExaUt3bjJvUUZHY2ZQaHN6N2tmWld1YXBENEpKVXF1ZEV0RndDMzRpeFB5Wlh1N2hhVjJNQ184TVBqVWZDLVVja2h2U3dzb09qWUhaZnp5X1pHd2loMTQxVXdOLWpuaHVCcHRwREVZZm40UDZXS3BjVE1ZNGt1V3ZkZ1JXa0F0b0dYb0NZb24xWWxfYXR3Y0NqdE5rN19scmxHN29iS2RSR1UxcXlsVQ?oc=5)
-
----
-
-### [Perché i giovani italiani rischiano di invecchiare prima e peggio dei loro genitori](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMHFrREU4YzY2YnRmRTFDSWFXWGF5dmxnVC1kdVN4bkRoSTgweXkwaUxxblpZVnM4bXE0U0lJRFAxVU9SS0drY04tRTMyZWhIWW9WMFlUZi1HMF9jNGE0X3R0MjVmMHMzZ0RjM1RkNFFtV0VWZWhiWlpDWW51OHRpNTlBNVE4T3c4cXE5UExWNTA?oc=5)
-
-2026-11-25 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [Open](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMHFrREU4YzY2YnRmRTFDSWFXWGF5dmxnVC1kdVN4bkRoSTgweXkwaUxxblpZVnM4bXE0U0lJRFAxVU9SS0drY04tRTMyZWhIWW9WMFlUZi1HMF9jNGE0X3R0MjVmMHMzZ0RjM1RkNFFtV0VWZWhiWlpDWW51OHRpNTlBNVE4T3c4cXE5UExWNTA?oc=5)
-
----
-
-### [Keeping Weight Off During and After GLP-1 Treatment](https://news.google.com/rss/articles/CBMingFBVV95cUxOODhqVEFuMmdDbV9XSlByUi1yRHNLaUdic1pUcG00bTNkM29qSFFQbVR0M1kyUlI1VjZPLUJmaWQ3cUpnOG0yQUgtLTd0MlRNdGpPWnkwS1V0VzhrSVM4MlVQVjk2TXBoSzJLOTBEYmtYbkFpYTBLN010eWRUaUpLWjRMVDZIZVJoeUxmUWNOV2dPMHBwRGtQVnk1N19sUQ?oc=5)
-
-2026-11-25 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMingFBVV95cUxOODhqVEFuMmdDbV9XSlByUi1yRHNLaUdic1pUcG00bTNkM29qSFFQbVR0M1kyUlI1VjZPLUJmaWQ3cUpnOG0yQUgtLTd0MlRNdGpPWnkwS1V0VzhrSVM4MlVQVjk2TXBoSzJLOTBEYmtYbkFpYTBLN010eWRUaUpLWjRMVDZIZVJoeUxmUWNOV2dPMHBwRGtQVnk1N19sUQ?oc=5)
-
----
-
-### [So früh wie möglich Organprotektion bei Typ-2-Diabetes angehen](https://news.google.com/rss/articles/CBMiugFBVV95cUxPeE1HNWRNYmhFdzBIMW5MZEdpRFA0bzNoNkVzZFZyR3RxNkRXVGxQZmkwX0J3RlFyZ2x3cU9neld5a3V0OExsTDhEbVR3a0k2SnZsM0ZrNkJxMmRoSHdfTGtkM3pscUFGVlBETEtpY0NqWmpvZm9NbU1sMEJjUDNoallQeXprb1ZIODJEaDBMbTZqMDF3MEo1VGRTY0U5cUJJN1hkdHpiUTA0M3hWcFl4OHpEX1pOUEVscEE?oc=5)
-
-2026-11-25 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Journalmed.de](https://news.google.com/rss/articles/CBMiugFBVV95cUxPeE1HNWRNYmhFdzBIMW5MZEdpRFA0bzNoNkVzZFZyR3RxNkRXVGxQZmkwX0J3RlFyZ2x3cU9neld5a3V0OExsTDhEbVR3a0k2SnZsM0ZrNkJxMmRoSHdfTGtkM3pscUFGVlBETEtpY0NqWmpvZm9NbU1sMEJjUDNoallQeXprb1ZIODJEaDBMbTZqMDF3MEo1VGRTY0U5cUJJN1hkdHpiUTA0M3hWcFl4OHpEX1pOUEVscEE?oc=5)
-
----
-
-### [Adventskalender: Weniger Süßigkeiten für Kinder mit und ohne Diabetes](https://news.google.com/rss/articles/CBMirAFBVV95cUxNTXZxTDVxc3E3ckZpRVZ1UlV4ejlVYW00anZQNlhuS2g0UllBaXlRMlFQa0xpaXExWmQ1eGk1UXFHdVhUQXF3aU16OHBFaFo3djBrb1J1cmpsUjlkMGdDdUVOcEZmNjJpa25KU0JCaTlvMmdzeUdhc21Qem95Wk1scUdGV1lvcm85dS1hczFrTnhLbWtFazNDUFJsR0lEU0N5ekg4eEVIcWtOSFNs?oc=5)
-
-2026-11-24 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [food-monitor](https://news.google.com/rss/articles/CBMirAFBVV95cUxNTXZxTDVxc3E3ckZpRVZ1UlV4ejlVYW00anZQNlhuS2g0UllBaXlRMlFQa0xpaXExWmQ1eGk1UXFHdVhUQXF3aU16OHBFaFo3djBrb1J1cmpsUjlkMGdDdUVOcEZmNjJpa25KU0JCaTlvMmdzeUdhc21Qem95Wk1scUdGV1lvcm85dS1hczFrTnhLbWtFazNDUFJsR0lEU0N5ekg4eEVIcWtOSFNs?oc=5)
 
 ---
 

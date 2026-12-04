@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Dronedarone News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 </div>
 
 ## Related News (50)
+
+### [San Paolo di Savona tra i migliori ospedali d’Italia per il trattamento dell’ictus](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUTQyOF81c1BOMXIwcVBSanJJaHVneWduaEdPTHI1S1BfOGxiQzBSME1SRGc5Y0JLNGlhU0F3Y0FvcWpKNDljSlFRcVlNOXZqTk12QTh5Z243U3JsSzl5MXdLV1RPb280Y2tPQVg3NzJqY3N3OC1NaVJHaEtVVU9pWWU5czctVzN2NURCb1Y5QjFzUkRWb1RWVVdyRHJYN0lfcE1NSUpETzZlQmsw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [IVG.it](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUTQyOF81c1BOMXIwcVBSanJJaHVneWduaEdPTHI1S1BfOGxiQzBSME1SRGc5Y0JLNGlhU0F3Y0FvcWpKNDljSlFRcVlNOXZqTk12QTh5Z243U3JsSzl5MXdLV1RPb280Y2tPQVg3NzJqY3N3OC1NaVJHaEtVVU9pWWU5czctVzN2NURCb1Y5QjFzUkRWb1RWVVdyRHJYN0lfcE1NSUpETzZlQmsw?oc=5)
+
+---
+
+### [Ictus, i nuovi casi di demenza sono diminuiti del 21,5% in vent’anni, ma il rischio resta più che doppio nel primo anno](https://news.google.com/rss/articles/CBMihgJBVV95cUxOYUZaR2lxRmtHVUlPTG9LVUZiVDRrLW5YdmV0aDlFek5UTWdkUnFnT2JwZER4VGRyenlfX1c2OS02LXJ1QWloRnZ0YTJFRzQ2OTl6dkVYNVJWckNxYm9VUG0yOG5BcVBaQ0w0Q1IxODlONHhyTVhYcnJRd2M5cVRjMGVWX2RsZ0wtQXk4SG1Hb25IWE5NRVVCSVVLYU5BNzA4eUZTU3d0dTJMT3pJdEpqdG4yZW1CZUNpWF9fX1drY2tMS1Y3dkRPR0pYUHh2bmE2N2U2VllsVnNadnlWZjZQUlhZai1RM1AyYjRJQjhiMmtnQ2xReHlLRGowbGdEQTlHbi0ybEJB?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMihgJBVV95cUxOYUZaR2lxRmtHVUlPTG9LVUZiVDRrLW5YdmV0aDlFek5UTWdkUnFnT2JwZER4VGRyenlfX1c2OS02LXJ1QWloRnZ0YTJFRzQ2OTl6dkVYNVJWckNxYm9VUG0yOG5BcVBaQ0w0Q1IxODlONHhyTVhYcnJRd2M5cVRjMGVWX2RsZ0wtQXk4SG1Hb25IWE5NRVVCSVVLYU5BNzA4eUZTU3d0dTJMT3pJdEpqdG4yZW1CZUNpWF9fX1drY2tMS1Y3dkRPR0pYUHh2bmE2N2U2VllsVnNadnlWZjZQUlhZai1RM1AyYjRJQjhiMmtnQ2xReHlLRGowbGdEQTlHbi0ybEJB?oc=5)
+
+---
 
 ### [La hipertensión durante el embarazo duplica el riesgo de sufrir un infarto o un ictus años después](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGlxbnExQ1lNTjJJV3I4TUZ0bFFEZ0toYXhESW5ENTZjSXcyeThySFZOSHhDc2R1OHFQRXh2SFFaVHJMMl9NZmRWblRJSmxkWUh6YThaU2VwdDdDQ1JYUzRNVVY0Qk1FVjFJenltYVVBYlp4aXA0bjA4X1pRM3ZRdnRMbjBJblhzLVRwQWdEOUtZMS03MHJyVzJZdFk?oc=5)
 
@@ -520,26 +540,6 @@ Source: [Primera Hora](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWlRE
 <span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [ANSA](https://news.google.com/rss/articles/CBMijwJBVV95cUxNZ3lNQ0xNUVhTY2tZNHZ4eldkeGNEQzhudjNMUXdBNDFDbWhUcHd6ZHRhVUFrSHY1eHVobWpCUnkxRFpfNVFCOFd4YTg0VEJkaFdNdV9qa3YyYldfWE1BMHFydlZyTEpVTVRsS2FpRlVPaFNNTGt6Y3lsakVFeEZYSmZCZlJOS2UwRTlTampndXc4YUE5YWZkREpORjc3TVZ6Tm81eng2NHF0WE9Ub3puU1FSREhTR0hmQl9WQlBRVmo5ekwwbTNzWXpPZ3RKWVJpcngyeEdGNHVNMkVHTzJSSHZwY1ZwNXpUX2VIb3Z5MlBCd2NrUGk5UTVDdGZFUzFNUGhrY1dpeXhvTXlOU3ZZ0gGUAkFVX3lxTE9ycFMtdHBvZE1JOGp0dU9QVWNKYXU0Mk90Q3NNZDNwZnNiSEFlYjZIN3E1LUJiNk55VTdqVElnUkliUThqblhwQ1BhakNCLU5jWUFaNVN1cWRkeUZxUXVjSHJZWEhXVkRRdXBzbzNNanQyVnRNaGI5Wjg3QU4zR3g1bl9FQXFRdWhrWHBTZUh2WVhGTUpqaUFwNTJrMGQtR0tTVlBfeEhSMWtXemhrbHVMVkdjYlgzXzhONU94RFo0b1ozZUpaT0VjMXRBbHZlVzhLUE9rQXJwSnVHNERFWFRvVmc3VUJEa2hXN1pMLTdIME0xR0FEMlA4R1RVRUphV2ZlM2JoU2lzVDJUWjVxWUhHU0JZUA?oc=5)
-
----
-
-### [Migraineuses et fumeuses : 3,6 fois plus d'AVC avant 60 ans, d'après le suivi de 1,7 million de Danoises sur 20 ans](https://news.google.com/rss/articles/CBMivAFBVV95cUxQOWdOQ1lsZmFEYWVuaFQ4a1VuaGxaM3NfNlhfT3VETXlMTXRMeXUzRnVYdjR6RmZpRmp1T1lrcUpNSGRfa2g2TVB0R1p5aGZTMFVFbmV2aE01Ynpoem4yUlpXakxEV3FOMEhBaENhSWNnNE1Ed0JYVmxQejBiZWdnZTVFVjRSSFd1dENieGhsNGJTdzh5RmlUdVF4RTNDcVhvWUEzbXJkX19xejFpMXg3MHNCZnlCbEg0bHZ5OQ?oc=5)
-
-2026-11-22 <span class="news-indication-tag">AVC</span>
-
-<span class="news-basis">Link: “AVC” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [JeChange](https://news.google.com/rss/articles/CBMivAFBVV95cUxQOWdOQ1lsZmFEYWVuaFQ4a1VuaGxaM3NfNlhfT3VETXlMTXRMeXUzRnVYdjR6RmZpRmp1T1lrcUpNSGRfa2g2TVB0R1p5aGZTMFVFbmV2aE01Ynpoem4yUlpXakxEV3FOMEhBaENhSWNnNE1Ed0JYVmxQejBiZWdnZTVFVjRSSFd1dENieGhsNGJTdzh5RmlUdVF4RTNDcVhvWUEzbXJkX19xejFpMXg3MHNCZnlCbEg0bHZ5OQ?oc=5)
-
----
-
-### [Infarto, ictus e aterosclerosi: i rischi se reni e fegato non funzionano, ecco 5 consigli per ridurli - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMizgFBVV95cUxNVjBXaXJrT05rT1hBUW5paUJxdVhDcllqbVlwbDV4aktjRXV2WVlXTDNBV1JULTdwdWlSMGo1RmQ3ZnNmeU9ya3UwdWhFYXgwM19Dczc5MzU1am5XWTNEdmtFLVFZSFZfRWhCWGVJZmhJNUJxTFpIZXZZU1BGUlVobUJ3dlZqZGx4aVlwYmU5YXhydU9EYjRxamZ1Mi1obVQ1UDBWR1dua2NGaXU4dGxFUXVrMzJ2amd3b21ROUgzandYX2lHTXdUZVdvUzcwUQ?oc=5)
-
-2026-11-22 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMizgFBVV95cUxNVjBXaXJrT05rT1hBUW5paUJxdVhDcllqbVlwbDV4aktjRXV2WVlXTDNBV1JULTdwdWlSMGo1RmQ3ZnNmeU9ya3UwdWhFYXgwM19Dczc5MzU1am5XWTNEdmtFLVFZSFZfRWhCWGVJZmhJNUJxTFpIZXZZU1BGUlVobUJ3dlZqZGx4aVlwYmU5YXhydU9EYjRxamZ1Mi1obVQ1UDBWR1dua2NGaXU4dGxFUXVrMzJ2amd3b21ROUgzandYX2lHTXdUZVdvUzcwUQ?oc=5)
 
 ---
 
