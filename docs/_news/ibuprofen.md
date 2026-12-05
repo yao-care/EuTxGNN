@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ibuprofen. 7 predicted indications."
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Ibuprofen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Ibuprofen?">
-<strong>Ibuprofen</strong> currently has <strong>1 news articles</strong>, with 7 predicted indications.
+<strong>Ibuprofen</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Ibuprofen with the latest he
 <p><a href="{{ '/drugs/ibuprofen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [My GP prescribed ibuprofen for headaches - now I don’t know how long I have left - The Sun](https://news.google.com/rss/articles/CBMikgFBVV95cUxPYS1tanhXUUVoeTgwam9PMFFCd3hYMkRfVkZVN0g4NjF1NGUtZVVyOC1EUXdJYXlrR0JvVTZESzhaazBfRTI0MjFrb2FtYnBybGI3SHBuRDVkdEdDT09uTzZCb3QtU3Jsd0JmSFZXaENXLXdYOU16c3dvVWxKeDFHV0QxWXhUdktHTmt5clhHWGZyUQ?oc=5)
+
+2026-12-04 <span class="news-drug-tag">Ibuprofen</span>
+
+<span class="news-basis">Link: “ibuprofen” → the news mentions this drug</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMikgFBVV95cUxPYS1tanhXUUVoeTgwam9PMFFCd3hYMkRfVkZVN0g4NjF1NGUtZVVyOC1EUXdJYXlrR0JvVTZESzhaazBfRTI0MjFrb2FtYnBybGI3SHBuRDVkdEdDT09uTzZCb3QtU3Jsd0JmSFZXaENXLXdYOU16c3dvVWxKeDFHV0QxWXhUdktHTmt5clhHWGZyUQ?oc=5)
+
+---
 
 ### [Derby mum almost died after a 20-year addiction to ibuprofen - taking 32 at once - Derbyshire Live](https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0xMSVdxNnhZd2R5b3JvVWtUdzdNNE43cC1FYUsxZ3JOQkNGSTd5ZzVyOFE5R29rSzN2QUZhRmp6blI2OHg3N24tbHJONVNablVlbi1GMmU4aENHajFJclJTZ294Z0t3UGo2SVNJWmM1anRxWThxS3VEZWVDOUJFMENvQURBUWZSS3BLazZB0gGTAUFVX3lxTE54ZU5rbElZWmtpdGZKal9HaUk5amdtZFpFX2ZleEttQm9QMFNnYzF5UjRhSk9RWGRzeTdFTlhZZEQ1bUJ6eUJmUmZfZmxoQVVRMnRoNUEtRjhGVlZxOG81RzBmRzlraWcxZDUycERjYl9nLUtuRGtWOFkwV1NJY296dmYwaks0czQ3Y29TY3poQWdHTQ?oc=5)
 

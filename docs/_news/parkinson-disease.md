@@ -3,9 +3,9 @@ layout: default
 title: "Parkinson's (parkinson disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Parkinson's (parkinson disease). 14 articles, 1 related drugs."
+description: "Health news about Parkinson's (parkinson disease). 13 articles, 1 related drugs."
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Parkinson's (parkinson disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Parkinson's (parkinson disease)?">
-<strong>Parkinson's (parkinson disease)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>Parkinson's (parkinson disease)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “Parkinson's” and lis
 </ul>
 </div>
 
-## Related News (14)
+## Related News (13)
 
 ### [Alterity Therapeutics (ASX:ATH): Parkinson's Drug Developer Edges Closer to Late-Stage Trials - Kalkine Media](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQzROUHZKR2oxQ2hVU0t2SzYxRlRFS1lnb09iTnJUN3h6djBCelFRem9EeUtQbUhjMnpmT18yN1VNWDVLNk5XaTJiT01NeWloMmFkajZpRFJjYXgwcWJTVlgyUUVhWk15WGt1ZDBUT29jSVZKUTJSekFuX2hfeTBsdDJQN2RZT2tDV3BKb1NvNnNqaTdRUnFMN3pIWWdDeUZTN21YQUc0Q2lYRUFfS0pWdFBnNVhkYTVpLWIySl9tYlk2V01XZUVfMQ?oc=5)
 
@@ -133,14 +133,6 @@ Source: [Univadis](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS01Ibm02
 2026-11-10
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX1FhdkhsTjR3YVhyR29VSU9GU1M1NlI1MmsyS2hSNDlmU3V1ZEdwN3Fpc2Z4VVF1U2RxWFExREcyeDFuQkFMODU3enNuZVBXb2hiUXBlNGNES19PaVpieFdoOFlLYWpfaVRlWTZtZVhFNDY4dUZJaHUtemZiSTdlcUEyM0NvNHZpcEdQYkpXd0JOOWl5bzZjbVhfWTVXLWhrNmRlNll4T1M4eDcwcjB4NFdSeUVVY3lBT0w4?oc=5)
-
----
-
-### [Parkinson’s: beyond the brain](https://news.google.com/rss/articles/CBMiX0FVX3lxTE05eHJMOFd1aWFGNloyMHNqbDdUZkxMMHhOajlTNndFLTIyWmhYOHEyUEZlMEIyaUR6VzRMWS02ZU1yX0JaWnlhbUliZXNRdDlnYWxHMktNeExCYWJJVHdV?oc=5)
-
-2026-11-04
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE05eHJMOFd1aWFGNloyMHNqbDdUZkxMMHhOajlTNndFLTIyWmhYOHEyUEZlMEIyaUR6VzRMWS02ZU1yX0JaWnlhbUliZXNRdDlnYWxHMktNeExCYWJJVHdV?oc=5)
 
 ---
 

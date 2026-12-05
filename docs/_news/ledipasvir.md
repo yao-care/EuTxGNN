@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ledipasvir. 10 predicted indications."
 permalink: /news/ledipasvir/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Ledipasvir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Ledipasvir?">
-<strong>Ledipasvir</strong> currently has <strong>47 news articles</strong>, with 10 predicted indications.
+<strong>Ledipasvir</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Ledipasvir with the latest h
 <p><a href="{{ '/drugs/ledipasvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (50)
+
+### [Honduras: HIV: Medizinische Versorgung verbessern, Diskriminierung bekämpfen - Nachrichtenpool Lateinamerika](https://news.google.com/rss/articles/CBMirwFBVV95cUxOS1Rub0NjQVMySXpKWWtWWl9WZE55QUxOaGZMVVBkQ3hOZVdhc1lFbzJSY0U5dHNKanZCd1htUW1UNHp4YzFSaWdGeTljWXRCTktwX1hUMUgyX0xLUE9xdW1nZUR4Y0tsWEVUdTVMUDN2dGkwSzBZQzFTbGlIY2dkODhMWXdLTl9yTVNod20xcXkxWmd1WXhrOE9RVkRBTV92Y2thQ0JfWHJ1eUVZVV9n?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Nachrichtenpool Lateinamerika](https://news.google.com/rss/articles/CBMirwFBVV95cUxOS1Rub0NjQVMySXpKWWtWWl9WZE55QUxOaGZMVVBkQ3hOZVdhc1lFbzJSY0U5dHNKanZCd1htUW1UNHp4YzFSaWdGeTljWXRCTktwX1hUMUgyX0xLUE9xdW1nZUR4Y0tsWEVUdTVMUDN2dGkwSzBZQzFTbGlIY2dkODhMWXdLTl9yTVNod20xcXkxWmd1WXhrOE9RVkRBTV92Y2thQ0JfWHJ1eUVZVV9n?oc=5)
+
+---
+
+### [Warning as cases of 'silent and deadly’ virus spread by sex hit record high - The Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxQTXI2OGo1UThWVXBpaUNvYndOM3l4WlRWUFlxZ1ROZGJaZ2I4R1FJMlpzNGhXWXMxSnhXRDdkRUNHZk1acjFueFRnQkItUXlqbWtHWW5JOElUYW85MjVCakdPM3FLMkRTMjdNWFNvSkpUOFU2YjUycG1LM1lIQzB3RHh2VHhhVC1wdGc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxQTXI2OGo1UThWVXBpaUNvYndOM3l4WlRWUFlxZ1ROZGJaZ2I4R1FJMlpzNGhXWXMxSnhXRDdkRUNHZk1acjFueFRnQkItUXlqbWtHWW5JOElUYW85MjVCakdPM3FLMkRTMjdNWFNvSkpUOFU2YjUycG1LM1lIQzB3RHh2VHhhVC1wdGc?oc=5)
+
+---
 
 ### [Hepatitis B warning after record number diagnosed with deadly virus as health officials issue urgent alert - The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3VFcDRnMjRDUWxScVJvTDhybEhpMjZ6ODNxZURoRHBWcUV2R1plMWYtMDNoa2s2ZlZ4eEUxTlN1aVRTd1h2M0ItbW5rdUNSMFAzWXlyamgzdmhMRDdWQnk0d05SaTB2a21WQzZIbVZXY1hQSGR1Z1UyTUk0QVd4U1VNMGtTOEnSAYwBQVVfeXFMTldkc2V2VUxrUmRPd2VBUnhWcldwT1ZCVEwyUzJqXzh5ekdsU3VkYXNzLURSUk8xeDU0TFZsdTlJa1NTd1Eyci1NQnk4ZjhRSUxJbGh5WVZkNmxKSUpUTXBLNGE2WTI2VjJKTHBORXJBY2VkRzl0MTRGaVZveVMzdzA5YlFpN1FrNFktZGw?oc=5)
 
@@ -334,6 +354,16 @@ Source: [The Hans India](https://news.google.com/rss/articles/CBMivAFBVV95cUxPMH
 
 ---
 
+### [Autor Axel Schock im Talk über sein Buch "AIDS. Chronik einer Pandemie"](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2Y1ZGNW4zY1lkdm1XXzl3S2lIMy0xZUtfbjNIMERQM2FBalpNSTNpbEljYVdBVDE2bnBwbjExMjF2RWJOTHRiWjJkMWc1VExxLS1MU2gzZVNoNjBRWHllMlJLajJ0ejJGOXI4UGRMUDllb2tod3lfYQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [NDR.de](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2Y1ZGNW4zY1lkdm1XXzl3S2lIMy0xZUtfbjNIMERQM2FBalpNSTNpbEljYVdBVDE2bnBwbjExMjF2RWJOTHRiWjJkMWc1VExxLS1MU2gzZVNoNjBRWHllMlJLajJ0ejJGOXI4UGRMUDllb2tod3lfYQ?oc=5)
+
+---
+
 ### [HIV in Europa: Fast jede zweite Diagnose erfolgt zu spät](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmstMExkeDcwZUU5aktzS1gwSHhqSEN3NW1LX00zZlN5eFYxclNTZjRuX0pJcnBDX3Q3SEZnSUx4ZzA2aG1ZQk5GeEhocDloX0I3V0RJMWNwMGRPcmgycGlnVGpmb21pWExqU0R2VnVPcXlwV3pjclRhVXJqV2h5Q1lFSEdHOUEwRHFXdVo4Nk5tTnhiR0RJUFZxR1RuMWhUdkpXdlNrcw?oc=5)
 
 2026-11-30 <span class="news-indication-tag">AIDS</span>
@@ -341,6 +371,16 @@ Source: [The Hans India](https://news.google.com/rss/articles/CBMivAFBVV95cUxPMH
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [WEB.DE](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmstMExkeDcwZUU5aktzS1gwSHhqSEN3NW1LX00zZlN5eFYxclNTZjRuX0pJcnBDX3Q3SEZnSUx4ZzA2aG1ZQk5GeEhocDloX0I3V0RJMWNwMGRPcmgycGlnVGpmb21pWExqU0R2VnVPcXlwV3pjclRhVXJqV2h5Q1lFSEdHOUEwRHFXdVo4Nk5tTnhiR0RJUFZxR1RuMWhUdkpXdlNrcw?oc=5)
+
+---
+
+### [Welt-Aids-Tag am 1. Dezember: Diese Aktionen sind in Karlsruhe geplant](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNDdLRTFfQlNMcWFKMXFGSXlydTQ0S0xpRUhjQlU1S085Z3pkRzBMZlZ4bEJwWEhrUW5aQzZtNkliSHpXWkRiT2ZxbVY1U2VPR3lObjdEbjVTUXI1R214QTE4U3RfNXJMZk12OEFaTDJjekhJWUhIQkVkdzBXTGU0VldUMkt4TWVLdmZHci15TDROWlBPa1VLdjk5YWYyU3d0RHdVNmNic0VTWURRZ1RveXhTaGd5UHo2ck9ldndsU1UwbzhCLW4yM1hXQlkyaXVRMEp2RHhzM2l3UG5JOFE?oc=5)
+
+2026-11-30 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [ka-news](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNDdLRTFfQlNMcWFKMXFGSXlydTQ0S0xpRUhjQlU1S085Z3pkRzBMZlZ4bEJwWEhrUW5aQzZtNkliSHpXWkRiT2ZxbVY1U2VPR3lObjdEbjVTUXI1R214QTE4U3RfNXJMZk12OEFaTDJjekhJWUhIQkVkdzBXTGU0VldUMkt4TWVLdmZHci15TDROWlBPa1VLdjk5YWYyU3d0RHdVNmNic0VTWURRZ1RveXhTaGd5UHo2ck9ldndsU1UwbzhCLW4yM1hXQlkyaXVRMEp2RHhzM2l3UG5JOFE?oc=5)
 
 ---
 
@@ -501,16 +541,6 @@ Source: [Al Jazeera](https://news.google.com/rss/articles/CBMitwFBVV95cUxNS1laRG
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Business Insider Africa](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQS3gxTFRSMTloZ1VlcVd5UTJRVi04WU5lYlhoTTZNTWRuNjVIOUdlakozcVBiaDNIblBKSzhuU2Viei0ySnpHUHJOQkwwSHV3eWFVYzJlcEhMT2M0UFJOcEtDb3ZUckJBNHNYNTZyTEVqUTRxa3VvVFlHU2pEMklUNDk2ckcybnZsRVVSM2dFQ3JZVFVRUmJIYjZHdkltck9MdHUxZTFHUjZ0TUo4MmtJV2F2WldZaGhIVEZYcVRiWnVQV0FuWFFteHF4eXhJaGZfSnVJYVBwYk1teGM?oc=5)
-
----
-
-### [US-funded vaccine trial on babies cancelled in Guinea-Bissau after uproar](https://news.google.com/rss/articles/CBMiXkFVX3lxTE43SGpXaUwxdWtPeF9NUWctM0xrdlc5S0xNNmJGVXVMbTc5MDF1WThWa20xQlczRmJuejgxWjVuX0kzaHVuUGh6VFVCLUxodDBDalFLNE80MFFwQWJHTmc?oc=5)
-
-2026-11-05 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE43SGpXaUwxdWtPeF9NUWctM0xrdlc5S0xNNmJGVXVMbTc5MDF1WThWa20xQlczRmJuejgxWjVuX0kzaHVuUGh6VFVCLUxodDBDalFLNE80MFFwQWJHTmc?oc=5)
 
 ---
 

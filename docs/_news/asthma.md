@@ -3,9 +3,9 @@ layout: default
 title: "asma (asthma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about asma (asthma). 6 articles, 3 related drugs."
+description: "Health news about asma (asthma). 7 articles, 3 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # asma (asthma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about asma (asthma)?">
-<strong>asma (asthma)</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
+<strong>asma (asthma)</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,21 @@ This page brings together the latest health news about “asma” and lists the 
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [Un fármaco contra el asma hace gastar más energía sin activar la grasa parda, y aún no se sabe qué la consume - Muy Interesante](https://news.google.com/rss/articles/CBMijgFBVV95cUxQNVZHd1dUcjNqX0l3YjQta2JzVlA1QTVSeFdRQzVHbC04cEpxZ3EzUWladnRESkRxck5QSTBnSUR2ejVzWmk4TF9rdF9BQVNBZnZwZmVvNWlBQ1VlWTdKSm1iNzZxVXdxREFjbWp4bWFpdlZQbUpUcnVoOUdXbFU3MnNrYlAxdUdvVlVlRWtR?oc=5)
 
 2026-12-03
 
 Source: [Muy Interesante](https://news.google.com/rss/articles/CBMijgFBVV95cUxQNVZHd1dUcjNqX0l3YjQta2JzVlA1QTVSeFdRQzVHbC04cEpxZ3EzUWladnRESkRxck5QSTBnSUR2ejVzWmk4TF9rdF9BQVNBZnZwZmVvNWlBQ1VlWTdKSm1iNzZxVXdxREFjbWp4bWFpdlZQbUpUcnVoOUdXbFU3MnNrYlAxdUdvVlVlRWtR?oc=5)
+
+---
+
+### [A genetic test to assess asthma risk will become available in Belarus - Наша Ніва](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVaExHZkphNElJa1VkYlhXR2hoVS1qcjZuUnpZcHV4dTVxcVIyXzVVcGJEYU5Qa1BuOV9rc1hvZkRwdGhFdVHSAUtBVV95cUxOSVZ1b2w3NVNxWjliTkNWem5wMTluZGJqb1Fad0hra2p4X0dicUwzMHpKMm5QMU5aWUl4Q2g0cnBGTlFLYVFBdF8yZHc?oc=5)
+
+2026-12-03
+
+Source: [Наша Ніва](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVaExHZkphNElJa1VkYlhXR2hoVS1qcjZuUnpZcHV4dTVxcVIyXzVVcGJEYU5Qa1BuOV9rc1hvZkRwdGhFdVHSAUtBVV95cUxOSVZ1b2w3NVNxWjliTkNWem5wMTluZGJqb1Fad0hra2p4X0dicUwzMHpKMm5QMU5aWUl4Q2g0cnBGTlFLYVFBdF8yZHc?oc=5)
 
 ---
 

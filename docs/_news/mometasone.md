@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Mometasone. 1 predicted indications."
 permalink: /news/mometasone/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Mometasone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Mometasone?">
-<strong>Mometasone</strong> currently has <strong>6 news articles</strong>, with 1 predicted indications.
+<strong>Mometasone</strong> currently has <strong>7 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Mometasone with the latest h
 <p><a href="{{ '/drugs/mometasone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [Un fármaco contra el asma hace gastar más energía sin activar la grasa parda, y aún no se sabe qué la consume - Muy Interesante](https://news.google.com/rss/articles/CBMijgFBVV95cUxQNVZHd1dUcjNqX0l3YjQta2JzVlA1QTVSeFdRQzVHbC04cEpxZ3EzUWladnRESkRxck5QSTBnSUR2ejVzWmk4TF9rdF9BQVNBZnZwZmVvNWlBQ1VlWTdKSm1iNzZxVXdxREFjbWp4bWFpdlZQbUpUcnVoOUdXbFU3MnNrYlAxdUdvVlVlRWtR?oc=5)
 
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Mometasone with the latest h
 <span class="news-basis">Link: “asma” → original (approved) indication</span>
 
 Source: [Muy Interesante](https://news.google.com/rss/articles/CBMijgFBVV95cUxQNVZHd1dUcjNqX0l3YjQta2JzVlA1QTVSeFdRQzVHbC04cEpxZ3EzUWladnRESkRxck5QSTBnSUR2ejVzWmk4TF9rdF9BQVNBZnZwZmVvNWlBQ1VlWTdKSm1iNzZxVXdxREFjbWp4bWFpdlZQbUpUcnVoOUdXbFU3MnNrYlAxdUdvVlVlRWtR?oc=5)
+
+---
+
+### [A genetic test to assess asthma risk will become available in Belarus - Наша Ніва](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVaExHZkphNElJa1VkYlhXR2hoVS1qcjZuUnpZcHV4dTVxcVIyXzVVcGJEYU5Qa1BuOV9rc1hvZkRwdGhFdVHSAUtBVV95cUxOSVZ1b2w3NVNxWjliTkNWem5wMTluZGJqb1Fad0hra2p4X0dicUwzMHpKMm5QMU5aWUl4Q2g0cnBGTlFLYVFBdF8yZHc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Наша Ніва](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVaExHZkphNElJa1VkYlhXR2hoVS1qcjZuUnpZcHV4dTVxcVIyXzVVcGJEYU5Qa1BuOV9rc1hvZkRwdGhFdVHSAUtBVV95cUxOSVZ1b2w3NVNxWjliTkNWem5wMTluZGJqb1Fad0hra2p4X0dicUwzMHpKMm5QMU5aWUl4Q2g0cnBGTlFLYVFBdF8yZHc?oc=5)
 
 ---
 

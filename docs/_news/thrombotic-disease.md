@@ -1,0 +1,79 @@
+---
+layout: default
+title: "blood clots (thrombotic disease) News"
+parent: 📰 Health News
+nav_exclude: true
+description: "Health news about blood clots (thrombotic disease). 5 articles, 2 related drugs."
+permalink: /news/thrombotic-disease/
+last_modified_at: 2026-12-05
+---
+
+# blood clots (thrombotic disease) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about blood clots (thrombotic disease)?">
+<strong>blood clots (thrombotic disease)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “blood clots” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/caffeine/' | relative_url }}">Caffeine</a></li>
+<li><a href="{{ '/drugs/palbociclib/' | relative_url }}">Palbociclib</a></li>
+</ul>
+</div>
+
+## Related News (5)
+
+### [Circumstances of Jalen Hurts’s blood clots diagnosis to be reviewed by NFL, NFLPA - The Washington Post](https://news.google.com/rss/articles/CBMivwFBVV95cUxPRWdsZ3dOVUEwaW10M2JVU0lMNUFCUmpHOGduVDJpWm1FbUxkQjFmdW5hZFpHSVBUZDFycU8yczBtNWpHR0piTTVDTnllUUVvZk5Ec25wWThaR2RhUTBKTWRQeWpUVF9YM2dGaFBkUmp5dHdzN0dQRHVQWHQ2LXRDSHNzRzNEeWJUdUVCZGZxYnZQT1A1RnlqLW5pTXhhNko2R3dFd3d4TkFPS2xSdWgtWWVkaVF4QUtvbl9FWWNQSQ?oc=5)
+
+2026-12-05
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMivwFBVV95cUxPRWdsZ3dOVUEwaW10M2JVU0lMNUFCUmpHOGduVDJpWm1FbUxkQjFmdW5hZFpHSVBUZDFycU8yczBtNWpHR0piTTVDTnllUUVvZk5Ec25wWThaR2RhUTBKTWRQeWpUVF9YM2dGaFBkUmp5dHdzN0dQRHVQWHQ2LXRDSHNzRzNEeWJUdUVCZGZxYnZQT1A1RnlqLW5pTXhhNko2R3dFd3d4TkFPS2xSdWgtWWVkaVF4QUtvbl9FWWNQSQ?oc=5)
+
+---
+
+### [NFL, union launch probe into Jalen Hurts’ blood clots diagnosis](https://news.google.com/rss/articles/CBMimAFBVV95cUxNM25rTkdzOURWc012bjNiVlc5dVd3QTI2NVJIbkpLMWRDV1I0Sy1YRTNOQUUza1dvLTdBLXJ4Vjh4WmNWOXFwcWxpVm1yTWJDNlNfWGxKUm12RFVXaWxLVG5DaS12VGRJSktvWlE1QWU4UlVUdmlDSTVPZm11MjNjMW1LYnJ5OFh4OHVjbHA4VTJyTHJYbkdFXw?oc=5)
+
+2026-12-05
+
+Source: [Breitbart](https://news.google.com/rss/articles/CBMimAFBVV95cUxNM25rTkdzOURWc012bjNiVlc5dVd3QTI2NVJIbkpLMWRDV1I0Sy1YRTNOQUUza1dvLTdBLXJ4Vjh4WmNWOXFwcWxpVm1yTWJDNlNfWGxKUm12RFVXaWxLVG5DaS12VGRJSktvWlE1QWU4UlVUdmlDSTVPZm11MjNjMW1LYnJ5OFh4OHVjbHA4VTJyTHJYbkdFXw?oc=5)
+
+---
+
+### [Doctors weigh in as NFLPA, NFL launch review of Jalen Hurts' blood clots diagnosis - 6abc Philadelphia](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQjNpTlB2b3hFbUdiUVhNd3lWVWE4QVBMRmhscDlKQU0zcnRPcU1hM0ctaXhxaUFBV2JRdmlnMjdBYWN4aEZuaVlSTUdCRWF0OHNiRUxLYy00UXJhQlZ4UTlUYjk4MWE0QU5Jc2pqbWN1TGtOZVA4NEsxdkFuam94dER2OXVTUHl6TUxnODBjd2FrU2xoSTJZWnpUOF9ISGlkSG41anpn0gGrAUFVX3lxTFBvbVVOa2g0OUhKUFlsQUpOZ0JSMERiclllXzJUZ2NmdlNfUWdZU3gxUTZrdXR4NlFUZDBNNy1Pd2xDX0RGbWFaeUwxYkRmZnN5aWNQbk90NnEwb2tPZkQzdy1VbFZDZUs3c3RleUs0UVplbzNBelJhbUotYWliZmNpUER1SjF0Ql9KV2t6NVFMeVNLSVB0N1lKY1ZEeWV2UzNRajdIWWhSUk1vSQ?oc=5)
+
+2026-12-04
+
+Source: [6abc Philadelphia](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQjNpTlB2b3hFbUdiUVhNd3lWVWE4QVBMRmhscDlKQU0zcnRPcU1hM0ctaXhxaUFBV2JRdmlnMjdBYWN4aEZuaVlSTUdCRWF0OHNiRUxLYy00UXJhQlZ4UTlUYjk4MWE0QU5Jc2pqbWN1TGtOZVA4NEsxdkFuam94dER2OXVTUHl6TUxnODBjd2FrU2xoSTJZWnpUOF9ISGlkSG41anpn0gGrAUFVX3lxTFBvbVVOa2g0OUhKUFlsQUpOZ0JSMERiclllXzJUZ2NmdlNfUWdZU3gxUTZrdXR4NlFUZDBNNy1Pd2xDX0RGbWFaeUwxYkRmZnN5aWNQbk90NnEwb2tPZkQzdy1VbFZDZUs3c3RleUs0UVplbzNBelJhbUotYWliZmNpUER1SjF0Ql9KV2t6NVFMeVNLSVB0N1lKY1ZEeWV2UzNRajdIWWhSUk1vSQ?oc=5) · [6abc Philadelphia](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QaktsWG52Qlg3c3ZSX3g0VUZJRmY3OFB4NUtoa1pmODhUM1dSV19qRGZwckpyZ3NTeExXQ0hBak5rZHd0dFNzOWFPTUM?oc=5)
+
+---
+
+### [NFL and NFLPA launch independent review of Jalen Hurts’ blood clots - Carlisle Sentinel](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObmVFMVdsdy1sVjZrTFZwVHR1ME5hYlV6LWV6Mml1Zl8zUGNmSFJOUXBDUXJrYmo1SV9ZREQxdzBzMHJFWEVDc1JHREpUOUd1ZjdKSTREamhXY2pUNmtGa3FrYUJ6R2FLaGRHRjhvVjNtRmg4ZzdWZ2hIYm5YMHhXXzFzeE1zYlluelU5WXNLZUtfM1ZaRUROcEhoSzhWVm91TTNUQVRRSi0?oc=5)
+
+2026-12-04
+
+Source: [Carlisle Sentinel](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObmVFMVdsdy1sVjZrTFZwVHR1ME5hYlV6LWV6Mml1Zl8zUGNmSFJOUXBDUXJrYmo1SV9ZREQxdzBzMHJFWEVDc1JHREpUOUd1ZjdKSTREamhXY2pUNmtGa3FrYUJ6R2FLaGRHRjhvVjNtRmg4ZzdWZ2hIYm5YMHhXXzFzeE1zYlluelU5WXNLZUtfM1ZaRUROcEhoSzhWVm91TTNUQVRRSi0?oc=5)
+
+---
+
+### [Jalen Hurts' Injury, Blood Clots Subject of NFL & NFLPA Review, Will Examine Eagles QB's Diagnosis - Bleacher Report](https://news.google.com/rss/articles/CBMizwFBVV95cUxPSURkZGZyZkFQOU1nVGxsRFNqaFhUV0NHcEYyNnI0bW5mcGNXQUpWbjFOQTFOUEczYXE0MkJyUzRZTmlWVDVFQlY1bUVYWGZlLWNtaktna3FaODBLM0FpOWhfdFktbmVlaElnd0tGeEdQR0tEWWc2VWtjV1l2OXhCWHNJU0xmZUVQMXpXbjlzMTJTTlFpbkI1cHZnMnQ1SHlLVXlUeWhKWVBqZ2IyMjNnczVOVVFqUDZRVXRqMzBQRFluclRPTEkyY3lpZFYwbHM?oc=5)
+
+2026-12-04
+
+Source: [Bleacher Report](https://news.google.com/rss/articles/CBMizwFBVV95cUxPSURkZGZyZkFQOU1nVGxsRFNqaFhUV0NHcEYyNnI0bW5mcGNXQUpWbjFOQTFOUEczYXE0MkJyUzRZTmlWVDVFQlY1bUVYWGZlLWNtaktna3FaODBLM0FpOWhfdFktbmVlaElnd0tGeEdQR0tEWWc2VWtjV1l2OXhCWHNJU0xmZUVQMXpXbjlzMTJTTlFpbkI1cHZnMnQ1SHlLVXlUeWhKWVBqZ2IyMjNnczVOVVFqUDZRVXRqMzBQRFluclRPTEkyY3lpZFYwbHM?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

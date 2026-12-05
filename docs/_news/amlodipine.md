@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Amlodipine News
@@ -43,6 +43,56 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 
 ## Related News (50)
 
+### [Red Bank officer suffers brain bleed after charity boxing match: Family seeks help](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc1o2MllZcDdaazBHakMwaS0yMlg4eHNBOFl0TU5PQzQ1VDlHdXBoTVhPb0FYbW50OWxTZFZ3ZzVDYk5MSVd3UzFmZS14YmNxOU5EQURnY1pNSk53QkthVGktTFVWdkMzSEhOVjZ3ZDZ0SWVUTm5Zdk1RNGh5RXozV1FfNHRGdXVEOEdNQWlWNDRZMVcyX2JIcU81UHoxX3JTTEJKNFVFa2hRTEJmb19OVi1XTTBrTFNUbzZrbjVlZ3I2RWV0MVZ1S3FvVXNfNVBoMWc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [WTVC](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc1o2MllZcDdaazBHakMwaS0yMlg4eHNBOFl0TU5PQzQ1VDlHdXBoTVhPb0FYbW50OWxTZFZ3ZzVDYk5MSVd3UzFmZS14YmNxOU5EQURnY1pNSk53QkthVGktTFVWdkMzSEhOVjZ3ZDZ0SWVUTm5Zdk1RNGh5RXozV1FfNHRGdXVEOEdNQWlWNDRZMVcyX2JIcU81UHoxX3JTTEJKNFVFa2hRTEJmb19OVi1XTTBrTFNUbzZrbjVlZ3I2RWV0MVZ1S3FvVXNfNVBoMWc?oc=5)
+
+---
+
+### [A sudden brain bleed put a boy’s life at risk. Then came a remarkable recovery.](https://news.google.com/rss/articles/CBMitAFBVV95cUxOYUdZckVqbXpPSUpLaUpaVFUyb1pOR3J4VmV2dkNSOFVBVGFLNmNhTlA4VEpXczZIRTd5OEdyb0FieGtKcUVqTm5Jbkx2Tkk4YnVBRFVBVVR3YTBaRmUyRklrTlJMUEtnMlJoYjhQY0V0WW1MMkJrdEl3NWhKYVdvczdsb09qTUtHYi02NXhLM1k2Y3JZd2txZVhPWTMzWUM4WEZMSHVaU09CTGdCWjNrWW04Vng?oc=5)
+
+2026-12-04 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [WESH](https://news.google.com/rss/articles/CBMitAFBVV95cUxOYUdZckVqbXpPSUpLaUpaVFUyb1pOR3J4VmV2dkNSOFVBVGFLNmNhTlA4VEpXczZIRTd5OEdyb0FieGtKcUVqTm5Jbkx2Tkk4YnVBRFVBVVR3YTBaRmUyRklrTlJMUEtnMlJoYjhQY0V0WW1MMkJrdEl3NWhKYVdvczdsb09qTUtHYi02NXhLM1k2Y3JZd2txZVhPWTMzWUM4WEZMSHVaU09CTGdCWjNrWW04Vng?oc=5)
+
+---
+
+### [Walker County mother, stepfather charged after 6-year-old boy suffers brain bleed](https://news.google.com/rss/articles/CBMiugFBVV95cUxNVGFoQmVRQUN4YlRGNXlJYmstRHQ2bHM1eVQyVjJOTWprTlJueDBUMHFUVk4yNXpFeUFpS3pFWGUxeWZlTk5OU0xzOTBCdXlpTk9LaGQ0SjZnTnltTW1OenZWWC1EREZFcS05WmNONmxDem9vUkU2ckY5QkxRRnItaWNhMUFEN0dtQk5NWk84QnRtTUJJQjFackE2aVljeXcxNjZ5dHdDV1M5aG9oR093M3VieW1ZbXg1YlE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [AL.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxNVGFoQmVRQUN4YlRGNXlJYmstRHQ2bHM1eVQyVjJOTWprTlJueDBUMHFUVk4yNXpFeUFpS3pFWGUxeWZlTk5OU0xzOTBCdXlpTk9LaGQ0SjZnTnltTW1OenZWWC1EREZFcS05WmNONmxDem9vUkU2ckY5QkxRRnItaWNhMUFEN0dtQk5NWk84QnRtTUJJQjFackE2aVljeXcxNjZ5dHdDV1M5aG9oR093M3VieW1ZbXg1YlE?oc=5)
+
+---
+
+### [Man suffered fractured skull and brain bleed in 'unprovoked and senseless' attack - North Wales Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVlFFNnBCQTVFNUVTa0tDVExvdXZoN0l5YmYyUXN0VnNjM0JzZ2ZuVDFaTVRLMjFJWEdwT1BTckhES0hldDRLaWQyLWNvVG5rYUsxXy1GSXB1ZmFRRnBPQmFJMlR3eEE0amV4bG5YX1NvbGlmVWJoUVA3YTJGaE1JdFc1SGlYdDExVXNveS1feENWNk5Wa0ZldA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [North Wales Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVlFFNnBCQTVFNUVTa0tDVExvdXZoN0l5YmYyUXN0VnNjM0JzZ2ZuVDFaTVRLMjFJWEdwT1BTckhES0hldDRLaWQyLWNvVG5rYUsxXy1GSXB1ZmFRRnBPQmFJMlR3eEE0amV4bG5YX1NvbGlmVWJoUVA3YTJGaE1JdFc1SGlYdDExVXNveS1feENWNk5Wa0ZldA?oc=5)
+
+---
+
+### [A Conditional Green Light for Brain Bleed Embolisation - Distilled Post](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUGtlSzNSRnpScjNfUFVWS0pab2E5cVFJeWtrWWViYVdRZFc0VHo3RXhYa0oxSmhESGtSZC1RNGYzb3lzY2lrUDVaU09jZjNaTndrWFFQN0JpUmp3anU0TU1ZdnFEOHJDd3dBcWRpNkFVTXFyQWxPaVc3MS1neFVGOUxRWDVOd01aNEw2WUVpNG55NWc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Distilled Post](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUGtlSzNSRnpScjNfUFVWS0pab2E5cVFJeWtrWWViYVdRZFc0VHo3RXhYa0oxSmhESGtSZC1RNGYzb3lzY2lrUDVaU09jZjNaTndrWFFQN0JpUmp3anU0TU1ZdnFEOHJDd3dBcWRpNkFVTXFyQWxPaVc3MS1neFVGOUxRWDVOd01aNEw2WUVpNG55NWc?oc=5)
+
+---
+
 ### [Anti-VEGF eye injections linked to hypertension risk in people without diabetes](https://news.google.com/rss/articles/CBMipwFBVV95cUxQcUJ6bml6b0lvNFYyUzRCdWN3NmFWSGlfak80UlQwTl9rZ2l4cmNmMndfaDJMTTNselZYcEVJeTFITUtYYjNqVkpya21BaXRVVXNraEJDNW9FNFljRVFXMGVlcTJYeTZNazE3OTJfNFpwalYyOE43MDlKSGJaeUtMVUZXT3dfMTYzQkp5YjhuRVNpdWJMTVpwbWhOV1BSUEs2TlRqUXM4aw?oc=5)
 
 2026-12-03 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
@@ -50,6 +100,16 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxQcUJ6bml6b0lvNFYyUzRCdWN3NmFWSGlfak80UlQwTl9rZ2l4cmNmMndfaDJMTTNselZYcEVJeTFITUtYYjNqVkpya21BaXRVVXNraEJDNW9FNFljRVFXMGVlcTJYeTZNazE3OTJfNFpwalYyOE43MDlKSGJaeUtMVUZXT3dfMTYzQkp5YjhuRVNpdWJMTVpwbWhOV1BSUEs2TlRqUXM4aw?oc=5)
+
+---
+
+### [90 Day Fiance: Kenny and Armando Say Daughter Hannah Still Has No Diagnosis Months After Her Brain Bleed - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMigwJBVV95cUxPZUVjWVRCUnVNTld3TFZncE4xT2toR3VlV01LbVQ0QWJ2OGlyOFVLcE9FQ3k5VkRMVHJKR1RvUWZRVGpCdGZkbTlReFVDNDJIbWt4Z3k5cW5vV1RUNTFUMHFmRWR6Vi1hN2tUYmVDeklhWXk3YzFtRHdsc1I0VXRPRGNjeUt2TlJFWE1TR2E0aHEyalZoamo3QzQ2X1NRMUd0YzYtb3RfaVU0NFpuaC1GVHZCNnZuTUdxZjdDck9JQW8xaFYxaGUwUnh5alpMNjR0bXBZNXoyRDVidzlrWS1YLTd4bVFxb0tlRW8yXzNTYzR3eDR4MlBWMWFjZl81NWJDblYw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMigwJBVV95cUxPZUVjWVRCUnVNTld3TFZncE4xT2toR3VlV01LbVQ0QWJ2OGlyOFVLcE9FQ3k5VkRMVHJKR1RvUWZRVGpCdGZkbTlReFVDNDJIbWt4Z3k5cW5vV1RUNTFUMHFmRWR6Vi1hN2tUYmVDeklhWXk3YzFtRHdsc1I0VXRPRGNjeUt2TlJFWE1TR2E0aHEyalZoamo3QzQ2X1NRMUd0YzYtb3RfaVU0NFpuaC1GVHZCNnZuTUdxZjdDck9JQW8xaFYxaGUwUnh5alpMNjR0bXBZNXoyRDVidzlrWS1YLTd4bVFxb0tlRW8yXzNTYzR3eDR4MlBWMWFjZl81NWJDblYw?oc=5)
 
 ---
 
@@ -480,66 +540,6 @@ Source: [mgo medizin](https://news.google.com/rss/articles/CBMihAFBVV95cUxNS2hCa
 <span class="news-basis">Link: “Bluthochdruck” → original (approved) indication</span>
 
 Source: [Medical Tribune](https://news.google.com/rss/articles/CBMilgFBVV95cUxNVnpJYWZnRTJmSWtNVzJscFBqTkhWaW96X2xKeW5JY0lZQzViWjBoWWhvci0tQm1iM3VmY212SFpHSmJ2dkgySTQzbmR2Z1cxMFNjVHNuZnVIVXM4MFUwb1N6Z0FfdlZ0aEpPQ1FremZ2MEY4d1FzYTk0Qm0yT0Vnazl6SmlVdkx2MkQxcy1LcFVPbFVFVFE?oc=5)
-
----
-
-### [Laut Nephrologen: Dieser unterschätzte Blutdruck-Wert schädigt die Nieren jahrelang unbemerkt - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR0FRX1VuU1hKcUt6Z2Fxcml0NzJVckpxNTNHbWc0UW5Fc0RpZXl5MHl2VTg2Z2NfTGNEYVJ6MzJ1SGdlaEdCOFlnWVpHOTJtSERaQmFmQ2g1N29uZDl2dW1laldid1Mta0h5VkloRTRRUW5iMGVTSVpqWFlWck5mY2tLT2E3bndubGdSTldkcHl2SnJpM2FiVExnaXI4QWZNUTlMRmUwUDJVSGI3TzRXS1JPMVM1eUV5TVJFYmVydS0ybnQ1WFI5d21sVXdkN3pNTlE?oc=5)
-
-2026-11-11 <span class="news-indication-tag">Bluthochdruck</span>
-
-<span class="news-basis">Link: “Bluthochdruck” → original (approved) indication</span>
-
-Source: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR0FRX1VuU1hKcUt6Z2Fxcml0NzJVckpxNTNHbWc0UW5Fc0RpZXl5MHl2VTg2Z2NfTGNEYVJ6MzJ1SGdlaEdCOFlnWVpHOTJtSERaQmFmQ2g1N29uZDl2dW1laldid1Mta0h5VkloRTRRUW5iMGVTSVpqWFlWck5mY2tLT2E3bndubGdSTldkcHl2SnJpM2FiVExnaXI4QWZNUTlMRmUwUDJVSGI3TzRXS1JPMVM1eUV5TVJFYmVydS0ybnQ1WFI5d21sVXdkN3pNTlE?oc=5)
-
----
-
-### [Pharmacist of 35 years shares the one sentence everyone on amlodipine needs to memorise - The Mirror](https://news.google.com/rss/articles/CBMiggFBVV95cUxNVFc4U2VNaXVDUnE4dkRfZ1JmQkcxRkpINGVoZkdjRGRZcHlrMmxuRnh1clNZXzJWb1dmRC1vZVVLOUF1emFzWXVoUFV2UTVyeWxnU2E5REZpZzhfQWdSdHczSHNOd3FWdXJVYVhDeVNnNzA5c0JiYnhZU0hNWTJUV0J30gGHAUFVX3lxTE1sYkl0WFVZVHRoMGpBZGdPNkliT3pUM2xXUll1bDJOUDFZbVVadDZHaGlOOThJOFZDX0FndXdpTzY1N2pnaTQ3aGlCdkg0Y1JhWVQwUFV6ZW12blhueVBQNkUzTll0eDF4YnkzTUVXeE4zaWswYW1RVzZwVUhFR3F5bXJKZDZSYw?oc=5)
-
-2026-11-11 <span class="news-drug-tag">Amlodipine</span>
-
-<span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMiggFBVV95cUxNVFc4U2VNaXVDUnE4dkRfZ1JmQkcxRkpINGVoZkdjRGRZcHlrMmxuRnh1clNZXzJWb1dmRC1vZVVLOUF1emFzWXVoUFV2UTVyeWxnU2E5REZpZzhfQWdSdHczSHNOd3FWdXJVYVhDeVNnNzA5c0JiYnhZU0hNWTJUV0J30gGHAUFVX3lxTE1sYkl0WFVZVHRoMGpBZGdPNkliT3pUM2xXUll1bDJOUDFZbVVadDZHaGlOOThJOFZDX0FndXdpTzY1N2pnaTQ3aGlCdkg0Y1JhWVQwUFV6ZW12blhueVBQNkUzTll0eDF4YnkzTUVXeE4zaWswYW1RVzZwVUhFR3F5bXJKZDZSYw?oc=5)
-
----
-
-### [People taking atorvastatin, amlodipine or ramipril warned 'never mix' with common daily pills - Wales Online](https://news.google.com/rss/articles/CBMingFBVV95cUxOS2FoWVVWTW5iS3NrNGRBTmZqZWhZcEtzTlRkQnBYZW5OM3gzUjROa3VfRnY5TDVtcWdfMzZpc0J5OWExRkVzRUZ3U1FPc0gwT0Z6bklob1RSanEtU0Z0djlYc3BIZkMxX21rTjY5YlU1azl2R28xdjAyeVpTamMtTlNDeDJrLTdCeDBpSDdTQktPSWJJT0F6TThITnNWZ9IBowFBVV95cUxPTkt6c3phTmI0UEFuY0hXZ3RBRVVfSFpXUExvVTJhSU13bkNsMDNIUHFJc3lDTmZUUHdBNTUxbUY5d0xtREVaV1p3TU5rREhyWW9PbFNzWXhkNHIzQlhaYi1fYlh4aGRBeUNTaEdXZG9aeEpIT0dQam5NYnRXN0prd0ZySU5uN2N1ZWpGVEhEazZBd3QwVjFjbG5kb0NQUGgwaURZ?oc=5)
-
-2026-11-11 <span class="news-drug-tag">Amlodipine</span>
-
-<span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
-
-Source: [Wales Online](https://news.google.com/rss/articles/CBMingFBVV95cUxOS2FoWVVWTW5iS3NrNGRBTmZqZWhZcEtzTlRkQnBYZW5OM3gzUjROa3VfRnY5TDVtcWdfMzZpc0J5OWExRkVzRUZ3U1FPc0gwT0Z6bklob1RSanEtU0Z0djlYc3BIZkMxX21rTjY5YlU1azl2R28xdjAyeVpTamMtTlNDeDJrLTdCeDBpSDdTQktPSWJJT0F6TThITnNWZ9IBowFBVV95cUxPTkt6c3phTmI0UEFuY0hXZ3RBRVVfSFpXUExvVTJhSU13bkNsMDNIUHFJc3lDTmZUUHdBNTUxbUY5d0xtREVaV1p3TU5rREhyWW9PbFNzWXhkNHIzQlhaYi1fYlh4aGRBeUNTaEdXZG9aeEpIT0dQam5NYnRXN0prd0ZySU5uN2N1ZWpGVEhEazZBd3QwVjFjbG5kb0NQUGgwaURZ?oc=5)
-
----
-
-### [Wirkung hält über Jahre an: Neues Medikament kann womöglich Bluthochdruck heilen](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTi03em54NlcxMmpaYlRkRXF3X1pCY2FwbG5mQWhrTDZjUzR1SldCMEQ3WDZOdnBvd1Y3QUk1ZlV1cEx0Rzd1UHdENWF1VllEVXJXSV9qbGR5eU9TUGI4QUVhMGtmamN3NVNsSmZiQVNKZmVaZjJNaVE4Y2hQcU9XZHVXTlJOclVfNGdibmpfeHpWd0E3SGNwaF9sUFg?oc=5)
-
-2026-11-09 <span class="news-indication-tag">Bluthochdruck</span>
-
-<span class="news-basis">Link: “Bluthochdruck” → original (approved) indication</span>
-
-Source: [n-tv.de](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTi03em54NlcxMmpaYlRkRXF3X1pCY2FwbG5mQWhrTDZjUzR1SldCMEQ3WDZOdnBvd1Y3QUk1ZlV1cEx0Rzd1UHdENWF1VllEVXJXSV9qbGR5eU9TUGI4QUVhMGtmamN3NVNsSmZiQVNKZmVaZjJNaVE4Y2hQcU9XZHVXTlJOclVfNGdibmpfeHpWd0E3SGNwaF9sUFg?oc=5)
-
----
-
-### [Kälteeinbruch: Herzrisiko steigt in den ersten 48 Stunden besonders stark](https://news.google.com/rss/articles/CBMivwFBVV95cUxQajVlekRuREF4NFBOcFgtRTBNVGxlRDlzSEVBLUZkLWF3MEo4b3RhM281bXlFak0wRVctS1V2cWMyb2N3bHBPckxKd0RNU1NGcmxGWWJKU3ZWcXNuaVdKejdNUW5pLUJ2S0hmX0g3d2NfTkEzT2wteDhKMWhxX0JCR3ByN3Nmc0hHVnhETjh6Wm5VOGtSSGIwRlI3OVhMc09ZVXdVRFN6VnpTV3Jlc3dEckN6QXZMVEs2MnZiM2xfTQ?oc=5)
-
-2026-11-09 <span class="news-indication-tag">Bluthochdruck</span>
-
-<span class="news-basis">Link: “Bluthochdruck” → original (approved) indication</span>
-
-Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMivwFBVV95cUxQajVlekRuREF4NFBOcFgtRTBNVGxlRDlzSEVBLUZkLWF3MEo4b3RhM281bXlFak0wRVctS1V2cWMyb2N3bHBPckxKd0RNU1NGcmxGWWJKU3ZWcXNuaVdKejdNUW5pLUJ2S0hmX0g3d2NfTkEzT2wteDhKMWhxX0JCR3ByN3Nmc0hHVnhETjh6Wm5VOGtSSGIwRlI3OVhMc09ZVXdVRFN6VnpTV3Jlc3dEckN6QXZMVEs2MnZiM2xfTQ?oc=5)
-
----
-
-### [New high blood pressure pill that ‘cures’ the condition could be available next year - The Sun](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWV9KVjFkczBreVNUQnktVmZwa0cwcUxpQlRFdTRPdHVZVkR4VTdwZ1NOV2luRXBibmlyeUp1clBxaGRPTmVqYzV5RlVzenN1LURIUGJ0WXdJTFVWX2pIQUtobldLUjEwaklIUGM4eXRSQ0ZvMElIbTRGdkF3MklFa19Vdzdra2h2?oc=5)
-
-2026-11-09 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWV9KVjFkczBreVNUQnktVmZwa0cwcUxpQlRFdTRPdHVZVkR4VTdwZ1NOV2luRXBibmlyeUp1clBxaGRPTmVqYzV5RlVzenN1LURIUGJ0WXdJTFVWX2pIQUtobldLUjEwaklIUGM4eXRSQ0ZvMElIbTRGdkF3MklFa19Vdzdra2h2?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Vandetanib. 10 predicted indications."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Vandetanib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Vandetanib?">
-<strong>Vandetanib</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Vandetanib</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Vandetanib with the latest h
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Kidney cancer AI detection tool tested by Cambridge experts](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMWjdMMUYzTHJXMmNhMlo3V2tRN3ZuSHFRTEE4Vnh5YW9KUjVWQlFjMnhjRFQ1RjFrc2FkWjFUbDl3b0lQUXRzdTdBMTB2a0RDVXJkRjhUa2ZpaUk?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMWjdMMUYzTHJXMmNhMlo3V2tRN3ZuSHFRTEE4Vnh5YW9KUjVWQlFjMnhjRFQ1RjFrc2FkWjFUbDl3b0lQUXRzdTdBMTB2a0RDVXJkRjhUa2ZpaUk?oc=5)
+
+---
 
 ### [RCUS: Casdatifan’s cross-line ccRCC program advances with OS data and Phase 3 trials](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYjZnWTEwa3JnVUlqWlhKOEtSTnlWbjQ0ZjIzcFlXckE4YS1Cd0d0bW80VjlaR2Q1Z2toNnFWRmt2SE5hVEtmOUVWZmg1bGctWG14UF9XQ1BzVFBaaE1hODRXM2xVQ1hsd0JjaE9wOUJOZk5DbHR1X1d2czVWRXBRbnpmcDNxN2djbi0tM1cxM1NBaGo0dExNb3VMUTJaZUpJUGN0RWZsVHVjc2VaTlFyUG1YanZjdHd1c1NzVGw5SVR3cmMwLVNsMl8zek1uNnMwc2UxdnhMbmt2NG55TEpQbEZ3TFN6T0t3VTVCZUZ2aVZiaGVVU1hpazln?oc=5)
 

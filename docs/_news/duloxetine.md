@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Duloxetine News
@@ -191,6 +191,16 @@ Source: [Medical Tribune](https://news.google.com/rss/articles/CBMikgFBVV95cUxPd
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMilwFBVV95cUxNN3V0Xy04eVM2WUZkTlREOE9QcVdzeUFJc0ZwekZxaVNvbWJQSGdWY19RVWNFaEZGbDhfeDlKOWxDbXBBa1ROb0ZlWHBRZmUyMlVRUU9Ma2FHV2dWcHBlaWtLVk1KSjltNEg3eEhYX3ZxR3B2UHJ1VTZTWGkteG9lQVhwaEVkM3llMjl5RUFEVWlnakIzN193?oc=5)
+
+---
+
+### [Diabetes: Man who lost dad and grandad to disease reverses prediabetic diagnosis](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xMVVvaENFZmZWd3dDSl9sOGpxR09EMFdid2ttbDhoRllXb0t1TjUwaWtST3FVWk1CSzBpYUxEd2FDUGtqTEMySkxHZmI4eEJGX2FGeGJ5dnVwOFk?oc=5)
+
+2026-12-01 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xMVVvaENFZmZWd3dDSl9sOGpxR09EMFdid2ttbDhoRllXb0t1TjUwaWtST3FVWk1CSzBpYUxEd2FDUGtqTEMySkxHZmI4eEJGX2FGeGJ5dnVwOFk?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [My-personaltrainer](https://news.google.com/rss/articles/CBMi3AFBVV95cU
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [SWI swissinfo.ch](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNGNKbWNxYzYyTU9DNmRpcEFFUXRQckFkekFHN0hwUHhGQnM1S05Qc3lYbElReDNVSnVwNUwzUFAwR1NhbzhNVzBtOTNLSmtGV1AybnlmeFA2UU9TUElWczNMMUV5V2JtR3Vpb3ZJN0lZU1FCSnMzcTlIandYcHkwcnZVaC0yeFlNQlRfdk9WMERLQ1VyZkl3TE9hS1VGNlhOSmFiRXhxalg1TEcwUGozNHRUWndjYXJHeDFxcVVSVXNMX3NicVBSdFBRYU51WEpTSl91SXR4WQ?oc=5)
-
----
-
-### [Congreso SEMI: El internista, un cortafuegos frente al cáncer, el VIH y los trastornos mentales en el paciente con diabetes - IM Médico](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbEZpUjJRR2VtazhkMHdxVjkxSXlzWmZncHF4OHE2SkN5QnRoajhPaDFQbm5OQ1VBZWExN3RyemdkZDJBeXZOSjJxZTc5Xy1WS0oxOF9pVmN3S004NEVGbjktLWFiZlM1c3FYR2xacmljal9KXzl2ell4TkgwYXpsQnNxSkJOem9mUWR3REVyWmgyZnROOTVlOVVQU3UwRkRRaTNrcXp0Q2ZrWTcxdzcxOFRDQkloUFMz0gGzAUFVX3lxTE9PWENjLV9KN2ItSXlHWUxMOGtJWWFWNEwzSEpBazJObkRZLWVvMlNIQ29FSHIzc0dTQzdLSFU0UWNCeURraFdJRG1mWFdFeEtkNERIdDR5b1B6MkczQnlZMUpKeXF6Q0hiS3hCaGItcjJSdXhqSUJQRTY0a1RoNE9tOS1JYXExM0dNRlBOMkhzT1VZbks4bjl0SUlBanptajM4Ym10Q3o0OEYwYW1yX3dPQTRz?oc=5)
-
-2026-11-27 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [IM Médico](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbEZpUjJRR2VtazhkMHdxVjkxSXlzWmZncHF4OHE2SkN5QnRoajhPaDFQbm5OQ1VBZWExN3RyemdkZDJBeXZOSjJxZTc5Xy1WS0oxOF9pVmN3S004NEVGbjktLWFiZlM1c3FYR2xacmljal9KXzl2ell4TkgwYXpsQnNxSkJOem9mUWR3REVyWmgyZnROOTVlOVVQU3UwRkRRaTNrcXp0Q2ZrWTcxdzcxOFRDQkloUFMz0gGzAUFVX3lxTE9PWENjLV9KN2ItSXlHWUxMOGtJWWFWNEwzSEpBazJObkRZLWVvMlNIQ29FSHIzc0dTQzdLSFU0UWNCeURraFdJRG1mWFdFeEtkNERIdDR5b1B6MkczQnlZMUpKeXF6Q0hiS3hCaGItcjJSdXhqSUJQRTY0a1RoNE9tOS1JYXExM0dNRlBOMkhzT1VZbks4bjl0SUlBanptajM4Ym10Q3o0OEYwYW1yX3dPQTRz?oc=5)
 
 ---
 

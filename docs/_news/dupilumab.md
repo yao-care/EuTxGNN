@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dupilumab. 9 predicted indications."
 permalink: /news/dupilumab/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Dupilumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Dupilumab?">
-<strong>Dupilumab</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Dupilumab</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,17 +41,7 @@ This page combines the AI-predicted indications for Dupilumab with the latest he
 <p><a href="{{ '/drugs/dupilumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
-
-### [Amanda Marshall Postpones Kitchener, Hamilton Shows Due to Bronchitis](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMDFraDlpV0RpTHRLS2pQd09XYnhiUGV4RzlETEZJZmxjX2hDTHFRUUZhUVpIM29PLUI1NER2Z3IwVGpFSlVHQ0pJSmJrQi1xYlJfQlBfYy1jUHpEa2VaY2pCU3VBbF8zcU0tQ0luMk5iQmpzbkxITGFlYmlvMmdfZzFXaXJhQ3BlUUxEVy1WN29BeTJmeEdzbnJDS202U1VQVXNV?oc=5)
-
-2026-12-02 <span class="news-indication-tag">bronchitis</span>
-
-<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
-
-Source: [Exclaim!](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMDFraDlpV0RpTHRLS2pQd09XYnhiUGV4RzlETEZJZmxjX2hDTHFRUUZhUVpIM29PLUI1NER2Z3IwVGpFSlVHQ0pJSmJrQi1xYlJfQlBfYy1jUHpEa2VaY2pCU3VBbF8zcU0tQ0luMk5iQmpzbkxITGFlYmlvMmdfZzFXaXJhQ3BlUUxEVy1WN29BeTJmeEdzbnJDS202U1VQVXNV?oc=5)
-
----
+## Related News (3)
 
 ### [Bronchitis Treatment Market Expected to Grow at a 7.4% CAGR Until 2030](https://news.google.com/rss/articles/CBMiogFBVV95cUxNME9JMmJRZjUwXzlkdzZkcHlaWnFRV2hEa2gyaHA0dTNoQUxzSUhMVktTNWhUTmJoVklRNmhvYW03LUdxUlhVV0lsWmJIY3pMTmhJMHY3bFJBX1hPYzJaUnVCZ3VqWU5WeElGckJkT0VEdGJRX0RfcXhsN1ZJb0tKbmc5MVVNX2ROQVNCVVZNZnYzb3A3NUhxN1RYN0pPSVRJWkE?oc=5)
 

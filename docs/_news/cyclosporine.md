@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Cyclosporine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>9 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,67 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (9)
+
+### [Nemours Surgeons Treat 11-Year-Old for Brain Aneurysm](https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1RXdW5qbDViWTlfWFV1M3k1bF9LSlNBMWdxOVpIODk1eXM5ZzUxVm9WdFc4anpRcVA1d0dlajBHVGtYVmJXN0tUQ0dlSmhtd2g1RHluXzN0ZV8yckZJV1J5RU1pNk16QU80bl95Y2NmTzhVRU1ENk1hUVFwMkdtaVd4d01lalYxVGVYekJrQVNhc2xIdFVOUHgtWW1pMjhh?oc=5)
+
+2026-12-04 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1RXdW5qbDViWTlfWFV1M3k1bF9LSlNBMWdxOVpIODk1eXM5ZzUxVm9WdFc4anpRcVA1d0dlajBHVGtYVmJXN0tUQ0dlSmhtd2g1RHluXzN0ZV8yckZJV1J5RU1pNk16QU80bl95Y2NmTzhVRU1ENk1hUVFwMkdtaVd4d01lalYxVGVYekJrQVNhc2xIdFVOUHgtWW1pMjhh?oc=5)
+
+---
+
+### [11-Year-Old Survives Brain Aneurysm at Nemours Hospital](https://news.google.com/rss/articles/CBMirAFBVV95cUxQX2dJaGtCUHZKRFRoTVpSUDN1cGdsUmdmMnRUREhKM3M4TFZTRVRyVnd5Z2t4LTFrRWZseE1TajZBX0FPQlNUUUJpeUxoUlBsY2RSTEpRUm54VURMbnR1SU1MZzIzekl1MzJ6Q2Y5OTd6STlidjNEX3FFZXBaenFQd29jaDJaaW1rUm9raGtqODZ4MUR1SGNUQmlGMUhKZkpZWVpvdElSZ2R3eV9Z?oc=5)
+
+2026-12-04 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMirAFBVV95cUxQX2dJaGtCUHZKRFRoTVpSUDN1cGdsUmdmMnRUREhKM3M4TFZTRVRyVnd5Z2t4LTFrRWZseE1TajZBX0FPQlNUUUJpeUxoUlBsY2RSTEpRUm54VURMbnR1SU1MZzIzekl1MzJ6Q2Y5OTd6STlidjNEX3FFZXBaenFQd29jaDJaaW1rUm9raGtqODZ4MUR1SGNUQmlGMUhKZkpZWVpvdElSZ2R3eV9Z?oc=5)
+
+---
+
+### [Blood Protein ASC Linked to Delayed Ischemia After Brain Aneurysm Rupture](https://news.google.com/rss/articles/CBMinwFBVV95cUxOREh1LTdULUlfOTcxTlBzUzl4V0czeFc0cFQ2RlhEVGpBX0xBSnVsZ2JVdW41S2FXU1lNQUpBSzRuN1BBcU5OS3MtSkQzbVVzNjRHQzI5aXZzTWhvX05EQmJDb3FjQWVfTE9DREtkS3QxaklKSHlldzNXYmtxR0FybmE4ams1TjlPaXo4dVBGR2ZDYjRVRjl2ZUZHbDdNLWc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxOREh1LTdULUlfOTcxTlBzUzl4V0czeFc0cFQ2RlhEVGpBX0xBSnVsZ2JVdW41S2FXU1lNQUpBSzRuN1BBcU5OS3MtSkQzbVVzNjRHQzI5aXZzTWhvX05EQmJDb3FjQWVfTE9DREtkS3QxaklKSHlldzNXYmtxR0FybmE4ams1TjlPaXo4dVBGR2ZDYjRVRjl2ZUZHbDdNLWc?oc=5)
+
+---
+
+### [Matt Damon recalls wife Luciana Barroso's 'scary' brain aneurysm](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUGN3bjBfYTZuSThtWmprZlZ4MWhsSUFtQXZiMTZ5S0I1MktaRkdUUTZaWk90TTRzaTl1aEtaNG1pSlNmZ0pYZVUxSHE0Ty1hQ2VNeUtYekJHSUF3Tjd1TkUxaXFrZGpMYmhSc2VSTjFDQTh0dl9DNnc0YkxqeGNsR1BQaw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUGN3bjBfYTZuSThtWmprZlZ4MWhsSUFtQXZiMTZ5S0I1MktaRkdUUTZaWk90TTRzaTl1aEtaNG1pSlNmZ0pYZVUxSHE0Ty1hQ2VNeUtYekJHSUF3Tjd1TkUxaXFrZGpMYmhSc2VSTjFDQTh0dl9DNnc0YkxqeGNsR1BQaw?oc=5)
+
+---
+
+### [Penélope Cruz opens up about brain aneurysm scare - Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43bkN2a3VheDc2dm9tRHo5R2ttOFBCNDNIMWlxU19qVEgwdF93NlhHQmpUQmgxQXQ2SFU5dDdLVHZUYjRYMWRJR1hheXVYNDVhN3I4SGR1cWNwZkZzWGs00gFcQVVfeXFMTnA1OHc1Q1BreGJ2VGtDMUY0UEFTaklQbFNkNXVDSUQ0TDA5T2wwaDV0T3V6UDZYeXE0eWJ3dzhJMDRydlZ0UmN1QlhmWWdVZC01UXhMOVplQzRuREM?oc=5)
+
+2026-12-02 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43bkN2a3VheDc2dm9tRHo5R2ttOFBCNDNIMWlxU19qVEgwdF93NlhHQmpUQmgxQXQ2SFU5dDdLVHZUYjRYMWRJR1hheXVYNDVhN3I4SGR1cWNwZkZzWGs00gFcQVVfeXFMTnA1OHc1Q1BreGJ2VGtDMUY0UEFTaklQbFNkNXVDSUQ0TDA5T2wwaDV0T3V6UDZYeXE0eWJ3dzhJMDRydlZ0UmN1QlhmWWdVZC01UXhMOVplQzRuREM?oc=5) · [Modern Ghana](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wNTh3NUNQa3hidlRrQzFGNFBBU2pJUGxTZDV1Q0lENEwwOU9sMGg1dE91elA2WHlxNHlid3c4STA0cnZWdFJjdUJYZllnVWQtNVF4TDlaZUM0bkRD0gFcQVVfeXFMTnA1OHc1Q1BreGJ2VGtDMUY0UEFTaklQbFNkNXVDSUQ0TDA5T2wwaDV0T3V6UDZYeXE0eWJ3dzhJMDRydlZ0UmN1QlhmWWdVZC01UXhMOVplQzRuREM?oc=5)
+
+---
+
+### [Penélope Cruz opens up about brain aneurysm scare - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tSmRNM3M2QjZHbzNlcnhWQnFSZGh5RmEzVHRHdHBaT0tuS1JaeDQ0SlhLQlJYa0tFTVBPRmNBSWpkRlVkV2dBZjJwMnM?oc=5)
+
+2026-12-02 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tSmRNM3M2QjZHbzNlcnhWQnFSZGh5RmEzVHRHdHBaT0tuS1JaeDQ0SlhLQlJYa0tFTVBPRmNBSWpkRlVkV2dBZjJwMnM?oc=5)
+
+---
 
 ### [Case report details infectious cerebral aneurysm found two days after normal MRI](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNby1fbkI5a0hFbVcyTGdpd1FiYzVTakpLSXlINjZiZlNIcGhiRm02VEJLcEY2Q3BBTkQ2QjRNTjVqMVlYU0JMa0hkMWNDM19wLVAyOWJDRlJ5Nk9YRzVLZ0JTRGRsaGNVaU9fUzU3ZVlnSVF2SmVPUEd4X19RcmFETGpQdE9fS0Nlb2l0aHBiRy1UYjVUazV4aW1FbGRhNW13bHdPN0djVEU?oc=5)
 

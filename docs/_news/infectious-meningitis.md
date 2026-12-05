@@ -3,9 +3,9 @@ layout: default
 title: "meningitis (infectious meningitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about meningitis (infectious meningitis). 5 articles, 1 related drugs."
+description: "Health news about meningitis (infectious meningitis). 6 articles, 1 related drugs."
 permalink: /news/infectious-meningitis/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # meningitis (infectious meningitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about meningitis (infectious meningitis)?">
-<strong>meningitis (infectious meningitis)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>meningitis (infectious meningitis)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “meningitis” and list
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [Sanidad detecta dos brotes leves de meningitis vírica en Tenerife que afectan a nueve menores](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM0dPWkltak1qNWFQM0t4Sy05ckdrQ1ZleHFIRVdTdHNCRElqUjJlNkdLMU15dHg5NTN5UjdrdXRUUHNHVW1iWFZtLUtiX1lqNHgtQ2ptSEgyeEk5ZWl4b25QdjUxXzU0bWVSakx3N3dWX21tN21RaU1Ub2pJVExMbVY1TktFd2I5OURqU1c3SkxWMmVCS0JNZzU1TjRkZG11NVN3MXUyMUFLcWVQRWJtNkJSaFp3bjRTTU9FLVdudWNyN1ZoRUJYd2xKZU9aME0tMllMb001OWRiZw?oc=5)
 
 2026-12-04
 
 Source: [ConSalud](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM0dPWkltak1qNWFQM0t4Sy05ckdrQ1ZleHFIRVdTdHNCRElqUjJlNkdLMU15dHg5NTN5UjdrdXRUUHNHVW1iWFZtLUtiX1lqNHgtQ2ptSEgyeEk5ZWl4b25QdjUxXzU0bWVSakx3N3dWX21tN21RaU1Ub2pJVExMbVY1TktFd2I5OURqU1c3SkxWMmVCS0JNZzU1TjRkZG11NVN3MXUyMUFLcWVQRWJtNkJSaFp3bjRTTU9FLVdudWNyN1ZoRUJYd2xKZU9aME0tMllMb001OWRiZw?oc=5)
+
+---
+
+### [Brote de meningitis por S. suis serotipo 2 en lechones de transición - Artículos](https://news.google.com/rss/articles/CBMiswFBVV95cUxPUW94VGQ5MUVJdVkxZXlCaEx5Ti1sVUxBeV9JY0wwTWJWMGFOWVdtbG95MnljbENVWDEtRE1GVlZ5QjdRNTBacS1yVS1pZjR1VHEycGhDcmlvTDFGdEdXUVVwTUdiY1RHTm13M0tIUGtfQ2JvSGpXbnFWeEtwZTVqLU9WNjR4c1NjSmxKa3Yta1czQXB5ZDdnbnNLSjZLRF96UkRmS0g1N2YxbHpkcmJURlF2Yw?oc=5)
+
+2026-12-04
+
+Source: [3tres3.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxPUW94VGQ5MUVJdVkxZXlCaEx5Ti1sVUxBeV9JY0wwTWJWMGFOWVdtbG95MnljbENVWDEtRE1GVlZ5QjdRNTBacS1yVS1pZjR1VHEycGhDcmlvTDFGdEdXUVVwTUdiY1RHTm13M0tIUGtfQ2JvSGpXbnFWeEtwZTVqLU9WNjR4c1NjSmxKa3Yta1czQXB5ZDdnbnNLSjZLRF96UkRmS0g1N2YxbHpkcmJURlF2Yw?oc=5)
 
 ---
 

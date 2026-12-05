@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Lusutrombopag. 9 predicted indications."
 permalink: /news/lusutrombopag/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Lusutrombopag News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Lusutrombopag?">
-<strong>Lusutrombopag</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Lusutrombopag</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Lusutrombopag with the lates
 <p><a href="{{ '/drugs/lusutrombopag/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [Hailsham man living with motor neurone disease has voice recreated with AI](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNUZwZmJGOVRzeEhrV2d2QzR4NGEtVjVxVnJ6WDNJaFZ4TkhwR2I1UGdGcnNINU91QTVpNl9aZUNiUlQzLVJmX1MxemFPSjJpZnptUTRVRHBtZV9EX2d4LU1OX3hMWDNYYmJFRS1xck91emJ4ZWpEQmpOUnBiOFNyY3pwQUN1Z1BUTTZic1FxQkpMbVViSEtyaWZBdFl4cVJiSFFocUpBWGFUVUg0SGh2eHcwSlZaOG5CS1I2LUh0YWpoT3pM?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Lusutrombopag with the lates
 <span class="news-basis">Link: “motor neurone disease” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
 
 Source: [SussexWorld](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNUZwZmJGOVRzeEhrV2d2QzR4NGEtVjVxVnJ6WDNJaFZ4TkhwR2I1UGdGcnNINU91QTVpNl9aZUNiUlQzLVJmX1MxemFPSjJpZnptUTRVRHBtZV9EX2d4LU1OX3hMWDNYYmJFRS1xck91emJ4ZWpEQmpOUnBiOFNyY3pwQUN1Z1BUTTZic1FxQkpMbVViSEtyaWZBdFl4cVJiSFFocUpBWGFUVUg0SGh2eHcwSlZaOG5CS1I2LUh0YWpoT3pM?oc=5)
+
+---
+
+### [Sustained Remission vs. Continuous Control for Immune Thrombocytopenia (ITP) - Everyday Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdTlCUkFSQUlVU2ZPcDg4dDR6SHd5b0JVQ3ZhX0dZQ05tYWJaRUxXSFMwYXZad0pCZFNRNEZaZ2Q0ajA1ZmtDd3l0VVkySHNUeTk3SW56YWZGWXZUVnB5QzdSeEZNQmY4Zk9lTVlqaTNRU1lJUkpVN1d5eHZxQXJsMzNiOUtmekxaSmZFdTAwdFZCemdLRXh5YVhpUQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">thrombocytopenia</span>
+
+<span class="news-basis">Link: “thrombocytopenia” → original (approved) indication</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdTlCUkFSQUlVU2ZPcDg4dDR6SHd5b0JVQ3ZhX0dZQ05tYWJaRUxXSFMwYXZad0pCZFNRNEZaZ2Q0ajA1ZmtDd3l0VVkySHNUeTk3SW56YWZGWXZUVnB5QzdSeEZNQmY4Zk9lTVlqaTNRU1lJUkpVN1d5eHZxQXJsMzNiOUtmekxaSmZFdTAwdFZCemdLRXh5YVhpUQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Etanercept. 3 predicted indications."
 permalink: /news/etanercept/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Etanercept News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Etanercept?">
-<strong>Etanercept</strong> currently has <strong>13 news articles</strong>, with 3 predicted indications.
+<strong>Etanercept</strong> currently has <strong>14 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Etanercept with the latest h
 <p><a href="{{ '/drugs/etanercept/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [La artritis reumatoide se dispara en mayores de 60: los nuevos casos casi se triplican en tres décadas - El Correo Gallego](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMWhjaFhFNE5zQnJteVR5djg0VDZGRDludVJvWlFLMzhsWXdXU1VUR2ZrTlRLRllldWhmVU1DbWNWNTZ6dnoxOUVnd0hUa2swRXN4RDd4bjZfdHNlYWw0V0tULVNzb3VGMklMekExVVFmcVRiUDVaTU9HVllBTldXbDFtdm9UNFJ4R3RrUjV1N1VvYzlHRTlSeWNlT0ttUUNTZXpBLTN1ancyd3pUdHdUYlVob1dqRkMtajFsc19Ncmwxb3fSAcgBQVVfeXFMTWo0VFpFeG10aURvSTRGemcweEt3a2VpaFY5Um9MOHdUMTBJSEFOOUJjYmVkVGVUZTFWMG9mZHQ2OXNuVzUtSm1NZGVvc1ZmTS1wUk85SGZsek43SVhmYThaclRnLVh5V1BUdWh3Uldwdl9sUXhLb0prLWx4V25SQTk1WWU4eUxNUlphN1QwZ0ZuODU1TEVjcm1lOU5oMHNiV2pmbkhDMjBhalNsNGpobFRpLTN0ZVVrZlhnZndKRTdfLWFnZ2dCNnc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">artritis</span>
+
+<span class="news-basis">Link: “artritis” → original (approved) indication</span>
+
+Source: [El Correo Gallego](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMWhjaFhFNE5zQnJteVR5djg0VDZGRDludVJvWlFLMzhsWXdXU1VUR2ZrTlRLRllldWhmVU1DbWNWNTZ6dnoxOUVnd0hUa2swRXN4RDd4bjZfdHNlYWw0V0tULVNzb3VGMklMekExVVFmcVRiUDVaTU9HVllBTldXbDFtdm9UNFJ4R3RrUjV1N1VvYzlHRTlSeWNlT0ttUUNTZXpBLTN1ancyd3pUdHdUYlVob1dqRkMtajFsc19Ncmwxb3fSAcgBQVVfeXFMTWo0VFpFeG10aURvSTRGemcweEt3a2VpaFY5Um9MOHdUMTBJSEFOOUJjYmVkVGVUZTFWMG9mZHQ2OXNuVzUtSm1NZGVvc1ZmTS1wUk85SGZsek43SVhmYThaclRnLVh5V1BUdWh3Uldwdl9sUXhLb0prLWx4V25SQTk1WWU4eUxNUlphN1QwZ0ZuODU1TEVjcm1lOU5oMHNiV2pmbkhDMjBhalNsNGpobFRpLTN0ZVVrZlhnZndKRTdfLWFnZ2dCNnc?oc=5)
+
+---
 
 ### [Guselkumab demuestra mejoras en el dolor y la inflamación axial en pacientes con artritis psoriásica](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNnJEVHlfZDMyY3JlTnVrS0RqYm9fUm00OFVrc0I4WnI1ZkNWMlM0Wm9xUVBnMVFZWVJHVUJtYk1KVzZLUEVQNWd2S3gxUWpkR2NHWUZxS3FnZWdkdGxBQUlmeDFJckEtNFZJdzZ2UkR0Nk91bXl1VW9JQ3plclRmdzk0bDRqY0pacFJsc2FIMVQtSlRoX0J6NmNTcUc2RGcyZDFSdDhsNk9CTWhVQ3VkeXEtWERfRW9mTmZHTmVJQUhETW1aQi1vUw?oc=5)
 

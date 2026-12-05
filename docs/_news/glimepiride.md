@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Glimepiride. 9 predicted indications."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Glimepiride News
@@ -170,6 +170,16 @@ Source: [Medical Tribune](https://news.google.com/rss/articles/CBMikgFBVV95cUxPd
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMilwFBVV95cUxNN3V0Xy04eVM2WUZkTlREOE9QcVdzeUFJc0ZwekZxaVNvbWJQSGdWY19RVWNFaEZGbDhfeDlKOWxDbXBBa1ROb0ZlWHBRZmUyMlVRUU9Ma2FHV2dWcHBlaWtLVk1KSjltNEg3eEhYX3ZxR3B2UHJ1VTZTWGkteG9lQVhwaEVkM3llMjl5RUFEVWlnakIzN193?oc=5)
+
+---
+
+### [Diabetes: Man who lost dad and grandad to disease reverses prediabetic diagnosis](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xMVVvaENFZmZWd3dDSl9sOGpxR09EMFdid2ttbDhoRllXb0t1TjUwaWtST3FVWk1CSzBpYUxEd2FDUGtqTEMySkxHZmI4eEJGX2FGeGJ5dnVwOFk?oc=5)
+
+2026-12-01 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xMVVvaENFZmZWd3dDSl9sOGpxR09EMFdid2ttbDhoRllXb0t1TjUwaWtST3FVWk1CSzBpYUxEd2FDUGtqTEMySkxHZmI4eEJGX2FGeGJ5dnVwOFk?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMijgFB
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMipAFBVV95cUxORUtkdXRNTDhsanB1Wm11YWU4N09RdzVNVjdoMVBwd2NTa3dZU3BYakNSeFM2YVprd1NQMGszQ0tDcy1ZVlpvWFBBR0NaLVduY0VudGFvTEdkLUhRMGZlSzBhQXhMUERIMmhPOUVsbmczTVlfWFFiRmJ6Y1prMlVycmlqY2ZpUUg3Um1TaDZZbWdOZjN3QzJCLXpBUkRNTzFKcmZSQQ?oc=5)
-
----
-
-### [Autolärm schadet Herz und Kreislauf, zeigt Studie der Uni Mainz](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTWp2NFJ1bGhFQlZIOF9ybkF6eFJIbHlfNDZURDRNc1NTam8xSTNiQWExaUt3bjJvUUZHY2ZQaHN6N2tmWld1YXBENEpKVXF1ZEV0RndDMzRpeFB5Wlh1N2hhVjJNQ184TVBqVWZDLVVja2h2U3dzb09qWUhaZnp5X1pHd2loMTQxVXdOLWpuaHVCcHRwREVZZm40UDZXS3BjVE1ZNGt1V3ZkZ1JXa0F0b0dYb0NZb24xWWxfYXR3Y0NqdE5rN19scmxHN29iS2RSR1UxcXlsVQ?oc=5)
-
-2026-11-25 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [FAZ](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTWp2NFJ1bGhFQlZIOF9ybkF6eFJIbHlfNDZURDRNc1NTam8xSTNiQWExaUt3bjJvUUZHY2ZQaHN6N2tmWld1YXBENEpKVXF1ZEV0RndDMzRpeFB5Wlh1N2hhVjJNQ184TVBqVWZDLVVja2h2U3dzb09qWUhaZnp5X1pHd2loMTQxVXdOLWpuaHVCcHRwREVZZm40UDZXS3BjVE1ZNGt1V3ZkZ1JXa0F0b0dYb0NZb24xWWxfYXR3Y0NqdE5rN19scmxHN29iS2RSR1UxcXlsVQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Metformin. 5 predicted indications."
 permalink: /news/metformin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Metformin News
@@ -176,6 +176,16 @@ Source: [Medical Tribune](https://news.google.com/rss/articles/CBMikgFBVV95cUxPd
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMilwFBVV95cUxNN3V0Xy04eVM2WUZkTlREOE9QcVdzeUFJc0ZwekZxaVNvbWJQSGdWY19RVWNFaEZGbDhfeDlKOWxDbXBBa1ROb0ZlWHBRZmUyMlVRUU9Ma2FHV2dWcHBlaWtLVk1KSjltNEg3eEhYX3ZxR3B2UHJ1VTZTWGkteG9lQVhwaEVkM3llMjl5RUFEVWlnakIzN193?oc=5)
+
+---
+
+### [Diabetes: Man who lost dad and grandad to disease reverses prediabetic diagnosis](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xMVVvaENFZmZWd3dDSl9sOGpxR09EMFdid2ttbDhoRllXb0t1TjUwaWtST3FVWk1CSzBpYUxEd2FDUGtqTEMySkxHZmI4eEJGX2FGeGJ5dnVwOFk?oc=5)
+
+2026-12-01 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xMVVvaENFZmZWd3dDSl9sOGpxR09EMFdid2ttbDhoRllXb0t1TjUwaWtST3FVWk1CSzBpYUxEd2FDUGtqTEMySkxHZmI4eEJGX2FGeGJ5dnVwOFk?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUmF6eH
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZEtxQ0lCNHFRMmdwUEx5cnFGQWI4M1hYZHdxRlZIQU1ISmJlck11dXBPQ0pBVG9kcTFWWWk5VVFOd0tSQkZMT1BVWXBCdmNtZzExemxkWHhLd2NLNkZzZlIxRW12MFFBanBUM2toYXZyN0c0eG5BWEY3VlNMWjJBVjdvVUk1RzV4QzhpQlln?oc=5)
-
----
-
-### [Diabetes und Luftverschmutzung: Wie Feinstaub den Stoffwechsel beeinflusst - Biermann Medizin](https://news.google.com/rss/articles/CBMipAFBVV95cUxORUtkdXRNTDhsanB1Wm11YWU4N09RdzVNVjdoMVBwd2NTa3dZU3BYakNSeFM2YVprd1NQMGszQ0tDcy1ZVlpvWFBBR0NaLVduY0VudGFvTEdkLUhRMGZlSzBhQXhMUERIMmhPOUVsbmczTVlfWFFiRmJ6Y1prMlVycmlqY2ZpUUg3Um1TaDZZbWdOZjN3QzJCLXpBUkRNTzFKcmZSQQ?oc=5)
-
-2026-11-25 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMipAFBVV95cUxORUtkdXRNTDhsanB1Wm11YWU4N09RdzVNVjdoMVBwd2NTa3dZU3BYakNSeFM2YVprd1NQMGszQ0tDcy1ZVlpvWFBBR0NaLVduY0VudGFvTEdkLUhRMGZlSzBhQXhMUERIMmhPOUVsbmczTVlfWFFiRmJ6Y1prMlVycmlqY2ZpUUg3Um1TaDZZbWdOZjN3QzJCLXpBUkRNTzFKcmZSQQ?oc=5)
 
 ---
 

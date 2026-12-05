@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pretomanid. 5 predicted indications."
 permalink: /news/pretomanid/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Pretomanid News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Pretomanid?">
-<strong>Pretomanid</strong> currently has <strong>2 news articles</strong>, with 5 predicted indications.
+<strong>Pretomanid</strong> currently has <strong>3 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Pretomanid with the latest h
 <p><a href="{{ '/drugs/pretomanid/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [How Targeted Medical Nanobots and Nanoparticles Could Clear Blocked Arteries Without Open Surgery](https://news.google.com/rss/articles/CBMijwFBVV95cUxOdHY5VFFCMEZjcEhLYlVCaTdHTUI0WFo2Q3NwZ2w0enRwdnBWU3otaHd6WTdPczRYaG12QVZ2LU1aTzByTjY4c0RvVGtoTHdDOWxsM2dSS3plX000X2tnQjNPbFhhbGcyZDJiall0eWZLbjg3Z0xLckNqS1FBbHdnYmtlU2xZbTJYcWRtcFotYw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">blocked arteries</span>
+
+<span class="news-basis">Link: “blocked arteries” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Engineerine](https://news.google.com/rss/articles/CBMijwFBVV95cUxOdHY5VFFCMEZjcEhLYlVCaTdHTUI0WFo2Q3NwZ2w0enRwdnBWU3otaHd6WTdPczRYaG12QVZ2LU1aTzByTjY4c0RvVGtoTHdDOWxsM2dSS3plX000X2tnQjNPbFhhbGcyZDJiall0eWZLbjg3Z0xLckNqS1FBbHdnYmtlU2xZbTJYcWRtcFotYw?oc=5)
+
+---
 
 ### [Safety and efficacy of amphotericin B cholesteryl sulfate complex in Chinese patients with invasive candidiasis and invasive aspergillosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cilastatin. 9 predicted indications."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Cilastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Cilastatin?">
-<strong>Cilastatin</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
+<strong>Cilastatin</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Drivers of the Chronic Rhinosinusitis With Nasal Polyps Market:](https://news.google.com/rss/articles/CBMinwFBVV95cUxOREEwV1d0dURpVzZ6SFE0Y3ZmaFJmNHZwR2RVZXluR2czWFd0RjRRU0pVc2hJT21mZ2dXYlBqRDUyOEItazc3dGttTXo4NnQyakRubXVTVHFrX0V1TlZHTjFyQ1Fvc3F4NDRpWFRpR3VLX1JNWFQxWlJEY01iREhIVVYyZlFySTc0R3hCcjNNT2ZwWE52enJac3hoWDFBTXM?oc=5)
 
@@ -50,16 +50,6 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOREEwV1d0dURpVzZ6SFE0Y3ZmaFJmNHZwR2RVZXluR2czWFd0RjRRU0pVc2hJT21mZ2dXYlBqRDUyOEItazc3dGttTXo4NnQyakRubXVTVHFrX0V1TlZHTjFyQ1Fvc3F4NDRpWFRpR3VLX1JNWFQxWlJEY01iREhIVVYyZlFySTc0R3hCcjNNT2ZwWE52enJac3hoWDFBTXM?oc=5)
-
----
-
-### [Amanda Marshall Postpones Kitchener, Hamilton Shows Due to Bronchitis](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMDFraDlpV0RpTHRLS2pQd09XYnhiUGV4RzlETEZJZmxjX2hDTHFRUUZhUVpIM29PLUI1NER2Z3IwVGpFSlVHQ0pJSmJrQi1xYlJfQlBfYy1jUHpEa2VaY2pCU3VBbF8zcU0tQ0luMk5iQmpzbkxITGFlYmlvMmdfZzFXaXJhQ3BlUUxEVy1WN29BeTJmeEdzbnJDS202U1VQVXNV?oc=5)
-
-2026-12-02 <span class="news-indication-tag">bronchitis</span>
-
-<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
-
-Source: [Exclaim!](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMDFraDlpV0RpTHRLS2pQd09XYnhiUGV4RzlETEZJZmxjX2hDTHFRUUZhUVpIM29PLUI1NER2Z3IwVGpFSlVHQ0pJSmJrQi1xYlJfQlBfYy1jUHpEa2VaY2pCU3VBbF8zcU0tQ0luMk5iQmpzbkxITGFlYmlvMmdfZzFXaXJhQ3BlUUxEVy1WN29BeTJmeEdzbnJDS202U1VQVXNV?oc=5)
 
 ---
 

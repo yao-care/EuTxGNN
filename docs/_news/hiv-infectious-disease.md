@@ -3,9 +3,9 @@ layout: default
 title: "AIDS (hiv infectious disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about AIDS (hiv infectious disease). 18 articles, 27 related drugs."
+description: "Health news about AIDS (hiv infectious disease). 21 articles, 27 related drugs."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # AIDS (hiv infectious disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about AIDS (hiv infectious disease)?">
-<strong>AIDS (hiv infectious disease)</strong> currently has <strong>18 news articles</strong> and 27 related drugs.
+<strong>AIDS (hiv infectious disease)</strong> currently has <strong>21 news articles</strong> and 27 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -60,7 +60,15 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (18)
+## Related News (21)
+
+### [Honduras: HIV: Medizinische Versorgung verbessern, Diskriminierung bekämpfen - Nachrichtenpool Lateinamerika](https://news.google.com/rss/articles/CBMirwFBVV95cUxOS1Rub0NjQVMySXpKWWtWWl9WZE55QUxOaGZMVVBkQ3hOZVdhc1lFbzJSY0U5dHNKanZCd1htUW1UNHp4YzFSaWdGeTljWXRCTktwX1hUMUgyX0xLUE9xdW1nZUR4Y0tsWEVUdTVMUDN2dGkwSzBZQzFTbGlIY2dkODhMWXdLTl9yTVNod20xcXkxWmd1WXhrOE9RVkRBTV92Y2thQ0JfWHJ1eUVZVV9n?oc=5)
+
+2026-12-04
+
+Source: [Nachrichtenpool Lateinamerika](https://news.google.com/rss/articles/CBMirwFBVV95cUxOS1Rub0NjQVMySXpKWWtWWl9WZE55QUxOaGZMVVBkQ3hOZVdhc1lFbzJSY0U5dHNKanZCd1htUW1UNHp4YzFSaWdGeTljWXRCTktwX1hUMUgyX0xLUE9xdW1nZUR4Y0tsWEVUdTVMUDN2dGkwSzBZQzFTbGlIY2dkODhMWXdLTl9yTVNod20xcXkxWmd1WXhrOE9RVkRBTV92Y2thQ0JfWHJ1eUVZVV9n?oc=5)
+
+---
 
 ### [Schutz vor sexuell übertragbaren Krankheiten: neue anonyme Warn-App](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdV9yaXRfaUJPZFF1b3YzZTlfMmtaZmdBSXU5XzdJb3lYUjRsRlJNR3l6STJ5MUNmeWxJYjBoanhMNUNjY2FHLWJ6X01Wc05oc1JiODhiX3VzZFg3cmpnQ0tjMExHd2p6RWlYZGFVT21NOUlnWGxucUY5YkNzWGlsRE90SFlxb0Z1azdMQ25fTXlETUlYUjRuM2hvNy1pU2l2LW4w?oc=5)
 
@@ -182,11 +190,27 @@ Source: [RomaToday](https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUNjWVR
 
 ---
 
+### [Autor Axel Schock im Talk über sein Buch "AIDS. Chronik einer Pandemie"](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2Y1ZGNW4zY1lkdm1XXzl3S2lIMy0xZUtfbjNIMERQM2FBalpNSTNpbEljYVdBVDE2bnBwbjExMjF2RWJOTHRiWjJkMWc1VExxLS1MU2gzZVNoNjBRWHllMlJLajJ0ejJGOXI4UGRMUDllb2tod3lfYQ?oc=5)
+
+2026-11-30
+
+Source: [NDR.de](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2Y1ZGNW4zY1lkdm1XXzl3S2lIMy0xZUtfbjNIMERQM2FBalpNSTNpbEljYVdBVDE2bnBwbjExMjF2RWJOTHRiWjJkMWc1VExxLS1MU2gzZVNoNjBRWHllMlJLajJ0ejJGOXI4UGRMUDllb2tod3lfYQ?oc=5)
+
+---
+
 ### [HIV in Europa: Fast jede zweite Diagnose erfolgt zu spät](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmstMExkeDcwZUU5aktzS1gwSHhqSEN3NW1LX00zZlN5eFYxclNTZjRuX0pJcnBDX3Q3SEZnSUx4ZzA2aG1ZQk5GeEhocDloX0I3V0RJMWNwMGRPcmgycGlnVGpmb21pWExqU0R2VnVPcXlwV3pjclRhVXJqV2h5Q1lFSEdHOUEwRHFXdVo4Nk5tTnhiR0RJUFZxR1RuMWhUdkpXdlNrcw?oc=5)
 
 2026-11-30
 
 Source: [WEB.DE](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmstMExkeDcwZUU5aktzS1gwSHhqSEN3NW1LX00zZlN5eFYxclNTZjRuX0pJcnBDX3Q3SEZnSUx4ZzA2aG1ZQk5GeEhocDloX0I3V0RJMWNwMGRPcmgycGlnVGpmb21pWExqU0R2VnVPcXlwV3pjclRhVXJqV2h5Q1lFSEdHOUEwRHFXdVo4Nk5tTnhiR0RJUFZxR1RuMWhUdkpXdlNrcw?oc=5)
+
+---
+
+### [Welt-Aids-Tag am 1. Dezember: Diese Aktionen sind in Karlsruhe geplant](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNDdLRTFfQlNMcWFKMXFGSXlydTQ0S0xpRUhjQlU1S085Z3pkRzBMZlZ4bEJwWEhrUW5aQzZtNkliSHpXWkRiT2ZxbVY1U2VPR3lObjdEbjVTUXI1R214QTE4U3RfNXJMZk12OEFaTDJjekhJWUhIQkVkdzBXTGU0VldUMkt4TWVLdmZHci15TDROWlBPa1VLdjk5YWYyU3d0RHdVNmNic0VTWURRZ1RveXhTaGd5UHo2ck9ldndsU1UwbzhCLW4yM1hXQlkyaXVRMEp2RHhzM2l3UG5JOFE?oc=5)
+
+2026-11-30
+
+Source: [ka-news](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNDdLRTFfQlNMcWFKMXFGSXlydTQ0S0xpRUhjQlU1S085Z3pkRzBMZlZ4bEJwWEhrUW5aQzZtNkliSHpXWkRiT2ZxbVY1U2VPR3lObjdEbjVTUXI1R214QTE4U3RfNXJMZk12OEFaTDJjekhJWUhIQkVkdzBXTGU0VldUMkt4TWVLdmZHci15TDROWlBPa1VLdjk5YWYyU3d0RHdVNmNic0VTWURRZ1RveXhTaGd5UHo2ck9ldndsU1UwbzhCLW4yM1hXQlkyaXVRMEp2RHhzM2l3UG5JOFE?oc=5)
 
 ---
 

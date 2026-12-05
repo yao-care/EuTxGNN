@@ -3,9 +3,9 @@ layout: default
 title: "bronchitis News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about bronchitis. 2 articles, 12 related drugs."
+description: "Health news about bronchitis. 1 articles, 12 related drugs."
 permalink: /news/bronchitis/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # bronchitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about bronchitis?">
-<strong>bronchitis</strong> currently has <strong>2 news articles</strong> and 12 related drugs.
+<strong>bronchitis</strong> currently has <strong>1 news articles</strong> and 12 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,15 +39,7 @@ This page brings together the latest health news about “bronchitis” and list
 </ul>
 </div>
 
-## Related News (2)
-
-### [Amanda Marshall Postpones Kitchener, Hamilton Shows Due to Bronchitis](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMDFraDlpV0RpTHRLS2pQd09XYnhiUGV4RzlETEZJZmxjX2hDTHFRUUZhUVpIM29PLUI1NER2Z3IwVGpFSlVHQ0pJSmJrQi1xYlJfQlBfYy1jUHpEa2VaY2pCU3VBbF8zcU0tQ0luMk5iQmpzbkxITGFlYmlvMmdfZzFXaXJhQ3BlUUxEVy1WN29BeTJmeEdzbnJDS202U1VQVXNV?oc=5)
-
-2026-12-02
-
-Source: [Exclaim!](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMDFraDlpV0RpTHRLS2pQd09XYnhiUGV4RzlETEZJZmxjX2hDTHFRUUZhUVpIM29PLUI1NER2Z3IwVGpFSlVHQ0pJSmJrQi1xYlJfQlBfYy1jUHpEa2VaY2pCU3VBbF8zcU0tQ0luMk5iQmpzbkxITGFlYmlvMmdfZzFXaXJhQ3BlUUxEVy1WN29BeTJmeEdzbnJDS202U1VQVXNV?oc=5)
-
----
+## Related News (1)
 
 ### [Bronchitis Treatment Market Expected to Grow at a 7.4% CAGR Until 2030](https://news.google.com/rss/articles/CBMiogFBVV95cUxNME9JMmJRZjUwXzlkdzZkcHlaWnFRV2hEa2gyaHA0dTNoQUxzSUhMVktTNWhUTmJoVklRNmhvYW03LUdxUlhVV0lsWmJIY3pMTmhJMHY3bFJBX1hPYzJaUnVCZ3VqWU5WeElGckJkT0VEdGJRX0RfcXhsN1ZJb0tKbmc5MVVNX2ROQVNCVVZNZnYzb3A3NUhxN1RYN0pPSVRJWkE?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Granisetron. 10 predicted indications."
 permalink: /news/granisetron/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Granisetron News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Granisetron with the latest 
 
 ## Related News (5)
 
+### [Neuraxial Anesthesia for Vaginal Hysterectomy in a Patient With Angioedema of Uncertain Mechanism: A Case Report](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd25EOU9hU2FnU1E1Z0dWMV95R2daSWg0MGQteDhhZHJEY3FRdy1lRDRzcloyZzV1MGVXX0RlcHRTZzBNdkRHYVNjYVVvVERLY3F5NWRyR3Z3LWhfeE1XMDBhVTdTWS1QTDM5RS1FOGJGM0NHY3h1MDRrN1NLOTkzLXRmMEZlQlZ4cFJoVm1BelVmeDhaSl9xNkM4RFIwNzdGdlFTZGhLZGxyUmUzNlFfaXU2ODAxSThzZVR1eEc0RmFKQVNnNm1UNUVnNHRCNlJrUHNBT0V3RFlrZWZLNG04dFNVUWo?oc=5)
+
+2026-12-03 <span class="news-indication-tag">angioedema</span>
+
+<span class="news-basis">Link: “angioedema” → predicted indication “angioedema” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd25EOU9hU2FnU1E1Z0dWMV95R2daSWg0MGQteDhhZHJEY3FRdy1lRDRzcloyZzV1MGVXX0RlcHRTZzBNdkRHYVNjYVVvVERLY3F5NWRyR3Z3LWhfeE1XMDBhVTdTWS1QTDM5RS1FOGJGM0NHY3h1MDRrN1NLOTkzLXRmMEZlQlZ4cFJoVm1BelVmeDhaSl9xNkM4RFIwNzdGdlFTZGhLZGxyUmUzNlFfaXU2ODAxSThzZVR1eEc0RmFKQVNnNm1UNUVnNHRCNlJrUHNBT0V3RFlrZWZLNG04dFNVUWo?oc=5)
+
+---
+
 ### [Neuraxial Anesthesia for Vaginal Hysterectomy in a Patient With Angioedema of Uncertain Mechanism: A Case Report](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQNlpCdlFxdFFWZnc4WlN5NHFxM0dTZmtKY0VGbFRYNTJMUmNpYS1nWFFPdllPYTNyLWRTcVFWNV9CM3J1ZXY3NjJKSUM1T2duQ3VmdkVZSDVTT2k0S1dZQVNnRFNkV2tBVENZSDByd2FXd0tveTdMMUQwNVFSZkMtT2cyMGtyVTFLSnVrZlRLV1czdVM5OGlwWG1EV3pNMVl5bE4zV0RKeW5qMFcybmY1THNqQkhSUnpLanlsWFRUdTVhNVZWdm0za2dYZVcxU2NsQ1k4aVVxQS1CVjE0b3JYZ2ZJYVo2UnYyTWwyWUkyV2VJM2JjbVQ2S0tXcVlZUQ?oc=5)
 
 2026-12-03 <span class="news-indication-tag">angioedema</span>
@@ -51,16 +61,6 @@ This page combines the AI-predicted indications for Granisetron with the latest 
 <span class="news-basis">Link: “angioedema” → predicted indication “angioedema” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQNlpCdlFxdFFWZnc4WlN5NHFxM0dTZmtKY0VGbFRYNTJMUmNpYS1nWFFPdllPYTNyLWRTcVFWNV9CM3J1ZXY3NjJKSUM1T2duQ3VmdkVZSDVTT2k0S1dZQVNnRFNkV2tBVENZSDByd2FXd0tveTdMMUQwNVFSZkMtT2cyMGtyVTFLSnVrZlRLV1czdVM5OGlwWG1EV3pNMVl5bE4zV0RKeW5qMFcybmY1THNqQkhSUnpLanlsWFRUdTVhNVZWdm0za2dYZVcxU2NsQ1k4aVVxQS1CVjE0b3JYZ2ZJYVo2UnYyTWwyWUkyV2VJM2JjbVQ2S0tXcVlZUQ?oc=5)
-
----
-
-### [Amanda Marshall Postpones Kitchener, Hamilton Shows Due to Bronchitis](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMDFraDlpV0RpTHRLS2pQd09XYnhiUGV4RzlETEZJZmxjX2hDTHFRUUZhUVpIM29PLUI1NER2Z3IwVGpFSlVHQ0pJSmJrQi1xYlJfQlBfYy1jUHpEa2VaY2pCU3VBbF8zcU0tQ0luMk5iQmpzbkxITGFlYmlvMmdfZzFXaXJhQ3BlUUxEVy1WN29BeTJmeEdzbnJDS202U1VQVXNV?oc=5)
-
-2026-12-02 <span class="news-indication-tag">bronchitis</span>
-
-<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
-
-Source: [Exclaim!](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMDFraDlpV0RpTHRLS2pQd09XYnhiUGV4RzlETEZJZmxjX2hDTHFRUUZhUVpIM29PLUI1NER2Z3IwVGpFSlVHQ0pJSmJrQi1xYlJfQlBfYy1jUHpEa2VaY2pCU3VBbF8zcU0tQ0luMk5iQmpzbkxITGFlYmlvMmdfZzFXaXJhQ3BlUUxEVy1WN29BeTJmeEdzbnJDS202U1VQVXNV?oc=5)
 
 ---
 

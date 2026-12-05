@@ -3,9 +3,9 @@ layout: default
 title: "angioedema News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about angioedema. 3 articles, 1 related drugs."
+description: "Health news about angioedema. 4 articles, 1 related drugs."
 permalink: /news/angioedema/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # angioedema News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about angioedema?">
-<strong>angioedema</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>angioedema</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “angioedema” and list
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Neuraxial Anesthesia for Vaginal Hysterectomy in a Patient With Angioedema of Uncertain Mechanism: A Case Report](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd25EOU9hU2FnU1E1Z0dWMV95R2daSWg0MGQteDhhZHJEY3FRdy1lRDRzcloyZzV1MGVXX0RlcHRTZzBNdkRHYVNjYVVvVERLY3F5NWRyR3Z3LWhfeE1XMDBhVTdTWS1QTDM5RS1FOGJGM0NHY3h1MDRrN1NLOTkzLXRmMEZlQlZ4cFJoVm1BelVmeDhaSl9xNkM4RFIwNzdGdlFTZGhLZGxyUmUzNlFfaXU2ODAxSThzZVR1eEc0RmFKQVNnNm1UNUVnNHRCNlJrUHNBT0V3RFlrZWZLNG04dFNVUWo?oc=5)
+
+2026-12-03
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd25EOU9hU2FnU1E1Z0dWMV95R2daSWg0MGQteDhhZHJEY3FRdy1lRDRzcloyZzV1MGVXX0RlcHRTZzBNdkRHYVNjYVVvVERLY3F5NWRyR3Z3LWhfeE1XMDBhVTdTWS1QTDM5RS1FOGJGM0NHY3h1MDRrN1NLOTkzLXRmMEZlQlZ4cFJoVm1BelVmeDhaSl9xNkM4RFIwNzdGdlFTZGhLZGxyUmUzNlFfaXU2ODAxSThzZVR1eEc0RmFKQVNnNm1UNUVnNHRCNlJrUHNBT0V3RFlrZWZLNG04dFNVUWo?oc=5)
+
+---
 
 ### [Neuraxial Anesthesia for Vaginal Hysterectomy in a Patient With Angioedema of Uncertain Mechanism: A Case Report](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQNlpCdlFxdFFWZnc4WlN5NHFxM0dTZmtKY0VGbFRYNTJMUmNpYS1nWFFPdllPYTNyLWRTcVFWNV9CM3J1ZXY3NjJKSUM1T2duQ3VmdkVZSDVTT2k0S1dZQVNnRFNkV2tBVENZSDByd2FXd0tveTdMMUQwNVFSZkMtT2cyMGtyVTFLSnVrZlRLV1czdVM5OGlwWG1EV3pNMVl5bE4zV0RKeW5qMFcybmY1THNqQkhSUnpLanlsWFRUdTVhNVZWdm0za2dYZVcxU2NsQ1k4aVVxQS1CVjE0b3JYZ2ZJYVo2UnYyTWwyWUkyV2VJM2JjbVQ2S0tXcVlZUQ?oc=5)
 

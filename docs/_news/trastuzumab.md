@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Trastuzumab. 6 predicted indications."
 permalink: /news/trastuzumab/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Trastuzumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Trastuzumab?">
-<strong>Trastuzumab</strong> currently has <strong>21 news articles</strong>, with 6 predicted indications.
+<strong>Trastuzumab</strong> currently has <strong>29 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,107 @@ This page combines the AI-predicted indications for Trastuzumab with the latest 
 <p><a href="{{ '/drugs/trastuzumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (29)
+
+### [Metastatic breast cancer patients survive years longer after experimental treatment - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0hIbUtpLWVETFVMaEhwalpBTU9VeUlrRHFVNFh4bWFVRnFQQnlZR21OQUtkMWxrS0FiM0lrazdGT3JlVVlDYWg4WWhWQUROeE1XTUtla09xQWVZMWREYnlzOFlaZ3kyX1FnREVxR3hjUGlQNVVIamtWYzU4Zkh6ZS0wSFUtcmE0TjRNQnhn?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0hIbUtpLWVETFVMaEhwalpBTU9VeUlrRHFVNFh4bWFVRnFQQnlZR21OQUtkMWxrS0FiM0lrazdGT3JlVVlDYWg4WWhWQUROeE1XTUtla09xQWVZMWREYnlzOFlaZ3kyX1FnREVxR3hjUGlQNVVIamtWYzU4Zkh6ZS0wSFUtcmE0TjRNQnhn?oc=5)
+
+---
+
+### [‘Charlie’s Angels’ Star, 81, Shares Life-Changing Lesson From Breast Cancer Battle - Yahoo News UK](https://news.google.com/rss/articles/CBMiekFVX3lxTE5vWGduLVFyc09DRWxFWTdNYlNaY19EWUUyVzFNak9CRXdZdlRnakl0bHRnbmhGejN3Z3NJVUVWc0dWZjM2R0htYk13OXp4cUloUUJ3NGxIZzc0dVptb29xbzhZVW9RRVF3OE1OdnY4WW5EN1ctaVItU0dR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Yahoo News UK](https://news.google.com/rss/articles/CBMiekFVX3lxTE5vWGduLVFyc09DRWxFWTdNYlNaY19EWUUyVzFNak9CRXdZdlRnakl0bHRnbmhGejN3Z3NJVUVWc0dWZjM2R0htYk13OXp4cUloUUJ3NGxIZzc0dVptb29xbzhZVW9RRVF3OE1OdnY4WW5EN1ctaVItU0dR?oc=5)
+
+---
+
+### [A Long-Overlooked Breast Cancer Is Becoming More Common - The New York Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ05sVlJ0WHVkbVQyd24tM3cxY3EwcFRvcUs0YXY1YmJVRENGd2IyTUNqcnhXWnUwOFlnaTh6WmVuUEFtSDhTS0N0ZG9YRF9Qalhwb01TMkhXWG5lSHpLSGNfemtfbGtTRW5zeVF0dVBTM19ELTQzUGNEQlNubmNGZDg4cktyNkla?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ05sVlJ0WHVkbVQyd24tM3cxY3EwcFRvcUs0YXY1YmJVRENGd2IyTUNqcnhXWnUwOFlnaTh6WmVuUEFtSDhTS0N0ZG9YRF9Qalhwb01TMkhXWG5lSHpLSGNfemtfbGtTRW5zeVF0dVBTM19ELTQzUGNEQlNubmNGZDg4cktyNkla?oc=5)
+
+---
+
+### [Fighting breast cancer — personally and in the lab - Harvard Gazette](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc2hCSUtncnNpSF90aUpTNUhnZUJaSWdoclRwdmROM29DeDN1dGFJTlk1TlpuV0JHX3Y4WTJ0VGw4bGZoeFlxUUhMOFZyUHJWNV9BMUxMTW9UdVZ0VnNyVnFFUFVESnU2OTE1ajF0VjRWN3hnWVdJUko5V09BWVRwSU1XUURzVWtNSlg3bnlFTVl1NHFFRzR2M3V0SHk?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Harvard Gazette](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc2hCSUtncnNpSF90aUpTNUhnZUJaSWdoclRwdmROM29DeDN1dGFJTlk1TlpuV0JHX3Y4WTJ0VGw4bGZoeFlxUUhMOFZyUHJWNV9BMUxMTW9UdVZ0VnNyVnFFUFVESnU2OTE1ajF0VjRWN3hnWVdJUko5V09BWVRwSU1XUURzVWtNSlg3bnlFTVl1NHFFRzR2M3V0SHk?oc=5)
+
+---
+
+### [Thomasina Miers: breast cancer and how I’m getting through it - The Times](https://news.google.com/rss/articles/CBMinwFBVV95cUxORXdwU0JLS2Fzd1hIOEZXQXFuWjBJR3dFZW55NHI1WENacFFIelB0bmdHVFpvSlpEN3luR3hKYjJDUXJzWkQ5MHdfWE9Yd1NMb3prSzdzVTZ4WkpnQTlOMU9IczBYWURlbENLYzJjaVp5UWt2QzUxeDBPTmpFamVIcHRud1c0Q1hucl82U3ZKaHRod01kMFIyb2wtUUZlNUE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [The Times](https://news.google.com/rss/articles/CBMinwFBVV95cUxORXdwU0JLS2Fzd1hIOEZXQXFuWjBJR3dFZW55NHI1WENacFFIelB0bmdHVFpvSlpEN3luR3hKYjJDUXJzWkQ5MHdfWE9Yd1NMb3prSzdzVTZ4WkpnQTlOMU9IczBYWURlbENLYzJjaVp5UWt2QzUxeDBPTmpFamVIcHRud1c0Q1hucl82U3ZKaHRod01kMFIyb2wtUUZlNUE?oc=5)
+
+---
+
+### [Jaclyn Smith on Life After Breast Cancer: “Don’t Postpone Happiness”](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HQVFQNXJBZXJUeExRa2J2QThvOGV4cXA2UVBYSV9SYkFXTEJtTWZrQXBmazZ1Yl9vdUdnbDZieGpiQnhubFNCNmotLV9oSzUyUXNEcEl2ME1IRkY3bktySm9hbXY?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HQVFQNXJBZXJUeExRa2J2QThvOGV4cXA2UVBYSV9SYkFXTEJtTWZrQXBmazZ1Yl9vdUdnbDZieGpiQnhubFNCNmotLV9oSzUyUXNEcEl2ME1IRkY3bktySm9hbXY?oc=5)
+
+---
+
+### [Blocking a blood-clotting protein may delay aggressive breast cancer spread - Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUXB0cG5yRDA0N2l4UFhhcVoxZkljZFlyLW5sVkxuUGNCLWpXRDhDc1Jja1NNNTMwRzc3R0UwSmlZUm4xS2N1a3J0VUN2XzR5dlFyMFMzYmg5c3Z6eEhJYWp2RE1EUFJkcXNWY2tkdnVwWTUwam9PR0l5c0xUUnVIVG9HVjNqbFlo?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUXB0cG5yRDA0N2l4UFhhcVoxZkljZFlyLW5sVkxuUGNCLWpXRDhDc1Jja1NNNTMwRzc3R0UwSmlZUm4xS2N1a3J0VUN2XzR5dlFyMFMzYmg5c3Z6eEhJYWp2RE1EUFJkcXNWY2tkdnVwWTUwam9PR0l5c0xUUnVIVG9HVjNqbFlo?oc=5)
+
+---
+
+### [Blog: Looking Forward, Even With Uncertainty - Breast Cancer.org](https://news.google.com/rss/articles/CBMia0FVX3lxTE1BLTRTa1FLTDBUeGIya0FUajZUVnFvc0hsV2RTVDJVbF9kNXdaSHh5Z1BFWkV2clhOODFadlhDV3BfSjR3c0gyYkc5ak9Feng1TzdQeWpyXzZqVWRKbkhpSkwxWjJsSG0zbmJj?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMia0FVX3lxTE1BLTRTa1FLTDBUeGIya0FUajZUVnFvc0hsV2RTVDJVbF9kNXdaSHh5Z1BFWkV2clhOODFadlhDV3BfSjR3c0gyYkc5ak9Feng1TzdQeWpyXzZqVWRKbkhpSkwxWjJsSG0zbmJj?oc=5)
+
+---
+
+### [AI Pathology Test Predicts Breast Cancer Recurrence Risk in 1,700-Patient Study - Clinical Lab Products](https://news.google.com/rss/articles/CBMinAFBVV95cUxOMW5nSnRmTGRCdjlpVHRuVFpkYzd4cHZDU2RmYkU0OUgyNElicUE2RWpXQ3c1aGNSWnNzbFhDeGFMTVVRQVdQTDhCdFA2cTZTSFpzaXFBcXByWDNnMUs1emZDODdpOTlucGJrSnc1RDI5NG0xR0FlLU01LUxUZ0kzTURwa25OVVl4cjAwZ3dtR2ZDcksxazhLMGEzZ0c?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Clinical Lab Products](https://news.google.com/rss/articles/CBMinAFBVV95cUxOMW5nSnRmTGRCdjlpVHRuVFpkYzd4cHZDU2RmYkU0OUgyNElicUE2RWpXQ3c1aGNSWnNzbFhDeGFMTVVRQVdQTDhCdFA2cTZTSFpzaXFBcXByWDNnMUs1emZDODdpOTlucGJrSnc1RDI5NG0xR0FlLU01LUxUZ0kzTURwa25OVVl4cjAwZ3dtR2ZDcksxazhLMGEzZ0c?oc=5)
+
+---
+
+### [A Doctor Says Skin Thickening, Not a Lump, Can Be the First Sign of Lobular Breast Cancer](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUpSNTNmci1SaWRCUXVOS3Q4U19ZdkFPZDlNU0FaMUFIemt3bmw2clNkWS1XUWdCeHBUR2dtNERGNlJNOGFPNEtXdnRDSUkxeml6djRRS2NvQ29tM21MTnJTRTY0cDk0OU1adTV6ajliR0NXbHhlbjZRYXZhUE1ORlFoNUd4emMzazNRWWpHR1AzYm5TUlJwOEZUckxPVi1XMXc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [GreaterGood](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUpSNTNmci1SaWRCUXVOS3Q4U19ZdkFPZDlNU0FaMUFIemt3bmw2clNkWS1XUWdCeHBUR2dtNERGNlJNOGFPNEtXdnRDSUkxeml6djRRS2NvQ29tM21MTnJTRTY0cDk0OU1adTV6ajliR0NXbHhlbjZRYXZhUE1ORlFoNUd4emMzazNRWWpHR1AzYm5TUlJwOEZUckxPVi1XMXc?oc=5)
+
+---
 
 ### [How Holistic Care Helped Royal Marsden Patient Hasna de Four Through Triple-Negative Breast Cancer](https://news.google.com/rss/articles/CBMicEFVX3lxTE5MWElhY1c3MER0bDZUNDNNM3c0UnhfX0NydFNVdFNYZjhPMXpxNjdKTktVN1g4LUxXcXRSZVUwV2xyTm44aVBmUjFrRzZTakRxSkpEMjFSZGxRa1VVZGprVDRBRF8yaEFKRkxkX3lwdEc?oc=5)
 
@@ -227,26 +327,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi_gFBVV95cU
 <span class="news-basis">Link: “trastuzumab” → the news mentions this drug</span>
 
 Source: [20Minutos](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdkhocHg4eWFsanloczN2MWdaUlNEQ3JVTDNlcEJ4QnNOZVpWdFVnaGE3ZmwwNEtocjdfZDB3aXFpdlhaNDZWMk5ab1FoY0s0Sm1sdmFndkpxTC1yU1RZOVFHcGx2ZTVoVHdFa2RTMVlwN0MxelBNR2FIN1lXY2k3NHlLbW1wbHBCelpSUnc1UHM4Qmtvb3lpLTlCY1JaRkg1VFR5Vk1LaDE5Y3gwWWlwLTZCUGZtaXliMmVzalh0WEhmdFNSbXFIcjlQT1FKWTZHeW5wNms0bXJnMGJSREQteQ?oc=5)
-
----
-
-### [Europa aprueba un nuevo medicamento para un subtipo agresivo de cáncer de mama - Redacción médica](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPanV1UmlQUmd2amFDRkRZYnRBUVpzVFdJcXVKZ0NZZ29RdC1ienY2b096bFpUSWNWTmZWOEYtdVZxeVZSVDJMc0w4cFB0c05ONmpockU4N3I4NnBQeklMQ2YzM2xiX0pHNmVKUm5OeC1hUkd2WmxxQmhtUHdVVE45c0dyM09SQ1QwZ1RJcVhzNmN2eFpMbTQ0NEVRYjJBa1FRWUY5a0NLU1ptVUl5ZnlqZzFXVDduemstWHphN25WT1BCZkhDemJZdTFvNHh6QXE1M192ZzhFakU2dHF5Zkdn0gHkAUFVX3lxTE9qZlNBN2ttcm9fbGhyTWlHV2NRUEd5RlF2U0pTdVBQWGNMd2tWV0pieE16azFGY2tTZWZaNG5hUWRjOTdBTHdwaWtNdGk2eFZWbW9TdFVCMVJSVGp4YkJDN0ZYbHVmZ1NGVUlUUHZXa3RwQmoxcG53Z2ppWjF0QzZ4N2xLdEZtNDZhVHZrN2hITjdmZjQ2VFliQ1NZVG1uQ0Rkb3dValV0bXZPODhKak1rM2g3eTFIb19RTnd5anM1SXpnam81NlhDUlc5OThqM0c3bG1hd0lXcnlHNlpZU3gzcXNQaQ?oc=5)
-
-2026-11-04 <span class="news-drug-tag">Trastuzumab</span>
-
-<span class="news-basis">Link: “trastuzumab” → the news mentions this drug</span>
-
-Source: [Redacción médica](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPanV1UmlQUmd2amFDRkRZYnRBUVpzVFdJcXVKZ0NZZ29RdC1ienY2b096bFpUSWNWTmZWOEYtdVZxeVZSVDJMc0w4cFB0c05ONmpockU4N3I4NnBQeklMQ2YzM2xiX0pHNmVKUm5OeC1hUkd2WmxxQmhtUHdVVE45c0dyM09SQ1QwZ1RJcVhzNmN2eFpMbTQ0NEVRYjJBa1FRWUY5a0NLU1ptVUl5ZnlqZzFXVDduemstWHphN25WT1BCZkhDemJZdTFvNHh6QXE1M192ZzhFakU2dHF5Zkdn0gHkAUFVX3lxTE9qZlNBN2ttcm9fbGhyTWlHV2NRUEd5RlF2U0pTdVBQWGNMd2tWV0pieE16azFGY2tTZWZaNG5hUWRjOTdBTHdwaWtNdGk2eFZWbW9TdFVCMVJSVGp4YkJDN0ZYbHVmZ1NGVUlUUHZXa3RwQmoxcG53Z2ppWjF0QzZ4N2xLdEZtNDZhVHZrN2hITjdmZjQ2VFliQ1NZVG1uQ0Rkb3dValV0bXZPODhKak1rM2g3eTFIb19RTnd5anM1SXpnam81NlhDUlc5OThqM0c3bG1hd0lXcnlHNlpZU3gzcXNQaQ?oc=5)
-
----
-
-### [La UE aprueba trastuzumab deruxtecán para el cáncer de mama HER2 positivo temprano con enfermedad residual - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXVxUDZLNWctdmFVVkhMMzFRcV9UNzg4Y2ZlRUxoNGJCVV9WRTRqcy1sNzFYWHM3b2pQTXNuX0s5WEFpNWx1WUpLQ3pDclpGWkVJakJFZ0EyMVNWR2REdzU2QjZDcGU0YUg3R3ZQUTA5RVZHVEVQc1pteVY5RHRLYjJnSWFsNEMyM1lXMHFrR1loaGNaSFdib0ptTHVrejJzdlAyYi1GR0xnQzBpd3dRRmJJaS1IUUtjbjNJT01RSDfSAbsBQVVfeXFMTVJfem9OaTdYWW94clQwbFlPRklBZ3BoeHlJZFhmVi1JV3A3SXFtMnlaOFJJWnRkUWZRaHN4anZLYXJlRmdxRXk2WE15NXg1akppdkcxT3AwcTBBS0dPNWp0Nk9aV19kZUFMR09HTEZ4dXUzbjlYakk1b0d6Tlo3Rmh6VWNDUm5VZ0pwV3VPNGo1UTZXaktzeUd3bER4UHpvYmhZenRzQll3NVRoV2I1QlJ0cEJNYVJ5SEpqWQ?oc=5)
-
-2026-11-04 <span class="news-drug-tag">Trastuzumab</span>
-
-<span class="news-basis">Link: “trastuzumab” → the news mentions this drug</span>
-
-Source: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXVxUDZLNWctdmFVVkhMMzFRcV9UNzg4Y2ZlRUxoNGJCVV9WRTRqcy1sNzFYWHM3b2pQTXNuX0s5WEFpNWx1WUpLQ3pDclpGWkVJakJFZ0EyMVNWR2REdzU2QjZDcGU0YUg3R3ZQUTA5RVZHVEVQc1pteVY5RHRLYjJnSWFsNEMyM1lXMHFrR1loaGNaSFdib0ptTHVrejJzdlAyYi1GR0xnQzBpd3dRRmJJaS1IUUtjbjNJT01RSDfSAbsBQVVfeXFMTVJfem9OaTdYWW94clQwbFlPRklBZ3BoeHlJZFhmVi1JV3A3SXFtMnlaOFJJWnRkUWZRaHN4anZLYXJlRmdxRXk2WE15NXg1akppdkcxT3AwcTBBS0dPNWp0Nk9aV19kZUFMR09HTEZ4dXUzbjlYakk1b0d6Tlo3Rmh6VWNDUm5VZ0pwV3VPNGo1UTZXaktzeUd3bER4UHpvYmhZenRzQll3NVRoV2I1QlJ0cEJNYVJ5SEpqWQ?oc=5)
 
 ---
 
