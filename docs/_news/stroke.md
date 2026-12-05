@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ictus (stroke) News"
+title: "Schlaganfall (stroke) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about ictus (stroke). 50 articles, 1 related drugs."
+description: "Health news about Schlaganfall (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
 last_modified_at: 2026-12-05
 ---
 
-# ictus (stroke) News
+# Schlaganfall (stroke) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about ictus (stroke)?">
-<strong>ictus (stroke)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about Schlaganfall (stroke)?">
+<strong>Schlaganfall (stroke)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “ictus” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Schlaganfall” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,11 +32,35 @@ This page brings together the latest health news about “ictus” and lists the
 
 ## Related News (50)
 
+### [Können bestimmte Vitamine vor einem Schlaganfall schützen? - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTmdadnZwX3lOZkVQOFRScEh2UUZ1S1J3QVlFa3dZZmU5emFnVFQ0aUZZOTA0Ykdra0FYRVIwenlCcGRxaHc4RWpxUFpCc3JnMzFKUDZhU0l2MV9JLVMtUkx4LUFlcmdaeEhCWkcxWElyTDZFbEY5TDVDOUhYYnR1VmdZRWF6M19oMVVMN0N4cENrVDZUWEF1WUsweHJLNWJIaTJLZTQyWWRSZHYxc3ZGZnlOUndnVUZVQklwaw?oc=5)
+
+2026-12-05
+
+Source: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTmdadnZwX3lOZkVQOFRScEh2UUZ1S1J3QVlFa3dZZmU5emFnVFQ0aUZZOTA0Ykdra0FYRVIwenlCcGRxaHc4RWpxUFpCc3JnMzFKUDZhU0l2MV9JLVMtUkx4LUFlcmdaeEhCWkcxWElyTDZFbEY5TDVDOUhYYnR1VmdZRWF6M19oMVVMN0N4cENrVDZUWEF1WUsweHJLNWJIaTJLZTQyWWRSZHYxc3ZGZnlOUndnVUZVQklwaw?oc=5)
+
+---
+
+### [Hasta el 80 % de los ictus podrían prevenirse, y los médicos señalan un puñado de hábitos cotidianos - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUWFyM2hkWTAySFo4NHBoZVpqU0R4UTktY0hsMm9NdlJJZEstVFEtVWtkRnpBTlQzLUk1SHlXUk04Y0ZXaU04d3c4Q0tiT2dDTXVJZ0hJTmRPaTM1S1F4aWtsYVJzSHlRWFB0YS1ZdHRmTVVCdE5FOGtnVDBlUDNiZWRSdHhoaklhSDZCUWFuQ18zTDdHMURUbDl5MnJDdVBCSDdSel9GaGN4ZkdGQ1pfcUFpZVdwZk5YSlFlczB1cGZieGtjNTRmRnRpYjlUOEZPQmFHV214a2RHMHdDTUE?oc=5)
+
+2026-12-04
+
+Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUWFyM2hkWTAySFo4NHBoZVpqU0R4UTktY0hsMm9NdlJJZEstVFEtVWtkRnpBTlQzLUk1SHlXUk04Y0ZXaU04d3c4Q0tiT2dDTXVJZ0hJTmRPaTM1S1F4aWtsYVJzSHlRWFB0YS1ZdHRmTVVCdE5FOGtnVDBlUDNiZWRSdHhoaklhSDZCUWFuQ18zTDdHMURUbDl5MnJDdVBCSDdSel9GaGN4ZkdGQ1pfcUFpZVdwZk5YSlFlczB1cGZieGtjNTRmRnRpYjlUOEZPQmFHV214a2RHMHdDTUE?oc=5)
+
+---
+
 ### [El riesgo de infarto e ictus se asoma hasta 30 años antes de los síntomas - Su Médico](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQnZ1aElsYzBVZG5pSkR3YkFlSU9wemdqRENMeGVXR1Q2dV9JdFVfV1YzUEJycGVmSnpnc2xIMlNFTW9VUHNuMlhpRkpBV0RLaW1QUVhZdVVqQTBPVmRTa0tjOVBraU1uNWFMWFF6QzIzRUl6TzY4aHR6a2xiNTE2UWZaYy05U3FCazh5bWtWNkd6Z08xRUMzZlVBaDQxRkpSMEVPajNDRkg2UWVvczZpZjNwbDRnZEJGSXFkOTR5SnpPRjVfNXJYYVZYOUZDTG10WjVudDVNYlJjTnF0dzZtWXRnNnhXVU5a?oc=5)
 
 2026-12-04
 
 Source: [Su Médico](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQnZ1aElsYzBVZG5pSkR3YkFlSU9wemdqRENMeGVXR1Q2dV9JdFVfV1YzUEJycGVmSnpnc2xIMlNFTW9VUHNuMlhpRkpBV0RLaW1QUVhZdVVqQTBPVmRTa0tjOVBraU1uNWFMWFF6QzIzRUl6TzY4aHR6a2xiNTE2UWZaYy05U3FCazh5bWtWNkd6Z08xRUMzZlVBaDQxRkpSMEVPajNDRkg2UWVvczZpZjNwbDRnZEJGSXFkOTR5SnpPRjVfNXJYYVZYOUZDTG10WjVudDVNYlJjTnF0dzZtWXRnNnhXVU5a?oc=5)
+
+---
+
+### [Blood pressure drugs tied to lower cardiovascular risk across spectrum - Medical News Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVdGamNLZU9iWXUtaFQ1TlZodFJmU3NwX2NJdDJBaXZUbXZWczhTSXRRaGhEczNQeFRoV2hQRVMtT2JVYzZ0aXNaWkZrVFMwdGlaLU5zXzZIS25xVEdwUlBaLVpRdHl5YktGZDV3cW5xaFJHX0RiZ2ZpVjNzY1p0TXpEZDRWb3QzV3IyUkdMbXprWDBMdjZTUEpvSEJWS3BuNzJnLWxYd1ZHOGdkMUp2akNjSEtJVjQ4OGFr?oc=5)
+
+2026-12-04
+
+Source: [Medical News Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVdGamNLZU9iWXUtaFQ1TlZodFJmU3NwX2NJdDJBaXZUbXZWczhTSXRRaGhEczNQeFRoV2hQRVMtT2JVYzZ0aXNaWkZrVFMwdGlaLU5zXzZIS25xVEdwUlBaLVpRdHl5YktGZDV3cW5xaFJHX0RiZ2ZpVjNzY1p0TXpEZDRWb3QzV3IyUkdMbXprWDBMdjZTUEpvSEJWS3BuNzJnLWxYd1ZHOGdkMUp2akNjSEtJVjQ4OGFr?oc=5)
 
 ---
 
@@ -405,30 +429,6 @@ Source: [The Wom Healthy](https://news.google.com/rss/articles/CBMisAFBVV95cUxNN
 2026-11-23
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiswFBVV95cUxOelp0SGtKc3hjcUN1eV9TbXdRajZtLXhvMVhsb0FfREN4S3prWXpTUXc0a25sYk5SM3E0U3QyOHBldUlPYzV3ZEVlekptUzVNYlc0TERNcEE2Y01pNlpseXdjbEFjUldQV3lKY04xdUFYYmFwYjJxZFViYTFEbXNfU3prTzJiUTRyY0tWRzNxZHFQZm9kc1JubndDWmtSc1NVZGwzZGR6Q2JreFROcTMxYU5FUQ?oc=5)
-
----
-
-### [Colesterolo e stili di vita: approccio integrato per abbattere il rischio di ictus e infarto - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGFvSkRrZkVVZEZRNHF4Umg2OElDMzljbjlhcDdta1ppWk50bTh0VU81dFVZd1loY3FGTThFVHVoTzVydFFLSXAwNUdOLWZpNjFaclplY2h2cVQ1VVlZNmswSGdCT085MmFuaFpCa01ZZ29mYjVrZjZneE15Rk4yenpNSThyOHZGZ0wtSFgzUFMtUEpfTnlSLXZVY1BpMzRDVVFIX19vRzVTb1QzWnUzOEl0QTM1TkFpOTFv?oc=5)
-
-2026-11-23
-
-Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGFvSkRrZkVVZEZRNHF4Umg2OElDMzljbjlhcDdta1ppWk50bTh0VU81dFVZd1loY3FGTThFVHVoTzVydFFLSXAwNUdOLWZpNjFaclplY2h2cVQ1VVlZNmswSGdCT085MmFuaFpCa01ZZ29mYjVrZjZneE15Rk4yenpNSThyOHZGZ0wtSFgzUFMtUEpfTnlSLXZVY1BpMzRDVVFIX19vRzVTb1QzWnUzOEl0QTM1TkFpOTFv?oc=5)
-
----
-
-### [Cardiovascular Risk Factors and Biomarkers in the Decades Prior to a Cardiovascular Event](https://news.google.com/rss/articles/CBMid0FVX3lxTFAtZ2dnbE1yVVlJS1ZCSFhnMzU3OUVDX2NrekE5RUktc3FrMjhQY3Zza1Z0VDVRS0w0Q21DN3ZoNjdyTXJsd0hGY2hnbXJtMnpoSlEteUlHT2c0SENIdGIzbjFieTBGNnlVYlRvQkg3T1puakRrUnlz?oc=5)
-
-2026-11-23
-
-Source: [JAMA](https://news.google.com/rss/articles/CBMid0FVX3lxTFAtZ2dnbE1yVVlJS1ZCSFhnMzU3OUVDX2NrekE5RUktc3FrMjhQY3Zza1Z0VDVRS0w0Q21DN3ZoNjdyTXJsd0hGY2hnbXJtMnpoSlEteUlHT2c0SENIdGIzbjFieTBGNnlVYlRvQkg3T1puakRrUnlz?oc=5)
-
----
-
-### [Roboter in den Adern: So sollen kleine Krabbler bei Schlaganfall helfen - heise online](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNanF4VVJ1UkZSR2tjdWZ2cERIYmVacmJqTlBpd29IcTR6aGRrNTI1OWNPTXljTktHMlFHdnJiaVhwamtVeTZFUXcycHB3TF9EMVB0Y3d1RENYekxiMV9leW5ma1htblAyNGZTS0dseVNQMXdmbFdoOW1ZSUljSWRPODZrX2wxdjNxUzNONGh2TjRkMW15MTZONDk0V190LWRZa3RSTE42alRQY19QNjVYdGdKMEtzUnQ2?oc=5)
-
-2026-11-23
-
-Source: [heise online](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNanF4VVJ1UkZSR2tjdWZ2cERIYmVacmJqTlBpd29IcTR6aGRrNTI1OWNPTXljTktHMlFHdnJiaVhwamtVeTZFUXcycHB3TF9EMVB0Y3d1RENYekxiMV9leW5ma1htblAyNGZTS0dseVNQMXdmbFdoOW1ZSUljSWRPODZrX2wxdjNxUzNONGh2TjRkMW15MTZONDk0V190LWRZa3RSTE42alRQY19QNjVYdGdKMEtzUnQ2?oc=5)
 
 ---
 

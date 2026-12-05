@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Baricitinib?">
-<strong>Baricitinib</strong> currently has <strong>14 news articles</strong>, with 2 predicted indications.
+<strong>Baricitinib</strong> currently has <strong>15 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Baricitinib with the latest 
 <p><a href="{{ '/drugs/baricitinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [La artritis reumatoide se dispara en mayores de 60: los nuevos casos casi se triplican en tres décadas - La Nueva España](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSnM1cmozMmNlbllkYUJBWUEyYXR2STlWVFRKWnlqQ3FiVU5MSGM5enRFZ29jMEctSzBWbm1aSjhoR3RtUUhjUFByV2VQNUxoV1EwM3NyV091S1J1V0ktaExQeUtWbXRubEx3aXRFNHh3ajJjVnFkMVhPTkxRMWFYR2J4ZzNvbFFzX1diaTNLVHQzUFpHTjg0N2ZJZVcxS3htV2dSODBROUNDVXJYc1B6RFNZVdIBuAFBVV95cUxPdFVMTzV3VUxjS0NHMWp6X0FoYThoOENmZm1lYU9xQXhhSlZGT1NnT2RvT1hXTDJsQ3FiT1h4Mk0ybl83bkQ3RXREWFppdHM4MmpsMjFBZmJMckwwYWZKdWllZGZqT3lRMjRGRkl0dko0NHhZNXQ2bGRTbmViUm5uUHNkeno5ajJRX3FpSVRudG9DTVdsbGdTRDJhVXRiTml6azNQNFF1anIyRmlrWXdaUFpVVXY4VU9X?oc=5)
+
+2026-12-04 <span class="news-indication-tag">artritis</span>
+
+<span class="news-basis">Link: “artritis” → original (approved) indication</span>
+
+Source: [La Nueva España](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSnM1cmozMmNlbllkYUJBWUEyYXR2STlWVFRKWnlqQ3FiVU5MSGM5enRFZ29jMEctSzBWbm1aSjhoR3RtUUhjUFByV2VQNUxoV1EwM3NyV091S1J1V0ktaExQeUtWbXRubEx3aXRFNHh3ajJjVnFkMVhPTkxRMWFYR2J4ZzNvbFFzX1diaTNLVHQzUFpHTjg0N2ZJZVcxS3htV2dSODBROUNDVXJYc1B6RFNZVdIBuAFBVV95cUxPdFVMTzV3VUxjS0NHMWp6X0FoYThoOENmZm1lYU9xQXhhSlZGT1NnT2RvT1hXTDJsQ3FiT1h4Mk0ybl83bkQ3RXREWFppdHM4MmpsMjFBZmJMckwwYWZKdWllZGZqT3lRMjRGRkl0dko0NHhZNXQ2bGRTbmViUm5uUHNkeno5ajJRX3FpSVRudG9DTVdsbGdTRDJhVXRiTml6azNQNFF1anIyRmlrWXdaUFpVVXY4VU9X?oc=5)
+
+---
 
 ### [La artritis reumatoide se dispara en mayores de 60: los nuevos casos casi se triplican en tres décadas - El Correo Gallego](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMWhjaFhFNE5zQnJteVR5djg0VDZGRDludVJvWlFLMzhsWXdXU1VUR2ZrTlRLRllldWhmVU1DbWNWNTZ6dnoxOUVnd0hUa2swRXN4RDd4bjZfdHNlYWw0V0tULVNzb3VGMklMekExVVFmcVRiUDVaTU9HVllBTldXbDFtdm9UNFJ4R3RrUjV1N1VvYzlHRTlSeWNlT0ttUUNTZXpBLTN1ancyd3pUdHdUYlVob1dqRkMtajFsc19Ncmwxb3fSAcgBQVVfeXFMTWo0VFpFeG10aURvSTRGemcweEt3a2VpaFY5Um9MOHdUMTBJSEFOOUJjYmVkVGVUZTFWMG9mZHQ2OXNuVzUtSm1NZGVvc1ZmTS1wUk85SGZsek43SVhmYThaclRnLVh5V1BUdWh3Uldwdl9sUXhLb0prLWx4V25SQTk1WWU4eUxNUlphN1QwZ0ZuODU1TEVjcm1lOU5oMHNiV2pmbkhDMjBhalNsNGpobFRpLTN0ZVVrZlhnZndKRTdfLWFnZ2dCNnc?oc=5)
 

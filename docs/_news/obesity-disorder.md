@@ -3,9 +3,9 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 13 articles, 1 related drugs."
+description: "Health news about obesity (obesity disorder). 14 articles, 1 related drugs."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # obesity (obesity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [GLP-1s Can Reduce Muscle Mass, but Can Protein Help?](https://news.google.com/rss/articles/CBMinAFBVV95cUxPelozQUxFVnh5NHVFYzZINElla1d4NEo2S0dkSExQNWhHOWxNSExMVVhtNUZCUGNxelFIRTdJcG1wRWNxdjMteHJUMkpETk93NmdmNUoyS0cxYXBDWldzTDVFcDU2RXNaeVZMOFdCN2I4NnVxVnB4amZkTDhld2hHb2g0VFNqOG5fMW11WTNOQ2hub2ZBVDlXdU1OMVE?oc=5)
+
+2026-12-03
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxPelozQUxFVnh5NHVFYzZINElla1d4NEo2S0dkSExQNWhHOWxNSExMVVhtNUZCUGNxelFIRTdJcG1wRWNxdjMteHJUMkpETk93NmdmNUoyS0cxYXBDWldzTDVFcDU2RXNaeVZMOFdCN2I4NnVxVnB4amZkTDhld2hHb2g0VFNqOG5fMW11WTNOQ2hub2ZBVDlXdU1OMVE?oc=5)
+
+---
 
 ### [Ozempic-Like Drugs Have an Unexpected Effect on Sperm Quality, Scientists Discover](https://news.google.com/rss/articles/CBMingFBVV95cUxQY0RvbGdOWllUQkJGV2Y2X0pGaHhLU0xUVGkzR2NLY3NObDhlbWZoUnJlWk9jQ000S2xmdUhpUmRHWkZYS0EtYXVrenhpOGNKX1NSMUdJRUdqZDFVOWo1SEp5SUVWNGxDSENwMktyZU55Wkp2S2VVUzhqRXVJVGg1ZURMQk93U3BnTTZIazI2VFVSZ0ZqRUIzTlVUR3VrUQ?oc=5)
 

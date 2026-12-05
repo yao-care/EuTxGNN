@@ -3,7 +3,7 @@ layout: default
 title: "breast cancer (female breast carcinoma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about breast cancer (female breast carcinoma). 27 articles, 11 related drugs."
+description: "Health news about breast cancer (female breast carcinoma). 28 articles, 11 related drugs."
 permalink: /news/female-breast-carcinoma/
 last_modified_at: 2026-12-05
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about breast cancer (female breast carcinoma)?">
-<strong>breast cancer (female breast carcinoma)</strong> currently has <strong>27 news articles</strong> and 11 related drugs.
+<strong>breast cancer (female breast carcinoma)</strong> currently has <strong>28 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -47,13 +47,21 @@ This page brings together the latest health news about “breast cancer” and l
 </ul>
 </div>
 
-## Related News (27)
+## Related News (28)
 
 ### [Metastatic breast cancer patients survive years longer after experimental treatment - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0hIbUtpLWVETFVMaEhwalpBTU9VeUlrRHFVNFh4bWFVRnFQQnlZR21OQUtkMWxrS0FiM0lrazdGT3JlVVlDYWg4WWhWQUROeE1XTUtla09xQWVZMWREYnlzOFlaZ3kyX1FnREVxR3hjUGlQNVVIamtWYzU4Zkh6ZS0wSFUtcmE0TjRNQnhn?oc=5)
 
 2026-12-04
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0hIbUtpLWVETFVMaEhwalpBTU9VeUlrRHFVNFh4bWFVRnFQQnlZR21OQUtkMWxrS0FiM0lrazdGT3JlVVlDYWg4WWhWQUROeE1XTUtla09xQWVZMWREYnlzOFlaZ3kyX1FnREVxR3hjUGlQNVVIamtWYzU4Zkh6ZS0wSFUtcmE0TjRNQnhn?oc=5)
+
+---
+
+### [Katie Thurston Reveals She Was Diagnosed with ADHD amid Breast Cancer Journey - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE05azlXT0ZIRlhtbDdPMTVaYmdnQ1c0ckI4bkFGRFczN1kwWXNJWjk2bnFSUVVvZ0ZnbDBmRk85NmZYZWJqLXZjQmNoQkkwbHJBYTNr?oc=5)
+
+2026-12-04
+
+Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE05azlXT0ZIRlhtbDdPMTVaYmdnQ1c0ckI4bkFGRFczN1kwWXNJWjk2bnFSUVVvZ0ZnbDBmRk85NmZYZWJqLXZjQmNoQkkwbHJBYTNr?oc=5) · [People.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNemJ0VDhrUzJ0cFNLSXQ4bUY3Qmx2eGZhM2VvMWx3ODctRXVKYmJJeXdXdUgwN29WTHZjVWlrb1RPVk5OeEZQZzJMREpKc1V3MmtNQUVqNVN4X09fTFh0WC0tRXlLU2gtaVBXeWhzQWJvVHhwTFdJRkdheUtEYzk4Y0ZNMFRNTS1zSnVfd01HZkRndkpRUkZfLVBZLVZYNzg4bGNMaVlna0d5VDg?oc=5)
 
 ---
 

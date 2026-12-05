@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Brodalumab. 10 predicted indications."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Brodalumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Brodalumab?">
-<strong>Brodalumab</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Brodalumab</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>strongyloidiasis</li>
-<li>eye disease</li>
+<li class="indication-matched">eye disease<span class="indication-tag">📰 eye conditions</span></li>
 <li>vitamin deficiency disorder</li>
 <li>von Hippel anomaly</li>
 <li>optic perineuritis</li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (14)
+
+### [DWP lists 46 eye conditions that could make you eligible for £700 plus PIP payment - North Wales Live](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzRFUUF4bjV3SzY5Q1BaaU9KWmtuMTlDZkRKQllBejlCbVE3cXlmclo4WTE4N1BoWVQ1UjJYb0dHQkFwRmhZUDhzRzE4SFpyLUllNUV4VDE5UVFuNEtwZ1ZFNjFxU29vNVRhcWZwVVcxTUhZM3h4UjQ1d0tiQ1RPRHBTc25UMVd1MWt6dXFQUQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">eye conditions</span>
+
+<span class="news-basis">Link: “eye conditions” → predicted indication “eye disease” (L5)</span>
+
+Source: [North Wales Live](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzRFUUF4bjV3SzY5Q1BaaU9KWmtuMTlDZkRKQllBejlCbVE3cXlmclo4WTE4N1BoWVQ1UjJYb0dHQkFwRmhZUDhzRzE4SFpyLUllNUV4VDE5UVFuNEtwZ1ZFNjFxU29vNVRhcWZwVVcxTUhZM3h4UjQ1d0tiQ1RPRHBTc25UMVd1MWt6dXFQUQ?oc=5)
+
+---
+
+### [DWP lists 46 eye conditions that could qualify for up to £748 a month in PIP - Chronicle Live](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWV9uME03cnJ2OFI5b0lyTXl0NE1wZ1FIcWtFYXZRSTBfeEVjN1FfLW80MlQ5VlJFMVpwSmdkeTN3OTZXOEJFTURiLVJ1c19vUGVBZVlySEZud0NKbWd0Sm5Vc3hGMEwwSmRLQVpvN0tJOUtCWlJtbEFEQ3E5ZmhWa01VUlpkWEhuaEdqRGhaa0szZ9IBlwFBVV95cUxOcE1EV3N3V3lVclp0Z215eTJObkVVTk1EbzhNbHUtd3d2MDhzbFBPUFBKay1OMTAxcDZqMGU1SFU0dzRuaUgwcHZncWJ6YUxWa1FHU3V5S1pQVWV4OUxTRDBLX05JbWY4Snk4RFA2YnF4Ykx1V2t1NUZqSlAtbEFfOEtzdUpSRVdfcVJkZDhmZmRKbmpsMmxB?oc=5)
+
+2026-12-02 <span class="news-indication-tag">eye conditions</span>
+
+<span class="news-basis">Link: “eye conditions” → predicted indication “eye disease” (L5)</span>
+
+Source: [Chronicle Live](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWV9uME03cnJ2OFI5b0lyTXl0NE1wZ1FIcWtFYXZRSTBfeEVjN1FfLW80MlQ5VlJFMVpwSmdkeTN3OTZXOEJFTURiLVJ1c19vUGVBZVlySEZud0NKbWd0Sm5Vc3hGMEwwSmRLQVpvN0tJOUtCWlJtbEFEQ3E5ZmhWa01VUlpkWEhuaEdqRGhaa0szZ9IBlwFBVV95cUxOcE1EV3N3V3lVclp0Z215eTJObkVVTk1EbzhNbHUtd3d2MDhzbFBPUFBKay1OMTAxcDZqMGU1SFU0dzRuaUgwcHZncWJ6YUxWa1FHU3V5S1pQVWV4OUxTRDBLX05JbWY4Snk4RFA2YnF4Ykx1V2t1NUZqSlAtbEFfOEtzdUpSRVdfcVJkZDhmZmRKbmpsMmxB?oc=5)
+
+---
 
 ### [Bimekizumab Sustains Psoriasis Clearance Over Four Years Across Phase 3 Extensions](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTA1VXhvalBaY2R5YVVNb2YzQTZzTHJmV2lUenM5TzVFTzZrUHlfbVJZRGljRGRpSTVxdmVDclRVNWE4M2RETFU0REVFWXZ4dkJ4T2xQaDFoZTlTVWI0dGRWdWc0dnBFWVdfbVNpNWpJMkNiYXU2X0tpRldwYkl1Y3hNQ3Y1anRRV1VxNE9Wd1FsdXFYMXdCNlRCMHR0d0ZTN3V0UnYxb2xOVzA?oc=5)
 
@@ -51,6 +71,16 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTA1VXhvalBaY2R5YVVNb2YzQTZzTHJmV2lUenM5TzVFTzZrUHlfbVJZRGljRGRpSTVxdmVDclRVNWE4M2RETFU0REVFWXZ4dkJ4T2xQaDFoZTlTVWI0dGRWdWc0dnBFWVdfbVNpNWpJMkNiYXU2X0tpRldwYkl1Y3hNQ3Y1anRRV1VxNE9Wd1FsdXFYMXdCNlRCMHR0d0ZTN3V0UnYxb2xOVzA?oc=5)
+
+---
+
+### [DWP confirms full list of 46 eye conditions that qualify for £748 monthly payment - Manchester Evening News](https://news.google.com/rss/articles/CBMimgFBVV95cUxNUWRuenM3ZWd2WHIzOHRGN041Qm8xbGV3N2t5OTFLcmFGUzFvNDJ0X21IbEZia2FodVE5ZmhibzE5dmgyekNaUWZmc0tNcE5oRHo4QmZSYk90OXFkeWhlRWRXRE1GWmRnNUNkaVk1cXBnN2FzSkQyV2c3YXpWZ05EUldhUnp4Z3UwSWNqUTByWEI4c2FITUlxUzdB0gGfAUFVX3lxTE9yS0Q4V0ZPV19kMlJDcVNSUFBLdVkxRWJmT2pIcGR2dkxPNlpoUlRkWldsZ2xfbHV0aWFSWXp3WWhKbkw4TzVMM3JhVTJBZjVPMDd3WEdXS3cwNnpwMDN0eUJraWxhbmxyaWZzZlUyYnZEWnllMkJ1SG14eVcyRTlUaUxpTTZIM3NGZlJLdF9qRHNicUFLeWZlelBGZjRSVQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">eye conditions</span>
+
+<span class="news-basis">Link: “eye conditions” → predicted indication “eye disease” (L5)</span>
+
+Source: [Manchester Evening News](https://news.google.com/rss/articles/CBMimgFBVV95cUxNUWRuenM3ZWd2WHIzOHRGN041Qm8xbGV3N2t5OTFLcmFGUzFvNDJ0X21IbEZia2FodVE5ZmhibzE5dmgyekNaUWZmc0tNcE5oRHo4QmZSYk90OXFkeWhlRWRXRE1GWmRnNUNkaVk1cXBnN2FzSkQyV2c3YXpWZ05EUldhUnp4Z3UwSWNqUTByWEI4c2FITUlxUzdB0gGfAUFVX3lxTE9yS0Q4V0ZPV19kMlJDcVNSUFBLdVkxRWJmT2pIcGR2dkxPNlpoUlRkWldsZ2xfbHV0aWFSWXp3WWhKbkw4TzVMM3JhVTJBZjVPMDd3WEdXS3cwNnpwMDN0eUJraWxhbmxyaWZzZlUyYnZEWnllMkJ1SG14eVcyRTlUaUxpTTZIM3NGZlJLdF9qRHNicUFLeWZlelBGZjRSVQ?oc=5)
 
 ---
 

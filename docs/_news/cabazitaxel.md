@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Cabazitaxel?">
-<strong>Cabazitaxel</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
+<strong>Cabazitaxel</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 <p><a href="{{ '/drugs/cabazitaxel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (50)
+
+### [Why Burnham preferred pandering to trans activists than talking about Aids on World Aids Day – Susan Dalgety - The Scotsman](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYUZDM1lMS0R4M3hJUDkxU2p1UFNQajV1eUZXTHR2aGJvcXBtTGNVX3pSS3JUSHBmNmgtN21yamtob0NYX21GQTFUU0piYW9uTG1sQ3VJV1FyQ28wbTZCOWZ6T3B5bGg4VWQycUR6U2k4aGFsWlU0dnZZNTllNldmVkhUaWZFRFRxdmZuX004aHNYUGRxbHljT2p1RjhkaVdYVFcwajZPM0tzZG1jQjl1bEpmaVFheEtyY0RseWZQY3Q0UzlTeUdNNHNvR19PRkV4QkJlQm5NejZISXFaZkR3WEthSQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [The Scotsman](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYUZDM1lMS0R4M3hJUDkxU2p1UFNQajV1eUZXTHR2aGJvcXBtTGNVX3pSS3JUSHBmNmgtN21yamtob0NYX21GQTFUU0piYW9uTG1sQ3VJV1FyQ28wbTZCOWZ6T3B5bGg4VWQycUR6U2k4aGFsWlU0dnZZNTllNldmVkhUaWZFRFRxdmZuX004aHNYUGRxbHljT2p1RjhkaVdYVFcwajZPM0tzZG1jQjl1bEpmaVFheEtyY0RseWZQY3Q0UzlTeUdNNHNvR19PRkV4QkJlQm5NejZISXFaZkR3WEthSQ?oc=5)
+
+---
+
+### [JIAS viewpoint for World AIDS Day | The end of AIDS exceptionalism: What must survive? - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjJybXhiTHdPdE1xQlJBRVFMZ2ZmcUVRTzh2V3NWTXd5Y29TLU82SzQyaGt4bXlyeU5fVWp6UnZZSzJTWkVWU0c5UkZ6N3JFN1ktYnpNNkNJQW5ka3JRbTNsNm10NnlidWQwOHkxcDRGV25JTlVhbGdrT2RFVUFPOTBsZURXSHlqamRldkpMdEJaMEtPb0YtUWxCZm5kVnhVQndxZGhXY203UFFpT0xTV2hEOA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjJybXhiTHdPdE1xQlJBRVFMZ2ZmcUVRTzh2V3NWTXd5Y29TLU82SzQyaGt4bXlyeU5fVWp6UnZZSzJTWkVWU0c5UkZ6N3JFN1ktYnpNNkNJQW5ka3JRbTNsNm10NnlidWQwOHkxcDRGV25JTlVhbGdrT2RFVUFPOTBsZURXSHlqamRldkpMdEJaMEtPb0YtUWxCZm5kVnhVQndxZGhXY203UFFpT0xTV2hEOA?oc=5)
+
+---
+
+### [HIV/AIDS richtig verstehen und Stigmatisierung in Schulen abbauen.](https://news.google.com/rss/articles/CBMif0FVX3lxTE01dXNlR2dXZzRDMk55V0d2eXpWalFQWjFCY1RudnVnb0h4bG9UejREbVRCSzNvVDg2RGhvRndMWFJFZm56UFVkaFVjLW9hMlhqamlQQzlpNUg1MG9GR0hxR2Q5RmFLUFRwX0pjUTl4TFdVN1M0VG5iS2RjTEcyNVU?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE01dXNlR2dXZzRDMk55V0d2eXpWalFQWjFCY1RudnVnb0h4bG9UejREbVRCSzNvVDg2RGhvRndMWFJFZm56UFVkaFVjLW9hMlhqamlQQzlpNUg1MG9GR0hxR2Q5RmFLUFRwX0pjUTl4TFdVN1M0VG5iS2RjTEcyNVU?oc=5)
+
+---
 
 ### [Metastatic breast cancer patients survive years longer after experimental treatment - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0hIbUtpLWVETFVMaEhwalpBTU9VeUlrRHFVNFh4bWFVRnFQQnlZR21OQUtkMWxrS0FiM0lrazdGT3JlVVlDYWg4WWhWQUROeE1XTUtla09xQWVZMWREYnlzOFlaZ3kyX1FnREVxR3hjUGlQNVVIamtWYzU4Zkh6ZS0wSFUtcmE0TjRNQnhn?oc=5)
 
@@ -51,6 +81,16 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0hIbUtpLWVETFVMaEhwalpBTU9VeUlrRHFVNFh4bWFVRnFQQnlZR21OQUtkMWxrS0FiM0lrazdGT3JlVVlDYWg4WWhWQUROeE1XTUtla09xQWVZMWREYnlzOFlaZ3kyX1FnREVxR3hjUGlQNVVIamtWYzU4Zkh6ZS0wSFUtcmE0TjRNQnhn?oc=5)
+
+---
+
+### [Katie Thurston Reveals She Was Diagnosed with ADHD amid Breast Cancer Journey - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE05azlXT0ZIRlhtbDdPMTVaYmdnQ1c0ckI4bkFGRFczN1kwWXNJWjk2bnFSUVVvZ0ZnbDBmRk85NmZYZWJqLXZjQmNoQkkwbHJBYTNr?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE05azlXT0ZIRlhtbDdPMTVaYmdnQ1c0ckI4bkFGRFczN1kwWXNJWjk2bnFSUVVvZ0ZnbDBmRk85NmZYZWJqLXZjQmNoQkkwbHJBYTNr?oc=5) · [People.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNemJ0VDhrUzJ0cFNLSXQ4bUY3Qmx2eGZhM2VvMWx3ODctRXVKYmJJeXdXdUgwN29WTHZjVWlrb1RPVk5OeEZQZzJMREpKc1V3MmtNQUVqNVN4X09fTFh0WC0tRXlLU2gtaVBXeWhzQWJvVHhwTFdJRkdheUtEYzk4Y0ZNMFRNTS1zSnVfd01HZkRndkpRUkZfLVBZLVZYNzg4bGNMaVlna0d5VDg?oc=5)
 
 ---
 
@@ -134,6 +174,26 @@ Source: [Clinical Lab Products](https://news.google.com/rss/articles/CBMinAFBVV9
 
 ---
 
+### [LLUH marks World AIDS Day, December 1 - Loma Linda University](https://news.google.com/rss/articles/CBMidkFVX3lxTFBhc2xCVm5lQ2o5aERIUzM0dlZpTmgxRVFKcUo3VEgxSUJDSFpFMWRMaFZ5UTZvU1FSU25waWtjTG83MWFPTlN5OUd4V3IwR0c5dXJwNThyRGl6c09PaGhEZ1hWREpwRzhldDVMRUZTMXJWeERFSWc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Loma Linda University](https://news.google.com/rss/articles/CBMidkFVX3lxTFBhc2xCVm5lQ2o5aERIUzM0dlZpTmgxRVFKcUo3VEgxSUJDSFpFMWRMaFZ5UTZvU1FSU25waWtjTG83MWFPTlN5OUd4V3IwR0c5dXJwNThyRGl6c09PaGhEZ1hWREpwRzhldDVMRUZTMXJWeERFSWc?oc=5)
+
+---
+
+### [World AIDS Day 2026 | Ending AIDS starts with access. We are still here - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXUzcFZDa0pvd3dsTmxReWJ5U252bzhNLXM2TWlsXzI2emJUNlQwZHYtazlPT1NhLW9Cd3FYeFlDRWsxVTFUSTl6RGZsMTdPbEV6TlVmTC1lUHZrZHpyd01FRm1PU041Zm9Tdjh4Q05CZWNGZGJfVzZaUHQ1Ql9JRHRna0pvdklMTUctdDNJZE1BUkJHRDBhVnZYSQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXUzcFZDa0pvd3dsTmxReWJ5U252bzhNLXM2TWlsXzI2emJUNlQwZHYtazlPT1NhLW9Cd3FYeFlDRWsxVTFUSTl6RGZsMTdPbEV6TlVmTC1lUHZrZHpyd01FRm1PU041Zm9Tdjh4Q05CZWNGZGJfVzZaUHQ1Ql9JRHRna0pvdklMTUctdDNJZE1BUkJHRDBhVnZYSQ?oc=5)
+
+---
+
 ### [Honduras: HIV: Medizinische Versorgung verbessern, Diskriminierung bekämpfen - Nachrichtenpool Lateinamerika](https://news.google.com/rss/articles/CBMirwFBVV95cUxOS1Rub0NjQVMySXpKWWtWWl9WZE55QUxOaGZMVVBkQ3hOZVdhc1lFbzJSY0U5dHNKanZCd1htUW1UNHp4YzFSaWdGeTljWXRCTktwX1hUMUgyX0xLUE9xdW1nZUR4Y0tsWEVUdTVMUDN2dGkwSzBZQzFTbGlIY2dkODhMWXdLTl9yTVNod20xcXkxWmd1WXhrOE9RVkRBTV92Y2thQ0JfWHJ1eUVZVV9n?oc=5)
 
 2026-12-04 <span class="news-indication-tag">AIDS</span>
@@ -144,6 +204,16 @@ Source: [Nachrichtenpool Lateinamerika](https://news.google.com/rss/articles/CBM
 
 ---
 
+### [High Court Aids Foreign Arbitration Evidence - William Fry](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcDg1VWJ4TDVuUFBMQlU4RTMxSU4wTmp1Nlluem0xTGc2dGZPMmo4bTduWUl0WGxOTG1zWUc5OUlOSVE5T3YwaS1QUjRKcXNkYU5LVTlhdnlYNDBNc2UzcFlJVWlwVDdQaTZ3WTZTRTBramtsVG5Nd0hVNnhLaXJyWXJ2c2I0VlVoeVE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [William Fry](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcDg1VWJ4TDVuUFBMQlU4RTMxSU4wTmp1Nlluem0xTGc2dGZPMmo4bTduWUl0WGxOTG1zWUc5OUlOSVE5T3YwaS1QUjRKcXNkYU5LVTlhdnlYNDBNc2UzcFlJVWlwVDdQaTZ3WTZTRTBramtsVG5Nd0hVNnhLaXJyWXJ2c2I0VlVoeVE?oc=5)
+
+---
+
 ### [A Doctor Says Skin Thickening, Not a Lump, Can Be the First Sign of Lobular Breast Cancer](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUpSNTNmci1SaWRCUXVOS3Q4U19ZdkFPZDlNU0FaMUFIemt3bmw2clNkWS1XUWdCeHBUR2dtNERGNlJNOGFPNEtXdnRDSUkxeml6djRRS2NvQ29tM21MTnJTRTY0cDk0OU1adTV6ajliR0NXbHhlbjZRYXZhUE1ORlFoNUd4emMzazNRWWpHR1AzYm5TUlJwOEZUckxPVi1XMXc?oc=5)
 
 2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -151,6 +221,46 @@ Source: [Nachrichtenpool Lateinamerika](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [GreaterGood](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUpSNTNmci1SaWRCUXVOS3Q4U19ZdkFPZDlNU0FaMUFIemt3bmw2clNkWS1XUWdCeHBUR2dtNERGNlJNOGFPNEtXdnRDSUkxeml6djRRS2NvQ29tM21MTnJTRTY0cDk0OU1adTV6ajliR0NXbHhlbjZRYXZhUE1ORlFoNUd4emMzazNRWWpHR1AzYm5TUlJwOEZUckxPVi1XMXc?oc=5)
+
+---
+
+### [UK AIDS Memorial Quilt panels go on display at University of Brighton](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlJBcW00b1VlbUp2OEhxWXVoMi10eWtxRVNHUWw0SzV5cTRKT2dlaFJqY0phMW1wVHJsMUlMakhPaVJrYjZNWEpYZFFaTzFHY1p2S0F0OGxDdWlBa1BodmtSRnAzSjZncmtYTnI4LUhqWG1tRUNWZ0VLR0h0V21vVW1YR2VfUlNNX1NNcnBB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [attitude.co.uk](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlJBcW00b1VlbUp2OEhxWXVoMi10eWtxRVNHUWw0SzV5cTRKT2dlaFJqY0phMW1wVHJsMUlMakhPaVJrYjZNWEpYZFFaTzFHY1p2S0F0OGxDdWlBa1BodmtSRnAzSjZncmtYTnI4LUhqWG1tRUNWZ0VLR0h0V21vVW1YR2VfUlNNX1NNcnBB?oc=5)
+
+---
+
+### [HIV/AIDS: Treatment has greatly improved, but ‘the burden is still on the person because of stigma’ - France 24](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZmJUaEs0T2FxdUg4S3ZiZUlDWnZWdEZYVFlBWlJyelU0bDFfWDloMXlneXNfUjIwU2wwV1V4ZHlUQUs0X3Jka2NkdkxMRDBPdVJ6MGRRRDVlTWRIQ0dZS2ZWTG04N3V3bnpJc0ROQ2wxYlRxWlNGdjc0UURGdWpXMVEzc3FzanNueEpOVG0tZGI4bWMyYXYyc21yMDdiNG41aHFuZGVnRklOOV90U0xiYlVWYzV0UkdXeGowZkprZ2k?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [France 24](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZmJUaEs0T2FxdUg4S3ZiZUlDWnZWdEZYVFlBWlJyelU0bDFfWDloMXlneXNfUjIwU2wwV1V4ZHlUQUs0X3Jka2NkdkxMRDBPdVJ6MGRRRDVlTWRIQ0dZS2ZWTG04N3V3bnpJc0ROQ2wxYlRxWlNGdjc0UURGdWpXMVEzc3FzanNueEpOVG0tZGI4bWMyYXYyc21yMDdiNG41aHFuZGVnRklOOV90U0xiYlVWYzV0UkdXeGowZkprZ2k?oc=5)
+
+---
+
+### [Brighton vigil remembers pioneering gay referee who died of Aids - The Argus](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTlZXb2lpVUVrVkR0N1JnUk82X2NKZVV1S0F5UUZPaHR0VUVhb1NmWUlWVDAxY3RxcFhLanZUWFVxU0lNZ3RCWGVRajdranVSM2dld0YtRHozZm5CRllhTnlVaEhlRC15aHB5SXBQcVlXd0Z1akxMakEtdmZqUlZiVWg4RXRnNk1Hbl9kZUp1am1JVmZrQzc5aW40R0pkZTQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [The Argus](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTlZXb2lpVUVrVkR0N1JnUk82X2NKZVV1S0F5UUZPaHR0VUVhb1NmWUlWVDAxY3RxcFhLanZUWFVxU0lNZ3RCWGVRajdranVSM2dld0YtRHozZm5CRllhTnlVaEhlRC15aHB5SXBQcVlXd0Z1akxMakEtdmZqUlZiVWg4RXRnNk1Hbl9kZUp1am1JVmZrQzc5aW40R0pkZTQ?oc=5)
+
+---
+
+### [World AIDS Day 2026: Ending AIDS starts with access - World Health Organization (WHO)](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMjdrUVg4WnF2RDM1enVYZVBsYm9vR1FyTXJLQ3gxdFNwRDItUFNBVjJNNTBGN29IYzlSRkRKR3dtcWw5cWdvMzhVYm92VEVVaVlLNm5ZODVIQ1Vfbm5iMVNQVk9LcGVJYnMtRWF6NjhSd1gza3VrX2pfX21XcXVSeXI2NUY3dERvYjZFaWQ4NmhRRmlGZFE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [World Health Organization (WHO)](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMjdrUVg4WnF2RDM1enVYZVBsYm9vR1FyTXJLQ3gxdFNwRDItUFNBVjJNNTBGN29IYzlSRkRKR3dtcWw5cWdvMzhVYm92VEVVaVlLNm5ZODVIQ1Vfbm5iMVNQVk9LcGVJYnMtRWF6NjhSd1gza3VrX2pfX21XcXVSeXI2NUY3dERvYjZFaWQ4NmhRRmlGZFE?oc=5)
 
 ---
 
@@ -334,6 +444,16 @@ Source: [Steady](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMXZJVmZ6a0
 
 ---
 
+### ["Der Zugang zur Therapie muss lebenslang gewährleistet sein"](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRWVMUW9CNWpOMDNXa0puQld5U09WQTltTERqbUJ1V0VjTHB6N2lFSzE5eHFtTlJ4V3Q2dzFVVEVLcGlzYVdyMUlkaFBEMFJjYTZTWnc5a3JiazltQ3FrdmFGZVdXQ29JaExIdEJfSmV6S0ttRkdwZFhCLTg1TlpMM2FKc2dtMkxqNUF0UmZOR3NVUFlBMVFJM3JaMEdvQk9WOUZNLUhyeWxsYU4xWHNN?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [rbb24.de](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRWVMUW9CNWpOMDNXa0puQld5U09WQTltTERqbUJ1V0VjTHB6N2lFSzE5eHFtTlJ4V3Q2dzFVVEVLcGlzYVdyMUlkaFBEMFJjYTZTWnc5a3JiazltQ3FrdmFGZVdXQ29JaExIdEJfSmV6S0ttRkdwZFhCLTg1TlpMM2FKc2dtMkxqNUF0UmZOR3NVUFlBMVFJM3JaMEdvQk9WOUZNLUhyeWxsYU4xWHNN?oc=5)
+
+---
+
 ### [Welt-Aids-Tag – Fernziel HIV-Heilung](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2ZIVHYxRlQyNUFMT2I3cGpjelRKZFlsem9OQmQtRFY5T2x5RzJvd01uZEtnbnU1Sk5hV0tqNGp4WElObF9YeHRyVzBMd3JsUWdfbHIyNjJ1aDZsNVFUdGtsVU1aNkVlSFJiV09mckxYWFhfakdacVZ5SXZ5bGVJVG9TQ2wtTDN4?oc=5)
 
 2026-12-01 <span class="news-indication-tag">AIDS</span>
@@ -344,6 +464,16 @@ Source: [nd-aktuell.de](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2Z
 
 ---
 
+### [Welt-Aids-Tag: Zwei Drittel der Deutschen waren noch nie beim HIV-Test - Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaFpGWDlFN0pNUkVpNnNxY3lZaVpfU3FvcDMzTVIzM1d6T2UwSVlyV2k0UW9BSXRpdGFXNDFZQTNzR0hCamR6aDdCZUFYTTNmV0xPclA4cmNlVlNYak1KaE9QS2ExVUxyTFRvbXJZMGpEV2xXa3ZiM3NaYXZVUXJHNjNXLTdBZGRqQ0RiSlljWmJTdEhyUHFLUWlsaUNJNGxSUmEtZ1FJT05WYWtydzRMc1JFYzZsenlSVjVHYU1kckZLejNkcFUwOGxFV3BqdFBGLS11ZmlUT0Z2bHBXZGFpOTRxV3Y3R28?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaFpGWDlFN0pNUkVpNnNxY3lZaVpfU3FvcDMzTVIzM1d6T2UwSVlyV2k0UW9BSXRpdGFXNDFZQTNzR0hCamR6aDdCZUFYTTNmV0xPclA4cmNlVlNYak1KaE9QS2ExVUxyTFRvbXJZMGpEV2xXa3ZiM3NaYXZVUXJHNjNXLTdBZGRqQ0RiSlljWmJTdEhyUHFLUWlsaUNJNGxSUmEtZ1FJT05WYWtydzRMc1JFYzZsenlSVjVHYU1kckZLejNkcFUwOGxFV3BqdFBGLS11ZmlUT0Z2bHBXZGFpOTRxV3Y3R28?oc=5)
+
+---
+
 ### [Welt-Aids-Tag: Zwei Drittel der Deutschen waren noch nie beim HIV-Test - Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRV9kTEcwMFJBVTA3aGlMLWRTci04NXo1QzMyU0tCYWVnWUV6a0RUOW5hbVljdlU4ek10UlJ6V3Z1Yk5Hc2YtT2FRVGlSdTBRcUMxU2NlX2tveHlaemstaTF0VFM4UGNJcWN0WEhYcktTaVRzYVhnc0dCMzZMNVo3aHBTbTZGLWktX2FkYTUwRXprZ3QxR24zdVliRTJMT2FZWnFuS2hUeDIta1NuaGtJTGRDNlhueGRCV3hjQndDdEFtUHZJSndLWXZhMUJXa1pwRnE4V0phT0RKMVR6LUdVVTNzNA?oc=5)
 
 2026-12-01 <span class="news-indication-tag">AIDS</span>
@@ -351,6 +481,16 @@ Source: [nd-aktuell.de](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2Z
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRV9kTEcwMFJBVTA3aGlMLWRTci04NXo1QzMyU0tCYWVnWUV6a0RUOW5hbVljdlU4ek10UlJ6V3Z1Yk5Hc2YtT2FRVGlSdTBRcUMxU2NlX2tveHlaemstaTF0VFM4UGNJcWN0WEhYcktTaVRzYVhnc0dCMzZMNVo3aHBTbTZGLWktX2FkYTUwRXprZ3QxR24zdVliRTJMT2FZWnFuS2hUeDIta1NuaGtJTGRDNlhueGRCV3hjQndDdEFtUHZJSndLWXZhMUJXa1pwRnE4V0phT0RKMVR6LUdVVTNzNA?oc=5)
+
+---
+
+### [HIV heute gut behandelbar, aber oft spät erkannt: Warum Experten mehr Testangebote auf dem Land fordern](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWGFESGR5dEVvZFBHNGpnZGM5R1RhNXB6cmd0T3JSNG93UkhPbEk5RTFPWF9zdHRSTm41bmdKMlF1b2o4NS00YW42ZUpIMVI0cVJwckM1LU94czN0Wm5QT0c3dG5nTXZFV1psLUZyd1paM1h5Wk9VWktFNFZNZFFTWGwydHZnVzJRbzk1Z3B5aG9FSldhNjR2LTJMN2ExaUVMY3IxbTZyVU95YjU0d0xka2dGRFZldTZsdUNSZ3F1WVNLSl82aXdvcA?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [tagesschau.de](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWGFESGR5dEVvZFBHNGpnZGM5R1RhNXB6cmd0T3JSNG93UkhPbEk5RTFPWF9zdHRSTm41bmdKMlF1b2o4NS00YW42ZUpIMVI0cVJwckM1LU94czN0Wm5QT0c3dG5nTXZFV1psLUZyd1paM1h5Wk9VWktFNFZNZFFTWGwydHZnVzJRbzk1Z3B5aG9FSldhNjR2LTJMN2ExaUVMY3IxbTZyVU95YjU0d0xka2dGRFZldTZsdUNSZ3F1WVNLSl82aXdvcA?oc=5)
 
 ---
 
@@ -401,126 +541,6 @@ Source: [NDR.de](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2Y1ZGNW4zY1
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [WEB.DE](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmstMExkeDcwZUU5aktzS1gwSHhqSEN3NW1LX00zZlN5eFYxclNTZjRuX0pJcnBDX3Q3SEZnSUx4ZzA2aG1ZQk5GeEhocDloX0I3V0RJMWNwMGRPcmgycGlnVGpmb21pWExqU0R2VnVPcXlwV3pjclRhVXJqV2h5Q1lFSEdHOUEwRHFXdVo4Nk5tTnhiR0RJUFZxR1RuMWhUdkpXdlNrcw?oc=5)
-
----
-
-### [Welt-Aids-Tag am 1. Dezember: Diese Aktionen sind in Karlsruhe geplant](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNDdLRTFfQlNMcWFKMXFGSXlydTQ0S0xpRUhjQlU1S085Z3pkRzBMZlZ4bEJwWEhrUW5aQzZtNkliSHpXWkRiT2ZxbVY1U2VPR3lObjdEbjVTUXI1R214QTE4U3RfNXJMZk12OEFaTDJjekhJWUhIQkVkdzBXTGU0VldUMkt4TWVLdmZHci15TDROWlBPa1VLdjk5YWYyU3d0RHdVNmNic0VTWURRZ1RveXhTaGd5UHo2ck9ldndsU1UwbzhCLW4yM1hXQlkyaXVRMEp2RHhzM2l3UG5JOFE?oc=5)
-
-2026-11-30 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [ka-news](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNDdLRTFfQlNMcWFKMXFGSXlydTQ0S0xpRUhjQlU1S085Z3pkRzBMZlZ4bEJwWEhrUW5aQzZtNkliSHpXWkRiT2ZxbVY1U2VPR3lObjdEbjVTUXI1R214QTE4U3RfNXJMZk12OEFaTDJjekhJWUhIQkVkdzBXTGU0VldUMkt4TWVLdmZHci15TDROWlBPa1VLdjk5YWYyU3d0RHdVNmNic0VTWURRZ1RveXhTaGd5UHo2ck9ldndsU1UwbzhCLW4yM1hXQlkyaXVRMEp2RHhzM2l3UG5JOFE?oc=5)
-
----
-
-### [Studie: Fortschritte bei HIV-Prävention in deutscher queerer Community – aber nicht für alle](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSVUd4eUotOGdxOU1yVkhSWHI3NDVNdlBfaDV6d0RXUzVQR3cyQzFjS3VLLTdSVUNsWnlWRUZ6RG9iYUFtQ3NPR2lsWjRmU2pTTDlSVllSZHVwWjFu?oc=5)
-
-2026-11-27 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Queer.de](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSVUd4eUotOGdxOU1yVkhSWHI3NDVNdlBfaDV6d0RXUzVQR3cyQzFjS3VLLTdSVUNsWnlWRUZ6RG9iYUFtQ3NPR2lsWjRmU2pTTDlSVllSZHVwWjFu?oc=5)
-
----
-
-### [Würzburg: Rote Schleife und Aktionen zum Welt-Aids-Tag](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU2JiOWpUX1E2S0c0Z21uY1N2QllMYktnX1ZUQ056Y0pLN1FUQjlyM3BvRjRsc2ZpSGcyMWpUdzN1UGV2aUVINHZadWh2WUdsUXlqVEZfbTV5dWZjZTkwLTBEbGNEcDdMSjFZaHcxQWpCTVhwZXBubnNvZlBQeUNZSjdwbTk5OFNOU0pHS3JuTHZJYUczbmRJX01McDYweE1NcnZ6SGZUZU5vbGFkMmJDTk1HUQ?oc=5)
-
-2026-11-26 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Main-Post](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU2JiOWpUX1E2S0c0Z21uY1N2QllMYktnX1ZUQ056Y0pLN1FUQjlyM3BvRjRsc2ZpSGcyMWpUdzN1UGV2aUVINHZadWh2WUdsUXlqVEZfbTV5dWZjZTkwLTBEbGNEcDdMSjFZaHcxQWpCTVhwZXBubnNvZlBQeUNZSjdwbTk5OFNOU0pHS3JuTHZJYUczbmRJX01McDYweE1NcnZ6SGZUZU5vbGFkMmJDTk1HUQ?oc=5)
-
----
-
-### [Can AI spot breast cancer earlier? NHS launches world's largest trial to find out](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DVG51OTFEMnpJNHd0eWZRZjNyVkxfQ180UFYySF9xejlSdE5TazNTRFJvRGZyTzVTeDV2MTh1MFplLUtXTlMtWlpxbi02WS1yY19MaGM1UWpLOUNwM1E?oc=5)
-
-2026-11-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DVG51OTFEMnpJNHd0eWZRZjNyVkxfQ180UFYySF9xejlSdE5TazNTRFJvRGZyTzVTeDV2MTh1MFplLUtXTlMtWlpxbi02WS1yY19MaGM1UWpLOUNwM1E?oc=5)
-
----
-
-### ['Her youth went against her': Family of teen who died from cancer hope legacy saves lives - STV News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdlY5cG50U1YydlUzNktvaEVJNW1wOF9BRW9HYi1Rb0owOHJma1RHR0FxUVJkcC1BclhSSDJpZEh2YWxRdlZ4eXhyUk1vMXZxd0dhbG42TFNYLWR1UlF0WUc1MUhwd1NqZFVVUHNIN25WVTJEQWtGSnZ2SjNlVEYwTWRkX0s3aVROZFIza3Q0V0FBemR3ZlllWUlTT0JFTllVZGw1ZmJ0dnBWUy14MlZIbjNIUGJhdnhITG5n?oc=5)
-
-2026-11-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [STV News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdlY5cG50U1YydlUzNktvaEVJNW1wOF9BRW9HYi1Rb0owOHJma1RHR0FxUVJkcC1BclhSSDJpZEh2YWxRdlZ4eXhyUk1vMXZxd0dhbG42TFNYLWR1UlF0WUc1MUhwd1NqZFVVUHNIN25WVTJEQWtGSnZ2SjNlVEYwTWRkX0s3aVROZFIza3Q0V0FBemR3ZlllWUlTT0JFTllVZGw1ZmJ0dnBWUy14MlZIbjNIUGJhdnhITG5n?oc=5)
-
----
-
-### ['Nobody knew Isla was dying, now she might change that for others'](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jdU9ZbFNBUTBLRlR6WGhhQmhHWnhXdkJoRkFSaGp4X2xWeDlWUE8yeUxqSUhKdlBjSHYwYm5tbHV5OER2ZXR4RVRSY2FobHI0VHVjbDhUU05xYUhJakE?oc=5)
-
-2026-11-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jdU9ZbFNBUTBLRlR6WGhhQmhHWnhXdkJoRkFSaGp4X2xWeDlWUE8yeUxqSUhKdlBjSHYwYm5tbHV5OER2ZXR4RVRSY2FobHI0VHVjbDhUU05xYUhJakE?oc=5)
-
----
-
-### [Mum told she has until Christmas to live after giving birth early for cancer treatment - Northamptonshire Telegraph](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaUc0bE1qc3Y4OVlSNEVrczkxcDIzWEpFSzNUZ1JBWUI3dVpoa0hWT09GaGNUdC1oekUxSFFGZmpPRVhBNjBpMFBOZW0zSDJpeXU4bUdXR0k5RktBbGxfNUdHcXVvRG1vN2ZwQ2VZLVZsOHZ1dzNaaGpUYlBsTVd6QmQyd3JhVGU4cllIYjdqNXJkTVgtVlJfaDA3eWxpNUt3RGJ4eTg0VVBQOElhS1lFV2JUNmNiUFNlWWQ3TmE2ampqNHJoQ1ZaTEhSR2U2aW5sUnlLdHJBMU1wUHM?oc=5)
-
-2026-11-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Northamptonshire Telegraph](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaUc0bE1qc3Y4OVlSNEVrczkxcDIzWEpFSzNUZ1JBWUI3dVpoa0hWT09GaGNUdC1oekUxSFFGZmpPRVhBNjBpMFBOZW0zSDJpeXU4bUdXR0k5RktBbGxfNUdHcXVvRG1vN2ZwQ2VZLVZsOHZ1dzNaaGpUYlBsTVd6QmQyd3JhVGU4cllIYjdqNXJkTVgtVlJfaDA3eWxpNUt3RGJ4eTg0VVBQOElhS1lFV2JUNmNiUFNlWWQ3TmE2ampqNHJoQ1ZaTEhSR2U2aW5sUnlLdHJBMU1wUHM?oc=5)
-
----
-
-### ['I gave birth 9 weeks early for urgent cancer treatment - now I won't live past Christmas' - The Mirror](https://news.google.com/rss/articles/CBMidEFVX3lxTE9XNlo0TTlJZm5ybGRMUlFxTThDU01QVkNKUWRQZ2NkcXZDV1B1ajNMdjZyWVVrbE1ST00xZVVQWTdHNkV4UnNISjJsYzBzSXhpWmxpWjhpY08xVmxaaEFfRnJyWXBTOHVtR015VFJDUmRoR2xC0gF6QVVfeXFMTlBjdWhYWmxKUkg2NVgxZllmWE5tYWZ3N0k4YnhUWEVMamNkRTBnM1B2TlVYVDh3akpJaEYxbnp4VU1Hb2g2U1kwWUxJNmNuY2xBMHRZUjNDVllEXzNwaHM4Y3NBMUlySDJmTHhka0tyUmM0Q1h1Z3BpVUE?oc=5)
-
-2026-11-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMidEFVX3lxTE9XNlo0TTlJZm5ybGRMUlFxTThDU01QVkNKUWRQZ2NkcXZDV1B1ajNMdjZyWVVrbE1ST00xZVVQWTdHNkV4UnNISjJsYzBzSXhpWmxpWjhpY08xVmxaaEFfRnJyWXBTOHVtR015VFJDUmRoR2xC0gF6QVVfeXFMTlBjdWhYWmxKUkg2NVgxZllmWE5tYWZ3N0k4YnhUWEVMamNkRTBnM1B2TlVYVDh3akpJaEYxbnp4VU1Hb2g2U1kwWUxJNmNuY2xBMHRZUjNDVllEXzNwaHM4Y3NBMUlySDJmTHhka0tyUmM0Q1h1Z3BpVUE?oc=5)
-
----
-
-### [Saturation genome editing of BRCA1 across cell types improves interpretation of variant pathogenicity](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xdGl4SXQ5X3J6VG5vSzFxa0JDM3UybzFsMFU1VmdiTzBQdmZOVmFQelpwVWMwazBOTklUQk9qR3pYeHptV3p0V0plZXpmLXNFcDFOdkdRejBSNmtpY2ZJ?oc=5)
-
-2026-11-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xdGl4SXQ5X3J6VG5vSzFxa0JDM3UybzFsMFU1VmdiTzBQdmZOVmFQelpwVWMwazBOTklUQk9qR3pYeHptV3p0V0plZXpmLXNFcDFOdkdRejBSNmtpY2ZJ?oc=5)
-
----
-
-### ['Fear won't protect you from breast cancer' says survivor](https://news.google.com/rss/articles/CBMiXkFVX3lxTE45aW9ibTVRUG1RRl9hSnVGbENHVTNtWFlIS3ItM1kwMFotbHpiWWd1NDNBMnJZWUJBamdwZ2ducGxQbm5wTVBGMnJkd0VZbTZZdEhaZnA0TTdENGZhZmc?oc=5)
-
-2026-11-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE45aW9ibTVRUG1RRl9hSnVGbENHVTNtWFlIS3ItM1kwMFotbHpiWWd1NDNBMnJZWUJBamdwZ2ducGxQbm5wTVBGMnJkd0VZbTZZdEhaZnA0TTdENGZhZmc?oc=5)
-
----
-
-### ['Cancer treatment plummeted me into menopause'](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wd282c042WC1fSG11U3NUSGNIT2E4VERlSXliV0h3OHRxZFNUcjVNUVZNaWtZOFN2NEdvZk1iNkgxamhDR08wRVpiUjNxQnhYNkFkZ04tM0tEQnlXX3c?oc=5)
-
-2026-11-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wd282c042WC1fSG11U3NUSGNIT2E4VERlSXliV0h3OHRxZFNUcjVNUVZNaWtZOFN2NEdvZk1iNkgxamhDR08wRVpiUjNxQnhYNkFkZ04tM0tEQnlXX3c?oc=5)
-
----
-
-### [Can your love for sweets affect your long-term health? Understanding the sugar–obesity–cancer connection - The Times of India](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTUluakhEejhGd2gxNVB3V0pWel9iY3hGSlBlY2xwaXFRNWhvNUd2RzBheGNTcnpjaW1oazFKa2MxZXFnSjNkM0lDLXFUVThFUEY2cXI2VUV5MnBTZ1EtZU1mb1FueG1BU282NHQxT2I2eTlBNmNWVlJ0QU41YUVRemphMml1MDNmYTJObWxjbWZld09nOXhyRWp3S0gtRGJ2Wm51MzVyUi1UczU2N0x2MWNRa3pYSnBZSjRLNjZmODRuWEpMMUxDQTRBUGh0SjRKY3NKWDNPY2lFOExyYXBaOGJTQUZUNFBxZS1CVnpRSnktVl9nMEFvUGh5N0FXZ9IBhgJBVV95cUxQa1hkT1hHVGtodmQ0STBPRnlGalNoNkdwTEdZVjl5WmpSMmJ4ZVhpT3Rxa1E3RktkYzdpZGRTaE5SVkNvZ0Z0b2tndE1CQ3dkSG05M01YV0QxM1FzZ2dSaGZkc3E4NWtoYXlJaGFpZjBpcXhlejZRMnVxX2prSm40MHI4REpZMTdsZTRIZHk5ajJ6TU9zbWdkRG9xZ2VBZVc2N3VncXhtNWNwV3ZDTnRNMHdTV2VnZ0pnOVFKSGxma21NSGFVMXJ4S3hkYmpCYkVCYUhVNThUV2xRelJhSmJRNlV1SUVfejN3TDRJb082bUR0OFVrWGNwbVJTV0VsRUx5M3FFbnJB?oc=5)
-
-2026-11-06 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTUluakhEejhGd2gxNVB3V0pWel9iY3hGSlBlY2xwaXFRNWhvNUd2RzBheGNTcnpjaW1oazFKa2MxZXFnSjNkM0lDLXFUVThFUEY2cXI2VUV5MnBTZ1EtZU1mb1FueG1BU282NHQxT2I2eTlBNmNWVlJ0QU41YUVRemphMml1MDNmYTJObWxjbWZld09nOXhyRWp3S0gtRGJ2Wm51MzVyUi1UczU2N0x2MWNRa3pYSnBZSjRLNjZmODRuWEpMMUxDQTRBUGh0SjRKY3NKWDNPY2lFOExyYXBaOGJTQUZUNFBxZS1CVnpRSnktVl9nMEFvUGh5N0FXZ9IBhgJBVV95cUxQa1hkT1hHVGtodmQ0STBPRnlGalNoNkdwTEdZVjl5WmpSMmJ4ZVhpT3Rxa1E3RktkYzdpZGRTaE5SVkNvZ0Z0b2tndE1CQ3dkSG05M01YV0QxM1FzZ2dSaGZkc3E4NWtoYXlJaGFpZjBpcXhlejZRMnVxX2prSm40MHI4REpZMTdsZTRIZHk5ajJ6TU9zbWdkRG9xZ2VBZVc2N3VncXhtNWNwV3ZDTnRNMHdTV2VnZ0pnOVFKSGxma21NSGFVMXJ4S3hkYmpCYkVCYUhVNThUV2xRelJhSmJRNlV1SUVfejN3TDRJb082bUR0OFVrWGNwbVJTV0VsRUx5M3FFbnJB?oc=5)
 
 ---
 

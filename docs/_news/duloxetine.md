@@ -44,13 +44,33 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 
 ## Related News (50)
 
-### [Diabete. Dal 31 dicembre cessa la commercializzazione dell’insulina NovoMix 50. L’avviso dell’Aifa - Quotidiano Sanità](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVkp0NDdlZWxOQThBMlJzWVJUSjVRRjZZZm0xc05KUThPX1B2dHN2M0VRZnZIYVZyYm5YQmhvSGZnOFg2R05KNjktcE95R2JpVkxLak1BOG9EYnZtNVJsNzFyRG43QWIxYUc5dkNDc2MwSlRiVWEwX2ZCWlBmZkFBdEZsQmk1am1VaEFVU2Q1dW0tdXdrY3NUMlk3Q003NnVqQUd1Y3lENE5ja1B1QmhDVGM5eTc1RU16X3JSOFJTb0NKTldSMzYxVUNVT1FnQTR5Zk12TTB2TXFScjBU?oc=5)
+### [Identifican 56 genes asociados con la depresión adolescente y revelan su vínculo con la pubertad - Gizmodo en Español](https://news.google.com/rss/articles/CBMiygFBVV95cUxOem1jdjJOYzdvS2luT0J2aE5SUmh6ZUM0WjZHTVVVMXBINzFDTml1N2JuRDdqbVJCRnVhY1I1enNfWHlhM29XbDF3ZUxCVGFOZFdaVUQ2ckd4SjByanQ2cTVCWHFFRHZjaVcxZlRnTXkxVHg0ZXh3RlNISzhSNjNaMEsxelhlTHpjVk1rZ1pXeTJ3cWR6WEVuazM3UG93cnZaSEZDRGphN3BaVlNlZ29IYmxOVDl5VFRHUklVYlFIdHo3LTk1UkNiTF93?oc=5)
 
-2026-12-04 <span class="news-indication-tag">diabete</span>
+2026-12-05 <span class="news-indication-tag">depresión</span>
 
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+<span class="news-basis">Link: “depresión” → original (approved) indication</span>
 
-Source: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVkp0NDdlZWxOQThBMlJzWVJUSjVRRjZZZm0xc05KUThPX1B2dHN2M0VRZnZIYVZyYm5YQmhvSGZnOFg2R05KNjktcE95R2JpVkxLak1BOG9EYnZtNVJsNzFyRG43QWIxYUc5dkNDc2MwSlRiVWEwX2ZCWlBmZkFBdEZsQmk1am1VaEFVU2Q1dW0tdXdrY3NUMlk3Q003NnVqQUd1Y3lENE5ja1B1QmhDVGM5eTc1RU16X3JSOFJTb0NKTldSMzYxVUNVT1FnQTR5Zk12TTB2TXFScjBU?oc=5)
+Source: [Gizmodo en Español](https://news.google.com/rss/articles/CBMiygFBVV95cUxOem1jdjJOYzdvS2luT0J2aE5SUmh6ZUM0WjZHTVVVMXBINzFDTml1N2JuRDdqbVJCRnVhY1I1enNfWHlhM29XbDF3ZUxCVGFOZFdaVUQ2ckd4SjByanQ2cTVCWHFFRHZjaVcxZlRnTXkxVHg0ZXh3RlNISzhSNjNaMEsxelhlTHpjVk1rZ1pXeTJ3cWR6WEVuazM3UG93cnZaSEZDRGphN3BaVlNlZ29IYmxOVDl5VFRHUklVYlFIdHo3LTk1UkNiTF93?oc=5)
+
+---
+
+### [Una guía para un adecuado tratamiento de la Insulina Basal en personas con diabetes tipo 2](https://news.google.com/rss/articles/CBMivgFBVV95cUxNazFfWkpJSDNBZWdUSVdQZzRqM2NKZ0t1LTJsblVoMWRKSDhMc2RHLWVJdGR0ZDNVRkRQeTBXc3MxM2thZllpaFNxYTlTUXJ4UXdrMkV1ckd6MkFnWlZDeG1RZXV2R1RxREhYRU1xeDBOaUI5ZFh0SU1BQndIR01CYlR5a1NweEdGNEU2RHNka1ZScGJkdmFPUEpVY3RHS0tXMUhYZTg0UVRaSE5Gb0h0TzlqMnIyTUFkNnFsWGxB?oc=5)
+
+2026-12-05 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Geriatricarea](https://news.google.com/rss/articles/CBMivgFBVV95cUxNazFfWkpJSDNBZWdUSVdQZzRqM2NKZ0t1LTJsblVoMWRKSDhMc2RHLWVJdGR0ZDNVRkRQeTBXc3MxM2thZllpaFNxYTlTUXJ4UXdrMkV1ckd6MkFnWlZDeG1RZXV2R1RxREhYRU1xeDBOaUI5ZFh0SU1BQndIR01CYlR5a1NweEdGNEU2RHNka1ZScGJkdmFPUEpVY3RHS0tXMUhYZTg0UVRaSE5Gb0h0TzlqMnIyTUFkNnFsWGxB?oc=5)
+
+---
+
+### [Wissenschaft - Studie zeigt Zusammenhang zwischen Luftverschmutzung und Diabetes](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV0dOTUJ2VDZjV2R1RDBiMlR4akk4RWRpcTFya21oYV9VOEhERkNyV0ZJaURCWl9qMVUySmkyel9aME5ZNmVKRTNQMGh0X3ZrWTdub25YOXAzYXVzNXFhaXBKZjJ5MmNYYnNYTzdWNDhSdWtXOHBYRVNpdzdVYkZoclVWelNEemRMcWhNTU9yb05semxKY0hTN1FuRmxIRVdVZDctb1YwSU85WVU5bE9TTW41WHFlbU90eUV0SU9hMkZ4c3l3NVRWeVU0dDBNemZ6dFQ1VnVINWNnRml1cXphTVhldmtjdw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [radioeins](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV0dOTUJ2VDZjV2R1RDBiMlR4akk4RWRpcTFya21oYV9VOEhERkNyV0ZJaURCWl9qMVUySmkyel9aME5ZNmVKRTNQMGh0X3ZrWTdub25YOXAzYXVzNXFhaXBKZjJ5MmNYYnNYTzdWNDhSdWtXOHBYRVNpdzdVYkZoclVWelNEemRMcWhNTU9yb05semxKY0hTN1FuRmxIRVdVZDctb1YwSU85WVU5bE9TTW41WHFlbU90eUV0SU9hMkZ4c3l3NVRWeVU0dDBNemZ6dFQ1VnVINWNnRml1cXphTVhldmtjdw?oc=5)
 
 ---
 
@@ -91,6 +111,26 @@ Source: [20 Minutos](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWjBjdE
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [ANSA](https://news.google.com/rss/articles/CBMimAJBVV95cUxQaFdHRm1NSGwtVEZuQW8tNDBabGJ6bFNGMnVyR1RYRk0zZktIUzQ0ZjVOWXB5LVdpMUs0TFhDOGt5NnNmbjY1YUM4UmZ2aUlKa21lOWg3VkpMemFobFZMQVB3LWdBYS1lQXJGWWhtSVYyUEU5OFRPRkc0UEtvR09sYXlSZTl1YTZQVWMwMXJGbzltUHBpeEpULTMzUEFXRnNha0Nzd09vNjViUTlxaGd5QThFZ0RXOHJTck9jNlppdzl0eEl5WVM0bmhjLXlENTBDZkpZZmNPdk4yRkZDSU02em9HVk9SbzdQTEJWU2xETVlaWFRPZWhEbHBxZ09kcXRRaU9GQ241bHVVYnNaMFdzSGR3cHg5eVB5?oc=5)
+
+---
+
+### [GLP-1s Can Reduce Muscle Mass, but Can Protein Help?](https://news.google.com/rss/articles/CBMinAFBVV95cUxPelozQUxFVnh5NHVFYzZINElla1d4NEo2S0dkSExQNWhHOWxNSExMVVhtNUZCUGNxelFIRTdJcG1wRWNxdjMteHJUMkpETk93NmdmNUoyS0cxYXBDWldzTDVFcDU2RXNaeVZMOFdCN2I4NnVxVnB4amZkTDhld2hHb2g0VFNqOG5fMW11WTNOQ2hub2ZBVDlXdU1OMVE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxPelozQUxFVnh5NHVFYzZINElla1d4NEo2S0dkSExQNWhHOWxNSExMVVhtNUZCUGNxelFIRTdJcG1wRWNxdjMteHJUMkpETk93NmdmNUoyS0cxYXBDWldzTDVFcDU2RXNaeVZMOFdCN2I4NnVxVnB4amZkTDhld2hHb2g0VFNqOG5fMW11WTNOQ2hub2ZBVDlXdU1OMVE?oc=5)
+
+---
+
+### [Diabete. Dal 31 dicembre cessa la commercializzazione dell’insulina NovoMix 50. L’avviso dell’Aifa - Quotidiano Sanità](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVkp0NDdlZWxOQThBMlJzWVJUSjVRRjZZZm0xc05KUThPX1B2dHN2M0VRZnZIYVZyYm5YQmhvSGZnOFg2R05KNjktcE95R2JpVkxLak1BOG9EYnZtNVJsNzFyRG43QWIxYUc5dkNDc2MwSlRiVWEwX2ZCWlBmZkFBdEZsQmk1am1VaEFVU2Q1dW0tdXdrY3NUMlk3Q003NnVqQUd1Y3lENE5ja1B1QmhDVGM5eTc1RU16X3JSOFJTb0NKTldSMzYxVUNVT1FnQTR5Zk12TTB2TXFScjBU?oc=5)
+
+2026-12-03 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVkp0NDdlZWxOQThBMlJzWVJUSjVRRjZZZm0xc05KUThPX1B2dHN2M0VRZnZIYVZyYm5YQmhvSGZnOFg2R05KNjktcE95R2JpVkxLak1BOG9EYnZtNVJsNzFyRG43QWIxYUc5dkNDc2MwSlRiVWEwX2ZCWlBmZkFBdEZsQmk1am1VaEFVU2Q1dW0tdXdrY3NUMlk3Q003NnVqQUd1Y3lENE5ja1B1QmhDVGM5eTc1RU16X3JSOFJTb0NKTldSMzYxVUNVT1FnQTR5Zk12TTB2TXFScjBU?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTnhwak
 <span class="news-basis">Link: “depresión” → original (approved) indication</span>
 
 Source: [The New Barcelona Post](https://news.google.com/rss/articles/CBMinAFBVV95cUxOR1l0Yko5X3hYY0Y5Xy1qWEJ4VHBvNGVmYUVtRkozblRrSG5lWWpWdGR3eFRSRnltcF9UeWg4cTUzcDNDcERGWXRxd2Q2LVpTQWpSby1hZHQ3Nk5GeGRwWW9DdTdKVDB5N2NKUXJlaU5hd3dnQWxoQTh6aEVrcC1zeDRfV2M5S0psODlidDFMNlJNRGV5dGwybm9qSnc?oc=5)
-
----
-
-### [Diabete di tipo 1 e obesità, con tirzepatide si può ridurre il fabbisogno di insulina? Cosa dice la ricerca](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWWtTNlZfSVpTU1Z2WmxEZHVodEJzT2tXVmVpZlNxdVhsemIzbVR2V2JnZ0sxcHcyVHhCTDI2cThSVU5HbDh2SEFNLURlVnJQZUk2Y1FQcUdYR3htQ2F0Y1JaZTNxSjVaWEJFQkRvbE9JQjdIRUVLdDVmWW5wUmV6VmxFalhrck9YeGFMV1YtdjlGNFB4aF9qY2E3OFZaWE9NQURfS0lnclk3VGY4UkhiNnFDV2JQS24yQVJvUEM5dEo3WHNpUnVVaW5KZF9EN2R3TnBLbEVKQm8yZGE3cEVmV3ZBVlhBeWtScjNrUUJ3eW5NSW5fWW9XTA?oc=5)
-
-2026-11-27 <span class="news-drug-tag">Tirzepatide</span> <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [Mondosanità](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWWtTNlZfSVpTU1Z2WmxEZHVodEJzT2tXVmVpZlNxdVhsemIzbVR2V2JnZ0sxcHcyVHhCTDI2cThSVU5HbDh2SEFNLURlVnJQZUk2Y1FQcUdYR3htQ2F0Y1JaZTNxSjVaWEJFQkRvbE9JQjdIRUVLdDVmWW5wUmV6VmxFalhrck9YeGFMV1YtdjlGNFB4aF9qY2E3OFZaWE9NQURfS0lnclk3VGY4UkhiNnFDV2JQS24yQVJvUEM5dEo3WHNpUnVVaW5KZF9EN2R3TnBLbEVKQm8yZGE3cEVmV3ZBVlhBeWtScjNrUUJ3eW5NSW5fWW9XTA?oc=5)
-
----
-
-### [Morgendlicher Mundtrockenheit: Wann ist sie ein subtiles Warnsignal für Diabetes?](https://news.google.com/rss/articles/CBMijwFBVV95cUxNX2t6UmtrN1B2Z1UxaU5KaEQ5Q3RJazlWV0ZtMTE1VDNOempGWlJ0bXZFU0RfYWFSdjIyYmpxeG5aYi1ZZU02N19EQnN3REJMMU1RZ1g0cVVNX3lPbk1zS2lrNm1ENzlqUG5vcDRnTjdMTlM0aEVNa0JLTjQ5YjF5UUlWUUZJSDBqRHhOaHgtOA?oc=5)
-
-2026-11-27 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNX2t6UmtrN1B2Z1UxaU5KaEQ5Q3RJazlWV0ZtMTE1VDNOempGWlJ0bXZFU0RfYWFSdjIyYmpxeG5aYi1ZZU02N19EQnN3REJMMU1RZ1g0cVVNX3lPbk1zS2lrNm1ENzlqUG5vcDRnTjdMTlM0aEVNa0JLTjQ5YjF5UUlWUUZJSDBqRHhOaHgtOA?oc=5)
-
----
-
-### [Metformina e carenza di vitamina B12: i segnali che si confondono con il diabete e quali esami fare](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYUFDM2tqRWpBTmlOakJha0ZpWjdPZV9GalZKVEo5WWhWS2dRUnNpREZIdldJa2hzZnp5clRwV25ia0tzVXMweXJLbjFweHoycDZZU2U4SzdFRlhMaFBjVUNvZnNvaDBrbnJxb0VUYzJpUXl1UFpqTjdpeFFtYWlkVUFURXd3ZjBFUGlhbmZKV1g0NS0wS05oQjFVam9iZGJWTGk2cktTRFQtNGhCVFRjLU9ieG1GTEFtUE9MaUoyOEN5WkwydlBDa0RTVWpEYWx2X3RqQ2FEeUJLRWxp?oc=5)
-
-2026-11-27 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [My-personaltrainer](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYUFDM2tqRWpBTmlOakJha0ZpWjdPZV9GalZKVEo5WWhWS2dRUnNpREZIdldJa2hzZnp5clRwV25ia0tzVXMweXJLbjFweHoycDZZU2U4SzdFRlhMaFBjVUNvZnNvaDBrbnJxb0VUYzJpUXl1UFpqTjdpeFFtYWlkVUFURXd3ZjBFUGlhbmZKV1g0NS0wS05oQjFVam9iZGJWTGk2cktTRFQtNGhCVFRjLU9ieG1GTEFtUE9MaUoyOEN5WkwydlBDa0RTVWpEYWx2X3RqQ2FEeUJLRWxp?oc=5)
-
----
-
-### [El uso de fármacos como Ozempic se desplaza de diabetes a la obesidad en Europa, según EMA - SWI swissinfo.ch](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNGNKbWNxYzYyTU9DNmRpcEFFUXRQckFkekFHN0hwUHhGQnM1S05Qc3lYbElReDNVSnVwNUwzUFAwR1NhbzhNVzBtOTNLSmtGV1AybnlmeFA2UU9TUElWczNMMUV5V2JtR3Vpb3ZJN0lZU1FCSnMzcTlIandYcHkwcnZVaC0yeFlNQlRfdk9WMERLQ1VyZkl3TE9hS1VGNlhOSmFiRXhxalg1TEcwUGozNHRUWndjYXJHeDFxcVVSVXNMX3NicVBSdFBRYU51WEpTSl91SXR4WQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [SWI swissinfo.ch](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNGNKbWNxYzYyTU9DNmRpcEFFUXRQckFkekFHN0hwUHhGQnM1S05Qc3lYbElReDNVSnVwNUwzUFAwR1NhbzhNVzBtOTNLSmtGV1AybnlmeFA2UU9TUElWczNMMUV5V2JtR3Vpb3ZJN0lZU1FCSnMzcTlIandYcHkwcnZVaC0yeFlNQlRfdk9WMERLQ1VyZkl3TE9hS1VGNlhOSmFiRXhxalg1TEcwUGozNHRUWndjYXJHeDFxcVVSVXNMX3NicVBSdFBRYU51WEpTSl91SXR4WQ?oc=5)
 
 ---
 

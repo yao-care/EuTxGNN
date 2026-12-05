@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "depressione (depression) News"
+title: "depresión (depression) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about depressione (depression). 38 articles, 2 related drugs."
+description: "Health news about depresión (depression). 39 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
-# depressione (depression) News
+# depresión (depression) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about depressione (depression)?">
-<strong>depressione (depression)</strong> currently has <strong>38 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about depresión (depression)?">
+<strong>depresión (depression)</strong> currently has <strong>39 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “depressione” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “depresión” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “depressione” and lis
 </ul>
 </div>
 
-## Related News (38)
+## Related News (39)
+
+### [Identifican 56 genes asociados con la depresión adolescente y revelan su vínculo con la pubertad - Gizmodo en Español](https://news.google.com/rss/articles/CBMiygFBVV95cUxOem1jdjJOYzdvS2luT0J2aE5SUmh6ZUM0WjZHTVVVMXBINzFDTml1N2JuRDdqbVJCRnVhY1I1enNfWHlhM29XbDF3ZUxCVGFOZFdaVUQ2ckd4SjByanQ2cTVCWHFFRHZjaVcxZlRnTXkxVHg0ZXh3RlNISzhSNjNaMEsxelhlTHpjVk1rZ1pXeTJ3cWR6WEVuazM3UG93cnZaSEZDRGphN3BaVlNlZ29IYmxOVDl5VFRHUklVYlFIdHo3LTk1UkNiTF93?oc=5)
+
+2026-12-05
+
+Source: [Gizmodo en Español](https://news.google.com/rss/articles/CBMiygFBVV95cUxOem1jdjJOYzdvS2luT0J2aE5SUmh6ZUM0WjZHTVVVMXBINzFDTml1N2JuRDdqbVJCRnVhY1I1enNfWHlhM29XbDF3ZUxCVGFOZFdaVUQ2ckd4SjByanQ2cTVCWHFFRHZjaVcxZlRnTXkxVHg0ZXh3RlNISzhSNjNaMEsxelhlTHpjVk1rZ1pXeTJ3cWR6WEVuazM3UG93cnZaSEZDRGphN3BaVlNlZ29IYmxOVDl5VFRHUklVYlFIdHo3LTk1UkNiTF93?oc=5)
+
+---
 
 ### [Depressione adolescenti, identificati 56 geni associati: legami con le psicosi da adulti](https://news.google.com/rss/articles/CBMihgJBVV95cUxOdmc3UmxqZy1nWW42NmxidGNmb2JGeXYyRHhCQ1ZGWUtfS1NzU3BtSTRmSFc4cGlQVnljUnpucklvR3FVYzVOSWQ2c2hPOTJOZ1ZuSExQUDhOb2FaeUhmUmRRSURHbDNQX0U3Qy05MFh5SXd1OGpIV1IwZzdCcHhCNC1keGFaejVoMVNwbjZ2WXpmYUdFY3BqQ1ppZlBEVG9VWGhRNmhrT0FOa0N4anU5cGZHQ0FtbkpSbVNVeHZZNXNmQXRhcnlGZlFEaXBVdXNnREFmcDJWMUsxZE5seVRTQzFRaXR2Ymd0QzZycndBZG1TYjhObVVwNnZuVmVPU3NqN0Nsdl9R0gGLAkFVX3lxTE1aQU02SzMtLXh3YzBmQjB0WE5neW1HUWd3aGYybWlzUm54VnJSMXdjT1doS0lsU0V6T2RFREhaVjB1RU1MVUFHZmVRT1lNdHA5TFRBUkJmb29BUEZDSWZ1WnJOTFpvUDNRWEZZSXJuczhOZUNYY2dqWEw5ZEtTOFFJZVBwamgxaUFlOThXQVZGRUlJd2pfNDhNQTVybXp3NTdPd3pKQlBwUmlCQUVIOWs4c0VTSlRJSGx5TzJBSG5FWlpCYmZQX2QzOHplR2NGSUx3dGZ2S09LVXNrazFibU5iZkJzWFYtRXVDeVNaampFYkRHbnUzNElCNkttd096X3NJTFQ3WkQ5VE1yYw?oc=5)
 

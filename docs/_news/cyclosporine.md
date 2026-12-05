@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>9 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>12 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (12)
 
 ### [Nemours Surgeons Treat 11-Year-Old for Brain Aneurysm](https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1RXdW5qbDViWTlfWFV1M3k1bF9LSlNBMWdxOVpIODk1eXM5ZzUxVm9WdFc4anpRcVA1d0dlajBHVGtYVmJXN0tUQ0dlSmhtd2g1RHluXzN0ZV8yckZJV1J5RU1pNk16QU80bl95Y2NmTzhVRU1ENk1hUVFwMkdtaVd4d01lalYxVGVYekJrQVNhc2xIdFVOUHgtWW1pMjhh?oc=5)
 
@@ -68,6 +68,16 @@ Source: [Hoodline](https://news.google.com/rss/articles/CBMirAFBVV95cUxQX2dJaGtC
 <span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxOREh1LTdULUlfOTcxTlBzUzl4V0czeFc0cFQ2RlhEVGpBX0xBSnVsZ2JVdW41S2FXU1lNQUpBSzRuN1BBcU5OS3MtSkQzbVVzNjRHQzI5aXZzTWhvX05EQmJDb3FjQWVfTE9DREtkS3QxaklKSHlldzNXYmtxR0FybmE4ams1TjlPaXo4dVBGR2ZDYjRVRjl2ZUZHbDdNLWc?oc=5)
+
+---
+
+### [DWP lists 46 eye conditions that could make you eligible for £700 plus PIP payment - North Wales Live](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzRFUUF4bjV3SzY5Q1BaaU9KWmtuMTlDZkRKQllBejlCbVE3cXlmclo4WTE4N1BoWVQ1UjJYb0dHQkFwRmhZUDhzRzE4SFpyLUllNUV4VDE5UVFuNEtwZ1ZFNjFxU29vNVRhcWZwVVcxTUhZM3h4UjQ1d0tiQ1RPRHBTc25UMVd1MWt6dXFQUQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">eye conditions</span>
+
+<span class="news-basis">Link: “eye conditions” → original (approved) indication</span>
+
+Source: [North Wales Live](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzRFUUF4bjV3SzY5Q1BaaU9KWmtuMTlDZkRKQllBejlCbVE3cXlmclo4WTE4N1BoWVQ1UjJYb0dHQkFwRmhZUDhzRzE4SFpyLUllNUV4VDE5UVFuNEtwZ1ZFNjFxU29vNVRhcWZwVVcxTUhZM3h4UjQ1d0tiQ1RPRHBTc25UMVd1MWt6dXFQUQ?oc=5)
 
 ---
 
@@ -101,6 +111,16 @@ Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.c
 
 ---
 
+### [DWP lists 46 eye conditions that could qualify for up to £748 a month in PIP - Chronicle Live](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWV9uME03cnJ2OFI5b0lyTXl0NE1wZ1FIcWtFYXZRSTBfeEVjN1FfLW80MlQ5VlJFMVpwSmdkeTN3OTZXOEJFTURiLVJ1c19vUGVBZVlySEZud0NKbWd0Sm5Vc3hGMEwwSmRLQVpvN0tJOUtCWlJtbEFEQ3E5ZmhWa01VUlpkWEhuaEdqRGhaa0szZ9IBlwFBVV95cUxOcE1EV3N3V3lVclp0Z215eTJObkVVTk1EbzhNbHUtd3d2MDhzbFBPUFBKay1OMTAxcDZqMGU1SFU0dzRuaUgwcHZncWJ6YUxWa1FHU3V5S1pQVWV4OUxTRDBLX05JbWY4Snk4RFA2YnF4Ykx1V2t1NUZqSlAtbEFfOEtzdUpSRVdfcVJkZDhmZmRKbmpsMmxB?oc=5)
+
+2026-12-02 <span class="news-indication-tag">eye conditions</span>
+
+<span class="news-basis">Link: “eye conditions” → original (approved) indication</span>
+
+Source: [Chronicle Live](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWV9uME03cnJ2OFI5b0lyTXl0NE1wZ1FIcWtFYXZRSTBfeEVjN1FfLW80MlQ5VlJFMVpwSmdkeTN3OTZXOEJFTURiLVJ1c19vUGVBZVlySEZud0NKbWd0Sm5Vc3hGMEwwSmRLQVpvN0tJOUtCWlJtbEFEQ3E5ZmhWa01VUlpkWEhuaEdqRGhaa0szZ9IBlwFBVV95cUxOcE1EV3N3V3lVclp0Z215eTJObkVVTk1EbzhNbHUtd3d2MDhzbFBPUFBKay1OMTAxcDZqMGU1SFU0dzRuaUgwcHZncWJ6YUxWa1FHU3V5S1pQVWV4OUxTRDBLX05JbWY4Snk4RFA2YnF4Ykx1V2t1NUZqSlAtbEFfOEtzdUpSRVdfcVJkZDhmZmRKbmpsMmxB?oc=5)
+
+---
+
 ### [Case report details infectious cerebral aneurysm found two days after normal MRI](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNby1fbkI5a0hFbVcyTGdpd1FiYzVTakpLSXlINjZiZlNIcGhiRm02VEJLcEY2Q3BBTkQ2QjRNTjVqMVlYU0JMa0hkMWNDM19wLVAyOWJDRlJ5Nk9YRzVLZ0JTRGRsaGNVaU9fUzU3ZVlnSVF2SmVPUEd4X19RcmFETGpQdE9fS0Nlb2l0aHBiRy1UYjVUazV4aW1FbGRhNW13bHdPN0djVEU?oc=5)
 
 2026-12-02 <span class="news-indication-tag">cerebral aneurysm</span>
@@ -108,6 +128,16 @@ Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.c
 <span class="news-basis">Link: “cerebral aneurysm” → predicted indication “brain aneurysm” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNby1fbkI5a0hFbVcyTGdpd1FiYzVTakpLSXlINjZiZlNIcGhiRm02VEJLcEY2Q3BBTkQ2QjRNTjVqMVlYU0JMa0hkMWNDM19wLVAyOWJDRlJ5Nk9YRzVLZ0JTRGRsaGNVaU9fUzU3ZVlnSVF2SmVPUEd4X19RcmFETGpQdE9fS0Nlb2l0aHBiRy1UYjVUazV4aW1FbGRhNW13bHdPN0djVEU?oc=5)
+
+---
+
+### [DWP confirms full list of 46 eye conditions that qualify for £748 monthly payment - Manchester Evening News](https://news.google.com/rss/articles/CBMimgFBVV95cUxNUWRuenM3ZWd2WHIzOHRGN041Qm8xbGV3N2t5OTFLcmFGUzFvNDJ0X21IbEZia2FodVE5ZmhibzE5dmgyekNaUWZmc0tNcE5oRHo4QmZSYk90OXFkeWhlRWRXRE1GWmRnNUNkaVk1cXBnN2FzSkQyV2c3YXpWZ05EUldhUnp4Z3UwSWNqUTByWEI4c2FITUlxUzdB0gGfAUFVX3lxTE9yS0Q4V0ZPV19kMlJDcVNSUFBLdVkxRWJmT2pIcGR2dkxPNlpoUlRkWldsZ2xfbHV0aWFSWXp3WWhKbkw4TzVMM3JhVTJBZjVPMDd3WEdXS3cwNnpwMDN0eUJraWxhbmxyaWZzZlUyYnZEWnllMkJ1SG14eVcyRTlUaUxpTTZIM3NGZlJLdF9qRHNicUFLeWZlelBGZjRSVQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">eye conditions</span>
+
+<span class="news-basis">Link: “eye conditions” → original (approved) indication</span>
+
+Source: [Manchester Evening News](https://news.google.com/rss/articles/CBMimgFBVV95cUxNUWRuenM3ZWd2WHIzOHRGN041Qm8xbGV3N2t5OTFLcmFGUzFvNDJ0X21IbEZia2FodVE5ZmhibzE5dmgyekNaUWZmc0tNcE5oRHo4QmZSYk90OXFkeWhlRWRXRE1GWmRnNUNkaVk1cXBnN2FzSkQyV2c3YXpWZ05EUldhUnp4Z3UwSWNqUTByWEI4c2FITUlxUzdB0gGfAUFVX3lxTE9yS0Q4V0ZPV19kMlJDcVNSUFBLdVkxRWJmT2pIcGR2dkxPNlpoUlRkWldsZ2xfbHV0aWFSWXp3WWhKbkw4TzVMM3JhVTJBZjVPMDd3WEdXS3cwNnpwMDN0eUJraWxhbmxyaWZzZlUyYnZEWnllMkJ1SG14eVcyRTlUaUxpTTZIM3NGZlJLdF9qRHNicUFLeWZlelBGZjRSVQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "pancreatitis News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about pancreatitis. 2 articles, 1 related drugs."
+description: "Health news about pancreatitis. 3 articles, 1 related drugs."
 permalink: /news/pancreatitis/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # pancreatitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about pancreatitis?">
-<strong>pancreatitis</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>pancreatitis</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “pancreatitis” and li
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [The Chronic Pancreatitis (CP) Market is Projected to Reach $7.05 Billion by 2030 with Positive Industry Prospects](https://news.google.com/rss/articles/CBMingFBVV95cUxPdmItREk0blRuTG9YdUxnM3ZGck5RaTZHUkxkbHRLY295SGhQWnBBOWszRzB6SlpJVV9CdWE4VV9MY2JjX01ocTVNWjVmMG5DWHNBdzlJYVk0MkFGX3gydGNFV2JIWnpnN2RNR2pQcjFQZ2xLNEJVeG1WWUsxdnp2V0tyY2lWUlh0WUp6dTVESGFlWjlBUUgxeHA4TlQyZw?oc=5)
 
 2026-12-02
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxPdmItREk0blRuTG9YdUxnM3ZGck5RaTZHUkxkbHRLY295SGhQWnBBOWszRzB6SlpJVV9CdWE4VV9MY2JjX01ocTVNWjVmMG5DWHNBdzlJYVk0MkFGX3gydGNFV2JIWnpnN2RNR2pQcjFQZ2xLNEJVeG1WWUsxdnp2V0tyY2lWUlh0WUp6dTVESGFlWjlBUUgxeHA4TlQyZw?oc=5)
+
+---
+
+### [Endoscopic ultrasound severity links to reduced fecal elastase in suspected chronic pancreatitis](https://news.google.com/rss/articles/CBMivgFBVV95cUxPTFE3bW5CRXdLbUVQeG5RRjROeklqTHhZWHN1T25jQm5zTnM3c3NIQlFSUE95OHk0NmZFTVRFbzlpcWd4aktWUWRydktZQ0ctQ2hkQWJuTTNKRVdnUzNGNjhrc2U2aEVRQmZhOXIyMl9OenA5RHFpTGFXZUtnSE9Mb2NObVVjd3JEN0pBNUFqSnA4UnZQYmZKY1BrSnVwMGJ6SWZSdHR4aFJ4NHFDYnp6bFFkRWZzeGtXUTNMZHpR?oc=5)
+
+2026-12-02
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivgFBVV95cUxPTFE3bW5CRXdLbUVQeG5RRjROeklqTHhZWHN1T25jQm5zTnM3c3NIQlFSUE95OHk0NmZFTVRFbzlpcWd4aktWUWRydktZQ0ctQ2hkQWJuTTNKRVdnUzNGNjhrc2U2aEVRQmZhOXIyMl9OenA5RHFpTGFXZUtnSE9Mb2NObVVjd3JEN0pBNUFqSnA4UnZQYmZKY1BrSnVwMGJ6SWZSdHR4aFJ4NHFDYnp6bFFkRWZzeGtXUTNMZHpR?oc=5)
 
 ---
 

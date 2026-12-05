@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Dexrazoxane?">
-<strong>Dexrazoxane</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Dexrazoxane</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,13 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <li>laryngitis</li>
 <li>urinary tract infection (disease)</li>
 <li>pyelonephritis</li>
-<li>cystitis</li>
+<li class="indication-matched">cystitis<span class="indication-tag">📰 cystitis</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [Bronchitis Treatment Market Expected to Grow at a 7.4% CAGR Until 2030](https://news.google.com/rss/articles/CBMiogFBVV95cUxNME9JMmJRZjUwXzlkdzZkcHlaWnFRV2hEa2gyaHA0dTNoQUxzSUhMVktTNWhUTmJoVklRNmhvYW03LUdxUlhVV0lsWmJIY3pMTmhJMHY3bFJBX1hPYzJaUnVCZ3VqWU5WeElGckJkT0VEdGJRX0RfcXhsN1ZJb0tKbmc5MVVNX2ROQVNCVVZNZnYzb3A3NUhxN1RYN0pPSVRJWkE?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxNME9JMmJRZjUwXzlkdzZkcHlaWnFRV2hEa2gyaHA0dTNoQUxzSUhMVktTNWhUTmJoVklRNmhvYW03LUdxUlhVV0lsWmJIY3pMTmhJMHY3bFJBX1hPYzJaUnVCZ3VqWU5WeElGckJkT0VEdGJRX0RfcXhsN1ZJb0tKbmc5MVVNX2ROQVNCVVZNZnYzb3A3NUhxN1RYN0pPSVRJWkE?oc=5)
+
+---
+
+### [Bladder Amyloidosis and Eosinophilic Cystitis Coexist in Newly Documented Case Report](https://news.google.com/rss/articles/CBMirwFBVV95cUxQd1FueHRGaWZlTTlhY1VKSjJRWi1MNzJ1OTJjTzc1a3MtTnN2ajJHaGM1UWZDVXBvTTdOZTR1R0VXdGRLd3RfU1VnQzJhbFFfQ2w1dDZETzdiZk9TMTJEXzJUTkNsWnlTSFVjTzN6eWZCOGpLbHlzWkN2bDIzR3FMNFptZEdjNm1TWVFPWlZNbFBpanVUVk1tTWZfX1ZNOXJTZEhCaWNHR2lhdHNWM0JZ?oc=5)
+
+2026-11-28 <span class="news-indication-tag">cystitis</span>
+
+<span class="news-basis">Link: “cystitis” → predicted indication “cystitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxQd1FueHRGaWZlTTlhY1VKSjJRWi1MNzJ1OTJjTzc1a3MtTnN2ajJHaGM1UWZDVXBvTTdOZTR1R0VXdGRLd3RfU1VnQzJhbFFfQ2w1dDZETzdiZk9TMTJEXzJUTkNsWnlTSFVjTzN6eWZCOGpLbHlzWkN2bDIzR3FMNFptZEdjNm1TWVFPWlZNbFBpanVUVk1tTWZfX1ZNOXJTZEhCaWNHR2lhdHNWM0JZ?oc=5)
 
 ---
 

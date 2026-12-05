@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Sofosbuvir?">
-<strong>Sofosbuvir</strong> currently has <strong>24 news articles</strong>, with 8 predicted indications.
+<strong>Sofosbuvir</strong> currently has <strong>37 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,57 @@ This page combines the AI-predicted indications for Sofosbuvir with the latest h
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (37)
+
+### [Why Burnham preferred pandering to trans activists than talking about Aids on World Aids Day – Susan Dalgety - The Scotsman](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYUZDM1lMS0R4M3hJUDkxU2p1UFNQajV1eUZXTHR2aGJvcXBtTGNVX3pSS3JUSHBmNmgtN21yamtob0NYX21GQTFUU0piYW9uTG1sQ3VJV1FyQ28wbTZCOWZ6T3B5bGg4VWQycUR6U2k4aGFsWlU0dnZZNTllNldmVkhUaWZFRFRxdmZuX004aHNYUGRxbHljT2p1RjhkaVdYVFcwajZPM0tzZG1jQjl1bEpmaVFheEtyY0RseWZQY3Q0UzlTeUdNNHNvR19PRkV4QkJlQm5NejZISXFaZkR3WEthSQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [The Scotsman](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYUZDM1lMS0R4M3hJUDkxU2p1UFNQajV1eUZXTHR2aGJvcXBtTGNVX3pSS3JUSHBmNmgtN21yamtob0NYX21GQTFUU0piYW9uTG1sQ3VJV1FyQ28wbTZCOWZ6T3B5bGg4VWQycUR6U2k4aGFsWlU0dnZZNTllNldmVkhUaWZFRFRxdmZuX004aHNYUGRxbHljT2p1RjhkaVdYVFcwajZPM0tzZG1jQjl1bEpmaVFheEtyY0RseWZQY3Q0UzlTeUdNNHNvR19PRkV4QkJlQm5NejZISXFaZkR3WEthSQ?oc=5)
+
+---
+
+### [JIAS viewpoint for World AIDS Day | The end of AIDS exceptionalism: What must survive? - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjJybXhiTHdPdE1xQlJBRVFMZ2ZmcUVRTzh2V3NWTXd5Y29TLU82SzQyaGt4bXlyeU5fVWp6UnZZSzJTWkVWU0c5UkZ6N3JFN1ktYnpNNkNJQW5ka3JRbTNsNm10NnlidWQwOHkxcDRGV25JTlVhbGdrT2RFVUFPOTBsZURXSHlqamRldkpMdEJaMEtPb0YtUWxCZm5kVnhVQndxZGhXY203UFFpT0xTV2hEOA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjJybXhiTHdPdE1xQlJBRVFMZ2ZmcUVRTzh2V3NWTXd5Y29TLU82SzQyaGt4bXlyeU5fVWp6UnZZSzJTWkVWU0c5UkZ6N3JFN1ktYnpNNkNJQW5ka3JRbTNsNm10NnlidWQwOHkxcDRGV25JTlVhbGdrT2RFVUFPOTBsZURXSHlqamRldkpMdEJaMEtPb0YtUWxCZm5kVnhVQndxZGhXY203UFFpT0xTV2hEOA?oc=5)
+
+---
+
+### [HIV/AIDS richtig verstehen und Stigmatisierung in Schulen abbauen.](https://news.google.com/rss/articles/CBMif0FVX3lxTE01dXNlR2dXZzRDMk55V0d2eXpWalFQWjFCY1RudnVnb0h4bG9UejREbVRCSzNvVDg2RGhvRndMWFJFZm56UFVkaFVjLW9hMlhqamlQQzlpNUg1MG9GR0hxR2Q5RmFLUFRwX0pjUTl4TFdVN1M0VG5iS2RjTEcyNVU?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE01dXNlR2dXZzRDMk55V0d2eXpWalFQWjFCY1RudnVnb0h4bG9UejREbVRCSzNvVDg2RGhvRndMWFJFZm56UFVkaFVjLW9hMlhqamlQQzlpNUg1MG9GR0hxR2Q5RmFLUFRwX0pjUTl4TFdVN1M0VG5iS2RjTEcyNVU?oc=5)
+
+---
+
+### [LLUH marks World AIDS Day, December 1 - Loma Linda University](https://news.google.com/rss/articles/CBMidkFVX3lxTFBhc2xCVm5lQ2o5aERIUzM0dlZpTmgxRVFKcUo3VEgxSUJDSFpFMWRMaFZ5UTZvU1FSU25waWtjTG83MWFPTlN5OUd4V3IwR0c5dXJwNThyRGl6c09PaGhEZ1hWREpwRzhldDVMRUZTMXJWeERFSWc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Loma Linda University](https://news.google.com/rss/articles/CBMidkFVX3lxTFBhc2xCVm5lQ2o5aERIUzM0dlZpTmgxRVFKcUo3VEgxSUJDSFpFMWRMaFZ5UTZvU1FSU25waWtjTG83MWFPTlN5OUd4V3IwR0c5dXJwNThyRGl6c09PaGhEZ1hWREpwRzhldDVMRUZTMXJWeERFSWc?oc=5)
+
+---
+
+### [World AIDS Day 2026 | Ending AIDS starts with access. We are still here - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXUzcFZDa0pvd3dsTmxReWJ5U252bzhNLXM2TWlsXzI2emJUNlQwZHYtazlPT1NhLW9Cd3FYeFlDRWsxVTFUSTl6RGZsMTdPbEV6TlVmTC1lUHZrZHpyd01FRm1PU041Zm9Tdjh4Q05CZWNGZGJfVzZaUHQ1Ql9JRHRna0pvdklMTUctdDNJZE1BUkJHRDBhVnZYSQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXUzcFZDa0pvd3dsTmxReWJ5U252bzhNLXM2TWlsXzI2emJUNlQwZHYtazlPT1NhLW9Cd3FYeFlDRWsxVTFUSTl6RGZsMTdPbEV6TlVmTC1lUHZrZHpyd01FRm1PU041Zm9Tdjh4Q05CZWNGZGJfVzZaUHQ1Ql9JRHRna0pvdklMTUctdDNJZE1BUkJHRDBhVnZYSQ?oc=5)
+
+---
 
 ### [Honduras: HIV: Medizinische Versorgung verbessern, Diskriminierung bekämpfen - Nachrichtenpool Lateinamerika](https://news.google.com/rss/articles/CBMirwFBVV95cUxOS1Rub0NjQVMySXpKWWtWWl9WZE55QUxOaGZMVVBkQ3hOZVdhc1lFbzJSY0U5dHNKanZCd1htUW1UNHp4YzFSaWdGeTljWXRCTktwX1hUMUgyX0xLUE9xdW1nZUR4Y0tsWEVUdTVMUDN2dGkwSzBZQzFTbGlIY2dkODhMWXdLTl9yTVNod20xcXkxWmd1WXhrOE9RVkRBTV92Y2thQ0JfWHJ1eUVZVV9n?oc=5)
 
@@ -49,6 +99,56 @@ This page combines the AI-predicted indications for Sofosbuvir with the latest h
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Nachrichtenpool Lateinamerika](https://news.google.com/rss/articles/CBMirwFBVV95cUxOS1Rub0NjQVMySXpKWWtWWl9WZE55QUxOaGZMVVBkQ3hOZVdhc1lFbzJSY0U5dHNKanZCd1htUW1UNHp4YzFSaWdGeTljWXRCTktwX1hUMUgyX0xLUE9xdW1nZUR4Y0tsWEVUdTVMUDN2dGkwSzBZQzFTbGlIY2dkODhMWXdLTl9yTVNod20xcXkxWmd1WXhrOE9RVkRBTV92Y2thQ0JfWHJ1eUVZVV9n?oc=5)
+
+---
+
+### [High Court Aids Foreign Arbitration Evidence - William Fry](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcDg1VWJ4TDVuUFBMQlU4RTMxSU4wTmp1Nlluem0xTGc2dGZPMmo4bTduWUl0WGxOTG1zWUc5OUlOSVE5T3YwaS1QUjRKcXNkYU5LVTlhdnlYNDBNc2UzcFlJVWlwVDdQaTZ3WTZTRTBramtsVG5Nd0hVNnhLaXJyWXJ2c2I0VlVoeVE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [William Fry](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcDg1VWJ4TDVuUFBMQlU4RTMxSU4wTmp1Nlluem0xTGc2dGZPMmo4bTduWUl0WGxOTG1zWUc5OUlOSVE5T3YwaS1QUjRKcXNkYU5LVTlhdnlYNDBNc2UzcFlJVWlwVDdQaTZ3WTZTRTBramtsVG5Nd0hVNnhLaXJyWXJ2c2I0VlVoeVE?oc=5)
+
+---
+
+### [UK AIDS Memorial Quilt panels go on display at University of Brighton](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlJBcW00b1VlbUp2OEhxWXVoMi10eWtxRVNHUWw0SzV5cTRKT2dlaFJqY0phMW1wVHJsMUlMakhPaVJrYjZNWEpYZFFaTzFHY1p2S0F0OGxDdWlBa1BodmtSRnAzSjZncmtYTnI4LUhqWG1tRUNWZ0VLR0h0V21vVW1YR2VfUlNNX1NNcnBB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [attitude.co.uk](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlJBcW00b1VlbUp2OEhxWXVoMi10eWtxRVNHUWw0SzV5cTRKT2dlaFJqY0phMW1wVHJsMUlMakhPaVJrYjZNWEpYZFFaTzFHY1p2S0F0OGxDdWlBa1BodmtSRnAzSjZncmtYTnI4LUhqWG1tRUNWZ0VLR0h0V21vVW1YR2VfUlNNX1NNcnBB?oc=5)
+
+---
+
+### [HIV/AIDS: Treatment has greatly improved, but ‘the burden is still on the person because of stigma’ - France 24](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZmJUaEs0T2FxdUg4S3ZiZUlDWnZWdEZYVFlBWlJyelU0bDFfWDloMXlneXNfUjIwU2wwV1V4ZHlUQUs0X3Jka2NkdkxMRDBPdVJ6MGRRRDVlTWRIQ0dZS2ZWTG04N3V3bnpJc0ROQ2wxYlRxWlNGdjc0UURGdWpXMVEzc3FzanNueEpOVG0tZGI4bWMyYXYyc21yMDdiNG41aHFuZGVnRklOOV90U0xiYlVWYzV0UkdXeGowZkprZ2k?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [France 24](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZmJUaEs0T2FxdUg4S3ZiZUlDWnZWdEZYVFlBWlJyelU0bDFfWDloMXlneXNfUjIwU2wwV1V4ZHlUQUs0X3Jka2NkdkxMRDBPdVJ6MGRRRDVlTWRIQ0dZS2ZWTG04N3V3bnpJc0ROQ2wxYlRxWlNGdjc0UURGdWpXMVEzc3FzanNueEpOVG0tZGI4bWMyYXYyc21yMDdiNG41aHFuZGVnRklOOV90U0xiYlVWYzV0UkdXeGowZkprZ2k?oc=5)
+
+---
+
+### [Brighton vigil remembers pioneering gay referee who died of Aids - The Argus](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTlZXb2lpVUVrVkR0N1JnUk82X2NKZVV1S0F5UUZPaHR0VUVhb1NmWUlWVDAxY3RxcFhLanZUWFVxU0lNZ3RCWGVRajdranVSM2dld0YtRHozZm5CRllhTnlVaEhlRC15aHB5SXBQcVlXd0Z1akxMakEtdmZqUlZiVWg4RXRnNk1Hbl9kZUp1am1JVmZrQzc5aW40R0pkZTQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [The Argus](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTlZXb2lpVUVrVkR0N1JnUk82X2NKZVV1S0F5UUZPaHR0VUVhb1NmWUlWVDAxY3RxcFhLanZUWFVxU0lNZ3RCWGVRajdranVSM2dld0YtRHozZm5CRllhTnlVaEhlRC15aHB5SXBQcVlXd0Z1akxMakEtdmZqUlZiVWg4RXRnNk1Hbl9kZUp1am1JVmZrQzc5aW40R0pkZTQ?oc=5)
+
+---
+
+### [World AIDS Day 2026: Ending AIDS starts with access - World Health Organization (WHO)](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMjdrUVg4WnF2RDM1enVYZVBsYm9vR1FyTXJLQ3gxdFNwRDItUFNBVjJNNTBGN29IYzlSRkRKR3dtcWw5cWdvMzhVYm92VEVVaVlLNm5ZODVIQ1Vfbm5iMVNQVk9LcGVJYnMtRWF6NjhSd1gza3VrX2pfX21XcXVSeXI2NUY3dERvYjZFaWQ4NmhRRmlGZFE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [World Health Organization (WHO)](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMjdrUVg4WnF2RDM1enVYZVBsYm9vR1FyTXJLQ3gxdFNwRDItUFNBVjJNNTBGN29IYzlSRkRKR3dtcWw5cWdvMzhVYm92VEVVaVlLNm5ZODVIQ1Vfbm5iMVNQVk9LcGVJYnMtRWF6NjhSd1gza3VrX2pfX21XcXVSeXI2NUY3dERvYjZFaWQ4NmhRRmlGZFE?oc=5)
 
 ---
 
@@ -162,6 +262,16 @@ Source: [Steady](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMXZJVmZ6a0
 
 ---
 
+### ["Der Zugang zur Therapie muss lebenslang gewährleistet sein"](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRWVMUW9CNWpOMDNXa0puQld5U09WQTltTERqbUJ1V0VjTHB6N2lFSzE5eHFtTlJ4V3Q2dzFVVEVLcGlzYVdyMUlkaFBEMFJjYTZTWnc5a3JiazltQ3FrdmFGZVdXQ29JaExIdEJfSmV6S0ttRkdwZFhCLTg1TlpMM2FKc2dtMkxqNUF0UmZOR3NVUFlBMVFJM3JaMEdvQk9WOUZNLUhyeWxsYU4xWHNN?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [rbb24.de](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRWVMUW9CNWpOMDNXa0puQld5U09WQTltTERqbUJ1V0VjTHB6N2lFSzE5eHFtTlJ4V3Q2dzFVVEVLcGlzYVdyMUlkaFBEMFJjYTZTWnc5a3JiazltQ3FrdmFGZVdXQ29JaExIdEJfSmV6S0ttRkdwZFhCLTg1TlpMM2FKc2dtMkxqNUF0UmZOR3NVUFlBMVFJM3JaMEdvQk9WOUZNLUhyeWxsYU4xWHNN?oc=5)
+
+---
+
 ### [Welt-Aids-Tag – Fernziel HIV-Heilung](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2ZIVHYxRlQyNUFMT2I3cGpjelRKZFlsem9OQmQtRFY5T2x5RzJvd01uZEtnbnU1Sk5hV0tqNGp4WElObF9YeHRyVzBMd3JsUWdfbHIyNjJ1aDZsNVFUdGtsVU1aNkVlSFJiV09mckxYWFhfakdacVZ5SXZ5bGVJVG9TQ2wtTDN4?oc=5)
 
 2026-12-01 <span class="news-indication-tag">AIDS</span>
@@ -172,6 +282,16 @@ Source: [nd-aktuell.de](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2Z
 
 ---
 
+### [Welt-Aids-Tag: Zwei Drittel der Deutschen waren noch nie beim HIV-Test - Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaFpGWDlFN0pNUkVpNnNxY3lZaVpfU3FvcDMzTVIzM1d6T2UwSVlyV2k0UW9BSXRpdGFXNDFZQTNzR0hCamR6aDdCZUFYTTNmV0xPclA4cmNlVlNYak1KaE9QS2ExVUxyTFRvbXJZMGpEV2xXa3ZiM3NaYXZVUXJHNjNXLTdBZGRqQ0RiSlljWmJTdEhyUHFLUWlsaUNJNGxSUmEtZ1FJT05WYWtydzRMc1JFYzZsenlSVjVHYU1kckZLejNkcFUwOGxFV3BqdFBGLS11ZmlUT0Z2bHBXZGFpOTRxV3Y3R28?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaFpGWDlFN0pNUkVpNnNxY3lZaVpfU3FvcDMzTVIzM1d6T2UwSVlyV2k0UW9BSXRpdGFXNDFZQTNzR0hCamR6aDdCZUFYTTNmV0xPclA4cmNlVlNYak1KaE9QS2ExVUxyTFRvbXJZMGpEV2xXa3ZiM3NaYXZVUXJHNjNXLTdBZGRqQ0RiSlljWmJTdEhyUHFLUWlsaUNJNGxSUmEtZ1FJT05WYWtydzRMc1JFYzZsenlSVjVHYU1kckZLejNkcFUwOGxFV3BqdFBGLS11ZmlUT0Z2bHBXZGFpOTRxV3Y3R28?oc=5)
+
+---
+
 ### [Welt-Aids-Tag: Zwei Drittel der Deutschen waren noch nie beim HIV-Test - Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRV9kTEcwMFJBVTA3aGlMLWRTci04NXo1QzMyU0tCYWVnWUV6a0RUOW5hbVljdlU4ek10UlJ6V3Z1Yk5Hc2YtT2FRVGlSdTBRcUMxU2NlX2tveHlaemstaTF0VFM4UGNJcWN0WEhYcktTaVRzYVhnc0dCMzZMNVo3aHBTbTZGLWktX2FkYTUwRXprZ3QxR24zdVliRTJMT2FZWnFuS2hUeDIta1NuaGtJTGRDNlhueGRCV3hjQndDdEFtUHZJSndLWXZhMUJXa1pwRnE4V0phT0RKMVR6LUdVVTNzNA?oc=5)
 
 2026-12-01 <span class="news-indication-tag">AIDS</span>
@@ -179,6 +299,16 @@ Source: [nd-aktuell.de](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2Z
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRV9kTEcwMFJBVTA3aGlMLWRTci04NXo1QzMyU0tCYWVnWUV6a0RUOW5hbVljdlU4ek10UlJ6V3Z1Yk5Hc2YtT2FRVGlSdTBRcUMxU2NlX2tveHlaemstaTF0VFM4UGNJcWN0WEhYcktTaVRzYVhnc0dCMzZMNVo3aHBTbTZGLWktX2FkYTUwRXprZ3QxR24zdVliRTJMT2FZWnFuS2hUeDIta1NuaGtJTGRDNlhueGRCV3hjQndDdEFtUHZJSndLWXZhMUJXa1pwRnE4V0phT0RKMVR6LUdVVTNzNA?oc=5)
+
+---
+
+### [HIV heute gut behandelbar, aber oft spät erkannt: Warum Experten mehr Testangebote auf dem Land fordern](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWGFESGR5dEVvZFBHNGpnZGM5R1RhNXB6cmd0T3JSNG93UkhPbEk5RTFPWF9zdHRSTm41bmdKMlF1b2o4NS00YW42ZUpIMVI0cVJwckM1LU94czN0Wm5QT0c3dG5nTXZFV1psLUZyd1paM1h5Wk9VWktFNFZNZFFTWGwydHZnVzJRbzk1Z3B5aG9FSldhNjR2LTJMN2ExaUVMY3IxbTZyVU95YjU0d0xka2dGRFZldTZsdUNSZ3F1WVNLSl82aXdvcA?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [tagesschau.de](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWGFESGR5dEVvZFBHNGpnZGM5R1RhNXB6cmd0T3JSNG93UkhPbEk5RTFPWF9zdHRSTm41bmdKMlF1b2o4NS00YW42ZUpIMVI0cVJwckM1LU94czN0Wm5QT0c3dG5nTXZFV1psLUZyd1paM1h5Wk9VWktFNFZNZFFTWGwydHZnVzJRbzk1Z3B5aG9FSldhNjR2LTJMN2ExaUVMY3IxbTZyVU95YjU0d0xka2dGRFZldTZsdUNSZ3F1WVNLSl82aXdvcA?oc=5)
 
 ---
 

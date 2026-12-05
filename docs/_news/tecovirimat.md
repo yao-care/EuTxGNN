@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 10 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Tecovirimat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <li>Klebsiella infectious disease</li>
 <li class="indication-matched">noma<span class="indication-tag">📰 noma</span></li>
 <li>coinfection</li>
-<li>escherichia coli infection</li>
+<li class="indication-matched">escherichia coli infection<span class="indication-tag">📰 STEC</span></li>
 <li>hookworm infectious disease</li>
 <li class="indication-matched">mumps infectious disease<span class="indication-tag">📰 mumps</span></li>
 <li>polyomavirus infectious disease</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Public Health Investigates Shiga toxin-Producing E. coli (STEC) Case; No Connection to Recent County - County of San Luis Obispo (.gov)](https://news.google.com/rss/articles/CBMijgJBVV95cUxQS0FWbnVDNW50TmNMQlYzWWZEYkRjUmxWclNiRkJrdU9kMGwzVm9VOW9IdjFVMi1xelhYVUdvQ1dEcC1CN0xEOTh2RnBzeVJnTGRGNFplMXVqWm9tRzh6aktNQ2ZLWl9Nb3BNcEtyRERZVF84R0wzOUJLZzJYZjVLSC03WkJoTHNvSWxXVU1HMkhhMm9jVDZVQ0lhSU05RDVOWXdxT084MUl4TnA0a3pZc0R0OG16NnNrRG5QVUk5MEJMZ09mdTZIY3d5UHRwbmJKVlByYVhVd2FlLVBTYVd4ejJST3NYOWdhYVRmSGdnMF9JclVTdXJOUDJFcDVmckpKNGNNX0dZZHdBQWxMTWc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">STEC</span>
+
+<span class="news-basis">Link: “STEC” → predicted indication “escherichia coli infection” (L5)</span>
+
+Source: [County of San Luis Obispo (.gov)](https://news.google.com/rss/articles/CBMijgJBVV95cUxQS0FWbnVDNW50TmNMQlYzWWZEYkRjUmxWclNiRkJrdU9kMGwzVm9VOW9IdjFVMi1xelhYVUdvQ1dEcC1CN0xEOTh2RnBzeVJnTGRGNFplMXVqWm9tRzh6aktNQ2ZLWl9Nb3BNcEtyRERZVF84R0wzOUJLZzJYZjVLSC03WkJoTHNvSWxXVU1HMkhhMm9jVDZVQ0lhSU05RDVOWXdxT084MUl4TnA0a3pZc0R0OG16NnNrRG5QVUk5MEJMZ09mdTZIY3d5UHRwbmJKVlByYVhVd2FlLVBTYVd4ejJST3NYOWdhYVRmSGdnMF9JclVTdXJOUDJFcDVmckpKNGNNX0dZZHdBQWxMTWc?oc=5)
+
+---
 
 ### [Trump wants to replace measles, mumps, rubella vaccine with single shots. Discussions are now underway.](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZWdNV1MzUXhvaGFubGhxNlNac1lfTDJIRXc2Y2N2YnZSektrSHJkQUpjaUtMRktsMENhZGFLMm1ReEJEanJTOTEwMmotOXBvUW1EaW9qTXJYOG9vVEtpVzE0UFdiTFJtQmxjZlIyRWhoeDFvXzhWMnIwX2V0eVhxTFpUSC1XOUpIUFNVb2w0Njl0OHo2ZTVOZ2RhZHY4OWs0YmpESElaS2o2R2I3S0hlN1RFMFdrdk1PbXpuZFRyQ0hrWkpvUi0wTjhCNmRDN1hqRnRmSllUT3RudmM?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Inotersen?">
-<strong>Inotersen</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Inotersen</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Inotersen with the latest he
 <p><a href="{{ '/drugs/inotersen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [Hunderte von Menschen müssen vorbeugend Antibiotika einnehmen, um einer Meningokokken-Erkrankung vorzubeugen, was Besorgnis über das Infektionsrisiko auslöst.](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVXNrS3FtcU1IQm9QTzRvX3dmeDMza2NPRnBCVEVyajdQTXkwemZMd3pNcmVQSUwyaHVsaDNWWHNROWxWaWV0Sl9GOXVqdTdFZWQ0NEltSHN5aTJBZlBPa1RiZVZZQ2F4TEVaZ3c4QlFVTHlHLTQxNXJld3IwUWR1NnlBZXg3b3NxWDQ1X2RCaTBfRWtjZGwyR1UyUFhFM0dOUG1jajRTR1dCUG01TlB1Tnpnamg?oc=5)
+
+2026-12-05 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVXNrS3FtcU1IQm9QTzRvX3dmeDMza2NPRnBCVEVyajdQTXkwemZMd3pNcmVQSUwyaHVsaDNWWHNROWxWaWV0Sl9GOXVqdTdFZWQ0NEltSHN5aTJBZlBPa1RiZVZZQ2F4TEVaZ3c4QlFVTHlHLTQxNXJld3IwUWR1NnlBZXg3b3NxWDQ1X2RCaTBfRWtjZGwyR1UyUFhFM0dOUG1jajRTR1dCUG01TlB1Tnpnamg?oc=5)
+
+---
+
+### [Teesside dentist's meningitis death preventable - inquest jury](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JbnhPREtlVlZmc09YMU40RXhDOWk4SzJHMVdfd2lJU1pQOUtIUGh6TnMyZW9TZld2V3BPQldzcHhuY1otWHNka2hkQko5QjJ0amlhYUpJd1hJZW8?oc=5)
+
+2026-12-04 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JbnhPREtlVlZmc09YMU40RXhDOWk4SzJHMVdfd2lJU1pQOUtIUGh6TnMyZW9TZld2V3BPQldzcHhuY1otWHNka2hkQko5QjJ0amlhYUpJd1hJZW8?oc=5)
+
+---
 
 ### [Sanidad detecta dos brotes leves de meningitis vírica en Tenerife que afectan a nueve menores](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM0dPWkltak1qNWFQM0t4Sy05ckdrQ1ZleHFIRVdTdHNCRElqUjJlNkdLMU15dHg5NTN5UjdrdXRUUHNHVW1iWFZtLUtiX1lqNHgtQ2ptSEgyeEk5ZWl4b25QdjUxXzU0bWVSakx3N3dWX21tN21RaU1Ub2pJVExMbVY1TktFd2I5OURqU1c3SkxWMmVCS0JNZzU1TjRkZG11NVN3MXUyMUFLcWVQRWJtNkJSaFp3bjRTTU9FLVdudWNyN1ZoRUJYd2xKZU9aME0tMllMb001OWRiZw?oc=5)
 
