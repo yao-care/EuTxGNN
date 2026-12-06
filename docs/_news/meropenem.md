@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Meropenem. 7 predicted indications."
 permalink: /news/meropenem/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Meropenem News
@@ -41,13 +41,13 @@ This page combines the AI-predicted indications for Meropenem with the latest he
 
 ## Related News (1)
 
-### [Miranda Hart in tears after doctor's dismissive reaction to her Lyme disease symptoms - The Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTVZKejdZcE9XVEI0d1FNSjhHM1hsUzdvZEhQUVE4X2ZuME1RUWNNdG1UbVo5QzA2YlJhYk5KMktrNUJhekxVTmlaRloyQjA0eEpSY2xlRVh4QktIWXdoSjdRNDZfVmJkaDZxQ09DWUp2ME5qaGpTWXZURjJWTXFQODkzZXdFWnRjbjhySnhn0gGTAUFVX3lxTE45NU4zQnFFX2ZnYlJnNUZWb3BjT00yNUdQdE85UjIyamNaWXd2OFk3U2xJQy1JNFlweHR3OHV0dUMzeEJ3alBIeC0xcGdJN2cySUJRZWdTLUpONGtJLTlaeUNjU1lJSzFiVlhsdU9CUDM2ZktPMjdXUjU0X0sxcFJHdHRpLUFGekloeTBJVG9jVlJqWQ?oc=5)
+### [Miranda Hart in tears after doctor's dismissive reaction to her Lyme disease symptoms](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTVZKejdZcE9XVEI0d1FNSjhHM1hsUzdvZEhQUVE4X2ZuME1RUWNNdG1UbVo5QzA2YlJhYk5KMktrNUJhekxVTmlaRloyQjA0eEpSY2xlRVh4QktIWXdoSjdRNDZfVmJkaDZxQ09DWUp2ME5qaGpTWXZURjJWTXFQODkzZXdFWnRjbjhySnhn0gGTAUFVX3lxTE45NU4zQnFFX2ZnYlJnNUZWb3BjT00yNUdQdE85UjIyamNaWXd2OFk3U2xJQy1JNFlweHR3OHV0dUMzeEJ3alBIeC0xcGdJN2cySUJRZWdTLUpONGtJLTlaeUNjU1lJSzFiVlhsdU9CUDM2ZktPMjdXUjU0X0sxcFJHdHRpLUFGekloeTBJVG9jVlJqWQ?oc=5)
 
 2026-12-04 <span class="news-indication-tag">lyme disease</span>
 
 <span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
 
-Source: [The Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTVZKejdZcE9XVEI0d1FNSjhHM1hsUzdvZEhQUVE4X2ZuME1RUWNNdG1UbVo5QzA2YlJhYk5KMktrNUJhekxVTmlaRloyQjA0eEpSY2xlRVh4QktIWXdoSjdRNDZfVmJkaDZxQ09DWUp2ME5qaGpTWXZURjJWTXFQODkzZXdFWnRjbjhySnhn0gGTAUFVX3lxTE45NU4zQnFFX2ZnYlJnNUZWb3BjT00yNUdQdE85UjIyamNaWXd2OFk3U2xJQy1JNFlweHR3OHV0dUMzeEJ3alBIeC0xcGdJN2cySUJRZWdTLUpONGtJLTlaeUNjU1lJSzFiVlhsdU9CUDM2ZktPMjdXUjU0X0sxcFJHdHRpLUFGekloeTBJVG9jVlJqWQ?oc=5)
+Source: [Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTVZKejdZcE9XVEI0d1FNSjhHM1hsUzdvZEhQUVE4X2ZuME1RUWNNdG1UbVo5QzA2YlJhYk5KMktrNUJhekxVTmlaRloyQjA0eEpSY2xlRVh4QktIWXdoSjdRNDZfVmJkaDZxQ09DWUp2ME5qaGpTWXZURjJWTXFQODkzZXdFWnRjbjhySnhn0gGTAUFVX3lxTE45NU4zQnFFX2ZnYlJnNUZWb3BjT00yNUdQdE85UjIyamNaWXd2OFk3U2xJQy1JNFlweHR3OHV0dUMzeEJ3alBIeC0xcGdJN2cySUJRZWdTLUpONGtJLTlaeUNjU1lJSzFiVlhsdU9CUDM2ZktPMjdXUjU0X0sxcFJHdHRpLUFGekloeTBJVG9jVlJqWQ?oc=5)
 
 ---
 

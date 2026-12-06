@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Lurasidone?">
-<strong>Lurasidone</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Lurasidone</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Lurasidone with the latest h
 <p><a href="{{ '/drugs/lurasidone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [From Betel Nuts to Xanomeline-Trospium: The Origin Story of Muscarinic Treatment for Schizophrenia - Psychiatric Times](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRlctWHI0OGpNRkFmd3duSnEtSmlKNmVzSnhHOVBBelRGVmRHaS1xSzJnRllnQWs1SmRjaUZ4MXhDaTZ1eW1HN3JIVmstVXlVdjlXZlRDaVpEdDdyNExuWGJFTzR6dVdBZUhDQkx5MEVLY0FOM19kQV9SWGFjQUxldG0tS1BuMmtuT2NEMzFkUi1GeWFNTVcwY3BsUUFKVGVsUVZOS3dEQ0w0RGVmUFNlaGxKeFo4QUpjTXBUV0Y4dU5OUFVOX3FlVkVzbnpxSjJP?oc=5)
+
+2026-12-05 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRlctWHI0OGpNRkFmd3duSnEtSmlKNmVzSnhHOVBBelRGVmRHaS1xSzJnRllnQWs1SmRjaUZ4MXhDaTZ1eW1HN3JIVmstVXlVdjlXZlRDaVpEdDdyNExuWGJFTzR6dVdBZUhDQkx5MEVLY0FOM19kQV9SWGFjQUxldG0tS1BuMmtuT2NEMzFkUi1GeWFNTVcwY3BsUUFKVGVsUVZOS3dEQ0w0RGVmUFNlaGxKeFo4QUpjTXBUV0Y4dU5OUFVOX3FlVkVzbnpxSjJP?oc=5)
+
+---
 
 ### [What the Hollow-Face Illusion May Reveal About Schizophrenia](https://news.google.com/rss/articles/CBMigwFBVV95cUxOM2VaWkRSSkVYS1hnd1l0RW16NVBodVhjOXN3N3R2SnBWZkl3cjVySURtUE12ZEZzSHBhWHlSTXRqY1FMUFNocWFaX3U2M1lfMHVQYjFHdDBac1g0NXpHZm5FNURpaFJGRE5wMUR3eGRUaWM0ZGM2ZVRnRGVMN2U0eExhWQ?oc=5)
 

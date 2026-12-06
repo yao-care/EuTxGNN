@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Rotigotine?">
-<strong>Rotigotine</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
+<strong>Rotigotine</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (29)
+
+### [From Betel Nuts to Xanomeline-Trospium: The Origin Story of Muscarinic Treatment for Schizophrenia - Psychiatric Times](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRlctWHI0OGpNRkFmd3duSnEtSmlKNmVzSnhHOVBBelRGVmRHaS1xSzJnRllnQWs1SmRjaUZ4MXhDaTZ1eW1HN3JIVmstVXlVdjlXZlRDaVpEdDdyNExuWGJFTzR6dVdBZUhDQkx5MEVLY0FOM19kQV9SWGFjQUxldG0tS1BuMmtuT2NEMzFkUi1GeWFNTVcwY3BsUUFKVGVsUVZOS3dEQ0w0RGVmUFNlaGxKeFo4QUpjTXBUV0Y4dU5OUFVOX3FlVkVzbnpxSjJP?oc=5)
+
+2026-12-05 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRlctWHI0OGpNRkFmd3duSnEtSmlKNmVzSnhHOVBBelRGVmRHaS1xSzJnRllnQWs1SmRjaUZ4MXhDaTZ1eW1HN3JIVmstVXlVdjlXZlRDaVpEdDdyNExuWGJFTzR6dVdBZUhDQkx5MEVLY0FOM19kQV9SWGFjQUxldG0tS1BuMmtuT2NEMzFkUi1GeWFNTVcwY3BsUUFKVGVsUVZOS3dEQ0w0RGVmUFNlaGxKeFo4QUpjTXBUV0Y4dU5OUFVOX3FlVkVzbnpxSjJP?oc=5)
+
+---
 
 ### [How ADHD Treatment Could Reduce The Risk Of Life-Threatening Health Outcomes - Blavity News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWdQYndtM2NzZmo4MFV5TVdJNWRSTlAwaks3LW1kNmRSNkxJeUp5U3lTN3M4UmZsZTN5enRaUlJYZENWZlFPajFVTTNCaFRrZ01pUnNBbFFaNy1mZHVmSWhkSWcyWThVTm03azB0Vml3M2tUV2JPQW4tVVpLOHFqbTNiWTZudw?oc=5)
 
@@ -121,6 +131,16 @@ Source: [Sinar Daily](https://news.google.com/rss/articles/CBMisAFBVV95cUxPQW1oR
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbElfOHFDYl91RnpnT2tqUmNielpXbWQwblM3Wmt6ZzNwR2g4eGJTQnc1Ym0yM3ZncFZORWlhckRSckcyUU9tZTF6ZEJiZ3RsaHRqS0dvdlNHOUtNelVXeHc3Yk91N0JiR285a0FmOVV1NGMzN0I3bkZwQWZtWklYd2pRSE50LXNEb3ppSVFuRHN3OVNucE0xWU5OLWdPUjVtRXc2RzV0ZDlYZGRyT2ctaFIydXJQcWtEWDFiOWJNWnMzcTZrT1k5RjNkWGNwUk1ZdE9jNll1OFFqOVFyMVE?oc=5)
+
+---
+
+### [Parkinson's Initiative Seeks Common Language for Patient Data - Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNGgzMFlndVdCdzRnSkpwd1pqMHFzMG5JUjR0dzF5eXAtSE1RYU93MnZVelV5VEhiTnB0VUhCZmY1NlB6d2JLR1FRdElXS2J5UklZM2VDQWRwTGRfNDByVW5hRXY5UTJ3NXhLZ29QRVljVjdkVkRpOFU3bU1iQ19PR203VUtELUE1d1RF?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNGgzMFlndVdCdzRnSkpwd1pqMHFzMG5JUjR0dzF5eXAtSE1RYU93MnZVelV5VEhiTnB0VUhCZmY1NlB6d2JLR1FRdElXS2J5UklZM2VDQWRwTGRfNDByVW5hRXY5UTJ3NXhLZ29QRVljVjdkVkRpOFU3bU1iQ19PR203VUtELUE1d1RF?oc=5)
 
 ---
 

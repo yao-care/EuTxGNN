@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Clopidogrel?">
-<strong>Clopidogrel</strong> currently has <strong>6 news articles</strong>, with 7 predicted indications.
+<strong>Clopidogrel</strong> currently has <strong>10 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,29 +39,55 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (10)
 
-### [This is Holly Vivian. She spent five years being dismissed by doctors who laughed in her face and called her a time-waster before she was diagnosed with stage 4 brain cancer. 😢
+### [Not all puzzle games have to be mind-bending migraines, some can just be straightforward fun like Woodo - PC Gamer](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbzM1SmRNU3VSTklPWXMzeGJQNk1xamxaTFM2X1BrVmxZNGdkUGNxWGctZE56OUxkZEhxd1FUN1phUHBGNEtKV3hlNU5zREdla21tLUxmZm10TjZFWE9UWUk2TVR0TjBYeHRwZmFGbzR5eEF0cjFtenBxb0NxakI4ZzFGdHNLR0tQSFFJeGdodVpDYUZvN0thdElxQVNzdHJnSjBsQThTelQwd1k5UUVhdHFEU015VmZ4amhJOVJMdmFHdUxKZW9yS2Y1NlNnQXU2alFvR1ZIdw?oc=5)
 
-Holly first went to see a doctor in her early 30s with severe migraines and visual disturbances.
+2026-12-06 <span class="news-indication-tag">migraines</span>
 
-But despite her persistence over the next five years, medics told her there was nothing to worry about as she suffered head pain, sudden weight loss, and insomnia.
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
-When the mum-of-two fell pregnant in 2020, she began vomiting uncontrollably and losing her patience, only for doctors to blame her pregnancy.
+Source: [PC Gamer](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbzM1SmRNU3VSTklPWXMzeGJQNk1xamxaTFM2X1BrVmxZNGdkUGNxWGctZE56OUxkZEhxd1FUN1phUHBGNEtKV3hlNU5zREdla21tLUxmZm10TjZFWE9UWUk2TVR0TjBYeHRwZmFGbzR5eEF0cjFtenBxb0NxakI4ZzFGdHNLR0tQSFFJeGdodVpDYUZvN0thdElxQVNzdHJnSjBsQThTelQwd1k5UUVhdHFEU015VmZ4amhJOVJMdmFHdUxKZW9yS2Y1NlNnQXU2alFvR1ZIdw?oc=5)
 
-"I was feeling faint, and sick, and every time I was just brushed off," Holly said.
+---
 
-"I was told I was a time waster. They even laughed in my face. I didn't have 'baby brain.' I actually had brain cancer."
-
-During labour, Holly said it felt like her head was going to explode from the pressure.
-
-Then over Christmas 2020, her brother, who is a consultant in anaesthetics and neuroanaesthesia, noticed her text messa](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOU2RxOXZJSnhCZ2RjajJnTHkzb1ByQVV2cmxJQy0tbF9weUhHLXhQZXZCbl9kdTBwVFlsaFMxUTA0RTY3Y1BGRl9yYzhWQk42Z3hJc3VkTjRSNG1DY012OUdUSk5zYlprY1hFR3FIN0ZCc3R0YUlqQWJKQVdsajhhQ3VsZjZOWldWZXJpNndmQ3JLY18tUTAzZFF5QkVPRVJOTzVkMGVWamF6V2xjMkF1d1JwcW4wYUNCVWZ2LXhqaDVHMk9uRlAyeldfYWY2ZHVyc0Y5U0JpMk1ycUk3MXZKeg?oc=5)
+### [This is Holly Vivian. She spent five years being dismissed by doctors who laughed in her face and called her a time-waster before she was diagnosed with stage 4 brain cancer. 😢 Holly first went to see a doctor in her early 30s with severe migraines and visual](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOU2RxOXZJSnhCZ2RjajJnTHkzb1ByQVV2cmxJQy0tbF9weUhHLXhQZXZCbl9kdTBwVFlsaFMxUTA0RTY3Y1BGRl9yYzhWQk42Z3hJc3VkTjRSNG1DY012OUdUSk5zYlprY1hFR3FIN0ZCc3R0YUlqQWJKQVdsajhhQ3VsZjZOWldWZXJpNndmQ3JLY18tUTAzZFF5QkVPRVJOTzVkMGVWamF6V2xjMkF1d1JwcW4wYUNCVWZ2LXhqaDVHMk9uRlAyeldfYWY2ZHVyc0Y5U0JpMk1ycUk3MXZKeg?oc=5)
 
 2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">migraines</span>
 
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOU2RxOXZJSnhCZ2RjajJnTHkzb1ByQVV2cmxJQy0tbF9weUhHLXhQZXZCbl9kdTBwVFlsaFMxUTA0RTY3Y1BGRl9yYzhWQk42Z3hJc3VkTjRSNG1DY012OUdUSk5zYlprY1hFR3FIN0ZCc3R0YUlqQWJKQVdsajhhQ3VsZjZOWldWZXJpNndmQ3JLY18tUTAzZFF5QkVPRVJOTzVkMGVWamF6V2xjMkF1d1JwcW4wYUNCVWZ2LXhqaDVHMk9uRlAyeldfYWY2ZHVyc0Y5U0JpMk1ycUk3MXZKeg?oc=5)
+
+---
+
+### [Oilers Recall Marjala as Hyman Misses Road Trip with Migraines](https://news.google.com/rss/articles/CBMikwFBVV95cUxPNUNISHU5UW1XT1AzZHFJa2xER2ttQXlUWlVDQzJhM2hPWWVESDVqNHhMWWtKUjlVQnlpc2NuZ3FaMHIzS2dlbkFuOFNneTNmc0w2X3BzanNEUVMzVFROOFZETjFxSVJ6N204Q0VIM0dwY2I2LTV5ZmhrMTk5MUE1Vnh3aHlXRWpXejJyRkotMmhzSEU?oc=5)
+
+2026-12-05 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMikwFBVV95cUxPNUNISHU5UW1XT1AzZHFJa2xER2ttQXlUWlVDQzJhM2hPWWVESDVqNHhMWWtKUjlVQnlpc2NuZ3FaMHIzS2dlbkFuOFNneTNmc0w2X3BzanNEUVMzVFROOFZETjFxSVJ6N204Q0VIM0dwY2I2LTV5ZmhrMTk5MUE1Vnh3aHlXRWpXejJyRkotMmhzSEU?oc=5)
+
+---
+
+### [Oilers place Hyman (migraines) on IR; call up Marjala](https://news.google.com/rss/articles/CBMikwFBVV95cUxOMkVUWnBYRk4wLWxBS0ZTVE0xSUJMOTlVajVrMWMxSV9FdnlJc1F3X25OSHZnSnZuckFJUHVwOHVHZmMtV2JSZEtmamJscWtyM3hGckNhaTk2UTV6N0FBMW5yTWdlWXhXSGFjSEVHZFRsRUs3VDJXUkFrLXMtdG16R3lXbUJWT1VrRHBTZ01TWDRPeGs?oc=5)
+
+2026-12-05 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [TSN](https://news.google.com/rss/articles/CBMikwFBVV95cUxOMkVUWnBYRk4wLWxBS0ZTVE0xSUJMOTlVajVrMWMxSV9FdnlJc1F3X25OSHZnSnZuckFJUHVwOHVHZmMtV2JSZEtmamJscWtyM3hGckNhaTk2UTV6N0FBMW5yTWdlWXhXSGFjSEVHZFRsRUs3VDJXUkFrLXMtdG16R3lXbUJWT1VrRHBTZ01TWDRPeGs?oc=5)
+
+---
+
+### [Woman says eating raw roadkill transformed her health after chronic migraines - Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3anZha2NMTmhMZjdlQ1JXV0NwMkRpbTV0VzlaWHg0emNqTGhvd3ZRc0NmeEFCV1VsX0lwUGRBY19hc1NqTWYwaThvNGM4QUtaNUNCdFdR?oc=5)
+
+2026-12-05 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3anZha2NMTmhMZjdlQ1JXV0NwMkRpbTV0VzlaWHg0emNqTGhvd3ZRc0NmeEFCV1VsX0lwUGRBY19hc1NqTWYwaThvNGM4QUtaNUNCdFdR?oc=5)
 
 ---
 

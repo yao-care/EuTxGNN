@@ -3,9 +3,9 @@ layout: default
 title: "motor neurone disease (amyotrophic lateral sclerosis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about motor neurone disease (amyotrophic lateral sclerosis). 1 articles, 8 related drugs."
+description: "Health news about motor neurone disease (amyotrophic lateral sclerosis). 3 articles, 8 related drugs."
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # motor neurone disease (amyotrophic lateral sclerosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about motor neurone disease (amyotrophic lateral sclerosis)?">
-<strong>motor neurone disease (amyotrophic lateral sclerosis)</strong> currently has <strong>1 news articles</strong> and 8 related drugs.
+<strong>motor neurone disease (amyotrophic lateral sclerosis)</strong> currently has <strong>3 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,23 @@ This page brings together the latest health news about “motor neurone disease�
 </ul>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Mustr Racing get behind Jai Arrow in his fight against motor neurone disease](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYVJ5XzNUekpmUFpvWERLWjhMX2lLdXEtSWhZZFNwVWlETDItR3YwOTNQdjFoME5sWmQ5cnhNbmRZaHBrOWFFdmJhNnc1WTVpMzJsTG43UjdvRGZEWWFFTUIxbWN6NlJFREFOSDg0U3ZZVFN6Qk5GZ0F1LXRCTzMyRWNXZmh6bXc1LTBPSnNJYTRLWE5YeVVkSXBySlFJbzFwRWE3ZjNXYjRHVmFtUnB5eHVfYzQzbi1q?oc=5)
+
+2026-12-06
+
+Source: [Racenet](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYVJ5XzNUekpmUFpvWERLWjhMX2lLdXEtSWhZZFNwVWlETDItR3YwOTNQdjFoME5sWmQ5cnhNbmRZaHBrOWFFdmJhNnc1WTVpMzJsTG43UjdvRGZEWWFFTUIxbWN6NlJFREFOSDg0U3ZZVFN6Qk5GZ0F1LXRCTzMyRWNXZmh6bXc1LTBPSnNJYTRLWE5YeVVkSXBySlFJbzFwRWE3ZjNXYjRHVmFtUnB5eHVfYzQzbi1q?oc=5)
+
+---
+
+### [My achy legs were the first sign of devastating motor neurone disease - Daily Mail](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZFVOUW4wQXlqcUpmdDNXc3VlektNdXROd3l0YURRMXZqaHY1NnVPWEN1aWFhaFVUdkxHM3BoU3ZFUFhmblMxc0ZJZFl1UnBlUXY2SS01U0FpV1JCVXZZc1JMNVFuZFp2TlJmUl9ES3AtcGR6YzR5OW43MlltUlFiWVZLSTRxR19hRUE?oc=5)
+
+2026-12-05
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZFVOUW4wQXlqcUpmdDNXc3VlektNdXROd3l0YURRMXZqaHY1NnVPWEN1aWFhaFVUdkxHM3BoU3ZFUFhmblMxc0ZJZFl1UnBlUXY2SS01U0FpV1JCVXZZc1JMNVFuZFp2TlJmUl9ES3AtcGR6YzR5OW43MlltUlFiWVZLSTRxR19hRUE?oc=5)
+
+---
 
 ### [Hailsham man living with motor neurone disease has voice recreated with AI](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNUZwZmJGOVRzeEhrV2d2QzR4NGEtVjVxVnJ6WDNJaFZ4TkhwR2I1UGdGcnNINU91QTVpNl9aZUNiUlQzLVJmX1MxemFPSjJpZnptUTRVRHBtZV9EX2d4LU1OX3hMWDNYYmJFRS1xck91emJ4ZWpEQmpOUnBiOFNyY3pwQUN1Z1BUTTZic1FxQkpMbVViSEtyaWZBdFl4cVJiSFFocUpBWGFUVUg0SGh2eHcwSlZaOG5CS1I2LUh0YWpoT3pM?oc=5)
 

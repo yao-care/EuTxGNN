@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Mogamulizumab. 7 predicted indications."
 permalink: /news/mogamulizumab/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Mogamulizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Mogamulizumab?">
-<strong>Mogamulizumab</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
+<strong>Mogamulizumab</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Mogamulizumab with the lates
 <p><a href="{{ '/drugs/mogamulizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Kyowa Kirin to Share New Mogamulizumab Dosing and Patient Experience Research in Cutaneous T-Cell Lymphoma at 2026 ASH - Macau Business](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdEdpelZEbjJaNGlXR2padlFvV1UtdzdheW9Bck9keGdnSE9kYXFZSHZ6WVh5cS1CeVlYMTlZX1hZcnZLVzdCWGZ0MzBhU1BLb2xUMl9TWlZVdTNQM2dHQUpsS285LWpsTE5jLVlKTUdNN1E5VlhHUC01T2dlbkZrcVZvUWtsanJXT3dCekdFWjR4V1NPOGdNYTV0NnE1aE9VYklHb0dHZTg3TlA2cGpTeG5uTVcwejRfU0Ywc3VHMnZvUFppYXFwMF9YaW1Zb01kUWdoU0h4Skd4OFZ0b2c?oc=5)
+
+2026-12-01 <span class="news-drug-tag">Mogamulizumab</span>
+
+<span class="news-basis">Link: “mogamulizumab” → the news mentions this drug</span>
+
+Source: [Macau Business](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdEdpelZEbjJaNGlXR2padlFvV1UtdzdheW9Bck9keGdnSE9kYXFZSHZ6WVh5cS1CeVlYMTlZX1hZcnZLVzdCWGZ0MzBhU1BLb2xUMl9TWlZVdTNQM2dHQUpsS285LWpsTE5jLVlKTUdNN1E5VlhHUC01T2dlbkZrcVZvUWtsanJXT3dCekdFWjR4V1NPOGdNYTV0NnE1aE9VYklHb0dHZTg3TlA2cGpTeG5uTVcwejRfU0Ywc3VHMnZvUFppYXFwMF9YaW1Zb01kUWdoU0h4Skd4OFZ0b2c?oc=5)
+
+---
 
 ### [Kyowa Kirin to Share New Mogamulizumab Dosing and Patient Experience Research in Cutaneous T-Cell Lymphoma at 2026 ASH - The Manila Times](https://news.google.com/rss/articles/CBMiogJBVV95cUxOZFVidVNTVlozdTlVVmVHR2U4emdhSUJ1aUVQRW5ZOXhMWVFhUUpNU3pEY0lIaDNtTmRaSnk4NzcxeUNQdUdhOXB2ZlVVTF9RNnlFREhsYkV3Tld2aVNDeGlXV0NOdC1fMDJZQlp3RHBaTEF6S0RnSjRkZkRCRUlaRUVWd1RHRWdtM2V3OG9wdmx5ZVdBVE9LM1NMcGw1Y2FLYlBERW9YTW9tNmdoZENJUjVsLXhoVkJvLWVmZ0J4czZKZkhkVVdTZXJPQUVSczNzTDA4UXJROEJ6XzBCN2pGMTJweWFMdTlJZnNNQnd3Tk85TjVMbk96czc4Z21MendPWlZTdV8wQXlTUl8yWkFnSElYczZubUUwTmRfb0dIRllNQdIBogJBVV95cUxOZFVidVNTVlozdTlVVmVHR2U4emdhSUJ1aUVQRW5ZOXhMWVFhUUpNU3pEY0lIaDNtTmRaSnk4NzcxeUNQdUdhOXB2ZlVVTF9RNnlFREhsYkV3Tld2aVNDeGlXV0NOdC1fMDJZQlp3RHBaTEF6S0RnSjRkZkRCRUlaRUVWd1RHRWdtM2V3OG9wdmx5ZVdBVE9LM1NMcGw1Y2FLYlBERW9YTW9tNmdoZENJUjVsLXhoVkJvLWVmZ0J4czZKZkhkVVdTZXJPQUVSczNzTDA4UXJROEJ6XzBCN2pGMTJweWFMdTlJZnNNQnd3Tk85TjVMbk96czc4Z21MendPWlZTdV8wQXlTUl8yWkFnSElYczZubUUwTmRfb0dIRllNQQ?oc=5)
 

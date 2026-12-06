@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Sofosbuvir?">
-<strong>Sofosbuvir</strong> currently has <strong>42 news articles</strong>, with 8 predicted indications.
+<strong>Sofosbuvir</strong> currently has <strong>45 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Sofosbuvir with the latest h
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (45)
 
 ### [Aids, cure e abitudini: "L'uso costante del preservativo non è ancora una regola scontata tra i più giovani"](https://news.google.com/rss/articles/CBMirwFBVV95cUxOX1ZPcWlZYVlmVjZjNWlMdkl0TWQ4VlRoQmhJdFJBRldGem0zMHY2Wlo4WjJrRFBjR1JtUENOYzIyLVFISVdiaS1wS05hTjg4T2VfZ1BGOTJwS3dFSEpzSzFhV0Mwa2M4YlV5X2ZuXzVkd1VxMGVrMnhwZGRUcWNrNXlvMGhKR0VqM2pXTEZaY29ZWGpYcHNqWVFmVmFqZ0NJODZCenRwd21CdTFQUVRz?oc=5)
 
@@ -372,6 +372,16 @@ Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMivwJBVV95c
 
 ---
 
+### [Welt-Aids-Tag - Umfrage: Zwei Drittel der Erwachsenen in Deutschland haben noch nie HIV-Test gemacht](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcnJ5UEV0Ym5kS01pc2YyZW80OWQyUUluc3NTdEUyVjJ6UFF1T3dHVTViQzZMQ3JJVGJfTFRJUXJZM0N2ZUVCVVlQRDBHTmF3bFFhbl9pYlU3cklLVmdXTkVlMG9xanpHNldvR1VHaTZVWlJlTHg0LWFXV3l0dGhRTUR6TC1XdWF5M2dCYW5faFJUNE1ueEI0OWlrNlpkd0I1eVNLakZ3QVJmWElDZDg1MFNLRUlLZGdaTTZwZWtGRzk?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Deutschlandfunk](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcnJ5UEV0Ym5kS01pc2YyZW80OWQyUUluc3NTdEUyVjJ6UFF1T3dHVTViQzZMQ3JJVGJfTFRJUXJZM0N2ZUVCVVlQRDBHTmF3bFFhbl9pYlU3cklLVmdXTkVlMG9xanpHNldvR1VHaTZVWlJlTHg0LWFXV3l0dGhRTUR6TC1XdWF5M2dCYW5faFJUNE1ueEI0OWlrNlpkd0I1eVNLakZ3QVJmWElDZDg1MFNLRUlLZGdaTTZwZWtGRzk?oc=5)
+
+---
+
 ### [Serum hepatitis B virus markers reflect intrahepatic covalently closed circular DNA and transcriptional activity across chronic hepatitis B phases - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE16MllzVDd1NXMyQjMzQkcwWXpsREJYTnJLTnhXQWVnbE45MjZiejVramZvVzVzYW55NFBaaWxKUWd1azRlcHFFWFY0eU5saHpqS2lLZ3d2NXpUbzN3Z2VlemtidklzUU83ekE?oc=5)
 
 2026-12-01 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">chronic hepatitis B</span>
@@ -379,6 +389,26 @@ Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMivwJBVV95c
 <span class="news-basis">Link: “chronic hepatitis B” → predicted indication “chronic hepatitis B virus infection” (L5)</span>
 
 Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE16MllzVDd1NXMyQjMzQkcwWXpsREJYTnJLTnhXQWVnbE45MjZiejVramZvVzVzYW55NFBaaWxKUWd1azRlcHFFWFY0eU5saHpqS2lLZ3d2NXpUbzN3Z2VlemtidklzUU83ekE?oc=5)
+
+---
+
+### [1989 war es ein Todesurteil – heute lebt Carsten Duka seit 37 Jahren mit HIV](https://news.google.com/rss/articles/CBMi8gFBVV95cUxORUJWZVRZb3J2bTEyN0tVai1PZ1J3YlN3VWRONGVmZHYyWFZjQ0RQNUl0NlItdUs3R3U0c0h0aDZudmpxV1gwVXVCUHM4aUdXejlqS1JnYVQ1ZXRPa3Z3bUQyUUZzemg1aW1UR0QtdjdlR092ZF94WFdfRzduVzFsYVhMWEVGWlNPNVRDaVgwcFlxaWlaZUlKTGpPb0FpT1hyTFdERFNqT3U2MU1qTGZWUGNaRGZrb1hsN3BvWWNfRlVpQnhZWmdfczZlWTAzWGRwcUk2SUlTSFVIRG1wZlZySHFjWVpvYmNxdHhHWmdvRHQxUQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [RND.de](https://news.google.com/rss/articles/CBMi8gFBVV95cUxORUJWZVRZb3J2bTEyN0tVai1PZ1J3YlN3VWRONGVmZHYyWFZjQ0RQNUl0NlItdUs3R3U0c0h0aDZudmpxV1gwVXVCUHM4aUdXejlqS1JnYVQ1ZXRPa3Z3bUQyUUZzemg1aW1UR0QtdjdlR092ZF94WFdfRzduVzFsYVhMWEVGWlNPNVRDaVgwcFlxaWlaZUlKTGpPb0FpT1hyTFdERFNqT3U2MU1qTGZWUGNaRGZrb1hsN3BvWWNfRlVpQnhZWmdfczZlWTAzWGRwcUk2SUlTSFVIRG1wZlZySHFjWVpvYmNxdHhHWmdvRHQxUQ?oc=5)
+
+---
+
+### [Welt-Aids-Tag: Antidiskriminierungsstelle fordert Ende beruflicher Benachteiligung](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOEE1VTB5UXlJUDVienowLU5oSlNlLU9SakRWcENNeXEwUThfZGFQcEtSQ0E5UzFiNnRvWUhKUWpMRGFfRllVdEVHbm1SZFRsOHBTRVU1WXp1MnI4UU8zN3BHWDNCWExHdEJDM0Q1ZkRRVXJtSDdWcW5IeG1pYUJrTU8yYkVQWEdpWGtMTm1YZ1dKeEpOTHhONF9oV050cnI5SktFUmpsMkZLY3B6cHBCUFFmbDNtSWFYSV9KWFVlMmZMSWdteklmUEktcTN6Nk9CZmFSYkM5N2RydGVkNnc?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [EU-Schwerbehinderung](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOEE1VTB5UXlJUDVienowLU5oSlNlLU9SakRWcENNeXEwUThfZGFQcEtSQ0E5UzFiNnRvWUhKUWpMRGFfRllVdEVHbm1SZFRsOHBTRVU1WXp1MnI4UU8zN3BHWDNCWExHdEJDM0Q1ZkRRVXJtSDdWcW5IeG1pYUJrTU8yYkVQWEdpWGtMTm1YZ1dKeEpOTHhONF9oV050cnI5SktFUmpsMkZLY3B6cHBCUFFmbDNtSWFYSV9KWFVlMmZMSWdteklmUEktcTN6Nk9CZmFSYkM5N2RydGVkNnc?oc=5)
 
 ---
 

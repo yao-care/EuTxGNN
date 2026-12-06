@@ -3,7 +3,7 @@ layout: default
 title: "mumps (mumps infectious disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about mumps (mumps infectious disease). 2 articles, 1 related drugs."
+description: "Health news about mumps (mumps infectious disease). 4 articles, 1 related drugs."
 permalink: /news/mumps-infectious-disease/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about mumps (mumps infectious disease)?">
-<strong>mumps (mumps infectious disease)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>mumps (mumps infectious disease)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “mumps” and lists the
 </ul>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Mumps case reported at Jenison Junior High School, district says](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdGhNQjBfRFIxUjdHWjFUMDk5b3ZiNWZnUW5LRFZNS0Z1cjNtYkV0R1p3T2dZUG9NclotMTJhZmFPRUJPY2pTejV5b1d1VXNFVVNzRWlGTzJhN19aYUhVbHZzTkctZXN2RlZUZFpueDBnNFpxSkFoVGFubWxFOXl4aXAyN1RQdnNkUmNOU0V1YnljZDQ0bHhXNnBDU0VwYXJveDRzOWNzZmtWZ1RidUJjN0dhVjFqTngtY2lvNzdYRmkycjc0Sl9xYkU4RXEyS3RycVVJYUJENGYwT1d5ZnU5Y2hMYw?oc=5)
+
+2026-12-06
+
+Source: [WWMT](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdGhNQjBfRFIxUjdHWjFUMDk5b3ZiNWZnUW5LRFZNS0Z1cjNtYkV0R1p3T2dZUG9NclotMTJhZmFPRUJPY2pTejV5b1d1VXNFVVNzRWlGTzJhN19aYUhVbHZzTkctZXN2RlZUZFpueDBnNFpxSkFoVGFubWxFOXl4aXAyN1RQdnNkUmNOU0V1YnljZDQ0bHhXNnBDU0VwYXJveDRzOWNzZmtWZ1RidUJjN0dhVjFqTngtY2lvNzdYRmkycjc0Sl9xYkU4RXEyS3RycVVJYUJENGYwT1d5ZnU5Y2hMYw?oc=5)
+
+---
+
+### [Mumps case reported at Ottawa County school](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbDlFdnlOQnlvdzFnTE9saTFRUkJwWW9FS1JkYlRMTWZua1BHRTBwdGJZaUg3Y1cxZlNpbTNINDdJQ0VEejE0V3hRRnc3VkxDMWNsZnlRTGtDVl8yZWlkWWw4YkU1UnNEbk5BVFVTekNZQzFQWmhNNHhieDJyc0JFZ0F3UUlUamtqeklMR1h1MUM5MEg2R05yVUpWaEY?oc=5)
+
+2026-12-05
+
+Source: [MLive.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbDlFdnlOQnlvdzFnTE9saTFRUkJwWW9FS1JkYlRMTWZua1BHRTBwdGJZaUg3Y1cxZlNpbTNINDdJQ0VEejE0V3hRRnc3VkxDMWNsZnlRTGtDVl8yZWlkWWw4YkU1UnNEbk5BVFVTekNZQzFQWmhNNHhieDJyc0JFZ0F3UUlUamtqeklMR1h1MUM5MEg2R05yVUpWaEY?oc=5)
+
+---
 
 ### [Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report - Ars Technica](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdmhaTkYtSktQYjJNV3lEa0lFS0FVRXlLblNkTWMwWGZySWVwLW84R1pGcDZHUWF6WG9pQ1BoQUtNbmJmRW5HRk1OM0ZoNGZWaEJqNlE2Tl8tNW84eFByeWFCd0lqaU16cXh2MTgzM3k4N0NRTF9MYW93bUZCWTZ2UXc1OURWR3BKZEFKYWd1My1hQXB3YTVpU2taaXJKRWp1Ml9sY016U3ZsUTJRbGdXcA?oc=5)
 

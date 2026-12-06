@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Zanubrutinib. 6 predicted indications."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Zanubrutinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Zanubrutinib?">
-<strong>Zanubrutinib</strong> currently has <strong>7 news articles</strong>, with 6 predicted indications.
+<strong>Zanubrutinib</strong> currently has <strong>8 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,23 @@ This page combines the AI-predicted indications for Zanubrutinib with the latest
 <li>ganglioneuroblastoma (disease)</li>
 <li>retroperitoneal neoplasm</li>
 <li>Ewing sarcoma</li>
-<li>neuroblastoma</li>
+<li class="indication-matched">neuroblastoma<span class="indication-tag">📰 neuroblastoma</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/zanubrutinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Neuroblastoma, le cellule che sopravvivono alla chemioterapia nascondono un punto debole: la scoperta che apre nuove prospettive di cura](https://news.google.com/rss/articles/CBMinwJBVV95cUxQdjhhNnJUNjc1TTVUeGd2TWl2eFUwOHVFY1ZoMWNNYy1oRTM0RThqYlhNUWM1b0FMV3NHd1FuLWY3Z0llVHN5R29GX1JlRTV4M29tQktrdjQ5MmpiVU13bk9KUDV4QWRrdm4yM1RWaFJvc094RkxKcmY0SnNwbzhOaUI5bVB0NktuYUhpd2MyY2JxelhwSXFBeEFTMl91akVJOXd4aE1yYk5TOWVmelFHRGptNXJGbEZCd2t6R2lnZW9ZdlVWMTlKZzhXbHZkeHYtRkkzMG1uZVNIaHo5LW1odGtPa3EwNEtIc3ZaeVRDZHIxOEhHbUJaVlBKY1FxLXhFaWwwa0k3RmNfRGNrazJEQXNSRmdNYVR3QXV3WXF6cw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMinwJBVV95cUxQdjhhNnJUNjc1TTVUeGd2TWl2eFUwOHVFY1ZoMWNNYy1oRTM0RThqYlhNUWM1b0FMV3NHd1FuLWY3Z0llVHN5R29GX1JlRTV4M29tQktrdjQ5MmpiVU13bk9KUDV4QWRrdm4yM1RWaFJvc094RkxKcmY0SnNwbzhOaUI5bVB0NktuYUhpd2MyY2JxelhwSXFBeEFTMl91akVJOXd4aE1yYk5TOWVmelFHRGptNXJGbEZCd2t6R2lnZW9ZdlVWMTlKZzhXbHZkeHYtRkkzMG1uZVNIaHo5LW1odGtPa3EwNEtIc3ZaeVRDZHIxOEhHbUJaVlBKY1FxLXhFaWwwa0k3RmNfRGNrazJEQXNSRmdNYVR3QXV3WXF6cw?oc=5)
+
+---
 
 ### [Genomics of acute myeloid leukemia at diagnosis and remission](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03VEdSY19xUTM2bFhET1JFNXVWVk9RYVV6OWlDZlJUaEtMcTgyRHZidE9Fb2g2amhpV0w5SVlvSmVMUzQxWWFCTzVvRWktMi1EWXB1OWtzTTVtQlNSN21B?oc=5)
 

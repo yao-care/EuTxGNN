@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Trastuzumab?">
-<strong>Trastuzumab</strong> currently has <strong>31 news articles</strong>, with 6 predicted indications.
+<strong>Trastuzumab</strong> currently has <strong>30 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Trastuzumab with the latest 
 <p><a href="{{ '/drugs/trastuzumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (30)
 
 ### [Metastatic breast cancer patients survive years longer after experimental treatment - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0hIbUtpLWVETFVMaEhwalpBTU9VeUlrRHFVNFh4bWFVRnFQQnlZR21OQUtkMWxrS0FiM0lrazdGT3JlVVlDYWg4WWhWQUROeE1XTUtla09xQWVZMWREYnlzOFlaZ3kyX1FnREVxR3hjUGlQNVVIamtWYzU4Zkh6ZS0wSFUtcmE0TjRNQnhn?oc=5)
 
@@ -337,16 +337,6 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE45aW9ibTVRUG1RR
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wd282c042WC1fSG11U3NUSGNIT2E4VERlSXliV0h3OHRxZFNUcjVNUVZNaWtZOFN2NEdvZk1iNkgxamhDR08wRVpiUjNxQnhYNkFkZ04tM0tEQnlXX3c?oc=5)
-
----
-
-### [La Oncología española, lista para incorporar el nuevo fármaco que reduce un 50% las recaídas en cáncer de mama - Redacción médica](https://news.google.com/rss/articles/CBMijgJBVV95cUxNZkE2UklZTzdiSktTMnlfU0lCcXRqbV9ZUHVIT0V3VWRHUEhFUk1tOE9vWUtmQ1htQjJSMXhFaW5UQ2w0Rm5GSmRVd1Y4TkZraGRjZlVJLVdQMUVxTHR2aHRWUzVua3Q5UGpiTDBpTS12d2FxN0FTV3MyX3pIQnh1TENXRGNGd24zQkdETGk1d0NZTG1GclBwVF9UdFFqTS1PcW5uYS0yaXktdVdUeTlyT3hDaWM4bzhGWTFZWmJMMlRxY2xsUXYtZ2oyakh6RDlSaFVzenR4eHh3bC1tVHRlb1BNV2VaX2RhZXFnWUdrVnZHSjR3YWY1R3A5SzhsTlpEWDhpSGZTVnFyUDRWaHfSAZMCQVVfeXFMUDNaR052TXgxSG9BdG5Xd3ZMZ3hueHpyUTBjNzQwRUZJazF2T2E1VzRXUk1EeGxpTFdidjEwU05wbV9TTEdsdlNYRFJtR0xqSkZPemlvVHR1RU5jUUxmcmpjZ2l1QzBxM3kzRkNjUE16anRyLTVQQXJTSEtyd0tWdmxyVzNLeWdJRmF4LVU4RjZpZTVpRzV6eHU5bDF1Ykh0X3poeEJRU2JMc2M1elBWR1E4Zi1WYjV6ZEZ5c012dDZFVjRzVnBOb0JrbEdFSnpmc3RWTFV5M3VqazlTYV82SWJ2c0lUaGN5UmJQYmR5REdRRHRta050ZVFiT3NwSHZhZXFwczJ6VFBZbmpSNjNDRm8zUUE?oc=5)
-
-2026-11-06 <span class="news-drug-tag">Trastuzumab</span>
-
-<span class="news-basis">Link: “trastuzumab” → the news mentions this drug</span>
-
-Source: [Redacción médica](https://news.google.com/rss/articles/CBMijgJBVV95cUxNZkE2UklZTzdiSktTMnlfU0lCcXRqbV9ZUHVIT0V3VWRHUEhFUk1tOE9vWUtmQ1htQjJSMXhFaW5UQ2w0Rm5GSmRVd1Y4TkZraGRjZlVJLVdQMUVxTHR2aHRWUzVua3Q5UGpiTDBpTS12d2FxN0FTV3MyX3pIQnh1TENXRGNGd24zQkdETGk1d0NZTG1GclBwVF9UdFFqTS1PcW5uYS0yaXktdVdUeTlyT3hDaWM4bzhGWTFZWmJMMlRxY2xsUXYtZ2oyakh6RDlSaFVzenR4eHh3bC1tVHRlb1BNV2VaX2RhZXFnWUdrVnZHSjR3YWY1R3A5SzhsTlpEWDhpSGZTVnFyUDRWaHfSAZMCQVVfeXFMUDNaR052TXgxSG9BdG5Xd3ZMZ3hueHpyUTBjNzQwRUZJazF2T2E1VzRXUk1EeGxpTFdidjEwU05wbV9TTEdsdlNYRFJtR0xqSkZPemlvVHR1RU5jUUxmcmpjZ2l1QzBxM3kzRkNjUE16anRyLTVQQXJTSEtyd0tWdmxyVzNLeWdJRmF4LVU4RjZpZTVpRzV6eHU5bDF1Ykh0X3poeEJRU2JMc2M1elBWR1E4Zi1WYjV6ZEZ5c012dDZFVjRzVnBOb0JrbEdFSnpmc3RWTFV5M3VqazlTYV82SWJ2c0lUaGN5UmJQYmR5REdRRHRta050ZVFiT3NwSHZhZXFwczJ6VFBZbmpSNjNDRm8zUUE?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>6 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>15 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,97 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (15)
+
+### [Genetic Testing For Melanoma Could Save Lives - Mirage News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcEQ3b2puLWdoMGQ3S0lXenBwaVdjMTg2elFFYm5SU3JiSnIwVV9ZRVh5NVJ4bkZPTTdidDlabHkwNXlGRmUtVmE0aHZueTdDb2RSR0hXQzdIVUFac1VRMVVXNWoyZFBJZ3V1V0R6dUJ1eGNleFh6YzFVVTQ3Nm5vV3BNRDRNdGU1?oc=5)
+
+2026-12-06 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcEQ3b2puLWdoMGQ3S0lXenBwaVdjMTg2elFFYm5SU3JiSnIwVV9ZRVh5NVJ4bkZPTTdidDlabHkwNXlGRmUtVmE0aHZueTdDb2RSR0hXQzdIVUFac1VRMVVXNWoyZFBJZ3V1V0R6dUJ1eGNleFh6YzFVVTQ3Nm5vV3BNRDRNdGU1?oc=5)
+
+---
+
+### [Hospital-Based Melanoma Trends in Lebanon From 2013 to 2023: A Retrospective Study Across the Pre-, Post-, and COVID Periods](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYzZBNTVYX3VybUpVc1UtMFp4czhTYjFGRWFha2xVekoxN2tfVnJ0WDVpY1NPSXpLWUtfYTRia0F6NXRqcUN1YXU0OGlzOGtyNHV6NWVqdlRFVHRMbGxxTXhsbUtoZGM4bUdyU3M0UWIwM1hpblRTcFNTclpCNTlwWXNGVE0wMWRSeWRPSFRJVm92dGg1YlJ1STZSZzNMb05zeG40RXZad19GdkFJeUpXekI2bnUwQjBQSTF2R3REY196UDd3VXFoSmI2OVd5YVdKYU5OZjVLZGxLalJBSldUb3NpYnNwVkFEdUdBS25FdHBKdw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYzZBNTVYX3VybUpVc1UtMFp4czhTYjFGRWFha2xVekoxN2tfVnJ0WDVpY1NPSXpLWUtfYTRia0F6NXRqcUN1YXU0OGlzOGtyNHV6NWVqdlRFVHRMbGxxTXhsbUtoZGM4bUdyU3M0UWIwM1hpblRTcFNTclpCNTlwWXNGVE0wMWRSeWRPSFRJVm92dGg1YlJ1STZSZzNMb05zeG40RXZad19GdkFJeUpXekI2bnUwQjBQSTF2R3REY196UDd3VXFoSmI2OVd5YVdKYU5OZjVLZGxLalJBSldUb3NpYnNwVkFEdUdBS25FdHBKdw?oc=5)
+
+---
+
+### [Warning for Moderna: Trump’s FDA Launches a Review of mRNA Standards as It Prepares a Melanoma Vaccine Filing](https://news.google.com/rss/articles/CBMizgFBVV95cUxQLURfbk5QbnJXMGw2T3NMZmRCTkpJTzk0b0pvaU1MX2ZQVXpDNFFWVjZOLWdLaXFwdk5zc25kOFZNX0RuY3ZjOThlclE4MzhhMERxMnhaSHVicmtXaXMtc05YQzJsY2V1WXRJUTZVUDZZcXU5eE5IMHczTENGRy1Pd05Ubnpua1AzT2R6RGY4eDZrZjFzQlFLZHctTVJJXzF1U0I1a21kRV8tREJYU2N4dHFaYm5HalhWbDgyUURtbVBlUG1fek5LeVBQRFhxUQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [TIKR.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxQLURfbk5QbnJXMGw2T3NMZmRCTkpJTzk0b0pvaU1MX2ZQVXpDNFFWVjZOLWdLaXFwdk5zc25kOFZNX0RuY3ZjOThlclE4MzhhMERxMnhaSHVicmtXaXMtc05YQzJsY2V1WXRJUTZVUDZZcXU5eE5IMHczTENGRy1Pd05Ubnpua1AzT2R6RGY4eDZrZjFzQlFLZHctTVJJXzF1U0I1a21kRV8tREJYU2N4dHFaYm5HalhWbDgyUURtbVBlUG1fek5LeVBQRFhxUQ?oc=5)
+
+---
+
+### [Does Melanoma Drug Approval Change The Bull Case For Replimune Group Stock (REPL)? - Yahoo Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxNY0h3eVdjZko1amxMYk4wcmZzYU1PVVB5UFIxMjBDdVctOWdaSWx2bDlaTHZsRjlfU3ZjeFdaTWNzbDdSTVYyQlhRZGhJLV9vcS10Y190YTBxZGZiaENBM2Y0YkRIdGpEUEEzTjVOakJzbFRyYi1WU1pkSVVVZnBpQ294MWdNYVUxNDZDYXd6REwtVnR6dktDeE9Hcw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxNY0h3eVdjZko1amxMYk4wcmZzYU1PVVB5UFIxMjBDdVctOWdaSWx2bDlaTHZsRjlfU3ZjeFdaTWNzbDdSTVYyQlhRZGhJLV9vcS10Y190YTBxZGZiaENBM2Y0YkRIdGpEUEEzTjVOakJzbFRyYi1WU1pkSVVVZnBpQ294MWdNYVUxNDZDYXd6REwtVnR6dktDeE9Hcw?oc=5)
+
+---
+
+### [Role of myeloid cells and leukotriene signalling in uveal melanoma progression](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BYXVwQzQ5TzFLV2w4alA1WnBzaUdwS3lzT0Z1T0x2MDk3SGMyMnB1V0xLOGhCZ3A2MGZZRUtaZ25NMEZqU0d5dUlIbGpHUklhX2lwN0dHdm0tMjBGajdqNVdJR3A?oc=5)
+
+2026-12-06 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BYXVwQzQ5TzFLV2w4alA1WnBzaUdwS3lzT0Z1T0x2MDk3SGMyMnB1V0xLOGhCZ3A2MGZZRUtaZ25NMEZqU0d5dUlIbGpHUklhX2lwN0dHdm0tMjBGajdqNVdJR3A?oc=5)
+
+---
+
+### [Probabilistic model XenoComm maps non-VEGF tumor-stroma signaling in melanoma xenografts](https://news.google.com/rss/articles/CBMiswFBVV95cUxNV2lqS1pITU16bUFxdjdjYk85X1h4YXVRWXhPLTYweDJGLVhKSWFxZHNhVGloVHcyckRPT082ejFCT01FeWtSWmNUWmxPcjdRRnRRNmROLVQ1S0xFYVVPQU5UWEktYXBuT2VHZ0JTa213M0xnS3VGVHFNbG44NElPZm1xMEp2Y0g2b25ENHJ6QnFkcTdCRjBYeHJBQ3ZmeVZ0c3R4MVhYX0JoaTRod3k5Ukpkdw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxNV2lqS1pITU16bUFxdjdjYk85X1h4YXVRWXhPLTYweDJGLVhKSWFxZHNhVGloVHcyckRPT082ejFCT01FeWtSWmNUWmxPcjdRRnRRNmROLVQ1S0xFYVVPQU5UWEktYXBuT2VHZ0JTa213M0xnS3VGVHFNbG44NElPZm1xMEp2Y0g2b25ENHJ6QnFkcTdCRjBYeHJBQ3ZmeVZ0c3R4MVhYX0JoaTRod3k5Ukpkdw?oc=5)
+
+---
+
+### [Melanoma Research Foundation Pilot Translational Awards 2027](https://news.google.com/rss/articles/CBMicEFVX3lxTE52YnpnUWgwYXhtZWVxejNjM3JkNFRQZmNuc19PdzllR1Zfd1RYazktcVJVUkNuMW56TDBiVExyVlAzclVfVU94WXhGelk4WDJ2bDRhbU1PRHJpWlYtYUJWYlYwSWE1cHBNRGstbmhEcm4?oc=5)
+
+2026-12-06 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTE52YnpnUWgwYXhtZWVxejNjM3JkNFRQZmNuc19PdzllR1Zfd1RYazktcVJVUkNuMW56TDBiVExyVlAzclVfVU94WXhGelk4WDJ2bDRhbU1PRHJpWlYtYUJWYlYwSWE1cHBNRGstbmhEcm4?oc=5)
+
+---
+
+### [Automated nanopore workflow matches Sanger variant detection in uveal melanoma samples](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdk1fMjRoUmVIMTN6bHRnamlEb2hlaC1ZcGxzNWxwWHFVUUh1bGRRdGYyY1pFYTRHMEVFcFN2WkwxTWlIcmtET0c0Z1ZOTmdBMFlNV2hLeHlNSC1rSl9EcUdBbjBWU0d2d3lVaTFGV2U2TFhWVGZlbk5FN1NSYUFXNTVYTkVMMTE5em9hOURfXzhmbjVZZWRLUHQ4TFVQc1BNUWNiUDRGNWlYWS1sSFV4cA?oc=5)
+
+2026-12-06 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdk1fMjRoUmVIMTN6bHRnamlEb2hlaC1ZcGxzNWxwWHFVUUh1bGRRdGYyY1pFYTRHMEVFcFN2WkwxTWlIcmtET0c0Z1ZOTmdBMFlNV2hLeHlNSC1rSl9EcUdBbjBWU0d2d3lVaTFGV2U2TFhWVGZlbk5FN1NSYUFXNTVYTkVMMTE5em9hOURfXzhmbjVZZWRLUHQ4TFVQc1BNUWNiUDRGNWlYWS1sSFV4cA?oc=5)
+
+---
+
+### [SEER study links melanoma primary site and social factors to survival](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSGZOWENxaFptRVE2RkxpWFV4LWpQVzdvU3huTDEtZVlPWnhvVlFiWFBpQU45bXlUNWtyN0ZBTEE3cFZSZTg1bFJsSVVqVDF0eVgtakZ4NVFDeFdBUm5ZcC01aS1YTTFWeUdUR3JFRlg3aF9fY2ZqRjRGbXYxak81WXpubjIxUVdOMEh3dFU5eWlPdllhRkxBX0RR?oc=5)
+
+2026-12-05 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSGZOWENxaFptRVE2RkxpWFV4LWpQVzdvU3huTDEtZVlPWnhvVlFiWFBpQU45bXlUNWtyN0ZBTEE3cFZSZTg1bFJsSVVqVDF0eVgtakZ4NVFDeFdBUm5ZcC01aS1YTTFWeUdUR3JFRlg3aF9fY2ZqRjRGbXYxak81WXpubjIxUVdOMEh3dFU5eWlPdllhRkxBX0RR?oc=5)
+
+---
 
 ### [Melanoma, perché il linfonodo sentinella può fare la differenza nella scelta delle cure](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRV9HUG0weFdiVXJqbnl4elJqWDU2a24ybEhyS2V6QUI2SlRFY2I1eVExeWp3X3hDaktMNDNCMWpPaDNCaUZqX0VBUDNXMGZtek1MdmRvbVJKNVRScXZjbnZpOWhFbTlvYVZmVnZsMVVQVUZuemxJSFJ0SkwwdVJNeF9JRWpMaFZkcU5NLTEtQmpUVEp4Nm5paHlmZEh0SDVxbkJjcEF6TjJUeVZPSWZIRnV2VGx3dnFmY3d2ZThZX1pnQVZ6S25FcFNpRG9zUjBGY09tZWYzcHoxSWFhbTBn?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [Mumps case reported at Jenison Junior High School, district says](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdGhNQjBfRFIxUjdHWjFUMDk5b3ZiNWZnUW5LRFZNS0Z1cjNtYkV0R1p3T2dZUG9NclotMTJhZmFPRUJPY2pTejV5b1d1VXNFVVNzRWlGTzJhN19aYUhVbHZzTkctZXN2RlZUZFpueDBnNFpxSkFoVGFubWxFOXl4aXAyN1RQdnNkUmNOU0V1YnljZDQ0bHhXNnBDU0VwYXJveDRzOWNzZmtWZ1RidUJjN0dhVjFqTngtY2lvNzdYRmkycjc0Sl9xYkU4RXEyS3RycVVJYUJENGYwT1d5ZnU5Y2hMYw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">mumps</span>
+
+<span class="news-basis">Link: “mumps” → predicted indication “mumps infectious disease” (L5)</span>
+
+Source: [WWMT](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdGhNQjBfRFIxUjdHWjFUMDk5b3ZiNWZnUW5LRFZNS0Z1cjNtYkV0R1p3T2dZUG9NclotMTJhZmFPRUJPY2pTejV5b1d1VXNFVVNzRWlGTzJhN19aYUhVbHZzTkctZXN2RlZUZFpueDBnNFpxSkFoVGFubWxFOXl4aXAyN1RQdnNkUmNOU0V1YnljZDQ0bHhXNnBDU0VwYXJveDRzOWNzZmtWZ1RidUJjN0dhVjFqTngtY2lvNzdYRmkycjc0Sl9xYkU4RXEyS3RycVVJYUJENGYwT1d5ZnU5Y2hMYw?oc=5)
+
+---
+
+### [Mumps case reported at Ottawa County school](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbDlFdnlOQnlvdzFnTE9saTFRUkJwWW9FS1JkYlRMTWZua1BHRTBwdGJZaUg3Y1cxZlNpbTNINDdJQ0VEejE0V3hRRnc3VkxDMWNsZnlRTGtDVl8yZWlkWWw4YkU1UnNEbk5BVFVTekNZQzFQWmhNNHhieDJyc0JFZ0F3UUlUamtqeklMR1h1MUM5MEg2R05yVUpWaEY?oc=5)
+
+2026-12-05 <span class="news-indication-tag">mumps</span>
+
+<span class="news-basis">Link: “mumps” → predicted indication “mumps infectious disease” (L5)</span>
+
+Source: [MLive.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbDlFdnlOQnlvdzFnTE9saTFRUkJwWW9FS1JkYlRMTWZua1BHRTBwdGJZaUg3Y1cxZlNpbTNINDdJQ0VEejE0V3hRRnc3VkxDMWNsZnlRTGtDVl8yZWlkWWw4YkU1UnNEbk5BVFVTekNZQzFQWmhNNHhieDJyc0JFZ0F3UUlUamtqeklMR1h1MUM5MEg2R05yVUpWaEY?oc=5)
+
+---
 
 ### [Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report - Ars Technica](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdmhaTkYtSktQYjJNV3lEa0lFS0FVRXlLblNkTWMwWGZySWVwLW84R1pGcDZHUWF6WG9pQ1BoQUtNbmJmRW5HRk1OM0ZoNGZWaEJqNlE2Tl8tNW84eFByeWFCd0lqaU16cXh2MTgzM3k4N0NRTF9MYW93bUZCWTZ2UXc1OURWR3BKZEFKYWd1My1hQXB3YTVpU2taaXJKRWp1Ml9sY016U3ZsUTJRbGdXcA?oc=5)
 

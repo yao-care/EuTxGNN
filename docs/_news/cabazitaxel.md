@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 <li>sickle cell-hemoglobin d disease syndrome</li>
 <li>HIV infectious disease</li>
 <li>hyperthyroidism</li>
-<li>neuroblastoma</li>
+<li class="indication-matched">neuroblastoma<span class="indication-tag">📰 neuroblastoma</span></li>
 <li>rheumatoid arthritis</li>
 </ul></li>
 </ul>
@@ -61,6 +61,16 @@ Source: [ForlìToday](https://news.google.com/rss/articles/CBMirwFBVV95cUxOX1ZPc
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Journalmed.de](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUVFtSG1XUVZBXzY1SlVXdGItelprc3N1UjJqMGphUFRHZUo1b2dVVDN5LUdTeFJtdGxIVDdQU01vekZsdTBTVmpOUjNPMFdid1NyejlJZzFIZmtCTHRoU1YxRlhVc2tncmN0eGpLdmxvUFk2TlRxM1BpeUtZRGhvUVRLb3NDcVpCMk9n?oc=5)
+
+---
+
+### [Neuroblastoma, le cellule che sopravvivono alla chemioterapia nascondono un punto debole: la scoperta che apre nuove prospettive di cura](https://news.google.com/rss/articles/CBMinwJBVV95cUxQdjhhNnJUNjc1TTVUeGd2TWl2eFUwOHVFY1ZoMWNNYy1oRTM0RThqYlhNUWM1b0FMV3NHd1FuLWY3Z0llVHN5R29GX1JlRTV4M29tQktrdjQ5MmpiVU13bk9KUDV4QWRrdm4yM1RWaFJvc094RkxKcmY0SnNwbzhOaUI5bVB0NktuYUhpd2MyY2JxelhwSXFBeEFTMl91akVJOXd4aE1yYk5TOWVmelFHRGptNXJGbEZCd2t6R2lnZW9ZdlVWMTlKZzhXbHZkeHYtRkkzMG1uZVNIaHo5LW1odGtPa3EwNEtIc3ZaeVRDZHIxOEhHbUJaVlBKY1FxLXhFaWwwa0k3RmNfRGNrazJEQXNSRmdNYVR3QXV3WXF6cw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMinwJBVV95cUxQdjhhNnJUNjc1TTVUeGd2TWl2eFUwOHVFY1ZoMWNNYy1oRTM0RThqYlhNUWM1b0FMV3NHd1FuLWY3Z0llVHN5R29GX1JlRTV4M29tQktrdjQ5MmpiVU13bk9KUDV4QWRrdm4yM1RWaFJvc094RkxKcmY0SnNwbzhOaUI5bVB0NktuYUhpd2MyY2JxelhwSXFBeEFTMl91akVJOXd4aE1yYk5TOWVmelFHRGptNXJGbEZCd2t6R2lnZW9ZdlVWMTlKZzhXbHZkeHYtRkkzMG1uZVNIaHo5LW1odGtPa3EwNEtIc3ZaeVRDZHIxOEhHbUJaVlBKY1FxLXhFaWwwa0k3RmNfRGNrazJEQXNSRmdNYVR3QXV3WXF6cw?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [rbb24.de](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRWVMUW9C
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [BUKO Pharma-Kampagne](https://news.google.com/rss/articles/CBMib0FVX3lxTFBIZnVKaldwMWtSWWxrUGhoMUxQYVdRQ0tXT1pHSkk1NHVuRENwZ1dxTEJKbEl3YlQtZzJ1aHQ3N3VxMkZhNTdVWkcyR0lfWE1GaVU3ZVdfdWdDTEhHYXc3dTY5Y2dpNEtlQjBCencyNA?oc=5)
-
----
-
-### [Welt-Aids-Tag – Fernziel HIV-Heilung](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2ZIVHYxRlQyNUFMT2I3cGpjelRKZFlsem9OQmQtRFY5T2x5RzJvd01uZEtnbnU1Sk5hV0tqNGp4WElObF9YeHRyVzBMd3JsUWdfbHIyNjJ1aDZsNVFUdGtsVU1aNkVlSFJiV09mckxYWFhfakdacVZ5SXZ5bGVJVG9TQ2wtTDN4?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [nd-aktuell.de](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2ZIVHYxRlQyNUFMT2I3cGpjelRKZFlsem9OQmQtRFY5T2x5RzJvd01uZEtnbnU1Sk5hV0tqNGp4WElObF9YeHRyVzBMd3JsUWdfbHIyNjJ1aDZsNVFUdGtsVU1aNkVlSFJiV09mckxYWFhfakdacVZ5SXZ5bGVJVG9TQ2wtTDN4?oc=5)
 
 ---
 

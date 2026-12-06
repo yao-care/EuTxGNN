@@ -44,6 +44,36 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 
 ## Related News (50)
 
+### [Diabete, perché oltre all’emoglobina glicata conta valutare la fragilità della persona](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUUJlZlpWdUZTMFhtZEFvb2g4VGZsU0lkVlhXcjF4bkdlT0ttZjNwd0J1eERUUmQ0dTBIMzBUSzV6TlBrdmpFZnlIa1RUcXdYLU93bnRsSnRueER3bU4yQUpVX25DS0lOcGFCTG1qdDJLUmszano4TEhURjlkanM5dE1Zb3dvbndwTTlzT0RfUTc2YXFNamJ6V2ZUWEJfQTdTb3B5cEQ3dkxianJRMjlmdmNuandlcHo1MVFDZTZyc3ZPSU5vanRuNl80OWExUGkwR1hWU1ZabS1vRkxs?oc=5)
+
+2026-12-06 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUUJlZlpWdUZTMFhtZEFvb2g4VGZsU0lkVlhXcjF4bkdlT0ttZjNwd0J1eERUUmQ0dTBIMzBUSzV6TlBrdmpFZnlIa1RUcXdYLU93bnRsSnRueER3bU4yQUpVX25DS0lOcGFCTG1qdDJLUmszano4TEhURjlkanM5dE1Zb3dvbndwTTlzT0RfUTc2YXFNamJ6V2ZUWEJfQTdTb3B5cEQ3dkxianJRMjlmdmNuandlcHo1MVFDZTZyc3ZPSU5vanRuNl80OWExUGkwR1hWU1ZabS1vRkxs?oc=5)
+
+---
+
+### [Glicemia alta: gli effetti che può avere su memoria e cognizione nel lungo periodo - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTkl4ZWhpbXNhajY3M2dyOXkxMTBQdzB2ZTJMY290RFV2ZVdHS1k5a0gySElMamZFWjZCdGxvTUNkMkpUdTFzYkZXNmt1RzIwdWNILS05NEp0d1ZSWlU3MkxyVlRSZDdYLXpzOGZIcWRkN2l3VG9BRDVfSnpyUkNKb3hJMEZPT09LcVJDdHFhSUhzYXF6eFdtd0d4OWs4YlhLamVOQVlvZTZrd3hwVTNESGN2eW16ZE9FZzRDcmY3LW40bVdIek5ZZUtCckctUXhRWEdZ0gG-AUFVX3lxTE1WUnY2RnpvMS1HLThQMXBwcUwtX1JZLTBwc1B4VUFQMzE1T0hENHByTDdrZHhnaDdBMzVPb1psR29RU04wUHlXMXQ2dEptcHhza2lHckktY0IwMHdFMHZCb0cxQ0tJYWVrWlBqZHZsX0k1OFM2ZkNmbXJBTWhaY0dnQUVNSTRKS3ZpWHZEUHd1b2wydXRUbTI2ZFhNOGZFZGxJcDFXVTZmYXoycVRlVkhYMEtGMzNlN3R6c2dpM1E?oc=5)
+
+2026-12-06 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTkl4ZWhpbXNhajY3M2dyOXkxMTBQdzB2ZTJMY290RFV2ZVdHS1k5a0gySElMamZFWjZCdGxvTUNkMkpUdTFzYkZXNmt1RzIwdWNILS05NEp0d1ZSWlU3MkxyVlRSZDdYLXpzOGZIcWRkN2l3VG9BRDVfSnpyUkNKb3hJMEZPT09LcVJDdHFhSUhzYXF6eFdtd0d4OWs4YlhLamVOQVlvZTZrd3hwVTNESGN2eW16ZE9FZzRDcmY3LW40bVdIek5ZZUtCckctUXhRWEdZ0gG-AUFVX3lxTE1WUnY2RnpvMS1HLThQMXBwcUwtX1JZLTBwc1B4VUFQMzE1T0hENHByTDdrZHhnaDdBMzVPb1psR29RU04wUHlXMXQ2dEptcHhza2lHckktY0IwMHdFMHZCb0cxQ0tJYWVrWlBqZHZsX0k1OFM2ZkNmbXJBTWhaY0dnQUVNSTRKS3ZpWHZEUHd1b2wydXRUbTI2ZFhNOGZFZGxJcDFXVTZmYXoycVRlVkhYMEtGMzNlN3R6c2dpM1E?oc=5)
+
+---
+
+### [Estudio identifica 56 genes asociados a la depresión adolescente y su relación con la pubertad - El Mostrador](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZ0d0WkljUmlzcWZJZU8xdUUyNUNRN1ZZQkFVb2dmRjVwQjFMOHNaaXRVT2xJRHhETGxUVE5iMENjX1pGUDdpV3ZKcWZlSDJSSXpCWjY3ZFIyNTNGQnluNW9KOEdfM01pUWQ1MmRqanFCNndRM284LXBQX3FNamRvb01JdHlYOXdxNlhEd096cGtXcy0zX3NjNUt3QlhOZHAyZVU0ZjdCc09hbWZfV21GRllEVU05UTdkbHBWODkyYUFUVl9rejZFelItSm9QbDZqWkxtMUN5VzVZVDVHS3RKMHVRSVdGeE9rNE12RDhPeTY?oc=5)
+
+2026-12-06 <span class="news-indication-tag">depresión</span>
+
+<span class="news-basis">Link: “depresión” → original (approved) indication</span>
+
+Source: [El Mostrador](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZ0d0WkljUmlzcWZJZU8xdUUyNUNRN1ZZQkFVb2dmRjVwQjFMOHNaaXRVT2xJRHhETGxUVE5iMENjX1pGUDdpV3ZKcWZlSDJSSXpCWjY3ZFIyNTNGQnluNW9KOEdfM01pUWQ1MmRqanFCNndRM284LXBQX3FNamRvb01JdHlYOXdxNlhEd096cGtXcy0zX3NjNUt3QlhOZHAyZVU0ZjdCc09hbWZfV21GRllEVU05UTdkbHBWODkyYUFUVl9rejZFelItSm9QbDZqWkxtMUN5VzVZVDVHS3RKMHVRSVdGeE9rNE12RDhPeTY?oc=5)
+
+---
+
 ### [Identifican 56 genes asociados con la depresión adolescente y revelan su vínculo con la pubertad - Gizmodo en Español](https://news.google.com/rss/articles/CBMiygFBVV95cUxOem1jdjJOYzdvS2luT0J2aE5SUmh6ZUM0WjZHTVVVMXBINzFDTml1N2JuRDdqbVJCRnVhY1I1enNfWHlhM29XbDF3ZUxCVGFOZFdaVUQ2ckd4SjByanQ2cTVCWHFFRHZjaVcxZlRnTXkxVHg0ZXh3RlNISzhSNjNaMEsxelhlTHpjVk1rZ1pXeTJ3cWR6WEVuazM3UG93cnZaSEZDRGphN3BaVlNlZ29IYmxOVDl5VFRHUklVYlFIdHo3LTk1UkNiTF93?oc=5)
 
 2026-12-05 <span class="news-indication-tag">depresión</span>
@@ -51,6 +81,16 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 <span class="news-basis">Link: “depresión” → original (approved) indication</span>
 
 Source: [Gizmodo en Español](https://news.google.com/rss/articles/CBMiygFBVV95cUxOem1jdjJOYzdvS2luT0J2aE5SUmh6ZUM0WjZHTVVVMXBINzFDTml1N2JuRDdqbVJCRnVhY1I1enNfWHlhM29XbDF3ZUxCVGFOZFdaVUQ2ckd4SjByanQ2cTVCWHFFRHZjaVcxZlRnTXkxVHg0ZXh3RlNISzhSNjNaMEsxelhlTHpjVk1rZ1pXeTJ3cWR6WEVuazM3UG93cnZaSEZDRGphN3BaVlNlZ29IYmxOVDl5VFRHUklVYlFIdHo3LTk1UkNiTF93?oc=5)
+
+---
+
+### [Mick Jagger eats 3 superfoods to bust cholesterol, diabetes and inflammation - OK! Magazine](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ORDd5UUg4TzBRd3BRSFRMaHJvRzZYWVQ1RnVETUZ4eE5ZemhGWkFQQ1RXX24yNUlJODFHd1gyT04tM0pLV0tCY3Q0RXJGR1Z1YmQ5Q0VVM3gzR1U4UDM3VnZRYzYyUXR4VGN0VlFxdTFmNkxsU3dSQ2Zjb0VRQlHSAYQBQVVfeXFMTnV5dUNFV25reWdlTk4yQlRTeklRZHhUN3ZLMDZ1Q051bUlWdjk2TjFTZ2Z4MlVxMy1vXzNsNDV4YURmODJULXdDSkNEOHNWX1MzNkI2TEpiSTVTbmdabmFJRVV1eEFaY1BpVkcyMVpXOVEwVFZXRnI5WDVEZFQ0VHFwQ1h4?oc=5)
+
+2026-12-05 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [OK! Magazine](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ORDd5UUg4TzBRd3BRSFRMaHJvRzZYWVQ1RnVETUZ4eE5ZemhGWkFQQ1RXX24yNUlJODFHd1gyT04tM0pLV0tCY3Q0RXJGR1Z1YmQ5Q0VVM3gzR1U4UDM3VnZRYzYyUXR4VGN0VlFxdTFmNkxsU3dSQ2Zjb0VRQlHSAYQBQVVfeXFMTnV5dUNFV25reWdlTk4yQlRTeklRZHhUN3ZLMDZ1Q051bUlWdjk2TjFTZ2Z4MlVxMy1vXzNsNDV4YURmODJULXdDSkNEOHNWX1MzNkI2TEpiSTVTbmdabmFJRVV1eEFaY1BpVkcyMVpXOVEwVFZXRnI5WDVEZFQ0VHFwQ1h4?oc=5)
 
 ---
 
@@ -71,6 +111,16 @@ Source: [Geriatricarea](https://news.google.com/rss/articles/CBMivgFBVV95cUxNazF
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [radioeins](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV0dOTUJ2VDZjV2R1RDBiMlR4akk4RWRpcTFya21oYV9VOEhERkNyV0ZJaURCWl9qMVUySmkyel9aME5ZNmVKRTNQMGh0X3ZrWTdub25YOXAzYXVzNXFhaXBKZjJ5MmNYYnNYTzdWNDhSdWtXOHBYRVNpdzdVYkZoclVWelNEemRMcWhNTU9yb05semxKY0hTN1FuRmxIRVdVZDctb1YwSU85WVU5bE9TTW41WHFlbU90eUV0SU9hMkZ4c3l3NVRWeVU0dDBNemZ6dFQ1VnVINWNnRml1cXphTVhldmtjdw?oc=5)
+
+---
+
+### [Blutdruck: Studie überprüft Zielwerte nach Schlaganfall und bei Diabetes](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMV9ranE4YWtKakM3V0luMGltUWtQTWRuTmFVZUJHc1p2OHZVd240MlRHdDJ3NVBBbFR5NEc2M1Y4aXpjdFptcnJCa014SlFfZlVFRkdUQ01LaWsxM1Zlc25SOWphY1VEZDFhN2NuM0tRN3ZDS3RVQkZ2aGZFbWdCeXhVRlBvV2RpeTd1aGx3WmxkaWlPRGZsZDBWbVVUQXhsT2JDbEs3S2pXZzFoRlN5cVlsbUJybWUwdzhkdjlaZVpOc2psMDFjSnk0R0Y2aDE3RUV1U3Jsdw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMV9ranE4YWtKakM3V0luMGltUWtQTWRuTmFVZUJHc1p2OHZVd240MlRHdDJ3NVBBbFR5NEc2M1Y4aXpjdFptcnJCa014SlFfZlVFRkdUQ01LaWsxM1Zlc25SOWphY1VEZDFhN2NuM0tRN3ZDS3RVQkZ2aGZFbWdCeXhVRlBvV2RpeTd1aGx3WmxkaWlPRGZsZDBWbVVUQXhsT2JDbEs3S2pXZzFoRlN5cVlsbUJybWUwdzhkdjlaZVpOc2psMDFjSnk0R0Y2aDE3RUV1U3Jsdw?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMigAJBVV95cUxQSEJS
 <span class="news-basis">Link: “depresión” → original (approved) indication</span>
 
 Source: [Junta de Andalucía](https://news.google.com/rss/articles/CBMiywFBVV95cUxQa2NLRDFvaFZPQXI4MXk4MHUyeVZEMzd1OEp5N1p1LUZsRjNSM1VRUldGS3BObFJaZmk0Q2dkeXVuT3dfNEsyRWQ1c3ZEM1BfTU5wV0YxQ3NvaWJpdmZINUl4Uk1Jd0gwZmlZT3hkVnlRSEV3dE9MaTRrYl9WdGVLNF9VaHg0R29DQzh6VE5rT1lKOHFmREFlV2tKZkNQT25GaklMdDhaSi1hSTBFaG5zMWRsakpxUC1MM3JZc2dwTVJSeWhwNndOUVJhWQ?oc=5)
-
----
-
-### [Is your daily chai pushing you toward diabetes? What cutting added sugar can (and can't) do for the 1 in 6 Indians with prediabetes - The Times of India](https://news.google.com/rss/articles/CBMioAJBVV95cUxNWnRpUHBPTEVydEN4SFV6a1N1ZXNpMzlWbXNWaDZ1azNPVFpFQTY5aGhZZk1fN3ZsUkRkalJINzk0YVpfWWFGeWx3ZHFuNW9ySjNyZjdkUURrUk9ZY3FvR1doUFdObHhwTG1wMEdqRGV2VmcwZXpQN1ZHRE5fVllOeE5rdzRSSVExeURxdkJMTFhnZk5ZZUhjR1VrMUNSOWxsN3FRQ1lnbkdwdzNXVk84Snl1b0tJdmRld1UzellCaWI3bmtYNHBIRkFyRkFyVUtYNl84WVdqMkZIT0xRS3RINFlSb293M1RxTXdXVWMzYnRfWTMzQjJZa2otUjNObkRyT2YwSVp2dGJlUWhybDdxRnZVZEU2MVJ3NVpNeDdDT1XSAagCQVVfeXFMTURndUFrbXllVVMwNUYtXzlUN284bGpITFNmdzdrVE5jaHJNbk9PMHZ4M3VXVWwtR01kSHZZUWVtU25yVGRQb3RNY0U4ajNINUFuZERJaVdudmstV1ZuOFA3eVJRSHE1bEdzeFlRT1lwZlRfbWtiRmZfSnJFSEdhS0NfMHZwQVZRTTNZMk91bDVIZTIzSFgyblJMUDRRajUtaXZ2WWd0cXRMR3p4dVJDUURpZFBaU2FUcHltZzVQYnpfaEY2OHpCTmZ1c2d0UlRmN0VmeTVQVmdKZGxJQkFWaWtlS1NsVW42eGswQ0NTcnRxNk9na2ZTNHpockNIMUgwcFZhZFEwQzFKQ01WSDhKTkNGVXNJWVpySTY3cHpZcW1SVEhSOHBmcXY?oc=5)
-
-2026-11-28 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMioAJBVV95cUxNWnRpUHBPTEVydEN4SFV6a1N1ZXNpMzlWbXNWaDZ1azNPVFpFQTY5aGhZZk1fN3ZsUkRkalJINzk0YVpfWWFGeWx3ZHFuNW9ySjNyZjdkUURrUk9ZY3FvR1doUFdObHhwTG1wMEdqRGV2VmcwZXpQN1ZHRE5fVllOeE5rdzRSSVExeURxdkJMTFhnZk5ZZUhjR1VrMUNSOWxsN3FRQ1lnbkdwdzNXVk84Snl1b0tJdmRld1UzellCaWI3bmtYNHBIRkFyRkFyVUtYNl84WVdqMkZIT0xRS3RINFlSb293M1RxTXdXVWMzYnRfWTMzQjJZa2otUjNObkRyT2YwSVp2dGJlUWhybDdxRnZVZEU2MVJ3NVpNeDdDT1XSAagCQVVfeXFMTURndUFrbXllVVMwNUYtXzlUN284bGpITFNmdzdrVE5jaHJNbk9PMHZ4M3VXVWwtR01kSHZZUWVtU25yVGRQb3RNY0U4ajNINUFuZERJaVdudmstV1ZuOFA3eVJRSHE1bEdzeFlRT1lwZlRfbWtiRmZfSnJFSEdhS0NfMHZwQVZRTTNZMk91bDVIZTIzSFgyblJMUDRRajUtaXZ2WWd0cXRMR3p4dVJDUURpZFBaU2FUcHltZzVQYnpfaEY2OHpCTmZ1c2d0UlRmN0VmeTVQVmdKZGxJQkFWaWtlS1NsVW42eGswQ0NTcnRxNk9na2ZTNHpockNIMUgwcFZhZFEwQzFKQ01WSDhKTkNGVXNJWVpySTY3cHpZcW1SVEhSOHBmcXY?oc=5)
-
----
-
-### [Mantener un horario fijo para dormir puede ser clave para proteger el corazón](https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3ZQVnRvX1JlUXd2NGRNNHM4aWtuY3E0YXdndEpkb3hsVHc1XzRmT3RWTllLZHlZOEZYWXp1QWlxU25tYXJ2cUVraWtHZzNnalh6RVdxWXFBMnMxRl93RzdqZ2lpNXFrYmNKZXhmNkNPTVdLY0cwUjVsNmxkaktZU2E0cHpGQnYxbW5SWUJjdE5qZnNMZUhJLU1oZjlQT1hPRXVFTXJwQlF6ZnU2RXdRZF9aYzRQdzA?oc=5)
-
-2026-11-28 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [ConSalud](https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3ZQVnRvX1JlUXd2NGRNNHM4aWtuY3E0YXdndEpkb3hsVHc1XzRmT3RWTllLZHlZOEZYWXp1QWlxU25tYXJ2cUVraWtHZzNnalh6RVdxWXFBMnMxRl93RzdqZ2lpNXFrYmNKZXhmNkNPTVdLY0cwUjVsNmxkaktZU2E0cHpGQnYxbW5SWUJjdE5qZnNMZUhJLU1oZjlQT1hPRXVFTXJwQlF6ZnU2RXdRZF9aYzRQdzA?oc=5)
-
----
-
-### [🎄 BÄRT1 besucht den Weihnachtsmarkt 🐻✨](https://news.google.com/rss/articles/CBMie0FVX3lxTE8tRVlDcnJ3ekpqbE5WOVZDWnZUbG9BamxEWWpQN1FwQ3VEdGprOUo5NENLR0VwNmw3UXIzazk0T0E2OWtZWHVLWFNGY1dDVUZsSzRjTjZuV3ZGTnBlT093LWRPcy1ib3hsNktxV3AwV2E5UmRsTUNOWDVtTQ?oc=5)
-
-2026-11-28 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Diabetes-Kids.de](https://news.google.com/rss/articles/CBMie0FVX3lxTE8tRVlDcnJ3ekpqbE5WOVZDWnZUbG9BamxEWWpQN1FwQ3VEdGprOUo5NENLR0VwNmw3UXIzazk0T0E2OWtZWHVLWFNGY1dDVUZsSzRjTjZuV3ZGTnBlT093LWRPcy1ib3hsNktxV3AwV2E5UmRsTUNOWDVtTQ?oc=5)
-
----
-
-### [M. Liesa, bioquímico: Si fuera tan fácil como solo dieta y deporte, la diabetes no subiría](https://news.google.com/rss/articles/CBMikgFBVV95cUxQVE8yZlFwcS1UYnE3WXVYLVBQb3p0VGpuMWpPYmhKUTJvUy02ZjhFblh3el9pSXV1UURkZElKc0FEaDBhYUFob3FFU2tMMlN6V2V0dURPeXZKemdMUHhROGVTX1lYUVMyZ1dtTlZRRjNxSk1Gb1Q3QTVYTnJhRzNmWjdPRk9Dakw2MlhQTE5PUS1vdw?oc=5)
-
-2026-11-28 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMikgFBVV95cUxQVE8yZlFwcS1UYnE3WXVYLVBQb3p0VGpuMWpPYmhKUTJvUy02ZjhFblh3el9pSXV1UURkZElKc0FEaDBhYUFob3FFU2tMMlN6V2V0dURPeXZKemdMUHhROGVTX1lYUVMyZ1dtTlZRRjNxSk1Gb1Q3QTVYTnJhRzNmWjdPRk9Dakw2MlhQTE5PUS1vdw?oc=5)
-
----
-
-### [Neue Wege bei Diabetes Typ 2 - Wie die automatische Zuckermessung den Alltag verbessern kann - Magdeburger News](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEQW1kVl80LUh2UU5YVWdEM1VWN29Dam1TSHdBWDgyc1VXcnVMVk1IRHhQNHZNSjNKZkljakhrWG1PMlRxaEtaQkYxYmdFZzdRVEN0YTlJYWtRZm5FUEE?oc=5)
-
-2026-11-28 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Magdeburger News](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEQW1kVl80LUh2UU5YVWdEM1VWN29Dam1TSHdBWDgyc1VXcnVMVk1IRHhQNHZNSjNKZkljakhrWG1PMlRxaEtaQkYxYmdFZzdRVEN0YTlJYWtRZm5FUEE?oc=5)
 
 ---
 

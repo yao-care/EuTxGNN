@@ -39,6 +39,36 @@ This page combines the AI-predicted indications for Metformin with the latest he
 
 ## Related News (50)
 
+### [Diabete, perché oltre all’emoglobina glicata conta valutare la fragilità della persona](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUUJlZlpWdUZTMFhtZEFvb2g4VGZsU0lkVlhXcjF4bkdlT0ttZjNwd0J1eERUUmQ0dTBIMzBUSzV6TlBrdmpFZnlIa1RUcXdYLU93bnRsSnRueER3bU4yQUpVX25DS0lOcGFCTG1qdDJLUmszano4TEhURjlkanM5dE1Zb3dvbndwTTlzT0RfUTc2YXFNamJ6V2ZUWEJfQTdTb3B5cEQ3dkxianJRMjlmdmNuandlcHo1MVFDZTZyc3ZPSU5vanRuNl80OWExUGkwR1hWU1ZabS1vRkxs?oc=5)
+
+2026-12-06 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUUJlZlpWdUZTMFhtZEFvb2g4VGZsU0lkVlhXcjF4bkdlT0ttZjNwd0J1eERUUmQ0dTBIMzBUSzV6TlBrdmpFZnlIa1RUcXdYLU93bnRsSnRueER3bU4yQUpVX25DS0lOcGFCTG1qdDJLUmszano4TEhURjlkanM5dE1Zb3dvbndwTTlzT0RfUTc2YXFNamJ6V2ZUWEJfQTdTb3B5cEQ3dkxianJRMjlmdmNuandlcHo1MVFDZTZyc3ZPSU5vanRuNl80OWExUGkwR1hWU1ZabS1vRkxs?oc=5)
+
+---
+
+### [Glicemia alta: gli effetti che può avere su memoria e cognizione nel lungo periodo - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTkl4ZWhpbXNhajY3M2dyOXkxMTBQdzB2ZTJMY290RFV2ZVdHS1k5a0gySElMamZFWjZCdGxvTUNkMkpUdTFzYkZXNmt1RzIwdWNILS05NEp0d1ZSWlU3MkxyVlRSZDdYLXpzOGZIcWRkN2l3VG9BRDVfSnpyUkNKb3hJMEZPT09LcVJDdHFhSUhzYXF6eFdtd0d4OWs4YlhLamVOQVlvZTZrd3hwVTNESGN2eW16ZE9FZzRDcmY3LW40bVdIek5ZZUtCckctUXhRWEdZ0gG-AUFVX3lxTE1WUnY2RnpvMS1HLThQMXBwcUwtX1JZLTBwc1B4VUFQMzE1T0hENHByTDdrZHhnaDdBMzVPb1psR29RU04wUHlXMXQ2dEptcHhza2lHckktY0IwMHdFMHZCb0cxQ0tJYWVrWlBqZHZsX0k1OFM2ZkNmbXJBTWhaY0dnQUVNSTRKS3ZpWHZEUHd1b2wydXRUbTI2ZFhNOGZFZGxJcDFXVTZmYXoycVRlVkhYMEtGMzNlN3R6c2dpM1E?oc=5)
+
+2026-12-06 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTkl4ZWhpbXNhajY3M2dyOXkxMTBQdzB2ZTJMY290RFV2ZVdHS1k5a0gySElMamZFWjZCdGxvTUNkMkpUdTFzYkZXNmt1RzIwdWNILS05NEp0d1ZSWlU3MkxyVlRSZDdYLXpzOGZIcWRkN2l3VG9BRDVfSnpyUkNKb3hJMEZPT09LcVJDdHFhSUhzYXF6eFdtd0d4OWs4YlhLamVOQVlvZTZrd3hwVTNESGN2eW16ZE9FZzRDcmY3LW40bVdIek5ZZUtCckctUXhRWEdZ0gG-AUFVX3lxTE1WUnY2RnpvMS1HLThQMXBwcUwtX1JZLTBwc1B4VUFQMzE1T0hENHByTDdrZHhnaDdBMzVPb1psR29RU04wUHlXMXQ2dEptcHhza2lHckktY0IwMHdFMHZCb0cxQ0tJYWVrWlBqZHZsX0k1OFM2ZkNmbXJBTWhaY0dnQUVNSTRKS3ZpWHZEUHd1b2wydXRUbTI2ZFhNOGZFZGxJcDFXVTZmYXoycVRlVkhYMEtGMzNlN3R6c2dpM1E?oc=5)
+
+---
+
+### [Mick Jagger eats 3 superfoods to bust cholesterol, diabetes and inflammation - OK! Magazine](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ORDd5UUg4TzBRd3BRSFRMaHJvRzZYWVQ1RnVETUZ4eE5ZemhGWkFQQ1RXX24yNUlJODFHd1gyT04tM0pLV0tCY3Q0RXJGR1Z1YmQ5Q0VVM3gzR1U4UDM3VnZRYzYyUXR4VGN0VlFxdTFmNkxsU3dSQ2Zjb0VRQlHSAYQBQVVfeXFMTnV5dUNFV25reWdlTk4yQlRTeklRZHhUN3ZLMDZ1Q051bUlWdjk2TjFTZ2Z4MlVxMy1vXzNsNDV4YURmODJULXdDSkNEOHNWX1MzNkI2TEpiSTVTbmdabmFJRVV1eEFaY1BpVkcyMVpXOVEwVFZXRnI5WDVEZFQ0VHFwQ1h4?oc=5)
+
+2026-12-05 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [OK! Magazine](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ORDd5UUg4TzBRd3BRSFRMaHJvRzZYWVQ1RnVETUZ4eE5ZemhGWkFQQ1RXX24yNUlJODFHd1gyT04tM0pLV0tCY3Q0RXJGR1Z1YmQ5Q0VVM3gzR1U4UDM3VnZRYzYyUXR4VGN0VlFxdTFmNkxsU3dSQ2Zjb0VRQlHSAYQBQVVfeXFMTnV5dUNFV25reWdlTk4yQlRTeklRZHhUN3ZLMDZ1Q051bUlWdjk2TjFTZ2Z4MlVxMy1vXzNsNDV4YURmODJULXdDSkNEOHNWX1MzNkI2TEpiSTVTbmdabmFJRVV1eEFaY1BpVkcyMVpXOVEwVFZXRnI5WDVEZFQ0VHFwQ1h4?oc=5)
+
+---
+
 ### [Una guía para un adecuado tratamiento de la Insulina Basal en personas con diabetes tipo 2](https://news.google.com/rss/articles/CBMivgFBVV95cUxNazFfWkpJSDNBZWdUSVdQZzRqM2NKZ0t1LTJsblVoMWRKSDhMc2RHLWVJdGR0ZDNVRkRQeTBXc3MxM2thZllpaFNxYTlTUXJ4UXdrMkV1ckd6MkFnWlZDeG1RZXV2R1RxREhYRU1xeDBOaUI5ZFh0SU1BQndIR01CYlR5a1NweEdGNEU2RHNka1ZScGJkdmFPUEpVY3RHS0tXMUhYZTg0UVRaSE5Gb0h0TzlqMnIyTUFkNnFsWGxB?oc=5)
 
 2026-12-05 <span class="news-indication-tag">diabetes</span>
@@ -56,6 +86,16 @@ Source: [Geriatricarea](https://news.google.com/rss/articles/CBMivgFBVV95cUxNazF
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [radioeins](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV0dOTUJ2VDZjV2R1RDBiMlR4akk4RWRpcTFya21oYV9VOEhERkNyV0ZJaURCWl9qMVUySmkyel9aME5ZNmVKRTNQMGh0X3ZrWTdub25YOXAzYXVzNXFhaXBKZjJ5MmNYYnNYTzdWNDhSdWtXOHBYRVNpdzdVYkZoclVWelNEemRMcWhNTU9yb05semxKY0hTN1FuRmxIRVdVZDctb1YwSU85WVU5bE9TTW41WHFlbU90eUV0SU9hMkZ4c3l3NVRWeVU0dDBNemZ6dFQ1VnVINWNnRml1cXphTVhldmtjdw?oc=5)
+
+---
+
+### [Blutdruck: Studie überprüft Zielwerte nach Schlaganfall und bei Diabetes](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMV9ranE4YWtKakM3V0luMGltUWtQTWRuTmFVZUJHc1p2OHZVd240MlRHdDJ3NVBBbFR5NEc2M1Y4aXpjdFptcnJCa014SlFfZlVFRkdUQ01LaWsxM1Zlc25SOWphY1VEZDFhN2NuM0tRN3ZDS3RVQkZ2aGZFbWdCeXhVRlBvV2RpeTd1aGx3WmxkaWlPRGZsZDBWbVVUQXhsT2JDbEs3S2pXZzFoRlN5cVlsbUJybWUwdzhkdjlaZVpOc2psMDFjSnk0R0Y2aDE3RUV1U3Jsdw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMV9ranE4YWtKakM3V0luMGltUWtQTWRuTmFVZUJHc1p2OHZVd240MlRHdDJ3NVBBbFR5NEc2M1Y4aXpjdFptcnJCa014SlFfZlVFRkdUQ01LaWsxM1Zlc25SOWphY1VEZDFhN2NuM0tRN3ZDS3RVQkZ2aGZFbWdCeXhVRlBvV2RpeTd1aGx3WmxkaWlPRGZsZDBWbVVUQXhsT2JDbEs3S2pXZzFoRlN5cVlsbUJybWUwdzhkdjlaZVpOc2psMDFjSnk0R0Y2aDE3RUV1U3Jsdw?oc=5)
 
 ---
 
@@ -496,46 +536,6 @@ Source: [My-personaltrainer](https://news.google.com/rss/articles/CBMi3AFBVV95cU
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [SWI swissinfo.ch](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNGNKbWNxYzYyTU9DNmRpcEFFUXRQckFkekFHN0hwUHhGQnM1S05Qc3lYbElReDNVSnVwNUwzUFAwR1NhbzhNVzBtOTNLSmtGV1AybnlmeFA2UU9TUElWczNMMUV5V2JtR3Vpb3ZJN0lZU1FCSnMzcTlIandYcHkwcnZVaC0yeFlNQlRfdk9WMERLQ1VyZkl3TE9hS1VGNlhOSmFiRXhxalg1TEcwUGozNHRUWndjYXJHeDFxcVVSVXNMX3NicVBSdFBRYU51WEpTSl91SXR4WQ?oc=5)
-
----
-
-### [Congreso SEMI: El internista, un cortafuegos frente al cáncer, el VIH y los trastornos mentales en el paciente con diabetes - IM Médico](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbEZpUjJRR2VtazhkMHdxVjkxSXlzWmZncHF4OHE2SkN5QnRoajhPaDFQbm5OQ1VBZWExN3RyemdkZDJBeXZOSjJxZTc5Xy1WS0oxOF9pVmN3S004NEVGbjktLWFiZlM1c3FYR2xacmljal9KXzl2ell4TkgwYXpsQnNxSkJOem9mUWR3REVyWmgyZnROOTVlOVVQU3UwRkRRaTNrcXp0Q2ZrWTcxdzcxOFRDQkloUFMz0gGzAUFVX3lxTE9PWENjLV9KN2ItSXlHWUxMOGtJWWFWNEwzSEpBazJObkRZLWVvMlNIQ29FSHIzc0dTQzdLSFU0UWNCeURraFdJRG1mWFdFeEtkNERIdDR5b1B6MkczQnlZMUpKeXF6Q0hiS3hCaGItcjJSdXhqSUJQRTY0a1RoNE9tOS1JYXExM0dNRlBOMkhzT1VZbks4bjl0SUlBanptajM4Ym10Q3o0OEYwYW1yX3dPQTRz?oc=5)
-
-2026-11-27 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [IM Médico](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbEZpUjJRR2VtazhkMHdxVjkxSXlzWmZncHF4OHE2SkN5QnRoajhPaDFQbm5OQ1VBZWExN3RyemdkZDJBeXZOSjJxZTc5Xy1WS0oxOF9pVmN3S004NEVGbjktLWFiZlM1c3FYR2xacmljal9KXzl2ell4TkgwYXpsQnNxSkJOem9mUWR3REVyWmgyZnROOTVlOVVQU3UwRkRRaTNrcXp0Q2ZrWTcxdzcxOFRDQkloUFMz0gGzAUFVX3lxTE9PWENjLV9KN2ItSXlHWUxMOGtJWWFWNEwzSEpBazJObkRZLWVvMlNIQ29FSHIzc0dTQzdLSFU0UWNCeURraFdJRG1mWFdFeEtkNERIdDR5b1B6MkczQnlZMUpKeXF6Q0hiS3hCaGItcjJSdXhqSUJQRTY0a1RoNE9tOS1JYXExM0dNRlBOMkhzT1VZbks4bjl0SUlBanptajM4Ym10Q3o0OEYwYW1yX3dPQTRz?oc=5)
-
----
-
-### [Los ultraprocesados aumentan hasta un 12% el riesgo cardiovascular por cada 10% más de consumo - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbEVKOEpRUDR4cGRHLU1Ka1psQzAzMkV4Z1g2ZTNYUktmRjF0OU4tejBnb28wVHdCemVmbVFGbHpsV3EzcjBsTFJ0YnphRVdYY2tqVXQ2N3RkQjFlbzJwNkh2b2QyUlFjcTlQOU1KMXJnOXNlQk0yLU9xS0xLSkhyd0FWdU9IYmlMcXZReUhGV2l0VXVRMWlHMURqZXRGNHNXaHMwNnF3QkxZeXhhd2JCcXhpeGFENXhsOWhyQlhxN2xhUdIBvAFBVV95cUxPbEg4TzM2YWtCM2Vlc01pX2pmemRVRkR5U2JQcktXQVlYMzFmXzd5UzBfalJXdEdJZXN0eXdCSEVjck0yTFZ5UXRYVW5vQ3ExMzJBTTJ6RVdPc3ZsTkFUNER2c2lQODBHZWFHWXFhbDBlS2Y3VHRTcGNjQ01kc2xCWnpxX1dCek44bVh3c2FjNkJ4RFdLMW4yWV9xOXJQRE1GMms4WHphU0xaR3ZTNFlLRUJMRXlqZmNtUFJiRA?oc=5)
-
-2026-11-27 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbEVKOEpRUDR4cGRHLU1Ka1psQzAzMkV4Z1g2ZTNYUktmRjF0OU4tejBnb28wVHdCemVmbVFGbHpsV3EzcjBsTFJ0YnphRVdYY2tqVXQ2N3RkQjFlbzJwNkh2b2QyUlFjcTlQOU1KMXJnOXNlQk0yLU9xS0xLSkhyd0FWdU9IYmlMcXZReUhGV2l0VXVRMWlHMURqZXRGNHNXaHMwNnF3QkxZeXhhd2JCcXhpeGFENXhsOWhyQlhxN2xhUdIBvAFBVV95cUxPbEg4TzM2YWtCM2Vlc01pX2pmemRVRkR5U2JQcktXQVlYMzFmXzd5UzBfalJXdEdJZXN0eXdCSEVjck0yTFZ5UXRYVW5vQ3ExMzJBTTJ6RVdPc3ZsTkFUNER2c2lQODBHZWFHWXFhbDBlS2Y3VHRTcGNjQ01kc2xCWnpxX1dCek44bVh3c2FjNkJ4RFdLMW4yWV9xOXJQRE1GMms4WHphU0xaR3ZTNFlLRUJMRXlqZmNtUFJiRA?oc=5)
-
----
-
-### [Diabetes Typ 2: Risiko erkennen, Gesundheit schützen - Luzerner Kantonsspital](https://news.google.com/rss/articles/CBMihwFBVV95cUxNNy1sc1BGT1pzVzRuWjBTVkxjNHl3N3BCczM4QWN2Y2RUV0tpRER2R3lHMmRVOFp2eUxZbUZxX1JDTllLQldCYzhHd19iZ1Z2RzJXUUE1VWRKX0RxOWcxblNlaXhaLWd6dFU2R3pITTBCNS1rTzRHX3htSHh4aXFSZ2tqeHlTMXM?oc=5)
-
-2026-11-27 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Luzerner Kantonsspital](https://news.google.com/rss/articles/CBMihwFBVV95cUxNNy1sc1BGT1pzVzRuWjBTVkxjNHl3N3BCczM4QWN2Y2RUV0tpRER2R3lHMmRVOFp2eUxZbUZxX1JDTllLQldCYzhHd19iZ1Z2RzJXUUE1VWRKX0RxOWcxblNlaXhaLWd6dFU2R3pITTBCNS1rTzRHX3htSHh4aXFSZ2tqeHlTMXM?oc=5)
-
----
-
-### [El consumo de ultraprocesados se vincula con un mayor riesgo de obesidad, diabetes y enfermedades cardiovasculares - Radio Televisión Canaria](https://news.google.com/rss/articles/CBMixgFBVV95cUxNM0swUWt4V0dXeWFpbnNkcEpFOVc0MUk3UXQtMF9rMmV5aFF5WTFFOXhCRm1oUVptZmk4Zk5EQ3NnSk9TZVFNaV9vQmdEOE1YX2lTY2w1RldxS0VxYTV0cHlUdXNfYmRWcnptczY2ZWpHNUc2a3o4T2tka1Z1NmFfRUV3dkllNGpZUkhBOUhIaWQ5STJ5b1VQc2hqVUg4bko4RTByX2Y5N0JkclBwaTFlYTZxM3c5YXpMcUNXd2pfX1B4SllqOUE?oc=5)
-
-2026-11-26 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Radio Televisión Canaria](https://news.google.com/rss/articles/CBMixgFBVV95cUxNM0swUWt4V0dXeWFpbnNkcEpFOVc0MUk3UXQtMF9rMmV5aFF5WTFFOXhCRm1oUVptZmk4Zk5EQ3NnSk9TZVFNaV9vQmdEOE1YX2lTY2w1RldxS0VxYTV0cHlUdXNfYmRWcnptczY2ZWpHNUc2a3o4T2tka1Z1NmFfRUV3dkllNGpZUkhBOUhIaWQ5STJ5b1VQc2hqVUg4bko4RTByX2Y5N0JkclBwaTFlYTZxM3c5YXpMcUNXd2pfX1B4SllqOUE?oc=5)
 
 ---
 

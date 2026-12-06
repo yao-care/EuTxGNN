@@ -64,6 +64,14 @@ Source: [Su Médico](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQnZ1aE
 
 ---
 
+### [Blutdruck: Studie überprüft Zielwerte nach Schlaganfall und bei Diabetes](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMV9ranE4YWtKakM3V0luMGltUWtQTWRuTmFVZUJHc1p2OHZVd240MlRHdDJ3NVBBbFR5NEc2M1Y4aXpjdFptcnJCa014SlFfZlVFRkdUQ01LaWsxM1Zlc25SOWphY1VEZDFhN2NuM0tRN3ZDS3RVQkZ2aGZFbWdCeXhVRlBvV2RpeTd1aGx3WmxkaWlPRGZsZDBWbVVUQXhsT2JDbEs3S2pXZzFoRlN5cVlsbUJybWUwdzhkdjlaZVpOc2psMDFjSnk0R0Y2aDE3RUV1U3Jsdw?oc=5)
+
+2026-12-04
+
+Source: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMV9ranE4YWtKakM3V0luMGltUWtQTWRuTmFVZUJHc1p2OHZVd240MlRHdDJ3NVBBbFR5NEc2M1Y4aXpjdFptcnJCa014SlFfZlVFRkdUQ01LaWsxM1Zlc25SOWphY1VEZDFhN2NuM0tRN3ZDS3RVQkZ2aGZFbWdCeXhVRlBvV2RpeTd1aGx3WmxkaWlPRGZsZDBWbVVUQXhsT2JDbEs3S2pXZzFoRlN5cVlsbUJybWUwdzhkdjlaZVpOc2psMDFjSnk0R0Y2aDE3RUV1U3Jsdw?oc=5)
+
+---
+
 ### [Blood pressure drugs tied to lower cardiovascular risk across spectrum - Medical News Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVdGamNLZU9iWXUtaFQ1TlZodFJmU3NwX2NJdDJBaXZUbXZWczhTSXRRaGhEczNQeFRoV2hQRVMtT2JVYzZ0aXNaWkZrVFMwdGlaLU5zXzZIS25xVEdwUlBaLVpRdHl5YktGZDV3cW5xaFJHX0RiZ2ZpVjNzY1p0TXpEZDRWb3QzV3IyUkdMbXprWDBMdjZTUEpvSEJWS3BuNzJnLWxYd1ZHOGdkMUp2akNjSEtJVjQ4OGFr?oc=5)
 
 2026-12-04
@@ -421,14 +429,6 @@ Source: [Infobae](https://news.google.com/rss/articles/CBMigwJBVV95cUxPWWNwaDJFe
 2026-11-24
 
 Source: [Mondosanità](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZW5HNEs4NHJRM1hkZ2d0eG1jaGVzLXZDNWJZVUJQbWw4X2psQVVMZDIzd0YyeWFPdGgxRThBSHFlZ01adldCUzR3MnJjNTF3QXlnV3ZoV3JQeU4zeTJUempsR2xpTEZ6TW43X2NLXzMxVmpxOGJXMml3MWFOOTlyZFFJSnQyQ19oV1hMbmJFeDhfbG5laDR4YVlXWi1CeXVOdmpsbVVhNndGYmZBdENFRzVyczU0V1R0Y1NRa3kyQ1hpZmlkc2M3WVB3b0J2TWJMRVpzNTNUcmdHb2pKd3ZSbVZSdklGcnZsZS11aQ?oc=5)
-
----
-
-### [Crises cardiaques et AVC : une étude révèle des signaux d’alerte jusqu’à 30 ans avant](https://news.google.com/rss/articles/CBMitwFBVV95cUxPWGRoVHhBS0pyV3lBaUNRb3lRQTlPUS1ra3d6VlYybVBWR2YwUnhCQ2h3NXlFQ0ZqWERvbGtDMjRSQlJYcmhiQWpKQ1o3QWRFUWtsbk9yclNCQVFhcFc1ZjBuRDVFQjVJLTUxemhVTTJOVHFlZEYtVlNaNkdqRHVfVXFqbkhraUMtNW43eE8tQjZ0SmlxdE9ReG1FUzZTTzRKcmE3QlV2ZGpEWmNLMklEOGNOT2M0eTA?oc=5)
-
-2026-11-24
-
-Source: [Euronews.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxPWGRoVHhBS0pyV3lBaUNRb3lRQTlPUS1ra3d6VlYybVBWR2YwUnhCQ2h3NXlFQ0ZqWERvbGtDMjRSQlJYcmhiQWpKQ1o3QWRFUWtsbk9yclNCQVFhcFc1ZjBuRDVFQjVJLTUxemhVTTJOVHFlZEYtVlNaNkdqRHVfVXFqbkhraUMtNW43eE8tQjZ0SmlxdE9ReG1FUzZTTzRKcmE3QlV2ZGpEWmNLMklEOGNOT2M0eTA?oc=5)
 
 ---
 

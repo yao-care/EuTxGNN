@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cabozantinib. 5 predicted indications."
 permalink: /news/cabozantinib/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Cabozantinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Cabozantinib?">
-<strong>Cabozantinib</strong> currently has <strong>1 news articles</strong>, with 5 predicted indications.
+<strong>Cabozantinib</strong> currently has <strong>3 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Cabozantinib with the latest
 <p><a href="{{ '/drugs/cabozantinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Mustr Racing get behind Jai Arrow in his fight against motor neurone disease](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYVJ5XzNUekpmUFpvWERLWjhMX2lLdXEtSWhZZFNwVWlETDItR3YwOTNQdjFoME5sWmQ5cnhNbmRZaHBrOWFFdmJhNnc1WTVpMzJsTG43UjdvRGZEWWFFTUIxbWN6NlJFREFOSDg0U3ZZVFN6Qk5GZ0F1LXRCTzMyRWNXZmh6bXc1LTBPSnNJYTRLWE5YeVVkSXBySlFJbzFwRWE3ZjNXYjRHVmFtUnB5eHVfYzQzbi1q?oc=5)
+
+2026-12-06 <span class="news-indication-tag">motor neurone disease</span>
+
+<span class="news-basis">Link: “motor neurone disease” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
+
+Source: [Racenet](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYVJ5XzNUekpmUFpvWERLWjhMX2lLdXEtSWhZZFNwVWlETDItR3YwOTNQdjFoME5sWmQ5cnhNbmRZaHBrOWFFdmJhNnc1WTVpMzJsTG43UjdvRGZEWWFFTUIxbWN6NlJFREFOSDg0U3ZZVFN6Qk5GZ0F1LXRCTzMyRWNXZmh6bXc1LTBPSnNJYTRLWE5YeVVkSXBySlFJbzFwRWE3ZjNXYjRHVmFtUnB5eHVfYzQzbi1q?oc=5)
+
+---
+
+### [My achy legs were the first sign of devastating motor neurone disease - Daily Mail](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZFVOUW4wQXlqcUpmdDNXc3VlektNdXROd3l0YURRMXZqaHY1NnVPWEN1aWFhaFVUdkxHM3BoU3ZFUFhmblMxc0ZJZFl1UnBlUXY2SS01U0FpV1JCVXZZc1JMNVFuZFp2TlJmUl9ES3AtcGR6YzR5OW43MlltUlFiWVZLSTRxR19hRUE?oc=5)
+
+2026-12-05 <span class="news-indication-tag">motor neurone disease</span>
+
+<span class="news-basis">Link: “motor neurone disease” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZFVOUW4wQXlqcUpmdDNXc3VlektNdXROd3l0YURRMXZqaHY1NnVPWEN1aWFhaFVUdkxHM3BoU3ZFUFhmblMxc0ZJZFl1UnBlUXY2SS01U0FpV1JCVXZZc1JMNVFuZFp2TlJmUl9ES3AtcGR6YzR5OW43MlltUlFiWVZLSTRxR19hRUE?oc=5)
+
+---
 
 ### [Hailsham man living with motor neurone disease has voice recreated with AI](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNUZwZmJGOVRzeEhrV2d2QzR4NGEtVjVxVnJ6WDNJaFZ4TkhwR2I1UGdGcnNINU91QTVpNl9aZUNiUlQzLVJmX1MxemFPSjJpZnptUTRVRHBtZV9EX2d4LU1OX3hMWDNYYmJFRS1xck91emJ4ZWpEQmpOUnBiOFNyY3pwQUN1Z1BUTTZic1FxQkpMbVViSEtyaWZBdFl4cVJiSFFocUpBWGFUVUg0SGh2eHcwSlZaOG5CS1I2LUh0YWpoT3pM?oc=5)
 

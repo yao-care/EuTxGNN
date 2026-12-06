@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Esketamine?">
-<strong>Esketamine</strong> currently has <strong>37 news articles</strong>, with 2 predicted indications.
+<strong>Esketamine</strong> currently has <strong>36 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Esketamine with the latest h
 <p><a href="{{ '/drugs/esketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (36)
+
+### [Estudio identifica 56 genes asociados a la depresión adolescente y su relación con la pubertad - El Mostrador](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZ0d0WkljUmlzcWZJZU8xdUUyNUNRN1ZZQkFVb2dmRjVwQjFMOHNaaXRVT2xJRHhETGxUVE5iMENjX1pGUDdpV3ZKcWZlSDJSSXpCWjY3ZFIyNTNGQnluNW9KOEdfM01pUWQ1MmRqanFCNndRM284LXBQX3FNamRvb01JdHlYOXdxNlhEd096cGtXcy0zX3NjNUt3QlhOZHAyZVU0ZjdCc09hbWZfV21GRllEVU05UTdkbHBWODkyYUFUVl9rejZFelItSm9QbDZqWkxtMUN5VzVZVDVHS3RKMHVRSVdGeE9rNE12RDhPeTY?oc=5)
+
+2026-12-06 <span class="news-indication-tag">depresión</span>
+
+<span class="news-basis">Link: “depresión” → original (approved) indication</span>
+
+Source: [El Mostrador](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZ0d0WkljUmlzcWZJZU8xdUUyNUNRN1ZZQkFVb2dmRjVwQjFMOHNaaXRVT2xJRHhETGxUVE5iMENjX1pGUDdpV3ZKcWZlSDJSSXpCWjY3ZFIyNTNGQnluNW9KOEdfM01pUWQ1MmRqanFCNndRM284LXBQX3FNamRvb01JdHlYOXdxNlhEd096cGtXcy0zX3NjNUt3QlhOZHAyZVU0ZjdCc09hbWZfV21GRllEVU05UTdkbHBWODkyYUFUVl9rejZFelItSm9QbDZqWkxtMUN5VzVZVDVHS3RKMHVRSVdGeE9rNE12RDhPeTY?oc=5)
+
+---
 
 ### [Identifican 56 genes asociados con la depresión adolescente y revelan su vínculo con la pubertad - Gizmodo en Español](https://news.google.com/rss/articles/CBMiygFBVV95cUxOem1jdjJOYzdvS2luT0J2aE5SUmh6ZUM0WjZHTVVVMXBINzFDTml1N2JuRDdqbVJCRnVhY1I1enNfWHlhM29XbDF3ZUxCVGFOZFdaVUQ2ckd4SjByanQ2cTVCWHFFRHZjaVcxZlRnTXkxVHg0ZXh3RlNISzhSNjNaMEsxelhlTHpjVk1rZ1pXeTJ3cWR6WEVuazM3UG93cnZaSEZDRGphN3BaVlNlZ29IYmxOVDl5VFRHUklVYlFIdHo3LTk1UkNiTF93?oc=5)
 
@@ -383,26 +393,6 @@ Source: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMivAFBVV9
 <span class="news-basis">Link: “depresión” → original (approved) indication</span>
 
 Source: [65 y más](https://news.google.com/rss/articles/CBMisAFBVV95cUxNNVp3QnRwczhXRTNvMUpZdnhsZzhtRndFNm1hOGxmWFZnYVlPSzFYd0k4b2JGVTZpMDg5ZWduQjFYR2hlZGUwMzdKa25hWGZkcjZZS0stUWdHWmZnMmhoOUdpRVlJcldtUlZZeWFJUWd2OWhpY2xmbDhxbklrQldUV084Z3g2Mk1UYnNqTVg0dkVFVC11QWEyc2xTYUx1LWFMamdyS2tZaVltSU1fVTBYdQ?oc=5)
-
----
-
-### ['Good' Body Fat Is Linked to Fewer Anxiety And Depression Diagnoses](https://news.google.com/rss/articles/CBMimgFBVV95cUxPczFHN3Y2RFhwZ1hxc2ZpeGJhNVE4UmVKcUhwZVZFNzdSdGc3WTJ2bno1Nl9vSVg0bURibDIzWjRmYkZjdGNXM2l3ZzhMMEhHcVlDcWtRVzR2VXVUeTk1QXVjSm1NU182ZmdFYjlQWGFXWDJKNWU1bFBaal9nT3NmY2FTOTF5RGprX3V3NkRvTFl4N0MyR1hBQlRR?oc=5)
-
-2026-11-06 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMimgFBVV95cUxPczFHN3Y2RFhwZ1hxc2ZpeGJhNVE4UmVKcUhwZVZFNzdSdGc3WTJ2bno1Nl9vSVg0bURibDIzWjRmYkZjdGNXM2l3ZzhMMEhHcVlDcWtRVzR2VXVUeTk1QXVjSm1NU182ZmdFYjlQWGFXWDJKNWU1bFBaal9nT3NmY2FTOTF5RGprX3V3NkRvTFl4N0MyR1hBQlRR?oc=5)
-
----
-
-### [“El ejercicio debe prescribirse, no solo recomendarse”: por qué los especialistas piden indicarlo contra la depresión y la ansiedad](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOWXlidkRGUDM4eXUzRV9xR3BYLTVfdHU3QVI3Z3RkbWwyVWQwOGI5Q3pKT1pZZnF6bTZ5NFVySXM3Uk52VC03RjJwN3FKWFNfZVN2RlF2Y2I5SGpFY3NRajZXZkQzZUYyQl9SMFZOZ3F1TXh6OGJwUEVTTEQ2dW1MUjQzVW1KWGJkczhFYkI1djhTdXVnS0dfelpxVVdZc0xLc2wyOW9jN2tLbXpTUnFvelZ0ZGx6MExCRFRZZ2M2akF3OWllVERvWVk3X0RJM2ZpSU5RN0NINmV5bTcxRkE2Y3dXcm1HVXFpM2NnOXB0M3NFN01NM05PU1NWYjZYOGRlc0gzcHhJaXbSAaMCQVVfeXFMTWhiSUduMGRwWXQxT1A1RlNoc09EZ3JaRjdBdjkyTEY0TTZFUVdRR2RQTDRPSXloLTNoVjJPV1BZT1ZRUV92VndLc3BUMkt2NWo3Szk3R0pOZHhXVlJqdnRCS2NYNkdrUUljS3FFSmpRV0V1WVBWU3NQazRuRnZzRDlpbHNLTEtKZlNTV0NHd2JmT2t6ZUx1QUhJSlNWdTZGV3ZkWVFXc3BmbG9hUXR5VkFKTkItY29tRzJ0UEtBVTdVMG40eGtwVVd5NXRSSUVoTkZSTUxxMXFtSDNiODE1Y0k4THRhaTE0Q2NmUGlScTZfM3J6c3BpTldnYVJDUGpIVHE1SWExM3dkam1UUWlBTjJrQmFseFdzNS1rWkhtVzFsczI0?oc=5)
-
-2026-11-06 <span class="news-indication-tag">depresión</span>
-
-<span class="news-basis">Link: “depresión” → original (approved) indication</span>
-
-Source: [Infobae](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOWXlidkRGUDM4eXUzRV9xR3BYLTVfdHU3QVI3Z3RkbWwyVWQwOGI5Q3pKT1pZZnF6bTZ5NFVySXM3Uk52VC03RjJwN3FKWFNfZVN2RlF2Y2I5SGpFY3NRajZXZkQzZUYyQl9SMFZOZ3F1TXh6OGJwUEVTTEQ2dW1MUjQzVW1KWGJkczhFYkI1djhTdXVnS0dfelpxVVdZc0xLc2wyOW9jN2tLbXpTUnFvelZ0ZGx6MExCRFRZZ2M2akF3OWllVERvWVk3X0RJM2ZpSU5RN0NINmV5bTcxRkE2Y3dXcm1HVXFpM2NnOXB0M3NFN01NM05PU1NWYjZYOGRlc0gzcHhJaXbSAaMCQVVfeXFMTWhiSUduMGRwWXQxT1A1RlNoc09EZ3JaRjdBdjkyTEY0TTZFUVdRR2RQTDRPSXloLTNoVjJPV1BZT1ZRUV92VndLc3BUMkt2NWo3Szk3R0pOZHhXVlJqdnRCS2NYNkdrUUljS3FFSmpRV0V1WVBWU3NQazRuRnZzRDlpbHNLTEtKZlNTV0NHd2JmT2t6ZUx1QUhJSlNWdTZGV3ZkWVFXc3BmbG9hUXR5VkFKTkItY29tRzJ0UEtBVTdVMG40eGtwVVd5NXRSSUVoTkZSTUxxMXFtSDNiODE1Y0k4THRhaTE0Q2NmUGlScTZfM3J6c3BpTldnYVJDUGpIVHE1SWExM3dkam1UUWlBTjJrQmFseFdzNS1rWkhtVzFsczI0?oc=5)
 
 ---
 

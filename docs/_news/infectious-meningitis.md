@@ -3,7 +3,7 @@ layout: default
 title: "meningitis (infectious meningitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about meningitis (infectious meningitis). 9 articles, 1 related drugs."
+description: "Health news about meningitis (infectious meningitis). 23 articles, 1 related drugs."
 permalink: /news/infectious-meningitis/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about meningitis (infectious meningitis)?">
-<strong>meningitis (infectious meningitis)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>meningitis (infectious meningitis)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,77 @@ This page brings together the latest health news about “meningitis” and list
 </ul>
 </div>
 
-## Related News (9)
+## Related News (23)
+
+### [Death rate from meningitis, 2023 | Global Health - Our World in Data](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdjItUHhGNDJmR2d3QzlKUVhiNTJVMnpBaWI0V3Q3OW1NblZSV3VBVWJ6TXJ0bEgzVWhCTjNTdXRkSFh6UFUyTDZQaHR6MjFVa0F3Y0FhTmZIQVpJSTI2amFiaDlXZU4xZmF2REcwUUhvR3ZnUk9QVkpHbDlqZmlhcW5EU3FBZ05VZmRRRXJVYWppS1ZLRHh3VTNacHFfbU15ZzlTMWkzSFNXZnNEWWNZV0UyOHFBY0Q0ejNhRmI5SkUwQnpkMjUxUVBxVQ?oc=5)
+
+2026-12-06
+
+Source: [Our World in Data](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdjItUHhGNDJmR2d3QzlKUVhiNTJVMnpBaWI0V3Q3OW1NblZSV3VBVWJ6TXJ0bEgzVWhCTjNTdXRkSFh6UFUyTDZQaHR6MjFVa0F3Y0FhTmZIQVpJSTI2amFiaDlXZU4xZmF2REcwUUhvR3ZnUk9QVkpHbDlqZmlhcW5EU3FBZ05VZmRRRXJVYWppS1ZLRHh3VTNacHFfbU15ZzlTMWkzSFNXZnNEWWNZV0UyOHFBY0Q0ejNhRmI5SkUwQnpkMjUxUVBxVQ?oc=5)
+
+---
+
+### [COGAT accuses WHO of misleading claims on Gaza medical aid amid meningitis rise - The Jerusalem Post](https://news.google.com/rss/articles/CBMiXEFVX3lxTE84dDFaR0ZjWlJTRUYxaGtmMU9Wcllxc2piWTZ2UHdNcC1sX2RlV1B2WjJzd1RiM3VGa2I3TmxpSFRibk1DVlMzeVRZb2c3RmZUaFZXRExZbmFUd3RZ?oc=5)
+
+2026-12-06
+
+Source: [The Jerusalem Post](https://news.google.com/rss/articles/CBMiXEFVX3lxTE84dDFaR0ZjWlJTRUYxaGtmMU9Wcllxc2piWTZ2UHdNcC1sX2RlV1B2WjJzd1RiM3VGa2I3TmxpSFRibk1DVlMzeVRZb2c3RmZUaFZXRExZbmFUd3RZ?oc=5)
+
+---
+
+### [A Cal Poly meningitis case and undersheriff out. This week’s top stories - San Luis Obispo Tribune](https://news.google.com/rss/articles/CBMib0FVX3lxTE0wTnJEZklhVHFkLXA3VFEyN0ZlYjNpR2tlWENKYkpZd2sxbEF6RUZtY1BxMi1ad1BnZ3djYVJsQTRhWTNYODItZUZ0bjZ6MjFuMmFhNFlBNy1UQ1BqOU9FOTRPclBzZ2F0MVJsSzJmONIBb0FVX3lxTE04bmhjbVhCN2pMMGFYSWRhNDk0NEtyOFNwX1E0cERqUnRMLXBIYXo3b1dwR0tkMzFaeVFNaDBqWkJDSWhlYTItQjJwMTVEZG9Wb3pSb2hPeXBSUlFvaS1ncnk2QWJmaEhyc0Zxbzduaw?oc=5)
+
+2026-12-05
+
+Source: [San Luis Obispo Tribune](https://news.google.com/rss/articles/CBMib0FVX3lxTE0wTnJEZklhVHFkLXA3VFEyN0ZlYjNpR2tlWENKYkpZd2sxbEF6RUZtY1BxMi1ad1BnZ3djYVJsQTRhWTNYODItZUZ0bjZ6MjFuMmFhNFlBNy1UQ1BqOU9FOTRPclBzZ2F0MVJsSzJmONIBb0FVX3lxTE04bmhjbVhCN2pMMGFYSWRhNDk0NEtyOFNwX1E0cERqUnRMLXBIYXo3b1dwR0tkMzFaeVFNaDBqWkJDSWhlYTItQjJwMTVEZG9Wb3pSb2hPeXBSUlFvaS1ncnk2QWJmaEhyc0Zxbzduaw?oc=5)
+
+---
+
+### [Today's Headlines: US F-16 Shot Down over Hormuz | Floods Hit Gaza Camps | Meningitis Spreads - Palestine Chronicle](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQXzQ2bGo4OWM2SGNZMVR6eHhQaW82UDUyOGhJWDhfdF8xUmdCYWRTT2pmVGRFZDgxSDVQMGJRWi1jQkk0VWVhSmMwZW16Q19pbGJzQ1VQUkU5bGVLZmEtaXpENE5rYVUxVmMxX2xTdnJyekRaYjhOUnRDTndfUVU0WWl1R3hrZzdNb3hoYjBLaVFoUVI0ZHAtZEs4REFoalRXbUYtUWluSS13WWlCUG83UWFUZXdqdFQteFk5NVg5a3k?oc=5)
+
+2026-12-05
+
+Source: [Palestine Chronicle](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQXzQ2bGo4OWM2SGNZMVR6eHhQaW82UDUyOGhJWDhfdF8xUmdCYWRTT2pmVGRFZDgxSDVQMGJRWi1jQkk0VWVhSmMwZW16Q19pbGJzQ1VQUkU5bGVLZmEtaXpENE5rYVUxVmMxX2xTdnJyekRaYjhOUnRDTndfUVU0WWl1R3hrZzdNb3hoYjBLaVFoUVI0ZHAtZEs4REFoalRXbUYtUWluSS13WWlCUG83UWFUZXdqdFQteFk5NVg5a3k?oc=5)
+
+---
+
+### [Flooding hits 12 displacement camps in Gaza, meningitis cases rise](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbmhDN0JhRFVLTWlBSzBBODlNR0lIaUZEeTdHUVU1WEpIczNBVmZRX1ZBWnlZeC14ODFYQ2NMUmZNSDREM0FBOXVLcDV0UEg5c3lEdkg2QlQ5bG1mX2J3OGF1WWxlTHdvUDVPeWRRRllxdklmXzFqSGFJRmNfbS1vNml1Q0FWSFpaSldWaml5eE5QNHYtbWlnejRNUUJpYjVMeFY3NU1tUWhKTUZWY2VJOU5hUdIBuAFBVV95cUxQZm5JOWRzeEI0SVlGbk5yRTB5V3BMcmlQSWc0bUJfbkMtS2VidFpLemlWbVFPQ2ZUazJJWjE1cGV6eDRmVHlfd2lpa2hwSU9MWTdmN1ZhdFlFOFlIcjNkVUlWU3YxWVJGR0ZRYUk2QUtZdGE2aHQwSVY0anYtMzF3clh0QVp6eVNuUkR4VHpBQWRCSUZHVXRuSlhQNDJ5WHY3cDBKaTNrazdoZlJFbHZoWTVCRmh1YllC?oc=5)
+
+2026-12-05
+
+Source: [Madhyamam](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbmhDN0JhRFVLTWlBSzBBODlNR0lIaUZEeTdHUVU1WEpIczNBVmZRX1ZBWnlZeC14ODFYQ2NMUmZNSDREM0FBOXVLcDV0UEg5c3lEdkg2QlQ5bG1mX2J3OGF1WWxlTHdvUDVPeWRRRllxdklmXzFqSGFJRmNfbS1vNml1Q0FWSFpaSldWaml5eE5QNHYtbWlnejRNUUJpYjVMeFY3NU1tUWhKTUZWY2VJOU5hUdIBuAFBVV95cUxQZm5JOWRzeEI0SVlGbk5yRTB5V3BMcmlQSWc0bUJfbkMtS2VidFpLemlWbVFPQ2ZUazJJWjE1cGV6eDRmVHlfd2lpa2hwSU9MWTdmN1ZhdFlFOFlIcjNkVUlWU3YxWVJGR0ZRYUk2QUtZdGE2aHQwSVY0anYtMzF3clh0QVp6eVNuUkR4VHpBQWRCSUZHVXRuSlhQNDJ5WHY3cDBKaTNrazdoZlJFbHZoWTVCRmh1YllC?oc=5)
+
+---
+
+### [WHO: Over 570 Suspected Meningitis Cases, 3 Deaths Recorded in Gaza - اسلام تايمز](https://news.google.com/rss/articles/CBMirAFBVV95cUxQU2pjaU9KWHAtOUhVc0dJU0s4dmF4SS02cjZMOHB6cU95MUItb2RoYS1KOEl0b3c5ckpscHRWUDJkZldfNjFzaVpobkVTbU5VVkktUkdlY2xSZ2VhQkd4bUdpUGpuaVk5Z1FpWVpTZ3BzM21WRDY2VEpaeTB4bWJQTnQ2VzZfNzNENFVfWXF0bzFKbUI2cHYyM3pfajBNS0FTRnplOThKQzR3MG41?oc=5)
+
+2026-12-05
+
+Source: [اسلام تايمز](https://news.google.com/rss/articles/CBMirAFBVV95cUxQU2pjaU9KWHAtOUhVc0dJU0s4dmF4SS02cjZMOHB6cU95MUItb2RoYS1KOEl0b3c5ckpscHRWUDJkZldfNjFzaVpobkVTbU5VVkktUkdlY2xSZ2VhQkd4bUdpUGpuaVk5Z1FpWVpTZ3BzM21WRDY2VEpaeTB4bWJQTnQ2VzZfNzNENFVfWXF0bzFKbUI2cHYyM3pfajBNS0FTRnplOThKQzR3MG41?oc=5)
+
+---
+
+### [WHO reports over 570 suspected meningitis cases in Gaza - Pajhwok Afghan News](https://news.google.com/rss/articles/CBMikAFBVV95cUxOMElaZ19ydnp1eWRWU3lMQWxDWXRCaXVKc0ZWU01vaTNvWEdMVDA2TlJCam1wb3VYMGdBYVBtMDJiYTE2WmpxQk1kZWg0XzFXdnU1WEQxbFMybEtVMndUM3c5WlUwWXpKZG5TMHlOcUFpc2VsUTFJMlVCU1JmRTluRy1zbDR4aDMxX0Z5TjNLVTE?oc=5)
+
+2026-12-05
+
+Source: [Pajhwok Afghan News](https://news.google.com/rss/articles/CBMikAFBVV95cUxOMElaZ19ydnp1eWRWU3lMQWxDWXRCaXVKc0ZWU01vaTNvWEdMVDA2TlJCam1wb3VYMGdBYVBtMDJiYTE2WmpxQk1kZWg0XzFXdnU1WEQxbFMybEtVMndUM3c5WlUwWXpKZG5TMHlOcUFpc2VsUTFJMlVCU1JmRTluRy1zbDR4aDMxX0Z5TjNLVTE?oc=5) · [ABNA English](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUTk5VmVkUEt5SGJGZEpwTFl1aWpyMU56ME9sdVNPU3RHSmR6LWdycHoxZURyVFZjeXlmQm1KOXRYd0RmZHA3bURmRFJsS1hhcXRWR2hibjdPVE1PejdhWHRqZXRoU0lRWnVTUmVZVlNVT2RTdnlVMnR3Rm5PajdMMUpZWTNhazRsbUlUUlJncWN2ZXhv?oc=5)
+
+---
 
 ### [Hunderte von Menschen müssen vorbeugend Antibiotika einnehmen, um einer Meningokokken-Erkrankung vorzubeugen, was Besorgnis über das Infektionsrisiko auslöst.](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVXNrS3FtcU1IQm9QTzRvX3dmeDMza2NPRnBCVEVyajdQTXkwemZMd3pNcmVQSUwyaHVsaDNWWHNROWxWaWV0Sl9GOXVqdTdFZWQ0NEltSHN5aTJBZlBPa1RiZVZZQ2F4TEVaZ3c4QlFVTHlHLTQxNXJld3IwUWR1NnlBZXg3b3NxWDQ1X2RCaTBfRWtjZGwyR1UyUFhFM0dOUG1jajRTR1dCUG01TlB1Tnpnamg?oc=5)
 
 2026-12-05
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVXNrS3FtcU1IQm9QTzRvX3dmeDMza2NPRnBCVEVyajdQTXkwemZMd3pNcmVQSUwyaHVsaDNWWHNROWxWaWV0Sl9GOXVqdTdFZWQ0NEltSHN5aTJBZlBPa1RiZVZZQ2F4TEVaZ3c4QlFVTHlHLTQxNXJld3IwUWR1NnlBZXg3b3NxWDQ1X2RCaTBfRWtjZGwyR1UyUFhFM0dOUG1jajRTR1dCUG01TlB1Tnpnamg?oc=5)
+
+---
+
+### [WHO Warns of Fourfold Increase in Suspected Cases of Meningitis in Gaza Palestine](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9HRVdWVDBVeEdHYl85TFcwaXplNjVGRmk4VDBsMFA5bGpEelFwTjYtcXlieTBTWTByTWpJbm5QajVWZlk?oc=5)
+
+2026-12-05
+
+Source: [VOI.ID](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9HRVdWVDBVeEdHYl85TFcwaXplNjVGRmk4VDBsMFA5bGpEelFwTjYtcXlieTBTWTByTWpJbm5QajVWZlk?oc=5)
 
 ---
 
@@ -56,6 +120,14 @@ Source: [ConSalud](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM0dPWklt
 
 ---
 
+### [A male student in Ca Mau is suspected of having meningococcal meningitis, causing the entire class to stay home from school.](https://news.google.com/rss/articles/CBMijAFBVV95cUxNQU9FNWdFbGpMMFBSWndiWkdjcmRTek5ac21WNHVBVDRvX3dKQWJsM0VOWEVpOTJCUE1Ea3VLd1kwTklSM2Vobk5DSzFaODlJTjFpWktXRWlkSG9DbE0zQTBRdzFGcnNHTFRkT2laYjFpZGNrbHBqYVo1T1BCNlhTMHgwRHoxUnR3NFE4Ug?oc=5)
+
+2026-12-04
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNQU9FNWdFbGpMMFBSWndiWkdjcmRTek5ac21WNHVBVDRvX3dKQWJsM0VOWEVpOTJCUE1Ea3VLd1kwTklSM2Vobk5DSzFaODlJTjFpWktXRWlkSG9DbE0zQTBRdzFGcnNHTFRkT2laYjFpZGNrbHBqYVo1T1BCNlhTMHgwRHoxUnR3NFE4Ug?oc=5)
+
+---
+
 ### [Brote de meningitis por S. suis serotipo 2 en lechones de transición - Artículos](https://news.google.com/rss/articles/CBMiswFBVV95cUxPUW94VGQ5MUVJdVkxZXlCaEx5Ti1sVUxBeV9JY0wwTWJWMGFOWVdtbG95MnljbENVWDEtRE1GVlZ5QjdRNTBacS1yVS1pZjR1VHEycGhDcmlvTDFGdEdXUVVwTUdiY1RHTm13M0tIUGtfQ2JvSGpXbnFWeEtwZTVqLU9WNjR4c1NjSmxKa3Yta1czQXB5ZDdnbnNLSjZLRF96UkRmS0g1N2YxbHpkcmJURlF2Yw?oc=5)
 
 2026-12-04
@@ -69,6 +141,14 @@ Source: [3tres3.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxPUW94VG
 2026-12-03
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE02aDJBc1dCQk5zcjluNGpsU3BlbWZrQlRyVDlkSkRXMW1iM256WVFrZVAyTS1XejRmY0hYN2hIQWtKYVVEdUpoeUJNRFRwYlQ0aDJmZG9Sa2JFTG8?oc=5)
+
+---
+
+### [What puts children at risk of meningitis B and how can parents protect them? Expert Q&A - The Conversation](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUWpCOWVsNDd6WHRrRThlYnhCRm9jVU1aOGlqaTNRS3FhbDkzQmJVMkE0QTJjTFdJUmxyX2M1WUNSclIwcHU0a1ZTZERqa0xDSFd6V2U5TnZLVEtNYzktaU5JdWhNVDVMVVhVd1BTQVZTam50X0VCZjY4dHp5N0VKc0lwNlRES1dPOV93RWxPXzQ2NGllLUJIZzVqVG5qVi1QUmprUy0yVm9SYV9wUnpHRHJLN202MjdLWGczMlhQWUE?oc=5)
+
+2026-12-03
+
+Source: [The Conversation](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUWpCOWVsNDd6WHRrRThlYnhCRm9jVU1aOGlqaTNRS3FhbDkzQmJVMkE0QTJjTFdJUmxyX2M1WUNSclIwcHU0a1ZTZERqa0xDSFd6V2U5TnZLVEtNYzktaU5JdWhNVDVMVVhVd1BTQVZTam50X0VCZjY4dHp5N0VKc0lwNlRES1dPOV93RWxPXzQ2NGllLUJIZzVqVG5qVi1QUmprUy0yVm9SYV9wUnpHRHJLN202MjdLWGczMlhQWUE?oc=5)
 
 ---
 
@@ -88,11 +168,19 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KMEcybFdrQ0o4e
 
 ---
 
-### [Cluster of meningitis cases in south-east London](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyUTdhTkhlaTYyZDhmUFVyR1FtMk93VDU3ME9vclFKMTJQc0Y5SFR1S2U4dHlyS1FIZms2TlZsblpTcm5IQzlqMlI4RU1ma3llNHc4UGVSTVpuaUE?oc=5)
+### [UKHSA reports five meningitis cases in South East London, four confirmed as MenB - News Anyway](https://news.google.com/rss/articles/CBMiogFBVV95cUxNQXN0d1U0TzV3dHdyUGVXVDJxcEdqbTBKVXpBekdBM3NET19Dbm5jcG1OUjB6b3NqR29ZZWpIcEVXb2dMNWhSbk1CZFFLRUlnMTIxMU9TcmdwVk9oLWVJWHh0UVdKT2c1c0FFRVRkcTRjVWxuTDdiT0stMmlTQm9WcjluUExSa3ZOZ3dNOVUzc0JSY2ZGOTg4NlR0RzM1VHNxZ0E?oc=5)
+
+2026-12-02
+
+Source: [News Anyway](https://news.google.com/rss/articles/CBMiogFBVV95cUxNQXN0d1U0TzV3dHdyUGVXVDJxcEdqbTBKVXpBekdBM3NET19Dbm5jcG1OUjB6b3NqR29ZZWpIcEVXb2dMNWhSbk1CZFFLRUlnMTIxMU9TcmdwVk9oLWVJWHh0UVdKT2c1c0FFRVRkcTRjVWxuTDdiT0stMmlTQm9WcjluUExSa3ZOZ3dNOVUzc0JSY2ZGOTg4NlR0RzM1VHNxZ0E?oc=5)
+
+---
+
+### [Five people have been diagnosed with meningitis at two schools in London](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb0IxX0dOT0s3a2lwUkliYVBFcWliTVJBcmRKRGhpZDgtSkgtRXl0VC1Ld25uekNhWXBkd1JKeTF5Rk5pdVJ3dnFnVUxmZEcxRzJpYUstQ1BNdWIyQzV2ckhtM1EzbWlVaDlDZjJVYXJsZllSYjJ2TlctMDJ2Y2lXZjlOTlRSaWVhdGxBeg?oc=5)
 
 2026-12-01
 
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyUTdhTkhlaTYyZDhmUFVyR1FtMk93VDU3ME9vclFKMTJQc0Y5SFR1S2U4dHlyS1FIZms2TlZsblpTcm5IQzlqMlI4RU1ma3llNHc4UGVSTVpuaUE?oc=5)
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb0IxX0dOT0s3a2lwUkliYVBFcWliTVJBcmRKRGhpZDgtSkgtRXl0VC1Ld25uekNhWXBkd1JKeTF5Rk5pdVJ3dnFnVUxmZEcxRzJpYUstQ1BNdWIyQzV2ckhtM1EzbWlVaDlDZjJVYXJsZllSYjJ2TlctMDJ2Y2lXZjlOTlRSaWVhdGxBeg?oc=5)
 
 ---
 
@@ -101,6 +189,30 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyUTdhTkhlaTYyZ
 2026-12-01
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BQXBBbGxGU2cwb002eXBSTkpDNFdUeVc2aHBqX2lUZTlkbGZxcEFQWndTeG1pX2NrNHNmenFrSGM3UVBYTmNhNE00RXc1LThrSTBKbDNxZXo3eFNFY0E?oc=5)
+
+---
+
+### [Meningitis outbreak confirmed in UK schools as vaccination offered to pupils - The Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnVqWU1HOVlGWDNkYlp5NFhicjJ3SE5ZZ3p5UVpXNEphQkhkTDQydzdaT09MUFN5c3N4UmJka3ZjUk9qLXVQS2VpSlU4bkxtVlFBOENIUDRBSmZGUXVqSFVpZmxNNWNwaXA5QmdIU0cweWVxN0JfbEt4dmFaWlp0enFRczI0U0E?oc=5)
+
+2026-12-01
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnVqWU1HOVlGWDNkYlp5NFhicjJ3SE5ZZ3p5UVpXNEphQkhkTDQydzdaT09MUFN5c3N4UmJka3ZjUk9qLXVQS2VpSlU4bkxtVlFBOENIUDRBSmZGUXVqSFVpZmxNNWNwaXA5QmdIU0cweWVxN0JfbEt4dmFaWlp0enFRczI0U0E?oc=5)
+
+---
+
+### [Cluster of meningitis cases in south-east London](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyUTdhTkhlaTYyZDhmUFVyR1FtMk93VDU3ME9vclFKMTJQc0Y5SFR1S2U4dHlyS1FIZms2TlZsblpTcm5IQzlqMlI4RU1ma3llNHc4UGVSTVpuaUE?oc=5)
+
+2026-12-01
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyUTdhTkhlaTYyZDhmUFVyR1FtMk93VDU3ME9vclFKMTJQc0Y5SFR1S2U4dHlyS1FIZms2TlZsblpTcm5IQzlqMlI4RU1ma3llNHc4UGVSTVpuaUE?oc=5) · [GOV.UK](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRzVsR0phc0xfOUdWOEF1WjUzRDAzSXRSdWZCckhZTnBHOTRDaEVkVjZjb3R6cXZJeWRpaXZibFloNzlsWjRkWmNVb2tkdThmOHM1OWR3M09LcE51RU9LTUlZWTBUZTRRRlFyNS1RbTlHUDctdVFhdFNBYkdhVWQxbWhEYzdSSkFpNGNz?oc=5)
+
+---
+
+### [Teesside dentist died after meningitis fears dismissed, inquest told](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6SVVwcUdKVk1TMzNaU3JYNldrWDQ3czFlQ3p6UWlFemlXNmVremV6S242T3RyX1NCNHFpdjg1WDRwbkJLSDEySU9oNDJxSnpHa0tWcC1TSFBVbzQ?oc=5)
+
+2026-11-30
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6SVVwcUdKVk1TMzNaU3JYNldrWDQ3czFlQ3p6UWlFemlXNmVremV6S242T3RyX1NCNHFpdjg1WDRwbkJLSDEySU9oNDJxSnpHa0tWcC1TSFBVbzQ?oc=5)
 
 ---
 
