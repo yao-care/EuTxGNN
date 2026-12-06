@@ -3,9 +3,9 @@ layout: default
 title: "melanoma News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about melanoma. 5 articles, 3 related drugs."
+description: "Health news about melanoma. 6 articles, 3 related drugs."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # melanoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about melanoma?">
-<strong>melanoma</strong> currently has <strong>5 news articles</strong> and 3 related drugs.
+<strong>melanoma</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “melanoma” and lists 
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Melanoma, perché il linfonodo sentinella può fare la differenza nella scelta delle cure](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRV9HUG0weFdiVXJqbnl4elJqWDU2a24ybEhyS2V6QUI2SlRFY2I1eVExeWp3X3hDaktMNDNCMWpPaDNCaUZqX0VBUDNXMGZtek1MdmRvbVJKNVRScXZjbnZpOWhFbTlvYVZmVnZsMVVQVUZuemxJSFJ0SkwwdVJNeF9JRWpMaFZkcU5NLTEtQmpUVEp4Nm5paHlmZEh0SDVxbkJjcEF6TjJUeVZPSWZIRnV2VGx3dnFmY3d2ZThZX1pnQVZ6S25FcFNpRG9zUjBGY09tZWYzcHoxSWFhbTBn?oc=5)
+
+2026-12-05
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRV9HUG0weFdiVXJqbnl4elJqWDU2a24ybEhyS2V6QUI2SlRFY2I1eVExeWp3X3hDaktMNDNCMWpPaDNCaUZqX0VBUDNXMGZtek1MdmRvbVJKNVRScXZjbnZpOWhFbTlvYVZmVnZsMVVQVUZuemxJSFJ0SkwwdVJNeF9JRWpMaFZkcU5NLTEtQmpUVEp4Nm5paHlmZEh0SDVxbkJjcEF6TjJUeVZPSWZIRnV2VGx3dnFmY3d2ZThZX1pnQVZ6S25FcFNpRG9zUjBGY09tZWYzcHoxSWFhbTBn?oc=5)
+
+---
 
 ### [Melanoma, l'alta quota e la neve aumentano i rischi: ecco i 6 errori da non commettere](https://news.google.com/rss/articles/CBMilwFBVV95cUxONnMyVG13QWNKMXVpektWdHNMVjZaa3h1d1VycGMtQ3BqSjVmU1hydjdJejgzeGVWOHYwM2ZlSG5TTnR1VzZVWWxxTVVESGVUZUk2eWlqYWNNeUpENHpxMzlrd1VPbzBtQ193dHl4eDdySjB0WGVxdmFPS3RETHhqcklSVGUyNVBwdzJ3T0VaU25xZmxfazdN0gFoQVVfeXFMUHp2ZUp1cVluY09NZVlyOXJfQ2lFT2pPR0luS2tMQ3E5MkdiUktUNFBxU002cmd3U2RnZWZCWkF6ZnlMU2ZVZm9JUVFkSHBWX0tOcXh4NXAyVm9RU0ZaMVViLTZWdnBTeU0?oc=5)
 

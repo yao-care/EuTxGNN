@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pioglitazone. 9 predicted indications."
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Pioglitazone News
@@ -60,6 +60,16 @@ Source: [Geriatricarea](https://news.google.com/rss/articles/CBMivgFBVV95cUxNazF
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [radioeins](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV0dOTUJ2VDZjV2R1RDBiMlR4akk4RWRpcTFya21oYV9VOEhERkNyV0ZJaURCWl9qMVUySmkyel9aME5ZNmVKRTNQMGh0X3ZrWTdub25YOXAzYXVzNXFhaXBKZjJ5MmNYYnNYTzdWNDhSdWtXOHBYRVNpdzdVYkZoclVWelNEemRMcWhNTU9yb05semxKY0hTN1FuRmxIRVdVZDctb1YwSU85WVU5bE9TTW41WHFlbU90eUV0SU9hMkZ4c3l3NVRWeVU0dDBNemZ6dFQ1VnVINWNnRml1cXphTVhldmtjdw?oc=5)
+
+---
+
+### [Diabete e inverno: dal decalogo SID ai consigli al banco per mantenere il controllo glicemico - Farmacia News](https://news.google.com/rss/articles/CBMivgFBVV95cUxQRG1rU0hrZ2FNVW5JTXlDZmd5c25HNXpFZzJjWnl3aXVENjhVcndOakJqVFlOc29nV3M4OHJPclRtb0loWnI1d1VvNGE1RUpBdHZlSVFKeHhqYTZGTldCVmpaekx2RGZOTDBqOE5sZ19VNWszWWRSbTI0a0x0WU05dHZfNFdJNmNhTEdlNVU2b2xsTTBicnZ1ZW1WYXVxcDhoMlJaUlBIYTJKblNnOE5WSmJQTmRDLUp0Nmc1VENn?oc=5)
+
+2026-12-04 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [Farmacia News](https://news.google.com/rss/articles/CBMivgFBVV95cUxQRG1rU0hrZ2FNVW5JTXlDZmd5c25HNXpFZzJjWnl3aXVENjhVcndOakJqVFlOc29nV3M4OHJPclRtb0loWnI1d1VvNGE1RUpBdHZlSVFKeHhqYTZGTldCVmpaekx2RGZOTDBqOE5sZ19VNWszWWRSbTI0a0x0WU05dHZfNFdJNmNhTEdlNVU2b2xsTTBicnZ1ZW1WYXVxcDhoMlJaUlBIYTJKblNnOE5WSmJQTmRDLUp0Nmc1VENn?oc=5)
 
 ---
 
@@ -240,16 +250,6 @@ Source: [TARA24](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnFEMjk4MV
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1SVFBNmhFbWwyN3k4bkV6RmFUQ0RReFJiM3E0NG1BekVpZGxTa3h2ZFpSdkJzaDJkOVRRY2tTbVgtY0hWck9lejhNX1V3RnpoQ1ZrcF9PNkkxYTdtZlE?oc=5)
-
----
-
-### [Farmaci antiobesità, effetti collaterali e precauzioni. Quanto costano e perché in Veneto c'è un boom di richieste - Il Gazzettino](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ0tQUUkxZEx4ZlFheWhKRVRhQ05yZFZ4SERJVk5kcGluVnVfY09sTndONmlDM3B0a01UdTdXVlk5dUNMa3dJbEUtTm9kZ2JNZXByN29NQ0d6N3BDcF8zLWdhb1d2ZmZGODlLNE5kdjlWWEVQV0UxQ2wxT1ZPY3hnOUdBMzZ0R0IxWXZRYnJZRWxPRXNZbVA0cDlPajRDT19VcGtKVXdQa0tzcUdKQ25qaEpGLU5uZlFxUTNOME53elgxQ2pqZHdhUG9qVkpSdXpjcHNCZkZpczJLZw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [Il Gazzettino](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ0tQUUkxZEx4ZlFheWhKRVRhQ05yZFZ4SERJVk5kcGluVnVfY09sTndONmlDM3B0a01UdTdXVlk5dUNMa3dJbEUtTm9kZ2JNZXByN29NQ0d6N3BDcF8zLWdhb1d2ZmZGODlLNE5kdjlWWEVQV0UxQ2wxT1ZPY3hnOUdBMzZ0R0IxWXZRYnJZRWxPRXNZbVA0cDlPajRDT19VcGtKVXdQa0tzcUdKQ25qaEpGLU5uZlFxUTNOME53elgxQ2pqZHdhUG9qVkpSdXpjcHNCZkZpczJLZw?oc=5)
 
 ---
 

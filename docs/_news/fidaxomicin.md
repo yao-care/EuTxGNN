@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Fidaxomicin. 9 predicted indications."
 permalink: /news/fidaxomicin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Fidaxomicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Fidaxomicin?">
-<strong>Fidaxomicin</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
+<strong>Fidaxomicin</strong> currently has <strong>10 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Fidaxomicin with the latest 
 <li>staphylococcal scalded skin syndrome</li>
 <li>bullous impetigo</li>
 <li>inhalational botulism</li>
-<li>impetigo</li>
+<li class="indication-matched">impetigo<span class="indication-tag">📰 impetigo</span></li>
 <li class="indication-matched">toxin-mediated infectious botulism<span class="indication-tag">📰 botulism</span></li>
 <li>vulvovaginal candidiasis</li>
 <li>hordeolum</li>
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Fidaxomicin with the latest 
 <p><a href="{{ '/drugs/fidaxomicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [Dried Croaker Fish Recall: Botulism Risk, Multiple States](https://news.google.com/rss/articles/CBMirgFBVV95cUxOR3JkWTczRW1STnczMTJZcE5lMXRxMk1mXy1aQ04wZHh5TkdiOGhkS1dTUFA4akxvS2ZTQjBVT2ppeWg2SVdOY24zTk5Sa0VHUmJyMmNkS2NMT3pfNTEtNER0a1kwZ2d0VE1nS29YdWRGU3UwU1l5N01Ba0JyaE0xdmVRTFhzR3J6M053eEtLU2VmWklMUWFkMkxId21qbm45UnN5S0JQMDVRbUg5Q3c?oc=5)
 
@@ -110,6 +110,16 @@ Source: [KSN.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxOb2NaVXlfR
 <span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
 
 Source: [The Good Men Project](https://news.google.com/rss/articles/CBMivwFBVV95cUxQOFAzdUN4TzlaVnQ1dzhuVEpMcXNrRnNWX1o2YW1rM0RFRDhyWmdoa2ZJeTAzU1VIeVEwZnczbVFCT01BR0pzRWo3TnpOZnpTMVBoV002SGxnSkY2ZjJlcFdpa2s4alpxNFZmMXZCYlRVNC1Ka2RVR21rOEV5UkpWTXhwTmtBVmVraGhzOTdZMTc1X1hvcFdhUHhxVjJrWWp5TGhGc2FFcFBzWTlCVk9qNkEycmFuX1VWUFZRNC1KVQ?oc=5)
+
+---
+
+### [O’Connor High School reports highly contagious impetigo cases among athletes](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcUc1NnpTREY5d2lNYXFDQmNXWko2N1FKREVOMEhRM0dqU1VLNHF3TDZwaF9HYnBYQXZHazVpWXF5V1dzcWhwZDBYM0lmdm1VRXc5Uks5dmJRUnl6OHZ2YWJPZlZhZkVDd1BtVk5tY2FqeEFzUUdaRkJMSXUwLVE5djA2M2E4T2hhWGVnUDRCRHZkWDF0NHN6MVpyeWpFeWJZVC1mLWNsQWhmUm5IeU5FZkxYZ29BMURITVNFY3hQb25tc1ZWOTRKbXpaTlJtSzhrYkNPYlZKNXl1Zw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">impetigo</span>
+
+<span class="news-basis">Link: “impetigo” → predicted indication “impetigo” (L5)</span>
+
+Source: [WOAI](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcUc1NnpTREY5d2lNYXFDQmNXWko2N1FKREVOMEhRM0dqU1VLNHF3TDZwaF9HYnBYQXZHazVpWXF5V1dzcWhwZDBYM0lmdm1VRXc5Uks5dmJRUnl6OHZ2YWJPZlZhZkVDd1BtVk5tY2FqeEFzUUdaRkJMSXUwLVE5djA2M2E4T2hhWGVnUDRCRHZkWDF0NHN6MVpyeWpFeWJZVC1mLWNsQWhmUm5IeU5FZkxYZ29BMURITVNFY3hQb25tc1ZWOTRKbXpaTlJtSzhrYkNPYlZKNXl1Zw?oc=5)
 
 ---
 

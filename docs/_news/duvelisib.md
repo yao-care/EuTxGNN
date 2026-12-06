@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Duvelisib. 7 predicted indications."
 permalink: /news/duvelisib/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Duvelisib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Duvelisib?">
-<strong>Duvelisib</strong> currently has <strong>7 news articles</strong>, with 7 predicted indications.
+<strong>Duvelisib</strong> currently has <strong>9 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Duvelisib with the latest he
 <p><a href="{{ '/drugs/duvelisib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Learn how to help a Detroit Lakes woman diagnosed with Hodgkin's lymphoma and other ways to Lend A Hand Up](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaHhfT080cU1nQVlod3ExMFYxVzJIN3VKSjlzVXRWdGR0S2tOcDlPc1pBVS1DVGd6TFphckpyVG9TMVdfRTRwcjJOR1FKQUR2dkI1NzBHQVpIZ09nQWZGRlVienR6SWhwMDZ5M0d0dWNKVUhYTUI2cE9sN0tmcEdtNC1kNG1DLTBQMWJ2cFdaS3Z5RGdlZlk5UTFGTk13TS1iMXJDUW9KMTRVVWNwYmd3UEZtbmIwTnBVbXpxNGZjTHNiTV9mRU05WkpnSVQzNW9RSldacDdR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Hodgkin's lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin's lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
+
+Source: [InForum](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaHhfT080cU1nQVlod3ExMFYxVzJIN3VKSjlzVXRWdGR0S2tOcDlPc1pBVS1DVGd6TFphckpyVG9TMVdfRTRwcjJOR1FKQUR2dkI1NzBHQVpIZ09nQWZGRlVienR6SWhwMDZ5M0d0dWNKVUhYTUI2cE9sN0tmcEdtNC1kNG1DLTBQMWJ2cFdaS3Z5RGdlZlk5UTFGTk13TS1iMXJDUW9KMTRVVWNwYmd3UEZtbmIwTnBVbXpxNGZjTHNiTV9mRU05WkpnSVQzNW9RSldacDdR?oc=5)
+
+---
 
 ### [Genomics of acute myeloid leukemia at diagnosis and remission](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03VEdSY19xUTM2bFhET1JFNXVWVk9RYVV6OWlDZlJUaEtMcTgyRHZidE9Fb2g2amhpV0w5SVlvSmVMUzQxWWFCTzVvRWktMi1EWXB1OWtzTTVtQlNSN21B?oc=5)
 
@@ -88,6 +98,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xdTZ5anRYOF
 <span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5); “chronic myeloid leukemia” → predicted indication “chronic myelogenous leukemia, BCR-ABL1 positive” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQWS13U2FWSEduREpjV3RVSEFnb3VLczlFYXVyQl9INmV5Nld3TWVpQXZYekI5OVU3OHhocU44bl9NazdsTnozb0lXOVBqNFdQNEJSMXpTNVVsbWpybnQ1YTJRNnowRmpyTHFMS3VFOXJBc05JSWpJLThRT0FXdzhxVFhiTHBHR2U0SXRpUkpqRGhOcFk3a0VsYlhQVnVwVEU?oc=5)
+
+---
+
+### [‘It feels like a second chance’: Delta Goodrem on surviving Hodgkin's lymphoma – and the 7 symptoms to know - Women's Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSklyWGpHVWpJWlNjd0Njdi1aZEg3V3U2MUtkMDl5VFlmaF9mWmxEYnU0R3RMeGUyZGRSVGNVU08teXNZOXp3SHBDcWFtMWNQZDhOekUxaUMxMmxBU1FwTEszSFVodlhfX3hZRm5Wd0tOYmVxOElxLTJsellsRC1VOUt5YmpvOGJxWWx2S21GZXNCWUhXVnBSZjY5OA?oc=5)
+
+2026-11-30 <span class="news-indication-tag">Hodgkin's lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin's lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
+
+Source: [Women's Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSklyWGpHVWpJWlNjd0Njdi1aZEg3V3U2MUtkMDl5VFlmaF9mWmxEYnU0R3RMeGUyZGRSVGNVU08teXNZOXp3SHBDcWFtMWNQZDhOekUxaUMxMmxBU1FwTEszSFVodlhfX3hZRm5Wd0tOYmVxOElxLTJsellsRC1VOUt5YmpvOGJxWWx2S21GZXNCWUhXVnBSZjY5OA?oc=5)
 
 ---
 

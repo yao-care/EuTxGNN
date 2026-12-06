@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cabazitaxel. 10 predicted indications."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Cabazitaxel News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 </div>
 
 ## Related News (50)
+
+### [HIV/AIDS droht in Deutschland ein Return](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUVFtSG1XUVZBXzY1SlVXdGItelprc3N1UjJqMGphUFRHZUo1b2dVVDN5LUdTeFJtdGxIVDdQU01vekZsdTBTVmpOUjNPMFdid1NyejlJZzFIZmtCTHRoU1YxRlhVc2tncmN0eGpLdmxvUFk2TlRxM1BpeUtZRGhvUVRLb3NDcVpCMk9n?oc=5)
+
+2026-12-06 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Journalmed.de](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUVFtSG1XUVZBXzY1SlVXdGItelprc3N1UjJqMGphUFRHZUo1b2dVVDN5LUdTeFJtdGxIVDdQU01vekZsdTBTVmpOUjNPMFdid1NyejlJZzFIZmtCTHRoU1YxRlhVc2tncmN0eGpLdmxvUFk2TlRxM1BpeUtZRGhvUVRLb3NDcVpCMk9n?oc=5)
+
+---
 
 ### [Why Burnham preferred pandering to trans activists than talking about Aids on World Aids Day – Susan Dalgety - The Scotsman](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYUZDM1lMS0R4M3hJUDkxU2p1UFNQajV1eUZXTHR2aGJvcXBtTGNVX3pSS3JUSHBmNmgtN21yamtob0NYX21GQTFUU0piYW9uTG1sQ3VJV1FyQ28wbTZCOWZ6T3B5bGg4VWQycUR6U2k4aGFsWlU0dnZZNTllNldmVkhUaWZFRFRxdmZuX004aHNYUGRxbHljT2p1RjhkaVdYVFcwajZPM0tzZG1jQjl1bEpmaVFheEtyY0RseWZQY3Q0UzlTeUdNNHNvR19PRkV4QkJlQm5NejZISXFaZkR3WEthSQ?oc=5)
 
@@ -151,6 +161,26 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HQVFQNXJ
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUXB0cG5yRDA0N2l4UFhhcVoxZkljZFlyLW5sVkxuUGNCLWpXRDhDc1Jja1NNNTMwRzc3R0UwSmlZUm4xS2N1a3J0VUN2XzR5dlFyMFMzYmg5c3Z6eEhJYWp2RE1EUFJkcXNWY2tkdnVwWTUwam9PR0l5c0xUUnVIVG9HVjNqbFlo?oc=5)
+
+---
+
+### [Roswell Park Experts Report Latest Breast Cancer Discoveries at SABCS 2026 - Roswell Park Comprehensive Cancer Center](https://news.google.com/rss/articles/CBMivwFBVV95cUxNd0twSGVjZVRTYjAteDV1aU0xQnQ3RXV3VVpxdmJVell1dnlYZXQwWVEtb2ZEaWF1T1FWYzMxbTVFbUdwOW1jdmhSbzdHVnR5c3FiRldONWlYZE1HcDlwYUppQm1Pa2N6Q0Q2MVVibEotVzB6Y2dUUGwzRnlHc2VOT0k4aWJ2em00dTVwb3FxbHEzLUtGZXBUQzI3dmcyZnFJUEZra3pYeGNTenVMRmo0T3VwT3dxMkZsOXE3WDA5dw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Roswell Park Comprehensive Cancer Center](https://news.google.com/rss/articles/CBMivwFBVV95cUxNd0twSGVjZVRTYjAteDV1aU0xQnQ3RXV3VVpxdmJVell1dnlYZXQwWVEtb2ZEaWF1T1FWYzMxbTVFbUdwOW1jdmhSbzdHVnR5c3FiRldONWlYZE1HcDlwYUppQm1Pa2N6Q0Q2MVVibEotVzB6Y2dUUGwzRnlHc2VOT0k4aWJ2em00dTVwb3FxbHEzLUtGZXBUQzI3dmcyZnFJUEZra3pYeGNTenVMRmo0T3VwT3dxMkZsOXE3WDA5dw?oc=5)
+
+---
+
+### [Advances in the Management of HR+/HER2− Metastatic Breast Cancer: Key Data From the ESMO 2026 Annual Meeting](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTTZDTHRtd2FGNUgtWFcwMEpsLXROLTJrSnU5MmNINHZBdmRWQTdCcEJLWEk1dTE4YkFGa2xLNGRwNExCTm9xMjVXbU9PSk1raUMxX2U0T0gzRGs1bExialpNcENmV3NlLTgxYU5SaHZaTzZsS3BVcGJadTFVaENFYXdxSEcyWmNpMG1UN1ljWVlYZXE4Mm9JUExraFdfZlNVNWY0c3VIZF93QXdLU21FUlNXWGdsOG1nc2ZtMFZpNXZScDJ1aU5Eamg2WHE5MHNkRzhXTUxidU93d2ZpSmRfWnVTN3lQMFo4Y3UwQ1dfQW51U1ROWXlLb3I4c3Q?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTTZDTHRtd2FGNUgtWFcwMEpsLXROLTJrSnU5MmNINHZBdmRWQTdCcEJLWEk1dTE4YkFGa2xLNGRwNExCTm9xMjVXbU9PSk1raUMxX2U0T0gzRGs1bExialpNcENmV3NlLTgxYU5SaHZaTzZsS3BVcGJadTFVaENFYXdxSEcyWmNpMG1UN1ljWVlYZXE4Mm9JUExraFdfZlNVNWY0c3VIZF93QXdLU21FUlNXWGdsOG1nc2ZtMFZpNXZScDJ1aU5Eamg2WHE5MHNkRzhXTUxidU93d2ZpSmRfWnVTN3lQMFo4Y3UwQ1dfQW51U1ROWXlLb3I4c3Q?oc=5)
 
 ---
 
@@ -264,6 +294,16 @@ Source: [World Health Organization (WHO)](https://news.google.com/rss/articles/C
 
 ---
 
+### [Eine Nachricht, die niemand senden will: Studenten lösen unangenehmes Problem per App](https://news.google.com/rss/articles/CBMizAFBVV95cUxQWVRfbjZSZ2ZZbzdSWmQ4SjJQOTdxTkN1S0FfU0VYaDdta1VwNFVxX2hhMWkwYXZmd0w5RGZnRWJNNXVvdXhYaHhjeV8xV0xpNlVOTkd5cDNrZ1ZSSmplRE5DLXdubURzaDVRSDJkVEgwaTlodkVUVU9tM1dvUF9VUW93QjdPVHozeUJJUEZiSDVXd3lnR3FxdlY4Y29mZG9PazhocnRuYzV3M2oyb1pUdjd0SHVvVWVuLXhmRS1LSGdhZTZkZVVCc2lBVUs?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Watson.de](https://news.google.com/rss/articles/CBMizAFBVV95cUxQWVRfbjZSZ2ZZbzdSWmQ4SjJQOTdxTkN1S0FfU0VYaDdta1VwNFVxX2hhMWkwYXZmd0w5RGZnRWJNNXVvdXhYaHhjeV8xV0xpNlVOTkd5cDNrZ1ZSSmplRE5DLXdubURzaDVRSDJkVEgwaTlodkVUVU9tM1dvUF9VUW93QjdPVHozeUJJUEZiSDVXd3lnR3FxdlY4Y29mZG9PazhocnRuYzV3M2oyb1pUdjd0SHVvVWVuLXhmRS1LSGdhZTZkZVVCc2lBVUs?oc=5)
+
+---
+
 ### [Schutz vor sexuell übertragbaren Krankheiten: neue anonyme Warn-App](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdV9yaXRfaUJPZFF1b3YzZTlfMmtaZmdBSXU5XzdJb3lYUjRsRlJNR3l6STJ5MUNmeWxJYjBoanhMNUNjY2FHLWJ6X01Wc05oc1JiODhiX3VzZFg3cmpnQ0tjMExHd2p6RWlYZGFVT21NOUlnWGxucUY5YkNzWGlsRE90SFlxb0Z1azdMQ25fTXlETUlYUjRuM2hvNy1pU2l2LW4w?oc=5)
 
 2026-12-03 <span class="news-indication-tag">AIDS</span>
@@ -351,6 +391,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbFJwRGtv
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Future Market Insights](https://news.google.com/rss/articles/CBMihgFBVV95cUxPUjRZQWlCTnMzaDBxak5PaXRaMlkyTVNhYzdoSHF4RU5QeVdTSzlZLUllLVlfbHAtRVQ5a09CZ00zQzVuU1B3Wk4zMTYxN3psVWQyTUZac3g2VmNzcDhDdjF6R2FtYWVqN1Z4YldMYVl0UGpCcUVYTmlVbTFQNDlEbTY3MlNtQQ?oc=5)
+
+---
+
+### [GLP-1 drugs show potential benefits beyond weight loss for breast cancer survivors](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdU5EVy15UThzSFhKNXFLX1ZhczRtd3J4RGtBaEVoYlNQZDRld1MzQV9UbTgtUFN1V1B2TWk1LUJXU0tZcXg0VTBxWEp5YjMxbTdlRm1FWkJ1Y1NMUFBLZmlZdUp3alQxNkY1S2NYSW85MjE2ZzFod2JVWUdUQnNPbDdCNjlPd0RuNlBCOU5KSENDS2tYdzJ0aC11Q2g4SHNOaW1USk5KVjkwNFpST2JObEJqeEd4MXhlbVZfbzFNSDRHMzZXTmUteVR3?oc=5)
+
+2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdU5EVy15UThzSFhKNXFLX1ZhczRtd3J4RGtBaEVoYlNQZDRld1MzQV9UbTgtUFN1V1B2TWk1LUJXU0tZcXg0VTBxWEp5YjMxbTdlRm1FWkJ1Y1NMUFBLZmlZdUp3alQxNkY1S2NYSW85MjE2ZzFod2JVWUdUQnNPbDdCNjlPd0RuNlBCOU5KSENDS2tYdzJ0aC11Q2g4SHNOaW1USk5KVjkwNFpST2JObEJqeEd4MXhlbVZfbzFNSDRHMzZXTmUteVR3?oc=5)
 
 ---
 
@@ -454,6 +504,16 @@ Source: [rbb24.de](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRWVMUW9C
 
 ---
 
+### [Erstes Lenacapavir-Generikum zugelassen - BUKO Pharma](https://news.google.com/rss/articles/CBMib0FVX3lxTFBIZnVKaldwMWtSWWxrUGhoMUxQYVdRQ0tXT1pHSkk1NHVuRENwZ1dxTEJKbEl3YlQtZzJ1aHQ3N3VxMkZhNTdVWkcyR0lfWE1GaVU3ZVdfdWdDTEhHYXc3dTY5Y2dpNEtlQjBCencyNA?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [BUKO Pharma-Kampagne](https://news.google.com/rss/articles/CBMib0FVX3lxTFBIZnVKaldwMWtSWWxrUGhoMUxQYVdRQ0tXT1pHSkk1NHVuRENwZ1dxTEJKbEl3YlQtZzJ1aHQ3N3VxMkZhNTdVWkcyR0lfWE1GaVU3ZVdfdWdDTEhHYXc3dTY5Y2dpNEtlQjBCencyNA?oc=5)
+
+---
+
 ### [Welt-Aids-Tag – Fernziel HIV-Heilung](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2ZIVHYxRlQyNUFMT2I3cGpjelRKZFlsem9OQmQtRFY5T2x5RzJvd01uZEtnbnU1Sk5hV0tqNGp4WElObF9YeHRyVzBMd3JsUWdfbHIyNjJ1aDZsNVFUdGtsVU1aNkVlSFJiV09mckxYWFhfakdacVZ5SXZ5bGVJVG9TQ2wtTDN4?oc=5)
 
 2026-12-01 <span class="news-indication-tag">AIDS</span>
@@ -481,66 +541,6 @@ Source: [Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMi5wFBV
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRV9kTEcwMFJBVTA3aGlMLWRTci04NXo1QzMyU0tCYWVnWUV6a0RUOW5hbVljdlU4ek10UlJ6V3Z1Yk5Hc2YtT2FRVGlSdTBRcUMxU2NlX2tveHlaemstaTF0VFM4UGNJcWN0WEhYcktTaVRzYVhnc0dCMzZMNVo3aHBTbTZGLWktX2FkYTUwRXprZ3QxR24zdVliRTJMT2FZWnFuS2hUeDIta1NuaGtJTGRDNlhueGRCV3hjQndDdEFtUHZJSndLWXZhMUJXa1pwRnE4V0phT0RKMVR6LUdVVTNzNA?oc=5)
-
----
-
-### [HIV heute gut behandelbar, aber oft spät erkannt: Warum Experten mehr Testangebote auf dem Land fordern](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWGFESGR5dEVvZFBHNGpnZGM5R1RhNXB6cmd0T3JSNG93UkhPbEk5RTFPWF9zdHRSTm41bmdKMlF1b2o4NS00YW42ZUpIMVI0cVJwckM1LU94czN0Wm5QT0c3dG5nTXZFV1psLUZyd1paM1h5Wk9VWktFNFZNZFFTWGwydHZnVzJRbzk1Z3B5aG9FSldhNjR2LTJMN2ExaUVMY3IxbTZyVU95YjU0d0xka2dGRFZldTZsdUNSZ3F1WVNLSl82aXdvcA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [tagesschau.de](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWGFESGR5dEVvZFBHNGpnZGM5R1RhNXB6cmd0T3JSNG93UkhPbEk5RTFPWF9zdHRSTm41bmdKMlF1b2o4NS00YW42ZUpIMVI0cVJwckM1LU94czN0Wm5QT0c3dG5nTXZFV1psLUZyd1paM1h5Wk9VWktFNFZNZFFTWGwydHZnVzJRbzk1Z3B5aG9FSldhNjR2LTJMN2ExaUVMY3IxbTZyVU95YjU0d0xka2dGRFZldTZsdUNSZ3F1WVNLSl82aXdvcA?oc=5)
-
----
-
-### [HIV, come si trasmette l'infezione e come evitare il contagio, quando fare il test (gratuito e anonimo), le terapie - Corriere della Sera](https://news.google.com/rss/articles/CBMivwJBVV95cUxOZ18yeXZkUnpydmxxVHJsNXk1ZGkzRTV5UC1EVF9vQUdER3FNQTMwSzJsdnJSbzd5VnlpaFVKYWlBcFlIMm5KUnN6aEtIWjZ1NktMZUhFN3BpOTVYVXoyWnRMTVV0ZnVmbkR4MmxtNmo4VExYMUFIdjk1VS1MbmtabmlLMU14TktYTzhZSnl4SHlaRFpsN29ZLWFNQ3JsMEF2LTZFa2hsSXRnakhXM19MOGZWNUEyZktTc1FMMlZQMHRnczkyYkJmbTFBYkR0dTNYdklWTWJNazBMejZzZXdqOVBLbTdlZXlxLUFPT1R4a2F6ZHNFYTRBLUNueUpvUFdDMmpHcFBGODdBMjZsTURjZWl0WHBmTlBsX0tYanJwQlNnazlpU21SNk9xX3IzVWd2QUJNZy1hUTRHdlR4cks40gHEAkFVX3lxTE4yMC0xNmF0TUMtQ3V1aHpaQllsRzBXaFpraE1VcGFtd0E4bl9MZHpsYWZCeEtobnN1eWprS3VGYVNkLUFSU0dnWVM4WTFDTEY4LVl3Nm9qWVJfWHpGLTFKdkdPM09aMHlwS1BNcEhfdEx3QVQ3ZGV2UHBQOVVFQzI1a0NPRWplSmFfZWppUkQ3T1l5YWFaSHc0YkZKVDFlVFlmX0R0VlM0ZVVERmQzT2pVUmtUOVFHd2FYRy1QTlVkMzYtZmUzXzhLN2o2N1c5cVBiRFhpekRfcW9MdElCWEM1ZFNnUXhZRE4xbFJmTWxBUElxdmEyc3QxVFJ4UUFuUGdSNFpPb0hlOFA5b1Q1OXExTF9OVU9NOUVBNzFJWXNqRkdhWk44YTE4R2RUa0ZfUlN0aE9UNUVOVlZHS2VsWEZVb2c4bA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMivwJBVV95cUxOZ18yeXZkUnpydmxxVHJsNXk1ZGkzRTV5UC1EVF9vQUdER3FNQTMwSzJsdnJSbzd5VnlpaFVKYWlBcFlIMm5KUnN6aEtIWjZ1NktMZUhFN3BpOTVYVXoyWnRMTVV0ZnVmbkR4MmxtNmo4VExYMUFIdjk1VS1MbmtabmlLMU14TktYTzhZSnl4SHlaRFpsN29ZLWFNQ3JsMEF2LTZFa2hsSXRnakhXM19MOGZWNUEyZktTc1FMMlZQMHRnczkyYkJmbTFBYkR0dTNYdklWTWJNazBMejZzZXdqOVBLbTdlZXlxLUFPT1R4a2F6ZHNFYTRBLUNueUpvUFdDMmpHcFBGODdBMjZsTURjZWl0WHBmTlBsX0tYanJwQlNnazlpU21SNk9xX3IzVWd2QUJNZy1hUTRHdlR4cks40gHEAkFVX3lxTE4yMC0xNmF0TUMtQ3V1aHpaQllsRzBXaFpraE1VcGFtd0E4bl9MZHpsYWZCeEtobnN1eWprS3VGYVNkLUFSU0dnWVM4WTFDTEY4LVl3Nm9qWVJfWHpGLTFKdkdPM09aMHlwS1BNcEhfdEx3QVQ3ZGV2UHBQOVVFQzI1a0NPRWplSmFfZWppUkQ3T1l5YWFaSHc0YkZKVDFlVFlmX0R0VlM0ZVVERmQzT2pVUmtUOVFHd2FYRy1QTlVkMzYtZmUzXzhLN2o2N1c5cVBiRFhpekRfcW9MdElCWEM1ZFNnUXhZRE4xbFJmTWxBUElxdmEyc3QxVFJ4UUFuUGdSNFpPb0hlOFA5b1Q1OXExTF9OVU9NOUVBNzFJWXNqRkdhWk44YTE4R2RUa0ZfUlN0aE9UNUVOVlZHS2VsWEZVb2c4bA?oc=5)
-
----
-
-### [Welt-Aids-Tag: Antidiskriminierungsstelle fordert Ende beruflicher Benachteiligung](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdHl0Mk81VjVRcVc1US16WWZVUWwwMHBoWlRPUWVCd2pNLWZHb1loWTNWYkxCV1FtblVqZHZRRGlHaU01RmlkeERDak41MXhrMjI2NmZ4X08ydlQ0NHloazFjWUVJY0dlYjNoWXVHTWgxT2JSX04wTFlQbkh6a3dfUVp1X0VMRkVsNnJVWHl3N1ExT1RVUWxUa1Y5X3dNSnhSelU3dHB5Mk1MTmt2eDJXVHlES3lPQmpvS0hjTmhyLXVVTlA4cjR5VnE3R0xSZjhDR3FYeWVLX3g5ZGtKT2pZ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [EU-Schwerbehinderung](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdHl0Mk81VjVRcVc1US16WWZVUWwwMHBoWlRPUWVCd2pNLWZHb1loWTNWYkxCV1FtblVqZHZRRGlHaU01RmlkeERDak41MXhrMjI2NmZ4X08ydlQ0NHloazFjWUVJY0dlYjNoWXVHTWgxT2JSX04wTFlQbkh6a3dfUVp1X0VMRkVsNnJVWHl3N1ExT1RVUWxUa1Y5X3dNSnhSelU3dHB5Mk1MTmt2eDJXVHlES3lPQmpvS0hjTmhyLXVVTlA4cjR5VnE3R0xSZjhDR3FYeWVLX3g5ZGtKT2pZ?oc=5)
-
----
-
-### [Diagnosi in (forte) ritardo e adolescenti fuori dalla rete di prevenzione. Perché Roma è maglia nera per Hiv e Aids](https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUNjWVRTQ1oyZlI1YXZuTU1Da2RXNXliaHZzX3ZKVjFmYWxpbWU4RFZ4clhsbTJZbFk1cTlxNS1YTXZFVnpkSGQyTDdTdjZMV3R1U0JoWC1yYUFwS1pnclRFYzM1dmEtNENEVGxFYzFDckNqMHJ6a1VpLW0yLWoxYzBDQ1U?oc=5)
-
-2026-11-30 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [RomaToday](https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUNjWVRTQ1oyZlI1YXZuTU1Da2RXNXliaHZzX3ZKVjFmYWxpbWU4RFZ4clhsbTJZbFk1cTlxNS1YTXZFVnpkSGQyTDdTdjZMV3R1U0JoWC1yYUFwS1pnclRFYzM1dmEtNENEVGxFYzFDckNqMHJ6a1VpLW0yLWoxYzBDQ1U?oc=5)
-
----
-
-### [Autor Axel Schock im Talk über sein Buch "AIDS. Chronik einer Pandemie"](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2Y1ZGNW4zY1lkdm1XXzl3S2lIMy0xZUtfbjNIMERQM2FBalpNSTNpbEljYVdBVDE2bnBwbjExMjF2RWJOTHRiWjJkMWc1VExxLS1MU2gzZVNoNjBRWHllMlJLajJ0ejJGOXI4UGRMUDllb2tod3lfYQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [NDR.de](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2Y1ZGNW4zY1lkdm1XXzl3S2lIMy0xZUtfbjNIMERQM2FBalpNSTNpbEljYVdBVDE2bnBwbjExMjF2RWJOTHRiWjJkMWc1VExxLS1MU2gzZVNoNjBRWHllMlJLajJ0ejJGOXI4UGRMUDllb2tod3lfYQ?oc=5)
-
----
-
-### [HIV in Europa: Fast jede zweite Diagnose erfolgt zu spät](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmstMExkeDcwZUU5aktzS1gwSHhqSEN3NW1LX00zZlN5eFYxclNTZjRuX0pJcnBDX3Q3SEZnSUx4ZzA2aG1ZQk5GeEhocDloX0I3V0RJMWNwMGRPcmgycGlnVGpmb21pWExqU0R2VnVPcXlwV3pjclRhVXJqV2h5Q1lFSEdHOUEwRHFXdVo4Nk5tTnhiR0RJUFZxR1RuMWhUdkpXdlNrcw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [WEB.DE](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmstMExkeDcwZUU5aktzS1gwSHhqSEN3NW1LX00zZlN5eFYxclNTZjRuX0pJcnBDX3Q3SEZnSUx4ZzA2aG1ZQk5GeEhocDloX0I3V0RJMWNwMGRPcmgycGlnVGpmb21pWExqU0R2VnVPcXlwV3pjclRhVXJqV2h5Q1lFSEdHOUEwRHFXdVo4Nk5tTnhiR0RJUFZxR1RuMWhUdkpXdlNrcw?oc=5)
 
 ---
 

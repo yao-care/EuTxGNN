@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Rotigotine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Rotigotine?">
-<strong>Rotigotine</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
+<strong>Rotigotine</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
 
 ### [How ADHD Treatment Could Reduce The Risk Of Life-Threatening Health Outcomes - Blavity News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWdQYndtM2NzZmo4MFV5TVdJNWRSTlAwaks3LW1kNmRSNkxJeUp5U3lTN3M4UmZsZTN5enRaUlJYZENWZlFPajFVTTNCaFRrZ01pUnNBbFFaNy1mZHVmSWhkSWcyWThVTm03azB0Vml3M2tUV2JPQW4tVVpLOHFqbTNiWTZudw?oc=5)
 
@@ -131,6 +131,16 @@ Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi
 <span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
 
 Source: [Kalkine Media](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQzROUHZKR2oxQ2hVU0t2SzYxRlRFS1lnb09iTnJUN3h6djBCelFRem9EeUtQbUhjMnpmT18yN1VNWDVLNk5XaTJiT01NeWloMmFkajZpRFJjYXgwcWJTVlgyUUVhWk15WGt1ZDBUT29jSVZKUTJSekFuX2hfeTBsdDJQN2RZT2tDV3BKb1NvNnNqaTdRUnFMN3pIWWdDeUZTN21YQUc0Q2lYRUFfS0pWdFBnNVhkYTVpLWIySl9tYlk2V01XZUVfMQ?oc=5)
+
+---
+
+### [What the Hollow-Face Illusion May Reveal About Schizophrenia](https://news.google.com/rss/articles/CBMigwFBVV95cUxOM2VaWkRSSkVYS1hnd1l0RW16NVBodVhjOXN3N3R2SnBWZkl3cjVySURtUE12ZEZzSHBhWHlSTXRqY1FMUFNocWFaX3U2M1lfMHVQYjFHdDBac1g0NXpHZm5FNURpaFJGRE5wMUR3eGRUaWM0ZGM2ZVRnRGVMN2U0eExhWQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [NeoTeo](https://news.google.com/rss/articles/CBMigwFBVV95cUxOM2VaWkRSSkVYS1hnd1l0RW16NVBodVhjOXN3N3R2SnBWZkl3cjVySURtUE12ZEZzSHBhWHlSTXRqY1FMUFNocWFaX3U2M1lfMHVQYjFHdDBac1g0NXpHZm5FNURpaFJGRE5wMUR3eGRUaWM0ZGM2ZVRnRGVMN2U0eExhWQ?oc=5)
 
 ---
 

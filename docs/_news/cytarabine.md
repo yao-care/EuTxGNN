@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cytarabine. 9 predicted indications."
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Cytarabine News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Cytarabine with the latest h
 
 ## Related News (50)
 
+### [Fumer du cannabis provoque probablement le cancer des testicules, selon l'OMS](https://news.google.com/rss/articles/CBMiswFBVV95cUxOMlBGMUtudVU2Q2txZ2daQkYxMzNqM2haZXRGazVfSDVDRUR2dUN5aTBPbU5uR2NCNDJrX3FBemdFOXM1cEFaaldhbHRlV2V3OXJTVFRPQVozTFNYVlJJQllQVFFENUZYNUd6THFnSnJlMnhhbVZnQm5RRHRJQllyQ3lRSkVhenRoNndtWFlHMzEwV2ZVN2Y0WGVaSVhjWUtoYzcxNkNnM2tjbzJpZHhPWlU1OA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
+
+Source: [CNews](https://news.google.com/rss/articles/CBMiswFBVV95cUxOMlBGMUtudVU2Q2txZ2daQkYxMzNqM2haZXRGazVfSDVDRUR2dUN5aTBPbU5uR2NCNDJrX3FBemdFOXM1cEFaaldhbHRlV2V3OXJTVFRPQVozTFNYVlJJQllQVFFENUZYNUd6THFnSnJlMnhhbVZnQm5RRHRJQllyQ3lRSkVhenRoNndtWFlHMzEwV2ZVN2Y0WGVaSVhjWUtoYzcxNkNnM2tjbzJpZHhPWlU1OA?oc=5)
+
+---
+
+### [Dundee woman’s shock at cancer diagnosis with no symptoms - The Courier](https://news.google.com/rss/articles/CBMipAFBVV95cUxQcmlCQWhuUVoxMktEYnFyTG9yTklIT0VUYWNPNEZuV0lxUUstSjlFYXo5M2FvMS1UWGVKWTFRd2NudHFhZUJ5ZGpKc0tzVmNYakRyUkpEY3VtQmFlQWVRNk1PTTRia1NaaDJnT3YtaDBBR0hpZHFkbTJ4VUlDRV9XdjBVV0NTbmxLY0JMTTRTaWdRYzNIa0NFN0JNWDNaVDktaXQ5Wg?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
+
+Source: [The Courier](https://news.google.com/rss/articles/CBMipAFBVV95cUxQcmlCQWhuUVoxMktEYnFyTG9yTklIT0VUYWNPNEZuV0lxUUstSjlFYXo5M2FvMS1UWGVKWTFRd2NudHFhZUJ5ZGpKc0tzVmNYakRyUkpEY3VtQmFlQWVRNk1PTTRia1NaaDJnT3YtaDBBR0hpZHFkbTJ4VUlDRV9XdjBVV0NTbmxLY0JMTTRTaWdRYzNIa0NFN0JNWDNaVDktaXQ5Wg?oc=5)
+
+---
+
 ### [Does the Newborn Vitamin K Shot Cause Childhood Cancer? No, the Old Link Was Not Confirmed - Fact Crescendo Sri Lanka](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdm5GMXhKTURLcE9mc0lLVnlaZ3doTm9SUDh1M1BXOW1HRUxaUzNfM2k1bk80am9nRHpobEVqbWd4S3h1dU13NG50MExpaXBxX0E2ZUlIMXc5NmNaWEg5QjdPOFllSl9KeDdyUHFFeHZHMFBQZW1HaFpjRnZVekdpZ25qLWhJWjVuZGdFQlNEZVItNENSZzJPNGpQcXY0MXhRMmU3ZC13ZVk?oc=5)
 
 2026-12-05 <span class="news-indication-tag">cancer</span>
@@ -50,6 +70,26 @@ This page combines the AI-predicted indications for Cytarabine with the latest h
 <span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
 
 Source: [Fact Crescendo Sri Lanka](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdm5GMXhKTURLcE9mc0lLVnlaZ3doTm9SUDh1M1BXOW1HRUxaUzNfM2k1bk80am9nRHpobEVqbWd4S3h1dU13NG50MExpaXBxX0E2ZUlIMXc5NmNaWEg5QjdPOFllSl9KeDdyUHFFeHZHMFBQZW1HaFpjRnZVekdpZ25qLWhJWjVuZGdFQlNEZVItNENSZzJPNGpQcXY0MXhRMmU3ZC13ZVk?oc=5)
+
+---
+
+### [Jax Taylor va in ospedale per una colica renale e scopre un tumore di quattro centimetri: il cancro che può crescere senza dare sintomi](https://news.google.com/rss/articles/CBMingJBVV95cUxPOVdQeFA5UzZzOWdOSHBHWEdhSHlmcDQyeUNZdThUY1BfRzBMQy1jODdsX043U3hZWnBiNUVHcnVKRjNhOUVGQWJMUDBlOXlKMmhmNlZRNGZVT2lRUm5yb0xhellMQjhUZEFxVGY1UXR4UmZqNXlNRUlKT0hkQlQzVHJmRXFSbDVEZmRtdEkzbGZuaUFoVl9Kc0JhbXk5bVZKNF96dUpKOTU5MnZHUnlYZDY2M1dXc3RNWlFOdXFJbmVpckQ4WERLUXVNQUp1MkJ1QkdfdktiNFpSdk5oWDN2My1aRll2ODVVOTg3WUVYaGRPNFhZSlo0OG14cHh1SHN2VkNzc0lOdkt2STBFdWRiMkxOQmttUjhzT0ZBdlVB?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Link: “cancro” → predicted indication “small cell lung carcinoma” (L4)</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMingJBVV95cUxPOVdQeFA5UzZzOWdOSHBHWEdhSHlmcDQyeUNZdThUY1BfRzBMQy1jODdsX043U3hZWnBiNUVHcnVKRjNhOUVGQWJMUDBlOXlKMmhmNlZRNGZVT2lRUm5yb0xhellMQjhUZEFxVGY1UXR4UmZqNXlNRUlKT0hkQlQzVHJmRXFSbDVEZmRtdEkzbGZuaUFoVl9Kc0JhbXk5bVZKNF96dUpKOTU5MnZHUnlYZDY2M1dXc3RNWlFOdXFJbmVpckQ4WERLUXVNQUp1MkJ1QkdfdktiNFpSdk5oWDN2My1aRll2ODVVOTg3WUVYaGRPNFhZSlo0OG14cHh1SHN2VkNzc0lOdkt2STBFdWRiMkxOQmttUjhzT0ZBdlVB?oc=5)
+
+---
+
+### [Heartbroken Husband Details Betrayal After Dedicating His Life to Wife Now Accused of Faking Cancer - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yc2ZRZkhtSDdEX3pONms3MGdaZ0t2eXdINlF0ZEptS25aenV4cTRacGFCUGZqUXViWDYtcjFuQmdnay1WNzhTd3JBcHhMZjhLVGdV?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
+
+Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yc2ZRZkhtSDdEX3pONms3MGdaZ0t2eXdINlF0ZEptS25aenV4cTRacGFCUGZqUXViWDYtcjFuQmdnay1WNzhTd3JBcHhMZjhLVGdV?oc=5)
 
 ---
 
@@ -183,6 +223,16 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zdHh
 
 ---
 
+### [Roswell Park Experts Report Latest Breast Cancer Discoveries at SABCS 2026 - Roswell Park Comprehensive Cancer Center](https://news.google.com/rss/articles/CBMivwFBVV95cUxNd0twSGVjZVRTYjAteDV1aU0xQnQ3RXV3VVpxdmJVell1dnlYZXQwWVEtb2ZEaWF1T1FWYzMxbTVFbUdwOW1jdmhSbzdHVnR5c3FiRldONWlYZE1HcDlwYUppQm1Pa2N6Q0Q2MVVibEotVzB6Y2dUUGwzRnlHc2VOT0k4aWJ2em00dTVwb3FxbHEzLUtGZXBUQzI3dmcyZnFJUEZra3pYeGNTenVMRmo0T3VwT3dxMkZsOXE3WDA5dw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
+
+Source: [Roswell Park Comprehensive Cancer Center](https://news.google.com/rss/articles/CBMivwFBVV95cUxNd0twSGVjZVRTYjAteDV1aU0xQnQ3RXV3VVpxdmJVell1dnlYZXQwWVEtb2ZEaWF1T1FWYzMxbTVFbUdwOW1jdmhSbzdHVnR5c3FiRldONWlYZE1HcDlwYUppQm1Pa2N6Q0Q2MVVibEotVzB6Y2dUUGwzRnlHc2VOT0k4aWJ2em00dTVwb3FxbHEzLUtGZXBUQzI3dmcyZnFJUEZra3pYeGNTenVMRmo0T3VwT3dxMkZsOXE3WDA5dw?oc=5)
+
+---
+
 ### [Researchers Identify XPO1 as Target in Rare Brain Tumor](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMW1oam9aZEluTjhIVDU0M0owVk5EQm04a1hHc05rNlgyZ0ZacWVCMFVIb0ZmM2hVTHNpYy1KMlRMemVSTGpRakZiQ2h1em92WG1TcDByUk5UOHJRYzRVbDBlNG1xbjVmdkdpSFE5RG5IX3RseHBzTmNzaXFwSnJqdFFyM0FKQW5KLVlmTFdQTF92SXU2dGVldW1vQlBOcUNnNjI4?oc=5)
 
 2026-12-04 <span class="news-indication-tag">tumor</span>
@@ -230,6 +280,16 @@ Source: [The Guardian](https://news.google.com/rss/articles/CBMiugFBVV95cUxNaDd3
 <span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
 
 Source: [franceinfo](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRFVWSVd4R2tYbTR6aHk3WVViTEdhX1ZWNEVsN3NXNEQ5SEhfQkQ0TUJoQnY3Qno1d1IwOVphU3VGdVZZellKSllyX3VHOW51emhDRzZqNjdhOTRmcWNzRzliaF9MQ0RYaUtJeWQ4MGhqVkN1TW9HS3U1M0lGSS1Ed1p3dHZSazQ4ZklnVzBsV25SNFZJNUhVeU5XSTNDRGliRzUycllCc2JCTmVXTUxtZkRNVW5RQUk?oc=5)
+
+---
+
+### [Advances in the Management of HR+/HER2− Metastatic Breast Cancer: Key Data From the ESMO 2026 Annual Meeting](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTTZDTHRtd2FGNUgtWFcwMEpsLXROLTJrSnU5MmNINHZBdmRWQTdCcEJLWEk1dTE4YkFGa2xLNGRwNExCTm9xMjVXbU9PSk1raUMxX2U0T0gzRGs1bExialpNcENmV3NlLTgxYU5SaHZaTzZsS3BVcGJadTFVaENFYXdxSEcyWmNpMG1UN1ljWVlYZXE4Mm9JUExraFdfZlNVNWY0c3VIZF93QXdLU21FUlNXWGdsOG1nc2ZtMFZpNXZScDJ1aU5Eamg2WHE5MHNkRzhXTUxidU93d2ZpSmRfWnVTN3lQMFo4Y3UwQ1dfQW51U1ROWXlLb3I4c3Q?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTTZDTHRtd2FGNUgtWFcwMEpsLXROLTJrSnU5MmNINHZBdmRWQTdCcEJLWEk1dTE4YkFGa2xLNGRwNExCTm9xMjVXbU9PSk1raUMxX2U0T0gzRGs1bExialpNcENmV3NlLTgxYU5SaHZaTzZsS3BVcGJadTFVaENFYXdxSEcyWmNpMG1UN1ljWVlYZXE4Mm9JUExraFdfZlNVNWY0c3VIZF93QXdLU21FUlNXWGdsOG1nc2ZtMFZpNXZScDJ1aU5Eamg2WHE5MHNkRzhXTUxidU93d2ZpSmRfWnVTN3lQMFo4Y3UwQ1dfQW51U1ROWXlLb3I4c3Q?oc=5)
 
 ---
 
@@ -393,6 +453,16 @@ Source: [Linternaute.com](https://news.google.com/rss/articles/CBMiigFBVV95cUxOb
 
 ---
 
+### [Benefit planned for Sunday for Albion woman with rare cancer - Orleans Hub](https://news.google.com/rss/articles/CBMijAFBVV95cUxNSnlBU3lYR05ZMEl2dVlkNkV4SHljR1RsdnVnYS1NOUlNYzQwTUY4cFZob1RYeTNkYXEzTVZSLTVoYjlIakNObkhtXzJHdnZha3BzQjlHZXNFV3pTZmZhaDZObkxENkxrRVFZLW1UaDVaNTNWUmpPNC1keFVibjF0TmhuRHo0ZWNBa1dHUA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
+
+Source: [Orleans Hub](https://news.google.com/rss/articles/CBMijAFBVV95cUxNSnlBU3lYR05ZMEl2dVlkNkV4SHljR1RsdnVnYS1NOUlNYzQwTUY4cFZob1RYeTNkYXEzTVZSLTVoYjlIakNObkhtXzJHdnZha3BzQjlHZXNFV3pTZmZhaDZObkxENkxrRVFZLW1UaDVaNTNWUmpPNC1keFVibjF0TmhuRHo0ZWNBa1dHUA?oc=5)
+
+---
+
 ### [Travail de nuit, radiations, produits chimiques... Que dit la science sur le lien entre activité professionnelle et cancer du sein](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQcG5XdDc2SUpOMFFNWFE1YnhBN3M3RnNONElEdkpZOHpmZjFBQ2o3SWI3ZEVpZWRYN05vbmxhWGdfVDRZQWE5UG9pajdzRjA3LTd3R3otMFJ6UVJaTFJIRHJ0S3RhNXVNQW5NcF83TFBhdnEtbWdyWUJBYkkxcGtITGVxRGRhY3FmLUsyS2FQREN6eXhNaHJQSldXNTdLN2NQdklOaWVVS0o1a182dW5xUFlERHgtYi1pQ2czVzFKYnR5OHdLRDRQTHlVc3Q1aE04am9KM3lLMnk3bF9QOXFNcWZWVXNmRVJveWVXbXlITjNJd2wtQmR0UDRwMC15TVU?oc=5)
 
 2026-12-03 <span class="news-indication-tag">cancer</span>
@@ -470,76 +540,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTE5MWElhY1c
 <span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
 
 Source: [Healthcare Leader News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONXRNUXJ1VVhEQ2IyMmZCVUlPZEdWR0FReG4wRE5wVWxRZVY0ZVh6V1QyOVJsTlB3ejd2cmw1cmJpUm1obk50dFBSbnM5SlpBWjdRQ1EySGpPdmNhSVJNRHpEOU0yTTNHeUxnVlhOYU80bU5iNllCM2VDME1pd1VLeThJMHN2eVNuSmxTdXFYNGg0YnAyS0ktRF83dWFVdXJTek5McjhQOXFSVG8?oc=5)
-
----
-
-### [OneLondon partners with AI firm on cancer trials - Home | Digital Health](https://news.google.com/rss/articles/CBMingFBVV95cUxOcEdhanR4b3RWaUZSZXA0SDNVVkE2VEtwQUxVdThfWEVoTmFJcF80SnRSb1N3M2ZneWFjSkd4aHRFQ1JEZV9oVDZpOVA2aFBRYWlXLTc3WjdmWmE5bmEtRExXMkI3ZllNZ04wN2s2MXVWdXdLaHkwNmZ3dGtlazRZTjNRdllKaWhvMjZ0V3dVZVVuLWNIa1BZZHdFS29ZUQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
-
-Source: [Home | Digital Health](https://news.google.com/rss/articles/CBMingFBVV95cUxOcEdhanR4b3RWaUZSZXA0SDNVVkE2VEtwQUxVdThfWEVoTmFJcF80SnRSb1N3M2ZneWFjSkd4aHRFQ1JEZV9oVDZpOVA2aFBRYWlXLTc3WjdmWmE5bmEtRExXMkI3ZllNZ04wN2s2MXVWdXdLaHkwNmZ3dGtlazRZTjNRdllKaWhvMjZ0V3dVZVVuLWNIa1BZZHdFS29ZUQ?oc=5)
-
----
-
-### [Fred Hutch at SABCS: Leading innovation in HR+/HER2 metastatic breast cancer and helping deliver the first new endocrine therapy in more than 20 years | Newswise](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMzZDZmRvd19ILTN0TTNrc2RNd2FQdWg5aDctRUptYlpGVl85ckQzNUJxSEk3ejV5UWt4M3ptMmF5Q1EzeFc0Qk1qYUUwT2cwUzhfaFFkaEgwRzhoM2thZXcteUZMN0tjNXVVSTRfa0tYODhtNWttdlpWRGk0LU5KcnM1TjFEX2hwaEJLYkF3ZDJibW41a3ZwR3JkcXpVajBBZlNtdWd5aUV4d3RaZkxvYUd3Zkl4Ui1qUXB5d3VGQW8wN0NGSFZGYkcyTVAycERZMWpvdlVnaWJKMmF3NVM2Z0V4eXZlN181dzRqQmdfZk5pMTJCc1dOajB2aDdVdmkzZVpoZTUtMXd2aXotUzBn0gGPAkFVX3lxTFAzNkNmZG93X0gtM3RNM2tzZE13YVB1aDloNy1FSm1iWkZWXzlyRDM1QnFISTd6NXlRa3gzem0yYXlDUTN4VzRCTWphRTBPZzBTOF9oUWRoSDBHOGgza2Fldy15Rkw3S2M1dVVJNF9rS1g4OG01a212WlZEaTQtTkpyczVOMURfaHBoQktiQXdkMmJtbjVrdnBHcmRxelVqMEFmU211Z3lpRXh3dFpmTG9hR3dmSXhSLWpRcHl3dUZBbzA3Q0ZIVkZiRzJNUDJwRFkxam92VWdpYkoyYXc1UzZnRXh5dmU3XzV3NGpCZ19mTmkxMkJzV05qMHZoN1V2aTNlWmhlNS0xd3Zpei1TMGc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMzZDZmRvd19ILTN0TTNrc2RNd2FQdWg5aDctRUptYlpGVl85ckQzNUJxSEk3ejV5UWt4M3ptMmF5Q1EzeFc0Qk1qYUUwT2cwUzhfaFFkaEgwRzhoM2thZXcteUZMN0tjNXVVSTRfa0tYODhtNWttdlpWRGk0LU5KcnM1TjFEX2hwaEJLYkF3ZDJibW41a3ZwR3JkcXpVajBBZlNtdWd5aUV4d3RaZkxvYUd3Zkl4Ui1qUXB5d3VGQW8wN0NGSFZGYkcyTVAycERZMWpvdlVnaWJKMmF3NVM2Z0V4eXZlN181dzRqQmdfZk5pMTJCc1dOajB2aDdVdmkzZVpoZTUtMXd2aXotUzBn0gGPAkFVX3lxTFAzNkNmZG93X0gtM3RNM2tzZE13YVB1aDloNy1FSm1iWkZWXzlyRDM1QnFISTd6NXlRa3gzem0yYXlDUTN4VzRCTWphRTBPZzBTOF9oUWRoSDBHOGgza2Fldy15Rkw3S2M1dVVJNF9rS1g4OG01a212WlZEaTQtTkpyczVOMURfaHBoQktiQXdkMmJtbjVrdnBHcmRxelVqMEFmU211Z3lpRXh3dFpmTG9hR3dmSXhSLWpRcHl3dUZBbzA3Q0ZIVkZiRzJNUDJwRFkxam92VWdpYkoyYXc1UzZnRXh5dmU3XzV3NGpCZ19mTmkxMkJzV05qMHZoN1V2aTNlWmhlNS0xd3Zpei1TMGc?oc=5)
-
----
-
-### [SABCS 2026 Preview: Key Breast Cancer Data to Watch - Targeted Oncology](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcUIwc2lzQzRGa2JVT1phcHpNd1VfQ0Q1ZUxDOUVLcmpYUmlhS2x2MThBSUwzRTF5N3BqOHVIOHhJcGk2M2Z1SEgxY28tVkVXODNWTnRyS0p1S01xbXI5UDlLY1pTTWotWVJRQ0pQTUZmckx6RVlTU3ZBaEdPcXRfLS14YVU3dw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
-
-Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcUIwc2lzQzRGa2JVT1phcHpNd1VfQ0Q1ZUxDOUVLcmpYUmlhS2x2MThBSUwzRTF5N3BqOHVIOHhJcGk2M2Z1SEgxY28tVkVXODNWTnRyS0p1S01xbXI5UDlLY1pTTWotWVJRQ0pQTUZmckx6RVlTU3ZBaEdPcXRfLS14YVU3dw?oc=5)
-
----
-
-### [Krebs: Diese Nanoroboter sollen Medikamente direkt ins Gehirn liefern](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWXhuN1dLRU54ZDZvemRiTExieVRNYjdZb0h3R2EyUnpTQk9kY09SRWthOW8xR2RBZlJDa05IeXVDLXJUdm1faUhVQUdNd3ZsSERHUmZmdWpZcHZINUprTERndXdtaHowcUdFalZreHhPSGhfeU1kajFPNUNYb2JMem5CTjh4clR3RnhocDFYZVRMNTlScmM0LVNnSk4xSjJLYlpubURKejNsTTJrYjNTV1RKaVB2RFpuN2tYc1FjdFRkRndfSDFXQXlaS1lWVkhBU2VneQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Link: “Krebs” → predicted indication “small cell lung carcinoma” (L4)</span>
-
-Source: [WELT](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWXhuN1dLRU54ZDZvemRiTExieVRNYjdZb0h3R2EyUnpTQk9kY09SRWthOW8xR2RBZlJDa05IeXVDLXJUdm1faUhVQUdNd3ZsSERHUmZmdWpZcHZINUprTERndXdtaHowcUdFalZreHhPSGhfeU1kajFPNUNYb2JMem5CTjh4clR3RnhocDFYZVRMNTlScmM0LVNnSk4xSjJLYlpubURKejNsTTJrYjNTV1RKaVB2RFpuN2tYc1FjdFRkRndfSDFXQXlaS1lWVkhBU2VneQ?oc=5)
-
----
-
-### [Olivia Munn Shares the 1 Question She Asked Every Doctor During Breast Cancer Treatment](https://news.google.com/rss/articles/CBMiowFBVV95cUxPU3lFSzhoZWphQnZycUtHbVU5SnN6Smt2NUk1MUQ2b3hXTEtpbDJiRHAtM2NHYkdLazJTNVUzS0hNckppX2ozalY0SnJadks2MzZMX2RBMS1KcVhsMU5XaWFBQ1RFMDBNUXNEcDZ1eGFqQllNRTZiQTh4TTVZei1POGtnckd5RXR1bDcyR2V2SDFoRTNzTldSTThMS3UtZjYyc0lR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
-
-Source: [TODAY.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxPU3lFSzhoZWphQnZycUtHbVU5SnN6Smt2NUk1MUQ2b3hXTEtpbDJiRHAtM2NHYkdLazJTNVUzS0hNckppX2ozalY0SnJadks2MzZMX2RBMS1KcVhsMU5XaWFBQ1RFMDBNUXNEcDZ1eGFqQllNRTZiQTh4TTVZei1POGtnckd5RXR1bDcyR2V2SDFoRTNzTldSTThMS3UtZjYyc0lR?oc=5)
-
----
-
-### [Motorpoint EIHL Raises Over £124,000 for Ice Hockey Fights Cancer - Sheffield Steelers](https://news.google.com/rss/articles/CBMiogFBVV95cUxQRGtYTWNuUXgtbUtUNWswS3RkOEc3b21RSjlxYklUTnN3Y2d1X0lPZHR5NlVCRjZOSVZaazZuR25lckhUdGpROVZwbVM1eFJtajlpNDdKejZ2ZE14MFUtZkUyUkV2VERJaW1md1ljQUNJeGE0aEpDNXZmMU1ENGR6Q1BGZDNpMHFxcVFBTDlQYW1XT2VfVzJTenBuZ0xvMzRjUWc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
-
-Source: [Sheffield Steelers](https://news.google.com/rss/articles/CBMiogFBVV95cUxQRGtYTWNuUXgtbUtUNWswS3RkOEc3b21RSjlxYklUTnN3Y2d1X0lPZHR5NlVCRjZOSVZaazZuR25lckhUdGpROVZwbVM1eFJtajlpNDdKejZ2ZE14MFUtZkUyUkV2VERJaW1md1ljQUNJeGE0aEpDNXZmMU1ENGR6Q1BGZDNpMHFxcVFBTDlQYW1XT2VfVzJTenBuZ0xvMzRjUWc?oc=5)
-
----
-
-### [Les députés adoptent à l'unanimité une résolution pour faciliter la reconnaissance du cancer du sein comme maladie professionnelle](https://news.google.com/rss/articles/CBMijwJBVV95cUxNT2pIMHN6MlM4emFMWDhYem9ybnExTFZzNUtITDlBZF9YVlZhS2d5ekN4RUxabGthdmVCY1BXSkNQcGk5YXMtdnVfdDhyQ2FRaGtaemFkUWRpTmlYQTh3NVpndUE2cTh6VVRxRlk4NjUxVWlGLVlUMXpYTEhZR2RFdjMybVRxT1I2QkV6emhoZWtZTDJwQTQ0UVZIUGpIOXVSRFdaLTd3czl4MGU4ZXJLMVlhTUpsSWl5RFJaNnA0UkJBYUoxbFY3U0sxUFNaZURLSWRQTk5DQWNLbU12N3VPbGpxRVMtRmNOQnBYS0pBTG9xMmJBNzVReW94cTJlcVpnSlZXQkdzRlJZb1ZmcFJJ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
-
-Source: [franceinfo](https://news.google.com/rss/articles/CBMijwJBVV95cUxNT2pIMHN6MlM4emFMWDhYem9ybnExTFZzNUtITDlBZF9YVlZhS2d5ekN4RUxabGthdmVCY1BXSkNQcGk5YXMtdnVfdDhyQ2FRaGtaemFkUWRpTmlYQTh3NVpndUE2cTh6VVRxRlk4NjUxVWlGLVlUMXpYTEhZR2RFdjMybVRxT1I2QkV6emhoZWtZTDJwQTQ0UVZIUGpIOXVSRFdaLTd3czl4MGU4ZXJLMVlhTUpsSWl5RFJaNnA0UkJBYUoxbFY3U0sxUFNaZURLSWRQTk5DQWNLbU12N3VPbGpxRVMtRmNOQnBYS0pBTG9xMmJBNzVReW94cTJlcVpnSlZXQkdzRlJZb1ZmcFJJ?oc=5)
 
 ---
 

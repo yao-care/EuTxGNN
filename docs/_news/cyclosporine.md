@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Cyclosporine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>12 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>15 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (15)
 
 ### [Nemours Surgeons Treat 11-Year-Old for Brain Aneurysm](https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1RXdW5qbDViWTlfWFV1M3k1bF9LSlNBMWdxOVpIODk1eXM5ZzUxVm9WdFc4anpRcVA1d0dlajBHVGtYVmJXN0tUQ0dlSmhtd2g1RHluXzN0ZV8yckZJV1J5RU1pNk16QU80bl95Y2NmTzhVRU1ENk1hUVFwMkdtaVd4d01lalYxVGVYekJrQVNhc2xIdFVOUHgtWW1pMjhh?oc=5)
 
@@ -58,6 +58,26 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1RXdW5
 <span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
 
 Source: [Hoodline](https://news.google.com/rss/articles/CBMirAFBVV95cUxQX2dJaGtCUHZKRFRoTVpSUDN1cGdsUmdmMnRUREhKM3M4TFZTRVRyVnd5Z2t4LTFrRWZseE1TajZBX0FPQlNUUUJpeUxoUlBsY2RSTEpRUm54VURMbnR1SU1MZzIzekl1MzJ6Q2Y5OTd6STlidjNEX3FFZXBaenFQd29jaDJaaW1rUm9raGtqODZ4MUR1SGNUQmlGMUhKZkpZWVpvdElSZ2R3eV9Z?oc=5)
+
+---
+
+### [Smoking Linked to Higher Risk of Brain Aneurysm](https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGpsVDhsRFN2TkpZY3VJMzJZNGh3Qk9XWWRXLU9nYld2NTNGVTdNNTVxUFZDZ0RHOEZicnBySkhNakstN242WG1vQm5uQTFPSjFWV1Zja1VOcXlpMFVueXFEcFl1eE91YjFXb0toNVQzTVFldzhvSzBSS2NCc1hwMWNtVFhTM1U?oc=5)
+
+2026-12-04 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGpsVDhsRFN2TkpZY3VJMzJZNGh3Qk9XWWRXLU9nYld2NTNGVTdNNTVxUFZDZ0RHOEZicnBySkhNakstN242WG1vQm5uQTFPSjFWV1Zja1VOcXlpMFVueXFEcFl1eE91YjFXb0toNVQzTVFldzhvSzBSS2NCc1hwMWNtVFhTM1U?oc=5)
+
+---
+
+### [Smoking History Raises Risk for New Intracranial Aneurysm Development - Neurology Advisor](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMlh6bTJsbWg2SERFRGZ1ZTczYjVHRU5PV2djX2pWWkhJSHNuRUp3cF9vUVYwcTZXOTVzaFZobFY3Z3pTZmFkM2l1VU5rWWpIWVJDbTk3bTFrSlJDeWRlSDhxYlMzemhpeFlGcngtUUlGTVNPdk5yRXBKU1JEemhORUtaSmhsMVhO?oc=5)
+
+2026-12-04 <span class="news-indication-tag">intracranial aneurysm</span>
+
+<span class="news-basis">Link: “intracranial aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMlh6bTJsbWg2SERFRGZ1ZTczYjVHRU5PV2djX2pWWkhJSHNuRUp3cF9vUVYwcTZXOTVzaFZobFY3Z3pTZmFkM2l1VU5rWWpIWVJDbTk3bTFrSlJDeWRlSDhxYlMzemhpeFlGcngtUUlGTVNPdk5yRXBKU1JEemhORUtaSmhsMVhO?oc=5)
 
 ---
 
@@ -138,6 +158,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb
 <span class="news-basis">Link: “eye conditions” → original (approved) indication</span>
 
 Source: [Manchester Evening News](https://news.google.com/rss/articles/CBMimgFBVV95cUxNUWRuenM3ZWd2WHIzOHRGN041Qm8xbGV3N2t5OTFLcmFGUzFvNDJ0X21IbEZia2FodVE5ZmhibzE5dmgyekNaUWZmc0tNcE5oRHo4QmZSYk90OXFkeWhlRWRXRE1GWmRnNUNkaVk1cXBnN2FzSkQyV2c3YXpWZ05EUldhUnp4Z3UwSWNqUTByWEI4c2FITUlxUzdB0gGfAUFVX3lxTE9yS0Q4V0ZPV19kMlJDcVNSUFBLdVkxRWJmT2pIcGR2dkxPNlpoUlRkWldsZ2xfbHV0aWFSWXp3WWhKbkw4TzVMM3JhVTJBZjVPMDd3WEdXS3cwNnpwMDN0eUJraWxhbmxyaWZzZlUyYnZEWnllMkJ1SG14eVcyRTlUaUxpTTZIM3NGZlJLdF9qRHNicUFLeWZlelBGZjRSVQ?oc=5)
+
+---
+
+### [Stenosis Severity, Not Length, Alters Intracranial Aneurysm Flow in CFD Study](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVVlkaFM1aUQyOVZGMzRNejdIcEVyZk1rYW9RSzE4eGhNMVhaOW53UFVWNFpBcDRiNjNNYWNRZXc4SWdUUEppTTVUOUhRUFhBRGFYSFJSZ3NiTTd6dUdLN0Zfbnh2OV9qSjU0Y1I1S3JBTFpaVmE0aWxtcG9ud21jQWN0dHZRZ0ZXd3BrVTNKZWpMTUNacGdLM1kwTFlfR3NMSmc?oc=5)
+
+2026-12-02 <span class="news-indication-tag">intracranial aneurysm</span>
+
+<span class="news-basis">Link: “intracranial aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVVlkaFM1aUQyOVZGMzRNejdIcEVyZk1rYW9RSzE4eGhNMVhaOW53UFVWNFpBcDRiNjNNYWNRZXc4SWdUUEppTTVUOUhRUFhBRGFYSFJSZ3NiTTd6dUdLN0Zfbnh2OV9qSjU0Y1I1S3JBTFpaVmE0aWxtcG9ud21jQWN0dHZRZ0ZXd3BrVTNKZWpMTUNacGdLM1kwTFlfR3NMSmc?oc=5)
 
 ---
 

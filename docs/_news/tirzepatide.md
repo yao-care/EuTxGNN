@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tirzepatide. 0 predicted indications."
 permalink: /news/tirzepatide/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Tirzepatide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Tirzepatide?">
-<strong>Tirzepatide</strong> currently has <strong>6 news articles</strong>, with 0 predicted indications.
+<strong>Tirzepatide</strong> currently has <strong>5 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Tirzepatide with the latest 
 <p><a href="{{ '/drugs/tirzepatide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (5)
 
 ### [Diabete di tipo 1 e obesità, con tirzepatide si può ridurre il fabbisogno di insulina? Cosa dice la ricerca](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWWtTNlZfSVpTU1Z2WmxEZHVodEJzT2tXVmVpZlNxdVhsemIzbVR2V2JnZ0sxcHcyVHhCTDI2cThSVU5HbDh2SEFNLURlVnJQZUk2Y1FQcUdYR3htQ2F0Y1JaZTNxSjVaWEJFQkRvbE9JQjdIRUVLdDVmWW5wUmV6VmxFalhrck9YeGFMV1YtdjlGNFB4aF9qY2E3OFZaWE9NQURfS0lnclk3VGY4UkhiNnFDV2JQS24yQVJvUEM5dEo3WHNpUnVVaW5KZF9EN2R3TnBLbEVKQm8yZGE3cEVmV3ZBVlhBeWtScjNrUUJ3eW5NSW5fWW9XTA?oc=5)
 
@@ -79,16 +79,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd3p1emJD
 <span class="news-basis">Link: “tirzepatide” → the news mentions this drug</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdnFONUxMWTY5cWxPaDhfQ2VoRjRwbV9kNHZrZFgtUjB6djlfLXU1QjFVVFQxLV9WVUxXZ1hWMm5BSVp6bk5tcFRyRkQyS3BORFdHbkplRTRLdTVDa0t6aHlSaURWbkI0anNRYklGTFphRGFTSWxBRkRMZzg1MV9fVlI1R0s0dlg0ZnJYQ2RHQlo4LUdSOEhlUVcyd3dSZ2kxd1owSHl0STRDNmo4T21xTnRyRUVvWWU1X0h5aA?oc=5)
-
----
-
-### [Dispensazione di tirzepatide e analoghi agonisti recettoriali - OMCeO Milano](https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3JTU2hUZDlycGJRRXFGOXJqemI0VTdoOUJSeGthcFBBLVk5a2J3TnlvYkhlT29wVTBuLXpmdGYydjBHNW15R2xtUnFJU2EzV0pZemlBdGVxZk9FSlNkSGpvVURGVXNvVkdNSEpwRFJjcmVEU19VMFlKSTJJdFhFU0Q3TXE2endyUGFMZVZ2U0ZfUnRITkJsNXUzcjdFQ1U?oc=5)
-
-2026-11-05 <span class="news-drug-tag">Tirzepatide</span>
-
-<span class="news-basis">Link: “tirzepatide” → the news mentions this drug</span>
-
-Source: [OMCeO Milano](https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3JTU2hUZDlycGJRRXFGOXJqemI0VTdoOUJSeGthcFBBLVk5a2J3TnlvYkhlT29wVTBuLXpmdGYydjBHNW15R2xtUnFJU2EzV0pZemlBdGVxZk9FSlNkSGpvVURGVXNvVkdNSEpwRFJjcmVEU19VMFlKSTJJdFhFU0Q3TXE2endyUGFMZVZ2U0ZfUnRITkJsNXUzcjdFQ1U?oc=5)
 
 ---
 

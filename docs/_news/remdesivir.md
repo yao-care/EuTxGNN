@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Remdesivir. 6 predicted indications."
 permalink: /news/remdesivir/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Remdesivir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Remdesivir?">
-<strong>Remdesivir</strong> currently has <strong>34 news articles</strong>, with 6 predicted indications.
+<strong>Remdesivir</strong> currently has <strong>38 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Remdesivir with the latest h
 <p><a href="{{ '/drugs/remdesivir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (38)
+
+### [HIV/AIDS droht in Deutschland ein Return](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUVFtSG1XUVZBXzY1SlVXdGItelprc3N1UjJqMGphUFRHZUo1b2dVVDN5LUdTeFJtdGxIVDdQU01vekZsdTBTVmpOUjNPMFdid1NyejlJZzFIZmtCTHRoU1YxRlhVc2tncmN0eGpLdmxvUFk2TlRxM1BpeUtZRGhvUVRLb3NDcVpCMk9n?oc=5)
+
+2026-12-06 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Journalmed.de](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUVFtSG1XUVZBXzY1SlVXdGItelprc3N1UjJqMGphUFRHZUo1b2dVVDN5LUdTeFJtdGxIVDdQU01vekZsdTBTVmpOUjNPMFdid1NyejlJZzFIZmtCTHRoU1YxRlhVc2tncmN0eGpLdmxvUFk2TlRxM1BpeUtZRGhvUVRLb3NDcVpCMk9n?oc=5)
+
+---
 
 ### [Why Burnham preferred pandering to trans activists than talking about Aids on World Aids Day – Susan Dalgety - The Scotsman](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYUZDM1lMS0R4M3hJUDkxU2p1UFNQajV1eUZXTHR2aGJvcXBtTGNVX3pSS3JUSHBmNmgtN21yamtob0NYX21GQTFUU0piYW9uTG1sQ3VJV1FyQ28wbTZCOWZ6T3B5bGg4VWQycUR6U2k4aGFsWlU0dnZZNTllNldmVkhUaWZFRFRxdmZuX004aHNYUGRxbHljT2p1RjhkaVdYVFcwajZPM0tzZG1jQjl1bEpmaVFheEtyY0RseWZQY3Q0UzlTeUdNNHNvR19PRkV4QkJlQm5NejZISXFaZkR3WEthSQ?oc=5)
 
@@ -147,6 +157,16 @@ Source: [The Argus](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTlZXb2l
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [World Health Organization (WHO)](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMjdrUVg4WnF2RDM1enVYZVBsYm9vR1FyTXJLQ3gxdFNwRDItUFNBVjJNNTBGN29IYzlSRkRKR3dtcWw5cWdvMzhVYm92VEVVaVlLNm5ZODVIQ1Vfbm5iMVNQVk9LcGVJYnMtRWF6NjhSd1gza3VrX2pfX21XcXVSeXI2NUY3dERvYjZFaWQ4NmhRRmlGZFE?oc=5)
+
+---
+
+### [Eine Nachricht, die niemand senden will: Studenten lösen unangenehmes Problem per App](https://news.google.com/rss/articles/CBMizAFBVV95cUxQWVRfbjZSZ2ZZbzdSWmQ4SjJQOTdxTkN1S0FfU0VYaDdta1VwNFVxX2hhMWkwYXZmd0w5RGZnRWJNNXVvdXhYaHhjeV8xV0xpNlVOTkd5cDNrZ1ZSSmplRE5DLXdubURzaDVRSDJkVEgwaTlodkVUVU9tM1dvUF9VUW93QjdPVHozeUJJUEZiSDVXd3lnR3FxdlY4Y29mZG9PazhocnRuYzV3M2oyb1pUdjd0SHVvVWVuLXhmRS1LSGdhZTZkZVVCc2lBVUs?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Watson.de](https://news.google.com/rss/articles/CBMizAFBVV95cUxQWVRfbjZSZ2ZZbzdSWmQ4SjJQOTdxTkN1S0FfU0VYaDdta1VwNFVxX2hhMWkwYXZmd0w5RGZnRWJNNXVvdXhYaHhjeV8xV0xpNlVOTkd5cDNrZ1ZSSmplRE5DLXdubURzaDVRSDJkVEgwaTlodkVUVU9tM1dvUF9VUW93QjdPVHozeUJJUEZiSDVXd3lnR3FxdlY4Y29mZG9PazhocnRuYzV3M2oyb1pUdjd0SHVvVWVuLXhmRS1LSGdhZTZkZVVCc2lBVUs?oc=5)
 
 ---
 
@@ -260,6 +280,16 @@ Source: [rbb24.de](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRWVMUW9C
 
 ---
 
+### [Erstes Lenacapavir-Generikum zugelassen - BUKO Pharma](https://news.google.com/rss/articles/CBMib0FVX3lxTFBIZnVKaldwMWtSWWxrUGhoMUxQYVdRQ0tXT1pHSkk1NHVuRENwZ1dxTEJKbEl3YlQtZzJ1aHQ3N3VxMkZhNTdVWkcyR0lfWE1GaVU3ZVdfdWdDTEhHYXc3dTY5Y2dpNEtlQjBCencyNA?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [BUKO Pharma-Kampagne](https://news.google.com/rss/articles/CBMib0FVX3lxTFBIZnVKaldwMWtSWWxrUGhoMUxQYVdRQ0tXT1pHSkk1NHVuRENwZ1dxTEJKbEl3YlQtZzJ1aHQ3N3VxMkZhNTdVWkcyR0lfWE1GaVU3ZVdfdWdDTEhHYXc3dTY5Y2dpNEtlQjBCencyNA?oc=5)
+
+---
+
 ### [Welt-Aids-Tag – Fernziel HIV-Heilung](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2ZIVHYxRlQyNUFMT2I3cGpjelRKZFlsem9OQmQtRFY5T2x5RzJvd01uZEtnbnU1Sk5hV0tqNGp4WElObF9YeHRyVzBMd3JsUWdfbHIyNjJ1aDZsNVFUdGtsVU1aNkVlSFJiV09mckxYWFhfakdacVZ5SXZ5bGVJVG9TQ2wtTDN4?oc=5)
 
 2026-12-01 <span class="news-indication-tag">AIDS</span>
@@ -357,6 +387,16 @@ Source: [WEB.DE](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmstMExkeD
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [ka-news](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNDdLRTFfQlNMcWFKMXFGSXlydTQ0S0xpRUhjQlU1S085Z3pkRzBMZlZ4bEJwWEhrUW5aQzZtNkliSHpXWkRiT2ZxbVY1U2VPR3lObjdEbjVTUXI1R214QTE4U3RfNXJMZk12OEFaTDJjekhJWUhIQkVkdzBXTGU0VldUMkt4TWVLdmZHci15TDROWlBPa1VLdjk5YWYyU3d0RHdVNmNic0VTWURRZ1RveXhTaGd5UHo2ck9ldndsU1UwbzhCLW4yM1hXQlkyaXVRMEp2RHhzM2l3UG5JOFE?oc=5)
+
+---
+
+### [Welt-Aids-Tag 2026: Arbeiten mit HIV - ver.di - Vereinte Dienstleistungsgewerkschaft](https://news.google.com/rss/articles/CBMic0FVX3lxTE5kYkxrSDBYMENqYlNkbE9wa2wyLUU5ZG16V3RwYjFCbjNFVUFSNzI0Q1kwRXhCUlhFT20yYVdNVDByNE1iWGpIamdpUnNUd1N5eFZ5UW51SXdNek9INTlyQ0k2Uk8yS2o2WURSalU2RXduZG8?oc=5)
+
+2026-11-30 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [ver.di - Vereinte Dienstleistungsgewerkschaft](https://news.google.com/rss/articles/CBMic0FVX3lxTE5kYkxrSDBYMENqYlNkbE9wa2wyLUU5ZG16V3RwYjFCbjNFVUFSNzI0Q1kwRXhCUlhFT20yYVdNVDByNE1iWGpIamdpUnNUd1N5eFZ5UW51SXdNek9INTlyQ0k2Uk8yS2o2WURSalU2RXduZG8?oc=5)
 
 ---
 

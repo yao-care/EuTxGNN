@@ -3,9 +3,9 @@ layout: default
 title: "meningitis (infectious meningitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about meningitis (infectious meningitis). 8 articles, 1 related drugs."
+description: "Health news about meningitis (infectious meningitis). 9 articles, 1 related drugs."
 permalink: /news/infectious-meningitis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # meningitis (infectious meningitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about meningitis (infectious meningitis)?">
-<strong>meningitis (infectious meningitis)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
+<strong>meningitis (infectious meningitis)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “meningitis” and list
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [Hunderte von Menschen müssen vorbeugend Antibiotika einnehmen, um einer Meningokokken-Erkrankung vorzubeugen, was Besorgnis über das Infektionsrisiko auslöst.](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVXNrS3FtcU1IQm9QTzRvX3dmeDMza2NPRnBCVEVyajdQTXkwemZMd3pNcmVQSUwyaHVsaDNWWHNROWxWaWV0Sl9GOXVqdTdFZWQ0NEltSHN5aTJBZlBPa1RiZVZZQ2F4TEVaZ3c4QlFVTHlHLTQxNXJld3IwUWR1NnlBZXg3b3NxWDQ1X2RCaTBfRWtjZGwyR1UyUFhFM0dOUG1jajRTR1dCUG01TlB1Tnpnamg?oc=5)
 
@@ -93,6 +93,14 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KMEcybFdrQ0o4e
 2026-12-01
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyUTdhTkhlaTYyZDhmUFVyR1FtMk93VDU3ME9vclFKMTJQc0Y5SFR1S2U4dHlyS1FIZms2TlZsblpTcm5IQzlqMlI4RU1ma3llNHc4UGVSTVpuaUE?oc=5)
+
+---
+
+### [Cluster of meningitis cases in south-east London](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BQXBBbGxGU2cwb002eXBSTkpDNFdUeVc2aHBqX2lUZTlkbGZxcEFQWndTeG1pX2NrNHNmenFrSGM3UVBYTmNhNE00RXc1LThrSTBKbDNxZXo3eFNFY0E?oc=5)
+
+2026-12-01
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BQXBBbGxGU2cwb002eXBSTkpDNFdUeVc2aHBqX2lUZTlkbGZxcEFQWndTeG1pX2NrNHNmenFrSGM3UVBYTmNhNE00RXc1LThrSTBKbDNxZXo3eFNFY0E?oc=5)
 
 ---
 

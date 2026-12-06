@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Inotersen. 10 predicted indications."
 permalink: /news/inotersen/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Inotersen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Inotersen?">
-<strong>Inotersen</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Inotersen</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Inotersen with the latest he
 <p><a href="{{ '/drugs/inotersen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [Hunderte von Menschen müssen vorbeugend Antibiotika einnehmen, um einer Meningokokken-Erkrankung vorzubeugen, was Besorgnis über das Infektionsrisiko auslöst.](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVXNrS3FtcU1IQm9QTzRvX3dmeDMza2NPRnBCVEVyajdQTXkwemZMd3pNcmVQSUwyaHVsaDNWWHNROWxWaWV0Sl9GOXVqdTdFZWQ0NEltSHN5aTJBZlBPa1RiZVZZQ2F4TEVaZ3c4QlFVTHlHLTQxNXJld3IwUWR1NnlBZXg3b3NxWDQ1X2RCaTBfRWtjZGwyR1UyUFhFM0dOUG1jajRTR1dCUG01TlB1Tnpnamg?oc=5)
 
@@ -121,6 +121,16 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KMEcybFdrQ0o4e
 <span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyUTdhTkhlaTYyZDhmUFVyR1FtMk93VDU3ME9vclFKMTJQc0Y5SFR1S2U4dHlyS1FIZms2TlZsblpTcm5IQzlqMlI4RU1ma3llNHc4UGVSTVpuaUE?oc=5)
+
+---
+
+### [Cluster of meningitis cases in south-east London](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BQXBBbGxGU2cwb002eXBSTkpDNFdUeVc2aHBqX2lUZTlkbGZxcEFQWndTeG1pX2NrNHNmenFrSGM3UVBYTmNhNE00RXc1LThrSTBKbDNxZXo3eFNFY0E?oc=5)
+
+2026-12-01 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BQXBBbGxGU2cwb002eXBSTkpDNFdUeVc2aHBqX2lUZTlkbGZxcEFQWndTeG1pX2NrNHNmenFrSGM3UVBYTmNhNE00RXc1LThrSTBKbDNxZXo3eFNFY0E?oc=5)
 
 ---
 
