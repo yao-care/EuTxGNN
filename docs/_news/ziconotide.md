@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Ziconotide?">
-<strong>Ziconotide</strong> currently has <strong>20 news articles</strong>, with 9 predicted indications.
+<strong>Ziconotide</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,31 @@ This page combines the AI-predicted indications for Ziconotide with the latest h
 <p><a href="{{ '/drugs/ziconotide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [This is Holly Vivian. She spent five years being dismissed by doctors who laughed in her face and called her a time-waster before she was diagnosed with stage 4 brain cancer. 😢
+
+Holly first went to see a doctor in her early 30s with severe migraines and visual disturbances.
+
+But despite her persistence over the next five years, medics told her there was nothing to worry about as she suffered head pain, sudden weight loss, and insomnia.
+
+When the mum-of-two fell pregnant in 2020, she began vomiting uncontrollably and losing her patience, only for doctors to blame her pregnancy.
+
+"I was feeling faint, and sick, and every time I was just brushed off," Holly said.
+
+"I was told I was a time waster. They even laughed in my face. I didn't have 'baby brain.' I actually had brain cancer."
+
+During labour, Holly said it felt like her head was going to explode from the pressure.
+
+Then over Christmas 2020, her brother, who is a consultant in anaesthetics and neuroanaesthesia, noticed her text messa](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOU2RxOXZJSnhCZ2RjajJnTHkzb1ByQVV2cmxJQy0tbF9weUhHLXhQZXZCbl9kdTBwVFlsaFMxUTA0RTY3Y1BGRl9yYzhWQk42Z3hJc3VkTjRSNG1DY012OUdUSk5zYlprY1hFR3FIN0ZCc3R0YUlqQWJKQVdsajhhQ3VsZjZOWldWZXJpNndmQ3JLY18tUTAzZFF5QkVPRVJOTzVkMGVWamF6V2xjMkF1d1JwcW4wYUNCVWZ2LXhqaDVHMk9uRlAyeldfYWY2ZHVyc0Y5U0JpMk1ycUk3MXZKeg?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L4)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOU2RxOXZJSnhCZ2RjajJnTHkzb1ByQVV2cmxJQy0tbF9weUhHLXhQZXZCbl9kdTBwVFlsaFMxUTA0RTY3Y1BGRl9yYzhWQk42Z3hJc3VkTjRSNG1DY012OUdUSk5zYlprY1hFR3FIN0ZCc3R0YUlqQWJKQVdsajhhQ3VsZjZOWldWZXJpNndmQ3JLY18tUTAzZFF5QkVPRVJOTzVkMGVWamF6V2xjMkF1d1JwcW4wYUNCVWZ2LXhqaDVHMk9uRlAyeldfYWY2ZHVyc0Y5U0JpMk1ycUk3MXZKeg?oc=5)
+
+---
 
 ### [Why cold weather makes joint pain, muscle aches and migraines feel worse - India Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFNtUzlqS1RpZ3JlQlBoZnhVVnlJZEEzWnN3eUVjMGZRZE1fNTk4VnZfWVRtcU9TVnd4S2d4dkR5eDQwTXhEbHYzSlRIUzZlUUNvSzI2ekQtWkw4MmRMR2ZvV2xCV3UwOUVNVHV5cGZIWnlpSWZ6eThEdTdxMGVTeXR3WG8yTUxYUDNZaXRWYVZnWmlFbnlGSVRWWjc3NzNnSXRSQW9vXzJIRldJYnhZN05ieFpEbjNrZmVIRnphaHpDQVFNRXluUtIBzgFBVV95cUxQbGZXSl9FS0dHLXF6YTVScF9RTWEySDFMRUt5Rnd5RG02MXp6ZTFYTGNDNW1oT1Z2S0dFc0NTc3pKb3Zibl91ZGZ2V2xIQmZiR3NBRDdIWjVRNEk1TnRKSENhUmNlVFVqbktnUjNRSE93ZDFOV0phT1FWWjRrdk0wb1JQNUY5REZDSW1XTHI2ekZORDVBR2dkNWIxLTJPN3diNzR6dlpjdlgwY195UHBDRDVhWFBDME05dllXVHU5ZjVYeFdGeFM0RlRvb1lUQQ?oc=5)
 
@@ -60,6 +84,16 @@ Source: [India Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFNtU
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxPelozQUxFVnh5NHVFYzZINElla1d4NEo2S0dkSExQNWhHOWxNSExMVVhtNUZCUGNxelFIRTdJcG1wRWNxdjMteHJUMkpETk93NmdmNUoyS0cxYXBDWldzTDVFcDU2RXNaeVZMOFdCN2I4NnVxVnB4amZkTDhld2hHb2g0VFNqOG5fMW11WTNOQ2hub2ZBVDlXdU1OMVE?oc=5)
+
+---
+
+### [Biological sex and hormones shape the obesity paradox in cancer immunotherapy](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQXZZYzVJeHVtMHVvazY4QXNoZ2RmUGMzSlgtZ0FhdGFQZ2hFdjA2V19LWHp4M2psVlJGN0w4UG9FS0NLNkx1bHZMckU1OG14djJITjBkdGRvM1JIUVNlMEc3dmhXeVRza1VrZHEwODhTWFNrMzlacTBwb04zZ0VIa0hnN3VvSFhoTm5Db0hhanlmSGNiQm9TRVlEcXZoZF9iLUo5d0g2Vjlha0s2OHU4MEpmbDF5dzY2TVZUMnVsR25jdlU?oc=5)
+
+2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQXZZYzVJeHVtMHVvazY4QXNoZ2RmUGMzSlgtZ0FhdGFQZ2hFdjA2V19LWHp4M2psVlJGN0w4UG9FS0NLNkx1bHZMckU1OG14djJITjBkdGRvM1JIUVNlMEc3dmhXeVRza1VrZHEwODhTWFNrMzlacTBwb04zZ0VIa0hnN3VvSFhoTm5Db0hhanlmSGNiQm9TRVlEcXZoZF9iLUo5d0g2Vjlha0s2OHU4MEpmbDF5dzY2TVZUMnVsR25jdlU?oc=5)
 
 ---
 
@@ -230,16 +264,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdnFO
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMirgFBVV95cUxOTnA2M2UyWHdtX1ctZHp6Z3AwWkRnUnNobXc1ZDRsaTZLRzdGTjhZQVNocUplTzZMMVF0d25UUV9UU0N4Y21aaFFzOWxKclZsX2p2ZUI3T09ndFFrcVcwSTBveS1MY3VYRGN4cHpuTVduT1k1WVJMZTV2SDdmeTR2YmxGbFZPZG1uMUN0N00zbzlONkxWYUM4cktwR0hQMkxDeUxHX2JaVjlRcXU5NVE?oc=5)
-
----
-
-### [Can your love for sweets affect your long-term health? Understanding the sugar–obesity–cancer connection - The Times of India](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTUluakhEejhGd2gxNVB3V0pWel9iY3hGSlBlY2xwaXFRNWhvNUd2RzBheGNTcnpjaW1oazFKa2MxZXFnSjNkM0lDLXFUVThFUEY2cXI2VUV5MnBTZ1EtZU1mb1FueG1BU282NHQxT2I2eTlBNmNWVlJ0QU41YUVRemphMml1MDNmYTJObWxjbWZld09nOXhyRWp3S0gtRGJ2Wm51MzVyUi1UczU2N0x2MWNRa3pYSnBZSjRLNjZmODRuWEpMMUxDQTRBUGh0SjRKY3NKWDNPY2lFOExyYXBaOGJTQUZUNFBxZS1CVnpRSnktVl9nMEFvUGh5N0FXZ9IBhgJBVV95cUxQa1hkT1hHVGtodmQ0STBPRnlGalNoNkdwTEdZVjl5WmpSMmJ4ZVhpT3Rxa1E3RktkYzdpZGRTaE5SVkNvZ0Z0b2tndE1CQ3dkSG05M01YV0QxM1FzZ2dSaGZkc3E4NWtoYXlJaGFpZjBpcXhlejZRMnVxX2prSm40MHI4REpZMTdsZTRIZHk5ajJ6TU9zbWdkRG9xZ2VBZVc2N3VncXhtNWNwV3ZDTnRNMHdTV2VnZ0pnOVFKSGxma21NSGFVMXJ4S3hkYmpCYkVCYUhVNThUV2xRelJhSmJRNlV1SUVfejN3TDRJb082bUR0OFVrWGNwbVJTV0VsRUx5M3FFbnJB?oc=5)
-
-2026-11-06 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTUluakhEejhGd2gxNVB3V0pWel9iY3hGSlBlY2xwaXFRNWhvNUd2RzBheGNTcnpjaW1oazFKa2MxZXFnSjNkM0lDLXFUVThFUEY2cXI2VUV5MnBTZ1EtZU1mb1FueG1BU282NHQxT2I2eTlBNmNWVlJ0QU41YUVRemphMml1MDNmYTJObWxjbWZld09nOXhyRWp3S0gtRGJ2Wm51MzVyUi1UczU2N0x2MWNRa3pYSnBZSjRLNjZmODRuWEpMMUxDQTRBUGh0SjRKY3NKWDNPY2lFOExyYXBaOGJTQUZUNFBxZS1CVnpRSnktVl9nMEFvUGh5N0FXZ9IBhgJBVV95cUxQa1hkT1hHVGtodmQ0STBPRnlGalNoNkdwTEdZVjl5WmpSMmJ4ZVhpT3Rxa1E3RktkYzdpZGRTaE5SVkNvZ0Z0b2tndE1CQ3dkSG05M01YV0QxM1FzZ2dSaGZkc3E4NWtoYXlJaGFpZjBpcXhlejZRMnVxX2prSm40MHI4REpZMTdsZTRIZHk5ajJ6TU9zbWdkRG9xZ2VBZVc2N3VncXhtNWNwV3ZDTnRNMHdTV2VnZ0pnOVFKSGxma21NSGFVMXJ4S3hkYmpCYkVCYUhVNThUV2xRelJhSmJRNlV1SUVfejN3TDRJb082bUR0OFVrWGNwbVJTV0VsRUx5M3FFbnJB?oc=5)
 
 ---
 

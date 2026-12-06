@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Esketamine. 2 predicted indications."
 permalink: /news/esketamine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Esketamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Esketamine?">
-<strong>Esketamine</strong> currently has <strong>39 news articles</strong>, with 2 predicted indications.
+<strong>Esketamine</strong> currently has <strong>37 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Esketamine with the latest h
 <p><a href="{{ '/drugs/esketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (37)
 
 ### [Identifican 56 genes asociados con la depresión adolescente y revelan su vínculo con la pubertad - Gizmodo en Español](https://news.google.com/rss/articles/CBMiygFBVV95cUxOem1jdjJOYzdvS2luT0J2aE5SUmh6ZUM0WjZHTVVVMXBINzFDTml1N2JuRDdqbVJCRnVhY1I1enNfWHlhM29XbDF3ZUxCVGFOZFdaVUQ2ckd4SjByanQ2cTVCWHFFRHZjaVcxZlRnTXkxVHg0ZXh3RlNISzhSNjNaMEsxelhlTHpjVk1rZ1pXeTJ3cWR6WEVuazM3UG93cnZaSEZDRGphN3BaVlNlZ29IYmxOVDl5VFRHUklVYlFIdHo3LTk1UkNiTF93?oc=5)
 
@@ -63,6 +63,16 @@ Source: [RaiNews](https://news.google.com/rss/articles/CBMihgJBVV95cUxOdmc3UmxqZ
 <span class="news-basis">Link: “depresión” → original (approved) indication</span>
 
 Source: [PMFarma](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaXJrTTZJdTBkdkhQLWZSVm1qbWtvUGdRV0kzdzE3V19yRWdwcXFhQl9DWE9HRmtHeC1wYXpwS05qR2Job01oLThMMmVmZ1RhMExHQ2ZBSFQwNjQ3Y1Juck5STFI3SWZSclduNzh1emJQX180ZWd5b0FFNHVfbkJnUG5EVmtZcV91T20teDhBZVQzVHZaY3BxWnRCeWhVZmRuVk9ZQVBmOEN2UVJlZzRpaDlMTGMxdmFRZFlHLTFITm94cEwzWWU0Zi1yVjYzVmRqZ1ZFSVZlemF5UmNfMFlF?oc=5)
+
+---
+
+### [La IA 'marca España' que revoluciona el hallazgo de fármacos: "Encontramos candidatos contra la depresión en dos meses" - Redacción Médica](https://news.google.com/rss/articles/CBMijAJBVV95cUxNOTB0M2VEckNSM2M1eWYwZXNfRkd0aWhkN2hVVkpXYjhtdi1JakdyQWFlaHNHdjNZVk9BNjhxSXBUUDdON3ZoQ2wtV19aM0tDc1NRRUZWek9rV3NLanc0emVSa2RaclZEYnFXbEFkY3c5Nml2WUZNWGxNTWdPaGFlYXZKVWZXbU0tbmgzdjNMdlJaZXh0LVRmcHFnVjE1Z1ZjV0phVE5mb2FxeVJWM1VJY0t1S0pXaE9zaVZmM1BpZjRTVFhyclpQZnlMM3ZlSDkwZnh1Q0JVcmlkMnYtWHR5SFMwcmtZdFQyZEsyR21uY2xpMGs5M2plTnJkS1E5YktQX0Y4TEhfeWNmM3Fq0gGSAkFVX3lxTE1ScDBYWFlmOE9lbHZ2UWNmOWdjcTRQMDRnSi1hZEhRTk9SVWpTSzJVX0dfTUQtX0poSzFNaUx0d0RTZjZFdHRwOHVHelNXcDliNG5VZmxqSURrM2NnbnFnU09uMzhodTdtNzlXZW52WjR5eG9SSktNUmk0Y2NyNzVBT2s1U0ZfdVJuTU44dmZGZ2VSWkJoRDF6bXZjSDFzTlJSODlleDFuLVE5UnZfUHdfdEQ1Tk9NYW1PdHhvbmI4QjhwTlZkdktnQ2xLQ1NWR3BRLTRzVFE3S2NaNVltdl9ZbEo3c3RnN2QxLUxMaHFuX21pbEk0MUJGMHNRaU45OUdqLTVseUczdEdvQnp6cW1hU3c?oc=5)
+
+2026-12-02 <span class="news-indication-tag">depresión</span>
+
+<span class="news-basis">Link: “depresión” → original (approved) indication</span>
+
+Source: [Redacción Médica](https://news.google.com/rss/articles/CBMijAJBVV95cUxNOTB0M2VEckNSM2M1eWYwZXNfRkd0aWhkN2hVVkpXYjhtdi1JakdyQWFlaHNHdjNZVk9BNjhxSXBUUDdON3ZoQ2wtV19aM0tDc1NRRUZWek9rV3NLanc0emVSa2RaclZEYnFXbEFkY3c5Nml2WUZNWGxNTWdPaGFlYXZKVWZXbU0tbmgzdjNMdlJaZXh0LVRmcHFnVjE1Z1ZjV0phVE5mb2FxeVJWM1VJY0t1S0pXaE9zaVZmM1BpZjRTVFhyclpQZnlMM3ZlSDkwZnh1Q0JVcmlkMnYtWHR5SFMwcmtZdFQyZEsyR21uY2xpMGs5M2plTnJkS1E5YktQX0Y4TEhfeWNmM3Fq0gGSAkFVX3lxTE1ScDBYWFlmOE9lbHZ2UWNmOWdjcTRQMDRnSi1hZEhRTk9SVWpTSzJVX0dfTUQtX0poSzFNaUx0d0RTZjZFdHRwOHVHelNXcDliNG5VZmxqSURrM2NnbnFnU09uMzhodTdtNzlXZW52WjR5eG9SSktNUmk0Y2NyNzVBT2s1U0ZfdVJuTU44dmZGZ2VSWkJoRDF6bXZjSDFzTlJSODlleDFuLVE5UnZfUHdfdEQ1Tk9NYW1PdHhvbmI4QjhwTlZkdktnQ2xLQ1NWR3BRLTRzVFE3S2NaNVltdl9ZbEo3c3RnN2QxLUxMaHFuX21pbEk0MUJGMHNRaU45OUdqLTVseUczdEdvQnp6cW1hU3c?oc=5)
 
 ---
 
@@ -393,36 +403,6 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMimgFBVV95cUxPczFH
 <span class="news-basis">Link: “depresión” → original (approved) indication</span>
 
 Source: [Infobae](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOWXlidkRGUDM4eXUzRV9xR3BYLTVfdHU3QVI3Z3RkbWwyVWQwOGI5Q3pKT1pZZnF6bTZ5NFVySXM3Uk52VC03RjJwN3FKWFNfZVN2RlF2Y2I5SGpFY3NRajZXZkQzZUYyQl9SMFZOZ3F1TXh6OGJwUEVTTEQ2dW1MUjQzVW1KWGJkczhFYkI1djhTdXVnS0dfelpxVVdZc0xLc2wyOW9jN2tLbXpTUnFvelZ0ZGx6MExCRFRZZ2M2akF3OWllVERvWVk3X0RJM2ZpSU5RN0NINmV5bTcxRkE2Y3dXcm1HVXFpM2NnOXB0M3NFN01NM05PU1NWYjZYOGRlc0gzcHhJaXbSAaMCQVVfeXFMTWhiSUduMGRwWXQxT1A1RlNoc09EZ3JaRjdBdjkyTEY0TTZFUVdRR2RQTDRPSXloLTNoVjJPV1BZT1ZRUV92VndLc3BUMkt2NWo3Szk3R0pOZHhXVlJqdnRCS2NYNkdrUUljS3FFSmpRV0V1WVBWU3NQazRuRnZzRDlpbHNLTEtKZlNTV0NHd2JmT2t6ZUx1QUhJSlNWdTZGV3ZkWVFXc3BmbG9hUXR5VkFKTkItY29tRzJ0UEtBVTdVMG40eGtwVVd5NXRSSUVoTkZSTUxxMXFtSDNiODE1Y0k4THRhaTE0Q2NmUGlScTZfM3J6c3BpTldnYVJDUGpIVHE1SWExM3dkam1UUWlBTjJrQmFseFdzNS1rWkhtVzFsczI0?oc=5)
-
----
-
-### ['The veil of shame around postnatal depression needs to go'](https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xakNMb1RyUTRnNGg2Sld3TC05NGcwc2tFcERITVF2YWo1czR0ZDY4TDZuWWU5eDFtQVltY0hYS3ZFeFFBZ2gxS3BmU3lhM3NCNEtSNm1JQkRST2FHYkE?oc=5)
-
-2026-11-06 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xakNMb1RyUTRnNGg2Sld3TC05NGcwc2tFcERITVF2YWo1czR0ZDY4TDZuWWU5eDFtQVltY0hYS3ZFeFFBZ2gxS3BmU3lhM3NCNEtSNm1JQkRST2FHYkE?oc=5)
-
----
-
-### [UCLA researchers may be able to treat depression by stimulating the brain itself - Daily Bruin](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaFJRaEl0dXM1emNUaEE5eUF5bVlIUk8taDRfYmF3UW1kYjZOcmlKcHV1cnE5S2ZacXBRenlJNzlMQWdsQzFDUXI3RXZ4anVDbHBnTW9kTDB4VDlCNk5ULTBqcUZKSzV2RW5VeFdBQnJIVFYyOHZDTWVuZzk4ckc5dGhCM2dySnhmMjl5YklvRFoyN3pYdHJhZWJybktMc2Rka250Qlk0LUJZaEFuMVk5clV5WVY?oc=5)
-
-2026-11-06 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Daily Bruin](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaFJRaEl0dXM1emNUaEE5eUF5bVlIUk8taDRfYmF3UW1kYjZOcmlKcHV1cnE5S2ZacXBRenlJNzlMQWdsQzFDUXI3RXZ4anVDbHBnTW9kTDB4VDlCNk5ULTBqcUZKSzV2RW5VeFdBQnJIVFYyOHZDTWVuZzk4ckc5dGhCM2dySnhmMjl5YklvRFoyN3pYdHJhZWJybktMc2Rka250Qlk0LUJZaEFuMVk5clV5WVY?oc=5)
-
----
-
-### [Depressione e orologio biologico: identificato un possibile sottotipo legato ai ritmi circadiani - Corriere della Sera](https://news.google.com/rss/articles/CBMikgJBVV95cUxQTnlJd0h0ZnM1a1hPTjlCeVNGSXhtNlk4WjlrZFZDSkh2QVRQUUlKVDQ5eVA1Z1dCTFhwM3R1UThjdkJvQ0gwMUd1VW03OW5iakIyUU1YMlNDVGNNM3ZrR0ZVUkxEM2pzMFFmWjVhQnd6NXA1ZzFaVVhYZDNlTlZlV1Y3MjkweTIyNTVYeWVNajQ4R201bGVfOGc4MkxJbTdoR0syOGh5T0luZUt0X25pSGFlM3o4RndGNFpIaWU3c0hBd1d3S1Z5RFdkblpDUjJKLVJtUGdJTEFXZGtpUUJaX1FKVVY3Z0hzUWpySjAzUVhmbmkyRThFUkQ2LTdPWk9JWEhmdllRWV9nMlQ2dVltbnFR0gGXAkFVX3lxTE1HTHV4bnMtRy1EbF92bHJtcHlNNWMwMlNDWjJxTG1ncGFITGltNXo1RXhvRU1UdWhoaUVST1pXWWtVQTRmd2JYYXFsRlJKSzdWci1HSW1sT1JrVDU0OFF2WmJGY0llU3hkNERfUW0wbTBxS2diV1ljSWI4d0s1VTI4NmwxVDRkY3FqeXd1RlZYQzlRamlqd09ONUxCUkJQdGhmSy1pSngzUjNmUTFYb1ZEMVNBSjM0N0Fkdm5wYUhuckJ6Ukl5MS0wQmdRcVlVcW4xdFZkYXZRMnlLREhiOWUyZGNXQzNxUng2NU9QUlhNQUR3VkxERFloR2lqVlhUNjJoQjVlQzNUb1VWaVRmRVZUemRmZUNVdw?oc=5)
-
-2026-11-06 <span class="news-indication-tag">depressione</span>
-
-<span class="news-basis">Link: “depressione” → original (approved) indication</span>
-
-Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMikgJBVV95cUxQTnlJd0h0ZnM1a1hPTjlCeVNGSXhtNlk4WjlrZFZDSkh2QVRQUUlKVDQ5eVA1Z1dCTFhwM3R1UThjdkJvQ0gwMUd1VW03OW5iakIyUU1YMlNDVGNNM3ZrR0ZVUkxEM2pzMFFmWjVhQnd6NXA1ZzFaVVhYZDNlTlZlV1Y3MjkweTIyNTVYeWVNajQ4R201bGVfOGc4MkxJbTdoR0syOGh5T0luZUt0X25pSGFlM3o4RndGNFpIaWU3c0hBd1d3S1Z5RFdkblpDUjJKLVJtUGdJTEFXZGtpUUJaX1FKVVY3Z0hzUWpySjAzUVhmbmkyRThFUkQ2LTdPWk9JWEhmdllRWV9nMlQ2dVltbnFR0gGXAkFVX3lxTE1HTHV4bnMtRy1EbF92bHJtcHlNNWMwMlNDWjJxTG1ncGFITGltNXo1RXhvRU1UdWhoaUVST1pXWWtVQTRmd2JYYXFsRlJKSzdWci1HSW1sT1JrVDU0OFF2WmJGY0llU3hkNERfUW0wbTBxS2diV1ljSWI4d0s1VTI4NmwxVDRkY3FqeXd1RlZYQzlRamlqd09ONUxCUkJQdGhmSy1pSngzUjNmUTFYb1ZEMVNBSjM0N0Fkdm5wYUhuckJ6Ukl5MS0wQmdRcVlVcW4xdFZkYXZRMnlLREhiOWUyZGNXQzNxUng2NU9QUlhNQUR3VkxERFloR2lqVlhUNjJoQjVlQzNUb1VWaVRmRVZUemRmZUNVdw?oc=5)
 
 ---
 

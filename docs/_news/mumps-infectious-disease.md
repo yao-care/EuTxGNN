@@ -3,9 +3,9 @@ layout: default
 title: "mumps (mumps infectious disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about mumps (mumps infectious disease). 1 articles, 1 related drugs."
+description: "Health news about mumps (mumps infectious disease). 2 articles, 1 related drugs."
 permalink: /news/mumps-infectious-disease/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # mumps (mumps infectious disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about mumps (mumps infectious disease)?">
-<strong>mumps (mumps infectious disease)</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<strong>mumps (mumps infectious disease)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “mumps” and lists the
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report - Ars Technica](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdmhaTkYtSktQYjJNV3lEa0lFS0FVRXlLblNkTWMwWGZySWVwLW84R1pGcDZHUWF6WG9pQ1BoQUtNbmJmRW5HRk1OM0ZoNGZWaEJqNlE2Tl8tNW84eFByeWFCd0lqaU16cXh2MTgzM3k4N0NRTF9MYW93bUZCWTZ2UXc1OURWR3BKZEFKYWd1My1hQXB3YTVpU2taaXJKRWp1Ml9sY016U3ZsUTJRbGdXcA?oc=5)
+
+2026-12-04
+
+Source: [Ars Technica](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdmhaTkYtSktQYjJNV3lEa0lFS0FVRXlLblNkTWMwWGZySWVwLW84R1pGcDZHUWF6WG9pQ1BoQUtNbmJmRW5HRk1OM0ZoNGZWaEJqNlE2Tl8tNW84eFByeWFCd0lqaU16cXh2MTgzM3k4N0NRTF9MYW93bUZCWTZ2UXc1OURWR3BKZEFKYWd1My1hQXB3YTVpU2taaXJKRWp1Ml9sY016U3ZsUTJRbGdXcA?oc=5)
+
+---
 
 ### [Trump wants to replace measles, mumps, rubella vaccine with single shots. Discussions are now underway.](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZWdNV1MzUXhvaGFubGhxNlNac1lfTDJIRXc2Y2N2YnZSektrSHJkQUpjaUtMRktsMENhZGFLMm1ReEJEanJTOTEwMmotOXBvUW1EaW9qTXJYOG9vVEtpVzE0UFdiTFJtQmxjZlIyRWhoeDFvXzhWMnIwX2V0eVhxTFpUSC1XOUpIUFNVb2w0Njl0OHo2ZTVOZ2RhZHY4OWs0YmpESElaS2o2R2I3S0hlN1RFMFdrdk1PbXpuZFRyQ0hrWkpvUi0wTjhCNmRDN1hqRnRmSllUT3RudmM?oc=5)
 

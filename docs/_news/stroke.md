@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Schlaganfall (stroke) News"
+title: "ictus (stroke) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Schlaganfall (stroke). 50 articles, 1 related drugs."
+description: "Health news about ictus (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
 last_modified_at: 2026-12-06
 ---
 
-# Schlaganfall (stroke) News
+# ictus (stroke) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Schlaganfall (stroke)?">
-<strong>Schlaganfall (stroke)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about ictus (stroke)?">
+<strong>ictus (stroke)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Schlaganfall” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “ictus” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ This page brings together the latest health news about “Schlaganfall” and li
 </div>
 
 ## Related News (50)
+
+### [Un análisis de sangre podría ayudar a predecir un infarto o un ictus hasta 30 años antes, según estudios ci...](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZHhLdkhLUmpzNDEyMVphNjRtdXJtM0VLV2NPZHhiZmRhN1VfWTJhRTJ0YWFtbWdGQWhuYmdGZFdYTWZRei1Jd3pSUW4wZDRsbWJwZUZObW5SaXFnVlk2N3pUUENRdkhvX0dTYjJ0bERLS0ZiSkxxVEI4OHppWGIxYzBhellTaWdoR0hxeHlwdkVNZXFOQ0NhVFdMREtfWkNlbHNhMzVpbk42YjBGbm5PY0NMdEE1SGh0OWtjMG50YVZ2Y1JyMVJKZWtmaElPLUpOLURQajJ30gHbAUFVX3lxTFBwUERUMUlualdmaGczdUtJeVlJM196Ym9seV8zc3VBV05aSUh1Q2o0Q0pWNVdfMTB4Sm1ValhUcnhxdVhuU1F6aVdLLU5pVlFVQmR6WFFuT2g5cXZtSGJqZ0I4ZnM3cVNwN0lBU1BsNzdnbFhSOEhnOHZhbTZYeE9zWGQ3STAtaWNNTWRjbUdjTTdMV1lieHRJX1ZJNW1ON09ycVE0TzJlLUVqOXJjYzVtTTlJbk8yM3dKemlOSTdTeldmWUpNZ2FiS2UtbXNycjd0MzA5Y2NGVkpTOA?oc=5)
+
+2026-12-06
+
+Source: [OkDiario](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZHhLdkhLUmpzNDEyMVphNjRtdXJtM0VLV2NPZHhiZmRhN1VfWTJhRTJ0YWFtbWdGQWhuYmdGZFdYTWZRei1Jd3pSUW4wZDRsbWJwZUZObW5SaXFnVlk2N3pUUENRdkhvX0dTYjJ0bERLS0ZiSkxxVEI4OHppWGIxYzBhellTaWdoR0hxeHlwdkVNZXFOQ0NhVFdMREtfWkNlbHNhMzVpbk42YjBGbm5PY0NMdEE1SGh0OWtjMG50YVZ2Y1JyMVJKZWtmaElPLUpOLURQajJ30gHbAUFVX3lxTFBwUERUMUlualdmaGczdUtJeVlJM196Ym9seV8zc3VBV05aSUh1Q2o0Q0pWNVdfMTB4Sm1ValhUcnhxdVhuU1F6aVdLLU5pVlFVQmR6WFFuT2g5cXZtSGJqZ0I4ZnM3cVNwN0lBU1BsNzdnbFhSOEhnOHZhbTZYeE9zWGQ3STAtaWNNTWRjbUdjTTdMV1lieHRJX1ZJNW1ON09ycVE0TzJlLUVqOXJjYzVtTTlJbk8yM3dKemlOSTdTeldmWUpNZ2FiS2UtbXNycjd0MzA5Y2NGVkpTOA?oc=5)
+
+---
 
 ### [Können bestimmte Vitamine vor einem Schlaganfall schützen? - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTmdadnZwX3lOZkVQOFRScEh2UUZ1S1J3QVlFa3dZZmU5emFnVFQ0aUZZOTA0Ykdra0FYRVIwenlCcGRxaHc4RWpxUFpCc3JnMzFKUDZhU0l2MV9JLVMtUkx4LUFlcmdaeEhCWkcxWElyTDZFbEY5TDVDOUhYYnR1VmdZRWF6M19oMVVMN0N4cENrVDZUWEF1WUsweHJLNWJIaTJLZTQyWWRSZHYxc3ZGZnlOUndnVUZVQklwaw?oc=5)
 
@@ -208,6 +216,14 @@ Source: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMivAFBVV9
 
 ---
 
+### [Indianapolis Zoo Chimpanzee Lucy Dies After Stroke](https://news.google.com/rss/articles/CBMipAFBVV95cUxORThHY1JReTRfYmp1dGRyMlRuaXJFenRfbUhHUm50YzdZY3J4cnJ6TUVDRWRxcnpiMmJJRlpLenNVMU9UZENMRkh2VWE2Sk1qVUVDMmlKU2h6WVp3cFppQkZ4cDZqVjl6bnhVWUlCVVNJT0lkSG5mc2NUSHN1Z2xzMlQ5MjBISlRibnZDeEhFd3dETzJiYnVseDEwbUpNVE5oU2RLYg?oc=5)
+
+2026-12-01
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMipAFBVV95cUxORThHY1JReTRfYmp1dGRyMlRuaXJFenRfbUhHUm50YzdZY3J4cnJ6TUVDRWRxcnpiMmJJRlpLenNVMU9UZENMRkh2VWE2Sk1qVUVDMmlKU2h6WVp3cFppQkZ4cDZqVjl6bnhVWUlCVVNJT0lkSG5mc2NUSHN1Z2xzMlQ5MjBISlRibnZDeEhFd3dETzJiYnVseDEwbUpNVE5oU2RLYg?oc=5)
+
+---
+
 ### [A Massage Gun Aimed at a Sore Neck for 2 Hours Preceded a 25-Year-Old's Brainstem Stroke - Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxPRDk4OTFiZ1hWT1gxN2hzbFg4bzE3T21fQTVtQUlWSUJ2OHUxcnVKYTJkemMybnZoaEJmNHc2MzFvX1ZBT29BZ25Jem5saWg0U2FwdzEyVU5RcWVlSm9OYnl6RUpGZjJjNWx0ajJQQXd6emNsQm8tZkNlTVV5ZE1ZZF9B?oc=5)
 
 2026-11-30
@@ -253,14 +269,6 @@ Source: [The Telegraph](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjB
 2026-11-30
 
 Source: [Berliner Zeitung](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUzdleGpVNW9qUG1tNlVKWXRyQlhfSVhwZDV1bEhHTHp0YVJvZUlPaVRVX0doemxrNl9nSFl4SFhiUnNvcmljZXNqUzJLc3lpRVVwV0s2Nmd0NzFreXNrWjQwRFBiNEhYZXZKX0U1M2J4VjFoeV9iOEJqbXV6UmlWUEhaRU9DRXlreHZFLWRPS3RrbHZGRmdqOG0tcHpYWUVEb1NJT1c5V01kZHlKQnFR?oc=5)
-
----
-
-### [Café filtré ou non, la différence pour le cholestérol est bien réelle selon une vaste étude - La Provence](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQXJsMFNRWHJLdk1iNHBiQm1zRjdyOHpGQTlKNURQS2s3U29lTHZUdzdjRzkzSmRWNXZIX3pQUGFqVEI5NFg4ZFB3ZnJnNkNnZjJnckMwbFlhbWd4LU8wT2s4VEJLNXpYMnRQeGYwa21JNFd2THJqcHMzckxKQ2RfTXdCcWhma2VzbDZrMnZaZHBRbkdmcEVoOUk0UENUZ21XNXRtT1k0Y0NCbTZRWGtFOGFDZ1VieFltbVpKNUhKNGhwWFFaUkdETF9UNDhTY0Q3bEthNlVkZ3U4UWtPRXp0ZzlB?oc=5)
-
-2026-11-29
-
-Source: [La Provence](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQXJsMFNRWHJLdk1iNHBiQm1zRjdyOHpGQTlKNURQS2s3U29lTHZUdzdjRzkzSmRWNXZIX3pQUGFqVEI5NFg4ZFB3ZnJnNkNnZjJnckMwbFlhbWd4LU8wT2s4VEJLNXpYMnRQeGYwa21JNFd2THJqcHMzckxKQ2RfTXdCcWhma2VzbDZrMnZaZHBRbkdmcEVoOUk0UENUZ21XNXRtT1k0Y0NCbTZRWGtFOGFDZ1VieFltbVpKNUhKNGhwWFFaUkdETF9UNDhTY0Q3bEthNlVkZ3U4UWtPRXp0ZzlB?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZW5H
 2026-11-24
 
 Source: [Euronews.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxPWGRoVHhBS0pyV3lBaUNRb3lRQTlPUS1ra3d6VlYybVBWR2YwUnhCQ2h3NXlFQ0ZqWERvbGtDMjRSQlJYcmhiQWpKQ1o3QWRFUWtsbk9yclNCQVFhcFc1ZjBuRDVFQjVJLTUxemhVTTJOVHFlZEYtVlNaNkdqRHVfVXFqbkhraUMtNW43eE8tQjZ0SmlxdE9ReG1FUzZTTzRKcmE3QlV2ZGpEWmNLMklEOGNOT2M0eTA?oc=5)
-
----
-
-### [Signs of heart attack and stroke risk can appear years earlier - study](https://news.google.com/rss/articles/CBMisgFBVV95cUxPMTNfNVdGa2xyX1pmc1FoMndDSllubEhpRGpKMzdwU2pXUmV3U2cyUjJzcVljNVNWSjRka1lpM0FEeFN1aE9Ia3JCc0czV2VOLTJ0OFgtMmV2MjllcnB3TXZnenR0cWtKNmpNTHQ5OFZUMjNkcVVGZXlfX01obnMzS01ZMzBEbndpRzdCN0IzUTBZLUN3TEZWRzNkOEhSMXJVc2cybmNHVThmSUk3eWlOMnFR?oc=5)
-
-2026-11-24
-
-Source: [Euronews.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxPMTNfNVdGa2xyX1pmc1FoMndDSllubEhpRGpKMzdwU2pXUmV3U2cyUjJzcVljNVNWSjRka1lpM0FEeFN1aE9Ia3JCc0czV2VOLTJ0OFgtMmV2MjllcnB3TXZnenR0cWtKNmpNTHQ5OFZUMjNkcVVGZXlfX01obnMzS01ZMzBEbndpRzdCN0IzUTBZLUN3TEZWRzNkOEhSMXJVc2cybmNHVThmSUk3eWlOMnFR?oc=5)
 
 ---
 

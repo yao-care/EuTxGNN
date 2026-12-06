@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Trastuzumab?">
-<strong>Trastuzumab</strong> currently has <strong>33 news articles</strong>, with 6 predicted indications.
+<strong>Trastuzumab</strong> currently has <strong>31 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Trastuzumab with the latest 
 <p><a href="{{ '/drugs/trastuzumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (31)
 
 ### [Metastatic breast cancer patients survive years longer after experimental treatment - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0hIbUtpLWVETFVMaEhwalpBTU9VeUlrRHFVNFh4bWFVRnFQQnlZR21OQUtkMWxrS0FiM0lrazdGT3JlVVlDYWg4WWhWQUROeE1XTUtla09xQWVZMWREYnlzOFlaZ3kyX1FnREVxR3hjUGlQNVVIamtWYzU4Zkh6ZS0wSFUtcmE0TjRNQnhn?oc=5)
 
@@ -347,26 +347,6 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wd282c042WC1fS
 <span class="news-basis">Link: “trastuzumab” → the news mentions this drug</span>
 
 Source: [Redacción médica](https://news.google.com/rss/articles/CBMijgJBVV95cUxNZkE2UklZTzdiSktTMnlfU0lCcXRqbV9ZUHVIT0V3VWRHUEhFUk1tOE9vWUtmQ1htQjJSMXhFaW5UQ2w0Rm5GSmRVd1Y4TkZraGRjZlVJLVdQMUVxTHR2aHRWUzVua3Q5UGpiTDBpTS12d2FxN0FTV3MyX3pIQnh1TENXRGNGd24zQkdETGk1d0NZTG1GclBwVF9UdFFqTS1PcW5uYS0yaXktdVdUeTlyT3hDaWM4bzhGWTFZWmJMMlRxY2xsUXYtZ2oyakh6RDlSaFVzenR4eHh3bC1tVHRlb1BNV2VaX2RhZXFnWUdrVnZHSjR3YWY1R3A5SzhsTlpEWDhpSGZTVnFyUDRWaHfSAZMCQVVfeXFMUDNaR052TXgxSG9BdG5Xd3ZMZ3hueHpyUTBjNzQwRUZJazF2T2E1VzRXUk1EeGxpTFdidjEwU05wbV9TTEdsdlNYRFJtR0xqSkZPemlvVHR1RU5jUUxmcmpjZ2l1QzBxM3kzRkNjUE16anRyLTVQQXJTSEtyd0tWdmxyVzNLeWdJRmF4LVU4RjZpZTVpRzV6eHU5bDF1Ykh0X3poeEJRU2JMc2M1elBWR1E4Zi1WYjV6ZEZ5c012dDZFVjRzVnBOb0JrbEdFSnpmc3RWTFV5M3VqazlTYV82SWJ2c0lUaGN5UmJQYmR5REdRRHRta050ZVFiT3NwSHZhZXFwczJ6VFBZbmpSNjNDRm8zUUE?oc=5)
-
----
-
-### [Can your love for sweets affect your long-term health? Understanding the sugar–obesity–cancer connection - The Times of India](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTUluakhEejhGd2gxNVB3V0pWel9iY3hGSlBlY2xwaXFRNWhvNUd2RzBheGNTcnpjaW1oazFKa2MxZXFnSjNkM0lDLXFUVThFUEY2cXI2VUV5MnBTZ1EtZU1mb1FueG1BU282NHQxT2I2eTlBNmNWVlJ0QU41YUVRemphMml1MDNmYTJObWxjbWZld09nOXhyRWp3S0gtRGJ2Wm51MzVyUi1UczU2N0x2MWNRa3pYSnBZSjRLNjZmODRuWEpMMUxDQTRBUGh0SjRKY3NKWDNPY2lFOExyYXBaOGJTQUZUNFBxZS1CVnpRSnktVl9nMEFvUGh5N0FXZ9IBhgJBVV95cUxQa1hkT1hHVGtodmQ0STBPRnlGalNoNkdwTEdZVjl5WmpSMmJ4ZVhpT3Rxa1E3RktkYzdpZGRTaE5SVkNvZ0Z0b2tndE1CQ3dkSG05M01YV0QxM1FzZ2dSaGZkc3E4NWtoYXlJaGFpZjBpcXhlejZRMnVxX2prSm40MHI4REpZMTdsZTRIZHk5ajJ6TU9zbWdkRG9xZ2VBZVc2N3VncXhtNWNwV3ZDTnRNMHdTV2VnZ0pnOVFKSGxma21NSGFVMXJ4S3hkYmpCYkVCYUhVNThUV2xRelJhSmJRNlV1SUVfejN3TDRJb082bUR0OFVrWGNwbVJTV0VsRUx5M3FFbnJB?oc=5)
-
-2026-11-06 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTUluakhEejhGd2gxNVB3V0pWel9iY3hGSlBlY2xwaXFRNWhvNUd2RzBheGNTcnpjaW1oazFKa2MxZXFnSjNkM0lDLXFUVThFUEY2cXI2VUV5MnBTZ1EtZU1mb1FueG1BU282NHQxT2I2eTlBNmNWVlJ0QU41YUVRemphMml1MDNmYTJObWxjbWZld09nOXhyRWp3S0gtRGJ2Wm51MzVyUi1UczU2N0x2MWNRa3pYSnBZSjRLNjZmODRuWEpMMUxDQTRBUGh0SjRKY3NKWDNPY2lFOExyYXBaOGJTQUZUNFBxZS1CVnpRSnktVl9nMEFvUGh5N0FXZ9IBhgJBVV95cUxQa1hkT1hHVGtodmQ0STBPRnlGalNoNkdwTEdZVjl5WmpSMmJ4ZVhpT3Rxa1E3RktkYzdpZGRTaE5SVkNvZ0Z0b2tndE1CQ3dkSG05M01YV0QxM1FzZ2dSaGZkc3E4NWtoYXlJaGFpZjBpcXhlejZRMnVxX2prSm40MHI4REpZMTdsZTRIZHk5ajJ6TU9zbWdkRG9xZ2VBZVc2N3VncXhtNWNwV3ZDTnRNMHdTV2VnZ0pnOVFKSGxma21NSGFVMXJ4S3hkYmpCYkVCYUhVNThUV2xRelJhSmJRNlV1SUVfejN3TDRJb082bUR0OFVrWGNwbVJTV0VsRUx5M3FFbnJB?oc=5)
-
----
-
-### [Un hito que acerca la cronificación del cáncer de mama metastásico: un nuevo avance en primera línea en más de una década](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdkhocHg4eWFsanloczN2MWdaUlNEQ3JVTDNlcEJ4QnNOZVpWdFVnaGE3ZmwwNEtocjdfZDB3aXFpdlhaNDZWMk5ab1FoY0s0Sm1sdmFndkpxTC1yU1RZOVFHcGx2ZTVoVHdFa2RTMVlwN0MxelBNR2FIN1lXY2k3NHlLbW1wbHBCelpSUnc1UHM4Qmtvb3lpLTlCY1JaRkg1VFR5Vk1LaDE5Y3gwWWlwLTZCUGZtaXliMmVzalh0WEhmdFNSbXFIcjlQT1FKWTZHeW5wNms0bXJnMGJSREQteQ?oc=5)
-
-2026-11-06 <span class="news-drug-tag">Trastuzumab</span>
-
-<span class="news-basis">Link: “trastuzumab” → the news mentions this drug</span>
-
-Source: [20Minutos](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdkhocHg4eWFsanloczN2MWdaUlNEQ3JVTDNlcEJ4QnNOZVpWdFVnaGE3ZmwwNEtocjdfZDB3aXFpdlhaNDZWMk5ab1FoY0s0Sm1sdmFndkpxTC1yU1RZOVFHcGx2ZTVoVHdFa2RTMVlwN0MxelBNR2FIN1lXY2k3NHlLbW1wbHBCelpSUnc1UHM4Qmtvb3lpLTlCY1JaRkg1VFR5Vk1LaDE5Y3gwWWlwLTZCUGZtaXliMmVzalh0WEhmdFNSbXFIcjlQT1FKWTZHeW5wNms0bXJnMGJSREQteQ?oc=5)
 
 ---
 

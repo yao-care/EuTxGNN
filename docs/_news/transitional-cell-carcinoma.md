@@ -3,9 +3,9 @@ layout: default
 title: "urothelial carcinoma (transitional cell carcinoma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about urothelial carcinoma (transitional cell carcinoma). 1 articles, 1 related drugs."
+description: "Health news about urothelial carcinoma (transitional cell carcinoma). 2 articles, 1 related drugs."
 permalink: /news/transitional-cell-carcinoma/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # urothelial carcinoma (transitional cell carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about urothelial carcinoma (transitional cell carcinoma)?">
-<strong>urothelial carcinoma (transitional cell carcinoma)</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<strong>urothelial carcinoma (transitional cell carcinoma)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “urothelial carcinoma�
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [DISTINCT-I Phase 2 Trial: Kidney-Preserving Strategy in High-Risk Upper Tract Urothelial Carcinoma](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0Y25jVU5hcVloLXE1V3VqVlAwWms5ZUVyTldfSVdhM0RSQUZfeFI5a3hoUFFxOTNiNFNwWmUxU3RfN3ZtbU1rNzJwUWt1QmI1TjhRUU5fLVctLTJOSHprSU9fOTdrZw?oc=5)
 
 2026-12-04
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0Y25jVU5hcVloLXE1V3VqVlAwWms5ZUVyTldfSVdhM0RSQUZfeFI5a3hoUFFxOTNiNFNwWmUxU3RfN3ZtbU1rNzJwUWt1QmI1TjhRUU5fLVctLTJOSHprSU9fOTdrZw?oc=5)
+
+---
+
+### [Ambient Air Pollutants Associated With Upper Tract Urothelial Carcinoma Risk - Cancer Therapy Advisor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdnZEc3ZQMjhoN0ZkR1RUZ3A4cC11bDRUWEtVV1FKeFltQkpuZ0g0LTRDaHdyYkM1R1EyT09SdGdyeVY5MXpKdm16QXo0NVlucnRCVzVwLW5ndm9xcjdHaDdiWm9kU3NNbVZOS2s5WkpIcDBvUkRrM2JDa09aMlhxYzRqM1g4bGN1M285cFM0SjF3c2ZXWk5idk93SU5Va3NObXFwejgzeUZzQQ?oc=5)
+
+2026-12-04
+
+Source: [Cancer Therapy Advisor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdnZEc3ZQMjhoN0ZkR1RUZ3A4cC11bDRUWEtVV1FKeFltQkpuZ0g0LTRDaHdyYkM1R1EyT09SdGdyeVY5MXpKdm16QXo0NVlucnRCVzVwLW5ndm9xcjdHaDdiWm9kU3NNbVZOS2s5WkpIcDBvUkRrM2JDa09aMlhxYzRqM1g4bGN1M285cFM0SjF3c2ZXWk5idk93SU5Va3NObXFwejgzeUZzQQ?oc=5)
 
 ---
 

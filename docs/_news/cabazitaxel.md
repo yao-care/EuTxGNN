@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 
 ## Related News (50)
 
+### [Aids, cure e abitudini: "L'uso costante del preservativo non è ancora una regola scontata tra i più giovani"](https://news.google.com/rss/articles/CBMirwFBVV95cUxOX1ZPcWlZYVlmVjZjNWlMdkl0TWQ4VlRoQmhJdFJBRldGem0zMHY2Wlo4WjJrRFBjR1JtUENOYzIyLVFISVdiaS1wS05hTjg4T2VfZ1BGOTJwS3dFSEpzSzFhV0Mwa2M4YlV5X2ZuXzVkd1VxMGVrMnhwZGRUcWNrNXlvMGhKR0VqM2pXTEZaY29ZWGpYcHNqWVFmVmFqZ0NJODZCenRwd21CdTFQUVRz?oc=5)
+
+2026-12-06 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [ForlìToday](https://news.google.com/rss/articles/CBMirwFBVV95cUxOX1ZPcWlZYVlmVjZjNWlMdkl0TWQ4VlRoQmhJdFJBRldGem0zMHY2Wlo4WjJrRFBjR1JtUENOYzIyLVFISVdiaS1wS05hTjg4T2VfZ1BGOTJwS3dFSEpzSzFhV0Mwa2M4YlV5X2ZuXzVkd1VxMGVrMnhwZGRUcWNrNXlvMGhKR0VqM2pXTEZaY29ZWGpYcHNqWVFmVmFqZ0NJODZCenRwd21CdTFQUVRz?oc=5)
+
+---
+
 ### [HIV/AIDS droht in Deutschland ein Return](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUVFtSG1XUVZBXzY1SlVXdGItelprc3N1UjJqMGphUFRHZUo1b2dVVDN5LUdTeFJtdGxIVDdQU01vekZsdTBTVmpOUjNPMFdid1NyejlJZzFIZmtCTHRoU1YxRlhVc2tncmN0eGpLdmxvUFk2TlRxM1BpeUtZRGhvUVRLb3NDcVpCMk9n?oc=5)
 
 2026-12-06 <span class="news-indication-tag">AIDS</span>
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Journalmed.de](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUVFtSG1XUVZBXzY1SlVXdGItelprc3N1UjJqMGphUFRHZUo1b2dVVDN5LUdTeFJtdGxIVDdQU01vekZsdTBTVmpOUjNPMFdid1NyejlJZzFIZmtCTHRoU1YxRlhVc2tncmN0eGpLdmxvUFk2TlRxM1BpeUtZRGhvUVRLb3NDcVpCMk9n?oc=5)
+
+---
+
+### [Wird der Zugang zu generischem Lenacapavir die Einschätzung der Gilead-Aktie verändern? - Simply Wall St](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQ255Y1JnbG9WcWFoR0p3TXkwRkRkd1lpTVJfN2Vya01LNFhBamhBNmlQdmpFUllrTVBXeUlCbTRyejh4ZUlodWpvbThxb2VlaVRKNERhMkdsMENZdkJzQ2o1SEk0U0ZOVnhzd1FzTGFXSGluYkVEZ0FZLThWR3ktOUNMX1pNUGRoei1vNkNwU0ZNcm43eXB0YUdUTUJvM1RTS2dtTnMyYmprQ3loTnZGWWd3MHBWYjgzaGNqbWJFRExYb3dTTlZIVUtFRV9DZmRzWHhJR1FoMlpfSURVd1NBZV9QVldIMEHSAewBQVVfeXFMTVBDRDFnQzlyT3hvcGh3ak9Vbm8xRUpfVUhwd1pWUEU0Nkx3Ty02aWhyTVVhYmxrSk1xaDBRSHpKdUp6cWRyaHR6bG4wazBISFJ0V09XaG5PMXVyM1RZMUNCTmFmSEkzZ2VLMlhwLTQwTW5mLThMVGpRSmtjdHowZmRuQVF6WG9XM2JtLU5meFJEYnVLWF9vTjB1VjRWakZocVYxZ3ZMTHB0VzZTR01IVXBhZmlpaXVpdjE4cy10aEdtVG9pX3VJbGtkVUxTcUVMMi1ENEdXdUFzeDFxaDUyaURZbnlzelFFYkpDN2c?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Simply Wall St](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQ255Y1JnbG9WcWFoR0p3TXkwRkRkd1lpTVJfN2Vya01LNFhBamhBNmlQdmpFUllrTVBXeUlCbTRyejh4ZUlodWpvbThxb2VlaVRKNERhMkdsMENZdkJzQ2o1SEk0U0ZOVnhzd1FzTGFXSGluYkVEZ0FZLThWR3ktOUNMX1pNUGRoei1vNkNwU0ZNcm43eXB0YUdUTUJvM1RTS2dtTnMyYmprQ3loTnZGWWd3MHBWYjgzaGNqbWJFRExYb3dTTlZIVUtFRV9DZmRzWHhJR1FoMlpfSURVd1NBZV9QVldIMEHSAewBQVVfeXFMTVBDRDFnQzlyT3hvcGh3ak9Vbm8xRUpfVUhwd1pWUEU0Nkx3Ty02aWhyTVVhYmxrSk1xaDBRSHpKdUp6cWRyaHR6bG4wazBISFJ0V09XaG5PMXVyM1RZMUNCTmFmSEkzZ2VLMlhwLTQwTW5mLThMVGpRSmtjdHowZmRuQVF6WG9XM2JtLU5meFJEYnVLWF9vTjB1VjRWakZocVYxZ3ZMTHB0VzZTR01IVXBhZmlpaXVpdjE4cy10aEdtVG9pX3VJbGtkVUxTcUVMMi1ENEdXdUFzeDFxaDUyaURZbnlzelFFYkpDN2c?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [BUKO Pharma-Kampagne](https://news.google.com/rss/articles/CBMib0FVX3lx
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [nd-aktuell.de](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2ZIVHYxRlQyNUFMT2I3cGpjelRKZFlsem9OQmQtRFY5T2x5RzJvd01uZEtnbnU1Sk5hV0tqNGp4WElObF9YeHRyVzBMd3JsUWdfbHIyNjJ1aDZsNVFUdGtsVU1aNkVlSFJiV09mckxYWFhfakdacVZ5SXZ5bGVJVG9TQ2wtTDN4?oc=5)
-
----
-
-### [Welt-Aids-Tag: Zwei Drittel der Deutschen waren noch nie beim HIV-Test - Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaFpGWDlFN0pNUkVpNnNxY3lZaVpfU3FvcDMzTVIzM1d6T2UwSVlyV2k0UW9BSXRpdGFXNDFZQTNzR0hCamR6aDdCZUFYTTNmV0xPclA4cmNlVlNYak1KaE9QS2ExVUxyTFRvbXJZMGpEV2xXa3ZiM3NaYXZVUXJHNjNXLTdBZGRqQ0RiSlljWmJTdEhyUHFLUWlsaUNJNGxSUmEtZ1FJT05WYWtydzRMc1JFYzZsenlSVjVHYU1kckZLejNkcFUwOGxFV3BqdFBGLS11ZmlUT0Z2bHBXZGFpOTRxV3Y3R28?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaFpGWDlFN0pNUkVpNnNxY3lZaVpfU3FvcDMzTVIzM1d6T2UwSVlyV2k0UW9BSXRpdGFXNDFZQTNzR0hCamR6aDdCZUFYTTNmV0xPclA4cmNlVlNYak1KaE9QS2ExVUxyTFRvbXJZMGpEV2xXa3ZiM3NaYXZVUXJHNjNXLTdBZGRqQ0RiSlljWmJTdEhyUHFLUWlsaUNJNGxSUmEtZ1FJT05WYWtydzRMc1JFYzZsenlSVjVHYU1kckZLejNkcFUwOGxFV3BqdFBGLS11ZmlUT0Z2bHBXZGFpOTRxV3Y3R28?oc=5)
-
----
-
-### [Welt-Aids-Tag: Zwei Drittel der Deutschen waren noch nie beim HIV-Test - Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRV9kTEcwMFJBVTA3aGlMLWRTci04NXo1QzMyU0tCYWVnWUV6a0RUOW5hbVljdlU4ek10UlJ6V3Z1Yk5Hc2YtT2FRVGlSdTBRcUMxU2NlX2tveHlaemstaTF0VFM4UGNJcWN0WEhYcktTaVRzYVhnc0dCMzZMNVo3aHBTbTZGLWktX2FkYTUwRXprZ3QxR24zdVliRTJMT2FZWnFuS2hUeDIta1NuaGtJTGRDNlhueGRCV3hjQndDdEFtUHZJSndLWXZhMUJXa1pwRnE4V0phT0RKMVR6LUdVVTNzNA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRV9kTEcwMFJBVTA3aGlMLWRTci04NXo1QzMyU0tCYWVnWUV6a0RUOW5hbVljdlU4ek10UlJ6V3Z1Yk5Hc2YtT2FRVGlSdTBRcUMxU2NlX2tveHlaemstaTF0VFM4UGNJcWN0WEhYcktTaVRzYVhnc0dCMzZMNVo3aHBTbTZGLWktX2FkYTUwRXprZ3QxR24zdVliRTJMT2FZWnFuS2hUeDIta1NuaGtJTGRDNlhueGRCV3hjQndDdEFtUHZJSndLWXZhMUJXa1pwRnE4V0phT0RKMVR6LUdVVTNzNA?oc=5)
 
 ---
 

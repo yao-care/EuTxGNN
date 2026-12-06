@@ -104,6 +104,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxQc
 
 ---
 
+### [Diabetes and IBD Risk; SSRI for Achalasia Chest Pain; Transplant Docs' Mental Health - MedPage Today](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMUJTMmtzRzdsWUM5eG1fc21fd0xSeUlMb0NiejJPYnh6R3dFa1duYnI1TzRiSEQxdGlLdnBYOU1GMmxfdGJVMHRsTE5FWWgteDAxWFp1VTdIUV9iei1oUnFWbEdJSUVKQkRReWRGajNzOUdmSUxWLXJiUFFRMnUtcnI5QQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMUJTMmtzRzdsWUM5eG1fc21fd0xSeUlMb0NiejJPYnh6R3dFa1duYnI1TzRiSEQxdGlLdnBYOU1GMmxfdGJVMHRsTE5FWWgteDAxWFp1VTdIUV9iei1oUnFWbEdJSUVKQkRReWRGajNzOUdmSUxWLXJiUFFRMnUtcnI5QQ?oc=5)
+
+---
+
 ### [La fiebre por Ozempic alerta a Europa, que vigila su creciente uso fuera de las indicaciones autorizadas - 20 Minutos](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWjBjdE1SU3M3b19rVDFrLTZWa1h2UV9LY1ZUMXV4YUtINVJWXzEzT0ViUWQzems2XzdTZWphSGJpU1p0MGlZaGRoNjY3cml5dk1KejhzVFd1a25fUTJzdjM3R3lZNVRsdFZKY0M4MlRUMEZ0SF9VT0Y3Z2h6LWExeFhycVZOMnNGMGx6NFRQMnIxUG1fd2JOMGZwaXdWNVlMdEM2WlZDWXFCVEFjV29MQWlqcDdiU2Q2ZTZwWEQtLXROOW5VdlNQQ25PT0lTZ0lmU1JtQ2x6eHc?oc=5)
 
 2026-12-03 <span class="news-indication-tag">diabetes</span>
@@ -194,6 +204,16 @@ Source: [ma-sante.news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUXl
 
 ---
 
+### [La IA 'marca España' que revoluciona el hallazgo de fármacos: "Encontramos candidatos contra la depresión en dos meses" - Redacción Médica](https://news.google.com/rss/articles/CBMijAJBVV95cUxNOTB0M2VEckNSM2M1eWYwZXNfRkd0aWhkN2hVVkpXYjhtdi1JakdyQWFlaHNHdjNZVk9BNjhxSXBUUDdON3ZoQ2wtV19aM0tDc1NRRUZWek9rV3NLanc0emVSa2RaclZEYnFXbEFkY3c5Nml2WUZNWGxNTWdPaGFlYXZKVWZXbU0tbmgzdjNMdlJaZXh0LVRmcHFnVjE1Z1ZjV0phVE5mb2FxeVJWM1VJY0t1S0pXaE9zaVZmM1BpZjRTVFhyclpQZnlMM3ZlSDkwZnh1Q0JVcmlkMnYtWHR5SFMwcmtZdFQyZEsyR21uY2xpMGs5M2plTnJkS1E5YktQX0Y4TEhfeWNmM3Fq0gGSAkFVX3lxTE1ScDBYWFlmOE9lbHZ2UWNmOWdjcTRQMDRnSi1hZEhRTk9SVWpTSzJVX0dfTUQtX0poSzFNaUx0d0RTZjZFdHRwOHVHelNXcDliNG5VZmxqSURrM2NnbnFnU09uMzhodTdtNzlXZW52WjR5eG9SSktNUmk0Y2NyNzVBT2s1U0ZfdVJuTU44dmZGZ2VSWkJoRDF6bXZjSDFzTlJSODlleDFuLVE5UnZfUHdfdEQ1Tk9NYW1PdHhvbmI4QjhwTlZkdktnQ2xLQ1NWR3BRLTRzVFE3S2NaNVltdl9ZbEo3c3RnN2QxLUxMaHFuX21pbEk0MUJGMHNRaU45OUdqLTVseUczdEdvQnp6cW1hU3c?oc=5)
+
+2026-12-02 <span class="news-indication-tag">depresión</span>
+
+<span class="news-basis">Link: “depresión” → original (approved) indication</span>
+
+Source: [Redacción Médica](https://news.google.com/rss/articles/CBMijAJBVV95cUxNOTB0M2VEckNSM2M1eWYwZXNfRkd0aWhkN2hVVkpXYjhtdi1JakdyQWFlaHNHdjNZVk9BNjhxSXBUUDdON3ZoQ2wtV19aM0tDc1NRRUZWek9rV3NLanc0emVSa2RaclZEYnFXbEFkY3c5Nml2WUZNWGxNTWdPaGFlYXZKVWZXbU0tbmgzdjNMdlJaZXh0LVRmcHFnVjE1Z1ZjV0phVE5mb2FxeVJWM1VJY0t1S0pXaE9zaVZmM1BpZjRTVFhyclpQZnlMM3ZlSDkwZnh1Q0JVcmlkMnYtWHR5SFMwcmtZdFQyZEsyR21uY2xpMGs5M2plTnJkS1E5YktQX0Y4TEhfeWNmM3Fq0gGSAkFVX3lxTE1ScDBYWFlmOE9lbHZ2UWNmOWdjcTRQMDRnSi1hZEhRTk9SVWpTSzJVX0dfTUQtX0poSzFNaUx0d0RTZjZFdHRwOHVHelNXcDliNG5VZmxqSURrM2NnbnFnU09uMzhodTdtNzlXZW52WjR5eG9SSktNUmk0Y2NyNzVBT2s1U0ZfdVJuTU44dmZGZ2VSWkJoRDF6bXZjSDFzTlJSODlleDFuLVE5UnZfUHdfdEQ1Tk9NYW1PdHhvbmI4QjhwTlZkdktnQ2xLQ1NWR3BRLTRzVFE3S2NaNVltdl9ZbEo3c3RnN2QxLUxMaHFuX21pbEk0MUJGMHNRaU45OUdqLTVseUczdEdvQnp6cW1hU3c?oc=5)
+
+---
+
 ### [Diabete e vista, il rischio invisibile: «Può danneggiare gli occhi anche senza sintomi» – I segnali pericolosi - Il Tirreno](https://news.google.com/rss/articles/CBMigwJBVV95cUxOOFA4cVNoU242NG5jYnJMck8wWjg2cEVXNGVmQmNOeEYwV2IycUUtU2RPY1FOcE5zU200MlpWWjdvcmxoRUVpelNVeDlXUzNiM185SWtEZC1LZmhYVFJ0ZFgxTVgzcDVmY3cxNktxNml2Q0NtNGQzTTV3cUptZFpHQXRXbjRERXRFWF9tUENTSzQzOGtNdWFncGF3aHMyYUJERF9Fb2J3U2xSZUtrZEJtWmRzZldvVkQzQ0xFTy1CbnFJTGx1aGRGOFRqYWhid01FOEhZRHRNSndwd0tOUGt2dE5kLXUtSmxaQUNsYkxpTzM0Q1BsX01fSFBhZVBnVVlRank0?oc=5)
 
 2026-12-02 <span class="news-indication-tag">diabete</span>
@@ -281,6 +301,16 @@ Source: [TARA24](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnFEMjk4MV
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1SVFBNmhFbWwyN3k4bkV6RmFUQ0RReFJiM3E0NG1BekVpZGxTa3h2ZFpSdkJzaDJkOVRRY2tTbVgtY0hWck9lejhNX1V3RnpoQ1ZrcF9PNkkxYTdtZlE?oc=5)
+
+---
+
+### [Farmaci antiobesità, effetti collaterali e precauzioni. Quanto costano e perché in Veneto c'è un boom di richieste - Il Gazzettino](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ0tQUUkxZEx4ZlFheWhKRVRhQ05yZFZ4SERJVk5kcGluVnVfY09sTndONmlDM3B0a01UdTdXVlk5dUNMa3dJbEUtTm9kZ2JNZXByN29NQ0d6N3BDcF8zLWdhb1d2ZmZGODlLNE5kdjlWWEVQV0UxQ2wxT1ZPY3hnOUdBMzZ0R0IxWXZRYnJZRWxPRXNZbVA0cDlPajRDT19VcGtKVXdQa0tzcUdKQ25qaEpGLU5uZlFxUTNOME53elgxQ2pqZHdhUG9qVkpSdXpjcHNCZkZpczJLZw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [Il Gazzettino](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ0tQUUkxZEx4ZlFheWhKRVRhQ05yZFZ4SERJVk5kcGluVnVfY09sTndONmlDM3B0a01UdTdXVlk5dUNMa3dJbEUtTm9kZ2JNZXByN29NQ0d6N3BDcF8zLWdhb1d2ZmZGODlLNE5kdjlWWEVQV0UxQ2wxT1ZPY3hnOUdBMzZ0R0IxWXZRYnJZRWxPRXNZbVA0cDlPajRDT19VcGtKVXdQa0tzcUdKQ25qaEpGLU5uZlFxUTNOME53elgxQ2pqZHdhUG9qVkpSdXpjcHNCZkZpczJLZw?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMikgFBVV95cUxQVE8yZlFwcS1
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Magdeburger News](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEQW1kVl80LUh2UU5YVWdEM1VWN29Dam1TSHdBWDgyc1VXcnVMVk1IRHhQNHZNSjNKZkljakhrWG1PMlRxaEtaQkYxYmdFZzdRVEN0YTlJYWtRZm5FUEE?oc=5)
-
----
-
-### [Relacionan los efectos de un fármaco contra el VIH en la microbiota intestinal con la depresión - Fundación Descubre](https://news.google.com/rss/articles/CBMizwFBVV95cUxQY3ZuN2xOdFlkM1djWEdnQ2VVTzRtNjU2b3hXN242NWZzc0NhbzM3TmRncEFUYWllWnA2XzhYdmR3TUZxYTRDZTdDWm81V3lremN3YmppMHRrdlhCM09LcUoxVHVHQTNFUUJoYWtEcDJWNWVaYV9XSm5nM21LbnRJeXNBUHFqZnRYWjRBeDQ3a1l0US11bmpXa093bkJfcVhYWTV4V2gwZTNoOXVmMGZtRnN2R1dzdV8tU1lNUXNuVUdMTnREWEhiR2xGN2ZVMDg?oc=5)
-
-2026-11-28 <span class="news-indication-tag">depresión</span>
-
-<span class="news-basis">Link: “depresión” → original (approved) indication</span>
-
-Source: [Fundación Descubre](https://news.google.com/rss/articles/CBMizwFBVV95cUxQY3ZuN2xOdFlkM1djWEdnQ2VVTzRtNjU2b3hXN242NWZzc0NhbzM3TmRncEFUYWllWnA2XzhYdmR3TUZxYTRDZTdDWm81V3lremN3YmppMHRrdlhCM09LcUoxVHVHQTNFUUJoYWtEcDJWNWVaYV9XSm5nM21LbnRJeXNBUHFqZnRYWjRBeDQ3a1l0US11bmpXa093bkJfcVhYWTV4V2gwZTNoOXVmMGZtRnN2R1dzdV8tU1lNUXNuVUdMTnREWEhiR2xGN2ZVMDg?oc=5)
-
----
-
-### [Patienten mit Typ-2-Diabetes haben ein höheres Risiko, an Alzheimer zu erkranken.](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTnhwakRtYk9rcllqNENwVVNYQ05DZmpFdDZMRzZsZTBTem1aQ2RSbERYajYxcG1iV3pKeDZ6cG5MT0hpR2VXRm5oZHFrVFFITEI5dmVIOFNYZDVZam83Snl0SlN2TDBFRHQ4czk2cDl2eC1Kc0tBdnk3ZHJ3NktfaXR0Wm95SUQ3U0FRXzRB?oc=5)
-
-2026-11-28 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTnhwakRtYk9rcllqNENwVVNYQ05DZmpFdDZMRzZsZTBTem1aQ2RSbERYajYxcG1iV3pKeDZ6cG5MT0hpR2VXRm5oZHFrVFFITEI5dmVIOFNYZDVZam83Snl0SlN2TDBFRHQ4czk2cDl2eC1Kc0tBdnk3ZHJ3NktfaXR0Wm95SUQ3U0FRXzRB?oc=5)
-
----
-
-### [IQS abre una nueva vía para llevar terapias contra la depresión al cerebro - The New Barcelona Post](https://news.google.com/rss/articles/CBMinAFBVV95cUxOR1l0Yko5X3hYY0Y5Xy1qWEJ4VHBvNGVmYUVtRkozblRrSG5lWWpWdGR3eFRSRnltcF9UeWg4cTUzcDNDcERGWXRxd2Q2LVpTQWpSby1hZHQ3Nk5GeGRwWW9DdTdKVDB5N2NKUXJlaU5hd3dnQWxoQTh6aEVrcC1zeDRfV2M5S0psODlidDFMNlJNRGV5dGwybm9qSnc?oc=5)
-
-2026-11-28 <span class="news-indication-tag">depresión</span>
-
-<span class="news-basis">Link: “depresión” → original (approved) indication</span>
-
-Source: [The New Barcelona Post](https://news.google.com/rss/articles/CBMinAFBVV95cUxOR1l0Yko5X3hYY0Y5Xy1qWEJ4VHBvNGVmYUVtRkozblRrSG5lWWpWdGR3eFRSRnltcF9UeWg4cTUzcDNDcERGWXRxd2Q2LVpTQWpSby1hZHQ3Nk5GeGRwWW9DdTdKVDB5N2NKUXJlaU5hd3dnQWxoQTh6aEVrcC1zeDRfV2M5S0psODlidDFMNlJNRGV5dGwybm9qSnc?oc=5)
 
 ---
 

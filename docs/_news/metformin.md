@@ -89,6 +89,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxQc
 
 ---
 
+### [Diabetes and IBD Risk; SSRI for Achalasia Chest Pain; Transplant Docs' Mental Health - MedPage Today](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMUJTMmtzRzdsWUM5eG1fc21fd0xSeUlMb0NiejJPYnh6R3dFa1duYnI1TzRiSEQxdGlLdnBYOU1GMmxfdGJVMHRsTE5FWWgteDAxWFp1VTdIUV9iei1oUnFWbEdJSUVKQkRReWRGajNzOUdmSUxWLXJiUFFRMnUtcnI5QQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMUJTMmtzRzdsWUM5eG1fc21fd0xSeUlMb0NiejJPYnh6R3dFa1duYnI1TzRiSEQxdGlLdnBYOU1GMmxfdGJVMHRsTE5FWWgteDAxWFp1VTdIUV9iei1oUnFWbEdJSUVKQkRReWRGajNzOUdmSUxWLXJiUFFRMnUtcnI5QQ?oc=5)
+
+---
+
 ### [La fiebre por Ozempic alerta a Europa, que vigila su creciente uso fuera de las indicaciones autorizadas - 20 Minutos](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWjBjdE1SU3M3b19rVDFrLTZWa1h2UV9LY1ZUMXV4YUtINVJWXzEzT0ViUWQzems2XzdTZWphSGJpU1p0MGlZaGRoNjY3cml5dk1KejhzVFd1a25fUTJzdjM3R3lZNVRsdFZKY0M4MlRUMEZ0SF9VT0Y3Z2h6LWExeFhycVZOMnNGMGx6NFRQMnIxUG1fd2JOMGZwaXdWNVlMdEM2WlZDWXFCVEFjV29MQWlqcDdiU2Q2ZTZwWEQtLXROOW5VdlNQQ25PT0lTZ0lmU1JtQ2x6eHc?oc=5)
 
 2026-12-03 <span class="news-indication-tag">diabetes</span>
@@ -256,6 +266,16 @@ Source: [TARA24](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnFEMjk4MV
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1SVFBNmhFbWwyN3k4bkV6RmFUQ0RReFJiM3E0NG1BekVpZGxTa3h2ZFpSdkJzaDJkOVRRY2tTbVgtY0hWck9lejhNX1V3RnpoQ1ZrcF9PNkkxYTdtZlE?oc=5)
+
+---
+
+### [Farmaci antiobesità, effetti collaterali e precauzioni. Quanto costano e perché in Veneto c'è un boom di richieste - Il Gazzettino](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ0tQUUkxZEx4ZlFheWhKRVRhQ05yZFZ4SERJVk5kcGluVnVfY09sTndONmlDM3B0a01UdTdXVlk5dUNMa3dJbEUtTm9kZ2JNZXByN29NQ0d6N3BDcF8zLWdhb1d2ZmZGODlLNE5kdjlWWEVQV0UxQ2wxT1ZPY3hnOUdBMzZ0R0IxWXZRYnJZRWxPRXNZbVA0cDlPajRDT19VcGtKVXdQa0tzcUdKQ25qaEpGLU5uZlFxUTNOME53elgxQ2pqZHdhUG9qVkpSdXpjcHNCZkZpczJLZw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [Il Gazzettino](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ0tQUUkxZEx4ZlFheWhKRVRhQ05yZFZ4SERJVk5kcGluVnVfY09sTndONmlDM3B0a01UdTdXVlk5dUNMa3dJbEUtTm9kZ2JNZXByN29NQ0d6N3BDcF8zLWdhb1d2ZmZGODlLNE5kdjlWWEVQV0UxQ2wxT1ZPY3hnOUdBMzZ0R0IxWXZRYnJZRWxPRXNZbVA0cDlPajRDT19VcGtKVXdQa0tzcUdKQ25qaEpGLU5uZlFxUTNOME53elgxQ2pqZHdhUG9qVkpSdXpjcHNCZkZpczJLZw?oc=5)
 
 ---
 
@@ -516,26 +536,6 @@ Source: [Luzerner Kantonsspital](https://news.google.com/rss/articles/CBMihwFBVV
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Radio Televisión Canaria](https://news.google.com/rss/articles/CBMixgFBVV95cUxNM0swUWt4V0dXeWFpbnNkcEpFOVc0MUk3UXQtMF9rMmV5aFF5WTFFOXhCRm1oUVptZmk4Zk5EQ3NnSk9TZVFNaV9vQmdEOE1YX2lTY2w1RldxS0VxYTV0cHlUdXNfYmRWcnptczY2ZWpHNUc2a3o4T2tka1Z1NmFfRUV3dkllNGpZUkhBOUhIaWQ5STJ5b1VQc2hqVUg4bko4RTByX2Y5N0JkclBwaTFlYTZxM3c5YXpMcUNXd2pfX1B4SllqOUE?oc=5)
-
----
-
-### [¿Comes alimentos ultraprocesados? Así influye su consumo en el riesgo cardiovascular - La Razón](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdkh2NHdoZElFdkVvLVBTSjFGMFM4TTl3R0pvRWdfamlEVGZDRWxhTWEzZmZxMHNPdWFCY0N0czBMUGJXSWZ2NEpLR0ZrYzZsVXZQamtxR2JEZldodFFwdjRxdDNnVm1QV3NHd0NxUS1DZlhYdk9XT0laamVmSlFyYWdweUJlSnE4Qlc0UDRmTzUtcG5ySEZURXhCaTJYbVByMW96OTRZMDU4dWZpZkhkUS1WWkNLa1FKLWxHY2xpLXdsZ2lpcjQ1c0Y0QXg1WGtuanMtTDVnTdIB6wFBVV95cUxQSjRsMmdkdmdwTnJST3l1c2xocGtueTBtc2JyVnRPUFZPQnhEeWZJT2FQVzFNTGItME9janRnMGhuS3NmTWVNUG9SQWlZZHJzdWJicm02cEZ1aGlDMExZM0J5bnBINDNmSnVEc25jdXFyYUdReGMyZllPR0lWVjBaWEZnSGdOcld3bnFJYllJWWFETnN5b0JqV1QzR1dmaGZDUW9UcDd5Tno0THdLa3dLV3dvRnFhWEFlTWUxU3QxWno5aHBVTDVSR0xkNWJmU2FyZXNGR1BuNDRPVlJhRWVJNjFmdkVyTjNmdHVj?oc=5)
-
-2026-11-26 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [La Razón](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdkh2NHdoZElFdkVvLVBTSjFGMFM4TTl3R0pvRWdfamlEVGZDRWxhTWEzZmZxMHNPdWFCY0N0czBMUGJXSWZ2NEpLR0ZrYzZsVXZQamtxR2JEZldodFFwdjRxdDNnVm1QV3NHd0NxUS1DZlhYdk9XT0laamVmSlFyYWdweUJlSnE4Qlc0UDRmTzUtcG5ySEZURXhCaTJYbVByMW96OTRZMDU4dWZpZkhkUS1WWkNLa1FKLWxHY2xpLXdsZ2lpcjQ1c0Y0QXg1WGtuanMtTDVnTdIB6wFBVV95cUxQSjRsMmdkdmdwTnJST3l1c2xocGtueTBtc2JyVnRPUFZPQnhEeWZJT2FQVzFNTGItME9janRnMGhuS3NmTWVNUG9SQWlZZHJzdWJicm02cEZ1aGlDMExZM0J5bnBINDNmSnVEc25jdXFyYUdReGMyZllPR0lWVjBaWEZnSGdOcld3bnFJYllJWWFETnN5b0JqV1QzR1dmaGZDUW9UcDd5Tno0THdLa3dLV3dvRnFhWEFlTWUxU3QxWno5aHBVTDVSR0xkNWJmU2FyZXNGR1BuNDRPVlJhRWVJNjFmdkVyTjNmdHVj?oc=5)
-
----
-
-### [Aljaraque organiza una charla sobre prevención y control de la diabetes - Canalcosta Televisión](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVHNWOHMyTTdXSnNuWmVBTEZTajVyalBqb1ZsRU5CUnJqbUREMzBlWktqVGdHX3FBTzNSYS1RY1U1dEZYVDQ4WjNDNWVNcE5zMFRHdDM4Z1cwc21Fb29hc0F3SkZEakJESEhNOHh6clJtRHJna1dkQnNzSmNxX3M3LWxvSHlDemJQZjJiZUNtRkZ2NEJWQ0NydEVremo?oc=5)
-
-2026-11-26 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Canalcosta Televisión](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVHNWOHMyTTdXSnNuWmVBTEZTajVyalBqb1ZsRU5CUnJqbUREMzBlWktqVGdHX3FBTzNSYS1RY1U1dEZYVDQ4WjNDNWVNcE5zMFRHdDM4Z1cwc21Fb29hc0F3SkZEakJESEhNOHh6clJtRHJna1dkQnNzSmNxX3M3LWxvSHlDemJQZjJiZUNtRkZ2NEJWQ0NydEVremo?oc=5)
 
 ---
 

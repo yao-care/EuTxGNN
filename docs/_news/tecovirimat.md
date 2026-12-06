@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 10 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Tecovirimat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report - Ars Technica](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdmhaTkYtSktQYjJNV3lEa0lFS0FVRXlLblNkTWMwWGZySWVwLW84R1pGcDZHUWF6WG9pQ1BoQUtNbmJmRW5HRk1OM0ZoNGZWaEJqNlE2Tl8tNW84eFByeWFCd0lqaU16cXh2MTgzM3k4N0NRTF9MYW93bUZCWTZ2UXc1OURWR3BKZEFKYWd1My1hQXB3YTVpU2taaXJKRWp1Ml9sY016U3ZsUTJRbGdXcA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">mumps</span>
+
+<span class="news-basis">Link: “mumps” → predicted indication “mumps infectious disease” (L5)</span>
+
+Source: [Ars Technica](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdmhaTkYtSktQYjJNV3lEa0lFS0FVRXlLblNkTWMwWGZySWVwLW84R1pGcDZHUWF6WG9pQ1BoQUtNbmJmRW5HRk1OM0ZoNGZWaEJqNlE2Tl8tNW84eFByeWFCd0lqaU16cXh2MTgzM3k4N0NRTF9MYW93bUZCWTZ2UXc1OURWR3BKZEFKYWd1My1hQXB3YTVpU2taaXJKRWp1Ml9sY016U3ZsUTJRbGdXcA?oc=5)
+
+---
 
 ### [Public Health Investigates Shiga toxin-Producing E. coli (STEC) Case; No Connection to Recent County - County of San Luis Obispo (.gov)](https://news.google.com/rss/articles/CBMijgJBVV95cUxQS0FWbnVDNW50TmNMQlYzWWZEYkRjUmxWclNiRkJrdU9kMGwzVm9VOW9IdjFVMi1xelhYVUdvQ1dEcC1CN0xEOTh2RnBzeVJnTGRGNFplMXVqWm9tRzh6aktNQ2ZLWl9Nb3BNcEtyRERZVF84R0wzOUJLZzJYZjVLSC03WkJoTHNvSWxXVU1HMkhhMm9jVDZVQ0lhSU05RDVOWXdxT084MUl4TnA0a3pZc0R0OG16NnNrRG5QVUk5MEJMZ09mdTZIY3d5UHRwbmJKVlByYVhVd2FlLVBTYVd4ejJST3NYOWdhYVRmSGdnMF9JclVTdXJOUDJFcDVmckpKNGNNX0dZZHdBQWxMTWc?oc=5)
 

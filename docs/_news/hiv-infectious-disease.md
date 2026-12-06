@@ -3,7 +3,7 @@ layout: default
 title: "AIDS (hiv infectious disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about AIDS (hiv infectious disease). 38 articles, 27 related drugs."
+description: "Health news about AIDS (hiv infectious disease). 39 articles, 27 related drugs."
 permalink: /news/hiv-infectious-disease/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about AIDS (hiv infectious disease)?">
-<strong>AIDS (hiv infectious disease)</strong> currently has <strong>38 news articles</strong> and 27 related drugs.
+<strong>AIDS (hiv infectious disease)</strong> currently has <strong>39 news articles</strong> and 27 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -60,13 +60,29 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (38)
+## Related News (39)
+
+### [Aids, cure e abitudini: "L'uso costante del preservativo non è ancora una regola scontata tra i più giovani"](https://news.google.com/rss/articles/CBMirwFBVV95cUxOX1ZPcWlZYVlmVjZjNWlMdkl0TWQ4VlRoQmhJdFJBRldGem0zMHY2Wlo4WjJrRFBjR1JtUENOYzIyLVFISVdiaS1wS05hTjg4T2VfZ1BGOTJwS3dFSEpzSzFhV0Mwa2M4YlV5X2ZuXzVkd1VxMGVrMnhwZGRUcWNrNXlvMGhKR0VqM2pXTEZaY29ZWGpYcHNqWVFmVmFqZ0NJODZCenRwd21CdTFQUVRz?oc=5)
+
+2026-12-06
+
+Source: [ForlìToday](https://news.google.com/rss/articles/CBMirwFBVV95cUxOX1ZPcWlZYVlmVjZjNWlMdkl0TWQ4VlRoQmhJdFJBRldGem0zMHY2Wlo4WjJrRFBjR1JtUENOYzIyLVFISVdiaS1wS05hTjg4T2VfZ1BGOTJwS3dFSEpzSzFhV0Mwa2M4YlV5X2ZuXzVkd1VxMGVrMnhwZGRUcWNrNXlvMGhKR0VqM2pXTEZaY29ZWGpYcHNqWVFmVmFqZ0NJODZCenRwd21CdTFQUVRz?oc=5)
+
+---
 
 ### [HIV/AIDS droht in Deutschland ein Return](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUVFtSG1XUVZBXzY1SlVXdGItelprc3N1UjJqMGphUFRHZUo1b2dVVDN5LUdTeFJtdGxIVDdQU01vekZsdTBTVmpOUjNPMFdid1NyejlJZzFIZmtCTHRoU1YxRlhVc2tncmN0eGpLdmxvUFk2TlRxM1BpeUtZRGhvUVRLb3NDcVpCMk9n?oc=5)
 
 2026-12-06
 
 Source: [Journalmed.de](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUVFtSG1XUVZBXzY1SlVXdGItelprc3N1UjJqMGphUFRHZUo1b2dVVDN5LUdTeFJtdGxIVDdQU01vekZsdTBTVmpOUjNPMFdid1NyejlJZzFIZmtCTHRoU1YxRlhVc2tncmN0eGpLdmxvUFk2TlRxM1BpeUtZRGhvUVRLb3NDcVpCMk9n?oc=5)
+
+---
+
+### [Wird der Zugang zu generischem Lenacapavir die Einschätzung der Gilead-Aktie verändern? - Simply Wall St](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQ255Y1JnbG9WcWFoR0p3TXkwRkRkd1lpTVJfN2Vya01LNFhBamhBNmlQdmpFUllrTVBXeUlCbTRyejh4ZUlodWpvbThxb2VlaVRKNERhMkdsMENZdkJzQ2o1SEk0U0ZOVnhzd1FzTGFXSGluYkVEZ0FZLThWR3ktOUNMX1pNUGRoei1vNkNwU0ZNcm43eXB0YUdUTUJvM1RTS2dtTnMyYmprQ3loTnZGWWd3MHBWYjgzaGNqbWJFRExYb3dTTlZIVUtFRV9DZmRzWHhJR1FoMlpfSURVd1NBZV9QVldIMEHSAewBQVVfeXFMTVBDRDFnQzlyT3hvcGh3ak9Vbm8xRUpfVUhwd1pWUEU0Nkx3Ty02aWhyTVVhYmxrSk1xaDBRSHpKdUp6cWRyaHR6bG4wazBISFJ0V09XaG5PMXVyM1RZMUNCTmFmSEkzZ2VLMlhwLTQwTW5mLThMVGpRSmtjdHowZmRuQVF6WG9XM2JtLU5meFJEYnVLWF9vTjB1VjRWakZocVYxZ3ZMTHB0VzZTR01IVXBhZmlpaXVpdjE4cy10aEdtVG9pX3VJbGtkVUxTcUVMMi1ENEdXdUFzeDFxaDUyaURZbnlzelFFYkpDN2c?oc=5)
+
+2026-12-05
+
+Source: [Simply Wall St](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQ255Y1JnbG9WcWFoR0p3TXkwRkRkd1lpTVJfN2Vya01LNFhBamhBNmlQdmpFUllrTVBXeUlCbTRyejh4ZUlodWpvbThxb2VlaVRKNERhMkdsMENZdkJzQ2o1SEk0U0ZOVnhzd1FzTGFXSGluYkVEZ0FZLThWR3ktOUNMX1pNUGRoei1vNkNwU0ZNcm43eXB0YUdUTUJvM1RTS2dtTnMyYmprQ3loTnZGWWd3MHBWYjgzaGNqbWJFRExYb3dTTlZIVUtFRV9DZmRzWHhJR1FoMlpfSURVd1NBZV9QVldIMEHSAewBQVVfeXFMTVBDRDFnQzlyT3hvcGh3ak9Vbm8xRUpfVUhwd1pWUEU0Nkx3Ty02aWhyTVVhYmxrSk1xaDBRSHpKdUp6cWRyaHR6bG4wazBISFJ0V09XaG5PMXVyM1RZMUNCTmFmSEkzZ2VLMlhwLTQwTW5mLThMVGpRSmtjdHowZmRuQVF6WG9XM2JtLU5meFJEYnVLWF9vTjB1VjRWakZocVYxZ3ZMTHB0VzZTR01IVXBhZmlpaXVpdjE4cy10aEdtVG9pX3VJbGtkVUxTcUVMMi1ENEdXdUFzeDFxaDUyaURZbnlzelFFYkpDN2c?oc=5)
 
 ---
 
@@ -323,14 +339,6 @@ Source: [RomaToday](https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUNjWVR
 2026-11-30
 
 Source: [NDR.de](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2Y1ZGNW4zY1lkdm1XXzl3S2lIMy0xZUtfbjNIMERQM2FBalpNSTNpbEljYVdBVDE2bnBwbjExMjF2RWJOTHRiWjJkMWc1VExxLS1MU2gzZVNoNjBRWHllMlJLajJ0ejJGOXI4UGRMUDllb2tod3lfYQ?oc=5)
-
----
-
-### [HIV in Europa: Fast jede zweite Diagnose erfolgt zu spät](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmstMExkeDcwZUU5aktzS1gwSHhqSEN3NW1LX00zZlN5eFYxclNTZjRuX0pJcnBDX3Q3SEZnSUx4ZzA2aG1ZQk5GeEhocDloX0I3V0RJMWNwMGRPcmgycGlnVGpmb21pWExqU0R2VnVPcXlwV3pjclRhVXJqV2h5Q1lFSEdHOUEwRHFXdVo4Nk5tTnhiR0RJUFZxR1RuMWhUdkpXdlNrcw?oc=5)
-
-2026-11-30
-
-Source: [WEB.DE](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmstMExkeDcwZUU5aktzS1gwSHhqSEN3NW1LX00zZlN5eFYxclNTZjRuX0pJcnBDX3Q3SEZnSUx4ZzA2aG1ZQk5GeEhocDloX0I3V0RJMWNwMGRPcmgycGlnVGpmb21pWExqU0R2VnVPcXlwV3pjclRhVXJqV2h5Q1lFSEdHOUEwRHFXdVo4Nk5tTnhiR0RJUFZxR1RuMWhUdkpXdlNrcw?oc=5)
 
 ---
 

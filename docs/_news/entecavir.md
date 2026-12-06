@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Entecavir with the latest he
 
 ## Related News (50)
 
+### [Aids, cure e abitudini: "L'uso costante del preservativo non è ancora una regola scontata tra i più giovani"](https://news.google.com/rss/articles/CBMirwFBVV95cUxOX1ZPcWlZYVlmVjZjNWlMdkl0TWQ4VlRoQmhJdFJBRldGem0zMHY2Wlo4WjJrRFBjR1JtUENOYzIyLVFISVdiaS1wS05hTjg4T2VfZ1BGOTJwS3dFSEpzSzFhV0Mwa2M4YlV5X2ZuXzVkd1VxMGVrMnhwZGRUcWNrNXlvMGhKR0VqM2pXTEZaY29ZWGpYcHNqWVFmVmFqZ0NJODZCenRwd21CdTFQUVRz?oc=5)
+
+2026-12-06 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [ForlìToday](https://news.google.com/rss/articles/CBMirwFBVV95cUxOX1ZPcWlZYVlmVjZjNWlMdkl0TWQ4VlRoQmhJdFJBRldGem0zMHY2Wlo4WjJrRFBjR1JtUENOYzIyLVFISVdiaS1wS05hTjg4T2VfZ1BGOTJwS3dFSEpzSzFhV0Mwa2M4YlV5X2ZuXzVkd1VxMGVrMnhwZGRUcWNrNXlvMGhKR0VqM2pXTEZaY29ZWGpYcHNqWVFmVmFqZ0NJODZCenRwd21CdTFQUVRz?oc=5)
+
+---
+
 ### [HIV/AIDS droht in Deutschland ein Return](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUVFtSG1XUVZBXzY1SlVXdGItelprc3N1UjJqMGphUFRHZUo1b2dVVDN5LUdTeFJtdGxIVDdQU01vekZsdTBTVmpOUjNPMFdid1NyejlJZzFIZmtCTHRoU1YxRlhVc2tncmN0eGpLdmxvUFk2TlRxM1BpeUtZRGhvUVRLb3NDcVpCMk9n?oc=5)
 
 2026-12-06 <span class="news-indication-tag">AIDS</span>
@@ -50,6 +60,16 @@ This page combines the AI-predicted indications for Entecavir with the latest he
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Journalmed.de](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUVFtSG1XUVZBXzY1SlVXdGItelprc3N1UjJqMGphUFRHZUo1b2dVVDN5LUdTeFJtdGxIVDdQU01vekZsdTBTVmpOUjNPMFdid1NyejlJZzFIZmtCTHRoU1YxRlhVc2tncmN0eGpLdmxvUFk2TlRxM1BpeUtZRGhvUVRLb3NDcVpCMk9n?oc=5)
+
+---
+
+### [Wird der Zugang zu generischem Lenacapavir die Einschätzung der Gilead-Aktie verändern? - Simply Wall St](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQ255Y1JnbG9WcWFoR0p3TXkwRkRkd1lpTVJfN2Vya01LNFhBamhBNmlQdmpFUllrTVBXeUlCbTRyejh4ZUlodWpvbThxb2VlaVRKNERhMkdsMENZdkJzQ2o1SEk0U0ZOVnhzd1FzTGFXSGluYkVEZ0FZLThWR3ktOUNMX1pNUGRoei1vNkNwU0ZNcm43eXB0YUdUTUJvM1RTS2dtTnMyYmprQ3loTnZGWWd3MHBWYjgzaGNqbWJFRExYb3dTTlZIVUtFRV9DZmRzWHhJR1FoMlpfSURVd1NBZV9QVldIMEHSAewBQVVfeXFMTVBDRDFnQzlyT3hvcGh3ak9Vbm8xRUpfVUhwd1pWUEU0Nkx3Ty02aWhyTVVhYmxrSk1xaDBRSHpKdUp6cWRyaHR6bG4wazBISFJ0V09XaG5PMXVyM1RZMUNCTmFmSEkzZ2VLMlhwLTQwTW5mLThMVGpRSmtjdHowZmRuQVF6WG9XM2JtLU5meFJEYnVLWF9vTjB1VjRWakZocVYxZ3ZMTHB0VzZTR01IVXBhZmlpaXVpdjE4cy10aEdtVG9pX3VJbGtkVUxTcUVMMi1ENEdXdUFzeDFxaDUyaURZbnlzelFFYkpDN2c?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Simply Wall St](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQ255Y1JnbG9WcWFoR0p3TXkwRkRkd1lpTVJfN2Vya01LNFhBamhBNmlQdmpFUllrTVBXeUlCbTRyejh4ZUlodWpvbThxb2VlaVRKNERhMkdsMENZdkJzQ2o1SEk0U0ZOVnhzd1FzTGFXSGluYkVEZ0FZLThWR3ktOUNMX1pNUGRoei1vNkNwU0ZNcm43eXB0YUdUTUJvM1RTS2dtTnMyYmprQ3loTnZGWWd3MHBWYjgzaGNqbWJFRExYb3dTTlZIVUtFRV9DZmRzWHhJR1FoMlpfSURVd1NBZV9QVldIMEHSAewBQVVfeXFMTVBDRDFnQzlyT3hvcGh3ak9Vbm8xRUpfVUhwd1pWUEU0Nkx3Ty02aWhyTVVhYmxrSk1xaDBRSHpKdUp6cWRyaHR6bG4wazBISFJ0V09XaG5PMXVyM1RZMUNCTmFmSEkzZ2VLMlhwLTQwTW5mLThMVGpRSmtjdHowZmRuQVF6WG9XM2JtLU5meFJEYnVLWF9vTjB1VjRWakZocVYxZ3ZMTHB0VzZTR01IVXBhZmlpaXVpdjE4cy10aEdtVG9pX3VJbGtkVUxTcUVMMi1ENEdXdUFzeDFxaDUyaURZbnlzelFFYkpDN2c?oc=5)
 
 ---
 
@@ -513,16 +533,6 @@ Source: [NDR.de](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2Y1ZGNW4zY1
 
 ---
 
-### [HIV in Europa: Fast jede zweite Diagnose erfolgt zu spät](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmstMExkeDcwZUU5aktzS1gwSHhqSEN3NW1LX00zZlN5eFYxclNTZjRuX0pJcnBDX3Q3SEZnSUx4ZzA2aG1ZQk5GeEhocDloX0I3V0RJMWNwMGRPcmgycGlnVGpmb21pWExqU0R2VnVPcXlwV3pjclRhVXJqV2h5Q1lFSEdHOUEwRHFXdVo4Nk5tTnhiR0RJUFZxR1RuMWhUdkpXdlNrcw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [WEB.DE](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmstMExkeDcwZUU5aktzS1gwSHhqSEN3NW1LX00zZlN5eFYxclNTZjRuX0pJcnBDX3Q3SEZnSUx4ZzA2aG1ZQk5GeEhocDloX0I3V0RJMWNwMGRPcmgycGlnVGpmb21pWExqU0R2VnVPcXlwV3pjclRhVXJqV2h5Q1lFSEdHOUEwRHFXdVo4Nk5tTnhiR0RJUFZxR1RuMWhUdkpXdlNrcw?oc=5)
-
----
-
 ### [Welt-Aids-Tag am 1. Dezember: Diese Aktionen sind in Karlsruhe geplant](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNDdLRTFfQlNMcWFKMXFGSXlydTQ0S0xpRUhjQlU1S085Z3pkRzBMZlZ4bEJwWEhrUW5aQzZtNkliSHpXWkRiT2ZxbVY1U2VPR3lObjdEbjVTUXI1R214QTE4U3RfNXJMZk12OEFaTDJjekhJWUhIQkVkdzBXTGU0VldUMkt4TWVLdmZHci15TDROWlBPa1VLdjk5YWYyU3d0RHdVNmNic0VTWURRZ1RveXhTaGd5UHo2ck9ldndsU1UwbzhCLW4yM1hXQlkyaXVRMEp2RHhzM2l3UG5JOFE?oc=5)
 
 2026-11-30 <span class="news-indication-tag">AIDS</span>
@@ -530,16 +540,6 @@ Source: [WEB.DE](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmstMExkeD
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [ka-news](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNDdLRTFfQlNMcWFKMXFGSXlydTQ0S0xpRUhjQlU1S085Z3pkRzBMZlZ4bEJwWEhrUW5aQzZtNkliSHpXWkRiT2ZxbVY1U2VPR3lObjdEbjVTUXI1R214QTE4U3RfNXJMZk12OEFaTDJjekhJWUhIQkVkdzBXTGU0VldUMkt4TWVLdmZHci15TDROWlBPa1VLdjk5YWYyU3d0RHdVNmNic0VTWURRZ1RveXhTaGd5UHo2ck9ldndsU1UwbzhCLW4yM1hXQlkyaXVRMEp2RHhzM2l3UG5JOFE?oc=5)
-
----
-
-### [More states nix barriers to hepatitis C cure — but many people still don’t get treated](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVJFTGEwbEtmZmJhcEZnMVZmOEw5MHZxZTRNdkZocExFZ3RLS25vSEI1MzZWRklZMVdPNFpSb0xua0stcTRlNVUyY0J2Z1hCTDhLTjJiRXpSRlZBMFAxUHN5VkVKUDhmc01uRllUN2hlUEJBLXNmSTNndzQtWTIxMEVObGVjVnJwODNWakp1QTJ3RGloT1dQblFZQ0l2dFVPOUF0TV9ZQjZvUlFvTURDTGJNc09PVXkt?oc=5)
-
-2026-11-30 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Stateline](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVJFTGEwbEtmZmJhcEZnMVZmOEw5MHZxZTRNdkZocExFZ3RLS25vSEI1MzZWRklZMVdPNFpSb0xua0stcTRlNVUyY0J2Z1hCTDhLTjJiRXpSRlZBMFAxUHN5VkVKUDhmc01uRllUN2hlUEJBLXNmSTNndzQtWTIxMEVObGVjVnJwODNWakp1QTJ3RGloT1dQblFZQ0l2dFVPOUF0TV9ZQjZvUlFvTURDTGJNc09PVXkt?oc=5)
 
 ---
 
