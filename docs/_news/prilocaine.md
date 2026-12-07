@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Prilocaine. 10 predicted indications."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Prilocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Prilocaine?">
-<strong>Prilocaine</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Prilocaine</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,14 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <li>migraine with brainstem aura</li>
 <li class="indication-matched">atopic eczema<span class="indication-tag">📰 atopic dermatitis</span></li>
 <li>allergic asthma</li>
-<li>rhinitis</li>
+<li class="indication-matched">rhinitis<span class="indication-tag">📰 rhinitis</span></li>
 <li>rosacea conjunctivitis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (15)
 
 ### [Not all puzzle games have to be mind-bending migraines, some can just be straightforward fun like Woodo - PC Gamer](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbzM1SmRNU3VSTklPWXMzeGJQNk1xamxaTFM2X1BrVmxZNGdkUGNxWGctZE56OUxkZEhxd1FUN1phUHBGNEtKV3hlNU5zREdla21tLUxmZm10TjZFWE9UWUk2TVR0TjBYeHRwZmFGbzR5eEF0cjFtenBxb0NxakI4ZzFGdHNLR0tQSFFJeGdodVpDYUZvN0thdElxQVNzdHJnSjBsQThTelQwd1k5UUVhdHFEU015VmZ4amhJOVJMdmFHdUxKZW9yS2Y1NlNnQXU2alFvR1ZIdw?oc=5)
 
@@ -51,6 +51,26 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [PC Gamer](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbzM1SmRNU3VSTklPWXMzeGJQNk1xamxaTFM2X1BrVmxZNGdkUGNxWGctZE56OUxkZEhxd1FUN1phUHBGNEtKV3hlNU5zREdla21tLUxmZm10TjZFWE9UWUk2TVR0TjBYeHRwZmFGbzR5eEF0cjFtenBxb0NxakI4ZzFGdHNLR0tQSFFJeGdodVpDYUZvN0thdElxQVNzdHJnSjBsQThTelQwd1k5UUVhdHFEU015VmZ4amhJOVJMdmFHdUxKZW9yS2Y1NlNnQXU2alFvR1ZIdw?oc=5)
+
+---
+
+### [Allergic Rhinitis Linked to Sex-Specific Corneal and Pupil Differences in Children](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHVnSm9FUFdhNllIdEx0Z0E4YnlSZ0xFZ2NvZ2JpSU1ycGFkUTEtdDlJRXBxYkM1algxYkV5WW1feGtCV3dxOVNtUVlLRWRIZzNSWWxhYXVJNVQ0OFJOeXQzQV84bmh5UjVncmJVMEhDcGhCRzV1SlRnQ01qbGNMTkw3Q2JCRS0zaE53ZEVHbXN5ZnhnUG1LX0RSUTFPVmw4by1mWDJ5UWlGQTA?oc=5)
+
+2026-12-06 <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “rhinitis” → predicted indication “rhinitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHVnSm9FUFdhNllIdEx0Z0E4YnlSZ0xFZ2NvZ2JpSU1ycGFkUTEtdDlJRXBxYkM1algxYkV5WW1feGtCV3dxOVNtUVlLRWRIZzNSWWxhYXVJNVQ0OFJOeXQzQV84bmh5UjVncmJVMEhDcGhCRzV1SlRnQ01qbGNMTkw3Q2JCRS0zaE53ZEVHbXN5ZnhnUG1LX0RSUTFPVmw4by1mWDJ5UWlGQTA?oc=5)
+
+---
+
+### [US Adults Continuing Tralokinumab Reported 52-Week Atopic Dermatitis Improvements in Uncontrolled Cohort](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcjNYU0M4RC1YUjgxZjhKT2ZKVjYtY1ZLeHpjY3ZydnRVRlNNU1RfM1JZd2FrSmhscUxoSWFlQlY5Y1NqcC1zbGdFcURSRWxIOG01NEpzaEhaQWtNMnFpQlJ3NUl2bFVfRmF6bHFmRm1McjhFMW9rbkRzc2JZS1U5bllpdzhDN1hRRUZBd2s2OW1KaFJ2aGtnWkQwS0ZJOTFsU1ZncmFoRkpKakxrNHlnWVpGdkhUQUVEYVhHUmNyU0ZlME5McEhaYw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcjNYU0M4RC1YUjgxZjhKT2ZKVjYtY1ZLeHpjY3ZydnRVRlNNU1RfM1JZd2FrSmhscUxoSWFlQlY5Y1NqcC1zbGdFcURSRWxIOG01NEpzaEhaQWtNMnFpQlJ3NUl2bFVfRmF6bHFmRm1McjhFMW9rbkRzc2JZS1U5bllpdzhDN1hRRUZBd2s2OW1KaFJ2aGtnWkQwS0ZJOTFsU1ZncmFoRkpKakxrNHlnWVpGdkhUQUVEYVhHUmNyU0ZlME5McEhaYw?oc=5)
 
 ---
 
@@ -91,6 +111,26 @@ Source: [TSN](https://news.google.com/rss/articles/CBMikwFBVV95cUxOMkVUWnBYRk4wL
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3anZha2NMTmhMZjdlQ1JXV0NwMkRpbTV0VzlaWHg0emNqTGhvd3ZRc0NmeEFCV1VsX0lwUGRBY19hc1NqTWYwaThvNGM4QUtaNUNCdFdR?oc=5)
+
+---
+
+### [Rethinking Atopic Dermatitis Through the Lens of Type 2 Inflammation - Physicians Weekly](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdTJHSUFIV3VTelRmeDJLMTFuZDRMOGlkQjlBcjJGMGVuREE4clM0dTVYYU1SUjh4Z0Y4ZmtFMEJVT1hsc211NHd4WjlIQmYwQ3d2MkFrVm1rWGZTQmYwbEdpN2QtclRhLXhFMllpdEdtNDhTTERSVFV1b0I3YVlacWFkNnRDb0g3UnoydTFrSF9KNjhaa094b1J1R3JBUXI3b2JPWFpqN3RjUQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdTJHSUFIV3VTelRmeDJLMTFuZDRMOGlkQjlBcjJGMGVuREE4clM0dTVYYU1SUjh4Z0Y4ZmtFMEJVT1hsc211NHd4WjlIQmYwQ3d2MkFrVm1rWGZTQmYwbEdpN2QtclRhLXhFMllpdEdtNDhTTERSVFV1b0I3YVlacWFkNnRDb0g3UnoydTFrSF9KNjhaa094b1J1R3JBUXI3b2JPWFpqN3RjUQ?oc=5)
+
+---
+
+### [Which Patients With Atopic Dermatitis Could Benefit From JNJ-7528? - Dermatology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGxfSkdscGZ3V2tlSjI4aWV1T09jdjZhd1JXemowd1kwYnZkRXFVOHUxblVzRDJxbmw3YmNKNHpsRWRJZ1lWSmszVWQ4R1RlcFJseEw3TEExQno2aHVNUnBQQkNsMjl1dGQxWlpOdmNiWGhTUmQwMFJhZ0tQc0MwUTdpZ2dJOE15eUhWUGlGTWRvRlFVNV9YQ1pn?oc=5)
+
+2026-12-04 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGxfSkdscGZ3V2tlSjI4aWV1T09jdjZhd1JXemowd1kwYnZkRXFVOHUxblVzRDJxbmw3YmNKNHpsRWRJZ1lWSmszVWQ4R1RlcFJseEw3TEExQno2aHVNUnBQQkNsMjl1dGQxWlpOdmNiWGhTUmQwMFJhZ0tQc0MwUTdpZ2dJOE15eUhWUGlGTWRvRlFVNV9YQ1pn?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Esketamine. 2 predicted indications."
 permalink: /news/esketamine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Esketamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Esketamine?">
-<strong>Esketamine</strong> currently has <strong>36 news articles</strong>, with 2 predicted indications.
+<strong>Esketamine</strong> currently has <strong>37 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Esketamine with the latest h
 <p><a href="{{ '/drugs/esketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (37)
+
+### [Así funciona la neuromodulación al servicio de la salud cerebral y emocional - La Razón](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaUlMRDdyeEVoTjM0YjZDSUFfWVpuTk9XU280SlByc3M1VkY4YjZoeWtoSEVUUk56WUplalVnV01WeXJpV1lPSGdvc3J0RkdJdDF4bnhUako5Y2lfOGlZTHdNOHA2eHdVZ3JVVV9kNWpienVmemZIQ2NHWHVQQ3JtYm9MMjJpNXpwZ0hsSlg2cE1ZVU9WZy1idzRPQlFfUmRlNXFYSkdzMEN6eldjY21oMzAxRUhMR0lVQXk4eHR1TVY3dlJCTkE0UdIB3AFBVV95cUxPcWllVTExd1lLckNwS0owcUtTWkxjbExHVXJiaU9ONEltUFdEOUQ3ZGtWcWFpYnF5b2dPU0VWSjBrVEkxNjZGZ0dQSWt5T19WMXJibXZwSzZoWnp5dUhrTDh1MFRlTVE4MXJUSy1CdzZma2ltNS14blVUYU1zM1dQYm5vV3pjZnZQWDRzVW53UHhIT1dhRXQzR1JkSXhVTEJMZlhOdXlCNklQWDVIQXJBaHRUcjIybnFEOXgtRVliaVkyTGtWSGRFU2lpNGsxZ2dIS1VJaUo4VVFNOVhn?oc=5)
+
+2026-12-07 <span class="news-indication-tag">depresión</span>
+
+<span class="news-basis">Link: “depresión” → original (approved) indication</span>
+
+Source: [La Razón](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaUlMRDdyeEVoTjM0YjZDSUFfWVpuTk9XU280SlByc3M1VkY4YjZoeWtoSEVUUk56WUplalVnV01WeXJpV1lPSGdvc3J0RkdJdDF4bnhUako5Y2lfOGlZTHdNOHA2eHdVZ3JVVV9kNWpienVmemZIQ2NHWHVQQ3JtYm9MMjJpNXpwZ0hsSlg2cE1ZVU9WZy1idzRPQlFfUmRlNXFYSkdzMEN6eldjY21oMzAxRUhMR0lVQXk4eHR1TVY3dlJCTkE0UdIB3AFBVV95cUxPcWllVTExd1lLckNwS0owcUtTWkxjbExHVXJiaU9ONEltUFdEOUQ3ZGtWcWFpYnF5b2dPU0VWSjBrVEkxNjZGZ0dQSWt5T19WMXJibXZwSzZoWnp5dUhrTDh1MFRlTVE4MXJUSy1CdzZma2ltNS14blVUYU1zM1dQYm5vV3pjZnZQWDRzVW53UHhIT1dhRXQzR1JkSXhVTEJMZlhOdXlCNklQWDVIQXJBaHRUcjIybnFEOXgtRVliaVkyTGtWSGRFU2lpNGsxZ2dIS1VJaUo4VVFNOVhn?oc=5)
+
+---
 
 ### [Estudio identifica 56 genes asociados a la depresión adolescente y su relación con la pubertad - El Mostrador](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZ0d0WkljUmlzcWZJZU8xdUUyNUNRN1ZZQkFVb2dmRjVwQjFMOHNaaXRVT2xJRHhETGxUVE5iMENjX1pGUDdpV3ZKcWZlSDJSSXpCWjY3ZFIyNTNGQnluNW9KOEdfM01pUWQ1MmRqanFCNndRM284LXBQX3FNamRvb01JdHlYOXdxNlhEd096cGtXcy0zX3NjNUt3QlhOZHAyZVU0ZjdCc09hbWZfV21GRllEVU05UTdkbHBWODkyYUFUVl9rejZFelItSm9QbDZqWkxtMUN5VzVZVDVHS3RKMHVRSVdGeE9rNE12RDhPeTY?oc=5)
 

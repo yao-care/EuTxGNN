@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Prasugrel. 9 predicted indications."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Prasugrel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Prasugrel?">
-<strong>Prasugrel</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
+<strong>Prasugrel</strong> currently has <strong>12 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,13 @@ This page combines the AI-predicted indications for Prasugrel with the latest he
 <li>homozygous familial hypercholesterolemia</li>
 <li>hypoalphalipoproteinemia</li>
 <li>brachydactyly-syndactyly syndrome</li>
-<li>leprosy</li>
+<li class="indication-matched">leprosy<span class="indication-tag">📰 leprosy</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (12)
 
 ### [Not all puzzle games have to be mind-bending migraines, some can just be straightforward fun like Woodo - PC Gamer](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbzM1SmRNU3VSTklPWXMzeGJQNk1xamxaTFM2X1BrVmxZNGdkUGNxWGctZE56OUxkZEhxd1FUN1phUHBGNEtKV3hlNU5zREdla21tLUxmZm10TjZFWE9UWUk2TVR0TjBYeHRwZmFGbzR5eEF0cjFtenBxb0NxakI4ZzFGdHNLR0tQSFFJeGdodVpDYUZvN0thdElxQVNzdHJnSjBsQThTelQwd1k5UUVhdHFEU015VmZ4amhJOVJMdmFHdUxKZW9yS2Y1NlNnQXU2alFvR1ZIdw?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Prasugrel with the latest he
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [PC Gamer](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbzM1SmRNU3VSTklPWXMzeGJQNk1xamxaTFM2X1BrVmxZNGdkUGNxWGctZE56OUxkZEhxd1FUN1phUHBGNEtKV3hlNU5zREdla21tLUxmZm10TjZFWE9UWUk2TVR0TjBYeHRwZmFGbzR5eEF0cjFtenBxb0NxakI4ZzFGdHNLR0tQSFFJeGdodVpDYUZvN0thdElxQVNzdHJnSjBsQThTelQwd1k5UUVhdHFEU015VmZ4amhJOVJMdmFHdUxKZW9yS2Y1NlNnQXU2alFvR1ZIdw?oc=5)
+
+---
+
+### [Trial subanalysis finds no significant PPI link to prasugrel monotherapy outcomes](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOXpoS21LLVd5ZFlQVnhyei1yYWM4aE8tSUFMMThiV0VzTXFOdkdlVkQ0S0xOUGYzVlNzRTF2MzNEWWFSTjU0RmtTRG4xY3Fobk9XdFRMNlZiWWRDZHpldWMxbXJIQUxNN2tQVE9PaTFKYzZvUF9Zdng0bjBsVEVLb1Q0d0tZOFBzVlF3Sk1FRzBHUUZ4WFBSck8zYWg4OTY5REthQjVoR0hpdw?oc=5)
+
+2026-12-06 <span class="news-drug-tag">Prasugrel</span>
+
+<span class="news-basis">Link: “prasugrel” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOXpoS21LLVd5ZFlQVnhyei1yYWM4aE8tSUFMMThiV0VzTXFOdkdlVkQ0S0xOUGYzVlNzRTF2MzNEWWFSTjU0RmtTRG4xY3Fobk9XdFRMNlZiWWRDZHpldWMxbXJIQUxNN2tQVE9PaTFKYzZvUF9Zdng0bjBsVEVLb1Q0d0tZOFBzVlF3Sk1FRzBHUUZ4WFBSck8zYWg4OTY5REthQjVoR0hpdw?oc=5)
 
 ---
 
@@ -100,6 +110,26 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3anZha2NM
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [India Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFNtUzlqS1RpZ3JlQlBoZnhVVnlJZEEzWnN3eUVjMGZRZE1fNTk4VnZfWVRtcU9TVnd4S2d4dkR5eDQwTXhEbHYzSlRIUzZlUUNvSzI2ekQtWkw4MmRMR2ZvV2xCV3UwOUVNVHV5cGZIWnlpSWZ6eThEdTdxMGVTeXR3WG8yTUxYUDNZaXRWYVZnWmlFbnlGSVRWWjc3NzNnSXRSQW9vXzJIRldJYnhZN05ieFpEbjNrZmVIRnphaHpDQVFNRXluUtIBzgFBVV95cUxQbGZXSl9FS0dHLXF6YTVScF9RTWEySDFMRUt5Rnd5RG02MXp6ZTFYTGNDNW1oT1Z2S0dFc0NTc3pKb3Zibl91ZGZ2V2xIQmZiR3NBRDdIWjVRNEk1TnRKSENhUmNlVFVqbktnUjNRSE93ZDFOV0phT1FWWjRrdk0wb1JQNUY5REZDSW1XTHI2ekZORDVBR2dkNWIxLTJPN3diNzR6dlpjdlgwY195UHBDRDVhWFBDME05dllXVHU5ZjVYeFdGeFM0RlRvb1lUQQ?oc=5)
+
+---
+
+### [Mistaking it for common dermatitis, the man contracted leprosy for two years.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
+
+2026-12-03 <span class="news-indication-tag">leprosy</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
+
+---
+
+### [Leprosy has not completely "disappeared" and is easily mistaken for dermatitis.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHZyQkF4SzNUcnp1bHlHbTNmYW4wODdkeGxkU2FtN1p3cVJDREpqbFZmSDJxMDRFRWZKU2M4TUMwcUl6cGFIRXRac1V6cDQ2cTBzTEppd0E3djE5X2hidmxFVHpLTzNPUjQ3Skt5U3FmNEJGMUY1OGpEdkR2YmVZMzF6NGZIZ0k?oc=5)
+
+2026-12-03 <span class="news-indication-tag">leprosy</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHZyQkF4SzNUcnp1bHlHbTNmYW4wODdkeGxkU2FtN1p3cVJDREpqbFZmSDJxMDRFRWZKU2M4TUMwcUl6cGFIRXRac1V6cDQ2cTBzTEppd0E3djE5X2hidmxFVHpLTzNPUjQ3Skt5U3FmNEJGMUY1OGpEdkR2YmVZMzF6NGZIZ0k?oc=5)
 
 ---
 

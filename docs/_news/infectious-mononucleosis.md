@@ -3,9 +3,9 @@ layout: default
 title: "mono (infectious mononucleosis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about mono (infectious mononucleosis). 17 articles, 1 related drugs."
+description: "Health news about mono (infectious mononucleosis). 18 articles, 1 related drugs."
 permalink: /news/infectious-mononucleosis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # mono (infectious mononucleosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about mono (infectious mononucleosis)?">
-<strong>mono (infectious mononucleosis)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
+<strong>mono (infectious mononucleosis)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “mono” and lists the 
 </ul>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [Paraguay registra 17 casos de mpox en una semana y eleva el balance anual a 47](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNzREWFUwRU5EQThTSkNWQ2MtZmpnSVJYbWlkMUZMTlF3ZE9pbXBCQkY0OHBpMXFreWFlN0NLSVRNTy0tY1djZkUtZ3dWMEthT3FoMzZzMkswTjhoOURmcXplcXM5TG9iOXRvekFvc3NFVmt0TmhPZFdvUThFeHhiUDFVcVZCRmExX2NGeHlnZU9wU0tCRHRiRDEwd0ZWV2NsNkFzRHRIcTVLMXNyZWZ5elVaT0RNMFM3RjFrSy1tU1g0QXR1NTFVMlpQak0wTHAtMEtWQjFVRQ?oc=5)
+
+2026-12-06
+
+Source: [Le360](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNzREWFUwRU5EQThTSkNWQ2MtZmpnSVJYbWlkMUZMTlF3ZE9pbXBCQkY0OHBpMXFreWFlN0NLSVRNTy0tY1djZkUtZ3dWMEthT3FoMzZzMkswTjhoOURmcXplcXM5TG9iOXRvekFvc3NFVmt0TmhPZFdvUThFeHhiUDFVcVZCRmExX2NGeHlnZU9wU0tCRHRiRDEwd0ZWV2NsNkFzRHRIcTVLMXNyZWZ5elVaT0RNMFM3RjFrSy1tU1g0QXR1NTFVMlpQak0wTHAtMEtWQjFVRQ?oc=5)
+
+---
 
 ### [MONO NO AWARE Interview: Why Passion Tours Leaves Messages Behind](https://news.google.com/rss/articles/CBMib0FVX3lxTFBqTUlqVHpyT3M2TERjdGJpd3FlVFNmYmhkQTNvM2RwWW45dURMczBzVTVLWVVXQW1rU255SFUtM3hjVXppNktmVEFad0pqWW1PeWcwQWpRcGFYNkJ3TlZzckxZRHNXNTVTRnpwYVpDOA?oc=5)
 

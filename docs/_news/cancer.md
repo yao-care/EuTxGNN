@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about Krebs (cancer). 50 articles, 19 related drugs."
 permalink: /news/cancer/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Krebs (cancer) News
@@ -49,6 +49,22 @@ This page brings together the latest health news about “Krebs” and lists the
 
 ## Related News (50)
 
+### [I found out I had incurable bowel cancer at 21 - you're never 'too young'](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzVWp5RUllMVBaS2JvRGxrTFpoQUtDNS1PR2dkY3JTMnBDMnhORWpUNERYQ3FMRjQ0Qi1XTDZkcjZocHFFaTRqbGJQV0ZQUEp2ckRhOFBJVC03VXc?oc=5)
+
+2026-12-07
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzVWp5RUllMVBaS2JvRGxrTFpoQUtDNS1PR2dkY3JTMnBDMnhORWpUNERYQ3FMRjQ0Qi1XTDZkcjZocHFFaTRqbGJQV0ZQUEp2ckRhOFBJVC03VXc?oc=5)
+
+---
+
+### [Narrative review finds uneven clinical maturity across pancreatic cancer non-coding RNAs](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbGVWWkNYVWRnT0FWNW0xbEVJdVhjRXFjRFI1S1pSQ0d0UFZRMGVNbVFrbW10NEhZc1NlcGxPcWtNUmZDRTdPOFJzU3F6OTNMdjI3eFVELVZTSUY0T2FRUzFfQTkxaWx4UzFFOUJvaXI1bTRKVHhwNzVQcDJDNzNGeXRSeUNaaG5JQlRKTUNzNklPSDU1MUpVQmE2YWNubTVqMzRrRGtjQXByM01maUlPX3FNSQ?oc=5)
+
+2026-12-07
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbGVWWkNYVWRnT0FWNW0xbEVJdVhjRXFjRFI1S1pSQ0d0UFZRMGVNbVFrbW10NEhZc1NlcGxPcWtNUmZDRTdPOFJzU3F6OTNMdjI3eFVELVZTSUY0T2FRUzFfQTkxaWx4UzFFOUJvaXI1bTRKVHhwNzVQcDJDNzNGeXRSeUNaaG5JQlRKTUNzNklPSDU1MUpVQmE2YWNubTVqMzRrRGtjQXByM01maUlPX3FNSQ?oc=5)
+
+---
+
 ### [Cancer Drug Capecitabine Linked to Skin Growths](https://news.google.com/rss/articles/CBMikgFBVV95cUxNeDNiSjAzaVpnOHNRangyRE9ZQzJ2cXVBeVZOekFXMHJRa3RqZExad012NEhXcFliZEl0Y1NQSkVwUHcwVy1OelU4V1JfLURaX1M5V0NFaFBYVjNsbHZycm9Ua1RBNmwtbEZNVldYcmhLd010b1ZkQmNkNWZvTXc0b2UwNGhMd21zNjY2enRmY3VmUQ?oc=5)
 
 2026-12-06
@@ -70,6 +86,14 @@ Source: [PharmaDispatch](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdk
 2026-12-06
 
 Source: [STV News](https://news.google.com/rss/articles/CBMirwFBVV95cUxOb3RPRG4wOFFWaXlnUVpkbi0tTVJFWU1kRlRSLVdyM1dWSUFiSWFtWHZQY3hJTTdleWJuZEVGM1lwb3RiSk93SGtFTFlaWDNpVkZRSWZLOWNUNWZWRzBjVk52Z1Y3ZU1MelY4MnZOMTZtYnpFRlNrU1FLYmtFbjNUR21kZzBWQWNmd3Rib1pzcjU0cUlDSExIQVViQ0lHMTlSMnlWSTRLQzZlU2JzV0dF?oc=5)
+
+---
+
+### [Fumer du cannabis est « probablement cancérogène pour l'homme », selon l'OMS](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVktrd3BGMFBWMjctOXp6MVNyb3ViYnQ4TlFpZ3ZvaFE4bmM4bUdRRDl6OUN1UFFJY2RlNXdRTEVWeWNpcEZ6TnlpQ3dvUENsM1E1bTB1aHU1XzBtWFhGenJNSHQ2UmZYamJxVE1ZYVRFcFJRTFU3ZVQ1ODVwcDNlSzdhUDZaTi1wakF2cjVPZXRNYTRGTDdLUUphSll5UVpJeWNERnM2dmJMeXc?oc=5)
+
+2026-12-06
+
+Source: [Linfo.re](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVktrd3BGMFBWMjctOXp6MVNyb3ViYnQ4TlFpZ3ZvaFE4bmM4bUdRRDl6OUN1UFFJY2RlNXdRTEVWeWNpcEZ6TnlpQ3dvUENsM1E1bTB1aHU1XzBtWFhGenJNSHQ2UmZYamJxVE1ZYVRFcFJRTFU3ZVQ1ODVwcDNlSzdhUDZaTi1wakF2cjVPZXRNYTRGTDdLUUphSll5UVpJeWNERnM2dmJMeXc?oc=5)
 
 ---
 
@@ -434,30 +458,6 @@ Source: [BBC](https://news.google.com/rss/articles/CBMijAFBVV95cUxQaFotSU1LRUREN
 2026-12-04
 
 Source: [The Times](https://news.google.com/rss/articles/CBMinwFBVV95cUxORXdwU0JLS2Fzd1hIOEZXQXFuWjBJR3dFZW55NHI1WENacFFIelB0bmdHVFpvSlpEN3luR3hKYjJDUXJzWkQ5MHdfWE9Yd1NMb3prSzdzVTZ4WkpnQTlOMU9IczBYWURlbENLYzJjaVp5UWt2QzUxeDBPTmpFamVIcHRud1c0Q1hucl82U3ZKaHRod01kMFIyb2wtUUZlNUE?oc=5)
-
----
-
-### [Poorly Differentiated Thyroid Carcinoma: Isabella’s Story - Children's Hospital of Philadelphia](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRmZLek1mRnU0SUZYSWRFeVNmSkdJS3drbEwwQkx6REtMVW5QVk1nUXJSQXdvTHFYRWdtSmtKMWxYdElNQ0l6MHIyVkJ4MG8tb01zTEV6anRUQ0Q1T0ZBVUNBSG5jOUJHX2lZUHJ0N2pzQkFMRThmajNhUkpIUlFlOUZ3anQ3OHBhdzdra1lYa3h1aW9HbUtjZmloUTc2bldpOTY5aWpoaWh5WGl5ZTBsUVNaY05raEs0N1E?oc=5)
-
-2026-12-04
-
-Source: [Children's Hospital of Philadelphia](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRmZLek1mRnU0SUZYSWRFeVNmSkdJS3drbEwwQkx6REtMVW5QVk1nUXJSQXdvTHFYRWdtSmtKMWxYdElNQ0l6MHIyVkJ4MG8tb01zTEV6anRUQ0Q1T0ZBVUNBSG5jOUJHX2lZUHJ0N2pzQkFMRThmajNhUkpIUlFlOUZ3anQ3OHBhdzdra1lYa3h1aW9HbUtjZmloUTc2bldpOTY5aWpoaWh5WGl5ZTBsUVNaY05raEs0N1E?oc=5)
-
----
-
-### [DISTINCT-I Phase 2 Trial: Kidney-Preserving Strategy in High-Risk Upper Tract Urothelial Carcinoma](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0Y25jVU5hcVloLXE1V3VqVlAwWms5ZUVyTldfSVdhM0RSQUZfeFI5a3hoUFFxOTNiNFNwWmUxU3RfN3ZtbU1rNzJwUWt1QmI1TjhRUU5fLVctLTJOSHprSU9fOTdrZw?oc=5)
-
-2026-12-04
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0Y25jVU5hcVloLXE1V3VqVlAwWms5ZUVyTldfSVdhM0RSQUZfeFI5a3hoUFFxOTNiNFNwWmUxU3RfN3ZtbU1rNzJwUWt1QmI1TjhRUU5fLVctLTJOSHprSU9fOTdrZw?oc=5)
-
----
-
-### [Jaclyn Smith on Life After Breast Cancer: “Don’t Postpone Happiness”](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HQVFQNXJBZXJUeExRa2J2QThvOGV4cXA2UVBYSV9SYkFXTEJtTWZrQXBmazZ1Yl9vdUdnbDZieGpiQnhubFNCNmotLV9oSzUyUXNEcEl2ME1IRkY3bktySm9hbXY?oc=5)
-
-2026-12-04
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HQVFQNXJBZXJUeExRa2J2QThvOGV4cXA2UVBYSV9SYkFXTEJtTWZrQXBmazZ1Yl9vdUdnbDZieGpiQnhubFNCNmotLV9oSzUyUXNEcEl2ME1IRkY3bktySm9hbXY?oc=5)
 
 ---
 

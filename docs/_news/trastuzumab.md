@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Trastuzumab. 6 predicted indications."
 permalink: /news/trastuzumab/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Trastuzumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Trastuzumab?">
-<strong>Trastuzumab</strong> currently has <strong>30 news articles</strong>, with 6 predicted indications.
+<strong>Trastuzumab</strong> currently has <strong>31 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Trastuzumab with the latest 
 <p><a href="{{ '/drugs/trastuzumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [Llega a España una nueva opción terapéutica que amplía las posibilidades de tratamiento del cáncer gástrico avanzado](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcTRLZkxDRXFLejBFNDdxMFpKU1AyWkVzakFscDRyVWRweWtwVVZYdTdYU2Z0RjFEODZPaDNpb19pWHJmQ0liWElGdk5ZUGRYaXJnWlRZZzBEQ2hqbUJ1TEFwXzZUQ09SX1lROF85OG15T0x1OXhNQVJ1NFpvdVFLUGtBRUkxMjJOR3lKOEIzbmUtaTBoaFVobzNpUmswTUZ2Q0ZHVUVYVkZHQ3dxdE0zdGE2Q0pZWGU1czFNSGR5OGk0WlcyajQ4M01tRmZZOFJPWEdubVhvUWtzQVctMEdmLXNheXN6T3I4UUlHTTZR0gHzAUFVX3lxTE9KLUgtaFBrbTN3dFZZSzlaNDNPZDBKazd3SHFCVGVhZU1UQWxrRjNVZnVhUXZ3QjE1T1BxVEl3MFE2aW02aGc0dng3ZG1Sa0tkMkdyNWpjdnVGeGxRRWI3THJ5RW8zVWc0TlM2aWxPaS1tbW1wR0VnSnNJRVRtQUNQUTNJSjJrdFZTaC1CYmlod21DYmJpbDhUZ3g2VmxIeVRVeU51bUpPZGJxOXM3Zk1uOWdOaFprNEg4cTIwbW5DWWV3OUZqeDRSZ2t5YzlaMEZqb3VLNnJWNV9OU1NIbE1TQ2pMMDloSm1hMkN5cTdIZlRTWQ?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Trastuzumab</span>
+
+<span class="news-basis">Link: “trastuzumab” → the news mentions this drug</span>
+
+Source: [Vozpopuli](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcTRLZkxDRXFLejBFNDdxMFpKU1AyWkVzakFscDRyVWRweWtwVVZYdTdYU2Z0RjFEODZPaDNpb19pWHJmQ0liWElGdk5ZUGRYaXJnWlRZZzBEQ2hqbUJ1TEFwXzZUQ09SX1lROF85OG15T0x1OXhNQVJ1NFpvdVFLUGtBRUkxMjJOR3lKOEIzbmUtaTBoaFVobzNpUmswTUZ2Q0ZHVUVYVkZHQ3dxdE0zdGE2Q0pZWGU1czFNSGR5OGk0WlcyajQ4M01tRmZZOFJPWEdubVhvUWtzQVctMEdmLXNheXN6T3I4UUlHTTZR0gHzAUFVX3lxTE9KLUgtaFBrbTN3dFZZSzlaNDNPZDBKazd3SHFCVGVhZU1UQWxrRjNVZnVhUXZ3QjE1T1BxVEl3MFE2aW02aGc0dng3ZG1Sa0tkMkdyNWpjdnVGeGxRRWI3THJ5RW8zVWc0TlM2aWxPaS1tbW1wR0VnSnNJRVRtQUNQUTNJSjJrdFZTaC1CYmlod21DYmJpbDhUZ3g2VmxIeVRVeU51bUpPZGJxOXM3Zk1uOWdOaFprNEg4cTIwbW5DWWV3OUZqeDRSZ2t5YzlaMEZqb3VLNnJWNV9OU1NIbE1TQ2pMMDloSm1hMkN5cTdIZlRTWQ?oc=5)
+
+---
 
 ### [Metastatic breast cancer patients survive years longer after experimental treatment - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0hIbUtpLWVETFVMaEhwalpBTU9VeUlrRHFVNFh4bWFVRnFQQnlZR21OQUtkMWxrS0FiM0lrazdGT3JlVVlDYWg4WWhWQUROeE1XTUtla09xQWVZMWREYnlzOFlaZ3kyX1FnREVxR3hjUGlQNVVIamtWYzU4Zkh6ZS0wSFUtcmE0TjRNQnhn?oc=5)
 

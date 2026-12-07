@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Azathioprine. 7 predicted indications."
 permalink: /news/azathioprine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-07
 ---
 
 # Azathioprine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Azathioprine?">
-<strong>Azathioprine</strong> currently has <strong>1 news articles</strong>, with 7 predicted indications.
+<strong>Azathioprine</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Azathioprine with the latest
 <p><a href="{{ '/drugs/azathioprine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Nearly 10,000 patients reveal what really works for knee arthritis pain - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9xbklOQ1lYdDRrSmVKMmhpTFlrRnNTdXNRX0t5RVFoemI4a1Fad3h3TXcxRFBMbmJac0tVaktPeTRmRXRMOUdPLVhLTXhGd0stMF85UWo0YUpaSWxVMFVOb1k1aFMwekk5azNLYmFFYw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9xbklOQ1lYdDRrSmVKMmhpTFlrRnNTdXNRX0t5RVFoemI4a1Fad3h3TXcxRFBMbmJac0tVaktPeTRmRXRMOUdPLVhLTXhGd0stMF85UWo0YUpaSWxVMFVOb1k1aFMwekk5azNLYmFFYw?oc=5)
+
+---
 
 ### [Millions Turn to Turmeric for Joint Pain. Does It Really Work?](https://news.google.com/rss/articles/CBMijwFBVV95cUxNd0tIR3dZZXFTZXljR0hpVXU2TW5MTTFuaGh4Ry04N3ZJY2h6bmFyc3JRX0VaNlVkX0ZEcW1pcmhiQlhONVNpM2NfcG1zWXNGM1ZkZGNIU0dBRmVWWUxpWmdvQTFTa0hGM3BSZ2J5aEdIVzNTb0Q1ajQ3WGdxRFFxNExRRU4tLUNfaWxJZ0Jpdw?oc=5)
 

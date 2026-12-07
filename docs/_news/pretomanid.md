@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pretomanid. 5 predicted indications."
 permalink: /news/pretomanid/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Pretomanid News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Pretomanid?">
-<strong>Pretomanid</strong> currently has <strong>3 news articles</strong>, with 5 predicted indications.
+<strong>Pretomanid</strong> currently has <strong>9 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Pretomanid with the latest h
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (5)</strong>:<ul>
 <li class="indication-matched">candidiasis<span class="indication-tag">📰 candidiasis</span></li>
-<li>leprosy</li>
+<li class="indication-matched">leprosy<span class="indication-tag">📰 leprosy</span></li>
 <li class="indication-matched">coronary artery disease<span class="indication-tag">📰 coronary artery disease</span></li>
 <li>myocardial ischemia</li>
 <li>anomalous left coronary artery from the pulmonary artery</li>
@@ -37,7 +37,47 @@ This page combines the AI-predicted indications for Pretomanid with the latest h
 <p><a href="{{ '/drugs/pretomanid/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (9)
+
+### [Drug-Coated Balloon-Only Percutaneous Coronary Intervention (PCI) for Diffuse Left Anterior Descending Coronary Artery Disease (8-9 cm): A Case Report With Six-Month Angiographic Follow-Up](https://news.google.com/rss/articles/CBMixAJBVV95cUxOYWFSMWtBT0xGTGg5bFMxRFl6R1ZsdXF1aUhCa21VbnNwRGd1ZXZNT0dCWDhvNnRIXzRLWjR4R0hfd0tUR0JHcVhZVFZFUTFJeF9kSnVZYnFjQzlJMlhzbGM0MlB0Nk9JVndzYmJ6RWFWeExteWIxbk9zbG1KbWhocmIzcVZXekMwS3J2bzMwaWhEdmZDVF9OdU16U2JPdi14cG9SbUFPOWhXdEVQeldtV3JTbHVxZmQ4VHNTczA4aDV6N3l5SlVQSFBvY1M1YUVMVUV1YmM1MGIwSWlLd2VMeGp4clBuYmpYRER0MUhwcWYweHBMeDl3VkJwRS1iWFhXa0pIOHdSRXRrcVlnYmtXdnlTSElFSUZWWTJhS0E1cGdCUGpXblF6dngzcGhQTzBqdVM4c2pRRThBb3ktaG9Sbm1JSE8?oc=5)
+
+2026-12-07 <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMixAJBVV95cUxOYWFSMWtBT0xGTGg5bFMxRFl6R1ZsdXF1aUhCa21VbnNwRGd1ZXZNT0dCWDhvNnRIXzRLWjR4R0hfd0tUR0JHcVhZVFZFUTFJeF9kSnVZYnFjQzlJMlhzbGM0MlB0Nk9JVndzYmJ6RWFWeExteWIxbk9zbG1KbWhocmIzcVZXekMwS3J2bzMwaWhEdmZDVF9OdU16U2JPdi14cG9SbUFPOWhXdEVQeldtV3JTbHVxZmQ4VHNTczA4aDV6N3l5SlVQSFBvY1M1YUVMVUV1YmM1MGIwSWlLd2VMeGp4clBuYmpYRER0MUhwcWYweHBMeDl3VkJwRS1iWFhXa0pIOHdSRXRrcVlnYmtXdnlTSElFSUZWWTJhS0E1cGdCUGpXblF6dngzcGhQTzBqdVM4c2pRRThBb3ktaG9Sbm1JSE8?oc=5)
+
+---
+
+### [Gio Benitez reveals coronary artery disease diagnosis: ‘I feel totally fine’](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Yc2dNUG1MSnZEQ0tzNWhkRjA1aUUtSlgwRHZYOHBjZ3IxSWV3Ujh5WEdHelV1dzFQYXUtWnFQSE5IcmRUVmdLX1NfVnpwcm0w?oc=5)
+
+2026-12-06 <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Yc2dNUG1MSnZEQ0tzNWhkRjA1aUUtSlgwRHZYOHBjZ3IxSWV3Ujh5WEdHelV1dzFQYXUtWnFQSE5IcmRUVmdLX1NfVnpwcm0w?oc=5)
+
+---
+
+### [Athlon develops AI to assess coronary artery disease from ECG data](https://news.google.com/rss/articles/CBMiggFBVV95cUxQNEl2T3g5ZUVNTE9HejZrU3FwUXpzaXY0bkRnUkw4OFZLTnYzWXZnMl9naTlaYkE4ZzFMNkFQR083Tzdzb0tWZzdoampTS0ZNdUhzWHh3RzhuSkZpTS1SUGhrbnctWlo1SDlQSDVnUnJXQ3EzdTltbjN4bHhDSFBYcEp30gGWAUFVX3lxTFBCX2JJalYwR0UzVzl1LU1PY2dmLU95cmJPWVg2MnZTTXFFSmZqQndfX2NrMWs1Sy11MzR1OW1tTjhJS2hiVDF0Y0YtYzNjcXBFV0xpdElCR2hZM2NlYm9DazVvZUhfV1c5bFdOVHBZSDY0Vm5yQkZoaUJfNXF3SkYtcEszVHd2bnJSYzd5VkJfaEpPLWdrUQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiggFBVV95cUxQNEl2T3g5ZUVNTE9HejZrU3FwUXpzaXY0bkRnUkw4OFZLTnYzWXZnMl9naTlaYkE4ZzFMNkFQR083Tzdzb0tWZzdoampTS0ZNdUhzWHh3RzhuSkZpTS1SUGhrbnctWlo1SDlQSDVnUnJXQ3EzdTltbjN4bHhDSFBYcEp30gGWAUFVX3lxTFBCX2JJalYwR0UzVzl1LU1PY2dmLU95cmJPWVg2MnZTTXFFSmZqQndfX2NrMWs1Sy11MzR1OW1tTjhJS2hiVDF0Y0YtYzNjcXBFV0xpdElCR2hZM2NlYm9DazVvZUhfV1c5bFdOVHBZSDY0Vm5yQkZoaUJfNXF3SkYtcEszVHd2bnJSYzd5VkJfaEpPLWdrUQ?oc=5)
+
+---
+
+### [Researchers Find Mammogram Notification May Help Identify Undiagnosed Coronary Artery Disease - Imaging Technology News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObUhwTllQUlA1emhUbFJvb1MtRkZQaExOZVVMaEozUnpKdVpHVlFKbjUycXBhQnNIRVc5cVF6YnNlVHpiQWwtMXNKRDY0clVuenFLa3JPV2pnODFCRmxUbUZBNUdndlh4QzBnazZYS2lkLUx4MGhXRXFYSnlXUmpPMjZOdTBnSDZ1Mkp4akJDeG1hSFI3Vk54b1F0cXJfUkVHMFZjNlMySnhVd2hRdFpNaVpOdTdyZzUtV3hR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Imaging Technology News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObUhwTllQUlA1emhUbFJvb1MtRkZQaExOZVVMaEozUnpKdVpHVlFKbjUycXBhQnNIRVc5cVF6YnNlVHpiQWwtMXNKRDY0clVuenFLa3JPV2pnODFCRmxUbUZBNUdndlh4QzBnazZYS2lkLUx4MGhXRXFYSnlXUmpPMjZOdTBnSDZ1Mkp4akJDeG1hSFI3Vk54b1F0cXJfUkVHMFZjNlMySnhVd2hRdFpNaVpOdTdyZzUtV3hR?oc=5)
+
+---
 
 ### [How Targeted Medical Nanobots and Nanoparticles Could Clear Blocked Arteries Without Open Surgery](https://news.google.com/rss/articles/CBMijwFBVV95cUxOdHY5VFFCMEZjcEhLYlVCaTdHTUI0WFo2Q3NwZ2w0enRwdnBWU3otaHd6WTdPczRYaG12QVZ2LU1aTzByTjY4c0RvVGtoTHdDOWxsM2dSS3plX000X2tnQjNPbFhhbGcyZDJiall0eWZLbjg3Z0xLckNqS1FBbHdnYmtlU2xZbTJYcWRtcFotYw?oc=5)
 
@@ -46,6 +86,26 @@ This page combines the AI-predicted indications for Pretomanid with the latest h
 <span class="news-basis">Link: “blocked arteries” → predicted indication “coronary artery disease” (L5)</span>
 
 Source: [Engineerine](https://news.google.com/rss/articles/CBMijwFBVV95cUxOdHY5VFFCMEZjcEhLYlVCaTdHTUI0WFo2Q3NwZ2w0enRwdnBWU3otaHd6WTdPczRYaG12QVZ2LU1aTzByTjY4c0RvVGtoTHdDOWxsM2dSS3plX000X2tnQjNPbFhhbGcyZDJiall0eWZLbjg3Z0xLckNqS1FBbHdnYmtlU2xZbTJYcWRtcFotYw?oc=5)
+
+---
+
+### [Mistaking it for common dermatitis, the man contracted leprosy for two years.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
+
+2026-12-03 <span class="news-indication-tag">leprosy</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
+
+---
+
+### [Leprosy has not completely "disappeared" and is easily mistaken for dermatitis.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHZyQkF4SzNUcnp1bHlHbTNmYW4wODdkeGxkU2FtN1p3cVJDREpqbFZmSDJxMDRFRWZKU2M4TUMwcUl6cGFIRXRac1V6cDQ2cTBzTEppd0E3djE5X2hidmxFVHpLTzNPUjQ3Skt5U3FmNEJGMUY1OGpEdkR2YmVZMzF6NGZIZ0k?oc=5)
+
+2026-12-03 <span class="news-indication-tag">leprosy</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHZyQkF4SzNUcnp1bHlHbTNmYW4wODdkeGxkU2FtN1p3cVJDREpqbFZmSDJxMDRFRWZKU2M4TUMwcUl6cGFIRXRac1V6cDQ2cTBzTEppd0E3djE5X2hidmxFVHpLTzNPUjQ3Skt5U3FmNEJGMUY1OGpEdkR2YmVZMzF6NGZIZ0k?oc=5)
 
 ---
 

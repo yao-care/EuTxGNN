@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cabazitaxel. 10 predicted indications."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Cabazitaxel News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 </div>
 
 ## Related News (50)
+
+### [Aidshilfe an Ostsee am Limit: HIV-Tests und Beratungen kaum noch zu schaffen](https://news.google.com/rss/articles/CBMizwFBVV95cUxOYzRIXy1ic1E4YjJCSnVUbEtwUjN6THk5d2VLUTJ0eGpESEtCTWhxVFFhM1hMRHVhS2JxR0ZOT0gwdUFJZFBfdWNFVE5TejQ2eEZmQU1ZOEJCdW1DVkV5SWpMMWNxSEpsVmNGU0xsVllwdVY5YnR2alZTbEhPLXFSRnczdjI2bUtCbm9lemR6WUJxWVMzUHVpNXphaUNYZzVnYWd5U0YxOVpoU1hVVzlsLW5mdTFENG94bkxiWmh5YjNiaXk2XzVRT1NkOEZhbjQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Nordkurier](https://news.google.com/rss/articles/CBMizwFBVV95cUxOYzRIXy1ic1E4YjJCSnVUbEtwUjN6THk5d2VLUTJ0eGpESEtCTWhxVFFhM1hMRHVhS2JxR0ZOT0gwdUFJZFBfdWNFVE5TejQ2eEZmQU1ZOEJCdW1DVkV5SWpMMWNxSEpsVmNGU0xsVllwdVY5YnR2alZTbEhPLXFSRnczdjI2bUtCbm9lemR6WUJxWVMzUHVpNXphaUNYZzVnYWd5U0YxOVpoU1hVVzlsLW5mdTFENG94bkxiWmh5YjNiaXk2XzVRT1NkOEZhbjQ?oc=5)
+
+---
 
 ### [Aids, cure e abitudini: "L'uso costante del preservativo non è ancora una regola scontata tra i più giovani"](https://news.google.com/rss/articles/CBMirwFBVV95cUxOX1ZPcWlZYVlmVjZjNWlMdkl0TWQ4VlRoQmhJdFJBRldGem0zMHY2Wlo4WjJrRFBjR1JtUENOYzIyLVFISVdiaS1wS05hTjg4T2VfZ1BGOTJwS3dFSEpzSzFhV0Mwa2M4YlV5X2ZuXzVkd1VxMGVrMnhwZGRUcWNrNXlvMGhKR0VqM2pXTEZaY29ZWGpYcHNqWVFmVmFqZ0NJODZCenRwd21CdTFQUVRz?oc=5)
 
@@ -331,16 +341,6 @@ Source: [World Health Organization (WHO)](https://news.google.com/rss/articles/C
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Watson.de](https://news.google.com/rss/articles/CBMizAFBVV95cUxQWVRfbjZSZ2ZZbzdSWmQ4SjJQOTdxTkN1S0FfU0VYaDdta1VwNFVxX2hhMWkwYXZmd0w5RGZnRWJNNXVvdXhYaHhjeV8xV0xpNlVOTkd5cDNrZ1ZSSmplRE5DLXdubURzaDVRSDJkVEgwaTlodkVUVU9tM1dvUF9VUW93QjdPVHozeUJJUEZiSDVXd3lnR3FxdlY4Y29mZG9PazhocnRuYzV3M2oyb1pUdjd0SHVvVWVuLXhmRS1LSGdhZTZkZVVCc2lBVUs?oc=5)
-
----
-
-### [Schutz vor sexuell übertragbaren Krankheiten: neue anonyme Warn-App](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdV9yaXRfaUJPZFF1b3YzZTlfMmtaZmdBSXU5XzdJb3lYUjRsRlJNR3l6STJ5MUNmeWxJYjBoanhMNUNjY2FHLWJ6X01Wc05oc1JiODhiX3VzZFg3cmpnQ0tjMExHd2p6RWlYZGFVT21NOUlnWGxucUY5YkNzWGlsRE90SFlxb0Z1azdMQ25fTXlETUlYUjRuM2hvNy1pU2l2LW4w?oc=5)
-
-2026-12-03 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [www.siegessaeule.de](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdV9yaXRfaUJPZFF1b3YzZTlfMmtaZmdBSXU5XzdJb3lYUjRsRlJNR3l6STJ5MUNmeWxJYjBoanhMNUNjY2FHLWJ6X01Wc05oc1JiODhiX3VzZFg3cmpnQ0tjMExHd2p6RWlYZGFVT21NOUlnWGxucUY5YkNzWGlsRE90SFlxb0Z1azdMQ25fTXlETUlYUjRuM2hvNy1pU2l2LW4w?oc=5)
 
 ---
 

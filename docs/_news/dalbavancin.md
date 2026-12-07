@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dalbavancin. 10 predicted indications."
 permalink: /news/dalbavancin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Dalbavancin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Dalbavancin?">
-<strong>Dalbavancin</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
+<strong>Dalbavancin</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dalbavancin with the latest 
 <p><a href="{{ '/drugs/dalbavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Paraguay registra 17 casos de mpox en una semana y eleva el balance anual a 47](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNzREWFUwRU5EQThTSkNWQ2MtZmpnSVJYbWlkMUZMTlF3ZE9pbXBCQkY0OHBpMXFreWFlN0NLSVRNTy0tY1djZkUtZ3dWMEthT3FoMzZzMkswTjhoOURmcXplcXM5TG9iOXRvekFvc3NFVmt0TmhPZFdvUThFeHhiUDFVcVZCRmExX2NGeHlnZU9wU0tCRHRiRDEwd0ZWV2NsNkFzRHRIcTVLMXNyZWZ5elVaT0RNMFM3RjFrSy1tU1g0QXR1NTFVMlpQak0wTHAtMEtWQjFVRQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">mono</span>
+
+<span class="news-basis">Link: “mono” → predicted indication “infectious mononucleosis” (L5)</span>
+
+Source: [Le360](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNzREWFUwRU5EQThTSkNWQ2MtZmpnSVJYbWlkMUZMTlF3ZE9pbXBCQkY0OHBpMXFreWFlN0NLSVRNTy0tY1djZkUtZ3dWMEthT3FoMzZzMkswTjhoOURmcXplcXM5TG9iOXRvekFvc3NFVmt0TmhPZFdvUThFeHhiUDFVcVZCRmExX2NGeHlnZU9wU0tCRHRiRDEwd0ZWV2NsNkFzRHRIcTVLMXNyZWZ5elVaT0RNMFM3RjFrSy1tU1g0QXR1NTFVMlpQak0wTHAtMEtWQjFVRQ?oc=5)
+
+---
 
 ### [MONO NO AWARE Interview: Why Passion Tours Leaves Messages Behind](https://news.google.com/rss/articles/CBMib0FVX3lxTFBqTUlqVHpyT3M2TERjdGJpd3FlVFNmYmhkQTNvM2RwWW45dURMczBzVTVLWVVXQW1rU255SFUtM3hjVXppNktmVEFad0pqWW1PeWcwQWpRcGFYNkJ3TlZzckxZRHNXNTVTRnpwYVpDOA?oc=5)
 

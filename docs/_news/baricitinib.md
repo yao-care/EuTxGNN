@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Baricitinib. 2 predicted indications."
 permalink: /news/baricitinib/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Baricitinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Baricitinib?">
-<strong>Baricitinib</strong> currently has <strong>15 news articles</strong>, with 2 predicted indications.
+<strong>Baricitinib</strong> currently has <strong>16 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Baricitinib with the latest 
 <p><a href="{{ '/drugs/baricitinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Nearly 10,000 patients reveal what really works for knee arthritis pain - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9xbklOQ1lYdDRrSmVKMmhpTFlrRnNTdXNRX0t5RVFoemI4a1Fad3h3TXcxRFBMbmJac0tVaktPeTRmRXRMOUdPLVhLTXhGd0stMF85UWo0YUpaSWxVMFVOb1k1aFMwekk5azNLYmFFYw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9xbklOQ1lYdDRrSmVKMmhpTFlrRnNTdXNRX0t5RVFoemI4a1Fad3h3TXcxRFBMbmJac0tVaktPeTRmRXRMOUdPLVhLTXhGd0stMF85UWo0YUpaSWxVMFVOb1k1aFMwekk5azNLYmFFYw?oc=5)
+
+---
 
 ### [La artritis reumatoide se dispara en mayores de 60: los nuevos casos casi se triplican en tres décadas - La Nueva España](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSnM1cmozMmNlbllkYUJBWUEyYXR2STlWVFRKWnlqQ3FiVU5MSGM5enRFZ29jMEctSzBWbm1aSjhoR3RtUUhjUFByV2VQNUxoV1EwM3NyV091S1J1V0ktaExQeUtWbXRubEx3aXRFNHh3ajJjVnFkMVhPTkxRMWFYR2J4ZzNvbFFzX1diaTNLVHQzUFpHTjg0N2ZJZVcxS3htV2dSODBROUNDVXJYc1B6RFNZVdIBuAFBVV95cUxPdFVMTzV3VUxjS0NHMWp6X0FoYThoOENmZm1lYU9xQXhhSlZGT1NnT2RvT1hXTDJsQ3FiT1h4Mk0ybl83bkQ3RXREWFppdHM4MmpsMjFBZmJMckwwYWZKdWllZGZqT3lRMjRGRkl0dko0NHhZNXQ2bGRTbmViUm5uUHNkeno5ajJRX3FpSVRudG9DTVdsbGdTRDJhVXRiTml6azNQNFF1anIyRmlrWXdaUFpVVXY4VU9X?oc=5)
 

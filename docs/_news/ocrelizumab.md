@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Ocrelizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Ocrelizumab?">
-<strong>Ocrelizumab</strong> currently has <strong>25 news articles</strong>, with 5 predicted indications.
+<strong>Ocrelizumab</strong> currently has <strong>26 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
 
 ### [Northern Spain multiple sclerosis cohort shows nearly triple expected mortality](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZHJ6M3RpUWw4b3dKMEVBa3hzaTh5WFRDamwtRnVlN1VQeWVzd2ZVeTkwRVN0U0M3N2hIRDNCQ25DVGg3ZHptTlBNNndrMWU3eldURmZHZlhxRzZ5SUxtNDNaOHIyWjdhS3E3c3Bia1piLS1HNHZtUjZrc3BuQlpWOWFzZi01SGJZSFdrTmdKVkkyU1NCOU9DdEdpaVZCMTk5ZjhaalVUQQ?oc=5)
 
@@ -56,6 +56,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [Cambridge University Press & Assessment](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMk5XaTk2M3U2TzFuQlB0dktEanFkWXU0Tk9EV2hSY0JFRUNBbFdaeDdfUXhySFlmT25nSWhDQml4eTZiZk93c0N2LTBIcFhFVjVYVUJ5ZjZLMjNaeFpzNzNQSUF2dEVNay01dTJmVng1a3owUmdPUGRjYndXRWw3MXZDOTg0UHVybmdIT0tJeXkxWmdST0FqQ2pTMF92THM0cElCckVET1o2dWwtQ1lpekxEbnBudGwzam9MT2ljZWtRLWtqbXprNHA2bDJMajFHa3FPbEtZVnlJYmdIMVZxX1QtTER1VzRidnE3dWJxR2szbGVhTUpMQ2dtODdyaUk?oc=5)
+
+---
+
+### [Sclerosi multipla nei più giovani, la ricerca dell'Università del Piemonte Orientale svela il ruolo decisivo dell'intestino](https://news.google.com/rss/articles/CBMitwFBVV95cUxOSVVLU0lQc3hXYlBzM3duRnViaHdiMjZkYmhMdmhoQmszRFZEMTgzcHExNUdRS0tycDFOYWl4M3pfUk9LYjhCdkJqbHlhMC0zYnp0MXNHU0dIZHk2Z014ekhQd3dBdFdFMGhjblQ0WVVwYnpLVTZRblBsUWdkdkc2dGEtVGtocnZrZ3h3QThZSXRoR2NKRzZleWRkS05ReENCS2dSYzhNdEZ5c3g4bzZrRnFjbVRIbWs?oc=5)
+
+2026-12-06 <span class="news-indication-tag">sclerosi multipla</span>
+
+<span class="news-basis">Link: “sclerosi multipla” → original (approved) indication</span>
+
+Source: [NovaraToday](https://news.google.com/rss/articles/CBMitwFBVV95cUxOSVVLU0lQc3hXYlBzM3duRnViaHdiMjZkYmhMdmhoQmszRFZEMTgzcHExNUdRS0tycDFOYWl4M3pfUk9LYjhCdkJqbHlhMC0zYnp0MXNHU0dIZHk2Z014ekhQd3dBdFdFMGhjblQ0WVVwYnpLVTZRblBsUWdkdkc2dGEtVGtocnZrZ3h3QThZSXRoR2NKRzZleWRkS05ReENCS2dSYzhNdEZ5c3g4bzZrRnFjbVRIbWs?oc=5)
 
 ---
 

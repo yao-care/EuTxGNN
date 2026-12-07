@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "eye conditions (eye disease) News"
+title: "eye condition (eye disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about eye conditions (eye disease). 3 articles, 3 related drugs."
+description: "Health news about eye condition (eye disease). 4 articles, 3 related drugs."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
-# eye conditions (eye disease) News
+# eye condition (eye disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about eye conditions (eye disease)?">
-<strong>eye conditions (eye disease)</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about eye condition (eye disease)?">
+<strong>eye condition (eye disease)</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “eye conditions” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “eye condition” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “eye conditions” and 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Alice's blurry vision in her 20s was down to a painful eye condition - Daily Mail](https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUc2OVVHUThkZHRhNGNPVUZKNWpfWGJoN2Y3dExLNmFnNFNfNkQ4SDZkMkNYZEtPUUFyN2xjOUVidThWREN1SnNvZFFTVUJYbmxtbXJvUjY2VEJUVlg2RXh2eXNZdnFDeVE5UFNzZDJyR1FfNFU4dDh4N1pUb0hJdXo3UE4xcklVX0p1Ul83d1BfeldVY1F5OWU1bGhZaXZL?oc=5)
+
+2026-12-04
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUc2OVVHUThkZHRhNGNPVUZKNWpfWGJoN2Y3dExLNmFnNFNfNkQ4SDZkMkNYZEtPUUFyN2xjOUVidThWREN1SnNvZFFTVUJYbmxtbXJvUjY2VEJUVlg2RXh2eXNZdnFDeVE5UFNzZDJyR1FfNFU4dDh4N1pUb0hJdXo3UE4xcklVX0p1Ul83d1BfeldVY1F5OWU1bGhZaXZL?oc=5)
+
+---
 
 ### [DWP lists 46 eye conditions that could make you eligible for £700 plus PIP payment - North Wales Live](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzRFUUF4bjV3SzY5Q1BaaU9KWmtuMTlDZkRKQllBejlCbVE3cXlmclo4WTE4N1BoWVQ1UjJYb0dHQkFwRmhZUDhzRzE4SFpyLUllNUV4VDE5UVFuNEtwZ1ZFNjFxU29vNVRhcWZwVVcxTUhZM3h4UjQ1d0tiQ1RPRHBTc25UMVd1MWt6dXFQUQ?oc=5)
 

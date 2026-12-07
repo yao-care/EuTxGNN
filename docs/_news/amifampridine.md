@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Amifampridine. 2 predicted indications."
 permalink: /news/amifampridine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Amifampridine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Amifampridine?">
-<strong>Amifampridine</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
+<strong>Amifampridine</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Amifampridine with the lates
 <p><a href="{{ '/drugs/amifampridine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [¿El GLP-1 te deja ciega? - Martha Debayle](https://news.google.com/rss/articles/CBMiowFBVV95cUxOVWZydjl6ZW9qZ3VNU3B2bDhVelQyUlRpS0lrZXV6VHY3VkF6TW00MEwxRHcycXAyMGQ3Uk85X2thaUJXdjZfU2xrYU8tYk1xR0VCMnJCV1RDYk5Fc2RfX1lBUU1GU1NYMUgyZGc2VVZJMHc1YThLWkRjaUFKbk1CVnBOZHZjMklwSVNtUUI2YVZnRzVNTlQ2aVNRR0JHb0Jfbmdn?oc=5)
+
+2026-12-07 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Martha Debayle](https://news.google.com/rss/articles/CBMiowFBVV95cUxOVWZydjl6ZW9qZ3VNU3B2bDhVelQyUlRpS0lrZXV6VHY3VkF6TW00MEwxRHcycXAyMGQ3Uk85X2thaUJXdjZfU2xrYU8tYk1xR0VCMnJCV1RDYk5Fc2RfX1lBUU1GU1NYMUgyZGc2VVZJMHc1YThLWkRjaUFKbk1CVnBOZHZjMklwSVNtUUI2YVZnRzVNTlQ2aVNRR0JHb0Jfbmdn?oc=5)
+
+---
 
 ### [Malattie della retina, così gli occhiali «smart» aiutano gli ipovedenti a vivere meglio - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSGpHMjVnaC1JSHN2bnFGbTFyZ1Y4RlVOcDFSY1Jia3BjUmVMTk15Wmd3WVlKNFAwaFVQUnlMTERzdHdvMzMtLXg3ZkxTZGgxTThYTXJSQnVDNXRlaVpjNDVTaFJXUDBPY05zYTdTYkNfakRFOVA4S29SNmhwajlHZ2hic2tpWGk3cnhpVTNoS1BfaGp3Vk9pd1pyV2ZrN3JKLTNWNFhSeFdZM1hYbmc?oc=5)
 
