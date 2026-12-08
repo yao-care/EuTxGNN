@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Voxilaprevir?">
-<strong>Voxilaprevir</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
+<strong>Voxilaprevir</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Voxilaprevir with the latest
 <p><a href="{{ '/drugs/voxilaprevir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (49)
+
+### ["Soon after I was born, I had very bad jaundice..": Ibrahim Ali Khan on using hearing aids; all...](https://news.google.com/rss/articles/CBMimAJBVV95cUxORllINnZnZUhMekg0SmRUTGl6blR4UzgwYmc2UGtFTDh0cXdSSWhPRFRQMXRVZzNpUWF2d0d2Mm1SUXJTa1ktaE5XNWdvVFVGaDZpVGNoM3V4T1FrcHU4dThqWm5sSV8yTFhrTTRibHlkUjRrd3M2MlhOSGgwTm1wNUdJTFVGQ3pPcDNBLVFaOUktWFFzZjczY1hUQkJNRW9PZ0twcWZzdXVyMWdaV2JqNmxNM29PWHlzTkpBZEFDTmx1TzNDUnRKekdRZWFPQjhZTTZCMzZBX3Y2TF9SNnF3c0xMNXd3NWJaeWstYjIwczlSZU1HeVlHOVFlY2hNR1ZidzBUQVpOQ3FoWFNocHYtbTlNODNfOUxz0gGeAkFVX3lxTE11LWlnejFMTnBGWHVuajVEbzJFdTM0WGxuSTZ6bGZYVzU1bFpodnNSQkxfNHVMclgyZDRaaUQyQkdZdjJYdVRiN0VGbXZYNEtVWTlQNGEwZzJGX2Nkb21Gay05V2pJTXRaaTdOLS1yQlJkdVJzSGx0cFpCaHJibHFGeVV2TWhkcjdoQ0pGSDN2RHVjUjF2ZVFtX1JwNlFsaW9acXpvcm1sbF9HYjE3RlJnMFJ6V1ZQX0ZEMEwtZUZYWmhWaF8yWVdld3QzSmpTVEhicEx2OXFjQWJvdHFGbVkzUE1XWjhJeENtczNPRUNxc3g1RncxOU9YOFNHM1B3d0duVU5DSzZsN2pNMDBsc2NOQkdfYmZBdURDeVFmamc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Moneycontrol.com](https://news.google.com/rss/articles/CBMimAJBVV95cUxORllINnZnZUhMekg0SmRUTGl6blR4UzgwYmc2UGtFTDh0cXdSSWhPRFRQMXRVZzNpUWF2d0d2Mm1SUXJTa1ktaE5XNWdvVFVGaDZpVGNoM3V4T1FrcHU4dThqWm5sSV8yTFhrTTRibHlkUjRrd3M2MlhOSGgwTm1wNUdJTFVGQ3pPcDNBLVFaOUktWFFzZjczY1hUQkJNRW9PZ0twcWZzdXVyMWdaV2JqNmxNM29PWHlzTkpBZEFDTmx1TzNDUnRKekdRZWFPQjhZTTZCMzZBX3Y2TF9SNnF3c0xMNXd3NWJaeWstYjIwczlSZU1HeVlHOVFlY2hNR1ZidzBUQVpOQ3FoWFNocHYtbTlNODNfOUxz0gGeAkFVX3lxTE11LWlnejFMTnBGWHVuajVEbzJFdTM0WGxuSTZ6bGZYVzU1bFpodnNSQkxfNHVMclgyZDRaaUQyQkdZdjJYdVRiN0VGbXZYNEtVWTlQNGEwZzJGX2Nkb21Gay05V2pJTXRaaTdOLS1yQlJkdVJzSGx0cFpCaHJibHFGeVV2TWhkcjdoQ0pGSDN2RHVjUjF2ZVFtX1JwNlFsaW9acXpvcm1sbF9HYjE3RlJnMFJ6V1ZQX0ZEMEwtZUZYWmhWaF8yWVdld3QzSmpTVEhicEx2OXFjQWJvdHFGbVkzUE1XWjhJeENtczNPRUNxc3g1RncxOU9YOFNHM1B3d0duVU5DSzZsN2pNMDBsc2NOQkdfYmZBdURDeVFmamc?oc=5)
+
+---
 
 ### ['The stigma around Aids was awful when my big brother died'](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aM0Y2UXR1YXVxeUNDLXRDN3NMS0NLcm91Z2w3eGtCNjVxaDFqdmF5T0lzQWsxa2VLQU8zblhNRHREYW9DQVFXNWdIZm5IcTBCbjEyWUFNZFFNTDg?oc=5)
 
@@ -204,16 +214,6 @@ Source: [World Health Organization (WHO)](https://news.google.com/rss/articles/C
 
 ---
 
-### [Eine Nachricht, die niemand senden will: Studenten lösen unangenehmes Problem per App](https://news.google.com/rss/articles/CBMizAFBVV95cUxQWVRfbjZSZ2ZZbzdSWmQ4SjJQOTdxTkN1S0FfU0VYaDdta1VwNFVxX2hhMWkwYXZmd0w5RGZnRWJNNXVvdXhYaHhjeV8xV0xpNlVOTkd5cDNrZ1ZSSmplRE5DLXdubURzaDVRSDJkVEgwaTlodkVUVU9tM1dvUF9VUW93QjdPVHozeUJJUEZiSDVXd3lnR3FxdlY4Y29mZG9PazhocnRuYzV3M2oyb1pUdjd0SHVvVWVuLXhmRS1LSGdhZTZkZVVCc2lBVUs?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Watson.de](https://news.google.com/rss/articles/CBMizAFBVV95cUxQWVRfbjZSZ2ZZbzdSWmQ4SjJQOTdxTkN1S0FfU0VYaDdta1VwNFVxX2hhMWkwYXZmd0w5RGZnRWJNNXVvdXhYaHhjeV8xV0xpNlVOTkd5cDNrZ1ZSSmplRE5DLXdubURzaDVRSDJkVEgwaTlodkVUVU9tM1dvUF9VUW93QjdPVHozeUJJUEZiSDVXd3lnR3FxdlY4Y29mZG9PazhocnRuYzV3M2oyb1pUdjd0SHVvVWVuLXhmRS1LSGdhZTZkZVVCc2lBVUs?oc=5)
-
----
-
 ### [Die Vereinten Nationen warnen vor einem Wiederaufleben des HIV-Risikos.](https://news.google.com/rss/articles/CBMigwFBVV95cUxPVVQ1VklqNHRCVVkySnNEdEpFbEFpZFlqN3hKT3BoVTZrdEk3M25xZ2ltaVpNVF9qV0t1MVhRQ0g0V1hOUHFBNURab3NXUUVvcFpPeUU3ZWRvYUsxS2ZFRGlzZ29qQW9MQm56R1pHMHNkRHQ5bXVLMnFyQWgxN2NwYU5iaw?oc=5)
 
 2026-12-03 <span class="news-indication-tag">AIDS</span>
@@ -271,6 +271,16 @@ Source: [HÖRZU](https://news.google.com/rss/articles/CBMiswFBVV95cUxPWjNDaFY3R2
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Statista](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWEFXS0VZZERHMXVFSmtvcm1QTF81Z2hHcnlmVGZjLVRvOThLdzdpWnAyZG5HNy14VlZ5VE9BWVBmX1ZhNk9YNTc5M29aYlRMM3ZvQjBJZXhvZjhYd2JsY3RuVTJ1OVpaeldZUUkxQnFOTWo3SnpLWkRpdlloN0VzN09GLWdoaFpiajdrWGJqZk5OZ3BMNkRvV1laelM?oc=5)
+
+---
+
+### [alpha-thema: Aids: Aids und die 80er - Wie lebte mein queerer Onkel Fred? | BR.de](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ2dJdVd0QTNpSmNnRkl5aWtPUUZTaDZTVVgtdVRrVnZkR1A0U3ZiTmNxNnVvSlo0eWZnaVVTbExLODdodmlQc1ZnT3hoaW1rVVVFWUs2Zkt1Z1l5RzJINUZGa3BveUNTNi1vVWJPeklkbXNoOXY1bTIxSmpZczBkNmQ1ZEZjY3c?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [BR](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ2dJdVd0QTNpSmNnRkl5aWtPUUZTaDZTVVgtdVRrVnZkR1A0U3ZiTmNxNnVvSlo0eWZnaVVTbExLODdodmlQc1ZnT3hoaW1rVVVFWUs2Zkt1Z1l5RzJINUZGa3BveUNTNi1vVWJPeklkbXNoOXY1bTIxSmpZczBkNmQ1ZEZjY3c?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tobramycin. 10 predicted indications."
 permalink: /news/tobramycin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Tobramycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Tobramycin?">
-<strong>Tobramycin</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Tobramycin</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Tobramycin with the latest h
 <p><a href="{{ '/drugs/tobramycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Chagas disease diagnosis depends on clinical scenario and region, review finds](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdUE3V1hJNk9UT0kyRWtILUtueVh0UGtnM0ttOVNiOE9EQXJSeVhuQkVPYnpXeUxuOFBUUFpkalRiZnlGRFBVUm43UWt3N0xkQzlkQmVYZi1sSmt1V0ZfNUM2NTZYYWJQUUpzN29oU2lJbFo2NXZlbVV5ZmlGUmdhd2xodDZBek5QXzJaRlBuTHNyUW85RUk2cmN0WjA3MWo0RG9sdw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Chagas disease</span>
+
+<span class="news-basis">Link: “Chagas disease” → predicted indication “Chagas cardiomyopathy” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdUE3V1hJNk9UT0kyRWtILUtueVh0UGtnM0ttOVNiOE9EQXJSeVhuQkVPYnpXeUxuOFBUUFpkalRiZnlGRFBVUm43UWt3N0xkQzlkQmVYZi1sSmt1V0ZfNUM2NTZYYWJQUUpzN29oU2lJbFo2NXZlbVV5ZmlGUmdhd2xodDZBek5QXzJaRlBuTHNyUW85RUk2cmN0WjA3MWo0RG9sdw?oc=5)
+
+---
 
 ### [Antigenic sugars identified for Chagas disease - Chemistry World](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2xySDRpZUVCc2RyOGtoZW5XMjFRLXR0d2JuLUhxbXJzMjVmUnJEMXFEbjZKMVo0RmpHVWVaRFdzb21lODdtTWlZQWxrdmtndWp4MHM3bnFjQ0h1ZGFxZjNOX295LVF2VWRVRERPbC03dGVHYi0zQ1JvNjdwNmVPREJPS0ZUV1IwWFF3TmNKQkI3UnB5ZXdaVWRRZw?oc=5)
 

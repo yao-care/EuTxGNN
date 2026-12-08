@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Serine. 8 predicted indications."
 permalink: /news/serine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Serine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Serine?">
-<strong>Serine</strong> currently has <strong>2 news articles</strong>, with 8 predicted indications.
+<strong>Serine</strong> currently has <strong>3 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Serine with the latest healt
 <p><a href="{{ '/drugs/serine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Large-bowel obstruction during oral bowel preparation for stenosing low rectal adenocarcinoma: A case report and review of literature - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE9DVXBSVVhlVTFIN29CdHNXelNuVmd5MmJRSEFha1Z4MU1jVVpleEk4X1ZSS0liQ1l0bC1NeEdDcXJBOEt1Zllwd0d2a3JfQXVCOXV6dnBkM3BlUnpNYnBrWWpEVno1N2Y3S0NB?oc=5)
+
+2026-12-07 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE9DVXBSVVhlVTFIN29CdHNXelNuVmd5MmJRSEFha1Z4MU1jVVpleEk4X1ZSS0liQ1l0bC1NeEdDcXJBOEt1Zllwd0d2a3JfQXVCOXV6dnBkM3BlUnpNYnBrWWpEVno1N2Y3S0NB?oc=5)
+
+---
 
 ### [Intestinal Obstruction | Bowel Obstruction Causes and Pathophysiology #medicine #surgery #nurses](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9SbmkzMk53TWphTzdJQm9Fc3lGbmJuVW91OGFPbndBQW5GSFJiMFd5cjgtOFVQYkk5V2JzYXJBSnJmdw?oc=5)
 

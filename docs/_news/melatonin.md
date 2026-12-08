@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Melatonin?">
-<strong>Melatonin</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
+<strong>Melatonin</strong> currently has <strong>3 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Melatonin with the latest he
 <p><a href="{{ '/drugs/melatonin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Studie deckt mögliche Risiken von Melatonin-Präparaten auf](https://news.google.com/rss/articles/CBMikwFBVV95cUxPd0Z1ODhIX0hwYl9fcVdEY0VtY3BSMmhpN0JVOE52YmZ0Z0pHaWVWRF80bTVuNzNWOXp5aVV4UWZ1dWN3QmFlcUY5SVhzYlMzc0JpSVhqMTNuNFpmbVRHNnZjUmxjekdrZVlHMEJoWkFTNUNzME5XRWxaeUttT2ZZUTQ2RWZZZkNrdmFNaW1zTElNM0E?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Melatonin</span>
+
+<span class="news-basis">Link: “melatonin” → the news mentions this drug</span>
+
+Source: [WEB.DE](https://news.google.com/rss/articles/CBMikwFBVV95cUxPd0Z1ODhIX0hwYl9fcVdEY0VtY3BSMmhpN0JVOE52YmZ0Z0pHaWVWRF80bTVuNzNWOXp5aVV4UWZ1dWN3QmFlcUY5SVhzYlMzc0JpSVhqMTNuNFpmbVRHNnZjUmxjekdrZVlHMEJoWkFTNUNzME5XRWxaeUttT2ZZUTQ2RWZZZkNrdmFNaW1zTElNM0E?oc=5)
+
+---
 
 ### [Studie deckt mögliche Risiken von Melatonin-Präparaten auf](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVWQ5MzJNcElRU0tfWXZGTUhieG1HZWpJdTlma1BQWk14Mko2VE9MTVNkWnFfYlVESFZiMm5QMWYzd2ZKLURvMl96X2pyUlBtOG1Bb3RfOTNncWk0akc0SmNHUzlmNGpFSEhmMWRyM3dlNWtYY01IbHl4anNnNktkcTZiM3RhTFpyQUFjbGtNWTBnam1IS1pFNkJBajk?oc=5)
 

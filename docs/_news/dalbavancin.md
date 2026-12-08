@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dalbavancin. 10 predicted indications."
 permalink: /news/dalbavancin/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Dalbavancin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Dalbavancin?">
-<strong>Dalbavancin</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Dalbavancin</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dalbavancin with the latest 
 <p><a href="{{ '/drugs/dalbavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [Chagas disease diagnosis depends on clinical scenario and region, review finds](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdUE3V1hJNk9UT0kyRWtILUtueVh0UGtnM0ttOVNiOE9EQXJSeVhuQkVPYnpXeUxuOFBUUFpkalRiZnlGRFBVUm43UWt3N0xkQzlkQmVYZi1sSmt1V0ZfNUM2NTZYYWJQUUpzN29oU2lJbFo2NXZlbVV5ZmlGUmdhd2xodDZBek5QXzJaRlBuTHNyUW85RUk2cmN0WjA3MWo0RG9sdw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Chagas disease</span>
+
+<span class="news-basis">Link: “Chagas disease” → predicted indication “Chagas cardiomyopathy” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdUE3V1hJNk9UT0kyRWtILUtueVh0UGtnM0ttOVNiOE9EQXJSeVhuQkVPYnpXeUxuOFBUUFpkalRiZnlGRFBVUm43UWt3N0xkQzlkQmVYZi1sSmt1V0ZfNUM2NTZYYWJQUUpzN29oU2lJbFo2NXZlbVV5ZmlGUmdhd2xodDZBek5QXzJaRlBuTHNyUW85RUk2cmN0WjA3MWo0RG9sdw?oc=5)
+
+---
 
 ### [Paraguay registra 17 casos de mpox en una semana y eleva el balance anual a 47](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNzREWFUwRU5EQThTSkNWQ2MtZmpnSVJYbWlkMUZMTlF3ZE9pbXBCQkY0OHBpMXFreWFlN0NLSVRNTy0tY1djZkUtZ3dWMEthT3FoMzZzMkswTjhoOURmcXplcXM5TG9iOXRvekFvc3NFVmt0TmhPZFdvUThFeHhiUDFVcVZCRmExX2NGeHlnZU9wU0tCRHRiRDEwd0ZWV2NsNkFzRHRIcTVLMXNyZWZ5elVaT0RNMFM3RjFrSy1tU1g0QXR1NTFVMlpQak0wTHAtMEtWQjFVRQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Apixaban. 1 predicted indications."
 permalink: /news/apixaban/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Apixaban News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Apixaban?">
-<strong>Apixaban</strong> currently has <strong>10 news articles</strong>, with 1 predicted indications.
+<strong>Apixaban</strong> currently has <strong>11 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Apixaban with the latest hea
 <p><a href="{{ '/drugs/apixaban/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Combix amplía su cartera cardiovascular con el lanzamiento de Apixaban Combix - IM Farmacias](https://news.google.com/rss/articles/CBMitgFBVV95cUxOVHBKUlhGWVdsaWhnTlJsZXR3Zk5yREYtVHlRSVJzV0ZtbTVYY2hEWGkzZW11NlhoSXV3TE9ZeXdTN25GbWNiUUdYSk16a0haak1HYVhmVzN0cDNWcFBUSlpvSC1YcVRGUTBoX1VpbHNsUTA3a0w1cUFEelZSTU9Hc1VlNWhHY3BDclNGR0NTZEpUNloyaWpwb0E1MldtWExTM1Q4ZjZZaWszMFFKTmFOWXNyUmJ0d9IBsAFBVV95cUxQMmRhNHVia3NfVW1wNFk1ZGRSaVduZ3pEU0kxLTZibzAtaFJQTzdIV2EwZDNaU0FTc1d6YW9PTEZLTVdnRUJxdkxuc1lZckNOaFVMaU0wbDVrdWY1cDBFd3lKVXN1amk1aDVPaGJUSmktVzItaEtES1RqOXVsaXJmMk1jalRJQ2JLbjlKa2pZdFd3WHc2MU9TMEdyZ043VTNFS1FaN2Q2N0ljNjRwM3RHYg?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Apixaban</span>
+
+<span class="news-basis">Link: “apixaban” → the news mentions this drug</span>
+
+Source: [IM Farmacias](https://news.google.com/rss/articles/CBMitgFBVV95cUxOVHBKUlhGWVdsaWhnTlJsZXR3Zk5yREYtVHlRSVJzV0ZtbTVYY2hEWGkzZW11NlhoSXV3TE9ZeXdTN25GbWNiUUdYSk16a0haak1HYVhmVzN0cDNWcFBUSlpvSC1YcVRGUTBoX1VpbHNsUTA3a0w1cUFEelZSTU9Hc1VlNWhHY3BDclNGR0NTZEpUNloyaWpwb0E1MldtWExTM1Q4ZjZZaWszMFFKTmFOWXNyUmJ0d9IBsAFBVV95cUxQMmRhNHVia3NfVW1wNFk1ZGRSaVduZ3pEU0kxLTZibzAtaFJQTzdIV2EwZDNaU0FTc1d6YW9PTEZLTVdnRUJxdkxuc1lZckNOaFVMaU0wbDVrdWY1cDBFd3lKVXN1amk1aDVPaGJUSmktVzItaEtES1RqOXVsaXJmMk1jalRJQ2JLbjlKa2pZdFd3WHc2MU9TMEdyZ043VTNFS1FaN2Q2N0ljNjRwM3RHYg?oc=5)
+
+---
 
 ### [Not all puzzle games have to be mind-bending migraines, some can just be straightforward fun like Woodo - PC Gamer](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbzM1SmRNU3VSTklPWXMzeGJQNk1xamxaTFM2X1BrVmxZNGdkUGNxWGctZE56OUxkZEhxd1FUN1phUHBGNEtKV3hlNU5zREdla21tLUxmZm10TjZFWE9UWUk2TVR0TjBYeHRwZmFGbzR5eEF0cjFtenBxb0NxakI4ZzFGdHNLR0tQSFFJeGdodVpDYUZvN0thdElxQVNzdHJnSjBsQThTelQwd1k5UUVhdHFEU015VmZ4amhJOVJMdmFHdUxKZW9yS2Y1NlNnQXU2alFvR1ZIdw?oc=5)
 

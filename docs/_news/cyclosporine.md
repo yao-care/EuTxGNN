@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>20 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>25 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,57 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (25)
+
+### [LODD: N.Y. firefighter suffers brain aneurysm after brush fire](https://news.google.com/rss/articles/CBMisgFBVV95cUxNN2QtcEs2NjJTWllSaXQzVk13dVZ4bTRiX0dJQmtINzVvek1MTWprbk1Rcm1Ebnk2b1RleFZqSndIelJXQ2xrUzBVSU92bFZvWEUzZmZiS1ZqVHF6bEFtSUMyeGwycWloalR6WGktT1g3aXJ0U2NLSUV6VjNWTFF6a1BGSjRPQWdhS1k2WG5uRmpHT2lhVlNsM3ZEZEpkaDhGU3hPYTI2ZldtZTZ1R1dYRnlR?oc=5)
+
+2026-12-08 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [FireRescue1](https://news.google.com/rss/articles/CBMisgFBVV95cUxNN2QtcEs2NjJTWllSaXQzVk13dVZ4bTRiX0dJQmtINzVvek1MTWprbk1Rcm1Ebnk2b1RleFZqSndIelJXQ2xrUzBVSU92bFZvWEUzZmZiS1ZqVHF6bEFtSUMyeGwycWloalR6WGktT1g3aXJ0U2NLSUV6VjNWTFF6a1BGSjRPQWdhS1k2WG5uRmpHT2lhVlNsM3ZEZEpkaDhGU3hPYTI2ZldtZTZ1R1dYRnlR?oc=5)
+
+---
+
+### [Westmeath Woman Pens Memoir On Brain Aneurysm Recovery - Midlands 103](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVkZaYldfWVRIeWxvekJ5M25yZmhFd1VweE10dmJUZjhJbGdCTVlTeHlVdmZfUXhfSmd1WElBaS1LOUNoS09NbW1fVWo1WVY5djN4amxTRy1HelNrRENBVFZUM1pJMDJ2bkdrYmZOTGNZSmNHVENFRnNkNGprYkx5UWVPYWNGMUYzSlFESGUwNUk5alFjWFJ0SmNGOTNYeUtHcUNKeg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Midlands 103](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVkZaYldfWVRIeWxvekJ5M25yZmhFd1VweE10dmJUZjhJbGdCTVlTeHlVdmZfUXhfSmd1WElBaS1LOUNoS09NbW1fVWo1WVY5djN4amxTRy1HelNrRENBVFZUM1pJMDJ2bkdrYmZOTGNZSmNHVENFRnNkNGprYkx5UWVPYWNGMUYzSlFESGUwNUk5alFjWFJ0SmNGOTNYeUtHcUNKeg?oc=5)
+
+---
+
+### [Minneapolis DJ Sophia Eris Recovering From Brain Aneurysm](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYWRVaV9aamt3RVk0cjlFVEhZdFltZVhTcEN5WFJPaHBYd1Z1MzlOUEhSMU1HMGhJSlVVcHd4NVg5ZkZQQVFWNm1jR1I2X1EwZDB0YkE0bzdLSDRtZURxbEc2VzQ4ZTRPbmtsemxHS0pUUFplNUVWellwbVNrOUU1YmIxZUZsNTE2OUoyTGEwM0hGZXczQlpIYndfLWVKUHExMDFLeFhmT2hMWW0zX0RkNzNxaHlSUUk?oc=5)
+
+2026-12-08 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYWRVaV9aamt3RVk0cjlFVEhZdFltZVhTcEN5WFJPaHBYd1Z1MzlOUEhSMU1HMGhJSlVVcHd4NVg5ZkZQQVFWNm1jR1I2X1EwZDB0YkE0bzdLSDRtZURxbEc2VzQ4ZTRPbmtsemxHS0pUUFplNUVWellwbVNrOUU1YmIxZUZsNTE2OUoyTGEwM0hGZXczQlpIYndfLWVKUHExMDFLeFhmT2hMWW0zX0RkNzNxaHlSUUk?oc=5)
+
+---
+
+### [Minneapolis DJ Sophia Eris makes 'wonderful progress' after brain aneurysm - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbTJ4TmdXZkVTMl9LMHB4d21zUGt0QVBldmlOdFhBb0NoVjFFLVNtekV4ZllBUm1IdVI2Yk9rVVFoYU9LZVJ6dlIxUDlRc3NOa1dZUkl2OWhWMUZmRTVnMUxfNkdYM0dRZk1ZZkgyTUpzWDdnanZTNDFsWkhQTjdfdTVUeGlJanVteFJKZWxYY2pibEtjSVlrTC05eDhHcklXNXp4SFkwQXJhdGJCUHZPZlJpR1VvNWwybWtTUjVFb2MzU1Y0MmpVMHFrcXEtQWtxY1dJ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbTJ4TmdXZkVTMl9LMHB4d21zUGt0QVBldmlOdFhBb0NoVjFFLVNtekV4ZllBUm1IdVI2Yk9rVVFoYU9LZVJ6dlIxUDlRc3NOa1dZUkl2OWhWMUZmRTVnMUxfNkdYM0dRZk1ZZkgyTUpzWDdnanZTNDFsWkhQTjdfdTVUeGlJanVteFJKZWxYY2pibEtjSVlrTC05eDhHcklXNXp4SFkwQXJhdGJCUHZPZlJpR1VvNWwybWtTUjVFb2MzU1Y0MmpVMHFrcXEtQWtxY1dJ?oc=5)
+
+---
+
+### [Growth in the Intracranial Aneurysm Market Fueled by Shifting Industry Needs](https://news.google.com/rss/articles/CBMingFBVV95cUxPRm9VYnVCS0lIYW82cGQtRlBhWHllcEl6S2JRb0RNWEFKRktMckdrU0IzTWczMUpyalQtYlhpUDR1M3k0SHJaSXA1NHBQbHlOc0NQcFVVZHZVZUVBVVhBenVMYTl0UVdwdEkzNm95clpfZWt4RFlucENrSi1WTWU3NnhocDJJa3Q0ZnpVMWFxSXRhSTVFSVpZLXkxYzlXUQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">intracranial aneurysm</span>
+
+<span class="news-basis">Link: “intracranial aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxPRm9VYnVCS0lIYW82cGQtRlBhWHllcEl6S2JRb0RNWEFKRktMckdrU0IzTWczMUpyalQtYlhpUDR1M3k0SHJaSXA1NHBQbHlOc0NQcFVVZHZVZUVBVVhBenVMYTl0UVdwdEkzNm95clpfZWt4RFlucENrSi1WTWU3NnhocDJJa3Q0ZnpVMWFxSXRhSTVFSVpZLXkxYzlXUQ?oc=5)
+
+---
 
 ### [Tramadol Eye Drops May Ease Pain in Stubborn Dry Eye Disease](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcmJubVdsdUFzYkJGZzBWLWJha2ptd1FIMzlzamZacU1BaG1NWDVhd1hDc2NRNHJwNGpPTzRZNVRWNlhNdzVLR2d6cTN6TWJrUkZZZ0pPcXJoSFRqOFBJWmoxMDFveTN5Ym0yMVMzWjBfbjhzSnJZWkhrUWEtQWtJTElOMktnZVh1UjJCQkRNdzVWaTJ0VFpnMTNKZkpqTElsX0lqdUl5TF9DS3VWcnc?oc=5)
 

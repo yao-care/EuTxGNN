@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Esketamine. 2 predicted indications."
 permalink: /news/esketamine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Esketamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Esketamine?">
-<strong>Esketamine</strong> currently has <strong>37 news articles</strong>, with 2 predicted indications.
+<strong>Esketamine</strong> currently has <strong>35 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Esketamine with the latest h
 <p><a href="{{ '/drugs/esketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (35)
 
 ### [Así funciona la neuromodulación al servicio de la salud cerebral y emocional - La Razón](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaUlMRDdyeEVoTjM0YjZDSUFfWVpuTk9XU280SlByc3M1VkY4YjZoeWtoSEVUUk56WUplalVnV01WeXJpV1lPSGdvc3J0RkdJdDF4bnhUako5Y2lfOGlZTHdNOHA2eHdVZ3JVVV9kNWpienVmemZIQ2NHWHVQQ3JtYm9MMjJpNXpwZ0hsSlg2cE1ZVU9WZy1idzRPQlFfUmRlNXFYSkdzMEN6eldjY21oMzAxRUhMR0lVQXk4eHR1TVY3dlJCTkE0UdIB3AFBVV95cUxPcWllVTExd1lLckNwS0owcUtTWkxjbExHVXJiaU9ONEltUFdEOUQ3ZGtWcWFpYnF5b2dPU0VWSjBrVEkxNjZGZ0dQSWt5T19WMXJibXZwSzZoWnp5dUhrTDh1MFRlTVE4MXJUSy1CdzZma2ltNS14blVUYU1zM1dQYm5vV3pjZnZQWDRzVW53UHhIT1dhRXQzR1JkSXhVTEJMZlhOdXlCNklQWDVIQXJBaHRUcjIybnFEOXgtRVliaVkyTGtWSGRFU2lpNGsxZ2dIS1VJaUo4VVFNOVhn?oc=5)
 
@@ -383,26 +383,6 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xQm03cDE0bmNER
 <span class="news-basis">Link: “dépression” → original (approved) indication</span>
 
 Source: [Journal des Femmes Santé](https://news.google.com/rss/articles/CBMihgFBVV95cUxPa3RXcmhEMWxJZHlxRUlhYVN1X19pZnVMVUp0UHFZcTFQTDdHdi1TbnJSYlRNNFlUX25FTGtKRzg0bVpXdS1XZ0gxOVEzZnAyX2doc1Y4ZTQ1eEdtWDZHT2Z4eF8xdlpNajZNcXNRSHRrZ283SkVaYkN4R0lrbkVsbkd0b3Z0QQ?oc=5)
-
----
-
-### [Depression bei Kindern: Was mehr über das spätere Risiko verrät als die Gene - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMivAFBVV95cUxPUTBud3V5RjlLQTJEX3BuUkpxTHh5UUZMa09Kdkk4VzZXaUpoZE04cmlkQXBFbUJidUdpeXNzZDRremw4cGRqSlZKRkgycGZVZmh1MXB2Nl8tZVIwbHVSSkdkT0RQdmpXYkY4YTdkMEZ1RlRybWowSDJLb1NYdk95V1BKS2ZqUkZINkFuNHVNZ19CMGNheHFsenY1SHhfRllRVHlockRLT2NtUnN2eGRpU1VNYXJHSXIyWl9fbA?oc=5)
-
-2026-11-08 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMivAFBVV95cUxPUTBud3V5RjlLQTJEX3BuUkpxTHh5UUZMa09Kdkk4VzZXaUpoZE04cmlkQXBFbUJidUdpeXNzZDRremw4cGRqSlZKRkgycGZVZmh1MXB2Nl8tZVIwbHVSSkdkT0RQdmpXYkY4YTdkMEZ1RlRybWowSDJLb1NYdk95V1BKS2ZqUkZINkFuNHVNZ19CMGNheHFsenY1SHhfRllRVHlockRLT2NtUnN2eGRpU1VNYXJHSXIyWl9fbA?oc=5)
-
----
-
-### [La clave contra la depresión hereditaria podría estar en la actividad física - 65 y más](https://news.google.com/rss/articles/CBMisAFBVV95cUxNNVp3QnRwczhXRTNvMUpZdnhsZzhtRndFNm1hOGxmWFZnYVlPSzFYd0k4b2JGVTZpMDg5ZWduQjFYR2hlZGUwMzdKa25hWGZkcjZZS0stUWdHWmZnMmhoOUdpRVlJcldtUlZZeWFJUWd2OWhpY2xmbDhxbklrQldUV084Z3g2Mk1UYnNqTVg0dkVFVC11QWEyc2xTYUx1LWFMamdyS2tZaVltSU1fVTBYdQ?oc=5)
-
-2026-11-08 <span class="news-indication-tag">depresión</span>
-
-<span class="news-basis">Link: “depresión” → original (approved) indication</span>
-
-Source: [65 y más](https://news.google.com/rss/articles/CBMisAFBVV95cUxNNVp3QnRwczhXRTNvMUpZdnhsZzhtRndFNm1hOGxmWFZnYVlPSzFYd0k4b2JGVTZpMDg5ZWduQjFYR2hlZGUwMzdKa25hWGZkcjZZS0stUWdHWmZnMmhoOUdpRVlJcldtUlZZeWFJUWd2OWhpY2xmbDhxbklrQldUV084Z3g2Mk1UYnNqTVg0dkVFVC11QWEyc2xTYUx1LWFMamdyS2tZaVltSU1fVTBYdQ?oc=5)
 
 ---
 

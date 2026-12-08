@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>5 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>10 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,57 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (10)
+
+### [If you travel this holiday season, doctors say to beware of blood clots](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS2RaU0ViejVfcFhYRFBHXzZGaG85dVhYbUZFYWFjdkhlQXJQQ2ZyRHI5NjhnaGtFX2h0Q1k5RVVUNl94ekppUEs1NmRzZkt4THNkZFhNbDBWZTBzeXVpWGNhbmVWMHphcGo1RGdlc3otZnoxdF9EalFoNEFVQkY0SS1PSjRvV3YzSXRpb2ljeV9xTTcxZGZJYV9uYTVCOVhzY1BfVzhEeGdPb0hNX3kxMFN3MUxkQkp2MnJ4LU1YYWw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Click2Houston](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS2RaU0ViejVfcFhYRFBHXzZGaG85dVhYbUZFYWFjdkhlQXJQQ2ZyRHI5NjhnaGtFX2h0Q1k5RVVUNl94ekppUEs1NmRzZkt4THNkZFhNbDBWZTBzeXVpWGNhbmVWMHphcGo1RGdlc3otZnoxdF9EalFoNEFVQkY0SS1PSjRvV3YzSXRpb2ljeV9xTTcxZGZJYV9uYTVCOVhzY1BfVzhEeGdPb0hNX3kxMFN3MUxkQkp2MnJ4LU1YYWw?oc=5)
+
+---
+
+### [REPORT: Jalen Hurts Receiving Legal Consultation From Law Firm Over Handling Of Blood Clots Diagnosis](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9ieWpfVDgxRXB4TTFyTUlCRkt3OFdYUGVMY1diUnBrRlEyRUpSdU1CZ0tSSTNlaFh6SWtz?oc=5)
+
+2026-12-08 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9ieWpfVDgxRXB4TTFyTUlCRkt3OFdYUGVMY1diUnBrRlEyRUpSdU1CZ0tSSTNlaFh6SWtz?oc=5)
+
+---
+
+### [Hurts blood clots decrease; church fire in Delaware County | Good Day Philadelphia - FOX 29 Philadelphia](https://news.google.com/rss/articles/CBMiXEFVX3lxTE13U2ZRMG5CaW1nS09DanlDUF9KdnZOdVhDRUJVTk9IbHFpRldlNkRMekFiUEJuZFVPUVdFWTNHcGozZnNoSEN1Y3JLUWV2VWR4X2tMWU96NnBkYXNt0gFiQVVfeXFMTmVXX2VUUXYydEgxZVR6NzA0R0hHZ3lWQWdpaC1wQmJuTGhMQ0lvd3libUlCMFVPYm1XTk4xb2oyeUhlT2RNaHU0YWYzSGxsdFVkMWdNTkNqblNmNmg1WmIxdUE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [FOX 29 Philadelphia](https://news.google.com/rss/articles/CBMiXEFVX3lxTE13U2ZRMG5CaW1nS09DanlDUF9KdnZOdVhDRUJVTk9IbHFpRldlNkRMekFiUEJuZFVPUVdFWTNHcGozZnNoSEN1Y3JLUWV2VWR4X2tMWU96NnBkYXNt0gFiQVVfeXFMTmVXX2VUUXYydEgxZVR6NzA0R0hHZ3lWQWdpaC1wQmJuTGhMQ0lvd3libUlCMFVPYm1XTk4xb2oyeUhlT2RNaHU0YWYzSGxsdFVkMWdNTkNqblNmNmg1WmIxdUE?oc=5)
+
+---
+
+### [Jalen Hurts’ Blood Clots Have Decreased as He Steps Up Rehab, Agent Says - Wide Open Country](https://news.google.com/rss/articles/CBMipgFBVV95cUxOeWdINkswaTZjbzM1Q1l5Zk5hcHVHZjNuSGdWaTVST092dy1BUnFpTTdzZWFoZXVBbzcwQWtvZzd3Y0ZSY3plWXVyX3BIR3pJUkJ3MEtVZkM0d1ctR1d6amd2ZUprTnlUSzh2VlVmdFdxRWVOY0w2Vms5bEo0OHQwbFYxYTZqeXR1ZUlzblJzQWVlaDdlV0hFSzdOTklDZmo0R0x2UTN3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Wide Open Country](https://news.google.com/rss/articles/CBMipgFBVV95cUxOeWdINkswaTZjbzM1Q1l5Zk5hcHVHZjNuSGdWaTVST092dy1BUnFpTTdzZWFoZXVBbzcwQWtvZzd3Y0ZSY3plWXVyX3BIR3pJUkJ3MEtVZkM0d1ctR1d6amd2ZUprTnlUSzh2VlVmdFdxRWVOY0w2Vms5bEo0OHQwbFYxYTZqeXR1ZUlzblJzQWVlaDdlV0hFSzdOTklDZmo0R0x2UTN3?oc=5)
+
+---
+
+### [Eagles’ Jalen Hurts is making progress in his recovery from blood clots, his agent says - Mainline Media News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQX0I0Z1RHbm9kb0xvMVpBWVNEeXgxR3hJMkRWdWg3MGlmTnh5YU44QS14Q3ZSTTl2MXIzTVl5bHVSZktBYWtEdWYyYnpiOVk4cFIydlVNZW9fSEFyXzVxSnZyN2duRXM4ajI5d1JRYXJ5YzVabUpkZzBoQjYwWXZvbVVMUnlhVTJWdlU1RUhLLVN1RjJ6Z0VRV3o4WFowcklWbFk2SnhpdGNmLS1qX1I5QzVZZVpRT19ZU0pSZHNxUzZyWF9vWkR2UjQ0cw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Mainline Media News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQX0I0Z1RHbm9kb0xvMVpBWVNEeXgxR3hJMkRWdWg3MGlmTnh5YU44QS14Q3ZSTTl2MXIzTVl5bHVSZktBYWtEdWYyYnpiOVk4cFIydlVNZW9fSEFyXzVxSnZyN2duRXM4ajI5d1JRYXJ5YzVabUpkZzBoQjYwWXZvbVVMUnlhVTJWdlU1RUhLLVN1RjJ6Z0VRV3o4WFowcklWbFk2SnhpdGNmLS1qX1I5QzVZZVpRT19ZU0pSZHNxUzZyWF9vWkR2UjQ0cw?oc=5)
+
+---
 
 ### [Circumstances of Jalen Hurts’s blood clots diagnosis to be reviewed by NFL, NFLPA - The Washington Post](https://news.google.com/rss/articles/CBMivwFBVV95cUxPRWdsZ3dOVUEwaW10M2JVU0lMNUFCUmpHOGduVDJpWm1FbUxkQjFmdW5hZFpHSVBUZDFycU8yczBtNWpHR0piTTVDTnllUUVvZk5Ec25wWThaR2RhUTBKTWRQeWpUVF9YM2dGaFBkUmp5dHdzN0dQRHVQWHQ2LXRDSHNzRzNEeWJUdUVCZGZxYnZQT1A1RnlqLW5pTXhhNko2R3dFd3d4TkFPS2xSdWgtWWVkaVF4QUtvbl9FWWNQSQ?oc=5)
 

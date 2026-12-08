@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Pembrolizumab?">
-<strong>Pembrolizumab</strong> currently has <strong>15 news articles</strong>, with 9 predicted indications.
+<strong>Pembrolizumab</strong> currently has <strong>16 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Pembrolizumab with the lates
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Preliminary lab tests found melanoma colonies had 40% of untreated colonies’ survival after two genes were silenced. - Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeTJiNGVjcEJ0RnpZSkJvV3ExdWpYMURZeDRHcEhYMmlkZUNTWjZNN2NXeE1PU3BsZ05hWFg1b2ZBakFQaXRBZVI1ZGtUVHJrNkRlbDJoY0hDZFVfNV9uak9IWlNQeFlpU3paekc3ZUQ2UU5Td1JsY0lhSGthTFNhVkVOQjlVQlhCUU9ISWFUYW9aV0JTQnJhZW5ZSmhWcWtSUXg4WU12Vmc2bk5IOVlscVhMMGE2bnVNQk9xWDd2X3Y?oc=5)
+
+2026-12-08 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeTJiNGVjcEJ0RnpZSkJvV3ExdWpYMURZeDRHcEhYMmlkZUNTWjZNN2NXeE1PU3BsZ05hWFg1b2ZBakFQaXRBZVI1ZGtUVHJrNkRlbDJoY0hDZFVfNV9uak9IWlNQeFlpU3paekc3ZUQ2UU5Td1JsY0lhSGthTFNhVkVOQjlVQlhCUU9ISWFUYW9aV0JTQnJhZW5ZSmhWcWtSUXg4WU12Vmc2bk5IOVlscVhMMGE2bnVNQk9xWDd2X3Y?oc=5)
+
+---
 
 ### [Genetic Testing For Melanoma Could Save Lives - Mirage News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcEQ3b2puLWdoMGQ3S0lXenBwaVdjMTg2elFFYm5SU3JiSnIwVV9ZRVh5NVJ4bkZPTTdidDlabHkwNXlGRmUtVmE0aHZueTdDb2RSR0hXQzdIVUFac1VRMVVXNWoyZFBJZ3V1V0R6dUJ1eGNleFh6YzFVVTQ3Nm5vV3BNRDRNdGU1?oc=5)
 

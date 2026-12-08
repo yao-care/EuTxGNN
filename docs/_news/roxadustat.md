@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Roxadustat?">
-<strong>Roxadustat</strong> currently has <strong>9 news articles</strong>, with 4 predicted indications.
+<strong>Roxadustat</strong> currently has <strong>11 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ This page combines the AI-predicted indications for Roxadustat with the latest h
 <p><a href="{{ '/drugs/roxadustat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [From sample selection to personalised medicine: clinical biospecimens in head and neck squamous cell carcinoma - Via Medica Journals](https://news.google.com/rss/articles/CBMiZEFVX3lxTE16T2UtemdDOWJSWUtYYjNsNWZqYmNEcGQ1dW0zbjBUdjdGQmhHdzZfMU5acW4xNHhSX1FRTU5CYy1UUXF3YVVxVFAzWVdHTXBFbUg4dFdvV3JGWmZnM3Z1cFVsZC0?oc=5)
+
+2026-12-08 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">squamous cell carcinoma</span>
+
+<span class="news-basis">Link: “squamous cell carcinoma” → predicted indication “squamous cell carcinoma” (L5)</span>
+
+Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiZEFVX3lxTE16T2UtemdDOWJSWUtYYjNsNWZqYmNEcGQ1dW0zbjBUdjdGQmhHdzZfMU5acW4xNHhSX1FRTU5CYy1UUXF3YVVxVFAzWVdHTXBFbUg4dFdvV3JGWmZnM3Z1cFVsZC0?oc=5)
+
+---
+
+### [Joint Ever-Use of Tobacco and Alcohol and Advanced Stage at Diagnosis of Upper Aerodigestive Tract Squamous Cell Carcinoma in Brazil: A Hospital-Based Registry Study (2013-2022)](https://news.google.com/rss/articles/CBMiuAJBVV95cUxPUnA3NDA2SWpPWHdXdEp0dEx1SmlmdnRqbDBFME5DZnFpMkdObHR6ajNhOHRUQWJnc0poN282RlhVNWp6R0EyckJ3UnF3TU1GcjhTcEhxLVo3MkhjVWNjVzVIVF9BQlVRUFBGWUFpU2k4Y2t0cUMzMmk3Y3c0enpXNF9aemc4OWF1REZ1aS1ZMURJS2dVVUpyZVEwYzNpNmZjVVA0eElEMHFPRkJJeHRYLUJSU04zR0hka2UzdlJNUEpjRFZhZl9wMjZHWTVqbWZfbzZ3bGhGQzdPNkhzME9ZYTJzZmhVYVBmcHdicmVyaUY2dGdNc2RYRnNQWmFnVGtqeTBVRVFRZGFMTGl6WUJuUlFSZ1BQQXR3SWd0T3lfTC1wR1BEMEoxS2NvQkt6UUE4LVFDcExmLUs?oc=5)
+
+2026-12-08 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">squamous cell carcinoma</span>
+
+<span class="news-basis">Link: “squamous cell carcinoma” → predicted indication “squamous cell carcinoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiuAJBVV95cUxPUnA3NDA2SWpPWHdXdEp0dEx1SmlmdnRqbDBFME5DZnFpMkdObHR6ajNhOHRUQWJnc0poN282RlhVNWp6R0EyckJ3UnF3TU1GcjhTcEhxLVo3MkhjVWNjVzVIVF9BQlVRUFBGWUFpU2k4Y2t0cUMzMmk3Y3c0enpXNF9aemc4OWF1REZ1aS1ZMURJS2dVVUpyZVEwYzNpNmZjVVA0eElEMHFPRkJJeHRYLUJSU04zR0hka2UzdlJNUEpjRFZhZl9wMjZHWTVqbWZfbzZ3bGhGQzdPNkhzME9ZYTJzZmhVYVBmcHdicmVyaUY2dGdNc2RYRnNQWmFnVGtqeTBVRVFRZGFMTGl6WUJuUlFSZ1BQQXR3SWd0T3lfTC1wR1BEMEoxS2NvQkt6UUE4LVFDcExmLUs?oc=5)
+
+---
 
 ### [Tramadol Eye Drops May Ease Pain in Stubborn Dry Eye Disease](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcmJubVdsdUFzYkJGZzBWLWJha2ptd1FIMzlzamZacU1BaG1NWDVhd1hDc2NRNHJwNGpPTzRZNVRWNlhNdzVLR2d6cTN6TWJrUkZZZ0pPcXJoSFRqOFBJWmoxMDFveTN5Ym0yMVMzWjBfbjhzSnJZWkhrUWEtQWtJTElOMktnZVh1UjJCQkRNdzVWaTJ0VFpnMTNKZkpqTElsX0lqdUl5TF9DS3VWcnc?oc=5)
 

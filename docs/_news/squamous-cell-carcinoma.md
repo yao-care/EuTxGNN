@@ -3,9 +3,9 @@ layout: default
 title: "squamous cell carcinoma News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about squamous cell carcinoma. 5 articles, 2 related drugs."
+description: "Health news about squamous cell carcinoma. 7 articles, 2 related drugs."
 permalink: /news/squamous-cell-carcinoma/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # squamous cell carcinoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about squamous cell carcinoma?">
-<strong>squamous cell carcinoma</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>squamous cell carcinoma</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ This page brings together the latest health news about “squamous cell carcinom
 </ul>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [From sample selection to personalised medicine: clinical biospecimens in head and neck squamous cell carcinoma - Via Medica Journals](https://news.google.com/rss/articles/CBMiZEFVX3lxTE16T2UtemdDOWJSWUtYYjNsNWZqYmNEcGQ1dW0zbjBUdjdGQmhHdzZfMU5acW4xNHhSX1FRTU5CYy1UUXF3YVVxVFAzWVdHTXBFbUg4dFdvV3JGWmZnM3Z1cFVsZC0?oc=5)
+
+2026-12-08
+
+Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiZEFVX3lxTE16T2UtemdDOWJSWUtYYjNsNWZqYmNEcGQ1dW0zbjBUdjdGQmhHdzZfMU5acW4xNHhSX1FRTU5CYy1UUXF3YVVxVFAzWVdHTXBFbUg4dFdvV3JGWmZnM3Z1cFVsZC0?oc=5)
+
+---
+
+### [Joint Ever-Use of Tobacco and Alcohol and Advanced Stage at Diagnosis of Upper Aerodigestive Tract Squamous Cell Carcinoma in Brazil: A Hospital-Based Registry Study (2013-2022)](https://news.google.com/rss/articles/CBMiuAJBVV95cUxPUnA3NDA2SWpPWHdXdEp0dEx1SmlmdnRqbDBFME5DZnFpMkdObHR6ajNhOHRUQWJnc0poN282RlhVNWp6R0EyckJ3UnF3TU1GcjhTcEhxLVo3MkhjVWNjVzVIVF9BQlVRUFBGWUFpU2k4Y2t0cUMzMmk3Y3c0enpXNF9aemc4OWF1REZ1aS1ZMURJS2dVVUpyZVEwYzNpNmZjVVA0eElEMHFPRkJJeHRYLUJSU04zR0hka2UzdlJNUEpjRFZhZl9wMjZHWTVqbWZfbzZ3bGhGQzdPNkhzME9ZYTJzZmhVYVBmcHdicmVyaUY2dGdNc2RYRnNQWmFnVGtqeTBVRVFRZGFMTGl6WUJuUlFSZ1BQQXR3SWd0T3lfTC1wR1BEMEoxS2NvQkt6UUE4LVFDcExmLUs?oc=5)
+
+2026-12-08
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiuAJBVV95cUxPUnA3NDA2SWpPWHdXdEp0dEx1SmlmdnRqbDBFME5DZnFpMkdObHR6ajNhOHRUQWJnc0poN282RlhVNWp6R0EyckJ3UnF3TU1GcjhTcEhxLVo3MkhjVWNjVzVIVF9BQlVRUFBGWUFpU2k4Y2t0cUMzMmk3Y3c0enpXNF9aemc4OWF1REZ1aS1ZMURJS2dVVUpyZVEwYzNpNmZjVVA0eElEMHFPRkJJeHRYLUJSU04zR0hka2UzdlJNUEpjRFZhZl9wMjZHWTVqbWZfbzZ3bGhGQzdPNkhzME9ZYTJzZmhVYVBmcHdicmVyaUY2dGdNc2RYRnNQWmFnVGtqeTBVRVFRZGFMTGl6WUJuUlFSZ1BQQXR3SWd0T3lfTC1wR1BEMEoxS2NvQkt6UUE4LVFDcExmLUs?oc=5)
+
+---
 
 ### [Cutaneous Granular Cell Tumor Mimicking Squamous Cell Carcinoma: The Complementary Role of Dermatological Ultrasound in Preoperative Assessment](https://news.google.com/rss/articles/CBMijgJBVV95cUxNeGpVbE9HRkstdVJhX3lDdTlZQ2o0YjEwaXNRb0t2cVVwaHhJd3VlMzg5SlFDdEoyN3hyclNXRGV5Ul9hUjIwRUN5WFBPT2dSOGwxMWtVUHd4cVh4aWE4SklIYlUtR0dHZTlnZHZsWEVlTXlwNFNxME0ycDB6TXZRc0RxOE1oR29jXzVYX3JCYjFUVnVUX3prSnFwVzFvdmdaejBQaGhzMnlnOTQ2U2JBeGZYV25IWXVERG4tN2k1d2c2RFZqM0I2U0dTQVRsajA5SE9zVE5Ja3doaGo0NGl3Y2Q1LUhINHIwTjFtZjFHUWNwY1BmU01IRU96cFhNVy1IbEhQZEhKZmV4V25nTEE?oc=5)
 
