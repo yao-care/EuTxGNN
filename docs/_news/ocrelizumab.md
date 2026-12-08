@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Ocrelizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Ocrelizumab?">
-<strong>Ocrelizumab</strong> currently has <strong>26 news articles</strong>, with 5 predicted indications.
+<strong>Ocrelizumab</strong> currently has <strong>28 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (28)
+
+### [A Woman With Multiple Sclerosis Faces a Diagnostic Challenge](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMUs5Zm81ZHdUcjlkXzh4eGxscEJMMHpNTlIxcTRnTnM0T2pocDh6REhtQ0FKLTI2VjhWWjd2ZXJLaUl0RkZESG1mVUo3czhVdzNtUUJCTC1kalpBbUtIV3lyU2RpUTFXRWdtelJfS3llZDJnM3BZWWdwSDlZNTZkQUtMNWw4QXpTNDUtM3RROTJtSVdGeVVVb1JyNGZ2aTBmMmhJ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMUs5Zm81ZHdUcjlkXzh4eGxscEJMMHpNTlIxcTRnTnM0T2pocDh6REhtQ0FKLTI2VjhWWjd2ZXJLaUl0RkZESG1mVUo3czhVdzNtUUJCTC1kalpBbUtIV3lyU2RpUTFXRWdtelJfS3llZDJnM3BZWWdwSDlZNTZkQUtMNWw4QXpTNDUtM3RROTJtSVdGeVVVb1JyNGZ2aTBmMmhJ?oc=5)
+
+---
+
+### ["J'ai tout perdu" : atteinte de sclérose en plaques, une Toulousaine met en cause un vaccin contre la fièvre jaune devant la justice - France 3 Régions](https://news.google.com/rss/articles/CBMitgJBVV95cUxQS1JEc2U5TkZLeV9ydWlra2FjN0FXaWZvUGFhakdYZWxpd1RvQkV3M2dkRWo2djJsTE1DWXlFRGVUU1d5TFNmWm1ickxITEtHTDd1TzVYTnJxYkJxMTNoRXNjVDBfX3dLbFE5RDJHQnpqNk1FdmFCZElVcVcwTU0wSzA3TDZGSjFIRjA4dG9sM01ndkFYVWt1ZG5yNXZscXNBTG0tcnhSZUxmSHZodEVPdVlQOEZESnFrN25mMlJQb05hM0pZRG42cmRfUG9tcU1pM01HMUZkOEp5d3NZT0dLdDhGTl9hTDlqS2dUaUhsTjhYc3M0MUFPeFpwV19uX0c2YVZIYkhHcmxnSzBkUFFNaHVhVUFrMVB2dUVYUXVEMnh4MWxWX3p1M1NRUGUxc0ItVndZam53?oc=5)
+
+2026-12-07 <span class="news-indication-tag">sclérose en plaques</span>
+
+<span class="news-basis">Link: “sclérose en plaques” → original (approved) indication</span>
+
+Source: [France 3 Régions](https://news.google.com/rss/articles/CBMitgJBVV95cUxQS1JEc2U5TkZLeV9ydWlra2FjN0FXaWZvUGFhakdYZWxpd1RvQkV3M2dkRWo2djJsTE1DWXlFRGVUU1d5TFNmWm1ickxITEtHTDd1TzVYTnJxYkJxMTNoRXNjVDBfX3dLbFE5RDJHQnpqNk1FdmFCZElVcVcwTU0wSzA3TDZGSjFIRjA4dG9sM01ndkFYVWt1ZG5yNXZscXNBTG0tcnhSZUxmSHZodEVPdVlQOEZESnFrN25mMlJQb05hM0pZRG42cmRfUG9tcU1pM01HMUZkOEp5d3NZT0dLdDhGTl9hTDlqS2dUaUhsTjhYc3M0MUFPeFpwV19uX0c2YVZIYkhHcmxnSzBkUFFNaHVhVUFrMVB2dUVYUXVEMnh4MWxWX3p1M1NRUGUxc0ItVndZam53?oc=5)
+
+---
 
 ### [Northern Spain multiple sclerosis cohort shows nearly triple expected mortality](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZHJ6M3RpUWw4b3dKMEVBa3hzaTh5WFRDamwtRnVlN1VQeWVzd2ZVeTkwRVN0U0M3N2hIRDNCQ25DVGg3ZHptTlBNNndrMWU3eldURmZHZlhxRzZ5SUxtNDNaOHIyWjdhS3E3c3Bia1piLS1HNHZtUjZrc3BuQlpWOWFzZi01SGJZSFdrTmdKVkkyU1NCOU9DdEdpaVZCMTk5ZjhaalVUQQ?oc=5)
 

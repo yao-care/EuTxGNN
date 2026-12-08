@@ -3,9 +3,9 @@ layout: default
 title: "AIDS (hiv infectious disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about AIDS (hiv infectious disease). 43 articles, 27 related drugs."
+description: "Health news about AIDS (hiv infectious disease). 45 articles, 27 related drugs."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # AIDS (hiv infectious disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about AIDS (hiv infectious disease)?">
-<strong>AIDS (hiv infectious disease)</strong> currently has <strong>43 news articles</strong> and 27 related drugs.
+<strong>AIDS (hiv infectious disease)</strong> currently has <strong>45 news articles</strong> and 27 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -60,7 +60,15 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (43)
+## Related News (45)
+
+### ['The stigma around Aids was awful when my big brother died'](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aM0Y2UXR1YXVxeUNDLXRDN3NMS0NLcm91Z2w3eGtCNjVxaDFqdmF5T0lzQWsxa2VLQU8zblhNRHREYW9DQVFXNWdIZm5IcTBCbjEyWUFNZFFNTDg?oc=5)
+
+2026-12-07
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aM0Y2UXR1YXVxeUNDLXRDN3NMS0NLcm91Z2w3eGtCNjVxaDFqdmF5T0lzQWsxa2VLQU8zblhNRHREYW9DQVFXNWdIZm5IcTBCbjEyWUFNZFFNTDg?oc=5)
+
+---
 
 ### [Aidshilfe an Ostsee am Limit: HIV-Tests und Beratungen kaum noch zu schaffen](https://news.google.com/rss/articles/CBMizwFBVV95cUxOYzRIXy1ic1E4YjJCSnVUbEtwUjN6THk5d2VLUTJ0eGpESEtCTWhxVFFhM1hMRHVhS2JxR0ZOT0gwdUFJZFBfdWNFVE5TejQ2eEZmQU1ZOEJCdW1DVkV5SWpMMWNxSEpsVmNGU0xsVllwdVY5YnR2alZTbEhPLXFSRnczdjI2bUtCbm9lemR6WUJxWVMzUHVpNXphaUNYZzVnYWd5U0YxOVpoU1hVVzlsLW5mdTFENG94bkxiWmh5YjNiaXk2XzVRT1NkOEZhbjQ?oc=5)
 
@@ -235,6 +243,14 @@ Source: [Statista](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWEFXS0VZ
 2026-12-01
 
 Source: [Evangelische Zeitung](https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0hCQ3ozbXY5SWh0dFVIWW5kd2tEWktEa05kZmJQM19oV1NqZlN2VzFvcy03WEg2SWlSbDdZMHBRbEJlQV9US1RYUVh5MGhpaldhbTZDZGpWREJmMkF3cFVDOGRUb1k3WjRlLVhYYTlMNy1oaG41YlNTaU1zMDF6U3JwTlpXX2xOVjRBbnl3X0dFQWlvRUZlYmk0bHItMUxlRUhyajZn?oc=5)
+
+---
+
+### [Polizeidienst: BMI weist Diskriminierungsvorwurf bei HIV zurück](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRlJWbjl1MFg5RW5GS1JLd1pXQlBSdmlGcU5UWWk0TXNKZ3B6WnZ1QUtWYjU5aXNXTGVYMEZmUUVfb01qY1pJMjA4eXJPaFZtZ0o3cGJNT1pzcE1vaTlHYnRyejcwZlROZzVMc2JYRnlJRk5TcnpoZV9wYzUyX19TdFFLWjJ3RnF2VFBwU25oT29lLVBiWWgyZlcxWQ?oc=5)
+
+2026-12-01
+
+Source: [Table.Briefings](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRlJWbjl1MFg5RW5GS1JLd1pXQlBSdmlGcU5UWWk0TXNKZ3B6WnZ1QUtWYjU5aXNXTGVYMEZmUUVfb01qY1pJMjA4eXJPaFZtZ0o3cGJNT1pzcE1vaTlHYnRyejcwZlROZzVMc2JYRnlJRk5TcnpoZV9wYzUyX19TdFFLWjJ3RnF2VFBwU25oT29lLVBiWWgyZlcxWQ?oc=5)
 
 ---
 

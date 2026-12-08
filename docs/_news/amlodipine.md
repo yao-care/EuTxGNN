@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Amlodipine News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Hypertension : cette cause hormonale méconnue pourrait toucher un patient sur cinq](https://news.google.com/rss/articles/CBMiekFVX3lxTE5qYnpseWliRjVPX0xtSGpJaTc5UnNTRDN2SllRRnZBYy1oNTlCM3ZmMTRWUVNNWmh5M1NXV0YyWHdNXzVMWmZ1T05IYU1taVdfNXkzX1M5bWxrbUk4ME0zc29jMXFseXF5R0wwYTlXV283Vl9Cemw0Uk5R?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [ma-sante.news](https://news.google.com/rss/articles/CBMiekFVX3lxTE5qYnpseWliRjVPX0xtSGpJaTc5UnNTRDN2SllRRnZBYy1oNTlCM3ZmMTRWUVNNWmh5M1NXV0YyWHdNXzVMWmZ1T05IYU1taVdfNXkzX1M5bWxrbUk4ME0zc29jMXFseXF5R0wwYTlXV283Vl9Cemw0Uk5R?oc=5)
+
+---
+
+### [A hidden and potentially curable cause of high blood pressure may affect millions - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9RRlJxazVNZkNRMnVfU3FZY2VmZURFVWVGaTFrY2tCWFlmVHE5QlBsOHZta1lKV01SY0FNbFhUR3ExbE1FS2dGMmdFcUVpX2VyWjhOc3ItX0tjeWdkS3BWazQ5bHBmU0h3M3hfeC13OA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9RRlJxazVNZkNRMnVfU3FZY2VmZURFVWVGaTFrY2tCWFlmVHE5QlBsOHZta1lKV01SY0FNbFhUR3ExbE1FS2dGMmdFcUVpX2VyWjhOc3ItX0tjeWdkS3BWazQ5bHBmU0h3M3hfeC13OA?oc=5)
+
+---
 
 ### [Red Bank officer suffers brain bleed after charity boxing match: Family seeks help](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc1o2MllZcDdaazBHakMwaS0yMlg4eHNBOFl0TU5PQzQ1VDlHdXBoTVhPb0FYbW50OWxTZFZ3ZzVDYk5MSVd3UzFmZS14YmNxOU5EQURnY1pNSk53QkthVGktTFVWdkMzSEhOVjZ3ZDZ0SWVUTm5Zdk1RNGh5RXozV1FfNHRGdXVEOEdNQWlWNDRZMVcyX2JIcU81UHoxX3JTTEJKNFVFa2hRTEJmb19OVi1XTTBrTFNUbzZrbjVlZ3I2RWV0MVZ1S3FvVXNfNVBoMWc?oc=5)
 
@@ -520,26 +540,6 @@ Source: [Elplural.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcmZn
 <span class="news-basis">Link: “Bluthochdruck” → original (approved) indication</span>
 
 Source: [it boltwise](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVl85RFdjUTA1YlVRVW84dDgzY0lnbjJwVDFaLXhfLVRUVmhJWTRrb2J3RGFZWHFOZnVIbWR2OXM3cEJZejFRNkhmWkYtd21hdFVjLUVwaEc2ZGdGOGdZMHNhT0x1TXFqNjVCYWdPWnNhWFgzaDdFanp6TGpXSW1hbG5nVVhabWZxbXRzdmcybjh1UGpHSjZORUhyTQ?oc=5)
-
----
-
-### [Relojes inteligentes para detectar indicios de hipertensión: alcance y límites](https://news.google.com/rss/articles/CBMikAFBVV95cUxPM1JQbS13Tjg0bjgtamQ4dVFZeTRQQmRiSndVYmVEN1VnVzg5NDZVNWkyRDVDa2M4cXd1Q1JHQXdzWFExS1YzdlVyWkRzWUhGaFNfMTB5TFJpM2Q0QldLbWxIRW01RTJfclFYM3djTEtuMXlWTktWS1cxUF9wVFFFM09Xc2M3YzFKQWFZNG9HU1U?oc=5)
-
-2026-11-13 <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Link: “hipertensión” → original (approved) indication</span>
-
-Source: [Univadis](https://news.google.com/rss/articles/CBMikAFBVV95cUxPM1JQbS13Tjg0bjgtamQ4dVFZeTRQQmRiSndVYmVEN1VnVzg5NDZVNWkyRDVDa2M4cXd1Q1JHQXdzWFExS1YzdlVyWkRzWUhGaFNfMTB5TFJpM2Q0QldLbWxIRW01RTJfclFYM3djTEtuMXlWTktWS1cxUF9wVFFFM09Xc2M3YzFKQWFZNG9HU1U?oc=5)
-
----
-
-### [Ipertensione, 1 persona su 2 non si cura correttamente](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTTQ3ZnRqXzcyUFhVTWlrMlBBQ3VGQlRDeXZlMWYxZmY0NjdNaTU3S3p3N0lTdWdhdEExWk5zMzFpSHlMSV9oMW82Q3Z1SXBuQkJ2RVY2MG5RY2Vhdi1HN1lYdlRINDN1cUEzT3dsbURGamZrakQyM3RZTjRDenY2djR0Q25UTGY5cm5DNmpuS2NvNFlzcUpLdTVONVQ0NFlNb2tSdFVEeFlUcFl2MjRsSkdMdjF3aW0tcGZCYmxHR2NRMklDdW1lamM4Rm0tckthM3l5TUZLZ1JueVdaejViSzFjVTh3Vko3R0JZT0M0Y01qV2RwVGozWmlkb9IBgAJBVV95cUxOZVV1UUNSdUd5MkZjc01wVkZpVUxMbnVpeFBCUUc1QkpwbkdGSHg1T2IwOXlIajV6SDV5VGt1YjE4ZVgzTWgzeXQxcHluY3k0M0hxUXI3ZnJLbFVaS0tLbWpDN2ZVTjdoWkFodHRtU0g0SWlMQk90bXd0OFlVVV9qNnQtTFA2b0M1MnZybl9VVEdmN3RCWmp3QkpnT1ZTVEdhMUdldFpqSDR0TVI0N1FRSDdNZXhnYmpjekxXRk82MWR3SUFsS2pzbE9vV09ZdEVRb2FzenM2clJFVWtkTnM4blJUS1RNeFBzSlh0a29nLUdnYm1OdjBXSVRKR2JDOXpk?oc=5)
-
-2026-11-12 <span class="news-indication-tag">ipertensione</span>
-
-<span class="news-basis">Link: “ipertensione” → original (approved) indication</span>
-
-Source: [ANSA](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTTQ3ZnRqXzcyUFhVTWlrMlBBQ3VGQlRDeXZlMWYxZmY0NjdNaTU3S3p3N0lTdWdhdEExWk5zMzFpSHlMSV9oMW82Q3Z1SXBuQkJ2RVY2MG5RY2Vhdi1HN1lYdlRINDN1cUEzT3dsbURGamZrakQyM3RZTjRDenY2djR0Q25UTGY5cm5DNmpuS2NvNFlzcUpLdTVONVQ0NFlNb2tSdFVEeFlUcFl2MjRsSkdMdjF3aW0tcGZCYmxHR2NRMklDdW1lamM4Rm0tckthM3l5TUZLZ1JueVdaejViSzFjVTh3Vko3R0JZT0M0Y01qV2RwVGozWmlkb9IBgAJBVV95cUxOZVV1UUNSdUd5MkZjc01wVkZpVUxMbnVpeFBCUUc1QkpwbkdGSHg1T2IwOXlIajV6SDV5VGt1YjE4ZVgzTWgzeXQxcHluY3k0M0hxUXI3ZnJLbFVaS0tLbWpDN2ZVTjdoWkFodHRtU0g0SWlMQk90bXd0OFlVVV9qNnQtTFA2b0M1MnZybl9VVEdmN3RCWmp3QkpnT1ZTVEdhMUdldFpqSDR0TVI0N1FRSDdNZXhnYmpjekxXRk82MWR3SUFsS2pzbE9vV09ZdEVRb2FzenM2clJFVWtkTnM4blJUS1RNeFBzSlh0a29nLUdnYm1OdjBXSVRKR2JDOXpk?oc=5)
 
 ---
 

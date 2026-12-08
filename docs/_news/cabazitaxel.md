@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cabazitaxel. 10 predicted indications."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Cabazitaxel News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 </div>
 
 ## Related News (50)
+
+### ['The stigma around Aids was awful when my big brother died'](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aM0Y2UXR1YXVxeUNDLXRDN3NMS0NLcm91Z2w3eGtCNjVxaDFqdmF5T0lzQWsxa2VLQU8zblhNRHREYW9DQVFXNWdIZm5IcTBCbjEyWUFNZFFNTDg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aM0Y2UXR1YXVxeUNDLXRDN3NMS0NLcm91Z2w3eGtCNjVxaDFqdmF5T0lzQWsxa2VLQU8zblhNRHREYW9DQVFXNWdIZm5IcTBCbjEyWUFNZFFNTDg?oc=5)
+
+---
 
 ### [Aidshilfe an Ostsee am Limit: HIV-Tests und Beratungen kaum noch zu schaffen](https://news.google.com/rss/articles/CBMizwFBVV95cUxOYzRIXy1ic1E4YjJCSnVUbEtwUjN6THk5d2VLUTJ0eGpESEtCTWhxVFFhM1hMRHVhS2JxR0ZOT0gwdUFJZFBfdWNFVE5TejQ2eEZmQU1ZOEJCdW1DVkV5SWpMMWNxSEpsVmNGU0xsVllwdVY5YnR2alZTbEhPLXFSRnczdjI2bUtCbm9lemR6WUJxWVMzUHVpNXphaUNYZzVnYWd5U0YxOVpoU1hVVzlsLW5mdTFENG94bkxiWmh5YjNiaXk2XzVRT1NkOEZhbjQ?oc=5)
 
@@ -494,6 +504,16 @@ Source: [Evangelische Zeitung](https://news.google.com/rss/articles/CBMipgFBVV95
 
 ---
 
+### [Polizeidienst: BMI weist Diskriminierungsvorwurf bei HIV zurück](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRlJWbjl1MFg5RW5GS1JLd1pXQlBSdmlGcU5UWWk0TXNKZ3B6WnZ1QUtWYjU5aXNXTGVYMEZmUUVfb01qY1pJMjA4eXJPaFZtZ0o3cGJNT1pzcE1vaTlHYnRyejcwZlROZzVMc2JYRnlJRk5TcnpoZV9wYzUyX19TdFFLWjJ3RnF2VFBwU25oT29lLVBiWWgyZlcxWQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Table.Briefings](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRlJWbjl1MFg5RW5GS1JLd1pXQlBSdmlGcU5UWWk0TXNKZ3B6WnZ1QUtWYjU5aXNXTGVYMEZmUUVfb01qY1pJMjA4eXJPaFZtZ0o3cGJNT1pzcE1vaTlHYnRyejcwZlROZzVMc2JYRnlJRk5TcnpoZV9wYzUyX19TdFFLWjJ3RnF2VFBwU25oT29lLVBiWWgyZlcxWQ?oc=5)
+
+---
+
 ### [Recognising Early Signs of HIV on World AIDS Day 2026 - The CSR Journal](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaW1aZjVURlM5NFZoaVRtbnE2S0tsVzljbXM1VGNPd0V5ZXdPS2pOYU4tcnZaaHRkV3pVVl9lZGZRaW12STdNUUhEd2owMmZTeFp4T2ZscDNKNHNMdWdOSUhpcS14QzNUTENZeUpWWlpqdnA0Z1FPTnJqY01NSjAzME5CSmNXV3EzZW9CT3ptVWZFTlU3c0V6cU9iVmc2T04yeHNxWXZuOGdjNGFibUQ2NjN0aGlPVkNwNV9jUHM2aGdlcm5IU1lQUTJjbVJaMkl4N2lQd29FZG0zQVJRSDNfSWgyYWVvbHJPbWc?oc=5)
 
 2026-12-01 <span class="news-indication-tag">AIDS</span>
@@ -521,26 +541,6 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VSVNMZ1NoWUxWR
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Steady](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMXZJVmZ6a0VHNkdKRjBjVlh5Q3ZrYjc4ZktoZG5VR3J1NUVxelZ0aE1lQ0cwaWtwMUVVXy1CRmVIUzZHRDlYblU3Z2RhamNXY3Q2Ym5ZTFotMkswZFJySHRSbl9PcWk0RlRKeXRmUTZ3Q3luTFBkY25qSHlCV3VBU3VsUnRYUQ?oc=5)
-
----
-
-### ["Der Zugang zur Therapie muss lebenslang gewährleistet sein"](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRWVMUW9CNWpOMDNXa0puQld5U09WQTltTERqbUJ1V0VjTHB6N2lFSzE5eHFtTlJ4V3Q2dzFVVEVLcGlzYVdyMUlkaFBEMFJjYTZTWnc5a3JiazltQ3FrdmFGZVdXQ29JaExIdEJfSmV6S0ttRkdwZFhCLTg1TlpMM2FKc2dtMkxqNUF0UmZOR3NVUFlBMVFJM3JaMEdvQk9WOUZNLUhyeWxsYU4xWHNN?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [rbb24.de](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRWVMUW9CNWpOMDNXa0puQld5U09WQTltTERqbUJ1V0VjTHB6N2lFSzE5eHFtTlJ4V3Q2dzFVVEVLcGlzYVdyMUlkaFBEMFJjYTZTWnc5a3JiazltQ3FrdmFGZVdXQ29JaExIdEJfSmV6S0ttRkdwZFhCLTg1TlpMM2FKc2dtMkxqNUF0UmZOR3NVUFlBMVFJM3JaMEdvQk9WOUZNLUhyeWxsYU4xWHNN?oc=5)
-
----
-
-### [Erstes Lenacapavir-Generikum zugelassen - BUKO Pharma](https://news.google.com/rss/articles/CBMib0FVX3lxTFBIZnVKaldwMWtSWWxrUGhoMUxQYVdRQ0tXT1pHSkk1NHVuRENwZ1dxTEJKbEl3YlQtZzJ1aHQ3N3VxMkZhNTdVWkcyR0lfWE1GaVU3ZVdfdWdDTEhHYXc3dTY5Y2dpNEtlQjBCencyNA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [BUKO Pharma-Kampagne](https://news.google.com/rss/articles/CBMib0FVX3lxTFBIZnVKaldwMWtSWWxrUGhoMUxQYVdRQ0tXT1pHSkk1NHVuRENwZ1dxTEJKbEl3YlQtZzJ1aHQ3N3VxMkZhNTdVWkcyR0lfWE1GaVU3ZVdfdWdDTEhHYXc3dTY5Y2dpNEtlQjBCencyNA?oc=5)
 
 ---
 

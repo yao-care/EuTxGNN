@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Nepafenac. 10 predicted indications."
 permalink: /news/nepafenac/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Nepafenac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Nepafenac?">
-<strong>Nepafenac</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Nepafenac</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Nepafenac with the latest he
 <p><a href="{{ '/drugs/nepafenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Tramadol Eye Drops May Ease Pain in Stubborn Dry Eye Disease](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcmJubVdsdUFzYkJGZzBWLWJha2ptd1FIMzlzamZacU1BaG1NWDVhd1hDc2NRNHJwNGpPTzRZNVRWNlhNdzVLR2d6cTN6TWJrUkZZZ0pPcXJoSFRqOFBJWmoxMDFveTN5Ym0yMVMzWjBfbjhzSnJZWkhrUWEtQWtJTElOMktnZVh1UjJCQkRNdzVWaTJ0VFpnMTNKZkpqTElsX0lqdUl5TF9DS3VWcnc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">eye disease</span> <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcmJubVdsdUFzYkJGZzBWLWJha2ptd1FIMzlzamZacU1BaG1NWDVhd1hDc2NRNHJwNGpPTzRZNVRWNlhNdzVLR2d6cTN6TWJrUkZZZ0pPcXJoSFRqOFBJWmoxMDFveTN5Ym0yMVMzWjBfbjhzSnJZWkhrUWEtQWtJTElOMktnZVh1UjJCQkRNdzVWaTJ0VFpnMTNKZkpqTElsX0lqdUl5TF9DS3VWcnc?oc=5)
+
+---
 
 ### [Alice's blurry vision in her 20s was down to a painful eye condition - Daily Mail](https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUc2OVVHUThkZHRhNGNPVUZKNWpfWGJoN2Y3dExLNmFnNFNfNkQ4SDZkMkNYZEtPUUFyN2xjOUVidThWREN1SnNvZFFTVUJYbmxtbXJvUjY2VEJUVlg2RXh2eXNZdnFDeVE5UFNzZDJyR1FfNFU4dDh4N1pUb0hJdXo3UE4xcklVX0p1Ul83d1BfeldVY1F5OWU1bGhZaXZL?oc=5)
 

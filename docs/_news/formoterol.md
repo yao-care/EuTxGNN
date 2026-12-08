@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Formoterol. 2 predicted indications."
 permalink: /news/formoterol/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Formoterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Formoterol?">
-<strong>Formoterol</strong> currently has <strong>7 news articles</strong>, with 2 predicted indications.
+<strong>Formoterol</strong> currently has <strong>8 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Formoterol with the latest h
 <p><a href="{{ '/drugs/formoterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Asthma: Adipositas erhöht Krankheitslast ohne vermehrte Typ-2-Inflammation](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNFpKVE9FbTRuampGeFNIdFRXMHBZWDljWmk0aGM5WWlGZHEwRHVoV2dSaVVuNE5QN3ViSFNXS1FIZ3dkcE52ZlhCLS0yNVBOanA2YU9wdVF1YU5XSV9fTlcwLUNtSUZ4SUFmZ2owSTBsdWticmxMS1U4dnZCXzlPbkZHYm9taVJVQVRQRkxFcFlxREdTaDBNNjdja3E3Q3ZnLWlIS3pMbjdnd1d1SERsaS0wTEJkX1VhV01Pd3hTU1hsb0VJb0ZXTndYT1BrTHh1SjBmUFItcFkyQQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNFpKVE9FbTRuampGeFNIdFRXMHBZWDljWmk0aGM5WWlGZHEwRHVoV2dSaVVuNE5QN3ViSFNXS1FIZ3dkcE52ZlhCLS0yNVBOanA2YU9wdVF1YU5XSV9fTlcwLUNtSUZ4SUFmZ2owSTBsdWticmxMS1U4dnZCXzlPbkZHYm9taVJVQVRQRkxFcFlxREdTaDBNNjdja3E3Q3ZnLWlIS3pMbjdnd1d1SERsaS0wTEJkX1VhV01Pd3hTU1hsb0VJb0ZXTndYT1BrTHh1SjBmUFItcFkyQQ?oc=5)
+
+---
 
 ### [Un fármaco contra el asma hace gastar más energía sin activar la grasa parda, y aún no se sabe qué la consume - Muy Interesante](https://news.google.com/rss/articles/CBMijgFBVV95cUxQNVZHd1dUcjNqX0l3YjQta2JzVlA1QTVSeFdRQzVHbC04cEpxZ3EzUWladnRESkRxck5QSTBnSUR2ejVzWmk4TF9rdF9BQVNBZnZwZmVvNWlBQ1VlWTdKSm1iNzZxVXdxREFjbWp4bWFpdlZQbUpUcnVoOUdXbFU3MnNrYlAxdUdvVlVlRWtR?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Entecavir. 9 predicted indications."
 permalink: /news/entecavir/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Entecavir News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Entecavir with the latest he
 </div>
 
 ## Related News (50)
+
+### [„Hepatitis-freies Köln“: Auf der Suche nach „stillen“ Infektionen am Wiener Platz - Kölner Stadt](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWlZvUVF0bE5HeWl0ejNXcHJHZUdHUTZOZlZrb2dZc0ZtTkRsTHV4Vzdvb2ZEb3NkOU1FV29kdkM4eTNPZUNVMGd5N2poTG1Cd1VQNTE3dXhoc0RpZFp3bmlVWkRTdkU3bVlPYmtyYjBEc2Y5TVAzY3pQTl9TV2Q2dWo3bHVVZmt5U1JHdUFoMWgxb0pCaTd5R2hvZG9nRVJ2WFFCQVVucXpjUm9l?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Kölner Stadt-Anzeiger](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWlZvUVF0bE5HeWl0ejNXcHJHZUdHUTZOZlZrb2dZc0ZtTkRsTHV4Vzdvb2ZEb3NkOU1FV29kdkM4eTNPZUNVMGd5N2poTG1Cd1VQNTE3dXhoc0RpZFp3bmlVWkRTdkU3bVlPYmtyYjBEc2Y5TVAzY3pQTl9TV2Q2dWo3bHVVZmt5U1JHdUFoMWgxb0pCaTd5R2hvZG9nRVJ2WFFCQVVucXpjUm9l?oc=5)
+
+---
+
+### ['The stigma around Aids was awful when my big brother died'](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aM0Y2UXR1YXVxeUNDLXRDN3NMS0NLcm91Z2w3eGtCNjVxaDFqdmF5T0lzQWsxa2VLQU8zblhNRHREYW9DQVFXNWdIZm5IcTBCbjEyWUFNZFFNTDg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aM0Y2UXR1YXVxeUNDLXRDN3NMS0NLcm91Z2w3eGtCNjVxaDFqdmF5T0lzQWsxa2VLQU8zblhNRHREYW9DQVFXNWdIZm5IcTBCbjEyWUFNZFFNTDg?oc=5)
+
+---
 
 ### [Aidshilfe an Ostsee am Limit: HIV-Tests und Beratungen kaum noch zu schaffen](https://news.google.com/rss/articles/CBMizwFBVV95cUxOYzRIXy1ic1E4YjJCSnVUbEtwUjN6THk5d2VLUTJ0eGpESEtCTWhxVFFhM1hMRHVhS2JxR0ZOT0gwdUFJZFBfdWNFVE5TejQ2eEZmQU1ZOEJCdW1DVkV5SWpMMWNxSEpsVmNGU0xsVllwdVY5YnR2alZTbEhPLXFSRnczdjI2bUtCbm9lemR6WUJxWVMzUHVpNXphaUNYZzVnYWd5U0YxOVpoU1hVVzlsLW5mdTFENG94bkxiWmh5YjNiaXk2XzVRT1NkOEZhbjQ?oc=5)
 
@@ -215,7 +235,7 @@ Source: [Watson.de](https://news.google.com/rss/articles/CBMizAFBVV95cUxQWVRfbjZ
 
 ### [Hepatitis B warning after record number diagnosed with deadly virus as health officials issue urgent alert - The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3VFcDRnMjRDUWxScVJvTDhybEhpMjZ6ODNxZURoRHBWcUV2R1plMWYtMDNoa2s2ZlZ4eEUxTlN1aVRTd1h2M0ItbW5rdUNSMFAzWXlyamgzdmhMRDdWQnk0d05SaTB2a21WQzZIbVZXY1hQSGR1Z1UyTUk0QVd4U1VNMGtTOEnSAYwBQVVfeXFMTldkc2V2VUxrUmRPd2VBUnhWcldwT1ZCVEwyUzJqXzh5ekdsU3VkYXNzLURSUk8xeDU0TFZsdTlJa1NTd1Eyci1NQnk4ZjhRSUxJbGh5WVZkNmxKSUpUTXBLNGE2WTI2VjJKTHBORXJBY2VkRzl0MTRGaVZveVMzdzA5YlFpN1FrNFktZGw?oc=5)
 
-2026-12-03 <span class="news-indication-tag">hepatitis</span>
+2026-12-04 <span class="news-indication-tag">hepatitis</span>
 
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
@@ -340,6 +360,16 @@ Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUx
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Evangelische Zeitung](https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0hCQ3ozbXY5SWh0dFVIWW5kd2tEWktEa05kZmJQM19oV1NqZlN2VzFvcy03WEg2SWlSbDdZMHBRbEJlQV9US1RYUVh5MGhpaldhbTZDZGpWREJmMkF3cFVDOGRUb1k3WjRlLVhYYTlMNy1oaG41YlNTaU1zMDF6U3JwTlpXX2xOVjRBbnl3X0dFQWlvRUZlYmk0bHItMUxlRUhyajZn?oc=5)
+
+---
+
+### [Polizeidienst: BMI weist Diskriminierungsvorwurf bei HIV zurück](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRlJWbjl1MFg5RW5GS1JLd1pXQlBSdmlGcU5UWWk0TXNKZ3B6WnZ1QUtWYjU5aXNXTGVYMEZmUUVfb01qY1pJMjA4eXJPaFZtZ0o3cGJNT1pzcE1vaTlHYnRyejcwZlROZzVMc2JYRnlJRk5TcnpoZV9wYzUyX19TdFFLWjJ3RnF2VFBwU25oT29lLVBiWWgyZlcxWQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Table.Briefings](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRlJWbjl1MFg5RW5GS1JLd1pXQlBSdmlGcU5UWWk0TXNKZ3B6WnZ1QUtWYjU5aXNXTGVYMEZmUUVfb01qY1pJMjA4eXJPaFZtZ0o3cGJNT1pzcE1vaTlHYnRyejcwZlROZzVMc2JYRnlJRk5TcnpoZV9wYzUyX19TdFFLWjJ3RnF2VFBwU25oT29lLVBiWWgyZlcxWQ?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TUENGcW80RjFOY
 <span class="news-basis">Link: “hepatitis” → original (approved) indication; “chronic hepatitis B” → original (approved) indication</span>
 
 Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE16MllzVDd1NXMyQjMzQkcwWXpsREJYTnJLTnhXQWVnbE45MjZiejVramZvVzVzYW55NFBaaWxKUWd1azRlcHFFWFY0eU5saHpqS2lLZ3d2NXpUbzN3Z2VlemtidklzUU83ekE?oc=5)
-
----
-
-### [1989 war es ein Todesurteil – heute lebt Carsten Duka seit 37 Jahren mit HIV](https://news.google.com/rss/articles/CBMi8gFBVV95cUxORUJWZVRZb3J2bTEyN0tVai1PZ1J3YlN3VWRONGVmZHYyWFZjQ0RQNUl0NlItdUs3R3U0c0h0aDZudmpxV1gwVXVCUHM4aUdXejlqS1JnYVQ1ZXRPa3Z3bUQyUUZzemg1aW1UR0QtdjdlR092ZF94WFdfRzduVzFsYVhMWEVGWlNPNVRDaVgwcFlxaWlaZUlKTGpPb0FpT1hyTFdERFNqT3U2MU1qTGZWUGNaRGZrb1hsN3BvWWNfRlVpQnhZWmdfczZlWTAzWGRwcUk2SUlTSFVIRG1wZlZySHFjWVpvYmNxdHhHWmdvRHQxUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [RND.de](https://news.google.com/rss/articles/CBMi8gFBVV95cUxORUJWZVRZb3J2bTEyN0tVai1PZ1J3YlN3VWRONGVmZHYyWFZjQ0RQNUl0NlItdUs3R3U0c0h0aDZudmpxV1gwVXVCUHM4aUdXejlqS1JnYVQ1ZXRPa3Z3bUQyUUZzemg1aW1UR0QtdjdlR092ZF94WFdfRzduVzFsYVhMWEVGWlNPNVRDaVgwcFlxaWlaZUlKTGpPb0FpT1hyTFdERFNqT3U2MU1qTGZWUGNaRGZrb1hsN3BvWWNfRlVpQnhZWmdfczZlWTAzWGRwcUk2SUlTSFVIRG1wZlZySHFjWVpvYmNxdHhHWmdvRHQxUQ?oc=5)
-
----
-
-### [Welt-Aids-Tag: Antidiskriminierungsstelle fordert Ende beruflicher Benachteiligung](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdHl0Mk81VjVRcVc1US16WWZVUWwwMHBoWlRPUWVCd2pNLWZHb1loWTNWYkxCV1FtblVqZHZRRGlHaU01RmlkeERDak41MXhrMjI2NmZ4X08ydlQ0NHloazFjWUVJY0dlYjNoWXVHTWgxT2JSX04wTFlQbkh6a3dfUVp1X0VMRkVsNnJVWHl3N1ExT1RVUWxUa1Y5X3dNSnhSelU3dHB5Mk1MTmt2eDJXVHlES3lPQmpvS0hjTmhyLXVVTlA4cjR5VnE3R0xSZjhDR3FYeWVLX3g5ZGtKT2pZ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [EU-Schwerbehinderung](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdHl0Mk81VjVRcVc1US16WWZVUWwwMHBoWlRPUWVCd2pNLWZHb1loWTNWYkxCV1FtblVqZHZRRGlHaU01RmlkeERDak41MXhrMjI2NmZ4X08ydlQ0NHloazFjWUVJY0dlYjNoWXVHTWgxT2JSX04wTFlQbkh6a3dfUVp1X0VMRkVsNnJVWHl3N1ExT1RVUWxUa1Y5X3dNSnhSelU3dHB5Mk1MTmt2eDJXVHlES3lPQmpvS0hjTmhyLXVVTlA4cjR5VnE3R0xSZjhDR3FYeWVLX3g5ZGtKT2pZ?oc=5)
-
----
-
-### [Welt-Aids-Tag: Antidiskriminierungsstelle fordert Ende beruflicher Benachteiligung](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOEE1VTB5UXlJUDVienowLU5oSlNlLU9SakRWcENNeXEwUThfZGFQcEtSQ0E5UzFiNnRvWUhKUWpMRGFfRllVdEVHbm1SZFRsOHBTRVU1WXp1MnI4UU8zN3BHWDNCWExHdEJDM0Q1ZkRRVXJtSDdWcW5IeG1pYUJrTU8yYkVQWEdpWGtMTm1YZ1dKeEpOTHhONF9oV050cnI5SktFUmpsMkZLY3B6cHBCUFFmbDNtSWFYSV9KWFVlMmZMSWdteklmUEktcTN6Nk9CZmFSYkM5N2RydGVkNnc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [EU-Schwerbehinderung](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOEE1VTB5UXlJUDVienowLU5oSlNlLU9SakRWcENNeXEwUThfZGFQcEtSQ0E5UzFiNnRvWUhKUWpMRGFfRllVdEVHbm1SZFRsOHBTRVU1WXp1MnI4UU8zN3BHWDNCWExHdEJDM0Q1ZkRRVXJtSDdWcW5IeG1pYUJrTU8yYkVQWEdpWGtMTm1YZ1dKeEpOTHhONF9oV050cnI5SktFUmpsMkZLY3B6cHBCUFFmbDNtSWFYSV9KWFVlMmZMSWdteklmUEktcTN6Nk9CZmFSYkM5N2RydGVkNnc?oc=5)
 
 ---
 

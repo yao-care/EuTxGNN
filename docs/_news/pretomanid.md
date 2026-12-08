@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pretomanid. 5 predicted indications."
 permalink: /news/pretomanid/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Pretomanid News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Pretomanid?">
-<strong>Pretomanid</strong> currently has <strong>9 news articles</strong>, with 5 predicted indications.
+<strong>Pretomanid</strong> currently has <strong>13 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,47 @@ This page combines the AI-predicted indications for Pretomanid with the latest h
 <p><a href="{{ '/drugs/pretomanid/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (13)
+
+### [Rare variant analyses identify coronary artery disease susceptibility genes and suggest HEATR5A and IFIH1 as therapeutic targets](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3cFJlcVYxSlo5b0xQV2wzUTRlNEwxdFIxaDZqWnNVT1N0c3JiNFl5MW1raTB1YTNYVXFvYTRDMUFMbGhRUGMtcWhrX29xaU5xR0thVXhMRF9NYzZ5aV9n?oc=5)
+
+2026-12-07 <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3cFJlcVYxSlo5b0xQV2wzUTRlNEwxdFIxaDZqWnNVT1N0c3JiNFl5MW1raTB1YTNYVXFvYTRDMUFMbGhRUGMtcWhrX29xaU5xR0thVXhMRF9NYzZ5aV9n?oc=5)
+
+---
+
+### [Rare gene variants reveal nine new coronary artery disease links](https://news.google.com/rss/articles/CBMikwFBVV95cUxObFEtZDRfVnZRSzAxMXMxbGVyWU8xQU1PY2ZJZHZvY2E2VmhOOE9EUVZSaU1NOWhOYTdZOG1qeU03UTE2cUJEMGdBNnlDNlgwd3dTbmxPNGl1QVlUcGlieHp2elVPeWlqYS03Wk1PNTFVWnFNZTdtRTZaLUtnY09xRHNSZy1BemhyZU03ZG5YNzMwdkU?oc=5)
+
+2026-12-07 <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxObFEtZDRfVnZRSzAxMXMxbGVyWU8xQU1PY2ZJZHZvY2E2VmhOOE9EUVZSaU1NOWhOYTdZOG1qeU03UTE2cUJEMGdBNnlDNlgwd3dTbmxPNGl1QVlUcGlieHp2elVPeWlqYS03Wk1PNTFVWnFNZTdtRTZaLUtnY09xRHNSZy1BemhyZU03ZG5YNzMwdkU?oc=5)
+
+---
+
+### [Stephen Baldwin says he was hospitalized and diagnosed with coronary artery disease](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VZ1hzM25GQkFCUEJ0MjVUTTdON1Y2dUJxMVl6cWdYam9mWnZ5U3c0cVZmQnBoQmY3bXJUVW1aaGtTMFFEbXNiQ1VxeElNeUZM?oc=5)
+
+2026-12-07 <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VZ1hzM25GQkFCUEJ0MjVUTTdON1Y2dUJxMVl6cWdYam9mWnZ5U3c0cVZmQnBoQmY3bXJUVW1aaGtTMFFEbXNiQ1VxeElNeUZM?oc=5)
+
+---
+
+### [Tim Curry Cause of Death: Coronary Artery Disease at 80](https://news.google.com/rss/articles/CBMihwFBVV95cUxPbW5TNnVGek0xRlhkcElmYTdUOC1EZVk5OGw3TEF1aURjNHBqM3N4Ylh4ZzBpNzRiMFZUdVpidXRsZDVlUi1vRjJsMW1BQVBicjNyZFBCeHVvNjhPY2VLTTJ2U1pFSEdySEJjR0VwOU1GdHZoQlRvVEs4emdFeEhNV1VVWFN2MXc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMihwFBVV95cUxPbW5TNnVGek0xRlhkcElmYTdUOC1EZVk5OGw3TEF1aURjNHBqM3N4Ylh4ZzBpNzRiMFZUdVpidXRsZDVlUi1vRjJsMW1BQVBicjNyZFBCeHVvNjhPY2VLTTJ2U1pFSEdySEJjR0VwOU1GdHZoQlRvVEs4emdFeEhNV1VVWFN2MXc?oc=5)
+
+---
 
 ### [Drug-Coated Balloon-Only Percutaneous Coronary Intervention (PCI) for Diffuse Left Anterior Descending Coronary Artery Disease (8-9 cm): A Case Report With Six-Month Angiographic Follow-Up](https://news.google.com/rss/articles/CBMixAJBVV95cUxOYWFSMWtBT0xGTGg5bFMxRFl6R1ZsdXF1aUhCa21VbnNwRGd1ZXZNT0dCWDhvNnRIXzRLWjR4R0hfd0tUR0JHcVhZVFZFUTFJeF9kSnVZYnFjQzlJMlhzbGM0MlB0Nk9JVndzYmJ6RWFWeExteWIxbk9zbG1KbWhocmIzcVZXekMwS3J2bzMwaWhEdmZDVF9OdU16U2JPdi14cG9SbUFPOWhXdEVQeldtV3JTbHVxZmQ4VHNTczA4aDV6N3l5SlVQSFBvY1M1YUVMVUV1YmM1MGIwSWlLd2VMeGp4clBuYmpYRER0MUhwcWYweHBMeDl3VkJwRS1iWFhXa0pIOHdSRXRrcVlnYmtXdnlTSElFSUZWWTJhS0E1cGdCUGpXblF6dngzcGhQTzBqdVM4c2pRRThBb3ktaG9Sbm1JSE8?oc=5)
 

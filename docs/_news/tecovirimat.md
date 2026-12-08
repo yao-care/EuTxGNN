@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 10 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Tecovirimat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [E coli outbreak linked to Egypt holidays leaves one dead and dozens ill - The Independent](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUlozRUp6WXVGYmJIUkVoOUliMk9YMmp6U2tsMUNGRk1NSmFMTVNDSVgtWG9oR1hSRnJsWHY2V2JRUjM4TlJSaFlWd0I4NkJkOVdGTVk0T1gzQWN3bWVNd1k0RHZGZkZHaVJFV0VOSVNUYVdKS05iT0J3LWstVEVJRTFFVHRUR1pESFVGYlBvcy1ZU0JXZDUzMlNlTHdjeGlwR2FSQ09UVQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">E coli outbreak</span>
+
+<span class="news-basis">Link: “E coli outbreak” → predicted indication “escherichia coli infection” (L5)</span>
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUlozRUp6WXVGYmJIUkVoOUliMk9YMmp6U2tsMUNGRk1NSmFMTVNDSVgtWG9oR1hSRnJsWHY2V2JRUjM4TlJSaFlWd0I4NkJkOVdGTVk0T1gzQWN3bWVNd1k0RHZGZkZHaVJFV0VOSVNUYVdKS05iT0J3LWstVEVJRTFFVHRUR1pESFVGYlBvcy1ZU0JXZDUzMlNlTHdjeGlwR2FSQ09UVQ?oc=5)
+
+---
 
 ### [Mumps case reported at Jenison Junior High School, district says](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdGhNQjBfRFIxUjdHWjFUMDk5b3ZiNWZnUW5LRFZNS0Z1cjNtYkV0R1p3T2dZUG9NclotMTJhZmFPRUJPY2pTejV5b1d1VXNFVVNzRWlGTzJhN19aYUhVbHZzTkctZXN2RlZUZFpueDBnNFpxSkFoVGFubWxFOXl4aXAyN1RQdnNkUmNOU0V1YnljZDQ0bHhXNnBDU0VwYXJveDRzOWNzZmtWZ1RidUJjN0dhVjFqTngtY2lvNzdYRmkycjc0Sl9xYkU4RXEyS3RycVVJYUJENGYwT1d5ZnU5Y2hMYw?oc=5)
 

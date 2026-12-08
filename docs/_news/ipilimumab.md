@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ipilimumab. 1 predicted indications."
 permalink: /news/ipilimumab/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Ipilimumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Ipilimumab?">
-<strong>Ipilimumab</strong> currently has <strong>15 news articles</strong>, with 1 predicted indications.
+<strong>Ipilimumab</strong> currently has <strong>14 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Ipilimumab with the latest h
 <p><a href="{{ '/drugs/ipilimumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (14)
 
 ### [Genetic Testing For Melanoma Could Save Lives - Mirage News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcEQ3b2puLWdoMGQ3S0lXenBwaVdjMTg2elFFYm5SU3JiSnIwVV9ZRVh5NVJ4bkZPTTdidDlabHkwNXlGRmUtVmE0aHZueTdDb2RSR0hXQzdIVUFac1VRMVVXNWoyZFBJZ3V1V0R6dUJ1eGNleFh6YzFVVTQ3Nm5vV3BNRDRNdGU1?oc=5)
 
@@ -172,16 +172,6 @@ Source: [The Times](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeUZvaGt
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [The Telegraph](https://news.google.com/rss/articles/CBMimAFBVV95cUxORlQxbkZTalZudTBHa1FURVVGX1RvMnBiLS05WjhBc2tMT0VkRWxRSjF2VDFKU3JuZng2RE0xU2N2Q2lQT1czc1hGTHJvRWl3a0lQT2ladTFlVjRjNkxUYlhhZVBQVjFfbVR0Z0ViYmRsT3BGYlNtc2hnbGRpblowX0pjc0RIQ1U2MW85VDNwYTRCajBPdTdFVQ?oc=5)
-
----
-
-### [Quando i tumori bussano prima dei 50 anni. Crescono le diagnosi nei giovani. L’Airc studia il perché - la Repubblica](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZ21IUk5aTHpWRlkzMEtieEpzVURSX2gzdDRYUlFsTXNDMFBPZ1dvT3ZIT3UwUDVpQXJVNUprSnhSZXdBUEZUbEh5SEF5RGkyMHkxNS1TaUdLbmw2NFB4THlUQlFTUzVNN1c5eUgzQXM4U1loQ3VFSFA2ZEJuczJucEpRQnJXWmQ1bEdKYXpUQjl0MUxnNGxCVG1mXzJ3NGxxeUNMWG52ampCYXRNbS0yQlkzSXJkdC0xSW5uSDFhUzFXa1hmbmRSTjNoeFBQRFBLakRkWk1ZblZiNGVSWldxRmswYnUyMkhBSjRtNkhZUE_SAfYBQVVfeXFMTXY5N0RIVzYxd0tQT3cyM3o5WHhIV0UtbkIwbzNrYkRKV2M1VkRGSGVvYzJGLWlDOWwtcXpHTUZ5U2RZWXd5UEptRGliSUJOR0ZLbFduOFFNX2lQVXFLV0lmUnZqVUpfZzJ0aEpwNzdNNkRuRFR1TDB6N0QwT3lZNmFjdkNfU3dRanVOX25PTVFpT3BBZDVfa29zQ05MeHRTVGtnZ3h2R2lqYkZ5WW9mUW5xNGdyN0s1Z1hkRWVSVGJvR0dSN2M2aHdkYmNkd1FQMGNpTTJLLVdGOVhnWGtqM2pQcTl1d3Z3UVlTaTJzQXlkODdHaVNR?oc=5)
-
-2026-11-07 <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [la Repubblica](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZ21IUk5aTHpWRlkzMEtieEpzVURSX2gzdDRYUlFsTXNDMFBPZ1dvT3ZIT3UwUDVpQXJVNUprSnhSZXdBUEZUbEh5SEF5RGkyMHkxNS1TaUdLbmw2NFB4THlUQlFTUzVNN1c5eUgzQXM4U1loQ3VFSFA2ZEJuczJucEpRQnJXWmQ1bEdKYXpUQjl0MUxnNGxCVG1mXzJ3NGxxeUNMWG52ampCYXRNbS0yQlkzSXJkdC0xSW5uSDFhUzFXa1hmbmRSTjNoeFBQRFBLakRkWk1ZblZiNGVSWldxRmswYnUyMkhBSjRtNkhZUE_SAfYBQVVfeXFMTXY5N0RIVzYxd0tQT3cyM3o5WHhIV0UtbkIwbzNrYkRKV2M1VkRGSGVvYzJGLWlDOWwtcXpHTUZ5U2RZWXd5UEptRGliSUJOR0ZLbFduOFFNX2lQVXFLV0lmUnZqVUpfZzJ0aEpwNzdNNkRuRFR1TDB6N0QwT3lZNmFjdkNfU3dRanVOX25PTVFpT3BBZDVfa29zQ05MeHRTVGtnZ3h2R2lqYkZ5WW9mUW5xNGdyN0s1Z1hkRWVSVGJvR0dSN2M2aHdkYmNkd1FQMGNpTTJLLVdGOVhnWGtqM2pQcTl1d3Z3UVlTaTJzQXlkODdHaVNR?oc=5)
 
 ---
 

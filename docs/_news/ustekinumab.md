@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ustekinumab. 10 predicted indications."
 permalink: /news/ustekinumab/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Ustekinumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Ustekinumab?">
-<strong>Ustekinumab</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
+<strong>Ustekinumab</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ This page combines the AI-predicted indications for Ustekinumab with the latest 
 <p><a href="{{ '/drugs/ustekinumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (22)
+
+### [Ruxolitinib Cream Add-On to Biologics Well Tolerated in Atopic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTkl5REhOT2NwbHZJcGlfR2RwdExyZkJkd3BCZTVCVnJoOHJFcmpBVkpYT2xVQU9nUUtUTlFvTFdZemZhd3MtUG5YRkEwWVdhR1BPanlfd0JIbUgyTDl4MEpwRnJqV1JiMkRWQ1lFWHluWEdSbGx2aXhTMDVnMjNmLUVWeEo0WS14RHB5TGZVdG1CNHFmN18xemlGMmxDY1Y0bmlxQ0RaTDU?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Ruxolitinib</span> <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTkl5REhOT2NwbHZJcGlfR2RwdExyZkJkd3BCZTVCVnJoOHJFcmpBVkpYT2xVQU9nUUtUTlFvTFdZemZhd3MtUG5YRkEwWVdhR1BPanlfd0JIbUgyTDl4MEpwRnJqV1JiMkRWQ1lFWHluWEdSbGx2aXhTMDVnMjNmLUVWeEo0WS14RHB5TGZVdG1CNHFmN18xemlGMmxDY1Y0bmlxQ0RaTDU?oc=5)
+
+---
+
+### [What Dual IL-13/TSLP Blockade Could Offer in Atopic Dermatitis](https://news.google.com/rss/articles/CBMie0FVX3lxTFBiaHZLVEo4T3FVckk2YlNaZWFpdTdVYWZZOGdwZnhTOXp4eXU2MUtzMkoxMGkyR1FXdUJRaEhENmZPaXFKd0ZVZmw5R21iVnBVb3BFWUgyeXByYl9UaEtQYm9yVWZtazhhRVowX0Jxd1h3Zi1WMERNa1hWbw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMie0FVX3lxTFBiaHZLVEo4T3FVckk2YlNaZWFpdTdVYWZZOGdwZnhTOXp4eXU2MUtzMkoxMGkyR1FXdUJRaEhENmZPaXFKd0ZVZmw5R21iVnBVb3BFWUgyeXByYl9UaEtQYm9yVWZtazhhRVowX0Jxd1h3Zi1WMERNa1hWbw?oc=5)
+
+---
+
+### [Children with atopic dermatitis in Brazil eat few carotenoid-rich foods](https://news.google.com/rss/articles/CBMinAFBVV95cUxOcmlnUFZJa2M1X1NXSFMzRDM1UGFsSXVNcUhadkJFTEpLbnloaHhhZ2dkX3BHRHdMY2NPM213NEtLOTBKbGdXS0c3X0x4TmxOYVZlS3ZBbXNnZDRJYUN3a0o0emRsRFJzOHZvbDdPaGhvZUROTkVUZFZ5QVJVQXotZWpYWnJiSDdCMFo4TkpPRTlpQmNhVDFPNWF3Mlk?oc=5)
+
+2026-12-07 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOcmlnUFZJa2M1X1NXSFMzRDM1UGFsSXVNcUhadkJFTEpLbnloaHhhZ2dkX3BHRHdMY2NPM213NEtLOTBKbGdXS0c3X0x4TmxOYVZlS3ZBbXNnZDRJYUN3a0o0emRsRFJzOHZvbDdPaGhvZUROTkVUZFZ5QVJVQXotZWpYWnJiSDdCMFo4TkpPRTlpQmNhVDFPNWF3Mlk?oc=5)
+
+---
+
+### [6 Other Health Conditions You May Have if You Live With Atopic Dermatitis - Yahoo Health](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUHpVbzI2YmhFSVF3akppQU5sYjlqZS1KZl9KeklvR1ZXNXdTLVRneklFRkl4TVZzTEx4NmlJdFZnbUJBZ0xOWjlRdXE4NFJMdDRjNlJtOUkxd0Y5aDVxVTZhS2VOUkhMSEtNWlRPTTh4UklHNGNpSTlXRUx6UVc2cWt1dlRTdlY1dGpfNXNRUFBHWkQ5Y0hnQVJUVUFjXzJKdHFjMkVmeHh4Z0U?oc=5)
+
+2026-12-07 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUHpVbzI2YmhFSVF3akppQU5sYjlqZS1KZl9KeklvR1ZXNXdTLVRneklFRkl4TVZzTEx4NmlJdFZnbUJBZ0xOWjlRdXE4NFJMdDRjNlJtOUkxd0Y5aDVxVTZhS2VOUkhMSEtNWlRPTTh4UklHNGNpSTlXRUx6UVc2cWt1dlRTdlY1dGpfNXNRUFBHWkQ5Y0hnQVJUVUFjXzJKdHFjMkVmeHh4Z0U?oc=5)
+
+---
+
+### [Shionogi launches Vtama for atopic dermatitis in Japan - The Pharma Letter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOUQzTkxYeGhzV2I2SVFFeW5DMThscms4aWZfdmZ4WTNBeE1OVU0wMVJEbHp5T05yRWR6dllMMUwzanZWeDZVR3laOHFrNnFqTXRiWkJwdGhxN1kzRlFMQUdjX0NzNUNLT1dJc3Ryamt1bGdzWEhQUFdFM1IyWFBQZXZYZGFDdlVHZ2NpSDJKNUZBNGhXZUs4WGd1ZkFWc2s?oc=5)
+
+2026-12-07 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
+
+Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOUQzTkxYeGhzV2I2SVFFeW5DMThscms4aWZfdmZ4WTNBeE1OVU0wMVJEbHp5T05yRWR6dllMMUwzanZWeDZVR3laOHFrNnFqTXRiWkJwdGhxN1kzRlFMQUdjX0NzNUNLT1dJc3Ryamt1bGdzWEhQUFdFM1IyWFBQZXZYZGFDdlVHZ2NpSDJKNUZBNGhXZUs4WGd1ZkFWc2s?oc=5)
+
+---
 
 ### [US Adults Continuing Tralokinumab Reported 52-Week Atopic Dermatitis Improvements in Uncontrolled Cohort](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcjNYU0M4RC1YUjgxZjhKT2ZKVjYtY1ZLeHpjY3ZydnRVRlNNU1RfM1JZd2FrSmhscUxoSWFlQlY5Y1NqcC1zbGdFcURSRWxIOG01NEpzaEhaQWtNMnFpQlJ3NUl2bFVfRmF6bHFmRm1McjhFMW9rbkRzc2JZS1U5bllpdzhDN1hRRUZBd2s2OW1KaFJ2aGtnWkQwS0ZJOTFsU1ZncmFoRkpKakxrNHlnWVpGdkhUQUVEYVhHUmNyU0ZlME5McEhaYw?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "asma (asthma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about asma (asthma). 7 articles, 3 related drugs."
+description: "Health news about asma (asthma). 8 articles, 3 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # asma (asthma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about asma (asthma)?">
-<strong>asma (asthma)</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
+<strong>asma (asthma)</strong> currently has <strong>8 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “asma” and lists the 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Asthma: Adipositas erhöht Krankheitslast ohne vermehrte Typ-2-Inflammation](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNFpKVE9FbTRuampGeFNIdFRXMHBZWDljWmk0aGM5WWlGZHEwRHVoV2dSaVVuNE5QN3ViSFNXS1FIZ3dkcE52ZlhCLS0yNVBOanA2YU9wdVF1YU5XSV9fTlcwLUNtSUZ4SUFmZ2owSTBsdWticmxMS1U4dnZCXzlPbkZHYm9taVJVQVRQRkxFcFlxREdTaDBNNjdja3E3Q3ZnLWlIS3pMbjdnd1d1SERsaS0wTEJkX1VhV01Pd3hTU1hsb0VJb0ZXTndYT1BrTHh1SjBmUFItcFkyQQ?oc=5)
+
+2026-12-07
+
+Source: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNFpKVE9FbTRuampGeFNIdFRXMHBZWDljWmk0aGM5WWlGZHEwRHVoV2dSaVVuNE5QN3ViSFNXS1FIZ3dkcE52ZlhCLS0yNVBOanA2YU9wdVF1YU5XSV9fTlcwLUNtSUZ4SUFmZ2owSTBsdWticmxMS1U4dnZCXzlPbkZHYm9taVJVQVRQRkxFcFlxREdTaDBNNjdja3E3Q3ZnLWlIS3pMbjdnd1d1SERsaS0wTEJkX1VhV01Pd3hTU1hsb0VJb0ZXTndYT1BrTHh1SjBmUFItcFkyQQ?oc=5)
+
+---
 
 ### [Un fármaco contra el asma hace gastar más energía sin activar la grasa parda, y aún no se sabe qué la consume - Muy Interesante](https://news.google.com/rss/articles/CBMijgFBVV95cUxQNVZHd1dUcjNqX0l3YjQta2JzVlA1QTVSeFdRQzVHbC04cEpxZ3EzUWladnRESkRxck5QSTBnSUR2ejVzWmk4TF9rdF9BQVNBZnZwZmVvNWlBQ1VlWTdKSm1iNzZxVXdxREFjbWp4bWFpdlZQbUpUcnVoOUdXbFU3MnNrYlAxdUdvVlVlRWtR?oc=5)
 

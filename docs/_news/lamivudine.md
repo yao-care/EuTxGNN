@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Lamivudine. 5 predicted indications."
 permalink: /news/lamivudine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Lamivudine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Lamivudine?">
-<strong>Lamivudine</strong> currently has <strong>26 news articles</strong>, with 5 predicted indications.
+<strong>Lamivudine</strong> currently has <strong>27 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Lamivudine with the latest h
 <p><a href="{{ '/drugs/lamivudine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
+
+### [„Hepatitis-freies Köln“: Auf der Suche nach „stillen“ Infektionen am Wiener Platz - Kölner Stadt](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWlZvUVF0bE5HeWl0ejNXcHJHZUdHUTZOZlZrb2dZc0ZtTkRsTHV4Vzdvb2ZEb3NkOU1FV29kdkM4eTNPZUNVMGd5N2poTG1Cd1VQNTE3dXhoc0RpZFp3bmlVWkRTdkU3bVlPYmtyYjBEc2Y5TVAzY3pQTl9TV2Q2dWo3bHVVZmt5U1JHdUFoMWgxb0pCaTd5R2hvZG9nRVJ2WFFCQVVucXpjUm9l?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Kölner Stadt-Anzeiger](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWlZvUVF0bE5HeWl0ejNXcHJHZUdHUTZOZlZrb2dZc0ZtTkRsTHV4Vzdvb2ZEb3NkOU1FV29kdkM4eTNPZUNVMGd5N2poTG1Cd1VQNTE3dXhoc0RpZFp3bmlVWkRTdkU3bVlPYmtyYjBEc2Y5TVAzY3pQTl9TV2Q2dWo3bHVVZmt5U1JHdUFoMWgxb0pCaTd5R2hvZG9nRVJ2WFFCQVVucXpjUm9l?oc=5)
+
+---
 
 ### [Warning as cases of 'silent and deadly’ virus spread by sex hit record high - The Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxQTXI2OGo1UThWVXBpaUNvYndOM3l4WlRWUFlxZ1ROZGJaZ2I4R1FJMlpzNGhXWXMxSnhXRDdkRUNHZk1acjFueFRnQkItUXlqbWtHWW5JOElUYW85MjVCakdPM3FLMkRTMjdNWFNvSkpUOFU2YjUycG1LM1lIQzB3RHh2VHhhVC1wdGc?oc=5)
 
@@ -51,7 +61,7 @@ Source: [The Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxQTXI2OGo1U
 
 ### [Hepatitis B warning after record number diagnosed with deadly virus as health officials issue urgent alert - The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3VFcDRnMjRDUWxScVJvTDhybEhpMjZ6ODNxZURoRHBWcUV2R1plMWYtMDNoa2s2ZlZ4eEUxTlN1aVRTd1h2M0ItbW5rdUNSMFAzWXlyamgzdmhMRDdWQnk0d05SaTB2a21WQzZIbVZXY1hQSGR1Z1UyTUk0QVd4U1VNMGtTOEnSAYwBQVVfeXFMTldkc2V2VUxrUmRPd2VBUnhWcldwT1ZCVEwyUzJqXzh5ekdsU3VkYXNzLURSUk8xeDU0TFZsdTlJa1NTd1Eyci1NQnk4ZjhRSUxJbGh5WVZkNmxKSUpUTXBLNGE2WTI2VjJKTHBORXJBY2VkRzl0MTRGaVZveVMzdzA5YlFpN1FrNFktZGw?oc=5)
 
-2026-12-03 <span class="news-indication-tag">hepatitis</span>
+2026-12-04 <span class="news-indication-tag">hepatitis</span>
 
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
