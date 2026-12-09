@@ -3,9 +3,9 @@ layout: default
 title: "meningitis (infectious meningitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about meningitis (infectious meningitis). 23 articles, 1 related drugs."
+description: "Health news about meningitis (infectious meningitis). 24 articles, 1 related drugs."
 permalink: /news/infectious-meningitis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # meningitis (infectious meningitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about meningitis (infectious meningitis)?">
-<strong>meningitis (infectious meningitis)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
+<strong>meningitis (infectious meningitis)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “meningitis” and list
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Student's jab plea after meningitis left her deaf in one ear](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iMVh4RHZGRWNXblJmclFOREp4MzNWSVZ0Z2tlQm1vMG5oT1pDRm5SaXdYUUZoQVpqamFOVEVuM1Exa1VPVmVUY3dxLXB4cS04TVB4LXlnX2tTMjQ?oc=5)
+
+2026-12-09
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iMVh4RHZGRWNXblJmclFOREp4MzNWSVZ0Z2tlQm1vMG5oT1pDRm5SaXdYUUZoQVpqamFOVEVuM1Exa1VPVmVUY3dxLXB4cS04TVB4LXlnX2tTMjQ?oc=5)
+
+---
 
 ### [Death rate from meningitis, 2023 | Global Health - Our World in Data](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdjItUHhGNDJmR2d3QzlKUVhiNTJVMnpBaWI0V3Q3OW1NblZSV3VBVWJ6TXJ0bEgzVWhCTjNTdXRkSFh6UFUyTDZQaHR6MjFVa0F3Y0FhTmZIQVpJSTI2amFiaDlXZU4xZmF2REcwUUhvR3ZnUk9QVkpHbDlqZmlhcW5EU3FBZ05VZmRRRXJVYWppS1ZLRHh3VTNacHFfbU15ZzlTMWkzSFNXZnNEWWNZV0UyOHFBY0Q0ejNhRmI5SkUwQnpkMjUxUVBxVQ?oc=5)
 

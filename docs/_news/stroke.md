@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about ictus (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # ictus (stroke) News
@@ -31,6 +31,14 @@ This page brings together the latest health news about “ictus” and lists the
 </div>
 
 ## Related News (50)
+
+### [El Hospital Brigham and Women's y su triple analítica de sangre que detecta el riesgo de infarto o ictus hasta 30 años antes](https://news.google.com/rss/articles/CBMi-wFBVV95cUxONWlHaEFVV1VNZ242S1dhMjdwYXlVR0djOHA0UDJUOU9iTW0xTmhZRlBqM0tHcHhCVXcyYldZU0NYQU5YVVNHZnowV3kxalN3YktPRDJxTjZSNWlNNlF6NHpYeFU4T2QtMUF1SUxrSDhDTFZIZFBiVk1DczhEb2NQNUduckF1MU91WHhLSzZTMUUwc1RIMFhoYVJVd0VQRkVnd2ZBUHl0Rl9sWXlUZW95UndZaktFQVp4N0JCZlN4UWlOZkdPbXdLSWFzdERGZnJpTnYzZ2lHNnRJOU1VM3ZFamZiOS1qLVlQVWptOVZTZ19Pek1xVkRMaFN4QQ?oc=5)
+
+2026-12-09
+
+Source: [MONCLOA.COM](https://news.google.com/rss/articles/CBMi-wFBVV95cUxONWlHaEFVV1VNZ242S1dhMjdwYXlVR0djOHA0UDJUOU9iTW0xTmhZRlBqM0tHcHhCVXcyYldZU0NYQU5YVVNHZnowV3kxalN3YktPRDJxTjZSNWlNNlF6NHpYeFU4T2QtMUF1SUxrSDhDTFZIZFBiVk1DczhEb2NQNUduckF1MU91WHhLSzZTMUUwc1RIMFhoYVJVd0VQRkVnd2ZBUHl0Rl9sWXlUZW95UndZaktFQVp4N0JCZlN4UWlOZkdPbXdLSWFzdERGZnJpTnYzZ2lHNnRJOU1VM3ZFamZiOS1qLVlQVWptOVZTZ19Pek1xVkRMaFN4QQ?oc=5)
+
+---
 
 ### [Chronic hypertension and leptomeningeal collateral circulation in acute ischemic stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
 
@@ -157,6 +165,14 @@ Source: [Patient Care Online](https://news.google.com/rss/articles/CBMiqgFBVV95c
 2026-12-04
 
 Source: [Il Mattino](https://news.google.com/rss/articles/CBMisgFBVV95cUxPMkVKUVNySzh1SGVrOHphY3Z3cWduaEcxNmxobmRYQmxDSUp2aWNSV1FtOUJtNFhKME5LbTcydE13T0c3NmlGa0NRa3BMUE9rdmNlN3NlcmRCTHh1Xy15cHlCa1dfV1RUUUR4ZFpPQ1Ewb0lWZVJRRTcwdG9rNnpuT1BPYWhHRnhqSTBEVHBCQmY2RjFNWDNyNGdlVjE5dHFkZkRyaWY2UGR2T1VjQklIM3VB0gGyAUFVX3lxTE8yRUpRU3JLOHVIZWs4emFjdndxZ25oRzE2bGhuZFhCbENJSnZpY1JXUW05Qm00WEowTkttNzJ0TXdPRzc2aUZrQ1FrcExQT2t2Y2U3c2VyZEJMeHVfLXlweUJrV19XVFRRRHhkWk9DUTBvSVZlUlFFNzB0b2s2em5PUE9haEdGeGpJMERUcEJCZjZGMU1YM3I0Z2VWMTl0cWRmRHJpZjZQZHZPVWNCSUgzdUE?oc=5)
+
+---
+
+### [Silent Signals: The Simple Neck Ultrasound That Can Help Prevent a Stroke](https://news.google.com/rss/articles/CBMijAJBVV95cUxPbFV3dEpnczVGY2dkcDhZSTRIQmRUZXlNUkg1cmliWGNlZE9SaEtQU2hZNmZBQ054QjRrX1h2a1B0WjN0bGFaNlpZb1pGUTFwbTF5TmZrRUpGVTVQNVdjVUZ2aHM2VEhaZnRZd05jVGwtTFo0UWZPRUYtaUZzcWtlWjhPc05sQVM3UDh6bnUtVUZuSFk3aDZQbFhJdmxzLTliMVhUOWZUSHlobGUta3VHdnVjc2g4ZjZ5MFZlUzNlWEdTbk1BRW5IekRUSy14enp0cDFNUHFaeHBVVWZ5SHRRNWVwLUhHT05rRGx6WXdYX2dQeXA0ZVRTbnA5cHZNSkllblRkVHhyQmZ3MDNw?oc=5)
+
+2026-12-03
+
+Source: [TAPinto](https://news.google.com/rss/articles/CBMijAJBVV95cUxPbFV3dEpnczVGY2dkcDhZSTRIQmRUZXlNUkg1cmliWGNlZE9SaEtQU2hZNmZBQ054QjRrX1h2a1B0WjN0bGFaNlpZb1pGUTFwbTF5TmZrRUpGVTVQNVdjVUZ2aHM2VEhaZnRZd05jVGwtTFo0UWZPRUYtaUZzcWtlWjhPc05sQVM3UDh6bnUtVUZuSFk3aDZQbFhJdmxzLTliMVhUOWZUSHlobGUta3VHdnVjc2g4ZjZ5MFZlUzNlWEdTbk1BRW5IekRUSy14enp0cDFNUHFaeHBVVWZ5SHRRNWVwLUhHT05rRGx6WXdYX2dQeXA0ZVRTbnA5cHZNSkllblRkVHhyQmZ3MDNw?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ Source: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiqgFBVV9
 2026-11-25
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMihAFBVV95cUxQLS0zYkZCWlhSdTBEOFJFdVlEVEptdl9Sa0RsQ2ctdkNRUV9ZNXE1X3dRa2pmczYtczE3aGl6NldHbkNvN3RsWDBVaWJBeUUxR19lQzVlOGxtaDVMTEliNEtkQlQ0bTdUcXppbUhmREVndUZfYUpXcHB2NVBKWlpnVUtXdzQ?oc=5)
-
----
-
-### [Colesterolo e aterosclerosi, quali sono i rischi e come prevenirli - Sky TG24](https://news.google.com/rss/articles/CBMimgFBVV95cUxNV1A0MzY4WTR4OEZlWDR2Y0VVVkxUMm5mZ3RuaURWR3J5RVJVTUVZRGk3RmlxRDN6azRGYl9ibjVGWkRJb1ktWEEzMm5LNzF5ZzdBMnpXNWVYazdLZU9YTlhPc3JCRWVqcVVYTlVqMHlsSGFHQWZvMU5hRXlYWElhdkpYcktDN0dXb19VaVlzTlNUVENiVEhudmp3?oc=5)
-
-2026-11-25
-
-Source: [Sky TG24](https://news.google.com/rss/articles/CBMimgFBVV95cUxNV1A0MzY4WTR4OEZlWDR2Y0VVVkxUMm5mZ3RuaURWR3J5RVJVTUVZRGk3RmlxRDN6azRGYl9ibjVGWkRJb1ktWEEzMm5LNzF5ZzdBMnpXNWVYazdLZU9YTlhPc3JCRWVqcVVYTlVqMHlsSGFHQWZvMU5hRXlYWElhdkpYcktDN0dXb19VaVlzTlNUVENiVEhudmp3?oc=5)
-
----
-
-### [Infarctus, AVC : comment savoir si vous êtes à risque ?](https://news.google.com/rss/articles/CBMigwFBVV95cUxOLTFPNDBVaGM1Y25aT1l0Y3pHb282ZE42X19NVlpvUTZBc2t3ajJmMUxuQldZbzdLYTJBNjVNb3ZQZUNWdU56ZWVRc1lrV2FsOHlrNi01OHlacFFuSHQxY3dRYlk3YjJVTzJKU2lXckI5VUM1dVNCTGkyYzItVG5yMGM5UQ?oc=5)
-
-2026-11-25
-
-Source: [ma-sante.news](https://news.google.com/rss/articles/CBMigwFBVV95cUxOLTFPNDBVaGM1Y25aT1l0Y3pHb282ZE42X19NVlpvUTZBc2t3ajJmMUxuQldZbzdLYTJBNjVNb3ZQZUNWdU56ZWVRc1lrV2FsOHlrNi01OHlacFFuSHQxY3dRYlk3YjJVTzJKU2lXckI5VUM1dVNCTGkyYzItVG5yMGM5UQ?oc=5)
 
 ---
 

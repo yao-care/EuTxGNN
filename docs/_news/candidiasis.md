@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "candidiasis News"
+title: "thrush (candidiasis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about candidiasis. 1 articles, 5 related drugs."
+description: "Health news about thrush (candidiasis). 2 articles, 5 related drugs."
 permalink: /news/candidiasis/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-09
 ---
 
-# candidiasis News
+# thrush (candidiasis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about candidiasis?">
-<strong>candidiasis</strong> currently has <strong>1 news articles</strong> and 5 related drugs.
+<p class="key-answer" data-question="What news is there about thrush (candidiasis)?">
+<strong>thrush (candidiasis)</strong> currently has <strong>2 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “candidiasis” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “thrush” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “candidiasis” and lis
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [I was told I had thrush after stinging down there - but it was deadly disease - The Sun](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjZSUm8zSkl0MGpOZm0zUlFmVWZhcEpNdUJWNTlTdFVJVjE0Y0dvRl9KQ3ZLMVA1VGhPdjBlMnZHSUhxcE42Vy1LblVFaE5zRUdFcXVtYzAzQ1c1bjdwclpUenlraWUteGZvWmJYcjF3M0xuTnEwZmtwVDVhaGlCLVBfVllpTzRTdnNLTHFRYzc?oc=5)
+
+2026-12-08
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjZSUm8zSkl0MGpOZm0zUlFmVWZhcEpNdUJWNTlTdFVJVjE0Y0dvRl9KQ3ZLMVA1VGhPdjBlMnZHSUhxcE42Vy1LblVFaE5zRUdFcXVtYzAzQ1c1bjdwclpUenlraWUteGZvWmJYcjF3M0xuTnEwZmtwVDVhaGlCLVBfVllpTzRTdnNLTHFRYzc?oc=5)
+
+---
 
 ### [Safety and efficacy of amphotericin B cholesteryl sulfate complex in Chinese patients with invasive candidiasis and invasive aspergillosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
 

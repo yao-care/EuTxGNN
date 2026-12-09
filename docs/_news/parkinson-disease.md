@@ -3,9 +3,9 @@ layout: default
 title: "Parkinson's (parkinson disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Parkinson's (parkinson disease). 14 articles, 1 related drugs."
+description: "Health news about Parkinson's (parkinson disease). 15 articles, 1 related drugs."
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Parkinson's (parkinson disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Parkinson's (parkinson disease)?">
-<strong>Parkinson's (parkinson disease)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>Parkinson's (parkinson disease)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “Parkinson's” and lis
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Sleep-Wake Patterns Flag Dementia Risk; GBS After RSV Vax; Parkinson's and Cycling - MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE8zb2J2QU1rTm54SGwxY1kzWEJNa2FVbExRckJ3amFydk5fT2EzM2lhTUFVdlRJTVlkV2szNkM3UUhuLVU4dXhKazZEc2Vsd1hBd0IwOGlIR3BkNGFrSWFzRDJ0RFYzT3hwc19nTDJ5dw?oc=5)
+
+2026-12-08
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE8zb2J2QU1rTm54SGwxY1kzWEJNa2FVbExRckJ3amFydk5fT2EzM2lhTUFVdlRJTVlkV2szNkM3UUhuLVU4dXhKazZEc2Vsd1hBd0IwOGlIR3BkNGFrSWFzRDJ0RFYzT3hwc19nTDJ5dw?oc=5)
+
+---
 
 ### [Parkinson's Initiative Seeks Common Language for Patient Data - Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNGgzMFlndVdCdzRnSkpwd1pqMHFzMG5JUjR0dzF5eXAtSE1RYU93MnZVelV5VEhiTnB0VUhCZmY1NlB6d2JLR1FRdElXS2J5UklZM2VDQWRwTGRfNDByVW5hRXY5UTJ3NXhLZ29QRVljVjdkVkRpOFU3bU1iQ19PR203VUtELUE1d1RF?oc=5)
 

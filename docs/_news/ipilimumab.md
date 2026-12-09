@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ipilimumab. 1 predicted indications."
 permalink: /news/ipilimumab/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Ipilimumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Ipilimumab?">
-<strong>Ipilimumab</strong> currently has <strong>15 news articles</strong>, with 1 predicted indications.
+<strong>Ipilimumab</strong> currently has <strong>16 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Ipilimumab with the latest h
 <p><a href="{{ '/drugs/ipilimumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
 
 ### [Preliminary lab tests found melanoma colonies had 40% of untreated colonies’ survival after two genes were silenced. - Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeTJiNGVjcEJ0RnpZSkJvV3ExdWpYMURZeDRHcEhYMmlkZUNTWjZNN2NXeE1PU3BsZ05hWFg1b2ZBakFQaXRBZVI1ZGtUVHJrNkRlbDJoY0hDZFVfNV9uak9IWlNQeFlpU3paekc3ZUQ2UU5Td1JsY0lhSGthTFNhVkVOQjlVQlhCUU9ISWFUYW9aV0JTQnJhZW5ZSmhWcWtSUXg4WU12Vmc2bk5IOVlscVhMMGE2bnVNQk9xWDd2X3Y?oc=5)
 
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Ipilimumab with the latest h
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeTJiNGVjcEJ0RnpZSkJvV3ExdWpYMURZeDRHcEhYMmlkZUNTWjZNN2NXeE1PU3BsZ05hWFg1b2ZBakFQaXRBZVI1ZGtUVHJrNkRlbDJoY0hDZFVfNV9uak9IWlNQeFlpU3paekc3ZUQ2UU5Td1JsY0lhSGthTFNhVkVOQjlVQlhCUU9ISWFUYW9aV0JTQnJhZW5ZSmhWcWtSUXg4WU12Vmc2bk5IOVlscVhMMGE2bnVNQk9xWDd2X3Y?oc=5)
+
+---
+
+### [Cancer vaccines: how to achieve access for all](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vMzJBYVIwd08wbHJlRjNXT2pQQ0RlZ2FWLUE5YnBGRnlBc3NJcWZJQnhNTDNqS1dkS1ZRMk92cDVVU0lUNndqVVhfZWh1Qzhnck42c3FWNjU4VEpVS3NZ?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vMzJBYVIwd08wbHJlRjNXT2pQQ0RlZ2FWLUE5YnBGRnlBc3NJcWZJQnhNTDNqS1dkS1ZRMk92cDVVU0lUNndqVVhfZWh1Qzhnck42c3FWNjU4VEpVS3NZ?oc=5)
 
 ---
 

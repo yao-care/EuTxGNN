@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Maraviroc. 10 predicted indications."
 permalink: /news/maraviroc/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-09
 ---
 
 # Maraviroc News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Maraviroc?">
-<strong>Maraviroc</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Maraviroc</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Maraviroc with the latest he
 <p><a href="{{ '/drugs/maraviroc/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [I was told I had thrush after stinging down there - but it was deadly disease - The Sun](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjZSUm8zSkl0MGpOZm0zUlFmVWZhcEpNdUJWNTlTdFVJVjE0Y0dvRl9KQ3ZLMVA1VGhPdjBlMnZHSUhxcE42Vy1LblVFaE5zRUdFcXVtYzAzQ1c1bjdwclpUenlraWUteGZvWmJYcjF3M0xuTnEwZmtwVDVhaGlCLVBfVllpTzRTdnNLTHFRYzc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjZSUm8zSkl0MGpOZm0zUlFmVWZhcEpNdUJWNTlTdFVJVjE0Y0dvRl9KQ3ZLMVA1VGhPdjBlMnZHSUhxcE42Vy1LblVFaE5zRUdFcXVtYzAzQ1c1bjdwclpUenlraWUteGZvWmJYcjF3M0xuTnEwZmtwVDVhaGlCLVBfVllpTzRTdnNLTHFRYzc?oc=5)
+
+---
 
 ### [Safety and efficacy of amphotericin B cholesteryl sulfate complex in Chinese patients with invasive candidiasis and invasive aspergillosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
 

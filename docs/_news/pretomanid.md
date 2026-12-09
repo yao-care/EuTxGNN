@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pretomanid. 5 predicted indications."
 permalink: /news/pretomanid/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Pretomanid News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Pretomanid?">
-<strong>Pretomanid</strong> currently has <strong>13 news articles</strong>, with 5 predicted indications.
+<strong>Pretomanid</strong> currently has <strong>14 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Pretomanid with the latest h
 <p><a href="{{ '/drugs/pretomanid/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [I was told I had thrush after stinging down there - but it was deadly disease - The Sun](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjZSUm8zSkl0MGpOZm0zUlFmVWZhcEpNdUJWNTlTdFVJVjE0Y0dvRl9KQ3ZLMVA1VGhPdjBlMnZHSUhxcE42Vy1LblVFaE5zRUdFcXVtYzAzQ1c1bjdwclpUenlraWUteGZvWmJYcjF3M0xuTnEwZmtwVDVhaGlCLVBfVllpTzRTdnNLTHFRYzc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjZSUm8zSkl0MGpOZm0zUlFmVWZhcEpNdUJWNTlTdFVJVjE0Y0dvRl9KQ3ZLMVA1VGhPdjBlMnZHSUhxcE42Vy1LblVFaE5zRUdFcXVtYzAzQ1c1bjdwclpUenlraWUteGZvWmJYcjF3M0xuTnEwZmtwVDVhaGlCLVBfVllpTzRTdnNLTHFRYzc?oc=5)
+
+---
 
 ### [Rare variant analyses identify coronary artery disease susceptibility genes and suggest HEATR5A and IFIH1 as therapeutic targets](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3cFJlcVYxSlo5b0xQV2wzUTRlNEwxdFIxaDZqWnNVT1N0c3JiNFl5MW1raTB1YTNYVXFvYTRDMUFMbGhRUGMtcWhrX29xaU5xR0thVXhMRF9NYzZ5aV9n?oc=5)
 

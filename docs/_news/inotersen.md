@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Inotersen. 10 predicted indications."
 permalink: /news/inotersen/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Inotersen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Inotersen?">
-<strong>Inotersen</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
+<strong>Inotersen</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Inotersen with the latest he
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>acute intermittent porphyria</li>
-<li>appendicitis</li>
+<li class="indication-matched">appendicitis<span class="indication-tag">📰 appendicitis</span></li>
 <li>IgG4-related pachymeningitis</li>
 <li>IgG4-related retroperitoneal fibrosis</li>
 <li>non-infectious meningitis</li>
@@ -42,7 +42,107 @@ This page combines the AI-predicted indications for Inotersen with the latest he
 <p><a href="{{ '/drugs/inotersen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (33)
+
+### [Student's jab plea after meningitis left her deaf in one ear](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iMVh4RHZGRWNXblJmclFOREp4MzNWSVZ0Z2tlQm1vMG5oT1pDRm5SaXdYUUZoQVpqamFOVEVuM1Exa1VPVmVUY3dxLXB4cS04TVB4LXlnX2tTMjQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iMVh4RHZGRWNXblJmclFOREp4MzNWSVZ0Z2tlQm1vMG5oT1pDRm5SaXdYUUZoQVpqamFOVEVuM1Exa1VPVmVUY3dxLXB4cS04TVB4LXlnX2tTMjQ?oc=5)
+
+---
+
+### [Interpretable machine learning for preoperative risk stratification of complicated appendicitis in children: a retrospective multicenter development and validation study](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMXNUb3RKeWx0eF96MUZpdDI0QkhfWHhra2Jra2tLQm1XSzdVb2N3bVZDVnE5bmJnNFpjT2tMSzd5XzA4Q05zYmkyZEY5Ql9iYl9MeUdKaVI1ZVJVQUtwODVSa2swcHVTSXJyc244T2dUYkJuZlAwMUhpTGJKZ21zMURtMEktVnJMV2lISUFQdWx1aXBabm1ZWDEtZE1HVmE2cjZBTUhWQ1pyQQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">appendicitis</span>
+
+<span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMXNUb3RKeWx0eF96MUZpdDI0QkhfWHhra2Jra2tLQm1XSzdVb2N3bVZDVnE5bmJnNFpjT2tMSzd5XzA4Q05zYmkyZEY5Ql9iYl9MeUdKaVI1ZVJVQUtwODVSa2swcHVTSXJyc244T2dUYkJuZlAwMUhpTGJKZ21zMURtMEktVnJMV2lISUFQdWx1aXBabm1ZWDEtZE1HVmE2cjZBTUhWQ1pyQQ?oc=5)
+
+---
+
+### [Pablo Guede's appendicitis wound reopens during Alianza Lima's 1-0 final win over Universitario](https://news.google.com/rss/articles/CBMiT0FVX3lxTE90bWZNNi1fYlktNXQyTjM5VFNCR1dVQ0M1LU5fTDcyV0FkQVhIOXJiMzV5UGdYRlV4UWxMRGl1RkI4eUg2azFjaW5QeFdpSVk?oc=5)
+
+2026-12-09 <span class="news-indication-tag">appendicitis</span>
+
+<span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
+
+Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE90bWZNNi1fYlktNXQyTjM5VFNCR1dVQ0M1LU5fTDcyV0FkQVhIOXJiMzV5UGdYRlV4UWxMRGl1RkI4eUg2azFjaW5QeFdpSVk?oc=5)
+
+---
+
+### [Estimated Global Pediatric Appendicitis Death Rates Declined From 1990 to 2021](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQWxFcHFCc2FYaGtoU0d4MEhNUHhYSnhTOHRaVldhTS1qaEU2QlR3T3NMQnloNjUzVzk2SF9xN1U2MTZVT3E0UkdZcU1jZDRLcnhxS0dkcFJmQ2hWM25HY091cENPMUhVb0RneFV0dGxXVkxoTDViWFBBc3VpWWNMUG9nUUlrRTBGSE5xa1R5bDdBU3h5cUVIRUg2dmN6aDNiOURmcHdB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">appendicitis</span>
+
+<span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQWxFcHFCc2FYaGtoU0d4MEhNUHhYSnhTOHRaVldhTS1qaEU2QlR3T3NMQnloNjUzVzk2SF9xN1U2MTZVT3E0UkdZcU1jZDRLcnhxS0dkcFJmQ2hWM25HY091cENPMUhVb0RneFV0dGxXVkxoTDViWFBBc3VpWWNMUG9nUUlrRTBGSE5xa1R5bDdBU3h5cUVIRUg2dmN6aDNiOURmcHdB?oc=5)
+
+---
+
+### [Prophylactic abdominal drainage after appendectomy for complicated appendicitis](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM25pZnExcVhCNDBSMDJqa2twT2dwazRPTy1wYUZaVFpWUjJiclVYN25KLXFoZG5kbk50VVJ0aWdKcUgtYUJQNEpZakN2b2tibTVoM1Bxck9pM09KU2FmdTIzb2ZhdEtHOGxWd2NPckpiU1ZoUkpudUZyekoxUmkwWHJXcTNEdDRKNkVSRUNGS2Zqak90My0wTFY4dWVJQ1JuWDZ0aUx3ZG9wdw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">appendicitis</span>
+
+<span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM25pZnExcVhCNDBSMDJqa2twT2dwazRPTy1wYUZaVFpWUjJiclVYN25KLXFoZG5kbk50VVJ0aWdKcUgtYUJQNEpZakN2b2tibTVoM1Bxck9pM09KU2FmdTIzb2ZhdEtHOGxWd2NPckpiU1ZoUkpudUZyekoxUmkwWHJXcTNEdDRKNkVSRUNGS2Zqak90My0wTFY4dWVJQ1JuWDZ0aUx3ZG9wdw?oc=5)
+
+---
+
+### [Álvaro Núñez has appendicitis surgery, set to miss rest of 2026 for Celta](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0SFdXTGg2T2lXX2tQc2k3YXFfcGZUY19nSFpUc0JSbVpkYXRIRmxvb3l5ZTIybVhzRVAzT04xQ0VUc21OMUZHc0lwbHJVTDA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">appendicitis</span>
+
+<span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
+
+Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0SFdXTGg2T2lXX2tQc2k3YXFfcGZUY19nSFpUc0JSbVpkYXRIRmxvb3l5ZTIybVhzRVAzT04xQ0VUc21OMUZHc0lwbHJVTDA?oc=5)
+
+---
+
+### [The popular singer was urgently hospitalized with appendicitis](https://news.google.com/rss/articles/CBMiowFBVV95cUxQQUJmWHE4Q21VX1hpUkpRcEZkeUdOcGVYc0RLR3F2ZmJpbjIzeURvU1ctZzUxbXUwZGJjdms4Wmk2MEdzdWk3a3Q3TkdHeDlzbm9qSzJmN3ZzWFhzWE1HeUtOakd5ZUJ2Vkt2ZnZIcG56YWRDRnRBaGQybkFkNWVfc2lzemZZQklNMS1mMXZrc1VFN3RHZGJjWXVLZHQtSkYwY3hR0gGnAUFVX3lxTE8xZF9YMGRTZnBNa3ZvZWVaTUl3UWIyTmFOTnMyak1JX0RIeklheEE0dW9WZDR2aXg1Mm56X3NoN2VmQ1pEbWlINDdLYlpFTGhLZXRPSEtPeEdMWUdrNnhHZVUyeGlPWUFrN2xOdlNZNEJ2b3VQaTRhcFVQUWhBRFRNVDRfTzB0M213N3gxWEMwSXJsWlNSRXR0dWVWenk3c3c3aU1JR21J?oc=5)
+
+2026-12-07 <span class="news-indication-tag">appendicitis</span>
+
+<span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
+
+Source: [EADaily](https://news.google.com/rss/articles/CBMiowFBVV95cUxQQUJmWHE4Q21VX1hpUkpRcEZkeUdOcGVYc0RLR3F2ZmJpbjIzeURvU1ctZzUxbXUwZGJjdms4Wmk2MEdzdWk3a3Q3TkdHeDlzbm9qSzJmN3ZzWFhzWE1HeUtOakd5ZUJ2Vkt2ZnZIcG56YWRDRnRBaGQybkFkNWVfc2lzemZZQklNMS1mMXZrc1VFN3RHZGJjWXVLZHQtSkYwY3hR0gGnAUFVX3lxTE8xZF9YMGRTZnBNa3ZvZWVaTUl3UWIyTmFOTnMyak1JX0RIeklheEE0dW9WZDR2aXg1Mm56X3NoN2VmQ1pEbWlINDdLYlpFTGhLZXRPSEtPeEdMWUdrNnhHZVUyeGlPWUFrN2xOdlNZNEJ2b3VQaTRhcFVQUWhBRFRNVDRfTzB0M213N3gxWEMwSXJsWlNSRXR0dWVWenk3c3c3aU1JR21J?oc=5)
+
+---
+
+### [Celta's Álvaro Núñez has appendicitis surgery as Iago Aspas awaits scan](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OZFppdXplazFFMnRUVzBWdlRMODgwa3FlZERuamZ2MGMtR2ZxcG9sNGZaUURySDZLSjQzdmNKQ1ZNV2hNNGJsS3dvbmt4cG8?oc=5)
+
+2026-12-07 <span class="news-indication-tag">appendicitis</span>
+
+<span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
+
+Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OZFppdXplazFFMnRUVzBWdlRMODgwa3FlZERuamZ2MGMtR2ZxcG9sNGZaUURySDZLSjQzdmNKQ1ZNV2hNNGJsS3dvbmt4cG8?oc=5)
+
+---
+
+### [Efficacy and safety of eyeMAX insight-assisted endoscopic retrograde appendicitis therapy combined with traditional Chinese medicine - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE4tak1hcmRfNWRjdzRnQlpVMUNiSFdQR3BFOUp2aGI1SDYwNG9ybm1qY0VyMko2MmY4Mmxyc0R3MUR4Nml3YlR3RFNMNmk4Q1pzVDQtbG9vT0xfOVRPWWx0SkdHSUJGdjFCU0dj?oc=5)
+
+2026-12-07 <span class="news-indication-tag">appendicitis</span>
+
+<span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
+
+Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE4tak1hcmRfNWRjdzRnQlpVMUNiSFdQR3BFOUp2aGI1SDYwNG9ybm1qY0VyMko2MmY4Mmxyc0R3MUR4Nml3YlR3RFNMNmk4Q1pzVDQtbG9vT0xfOVRPWWx0SkdHSUJGdjFCU0dj?oc=5)
+
+---
+
+### [Acute Appendicitis Within a Large Incisional Hernia: A Rare Clinical Presentation](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbVd4RHVabElkZXZpUFZhSk1JdEZzX05DTURuNnNzVjB2RDNHbUNQUWtSUVZNRVR6NFZNZEVPRHQzd0xnVWhsdkpyZklvOEhaRV9vRmFoZE5GX1F4UTRIOUxmWlhEUERlZlQxWEx5MHN0UzNtOHI5LWtjOVFmMVk1NE9FOHZpTEVCUFNkRkx0UEo3QWx1UmxJemw2d2NaNU9kTk5iTXpabUgteUJRQ0hxS2F2cGxaN0VLZW14LUx6RWZaYmsydmNhNHgtUHNVa3dXd2hwUg?oc=5)
+
+2026-12-06 <span class="news-indication-tag">appendicitis</span>
+
+<span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbVd4RHVabElkZXZpUFZhSk1JdEZzX05DTURuNnNzVjB2RDNHbUNQUWtSUVZNRVR6NFZNZEVPRHQzd0xnVWhsdkpyZklvOEhaRV9vRmFoZE5GX1F4UTRIOUxmWlhEUERlZlQxWEx5MHN0UzNtOHI5LWtjOVFmMVk1NE9FOHZpTEVCUFNkRkx0UEo3QWx1UmxJemw2d2NaNU9kTk5iTXpabUgteUJRQ0hxS2F2cGxaN0VLZW14LUx6RWZaYmsydmNhNHgtUHNVa3dXd2hwUg?oc=5)
+
+---
 
 ### [Death rate from meningitis, 2023 | Global Health - Our World in Data](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdjItUHhGNDJmR2d3QzlKUVhiNTJVMnpBaWI0V3Q3OW1NblZSV3VBVWJ6TXJ0bEgzVWhCTjNTdXRkSFh6UFUyTDZQaHR6MjFVa0F3Y0FhTmZIQVpJSTI2amFiaDlXZU4xZmF2REcwUUhvR3ZnUk9QVkpHbDlqZmlhcW5EU3FBZ05VZmRRRXJVYWppS1ZLRHh3VTNacHFfbU15ZzlTMWkzSFNXZnNEWWNZV0UyOHFBY0Q0ejNhRmI5SkUwQnpkMjUxUVBxVQ?oc=5)
 

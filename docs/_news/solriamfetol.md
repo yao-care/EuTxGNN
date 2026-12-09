@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Solriamfetol. 10 predicted indications."
 permalink: /news/solriamfetol/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # Solriamfetol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Solriamfetol?">
-<strong>Solriamfetol</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Solriamfetol</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ This page combines the AI-predicted indications for Solriamfetol with the latest
 <p><a href="{{ '/drugs/solriamfetol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (20)
+
+### [Wearable devices may help reveal how ADHD symptoms manifest in multiple daily life contexts - Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLVVfOG1URGdiVnUxSFpRc3RYTnA2ajE0TVFNQWVKX05pT3ZYVVpyWjZVa1ZpbFJHWVdjNm9KZzFUbThzZWZVVWx1bkxlcjhHVHdveHNPd2lybEIwWHdZS1ZIb2k4cExoR1VWeTJSVVBPQVoyX0JSYmVCcFN3c0p4bUUtSmJXeWw5?oc=5)
+
+2026-12-09 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLVVfOG1URGdiVnUxSFpRc3RYTnA2ajE0TVFNQWVKX05pT3ZYVVpyWjZVa1ZpbFJHWVdjNm9KZzFUbThzZWZVVWx1bkxlcjhHVHdveHNPd2lybEIwWHdZS1ZIb2k4cExoR1VWeTJSVVBPQVoyX0JSYmVCcFN3c0p4bUUtSmJXeWw5?oc=5)
+
+---
+
+### [Review offers guide to the nature, diagnosis and treatment of ADHD - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNzA3S2JzWmZ1ZVBYc3pta1gwNDZvMzdnU3F6ZHF2THFsU09qUm5ZWUNJSWF4V2ZHQ3FYMTBacHJ0M2RxQllxblk3YWtzaEVSU1JHV3NZd0o2dGp2S3NyRGl4c3otVnZteHdfVTJfOVdfUnBXOEtiWHYtV25yRFNTag?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNzA3S2JzWmZ1ZVBYc3pta1gwNDZvMzdnU3F6ZHF2THFsU09qUm5ZWUNJSWF4V2ZHQ3FYMTBacHJ0M2RxQllxblk3YWtzaEVSU1JHV3NZd0o2dGp2S3NyRGl4c3otVnZteHdfVTJfOVdfUnBXOEtiWHYtV25yRFNTag?oc=5)
+
+---
+
+### [Upstate researcher Stephen Faraone leads landmark JAMA review on ADHD across the lifespan](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CZm5zVzlDOHVRSlhqeWNBUHREemtCQ1hvbHhzWlBQclRmODdaMzJIeTBGS3dGNW1RZ2NabWo4N1R4SXRZMV9kQ3NPSGhsWTk0eTdQMkxGMWlscmtu?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CZm5zVzlDOHVRSlhqeWNBUHREemtCQ1hvbHhzWlBQclRmODdaMzJIeTBGS3dGNW1RZ2NabWo4N1R4SXRZMV9kQ3NPSGhsWTk0eTdQMkxGMWlscmtu?oc=5)
+
+---
+
+### [Nicky Hilton Says She Was ‘Reevaluated’ for ADHD 30 Years After Initial Diagnosis After Noticing Many Symptoms ‘Coming Back’](https://news.google.com/rss/articles/CBMihgFBVV95cUxNaV94czlmdENnTElSRG0xYXhHclNheXNKWDIwaERCMGlNVmV3SGF2ZVd3STBYcFFDdzhRYzV3S2dwWmtqaHE3UmtkYTNMczBIMEVnSkdGV0lJajZVR3p5VmlWY1I5SEFTVGlHUmIyZ2p3MENMYkZMTmZQMDRMbWpvY3RCQzA4QQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMihgFBVV95cUxNaV94czlmdENnTElSRG0xYXhHclNheXNKWDIwaERCMGlNVmV3SGF2ZVd3STBYcFFDdzhRYzV3S2dwWmtqaHE3UmtkYTNMczBIMEVnSkdGV0lJajZVR3p5VmlWY1I5SEFTVGlHUmIyZ2p3MENMYkZMTmZQMDRMbWpvY3RCQzA4QQ?oc=5)
+
+---
+
+### [Two unhealthy habits stand out among middle-aged and older adults with ADHD](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNEl3aUVlTWlOdHRMY1NLREVQLXd5YWtfODhtMmExUnVpOGtyV2E0UFJDSkh3bTNZOUV5NHhwVF9UekFKWW9EcHJaTVpsc3RzUFA3QzNDZnJacUhKdlNZb04zSTR4a0d0anFJTVlaclE0Z1VxbUhzTWdUTUlqMzJRVVdUWTdkRkNsV0ZZUzhTc1hBSm1QeFNKcmY1SlBZTXdIQkE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNEl3aUVlTWlOdHRMY1NLREVQLXd5YWtfODhtMmExUnVpOGtyV2E0UFJDSkh3bTNZOUV5NHhwVF9UekFKWW9EcHJaTVpsc3RzUFA3QzNDZnJacUhKdlNZb04zSTR4a0d0anFJTVlaclE0Z1VxbUhzTWdUTUlqMzJRVVdUWTdkRkNsV0ZZUzhTc1hBSm1QeFNKcmY1SlBZTXdIQkE?oc=5)
+
+---
+
+### [Treating parental ADHD may improve outcomes for both parents and young children - Children's National](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUTlGSHBJODFKdFZhbEJWNS1ISTRpU19mcHFwOVM4UlBxRFhpMkFsVzhPMFROVjcyZDhLeVdKNExqQ3RUd1VNbkFkVmhPODk3M3RQaVEzdW1BLWh6T0Etc0JKUlExNm5SZGtHRjFLakJXNW9hMjQ2ZlpKd3dkRVF3eUY3X0FuX0QxMGdBcmNHbW5YQkIxT2tPTzlWVmo2SkdWNXJMR2xMMmc1WC1Cc0pjRFZWc1JEallkTUpFQ0J6TDZnbldobjFLZg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [Children's National](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUTlGSHBJODFKdFZhbEJWNS1ISTRpU19mcHFwOVM4UlBxRFhpMkFsVzhPMFROVjcyZDhLeVdKNExqQ3RUd1VNbkFkVmhPODk3M3RQaVEzdW1BLWh6T0Etc0JKUlExNm5SZGtHRjFLakJXNW9hMjQ2ZlpKd3dkRVF3eUY3X0FuX0QxMGdBcmNHbW5YQkIxT2tPTzlWVmo2SkdWNXJMR2xMMmc1WC1Cc0pjRFZWc1JEallkTUpFQ0J6TDZnbldobjFLZg?oc=5)
+
+---
 
 ### [How ADHD Treatment Could Reduce The Risk Of Life-Threatening Health Outcomes - Blavity News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWdQYndtM2NzZmo4MFV5TVdJNWRSTlAwaks3LW1kNmRSNkxJeUp5U3lTN3M4UmZsZTN5enRaUlJYZENWZlFPajFVTTNCaFRrZ01pUnNBbFFaNy1mZHVmSWhkSWcyWThVTm03azB0Vml3M2tUV2JPQW4tVVpLOHFqbTNiWTZudw?oc=5)
 

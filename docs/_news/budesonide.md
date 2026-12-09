@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Budesonide. 10 predicted indications."
 permalink: /news/budesonide/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Budesonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Budesonide?">
-<strong>Budesonide</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Budesonide</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (15)
+
+### [Atopic Dermatitis Risk Rises With Early-Life Respiratory Infections - Physicians Weekly](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObElsRllnaHNNMTdTZjNVcVlxRGdtdm9qQVZHd1dmdEpOdDVVdkg3bEoydHFEMmFjRzFmVWpHbXBWcnUwT2dIZnMyNjI1VDlYSnZpaFFEQjFTcWhVcm1pT3NLbUpDbXJTQVcxLWxQbV85RDZQQW9BSFJhV0ZlTlF3TTZ0ek5wb2JjWGFvVmlPeGJLdHM5YkVaVjJvbkNaWG5tcXBYRW5pOGk?oc=5)
+
+2026-12-09 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObElsRllnaHNNMTdTZjNVcVlxRGdtdm9qQVZHd1dmdEpOdDVVdkg3bEoydHFEMmFjRzFmVWpHbXBWcnUwT2dIZnMyNjI1VDlYSnZpaFFEQjFTcWhVcm1pT3NLbUpDbXJTQVcxLWxQbV85RDZQQW9BSFJhV0ZlTlF3TTZ0ek5wb2JjWGFvVmlPeGJLdHM5YkVaVjJvbkNaWG5tcXBYRW5pOGk?oc=5)
+
+---
+
+### [Institutional Innovations: Atopic Dermatitis Care Team Innovations in 2026](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0NyUTJ3dzRScGRLUEQzS3p1NkkwOTdBMzVuT0FOYVNITnZsa1pLVU9jZWR3Qmh1WUVlTUhoVVhFWnlkaTJpa3VfMUREOXVwRlFRcFlpMnpwM2tWQWlBSzVrTW5uaVRlOHcyQlRaaWJ6X3JJVmpGWlF0NjNsSzhJMzhIZndvZUhuYWV2VnBISllHTnB6RXZlSmdWd2pfQnli?oc=5)
+
+2026-12-08 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [AJMC](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0NyUTJ3dzRScGRLUEQzS3p1NkkwOTdBMzVuT0FOYVNITnZsa1pLVU9jZWR3Qmh1WUVlTUhoVVhFWnlkaTJpa3VfMUREOXVwRlFRcFlpMnpwM2tWQWlBSzVrTW5uaVRlOHcyQlRaaWJ6X3JJVmpGWlF0NjNsSzhJMzhIZndvZUhuYWV2VnBISllHTnB6RXZlSmdWd2pfQnli?oc=5)
+
+---
+
+### [Atopic Dermatitis Can Reach Symptom '0' With Active Treatment](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUlpkcjQ2cmhrcUphOWhnaGRhSXZBajN2cnItTXQzLTBnVng2TDRyTnY0anJmSEJOZDNza1J1OVZyLWR2eTdGRmEwYXQ5M1Zld010bkFtR2J1eTR4aXhxLXZ0dWZBTy1fTTFIcklrV3c3aHRNeDlGQzNuNUJvQnhzbFc5cWM3cDE2?oc=5)
+
+2026-12-08 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUlpkcjQ2cmhrcUphOWhnaGRhSXZBajN2cnItTXQzLTBnVng2TDRyTnY0anJmSEJOZDNza1J1OVZyLWR2eTdGRmEwYXQ5M1Zld010bkFtR2J1eTR4aXhxLXZ0dWZBTy1fTTFIcklrV3c3aHRNeDlGQzNuNUJvQnhzbFc5cWM3cDE2?oc=5)
+
+---
+
+### [Meet The Future of Biologic Therapy in Atopic Dermatitis: Extended Half-life Antibodies - The Dermatology Digest](https://news.google.com/rss/articles/CBMiswFBVV95cUxPd1pMYXFwZUVMMmp5X0FDYWNnT3cyNnRHRTNZY0diSHNyYVAyNFM0WEd3R19UVlJWdjZ1MkhsNkNWcUdMLWJXZmdBUEVRTE1YVlViYUdLaE5uaTk4ejQ0aGNSRm5oV0VfMzQzNEFvRDdabjRzQmtheXhxQV9mUGl0RDNJMTdIcGF2X1BpNWttMWlkTk1ROFdRbUZLdEhmUXgweUwyZXg1UlJ2ZnkxX2lYRjYwRQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [The Dermatology Digest](https://news.google.com/rss/articles/CBMiswFBVV95cUxPd1pMYXFwZUVMMmp5X0FDYWNnT3cyNnRHRTNZY0diSHNyYVAyNFM0WEd3R19UVlJWdjZ1MkhsNkNWcUdMLWJXZmdBUEVRTE1YVlViYUdLaE5uaTk4ejQ0aGNSRm5oV0VfMzQzNEFvRDdabjRzQmtheXhxQV9mUGl0RDNJMTdIcGF2X1BpNWttMWlkTk1ROFdRbUZLdEhmUXgweUwyZXg1UlJ2ZnkxX2lYRjYwRQ?oc=5)
+
+---
 
 ### [Ruxolitinib Cream Add-On to Biologics Well Tolerated in Atopic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTkl5REhOT2NwbHZJcGlfR2RwdExyZkJkd3BCZTVCVnJoOHJFcmpBVkpYT2xVQU9nUUtUTlFvTFdZemZhd3MtUG5YRkEwWVdhR1BPanlfd0JIbUgyTDl4MEpwRnJqV1JiMkRWQ1lFWHluWEdSbGx2aXhTMDVnMjNmLUVWeEo0WS14RHB5TGZVdG1CNHFmN18xemlGMmxDY1Y0bmlxQ0RaTDU?oc=5)
 
@@ -61,6 +101,16 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUx
 <span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
 
 Source: [HCPLive](https://news.google.com/rss/articles/CBMie0FVX3lxTFBiaHZLVEo4T3FVckk2YlNaZWFpdTdVYWZZOGdwZnhTOXp4eXU2MUtzMkoxMGkyR1FXdUJRaEhENmZPaXFKd0ZVZmw5R21iVnBVb3BFWUgyeXByYl9UaEtQYm9yVWZtazhhRVowX0Jxd1h3Zi1WMERNa1hWbw?oc=5)
+
+---
+
+### [Clinical Trial Waste in Dermatology: A Cross-Sectional Analysis of Non-completion of Clinical Trials in Atopic Dermatitis, Urticaria, and Psoriasis](https://news.google.com/rss/articles/CBMikAJBVV95cUxPOUlpLU4xMUJlN1REWW5vbWVRXzhvM2tmdWg4aGZLTVZ4eDl5R3ZfbExaZmVKVWJkNmVOV0pRYWg1cUt6bDFnYVBiNFJXTVpHZE9FVVJEcmdRZDBSNGwzd1Y2d3MzVnZaazhmOWJZZVZJajRVcEU1Wi00bnVheDVqNVdHOXg0VmRHS1ZLZFVVcFZGMWVOV1ZnLXVvQUxNam9WQl82S1BRa0hkYnM0VWJPVU56OEo3LXdpM3Fkd3RpVGxZcWt0YlBuUmxHaHNjYUh6VTVCeHdiM2dJN0Z3ZjJ6VE9sZm9TeEozYzdSbkI3cG5kUEt1OE5vUk5RZVR6dkRidlN2OURnemFwekhfeVBVeg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">psoriasis</span> <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxPOUlpLU4xMUJlN1REWW5vbWVRXzhvM2tmdWg4aGZLTVZ4eDl5R3ZfbExaZmVKVWJkNmVOV0pRYWg1cUt6bDFnYVBiNFJXTVpHZE9FVVJEcmdRZDBSNGwzd1Y2d3MzVnZaazhmOWJZZVZJajRVcEU1Wi00bnVheDVqNVdHOXg0VmRHS1ZLZFVVcFZGMWVOV1ZnLXVvQUxNam9WQl82S1BRa0hkYnM0VWJPVU56OEo3LXdpM3Fkd3RpVGxZcWt0YlBuUmxHaHNjYUh6VTVCeHdiM2dJN0Z3ZjJ6VE9sZm9TeEozYzdSbkI3cG5kUEt1OE5vUk5RZVR6dkRidlN2OURnemFwekhfeVBVeg?oc=5)
 
 ---
 

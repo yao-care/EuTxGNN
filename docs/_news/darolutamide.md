@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Darolutamide. 3 predicted indications."
 permalink: /news/darolutamide/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Darolutamide News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Darolutamide with the latest
 </div>
 
 ## Related News (46)
+
+### [Techiman records 1,055 new HIV cases as 5,000-plus remain on treatment](https://news.google.com/rss/articles/CBMiyAFBVV95cUxONEx5TzRSb2o4TUdIR1lndmcxN2FRLWVKNEZFUkRiRVU4MmlOLS05V1ZVZHpvdlZDdWVVSzMxS2gyLW9YeG1FWkJEQnZMQnR1NU0yY21RT2ZBTDNLaDRiRHAwRlduVHFuNDZVQjhfMTlZNWNtdHMxNnVZWFlfYUFKWER3bExhNFYxTjRJdVVieWtVSWtIM0E2elRhVnlMd0EyV3JJMjRjWTRhbXEtU01ETUh1V1czYWExUWNoQ3hvdzRUbC1IdHRybQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [GhanaWeb](https://news.google.com/rss/articles/CBMiyAFBVV95cUxONEx5TzRSb2o4TUdIR1lndmcxN2FRLWVKNEZFUkRiRVU4MmlOLS05V1ZVZHpvdlZDdWVVSzMxS2gyLW9YeG1FWkJEQnZMQnR1NU0yY21RT2ZBTDNLaDRiRHAwRlduVHFuNDZVQjhfMTlZNWNtdHMxNnVZWFlfYUFKWER3bExhNFYxTjRJdVVieWtVSWtIM0E2elRhVnlMd0EyV3JJMjRjWTRhbXEtU01ETUh1V1czYWExUWNoQ3hvdzRUbC1IdHRybQ?oc=5)
+
+---
 
 ### ["Soon after I was born, I had very bad jaundice..": Ibrahim Ali Khan on using hearing aids; all...](https://news.google.com/rss/articles/CBMimAJBVV95cUxORllINnZnZUhMekg0SmRUTGl6blR4UzgwYmc2UGtFTDh0cXdSSWhPRFRQMXRVZzNpUWF2d0d2Mm1SUXJTa1ktaE5XNWdvVFVGaDZpVGNoM3V4T1FrcHU4dThqWm5sSV8yTFhrTTRibHlkUjRrd3M2MlhOSGgwTm1wNUdJTFVGQ3pPcDNBLVFaOUktWFFzZjczY1hUQkJNRW9PZ0twcWZzdXVyMWdaV2JqNmxNM29PWHlzTkpBZEFDTmx1TzNDUnRKekdRZWFPQjhZTTZCMzZBX3Y2TF9SNnF3c0xMNXd3NWJaeWstYjIwczlSZU1HeVlHOVFlY2hNR1ZidzBUQVpOQ3FoWFNocHYtbTlNODNfOUxz0gGeAkFVX3lxTE11LWlnejFMTnBGWHVuajVEbzJFdTM0WGxuSTZ6bGZYVzU1bFpodnNSQkxfNHVMclgyZDRaaUQyQkdZdjJYdVRiN0VGbXZYNEtVWTlQNGEwZzJGX2Nkb21Gay05V2pJTXRaaTdOLS1yQlJkdVJzSGx0cFpCaHJibHFGeVV2TWhkcjdoQ0pGSDN2RHVjUjF2ZVFtX1JwNlFsaW9acXpvcm1sbF9HYjE3RlJnMFJ6V1ZQX0ZEMEwtZUZYWmhWaF8yWVdld3QzSmpTVEhicEx2OXFjQWJvdHFGbVkzUE1XWjhJeENtczNPRUNxc3g1RncxOU9YOFNHM1B3d0duVU5DSzZsN2pNMDBsc2NOQkdfYmZBdURDeVFmamc?oc=5)
 
@@ -144,16 +154,6 @@ Source: [Loma Linda University](https://news.google.com/rss/articles/CBMidkFVX3l
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXUzcFZDa0pvd3dsTmxReWJ5U252bzhNLXM2TWlsXzI2emJUNlQwZHYtazlPT1NhLW9Cd3FYeFlDRWsxVTFUSTl6RGZsMTdPbEV6TlVmTC1lUHZrZHpyd01FRm1PU041Zm9Tdjh4Q05CZWNGZGJfVzZaUHQ1Ql9JRHRna0pvdklMTUctdDNJZE1BUkJHRDBhVnZYSQ?oc=5)
-
----
-
-### [Honduras: HIV: Medizinische Versorgung verbessern, Diskriminierung bekämpfen - Nachrichtenpool Lateinamerika](https://news.google.com/rss/articles/CBMirwFBVV95cUxOS1Rub0NjQVMySXpKWWtWWl9WZE55QUxOaGZMVVBkQ3hOZVdhc1lFbzJSY0U5dHNKanZCd1htUW1UNHp4YzFSaWdGeTljWXRCTktwX1hUMUgyX0xLUE9xdW1nZUR4Y0tsWEVUdTVMUDN2dGkwSzBZQzFTbGlIY2dkODhMWXdLTl9yTVNod20xcXkxWmd1WXhrOE9RVkRBTV92Y2thQ0JfWHJ1eUVZVV9n?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Nachrichtenpool Lateinamerika](https://news.google.com/rss/articles/CBMirwFBVV95cUxOS1Rub0NjQVMySXpKWWtWWl9WZE55QUxOaGZMVVBkQ3hOZVdhc1lFbzJSY0U5dHNKanZCd1htUW1UNHp4YzFSaWdGeTljWXRCTktwX1hUMUgyX0xLUE9xdW1nZUR4Y0tsWEVUdTVMUDN2dGkwSzBZQzFTbGlIY2dkODhMWXdLTl9yTVNod20xcXkxWmd1WXhrOE9RVkRBTV92Y2thQ0JfWHJ1eUVZVV9n?oc=5)
 
 ---
 

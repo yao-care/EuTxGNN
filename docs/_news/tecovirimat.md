@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 10 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Tecovirimat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [E coli outbreak linked to Egypt holidays leaves one dead and dozens ill - The Independent](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUlozRUp6WXVGYmJIUkVoOUliMk9YMmp6U2tsMUNGRk1NSmFMTVNDSVgtWG9oR1hSRnJsWHY2V2JRUjM4TlJSaFlWd0I4NkJkOVdGTVk0T1gzQWN3bWVNd1k0RHZGZkZHaVJFV0VOSVNUYVdKS05iT0J3LWstVEVJRTFFVHRUR1pESFVGYlBvcy1ZU0JXZDUzMlNlTHdjeGlwR2FSQ09UVQ?oc=5)
 
@@ -71,6 +71,16 @@ Source: [WWMT](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdGhNQjBfRFIx
 <span class="news-basis">Link: “mumps” → predicted indication “mumps infectious disease” (L5)</span>
 
 Source: [MLive.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbDlFdnlOQnlvdzFnTE9saTFRUkJwWW9FS1JkYlRMTWZua1BHRTBwdGJZaUg3Y1cxZlNpbTNINDdJQ0VEejE0V3hRRnc3VkxDMWNsZnlRTGtDVl8yZWlkWWw4YkU1UnNEbk5BVFVTekNZQzFQWmhNNHhieDJyc0JFZ0F3UUlUamtqeklMR1h1MUM5MEg2R05yVUpWaEY?oc=5)
+
+---
+
+### [Trump administration discusses splitting measles, mumps and rubella vaccine — Ars Technica](https://news.google.com/rss/articles/CBMixgFBVV95cUxNb05RYmpPRjlRdG9HTWNTZDFpdldMcnBITlNXdUMzNGZ1M2h6eDl1czFmOEQyLU5HckFMNXJFd3hLRm1XdzUyQ0Zremd6Y09pMXBJQ1dJM2VlU0NHdHFIWGc3ekl6STlJandzQ1B0TDBzemVaQTNtRTlIbThTUXZGWnBndDYya1FnQkZTR01FQ2Y3azNuc2U1ODJvTVhxdTUweXdPR05aZ1huMHd3Sk1Nc0ktb0FVdEgtVkVYVHM2eS1rS0lleEE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">mumps</span>
+
+<span class="news-basis">Link: “mumps” → predicted indication “mumps infectious disease” (L5)</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMixgFBVV95cUxNb05RYmpPRjlRdG9HTWNTZDFpdldMcnBITlNXdUMzNGZ1M2h6eDl1czFmOEQyLU5HckFMNXJFd3hLRm1XdzUyQ0Zremd6Y09pMXBJQ1dJM2VlU0NHdHFIWGc3ekl6STlJandzQ1B0TDBzemVaQTNtRTlIbThTUXZGWnBndDYya1FnQkZTR01FQ2Y3azNuc2U1ODJvTVhxdTUweXdPR05aZ1huMHd3Sk1Nc0ktb0FVdEgtVkVYVHM2eS1rS0lleEE?oc=5)
 
 ---
 

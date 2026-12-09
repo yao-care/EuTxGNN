@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tildrakizumab. 4 predicted indications."
 permalink: /news/tildrakizumab/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Tildrakizumab News
@@ -55,6 +55,16 @@ Source: [KOIN.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSWRMdklu
 <span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
 
 Source: [The Medical University of South Carolina](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXZHRHFMV3lkeDJNYkVDWW1qUWRtdktVOF96MXA0bDZNZjZNTEl4cHFGek9MS3JvUXEzOG5oUWdsSTd0XzREODhTWnoxdUYwM0k1d1RpRWcyeldSeUpuNTN2RUw1ankxaUN5LVppaVZFdE5pdV83UW5YQko1SDlFc0ZjQ1QySkJkZ2NCTzNQWnRFb3BJeVdGbE8ydU9VVHRVV2c?oc=5)
+
+---
+
+### [Clinical Trial Waste in Dermatology: A Cross-Sectional Analysis of Non-completion of Clinical Trials in Atopic Dermatitis, Urticaria, and Psoriasis](https://news.google.com/rss/articles/CBMikAJBVV95cUxPOUlpLU4xMUJlN1REWW5vbWVRXzhvM2tmdWg4aGZLTVZ4eDl5R3ZfbExaZmVKVWJkNmVOV0pRYWg1cUt6bDFnYVBiNFJXTVpHZE9FVVJEcmdRZDBSNGwzd1Y2d3MzVnZaazhmOWJZZVZJajRVcEU1Wi00bnVheDVqNVdHOXg0VmRHS1ZLZFVVcFZGMWVOV1ZnLXVvQUxNam9WQl82S1BRa0hkYnM0VWJPVU56OEo3LXdpM3Fkd3RpVGxZcWt0YlBuUmxHaHNjYUh6VTVCeHdiM2dJN0Z3ZjJ6VE9sZm9TeEozYzdSbkI3cG5kUEt1OE5vUk5RZVR6dkRidlN2OURnemFwekhfeVBVeg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">psoriasis</span> <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxPOUlpLU4xMUJlN1REWW5vbWVRXzhvM2tmdWg4aGZLTVZ4eDl5R3ZfbExaZmVKVWJkNmVOV0pRYWg1cUt6bDFnYVBiNFJXTVpHZE9FVVJEcmdRZDBSNGwzd1Y2d3MzVnZaazhmOWJZZVZJajRVcEU1Wi00bnVheDVqNVdHOXg0VmRHS1ZLZFVVcFZGMWVOV1ZnLXVvQUxNam9WQl82S1BRa0hkYnM0VWJPVU56OEo3LXdpM3Fkd3RpVGxZcWt0YlBuUmxHaHNjYUh6VTVCeHdiM2dJN0Z3ZjJ6VE9sZm9TeEozYzdSbkI3cG5kUEt1OE5vUk5RZVR6dkRidlN2OURnemFwekhfeVBVeg?oc=5)
 
 ---
 
@@ -145,16 +155,6 @@ Source: [Psoriasis-Netz](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQM2
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUG1kaEVDN1VWeGtIQndDZEhJWEExWXhxWFJoa0VvZ0VMZmtDVGw2b0liaHhGZUdXMWFaOU5xdkUxaHozdTBhZkVNZ3htVHNUd2lJY2JETzh5bGxhQ0JDMXV3NUJzMXBacnZjRWZZaVFqa2t1Y3dLTUg1T2psUEFUcnlZUDBNZVpmNXFfWFhHX24yY1o2SkxwZW1mSzdVczQwelFBNGhFUEx5Mk96?oc=5)
-
----
-
-### [Common supplement could help fight psoriasis, scientists discover - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5JdHdMZ2FxTjYydTFmQ2hQZXR2YXJIWU5zOGpRelV2U241TkVxdmxscHFfTTZoUG1EWERLbGtPay1ZMUZnX01ESUpPWS1tMTREY0R2QW1HVzBGUGphNU9EbmVrLUNPSllvODd5cl93TQ?oc=5)
-
-2026-11-09 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5JdHdMZ2FxTjYydTFmQ2hQZXR2YXJIWU5zOGpRelV2U241TkVxdmxscHFfTTZoUG1EWERLbGtPay1ZMUZnX01ESUpPWS1tMTREY0R2QW1HVzBGUGphNU9EbmVrLUNPSllvODd5cl93TQ?oc=5)
 
 ---
 

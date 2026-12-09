@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "sclérose en plaques (multiple sclerosis) News"
+title: "sclerosi multipla (multiple sclerosis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about sclérose en plaques (multiple sclerosis). 28 articles, 2 related drugs."
+description: "Health news about sclerosi multipla (multiple sclerosis). 30 articles, 2 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
-# sclérose en plaques (multiple sclerosis) News
+# sclerosi multipla (multiple sclerosis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about sclérose en plaques (multiple sclerosis)?">
-<strong>sclérose en plaques (multiple sclerosis)</strong> currently has <strong>28 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about sclerosi multipla (multiple sclerosis)?">
+<strong>sclerosi multipla (multiple sclerosis)</strong> currently has <strong>30 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “sclérose en plaques” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “sclerosi multipla” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “sclérose en plaques�
 </ul>
 </div>
 
-## Related News (28)
+## Related News (30)
+
+### [Myelin-clearing immune cells may stall cells needed for repair - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMitwFBVV95cUxPM3NMcG81bkdfbHlvc3hOWENPWkFvLVpnTU83RGFRRXJDZmI3XzQ1MXFkRTdjTGdsQnRmN2JhM0NyaFVpdndzQ2hHSEtEM2JFRUd5cDZZZW52N3FUWE5kRlozSWw1ZktIby1ob0daNkZfNGpIemxPZ3hQVVBQWUJQcnpVZEwzclJ2Z3lxUFgwNncwN2pzdHhiNXByZE9XM2xlWHdxVmVDX2lhcUVvWDZrNUxrU1hCM2s?oc=5)
+
+2026-12-09
+
+Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMitwFBVV95cUxPM3NMcG81bkdfbHlvc3hOWENPWkFvLVpnTU83RGFRRXJDZmI3XzQ1MXFkRTdjTGdsQnRmN2JhM0NyaFVpdndzQ2hHSEtEM2JFRUd5cDZZZW52N3FUWE5kRlozSWw1ZktIby1ob0daNkZfNGpIemxPZ3hQVVBQWUJQcnpVZEwzclJ2Z3lxUFgwNncwN2pzdHhiNXByZE9XM2xlWHdxVmVDX2lhcUVvWDZrNUxrU1hCM2s?oc=5)
+
+---
+
+### [Sclerosi multipla, una rete europea controllerà i farmaci nel tempo: che cosa cambia per i pazienti](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQVJHQWxhVEN3cGN5Mkh4aE9fdVc5QnpCRDdVZjdPdE1rcS1Zd2J5dVlSZXhPcXcyeXh3dFM3dVhhUks4bmxwMFlSUVdKMVBrZjNXSEc5Nl81aWhIYUg1WHVlb3dSYzJ5VlFEZnNNZTZrNXlUYmh1LUgycVRIMENGa25rZDNVSzNYeEp0UjlUbk41eEpHUzh5bWpvX05aWHh2aC1nVjVaeXZFbllIaWRTNWdJb2g4bElSb2pEdzQ0dF9jZU9qNGdmNkEwR3ROVG9Hb2w3WUg1SXFJaTVPVEl2NW9n?oc=5)
+
+2026-12-08
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQVJHQWxhVEN3cGN5Mkh4aE9fdVc5QnpCRDdVZjdPdE1rcS1Zd2J5dVlSZXhPcXcyeXh3dFM3dVhhUks4bmxwMFlSUVdKMVBrZjNXSEc5Nl81aWhIYUg1WHVlb3dSYzJ5VlFEZnNNZTZrNXlUYmh1LUgycVRIMENGa25rZDNVSzNYeEp0UjlUbk41eEpHUzh5bWpvX05aWHh2aC1nVjVaeXZFbllIaWRTNWdJb2g4bElSb2pEdzQ0dF9jZU9qNGdmNkEwR3ROVG9Hb2w3WUg1SXFJaTVPVEl2NW9n?oc=5)
+
+---
 
 ### [A Woman With Multiple Sclerosis Faces a Diagnostic Challenge](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMUs5Zm81ZHdUcjlkXzh4eGxscEJMMHpNTlIxcTRnTnM0T2pocDh6REhtQ0FKLTI2VjhWWjd2ZXJLaUl0RkZESG1mVUo3czhVdzNtUUJCTC1kalpBbUtIV3lyU2RpUTFXRWdtelJfS3llZDJnM3BZWWdwSDlZNTZkQUtMNWw4QXpTNDUtM3RROTJtSVdGeVVVb1JyNGZ2aTBmMmhJ?oc=5)
 

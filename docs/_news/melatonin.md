@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Melatonin. 0 predicted indications."
 permalink: /news/melatonin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Melatonin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Melatonin?">
-<strong>Melatonin</strong> currently has <strong>3 news articles</strong>, with 0 predicted indications.
+<strong>Melatonin</strong> currently has <strong>4 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Melatonin with the latest he
 <p><a href="{{ '/drugs/melatonin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Neue Studie warnt vor Melatonin-Präparaten](https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmQzamx3Nmd1ZGF0VV8xWTV5RzdUSzJuSjZoVnB4UjZYTmpJXzR6bloxYS1oNFNidEM3ekRDUDlQV1BXclBNc2dDVTM4VmoyWVNEcnhtNGxhRHhBMXVLbk00djRrdm9DTDVLdmtsNTNFTDJLVlowRlJpclNVajNhNlRNT2U?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Melatonin</span>
+
+<span class="news-basis">Link: “melatonin” → the news mentions this drug</span>
+
+Source: [WEB.DE](https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmQzamx3Nmd1ZGF0VV8xWTV5RzdUSzJuSjZoVnB4UjZYTmpJXzR6bloxYS1oNFNidEM3ekRDUDlQV1BXclBNc2dDVTM4VmoyWVNEcnhtNGxhRHhBMXVLbk00djRrdm9DTDVLdmtsNTNFTDJLVlowRlJpclNVajNhNlRNT2U?oc=5)
+
+---
 
 ### [Studie deckt mögliche Risiken von Melatonin-Präparaten auf](https://news.google.com/rss/articles/CBMikwFBVV95cUxPd0Z1ODhIX0hwYl9fcVdEY0VtY3BSMmhpN0JVOE52YmZ0Z0pHaWVWRF80bTVuNzNWOXp5aVV4UWZ1dWN3QmFlcUY5SVhzYlMzc0JpSVhqMTNuNFpmbVRHNnZjUmxjekdrZVlHMEJoWkFTNUNzME5XRWxaeUttT2ZZUTQ2RWZZZkNrdmFNaW1zTElNM0E?oc=5)
 

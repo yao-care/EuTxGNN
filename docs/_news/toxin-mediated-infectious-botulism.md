@@ -3,9 +3,9 @@ layout: default
 title: "botulism (toxin-mediated infectious botulism) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about botulism (toxin-mediated infectious botulism). 16 articles, 1 related drugs."
+description: "Health news about botulism (toxin-mediated infectious botulism). 18 articles, 1 related drugs."
 permalink: /news/toxin-mediated-infectious-botulism/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # botulism (toxin-mediated infectious botulism) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about botulism (toxin-mediated infectious botulism)?">
-<strong>botulism (toxin-mediated infectious botulism)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
+<strong>botulism (toxin-mediated infectious botulism)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “botulism” and lists 
 </ul>
 </div>
 
-## Related News (16)
+## Related News (18)
+
+### [A man with botulism was admitted to a hospital in Mykolaiv Oblast](https://news.google.com/rss/articles/CBMiqwFBVV95cUxON004VjM1VFNvMW1qUkZlSWtxVENjQ2VaMHAxajMycG9TUWM2cDQ1UWxkX1l0WDBTaTBVMjRmdUhGRk1YdTlVR1RpNkoyX0JadEZkQnlvbmxyRVk4WmtyRWxaVXVFRjNnUUxaRDQtLVQ4NktuSHdlVU02OW50U0JuSWRZbk5XQ2x1OGxjMFo0WlFWbW1zVzNkalc3TFFFc2dRMzdPaHYtNC1td1E?oc=5)
+
+2026-12-08
+
+Source: [Корабелов.ІНФО](https://news.google.com/rss/articles/CBMiqwFBVV95cUxON004VjM1VFNvMW1qUkZlSWtxVENjQ2VaMHAxajMycG9TUWM2cDQ1UWxkX1l0WDBTaTBVMjRmdUhGRk1YdTlVR1RpNkoyX0JadEZkQnlvbmxyRVk4WmtyRWxaVXVFRjNnUUxaRDQtLVQ4NktuSHdlVU02OW50U0JuSWRZbk5XQ2x1OGxjMFo0WlFWbW1zVzNkalc3TFFFc2dRMzdPaHYtNC1td1E?oc=5)
+
+---
+
+### [Greece probes whether undeclared products were used in botulism cases - ProtoThema English](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOemg4NXRzTmNfd0JGX3cyNmFKLUg0b0dEcks4bGVVVFFGY2J1aDNCWnNpSkxrellBNEJjRVBLaVNtOWpaNTJCdWJITmlpSUlaUmlYWXhfUjQ5V2gtNE5yWnhOR3FncW5qNDZDeU1WY2FUY1NuT2RJZFFSX2N3OEZYbDlxUVNPdUZjZUsyM1hvekVaVFNXWDRXUEEtY2VrbDdEcERIdnV2S3ZiUQ?oc=5)
+
+2026-12-08
+
+Source: [ProtoThema English](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOemg4NXRzTmNfd0JGX3cyNmFKLUg0b0dEcks4bGVVVFFGY2J1aDNCWnNpSkxrellBNEJjRVBLaVNtOWpaNTJCdWJITmlpSUlaUmlYWXhfUjQ5V2gtNE5yWnhOR3FncW5qNDZDeU1WY2FUY1NuT2RJZFFSX2N3OEZYbDlxUVNPdUZjZUsyM1hvekVaVFNXWDRXUEEtY2VrbDdEcERIdnV2S3ZiUQ?oc=5)
+
+---
 
 ### [USDA investigating botulism outbreak; fails to reveal any information - Food Safety News](https://news.google.com/rss/articles/CBMirAFBVV95cUxOdGhmM0dORTZGcnJJQ2EyQ1Nrbi0zNzJZRkt0LW1FNU5tUHpEN1lLZGQ0UmxEd1UxTGtYeTBHb0oyR2xiZGFlZmxid281QXg1NmJYX2VIV0QxNjBRNUtLeTVXR1VuZ0xpNVIzU09ZOUdPSkd5V0xocTNPdV9zMlowb0doanY0UWRmMlV1bE5nMWhPVE9RcmpjTGk3ZTlaR2hVeEl0XzZnU3hObUVr?oc=5)
 

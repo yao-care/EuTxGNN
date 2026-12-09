@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Ocrelizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Ocrelizumab?">
-<strong>Ocrelizumab</strong> currently has <strong>28 news articles</strong>, with 5 predicted indications.
+<strong>Ocrelizumab</strong> currently has <strong>30 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (30)
+
+### [Myelin-clearing immune cells may stall cells needed for repair - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMitwFBVV95cUxPM3NMcG81bkdfbHlvc3hOWENPWkFvLVpnTU83RGFRRXJDZmI3XzQ1MXFkRTdjTGdsQnRmN2JhM0NyaFVpdndzQ2hHSEtEM2JFRUd5cDZZZW52N3FUWE5kRlozSWw1ZktIby1ob0daNkZfNGpIemxPZ3hQVVBQWUJQcnpVZEwzclJ2Z3lxUFgwNncwN2pzdHhiNXByZE9XM2xlWHdxVmVDX2lhcUVvWDZrNUxrU1hCM2s?oc=5)
+
+2026-12-09 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMitwFBVV95cUxPM3NMcG81bkdfbHlvc3hOWENPWkFvLVpnTU83RGFRRXJDZmI3XzQ1MXFkRTdjTGdsQnRmN2JhM0NyaFVpdndzQ2hHSEtEM2JFRUd5cDZZZW52N3FUWE5kRlozSWw1ZktIby1ob0daNkZfNGpIemxPZ3hQVVBQWUJQcnpVZEwzclJ2Z3lxUFgwNncwN2pzdHhiNXByZE9XM2xlWHdxVmVDX2lhcUVvWDZrNUxrU1hCM2s?oc=5)
+
+---
+
+### [Sclerosi multipla, una rete europea controllerà i farmaci nel tempo: che cosa cambia per i pazienti](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQVJHQWxhVEN3cGN5Mkh4aE9fdVc5QnpCRDdVZjdPdE1rcS1Zd2J5dVlSZXhPcXcyeXh3dFM3dVhhUks4bmxwMFlSUVdKMVBrZjNXSEc5Nl81aWhIYUg1WHVlb3dSYzJ5VlFEZnNNZTZrNXlUYmh1LUgycVRIMENGa25rZDNVSzNYeEp0UjlUbk41eEpHUzh5bWpvX05aWHh2aC1nVjVaeXZFbllIaWRTNWdJb2g4bElSb2pEdzQ0dF9jZU9qNGdmNkEwR3ROVG9Hb2w3WUg1SXFJaTVPVEl2NW9n?oc=5)
+
+2026-12-08 <span class="news-indication-tag">sclerosi multipla</span>
+
+<span class="news-basis">Link: “sclerosi multipla” → original (approved) indication</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQVJHQWxhVEN3cGN5Mkh4aE9fdVc5QnpCRDdVZjdPdE1rcS1Zd2J5dVlSZXhPcXcyeXh3dFM3dVhhUks4bmxwMFlSUVdKMVBrZjNXSEc5Nl81aWhIYUg1WHVlb3dSYzJ5VlFEZnNNZTZrNXlUYmh1LUgycVRIMENGa25rZDNVSzNYeEp0UjlUbk41eEpHUzh5bWpvX05aWHh2aC1nVjVaeXZFbllIaWRTNWdJb2g4bElSb2pEdzQ0dF9jZU9qNGdmNkEwR3ROVG9Hb2w3WUg1SXFJaTVPVEl2NW9n?oc=5)
+
+---
 
 ### [A Woman With Multiple Sclerosis Faces a Diagnostic Challenge](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMUs5Zm81ZHdUcjlkXzh4eGxscEJMMHpNTlIxcTRnTnM0T2pocDh6REhtQ0FKLTI2VjhWWjd2ZXJLaUl0RkZESG1mVUo3czhVdzNtUUJCTC1kalpBbUtIV3lyU2RpUTFXRWdtelJfS3llZDJnM3BZWWdwSDlZNTZkQUtMNWw4QXpTNDUtM3RROTJtSVdGeVVVb1JyNGZ2aTBmMmhJ?oc=5)
 

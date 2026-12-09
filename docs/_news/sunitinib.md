@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Sunitinib. 5 predicted indications."
 permalink: /news/sunitinib/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Sunitinib News
@@ -38,6 +38,26 @@ This page combines the AI-predicted indications for Sunitinib with the latest he
 </div>
 
 ## Related News (50)
+
+### [Adding Radiation to Chemotherapy Cut Pancreatic Cancer Recurrence in Phase 2 Trial](https://news.google.com/rss/articles/CBMilgFBVV95cUxObThUUkJxU3JjUWdYZ2IxcmhSbVlmT1AtdUtjWVFWc1NBOTgzcGdCcG1JUkR3ek4yWFJfUndtME4zZzBiZ3E1R0NYdUVFQlNaNnd4ajh3RHFPdzZiekpYa0lEZWs3VjZJMkl3VVlybTBYcDFkVm1oRFIyeXIwUHB3S3VWaTJtRHE0c1REN0ZKRmlpZ1VNWGc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMilgFBVV95cUxObThUUkJxU3JjUWdYZ2IxcmhSbVlmT1AtdUtjWVFWc1NBOTgzcGdCcG1JUkR3ek4yWFJfUndtME4zZzBiZ3E1R0NYdUVFQlNaNnd4ajh3RHFPdzZiekpYa0lEZWs3VjZJMkl3VVlybTBYcDFkVm1oRFIyeXIwUHB3S3VWaTJtRHE0c1REN0ZKRmlpZ1VNWGc?oc=5)
+
+---
+
+### [Cáncer de páncreas: detectar estas señales de alerta pueden salvarte la vida - El Debate](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNY1ZRS2dhOUo1S1JfSlh0VW5ySmZtX2c1VXVfMjF2UUFabU5rMzJ6RzlMYm85c0hUeGkyajhMVzBNem5vYmJPdjBjME1ld2p3R1hPRGcxU1I0dXZKWHhPRURHMlc1eHJPY0JxNXVpTFNnUVR5ZFM0cE1fLW1jUVJZbzE0SWdLNDFaMnJUaE9XekdqRUlOUmt6QldFa0FqRElIZFpDbTlQLWQtT1BNSHVpNm9CVlNyejFDc1RHTDhMV0VFbF9uTWE3RmllbFM0a0pRS3fSAdcBQVVfeXFMTzV0X01lS05xVVAwYWlwM2dhTTBZc1FNTmpzcVVaOEdSelh1Rnk4MjBrcDJlMHQ3MW52aG5Cd0xuOU1mamNpVGdieW11TUdDZlBPNG1va1V4M1VWMEtJcU1kOUlsOGMwMEszeVhES21SelBzVFE5TVdlNndxX1dlb2s4ZDJxRjR4Y0U3UEtGdFRuQzFpdlY2VlptTXY2S29WR1NMWDUwOEE1OUpXS3FjM0RMMnctU1Y5S205SERpdWNreDA0S2VkR29YLXpZSnVQMG5rcTRJM1E?oc=5)
+
+2026-12-09 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [El Debate](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNY1ZRS2dhOUo1S1JfSlh0VW5ySmZtX2c1VXVfMjF2UUFabU5rMzJ6RzlMYm85c0hUeGkyajhMVzBNem5vYmJPdjBjME1ld2p3R1hPRGcxU1I0dXZKWHhPRURHMlc1eHJPY0JxNXVpTFNnUVR5ZFM0cE1fLW1jUVJZbzE0SWdLNDFaMnJUaE9XekdqRUlOUmt6QldFa0FqRElIZFpDbTlQLWQtT1BNSHVpNm9CVlNyejFDc1RHTDhMV0VFbF9uTWE3RmllbFM0a0pRS3fSAdcBQVVfeXFMTzV0X01lS05xVVAwYWlwM2dhTTBZc1FNTmpzcVVaOEdSelh1Rnk4MjBrcDJlMHQ3MW52aG5Cd0xuOU1mamNpVGdieW11TUdDZlBPNG1va1V4M1VWMEtJcU1kOUlsOGMwMEszeVhES21SelBzVFE5TVdlNndxX1dlb2s4ZDJxRjR4Y0U3UEtGdFRuQzFpdlY2VlptTXY2S29WR1NMWDUwOEE1OUpXS3FjM0RMMnctU1Y5S205SERpdWNreDA0S2VkR29YLXpZSnVQMG5rcTRJM1E?oc=5)
+
+---
 
 ### [Prostatakrebs: Seit mehr als zehn Jahren lebt er mit dem Tumor – „Damit kann ich gut leben“](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYUZwZHBGdFpwUUgxcllINUNRTV8yVUdJSXFiaVV6Z3g3OG9va1JPM3Zwb2tXSWd0ODRXOU9NMjVFRkxiYnJuY2lxYm4xdjJnUnJ2LUN4VWJ6cG9fR3dUdEEyUWo4ZEtnNmRYQ1QwQXR1Q3RHbDRSby14WFpLTWUxV212eXVRSTl0R19nemFtWUVXbllQNHlsWXRfeGNMYjM4clFTbThGdVRlYVBPQkJuMzhNZm9mbXZLb21HaUc4Qm9qZ3piSjFfakIxUjM4SWtyVmpGZFAwMFVoRDZxQ2xEa0g2dmQ1QQ?oc=5)
 
@@ -259,6 +279,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtVzNYTnd4WF
 
 ---
 
+### [I was told I had thrush after stinging down there - but it was deadly disease - The Sun](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjZSUm8zSkl0MGpOZm0zUlFmVWZhcEpNdUJWNTlTdFVJVjE0Y0dvRl9KQ3ZLMVA1VGhPdjBlMnZHSUhxcE42Vy1LblVFaE5zRUdFcXVtYzAzQ1c1bjdwclpUenlraWUteGZvWmJYcjF3M0xuTnEwZmtwVDVhaGlCLVBfVllpTzRTdnNLTHFRYzc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjZSUm8zSkl0MGpOZm0zUlFmVWZhcEpNdUJWNTlTdFVJVjE0Y0dvRl9KQ3ZLMVA1VGhPdjBlMnZHSUhxcE42Vy1LblVFaE5zRUdFcXVtYzAzQ1c1bjdwclpUenlraWUteGZvWmJYcjF3M0xuTnEwZmtwVDVhaGlCLVBfVllpTzRTdnNLTHFRYzc?oc=5)
+
+---
+
 ### [Dynamic microfluidic culture enhances ATP-based viability and proliferation of 3D tumor models for pancreatic ductal adenocarcinoma and cholangiocellular carcinoma](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ub1BnX3JPUkhqZWxRY1NwZE1sQ29uU1pNR2J0dWZ4UEhfWFhtbG9NTmYzNkpycHlwaGljRmZpUk8tZ0RVSW80MW9mdUM0UU5RRE5lbjUwMWtvc0VPblhn?oc=5)
 
 2026-12-08 <span class="news-indication-tag">carcinoma</span>
@@ -411,6 +441,16 @@ Source: [Il Foglio](https://news.google.com/rss/articles/CBMipgJBVV95cUxONU4zQll
 
 ---
 
+### [Cancer vaccines: how to achieve access for all](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vMzJBYVIwd08wbHJlRjNXT2pQQ0RlZ2FWLUE5YnBGRnlBc3NJcWZJQnhNTDNqS1dkS1ZRMk92cDVVU0lUNndqVVhfZWh1Qzhnck42c3FWNjU4VEpVS3NZ?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vMzJBYVIwd08wbHJlRjNXT2pQQ0RlZ2FWLUE5YnBGRnlBc3NJcWZJQnhNTDNqS1dkS1ZRMk92cDVVU0lUNndqVVhfZWh1Qzhnck42c3FWNjU4VEpVS3NZ?oc=5)
+
+---
+
 ### [Tumore alla prostata, il vaccino sperimentale che accende due «allarmi» per insegnare al sistema immunitario a distruggere il cancro](https://news.google.com/rss/articles/CBMimAJBVV95cUxPSlR0QWp1R3hOaDVVcHZ2ano1Ym5jWndPUFBVSlktbjNCeHI4N2gxT24zSVJQWlgzNVFRSjg1VzV2VXVCeERrSGhLS3Z5MWlvaUdOSDI0RGQ1SVhnem44WHdMQkZuOEsxd0xVN1Q1dlhDanhOZFFaUE5TWmV0N0tDNUY0b3B5NVpickF0TG9BXzVoY1ZRbjcybHFFeVJDR3ZFYVN2ODFKZ0sxUkNkRVpaVno5SnBDQVE1OTIyVklQRVVmZHRvUXg0WVlCOUFMQUlRVThtZEsyMEhYbU1mdUJqdnBQMkl2OXNWVTQ0YzJ5Yl9qVzlnVnFPQlpoMWphdFNLa29BUW9CTVVuTWhBN2w1OEdIeW91a2ht?oc=5)
 
 2026-12-07 <span class="news-indication-tag">cancro</span>
@@ -498,46 +538,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMikgFBVV95cUxNeDNiSjA
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
 
 Source: [PharmaDispatch](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdkRuN2NqVXhqZmNKb00wNkw2QWREZS1oQzJwb1dzanFnc1RQSUM5WEllNnJPbXRIRkYybms2MnFVbGNTeXlSNHpCRHp3dWR6amJSVUZLeTJ3akZ6VnF5YmZJZ1JrWkk1U1JWSnlUSWNqRnRuVDZzeVpmWkR3WFZnd1lXVl85U3BxZjZUMHZUV2VvRmMyMGx2bWZONGNBWk1yWGlEQUhYOVVUR1JnaUE?oc=5)
-
----
-
-### ['I thought it was a cold sore' - Woman urges others to spot mouth cancer symptoms - STV News](https://news.google.com/rss/articles/CBMirwFBVV95cUxOb3RPRG4wOFFWaXlnUVpkbi0tTVJFWU1kRlRSLVdyM1dWSUFiSWFtWHZQY3hJTTdleWJuZEVGM1lwb3RiSk93SGtFTFlaWDNpVkZRSWZLOWNUNWZWRzBjVk52Z1Y3ZU1MelY4MnZOMTZtYnpFRlNrU1FLYmtFbjNUR21kZzBWQWNmd3Rib1pzcjU0cUlDSExIQVViQ0lHMTlSMnlWSTRLQzZlU2JzV0dF?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [STV News](https://news.google.com/rss/articles/CBMirwFBVV95cUxOb3RPRG4wOFFWaXlnUVpkbi0tTVJFWU1kRlRSLVdyM1dWSUFiSWFtWHZQY3hJTTdleWJuZEVGM1lwb3RiSk93SGtFTFlaWDNpVkZRSWZLOWNUNWZWRzBjVk52Z1Y3ZU1MelY4MnZOMTZtYnpFRlNrU1FLYmtFbjNUR21kZzBWQWNmd3Rib1pzcjU0cUlDSExIQVViQ0lHMTlSMnlWSTRLQzZlU2JzV0dF?oc=5)
-
----
-
-### [« Un combat personnel » : ce député veut un plan national de lutte contre le cancer du cerveau](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVF9MckRFYkZCWnNhWkYzeEF4LThVbVprbWU0eXlkZFZTaktOdGxnZk1UcmpSV0ppY0YtRmJoQVBGX3ZLQmRqYXBIVS1VVFJ2VTc2UWdYdDZQWFQyeEZVVWUxcnRHNnBaWU03RDVoMnhWX3VFdk9pZWRKRlkzZFBMVVBqeldXN2N3R1FzeVp6QUg2TC1sWEY2cnJkQ25CSnBFcVJwd0FvREdVVEpKSUtDdldTZlk1SnpfRlEwenNGZjZFU1FQQzh1bjlORDRCVVhmcFFuY0Q1TnFjUQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [Actu.fr](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVF9MckRFYkZCWnNhWkYzeEF4LThVbVprbWU0eXlkZFZTaktOdGxnZk1UcmpSV0ppY0YtRmJoQVBGX3ZLQmRqYXBIVS1VVFJ2VTc2UWdYdDZQWFQyeEZVVWUxcnRHNnBaWU03RDVoMnhWX3VFdk9pZWRKRlkzZFBMVVBqeldXN2N3R1FzeVp6QUg2TC1sWEY2cnJkQ25CSnBFcVJwd0FvREdVVEpKSUtDdldTZlk1SnpfRlEwenNGZjZFU1FQQzh1bjlORDRCVVhmcFFuY0Q1TnFjUQ?oc=5)
-
----
-
-### [Catherine Cancro's Methacton High School Basketball Stats](https://news.google.com/rss/articles/CBMiygFBVV95cUxNcVFzb2xrclk2SnRlX0NBdFBlLVBQU1YwWVJxbTAxNmVEY2dmcEhnWHE4N253M3NDQnpDTlBtdWdrMkJkM0IxWGU5NHYtbjRPclpHSjFyU1JVcXJGekZncnNTeG9RQkIyN0haa3BublJGc1hPTzRwa2M4aFFwNVAzN0VpUGZ4a1FKOFhCak44cV8yTS03cGlFWDFubGlkSHpLTzBTdDNZem1mMl81RHFGdTlZZWVrWmM4eDlQSFkzdkE0NGFYSnhOS0V3?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Link: “cancro” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [MaxPreps](https://news.google.com/rss/articles/CBMiygFBVV95cUxNcVFzb2xrclk2SnRlX0NBdFBlLVBQU1YwWVJxbTAxNmVEY2dmcEhnWHE4N253M3NDQnpDTlBtdWdrMkJkM0IxWGU5NHYtbjRPclpHSjFyU1JVcXJGekZncnNTeG9RQkIyN0haa3BublJGc1hPTzRwa2M4aFFwNVAzN0VpUGZ4a1FKOFhCak44cV8yTS03cGlFWDFubGlkSHpLTzBTdDNZem1mMl81RHFGdTlZZWVrWmM4eDlQSFkzdkE0NGFYSnhOS0V3?oc=5)
-
----
-
-### [Fumer du cannabis est « probablement cancérogène pour l'homme », selon l'OMS](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVktrd3BGMFBWMjctOXp6MVNyb3ViYnQ4TlFpZ3ZvaFE4bmM4bUdRRDl6OUN1UFFJY2RlNXdRTEVWeWNpcEZ6TnlpQ3dvUENsM1E1bTB1aHU1XzBtWFhGenJNSHQ2UmZYamJxVE1ZYVRFcFJRTFU3ZVQ1ODVwcDNlSzdhUDZaTi1wakF2cjVPZXRNYTRGTDdLUUphSll5UVpJeWNERnM2dmJMeXc?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [Linfo.re](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVktrd3BGMFBWMjctOXp6MVNyb3ViYnQ4TlFpZ3ZvaFE4bmM4bUdRRDl6OUN1UFFJY2RlNXdRTEVWeWNpcEZ6TnlpQ3dvUENsM1E1bTB1aHU1XzBtWFhGenJNSHQ2UmZYamJxVE1ZYVRFcFJRTFU3ZVQ1ODVwcDNlSzdhUDZaTi1wakF2cjVPZXRNYTRGTDdLUUphSll5UVpJeWNERnM2dmJMeXc?oc=5)
 
 ---
 

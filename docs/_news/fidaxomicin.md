@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Fidaxomicin. 9 predicted indications."
 permalink: /news/fidaxomicin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Fidaxomicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Fidaxomicin?">
-<strong>Fidaxomicin</strong> currently has <strong>17 news articles</strong>, with 9 predicted indications.
+<strong>Fidaxomicin</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Fidaxomicin with the latest 
 <p><a href="{{ '/drugs/fidaxomicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (19)
+
+### [A man with botulism was admitted to a hospital in Mykolaiv Oblast](https://news.google.com/rss/articles/CBMiqwFBVV95cUxON004VjM1VFNvMW1qUkZlSWtxVENjQ2VaMHAxajMycG9TUWM2cDQ1UWxkX1l0WDBTaTBVMjRmdUhGRk1YdTlVR1RpNkoyX0JadEZkQnlvbmxyRVk4WmtyRWxaVXVFRjNnUUxaRDQtLVQ4NktuSHdlVU02OW50U0JuSWRZbk5XQ2x1OGxjMFo0WlFWbW1zVzNkalc3TFFFc2dRMzdPaHYtNC1td1E?oc=5)
+
+2026-12-08 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [Корабелов.ІНФО](https://news.google.com/rss/articles/CBMiqwFBVV95cUxON004VjM1VFNvMW1qUkZlSWtxVENjQ2VaMHAxajMycG9TUWM2cDQ1UWxkX1l0WDBTaTBVMjRmdUhGRk1YdTlVR1RpNkoyX0JadEZkQnlvbmxyRVk4WmtyRWxaVXVFRjNnUUxaRDQtLVQ4NktuSHdlVU02OW50U0JuSWRZbk5XQ2x1OGxjMFo0WlFWbW1zVzNkalc3TFFFc2dRMzdPaHYtNC1td1E?oc=5)
+
+---
+
+### [Greece probes whether undeclared products were used in botulism cases - ProtoThema English](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOemg4NXRzTmNfd0JGX3cyNmFKLUg0b0dEcks4bGVVVFFGY2J1aDNCWnNpSkxrellBNEJjRVBLaVNtOWpaNTJCdWJITmlpSUlaUmlYWXhfUjQ5V2gtNE5yWnhOR3FncW5qNDZDeU1WY2FUY1NuT2RJZFFSX2N3OEZYbDlxUVNPdUZjZUsyM1hvekVaVFNXWDRXUEEtY2VrbDdEcERIdnV2S3ZiUQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [ProtoThema English](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOemg4NXRzTmNfd0JGX3cyNmFKLUg0b0dEcks4bGVVVFFGY2J1aDNCWnNpSkxrellBNEJjRVBLaVNtOWpaNTJCdWJITmlpSUlaUmlYWXhfUjQ5V2gtNE5yWnhOR3FncW5qNDZDeU1WY2FUY1NuT2RJZFFSX2N3OEZYbDlxUVNPdUZjZUsyM1hvekVaVFNXWDRXUEEtY2VrbDdEcERIdnV2S3ZiUQ?oc=5)
+
+---
 
 ### [USDA investigating botulism outbreak; fails to reveal any information - Food Safety News](https://news.google.com/rss/articles/CBMirAFBVV95cUxOdGhmM0dORTZGcnJJQ2EyQ1Nrbi0zNzJZRkt0LW1FNU5tUHpEN1lLZGQ0UmxEd1UxTGtYeTBHb0oyR2xiZGFlZmxid281QXg1NmJYX2VIV0QxNjBRNUtLeTVXR1VuZ0xpNVIzU09ZOUdPSkd5V0xocTNPdV9zMlowb0doanY0UWRmMlV1bE5nMWhPVE9RcmpjTGk3ZTlaR2hVeEl0XzZnU3hObUVr?oc=5)
 

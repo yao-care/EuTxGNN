@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Trastuzumab. 6 predicted indications."
 permalink: /news/trastuzumab/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Trastuzumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Trastuzumab?">
-<strong>Trastuzumab</strong> currently has <strong>39 news articles</strong>, with 6 predicted indications.
+<strong>Trastuzumab</strong> currently has <strong>40 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Trastuzumab with the latest 
 <p><a href="{{ '/drugs/trastuzumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (40)
 
 ### [Bruker Lab Gains CAP Accreditation, CLIA Certification for Breast Cancer Assay - Clinical Lab Products](https://news.google.com/rss/articles/CBMiswFBVV95cUxOaDlqdDZweWFPRUpPT2dLMW42V0NkNXpBbklXY2F0YTIwZl9KNXlBMGVtOHBhdnFoU1ZIMDg1VVN5cDZhTTBZRkxZQzZkalJqdm9PYUk5TkxuUFZvSjJGLWpNUHpaRDJqZHg3NmpORHc4QzZYZDdjVlhhaWdjX0dfNHFvUjRHbTFuTGFmRHpnbXpQSHRLTVZrRVBFZ1V0UFBRNjE5cDNEOGZ2cWNvU0h1bVBoaw?oc=5)
 
@@ -357,6 +357,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdU5E
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [UNILAD](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMDItblpvWHpPejRkazdsNVVWYms1U3lZN0FQbS1ZbVQ1SVI4UGF0N3lBblJwUS1LU0lsR1JBdk5kTzhSakx1Tl8zdThZQ00zT3RqT3o2YUlaNS1uLVNERjhGLWZXMGlUZi1yUGVfTV9nVHFaVnM4Ri1JOGRkQ3lPdUMzeks1Sk9uX1pkWWZhaTVEQkxUZEIyTVpPUFpzSkU?oc=5)
+
+---
+
+### [Llega a España un nuevo fármaco para tratar el cáncer de estómago avanzado: "Cada avance en supervivencia tiene un impacto significativo" - El Periódico](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbUhjU3ZGUFlhR203UUVqakREME9wLUx0dU5yYXZWa3dGc3oybWdEc0VVVzRoWUtMVnJnNGt6eTJIaWl3cGRxSjE1MXl5LS1NV09jUndsR2t2OFJhRnA1WmFJZlVPTU4zdzB5clQ0S0FjWFlzbDZubTlfdVBSYUNFcVQ5TnNDX19vMldiNWRnNFNaU0N5R3JPd0NFaUdzTW1UOE5MdmhZaTRvUUt2d1QtWlhJbENWUDVkNzlObUlvYm4ydDBCd1RNc1NVcE5rTEcyaGRGdmpuSmhjVlMyYWfSAd4BQVVfeXFMT1dnajVRV3VhQmxzSF9BaDN1QkUxOGV4dndFaXVWNHV0Qm5QM1ItTDctcjNvS3J4dDZjUVgxV2ZFS1psTmhkYkl0dUFrLU9WRmhlT3NOQlBRTnFpcXhIc2ZZbl94WGxGZjBLbUo5eWZlN0VQcTgxeUNBRU1qRF9IN3FRRl9YU3VXZzlfY0ZyRldIdGZTLW80SkN2UXpHTjRDREx6eE12S0JkWklQZVozMGEzbnJoLVNRaEgzMWl5ZGVuNUh3SzN6Q0QyalZMUy1DTnRXTHhhVlhienQ0SEJR?oc=5)
+
+2026-12-02 <span class="news-drug-tag">Trastuzumab</span>
+
+<span class="news-basis">Link: “trastuzumab” → the news mentions this drug</span>
+
+Source: [El Periódico](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbUhjU3ZGUFlhR203UUVqakREME9wLUx0dU5yYXZWa3dGc3oybWdEc0VVVzRoWUtMVnJnNGt6eTJIaWl3cGRxSjE1MXl5LS1NV09jUndsR2t2OFJhRnA1WmFJZlVPTU4zdzB5clQ0S0FjWFlzbDZubTlfdVBSYUNFcVQ5TnNDX19vMldiNWRnNFNaU0N5R3JPd0NFaUdzTW1UOE5MdmhZaTRvUUt2d1QtWlhJbENWUDVkNzlObUlvYm4ydDBCd1RNc1NVcE5rTEcyaGRGdmpuSmhjVlMyYWfSAd4BQVVfeXFMT1dnajVRV3VhQmxzSF9BaDN1QkUxOGV4dndFaXVWNHV0Qm5QM1ItTDctcjNvS3J4dDZjUVgxV2ZFS1psTmhkYkl0dUFrLU9WRmhlT3NOQlBRTnFpcXhIc2ZZbl94WGxGZjBLbUo5eWZlN0VQcTgxeUNBRU1qRF9IN3FRRl9YU3VXZzlfY0ZyRldIdGZTLW80SkN2UXpHTjRDREx6eE12S0JkWklQZVozMGEzbnJoLVNRaEgzMWl5ZGVuNUh3SzN6Q0QyalZMUy1DTnRXTHhhVlhienQ0SEJR?oc=5)
 
 ---
 

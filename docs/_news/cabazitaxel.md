@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cabazitaxel. 10 predicted indications."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Cabazitaxel News
@@ -101,6 +101,16 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaGd
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Mount Sinai](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaEJabUhXS0c2MGRLOHBhZHZwVTJ6dHBvc3JUUWdEb21YSUdUVE5aY0NZVjlCRXhSOU5RZXNNLTViRDJpNjdzZmVsbzRET1VUM28wNTNjTVZzN1YxcGZMRmhWMmRvMFVzSG1zeFpwYkIxVUJEckpYQVMtMWxEbGxvUThDYTJGRzFqRGlBd0Nta2FkRGFBcHlja2ZtYzZYclY5Nkp0aGlDZktxZ0FZdG56Q0xybWZTZVhNQW9oZW05dmFqYnk1OWZGdlRqcmRMbl9jNnlmaHVhYw?oc=5)
+
+---
+
+### [Techiman records 1,055 new HIV cases as 5,000-plus remain on treatment](https://news.google.com/rss/articles/CBMiyAFBVV95cUxONEx5TzRSb2o4TUdIR1lndmcxN2FRLWVKNEZFUkRiRVU4MmlOLS05V1ZVZHpvdlZDdWVVSzMxS2gyLW9YeG1FWkJEQnZMQnR1NU0yY21RT2ZBTDNLaDRiRHAwRlduVHFuNDZVQjhfMTlZNWNtdHMxNnVZWFlfYUFKWER3bExhNFYxTjRJdVVieWtVSWtIM0E2elRhVnlMd0EyV3JJMjRjWTRhbXEtU01ETUh1V1czYWExUWNoQ3hvdzRUbC1IdHRybQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [GhanaWeb](https://news.google.com/rss/articles/CBMiyAFBVV95cUxONEx5TzRSb2o4TUdIR1lndmcxN2FRLWVKNEZFUkRiRVU4MmlOLS05V1ZVZHpvdlZDdWVVSzMxS2gyLW9YeG1FWkJEQnZMQnR1NU0yY21RT2ZBTDNLaDRiRHAwRlduVHFuNDZVQjhfMTlZNWNtdHMxNnVZWFlfYUFKWER3bExhNFYxTjRJdVVieWtVSWtIM0E2elRhVnlMd0EyV3JJMjRjWTRhbXEtU01ETUh1V1czYWExUWNoQ3hvdzRUbC1IdHRybQ?oc=5)
 
 ---
 
@@ -371,16 +381,6 @@ Source: [Loma Linda University](https://news.google.com/rss/articles/CBMidkFVX3l
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXUzcFZDa0pvd3dsTmxReWJ5U252bzhNLXM2TWlsXzI2emJUNlQwZHYtazlPT1NhLW9Cd3FYeFlDRWsxVTFUSTl6RGZsMTdPbEV6TlVmTC1lUHZrZHpyd01FRm1PU041Zm9Tdjh4Q05CZWNGZGJfVzZaUHQ1Ql9JRHRna0pvdklMTUctdDNJZE1BUkJHRDBhVnZYSQ?oc=5)
-
----
-
-### [Honduras: HIV: Medizinische Versorgung verbessern, Diskriminierung bekämpfen - Nachrichtenpool Lateinamerika](https://news.google.com/rss/articles/CBMirwFBVV95cUxOS1Rub0NjQVMySXpKWWtWWl9WZE55QUxOaGZMVVBkQ3hOZVdhc1lFbzJSY0U5dHNKanZCd1htUW1UNHp4YzFSaWdGeTljWXRCTktwX1hUMUgyX0xLUE9xdW1nZUR4Y0tsWEVUdTVMUDN2dGkwSzBZQzFTbGlIY2dkODhMWXdLTl9yTVNod20xcXkxWmd1WXhrOE9RVkRBTV92Y2thQ0JfWHJ1eUVZVV9n?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Nachrichtenpool Lateinamerika](https://news.google.com/rss/articles/CBMirwFBVV95cUxOS1Rub0NjQVMySXpKWWtWWl9WZE55QUxOaGZMVVBkQ3hOZVdhc1lFbzJSY0U5dHNKanZCd1htUW1UNHp4YzFSaWdGeTljWXRCTktwX1hUMUgyX0xLUE9xdW1nZUR4Y0tsWEVUdTVMUDN2dGkwSzBZQzFTbGlIY2dkODhMWXdLTl9yTVNod20xcXkxWmd1WXhrOE9RVkRBTV92Y2thQ0JfWHJ1eUVZVV9n?oc=5)
 
 ---
 

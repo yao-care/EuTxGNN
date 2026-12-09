@@ -3,9 +3,9 @@ layout: default
 title: "intracranial aneurysm (brain aneurysm) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about intracranial aneurysm (brain aneurysm). 17 articles, 1 related drugs."
+description: "Health news about intracranial aneurysm (brain aneurysm). 19 articles, 1 related drugs."
 permalink: /news/brain-aneurysm/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # intracranial aneurysm (brain aneurysm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about intracranial aneurysm (brain aneurysm)?">
-<strong>intracranial aneurysm (brain aneurysm)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
+<strong>intracranial aneurysm (brain aneurysm)</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “intracranial aneurysm�
 </ul>
 </div>
 
-## Related News (17)
+## Related News (19)
+
+### [Bruno Mars Lost His Mom to a Brain Aneurysm in 2013. After Losing His Dad 13 Years Later, He Had One Last Request: ‘Kiss Mom Up There for Me’](https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ3J1ZXR4SjNCZFpxazZMS2lJSHltX0pIOWE2dExHX1BTQmlfeTYtNlJmR1lRWUtPaWliakE0YVJFb2ZWYzFZcVpqNlNVVXYxZElDQTkzX2xHWVNiVFU5UnlsRDVMbHJfWWx1N2xWaVlVc2puT2VJZXVhRS1pQzN6eDhhbzFLRGRRVUpacERaQ1RjTFpJdDdOWW4zdHJNUzE5QVFQTW1QU3J6Z0RjTTJkVG9QZw?oc=5)
+
+2026-12-09
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ3J1ZXR4SjNCZFpxazZMS2lJSHltX0pIOWE2dExHX1BTQmlfeTYtNlJmR1lRWUtPaWliakE0YVJFb2ZWYzFZcVpqNlNVVXYxZElDQTkzX2xHWVNiVFU5UnlsRDVMbHJfWWx1N2xWaVlVc2puT2VJZXVhRS1pQzN6eDhhbzFLRGRRVUpacERaQ1RjTFpJdDdOWW4zdHJNUzE5QVFQTW1QU3J6Z0RjTTJkVG9QZw?oc=5)
+
+---
+
+### [Dubai-it: She survived a brain aneurysm and built a business in Dubai – the second life of Sylvana Sari - Emirates 24|7](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdldzWmd4NFdmYzFIV1F5MWo5NXpmbmtVbXFoYlFpZFdfVnNIOVlJdHZFMEZVSUlrMzIzY0hjbW1WdkYwRGVFa3lIRV8wcmpEOHY1aGFLZldScnUtTlZZMHl3OG96OEd4ZkFwWFotNGlMNFNqUVpnVDZ4WEpZOFZlTlN6SjdYRWRBYkpYM2QyT0syUUhsZUNvMjNXWVIyNjFWV2EydzlVbXFCYldmUFQ3MEt5b0JONUZUbmlKZUpkWkQ2a2ZKakxzQlRyRWxLWlNHU3M3Q3M2a3B1QdIB9AFBVV95cUxPWG1vV1Fzd2VqNDRkejZHMEJwcnNFcExSb2ROXzA3Yl9YY2FIeGQ4ZFlrM1hKS1dZTFFLZHRCWndWZFFzVFAxbXdJa1VnTVM1R3ZQR282NVl5djNPeTZCRUtoeGs0djJXMmZwU1YxNEdWWWJXRWxBTnNSak5RaWJleXQ2RlM3WjJiVDIyLTI5RkJfRUw1Q3ZqbXNpZmRxY1MyRlcza3JPZEtuSGhvenk4RGdQdFhUNW1taGhIMmczSi1aTE1JLW5LRWI5ZlJaZ2tFSUZzbXZBX0hOLWlXZ2dxMzZ4TnF0YUFCODFkUWJmeERBVGNk?oc=5)
+
+2026-12-09
+
+Source: [Emirates 24|7](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdldzWmd4NFdmYzFIV1F5MWo5NXpmbmtVbXFoYlFpZFdfVnNIOVlJdHZFMEZVSUlrMzIzY0hjbW1WdkYwRGVFa3lIRV8wcmpEOHY1aGFLZldScnUtTlZZMHl3OG96OEd4ZkFwWFotNGlMNFNqUVpnVDZ4WEpZOFZlTlN6SjdYRWRBYkpYM2QyT0syUUhsZUNvMjNXWVIyNjFWV2EydzlVbXFCYldmUFQ3MEt5b0JONUZUbmlKZUpkWkQ2a2ZKakxzQlRyRWxLWlNHU3M3Q3M2a3B1QdIB9AFBVV95cUxPWG1vV1Fzd2VqNDRkejZHMEJwcnNFcExSb2ROXzA3Yl9YY2FIeGQ4ZFlrM1hKS1dZTFFLZHRCWndWZFFzVFAxbXdJa1VnTVM1R3ZQR282NVl5djNPeTZCRUtoeGs0djJXMmZwU1YxNEdWWWJXRWxBTnNSak5RaWJleXQ2RlM3WjJiVDIyLTI5RkJfRUw1Q3ZqbXNpZmRxY1MyRlcza3JPZEtuSGhvenk4RGdQdFhUNW1taGhIMmczSi1aTE1JLW5LRWI5ZlJaZ2tFSUZzbXZBX0hOLWlXZ2dxMzZ4TnF0YUFCODFkUWJmeERBVGNk?oc=5)
+
+---
 
 ### [LODD: N.Y. firefighter suffers brain aneurysm after brush fire](https://news.google.com/rss/articles/CBMisgFBVV95cUxNN2QtcEs2NjJTWllSaXQzVk13dVZ4bTRiX0dJQmtINzVvek1MTWprbk1Rcm1Ebnk2b1RleFZqSndIelJXQ2xrUzBVSU92bFZvWEUzZmZiS1ZqVHF6bEFtSUMyeGwycWloalR6WGktT1g3aXJ0U2NLSUV6VjNWTFF6a1BGSjRPQWdhS1k2WG5uRmpHT2lhVlNsM3ZEZEpkaDhGU3hPYTI2ZldtZTZ1R1dYRnlR?oc=5)
 

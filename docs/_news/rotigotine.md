@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Rotigotine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Rotigotine?">
-<strong>Rotigotine</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
+<strong>Rotigotine</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (36)
+
+### [Wearable devices may help reveal how ADHD symptoms manifest in multiple daily life contexts - Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLVVfOG1URGdiVnUxSFpRc3RYTnA2ajE0TVFNQWVKX05pT3ZYVVpyWjZVa1ZpbFJHWVdjNm9KZzFUbThzZWZVVWx1bkxlcjhHVHdveHNPd2lybEIwWHdZS1ZIb2k4cExoR1VWeTJSVVBPQVoyX0JSYmVCcFN3c0p4bUUtSmJXeWw5?oc=5)
+
+2026-12-09 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLVVfOG1URGdiVnUxSFpRc3RYTnA2ajE0TVFNQWVKX05pT3ZYVVpyWjZVa1ZpbFJHWVdjNm9KZzFUbThzZWZVVWx1bkxlcjhHVHdveHNPd2lybEIwWHdZS1ZIb2k4cExoR1VWeTJSVVBPQVoyX0JSYmVCcFN3c0p4bUUtSmJXeWw5?oc=5)
+
+---
+
+### [Review offers guide to the nature, diagnosis and treatment of ADHD - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNzA3S2JzWmZ1ZVBYc3pta1gwNDZvMzdnU3F6ZHF2THFsU09qUm5ZWUNJSWF4V2ZHQ3FYMTBacHJ0M2RxQllxblk3YWtzaEVSU1JHV3NZd0o2dGp2S3NyRGl4c3otVnZteHdfVTJfOVdfUnBXOEtiWHYtV25yRFNTag?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNzA3S2JzWmZ1ZVBYc3pta1gwNDZvMzdnU3F6ZHF2THFsU09qUm5ZWUNJSWF4V2ZHQ3FYMTBacHJ0M2RxQllxblk3YWtzaEVSU1JHV3NZd0o2dGp2S3NyRGl4c3otVnZteHdfVTJfOVdfUnBXOEtiWHYtV25yRFNTag?oc=5)
+
+---
+
+### [Upstate researcher Stephen Faraone leads landmark JAMA review on ADHD across the lifespan](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CZm5zVzlDOHVRSlhqeWNBUHREemtCQ1hvbHhzWlBQclRmODdaMzJIeTBGS3dGNW1RZ2NabWo4N1R4SXRZMV9kQ3NPSGhsWTk0eTdQMkxGMWlscmtu?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CZm5zVzlDOHVRSlhqeWNBUHREemtCQ1hvbHhzWlBQclRmODdaMzJIeTBGS3dGNW1RZ2NabWo4N1R4SXRZMV9kQ3NPSGhsWTk0eTdQMkxGMWlscmtu?oc=5)
+
+---
+
+### [Sleep-Wake Patterns Flag Dementia Risk; GBS After RSV Vax; Parkinson's and Cycling - MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE8zb2J2QU1rTm54SGwxY1kzWEJNa2FVbExRckJ3amFydk5fT2EzM2lhTUFVdlRJTVlkV2szNkM3UUhuLVU4dXhKazZEc2Vsd1hBd0IwOGlIR3BkNGFrSWFzRDJ0RFYzT3hwc19nTDJ5dw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE8zb2J2QU1rTm54SGwxY1kzWEJNa2FVbExRckJ3amFydk5fT2EzM2lhTUFVdlRJTVlkV2szNkM3UUhuLVU4dXhKazZEc2Vsd1hBd0IwOGlIR3BkNGFrSWFzRDJ0RFYzT3hwc19nTDJ5dw?oc=5)
+
+---
+
+### [Nicky Hilton Says She Was ‘Reevaluated’ for ADHD 30 Years After Initial Diagnosis After Noticing Many Symptoms ‘Coming Back’](https://news.google.com/rss/articles/CBMihgFBVV95cUxNaV94czlmdENnTElSRG0xYXhHclNheXNKWDIwaERCMGlNVmV3SGF2ZVd3STBYcFFDdzhRYzV3S2dwWmtqaHE3UmtkYTNMczBIMEVnSkdGV0lJajZVR3p5VmlWY1I5SEFTVGlHUmIyZ2p3MENMYkZMTmZQMDRMbWpvY3RCQzA4QQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMihgFBVV95cUxNaV94czlmdENnTElSRG0xYXhHclNheXNKWDIwaERCMGlNVmV3SGF2ZVd3STBYcFFDdzhRYzV3S2dwWmtqaHE3UmtkYTNMczBIMEVnSkdGV0lJajZVR3p5VmlWY1I5SEFTVGlHUmIyZ2p3MENMYkZMTmZQMDRMbWpvY3RCQzA4QQ?oc=5)
+
+---
+
+### [Two unhealthy habits stand out among middle-aged and older adults with ADHD](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNEl3aUVlTWlOdHRMY1NLREVQLXd5YWtfODhtMmExUnVpOGtyV2E0UFJDSkh3bTNZOUV5NHhwVF9UekFKWW9EcHJaTVpsc3RzUFA3QzNDZnJacUhKdlNZb04zSTR4a0d0anFJTVlaclE0Z1VxbUhzTWdUTUlqMzJRVVdUWTdkRkNsV0ZZUzhTc1hBSm1QeFNKcmY1SlBZTXdIQkE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNEl3aUVlTWlOdHRMY1NLREVQLXd5YWtfODhtMmExUnVpOGtyV2E0UFJDSkh3bTNZOUV5NHhwVF9UekFKWW9EcHJaTVpsc3RzUFA3QzNDZnJacUhKdlNZb04zSTR4a0d0anFJTVlaclE0Z1VxbUhzTWdUTUlqMzJRVVdUWTdkRkNsV0ZZUzhTc1hBSm1QeFNKcmY1SlBZTXdIQkE?oc=5)
+
+---
+
+### [Treating parental ADHD may improve outcomes for both parents and young children - Children's National](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUTlGSHBJODFKdFZhbEJWNS1ISTRpU19mcHFwOVM4UlBxRFhpMkFsVzhPMFROVjcyZDhLeVdKNExqQ3RUd1VNbkFkVmhPODk3M3RQaVEzdW1BLWh6T0Etc0JKUlExNm5SZGtHRjFLakJXNW9hMjQ2ZlpKd3dkRVF3eUY3X0FuX0QxMGdBcmNHbW5YQkIxT2tPTzlWVmo2SkdWNXJMR2xMMmc1WC1Cc0pjRFZWc1JEallkTUpFQ0J6TDZnbldobjFLZg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Children's National](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUTlGSHBJODFKdFZhbEJWNS1ISTRpU19mcHFwOVM4UlBxRFhpMkFsVzhPMFROVjcyZDhLeVdKNExqQ3RUd1VNbkFkVmhPODk3M3RQaVEzdW1BLWh6T0Etc0JKUlExNm5SZGtHRjFLakJXNW9hMjQ2ZlpKd3dkRVF3eUY3X0FuX0QxMGdBcmNHbW5YQkIxT2tPTzlWVmo2SkdWNXJMR2xMMmc1WC1Cc0pjRFZWc1JEallkTUpFQ0J6TDZnbldobjFLZg?oc=5)
+
+---
 
 ### [From Betel Nuts to Xanomeline-Trospium: The Origin Story of Muscarinic Treatment for Schizophrenia - Psychiatric Times](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRlctWHI0OGpNRkFmd3duSnEtSmlKNmVzSnhHOVBBelRGVmRHaS1xSzJnRllnQWs1SmRjaUZ4MXhDaTZ1eW1HN3JIVmstVXlVdjlXZlRDaVpEdDdyNExuWGJFTzR6dVdBZUhDQkx5MEVLY0FOM19kQV9SWGFjQUxldG0tS1BuMmtuT2NEMzFkUi1GeWFNTVcwY3BsUUFKVGVsUVZOS3dEQ0w0RGVmUFNlaGxKeFo4QUpjTXBUV0Y4dU5OUFVOX3FlVkVzbnpxSjJP?oc=5)
 
