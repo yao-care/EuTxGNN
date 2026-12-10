@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cemiplimab. 5 predicted indications."
 permalink: /news/cemiplimab/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Cemiplimab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Cemiplimab?">
-<strong>Cemiplimab</strong> currently has <strong>7 news articles</strong>, with 5 predicted indications.
+<strong>Cemiplimab</strong> currently has <strong>8 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Cemiplimab with the latest h
 <p><a href="{{ '/drugs/cemiplimab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [The Market for Recurrent Head and Neck Squamous Cell Carcinoma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdklsM2NhVHliX0ZvMV9MRFBleDJ3ZGtFMDI2clFKblZaVFIwZEJyTUI1SHNjLXc4M1V2ampuT08tVnZnazJWQW9HaFluSVJDT0RqUlA4Rm9GSmwtRDZiWnA2YnItZkVjZG5SQVV5Mk5CNzlidnN2azhUd0hGSmZrV2hCbmctREczSXlGakdhU1VxWVpDeDJUVEY4UnJUNDQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">squamous cell carcinoma</span>
+
+<span class="news-basis">Link: “squamous cell carcinoma” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdklsM2NhVHliX0ZvMV9MRFBleDJ3ZGtFMDI2clFKblZaVFIwZEJyTUI1SHNjLXc4M1V2ampuT08tVnZnazJWQW9HaFluSVJDT0RqUlA4Rm9GSmwtRDZiWnA2YnItZkVjZG5SQVV5Mk5CNzlidnN2azhUd0hGSmZrV2hCbmctREczSXlGakdhU1VxWVpDeDJUVEY4UnJUNDQ?oc=5)
+
+---
 
 ### [From sample selection to personalised medicine: clinical biospecimens in head and neck squamous cell carcinoma - Via Medica Journals](https://news.google.com/rss/articles/CBMiZEFVX3lxTE16T2UtemdDOWJSWUtYYjNsNWZqYmNEcGQ1dW0zbjBUdjdGQmhHdzZfMU5acW4xNHhSX1FRTU5CYy1UUXF3YVVxVFAzWVdHTXBFbUg4dFdvV3JGWmZnM3Z1cFVsZC0?oc=5)
 

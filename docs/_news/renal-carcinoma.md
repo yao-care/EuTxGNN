@@ -3,9 +3,9 @@ layout: default
 title: "kidney cancer (renal carcinoma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about kidney cancer (renal carcinoma). 7 articles, 1 related drugs."
+description: "Health news about kidney cancer (renal carcinoma). 9 articles, 1 related drugs."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # kidney cancer (renal carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about kidney cancer (renal carcinoma)?">
-<strong>kidney cancer (renal carcinoma)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>kidney cancer (renal carcinoma)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “kidney cancer” and l
 </ul>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Review of 3,596 Pancreatic Metastases Shows Kidney Cancer Dominance Remains Unexplained](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTktDTXRKYlpUblFYUmxkWkRDYjctMHBrSkJKYVBoUWZPYmpRY0ZGTEJqYnJkRGVaMEpRdVYtdDlVMjhlVjdjM3FNNTNPOW8zLTNlamJycGRucGNfTENlVVFmYWV6cG9NTkVHd0dCQ0RYLUpiNDN3dGhYUU9zVFkzQklmcEg5d3RPeUxYVUx6RHFXNzkydXJ1UVc1a0Rpb2dsVUR5RmZFamNzSTZ2b0hzTQ?oc=5)
+
+2026-12-10
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTktDTXRKYlpUblFYUmxkWkRDYjctMHBrSkJKYVBoUWZPYmpRY0ZGTEJqYnJkRGVaMEpRdVYtdDlVMjhlVjdjM3FNNTNPOW8zLTNlamJycGRucGNfTENlVVFmYWV6cG9NTkVHd0dCQ0RYLUpiNDN3dGhYUU9zVFkzQklmcEg5d3RPeUxYVUx6RHFXNzkydXJ1UVc1a0Rpb2dsVUR5RmZFamNzSTZ2b0hzTQ?oc=5)
+
+---
+
+### [Arcus adds Summit cohort to ARC-20 kidney cancer study](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdmVZUEJfOVNuZzNvVm15TmhGaDNUTDlUY1ByRnVTRDM4Wl95NWczTExFdUZpRUNBWjlBRGdPQlZyY3czOXVNYnRvbVNwbzRIZ21HcHZjSWt3NzdEeG9xV2RsRnhvbVJRWVBGcVBlR1dlOEhsVGNETEM3N0xGd3MzVHI1cHoxVnE4aUVsRFJiaVRyY00zdFBMNk1YNk5SeVJSODQ1V2RVelZnbmNGbG16ZGVkMA?oc=5)
+
+2026-12-08
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdmVZUEJfOVNuZzNvVm15TmhGaDNUTDlUY1ByRnVTRDM4Wl95NWczTExFdUZpRUNBWjlBRGdPQlZyY3czOXVNYnRvbVNwbzRIZ21HcHZjSWt3NzdEeG9xV2RsRnhvbVJRWVBGcVBlR1dlOEhsVGNETEM3N0xGd3MzVHI1cHoxVnE4aUVsRFJiaVRyY00zdFBMNk1YNk5SeVJSODQ1V2RVelZnbmNGbG16ZGVkMA?oc=5)
+
+---
 
 ### [Kidney cancer AI detection tool tested by Cambridge experts](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMWjdMMUYzTHJXMmNhMlo3V2tRN3ZuSHFRTEE4Vnh5YW9KUjVWQlFjMnhjRFQ1RjFrc2FkWjFUbDl3b0lQUXRzdTdBMTB2a0RDVXJkRjhUa2ZpaUk?oc=5)
 

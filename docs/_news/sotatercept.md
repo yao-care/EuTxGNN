@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Sotatercept. 10 predicted indications."
 permalink: /news/sotatercept/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Sotatercept News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Sotatercept?">
-<strong>Sotatercept</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Sotatercept</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Sotatercept with the latest 
 <p><a href="{{ '/drugs/sotatercept/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [When Tumours Play Hide-and-Seek: Morphological Mimicry in Synchronous Renal Pelvic Urothelial Carcinoma and Clear Cell Renal Cell Carcinoma](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPYURJS3hQODlmVVNRM3ZLVnhwNnRjQ1ZjQmkwSVNnNkEtYkFRbDl2dVZ0THdocENETzQ1RmZSVHFIenFxWUpWUXZmMEE3TVZ0aW9tTTV2THNKeF9FSmJmNTExVTBGNlF2ZHhoMk1hYUxoZ1R3M3VQMnBCOUk0MHdoMldqaWVvQ2d1Z2NpZVQzdlpNVUViRFZTSElXX01VZzh5cUM4QzM4SU1kblYyS2E4b0FtYnI4Ukp0T21fSElLYlhLdUtuR0tmVnU2VnVGczdqS0NOcFhQTW93YkJoYmFiWm01VHdwX0FodFRTUVdrY042Qzk0aWRIMENNQmNfTFEtNm15Mm5vZFM?oc=5)
+
+2026-12-10 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">clear cell renal cell carcinoma</span> <span class="news-indication-tag">urothelial carcinoma</span>
+
+<span class="news-basis">Link: “urothelial carcinoma” → predicted indication “transitional cell carcinoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPYURJS3hQODlmVVNRM3ZLVnhwNnRjQ1ZjQmkwSVNnNkEtYkFRbDl2dVZ0THdocENETzQ1RmZSVHFIenFxWUpWUXZmMEE3TVZ0aW9tTTV2THNKeF9FSmJmNTExVTBGNlF2ZHhoMk1hYUxoZ1R3M3VQMnBCOUk0MHdoMldqaWVvQ2d1Z2NpZVQzdlpNVUViRFZTSElXX01VZzh5cUM4QzM4SU1kblYyS2E4b0FtYnI4Ukp0T21fSElLYlhLdUtuR0tmVnU2VnVGczdqS0NOcFhQTW93YkJoYmFiWm01VHdwX0FodFRTUVdrY042Qzk0aWRIMENNQmNfTFEtNm15Mm5vZFM?oc=5)
+
+---
 
 ### [Learn the Connection Between Diabetes and Diabetic Retinopathy](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSWRMdkluelctV1hIQVZ6NlEyN1NsNXU5ODVvNF9hZ2daY1pPMmdTZGtWWTJsX1ozT1ljUmRXcDR0RE1BTzhSRUcwSGs5S25weWVTaUppYmxzOHlMcTRnZnNJSWlJTXVlWEFCWHZoYm8xYWhsWkRYTmVQbjJ4R0RFNGwxcG1aMGxRT3dIN0JEb0oxRFBvTWNoS0pzNHFRQWdwNnR1NGVxMmtrQVVkbFY5UXF2ZWxuVl9y0gG-AUFVX3lxTE96OWRZTUUtVXdhUGM4ZFFsWmdiQVNueTlXZ3NEMUtqXzQ4b1RCU01tSF9PcVpUcWd3bVVRWllHOS1KeGFlS0Fac1BlTnc0VnpldVRQT3ZnUWFkdW12RUJ2X1FENXdPbGJjWUcwNzZ4cnhEZFlFN3lNREJQOHlNaENDZnctMG1CWF9NM2ZWNGhzWjdGRnlzOVVyel96cUp4SWV5NHpvdFdaWTdKMzRWa3VPNWswYW9XdkhCeGw4ZUE?oc=5)
 

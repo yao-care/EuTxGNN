@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Pioglitazone with the latest
 
 ## Related News (50)
 
+### [Fegato grasso, una malattia sempre più diffusa: cos'è, quali sono i rischi e come prevenirla - FoggiaToday - cronaca e notizie da Foggia](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUHlCNGpYNG1fR2VacU1qSTlvZnVodHpmZGNPMDQyZEtsRE96VXVaTDl2aDd2anBqWFo3WmJkdmNvUEpjMzlPNXRiRE1UcXRXR2RCaFQzejhBbFdHdjM5UVh1bmV3QVJVVGM2VlBTRDI4aG52SVZtRQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [FoggiaToday - cronaca e notizie da Foggia](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUHlCNGpYNG1fR2VacU1qSTlvZnVodHpmZGNPMDQyZEtsRE96VXVaTDl2aDd2anBqWFo3WmJkdmNvUEpjMzlPNXRiRE1UcXRXR2RCaFQzejhBbFdHdjM5UVh1bmV3QVJVVGM2VlBTRDI4aG52SVZtRQ?oc=5)
+
+---
+
+### [Deaths involving diabetes and blood clots in the lungs have nearly tripled in 25 years in the US](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Diabetes.co.uk](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5)
+
+---
+
 ### [Les médicaments antiobésité pourraient libérer une surface agricole énorme - 20 Minutes](https://news.google.com/rss/articles/CBMixwFBVV95cUxOWllDUWZqeTROSVByakYteFBXMUxrVFBrVGpQWjNfZVJZZ3JuNFNncmg3ZGZKa283MGx6aUZlS1V0WFNxNTVjYmNzXzBQNEgyMmJCTk0tTmZzck8yLU1JelRrUTlzWjY5RENCeHVKQnhtUFV2cjZwR2hhZUxyeGtRb3dsNU5iUnZET1VvdWZuaTV4VVlzWV9lQnBPekh6cURnVlBkaGdmRkRRUTRMQzFuQ0tQcTZpVDU4cmtsQlpnSmY1c2gteEtJ?oc=5)
 
 2026-12-09 <span class="news-indication-tag">diabète</span>
@@ -50,6 +70,16 @@ This page combines the AI-predicted indications for Pioglitazone with the latest
 <span class="news-basis">Link: “diabète” → original (approved) indication</span>
 
 Source: [20 Minutes](https://news.google.com/rss/articles/CBMixwFBVV95cUxOWllDUWZqeTROSVByakYteFBXMUxrVFBrVGpQWjNfZVJZZ3JuNFNncmg3ZGZKa283MGx6aUZlS1V0WFNxNTVjYmNzXzBQNEgyMmJCTk0tTmZzck8yLU1JelRrUTlzWjY5RENCeHVKQnhtUFV2cjZwR2hhZUxyeGtRb3dsNU5iUnZET1VvdWZuaTV4VVlzWV9lQnBPekh6cURnVlBkaGdmRkRRUTRMQzFuQ0tQcTZpVDU4cmtsQlpnSmY1c2gteEtJ?oc=5)
+
+---
+
+### [Caramel E150a, curcumine, carmin : les colorants vont de pair avec un risque d'hypertension 39 % plus élevé, selon l'Inserm](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVDVWel9wRDNROW8wVFRHMW5xcUtFeEh4b0pjVFkxVDFEWk80X0V6aFdVMEo1WlgyZ050enVOejZ3ZGdHX1lXTUV1MF81SHpWN3VTS0NtMHVEdnpsM2c2RWJ1UF9TbW9ERjA0UWgzQk8xQWpObmkwelZORV9QVHR0S1J1d29Zb1E2N21kZnZla0VNYlZHUC05X1NCeWYwS1c2REIwc1BNR3hacWpOcW92aXN2SU5Mc0ZkMzVaZFBLLXYzSnFkR3ZrdXBabUczLXNlZWxuRjcxUQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">diabète</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “diabète” → original (approved) indication</span>
+
+Source: [JeChange](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVDVWel9wRDNROW8wVFRHMW5xcUtFeEh4b0pjVFkxVDFEWk80X0V6aFdVMEo1WlgyZ050enVOejZ3ZGdHX1lXTUV1MF81SHpWN3VTS0NtMHVEdnpsM2c2RWJ1UF9TbW9ERjA0UWgzQk8xQWpObmkwelZORV9QVHR0S1J1d29Zb1E2N21kZnZla0VNYlZHUC05X1NCeWYwS1c2REIwc1BNR3hacWpOcW92aXN2SU5Mc0ZkMzVaZFBLLXYzSnFkR3ZrdXBabUczLXNlZWxuRjcxUQ?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [SZ.de](https://news.google.com/rss/articles/CBMiygFBVV95cUxOR1FJaVlNRm5
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [la Repubblica](https://news.google.com/rss/articles/CBMioAFBVV95cUxOX3JDbkg2VGVUUGZ6MTd3ckdoUUdkeV9DR2liUE9PeElMY09WYzJHVmlqUmxDOENsVUd5NXkyZ1NQcWR5X2w4a3NNSTRfcEhRZEtHOXRKdFQ5X2N2NExHTmEyYUtKd3dDQWV1ZENPS253Nzl3XzJGd3pETjNKZk9JTkkzNEc2ekN6MTlTWnFTelJYSFluUnhaTVd2NlpBeE5Q?oc=5)
-
----
-
-### [Anti-VEGF eye injections linked to hypertension risk in people without diabetes](https://news.google.com/rss/articles/CBMipwFBVV95cUxQcUJ6bml6b0lvNFYyUzRCdWN3NmFWSGlfak80UlQwTl9rZ2l4cmNmMndfaDJMTTNselZYcEVJeTFITUtYYjNqVkpya21BaXRVVXNraEJDNW9FNFljRVFXMGVlcTJYeTZNazE3OTJfNFpwalYyOE43MDlKSGJaeUtMVUZXT3dfMTYzQkp5YjhuRVNpdWJMTVpwbWhOV1BSUEs2TlRqUXM4aw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxQcUJ6bml6b0lvNFYyUzRCdWN3NmFWSGlfak80UlQwTl9rZ2l4cmNmMndfaDJMTTNselZYcEVJeTFITUtYYjNqVkpya21BaXRVVXNraEJDNW9FNFljRVFXMGVlcTJYeTZNazE3OTJfNFpwalYyOE43MDlKSGJaeUtMVUZXT3dfMTYzQkp5YjhuRVNpdWJMTVpwbWhOV1BSUEs2TlRqUXM4aw?oc=5)
-
----
-
-### [Diabetes and IBD Risk; SSRI for Achalasia Chest Pain; Transplant Docs' Mental Health - MedPage Today](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMUJTMmtzRzdsWUM5eG1fc21fd0xSeUlMb0NiejJPYnh6R3dFa1duYnI1TzRiSEQxdGlLdnBYOU1GMmxfdGJVMHRsTE5FWWgteDAxWFp1VTdIUV9iei1oUnFWbEdJSUVKQkRReWRGajNzOUdmSUxWLXJiUFFRMnUtcnI5QQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMUJTMmtzRzdsWUM5eG1fc21fd0xSeUlMb0NiejJPYnh6R3dFa1duYnI1TzRiSEQxdGlLdnBYOU1GMmxfdGJVMHRsTE5FWWgteDAxWFp1VTdIUV9iei1oUnFWbEdJSUVKQkRReWRGajNzOUdmSUxWLXJiUFFRMnUtcnI5QQ?oc=5)
-
----
-
-### [La fiebre por Ozempic alerta a Europa, que vigila su creciente uso fuera de las indicaciones autorizadas - 20 Minutos](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWjBjdE1SU3M3b19rVDFrLTZWa1h2UV9LY1ZUMXV4YUtINVJWXzEzT0ViUWQzems2XzdTZWphSGJpU1p0MGlZaGRoNjY3cml5dk1KejhzVFd1a25fUTJzdjM3R3lZNVRsdFZKY0M4MlRUMEZ0SF9VT0Y3Z2h6LWExeFhycVZOMnNGMGx6NFRQMnIxUG1fd2JOMGZwaXdWNVlMdEM2WlZDWXFCVEFjV29MQWlqcDdiU2Q2ZTZwWEQtLXROOW5VdlNQQ25PT0lTZ0lmU1JtQ2x6eHc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [20 Minutos](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWjBjdE1SU3M3b19rVDFrLTZWa1h2UV9LY1ZUMXV4YUtINVJWXzEzT0ViUWQzems2XzdTZWphSGJpU1p0MGlZaGRoNjY3cml5dk1KejhzVFd1a25fUTJzdjM3R3lZNVRsdFZKY0M4MlRUMEZ0SF9VT0Y3Z2h6LWExeFhycVZOMnNGMGx6NFRQMnIxUG1fd2JOMGZwaXdWNVlMdEM2WlZDWXFCVEFjV29MQWlqcDdiU2Q2ZTZwWEQtLXROOW5VdlNQQ25PT0lTZ0lmU1JtQ2x6eHc?oc=5)
 
 ---
 

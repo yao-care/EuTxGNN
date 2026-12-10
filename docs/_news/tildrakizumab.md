@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tildrakizumab. 4 predicted indications."
 permalink: /news/tildrakizumab/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Tildrakizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Tildrakizumab?">
-<strong>Tildrakizumab</strong> currently has <strong>12 news articles</strong>, with 4 predicted indications.
+<strong>Tildrakizumab</strong> currently has <strong>13 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Tildrakizumab with the lates
 <p><a href="{{ '/drugs/tildrakizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Single-cell and spatial transcriptomic atlas of skin pathological niches](https://news.google.com/rss/articles/CBMiX0FVX3lxTE45eGU5NzFRZjZQcHktYVpVOGszcGU3eUFOSmxWLXVTNGp0dlotZ1NyM0RaRGliczBhd2lMUWVlUmI2RFZ6TjI1aFU3QlR5X0dwRkI1TXAyeXNQT3FkZHFN?oc=5)
+
+2026-12-10 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE45eGU5NzFRZjZQcHktYVpVOGszcGU3eUFOSmxWLXVTNGp0dlotZ1NyM0RaRGliczBhd2lMUWVlUmI2RFZ6TjI1aFU3QlR5X0dwRkI1TXAyeXNQT3FkZHFN?oc=5)
+
+---
 
 ### [Learn the Connection Between Diabetes and Diabetic Retinopathy](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSWRMdkluelctV1hIQVZ6NlEyN1NsNXU5ODVvNF9hZ2daY1pPMmdTZGtWWTJsX1ozT1ljUmRXcDR0RE1BTzhSRUcwSGs5S25weWVTaUppYmxzOHlMcTRnZnNJSWlJTXVlWEFCWHZoYm8xYWhsWkRYTmVQbjJ4R0RFNGwxcG1aMGxRT3dIN0JEb0oxRFBvTWNoS0pzNHFRQWdwNnR1NGVxMmtrQVVkbFY5UXF2ZWxuVl9y0gG-AUFVX3lxTE96OWRZTUUtVXdhUGM4ZFFsWmdiQVNueTlXZ3NEMUtqXzQ4b1RCU01tSF9PcVpUcWd3bVVRWllHOS1KeGFlS0Fac1BlTnc0VnpldVRQT3ZnUWFkdW12RUJ2X1FENXdPbGJjWUcwNzZ4cnhEZFlFN3lNREJQOHlNaENDZnctMG1CWF9NM2ZWNGhzWjdGRnlzOVVyel96cUp4SWV5NHpvdFdaWTdKMzRWa3VPNWswYW9XdkhCeGw4ZUE?oc=5)
 

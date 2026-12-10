@@ -3,9 +3,9 @@ layout: default
 title: "meningitis (infectious meningitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about meningitis (infectious meningitis). 24 articles, 1 related drugs."
+description: "Health news about meningitis (infectious meningitis). 26 articles, 1 related drugs."
 permalink: /news/infectious-meningitis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # meningitis (infectious meningitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about meningitis (infectious meningitis)?">
-<strong>meningitis (infectious meningitis)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
+<strong>meningitis (infectious meningitis)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “meningitis” and list
 </ul>
 </div>
 
-## Related News (24)
+## Related News (26)
+
+### ['Effects of meningitis cost me dream navy career'](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QY2VneUVqdldoTXRPaUUxNjlDV3k5dUxaV2M0bXJVUFBHb0RQY1lGNV9kdzIyaHM2RTVwdjRVTVMyM3QtUUJzQmJaaWdzODV0MTRDa1JaMTNZLVU?oc=5)
+
+2026-12-10
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QY2VneUVqdldoTXRPaUUxNjlDV3k5dUxaV2M0bXJVUFBHb0RQY1lGNV9kdzIyaHM2RTVwdjRVTVMyM3QtUUJzQmJaaWdzODV0MTRDa1JaMTNZLVU?oc=5)
+
+---
+
+### [Mum's MenB vaccine plea after daughter's death](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uczVYS01zMmgzT1JqX2dRbjBOUGM0ZlV1aDVfbkM0d0cweHBKd0NvNldGdUF5eG9zSWtfT3pGcmJvZ1k3M3UtUjhPTEdKdl9GdHd0S1pKRFlPQm8?oc=5)
+
+2026-12-10
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uczVYS01zMmgzT1JqX2dRbjBOUGM0ZlV1aDVfbkM0d0cweHBKd0NvNldGdUF5eG9zSWtfT3pGcmJvZ1k3M3UtUjhPTEdKdl9GdHd0S1pKRFlPQm8?oc=5)
+
+---
 
 ### [Student's jab plea after meningitis left her deaf in one ear](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iMVh4RHZGRWNXblJmclFOREp4MzNWSVZ0Z2tlQm1vMG5oT1pDRm5SaXdYUUZoQVpqamFOVEVuM1Exa1VPVmVUY3dxLXB4cS04TVB4LXlnX2tTMjQ?oc=5)
 

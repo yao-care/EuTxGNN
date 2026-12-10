@@ -3,7 +3,7 @@ layout: default
 title: "AIDS (hiv infectious disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about AIDS (hiv infectious disease). 48 articles, 27 related drugs."
+description: "Health news about AIDS (hiv infectious disease). 49 articles, 27 related drugs."
 permalink: /news/hiv-infectious-disease/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about AIDS (hiv infectious disease)?">
-<strong>AIDS (hiv infectious disease)</strong> currently has <strong>48 news articles</strong> and 27 related drugs.
+<strong>AIDS (hiv infectious disease)</strong> currently has <strong>49 news articles</strong> and 27 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -60,13 +60,21 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (48)
+## Related News (49)
 
 ### [Heparan sulfate both aids and traps Omicron BA.2.86 across cell models](https://news.google.com/rss/articles/CBMimwFBVV95cUxOamtoWVR1RHEwN3RTVEVKSlFpQXBlT1VyRjFlOHhjd0E5N2FXQU8taDJvT1VDLUxkUlFhLXlnNU1KZElHdHBpMGxBeHdIeFl0NHUycTk1UklrUF8zQWtDM2hlZjdyNlFJZjFvNUxlOWw5d3FQQkNJckQ1Yi1JRWQ1QlBqd1FfZTVBVlp5ZmMwajFiVTVYcmJmV1dWMA?oc=5)
 
 2026-12-10
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOamtoWVR1RHEwN3RTVEVKSlFpQXBlT1VyRjFlOHhjd0E5N2FXQU8taDJvT1VDLUxkUlFhLXlnNU1KZElHdHBpMGxBeHdIeFl0NHUycTk1UklrUF8zQWtDM2hlZjdyNlFJZjFvNUxlOWw5d3FQQkNJckQ1Yi1JRWQ1QlBqd1FfZTVBVlp5ZmMwajFiVTVYcmJmV1dWMA?oc=5)
+
+---
+
+### [Welt-Aids-Tag: HIV-Zahlen, Tests in Köln, Forschung - Kölner Stadt](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zbWJpTzJvWnZTZzdWSEJRVkg4TnZhblA4eUgtWDI3T2ZGdW12djhFX2w3S3JRRXRRaUFNc0Z2Nkpzb2ZvZ2hjUTAyOWdjXzhVUzdzeWRoSnRKYjVl?oc=5)
+
+2026-12-09
+
+Source: [Kölner Stadt-Anzeiger](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zbWJpTzJvWnZTZzdWSEJRVkg4TnZhblA4eUgtWDI3T2ZGdW12djhFX2w3S3JRRXRRaUFNc0Z2Nkpzb2ZvZ2hjUTAyOWdjXzhVUzdzeWRoSnRKYjVl?oc=5)
 
 ---
 

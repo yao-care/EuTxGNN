@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "brain haemorrhage (intracerebral hemorrhage) News"
+title: "brain bleed (intracerebral hemorrhage) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about brain haemorrhage (intracerebral hemorrhage). 16 articles, 2 related drugs."
+description: "Health news about brain bleed (intracerebral hemorrhage). 18 articles, 2 related drugs."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
-# brain haemorrhage (intracerebral hemorrhage) News
+# brain bleed (intracerebral hemorrhage) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about brain haemorrhage (intracerebral hemorrhage)?">
-<strong>brain haemorrhage (intracerebral hemorrhage)</strong> currently has <strong>16 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about brain bleed (intracerebral hemorrhage)?">
+<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>18 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “brain haemorrhage” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “brain bleed” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “brain haemorrhage” a
 </ul>
 </div>
 
-## Related News (16)
+## Related News (18)
+
+### [England fan 63 in coma with brain bleed after fall abroad](https://news.google.com/rss/articles/CBMiggFBVV95cUxNOTM1N0xRS0k4eEc5eUl5NDM4OWlhc3htbG9XY1k1R1RKMUV4ZUNfTE1hZEtRamVoQllkcVJYc1U4cFZvdE9uOFVJdU1EZTk1VVptek9QLVUyOWNNeDN5ZGJpVmg1WVlXbzdPWFJRanFXNUJvZlpkZTNmMkhvbjY4UFl3?oc=5)
+
+2026-12-10
+
+Source: [NeedToKnow.co.uk](https://news.google.com/rss/articles/CBMiggFBVV95cUxNOTM1N0xRS0k4eEc5eUl5NDM4OWlhc3htbG9XY1k1R1RKMUV4ZUNfTE1hZEtRamVoQllkcVJYc1U4cFZvdE9uOFVJdU1EZTk1VVptek9QLVUyOWNNeDN5ZGJpVmg1WVlXbzdPWFJRanFXNUJvZlpkZTNmMkhvbjY4UFl3?oc=5)
+
+---
+
+### [Swara Bhasker’s father-in-law Zirar Ahmad dies in Bareilly, a year after suffering brain haemorrhage - The Statesman](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdktHMXVtMnI5Y2FERDJuYXppS2lyYkszYUJldGVBWHk4U1pOSW9vZGUzcXV1VjNZa01TOEtFeXNSZ3UtZFctb3F4aEVoamM2R0lBdFVab0x5dFlzZXNLakh3QU54UUNUa2NuT3R4Z1RQSWFFWlVXRm5qYXE2aEYtb0xKbnpuYTkxaUg4RlBTNlQtRjJnOFAxbjBxdlNIOENkdTdSb0JoRlFzQ1RxaW1LNmY1WmJWYUtvR3R3dFVMWnExUnVuWG1sdlo4OHRhc09jOGZ1dmFFX2MyX1pRYklnZF85LWoxdXRhaWt3dGE0RlFQaDJXNFdOQ1d30gH_AUFVX3lxTFBkVGRjY05vbExOOHF0aU53c0hUbGZiUktnQlpqV1FRZ1FmWHlWSUVSZ0pBTXZacngyUkxycVJkRmtHRHl0WHVZM0FjejQ2VFBhMG11NW42THlnRkg1YnBCMVFMUG5aYUg4UlJXUm1ZeE9VcGFXMGdwR3c0RzZ0Yjg1SXBFNml4eExTYXFxRHlxbFZqYlhHZUptZFpSeVVwSm42RVlYUGRlNmo3OVVrRlh2eWFqZEg2QXBhU0dueGNhVGotNlYyeWlQeGhjX1BRRElWZnd1QlBXbHRiMlkzQ0FIdkxmc1ZiYkdrZl9lcjd5ei1SQ1JNZ1FQeEV3VVRHNA?oc=5)
+
+2026-12-10
+
+Source: [The Statesman](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdktHMXVtMnI5Y2FERDJuYXppS2lyYkszYUJldGVBWHk4U1pOSW9vZGUzcXV1VjNZa01TOEtFeXNSZ3UtZFctb3F4aEVoamM2R0lBdFVab0x5dFlzZXNLakh3QU54UUNUa2NuT3R4Z1RQSWFFWlVXRm5qYXE2aEYtb0xKbnpuYTkxaUg4RlBTNlQtRjJnOFAxbjBxdlNIOENkdTdSb0JoRlFzQ1RxaW1LNmY1WmJWYUtvR3R3dFVMWnExUnVuWG1sdlo4OHRhc09jOGZ1dmFFX2MyX1pRYklnZF85LWoxdXRhaWt3dGE0RlFQaDJXNFdOQ1d30gH_AUFVX3lxTFBkVGRjY05vbExOOHF0aU53c0hUbGZiUktnQlpqV1FRZ1FmWHlWSUVSZ0pBTXZacngyUkxycVJkRmtHRHl0WHVZM0FjejQ2VFBhMG11NW42THlnRkg1YnBCMVFMUG5aYUg4UlJXUm1ZeE9VcGFXMGdwR3c0RzZ0Yjg1SXBFNml4eExTYXFxRHlxbFZqYlhHZUptZFpSeVVwSm42RVlYUGRlNmo3OVVrRlh2eWFqZEg2QXBhU0dueGNhVGotNlYyeWlQeGhjX1BRRElWZnd1QlBXbHRiMlkzQ0FIdkxmc1ZiYkdrZl9lcjd5ei1SQ1JNZ1FQeEV3VVRHNA?oc=5)
+
+---
 
 ### [Kate Chopin Cause of Death: The Brain Haemorrhage That Took the Author of The Awakening at 54](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ2RORG5jelRHTDhLb21CVU5pYXp0OFZLX0R3anlCRG8tMExTS2RScFRZR2FUUG42aWVNSnFEOHhTZzgwbURzM3hUVHNMbmM1X1cyQTJfX041WlpfLU9rRjRkakJRSkI3YUpFbUpUQUtEb2FoeTFPemJ2RWFkTUw2czdpaDFhd013NFFXMTNLOElYcXA4TjhuMkdtUTFLbW5NSTdWUU1Zc3ZvTTVKQnhXb0xTRnhFY1dndVE?oc=5)
 

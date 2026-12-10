@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Pravastatin?">
-<strong>Pravastatin</strong> currently has <strong>48 news articles</strong>, with 6 predicted indications.
+<strong>Pravastatin</strong> currently has <strong>50 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Pravastatin with the latest 
 <p><a href="{{ '/drugs/pravastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (50)
 
 ### [Heparan sulfate both aids and traps Omicron BA.2.86 across cell models](https://news.google.com/rss/articles/CBMimwFBVV95cUxOamtoWVR1RHEwN3RTVEVKSlFpQXBlT1VyRjFlOHhjd0E5N2FXQU8taDJvT1VDLUxkUlFhLXlnNU1KZElHdHBpMGxBeHdIeFl0NHUycTk1UklrUF8zQWtDM2hlZjdyNlFJZjFvNUxlOWw5d3FQQkNJckQ1Yi1JRWQ1QlBqd1FfZTVBVlp5ZmMwajFiVTVYcmJmV1dWMA?oc=5)
 
@@ -47,6 +47,26 @@ This page combines the AI-predicted indications for Pravastatin with the latest 
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L4)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOamtoWVR1RHEwN3RTVEVKSlFpQXBlT1VyRjFlOHhjd0E5N2FXQU8taDJvT1VDLUxkUlFhLXlnNU1KZElHdHBpMGxBeHdIeFl0NHUycTk1UklrUF8zQWtDM2hlZjdyNlFJZjFvNUxlOWw5d3FQQkNJckQ1Yi1JRWQ1QlBqd1FfZTVBVlp5ZmMwajFiVTVYcmJmV1dWMA?oc=5)
+
+---
+
+### [Taking statins in your fifties has lifelong heart benefits - The Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPamRjbFg3TVViXzJOTnJaRHVIeFBjTllFRkUyWjdFZEM3bDBWU2NOTi1YOTJBY2ZPc2V5N1V3WnZYSWl1TC1qenBHT0RBbnNFMi1ScUFlMEdob0JpaExubjhOSG9IeE8yX3NuVG5ibDRkZGlrVjljZTVFYzh2TjFyY3NlUVJjYzdwUUlmQnFRQ2F1cE1IREV1V1poUjFHZw?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Pravastatin</span>
+
+<span class="news-basis">Link: “pravastatin” → the news mentions this drug</span>
+
+Source: [The Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPamRjbFg3TVViXzJOTnJaRHVIeFBjTllFRkUyWjdFZEM3bDBWU2NOTi1YOTJBY2ZPc2V5N1V3WnZYSWl1TC1qenBHT0RBbnNFMi1ScUFlMEdob0JpaExubjhOSG9IeE8yX3NuVG5ibDRkZGlrVjljZTVFYzh2TjFyY3NlUVJjYzdwUUlmQnFRQ2F1cE1IREV1V1poUjFHZw?oc=5)
+
+---
+
+### [Welt-Aids-Tag: HIV-Zahlen, Tests in Köln, Forschung - Kölner Stadt](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zbWJpTzJvWnZTZzdWSEJRVkg4TnZhblA4eUgtWDI3T2ZGdW12djhFX2w3S3JRRXRRaUFNc0Z2Nkpzb2ZvZ2hjUTAyOWdjXzhVUzdzeWRoSnRKYjVl?oc=5)
+
+2026-12-09 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L4)</span>
+
+Source: [Kölner Stadt-Anzeiger](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zbWJpTzJvWnZTZzdWSEJRVkg4TnZhblA4eUgtWDI3T2ZGdW12djhFX2w3S3JRRXRRaUFNc0Z2Nkpzb2ZvZ2hjUTAyOWdjXzhVUzdzeWRoSnRKYjVl?oc=5)
 
 ---
 

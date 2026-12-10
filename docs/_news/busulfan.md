@@ -54,6 +54,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOa
 
 ---
 
+### [Welt-Aids-Tag: HIV-Zahlen, Tests in Köln, Forschung - Kölner Stadt](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zbWJpTzJvWnZTZzdWSEJRVkg4TnZhblA4eUgtWDI3T2ZGdW12djhFX2w3S3JRRXRRaUFNc0Z2Nkpzb2ZvZ2hjUTAyOWdjXzhVUzdzeWRoSnRKYjVl?oc=5)
+
+2026-12-09 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Kölner Stadt-Anzeiger](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zbWJpTzJvWnZTZzdWSEJRVkg4TnZhblA4eUgtWDI3T2ZGdW12djhFX2w3S3JRRXRRaUFNc0Z2Nkpzb2ZvZ2hjUTAyOWdjXzhVUzdzeWRoSnRKYjVl?oc=5)
+
+---
+
 ### [«La vita con l'Hiv, fate il test: credevo non capitasse a me» - Alto Adige](https://news.google.com/rss/articles/CBMinwFBVV95cUxNUEg0SmR0dmE5b3ZaLXBZRDRLamZ2RnI3bFRWWFlFeWFVMXBvMkd0SmlFa1hvYm5DcHgtUTV0blM2U0pqTkhmaWdDNFRaQ3N2d2FRVzFsLVhIMUNmRXpYM2k1MEQyOTV0bTJOd3FodE5CQW9YSXdhaU5vOURzbThlejllUG9xMm0tVFphOV9ON28xZUR5UTl1Uk9OVlp5WDA?oc=5)
 
 2026-12-09 <span class="news-indication-tag">AIDS</span>
@@ -531,16 +541,6 @@ Source: [ka-news](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNDdLRTFfQ
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [ver.di - Vereinte Dienstleistungsgewerkschaft](https://news.google.com/rss/articles/CBMic0FVX3lxTE5kYkxrSDBYMENqYlNkbE9wa2wyLUU5ZG16V3RwYjFCbjNFVUFSNzI0Q1kwRXhCUlhFT20yYVdNVDByNE1iWGpIamdpUnNUd1N5eFZ5UW51SXdNek9INTlyQ0k2Uk8yS2o2WURSalU2RXduZG8?oc=5)
-
----
-
-### [Myelodysplastic Syndrome: Marty's Story - BMT InfoNet](https://news.google.com/rss/articles/CBMidEFVX3lxTE5waWl4NUN0NXYxekxIYzZxZnJ1ZUtfOTV2emZRTFpQejZ1U2dKR2JDNWVYTWFhdm94dG9zZnJ3aGl0UEx3MDBtdzg2S045Zm1WdUtoWEwyU2dpREZmeTBZN3ZJWjRmeVctR29GaGd0S25RZzV0?oc=5)
-
-2026-11-28 <span class="news-indication-tag">myelodysplastic syndrome</span>
-
-<span class="news-basis">Link: “myelodysplastic syndrome” → predicted indication “myelodysplastic syndrome” (L1)</span>
-
-Source: [BMT InfoNet](https://news.google.com/rss/articles/CBMidEFVX3lxTE5waWl4NUN0NXYxekxIYzZxZnJ1ZUtfOTV2emZRTFpQejZ1U2dKR2JDNWVYTWFhdm94dG9zZnJ3aGl0UEx3MDBtdzg2S045Zm1WdUtoWEwyU2dpREZmeTBZN3ZJWjRmeVctR29GaGd0S25RZzV0?oc=5)
 
 ---
 

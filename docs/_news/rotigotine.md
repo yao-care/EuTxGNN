@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Rotigotine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Rotigotine?">
-<strong>Rotigotine</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
+<strong>Rotigotine</strong> currently has <strong>35 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (35)
 
 ### [Wearable devices may help reveal how ADHD symptoms manifest in multiple daily life contexts - Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLVVfOG1URGdiVnUxSFpRc3RYTnA2ajE0TVFNQWVKX05pT3ZYVVpyWjZVa1ZpbFJHWVdjNm9KZzFUbThzZWZVVWx1bkxlcjhHVHdveHNPd2lybEIwWHdZS1ZIb2k4cExoR1VWeTJSVVBPQVoyX0JSYmVCcFN3c0p4bUUtSmJXeWw5?oc=5)
 
@@ -391,16 +391,6 @@ Source: [Univadis](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMG80cVpa
 <span class="news-basis">Link: “enfermedad de Parkinson” → original (approved) indication</span>
 
 Source: [Univadis](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS01Ibm02QVh1SVAtSGNYejNXRDN6TTNFc214bHNEa0lDbXBsQkJYeVRReXdUTGxNMEdUX2RfY29qVFlIY1pncEhTdkVSa1UxQVZIdkV5RnRteVNpUlRMYnlvZk5DMnE0TzlYUFZ2WFFiUFJBMXNxS2pTLTh3WXh5LU55ZFlfWURFR2xZWHJBTm1vT2FwREozQWRxTTExVHJ5YWtKWUZrSFBzcTFSR09nclF5RkNtYml0R1RUX0pDcUxvOUE1Rm9uWjhlS2ZLNDVZQzR1YmZla2FsMXgtaEZEYXJSSQ?oc=5)
-
----
-
-### [Regular coffee consumption alters gut bacteria and digestive physiology](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX1FhdkhsTjR3YVhyR29VSU9GU1M1NlI1MmsyS2hSNDlmU3V1ZEdwN3Fpc2Z4VVF1U2RxWFExREcyeDFuQkFMODU3enNuZVBXb2hiUXBlNGNES19PaVpieFdoOFlLYWpfaVRlWTZtZVhFNDY4dUZJaHUtemZiSTdlcUEyM0NvNHZpcEdQYkpXd0JOOWl5bzZjbVhfWTVXLWhrNmRlNll4T1M4eDcwcjB4NFdSeUVVY3lBT0w4?oc=5)
-
-2026-11-10 <span class="news-indication-tag">Parkinson's</span>
-
-<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX1FhdkhsTjR3YVhyR29VSU9GU1M1NlI1MmsyS2hSNDlmU3V1ZEdwN3Fpc2Z4VVF1U2RxWFExREcyeDFuQkFMODU3enNuZVBXb2hiUXBlNGNES19PaVpieFdoOFlLYWpfaVRlWTZtZVhFNDY4dUZJaHUtemZiSTdlcUEyM0NvNHZpcEdQYkpXd0JOOWl5bzZjbVhfWTVXLWhrNmRlNll4T1M4eDcwcjB4NFdSeUVVY3lBT0w4?oc=5)
 
 ---
 

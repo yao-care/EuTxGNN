@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Roxadustat. 4 predicted indications."
 permalink: /news/roxadustat/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Roxadustat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Roxadustat?">
-<strong>Roxadustat</strong> currently has <strong>11 news articles</strong>, with 4 predicted indications.
+<strong>Roxadustat</strong> currently has <strong>12 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Roxadustat with the latest h
 <p><a href="{{ '/drugs/roxadustat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [The Market for Recurrent Head and Neck Squamous Cell Carcinoma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdklsM2NhVHliX0ZvMV9MRFBleDJ3ZGtFMDI2clFKblZaVFIwZEJyTUI1SHNjLXc4M1V2ampuT08tVnZnazJWQW9HaFluSVJDT0RqUlA4Rm9GSmwtRDZiWnA2YnItZkVjZG5SQVV5Mk5CNzlidnN2azhUd0hGSmZrV2hCbmctREczSXlGakdhU1VxWVpDeDJUVEY4UnJUNDQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">squamous cell carcinoma</span>
+
+<span class="news-basis">Link: “squamous cell carcinoma” → predicted indication “squamous cell carcinoma” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdklsM2NhVHliX0ZvMV9MRFBleDJ3ZGtFMDI2clFKblZaVFIwZEJyTUI1SHNjLXc4M1V2ampuT08tVnZnazJWQW9HaFluSVJDT0RqUlA4Rm9GSmwtRDZiWnA2YnItZkVjZG5SQVV5Mk5CNzlidnN2azhUd0hGSmZrV2hCbmctREczSXlGakdhU1VxWVpDeDJUVEY4UnJUNDQ?oc=5)
+
+---
 
 ### [From sample selection to personalised medicine: clinical biospecimens in head and neck squamous cell carcinoma - Via Medica Journals](https://news.google.com/rss/articles/CBMiZEFVX3lxTE16T2UtemdDOWJSWUtYYjNsNWZqYmNEcGQ1dW0zbjBUdjdGQmhHdzZfMU5acW4xNHhSX1FRTU5CYy1UUXF3YVVxVFAzWVdHTXBFbUg4dFdvV3JGWmZnM3Z1cFVsZC0?oc=5)
 

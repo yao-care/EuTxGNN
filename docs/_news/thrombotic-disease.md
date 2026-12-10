@@ -3,9 +3,9 @@ layout: default
 title: "blood clots (thrombotic disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about blood clots (thrombotic disease). 10 articles, 2 related drugs."
+description: "Health news about blood clots (thrombotic disease). 17 articles, 2 related drugs."
 permalink: /news/thrombotic-disease/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # blood clots (thrombotic disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about blood clots (thrombotic disease)?">
-<strong>blood clots (thrombotic disease)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
+<strong>blood clots (thrombotic disease)</strong> currently has <strong>17 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,63 @@ This page brings together the latest health news about “blood clots” and lis
 </ul>
 </div>
 
-## Related News (10)
+## Related News (17)
+
+### [Study looks at coffee and blood clots](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdnczMHNBY2FYQWJsa0hwbXFGZmdFdmc5MnhlcVNOUkRDRWRmNU9jc1NrRGJ6WWI1ekRJY291cUFrY2pSZXViVTlGcm9wLTVoVURtSzB4dWF6dUcyMDZuaXlyUkZkeEhkM1gwd2J5ZkNqVHlObjIwWVlzdndNZVhCeWJwbGdGMkhKWmRWdDVRTUFmUVlrNmNXSE1iT2dWdklOSkJ3VGpKZ3bSAagBQVVfeXFMTXZ3MzBzQWNhWEFibGtIcG1xRmZnRXZnOTJ4ZXFTTlJEQ0VkZjVPY3NTa0RielliNXpESWNvdXFBa2NqUmV1YlU5RnJvcC01aFVEbUsweHVhenVHMjA2bml5clJGZHhIZDNYMHdieWZDalR5Tm4yMFlZc3Z3TWVYQnlicGxnRjJISlpkVnQ1UU1BZlFZazZjV0hNYk9nVnZJTkpCd1RqSmd2?oc=5)
+
+2026-12-10
+
+Source: [WDBO](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdnczMHNBY2FYQWJsa0hwbXFGZmdFdmc5MnhlcVNOUkRDRWRmNU9jc1NrRGJ6WWI1ekRJY291cUFrY2pSZXViVTlGcm9wLTVoVURtSzB4dWF6dUcyMDZuaXlyUkZkeEhkM1gwd2J5ZkNqVHlObjIwWVlzdndNZVhCeWJwbGdGMkhKWmRWdDVRTUFmUVlrNmNXSE1iT2dWdklOSkJ3VGpKZ3bSAagBQVVfeXFMTXZ3MzBzQWNhWEFibGtIcG1xRmZnRXZnOTJ4ZXFTTlJEQ0VkZjVPY3NTa0RielliNXpESWNvdXFBa2NqUmV1YlU5RnJvcC01aFVEbUsweHVhenVHMjA2bml5clJGZHhIZDNYMHdieWZDalR5Tm4yMFlZc3Z3TWVYQnlicGxnRjJISlpkVnQ1UU1BZlFZazZjV0hNYk9nVnZJTkpCd1RqSmd2?oc=5)
+
+---
+
+### [Preventing blood clots amid holiday travel](https://news.google.com/rss/articles/CBMigwFBVV95cUxNQjh4U1pQSFBRQTh4TEVoZWdHd1pfbEFVOEtIUWM3dXdQa3hGTkRUdmdCaXNNVVNBbW1RY3FHOVpLcVpocGh5WUFfenQ5WDhUcVg3bmI0ZU1qZGQ2Z0J5UVNuVDhOWXhwRmpzMTQycUJRWmdHU0o3NF9NbXg2cjdTUEJsb9IBiAFBVV95cUxOQXliajJWYjlfNWE1aEhXS0pVLVlUYmdOTzFXVVdySndidW1DMWJwUTBva25zMnB0NG5hNGJ0bVB1WlFNc3I3bnNkZmtyS29UNUpyLXh1RWwyNDg4ZWEwaFNSaXR6dy1UNXBSTE91TGE4TEdMSmhZTHZmVUJzN2VYTkxFQjJLeVFX?oc=5)
+
+2026-12-10
+
+Source: [PIX11](https://news.google.com/rss/articles/CBMigwFBVV95cUxNQjh4U1pQSFBRQTh4TEVoZWdHd1pfbEFVOEtIUWM3dXdQa3hGTkRUdmdCaXNNVVNBbW1RY3FHOVpLcVpocGh5WUFfenQ5WDhUcVg3bmI0ZU1qZGQ2Z0J5UVNuVDhOWXhwRmpzMTQycUJRWmdHU0o3NF9NbXg2cjdTUEJsb9IBiAFBVV95cUxOQXliajJWYjlfNWE1aEhXS0pVLVlUYmdOTzFXVVdySndidW1DMWJwUTBva25zMnB0NG5hNGJ0bVB1WlFNc3I3bnNkZmtyS29UNUpyLXh1RWwyNDg4ZWEwaFNSaXR6dy1UNXBSTE91TGE4TEdMSmhZTHZmVUJzN2VYTkxFQjJLeVFX?oc=5)
+
+---
+
+### [Jalen Hurts Could File Lawsuit Over Blood Clots After Linking Up With Legal Firm That Landed Former Eagles Player A Massive Settlement - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMimgJBVV95cUxOeUNza3QzYUZnT1lfYzAyWC16U1hqeEp6NFN3LWR3X1Y5LXpOYnpERnY0bjNJUnkxQTZwdFdoNVpMUXRDeWZnTTVXYjhtNlB5THQweWZhbUQxTXNmNzFtRE92QllUWDFTNEtaMWdfMVJiZFBlbENRYmFHNTRmeV9YRlA5RVRkWlhYMURINmlWV3V4VktiMXVPeWNZc0Q5akNkTzJlUnJRQkFoSFk3SjNsTnFsZTcwcGZ4VjZZZVJjZ2htTWV6Tm9jejhDTnc3a3BsbEN6WXRJZXBHeUtlYlE5c0pqVlFDR3huS2JqOHFab3pDT3QydWExNFIwM3ZWSWFPVElRR2RHNzh1Z3pSLWEwRXU2bUktcUcxVHc?oc=5)
+
+2026-12-10
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMimgJBVV95cUxOeUNza3QzYUZnT1lfYzAyWC16U1hqeEp6NFN3LWR3X1Y5LXpOYnpERnY0bjNJUnkxQTZwdFdoNVpMUXRDeWZnTTVXYjhtNlB5THQweWZhbUQxTXNmNzFtRE92QllUWDFTNEtaMWdfMVJiZFBlbENRYmFHNTRmeV9YRlA5RVRkWlhYMURINmlWV3V4VktiMXVPeWNZc0Q5akNkTzJlUnJRQkFoSFk3SjNsTnFsZTcwcGZ4VjZZZVJjZ2htTWV6Tm9jejhDTnc3a3BsbEN6WXRJZXBHeUtlYlE5c0pqVlFDR3huS2JqOHFab3pDT3QydWExNFIwM3ZWSWFPVElRR2RHNzh1Z3pSLWEwRXU2bUktcUcxVHc?oc=5)
+
+---
+
+### [Deaths involving diabetes and blood clots in the lungs have nearly tripled in 25 years in the US](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5)
+
+2026-12-10
+
+Source: [Diabetes.co.uk](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5)
+
+---
+
+### [Jalen Hurts weighs legal options after blood clots](https://news.google.com/rss/articles/CBMikAFBVV95cUxObWV1ODUxYXE2T2pWNjdPOEltdUxBVXZNaTV6bkc0UDZHbG5lUDJJOFRRbW9EUUlXWkRZNWVsV3hvcE1TTTI4TXBxXzBVSTBMWE5mSWs0SENJWFZ4VHViWFgzMTNHMmJFQjFhUDVRblhpS2ZZUzNqWV9LNjZZN1AyN2tJYXJNVmtKT0F4YVU5bVU?oc=5)
+
+2026-12-09
+
+Source: [https://latination.com/](https://news.google.com/rss/articles/CBMikAFBVV95cUxObWV1ODUxYXE2T2pWNjdPOEltdUxBVXZNaTV6bkc0UDZHbG5lUDJJOFRRbW9EUUlXWkRZNWVsV3hvcE1TTTI4TXBxXzBVSTBMWE5mSWs0SENJWFZ4VHViWFgzMTNHMmJFQjFhUDVRblhpS2ZZUzNqWV9LNjZZN1AyN2tJYXJNVmtKT0F4YVU5bVU?oc=5)
+
+---
+
+### [Jalen Hurts seeks legal advice after blood clots end season - Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoOXp3ZktUVlMtWGRiRUZtVzRVTlVyenRZOVEwTUhEQ0txYXZJV2dWbExtSHdseVF4cWZYYklzWjZNZ1dxWVhFV1N3LS1TMmNSdmpmMzdn?oc=5)
+
+2026-12-09
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoOXp3ZktUVlMtWGRiRUZtVzRVTlVyenRZOVEwTUhEQ0txYXZJV2dWbExtSHdseVF4cWZYYklzWjZNZ1dxWVhFV1N3LS1TMmNSdmpmMzdn?oc=5)
+
+---
+
+### [Jalen Hurts making positive progress in recovery from blood clots - NBC Sports](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUm1GNlRXUDVHT0RITjlZV3NNSUd1Q1I5NWVnbWVXQV92dXZ1LUhRdVk4SU1QTHJWcVBYOWRLVDVRY0xoWG9rckMzZVZ6d3U3SGZFWklTUzZwN0ltQUhoeVlEanltZV9SanFlRmJ3cUI0bFZCX0tUX25GNGg4RjYydk5uLVQ2d1d4RGNYUk5UN1ZFX3NWVU9CUHdVVXQ2dkFEQ3lwYkRWLTNtel8yc25WelAzNHZ3VWFf?oc=5)
+
+2026-12-09
+
+Source: [NBC Sports](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUm1GNlRXUDVHT0RITjlZV3NNSUd1Q1I5NWVnbWVXQV92dXZ1LUhRdVk4SU1QTHJWcVBYOWRLVDVRY0xoWG9rckMzZVZ6d3U3SGZFWklTUzZwN0ltQUhoeVlEanltZV9SanFlRmJ3cUI0bFZCX0tUX25GNGg4RjYydk5uLVQ2d1d4RGNYUk5UN1ZFX3NWVU9CUHdVVXQ2dkFEQ3lwYkRWLTNtel8yc25WelAzNHZ3VWFf?oc=5) · [BVM Sports](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX3UwWG1lcGZOd0lsRVloeWozSW8ySDJWYlZ3ODRZXzViTzlyTFdReUpJQkJCR3hsZW9oa1FvUTBlakpiLWVoRmw5eG9RZ0JXWk0wcGlyTlV6UVZYR2I3NVJ6NmZocHNBYWZtOXZvXzRQOWNRbENyYUNCNVNKbThULUhyTVJEWmJ5VFBpclEzYzZrNFJ2N01EbUItNGItSGxzRldOS1ZQeC04MmZpRGNGS0ZNZjltelk4?oc=5)
+
+---
 
 ### [If you travel this holiday season, doctors say to beware of blood clots](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS2RaU0ViejVfcFhYRFBHXzZGaG85dVhYbUZFYWFjdkhlQXJQQ2ZyRHI5NjhnaGtFX2h0Q1k5RVVUNl94ekppUEs1NmRzZkt4THNkZFhNbDBWZTBzeXVpWGNhbmVWMHphcGo1RGdlc3otZnoxdF9EalFoNEFVQkY0SS1PSjRvV3YzSXRpb2ljeV9xTTcxZGZJYV9uYTVCOVhzY1BfVzhEeGdPb0hNX3kxMFN3MUxkQkp2MnJ4LU1YYWw?oc=5)
 

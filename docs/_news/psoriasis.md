@@ -3,9 +3,9 @@ layout: default
 title: "psoriasis News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about psoriasis. 9 articles, 5 related drugs."
+description: "Health news about psoriasis. 10 articles, 5 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # psoriasis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about psoriasis?">
-<strong>psoriasis</strong> currently has <strong>9 news articles</strong> and 5 related drugs.
+<strong>psoriasis</strong> currently has <strong>10 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ This page brings together the latest health news about “psoriasis” and lists
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Single-cell and spatial transcriptomic atlas of skin pathological niches](https://news.google.com/rss/articles/CBMiX0FVX3lxTE45eGU5NzFRZjZQcHktYVpVOGszcGU3eUFOSmxWLXVTNGp0dlotZ1NyM0RaRGliczBhd2lMUWVlUmI2RFZ6TjI1aFU3QlR5X0dwRkI1TXAyeXNQT3FkZHFN?oc=5)
+
+2026-12-10
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE45eGU5NzFRZjZQcHktYVpVOGszcGU3eUFOSmxWLXVTNGp0dlotZ1NyM0RaRGliczBhd2lMUWVlUmI2RFZ6TjI1aFU3QlR5X0dwRkI1TXAyeXNQT3FkZHFN?oc=5)
+
+---
 
 ### [Clinical Trial Waste in Dermatology: A Cross-Sectional Analysis of Non-completion of Clinical Trials in Atopic Dermatitis, Urticaria, and Psoriasis](https://news.google.com/rss/articles/CBMikAJBVV95cUxPOUlpLU4xMUJlN1REWW5vbWVRXzhvM2tmdWg4aGZLTVZ4eDl5R3ZfbExaZmVKVWJkNmVOV0pRYWg1cUt6bDFnYVBiNFJXTVpHZE9FVVJEcmdRZDBSNGwzd1Y2d3MzVnZaazhmOWJZZVZJajRVcEU1Wi00bnVheDVqNVdHOXg0VmRHS1ZLZFVVcFZGMWVOV1ZnLXVvQUxNam9WQl82S1BRa0hkYnM0VWJPVU56OEo3LXdpM3Fkd3RpVGxZcWt0YlBuUmxHaHNjYUh6VTVCeHdiM2dJN0Z3ZjJ6VE9sZm9TeEozYzdSbkI3cG5kUEt1OE5vUk5RZVR6dkRidlN2OURnemFwekhfeVBVeg?oc=5)
 

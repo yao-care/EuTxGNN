@@ -54,6 +54,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOa
 
 ---
 
+### [Welt-Aids-Tag: HIV-Zahlen, Tests in Köln, Forschung - Kölner Stadt](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zbWJpTzJvWnZTZzdWSEJRVkg4TnZhblA4eUgtWDI3T2ZGdW12djhFX2w3S3JRRXRRaUFNc0Z2Nkpzb2ZvZ2hjUTAyOWdjXzhVUzdzeWRoSnRKYjVl?oc=5)
+
+2026-12-09 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Kölner Stadt-Anzeiger](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zbWJpTzJvWnZTZzdWSEJRVkg4TnZhblA4eUgtWDI3T2ZGdW12djhFX2w3S3JRRXRRaUFNc0Z2Nkpzb2ZvZ2hjUTAyOWdjXzhVUzdzeWRoSnRKYjVl?oc=5)
+
+---
+
 ### [«La vita con l'Hiv, fate il test: credevo non capitasse a me» - Alto Adige](https://news.google.com/rss/articles/CBMinwFBVV95cUxNUEg0SmR0dmE5b3ZaLXBZRDRLamZ2RnI3bFRWWFlFeWFVMXBvMkd0SmlFa1hvYm5DcHgtUTV0blM2U0pqTkhmaWdDNFRaQ3N2d2FRVzFsLVhIMUNmRXpYM2k1MEQyOTV0bTJOd3FodE5CQW9YSXdhaU5vOURzbThlejllUG9xMm0tVFphOV9ON28xZUR5UTl1Uk9OVlp5WDA?oc=5)
 
 2026-12-09 <span class="news-indication-tag">AIDS</span>
@@ -531,16 +541,6 @@ Source: [Hep Treatment News](https://news.google.com/rss/articles/CBMilwFBVV95cU
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE93MDY5Q2h5dUxxYU1ST3A5TEt6emF5YmpyX3JtREtxRXBjUVYxbzdfbUF1OVJmbGZyLWlBR25td1l3ZnU3UnlNanRVZw?oc=5)
-
----
-
-### [Welt-Aids-Tag - Umfrage: Zwei Drittel der Erwachsenen in Deutschland haben noch nie HIV-Test gemacht](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcnJ5UEV0Ym5kS01pc2YyZW80OWQyUUluc3NTdEUyVjJ6UFF1T3dHVTViQzZMQ3JJVGJfTFRJUXJZM0N2ZUVCVVlQRDBHTmF3bFFhbl9pYlU3cklLVmdXTkVlMG9xanpHNldvR1VHaTZVWlJlTHg0LWFXV3l0dGhRTUR6TC1XdWF5M2dCYW5faFJUNE1ueEI0OWlrNlpkd0I1eVNLakZ3QVJmWElDZDg1MFNLRUlLZGdaTTZwZWtGRzk?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Deutschlandfunk](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcnJ5UEV0Ym5kS01pc2YyZW80OWQyUUluc3NTdEUyVjJ6UFF1T3dHVTViQzZMQ3JJVGJfTFRJUXJZM0N2ZUVCVVlQRDBHTmF3bFFhbl9pYlU3cklLVmdXTkVlMG9xanpHNldvR1VHaTZVWlJlTHg0LWFXV3l0dGhRTUR6TC1XdWF5M2dCYW5faFJUNE1ueEI0OWlrNlpkd0I1eVNLakZ3QVJmWElDZDg1MFNLRUlLZGdaTTZwZWtGRzk?oc=5)
 
 ---
 

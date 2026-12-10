@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Formoterol. 2 predicted indications."
 permalink: /news/formoterol/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Formoterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Formoterol?">
-<strong>Formoterol</strong> currently has <strong>8 news articles</strong>, with 2 predicted indications.
+<strong>Formoterol</strong> currently has <strong>7 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Formoterol with the latest h
 <p><a href="{{ '/drugs/formoterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [Asthma: Adipositas erhöht Krankheitslast ohne vermehrte Typ-2-Inflammation](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNFpKVE9FbTRuampGeFNIdFRXMHBZWDljWmk0aGM5WWlGZHEwRHVoV2dSaVVuNE5QN3ViSFNXS1FIZ3dkcE52ZlhCLS0yNVBOanA2YU9wdVF1YU5XSV9fTlcwLUNtSUZ4SUFmZ2owSTBsdWticmxMS1U4dnZCXzlPbkZHYm9taVJVQVRQRkxFcFlxREdTaDBNNjdja3E3Q3ZnLWlIS3pMbjdnd1d1SERsaS0wTEJkX1VhV01Pd3hTU1hsb0VJb0ZXTndYT1BrTHh1SjBmUFItcFkyQQ?oc=5)
 
@@ -103,16 +103,6 @@ Source: [20 Minutes](https://news.google.com/rss/articles/CBMiogFBVV95cUxOaVQ3bn
 <span class="news-basis">Link: “asthme” → original (approved) indication</span>
 
 Source: [Orange Actualités](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZFR1UDJ6NTR6eTU3X2hGQTN4cUxrZ2ZFeFJtZmpreXhwdFdqRURGb1lZTXg3TkJETlBvOWJoUDJndnFSc3dFTmZTaFdvX3FCcV9ZRHh3cTBNcmo0aWRicW5NclFoUVVlS0pFSnZuWTFhaUZEX2NnT3RZQU81R3YwcG4tcVRGLTVBeXZRMVdCaGNiaDJQSVhncC1zOG1RQm5SMzQzdFhEa0JwRGVkWkR3VFZka3oxMUw4UWwtMFB2RDlUSTZZZWdpR0MzRnZZcEl4SndVdGYzS0w1WXNTSklUZ2lsZTJuaVFPV3FUTkxSTGZpVC1mSkNWZEp5Y193Zw?oc=5)
-
----
-
-### [Mum, 40, woke up having a stroke after GP told her to ‘call back in the morning’ for asthma-like symptoms - The Sun](https://news.google.com/rss/articles/CBMilAFBVV95cUxPVXhQVUM3Yk9HREhnN2hEZ1JBS3hlbkN5TXluMDUwOUZEUWVWNEY4SGpuakw4c29FNldzbWlXTmt0OVBBZ2U5ZlkwTWl5U0dMMmNBbk9iUl8ybi1SU0RXRXdPX1hiSFNIcTRyVHh2LXVYM0l3US1oalJtaV9ILWZMblRNa1U1UndjcG0wekpSNmdzOXZn?oc=5)
-
-2026-11-10 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “asthma” → original (approved) indication</span>
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMilAFBVV95cUxPVXhQVUM3Yk9HREhnN2hEZ1JBS3hlbkN5TXluMDUwOUZEUWVWNEY4SGpuakw4c29FNldzbWlXTmt0OVBBZ2U5ZlkwTWl5U0dMMmNBbk9iUl8ybi1SU0RXRXdPX1hiSFNIcTRyVHh2LXVYM0l3US1oalJtaV9ILWZMblRNa1U1UndjcG0wekpSNmdzOXZn?oc=5)
 
 ---
 

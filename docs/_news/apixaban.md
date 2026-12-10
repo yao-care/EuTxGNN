@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Apixaban. 1 predicted indications."
 permalink: /news/apixaban/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Apixaban News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Apixaban?">
-<strong>Apixaban</strong> currently has <strong>11 news articles</strong>, with 1 predicted indications.
+<strong>Apixaban</strong> currently has <strong>12 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Apixaban with the latest hea
 <p><a href="{{ '/drugs/apixaban/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Women Who Smoke and Have Migraines Face Highest Stroke Risk, Study Finds](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXh1S3U1NEdPQ3hZZTg3Q1hyNW43dURYSy1MSFZuWUROaWxUajRwa3hoakQ2RkxQWWs3SWlLajNwc2JlaHZOLUpBTkoxSkJYS2tRQjlvVUllYzlxRkxJdzFMZU5zS0ExQ3otSkJheUlJbVRPZzZkTDNMOXQwbjdIeXJjYWRDeHM?oc=5)
+
+2026-12-10 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXh1S3U1NEdPQ3hZZTg3Q1hyNW43dURYSy1MSFZuWUROaWxUajRwa3hoakQ2RkxQWWs3SWlLajNwc2JlaHZOLUpBTkoxSkJYS2tRQjlvVUllYzlxRkxJdzFMZU5zS0ExQ3otSkJheUlJbVRPZzZkTDNMOXQwbjdIeXJjYWRDeHM?oc=5)
+
+---
 
 ### [Combix amplía su cartera cardiovascular con el lanzamiento de Apixaban Combix - IM Farmacias](https://news.google.com/rss/articles/CBMitgFBVV95cUxOVHBKUlhGWVdsaWhnTlJsZXR3Zk5yREYtVHlRSVJzV0ZtbTVYY2hEWGkzZW11NlhoSXV3TE9ZeXdTN25GbWNiUUdYSk16a0haak1HYVhmVzN0cDNWcFBUSlpvSC1YcVRGUTBoX1VpbHNsUTA3a0w1cUFEelZSTU9Hc1VlNWhHY3BDclNGR0NTZEpUNloyaWpwb0E1MldtWExTM1Q4ZjZZaWszMFFKTmFOWXNyUmJ0d9IBsAFBVV95cUxQMmRhNHVia3NfVW1wNFk1ZGRSaVduZ3pEU0kxLTZibzAtaFJQTzdIV2EwZDNaU0FTc1d6YW9PTEZLTVdnRUJxdkxuc1lZckNOaFVMaU0wbDVrdWY1cDBFd3lKVXN1amk1aDVPaGJUSmktVzItaEtES1RqOXVsaXJmMk1jalRJQ2JLbjlKa2pZdFd3WHc2MU9TMEdyZ043VTNFS1FaN2Q2N0ljNjRwM3RHYg?oc=5)
 

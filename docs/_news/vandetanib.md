@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Vandetanib. 10 predicted indications."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # Vandetanib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Vandetanib?">
-<strong>Vandetanib</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Vandetanib</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ This page combines the AI-predicted indications for Vandetanib with the latest h
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (14)
+
+### [When Tumours Play Hide-and-Seek: Morphological Mimicry in Synchronous Renal Pelvic Urothelial Carcinoma and Clear Cell Renal Cell Carcinoma](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPYURJS3hQODlmVVNRM3ZLVnhwNnRjQ1ZjQmkwSVNnNkEtYkFRbDl2dVZ0THdocENETzQ1RmZSVHFIenFxWUpWUXZmMEE3TVZ0aW9tTTV2THNKeF9FSmJmNTExVTBGNlF2ZHhoMk1hYUxoZ1R3M3VQMnBCOUk0MHdoMldqaWVvQ2d1Z2NpZVQzdlpNVUViRFZTSElXX01VZzh5cUM4QzM4SU1kblYyS2E4b0FtYnI4Ukp0T21fSElLYlhLdUtuR0tmVnU2VnVGczdqS0NOcFhQTW93YkJoYmFiWm01VHdwX0FodFRTUVdrY042Qzk0aWRIMENNQmNfTFEtNm15Mm5vZFM?oc=5)
+
+2026-12-10 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">clear cell renal cell carcinoma</span> <span class="news-indication-tag">urothelial carcinoma</span>
+
+<span class="news-basis">Link: “clear cell renal cell carcinoma” → predicted indication “clear cell renal carcinoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPYURJS3hQODlmVVNRM3ZLVnhwNnRjQ1ZjQmkwSVNnNkEtYkFRbDl2dVZ0THdocENETzQ1RmZSVHFIenFxWUpWUXZmMEE3TVZ0aW9tTTV2THNKeF9FSmJmNTExVTBGNlF2ZHhoMk1hYUxoZ1R3M3VQMnBCOUk0MHdoMldqaWVvQ2d1Z2NpZVQzdlpNVUViRFZTSElXX01VZzh5cUM4QzM4SU1kblYyS2E4b0FtYnI4Ukp0T21fSElLYlhLdUtuR0tmVnU2VnVGczdqS0NOcFhQTW93YkJoYmFiWm01VHdwX0FodFRTUVdrY042Qzk0aWRIMENNQmNfTFEtNm15Mm5vZFM?oc=5)
+
+---
+
+### [Review of 3,596 Pancreatic Metastases Shows Kidney Cancer Dominance Remains Unexplained](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTktDTXRKYlpUblFYUmxkWkRDYjctMHBrSkJKYVBoUWZPYmpRY0ZGTEJqYnJkRGVaMEpRdVYtdDlVMjhlVjdjM3FNNTNPOW8zLTNlamJycGRucGNfTENlVVFmYWV6cG9NTkVHd0dCQ0RYLUpiNDN3dGhYUU9zVFkzQklmcEg5d3RPeUxYVUx6RHFXNzkydXJ1UVc1a0Rpb2dsVUR5RmZFamNzSTZ2b0hzTQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTktDTXRKYlpUblFYUmxkWkRDYjctMHBrSkJKYVBoUWZPYmpRY0ZGTEJqYnJkRGVaMEpRdVYtdDlVMjhlVjdjM3FNNTNPOW8zLTNlamJycGRucGNfTENlVVFmYWV6cG9NTkVHd0dCQ0RYLUpiNDN3dGhYUU9zVFkzQklmcEg5d3RPeUxYVUx6RHFXNzkydXJ1UVc1a0Rpb2dsVUR5RmZFamNzSTZ2b0hzTQ?oc=5)
+
+---
+
+### [NT5M-mediated DDX5 stabilization maintains R-loop homeostasis to promote clear cell renal cell carcinoma progression](https://news.google.com/rss/articles/CBMiX0FVX3lxTE94ZEJOLXdSQm5ZYkdKbk1FRExFYXlQa19seXJNbjBPaEpRYlZqVWl6TFhLMk04enZ3TTE2VWFLR3o2NFQxc3JhelFOc041SlRod0tCOUxxd25pa1lMTXRN?oc=5)
+
+2026-12-10 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">clear cell renal cell carcinoma</span>
+
+<span class="news-basis">Link: “clear cell renal cell carcinoma” → predicted indication “clear cell renal carcinoma” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE94ZEJOLXdSQm5ZYkdKbk1FRExFYXlQa19seXJNbjBPaEpRYlZqVWl6TFhLMk04enZ3TTE2VWFLR3o2NFQxc3JhelFOc041SlRod0tCOUxxd25pa1lMTXRN?oc=5)
+
+---
+
+### [MeCP2 recruits KDM2A to epigenetically drive pazopanib resistance in clear cell renal cell carcinoma](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43X25oQm0yc2JseGVrQVI2M1g0dC1VNzdQcjJWU19XRHVsazRpX0dxWHplenoyWUVjOVhnNVJZMWRCT0F5VklsYXN6SV9oOUg4TWVKenhuaVU3ZUxVamNN?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Pazopanib</span> <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">clear cell renal cell carcinoma</span>
+
+<span class="news-basis">Link: “clear cell renal cell carcinoma” → predicted indication “clear cell renal carcinoma” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43X25oQm0yc2JseGVrQVI2M1g0dC1VNzdQcjJWU19XRHVsazRpX0dxWHplenoyWUVjOVhnNVJZMWRCT0F5VklsYXN6SV9oOUg4TWVKenhuaVU3ZUxVamNN?oc=5)
+
+---
+
+### [Arcus adds Summit cohort to ARC-20 kidney cancer study](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdmVZUEJfOVNuZzNvVm15TmhGaDNUTDlUY1ByRnVTRDM4Wl95NWczTExFdUZpRUNBWjlBRGdPQlZyY3czOXVNYnRvbVNwbzRIZ21HcHZjSWt3NzdEeG9xV2RsRnhvbVJRWVBGcVBlR1dlOEhsVGNETEM3N0xGd3MzVHI1cHoxVnE4aUVsRFJiaVRyY00zdFBMNk1YNk5SeVJSODQ1V2RVelZnbmNGbG16ZGVkMA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdmVZUEJfOVNuZzNvVm15TmhGaDNUTDlUY1ByRnVTRDM4Wl95NWczTExFdUZpRUNBWjlBRGdPQlZyY3czOXVNYnRvbVNwbzRIZ21HcHZjSWt3NzdEeG9xV2RsRnhvbVJRWVBGcVBlR1dlOEhsVGNETEM3N0xGd3MzVHI1cHoxVnE4aUVsRFJiaVRyY00zdFBMNk1YNk5SeVJSODQ1V2RVelZnbmNGbG16ZGVkMA?oc=5)
+
+---
 
 ### [Kidney cancer AI detection tool tested by Cambridge experts](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMWjdMMUYzTHJXMmNhMlo3V2tRN3ZuSHFRTEE4Vnh5YW9KUjVWQlFjMnhjRFQ1RjFrc2FkWjFUbDl3b0lQUXRzdTdBMTB2a0RDVXJkRjhUa2ZpaUk?oc=5)
 

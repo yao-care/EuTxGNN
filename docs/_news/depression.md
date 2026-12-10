@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "dépression (depression) News"
+title: "depressione (depression) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about dépression (depression). 36 articles, 2 related drugs."
+description: "Health news about depressione (depression). 37 articles, 2 related drugs."
 permalink: /news/depression/
 last_modified_at: 2026-12-10
 ---
 
-# dépression (depression) News
+# depressione (depression) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about dépression (depression)?">
-<strong>dépression (depression)</strong> currently has <strong>36 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about depressione (depression)?">
+<strong>depressione (depression)</strong> currently has <strong>37 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “dépression” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “depressione” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “dépression” and lis
 </ul>
 </div>
 
-## Related News (36)
+## Related News (37)
+
+### [Depressione, cammina che ti passa - la Repubblica](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRlZxRTBfWktQUTF1Wl8wMlZjeU0xNHhZVTNSc184X0lFRnFqWWxjdDNOVEhlazJiRlZiTF9wQ1VDWUhudkFWdVAzcDl5SzFJNmtWZTJzX25GOS0xYXplWjVNNG5YT1VSam94LXp0R19RVjBDcjJBNWw1dEVVOGR5Q3N2em1uRXdyUENyN0FkSFJfeXc2a2VB?oc=5)
+
+2026-12-10
+
+Source: [la Repubblica](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRlZxRTBfWktQUTF1Wl8wMlZjeU0xNHhZVTNSc184X0lFRnFqWWxjdDNOVEhlazJiRlZiTF9wQ1VDWUhudkFWdVAzcDl5SzFJNmtWZTJzX25GOS0xYXplWjVNNG5YT1VSam94LXp0R19RVjBDcjJBNWw1dEVVOGR5Q3N2em1uRXdyUENyN0FkSFJfeXc2a2VB?oc=5)
+
+---
 
 ### [« Recommandé avant tout traitement médicamenteux » : l'Inserm place le sport en premier pour 4 maladies, 3 séances par semaine](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2VWT1Y4bnd2STBHSGJXd2diak13UjUxS2Z1V0dHMWsxRlk2M1dKMDM3WWVBRFFPVHlLeHg5TGI1ZU5UUnRzRG9OVmd6bFZDbkFmUTk3VDRvaW1CNjVtQzBGUVZRdVduS1Byc01lRGhSblpXYzd1bHBGZzBDS0JoOE5uVkVWLTQ2ZmpGRGs4MXdkZUNId2U1VUNLVVN6MVFBTHZWenpkNGV5cVdfdjU3S0lFV292dTZNaUc5UDRUUjRKSlEtblRiS0I4SFRQUGNX?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Cyclosporine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>27 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>28 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [Continuous Lumbar Drainage Linked to Lower Rate of Chronic Hydrocephalus After Brain Aneurysm Rupture](https://news.google.com/rss/articles/CBMilgFBVV95cUxNdkhOVVRYSXBIVXgxN2dFTVN4ZUhIdFhuZW1JSUpxOGFjRlZJWnhnOUNrSEhkdEstb2N5c09uQVdidFhHSXJYM2hBNTE1UDloMUVyMmZOS3dQVlhPek1JVUZ0ZjhoUnhLcGw2R0p6cHRWMF9pcERpYVNpQTJhYmo1ZG12VmUweFhOdjI1cjh3Y2dXOTVIeUE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMilgFBVV95cUxNdkhOVVRYSXBIVXgxN2dFTVN4ZUhIdFhuZW1JSUpxOGFjRlZJWnhnOUNrSEhkdEstb2N5c09uQVdidFhHSXJYM2hBNTE1UDloMUVyMmZOS3dQVlhPek1JVUZ0ZjhoUnhLcGw2R0p6cHRWMF9pcERpYVNpQTJhYmo1ZG12VmUweFhOdjI1cjh3Y2dXOTVIeUE?oc=5)
+
+---
 
 ### [Bruno Mars Lost His Mom to a Brain Aneurysm in 2013. After Losing His Dad 13 Years Later, He Had One Last Request: ‘Kiss Mom Up There for Me’](https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ3J1ZXR4SjNCZFpxazZMS2lJSHltX0pIOWE2dExHX1BTQmlfeTYtNlJmR1lRWUtPaWliakE0YVJFb2ZWYzFZcVpqNlNVVXYxZElDQTkzX2xHWVNiVFU5UnlsRDVMbHJfWWx1N2xWaVlVc2puT2VJZXVhRS1pQzN6eDhhbzFLRGRRVUpacERaQ1RjTFpJdDdOWW4zdHJNUzE5QVFQTW1QU3J6Z0RjTTJkVG9QZw?oc=5)
 

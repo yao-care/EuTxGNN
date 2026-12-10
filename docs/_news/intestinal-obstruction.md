@@ -3,9 +3,9 @@ layout: default
 title: "bowel obstruction (intestinal obstruction) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about bowel obstruction (intestinal obstruction). 3 articles, 1 related drugs."
+description: "Health news about bowel obstruction (intestinal obstruction). 4 articles, 1 related drugs."
 permalink: /news/intestinal-obstruction/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # bowel obstruction (intestinal obstruction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about bowel obstruction (intestinal obstruction)?">
-<strong>bowel obstruction (intestinal obstruction)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>bowel obstruction (intestinal obstruction)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “bowel obstruction” a
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Person with right side abdominal pain and bowel obstruction, Mashpee MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxOaTR2NmE5Um5jeTZna3BnT216M1VrNVJkb1R3NHhHSlRJT1hxWEQwWkFpOFZyOU9HcUdsT2hQMi0xV0dZNkUzR1gtdzZabDJ6WlZNRlhheHg4bk1JWmdvUy1NeFlsemh4NDFlbmltSTd3YkNoUTR0TWNUWkNveDlLV29xSGFJS0pITXUzSlFNSjJOUkxhaXpRZmlGRVE4ZklNOG0xZWdlUW9TRVJXV2FDdXhHcTEyc0UzVUxHSVd5N2xBWWhfUVBj?oc=5)
+
+2026-12-09
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxOaTR2NmE5Um5jeTZna3BnT216M1VrNVJkb1R3NHhHSlRJT1hxWEQwWkFpOFZyOU9HcUdsT2hQMi0xV0dZNkUzR1gtdzZabDJ6WlZNRlhheHg4bk1JWmdvUy1NeFlsemh4NDFlbmltSTd3YkNoUTR0TWNUWkNveDlLV29xSGFJS0pITXUzSlFNSjJOUkxhaXpRZmlGRVE4ZklNOG0xZWdlUW9TRVJXV2FDdXhHcTEyc0UzVUxHSVd5N2xBWWhfUVBj?oc=5)
+
+---
 
 ### [Large-bowel obstruction during oral bowel preparation for stenosing low rectal adenocarcinoma: A case report and review of literature - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE9DVXBSVVhlVTFIN29CdHNXelNuVmd5MmJRSEFha1Z4MU1jVVpleEk4X1ZSS0liQ1l0bC1NeEdDcXJBOEt1Zllwd0d2a3JfQXVCOXV6dnBkM3BlUnpNYnBrWWpEVno1N2Y3S0NB?oc=5)
 

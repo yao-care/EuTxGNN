@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Ocrelizumab?">
-<strong>Ocrelizumab</strong> currently has <strong>33 news articles</strong>, with 5 predicted indications.
+<strong>Ocrelizumab</strong> currently has <strong>34 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
+
+### [Hallan un tipo de células con un papel clave en la progresión de la esclerosis múltiple - IM Médico](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeU1WTzBhSEVwV2VPWVRabm9kWVloWjE0cC1tWnF4djIxdmlDYm5ETnlUbDhEa004SUJRX3dUcnJ4bnBuS3B2QkVBQkJiSjdFZlBmT293OC1mS0UxR01fdEl0cFNQODVZQ1ZSa0d0Ylh2VUV4NTY1YThfQ3hHZFpkSFFwVnN1eTU4bmZ2OFpfc3NHZzE2Y2NMSjhDRC1ma3l6cHJXYlpDbzdoQVIxR3Y0bXdrcWdWSmpjVjlR0gG2AUFVX3lxTFBqRlFuczNuYmxmTmlsSUZTSFM3ZjE5WGFXOElFbndNeUYtQjNHQjVCY2dFQ29ucFJSSmZ6YXMyY1M3OWd0TVV0X3FLbmpvZVBJejBNcVRGS0QtcVZuajN6MnoxVDIzM1FQV3I3a19oSEM1NEdWaXIzOXJBU3lYR05yZEJYVVBIeGJaeHVYaDVmZ3NaNG9nai0wUEkzUHJrZWYzS25LYnEwYjQyanYtaktONnFEWjFn?oc=5)
+
+2026-12-10 <span class="news-indication-tag">esclerosis múltiple</span>
+
+<span class="news-basis">Link: “esclerosis múltiple” → original (approved) indication</span>
+
+Source: [IM Médico](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeU1WTzBhSEVwV2VPWVRabm9kWVloWjE0cC1tWnF4djIxdmlDYm5ETnlUbDhEa004SUJRX3dUcnJ4bnBuS3B2QkVBQkJiSjdFZlBmT293OC1mS0UxR01fdEl0cFNQODVZQ1ZSa0d0Ylh2VUV4NTY1YThfQ3hHZFpkSFFwVnN1eTU4bmZ2OFpfc3NHZzE2Y2NMSjhDRC1ma3l6cHJXYlpDbzdoQVIxR3Y0bXdrcWdWSmpjVjlR0gG2AUFVX3lxTFBqRlFuczNuYmxmTmlsSUZTSFM3ZjE5WGFXOElFbndNeUYtQjNHQjVCY2dFQ29ucFJSSmZ6YXMyY1M3OWd0TVV0X3FLbmpvZVBJejBNcVRGS0QtcVZuajN6MnoxVDIzM1FQV3I3a19oSEM1NEdWaXIzOXJBU3lYR05yZEJYVVBIeGJaeHVYaDVmZ3NaNG9nai0wUEkzUHJrZWYzS25LYnEwYjQyanYtaktONnFEWjFn?oc=5)
+
+---
 
 ### [Myelin-clearing immune cells may stall cells needed for repair - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMitwFBVV95cUxPM3NMcG81bkdfbHlvc3hOWENPWkFvLVpnTU83RGFRRXJDZmI3XzQ1MXFkRTdjTGdsQnRmN2JhM0NyaFVpdndzQ2hHSEtEM2JFRUd5cDZZZW52N3FUWE5kRlozSWw1ZktIby1ob0daNkZfNGpIemxPZ3hQVVBQWUJQcnpVZEwzclJ2Z3lxUFgwNncwN2pzdHhiNXByZE9XM2xlWHdxVmVDX2lhcUVvWDZrNUxrU1hCM2s?oc=5)
 

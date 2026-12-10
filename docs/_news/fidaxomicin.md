@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Fidaxomicin. 9 predicted indications."
 permalink: /news/fidaxomicin/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Fidaxomicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Fidaxomicin?">
-<strong>Fidaxomicin</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
+<strong>Fidaxomicin</strong> currently has <strong>24 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ This page combines the AI-predicted indications for Fidaxomicin with the latest 
 <p><a href="{{ '/drugs/fidaxomicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (24)
+
+### [New protein therapies aim to tackle botulism toxins inside nerve cells - Drug Target Review](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdExXNXZzbThBZ3hXZ1d4NTNFRGFaYmxUUHZVTkp2X0hkdl9hcnBVNjlwdXpKeVVmOXNPNkpITTFFYWh2UjhPNDZXNFdiTVRGdlVKbDZsTG1EWTlJLXA4aXR6SU1mcmdMVEljSXFfS0FzMGxoYmdWQ3F0eTI1YWJsMU9ObWZBR2xrUldqRkljb2hXaUdmV2Z1emcwTjhiT3BSM1VVVnZoVUo5aDBXUlE2NVZtMEpYc05fajgw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [Drug Target Review](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdExXNXZzbThBZ3hXZ1d4NTNFRGFaYmxUUHZVTkp2X0hkdl9hcnBVNjlwdXpKeVVmOXNPNkpITTFFYWh2UjhPNDZXNFdiTVRGdlVKbDZsTG1EWTlJLXA4aXR6SU1mcmdMVEljSXFfS0FzMGxoYmdWQ3F0eTI1YWJsMU9ObWZBR2xrUldqRkljb2hXaUdmV2Z1emcwTjhiT3BSM1VVVnZoVUo5aDBXUlE2NVZtMEpYc05fajgw?oc=5)
+
+---
+
+### [Doctor arrested in botulism investigation after inspectors find undocumented products - ProtoThema English](https://news.google.com/rss/articles/CBMivwFBVV95cUxOaGkwblZjd3l0aVhQUjc4U3FiVEVnbEFOQXZUanJQRHF6NEFuRFd4Undua2RpejRoMm5zVjFVcGRkemRJZnJtdEF3czEtSEEwMHlHVnRzV2tra2NKb0hlVTNTY1JSRTh1TjRIUDZGRHlJTFBuMElnTUJhOU4xcG1vMnJCOHA4UkF1eTVsb0NmN0ZyWUxrdG9reGN1WDVPRi1uMHBPVDBKcGlmcFkzMkx5WUdXbEg3NGI2SjdfdGFTMA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [ProtoThema English](https://news.google.com/rss/articles/CBMivwFBVV95cUxOaGkwblZjd3l0aVhQUjc4U3FiVEVnbEFOQXZUanJQRHF6NEFuRFd4Undua2RpejRoMm5zVjFVcGRkemRJZnJtdEF3czEtSEEwMHlHVnRzV2tra2NKb0hlVTNTY1JSRTh1TjRIUDZGRHlJTFBuMElnTUJhOU4xcG1vMnJCOHA4UkF1eTVsb0NmN0ZyWUxrdG9reGN1WDVPRi1uMHBPVDBKcGlmcFkzMkx5WUdXbEg3NGI2SjdfdGFTMA?oc=5)
+
+---
+
+### [Suspected Illegal Botox Found as Authorities Inspect Clinics After Botulism Cases - Greek City Times](https://news.google.com/rss/articles/CBMigwFBVV95cUxNcmpPUHZGRjV6eTRidl81MUkzdUJQaFloUXJrSkRfa083a1NLaE5pTlJvbWw5LW1idi1uUXJHV3JoUzdYRUhTaTZ5aUhRNU4tZlpVUEZJOWxBbFhhV0hKa2lqUjBfOTczS0hKVUZjeGt4UlJicFg0ZzZHNXA0cl9hcWd4bw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [Greek City Times](https://news.google.com/rss/articles/CBMigwFBVV95cUxNcmpPUHZGRjV6eTRidl81MUkzdUJQaFloUXJrSkRfa083a1NLaE5pTlJvbWw5LW1idi1uUXJHV3JoUzdYRUhTaTZ5aUhRNU4tZlpVUEZJOWxBbFhhV0hKa2lqUjBfOTczS0hKVUZjeGt4UlJicFg0ZzZHNXA0cl9hcWd4bw?oc=5)
+
+---
+
+### [Authorities inspect clinics after suspected botulism cases from Botox](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaFVxODByOHRMbk1HNDhPYTJMQ3pWcVJ4dkMzUjdzZTk1TDdDSFpmWHBENDVrZVhEUzhLc3ZHRTlGbkpWcUg4dmQ4bDc4VmRmZm9zbkFpaTlPRWc5WmpYclNGcmp6SVdjS0k3N0lXNFV1cDNqWWtNZUs4RnFaZEtBRER4NEFFeWRJeTMyZGQ1ZWdCVFdINnZYTkZ4VFNENHkyaXpqSXFxR0FOSmtTZnFVY18yWHpuNklGSjVxbmphMzNCckt6VGw4R2h5RnVRTmlHd3hVazln?oc=5)
+
+2026-12-10 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [eKathimerini.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaFVxODByOHRMbk1HNDhPYTJMQ3pWcVJ4dkMzUjdzZTk1TDdDSFpmWHBENDVrZVhEUzhLc3ZHRTlGbkpWcUg4dmQ4bDc4VmRmZm9zbkFpaTlPRWc5WmpYclNGcmp6SVdjS0k3N0lXNFV1cDNqWWtNZUs4RnFaZEtBRER4NEFFeWRJeTMyZGQ1ZWdCVFdINnZYTkZ4VFNENHkyaXpqSXFxR0FOSmtTZnFVY18yWHpuNklGSjVxbmphMzNCckt6VGw4R2h5RnVRTmlHd3hVazln?oc=5)
+
+---
+
+### [Scripps Research awarded $2.38M from NIAID to develop treatments that reverse botulism paralysis - Scripps Research](https://news.google.com/rss/articles/CBMimgFBVV95cUxOclRibkZyN1NhNHhjWVJzQWVZcnQ4eVcyU3BhcWhGUEk3WGkyNGYydGxYY0ZlOEdBTS1fbVRPRUppQ28tNVIxd1FwXzAycTh6ZUVZQWpmeFNCVFZNTjE0ZTZDV3JMNGdaSHNCel8zXzR1Z0ZxbkpfcFFMYXFhLWxTTjJZalhVOFJQZldzcGV0d2dTM1NtRFl1ZW5R?oc=5)
+
+2026-12-09 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [Scripps Research](https://news.google.com/rss/articles/CBMimgFBVV95cUxOclRibkZyN1NhNHhjWVJzQWVZcnQ4eVcyU3BhcWhGUEk3WGkyNGYydGxYY0ZlOEdBTS1fbVRPRUppQ28tNVIxd1FwXzAycTh6ZUVZQWpmeFNCVFZNTjE0ZTZDV3JMNGdaSHNCel8zXzR1Z0ZxbkpfcFFMYXFhLWxTTjJZalhVOFJQZldzcGV0d2dTM1NtRFl1ZW5R?oc=5)
+
+---
 
 ### [A man with botulism was admitted to a hospital in Mykolaiv Oblast](https://news.google.com/rss/articles/CBMiqwFBVV95cUxON004VjM1VFNvMW1qUkZlSWtxVENjQ2VaMHAxajMycG9TUWM2cDQ1UWxkX1l0WDBTaTBVMjRmdUhGRk1YdTlVR1RpNkoyX0JadEZkQnlvbmxyRVk4WmtyRWxaVXVFRjNnUUxaRDQtLVQ4NktuSHdlVU02OW50U0JuSWRZbk5XQ2x1OGxjMFo0WlFWbW1zVzNkalc3TFFFc2dRMzdPaHYtNC1td1E?oc=5)
 

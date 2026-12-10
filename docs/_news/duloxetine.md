@@ -44,6 +44,36 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 
 ## Related News (50)
 
+### [Fegato grasso, una malattia sempre più diffusa: cos'è, quali sono i rischi e come prevenirla - FoggiaToday - cronaca e notizie da Foggia](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUHlCNGpYNG1fR2VacU1qSTlvZnVodHpmZGNPMDQyZEtsRE96VXVaTDl2aDd2anBqWFo3WmJkdmNvUEpjMzlPNXRiRE1UcXRXR2RCaFQzejhBbFdHdjM5UVh1bmV3QVJVVGM2VlBTRDI4aG52SVZtRQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [FoggiaToday - cronaca e notizie da Foggia](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUHlCNGpYNG1fR2VacU1qSTlvZnVodHpmZGNPMDQyZEtsRE96VXVaTDl2aDd2anBqWFo3WmJkdmNvUEpjMzlPNXRiRE1UcXRXR2RCaFQzejhBbFdHdjM5UVh1bmV3QVJVVGM2VlBTRDI4aG52SVZtRQ?oc=5)
+
+---
+
+### [Depressione, cammina che ti passa - la Repubblica](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRlZxRTBfWktQUTF1Wl8wMlZjeU0xNHhZVTNSc184X0lFRnFqWWxjdDNOVEhlazJiRlZiTF9wQ1VDWUhudkFWdVAzcDl5SzFJNmtWZTJzX25GOS0xYXplWjVNNG5YT1VSam94LXp0R19RVjBDcjJBNWw1dEVVOGR5Q3N2em1uRXdyUENyN0FkSFJfeXc2a2VB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">depressione</span>
+
+<span class="news-basis">Link: “depressione” → original (approved) indication</span>
+
+Source: [la Repubblica](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRlZxRTBfWktQUTF1Wl8wMlZjeU0xNHhZVTNSc184X0lFRnFqWWxjdDNOVEhlazJiRlZiTF9wQ1VDWUhudkFWdVAzcDl5SzFJNmtWZTJzX25GOS0xYXplWjVNNG5YT1VSam94LXp0R19RVjBDcjJBNWw1dEVVOGR5Q3N2em1uRXdyUENyN0FkSFJfeXc2a2VB?oc=5)
+
+---
+
+### [Deaths involving diabetes and blood clots in the lungs have nearly tripled in 25 years in the US](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Diabetes.co.uk](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5)
+
+---
+
 ### [Les médicaments antiobésité pourraient libérer une surface agricole énorme - 20 Minutes](https://news.google.com/rss/articles/CBMixwFBVV95cUxOWllDUWZqeTROSVByakYteFBXMUxrVFBrVGpQWjNfZVJZZ3JuNFNncmg3ZGZKa283MGx6aUZlS1V0WFNxNTVjYmNzXzBQNEgyMmJCTk0tTmZzck8yLU1JelRrUTlzWjY5RENCeHVKQnhtUFV2cjZwR2hhZUxyeGtRb3dsNU5iUnZET1VvdWZuaTV4VVlzWV9lQnBPekh6cURnVlBkaGdmRkRRUTRMQzFuQ0tQcTZpVDU4cmtsQlpnSmY1c2gteEtJ?oc=5)
 
 2026-12-09 <span class="news-indication-tag">diabète</span>
@@ -51,6 +81,16 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 <span class="news-basis">Link: “diabète” → original (approved) indication</span>
 
 Source: [20 Minutes](https://news.google.com/rss/articles/CBMixwFBVV95cUxOWllDUWZqeTROSVByakYteFBXMUxrVFBrVGpQWjNfZVJZZ3JuNFNncmg3ZGZKa283MGx6aUZlS1V0WFNxNTVjYmNzXzBQNEgyMmJCTk0tTmZzck8yLU1JelRrUTlzWjY5RENCeHVKQnhtUFV2cjZwR2hhZUxyeGtRb3dsNU5iUnZET1VvdWZuaTV4VVlzWV9lQnBPekh6cURnVlBkaGdmRkRRUTRMQzFuQ0tQcTZpVDU4cmtsQlpnSmY1c2gteEtJ?oc=5)
+
+---
+
+### [Caramel E150a, curcumine, carmin : les colorants vont de pair avec un risque d'hypertension 39 % plus élevé, selon l'Inserm](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVDVWel9wRDNROW8wVFRHMW5xcUtFeEh4b0pjVFkxVDFEWk80X0V6aFdVMEo1WlgyZ050enVOejZ3ZGdHX1lXTUV1MF81SHpWN3VTS0NtMHVEdnpsM2c2RWJ1UF9TbW9ERjA0UWgzQk8xQWpObmkwelZORV9QVHR0S1J1d29Zb1E2N21kZnZla0VNYlZHUC05X1NCeWYwS1c2REIwc1BNR3hacWpOcW92aXN2SU5Mc0ZkMzVaZFBLLXYzSnFkR3ZrdXBabUczLXNlZWxuRjcxUQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">diabète</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “diabète” → original (approved) indication</span>
+
+Source: [JeChange](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVDVWel9wRDNROW8wVFRHMW5xcUtFeEh4b0pjVFkxVDFEWk80X0V6aFdVMEo1WlgyZ050enVOejZ3ZGdHX1lXTUV1MF81SHpWN3VTS0NtMHVEdnpsM2c2RWJ1UF9TbW9ERjA0UWgzQk8xQWpObmkwelZORV9QVHR0S1J1d29Zb1E2N21kZnZla0VNYlZHUC05X1NCeWYwS1c2REIwc1BNR3hacWpOcW92aXN2SU5Mc0ZkMzVaZFBLLXYzSnFkR3ZrdXBabUczLXNlZWxuRjcxUQ?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cU
 <span class="news-basis">Link: “diabetic” → original (approved) indication</span>
 
 Source: [Newswise](https://news.google.com/rss/articles/CBMiigFBVV95cUxOWUVyLXdaNzNPUWtWMFQxTEpOV2o2d2UycF9DdTgzZUdRSUUyRW1Mejl5TVFLV2xyb1M2OEl0TkRUb0s1cjhaR2VZVHNaN3NsQXJZQWNpSG9EczM0bHJSeVdzblVKVkpSM205YTdnMjR4VXJhNGxpMzQyUVhyc3ZVbXdyZWpTVno4X3fSAYoBQVVfeXFMTllFci13WjczT1FrVjBUMUxKTldqNndlMnBfQ3U4M2VHUUlFMkVtTHo5eU1RS1dscm9TNjhJdE5EVG9LNXI4WkdlWVRzWjdzbEFyWUFjaUhvRHMzNGxyUnlXc25VSlZKUjNtOWE3ZzI0eFVyYTRsaTM0MlFYcnN2VW13cmVqU1Z6OF93?oc=5)
-
----
-
-### [Study explores vision health trends in diabetes over two decades - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNMnJGUUZCT0M5NkVhSEdjU2Q3a3NkU2ZFUFVyUzRMcUNuNV92VFJfYVpsRXllV0g3dUhTb21yTGRITkdxWUpOSHFfekRtRWgzdFAwYXZFVGhWWXVLaGNaSmlxSkEweUZYWFc0T1QwRjYxM3RPVlJpWC1Xa29sM3hhWmxRWWdrYkhpSHc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNMnJGUUZCT0M5NkVhSEdjU2Q3a3NkU2ZFUFVyUzRMcUNuNV92VFJfYVpsRXllV0g3dUhTb21yTGRITkdxWUpOSHFfekRtRWgzdFAwYXZFVGhWWXVLaGNaSmlxSkEweUZYWFc0T1QwRjYxM3RPVlJpWC1Xa29sM3hhWmxRWWdrYkhpSHc?oc=5)
-
----
-
-### [Diabetes Vision Trouble Drops, Then Plateaus](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSEJmRTVjMi1DamNZSjVWbjB6RFhQLW1nM241Q0loWGRuX0VFLW5PbXc2eWRKRFlaOUdHcGhWV0NadjhEeWRUM3NoVVRqZ1VsVm1TZTVBOTJWcW5pQ1JHRFZkMmQ3b19RSnhZWldrWWprcU9FbFFLdmJ6dzJZR280T3VHd1NxUmVIVkxnZDNB?oc=5)
-
-2026-12-04 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSEJmRTVjMi1DamNZSjVWbjB6RFhQLW1nM241Q0loWGRuX0VFLW5PbXc2eWRKRFlaOUdHcGhWV0NadjhEeWRUM3NoVVRqZ1VsVm1TZTVBOTJWcW5pQ1JHRFZkMmQ3b19RSnhZWldrWWprcU9FbFFLdmJ6dzJZR280T3VHd1NxUmVIVkxnZDNB?oc=5)
-
----
-
-### [Blutdruck: Studie überprüft Zielwerte nach Schlaganfall und bei Diabetes](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMV9ranE4YWtKakM3V0luMGltUWtQTWRuTmFVZUJHc1p2OHZVd240MlRHdDJ3NVBBbFR5NEc2M1Y4aXpjdFptcnJCa014SlFfZlVFRkdUQ01LaWsxM1Zlc25SOWphY1VEZDFhN2NuM0tRN3ZDS3RVQkZ2aGZFbWdCeXhVRlBvV2RpeTd1aGx3WmxkaWlPRGZsZDBWbVVUQXhsT2JDbEs3S2pXZzFoRlN5cVlsbUJybWUwdzhkdjlaZVpOc2psMDFjSnk0R0Y2aDE3RUV1U3Jsdw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">Schlaganfall</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMV9ranE4YWtKakM3V0luMGltUWtQTWRuTmFVZUJHc1p2OHZVd240MlRHdDJ3NVBBbFR5NEc2M1Y4aXpjdFptcnJCa014SlFfZlVFRkdUQ01LaWsxM1Zlc25SOWphY1VEZDFhN2NuM0tRN3ZDS3RVQkZ2aGZFbWdCeXhVRlBvV2RpeTd1aGx3WmxkaWlPRGZsZDBWbVVUQXhsT2JDbEs3S2pXZzFoRlN5cVlsbUJybWUwdzhkdjlaZVpOc2psMDFjSnk0R0Y2aDE3RUV1U3Jsdw?oc=5)
-
----
-
-### [Diabete e inverno: dal decalogo SID ai consigli al banco per mantenere il controllo glicemico - Farmacia News](https://news.google.com/rss/articles/CBMivgFBVV95cUxQRG1rU0hrZ2FNVW5JTXlDZmd5c25HNXpFZzJjWnl3aXVENjhVcndOakJqVFlOc29nV3M4OHJPclRtb0loWnI1d1VvNGE1RUpBdHZlSVFKeHhqYTZGTldCVmpaekx2RGZOTDBqOE5sZ19VNWszWWRSbTI0a0x0WU05dHZfNFdJNmNhTEdlNVU2b2xsTTBicnZ1ZW1WYXVxcDhoMlJaUlBIYTJKblNnOE5WSmJQTmRDLUp0Nmc1VENn?oc=5)
-
-2026-12-04 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [Farmacia News](https://news.google.com/rss/articles/CBMivgFBVV95cUxQRG1rU0hrZ2FNVW5JTXlDZmd5c25HNXpFZzJjWnl3aXVENjhVcndOakJqVFlOc29nV3M4OHJPclRtb0loWnI1d1VvNGE1RUpBdHZlSVFKeHhqYTZGTldCVmpaekx2RGZOTDBqOE5sZ19VNWszWWRSbTI0a0x0WU05dHZfNFdJNmNhTEdlNVU2b2xsTTBicnZ1ZW1WYXVxcDhoMlJaUlBIYTJKblNnOE5WSmJQTmRDLUp0Nmc1VENn?oc=5)
 
 ---
 
