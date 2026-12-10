@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Telmisartan. 9 predicted indications."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Telmisartan News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 </div>
 
 ## Related News (50)
+
+### [Caramel E150a, curcumine, carmin : les colorants vont de pair avec un risque d'hypertension 39 % plus élevé, selon l'Inserm](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVDVWel9wRDNROW8wVFRHMW5xcUtFeEh4b0pjVFkxVDFEWk80X0V6aFdVMEo1WlgyZ050enVOejZ3ZGdHX1lXTUV1MF81SHpWN3VTS0NtMHVEdnpsM2c2RWJ1UF9TbW9ERjA0UWgzQk8xQWpObmkwelZORV9QVHR0S1J1d29Zb1E2N21kZnZla0VNYlZHUC05X1NCeWYwS1c2REIwc1BNR3hacWpOcW92aXN2SU5Mc0ZkMzVaZFBLLXYzSnFkR3ZrdXBabUczLXNlZWxuRjcxUQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [JeChange](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVDVWel9wRDNROW8wVFRHMW5xcUtFeEh4b0pjVFkxVDFEWk80X0V6aFdVMEo1WlgyZ050enVOejZ3ZGdHX1lXTUV1MF81SHpWN3VTS0NtMHVEdnpsM2c2RWJ1UF9TbW9ERjA0UWgzQk8xQWpObmkwelZORV9QVHR0S1J1d29Zb1E2N21kZnZla0VNYlZHUC05X1NCeWYwS1c2REIwc1BNR3hacWpOcW92aXN2SU5Mc0ZkMzVaZFBLLXYzSnFkR3ZrdXBabUczLXNlZWxuRjcxUQ?oc=5)
+
+---
+
+### [De las patatas fritas a los envases: las sustancias que ingerimos y que pueden perjudicar nuestra salud cardiovascular - 20 Minutos](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV1N2UFF2TEZVM20yRXk4VVhUakhWNnJMVTA4WmNVenc5TjA1V0tqTVZxYmpZbm1ZV0xudkRGUXpYQ3poTmF5N0Roc1NId2QtTXJtSWtFUkEtbjN0NVR3OXdocHd6c2MwZGcyS2lMWjNFVkVVeFFzX0RBZEdMVlQ0YTA1UDVTWTVCOVJYMEQ0N1VTSkJaTHAySEhaa1d2SmFxMzVERzRleVJRakxnN2RoQkNYTm5QMmdKMjl3MlVHaUR6S2pUMzFLSm9hMEhORFlOaWVZWEFRYWlZMlJHMUJXME1yT0JLekMwMjZIYg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Link: “hipertensión” → original (approved) indication</span>
+
+Source: [20 Minutos](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV1N2UFF2TEZVM20yRXk4VVhUakhWNnJMVTA4WmNVenc5TjA1V0tqTVZxYmpZbm1ZV0xudkRGUXpYQ3poTmF5N0Roc1NId2QtTXJtSWtFUkEtbjN0NVR3OXdocHd6c2MwZGcyS2lMWjNFVkVVeFFzX0RBZEdMVlQ0YTA1UDVTWTVCOVJYMEQ0N1VTSkJaTHAySEhaa1d2SmFxMzVERzRleVJRakxnN2RoQkNYTm5QMmdKMjl3MlVHaUR6S2pUMzFLSm9hMEhORFlOaWVZWEFRYWlZMlJHMUJXME1yT0JLekMwMjZIYg?oc=5)
+
+---
 
 ### [Kate Chopin Cause of Death: The Brain Haemorrhage That Took the Author of The Awakening at 54](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ2RORG5jelRHTDhLb21CVU5pYXp0OFZLX0R3anlCRG8tMExTS2RScFRZR2FUUG42aWVNSnFEOHhTZzgwbURzM3hUVHNMbmM1X1cyQTJfX041WlpfLU9rRjRkakJRSkI3YUpFbUpUQUtEb2FoeTFPemJ2RWFkTUw2czdpaDFhd013NFFXMTNLOElYcXA4TjhuMkdtUTFLbW5NSTdWUU1Zc3ZvTTVKQnhXb0xTRnhFY1dndVE?oc=5)
 
@@ -140,6 +160,16 @@ Source: [Law and Crime News](https://news.google.com/rss/articles/CBMi3AFBVV95cU
 <span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [kvrr.com](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdGJnT0lZcVdiRjBiX0x4MF9wX09zVC0tVVNtRWJaS1lPYTIyYVA3MlZrUVc4ampOUnFYRXViV2VTdUlwbmJZaUg3VTdiN1ltenFPMEJSd1VxNzRYRE1FS0Fmd0xaOWFfUEtSeDBsbHI4NjN3Qk5QNWpnOVQ5dE54d1doNmwwUlZkbG9hNmFXckZLNHprUFB0MHFXQndnLWxyUkc1ajQ0a2t2REp0eUxreFJzU3k1RWc4c25DNHhXel8yZWthZlota0FYYnhFQktPX0RnNkM0S1RCb2ZxV3M3aHdTYm1CeHFlUEpXcVRkemFWaVVSbkE?oc=5)
+
+---
+
+### [Participants sought for Phase 2 trial of experimental oral PAH treatment - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5nZGJ
 <span class="news-basis">Link: “Bluthochdruck” → original (approved) indication</span>
 
 Source: [aponet.de](https://news.google.com/rss/articles/CBMikAFBVV95cUxNN2VFZUZOYS1PZXFBMWZlVWZpZTg3THlnVHBfdHBaVm5ya1V5N0ZiMkE1QmVwampjQUg0T3pGS3g2cmdDWVZNVG11cS1sd0NmVkZNeWktX3A3SDVtV1EzdEFHOHlrN214TnlLSzBHWkhNVnNZTEptTjRvOHJNbmxoLVpLa3BlbEtobVpCSklZUVc?oc=5)
-
----
-
-### [¿Cuántas horas de sueño son demasiadas? - The New York Times](https://news.google.com/rss/articles/CBMidkFVX3lxTE9tSHZXM3dldmVNT2c2b01oZ2RCTG9udVFDZlNlcnROdG9IcTNhOUs5alFWeVpldVhRRy02cDVKOVNrYXpWUDhwNVVTN3pYamFkMXl4ZXF0SmpGSFcxQ3NVWldzX081MjVReHlRRVZTNG44ay1IUlE?oc=5)
-
-2026-11-24 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Link: “hipertensión” → original (approved) indication</span>
-
-Source: [The New York Times](https://news.google.com/rss/articles/CBMidkFVX3lxTE9tSHZXM3dldmVNT2c2b01oZ2RCTG9udVFDZlNlcnROdG9IcTNhOUs5alFWeVpldVhRRy02cDVKOVNrYXpWUDhwNVVTN3pYamFkMXl4ZXF0SmpGSFcxQ3NVWldzX081MjVReHlRRVZTNG44ay1IUlE?oc=5)
-
----
-
-### [Two common blood pressure pills discontinued in UK as DHSC issues warning - Daily Express](https://news.google.com/rss/articles/CBMijwFBVV95cUxPaWVja283QUJFeG5acHdnSXBtUk1GSVo0aHNwa3lYbFNsaTNhZ2hfU3BfQjJrLXNMOHZHMGpBN1hrOWp2SFRrb1hjRjNxaHJ5c1h0WHpFWmhDU0tTU19SYS12NTJnZVluRFFUM3hpU2JBRWpjSjB4ZWJhY0tfYlp0bDMteFA2Mm8zazAtS0Nra9IBlAFBVV95cUxNVlNhQmN3R0JSUmZVNnhhYUVpYk5IcjR6blo1akZFLXk5RmtrR3FNNGZHb3V2Nk1sSFg0WGVmdWJZSUdOdmhpcUhUb1l2ODlNVThOeTk2OE1fcFJRZjFKOVlCLXhjVUdkQ004YVhqaVdjNVJ3X3I5Z0xlVHlZekRWU05qZ0M0MkNqa3N5aEdCcDF5dHcx?oc=5)
-
-2026-11-24 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Daily Express](https://news.google.com/rss/articles/CBMijwFBVV95cUxPaWVja283QUJFeG5acHdnSXBtUk1GSVo0aHNwa3lYbFNsaTNhZ2hfU3BfQjJrLXNMOHZHMGpBN1hrOWp2SFRrb1hjRjNxaHJ5c1h0WHpFWmhDU0tTU19SYS12NTJnZVluRFFUM3hpU2JBRWpjSjB4ZWJhY0tfYlp0bDMteFA2Mm8zazAtS0Nra9IBlAFBVV95cUxNVlNhQmN3R0JSUmZVNnhhYUVpYk5IcjR6blo1akZFLXk5RmtrR3FNNGZHb3V2Nk1sSFg0WGVmdWJZSUdOdmhpcUhUb1l2ODlNVThOeTk2OE1fcFJRZjFKOVlCLXhjVUdkQ004YVhqaVdjNVJ3X3I5Z0xlVHlZekRWU05qZ0M0MkNqa3N5aEdCcDF5dHcx?oc=5)
-
----
-
-### [TWO common blood pressure tablets are discontinued in UK as DHSC issues urgent supply statement - The Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxQekRhWEhadDQ4a3lTWC05cHpab0NaWmxxWDF4cE1Xby14Z1pqaXJpY25scDBtREFHUU9TWG1SZlp4aHdBOUd6ZXFqaTBXcWpfTGdFUEVOYlVmSlJWVXNEcUl2SWFRNmNjcXFzdEUtWThOOURiQzlMckw2WF9JZC0xcWoyOHhZeWs?oc=5)
-
-2026-11-24 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxQekRhWEhadDQ4a3lTWC05cHpab0NaWmxxWDF4cE1Xby14Z1pqaXJpY25scDBtREFHUU9TWG1SZlp4aHdBOUd6ZXFqaTBXcWpfTGdFUEVOYlVmSlJWVXNEcUl2SWFRNmNjcXFzdEUtWThOOURiQzlMckw2WF9JZC0xcWoyOHhZeWs?oc=5)
 
 ---
 

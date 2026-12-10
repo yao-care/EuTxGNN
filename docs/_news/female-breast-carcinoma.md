@@ -3,9 +3,9 @@ layout: default
 title: "breast cancer (female breast carcinoma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about breast cancer (female breast carcinoma). 38 articles, 11 related drugs."
+description: "Health news about breast cancer (female breast carcinoma). 40 articles, 11 related drugs."
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # breast cancer (female breast carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about breast cancer (female breast carcinoma)?">
-<strong>breast cancer (female breast carcinoma)</strong> currently has <strong>38 news articles</strong> and 11 related drugs.
+<strong>breast cancer (female breast carcinoma)</strong> currently has <strong>40 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -47,7 +47,23 @@ This page brings together the latest health news about “breast cancer” and l
 </ul>
 </div>
 
-## Related News (38)
+## Related News (40)
+
+### [AI Tumor Slide Tool Predicted Late Breast Cancer Spread Beyond Oncotype Scores in 7,642 TAILORx Trial Patients - Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc1dNb1BZTFB2UmtYdmsxX2lRN2FfR3JZZGNWcWRFWmpRcXZWRDFwdURqdXptNU1jVUY4Njhrenh5c0swZ29UNV9DY192cm00ZzBNakdINGtKRjNrTjVCQnpXOHdBX0JPdFNxRDJENk9EY1o1bllPZG5zeGdhdGFQdTByOHU4dDEtbVc0?oc=5)
+
+2026-12-10
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc1dNb1BZTFB2UmtYdmsxX2lRN2FfR3JZZGNWcWRFWmpRcXZWRDFwdURqdXptNU1jVUY4Njhrenh5c0swZ29UNV9DY192cm00ZzBNakdINGtKRjNrTjVCQnpXOHdBX0JPdFNxRDJENk9EY1o1bllPZG5zeGdhdGFQdTByOHU4dDEtbVc0?oc=5)
+
+---
+
+### [Adrian Lee։ Longitudinal ctDNA Tumor Fraction Captures Disease Dynamics and Survival Risk in Metastatic Breast Cancer](https://news.google.com/rss/articles/CBMibkFVX3lxTE4xUldpelZLTzg4Y3o4bDNIamk0LWtTeHRIa3lyVmJiM2w2dFRFQkJ3RG44VkxBSTlSNlpYaTh3bkJDRDhlanpwR1ZKVnVqNVNrVUF0Vzk0Z2gwdlBOM2FSSlB5ZlBILW5uOHBkTFFn?oc=5)
+
+2026-12-09
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE4xUldpelZLTzg4Y3o4bDNIamk0LWtTeHRIa3lyVmJiM2w2dFRFQkJ3RG44VkxBSTlSNlpYaTh3bkJDRDhlanpwR1ZKVnVqNVNrVUF0Vzk0Z2gwdlBOM2FSSlB5ZlBILW5uOHBkTFFn?oc=5)
+
+---
 
 ### [Bruker Lab Gains CAP Accreditation, CLIA Certification for Breast Cancer Assay - Clinical Lab Products](https://news.google.com/rss/articles/CBMiswFBVV95cUxOaDlqdDZweWFPRUpPT2dLMW42V0NkNXpBbklXY2F0YTIwZl9KNXlBMGVtOHBhdnFoU1ZIMDg1VVN5cDZhTTBZRkxZQzZkalJqdm9PYUk5TkxuUFZvSjJGLWpNUHpaRDJqZHg3NmpORHc4QzZYZDdjVlhhaWdjX0dfNHFvUjRHbTFuTGFmRHpnbXpQSHRLTVZrRVBFZ1V0UFBRNjE5cDNEOGZ2cWNvU0h1bVBoaw?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "artritis (arthritis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about artritis (arthritis). 15 articles, 6 related drugs."
+description: "Health news about artritis (arthritis). 16 articles, 6 related drugs."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # artritis (arthritis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about artritis (arthritis)?">
-<strong>artritis (arthritis)</strong> currently has <strong>15 news articles</strong> and 6 related drugs.
+<strong>artritis (arthritis)</strong> currently has <strong>16 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “artritis” and lists 
 </ul>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Upadacitinib muestra eficacia y seguridad a largo plazo en artritis idiopática juvenil poliarticular - IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSnVPZ2lKbmowOFZSYW9MRnhickU3eUd0WWhBNmpCZkI5MVl2SllOUy1NeGZmcDFrMEJjWXFEZ29GcTIwZzk3S3M3dGVRQmpLakNFRFZsQVVUNF9ZQVgwS3R3VVlGVEFXU18tMHVESVR4VzlPWHdlYkw5R1NaX1paMEhMb0h1WUdhNjhaczlLUzh3WWFoeTB3ZmFFS19vbUlzVFhPblFuTi1oUWQxbldWVGJKQmtZVDEwLXh6cG1ITWtYOGPSAb4BQVVfeXFMUExub3FxTWViaEtad1UzSm1XeWl5eW9KUDJBTkF0UWQzQ3dWbkNjMnNPV3hzQWFPZ3p1ZVM0QUlaeHZSYlZjaTBJRmZsMnZkNVNlNVY4VUE4dHVWVHRiLWI4RDhqa20yclJWcGRkS1BFSEVXX0hJZHpNeDlnMm5vWjRqVUVaaTd4SU9EWldvVWtYSjZtTG9ERjJWVlhoeHEzOFZJWXZhMXBCZTlqVHpOQV9KRlpaSnZnUF9TQWxHQQ?oc=5)
+
+2026-12-09
+
+Source: [IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSnVPZ2lKbmowOFZSYW9MRnhickU3eUd0WWhBNmpCZkI5MVl2SllOUy1NeGZmcDFrMEJjWXFEZ29GcTIwZzk3S3M3dGVRQmpLakNFRFZsQVVUNF9ZQVgwS3R3VVlGVEFXU18tMHVESVR4VzlPWHdlYkw5R1NaX1paMEhMb0h1WUdhNjhaczlLUzh3WWFoeTB3ZmFFS19vbUlzVFhPblFuTi1oUWQxbldWVGJKQmtZVDEwLXh6cG1ITWtYOGPSAb4BQVVfeXFMUExub3FxTWViaEtad1UzSm1XeWl5eW9KUDJBTkF0UWQzQ3dWbkNjMnNPV3hzQWFPZ3p1ZVM0QUlaeHZSYlZjaTBJRmZsMnZkNVNlNVY4VUE4dHVWVHRiLWI4RDhqa20yclJWcGRkS1BFSEVXX0hJZHpNeDlnMm5vWjRqVUVaaTd4SU9EWldvVWtYSjZtTG9ERjJWVlhoeHEzOFZJWXZhMXBCZTlqVHpOQV9KRlpaSnZnUF9TQWxHQQ?oc=5)
+
+---
 
 ### [Nearly 10,000 patients reveal what really works for knee arthritis pain - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9xbklOQ1lYdDRrSmVKMmhpTFlrRnNTdXNRX0t5RVFoemI4a1Fad3h3TXcxRFBMbmJac0tVaktPeTRmRXRMOUdPLVhLTXhGd0stMF85UWo0YUpaSWxVMFVOb1k1aFMwekk5azNLYmFFYw?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "sclerosi multipla (multiple sclerosis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about sclerosi multipla (multiple sclerosis). 30 articles, 2 related drugs."
+description: "Health news about sclerosi multipla (multiple sclerosis). 33 articles, 2 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # sclerosi multipla (multiple sclerosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about sclerosi multipla (multiple sclerosis)?">
-<strong>sclerosi multipla (multiple sclerosis)</strong> currently has <strong>30 news articles</strong> and 2 related drugs.
+<strong>sclerosi multipla (multiple sclerosis)</strong> currently has <strong>33 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “sclerosi multipla” a
 </ul>
 </div>
 
-## Related News (30)
+## Related News (33)
 
 ### [Myelin-clearing immune cells may stall cells needed for repair - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMitwFBVV95cUxPM3NMcG81bkdfbHlvc3hOWENPWkFvLVpnTU83RGFRRXJDZmI3XzQ1MXFkRTdjTGdsQnRmN2JhM0NyaFVpdndzQ2hHSEtEM2JFRUd5cDZZZW52N3FUWE5kRlozSWw1ZktIby1ob0daNkZfNGpIemxPZ3hQVVBQWUJQcnpVZEwzclJ2Z3lxUFgwNncwN2pzdHhiNXByZE9XM2xlWHdxVmVDX2lhcUVvWDZrNUxrU1hCM2s?oc=5)
 
@@ -45,6 +45,14 @@ Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBM
 2026-12-08
 
 Source: [Mondosanità](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQVJHQWxhVEN3cGN5Mkh4aE9fdVc5QnpCRDdVZjdPdE1rcS1Zd2J5dVlSZXhPcXcyeXh3dFM3dVhhUks4bmxwMFlSUVdKMVBrZjNXSEc5Nl81aWhIYUg1WHVlb3dSYzJ5VlFEZnNNZTZrNXlUYmh1LUgycVRIMENGa25rZDNVSzNYeEp0UjlUbk41eEpHUzh5bWpvX05aWHh2aC1nVjVaeXZFbllIaWRTNWdJb2g4bElSb2pEdzQ0dF9jZU9qNGdmNkEwR3ROVG9Hb2w3WUg1SXFJaTVPVEl2NW9n?oc=5)
+
+---
+
+### [FDA grants first marketing authorization for neurofilament light chain blood test to Siemens Healthineers for use in multiple sclerosis](https://news.google.com/rss/articles/CBMikAJBVV95cUxOMGpzUnZPVWhZczd0NGl6ZHZjVkhDUGR0TXRGQVJPa3FUd0FyOEMwcVJjVDJiVnBfRkhxVHVWSGhqLV9LRUFhUjJKZWp4bno1S0dWbjV1bVRFdS0tWFBzOWxucEY0dTU4NzNXZDhhYXJoM19WZlhEcUNtZEVka3d6OFRNTkVtc3RSaWdPSWlkRjF4S0RPbmNUQTFORmtIM2JOUjYweHFMS0hqWnlGY1NyWXVoOU0yMDRXSHpWVkV6dkJ6bGdJc1NaMDFmTjJaa3EzZ3dhdFNQQ29ZZHhKbDMxRVRuWkFGQ0tFckw2MU9PMXlHLWlOVVlUOXBwOXZ6OVEtLW0ydW80YWFxaHJkNS1haQ?oc=5)
+
+2026-12-08
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMikAJBVV95cUxOMGpzUnZPVWhZczd0NGl6ZHZjVkhDUGR0TXRGQVJPa3FUd0FyOEMwcVJjVDJiVnBfRkhxVHVWSGhqLV9LRUFhUjJKZWp4bno1S0dWbjV1bVRFdS0tWFBzOWxucEY0dTU4NzNXZDhhYXJoM19WZlhEcUNtZEVka3d6OFRNTkVtc3RSaWdPSWlkRjF4S0RPbmNUQTFORmtIM2JOUjYweHFMS0hqWnlGY1NyWXVoOU0yMDRXSHpWVkV6dkJ6bGdJc1NaMDFmTjJaa3EzZ3dhdFNQQ29ZZHhKbDMxRVRuWkFGQ0tFckw2MU9PMXlHLWlOVVlUOXBwOXZ6OVEtLW0ydW80YWFxaHJkNS1haQ?oc=5)
 
 ---
 
@@ -112,6 +120,14 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE95QWJ
 
 ---
 
+### [Off-label drug equally effective in MS with 6-month or 1-year dosing - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbTE5ajJqWVJRMDFNZEc2dGpHMlo3SWp4RHF4bDlUNnJHd1hyczZvMkxPLWpGZWx0Mkl6NkIwRVFhRnhUZnUycHhDRWVwVVBUQ05YOXdhUU9wQ24tWlc0X2pLYjh6NzJTX01qT2c0NFJyQ1dBY3NxRXdRanRfMFFkbmhWS29sYXRSYURGZGF3Sy1aLWp6NlQwb3dLRXRVZFF1Rko2REN5WUE2SGZ4LWVucHp1cHFoRVdraUNSY3d0bjR3UnVRN3lDZzVaLVc?oc=5)
+
+2026-12-05
+
+Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbTE5ajJqWVJRMDFNZEc2dGpHMlo3SWp4RHF4bDlUNnJHd1hyczZvMkxPLWpGZWx0Mkl6NkIwRVFhRnhUZnUycHhDRWVwVVBUQ05YOXdhUU9wQ24tWlc0X2pLYjh6NzJTX01qT2c0NFJyQ1dBY3NxRXdRanRfMFFkbmhWS29sYXRSYURGZGF3Sy1aLWp6NlQwb3dLRXRVZFF1Rko2REN5WUE2SGZ4LWVucHp1cHFoRVdraUNSY3d0bjR3UnVRN3lDZzVaLVc?oc=5)
+
+---
+
 ### [Actor Bagnato: "With Aism to defeat multiple sclerosis" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxPbS1wN2R0SGhXNjJac01lVUotM1NHZzBORUxDcG9kREpVWm9RVm10d1Y4SnhNa2p1eFVKbi1uRWEwT09HUHF1ZXFxUC1WRlA1OG45bEFJUFBOWUtsbzN1ZzFJN05pcDlBcnZSUjJZNTRGc2dJN1M5cjdDRlhhMVZxeERHSVE?oc=5)
 
 2026-12-04
@@ -157,6 +173,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxPc
 2026-12-04
 
 Source: [Chosunbiz](https://news.google.com/rss/articles/CBMilAFBVV95cUxOb0pZbGxsYXBHa1huUTFVUUZITXdDcU9zVGNBblZRT1hBZkxCY2hEa0V1V1UzMEpmYTRmbFJVTzE4NlBjWkd6MHVIN2FWdEFjdEZ3TGFqRjQxNllRdDVjbzRSRVlfYWFDZ0k5NjI1eHJKcUNEOXJqaXRKVy1feUYzcTAwTE51a01GbmpnekJaeHFEckZF0gGUAUFVX3lxTE5vSllsbGxhcEdrWG5RMVVRRkhNd0NxT3NUY0FuVlFPWEFmTEJjaERrRXVXVTMwSmZhNGZsUlVPMTg2UGNaR3owdUg3YVZ0QWN0RndMYWpGNDE2WVF0NWNvNFJFWV9hYUNnSTk2MjV4ckpxQ0Q5cmppdEpXLV95RjNxMDBMTnVrTUZuamd6Qlp4cURyRkU?oc=5)
+
+---
+
+### [Sciatic nerve microstructural alterations in relapsing-remitting multiple sclerosis assessed using a unified-readout multi-parametric quantitative MRI protocol: A pilot study](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVMzakctTjF4MklQbS1QZ3lSMWUtS3lYVWNkN0VkTklFOHdzRFdSbERNQldoaUlmWV9HMXA4QXVEYkpfeHpGemtBb3BxVnYwZ19kWFJZNW50NElmVERSYzJKQVczOTM0ZldWSGFCQlJjdjdpakozOFVaZldvNEU0UU02SE9NczJC?oc=5)
+
+2026-12-03
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVMzakctTjF4MklQbS1QZ3lSMWUtS3lYVWNkN0VkTklFOHdzRFdSbERNQldoaUlmWV9HMXA4QXVEYkpfeHpGemtBb3BxVnYwZ19kWFJZNW50NElmVERSYzJKQVczOTM0ZldWSGFCQlJjdjdpakozOFVaZldvNEU0UU02SE9NczJC?oc=5)
 
 ---
 

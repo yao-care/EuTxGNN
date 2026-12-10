@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about E coli outbreak (escherichia coli infection). 2 articles, 1 related drugs."
 permalink: /news/escherichia-coli-infection/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # E coli outbreak (escherichia coli infection) News
@@ -32,11 +32,11 @@ This page brings together the latest health news about “E coli outbreak” and
 
 ## Related News (2)
 
-### [E coli outbreak linked to Egypt holidays leaves one dead and dozens ill - The Independent](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUlozRUp6WXVGYmJIUkVoOUliMk9YMmp6U2tsMUNGRk1NSmFMTVNDSVgtWG9oR1hSRnJsWHY2V2JRUjM4TlJSaFlWd0I4NkJkOVdGTVk0T1gzQWN3bWVNd1k0RHZGZkZHaVJFV0VOSVNUYVdKS05iT0J3LWstVEVJRTFFVHRUR1pESFVGYlBvcy1ZU0JXZDUzMlNlTHdjeGlwR2FSQ09UVQ?oc=5)
+### [E coli outbreak linked to Egypt holidays leaves one dead and dozens ill](https://news.google.com/rss/articles/CBMif0FVX3lxTE1NNmVtc3NXTXpnbDFKaTYtb2h1cW0wRXdaaEV4NHZLbjh2bDJvb0dqekgxZUd0SnBiS2tLaUdSOXJQcEFqUGFJLUYtaTBiMzQwVHZldHdhSmU1eUtYUE9tSzlqRVJDVHIteHN2eWVwV1psMVFqVTVSSFM3SlN5Ukk?oc=5)
 
 2026-12-07
 
-Source: [The Independent](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUlozRUp6WXVGYmJIUkVoOUliMk9YMmp6U2tsMUNGRk1NSmFMTVNDSVgtWG9oR1hSRnJsWHY2V2JRUjM4TlJSaFlWd0I4NkJkOVdGTVk0T1gzQWN3bWVNd1k0RHZGZkZHaVJFV0VOSVNUYVdKS05iT0J3LWstVEVJRTFFVHRUR1pESFVGYlBvcy1ZU0JXZDUzMlNlTHdjeGlwR2FSQ09UVQ?oc=5)
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMif0FVX3lxTE1NNmVtc3NXTXpnbDFKaTYtb2h1cW0wRXdaaEV4NHZLbjh2bDJvb0dqekgxZUd0SnBiS2tLaUdSOXJQcEFqUGFJLUYtaTBiMzQwVHZldHdhSmU1eUtYUE9tSzlqRVJDVHIteHN2eWVwV1psMVFqVTVSSFM3SlN5Ukk?oc=5) · [The Independent](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUlozRUp6WXVGYmJIUkVoOUliMk9YMmp6U2tsMUNGRk1NSmFMTVNDSVgtWG9oR1hSRnJsWHY2V2JRUjM4TlJSaFlWd0I4NkJkOVdGTVk0T1gzQWN3bWVNd1k0RHZGZkZHaVJFV0VOSVNUYVdKS05iT0J3LWstVEVJRTFFVHRUR1pESFVGYlBvcy1ZU0JXZDUzMlNlTHdjeGlwR2FSQ09UVQ?oc=5)
 
 ---
 

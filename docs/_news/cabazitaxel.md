@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cabazitaxel. 10 predicted indications."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Cabazitaxel News
@@ -43,6 +43,46 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 </div>
 
 ## Related News (50)
+
+### [AI Tumor Slide Tool Predicted Late Breast Cancer Spread Beyond Oncotype Scores in 7,642 TAILORx Trial Patients - Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc1dNb1BZTFB2UmtYdmsxX2lRN2FfR3JZZGNWcWRFWmpRcXZWRDFwdURqdXptNU1jVUY4Njhrenh5c0swZ29UNV9DY192cm00ZzBNakdINGtKRjNrTjVCQnpXOHdBX0JPdFNxRDJENk9EY1o1bllPZG5zeGdhdGFQdTByOHU4dDEtbVc0?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc1dNb1BZTFB2UmtYdmsxX2lRN2FfR3JZZGNWcWRFWmpRcXZWRDFwdURqdXptNU1jVUY4Njhrenh5c0swZ29UNV9DY192cm00ZzBNakdINGtKRjNrTjVCQnpXOHdBX0JPdFNxRDJENk9EY1o1bllPZG5zeGdhdGFQdTByOHU4dDEtbVc0?oc=5)
+
+---
+
+### [Heparan sulfate both aids and traps Omicron BA.2.86 across cell models](https://news.google.com/rss/articles/CBMimwFBVV95cUxOamtoWVR1RHEwN3RTVEVKSlFpQXBlT1VyRjFlOHhjd0E5N2FXQU8taDJvT1VDLUxkUlFhLXlnNU1KZElHdHBpMGxBeHdIeFl0NHUycTk1UklrUF8zQWtDM2hlZjdyNlFJZjFvNUxlOWw5d3FQQkNJckQ1Yi1JRWQ1QlBqd1FfZTVBVlp5ZmMwajFiVTVYcmJmV1dWMA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOamtoWVR1RHEwN3RTVEVKSlFpQXBlT1VyRjFlOHhjd0E5N2FXQU8taDJvT1VDLUxkUlFhLXlnNU1KZElHdHBpMGxBeHdIeFl0NHUycTk1UklrUF8zQWtDM2hlZjdyNlFJZjFvNUxlOWw5d3FQQkNJckQ1Yi1JRWQ1QlBqd1FfZTVBVlp5ZmMwajFiVTVYcmJmV1dWMA?oc=5)
+
+---
+
+### [Adrian Lee։ Longitudinal ctDNA Tumor Fraction Captures Disease Dynamics and Survival Risk in Metastatic Breast Cancer](https://news.google.com/rss/articles/CBMibkFVX3lxTE4xUldpelZLTzg4Y3o4bDNIamk0LWtTeHRIa3lyVmJiM2w2dFRFQkJ3RG44VkxBSTlSNlpYaTh3bkJDRDhlanpwR1ZKVnVqNVNrVUF0Vzk0Z2gwdlBOM2FSSlB5ZlBILW5uOHBkTFFn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE4xUldpelZLTzg4Y3o4bDNIamk0LWtTeHRIa3lyVmJiM2w2dFRFQkJ3RG44VkxBSTlSNlpYaTh3bkJDRDhlanpwR1ZKVnVqNVNrVUF0Vzk0Z2gwdlBOM2FSSlB5ZlBILW5uOHBkTFFn?oc=5)
+
+---
+
+### [«La vita con l'Hiv, fate il test: credevo non capitasse a me» - Alto Adige](https://news.google.com/rss/articles/CBMinwFBVV95cUxNUEg0SmR0dmE5b3ZaLXBZRDRLamZ2RnI3bFRWWFlFeWFVMXBvMkd0SmlFa1hvYm5DcHgtUTV0blM2U0pqTkhmaWdDNFRaQ3N2d2FRVzFsLVhIMUNmRXpYM2k1MEQyOTV0bTJOd3FodE5CQW9YSXdhaU5vOURzbThlejllUG9xMm0tVFphOV9ON28xZUR5UTl1Uk9OVlp5WDA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Alto Adige](https://news.google.com/rss/articles/CBMinwFBVV95cUxNUEg0SmR0dmE5b3ZaLXBZRDRLamZ2RnI3bFRWWFlFeWFVMXBvMkd0SmlFa1hvYm5DcHgtUTV0blM2U0pqTkhmaWdDNFRaQ3N2d2FRVzFsLVhIMUNmRXpYM2k1MEQyOTV0bTJOd3FodE5CQW9YSXdhaU5vOURzbThlejllUG9xMm0tVFphOV9ON28xZUR5UTl1Uk9OVlp5WDA?oc=5)
+
+---
 
 ### [Bruker Lab Gains CAP Accreditation, CLIA Certification for Breast Cancer Assay - Clinical Lab Products](https://news.google.com/rss/articles/CBMiswFBVV95cUxOaDlqdDZweWFPRUpPT2dLMW42V0NkNXpBbklXY2F0YTIwZl9KNXlBMGVtOHBhdnFoU1ZIMDg1VVN5cDZhTTBZRkxZQzZkalJqdm9PYUk5TkxuUFZvSjJGLWpNUHpaRDJqZHg3NmpORHc4QzZYZDdjVlhhaWdjX0dfNHFvUjRHbTFuTGFmRHpnbXpQSHRLTVZrRVBFZ1V0UFBRNjE5cDNEOGZ2cWNvU0h1bVBoaw?oc=5)
 
@@ -191,16 +231,6 @@ Source: [Journalmed.de](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUVF
 <span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
 
 Source: [Mondosanità](https://news.google.com/rss/articles/CBMinwJBVV95cUxQdjhhNnJUNjc1TTVUeGd2TWl2eFUwOHVFY1ZoMWNNYy1oRTM0RThqYlhNUWM1b0FMV3NHd1FuLWY3Z0llVHN5R29GX1JlRTV4M29tQktrdjQ5MmpiVU13bk9KUDV4QWRrdm4yM1RWaFJvc094RkxKcmY0SnNwbzhOaUI5bVB0NktuYUhpd2MyY2JxelhwSXFBeEFTMl91akVJOXd4aE1yYk5TOWVmelFHRGptNXJGbEZCd2t6R2lnZW9ZdlVWMTlKZzhXbHZkeHYtRkkzMG1uZVNIaHo5LW1odGtPa3EwNEtIc3ZaeVRDZHIxOEhHbUJaVlBKY1FxLXhFaWwwa0k3RmNfRGNrazJEQXNSRmdNYVR3QXV3WXF6cw?oc=5)
-
----
-
-### [Wird der Zugang zu generischem Lenacapavir die Einschätzung der Gilead-Aktie verändern? - Simply Wall St](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQ255Y1JnbG9WcWFoR0p3TXkwRkRkd1lpTVJfN2Vya01LNFhBamhBNmlQdmpFUllrTVBXeUlCbTRyejh4ZUlodWpvbThxb2VlaVRKNERhMkdsMENZdkJzQ2o1SEk0U0ZOVnhzd1FzTGFXSGluYkVEZ0FZLThWR3ktOUNMX1pNUGRoei1vNkNwU0ZNcm43eXB0YUdUTUJvM1RTS2dtTnMyYmprQ3loTnZGWWd3MHBWYjgzaGNqbWJFRExYb3dTTlZIVUtFRV9DZmRzWHhJR1FoMlpfSURVd1NBZV9QVldIMEHSAewBQVVfeXFMTVBDRDFnQzlyT3hvcGh3ak9Vbm8xRUpfVUhwd1pWUEU0Nkx3Ty02aWhyTVVhYmxrSk1xaDBRSHpKdUp6cWRyaHR6bG4wazBISFJ0V09XaG5PMXVyM1RZMUNCTmFmSEkzZ2VLMlhwLTQwTW5mLThMVGpRSmtjdHowZmRuQVF6WG9XM2JtLU5meFJEYnVLWF9vTjB1VjRWakZocVYxZ3ZMTHB0VzZTR01IVXBhZmlpaXVpdjE4cy10aEdtVG9pX3VJbGtkVUxTcUVMMi1ENEdXdUFzeDFxaDUyaURZbnlzelFFYkpDN2c?oc=5)
-
-2026-12-05 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Simply Wall St](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQ255Y1JnbG9WcWFoR0p3TXkwRkRkd1lpTVJfN2Vya01LNFhBamhBNmlQdmpFUllrTVBXeUlCbTRyejh4ZUlodWpvbThxb2VlaVRKNERhMkdsMENZdkJzQ2o1SEk0U0ZOVnhzd1FzTGFXSGluYkVEZ0FZLThWR3ktOUNMX1pNUGRoei1vNkNwU0ZNcm43eXB0YUdUTUJvM1RTS2dtTnMyYmprQ3loTnZGWWd3MHBWYjgzaGNqbWJFRExYb3dTTlZIVUtFRV9DZmRzWHhJR1FoMlpfSURVd1NBZV9QVldIMEHSAewBQVVfeXFMTVBDRDFnQzlyT3hvcGh3ak9Vbm8xRUpfVUhwd1pWUEU0Nkx3Ty02aWhyTVVhYmxrSk1xaDBRSHpKdUp6cWRyaHR6bG4wazBISFJ0V09XaG5PMXVyM1RZMUNCTmFmSEkzZ2VLMlhwLTQwTW5mLThMVGpRSmtjdHowZmRuQVF6WG9XM2JtLU5meFJEYnVLWF9vTjB1VjRWakZocVYxZ3ZMTHB0VzZTR01IVXBhZmlpaXVpdjE4cy10aEdtVG9pX3VJbGtkVUxTcUVMMi1ENEdXdUFzeDFxaDUyaURZbnlzelFFYkpDN2c?oc=5)
 
 ---
 
@@ -384,6 +414,16 @@ Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBM
 
 ---
 
+### [Honduras: HIV: Medizinische Versorgung verbessern, Diskriminierung bekämpfen - Nachrichtenpool Lateinamerika](https://news.google.com/rss/articles/CBMirwFBVV95cUxOS1Rub0NjQVMySXpKWWtWWl9WZE55QUxOaGZMVVBkQ3hOZVdhc1lFbzJSY0U5dHNKanZCd1htUW1UNHp4YzFSaWdGeTljWXRCTktwX1hUMUgyX0xLUE9xdW1nZUR4Y0tsWEVUdTVMUDN2dGkwSzBZQzFTbGlIY2dkODhMWXdLTl9yTVNod20xcXkxWmd1WXhrOE9RVkRBTV92Y2thQ0JfWHJ1eUVZVV9n?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Nachrichtenpool Lateinamerika](https://news.google.com/rss/articles/CBMirwFBVV95cUxOS1Rub0NjQVMySXpKWWtWWl9WZE55QUxOaGZMVVBkQ3hOZVdhc1lFbzJSY0U5dHNKanZCd1htUW1UNHp4YzFSaWdGeTljWXRCTktwX1hUMUgyX0xLUE9xdW1nZUR4Y0tsWEVUdTVMUDN2dGkwSzBZQzFTbGlIY2dkODhMWXdLTl9yTVNod20xcXkxWmd1WXhrOE9RVkRBTV92Y2thQ0JfWHJ1eUVZVV9n?oc=5)
+
+---
+
 ### [High Court Aids Foreign Arbitration Evidence - William Fry](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcDg1VWJ4TDVuUFBMQlU4RTMxSU4wTmp1Nlluem0xTGc2dGZPMmo4bTduWUl0WGxOTG1zWUc5OUlOSVE5T3YwaS1QUjRKcXNkYU5LVTlhdnlYNDBNc2UzcFlJVWlwVDdQaTZ3WTZTRTBramtsVG5Nd0hVNnhLaXJyWXJ2c2I0VlVoeVE?oc=5)
 
 2026-12-04 <span class="news-indication-tag">AIDS</span>
@@ -501,46 +541,6 @@ Source: [Nottingham Local News](https://news.google.com/rss/articles/CBMinwFBVV9
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxPVVQ1VklqNHRCVVkySnNEdEpFbEFpZFlqN3hKT3BoVTZrdEk3M25xZ2ltaVpNVF9qV0t1MVhRQ0g0V1hOUHFBNURab3NXUUVvcFpPeUU3ZWRvYUsxS2ZFRGlzZ29qQW9MQm56R1pHMHNkRHQ5bXVLMnFyQWgxN2NwYU5iaw?oc=5)
-
----
-
-### [Cryoablation Tested Against Surgery in Early Breast Cancer](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbFJwRGtvTlFYTkpwcDZLT0VfT2tmY05vaFBWQ1pZc3BjSUhjTlJXN3ZtWlR2OW5RWjBfWHRNUEltRWpOTWFIZVIyU3IwbWw4YV9TMDk4MlZGYi10b1NicTJsYXNnR2VVYTJ4WkJRblZXTkNJZ1UzektJXzRfUjdhMEVucWFXQ3M2NGh6dTIwM1A1S0V3VEF3cW1vNUJzQXp0X2JWbVg3VGw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbFJwRGtvTlFYTkpwcDZLT0VfT2tmY05vaFBWQ1pZc3BjSUhjTlJXN3ZtWlR2OW5RWjBfWHRNUEltRWpOTWFIZVIyU3IwbWw4YV9TMDk4MlZGYi10b1NicTJsYXNnR2VVYTJ4WkJRblZXTkNJZ1UzektJXzRfUjdhMEVucWFXQ3M2NGh6dTIwM1A1S0V3VEF3cW1vNUJzQXp0X2JWbVg3VGw?oc=5)
-
----
-
-### [Breast Cancer Liquid Biopsy Market Forecast (2026–2036) - Future Market Insights](https://news.google.com/rss/articles/CBMihgFBVV95cUxPUjRZQWlCTnMzaDBxak5PaXRaMlkyTVNhYzdoSHF4RU5QeVdTSzlZLUllLVlfbHAtRVQ5a09CZ00zQzVuU1B3Wk4zMTYxN3psVWQyTUZac3g2VmNzcDhDdjF6R2FtYWVqN1Z4YldMYVl0UGpCcUVYTmlVbTFQNDlEbTY3MlNtQQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Future Market Insights](https://news.google.com/rss/articles/CBMihgFBVV95cUxPUjRZQWlCTnMzaDBxak5PaXRaMlkyTVNhYzdoSHF4RU5QeVdTSzlZLUllLVlfbHAtRVQ5a09CZ00zQzVuU1B3Wk4zMTYxN3psVWQyTUZac3g2VmNzcDhDdjF6R2FtYWVqN1Z4YldMYVl0UGpCcUVYTmlVbTFQNDlEbTY3MlNtQQ?oc=5)
-
----
-
-### [GLP-1 drugs show potential benefits beyond weight loss for breast cancer survivors](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdU5EVy15UThzSFhKNXFLX1ZhczRtd3J4RGtBaEVoYlNQZDRld1MzQV9UbTgtUFN1V1B2TWk1LUJXU0tZcXg0VTBxWEp5YjMxbTdlRm1FWkJ1Y1NMUFBLZmlZdUp3alQxNkY1S2NYSW85MjE2ZzFod2JVWUdUQnNPbDdCNjlPd0RuNlBCOU5KSENDS2tYdzJ0aC11Q2g4SHNOaW1USk5KVjkwNFpST2JObEJqeEd4MXhlbVZfbzFNSDRHMzZXTmUteVR3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdU5EVy15UThzSFhKNXFLX1ZhczRtd3J4RGtBaEVoYlNQZDRld1MzQV9UbTgtUFN1V1B2TWk1LUJXU0tZcXg0VTBxWEp5YjMxbTdlRm1FWkJ1Y1NMUFBLZmlZdUp3alQxNkY1S2NYSW85MjE2ZzFod2JVWUdUQnNPbDdCNjlPd0RuNlBCOU5KSENDS2tYdzJ0aC11Q2g4SHNOaW1USk5KVjkwNFpST2JObEJqeEd4MXhlbVZfbzFNSDRHMzZXTmUteVR3?oc=5)
-
----
-
-### [HIV/AIDS-Beratung und -Tests](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWFBVERGMVljQno5d2pkempxZ0hybE9wMjFuZmZsa3lVcVJ0YzB4OWJJcHhxSmJHczdrRDktWF9UMEp3bWR0S0pRVUVHRGJja1EzMzRPN2d4OF9CV0ZTSC1wRHVDV0pSNGMycGxUZEo4SGw3OXVNUlotS1hnY3lhdG1qMXNYcC1XLWVRakZNR2hPSk1vcUVlUDM4UzE3eGtEZGhUQnhqdDFLSEh3RmFfemtJRlBTcFo1eTZz?oc=5)
-
-2026-12-02 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [maenner.media](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWFBVERGMVljQno5d2pkempxZ0hybE9wMjFuZmZsa3lVcVJ0YzB4OWJJcHhxSmJHczdrRDktWF9UMEp3bWR0S0pRVUVHRGJja1EzMzRPN2d4OF9CV0ZTSC1wRHVDV0pSNGMycGxUZEo4SGw3OXVNUlotS1hnY3lhdG1qMXNYcC1XLWVRakZNR2hPSk1vcUVlUDM4UzE3eGtEZGhUQnhqdDFLSEh3RmFfemtJRlBTcFo1eTZz?oc=5)
 
 ---
 

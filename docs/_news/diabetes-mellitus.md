@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "diabetes (diabetes mellitus) News"
+title: "diabète (diabetes mellitus) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 50 articles, 10 related drugs."
+description: "Health news about diabète (diabetes mellitus). 50 articles, 10 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
-# diabetes (diabetes mellitus) News
+# diabète (diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 10 related drugs.
+<p class="key-answer" data-question="What news is there about diabète (diabetes mellitus)?">
+<strong>diabète (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “diabetes” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “diabète” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -35,6 +35,46 @@ This page brings together the latest health news about “diabetes” and lists 
 </div>
 
 ## Related News (50)
+
+### [Les médicaments antiobésité pourraient libérer une surface agricole énorme - 20 Minutes](https://news.google.com/rss/articles/CBMixwFBVV95cUxOWllDUWZqeTROSVByakYteFBXMUxrVFBrVGpQWjNfZVJZZ3JuNFNncmg3ZGZKa283MGx6aUZlS1V0WFNxNTVjYmNzXzBQNEgyMmJCTk0tTmZzck8yLU1JelRrUTlzWjY5RENCeHVKQnhtUFV2cjZwR2hhZUxyeGtRb3dsNU5iUnZET1VvdWZuaTV4VVlzWV9lQnBPekh6cURnVlBkaGdmRkRRUTRMQzFuQ0tQcTZpVDU4cmtsQlpnSmY1c2gteEtJ?oc=5)
+
+2026-12-09
+
+Source: [20 Minutes](https://news.google.com/rss/articles/CBMixwFBVV95cUxOWllDUWZqeTROSVByakYteFBXMUxrVFBrVGpQWjNfZVJZZ3JuNFNncmg3ZGZKa283MGx6aUZlS1V0WFNxNTVjYmNzXzBQNEgyMmJCTk0tTmZzck8yLU1JelRrUTlzWjY5RENCeHVKQnhtUFV2cjZwR2hhZUxyeGtRb3dsNU5iUnZET1VvdWZuaTV4VVlzWV9lQnBPekh6cURnVlBkaGdmRkRRUTRMQzFuQ0tQcTZpVDU4cmtsQlpnSmY1c2gteEtJ?oc=5)
+
+---
+
+### [Diabete, in Puglia sensori per la glicemia a più pazienti e meno burocrazia - Il Tirreno](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMGJJZmhVTElMY0R6Qy1yWWJQRXZWWWp4NjYxbVItUTBDOHRYcjd4aVJEOWs1ektjOVU5OHFvNk5tYVZ4S19yRi1VNmRGWnlSSjE0Tk12SzVJZVFWdVhjeHBTMWktOXFnZ204TDVjY0VWeU5kMWdYWUswVlJ4dHFlaXZ1OHVudXNjR3hhZWNwZEJxRGU1M0JTbGNlZDhKd0NMMFQ5aGZ1ZkJVQ0Njak9Pb0k2VG5LVmN6RHpqUTV6NllPaVFqbW1Zd0EwQVZjNFJJRUNQb3plZzlNMHFmSnNF?oc=5)
+
+2026-12-09
+
+Source: [Il Tirreno](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMGJJZmhVTElMY0R6Qy1yWWJQRXZWWWp4NjYxbVItUTBDOHRYcjd4aVJEOWs1ektjOVU5OHFvNk5tYVZ4S19yRi1VNmRGWnlSSjE0Tk12SzVJZVFWdVhjeHBTMWktOXFnZ204TDVjY0VWeU5kMWdYWUswVlJ4dHFlaXZ1OHVudXNjR3hhZWNwZEJxRGU1M0JTbGNlZDhKd0NMMFQ5aGZ1ZkJVQ0Njak9Pb0k2VG5LVmN6RHpqUTV6NllPaVFqbW1Zd0EwQVZjNFJJRUNQb3plZzlNMHFmSnNF?oc=5)
+
+---
+
+### [Diabete di tipo 2, mangiare in una finestra di nove ore può migliorare il controllo della glicemia - Sanità Informazione](https://news.google.com/rss/articles/CBMizAFBVV95cUxOUkhNUkJfdHhXU1Y3Z0tTUHFudFlrb3VwT2NVQjFYejNJWThWdkhHM3otM2FXbHF4UDdEYk5rUktwUGtrYTAwWnI3NDVLbENhX2dvdnNWRGRrTnIya1lCYVpKc1dlaG13NG9nVlVoaVdLT3J0Y3o3RVFHNTBnbGxXQS0zSjhzUHZlVUJNaXUwUHdweFlNeXMzdzFHeTZzV1NDU3d4LUhqNHVNZnJKVW50MVVtSHBiTk50b1JwZlFsSlZWbVJkamVvQ1hQWjg?oc=5)
+
+2026-12-09
+
+Source: [Sanità Informazione](https://news.google.com/rss/articles/CBMizAFBVV95cUxOUkhNUkJfdHhXU1Y3Z0tTUHFudFlrb3VwT2NVQjFYejNJWThWdkhHM3otM2FXbHF4UDdEYk5rUktwUGtrYTAwWnI3NDVLbENhX2dvdnNWRGRrTnIya1lCYVpKc1dlaG13NG9nVlVoaVdLT3J0Y3o3RVFHNTBnbGxXQS0zSjhzUHZlVUJNaXUwUHdweFlNeXMzdzFHeTZzV1NDU3d4LUhqNHVNZnJKVW50MVVtSHBiTk50b1JwZlFsSlZWbVJkamVvQ1hQWjg?oc=5)
+
+---
+
+### [De las patatas fritas a los envases: las sustancias que ingerimos y que pueden perjudicar nuestra salud cardiovascular - 20 Minutos](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV1N2UFF2TEZVM20yRXk4VVhUakhWNnJMVTA4WmNVenc5TjA1V0tqTVZxYmpZbm1ZV0xudkRGUXpYQ3poTmF5N0Roc1NId2QtTXJtSWtFUkEtbjN0NVR3OXdocHd6c2MwZGcyS2lMWjNFVkVVeFFzX0RBZEdMVlQ0YTA1UDVTWTVCOVJYMEQ0N1VTSkJaTHAySEhaa1d2SmFxMzVERzRleVJRakxnN2RoQkNYTm5QMmdKMjl3MlVHaUR6S2pUMzFLSm9hMEhORFlOaWVZWEFRYWlZMlJHMUJXME1yT0JLekMwMjZIYg?oc=5)
+
+2026-12-09
+
+Source: [20 Minutos](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV1N2UFF2TEZVM20yRXk4VVhUakhWNnJMVTA4WmNVenc5TjA1V0tqTVZxYmpZbm1ZV0xudkRGUXpYQ3poTmF5N0Roc1NId2QtTXJtSWtFUkEtbjN0NVR3OXdocHd6c2MwZGcyS2lMWjNFVkVVeFFzX0RBZEdMVlQ0YTA1UDVTWTVCOVJYMEQ0N1VTSkJaTHAySEhaa1d2SmFxMzVERzRleVJRakxnN2RoQkNYTm5QMmdKMjl3MlVHaUR6S2pUMzFLSm9hMEhORFlOaWVZWEFRYWlZMlJHMUJXME1yT0JLekMwMjZIYg?oc=5)
+
+---
+
+### [Proaktives Blutzuckermanagement im stressigen Alltag.](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRTNFMlp4WFFjS3p3Y2ZpVHFjbVR3NHBWdGh4ODUwMklrLWE3QlZFeGp3Rko2ZmRBcGtzNndEZm83REVZc0VNRS14YmktbWROczVBMTRES1dsNVk2cG9lMHdGd1hNMGMzOTNVUXpqVWE3R3dwc0hFNHZQMzZhRlgyNXdpTGY?oc=5)
+
+2026-12-09
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRTNFMlp4WFFjS3p3Y2ZpVHFjbVR3NHBWdGh4ODUwMklrLWE3QlZFeGp3Rko2ZmRBcGtzNndEZm83REVZc0VNRS14YmktbWROczVBMTRES1dsNVk2cG9lMHdGd1hNMGMzOTNVUXpqVWE3R3dwc0hFNHZQMzZhRlgyNXdpTGY?oc=5)
+
+---
 
 ### [¿Va la IA a reducir la presión asistencial ante el aumento de pacientes con diabetes?](https://news.google.com/rss/articles/CBMiogFBVV95cUxPdDlJaVM1cnd6Y1NYLW95MUJFd0RmZzlTNzR5MlJMQ2VnU0MzY3Q3QkcyY0RxTW5nTjlSTVByaXRsNVZfVkdibnNKclo5MWx6eVFjV2tnRTZmcWZBdGNfek54TllNM2VLV0Y4T2lNbW80ZUJGa3IzRFZBanYwWkRveFhLUTRyN3hfdkpnT2RaSWdiYk9WWHNtR1ppZ1E5eGFXOWc?oc=5)
 
@@ -393,46 +433,6 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMUJ
 2026-12-03
 
 Source: [20 Minutos](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWjBjdE1SU3M3b19rVDFrLTZWa1h2UV9LY1ZUMXV4YUtINVJWXzEzT0ViUWQzems2XzdTZWphSGJpU1p0MGlZaGRoNjY3cml5dk1KejhzVFd1a25fUTJzdjM3R3lZNVRsdFZKY0M4MlRUMEZ0SF9VT0Y3Z2h6LWExeFhycVZOMnNGMGx6NFRQMnIxUG1fd2JOMGZwaXdWNVlMdEM2WlZDWXFCVEFjV29MQWlqcDdiU2Q2ZTZwWEQtLXROOW5VdlNQQ25PT0lTZ0lmU1JtQ2x6eHc?oc=5)
-
----
-
-### [Updated dialysis guideline recommends wider use of continuous glucose monitoring - The Diabetes Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3duekdXNmNPUHJVU1MwYUNkZEdMRWJVTm0tYXlrMkZYT2JDZTBtRXJubUZjUlVBbkg2LTZOd2d0SklET2tBWWhRdlhtZ2VWTGllcTY0S0Vhc3JhLXpfcTVCUllTNUFVXzF6QUdaRW1MdGNzZ0FoUm83Ym9fNkN1OE5VT3otTlJyUFRPY0l4NlN2aTZQeXMxZ2UyNk53djA5anBYWG5Tbk1peC1saGc?oc=5)
-
-2026-12-03
-
-Source: [The Diabetes Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3duekdXNmNPUHJVU1MwYUNkZEdMRWJVTm0tYXlrMkZYT2JDZTBtRXJubUZjUlVBbkg2LTZOd2d0SklET2tBWWhRdlhtZ2VWTGllcTY0S0Vhc3JhLXpfcTVCUllTNUFVXzF6QUdaRW1MdGNzZ0FoUm83Ym9fNkN1OE5VT3otTlJyUFRPY0l4NlN2aTZQeXMxZ2UyNk53djA5anBYWG5Tbk1peC1saGc?oc=5)
-
----
-
-### [Diabete, in Italia bene l'assistenza ma ancora lacune nell'organizzazione](https://news.google.com/rss/articles/CBMimAJBVV95cUxQaFdHRm1NSGwtVEZuQW8tNDBabGJ6bFNGMnVyR1RYRk0zZktIUzQ0ZjVOWXB5LVdpMUs0TFhDOGt5NnNmbjY1YUM4UmZ2aUlKa21lOWg3VkpMemFobFZMQVB3LWdBYS1lQXJGWWhtSVYyUEU5OFRPRkc0UEtvR09sYXlSZTl1YTZQVWMwMXJGbzltUHBpeEpULTMzUEFXRnNha0Nzd09vNjViUTlxaGd5QThFZ0RXOHJTck9jNlppdzl0eEl5WVM0bmhjLXlENTBDZkpZZmNPdk4yRkZDSU02em9HVk9SbzdQTEJWU2xETVlaWFRPZWhEbHBxZ09kcXRRaU9GQ241bHVVYnNaMFdzSGR3cHg5eVB5?oc=5)
-
-2026-12-03
-
-Source: [ANSA](https://news.google.com/rss/articles/CBMimAJBVV95cUxQaFdHRm1NSGwtVEZuQW8tNDBabGJ6bFNGMnVyR1RYRk0zZktIUzQ0ZjVOWXB5LVdpMUs0TFhDOGt5NnNmbjY1YUM4UmZ2aUlKa21lOWg3VkpMemFobFZMQVB3LWdBYS1lQXJGWWhtSVYyUEU5OFRPRkc0UEtvR09sYXlSZTl1YTZQVWMwMXJGbzltUHBpeEpULTMzUEFXRnNha0Nzd09vNjViUTlxaGd5QThFZ0RXOHJTck9jNlppdzl0eEl5WVM0bmhjLXlENTBDZkpZZmNPdk4yRkZDSU02em9HVk9SbzdQTEJWU2xETVlaWFRPZWhEbHBxZ09kcXRRaU9GQ241bHVVYnNaMFdzSGR3cHg5eVB5?oc=5)
-
----
-
-### [GLP-1s Can Reduce Muscle Mass, but Can Protein Help?](https://news.google.com/rss/articles/CBMinAFBVV95cUxPelozQUxFVnh5NHVFYzZINElla1d4NEo2S0dkSExQNWhHOWxNSExMVVhtNUZCUGNxelFIRTdJcG1wRWNxdjMteHJUMkpETk93NmdmNUoyS0cxYXBDWldzTDVFcDU2RXNaeVZMOFdCN2I4NnVxVnB4amZkTDhld2hHb2g0VFNqOG5fMW11WTNOQ2hub2ZBVDlXdU1OMVE?oc=5)
-
-2026-12-03
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxPelozQUxFVnh5NHVFYzZINElla1d4NEo2S0dkSExQNWhHOWxNSExMVVhtNUZCUGNxelFIRTdJcG1wRWNxdjMteHJUMkpETk93NmdmNUoyS0cxYXBDWldzTDVFcDU2RXNaeVZMOFdCN2I4NnVxVnB4amZkTDhld2hHb2g0VFNqOG5fMW11WTNOQ2hub2ZBVDlXdU1OMVE?oc=5)
-
----
-
-### [AI-measured retinal vessel features flag diabetic eyes likely to need treatment - Ophthalmology Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT18wT3VoTDkwVjFjTXlaNFl4M2hoS0FTX0JWOEotQW9ySkYzWDZmcEpveEt1TlVscW4xVzVnTlpRbHpsX1hnZEhrRDAyZTBZeDc2WC10cUVlaC1lUG1qSVZubDlqMjZmLXlhUlN1SDR4bVRfa25ncXpyR0EwUkRiMTVLSFIzUGhCSWNsM253blhrZmVTT3ZYV3RvNm9OZ09iZGd0cHQ2RW9DdXp4SXJrWlBWTDBISndJV1hj?oc=5)
-
-2026-12-03
-
-Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT18wT3VoTDkwVjFjTXlaNFl4M2hoS0FTX0JWOEotQW9ySkYzWDZmcEpveEt1TlVscW4xVzVnTlpRbHpsX1hnZEhrRDAyZTBZeDc2WC10cUVlaC1lUG1qSVZubDlqMjZmLXlhUlN1SDR4bVRfa25ncXpyR0EwUkRiMTVLSFIzUGhCSWNsM253blhrZmVTT3ZYV3RvNm9OZ09iZGd0cHQ2RW9DdXp4SXJrWlBWTDBISndJV1hj?oc=5)
-
----
-
-### [Diabete. Dal 31 dicembre cessa la commercializzazione dell’insulina NovoMix 50. L’avviso dell’Aifa - Quotidiano Sanità](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVkp0NDdlZWxOQThBMlJzWVJUSjVRRjZZZm0xc05KUThPX1B2dHN2M0VRZnZIYVZyYm5YQmhvSGZnOFg2R05KNjktcE95R2JpVkxLak1BOG9EYnZtNVJsNzFyRG43QWIxYUc5dkNDc2MwSlRiVWEwX2ZCWlBmZkFBdEZsQmk1am1VaEFVU2Q1dW0tdXdrY3NUMlk3Q003NnVqQUd1Y3lENE5ja1B1QmhDVGM5eTc1RU16X3JSOFJTb0NKTldSMzYxVUNVT1FnQTR5Zk12TTB2TXFScjBU?oc=5)
-
-2026-12-03
-
-Source: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVkp0NDdlZWxOQThBMlJzWVJUSjVRRjZZZm0xc05KUThPX1B2dHN2M0VRZnZIYVZyYm5YQmhvSGZnOFg2R05KNjktcE95R2JpVkxLak1BOG9EYnZtNVJsNzFyRG43QWIxYUc5dkNDc2MwSlRiVWEwX2ZCWlBmZkFBdEZsQmk1am1VaEFVU2Q1dW0tdXdrY3NUMlk3Q003NnVqQUd1Y3lENE5ja1B1QmhDVGM5eTc1RU16X3JSOFJTb0NKTldSMzYxVUNVT1FnQTR5Zk12TTB2TXFScjBU?oc=5)
 
 ---
 

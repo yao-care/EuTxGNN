@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Teprotumumab. 10 predicted indications."
 permalink: /news/teprotumumab/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Teprotumumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Teprotumumab?">
-<strong>Teprotumumab</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Teprotumumab</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Teprotumumab with the latest
 <p><a href="{{ '/drugs/teprotumumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Non-binary identity explained: a personal journey through gender diversity, Turner syndrome, and self-discovery ✨ #Nonbinary #GenderDiversity #TurnerSyndrome #MentalHealth - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQR1lfZHNIZ3QzUWpKTkpFcjd2UWNpcDFzTnJTNUdBdUIta2VrT21hZkNCVlBORHd3bHBxTElVaVJTNTN3LUh6TEdqMTNoUjRoUkJfSG9wZ2xUX3VrWTA1SGNzVlpicy1qdFo5dFkyQkVROG0xYzVFckV1ajBSbTlfLWcwZjAyTDVuRXUwaUNoYXBYdkxDZjdVeGY4bm0xd1NJTnZyNm9idFhlYzdJMk5LcnRyMWpXelRzbVl1OUVFbS0zeGxKLTJ5MjlRbElyTTFLVWJnam1xc25QNk5JeUEtWFdxQzMxSGJIZUxvWFF4M0JlTUFZT0Q0OGlFb2tLRmpWcXlEQk9NY0s0T0FrRFhvMGxRM29UemhuZnoyWHpBYnlZVjBOZGJrbE9iQlFGbEwzV2tycFVxd3lVenExRFpJaEU5N2RpUHJv?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Turner syndrome</span>
+
+<span class="news-basis">Link: “Turner syndrome” → predicted indication “monosomy X” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQR1lfZHNIZ3QzUWpKTkpFcjd2UWNpcDFzTnJTNUdBdUIta2VrT21hZkNCVlBORHd3bHBxTElVaVJTNTN3LUh6TEdqMTNoUjRoUkJfSG9wZ2xUX3VrWTA1SGNzVlpicy1qdFo5dFkyQkVROG0xYzVFckV1ajBSbTlfLWcwZjAyTDVuRXUwaUNoYXBYdkxDZjdVeGY4bm0xd1NJTnZyNm9idFhlYzdJMk5LcnRyMWpXelRzbVl1OUVFbS0zeGxKLTJ5MjlRbElyTTFLVWJnam1xc25QNk5JeUEtWFdxQzMxSGJIZUxvWFF4M0JlTUFZT0Q0OGlFb2tLRmpWcXlEQk9NY0s0T0FrRFhvMGxRM29UemhuZnoyWHpBYnlZVjBOZGJrbE9iQlFGbEwzV2tycFVxd3lVenExRFpJaEU5N2RpUHJv?oc=5)
+
+---
 
 ### [Baptist Health Paducah to offer sclerotherapy treatment for spider, varicose veins - The Paducah Sun](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVHRISzNqVWs4eGVWU1lNRzROaHduRk52TFU1TEZUNDdIeGRWTHYtblpsYjZiNmpWSDM2alFvckI1eUt4WFkyTXhHRzFhTlBjSG5XRlZCTFFERTlCaENkNmhGa3RMVzM0akZYSmR0OTFRRTNOMEZqaFFQOXRsT1MtRW5YUHhkbktOUkIyRUdFNFhVakUxNkRQODhBRUdOM1lDT09SN2cwaHgwVzdhcVRpLVBvTENXcldQem02ZWQtMG5DVnFFdWdSdmF4R0VCR181VXJuazYzRGZJOTZ0bzhuWFlsR0lIWkJnT3JkNmt3NVl5eS1yaXc?oc=5)
 

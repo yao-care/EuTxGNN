@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 10 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Tecovirimat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,15 +42,15 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (9)
 
-### [E coli outbreak linked to Egypt holidays leaves one dead and dozens ill - The Independent](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUlozRUp6WXVGYmJIUkVoOUliMk9YMmp6U2tsMUNGRk1NSmFMTVNDSVgtWG9oR1hSRnJsWHY2V2JRUjM4TlJSaFlWd0I4NkJkOVdGTVk0T1gzQWN3bWVNd1k0RHZGZkZHaVJFV0VOSVNUYVdKS05iT0J3LWstVEVJRTFFVHRUR1pESFVGYlBvcy1ZU0JXZDUzMlNlTHdjeGlwR2FSQ09UVQ?oc=5)
+### [E coli outbreak linked to Egypt holidays leaves one dead and dozens ill](https://news.google.com/rss/articles/CBMif0FVX3lxTE1NNmVtc3NXTXpnbDFKaTYtb2h1cW0wRXdaaEV4NHZLbjh2bDJvb0dqekgxZUd0SnBiS2tLaUdSOXJQcEFqUGFJLUYtaTBiMzQwVHZldHdhSmU1eUtYUE9tSzlqRVJDVHIteHN2eWVwV1psMVFqVTVSSFM3SlN5Ukk?oc=5)
 
 2026-12-07 <span class="news-indication-tag">E coli outbreak</span>
 
 <span class="news-basis">Link: “E coli outbreak” → predicted indication “escherichia coli infection” (L5)</span>
 
-Source: [The Independent](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUlozRUp6WXVGYmJIUkVoOUliMk9YMmp6U2tsMUNGRk1NSmFMTVNDSVgtWG9oR1hSRnJsWHY2V2JRUjM4TlJSaFlWd0I4NkJkOVdGTVk0T1gzQWN3bWVNd1k0RHZGZkZHaVJFV0VOSVNUYVdKS05iT0J3LWstVEVJRTFFVHRUR1pESFVGYlBvcy1ZU0JXZDUzMlNlTHdjeGlwR2FSQ09UVQ?oc=5)
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMif0FVX3lxTE1NNmVtc3NXTXpnbDFKaTYtb2h1cW0wRXdaaEV4NHZLbjh2bDJvb0dqekgxZUd0SnBiS2tLaUdSOXJQcEFqUGFJLUYtaTBiMzQwVHZldHdhSmU1eUtYUE9tSzlqRVJDVHIteHN2eWVwV1psMVFqVTVSSFM3SlN5Ukk?oc=5) · [The Independent](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUlozRUp6WXVGYmJIUkVoOUliMk9YMmp6U2tsMUNGRk1NSmFMTVNDSVgtWG9oR1hSRnJsWHY2V2JRUjM4TlJSaFlWd0I4NkJkOVdGTVk0T1gzQWN3bWVNd1k0RHZGZkZHaVJFV0VOSVNUYVdKS05iT0J3LWstVEVJRTFFVHRUR1pESFVGYlBvcy1ZU0JXZDUzMlNlTHdjeGlwR2FSQ09UVQ?oc=5)
 
 ---
 
@@ -81,16 +81,6 @@ Source: [MLive.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbDlFdnl
 <span class="news-basis">Link: “mumps” → predicted indication “mumps infectious disease” (L5)</span>
 
 Source: [UA.NEWS](https://news.google.com/rss/articles/CBMixgFBVV95cUxNb05RYmpPRjlRdG9HTWNTZDFpdldMcnBITlNXdUMzNGZ1M2h6eDl1czFmOEQyLU5HckFMNXJFd3hLRm1XdzUyQ0Zremd6Y09pMXBJQ1dJM2VlU0NHdHFIWGc3ekl6STlJandzQ1B0TDBzemVaQTNtRTlIbThTUXZGWnBndDYya1FnQkZTR01FQ2Y3azNuc2U1ODJvTVhxdTUweXdPR05aZ1huMHd3Sk1Nc0ktb0FVdEgtVkVYVHM2eS1rS0lleEE?oc=5)
-
----
-
-### [Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report - Ars Technica](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdmhaTkYtSktQYjJNV3lEa0lFS0FVRXlLblNkTWMwWGZySWVwLW84R1pGcDZHUWF6WG9pQ1BoQUtNbmJmRW5HRk1OM0ZoNGZWaEJqNlE2Tl8tNW84eFByeWFCd0lqaU16cXh2MTgzM3k4N0NRTF9MYW93bUZCWTZ2UXc1OURWR3BKZEFKYWd1My1hQXB3YTVpU2taaXJKRWp1Ml9sY016U3ZsUTJRbGdXcA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">mumps</span>
-
-<span class="news-basis">Link: “mumps” → predicted indication “mumps infectious disease” (L5)</span>
-
-Source: [Ars Technica](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdmhaTkYtSktQYjJNV3lEa0lFS0FVRXlLblNkTWMwWGZySWVwLW84R1pGcDZHUWF6WG9pQ1BoQUtNbmJmRW5HRk1OM0ZoNGZWaEJqNlE2Tl8tNW84eFByeWFCd0lqaU16cXh2MTgzM3k4N0NRTF9MYW93bUZCWTZ2UXc1OURWR3BKZEFKYWd1My1hQXB3YTVpU2taaXJKRWp1Ml9sY016U3ZsUTJRbGdXcA?oc=5)
 
 ---
 

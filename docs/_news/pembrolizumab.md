@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pembrolizumab. 9 predicted indications."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Pembrolizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Pembrolizumab?">
-<strong>Pembrolizumab</strong> currently has <strong>17 news articles</strong>, with 9 predicted indications.
+<strong>Pembrolizumab</strong> currently has <strong>16 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Pembrolizumab with the lates
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (16)
 
 ### [Preliminary lab tests found melanoma colonies had 40% of untreated colonies’ survival after two genes were silenced. - Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeTJiNGVjcEJ0RnpZSkJvV3ExdWpYMURZeDRHcEhYMmlkZUNTWjZNN2NXeE1PU3BsZ05hWFg1b2ZBakFQaXRBZVI1ZGtUVHJrNkRlbDJoY0hDZFVfNV9uak9IWlNQeFlpU3paekc3ZUQ2UU5Td1JsY0lhSGthTFNhVkVOQjlVQlhCUU9ISWFUYW9aV0JTQnJhZW5ZSmhWcWtSUXg4WU12Vmc2bk5IOVlscVhMMGE2bnVNQk9xWDd2X3Y?oc=5)
 
@@ -200,16 +200,6 @@ Source: [The Times](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeUZvaGt
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [The Telegraph](https://news.google.com/rss/articles/CBMimAFBVV95cUxORlQxbkZTalZudTBHa1FURVVGX1RvMnBiLS05WjhBc2tMT0VkRWxRSjF2VDFKU3JuZng2RE0xU2N2Q2lQT1czc1hGTHJvRWl3a0lQT2ladTFlVjRjNkxUYlhhZVBQVjFfbVR0Z0ViYmRsT3BGYlNtc2hnbGRpblowX0pjc0RIQ1U2MW85VDNwYTRCajBPdTdFVQ?oc=5)
-
----
-
-### [Muskelinvasives Urothelkarzinom: Neue perioperative Therapieoption mit guten Ergebnissen - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeFd6VWZYM3FBbnk1VkpQTTdtVnRQSTd3ZXF3Ql9oamQ0QjdmcC0wYVhXSC12NktYLVU5MXVsdWpzdTNNcU5nT0V2Ml84cWlZMTV0QnNLd0l3WGRfd0RocUJnaE15dF84NWtPNFNqQk1Xd1J5QTR6RGo4Nzc0aG1GRy1oOGR0dWVfcW9oWl9FSzItVl9Zam5yTnFjcGZDZXpVOUFJdUQwTjkyUTR4aVRKWFljc2dpbnd0Qy1zOTduWUNOczlvaVdzdUNsblpwbndVemN5WkllUkNCU2xmNk5GNkowSmhIby1CSDdVTg?oc=5)
-
-2026-11-09 <span class="news-drug-tag">Enfortumab Vedotin</span> <span class="news-drug-tag">Pembrolizumab</span>
-
-<span class="news-basis">Link: “pembrolizumab” → the news mentions this drug</span>
-
-Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeFd6VWZYM3FBbnk1VkpQTTdtVnRQSTd3ZXF3Ql9oamQ0QjdmcC0wYVhXSC12NktYLVU5MXVsdWpzdTNNcU5nT0V2Ml84cWlZMTV0QnNLd0l3WGRfd0RocUJnaE15dF84NWtPNFNqQk1Xd1J5QTR6RGo4Nzc0aG1GRy1oOGR0dWVfcW9oWl9FSzItVl9Zam5yTnFjcGZDZXpVOUFJdUQwTjkyUTR4aVRKWFljc2dpbnd0Qy1zOTduWUNOczlvaVdzdUNsblpwbndVemN5WkllUkNCU2xmNk5GNkowSmhIby1CSDdVTg?oc=5)
 
 ---
 

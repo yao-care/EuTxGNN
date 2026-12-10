@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "childhood dementia (sanfilippo syndrome) News"
+title: "Sanfilippo (sanfilippo syndrome) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about childhood dementia (sanfilippo syndrome). 5 articles, 2 related drugs."
+description: "Health news about Sanfilippo (sanfilippo syndrome). 11 articles, 2 related drugs."
 permalink: /news/sanfilippo-syndrome/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
-# childhood dementia (sanfilippo syndrome) News
+# Sanfilippo (sanfilippo syndrome) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about childhood dementia (sanfilippo syndrome)?">
-<strong>childhood dementia (sanfilippo syndrome)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about Sanfilippo (sanfilippo syndrome)?">
+<strong>Sanfilippo (sanfilippo syndrome)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “childhood dementia” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Sanfilippo” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,13 +30,61 @@ This page brings together the latest health news about “childhood dementia” 
 </ul>
 </div>
 
-## Related News (5)
+## Related News (11)
+
+### [Zafinofusp Alfa Meets Primary Biomarker End Point in Phase 1/2 Study for Sanfilippo Syndrome Type A](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSDNCZzhpVU1YX0ZBTmgxdnRwdDVGM3hVY3FybGdKV25xVFJkY180MUhWZEZqTnRYUGVldlY1RDJPR1ROUUhBTkI4ZTB4U1dQMS1IeU5HNGdjNU9NRFRvMFVNak5JQWxpNFhhaVNNTVh0RktsX0pDYzZPdElySnE1RE9sYUZ4VWhVR2s5QXoySFA5Z3NkbnpnejM1bDBlZ3d1a0JuYTRTREFvSEFkeGwwOTFudHlDUWktV0U5RGhnbkRINGxZT2c?oc=5)
+
+2026-12-09
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSDNCZzhpVU1YX0ZBTmgxdnRwdDVGM3hVY3FybGdKV25xVFJkY180MUhWZEZqTnRYUGVldlY1RDJPR1ROUUhBTkI4ZTB4U1dQMS1IeU5HNGdjNU9NRFRvMFVNak5JQWxpNFhhaVNNTVh0RktsX0pDYzZPdElySnE1RE9sYUZ4VWhVR2s5QXoySFA5Z3NkbnpnejM1bDBlZ3d1a0JuYTRTREFvSEFkeGwwOTFudHlDUWktV0U5RGhnbkRINGxZT2c?oc=5)
+
+---
+
+### [DNLI's Sanfilippo Syndrome Drug Meets Primary Goal in Phase I/II Study](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTmZaVi1vamM1eEswWWFRajFCQnhpZjA1cnF3TG1OT0hoeEg2V25mYzhaaEtzRGRhaTlOSG4xbDEwWVQyOWlkcHlPMHlWYzRSaTJxNDhZbjV2YnhnWTd1VHJ0aDlVN2dRYUFDdEh2cHBEUDlfajBidmtvVGg3QTgtOTRCbDFoNURidXRkb2YtVjdMekdqQ2NaUzZXYVpTaHM?oc=5)
+
+2026-12-08
+
+Source: [Nasdaq](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTmZaVi1vamM1eEswWWFRajFCQnhpZjA1cnF3TG1OT0hoeEg2V25mYzhaaEtzRGRhaTlOSG4xbDEwWVQyOWlkcHlPMHlWYzRSaTJxNDhZbjV2YnhnWTd1VHJ0aDlVN2dRYUFDdEh2cHBEUDlfajBidmtvVGg3QTgtOTRCbDFoNURidXRkb2YtVjdMekdqQ2NaUzZXYVpTaHM?oc=5)
+
+---
+
+### [Denali cues up 2027 filing for Sanfilippo type A therapy](https://news.google.com/rss/articles/CBMigwFBVV95cUxNMk1Xei1uTVZtNkRqMXBrMk1TblhlTHFpMS13U3dZejdkSWFKMEg5VWk0enpGQWk1djhrRzNFY05yZFJDczg5cHdFeHFralJPR0F6V0dTOW1jZUd5N1pCSEZOb1N6Y0VreGRocnZBdm55LUx5ZnVBR2l0aUg1ci0xRW5DZw?oc=5)
+
+2026-12-08
+
+Source: [pharmaphorum](https://news.google.com/rss/articles/CBMigwFBVV95cUxNMk1Xei1uTVZtNkRqMXBrMk1TblhlTHFpMS13U3dZejdkSWFKMEg5VWk0enpGQWk1djhrRzNFY05yZFJDczg5cHdFeHFralJPR0F6V0dTOW1jZUd5N1pCSEZOb1N6Y0VreGRocnZBdm55LUx5ZnVBR2l0aUg1ci0xRW5DZw?oc=5)
+
+---
+
+### [Denali targets 2027 Sanfilippo A BLA after >90% drop in CSF heparan sulfate](https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3h3T0xhMDZvRHFFb1Fka0E2N01JR0NHSndjQlhRM0JVd3dKTjNSRWt6UDFHcUotc0lIdU1XRktmR0lyR01YaXFac1BhbnVacGtjTktROXlvTXZBVFkyZ1ZteUNyanZwSEhEWkhvQ3RZT2FtNEdLWU5zM2poZHItRlRrZw?oc=5)
+
+2026-12-08
+
+Source: [AllSci](https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3h3T0xhMDZvRHFFb1Fka0E2N01JR0NHSndjQlhRM0JVd3dKTjNSRWt6UDFHcUotc0lIdU1XRktmR0lyR01YaXFac1BhbnVacGtjTktROXlvTXZBVFkyZ1ZteUNyanZwSEhEWkhvQ3RZT2FtNEdLWU5zM2poZHItRlRrZw?oc=5)
+
+---
+
+### [Denali eyes 2027 filing for Sanfilippo drug after pivotal readout - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VVW5PYU5EVlhjdGtvcDVYMlJ0TjYtU29VcEdSWlk5S2lRelVHdnhtb3hObE13Y0gtVUltdWFjZE5ndDhnYmhadHFacXoyVkxTTTE4?oc=5)
+
+2026-12-07
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VVW5PYU5EVlhjdGtvcDVYMlJ0TjYtU29VcEdSWlk5S2lRelVHdnhtb3hObE13Y0gtVUltdWFjZE5ndDhnYmhadHFacXoyVkxTTTE4?oc=5)
+
+---
 
 ### [A Michigan Mom Says Her 8-Year-Old Has ‘Childhood Dementia' and Could Lose the Ability to Walk, Talk and Recognize Her Parents. Her Dad Left His Job to Fight for a Cure - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgJBVV95cUxNdEJERlF2Ukx5dXVNWWdZcmJLZ25fWGUycmtDVFMzQnAwSVBXRE5EazJxQnNzRTJRdEdBYmdxMUo4ei1GZENsejRQQ1BNelF5WU1qOEdzYmtUN0hONlJfOElULVE0S2lOZlJSOTFNTEJsUkFYLUNCTE9UQjdFTWhjY0I4NlQ2UUVReXdVY1E3Y25Fc2NfeGx3QmRFX2EwbDVMQlFFd0dtajJXcmpEamtLY2dZZVVlUmFmTWwzMkZjLXo5a0hUV1BiMkU5Wk5oN1l4T1dUU0tXUjEyTUdpdTk0ME9pOEt5YzR3NlU3X1BYa3RnalhuUTQ5aXBWUm1GNW5nR09tUHVhZEI0Y2tZX0FuT1dqb1JKMkkyRmVfaEJwTWp4Ukd0eGI1UzJBLUoyRGFWRzhfdFRfLW91YmQ5dlFURnd0VnFRb2JvNDhBTTBB?oc=5)
 
 2026-12-06
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgJBVV95cUxNdEJERlF2Ukx5dXVNWWdZcmJLZ25fWGUycmtDVFMzQnAwSVBXRE5EazJxQnNzRTJRdEdBYmdxMUo4ei1GZENsejRQQ1BNelF5WU1qOEdzYmtUN0hONlJfOElULVE0S2lOZlJSOTFNTEJsUkFYLUNCTE9UQjdFTWhjY0I4NlQ2UUVReXdVY1E3Y25Fc2NfeGx3QmRFX2EwbDVMQlFFd0dtajJXcmpEamtLY2dZZVVlUmFmTWwzMkZjLXo5a0hUV1BiMkU5Wk5oN1l4T1dUU0tXUjEyTUdpdTk0ME9pOEt5YzR3NlU3X1BYa3RnalhuUTQ5aXBWUm1GNW5nR09tUHVhZEI0Y2tZX0FuT1dqb1JKMkkyRmVfaEJwTWp4Ukd0eGI1UzJBLUoyRGFWRzhfdFRfLW91YmQ5dlFURnd0VnFRb2JvNDhBTTBB?oc=5)
+
+---
+
+### [A Michigan Mom Says Her 8-Year-Old Has ‘Childhood Dementia’ and Could Lose the Ability to Walk, Talk and Recognize Her Parents. Her Dad Left His Job to Fight for a Cure](https://news.google.com/rss/articles/CBMidkFVX3lxTFA4SGpXdzBnZWpoS3dFTVRpRU56cmtmMmdVZzRYaTlLWmFySTV6RDFWMGkyb1huSTAzWk1QQ0pvc0tma29iZTlwUWtQVXgzY3BNUFZIYkhJX24wdm1YWHRfYk5IWHdNb19fRnUtaWZaR2dlYkM3SkE?oc=5)
+
+2026-12-05
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMidkFVX3lxTFA4SGpXdzBnZWpoS3dFTVRpRU56cmtmMmdVZzRYaTlLWmFySTV6RDFWMGkyb1huSTAzWk1QQ0pvc0tma29iZTlwUWtQVXgzY3BNUFZIYkhJX24wdm1YWHRfYk5IWHdNb19fRnUtaWZaR2dlYkM3SkE?oc=5)
 
 ---
 

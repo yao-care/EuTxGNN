@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Travoprost News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Travoprost?">
-<strong>Travoprost</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Travoprost</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <li>angiodysplasia of stomach</li>
 <li>blue toe syndrome</li>
 <li>lymphangiectasis</li>
-<li>idiopathic spontaneous coronary artery dissection</li>
+<li class="indication-matched">idiopathic spontaneous coronary artery dissection<span class="indication-tag">📰 SCAD</span></li>
 <li>hemangioendothelioma</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [SCAD Holiday Spectacular returns to Savannah’s Lucas Theatre](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNHJySFNjVkI0UExvd3M4SFZRek9vcDVtNlZSalJJRnhZTnJEdld1bHllSDk3SnZpMF8tMGRmVnhfMktMR2lGRDF5OHp3MWRNRzhadWt2WUgyd3JWbm5PYTdKNjNfZ2p2emVORk83NUd4UUtUaDNHcU55bFpLVnF1VjZtcGpQalc0b2QyaFdB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [WJCL](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNHJySFNjVkI0UExvd3M4SFZRek9vcDVtNlZSalJJRnhZTnJEdld1bHllSDk3SnZpMF8tMGRmVnhfMktMR2lGRDF5OHp3MWRNRzhadWt2WUgyd3JWbm5PYTdKNjNfZ2p2emVORk83NUd4UUtUaDNHcU55bFpLVnF1VjZtcGpQalc0b2QyaFdB?oc=5)
+
+---
 
 ### [Beyond triptans: Rethinking migraine rescue therapy in patients with vascular disease](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
 
