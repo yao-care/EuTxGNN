@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Dronedarone News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 
 ## Related News (50)
 
+### [„Das würde ich jedes Jahr machen lassen“ – der Anti-Schlaganfall-Plan ab 30](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZi1KTWhqM2NtUzFGZi1LV09zZUc1ZzlldHFBMjI4TmxFd3RCbW0zNk00TC1oYktRWlU0cl81SkRoNHpFWDFmc0lyMEZGR0xfSU4yS1ZQaVV5a3JtamdSSWlLbHlGTUpmeVFSRVpHOWlZRWQwYkVhRXREb2dsNUV2TmVBMmhrVmUzWFlnRndNWU5vb0ZhSmFobVE5SHVYQTQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Link: “Schlaganfall” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [FOCUS+](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZi1KTWhqM2NtUzFGZi1LV09zZUc1ZzlldHFBMjI4TmxFd3RCbW0zNk00TC1oYktRWlU0cl81SkRoNHpFWDFmc0lyMEZGR0xfSU4yS1ZQaVV5a3JtamdSSWlLbHlGTUpmeVFSRVpHOWlZRWQwYkVhRXREb2dsNUV2TmVBMmhrVmUzWFlnRndNWU5vb0ZhSmFobVE5SHVYQTQ?oc=5)
+
+---
+
 ### [Intensive Blood Pressure Treatment Cuts Repeat Cardiovascular Events 21% in Stroke Survivors](https://news.google.com/rss/articles/CBMilAFBVV95cUxPQXdZTTEteG56WXRTa2V6R1FEMjFCTlFaemtVSVlRcG4yeXNRWklJSkdkbktXZmhtUnp0aERPMzVfUkVCM0M1T3BRNnFjQ1hvdmxlRlNDMTBCMlVnNHZsQ2hkbnM3SE9IVEMtLUhxVTJfa0E2cWF6RHRoRzhwNUp5Vk12M1lLcktGOHJpWGVwUnpBbVB5?oc=5)
 
 2026-12-10 <span class="news-indication-tag">stroke</span>
@@ -50,6 +60,16 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMilAFBVV95cUxPQXdZTTEteG56WXRTa2V6R1FEMjFCTlFaemtVSVlRcG4yeXNRWklJSkdkbktXZmhtUnp0aERPMzVfUkVCM0M1T3BRNnFjQ1hvdmxlRlNDMTBCMlVnNHZsQ2hkbnM3SE9IVEMtLUhxVTJfa0E2cWF6RHRoRzhwNUp5Vk12M1lLcktGOHJpWGVwUnpBbVB5?oc=5)
+
+---
+
+### [Colesterolo Ldl, una persona su due a rischio infarto e ictus non lo controlla o non lo cura bene - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMivwFBVV95cUxQaU9MRVZSSGVJT0o0SmRLOG40NXl6THJROVlSaFo1SlVabmNaeWhGTnZGOENpVGphb2FjdXJKWEEzbzN3ajFrX2lFN1YtYk55R0Y0S2ZDekdQbzVfUFpYNXd4QjJLc1RSTHRQMUd5eUN5TmRuajNBQ214QU9tMzRYcFdTcWZWQ0ZxZWtzNnBCMUpzWGEtanpjWDZWSXR0VUFTMXl5eHdaQ3NhRmZyS24xVXRCakpjaWd2WHBvVEgtMA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMivwFBVV95cUxQaU9MRVZSSGVJT0o0SmRLOG40NXl6THJROVlSaFo1SlVabmNaeWhGTnZGOENpVGphb2FjdXJKWEEzbzN3ajFrX2lFN1YtYk55R0Y0S2ZDekdQbzVfUFpYNXd4QjJLc1RSTHRQMUd5eUN5TmRuajNBQ214QU9tMzRYcFdTcWZWQ0ZxZWtzNnBCMUpzWGEtanpjWDZWSXR0VUFTMXl5eHdaQ3NhRmZyS24xVXRCakpjaWd2WHBvVEgtMA?oc=5)
 
 ---
 
@@ -70,6 +90,16 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdUZGb1c
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBneC0wYzh3QkJqVzMtMzgyN0tWZFZpdjBDSHZOM0NFYmg5S3dEa2M1TlhYZ2hoS2xKTE5Rd3U5Q214OXlLZ1E3VlZQVlRORlNJWEt5MlhGczk3Z00?oc=5)
+
+---
+
+### [«Chiama subito l'ambulanza»: scrive parole senza senso a ChatGPT, l'intelligenza artificiale capisce che qualcosa non va - Il Mattino](https://news.google.com/rss/articles/CBMiywFBVV95cUxNX0RXQ004bVBzWGhYdEZEOHU3aElxQmUwcTFQTVQzLW8tal80SVVlcmVQRUJZWld5SFlKSXFqZkdMSld6UGVtVUl2bF8xVHVsSXM0VFFsd21FY096VFhhWTdTY1JrMDFuZHZkbDV1YllXWmFWRDRCQjRKVU5OczdDcHRVWFB2TUJRSzQzUm16akpyalBLTmdRVXpVVWZPN0VqWThZOVNoaXdGY0ZYMHF4NjZmNWQzQjhrRkZNb3lLS3VfakZFWUF6TmowNNIBxwFBVV95cUxQUmo5WmVuQkgxcloyRmNZZUVFWTBrTzRpMWk1NmpCZ1FnTmVsS1lEN1BlOWlDWGFaZWtDYWRGQWhMMi1hM25qSlpfYUpVaGlwYTRjV3k4Z1NtaWN0cXZ3WEdrNkFVQ0g0Z2JfNXQ4Rzl4eVJUTHE1WVdIVDVYdW40RVZ0OHN6RUpSbzZ4VjJsVnB3N0NjTHJ1YVpnWC1ZQ0ZzTXhzLU5zZF90ODRoMGdPSEs0MVVKVjZFVmhKbFdTcFNMYjlXZnhV?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Il Mattino](https://news.google.com/rss/articles/CBMiywFBVV95cUxNX0RXQ004bVBzWGhYdEZEOHU3aElxQmUwcTFQTVQzLW8tal80SVVlcmVQRUJZWld5SFlKSXFqZkdMSld6UGVtVUl2bF8xVHVsSXM0VFFsd21FY096VFhhWTdTY1JrMDFuZHZkbDV1YllXWmFWRDRCQjRKVU5OczdDcHRVWFB2TUJRSzQzUm16akpyalBLTmdRVXpVVWZPN0VqWThZOVNoaXdGY0ZYMHF4NjZmNWQzQjhrRkZNb3lLS3VfakZFWUF6TmowNNIBxwFBVV95cUxQUmo5WmVuQkgxcloyRmNZZUVFWTBrTzRpMWk1NmpCZ1FnTmVsS1lEN1BlOWlDWGFaZWtDYWRGQWhMMi1hM25qSlpfYUpVaGlwYTRjV3k4Z1NtaWN0cXZ3WEdrNkFVQ0g0Z2JfNXQ4Rzl4eVJUTHE1WVdIVDVYdW40RVZ0OHN6RUpSbzZ4VjJsVnB3N0NjTHJ1YVpnWC1ZQ0ZzTXhzLU5zZF90ODRoMGdPSEs0MVVKVjZFVmhKbFdTcFNMYjlXZnhV?oc=5)
 
 ---
 
@@ -100,6 +130,16 @@ Source: [la Repubblica](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYUl
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXh1S3U1NEdPQ3hZZTg3Q1hyNW43dURYSy1MSFZuWUROaWxUajRwa3hoakQ2RkxQWWs3SWlLajNwc2JlaHZOLUpBTkoxSkJYS2tRQjlvVUllYzlxRkxJdzFMZU5zS0ExQ3otSkJheUlJbVRPZzZkTDNMOXQwbjdIeXJjYWRDeHM?oc=5)
+
+---
+
+### [ChatGPT spots man is having stroke in chat about tech support](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuMS1YOW05YWk2QXRYN1FfVWdzckIzMDRPZWctOG9ZMzZmZWVkM2kyUE0xZkJEYXVSb0ZzOEJZekZnTGVMZUloSVhUREhUbmQ1T3hKaVpvbmtLcThNd2c?oc=5)
+
+2026-12-10 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuMS1YOW05YWk2QXRYN1FfVWdzckIzMDRPZWctOG9ZMzZmZWVkM2kyUE0xZkJEYXVSb0ZzOEJZekZnTGVMZUloSVhUREhUbmQ1T3hKaVpvbmtLcThNd2c?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rS1J0bXlNWlp0YklrSF9TTnZMMFloZ3FxU1lQVjF0YUh0NHlVNmhlOEpZM1pWV2NlSThOd0FXbUMtQXQxN2lqakJvX2ttU195ZmRtYkVvb1pPR1lUVEE?oc=5)
-
----
-
-### [The number of cups of tea you should drink each day to boost your heart, bones and brain - The Telegraph](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjBVZTBqSC1VY1JVSlJpT1Jkenk2czdRdmxBMHN1S1kwT0E4Z2JTazRtSEVwWGZlNE9VOWZXR2k2cmcwc08xTzMyUTU2ODdLQ19ac3VYQjlXa2psUTVGSGV3WThBNFJnc1ozUktTcUhGSHNvSi1vQ0dWUVBBVy15b3M1X1hQYWhRbFl1N2lJcHZLWlNiTGJjYkp5RjN1WXRKVS1mOHBGVkg?oc=5)
-
-2026-11-30 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">vascular disease</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [The Telegraph](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjBVZTBqSC1VY1JVSlJpT1Jkenk2czdRdmxBMHN1S1kwT0E4Z2JTazRtSEVwWGZlNE9VOWZXR2k2cmcwc08xTzMyUTU2ODdLQ19ac3VYQjlXa2psUTVGSGV3WThBNFJnc1ozUktTcUhGSHNvSi1vQ0dWUVBBVy15b3M1X1hQYWhRbFl1N2lJcHZLWlNiTGJjYkp5RjN1WXRKVS1mOHBGVkg?oc=5)
-
----
-
-### [Herzinfarkt und Schlaganfall: frühe Unterschiede beim Blutdruck - Berliner Zeitung](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUzdleGpVNW9qUG1tNlVKWXRyQlhfSVhwZDV1bEhHTHp0YVJvZUlPaVRVX0doemxrNl9nSFl4SFhiUnNvcmljZXNqUzJLc3lpRVVwV0s2Nmd0NzFreXNrWjQwRFBiNEhYZXZKX0U1M2J4VjFoeV9iOEJqbXV6UmlWUEhaRU9DRXlreHZFLWRPS3RrbHZGRmdqOG0tcHpYWUVEb1NJT1c5V01kZHlKQnFR?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Schlaganfall</span>
-
-<span class="news-basis">Link: “Schlaganfall” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Berliner Zeitung](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUzdleGpVNW9qUG1tNlVKWXRyQlhfSVhwZDV1bEhHTHp0YVJvZUlPaVRVX0doemxrNl9nSFl4SFhiUnNvcmljZXNqUzJLc3lpRVVwV0s2Nmd0NzFreXNrWjQwRFBiNEhYZXZKX0U1M2J4VjFoeV9iOEJqbXV6UmlWUEhaRU9DRXlreHZFLWRPS3RrbHZGRmdqOG0tcHpYWUVEb1NJT1c5V01kZHlKQnFR?oc=5)
-
----
-
-### [My newborn baby suffered a stroke at days old - now every naptime terrifies me - The Sun](https://news.google.com/rss/articles/CBMihgFBVV95cUxPekZkSnQyU3V2eTQ2eG1weExwdXhQU2QwSC1HM2IyVUYyYVE1cXZSUUdlSUdRWTlNVmNHblM2bEtXVzlnejgzVjAwNEN2eWhDbzBoeTJHU0RQS3ZfeGJZb3dWVWxGdzhIUUg2UkozQW5LNXUwVEpBMnYxR3BKUGEzeWpBbW8xZw?oc=5)
-
-2026-11-29 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMihgFBVV95cUxPekZkSnQyU3V2eTQ2eG1weExwdXhQU2QwSC1HM2IyVUYyYVE1cXZSUUdlSUdRWTlNVmNHblM2bEtXVzlnejgzVjAwNEN2eWhDbzBoeTJHU0RQS3ZfeGJZb3dWVWxGdzhIUUg2UkozQW5LNXUwVEpBMnYxR3BKUGEzeWpBbW8xZw?oc=5)
-
----
-
-### [Niedrige Temperaturen können gefährlich für das Herz sein – Symptome, die Sie nicht ignorieren sollten.](https://news.google.com/rss/articles/CBMidkFVX3lxTE90bHJDQzZ4MDQ2SWRBZFc5cW1PVHlUZ3FSVTh5MVdWblNtQjRPT2ZaVk5oemdBak9sZUJyUDd6UEU3U2UzMlpsb3llaEdMVWhZaDhxcUdJUVR4X3N4ZXFuVmhEMmViclF3QTJVNDM3c1ZvQUpIaEE?oc=5)
-
-2026-11-29 <span class="news-indication-tag">Schlaganfall</span>
-
-<span class="news-basis">Link: “Schlaganfall” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [KoSSev](https://news.google.com/rss/articles/CBMidkFVX3lxTE90bHJDQzZ4MDQ2SWRBZFc5cW1PVHlUZ3FSVTh5MVdWblNtQjRPT2ZaVk5oemdBak9sZUJyUDd6UEU3U2UzMlpsb3llaEdMVWhZaDhxcUdJUVR4X3N4ZXFuVmhEMmViclF3QTJVNDM3c1ZvQUpIaEE?oc=5)
 
 ---
 

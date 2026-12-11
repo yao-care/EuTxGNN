@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Laronidase. 1 predicted indications."
 permalink: /news/laronidase/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Laronidase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Laronidase?">
-<strong>Laronidase</strong> currently has <strong>11 news articles</strong>, with 1 predicted indications.
+<strong>Laronidase</strong> currently has <strong>13 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Laronidase with the latest h
 <p><a href="{{ '/drugs/laronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [Growth in the Sanfilippo Syndrome Market Fueled by Rising Industry Adoption](https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjNjWWFsNTNNNFZEVkgyTmQtYllHMmZqOXhNS08tbWtlNFhSRmZSVm5mY1hCUHkzU3JwR2RISFFQLWc4Wkt6Q2pYZGRCVC0xTnZpUWhsZE9YVU9xWllTSmFxekJBWGo5akgtcy13ckNvSi1scTh1eHBYUDBubVRSTzJnWkxUZWg1UHZndWtld3VaNEFSamk4NA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">sanfilippo syndrome</span>
+
+<span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjNjWWFsNTNNNFZEVkgyTmQtYllHMmZqOXhNS08tbWtlNFhSRmZSVm5mY1hCUHkzU3JwR2RISFFQLWc4Wkt6Q2pYZGRCVC0xTnZpUWhsZE9YVU9xWllTSmFxekJBWGo5akgtcy13ckNvSi1scTh1eHBYUDBubVRSTzJnWkxUZWg1UHZndWtld3VaNEFSamk4NA?oc=5)
+
+---
 
 ### [Zafinofusp Alfa Meets Primary Biomarker End Point in Phase 1/2 Study for Sanfilippo Syndrome Type A](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSDNCZzhpVU1YX0ZBTmgxdnRwdDVGM3hVY3FybGdKV25xVFJkY180MUhWZEZqTnRYUGVldlY1RDJPR1ROUUhBTkI4ZTB4U1dQMS1IeU5HNGdjNU9NRFRvMFVNak5JQWxpNFhhaVNNTVh0RktsX0pDYzZPdElySnE1RE9sYUZ4VWhVR2s5QXoySFA5Z3NkbnpnejM1bDBlZ3d1a0JuYTRTREFvSEFkeGwwOTFudHlDUWktV0U5RGhnbkRINGxZT2c?oc=5)
 
@@ -82,6 +92,16 @@ Source: [AllSci](https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3h3T0xhMD
 <span class="news-basis">Link: “Sanfilippo” → predicted indication “Sanfilippo syndrome” (L5)</span>
 
 Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VVW5PYU5EVlhjdGtvcDVYMlJ0TjYtU29VcEdSWlk5S2lRelVHdnhtb3hObE13Y0gtVUltdWFjZE5ndDhnYmhadHFacXoyVkxTTTE4?oc=5)
+
+---
+
+### [Denali's Sanfilippo Enzyme Therapy Clears Pivotal Test, Setting Up 2027 FDA Filing - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBhdjZrcFprdDM0cnNGY3hmWFhJUVBUSk9kNzRYdDVSMnJBZVBtQnpweDE0QVdqelBNMUZXeHdRenc0TGMtQXhkUFFpQlBmd1BlcmVXMzQ1YkZmRnJVSkpCMi1hdk92aHd0bUVzaHJPVC1YTlFRTGc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Sanfilippo</span>
+
+<span class="news-basis">Link: “Sanfilippo” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBhdjZrcFprdDM0cnNGY3hmWFhJUVBUSk9kNzRYdDVSMnJBZVBtQnpweDE0QVdqelBNMUZXeHdRenc0TGMtQXhkUFFpQlBmd1BlcmVXMzQ1YkZmRnJVSkpCMi1hdk92aHd0bUVzaHJPVC1YTlFRTGc?oc=5)
 
 ---
 

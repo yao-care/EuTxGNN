@@ -3,9 +3,9 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 11 articles, 1 related drugs."
+description: "Health news about obesity (obesity disorder). 12 articles, 1 related drugs."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # obesity (obesity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [GLP-1s Ease Asthma Burdens in Individuals With Obesity](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
+
+2026-12-10
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
+
+---
 
 ### [GLP-1s Can Reduce Muscle Mass, but Can Protein Help?](https://news.google.com/rss/articles/CBMinAFBVV95cUxPelozQUxFVnh5NHVFYzZINElla1d4NEo2S0dkSExQNWhHOWxNSExMVVhtNUZCUGNxelFIRTdJcG1wRWNxdjMteHJUMkpETk93NmdmNUoyS0cxYXBDWldzTDVFcDU2RXNaeVZMOFdCN2I4NnVxVnB4amZkTDhld2hHb2g0VFNqOG5fMW11WTNOQ2hub2ZBVDlXdU1OMVE?oc=5)
 

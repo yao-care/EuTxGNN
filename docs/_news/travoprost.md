@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Travoprost News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Travoprost?">
-<strong>Travoprost</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Travoprost</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Statistics Centre – Abu Dhabi (SCAD) showcases AI-enabled solutions to enhance statistical production and evidence-based decision-making - مكتب أبوظبي الإعلامي](https://news.google.com/rss/articles/CBMilwJBVV95cUxOYlFobDFWd2RKQmRtSWJ0d0owTEZjS3NwWUItWHhlUXZBRURmNkNSMWJ5cnZvWU50LWRWU3kxcUd3eVEyTmFLbHBYX1BNZXVVTDJlLVlMX216bmR5Wm51NHNQWGhnRjJPV3J5Z0tVbXVMOXBMVEdaV3g4SU16SmdsSmg3ZXVqOE1jdjZZbmFHdHBuVDZlZ3E1U0tReHg5cHVxbXFfYUVwclpwOEdjS3FDWVEtOUUwX3R2V2ZnYUpHbDQtaExhcVBpVkdScXVNcXAwU0FNT3AxMGViYnp4cnBxZ3FYU0hmYm50SWFHa2RSWTVMYk5qNVdZNGZEN2I1TlpKblhxaGxvQnRnMnZZc1VEX04tVzNxOGc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [مكتب أبوظبي الإعلامي](https://news.google.com/rss/articles/CBMilwJBVV95cUxOYlFobDFWd2RKQmRtSWJ0d0owTEZjS3NwWUItWHhlUXZBRURmNkNSMWJ5cnZvWU50LWRWU3kxcUd3eVEyTmFLbHBYX1BNZXVVTDJlLVlMX216bmR5Wm51NHNQWGhnRjJPV3J5Z0tVbXVMOXBMVEdaV3g4SU16SmdsSmg3ZXVqOE1jdjZZbmFHdHBuVDZlZ3E1U0tReHg5cHVxbXFfYUVwclpwOEdjS3FDWVEtOUUwX3R2V2ZnYUpHbDQtaExhcVBpVkdScXVNcXAwU0FNT3AxMGViYnp4cnBxZ3FYU0hmYm50SWFHa2RSWTVMYk5qNVdZNGZEN2I1TlpKblhxaGxvQnRnMnZZc1VEX04tVzNxOGc?oc=5)
+
+---
+
+### [Community Corner: Broadway actor Michael James Scott returns as host of SCAD’s Holiday Spectacular](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNEhEQWhVSzRMWmxUTmJXQm9CTW1SdUZLLTMzNkpxak9tSVZDbGYzZmJCN3NXWGFDbmJrblNJQWdsamZmZUZtc1ZjTFlOWFZUY0xsRUNfaGg1WkFMTXVMdC1tb0tNWmFTMk0yay12VEdfRUIyOW9ORE5vRGpuZERjTm5ydGRUbWJ2WXNJQ3NfcEhWa0dQVlp1X0VSQ0x0dkN4MEhrUlA3R042elRhYmlUenE2Ull2anBDYnVQbg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNEhEQWhVSzRMWmxUTmJXQm9CTW1SdUZLLTMzNkpxak9tSVZDbGYzZmJCN3NXWGFDbmJrblNJQWdsamZmZUZtc1ZjTFlOWFZUY0xsRUNfaGg1WkFMTXVMdC1tb0tNWmFTMk0yay12VEdfRUIyOW9ORE5vRGpuZERjTm5ydGRUbWJ2WXNJQ3NfcEhWa0dQVlp1X0VSQ0x0dkN4MEhrUlA3R042elRhYmlUenE2Ull2anBDYnVQbg?oc=5) · [WSAV-TV](https://news.google.com/rss/articles/CBMizgFBVV95cUxPQmpNLXVRMy14RUFqNncwc3pndGdMT01feDZ0SkhtX0h0U3Fvb2N2cnNIQTU2SllGSjJCbHZpc2ZRdEQwRTd1NGo5TnVicEQtQm1GSXVjdTg1bGFYdDBEaWZrT2dGUkgzY0JEMU9BZFpEZnF3cE9EREJGbExBcTJXa3RTVFZsT0VkTXZ0eDd5aTljLThTQS1ucGh0Z2x2RkVqQWhRbVVKazR5OV9UeEdVdktDUnhnanRqQmZweGY1REFSTUpvdGViWG9LVUU4QQ?oc=5)
+
+---
 
 ### [SCAD Holiday Spectacular returns to Savannah’s Lucas Theatre](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNHJySFNjVkI0UExvd3M4SFZRek9vcDVtNlZSalJJRnhZTnJEdld1bHllSDk3SnZpMF8tMGRmVnhfMktMR2lGRDF5OHp3MWRNRzhadWt2WUgyd3JWbm5PYTdKNjNfZ2p2emVORk83NUd4UUtUaDNHcU55bFpLVnF1VjZtcGpQalc0b2QyaFdB?oc=5)
 

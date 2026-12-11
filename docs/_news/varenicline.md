@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Varenicline. 10 predicted indications."
 permalink: /news/varenicline/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Varenicline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Varenicline?">
-<strong>Varenicline</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
+<strong>Varenicline</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ This page combines the AI-predicted indications for Varenicline with the latest 
 <p><a href="{{ '/drugs/varenicline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (26)
+
+### [Thea Hail Shuts Down Accusations She’s Faking Alopecia for WWE Storyline - Ringside News](https://news.google.com/rss/articles/CBMingFBVV95cUxOcWg3bTNDQWZUT2hldjYtZXRnSzFIQm4yYWd2OGJIRzZnQTIzbmNkZWZhajdWVE9pVm9ZZjVEWnhLNGRKN2NzMlROZWtQUWUxbEs4XzhEeHRoUjg4NEZ0TTNWNlktZlpoanJIdFVYY2FTR01jdDh4d1dXbE5Qc1ZFcFZFd3FRMG10WUE4dFdEbzY1VUg3dFlJd3B5RFBFdw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Ringside News](https://news.google.com/rss/articles/CBMingFBVV95cUxOcWg3bTNDQWZUT2hldjYtZXRnSzFIQm4yYWd2OGJIRzZnQTIzbmNkZWZhajdWVE9pVm9ZZjVEWnhLNGRKN2NzMlROZWtQUWUxbEs4XzhEeHRoUjg4NEZ0TTNWNlktZlpoanJIdFVYY2FTR01jdDh4d1dXbE5Qc1ZFcFZFd3FRMG10WUE4dFdEbzY1VUg3dFlJd3B5RFBFdw?oc=5)
+
+---
+
+### [Healthcare Barriers Experienced By Diverse Patients With Alopecia Areata | Derm Immuno Today](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUtqbmxhVlY0ZC12T1BPN2NlSXNwNDMyM1ZXSjhNRG9CbXZwT0NkV2hyUUJvRG8wcVNPLU92LW03VFpzRGVVTTVrRkdoYkZUN2lxZEw0SHBZalp0WFNmN25hbE1RTFE4MmVTQnppc2pBTzhMQzhTQ3NnSFZXVFJKMUhweDk3ZWNhWXlSWkRiMXM1YzJzNm9melJ5d25vMVd6RlZRZUUwa2haQ28?oc=5)
+
+2026-12-11 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUtqbmxhVlY0ZC12T1BPN2NlSXNwNDMyM1ZXSjhNRG9CbXZwT0NkV2hyUUJvRG8wcVNPLU92LW03VFpzRGVVTTVrRkdoYkZUN2lxZEw0SHBZalp0WFNmN25hbE1RTFE4MmVTQnppc2pBTzhMQzhTQ3NnSFZXVFJKMUhweDk3ZWNhWXlSWkRiMXM1YzJzNm9melJ5d25vMVd6RlZRZUUwa2haQ28?oc=5)
+
+---
+
+### [Baricitinib Sustains Scalp Regrowth Through 4 Years in Severe Alopecia Areata - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDNVUHRpOXVmNXRybEFLTXJnVEVqNnFrcnM3aHdaQ3RkRzdEaDJJNHI0X09yWVk4MVdjY3YwX0FnODktdGJZLVJzZGVJVW1CRXdDYW1LWEJZZjd6VzBOOTNYRS1icm5xRm1sX0tmdUNwTkdJYlh2NWRaTmx5WkVkMnpRRjVfOWNWVFBzckZiSGxzVTJ5Q0l5MFc3NWtXWjE4TkZ1ajhn?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Baricitinib</span> <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDNVUHRpOXVmNXRybEFLTXJnVEVqNnFrcnM3aHdaQ3RkRzdEaDJJNHI0X09yWVk4MVdjY3YwX0FnODktdGJZLVJzZGVJVW1CRXdDYW1LWEJZZjd6VzBOOTNYRS1icm5xRm1sX0tmdUNwTkdJYlh2NWRaTmx5WkVkMnpRRjVfOWNWVFBzckZiSGxzVTJ5Q0l5MFc3NWtXWjE4TkZ1ajhn?oc=5)
+
+---
+
+### [‘I’m just going to do me’: Wrestler on showing her alopecia](https://news.google.com/rss/articles/CBMijAFBVV95cUxQcC1wczB1bnBtVUZHMXZqMG9ocTBCY3hBZjBsU3F6Rk1peWQzUk5BTl9GaDNkN1BHWGxYandCMlk5Z1RGQXhhTl93bU5PblJGVHRQSExHZzJWeHRuM0RFaVVtZThwTVdpbmJ2ZGFpTUducm1ZaVp3VjBJcFdaY3Z4MUxpek5yYlVsOG00Y9IBoAFBVV95cUxQSEhNVDNwTVV5WHlVWGZHOUJSejl4emhXVWhRM1NPZnR5YUx5eDFTT2tKWjVUZ3hneWdKSDV5N0pORk9GUHptbkJxU1drYkpCYlNienlnQ294X2JtdlhET0lNZVRDZlc3UlVKVmx0MGZmYzlUUUNFOFdGRXNjMEE1b2VTNXFFV2c4YXBfZkk0ZjJSa0NyWnhRQ1VGTGNsQUpj?oc=5)
+
+2026-12-10 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [WVIR](https://news.google.com/rss/articles/CBMijAFBVV95cUxQcC1wczB1bnBtVUZHMXZqMG9ocTBCY3hBZjBsU3F6Rk1peWQzUk5BTl9GaDNkN1BHWGxYandCMlk5Z1RGQXhhTl93bU5PblJGVHRQSExHZzJWeHRuM0RFaVVtZThwTVdpbmJ2ZGFpTUducm1ZaVp3VjBJcFdaY3Z4MUxpek5yYlVsOG00Y9IBoAFBVV95cUxQSEhNVDNwTVV5WHlVWGZHOUJSejl4emhXVWhRM1NPZnR5YUx5eDFTT2tKWjVUZ3hneWdKSDV5N0pORk9GUHptbkJxU1drYkpCYlNienlnQ294X2JtdlhET0lNZVRDZlc3UlVKVmx0MGZmYzlUUUNFOFdGRXNjMEE1b2VTNXFFV2c4YXBfZkk0ZjJSa0NyWnhRQ1VGTGNsQUpj?oc=5)
+
+---
+
+### [Alopecia Areata Treatment Goals, Early Escalation, and Shared Decision-Making - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDZLNHZEOFFoVFA0b0pHLVF3MkdKX2dNakxpcDZDQjgwdXhnenRkV3laYWxnMlE1TUt6M0JoSFZzTkk0dVAycHJBaDFaMjZhM1g1MVktQ3NLb3EzbHI0YWM5Q2E3azhWVmYxYXA4QWI2OXF6ZTlfNlpPU3drSWMxSG5SU05jbWNLbTh2R0pMY0hzeE9aX3B2bW9MZW1ZbDZ1MWlJ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDZLNHZEOFFoVFA0b0pHLVF3MkdKX2dNakxpcDZDQjgwdXhnenRkV3laYWxnMlE1TUt6M0JoSFZzTkk0dVAycHJBaDFaMjZhM1g1MVktQ3NLb3EzbHI0YWM5Q2E3azhWVmYxYXA4QWI2OXF6ZTlfNlpPU3drSWMxSG5SU05jbWNLbTh2R0pMY0hzeE9aX3B2bW9MZW1ZbDZ1MWlJ?oc=5)
+
+---
+
+### [New Alopecia Areata Severity Scale and SALT 50 Coverage Thresholds - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUFkazc4bVJnVTJ2YklhVS1UR0xNd3F3OGJXQkxzRy1EZ0MwTFlfT3ZvSExQVW1lSmFLVFJwcnZMcGFzSU1mOUFzbGRPWUVzdUl2WTg5SnplTURYd29rdFNWZVJMWlZxTTZVRFlMNDBxTm9mSVFPVm9pdEhMWDlNeWVJZlo4NnNPUDRoeG9XZjluTlBmSkpn?oc=5)
+
+2026-12-10 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUFkazc4bVJnVTJ2YklhVS1UR0xNd3F3OGJXQkxzRy1EZ0MwTFlfT3ZvSExQVW1lSmFLVFJwcnZMcGFzSU1mOUFzbGRPWUVzdUl2WTg5SnplTURYd29rdFNWZVJMWlZxTTZVRFlMNDBxTm9mSVFPVm9pdEhMWDlNeWVJZlo4NnNPUDRoeG9XZjluTlBmSkpn?oc=5)
+
+---
 
 ### [Women Who Smoke and Have Migraines Face Highest Stroke Risk, Study Finds](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXh1S3U1NEdPQ3hZZTg3Q1hyNW43dURYSy1MSFZuWUROaWxUajRwa3hoakQ2RkxQWWs3SWlLajNwc2JlaHZOLUpBTkoxSkJYS2tRQjlvVUllYzlxRkxJdzFMZU5zS0ExQ3otSkJheUlJbVRPZzZkTDNMOXQwbjdIeXJjYWRDeHM?oc=5)
 
@@ -54,6 +114,26 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXh1S3U
 
 ---
 
+### [Alopecia Areata as a Clue to the Diagnosis of Non-classical Celiac Disease](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMm84aDU2UTZhbmhhVTF5cGVTY0NXWFFVYmZpS3kxWlllaHBlczluUjdpTlpPTWpJU0RrVnp3Yjd5Y1FKLVNaQ2VZMG45a0NIN0dmYWZ0ZGIwbkVQLUZwdW9URlJ2b0JtUGlLOGtUV1pHVkxvQTFqekFSaVpnUG1OX0N5QnVfdHRUaDlwMWk2ZzVfZXB2OVFqQWNidkVkYUdtNThnQllIY1hSR0lPV0NaalROTQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMm84aDU2UTZhbmhhVTF5cGVTY0NXWFFVYmZpS3kxWlllaHBlczluUjdpTlpPTWpJU0RrVnp3Yjd5Y1FKLVNaQ2VZMG45a0NIN0dmYWZ0ZGIwbkVQLUZwdW9URlJ2b0JtUGlLOGtUV1pHVkxvQTFqekFSaVpnUG1OX0N5QnVfdHRUaDlwMWk2ZzVfZXB2OVFqQWNidkVkYUdtNThnQllIY1hSR0lPV0NaalROTQ?oc=5)
+
+---
+
+### [Alopecia Events: Pieces - WSPA 7News](https://news.google.com/rss/articles/CBMiakFVX3lxTE9Wd2FIelNFdFBya1I0ZjAycVNHS0JjUWh1c1VZN2c5aWpacVZSTktlakQwTTZWdmFxTDdJcmdpWnVWXzNuVEFFcExnWlpNcDB1andtWGtGWVBNWm5JRm1odHJZeUhPYnFRc3fSAW9BVV95cUxQTF9kUGdmZFpzeVVEMG1IZGVYdks4MGRPaDZUWXhjZVVMUXdRd3JGTy01M3RXeUw0WXFiX2dTbVZ3ekFXYjFMemN3SlQtU3ItOFNmUF9PQlZ1NWNXSmpUdTVpU3MycmhvOHoxbi1uZG8?oc=5)
+
+2026-12-09 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [WSPA 7News](https://news.google.com/rss/articles/CBMiakFVX3lxTE9Wd2FIelNFdFBya1I0ZjAycVNHS0JjUWh1c1VZN2c5aWpacVZSTktlakQwTTZWdmFxTDdJcmdpWnVWXzNuVEFFcExnWlpNcDB1andtWGtGWVBNWm5JRm1odHJZeUhPYnFRc3fSAW9BVV95cUxQTF9kUGdmZFpzeVVEMG1IZGVYdks4MGRPaDZUWXhjZVVMUXdRd3JGTy01M3RXeUw0WXFiX2dTbVZ3ekFXYjFMemN3SlQtU3ItOFNmUF9PQlZ1NWNXSmpUdTVpU3MycmhvOHoxbi1uZG8?oc=5)
+
+---
+
 ### [Overview of the Open-Angle Glaucoma (OAG) Market Highlights Emerging Trends and Growth Opportunities](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMGhqcGxOenRFcUV1R2NSQ2lPaXhqdzNGS1RPNGlnRWJJcUt4Mkp6TVM4TTNrM2JBNGYxRGxVd3NzUkxxMU1ER2pBLXl2X2FRYkx3NVJjRXZUNHF1MVdyeU0yY3Z0THBibzRDdHB2YVZIWFhQUVBOSWFDcUNkUk9zR1NpS2hsWVl3QUxCd21OeGdFSDNJNmw4RA?oc=5)
 
 2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
@@ -61,6 +141,16 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXh1S3U
 <span class="news-basis">Link: “open-angle glaucoma” → predicted indication “open-angle glaucoma” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMGhqcGxOenRFcUV1R2NSQ2lPaXhqdzNGS1RPNGlnRWJJcUt4Mkp6TVM4TTNrM2JBNGYxRGxVd3NzUkxxMU1ER2pBLXl2X2FRYkx3NVJjRXZUNHF1MVdyeU0yY3Z0THBibzRDdHB2YVZIWFhQUVBOSWFDcUNkUk9zR1NpS2hsWVl3QUxCd21OeGdFSDNJNmw4RA?oc=5)
+
+---
+
+### [Alopecia Treatment Market Gains Momentum with Advanced Therapies and Growing Demand for Hair Restoration](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTV3T3dhNDVJVjJHSEktYXh5YndsS3FoSjRqMDVobnZleXdrVGRzdkNrdjR2cGVwOFFCb25XcjhPQ2xhYktfMWpubnJkSnlEOWdLNGNBcnhXZjUwSE5vVUQzWkZRSEJkbk1ZVVp0NVNDM0tPNHRnVFB6WUVYRlQ5UWprTUluMXB4cFlGYkUxdFk5dWZP?oc=5)
+
+2026-12-09 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTV3T3dhNDVJVjJHSEktYXh5YndsS3FoSjRqMDVobnZleXdrVGRzdkNrdjR2cGVwOFFCb25XcjhPQ2xhYktfMWpubnJkSnlEOWdLNGNBcnhXZjUwSE5vVUQzWkZRSEJkbk1ZVVp0NVNDM0tPNHRnVFB6WUVYRlQ5UWprTUluMXB4cFlGYkUxdFk5dWZP?oc=5)
 
 ---
 

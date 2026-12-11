@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Duloxetine News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>benign paroxysmal torticollis of infancy</li>
-<li>agoraphobia</li>
+<li class="indication-matched">agoraphobia<span class="indication-tag">📰 agoraphobia</span></li>
 <li>obsessive-compulsive disorder</li>
 <li>schizoid personality disorder</li>
 <li>paranoid personality disorder</li>
@@ -43,6 +43,46 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 </div>
 
 ## Related News (50)
+
+### [IN THE MOUTH Review: Quirky, Surreal Portrait Of Agoraphobia](https://news.google.com/rss/articles/CBMiowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR0gGjAUFVX3lxTE9VUWk1RG96N09TcWlKZXBibXRpdllyVmRGVEtLa0psWGI4WDA2Sk4wQXQxZ05qbkJTdGpSUVNFWnIwV0pjSnl4eVUzaThUUm94VVgtM3gwcmRfVk9uelA2dUVsOUlHNFlUV1BycEcxdVhzTHNWR2g4b0ZrRF9DMDZfNEpoVTBFcUhnbGdoQXFqQ3JJU3g2ejBlbldvbTREcFAtY1E?oc=5)
+
+2026-12-11 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [ScreenAnarchy](https://news.google.com/rss/articles/CBMiowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR0gGjAUFVX3lxTE9VUWk1RG96N09TcWlKZXBibXRpdllyVmRGVEtLa0psWGI4WDA2Sk4wQXQxZ05qbkJTdGpSUVNFWnIwV0pjSnl4eVUzaThUUm94VVgtM3gwcmRfVk9uelA2dUVsOUlHNFlUV1BycEcxdVhzTHNWR2g4b0ZrRF9DMDZfNEpoVTBFcUhnbGdoQXFqQ3JJU3g2ejBlbldvbTREcFAtY1E?oc=5)
+
+---
+
+### [Pflanzenbetonte Ernährung und Typ-2-Diabetes: Was eine Kohortenstudie zeigt](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmJLa0VWRU5nUmVHZ3Uwem1TX2Ytc0VlREFJZVcxMEF3VHlraU5ad21vdmc2WHVudjZnVTVwNXdPZ0pURkZUTmw0YVRyU1Bqdld6ekpXRmE3TkpqNWlLdWUtUUZrb0UwbGlHUHlweEJSaU9Dak5ZTWZiR1lvTEhtM2p6azQ5SDZnZTlzYmtvTzZjeGtWZjJjNGJDRFJ3akZCd1VobXlVTF9GUUJELTVqcDhn?oc=5)
+
+2026-12-11 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [food-monitor](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmJLa0VWRU5nUmVHZ3Uwem1TX2Ytc0VlREFJZVcxMEF3VHlraU5ad21vdmc2WHVudjZnVTVwNXdPZ0pURkZUTmw0YVRyU1Bqdld6ekpXRmE3TkpqNWlLdWUtUUZrb0UwbGlHUHlweEJSaU9Dak5ZTWZiR1lvTEhtM2p6azQ5SDZnZTlzYmtvTzZjeGtWZjJjNGJDRFJ3akZCd1VobXlVTF9GUUJELTVqcDhn?oc=5)
+
+---
+
+### [Diabetes y riesgo cardiovascular: 6 mensajes clave de la ADA 2026](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV2RvN0lVUHpJRlVxYVdTNkQyMVRfclg4VV84RkhhWkpRdUVrMUdSS2xqVUU1M3dXRXVsU0lGRlc1cGhkellWM2VpZmhSUEZJTWUtZ1o5aXNHaUdtcVl5dG9uNGQ2UGpiVHdEX3YwREpmQnhIcHc1aGlxakJCOWJHa2VnSWV4cXNfbC1Ta29KTG9MVnlVZGVybmRHZ0Q5MEtsRHhMUjdYMmZ5OEpWdFpJajlfVE9wZEllM01kcl9ZUVhsejZCSXUzdzRoYTNIVHRvcU1sM0R2dVdEVWhiVHFhdXRjRQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Univadis](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV2RvN0lVUHpJRlVxYVdTNkQyMVRfclg4VV84RkhhWkpRdUVrMUdSS2xqVUU1M3dXRXVsU0lGRlc1cGhkellWM2VpZmhSUEZJTWUtZ1o5aXNHaUdtcVl5dG9uNGQ2UGpiVHdEX3YwREpmQnhIcHc1aGlxakJCOWJHa2VnSWV4cXNfbC1Ta29KTG9MVnlVZGVybmRHZ0Q5MEtsRHhMUjdYMmZ5OEpWdFpJajlfVE9wZEllM01kcl9ZUVhsejZCSXUzdzRoYTNIVHRvcU1sM0R2dVdEVWhiVHFhdXRjRQ?oc=5)
+
+---
+
+### [Eerie Agoraphobia Oddity "In the Mouth" Hits Digital - RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFsclloSnpfQUhuY080S19MTjc0b2N1RExheURHVTJyNkRhT241QjRCTXNOcXlNRW1nTzR1QWdBSDRUdjdUaHZGZk04Z2U2VGgtYVdFVTZJZGZ2NzNjNWRic0dLMW9QdXpnLUxaZENYNUZpMnhQeEpmQW8wMVk?oc=5)
+
+2026-12-10 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFsclloSnpfQUhuY080S19MTjc0b2N1RExheURHVTJyNkRhT241QjRCTXNOcXlNRW1nTzR1QWdBSDRUdjdUaHZGZk04Z2U2VGgtYVdFVTZJZGZ2NzNjNWRic0dLMW9QdXpnLUxaZENYNUZpMnhQeEpmQW8wMVk?oc=5)
+
+---
 
 ### [Fegato grasso, una malattia sempre più diffusa: cos'è, quali sono i rischi e come prevenirla - FoggiaToday - cronaca e notizie da Foggia](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUHlCNGpYNG1fR2VacU1qSTlvZnVodHpmZGNPMDQyZEtsRE96VXVaTDl2aDd2anBqWFo3WmJkdmNvUEpjMzlPNXRiRE1UcXRXR2RCaFQzejhBbFdHdjM5UVh1bmV3QVJVVGM2VlBTRDI4aG52SVZtRQ?oc=5)
 
@@ -74,13 +114,23 @@ Source: [Diabetes.co.uk](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG
 
 ---
 
-### [Les médicaments antiobésité pourraient libérer une surface agricole énorme - 20 Minutes](https://news.google.com/rss/articles/CBMixwFBVV95cUxOWllDUWZqeTROSVByakYteFBXMUxrVFBrVGpQWjNfZVJZZ3JuNFNncmg3ZGZKa283MGx6aUZlS1V0WFNxNTVjYmNzXzBQNEgyMmJCTk0tTmZzck8yLU1JelRrUTlzWjY5RENCeHVKQnhtUFV2cjZwR2hhZUxyeGtRb3dsNU5iUnZET1VvdWZuaTV4VVlzWV9lQnBPekh6cURnVlBkaGdmRkRRUTRMQzFuQ0tQcTZpVDU4cmtsQlpnSmY1c2gteEtJ?oc=5)
+### [‘In the Mouth’ Review: A Charming Black-and-White Oddity Makes a Respectable Case for Agoraphobia](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SXzdOMXJRMnN4b2ZlQmhVWUNBUjBfV0I3Mm9vMzVGWnFOVjQ3VUJIaGQyMTQ4bDlPVnFJTHl1ZXdnMm13cXNZcmJKWGRTb3c1Mk5IRmtTNmNHdk5jVkp1Z2JkaWM2UQ?oc=5)
 
-2026-12-09 <span class="news-indication-tag">diabète</span>
+2026-12-09 <span class="news-indication-tag">agoraphobia</span>
 
-<span class="news-basis">Link: “diabète” → original (approved) indication</span>
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
 
-Source: [20 Minutes](https://news.google.com/rss/articles/CBMixwFBVV95cUxOWllDUWZqeTROSVByakYteFBXMUxrVFBrVGpQWjNfZVJZZ3JuNFNncmg3ZGZKa283MGx6aUZlS1V0WFNxNTVjYmNzXzBQNEgyMmJCTk0tTmZzck8yLU1JelRrUTlzWjY5RENCeHVKQnhtUFV2cjZwR2hhZUxyeGtRb3dsNU5iUnZET1VvdWZuaTV4VVlzWV9lQnBPekh6cURnVlBkaGdmRkRRUTRMQzFuQ0tQcTZpVDU4cmtsQlpnSmY1c2gteEtJ?oc=5)
+Source: [IMDb](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SXzdOMXJRMnN4b2ZlQmhVWUNBUjBfV0I3Mm9vMzVGWnFOVjQ3VUJIaGQyMTQ4bDlPVnFJTHl1ZXdnMm13cXNZcmJKWGRTb3c1Mk5IRmtTNmNHdk5jVkp1Z2JkaWM2UQ?oc=5) · [IndieWire](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVibFVCc2VYZ2l0SFFndEROa3J0R3RETVZWWUl4OXF1Z0NIZjlMSXdKV2xZZUFHRVJiSHZGd0JhcmlmZHJrU2Jtd245dmJJRXNsTEFXZjVjTUM2aFdScGJaSGozT2p4UzdZOHg5QmhYdlAzcTlmUGJ5eGY5NUU2enBiYWVSSDQ?oc=5)
+
+---
+
+### [Colin Burgess Stars in IN THE MOUTH, Cory Santilli's Black-and-White Agoraphobia Horror Film Now Available Digitally](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUTFvVUExUDY4VEozS0MxNDJ6bXFUNG5XZ1dNUUdYUkFsMXM5VTRaZjdad3RrYi1ObE01M3dzODlBSE1SaDRwOG5VbjJ5ZkViV29SQlNIRG1uSnRRZkQtckphTXZ1Y0VwRmk4a3AtU1k3MUN3QnRyNGRIVTQyYXNPTWhvRmJrOVNNbHZrWFlZeWxkQzJrRHdjQjZ3X01IVHlwYnJKY3NGdktzTHBoTV9qdS14X1pLZUJLYzJHNXg1bUxpMmRYTGdNblZxMVN3TGoxa1lWeVZ2dmFIdVBkdTdoak50RWZSeDdVR0ZlR05tc1JSV2tBN2J5WVByNA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [BroadwayWorld](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUTFvVUExUDY4VEozS0MxNDJ6bXFUNG5XZ1dNUUdYUkFsMXM5VTRaZjdad3RrYi1ObE01M3dzODlBSE1SaDRwOG5VbjJ5ZkViV29SQlNIRG1uSnRRZkQtckphTXZ1Y0VwRmk4a3AtU1k3MUN3QnRyNGRIVTQyYXNPTWhvRmJrOVNNbHZrWFlZeWxkQzJrRHdjQjZ3X01IVHlwYnJKY3NGdktzTHBoTV9qdS14X1pLZUJLYzJHNXg1bUxpMmRYTGdNblZxMVN3TGoxa1lWeVZ2dmFIdVBkdTdoak50RWZSeDdVR0ZlR05tc1JSV2tBN2J5WVByNA?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [Gizmodo en Español](https://news.google.com/rss/articles/CBMiygFBVV95c
 <span class="news-basis">Link: “diabetic” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDctR1VXNERfeGF2b0FZTE9BVl9rUzJoTzZnbF9MREtsdEVvZnAzVmJkMS1wb29ZNXhGc2tHaUg1c3NEOVcwRlM4bS11LTgxR2ZuT3dRWG5QeHdHZDBoUm5mR2pKWVctMGRZTmZ4akVwZ1lNNWJ4QjE4QVRtWFZ3eTlrZEI0bEZyX1l1bEU5bHpqZExYdS1oMm5MaExydHpmWWRMY2lTd0V0b2RTYWtXNA?oc=5)
-
----
-
-### [Mick Jagger eats 3 superfoods to bust cholesterol, diabetes and inflammation - OK! Magazine](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ORDd5UUg4TzBRd3BRSFRMaHJvRzZYWVQ1RnVETUZ4eE5ZemhGWkFQQ1RXX24yNUlJODFHd1gyT04tM0pLV0tCY3Q0RXJGR1Z1YmQ5Q0VVM3gzR1U4UDM3VnZRYzYyUXR4VGN0VlFxdTFmNkxsU3dSQ2Zjb0VRQlHSAYQBQVVfeXFMTnV5dUNFV25reWdlTk4yQlRTeklRZHhUN3ZLMDZ1Q051bUlWdjk2TjFTZ2Z4MlVxMy1vXzNsNDV4YURmODJULXdDSkNEOHNWX1MzNkI2TEpiSTVTbmdabmFJRVV1eEFaY1BpVkcyMVpXOVEwVFZXRnI5WDVEZFQ0VHFwQ1h4?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [OK! Magazine](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ORDd5UUg4TzBRd3BRSFRMaHJvRzZYWVQ1RnVETUZ4eE5ZemhGWkFQQ1RXX24yNUlJODFHd1gyT04tM0pLV0tCY3Q0RXJGR1Z1YmQ5Q0VVM3gzR1U4UDM3VnZRYzYyUXR4VGN0VlFxdTFmNkxsU3dSQ2Zjb0VRQlHSAYQBQVVfeXFMTnV5dUNFV25reWdlTk4yQlRTeklRZHhUN3ZLMDZ1Q051bUlWdjk2TjFTZ2Z4MlVxMy1vXzNsNDV4YURmODJULXdDSkNEOHNWX1MzNkI2TEpiSTVTbmdabmFJRVV1eEFaY1BpVkcyMVpXOVEwVFZXRnI5WDVEZFQ0VHFwQ1h4?oc=5)
-
----
-
-### [Una guía para un adecuado tratamiento de la Insulina Basal en personas con diabetes tipo 2](https://news.google.com/rss/articles/CBMivgFBVV95cUxNazFfWkpJSDNBZWdUSVdQZzRqM2NKZ0t1LTJsblVoMWRKSDhMc2RHLWVJdGR0ZDNVRkRQeTBXc3MxM2thZllpaFNxYTlTUXJ4UXdrMkV1ckd6MkFnWlZDeG1RZXV2R1RxREhYRU1xeDBOaUI5ZFh0SU1BQndIR01CYlR5a1NweEdGNEU2RHNka1ZScGJkdmFPUEpVY3RHS0tXMUhYZTg0UVRaSE5Gb0h0TzlqMnIyTUFkNnFsWGxB?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Geriatricarea](https://news.google.com/rss/articles/CBMivgFBVV95cUxNazFfWkpJSDNBZWdUSVdQZzRqM2NKZ0t1LTJsblVoMWRKSDhMc2RHLWVJdGR0ZDNVRkRQeTBXc3MxM2thZllpaFNxYTlTUXJ4UXdrMkV1ckd6MkFnWlZDeG1RZXV2R1RxREhYRU1xeDBOaUI5ZFh0SU1BQndIR01CYlR5a1NweEdGNEU2RHNka1ZScGJkdmFPUEpVY3RHS0tXMUhYZTg0UVRaSE5Gb0h0TzlqMnIyTUFkNnFsWGxB?oc=5)
-
----
-
-### [Wissenschaft - Studie zeigt Zusammenhang zwischen Luftverschmutzung und Diabetes](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV0dOTUJ2VDZjV2R1RDBiMlR4akk4RWRpcTFya21oYV9VOEhERkNyV0ZJaURCWl9qMVUySmkyel9aME5ZNmVKRTNQMGh0X3ZrWTdub25YOXAzYXVzNXFhaXBKZjJ5MmNYYnNYTzdWNDhSdWtXOHBYRVNpdzdVYkZoclVWelNEemRMcWhNTU9yb05semxKY0hTN1FuRmxIRVdVZDctb1YwSU85WVU5bE9TTW41WHFlbU90eUV0SU9hMkZ4c3l3NVRWeVU0dDBNemZ6dFQ1VnVINWNnRml1cXphTVhldmtjdw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [radioeins](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV0dOTUJ2VDZjV2R1RDBiMlR4akk4RWRpcTFya21oYV9VOEhERkNyV0ZJaURCWl9qMVUySmkyel9aME5ZNmVKRTNQMGh0X3ZrWTdub25YOXAzYXVzNXFhaXBKZjJ5MmNYYnNYTzdWNDhSdWtXOHBYRVNpdzdVYkZoclVWelNEemRMcWhNTU9yb05semxKY0hTN1FuRmxIRVdVZDctb1YwSU85WVU5bE9TTW41WHFlbU90eUV0SU9hMkZ4c3l3NVRWeVU0dDBNemZ6dFQ1VnVINWNnRml1cXphTVhldmtjdw?oc=5)
-
----
-
-### [Diabetes-Related Vision Difficulty in US Adults Stalls After 2006 - India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ212UVVST0dDanh5NER6dDl1YXBIbEhaSlhTZnVEUF9LNXcwZnE1akw5QUpZQkFFUFc2eTNlVEk2T2dBcW9BOVNYRDVMc2xOZmpGSVhsYzdYeGxnWnVXSHJpdnF3TDlRLTZ5WnpzYVZ6ekV1RkpyRnpmd3NYVjVkNVVvSUZ5VW03bzdvcGlDM0VYZ3NHX3JFVVVqTTJfTkFWalFQY056YUJQRnc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ212UVVST0dDanh5NER6dDl1YXBIbEhaSlhTZnVEUF9LNXcwZnE1akw5QUpZQkFFUFc2eTNlVEk2T2dBcW9BOVNYRDVMc2xOZmpGSVhsYzdYeGxnWnVXSHJpdnF3TDlRLTZ5WnpzYVZ6ekV1RkpyRnpmd3NYVjVkNVVvSUZ5VW03bzdvcGlDM0VYZ3NHX3JFVVVqTTJfTkFWalFQY056YUJQRnc?oc=5)
-
----
-
-### [Engineering a Treatment for Diabetic Foot Ulcers | Newswise](https://news.google.com/rss/articles/CBMiigFBVV95cUxOWUVyLXdaNzNPUWtWMFQxTEpOV2o2d2UycF9DdTgzZUdRSUUyRW1Mejl5TVFLV2xyb1M2OEl0TkRUb0s1cjhaR2VZVHNaN3NsQXJZQWNpSG9EczM0bHJSeVdzblVKVkpSM205YTdnMjR4VXJhNGxpMzQyUVhyc3ZVbXdyZWpTVno4X3fSAYoBQVVfeXFMTllFci13WjczT1FrVjBUMUxKTldqNndlMnBfQ3U4M2VHUUlFMkVtTHo5eU1RS1dscm9TNjhJdE5EVG9LNXI4WkdlWVRzWjdzbEFyWUFjaUhvRHMzNGxyUnlXc25VSlZKUjNtOWE3ZzI0eFVyYTRsaTM0MlFYcnN2VW13cmVqU1Z6OF93?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetic</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMiigFBVV95cUxOWUVyLXdaNzNPUWtWMFQxTEpOV2o2d2UycF9DdTgzZUdRSUUyRW1Mejl5TVFLV2xyb1M2OEl0TkRUb0s1cjhaR2VZVHNaN3NsQXJZQWNpSG9EczM0bHJSeVdzblVKVkpSM205YTdnMjR4VXJhNGxpMzQyUVhyc3ZVbXdyZWpTVno4X3fSAYoBQVVfeXFMTllFci13WjczT1FrVjBUMUxKTldqNndlMnBfQ3U4M2VHUUlFMkVtTHo5eU1RS1dscm9TNjhJdE5EVG9LNXI4WkdlWVRzWjdzbEFyWUFjaUhvRHMzNGxyUnlXc25VSlZKUjNtOWE3ZzI0eFVyYTRsaTM0MlFYcnN2VW13cmVqU1Z6OF93?oc=5)
 
 ---
 

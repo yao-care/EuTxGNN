@@ -3,9 +3,9 @@ layout: default
 title: "migraña (migraine) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about migraña (migraine). 13 articles, 1 related drugs."
+description: "Health news about migraña (migraine). 12 articles, 1 related drugs."
 permalink: /news/migraine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # migraña (migraine) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about migraña (migraine)?">
-<strong>migraña (migraine)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<strong>migraña (migraine)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “migraña” and lists 
 </ul>
 </div>
 
-## Related News (13)
+## Related News (12)
 
 ### [Una aplicación y dos sensores: cómo es la estrategia noruega que promete reducir la frecuencia de la migraña](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNVp1QVl5M3JiOVI3WDVmMXRhU1lsTE9sbmMxZXYta01kVldETDZPNjJMSWVLM3g1dDNjVkltS25KMC13dGNVX1VnTE95cWo1X19LSURRZGxIQTh6U2F4S2plLXpJeWZIbXNoUGlKZXFnZEJwOFhJMk1QbjNGYlBadlBkTzduRElTVUc3RHJWVGVYYUVUSVVNbHR1SzBJZ3N0b0U3S1hVeXZzUVdxTFZlS0QyRmd0cDZ0NmZiMk1LRXMzRzhvRFRKWldwNVlXUzZBTW80SW90N0RlZUNlM1RCajZCZ9IB_gFBVV95cUxOWDVrNXNHNmEtelVjY1ptbW1rX0hwUENNbGFVR0h3VDVmRDJfMG8wUU5lTGFZaWpuR2xSOHNPcUJ6SERFZFdtTzNsQWlXTWZCTGMteFdfT0JfTEcwRlNLeExJdGdDNnlyU3NxMFp5N1YwdTVlWnk3X2lhUHFfNnV6YnRhYk4xRmhJaGlDUUkwN1Nfa0tqTVFqLUxYMXZFSFN6UDh1Y0k2cXNDQnktRVZ1dG81U1JXQ1VaZEpZa0Q5WjVVb3Y4V19CQ194U1IwR3FIV0owVXF2STBGZ0MtZFRDR2c5ekRyblZPaTRueWdkRzhES0lYZFNBajJ5ZWE0QQ?oc=5)
 
@@ -125,14 +125,6 @@ Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMikwJBVV95c
 2026-11-15
 
 Source: [65 y más](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNkFzbUx2VWdJSjhpRlFwTDEwQVR5LVg5eG92TTYxcXNKU1A1bUxaYUZiVUNxRGJrSVc0LW90cFVHcWNUOHlNcXNldjFrMTRZMHB6d2kxenpFZ3ZGa3UwejVCemU4bTZkYThCN1NPRV9JUUNqQUZEM2c5NnJ0ZzBNZU55X1pSWHo5TmNuSHBvYXRCV004RTBhdHlybEdHc3M1ZlNLRnVqWkE?oc=5)
-
----
-
-### [Experta subraya la relevancia de que el paciente describa bien la migraña para diferenciarla de otros dolores de cabeza - Diario Estrategia](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRmx5WDdubXUxU0d4Vk4zVjl3VmJVMDZ4WEtqOUQ4WHF5SzVpT3pFMWtOM1Z6d2RKTmZ6RnhMVHN4SUJyLVVfTWFqTHNWd28zNXl4NFh1clN0QjkydU1LcVJnYzFOblp6MS04NWNoR0tKYmFnT2JQY0E1TzlvczVGRk1XMnNkbVlROFRNdkxHZDhPdkJDdHc2cFdvTGtGWVpYdjFFdDNqTlZTNll0bnVCYTBqVzFnay0yMjBMWnQtMk5lTVplalpxRzdXdG90dk9vbExkZl96bnpPeWN2YjVOeVE2anRZSHJP?oc=5)
-
-2026-11-11
-
-Source: [Diario Estrategia](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRmx5WDdubXUxU0d4Vk4zVjl3VmJVMDZ4WEtqOUQ4WHF5SzVpT3pFMWtOM1Z6d2RKTmZ6RnhMVHN4SUJyLVVfTWFqTHNWd28zNXl4NFh1clN0QjkydU1LcVJnYzFOblp6MS04NWNoR0tKYmFnT2JQY0E1TzlvczVGRk1XMnNkbVlROFRNdkxHZDhPdkJDdHc2cFdvTGtGWVpYdjFFdDNqTlZTNll0bnVCYTBqVzFnay0yMjBMWnQtMk5lTVplalpxRzdXdG90dk9vbExkZl96bnpPeWN2YjVOeVE2anRZSHJP?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Inotersen. 10 predicted indications."
 permalink: /news/inotersen/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Inotersen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Inotersen?">
-<strong>Inotersen</strong> currently has <strong>35 news articles</strong>, with 10 predicted indications.
+<strong>Inotersen</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Inotersen with the latest he
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li>acute intermittent porphyria</li>
+<li class="indication-matched">acute intermittent porphyria<span class="indication-tag">📰 porphyria</span></li>
 <li class="indication-matched">appendicitis<span class="indication-tag">📰 appendicitis</span></li>
 <li>IgG4-related pachymeningitis</li>
 <li>IgG4-related retroperitoneal fibrosis</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Inotersen with the latest he
 <p><a href="{{ '/drugs/inotersen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (37)
+
+### ['Effects of meningitis cost me dream navy career'](https://news.google.com/rss/articles/CBMiXkFVX3lxTE40MzdWcEJaRU82ZlV4WTZuUTZNMXk4VXNrRzhlVFZmNkpyOURycUszQk83U1RBUEpIUmY0ckFCLTZNa0NXYU1zWFU4Y0s2RkdFbEx5aW5iYWlMMklaZ3c?oc=5)
+
+2026-12-10 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE40MzdWcEJaRU82ZlV4WTZuUTZNMXk4VXNrRzhlVFZmNkpyOURycUszQk83U1RBUEpIUmY0ckFCLTZNa0NXYU1zWFU4Y0s2RkdFbEx5aW5iYWlMMklaZ3c?oc=5)
+
+---
 
 ### ['Effects of meningitis cost me dream navy career'](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QY2VneUVqdldoTXRPaUUxNjlDV3k5dUxaV2M0bXJVUFBHb0RQY1lGNV9kdzIyaHM2RTVwdjRVTVMyM3QtUUJzQmJaaWdzODV0MTRDa1JaMTNZLVU?oc=5)
 
@@ -61,6 +71,16 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QY2VneUVqdldoT
 <span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uczVYS01zMmgzT1JqX2dRbjBOUGM0ZlV1aDVfbkM0d0cweHBKd0NvNldGdUF5eG9zSWtfT3pGcmJvZ1k3M3UtUjhPTEdKdl9GdHd0S1pKRFlPQm8?oc=5)
+
+---
+
+### [Genetic testing reveals rare brain disorder linked to porphyria - Porphyria News](https://news.google.com/rss/articles/CBMilwFBVV95cUxQYUtEWDduZmJZdFZKVkxLeXp1MDZ6UFZEZmZVZlRta0pILXRyX1JJdkp6Y0RGTFkxbFF5bjZkcjlIcThoSTFXT09QVWFYMGVJM3dKcy0wMzhqSU90bmNtVUJnZFIxdHJwbm5SNXdQS3pIZ1ZOZWJEV05UN0NBVjNPOXUxeFZoNWd5T3pXV1F0eVh5b1BMemVJ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
+
+Source: [Porphyria News](https://news.google.com/rss/articles/CBMilwFBVV95cUxQYUtEWDduZmJZdFZKVkxLeXp1MDZ6UFZEZmZVZlRta0pILXRyX1JJdkp6Y0RGTFkxbFF5bjZkcjlIcThoSTFXT09QVWFYMGVJM3dKcy0wMzhqSU90bmNtVUJnZFIxdHJwbm5SNXdQS3pIZ1ZOZWJEV05UN0NBVjNPOXUxeFZoNWd5T3pXV1F0eVh5b1BMemVJ?oc=5)
 
 ---
 

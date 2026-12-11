@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Buprenorphine. 6 predicted indications."
 permalink: /news/buprenorphine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-11
 ---
 
 # Buprenorphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Buprenorphine?">
-<strong>Buprenorphine</strong> currently has <strong>4 news articles</strong>, with 6 predicted indications.
+<strong>Buprenorphine</strong> currently has <strong>5 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Buprenorphine with the lates
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
-<li>acute intermittent porphyria</li>
+<li class="indication-matched">acute intermittent porphyria<span class="indication-tag">📰 porphyria</span></li>
 <li class="indication-matched">lingual-facial-buccal dyskinesia<span class="indication-tag">📰 tardive dyskinesia</span></li>
 <li>chronic tic disorder</li>
 <li>continuous spikes and waves during sleep</li>
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Buprenorphine with the lates
 <p><a href="{{ '/drugs/buprenorphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Genetic testing reveals rare brain disorder linked to porphyria - Porphyria News](https://news.google.com/rss/articles/CBMilwFBVV95cUxQYUtEWDduZmJZdFZKVkxLeXp1MDZ6UFZEZmZVZlRta0pILXRyX1JJdkp6Y0RGTFkxbFF5bjZkcjlIcThoSTFXT09QVWFYMGVJM3dKcy0wMzhqSU90bmNtVUJnZFIxdHJwbm5SNXdQS3pIZ1ZOZWJEV05UN0NBVjNPOXUxeFZoNWd5T3pXV1F0eVh5b1BMemVJ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
+
+Source: [Porphyria News](https://news.google.com/rss/articles/CBMilwFBVV95cUxQYUtEWDduZmJZdFZKVkxLeXp1MDZ6UFZEZmZVZlRta0pILXRyX1JJdkp6Y0RGTFkxbFF5bjZkcjlIcThoSTFXT09QVWFYMGVJM3dKcy0wMzhqSU90bmNtVUJnZFIxdHJwbm5SNXdQS3pIZ1ZOZWJEV05UN0NBVjNPOXUxeFZoNWd5T3pXV1F0eVh5b1BMemVJ?oc=5)
+
+---
 
 ### [GeneMOV Masterclass 2027 – International Masterclass in Genetics of Movement Disorders - UCL | University College London](https://news.google.com/rss/articles/CBMiywFBVV95cUxNTF9DS1BXTy10NzhKakk5MUJCdWEwM2VvM0VyMDV3dlJGckNoekVBZXEtN2hOc01OcDU1OTNXMlVqRTZLYkNWbGlwcWxLa01leWhzcmlCd29yclcwZDRMNVpLNnVtN0djdWxrRGQ1Qm9TdmdpZlpMX2NCVUI2OWtNdmNBNEVZTnk5NWZFbDVjWHdkdFUweWtnTmdGZjRwNWdIb19qVkZkOUF3N05BYWVRUXdKM1NOb0VLdXFxcG9raFJ5NkFKU1Y2QTFtUQ?oc=5)
 

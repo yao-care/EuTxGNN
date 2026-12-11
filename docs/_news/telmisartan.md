@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Telmisartan. 9 predicted indications."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Telmisartan News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 </div>
 
 ## Related News (50)
+
+### [Brains co-opted by cancer can unleash damage across the body](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lTTdrcW95RTZPUFhiMldDdlpyQjVxV29kZlN0eG1tUkc1Q0Y4SHlZR0NnLWhZQ0w4dUV3VVFUTWwySkRtb0U2QmVvNEp4WEJnMWo2RExVOWxTRk1jUDZJ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lTTdrcW95RTZPUFhiMldDdlpyQjVxV29kZlN0eG1tUkc1Q0Y4SHlZR0NnLWhZQ0w4dUV3VVFUTWwySkRtb0U2QmVvNEp4WEJnMWo2RExVOWxTRk1jUDZJ?oc=5)
+
+---
 
 ### [Señalan la deficiencia de potasio como un factor determinante de la hipertensión - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZnRtclpyZzQtQ01CR0ZyVTBEcnFQWENTeG9QTkMzQ1BDc3R2WDVXUlByeUdzU2Zqc2dEbFVWMUpwMDJKVnlYaFV0a1d6ck0wWGVWLURpTXBITExuNEF0amxlSFZGckdYZllnTEdsVy0zQUxsdEQxNXN6M0tHRjBJTndFX0otTmtIT1NoQWNaNnV5NkZwLXJfNmw4ZVF5NDQ1Z2ljQzlCaVVnWk9DYWI2aVFGQzNUWUdfRXZGSGZ1WU5NUdIBvAFBVV95cUxOY1RCU29wZTQ4V21IcllzU1ZkcFg5NlJ6V051MVBVTGJtNnU1aFNUREdqdnlpdDdLdV81bjg2ZUlpZ1A1WDlsWndOWUt5TXRCNUFkdjg1UkQ1dnpEWHRzcjhHVld4czIxX1FvZUg0RXcxbjY3dG9OZzVmZ0ZYQXZUaERqNThLWnc3ck83emE2WmNsODJMTFB5U2VCdnlkbUVCYVdlWG16bEc4MTRYSGRNdUk3X2tHZjNpbEh5Uw?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Daily Express](https://news.google.com/rss/articles/CBMijwFBVV95cUxNT0g
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [La Provence](https://news.google.com/rss/articles/CBMilAJBVV95cUxNRWtOVWlPazc1dTVVQ1FhWHQzSG9FWlh5WFN1MllJSk9LbVRRc1ZySmladlM1R0w4WGFoYkdYMmk0X2QydWV3TmJmcFNtOTJJZ1I4ZFMySnpBNldMdFphWV9pd3dDcklaMFlxQjZXVFVCdVotdmhtU2M0R0ZKbld4Z2xVTFlkMTVXODdZdGI1OEpJNDJZMUo3cjFIZERLR19Sb2NqbTRLSGJ3MWxsMVo1X09WVmxaRDhsWTlYNlJWZWFvQng2ZXhmVVV1cGdBVXhzc1hmQ0VrTzZDdDdZbEFoT0JDVmF0aDRsYWhQbG5EVnZQSExfWjhOSzA5SzRaN3piNU1sLTN6VXgzbnNkSkVnd0dOVlE?oc=5)
-
----
-
-### [Hypertension : cette huile naturelle pourrait faire baisser la tension artérielle en 20 jours](https://news.google.com/rss/articles/CBMikwFBVV95cUxOclNYRU9YbE1Fd2tBTS1uSnRxRHE3aHpNeTBvSkxpa20wOEFBZ1BQelNhY09rTy1kcl9PVDJCN0dHbFVVSGxWbXVYWkkyVjJDQXBfcnI0M1lYQkJZYk02SHpXYkFHeWh0bllsWjB0T3ZpaDJOZFIzRlVDcjcyTkxPVk1ZSUJNV244TW1xbzlqMXZONDQ?oc=5)
-
-2026-11-26 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [ma-sante.news](https://news.google.com/rss/articles/CBMikwFBVV95cUxOclNYRU9YbE1Fd2tBTS1uSnRxRHE3aHpNeTBvSkxpa20wOEFBZ1BQelNhY09rTy1kcl9PVDJCN0dHbFVVSGxWbXVYWkkyVjJDQXBfcnI0M1lYQkJZYk02SHpXYkFHeWh0bllsWjB0T3ZpaDJOZFIzRlVDcjcyTkxPVk1ZSUJNV244TW1xbzlqMXZONDQ?oc=5)
 
 ---
 

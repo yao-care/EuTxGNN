@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "diabete (diabetes mellitus) News"
+title: "diabetes (diabetes mellitus) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about diabete (diabetes mellitus). 50 articles, 10 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 50 articles, 10 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
-# diabete (diabetes mellitus) News
+# diabetes (diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about diabete (diabetes mellitus)?">
-<strong>diabete (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 10 related drugs.
+<p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “diabete” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “diabetes” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -36,6 +36,22 @@ This page brings together the latest health news about “diabete” and lists t
 
 ## Related News (50)
 
+### [Pflanzenbetonte Ernährung und Typ-2-Diabetes: Was eine Kohortenstudie zeigt](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmJLa0VWRU5nUmVHZ3Uwem1TX2Ytc0VlREFJZVcxMEF3VHlraU5ad21vdmc2WHVudjZnVTVwNXdPZ0pURkZUTmw0YVRyU1Bqdld6ekpXRmE3TkpqNWlLdWUtUUZrb0UwbGlHUHlweEJSaU9Dak5ZTWZiR1lvTEhtM2p6azQ5SDZnZTlzYmtvTzZjeGtWZjJjNGJDRFJ3akZCd1VobXlVTF9GUUJELTVqcDhn?oc=5)
+
+2026-12-11
+
+Source: [food-monitor](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmJLa0VWRU5nUmVHZ3Uwem1TX2Ytc0VlREFJZVcxMEF3VHlraU5ad21vdmc2WHVudjZnVTVwNXdPZ0pURkZUTmw0YVRyU1Bqdld6ekpXRmE3TkpqNWlLdWUtUUZrb0UwbGlHUHlweEJSaU9Dak5ZTWZiR1lvTEhtM2p6azQ5SDZnZTlzYmtvTzZjeGtWZjJjNGJDRFJ3akZCd1VobXlVTF9GUUJELTVqcDhn?oc=5)
+
+---
+
+### [Diabetes y riesgo cardiovascular: 6 mensajes clave de la ADA 2026](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV2RvN0lVUHpJRlVxYVdTNkQyMVRfclg4VV84RkhhWkpRdUVrMUdSS2xqVUU1M3dXRXVsU0lGRlc1cGhkellWM2VpZmhSUEZJTWUtZ1o5aXNHaUdtcVl5dG9uNGQ2UGpiVHdEX3YwREpmQnhIcHc1aGlxakJCOWJHa2VnSWV4cXNfbC1Ta29KTG9MVnlVZGVybmRHZ0Q5MEtsRHhMUjdYMmZ5OEpWdFpJajlfVE9wZEllM01kcl9ZUVhsejZCSXUzdzRoYTNIVHRvcU1sM0R2dVdEVWhiVHFhdXRjRQ?oc=5)
+
+2026-12-11
+
+Source: [Univadis](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV2RvN0lVUHpJRlVxYVdTNkQyMVRfclg4VV84RkhhWkpRdUVrMUdSS2xqVUU1M3dXRXVsU0lGRlc1cGhkellWM2VpZmhSUEZJTWUtZ1o5aXNHaUdtcVl5dG9uNGQ2UGpiVHdEX3YwREpmQnhIcHc1aGlxakJCOWJHa2VnSWV4cXNfbC1Ta29KTG9MVnlVZGVybmRHZ0Q5MEtsRHhMUjdYMmZ5OEpWdFpJajlfVE9wZEllM01kcl9ZUVhsejZCSXUzdzRoYTNIVHRvcU1sM0R2dVdEVWhiVHFhdXRjRQ?oc=5)
+
+---
+
 ### [Fegato grasso, una malattia sempre più diffusa: cos'è, quali sono i rischi e come prevenirla - FoggiaToday - cronaca e notizie da Foggia](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUHlCNGpYNG1fR2VacU1qSTlvZnVodHpmZGNPMDQyZEtsRE96VXVaTDl2aDd2anBqWFo3WmJkdmNvUEpjMzlPNXRiRE1UcXRXR2RCaFQzejhBbFdHdjM5UVh1bmV3QVJVVGM2VlBTRDI4aG52SVZtRQ?oc=5)
 
 2026-12-10
@@ -49,14 +65,6 @@ Source: [FoggiaToday - cronaca e notizie da Foggia](https://news.google.com/rss/
 2026-12-10
 
 Source: [Diabetes.co.uk](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5)
-
----
-
-### [Les médicaments antiobésité pourraient libérer une surface agricole énorme - 20 Minutes](https://news.google.com/rss/articles/CBMixwFBVV95cUxOWllDUWZqeTROSVByakYteFBXMUxrVFBrVGpQWjNfZVJZZ3JuNFNncmg3ZGZKa283MGx6aUZlS1V0WFNxNTVjYmNzXzBQNEgyMmJCTk0tTmZzck8yLU1JelRrUTlzWjY5RENCeHVKQnhtUFV2cjZwR2hhZUxyeGtRb3dsNU5iUnZET1VvdWZuaTV4VVlzWV9lQnBPekh6cURnVlBkaGdmRkRRUTRMQzFuQ0tQcTZpVDU4cmtsQlpnSmY1c2gteEtJ?oc=5)
-
-2026-12-09
-
-Source: [20 Minutes](https://news.google.com/rss/articles/CBMixwFBVV95cUxOWllDUWZqeTROSVByakYteFBXMUxrVFBrVGpQWjNfZVJZZ3JuNFNncmg3ZGZKa283MGx6aUZlS1V0WFNxNTVjYmNzXzBQNEgyMmJCTk0tTmZzck8yLU1JelRrUTlzWjY5RENCeHVKQnhtUFV2cjZwR2hhZUxyeGtRb3dsNU5iUnZET1VvdWZuaTV4VVlzWV9lQnBPekh6cURnVlBkaGdmRkRRUTRMQzFuQ0tQcTZpVDU4cmtsQlpnSmY1c2gteEtJ?oc=5)
 
 ---
 
@@ -425,14 +433,6 @@ Source: [Farmacia News](https://news.google.com/rss/articles/CBMivgFBVV95cUxQRG1
 2026-12-04
 
 Source: [SZ.de](https://news.google.com/rss/articles/CBMiygFBVV95cUxOR1FJaVlNRm5WYkRtRjl0dGd6eFBneHR5RWxubWhZYmRodl9RN1o4VHFWZmRBcktQdkd2WV9WNEQ3aGg4UFdIbjNZbV9BLUVpclRyc0xxSDBLODhqRElES3o4VjB0b2hPSHRlOEJULVVLZzhtRUNlOVA1UjZGWlIzWXhSM1Y5SFlONklVbkNyMzNmSGpFT2xOcXRkeGdRN3ZoWVZCMGtDVm10Vi1xTExxRzZ3N3BybHQ3eGo2ejhLNGVROVBSaVpFU1RB?oc=5)
-
----
-
-### [Diabete, dieci regole per affrontare l'inverno - la Repubblica](https://news.google.com/rss/articles/CBMioAFBVV95cUxOX3JDbkg2VGVUUGZ6MTd3ckdoUUdkeV9DR2liUE9PeElMY09WYzJHVmlqUmxDOENsVUd5NXkyZ1NQcWR5X2w4a3NNSTRfcEhRZEtHOXRKdFQ5X2N2NExHTmEyYUtKd3dDQWV1ZENPS253Nzl3XzJGd3pETjNKZk9JTkkzNEc2ekN6MTlTWnFTelJYSFluUnhaTVd2NlpBeE5Q?oc=5)
-
-2026-12-03
-
-Source: [la Repubblica](https://news.google.com/rss/articles/CBMioAFBVV95cUxOX3JDbkg2VGVUUGZ6MTd3ckdoUUdkeV9DR2liUE9PeElMY09WYzJHVmlqUmxDOENsVUd5NXkyZ1NQcWR5X2w4a3NNSTRfcEhRZEtHOXRKdFQ5X2N2NExHTmEyYUtKd3dDQWV1ZENPS253Nzl3XzJGd3pETjNKZk9JTkkzNEc2ekN6MTlTWnFTelJYSFluUnhaTVd2NlpBeE5Q?oc=5)
 
 ---
 

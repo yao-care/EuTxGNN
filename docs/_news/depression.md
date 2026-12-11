@@ -3,9 +3,9 @@ layout: default
 title: "depressione (depression) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about depressione (depression). 37 articles, 2 related drugs."
+description: "Health news about depressione (depression). 36 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # depressione (depression) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about depressione (depression)?">
-<strong>depressione (depression)</strong> currently has <strong>37 news articles</strong> and 2 related drugs.
+<strong>depressione (depression)</strong> currently has <strong>36 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “depressione” and lis
 </ul>
 </div>
 
-## Related News (37)
+## Related News (36)
 
 ### [Depressione, cammina che ti passa - la Repubblica](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRlZxRTBfWktQUTF1Wl8wMlZjeU0xNHhZVTNSc184X0lFRnFqWWxjdDNOVEhlazJiRlZiTF9wQ1VDWUhudkFWdVAzcDl5SzFJNmtWZTJzX25GOS0xYXplWjVNNG5YT1VSam94LXp0R19RVjBDcjJBNWw1dEVVOGR5Q3N2em1uRXdyUENyN0FkSFJfeXc2a2VB?oc=5)
 
@@ -318,14 +318,6 @@ Source: [Linternaute.com](https://news.google.com/rss/articles/CBMie0FVX3lxTE9xW
 2026-11-11
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxNc2tXOGo1eEljSFNTcDhRd1c3b3ZjRUtINUhWQ1Ewb2t5c3FFQ3gzTVZ3OGcwSnU2bERYSzFkZGFfTjJoTzJIWVpmQkZ2TGpyUHVnS3hKN2xUVVNoYV9RX3ZFT0x6R1RuTzdCQ1UyZlltLXE5YjVoaVdUTllCd1dwcml5a0tlMFk?oc=5)
-
----
-
-### [Antidepressant escitalopram more effective at preventing relapse, analysis finds](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xQm03cDE0bmNERFM5cVdhTjFsNHRNY2hFSVNMaTBhaFJtZ3FJRnhFNUphYkZaMDBZXy01Q0V4eW1LVWFGMWJwdFl2V29DQ2FBekdqWnJtb2I5V1RBaEE?oc=5)
-
-2026-11-11
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xQm03cDE0bmNERFM5cVdhTjFsNHRNY2hFSVNMaTBhaFJtZ3FJRnhFNUphYkZaMDBZXy01Q0V4eW1LVWFGMWJwdFl2V29DQ2FBekdqWnJtb2I5V1RBaEE?oc=5)
 
 ---
 

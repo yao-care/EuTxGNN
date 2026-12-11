@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Amlodipine News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Brains co-opted by cancer can unleash damage across the body](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lTTdrcW95RTZPUFhiMldDdlpyQjVxV29kZlN0eG1tUkc1Q0Y4SHlZR0NnLWhZQ0w4dUV3VVFUTWwySkRtb0U2QmVvNEp4WEJnMWo2RExVOWxTRk1jUDZJ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lTTdrcW95RTZPUFhiMldDdlpyQjVxV29kZlN0eG1tUkc1Q0Y4SHlZR0NnLWhZQ0w4dUV3VVFUTWwySkRtb0U2QmVvNEp4WEJnMWo2RExVOWxTRk1jUDZJ?oc=5)
+
+---
 
 ### [Señalan la deficiencia de potasio como un factor determinante de la hipertensión - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZnRtclpyZzQtQ01CR0ZyVTBEcnFQWENTeG9QTkMzQ1BDc3R2WDVXUlByeUdzU2Zqc2dEbFVWMUpwMDJKVnlYaFV0a1d6ck0wWGVWLURpTXBITExuNEF0amxlSFZGckdYZllnTEdsVy0zQUxsdEQxNXN6M0tHRjBJTndFX0otTmtIT1NoQWNaNnV5NkZwLXJfNmw4ZVF5NDQ1Z2ljQzlCaVVnWk9DYWI2aVFGQzNUWUdfRXZGSGZ1WU5NUdIBvAFBVV95cUxOY1RCU29wZTQ4V21IcllzU1ZkcFg5NlJ6V051MVBVTGJtNnU1aFNUREdqdnlpdDdLdV81bjg2ZUlpZ1A1WDlsWndOWUt5TXRCNUFkdjg1UkQ1dnpEWHRzcjhHVld4czIxX1FvZUg0RXcxbjY3dG9OZzVmZ0ZYQXZUaERqNThLWnc3ck83emE2WmNsODJMTFB5U2VCdnlkbUVCYVdlWG16bEc4MTRYSGRNdUk3X2tHZjNpbEh5Uw?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Daily Express](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVp
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ3ZhTV9tQTY4WjAxaERTM0JNWGlpMlctZVVtOW9RMmdtZm5ESjA3SXFBcHJWblctX2w4R0ZQWThnNlgxVlp3SkowUzJaaHRuR1k3REVHMkdMVk53aHB6enZrUnkyTkU2dXJ6ZDA2NnFETHFFT1hUUkpKYTZRMjJINlV2d2lBQWV6?oc=5)
-
----
-
-### [UK drug ‘crisis’ as 23 medications hit by shortages - full list - Daily Express](https://news.google.com/rss/articles/CBMijwFBVV95cUxNT0gtTG51TVVJX3l3T0VrdFFvOEZjWkxCR05ZUjlQdmRHXzFHUGhONUlua0pBbWdtYlY3aXk2eTIwWmN3ZGZpRU1ieHpTTGNTUDcwdmpQeS16LTZUUWptcm1UdFJMM2hGSERya3RxV01YNHZDWHlRN0dUR1pKOUFqN19FM2VHM1V3elVkY0N6TdIBlAFBVV95cUxQQnBhc3ZnSzVaX25lS2RQSHFGZ0NMWVo0Ul9JcTZ2aUlHYmFyTVk1NmFIUUdzb1NZV01HTWRQWkxZNU9iOXVRUjAxeExCU1BxY1MzVnhfaEZnRElZU3FRcVVMd3loeWN2V1ZLLUdhM2F0SFdaUjVvN2w0WDFsVVU2VjJac3ZSbVU1dnBBSTAtRDRZVjJm?oc=5)
-
-2026-11-27 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Daily Express](https://news.google.com/rss/articles/CBMijwFBVV95cUxNT0gtTG51TVVJX3l3T0VrdFFvOEZjWkxCR05ZUjlQdmRHXzFHUGhONUlua0pBbWdtYlY3aXk2eTIwWmN3ZGZpRU1ieHpTTGNTUDcwdmpQeS16LTZUUWptcm1UdFJMM2hGSERya3RxV01YNHZDWHlRN0dUR1pKOUFqN19FM2VHM1V3elVkY0N6TdIBlAFBVV95cUxQQnBhc3ZnSzVaX25lS2RQSHFGZ0NMWVo0Ul9JcTZ2aUlHYmFyTVk1NmFIUUdzb1NZV01HTWRQWkxZNU9iOXVRUjAxeExCU1BxY1MzVnhfaEZnRElZU3FRcVVMd3loeWN2V1ZLLUdhM2F0SFdaUjVvN2w0WDFsVVU2VjJac3ZSbVU1dnBBSTAtRDRZVjJm?oc=5)
 
 ---
 

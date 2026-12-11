@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pravastatin. 6 predicted indications."
 permalink: /news/pravastatin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Pravastatin News
@@ -47,6 +47,16 @@ This page combines the AI-predicted indications for Pravastatin with the latest 
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L4)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOamtoWVR1RHEwN3RTVEVKSlFpQXBlT1VyRjFlOHhjd0E5N2FXQU8taDJvT1VDLUxkUlFhLXlnNU1KZElHdHBpMGxBeHdIeFl0NHUycTk1UklrUF8zQWtDM2hlZjdyNlFJZjFvNUxlOWw5d3FQQkNJckQ1Yi1JRWQ1QlBqd1FfZTVBVlp5ZmMwajFiVTVYcmJmV1dWMA?oc=5)
+
+---
+
+### [Benefit of statins lasts decades for people at risk of heart disease, study finds](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN1doNVJUSFc3bS1NS2lXTmNVWHctQ3c2VzhicHhtY2xCaVFXc2NyN1VhT3VDd3lWaVpoMDRqSWZubDZNei1Ncm00aXB5RHJWNzBuLTYzUlpUTEJJM2dNWlJFWkhQMmt4NzhYUEtBVlpmT2pfVzVucGpmWks2Nnd5WlBSS3ZubTNwd09GTWRFcXREaWNGVFRkcTRFM2RRR1NucWlEdU9uTXVzbFBMdFJ1clhpZ1hEXzRZMzlpVEE0Z0JzU1hCc2pCM1ZVZ21rNEY1OExuNG13?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Pravastatin</span>
+
+<span class="news-basis">Link: “pravastatin” → the news mentions this drug</span>
+
+Source: [Reuters](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN1doNVJUSFc3bS1NS2lXTmNVWHctQ3c2VzhicHhtY2xCaVFXc2NyN1VhT3VDd3lWaVpoMDRqSWZubDZNei1Ncm00aXB5RHJWNzBuLTYzUlpUTEJJM2dNWlJFWkhQMmt4NzhYUEtBVlpmT2pfVzVucGpmWks2Nnd5WlBSS3ZubTNwd09GTWRFcXREaWNGVFRkcTRFM2RRR1NucWlEdU9uTXVzbFBMdFJ1clhpZ1hEXzRZMzlpVEE0Z0JzU1hCc2pCM1ZVZ21rNEY1OExuNG13?oc=5)
 
 ---
 
@@ -127,6 +137,16 @@ Source: [Nordkurier](https://news.google.com/rss/articles/CBMizwFBVV95cUxOYzRIXy
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L4)</span>
 
 Source: [ForlìToday](https://news.google.com/rss/articles/CBMirwFBVV95cUxOX1ZPcWlZYVlmVjZjNWlMdkl0TWQ4VlRoQmhJdFJBRldGem0zMHY2Wlo4WjJrRFBjR1JtUENOYzIyLVFISVdiaS1wS05hTjg4T2VfZ1BGOTJwS3dFSEpzSzFhV0Mwa2M4YlV5X2ZuXzVkd1VxMGVrMnhwZGRUcWNrNXlvMGhKR0VqM2pXTEZaY29ZWGpYcHNqWVFmVmFqZ0NJODZCenRwd21CdTFQUVRz?oc=5)
+
+---
+
+### [Das Ziel, AIDS zu beenden: Ein Weg, der noch immer mit Hindernissen gepflastert ist.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTklLa09xNHkzY1pscXdpTXFnSVZxZUZoenNuR3AtdUxpanJBcmhSRjlXUlVXb1g2SHhYaEp1cldjXzRiQW9sLW5PZzZIQVpQSHYycWJGOS1WckRYTUpQNkpHZmhyTU9JV0RiUkVLaTZCcFpxa19XVXQxOWhtY0c4akQ4SHdHQQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTklLa09xNHkzY1pscXdpTXFnSVZxZUZoenNuR3AtdUxpanJBcmhSRjlXUlVXb1g2SHhYaEp1cldjXzRiQW9sLW5PZzZIQVpQSHYycWJGOS1WckRYTUpQNkpHZmhyTU9JV0RiUkVLaTZCcFpxa19XVXQxOWhtY0c4akQ4SHdHQQ?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [ka-news](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNDdLRTFfQ
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L4)</span>
 
 Source: [ver.di - Vereinte Dienstleistungsgewerkschaft](https://news.google.com/rss/articles/CBMic0FVX3lxTE5kYkxrSDBYMENqYlNkbE9wa2wyLUU5ZG16V3RwYjFCbjNFVUFSNzI0Q1kwRXhCUlhFT20yYVdNVDByNE1iWGpIamdpUnNUd1N5eFZ5UW51SXdNek9INTlyQ0k2Uk8yS2o2WURSalU2RXduZG8?oc=5)
-
----
-
-### [Studie: Fortschritte bei HIV-Prävention in deutscher queerer Community – aber nicht für alle](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSVUd4eUotOGdxOU1yVkhSWHI3NDVNdlBfaDV6d0RXUzVQR3cyQzFjS3VLLTdSVUNsWnlWRUZ6RG9iYUFtQ3NPR2lsWjRmU2pTTDlSVllSZHVwWjFu?oc=5)
-
-2026-11-27 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L4)</span>
-
-Source: [Queer.de](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSVUd4eUotOGdxOU1yVkhSWHI3NDVNdlBfaDV6d0RXUzVQR3cyQzFjS3VLLTdSVUNsWnlWRUZ6RG9iYUFtQ3NPR2lsWjRmU2pTTDlSVllSZHVwWjFu?oc=5)
-
----
-
-### [Würzburg: Rote Schleife und Aktionen zum Welt-Aids-Tag](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU2JiOWpUX1E2S0c0Z21uY1N2QllMYktnX1ZUQ056Y0pLN1FUQjlyM3BvRjRsc2ZpSGcyMWpUdzN1UGV2aUVINHZadWh2WUdsUXlqVEZfbTV5dWZjZTkwLTBEbGNEcDdMSjFZaHcxQWpCTVhwZXBubnNvZlBQeUNZSjdwbTk5OFNOU0pHS3JuTHZJYUczbmRJX01McDYweE1NcnZ6SGZUZU5vbGFkMmJDTk1HUQ?oc=5)
-
-2026-11-26 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L4)</span>
-
-Source: [Main-Post](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU2JiOWpUX1E2S0c0Z21uY1N2QllMYktnX1ZUQ056Y0pLN1FUQjlyM3BvRjRsc2ZpSGcyMWpUdzN1UGV2aUVINHZadWh2WUdsUXlqVEZfbTV5dWZjZTkwLTBEbGNEcDdMSjFZaHcxQWpCTVhwZXBubnNvZlBQeUNZSjdwbTk5OFNOU0pHS3JuTHZJYUczbmRJX01McDYweE1NcnZ6SGZUZU5vbGFkMmJDTk1HUQ?oc=5)
 
 ---
 

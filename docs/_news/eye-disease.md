@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "eye condition (eye disease) News"
+title: "eye conditions (eye disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about eye condition (eye disease). 5 articles, 3 related drugs."
+description: "Health news about eye conditions (eye disease). 7 articles, 3 related drugs."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
-# eye condition (eye disease) News
+# eye conditions (eye disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about eye condition (eye disease)?">
-<strong>eye condition (eye disease)</strong> currently has <strong>5 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about eye conditions (eye disease)?">
+<strong>eye conditions (eye disease)</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “eye condition” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “eye conditions” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -39,13 +39,29 @@ This page brings together the latest health news about “eye condition” and l
 </ul>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Q&A: Common feline eye conditions, medication risks, and glaucoma emergencies](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5)
+
+2026-12-09
+
+Source: [DVM360](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5)
+
+---
 
 ### [Tramadol Eye Drops May Ease Pain in Stubborn Dry Eye Disease](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcmJubVdsdUFzYkJGZzBWLWJha2ptd1FIMzlzamZacU1BaG1NWDVhd1hDc2NRNHJwNGpPTzRZNVRWNlhNdzVLR2d6cTN6TWJrUkZZZ0pPcXJoSFRqOFBJWmoxMDFveTN5Ym0yMVMzWjBfbjhzSnJZWkhrUWEtQWtJTElOMktnZVh1UjJCQkRNdzVWaTJ0VFpnMTNKZkpqTElsX0lqdUl5TF9DS3VWcnc?oc=5)
 
 2026-12-07
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcmJubVdsdUFzYkJGZzBWLWJha2ptd1FIMzlzamZacU1BaG1NWDVhd1hDc2NRNHJwNGpPTzRZNVRWNlhNdzVLR2d6cTN6TWJrUkZZZ0pPcXJoSFRqOFBJWmoxMDFveTN5Ym0yMVMzWjBfbjhzSnJZWkhrUWEtQWtJTElOMktnZVh1UjJCQkRNdzVWaTJ0VFpnMTNKZkpqTElsX0lqdUl5TF9DS3VWcnc?oc=5)
+
+---
+
+### [Slum children face worrying burden of eye conditions - Bangalore Mirror](https://news.google.com/rss/articles/CBMizwFBVV95cUxOM25OcUl6Z1VjRndMSlZlNzBzdm0tSy1JQjRIYWhaODl5aXZ3YzRDMUwtZGhLb08yc01HcGVXWkxUTDhlOWdBWF9uaS1tMG1oMGhPTDN1MGpDM2x6cDB4cUF6YWpVRVhtUWhfZTRDRWdvMUQ0RU55QTVuNDRUem9VOC1GbDBHTDZ2ZFBtX1BpWUJfTUR3STVwTHlLZFFVTzBRR1hidnB0cUE2ak9HcmRKYnM3RW1Ob3o2bldEU2JTQ08xSkFOMWMxVVFYS2VMcjTSAdQBQVVfeXFMTm43bzhFSFdUWVpzNHEtVDFVOXhSd3hNRkM0eTU1Q2lwX012TWFtcnZ0TTA3WVd4Y3A3eVlnMHNSenRVenVjV09rZzZzMmx6V2Y5WnFlcGRUM2xzSEMxbWUxSkExajd3Ylk3UEtzR0NtNEhzMzNHdGFDc09uVG5MN3ktc2FOUGRtVVNjTHdaSERXOVNremgyV2hOdlQyd0xsaldQNER2Q0pFTE1SZUxOUWJ5d19vSXN4allFNHVSUzRIdnN4R3RGd0l6cXZzSEY2QVlxUkU?oc=5)
+
+2026-12-06
+
+Source: [Bangalore Mirror](https://news.google.com/rss/articles/CBMizwFBVV95cUxOM25OcUl6Z1VjRndMSlZlNzBzdm0tSy1JQjRIYWhaODl5aXZ3YzRDMUwtZGhLb08yc01HcGVXWkxUTDhlOWdBWF9uaS1tMG1oMGhPTDN1MGpDM2x6cDB4cUF6YWpVRVhtUWhfZTRDRWdvMUQ0RU55QTVuNDRUem9VOC1GbDBHTDZ2ZFBtX1BpWUJfTUR3STVwTHlLZFFVTzBRR1hidnB0cUE2ak9HcmRKYnM3RW1Ob3o2bldEU2JTQ08xSkFOMWMxVVFYS2VMcjTSAdQBQVVfeXFMTm43bzhFSFdUWVpzNHEtVDFVOXhSd3hNRkM0eTU1Q2lwX012TWFtcnZ0TTA3WVd4Y3A3eVlnMHNSenRVenVjV09rZzZzMmx6V2Y5WnFlcGRUM2xzSEMxbWUxSkExajd3Ylk3UEtzR0NtNEhzMzNHdGFDc09uVG5MN3ktc2FOUGRtVVNjTHdaSERXOVNremgyV2hOdlQyd0xsaldQNER2Q0pFTE1SZUxOUWJ5d19vSXN4allFNHVSUzRIdnN4R3RGd0l6cXZzSEY2QVlxUkU?oc=5)
 
 ---
 

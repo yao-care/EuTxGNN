@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Elbasvir. 10 predicted indications."
 permalink: /news/elbasvir/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Elbasvir News
@@ -121,6 +121,16 @@ Source: [Nordkurier](https://news.google.com/rss/articles/CBMizwFBVV95cUxOYzRIXy
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [ForlìToday](https://news.google.com/rss/articles/CBMirwFBVV95cUxOX1ZPcWlZYVlmVjZjNWlMdkl0TWQ4VlRoQmhJdFJBRldGem0zMHY2Wlo4WjJrRFBjR1JtUENOYzIyLVFISVdiaS1wS05hTjg4T2VfZ1BGOTJwS3dFSEpzSzFhV0Mwa2M4YlV5X2ZuXzVkd1VxMGVrMnhwZGRUcWNrNXlvMGhKR0VqM2pXTEZaY29ZWGpYcHNqWVFmVmFqZ0NJODZCenRwd21CdTFQUVRz?oc=5)
+
+---
+
+### [Das Ziel, AIDS zu beenden: Ein Weg, der noch immer mit Hindernissen gepflastert ist.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTklLa09xNHkzY1pscXdpTXFnSVZxZUZoenNuR3AtdUxpanJBcmhSRjlXUlVXb1g2SHhYaEp1cldjXzRiQW9sLW5PZzZIQVpQSHYycWJGOS1WckRYTUpQNkpHZmhyTU9JV0RiUkVLaTZCcFpxa19XVXQxOWhtY0c4akQ4SHdHQQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTklLa09xNHkzY1pscXdpTXFnSVZxZUZoenNuR3AtdUxpanJBcmhSRjlXUlVXb1g2SHhYaEp1cldjXzRiQW9sLW5PZzZIQVpQSHYycWJGOS1WckRYTUpQNkpHZmhyTU9JV0RiUkVLaTZCcFpxa19XVXQxOWhtY0c4akQ4SHdHQQ?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [ver.di - Vereinte Dienstleistungsgewerkschaft](https://news.google.com/
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Queer.de](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSVUd4eUotOGdxOU1yVkhSWHI3NDVNdlBfaDV6d0RXUzVQR3cyQzFjS3VLLTdSVUNsWnlWRUZ6RG9iYUFtQ3NPR2lsWjRmU2pTTDlSVllSZHVwWjFu?oc=5)
-
----
-
-### [Würzburg: Rote Schleife und Aktionen zum Welt-Aids-Tag](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU2JiOWpUX1E2S0c0Z21uY1N2QllMYktnX1ZUQ056Y0pLN1FUQjlyM3BvRjRsc2ZpSGcyMWpUdzN1UGV2aUVINHZadWh2WUdsUXlqVEZfbTV5dWZjZTkwLTBEbGNEcDdMSjFZaHcxQWpCTVhwZXBubnNvZlBQeUNZSjdwbTk5OFNOU0pHS3JuTHZJYUczbmRJX01McDYweE1NcnZ6SGZUZU5vbGFkMmJDTk1HUQ?oc=5)
-
-2026-11-26 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Main-Post](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU2JiOWpUX1E2S0c0Z21uY1N2QllMYktnX1ZUQ056Y0pLN1FUQjlyM3BvRjRsc2ZpSGcyMWpUdzN1UGV2aUVINHZadWh2WUdsUXlqVEZfbTV5dWZjZTkwLTBEbGNEcDdMSjFZaHcxQWpCTVhwZXBubnNvZlBQeUNZSjdwbTk5OFNOU0pHS3JuTHZJYUczbmRJX01McDYweE1NcnZ6SGZUZU5vbGFkMmJDTk1HUQ?oc=5)
 
 ---
 

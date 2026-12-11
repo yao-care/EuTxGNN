@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Mecasermin. 4 predicted indications."
 permalink: /news/mecasermin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Mecasermin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Mecasermin?">
-<strong>Mecasermin</strong> currently has <strong>1 news articles</strong>, with 4 predicted indications.
+<strong>Mecasermin</strong> currently has <strong>3 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ This page combines the AI-predicted indications for Mecasermin with the latest h
 <p><a href="{{ '/drugs/mecasermin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Turner Syndrome Market: Innovative Clinical Trials Propel](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbTJwaTRxQ0c2MUxCUlNoN25UY3ktdTlCbjlfbHk5dE9kQnUzWEVsWUxMTWluRUp2QjVINUtoVlFSbllQV0NJVW85bTlSdWZUZDRHZ0hvUThpaVZsdUZKUlBCM1FXVm1RWmtLVVlGREJycWJSbnJraFYycnFnNWU4UXltb2FnX21UY1M4NnVyb1EzUTFTTXBN?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Turner syndrome</span>
+
+<span class="news-basis">Link: “Turner syndrome” → predicted indication “monosomy X” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbTJwaTRxQ0c2MUxCUlNoN25UY3ktdTlCbjlfbHk5dE9kQnUzWEVsWUxMTWluRUp2QjVINUtoVlFSbllQV0NJVW85bTlSdWZUZDRHZ0hvUThpaVZsdUZKUlBCM1FXVm1RWmtLVVlGREJycWJSbnJraFYycnFnNWU4UXltb2FnX21UY1M4NnVyb1EzUTFTTXBN?oc=5)
+
+---
+
+### [Florida's Emerson Hoyle Returns to Volleyball After Battling Parsonage Turner Syndrome](https://news.google.com/rss/articles/CBMingFBVV95cUxPUHJwR196MHpLVEhBbzE0OTF4WGg2S3lmZHZrWWFpT0pSY2c3NVhOUnlKLVlIUEVucWFDMVc4TnNkcFdiSHQ3OHFNaHcybnZGRkV0MFpKTmZHUFZ6bW93M25wR3BjQnNLMnlZTmZ0azl5QjRHREVmaUZvUUZpR3gzRU9GTm5qSTJIaHZNYXFoSnk4dUdVZnNrV19VcnRpdw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">Turner syndrome</span>
+
+<span class="news-basis">Link: “Turner syndrome” → predicted indication “monosomy X” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMingFBVV95cUxPUHJwR196MHpLVEhBbzE0OTF4WGg2S3lmZHZrWWFpT0pSY2c3NVhOUnlKLVlIUEVucWFDMVc4TnNkcFdiSHQ3OHFNaHcybnZGRkV0MFpKTmZHUFZ6bW93M25wR3BjQnNLMnlZTmZ0azl5QjRHREVmaUZvUUZpR3gzRU9GTm5qSTJIaHZNYXFoSnk4dUdVZnNrV19VcnRpdw?oc=5)
+
+---
 
 ### [Non-binary identity explained: a personal journey through gender diversity, Turner syndrome, and self-discovery ✨ #Nonbinary #GenderDiversity #TurnerSyndrome #MentalHealth - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQR1lfZHNIZ3QzUWpKTkpFcjd2UWNpcDFzTnJTNUdBdUIta2VrT21hZkNCVlBORHd3bHBxTElVaVJTNTN3LUh6TEdqMTNoUjRoUkJfSG9wZ2xUX3VrWTA1SGNzVlpicy1qdFo5dFkyQkVROG0xYzVFckV1ajBSbTlfLWcwZjAyTDVuRXUwaUNoYXBYdkxDZjdVeGY4bm0xd1NJTnZyNm9idFhlYzdJMk5LcnRyMWpXelRzbVl1OUVFbS0zeGxKLTJ5MjlRbElyTTFLVWJnam1xc25QNk5JeUEtWFdxQzMxSGJIZUxvWFF4M0JlTUFZT0Q0OGlFb2tLRmpWcXlEQk9NY0s0T0FrRFhvMGxRM29UemhuZnoyWHpBYnlZVjBOZGJrbE9iQlFGbEwzV2tycFVxd3lVenExRFpJaEU5N2RpUHJv?oc=5)
 

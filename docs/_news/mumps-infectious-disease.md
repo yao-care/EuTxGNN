@@ -3,9 +3,9 @@ layout: default
 title: "mumps (mumps infectious disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about mumps (mumps infectious disease). 4 articles, 1 related drugs."
+description: "Health news about mumps (mumps infectious disease). 5 articles, 1 related drugs."
 permalink: /news/mumps-infectious-disease/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # mumps (mumps infectious disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about mumps (mumps infectious disease)?">
-<strong>mumps (mumps infectious disease)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>mumps (mumps infectious disease)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “mumps” and lists the
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [As measles cases rise in the US, pediatricians’ group recommends early MMR doses for more infants](https://news.google.com/rss/articles/CBMilAFBVV95cUxQN0VUc3FNMFdiWDhRZmdZS1pnR3d6VFFZdTNXVVktMHJrMkhqUy1zQzZ6VXlzejh1MC1sdUVPN2VDTEdhdkFHUDhzekljVEp0eEd6RWV6WHJqaWd3N0wtUmNkTFctcjBNb2JFdHRKRVBhdHZIbnl6eUpNejB6TE84Q0ZuX09BTUUtOFFoajIzcmZwT1Qt?oc=5)
+
+2026-12-09
+
+Source: [CNN](https://news.google.com/rss/articles/CBMilAFBVV95cUxQN0VUc3FNMFdiWDhRZmdZS1pnR3d6VFFZdTNXVVktMHJrMkhqUy1zQzZ6VXlzejh1MC1sdUVPN2VDTEdhdkFHUDhzekljVEp0eEd6RWV6WHJqaWd3N0wtUmNkTFctcjBNb2JFdHRKRVBhdHZIbnl6eUpNejB6TE84Q0ZuX09BTUUtOFFoajIzcmZwT1Qt?oc=5)
+
+---
 
 ### [Mumps case reported at Jenison Junior High School, district says](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdGhNQjBfRFIxUjdHWjFUMDk5b3ZiNWZnUW5LRFZNS0Z1cjNtYkV0R1p3T2dZUG9NclotMTJhZmFPRUJPY2pTejV5b1d1VXNFVVNzRWlGTzJhN19aYUhVbHZzTkctZXN2RlZUZFpueDBnNFpxSkFoVGFubWxFOXl4aXAyN1RQdnNkUmNOU0V1YnljZDQ0bHhXNnBDU0VwYXJveDRzOWNzZmtWZ1RidUJjN0dhVjFqTngtY2lvNzdYRmkycjc0Sl9xYkU4RXEyS3RycVVJYUJENGYwT1d5ZnU5Y2hMYw?oc=5)
 

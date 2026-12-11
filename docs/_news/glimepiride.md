@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Glimepiride. 9 predicted indications."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Glimepiride News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Glimepiride with the latest 
 
 ## Related News (50)
 
+### [Pflanzenbetonte Ernährung und Typ-2-Diabetes: Was eine Kohortenstudie zeigt](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmJLa0VWRU5nUmVHZ3Uwem1TX2Ytc0VlREFJZVcxMEF3VHlraU5ad21vdmc2WHVudjZnVTVwNXdPZ0pURkZUTmw0YVRyU1Bqdld6ekpXRmE3TkpqNWlLdWUtUUZrb0UwbGlHUHlweEJSaU9Dak5ZTWZiR1lvTEhtM2p6azQ5SDZnZTlzYmtvTzZjeGtWZjJjNGJDRFJ3akZCd1VobXlVTF9GUUJELTVqcDhn?oc=5)
+
+2026-12-11 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [food-monitor](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmJLa0VWRU5nUmVHZ3Uwem1TX2Ytc0VlREFJZVcxMEF3VHlraU5ad21vdmc2WHVudjZnVTVwNXdPZ0pURkZUTmw0YVRyU1Bqdld6ekpXRmE3TkpqNWlLdWUtUUZrb0UwbGlHUHlweEJSaU9Dak5ZTWZiR1lvTEhtM2p6azQ5SDZnZTlzYmtvTzZjeGtWZjJjNGJDRFJ3akZCd1VobXlVTF9GUUJELTVqcDhn?oc=5)
+
+---
+
+### [Diabetes y riesgo cardiovascular: 6 mensajes clave de la ADA 2026](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV2RvN0lVUHpJRlVxYVdTNkQyMVRfclg4VV84RkhhWkpRdUVrMUdSS2xqVUU1M3dXRXVsU0lGRlc1cGhkellWM2VpZmhSUEZJTWUtZ1o5aXNHaUdtcVl5dG9uNGQ2UGpiVHdEX3YwREpmQnhIcHc1aGlxakJCOWJHa2VnSWV4cXNfbC1Ta29KTG9MVnlVZGVybmRHZ0Q5MEtsRHhMUjdYMmZ5OEpWdFpJajlfVE9wZEllM01kcl9ZUVhsejZCSXUzdzRoYTNIVHRvcU1sM0R2dVdEVWhiVHFhdXRjRQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Univadis](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV2RvN0lVUHpJRlVxYVdTNkQyMVRfclg4VV84RkhhWkpRdUVrMUdSS2xqVUU1M3dXRXVsU0lGRlc1cGhkellWM2VpZmhSUEZJTWUtZ1o5aXNHaUdtcVl5dG9uNGQ2UGpiVHdEX3YwREpmQnhIcHc1aGlxakJCOWJHa2VnSWV4cXNfbC1Ta29KTG9MVnlVZGVybmRHZ0Q5MEtsRHhMUjdYMmZ5OEpWdFpJajlfVE9wZEllM01kcl9ZUVhsejZCSXUzdzRoYTNIVHRvcU1sM0R2dVdEVWhiVHFhdXRjRQ?oc=5)
+
+---
+
 ### [Fegato grasso, una malattia sempre più diffusa: cos'è, quali sono i rischi e come prevenirla - FoggiaToday - cronaca e notizie da Foggia](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUHlCNGpYNG1fR2VacU1qSTlvZnVodHpmZGNPMDQyZEtsRE96VXVaTDl2aDd2anBqWFo3WmJkdmNvUEpjMzlPNXRiRE1UcXRXR2RCaFQzejhBbFdHdjM5UVh1bmV3QVJVVGM2VlBTRDI4aG52SVZtRQ?oc=5)
 
 2026-12-10 <span class="news-indication-tag">diabete</span>
@@ -60,16 +80,6 @@ Source: [FoggiaToday - cronaca e notizie da Foggia](https://news.google.com/rss/
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Diabetes.co.uk](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5)
-
----
-
-### [Les médicaments antiobésité pourraient libérer une surface agricole énorme - 20 Minutes](https://news.google.com/rss/articles/CBMixwFBVV95cUxOWllDUWZqeTROSVByakYteFBXMUxrVFBrVGpQWjNfZVJZZ3JuNFNncmg3ZGZKa283MGx6aUZlS1V0WFNxNTVjYmNzXzBQNEgyMmJCTk0tTmZzck8yLU1JelRrUTlzWjY5RENCeHVKQnhtUFV2cjZwR2hhZUxyeGtRb3dsNU5iUnZET1VvdWZuaTV4VVlzWV9lQnBPekh6cURnVlBkaGdmRkRRUTRMQzFuQ0tQcTZpVDU4cmtsQlpnSmY1c2gteEtJ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">diabète</span>
-
-<span class="news-basis">Link: “diabète” → original (approved) indication</span>
-
-Source: [20 Minutes](https://news.google.com/rss/articles/CBMixwFBVV95cUxOWllDUWZqeTROSVByakYteFBXMUxrVFBrVGpQWjNfZVJZZ3JuNFNncmg3ZGZKa283MGx6aUZlS1V0WFNxNTVjYmNzXzBQNEgyMmJCTk0tTmZzck8yLU1JelRrUTlzWjY5RENCeHVKQnhtUFV2cjZwR2hhZUxyeGtRb3dsNU5iUnZET1VvdWZuaTV4VVlzWV9lQnBPekh6cURnVlBkaGdmRkRRUTRMQzFuQ0tQcTZpVDU4cmtsQlpnSmY1c2gteEtJ?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Farmacia News](https://news.google.com/rss/articles/CBMivgFBVV95cUxQRG1
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [SZ.de](https://news.google.com/rss/articles/CBMiygFBVV95cUxOR1FJaVlNRm5WYkRtRjl0dGd6eFBneHR5RWxubWhZYmRodl9RN1o4VHFWZmRBcktQdkd2WV9WNEQ3aGg4UFdIbjNZbV9BLUVpclRyc0xxSDBLODhqRElES3o4VjB0b2hPSHRlOEJULVVLZzhtRUNlOVA1UjZGWlIzWXhSM1Y5SFlONklVbkNyMzNmSGpFT2xOcXRkeGdRN3ZoWVZCMGtDVm10Vi1xTExxRzZ3N3BybHQ3eGo2ejhLNGVROVBSaVpFU1RB?oc=5)
-
----
-
-### [Diabete, dieci regole per affrontare l'inverno - la Repubblica](https://news.google.com/rss/articles/CBMioAFBVV95cUxOX3JDbkg2VGVUUGZ6MTd3ckdoUUdkeV9DR2liUE9PeElMY09WYzJHVmlqUmxDOENsVUd5NXkyZ1NQcWR5X2w4a3NNSTRfcEhRZEtHOXRKdFQ5X2N2NExHTmEyYUtKd3dDQWV1ZENPS253Nzl3XzJGd3pETjNKZk9JTkkzNEc2ekN6MTlTWnFTelJYSFluUnhaTVd2NlpBeE5Q?oc=5)
-
-2026-12-03 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [la Repubblica](https://news.google.com/rss/articles/CBMioAFBVV95cUxOX3JDbkg2VGVUUGZ6MTd3ckdoUUdkeV9DR2liUE9PeElMY09WYzJHVmlqUmxDOENsVUd5NXkyZ1NQcWR5X2w4a3NNSTRfcEhRZEtHOXRKdFQ5X2N2NExHTmEyYUtKd3dDQWV1ZENPS253Nzl3XzJGd3pETjNKZk9JTkkzNEc2ekN6MTlTWnFTelJYSFluUnhaTVd2NlpBeE5Q?oc=5)
 
 ---
 

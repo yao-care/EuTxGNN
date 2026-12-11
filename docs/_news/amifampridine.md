@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Amifampridine. 2 predicted indications."
 permalink: /news/amifampridine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Amifampridine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Amifampridine?">
-<strong>Amifampridine</strong> currently has <strong>9 news articles</strong>, with 2 predicted indications.
+<strong>Amifampridine</strong> currently has <strong>11 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,13 +28,33 @@ This page combines the AI-predicted indications for Amifampridine with the lates
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (2)</strong>:<ul>
 <li class="indication-matched">glaucoma<span class="indication-tag">📰 glaucoma</span></li>
-<li>acute intermittent porphyria</li>
+<li class="indication-matched">acute intermittent porphyria<span class="indication-tag">📰 porphyria</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/amifampridine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [Q&A: Common feline eye conditions, medication risks, and glaucoma emergencies](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">eye conditions</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [DVM360](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5)
+
+---
+
+### [Genetic testing reveals rare brain disorder linked to porphyria - Porphyria News](https://news.google.com/rss/articles/CBMilwFBVV95cUxQYUtEWDduZmJZdFZKVkxLeXp1MDZ6UFZEZmZVZlRta0pILXRyX1JJdkp6Y0RGTFkxbFF5bjZkcjlIcThoSTFXT09QVWFYMGVJM3dKcy0wMzhqSU90bmNtVUJnZFIxdHJwbm5SNXdQS3pIZ1ZOZWJEV05UN0NBVjNPOXUxeFZoNWd5T3pXV1F0eVh5b1BMemVJ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
+
+Source: [Porphyria News](https://news.google.com/rss/articles/CBMilwFBVV95cUxQYUtEWDduZmJZdFZKVkxLeXp1MDZ6UFZEZmZVZlRta0pILXRyX1JJdkp6Y0RGTFkxbFF5bjZkcjlIcThoSTFXT09QVWFYMGVJM3dKcy0wMzhqSU90bmNtVUJnZFIxdHJwbm5SNXdQS3pIZ1ZOZWJEV05UN0NBVjNPOXUxeFZoNWd5T3pXV1F0eVh5b1BMemVJ?oc=5)
+
+---
 
 ### [Mostly Combined GATT Linked to Lower Eye Pressure in Advanced Glaucoma](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSUJyRWVmc0RxRWRqemUzSzlTNE5BLWpQQ05ta0NQTUF0dk5ySzBqeUFxUnFJTTF3VjJzdFk5TEJ5YlNGdHpLejNGRGZGc2F6aVhVUU1KWlJPZ29ZOXRGX21hcnczUnJtOHNubGRWaU54QmtjMDExX2dfY0FELVRkVHFLbGljT0Z2c2FNSnBvQVpXeGp4b05DUUVPOA?oc=5)
 

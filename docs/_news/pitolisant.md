@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pitolisant. 3 predicted indications."
 permalink: /news/pitolisant/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Pitolisant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Pitolisant?">
-<strong>Pitolisant</strong> currently has <strong>16 news articles</strong>, with 3 predicted indications.
+<strong>Pitolisant</strong> currently has <strong>17 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Pitolisant with the latest h
 <p><a href="{{ '/drugs/pitolisant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [9 'Widespread' ADHD Misconceptions Experts Just Debunked - HuffPost UK](https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFYwQ3dYUk0xeHNiTklQZE5pSnRwT0hTcDduS1FwUVhlSmh4Z0ZnWTJkREFPODNBOHZrc2drR19PYVNYVWM1OXBmYlpMNVVSNWFsbF9lU1dZTWJIYkxQcHl0Zzh5UUtaZEVlWUF1Rzg5ckNIel9UQkg2ajZxVGkwMTJ3bXJPVW1BdjQzYlhHVQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [HuffPost UK](https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFYwQ3dYUk0xeHNiTklQZE5pSnRwT0hTcDduS1FwUVhlSmh4Z0ZnWTJkREFPODNBOHZrc2drR19PYVNYVWM1OXBmYlpMNVVSNWFsbF9lU1dZTWJIYkxQcHl0Zzh5UUtaZEVlWUF1Rzg5ckNIel9UQkg2ajZxVGkwMTJ3bXJPVW1BdjQzYlhHVQ?oc=5)
+
+---
 
 ### [Wearable devices may help reveal how ADHD symptoms manifest in multiple daily life contexts - Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLVVfOG1URGdiVnUxSFpRc3RYTnA2ajE0TVFNQWVKX05pT3ZYVVpyWjZVa1ZpbFJHWVdjNm9KZzFUbThzZWZVVWx1bkxlcjhHVHdveHNPd2lybEIwWHdZS1ZIb2k4cExoR1VWeTJSVVBPQVoyX0JSYmVCcFN3c0p4bUUtSmJXeWw5?oc=5)
 

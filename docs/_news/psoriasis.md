@@ -3,9 +3,9 @@ layout: default
 title: "psoriasis News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about psoriasis. 10 articles, 5 related drugs."
+description: "Health news about psoriasis. 12 articles, 5 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # psoriasis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about psoriasis?">
-<strong>psoriasis</strong> currently has <strong>10 news articles</strong> and 5 related drugs.
+<strong>psoriasis</strong> currently has <strong>12 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,23 @@ This page brings together the latest health news about “psoriasis” and lists
 </ul>
 </div>
 
-## Related News (10)
+## Related News (12)
+
+### [Pille, Schwangerschaft, Wechseljahre können den Blutdruck erhöhen](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSzlIb2xoanlfS2s2TEZuc2F6dnQ3Wk1JTTNHN05vNWIzX2tMeFZvWXNia0l4VmJPTGQ4ODVfRGJsakYySUtVWEZjdXVuRzRtN0tVTVJtRUptdjJ5VVUwZzdkRlR4YXVaVGgwblprQUN4YjFxYnp0aVFDTnlxZktNaHU2TWwwNjE1ZHpnVjNjY2pEeUtUc21mRzNySTZ5WVZnYTdF?oc=5)
+
+2026-12-11
+
+Source: [aponet.de](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSzlIb2xoanlfS2s2TEZuc2F6dnQ3Wk1JTTNHN05vNWIzX2tMeFZvWXNia0l4VmJPTGQ4ODVfRGJsakYySUtVWEZjdXVuRzRtN0tVTVJtRUptdjJ5VVUwZzdkRlR4YXVaVGgwblprQUN4YjFxYnp0aVFDTnlxZktNaHU2TWwwNjE1ZHpnVjNjY2pEeUtUc21mRzNySTZ5WVZnYTdF?oc=5)
+
+---
+
+### [‘Remarkable’ map of human skin raises hope of new treatments for eczema and psoriasis | Science - The Guardian](https://news.google.com/rss/articles/CBMitgFBVV95cUxOT0NqWXY5SS1DQko3ejhPZnV6SldNM0pqZW1nWDRmc0NCVmQ2RHRkNjNtX282Zm1RdEwwbEJ5b2piWFpVQU5EWnZjMGNmYU83UkVyWWxKT2RCTklWdmJnVmY4RTdUT000UU5jSmU2TTd6N1l5clVYTmZfbnR4aTFweXZqUGZiSWJwRDlzd19HOUJWVzU5S3lQWmhPZkV1ZmVpZTBjRGdWRVAxN0NsVWNjSGhOc3JWUQ?oc=5)
+
+2026-12-10
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMitgFBVV95cUxOT0NqWXY5SS1DQko3ejhPZnV6SldNM0pqZW1nWDRmc0NCVmQ2RHRkNjNtX282Zm1RdEwwbEJ5b2piWFpVQU5EWnZjMGNmYU83UkVyWWxKT2RCTklWdmJnVmY4RTdUT000UU5jSmU2TTd6N1l5clVYTmZfbnR4aTFweXZqUGZiSWJwRDlzd19HOUJWVzU5S3lQWmhPZkV1ZmVpZTBjRGdWRVAxN0NsVWNjSGhOc3JWUQ?oc=5)
+
+---
 
 ### [Single-cell and spatial transcriptomic atlas of skin pathological niches](https://news.google.com/rss/articles/CBMiX0FVX3lxTE45eGU5NzFRZjZQcHktYVpVOGszcGU3eUFOSmxWLXVTNGp0dlotZ1NyM0RaRGliczBhd2lMUWVlUmI2RFZ6TjI1aFU3QlR5X0dwRkI1TXAyeXNQT3FkZHFN?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Deferasirox. 5 predicted indications."
 permalink: /news/deferasirox/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Deferasirox News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Deferasirox?">
-<strong>Deferasirox</strong> currently has <strong>49 news articles</strong>, with 5 predicted indications.
+<strong>Deferasirox</strong> currently has <strong>50 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Deferasirox with the latest 
 <p><a href="{{ '/drugs/deferasirox/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
 
 ### [Heparan sulfate both aids and traps Omicron BA.2.86 across cell models](https://news.google.com/rss/articles/CBMimwFBVV95cUxOamtoWVR1RHEwN3RTVEVKSlFpQXBlT1VyRjFlOHhjd0E5N2FXQU8taDJvT1VDLUxkUlFhLXlnNU1KZElHdHBpMGxBeHdIeFl0NHUycTk1UklrUF8zQWtDM2hlZjdyNlFJZjFvNUxlOWw5d3FQQkNJckQ1Yi1JRWQ1QlBqd1FfZTVBVlp5ZmMwajFiVTVYcmJmV1dWMA?oc=5)
 
@@ -116,6 +116,16 @@ Source: [Nordkurier](https://news.google.com/rss/articles/CBMizwFBVV95cUxOYzRIXy
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L4)</span>
 
 Source: [ForlìToday](https://news.google.com/rss/articles/CBMirwFBVV95cUxOX1ZPcWlZYVlmVjZjNWlMdkl0TWQ4VlRoQmhJdFJBRldGem0zMHY2Wlo4WjJrRFBjR1JtUENOYzIyLVFISVdiaS1wS05hTjg4T2VfZ1BGOTJwS3dFSEpzSzFhV0Mwa2M4YlV5X2ZuXzVkd1VxMGVrMnhwZGRUcWNrNXlvMGhKR0VqM2pXTEZaY29ZWGpYcHNqWVFmVmFqZ0NJODZCenRwd21CdTFQUVRz?oc=5)
+
+---
+
+### [Das Ziel, AIDS zu beenden: Ein Weg, der noch immer mit Hindernissen gepflastert ist.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTklLa09xNHkzY1pscXdpTXFnSVZxZUZoenNuR3AtdUxpanJBcmhSRjlXUlVXb1g2SHhYaEp1cldjXzRiQW9sLW5PZzZIQVpQSHYycWJGOS1WckRYTUpQNkpHZmhyTU9JV0RiUkVLaTZCcFpxa19XVXQxOWhtY0c4akQ4SHdHQQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTklLa09xNHkzY1pscXdpTXFnSVZxZUZoenNuR3AtdUxpanJBcmhSRjlXUlVXb1g2SHhYaEp1cldjXzRiQW9sLW5PZzZIQVpQSHYycWJGOS1WckRYTUpQNkpHZmhyTU9JV0RiUkVLaTZCcFpxa19XVXQxOWhtY0c4akQ4SHdHQQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Sanfilippo (sanfilippo syndrome) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Sanfilippo (sanfilippo syndrome). 11 articles, 2 related drugs."
+description: "Health news about Sanfilippo (sanfilippo syndrome). 13 articles, 2 related drugs."
 permalink: /news/sanfilippo-syndrome/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Sanfilippo (sanfilippo syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Sanfilippo (sanfilippo syndrome)?">
-<strong>Sanfilippo (sanfilippo syndrome)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
+<strong>Sanfilippo (sanfilippo syndrome)</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “Sanfilippo” and list
 </ul>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [Growth in the Sanfilippo Syndrome Market Fueled by Rising Industry Adoption](https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjNjWWFsNTNNNFZEVkgyTmQtYllHMmZqOXhNS08tbWtlNFhSRmZSVm5mY1hCUHkzU3JwR2RISFFQLWc4Wkt6Q2pYZGRCVC0xTnZpUWhsZE9YVU9xWllTSmFxekJBWGo5akgtcy13ckNvSi1scTh1eHBYUDBubVRSTzJnWkxUZWg1UHZndWtld3VaNEFSamk4NA?oc=5)
+
+2026-12-11
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjNjWWFsNTNNNFZEVkgyTmQtYllHMmZqOXhNS08tbWtlNFhSRmZSVm5mY1hCUHkzU3JwR2RISFFQLWc4Wkt6Q2pYZGRCVC0xTnZpUWhsZE9YVU9xWllTSmFxekJBWGo5akgtcy13ckNvSi1scTh1eHBYUDBubVRSTzJnWkxUZWg1UHZndWtld3VaNEFSamk4NA?oc=5)
+
+---
 
 ### [Zafinofusp Alfa Meets Primary Biomarker End Point in Phase 1/2 Study for Sanfilippo Syndrome Type A](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSDNCZzhpVU1YX0ZBTmgxdnRwdDVGM3hVY3FybGdKV25xVFJkY180MUhWZEZqTnRYUGVldlY1RDJPR1ROUUhBTkI4ZTB4U1dQMS1IeU5HNGdjNU9NRFRvMFVNak5JQWxpNFhhaVNNTVh0RktsX0pDYzZPdElySnE1RE9sYUZ4VWhVR2s5QXoySFA5Z3NkbnpnejM1bDBlZ3d1a0JuYTRTREFvSEFkeGwwOTFudHlDUWktV0U5RGhnbkRINGxZT2c?oc=5)
 
@@ -69,6 +77,14 @@ Source: [AllSci](https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3h3T0xhMD
 2026-12-07
 
 Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VVW5PYU5EVlhjdGtvcDVYMlJ0TjYtU29VcEdSWlk5S2lRelVHdnhtb3hObE13Y0gtVUltdWFjZE5ndDhnYmhadHFacXoyVkxTTTE4?oc=5)
+
+---
+
+### [Denali's Sanfilippo Enzyme Therapy Clears Pivotal Test, Setting Up 2027 FDA Filing - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBhdjZrcFprdDM0cnNGY3hmWFhJUVBUSk9kNzRYdDVSMnJBZVBtQnpweDE0QVdqelBNMUZXeHdRenc0TGMtQXhkUFFpQlBmd1BlcmVXMzQ1YkZmRnJVSkpCMi1hdk92aHd0bUVzaHJPVC1YTlFRTGc?oc=5)
+
+2026-12-07
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBhdjZrcFprdDM0cnNGY3hmWFhJUVBUSk9kNzRYdDVSMnJBZVBtQnpweDE0QVdqelBNMUZXeHdRenc0TGMtQXhkUFFpQlBmd1BlcmVXMzQ1YkZmRnJVSkpCMi1hdk92aHd0bUVzaHJPVC1YTlFRTGc?oc=5)
 
 ---
 

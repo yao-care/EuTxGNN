@@ -3,9 +3,9 @@ layout: default
 title: "myeloid leukaemia (myeloid leukemia) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about myeloid leukaemia (myeloid leukemia). 7 articles, 10 related drugs."
+description: "Health news about myeloid leukaemia (myeloid leukemia). 8 articles, 10 related drugs."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-11
 ---
 
 # myeloid leukaemia (myeloid leukemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about myeloid leukaemia (myeloid leukemia)?">
-<strong>myeloid leukaemia (myeloid leukemia)</strong> currently has <strong>7 news articles</strong> and 10 related drugs.
+<strong>myeloid leukaemia (myeloid leukemia)</strong> currently has <strong>8 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “myeloid leukaemia” a
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Priothera Raises $90 Million (€83.6 Million) in an Oversubscribed Series B Financing to Complete Global Phase 3 Registrational MO-TRANS Study of Mocravimod in Acute Myeloid Leukemia (AML) - The Manila Times](https://news.google.com/rss/articles/CBMi7wJBVV95cUxORmh5Z1BocFBvZ25xX3kzbUJZdVdtcF9tT0MxdE1GTVE1b0JLSFhHRmNyNjZNTzRMTGZrUjhlZkI1MDF5cllydzc3a3pzdFFBekxUVDFKeF9MZERCdXpRSVY5ZDVfNFZhTG9WQklqbXRzS0JZMUh4QXlmV1FHY1dMdzY2RnlZcVNZVEFobHBDY2tYc2ZGa1d1YzdQLVRuRGhlQlhLbXk0V0tJdGdDQldOYXZHcjhyazRhZmM5ZXRQdmNQV3NGOGdYZEZQdTVpaHpPRTJoTkhPODlQa0dQVjRKSXVyQW9oU2NnTmZHXzh5OTJ4WXprMHlrNGdxbjA3U3FEZzJLRXlXLWYxVkxXREtvR3E5c0tra08zRXBuMWdFdV8yQ19wX0IySXZzQTZiRGhwV2lQc01JRmx0ZTRvc0NmR3FldHkyb0F2STJldTJqMmQ2WFZzSVVXX2VNR3hYeEUydHNXWXA4ZHFSMF9SdS040gH0AkFVX3lxTE00WWlMNU1qZEtXVEZfTEYzWTJXd3FnTzk0ZjdnQkFJRllsSF9kdllkc3BUeG5lSUk5cmVKaEJqSWFac2ZtSXFldHV3ME9URnRwRHZPOUtSTmdqSTRNU29Pbl9wbDgxVkV4LVhBTlJmaVViajdsWmRnaG1YZFBBUFBuWDVIaVJ5Q0FJWl9VZ21nQjBUWmNqNU0xQ2tHNzZ4UTVOekNGbXZQUy1QdV9TT1dUNEwzWWROcmJ6ekNnSkJhNU5ZdkxVbGJFd3c0blZjOE1vZV9fR2dRemNoV0VhdllUQzY4TU1DdTFxcm1vTG94eXFnM2hYYzR1U2dxam0xdkg3d0hReXBvSGpBampBRVlvdjUyRVQxajNOQlUzNy1LaGNHZ2tON0dMZklvY285Sks0ZEJJY0oybkVIVm42ZHhqcnBzbC1iWVZYRDFXQTh5RGJkMlhFdkxzckFqNlRLZUVsc3UyRU5RM3pHbU1HX0E4WWFYeQ?oc=5)
+
+2026-12-11
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMi7wJBVV95cUxORmh5Z1BocFBvZ25xX3kzbUJZdVdtcF9tT0MxdE1GTVE1b0JLSFhHRmNyNjZNTzRMTGZrUjhlZkI1MDF5cllydzc3a3pzdFFBekxUVDFKeF9MZERCdXpRSVY5ZDVfNFZhTG9WQklqbXRzS0JZMUh4QXlmV1FHY1dMdzY2RnlZcVNZVEFobHBDY2tYc2ZGa1d1YzdQLVRuRGhlQlhLbXk0V0tJdGdDQldOYXZHcjhyazRhZmM5ZXRQdmNQV3NGOGdYZEZQdTVpaHpPRTJoTkhPODlQa0dQVjRKSXVyQW9oU2NnTmZHXzh5OTJ4WXprMHlrNGdxbjA3U3FEZzJLRXlXLWYxVkxXREtvR3E5c0tra08zRXBuMWdFdV8yQ19wX0IySXZzQTZiRGhwV2lQc01JRmx0ZTRvc0NmR3FldHkyb0F2STJldTJqMmQ2WFZzSVVXX2VNR3hYeEUydHNXWXA4ZHFSMF9SdS040gH0AkFVX3lxTE00WWlMNU1qZEtXVEZfTEYzWTJXd3FnTzk0ZjdnQkFJRllsSF9kdllkc3BUeG5lSUk5cmVKaEJqSWFac2ZtSXFldHV3ME9URnRwRHZPOUtSTmdqSTRNU29Pbl9wbDgxVkV4LVhBTlJmaVViajdsWmRnaG1YZFBBUFBuWDVIaVJ5Q0FJWl9VZ21nQjBUWmNqNU0xQ2tHNzZ4UTVOekNGbXZQUy1QdV9TT1dUNEwzWWROcmJ6ekNnSkJhNU5ZdkxVbGJFd3c0blZjOE1vZV9fR2dRemNoV0VhdllUQzY4TU1DdTFxcm1vTG94eXFnM2hYYzR1U2dxam0xdkg3d0hReXBvSGpBampBRVlvdjUyRVQxajNOQlUzNy1LaGNHZ2tON0dMZklvY285Sks0ZEJJY0oybkVIVm42ZHhqcnBzbC1iWVZYRDFXQTh5RGJkMlhFdkxzckFqNlRLZUVsc3UyRU5RM3pHbU1HX0E4WWFYeQ?oc=5)
+
+---
 
 ### [Genomics of acute myeloid leukemia at diagnosis and remission](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03VEdSY19xUTM2bFhET1JFNXVWVk9RYVV6OWlDZlJUaEtMcTgyRHZidE9Fb2g2amhpV0w5SVlvSmVMUzQxWWFCTzVvRWktMi1EWXB1OWtzTTVtQlNSN21B?oc=5)
 

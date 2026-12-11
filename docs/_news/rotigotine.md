@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Rotigotine News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 </div>
 
 ## Related News (35)
+
+### [Die Entdeckung eines toxischen Proteins in Hirnmembranen eröffnet neue Wege für die Behandlung der Parkinson-Krankheit.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUnVuc1FTQ0Q5LXBJbGY0YWptZS1EVUFrZXZGVmtPa3hGQlhmNDdGZDE3emZrTEhzdjlLV2lKUWhFTXNqMmt5OGhFcTc2THpKTmt2dTA1ajNIaUJsVm5uaWV3cWFzZEUwWFBWUHFoSjR6QnVhLXFiT3F5QzI4aEJGblRTMFlma0llWjlDUFVTMTdKTmt6bGFsaEJR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Parkinson-Krankheit</span>
+
+<span class="news-basis">Link: “Parkinson-Krankheit” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUnVuc1FTQ0Q5LXBJbGY0YWptZS1EVUFrZXZGVmtPa3hGQlhmNDdGZDE3emZrTEhzdjlLV2lKUWhFTXNqMmt5OGhFcTc2THpKTmt2dTA1ajNIaUJsVm5uaWV3cWFzZEUwWFBWUHFoSjR6QnVhLXFiT3F5QzI4aEJGblRTMFlma0llWjlDUFVTMTdKTmt6bGFsaEJR?oc=5)
+
+---
+
+### [9 'Widespread' ADHD Misconceptions Experts Just Debunked - HuffPost UK](https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFYwQ3dYUk0xeHNiTklQZE5pSnRwT0hTcDduS1FwUVhlSmh4Z0ZnWTJkREFPODNBOHZrc2drR19PYVNYVWM1OXBmYlpMNVVSNWFsbF9lU1dZTWJIYkxQcHl0Zzh5UUtaZEVlWUF1Rzg5ckNIel9UQkg2ajZxVGkwMTJ3bXJPVW1BdjQzYlhHVQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [HuffPost UK](https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFYwQ3dYUk0xeHNiTklQZE5pSnRwT0hTcDduS1FwUVhlSmh4Z0ZnWTJkREFPODNBOHZrc2drR19PYVNYVWM1OXBmYlpMNVVSNWFsbF9lU1dZTWJIYkxQcHl0Zzh5UUtaZEVlWUF1Rzg5ckNIel9UQkg2ajZxVGkwMTJ3bXJPVW1BdjQzYlhHVQ?oc=5)
+
+---
 
 ### [Wearable devices may help reveal how ADHD symptoms manifest in multiple daily life contexts - Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLVVfOG1URGdiVnUxSFpRc3RYTnA2ajE0TVFNQWVKX05pT3ZYVVpyWjZVa1ZpbFJHWVdjNm9KZzFUbThzZWZVVWx1bkxlcjhHVHdveHNPd2lybEIwWHdZS1ZIb2k4cExoR1VWeTJSVVBPQVoyX0JSYmVCcFN3c0p4bUUtSmJXeWw5?oc=5)
 
@@ -371,26 +391,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFbHBwWjlaTW
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTEFLcWZubzFkNjRxdEhQTWhuNy1qb1QtTG92aTltNGVTUXk4X1ZEbjladzFjZ2h1Y0pKZ1RWMnVzVXc4b2VPRkFrMGlaREpMRWRGdmtQMDR3QmFvMUp5cnlnbnlkQ3piRjJHakV4U1RfXy1KakEtejJVeW5yWlMzY1FWYks?oc=5)
-
----
-
-### [¿Foslevodopa/foscarbidopa en la enfermedad de Parkinson?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMG80cVpaZzA5LTZEY2UwX2JVcmdJMm9neEZIX2x2Rmg0Z3dMR3hmX2FaSXJNYWc0ZzdWSGJJYnZNQ0N6UGh2U0dCRERZeHY0TzVBa0dGRGFidThMTG5rN0pmc2ZXZHZMX3VfMkNyYW5uVEluclAyOHFQRk5JVktObUJlaGlENkNnVGEwR2c4ODc1X3JFTEdsUlk1TXR5ZENhT0l4eEhETjMyM3c?oc=5)
-
-2026-11-11 <span class="news-indication-tag">enfermedad de Parkinson</span>
-
-<span class="news-basis">Link: “enfermedad de Parkinson” → original (approved) indication</span>
-
-Source: [Univadis](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMG80cVpaZzA5LTZEY2UwX2JVcmdJMm9neEZIX2x2Rmg0Z3dMR3hmX2FaSXJNYWc0ZzdWSGJJYnZNQ0N6UGh2U0dCRERZeHY0TzVBa0dGRGFidThMTG5rN0pmc2ZXZHZMX3VfMkNyYW5uVEluclAyOHFQRk5JVktObUJlaGlENkNnVGEwR2c4ODc1X3JFTEdsUlk1TXR5ZENhT0l4eEhETjMyM3c?oc=5)
-
----
-
-### [¿Foslevodopa/foscarbidopa en la enfermedad de Parkinson?](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS01Ibm02QVh1SVAtSGNYejNXRDN6TTNFc214bHNEa0lDbXBsQkJYeVRReXdUTGxNMEdUX2RfY29qVFlIY1pncEhTdkVSa1UxQVZIdkV5RnRteVNpUlRMYnlvZk5DMnE0TzlYUFZ2WFFiUFJBMXNxS2pTLTh3WXh5LU55ZFlfWURFR2xZWHJBTm1vT2FwREozQWRxTTExVHJ5YWtKWUZrSFBzcTFSR09nclF5RkNtYml0R1RUX0pDcUxvOUE1Rm9uWjhlS2ZLNDVZQzR1YmZla2FsMXgtaEZEYXJSSQ?oc=5)
-
-2026-11-11 <span class="news-indication-tag">enfermedad de Parkinson</span>
-
-<span class="news-basis">Link: “enfermedad de Parkinson” → original (approved) indication</span>
-
-Source: [Univadis](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS01Ibm02QVh1SVAtSGNYejNXRDN6TTNFc214bHNEa0lDbXBsQkJYeVRReXdUTGxNMEdUX2RfY29qVFlIY1pncEhTdkVSa1UxQVZIdkV5RnRteVNpUlRMYnlvZk5DMnE0TzlYUFZ2WFFiUFJBMXNxS2pTLTh3WXh5LU55ZFlfWURFR2xZWHJBTm1vT2FwREozQWRxTTExVHJ5YWtKWUZrSFBzcTFSR09nclF5RkNtYml0R1RUX0pDcUxvOUE1Rm9uWjhlS2ZLNDVZQzR1YmZla2FsMXgtaEZEYXJSSQ?oc=5)
 
 ---
 

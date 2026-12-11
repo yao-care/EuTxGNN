@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ictus (stroke) News"
+title: "Schlaganfall (stroke) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about ictus (stroke). 50 articles, 1 related drugs."
+description: "Health news about Schlaganfall (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
-# ictus (stroke) News
+# Schlaganfall (stroke) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about ictus (stroke)?">
-<strong>ictus (stroke)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about Schlaganfall (stroke)?">
+<strong>Schlaganfall (stroke)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “ictus” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Schlaganfall” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,11 +32,27 @@ This page brings together the latest health news about “ictus” and lists the
 
 ## Related News (50)
 
+### [„Das würde ich jedes Jahr machen lassen“ – der Anti-Schlaganfall-Plan ab 30](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZi1KTWhqM2NtUzFGZi1LV09zZUc1ZzlldHFBMjI4TmxFd3RCbW0zNk00TC1oYktRWlU0cl81SkRoNHpFWDFmc0lyMEZGR0xfSU4yS1ZQaVV5a3JtamdSSWlLbHlGTUpmeVFSRVpHOWlZRWQwYkVhRXREb2dsNUV2TmVBMmhrVmUzWFlnRndNWU5vb0ZhSmFobVE5SHVYQTQ?oc=5)
+
+2026-12-11
+
+Source: [FOCUS+](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZi1KTWhqM2NtUzFGZi1LV09zZUc1ZzlldHFBMjI4TmxFd3RCbW0zNk00TC1oYktRWlU0cl81SkRoNHpFWDFmc0lyMEZGR0xfSU4yS1ZQaVV5a3JtamdSSWlLbHlGTUpmeVFSRVpHOWlZRWQwYkVhRXREb2dsNUV2TmVBMmhrVmUzWFlnRndNWU5vb0ZhSmFobVE5SHVYQTQ?oc=5)
+
+---
+
 ### [Intensive Blood Pressure Treatment Cuts Repeat Cardiovascular Events 21% in Stroke Survivors](https://news.google.com/rss/articles/CBMilAFBVV95cUxPQXdZTTEteG56WXRTa2V6R1FEMjFCTlFaemtVSVlRcG4yeXNRWklJSkdkbktXZmhtUnp0aERPMzVfUkVCM0M1T3BRNnFjQ1hvdmxlRlNDMTBCMlVnNHZsQ2hkbnM3SE9IVEMtLUhxVTJfa0E2cWF6RHRoRzhwNUp5Vk12M1lLcktGOHJpWGVwUnpBbVB5?oc=5)
 
 2026-12-10
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMilAFBVV95cUxPQXdZTTEteG56WXRTa2V6R1FEMjFCTlFaemtVSVlRcG4yeXNRWklJSkdkbktXZmhtUnp0aERPMzVfUkVCM0M1T3BRNnFjQ1hvdmxlRlNDMTBCMlVnNHZsQ2hkbnM3SE9IVEMtLUhxVTJfa0E2cWF6RHRoRzhwNUp5Vk12M1lLcktGOHJpWGVwUnpBbVB5?oc=5)
+
+---
+
+### [Colesterolo Ldl, una persona su due a rischio infarto e ictus non lo controlla o non lo cura bene - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMivwFBVV95cUxQaU9MRVZSSGVJT0o0SmRLOG40NXl6THJROVlSaFo1SlVabmNaeWhGTnZGOENpVGphb2FjdXJKWEEzbzN3ajFrX2lFN1YtYk55R0Y0S2ZDekdQbzVfUFpYNXd4QjJLc1RSTHRQMUd5eUN5TmRuajNBQ214QU9tMzRYcFdTcWZWQ0ZxZWtzNnBCMUpzWGEtanpjWDZWSXR0VUFTMXl5eHdaQ3NhRmZyS24xVXRCakpjaWd2WHBvVEgtMA?oc=5)
+
+2026-12-10
+
+Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMivwFBVV95cUxQaU9MRVZSSGVJT0o0SmRLOG40NXl6THJROVlSaFo1SlVabmNaeWhGTnZGOENpVGphb2FjdXJKWEEzbzN3ajFrX2lFN1YtYk55R0Y0S2ZDekdQbzVfUFpYNXd4QjJLc1RSTHRQMUd5eUN5TmRuajNBQ214QU9tMzRYcFdTcWZWQ0ZxZWtzNnBCMUpzWGEtanpjWDZWSXR0VUFTMXl5eHdaQ3NhRmZyS24xVXRCakpjaWd2WHBvVEgtMA?oc=5)
 
 ---
 
@@ -53,6 +69,14 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdUZGb1c
 2026-12-10
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBneC0wYzh3QkJqVzMtMzgyN0tWZFZpdjBDSHZOM0NFYmg5S3dEa2M1TlhYZ2hoS2xKTE5Rd3U5Q214OXlLZ1E3VlZQVlRORlNJWEt5MlhGczk3Z00?oc=5)
+
+---
+
+### [«Chiama subito l'ambulanza»: scrive parole senza senso a ChatGPT, l'intelligenza artificiale capisce che qualcosa non va - Il Mattino](https://news.google.com/rss/articles/CBMiywFBVV95cUxNX0RXQ004bVBzWGhYdEZEOHU3aElxQmUwcTFQTVQzLW8tal80SVVlcmVQRUJZWld5SFlKSXFqZkdMSld6UGVtVUl2bF8xVHVsSXM0VFFsd21FY096VFhhWTdTY1JrMDFuZHZkbDV1YllXWmFWRDRCQjRKVU5OczdDcHRVWFB2TUJRSzQzUm16akpyalBLTmdRVXpVVWZPN0VqWThZOVNoaXdGY0ZYMHF4NjZmNWQzQjhrRkZNb3lLS3VfakZFWUF6TmowNNIBxwFBVV95cUxQUmo5WmVuQkgxcloyRmNZZUVFWTBrTzRpMWk1NmpCZ1FnTmVsS1lEN1BlOWlDWGFaZWtDYWRGQWhMMi1hM25qSlpfYUpVaGlwYTRjV3k4Z1NtaWN0cXZ3WEdrNkFVQ0g0Z2JfNXQ4Rzl4eVJUTHE1WVdIVDVYdW40RVZ0OHN6RUpSbzZ4VjJsVnB3N0NjTHJ1YVpnWC1ZQ0ZzTXhzLU5zZF90ODRoMGdPSEs0MVVKVjZFVmhKbFdTcFNMYjlXZnhV?oc=5)
+
+2026-12-10
+
+Source: [Il Mattino](https://news.google.com/rss/articles/CBMiywFBVV95cUxNX0RXQ004bVBzWGhYdEZEOHU3aElxQmUwcTFQTVQzLW8tal80SVVlcmVQRUJZWld5SFlKSXFqZkdMSld6UGVtVUl2bF8xVHVsSXM0VFFsd21FY096VFhhWTdTY1JrMDFuZHZkbDV1YllXWmFWRDRCQjRKVU5OczdDcHRVWFB2TUJRSzQzUm16akpyalBLTmdRVXpVVWZPN0VqWThZOVNoaXdGY0ZYMHF4NjZmNWQzQjhrRkZNb3lLS3VfakZFWUF6TmowNNIBxwFBVV95cUxQUmo5WmVuQkgxcloyRmNZZUVFWTBrTzRpMWk1NmpCZ1FnTmVsS1lEN1BlOWlDWGFaZWtDYWRGQWhMMi1hM25qSlpfYUpVaGlwYTRjV3k4Z1NtaWN0cXZ3WEdrNkFVQ0g0Z2JfNXQ4Rzl4eVJUTHE1WVdIVDVYdW40RVZ0OHN6RUpSbzZ4VjJsVnB3N0NjTHJ1YVpnWC1ZQ0ZzTXhzLU5zZF90ODRoMGdPSEs0MVVKVjZFVmhKbFdTcFNMYjlXZnhV?oc=5)
 
 ---
 
@@ -77,6 +101,14 @@ Source: [la Repubblica](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYUl
 2026-12-10
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXh1S3U1NEdPQ3hZZTg3Q1hyNW43dURYSy1MSFZuWUROaWxUajRwa3hoakQ2RkxQWWs3SWlLajNwc2JlaHZOLUpBTkoxSkJYS2tRQjlvVUllYzlxRkxJdzFMZU5zS0ExQ3otSkJheUlJbVRPZzZkTDNMOXQwbjdIeXJjYWRDeHM?oc=5)
+
+---
+
+### [ChatGPT spots man is having stroke in chat about tech support](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuMS1YOW05YWk2QXRYN1FfVWdzckIzMDRPZWctOG9ZMzZmZWVkM2kyUE0xZkJEYXVSb0ZzOEJZekZnTGVMZUloSVhUREhUbmQ1T3hKaVpvbmtLcThNd2c?oc=5)
+
+2026-12-10
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuMS1YOW05YWk2QXRYN1FfVWdzckIzMDRPZWctOG9ZMzZmZWVkM2kyUE0xZkJEYXVSb0ZzOEJZekZnTGVMZUloSVhUREhUbmQ1T3hKaVpvbmtLcThNd2c?oc=5)
 
 ---
 
@@ -397,38 +429,6 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rS1J0bXlNWlp0Y
 2026-11-30
 
 Source: [The Telegraph](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjBVZTBqSC1VY1JVSlJpT1Jkenk2czdRdmxBMHN1S1kwT0E4Z2JTazRtSEVwWGZlNE9VOWZXR2k2cmcwc08xTzMyUTU2ODdLQ19ac3VYQjlXa2psUTVGSGV3WThBNFJnc1ozUktTcUhGSHNvSi1vQ0dWUVBBVy15b3M1X1hQYWhRbFl1N2lJcHZLWlNiTGJjYkp5RjN1WXRKVS1mOHBGVkg?oc=5)
-
----
-
-### [Herzinfarkt und Schlaganfall: frühe Unterschiede beim Blutdruck - Berliner Zeitung](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUzdleGpVNW9qUG1tNlVKWXRyQlhfSVhwZDV1bEhHTHp0YVJvZUlPaVRVX0doemxrNl9nSFl4SFhiUnNvcmljZXNqUzJLc3lpRVVwV0s2Nmd0NzFreXNrWjQwRFBiNEhYZXZKX0U1M2J4VjFoeV9iOEJqbXV6UmlWUEhaRU9DRXlreHZFLWRPS3RrbHZGRmdqOG0tcHpYWUVEb1NJT1c5V01kZHlKQnFR?oc=5)
-
-2026-11-30
-
-Source: [Berliner Zeitung](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUzdleGpVNW9qUG1tNlVKWXRyQlhfSVhwZDV1bEhHTHp0YVJvZUlPaVRVX0doemxrNl9nSFl4SFhiUnNvcmljZXNqUzJLc3lpRVVwV0s2Nmd0NzFreXNrWjQwRFBiNEhYZXZKX0U1M2J4VjFoeV9iOEJqbXV6UmlWUEhaRU9DRXlreHZFLWRPS3RrbHZGRmdqOG0tcHpYWUVEb1NJT1c5V01kZHlKQnFR?oc=5)
-
----
-
-### [My newborn baby suffered a stroke at days old - now every naptime terrifies me - The Sun](https://news.google.com/rss/articles/CBMihgFBVV95cUxPekZkSnQyU3V2eTQ2eG1weExwdXhQU2QwSC1HM2IyVUYyYVE1cXZSUUdlSUdRWTlNVmNHblM2bEtXVzlnejgzVjAwNEN2eWhDbzBoeTJHU0RQS3ZfeGJZb3dWVWxGdzhIUUg2UkozQW5LNXUwVEpBMnYxR3BKUGEzeWpBbW8xZw?oc=5)
-
-2026-11-29
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMihgFBVV95cUxPekZkSnQyU3V2eTQ2eG1weExwdXhQU2QwSC1HM2IyVUYyYVE1cXZSUUdlSUdRWTlNVmNHblM2bEtXVzlnejgzVjAwNEN2eWhDbzBoeTJHU0RQS3ZfeGJZb3dWVWxGdzhIUUg2UkozQW5LNXUwVEpBMnYxR3BKUGEzeWpBbW8xZw?oc=5)
-
----
-
-### [Niedrige Temperaturen können gefährlich für das Herz sein – Symptome, die Sie nicht ignorieren sollten.](https://news.google.com/rss/articles/CBMidkFVX3lxTE90bHJDQzZ4MDQ2SWRBZFc5cW1PVHlUZ3FSVTh5MVdWblNtQjRPT2ZaVk5oemdBak9sZUJyUDd6UEU3U2UzMlpsb3llaEdMVWhZaDhxcUdJUVR4X3N4ZXFuVmhEMmViclF3QTJVNDM3c1ZvQUpIaEE?oc=5)
-
-2026-11-29
-
-Source: [KoSSev](https://news.google.com/rss/articles/CBMidkFVX3lxTE90bHJDQzZ4MDQ2SWRBZFc5cW1PVHlUZ3FSVTh5MVdWblNtQjRPT2ZaVk5oemdBak9sZUJyUDd6UEU3U2UzMlpsb3llaEdMVWhZaDhxcUdJUVR4X3N4ZXFuVmhEMmViclF3QTJVNDM3c1ZvQUpIaEE?oc=5)
-
----
-
-### [Javier Camiña, neurólogo: "Cenar después de las nueve de la noche aumenta casi un 30% el riesgo de ictus" - El HuffPost](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa3FteE9hbHd3Qk1OdkZRNWVsUDA2OWFZZVFfRGlqMnh0alJOcE0tSlRFUFJCbjROeklaX1JuS2gtZXNJLTgzMEtjTUkyd3JvTmwyejA3TkZmZnptTjY2ZTlCOUxLeWxPU0NEanVySklDUXAzRDJnSVNlSWxQT3FPTUtyYWRJREFmUGZRaGJqaXg2LW11YWZ2MjBrSFAzdGd1bVNjY0o5em5TV0s1QmRPWDZIR2hxblpwQ1FJ0gHPAUFVX3lxTE9zTFNIWW5nNVBNQjZlQ1BKRUU1eERCdVZzYkNDeVdjbW5yMFdaWGNNZGtSOS1UNWp4a3ljcHJKY0dPOFFHTkJZbGUtTWVfS1lDLUlZUFhzNmtZY25XbllyT1VRMlpJNHl2RldDRlVIT2xlc0xONXBEc0JGaEMwWEgteEVIbGVwYmRrN1UtaXJQZ0FsZ1BlU0FCNG9TRE9ZU0UyV2FTU2hQV1VtT0ZZMlJWM3hKcDhyTVkzd1FDVTVBWlk0SGxYaWV5dldLeGF4VQ?oc=5)
-
-2026-11-28
-
-Source: [El HuffPost](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa3FteE9hbHd3Qk1OdkZRNWVsUDA2OWFZZVFfRGlqMnh0alJOcE0tSlRFUFJCbjROeklaX1JuS2gtZXNJLTgzMEtjTUkyd3JvTmwyejA3TkZmZnptTjY2ZTlCOUxLeWxPU0NEanVySklDUXAzRDJnSVNlSWxQT3FPTUtyYWRJREFmUGZRaGJqaXg2LW11YWZ2MjBrSFAzdGd1bVNjY0o5em5TV0s1QmRPWDZIR2hxblpwQ1FJ0gHPAUFVX3lxTE9zTFNIWW5nNVBNQjZlQ1BKRUU1eERCdVZzYkNDeVdjbW5yMFdaWGNNZGtSOS1UNWp4a3ljcHJKY0dPOFFHTkJZbGUtTWVfS1lDLUlZUFhzNmtZY25XbllyT1VRMlpJNHl2RldDRlVIT2xlc0xONXBEc0JGaEMwWEgteEVIbGVwYmRrN1UtaXJQZ0FsZ1BlU0FCNG9TRE9ZU0UyV2FTU2hQV1VtT0ZZMlJWM3hKcDhyTVkzd1FDVTVBWlk0SGxYaWV5dldLeGF4VQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Plerixafor. 6 predicted indications."
 permalink: /news/plerixafor/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-11
 ---
 
 # Plerixafor News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Plerixafor?">
-<strong>Plerixafor</strong> currently has <strong>8 news articles</strong>, with 6 predicted indications.
+<strong>Plerixafor</strong> currently has <strong>9 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Plerixafor with the latest h
 <p><a href="{{ '/drugs/plerixafor/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Priothera Raises $90 Million (€83.6 Million) in an Oversubscribed Series B Financing to Complete Global Phase 3 Registrational MO-TRANS Study of Mocravimod in Acute Myeloid Leukemia (AML) - The Manila Times](https://news.google.com/rss/articles/CBMi7wJBVV95cUxORmh5Z1BocFBvZ25xX3kzbUJZdVdtcF9tT0MxdE1GTVE1b0JLSFhHRmNyNjZNTzRMTGZrUjhlZkI1MDF5cllydzc3a3pzdFFBekxUVDFKeF9MZERCdXpRSVY5ZDVfNFZhTG9WQklqbXRzS0JZMUh4QXlmV1FHY1dMdzY2RnlZcVNZVEFobHBDY2tYc2ZGa1d1YzdQLVRuRGhlQlhLbXk0V0tJdGdDQldOYXZHcjhyazRhZmM5ZXRQdmNQV3NGOGdYZEZQdTVpaHpPRTJoTkhPODlQa0dQVjRKSXVyQW9oU2NnTmZHXzh5OTJ4WXprMHlrNGdxbjA3U3FEZzJLRXlXLWYxVkxXREtvR3E5c0tra08zRXBuMWdFdV8yQ19wX0IySXZzQTZiRGhwV2lQc01JRmx0ZTRvc0NmR3FldHkyb0F2STJldTJqMmQ2WFZzSVVXX2VNR3hYeEUydHNXWXA4ZHFSMF9SdS040gH0AkFVX3lxTE00WWlMNU1qZEtXVEZfTEYzWTJXd3FnTzk0ZjdnQkFJRllsSF9kdllkc3BUeG5lSUk5cmVKaEJqSWFac2ZtSXFldHV3ME9URnRwRHZPOUtSTmdqSTRNU29Pbl9wbDgxVkV4LVhBTlJmaVViajdsWmRnaG1YZFBBUFBuWDVIaVJ5Q0FJWl9VZ21nQjBUWmNqNU0xQ2tHNzZ4UTVOekNGbXZQUy1QdV9TT1dUNEwzWWROcmJ6ekNnSkJhNU5ZdkxVbGJFd3c0blZjOE1vZV9fR2dRemNoV0VhdllUQzY4TU1DdTFxcm1vTG94eXFnM2hYYzR1U2dxam0xdkg3d0hReXBvSGpBampBRVlvdjUyRVQxajNOQlUzNy1LaGNHZ2tON0dMZklvY285Sks0ZEJJY0oybkVIVm42ZHhqcnBzbC1iWVZYRDFXQTh5RGJkMlhFdkxzckFqNlRLZUVsc3UyRU5RM3pHbU1HX0E4WWFYeQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMi7wJBVV95cUxORmh5Z1BocFBvZ25xX3kzbUJZdVdtcF9tT0MxdE1GTVE1b0JLSFhHRmNyNjZNTzRMTGZrUjhlZkI1MDF5cllydzc3a3pzdFFBekxUVDFKeF9MZERCdXpRSVY5ZDVfNFZhTG9WQklqbXRzS0JZMUh4QXlmV1FHY1dMdzY2RnlZcVNZVEFobHBDY2tYc2ZGa1d1YzdQLVRuRGhlQlhLbXk0V0tJdGdDQldOYXZHcjhyazRhZmM5ZXRQdmNQV3NGOGdYZEZQdTVpaHpPRTJoTkhPODlQa0dQVjRKSXVyQW9oU2NnTmZHXzh5OTJ4WXprMHlrNGdxbjA3U3FEZzJLRXlXLWYxVkxXREtvR3E5c0tra08zRXBuMWdFdV8yQ19wX0IySXZzQTZiRGhwV2lQc01JRmx0ZTRvc0NmR3FldHkyb0F2STJldTJqMmQ2WFZzSVVXX2VNR3hYeEUydHNXWXA4ZHFSMF9SdS040gH0AkFVX3lxTE00WWlMNU1qZEtXVEZfTEYzWTJXd3FnTzk0ZjdnQkFJRllsSF9kdllkc3BUeG5lSUk5cmVKaEJqSWFac2ZtSXFldHV3ME9URnRwRHZPOUtSTmdqSTRNU29Pbl9wbDgxVkV4LVhBTlJmaVViajdsWmRnaG1YZFBBUFBuWDVIaVJ5Q0FJWl9VZ21nQjBUWmNqNU0xQ2tHNzZ4UTVOekNGbXZQUy1QdV9TT1dUNEwzWWROcmJ6ekNnSkJhNU5ZdkxVbGJFd3c0blZjOE1vZV9fR2dRemNoV0VhdllUQzY4TU1DdTFxcm1vTG94eXFnM2hYYzR1U2dxam0xdkg3d0hReXBvSGpBampBRVlvdjUyRVQxajNOQlUzNy1LaGNHZ2tON0dMZklvY285Sks0ZEJJY0oybkVIVm42ZHhqcnBzbC1iWVZYRDFXQTh5RGJkMlhFdkxzckFqNlRLZUVsc3UyRU5RM3pHbU1HX0E4WWFYeQ?oc=5)
+
+---
 
 ### [Genomics of acute myeloid leukemia at diagnosis and remission](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03VEdSY19xUTM2bFhET1JFNXVWVk9RYVV6OWlDZlJUaEtMcTgyRHZidE9Fb2g2amhpV0w5SVlvSmVMUzQxWWFCTzVvRWktMi1EWXB1OWtzTTVtQlNSN21B?oc=5)
 
