@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Brodalumab. 10 predicted indications."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Brodalumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Brodalumab?">
-<strong>Brodalumab</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
+<strong>Brodalumab</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
 
 ### [Pille, Schwangerschaft, Wechseljahre können den Blutdruck erhöhen](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSzlIb2xoanlfS2s2TEZuc2F6dnQ3Wk1JTTNHN05vNWIzX2tMeFZvWXNia0l4VmJPTGQ4ODVfRGJsakYySUtVWEZjdXVuRzRtN0tVTVJtRUptdjJ5VVUwZzdkRlR4YXVaVGgwblprQUN4YjFxYnp0aVFDTnlxZktNaHU2TWwwNjE1ZHpnVjNjY2pEeUtUc21mRzNySTZ5WVZnYTdF?oc=5)
 
@@ -61,6 +61,16 @@ Source: [aponet.de](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSzlIb2x
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
 Source: [The Guardian](https://news.google.com/rss/articles/CBMitgFBVV95cUxOT0NqWXY5SS1DQko3ejhPZnV6SldNM0pqZW1nWDRmc0NCVmQ2RHRkNjNtX282Zm1RdEwwbEJ5b2piWFpVQU5EWnZjMGNmYU83UkVyWWxKT2RCTklWdmJnVmY4RTdUT000UU5jSmU2TTd6N1l5clVYTmZfbnR4aTFweXZqUGZiSWJwRDlzd19HOUJWVzU5S3lQWmhPZkV1ZmVpZTBjRGdWRVAxN0NsVWNjSGhOc3JWUQ?oc=5)
+
+---
+
+### [Scientists discover hidden skin structures causing recurring eczema flare-ups](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRHNNNVowVDNWV2wwb2dYLUZfTUpndXljMHNDdmpKVmxGLXVTUTJpZDlLYXc5dVV3TVNkdFdOUHNDTTY3LWtJQ2N6dEJFc0xRTWpWNWRFcnE1YzRCQm9WVXVlRWVzLU91Ri1iWHBNXzF0YTZXSUU1VzdGNElINkQ5bGtPLThuY0JMb3FqdWhBQm5qNG9vX2oySE96Y3JVanRkM0RkU010MzZWaUZYYk04emh0MlFyazVZdWc4LS13cjhIOVk?oc=5)
+
+2026-12-10 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRHNNNVowVDNWV2wwb2dYLUZfTUpndXljMHNDdmpKVmxGLXVTUTJpZDlLYXc5dVV3TVNkdFdOUHNDTTY3LWtJQ2N6dEJFc0xRTWpWNWRFcnE1YzRCQm9WVXVlRWVzLU91Ri1iWHBNXzF0YTZXSUU1VzdGNElINkQ5bGtPLThuY0JMb3FqdWhBQm5qNG9vX2oySE96Y3JVanRkM0RkU010MzZWaUZYYk04emh0MlFyazVZdWc4LS13cjhIOVk?oc=5)
 
 ---
 

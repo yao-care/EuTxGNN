@@ -3,9 +3,9 @@ layout: default
 title: "depressione (depression) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about depressione (depression). 36 articles, 2 related drugs."
+description: "Health news about depressione (depression). 34 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # depressione (depression) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about depressione (depression)?">
-<strong>depressione (depression)</strong> currently has <strong>36 news articles</strong> and 2 related drugs.
+<strong>depressione (depression)</strong> currently has <strong>34 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “depressione” and lis
 </ul>
 </div>
 
-## Related News (36)
+## Related News (34)
 
 ### [Depressione, cammina che ti passa - la Repubblica](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRlZxRTBfWktQUTF1Wl8wMlZjeU0xNHhZVTNSc184X0lFRnFqWWxjdDNOVEhlazJiRlZiTF9wQ1VDWUhudkFWdVAzcDl5SzFJNmtWZTJzX25GOS0xYXplWjVNNG5YT1VSam94LXp0R19RVjBDcjJBNWw1dEVVOGR5Q3N2em1uRXdyUENyN0FkSFJfeXc2a2VB?oc=5)
 
@@ -302,22 +302,6 @@ Source: [Futura, le média qui explore le monde](https://news.google.com/rss/art
 2026-11-12
 
 Source: [it boltwise](https://news.google.com/rss/articles/CBMiugFBVV95cUxOamhQLXRvcVRLWHQ4VFNIMWUyejM3TF9RaWMzbGRSTHo4SVNLY0h2aVlLbmozRUVlQmloZTNRYW1Yc0NsaFlCR2FCX3dhaTYzdVdrSXJCVzRYZElkSzJ1RGpfMWdidVc4LUwzeks1VTlzTGNtSEVQN3F4T2JwRjI1cUl6Vzk4aFFPNU1CUUNtN0dBNm0wWU1YeVNSWm5Dd0o2MjFnb0tvNFRTdmJRZVJMaWduaFpTLTJGVGc?oc=5)
-
----
-
-### [Ces mots spécifiques sont les plus souvent utilisés par les personnes souffrant de dépression. C'est ce qu'on appelle le langage de la dépression](https://news.google.com/rss/articles/CBMie0FVX3lxTE9xWEhqWWhFZUdSWUVMc3A5dm1TOEFoOXZoaEFQZGRBcGtHUk4wcHRmZ2xQYWVjR2JDNzBUT3NKWGFqeG5nQk5SSkltN1ZlMFB0MllYcUdTZlpKY09DZ05QQXA5YjhjVlRUN0FtVFIySmM4cjVVektBMHZMdw?oc=5)
-
-2026-11-12
-
-Source: [Linternaute.com](https://news.google.com/rss/articles/CBMie0FVX3lxTE9xWEhqWWhFZUdSWUVMc3A5dm1TOEFoOXZoaEFQZGRBcGtHUk4wcHRmZ2xQYWVjR2JDNzBUT3NKWGFqeG5nQk5SSkltN1ZlMFB0MllYcUdTZlpKY09DZ05QQXA5YjhjVlRUN0FtVFIySmM4cjVVektBMHZMdw?oc=5)
-
----
-
-### [How suddenly jerking awake at night could be a sign of hidden health issue - from anxiety to depression - The Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxNc2tXOGo1eEljSFNTcDhRd1c3b3ZjRUtINUhWQ1Ewb2t5c3FFQ3gzTVZ3OGcwSnU2bERYSzFkZGFfTjJoTzJIWVpmQkZ2TGpyUHVnS3hKN2xUVVNoYV9RX3ZFT0x6R1RuTzdCQ1UyZlltLXE5YjVoaVdUTllCd1dwcml5a0tlMFk?oc=5)
-
-2026-11-11
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxNc2tXOGo1eEljSFNTcDhRd1c3b3ZjRUtINUhWQ1Ewb2t5c3FFQ3gzTVZ3OGcwSnU2bERYSzFkZGFfTjJoTzJIWVpmQkZ2TGpyUHVnS3hKN2xUVVNoYV9RX3ZFT0x6R1RuTzdCQ1UyZlltLXE5YjVoaVdUTllCd1dwcml5a0tlMFk?oc=5)
 
 ---
 

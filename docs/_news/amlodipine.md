@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Amlodipine News
@@ -80,6 +80,16 @@ Source: [NeedToKnow.co.uk](https://news.google.com/rss/articles/CBMiggFBVV95cUxN
 <span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [The Statesman](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdktHMXVtMnI5Y2FERDJuYXppS2lyYkszYUJldGVBWHk4U1pOSW9vZGUzcXV1VjNZa01TOEtFeXNSZ3UtZFctb3F4aEVoamM2R0lBdFVab0x5dFlzZXNLakh3QU54UUNUa2NuT3R4Z1RQSWFFWlVXRm5qYXE2aEYtb0xKbnpuYTkxaUg4RlBTNlQtRjJnOFAxbjBxdlNIOENkdTdSb0JoRlFzQ1RxaW1LNmY1WmJWYUtvR3R3dFVMWnExUnVuWG1sdlo4OHRhc09jOGZ1dmFFX2MyX1pRYklnZF85LWoxdXRhaWt3dGE0RlFQaDJXNFdOQ1d30gH_AUFVX3lxTFBkVGRjY05vbExOOHF0aU53c0hUbGZiUktnQlpqV1FRZ1FmWHlWSUVSZ0pBTXZacngyUkxycVJkRmtHRHl0WHVZM0FjejQ2VFBhMG11NW42THlnRkg1YnBCMVFMUG5aYUg4UlJXUm1ZeE9VcGFXMGdwR3c0RzZ0Yjg1SXBFNml4eExTYXFxRHlxbFZqYlhHZUptZFpSeVVwSm42RVlYUGRlNmo3OVVrRlh2eWFqZEg2QXBhU0dueGNhVGotNlYyeWlQeGhjX1BRRElWZnd1QlBXbHRiMlkzQ0FIdkxmc1ZiYkdrZl9lcjd5ei1SQ1JNZ1FQeEV3VVRHNA?oc=5)
+
+---
+
+### [High blood pressure rewires the immune system to drive heart disease](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [ConSalud](https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3ZQVnRv
 <span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
 
 Source: [Daily Express](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVp5cEh3Z0JvVjBOVmRHdFowRXprSzNXQVZoMW8tT3dSWlhMY09kRVhBeDFLb1VRV3lkRDZHSjRlR2ptSnNNZkFhOURzRkVvS0JDaFg4LTJsZ24xeWZIR3lpdmVNWmRYcFVLMDZheDFFMURDQklHY2xhRXprZHltbmdzUW1ucUJoX1YtOFZGQzBybGRleG02U0FyU2FfLTUyUUcxQtIBqgFBVV95cUxQVXh3T1dTQ3BZM2REbDNOM2xoWlI4RDBHUFptZjVWMTNDdXRJWHk4QUdHbXdlYVRRdHpGR1FQQ0laUE5mTU5iZm92Q0oyWU5sMURnelhHdURxal9yWm5SaUtDLTJQTFpjZGJHaHlZaTYxLVI1XzBFUnJzNFNEb3BVUkRRbGNPQU5ESHRUaE1MeTJIclpiaFNxOTViWEJlSzlFTzYyWG5tR1U4dw?oc=5)
-
----
-
-### [Hope for millions as cheap 6p supplement found to slash 'silent killer' high blood pressure in DAYS - The Sun](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ3ZhTV9tQTY4WjAxaERTM0JNWGlpMlctZVVtOW9RMmdtZm5ESjA3SXFBcHJWblctX2w4R0ZQWThnNlgxVlp3SkowUzJaaHRuR1k3REVHMkdMVk53aHB6enZrUnkyTkU2dXJ6ZDA2NnFETHFFT1hUUkpKYTZRMjJINlV2d2lBQWV6?oc=5)
-
-2026-11-27 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ3ZhTV9tQTY4WjAxaERTM0JNWGlpMlctZVVtOW9RMmdtZm5ESjA3SXFBcHJWblctX2w4R0ZQWThnNlgxVlp3SkowUzJaaHRuR1k3REVHMkdMVk53aHB6enZrUnkyTkU2dXJ6ZDA2NnFETHFFT1hUUkpKYTZRMjJINlV2d2lBQWV6?oc=5)
 
 ---
 

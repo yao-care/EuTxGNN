@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cilastatin. 9 predicted indications."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-12
 ---
 
 # Cilastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Cilastatin?">
-<strong>Cilastatin</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Cilastatin</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L3</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li>staphylococcus aureus infection</li>
+<li class="indication-matched">staphylococcus aureus infection<span class="indication-tag">📰 MRSA</span></li>
 <li class="indication-matched">chronic rhinosinusitis<span class="indication-tag">📰 chronic rhinosinusitis</span></li>
 <li>chronic ethmoidal sinusitis</li>
 <li class="indication-matched">sinusitis<span class="indication-tag">📰 sinusitis</span></li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Vancomycin-resistance-inducing activity of a peptidoglycan-derived peptide in β-lactam antibiotic-induced vancomycin-resistant MRSA](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CektjZFktaDYtVjJNNFk3ckxlMVlRcE9HNG9mMnNib0t2MHZrUkFkQ3lOd1AydjFtOG9QZk11cnJQeVJZT3ZCcGU1UGk5d0trVVZwNV9TbVhwalRqcUFj?oc=5)
+
+2026-12-10 <span class="news-indication-tag">MRSA</span>
+
+<span class="news-basis">Link: “MRSA” → predicted indication “staphylococcus aureus infection” (L3)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CektjZFktaDYtVjJNNFk3ckxlMVlRcE9HNG9mMnNib0t2MHZrUkFkQ3lOd1AydjFtOG9QZk11cnJQeVJZT3ZCcGU1UGk5d0trVVZwNV9TbVhwalRqcUFj?oc=5)
+
+---
 
 ### [Drivers of the Chronic Rhinosinusitis With Nasal Polyps Market:](https://news.google.com/rss/articles/CBMinwFBVV95cUxOREEwV1d0dURpVzZ6SFE0Y3ZmaFJmNHZwR2RVZXluR2czWFd0RjRRU0pVc2hJT21mZ2dXYlBqRDUyOEItazc3dGttTXo4NnQyakRubXVTVHFrX0V1TlZHTjFyQ1Fvc3F4NDRpWFRpR3VLX1JNWFQxWlJEY01iREhIVVYyZlFySTc0R3hCcjNNT2ZwWE52enJac3hoWDFBTXM?oc=5)
 

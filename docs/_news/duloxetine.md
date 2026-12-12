@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Duloxetine News
@@ -84,13 +84,23 @@ Source: [RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFscl
 
 ---
 
-### [Fegato grasso, una malattia sempre più diffusa: cos'è, quali sono i rischi e come prevenirla - FoggiaToday - cronaca e notizie da Foggia](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUHlCNGpYNG1fR2VacU1qSTlvZnVodHpmZGNPMDQyZEtsRE96VXVaTDl2aDd2anBqWFo3WmJkdmNvUEpjMzlPNXRiRE1UcXRXR2RCaFQzejhBbFdHdjM5UVh1bmV3QVJVVGM2VlBTRDI4aG52SVZtRQ?oc=5)
+### [Fegato grasso, una malattia sempre più diffusa: cos'è, quali sono i rischi e come prevenirla](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUHlCNGpYNG1fR2VacU1qSTlvZnVodHpmZGNPMDQyZEtsRE96VXVaTDl2aDd2anBqWFo3WmJkdmNvUEpjMzlPNXRiRE1UcXRXR2RCaFQzejhBbFdHdjM5UVh1bmV3QVJVVGM2VlBTRDI4aG52SVZtRQ?oc=5)
 
 2026-12-10 <span class="news-indication-tag">diabete</span>
 
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
-Source: [FoggiaToday - cronaca e notizie da Foggia](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUHlCNGpYNG1fR2VacU1qSTlvZnVodHpmZGNPMDQyZEtsRE96VXVaTDl2aDd2anBqWFo3WmJkdmNvUEpjMzlPNXRiRE1UcXRXR2RCaFQzejhBbFdHdjM5UVh1bmV3QVJVVGM2VlBTRDI4aG52SVZtRQ?oc=5)
+Source: [FoggiaToday](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUHlCNGpYNG1fR2VacU1qSTlvZnVodHpmZGNPMDQyZEtsRE96VXVaTDl2aDd2anBqWFo3WmJkdmNvUEpjMzlPNXRiRE1UcXRXR2RCaFQzejhBbFdHdjM5UVh1bmV3QVJVVGM2VlBTRDI4aG52SVZtRQ?oc=5)
+
+---
+
+### [Chronic Urine Retention Rare in Adults With Long-Standing Type 1 Diabetes](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN3VxTzZISnNEU1RYUmxiTFJJaWZFSUt1SDRoSHhNRy11R2RzeW16WGVzdFZGQUU3NERYOFBjeV8zb29qbFBpUTI5TGM3aVpCYXItNFZEV1I4Rl9iWHg4amdDZTVmUjdKRXN5eHp0c0pPOTJHQk1OUmxqVDZ4cW1IQXBIN3VLS0dJdE9yN3YzaVlIT3hGaXlESTdwa2ExR0Z3eDBqWFRxb21Sdw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN3VxTzZISnNEU1RYUmxiTFJJaWZFSUt1SDRoSHhNRy11R2RzeW16WGVzdFZGQUU3NERYOFBjeV8zb29qbFBpUTI5TGM3aVpCYXItNFZEV1I4Rl9iWHg4amdDZTVmUjdKRXN5eHp0c0pPOTJHQk1OUmxqVDZ4cW1IQXBIN3VLS0dJdE9yN3YzaVlIT3hGaXlESTdwa2ExR0Z3eDBqWFRxb21Sdw?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMivgJBVV95cUxNSHN5OGY5ZF
 <span class="news-basis">Link: “depresión” → original (approved) indication</span>
 
 Source: [Gizmodo en Español](https://news.google.com/rss/articles/CBMiygFBVV95cUxOem1jdjJOYzdvS2luT0J2aE5SUmh6ZUM0WjZHTVVVMXBINzFDTml1N2JuRDdqbVJCRnVhY1I1enNfWHlhM29XbDF3ZUxCVGFOZFdaVUQ2ckd4SjByanQ2cTVCWHFFRHZjaVcxZlRnTXkxVHg0ZXh3RlNISzhSNjNaMEsxelhlTHpjVk1rZ1pXeTJ3cWR6WEVuazM3UG93cnZaSEZDRGphN3BaVlNlZ29IYmxOVDl5VFRHUklVYlFIdHo3LTk1UkNiTF93?oc=5)
-
----
-
-### [Isoquercitrin Reduces Renal Apoptosis and Tissue Injury in Preclinical Diabetic Models](https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDctR1VXNERfeGF2b0FZTE9BVl9rUzJoTzZnbF9MREtsdEVvZnAzVmJkMS1wb29ZNXhGc2tHaUg1c3NEOVcwRlM4bS11LTgxR2ZuT3dRWG5QeHdHZDBoUm5mR2pKWVctMGRZTmZ4akVwZ1lNNWJ4QjE4QVRtWFZ3eTlrZEI0bEZyX1l1bEU5bHpqZExYdS1oMm5MaExydHpmWWRMY2lTd0V0b2RTYWtXNA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetic</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDctR1VXNERfeGF2b0FZTE9BVl9rUzJoTzZnbF9MREtsdEVvZnAzVmJkMS1wb29ZNXhGc2tHaUg1c3NEOVcwRlM4bS11LTgxR2ZuT3dRWG5QeHdHZDBoUm5mR2pKWVctMGRZTmZ4akVwZ1lNNWJ4QjE4QVRtWFZ3eTlrZEI0bEZyX1l1bEU5bHpqZExYdS1oMm5MaExydHpmWWRMY2lTd0V0b2RTYWtXNA?oc=5)
 
 ---
 

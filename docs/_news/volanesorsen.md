@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Volanesorsen. 10 predicted indications."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
 # Volanesorsen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Volanesorsen?">
-<strong>Volanesorsen</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Volanesorsen</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Volanesorsen with the latest
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>megaloblastic anemia (disease)</li>
 <li>sclerosing cholangitis</li>
-<li>sickle cell disease and related diseases</li>
+<li class="indication-matched">sickle cell disease and related diseases<span class="indication-tag">📰 sickle cell disease</span></li>
 <li>sickle cell-hemoglobin c disease syndrome</li>
 <li>hereditary persistence of fetal hemoglobin-sickle cell disease syndrome</li>
 <li>sickle cell-hemoglobin E disease syndrome</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Volanesorsen with the latest
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Forecast and Industry Outlook for the Growth of the Sickle Cell Disease Treatment Market Through 2030](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdEc1MVhWWklINFZkQ0F5REphZThKN21Hcl8wNW5QS2Nkd0FqZlU3NTRRcHlhTnlQbUtyeUh6bUJZYVJuY0NGbWtlS1IxNVZjQ0MxNkotUndIdkVXVFpxc0poUWlJUEtMelZTeHV0ektSZE4xdlFfYjlLUjd1MFg1U2pyM1llQmlpOWtscDBGcFFhdkhaU1owVFMwZHpGTUN0?oc=5)
+
+2026-12-11 <span class="news-indication-tag">sickle cell disease</span>
+
+<span class="news-basis">Link: “sickle cell disease” → predicted indication “sickle cell disease and related diseases” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdEc1MVhWWklINFZkQ0F5REphZThKN21Hcl8wNW5QS2Nkd0FqZlU3NTRRcHlhTnlQbUtyeUh6bUJZYVJuY0NGbWtlS1IxNVZjQ0MxNkotUndIdkVXVFpxc0poUWlJUEtMelZTeHV0ektSZE4xdlFfYjlLUjd1MFg1U2pyM1llQmlpOWtscDBGcFFhdkhaU1owVFMwZHpGTUN0?oc=5)
+
+---
 
 ### [Hundreds of people have to take prophylactic antibiotics to prevent meningococcal disease, raising concerns about the risk of infection.](https://news.google.com/rss/articles/CBMitAFBVV95cUxNb0NSaF9pSU1jTjZKXzFWSWtXQXJVYUFIbUVpSmFMQ29LVTJBQlhSZFctU0xFSF9RYzlfZDFqYV9tS2t1aXJDSnRFa1hreEU0UWQ1aGxWcE5hTU9TRFBMX2ZpVWZZR3c2V2Z1T0FaeDJ3bzQ4LVlNNXNUb0xfeS1lT2tpcUF6S2RrQ29ndnBwNFdEaDhzSzI1aXc1dV9QX2trOXd4ZVZvYkxSZmVRbGtNMDhwZUs?oc=5)
 

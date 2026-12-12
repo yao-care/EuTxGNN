@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Lusutrombopag. 9 predicted indications."
 permalink: /news/lusutrombopag/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
 # Lusutrombopag News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Lusutrombopag?">
-<strong>Lusutrombopag</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Lusutrombopag</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Lusutrombopag with the lates
 <p><a href="{{ '/drugs/lusutrombopag/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Probable Teicoplanin-Induced Thrombocytopenia Following Re-exposure in an Elderly Patient With Urosepsis and Osteomyelitis: A Case Report](https://news.google.com/rss/articles/CBMihgJBVV95cUxON1pUdVhVb0JJa0FnODdtUTJoenl1NGZSRU5CZG43WXpWb3RwMXZGREg1NFhOVkVQak84S2ZxUHpGd3FJLUhEdm5NQVp5Z3RsX1ZIUXREbFY3ZnlTUVRyLWZFSWVtY1RFampzLWxSZVpoMVJHVG03RGJGdVZBbFpvdmhzUEVhRlhLSzdLRFZwMVV4cFRoWWdwaEdYRDZhVVBIMy1vZ1lUWndrc2JndlBvSmwwMlpwTTdtc2lGaldOU3paSVNZUmVZckhpal9CNDhVNFhjcWhuN0g5bUxWcDF1U01wcUxJWWN1LVZTdzVNMVQ2ajNNQXgtOFNpeHhWVFY2eU1OTFF3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">thrombocytopenia</span>
+
+<span class="news-basis">Link: “thrombocytopenia” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihgJBVV95cUxON1pUdVhVb0JJa0FnODdtUTJoenl1NGZSRU5CZG43WXpWb3RwMXZGREg1NFhOVkVQak84S2ZxUHpGd3FJLUhEdm5NQVp5Z3RsX1ZIUXREbFY3ZnlTUVRyLWZFSWVtY1RFampzLWxSZVpoMVJHVG03RGJGdVZBbFpvdmhzUEVhRlhLSzdLRFZwMVV4cFRoWWdwaEdYRDZhVVBIMy1vZ1lUWndrc2JndlBvSmwwMlpwTTdtc2lGaldOU3paSVNZUmVZckhpal9CNDhVNFhjcWhuN0g5bUxWcDF1U01wcUxJWWN1LVZTdzVNMVQ2ajNNQXgtOFNpeHhWVFY2eU1OTFF3?oc=5)
+
+---
 
 ### [Mustr Racing get behind Jai Arrow in his fight against motor neurone disease](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYVJ5XzNUekpmUFpvWERLWjhMX2lLdXEtSWhZZFNwVWlETDItR3YwOTNQdjFoME5sWmQ5cnhNbmRZaHBrOWFFdmJhNnc1WTVpMzJsTG43UjdvRGZEWWFFTUIxbWN6NlJFREFOSDg0U3ZZVFN6Qk5GZ0F1LXRCTzMyRWNXZmh6bXc1LTBPSnNJYTRLWE5YeVVkSXBySlFJbzFwRWE3ZjNXYjRHVmFtUnB5eHVfYzQzbi1q?oc=5)
 

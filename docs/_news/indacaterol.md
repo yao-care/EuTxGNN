@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Indacaterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Indacaterol?">
-<strong>Indacaterol</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Indacaterol</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [The Myositis Association awards $575,000 to fuel new discoveries - The Des Moines Register](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVHlLQmVmZXRoMHZLNWd3Mm9ZaXlQdm9TY2JjcnJRNk0yY3Y0Z1NKVm5YWkp0TXFZT0xXMlowMU9Jc2FUN0ktMFhfampBWm54MkRGeTdOMVJweEtPeVRaamxnTll5d3ptTmM5Nkxlakw2WjUtVENxQ2RyTW5aREdMTWRiTzBUOXVFMHF0TDFxTW5SaWlFdmtSTDlXc2E0dmRwd3BJaC1jVWdFQ2pLemxCTnBjMlpQS01GT0EwNmJWclNZQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [The Des Moines Register](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVHlLQmVmZXRoMHZLNWd3Mm9ZaXlQdm9TY2JjcnJRNk0yY3Y0Z1NKVm5YWkp0TXFZT0xXMlowMU9Jc2FUN0ktMFhfampBWm54MkRGeTdOMVJweEtPeVRaamxnTll5d3ptTmM5Nkxlakw2WjUtVENxQ2RyTW5aREdMTWRiTzBUOXVFMHF0TDFxTW5SaWlFdmtSTDlXc2E0dmRwd3BJaC1jVWdFQ2pLemxCTnBjMlpQS01GT0EwNmJWclNZQQ?oc=5)
+
+---
 
 ### [Successful rapid desensitization in IgE-mediated anaphylaxis to liposomal amphotericin B](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWRKcDhWdDQtOFhyZk0xQ2VyQW1nSlZpQWN5U0tvMTZSZzFEMWVZUUJFa2RCMVhySVhiV1dNVms3dW1oeWxhSlNzVTVZcU9henJTMnZFWVM1bE5Hb3hodVAxMFR4LTlaSnl3a0J4NEoybXRuVEg3eG1WNTVsZXVNV0ZCNUdtakpaZkROaVMyTXNldngzYUFlV1ZlVGNRUzBxZFNCRmE4OGdkVzNLbkNDeUttMFdYX25OWm1YajZmQ1A3SFI2S190bjljWQ?oc=5)
 

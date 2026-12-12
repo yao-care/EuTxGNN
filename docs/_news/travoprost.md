@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Travoprost News
@@ -60,7 +60,7 @@ Source: [مكتب أبوظبي الإعلامي](https://news.google.com/rss/art
 
 <span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
 
-Source: [Yahoo](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNEhEQWhVSzRMWmxUTmJXQm9CTW1SdUZLLTMzNkpxak9tSVZDbGYzZmJCN3NXWGFDbmJrblNJQWdsamZmZUZtc1ZjTFlOWFZUY0xsRUNfaGg1WkFMTXVMdC1tb0tNWmFTMk0yay12VEdfRUIyOW9ORE5vRGpuZERjTm5ydGRUbWJ2WXNJQ3NfcEhWa0dQVlp1X0VSQ0x0dkN4MEhrUlA3R042elRhYmlUenE2Ull2anBDYnVQbg?oc=5) · [WSAV-TV](https://news.google.com/rss/articles/CBMizgFBVV95cUxPQmpNLXVRMy14RUFqNncwc3pndGdMT01feDZ0SkhtX0h0U3Fvb2N2cnNIQTU2SllGSjJCbHZpc2ZRdEQwRTd1NGo5TnVicEQtQm1GSXVjdTg1bGFYdDBEaWZrT2dGUkgzY0JEMU9BZFpEZnF3cE9EREJGbExBcTJXa3RTVFZsT0VkTXZ0eDd5aTljLThTQS1ucGh0Z2x2RkVqQWhRbVVKazR5OV9UeEdVdktDUnhnanRqQmZweGY1REFSTUpvdGViWG9LVUU4QQ?oc=5)
+Source: [Yahoo](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNEhEQWhVSzRMWmxUTmJXQm9CTW1SdUZLLTMzNkpxak9tSVZDbGYzZmJCN3NXWGFDbmJrblNJQWdsamZmZUZtc1ZjTFlOWFZUY0xsRUNfaGg1WkFMTXVMdC1tb0tNWmFTMk0yay12VEdfRUIyOW9ORE5vRGpuZERjTm5ydGRUbWJ2WXNJQ3NfcEhWa0dQVlp1X0VSQ0x0dkN4MEhrUlA3R042elRhYmlUenE2Ull2anBDYnVQbg?oc=5)
 
 ---
 

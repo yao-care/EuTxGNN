@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Esketamine. 2 predicted indications."
 permalink: /news/esketamine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Esketamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Esketamine?">
-<strong>Esketamine</strong> currently has <strong>41 news articles</strong>, with 2 predicted indications.
+<strong>Esketamine</strong> currently has <strong>39 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Esketamine with the latest h
 <p><a href="{{ '/drugs/esketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (39)
 
 ### [IN THE MOUTH Review: Quirky, Surreal Portrait Of Agoraphobia](https://news.google.com/rss/articles/CBMiowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR0gGjAUFVX3lxTE9VUWk1RG96N09TcWlKZXBibXRpdllyVmRGVEtLa0psWGI4WDA2Sk4wQXQxZ05qbkJTdGpSUVNFWnIwV0pjSnl4eVUzaThUUm94VVgtM3gwcmRfVk9uelA2dUVsOUlHNFlUV1BycEcxdVhzTHNWR2g4b0ZrRF9DMDZfNEpoVTBFcUhnbGdoQXFqQ3JJU3g2ejBlbldvbTREcFAtY1E?oc=5)
 
@@ -423,26 +423,6 @@ Source: [Futura, le média qui explore le monde](https://news.google.com/rss/art
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [it boltwise](https://news.google.com/rss/articles/CBMiugFBVV95cUxOamhQLXRvcVRLWHQ4VFNIMWUyejM3TF9RaWMzbGRSTHo4SVNLY0h2aVlLbmozRUVlQmloZTNRYW1Yc0NsaFlCR2FCX3dhaTYzdVdrSXJCVzRYZElkSzJ1RGpfMWdidVc4LUwzeks1VTlzTGNtSEVQN3F4T2JwRjI1cUl6Vzk4aFFPNU1CUUNtN0dBNm0wWU1YeVNSWm5Dd0o2MjFnb0tvNFRTdmJRZVJMaWduaFpTLTJGVGc?oc=5)
-
----
-
-### [Ces mots spécifiques sont les plus souvent utilisés par les personnes souffrant de dépression. C'est ce qu'on appelle le langage de la dépression](https://news.google.com/rss/articles/CBMie0FVX3lxTE9xWEhqWWhFZUdSWUVMc3A5dm1TOEFoOXZoaEFQZGRBcGtHUk4wcHRmZ2xQYWVjR2JDNzBUT3NKWGFqeG5nQk5SSkltN1ZlMFB0MllYcUdTZlpKY09DZ05QQXA5YjhjVlRUN0FtVFIySmM4cjVVektBMHZMdw?oc=5)
-
-2026-11-12 <span class="news-indication-tag">dépression</span>
-
-<span class="news-basis">Link: “dépression” → original (approved) indication</span>
-
-Source: [Linternaute.com](https://news.google.com/rss/articles/CBMie0FVX3lxTE9xWEhqWWhFZUdSWUVMc3A5dm1TOEFoOXZoaEFQZGRBcGtHUk4wcHRmZ2xQYWVjR2JDNzBUT3NKWGFqeG5nQk5SSkltN1ZlMFB0MllYcUdTZlpKY09DZ05QQXA5YjhjVlRUN0FtVFIySmM4cjVVektBMHZMdw?oc=5)
-
----
-
-### [How suddenly jerking awake at night could be a sign of hidden health issue - from anxiety to depression - The Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxNc2tXOGo1eEljSFNTcDhRd1c3b3ZjRUtINUhWQ1Ewb2t5c3FFQ3gzTVZ3OGcwSnU2bERYSzFkZGFfTjJoTzJIWVpmQkZ2TGpyUHVnS3hKN2xUVVNoYV9RX3ZFT0x6R1RuTzdCQ1UyZlltLXE5YjVoaVdUTllCd1dwcml5a0tlMFk?oc=5)
-
-2026-11-11 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxNc2tXOGo1eEljSFNTcDhRd1c3b3ZjRUtINUhWQ1Ewb2t5c3FFQ3gzTVZ3OGcwSnU2bERYSzFkZGFfTjJoTzJIWVpmQkZ2TGpyUHVnS3hKN2xUVVNoYV9RX3ZFT0x6R1RuTzdCQ1UyZlltLXE5YjVoaVdUTllCd1dwcml5a0tlMFk?oc=5)
 
 ---
 

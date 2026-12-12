@@ -3,9 +3,9 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 12 articles, 1 related drugs."
+description: "Health news about obesity (obesity disorder). 9 articles, 1 related drugs."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # obesity (obesity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (12)
+## Related News (9)
 
 ### [GLP-1s Ease Asthma Burdens in Individuals With Obesity](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
 
@@ -101,30 +101,6 @@ Source: [Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxOR
 2026-11-14
 
 Source: [The Guardian](https://news.google.com/rss/articles/CBMimAFBVV95cUxPY3pnRU9ScnlvYkl1VWdPRjFaUjFlSmY5VWVLd3M4QlRCUmhKZmhmQXhzN3FVVzk2Vm1IUE9CM2pIdTM5N1lGMkNvMlJrZW9kV2dCbGxFM0ZYUDFqSGFxZkxpbGUta3dFWTExVC1ZMGFyN08wNW1OVC16Vl9JR0dyWUllQzBQSWVVQWEtb3YteEwzMUM2TUN3OA?oc=5)
-
----
-
-### [Move over BMI: new obesity definition is better for predicting your health](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nakdYdVAtWEZ1TmZDTHZJT09KWUVXcGNrRG44SmdvMGRkTzhMOFdpTDY3NXNzSXhmTnNDbEdsQk5pYno4WURKTzdPalgwN1lGOTNvcUFOVmpoNDh3TGU0?oc=5)
-
-2026-11-11
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nakdYdVAtWEZ1TmZDTHZJT09KWUVXcGNrRG44SmdvMGRkTzhMOFdpTDY3NXNzSXhmTnNDbEdsQk5pYno4WURKTzdPalgwN1lGOTNvcUFOVmpoNDh3TGU0?oc=5)
-
----
-
-### [Study suggests not all obesity means ill-health](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTjBXZHZBb2tTLXFEUUhLd1lkMkhyNFZEeXU3X2R3ZURsNlhxNzVobm5qUW5QcDAyU05lSmZVOGk2cEpEc1ZBVnhyYzFfQy1Fb3pGUHQ4d2RFN3g0UnpYUFhIOXpSSnRPZzFUMno1eS0xT240MFA5ZmkxeHZKSm9PM0V1cXAzUmdkVjRoMC1iUVdCbVZxR1ZZZWJWQVZ0Tl94N09SbDI2UHdGRy1oZEdyWGJ2ZHczS3p0LXBn?oc=5)
-
-2026-11-11
-
-Source: [Reuters](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTjBXZHZBb2tTLXFEUUhLd1lkMkhyNFZEeXU3X2R3ZURsNlhxNzVobm5qUW5QcDAyU05lSmZVOGk2cEpEc1ZBVnhyYzFfQy1Fb3pGUHQ4d2RFN3g0UnpYUFhIOXpSSnRPZzFUMno1eS0xT240MFA5ZmkxeHZKSm9PM0V1cXAzUmdkVjRoMC1iUVdCbVZxR1ZZZWJWQVZ0Tl94N09SbDI2UHdGRy1oZEdyWGJ2ZHczS3p0LXBn?oc=5)
-
----
-
-### [BMI alternative for identifying obesity ‘could prevent misdiagnosis in millions’ - The Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOd3Fvbkxoc0tOdFMyNVZRWkRjcHdCMHgwU1c1Zm9WUExDSExJbDVISHBMMUlPOTBWUUlPUVlmQ3ItY243dXFvOHloMEZ2TE1GTTZZNUZ3RDVqWmliMmFnWWplamdoVGVlMEZxR19OV0VBaVRGYzY5UkROVFFoSGc4dkRINGROQ3ctcDJlVlFWbjVkWFA0V2lCcDFkU2NKdw?oc=5)
-
-2026-11-11
-
-Source: [The Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOd3Fvbkxoc0tOdFMyNVZRWkRjcHdCMHgwU1c1Zm9WUExDSExJbDVISHBMMUlPOTBWUUlPUVlmQ3ItY243dXFvOHloMEZ2TE1GTTZZNUZ3RDVqWmliMmFnWWplamdoVGVlMEZxR19OV0VBaVRGYzY5UkROVFFoSGc4dkRINGROQ3ctcDJlVlFWbjVkWFA0V2lCcDFkU2NKdw?oc=5)
 
 ---
 

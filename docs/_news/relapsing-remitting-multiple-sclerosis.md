@@ -3,9 +3,9 @@ layout: default
 title: "RRMS (relapsing-remitting multiple sclerosis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about RRMS (relapsing-remitting multiple sclerosis). 2 articles, 1 related drugs."
+description: "Health news about RRMS (relapsing-remitting multiple sclerosis). 3 articles, 1 related drugs."
 permalink: /news/relapsing-remitting-multiple-sclerosis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # RRMS (relapsing-remitting multiple sclerosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about RRMS (relapsing-remitting multiple sclerosis)?">
-<strong>RRMS (relapsing-remitting multiple sclerosis)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>RRMS (relapsing-remitting multiple sclerosis)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “RRMS” and lists the 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Drivers of the Relapsing-Remitting Multiple Sclerosis Market:](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWUdJNy1IVUh1UTJiQ3NPODdUQjF2Rm90a0NZSHd0Qi1PNWxLa1JvcGZtVnZmX2Z0SWJwYmRqMHdmZnFuSVNpdmNXOWxtVE1tNFdIT1pXVTlBSGR0UGU3aHktYTUwOTl2VVBtY1RkTmpITHF5VVVGUnI4V2pqV2FGS0JBZnNlSVZUbHYyb2M2NFhyMWFoUGJLWE1lUmQ?oc=5)
+
+2026-12-10
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWUdJNy1IVUh1UTJiQ3NPODdUQjF2Rm90a0NZSHd0Qi1PNWxLa1JvcGZtVnZmX2Z0SWJwYmRqMHdmZnFuSVNpdmNXOWxtVE1tNFdIT1pXVTlBSGR0UGU3aHktYTUwOTl2VVBtY1RkTmpITHF5VVVGUnI4V2pqV2FGS0JBZnNlSVZUbHYyb2M2NFhyMWFoUGJLWE1lUmQ?oc=5)
+
+---
 
 ### [Annual Rituximab Matches 6-Monthly Dosing in RRMS](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVHc4cDE0MkpLLXdxYVp5eFRXdGZORUtOUms5a3N0T3pOWG1NQzFQZGQycUxEQkFiX0JRLS10STFFUUVSMWU1Z1hMYmI2ME9fQ2JCblpVYktQT1V2VVJYOTFHRGptVm04cERPdVFFRVJtSUVVa2RaU1BrckFhdm0wREVRMXBQdEI5LTViM05zWW9KOUlzS0xfdkUwNHF1dGp0alZzMWF3Nm5tX0MycjdN?oc=5)
 

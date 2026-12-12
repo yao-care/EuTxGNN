@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Rituximab. 0 predicted indications."
 permalink: /news/rituximab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Rituximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Rituximab?">
-<strong>Rituximab</strong> currently has <strong>4 news articles</strong>, with 0 predicted indications.
+<strong>Rituximab</strong> currently has <strong>6 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,27 @@ This page combines the AI-predicted indications for Rituximab with the latest he
 <p><a href="{{ '/drugs/rituximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Rituximab Linked to Sustained Suppression of Relapses in Relapsing-Remitting MS](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdDdDaUZjQ1M5VVRuRVdDMlNQQmhlRlN4UkNRRzZXZ3I2WHBCaGdKMFFncmJ3WG0yM1JPd0xKcHNpV2tQSGRfcWJPamg3bllFdmdTWEgwLWprczd1N1hQZ1ZLbWJwSHpaeXllVjZBRC1vb3llajBMbjNfOU85SjA3UGVuT2VXTHFfLVJURmxnM3UzVEU2VEszUlF4dWVmU1BkcXBKMkV3TjdHZnZ1V2xsdzZNbXZtR1dvcjYxa2NCVVN6djZHc2xGWHFn?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Rituximab</span>
+
+<span class="news-basis">Link: “rituximab” → the news mentions this drug</span>
+
+Source: [HealthDay](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdDdDaUZjQ1M5VVRuRVdDMlNQQmhlRlN4UkNRRzZXZ3I2WHBCaGdKMFFncmJ3WG0yM1JPd0xKcHNpV2tQSGRfcWJPamg3bllFdmdTWEgwLWprczd1N1hQZ1ZLbWJwSHpaeXllVjZBRC1vb3llajBMbjNfOU85SjA3UGVuT2VXTHFfLVJURmxnM3UzVEU2VEszUlF4dWVmU1BkcXBKMkV3TjdHZnZ1V2xsdzZNbXZtR1dvcjYxa2NCVVN6djZHc2xGWHFn?oc=5)
+
+---
+
+### [Extended Interval Dosing With Rituximab Noninferior for Relapsing-Remitting MS - Ophthalmology Advisor](https://news.google.com/rss/articles/CBMivgFBVV95cUxQYVlPcVozNTZyYWN1M3JmeXV5U05KbWJ3V21CaTllSk5DNUtWUklqRjlGa0lQQkphdEJuLVRoOFF2dGNYZ3k2R2xYX3R4cExLaWdXcEw0YnoxX1Z0eE1hZmFYWXdWMlBiV1dEZE9Kb3Q0NDExb0RPd3NOM2Y2eUM2cmFqd0t5X2k4ZXFJeDVfVmJITkpDU29KOGRJbmh2Y0E0OW5Mai1hOUZlb0licE9SZnBacWJ6bG42emkzRWNR?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Rituximab</span>
+
+<span class="news-basis">Link: “rituximab” → the news mentions this drug</span>
+
+Source: [Ophthalmology Advisor](https://news.google.com/rss/articles/CBMivgFBVV95cUxQYVlPcVozNTZyYWN1M3JmeXV5U05KbWJ3V21CaTllSk5DNUtWUklqRjlGa0lQQkphdEJuLVRoOFF2dGNYZ3k2R2xYX3R4cExLaWdXcEw0YnoxX1Z0eE1hZmFYWXdWMlBiV1dEZE9Kb3Q0NDExb0RPd3NOM2Y2eUM2cmFqd0t5X2k4ZXFJeDVfVmJITkpDU29KOGRJbmh2Y0E0OW5Mai1hOUZlb0licE9SZnBacWJ6bG42emkzRWNR?oc=5)
+
+---
 
 ### [Extended Interval Dosing With Rituximab Noninferior for Relapsing-Remitting MS - Neurology Advisor](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRDh2UUZVcjJpUEpaWFJBTks4Qlljek1VdVN0QUZDbkt1VjRqV1JXMHlSbmxxckZRR0RBLTNaUXR5N1IyRDNGMUtNSjg3TVBYVGl6YWtNOW5ZVzVXT18zczlUdWRTV2ZyRkxnTzBhR3M0c3NxNkdfODcyVldscjFPbnQ3Mm1wSC1rSDZpSWZVWkN3QjQ1WUdZWWktdk5NSEV2Z0wyZXBnNjdmeldTVm5sb2MtZ2J6MjFr?oc=5)
 

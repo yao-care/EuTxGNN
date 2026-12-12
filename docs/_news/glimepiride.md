@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Glimepiride. 9 predicted indications."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Glimepiride News
@@ -63,13 +63,23 @@ Source: [Univadis](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV2RvN0lV
 
 ---
 
-### [Fegato grasso, una malattia sempre più diffusa: cos'è, quali sono i rischi e come prevenirla - FoggiaToday - cronaca e notizie da Foggia](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUHlCNGpYNG1fR2VacU1qSTlvZnVodHpmZGNPMDQyZEtsRE96VXVaTDl2aDd2anBqWFo3WmJkdmNvUEpjMzlPNXRiRE1UcXRXR2RCaFQzejhBbFdHdjM5UVh1bmV3QVJVVGM2VlBTRDI4aG52SVZtRQ?oc=5)
+### [Fegato grasso, una malattia sempre più diffusa: cos'è, quali sono i rischi e come prevenirla](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUHlCNGpYNG1fR2VacU1qSTlvZnVodHpmZGNPMDQyZEtsRE96VXVaTDl2aDd2anBqWFo3WmJkdmNvUEpjMzlPNXRiRE1UcXRXR2RCaFQzejhBbFdHdjM5UVh1bmV3QVJVVGM2VlBTRDI4aG52SVZtRQ?oc=5)
 
 2026-12-10 <span class="news-indication-tag">diabete</span>
 
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
-Source: [FoggiaToday - cronaca e notizie da Foggia](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUHlCNGpYNG1fR2VacU1qSTlvZnVodHpmZGNPMDQyZEtsRE96VXVaTDl2aDd2anBqWFo3WmJkdmNvUEpjMzlPNXRiRE1UcXRXR2RCaFQzejhBbFdHdjM5UVh1bmV3QVJVVGM2VlBTRDI4aG52SVZtRQ?oc=5)
+Source: [FoggiaToday](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUHlCNGpYNG1fR2VacU1qSTlvZnVodHpmZGNPMDQyZEtsRE96VXVaTDl2aDd2anBqWFo3WmJkdmNvUEpjMzlPNXRiRE1UcXRXR2RCaFQzejhBbFdHdjM5UVh1bmV3QVJVVGM2VlBTRDI4aG52SVZtRQ?oc=5)
+
+---
+
+### [Chronic Urine Retention Rare in Adults With Long-Standing Type 1 Diabetes](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN3VxTzZISnNEU1RYUmxiTFJJaWZFSUt1SDRoSHhNRy11R2RzeW16WGVzdFZGQUU3NERYOFBjeV8zb29qbFBpUTI5TGM3aVpCYXItNFZEV1I4Rl9iWHg4amdDZTVmUjdKRXN5eHp0c0pPOTJHQk1OUmxqVDZ4cW1IQXBIN3VLS0dJdE9yN3YzaVlIT3hGaXlESTdwa2ExR0Z3eDBqWFRxb21Sdw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN3VxTzZISnNEU1RYUmxiTFJJaWZFSUt1SDRoSHhNRy11R2RzeW16WGVzdFZGQUU3NERYOFBjeV8zb29qbFBpUTI5TGM3aVpCYXItNFZEV1I4Rl9iWHg4amdDZTVmUjdKRXN5eHp0c0pPOTJHQk1OUmxqVDZ4cW1IQXBIN3VLS0dJdE9yN3YzaVlIT3hGaXlESTdwa2ExR0Z3eDBqWFRxb21Sdw?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMV
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [Farmacia News](https://news.google.com/rss/articles/CBMivgFBVV95cUxQRG1rU0hrZ2FNVW5JTXlDZmd5c25HNXpFZzJjWnl3aXVENjhVcndOakJqVFlOc29nV3M4OHJPclRtb0loWnI1d1VvNGE1RUpBdHZlSVFKeHhqYTZGTldCVmpaekx2RGZOTDBqOE5sZ19VNWszWWRSbTI0a0x0WU05dHZfNFdJNmNhTEdlNVU2b2xsTTBicnZ1ZW1WYXVxcDhoMlJaUlBIYTJKblNnOE5WSmJQTmRDLUp0Nmc1VENn?oc=5)
-
----
-
-### [Blutzucker senken: was wirklich hilft – und ab welchen Werten es ernst wird](https://news.google.com/rss/articles/CBMiygFBVV95cUxOR1FJaVlNRm5WYkRtRjl0dGd6eFBneHR5RWxubWhZYmRodl9RN1o4VHFWZmRBcktQdkd2WV9WNEQ3aGg4UFdIbjNZbV9BLUVpclRyc0xxSDBLODhqRElES3o4VjB0b2hPSHRlOEJULVVLZzhtRUNlOVA1UjZGWlIzWXhSM1Y5SFlONklVbkNyMzNmSGpFT2xOcXRkeGdRN3ZoWVZCMGtDVm10Vi1xTExxRzZ3N3BybHQ3eGo2ejhLNGVROVBSaVpFU1RB?oc=5)
-
-2026-12-04 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [SZ.de](https://news.google.com/rss/articles/CBMiygFBVV95cUxOR1FJaVlNRm5WYkRtRjl0dGd6eFBneHR5RWxubWhZYmRodl9RN1o4VHFWZmRBcktQdkd2WV9WNEQ3aGg4UFdIbjNZbV9BLUVpclRyc0xxSDBLODhqRElES3o4VjB0b2hPSHRlOEJULVVLZzhtRUNlOVA1UjZGWlIzWXhSM1Y5SFlONklVbkNyMzNmSGpFT2xOcXRkeGdRN3ZoWVZCMGtDVm10Vi1xTExxRzZ3N3BybHQ3eGo2ejhLNGVROVBSaVpFU1RB?oc=5)
 
 ---
 

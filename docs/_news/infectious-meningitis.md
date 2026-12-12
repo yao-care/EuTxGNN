@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about meningitis (infectious meningitis). 27 articles, 1 related drugs."
 permalink: /news/infectious-meningitis/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # meningitis (infectious meningitis) News
@@ -32,11 +32,11 @@ This page brings together the latest health news about “meningitis” and list
 
 ## Related News (27)
 
-### ['Effects of meningitis cost me dream navy career'](https://news.google.com/rss/articles/CBMiXkFVX3lxTE40MzdWcEJaRU82ZlV4WTZuUTZNMXk4VXNrRzhlVFZmNkpyOURycUszQk83U1RBUEpIUmY0ckFCLTZNa0NXYU1zWFU4Y0s2RkdFbEx5aW5iYWlMMklaZ3c?oc=5)
+### [Meningitis case confirmed at college as safety measures put in place - South Wales Argus](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMDJVLUNQbl90LU9qUFhlZmV3aUhLTURDTUpfRll3dU9xTVY5ZW1jTUp6MEV4Yk1OUDFvMFJLMkFrSFBJYUVWeVpIYzctb19KTzNYWkV0aWlIYjYwaEJyVjlkR3Y5R3o1cUM3Rng3MmJnQmE2NWQxTE9ZUVNvZmpqRnJBS3pNVkdaa2xrdlZxLTF5TGhlYVAxNEVJNVNFYmZNSlFtZTNB?oc=5)
 
-2026-12-10
+2026-12-11
 
-Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE40MzdWcEJaRU82ZlV4WTZuUTZNMXk4VXNrRzhlVFZmNkpyOURycUszQk83U1RBUEpIUmY0ckFCLTZNa0NXYU1zWFU4Y0s2RkdFbEx5aW5iYWlMMklaZ3c?oc=5)
+Source: [South Wales Argus](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMDJVLUNQbl90LU9qUFhlZmV3aUhLTURDTUpfRll3dU9xTVY5ZW1jTUp6MEV4Yk1OUDFvMFJLMkFrSFBJYUVWeVpIYzctb19KTzNYWkV0aWlIYjYwaEJyVjlkR3Y5R3o1cUM3Rng3MmJnQmE2NWQxTE9ZUVNvZmpqRnJBS3pNVkdaa2xrdlZxLTF5TGhlYVAxNEVJNVNFYmZNSlFtZTNB?oc=5)
 
 ---
 
@@ -48,11 +48,11 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QY2VneUVqdldoT
 
 ---
 
-### [Mum's MenB vaccine plea after daughter's death](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uczVYS01zMmgzT1JqX2dRbjBOUGM0ZlV1aDVfbkM0d0cweHBKd0NvNldGdUF5eG9zSWtfT3pGcmJvZ1k3M3UtUjhPTEdKdl9GdHd0S1pKRFlPQm8?oc=5)
+### ['Effects of meningitis cost me dream navy career'](https://news.google.com/rss/articles/CBMiXkFVX3lxTE40MzdWcEJaRU82ZlV4WTZuUTZNMXk4VXNrRzhlVFZmNkpyOURycUszQk83U1RBUEpIUmY0ckFCLTZNa0NXYU1zWFU4Y0s2RkdFbEx5aW5iYWlMMklaZ3c?oc=5)
 
 2026-12-10
 
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uczVYS01zMmgzT1JqX2dRbjBOUGM0ZlV1aDVfbkM0d0cweHBKd0NvNldGdUF5eG9zSWtfT3pGcmJvZ1k3M3UtUjhPTEdKdl9GdHd0S1pKRFlPQm8?oc=5)
+Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE40MzdWcEJaRU82ZlV4WTZuUTZNMXk4VXNrRzhlVFZmNkpyOURycUszQk83U1RBUEpIUmY0ckFCLTZNa0NXYU1zWFU4Y0s2RkdFbEx5aW5iYWlMMklaZ3c?oc=5)
 
 ---
 

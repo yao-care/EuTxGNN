@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "esclerosis múltiple (multiple sclerosis) News"
+title: "Multiple Sklerose (multiple sclerosis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about esclerosis múltiple (multiple sclerosis). 34 articles, 2 related drugs."
+description: "Health news about Multiple Sklerose (multiple sclerosis). 38 articles, 2 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
-# esclerosis múltiple (multiple sclerosis) News
+# Multiple Sklerose (multiple sclerosis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about esclerosis múltiple (multiple sclerosis)?">
-<strong>esclerosis múltiple (multiple sclerosis)</strong> currently has <strong>34 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about Multiple Sklerose (multiple sclerosis)?">
+<strong>Multiple Sklerose (multiple sclerosis)</strong> currently has <strong>38 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “esclerosis múltiple” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Multiple Sklerose” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,13 +30,45 @@ This page brings together the latest health news about “esclerosis múltiple�
 </ul>
 </div>
 
-## Related News (34)
+## Related News (38)
+
+### [Gene verbinden Kussvirus und Multiple Sklerose in infizierten B-Zellen - Forschung und Wissen](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPd0lnTXRoNWdxeGJKSnBwb09IWHd0RDRYdmphZWVLLU81LU52TWx4WVBfLUlaUlBkeG1Va3FnbUdkMWZuOTc2Y1p2QXlDV1ZwY0gxN0JqNWpZOFVUcWRIYWRzQWdtOFhSclFhU2lyUV81X3NfQUEtLUdmUDNmaGx2ZEF1cEhxTXpBQzR2aUIxVTBsYl8tMnJ2VVJDU2t1VEU0bGUza2FKSms5ZEtuNktiU1pKd1QwX2ROZ0RyZEF4eXVCTW1VTzJ5RFFWamxGUWEyV2c?oc=5)
+
+2026-12-12
+
+Source: [Forschung und Wissen](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPd0lnTXRoNWdxeGJKSnBwb09IWHd0RDRYdmphZWVLLU81LU52TWx4WVBfLUlaUlBkeG1Va3FnbUdkMWZuOTc2Y1p2QXlDV1ZwY0gxN0JqNWpZOFVUcWRIYWRzQWdtOFhSclFhU2lyUV81X3NfQUEtLUdmUDNmaGx2ZEF1cEhxTXpBQzR2aUIxVTBsYl8tMnJ2VVJDU2t1VEU0bGUza2FKSms5ZEtuNktiU1pKd1QwX2ROZ0RyZEF4eXVCTW1VTzJ5RFFWamxGUWEyV2c?oc=5)
+
+---
+
+### [La hipótesis del autosabotaje celular: el cerebro en la esclerosis múltiple - Redacción Médica](https://news.google.com/rss/articles/CBMi4gFBVV95cUxONG0tWWJHcG80SW5CSlZ3VXg3bFptV2NSeEltUGpIREtiZ3FjYWgxUWFQRVp6bXBvdF80d3IwZEptUUJVUVJ4cmN3SEJza2gtaFVtcE54bzhzNGVRRmQyTDVIWEhsQ0dmS003RTRQT1B1X3RVSHVyUE5QVWRvbzhOUk9YVVl6U1d4YzNpUUxRM2prMF9kbXo0TkVjN09PMGFVaEl0S0w4QXRDYjR6ZWZtY0JSc1N6cVR6bURzTWJxaFBnNmRZS0JMQ05qeDdYQ3FtMU1xUVIxMHZOeXRLcjlGcnBR0gHnAUFVX3lxTE5Yb0Q5WnhUaE5oOXZxa25CTkN1aHRUU2Vmc3VIcTFnQklzaFRWWWZ6aUpYNy1YNjF6dmR5RDl5QjlwNDUtZ1VjT0ZsUjg5ZXI2M3YzRk9IaEprak5OWDdCbzk5Rk04dFc3ZDM1RTB3ZTdjUnlNcFNOZS14TVo2am1qWGJxMGZFaVRVcmdGb3VVR0JiXzZSaU9xR2VMUlRDU0hfZU1mOHR1aG5tSWg5dEctckdIN3ZuLUZTNXk5RFZBX1p2YzRoc0xDZ1FrNndvOEZ5WGN0d3k5Xzg0YUdVcmNxUTVqaDFRbw?oc=5)
+
+2026-12-12
+
+Source: [Redacción Médica](https://news.google.com/rss/articles/CBMi4gFBVV95cUxONG0tWWJHcG80SW5CSlZ3VXg3bFptV2NSeEltUGpIREtiZ3FjYWgxUWFQRVp6bXBvdF80d3IwZEptUUJVUVJ4cmN3SEJza2gtaFVtcE54bzhzNGVRRmQyTDVIWEhsQ0dmS003RTRQT1B1X3RVSHVyUE5QVWRvbzhOUk9YVVl6U1d4YzNpUUxRM2prMF9kbXo0TkVjN09PMGFVaEl0S0w4QXRDYjR6ZWZtY0JSc1N6cVR6bURzTWJxaFBnNmRZS0JMQ05qeDdYQ3FtMU1xUVIxMHZOeXRLcjlGcnBR0gHnAUFVX3lxTE5Yb0Q5WnhUaE5oOXZxa25CTkN1aHRUU2Vmc3VIcTFnQklzaFRWWWZ6aUpYNy1YNjF6dmR5RDl5QjlwNDUtZ1VjT0ZsUjg5ZXI2M3YzRk9IaEprak5OWDdCbzk5Rk04dFc3ZDM1RTB3ZTdjUnlNcFNOZS14TVo2am1qWGJxMGZFaVRVcmdGb3VVR0JiXzZSaU9xR2VMUlRDU0hfZU1mOHR1aG5tSWg5dEctckdIN3ZuLUZTNXk5RFZBX1p2YzRoc0xDZ1FrNndvOEZ5WGN0d3k5Xzg0YUdVcmNxUTVqaDFRbw?oc=5)
+
+---
 
 ### [Hallan un tipo de células con un papel clave en la progresión de la esclerosis múltiple - IM Médico](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeU1WTzBhSEVwV2VPWVRabm9kWVloWjE0cC1tWnF4djIxdmlDYm5ETnlUbDhEa004SUJRX3dUcnJ4bnBuS3B2QkVBQkJiSjdFZlBmT293OC1mS0UxR01fdEl0cFNQODVZQ1ZSa0d0Ylh2VUV4NTY1YThfQ3hHZFpkSFFwVnN1eTU4bmZ2OFpfc3NHZzE2Y2NMSjhDRC1ma3l6cHJXYlpDbzdoQVIxR3Y0bXdrcWdWSmpjVjlR0gG2AUFVX3lxTFBqRlFuczNuYmxmTmlsSUZTSFM3ZjE5WGFXOElFbndNeUYtQjNHQjVCY2dFQ29ucFJSSmZ6YXMyY1M3OWd0TVV0X3FLbmpvZVBJejBNcVRGS0QtcVZuajN6MnoxVDIzM1FQV3I3a19oSEM1NEdWaXIzOXJBU3lYR05yZEJYVVBIeGJaeHVYaDVmZ3NaNG9nai0wUEkzUHJrZWYzS25LYnEwYjQyanYtaktONnFEWjFn?oc=5)
 
 2026-12-10
 
 Source: [IM Médico](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeU1WTzBhSEVwV2VPWVRabm9kWVloWjE0cC1tWnF4djIxdmlDYm5ETnlUbDhEa004SUJRX3dUcnJ4bnBuS3B2QkVBQkJiSjdFZlBmT293OC1mS0UxR01fdEl0cFNQODVZQ1ZSa0d0Ylh2VUV4NTY1YThfQ3hHZFpkSFFwVnN1eTU4bmZ2OFpfc3NHZzE2Y2NMSjhDRC1ma3l6cHJXYlpDbzdoQVIxR3Y0bXdrcWdWSmpjVjlR0gG2AUFVX3lxTFBqRlFuczNuYmxmTmlsSUZTSFM3ZjE5WGFXOElFbndNeUYtQjNHQjVCY2dFQ29ucFJSSmZ6YXMyY1M3OWd0TVV0X3FLbmpvZVBJejBNcVRGS0QtcVZuajN6MnoxVDIzM1FQV3I3a19oSEM1NEdWaXIzOXJBU3lYR05yZEJYVVBIeGJaeHVYaDVmZ3NaNG9nai0wUEkzUHJrZWYzS25LYnEwYjQyanYtaktONnFEWjFn?oc=5)
+
+---
+
+### [Drivers of the Relapsing-Remitting Multiple Sclerosis Market:](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWUdJNy1IVUh1UTJiQ3NPODdUQjF2Rm90a0NZSHd0Qi1PNWxLa1JvcGZtVnZmX2Z0SWJwYmRqMHdmZnFuSVNpdmNXOWxtVE1tNFdIT1pXVTlBSGR0UGU3aHktYTUwOTl2VVBtY1RkTmpITHF5VVVGUnI4V2pqV2FGS0JBZnNlSVZUbHYyb2M2NFhyMWFoUGJLWE1lUmQ?oc=5)
+
+2026-12-10
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWUdJNy1IVUh1UTJiQ3NPODdUQjF2Rm90a0NZSHd0Qi1PNWxLa1JvcGZtVnZmX2Z0SWJwYmRqMHdmZnFuSVNpdmNXOWxtVE1tNFdIT1pXVTlBSGR0UGU3aHktYTUwOTl2VVBtY1RkTmpITHF5VVVGUnI4V2pqV2FGS0JBZnNlSVZUbHYyb2M2NFhyMWFoUGJLWE1lUmQ?oc=5)
+
+---
+
+### [Roche übernimmt Progentos im Rahmen einer Transaktion im Wert von bis zu 1,45 Milliarden US-Dollar, um seine Pipeline im Bereich Multiple Sklerose auszubauen](https://news.google.com/rss/articles/CBMieEFVX3lxTE9sZWVUaUE0SXRJOWl6bFRaWFRpZ2J5ZlFkQkRsVzNxUVhja1VxZzRTTzB3Q0wzWnk1RURHdFF1emxCWjdEN2hGZk1wWi16aU1mMnlKNklDbkY2czl1eHJuUUcwbUV3NHd5RlRUcVN0VFJjZ183X2o1UA?oc=5)
+
+2026-12-09
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE9sZWVUaUE0SXRJOWl6bFRaWFRpZ2J5ZlFkQkRsVzNxUVhja1VxZzRTTzB3Q0wzWnk1RURHdFF1emxCWjdEN2hGZk1wWi16aU1mMnlKNklDbkY2czl1eHJuUUcwbUV3NHd5RlRUcVN0VFJjZ183X2o1UA?oc=5)
 
 ---
 

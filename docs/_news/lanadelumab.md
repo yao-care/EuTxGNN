@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Lanadelumab. 9 predicted indications."
 permalink: /news/lanadelumab/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-12
 ---
 
 # Lanadelumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Lanadelumab?">
-<strong>Lanadelumab</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+<strong>Lanadelumab</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Lanadelumab with the latest 
 <li class="indication-matched">pancreatitis<span class="indication-tag">📰 pancreatitis</span></li>
 <li>pseudo-von Willebrand disease</li>
 <li>primary release disorder of platelets</li>
-<li>immune-mediated necrotizing myopathy</li>
+<li class="indication-matched">immune-mediated necrotizing myopathy<span class="indication-tag">📰 IMNM</span></li>
 <li>Glanzmann thrombasthenia</li>
 <li>antisynthetase syndrome</li>
 <li>focal myositis</li>
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Lanadelumab with the latest 
 <p><a href="{{ '/drugs/lanadelumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (6)
+
+### [(IMNM) Movement as an Input in Quant Signal Sets - Stock Traders Daily](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZWJELW52OW1WQTlvVXdPeDRUc1MyVUczZWtaOXFBWWZ1d1V5N2RpTUNudG9HM0NBQVM5U0RMbmY3OXI2ZlF6QWJVT1BnODRlZTFiOGk4WWhDSEVHXzZwRHJpS3BjUFljY0p2OG1SQ0tmX3Q0dVRXcEZtcm41dFhfdm5UMmNOQVU1b2laX3J5aW1VdzFoR0NXRTJ6bEZYRlp6NVh0LXNtMXVYSWNfMHhTMFVtUEVRZDlnNXFUeG1WN0prNUE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Stock Traders Daily](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZWJELW52OW1WQTlvVXdPeDRUc1MyVUczZWtaOXFBWWZ1d1V5N2RpTUNudG9HM0NBQVM5U0RMbmY3OXI2ZlF6QWJVT1BnODRlZTFiOGk4WWhDSEVHXzZwRHJpS3BjUFljY0p2OG1SQ0tmX3Q0dVRXcEZtcm41dFhfdm5UMmNOQVU1b2laX3J5aW1VdzFoR0NXRTJ6bEZYRlp6NVh0LXNtMXVYSWNfMHhTMFVtUEVRZDlnNXFUeG1WN0prNUE?oc=5)
+
+---
+
+### [IMNM,CABA,PFX,FFIN,ELUT,HYPD,ZBIO,AVBC,ALT,BLCO,VSNT,TSLX,FRST,LAKE,ENTX,GRNT,BLIN,SSP,GAIA,GEF-B,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbFFtaUtTRlJ0ZFduaDZHNy1OV3JzSEhDUHRBWHpwcTIzRk44T2pPblNZZkdyUkEyNWp3eVJlWVNiSVpqU3QxSGdqMzl0WWZSSU9VdFRuOTVTbFNUWGlZVGxheGxvRmtaQzZhNEQ5NWFSQ1piUXVfSnFiZ1o0STFuRVQyNmY0ekVFbk5rYUdVaV9VWHN3ZjZBNXprRGVYYlZWQUROS0VyU0FibHlHSHc1U28weEdzS1BFSFJXV05yekVRZ1pPYXpuSnAyQ3ZpdUtJWEtUTFBZYzlJb00?oc=5)
+
+2026-12-11 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbFFtaUtTRlJ0ZFduaDZHNy1OV3JzSEhDUHRBWHpwcTIzRk44T2pPblNZZkdyUkEyNWp3eVJlWVNiSVpqU3QxSGdqMzl0WWZSSU9VdFRuOTVTbFNUWGlZVGxheGxvRmtaQzZhNEQ5NWFSQ1piUXVfSnFiZ1o0STFuRVQyNmY0ekVFbk5rYUdVaV9VWHN3ZjZBNXprRGVYYlZWQUROS0VyU0FibHlHSHc1U28weEdzS1BFSFJXV05yekVRZ1pPYXpuSnAyQ3ZpdUtJWEtUTFBZYzlJb00?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdXdyOUZCbF9ONC0tYVFwSFVtQXhiUm9zdzhLOFUtd29ic1JtQzNJQ3FlTjJoMkpzOXl4Rk9UUU5EYU5JaVl1S1VNVk9HSFZveXNDdllhR0I4SnZsOGVwbFFMMW0zZFYzYlpsNjk5Qm03dWlNVzNCYlpaakxabFFzcXpnckZBNmUzaG56ZVlXQ1d4RmR3UDE1LWJyaHNQMzVyelg0RHZaYk9wVzJzRXVaM0puOGgtcjRxVXRDRlVZdzhlMGdnVGlsUmYwVG9lbDEyNy1WSnVJYjlPTXFUQnpSTg?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQ21FVXBTeUFlNXlOdmRGX1ZJTl8yTHRsaEJCZFowOU5KYldJN0xEY3c3NWs5alFLOThYTHNnVHZlemtUdGVvM1pjTmJFQ0NPZ1J5X0dMaGM3YkJqN3dtQ2FkM0RIODVDOUNrZVlMQVZDcTFGRjBIRW9ILVgyel9jWFZqT2hDeTAyVmVzamNOci05MDBFU0p6NzZtZ0lsT3VXcGJ3TUZVVlM3aVB5NW0tQkNlV3BvaXVkdTZwWWZwajhUOHh6OGJfU3cwLVB1T3ZZcWtoTEhWSWVuUEE?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRU82SnlKSGpLYTQzdkJPSlYwUDYtWFBrcWlXSFdpeTZ6RnNDdHZrbHNocTloUlU1azhGSEpQM0FaS0xOUTE3bXZDdVM1ZG1IZXNWVFRFR3E2UEJOSVdHUTRoUHlPVDBmMDA2b2d4dGN6NUNYTGZLYnJPODZKOTdKR1VsU3lhUHZzWXdjR0RaNW9DVXZ3SUtMY0FuSU01cG9zVWJyaHRFN3BVZjZZdjNGeXZZNTJjbnJTeVNLd0M3SVdJS1dUSHFyWGVDSHpHekxvS29vcXpyX0dmUGRFTk1ueQ?oc=5)
+
+---
+
+### [IMNM,CABA,PFX,TRIN,FFIN,ELUT,ZBIO,HYPD,BLCO,ALT,TSLX,FRST,ENTX,BLIN,GRNT,SSP,PCF,GAIA,SPMC,GEF-B,APCX,IRIX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUmJ6NVEtd3JkamVQeklGcENJamhhdjBQQlVIN0VCbUYwNEdvLTJSalZnQWpCQXJxMWRYYURvUzRwWTFFYnVNU3U0dHhhSUJZZjlDR2U5M1ZqMmlKS0JGSVZodHZjWll1Tkgyc3pqbG00WE9Ra3ZNcG5haGs0dlhSQ2VVcFM3Nnp2cUVWNE93RVFrMTF6dTVUWFNxdkJQUXhidWJXd3N5eURnQlM4N1ZBd2ZVaWhnOTFPd0hnOE5zWWI5cjJtVFZKM2dzemdqSnlQa1lrWGxheGxTbE1YR3hzRw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUmJ6NVEtd3JkamVQeklGcENJamhhdjBQQlVIN0VCbUYwNEdvLTJSalZnQWpCQXJxMWRYYURvUzRwWTFFYnVNU3U0dHhhSUJZZjlDR2U5M1ZqMmlKS0JGSVZodHZjWll1Tkgyc3pqbG00WE9Ra3ZNcG5haGs0dlhSQ2VVcFM3Nnp2cUVWNE93RVFrMTF6dTVUWFNxdkJQUXhidWJXd3N5eURnQlM4N1ZBd2ZVaWhnOTFPd0hnOE5zWWI5cjJtVFZKM2dzemdqSnlQa1lrWGxheGxTbE1YR3hzRw?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSC1pVE42dl93LTl1MTRsTnVMLXNtN0tIRlkxV3BPTGJnU1lTNE1QYXFMSEE1RlZfYnkwMmFreGZhSHBiQTNjUTZmVU1qVkk4dHB6S3FtN2plQ3ZkcnliX1VaX2EzeHJEbkpJM3V3ZGwtMGFsTHRwOGhiZzVMTF8tQVZGTjVNSWxmR2pUUUlwRmh4YndDSXBWNGVPMTNwbW9md21fdHFwck83ZEgzcll2dTNLUmZIZFJGQ182VTViNjI5SzlrTU5ERWFuTGdvcWlaVno2eGFkX3FDWlJTQmNncw?oc=5)
+
+---
 
 ### [The Chronic Pancreatitis (CP) Market is Projected to Reach $7.05 Billion by 2030 with Positive Industry Prospects](https://news.google.com/rss/articles/CBMingFBVV95cUxPdmItREk0blRuTG9YdUxnM3ZGck5RaTZHUkxkbHRLY295SGhQWnBBOWszRzB6SlpJVV9CdWE4VV9MY2JjX01ocTVNWjVmMG5DWHNBdzlJYVk0MkFGX3gydGNFV2JIWnpnN2RNR2pQcjFQZ2xLNEJVeG1WWUsxdnp2V0tyY2lWUlh0WUp6dTVESGFlWjlBUUgxeHA4TlQyZw?oc=5)
 

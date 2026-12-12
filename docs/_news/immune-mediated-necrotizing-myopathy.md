@@ -1,0 +1,64 @@
+---
+layout: default
+title: "IMNM (immune-mediated necrotizing myopathy) News"
+parent: 📰 Health News
+nav_exclude: true
+description: "Health news about IMNM (immune-mediated necrotizing myopathy). 3 articles, 3 related drugs."
+permalink: /news/immune-mediated-necrotizing-myopathy/
+last_modified_at: 2026-12-12
+---
+
+# IMNM (immune-mediated necrotizing myopathy) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about IMNM (immune-mediated necrotizing myopathy)?">
+<strong>IMNM (immune-mediated necrotizing myopathy)</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “IMNM” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/icatibant/' | relative_url }}">Icatibant</a></li>
+<li><a href="{{ '/drugs/idebenone/' | relative_url }}">Idebenone</a></li>
+<li><a href="{{ '/drugs/lanadelumab/' | relative_url }}">Lanadelumab</a></li>
+</ul>
+</div>
+
+## Related News (3)
+
+### [(IMNM) Movement as an Input in Quant Signal Sets - Stock Traders Daily](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZWJELW52OW1WQTlvVXdPeDRUc1MyVUczZWtaOXFBWWZ1d1V5N2RpTUNudG9HM0NBQVM5U0RMbmY3OXI2ZlF6QWJVT1BnODRlZTFiOGk4WWhDSEVHXzZwRHJpS3BjUFljY0p2OG1SQ0tmX3Q0dVRXcEZtcm41dFhfdm5UMmNOQVU1b2laX3J5aW1VdzFoR0NXRTJ6bEZYRlp6NVh0LXNtMXVYSWNfMHhTMFVtUEVRZDlnNXFUeG1WN0prNUE?oc=5)
+
+2026-12-11
+
+Source: [Stock Traders Daily](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZWJELW52OW1WQTlvVXdPeDRUc1MyVUczZWtaOXFBWWZ1d1V5N2RpTUNudG9HM0NBQVM5U0RMbmY3OXI2ZlF6QWJVT1BnODRlZTFiOGk4WWhDSEVHXzZwRHJpS3BjUFljY0p2OG1SQ0tmX3Q0dVRXcEZtcm41dFhfdm5UMmNOQVU1b2laX3J5aW1VdzFoR0NXRTJ6bEZYRlp6NVh0LXNtMXVYSWNfMHhTMFVtUEVRZDlnNXFUeG1WN0prNUE?oc=5)
+
+---
+
+### [IMNM,CABA,PFX,FFIN,ELUT,HYPD,ZBIO,AVBC,ALT,BLCO,VSNT,TSLX,FRST,LAKE,ENTX,GRNT,BLIN,SSP,GAIA,GEF-B,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbFFtaUtTRlJ0ZFduaDZHNy1OV3JzSEhDUHRBWHpwcTIzRk44T2pPblNZZkdyUkEyNWp3eVJlWVNiSVpqU3QxSGdqMzl0WWZSSU9VdFRuOTVTbFNUWGlZVGxheGxvRmtaQzZhNEQ5NWFSQ1piUXVfSnFiZ1o0STFuRVQyNmY0ekVFbk5rYUdVaV9VWHN3ZjZBNXprRGVYYlZWQUROS0VyU0FibHlHSHc1U28weEdzS1BFSFJXV05yekVRZ1pPYXpuSnAyQ3ZpdUtJWEtUTFBZYzlJb00?oc=5)
+
+2026-12-11
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbFFtaUtTRlJ0ZFduaDZHNy1OV3JzSEhDUHRBWHpwcTIzRk44T2pPblNZZkdyUkEyNWp3eVJlWVNiSVpqU3QxSGdqMzl0WWZSSU9VdFRuOTVTbFNUWGlZVGxheGxvRmtaQzZhNEQ5NWFSQ1piUXVfSnFiZ1o0STFuRVQyNmY0ekVFbk5rYUdVaV9VWHN3ZjZBNXprRGVYYlZWQUROS0VyU0FibHlHSHc1U28weEdzS1BFSFJXV05yekVRZ1pPYXpuSnAyQ3ZpdUtJWEtUTFBZYzlJb00?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdXdyOUZCbF9ONC0tYVFwSFVtQXhiUm9zdzhLOFUtd29ic1JtQzNJQ3FlTjJoMkpzOXl4Rk9UUU5EYU5JaVl1S1VNVk9HSFZveXNDdllhR0I4SnZsOGVwbFFMMW0zZFYzYlpsNjk5Qm03dWlNVzNCYlpaakxabFFzcXpnckZBNmUzaG56ZVlXQ1d4RmR3UDE1LWJyaHNQMzVyelg0RHZaYk9wVzJzRXVaM0puOGgtcjRxVXRDRlVZdzhlMGdnVGlsUmYwVG9lbDEyNy1WSnVJYjlPTXFUQnpSTg?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQ21FVXBTeUFlNXlOdmRGX1ZJTl8yTHRsaEJCZFowOU5KYldJN0xEY3c3NWs5alFLOThYTHNnVHZlemtUdGVvM1pjTmJFQ0NPZ1J5X0dMaGM3YkJqN3dtQ2FkM0RIODVDOUNrZVlMQVZDcTFGRjBIRW9ILVgyel9jWFZqT2hDeTAyVmVzamNOci05MDBFU0p6NzZtZ0lsT3VXcGJ3TUZVVlM3aVB5NW0tQkNlV3BvaXVkdTZwWWZwajhUOHh6OGJfU3cwLVB1T3ZZcWtoTEhWSWVuUEE?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRU82SnlKSGpLYTQzdkJPSlYwUDYtWFBrcWlXSFdpeTZ6RnNDdHZrbHNocTloUlU1azhGSEpQM0FaS0xOUTE3bXZDdVM1ZG1IZXNWVFRFR3E2UEJOSVdHUTRoUHlPVDBmMDA2b2d4dGN6NUNYTGZLYnJPODZKOTdKR1VsU3lhUHZzWXdjR0RaNW9DVXZ3SUtMY0FuSU01cG9zVWJyaHRFN3BVZjZZdjNGeXZZNTJjbnJTeVNLd0M3SVdJS1dUSHFyWGVDSHpHekxvS29vcXpyX0dmUGRFTk1ueQ?oc=5)
+
+---
+
+### [IMNM,CABA,PFX,TRIN,FFIN,ELUT,ZBIO,HYPD,BLCO,ALT,TSLX,FRST,ENTX,BLIN,GRNT,SSP,PCF,GAIA,SPMC,GEF-B,APCX,IRIX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUmJ6NVEtd3JkamVQeklGcENJamhhdjBQQlVIN0VCbUYwNEdvLTJSalZnQWpCQXJxMWRYYURvUzRwWTFFYnVNU3U0dHhhSUJZZjlDR2U5M1ZqMmlKS0JGSVZodHZjWll1Tkgyc3pqbG00WE9Ra3ZNcG5haGs0dlhSQ2VVcFM3Nnp2cUVWNE93RVFrMTF6dTVUWFNxdkJQUXhidWJXd3N5eURnQlM4N1ZBd2ZVaWhnOTFPd0hnOE5zWWI5cjJtVFZKM2dzemdqSnlQa1lrWGxheGxTbE1YR3hzRw?oc=5)
+
+2026-12-09
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUmJ6NVEtd3JkamVQeklGcENJamhhdjBQQlVIN0VCbUYwNEdvLTJSalZnQWpCQXJxMWRYYURvUzRwWTFFYnVNU3U0dHhhSUJZZjlDR2U5M1ZqMmlKS0JGSVZodHZjWll1Tkgyc3pqbG00WE9Ra3ZNcG5haGs0dlhSQ2VVcFM3Nnp2cUVWNE93RVFrMTF6dTVUWFNxdkJQUXhidWJXd3N5eURnQlM4N1ZBd2ZVaWhnOTFPd0hnOE5zWWI5cjJtVFZKM2dzemdqSnlQa1lrWGxheGxTbE1YR3hzRw?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSC1pVE42dl93LTl1MTRsTnVMLXNtN0tIRlkxV3BPTGJnU1lTNE1QYXFMSEE1RlZfYnkwMmFreGZhSHBiQTNjUTZmVU1qVkk4dHB6S3FtN2plQ3ZkcnliX1VaX2EzeHJEbkpJM3V3ZGwtMGFsTHRwOGhiZzVMTF8tQVZGTjVNSWxmR2pUUUlwRmh4YndDSXBWNGVPMTNwbW9md21fdHFwck83ZEgzcll2dTNLUmZIZFJGQ182VTViNjI5SzlrTU5ERWFuTGdvcWlaVno2eGFkX3FDWlJTQmNncw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
