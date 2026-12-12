@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Hydrocortisone. 9 predicted indications."
 permalink: /news/hydrocortisone/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Hydrocortisone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Hydrocortisone?">
-<strong>Hydrocortisone</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
+<strong>Hydrocortisone</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Hydrocortisone with the late
 <p><a href="{{ '/drugs/hydrocortisone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Alopecia Areata Market Set for Strong Growth Through 2036 as](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRnJjNWlpQWZ0Z3k0MU9oOVBZNVFtc0NDM0JLOVF4VjZsSGFTNjgtT1A3V1owbHpUeXU0RGgwWmdWNWxlb2o4MjdoOWx1V1RNUkZtWGdRVjVBSnFTbXE2dXNUMG5MRHMyMVpYZm9zNEI0eFpWR2UwS19aVkRCLXdtTEZvR2ZkRzVSN2t4MmVMY1NyRVBlMzRrRHEzZG8?oc=5)
+
+2026-12-11 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRnJjNWlpQWZ0Z3k0MU9oOVBZNVFtc0NDM0JLOVF4VjZsSGFTNjgtT1A3V1owbHpUeXU0RGgwWmdWNWxlb2o4MjdoOWx1V1RNUkZtWGdRVjVBSnFTbXE2dXNUMG5MRHMyMVpYZm9zNEI0eFpWR2UwS19aVkRCLXdtTEZvR2ZkRzVSN2t4MmVMY1NyRVBlMzRrRHEzZG8?oc=5)
+
+---
 
 ### [Healthcare Barriers Experienced By Diverse Patients With Alopecia Areata | Derm Immuno Today](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUtqbmxhVlY0ZC12T1BPN2NlSXNwNDMyM1ZXSjhNRG9CbXZwT0NkV2hyUUJvRG8wcVNPLU92LW03VFpzRGVVTTVrRkdoYkZUN2lxZEw0SHBZalp0WFNmN25hbE1RTFE4MmVTQnppc2pBTzhMQzhTQ3NnSFZXVFJKMUhweDk3ZWNhWXlSWkRiMXM1YzJzNm9melJ5d25vMVd6RlZRZUUwa2haQ28?oc=5)
 

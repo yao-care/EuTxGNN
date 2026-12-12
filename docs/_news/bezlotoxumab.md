@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Bezlotoxumab. 10 predicted indications."
 permalink: /news/bezlotoxumab/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Bezlotoxumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Bezlotoxumab?">
-<strong>Bezlotoxumab</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Bezlotoxumab</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Bezlotoxumab with the latest
 <li>salpingitis isthmica nodosa</li>
 <li>disease of uterine broad ligament</li>
 <li>lumbar spinal stenosis</li>
-<li>abdominal ectopic pregnancy</li>
+<li class="indication-matched">abdominal ectopic pregnancy<span class="indication-tag">📰 abdominal ectopic pregnancy</span></li>
 <li>abdominal cystic lymphangioma</li>
 <li>celiac trunk compression syndrome</li>
 <li>pelvic varices</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Bezlotoxumab with the latest
 <p><a href="{{ '/drugs/bezlotoxumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Primary Abdominal Ectopic Pregnancy Presenting with Acute Abdomen, Uri | IMCRJ - Dove Medical Press](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdWpzWnJnQXh2bzgyVlFPZEw3WGJISXZDU1N5bWdMUzdxYzRJRDczY3c4TTRPMDNSZHBDWEx6LXpHNU1QbUJHb1h3TTZKMXJVWDk1MHNSMGxORDl2dXA1cU9fcXJYMGExZ2JMNF92a1hDcTc2UUFRWnhKcEg3MkY5UDdPYjE0X3lTeTJZalVqSUJDcTFOVm5SajdHTEhRNXpjVGk5SHJTc1NuTnJZS09uV2I1Q0dZSjNOeThWY0F5WlZRUVloS0c4VmJDRG1wQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ectopic pregnancy</span> <span class="news-indication-tag">abdominal ectopic pregnancy</span>
+
+<span class="news-basis">Link: “ectopic pregnancy” → predicted indication “tubal pregnancy” (L5); “abdominal ectopic pregnancy” → predicted indication “abdominal ectopic pregnancy” (L5)</span>
+
+Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdWpzWnJnQXh2bzgyVlFPZEw3WGJISXZDU1N5bWdMUzdxYzRJRDczY3c4TTRPMDNSZHBDWEx6LXpHNU1QbUJHb1h3TTZKMXJVWDk1MHNSMGxORDl2dXA1cU9fcXJYMGExZ2JMNF92a1hDcTc2UUFRWnhKcEg3MkY5UDdPYjE0X3lTeTJZalVqSUJDcTFOVm5SajdHTEhRNXpjVGk5SHJTc1NuTnJZS09uV2I1Q0dZSjNOeThWY0F5WlZRUVloS0c4VmJDRG1wQQ?oc=5)
+
+---
 
 ### [Wisconsin woman says crisis pregnancy center missed ectopic pregnancy](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXlqSUdhSEc0SUdWQ1ZEZThWOHVHVTZFOVphYkFfU0FkUTNSelZocEVOdmNTaDNOSDdqVThXVXJsUE1nM0JGeHR0eHZreTRSa1FVR3MwVGpYSlVvUVJWNVFicjU0Mkl5T3dsUmctb3c3aFNmN0tkcU5vdnRQcnY1V1Y5MUhKUU40RnJtWlNEUG9XZml1cVE?oc=5)
 

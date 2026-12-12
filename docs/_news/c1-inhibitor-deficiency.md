@@ -3,9 +3,9 @@ layout: default
 title: "hereditary angioedema (c1 inhibitor deficiency) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about hereditary angioedema (c1 inhibitor deficiency). 1 articles, 2 related drugs."
+description: "Health news about hereditary angioedema (c1 inhibitor deficiency). 3 articles, 2 related drugs."
 permalink: /news/c1-inhibitor-deficiency/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-12
 ---
 
 # hereditary angioedema (c1 inhibitor deficiency) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about hereditary angioedema (c1 inhibitor deficiency)?">
-<strong>hereditary angioedema (c1 inhibitor deficiency)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>hereditary angioedema (c1 inhibitor deficiency)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “hereditary angioedema�
 </ul>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Hereditary Angioedema Market Analysis Report Providing Insights on Growth, Segmentation, and Key Players - EIN Presswire](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVGVINUxzTDN6Z1V3UVdkX0RyYmhQbzRPTTlNMlRnVzN4VEVpM2tYUUxpRlhXR0lYVTd0VFBjY0ZQbkwwcDVEZVRLdWE3bE8xR2tKckNfU1ZvRy1FZzhfYjFNS1cyaXp0RDBjU1pQend0RTFhOTZIOGJBUkkydktaUUtkVkRGTC1uODFQYUxxWC10NWFMb1pVeHA4dmdlc1daekNCSm11SWhBMVkxZnlfYm9OYlpidzY1RGtQdnYwYURqeVlsVUVfS3VnOUJXWW5wSVk0RW9iMGNDZnlDZGd1ZHhHbw?oc=5)
+
+2026-12-11
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVGVINUxzTDN6Z1V3UVdkX0RyYmhQbzRPTTlNMlRnVzN4VEVpM2tYUUxpRlhXR0lYVTd0VFBjY0ZQbkwwcDVEZVRLdWE3bE8xR2tKckNfU1ZvRy1FZzhfYjFNS1cyaXp0RDBjU1pQend0RTFhOTZIOGJBUkkydktaUUtkVkRGTC1uODFQYUxxWC10NWFMb1pVeHA4dmdlc1daekNCSm11SWhBMVkxZnlfYm9OYlpidzY1RGtQdnYwYURqeVlsVUVfS3VnOUJXWW5wSVk0RW9iMGNDZnlDZGd1ZHhHbw?oc=5)
+
+---
+
+### [The Hereditary Angioedema Therapeutics Market Is Projected to Experience Robust Growth at a 19.7% CAGR Through 2030 - EIN News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOHFzTTB5WUh4ZGxLbkx5dEE4SU96UTRndGQteVNDQkoyWGhPZHB3bnZqVlFoMDJIZHdjdmFvdHJVSUQzX3I3bFEzM0ZIYVZ1MFpidUlWMks3RGswTXE4bUNnRGhOR1E4NmF0NFJvU1FPNHY0WW9XX29XZlVNUEt2d1FOVHhXMzRBOXVBZ3NyQUpqdnBSUW0zSmlqZlRDUkJYTmdIcG4wUGNUN3phMEJSV21ia0Q4WWV5Vmgxa2d5cnVvMmhlTGhFYWtUd1B6NEhHaE5sOURyeV9mXzdCNnRZRkJVd2lVVUszekYtdg?oc=5)
+
+2026-12-09
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOHFzTTB5WUh4ZGxLbkx5dEE4SU96UTRndGQteVNDQkoyWGhPZHB3bnZqVlFoMDJIZHdjdmFvdHJVSUQzX3I3bFEzM0ZIYVZ1MFpidUlWMks3RGswTXE4bUNnRGhOR1E4NmF0NFJvU1FPNHY0WW9XX29XZlVNUEt2d1FOVHhXMzRBOXVBZ3NyQUpqdnBSUW0zSmlqZlRDUkJYTmdIcG4wUGNUN3phMEJSV21ia0Q4WWV5Vmgxa2d5cnVvMmhlTGhFYWtUd1B6NEhHaE5sOURyeV9mXzdCNnRZRkJVd2lVVUszekYtdg?oc=5)
+
+---
 
 ### [▼ (sebetralstat) the First Oral, On-Demand Treatment Option for Hereditary Angioedema (HAE) Attacks - Business Wire](https://news.google.com/rss/articles/CBMipAJBVV95cUxNTU1TT1dkRzRkc0p6X1lvWnRDUTJ2ZWMxZmdibU41ak1SZmh2V2c1cmg3d1VPYjVHakVFZk9HWGxUdTc2NjNWdjkydG41eVRvLWRQX1p0d2RCcVVURWFyS3VQZWZZZHc0Y1BBRVVRbDZWRUcxUm5QRFRuX211ZnRiNnFsSlRBLUM4bTgtamwySXRuN3dGSTNDNkhaUUg5dktxY2dOUjBnbWFQaTlNOVo2RlhFaVcyNWhiMXZQeVItYy1nU3p4OVhBWmd3NXYweGQxVEpNc1ZhLWFfV1ZUUGNPeWZZSVFmYTN6ODdTNzVEWk5TN2ZmdzZfT01LUlZ0YU0xU1ZGQ0lDOE16aXhMZmhEYy1sb1NpOEJFS1JwaFdoUlg4dE5f?oc=5)
 

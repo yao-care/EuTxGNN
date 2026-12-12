@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Trastuzumab. 6 predicted indications."
 permalink: /news/trastuzumab/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Trastuzumab News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Trastuzumab with the latest 
 
 ## Related News (50)
 
+### [Luteolin’s Breast Cancer Effects Vary With Tumor Metabolism](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1N5Sk9PejJyNGEzbzhuSWtXdTd5b0VJNTA0a3gtd0h6NkFPZlV5eG5pQk9NX3BXamVZUzAxRHZIemNPTEVSRWdDNlBSdk41TG05XzFuNGVlR0F3blBDZGtGcmZpWkxrM1lVc1c5RDZBampGSTRLVGZ6Y1dnNXN0b0xRZDdNbV9vTjU0?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1N5Sk9PejJyNGEzbzhuSWtXdTd5b0VJNTA0a3gtd0h6NkFPZlV5eG5pQk9NX3BXamVZUzAxRHZIemNPTEVSRWdDNlBSdk41TG05XzFuNGVlR0F3blBDZGtGcmZpWkxrM1lVc1c5RDZBampGSTRLVGZ6Y1dnNXN0b0xRZDdNbV9vTjU0?oc=5)
+
+---
+
 ### [Armando Orlandi: How AI and Advanced Tumor Profiling Are Reshaping Breast Cancer Risk Prediction?](https://news.google.com/rss/articles/CBMic0FVX3lxTE1nMjM4NDRhbFNhTTZUaEJ1MEYxY05ieUNha1Zya0FuWTA4NHVZbDhIY0ktZzU0QlgxYzRZRnY3OHo1Wm9TSGVmSWg2MHphdGl3ZjExTGJJeGpKYVhiUTVhNnlJVlh5WUtPUzROTUN0cWFFdFk?oc=5)
 
 2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -47,6 +57,16 @@ This page combines the AI-predicted indications for Trastuzumab with the latest 
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE1nMjM4NDRhbFNhTTZUaEJ1MEYxY05ieUNha1Zya0FuWTA4NHVZbDhIY0ktZzU0QlgxYzRZRnY3OHo1Wm9TSGVmSWg2MHphdGl3ZjExTGJJeGpKYVhiUTVhNnlJVlh5WUtPUzROTUN0cWFFdFk?oc=5)
+
+---
+
+### [What breast cancer in the family means for men and prostate cancer screening](https://news.google.com/rss/articles/CBMikgFBVV95cUxOWXVhOGhCSDlFYzlIdUdBamN0a0toLTRDX3dsRWlMaWdtUUhtYURxZnN3OUV1b05BREpoajRVcDdWaWdWNEUtcUwwbkQ1Nk43STg3OXRPX0hkdEZBdlNadXZobjJqeFB2TzkxS2xxVHNEMjlrZFlVS00wdUY5eHJMVlNSV25Hd0NfeTRBUnZ4MTZIdw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [CNN](https://news.google.com/rss/articles/CBMikgFBVV95cUxOWXVhOGhCSDlFYzlIdUdBamN0a0toLTRDX3dsRWlMaWdtUUhtYURxZnN3OUV1b05BREpoajRVcDdWaWdWNEUtcUwwbkQ1Nk43STg3OXRPX0hkdEZBdlNadXZobjJqeFB2TzkxS2xxVHNEMjlrZFlVS00wdUY5eHJMVlNSV25Hd0NfeTRBUnZ4MTZIdw?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [Future Market Insights](https://news.google.com/rss/articles/CBMihgFBVV
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdU5EVy15UThzSFhKNXFLX1ZhczRtd3J4RGtBaEVoYlNQZDRld1MzQV9UbTgtUFN1V1B2TWk1LUJXU0tZcXg0VTBxWEp5YjMxbTdlRm1FWkJ1Y1NMUFBLZmlZdUp3alQxNkY1S2NYSW85MjE2ZzFod2JVWUdUQnNPbDdCNjlPd0RuNlBCOU5KSENDS2tYdzJ0aC11Q2g4SHNOaW1USk5KVjkwNFpST2JObEJqeEd4MXhlbVZfbzFNSDRHMzZXTmUteVR3?oc=5)
-
----
-
-### [Type of breast cancer that can go unnoticed because it doesn't cause a lump is on the rise](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMDItblpvWHpPejRkazdsNVVWYms1U3lZN0FQbS1ZbVQ1SVI4UGF0N3lBblJwUS1LU0lsR1JBdk5kTzhSakx1Tl8zdThZQ00zT3RqT3o2YUlaNS1uLVNERjhGLWZXMGlUZi1yUGVfTV9nVHFaVnM4Ri1JOGRkQ3lPdUMzeks1Sk9uX1pkWWZhaTVEQkxUZEIyTVpPUFpzSkU?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [UNILAD](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMDItblpvWHpPejRkazdsNVVWYms1U3lZN0FQbS1ZbVQ1SVI4UGF0N3lBblJwUS1LU0lsR1JBdk5kTzhSakx1Tl8zdThZQ00zT3RqT3o2YUlaNS1uLVNERjhGLWZXMGlUZi1yUGVfTV9nVHFaVnM4Ri1JOGRkQ3lPdUMzeks1Sk9uX1pkWWZhaTVEQkxUZEIyTVpPUFpzSkU?oc=5)
-
----
-
-### [Llega a España un nuevo fármaco para tratar el cáncer de estómago avanzado: "Cada avance en supervivencia tiene un impacto significativo" - El Periódico](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbUhjU3ZGUFlhR203UUVqakREME9wLUx0dU5yYXZWa3dGc3oybWdEc0VVVzRoWUtMVnJnNGt6eTJIaWl3cGRxSjE1MXl5LS1NV09jUndsR2t2OFJhRnA1WmFJZlVPTU4zdzB5clQ0S0FjWFlzbDZubTlfdVBSYUNFcVQ5TnNDX19vMldiNWRnNFNaU0N5R3JPd0NFaUdzTW1UOE5MdmhZaTRvUUt2d1QtWlhJbENWUDVkNzlObUlvYm4ydDBCd1RNc1NVcE5rTEcyaGRGdmpuSmhjVlMyYWfSAd4BQVVfeXFMT1dnajVRV3VhQmxzSF9BaDN1QkUxOGV4dndFaXVWNHV0Qm5QM1ItTDctcjNvS3J4dDZjUVgxV2ZFS1psTmhkYkl0dUFrLU9WRmhlT3NOQlBRTnFpcXhIc2ZZbl94WGxGZjBLbUo5eWZlN0VQcTgxeUNBRU1qRF9IN3FRRl9YU3VXZzlfY0ZyRldIdGZTLW80SkN2UXpHTjRDREx6eE12S0JkWklQZVozMGEzbnJoLVNRaEgzMWl5ZGVuNUh3SzN6Q0QyalZMUy1DTnRXTHhhVlhienQ0SEJR?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Trastuzumab</span>
-
-<span class="news-basis">Link: “trastuzumab” → the news mentions this drug</span>
-
-Source: [El Periódico](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbUhjU3ZGUFlhR203UUVqakREME9wLUx0dU5yYXZWa3dGc3oybWdEc0VVVzRoWUtMVnJnNGt6eTJIaWl3cGRxSjE1MXl5LS1NV09jUndsR2t2OFJhRnA1WmFJZlVPTU4zdzB5clQ0S0FjWFlzbDZubTlfdVBSYUNFcVQ5TnNDX19vMldiNWRnNFNaU0N5R3JPd0NFaUdzTW1UOE5MdmhZaTRvUUt2d1QtWlhJbENWUDVkNzlObUlvYm4ydDBCd1RNc1NVcE5rTEcyaGRGdmpuSmhjVlMyYWfSAd4BQVVfeXFMT1dnajVRV3VhQmxzSF9BaDN1QkUxOGV4dndFaXVWNHV0Qm5QM1ItTDctcjNvS3J4dDZjUVgxV2ZFS1psTmhkYkl0dUFrLU9WRmhlT3NOQlBRTnFpcXhIc2ZZbl94WGxGZjBLbUo5eWZlN0VQcTgxeUNBRU1qRF9IN3FRRl9YU3VXZzlfY0ZyRldIdGZTLW80SkN2UXpHTjRDREx6eE12S0JkWklQZVozMGEzbnJoLVNRaEgzMWl5ZGVuNUh3SzN6Q0QyalZMUy1DTnRXTHhhVlhienQ0SEJR?oc=5)
 
 ---
 

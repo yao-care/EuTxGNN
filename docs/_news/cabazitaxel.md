@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cabazitaxel. 10 predicted indications."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Cabazitaxel News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 
 ## Related News (50)
 
+### [Luteolin’s Breast Cancer Effects Vary With Tumor Metabolism](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1N5Sk9PejJyNGEzbzhuSWtXdTd5b0VJNTA0a3gtd0h6NkFPZlV5eG5pQk9NX3BXamVZUzAxRHZIemNPTEVSRWdDNlBSdk41TG05XzFuNGVlR0F3blBDZGtGcmZpWkxrM1lVc1c5RDZBampGSTRLVGZ6Y1dnNXN0b0xRZDdNbV9vTjU0?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1N5Sk9PejJyNGEzbzhuSWtXdTd5b0VJNTA0a3gtd0h6NkFPZlV5eG5pQk9NX3BXamVZUzAxRHZIemNPTEVSRWdDNlBSdk41TG05XzFuNGVlR0F3blBDZGtGcmZpWkxrM1lVc1c5RDZBampGSTRLVGZ6Y1dnNXN0b0xRZDdNbV9vTjU0?oc=5)
+
+---
+
 ### [Armando Orlandi: How AI and Advanced Tumor Profiling Are Reshaping Breast Cancer Risk Prediction?](https://news.google.com/rss/articles/CBMic0FVX3lxTE1nMjM4NDRhbFNhTTZUaEJ1MEYxY05ieUNha1Zya0FuWTA4NHVZbDhIY0ktZzU0QlgxYzRZRnY3OHo1Wm9TSGVmSWg2MHphdGl3ZjExTGJJeGpKYVhiUTVhNnlJVlh5WUtPUzROTUN0cWFFdFk?oc=5)
 
 2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE1nMjM4NDRhbFNhTTZUaEJ1MEYxY05ieUNha1Zya0FuWTA4NHVZbDhIY0ktZzU0QlgxYzRZRnY3OHo1Wm9TSGVmSWg2MHphdGl3ZjExTGJJeGpKYVhiUTVhNnlJVlh5WUtPUzROTUN0cWFFdFk?oc=5)
+
+---
+
+### [What breast cancer in the family means for men and prostate cancer screening](https://news.google.com/rss/articles/CBMikgFBVV95cUxOWXVhOGhCSDlFYzlIdUdBamN0a0toLTRDX3dsRWlMaWdtUUhtYURxZnN3OUV1b05BREpoajRVcDdWaWdWNEUtcUwwbkQ1Nk43STg3OXRPX0hkdEZBdlNadXZobjJqeFB2TzkxS2xxVHNEMjlrZFlVS00wdUY5eHJMVlNSV25Hd0NfeTRBUnZ4MTZIdw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [CNN](https://news.google.com/rss/articles/CBMikgFBVV95cUxOWXVhOGhCSDlFYzlIdUdBamN0a0toLTRDX3dsRWlMaWdtUUhtYURxZnN3OUV1b05BREpoajRVcDdWaWdWNEUtcUwwbkQ1Nk43STg3OXRPX0hkdEZBdlNadXZobjJqeFB2TzkxS2xxVHNEMjlrZFlVS00wdUY5eHJMVlNSV25Hd0NfeTRBUnZ4MTZIdw?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUX
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Roswell Park Comprehensive Cancer Center](https://news.google.com/rss/articles/CBMivwFBVV95cUxNd0twSGVjZVRTYjAteDV1aU0xQnQ3RXV3VVpxdmJVell1dnlYZXQwWVEtb2ZEaWF1T1FWYzMxbTVFbUdwOW1jdmhSbzdHVnR5c3FiRldONWlYZE1HcDlwYUppQm1Pa2N6Q0Q2MVVibEotVzB6Y2dUUGwzRnlHc2VOT0k4aWJ2em00dTVwb3FxbHEzLUtGZXBUQzI3dmcyZnFJUEZra3pYeGNTenVMRmo0T3VwT3dxMkZsOXE3WDA5dw?oc=5)
-
----
-
-### [Advances in the Management of HR+/HER2− Metastatic Breast Cancer: Key Data From the ESMO 2026 Annual Meeting](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTTZDTHRtd2FGNUgtWFcwMEpsLXROLTJrSnU5MmNINHZBdmRWQTdCcEJLWEk1dTE4YkFGa2xLNGRwNExCTm9xMjVXbU9PSk1raUMxX2U0T0gzRGs1bExialpNcENmV3NlLTgxYU5SaHZaTzZsS3BVcGJadTFVaENFYXdxSEcyWmNpMG1UN1ljWVlYZXE4Mm9JUExraFdfZlNVNWY0c3VIZF93QXdLU21FUlNXWGdsOG1nc2ZtMFZpNXZScDJ1aU5Eamg2WHE5MHNkRzhXTUxidU93d2ZpSmRfWnVTN3lQMFo4Y3UwQ1dfQW51U1ROWXlLb3I4c3Q?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTTZDTHRtd2FGNUgtWFcwMEpsLXROLTJrSnU5MmNINHZBdmRWQTdCcEJLWEk1dTE4YkFGa2xLNGRwNExCTm9xMjVXbU9PSk1raUMxX2U0T0gzRGs1bExialpNcENmV3NlLTgxYU5SaHZaTzZsS3BVcGJadTFVaENFYXdxSEcyWmNpMG1UN1ljWVlYZXE4Mm9JUExraFdfZlNVNWY0c3VIZF93QXdLU21FUlNXWGdsOG1nc2ZtMFZpNXZScDJ1aU5Eamg2WHE5MHNkRzhXTUxidU93d2ZpSmRfWnVTN3lQMFo4Y3UwQ1dfQW51U1ROWXlLb3I4c3Q?oc=5)
-
----
-
-### [Blog: Looking Forward, Even With Uncertainty - Breast Cancer.org](https://news.google.com/rss/articles/CBMia0FVX3lxTE1BLTRTa1FLTDBUeGIya0FUajZUVnFvc0hsV2RTVDJVbF9kNXdaSHh5Z1BFWkV2clhOODFadlhDV3BfSjR3c0gyYkc5ak9Feng1TzdQeWpyXzZqVWRKbkhpSkwxWjJsSG0zbmJj?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMia0FVX3lxTE1BLTRTa1FLTDBUeGIya0FUajZUVnFvc0hsV2RTVDJVbF9kNXdaSHh5Z1BFWkV2clhOODFadlhDV3BfSjR3c0gyYkc5ak9Feng1TzdQeWpyXzZqVWRKbkhpSkwxWjJsSG0zbmJj?oc=5)
 
 ---
 

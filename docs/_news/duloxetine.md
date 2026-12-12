@@ -54,6 +54,16 @@ Source: [ScreenAnarchy](https://news.google.com/rss/articles/CBMiowFBVV95cUxPVVF
 
 ---
 
+### [IN THE MOUTH Review: Quirky, Surreal Portrait Of Agoraphobia](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHJzbVdCT1p0eDZtbU9HWDlwdVQxWUFpeTluMzZUc0NKcnJoT2Y2T2dtcl9fUmFpaVplNmRjenFobWc3X1psNkZEWXRNSkNvazBid2tHLVBzNXdvYXNGeDF3THVFQmJDM0QtR09aQjVMTjBhcGN3dmNTZ3gtVWMtNUhsTENybjJRWHFaN0Q4ZHo5aVJiUF9hT29MV1ZTd9IBowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [ScreenAnarchy](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHJzbVdCT1p0eDZtbU9HWDlwdVQxWUFpeTluMzZUc0NKcnJoT2Y2T2dtcl9fUmFpaVplNmRjenFobWc3X1psNkZEWXRNSkNvazBid2tHLVBzNXdvYXNGeDF3THVFQmJDM0QtR09aQjVMTjBhcGN3dmNTZ3gtVWMtNUhsTENybjJRWHFaN0Q4ZHo5aVJiUF9hT29MV1ZTd9IBowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR?oc=5)
+
+---
+
 ### [Pflanzenbetonte Ernährung und Typ-2-Diabetes: Was eine Kohortenstudie zeigt](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmJLa0VWRU5nUmVHZ3Uwem1TX2Ytc0VlREFJZVcxMEF3VHlraU5ad21vdmc2WHVudjZnVTVwNXdPZ0pURkZUTmw0YVRyU1Bqdld6ekpXRmE3TkpqNWlLdWUtUUZrb0UwbGlHUHlweEJSaU9Dak5ZTWZiR1lvTEhtM2p6azQ5SDZnZTlzYmtvTzZjeGtWZjJjNGJDRFJ3akZCd1VobXlVTF9GUUJELTVqcDhn?oc=5)
 
 2026-12-11 <span class="news-indication-tag">diabetes</span>
@@ -91,16 +101,6 @@ Source: [RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFscl
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [FoggiaToday](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUHlCNGpYNG1fR2VacU1qSTlvZnVodHpmZGNPMDQyZEtsRE96VXVaTDl2aDd2anBqWFo3WmJkdmNvUEpjMzlPNXRiRE1UcXRXR2RCaFQzejhBbFdHdjM5UVh1bmV3QVJVVGM2VlBTRDI4aG52SVZtRQ?oc=5)
-
----
-
-### [Chronic Urine Retention Rare in Adults With Long-Standing Type 1 Diabetes](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN3VxTzZISnNEU1RYUmxiTFJJaWZFSUt1SDRoSHhNRy11R2RzeW16WGVzdFZGQUU3NERYOFBjeV8zb29qbFBpUTI5TGM3aVpCYXItNFZEV1I4Rl9iWHg4amdDZTVmUjdKRXN5eHp0c0pPOTJHQk1OUmxqVDZ4cW1IQXBIN3VLS0dJdE9yN3YzaVlIT3hGaXlESTdwa2ExR0Z3eDBqWFRxb21Sdw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN3VxTzZISnNEU1RYUmxiTFJJaWZFSUt1SDRoSHhNRy11R2RzeW16WGVzdFZGQUU3NERYOFBjeV8zb29qbFBpUTI5TGM3aVpCYXItNFZEV1I4Rl9iWHg4amdDZTVmUjdKRXN5eHp0c0pPOTJHQk1OUmxqVDZ4cW1IQXBIN3VLS0dJdE9yN3YzaVlIT3hGaXlESTdwa2ExR0Z3eDBqWFRxb21Sdw?oc=5)
 
 ---
 

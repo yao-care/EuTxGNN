@@ -3,9 +3,9 @@ layout: default
 title: "angioedema News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about angioedema. 5 articles, 1 related drugs."
+description: "Health news about angioedema. 7 articles, 1 related drugs."
 permalink: /news/angioedema/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # angioedema News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about angioedema?">
-<strong>angioedema</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>angioedema</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ This page brings together the latest health news about “angioedema” and list
 </ul>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Hereditary Angioedema Market Analysis Report Providing Insights on Growth, Segmentation, and Key Players - EIN Presswire](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVGVINUxzTDN6Z1V3UVdkX0RyYmhQbzRPTTlNMlRnVzN4VEVpM2tYUUxpRlhXR0lYVTd0VFBjY0ZQbkwwcDVEZVRLdWE3bE8xR2tKckNfU1ZvRy1FZzhfYjFNS1cyaXp0RDBjU1pQend0RTFhOTZIOGJBUkkydktaUUtkVkRGTC1uODFQYUxxWC10NWFMb1pVeHA4dmdlc1daekNCSm11SWhBMVkxZnlfYm9OYlpidzY1RGtQdnYwYURqeVlsVUVfS3VnOUJXWW5wSVk0RW9iMGNDZnlDZGd1ZHhHbw?oc=5)
+
+2026-12-11
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVGVINUxzTDN6Z1V3UVdkX0RyYmhQbzRPTTlNMlRnVzN4VEVpM2tYUUxpRlhXR0lYVTd0VFBjY0ZQbkwwcDVEZVRLdWE3bE8xR2tKckNfU1ZvRy1FZzhfYjFNS1cyaXp0RDBjU1pQend0RTFhOTZIOGJBUkkydktaUUtkVkRGTC1uODFQYUxxWC10NWFMb1pVeHA4dmdlc1daekNCSm11SWhBMVkxZnlfYm9OYlpidzY1RGtQdnYwYURqeVlsVUVfS3VnOUJXWW5wSVk0RW9iMGNDZnlDZGd1ZHhHbw?oc=5)
+
+---
 
 ### [HAE survey in Colombia reveals long diagnostic delays, treatment gaps - Angioedema News](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ1d6bWdnR0dNS2ZyRTdGWDJJVkEyam5qbUNWdVFHUlBTb1ktWjVRdWxEN1Y3ZWV0Z1RvLTU4cjZQRlYwMnBYbzkzTWw2ZHZTNG5La3hOZDNpMlB3bW1ZbVdidUx3clhZbXdQRXZvbktLZU0wQW9aMXJqY1pMYzVkNVFiRmtNb2dBejVWaWYxS2N3OGlvT0pYeg?oc=5)
 
 2026-12-10
 
 Source: [Angioedema News](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ1d6bWdnR0dNS2ZyRTdGWDJJVkEyam5qbUNWdVFHUlBTb1ktWjVRdWxEN1Y3ZWV0Z1RvLTU4cjZQRlYwMnBYbzkzTWw2ZHZTNG5La3hOZDNpMlB3bW1ZbVdidUx3clhZbXdQRXZvbktLZU0wQW9aMXJqY1pMYzVkNVFiRmtNb2dBejVWaWYxS2N3OGlvT0pYeg?oc=5)
+
+---
+
+### [The Hereditary Angioedema Therapeutics Market Is Projected to Experience Robust Growth at a 19.7% CAGR Through 2030 - EIN News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOHFzTTB5WUh4ZGxLbkx5dEE4SU96UTRndGQteVNDQkoyWGhPZHB3bnZqVlFoMDJIZHdjdmFvdHJVSUQzX3I3bFEzM0ZIYVZ1MFpidUlWMks3RGswTXE4bUNnRGhOR1E4NmF0NFJvU1FPNHY0WW9XX29XZlVNUEt2d1FOVHhXMzRBOXVBZ3NyQUpqdnBSUW0zSmlqZlRDUkJYTmdIcG4wUGNUN3phMEJSV21ia0Q4WWV5Vmgxa2d5cnVvMmhlTGhFYWtUd1B6NEhHaE5sOURyeV9mXzdCNnRZRkJVd2lVVUszekYtdg?oc=5)
+
+2026-12-09
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOHFzTTB5WUh4ZGxLbkx5dEE4SU96UTRndGQteVNDQkoyWGhPZHB3bnZqVlFoMDJIZHdjdmFvdHJVSUQzX3I3bFEzM0ZIYVZ1MFpidUlWMks3RGswTXE4bUNnRGhOR1E4NmF0NFJvU1FPNHY0WW9XX29XZlVNUEt2d1FOVHhXMzRBOXVBZ3NyQUpqdnBSUW0zSmlqZlRDUkJYTmdIcG4wUGNUN3phMEJSV21ia0Q4WWV5Vmgxa2d5cnVvMmhlTGhFYWtUd1B6NEhHaE5sOURyeV9mXzdCNnRZRkJVd2lVVUszekYtdg?oc=5)
 
 ---
 

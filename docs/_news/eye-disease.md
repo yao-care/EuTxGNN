@@ -3,9 +3,9 @@ layout: default
 title: "eye conditions (eye disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about eye conditions (eye disease). 7 articles, 3 related drugs."
+description: "Health news about eye conditions (eye disease). 8 articles, 3 related drugs."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # eye conditions (eye disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about eye conditions (eye disease)?">
-<strong>eye conditions (eye disease)</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
+<strong>eye conditions (eye disease)</strong> currently has <strong>8 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “eye conditions” and 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Q&A: Veterinary ophthalmologist debunks common myths about eye disease and discusses diagnostic tips](https://news.google.com/rss/articles/CBMixgFBVV95cUxQam10MThYdmhhcmMyYXY2NC0teTRlRWppQ0lIQkoyV1J2SXJvdUc3eEItb3Z5bnFGbVFMb2R6bVI2U0pQNkxzSkZCb3haSjcycFVOVmpyT2JKYk0yeGNCV0lRR3ZlZHZFaDdDRXhtd1ZTXzFoSzllOHlzRkRoNEt2QkdHRHFFUEs5NU5GSnZaUHNZSmpIZkQxVnZYQngyNkJKZ20yc0xvUU52eHVRUm1qSmdFVHZtMGJ3SnJQTVZPYXBYU3Q3R1E?oc=5)
+
+2026-12-11
+
+Source: [DVM360](https://news.google.com/rss/articles/CBMixgFBVV95cUxQam10MThYdmhhcmMyYXY2NC0teTRlRWppQ0lIQkoyV1J2SXJvdUc3eEItb3Z5bnFGbVFMb2R6bVI2U0pQNkxzSkZCb3haSjcycFVOVmpyT2JKYk0yeGNCV0lRR3ZlZHZFaDdDRXhtd1ZTXzFoSzllOHlzRkRoNEt2QkdHRHFFUEs5NU5GSnZaUHNZSmpIZkQxVnZYQngyNkJKZ20yc0xvUU52eHVRUm1qSmdFVHZtMGJ3SnJQTVZPYXBYU3Q3R1E?oc=5)
+
+---
 
 ### [Q&A: Common feline eye conditions, medication risks, and glaucoma emergencies](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5)
 

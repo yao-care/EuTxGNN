@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Bevacizumab. 10 predicted indications."
 permalink: /news/bevacizumab/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-12
 ---
 
 # Bevacizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Bevacizumab?">
-<strong>Bevacizumab</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Bevacizumab</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Bevacizumab with the latest 
 <p><a href="{{ '/drugs/bevacizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Ovarian Tumor Chip Models Angiogenesis and Responds to LPA, Bevacizumab](https://news.google.com/rss/articles/CBMimwFBVV95cUxQUlFXbmR4SWZQczFjVlpBSFpyX29vR0NZRlV2WjdobFUtR3A0cmZZLXRYLWN1V0dJbklteHVzaG5TT2EzS2xKdVE1MG84Q0paa1JGbXNjSHhacldnMXFVR2UzcFY4NHZmNFVWbGExamQxSlVDN3JETWRwRnBTU2t3LVBzbi1FZlhpMDg5UTEzS21wZjhuaDlndnk2OA?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Bevacizumab</span> <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “bevacizumab” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQUlFXbmR4SWZQczFjVlpBSFpyX29vR0NZRlV2WjdobFUtR3A0cmZZLXRYLWN1V0dJbklteHVzaG5TT2EzS2xKdVE1MG84Q0paa1JGbXNjSHhacldnMXFVR2UzcFY4NHZmNFVWbGExamQxSlVDN3JETWRwRnBTU2t3LVBzbi1FZlhpMDg5UTEzS21wZjhuaDlndnk2OA?oc=5)
+
+---
 
 ### [Case report details nasal NUT carcinoma mimicking benign inverted papilloma](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWDVyemMwaThPWTROeVZxd0tWdDNucVRMeGlKSlhPTkstRG4weW5sWXFmbjRsYUJwS2FyREFZbWMwOWU4V010T2dEdWJlMmxTRHFFWGJ2V3liVTFuUExoMloyTFJPakxrdzJfeWhmaC1pQm1DZzUwajg4aEt2Qk9zWVdid0NKcWFnU2hjUHhFZnI4Um1HUkdqd0llZ3ZpWVY2WHc?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "artritis (arthritis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about artritis (arthritis). 16 articles, 6 related drugs."
+description: "Health news about artritis (arthritis). 15 articles, 6 related drugs."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # artritis (arthritis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about artritis (arthritis)?">
-<strong>artritis (arthritis)</strong> currently has <strong>16 news articles</strong> and 6 related drugs.
+<strong>artritis (arthritis)</strong> currently has <strong>15 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page brings together the latest health news about “artritis” and lists 
 </ul>
 </div>
 
-## Related News (16)
+## Related News (15)
 
 ### [Upadacitinib muestra eficacia y seguridad a largo plazo en artritis idiopática juvenil poliarticular - IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSnVPZ2lKbmowOFZSYW9MRnhickU3eUd0WWhBNmpCZkI5MVl2SllOUy1NeGZmcDFrMEJjWXFEZ29GcTIwZzk3S3M3dGVRQmpLakNFRFZsQVVUNF9ZQVgwS3R3VVlGVEFXU18tMHVESVR4VzlPWHdlYkw5R1NaX1paMEhMb0h1WUdhNjhaczlLUzh3WWFoeTB3ZmFFS19vbUlzVFhPblFuTi1oUWQxbldWVGJKQmtZVDEwLXh6cG1ITWtYOGPSAb4BQVVfeXFMUExub3FxTWViaEtad1UzSm1XeWl5eW9KUDJBTkF0UWQzQ3dWbkNjMnNPV3hzQWFPZ3p1ZVM0QUlaeHZSYlZjaTBJRmZsMnZkNVNlNVY4VUE4dHVWVHRiLWI4RDhqa20yclJWcGRkS1BFSEVXX0hJZHpNeDlnMm5vWjRqVUVaaTd4SU9EWldvVWtYSjZtTG9ERjJWVlhoeHEzOFZJWXZhMXBCZTlqVHpOQV9KRlpaSnZnUF9TQWxHQQ?oc=5)
 
@@ -153,14 +153,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMifEFVX3lxTE9Tbn
 2026-11-12
 
 Source: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaGpRMjJaWmdXdU1TV1g2bzdjekpjS3p4ek1wR1doc0JwVnk0UC1hU1Q4aTZ6bjAyd0dLQjFaZ2JGWjdPVnhZUVJqUm5hREdmVy0wZ3Q1Y1huanYya3p3TE1JTEdqaWxCa3ptck9kN09FSVBwLUlEVlVvdHZva1l4VEhuc3J5WEl3eVloVlZvdFlocmlwMXVQRENRWVlJOE9VSlVHYUxZREl4eW5lZC1PaC1oczZQVWZjbjRCVGxwSExpZ9IBvAFBVV95cUxPSUh3dDREZ1ZrbXVta2FJcnVidEtnRy1MQk0zWWtiQTE1dTNMWUNQSTJfMTJLMHBiaFVWX1FOOXdUUFNqZUUxUlNfYlZRZWdrdGJJNVBYYV9IbmlqNENWMWpTQl9TUmZhRVZDSFVURDFhOEtRc2JGd09lWFhjNjlPUmprRlF0QmVJTkNwZ2E1YzFQMW9BM2FsMU1zX2QtenBWT19CeDM2LUs2amU4QWFvVFBCUl9OZlcyV2E0Xw?oc=5)
-
----
-
-### [Nuevos avances para reducir el ensayo y error en los tratamientos de la artritis reumatoide](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRzNEZGE2QjBqNWZqdGM0Tm1ibDhTX1JjblZSMWh1UlpsLWVpMWVhS3VtWERNODNMNVM1TVJ1YW1xdHN1SUtMRGpTcXN5X3V6SU1XMkJjbEYtYmVoUXZnSzkwMV9Sblg3SzJuT1lTNXJHajgwNmI4YzJYekUtRkI2WUYxMFlfeGNPaUQ4bWxNRTF1aTJvVng1OFNjQzZJOVlLZWU5eGltSUpGUjJfd3VmQUNXZ0dMTEk1MFJHLXU1b1JuWVZVaFNGWVAweEtmU1U2WGZnU3IzM3ZwcS0ySW5Ib3VR?oc=5)
-
-2026-11-12
-
-Source: [ConSalud](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRzNEZGE2QjBqNWZqdGM0Tm1ibDhTX1JjblZSMWh1UlpsLWVpMWVhS3VtWERNODNMNVM1TVJ1YW1xdHN1SUtMRGpTcXN5X3V6SU1XMkJjbEYtYmVoUXZnSzkwMV9Sblg3SzJuT1lTNXJHajgwNmI4YzJYekUtRkI2WUYxMFlfeGNPaUQ4bWxNRTF1aTJvVng1OFNjQzZJOVlLZWU5eGltSUpGUjJfd3VmQUNXZ0dMTEk1MFJHLXU1b1JuWVZVaFNGWVAweEtmU1U2WGZnU3IzM3ZwcS0ySW5Ib3VR?oc=5)
 
 ---
 

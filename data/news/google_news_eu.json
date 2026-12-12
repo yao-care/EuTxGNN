@@ -1,7 +1,7 @@
 {
   "source": "google_news_eu",
-  "fetched_at": "2026-12-12T08:27:18.632438+00:00",
-  "count": 287,
+  "fetched_at": "2026-12-12T09:53:56.822676+00:00",
+  "count": 286,
   "feeds": [
     "google_uk",
     "google_de",
@@ -26,6 +26,19 @@
       "feed_source": "google_uk"
     },
     {
+      "id": "efe751bfb0d0",
+      "title": "'Biggest break-through' in pancreatic cancer treatment might come months too late for us - BBC",
+      "published": "2026-12-10T06:20:59+00:00",
+      "summary": "'Biggest break-through' in pancreatic cancer treatment might come months too late for us&nbsp;&nbsp;BBCDaraxonrasib Study: New Hope for Advanced Pancreatic Cancer&nbsp;&nbsp;Euro Weekly News",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tNEZfYVpVdjN0RGxCbkZydTJlclJDTzM3MEVNVnhieEtiUzI3U2dJZG1DS090TWdnMm81S3hPN3VEVUxaMGYtRHUwRDFvTkVsNjdxS3I5UFJ5OTA?oc=5"
+        }
+      ],
+      "feed_source": "google_uk"
+    },
+    {
       "id": "50185aceb447",
       "title": "​Forget 10,000 steps; just THIS amount of time climbing the stairs each day could slash dementia risk by 50%, study finds​ - The Times of India",
       "published": "2026-12-11T00:57:25+00:00",
@@ -39,19 +52,6 @@
       "feed_source": "google_uk"
     },
     {
-      "id": "efe751bfb0d0",
-      "title": "'Biggest break-through' in pancreatic cancer treatment might come months too late for us - BBC",
-      "published": "2026-12-10T06:20:59+00:00",
-      "summary": "'Biggest break-through' in pancreatic cancer treatment might come months too late for us&nbsp;&nbsp;BBCThe oncologist who helped to develop a treatment for ‘undruggable’ pancreatic cancer&nbsp;&nbsp;NatureMayo Clinic Q&A: How a new drug may help people with pancreatic cancer&nbsp;&nbsp;The Seattle TimesBristol mum with cancer says Christmas could be her last without access to 'wonder' drug&nbsp;&nbsp;Yahoo News UKRutland family calls for urgent access to life-extending cancer drug to save dad&nb",
-      "sources": [
-        {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tNEZfYVpVdjN0RGxCbkZydTJlclJDTzM3MEVNVnhieEtiUzI3U2dJZG1DS090TWdnMm81S3hPN3VEVUxaMGYtRHUwRDFvTkVsNjdxS3I5UFJ5OTA?oc=5"
-        }
-      ],
-      "feed_source": "google_uk"
-    },
-    {
       "id": "e00fcc204d3b",
       "title": "Can you cut your biological age by a decade in 10 weeks? - BBC",
       "published": "2026-12-12T02:03:00+00:00",
@@ -60,19 +60,6 @@
         {
           "name": "BBC",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YdThyVXNWbFhWZEwzZUNySlIwOGFRTktUeGVkMVRVTUsxN0hqY09XMHBJZ2cyMVNIYnRFeWdQMlBPUEM4NXJoOTVLdllDU012RDdmU2k0Y3RkZ3c?oc=5"
-        }
-      ],
-      "feed_source": "google_uk"
-    },
-    {
-      "id": "e732a724da26",
-      "title": "How to stop flu ruining your Christmas – what they don’t tell you about face masks - The i Paper",
-      "published": "2026-12-10T17:00:00+00:00",
-      "summary": "How to stop flu ruining your Christmas – what they don’t tell you about face masks&nbsp;&nbsp;The i Paper4 things you can do to help protect yourself and others from flu and COVID-19 this winter&nbsp;&nbsp;GOV.UK blogsHow to boost your immunity in ‘super flu’ season according to the experts&nbsp;&nbsp;The Independent'Really, really bad' Doctor settles debate on why everyone is ill right now&nbsp;&nbsp;Surrey LiveHow to spread season’s greetings — but not a respiratory illness&nbsp;&nbsp;Healio",
-      "sources": [
-        {
-          "name": "The i Paper",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10eEVxWHZYY3FfdDJjZkxSaEpyZFNHSXR3VXJYSHRfYklHa0RueEFxWmZ5ZkdaVWZqdWxTQmZkN2I3bXdzUkc2aVJMZEJTU1prRTcxMDJaYkdHb1l5dnhHVWRneVh3ZW8zRzVrOU9FcS1IWU40LTJ4b1NB?oc=5"
         }
       ],
       "feed_source": "google_uk"
@@ -94,7 +81,7 @@
       "id": "84419a77ca07",
       "title": "Flu vaccine just 25% effective against hospitalisation in over-65s, UKHSA finds - Pulse Today",
       "published": "2026-12-10T15:24:19+00:00",
-      "summary": "Flu vaccine just 25% effective against hospitalisation in over-65s, UKHSA finds&nbsp;&nbsp;Pulse TodayFlu vaccine effectiveness this winter: what the early figures show&nbsp;&nbsp;GOV.UK blogsNHS record flu season driven by poor vaccine effectiveness&nbsp;&nbsp;The TelegraphMythbuster: ‘It’s not worth getting the flu jab; it’s better to build your own immunity’&nbsp;&nbsp;Nursing in Practice7,100 deaths avoided by flu vaccines in England last winter&nbsp;&nbsp;Stoke Nub News",
+      "summary": "Flu vaccine just 25% effective against hospitalisation in over-65s, UKHSA finds&nbsp;&nbsp;Pulse TodayFlu vaccine effectiveness this winter: what the early figures show&nbsp;&nbsp;GOV.UK blogsNHS record flu season driven by poor vaccine effectiveness&nbsp;&nbsp;The Telegraph7,100 deaths avoided by flu vaccines in England last winter&nbsp;&nbsp;Stoke Nub NewsMythbuster: ‘It’s not worth getting the flu jab; it’s better to build your own immunity’&nbsp;&nbsp;Nursing in Practice",
       "sources": [
         {
           "name": "Pulse Today",
@@ -112,6 +99,19 @@
         {
           "name": "The Times",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQWlpYWptWFpremFBX3ItUFlmYXhYV3hYWFdtaGl3MS1xMFFUdlNXc21sLU5wNmh4T2FkRXBtQWxuS0ZBYV9xMWh6SVQ0Sy15bHJGUzVKM0dDcEtZUzZvTGJkVDZfM3hHVG9XMVBJeU8xQXlvTjZYVjR1MTJRMFpqUThEMGpfT0toQU84d1pBWmdFYktVb0tFRnFuN2Y?oc=5"
+        }
+      ],
+      "feed_source": "google_uk"
+    },
+    {
+      "id": "e732a724da26",
+      "title": "How to stop flu ruining your Christmas – what they don’t tell you about face masks - The i Paper",
+      "published": "2026-12-10T17:00:00+00:00",
+      "summary": "How to stop flu ruining your Christmas – what they don’t tell you about face masks&nbsp;&nbsp;The i PaperHow to boost your immunity in ‘super flu’ season according to the experts&nbsp;&nbsp;The IndependentGP explains the real reasons so many people are falling ill in the run-up to Christmas&nbsp;&nbsp;Nottingham PostRespiratory season tips for our community&nbsp;&nbsp;Powell Tribune'Really, really bad' Doctor settles debate on why everyone is ill right now&nbsp;&nbsp;Surrey Live",
+      "sources": [
+        {
+          "name": "The i Paper",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10eEVxWHZYY3FfdDJjZkxSaEpyZFNHSXR3VXJYSHRfYklHa0RueEFxWmZ5ZkdaVWZqdWxTQmZkN2I3bXdzUkc2aVJMZEJTU1prRTcxMDJaYkdHb1l5dnhHVWRneVh3ZW8zRzVrOU9FcS1IWU40LTJ4b1NB?oc=5"
         }
       ],
       "feed_source": "google_uk"
@@ -169,6 +169,19 @@
       "feed_source": "google_uk"
     },
     {
+      "id": "a08e397f5823",
+      "title": "Staying fit with age - The Economist",
+      "published": "2026-12-07T10:51:23+00:00",
+      "summary": "Staying fit with age&nbsp;&nbsp;The EconomistA GP Reveals The 3 Things They Do Every Day For A Longer, Healthier Life&nbsp;&nbsp;HuffPost UKI'm a doctor - over 50s will stay active for longer with 6 tiny changes&nbsp;&nbsp;AOL.comThree Midlife Habits That Could Have An Impact On How Long You Live, According To A Study&nbsp;&nbsp;Yahoo News UK",
+      "sources": [
+        {
+          "name": "The Economist",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKWm5UZW5WOHFIcV9QYXZKNnpVLWY2NWFxakQ2YzhBR2V2UXZJZ0tzSWs0OGxLTjQzVWhsLU9aSjNiYWI1QWNhNExNaWVibEpPanZ3S2lLRHJwMXFGZEFHMExzdFliQm4yVEtWMTBEZHV3UzA?oc=5"
+        }
+      ],
+      "feed_source": "google_uk"
+    },
+    {
       "id": "8e3b478799ff",
       "title": "Women's Health Action Plan: I collected labels like Pokemon cards before PMDD diagnosis - BBC",
       "published": "2026-12-10T06:15:45+00:00",
@@ -177,6 +190,19 @@
         {
           "name": "BBC",
           "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HXzdfSEVVMmRsVGpUbnk5YXh4cFc5ZldseUlpRWl4aDF6UGptUUQ0Q0hpTTBQaHh1Wk1SSHFHUi04ZXJIQ2o3M1RqVk43MUFPd2tHRWlmSU43OTZHUkE?oc=5"
+        }
+      ],
+      "feed_source": "google_uk"
+    },
+    {
+      "id": "a94172056525",
+      "title": "'Mystery virus' sweeping the UK revealed as doctors warn 'no magic cure' - Daily Express",
+      "published": "2026-12-10T08:01:00+00:00",
+      "summary": "'Mystery virus' sweeping the UK revealed as doctors warn 'no magic cure'&nbsp;&nbsp;Daily ExpressYes, everyone is sick. But the ‘mystery virus’ isn’t as scary as you think&nbsp;&nbsp;CNNI have this season’s ‘super flu’ – I’ve never felt this ill. What is it really?&nbsp;&nbsp;The IndependentWhat’s the “Mystery Illness” Going Around Right Now? Infectious Disease Experts Explain&nbsp;&nbsp;The HealthyMystery illness 2026? What's causing symptoms despite negative COVID, flu tests&nbsp;&nbsp;FOX 26 ",
+      "sources": [
+        {
+          "name": "Daily Express",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSkdqMzVsZGZ1ZXRaZl9PdlctN29MTU42cW1Lb1VZcXNoRkFyOGlCU09vaFEzYlNfN0UtZU5kMm9vSGxtbS1mV1pmZDlneGVUanZJdmFScHZMaEFFcjZJeHJmdVhNVC1KWkJaTThRVDhtNGR2dEtxbFZvVHEwYXJFQndB0gGHAUFVX3lxTE1NN1FWSUVZM25majAxUjIxazgyREtuUUJDdVJabDhvenN0enNuaFJEcWowSnJvMGZsM2FtOW9uTGxGNDV4Nk5MTnBYY0gwVFkyVHFxMTE1X25wUFRSeXZOSGZsOXZodlZXYTdhWTUzeVdhSTdPT3hmNTZsWGJNLUZNRl9GRm1qVQ?oc=5"
         }
       ],
       "feed_source": "google_uk"
@@ -195,19 +221,6 @@
       "feed_source": "google_uk"
     },
     {
-      "id": "a08e397f5823",
-      "title": "Staying fit with age - The Economist",
-      "published": "2026-12-07T10:51:23+00:00",
-      "summary": "Staying fit with age&nbsp;&nbsp;The EconomistA GP Reveals The 3 Things They Do Every Day For A Longer, Healthier Life&nbsp;&nbsp;HuffPost UKI’m a doctor – over 50s will stay active for longer with 6 tiny changes&nbsp;&nbsp;Daily ExpressThree Midlife Habits That Could Have An Impact On How Long You Live, According To A Study&nbsp;&nbsp;Yahoo News UK",
-      "sources": [
-        {
-          "name": "The Economist",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKWm5UZW5WOHFIcV9QYXZKNnpVLWY2NWFxakQ2YzhBR2V2UXZJZ0tzSWs0OGxLTjQzVWhsLU9aSjNiYWI1QWNhNExNaWVibEpPanZ3S2lLRHJwMXFGZEFHMExzdFliQm4yVEtWMTBEZHV3UzA?oc=5"
-        }
-      ],
-      "feed_source": "google_uk"
-    },
-    {
       "id": "7ef7ee4730e0",
       "title": "Face masks reintroduced as hospital flu cases rise - BBC",
       "published": "2026-12-08T11:47:37+00:00",
@@ -221,32 +234,6 @@
       "feed_source": "google_uk"
     },
     {
-      "id": "7b8961601fcf",
-      "title": "Scientists didn't know how a common prostate cancer treatment worked — a new study reveals the answer - Live Science",
-      "published": "2026-12-11T16:00:00+00:00",
-      "summary": "Scientists didn't know how a common prostate cancer treatment worked — a new study reveals the answer&nbsp;&nbsp;Live ScienceHormone deprivation kills prostate tumor cells through ferroptosis, Eric Topol reports&nbsp;&nbsp;DiggHormone therapy triggers prostate cell death via ferroptosis, study finds&nbsp;&nbsp;Drug Target ReviewStudy points to mechanism of hormonal therapy for prostate cancer — Live Science&nbsp;&nbsp;UA.NEWS",
-      "sources": [
-        {
-          "name": "Live Science",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOGZYLXFxM2plUW9EV19xdkdISDYtbGh5TmkzTU05V0p3ZWM4Tmx4M2tlc0kwUnhzVTY2Z2dIOW14dHdJSWJ0bm9SSFk2LThwWDZyLWlCNjlQMTFGMU9CMXhNS1p1bmdRRktXdl9xT2hySm8zSVlocjJlay14Vkt4bmh3eFgtVW1Ga0M5QkNqTkpXTTJFeXNZU2stNUQ4VFh0Q1RMVTJzbUN5dFJBaHBHcmM3dE9kSjA2akdTNWU5Rkg5WnJFOFZJcXFPNzRhc2VuaDZB?oc=5"
-        }
-      ],
-      "feed_source": "google_uk"
-    },
-    {
-      "id": "e9d1cdf7697b",
-      "title": "Brits given urgent ‘clear out’ warning for 13 common medicines - Daily Express",
-      "published": "2026-12-11T10:12:00+00:00",
-      "summary": "Brits given urgent ‘clear out’ warning for 13 common medicines&nbsp;&nbsp;Daily Express",
-      "sources": [
-        {
-          "name": "Daily Express",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ3BobE1NUVJBaXhQdkFBcDBhT3ByNjF5ajJKV21DTnNuZWtuZkV5T1ZNT0dCZGM1NHVMZkprelRwWFA0cExWM0pVRGM1YVByYV9reWhKT0xFcjhXM3RCNTZWczBCdU5QYXM2ZXhscmI3b2JhY0t0cUc2RTZ4SDN0OEpkQ2Z5bjJxeU1pT2tWTG1meWl4eThV0gGcAUFVX3lxTE9saTdiZHZSYXo3RlM3R3hEbkxRS2ZWZ290bXBaaVNDUDlEeUZqU2xLSXlWQ1N0czVJSURXUUxIOUJTaDg3Y3BXTnY1MDBnTi1kQXFhNXQ4ZTJYY2VXazZYM0lncDB6blY1eGs5TEdyQ0toczFXbmRnWkp4cTR4b1NxNF80azBXelh4bERaX3JTV1g5M1F5ZWhMV2pGSQ?oc=5"
-        }
-      ],
-      "feed_source": "google_uk"
-    },
-    {
       "id": "a0f925f714b8",
       "title": "'Our son's apricot-cyanide death was very fast' - BBC",
       "published": "2026-12-09T06:09:54+00:00",
@@ -255,6 +242,19 @@
         {
           "name": "BBC",
           "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1USkxyLU1QV29KelFSWnl1QVl6clpCZDBHQjZBam1wR3d2WTNSX2U0YXd6T1NSS0FOUk82X015N1RHMEltRzd1TkFGTldJVUs3YzBIY3FtRTBMcE10N3c?oc=5"
+        }
+      ],
+      "feed_source": "google_uk"
+    },
+    {
+      "id": "a1e24675e379",
+      "title": "Brits given urgent ‘clear out' warning for 13 common medicines - AOL.co.uk",
+      "published": "2026-12-11T10:16:15+00:00",
+      "summary": "Brits given urgent ‘clear out' warning for 13 common medicines&nbsp;&nbsp;AOL.co.uk",
+      "sources": [
+        {
+          "name": "AOL.co.uk",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORVZVMVk1U2NNTUoyVTVveVVkOEdDUDIzVVpQT2RnZ2w3WW1wTFZfenJjU1Mta2pXempJeEtHckJTNnkxWnF2M21RcVFPUE95bS1kOTh2dmRERDhHeU16ZTZKTzA1N0lUTlZveUpJSm9UaDhLZjJyYzlra09SS0Y5THFkbTI?oc=5"
         }
       ],
       "feed_source": "google_uk"
@@ -286,6 +286,19 @@
       "feed_source": "google_uk"
     },
     {
+      "id": "7b8961601fcf",
+      "title": "Scientists didn't know how a common prostate cancer treatment worked — a new study reveals the answer - Live Science",
+      "published": "2026-12-11T16:00:00+00:00",
+      "summary": "Scientists didn't know how a common prostate cancer treatment worked — a new study reveals the answer&nbsp;&nbsp;Live ScienceHormone deprivation kills prostate tumor cells through ferroptosis, Eric Topol reports&nbsp;&nbsp;DiggHormone therapy triggers prostate cell death via ferroptosis, study finds&nbsp;&nbsp;Drug Target ReviewStudy points to mechanism of hormonal therapy for prostate cancer — Live Science&nbsp;&nbsp;UA.NEWS",
+      "sources": [
+        {
+          "name": "Live Science",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOGZYLXFxM2plUW9EV19xdkdISDYtbGh5TmkzTU05V0p3ZWM4Tmx4M2tlc0kwUnhzVTY2Z2dIOW14dHdJSWJ0bm9SSFk2LThwWDZyLWlCNjlQMTFGMU9CMXhNS1p1bmdRRktXdl9xT2hySm8zSVlocjJlay14Vkt4bmh3eFgtVW1Ga0M5QkNqTkpXTTJFeXNZU2stNUQ4VFh0Q1RMVTJzbUN5dFJBaHBHcmM3dE9kSjA2akdTNWU5Rkg5WnJFOFZJcXFPNzRhc2VuaDZB?oc=5"
+        }
+      ],
+      "feed_source": "google_uk"
+    },
+    {
       "id": "ffd7dece9b80",
       "title": "Brains co-opted by cancer can unleash damage across the body - Nature",
       "published": "2026-12-11T03:38:16+00:00",
@@ -302,7 +315,7 @@
       "id": "097fcbbea0a1",
       "title": "A 60-year old man asked ChatGPT to fix a computer problem, and it caught his mini-stroke instead - Digital Trends",
       "published": "2026-12-10T19:20:31+00:00",
-      "summary": "A 60-year old man asked ChatGPT to fix a computer problem, and it caught his mini-stroke instead&nbsp;&nbsp;Digital TrendsChatGPT spots man is having stroke in chat about tech support&nbsp;&nbsp;BBCChatGPT Alerts 60-Year-Old Man to Neurological Risk&nbsp;&nbsp;Brief IAChatGPT flagged a man's mini-stroke during a PC help chat, doctors say&nbsp;&nbsp;MLQ.aiChatGPT urged a user with jumbled speech to call an ambulance, and doctors found a mini-stroke&nbsp;&nbsp;Crypto Briefing",
+      "summary": "A 60-year old man asked ChatGPT to fix a computer problem, and it caught his mini-stroke instead&nbsp;&nbsp;Digital TrendsChatGPT spots man is having stroke in chat about tech support&nbsp;&nbsp;BBCA world first? ChatGPT spotted signs of a stroke during a routine conversation&nbsp;&nbsp;Israel National NewsChatGPT Alerts 60-Year-Old Man to Neurological Risk&nbsp;&nbsp;Brief IAChatGPT urged a user with jumbled speech to call an ambulance, and doctors found a mini-stroke&nbsp;&nbsp;Crypto Briefing",
       "sources": [
         {
           "name": "Digital Trends",
@@ -320,19 +333,6 @@
         {
           "name": "The Sun",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONWtXM2hiSG4zdlZqMHdSaDZpcEVleUk4a0U1UDlQWDRKeTJCbWRMazRQQWpsaml6OS1uTmp6dV9hSms0QTJkRHlaN3RQdUJreWdCSUxHaldMT194ZF94WTJrVUR0QWZDcDRnYmg1N1UxQjBhWFJmRUdxSTdsZERiVGY0YVU?oc=5"
-        }
-      ],
-      "feed_source": "google_uk"
-    },
-    {
-      "id": "57b645108e17",
-      "title": "Meningitis case confirmed at college as safety measures put in place - South Wales Argus",
-      "published": "2026-12-11T15:52:41+00:00",
-      "summary": "Meningitis case confirmed at college as safety measures put in place&nbsp;&nbsp;South Wales Argus",
-      "sources": [
-        {
-          "name": "South Wales Argus",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMDJVLUNQbl90LU9qUFhlZmV3aUhLTURDTUpfRll3dU9xTVY5ZW1jTUp6MEV4Yk1OUDFvMFJLMkFrSFBJYUVWeVpIYzctb19KTzNYWkV0aWlIYjYwaEJyVjlkR3Y5R3o1cUM3Rng3MmJnQmE2NWQxTE9ZUVNvZmpqRnJBS3pNVkdaa2xrdlZxLTF5TGhlYVAxNEVJNVNFYmZNSlFtZTNB?oc=5"
         }
       ],
       "feed_source": "google_uk"
@@ -359,6 +359,19 @@
         {
           "name": "News-Medical",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaUtKYkpQSlo1VExNMGJGLUwxcDV0dWoya3lhRVZwRk9HMXN3ellNcmNqYzF2UVdwWm9McUJjWGpyUlRPZWJWWWZRVVpwMU9CRGRGZGcxM0gxMEtZeTNPZkU1S0d6eTVwQXk0N28yOW56MTV1bXJ3NTkzaEYwNkFLRXZjRXJTRmt3N0xWUEJjcjFoMGVVWDVfWE4tOFk5V1ZPNTRzRkh4QVlQZTAyb3IwemJ4ZTlZRDRIWXhmczRpSmt2emN5?oc=5"
+        }
+      ],
+      "feed_source": "google_uk"
+    },
+    {
+      "id": "57b645108e17",
+      "title": "Meningitis case confirmed at college as safety measures put in place - South Wales Argus",
+      "published": "2026-12-11T15:52:41+00:00",
+      "summary": "Meningitis case confirmed at college as safety measures put in place&nbsp;&nbsp;South Wales Argus",
+      "sources": [
+        {
+          "name": "South Wales Argus",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMDJVLUNQbl90LU9qUFhlZmV3aUhLTURDTUpfRll3dU9xTVY5ZW1jTUp6MEV4Yk1OUDFvMFJLMkFrSFBJYUVWeVpIYzctb19KTzNYWkV0aWlIYjYwaEJyVjlkR3Y5R3o1cUM3Rng3MmJnQmE2NWQxTE9ZUVNvZmpqRnJBS3pNVkdaa2xrdlZxLTF5TGhlYVAxNEVJNVNFYmZNSlFtZTNB?oc=5"
         }
       ],
       "feed_source": "google_uk"
@@ -442,19 +455,6 @@
       "feed_source": "google_uk"
     },
     {
-      "id": "24bba430aebf",
-      "title": "Ehlers-Danlos syndromes: What you need to know about classification changes amid patient backlash and U turn - The BMJ",
-      "published": "2026-12-09T14:37:58+00:00",
-      "summary": "Ehlers-Danlos syndromes: What you need to know about classification changes amid patient backlash and U turn&nbsp;&nbsp;The BMJProposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients&nbsp;&nbsp;STATHypermobility Physician Dr. Linda Bluestein Supports Unifying hEDS and HSD, Opposes Placing Patients Under the HSD Label&nbsp;&nbsp;Democrat and ChronicleSign the Petition&nbsp;&nbsp;Change.orgResearch updates, December 8&nbsp;&nbsp;The Sick Times",
-      "sources": [
-        {
-          "name": "The BMJ",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Bb29DWGJPVDNWQkExcXpyZjQzOGloZXhNQjFIRTBPX1FjRUR0ME5RdXNEaHdMMXlSUXpWblB0SWhPck92eHNyRTF5c3pIZ1NKZXc5NThRZUVTNkk?oc=5"
-        }
-      ],
-      "feed_source": "google_uk"
-    },
-    {
       "id": "f60c3a834810",
       "title": "Atorvastatin users warned of 'severe problem' side effect some may have - Glasgow Live",
       "published": "2026-12-10T11:22:00+00:00",
@@ -481,19 +481,6 @@
       "feed_source": "google_uk"
     },
     {
-      "id": "b6182b51cb86",
-      "title": "Are you normal tired, or unhealthy tired? Here's when to worry - Metro.co.uk",
-      "published": "2026-12-09T06:00:00+00:00",
-      "summary": "Are you normal tired, or unhealthy tired? Here's when to worry&nbsp;&nbsp;Metro.co.ukEveryone’s Tired Right Now. How To Know if You Need a Nap or a Doctor&nbsp;&nbsp;TODAY.comFeeling more tired this winter? Could be more than the season&nbsp;&nbsp;WSPA 7News",
-      "sources": [
-        {
-          "name": "Metro.co.uk",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcUdySHR2YkNMbkUwbk93TDVxbV9PdUg0Y0tBQ3lrbjVDMnlvQ2JGNU9HZkhDOEtfbWttblFvS3hQcWkybGRmeDFUV1FRTElyUVQ4X3FmdjZUd3liWHpURi1WbVNwdktXaXJzQmx6ZElwa0lHUW5IRGY0T3lmSzM2eA?oc=5"
-        }
-      ],
-      "feed_source": "google_uk"
-    },
-    {
       "id": "f596f375ff0a",
       "title": "Father calls for ban after son’s apricot-cyanide poisoning death - The Independent",
       "published": "2026-12-09T13:15:00+00:00",
@@ -502,6 +489,19 @@
         {
           "name": "The Independent",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORkhBTkZ3ZXVhcXByWlFuUUJ4LTQyWVZHTi1RSUZjdXJnT2d1YjYtempqM3BQR191d3VmV1UxTDVQUnpJWUhJVWJsZUFSNGVSVER3YncybGllVlRUWjQ5VHBwR2tzeUtJNHJuUDB0SGhjSE1IejlfX2c0ZmJ0V2RzZmNrWGdVOFc1WnZTTGJnd2lWb1dRbzAyR3QzUjBGb052elh2cmYyaWROa00?oc=5"
+        }
+      ],
+      "feed_source": "google_uk"
+    },
+    {
+      "id": "b6182b51cb86",
+      "title": "Are you normal tired, or unhealthy tired? Here's when to worry - Metro.co.uk",
+      "published": "2026-12-09T06:00:00+00:00",
+      "summary": "Are you normal tired, or unhealthy tired? Here's when to worry&nbsp;&nbsp;Metro.co.ukEveryone’s Tired Right Now. How To Know if You Need a Nap or a Doctor&nbsp;&nbsp;TODAY.comFeeling more tired this winter? Could be more than the season&nbsp;&nbsp;WSPA 7News",
+      "sources": [
+        {
+          "name": "Metro.co.uk",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcUdySHR2YkNMbkUwbk93TDVxbV9PdUg0Y0tBQ3lrbjVDMnlvQ2JGNU9HZkhDOEtfbWttblFvS3hQcWkybGRmeDFUV1FRTElyUVQ4X3FmdjZUd3liWHpURi1WbVNwdktXaXJzQmx6ZElwa0lHUW5IRGY0T3lmSzM2eA?oc=5"
         }
       ],
       "feed_source": "google_uk"
@@ -533,14 +533,14 @@
       "feed_source": "google_uk"
     },
     {
-      "id": "1d2f73342cc8",
-      "title": "Horrific burns & 'deadly' radiation levels… Inside UK’s 'illegal' tan shops - The Sun",
-      "published": "2026-12-10T12:15:00+00:00",
-      "summary": "Horrific burns & 'deadly' radiation levels… Inside UK’s 'illegal' tan shops&nbsp;&nbsp;The Sun",
+      "id": "50bb0b5f97e7",
+      "title": "Doctor says 'I eat 1 food every day which lowers cholesterol and fight inflammation' - The Mirror",
+      "published": "2026-12-10T13:00:00+00:00",
+      "summary": "Doctor says 'I eat 1 food every day which lowers cholesterol and fight inflammation'&nbsp;&nbsp;The Mirror",
       "sources": [
         {
-          "name": "The Sun",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1OEpaOUdNZk9yVkxVWm5WX21wcjcwVkJZU05wSThuZTRXeDNEZjE3ZlpJazUzYzRXWHlPS2owRGprd2xxMzhVQ1dBU0FCeXUzcFBreGNxZU5kY2phTXhIWjdpYm14Rm9kcEZBdUlSeWZrZGthdGFDY3RHOA?oc=5"
+          "name": "The Mirror",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UR09WQ19TY1B3TnFTVE5raUM4NTR2SnJEMDNuTlU4SzJnN2JuWndlbHh5YXpyTDlxNWJBalRMN3hIN0dwRWtTOXBDSTFycU5UQUJaLVFBQk5Cb1dPeG9WanNBdUw4Yng4SjFNY1BOb0loSmfSAXhBVV95cUxOcHFRUVM1SW9TUTdlM3h4S3pqRW9ydUUwZDBVdGhqUktyMVpudUR2d09Ubk1keUZUNmZPMUQ0d3dLZEJZa0xWa2VlTzh6T0JWR1NGckdpWDhjc1BldzRKRUZUVjc2dF9iMFctRmVmekxvYVJnemdXWDE?oc=5"
         }
       ],
       "feed_source": "google_uk"
@@ -554,19 +554,6 @@
         {
           "name": "BBC",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lZ2t5a2xzSGhnbFREeE5ybnhBN3dXTGtMTUtxRXNNY0lLTDhzUTJMczJXc1hTVUYyb3RjOHZ4OXY0eVdZVGN6aERIMC1qOHI2OWFmRHd4dFZYTDQ?oc=5"
-        }
-      ],
-      "feed_source": "google_uk"
-    },
-    {
-      "id": "50bb0b5f97e7",
-      "title": "Doctor says 'I eat 1 food every day which lowers cholesterol and fight inflammation' - The Mirror",
-      "published": "2026-12-10T13:00:00+00:00",
-      "summary": "Doctor says 'I eat 1 food every day which lowers cholesterol and fight inflammation'&nbsp;&nbsp;The Mirror",
-      "sources": [
-        {
-          "name": "The Mirror",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UR09WQ19TY1B3TnFTVE5raUM4NTR2SnJEMDNuTlU4SzJnN2JuWndlbHh5YXpyTDlxNWJBalRMN3hIN0dwRWtTOXBDSTFycU5UQUJaLVFBQk5Cb1dPeG9WanNBdUw4Yng4SjFNY1BOb0loSmfSAXhBVV95cUxOcHFRUVM1SW9TUTdlM3h4S3pqRW9ydUUwZDBVdGhqUktyMVpudUR2d09Ubk1keUZUNmZPMUQ0d3dLZEJZa0xWa2VlTzh6T0JWR1NGckdpWDhjc1BldzRKRUZUVjc2dF9iMFctRmVmekxvYVJnemdXWDE?oc=5"
         }
       ],
       "feed_source": "google_uk"
@@ -598,19 +585,6 @@
       "feed_source": "google_uk"
     },
     {
-      "id": "31c496d8be9a",
-      "title": "Boy, 17, left unable to walk with rare tropical 'ELEPHANT leg' after being bitten by a single mosquito - The Sun",
-      "published": "2026-12-09T13:50:00+00:00",
-      "summary": "Boy, 17, left unable to walk with rare tropical 'ELEPHANT leg' after being bitten by a single mosquito&nbsp;&nbsp;The SunSee more headlines and perspectives on Google News",
-      "sources": [
-        {
-          "name": "The Sun",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWDlVWUxlN3J4dFg0N3l3MVN6NG9aSm5jbXhoZVJlZ3U3RVdidTE5Wmptc0Z4amZGdWFQZDRCYnFKNk9yZ1FlNU1XU3hmV0x3VWV1YWRDVE15ZjluSWZyZzdFZHpsTlQtanJTZGFhc09ScDVGZGpSQjBmT2hCNWVEcUVEWTRHNUtpMENpVw?oc=5"
-        }
-      ],
-      "feed_source": "google_uk"
-    },
-    {
       "id": "e0a52748f989",
       "title": "How having an affair could harm your health - The Telegraph",
       "published": "2026-12-07T05:00:00+00:00",
@@ -624,19 +598,6 @@
       "feed_source": "google_uk"
     },
     {
-      "id": "e5dfbbb765b1",
-      "title": "Interfacing With Neurons Using An Artificial Post-Synaptic Neuron - Hackaday",
-      "published": "2026-12-11T03:00:00+00:00",
-      "summary": "Interfacing With Neurons Using An Artificial Post-Synaptic Neuron&nbsp;&nbsp;HackadayFiber-based artificial synapse senses dopamine and stores neural signals&nbsp;&nbsp;News-Medical",
-      "sources": [
-        {
-          "name": "Hackaday",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN0UyQmZfb1ktT1RINnE5b1NwS0ZXTGZ2aFBqYllleXdfbFlXN0lHbDZuNGd6cmZ5VzlWejFJSmRPUDRFZmtRRTZKSkRvSHJDTXFkU2JnTnd6NjVLUzM4LVFlUnZKalkybFlqUDZQX3JkRjhBNHEybDN5b2s0b2NCajlhZXBiM1BQTmNnS3h2dUI4anVhZ1U3SHotR2lqLTg?oc=5"
-        }
-      ],
-      "feed_source": "google_uk"
-    },
-    {
       "id": "fb35045ad764",
       "title": "Heart surgeon says this popular drink is 'liquid death' - it's not alcohol - Daily Express",
       "published": "2026-12-07T11:29:00+00:00",
@@ -645,6 +606,19 @@
         {
           "name": "Daily Express",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVk5BamdxQmNKRW9XdHprZW52Q3QzRUtjeUFfeUx5VWdnN08xeGptSDdfNkxLcmhYZHdySFhKVEI5ZFRrd0ZiWlhIYzlGTGUxSTd4akVrMG44a1BUMnlnMEFPWVdKRzNvbkNtLWpqbTAxdGdQQ1hSR01GMGVTVUlBRGl1QVZZRDdKc3k00gGQAUFVX3lxTE5RYWVheHlsTGw1Q0dOVlhJUXp2LWJxRjdGeGR4bmZXM1dyUjRDZ3Y1cVBkd0MxVFBPa1BwVV9PUmtadUx0elRPWTVqdTZuTnA5NGRpZG5SUDA0MUNMOUxrSDdYcldFWldlX0FqVHYxU2JYLXltbXB2cndmWDdyaWM1Z0RXMkxoWlo0U3JZY2NQTQ?oc=5"
+        }
+      ],
+      "feed_source": "google_uk"
+    },
+    {
+      "id": "e5dfbbb765b1",
+      "title": "Interfacing With Neurons Using An Artificial Post-Synaptic Neuron - Hackaday",
+      "published": "2026-12-11T03:00:00+00:00",
+      "summary": "Interfacing With Neurons Using An Artificial Post-Synaptic Neuron&nbsp;&nbsp;HackadayFiber-based artificial synapse senses dopamine and stores neural signals&nbsp;&nbsp;News-Medical",
+      "sources": [
+        {
+          "name": "Hackaday",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN0UyQmZfb1ktT1RINnE5b1NwS0ZXTGZ2aFBqYllleXdfbFlXN0lHbDZuNGd6cmZ5VzlWejFJSmRPUDRFZmtRRTZKSkRvSHJDTXFkU2JnTnd6NjVLUzM4LVFlUnZKalkybFlqUDZQX3JkRjhBNHEybDN5b2s0b2NCajlhZXBiM1BQTmNnS3h2dUI4anVhZ1U3SHotR2lqLTg?oc=5"
         }
       ],
       "feed_source": "google_uk"
@@ -689,14 +663,14 @@
       "feed_source": "google_uk"
     },
     {
-      "id": "6ae371f7b07e",
-      "title": "Mick Jagger eats 3 superfoods to bust cholesterol, diabetes and inflammation - OK! Magazine",
-      "published": "2026-12-05T09:44:00+00:00",
-      "summary": "Mick Jagger eats 3 superfoods to bust cholesterol, diabetes and inflammation&nbsp;&nbsp;OK! Magazine",
+      "id": "9606903ce6e8",
+      "title": "Why cheese is so good for your heart - The Telegraph",
+      "published": "2026-12-10T05:00:00+00:00",
+      "summary": "Why cheese is so good for your heart&nbsp;&nbsp;The Telegraph",
       "sources": [
         {
-          "name": "OK! Magazine",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ORDd5UUg4TzBRd3BRSFRMaHJvRzZYWVQ1RnVETUZ4eE5ZemhGWkFQQ1RXX24yNUlJODFHd1gyT04tM0pLV0tCY3Q0RXJGR1Z1YmQ5Q0VVM3gzR1U4UDM3VnZRYzYyUXR4VGN0VlFxdTFmNkxsU3dSQ2Zjb0VRQlHSAYQBQVVfeXFMTnV5dUNFV25reWdlTk4yQlRTeklRZHhUN3ZLMDZ1Q051bUlWdjk2TjFTZ2Z4MlVxMy1vXzNsNDV4YURmODJULXdDSkNEOHNWX1MzNkI2TEpiSTVTbmdabmFJRVV1eEFaY1BpVkcyMVpXOVEwVFZXRnI5WDVEZFQ0VHFwQ1h4?oc=5"
+          "name": "The Telegraph",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU19CYWlGZWdYQ3VFN2haS0ZlZzE5aHQ4bGlhOWJubmd4S1dXUlAtYm40VFN2WGlReXhVbVBKeHhHaGJrbG81eWpRQkY3TElrc2tWbHl4TlllN0sxODJiUkhWRS1XU0dtd01RdGVGVl9zRUc5ZFFzQ0VnMmlETDR3THZhbU84MUw4WEE3TmNPUDlITTFZVjA4bw?oc=5"
         }
       ],
       "feed_source": "google_uk"
@@ -710,6 +684,19 @@
         {
           "name": "Daily Express",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRDFYTzhqV1BuSG4xeUxRanpVanlfT09LWE9pVnhIMm9FR2M5R0JBRk0yLWdVMjFhZEYyWkQ4QUZoTy1jS2lIbi1xQ3NndTZBVVhXS0kwcXRiNUZDZS1OVk1TOEIxaGJBZGx5Qm9NeHBjWmhUS0FoUGZPcU44UThjQzRaZ3ppR29PTWRfYUtTY2pXVjhEQ2fSAZsBQVVfeXFMTXRUS1dsSUxLZlQ4RGdoX1Zvc1djakxWWll2QzVlZDVPRkg5UWNRZHFJYVY1b3NHNG9YaVd4bjRLSkNBVmpwODZJMGtmMXpaeTRETW9ka3BuYWR0djhEdDBtU0lnd1ZyaVJPcWlQTkJSeFRJczF3aUlTNDlvTS0ycVJyQWtGUGJqbkZVTWFQZTlKNk54NHJlSUtzcG8?oc=5"
+        }
+      ],
+      "feed_source": "google_uk"
+    },
+    {
+      "id": "bc26d29a8364",
+      "title": "Midlife sleep drug could almost double risk of heart failure - The Telegraph",
+      "published": "2026-12-12T09:00:00+00:00",
+      "summary": "Midlife sleep drug could almost double risk of heart failure&nbsp;&nbsp;The TelegraphStudy flags concerns over this common bed time drug&nbsp;&nbsp;Deccan HeraldPopular sleep supplement linked to a 90% higher risk of heart failure&nbsp;&nbsp;Science DailyThe truth about melatonin from a sleep medicine expert&nbsp;&nbsp;New AtlasA popular remedy for insomnia linked to an increased risk of heart failure and death&nbsp;&nbsp;Українські Національні Новини (УНН)",
+      "sources": [
+        {
+          "name": "The Telegraph",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmxBWnNpYzNMeTE2ODVaMTBTV3hLV0pGazBzWXlNcWVOeVE3enBLWDJfNl9qYjF4VzloNUFrLTMzV0w1ZDZLakpMb0NQbGkyLTZZemR2TzdSMU42YmNLZ213eW9hZUlXSDhUOE1jWlc4RWQ1R2pWcmwzQTFMN0NoR2I0QnV0cUpqeXhSY0N2VWVlalRubW55b0lScG0?oc=5"
         }
       ],
       "feed_source": "google_uk"
@@ -793,6 +780,19 @@
       "feed_source": "google_uk"
     },
     {
+      "id": "60abcdacf07e",
+      "title": "Scientists discover a way to rebuild aging bones and slow bone loss - Science Daily",
+      "published": "2026-12-12T02:07:16+00:00",
+      "summary": "Scientists discover a way to rebuild aging bones and slow bone loss&nbsp;&nbsp;Science DailyProtein kinase G activation prevents osteoblast senescence and age-dependent osteoporosis&nbsp;&nbsp;NatureCompound Helps Restore Bone Health In Older Mice&nbsp;&nbsp;UC San Diego Today",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43cHpSZ05IamYyTTZxQldkMTdqYjdRSGlGZ0psVVhLTzVIQ3R3a0ZzRWNSaDVJX2pmRk1UQ3dQd1d2MG04enhzTkRHdDdwcVptQnpPUGk3TTZwNmI1S25vdVVod241RjZBOFZTemluUQ?oc=5"
+        }
+      ],
+      "feed_source": "google_uk"
+    },
+    {
       "id": "5adcf0c57b18",
       "title": "Endometriosis or erectile dysfunction could be heart disease warning signs - The Times",
       "published": "2026-12-10T19:35:00+00:00",
@@ -801,6 +801,19 @@
         {
           "name": "The Times",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSUtERDNGNllaR09qRXlNZzZGMXJobXZ3aFpyUG5rLWotTnE4ZUtaczVDcnFTWE5vMUFXUTNZdkliSlVtOE40MTE2d1BpT2NjRVM1clU0eExqNGVQRFVuZEZsaF9nVFg3TzNuTmRmWDF5SFVIZ2dKWTNOeTl4TlNrM25yQVc3SzJJZHB5a1ozelpiSmZRajV1OS1HMTRXbVhsZXNvbWRGcksxX2RsQWt0V3hKT011ckFUV1E?oc=5"
+        }
+      ],
+      "feed_source": "google_uk"
+    },
+    {
+      "id": "8bcfebb7d392",
+      "title": "What breast cancer in the family means for men and prostate cancer screening - CNN",
+      "published": "2026-12-11T09:00:21+00:00",
+      "summary": "What breast cancer in the family means for men and prostate cancer screening&nbsp;&nbsp;CNN",
+      "sources": [
+        {
+          "name": "CNN",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWXVhOGhCSDlFYzlIdUdBamN0a0toLTRDX3dsRWlMaWdtUUhtYURxZnN3OUV1b05BREpoajRVcDdWaWdWNEUtcUwwbkQ1Nk43STg3OXRPX0hkdEZBdlNadXZobjJqeFB2TzkxS2xxVHNEMjlrZFlVS00wdUY5eHJMVlNSV25Hd0NfeTRBUnZ4MTZIdw?oc=5"
         }
       ],
       "feed_source": "google_uk"
@@ -832,40 +845,14 @@
       "feed_source": "google_uk"
     },
     {
-      "id": "68ba76cb6137",
-      "title": "What breast cancer in the family means for men and prostate cancer screening - CNN",
-      "published": "2026-12-11T09:00:21+00:00",
-      "summary": "What breast cancer in the family means for men and prostate cancer screening&nbsp;&nbsp;CNNSee more headlines and perspectives on Google News",
-      "sources": [
-        {
-          "name": "CNN",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZkxRRWVRWDhjOTRvc3FRMjZtNjA0SHZBR2sxRFRTS3JDcjEyYWQ2RGl3QTBQb3k5WTBOd0txQTZMVXFNRVRueGJFUlRFaGJBVUhQNmw1WnBRN0xld21QTlM1VUM3WlUzNF9kY3dGdUFIQkdCSEdqLUxvOFFNMlMtcVpxMFdtRzY4MGM4cw?oc=5"
-        }
-      ],
-      "feed_source": "google_uk"
-    },
-    {
-      "id": "c80a4f34d175",
-      "title": "Chronic Urine Retention Rare in Adults With Long-Standing Type 1 Diabetes - Medscape",
+      "id": "5e00a45d7ebf",
+      "title": "Chronic Urine Retention Rare in Long-Standing T1D - Medscape",
       "published": "2026-12-10T11:28:28+00:00",
-      "summary": "Chronic Urine Retention Rare in Adults With Long-Standing Type 1 Diabetes&nbsp;&nbsp;Medscape",
+      "summary": "Chronic Urine Retention Rare in Long-Standing T1D&nbsp;&nbsp;Medscape",
       "sources": [
         {
           "name": "Medscape",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN3VxTzZISnNEU1RYUmxiTFJJaWZFSUt1SDRoSHhNRy11R2RzeW16WGVzdFZGQUU3NERYOFBjeV8zb29qbFBpUTI5TGM3aVpCYXItNFZEV1I4Rl9iWHg4amdDZTVmUjdKRXN5eHp0c0pPOTJHQk1OUmxqVDZ4cW1IQXBIN3VLS0dJdE9yN3YzaVlIT3hGaXlESTdwa2ExR0Z3eDBqWFRxb21Sdw?oc=5"
-        }
-      ],
-      "feed_source": "google_uk"
-    },
-    {
-      "id": "e9ce26c8d072",
-      "title": "Endoscopic Resection Rises, but Esophagectomy Holds Steady - Medscape",
-      "published": "2026-12-10T09:52:20+00:00",
-      "summary": "Endoscopic Resection Rises, but Esophagectomy Holds Steady&nbsp;&nbsp;Medscape",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeHVfWFJEV0EtWlV2ZHJPRzlyUkprdnlQemlpZ0JfUlJMaWFjcWptZjY5TEtnY0pmSHhjOHM0WEs0Q2RsSTdTLVF1Y3NtTmpXYkJCVkpOUzVNSTNzWk5ub0xGejhnb0lSQk1IOHExRTNwVFE2ZWVtX2hjTG1jR09IVGRuaXFheWFUZ3N1LXRHek5TYjhFcEtPanVBRXZYdm1sQmJuR3l3?oc=5"
         }
       ],
       "feed_source": "google_uk"
@@ -884,14 +871,14 @@
       "feed_source": "google_uk"
     },
     {
-      "id": "a94172056525",
-      "title": "'Mystery virus' sweeping the UK revealed as doctors warn 'no magic cure' - Daily Express",
-      "published": "2026-12-10T08:01:00+00:00",
-      "summary": "'Mystery virus' sweeping the UK revealed as doctors warn 'no magic cure'&nbsp;&nbsp;Daily ExpressI have this season’s ‘super flu’ – I’ve never felt this ill. What is it really?&nbsp;&nbsp;The IndependentWhat’s the “Mystery Illness” Going Around Right Now? Infectious Disease Experts Explain&nbsp;&nbsp;The HealthyYes, everyone is sick. But the ‘mystery virus’ isn’t as scary as you think&nbsp;&nbsp;CNNMystery illness 2026? What's causing symptoms despite negative COVID, flu tests&nbsp;&nbsp;FOX 26 ",
+      "id": "24bba430aebf",
+      "title": "Ehlers-Danlos syndromes: What you need to know about classification changes amid patient backlash and U turn - The BMJ",
+      "published": "2026-12-09T14:37:58+00:00",
+      "summary": "Ehlers-Danlos syndromes: What you need to know about classification changes amid patient backlash and U turn&nbsp;&nbsp;The BMJ",
       "sources": [
         {
-          "name": "Daily Express",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSkdqMzVsZGZ1ZXRaZl9PdlctN29MTU42cW1Lb1VZcXNoRkFyOGlCU09vaFEzYlNfN0UtZU5kMm9vSGxtbS1mV1pmZDlneGVUanZJdmFScHZMaEFFcjZJeHJmdVhNVC1KWkJaTThRVDhtNGR2dEtxbFZvVHEwYXJFQndB0gGHAUFVX3lxTE1NN1FWSUVZM25majAxUjIxazgyREtuUUJDdVJabDhvenN0enNuaFJEcWowSnJvMGZsM2FtOW9uTGxGNDV4Nk5MTnBYY0gwVFkyVHFxMTE1X25wUFRSeXZOSGZsOXZodlZXYTdhWTUzeVdhSTdPT3hmNTZsWGJNLUZNRl9GRm1qVQ?oc=5"
+          "name": "The BMJ",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Bb29DWGJPVDNWQkExcXpyZjQzOGloZXhNQjFIRTBPX1FjRUR0ME5RdXNEaHdMMXlSUXpWblB0SWhPck92eHNyRTF5c3pIZ1NKZXc5NThRZUVTNkk?oc=5"
         }
       ],
       "feed_source": "google_uk"
@@ -923,14 +910,27 @@
       "feed_source": "google_uk"
     },
     {
-      "id": "f46c3b4cdae6",
-      "title": "Gesunde Nieren bis ins hohe Alter - Frankfurt-Live.com",
-      "published": "2026-12-11T08:21:06+00:00",
-      "summary": "Gesunde Nieren bis ins hohe Alter&nbsp;&nbsp;Frankfurt-Live.comNierenfunktion im Alter: VDBD rät zu jährlicher Kontrolle von eGFR und UACR&nbsp;&nbsp;Monitor VersorgungsforschungStille Schwerstarbeiter&nbsp;&nbsp;| inpactmedia.comNiere, Kreislauf und Herz: Ein unterschätztes Zusammenspiel&nbsp;&nbsp;mgo medizinNierengesundheit: VDBD nennt sechs Tipps für das höhere Alter&nbsp;&nbsp;food-monitor",
+      "id": "0c062e3dcdd4",
+      "title": "‘Natural’ food dye use may dramatically raise blood pressure and contribute to heart disease - CNN",
+      "published": "2026-12-09T09:00:15+00:00",
+      "summary": "‘Natural’ food dye use may dramatically raise blood pressure and contribute to heart disease&nbsp;&nbsp;CNNSee more headlines and perspectives on Google News",
       "sources": [
         {
-          "name": "Frankfurt-Live.com",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5ZFh3WElnY3A1WVNVSXFzZ3BJUnJhNkJpTDAxdzBIbGRwOXZSY3Q1aFluQlh2d0pEV3JrdUhBRWZHQVBQS1diM05fbzZtdUJsQUxoblA2ODlXalRPdU1lMmNQaGR6aW00bjhGSGJtSkVnUQ?oc=5"
+          "name": "CNN",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaWFCeWJ3bzJsZVFWVFRTb29nc0JmU1djNEZaWm85bE5vVmxHd1d3dTk2aktXSkpNbzY0M1JyeUdtTnVuNU1WVFdCWjlkYlZFd05mSzc0Qlk4TjBzcXd2Vnd4bklwbUdfQkkzRXNWenlXUWZFZnZtTUs4Y0JvZ0hHS19QdkVkaFdzbnlr?oc=5"
+        }
+      ],
+      "feed_source": "google_uk"
+    },
+    {
+      "id": "38aa345815c9",
+      "title": "Gefahr im Supermarktregal: Warum hochdosiertes Vitamin D krank machen kann - DerWesten",
+      "published": "2026-12-12T00:59:08+00:00",
+      "summary": "Gefahr im Supermarktregal: Warum hochdosiertes Vitamin D krank machen kann&nbsp;&nbsp;DerWestenVitamin-D-Mangel: Wann Tabletten sinnvoll oder gefährlich sind&nbsp;&nbsp;SWRVitamin-D-Tabletten: Klare Testsieger bei Öko-Test – Diese zwei sind „sehr gut“&nbsp;&nbsp;Hamburger AbendblattVitamin D im Winter: Warum ein Test jetzt oft wenig aussagt – und wann Tabletten sinnvoll sind&nbsp;&nbsp;Berliner ZeitungStändig Muskelschmerzen: Dahinter könnte ein Mangel an diesem Vitamin stecken&nbsp;&nbsp;CHIP",
+      "sources": [
+        {
+          "name": "DerWesten",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd1V3T0xpYkFJTTRuVGZVaHBIc1FCdk0tVU15X0RmOVNpT1VuRmI2NTZVUDUwWmg0UlYzNW9RRkJYYVBBOGpYNXBHcHNiMEJURmhmOExTQ2VuMEpUcmJaSDMwa05TNWtJSU51R1J3Sk9NdEdIUFl2aktNUVRTd290YnVvNDR5bVdzS0VMOXdObW1iU3V6Zmk4?oc=5"
         }
       ],
       "feed_source": "google_de"
@@ -949,27 +949,40 @@
       "feed_source": "google_de"
     },
     {
-      "id": "4c3d9f5e8657",
-      "title": "Rückgang schwerer RSV-Erkrankungen bei Säuglingen - regionalHeute.de",
-      "published": "2026-12-12T03:46:02+00:00",
-      "summary": "Rückgang schwerer RSV-Erkrankungen bei Säuglingen&nbsp;&nbsp;regionalHeute.deSchlechte Kommunikation und Kosten behindern RSV-Prävention&nbsp;&nbsp;Medical TribuneBeachten Sie das Risiko eines Atemnotsyndroms aufgrund von RSV bei Kindern unter 3 Monaten.&nbsp;&nbsp;Vietnam.vnRSV-Fälle bei Säuglingen stark gesunken&nbsp;&nbsp;HasepostRSV bei Säuglingen: 61 Prozent weniger Klinikfälle&nbsp;&nbsp;ad-hoc-news.de",
+      "id": "c5c1633fc720",
+      "title": "Rückgang schwerer RSV-Erkrankungen bei Säuglingen - Berlin Story Bunker",
+      "published": "2026-12-12T06:08:51+00:00",
+      "summary": "Rückgang schwerer RSV-Erkrankungen bei Säuglingen&nbsp;&nbsp;Berlin Story BunkerWeitere Schlagzeilen und Meinungen in Google News",
       "sources": [
         {
-          "name": "regionalHeute.de",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRk1RRmNHUmVFYVhENjBnbmdZYndueWVsOGU4WDVZaWdGUlVtQ29UaWs3QW9xRlNmS0JBWktlZkREQXlnejJyVl9OdnhfU1M5V3F2cGhvV3JxQ1JrSkViUXdTbHZJVm5TdmNFUDRTdlp1aER2Q20zTXRPSlpXMUxNWHhZMUJ5LVRGU1NpTk81RDRDdw?oc=5"
+          "name": "Berlin Story Bunker",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUDZTTUZmaFdEdGtQNmw0UWNwRXdxQUN4aXU1VEdMc0lPMmk3RlU2OGREMG13cWJlMXpJaDRGNEhGQU5CLUh0MU9BN0FsMzZfUUthRVc4bmNrSWViUXNZdFJFUXRqNkg3d1VIWkx4bWhVZVNzY1l3SnJiN09JN3ZaVVZMWXctYUxQbEJzMw?oc=5"
         }
       ],
       "feed_source": "google_de"
     },
     {
-      "id": "415bfcc1daab",
-      "title": "Vitamin-D-Tabletten: Klare Testsieger bei Öko-Test – Diese zwei sind „sehr gut“ - Hamburger Abendblatt",
-      "published": "2026-12-11T11:31:00+00:00",
-      "summary": "Vitamin-D-Tabletten: Klare Testsieger bei Öko-Test – Diese zwei sind „sehr gut“&nbsp;&nbsp;Hamburger AbendblattVitamin-D-Mangel: Wann Tabletten sinnvoll oder gefährlich sind&nbsp;&nbsp;SWRVitamin D im Winter: Warum ein Test jetzt oft wenig aussagt – und wann Tabletten sinnvoll sind&nbsp;&nbsp;Berliner ZeitungStändig Muskelschmerzen: Dahinter könnte ein Mangel an diesem Vitamin stecken&nbsp;&nbsp;CHIPVitamin D: Studie zeigt stärkere Zusammenhänge bei niedrigen Sommerwerten&nbsp;&nbsp;food-monitor",
+      "id": "95c69e21bd53",
+      "title": "Enzephalitis: Infektion oder Autoimmunkrankheit? - Medical Tribune",
+      "published": "2026-12-12T09:22:30+00:00",
+      "summary": "Enzephalitis: Infektion oder Autoimmunkrankheit?&nbsp;&nbsp;Medical Tribune",
       "sources": [
         {
-          "name": "Hamburger Abendblatt",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYVUtVG5Db2R3Q25nTk16LXdENXBHSEFGVjdjRER4c2xWUHVwbHpsRUJpdTN5azFJSXh3R3Bqa3VIU0tLUU1GbkRNeW1HcHRKcDVhR3hDUVpBeW1lZ0JaSk5kOWZGUENIbFVzZlVOMUZleS1wWURrWUtDNUJMLVVzVXQ1QjhadHNJTUF1TDRzRkRfX1hoSlpvNURfcksxaC1mWVV2U01NVGJNWTNDY29nUVgtOG5VdXdSV2cyTVJ3?oc=5"
+          "name": "Medical Tribune",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNXBBbWFrN0tYVzBCb0RhbDl4Y0xrQXJDWklpMmFkSkJwUlZiVzN1YVd1aVhtajNvVk9NQXJGdE9rWTRLMUhpNlMtV2laVzNuQWdhUVYyOWdGTE8zOGpPZjQ1aHIwWlpCYnN4OUppTUlsNTM3TDhuWjNMSDZFWlZQdWtVQkdmLW8?oc=5"
+        }
+      ],
+      "feed_source": "google_de"
+    },
+    {
+      "id": "951bab262479",
+      "title": "BioNTech: Das wäre ein Gamechanger - Aktienanalyse - AktienCheck.de",
+      "published": "2026-12-06T07:39:01+00:00",
+      "summary": "BioNTech: Das wäre ein Gamechanger - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSEJ0ZnFJbUlaVUJTTVNoVzZPa2xxYmZQWnRmTW5hV0I1N3dvRWx2MWNxM3R2RWhlNVNad1hncnV1eWJ1SHJLRHdma3h3ZnpVQ1F2Vm1EUjI1SFV2TTRmQXBUZ2RrQkJtWnVIZkZQbmNIZUtjcGVsVnV5OXM2SUloQmFjOUVzalI3Y0Rsa0wwUFZ3NzA?oc=5"
         }
       ],
       "feed_source": "google_de"
@@ -988,14 +1001,14 @@
       "feed_source": "google_de"
     },
     {
-      "id": "951bab262479",
-      "title": "BioNTech: Das wäre ein Gamechanger - Aktienanalyse - AktienCheck.de",
-      "published": "2026-12-06T07:39:01+00:00",
-      "summary": "BioNTech: Das wäre ein Gamechanger - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
+      "id": "f46c3b4cdae6",
+      "title": "Gesunde Nieren bis ins hohe Alter - Frankfurt-Live.com",
+      "published": "2026-12-11T08:21:06+00:00",
+      "summary": "Gesunde Nieren bis ins hohe Alter&nbsp;&nbsp;Frankfurt-Live.comNierenfunktion im Alter: VDBD rät zu jährlicher Kontrolle von eGFR und UACR&nbsp;&nbsp;Monitor VersorgungsforschungStille Schwerstarbeiter&nbsp;&nbsp;| inpactmedia.comNiere, Kreislauf und Herz: Ein unterschätztes Zusammenspiel&nbsp;&nbsp;mgo medizinNierengesundheit: VDBD nennt sechs Tipps für das höhere Alter&nbsp;&nbsp;food-monitor",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSEJ0ZnFJbUlaVUJTTVNoVzZPa2xxYmZQWnRmTW5hV0I1N3dvRWx2MWNxM3R2RWhlNVNad1hncnV1eWJ1SHJLRHdma3h3ZnpVQ1F2Vm1EUjI1SFV2TTRmQXBUZ2RrQkJtWnVIZkZQbmNIZUtjcGVsVnV5OXM2SUloQmFjOUVzalI3Y0Rsa0wwUFZ3NzA?oc=5"
+          "name": "Frankfurt-Live.com",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5ZFh3WElnY3A1WVNVSXFzZ3BJUnJhNkJpTDAxdzBIbGRwOXZSY3Q1aFluQlh2d0pEV3JrdUhBRWZHQVBQS1diM05fbzZtdUJsQUxoblA2ODlXalRPdU1lMmNQaGR6aW00bjhGSGJtSkVnUQ?oc=5"
         }
       ],
       "feed_source": "google_de"
@@ -1183,19 +1196,6 @@
       "feed_source": "google_de"
     },
     {
-      "id": "9ac574167014",
-      "title": "Wann Kälte gesund sein kann: Bitte mehr von diesem Fett! - taz.de",
-      "published": "2026-12-11T19:01:59+00:00",
-      "summary": "Wann Kälte gesund sein kann: Bitte mehr von diesem Fett!&nbsp;&nbsp;taz.de",
-      "sources": [
-        {
-          "name": "taz.de",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ENTlaU1JOYjdXWmhSdEFoQmJLVEozWmxvY1hUYXhVcG9JaFh6andaWDhSYktuTDB5b1FnMTlSZm1rdnFwYVBwamUtbV9ud3YwN0IxVURxWlR2XzhLQmhpN0I4Yw?oc=5"
-        }
-      ],
-      "feed_source": "google_de"
-    },
-    {
       "id": "945aa6530fe1",
       "title": "Kopfschmerz in der Schwangerschaft: Was ist möglich? - Medical Tribune",
       "published": "2026-12-11T14:05:47+00:00",
@@ -1222,19 +1222,6 @@
       "feed_source": "google_de"
     },
     {
-      "id": "e06953b06e50",
-      "title": "Gesund essen und beweglich bleiben - Der Eseltreiber",
-      "published": "2026-12-11T23:04:36+00:00",
-      "summary": "Gesund essen und beweglich bleiben&nbsp;&nbsp;Der Eseltreiber",
-      "sources": [
-        {
-          "name": "Der Eseltreiber",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FN1htaVZ1eFpqMXJLUS1CUEpobGZsVzFIODNLSVQ5S2FRYUVrNXFBMmVQbUxfRXNXcFFSWFFZX28tNFZGa1c0WXdCMUtlOFRHUFFqajZIZFZvM05oZDBnRTJYNnotY0k2R2lnS0RhUUh5cHVJNlE?oc=5"
-        }
-      ],
-      "feed_source": "google_de"
-    },
-    {
       "id": "97a69f2d41e5",
       "title": "Wie Proteine sich reibungslos falten - Analytik NEWS",
       "published": "2026-12-10T23:02:11+00:00",
@@ -1248,14 +1235,14 @@
       "feed_source": "google_de"
     },
     {
-      "id": "b13e4a4b0365",
-      "title": "OP-Verzicht bei HER2+ Brustkrebs möglich - JOURNAL ONKOLOGIE",
-      "published": "2026-12-11T00:07:12+00:00",
-      "summary": "OP-Verzicht bei HER2+ Brustkrebs möglich&nbsp;&nbsp;JOURNAL ONKOLOGIE„Sehr ermutigend“: Studie zeigt, wie Brustkrebs im Frühstadium ohne Operation behandelt werden könnte&nbsp;&nbsp;Frankfurter Rundschau",
+      "id": "e06953b06e50",
+      "title": "Gesund essen und beweglich bleiben - Der Eseltreiber",
+      "published": "2026-12-11T23:04:36+00:00",
+      "summary": "Gesund essen und beweglich bleiben&nbsp;&nbsp;Der Eseltreiber",
       "sources": [
         {
-          "name": "JOURNAL ONKOLOGIE",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSGdNUWR6Vlg4cU84Y3FtSXU4NVVwaG1Wc1RCaDU1SGJia2F1MERWYzJ5RWZtZ0lqN0ZzYVAyY2xORkp1Q1E1UE9DY2dDTTdtRVcxcks1OGh5M0NJVFBXZE1qamlpenVBNFpkelhfRm0wWmI3WkJVWU1xUl9XRmxuUnVNWjdaLXhGOERPRG1fMGw5UmFUbU5lWHQycWh3WjMtVDl6WVdaRlhxYV9SclA2MmdSVk5QWFBvbHVVZVR3?oc=5"
+          "name": "Der Eseltreiber",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FN1htaVZ1eFpqMXJLUS1CUEpobGZsVzFIODNLSVQ5S2FRYUVrNXFBMmVQbUxfRXNXcFFSWFFZX28tNFZGa1c0WXdCMUtlOFRHUFFqajZIZFZvM05oZDBnRTJYNnotY0k2R2lnS0RhUUh5cHVJNlE?oc=5"
         }
       ],
       "feed_source": "google_de"
@@ -1287,19 +1274,6 @@
       "feed_source": "google_de"
     },
     {
-      "id": "7a1249d6db9e",
-      "title": "Goserelin: Sicherheitsinformationen um Warnungen vor Lungenembolien und Lungenerkrankungen ergänzt - Das Verbraucherschutzforum",
-      "published": "2026-12-11T21:01:16+00:00",
-      "summary": "Goserelin: Sicherheitsinformationen um Warnungen vor Lungenembolien und Lungenerkrankungen ergänzt&nbsp;&nbsp;Das Verbraucherschutzforum",
-      "sources": [
-        {
-          "name": "Das Verbraucherschutzforum",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZzVnRHEzVXVLMW5FXzQ1cG0yVkJtRHFSUl9ndlBEUGNyRlYtbllWU3VKMUxjSks3bmViRmNOWlJpNFJfM3QwLVZ5M2RBNVh1X0RKa0RaNENfQUlfRVVoU3YtYzlXRXdLZXMycU1Ec1hiRVNBYzdvNUJrM1doODhWc0ltUkhoU05XVGZONTZSZGxfQVdtV1lhRDNlazVrSFZMaHhDbGZOTnhuUGhOQ0hBem81Vy1qVXZkU2dJTW9icm5hWC1zVjNzemFwN29qZWQtZEFfLW1iWHdUZW5iLXduQVhSOUxLdEN3OUxv?oc=5"
-        }
-      ],
-      "feed_source": "google_de"
-    },
-    {
       "id": "af31f4057367",
       "title": "Fünf Fehlannahmen rund um die Fiebersenkung bei Kindern - Ärzte Zeitung",
       "published": "2026-12-11T03:00:00+00:00",
@@ -1313,14 +1287,14 @@
       "feed_source": "google_de"
     },
     {
-      "id": "f53e939755d7",
-      "title": "Covid, Grippe oder Erkältung: So zeigen sich die Symptome - Beobachter",
-      "published": "2026-12-09T08:00:00+00:00",
-      "summary": "Covid, Grippe oder Erkältung: So zeigen sich die Symptome&nbsp;&nbsp;BeobachterGrippeimpfung und Infektionsschutz: Experte erklärt, wie gut Impfungen im Alltag wirklich schützen können&nbsp;&nbsp;SWRGrippewelle im Anmarsch: Diese Symptome sollten hellhörig machen&nbsp;&nbsp;Karlsruhe Insider᠋",
+      "id": "7a1249d6db9e",
+      "title": "Goserelin: Sicherheitsinformationen um Warnungen vor Lungenembolien und Lungenerkrankungen ergänzt - Das Verbraucherschutzforum",
+      "published": "2026-12-11T21:01:16+00:00",
+      "summary": "Goserelin: Sicherheitsinformationen um Warnungen vor Lungenembolien und Lungenerkrankungen ergänzt&nbsp;&nbsp;Das Verbraucherschutzforum",
       "sources": [
         {
-          "name": "Beobachter",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd2ZJczdPVG9fNUpiU2hEZlR2MUpwcU1YLU1DN0JMVXhCZXc2SC1USGdzc2dVNjJrYzlZbE82UTZEV2MyQWhUOHVkOWVmeDNjSlB6WHItcEpubDZzWjFJZW5iSFh4Nmplajc3X0NIeWxxdXdCM1NaN3N0bi04b281S2pLSVVNa1hCUi14NWxOelFEZDZ0VlR1ZGZERWQ5X2tpSGZYdUxYNTNQT0NLZURSaWFiTVV4VjA?oc=5"
+          "name": "Das Verbraucherschutzforum",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZzVnRHEzVXVLMW5FXzQ1cG0yVkJtRHFSUl9ndlBEUGNyRlYtbllWU3VKMUxjSks3bmViRmNOWlJpNFJfM3QwLVZ5M2RBNVh1X0RKa0RaNENfQUlfRVVoU3YtYzlXRXdLZXMycU1Ec1hiRVNBYzdvNUJrM1doODhWc0ltUkhoU05XVGZONTZSZGxfQVdtV1lhRDNlazVrSFZMaHhDbGZOTnhuUGhOQ0hBem81Vy1qVXZkU2dJTW9icm5hWC1zVjNzemFwN29qZWQtZEFfLW1iWHdUZW5iLXduQVhSOUxLdEN3OUxv?oc=5"
         }
       ],
       "feed_source": "google_de"
@@ -1339,27 +1313,53 @@
       "feed_source": "google_de"
     },
     {
-      "id": "34033cf8f52f",
-      "title": "Spezialisierte Versorgung gesichert: Rheumatologische Praxis neu eröffnet - Nordkurier",
-      "published": "2026-12-11T16:59:00+00:00",
-      "summary": "Spezialisierte Versorgung gesichert: Rheumatologische Praxis neu eröffnet&nbsp;&nbsp;Nordkurier",
+      "id": "7b305045e4b2",
+      "title": "Grippewelle: So steckst du dich vor Weihnachten nicht an - oe24",
+      "published": "2026-12-11T10:04:49+00:00",
+      "summary": "Grippewelle: So steckst du dich vor Weihnachten nicht an&nbsp;&nbsp;oe24Grippeimpfung und Infektionsschutz: Experte erklärt, wie gut Impfungen im Alltag wirklich schützen können&nbsp;&nbsp;SWRGrippewelle im Anmarsch: Diese Symptome sollten hellhörig machen&nbsp;&nbsp;Karlsruhe Insider᠋",
       "sources": [
         {
-          "name": "Nordkurier",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPREg0LUtNLWt6SGxsSTR6MXRyTWt3cklqb2Q5VGdHeGpDTGxNdXRlTklyUWczZ3FYWWdfUjFad1FYYnQtcUlkOXNOd0NzaWtmTUpTZlM3WEpFWEhLemtJUGlRTkRxWUc5LTY2ME1jRVJGNDludWdmenlFVnlacERmb3FRczdyWjhvVldaSGI4OHNRa0kzQU84VklhQjl4eVMyaDJfMU40bjZvQU5ZMXpYUEo0OGN4bUVZTll4N0tvTVhaNFFPSVExLUM5MXVsWW5CU09JZEhEb0NrLWNXM1o1b0dKX2M?oc=5"
+          "name": "oe24",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdVVEOUtBdmctbjBZZi1FNE5RZFNWUEFTdV9GX1hjOEdYSnNhbEIyb3RVUU1yN0h5N2NEZGRaNTZmT2w0VDBWY0t6S09wWlNOSUlJdGV2bUFnNnMyank0WjMtczZFdzhwc1hiTnBIdVJ5Sjlya1VCaFhVcHJRbldjY19rR1N3cld6UVpRX2RZeWzSAZYBQVVfeXFMUGhDY1VaVmdsUUc5c2VlV2pDSUI4aHltQ080aURQVlh1NEJ0bmM3X2k3eV80MnZpUWw2UlJSWG55dUU0cU9UNTRqdHdMZExkMGIwS3FvdndyV0NUdF83RTNmUnNGVmhlV0xpYV9rcHdmVTY3RU05cmt6dVJFTVVnTGF3ZDY2NUItVFZqY3pJbVhzRFJ0SjVR?oc=5"
         }
       ],
       "feed_source": "google_de"
     },
     {
-      "id": "77357e0d5899",
-      "title": "Studie mit 6595 Männern: Diese Entdeckung überrascht selbst Kardiologen - Frankfurter Rundschau",
-      "published": "2026-12-10T12:48:18+00:00",
-      "summary": "Studie mit 6595 Männern: Diese Entdeckung überrascht selbst Kardiologen&nbsp;&nbsp;Frankfurter RundschauLängste Nachbeobachtung: Statin-Therapie langfristig sicher und wirksam&nbsp;&nbsp;Ärzte ZeitungNutzen von Statinen hält bei Menschen mit Risiko für Herzerkrankungen Jahrzehnte an, zeigt Studie&nbsp;&nbsp;MarketScreener DeutschlandStatine: Kardiologe macht klare Ansage über Spätfolgen&nbsp;&nbsp;Berliner MorgenpostStatine bei hohem Cholesterin: Studie zeigt 30 Jahre Herzschutz bei Männern&nbsp",
+      "id": "9ac574167014",
+      "title": "Wann Kälte gesund sein kann: Bitte mehr von diesem Fett! - taz.de",
+      "published": "2026-12-11T19:01:59+00:00",
+      "summary": "Wann Kälte gesund sein kann: Bitte mehr von diesem Fett!&nbsp;&nbsp;taz.de",
       "sources": [
         {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ2dHVGZqRVVuNjV0YmFSMzA5RXR1akFBeTcyTE5EZU1QTDBZU3VjUGVrNzI5TVB1RnlKZ2FaTkxiN3k5R0xjT1JJWlNZMHF0aFB0QUdxcXpVdndLb0dHWlZfUmZVZW1nWjlMNXdGV1J6WkRycHhtazlvT0ZBZjM1aWZrR1ZLbkRIbkl5Tnp5OXRUWS0tb1phYnlrTmxsV1h2NEtab18xODFQREE?oc=5"
+          "name": "taz.de",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ENTlaU1JOYjdXWmhSdEFoQmJLVEozWmxvY1hUYXhVcG9JaFh6andaWDhSYktuTDB5b1FnMTlSZm1rdnFwYVBwamUtbV9ud3YwN0IxVURxWlR2XzhLQmhpN0I4Yw?oc=5"
+        }
+      ],
+      "feed_source": "google_de"
+    },
+    {
+      "id": "7e59c0969ad0",
+      "title": "Zahl der Dengue-Erkrankungen hat sich seit 1990 mehr als verzwölffacht - Tages-Anzeiger",
+      "published": "2026-12-10T14:58:43+00:00",
+      "summary": "Zahl der Dengue-Erkrankungen hat sich seit 1990 mehr als verzwölffacht&nbsp;&nbsp;Tages-Anzeiger",
+      "sources": [
+        {
+          "name": "Tages-Anzeiger",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObS1lamtpUnIwNWpxYXJqRWZfdEdsaVl1dl91c0tVeFdDemV6OUFkZWpRUDI0eXVtSW9tcklfR2NlTzBzM2s4azhSWDFGOEhuMEZFNVNab1FIcm1Oc0VHQ0h1bGkzMTNMU0RLeDRkRTZ1TUtORUx3UThzbXFiZVhmOFVFS2dzZGpqLUh1b2diUEpjOEYxZGhDRktPZEU?oc=5"
+        }
+      ],
+      "feed_source": "google_de"
+    },
+    {
+      "id": "49b92d58844b",
+      "title": "Langzeitdaten zu Statinen: Vorsorge schützt Gefäßgesundheit bis zu 30 Jahre - it boltwise",
+      "published": "2026-12-11T09:51:48+00:00",
+      "summary": "Langzeitdaten zu Statinen: Vorsorge schützt Gefäßgesundheit bis zu 30 Jahre&nbsp;&nbsp;it boltwiseStudie mit 6595 Männern: Diese Entdeckung überrascht selbst Kardiologen&nbsp;&nbsp;Frankfurter RundschauLängste Nachbeobachtung: Statin-Therapie langfristig sicher und wirksam&nbsp;&nbsp;Ärzte ZeitungNutzen von Statinen hält bei Menschen mit Risiko für Herzerkrankungen Jahrzehnte an, zeigt Studie&nbsp;&nbsp;MarketScreener DeutschlandStatine: Kardiologe macht klare Ansage über Spätfolgen&nbsp;&nbsp;B",
+      "sources": [
+        {
+          "name": "it boltwise",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZnlsM2dsZEU2ZnJZdElMZHg1RktaWmwwbUVhTk1zLVlWN2wxZUloNGx0U1loTzF1a3VQU0RmN0wyeFk5WldmYi14djdlOTl0and5Wi1qWlJiVW5NX1NlSGh1YU9lQ1hBNFd6bmpOb0xvc3hWMHJpQ0FqRUthTzdZb1NKNjNVcGtlbWpWYmw4RmpPQmN0VWljMjBfYlQtNS16WWRuTFBfVjNhQ1VTUFE?oc=5"
         }
       ],
       "feed_source": "google_de"
@@ -1378,32 +1378,6 @@
       "feed_source": "google_de"
     },
     {
-      "id": "6c20639c8f42",
-      "title": "Vitamin-D-Mangel? Wie niedrige Werte in die Irre führen – und eine Überdosierung schadet - WELT",
-      "published": "2026-12-11T21:30:12+00:00",
-      "summary": "Vitamin-D-Mangel? Wie niedrige Werte in die Irre führen – und eine Überdosierung schadet&nbsp;&nbsp;WELTWeitere Schlagzeilen und Meinungen in Google News",
-      "sources": [
-        {
-          "name": "WELT",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQlhiYWRZTnhGT1NadHVYek41Uk9pSl9SeklYWGJQaVNFcFVqQkp0M193WmpzLWpkV3RHdlJPXzlGcGw3Tkg1Q0IxRllJMHRuc0JSMnIwX2Q0QnU3a0RZdDRJZjRvZ0NvalhyYUVYLS16R2piVjZucXFSZTU3c0VmakFtNUhEWEtyM2U3RldXbFgwWTE4N0RpUTZfQXRCal9rQS1Ld2F6U2xOWE1KSm42MmlYREFLU3VqTUQ1cTFmYjNmd2VpZWl6M0h1VVpLWVZFclg4MFU2ZEVpMFBrRExrWFBn?oc=5"
-        }
-      ],
-      "feed_source": "google_de"
-    },
-    {
-      "id": "e26604010967",
-      "title": "Hoch dosiertes Omega-3: Vorhofflimmern bei erhöhtem Herzrisiko - food-monitor",
-      "published": "2026-12-11T16:10:54+00:00",
-      "summary": "Hoch dosiertes Omega-3: Vorhofflimmern bei erhöhtem Herzrisiko&nbsp;&nbsp;food-monitor",
-      "sources": [
-        {
-          "name": "food-monitor",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU2FzX0x3STVzODl5WGhTb3hWcUo2VDg1SmRLSmpEejJreWRCQVVjdVpORllWVjR0TnJlaEpKUlAtb29aS0JtVDk4aG9TZW5URFdYM2N1TmJJR09ubjVCdEhVZGRPOFhSbkcxdURLczRhWEE2dGNQYk5kVEExMno5Wkh0YU1xTmQ1eHFEVDg1Q05VVG45a094clpzaFZ3NnNn?oc=5"
-        }
-      ],
-      "feed_source": "google_de"
-    },
-    {
       "id": "37d15a0238cc",
       "title": "Tinnitus im Blut nachweisbar? Neue Studie liefert überraschenden Hinweis - T-Online",
       "published": "2026-12-10T12:05:33+00:00",
@@ -1412,6 +1386,19 @@
         {
           "name": "T-Online",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeHRzdDctR3dCT001eFF0Ulc4R2NrbllPZGxRR2w1ZW9jaHdZT2lnaTNyM01sWXUwYUJ4eGdIQ0NuYWt1N2IzRTROOWJYOUUtMWJlTDQ4Z1c4Ul9HREVPdkV4OGtaZkR2SjZkSTdkbDRJU2tRV2dqdWRKbHhOQkRGb1JWblN6bFZ4QUs1ckxFaXphbHN6MW5ZbllnczZ0bWdnSGFrdnF2QUJ3SXpVblhV?oc=5"
+        }
+      ],
+      "feed_source": "google_de"
+    },
+    {
+      "id": "34033cf8f52f",
+      "title": "Spezialisierte Versorgung gesichert: Rheumatologische Praxis neu eröffnet - Nordkurier",
+      "published": "2026-12-11T16:59:00+00:00",
+      "summary": "Spezialisierte Versorgung gesichert: Rheumatologische Praxis neu eröffnet&nbsp;&nbsp;Nordkurier",
+      "sources": [
+        {
+          "name": "Nordkurier",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPREg0LUtNLWt6SGxsSTR6MXRyTWt3cklqb2Q5VGdHeGpDTGxNdXRlTklyUWczZ3FYWWdfUjFad1FYYnQtcUlkOXNOd0NzaWtmTUpTZlM3WEpFWEhLemtJUGlRTkRxWUc5LTY2ME1jRVJGNDludWdmenlFVnlacERmb3FRczdyWjhvVldaSGI4OHNRa0kzQU84VklhQjl4eVMyaDJfMU40bjZvQU5ZMXpYUEo0OGN4bUVZTll4N0tvTVhaNFFPSVExLUM5MXVsWW5CU09JZEhEb0NrLWNXM1o1b0dKX2M?oc=5"
         }
       ],
       "feed_source": "google_de"
@@ -1430,6 +1417,19 @@
       "feed_source": "google_de"
     },
     {
+      "id": "6c20639c8f42",
+      "title": "Vitamin-D-Mangel? Wie niedrige Werte in die Irre führen – und eine Überdosierung schadet - WELT",
+      "published": "2026-12-11T21:30:12+00:00",
+      "summary": "Vitamin-D-Mangel? Wie niedrige Werte in die Irre führen – und eine Überdosierung schadet&nbsp;&nbsp;WELTWeitere Schlagzeilen und Meinungen in Google News",
+      "sources": [
+        {
+          "name": "WELT",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQlhiYWRZTnhGT1NadHVYek41Uk9pSl9SeklYWGJQaVNFcFVqQkp0M193WmpzLWpkV3RHdlJPXzlGcGw3Tkg1Q0IxRllJMHRuc0JSMnIwX2Q0QnU3a0RZdDRJZjRvZ0NvalhyYUVYLS16R2piVjZucXFSZTU3c0VmakFtNUhEWEtyM2U3RldXbFgwWTE4N0RpUTZfQXRCal9rQS1Ld2F6U2xOWE1KSm42MmlYREFLU3VqTUQ1cTFmYjNmd2VpZWl6M0h1VVpLWVZFclg4MFU2ZEVpMFBrRExrWFBn?oc=5"
+        }
+      ],
+      "feed_source": "google_de"
+    },
+    {
       "id": "4d0368d7cea5",
       "title": "COPD: Erhöhtes Herz-Kreislauf-Risiko nach Schub - Lungeninformationsdienst",
       "published": "2026-12-08T04:06:00+00:00",
@@ -1443,19 +1443,6 @@
       "feed_source": "google_de"
     },
     {
-      "id": "bd792cdf1260",
-      "title": "Herzkrank? Was ein hohes Schlafbedürfnis bedeuten kann - aponet.de",
-      "published": "2026-12-10T08:00:00+00:00",
-      "summary": "Herzkrank? Was ein hohes Schlafbedürfnis bedeuten kann&nbsp;&nbsp;aponet.de",
-      "sources": [
-        {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd2h1TEtqd0MxN0ZIOG1WZEwzMG1JVEVlNG93YkpiMk4xa2IwUktTWUdDUTREV0ZOQlRONWhPLTlPOW03VXY4ck8tN2NSdXZOZnB6RnBubE8xM19fWUs4Q20tQ0k4NGhydVJhcVJGTTU2V1JuOFJDZ1FVdHVnVFpoTUhmdjA3VUFIaVJZcjJpeE5EUnZQ?oc=5"
-        }
-      ],
-      "feed_source": "google_de"
-    },
-    {
       "id": "aeaff4d794d5",
       "title": "Semaglutid senkt BMI bei Kindern mit schwerer Adipositas - Journalmed.de",
       "published": "2026-12-09T00:04:41+00:00",
@@ -1464,6 +1451,19 @@
         {
           "name": "Journalmed.de",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQlJFcldTcUpnbl9aS09wcHB4RjR2VDlCbVF0c3FtU09RdUd1MDRBWG1jeDdYb1gyRjhnLU8tSW5ONWhkWDRwT1RxRHJfd0ZXVWlCODRvTldfcGJfZU9aSWdmVTNTYW5NQnpQbmlmWFhLT0hGdG94YkQxTkJ2MnRoM0FxNjlkNENvdmZHMXlMRU1nMS1QNnFsVkZtdw?oc=5"
+        }
+      ],
+      "feed_source": "google_de"
+    },
+    {
+      "id": "bd792cdf1260",
+      "title": "Herzkrank? Was ein hohes Schlafbedürfnis bedeuten kann - aponet.de",
+      "published": "2026-12-10T08:00:00+00:00",
+      "summary": "Herzkrank? Was ein hohes Schlafbedürfnis bedeuten kann&nbsp;&nbsp;aponet.de",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd2h1TEtqd0MxN0ZIOG1WZEwzMG1JVEVlNG93YkpiMk4xa2IwUktTWUdDUTREV0ZOQlRONWhPLTlPOW03VXY4ck8tN2NSdXZOZnB6RnBubE8xM19fWUs4Q20tQ0k4NGhydVJhcVJGTTU2V1JuOFJDZ1FVdHVnVFpoTUhmdjA3VUFIaVJZcjJpeE5EUnZQ?oc=5"
         }
       ],
       "feed_source": "google_de"
@@ -1485,7 +1485,7 @@
       "id": "170370875488",
       "title": "Studie zeigt wirksamen „Masterplan“ gegen Pankreaskarzinom - healthcare-in-europe.com",
       "published": "2026-12-09T12:56:36+00:00",
-      "summary": "Studie zeigt wirksamen „Masterplan“ gegen Pankreaskarzinom&nbsp;&nbsp;healthcare-in-europe.comMultimodale Therapiekonzepte unter spezieller Berücksichtigung radioonkologischer Optionen&nbsp;&nbsp;SpringerMedizin.deHochdosierte stereotaktische Bestrahlung verbessert Tumorkontrolle und Überleben beim grenzwertig operable&nbsp;&nbsp;idw – Informationsdienst WissenschaftPankreaskarzinom – interdisziplinäre Fortschritte in Diagnostik, Therapie und Forschung&nbsp;&nbsp;SpringerMedizin.de",
+      "summary": "Studie zeigt wirksamen „Masterplan“ gegen Pankreaskarzinom&nbsp;&nbsp;healthcare-in-europe.comMultimodale Therapiekonzepte unter spezieller Berücksichtigung radioonkologischer Optionen&nbsp;&nbsp;SpringerMedizin.deHochdosierte stereotaktische Bestrahlung verbessert Tumorkontrolle und Überleben beim grenzwertig operable&nbsp;&nbsp;idw - Informationsdienst WissenschaftPankreaskarzinom – interdisziplinäre Fortschritte in Diagnostik, Therapie und Forschung&nbsp;&nbsp;SpringerMedizin.de",
       "sources": [
         {
           "name": "healthcare-in-europe.com",
@@ -1516,6 +1516,19 @@
         {
           "name": "Ärzte Zeitung",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUWNxclpVdGRKdEpXTERrYUQ4VTB6Y0FIQWstckpicnRqdW1jT3N1OEtXaXppRXdFRWZrbHJlVFFQU2JBQkZkcXVhNTE3bzJTYU1qYzNNUG1UY3RDdTN4azJCQW04QVJBakR6Vkx0azB0Q1BsMUtMSjBSTzlRSFE3OFkyNFFrZWdHVlBuYW14OVhCQkpETmhac3NB?oc=5"
+        }
+      ],
+      "feed_source": "google_de"
+    },
+    {
+      "id": "e26604010967",
+      "title": "Hoch dosiertes Omega-3: Vorhofflimmern bei erhöhtem Herzrisiko - food-monitor",
+      "published": "2026-12-11T16:10:54+00:00",
+      "summary": "Hoch dosiertes Omega-3: Vorhofflimmern bei erhöhtem Herzrisiko&nbsp;&nbsp;food-monitor",
+      "sources": [
+        {
+          "name": "food-monitor",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU2FzX0x3STVzODl5WGhTb3hWcUo2VDg1SmRLSmpEejJreWRCQVVjdVpORllWVjR0TnJlaEpKUlAtb29aS0JtVDk4aG9TZW5URFdYM2N1TmJJR09ubjVCdEhVZGRPOFhSbkcxdURLczRhWEE2dGNQYk5kVEExMno5Wkh0YU1xTmQ1eHFEVDg1Q05VVG45a094clpzaFZ3NnNn?oc=5"
         }
       ],
       "feed_source": "google_de"
@@ -1560,6 +1573,19 @@
       "feed_source": "google_de"
     },
     {
+      "id": "aee96d7eb434",
+      "title": "Cholesterin: Jeder Fünfte hat ein höheres Risiko für Herzinfarkte und Schlaganfälle - WELT",
+      "published": "2026-12-12T09:25:43+00:00",
+      "summary": "Cholesterin: Jeder Fünfte hat ein höheres Risiko für Herzinfarkte und Schlaganfälle&nbsp;&nbsp;WELTCholesterin: Jeder Fünfte hat einen erhöhten Lp(a)-Wert – worauf es beim Herzschutz jetzt ankommt&nbsp;&nbsp;WELTStatine oder Roter Reis?: Zu viel Fett im Blut – was gegen Cholesterinwerte hilft&nbsp;&nbsp;Stuttgarter NachrichtenSchlechtes Cholesterin: Eine stille Bedrohung, selbst wenn der Körper gesund ist.&nbsp;&nbsp;Vietnam.vnCholesterin-Leitlinien: Lp(a) soll einmal im Erwachsenenalter gemesse",
+      "sources": [
+        {
+          "name": "WELT",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYWR6OS1RcE9wc0ppZnU0Q1hkM2VtdWJ3cTRoWUNJZUJLNXBKSFhodVVGdGVyYjExcDh1TUJoaXZvWURuRllBdXFnbmFVRWJSdDhKc0V2SEk3VEdjYlRMQk1BUEtodTFMdTZ4bWQ1NFJoUXZXQVFwVnhNNlVLY3J4MUFPZEhVTGE0UzlFblh6RWpJYUQ5aFpoWUxmWXhnZnFoMjFtQm1lZlpJU1NScVNKVXNveHpFekhtXzVZUUluX0IyaFJYdGl3WVZ5a0JnWm95blF3T3VYVGFfckJlYXQ1aWtkVmRBQQ?oc=5"
+        }
+      ],
+      "feed_source": "google_de"
+    },
+    {
       "id": "a88a83912de0",
       "title": "„Das sind ganz normale Menschen“: So öffnet sich die Psychiatrie in Rhede für alle - Bocholter Borkener Volksblatt",
       "published": "2026-12-11T14:00:00+00:00",
@@ -1573,14 +1599,14 @@
       "feed_source": "google_de"
     },
     {
-      "id": "aee96d7eb434",
-      "title": "Cholesterin: Jeder Fünfte hat ein höheres Risiko für Herzinfarkte und Schlaganfälle - WELT",
-      "published": "2026-12-12T07:55:43+00:00",
-      "summary": "Cholesterin: Jeder Fünfte hat ein höheres Risiko für Herzinfarkte und Schlaganfälle&nbsp;&nbsp;WELTCholesterin: Jeder Fünfte hat einen erhöhten Lp(a)-Wert – worauf es beim Herzschutz jetzt ankommt&nbsp;&nbsp;WELTStatine oder Roter Reis?: Zu viel Fett im Blut – was gegen Cholesterinwerte hilft&nbsp;&nbsp;Stuttgarter NachrichtenSchlechtes Cholesterin: Eine stille Bedrohung, selbst wenn der Körper gesund ist.&nbsp;&nbsp;Vietnam.vnCholesterin-Leitlinien: Lp(a) soll einmal im Erwachsenenalter gemesse",
+      "id": "63998ab0f373",
+      "title": "Uniklinikum Leipzig stärkt Selbstständigkeit von Herzpatienten - LVZ - Leipziger Volkszeitung",
+      "published": "2026-12-10T08:36:00+00:00",
+      "summary": "Uniklinikum Leipzig stärkt Selbstständigkeit von Herzpatienten&nbsp;&nbsp;LVZ - Leipziger Volkszeitung",
       "sources": [
         {
-          "name": "WELT",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYWR6OS1RcE9wc0ppZnU0Q1hkM2VtdWJ3cTRoWUNJZUJLNXBKSFhodVVGdGVyYjExcDh1TUJoaXZvWURuRllBdXFnbmFVRWJSdDhKc0V2SEk3VEdjYlRMQk1BUEtodTFMdTZ4bWQ1NFJoUXZXQVFwVnhNNlVLY3J4MUFPZEhVTGE0UzlFblh6RWpJYUQ5aFpoWUxmWXhnZnFoMjFtQm1lZlpJU1NScVNKVXNveHpFekhtXzVZUUluX0IyaFJYdGl3WVZ5a0JnWm95blF3T3VYVGFfckJlYXQ1aWtkVmRBQQ?oc=5"
+          "name": "LVZ - Leipziger Volkszeitung",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQmNYTkdsXy11cDlFbm1fS2xXdWNFYlF2RGw5bGM0QVlYU1lPNUNlaFdGcWxrWGt1MEhrOFpNRE1jZEx2UlRGUW5lYl9FelVvTGpkUXYxQTVSNGtXMmdKQUxHVllldGN5RWJrRzdnbXpXM2NNWDNaTHRqbFN5b2t3ZElsMUlzdFJGUnN0ZnBSQWxfOTJGVlJTYXFBRTVzczdaUFZRb3VyRWphYjJIdUNQN1VaTmoxQXBxRF9URmJjTi1Ed9IB3gFBVV95cUxOX0ZjYzE1blU4Q1hPblhrRjMwa2dHanEyNVFVQktWV05GZk15SGRiRUF3NktKbzJOUXpvYVo4amtIOVB1LVFycjZ3LXh4aHVmallSbVNTNWYzYjlidDU2cW9qaGpKUGwtLW9FcnNqbDV2a2VTMmlsaF8xTUdkNmtxT1VSdzc4WG5MNHE0T2k1SU5VN2NhbUw2SDdicloxM25VaEJTTnVWNWJWQ0paV0EyR0ROMll5NDJHaExGaFA1Z2tEWWNCV2xtcFRJVlM4Vkx6bDJFM1VEb1ppd2RIaFE?oc=5"
         }
       ],
       "feed_source": "google_de"
@@ -1594,19 +1620,6 @@
         {
           "name": "Tagesspiegel",
           "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPWEViT2Z0aGxHQS03SkpzLUxvdUtMOW9fUGVFdmpWNElvSk5vYWRReHhkTDQ5UkdDeXlPbEVmMHRFVVpLUGphWEZLVFZCZE02TmhRdVhVb2dsSWZqTTlZQlBNbEw2UzIzcWNHeWVCV0FYWkxXLXY3ZkV4a2lyTjVGQk9MTVJkSVVWdnByQm1KXzYza25KTnhWRjNoNHhfRzg5UnpJb3NuaVFwQVFGWE56bkh4T3ZBNHlzTktXQ2xCSWhWZk5ZX21yUWNfendTaUlxbHItQ2pKeDRLeDRCc0VISDdETkd3TlBnV2pacGRFYXUtS1UtVFBKQVZfWmduSWNMMVdFbFJzV3pRSElYRzNSMEZzc1kwVjhYSDFjSA?oc=5"
-        }
-      ],
-      "feed_source": "google_de"
-    },
-    {
-      "id": "63998ab0f373",
-      "title": "Uniklinikum Leipzig stärkt Selbstständigkeit von Herzpatienten - LVZ - Leipziger Volkszeitung",
-      "published": "2026-12-10T08:36:00+00:00",
-      "summary": "Uniklinikum Leipzig stärkt Selbstständigkeit von Herzpatienten&nbsp;&nbsp;LVZ - Leipziger Volkszeitung",
-      "sources": [
-        {
-          "name": "LVZ - Leipziger Volkszeitung",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQmNYTkdsXy11cDlFbm1fS2xXdWNFYlF2RGw5bGM0QVlYU1lPNUNlaFdGcWxrWGt1MEhrOFpNRE1jZEx2UlRGUW5lYl9FelVvTGpkUXYxQTVSNGtXMmdKQUxHVllldGN5RWJrRzdnbXpXM2NNWDNaTHRqbFN5b2t3ZElsMUlzdFJGUnN0ZnBSQWxfOTJGVlJTYXFBRTVzczdaUFZRb3VyRWphYjJIdUNQN1VaTmoxQXBxRF9URmJjTi1Ed9IB3gFBVV95cUxOX0ZjYzE1blU4Q1hPblhrRjMwa2dHanEyNVFVQktWV05GZk15SGRiRUF3NktKbzJOUXpvYVo4amtIOVB1LVFycjZ3LXh4aHVmallSbVNTNWYzYjlidDU2cW9qaGpKUGwtLW9FcnNqbDV2a2VTMmlsaF8xTUdkNmtxT1VSdzc4WG5MNHE0T2k1SU5VN2NhbUw2SDdicloxM25VaEJTTnVWNWJWQ0paV0EyR0ROMll5NDJHaExGaFA1Z2tEWWNCV2xtcFRJVlM4Vkx6bDJFM1VEb1ppd2RIaFE?oc=5"
         }
       ],
       "feed_source": "google_de"
@@ -1703,19 +1716,6 @@
       "feed_source": "google_de"
     },
     {
-      "id": "11f759f4f5b5",
-      "title": "Für gemütliche Winterabende: Das Lidl-Windlicht gibt es in zwei weihnachtlichen Formen - familie.de",
-      "published": "2026-12-11T07:21:06+00:00",
-      "summary": "Für gemütliche Winterabende: Das Lidl-Windlicht gibt es in zwei weihnachtlichen Formen&nbsp;&nbsp;familie.de",
-      "sources": [
-        {
-          "name": "familie.de",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdElWWkJ4VXZSUXlIRFVFbjJJWDF2VHJvaG1ROGdibTJkS2lvaGpJb0lsUVZySTFBd3hqWTNrUV9Nb1V3c2tOamhkLWI3NjMyRlVHM0NENEVCaHp5RUVOYkV5TjVnTXFFOE14QjNUQThVZDh2UEhEelA5Z3M5XzdydEdUa0JfTnU3WWVvcldfd2dhZVc0VUFRY1ZlbFRfeDlxbHJHMFMzY3NBU3pnR0xnUjdBMDVaTGFVSDJOaVJKWWVHUXM0Mll0aFZ5ZTdtQUVaS0FXZW4ySTY0bDFNSDN1LU5idVEweEk?oc=5"
-        }
-      ],
-      "feed_source": "google_de"
-    },
-    {
       "id": "5a278b4e7076",
       "title": "Orales Valaciclovir bei Zoster ophthalmicus: Kein Effekt auf Komplikationsrisiko messbar – News - Deutsches Ärzteblatt",
       "published": "2026-12-09T12:44:32+00:00",
@@ -1724,6 +1724,19 @@
         {
           "name": "Deutsches Ärzteblatt",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQlk0TzV1aFMxU2J4M002RVRXbTdkM0hxQlhiUmhtdFExNVR2OUNLOElRLUZaXzMyZ256ZGxHRTQ5RS1MRFVUYVg4VEc2ZU1CRlQ3anUwUFV0QkZ5aXJvbE12alQ2YjJjSzZsWldJYzRuVGVTSUZWQ1E5My1jTzZwWHlJbW1xNkNrWWNyYU5EdEtmQkZka2ZWOWVqLUtLS3Y4SlN5UHBVbWozRlFRakI4anQwOTdfS1VFLU4tSE8xLXllU053d29qdU92ZXFwZGYwZ0E2LXVjemFBTU5jOXdRWjMwZ1ZudjBTVHdIZg?oc=5"
+        }
+      ],
+      "feed_source": "google_de"
+    },
+    {
+      "id": "11f759f4f5b5",
+      "title": "Für gemütliche Winterabende: Das Lidl-Windlicht gibt es in zwei weihnachtlichen Formen - familie.de",
+      "published": "2026-12-11T07:21:06+00:00",
+      "summary": "Für gemütliche Winterabende: Das Lidl-Windlicht gibt es in zwei weihnachtlichen Formen&nbsp;&nbsp;familie.de",
+      "sources": [
+        {
+          "name": "familie.de",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdElWWkJ4VXZSUXlIRFVFbjJJWDF2VHJvaG1ROGdibTJkS2lvaGpJb0lsUVZySTFBd3hqWTNrUV9Nb1V3c2tOamhkLWI3NjMyRlVHM0NENEVCaHp5RUVOYkV5TjVnTXFFOE14QjNUQThVZDh2UEhEelA5Z3M5XzdydEdUa0JfTnU3WWVvcldfd2dhZVc0VUFRY1ZlbFRfeDlxbHJHMFMzY3NBU3pnR0xnUjdBMDVaTGFVSDJOaVJKWWVHUXM0Mll0aFZ5ZTdtQUVaS0FXZW4ySTY0bDFNSDN1LU5idVEweEk?oc=5"
         }
       ],
       "feed_source": "google_de"
@@ -1807,19 +1820,6 @@
       "feed_source": "google_de"
     },
     {
-      "id": "c2d1965e92de",
-      "title": "Kardiovaskuläre Prävention durch SARS-CoV-2-Impfung - Medical Tribune",
-      "published": "2026-12-09T11:17:49+00:00",
-      "summary": "Kardiovaskuläre Prävention durch SARS-CoV-2-Impfung&nbsp;&nbsp;Medical TribuneGrippeimpfung schützt vor schwerem Verlauf und senkt Herzinfarktrisiko&nbsp;&nbsp;Kurier",
-      "sources": [
-        {
-          "name": "Medical Tribune",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUVNsU2hqVVNsMWZaVURiX2U2UzJLd3JDQ1VSWVRVZjl5MFZrM1J1NjNjVXMzanR5ZmhpR29HNUJUZzBPemxRYmhnQTJTMF9SWDZqUUFvWmR2cmh6NHQyNWhBck84TlExeHNCZlZneDFobk9QVThzODktMjU1Njg0U2ZicEQydGZtckYxSmV6dm9JWFpPZXZGS29XT2F1b1lwQzVmMHo4cw?oc=5"
-        }
-      ],
-      "feed_source": "google_de"
-    },
-    {
       "id": "8e84514ae386",
       "title": "Gestagene und Meningeom-Risiko: Was die dänische Studie zeigt - esanum",
       "published": "2026-12-08T01:51:23+00:00",
@@ -1833,10 +1833,36 @@
       "feed_source": "google_de"
     },
     {
+      "id": "cc2a08ac78a4",
+      "title": "Ce parasite n’avait jamais été observé chez l’humain, jusqu’à ce qu’on le retrouve dans un cerveau - Futura, le média qui explore le monde",
+      "published": "2026-12-12T08:00:00+00:00",
+      "summary": "Ce parasite n’avait jamais été observé chez l’humain, jusqu’à ce qu’on le retrouve dans un cerveau&nbsp;&nbsp;Futura, le média qui explore le monde",
+      "sources": [
+        {
+          "name": "Futura, le média qui explore le monde",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPenRDanVINkYtVmc3NGM4UDlCY3h5ZjgtLWU2Tzd0NWQyOFc4SVFKRDZTaFV3c3lKRmR3MmdsQWJJUVVtd1dCc3Z3Wkw2NTVKUUlmM1lqNGEzcEt5RFBPUUxpZW0tOE5MZ2lQMlhyUHdiRURlYlNsdGJQUXBXaWtfZlJzXzhNQmpWUmFRUnV6SGJ6VUp1dE9kdUJsbHM3ckZnTjlLYmJxQ3NYNWZ6cXlvWklDWWVwa1NVT3pLS3dKZklLc1kySkxVR0RfZWdBRW41ekk5YUhwWmVjeGt0OFo1WnFwaUdBOVpn?oc=5"
+        }
+      ],
+      "feed_source": "google_fr"
+    },
+    {
+      "id": "40250baa2b2f",
+      "title": "Ses « propos manquent de cohérence » pendant ses échanges avec ChatGPT : l’IA comprend qu’il fait un début d’AVC et lui sauve la vie - Ouest-France",
+      "published": "2026-12-11T16:49:31+00:00",
+      "summary": "Ses « propos manquent de cohérence » pendant ses échanges avec ChatGPT : l’IA comprend qu’il fait un début d’AVC et lui sauve la vie&nbsp;&nbsp;Ouest-FranceIl fait un AVC, ChatGPT le détecte et lui conseille d’aller à l’hôpital&nbsp;&nbsp;20 MinutesIl parlait informatique avec ChatGPT : l’IA repère ses messages incohérents et alerte cet homme de 60 ans sur un danger d’AVC&nbsp;&nbsp;Midi Libre« Ce que vous dites n’est pas cohérent » : ChatGPT repère les signes d’un AVC au beau milieu d’une discu",
+      "sources": [
+        {
+          "name": "Ouest-France",
+          "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPM2d4NVhpWW52bGJZWS03WXNxR0JBbURkaHVvVmtJdjZ2a0RoY0Z4SHdKM3hBeE5TZUUxTWJ5TmxHOUF0TjQtNkRXbDBYSWVtblU5NndfQWtudl9HdnhIT1YzcTllbnlWakNqN0J4b0xGNmthVi1FYW9qeU9GZlFLbGNLQkJIb0k3SF8wUjktcF82TzBjZWRwUHpiWm03M1EyMEYxOFdPcXIzZkZTMTI5NFBCNmlvZlNPWWx6cEFZNUY4dlpteFBfWEtqWTNDMGhLcjJZaEw1Tzk4U294Q0RGdWtCRWhsQ3VydkxKcF9SRGJvRXZQV1l2UkU2V29NcUdDTGhKcGNndjl3eWZLcktnMEdVNXpwWEoxOFd0WV9FMWIxdzBLdk91NFhUM0tkYU04V3NQTEd1UXdaclBDZEVySWg4QXczMlhHWDQ4SEtpaDBmQQ?oc=5"
+        }
+      ],
+      "feed_source": "google_fr"
+    },
+    {
       "id": "54862f68fee2",
       "title": "L'épidémie de grippe s'intensifie partout en France : le virus risque-t-il de gâcher nos fêtes de Noël ? - Actu.fr",
       "published": "2026-12-11T19:22:44+00:00",
-      "summary": "L'épidémie de grippe s'intensifie partout en France : le virus risque-t-il de gâcher nos fêtes de Noël ?&nbsp;&nbsp;Actu.frGrippe : l’épidémie s’emballe à deux semaines de Noël&nbsp;&nbsp;ma-sante.newsVous rendez visite à un proche en Ehpad à Noël ? Le masque redevient obligatoire dans de nombreux Ehpad&nbsp;&nbsp;SelectraInfections respiratoires aiguës (grippe, bronchiolite, covid-19). Bulletin du 9 décembre 2026.&nbsp;&nbsp;Santé publique FranceLa grippe de retour en Centre-Val de Loire, l’ARS",
+      "summary": "L'épidémie de grippe s'intensifie partout en France : le virus risque-t-il de gâcher nos fêtes de Noël ?&nbsp;&nbsp;Actu.frVous rendez visite à un proche en Ehpad à Noël ? Le masque redevient obligatoire dans de nombreux Ehpad&nbsp;&nbsp;SelectraInfections respiratoires aiguës (grippe, bronchiolite, covid-19). Bulletin du 9 décembre 2026.&nbsp;&nbsp;Santé publique FranceLa grippe de retour en Centre-Val de Loire, l’ARS appelle à la vigilance&nbsp;&nbsp;Info ToursGrippe : l’épidémie gagne 8 nouve",
       "sources": [
         {
           "name": "Actu.fr",
@@ -1846,23 +1872,10 @@
       "feed_source": "google_fr"
     },
     {
-      "id": "77cc600e31e5",
-      "title": "En plein dépannage PC, ChatGPT détecte que ses messages deviennent incohérents et l'envoie aux urgences : il faisait un AVC - Frandroid",
-      "published": "2026-12-11T16:53:35+00:00",
-      "summary": "En plein dépannage PC, ChatGPT détecte que ses messages deviennent incohérents et l'envoie aux urgences : il faisait un AVC&nbsp;&nbsp;FrandroidIl demandait à ChatGPT de dépanner son PC : l'IA repère un mini-AVC et lui dit d'appeler les secours&nbsp;&nbsp;SelectraIl fait un AVC, ChatGPT le détecte et lui conseille d’aller à l’hôpital&nbsp;&nbsp;20 MinutesIl parlait informatique avec ChatGPT : l’IA repère ses messages incohérents et alerte cet homme de 60 ans sur un danger d’AVC&nbsp;&nbsp;Midi L",
-      "sources": [
-        {
-          "name": "Frandroid",
-          "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOQkxwbzdBbW9KcDdMQlNXdmt3UUdZX29KbFRCeHJnWWZmTFZWd1hoU2thMXRkcGxxUUptU0ZIcVQzY0ZBOHN5M1VaVVFMcEtGMThBYkx5M0JEal9nZ05aSG5icEdsQS0yd3Jtd3JSeHVDSkIwckVWaDdwZTEtVFBZNlo5N1hUZWc1VXBTa0Y4R2dmdDVEbjI0SVhtQlpSWE5aR1lDZHd4djd3cE1GS1NkVWtoYUhnb1NtMWI2aEFsTkxfaF9wcVBxU2thSmlSbDVZRmZRSGN4a1o0dmRVVW5nRUFDdV9rbU1KSlRrclRJNTExTVBRRFBsekVqdGFmQ2YzUzhxckFuUF9RdzNhNW9kRzh4UkM5dmhrcFZLbzA1THpwRWtPMnNCQTluZ3NUenhR?oc=5"
-        }
-      ],
-      "feed_source": "google_fr"
-    },
-    {
       "id": "49b32402c815",
       "title": "ENTRETIEN. Covid-19 : nouveau variant \"Perijove\" plus virulent, hausse des contaminations... à quoi faut-il s'attendre en cette fin d'année - ladepeche.fr",
       "published": "2026-12-12T05:13:00+00:00",
-      "summary": "ENTRETIEN. Covid-19 : nouveau variant \"Perijove\" plus virulent, hausse des contaminations... à quoi faut-il s'attendre en cette fin d'année&nbsp;&nbsp;ladepeche.frLe nombre de cas de Covid-19 en nette hausse à l'approche des fêtes, le nouveau variant Perijove de plus en plus présent en France&nbsp;&nbsp;BFMCovid-19 : qu’est-ce que le nouveau variant «Perijove» dont les cas augmentent en France ?&nbsp;&nbsp;Le Figaro SantéLes contaminations au Covid-19 repartent à la hausse à l’approche de Noël :",
+      "summary": "ENTRETIEN. Covid-19 : nouveau variant \"Perijove\" plus virulent, hausse des contaminations... à quoi faut-il s'attendre en cette fin d'année&nbsp;&nbsp;ladepeche.frLe nombre de cas de Covid-19 en nette hausse à l'approche des fêtes, le nouveau variant Perijove de plus en plus présent en France&nbsp;&nbsp;BFMCovid-19 : que sait-on du nouveau variant Perijove qui progresse en France à l'approche de Noël ?&nbsp;&nbsp;CNewsLa circulation du Covid-19 explose en France à deux semaines de Noël, le taux ",
       "sources": [
         {
           "name": "ladepeche.fr",
@@ -1872,14 +1885,14 @@
       "feed_source": "google_fr"
     },
     {
-      "id": "e3f3b17e6958",
-      "title": "Périgueux : le port du masque redevient obligatoire pour tous, patients, personnels et visiteurs, à l’hôpital - Sud Ouest",
-      "published": "2026-12-11T10:43:28+00:00",
-      "summary": "Périgueux : le port du masque redevient obligatoire pour tous, patients, personnels et visiteurs, à l’hôpital&nbsp;&nbsp;Sud OuestLe port du masque devient obligatoire à l’hôpital de Bourges&nbsp;&nbsp;Le Berry RépublicainCovid et grippe en hausse : masque obligatoire au centre hospitalier de l’agglomération de Montargis&nbsp;&nbsp;La République du CentreLe masque redevient obligatoire à l’hôpital de Périgueux&nbsp;&nbsp;20 MinutesInfections respiratoires virales : le port du masque redevient ob",
+      "id": "87ec46678703",
+      "title": "Cinq faits à savoir sur la mucoviscidose que vous ignorez probablement - Futura, le média qui explore le monde",
+      "published": "2026-12-11T15:30:00+00:00",
+      "summary": "Cinq faits à savoir sur la mucoviscidose que vous ignorez probablement&nbsp;&nbsp;Futura, le média qui explore le monde",
       "sources": [
         {
-          "name": "Sud Ouest",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOHJkNG1COWlBVjRmQ215bl9mRUs0TVlRZWFVRzBGQVNIa2pJeG9NckhwUzNUZTVQNkxia0dsMEhxOEVCdkJlV1o0UW9BZFRpbHI5bm9ib1ZQVEIwd0JMTHdQUl9IZFlvSnNWcmdpTFBxb0dta3J0anVxRklDZUlqTXZvSE52X0s2OUhlUGIxcXhNaDI3QnBTeGhpMGotY0RuNmRRVU4weUl5TmFGTy1sRFkwR1hZenZ5SVBreEozbFNWQXlNTFlHMVNMY3owbEdYNkExanY1MG50N0cxTmRxQg?oc=5"
+          "name": "Futura, le média qui explore le monde",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMFppdXdKdGN3WGV1LWVjNjFDa0NzZEJNYUhxZ2Rka1J5NlZPWVJnZFpxaXhuMklmbUxNQWNKbnV6eTI4NUctbkxabW9jR1ZKaTJxbXE2NGhFZUxSbUR3SXMzVFJkVi1DdDA3dU9SbGE4WHp3eEZ4aWV0N0JXNUR6WEJySmFJY2MzYVB2enlKcFpweDBDU0stUVNpa2Q3ajFHQThlaTA4SjZfbnB3QjZjQUlpSE9wS3p1QWpGLWdzV1dTalA5WmpYLUtYclhPNlVu?oc=5"
         }
       ],
       "feed_source": "google_fr"
@@ -1888,7 +1901,7 @@
       "id": "2c23adf7c63a",
       "title": "Comment lutter contre les virus de l’hiver ? Voici cinq conseils pour s’en protéger - Le Télégramme",
       "published": "2026-12-11T19:00:03+00:00",
-      "summary": "Comment lutter contre les virus de l’hiver ? Voici cinq conseils pour s’en protéger&nbsp;&nbsp;Le TélégrammeTomber malade à cause du froid, l'idée reçue que la science a démontée, et la vraie raison des rhumes de décembre&nbsp;&nbsp;La ProvencePourquoi le froid transforme nos corps en terrain de jeu pour les virus ?&nbsp;&nbsp;NeozOneLa grippe et le VRS sont plus fréquents en hiver : comment s’alimenter pour protéger son système immunitaire ?&nbsp;&nbsp;Vietnam.vnLes conseils face aux maladies h",
+      "summary": "Comment lutter contre les virus de l’hiver ? Voici cinq conseils pour s’en protéger&nbsp;&nbsp;Le TélégrammeTomber malade à cause du froid, l'idée reçue que la science a démontée, et la vraie raison des rhumes de décembre&nbsp;&nbsp;La ProvenceAir froid, choisir des aliments appropriés pour augmenter la résistance, limiter les petites maladies&nbsp;&nbsp;Laodong.vnPourquoi le froid transforme nos corps en terrain de jeu pour les virus ?&nbsp;&nbsp;NeozOneLa grippe et le VRS sont plus fréquents e",
       "sources": [
         {
           "name": "Le Télégramme",
@@ -1898,14 +1911,40 @@
       "feed_source": "google_fr"
     },
     {
-      "id": "333c4d62581e",
-      "title": "Toux, nausées, troubles digestifs : ces 12 médicaments conseil à éviter selon Prescrire - Le Moniteur des pharmacies",
-      "published": "2026-12-11T16:22:16+00:00",
-      "summary": "Toux, nausées, troubles digestifs : ces 12 médicaments conseil à éviter selon Prescrire&nbsp;&nbsp;Le Moniteur des pharmacies[Podcasts] La consultation gratuite : Quels sont les médicaments à éviter en 2027 ? - 11/12&nbsp;&nbsp;RMCSmecta, Toplexil, traitements contre Alzheimer ou le TDAH : plus d’une centaine de médicaments à éviter selon la revue « Prescrire »&nbsp;&nbsp;Sud OuestCes 107 médicaments sont jugés plus dangereux qu’utiles : en voici la liste&nbsp;&nbsp;L'Union87 médicaments inscrit",
+      "id": "e3f3b17e6958",
+      "title": "Périgueux : le port du masque redevient obligatoire pour tous, patients, personnels et visiteurs, à l’hôpital - Sud Ouest",
+      "published": "2026-12-11T10:43:28+00:00",
+      "summary": "Périgueux : le port du masque redevient obligatoire pour tous, patients, personnels et visiteurs, à l’hôpital&nbsp;&nbsp;Sud OuestLe masque redevient obligatoire à l’hôpital de Périgueux&nbsp;&nbsp;20 MinutesCovid et grippe en hausse : masque obligatoire au centre hospitalier de l’agglomération de Montargis&nbsp;&nbsp;La République du CentreInfections respiratoires virales : le port du masque redevient obligatoire au Centre hospitalier de Cornouaille Quimper-Concarneau&nbsp;&nbsp;Ouest-FranceLe ",
       "sources": [
         {
-          "name": "Le Moniteur des pharmacies",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTDM0OXpBbEx4aVpkSUY1NENBUXd4a0Nka0dZTGY2Tkpnem1qZzBSTzNTRUdtaFpaeEF6eW5SdUJUX3hwMmxJRzkzZDdSUzlra2k0bXRoakd3WG92OEdSb1lIcU1pUDhKYndZUWJwR05sT1ZpUGkxUV9SR0hEZmZUNWZLazhvOTNmS1hMNlRoaU9DRmduV3JSUVAwMC1sSzIydmI2a3UweFAzbDl2dHRuYnpmcUNKSnF0aGNvQU5QZXNfUW84RUVzbjhwanR1NVZIaWU3OU1NZkVvbTg5Wm4yZXRoblMtRVpxRkFmcVlBRzVGXzExeGc?oc=5"
+          "name": "Sud Ouest",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOHJkNG1COWlBVjRmQ215bl9mRUs0TVlRZWFVRzBGQVNIa2pJeG9NckhwUzNUZTVQNkxia0dsMEhxOEVCdkJlV1o0UW9BZFRpbHI5bm9ib1ZQVEIwd0JMTHdQUl9IZFlvSnNWcmdpTFBxb0dta3J0anVxRklDZUlqTXZvSE52X0s2OUhlUGIxcXhNaDI3QnBTeGhpMGotY0RuNmRRVU4weUl5TmFGTy1sRFkwR1hZenZ5SVBreEozbFNWQXlNTFlHMVNMY3owbEdYNkExanY1MG50N0cxTmRxQg?oc=5"
+        }
+      ],
+      "feed_source": "google_fr"
+    },
+    {
+      "id": "be036ff1d4e2",
+      "title": "Epidémie de rougeole aux Etats-Unis : chez les amish, les ravages du virus et des antivax - Le Monde.fr",
+      "published": "2026-12-12T05:00:13+00:00",
+      "summary": "Epidémie de rougeole aux Etats-Unis : chez les amish, les ravages du virus et des antivax&nbsp;&nbsp;Le Monde.frLa pire année depuis 1991 : Les États-Unis enregistrent 13 décès liés à la rougeole en 2026, dont au moins cinq enfants&nbsp;&nbsp;L'IndépendantUSA-Treize décès liés à la rougeole en 2026&nbsp;&nbsp;BoursoramaLe CDC américain fait état de 13 décès liés à la rougeole en 2026, alors que l’épidémie nationale s’intensifie&nbsp;&nbsp;Zonebourse SuisseLes États-Unis ont perdu leur statut de ",
+      "sources": [
+        {
+          "name": "Le Monde.fr",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNc21CU3N5aHEteDlMWnI5dFF5Rm90UW1TZFhOdlMwaTdyNTItZmNXbjhiYlkzNWxibExlb2E4NnRMUmp1ZE9HVU9qUWNhbm5OTnFvSGRqNXVjSmhJRVlPekk3ZmVCVElkSVRMR3RDcy1sQ3Bab0FKdG1SSmpLdkdSMTljdUlfaEpOaTJ3UHJ3RjR0RnQyN3F5aTdBbE84U0lMT1pDSERlYTB3VWpabnZTeVlaOUE1UWRxdHlSMGs3RUsxUVhCQjlFY3FqYzBNNUU4dlpha0VWOGt1OGxJaXdtcVNrWHFHMWFkd2dKYllORQ?oc=5"
+        }
+      ],
+      "feed_source": "google_fr"
+    },
+    {
+      "id": "3aaa3b8bc86e",
+      "title": "Lait, yaourt, fromage : quelle quantité de produits laitiers faut-il consommer chaque jour après 55 ans - Sud Ouest",
+      "published": "2026-12-12T04:00:00+00:00",
+      "summary": "Lait, yaourt, fromage : quelle quantité de produits laitiers faut-il consommer chaque jour après 55 ans&nbsp;&nbsp;Sud OuestLait, fromage ou yaourt : quel produit laitier choisir pour la santé des os ?&nbsp;&nbsp;ELLELes produits laitiers comme « superaliments » : ils sont des alliés pour la santé cardiovasculaire, osseuse et métabolique à l’âge adulte&nbsp;&nbsp;DemócrataCombien de yaourts peut-on consommer par jour ?&nbsp;&nbsp;Allo Docteurs",
+      "sources": [
+        {
+          "name": "Sud Ouest",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSHJnVHNrWVBSS2dlVVdDbk9QazlJdkxNWlVISEJxRGxiZXI1ZUhkeVg4dnAzWng2TGdGLVFLcTBwb1JUX1ZCajBSZlZFVW42WlIyZXdyTjJOaG54ZW56TThVdW8xY3NseWJ6NUxOYl9MaDlVZDNUZ3o2SHNyWkw0Y2pwVUluNnU0d2pKMUdRTWsybTFDTlUxQzFXWmNBb0dnejdiNWYwZ0Jsd2JOLXBTQm9Hd0FpU2hjN3hoZ2VkdXoxTDRUOUxSOUZhc0FUYXM2YkF4YkNOYlRxbEgwczlqTHVXdlY3UlpsaXJ4dFdUOXk4a05NT2VF?oc=5"
         }
       ],
       "feed_source": "google_fr"
@@ -1937,6 +1976,19 @@
       "feed_source": "google_fr"
     },
     {
+      "id": "333c4d62581e",
+      "title": "Toux, nausées, troubles digestifs : ces 12 médicaments conseil à éviter selon Prescrire - Le Moniteur des pharmacies",
+      "published": "2026-12-11T16:22:16+00:00",
+      "summary": "Toux, nausées, troubles digestifs : ces 12 médicaments conseil à éviter selon Prescrire&nbsp;&nbsp;Le Moniteur des pharmacies",
+      "sources": [
+        {
+          "name": "Le Moniteur des pharmacies",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTDM0OXpBbEx4aVpkSUY1NENBUXd4a0Nka0dZTGY2Tkpnem1qZzBSTzNTRUdtaFpaeEF6eW5SdUJUX3hwMmxJRzkzZDdSUzlra2k0bXRoakd3WG92OEdSb1lIcU1pUDhKYndZUWJwR05sT1ZpUGkxUV9SR0hEZmZUNWZLazhvOTNmS1hMNlRoaU9DRmduV3JSUVAwMC1sSzIydmI2a3UweFAzbDl2dHRuYnpmcUNKSnF0aGNvQU5QZXNfUW84RUVzbjhwanR1NVZIaWU3OU1NZkVvbTg5Wm4yZXRoblMtRVpxRkFmcVlBRzVGXzExeGc?oc=5"
+        }
+      ],
+      "feed_source": "google_fr"
+    },
+    {
       "id": "a1d823bd2b2b",
       "title": "Professeur Puar : \"Pour baisser la tension à 70 ans, le plus efficace ce n'est pas de manger moins salé\" - Journal des Femmes Santé",
       "published": "2026-12-12T05:40:00+00:00",
@@ -1958,19 +2010,6 @@
         {
           "name": "Ameli",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ3MxaDhPTktMVnpKc3d4bkFXT2VTYnZreXREMVpFV1A4dEsxZlQxbDRwRHNqX0xFdEgxbWNqb3Y0ZVZ1UF9MeGs1WWlRVHhPM3FOWU1mekx6Ym9ESGw1Z0syQURzNHR1UG5pUGFiX1AwR2JMZ01hYmxHX0VCNzhLTWpoZEg1S0lLRDY3Yno1eDc0SkJFRmhXeHhiQlBvZ2FLQUdZS2lQMlMwY2NJQXpmcG1MeG04ZTRCZWFfR2FXdzN6VktyZTEtWA?oc=5"
-        }
-      ],
-      "feed_source": "google_fr"
-    },
-    {
-      "id": "be036ff1d4e2",
-      "title": "Epidémie de rougeole aux Etats-Unis : chez les amish, les ravages du virus et des antivax - Le Monde.fr",
-      "published": "2026-12-12T05:00:13+00:00",
-      "summary": "Epidémie de rougeole aux Etats-Unis : chez les amish, les ravages du virus et des antivax&nbsp;&nbsp;Le Monde.frLa pire année depuis 1991 : Les États-Unis enregistrent 13 décès liés à la rougeole en 2026, dont au moins cinq enfants&nbsp;&nbsp;L'IndépendantUSA-Treize décès liés à la rougeole en 2026&nbsp;&nbsp;BoursoramaLe CDC américain fait état de 13 décès liés à la rougeole en 2026, alors que l’épidémie nationale s’intensifie&nbsp;&nbsp;Zonebourse SuisseLes États-Unis ont perdu leur statut de ",
-      "sources": [
-        {
-          "name": "Le Monde.fr",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNc21CU3N5aHEteDlMWnI5dFF5Rm90UW1TZFhOdlMwaTdyNTItZmNXbjhiYlkzNWxibExlb2E4NnRMUmp1ZE9HVU9qUWNhbm5OTnFvSGRqNXVjSmhJRVlPekk3ZmVCVElkSVRMR3RDcy1sQ3Bab0FKdG1SSmpLdkdSMTljdUlfaEpOaTJ3UHJ3RjR0RnQyN3F5aTdBbE84U0lMT1pDSERlYTB3VWpabnZTeVlaOUE1UWRxdHlSMGs3RUsxUVhCQjlFY3FqYzBNNUU4dlpha0VWOGt1OGxJaXdtcVNrWHFHMWFkd2dKYllORQ?oc=5"
         }
       ],
       "feed_source": "google_fr"
@@ -2002,14 +2041,27 @@
       "feed_source": "google_fr"
     },
     {
-      "id": "dd81f0740657",
-      "title": "La musculation occupe désormais la troisième place parmi les sports les plus pratiqués sur Strava, comment Apple, Google et Garmin s'adaptent - ZDNET",
-      "published": "2026-12-10T17:45:45+00:00",
-      "summary": "La musculation occupe désormais la troisième place parmi les sports les plus pratiqués sur Strava, comment Apple, Google et Garmin s'adaptent&nbsp;&nbsp;ZDNETLe renforcement musculaire au quotidien, un travail « aussi important » que le cardio&nbsp;&nbsp;Le Monde.frAprès 50 ans, inutile de multiplier les exercices : cette routine toute simple pourrait faire la différence pour vos muscles&nbsp;&nbsp;Passeport SantéStrava Year in Sport 2026 : ce que le rapport dit de notre équipement&nbsp;&nbsp;Ma",
+      "id": "e4b7c19c4535",
+      "title": "«Ne pas financer la santé mondiale, ce n’est pas de la rigueur, c’est de l’imprévoyance» : des ONG interpellent les candidats à la présidentielle - Le Figaro Santé",
+      "published": "2026-12-12T06:10:00+00:00",
+      "summary": "«Ne pas financer la santé mondiale, ce n’est pas de la rigueur, c’est de l’imprévoyance» : des ONG interpellent les candidats à la présidentielle&nbsp;&nbsp;Le Figaro Santé",
       "sources": [
         {
-          "name": "ZDNET",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNd3hiWVZGU2huVnVkM3BDazFod0JsWHhWdlY2TmpGZDFwR0ZpV2llTVBrLWh2ZVE1YlJfOUpnSXJYX2xnaVRlY0hKYXVRQlR2Nmp3REZQTDN0WXQzcDZ2dm5Wdnp2U0xNOXhCWTVsT2M4Vno0MFh6eDFsZHVNNURzb3o2YlR0Z09TNmpZRW1nZl81OF94SFIyMHNzYkdZMGJqSDJwMWRUWW9vX19nMFc4ZHZzeUpVQ3NNbXJSRnZCV3lUSlZ0X0JQaG1FRGJ0UnNfeGVDdkRGa3lYNng2MWpiUHdnbGgzb3lLV1FvcVRCenhhY1FYc1FGVzNKYUNuU0VhSXVkZUROZlZDdHlnVXc?oc=5"
+          "name": "Le Figaro Santé",
+          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPX3NhVE9SYXdIYlFXcW5JTnpZSG9QY185YWdibkpRQkk4TmxybDNBMzRQdnozYVUwRjBPQVNDVmVVbUpZbUxabS1xQ21ZZU92VXl6VWVYVGNHM3Yta1J5SXlyWlhLTG9RU2dUOTE5YmpZUkpXcUhnZWdJRWdidnBWeFJHOUoyQ1RIMFE4RjA1dzNjXzdTUEFuTjNWWDhkcE5YeFZubEFDa3lnTXVMcDNfWlgzUjlqa1l3NUxuem82bGkxeERfUWxFUmtEdTVUVE9JTGQ5eWF5aFZ5bTF4MHlGSThMaGJ4R0d6V0lnelJYNFN4cllfUzhHdnRxc2daQll2NFlLZVpySnlTdEhtY282bkd2WEVxalduYUVOcmZwLWNqQQ?oc=5"
+        }
+      ],
+      "feed_source": "google_fr"
+    },
+    {
+      "id": "8afc20eba02d",
+      "title": "Le renforcement musculaire au quotidien, un travail « aussi important » que le cardio - Le Monde.fr",
+      "published": "2026-12-11T05:00:00+00:00",
+      "summary": "Le renforcement musculaire au quotidien, un travail « aussi important » que le cardio&nbsp;&nbsp;Le Monde.frLa musculation occupe désormais la troisième place parmi les sports les plus pratiqués sur Strava, comment Apple, Google et Garmin s'adaptent&nbsp;&nbsp;ZDNETAprès 50 ans, inutile de multiplier les exercices : cette routine toute simple pourrait faire la différence pour vos muscles&nbsp;&nbsp;Passeport SantéStrava Year in Sport 2026 : ce que le rapport dit de notre équipement&nbsp;&nbsp;Ma",
+      "sources": [
+        {
+          "name": "Le Monde.fr",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeUN0aXRPOWhyR1E5QkdUNFk4elpEcWxiT3loM0o4ZThqTWpvR1ZXaXBSYnIxZmtMRDlQb04wNVlVVExZN3hmZ21QM05wYkF3d2dwSS1OVEhaeFFocy1BSzdjamc4MFV3cGlUSm5aU3ItSTJiTmI1VHRVdXlwZWF5SWdMU19MX3pJdl94MnM0RnhVLWltbElqS3hIZGJoaGhoMGpjc0tBR08wN05JS3NRT0pEa3JWTTQtbkxoTGk2Z0d6MllrdHJkVl9kaE9SLTdkV09ueU5pY2RhN3JMdDJSOHozNXFjY00?oc=5"
         }
       ],
       "feed_source": "google_fr"
@@ -2041,19 +2093,6 @@
       "feed_source": "google_fr"
     },
     {
-      "id": "6db86f1d2f81",
-      "title": "Les tabous de la santé : la fissure anale, une douleur mal placée qui touche 1 personne sur 10 - Le Figaro Santé",
-      "published": "2026-12-11T06:15:00+00:00",
-      "summary": "Les tabous de la santé : la fissure anale, une douleur mal placée qui touche 1 personne sur 10&nbsp;&nbsp;Le Figaro Santé",
-      "sources": [
-        {
-          "name": "Le Figaro Santé",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNektINk5aYVYzRTczcXJkSHc5SlhDVndoaVdNWjBOQUNTVWx5R0pJZi1MN0h4Q3VOdnFSRlJtNTNlX3FFcE5QUlR2X3lIdXZYN0RqMVQ2ajdMeVhKbU9rT1RyTk15cndLbUc4Q3FPR1E2cW96VnF4aGF4RGVRSmtOWkh5ZV9QVHdRalQyWkVvQ2pDS0lvV0g5Q2gtUzBfQ0hwc0MxQUJIMUdYNWl6Q2RoeW9nYk1YYnRsVDZIS3g2d3JHclpWZzRrWFN0QmI0N3Zk?oc=5"
-        }
-      ],
-      "feed_source": "google_fr"
-    },
-    {
       "id": "aa2fc69b7b2b",
       "title": "Le « bon » cholestérol protège-t-il toujours le coeur ? Un chercheur de l'Inserm répond - Les Echos",
       "published": "2026-12-08T09:05:09+00:00",
@@ -2067,27 +2106,27 @@
       "feed_source": "google_fr"
     },
     {
-      "id": "9a00f8dead77",
-      "title": "Ni grippe, ni Covid: quel est ce mystérieux virus qui tourne partout en ce moment? - Slate.fr",
-      "published": "2026-12-10T19:55:02+00:00",
-      "summary": "Ni grippe, ni Covid: quel est ce mystérieux virus qui tourne partout en ce moment?&nbsp;&nbsp;Slate.frCovid et grippe négatifs, mais une forte fièvre : ces autres virus peuvent être responsables de vos symptômes&nbsp;&nbsp;DoctissimoOui, tout le monde est malade, mais le « virus mystérieux » est moins inquiétant que vous ne croyez&nbsp;&nbsp;RSE Magazine",
+      "id": "6db86f1d2f81",
+      "title": "Les tabous de la santé : la fissure anale, une douleur mal placée qui touche 1 personne sur 10 - Le Figaro Santé",
+      "published": "2026-12-11T06:15:00+00:00",
+      "summary": "Les tabous de la santé : la fissure anale, une douleur mal placée qui touche 1 personne sur 10&nbsp;&nbsp;Le Figaro Santé",
       "sources": [
         {
-          "name": "Slate.fr",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZVYySHdBVnVPb04wcGFYTmNpMnJVNzhlQTdPUkJNbDV3c0FwVk5YNkZBVE0tZlpnSGtYV0xaWVJZYkhZbDhsVHNXZWxhRmRKMFFJdkpXQUZZb0U3UGR1cDhhU0lNRVlhTE9mcUpVLVRuX0V6QXJaVkl0UmZuYWRiUHFvYS0wcUp3UjRYbEtUaWZJVmI2T1ZXTHhXQ1loaWVnOHBfUnBCZw?oc=5"
+          "name": "Le Figaro Santé",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNektINk5aYVYzRTczcXJkSHc5SlhDVndoaVdNWjBOQUNTVWx5R0pJZi1MN0h4Q3VOdnFSRlJtNTNlX3FFcE5QUlR2X3lIdXZYN0RqMVQ2ajdMeVhKbU9rT1RyTk15cndLbUc4Q3FPR1E2cW96VnF4aGF4RGVRSmtOWkh5ZV9QVHdRalQyWkVvQ2pDS0lvV0g5Q2gtUzBfQ0hwc0MxQUJIMUdYNWl6Q2RoeW9nYk1YYnRsVDZIS3g2d3JHclpWZzRrWFN0QmI0N3Zk?oc=5"
         }
       ],
       "feed_source": "google_fr"
     },
     {
-      "id": "87ec46678703",
-      "title": "Cinq faits à savoir sur la mucoviscidose que vous ignorez probablement - Futura, le média qui explore le monde",
-      "published": "2026-12-11T15:30:00+00:00",
-      "summary": "Cinq faits à savoir sur la mucoviscidose que vous ignorez probablement&nbsp;&nbsp;Futura, le média qui explore le monde",
+      "id": "9a00f8dead77",
+      "title": "Ni grippe, ni Covid: quel est ce mystérieux virus qui tourne partout en ce moment? - Slate.fr",
+      "published": "2026-12-10T19:55:02+00:00",
+      "summary": "Ni grippe, ni Covid: quel est ce mystérieux virus qui tourne partout en ce moment?&nbsp;&nbsp;Slate.frCovid et grippe négatifs, mais une forte fièvre : ces autres virus peuvent être responsables de vos symptômes&nbsp;&nbsp;DoctissimoLa « maladie mystérieuse » de 2026 : la vérité sur les toux persistantes&nbsp;&nbsp;Vietnam.vnOui, tout le monde est malade, mais le « virus mystérieux » est moins inquiétant que vous ne croyez&nbsp;&nbsp;RSE Magazine",
       "sources": [
         {
-          "name": "Futura, le média qui explore le monde",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMFppdXdKdGN3WGV1LWVjNjFDa0NzZEJNYUhxZ2Rka1J5NlZPWVJnZFpxaXhuMklmbUxNQWNKbnV6eTI4NUctbkxabW9jR1ZKaTJxbXE2NGhFZUxSbUR3SXMzVFJkVi1DdDA3dU9SbGE4WHp3eEZ4aWV0N0JXNUR6WEJySmFJY2MzYVB2enlKcFpweDBDU0stUVNpa2Q3ajFHQThlaTA4SjZfbnB3QjZjQUlpSE9wS3p1QWpGLWdzV1dTalA5WmpYLUtYclhPNlVu?oc=5"
+          "name": "Slate.fr",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZVYySHdBVnVPb04wcGFYTmNpMnJVNzhlQTdPUkJNbDV3c0FwVk5YNkZBVE0tZlpnSGtYV0xaWVJZYkhZbDhsVHNXZWxhRmRKMFFJdkpXQUZZb0U3UGR1cDhhU0lNRVlhTE9mcUpVLVRuX0V6QXJaVkl0UmZuYWRiUHFvYS0wcUp3UjRYbEtUaWZJVmI2T1ZXTHhXQ1loaWVnOHBfUnBCZw?oc=5"
         }
       ],
       "feed_source": "google_fr"
@@ -2101,19 +2140,6 @@
         {
           "name": "ma-sante.news",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mdElOR1JGRUVjMWdsdHU1akt0aTY3VDN1M2pwTUxRaUh5ZVhYV3N6OW5NUUIyVnhYUy1QazMtTXNqMFBiREM5azAtdWhmTEdFcDlMRHJhTUR5a2dpTWViTEJHeW1odjhhRjJzNzRJbw?oc=5"
-        }
-      ],
-      "feed_source": "google_fr"
-    },
-    {
-      "id": "731a4cda20cc",
-      "title": "Jus de citron le matin à jeun : quels sont ses vrais bienfaits pour la santé ? - La République des Pyrénées",
-      "published": "2026-12-06T16:52:23+00:00",
-      "summary": "Jus de citron le matin à jeun : quels sont ses vrais bienfaits pour la santé ?&nbsp;&nbsp;La République des PyrénéesBuvez de l'eau citronnée tous les matins, ajoutez cet ingrédient pour aider à réduire le taux de lipides dans le sang.&nbsp;&nbsp;Vietnam.vnVous buvez de l'eau citronnée tous les matins ? Voici ce qui se passe réellement dans votre corps&nbsp;&nbsp;Doctissimo",
-      "sources": [
-        {
-          "name": "La République des Pyrénées",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0RxU01ycGZxTDR2WXlJdWw3ckd1UEk1anhJZkF3WklPNVptTTN0YzQwNEJibE9WMlRkbVVuSFJfN2h3RVRaZjdOWWRwaFVsQk5SQzFWX0FGMHI0UnBIeFFHUGJ3Tl9NNF9ic2RPSEc2MGlPdEMxNGpDcGJqUUJFTW5fU0FrZS1WYUR4RUp1Mm1QWWNMc2Z5azhGZ2tXLTVTNUZvYVAwWXJ4ZHptT1BGSkpGdzhNclBPNlUwUWxWenZhT2hrUGJSdG4zR0lzc0ozQ3FLNS15R1NwMjg?oc=5"
         }
       ],
       "feed_source": "google_fr"
@@ -2145,6 +2171,19 @@
       "feed_source": "google_fr"
     },
     {
+      "id": "33826e5f1236",
+      "title": "« Insuline. La rançon d’un miracle », la saga d’une hormone vitale en BD - Le Monde.fr",
+      "published": "2026-12-10T10:30:08+00:00",
+      "summary": "« Insuline. La rançon d’un miracle », la saga d’une hormone vitale en BD&nbsp;&nbsp;Le Monde.fr",
+      "sources": [
+        {
+          "name": "Le Monde.fr",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQnQ2TXN6dXFXMlNQaTBEOVFhX1V2R2xCUE1nbF9JREpaMWU1RWxaSDE5Y1ZKeENsNmttc2dzTEZwclg2N3RIQ0VicENPcFRXVXV1NWJrejlaXzd0aTFwVjAzRzBmZ1M1Z21qTXp6anI5SkQ5MXRyU2FqRUx4cmVWc2FxNGlTakhISGRYNzdaVWFJN2d3NWJzNTBpSU0wYXI5NzFmWGJKWVpTLXdTaFhhc2lTeF9jSEoxYnFFeVI1V1F0QkdDdmFGQXRvdkdvd1NIb3FyVw?oc=5"
+        }
+      ],
+      "feed_source": "google_fr"
+    },
+    {
       "id": "f7d32f7450a3",
       "title": "« Un moyen de repérage plus précis et plus confortable » : clinique de Kerlic à Quimper, une nouvelle technologie de pointe pour la prise en charge des cancers du sein - Le Télégramme",
       "published": "2026-12-11T15:30:01+00:00",
@@ -2158,27 +2197,14 @@
       "feed_source": "google_fr"
     },
     {
-      "id": "39ecb19ecf7b",
-      "title": "« On voit arriver la grippe, elle est précoce cette année » : en Bretagne, l’arrivée des virus hivernaux se confirme - Le Télégramme",
-      "published": "2026-12-11T19:00:03+00:00",
-      "summary": "« On voit arriver la grippe, elle est précoce cette année » : en Bretagne, l’arrivée des virus hivernaux se confirme&nbsp;&nbsp;Le Télégramme",
+      "id": "b505ebfbe00f",
+      "title": "Manger des clémentines tous les jours en hiver, ce que cela change vraiment selon la science - La Provence",
+      "published": "2026-12-11T16:00:04+00:00",
+      "summary": "Manger des clémentines tous les jours en hiver, ce que cela change vraiment selon la science&nbsp;&nbsp;La Provence",
       "sources": [
         {
-          "name": "Le Télégramme",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOamROQ2MyNWgtdHF3NzFpLXV2enBDalBqWXowRWFGVFM0ZE93bWo1OG9CNFdqd0FtZzREODFLOFNKVy1CMkhhMHdHaExOMjc3anp3cnh4WHRPX0ZEOER4YUxJNHZ2TWNYTEppUi1maHA3clM0WHNGa1RyOXNJSDhQb1RWckhDTTJrWjBQOHVXRmtDUlZGYU10aWo3cmZmRTR5YXpMZzcwWlQ3TXctZFA1TXpFX21fTzhXM3BsWEFlcDREZmJZZE9iaGY0LWg0NnEzb1NHSjRmb0s3TnRZYllvZHVoWGlmOUhj?oc=5"
-        }
-      ],
-      "feed_source": "google_fr"
-    },
-    {
-      "id": "33826e5f1236",
-      "title": "« Insuline. La rançon d’un miracle », la saga d’une hormone vitale en BD - Le Monde.fr",
-      "published": "2026-12-10T10:30:08+00:00",
-      "summary": "« Insuline. La rançon d’un miracle », la saga d’une hormone vitale en BD&nbsp;&nbsp;Le Monde.fr",
-      "sources": [
-        {
-          "name": "Le Monde.fr",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQnQ2TXN6dXFXMlNQaTBEOVFhX1V2R2xCUE1nbF9JREpaMWU1RWxaSDE5Y1ZKeENsNmttc2dzTEZwclg2N3RIQ0VicENPcFRXVXV1NWJrejlaXzd0aTFwVjAzRzBmZ1M1Z21qTXp6anI5SkQ5MXRyU2FqRUx4cmVWc2FxNGlTakhISGRYNzdaVWFJN2d3NWJzNTBpSU0wYXI5NzFmWGJKWVpTLXdTaFhhc2lTeF9jSEoxYnFFeVI1V1F0QkdDdmFGQXRvdkdvd1NIb3FyVw?oc=5"
+          "name": "La Provence",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNXduMFlxUldyaDR2c1dpM2ZGNzVHeklYanZFYWpFOU5WOWhTUjRlYVVzckdJd04wZGFrRElUa1I0MUoxaTJkTzJUOVJmbGJ1aXUxSUlMWjVQOVpvRHZRdVJIRGdfNFFDS1FOYm9WcXJBY1pXbW5EcmxfbXpwWEdGdDRHSG5aTExsWnZ1V04yOE1FRVpNdUVGZlZlTWlJUkI4Q0VidHZCOTZRRGlMd0l5Nkk2TlpCemIzOHpMOENqSDdvRmxCaTZuMHE2OUVoRzZDR3pQYWFhTHl6a1h1TTAwSzF1WQ?oc=5"
         }
       ],
       "feed_source": "google_fr"
@@ -2197,14 +2223,14 @@
       "feed_source": "google_fr"
     },
     {
-      "id": "7158e1fcb17f",
-      "title": "Des cas de tuberculose après des vacances au Maroc inquiètent - Bladi.net",
-      "published": "2026-12-11T05:00:00+00:00",
-      "summary": "Des cas de tuberculose après des vacances au Maroc inquiètent&nbsp;&nbsp;Bladi.netCasablanca : Inauguration d’un Centre de Diagnostic et d’Expertise sur la Tuberculose et les Mycobactéries&nbsp;&nbsp;Maroc.maL’Espagne ouvre une enquête sanitaire sur un foyer de tuberculose bovine associé à des séjours au Maroc&nbsp;&nbsp;برلمان.كومUn rapport européen signale des cas de tuberculose bovine et en lie certains à la province de Taourirt&nbsp;&nbsp;هبة بريس",
+      "id": "39ecb19ecf7b",
+      "title": "« On voit arriver la grippe, elle est précoce cette année » : en Bretagne, l’arrivée des virus hivernaux se confirme - Le Télégramme",
+      "published": "2026-12-11T19:00:03+00:00",
+      "summary": "« On voit arriver la grippe, elle est précoce cette année » : en Bretagne, l’arrivée des virus hivernaux se confirme&nbsp;&nbsp;Le Télégramme",
       "sources": [
         {
-          "name": "Bladi.net",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdzdxdUEwdXd1RXNuY1pwOTU3VWhMWTdNYm9TT0x2aWEzVzM1dzk2UVpBWE9rZ2hHY3VEMUY0MDdLN3Q0amRBVTlnbXFMTlJsTW1QNW04WUVNSUtfX1FzUUlBeDRpSEp3MWk5Yjk5eUFSUFBPSnVpNk9Ka3pEc2taZw?oc=5"
+          "name": "Le Télégramme",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOamROQ2MyNWgtdHF3NzFpLXV2enBDalBqWXowRWFGVFM0ZE93bWo1OG9CNFdqd0FtZzREODFLOFNKVy1CMkhhMHdHaExOMjc3anp3cnh4WHRPX0ZEOER4YUxJNHZ2TWNYTEppUi1maHA3clM0WHNGa1RyOXNJSDhQb1RWckhDTTJrWjBQOHVXRmtDUlZGYU10aWo3cmZmRTR5YXpMZzcwWlQ3TXctZFA1TXpFX21fTzhXM3BsWEFlcDREZmJZZE9iaGY0LWg0NnEzb1NHSjRmb0s3TnRZYllvZHVoWGlmOUhj?oc=5"
         }
       ],
       "feed_source": "google_fr"
@@ -2262,19 +2288,6 @@
       "feed_source": "google_fr"
     },
     {
-      "id": "b80fa118585d",
-      "title": "Des chirurgiens opèrent une femme pour suspicion de hernie et découvrent un parasite de serpent - Le Monde.fr",
-      "published": "2026-12-08T11:19:31+00:00",
-      "summary": "Des chirurgiens opèrent une femme pour suspicion de hernie et découvrent un parasite de serpent&nbsp;&nbsp;Le Monde.fr",
-      "sources": [
-        {
-          "name": "Le Monde.fr",
-          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQNGVlVjN1NU5SMVNaRkMybThtekUteGZsY0R5cUlNX2hQZnhuQnB2b0padzJPLVdodWNLaVJjQ051NFNhSlJ2aThTbDZPa196WG1mT1JvTXRsR29QRTBZdXZpUFFqd1pIQlJSV0lRczVFYzlrYkVCVHA5Y1ZELTFMdExhenpiWU1aMzZlaGZ3NHJWMlhMaFllWHNIVDVyY0syaXoyclhXUUJBc2NOY2ZvTzBqbWtfVHRPMXZ5bHd5ZExPQ0Fmd0I1ZnI2c0NNRXd1blVFMnoyUUFFQS1JdkdPc0FTN2tUSnkzbjhHNU5FZFJKQ3IzS2JtSkM0OTVFNGgzRVFjbU9JQmZjbUdY?oc=5"
-        }
-      ],
-      "feed_source": "google_fr"
-    },
-    {
       "id": "d3fe0e767ba3",
       "title": "Boire du thé serait excellent pour le cœur, sauf si vous commettez cette erreur très répandue - Yahoo Life France",
       "published": "2026-12-10T19:36:00+00:00",
@@ -2327,19 +2340,6 @@
       "feed_source": "google_fr"
     },
     {
-      "id": "472e1042d971",
-      "title": "Santé : dans cet hôpital près de Rennes, cette nouvelle thérapie permet de traiter l'apnée du sommeil - Actu.fr",
-      "published": "2026-12-09T06:43:21+00:00",
-      "summary": "Santé : dans cet hôpital près de Rennes, cette nouvelle thérapie permet de traiter l'apnée du sommeil&nbsp;&nbsp;Actu.fr",
-      "sources": [
-        {
-          "name": "Actu.fr",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObEFKc1Ewajg2bnpjQjZKZzVfbWF4Q1B2N2dRMkZZWGxTdnlJYlFmd09yYllWRHFyMHZoVXV6WFp3SnZha3BXbWUzeVloRElwN2VsQ2J4ejJFanpnM19OYUZYMHJGVlBaSlp6bjRLRjhPeVJZY2EwOEFEcUpsVURZZDgtZUhhZ3VIMVdUc1ctbWw1QjN1bllseWtvM1VrdE40OGRfLTdUQTBUMXdNLUszTktHNUpmTVZpSnVjTWRndFc4VmlEWHpRZm5sb1pvQlgzRGhhMTRIUkpFa0R5QTVrNUtuVEZtTlhwWG1zdWxWQQ?oc=5"
-        }
-      ],
-      "feed_source": "google_fr"
-    },
-    {
       "id": "8d3e5368c8ee",
       "title": "Romain, 31 ans, vit avec un cancer incurable depuis ses 25 ans, mais un nouveau traitement lui redonne espoir : « Pour moi, c’est inimaginable » - RTL Info",
       "published": "2026-12-12T05:00:00+00:00",
@@ -2364,6 +2364,19 @@
         }
       ],
       "feed_source": "google_fr"
+    },
+    {
+      "id": "fe176039f566",
+      "title": "La edad de la primera menstruación se adelanta dos años - SINC",
+      "published": "2026-12-11T07:00:00+00:00",
+      "summary": "La edad de la primera menstruación se adelanta dos años&nbsp;&nbsp;SINCLa edad de la primera menstruación se adelanta casi dos años en las últimas generaciones&nbsp;&nbsp;RTVE.esLa primera menstruación llega dos años antes que hace ocho décadas, según un estudio liderado por la UV&nbsp;&nbsp;TelecincoEdad de la primera regla: se adelanta dos años en España&nbsp;&nbsp;Canarias en PlenoDocumenta estudio adelanto en edad de primera menstruación en España&nbsp;&nbsp;El punto crítico",
+      "sources": [
+        {
+          "name": "SINC",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVlJnbGdvTzExZzhSQkFSbUNVUVdoRld2bm9OeGwyYWlYYWtTc0ljc200bVprbF9jdkpmTEhmOGg1X2tzSlpfeGNEak9wMHdnUVNRTVp4NExYSE5kd2hXaTFDWjBFSTdZSDJhZVhtbjJjd2VHSlhfdlpLdGhQUm1JU2VzeGMxZUxJMkJHcjdpT25LQ3ZWb0E?oc=5"
+        }
+      ],
+      "feed_source": "google_es"
     },
     {
       "id": "cd4a3c79fe4e",
@@ -2392,14 +2405,14 @@
       "feed_source": "google_es"
     },
     {
-      "id": "7fd49646a2b3",
-      "title": "xCures y NeoGenomics presentan los resultados de dos estudios sobre cáncer de mama en el Simposio de San Antonio 2026 - MarketScreener España",
-      "published": "2026-12-11T18:30:00+00:00",
-      "summary": "xCures y NeoGenomics presentan los resultados de dos estudios sobre cáncer de mama en el Simposio de San Antonio 2026&nbsp;&nbsp;MarketScreener España",
+      "id": "849c2b60f921",
+      "title": "La gripe se duplica en una semana en España y llega la nueva variante de covid: cómo diferenciar cada una según los síntomas - 20 Minutos",
+      "published": "2026-12-12T06:48:41+00:00",
+      "summary": "La gripe se duplica en una semana en España y llega la nueva variante de covid: cómo diferenciar cada una según los síntomas&nbsp;&nbsp;20 MinutosLas infecciones respiratorias aceleran en España: los casos aumentan un 10% en solo una semana&nbsp;&nbsp;65 y másLa gripe en la Comunidad de Madrid ya supera el umbral epidémico&nbsp;&nbsp;TelemadridLa gripe llega tarde, pero fuerte: duplica sus casos en una semana y el pico de contagios apunta a las Navidades&nbsp;&nbsp;Redacción MédicaLos datos de l",
       "sources": [
         {
-          "name": "MarketScreener España",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcnZoWGpsMVQ3UEZHSHA2dzBYODhldFVoUWxTOVFjc1oyeTVFWGZjclBDaVpfY1RkbFlhcGpmUmstZ1ZVeWtad2xMMjFLUXVYQlNoVVJwTHVpNGNfVHBPakc2QjVkdmgybkhlUjNlb0xfbTlsVWxjcUhBOW5zOG1fd1JnU2FHWEsteV90R010T2FCU2NOeDNKSXVKYm9uQkpjcGIwR2JONC1RMG5kMlRIN1dhSHhzTmlqczBDYklNYms2ckh5SThPcXpfc0Fvc1QycmZuOW9HWF9GWEtOazI1ZzloS0VqNGFySHpjNA?oc=5"
+          "name": "20 Minutos",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWmVBaFBySlUxQnIxa01qRTNjVHJFalZ3LWZJeENMVzRFdUpWNVdfTXlVZXJOb1hWeWlYZWRhMWFaZUt2QTZreF82S3haNDhybFhqMUp0NkZqUlNwMkFFajVScUplYktGa2d4ZThqakN4bG02NmVOdW9wS0RYdWdycWVVMTlpM3JBNmhtVDJ0aHAzOGpEdDdtT2ZucThyWjkzUG8yN1g4V3VUWUItZHpPdm9lN2hGZXJ4V1JGMlhZTFByNmRNNTRvMmNpLUFuNnNYRDl2em41VHY?oc=5"
         }
       ],
       "feed_source": "google_es"
@@ -2431,6 +2444,19 @@
       "feed_source": "google_es"
     },
     {
+      "id": "7fd49646a2b3",
+      "title": "xCures y NeoGenomics presentan los resultados de dos estudios sobre cáncer de mama en el Simposio de San Antonio 2026 - MarketScreener España",
+      "published": "2026-12-11T18:30:00+00:00",
+      "summary": "xCures y NeoGenomics presentan los resultados de dos estudios sobre cáncer de mama en el Simposio de San Antonio 2026&nbsp;&nbsp;MarketScreener España",
+      "sources": [
+        {
+          "name": "MarketScreener España",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcnZoWGpsMVQ3UEZHSHA2dzBYODhldFVoUWxTOVFjc1oyeTVFWGZjclBDaVpfY1RkbFlhcGpmUmstZ1ZVeWtad2xMMjFLUXVYQlNoVVJwTHVpNGNfVHBPakc2QjVkdmgybkhlUjNlb0xfbTlsVWxjcUhBOW5zOG1fd1JnU2FHWEsteV90R010T2FCU2NOeDNKSXVKYm9uQkpjcGIwR2JONC1RMG5kMlRIN1dhSHhzTmlqczBDYklNYms2ckh5SThPcXpfc0Fvc1QycmZuOW9HWF9GWEtOazI1ZzloS0VqNGFySHpjNA?oc=5"
+        }
+      ],
+      "feed_source": "google_es"
+    },
+    {
       "id": "864dfd317011",
       "title": "Dr. Gustavo Galindo: «El trasplante capilar sin rapar permite a las mujeres recuperar el pelo largo» - OkDiario",
       "published": "2026-12-12T04:40:37+00:00",
@@ -2444,14 +2470,27 @@
       "feed_source": "google_es"
     },
     {
-      "id": "849c2b60f921",
-      "title": "La gripe se duplica en una semana en España y llega la nueva variante de covid: cómo diferenciar cada una según los síntomas - 20 Minutos",
-      "published": "2026-12-12T06:48:41+00:00",
-      "summary": "La gripe se duplica en una semana en España y llega la nueva variante de covid: cómo diferenciar cada una según los síntomas&nbsp;&nbsp;20 MinutosLa gripe en la Comunidad de Madrid ya supera el umbral epidémico&nbsp;&nbsp;TelemadridAumentan las infecciones respiratorias en Baleares: casi 400 casos por 100.000 habitantes&nbsp;&nbsp;Menorca - Es diariLa gripe, más baja que otras temporadas, empieza a despuntar y deja más del doble de contagios en solo una semana&nbsp;&nbsp;TelecincoLos datos de la",
+      "id": "9c20c6a186f4",
+      "title": "Sonia Vázquez, científica (Instituto de Salud Carlos III), sobre la nueva variante del covid: \"Es similar a otras variantes de ómicron pero con nuevas mutaciones\" - Vozpopuli",
+      "published": "2026-12-12T03:45:00+00:00",
+      "summary": "Sonia Vázquez, científica (Instituto de Salud Carlos III), sobre la nueva variante del covid: \"Es similar a otras variantes de ómicron pero con nuevas mutaciones\"&nbsp;&nbsp;VozpopuliAlerta por una nueva variante de COVID que se extiende por varios países: estos son sus síntomas&nbsp;&nbsp;LaSextaPerijove sigue a seis variantes de COVID que impulsaron olas en EE. UU.&nbsp;&nbsp;es.qz.comMalasia detecta la variante Perijove de COVID-19 y mantiene sus medidas de entrada&nbsp;&nbsp;https://fomoera.",
       "sources": [
         {
-          "name": "20 Minutos",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWmVBaFBySlUxQnIxa01qRTNjVHJFalZ3LWZJeENMVzRFdUpWNVdfTXlVZXJOb1hWeWlYZWRhMWFaZUt2QTZreF82S3haNDhybFhqMUp0NkZqUlNwMkFFajVScUplYktGa2d4ZThqakN4bG02NmVOdW9wS0RYdWdycWVVMTlpM3JBNmhtVDJ0aHAzOGpEdDdtT2ZucThyWjkzUG8yN1g4V3VUWUItZHpPdm9lN2hGZXJ4V1JGMlhZTFByNmRNNTRvMmNpLUFuNnNYRDl2em41VHY?oc=5"
+          "name": "Vozpopuli",
+          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPdkY4VS1nRmdRVlZkQUt4cWtQcDBLNmo0TGJsRHNJVWRMd1BYSnFrU1h4cXp6SmhGdndPeFl1VEtLNm9pUDduaFZRbHdTQ2VpazFMX2FFQTNwN3Z6cm5kSWcxMHdtVGlCQTJjbXEtQUhPZ0toYUN3NmswaVVPSHB3cHF5aDQ3NU1TdXdxMS1OZTFCeVBzT1VxZ2k3SWZZYl9YVl84THNxaEFnSUpnVGVKUl83YjFTU2lOUHh3WnkyT2F4VVRtYUJzdEoyeXlnS3BxZUlkWTN3alpTRUZLcmZ1MTN0R1N2T1Nmbk5Xa3czR3VNRDFwRGQ4X2NxYWlWZDc4S1VHZnQ4UHNoMENuUEZYWjUtWUdBT0xCVnhIMjVIemk1UdIBpwJBVV95cUxOUmo2M3pRckItZmQzZnkxb2ZnWHpLYVdibUxIdUd4MWFIZWQyQkVhMVRnWWE4SXNkMUtMU01zYjNWc0ZhTkN3aDdnUXFaR25JTWhrQ2tUR1ZrWkRETVBfNlJJMjJ1M1lYUzJ2SG9HMnc4dVRodzBmNnlfZjJmbFRWdXFwWXA4STZjOXRadG92NUdaWmJhdnA4MXBtQTBJUHIwVGpCOXE5bTRCbWx3Z2dWWHlKd3ZFRWdBSEozUGZ3MUF1anhNMUZxMk9QaWRiV1JEbmZscjc1aWxMallpM2ZMS3lRU1RKNHVLWXlfZ0FCZ0RqOFZ2c2cxYTZ0aEpfTEZoUW1FaXBTeEstTkNZbk9TVHZMOHJ1a1J2WmpYaUpxcks2N0dnWGhj?oc=5"
+        }
+      ],
+      "feed_source": "google_es"
+    },
+    {
+      "id": "24b2d9f7175a",
+      "title": "José Abellán, cardiólogo: “Hay nueve cosas que aumentan el riesgo de infarto y que casi nadie sabe, entre ellas una mala higiene dental, la disfunción eréctil y los anticonceptivos con estrógenos” - Vozpopuli",
+      "published": "2026-12-12T06:00:00+00:00",
+      "summary": "José Abellán, cardiólogo: “Hay nueve cosas que aumentan el riesgo de infarto y que casi nadie sabe, entre ellas una mala higiene dental, la disfunción eréctil y los anticonceptivos con estrógenos”&nbsp;&nbsp;VozpopuliLos seis factores que disparan el riesgo de sufrir un infarto&nbsp;&nbsp;Las ProvinciasJosé Abellán, cardiólogo: “Estas 9 cosas ponen en riesgo tu corazón y casi nadie lo sabe”&nbsp;&nbsp;InfobaeLos hábitos que aumentan el riesgo de infarto y que (casi) nadie sabe: un experto revela",
+      "sources": [
+        {
+          "name": "Vozpopuli",
+          "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNaGVpdWVUbS1jcV9Gek5LSVZtRkE0TmdCYktfV09LeXdXZnZaTE9MUmxtbnI1RjBvcURJUEhjLVNXcTdSYzNUSTdlcEVOOHp2Nm80TmhCcktWTURudmU5UTFFNW8xSTVmcU1RTjRPVnRNcFJ0cFRrZkRmN1JkWGRoZEFWTG84UDhEZ0JBcnU3ZXoweGdvUXJ6aVM5OXkzOGxWelM4ZUtibm5QWE5SZEhEa0I0WUUtdjJOYnZ3Y0pXaWFVWW0yLWRhZEF4WmdhMWVaY1ZqTzBBN19ZSjhsZERIU2dXVmpnNXpGLUI2WFF0LWQwSnIyTWdPLWtySm41LW5pX2lfWnNCNnpfWTVTd2xtZGFMa25nZU5MeHNiMnZOcWpNOGpwUFNDX1dmTVFmNVY3a1JfaGtKamVDZ3VpWjNKa3lGNENwNEZLTno3Y3VfZUbSAdYCQVVfeXFMT2YyLW0wMTEzMTQyckc4cGRfVnJvYllLU19xWldmZW5Halg5eG1tQ2NVZGpRbDkwR1R6TWFsNTJKei1ERnkzLWxVRXotalJYM0dkWEhDNmw3WVRoUVo5NVFxVjAxOU1WZ2x5c1JxY0hnZjFqZE1UUnlZTzJWWDF5Q0ljUU53bHJ5Sk1HNjdDOFUwOEh5SzloUU9QbEIyNmZEQVlNeHNSVGM5bzd6aGhYcDdFbDNRQll3UmU3eE9iVWR1eHlnaXhZYjJYd095TzVLRkVrVTBKenlBTUwxZWduYWhSMEVPZS05ZVdoVzdKczN6Y08wUUhna1Y2Z3VONnpvdVVzOS1rX0lRWkROVVdNZlpuOEVBNGZjbHh2LW9kMjVwUTR3WFFlbDN2dDhCak5LZUFCbFJFS2haVWhsN1dwc2h5d1NQOUR6c0txUFlfM1BoenQxa0p3?oc=5"
         }
       ],
       "feed_source": "google_es"
@@ -2470,14 +2509,14 @@
       "feed_source": "google_es"
     },
     {
-      "id": "24b2d9f7175a",
-      "title": "José Abellán, cardiólogo: “Hay nueve cosas que aumentan el riesgo de infarto y que casi nadie sabe, entre ellas una mala higiene dental, la disfunción eréctil y los anticonceptivos con estrógenos” - Vozpopuli",
-      "published": "2026-12-12T06:00:00+00:00",
-      "summary": "José Abellán, cardiólogo: “Hay nueve cosas que aumentan el riesgo de infarto y que casi nadie sabe, entre ellas una mala higiene dental, la disfunción eréctil y los anticonceptivos con estrógenos”&nbsp;&nbsp;VozpopuliLos hábitos que aumentan el riesgo de infarto y que (casi) nadie sabe: un experto revela qué señales deberían preocuparte&nbsp;&nbsp;Noticias de NavarraLos seis factores que disparan el riesgo de sufrir un infarto&nbsp;&nbsp;Las ProvinciasJosé Abellán, cardiólogo: “Estas 9 cosas pon",
+      "id": "8598000a278c",
+      "title": "Perimenopausia: el equilibrio energético se ve afectado - Univadis",
+      "published": "2026-12-10T12:32:16+00:00",
+      "summary": "Perimenopausia: el equilibrio energético se ve afectado&nbsp;&nbsp;UnivadisArrojan luz sobre problemas de salud metabólica en mujeres con menopausia&nbsp;&nbsp;IM FarmaciasVíctor Serrano, nutricionista: \"Ganar peso durante la menopausia no es algo inevitable, pero es una etapa en la que deben cambiarse ciertos hábitos\"&nbsp;&nbsp;COPE",
       "sources": [
         {
-          "name": "Vozpopuli",
-          "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNaGVpdWVUbS1jcV9Gek5LSVZtRkE0TmdCYktfV09LeXdXZnZaTE9MUmxtbnI1RjBvcURJUEhjLVNXcTdSYzNUSTdlcEVOOHp2Nm80TmhCcktWTURudmU5UTFFNW8xSTVmcU1RTjRPVnRNcFJ0cFRrZkRmN1JkWGRoZEFWTG84UDhEZ0JBcnU3ZXoweGdvUXJ6aVM5OXkzOGxWelM4ZUtibm5QWE5SZEhEa0I0WUUtdjJOYnZ3Y0pXaWFVWW0yLWRhZEF4WmdhMWVaY1ZqTzBBN19ZSjhsZERIU2dXVmpnNXpGLUI2WFF0LWQwSnIyTWdPLWtySm41LW5pX2lfWnNCNnpfWTVTd2xtZGFMa25nZU5MeHNiMnZOcWpNOGpwUFNDX1dmTVFmNVY3a1JfaGtKamVDZ3VpWjNKa3lGNENwNEZLTno3Y3VfZUbSAdYCQVVfeXFMT2YyLW0wMTEzMTQyckc4cGRfVnJvYllLU19xWldmZW5Halg5eG1tQ2NVZGpRbDkwR1R6TWFsNTJKei1ERnkzLWxVRXotalJYM0dkWEhDNmw3WVRoUVo5NVFxVjAxOU1WZ2x5c1JxY0hnZjFqZE1UUnlZTzJWWDF5Q0ljUU53bHJ5Sk1HNjdDOFUwOEh5SzloUU9QbEIyNmZEQVlNeHNSVGM5bzd6aGhYcDdFbDNRQll3UmU3eE9iVWR1eHlnaXhZYjJYd095TzVLRkVrVTBKenlBTUwxZWduYWhSMEVPZS05ZVdoVzdKczN6Y08wUUhna1Y2Z3VONnpvdVVzOS1rX0lRWkROVVdNZlpuOEVBNGZjbHh2LW9kMjVwUTR3WFFlbDN2dDhCak5LZUFCbFJFS2haVWhsN1dwc2h5d1NQOUR6c0txUFlfM1BoenQxa0p3?oc=5"
+          "name": "Univadis",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWDhWeVBKcDgzU1lialFjZmJaTjMtU2lOV1Z0Mm9mVWxZb1VKRUN2ck1YTGVtSURNU004NkpyOWt5TktQTF8xMmptdEtFX0lzaV9rNHpBQTlNVzJEUnpseTl4VEZ2N0NHOE9kNy1rSElUa2RKM1VqaUw3SnVpZF9ZUE5fVjd1OThtSUVpOUltTE9BMkpwNHcyRTIyYzhTWGRqYzRfZUZPQ3RoSE0?oc=5"
         }
       ],
       "feed_source": "google_es"
@@ -2587,14 +2626,14 @@
       "feed_source": "google_es"
     },
     {
-      "id": "04dec12c7fb6",
-      "title": "Infosalus.- CIBER avanza en hallazgo de perfiles personales de riesgo para mejor prevención en cáncer, con progreso en metabolómica - Notimérica",
-      "published": "2026-12-11T16:20:48+00:00",
-      "summary": "Infosalus.- CIBER avanza en hallazgo de perfiles personales de riesgo para mejor prevención en cáncer, con progreso en metabolómica&nbsp;&nbsp;Notimérica",
+      "id": "ae00ded208c6",
+      "title": "El CNIO participa en un consorcio europeo para desarrollar modelos que predigan la respuesta de los tumores cerebrales a los tratamientos - IM Médico",
+      "published": "2026-12-11T07:30:00+00:00",
+      "summary": "El CNIO participa en un consorcio europeo para desarrollar modelos que predigan la respuesta de los tumores cerebrales a los tratamientos&nbsp;&nbsp;IM MédicoEl CNIO participa en un consorcio internacional que busca personalizar el tratamiento contra este tipo de cáncer&nbsp;&nbsp;El ConfidencialReproducir en el laboratorio el tumor de cada paciente, un banco de pruebas contra el cáncer cerebral&nbsp;&nbsp;Heraldo de AragónCultivar el tumor de cada paciente como 'banco de pruebas': investigadore",
       "sources": [
         {
-          "name": "Notimérica",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNckd6cHNpcTB4Z1pNTEZVMUZQUDRxR1VLV1ktQ1ZTRHdOeUpCTUhmQ1JzT1RlMGFndy1CN0dFOE1KZjc1VWRyU3NySzFDMkpQWnpLaVJSdDNlN05wUWY2Y2NuTF9lbmhLQTZzYWxVeDExeXNFN3hwbVY1Sm9sVVFxZnZ5NGgyNS0tMFBYaHotLUJHMW1TZmRtZWNvb1FfZlBIbWk0RWtnUlAzNWwtYXFGbUVYMnpmTjBUbVJpX25BQlV3NFdpMWJtRlIzTjlEak11dWdGSFo1Rlh0bDJVWTJxN095Nk8wYlgzbldHbC1obW1xeWRXbTU0?oc=5"
+          "name": "IM Médico",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPc0JrcFBkbXpoQThESXpaOHJWYnU0N2UtRnlsVTcwSEUzckZOYXZsMzRRbkZYX0lYckE4aDZjb1BqbUk1S1ZfeVJlVVhMMFlPam0wTHd0R0pwX3hYSkNkZ2RpNWdlcTQxeGpPUHpCWlFndWtCUG9YMWNlOVBWREJ6ZnQ1R0owSk1jSmtrTEVpSkZFYlhBMGQ0LWNMOXk4ZHF1YnlvTm1BbXpma3BuRG1nUnF0TnpBSllUd0Vaa2p2eTlNRXfSAb4BQVVfeXFMTnFkcGtOWVVXa2o4c0VrUDFQekJfSnIyenBZWENXV1pJWHdMREx1dmdiTF9LenhIWVFkMU55OXlCQklIR3AyQXI0eE12T2hyU0paQ3c3dWx1T1JpWWhxREszQ2s3bHlYRU9GQW9aUWhXVGxtTHhMMUJKakF3NXlRMmZpSzl3RVhwRHpxbHowblRBOWZ3LWkxWUdMSkh1RVJsOVcwcDFWTF90dGlrZWNIUWxsSi1fZERadFdyZWZTQQ?oc=5"
         }
       ],
       "feed_source": "google_es"
@@ -2613,27 +2652,14 @@
       "feed_source": "google_es"
     },
     {
-      "id": "51527a0e5e38",
-      "title": "Nuevos hallazgos sobre la relación entre el estrés cotidiano y el nivel de glucosa en sangre - IM Farmacias",
-      "published": "2026-12-11T17:00:00+00:00",
-      "summary": "Nuevos hallazgos sobre la relación entre el estrés cotidiano y el nivel de glucosa en sangre&nbsp;&nbsp;IM Farmacias",
+      "id": "fef84d46af61",
+      "title": "Infosalus.- La SEOM reivindica el impacto de la investigación en la vida de los pacientes de cáncer - Notimérica",
+      "published": "2026-12-10T17:27:15+00:00",
+      "summary": "Infosalus.- La SEOM reivindica el impacto de la investigación en la vida de los pacientes de cáncer&nbsp;&nbsp;NotiméricaLa SEOM reivindica el impacto de la investigación en la vida de los pacientes de cáncer&nbsp;&nbsp;InfosalusLas cifras de más de medio siglo de avances contra el cáncer&nbsp;&nbsp;En PositivoLa SEOM destaca el impacto de la investigación en la evolución del cáncer durante los últimos 50 años&nbsp;&nbsp;IM MédicoLa SEOM destaca cómo la investigación ha mejorado la supervivencia",
       "sources": [
         {
-          "name": "IM Farmacias",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeVlCd3ZQeHQ3aW8zbjV5Tkl1Yk1jQUliUGlJVEZoU3dPd2VRUEI5VTFjZ2hLaVBXaWpKNElrbGs0TkpaZkltLTNhckN2clMzVFgzUmRubzljbEZpYlY5akFsMWpDZ2ZZd1JBbUtKbnNBb0xLRFpBLVRFVVdMWjNwV3oxVlFZR0QtSTUzOS10ZmFvdW1BQW5YZGRYNkRXbVZoQnRIUWJ5N3pxRzVld1h0OTAwM0nSAa8BQVVfeXFMTXRVeWVhcjcyck9OOVZOTlVSd0pyTHZtbk5OVXJOUGJfcnJ1S1ZxZEZFNTJJcXNLT3lNa1dJcWN5cW1rN21DblB3cWp4QUt6NEk3a3VTVklXdlB2MnB2dmVRWEgxeFpka0VwbFlWUVRkT0NNRVdGTkhSOVFjMHEyQTJBWWVHeUxTZ3lfNF81dVlCcXpVUXhXRnlQenRZaTNWZjMySVk2VV94TVBqbVFhUQ?oc=5"
-        }
-      ],
-      "feed_source": "google_es"
-    },
-    {
-      "id": "20f71540f66e",
-      "title": "El CNIO participa en un consorcio europeo para personalizar el tratamiento de tumores cerebrales - Revista Pharma Market",
-      "published": "2026-12-10T17:00:00+00:00",
-      "summary": "El CNIO participa en un consorcio europeo para personalizar el tratamiento de tumores cerebrales&nbsp;&nbsp;Revista Pharma MarketEl CNIO participa en un consorcio internacional que busca personalizar el tratamiento contra este tipo de cáncer&nbsp;&nbsp;El ConfidencialReproducir en el laboratorio el tumor de cada paciente, un banco de pruebas contra el cáncer cerebral&nbsp;&nbsp;Heraldo de AragónCultivar el tumor de cada paciente como 'banco de pruebas': investigadores europeos buscan los fármaco",
-      "sources": [
-        {
-          "name": "Revista Pharma Market",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcG93anhYZDJaZ2dBMURwMnlWZE5rMWNjYzdIaFMyTk5hdkFwMGRXRlRkNVhucDZ5TC1QLWMzMVFnX3hoN1RpU3IwTmIyUFJZWXlOcExGSmtycVJFR1drcEZ0U01pRGV2ZGdjN3FEUEtYREJQc2JtX1d3X1htcEprRnNIZWloYmhZU3EtWk52UFV5X081WklUZ2d3TklrZHV3c09xSkZxQnZ6c01nQWpXMzlqVVhpWk1BMEs4WA?oc=5"
+          "name": "Notimérica",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR1BGQlhvMkk2X1JjdE01eUg1TE1wMkFlQ1llaTI4NjhFSmxUcVNvcW1tVF85ZUQ4aVlMekVmeU9rdGFRWHd4WVF3d1AtaFlwa0h4MFp4cGlQem50X1A4aVR0SUhTbWNIZ1gxVHVJS1R0X041S1M3T29nZ1RKMEprWXBIOTN6LVRkeGUwaGNQaXlucmdab1lPcEJ5aURqZFNab192Mld5NUdvTl8zT0tSdjc2RVhmMzBtcGZrbENYbjNTY0J5Z1VPcw?oc=5"
         }
       ],
       "feed_source": "google_es"
@@ -2647,19 +2673,6 @@
         {
           "name": "IM Médico",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGd0LU54Sk5CM2VJblFKQ0hHUDBoTlZodzlwRmc4WTRrRnBfX05MaXZ1MTgyd2pLc3RzdTRsYmpIUkcyV05UZFg2YmFPX2hrbGZTTkNRakdkSXppSXdxdFBwamlGVmt2Tk5HbllvMXhLcWZFYjlQd2V5TFFrcXZLMDVyV1BPTzdFaTdESVkyYTIxYnY5SGF0Rm9aRVJtNDdYaHlCT2dPcW5ES3JFM0NtMDNuaTQ0MHZCRThoaVVn0gG4AUFVX3lxTE9vbTZWcUxYNUp1cmhYdXdUenVIU2pELTFNYkwzZ3lHUTRlTEYwTmxqdzFQYXNwYzd6UmhLbUZPTHB5UUlTdmlEQlhMUHQ4OEY4djY0SWZCV1UxcnYyMzN2UFRsUUg3ZDROSnNDWVNNeG82Vzh4Wml3MnhBRjFjZVlDYkZOVWlRdlAxSUdrVWNycE0xZUE2ZXBsVEx3R0ZhM3hGV2stN3p6NGNtVkxXR0tMN08yc2hHTE0?oc=5"
-        }
-      ],
-      "feed_source": "google_es"
-    },
-    {
-      "id": "cc87d233c024",
-      "title": "Osakidetza alerta del aumento de la gripe en Euskadi y pide acelerar la vacunación antes de Navidad - ConSalud",
-      "published": "2026-12-10T16:40:38+00:00",
-      "summary": "Osakidetza alerta del aumento de la gripe en Euskadi y pide acelerar la vacunación antes de Navidad&nbsp;&nbsp;ConSaludOsakidetza avisa de que la gripe ya supera el umbral epidémico en urgencias y señala cuándo llegará el pico en Euskadi&nbsp;&nbsp;El Diario VascoEuskadi alcanza los 87,59 casos de gripe por 100.000 habitantes y la atención en Urgencias supera el umbral epidémico&nbsp;&nbsp;Europa PressNuevo llamamiento a vacunarse de gripe con Álava muy baja&nbsp;&nbsp;Norte ExprésLa gripe tendr",
-      "sources": [
-        {
-          "name": "ConSalud",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNnRLamwwTmRaUmh6amZOc3daTk1pR2JzZm1DU2Fzd3RoZnJJLVczMGxzbThWLUVRRDROS0s2MUp2ZUlENVRkNmNFVzBiZ1A3S280ZmdWY1c5WmRCa1FlV01JR0tUaTFyakRBSEowWWFXek83bWRwNUFyZ0FhNnFhbG9UbDBJWDRTZkhVNU8xM2x0SXNpUGdhekZsNTR4MzBGZUFHTDQ5N0xGNGV1SnNFWHAzSTFfLXFuZ1ZOU1JhVjhUSV84d2xmV1JGOG9YYXd2OXNwVTFNRm8xRnlHOFNmdTFWNFI?oc=5"
         }
       ],
       "feed_source": "google_es"
@@ -2704,40 +2717,27 @@
       "feed_source": "google_es"
     },
     {
-      "id": "fef84d46af61",
-      "title": "Infosalus.- La SEOM reivindica el impacto de la investigación en la vida de los pacientes de cáncer - Notimérica",
-      "published": "2026-12-10T17:27:15+00:00",
-      "summary": "Infosalus.- La SEOM reivindica el impacto de la investigación en la vida de los pacientes de cáncer&nbsp;&nbsp;NotiméricaLa SEOM reivindica el impacto de la investigación en la vida de los pacientes de cáncer&nbsp;&nbsp;InfosalusLas cifras de más de medio siglo de avances contra el cáncer&nbsp;&nbsp;En PositivoLa SEOM destaca el impacto de la investigación en la evolución del cáncer durante los últimos 50 años&nbsp;&nbsp;IM MédicoLa SEOM destaca cómo la investigación ha mejorado la supervivencia",
+      "id": "9e6f52b8929d",
+      "title": "CIBERESP avanza en perfiles individuales de riesgo de cáncer con estudios metabolómicos - Demócrata",
+      "published": "2026-12-11T16:06:34+00:00",
+      "summary": "CIBERESP avanza en perfiles individuales de riesgo de cáncer con estudios metabolómicos&nbsp;&nbsp;Demócrata",
       "sources": [
         {
-          "name": "Notimérica",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR1BGQlhvMkk2X1JjdE01eUg1TE1wMkFlQ1llaTI4NjhFSmxUcVNvcW1tVF85ZUQ4aVlMekVmeU9rdGFRWHd4WVF3d1AtaFlwa0h4MFp4cGlQem50X1A4aVR0SUhTbWNIZ1gxVHVJS1R0X041S1M3T29nZ1RKMEprWXBIOTN6LVRkeGUwaGNQaXlucmdab1lPcEJ5aURqZFNab192Mld5NUdvTl8zT0tSdjc2RVhmMzBtcGZrbENYbjNTY0J5Z1VPcw?oc=5"
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcTlTS0x2eElvdGxmLTRsQ0ZXUFdHRlFWUnBLUW5BSktLOTFVQzMyYWRRcHJabG5wT2EzOXNJSFhOX2JvQ3RLdDhONTNBVWQwX1VJRWhIUWQ1UnloV2V2UzhIc1ZtRHJhX2xmdUdROFluVTRqQ3AwOE1mdmtGVk4yeDFaS1lhUnR4OXJhdU93Tk11UzYwZTZkWk9XUEZNQXFEX3o1NklkZ0V4SVd5SWctWlFFVHAwR2dBV3M0bXR30gHDAUFVX3lxTE1ZQkhWZWRZakY4Q3RreE1tM01obzIxZkxvNURMSjZaXzk4VE1HUGswa203RHZCdDRSUGRDekV2Qmd1SU5wU2NKWjk1S3ppalNPWUFXNmhYa3dwVUkyYy1rWER3WmtWSVJzZjdzTS1kZEVodnV6NHRLQWtnc0xoNzVrTzFEbk1Td1FyYXhRdDlfQTc0RmhTTk83bHc5UGtIblQzbTRyLXF2M2QxaS1NNThKeGZwQXVCSnlKeGdmbVNwQnVrbw?oc=5"
         }
       ],
       "feed_source": "google_es"
     },
     {
-      "id": "278441724298",
-      "title": "Desarrollan un vendaje que usa electricidad para curar las heridas más rápido - National Geographic España",
-      "published": "2026-12-11T11:35:00+00:00",
-      "summary": "Desarrollan un vendaje que usa electricidad para curar las heridas más rápido&nbsp;&nbsp;National Geographic EspañaUna innovadora gasa inteligente convierte el movimiento del cuerpo en impulsos eléctricos para curar heridas más rápido&nbsp;&nbsp;El PeriódicoDesarrollaron una gasa que acelera la cicatrización de heridas usando los movimientos del cuerpo&nbsp;&nbsp;Infobae",
+      "id": "51527a0e5e38",
+      "title": "Nuevos hallazgos sobre la relación entre el estrés cotidiano y el nivel de glucosa en sangre - IM Farmacias",
+      "published": "2026-12-11T17:00:00+00:00",
+      "summary": "Nuevos hallazgos sobre la relación entre el estrés cotidiano y el nivel de glucosa en sangre&nbsp;&nbsp;IM Farmacias",
       "sources": [
         {
-          "name": "National Geographic España",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS2VSSlVIblhpX19vazhRcXNUSDBuYjJlUXd6YlRiZDdraVZTRHF3T0lwOFc3c1gzZG5OVnRxUEZIQ2tyR01xcDNBYTVVZHFTcmZOU1R2VWVnMUdtTktMVFQ2SjFBcVd5a1g5b21VRlVoRVNaZ05GTW90cVp3YUpGOEFTd2ZYMHlSOXFGUWtMY0RwLUIydGEwUm5lUm1Ra2tJeWxETzFPNFZWb0h2LVdhTmZXWk5iV2psTjdadGcwZlFFLTg?oc=5"
-        }
-      ],
-      "feed_source": "google_es"
-    },
-    {
-      "id": "494703ffed77",
-      "title": "Crean una herramienta que detecta en ratones tumores muy pequeños a través de la orina - Salud a Diario",
-      "published": "2026-12-11T09:29:23+00:00",
-      "summary": "Crean una herramienta que detecta en ratones tumores muy pequeños a través de la orina&nbsp;&nbsp;Salud a DiarioVer más titulares y perspectivas en Google News",
-      "sources": [
-        {
-          "name": "Salud a Diario",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd19GSmRWLVVmeTJmMERsUzZEY1pEVEJoWnlxMWt3UzlqLWswSDMyQmtxRTVUODAxYzQtYXVyeXo0XzZickotSi1icEhSNDVqZ1kxMThaRVBGRTB3N3ptempnSEpGU29nSGljRFZGczQxbm0zVVNkNXFxZllqc2hJanpVR1J6TFJpcUlxcnJzTWlhZV9SR3VOZmVwZmhENTh5VFBfbkMwSGVqdnhwbUdRMW9FS0V3eGRNMUFoZ1UycnlOZVRsNHFiag?oc=5"
+          "name": "IM Farmacias",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeVlCd3ZQeHQ3aW8zbjV5Tkl1Yk1jQUliUGlJVEZoU3dPd2VRUEI5VTFjZ2hLaVBXaWpKNElrbGs0TkpaZkltLTNhckN2clMzVFgzUmRubzljbEZpYlY5akFsMWpDZ2ZZd1JBbUtKbnNBb0xLRFpBLVRFVVdMWjNwV3oxVlFZR0QtSTUzOS10ZmFvdW1BQW5YZGRYNkRXbVZoQnRIUWJ5N3pxRzVld1h0OTAwM0nSAa8BQVVfeXFMTXRVeWVhcjcyck9OOVZOTlVSd0pyTHZtbk5OVXJOUGJfcnJ1S1ZxZEZFNTJJcXNLT3lNa1dJcWN5cW1rN21DblB3cWp4QUt6NEk3a3VTVklXdlB2MnB2dmVRWEgxeFpka0VwbFlWUVRkT0NNRVdGTkhSOVFjMHEyQTJBWWVHeUxTZ3lfNF81dVlCcXpVUXhXRnlQenRZaTNWZjMySVk2VV94TVBqbVFhUQ?oc=5"
         }
       ],
       "feed_source": "google_es"
@@ -2756,6 +2756,19 @@
       "feed_source": "google_es"
     },
     {
+      "id": "494703ffed77",
+      "title": "Crean una herramienta que detecta en ratones tumores muy pequeños a través de la orina - Salud a Diario",
+      "published": "2026-12-11T09:29:23+00:00",
+      "summary": "Crean una herramienta que detecta en ratones tumores muy pequeños a través de la orina&nbsp;&nbsp;Salud a DiarioVer más titulares y perspectivas en Google News",
+      "sources": [
+        {
+          "name": "Salud a Diario",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd19GSmRWLVVmeTJmMERsUzZEY1pEVEJoWnlxMWt3UzlqLWswSDMyQmtxRTVUODAxYzQtYXVyeXo0XzZickotSi1icEhSNDVqZ1kxMThaRVBGRTB3N3ptempnSEpGU29nSGljRFZGczQxbm0zVVNkNXFxZllqc2hJanpVR1J6TFJpcUlxcnJzTWlhZV9SR3VOZmVwZmhENTh5VFBfbkMwSGVqdnhwbUdRMW9FS0V3eGRNMUFoZ1UycnlOZVRsNHFiag?oc=5"
+        }
+      ],
+      "feed_source": "google_es"
+    },
+    {
       "id": "eb3fac501819",
       "title": "Luz verde a Zendal para mejorar la vacuna de lengua azul - Atlántico",
       "published": "2026-12-12T06:10:00+00:00",
@@ -2769,19 +2782,6 @@
       "feed_source": "google_es"
     },
     {
-      "id": "edf950aba2f4",
-      "title": "Ozempic y Mounjaro: ¿han acabado con la cirugía bariátrica? - Salud a Diario",
-      "published": "2026-12-11T16:00:41+00:00",
-      "summary": "Ozempic y Mounjaro: ¿han acabado con la cirugía bariátrica?&nbsp;&nbsp;Salud a DiarioEl cuerpo no olvida: estrategias para mantener el peso tras dejar los fármacos GLP-1&nbsp;&nbsp;The ConversationMedicamentos para adelgazar: los riesgos que se deben conocer antes de utilizar estos tratamientos&nbsp;&nbsp;Diario Las Américas",
-      "sources": [
-        {
-          "name": "Salud a Diario",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeDRQT21uRUJycXBENUw5VjA5LXpfQ3V4cGgzNVRTWURKS0VUS0xvNXc1Mzk1V3JFRzB5MDhFVU1teGVENG1SZWp5eldyT19NMEJZbUVvSkFlcTVWWndUTGp6M1BZMXdiNDI0Zzl6TWlpY0FJVEF0QTFZUExXRS1EVTZla0FBX2VCLWUwWg?oc=5"
-        }
-      ],
-      "feed_source": "google_es"
-    },
-    {
       "id": "59762f524a04",
       "title": "Un análisis del tumor podría evitar parte de la quimioterapia a algunas pacientes con cáncer de mama triple negativo - Infosalus",
       "published": "2026-12-11T06:14:50+00:00",
@@ -2790,6 +2790,19 @@
         {
           "name": "Infosalus",
           "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZjRPWDFXVjFhZ0RuV25IVGFCa2Q1dTdYbkpyZzc3empDNHhoZXZab1lTb2psWFBIc08ydTNMd183blh0QjVQeHE3U1c5NkpqZVBNNjhjNmVaNFgtNWxnREY5RnRsdG1zQTZhOXR6bmU1Z0dRQVZuRXhLb1NBSDFCMEZuVzgzNWRFZ1ZjT0NDcEtKTEFNTGNWMU56QXd5ZC1xVmZzeUNtSVlpQ1BEbWxrZFRDMlRRcWxKQjBfcWdRMjdIYXA0Vzc1LUU4UlA5UEVKdFVDUlpBSzZKX0VrcUFrY2x0MGkwUm9uSXlFdkFQSVN4b3F2di1xQmhoZkQ?oc=5"
+        }
+      ],
+      "feed_source": "google_es"
+    },
+    {
+      "id": "278441724298",
+      "title": "Desarrollan un vendaje que usa electricidad para curar las heridas más rápido - National Geographic España",
+      "published": "2026-12-11T11:35:00+00:00",
+      "summary": "Desarrollan un vendaje que usa electricidad para curar las heridas más rápido&nbsp;&nbsp;National Geographic EspañaUna innovadora gasa inteligente convierte el movimiento del cuerpo en impulsos eléctricos para curar heridas más rápido&nbsp;&nbsp;El PeriódicoDesarrollaron una gasa que acelera la cicatrización de heridas usando los movimientos del cuerpo&nbsp;&nbsp;Infobae",
+      "sources": [
+        {
+          "name": "National Geographic España",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS2VSSlVIblhpX19vazhRcXNUSDBuYjJlUXd6YlRiZDdraVZTRHF3T0lwOFc3c1gzZG5OVnRxUEZIQ2tyR01xcDNBYTVVZHFTcmZOU1R2VWVnMUdtTktMVFQ2SjFBcVd5a1g5b21VRlVoRVNaZ05GTW90cVp3YUpGOEFTd2ZYMHlSOXFGUWtMY0RwLUIydGEwUm5lUm1Ra2tJeWxETzFPNFZWb0h2LVdhTmZXWk5iV2psTjdadGcwZlFFLTg?oc=5"
         }
       ],
       "feed_source": "google_es"
@@ -2829,6 +2842,32 @@
         {
           "name": "Univadis",
           "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV2RvN0lVUHpJRlVxYVdTNkQyMVRfclg4VV84RkhhWkpRdUVrMUdSS2xqVUU1M3dXRXVsU0lGRlc1cGhkellWM2VpZmhSUEZJTWUtZ1o5aXNHaUdtcVl5dG9uNGQ2UGpiVHdEX3YwREpmQnhIcHc1aGlxakJCOWJHa2VnSWV4cXNfbC1Ta29KTG9MVnlVZGVybmRHZ0Q5MEtsRHhMUjdYMmZ5OEpWdFpJajlfVE9wZEllM01kcl9ZUVhsejZCSXUzdzRoYTNIVHRvcU1sM0R2dVdEVWhiVHFhdXRjRQ?oc=5"
+        }
+      ],
+      "feed_source": "google_es"
+    },
+    {
+      "id": "cc87d233c024",
+      "title": "Osakidetza alerta del aumento de la gripe en Euskadi y pide acelerar la vacunación antes de Navidad - ConSalud",
+      "published": "2026-12-10T16:40:38+00:00",
+      "summary": "Osakidetza alerta del aumento de la gripe en Euskadi y pide acelerar la vacunación antes de Navidad&nbsp;&nbsp;ConSaludOsakidetza avisa de que la gripe ya supera el umbral epidémico en urgencias y señala cuándo llegará el pico en Euskadi&nbsp;&nbsp;El Diario VascoEuskadi alcanza los 87,59 casos de gripe por 100.000 habitantes y la atención en Urgencias supera el umbral epidémico&nbsp;&nbsp;Europa PressNuevo llamamiento a vacunarse de gripe con Álava muy baja&nbsp;&nbsp;Norte ExprésLa gripe tendr",
+      "sources": [
+        {
+          "name": "ConSalud",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNnRLamwwTmRaUmh6amZOc3daTk1pR2JzZm1DU2Fzd3RoZnJJLVczMGxzbThWLUVRRDROS0s2MUp2ZUlENVRkNmNFVzBiZ1A3S280ZmdWY1c5WmRCa1FlV01JR0tUaTFyakRBSEowWWFXek83bWRwNUFyZ0FhNnFhbG9UbDBJWDRTZkhVNU8xM2x0SXNpUGdhekZsNTR4MzBGZUFHTDQ5N0xGNGV1SnNFWHAzSTFfLXFuZ1ZOU1JhVjhUSV84d2xmV1JGOG9YYXd2OXNwVTFNRm8xRnlHOFNmdTFWNFI?oc=5"
+        }
+      ],
+      "feed_source": "google_es"
+    },
+    {
+      "id": "edf950aba2f4",
+      "title": "Ozempic y Mounjaro: ¿han acabado con la cirugía bariátrica? - Salud a Diario",
+      "published": "2026-12-11T16:00:41+00:00",
+      "summary": "Ozempic y Mounjaro: ¿han acabado con la cirugía bariátrica?&nbsp;&nbsp;Salud a DiarioEl cuerpo no olvida: estrategias para mantener el peso tras dejar los fármacos GLP-1&nbsp;&nbsp;The ConversationMedicamentos para adelgazar: los riesgos que se deben conocer antes de utilizar estos tratamientos&nbsp;&nbsp;Diario Las Américas",
+      "sources": [
+        {
+          "name": "Salud a Diario",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeDRQT21uRUJycXBENUw5VjA5LXpfQ3V4cGgzNVRTWURKS0VUS0xvNXc1Mzk1V3JFRzB5MDhFVU1teGVENG1SZWp5eldyT19NMEJZbUVvSkFlcTVWWndUTGp6M1BZMXdiNDI0Zzl6TWlpY0FJVEF0QTFZUExXRS1EVTZla0FBX2VCLWUwWg?oc=5"
         }
       ],
       "feed_source": "google_es"
@@ -2899,45 +2938,6 @@
       "feed_source": "google_es"
     },
     {
-      "id": "9c20c6a186f4",
-      "title": "Sonia Vázquez, científica (Instituto de Salud Carlos III), sobre la nueva variante del covid: \"Es similar a otras variantes de ómicron pero con nuevas mutaciones\" - Vozpopuli",
-      "published": "2026-12-12T03:45:00+00:00",
-      "summary": "Sonia Vázquez, científica (Instituto de Salud Carlos III), sobre la nueva variante del covid: \"Es similar a otras variantes de ómicron pero con nuevas mutaciones\"&nbsp;&nbsp;VozpopuliDe ómicron a Perijove: la nueva variante más contagiosa de coronavirus que vigila la OMS&nbsp;&nbsp;RTVE.esQué se sabe de Perijove, la nueva variante del coronavirus bajo vigilancia de la OMS que ya circula en España&nbsp;&nbsp;El ConfidencialCómo saber si tengo gripe o Perijove, la nueva variante del Covid-19 en Es",
-      "sources": [
-        {
-          "name": "Vozpopuli",
-          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPdkY4VS1nRmdRVlZkQUt4cWtQcDBLNmo0TGJsRHNJVWRMd1BYSnFrU1h4cXp6SmhGdndPeFl1VEtLNm9pUDduaFZRbHdTQ2VpazFMX2FFQTNwN3Z6cm5kSWcxMHdtVGlCQTJjbXEtQUhPZ0toYUN3NmswaVVPSHB3cHF5aDQ3NU1TdXdxMS1OZTFCeVBzT1VxZ2k3SWZZYl9YVl84THNxaEFnSUpnVGVKUl83YjFTU2lOUHh3WnkyT2F4VVRtYUJzdEoyeXlnS3BxZUlkWTN3alpTRUZLcmZ1MTN0R1N2T1Nmbk5Xa3czR3VNRDFwRGQ4X2NxYWlWZDc4S1VHZnQ4UHNoMENuUEZYWjUtWUdBT0xCVnhIMjVIemk1UdIBpwJBVV95cUxOUmo2M3pRckItZmQzZnkxb2ZnWHpLYVdibUxIdUd4MWFIZWQyQkVhMVRnWWE4SXNkMUtMU01zYjNWc0ZhTkN3aDdnUXFaR25JTWhrQ2tUR1ZrWkRETVBfNlJJMjJ1M1lYUzJ2SG9HMnc4dVRodzBmNnlfZjJmbFRWdXFwWXA4STZjOXRadG92NUdaWmJhdnA4MXBtQTBJUHIwVGpCOXE5bTRCbWx3Z2dWWHlKd3ZFRWdBSEozUGZ3MUF1anhNMUZxMk9QaWRiV1JEbmZscjc1aWxMallpM2ZMS3lRU1RKNHVLWXlfZ0FCZ0RqOFZ2c2cxYTZ0aEpfTEZoUW1FaXBTeEstTkNZbk9TVHZMOHJ1a1J2WmpYaUpxcks2N0dnWGhj?oc=5"
-        }
-      ],
-      "feed_source": "google_es"
-    },
-    {
-      "id": "5e253a7544f9",
-      "title": "Una empresa de Estados Unidos anuncia 'el fin del envejecimiento': Todo lo que se sabe sobre la promesa de fabricar células madre a gran escala - National Geographic España",
-      "published": "2026-12-10T12:00:00+00:00",
-      "summary": "Una empresa de Estados Unidos anuncia 'el fin del envejecimiento': Todo lo que se sabe sobre la promesa de fabricar células madre a gran escala&nbsp;&nbsp;National Geographic España",
-      "sources": [
-        {
-          "name": "National Geographic España",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ2cteVlOQTBTUjFDZjhpZEhoQUtpalhQNmxSYnFRZDZKN3ZiakkzaS0zOHBfcFgwTUt2ZkMzOE5rOWZDNGRLcHQwYm4zS3RsVHU5dG9ISzRLOG5WdUZxRGF6eUI4YnM1OHFvRlN0VnRoZ0UwUEg5WnNucHAyaVZMb0xwSXd2aC1wTmQzcGtkRHRCSmNWajhvZHkyU3lsRFNNb2tHQjhDUzZGcFNqV2V4OEZWZFVLUQ?oc=5"
-        }
-      ],
-      "feed_source": "google_es"
-    },
-    {
-      "id": "8598000a278c",
-      "title": "Perimenopausia: el equilibrio energético se ve afectado - Univadis",
-      "published": "2026-12-10T12:32:16+00:00",
-      "summary": "Perimenopausia: el equilibrio energético se ve afectado&nbsp;&nbsp;UnivadisArrojan luz sobre problemas de salud metabólica en mujeres con menopausia&nbsp;&nbsp;IM MédicoVíctor Serrano, nutricionista: \"Ganar peso durante la menopausia no es algo inevitable, pero es una etapa en la que deben cambiarse ciertos hábitos\"&nbsp;&nbsp;COPE",
-      "sources": [
-        {
-          "name": "Univadis",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWDhWeVBKcDgzU1lialFjZmJaTjMtU2lOV1Z0Mm9mVWxZb1VKRUN2ck1YTGVtSURNU004NkpyOWt5TktQTF8xMmptdEtFX0lzaV9rNHpBQTlNVzJEUnpseTl4VEZ2N0NHOE9kNy1rSElUa2RKM1VqaUw3SnVpZF9ZUE5fVjd1OThtSUVpOUltTE9BMkpwNHcyRTIyYzhTWGRqYzRfZUZPQ3RoSE0?oc=5"
-        }
-      ],
-      "feed_source": "google_es"
-    },
-    {
       "id": "b1dfc019c996",
       "title": "Dolor lumbar en mujeres: por qué el riesgo se dispara después de los 40 - El Diario NY",
       "published": "2026-12-11T03:18:00+00:00",
@@ -2946,6 +2946,19 @@
         {
           "name": "El Diario NY",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR2xxRTRNVllCeklEZFJyX09TUmxDSjNiOERQd1Nyd0ZockFGRk5rdkFBLU83bEJlTVJQZjgtSlI2dG1VTzVOQ1p4VEpRcHRZVjdvc3VlMkFsYUJFam5LY0NjZjNEdGlVbU9jY0xCcHRhS3ltVDdSOUp1Sk9zQThFRFFhVjJUR1ZBYm9WdDItS1d5QlVPSThpWGNiSThOeWZsdGoxNmxSS2g?oc=5"
+        }
+      ],
+      "feed_source": "google_es"
+    },
+    {
+      "id": "755922b85fc1",
+      "title": "Todo lo que se sabe de Perijove, la nueva variante de Covid que viene de ómicron y que ya vigila la OMS - Onda Cero",
+      "published": "2026-12-11T11:54:52+00:00",
+      "summary": "Todo lo que se sabe de Perijove, la nueva variante de Covid que viene de ómicron y que ya vigila la OMS&nbsp;&nbsp;Onda CeroVer más titulares y perspectivas en Google News",
+      "sources": [
+        {
+          "name": "Onda Cero",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV2JvbDNrbDZjek1GSHc4WnRqTzNSWllJSHl5Sk44SDU1LUJFLUdPRTIxazJBZ0lURHpWTmRucXZhOTlXaktsNFhOcmJsanN5NS0tNmVrQllHZGdQT1lTZkhacXBaQ3FmakU5SlJBS1R0cllmcEduck1vWk82Q1oxcV9OUDNEZTdOWmc5Tm5uakpnQWJUSkJ5eHFISGc4b3RvY1dLTTQ4RkxiSkFwRlp1YlJmSWJZVTVhOElDU0QtcklEVHJzZ1pWNjlMS19rUmhzWWxGZlhQTjdSNTBXZF9EOHprSHcydGcwbS10Ng?oc=5"
         }
       ],
       "feed_source": "google_es"
@@ -3006,7 +3019,7 @@
       "id": "a55141cc6ac0",
       "title": "Influenza e Covid: già quasi 4 milioni gli italiani a letto, “Il picco si avvicina e saranno feste difficili” - Il Sole 24 ORE",
       "published": "2026-12-11T19:13:20+00:00",
-      "summary": "Influenza e Covid: già quasi 4 milioni gli italiani a letto, “Il picco si avvicina e saranno feste difficili”&nbsp;&nbsp;Il Sole 24 ORECovid e influenza, quali virus circolano e a che punto sono le vaccinazioni&nbsp;&nbsp;Doctor33Influenza e virus respiratori: sfiorati i 4 milioni di casi in Italia. Cresce la variante Covid PJ.2.1&nbsp;&nbsp;Corriere della SeraInfluenza, in aumento le infezioni respiratorie: come difendersi&nbsp;&nbsp;Sky TG24Influenza, cresce la variante Covid PJ.2.1: picco tra",
+      "summary": "Influenza e Covid: già quasi 4 milioni gli italiani a letto, “Il picco si avvicina e saranno feste difficili”&nbsp;&nbsp;Il Sole 24 ORECovid e influenza, quali virus circolano e a che punto sono le vaccinazioni&nbsp;&nbsp;Doctor33Influenza, in aumento le infezioni respiratorie: come difendersi&nbsp;&nbsp;Sky TG24Influenza e virus respiratori: sfiorati i 4 milioni di casi in Italia. Cresce la variante Covid PJ.2.1&nbsp;&nbsp;Corriere della SeraInfluenza, cresce la variante Covid PJ.2.1: picco tra",
       "sources": [
         {
           "name": "Il Sole 24 ORE",
@@ -3019,7 +3032,7 @@
       "id": "7b660f475ed6",
       "title": "Diabete di tipo 2, mangiare in una finestra di nove ore può migliorare il controllo della glicemia - Sanità Informazione",
       "published": "2026-12-09T11:47:00+00:00",
-      "summary": "Diabete di tipo 2, mangiare in una finestra di nove ore può migliorare il controllo della glicemia&nbsp;&nbsp;Sanità InformazioneDigiuno intermittente, conta più la sostenibilità dell’orario dei pasti&nbsp;&nbsp;Sanità Informazione",
+      "summary": "Diabete di tipo 2, mangiare in una finestra di nove ore può migliorare il controllo della glicemia&nbsp;&nbsp;Sanità InformazioneAlimenti che abbassano la glicemia&nbsp;&nbsp;The Wom HealthyDigiuno intermittente, conta più la sostenibilità dell’orario dei pasti&nbsp;&nbsp;Sanità Informazione",
       "sources": [
         {
           "name": "Sanità Informazione",
@@ -3042,14 +3055,40 @@
       "feed_source": "google_it"
     },
     {
-      "id": "cc68c056aeea",
-      "title": "Colesterolo, perché l’infarto può arrivare anche quando i valori sono sotto controllo - la Repubblica",
-      "published": "2026-12-10T12:39:57+00:00",
-      "summary": "Colesterolo, perché l’infarto può arrivare anche quando i valori sono sotto controllo&nbsp;&nbsp;la RepubblicaColesterolo Ldl, una persona su due a rischio infarto e ictus non lo controlla o non lo cura bene&nbsp;&nbsp;Il Sole 24 OREColesterolo, metà dei pazienti ad alto rischio non lo controlla e non lo cura&nbsp;&nbsp;ANSAColesterolo basso, il rischio cardiovascolare può restare alto: la scoperta sulle firme proteiche&nbsp;&nbsp;MondosanitàRidurre colesterolo 'super cattivo' e infiammazione no",
+      "id": "6a6d9cc06802",
+      "title": "Arresto cardiaco, quei tre segnali sottovalutati prima di chiamare i soccorsi - Il Sole 24 ORE",
+      "published": "2026-12-11T18:32:07+00:00",
+      "summary": "Arresto cardiaco, quei tre segnali sottovalutati prima di chiamare i soccorsi&nbsp;&nbsp;Il Sole 24 OREArresto cardiaco improvviso: come riconoscere i segnali d'allarme, che differenza c'è con l'infarto e in che modo intervenire subito&nbsp;&nbsp;Vanity Fair Italia",
       "sources": [
         {
-          "name": "la Repubblica",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYUlBT3JaOGJpSy1ncHRpdzg4MWRhRU9hSWZnNXhSeUd2SmZfdGsyTERuakVTWVhicVFMdlBmWlNSZVZxMm1tVnNtYUtIS2NDTkVkdVZyOVoxbVNMM2tDdnZCN01qNkpVMUhadFhoUC1Rb0pqV1lQb0c2MklnMWV0eFMyTUQyVlpKMDhMU185NzZyZzl4N1BNTVEzZDRDaDBwRmNON0RReFlBYk9PV21Ca25Ubm5rWkRUeTRFal9sbmlieXNpQTh3N2tfNXJjYmlQNTlIWHcySHp1aVBu?oc=5"
+          "name": "Il Sole 24 ORE",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2hGVk9iMmZiUkZFYlFtdS1KbEpnNDlGbk1hemIzUUJmUWxPa1NwUkF0LU8xd1p2b0cyQW9xZVF5V2UzTUFMUkF6RDExcGpZWmFEelFyZFZFWkwzUlAyaERKYlpTdlpyejhHS2NUVWxvOEFreFlyUnljRjhzSS1wQ0MtRjI0VkZXWVl2Q2pjblk2TG5UMkRCakcyUlpGZ0xIeTlZcGJieFY2YlhmMTBKZHNB?oc=5"
+        }
+      ],
+      "feed_source": "google_it"
+    },
+    {
+      "id": "e1b7c706603d",
+      "title": "Colesterolo Ldl, una persona su due a rischio infarto e ictus non lo controlla o non lo cura bene - Il Sole 24 ORE",
+      "published": "2026-12-10T19:32:54+00:00",
+      "summary": "Colesterolo Ldl, una persona su due a rischio infarto e ictus non lo controlla o non lo cura bene&nbsp;&nbsp;Il Sole 24 OREColesterolo, perché l’infarto può arrivare anche quando i valori sono sotto controllo&nbsp;&nbsp;la RepubblicaColesterolo, metà dei pazienti ad alto rischio non lo controlla e non lo cura&nbsp;&nbsp;ANSARidurre colesterolo 'super cattivo' e infiammazione non riduce infarti e ictus&nbsp;&nbsp;Alto AdigeColesterolo basso, il rischio cardiovascolare può restare alto: la scopert",
+      "sources": [
+        {
+          "name": "Il Sole 24 ORE",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaU9MRVZSSGVJT0o0SmRLOG40NXl6THJROVlSaFo1SlVabmNaeWhGTnZGOENpVGphb2FjdXJKWEEzbzN3ajFrX2lFN1YtYk55R0Y0S2ZDekdQbzVfUFpYNXd4QjJLc1RSTHRQMUd5eUN5TmRuajNBQ214QU9tMzRYcFdTcWZWQ0ZxZWtzNnBCMUpzWGEtanpjWDZWSXR0VUFTMXl5eHdaQ3NhRmZyS24xVXRCakpjaWd2WHBvVEgtMA?oc=5"
+        }
+      ],
+      "feed_source": "google_it"
+    },
+    {
+      "id": "1822321ac157",
+      "title": "Pavia, bambina di tre anni muore per meningite fulminante da pneumococco: portata in ospedale con febbre alta e convulsioni - Corriere Milano",
+      "published": "2026-12-12T08:37:18+00:00",
+      "summary": "Pavia, bambina di tre anni muore per meningite fulminante da pneumococco: portata in ospedale con febbre alta e convulsioni&nbsp;&nbsp;Corriere MilanoPavia, morta bimba di 3 anni per meningite fulminante da pneumococco nonostante il vaccino, nessuna profilassi per i contatti&nbsp;&nbsp;Il Giornale d'Italia",
+      "sources": [
+        {
+          "name": "Corriere Milano",
+          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNUHVUTnRBX05XVE9Mdi1QNk15ZFQwLWlhemtiSm81R0I3V1JQUzJRMVlfT0ZNdlZJandUTDE2ajgteFVvRThwNldYZFJBRU5QUkZnd1BpLU00YU5EYUJzQlZZUFJ3OE40M18wVC1tMjJNXzhnN2lDa3FLY0N6OHlQWUtQaVFHNTAzT0xOVjRZQW1qc3lvRDRlbGloRWVYeEp6SXpmRkhWSi1xckFkb2t6cTZLSEZKckpDLWNzaXk2SlQwZVRiYVBndkVjQmZEZHgwU1hpaGZpNmdmOVVhbTl4d3p3eVExVHJmX0FlekZuMHFiWVpPNFBHSndGTWsxLWJyMENpbzlYekJjZ2xlRVZJT0lZM1RYcjhYQmNRWUxYb1fSAaYCQVVfeXFMUG5pZ3VTbDJfdWJva0JNbnRZSTRzdEwxbUpLbldOZV82MzRrRVk1b3BoQXZQQzd4cEs1blQ3Q1RmVEpTQVV5eGIxX2pTYU5tcG9XNUJ6TWxmY1AwZ3ZaNHFfRVdmVDJQNUVXbjBmT29FaTlwRmJyY2lzOHlkZkctSEtZbUtNeklUWEN1aXJ4dThGMTJTd2lZZW1Yam5Bem9jSlhiM2dUU3FFb20yTHVMa3pZejYwZldvTy04VVFQajdBMXYwT19YZXAyeVZlV2lhSTdDTi1rVEFkUGhIZ3ZBQ1E2ektYblZMRjBHcS1Nb281OFJPMnBpSXdVbGdwUFVUbC11cFlXV1JuMFhoMnloSUdlMXBteWk2SndoVnZkM1lMTVhBOC1B?oc=5"
         }
       ],
       "feed_source": "google_it"
@@ -3068,19 +3107,6 @@
       "feed_source": "google_it"
     },
     {
-      "id": "be346527a894",
-      "title": "Magherno, bambina di tre anni muore per meningite fulminante da pneumococco: era stata vaccinata - Corriere Milano",
-      "published": "2026-12-11T23:58:03+00:00",
-      "summary": "Magherno, bambina di tre anni muore per meningite fulminante da pneumococco: era stata vaccinata&nbsp;&nbsp;Corriere MilanoPavia, morta bimba di 3 anni per meningite fulminante da pneumococco nonostante il vaccino, nessuna profilassi per i contatti&nbsp;&nbsp;Il Giornale d'Italia",
-      "sources": [
-        {
-          "name": "Corriere Milano",
-          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNUHVUTnRBX05XVE9Mdi1QNk15ZFQwLWlhemtiSm81R0I3V1JQUzJRMVlfT0ZNdlZJandUTDE2ajgteFVvRThwNldYZFJBRU5QUkZnd1BpLU00YU5EYUJzQlZZUFJ3OE40M18wVC1tMjJNXzhnN2lDa3FLY0N6OHlQWUtQaVFHNTAzT0xOVjRZQW1qc3lvRDRlbGloRWVYeEp6SXpmRkhWSi1xckFkb2t6cTZLSEZKckpDLWNzaXk2SlQwZVRiYVBndkVjQmZEZHgwU1hpaGZpNmdmOVVhbTl4d3p3eVExVHJmX0FlekZuMHFiWVpPNFBHSndGTWsxLWJyMENpbzlYekJjZ2xlRVZJT0lZM1RYcjhYQmNRWUxYb1fSAaYCQVVfeXFMUG5pZ3VTbDJfdWJva0JNbnRZSTRzdEwxbUpLbldOZV82MzRrRVk1b3BoQXZQQzd4cEs1blQ3Q1RmVEpTQVV5eGIxX2pTYU5tcG9XNUJ6TWxmY1AwZ3ZaNHFfRVdmVDJQNUVXbjBmT29FaTlwRmJyY2lzOHlkZkctSEtZbUtNeklUWEN1aXJ4dThGMTJTd2lZZW1Yam5Bem9jSlhiM2dUU3FFb20yTHVMa3pZejYwZldvTy04VVFQajdBMXYwT19YZXAyeVZlV2lhSTdDTi1rVEFkUGhIZ3ZBQ1E2ektYblZMRjBHcS1Nb281OFJPMnBpSXdVbGdwUFVUbC11cFlXV1JuMFhoMnloSUdlMXBteWk2SndoVnZkM1lMTVhBOC1B?oc=5"
-        }
-      ],
-      "feed_source": "google_it"
-    },
-    {
       "id": "cb706ae33007",
       "title": "Alzheimer: il sintomo che precede la perdita di memoria - La Gazzetta dello Sport",
       "published": "2026-12-11T09:33:39+00:00",
@@ -3094,14 +3120,27 @@
       "feed_source": "google_it"
     },
     {
-      "id": "80b8113a739e",
-      "title": "Variante Covid Perijove: diffusione, sintomi comuni e strategie di protezione efficaci - Il Sole 24 ORE",
-      "published": "2026-12-11T08:23:50+00:00",
-      "summary": "Variante Covid Perijove: diffusione, sintomi comuni e strategie di protezione efficaci&nbsp;&nbsp;Il Sole 24 ORECovid, identikit della nuova variante Perijove: quanto cresce e quali sono i sintomi&nbsp;&nbsp;la RepubblicaCovid, identikit della nuova variante 'Perijove': tra i sintomi febbre, tosse e mal di gola&nbsp;&nbsp;RaiNews«Variante Covid, quadro clinico simile alle infezioni stagionali»&nbsp;&nbsp;L'Eco di BergamoCovid, cresce in Italia la nuova variante: sale al 30% dei casi. Bassetti: «",
+      "id": "e4a6d2bf7596",
+      "title": "Alzheimer, allenare i muscoli per non perdere la memoria: così agisce l'irisina, l'ormone dello sport - Il Sole 24 ORE",
+      "published": "2026-12-10T21:23:19+00:00",
+      "summary": "Alzheimer, allenare i muscoli per non perdere la memoria: così agisce l'irisina, l'ormone dello sport&nbsp;&nbsp;Il Sole 24 OREMente lucida: bastano piccoli gesti per abbassare il rischio demenza&nbsp;&nbsp;MondosanitàDemenza, due minuti di attività fisica intensa al giorno riducono il rischio&nbsp;&nbsp;ANSAIrisina e memoria, scoperto il ruolo chiave&nbsp;&nbsp;AGIDemenza, 4 minuti e mezzo di attività intensa al giorno potrebbero dimezzarne il rischio&nbsp;&nbsp;Sanità Informazione",
       "sources": [
         {
           "name": "Il Sole 24 ORE",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWDhoa0xEZzBlVlBMVW1WSGp4d3VvXzl2UXFaU0tmVWFoUUk3OFhkVHdzQW9xMnZzazZrNkdoTmNDRkNYQ1Vud3o2OW41VkhtRU1VQzV2eEhBMWtXdmtqZ0JDRV9CcDcxdmhwOWIzcDljWWVqZ0pnNHJfLU1JZEUtS2kzRzZIeVUtUGhFaFdKNTRYeDJzSEhGbjFvWmx3emdIR0lRYg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTk45NThNM0hzQnRVUXFGb01RUVd2eHA3SVFwZUI4eWg2T250UDJPSU1RYXItV05zaFo1WFJvbFRkWHlMMmhDVzJjSDFuUHlaXzBxYlRCUE9Dc0ViRm03STZzNzd4aENXQ1Z4Uzh1TjRqYjhFeXNaVUJwMmdMZDJnb0syUEZYbERmb25mcVdlSWpSUnFjMXNGTmhvOEpHOXdYMi01eEk5Rm84cjNHU1dKZ3JUWFBVWmItYXdhbA?oc=5"
+        }
+      ],
+      "feed_source": "google_it"
+    },
+    {
+      "id": "9482379c48b4",
+      "title": "Covid-19, quali sono i sintomi della variante “Perijove” - Sky TG24",
+      "published": "2026-12-11T07:14:53+00:00",
+      "summary": "Covid-19, quali sono i sintomi della variante “Perijove”&nbsp;&nbsp;Sky TG24Covid, identikit della nuova variante Perijove: quanto cresce e quali sono i sintomi&nbsp;&nbsp;la Repubblica«Variante Covid, quadro clinico simile alle infezioni stagionali»&nbsp;&nbsp;L'Eco di BergamoCovid, identikit della nuova variante 'Perijove': tra i sintomi febbre, tosse e mal di gola&nbsp;&nbsp;RaiNewsVariante Covid Perijove: diffusione, sintomi comuni e strategie di protezione efficaci&nbsp;&nbsp;Il Sole 24 ORE",
+      "sources": [
+        {
+          "name": "Sky TG24",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSVhMbFBGUXZlajF5RDlFSXl4UGhfZUd2enkzUElxeml5TGFkTnZIRU11S1I4SUgyb1Z1V05RZTIzcTAtUmdRMHh1SFhzcGtMbHdPR000QnhORExnSWlybWwyM0djZmdGU1BRYzd1VTE2UUQtNHd1UUdFWU9hV3dHRjdnNkd3TExn?oc=5"
         }
       ],
       "feed_source": "google_it"
@@ -3115,19 +3154,6 @@
         {
           "name": "FoggiaToday",
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUHlCNGpYNG1fR2VacU1qSTlvZnVodHpmZGNPMDQyZEtsRE96VXVaTDl2aDd2anBqWFo3WmJkdmNvUEpjMzlPNXRiRE1UcXRXR2RCaFQzejhBbFdHdjM5UVh1bmV3QVJVVGM2VlBTRDI4aG52SVZtRQ?oc=5"
-        }
-      ],
-      "feed_source": "google_it"
-    },
-    {
-      "id": "e4a6d2bf7596",
-      "title": "Alzheimer, allenare i muscoli per non perdere la memoria: così agisce l'irisina, l'ormone dello sport - Il Sole 24 ORE",
-      "published": "2026-12-10T21:23:19+00:00",
-      "summary": "Alzheimer, allenare i muscoli per non perdere la memoria: così agisce l'irisina, l'ormone dello sport&nbsp;&nbsp;Il Sole 24 OREMente lucida: bastano piccoli gesti per abbassare il rischio demenza&nbsp;&nbsp;MondosanitàDemenza, due minuti di attività fisica intensa al giorno riducono il rischio&nbsp;&nbsp;ANSAIrisina e memoria, scoperto il ruolo chiave&nbsp;&nbsp;AGIDemenza, 4 minuti e mezzo di attività intensa al giorno potrebbero dimezzarne il rischio&nbsp;&nbsp;Sanità Informazione",
-      "sources": [
-        {
-          "name": "Il Sole 24 ORE",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTk45NThNM0hzQnRVUXFGb01RUVd2eHA3SVFwZUI4eWg2T250UDJPSU1RYXItV05zaFo1WFJvbFRkWHlMMmhDVzJjSDFuUHlaXzBxYlRCUE9Dc0ViRm03STZzNzd4aENXQ1Z4Uzh1TjRqYjhFeXNaVUJwMmdMZDJnb0syUEZYbERmb25mcVdlSWpSUnFjMXNGTmhvOEpHOXdYMi01eEk5Rm84cjNHU1dKZ3JUWFBVWmItYXdhbA?oc=5"
         }
       ],
       "feed_source": "google_it"
@@ -3148,7 +3174,7 @@
     {
       "id": "b134c25135aa",
       "title": "Tumore del colon-retto, 18 dati di routine possono far scattare il sospetto prima della colonscopia - Mondosanità",
-      "published": "2026-12-11T11:14:01+00:00",
+      "published": "2026-12-11T11:14:00+00:00",
       "summary": "Tumore del colon-retto, 18 dati di routine possono far scattare il sospetto prima della colonscopia&nbsp;&nbsp;MondosanitàTumore del colon-retto: non aspettare la comparsa dei sintomi per farti controllare.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
@@ -3185,32 +3211,6 @@
       "feed_source": "google_it"
     },
     {
-      "id": "8951ebe16713",
-      "title": "Fibrillazione atriale, più recidive dopo l’ablazione nelle donne. Ma non partivano dalle stesse condizioni - Mondosanità",
-      "published": "2026-12-11T18:43:00+00:00",
-      "summary": "Fibrillazione atriale, più recidive dopo l’ablazione nelle donne. Ma non partivano dalle stesse condizioni&nbsp;&nbsp;Mondosanità",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdDN0VExuNVA3SHVKX1d0ZEVwVGRnRDRTdWFkQV8yLUNwelJ2eEwzbE1uemx4TXZlSVZWa1FkYkFvQm9Wa2RWUElJTURHVzhYMUtpMzd3cGFVMHpyM0xRby1MRURJMUlCS0YwMnd6cGVFOTNVVkYwSHZrbVVReWF2YTA4eGhmdm52MENkX24xaDZ2eTBLa085dU5pS0ZKRWQ0Q0Q0bWNBVV9LcjI5aE55RS15NUdmb3dvSHM1eTNHZXY0MWVwNWFMbWFmU05NNkRNNlFQb0hXTVdBQWJXU2RQT0NXak00T3BkdFFtdFZDVkxqd3Z1UFE?oc=5"
-        }
-      ],
-      "feed_source": "google_it"
-    },
-    {
-      "id": "6a6d9cc06802",
-      "title": "Arresto cardiaco, quei tre segnali sottovalutati prima di chiamare i soccorsi - Il Sole 24 ORE",
-      "published": "2026-12-11T18:32:07+00:00",
-      "summary": "Arresto cardiaco, quei tre segnali sottovalutati prima di chiamare i soccorsi&nbsp;&nbsp;Il Sole 24 OREArresto cardiaco improvviso: come riconoscere i segnali d'allarme, che differenza c'è con l'infarto e in che modo intervenire subito&nbsp;&nbsp;Vanity Fair Italia",
-      "sources": [
-        {
-          "name": "Il Sole 24 ORE",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2hGVk9iMmZiUkZFYlFtdS1KbEpnNDlGbk1hemIzUUJmUWxPa1NwUkF0LU8xd1p2b0cyQW9xZVF5V2UzTUFMUkF6RDExcGpZWmFEelFyZFZFWkwzUlAyaERKYlpTdlpyejhHS2NUVWxvOEFreFlyUnljRjhzSS1wQ0MtRjI0VkZXWVl2Q2pjblk2TG5UMkRCakcyUlpGZ0xIeTlZcGJieFY2YlhmMTBKZHNB?oc=5"
-        }
-      ],
-      "feed_source": "google_it"
-    },
-    {
       "id": "d138789d3131",
       "title": "Tumore alla prostata, dopo la terapia focale una biopsia su due rileva ancora la malattia - Sanità Informazione",
       "published": "2026-12-11T07:58:00+00:00",
@@ -3219,19 +3219,6 @@
         {
           "name": "Sanità Informazione",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQXZyZzZZSFpxaGxsZXpJWHpLU3VXcEtLenZpUlJqNXktUkxPT1hhWFBLNGo4Z0dMMmZHeExJVXExTXFWSjJIUWZiOURRVHVGelBYcTgyQ3hCcXhCUUZTTmhjazZhNnpfYnF5eXB2VHVBU3h1bHNFeExyNTNYTVpWTXZPYm5RZ2pENTNoWjhtNXB5NjEtbW1PeVc2UFozZmFBMnk5bS1mWm95WFgwUDNfWmVkUzZjTk1HZmQ2R0plUWk?oc=5"
-        }
-      ],
-      "feed_source": "google_it"
-    },
-    {
-      "id": "8711a18f5c9d",
-      "title": "Dermatite atopica e psoriasi: nelle ghiandole sebacee un indizio sulle ricadute - Mondosanità",
-      "published": "2026-12-11T16:31:00+00:00",
-      "summary": "Dermatite atopica e psoriasi: nelle ghiandole sebacee un indizio sulle ricadute&nbsp;&nbsp;Mondosanità",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT3dod2dNMmZoSm5nSmZ0MnNQa2pMMFdUTWZPbHB4UkdkSEFyaTdwQU81OEJ4cnRjOHlUcDhpU29Ub3FScXJOWHUxS2pzd3pDWjNGczlQbWpvclVxeER3d19TbFpHTHg3SklHZHB3dDMyQ19KcHhrMGxiWjdfYTg2emF1aGQ5RzM0VHlXb1VVbFdRYnd0QUlmVHZ0U1FIVEw3WnZCakY1eU00SWRSZk83RTVmWEV3NF9JOWxxYkdDdFpWRHdCQmVZSUM3S1RwSnUxc1JReg?oc=5"
         }
       ],
       "feed_source": "google_it"
@@ -3250,14 +3237,27 @@
       "feed_source": "google_it"
     },
     {
-      "id": "94e322f888ad",
-      "title": "Perché in inverno la glicemia tende a salire? La risposta non riguarda soltanto quello che mangiamo - Mondosanità",
-      "published": "2026-12-11T19:01:00+00:00",
-      "summary": "Perché in inverno la glicemia tende a salire? La risposta non riguarda soltanto quello che mangiamo&nbsp;&nbsp;MondosanitàDiabete, la glicemia non ama l’inverno&nbsp;&nbsp;TuttoSanità",
+      "id": "8951ebe16713",
+      "title": "Fibrillazione atriale, più recidive dopo l’ablazione nelle donne. Ma non partivano dalle stesse condizioni - Mondosanità",
+      "published": "2026-12-11T18:43:00+00:00",
+      "summary": "Fibrillazione atriale, più recidive dopo l’ablazione nelle donne. Ma non partivano dalle stesse condizioni&nbsp;&nbsp;Mondosanità",
       "sources": [
         {
           "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOT0VpajBfZEw3ZTYzTjBEVDQ4U05XYmVZWDBpUURvQ1FaS1FfSXJPWnpFQ29KR2cweW1KVXdXR3p4WlVSZDkxVHgydFBzYUxHaTV1N1FpSmNyWXk0Qi1FTm54Qm1zWU9sTkpfNmcxRzUxcUJTSk1UMlVDd3JKOXdwdUsyaWU0cWk2cGNEX3RBMXVIbTd2RXhEd0p5REdDQ2ZBbElQc3Q4ZDN6SHhuQ196LUtsUjZLckxnT05rMnZYWDA1a0xUQ0hrLUlkY3ZEbGZmT1lZNXVvTjN2eVlRZ2Jxa0tUaw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdDN0VExuNVA3SHVKX1d0ZEVwVGRnRDRTdWFkQV8yLUNwelJ2eEwzbE1uemx4TXZlSVZWa1FkYkFvQm9Wa2RWUElJTURHVzhYMUtpMzd3cGFVMHpyM0xRby1MRURJMUlCS0YwMnd6cGVFOTNVVkYwSHZrbVVReWF2YTA4eGhmdm52MENkX24xaDZ2eTBLa085dU5pS0ZKRWQ0Q0Q0bWNBVV9LcjI5aE55RS15NUdmb3dvSHM1eTNHZXY0MWVwNWFMbWFmU05NNkRNNlFQb0hXTVdBQWJXU2RQT0NXak00T3BkdFFtdFZDVkxqd3Z1UFE?oc=5"
+        }
+      ],
+      "feed_source": "google_it"
+    },
+    {
+      "id": "8711a18f5c9d",
+      "title": "Dermatite atopica e psoriasi: nelle ghiandole sebacee un indizio sulle ricadute - Mondosanità",
+      "published": "2026-12-11T16:31:00+00:00",
+      "summary": "Dermatite atopica e psoriasi: nelle ghiandole sebacee un indizio sulle ricadute&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT3dod2dNMmZoSm5nSmZ0MnNQa2pMMFdUTWZPbHB4UkdkSEFyaTdwQU81OEJ4cnRjOHlUcDhpU29Ub3FScXJOWHUxS2pzd3pDWjNGczlQbWpvclVxeER3d19TbFpHTHg3SklHZHB3dDMyQ19KcHhrMGxiWjdfYTg2emF1aGQ5RzM0VHlXb1VVbFdRYnd0QUlmVHZ0U1FIVEw3WnZCakY1eU00SWRSZk83RTVmWEV3NF9JOWxxYkdDdFpWRHdCQmVZSUM3S1RwSnUxc1JReg?oc=5"
         }
       ],
       "feed_source": "google_it"
@@ -3276,6 +3276,19 @@
       "feed_source": "google_it"
     },
     {
+      "id": "94e322f888ad",
+      "title": "Perché in inverno la glicemia tende a salire? La risposta non riguarda soltanto quello che mangiamo - Mondosanità",
+      "published": "2026-12-11T19:01:00+00:00",
+      "summary": "Perché in inverno la glicemia tende a salire? La risposta non riguarda soltanto quello che mangiamo&nbsp;&nbsp;MondosanitàDiabete, la glicemia non ama l’inverno&nbsp;&nbsp;TuttoSanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOT0VpajBfZEw3ZTYzTjBEVDQ4U05XYmVZWDBpUURvQ1FaS1FfSXJPWnpFQ29KR2cweW1KVXdXR3p4WlVSZDkxVHgydFBzYUxHaTV1N1FpSmNyWXk0Qi1FTm54Qm1zWU9sTkpfNmcxRzUxcUJTSk1UMlVDd3JKOXdwdUsyaWU0cWk2cGNEX3RBMXVIbTd2RXhEd0p5REdDQ2ZBbElQc3Q4ZDN6SHhuQ196LUtsUjZLckxnT05rMnZYWDA1a0xUQ0hrLUlkY3ZEbGZmT1lZNXVvTjN2eVlRZ2Jxa0tUaw?oc=5"
+        }
+      ],
+      "feed_source": "google_it"
+    },
+    {
       "id": "8d424c934c2c",
       "title": "Una catena di luci che lampeggia da 3 a 30 volte al secondo può scatenare una crisi in 15.000 italiani fotosensibili - selectra.net",
       "published": "2026-12-11T13:45:01+00:00",
@@ -3284,6 +3297,19 @@
         {
           "name": "selectra.net",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTUxudlR1NTJlVjZmQmRkZnFwUE5RZ0doSUdfSEZjVUtDZ0RTU1hyUk5sc25qOEJ0NkE3c09LSXFIaXdMdXhicm81N0dINHpMLVQzQWhMLWZsbHg2amh3TDI1VDZaZEozS3J6Ty1fdmZCMVp6Q2lreHVMM3FiSGc0R2ljMzJtV1VKeHh6a3pCV29DSkgzaW1QRTl2cEdSb2E2ZWEtWk9TNEJJcmFwNVFDdg?oc=5"
+        }
+      ],
+      "feed_source": "google_it"
+    },
+    {
+      "id": "aa5cf8ebcbf4",
+      "title": "Scoperto il segreto delle rughe, non solo quelle legate all'età VIDEO - ANSA",
+      "published": "2026-12-11T07:20:48+00:00",
+      "summary": "Scoperto il segreto delle rughe, non solo quelle legate all'età VIDEO&nbsp;&nbsp;ANSARughe della pelle e degli organi: scoperto come si formano e perché contano&nbsp;&nbsp;Studenti.itScoperto il segreto delle rughe, non solo quelle legate all'età&nbsp;&nbsp;Alto Adige",
+      "sources": [
+        {
+          "name": "ANSA",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNldaWENLM2ZnbV9zQnQxc3hLcHRtZnVLMEpzbnI1aXl4blZnd05fTjdxLWRHUEJmc09ZYWp1Uk9MMHJkbFNJZEs5WWZzQ0NmakxuRzM0aF9TbWx3emNpOGIxV19hOUpLQklXNlRsNXBnc2UwaDhLMWlmMEQzdGM1anVfSGlVRmZtSEx3LVNnOHdjOFZtcWh6Z0pGLUhYTTFEYXlpMkVGdXRNU0tWRDRqR1gwVGh4c2xGUW9MUm1iU01fcm5XSnhxb2JiMThWRlduQ0J1dER1aVJLZTlGUEh3NDFSa0tDallvV2JpcmdncWJJMWNnQThNSnZB0gH_AUFVX3lxTE1vaVVjcm5XSl9qYlpmZmoyNUUtWWpkUEE4VmNVRi1DVUY1eVJsc1g2R3o3em5CemFFZGdqYkdmWkt6OUlhV25NazFJYjlSWktvUThaZG52WE5WOWxKYTZ4ZWV2T1p2ejF6ZllBaVViajBWY09BQjZlckl5RUlVU2M3aUpReGFQbnZNX3Zick1tUFl4SFAydjRrTzg5ZE8wZ0VGOXRWSnY5bXZmY3VkWUFfVDVFSGRMcmZrSzl4XzQydUMzdlhhajRyMENiNjk5YUdIS29abWdBTlhkc2ZxYjZIbk05am8zaTFpTExuM0JPUG9IZ1ZodEtxYmxPME0xcw?oc=5"
         }
       ],
       "feed_source": "google_it"
@@ -3328,19 +3354,6 @@
       "feed_source": "google_it"
     },
     {
-      "id": "da6d318cefd4",
-      "title": "Tumore del colon-retto: \"Lo screening può anticipare la diagnosi, ma restano le disuguaglianze nell’accesso\" - Sanità Informazione",
-      "published": "2026-12-09T10:33:00+00:00",
-      "summary": "Tumore del colon-retto: \"Lo screening può anticipare la diagnosi, ma restano le disuguaglianze nell’accesso\"&nbsp;&nbsp;Sanità InformazioneScreening oncologici, svolta all'Asp: centrato il target su tutti i programmi ed è primato in Sicilia&nbsp;&nbsp;AgrigentoNotiziePrevenzione oncologica, l'Asp di Agrigento centra tutti gli obiettivi regionali e guida la Sicilia nello screening del colon-retto&nbsp;&nbsp;SiciliaTv.orgScreening oncologici Agrigento, obiettivi raggiunti dall'Asp&nbsp;&nbsp;Risol",
-      "sources": [
-        {
-          "name": "Sanità Informazione",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTF8yRTQ2bmdWeXVTeWVxWGphS2ltVWRMeVRUNC1xWWpoUDNoSmJXUkN0cFkzUDgtMUc1VzYyeG5CWFliR3pYUEJRbGpMeEQtelhJQm9nNDNpcG85ZGI0OWlJM25vRGJGR3MyNGE1cjRZYUlFSURrNjY4LThTM3k4V25ZVWdPdDVsbVVSZTBKb1N0VzlLLVhoalhGcFEtcE0xNmtVLXVETHcwRE9ESnZtRzA0SzB0MWh6aXg4OHZxd1NoaGp2eTNWMGt4QTVVVlR4dDJ6Xw?oc=5"
-        }
-      ],
-      "feed_source": "google_it"
-    },
-    {
       "id": "adc04e39debe",
       "title": "Buccia d’arancia, nello scarto sostanze capaci di frenare batteri resistenti - Mondosanità",
       "published": "2026-12-10T07:08:00+00:00",
@@ -3354,27 +3367,27 @@
       "feed_source": "google_it"
     },
     {
-      "id": "a6d33f149241",
-      "title": "Oggetto di plastica nella trachea, bambino di 1 anno salvato in ospedale. “Intervento delicato, la situazione era critica” - Il Resto del Carlino",
-      "published": "2026-12-11T10:05:23+00:00",
-      "summary": "Oggetto di plastica nella trachea, bambino di 1 anno salvato in ospedale. “Intervento delicato, la situazione era critica”&nbsp;&nbsp;Il Resto del CarlinoPezzo di plastica nella trachea, bimbo di un anno salvato&nbsp;&nbsp;ANSACorpo estraneo nella trachea: salvato un bimbo di un anno al Santa Maria Nuova&nbsp;&nbsp;ReggionlinePezzo di plastica nella trachea, salvato bambino di un anno&nbsp;&nbsp;Sul Panaro news",
+      "id": "da6d318cefd4",
+      "title": "Tumore del colon-retto: \"Lo screening può anticipare la diagnosi, ma restano le disuguaglianze nell’accesso\" - Sanità Informazione",
+      "published": "2026-12-09T10:33:00+00:00",
+      "summary": "Tumore del colon-retto: \"Lo screening può anticipare la diagnosi, ma restano le disuguaglianze nell’accesso\"&nbsp;&nbsp;Sanità InformazioneScreening oncologici, svolta all'Asp: centrato il target su tutti i programmi ed è primato in Sicilia&nbsp;&nbsp;AgrigentoNotiziePrevenzione oncologica, l'Asp di Agrigento centra tutti gli obiettivi regionali e guida la Sicilia nello screening del colon-retto&nbsp;&nbsp;SiciliaTv.orgScreening oncologici Agrigento, obiettivi raggiunti dall'Asp&nbsp;&nbsp;Risol",
       "sources": [
         {
-          "name": "Il Resto del Carlino",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPam8xWlprdHQ3d0FfdTZMTEtNVXVRaUZuMUF2cWhpb0ZrcTRPcE1zck9Pb1UzLUdUS2xyMXhKdkwzb2xWdEExcWxRVTVsZWVuaHBzdTE3X2ppWjdLbG1HNG5IX09rbFdOaVlnM3FiakpSWnUyYlE1WmdlYmtBLXdRTUxiMUNCS3hMUnpjTnh0WGZReFJ3U3pscnhFTQ?oc=5"
+          "name": "Sanità Informazione",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTF8yRTQ2bmdWeXVTeWVxWGphS2ltVWRMeVRUNC1xWWpoUDNoSmJXUkN0cFkzUDgtMUc1VzYyeG5CWFliR3pYUEJRbGpMeEQtelhJQm9nNDNpcG85ZGI0OWlJM25vRGJGR3MyNGE1cjRZYUlFSURrNjY4LThTM3k4V25ZVWdPdDVsbVVSZTBKb1N0VzlLLVhoalhGcFEtcE0xNmtVLXVETHcwRE9ESnZtRzA0SzB0MWh6aXg4OHZxd1NoaGp2eTNWMGt4QTVVVlR4dDJ6Xw?oc=5"
         }
       ],
       "feed_source": "google_it"
     },
     {
-      "id": "75ffc51b0a00",
-      "title": "Perché ci ammaliamo più facilmente quando fa freddo? Una parte della risposta si nasconde nel nostro naso - Mondosanità",
-      "published": "2026-12-10T21:31:00+00:00",
-      "summary": "Perché ci ammaliamo più facilmente quando fa freddo? Una parte della risposta si nasconde nel nostro naso&nbsp;&nbsp;MondosanitàVirus d’inverno: perché alcuni li prendono sempre e altri quasi mai&nbsp;&nbsp;Microbiologia Italia",
+      "id": "a6d33f149241",
+      "title": "Oggetto di plastica nella trachea, bambino di 1 anno salvato in ospedale. “Intervento delicato, la situazione era critica” - Il Resto del Carlino",
+      "published": "2026-12-11T10:05:23+00:00",
+      "summary": "Oggetto di plastica nella trachea, bambino di 1 anno salvato in ospedale. “Intervento delicato, la situazione era critica”&nbsp;&nbsp;Il Resto del CarlinoVisualizza altri titoli e punti di vista su Google News",
       "sources": [
         {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNEYyNTZOVHV5MmxlT0hOUjM2RkRTa0RJRUxhOXhUNGtsNkFCOHNiNzY5Z0JGMFJjWXBJVmhFTDRaOUdab0JIenljN1VkNjlxTkVjVlpSS2IxdnNFRy16WGlmY01FeTFZZE1hbEJLYTV6NU8weHJYT0hFWXNTSklVSXRJOFZOSUdncWd6MnNFc1k1RXo3dUwwSVBqcGZyMzFDTG1ZRnVyckVrdlBja3lrM0xIbndjam5ubjJZSTdyMTNrVk02Q0Rhekt5Sl9GMVoxRlZ1cVpMNDU3bGFUZWRYMFQ2U05XZGpjZEVV?oc=5"
+          "name": "Il Resto del Carlino",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPam8xWlprdHQ3d0FfdTZMTEtNVXVRaUZuMUF2cWhpb0ZrcTRPcE1zck9Pb1UzLUdUS2xyMXhKdkwzb2xWdEExcWxRVTVsZWVuaHBzdTE3X2ppWjdLbG1HNG5IX09rbFdOaVlnM3FiakpSWnUyYlE1WmdlYmtBLXdRTUxiMUNCS3hMUnpjTnh0WGZReFJ3U3pscnhFTQ?oc=5"
         }
       ],
       "feed_source": "google_it"
@@ -3432,6 +3445,19 @@
       "feed_source": "google_it"
     },
     {
+      "id": "75ffc51b0a00",
+      "title": "Perché ci ammaliamo più facilmente quando fa freddo? Una parte della risposta si nasconde nel nostro naso - Mondosanità",
+      "published": "2026-12-10T21:31:00+00:00",
+      "summary": "Perché ci ammaliamo più facilmente quando fa freddo? Una parte della risposta si nasconde nel nostro naso&nbsp;&nbsp;MondosanitàVirus d’inverno: perché alcuni li prendono sempre e altri quasi mai&nbsp;&nbsp;Microbiologia Italia",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNEYyNTZOVHV5MmxlT0hOUjM2RkRTa0RJRUxhOXhUNGtsNkFCOHNiNzY5Z0JGMFJjWXBJVmhFTDRaOUdab0JIenljN1VkNjlxTkVjVlpSS2IxdnNFRy16WGlmY01FeTFZZE1hbEJLYTV6NU8weHJYT0hFWXNTSklVSXRJOFZOSUdncWd6MnNFc1k1RXo3dUwwSVBqcGZyMzFDTG1ZRnVyckVrdlBja3lrM0xIbndjam5ubjJZSTdyMTNrVk02Q0Rhekt5Sl9GMVoxRlZ1cVpMNDU3bGFUZWRYMFQ2U05XZGpjZEVV?oc=5"
+        }
+      ],
+      "feed_source": "google_it"
+    },
+    {
       "id": "370d2ba62fe6",
       "title": "Creme viso, le scritte “senza” e “ipoallergenico” non raccontano tutta la verità: l'indagine su 146 prodotti - greenMe",
       "published": "2026-12-09T08:00:00+00:00",
@@ -3484,19 +3510,6 @@
       "feed_source": "google_it"
     },
     {
-      "id": "99f7d57cebe5",
-      "title": "ChatGpt si accorge dei sintomi di un mini-ictus: durante una conversazione invita l'utente ad andare in ospedale - Corriere della Sera",
-      "published": "2026-12-11T15:22:53+00:00",
-      "summary": "ChatGpt si accorge dei sintomi di un mini-ictus: durante una conversazione invita l'utente ad andare in ospedale&nbsp;&nbsp;Corriere della SeraChiedeva aiuto per il PC, ChatGPT ha capito che era un ictus&nbsp;&nbsp;Punto InformaticoLavora con ChatGPT e il chatbot gli dice di chiamare un’ambulanza&nbsp;&nbsp;macitynet.itSessantenne voleva solo farsi sistemare il PC, ChatGPT gli ha probabilmente salvato la vita&nbsp;&nbsp;GizChina.it",
-      "sources": [
-        {
-          "name": "Corriere della Sera",
-          "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOcTQ5QVhzWXJodTZzLUl5MWtvVWtpa1F5cXlaYTJuYzRFcnB2N29iLU1GNDZxWE10Mzd0Ui1JWGhQVmNJQ1YtMU9pQ2lWbXU0c0p4SUFlUHBGdWJ2VEVGb1loWDNKOHMwbnoyMmU1ZWtKeWNXQ2hhdU9QRXZLRllidzFzNW1sTkxhRUJSTUFpSVlocUlUR0UzUkxRd2dhZC1tUEZQdlBSNWN0U1JxU1ZsaEdQMUh2bEdsdkEyRFlvWTZoNEdYMGhlVldiZzRqRmhFdXZtZjRsdnJyQ29LSC1PVTR0MTNVNDJ0Vk4xaUR4dnFLa2NEX3lrS3NTaEhqSXY5NW9rZ2k5NFY2dmZ2eURlR3RySmtFWVU1RFhjSEJiNW0wblhTaDJsVE1sQm3SAbICQVVfeXFMTXpoM0s0WlFmekRGeHdZUnQ0RTlKMVQ5cHFSZXFZNFNrX05fZ1hGbzY5cVQ3QlF6Y2RxMmVZUnRnYnd6RTB2Vk05QnllYkFMZEJJeGdaMUQyTHNSWlZmcHdJb1cxdVZhQ2l3em9JSXZwa1BtbHdpM3BUQUxsWDBmMEtpbXNyd2drZFNQaFFaa1VsRnc0cDR4VUxidDVxbE9TSmdRTjhnclducnNPNjEtSDhpaU5Vb0VSaW5Da3VVLTRUbVNrcWg0MG1wcXRuYTBfZFBsSWxfVVJsNnIwS2FudmZQelFyTnFGbUNpeS1Cc2pmendYdXd6ZjUzMTRQR0ZDaGRaa1FwMXRQOFB5TkhYRmhzOFJKRlFELUlJdi1LNExURXdQRnlWVnp4WUxTNXpGajNR?oc=5"
-        }
-      ],
-      "feed_source": "google_it"
-    },
-    {
       "id": "d7aaff37141b",
       "title": "Dente del giudizio, quando diventa un problema: i sintomi della disodontiasi e le nuove tecniche per curarla - Mondosanità",
       "published": "2026-12-10T05:14:00+00:00",
@@ -3523,14 +3536,14 @@
       "feed_source": "google_it"
     },
     {
-      "id": "aa5cf8ebcbf4",
-      "title": "Scoperto il segreto delle rughe, non solo quelle legate all'età VIDEO - ANSA",
-      "published": "2026-12-11T07:20:48+00:00",
-      "summary": "Scoperto il segreto delle rughe, non solo quelle legate all'età VIDEO&nbsp;&nbsp;ANSA",
+      "id": "99f7d57cebe5",
+      "title": "ChatGpt si accorge dei sintomi di un mini-ictus: durante una conversazione invita l'utente ad andare in ospedale - Corriere della Sera",
+      "published": "2026-12-11T15:22:53+00:00",
+      "summary": "ChatGpt si accorge dei sintomi di un mini-ictus: durante una conversazione invita l'utente ad andare in ospedale&nbsp;&nbsp;Corriere della SeraChiedeva aiuto per il PC, ChatGPT ha capito che era un ictus&nbsp;&nbsp;Punto InformaticoLavora con ChatGPT e il chatbot gli dice di chiamare un’ambulanza&nbsp;&nbsp;macitynet.itSessantenne voleva solo farsi sistemare il PC, ChatGPT gli ha probabilmente salvato la vita&nbsp;&nbsp;GizChina.it",
       "sources": [
         {
-          "name": "ANSA",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNldaWENLM2ZnbV9zQnQxc3hLcHRtZnVLMEpzbnI1aXl4blZnd05fTjdxLWRHUEJmc09ZYWp1Uk9MMHJkbFNJZEs5WWZzQ0NmakxuRzM0aF9TbWx3emNpOGIxV19hOUpLQklXNlRsNXBnc2UwaDhLMWlmMEQzdGM1anVfSGlVRmZtSEx3LVNnOHdjOFZtcWh6Z0pGLUhYTTFEYXlpMkVGdXRNU0tWRDRqR1gwVGh4c2xGUW9MUm1iU01fcm5XSnhxb2JiMThWRlduQ0J1dER1aVJLZTlGUEh3NDFSa0tDallvV2JpcmdncWJJMWNnQThNSnZB0gH_AUFVX3lxTE1vaVVjcm5XSl9qYlpmZmoyNUUtWWpkUEE4VmNVRi1DVUY1eVJsc1g2R3o3em5CemFFZGdqYkdmWkt6OUlhV25NazFJYjlSWktvUThaZG52WE5WOWxKYTZ4ZWV2T1p2ejF6ZllBaVViajBWY09BQjZlckl5RUlVU2M3aUpReGFQbnZNX3Zick1tUFl4SFAydjRrTzg5ZE8wZ0VGOXRWSnY5bXZmY3VkWUFfVDVFSGRMcmZrSzl4XzQydUMzdlhhajRyMENiNjk5YUdIS29abWdBTlhkc2ZxYjZIbk05am8zaTFpTExuM0JPUG9IZ1ZodEtxYmxPME0xcw?oc=5"
+          "name": "Corriere della Sera",
+          "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOcTQ5QVhzWXJodTZzLUl5MWtvVWtpa1F5cXlaYTJuYzRFcnB2N29iLU1GNDZxWE10Mzd0Ui1JWGhQVmNJQ1YtMU9pQ2lWbXU0c0p4SUFlUHBGdWJ2VEVGb1loWDNKOHMwbnoyMmU1ZWtKeWNXQ2hhdU9QRXZLRllidzFzNW1sTkxhRUJSTUFpSVlocUlUR0UzUkxRd2dhZC1tUEZQdlBSNWN0U1JxU1ZsaEdQMUh2bEdsdkEyRFlvWTZoNEdYMGhlVldiZzRqRmhFdXZtZjRsdnJyQ29LSC1PVTR0MTNVNDJ0Vk4xaUR4dnFLa2NEX3lrS3NTaEhqSXY5NW9rZ2k5NFY2dmZ2eURlR3RySmtFWVU1RFhjSEJiNW0wblhTaDJsVE1sQm3SAbICQVVfeXFMTXpoM0s0WlFmekRGeHdZUnQ0RTlKMVQ5cHFSZXFZNFNrX05fZ1hGbzY5cVQ3QlF6Y2RxMmVZUnRnYnd6RTB2Vk05QnllYkFMZEJJeGdaMUQyTHNSWlZmcHdJb1cxdVZhQ2l3em9JSXZwa1BtbHdpM3BUQUxsWDBmMEtpbXNyd2drZFNQaFFaa1VsRnc0cDR4VUxidDVxbE9TSmdRTjhnclducnNPNjEtSDhpaU5Vb0VSaW5Da3VVLTRUbVNrcWg0MG1wcXRuYTBfZFBsSWxfVVJsNnIwS2FudmZQelFyTnFGbUNpeS1Cc2pmendYdXd6ZjUzMTRQR0ZDaGRaa1FwMXRQOFB5TkhYRmhzOFJKRlFELUlJdi1LNExURXdQRnlWVnp4WUxTNXpGajNR?oc=5"
         }
       ],
       "feed_source": "google_it"
@@ -3627,19 +3640,6 @@
       "feed_source": "google_it"
     },
     {
-      "id": "45193c1dd872",
-      "title": "Già 100mila casi di infezioni respiratorie in Liguria. Ecco quando ci sarà il picco dell'influenza - Primocanale",
-      "published": "2026-12-10T05:50:16+00:00",
-      "summary": "Già 100mila casi di infezioni respiratorie in Liguria. Ecco quando ci sarà il picco dell'influenza&nbsp;&nbsp;PrimocanaleInfluenza 2026-2027. Si attendono 14 milioni di casi&nbsp;&nbsp;Quotidiano Nazionale",
-      "sources": [
-        {
-          "name": "Primocanale",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOE9QYjNfQ1Y0OEJDWlFBbEhub2tXZ1hxQk5McXdRUVRTel9lZVREc1U5LXJBZmEyLTMtNHN6eU4wTFliTXR3blBkcy0wOWFJVHpZdnpqRVFBUUhBVENEakp5ZnVLM0lDUGhwc2xaOUdRY2tHQ3JMY0dYY2c3eHMtdWRpbVVyaUZMUkZIcEY5M0FENWk1OFM4ZEtnSHRRWVJ0a1BQQ2p0MHNieHE0SHJSVGd1eGloQzZz0gG-AUFVX3lxTE92bWQtU1RRczVwekJPZjBScVN3MzNQN21IN1V6UnY4SXB4MzdKVkh3ZGRMY0tNczdfVGNpNURqcjJXdnEwZnBnVTlScjJ5RVdfbXpudHQ0LVU5MWN4c0tVenVTUUhyY0ZOMDhyaWZ0a3oxd0s0UVo1YjBQck41VjIyT0h3SjM2M0NJWGhkQ2NGVFZqWVh2NWk0TTBaOG1ENW1jVXNPM3F6TWhkS2tBT1F3MzJIZFY0NEdmWF8xRGc?oc=5"
-        }
-      ],
-      "feed_source": "google_it"
-    },
-    {
       "id": "b5dd1cf11bb6",
       "title": "Nuovo virus delle zecche scoperto in Cina, allerta in Asia verso mete turistiche: cosa è l'Altnv e quali sono i sintomi - Il Messaggero",
       "published": "2026-12-06T16:50:53+00:00",
@@ -3661,19 +3661,6 @@
         {
           "name": "La Stampa",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd2FtYVJBZTAwZFkzZkdCVy1HTWplcnY2Q2hKdEh1SGZTV1VoYWhnYUo5VWJvcGk3VUtZeHdYRkNvR21wa0NHWGk2UDkyd0xZVE1ZbVFnajg1WTh1bjdhcWdlRXo0bUE1ampQemd5X1h1dnUxR3NXdUdKbkpmTmRONE5wNjVzMVpWOExUX3lGS0dnaFFzZmZSWl9YNWJscHZGaGd2dXBURFk1X0ZiSjBJemVJSXBsUDhXXzVHUnUyVWY0THlQS3dF?oc=5"
-        }
-      ],
-      "feed_source": "google_it"
-    },
-    {
-      "id": "59f8207a17fe",
-      "title": "La dengue è in forte aumento nel mondo - Il Post",
-      "published": "2026-12-05T08:31:25+00:00",
-      "summary": "La dengue è in forte aumento nel mondo&nbsp;&nbsp;Il PostVisualizza altri titoli e punti di vista su Google News",
-      "sources": [
-        {
-          "name": "Il Post",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tUlo4VzJ2a2x4M2ZrMWktc2QtdDNKWVV6Ul9Cdjc2cXUtV1pOOE5pUnBlX1VSY1BOVDhIYUJ4WjZ1VW5iVUZCa3F4dURxZk0tM0RfUUp0TmFpbE5PUDZNbDNzQ0c?oc=5"
         }
       ],
       "feed_source": "google_it"

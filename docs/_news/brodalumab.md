@@ -44,13 +44,13 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 
 ## Related News (21)
 
-### [Pille, Schwangerschaft, Wechseljahre können den Blutdruck erhöhen](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSzlIb2xoanlfS2s2TEZuc2F6dnQ3Wk1JTTNHN05vNWIzX2tMeFZvWXNia0l4VmJPTGQ4ODVfRGJsakYySUtVWEZjdXVuRzRtN0tVTVJtRUptdjJ5VVUwZzdkRlR4YXVaVGgwblprQUN4YjFxYnp0aVFDTnlxZktNaHU2TWwwNjE1ZHpnVjNjY2pEeUtUc21mRzNySTZ5WVZnYTdF?oc=5)
+### [Q&A: Veterinary ophthalmologist debunks common myths about eye disease and discusses diagnostic tips](https://news.google.com/rss/articles/CBMixgFBVV95cUxQam10MThYdmhhcmMyYXY2NC0teTRlRWppQ0lIQkoyV1J2SXJvdUc3eEItb3Z5bnFGbVFMb2R6bVI2U0pQNkxzSkZCb3haSjcycFVOVmpyT2JKYk0yeGNCV0lRR3ZlZHZFaDdDRXhtd1ZTXzFoSzllOHlzRkRoNEt2QkdHRHFFUEs5NU5GSnZaUHNZSmpIZkQxVnZYQngyNkJKZ20yc0xvUU52eHVRUm1qSmdFVHZtMGJ3SnJQTVZPYXBYU3Q3R1E?oc=5)
 
-2026-12-11 <span class="news-indication-tag">psoriasis</span>
+2026-12-11 <span class="news-indication-tag">eye disease</span>
 
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
 
-Source: [aponet.de](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSzlIb2xoanlfS2s2TEZuc2F6dnQ3Wk1JTTNHN05vNWIzX2tMeFZvWXNia0l4VmJPTGQ4ODVfRGJsakYySUtVWEZjdXVuRzRtN0tVTVJtRUptdjJ5VVUwZzdkRlR4YXVaVGgwblprQUN4YjFxYnp0aVFDTnlxZktNaHU2TWwwNjE1ZHpnVjNjY2pEeUtUc21mRzNySTZ5WVZnYTdF?oc=5)
+Source: [DVM360](https://news.google.com/rss/articles/CBMixgFBVV95cUxQam10MThYdmhhcmMyYXY2NC0teTRlRWppQ0lIQkoyV1J2SXJvdUc3eEItb3Z5bnFGbVFMb2R6bVI2U0pQNkxzSkZCb3haSjcycFVOVmpyT2JKYk0yeGNCV0lRR3ZlZHZFaDdDRXhtd1ZTXzFoSzllOHlzRkRoNEt2QkdHRHFFUEs5NU5GSnZaUHNZSmpIZkQxVnZYQngyNkJKZ20yc0xvUU52eHVRUm1qSmdFVHZtMGJ3SnJQTVZPYXBYU3Q3R1E?oc=5)
 
 ---
 

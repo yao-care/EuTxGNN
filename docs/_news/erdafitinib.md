@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Erdafitinib. 6 predicted indications."
 permalink: /news/erdafitinib/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Erdafitinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Erdafitinib?">
-<strong>Erdafitinib</strong> currently has <strong>9 news articles</strong>, with 6 predicted indications.
+<strong>Erdafitinib</strong> currently has <strong>10 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Erdafitinib with the latest 
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [A key protein opens new avenues for amyotrophic lateral sclerosis research - Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTFQdF96SVpfaFRYc2p3MUtyWEdXWEwxallvVWRtNGY4QXVzc0ItcnZKR0o1UkxsbksyMU1zYzZfdk9mWXBwN05JRUE0UmUtUEtrendtRXZaSjFNVDA5UEh5ckxnbkxocW41UG5Ic2x1bzdfUGZrb1Z0VjczYXdpYl9nckZwMDNvUWNV?oc=5)
+
+2026-12-11 <span class="news-indication-tag">amyotrophic lateral sclerosis</span>
+
+<span class="news-basis">Link: “amyotrophic lateral sclerosis” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTFQdF96SVpfaFRYc2p3MUtyWEdXWEwxallvVWRtNGY4QXVzc0ItcnZKR0o1UkxsbksyMU1zYzZfdk9mWXBwN05JRUE0UmUtUEtrendtRXZaSjFNVDA5UEh5ckxnbkxocW41UG5Ic2x1bzdfUGZrb1Z0VjczYXdpYl9nckZwMDNvUWNV?oc=5)
+
+---
 
 ### [Participants sought for Phase 2 trial of experimental oral PAH treatment - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5)
 

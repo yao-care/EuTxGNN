@@ -3,9 +3,9 @@ layout: default
 title: "motor neurone disease (amyotrophic lateral sclerosis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about motor neurone disease (amyotrophic lateral sclerosis). 3 articles, 8 related drugs."
+description: "Health news about motor neurone disease (amyotrophic lateral sclerosis). 4 articles, 8 related drugs."
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
 # motor neurone disease (amyotrophic lateral sclerosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about motor neurone disease (amyotrophic lateral sclerosis)?">
-<strong>motor neurone disease (amyotrophic lateral sclerosis)</strong> currently has <strong>3 news articles</strong> and 8 related drugs.
+<strong>motor neurone disease (amyotrophic lateral sclerosis)</strong> currently has <strong>4 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,15 @@ This page brings together the latest health news about “motor neurone disease�
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [A key protein opens new avenues for amyotrophic lateral sclerosis research - Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTFQdF96SVpfaFRYc2p3MUtyWEdXWEwxallvVWRtNGY4QXVzc0ItcnZKR0o1UkxsbksyMU1zYzZfdk9mWXBwN05JRUE0UmUtUEtrendtRXZaSjFNVDA5UEh5ckxnbkxocW41UG5Ic2x1bzdfUGZrb1Z0VjczYXdpYl9nckZwMDNvUWNV?oc=5)
+
+2026-12-11
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTFQdF96SVpfaFRYc2p3MUtyWEdXWEwxallvVWRtNGY4QXVzc0ItcnZKR0o1UkxsbksyMU1zYzZfdk9mWXBwN05JRUE0UmUtUEtrendtRXZaSjFNVDA5UEh5ckxnbkxocW41UG5Ic2x1bzdfUGZrb1Z0VjczYXdpYl9nckZwMDNvUWNV?oc=5)
+
+---
 
 ### [Mustr Racing get behind Jai Arrow in his fight against motor neurone disease](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYVJ5XzNUekpmUFpvWERLWjhMX2lLdXEtSWhZZFNwVWlETDItR3YwOTNQdjFoME5sWmQ5cnhNbmRZaHBrOWFFdmJhNnc1WTVpMzJsTG43UjdvRGZEWWFFTUIxbWN6NlJFREFOSDg0U3ZZVFN6Qk5GZ0F1LXRCTzMyRWNXZmh6bXc1LTBPSnNJYTRLWE5YeVVkSXBySlFJbzFwRWE3ZjNXYjRHVmFtUnB5eHVfYzQzbi1q?oc=5)
 

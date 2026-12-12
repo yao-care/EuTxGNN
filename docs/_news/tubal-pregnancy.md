@@ -3,9 +3,9 @@ layout: default
 title: "ectopic pregnancy (tubal pregnancy) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about ectopic pregnancy (tubal pregnancy). 4 articles, 1 related drugs."
+description: "Health news about ectopic pregnancy (tubal pregnancy). 5 articles, 1 related drugs."
 permalink: /news/tubal-pregnancy/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # ectopic pregnancy (tubal pregnancy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about ectopic pregnancy (tubal pregnancy)?">
-<strong>ectopic pregnancy (tubal pregnancy)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>ectopic pregnancy (tubal pregnancy)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “ectopic pregnancy” a
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Primary Abdominal Ectopic Pregnancy Presenting with Acute Abdomen, Uri | IMCRJ - Dove Medical Press](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdWpzWnJnQXh2bzgyVlFPZEw3WGJISXZDU1N5bWdMUzdxYzRJRDczY3c4TTRPMDNSZHBDWEx6LXpHNU1QbUJHb1h3TTZKMXJVWDk1MHNSMGxORDl2dXA1cU9fcXJYMGExZ2JMNF92a1hDcTc2UUFRWnhKcEg3MkY5UDdPYjE0X3lTeTJZalVqSUJDcTFOVm5SajdHTEhRNXpjVGk5SHJTc1NuTnJZS09uV2I1Q0dZSjNOeThWY0F5WlZRUVloS0c4VmJDRG1wQQ?oc=5)
+
+2026-12-10
+
+Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdWpzWnJnQXh2bzgyVlFPZEw3WGJISXZDU1N5bWdMUzdxYzRJRDczY3c4TTRPMDNSZHBDWEx6LXpHNU1QbUJHb1h3TTZKMXJVWDk1MHNSMGxORDl2dXA1cU9fcXJYMGExZ2JMNF92a1hDcTc2UUFRWnhKcEg3MkY5UDdPYjE0X3lTeTJZalVqSUJDcTFOVm5SajdHTEhRNXpjVGk5SHJTc1NuTnJZS09uV2I1Q0dZSjNOeThWY0F5WlZRUVloS0c4VmJDRG1wQQ?oc=5)
+
+---
 
 ### [Wisconsin woman says crisis pregnancy center missed ectopic pregnancy](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXlqSUdhSEc0SUdWQ1ZEZThWOHVHVTZFOVphYkFfU0FkUTNSelZocEVOdmNTaDNOSDdqVThXVXJsUE1nM0JGeHR0eHZreTRSa1FVR3MwVGpYSlVvUVJWNVFicjU0Mkl5T3dsUmctb3c3aFNmN0tkcU5vdnRQcnY1V1Y5MUhKUU40RnJtWlNEUG9XZml1cVE?oc=5)
 

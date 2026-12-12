@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "anaphylaxis News"
+title: "anaphylactic shock (anaphylaxis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about anaphylaxis. 1 articles, 2 related drugs."
+description: "Health news about anaphylactic shock (anaphylaxis). 7 articles, 2 related drugs."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
-# anaphylaxis News
+# anaphylactic shock (anaphylaxis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about anaphylaxis?">
-<strong>anaphylaxis</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about anaphylactic shock (anaphylaxis)?">
+<strong>anaphylactic shock (anaphylaxis)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “anaphylaxis” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “anaphylactic shock” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,13 +31,61 @@ This page brings together the latest health news about “anaphylaxis” and lis
 </ul>
 </div>
 
-## Related News (1)
+## Related News (7)
+
+### [Coil Embolization for Bilateral Internal Thoracic Artery Bleeding After Brief Chest Compressions During Cardiac Arrest Following Suspected Protamine-Associated Anaphylaxis: A Case Report](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOZTNyMFhic0hyTm5QTHlKeVpCUmg4bzNhS21nVHlOUEdEbFFUUFZ3aWtqSGJCYk1Sb25WOElTTXF4dGRsYzNkTnpZcVNYRVc3OXdVQ0t2TTZRVDhsUGVYdTVoZGJrX3VsQURyaXZhYzBhdFZGaUZKb0RaU1NaT2lncTdKeFRpMVJsRmgxQUctM2gxSmQyUy1sdVVCWW9pV21KWXFqVmhHeFhldkV3S0M4WnZOaUJQdjFIYW1DWEFJSEtPNXI4OGhTZi12dlhlQVEyZEY0bS1mSFg1Tk1SRmhlcTNpMGFoMUdUd2xROUpnWllpdlljQ2RNUDlrWGZqQVh5ZnBRR0NyX0hVS21JMDY3YWNFdkl0U2pJZjBYWXFOVFlfUnhaYm54bjdNZVl3NThDNFY4X1N4WEJ1WUNOcTIybVZrZ0lvZjY1WnhUaTlwaGRKS3QwZm9jeVFFTlNQaWt3?oc=5)
+
+2026-12-11
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOZTNyMFhic0hyTm5QTHlKeVpCUmg4bzNhS21nVHlOUEdEbFFUUFZ3aWtqSGJCYk1Sb25WOElTTXF4dGRsYzNkTnpZcVNYRVc3OXdVQ0t2TTZRVDhsUGVYdTVoZGJrX3VsQURyaXZhYzBhdFZGaUZKb0RaU1NaT2lncTdKeFRpMVJsRmgxQUctM2gxSmQyUy1sdVVCWW9pV21KWXFqVmhHeFhldkV3S0M4WnZOaUJQdjFIYW1DWEFJSEtPNXI4OGhTZi12dlhlQVEyZEY0bS1mSFg1Tk1SRmhlcTNpMGFoMUdUd2xROUpnWllpdlljQ2RNUDlrWGZqQVh5ZnBRR0NyX0hVS21JMDY3YWNFdkl0U2pJZjBYWXFOVFlfUnhaYm54bjdNZVl3NThDNFY4X1N4WEJ1WUNOcTIybVZrZ0lvZjY1WnhUaTlwaGRKS3QwZm9jeVFFTlNQaWt3?oc=5) · [Cureus](https://news.google.com/rss/articles/CBMixwJBVV95cUxNNnpJeE92ODhtYzJHbjJQbHgwUE9oRkE3bEZycU5Ua0pxa1JyQnFHWm8zbDVreHVVNnQ3OXFvanlvV1plLUtCdVhoamd6UHNacTBwNlYzQkNMRUNzcnZpdWYxZVBjalNETUJPdE5Da3JSajNLMXpubXRIWlNQdzREdm85R1VQSnFReWdnQW8xZ0d0Y0dSemliWG1vdGhFcFRrd0tHSFhZcE9CVnRuWDNSWVVGcXNDX01HbDZyQVlvUTNST25hVFVncHkyRXY4OTg3STJ3bF9tV0RfSS01b3paV2FNaVB3X1BDSFh2YVJnNTF1amUteEVLRTk5TlFIVmo5RkplUTY5YzBJVFI4c2JPU2pubGVKRGxHbjc0Wk1VWmFxZGJKajdheFlkMmZUb3cwT2ZnOHVONThIUVpQMnZzRVRLeWxZVW8?oc=5)
+
+---
+
+### [Ontario bill proposes reviewing allergy regulations at summer camps after teen died of anaphylaxis - Frequency News](https://news.google.com/rss/articles/CBMizgFBVV95cUxQWVJWY2lheWVFTjg5ZWp2ZmRXeVJ4dEk5bUkyeEplR0tOSEZQRFViNFh2a2I4M09hRzhXd3R4MzJpX29rbDNKVFo0UDBLVVlCWGlxMXpZUmp5T3VIa3c1LWdwNG9zUGpyR0hnc3otQ2xqaEVNZHJsSkFtTDU4UUR0RWhhOXpUd2RtdUphU3hDQ0xkc09tS25WdGVoREJCTU45NUtzVmV6SmlGdWxLR3dYSjRsVFFjbGp2Yi1WcDRERXVNREZTR2FsRUJqY18yZw?oc=5)
+
+2026-12-11
+
+Source: [Frequency News](https://news.google.com/rss/articles/CBMizgFBVV95cUxQWVJWY2lheWVFTjg5ZWp2ZmRXeVJ4dEk5bUkyeEplR0tOSEZQRFViNFh2a2I4M09hRzhXd3R4MzJpX29rbDNKVFo0UDBLVVlCWGlxMXpZUmp5T3VIa3c1LWdwNG9zUGpyR0hnc3otQ2xqaEVNZHJsSkFtTDU4UUR0RWhhOXpUd2RtdUphU3hDQ0xkc09tS25WdGVoREJCTU45NUtzVmV6SmlGdWxLR3dYSjRsVFFjbGp2Yi1WcDRERXVNREZTR2FsRUJqY18yZw?oc=5)
+
+---
+
+### [Alaska Airlines Sued After Crew Calls Pasta Salad Nut-Free, Boy and Woman Go Into Anaphylaxis](https://news.google.com/rss/articles/CBMivwFBVV95cUxNcEVhU1BCV0xCVVVnaThZdXY4VVdXdTE1Yy1qZUlMUjFvbFNqb3prM2JvbHc5QlJGRHN6dW1tOW1qLUU0MHBRV2ZwVGR0SUxTa0o5aFhLdmpkYWltX2VpZUFrSVBRdWxPMDRuVEw3SzFNdUFEY0NRRFVZWld1QmVjX213VU03aFBkS3I0aHJqTVYwOWJSQzhnb3dPVDRaakdqWmN3cW1oZHhMbl9OeVNBblppMTZRWXF2bC1SSFl4OA?oc=5)
+
+2026-12-11
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMivwFBVV95cUxNcEVhU1BCV0xCVVVnaThZdXY4VVdXdTE1Yy1qZUlMUjFvbFNqb3prM2JvbHc5QlJGRHN6dW1tOW1qLUU0MHBRV2ZwVGR0SUxTa0o5aFhLdmpkYWltX2VpZUFrSVBRdWxPMDRuVEw3SzFNdUFEY0NRRFVZWld1QmVjX213VU03aFBkS3I0aHJqTVYwOWJSQzhnb3dPVDRaakdqWmN3cW1oZHhMbl9OeVNBblppMTZRWXF2bC1SSFl4OA?oc=5)
+
+---
+
+### [Lawsuit: Alaska Airlines crew called pasta salad nut-free before 2 passengers went into anaphylaxis](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPLWZyZGdvWmZzbnNaVnAtNEwwalR0d2dNRHYtLVVMYmx3dnQ0bms3aHZqS1hFSDZEWVR5MkJ0YXlua1M2SFBDTmdEN0ZmR1EzR2o3a3VLN2pNVzdJWEpESFZIWmp3aXZtV0M2eWI4bjlqbWJrS0VOQXZJZzZvNlFSY294NF9kZWFUeVJabzZlN1hvd2swbEJsUkZpZi15clN5b2o1dnl6Sm42ZnVUcUQ4ZHMwb01sTVk0eXdmVkpLcmdmM1g0dHpJcXU3RXJaSk00cG10STVGOWRYazdFNXg2bDJUOElCTE1QalVJTndsOWkyNkljd2hkMnJRVl93RGM?oc=5)
+
+2026-12-10
+
+Source: [KING5.com](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPLWZyZGdvWmZzbnNaVnAtNEwwalR0d2dNRHYtLVVMYmx3dnQ0bms3aHZqS1hFSDZEWVR5MkJ0YXlua1M2SFBDTmdEN0ZmR1EzR2o3a3VLN2pNVzdJWEpESFZIWmp3aXZtV0M2eWI4bjlqbWJrS0VOQXZJZzZvNlFSY294NF9kZWFUeVJabzZlN1hvd2swbEJsUkZpZi15clN5b2o1dnl6Sm42ZnVUcUQ4ZHMwb01sTVk0eXdmVkpLcmdmM1g0dHpJcXU3RXJaSk00cG10STVGOWRYazdFNXg2bDJUOElCTE1QalVJTndsOWkyNkljd2hkMnJRVl93RGM?oc=5)
+
+---
 
 ### [Successful rapid desensitization in IgE-mediated anaphylaxis to liposomal amphotericin B](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWRKcDhWdDQtOFhyZk0xQ2VyQW1nSlZpQWN5U0tvMTZSZzFEMWVZUUJFa2RCMVhySVhiV1dNVms3dW1oeWxhSlNzVTVZcU9henJTMnZFWVM1bE5Hb3hodVAxMFR4LTlaSnl3a0J4NEoybXRuVEg3eG1WNTVsZXVNV0ZCNUdtakpaZkROaVMyTXNldngzYUFlV1ZlVGNRUzBxZFNCRmE4OGdkVzNLbkNDeUttMFdYX25OWm1YajZmQ1A3SFI2S190bjljWQ?oc=5)
 
 2026-12-10
 
 Source: [Termedia](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWRKcDhWdDQtOFhyZk0xQ2VyQW1nSlZpQWN5U0tvMTZSZzFEMWVZUUJFa2RCMVhySVhiV1dNVms3dW1oeWxhSlNzVTVZcU9henJTMnZFWVM1bE5Hb3hodVAxMFR4LTlaSnl3a0J4NEoybXRuVEg3eG1WNTVsZXVNV0ZCNUdtakpaZkROaVMyTXNldngzYUFlV1ZlVGNRUzBxZFNCRmE4OGdkVzNLbkNDeUttMFdYX25OWm1YajZmQ1A3SFI2S190bjljWQ?oc=5)
+
+---
+
+### [Person suffering anaphylaxis at 1st Ave and Central Blvd New York NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNX1g2VWowYThwdFBienUteC1KSkI4U2NFMzgxV3JiOTEwVFRMcUtydzJWc0pvVHhDRHdOT1BYOHBiUjcwV0l2T2l6czNUV1A1YkU3QWlHdGV1UnR3azV6SXlQZnp4bTZqcWlvaVlPZlU3RUZ3b0hNa2dJVEJaLUxEc1FDNkhja3gxQ2dUeU5hMlh5bFBTNXVOTi01UF9LM2VmdmlWeXZxbnAxTTVZSEFaZzRXeWprSUI2bXdKWmFmWDE0UlJLSVNjUmpRc3ZEdEU?oc=5)
+
+2026-12-07
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNX1g2VWowYThwdFBienUteC1KSkI4U2NFMzgxV3JiOTEwVFRMcUtydzJWc0pvVHhDRHdOT1BYOHBiUjcwV0l2T2l6czNUV1A1YkU3QWlHdGV1UnR3azV6SXlQZnp4bTZqcWlvaVlPZlU3RUZ3b0hNa2dJVEJaLUxEc1FDNkhja3gxQ2dUeU5hMlh5bFBTNXVOTi01UF9LM2VmdmlWeXZxbnAxTTVZSEFaZzRXeWprSUI2bXdKWmFmWDE0UlJLSVNjUmpRc3ZEdEU?oc=5)
+
+---
+
+### [Can GTA 6 makeup send Lucia into anaphylactic shock? Viral Fade gameplay clip shows face rashes and comical swelling](https://news.google.com/rss/articles/CBMikAJBVV95cUxQZTFtMF9BZktVQy1jWHdnTlBSMEE2SmtyMlFpRVRKM25MaFRLeWQtcnVhRUFWOU5zU242eFBmT0k2d29xNjg2YWhqc1prWUJaRHhsVjNtYlV3OE1lRExvakhTaXhQNkZRM0NYMUVhM3Y0QTVmWnJMNHJ5Um9uUXhqRUpzbzhZNDJjNkJzLVplRVpJUDN6MTQ5Rk1pQ1RtVk50MUtlMmI0aEtsbF9FeFgyajRuMU9BUmZlQzJkQ0ppYzZzQ1lldzBqSENEeVRGaEM2MzhNU00wQVZFTklQMU1aLXBYU245NWlDclVFbUxBRWNGcWExU2JtZmlocEozdE5lSUlIbEtyUEkwTWxwZGN4WNIBlgJBVV95cUxQYVBqbG5HVUZROFJFSWY3N3F3bmpjTWl1U0UwUEhKeHQxYVEtekR4aXpGYnBnamcwS1BjZElYS1lrcjN1UzhtM05SWnNETS1ld1VBQ252YTdaWnZZZ2ZXc1pJbWdaWmhKeUZfak1PNktOWFo0cEJDUVkta29aNWJkNzRiM1ZJc1FWYkl4czMzN2lYSGR1MndmTUZsTkVDWC1pQnRNMGh0cVlwZjN6TldoOEpkSGVGeURaQXZLOFZqNTNfUTd1blhuTjF2UHJYWUxDY21NOURmcWdqUGZ6MGxUVlNXTktvZE1GWXNaa21QcUR4S0oyQ1kyVmZldzVlalpxdHdvVU10VjFzRHVEMkJYb3JqMk9mUQ?oc=5)
+
+2026-12-07
+
+Source: [Indiatimes](https://news.google.com/rss/articles/CBMikAJBVV95cUxQZTFtMF9BZktVQy1jWHdnTlBSMEE2SmtyMlFpRVRKM25MaFRLeWQtcnVhRUFWOU5zU242eFBmT0k2d29xNjg2YWhqc1prWUJaRHhsVjNtYlV3OE1lRExvakhTaXhQNkZRM0NYMUVhM3Y0QTVmWnJMNHJ5Um9uUXhqRUpzbzhZNDJjNkJzLVplRVpJUDN6MTQ5Rk1pQ1RtVk50MUtlMmI0aEtsbF9FeFgyajRuMU9BUmZlQzJkQ0ppYzZzQ1lldzBqSENEeVRGaEM2MzhNU00wQVZFTklQMU1aLXBYU245NWlDclVFbUxBRWNGcWExU2JtZmlocEozdE5lSUlIbEtyUEkwTWxwZGN4WNIBlgJBVV95cUxQYVBqbG5HVUZROFJFSWY3N3F3bmpjTWl1U0UwUEhKeHQxYVEtekR4aXpGYnBnamcwS1BjZElYS1lrcjN1UzhtM05SWnNETS1ld1VBQ252YTdaWnZZZ2ZXc1pJbWdaWmhKeUZfak1PNktOWFo0cEJDUVkta29aNWJkNzRiM1ZJc1FWYkl4czMzN2lYSGR1MndmTUZsTkVDWC1pQnRNMGh0cVlwZjN6TldoOEpkSGVGeURaQXZLOFZqNTNfUTd1blhuTjF2UHJYWUxDY21NOURmcWdqUGZ6MGxUVlNXTktvZE1GWXNaa21QcUR4S0oyQ1kyVmZldzVlalpxdHdvVU10VjFzRHVEMkJYb3JqMk9mUQ?oc=5)
 
 ---
 

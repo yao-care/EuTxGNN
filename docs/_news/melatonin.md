@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Melatonin. 0 predicted indications."
 permalink: /news/melatonin/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Melatonin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Melatonin?">
-<strong>Melatonin</strong> currently has <strong>5 news articles</strong>, with 0 predicted indications.
+<strong>Melatonin</strong> currently has <strong>6 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Melatonin with the latest he
 <p><a href="{{ '/drugs/melatonin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Midlife sleep drug could almost double risk of heart failure - The Telegraph](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmxBWnNpYzNMeTE2ODVaMTBTV3hLV0pGazBzWXlNcWVOeVE3enBLWDJfNl9qYjF4VzloNUFrLTMzV0w1ZDZLakpMb0NQbGkyLTZZemR2TzdSMU42YmNLZ213eW9hZUlXSDhUOE1jWlc4RWQ1R2pWcmwzQTFMN0NoR2I0QnV0cUpqeXhSY0N2VWVlalRubW55b0lScG0?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Melatonin</span>
+
+<span class="news-basis">Link: “melatonin” → the news mentions this drug</span>
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmxBWnNpYzNMeTE2ODVaMTBTV3hLV0pGazBzWXlNcWVOeVE3enBLWDJfNl9qYjF4VzloNUFrLTMzV0w1ZDZLakpMb0NQbGkyLTZZemR2TzdSMU42YmNLZ213eW9hZUlXSDhUOE1jWlc4RWQ1R2pWcmwzQTFMN0NoR2I0QnV0cUpqeXhSY0N2VWVlalRubW55b0lScG0?oc=5)
+
+---
 
 ### [Melatonin: IQWiG sieht Hinweis auf subjektiv besseren Schlaf - Deutsche Apotheker Zeitung, DAZ](https://news.google.com/rss/articles/CBMiugFBVV95cUxOUUQxYmc3Q1NYTER1cTUyU3QyQU1EeGxQSHUxTkRZSkwxUGZRU2thdDB3dDVsc3Zza0NFdmtiVHg3MXgxbUNMSXlqYVd0UW1teGhQS2V5ZWt6eWMyMGtEemRidHRHNDFjakZlQnFmdWdFejRSVVUtV2FJVUJnNHRna0lyYkxpUngwd1ZYV3hhUHp2WGMweGtHOGxkNUtYVWtqR2doYTNSZzFQS0xPNllsUXNJeDZRU0JhSXc?oc=5)
 
