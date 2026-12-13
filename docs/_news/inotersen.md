@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Inotersen. 10 predicted indications."
 permalink: /news/inotersen/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Inotersen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Inotersen?">
-<strong>Inotersen</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
+<strong>Inotersen</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Inotersen with the latest he
 <p><a href="{{ '/drugs/inotersen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (38)
+
+### [8-Year-Old Girl’s Ruptured Appendix Reveals Extremely Rare Pancreatic Tumor (Exclusive)](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeFR6R3B6UjJNM2ktY20xMjNkOENFakx0R0thOFJ1em1Icm5sdjdrTTVzMUI0MmlOUlhvMEF3Y2RxdUt3N21jTERwYjdZRG1LSUNrVEJrT1A3MG5UMDdxbjhOaXhCbWc2TU9Hdk9jUEpzVXN6dXFlMUFlQmp4NEZxa0lIWHgzZzloNmpxOWhRNGlDaVNiTmtpSng1cEdYRTdnTzNOLVNVWGZDTVBTRkV0eFdocw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">ruptured appendix</span>
+
+<span class="news-basis">Link: “ruptured appendix” → predicted indication “appendicitis” (L5)</span>
+
+Source: [People.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeFR6R3B6UjJNM2ktY20xMjNkOENFakx0R0thOFJ1em1Icm5sdjdrTTVzMUI0MmlOUlhvMEF3Y2RxdUt3N21jTERwYjdZRG1LSUNrVEJrT1A3MG5UMDdxbjhOaXhCbWc2TU9Hdk9jUEpzVXN6dXFlMUFlQmp4NEZxa0lIWHgzZzloNmpxOWhRNGlDaVNiTmtpSng1cEdYRTdnTzNOLVNVWGZDTVBTRkV0eFdocw?oc=5)
+
+---
 
 ### [Meningitis case confirmed at college as safety measures put in place - South Wales Argus](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMDJVLUNQbl90LU9qUFhlZmV3aUhLTURDTUpfRll3dU9xTVY5ZW1jTUp6MEV4Yk1OUDFvMFJLMkFrSFBJYUVWeVpIYzctb19KTzNYWkV0aWlIYjYwaEJyVjlkR3Y5R3o1cUM3Rng3MmJnQmE2NWQxTE9ZUVNvZmpqRnJBS3pNVkdaa2xrdlZxLTF5TGhlYVAxNEVJNVNFYmZNSlFtZTNB?oc=5)
 
@@ -54,16 +64,6 @@ Source: [South Wales Argus](https://news.google.com/rss/articles/CBMipgFBVV95cUx
 
 ---
 
-### ['Effects of meningitis cost me dream navy career'](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QY2VneUVqdldoTXRPaUUxNjlDV3k5dUxaV2M0bXJVUFBHb0RQY1lGNV9kdzIyaHM2RTVwdjRVTVMyM3QtUUJzQmJaaWdzODV0MTRDa1JaMTNZLVU?oc=5)
-
-2026-12-10 <span class="news-indication-tag">meningitis</span>
-
-<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QY2VneUVqdldoTXRPaUUxNjlDV3k5dUxaV2M0bXJVUFBHb0RQY1lGNV9kdzIyaHM2RTVwdjRVTVMyM3QtUUJzQmJaaWdzODV0MTRDa1JaMTNZLVU?oc=5)
-
----
-
 ### ['Effects of meningitis cost me dream navy career'](https://news.google.com/rss/articles/CBMiXkFVX3lxTE40MzdWcEJaRU82ZlV4WTZuUTZNMXk4VXNrRzhlVFZmNkpyOURycUszQk83U1RBUEpIUmY0ckFCLTZNa0NXYU1zWFU4Y0s2RkdFbEx5aW5iYWlMMklaZ3c?oc=5)
 
 2026-12-10 <span class="news-indication-tag">meningitis</span>
@@ -71,6 +71,16 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QY2VneUVqdldoT
 <span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE40MzdWcEJaRU82ZlV4WTZuUTZNMXk4VXNrRzhlVFZmNkpyOURycUszQk83U1RBUEpIUmY0ckFCLTZNa0NXYU1zWFU4Y0s2RkdFbEx5aW5iYWlMMklaZ3c?oc=5)
+
+---
+
+### ['Effects of meningitis cost me dream navy career'](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QY2VneUVqdldoTXRPaUUxNjlDV3k5dUxaV2M0bXJVUFBHb0RQY1lGNV9kdzIyaHM2RTVwdjRVTVMyM3QtUUJzQmJaaWdzODV0MTRDa1JaMTNZLVU?oc=5)
+
+2026-12-10 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QY2VneUVqdldoTXRPaUUxNjlDV3k5dUxaV2M0bXJVUFBHb0RQY1lGNV9kdzIyaHM2RTVwdjRVTVMyM3QtUUJzQmJaaWdzODV0MTRDa1JaMTNZLVU?oc=5)
 
 ---
 

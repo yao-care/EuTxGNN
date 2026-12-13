@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Sorafenib. 6 predicted indications."
 permalink: /news/sorafenib/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Sorafenib News
@@ -39,6 +39,28 @@ This page combines the AI-predicted indications for Sorafenib with the latest he
 </div>
 
 ## Related News (50)
+
+### [This is Gary. The dad said he didn't know that men could get breast cancer - then was diagnosed with the disease.
+
+Gary had a conversation about breast cancer at work one day, which prompted him to check his own chest, leading to the devastating discovery.
+
+He now wants all men to be aware that the disease is not just something women get. 
+
+He says he was intimidated by the lack of information catered to men, with most people assuming it was his wife getting treatment when he attended the hospital's breast clinic.
+
+Gary was given a diagnosis of stage 2 male breast cancer diagnosis and has now had a mastectomy. 
+
+He said he was praised by nurses for getting checked as "a lot of men leave it too late". Gary said: "I want every man to realise they have breast tissue too - taking 30 seconds on the sofa or in the shower to check yourself could save your life and protect your children's future."
+
+Gary found the lump on his chest in July this year after chatting to a colleague at work, who me](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZmxaNVN2S3BNQXpEdjhYLUNZTlJDQUZZNHBQenhDT1QyblBBZHBVWVZiek1PUjl2YXIxMl9pZlhVQ3RoNHRCc2RDNmw1NmpUemM1VmF4QmlqOFcxQUtteTZ6SEN0ZGRQYWRTM0V4SUJyZEFYX3k1ZnJOeHBjanZ2bGpBaDN5amh4MXRqb1lMZFJ4TGZpZGtvR2gxQU91TWJYZVdwZG9oSzgyWHY5aGdhUXhaTXYzaDc5NlFzMEpnV3ZiTUxzOUtCTlRmeWNsejBHVHEwYkJ6WjE4X3o2N3YxLXctRldZRmM?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZmxaNVN2S3BNQXpEdjhYLUNZTlJDQUZZNHBQenhDT1QyblBBZHBVWVZiek1PUjl2YXIxMl9pZlhVQ3RoNHRCc2RDNmw1NmpUemM1VmF4QmlqOFcxQUtteTZ6SEN0ZGRQYWRTM0V4SUJyZEFYX3k1ZnJOeHBjanZ2bGpBaDN5amh4MXRqb1lMZFJ4TGZpZGtvR2gxQU91TWJYZVdwZG9oSzgyWHY5aGdhUXhaTXYzaDc5NlFzMEpnV3ZiTUxzOUtCTlRmeWNsejBHVHEwYkJ6WjE4X3o2N3YxLXctRldZRmM?oc=5)
+
+---
 
 ### [Luteolin’s Breast Cancer Effects Vary With Tumor Metabolism](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1N5Sk9PejJyNGEzbzhuSWtXdTd5b0VJNTA0a3gtd0h6NkFPZlV5eG5pQk9NX3BXamVZUzAxRHZIemNPTEVSRWdDNlBSdk41TG05XzFuNGVlR0F3blBDZGtGcmZpWkxrM1lVc1c5RDZBampGSTRLVGZ6Y1dnNXN0b0xRZDdNbV9vTjU0?oc=5)
 
@@ -527,16 +549,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdU5E
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [UNILAD](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMDItblpvWHpPejRkazdsNVVWYms1U3lZN0FQbS1ZbVQ1SVI4UGF0N3lBblJwUS1LU0lsR1JBdk5kTzhSakx1Tl8zdThZQ00zT3RqT3o2YUlaNS1uLVNERjhGLWZXMGlUZi1yUGVfTV9nVHFaVnM4Ri1JOGRkQ3lPdUMzeks1Sk9uX1pkWWZhaTVEQkxUZEIyTVpPUFpzSkU?oc=5)
-
----
-
-### [Can AI spot breast cancer earlier? NHS launches world's largest trial to find out](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DVG51OTFEMnpJNHd0eWZRZjNyVkxfQ180UFYySF9xejlSdE5TazNTRFJvRGZyTzVTeDV2MTh1MFplLUtXTlMtWlpxbi02WS1yY19MaGM1UWpLOUNwM1E?oc=5)
-
-2026-11-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DVG51OTFEMnpJNHd0eWZRZjNyVkxfQ180UFYySF9xejlSdE5TazNTRFJvRGZyTzVTeDV2MTh1MFplLUtXTlMtWlpxbi02WS1yY19MaGM1UWpLOUNwM1E?oc=5)
 
 ---
 

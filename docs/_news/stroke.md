@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ictus (stroke) News"
+title: "Schlaganfall (stroke) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about ictus (stroke). 50 articles, 1 related drugs."
+description: "Health news about Schlaganfall (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
-# ictus (stroke) News
+# Schlaganfall (stroke) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about ictus (stroke)?">
-<strong>ictus (stroke)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about Schlaganfall (stroke)?">
+<strong>Schlaganfall (stroke)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “ictus” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Schlaganfall” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,11 +32,35 @@ This page brings together the latest health news about “ictus” and lists the
 
 ## Related News (50)
 
+### [Kaffee als Schutz vor Schlaganfall? Studie zeigt ideale Tagesmenge - Hamburger Abendblatt](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ3FCQ2E1RlJHNU9saTE4WEVBN3NDQ0JZalpTV0hDUUM3MFpERXlTUjQ3cWRVLUNRR3pqWFN6MTBqQWZiSjUyR05GRjF0VlU3QTFLdERiLW1ETDBySGhhNFBRRlBhcHB6MnQ1U014UlFCZjVfOHhlc2tVTlloeFhzT1Nycmc1ZnNsLXlGSFJWYzY2YVhabU1icnNUZUo0bXREdUpldFZIUDU5bmFLNVVsMUtSSjVWMDZQQUhPaUY1YlN2UnM4ZS0wVw?oc=5)
+
+2026-12-12
+
+Source: [Hamburger Abendblatt](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ3FCQ2E1RlJHNU9saTE4WEVBN3NDQ0JZalpTV0hDUUM3MFpERXlTUjQ3cWRVLUNRR3pqWFN6MTBqQWZiSjUyR05GRjF0VlU3QTFLdERiLW1ETDBySGhhNFBRRlBhcHB6MnQ1U014UlFCZjVfOHhlc2tVTlloeFhzT1Nycmc1ZnNsLXlGSFJWYzY2YVhabU1icnNUZUo0bXREdUpldFZIUDU5bmFLNVVsMUtSSjVWMDZQQUhPaUY1YlN2UnM4ZS0wVw?oc=5)
+
+---
+
 ### [La disfunción eréctil puede alertar de un infarto o un ictus hasta cinco años antes de que ocurra - Diario Sur](https://news.google.com/rss/articles/CBMitgFBVV95cUxPZWtkQlF4bXlfWFpoTW5mTklwMVJCNmVyc19MWDExTGhlUmMwRi1VZjRuLVhaZlc2UkYzWWJIMmtPYUg2TE03RnVxSFBHU0NzVDBhWEplUW1TYXFlelhiVUl5cXFtbHo2aXFGS0xMMEVCaTVVOUE5S215VFh5MmNMQUpoaVYyc050VGdNNFNIQUlkRWZsdWVhbXFpLUtwTjlNVi02QXh1NlBqeXV3c0JEaDB1WUY2QdIBuwFBVV95cUxNX2c0dmpjSkdyMTY0TUl3OGxkUXNpSGJRYUZSYnZ6QVpzRnVCdUlPTVR6RkJVTm12OHR0Rkx6a2NiNEY4RFZibkhFQWJnWTdVSlZpSVhrZks0VDlpeXlSM1BybTJPaThwVlhOeU1WdFlqYi1oeGRiRDdzcUtCb25YVklmaVFVZVM4T2JMN093VUYwWVppbElvTUxGa1J4cnBGLWF5aXlQMkFVQU1lMmxCRnJGalFyN1hhVlZ3?oc=5)
 
 2026-12-12
 
 Source: [Diario Sur](https://news.google.com/rss/articles/CBMitgFBVV95cUxPZWtkQlF4bXlfWFpoTW5mTklwMVJCNmVyc19MWDExTGhlUmMwRi1VZjRuLVhaZlc2UkYzWWJIMmtPYUg2TE03RnVxSFBHU0NzVDBhWEplUW1TYXFlelhiVUl5cXFtbHo2aXFGS0xMMEVCaTVVOUE5S215VFh5MmNMQUpoaVYyc050VGdNNFNIQUlkRWZsdWVhbXFpLUtwTjlNVi02QXh1NlBqeXV3c0JEaDB1WUY2QdIBuwFBVV95cUxNX2c0dmpjSkdyMTY0TUl3OGxkUXNpSGJRYUZSYnZ6QVpzRnVCdUlPTVR6RkJVTm12OHR0Rkx6a2NiNEY4RFZibkhFQWJnWTdVSlZpSVhrZks0VDlpeXlSM1BybTJPaThwVlhOeU1WdFlqYi1oeGRiRDdzcUtCb25YVklmaVFVZVM4T2JMN093VUYwWVppbElvTUxGa1J4cnBGLWF5aXlQMkFVQU1lMmxCRnJGalFyN1hhVlZ3?oc=5)
+
+---
+
+### [Winter heart attack risk: Why cold weather can raise blood pressure, increase the heart's workload and put people with diabetes, high cholesterol or existing heart disease at greater risk, and what precautions can help protect your heart during the colder month - The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5)
+
+2026-12-12
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5)
+
+---
+
+### [Regular, moderate tea consumption lowers risk of stroke and heart disease: Study - Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hWEFFZFRsOVgyM01PX21WZncwaXBVc1FNa1hIY2JlczU1ZzY1WXFnanNNTHJLWkdKa2g1S21ROFc4UGNwOHFER1JVZ1VfUQ?oc=5)
+
+2026-12-12
+
+Source: [Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hWEFFZFRsOVgyM01PX21WZncwaXBVc1FNa1hIY2JlczU1ZzY1WXFnanNNTHJLWkdKa2g1S21ROFc4UGNwOHFER1JVZ1VfUQ?oc=5)
 
 ---
 
@@ -53,6 +77,14 @@ Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMirAJBVV95c
 2026-12-11
 
 Source: [FOCUS+](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZi1KTWhqM2NtUzFGZi1LV09zZUc1ZzlldHFBMjI4TmxFd3RCbW0zNk00TC1oYktRWlU0cl81SkRoNHpFWDFmc0lyMEZGR0xfSU4yS1ZQaVV5a3JtamdSSWlLbHlGTUpmeVFSRVpHOWlZRWQwYkVhRXREb2dsNUV2TmVBMmhrVmUzWFlnRndNWU5vb0ZhSmFobVE5SHVYQTQ?oc=5)
+
+---
+
+### [Lipoproteina(a) alta, ridurla non basta a prevenire l’infarto: cosa deve sapere il medico](https://news.google.com/rss/articles/CBMixgFBVV95cUxNa2J6VmU1S2pGSE9lY1BNbEl6YjMxMmQ5R29vWFpFY3RCcy1YbkpnT1BnZFk0LUlQRzhVQmVPd0dRRWxzb0RZVktxMERNMWxKdUZhZ0ZvMkNkUVZkWHV2bGNBT3N1aGY3dDFHdjcyU0tCdXhIb3ZxdUhPZkNER1o1OU5xRElydEVzS1l1Q0xMSXBjNDVVVFZtM3B0M2VxYVZLV29VYjJpY0dOdTJvaHZYZGU3dlB4N3BNWGxiX0h5aVlzY3BvbHc?oc=5)
+
+2026-12-11
+
+Source: [DottNet](https://news.google.com/rss/articles/CBMixgFBVV95cUxNa2J6VmU1S2pGSE9lY1BNbEl6YjMxMmQ5R29vWFpFY3RCcy1YbkpnT1BnZFk0LUlQRzhVQmVPd0dRRWxzb0RZVktxMERNMWxKdUZhZ0ZvMkNkUVZkWHV2bGNBT3N1aGY3dDFHdjcyU0tCdXhIb3ZxdUhPZkNER1o1OU5xRElydEVzS1l1Q0xMSXBjNDVVVFZtM3B0M2VxYVZLV29VYjJpY0dOdTJvaHZYZGU3dlB4N3BNWGxiX0h5aVlzY3BvbHc?oc=5)
 
 ---
 
@@ -397,38 +429,6 @@ Source: [The Hindu](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPdEFaY0Q
 2026-12-01
 
 Source: [My Personal Trainer](https://news.google.com/rss/articles/CBMipAJBVV95cUxOWHR6Rlo1dzhqaTBzQzFkTms3bGRoU3pkVDM4VE9CbzJycmw4MWxNMDQtOGNjTzItUnpyTml6UTNDZWRhVDE0YTJBMDJFY0F3M2x4QTFfWDBSUGgxVXFNTkxFaVNkYTVQOFRGUDJtUXBNRjhoMnAzV0xZYU5kQ0czTVdTYk5HY0V2bkNINmZkdW4wTm9zd2J1Xy1OeEJvVEd6bWxfeEJLOEpwanJVNHhDWFMzTDItekZlcl91S1dZOGNUbFZvWHRHSUVXV0JYa3M3ejBubEtmTnVwM3FuQmJVMjdKdHJZdFZlNDhCNVdURWgwbHNndnpXM0l1NE1lS3lYaDQya3N4R2lISHZaUG01WWh6RmpONEFTWnlDNm40b0tfa1Zo?oc=5)
-
----
-
-### [Können bestimmte Vitamine vor einem Schlaganfall schützen? - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMivAFBVV95cUxOY0RBZEJHSkNEdHhtekZ2OXpMQnpZdlp2amJQbFJ4NUU0QjBjVnVUVGkzTFNZZ1lPdDRNRmphN0pjcU81QzE5NlpKc3BCZ01QdUd3Y2t5eVVkNTlGcXkxbjRMeVNkVkZfNV91VmlGTHRTc1RVWTJJbVJ2TktHbnRBMXJCdGJBVVV3NG5WcGx4OFVFeDZjdE1ZQXJ3MU9OenVhWGQwWnE2MWk0NENaTXNIbXRjY25CT1VlSkhVeQ?oc=5)
-
-2026-12-01
-
-Source: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMivAFBVV95cUxOY0RBZEJHSkNEdHhtekZ2OXpMQnpZdlp2amJQbFJ4NUU0QjBjVnVUVGkzTFNZZ1lPdDRNRmphN0pjcU81QzE5NlpKc3BCZ01QdUd3Y2t5eVVkNTlGcXkxbjRMeVNkVkZfNV91VmlGTHRTc1RVWTJJbVJ2TktHbnRBMXJCdGJBVVV3NG5WcGx4OFVFeDZjdE1ZQXJ3MU9OenVhWGQwWnE2MWk0NENaTXNIbXRjY25CT1VlSkhVeQ?oc=5)
-
----
-
-### [Indianapolis Zoo Chimpanzee Lucy Dies After Stroke](https://news.google.com/rss/articles/CBMipAFBVV95cUxORThHY1JReTRfYmp1dGRyMlRuaXJFenRfbUhHUm50YzdZY3J4cnJ6TUVDRWRxcnpiMmJJRlpLenNVMU9UZENMRkh2VWE2Sk1qVUVDMmlKU2h6WVp3cFppQkZ4cDZqVjl6bnhVWUlCVVNJT0lkSG5mc2NUSHN1Z2xzMlQ5MjBISlRibnZDeEhFd3dETzJiYnVseDEwbUpNVE5oU2RLYg?oc=5)
-
-2026-12-01
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMipAFBVV95cUxORThHY1JReTRfYmp1dGRyMlRuaXJFenRfbUhHUm50YzdZY3J4cnJ6TUVDRWRxcnpiMmJJRlpLenNVMU9UZENMRkh2VWE2Sk1qVUVDMmlKU2h6WVp3cFppQkZ4cDZqVjl6bnhVWUlCVVNJT0lkSG5mc2NUSHN1Z2xzMlQ5MjBISlRibnZDeEhFd3dETzJiYnVseDEwbUpNVE5oU2RLYg?oc=5)
-
----
-
-### [A Massage Gun Aimed at a Sore Neck for 2 Hours Preceded a 25-Year-Old's Brainstem Stroke - Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxPRDk4OTFiZ1hWT1gxN2hzbFg4bzE3T21fQTVtQUlWSUJ2OHUxcnVKYTJkemMybnZoaEJmNHc2MzFvX1ZBT29BZ25Jem5saWg0U2FwdzEyVU5RcWVlSm9OYnl6RUpGZjJjNWx0ajJQQXd6emNsQm8tZkNlTVV5ZE1ZZF9B?oc=5)
-
-2026-11-30
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxPRDk4OTFiZ1hWT1gxN2hzbFg4bzE3T21fQTVtQUlWSUJ2OHUxcnVKYTJkemMybnZoaEJmNHc2MzFvX1ZBT29BZ25Jem5saWg0U2FwdzEyVU5RcWVlSm9OYnl6RUpGZjJjNWx0ajJQQXd6emNsQm8tZkNlTVV5ZE1ZZF9B?oc=5)
-
----
-
-### [Schlaganfall: Grenzen der endovaskulären Thrombektomie getestet](https://news.google.com/rss/articles/CBMiywFBVV95cUxNMldxUzNsZVo5OURNbFhydHV2QksxbWVEODF6cGJoTFFsYXNoc0hKVnBGRFNoTldkbllDX0JMLU1pU2VkWDFaV1pid3RZdTlJd3JRSTFqMk10dHVPVER6dmc4cEV3YlJUUi1fRktvOHl5R0ZMeVhmd1g4Y1FKaS05el90dDdnR0huMWNLNTNzREtKZ1JWVGZ5cU1XVl9OMDlrMFp4bXgybDNNaXlRWk12RlVZeV9nM0FTQ09vRjY2SnRKcnE5ZUxsYnd3MA?oc=5)
-
-2026-11-30
-
-Source: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMiywFBVV95cUxNMldxUzNsZVo5OURNbFhydHV2QksxbWVEODF6cGJoTFFsYXNoc0hKVnBGRFNoTldkbllDX0JMLU1pU2VkWDFaV1pid3RZdTlJd3JRSTFqMk10dHVPVER6dmc4cEV3YlJUUi1fRktvOHl5R0ZMeVhmd1g4Y1FKaS05el90dDdnR0huMWNLNTNzREtKZ1JWVGZ5cU1XVl9OMDlrMFp4bXgybDNNaXlRWk12RlVZeV9nM0FTQ09vRjY2SnRKcnE5ZUxsYnd3MA?oc=5)
 
 ---
 

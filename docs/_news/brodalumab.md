@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Brodalumab. 10 predicted indications."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Brodalumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Brodalumab?">
-<strong>Brodalumab</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Brodalumab</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <li>vitamin deficiency disorder</li>
 <li>von Hippel anomaly</li>
 <li>optic perineuritis</li>
-<li class="indication-matched">isolated optic neuritis<span class="indication-tag">📰 optic neuritis</span></li>
+<li>isolated optic neuritis</li>
 <li>chronic relapsing inflammatory optic neuropathy</li>
 <li>recurrent idiopathic neuroretinitis</li>
 <li>episcleritis periodica fugax</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (25)
+
+### [DWP confirms 46 eye conditions that could qualify for up to £778 - Wales Online](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOU5xM1RhWktKYndYTmRMWng5RE9sTnpwLThhT2x3ZkpGOEp6akdROWFLRjVJUmVxaUF6Wk1jX3JTMUdlVjdhQmVuRHZEQnJrME0ycDkyQWZINm5udGMxTXJLZ19sQkktTDVQSlhmRFVzejBORVFWcEJ1X3JYZ3JjcWlSeUVPVWZmTXdoS2N30gGTAUFVX3lxTE9WUnYxVnUyYzU4TkliV0VkMmp4ZXlkR2g3VUNCdXhSYVdUSkNxUEhvajhtUzV2cFhheUtUN1lVbWVVUlUySC1QWlBCTGduMW9PcG5xT2tuZG15N0RXbGJkMWtTSlFoeUswTmt0NTMxbDBSTks0b0JCRFRUM2dqdmtfTFNJV0ZMN0ZVWVBtT21TOXZ6SQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">eye conditions</span>
+
+<span class="news-basis">Link: “eye conditions” → predicted indication “eye disease” (L5)</span>
+
+Source: [Wales Online](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOU5xM1RhWktKYndYTmRMWng5RE9sTnpwLThhT2x3ZkpGOEp6akdROWFLRjVJUmVxaUF6Wk1jX3JTMUdlVjdhQmVuRHZEQnJrME0ycDkyQWZINm5udGMxTXJLZ19sQkktTDVQSlhmRFVzejBORVFWcEJ1X3JYZ3JjcWlSeUVPVWZmTXdoS2N30gGTAUFVX3lxTE9WUnYxVnUyYzU4TkliV0VkMmp4ZXlkR2g3VUNCdXhSYVdUSkNxUEhvajhtUzV2cFhheUtUN1lVbWVVUlUySC1QWlBCTGduMW9PcG5xT2tuZG15N0RXbGJkMWtTSlFoeUswTmt0NTMxbDBSTks0b0JCRFRUM2dqdmtfTFNJV0ZMN0ZVWVBtT21TOXZ6SQ?oc=5)
+
+---
 
 ### [Q&A: Veterinary ophthalmologist debunks common myths about eye disease and discusses diagnostic tips](https://news.google.com/rss/articles/CBMixgFBVV95cUxQam10MThYdmhhcmMyYXY2NC0teTRlRWppQ0lIQkoyV1J2SXJvdUc3eEItb3Z5bnFGbVFMb2R6bVI2U0pQNkxzSkZCb3haSjcycFVOVmpyT2JKYk0yeGNCV0lRR3ZlZHZFaDdDRXhtd1ZTXzFoSzllOHlzRkRoNEt2QkdHRHFFUEs5NU5GSnZaUHNZSmpIZkQxVnZYQngyNkJKZ20yc0xvUU52eHVRUm1qSmdFVHZtMGJ3SnJQTVZPYXBYU3Q3R1E?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
 
 Source: [DVM360](https://news.google.com/rss/articles/CBMixgFBVV95cUxQam10MThYdmhhcmMyYXY2NC0teTRlRWppQ0lIQkoyV1J2SXJvdUc3eEItb3Z5bnFGbVFMb2R6bVI2U0pQNkxzSkZCb3haSjcycFVOVmpyT2JKYk0yeGNCV0lRR3ZlZHZFaDdDRXhtd1ZTXzFoSzllOHlzRkRoNEt2QkdHRHFFUEs5NU5GSnZaUHNZSmpIZkQxVnZYQngyNkJKZ20yc0xvUU52eHVRUm1qSmdFVHZtMGJ3SnJQTVZPYXBYU3Q3R1E?oc=5)
+
+---
+
+### [Die Haut vergisst nicht – warum Neurodermitis und Schuppenflechte immer wieder aufflammen](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlgydXJrYU9jOG56Q3pNNVc3YzVoNnpJM3ctQURmSkZxTzF0WERSa2JLOG0yTmhtQ0JmUVh4ZzZFeWZ6QjA2TF9oejZRUmwxaFJvbkUtdHZ6LWlCNHpPNl9OUnkwQlRiMEc3ZDQ4RW13V3laQTlYT3QzMTJlZWRMSzBOTExmaHhWTjFJbHBuVzh4TkNsQ045TmRGYlNieDUybnB0SldBeV9JLTVKWFBheUVzRU9idDkyMFNNSU9BWHpaYkhyUFltaV93N0ZTSHVieC1BeXQtMzVaVGc0YnViS3ozQ0tjc1hVZG1v?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Schuppenflechte</span>
+
+<span class="news-basis">Link: “Schuppenflechte” → original (approved) indication</span>
+
+Source: [WELT](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlgydXJrYU9jOG56Q3pNNVc3YzVoNnpJM3ctQURmSkZxTzF0WERSa2JLOG0yTmhtQ0JmUVh4ZzZFeWZ6QjA2TF9oejZRUmwxaFJvbkUtdHZ6LWlCNHpPNl9OUnkwQlRiMEc3ZDQ4RW13V3laQTlYT3QzMTJlZWRMSzBOTExmaHhWTjFJbHBuVzh4TkNsQ045TmRGYlNieDUybnB0SldBeV9JLTVKWFBheUVzRU9idDkyMFNNSU9BWHpaYkhyUFltaV93N0ZTSHVieC1BeXQtMzVaVGc0YnViS3ozQ0tjc1hVZG1v?oc=5)
 
 ---
 
@@ -84,6 +104,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE45eGU5NzFRZj
 
 ---
 
+### [DWP lists 46 eye conditions that have led to successful PIP claims - Derbyshire Live](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSGVQd0tiQ21nSEdzWUxVcW1FdUdfUnQ0MkNZbkNfbU16RDRCQkQ5STdORUF1aGxVY3J3N01GQUpVOWt0OXRDUVVJbnVNQlJ1SDFNZVptY1k4T1A5RTZKR3RFOWQ4ZTI3YWE5dkJuemx5OTR6UjJWTnBZakgwQnBwNzdPdWNKZURlT0JjQV9uWjFOQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">eye conditions</span>
+
+<span class="news-basis">Link: “eye conditions” → predicted indication “eye disease” (L5)</span>
+
+Source: [Derbyshire Live](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSGVQd0tiQ21nSEdzWUxVcW1FdUdfUnQ0MkNZbkNfbU16RDRCQkQ5STdORUF1aGxVY3J3N01GQUpVOWt0OXRDUVVJbnVNQlJ1SDFNZVptY1k4T1A5RTZKR3RFOWQ4ZTI3YWE5dkJuemx5OTR6UjJWTnBZakgwQnBwNzdPdWNKZURlT0JjQV9uWjFOQQ?oc=5)
+
+---
+
 ### [Q&A: Common feline eye conditions, medication risks, and glaucoma emergencies](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5)
 
 2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">eye conditions</span>
@@ -91,6 +121,26 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE45eGU5NzFRZj
 <span class="news-basis">Link: “eye conditions” → predicted indication “eye disease” (L5)</span>
 
 Source: [DVM360](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5)
+
+---
+
+### [DWP confirms full list of eye conditions that qualify for £748 payment - Liverpool Echo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNcXotal9DNzFoYzVkUm91NElnVF8zNkpQbjhaeHM2WXpDSk9FdHdMZkd3d3RLVHJaWmlWZmFZOU8zSFJ3UV93TGR2OW9HX0R1Qnp6V3RHZXRZcl9ReXEtLTFBd0w4c2QtZkFzVXpnRWJzMWc3b0RJUmcxUlVQbzhKSlozWGNPZ05oZlRLbE1Ia9IBlAFBVV95cUxOemZSdFpFT0JmZWxOWnA4cGctY3VFaHpGUnZRd2pJbnBkZ2lNSGs2MDFrWVJrNUdlSk5ueGVVYzZONWNad0k1ZmVlQ281RGhSRDVfeFhCLTIzbG93UTVyVDdVT1BTTjJlck4xUnRjYXBTV3JWVzJxcWJBaDZTcHkwNXVQZkZWUGE1NTBJMVNEYUoyTjgy?oc=5)
+
+2026-12-09 <span class="news-indication-tag">eye conditions</span>
+
+<span class="news-basis">Link: “eye conditions” → predicted indication “eye disease” (L5)</span>
+
+Source: [Liverpool Echo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNcXotal9DNzFoYzVkUm91NElnVF8zNkpQbjhaeHM2WXpDSk9FdHdMZkd3d3RLVHJaWmlWZmFZOU8zSFJ3UV93TGR2OW9HX0R1Qnp6V3RHZXRZcl9ReXEtLTFBd0w4c2QtZkFzVXpnRWJzMWc3b0RJUmcxUlVQbzhKSlozWGNPZ05oZlRLbE1Ia9IBlAFBVV95cUxOemZSdFpFT0JmZWxOWnA4cGctY3VFaHpGUnZRd2pJbnBkZ2lNSGs2MDFrWVJrNUdlSk5ueGVVYzZONWNad0k1ZmVlQ281RGhSRDVfeFhCLTIzbG93UTVyVDdVT1BTTjJlck4xUnRjYXBTV3JWVzJxcWJBaDZTcHkwNXVQZkZWUGE1NTBJMVNEYUoyTjgy?oc=5)
+
+---
+
+### [DWP confirms full list of 46 eye conditions that qualify for PIP - Birmingham Live](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNW1WZkhRTGJubTF3a2xncVFYYWdsS3FQazRrQ24xWnlRS1RFMGFUZ21NbDA4SFBwa3RHVVRGak1hcU02UG1yNWpfVFpJT1NaMUI3WHlia0ExWFpXVE1zSEY0MEVibFFRWlloaVRKRGdadWl2VjVoWWZZdTBDNy1XNFBLcHNkdXRlVGE0RkVaZ3jSAZYBQVVfeXFMUEtrcmRRcnhlWHhjMWNrSXRkN2haT2VzY3haLVJEVFN3MUVURWQ3d3NSN2U3TWcxTVU1WmtPVFMyczM1SkFwUFZkZi1IYnAzTkdDeHZOaG5IXzkxNkU2UzUyWWpmUmpxckQtUzItbjJrMW81Q1FHWXJHNWlEQzJTRW1NUEs0aVdxWEZZRDNHbXBLbTN1Q19B?oc=5)
+
+2026-12-08 <span class="news-indication-tag">eye conditions</span>
+
+<span class="news-basis">Link: “eye conditions” → predicted indication “eye disease” (L5)</span>
+
+Source: [Birmingham Live](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNW1WZkhRTGJubTF3a2xncVFYYWdsS3FQazRrQ24xWnlRS1RFMGFUZ21NbDA4SFBwa3RHVVRGak1hcU02UG1yNWpfVFpJT1NaMUI3WHlia0ExWFpXVE1zSEY0MEVibFFRWlloaVRKRGdadWl2VjVoWWZZdTBDNy1XNFBLcHNkdXRlVGE0RkVaZ3jSAZYBQVVfeXFMUEtrcmRRcnhlWHhjMWNrSXRkN2haT2VzY3haLVJEVFN3MUVURWQ3d3NSN2U3TWcxTVU1WmtPVFMyczM1SkFwUFZkZi1IYnAzTkdDeHZOaG5IXzkxNkU2UzUyWWpmUmpxckQtUzItbjJrMW81Q1FHWXJHNWlEQzJTRW1NUEs0aVdxWEZZRDNHbXBLbTN1Q19B?oc=5)
 
 ---
 
@@ -241,16 +291,6 @@ Source: [Psoriasis-Netz](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQM2
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUG1kaEVDN1VWeGtIQndDZEhJWEExWXhxWFJoa0VvZ0VMZmtDVGw2b0liaHhGZUdXMWFaOU5xdkUxaHozdTBhZkVNZ3htVHNUd2lJY2JETzh5bGxhQ0JDMXV3NUJzMXBacnZjRWZZaVFqa2t1Y3dLTUg1T2psUEFUcnlZUDBNZVpmNXFfWFhHX24yY1o2SkxwZW1mSzdVczQwelFBNGhFUEx5Mk96?oc=5)
-
----
-
-### [New MRI technique may reveal signs of myelin repair in multiple sclerosis - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDVLbV9pc1RpTXFTdTBLbU5rOFg1R1ROV0p4dWdCa3ZoY2QzREtKRGlDVXJNY2RQSW80TG5UUXN4YmNBYUYyZU1OY2ZGa2c4TndUZlg0QkQxdFBNT2U1VEduU082RnkwcUpGazJ4OHkwOHNBOTdoQnM4amkxcWUzQUFGeHpRenRwS2lzMzctM0Z6SndXWFVjQ2pHZm96MW0xQjYzMUdsdnVoZmJkNkZodzBwU0VXOGwtd0Voc1BlVUU?oc=5)
-
-2026-11-12 <span class="news-indication-tag">multiple sclerosis</span> <span class="news-indication-tag">optic neuritis</span>
-
-<span class="news-basis">Link: “optic neuritis” → predicted indication “isolated optic neuritis” (L5)</span>
-
-Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDVLbV9pc1RpTXFTdTBLbU5rOFg1R1ROV0p4dWdCa3ZoY2QzREtKRGlDVXJNY2RQSW80TG5UUXN4YmNBYUYyZU1OY2ZGa2c4TndUZlg0QkQxdFBNT2U1VEduU082RnkwcUpGazJ4OHkwOHNBOTdoQnM4amkxcWUzQUFGeHpRenRwS2lzMzctM0Z6SndXWFVjQ2pHZm96MW0xQjYzMUdsdnVoZmJkNkZodzBwU0VXOGwtd0Voc1BlVUU?oc=5)
 
 ---
 

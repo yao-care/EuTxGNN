@@ -3,9 +3,9 @@ layout: default
 title: "clear cell renal cell carcinoma (clear cell renal carcinoma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about clear cell renal cell carcinoma (clear cell renal carcinoma). 5 articles, 2 related drugs."
+description: "Health news about clear cell renal cell carcinoma (clear cell renal carcinoma). 6 articles, 2 related drugs."
 permalink: /news/clear-cell-renal-carcinoma/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # clear cell renal cell carcinoma (clear cell renal carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about clear cell renal cell carcinoma (clear cell renal carcinoma)?">
-<strong>clear cell renal cell carcinoma (clear cell renal carcinoma)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>clear cell renal cell carcinoma (clear cell renal carcinoma)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “clear cell renal cell 
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [When Tumours Play Hide-and-Seek: Morphological Mimicry in Synchronous Renal Pelvic Urothelial Carcinoma and Clear Cell Renal Cell Carcinoma](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPYURJS3hQODlmVVNRM3ZLVnhwNnRjQ1ZjQmkwSVNnNkEtYkFRbDl2dVZ0THdocENETzQ1RmZSVHFIenFxWUpWUXZmMEE3TVZ0aW9tTTV2THNKeF9FSmJmNTExVTBGNlF2ZHhoMk1hYUxoZ1R3M3VQMnBCOUk0MHdoMldqaWVvQ2d1Z2NpZVQzdlpNVUViRFZTSElXX01VZzh5cUM4QzM4SU1kblYyS2E4b0FtYnI4Ukp0T21fSElLYlhLdUtuR0tmVnU2VnVGczdqS0NOcFhQTW93YkJoYmFiWm01VHdwX0FodFRTUVdrY042Qzk0aWRIMENNQmNfTFEtNm15Mm5vZFM?oc=5)
 
 2026-12-10
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPYURJS3hQODlmVVNRM3ZLVnhwNnRjQ1ZjQmkwSVNnNkEtYkFRbDl2dVZ0THdocENETzQ1RmZSVHFIenFxWUpWUXZmMEE3TVZ0aW9tTTV2THNKeF9FSmJmNTExVTBGNlF2ZHhoMk1hYUxoZ1R3M3VQMnBCOUk0MHdoMldqaWVvQ2d1Z2NpZVQzdlpNVUViRFZTSElXX01VZzh5cUM4QzM4SU1kblYyS2E4b0FtYnI4Ukp0T21fSElLYlhLdUtuR0tmVnU2VnVGczdqS0NOcFhQTW93YkJoYmFiWm01VHdwX0FodFRTUVdrY042Qzk0aWRIMENNQmNfTFEtNm15Mm5vZFM?oc=5)
+
+---
+
+### [When Tumours Play Hide-and-Seek: Morphological Mimicry in Synchronous Renal Pelvic Urothelial Carcinoma and Clear Cell Renal Cell Carcinoma](https://news.google.com/rss/articles/CBMiogJBVV95cUxNM2ZGSlZEbi16TjVQXzNQVGY4VU93aUxzakktYVFtNUI4Y3ZsOGh0SEVYR29zZE1SRi1NNHE0RmNBYkZqbVJwTzNPc2R3SnYxd2NGOEMwY0taMF9IMkhad0JFcktVRm45NGQ1NHlFTDdqS285QlhSQUI0ak5MUnhfc05YVm5DbEUteFZMN2d3R1BpaDNaZW82MzZNeFBVT3JTcWpYSHpNNnJiZERJQ1F3TnZCN3QxbjA4TG13ekVLNnd6c294QWdPUHpULTlUTGlrRlJnYWdxZXJ0ejZubGZzME01WjM4NU13LW1HZ2F0X0p4aHVMbm1tUy14SjRoQ1JOTk1FcjFPdFladlZsTVVzbi1TZUhTOVlYN29sMnk2Zjh6UQ?oc=5)
+
+2026-12-10
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiogJBVV95cUxNM2ZGSlZEbi16TjVQXzNQVGY4VU93aUxzakktYVFtNUI4Y3ZsOGh0SEVYR29zZE1SRi1NNHE0RmNBYkZqbVJwTzNPc2R3SnYxd2NGOEMwY0taMF9IMkhad0JFcktVRm45NGQ1NHlFTDdqS285QlhSQUI0ak5MUnhfc05YVm5DbEUteFZMN2d3R1BpaDNaZW82MzZNeFBVT3JTcWpYSHpNNnJiZERJQ1F3TnZCN3QxbjA4TG13ekVLNnd6c294QWdPUHpULTlUTGlrRlJnYWdxZXJ0ejZubGZzME01WjM4NU13LW1HZ2F0X0p4aHVMbm1tUy14SjRoQ1JOTk1FcjFPdFladlZsTVVzbi1TZUhTOVlYN29sMnk2Zjh6UQ?oc=5)
 
 ---
 

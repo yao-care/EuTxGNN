@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "depressione (depression) News"
+title: "dépression (depression) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about depressione (depression). 34 articles, 2 related drugs."
+description: "Health news about dépression (depression). 34 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
-# depressione (depression) News
+# dépression (depression) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about depressione (depression)?">
-<strong>depressione (depression)</strong> currently has <strong>34 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about dépression (depression)?">
+<strong>dépression (depression)</strong> currently has <strong>34 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “depressione” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “dépression” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,6 +32,14 @@ This page brings together the latest health news about “depressione” and lis
 </div>
 
 ## Related News (34)
+
+### ["On a ce poids émotionnel fort qui va nous éteindre" : une psychologue explique la différence entre une dépression et un burn-out - TF1 Info](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNb0ZjcW5YZW5ZYWhFSmljM1RNVGRSZTJVWl9pVDBjN3VDX3ZQOElpMndZQ0hhSXN0VkJIYV94QjJ1WjNxUjR3M05zamFsd1Q3c0hLeFhCZ2ptV1dLWFFtMnAwOExWSEFPdGNPODJVTzlXbU56dkFoOG1CRFIzbkFoZTBYejEtQ1ZNNXNPcm1fY0VYWHgtelAwYURac0YzUTRkVlhBX2hOb0VsWlRkVFhoN0FNeXVUbVFRLVpmRmRTR3NQWURMYUFuS2NEeVFMSnhEMzdlNXpnems4VWlfX2cwa2p2Rk96UkFXZ2tJWHdrMTc0VjB1dWQ0WGRzbw?oc=5)
+
+2026-12-10
+
+Source: [TF1 Info](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNb0ZjcW5YZW5ZYWhFSmljM1RNVGRSZTJVWl9pVDBjN3VDX3ZQOElpMndZQ0hhSXN0VkJIYV94QjJ1WjNxUjR3M05zamFsd1Q3c0hLeFhCZ2ptV1dLWFFtMnAwOExWSEFPdGNPODJVTzlXbU56dkFoOG1CRFIzbkFoZTBYejEtQ1ZNNXNPcm1fY0VYWHgtelAwYURac0YzUTRkVlhBX2hOb0VsWlRkVFhoN0FNeXVUbVFRLVpmRmRTR3NQWURMYUFuS2NEeVFMSnhEMzdlNXpnems4VWlfX2cwa2p2Rk96UkFXZ2tJWHdrMTc0VjB1dWQ0WGRzbw?oc=5)
+
+---
 
 ### [Depressione, cammina che ti passa - la Repubblica](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRlZxRTBfWktQUTF1Wl8wMlZjeU0xNHhZVTNSc184X0lFRnFqWWxjdDNOVEhlazJiRlZiTF9wQ1VDWUhudkFWdVAzcDl5SzFJNmtWZTJzX25GOS0xYXplWjVNNG5YT1VSam94LXp0R19RVjBDcjJBNWw1dEVVOGR5Q3N2em1uRXdyUENyN0FkSFJfeXc2a2VB?oc=5)
 
@@ -294,14 +302,6 @@ Source: [IM Médico](https://news.google.com/rss/articles/CBMivAFBVV95cUxNV2VHZm
 2026-11-13
 
 Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNV1lMR3hZVDlDeXdyMm1MYXVWTDZEUzNHS0MxTzg5dmpWRHA4ZXZwdlg3X2JLb0pTX0szWE9wd0dUSVBfNFVWSHZPY2YxR19YX2pTTU5TVlBmLVpPeDZoOHd6RW1CYnJ3OVFIbTc0SDlzNzljUDJIcXZ6UHdjX3VyWDFmVGJyVVhsN1ZFbjZOR21hRGdQZ3pyelA5SjkxakJkOHJzcXphU0JNTGozaWNJbEhON3RDZU9odzhZR0tXaWJNV1R0bEpDVC1NU1dXOVkzZXoySFdLN0o4aXJ6MHNsTFZGUGZsYThDLWJNQk4xTHNFdw?oc=5)
-
----
-
-### [Smartphone-Serious-Game kann Depression und Angst bei Antidepressiva-Patienten lindern - it boltwise](https://news.google.com/rss/articles/CBMiugFBVV95cUxOamhQLXRvcVRLWHQ4VFNIMWUyejM3TF9RaWMzbGRSTHo4SVNLY0h2aVlLbmozRUVlQmloZTNRYW1Yc0NsaFlCR2FCX3dhaTYzdVdrSXJCVzRYZElkSzJ1RGpfMWdidVc4LUwzeks1VTlzTGNtSEVQN3F4T2JwRjI1cUl6Vzk4aFFPNU1CUUNtN0dBNm0wWU1YeVNSWm5Dd0o2MjFnb0tvNFRTdmJRZVJMaWduaFpTLTJGVGc?oc=5)
-
-2026-11-12
-
-Source: [it boltwise](https://news.google.com/rss/articles/CBMiugFBVV95cUxOamhQLXRvcVRLWHQ4VFNIMWUyejM3TF9RaWMzbGRSTHo4SVNLY0h2aVlLbmozRUVlQmloZTNRYW1Yc0NsaFlCR2FCX3dhaTYzdVdrSXJCVzRYZElkSzJ1RGpfMWdidVc4LUwzeks1VTlzTGNtSEVQN3F4T2JwRjI1cUl6Vzk4aFFPNU1CUUNtN0dBNm0wWU1YeVNSWm5Dd0o2MjFnb0tvNFRTdmJRZVJMaWduaFpTLTJGVGc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Amlodipine News
@@ -43,6 +43,56 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 
 ## Related News (50)
 
+### [Horror blood pressure warning issued to older adults as doctor reveals 7 simple fixes - Daily Express](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcm85Qmp0SnFHSVk0YTQ5ZkV0OVpPOXU4TngwNkxZRFNVTk9DWElab1ZFSGdwdGdtd09kWlRuYlh6U3FONVJ2cTJKbWlxQTdnMjZwWHREUXFWUHF0VkU3V29pODBfRnYxb21MdEhhTlZESzZnMWttLV9nbFpQLVJ5MC1DdElYcHIzVC15VWVkVkFjSnlzaVNvMXB0Z0phTHVldXfSAacBQVVfeXFMTXVZNjgzcWIyV1FPY0RFX3RvZjBTQy03cXZuNTloaE9RZXFpMU1KOURnRGdTY3poMUpUbVRRNGVydDRDMTlkSE92WGlYM2dYcnlpT3NmN1JrSFVVc0xpa3lUSEpLaWZleGJKTjFpdV9hZ2VTa25BWDBoYnktT2FXQ0FKeWJCdDNaUV9qT3luMEc2OXhhVHpBVDlMbjRpMFlZZDYxc1J6STg?oc=5)
+
+2026-12-12 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Daily Express](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcm85Qmp0SnFHSVk0YTQ5ZkV0OVpPOXU4TngwNkxZRFNVTk9DWElab1ZFSGdwdGdtd09kWlRuYlh6U3FONVJ2cTJKbWlxQTdnMjZwWHREUXFWUHF0VkU3V29pODBfRnYxb21MdEhhTlZESzZnMWttLV9nbFpQLVJ5MC1DdElYcHIzVC15VWVkVkFjSnlzaVNvMXB0Z0phTHVldXfSAacBQVVfeXFMTXVZNjgzcWIyV1FPY0RFX3RvZjBTQy03cXZuNTloaE9RZXFpMU1KOURnRGdTY3poMUpUbVRRNGVydDRDMTlkSE92WGlYM2dYcnlpT3NmN1JrSFVVc0xpa3lUSEpLaWZleGJKTjFpdV9hZ2VTa25BWDBoYnktT2FXQ0FKeWJCdDNaUV9qT3luMEc2OXhhVHpBVDlMbjRpMFlZZDYxc1J6STg?oc=5)
+
+---
+
+### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
+
+---
+
+### [Winter heart attack risk: Why cold weather can raise blood pressure, increase the heart's workload and put people with diabetes, high cholesterol or existing heart disease at greater risk, and what precautions can help protect your heart during the colder month - The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">silent stroke</span>
+
+<span class="news-basis">Link: “silent stroke” → predicted indication “MRI defined brain infarct” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5)
+
+---
+
+### [Bluthochdruck: Ab wann wird’s gefährlich – und welche einfache Veränderung Ihren Wert deutlich senkt](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONkNHdlk0cUxZZTNpZXlZcnZRdnJUUE5GLW9kRVVqdFJDS091cGswZ3pMUGU0UUlQTmtwZzBhaTZoM1B2RVhQRU9QN21QMUJfbTJoVHFmZDZzY2FCd2wwMU9vZ3RJdjVFUnZBNFU1MThHMkg3VW1jZ0ZTYzdwZVBqT2JTMy1OcnR4NWlBRm9lalpXeEJqeXg4bWpKanY1ZzB3RlZGNVBmODRqMGY5Mk93b0NHN3Y3WWlQUm9Z?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Bluthochdruck</span>
+
+<span class="news-basis">Link: “Bluthochdruck” → original (approved) indication</span>
+
+Source: [Schwäbische](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONkNHdlk0cUxZZTNpZXlZcnZRdnJUUE5GLW9kRVVqdFJDS091cGswZ3pMUGU0UUlQTmtwZzBhaTZoM1B2RVhQRU9QN21QMUJfbTJoVHFmZDZzY2FCd2wwMU9vZ3RJdjVFUnZBNFU1MThHMkg3VW1jZ0ZTYzdwZVBqT2JTMy1OcnR4NWlBRm9lalpXeEJqeXg4bWpKanY1ZzB3RlZGNVBmODRqMGY5Mk93b0NHN3Y3WWlQUm9Z?oc=5)
+
+---
+
+### [Señalan la deficiencia de potasio como un factor determinante de la hipertensión - IM Farmacias](https://news.google.com/rss/articles/CBMitgFBVV95cUxNOU04Nk9wTHl4SzFGMGxBT0VMOXlDOVVEMkVZZGI1UzcxbE82aW1jRS1fNmYwOU1SX2hfS2N0eU1hbzFJeXFkd0dXa18zQ1A3TmZ0Tm1qZFRkeExwMUZQeHFZUXY5anlMcWZ3eVQyc1F4LW9sdi1vOGVSX1lMcHp5SVRWQ0QyWFZyLThQZW5MSEpSYjFIYzdpNU1Xb1RlZmlOVE92UjVsamtveE4xU1JEeXRDNG9oZ9IBsAFBVV95cUxQbkJPdHBRZV82UFdPenRPbkVjWWV5Um9JTzhOZTd2cVIxR3VMVXd6U3NkenBLeXJra1JtZWtTd0docXd0Q3BILWVmekhRZXlMWF96X1BiZ1RRclFXd2VvU05TR2VOcjM2WG5kYWZkLTlKQjFWYlRCR3hHbGM0b1hNM2JwYkpRTjlsajhCQ1hDMlZPQkZZWV9TY3ZndXVNNDIxaWJCM2c5WGZNYkg2X0ZQag?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Link: “hipertensión” → original (approved) indication</span>
+
+Source: [IM Farmacias](https://news.google.com/rss/articles/CBMitgFBVV95cUxNOU04Nk9wTHl4SzFGMGxBT0VMOXlDOVVEMkVZZGI1UzcxbE82aW1jRS1fNmYwOU1SX2hfS2N0eU1hbzFJeXFkd0dXa18zQ1A3TmZ0Tm1qZFRkeExwMUZQeHFZUXY5anlMcWZ3eVQyc1F4LW9sdi1vOGVSX1lMcHp5SVRWQ0QyWFZyLThQZW5MSEpSYjFIYzdpNU1Xb1RlZmlOVE92UjVsamtveE4xU1JEeXRDNG9oZ9IBsAFBVV95cUxQbkJPdHBRZV82UFdPenRPbkVjWWV5Um9JTzhOZTd2cVIxR3VMVXd6U3NkenBLeXJra1JtZWtTd0docXd0Q3BILWVmekhRZXlMWF96X1BiZ1RRclFXd2VvU05TR2VOcjM2WG5kYWZkLTlKQjFWYlRCR3hHbGM0b1hNM2JwYkpRTjlsajhCQ1hDMlZPQkZZWV9TY3ZndXVNNDIxaWJCM2c5WGZNYkg2X0ZQag?oc=5)
+
+---
+
 ### [Brains co-opted by cancer can unleash damage across the body](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lTTdrcW95RTZPUFhiMldDdlpyQjVxV29kZlN0eG1tUkc1Q0Y4SHlZR0NnLWhZQ0w4dUV3VVFUTWwySkRtb0U2QmVvNEp4WEJnMWo2RExVOWxTRk1jUDZJ?oc=5)
 
 2026-12-11 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">cancer</span>
@@ -50,6 +100,16 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lTTdrcW95RTZPUFhiMldDdlpyQjVxV29kZlN0eG1tUkc1Q0Y4SHlZR0NnLWhZQ0w4dUV3VVFUTWwySkRtb0U2QmVvNEp4WEJnMWo2RExVOWxTRk1jUDZJ?oc=5)
+
+---
+
+### [A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers - Science | AAAS](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzdmtLemZ6YXdldmpmdTMwdk1ld2RBRWRDRUNNQ25qNFgzZGRTeEhLSGZ2TG4xX0ZRQjhaLWQ2OV9GOVRRbXlFQTA0S3daYzZOR0EtTEJoQ2FpSWdkM1JGeQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Science | AAAS](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzdmtLemZ6YXdldmpmdTMwdk1ld2RBRWRDRUNNQ25qNFgzZGRTeEhLSGZ2TG4xX0ZRQjhaLWQ2OV9GOVRRbXlFQTA0S3daYzZOR0EtTEJoQ2FpSWdkM1JGeQ?oc=5)
 
 ---
 
@@ -480,66 +540,6 @@ Source: [Daily Express](https://news.google.com/rss/articles/CBMikAFBVV95cUxOZHo
 <span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
 
 Source: [Wales Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxQUl9TbHk4ZnlhUkhGN3F6eXhTU0p3MUV1alFzV0RPc011Rjg1aW1GVE5zWk1oaDZzNXQwU2RDR0RYVFotc1UxaW1xbV9fY3FjUy00eEFnc0FLWUs1MEowN3ZtOGx0ZkZGb19WbU1YTGxIMDBvSEZZOHJBNGFFbjk1aHRLX3EtYV9yTjk5WHBMdWlQV1FI0gGaAUFVX3lxTFBVQkdOMnhiVC13RklPenZHcy1uZG9FYnV5MHZ0Y3pSZkhPN2ttUTQ2VEJwTVlqUzBxejBpNzBkM1RnQ09DLTNGbVNpVVltVnp0UWpWZ1Nnc0xSUXVlQXM4em9sQWlqUk9DWVZUSlJsQmxLMHREWDZiN0sxMU9lM0xPWURmUzRMRHNBeERoaDZldnBGdllKSDIyY0E?oc=5)
-
----
-
-### [Daily Compression Stocking Duration Linked to Reduced Clot Risk After Brain Bleed](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNGNfRzZQQ0ZfR0JzdEdKa1BYV0N5RUVwUFMxRkxTWk5lVXhIcEFtdTM1VlRLUFdqVURsS0E1QzduWWlCaHRCb0h6dW9iTGUtSlY3OE1MTDQ3a1ZKc1ZpcVlsSmxIbmRYOXNvRERLdy1YTld5b1k4NlkxeGtMa2RxX0pCT0RyUjN0ZjBZRVBRdGpkVFlLR3lHRVA2cE5hbXZvMEtYY3JzLWtoZw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">brain bleed</span>
-
-<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNGNfRzZQQ0ZfR0JzdEdKa1BYV0N5RUVwUFMxRkxTWk5lVXhIcEFtdTM1VlRLUFdqVURsS0E1QzduWWlCaHRCb0h6dW9iTGUtSlY3OE1MTDQ3a1ZKc1ZpcVlsSmxIbmRYOXNvRERLdy1YTld5b1k4NlkxeGtMa2RxX0pCT0RyUjN0ZjBZRVBRdGpkVFlLR3lHRVA2cE5hbXZvMEtYY3JzLWtoZw?oc=5)
-
----
-
-### [Dec Pierce says having a brain haemorrhage and cancer has made him a 'better person' - RSVP Live](https://news.google.com/rss/articles/CBMifkFVX3lxTE5nMmQ2QkUwdzFMSWU3RXZDU1NHWWdWdWprXzliQm45ZFlOOThmbUZWT25yT1plSXFxOTlEajRZWE9tQ1lQQTZKNHV1aDlxb2loQnRGUG1JWEtJcDBFMkFETjB1VHMtbFVxNFNrMDJiX3JxbTg1dTBBRDJiY3U0QdIBgwFBVV95cUxPS2xnVm1xZU1zNGgtelBwUDNUNW1EVklHaGc5bjl6U1BfYS1CUU9IbWlpanRzZHNaRmptSDFxVVdaRjRRbE1QU25jUk9mS25IUjVoUm5aU0p0Vnp2aC11TzNUeHVuSHl4c2RBcUp1WUViSlBCYVM1TmpwMmlPQXprRWZfRQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">brain haemorrhage</span>
-
-<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [RSVP Live](https://news.google.com/rss/articles/CBMifkFVX3lxTE5nMmQ2QkUwdzFMSWU3RXZDU1NHWWdWdWprXzliQm45ZFlOOThmbUZWT25yT1plSXFxOTlEajRZWE9tQ1lQQTZKNHV1aDlxb2loQnRGUG1JWEtJcDBFMkFETjB1VHMtbFVxNFNrMDJiX3JxbTg1dTBBRDJiY3U0QdIBgwFBVV95cUxPS2xnVm1xZU1zNGgtelBwUDNUNW1EVklHaGc5bjl6U1BfYS1CUU9IbWlpanRzZHNaRmptSDFxVVdaRjRRbE1QU25jUk9mS25IUjVoUm5aU0p0Vnp2aC11TzNUeHVuSHl4c2RBcUp1WUViSlBCYVM1TmpwMmlPQXprRWZfRQ?oc=5)
-
----
-
-### [Most people with deadly high blood pressure have no clue, says important new study. This is how you fix it](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWDBpczRkdTVnckRFcUg1THVvU2RnQ3lHU3VKZVNrNEJxendZQ284Q1BNSllLYjdNZVhSRjhZd1hVQW8wVTFzaWRQeWtZTWo5aGZydk1TenJHZWtsaDhrS0NWaGxsekwxejRycUx3U0hrN0oyT1NQRV9JQlFUd1hDZ3kxZw?oc=5)
-
-2026-11-29 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [BikeRadar](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWDBpczRkdTVnckRFcUg1THVvU2RnQ3lHU3VKZVNrNEJxendZQ284Q1BNSllLYjdNZVhSRjhZd1hVQW8wVTFzaWRQeWtZTWo5aGZydk1TenJHZWtsaDhrS0NWaGxsekwxejRycUx3U0hrN0oyT1NQRV9JQlFUd1hDZ3kxZw?oc=5)
-
----
-
-### [Exact date TWO common blood pressure tablets are set to be discontinued in UK as urgent supply statement issued - The Sun](https://news.google.com/rss/articles/CBMikAFBVV95cUxQLUJJSTQ5Qmp4NmRObF9MYWNhUHh0bk9fSF9mczQxdlZLQTRXRzF2VDlmV2FnV3R5SHhfRkxBUHYwR2E0VFM1NFF4ZFlFMWdlSW0wNmFfT3UzcXlZcl9WSm8xTV8wX0ZRc281SE5fN2pUMmFSeUNuRm9oQTRGRjBGZmpBTzBDT0YtNzY1QlZzWFc?oc=5)
-
-2026-11-28 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMikAFBVV95cUxQLUJJSTQ5Qmp4NmRObF9MYWNhUHh0bk9fSF9mczQxdlZLQTRXRzF2VDlmV2FnV3R5SHhfRkxBUHYwR2E0VFM1NFF4ZFlFMWdlSW0wNmFfT3UzcXlZcl9WSm8xTV8wX0ZRc281SE5fN2pUMmFSeUNuRm9oQTRGRjBGZmpBTzBDT0YtNzY1QlZzWFc?oc=5)
-
----
-
-### [Mantener un horario fijo para dormir puede ser clave para proteger el corazón](https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3ZQVnRvX1JlUXd2NGRNNHM4aWtuY3E0YXdndEpkb3hsVHc1XzRmT3RWTllLZHlZOEZYWXp1QWlxU25tYXJ2cUVraWtHZzNnalh6RVdxWXFBMnMxRl93RzdqZ2lpNXFrYmNKZXhmNkNPTVdLY0cwUjVsNmxkaktZU2E0cHpGQnYxbW5SWUJjdE5qZnNMZUhJLU1oZjlQT1hPRXVFTXJwQlF6ZnU2RXdRZF9aYzRQdzA?oc=5)
-
-2026-11-28 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Link: “hipertensión” → original (approved) indication</span>
-
-Source: [ConSalud](https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3ZQVnRvX1JlUXd2NGRNNHM4aWtuY3E0YXdndEpkb3hsVHc1XzRmT3RWTllLZHlZOEZYWXp1QWlxU25tYXJ2cUVraWtHZzNnalh6RVdxWXFBMnMxRl93RzdqZ2lpNXFrYmNKZXhmNkNPTVdLY0cwUjVsNmxkaktZU2E0cHpGQnYxbW5SWUJjdE5qZnNMZUhJLU1oZjlQT1hPRXVFTXJwQlF6ZnU2RXdRZF9aYzRQdzA?oc=5)
-
----
-
-### [Pharmacist urges everyone taking blood pressure medicine to look for 4 symptoms - Daily Express](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVp5cEh3Z0JvVjBOVmRHdFowRXprSzNXQVZoMW8tT3dSWlhMY09kRVhBeDFLb1VRV3lkRDZHSjRlR2ptSnNNZkFhOURzRkVvS0JDaFg4LTJsZ24xeWZIR3lpdmVNWmRYcFVLMDZheDFFMURDQklHY2xhRXprZHltbmdzUW1ucUJoX1YtOFZGQzBybGRleG02U0FyU2FfLTUyUUcxQtIBqgFBVV95cUxQVXh3T1dTQ3BZM2REbDNOM2xoWlI4RDBHUFptZjVWMTNDdXRJWHk4QUdHbXdlYVRRdHpGR1FQQ0laUE5mTU5iZm92Q0oyWU5sMURnelhHdURxal9yWm5SaUtDLTJQTFpjZGJHaHlZaTYxLVI1XzBFUnJzNFNEb3BVUkRRbGNPQU5ESHRUaE1MeTJIclpiaFNxOTViWEJlSzlFTzYyWG5tR1U4dw?oc=5)
-
-2026-11-28 <span class="news-drug-tag">Amlodipine</span>
-
-<span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
-
-Source: [Daily Express](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVp5cEh3Z0JvVjBOVmRHdFowRXprSzNXQVZoMW8tT3dSWlhMY09kRVhBeDFLb1VRV3lkRDZHSjRlR2ptSnNNZkFhOURzRkVvS0JDaFg4LTJsZ24xeWZIR3lpdmVNWmRYcFVLMDZheDFFMURDQklHY2xhRXprZHltbmdzUW1ucUJoX1YtOFZGQzBybGRleG02U0FyU2FfLTUyUUcxQtIBqgFBVV95cUxQVXh3T1dTQ3BZM2REbDNOM2xoWlI4RDBHUFptZjVWMTNDdXRJWHk4QUdHbXdlYVRRdHpGR1FQQ0laUE5mTU5iZm92Q0oyWU5sMURnelhHdURxal9yWm5SaUtDLTJQTFpjZGJHaHlZaTYxLVI1XzBFUnJzNFNEb3BVUkRRbGNPQU5ESHRUaE1MeTJIclpiaFNxOTViWEJlSzlFTzYyWG5tR1U4dw?oc=5)
 
 ---
 

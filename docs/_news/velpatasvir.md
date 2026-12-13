@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Velpatasvir. 10 predicted indications."
 permalink: /news/velpatasvir/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Velpatasvir News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Velpatasvir with the latest 
 </div>
 
 ## Related News (50)
+
+### [Zambia HIV deaths surge after DOGE cuts refuting Musk’s ‘zero dead’ claim - The Independent](https://news.google.com/rss/articles/CBMimAFBVV95cUxONE8xVkJTSXhUXzNWWkQtbXAtTXNyYjgta280LXVRbE1EOUZQdUZxTE1saGEyalRJV3dWVDVzSE9SZ0lpZkQ1ZUNISEVTLUd3dUpuVzFFN0F1RklOZ01nNTV4Y3V0cXpRUXFWX3hqMDRTUnJ3amFOcW44clNhM2Fha1hHSzNHQVBuNHJmNXJIaS0wQlRZNUpjOQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMimAFBVV95cUxONE8xVkJTSXhUXzNWWkQtbXAtTXNyYjgta280LXVRbE1EOUZQdUZxTE1saGEyalRJV3dWVDVzSE9SZ0lpZkQ1ZUNISEVTLUd3dUpuVzFFN0F1RklOZ01nNTV4Y3V0cXpRUXFWX3hqMDRTUnJ3amFOcW44clNhM2Fha1hHSzNHQVBuNHJmNXJIaS0wQlRZNUpjOQ?oc=5)
+
+---
 
 ### [Heparan sulfate both aids and traps Omicron BA.2.86 across cell models](https://news.google.com/rss/articles/CBMimwFBVV95cUxOamtoWVR1RHEwN3RTVEVKSlFpQXBlT1VyRjFlOHhjd0E5N2FXQU8taDJvT1VDLUxkUlFhLXlnNU1KZElHdHBpMGxBeHdIeFl0NHUycTk1UklrUF8zQWtDM2hlZjdyNlFJZjFvNUxlOWw5d3FQQkNJckQ1Yi1JRWQ1QlBqd1FfZTVBVlp5ZmMwajFiVTVYcmJmV1dWMA?oc=5)
 
@@ -531,16 +541,6 @@ Source: [tagesschau.de](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWGF
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMivwJBVV95cUxOZ18yeXZkUnpydmxxVHJsNXk1ZGkzRTV5UC1EVF9vQUdER3FNQTMwSzJsdnJSbzd5VnlpaFVKYWlBcFlIMm5KUnN6aEtIWjZ1NktMZUhFN3BpOTVYVXoyWnRMTVV0ZnVmbkR4MmxtNmo4VExYMUFIdjk1VS1MbmtabmlLMU14TktYTzhZSnl4SHlaRFpsN29ZLWFNQ3JsMEF2LTZFa2hsSXRnakhXM19MOGZWNUEyZktTc1FMMlZQMHRnczkyYkJmbTFBYkR0dTNYdklWTWJNazBMejZzZXdqOVBLbTdlZXlxLUFPT1R4a2F6ZHNFYTRBLUNueUpvUFdDMmpHcFBGODdBMjZsTURjZWl0WHBmTlBsX0tYanJwQlNnazlpU21SNk9xX3IzVWd2QUJNZy1hUTRHdlR4cks40gHEAkFVX3lxTE4yMC0xNmF0TUMtQ3V1aHpaQllsRzBXaFpraE1VcGFtd0E4bl9MZHpsYWZCeEtobnN1eWprS3VGYVNkLUFSU0dnWVM4WTFDTEY4LVl3Nm9qWVJfWHpGLTFKdkdPM09aMHlwS1BNcEhfdEx3QVQ3ZGV2UHBQOVVFQzI1a0NPRWplSmFfZWppUkQ3T1l5YWFaSHc0YkZKVDFlVFlmX0R0VlM0ZVVERmQzT2pVUmtUOVFHd2FYRy1QTlVkMzYtZmUzXzhLN2o2N1c5cVBiRFhpekRfcW9MdElCWEM1ZFNnUXhZRE4xbFJmTWxBUElxdmEyc3QxVFJ4UUFuUGdSNFpPb0hlOFA5b1Q1OXExTF9OVU9NOUVBNzFJWXNqRkdhWk44YTE4R2RUa0ZfUlN0aE9UNUVOVlZHS2VsWEZVb2c4bA?oc=5)
-
----
-
-### [Hepatitis B Vaccine Rate Drops in Newborns Following CDC Changes - Hep Treatment News](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ3lhOFJPN0MyVFV2OWhFRFRnaXgtdkFBREtMRlU5SG5scWdxcTZLRUZqSThfTUNVN1dtN0M0TUYwYTZUQmFwakd3eEEwZXBfTUozazFrdTN3OVZPTWRoTHo1X3ZoNk41RkV1M0pYd3c3NjF1elpOSmFLMC1heldOTHJSVUk4S0dySm81cDdnV0l0V1MzTGRF?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Hep Treatment News](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ3lhOFJPN0MyVFV2OWhFRFRnaXgtdkFBREtMRlU5SG5scWdxcTZLRUZqSThfTUNVN1dtN0M0TUYwYTZUQmFwakd3eEEwZXBfTUozazFrdTN3OVZPTWRoTHo1X3ZoNk41RkV1M0pYd3c3NjF1elpOSmFLMC1heldOTHJSVUk4S0dySm81cDdnV0l0V1MzTGRF?oc=5)
 
 ---
 

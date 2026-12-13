@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Obinutuzumab. 0 predicted indications."
 permalink: /news/obinutuzumab/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-13
 ---
 
 # Obinutuzumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Obinutuzumab?">
-<strong>Obinutuzumab</strong> currently has <strong>1 news articles</strong>, with 0 predicted indications.
+<strong>Obinutuzumab</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Obinutuzumab with the latest
 <p><a href="{{ '/drugs/obinutuzumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Obinutuzumab/Golcadomide Yields 94% CR Rate in Untreated High-Tumor-Burden FL](https://news.google.com/rss/articles/CBMisAFBVV95cUxOOUNiTkFkSlZ1UWVoNVFWME40am1VWnZvU1drTVJ3dzZJWmZKLTRzOHVNbTByZjlRVjlvQnVZbkNPN3hKNzI1WFJObjktcVl2QXBBUFZnWk0wX3psWDduZS1DUk43Q3RXNmlmaTdTVVFSUTFRRVNlYVE5b2J1dUZJeHJPUmMxSFRxelpSLXZCcmRQdzB4ZXhVQjZLVV9oWEhTdWNIRjNDQnBDRHlwRTJIRQ?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Obinutuzumab</span> <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “obinutuzumab” → the news mentions this drug</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMisAFBVV95cUxOOUNiTkFkSlZ1UWVoNVFWME40am1VWnZvU1drTVJ3dzZJWmZKLTRzOHVNbTByZjlRVjlvQnVZbkNPN3hKNzI1WFJObjktcVl2QXBBUFZnWk0wX3psWDduZS1DUk43Q3RXNmlmaTdTVVFSUTFRRVNlYVE5b2J1dUZJeHJPUmMxSFRxelpSLXZCcmRQdzB4ZXhVQjZLVV9oWEhTdWNIRjNDQnBDRHlwRTJIRQ?oc=5)
+
+---
 
 ### [Aval para obinutuzumab como tratamiento del lupus eritematoso sistémico](https://news.google.com/rss/articles/CBMingFBVV95cUxQczRJNVlxaC1Sc2FJV1R1MGlrOURLdUd2UjF0Ynk4UTU1aV9OUTJvcFVEMURfQ1JsSUJXeS1aNF9tbHc2blpCd1hJYUQwOHcwMV9kaTg3WUpSX09kYV82ZEpHakpyWFhzOHdNTjJxdkhLUFAwQXprOXk4LTkzUkdVU3lYZjRwUTlWV3BqTHBubU9ROVZLOWdVRGtxMzN2UQ?oc=5)
 

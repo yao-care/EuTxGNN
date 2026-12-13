@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "psoriasis News"
+title: "Schuppenflechte (psoriasis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about psoriasis. 12 articles, 5 related drugs."
+description: "Health news about Schuppenflechte (psoriasis). 13 articles, 5 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
-# psoriasis News
+# Schuppenflechte (psoriasis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about psoriasis?">
-<strong>psoriasis</strong> currently has <strong>12 news articles</strong> and 5 related drugs.
+<p class="key-answer" data-question="What news is there about Schuppenflechte (psoriasis)?">
+<strong>Schuppenflechte (psoriasis)</strong> currently has <strong>13 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “psoriasis” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Schuppenflechte” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -41,7 +41,15 @@ This page brings together the latest health news about “psoriasis” and lists
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Die Haut vergisst nicht – warum Neurodermitis und Schuppenflechte immer wieder aufflammen](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlgydXJrYU9jOG56Q3pNNVc3YzVoNnpJM3ctQURmSkZxTzF0WERSa2JLOG0yTmhtQ0JmUVh4ZzZFeWZ6QjA2TF9oejZRUmwxaFJvbkUtdHZ6LWlCNHpPNl9OUnkwQlRiMEc3ZDQ4RW13V3laQTlYT3QzMTJlZWRMSzBOTExmaHhWTjFJbHBuVzh4TkNsQ045TmRGYlNieDUybnB0SldBeV9JLTVKWFBheUVzRU9idDkyMFNNSU9BWHpaYkhyUFltaV93N0ZTSHVieC1BeXQtMzVaVGc0YnViS3ozQ0tjc1hVZG1v?oc=5)
+
+2026-12-11
+
+Source: [WELT](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlgydXJrYU9jOG56Q3pNNVc3YzVoNnpJM3ctQURmSkZxTzF0WERSa2JLOG0yTmhtQ0JmUVh4ZzZFeWZ6QjA2TF9oejZRUmwxaFJvbkUtdHZ6LWlCNHpPNl9OUnkwQlRiMEc3ZDQ4RW13V3laQTlYT3QzMTJlZWRMSzBOTExmaHhWTjFJbHBuVzh4TkNsQ045TmRGYlNieDUybnB0SldBeV9JLTVKWFBheUVzRU9idDkyMFNNSU9BWHpaYkhyUFltaV93N0ZTSHVieC1BeXQtMzVaVGc0YnViS3ozQ0tjc1hVZG1v?oc=5)
+
+---
 
 ### [‘Remarkable’ map of human skin raises hope of new treatments for eczema and psoriasis | Science - The Guardian](https://news.google.com/rss/articles/CBMitgFBVV95cUxOT0NqWXY5SS1DQko3ejhPZnV6SldNM0pqZW1nWDRmc0NCVmQ2RHRkNjNtX282Zm1RdEwwbEJ5b2piWFpVQU5EWnZjMGNmYU83UkVyWWxKT2RCTklWdmJnVmY4RTdUT000UU5jSmU2TTd6N1l5clVYTmZfbnR4aTFweXZqUGZiSWJwRDlzd19HOUJWVzU5S3lQWmhPZkV1ZmVpZTBjRGdWRVAxN0NsVWNjSGhOc3JWUQ?oc=5)
 

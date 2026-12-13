@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Ocrelizumab News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 
 ## Related News (38)
 
+### [Pendant près de 20 ans, elle a été soignée pour une sclérose en plaques… une maladie qu'elle n'a jamais eue - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOLTc1QXdxTXY4bVk0N093SW10Tks5WHh5N1NyZUNubDQ4bGZmMkktSThZUktsS0FnN0RzdmNZdUdOWnhHek5GdE1ET1hJY3VzVFFxSmtKTG9aSDNWNUtEUHg1a2lHcHlvVERtMS1ZVDdsNWpKZ3FvX3hWRllLTlJNcU1BUW10Q1pwaHpRdTdaakJfampsV0xlaU9GN3JERklFUXY1ZlNZeDVfRVJvS2dHa3BwVWhEVDFieGthalYwenNLM0RBYWpvYjlRb0cxbkh1c0NpRjJHQ1hGdUhIOG9tM2hBSFhCTjh3?oc=5)
+
+2026-12-12 <span class="news-indication-tag">sclérose en plaques</span>
+
+<span class="news-basis">Link: “sclérose en plaques” → original (approved) indication</span>
+
+Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOLTc1QXdxTXY4bVk0N093SW10Tks5WHh5N1NyZUNubDQ4bGZmMkktSThZUktsS0FnN0RzdmNZdUdOWnhHek5GdE1ET1hJY3VzVFFxSmtKTG9aSDNWNUtEUHg1a2lHcHlvVERtMS1ZVDdsNWpKZ3FvX3hWRllLTlJNcU1BUW10Q1pwaHpRdTdaakJfampsV0xlaU9GN3JERklFUXY1ZlNZeDVfRVJvS2dHa3BwVWhEVDFieGthalYwenNLM0RBYWpvYjlRb0cxbkh1c0NpRjJHQ1hGdUhIOG9tM2hBSFhCTjh3?oc=5)
+
+---
+
 ### [Gene verbinden Kussvirus und Multiple Sklerose in infizierten B-Zellen - Forschung und Wissen](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPd0lnTXRoNWdxeGJKSnBwb09IWHd0RDRYdmphZWVLLU81LU52TWx4WVBfLUlaUlBkeG1Va3FnbUdkMWZuOTc2Y1p2QXlDV1ZwY0gxN0JqNWpZOFVUcWRIYWRzQWdtOFhSclFhU2lyUV81X3NfQUEtLUdmUDNmaGx2ZEF1cEhxTXpBQzR2aUIxVTBsYl8tMnJ2VVJDU2t1VEU0bGUza2FKSms5ZEtuNktiU1pKd1QwX2ROZ0RyZEF4eXVCTW1VTzJ5RFFWamxGUWEyV2c?oc=5)
 
 2026-12-12 <span class="news-indication-tag">Multiple Sklerose</span>
@@ -56,6 +66,16 @@ Source: [Forschung und Wissen](https://news.google.com/rss/articles/CBMi0gFBVV95
 <span class="news-basis">Link: “esclerosis múltiple” → original (approved) indication</span>
 
 Source: [Redacción Médica](https://news.google.com/rss/articles/CBMi4gFBVV95cUxONG0tWWJHcG80SW5CSlZ3VXg3bFptV2NSeEltUGpIREtiZ3FjYWgxUWFQRVp6bXBvdF80d3IwZEptUUJVUVJ4cmN3SEJza2gtaFVtcE54bzhzNGVRRmQyTDVIWEhsQ0dmS003RTRQT1B1X3RVSHVyUE5QVWRvbzhOUk9YVVl6U1d4YzNpUUxRM2prMF9kbXo0TkVjN09PMGFVaEl0S0w4QXRDYjR6ZWZtY0JSc1N6cVR6bURzTWJxaFBnNmRZS0JMQ05qeDdYQ3FtMU1xUVIxMHZOeXRLcjlGcnBR0gHnAUFVX3lxTE5Yb0Q5WnhUaE5oOXZxa25CTkN1aHRUU2Vmc3VIcTFnQklzaFRWWWZ6aUpYNy1YNjF6dmR5RDl5QjlwNDUtZ1VjT0ZsUjg5ZXI2M3YzRk9IaEprak5OWDdCbzk5Rk04dFc3ZDM1RTB3ZTdjUnlNcFNOZS14TVo2am1qWGJxMGZFaVRVcmdGb3VVR0JiXzZSaU9xR2VMUlRDU0hfZU1mOHR1aG5tSWg5dEctckdIN3ZuLUZTNXk5RFZBX1p2YzRoc0xDZ1FrNndvOEZ5WGN0d3k5Xzg0YUdVcmNxUTVqaDFRbw?oc=5)
+
+---
+
+### [Genetic determinants of Epstein-Barr virus persistence and multiple sclerosis converge in infected memory B cells - Science | AAAS](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hdzc1a0pDOGg5SVNlOUl5djdCbmFEc3VmRGdqSVlwSkNEa29DTEp0dHlqVXFKdlJTelNFRFZqQldoT0ItNkRLUmdYX055Ym1wMk9CQXk1MVpzc19FQkpON0JqcnE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Science | AAAS](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hdzc1a0pDOGg5SVNlOUl5djdCbmFEc3VmRGdqSVlwSkNEa29DTEp0dHlqVXFKdlJTelNFRFZqQldoT0ItNkRLUmdYX055Ym1wMk9CQXk1MVpzc19FQkpON0JqcnE?oc=5)
 
 ---
 
@@ -396,26 +416,6 @@ Source: [Univadis](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYndWWGRG
 <span class="news-basis">Link: “esclerosis múltiple” → original (approved) indication</span>
 
 Source: [Univadis](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTV9iTXZWQmFTNWh0ZktPbmxsaV9UdHc2bnA0WDBLRGdfT1RWa2J1NW4teHZ2X19qRFdJSm8xQzVCcU5ySTY1ZXdTSkY3LWZkTkZWWFR4Z2ZackJ5Z1R5SjQwMmRfVG5JTjNOVmRhQmZ1T1lJMXpwMFhrSzJmUHdYSzdUVVh6Smc2b2NucEcwY2FRd1NPZEczdy10V2l5ampla2FHdzFRNWRHV3JseDM3NVFwZXMzSDZYTmFxNDZUTmxmWjlSMkRsYWlhRWdwSnlBUncyUEZKdXE2UQ?oc=5)
-
----
-
-### [New MRI technique may reveal signs of myelin repair in multiple sclerosis - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDVLbV9pc1RpTXFTdTBLbU5rOFg1R1ROV0p4dWdCa3ZoY2QzREtKRGlDVXJNY2RQSW80TG5UUXN4YmNBYUYyZU1OY2ZGa2c4TndUZlg0QkQxdFBNT2U1VEduU082RnkwcUpGazJ4OHkwOHNBOTdoQnM4amkxcWUzQUFGeHpRenRwS2lzMzctM0Z6SndXWFVjQ2pHZm96MW0xQjYzMUdsdnVoZmJkNkZodzBwU0VXOGwtd0Voc1BlVUU?oc=5)
-
-2026-11-12 <span class="news-indication-tag">multiple sclerosis</span> <span class="news-indication-tag">optic neuritis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDVLbV9pc1RpTXFTdTBLbU5rOFg1R1ROV0p4dWdCa3ZoY2QzREtKRGlDVXJNY2RQSW80TG5UUXN4YmNBYUYyZU1OY2ZGa2c4TndUZlg0QkQxdFBNT2U1VEduU082RnkwcUpGazJ4OHkwOHNBOTdoQnM4amkxcWUzQUFGeHpRenRwS2lzMzctM0Z6SndXWFVjQ2pHZm96MW0xQjYzMUdsdnVoZmJkNkZodzBwU0VXOGwtd0Voc1BlVUU?oc=5)
-
----
-
-### [Multiple Sklerose: Hochaktive Hirnregionen sind besonders gefährdet - Spektrum der Wissenschaft](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZENCZFBJd3pGTVR4WHZNTHNoV1Vid0Z5SlNuTU9pSWNGQnVEZER6Q2dtc2dpMVlOTjh4V2F2amVSaGxyaVZmZkpCdDhaQnAwa2RUa1d5dU5WYWVLS05MaUNNWGFObll3YTVBd0d0dHVrREhoVy00QlFDVkpmRWhVdHdPNm4wN3VZR0w3Sk0yNjVwbW1vV05N?oc=5)
-
-2026-11-12 <span class="news-indication-tag">Multiple Sklerose</span>
-
-<span class="news-basis">Link: “Multiple Sklerose” → original (approved) indication</span>
-
-Source: [Spektrum der Wissenschaft](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZENCZFBJd3pGTVR4WHZNTHNoV1Vid0Z5SlNuTU9pSWNGQnVEZER6Q2dtc2dpMVlOTjh4V2F2amVSaGxyaVZmZkpCdDhaQnAwa2RUa1d5dU5WYWVLS05MaUNNWGFObll3YTVBd0d0dHVrREhoVy00QlFDVkpmRWhVdHdPNm4wN3VZR0w3Sk0yNjVwbW1vV05N?oc=5)
 
 ---
 

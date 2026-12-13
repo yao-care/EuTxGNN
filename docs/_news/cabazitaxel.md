@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cabazitaxel. 10 predicted indications."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Cabazitaxel News
@@ -44,6 +44,28 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 
 ## Related News (50)
 
+### [This is Gary. The dad said he didn't know that men could get breast cancer - then was diagnosed with the disease.
+
+Gary had a conversation about breast cancer at work one day, which prompted him to check his own chest, leading to the devastating discovery.
+
+He now wants all men to be aware that the disease is not just something women get. 
+
+He says he was intimidated by the lack of information catered to men, with most people assuming it was his wife getting treatment when he attended the hospital's breast clinic.
+
+Gary was given a diagnosis of stage 2 male breast cancer diagnosis and has now had a mastectomy. 
+
+He said he was praised by nurses for getting checked as "a lot of men leave it too late". Gary said: "I want every man to realise they have breast tissue too - taking 30 seconds on the sofa or in the shower to check yourself could save your life and protect your children's future."
+
+Gary found the lump on his chest in July this year after chatting to a colleague at work, who me](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZmxaNVN2S3BNQXpEdjhYLUNZTlJDQUZZNHBQenhDT1QyblBBZHBVWVZiek1PUjl2YXIxMl9pZlhVQ3RoNHRCc2RDNmw1NmpUemM1VmF4QmlqOFcxQUtteTZ6SEN0ZGRQYWRTM0V4SUJyZEFYX3k1ZnJOeHBjanZ2bGpBaDN5amh4MXRqb1lMZFJ4TGZpZGtvR2gxQU91TWJYZVdwZG9oSzgyWHY5aGdhUXhaTXYzaDc5NlFzMEpnV3ZiTUxzOUtCTlRmeWNsejBHVHEwYkJ6WjE4X3o2N3YxLXctRldZRmM?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZmxaNVN2S3BNQXpEdjhYLUNZTlJDQUZZNHBQenhDT1QyblBBZHBVWVZiek1PUjl2YXIxMl9pZlhVQ3RoNHRCc2RDNmw1NmpUemM1VmF4QmlqOFcxQUtteTZ6SEN0ZGRQYWRTM0V4SUJyZEFYX3k1ZnJOeHBjanZ2bGpBaDN5amh4MXRqb1lMZFJ4TGZpZGtvR2gxQU91TWJYZVdwZG9oSzgyWHY5aGdhUXhaTXYzaDc5NlFzMEpnV3ZiTUxzOUtCTlRmeWNsejBHVHEwYkJ6WjE4X3o2N3YxLXctRldZRmM?oc=5)
+
+---
+
 ### [Luteolin’s Breast Cancer Effects Vary With Tumor Metabolism](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1N5Sk9PejJyNGEzbzhuSWtXdTd5b0VJNTA0a3gtd0h6NkFPZlV5eG5pQk9NX3BXamVZUzAxRHZIemNPTEVSRWdDNlBSdk41TG05XzFuNGVlR0F3blBDZGtGcmZpWkxrM1lVc1c5RDZBampGSTRLVGZ6Y1dnNXN0b0xRZDdNbV9vTjU0?oc=5)
 
 2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -51,6 +73,16 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1N5Sk9PejJyNGEzbzhuSWtXdTd5b0VJNTA0a3gtd0h6NkFPZlV5eG5pQk9NX3BXamVZUzAxRHZIemNPTEVSRWdDNlBSdk41TG05XzFuNGVlR0F3blBDZGtGcmZpWkxrM1lVc1c5RDZBampGSTRLVGZ6Y1dnNXN0b0xRZDdNbV9vTjU0?oc=5)
+
+---
+
+### [Zambia HIV deaths surge after DOGE cuts refuting Musk’s ‘zero dead’ claim - The Independent](https://news.google.com/rss/articles/CBMimAFBVV95cUxONE8xVkJTSXhUXzNWWkQtbXAtTXNyYjgta280LXVRbE1EOUZQdUZxTE1saGEyalRJV3dWVDVzSE9SZ0lpZkQ1ZUNISEVTLUd3dUpuVzFFN0F1RklOZ01nNTV4Y3V0cXpRUXFWX3hqMDRTUnJ3amFOcW44clNhM2Fha1hHSzNHQVBuNHJmNXJIaS0wQlRZNUpjOQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMimAFBVV95cUxONE8xVkJTSXhUXzNWWkQtbXAtTXNyYjgta280LXVRbE1EOUZQdUZxTE1saGEyalRJV3dWVDVzSE9SZ0lpZkQ1ZUNISEVTLUd3dUpuVzFFN0F1RklOZ01nNTV4Y3V0cXpRUXFWX3hqMDRTUnJ3amFOcW44clNhM2Fha1hHSzNHQVBuNHJmNXJIaS0wQlRZNUpjOQ?oc=5)
 
 ---
 
@@ -521,26 +553,6 @@ Source: [The Times](https://news.google.com/rss/articles/CBMinwFBVV95cUxORXdwU0J
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HQVFQNXJBZXJUeExRa2J2QThvOGV4cXA2UVBYSV9SYkFXTEJtTWZrQXBmazZ1Yl9vdUdnbDZieGpiQnhubFNCNmotLV9oSzUyUXNEcEl2ME1IRkY3bktySm9hbXY?oc=5)
-
----
-
-### [Blocking a blood-clotting protein may delay aggressive breast cancer spread - Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUXB0cG5yRDA0N2l4UFhhcVoxZkljZFlyLW5sVkxuUGNCLWpXRDhDc1Jja1NNNTMwRzc3R0UwSmlZUm4xS2N1a3J0VUN2XzR5dlFyMFMzYmg5c3Z6eEhJYWp2RE1EUFJkcXNWY2tkdnVwWTUwam9PR0l5c0xUUnVIVG9HVjNqbFlo?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUXB0cG5yRDA0N2l4UFhhcVoxZkljZFlyLW5sVkxuUGNCLWpXRDhDc1Jja1NNNTMwRzc3R0UwSmlZUm4xS2N1a3J0VUN2XzR5dlFyMFMzYmg5c3Z6eEhJYWp2RE1EUFJkcXNWY2tkdnVwWTUwam9PR0l5c0xUUnVIVG9HVjNqbFlo?oc=5)
-
----
-
-### [Roswell Park Experts Report Latest Breast Cancer Discoveries at SABCS 2026 - Roswell Park Comprehensive Cancer Center](https://news.google.com/rss/articles/CBMivwFBVV95cUxNd0twSGVjZVRTYjAteDV1aU0xQnQ3RXV3VVpxdmJVell1dnlYZXQwWVEtb2ZEaWF1T1FWYzMxbTVFbUdwOW1jdmhSbzdHVnR5c3FiRldONWlYZE1HcDlwYUppQm1Pa2N6Q0Q2MVVibEotVzB6Y2dUUGwzRnlHc2VOT0k4aWJ2em00dTVwb3FxbHEzLUtGZXBUQzI3dmcyZnFJUEZra3pYeGNTenVMRmo0T3VwT3dxMkZsOXE3WDA5dw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Roswell Park Comprehensive Cancer Center](https://news.google.com/rss/articles/CBMivwFBVV95cUxNd0twSGVjZVRTYjAteDV1aU0xQnQ3RXV3VVpxdmJVell1dnlYZXQwWVEtb2ZEaWF1T1FWYzMxbTVFbUdwOW1jdmhSbzdHVnR5c3FiRldONWlYZE1HcDlwYUppQm1Pa2N6Q0Q2MVVibEotVzB6Y2dUUGwzRnlHc2VOT0k4aWJ2em00dTVwb3FxbHEzLUtGZXBUQzI3dmcyZnFJUEZra3pYeGNTenVMRmo0T3VwT3dxMkZsOXE3WDA5dw?oc=5)
 
 ---
 

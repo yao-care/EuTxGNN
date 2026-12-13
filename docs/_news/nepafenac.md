@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Nepafenac. 10 predicted indications."
 permalink: /news/nepafenac/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Nepafenac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Nepafenac?">
-<strong>Nepafenac</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Nepafenac</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Nepafenac with the latest he
 <p><a href="{{ '/drugs/nepafenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (12)
+
+### [DWP confirms 46 eye conditions that could qualify for up to £778 - Wales Online](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOU5xM1RhWktKYndYTmRMWng5RE9sTnpwLThhT2x3ZkpGOEp6akdROWFLRjVJUmVxaUF6Wk1jX3JTMUdlVjdhQmVuRHZEQnJrME0ycDkyQWZINm5udGMxTXJLZ19sQkktTDVQSlhmRFVzejBORVFWcEJ1X3JYZ3JjcWlSeUVPVWZmTXdoS2N30gGTAUFVX3lxTE9WUnYxVnUyYzU4TkliV0VkMmp4ZXlkR2g3VUNCdXhSYVdUSkNxUEhvajhtUzV2cFhheUtUN1lVbWVVUlUySC1QWlBCTGduMW9PcG5xT2tuZG15N0RXbGJkMWtTSlFoeUswTmt0NTMxbDBSTks0b0JCRFRUM2dqdmtfTFNJV0ZMN0ZVWVBtT21TOXZ6SQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">eye conditions</span>
+
+<span class="news-basis">Link: “eye conditions” → predicted indication “eye disease” (L1)</span>
+
+Source: [Wales Online](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOU5xM1RhWktKYndYTmRMWng5RE9sTnpwLThhT2x3ZkpGOEp6akdROWFLRjVJUmVxaUF6Wk1jX3JTMUdlVjdhQmVuRHZEQnJrME0ycDkyQWZINm5udGMxTXJLZ19sQkktTDVQSlhmRFVzejBORVFWcEJ1X3JYZ3JjcWlSeUVPVWZmTXdoS2N30gGTAUFVX3lxTE9WUnYxVnUyYzU4TkliV0VkMmp4ZXlkR2g3VUNCdXhSYVdUSkNxUEhvajhtUzV2cFhheUtUN1lVbWVVUlUySC1QWlBCTGduMW9PcG5xT2tuZG15N0RXbGJkMWtTSlFoeUswTmt0NTMxbDBSTks0b0JCRFRUM2dqdmtfTFNJV0ZMN0ZVWVBtT21TOXZ6SQ?oc=5)
+
+---
 
 ### [Q&A: Veterinary ophthalmologist debunks common myths about eye disease and discusses diagnostic tips](https://news.google.com/rss/articles/CBMixgFBVV95cUxQam10MThYdmhhcmMyYXY2NC0teTRlRWppQ0lIQkoyV1J2SXJvdUc3eEItb3Z5bnFGbVFMb2R6bVI2U0pQNkxzSkZCb3haSjcycFVOVmpyT2JKYk0yeGNCV0lRR3ZlZHZFaDdDRXhtd1ZTXzFoSzllOHlzRkRoNEt2QkdHRHFFUEs5NU5GSnZaUHNZSmpIZkQxVnZYQngyNkJKZ20yc0xvUU52eHVRUm1qSmdFVHZtMGJ3SnJQTVZPYXBYU3Q3R1E?oc=5)
 
@@ -54,6 +64,16 @@ Source: [DVM360](https://news.google.com/rss/articles/CBMixgFBVV95cUxQam10MThYdm
 
 ---
 
+### [DWP lists 46 eye conditions that have led to successful PIP claims - Derbyshire Live](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSGVQd0tiQ21nSEdzWUxVcW1FdUdfUnQ0MkNZbkNfbU16RDRCQkQ5STdORUF1aGxVY3J3N01GQUpVOWt0OXRDUVVJbnVNQlJ1SDFNZVptY1k4T1A5RTZKR3RFOWQ4ZTI3YWE5dkJuemx5OTR6UjJWTnBZakgwQnBwNzdPdWNKZURlT0JjQV9uWjFOQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">eye conditions</span>
+
+<span class="news-basis">Link: “eye conditions” → predicted indication “eye disease” (L1)</span>
+
+Source: [Derbyshire Live](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSGVQd0tiQ21nSEdzWUxVcW1FdUdfUnQ0MkNZbkNfbU16RDRCQkQ5STdORUF1aGxVY3J3N01GQUpVOWt0OXRDUVVJbnVNQlJ1SDFNZVptY1k4T1A5RTZKR3RFOWQ4ZTI3YWE5dkJuemx5OTR6UjJWTnBZakgwQnBwNzdPdWNKZURlT0JjQV9uWjFOQQ?oc=5)
+
+---
+
 ### [Q&A: Common feline eye conditions, medication risks, and glaucoma emergencies](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5)
 
 2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">eye conditions</span>
@@ -61,6 +81,26 @@ Source: [DVM360](https://news.google.com/rss/articles/CBMixgFBVV95cUxQam10MThYdm
 <span class="news-basis">Link: “eye conditions” → predicted indication “eye disease” (L1)</span>
 
 Source: [DVM360](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5)
+
+---
+
+### [DWP confirms full list of eye conditions that qualify for £748 payment - Liverpool Echo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNcXotal9DNzFoYzVkUm91NElnVF8zNkpQbjhaeHM2WXpDSk9FdHdMZkd3d3RLVHJaWmlWZmFZOU8zSFJ3UV93TGR2OW9HX0R1Qnp6V3RHZXRZcl9ReXEtLTFBd0w4c2QtZkFzVXpnRWJzMWc3b0RJUmcxUlVQbzhKSlozWGNPZ05oZlRLbE1Ia9IBlAFBVV95cUxOemZSdFpFT0JmZWxOWnA4cGctY3VFaHpGUnZRd2pJbnBkZ2lNSGs2MDFrWVJrNUdlSk5ueGVVYzZONWNad0k1ZmVlQ281RGhSRDVfeFhCLTIzbG93UTVyVDdVT1BTTjJlck4xUnRjYXBTV3JWVzJxcWJBaDZTcHkwNXVQZkZWUGE1NTBJMVNEYUoyTjgy?oc=5)
+
+2026-12-09 <span class="news-indication-tag">eye conditions</span>
+
+<span class="news-basis">Link: “eye conditions” → predicted indication “eye disease” (L1)</span>
+
+Source: [Liverpool Echo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNcXotal9DNzFoYzVkUm91NElnVF8zNkpQbjhaeHM2WXpDSk9FdHdMZkd3d3RLVHJaWmlWZmFZOU8zSFJ3UV93TGR2OW9HX0R1Qnp6V3RHZXRZcl9ReXEtLTFBd0w4c2QtZkFzVXpnRWJzMWc3b0RJUmcxUlVQbzhKSlozWGNPZ05oZlRLbE1Ia9IBlAFBVV95cUxOemZSdFpFT0JmZWxOWnA4cGctY3VFaHpGUnZRd2pJbnBkZ2lNSGs2MDFrWVJrNUdlSk5ueGVVYzZONWNad0k1ZmVlQ281RGhSRDVfeFhCLTIzbG93UTVyVDdVT1BTTjJlck4xUnRjYXBTV3JWVzJxcWJBaDZTcHkwNXVQZkZWUGE1NTBJMVNEYUoyTjgy?oc=5)
+
+---
+
+### [DWP confirms full list of 46 eye conditions that qualify for PIP - Birmingham Live](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNW1WZkhRTGJubTF3a2xncVFYYWdsS3FQazRrQ24xWnlRS1RFMGFUZ21NbDA4SFBwa3RHVVRGak1hcU02UG1yNWpfVFpJT1NaMUI3WHlia0ExWFpXVE1zSEY0MEVibFFRWlloaVRKRGdadWl2VjVoWWZZdTBDNy1XNFBLcHNkdXRlVGE0RkVaZ3jSAZYBQVVfeXFMUEtrcmRRcnhlWHhjMWNrSXRkN2haT2VzY3haLVJEVFN3MUVURWQ3d3NSN2U3TWcxTVU1WmtPVFMyczM1SkFwUFZkZi1IYnAzTkdDeHZOaG5IXzkxNkU2UzUyWWpmUmpxckQtUzItbjJrMW81Q1FHWXJHNWlEQzJTRW1NUEs0aVdxWEZZRDNHbXBLbTN1Q19B?oc=5)
+
+2026-12-08 <span class="news-indication-tag">eye conditions</span>
+
+<span class="news-basis">Link: “eye conditions” → predicted indication “eye disease” (L1)</span>
+
+Source: [Birmingham Live](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNW1WZkhRTGJubTF3a2xncVFYYWdsS3FQazRrQ24xWnlRS1RFMGFUZ21NbDA4SFBwa3RHVVRGak1hcU02UG1yNWpfVFpJT1NaMUI3WHlia0ExWFpXVE1zSEY0MEVibFFRWlloaVRKRGdadWl2VjVoWWZZdTBDNy1XNFBLcHNkdXRlVGE0RkVaZ3jSAZYBQVVfeXFMUEtrcmRRcnhlWHhjMWNrSXRkN2haT2VzY3haLVJEVFN3MUVURWQ3d3NSN2U3TWcxTVU1WmtPVFMyczM1SkFwUFZkZi1IYnAzTkdDeHZOaG5IXzkxNkU2UzUyWWpmUmpxckQtUzItbjJrMW81Q1FHWXJHNWlEQzJTRW1NUEs0aVdxWEZZRDNHbXBLbTN1Q19B?oc=5)
 
 ---
 

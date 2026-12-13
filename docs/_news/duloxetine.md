@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Duloxetine News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Diabetes: más avances en los tratamientos, pero aún lejos del control - Onda Vasca](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVVp4c0JtdUVSZDE2N3dVWDFRc3czTmZFV2RURVU5NWlIYTNweFhKSllDZ3pLTkpjUjlWYUpHeDhSSHlYTk9oVnVMYmZqZjNRUnV1OXNPN2ZQSFZ1eHBFN2RVTkdnOXdCVVFKZ2lSTjNOckd5X1g3dF9ud3kyZ1hzM21OX29ET0UyRG0zWXBjbFVnRWhQTGxQMnFR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Onda Vasca](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVVp4c0JtdUVSZDE2N3dVWDFRc3czTmZFV2RURVU5NWlIYTNweFhKSllDZ3pLTkpjUjlWYUpHeDhSSHlYTk9oVnVMYmZqZjNRUnV1OXNPN2ZQSFZ1eHBFN2RVTkdnOXdCVVFKZ2lSTjNOckd5X1g3dF9ud3kyZ1hzM21OX29ET0UyRG0zWXBjbFVnRWhQTGxQMnFR?oc=5)
+
+---
+
+### [Winter heart attack risk: Why cold weather can raise blood pressure, increase the heart's workload and put people with diabetes, high cholesterol or existing heart disease at greater risk, and what precautions can help protect your heart during the colder month - The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">silent stroke</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5)
+
+---
 
 ### [IN THE MOUTH Review: Quirky, Surreal Portrait Of Agoraphobia](https://news.google.com/rss/articles/CBMiowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR0gGjAUFVX3lxTE9VUWk1RG96N09TcWlKZXBibXRpdllyVmRGVEtLa0psWGI4WDA2Sk4wQXQxZ05qbkJTdGpSUVNFWnIwV0pjSnl4eVUzaThUUm94VVgtM3gwcmRfVk9uelA2dUVsOUlHNFlUV1BycEcxdVhzTHNWR2g4b0ZrRF9DMDZfNEpoVTBFcUhnbGdoQXFqQ3JJU3g2ejBlbldvbTREcFAtY1E?oc=5)
 
@@ -101,6 +121,16 @@ Source: [RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFscl
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [FoggiaToday](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUHlCNGpYNG1fR2VacU1qSTlvZnVodHpmZGNPMDQyZEtsRE96VXVaTDl2aDd2anBqWFo3WmJkdmNvUEpjMzlPNXRiRE1UcXRXR2RCaFQzejhBbFdHdjM5UVh1bmV3QVJVVGM2VlBTRDI4aG52SVZtRQ?oc=5)
+
+---
+
+### ["On a ce poids émotionnel fort qui va nous éteindre" : une psychologue explique la différence entre une dépression et un burn-out - TF1 Info](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNb0ZjcW5YZW5ZYWhFSmljM1RNVGRSZTJVWl9pVDBjN3VDX3ZQOElpMndZQ0hhSXN0VkJIYV94QjJ1WjNxUjR3M05zamFsd1Q3c0hLeFhCZ2ptV1dLWFFtMnAwOExWSEFPdGNPODJVTzlXbU56dkFoOG1CRFIzbkFoZTBYejEtQ1ZNNXNPcm1fY0VYWHgtelAwYURac0YzUTRkVlhBX2hOb0VsWlRkVFhoN0FNeXVUbVFRLVpmRmRTR3NQWURMYUFuS2NEeVFMSnhEMzdlNXpnems4VWlfX2cwa2p2Rk96UkFXZ2tJWHdrMTc0VjB1dWQ0WGRzbw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">dépression</span>
+
+<span class="news-basis">Link: “dépression” → original (approved) indication</span>
+
+Source: [TF1 Info](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNb0ZjcW5YZW5ZYWhFSmljM1RNVGRSZTJVWl9pVDBjN3VDX3ZQOElpMndZQ0hhSXN0VkJIYV94QjJ1WjNxUjR3M05zamFsd1Q3c0hLeFhCZ2ptV1dLWFFtMnAwOExWSEFPdGNPODJVTzlXbU56dkFoOG1CRFIzbkFoZTBYejEtQ1ZNNXNPcm1fY0VYWHgtelAwYURac0YzUTRkVlhBX2hOb0VsWlRkVFhoN0FNeXVUbVFRLVpmRmRTR3NQWURMYUFuS2NEeVFMSnhEMzdlNXpnems4VWlfX2cwa2p2Rk96UkFXZ2tJWHdrMTc0VjB1dWQ0WGRzbw?oc=5)
 
 ---
 
@@ -364,6 +394,16 @@ Source: [سانا](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BNWNBS1FO
 
 ---
 
+### [Therapieentscheidungen bei Typ-2-Diabetes und Adipositas - Medical Tribune](https://news.google.com/rss/articles/CBMipwFBVV95cUxNcTlqMVhhalpRanNGWGYzQTdCWTZPeTN4bVBNWDhOT2MzelBVWDZ5aExxRFlxcmRNZGs4bzZfWFAxOHRKNFdyZ0VHbC1qQXVjOF9UTUtYMzFudXppRm5wLVIxczQtemE2Z1llZ01NUWlfMnZtYW12c0dqTlk2eC1pX3ZPdFdLSkh2MEtBVEZmSEVJZnVyaTg1aWdlQWo2M3ljUVl6LUw5cw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Medical Tribune](https://news.google.com/rss/articles/CBMipwFBVV95cUxNcTlqMVhhalpRanNGWGYzQTdCWTZPeTN4bVBNWDhOT2MzelBVWDZ5aExxRFlxcmRNZGs4bzZfWFAxOHRKNFdyZ0VHbC1qQXVjOF9UTUtYMzFudXppRm5wLVIxczQtemE2Z1llZ01NUWlfMnZtYW12c0dqTlk2eC1pX3ZPdFdLSkh2MEtBVEZmSEVJZnVyaTg1aWdlQWo2M3ljUVl6LUw5cw?oc=5)
+
+---
+
 ### [Proteggere i più piccoli dai virus: la ricerca parte dal latte materno e chiude aiuto per gli studi - La Stampa](https://news.google.com/rss/articles/CBMi6wFBVV95cUxObTJLU1dOSE5BTFZkU1RmdzVUUTBtdi15OU9qS2ZJd1VMU2pCUUZlVzQ5UzV2Yi0wQnB4bXU0SzhDU1JqZTdOdnZ6WG1lWVZ1VzRCQ3JKQzZscF9INGZQZW1KSm5oS1VkZjBsWmwyaDN1MzBDcnljaDVyOEtoVVU5NWZrMGk2eEVRdG9jM3RpR2lZQ2hfbDQ5WWR2cjBna3QxbjJHTVgxdmh4cFc3aTVPa3FhRUgybkVzUW04YlVCSDRDZGRjM1ptdGxfR2RZd1oxdEs5M2lMbDJHZ1RiaEFJVHFtSGJUTVJyWHRV?oc=5)
 
 2026-12-07 <span class="news-indication-tag">diabete</span>
@@ -501,46 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxPR
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ3ZMTUZrektjSnlxZlRuUTllTUhFcDJVOTY2TUgxUlNjaGJGazNKOWNOTjNmNGVESUxib1RNMUt2U0V0cTN1YkJXSnQ5X2thc0dyNVFpRk9yTTVaUDJheVpoandReks3ZXlzRGdHVkRCOGNMajBWRDY3SlVobUNQLTVKQTF1Z2YxOXlVNFM4Rm5veWR0dlk2OU9ELWRCNEs3SndRS3hDYW1QdFJIeEYw?oc=5)
-
----
-
-### [Review links faricimab to greater anatomical improvements in diabetic macular edema](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ3U3VVNLaHpnSzk2ZksyMDVsMUNVU0FwNThJUUFiUm9YM3p3RGdPTDQtNXBrRzhiZDlzNUFjRzhZdFlIS3QwVm0wUlptdGhnVTY5NlRXdmx3U2twVVN6LThFMjBPNUZWSzIwR2ZFcnlTcThRb0hYbVE0SkNJbTlTb2tQZXNYU2VOVzFWZzZPS19feXhwaWs5TGZLMElzeWYxMFB0OGNGZDRfOXE5?oc=5)
-
-2026-12-05 <span class="news-drug-tag">Faricimab</span> <span class="news-indication-tag">diabetic</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ3U3VVNLaHpnSzk2ZksyMDVsMUNVU0FwNThJUUFiUm9YM3p3RGdPTDQtNXBrRzhiZDlzNUFjRzhZdFlIS3QwVm0wUlptdGhnVTY5NlRXdmx3U2twVVN6LThFMjBPNUZWSzIwR2ZFcnlTcThRb0hYbVE0SkNJbTlTb2tQZXNYU2VOVzFWZzZPS19feXhwaWs5TGZLMElzeWYxMFB0OGNGZDRfOXE5?oc=5)
-
----
-
-### [Diabetic kidney disease: Guidelines offer more ways to prevent progression - Canadian Healthcare Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZmhDRGNyUlhqdGVjWjU2cW9hRlJtSXNoanZERm1acGdpdjE4TkNkMUdRV3E2NDUwdHpWbVMzQ1BTVEdYLVdKS2lITVBUbXdoaXhTeXpTeEpla05lMEI1c3d3VzVHQ1BtSWFMeVRHMlVJOXZEZnR4TTY5MDF6YTZCM1p5UjZGV3l4Mk1qTVM5SnRMYlhyTkJ3bDgwbkNjWWFYc05KUzZfWGVpSk0?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic kidney disease</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [Canadian Healthcare Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZmhDRGNyUlhqdGVjWjU2cW9hRlJtSXNoanZERm1acGdpdjE4TkNkMUdRV3E2NDUwdHpWbVMzQ1BTVEdYLVdKS2lITVBUbXdoaXhTeXpTeEpla05lMEI1c3d3VzVHQ1BtSWFMeVRHMlVJOXZEZnR4TTY5MDF6YTZCM1p5UjZGV3l4Mk1qTVM5SnRMYlhyTkJ3bDgwbkNjWWFYc05KUzZfWGVpSk0?oc=5)
-
----
-
-### [Frequency and Correlation Between Impaired Vibration Perception and Reduced Estimated Glomerular Filtration Rate in Long-Standing Type 2 Diabetes Mellitus: A Cross-Sectional Study](https://news.google.com/rss/articles/CBMivgJBVV95cUxNSHN5OGY5ZFFFdTJqV2dPV1RfZFJJbzVaZWE5UWZaS0NiYUJNaXFybVpvdFBocGUyYUV1SjJCVXBmckNRU2l6VFRaNEV3N1hkOEJOenNxS2NQdUsxWHdYbDZjNkhqRHJod04xNHV4Zjh4Ym5JcHotb0JtVUJCVldZbGVhVGdTWnRnbE15YWlETEltZFpKSGNTa0xhOHpCb1B4NktIRV9FZHpqMUJDSHoxVTJuOW8zTndtLW43SS16Zy1sdU5jRktlYXdydm5SMjRXSlJEMXBRbVVGaHhzaDd6NkJORTlCWHRWYkliR1B2WFI2NTF0eWdjMllnRnRuUzlpcFhsbE11NzVNTGtpNERQOElESExKOWVrMUpjbThib0g4c2Npc0c0SVVwZDJLVkxXcnpXUUp2cjU2d3dpa2c?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes mellitus</span>
-
-<span class="news-basis">Link: “diabetes mellitus” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMivgJBVV95cUxNSHN5OGY5ZFFFdTJqV2dPV1RfZFJJbzVaZWE5UWZaS0NiYUJNaXFybVpvdFBocGUyYUV1SjJCVXBmckNRU2l6VFRaNEV3N1hkOEJOenNxS2NQdUsxWHdYbDZjNkhqRHJod04xNHV4Zjh4Ym5JcHotb0JtVUJCVldZbGVhVGdTWnRnbE15YWlETEltZFpKSGNTa0xhOHpCb1B4NktIRV9FZHpqMUJDSHoxVTJuOW8zTndtLW43SS16Zy1sdU5jRktlYXdydm5SMjRXSlJEMXBRbVVGaHhzaDd6NkJORTlCWHRWYkliR1B2WFI2NTF0eWdjMllnRnRuUzlpcFhsbE11NzVNTGtpNERQOElESExKOWVrMUpjbThib0g4c2Npc0c0SVVwZDJLVkxXcnpXUUp2cjU2d3dpa2c?oc=5)
-
----
-
-### [Identifican 56 genes asociados con la depresión adolescente y revelan su vínculo con la pubertad - Gizmodo en Español](https://news.google.com/rss/articles/CBMiygFBVV95cUxOem1jdjJOYzdvS2luT0J2aE5SUmh6ZUM0WjZHTVVVMXBINzFDTml1N2JuRDdqbVJCRnVhY1I1enNfWHlhM29XbDF3ZUxCVGFOZFdaVUQ2ckd4SjByanQ2cTVCWHFFRHZjaVcxZlRnTXkxVHg0ZXh3RlNISzhSNjNaMEsxelhlTHpjVk1rZ1pXeTJ3cWR6WEVuazM3UG93cnZaSEZDRGphN3BaVlNlZ29IYmxOVDl5VFRHUklVYlFIdHo3LTk1UkNiTF93?oc=5)
-
-2026-12-05 <span class="news-indication-tag">depresión</span>
-
-<span class="news-basis">Link: “depresión” → original (approved) indication</span>
-
-Source: [Gizmodo en Español](https://news.google.com/rss/articles/CBMiygFBVV95cUxOem1jdjJOYzdvS2luT0J2aE5SUmh6ZUM0WjZHTVVVMXBINzFDTml1N2JuRDdqbVJCRnVhY1I1enNfWHlhM29XbDF3ZUxCVGFOZFdaVUQ2ckd4SjByanQ2cTVCWHFFRHZjaVcxZlRnTXkxVHg0ZXh3RlNISzhSNjNaMEsxelhlTHpjVk1rZ1pXeTJ3cWR6WEVuazM3UG93cnZaSEZDRGphN3BaVlNlZ29IYmxOVDl5VFRHUklVYlFIdHo3LTk1UkNiTF93?oc=5)
 
 ---
 

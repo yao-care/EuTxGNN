@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Oritavancin. 3 predicted indications."
 permalink: /news/oritavancin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-13
 ---
 
 # Oritavancin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Oritavancin?">
-<strong>Oritavancin</strong> currently has <strong>1 news articles</strong>, with 3 predicted indications.
+<strong>Oritavancin</strong> currently has <strong>2 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Oritavancin with the latest 
 <p><a href="{{ '/drugs/oritavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Walking Pneumonia: A Doctor Answers Your Top Questions - American Lung Association](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KZks5cENxVmpBTzR3WnBOcHdyOEtodDBsZ2llTTVFMG5VRlNyZVZ1OFNzYjFFMHYtd01kS0Y4QmxLbGMtRmg5NTNnbjhqR0c2OVBJNzRDZTR2QlE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">walking pneumonia</span>
+
+<span class="news-basis">Link: “walking pneumonia” → predicted indication “Mycoplasma pneumoniae pneumonia” (L5)</span>
+
+Source: [American Lung Association](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KZks5cENxVmpBTzR3WnBOcHdyOEtodDBsZ2llTTVFMG5VRlNyZVZ1OFNzYjFFMHYtd01kS0Y4QmxLbGMtRmg5NTNnbjhqR0c2OVBJNzRDZTR2QlE?oc=5)
+
+---
 
 ### [Fujian Study Finds Lower Severe Pediatric Mycoplasma Pneumonia Risk in 2023](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWpFSDdzeFlBRzZoa3JlVV9BaXRoaXRpSWM2bGxCSGVMM21aa2Q5Z3NiTzhpOEpvc05GVnNINzF2cEFCdU5FaGdRV0pxYm53UWJSYy1keHlkSEtXOVFMcVd4Q25wcVB6Z2hVUExvZ0R2a3UzY2ZYcWxKRS1GZklDdXAyNFA2aktqTTQ4dEpPM05YZldUc3ZLeVNoODVMNEROR2c?oc=5)
 

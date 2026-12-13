@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Esketamine. 2 predicted indications."
 permalink: /news/esketamine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Esketamine News
@@ -63,6 +63,16 @@ Source: [ScreenAnarchy](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHJ
 <span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
 
 Source: [RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFsclloSnpfQUhuY080S19MTjc0b2N1RExheURHVTJyNkRhT241QjRCTXNOcXlNRW1nTzR1QWdBSDRUdjdUaHZGZk04Z2U2VGgtYVdFVTZJZGZ2NzNjNWRic0dLMW9QdXpnLUxaZENYNUZpMnhQeEpmQW8wMVk?oc=5)
+
+---
+
+### ["On a ce poids émotionnel fort qui va nous éteindre" : une psychologue explique la différence entre une dépression et un burn-out - TF1 Info](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNb0ZjcW5YZW5ZYWhFSmljM1RNVGRSZTJVWl9pVDBjN3VDX3ZQOElpMndZQ0hhSXN0VkJIYV94QjJ1WjNxUjR3M05zamFsd1Q3c0hLeFhCZ2ptV1dLWFFtMnAwOExWSEFPdGNPODJVTzlXbU56dkFoOG1CRFIzbkFoZTBYejEtQ1ZNNXNPcm1fY0VYWHgtelAwYURac0YzUTRkVlhBX2hOb0VsWlRkVFhoN0FNeXVUbVFRLVpmRmRTR3NQWURMYUFuS2NEeVFMSnhEMzdlNXpnems4VWlfX2cwa2p2Rk96UkFXZ2tJWHdrMTc0VjB1dWQ0WGRzbw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">dépression</span>
+
+<span class="news-basis">Link: “dépression” → original (approved) indication</span>
+
+Source: [TF1 Info](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNb0ZjcW5YZW5ZYWhFSmljM1RNVGRSZTJVWl9pVDBjN3VDX3ZQOElpMndZQ0hhSXN0VkJIYV94QjJ1WjNxUjR3M05zamFsd1Q3c0hLeFhCZ2ptV1dLWFFtMnAwOExWSEFPdGNPODJVTzlXbU56dkFoOG1CRFIzbkFoZTBYejEtQ1ZNNXNPcm1fY0VYWHgtelAwYURac0YzUTRkVlhBX2hOb0VsWlRkVFhoN0FNeXVUbVFRLVpmRmRTR3NQWURMYUFuS2NEeVFMSnhEMzdlNXpnems4VWlfX2cwa2p2Rk96UkFXZ2tJWHdrMTc0VjB1dWQ0WGRzbw?oc=5)
 
 ---
 
@@ -423,16 +433,6 @@ Source: [IM Médico](https://news.google.com/rss/articles/CBMivAFBVV95cUxNV2VHZm
 <span class="news-basis">Link: “dépression” → original (approved) indication</span>
 
 Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNV1lMR3hZVDlDeXdyMm1MYXVWTDZEUzNHS0MxTzg5dmpWRHA4ZXZwdlg3X2JLb0pTX0szWE9wd0dUSVBfNFVWSHZPY2YxR19YX2pTTU5TVlBmLVpPeDZoOHd6RW1CYnJ3OVFIbTc0SDlzNzljUDJIcXZ6UHdjX3VyWDFmVGJyVVhsN1ZFbjZOR21hRGdQZ3pyelA5SjkxakJkOHJzcXphU0JNTGozaWNJbEhON3RDZU9odzhZR0tXaWJNV1R0bEpDVC1NU1dXOVkzZXoySFdLN0o4aXJ6MHNsTFZGUGZsYThDLWJNQk4xTHNFdw?oc=5)
-
----
-
-### [Smartphone-Serious-Game kann Depression und Angst bei Antidepressiva-Patienten lindern - it boltwise](https://news.google.com/rss/articles/CBMiugFBVV95cUxOamhQLXRvcVRLWHQ4VFNIMWUyejM3TF9RaWMzbGRSTHo4SVNLY0h2aVlLbmozRUVlQmloZTNRYW1Yc0NsaFlCR2FCX3dhaTYzdVdrSXJCVzRYZElkSzJ1RGpfMWdidVc4LUwzeks1VTlzTGNtSEVQN3F4T2JwRjI1cUl6Vzk4aFFPNU1CUUNtN0dBNm0wWU1YeVNSWm5Dd0o2MjFnb0tvNFRTdmJRZVJMaWduaFpTLTJGVGc?oc=5)
-
-2026-11-12 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [it boltwise](https://news.google.com/rss/articles/CBMiugFBVV95cUxOamhQLXRvcVRLWHQ4VFNIMWUyejM3TF9RaWMzbGRSTHo4SVNLY0h2aVlLbmozRUVlQmloZTNRYW1Yc0NsaFlCR2FCX3dhaTYzdVdrSXJCVzRYZElkSzJ1RGpfMWdidVc4LUwzeks1VTlzTGNtSEVQN3F4T2JwRjI1cUl6Vzk4aFFPNU1CUUNtN0dBNm0wWU1YeVNSWm5Dd0o2MjFnb0tvNFRTdmJRZVJMaWduaFpTLTJGVGc?oc=5)
 
 ---
 

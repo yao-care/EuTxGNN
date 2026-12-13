@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about meningitis (infectious meningitis). 27 articles, 1 related drugs."
 permalink: /news/infectious-meningitis/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # meningitis (infectious meningitis) News
@@ -40,19 +40,19 @@ Source: [South Wales Argus](https://news.google.com/rss/articles/CBMipgFBVV95cUx
 
 ---
 
-### ['Effects of meningitis cost me dream navy career'](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QY2VneUVqdldoTXRPaUUxNjlDV3k5dUxaV2M0bXJVUFBHb0RQY1lGNV9kdzIyaHM2RTVwdjRVTVMyM3QtUUJzQmJaaWdzODV0MTRDa1JaMTNZLVU?oc=5)
-
-2026-12-10
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QY2VneUVqdldoTXRPaUUxNjlDV3k5dUxaV2M0bXJVUFBHb0RQY1lGNV9kdzIyaHM2RTVwdjRVTVMyM3QtUUJzQmJaaWdzODV0MTRDa1JaMTNZLVU?oc=5)
-
----
-
 ### ['Effects of meningitis cost me dream navy career'](https://news.google.com/rss/articles/CBMiXkFVX3lxTE40MzdWcEJaRU82ZlV4WTZuUTZNMXk4VXNrRzhlVFZmNkpyOURycUszQk83U1RBUEpIUmY0ckFCLTZNa0NXYU1zWFU4Y0s2RkdFbEx5aW5iYWlMMklaZ3c?oc=5)
 
 2026-12-10
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE40MzdWcEJaRU82ZlV4WTZuUTZNMXk4VXNrRzhlVFZmNkpyOURycUszQk83U1RBUEpIUmY0ckFCLTZNa0NXYU1zWFU4Y0s2RkdFbEx5aW5iYWlMMklaZ3c?oc=5)
+
+---
+
+### ['Effects of meningitis cost me dream navy career'](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QY2VneUVqdldoTXRPaUUxNjlDV3k5dUxaV2M0bXJVUFBHb0RQY1lGNV9kdzIyaHM2RTVwdjRVTVMyM3QtUUJzQmJaaWdzODV0MTRDa1JaMTNZLVU?oc=5)
+
+2026-12-10
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QY2VneUVqdldoTXRPaUUxNjlDV3k5dUxaV2M0bXJVUFBHb0RQY1lGNV9kdzIyaHM2RTVwdjRVTVMyM3QtUUJzQmJaaWdzODV0MTRDa1JaMTNZLVU?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Vandetanib. 10 predicted indications."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Vandetanib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Vandetanib?">
-<strong>Vandetanib</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Vandetanib</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Vandetanib with the latest h
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
 
 ### [When Tumours Play Hide-and-Seek: Morphological Mimicry in Synchronous Renal Pelvic Urothelial Carcinoma and Clear Cell Renal Cell Carcinoma](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPYURJS3hQODlmVVNRM3ZLVnhwNnRjQ1ZjQmkwSVNnNkEtYkFRbDl2dVZ0THdocENETzQ1RmZSVHFIenFxWUpWUXZmMEE3TVZ0aW9tTTV2THNKeF9FSmJmNTExVTBGNlF2ZHhoMk1hYUxoZ1R3M3VQMnBCOUk0MHdoMldqaWVvQ2d1Z2NpZVQzdlpNVUViRFZTSElXX01VZzh5cUM4QzM4SU1kblYyS2E4b0FtYnI4Ukp0T21fSElLYlhLdUtuR0tmVnU2VnVGczdqS0NOcFhQTW93YkJoYmFiWm01VHdwX0FodFRTUVdrY042Qzk0aWRIMENNQmNfTFEtNm15Mm5vZFM?oc=5)
 
@@ -61,6 +61,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPYURJS3hQOD
 <span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTktDTXRKYlpUblFYUmxkWkRDYjctMHBrSkJKYVBoUWZPYmpRY0ZGTEJqYnJkRGVaMEpRdVYtdDlVMjhlVjdjM3FNNTNPOW8zLTNlamJycGRucGNfTENlVVFmYWV6cG9NTkVHd0dCQ0RYLUpiNDN3dGhYUU9zVFkzQklmcEg5d3RPeUxYVUx6RHFXNzkydXJ1UVc1a0Rpb2dsVUR5RmZFamNzSTZ2b0hzTQ?oc=5)
+
+---
+
+### [When Tumours Play Hide-and-Seek: Morphological Mimicry in Synchronous Renal Pelvic Urothelial Carcinoma and Clear Cell Renal Cell Carcinoma](https://news.google.com/rss/articles/CBMiogJBVV95cUxNM2ZGSlZEbi16TjVQXzNQVGY4VU93aUxzakktYVFtNUI4Y3ZsOGh0SEVYR29zZE1SRi1NNHE0RmNBYkZqbVJwTzNPc2R3SnYxd2NGOEMwY0taMF9IMkhad0JFcktVRm45NGQ1NHlFTDdqS285QlhSQUI0ak5MUnhfc05YVm5DbEUteFZMN2d3R1BpaDNaZW82MzZNeFBVT3JTcWpYSHpNNnJiZERJQ1F3TnZCN3QxbjA4TG13ekVLNnd6c294QWdPUHpULTlUTGlrRlJnYWdxZXJ0ejZubGZzME01WjM4NU13LW1HZ2F0X0p4aHVMbm1tUy14SjRoQ1JOTk1FcjFPdFladlZsTVVzbi1TZUhTOVlYN29sMnk2Zjh6UQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">clear cell renal cell carcinoma</span> <span class="news-indication-tag">urothelial carcinoma</span>
+
+<span class="news-basis">Link: “clear cell renal cell carcinoma” → predicted indication “clear cell renal carcinoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiogJBVV95cUxNM2ZGSlZEbi16TjVQXzNQVGY4VU93aUxzakktYVFtNUI4Y3ZsOGh0SEVYR29zZE1SRi1NNHE0RmNBYkZqbVJwTzNPc2R3SnYxd2NGOEMwY0taMF9IMkhad0JFcktVRm45NGQ1NHlFTDdqS285QlhSQUI0ak5MUnhfc05YVm5DbEUteFZMN2d3R1BpaDNaZW82MzZNeFBVT3JTcWpYSHpNNnJiZERJQ1F3TnZCN3QxbjA4TG13ekVLNnd6c294QWdPUHpULTlUTGlrRlJnYWdxZXJ0ejZubGZzME01WjM4NU13LW1HZ2F0X0p4aHVMbm1tUy14SjRoQ1JOTk1FcjFPdFladlZsTVVzbi1TZUhTOVlYN29sMnk2Zjh6UQ?oc=5)
 
 ---
 

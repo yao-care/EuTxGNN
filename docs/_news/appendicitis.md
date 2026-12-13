@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "appendicitis News"
+title: "ruptured appendix (appendicitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about appendicitis. 9 articles, 1 related drugs."
+description: "Health news about ruptured appendix (appendicitis). 10 articles, 1 related drugs."
 permalink: /news/appendicitis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
-# appendicitis News
+# ruptured appendix (appendicitis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about appendicitis?">
-<strong>appendicitis</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about ruptured appendix (appendicitis)?">
+<strong>ruptured appendix (appendicitis)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “appendicitis” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “ruptured appendix” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “appendicitis” and li
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [8-Year-Old Girl’s Ruptured Appendix Reveals Extremely Rare Pancreatic Tumor (Exclusive)](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeFR6R3B6UjJNM2ktY20xMjNkOENFakx0R0thOFJ1em1Icm5sdjdrTTVzMUI0MmlOUlhvMEF3Y2RxdUt3N21jTERwYjdZRG1LSUNrVEJrT1A3MG5UMDdxbjhOaXhCbWc2TU9Hdk9jUEpzVXN6dXFlMUFlQmp4NEZxa0lIWHgzZzloNmpxOWhRNGlDaVNiTmtpSng1cEdYRTdnTzNOLVNVWGZDTVBTRkV0eFdocw?oc=5)
+
+2026-12-12
+
+Source: [People.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeFR6R3B6UjJNM2ktY20xMjNkOENFakx0R0thOFJ1em1Icm5sdjdrTTVzMUI0MmlOUlhvMEF3Y2RxdUt3N21jTERwYjdZRG1LSUNrVEJrT1A3MG5UMDdxbjhOaXhCbWc2TU9Hdk9jUEpzVXN6dXFlMUFlQmp4NEZxa0lIWHgzZzloNmpxOWhRNGlDaVNiTmtpSng1cEdYRTdnTzNOLVNVWGZDTVBTRkV0eFdocw?oc=5)
+
+---
 
 ### [Interpretable machine learning for preoperative risk stratification of complicated appendicitis in children: a retrospective multicenter development and validation study](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMXNUb3RKeWx0eF96MUZpdDI0QkhfWHhra2Jra2tLQm1XSzdVb2N3bVZDVnE5bmJnNFpjT2tMSzd5XzA4Q05zYmkyZEY5Ql9iYl9MeUdKaVI1ZVJVQUtwODVSa2swcHVTSXJyc244T2dUYkJuZlAwMUhpTGJKZ21zMURtMEktVnJMV2lISUFQdWx1aXBabm1ZWDEtZE1HVmE2cjZBTUhWQ1pyQQ?oc=5)
 

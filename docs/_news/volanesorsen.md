@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Volanesorsen. 10 predicted indications."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Volanesorsen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Volanesorsen?">
-<strong>Volanesorsen</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Volanesorsen</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Volanesorsen with the latest
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
 
 ### [Forecast and Industry Outlook for the Growth of the Sickle Cell Disease Treatment Market Through 2030](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdEc1MVhWWklINFZkQ0F5REphZThKN21Hcl8wNW5QS2Nkd0FqZlU3NTRRcHlhTnlQbUtyeUh6bUJZYVJuY0NGbWtlS1IxNVZjQ0MxNkotUndIdkVXVFpxc0poUWlJUEtMelZTeHV0ektSZE4xdlFfYjlLUjd1MFg1U2pyM1llQmlpOWtscDBGcFFhdkhaU1owVFMwZHpGTUN0?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Volanesorsen with the latest
 <span class="news-basis">Link: “sickle cell disease” → predicted indication “sickle cell disease and related diseases” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdEc1MVhWWklINFZkQ0F5REphZThKN21Hcl8wNW5QS2Nkd0FqZlU3NTRRcHlhTnlQbUtyeUh6bUJZYVJuY0NGbWtlS1IxNVZjQ0MxNkotUndIdkVXVFpxc0poUWlJUEtMelZTeHV0ektSZE4xdlFfYjlLUjd1MFg1U2pyM1llQmlpOWtscDBGcFFhdkhaU1owVFMwZHpGTUN0?oc=5)
+
+---
+
+### [When more medical information creates worry instead of answers - Sickle Cell Disease News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQc2JUNkRlbUhrWnV2dWNEZUttR0pQbWI2UmhvaGpPbDIwcVlYUzdZTlFQOGlseVRfaFBwbEpJTHNSR0FoNGN0V2x3Z25lOHVZVXpnWnZlMDFWdDVZTXcyeDRxaDYtQ2VQRHBYWWpOMC1XdldEQW1GS0ZnbG9LZXVEa2dnODVyOXNCY2g5TGZ0MmZ6X2FJekNQcUxnQUJ2SkF5TDJJ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">sickle cell disease</span>
+
+<span class="news-basis">Link: “sickle cell disease” → predicted indication “sickle cell disease and related diseases” (L5)</span>
+
+Source: [Sickle Cell Disease News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQc2JUNkRlbUhrWnV2dWNEZUttR0pQbWI2UmhvaGpPbDIwcVlYUzdZTlFQOGlseVRfaFBwbEpJTHNSR0FoNGN0V2x3Z25lOHVZVXpnWnZlMDFWdDVZTXcyeDRxaDYtQ2VQRHBYWWpOMC1XdldEQW1GS0ZnbG9LZXVEa2dnODVyOXNCY2g5TGZ0MmZ6X2FJekNQcUxnQUJ2SkF5TDJJ?oc=5)
 
 ---
 
