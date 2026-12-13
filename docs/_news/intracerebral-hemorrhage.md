@@ -3,9 +3,9 @@ layout: default
 title: "brain bleed (intracerebral hemorrhage) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about brain bleed (intracerebral hemorrhage). 18 articles, 2 related drugs."
+description: "Health news about brain bleed (intracerebral hemorrhage). 23 articles, 2 related drugs."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # brain bleed (intracerebral hemorrhage) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about brain bleed (intracerebral hemorrhage)?">
-<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>18 news articles</strong> and 2 related drugs.
+<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>23 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,47 @@ This page brings together the latest health news about “brain bleed” and lis
 </ul>
 </div>
 
-## Related News (18)
+## Related News (23)
+
+### [Springfield man accused of stomping on victim, causing brain bleed, broken nose](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbWhFaTA5Y0h6UVpVTUhVUl9Ib3pTUVhTV0t5ajI3eExMUzZuS3JYY1NkTVo4YkliSWhZVkFyY0VGMVBEQzJLWWpjb2g3VEdHbjl6TVVpaDhEUDNxaTJZdnBuc1c3d3k5Y2lTak9ZYUNqOVNBQmxvc1FOeVd5VExCV1JLclJuQklMVmg1UGJRWGpBR2tneHJWUTd4Q3Zlb0g5RUtKT3pB?oc=5)
+
+2026-12-13
+
+Source: [KY3](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbWhFaTA5Y0h6UVpVTUhVUl9Ib3pTUVhTV0t5ajI3eExMUzZuS3JYY1NkTVo4YkliSWhZVkFyY0VGMVBEQzJLWWpjb2g3VEdHbjl6TVVpaDhEUDNxaTJZdnBuc1c3d3k5Y2lTak9ZYUNqOVNBQmxvc1FOeVd5VExCV1JLclJuQklMVmg1UGJRWGpBR2tneHJWUTd4Q3Zlb0g5RUtKT3pB?oc=5)
+
+---
+
+### [Boxer undergoes surgery after collapsing and suffering brain bleed in defeat - The Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxPTV9LX2RiWk1WcTNaRGFHTExPLU04cVV6T1FCdU4zc19tanVNTjV4Ty1xLU9HZVZZLWhWUVVsSVBjMWhKd2RCeWFaMGtFcndXNG5yNWdWclJLV01ZSFVEcmlJbUd2NkZSTnNwTk4yOXEwMU1GdVpldEdVV3gyUHF5TDR3SUkxVk1OX3c?oc=5)
+
+2026-12-12
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxPTV9LX2RiWk1WcTNaRGFHTExPLU04cVV6T1FCdU4zc19tanVNTjV4Ty1xLU9HZVZZLWhWUVVsSVBjMWhKd2RCeWFaMGtFcndXNG5yNWdWclJLV01ZSFVEcmlJbUd2NkZSTnNwTk4yOXEwMU1GdVpldEdVV3gyUHF5TDR3SUkxVk1OX3c?oc=5)
+
+---
+
+### [Kansas City performer suffers brain bleed after local Christmas performance](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMm8weWxyYndNci1VUnZDa0k0Rzc4dnptNUNiRHo2RjBqODdfWG1wYm1paDNrV3NNdFZuRVZiYWlqNzhVREszb3F3V0hEVjZ6VFZ6M1hyX2JQR3otVVVLSURUcEZPVl81NHBlbnVXMHpRb0tlRktwTDZPMnprU0FxcXlnZnNrUWplSU9kRWFFQ2NLLTRLanR5eThZZUl2WmY5N2FxSEU2eGQyR3JvMGfSAcIBQVVfeXFMUEZ3bWZPNllHSHZLcmVJX0lRUDkyWmZSNGpWc3ZBWjF3a2ZmLUFIeWVKcWdBODgyelBnN2RHMzFDbFpGZHNzY0NFWlc2WDBNanc2RFhlaGdkQVFrbUd1WUZiaEIxci1PY2w4Z0p5dWFhWDF3N1NmOUNJTEZnM253M2FXRGNEdk9jekUwZUE5czd5LVE4dEVQQlRfQUctOEVPMU1pWTB3S2FEWWp2RTVBdGFoMllPYVlSRXhOWHc3ang2M3c?oc=5)
+
+2026-12-12
+
+Source: [KCTV](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMm8weWxyYndNci1VUnZDa0k0Rzc4dnptNUNiRHo2RjBqODdfWG1wYm1paDNrV3NNdFZuRVZiYWlqNzhVREszb3F3V0hEVjZ6VFZ6M1hyX2JQR3otVVVLSURUcEZPVl81NHBlbnVXMHpRb0tlRktwTDZPMnprU0FxcXlnZnNrUWplSU9kRWFFQ2NLLTRLanR5eThZZUl2WmY5N2FxSEU2eGQyR3JvMGfSAcIBQVVfeXFMUEZ3bWZPNllHSHZLcmVJX0lRUDkyWmZSNGpWc3ZBWjF3a2ZmLUFIeWVKcWdBODgyelBnN2RHMzFDbFpGZHNzY0NFWlc2WDBNanc2RFhlaGdkQVFrbUd1WUZiaEIxci1PY2w4Z0p5dWFhWDF3N1NmOUNJTEZnM253M2FXRGNEdk9jekUwZUE5czd5LVE4dEVQQlRfQUctOEVPMU1pWTB3S2FEWWp2RTVBdGFoMllPYVlSRXhOWHc3ang2M3c?oc=5) · [KCTV](https://news.google.com/rss/articles/CBMitgFBVV95cUxQd3RwRnpSUTlyWXpwSFFXN0NHNXhkRGlNTWotX09pYnlOdjR0bVI5OWF6VFFReXBVMzM5SW1SOS1TLUZPWG9vaFBEdkM4X1lXZVY2SnhfUzh6ZWZUQkttaUVmbUxWYXpVTTZrVENTX2Q2UTB0b0R6NUI3eXdzaGkyajg4YkxwSl85UFVWcnIzb05TVkM5dG1CV0l1MTVnNC1uOVAyazA5S3NEUUdJcExIb0g0c3V5Zw?oc=5)
+
+---
+
+### [Devon building firm fined £32k after carpenter suffered brain bleed in roof fall - Devon Live](https://news.google.com/rss/articles/CBMihwFBVV95cUxPQnFpNC1MdGRXUXRhb1p5TDVsVWRZVDVIeVZ1RThvbUJWVVNkQ3lNckpOZjVJVUswcDlYWnQyS1ZqbnViVzFXXzZMVDlPZDZHV1lwVnBsblRESG5NTGNOZTd1U29adHVYeTh3YS1VRk1YemlOYlBKV1paY1g0Qk5oTG5ITVExVFHSAYwBQVVfeXFMTW5xUHlFZjFPTGRrbE9mc0JNTW9fWjlUc1hLOHdPNWZxVzBPbHBxVkFwU1NNNGlNUVFQU0ZZOU05dGNqVnUxeTBkTHFTaHV3SnE0dnZsLWtndm5sS0pEbVVVOE5mbUlPdFdBd2JGUlBvdTZpdnRhZVhnbVRNU3l6MmtyRkdKTTdnUDhscTI?oc=5)
+
+2026-12-11
+
+Source: [Devon Live](https://news.google.com/rss/articles/CBMihwFBVV95cUxPQnFpNC1MdGRXUXRhb1p5TDVsVWRZVDVIeVZ1RThvbUJWVVNkQ3lNckpOZjVJVUswcDlYWnQyS1ZqbnViVzFXXzZMVDlPZDZHV1lwVnBsblRESG5NTGNOZTd1U29adHVYeTh3YS1VRk1YemlOYlBKV1paY1g0Qk5oTG5ITVExVFHSAYwBQVVfeXFMTW5xUHlFZjFPTGRrbE9mc0JNTW9fWjlUc1hLOHdPNWZxVzBPbHBxVkFwU1NNNGlNUVFQU0ZZOU05dGNqVnUxeTBkTHFTaHV3SnE0dnZsLWtndm5sS0pEbVVVOE5mbUlPdFdBd2JGUlBvdTZpdnRhZVhnbVRNU3l6MmtyRkdKTTdnUDhscTI?oc=5)
+
+---
+
+### [England fan left in coma with brain bleed after Madrid hotel fall - Yorkshire Live](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNWhVNmVfcVJqUTZaemVzcW5VQ3NTcVc0a1o0YVN0RnhNbEp6OGxJTXByQXU5VkJuVTE3dVR5eUNscDh5dmpaMVVLTGhIdmZNVFdnU0hrbVFYODZEMld5RzhSd3hvTXdGeFpLVlV6Um1jQ01DV0ZLSkR1Y1RmZ2RXQV9aNURES3ZXdWJv0gGQAUFVX3lxTE9yQUVuYnFDRW1OWi1GTGY0Vm1QYXNoNU1rVUV3RGxLUTJlVThhTlV3djBUWHFDaE8wSGM1SHlVLXNGUVJPTUx4R0YzZlAtTGJvUWx5XzBNNFZIN0dlWG03RkhhOV9NeURMVllvenpMZURJcUc5QlpzWVRBNlNzTllRN0lSR0FRak5aeE1Jb3hQVA?oc=5)
+
+2026-12-11
+
+Source: [Yorkshire Live](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNWhVNmVfcVJqUTZaemVzcW5VQ3NTcVc0a1o0YVN0RnhNbEp6OGxJTXByQXU5VkJuVTE3dVR5eUNscDh5dmpaMVVLTGhIdmZNVFdnU0hrbVFYODZEMld5RzhSd3hvTXdGeFpLVlV6Um1jQ01DV0ZLSkR1Y1RmZ2RXQV9aNURES3ZXdWJv0gGQAUFVX3lxTE9yQUVuYnFDRW1OWi1GTGY0Vm1QYXNoNU1rVUV3RGxLUTJlVThhTlV3djBUWHFDaE8wSGM1SHlVLXNGUVJPTUx4R0YzZlAtTGJvUWx5XzBNNFZIN0dlWG03RkhhOV9NeURMVllvenpMZURJcUc5QlpzWVRBNlNzTllRN0lSR0FRak5aeE1Jb3hQVA?oc=5)
+
+---
 
 ### [England fan 63 in coma with brain bleed after fall abroad](https://news.google.com/rss/articles/CBMiggFBVV95cUxNOTM1N0xRS0k4eEc5eUl5NDM4OWlhc3htbG9XY1k1R1RKMUV4ZUNfTE1hZEtRamVoQllkcVJYc1U4cFZvdE9uOFVJdU1EZTk1VVptek9QLVUyOWNNeDN5ZGJpVmg1WVlXbzdPWFJRanFXNUJvZlpkZTNmMkhvbjY4UFl3?oc=5)
 

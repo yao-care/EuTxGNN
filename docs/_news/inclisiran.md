@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Inclisiran. 9 predicted indications."
 permalink: /news/inclisiran/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Inclisiran News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Inclisiran?">
-<strong>Inclisiran</strong> currently has <strong>10 news articles</strong>, with 9 predicted indications.
+<strong>Inclisiran</strong> currently has <strong>11 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Inclisiran with the latest h
 <p><a href="{{ '/drugs/inclisiran/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [FAERS Reports Show Early Inclisiran Adverse Event Reporting Pattern](https://news.google.com/rss/articles/CBMilwFBVV95cUxON3VtWTRmMnA0SW5fbU5wbmM5QUhyd1IxTUZTRE95U3pJN0lSNEFQek1QSzZFWG1fLUdFdDREamo5RUh1SlZQRGx3cXd0cEQ1YlQ5amsxd3A1a2NkQ2E1Z2gxa0ktNlBXZ2NDbHVEVEw0dVY0NV8tZGlXbmZUMGQzdnV2eTZDTmx6Vm5GU2xSRE12aUZRTnZJ?oc=5)
+
+2026-12-13 <span class="news-drug-tag">Inclisiran</span>
+
+<span class="news-basis">Link: “inclisiran” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxON3VtWTRmMnA0SW5fbU5wbmM5QUhyd1IxTUZTRE95U3pJN0lSNEFQek1QSzZFWG1fLUdFdDREamo5RUh1SlZQRGx3cXd0cEQ1YlQ5amsxd3A1a2NkQ2E1Z2gxa0ktNlBXZ2NDbHVEVEw0dVY0NV8tZGlXbmZUMGQzdnV2eTZDTmx6Vm5GU2xSRE12aUZRTnZJ?oc=5)
+
+---
 
 ### [Women Who Smoke and Have Migraines Face Highest Stroke Risk, Study Finds](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXh1S3U1NEdPQ3hZZTg3Q1hyNW43dURYSy1MSFZuWUROaWxUajRwa3hoakQ2RkxQWWs3SWlLajNwc2JlaHZOLUpBTkoxSkJYS2tRQjlvVUllYzlxRkxJdzFMZU5zS0ExQ3otSkJheUlJbVRPZzZkTDNMOXQwbjdIeXJjYWRDeHM?oc=5)
 

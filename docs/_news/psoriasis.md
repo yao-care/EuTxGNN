@@ -3,7 +3,7 @@ layout: default
 title: "Schuppenflechte (psoriasis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Schuppenflechte (psoriasis). 13 articles, 5 related drugs."
+description: "Health news about Schuppenflechte (psoriasis). 12 articles, 5 related drugs."
 permalink: /news/psoriasis/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Schuppenflechte (psoriasis)?">
-<strong>Schuppenflechte (psoriasis)</strong> currently has <strong>13 news articles</strong> and 5 related drugs.
+<strong>Schuppenflechte (psoriasis)</strong> currently has <strong>12 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page brings together the latest health news about “Schuppenflechte” and
 </ul>
 </div>
 
-## Related News (13)
+## Related News (12)
 
 ### [Die Haut vergisst nicht – warum Neurodermitis und Schuppenflechte immer wieder aufflammen](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlgydXJrYU9jOG56Q3pNNVc3YzVoNnpJM3ctQURmSkZxTzF0WERSa2JLOG0yTmhtQ0JmUVh4ZzZFeWZ6QjA2TF9oejZRUmwxaFJvbkUtdHZ6LWlCNHpPNl9OUnkwQlRiMEc3ZDQ4RW13V3laQTlYT3QzMTJlZWRMSzBOTExmaHhWTjFJbHBuVzh4TkNsQ045TmRGYlNieDUybnB0SldBeV9JLTVKWFBheUVzRU9idDkyMFNNSU9BWHpaYkhyUFltaV93N0ZTSHVieC1BeXQtMzVaVGc0YnViS3ozQ0tjc1hVZG1v?oc=5)
 
@@ -136,14 +136,6 @@ Source: [Psoriasis-Netz](https://news.google.com/rss/articles/CBMihgFBVV95cUxPQk
 2026-11-15
 
 Source: [Psoriasis-Netz](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQM2w4M2tZZ2RiTnlkaFRvVlRNcWx4Q3VxSjZoemJWQl9ndURGZ0oxejRVN2JsYmNLR0RpMTRBMGNTOWY5amxyNjJXUmhJM1djU3dDVC01UnZmc1RqSXhTU0NTYXVqRm54dWJMUTlqVVhQeGJvVjhPYTBjWGVTYTFHUkZyZl9Ed2QxcUpDTm9GTXFkTDdLVHFqUnotcHRpRE5KU1JlX1RTUE5iUlpSbmZjYkxaQjFZUHhFOERvcmN3cmxqZ01ybVJ4VHIxamxzNDhqTmFMU1ZFZnloaWkyUGd4bGZlUQ?oc=5)
-
----
-
-### [Nuevos hallazgos sobre la eficacia de los tratamientos biológicos en la psoriasis y pustulosis palmoplantar](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUG1kaEVDN1VWeGtIQndDZEhJWEExWXhxWFJoa0VvZ0VMZmtDVGw2b0liaHhGZUdXMWFaOU5xdkUxaHozdTBhZkVNZ3htVHNUd2lJY2JETzh5bGxhQ0JDMXV3NUJzMXBacnZjRWZZaVFqa2t1Y3dLTUg1T2psUEFUcnlZUDBNZVpmNXFfWFhHX24yY1o2SkxwZW1mSzdVczQwelFBNGhFUEx5Mk96?oc=5)
-
-2026-11-13
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUG1kaEVDN1VWeGtIQndDZEhJWEExWXhxWFJoa0VvZ0VMZmtDVGw2b0liaHhGZUdXMWFaOU5xdkUxaHozdTBhZkVNZ3htVHNUd2lJY2JETzh5bGxhQ0JDMXV3NUJzMXBacnZjRWZZaVFqa2t1Y3dLTUg1T2psUEFUcnlZUDBNZVpmNXFfWFhHX24yY1o2SkxwZW1mSzdVczQwelFBNGhFUEx5Mk96?oc=5)
 
 ---
 

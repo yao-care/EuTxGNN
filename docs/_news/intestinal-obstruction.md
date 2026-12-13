@@ -3,9 +3,9 @@ layout: default
 title: "bowel obstruction (intestinal obstruction) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about bowel obstruction (intestinal obstruction). 4 articles, 1 related drugs."
+description: "Health news about bowel obstruction (intestinal obstruction). 6 articles, 1 related drugs."
 permalink: /news/intestinal-obstruction/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # bowel obstruction (intestinal obstruction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about bowel obstruction (intestinal obstruction)?">
-<strong>bowel obstruction (intestinal obstruction)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>bowel obstruction (intestinal obstruction)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “bowel obstruction” a
 </ul>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Lisa Marie Presley Cause of Death: Small Bowel Obstruction at 54 - The Union Star](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTnpUeTVwWnY1bGtwNVZvNzg2NDJOem1ja2NSYkdINEhoNkppT25rMWltbTZzcmcySW8wdTlqRkg1ZXNQcGF4LVotMVB2N2g1ZmRweGZNbE5pNC1XUnFnVlp2TVdfa3pac3ZNck05SW04djdmejJKT3ZRd1lpV0t1NlRtR2pMTnpndG5zLUdiTTdiRDBmQjQ0cg?oc=5)
+
+2026-12-11
+
+Source: [The Union Star](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTnpUeTVwWnY1bGtwNVZvNzg2NDJOem1ja2NSYkdINEhoNkppT25rMWltbTZzcmcySW8wdTlqRkg1ZXNQcGF4LVotMVB2N2g1ZmRweGZNbE5pNC1XUnFnVlp2TVdfa3pac3ZNck05SW04djdmejJKT3ZRd1lpV0t1NlRtR2pMTnpndG5zLUdiTTdiRDBmQjQ0cg?oc=5)
+
+---
+
+### [Person with bowel obstruction and right abdominal pain, Mashpee MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNko2VXo4YXlmVHVwbGM1YWp2Z2FlX0JRbmhKQ0EyTnZuSURqd05Xc1Fwb2dBQkt2cHhLaHNob3VYdlBnTGNydUM3RGN5SVlXbTFZdlN2eUJSNHdhTWUyQ3lrY245VU1LR3BlTXJ5SDdLd1A2ZTFtUUJIbGNuQmtIcjJHODNZelRKa0VNclVIbnk3QTUzVHZXUzFERVlBeFplYU1pZldJRDY0dERzWGNzQ3FxNnptWEJubDJVdDhZQzRXOWthYXc?oc=5)
+
+2026-12-09
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNko2VXo4YXlmVHVwbGM1YWp2Z2FlX0JRbmhKQ0EyTnZuSURqd05Xc1Fwb2dBQkt2cHhLaHNob3VYdlBnTGNydUM3RGN5SVlXbTFZdlN2eUJSNHdhTWUyQ3lrY245VU1LR3BlTXJ5SDdLd1A2ZTFtUUJIbGNuQmtIcjJHODNZelRKa0VNclVIbnk3QTUzVHZXUzFERVlBeFplYU1pZldJRDY0dERzWGNzQ3FxNnptWEJubDJVdDhZQzRXOWthYXc?oc=5)
+
+---
 
 ### [Person with right side abdominal pain and bowel obstruction, Mashpee MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxOaTR2NmE5Um5jeTZna3BnT216M1VrNVJkb1R3NHhHSlRJT1hxWEQwWkFpOFZyOU9HcUdsT2hQMi0xV0dZNkUzR1gtdzZabDJ6WlZNRlhheHg4bk1JWmdvUy1NeFlsemh4NDFlbmltSTd3YkNoUTR0TWNUWkNveDlLV29xSGFJS0pITXUzSlFNSjJOUkxhaXpRZmlGRVE4ZklNOG0xZWdlUW9TRVJXV2FDdXhHcTEyc0UzVUxHSVd5N2xBWWhfUVBj?oc=5)
 

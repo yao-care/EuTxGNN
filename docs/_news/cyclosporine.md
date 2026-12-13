@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>35 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>37 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (37)
+
+### [Amid brain aneurysm scare, acting was Penélope Cruz's 'savior.' Always has been](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNamtpdjFHN0swR29vZEMxMVBQeWctVHdSc2diajJJenkxSGVpeXpFS3VRY1NYT2JOc2hrMy1CSlZkbXpWNUZ0R2l5ZHdFMm9ieG1UX2hzdGpOejIzLVlfVWNxN3ZfX3NxWVpZNGpMMU44TTVkaUFlUlhEb3JmWE51TzQ0RjlmcURuZm1oVzRRWTUyOWtaRjVvdUE4ME9iNmUwTmJxbVp5aDgtVlRDRmprRnBnbVJlRS1zeUQ3bnF6aFlKc1RkNXpIQkVuQWZUV2FPS1NwZU1KaWp0enJ3dGxXNW1n?oc=5)
+
+2026-12-12 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [yoursun.com](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNamtpdjFHN0swR29vZEMxMVBQeWctVHdSc2diajJJenkxSGVpeXpFS3VRY1NYT2JOc2hrMy1CSlZkbXpWNUZ0R2l5ZHdFMm9ieG1UX2hzdGpOejIzLVlfVWNxN3ZfX3NxWVpZNGpMMU44TTVkaUFlUlhEb3JmWE51TzQ0RjlmcURuZm1oVzRRWTUyOWtaRjVvdUE4ME9iNmUwTmJxbVp5aDgtVlRDRmprRnBnbVJlRS1zeUQ3bnF6aFlKc1RkNXpIQkVuQWZUV2FPS1NwZU1KaWp0enJ3dGxXNW1n?oc=5)
+
+---
 
 ### [DWP confirms 46 eye conditions that could qualify for up to £778 - Wales Online](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOU5xM1RhWktKYndYTmRMWng5RE9sTnpwLThhT2x3ZkpGOEp6akdROWFLRjVJUmVxaUF6Wk1jX3JTMUdlVjdhQmVuRHZEQnJrME0ycDkyQWZINm5udGMxTXJLZ19sQkktTDVQSlhmRFVzejBORVFWcEJ1X3JYZ3JjcWlSeUVPVWZmTXdoS2N30gGTAUFVX3lxTE9WUnYxVnUyYzU4TkliV0VkMmp4ZXlkR2g3VUNCdXhSYVdUSkNxUEhvajhtUzV2cFhheUtUN1lVbWVVUlUySC1QWlBCTGduMW9PcG5xT2tuZG15N0RXbGJkMWtTSlFoeUswTmt0NTMxbDBSTks0b0JCRFRUM2dqdmtfTFNJV0ZMN0ZVWVBtT21TOXZ6SQ?oc=5)
 
@@ -58,6 +68,16 @@ Source: [Wales Online](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOU5x
 <span class="news-basis">Link: “eye disease” → original (approved) indication</span>
 
 Source: [DVM360](https://news.google.com/rss/articles/CBMixgFBVV95cUxQam10MThYdmhhcmMyYXY2NC0teTRlRWppQ0lIQkoyV1J2SXJvdUc3eEItb3Z5bnFGbVFMb2R6bVI2U0pQNkxzSkZCb3haSjcycFVOVmpyT2JKYk0yeGNCV0lRR3ZlZHZFaDdDRXhtd1ZTXzFoSzllOHlzRkRoNEt2QkdHRHFFUEs5NU5GSnZaUHNZSmpIZkQxVnZYQngyNkJKZ20yc0xvUU52eHVRUm1qSmdFVHZtMGJ3SnJQTVZPYXBYU3Q3R1E?oc=5)
+
+---
+
+### [Local philanthropist advances brain aneurysm care at Kingston hospitals - Kingstonist News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWZJYkl2Nkt0a1hPcHdkbk1aLUEtdTU5bVNWUlYzTDhHRW5vQU4wdm52TTJvSmRSOTFBRHdacnkzT1ZnSldFbGp3NW9ja1dSYU80eFFBcTFna0piOU1pNWxMcHNkem8wRnl0ZDFNbXRLU1dkOWtiNFZHdHhzWUxUQVQ3S1EyZ0M4MFlmRm02SjZHZlBXdEstZFpoUW8tcU9NbVF2YzBKMzc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Kingstonist News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWZJYkl2Nkt0a1hPcHdkbk1aLUEtdTU5bVNWUlYzTDhHRW5vQU4wdm52TTJvSmRSOTFBRHdacnkzT1ZnSldFbGp3NW9ja1dSYU80eFFBcTFna0piOU1pNWxMcHNkem8wRnl0ZDFNbXRLU1dkOWtiNFZHdHhzWUxUQVQ3S1EyZ0M4MFlmRm02SjZHZlBXdEstZFpoUW8tcU9NbVF2YzBKMzc?oc=5)
 
 ---
 

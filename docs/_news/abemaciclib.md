@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Abemaciclib. 0 predicted indications."
 permalink: /news/abemaciclib/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # Abemaciclib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Abemaciclib?">
-<strong>Abemaciclib</strong> currently has <strong>1 news articles</strong>, with 0 predicted indications.
+<strong>Abemaciclib</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Abemaciclib with the latest 
 <p><a href="{{ '/drugs/abemaciclib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Abemaciclib Benefit Holds Across Molecular Subtypes in High-Risk HR+ Early Breast Cancer](https://news.google.com/rss/articles/CBMitwFBVV95cUxOanNLT0pCMXVWWm5ranFUOHFRN0tYV0xZcUlWNU1jci0yWGc4V0U4V1VxeWx0VE9aVVBzLW9hcGNxQjRwWlluWmlmLUlSV18yWWI5SXp0c3BKWlN6U25Mc203YVNFZjFNRXV6bF9pcGRiYlppZ0N2dmMwS0tsVzItc1FlOGFKeGhId3dLYmcxVVFyZlB5UWdiRUlIQk5HZlhPazV1N0laUDRiZno1LXdERGRSa0Nfanc?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Abemaciclib</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “abemaciclib” → the news mentions this drug</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMitwFBVV95cUxOanNLT0pCMXVWWm5ranFUOHFRN0tYV0xZcUlWNU1jci0yWGc4V0U4V1VxeWx0VE9aVVBzLW9hcGNxQjRwWlluWmlmLUlSV18yWWI5SXp0c3BKWlN6U25Mc203YVNFZjFNRXV6bF9pcGRiYlppZ0N2dmMwS0tsVzItc1FlOGFKeGhId3dLYmcxVVFyZlB5UWdiRUlIQk5HZlhPazV1N0laUDRiZno1LXdERGRSa0Nfanc?oc=5)
+
+---
 
 ### [Proponen el reposicionamiento de abemaciclib en cáncer de pulmón resistente - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRVpHMy0xdHlqYlVGRmRiSlZ2Y1JLY0ZMaDI2dnNSakQ1dzRTTDZHZnh5NjM2bl9sVnFTVi1qdUZobkxjdWJVdkVldTR1U1JLd0V1NC16bTF1emQzOEdSWDlWTU5uQV9yTm5iRzBNSGt2NWpqLTdGM01pbGNoUVZnMkNCcFNyQURQaHh5cnZvUzROZUktUEI4MFY2ZW1mZ1JyUjhtYUlKVWdMUVFJRElsaGtSUldVMWNweDFpQVc1bHjSAbsBQVVfeXFMT3JQU3g5WmJ1SGZqQWZ6djNLSnJkdTJTODZPNXJXT09FalItLWgyODU4Mk5xdm9lR1BKaHpDYkhoM1NzbVJoMC1iUXE0NEpXUTZQQnlWa3prUjVpcF92ZUVCR0hGLXBZQ1JtMUJGREFqNEFUN1Z2Yk8zblc2RGlvUlFlVDZiYi11VnZtWU1YX2ZRYS1NTXY3WlBKTTkzaHhJMDk4bm5PbTFMeDllRlBqcFRNNGJjdmVjQVdaYw?oc=5)
 

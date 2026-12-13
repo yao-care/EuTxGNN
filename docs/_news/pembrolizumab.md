@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pembrolizumab. 9 predicted indications."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Pembrolizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Pembrolizumab?">
-<strong>Pembrolizumab</strong> currently has <strong>17 news articles</strong>, with 9 predicted indications.
+<strong>Pembrolizumab</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Pembrolizumab with the lates
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [Why Adjuvant Pembrolizumab Fell Short in Triple-Negative Breast Cancer - Pharmacy Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnIyY2loY0d5YmZBQUQza1VZcGJpTWFMcGlEeUFaWExFeUNHNGNVaW02UWthZmd5aW5qUmRNVUtEbkx5QkRVMVZaaDlSOHlHRF9uTWZGRkduakFkQU1UVlpSbkYtZ0VBNEJHeU1KQlBmbUR4YVN1WHh3Z2xQUHQtaEc0VU1xMXR3MTE0SnpPRko3YVZnTWdBaFR2Rm1CMHJON2FvRlBQZkc?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “pembrolizumab” → the news mentions this drug</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnIyY2loY0d5YmZBQUQza1VZcGJpTWFMcGlEeUFaWExFeUNHNGNVaW02UWthZmd5aW5qUmRNVUtEbkx5QkRVMVZaaDlSOHlHRF9uTWZGRkduakFkQU1UVlpSbkYtZ0VBNEJHeU1KQlBmbUR4YVN1WHh3Z2xQUHQtaEc0VU1xMXR3MTE0SnpPRko3YVZnTWdBaFR2Rm1CMHJON2FvRlBQZkc?oc=5)
+
+---
 
 ### [Melanoma: regressione del tumore grazie ad una nuova combinazione di farmaci, nel 70% dei pazienti - Corriere della Sera](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOS3dwQUdjZkJfeTJ6SzMxX3BrNEhLRWlTRFVvbWtYaV8zUHUzaXoxMXNEajZjVXNWSnAxeWJZMXIwQUN4QVRvbTI4c0R4YlktUGljMmJLYXg3SjkyaHBuYlZkRTNKeUxCNmxJb3B3QUFsY2N5emQ2eFZ3YzdGTDJSdmh1dWxCZFBFcTU1cXFpZ0VLeFZLQmZCaEJJTUgzTWhtaHFuMllFUHYxMzE5amNIeHpKa1FXZENRNjY2NjB6YVVRbWNqSXpyNjRjTEc1NlJHV2Q0SjNYeE1rd2NPdGhrMU45Si1jd0hZakpEckpBcEZpQ2FjQTNDVnlBa0F0MXBKRzJIQU4zaWstVkw3LXo4NW9MMGI0S3poWlY0cWNwY0c3OXN4YlEzb9IBrgJBVV95cUxOUTc5TVVYUzZWdHpZWXFXQUFVRnVEZUo3d2NoOXZHSjFWU3BCNGlTeWFuTGhrd3dmYUZVb3lJeVhWdzJ4S0RTUFJGd1c0R2VQbjB2Q0hHd2FEMVBOYUJlRDJkYnVvN2N1OXJMV2FMSmNSWVk2Vk45WjhSVXRzYlBlVkpGUVlxN3MybElfNF9nVm1saDR3cDJXeDllcVIyeEs2SVR6c2FabE5kLXJwVF9PN0lKOV84WFc0UE1sc2d5eGpqRDJrcHRhVTh0bzEzeTdVVFprdjlZellOcFBEY1I2OFVNc0ptUWtVQUE2OC1QdDFjU2llbFhTTl9EYnZUcWhSelBMb19YbWREZHJOaUZQckw4ZE94WThzeHN3NFdwTGxoMWU3VmhTVUFNMzU5QQ?oc=5)
 

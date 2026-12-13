@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Ocrelizumab?">
-<strong>Ocrelizumab</strong> currently has <strong>38 news articles</strong>, with 5 predicted indications.
+<strong>Ocrelizumab</strong> currently has <strong>39 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (39)
 
 ### [Pendant près de 20 ans, elle a été soignée pour une sclérose en plaques… une maladie qu'elle n'a jamais eue - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOLTc1QXdxTXY4bVk0N093SW10Tks5WHh5N1NyZUNubDQ4bGZmMkktSThZUktsS0FnN0RzdmNZdUdOWnhHek5GdE1ET1hJY3VzVFFxSmtKTG9aSDNWNUtEUHg1a2lHcHlvVERtMS1ZVDdsNWpKZ3FvX3hWRllLTlJNcU1BUW10Q1pwaHpRdTdaakJfampsV0xlaU9GN3JERklFUXY1ZlNZeDVfRVJvS2dHa3BwVWhEVDFieGthalYwenNLM0RBYWpvYjlRb0cxbkh1c0NpRjJHQ1hGdUhIOG9tM2hBSFhCTjh3?oc=5)
 
@@ -76,6 +76,16 @@ Source: [Redacción Médica](https://news.google.com/rss/articles/CBMi4gFBVV95cU
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [Science | AAAS](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hdzc1a0pDOGg5SVNlOUl5djdCbmFEc3VmRGdqSVlwSkNEa29DTEp0dHlqVXFKdlJTelNFRFZqQldoT0ItNkRLUmdYX055Ym1wMk9CQXk1MVpzc19FQkpON0JqcnE?oc=5)
+
+---
+
+### [Multiple Sklerose: Sport senkt wahrscheinlich das Schubrisiko – News - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb2ZTZjNzR3RWaEF4d1l5RUNJcWY3NlVqVTlWZGlWdGFQYUhaYnlKSEVzN1hBS1BnNmlhZHNrWkdEbU1qSEpnTkVIWEFVZk0zYmJpVi1iRl9Tb0dkQWhvc1hycTMzNVR2QzVmOVRVVzB2N2dISDVxOHNsYzNXMl9VNGNpelM2QndZYlkxcXhwMFNoYkJYY1VEX2NfdHdBTlhlT0hVUEpzZHpIWnl4MVVoUVh6bU84V04wb1YxcFhBVDd2aDlfODVPZA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Multiple Sklerose</span>
+
+<span class="news-basis">Link: “Multiple Sklerose” → original (approved) indication</span>
+
+Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb2ZTZjNzR3RWaEF4d1l5RUNJcWY3NlVqVTlWZGlWdGFQYUhaYnlKSEVzN1hBS1BnNmlhZHNrWkdEbU1qSEpnTkVIWEFVZk0zYmJpVi1iRl9Tb0dkQWhvc1hycTMzNVR2QzVmOVRVVzB2N2dISDVxOHNsYzNXMl9VNGNpelM2QndZYlkxcXhwMFNoYkJYY1VEX2NfdHdBTlhlT0hVUEpzZHpIWnl4MVVoUVh6bU84V04wb1YxcFhBVDd2aDlfODVPZA?oc=5)
 
 ---
 

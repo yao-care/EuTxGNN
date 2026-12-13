@@ -3,9 +3,9 @@ layout: default
 title: "botulism (toxin-mediated infectious botulism) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about botulism (toxin-mediated infectious botulism). 23 articles, 1 related drugs."
+description: "Health news about botulism (toxin-mediated infectious botulism). 25 articles, 1 related drugs."
 permalink: /news/toxin-mediated-infectious-botulism/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # botulism (toxin-mediated infectious botulism) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about botulism (toxin-mediated infectious botulism)?">
-<strong>botulism (toxin-mediated infectious botulism)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
+<strong>botulism (toxin-mediated infectious botulism)</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “botulism” and lists 
 </ul>
 </div>
 
-## Related News (23)
+## Related News (25)
+
+### [Michigan Parents Say Their 10-Day-Old Son Missed Feedings, Then Turned Gray on the Highway. Doctors Found a Rare Type of Botulism, and He Had Never Had Honey - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAJBVV95cUxPSGNBZ3lfQVZHZjBsLUxnMGl3ekFpUm1CRXMtMlRQNWdjQ3BPaEZPQTNhT08yRVpuZWdNZTAzcldxQlJZNEZxZUQyQ0NYSEpGSDh5SlpFTmFSWExOYlZwNGFEUVptbnJIVHBNQlZRUzdNMzA4NnM0SGtCMDdlUklmU3luZ3NtVnh6R2lQc0hvbzgxNWkzM1ZzRnRUbjE0cE96VGVpeUVqdXpQNF9xaVp0YlFnbFBINmJFRmpZVjRhRnM4R2UtM2ZqcmNtbWkyQ0hRd1VpNERyeGRwRjVmd1F3RFZiby1qbGt0bFFjTWhzc1lrQlBBQ0hORzZ1TlJaTGZ6MVFGd0ZDd0d3bmtwZ2tXTXQ1WFBXbGpYQlVvMUYxdnBmQVg0bTdqS1VCWFlQTmFRRExCSGpibXQxN1pfUkwyYQ?oc=5)
+
+2026-12-11
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAJBVV95cUxPSGNBZ3lfQVZHZjBsLUxnMGl3ekFpUm1CRXMtMlRQNWdjQ3BPaEZPQTNhT08yRVpuZWdNZTAzcldxQlJZNEZxZUQyQ0NYSEpGSDh5SlpFTmFSWExOYlZwNGFEUVptbnJIVHBNQlZRUzdNMzA4NnM0SGtCMDdlUklmU3luZ3NtVnh6R2lQc0hvbzgxNWkzM1ZzRnRUbjE0cE96VGVpeUVqdXpQNF9xaVp0YlFnbFBINmJFRmpZVjRhRnM4R2UtM2ZqcmNtbWkyQ0hRd1VpNERyeGRwRjVmd1F3RFZiby1qbGt0bFFjTWhzc1lrQlBBQ0hORzZ1TlJaTGZ6MVFGd0ZDd0d3bmtwZ2tXTXQ1WFBXbGpYQlVvMUYxdnBmQVg0bTdqS1VCWFlQTmFRRExCSGpibXQxN1pfUkwyYQ?oc=5)
+
+---
+
+### [Botox Alert in Cyprus After Botulism Cases in Greece - POLITIS - To the point](https://news.google.com/rss/articles/CBMinwFBVV95cUxNTHgyb1hRTW1NbTlLZlJuOVNITmNWOERHUWhaMHhsZ09pc0ZmMHY0QWhsbkp3UWYzbnByb1ByaVYzdnlXcjk3LVZiTGtZZ2ZhUTQxeDZoWDhYSkxvRWpFV0wxNkxUUE9fZm9XeG1ydEZLUl83ZGJzMWZKQWZzNURNLTk0dlRhMjZzNlJfUkM2Y2ZTa0tIekpDZmFQTVNURGs?oc=5)
+
+2026-12-11
+
+Source: [POLITIS - To the point](https://news.google.com/rss/articles/CBMinwFBVV95cUxNTHgyb1hRTW1NbTlLZlJuOVNITmNWOERHUWhaMHhsZ09pc0ZmMHY0QWhsbkp3UWYzbnByb1ByaVYzdnlXcjk3LVZiTGtZZ2ZhUTQxeDZoWDhYSkxvRWpFV0wxNkxUUE9fZm9XeG1ydEZLUl83ZGJzMWZKQWZzNURNLTk0dlRhMjZzNlJfUkM2Y2ZTa0tIekpDZmFQTVNURGs?oc=5)
+
+---
 
 ### [New protein therapies aim to tackle botulism toxins inside nerve cells - Drug Target Review](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdExXNXZzbThBZ3hXZ1d4NTNFRGFaYmxUUHZVTkp2X0hkdl9hcnBVNjlwdXpKeVVmOXNPNkpITTFFYWh2UjhPNDZXNFdiTVRGdlVKbDZsTG1EWTlJLXA4aXR6SU1mcmdMVEljSXFfS0FzMGxoYmdWQ3F0eTI1YWJsMU9ObWZBR2xrUldqRkljb2hXaUdmV2Z1emcwTjhiT3BSM1VVVnZoVUo5aDBXUlE2NVZtMEpYc05fajgw?oc=5)
 

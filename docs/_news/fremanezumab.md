@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Fremanezumab. 1 predicted indications."
 permalink: /news/fremanezumab/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Fremanezumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Fremanezumab?">
-<strong>Fremanezumab</strong> currently has <strong>12 news articles</strong>, with 1 predicted indications.
+<strong>Fremanezumab</strong> currently has <strong>13 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Fremanezumab with the latest
 <p><a href="{{ '/drugs/fremanezumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Migraine and Smoking Each Raise Premature Stroke Risk, Danish Study Finds, With Highest Risk in Women With Both](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmNfWVd3bE01VE81eXM1WmR0YVU2bl9qT3BaQ2taZjlaNW1jbTlNYk52eU5PWENMX3JnaUZ1OWNVVFg2OUZCVDZRZ2E4WmhWSHotVHFDN2RZaDVFWC1PcnVPT1AxajVFQzAzUjBfZ1VsX3Bkcm1zYUdwRjRKZ3lCS3FHRm9pOGxQdXJn?oc=5)
+
+2026-12-11 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmNfWVd3bE01VE81eXM1WmR0YVU2bl9qT3BaQ2taZjlaNW1jbTlNYk52eU5PWENMX3JnaUZ1OWNVVFg2OUZCVDZRZ2E4WmhWSHotVHFDN2RZaDVFWC1PcnVPT1AxajVFQzAzUjBfZ1VsX3Bkcm1zYUdwRjRKZ3lCS3FHRm9pOGxQdXJn?oc=5)
+
+---
 
 ### [Una aplicación y dos sensores: cómo es la estrategia noruega que promete reducir la frecuencia de la migraña](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNVp1QVl5M3JiOVI3WDVmMXRhU1lsTE9sbmMxZXYta01kVldETDZPNjJMSWVLM3g1dDNjVkltS25KMC13dGNVX1VnTE95cWo1X19LSURRZGxIQTh6U2F4S2plLXpJeWZIbXNoUGlKZXFnZEJwOFhJMk1QbjNGYlBadlBkTzduRElTVUc3RHJWVGVYYUVUSVVNbHR1SzBJZ3N0b0U3S1hVeXZzUVdxTFZlS0QyRmd0cDZ0NmZiMk1LRXMzRzhvRFRKWldwNVlXUzZBTW80SW90N0RlZUNlM1RCajZCZ9IB_gFBVV95cUxOWDVrNXNHNmEtelVjY1ptbW1rX0hwUENNbGFVR0h3VDVmRDJfMG8wUU5lTGFZaWpuR2xSOHNPcUJ6SERFZFdtTzNsQWlXTWZCTGMteFdfT0JfTEcwRlNLeExJdGdDNnlyU3NxMFp5N1YwdTVlWnk3X2lhUHFfNnV6YnRhYk4xRmhJaGlDUUkwN1Nfa0tqTVFqLUxYMXZFSFN6UDh1Y0k2cXNDQnktRVZ1dG81U1JXQ1VaZEpZa0Q5WjVVb3Y4V19CQ194U1IwR3FIV0owVXF2STBGZ0MtZFRDR2c5ekRyblZPaTRueWdkRzhES0lYZFNBajJ5ZWE0QQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Fidaxomicin. 9 predicted indications."
 permalink: /news/fidaxomicin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Fidaxomicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Fidaxomicin?">
-<strong>Fidaxomicin</strong> currently has <strong>24 news articles</strong>, with 9 predicted indications.
+<strong>Fidaxomicin</strong> currently has <strong>26 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Fidaxomicin with the latest 
 <p><a href="{{ '/drugs/fidaxomicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (26)
+
+### [Michigan Parents Say Their 10-Day-Old Son Missed Feedings, Then Turned Gray on the Highway. Doctors Found a Rare Type of Botulism, and He Had Never Had Honey - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAJBVV95cUxPSGNBZ3lfQVZHZjBsLUxnMGl3ekFpUm1CRXMtMlRQNWdjQ3BPaEZPQTNhT08yRVpuZWdNZTAzcldxQlJZNEZxZUQyQ0NYSEpGSDh5SlpFTmFSWExOYlZwNGFEUVptbnJIVHBNQlZRUzdNMzA4NnM0SGtCMDdlUklmU3luZ3NtVnh6R2lQc0hvbzgxNWkzM1ZzRnRUbjE0cE96VGVpeUVqdXpQNF9xaVp0YlFnbFBINmJFRmpZVjRhRnM4R2UtM2ZqcmNtbWkyQ0hRd1VpNERyeGRwRjVmd1F3RFZiby1qbGt0bFFjTWhzc1lrQlBBQ0hORzZ1TlJaTGZ6MVFGd0ZDd0d3bmtwZ2tXTXQ1WFBXbGpYQlVvMUYxdnBmQVg0bTdqS1VCWFlQTmFRRExCSGpibXQxN1pfUkwyYQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAJBVV95cUxPSGNBZ3lfQVZHZjBsLUxnMGl3ekFpUm1CRXMtMlRQNWdjQ3BPaEZPQTNhT08yRVpuZWdNZTAzcldxQlJZNEZxZUQyQ0NYSEpGSDh5SlpFTmFSWExOYlZwNGFEUVptbnJIVHBNQlZRUzdNMzA4NnM0SGtCMDdlUklmU3luZ3NtVnh6R2lQc0hvbzgxNWkzM1ZzRnRUbjE0cE96VGVpeUVqdXpQNF9xaVp0YlFnbFBINmJFRmpZVjRhRnM4R2UtM2ZqcmNtbWkyQ0hRd1VpNERyeGRwRjVmd1F3RFZiby1qbGt0bFFjTWhzc1lrQlBBQ0hORzZ1TlJaTGZ6MVFGd0ZDd0d3bmtwZ2tXTXQ1WFBXbGpYQlVvMUYxdnBmQVg0bTdqS1VCWFlQTmFRRExCSGpibXQxN1pfUkwyYQ?oc=5)
+
+---
+
+### [Botox Alert in Cyprus After Botulism Cases in Greece - POLITIS - To the point](https://news.google.com/rss/articles/CBMinwFBVV95cUxNTHgyb1hRTW1NbTlLZlJuOVNITmNWOERHUWhaMHhsZ09pc0ZmMHY0QWhsbkp3UWYzbnByb1ByaVYzdnlXcjk3LVZiTGtZZ2ZhUTQxeDZoWDhYSkxvRWpFV0wxNkxUUE9fZm9XeG1ydEZLUl83ZGJzMWZKQWZzNURNLTk0dlRhMjZzNlJfUkM2Y2ZTa0tIekpDZmFQTVNURGs?oc=5)
+
+2026-12-11 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [POLITIS - To the point](https://news.google.com/rss/articles/CBMinwFBVV95cUxNTHgyb1hRTW1NbTlLZlJuOVNITmNWOERHUWhaMHhsZ09pc0ZmMHY0QWhsbkp3UWYzbnByb1ByaVYzdnlXcjk3LVZiTGtZZ2ZhUTQxeDZoWDhYSkxvRWpFV0wxNkxUUE9fZm9XeG1ydEZLUl83ZGJzMWZKQWZzNURNLTk0dlRhMjZzNlJfUkM2Y2ZTa0tIekpDZmFQTVNURGs?oc=5)
+
+---
 
 ### [New protein therapies aim to tackle botulism toxins inside nerve cells - Drug Target Review](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdExXNXZzbThBZ3hXZ1d4NTNFRGFaYmxUUHZVTkp2X0hkdl9hcnBVNjlwdXpKeVVmOXNPNkpITTFFYWh2UjhPNDZXNFdiTVRGdlVKbDZsTG1EWTlJLXA4aXR6SU1mcmdMVEljSXFfS0FzMGxoYmdWQ3F0eTI1YWJsMU9ObWZBR2xrUldqRkljb2hXaUdmV2Z1emcwTjhiT3BSM1VVVnZoVUo5aDBXUlE2NVZtMEpYc05fajgw?oc=5)
 

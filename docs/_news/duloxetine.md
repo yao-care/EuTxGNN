@@ -54,6 +54,16 @@ Source: [Onda Vasca](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVVp4c0
 
 ---
 
+### [Diabetes: más avances en los tratamientos, pero aún lejos del control - Diario de Noticias de Álava](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQenBlVW9zX0pSQUNZYk9wMU9lRi1oUkZ1UG9xRXZidEV4ZnBwZzJ4dzFXMllYVjBZZjB0c2NrbGxxdFlmNFFadVdFR1lyS0pxdXFJbDdvOTluNzlwWk5hMEtfeXZWRU02VFdkV1hxZy1vVk9SaXhDQVR4THkxSHMxS3lOQXE4bmVvUUxPZzlGNmZadU1aQUZTQUU5MkpKME01cE5FOG5zTEQ0d9IBrwFBVV95cUxPZG9Ed081OGlpVzg2d1g4cC1iOWQ2bTlib2dKemdEU3dQRWk2bzRGeFRqU3NELThHdVRGMld6Rl9yYjRncHVTTlBTTS1kVXpXUHdWZ3VVVFdiT0daSTFycWhuVnd3Zi1fY2pueTF0YWFvb3ZjLUcwWnJJem1VcElPZTJRRHRCZ0NqajB6ZDZqMHF0eUh1MUlOc0ZXLXd6dVJkc0UxT2tFM0Nycmo1S29r?oc=5)
+
+2026-12-12 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Diario de Noticias de Álava](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQenBlVW9zX0pSQUNZYk9wMU9lRi1oUkZ1UG9xRXZidEV4ZnBwZzJ4dzFXMllYVjBZZjB0c2NrbGxxdFlmNFFadVdFR1lyS0pxdXFJbDdvOTluNzlwWk5hMEtfeXZWRU02VFdkV1hxZy1vVk9SaXhDQVR4THkxSHMxS3lOQXE4bmVvUUxPZzlGNmZadU1aQUZTQUU5MkpKME01cE5FOG5zTEQ0d9IBrwFBVV95cUxPZG9Ed081OGlpVzg2d1g4cC1iOWQ2bTlib2dKemdEU3dQRWk2bzRGeFRqU3NELThHdVRGMld6Rl9yYjRncHVTTlBTTS1kVXpXUHdWZ3VVVFdiT0daSTFycWhuVnd3Zi1fY2pueTF0YWFvb3ZjLUcwWnJJem1VcElPZTJRRHRCZ0NqajB6ZDZqMHF0eUh1MUlOc0ZXLXd6dVJkc0UxT2tFM0Nycmo1S29r?oc=5)
+
+---
+
 ### [Winter heart attack risk: Why cold weather can raise blood pressure, increase the heart's workload and put people with diabetes, high cholesterol or existing heart disease at greater risk, and what precautions can help protect your heart during the colder month - The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5)
 
 2026-12-12 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">silent stroke</span>
@@ -104,6 +114,16 @@ Source: [Univadis](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV2RvN0lV
 
 ---
 
+### [Samuel Neuhut, MD, on Bipolar Depression, Lithium, and First-Episode Psychosis - Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
+
+2026-12-10 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
+
+---
+
 ### [Eerie Agoraphobia Oddity "In the Mouth" Hits Digital - RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFsclloSnpfQUhuY080S19MTjc0b2N1RExheURHVTJyNkRhT241QjRCTXNOcXlNRW1nTzR1QWdBSDRUdjdUaHZGZk04Z2U2VGgtYVdFVTZJZGZ2NzNjNWRic0dLMW9QdXpnLUxaZENYNUZpMnhQeEpmQW8wMVk?oc=5)
 
 2026-12-10 <span class="news-indication-tag">agoraphobia</span>
@@ -121,6 +141,16 @@ Source: [RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFscl
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [FoggiaToday](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUHlCNGpYNG1fR2VacU1qSTlvZnVodHpmZGNPMDQyZEtsRE96VXVaTDl2aDd2anBqWFo3WmJkdmNvUEpjMzlPNXRiRE1UcXRXR2RCaFQzejhBbFdHdjM5UVh1bmV3QVJVVGM2VlBTRDI4aG52SVZtRQ?oc=5)
+
+---
+
+### [Übergewicht als Treiber: Warum das Gewicht in der Typ-2-Diabetes-Therapie schwer wiegt – News - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi5gJBVV95cUxQaENIbG1LZ2VSWGRlYU03LWNNRlQxUl8ybExZRW5BaVlrMU9YUVpETTlVNHJ3aXFWVUVJendHRUZsZ2l1czFfcG5NaFZUTG1PQ29qQTRyNDV0a09LUjNuYmZNa003NVhuWklsTng4VkhNX0Jvd09RT29iYXZ1SVhUS01IWnVuVXV1ZHM1MDBZLTE2b3hCNjNhblgxTkNpUWJZNjB5VUhtU0dSUmJTN0YwS0JJVUJNZGRSU0lHMDI5UHllaUFwZHR0SW03dzFxQXEtRHZlUUJYb2ZFVk4xSktZczQ4U1I3WDhPMFA5VmRwOUViYktNbjZGbUdMblh6R01zeDVaU3hIdTZsOWhYSWE5NFJKZGk3ZlNJWlBwRnhBZElQbkZNNkZJcWhoRGNLbm1zeEZiX1F5Yl8tZkQ0cE9GY2FTUHEtRF9YSm1aekFmejBuel9RVk1VWUtnVjVMcDBsbXMya2pR?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi5gJBVV95cUxQaENIbG1LZ2VSWGRlYU03LWNNRlQxUl8ybExZRW5BaVlrMU9YUVpETTlVNHJ3aXFWVUVJendHRUZsZ2l1czFfcG5NaFZUTG1PQ29qQTRyNDV0a09LUjNuYmZNa003NVhuWklsTng4VkhNX0Jvd09RT29iYXZ1SVhUS01IWnVuVXV1ZHM1MDBZLTE2b3hCNjNhblgxTkNpUWJZNjB5VUhtU0dSUmJTN0YwS0JJVUJNZGRSU0lHMDI5UHllaUFwZHR0SW03dzFxQXEtRHZlUUJYb2ZFVk4xSktZczQ4U1I3WDhPMFA5VmRwOUViYktNbjZGbUdMblh6R01zeDVaU3hIdTZsOWhYSWE5NFJKZGk3ZlNJWlBwRnhBZElQbkZNNkZJcWhoRGNLbm1zeEZiX1F5Yl8tZkQ0cE9GY2FTUHEtRF9YSm1aekFmejBuel9RVk1VWUtnVjVMcDBsbXMya2pR?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUUJl
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Mayo Clinic](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZTZYMmRNUHRmS2Z0VmFOTmlCQ1hXN2hQdWxYaFlZTFg4WjFLYkFSZWhZcko0dm0zemV0QjljdHI5MW91TWRZakE1UXJyUGwtM2doQ2sxLTJUcUd6SThENzlPS3hTbENEelhFSnZ2RDhOa001WjNaNFJLbzlIVHQ5VlliWGN0czFKbFJpVjZvaUx0OVVzQ1I3anVFMkkzd2ZRX25rc0E1V08tTElrN2JaV2U0ajhSZVUxU1M2LXY0QkYxZDA?oc=5)
-
----
-
-### [Estudio identifica 56 genes asociados a la depresión adolescente y su relación con la pubertad - El Mostrador](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZ0d0WkljUmlzcWZJZU8xdUUyNUNRN1ZZQkFVb2dmRjVwQjFMOHNaaXRVT2xJRHhETGxUVE5iMENjX1pGUDdpV3ZKcWZlSDJSSXpCWjY3ZFIyNTNGQnluNW9KOEdfM01pUWQ1MmRqanFCNndRM284LXBQX3FNamRvb01JdHlYOXdxNlhEd096cGtXcy0zX3NjNUt3QlhOZHAyZVU0ZjdCc09hbWZfV21GRllEVU05UTdkbHBWODkyYUFUVl9rejZFelItSm9QbDZqWkxtMUN5VzVZVDVHS3RKMHVRSVdGeE9rNE12RDhPeTY?oc=5)
-
-2026-12-06 <span class="news-indication-tag">depresión</span>
-
-<span class="news-basis">Link: “depresión” → original (approved) indication</span>
-
-Source: [El Mostrador](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZ0d0WkljUmlzcWZJZU8xdUUyNUNRN1ZZQkFVb2dmRjVwQjFMOHNaaXRVT2xJRHhETGxUVE5iMENjX1pGUDdpV3ZKcWZlSDJSSXpCWjY3ZFIyNTNGQnluNW9KOEdfM01pUWQ1MmRqanFCNndRM284LXBQX3FNamRvb01JdHlYOXdxNlhEd096cGtXcy0zX3NjNUt3QlhOZHAyZVU0ZjdCc09hbWZfV21GRllEVU05UTdkbHBWODkyYUFUVl9rejZFelItSm9QbDZqWkxtMUN5VzVZVDVHS3RKMHVRSVdGeE9rNE12RDhPeTY?oc=5)
-
----
-
-### [ABCA1 gene variant linked to diabetes with coronary disease in China](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRmNJQms4SThCYXZ2ejlLVl9jaTh6N3RZLWVQMkRmNDljU3lOMTBzM2Q2NFVtNVFJWjA1THZ0czFWMkpta0d0MGV6RHN2c0dnNXZmajJlWllrNlZ2NXRYNHJUOGt2TlBtT3pDN2k3UXZzTUVnZnl5a3lCQW5NWTlqa3c0ejJXMG9MaUlVZUlWWEJKdWpBY193Ug?oc=5)
-
-2026-12-06 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRmNJQms4SThCYXZ2ejlLVl9jaTh6N3RZLWVQMkRmNDljU3lOMTBzM2Q2NFVtNVFJWjA1THZ0czFWMkpta0d0MGV6RHN2c0dnNXZmajJlWllrNlZ2NXRYNHJUOGt2TlBtT3pDN2k3UXZzTUVnZnl5a3lCQW5NWTlqa3c0ejJXMG9MaUlVZUlWWEJKdWpBY193Ug?oc=5)
-
----
-
-### [A 35-year-old man discovered he had diabetes complications from a symptom many people overlook.](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ3ZMTUZrektjSnlxZlRuUTllTUhFcDJVOTY2TUgxUlNjaGJGazNKOWNOTjNmNGVESUxib1RNMUt2U0V0cTN1YkJXSnQ5X2thc0dyNVFpRk9yTTVaUDJheVpoandReks3ZXlzRGdHVkRCOGNMajBWRDY3SlVobUNQLTVKQTF1Z2YxOXlVNFM4Rm5veWR0dlk2OU9ELWRCNEs3SndRS3hDYW1QdFJIeEYw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ3ZMTUZrektjSnlxZlRuUTllTUhFcDJVOTY2TUgxUlNjaGJGazNKOWNOTjNmNGVESUxib1RNMUt2U0V0cTN1YkJXSnQ5X2thc0dyNVFpRk9yTTVaUDJheVpoandReks3ZXlzRGdHVkRCOGNMajBWRDY3SlVobUNQLTVKQTF1Z2YxOXlVNFM4Rm5veWR0dlk2OU9ELWRCNEs3SndRS3hDYW1QdFJIeEYw?oc=5)
 
 ---
 
