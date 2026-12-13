@@ -3,7 +3,7 @@ layout: default
 title: "botulism (toxin-mediated infectious botulism) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about botulism (toxin-mediated infectious botulism). 25 articles, 1 related drugs."
+description: "Health news about botulism (toxin-mediated infectious botulism). 27 articles, 1 related drugs."
 permalink: /news/toxin-mediated-infectious-botulism/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about botulism (toxin-mediated infectious botulism)?">
-<strong>botulism (toxin-mediated infectious botulism)</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
+<strong>botulism (toxin-mediated infectious botulism)</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “botulism” and lists 
 </ul>
 </div>
 
-## Related News (25)
+## Related News (27)
+
+### [Dried roach made from a personal catch caused botulism in Mykolaiv region](https://news.google.com/rss/articles/CBMitgFBVV95cUxPR3BNOGRkNENGblUwYUZ1NDJCU2NtUlE5RzAxZ1RjNjhqSkVwZVp0T0hYQzM3UlBIeTJkLWQwZ1c2VHpNZ2t5UkhBdVZEdXVWdXVESlVPOVRXbC14OHk5MS0zQzg4WXk3TVNqc3hyVi1UckZFaGVUSkp1RGFEbHJxZjIxbmRIdko1NkszalpicEYwejE1dm5pV1NVVmZXUFR4QzFhdVpTdm5TVEV5d0RTODVRdHRBZw?oc=5)
+
+2026-12-13
+
+Source: [Корабелов.ІНФО](https://news.google.com/rss/articles/CBMitgFBVV95cUxPR3BNOGRkNENGblUwYUZ1NDJCU2NtUlE5RzAxZ1RjNjhqSkVwZVp0T0hYQzM3UlBIeTJkLWQwZ1c2VHpNZ2t5UkhBdVZEdXVWdXVESlVPOVRXbC14OHk5MS0zQzg4WXk3TVNqc3hyVi1UckZFaGVUSkp1RGFEbHJxZjIxbmRIdko1NkszalpicEYwejE1dm5pV1NVVmZXUFR4QzFhdVpTdm5TVEV5d0RTODVRdHRBZw?oc=5)
+
+---
+
+### [FDA Posts Nationwide Bakreu Dried Fish Recall Over Botulism Concerns](https://news.google.com/rss/articles/CBMiigFBVV95cUxObUJEN2k0aVFhMTJzYjVIN1doRlNVLVBxZmw2MURKeU5sZHVzWjFqMUZZMk1WSzJhZFVlaGtSSDdTT09HUkl3X2ZTSW04QW4zbl9TcDFLcExRU2h1Rl9mQTVJY21jSVpGTVFhQUZkNUxpTTVqWmNPR1l6TE9tSFpMd3dmUTVIUE44NkE?oc=5)
+
+2026-12-13
+
+Source: [SuaraTimur](https://news.google.com/rss/articles/CBMiigFBVV95cUxObUJEN2k0aVFhMTJzYjVIN1doRlNVLVBxZmw2MURKeU5sZHVzWjFqMUZZMk1WSzJhZFVlaGtSSDdTT09HUkl3X2ZTSW04QW4zbl9TcDFLcExRU2h1Rl9mQTVJY21jSVpGTVFhQUZkNUxpTTVqWmNPR1l6TE9tSFpMd3dmUTVIUE44NkE?oc=5)
+
+---
 
 ### [Michigan Parents Say Their 10-Day-Old Son Missed Feedings, Then Turned Gray on the Highway. Doctors Found a Rare Type of Botulism, and He Had Never Had Honey - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAJBVV95cUxPSGNBZ3lfQVZHZjBsLUxnMGl3ekFpUm1CRXMtMlRQNWdjQ3BPaEZPQTNhT08yRVpuZWdNZTAzcldxQlJZNEZxZUQyQ0NYSEpGSDh5SlpFTmFSWExOYlZwNGFEUVptbnJIVHBNQlZRUzdNMzA4NnM0SGtCMDdlUklmU3luZ3NtVnh6R2lQc0hvbzgxNWkzM1ZzRnRUbjE0cE96VGVpeUVqdXpQNF9xaVp0YlFnbFBINmJFRmpZVjRhRnM4R2UtM2ZqcmNtbWkyQ0hRd1VpNERyeGRwRjVmd1F3RFZiby1qbGt0bFFjTWhzc1lrQlBBQ0hORzZ1TlJaTGZ6MVFGd0ZDd0d3bmtwZ2tXTXQ1WFBXbGpYQlVvMUYxdnBmQVg0bTdqS1VCWFlQTmFRRExCSGpibXQxN1pfUkwyYQ?oc=5)
 

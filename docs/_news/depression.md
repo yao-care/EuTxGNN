@@ -3,7 +3,7 @@ layout: default
 title: "dépression (depression) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about dépression (depression). 34 articles, 2 related drugs."
+description: "Health news about dépression (depression). 32 articles, 2 related drugs."
 permalink: /news/depression/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about dépression (depression)?">
-<strong>dépression (depression)</strong> currently has <strong>34 news articles</strong> and 2 related drugs.
+<strong>dépression (depression)</strong> currently has <strong>32 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “dépression” and lis
 </ul>
 </div>
 
-## Related News (34)
+## Related News (32)
 
 ### [Samuel Neuhut, MD, on Bipolar Depression, Lithium, and First-Episode Psychosis - Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
 
@@ -286,22 +286,6 @@ Source: [El Periódico de España](https://news.google.com/rss/articles/CBMi0AFB
 2026-11-14
 
 Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWUZJX3I5Zkl1aXdtelpkXzVYbmk3MENLd0tGQUVIR1VYVFJTSnB1Tmg2MEtqQnEyWmRfRzY2Rm85U3NmSEJPMVBVa3ZfcWJHRG5CMjkyRzE1anhkcXNSZnN5OGRqWFNBazZpZHZaUXFEU21LNDc3eV80SS1UNTRBTEtZbHp4SmdWamxrU2x3RnBKcVhaelFXam5Cb0pRNjlsNXVRZDBNMlgzcWZtRFRIY1hfckhzR1JoNndXQW8yRDJHU1NrbDNHc3JVOW1xdm96aUw5eWxqMEY1c0gxemQtbE8xZWlMb2My?oc=5)
-
----
-
-### [El sueño irregular se asocia con más síntomas de depresión y ansiedad](https://news.google.com/rss/articles/CBMickFVX3lxTFBTaHlIYjZkWktiZmRlZENfdFdkSUJCekZWWVota0tmeHZKcWVMbHJLTUw1TWhnWUV4SEstZmtUbXZwNDJTNVQ0M3lvZ3pMVzNnRFJPVDJ5ZGdSMFZ2ak81aEM3djN4N28wd3hWUUdSalVHQQ?oc=5)
-
-2026-11-13
-
-Source: [https://fomoera.com/](https://news.google.com/rss/articles/CBMickFVX3lxTFBTaHlIYjZkWktiZmRlZENfdFdkSUJCekZWWVota0tmeHZKcWVMbHJLTUw1TWhnWUV4SEstZmtUbXZwNDJTNVQ0M3lvZ3pMVzNnRFJPVDJ5ZGdSMFZ2ak81aEM3djN4N28wd3hWUUdSalVHQQ?oc=5)
-
----
-
-### [Congreso Nacional de Psiquiatría: La depresión es frecuente en el Alzheimer, incluso en etapas previas a su diagnóstico - IM Médico](https://news.google.com/rss/articles/CBMivAFBVV95cUxNV2VHZmZfZnFtNnRqY3I2dG03NXluYnJuTXZmZW5ocHhfbHJTdlE0Rm0zaTZ2aV9MdTRSRzFQSmJQSmlYS0FjQ2Mta0ZhbHNPYjNIVy1ERl9qTmFCd0xhU1RfTWN6c0tIVzBjT3h3ZTBPTjZsc2pjTVYzaXZ4dzUzeFd3ZXRiVGpNNnp0aWxjSXhUVnhpdk9JNXhKREFHZ2tJOENSTkFIU3FnUHpTb2l4TFFTVldUZWlqbGFQcdIBtwFBVV95cUxOeEt6R0VibmhES3NuNlBBX24tUWxFNkh1UWZ2bTJ1YkJQWkYzcmVCYmVuNkVLZDRvWXU2Uk85TzZXUTF6blAzTTd5NWpUZmpKM1NVMk9xYUk5eXJYc2x4SHNjbWhoWU9VRnl1Q2d5ZW1hX1FzMWdlNE5JbGRUMmtDdkJORWFETDRKdUN5dnVWVktWc0d6ZzU4ZVRWRjhaQWJaUF92TUp5aGxGUVJ2OFA2TFBaVGtSaUE?oc=5)
-
-2026-11-13
-
-Source: [IM Médico](https://news.google.com/rss/articles/CBMivAFBVV95cUxNV2VHZmZfZnFtNnRqY3I2dG03NXluYnJuTXZmZW5ocHhfbHJTdlE0Rm0zaTZ2aV9MdTRSRzFQSmJQSmlYS0FjQ2Mta0ZhbHNPYjNIVy1ERl9qTmFCd0xhU1RfTWN6c0tIVzBjT3h3ZTBPTjZsc2pjTVYzaXZ4dzUzeFd3ZXRiVGpNNnp0aWxjSXhUVnhpdk9JNXhKREFHZ2tJOENSTkFIU3FnUHpTb2l4TFFTVldUZWlqbGFQcdIBtwFBVV95cUxOeEt6R0VibmhES3NuNlBBX24tUWxFNkh1UWZ2bTJ1YkJQWkYzcmVCYmVuNkVLZDRvWXU2Uk85TzZXUTF6blAzTTd5NWpUZmpKM1NVMk9xYUk5eXJYc2x4SHNjbWhoWU9VRnl1Q2d5ZW1hX1FzMWdlNE5JbGRUMmtDdkJORWFETDRKdUN5dnVWVktWc0d6ZzU4ZVRWRjhaQWJaUF92TUp5aGxGUVJ2OFA2TFBaVGtSaUE?oc=5)
 
 ---
 

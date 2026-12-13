@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 <li>pulmonary hypertension owing to lung disease and/or hypoxia</li>
 <li>pulmonary hypertension with unclear multifactorial mechanism</li>
 <li>malignant hypertensive renal disease</li>
-<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 brain haemorrhage</span></li>
+<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 intracerebral hemorrhage</span></li>
 <li>Braddock syndrome</li>
 </ul></li>
 </ul>
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 </div>
 
 ## Related News (50)
+
+### [Springfield man accused of stomping on victim, causing brain bleed, broken nose - Alaska's News Source](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaHJJZWJ2V3JsTUdod2M1bFVVRjV6UkVBY2xya3ZFZlNNSl9KVEVQaWw0S19EOGQ3RWpMX2NmYmd3UFR5YzU0WklSVWFNZHJvbVowTG8xbi1jMjRuZ3ZMOEp1ZVZLQW5KS2Z1RDZZN3otRWltSF9MVEtRWEZiOFk3dWpLV2d6bDRjVEVCaTdtd3pTQkhjUWZVSWdkV2JYS3Mtel9KQ1VpOHBWREp3UlVUWTZDTWp6dXBTdjB3bjFKaUg?oc=5)
+
+2026-12-13 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Alaska's News Source](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaHJJZWJ2V3JsTUdod2M1bFVVRjV6UkVBY2xya3ZFZlNNSl9KVEVQaWw0S19EOGQ3RWpMX2NmYmd3UFR5YzU0WklSVWFNZHJvbVowTG8xbi1jMjRuZ3ZMOEp1ZVZLQW5KS2Z1RDZZN3otRWltSF9MVEtRWEZiOFk3dWpLV2d6bDRjVEVCaTdtd3pTQkhjUWZVSWdkV2JYS3Mtel9KQ1VpOHBWREp3UlVUWTZDTWp6dXBTdjB3bjFKaUg?oc=5) · [KLTV.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTkxrekNQTWM2Y1RCMFZIMTZTR18xN29nM2RTRkhWeGVJQldkV1MteVNOdk9zT2JFVFZQVzZUblJlbzhzWl9kZFNSWEhfZUY0LTlhS3BSVERWRFR1RGJjMVVZdnZ1SC14azZvSWw1aGx0RkdvLWhoSlR3NHNlSHJ0QVR2X18xTGJNcVlaNlhSaS1BWDBSTXZId1ZGZU5sTE5LaVBETWc0ejNUZ2RUcC1V?oc=5) · [fox8live.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxNTEUzRTVTYzdfU3Fhd3RMLWdXMzRHMWdTNW03NUJrQ3F3ZndzMS16eTBoMkwtU3pscFJ0MUVIYm50Um9yV0hQc3d0cno3ejlCTVJYMnZ2ZEppNG9fVkZ5bUdzWkhYLU9Sakc2eDFxaVZsWGZnUDFKUV9UVG5PejVPQ3BqSnRzTHBrQjhUMjMtenNDNWpKbDFaVnNMa1QwbmRsRlRnRHNiendQNjBsVUo5dkFSSzU?oc=5) · [KCRG](https://news.google.com/rss/articles/CBMirwFBVV95cUxPV3RhNjlNTWxYRTNNZ3FTbnlfZUtpTXJkSWUzcVkwR0JOdVhWVTdSRTk2M2ItdXNhVHZNVTRLN2htOVZfSVVTUGhZYmFOZTY3cU5DcVA1STlDNnBCOW9iN08yRXo2cE9DYlJ3YTVITUdmVDVyTnZQdlp1M0xicGY0eFM3SFN5Nk1OMGtOcnA4ZGpMSy03UnAyNkYybS1DRG82b0dVdEFfZkx5cEM1MzFV?oc=5) · [WLFI](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdlVvb0pnM1dUNTFUeXVTQk9YN0tJa09hRTdpR3czaGdUMmIzU0dsbFluM2RLWUhlenhyeGd5VUtPWlRWbmVTc0I2UWlPbVM1OVdzajFNMnVmby12RE1qc3ZSaXpJanh5R0JKNm9lT21kV3R3RDUycW1DQWtFSFB1ci1RUllpYXNKZTlMWGxXWEhUX1JFMlk3cTFmX2NSZzEtdE1ENWdNNDBXVWtNUi1B?oc=5) · [KY3](https://news.google.com/rss/articles/CBMirgFBVV95cUxNaG9PVEU3T0ZMdTRNdV95TnZ0UUZMbnljTXk0V2Z3UkZleUQxNUpkUUp4bEw2NlNhcThxTU9PRnZ6RW4tdU9nLUVRUU1GSmgwZndTMG5ILUZjVG5FZURzSlBLcHR3VTc1clhGVG9KNUtWTFRzMVgtQmNzRHRyZW1nT2RMQnJaVlFid3dkZ2h3RzBjODhiZDZJamM1Rk1wMkRLQk9WbDlzR2RhUzRyM1E?oc=5)
+
+---
 
 ### [Springfield man accused of stomping on victim, causing brain bleed, broken nose](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbWhFaTA5Y0h6UVpVTUhVUl9Ib3pTUVhTV0t5ajI3eExMUzZuS3JYY1NkTVo4YkliSWhZVkFyY0VGMVBEQzJLWWpjb2g3VEdHbjl6TVVpaDhEUDNxaTJZdnBuc1c3d3k5Y2lTak9ZYUNqOVNBQmxvc1FOeVd5VExCV1JLclJuQklMVmg1UGJRWGpBR2tneHJWUTd4Q3Zlb0g5RUtKT3pB?oc=5)
 
@@ -73,6 +83,16 @@ Source: [Daily Express](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcm8
 
 ---
 
+### [Bluthochdruck: 5 Dinge, die Sie möglichst früh wissen sollten, um die Krankheit in den Griff zu bekommen.](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYzEwMjFUVHJfeFBCZHpYSDNCMnlVVFZPNkRMZTg5SHFlVC1zTS1JbHpJSUk2amNMOGZUSEpzTndTLVQwS09RM2V4NXEyczFHMk15eHNnVDRVNTBMNjczY09HOS1LM3g5dEVqNzJCeUEwTFkzd3h5N1k4S0xhelhXZVo5bnd4RFVSYUlaN2RvV2RaN01Nb2c?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Bluthochdruck</span>
+
+<span class="news-basis">Link: “Bluthochdruck” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYzEwMjFUVHJfeFBCZHpYSDNCMnlVVFZPNkRMZTg5SHFlVC1zTS1JbHpJSUk2amNMOGZUSEpzTndTLVQwS09RM2V4NXEyczFHMk15eHNnVDRVNTBMNjczY09HOS1LM3g5dEVqNzJCeUEwTFkzd3h5N1k4S0xhelhXZVo5bnd4RFVSYUlaN2RvV2RaN01Nb2c?oc=5)
+
+---
+
 ### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
 
 2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">osteoarthritis</span>
@@ -80,6 +100,16 @@ Source: [Daily Express](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcm8
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
+
+---
+
+### [Winter heart attack risk: Why cold weather can raise blood pressure, increase the heart's workload and put people with diabetes, high cholesterol or existing heart disease at greater risk, and what precautions can help protect your heart during the colder month - The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">silent stroke</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5)
 
 ---
 
@@ -220,6 +250,16 @@ Source: [JeChange](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVDVWel9w
 <span class="news-basis">Link: “hipertensión” → original (approved) indication</span>
 
 Source: [20 Minutos](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV1N2UFF2TEZVM20yRXk4VVhUakhWNnJMVTA4WmNVenc5TjA1V0tqTVZxYmpZbm1ZV0xudkRGUXpYQ3poTmF5N0Roc1NId2QtTXJtSWtFUkEtbjN0NVR3OXdocHd6c2MwZGcyS2lMWjNFVkVVeFFzX0RBZEdMVlQ0YTA1UDVTWTVCOVJYMEQ0N1VTSkJaTHAySEhaa1d2SmFxMzVERzRleVJRakxnN2RoQkNYTm5QMmdKMjl3MlVHaUR6S2pUMzFLSm9hMEhORFlOaWVZWEFRYWlZMlJHMUJXME1yT0JLekMwMjZIYg?oc=5)
+
+---
+
+### [Certains colorants contenus dans des boissons et aliments et des substances chimiques présentes dans les emballages, peuvent favoriser certaines maladies chroniques, selon deux études françaises - Jean-Marc Morandini](https://news.google.com/rss/articles/CBMi5AJBVV95cUxQbVg5bmgtS1NZYVpzTHVnaThPT3pIWGloWGx4TkRxcmpYZXh2b3paUEVRWXZRUFYza3dLTG92Q2RyZU1mMkFMUEFxdUZsUTVsUlZnTWRFZEppaVlIYndNeDRYU2d6UUFnazR0OFNyQzgyc0xweUVuZDU2NkZIOXZzQ1JNZm42N0szQTNMMFI1VGJLVmZqLUtpWXNwRHNvQlk2VXVpZ1g5T1I0XzB4RWtnS3NHT21zMVh2ZVhTaWo2ZnNUNDVPX1R0TkJzcXpvREhxc1RBMVhkZWo1Z29JTWN3b0dEMDk0aUVYSFU5cU9OeV9uRjc0bk5oamVfanBXMVNPZmROeEl1eFlsTzk2bmlqVi1oQmUtX0VMQ3BtUVB3MGY4YlROV1lBREI3TWh2a3hzalViRUlfU1p2OWw1OFA4NF92R1QyWEVoQkEwMWFndDJlTHpyQzZxT2Z3dzB1THB4M3F2bw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">diabète</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Jean-Marc Morandini](https://news.google.com/rss/articles/CBMi5AJBVV95cUxQbVg5bmgtS1NZYVpzTHVnaThPT3pIWGloWGx4TkRxcmpYZXh2b3paUEVRWXZRUFYza3dLTG92Q2RyZU1mMkFMUEFxdUZsUTVsUlZnTWRFZEppaVlIYndNeDRYU2d6UUFnazR0OFNyQzgyc0xweUVuZDU2NkZIOXZzQ1JNZm42N0szQTNMMFI1VGJLVmZqLUtpWXNwRHNvQlk2VXVpZ1g5T1I0XzB4RWtnS3NHT21zMVh2ZVhTaWo2ZnNUNDVPX1R0TkJzcXpvREhxc1RBMVhkZWo1Z29JTWN3b0dEMDk0aUVYSFU5cU9OeV9uRjc0bk5oamVfanBXMVNPZmROeEl1eFlsTzk2bmlqVi1oQmUtX0VMQ3BtUVB3MGY4YlROV1lBREI3TWh2a3hzalViRUlfU1p2OWw1OFA4NF92R1QyWEVoQkEwMWFndDJlTHpyQzZxT2Z3dzB1THB4M3F2bw?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc1FMLWRZa3
 <span class="news-basis">Link: “hipertensión” → original (approved) indication</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGlxbnExQ1lNTjJJV3I4TUZ0bFFEZ0toYXhESW5ENTZjSXcyeThySFZOSHhDc2R1OHFQRXh2SFFaVHJMMl9NZmRWblRJSmxkWUh6YThaU2VwdDdDQ1JYUzRNVVY0Qk1FVjFJenltYVVBYlp4aXA0bjA4X1pRM3ZRdnRMbjBJblhzLVRwQWdEOUtZMS03MHJyVzJZdFk?oc=5)
-
----
-
-### [Preeclampsia e hipertensión gestacional: el riesgo para el corazón que puede aparecer años después del parto](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNenZyWVlHSUc1V3JSUUtHTml0Ym1sWjFDR2kxclNGdDZQOWsxNDJyM0NMZ3RyLW1iMmwyTmdQQjRNUVRMUGw3R1FMRDFOY05jMUljel9zbTlSY1A4SlZ5eU54dXpuekIxeXViMFZCbGJIeVR6NEU5dWVqOFFPRkN0YmxlUFJ5YnlSSEM1SWlqRmlFcFo1ZFNrTlk5bWdlRmxCME5RSG9Fbkt3M0NEclVEYVo2NUJvUW1UcWFWNnFrVHhSLUJRNEJFRllHeTgzd1Z6V3locFNhUVdJRllINlNj?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">ictus</span> <span class="news-indication-tag">preeclampsia</span>
-
-<span class="news-basis">Link: “hipertensión” → original (approved) indication</span>
-
-Source: [Infosalus](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNenZyWVlHSUc1V3JSUUtHTml0Ym1sWjFDR2kxclNGdDZQOWsxNDJyM0NMZ3RyLW1iMmwyTmdQQjRNUVRMUGw3R1FMRDFOY05jMUljel9zbTlSY1A4SlZ5eU54dXpuekIxeXViMFZCbGJIeVR6NEU5dWVqOFFPRkN0YmxlUFJ5YnlSSEM1SWlqRmlFcFo1ZFNrTlk5bWdlRmxCME5RSG9Fbkt3M0NEclVEYVo2NUJvUW1UcWFWNnFrVHhSLUJRNEJFRllHeTgzd1Z6V3locFNhUVdJRllINlNj?oc=5)
-
----
-
-### [Pre-eclampsia in pregnancy doubles risk of later-life heart attack – study - The Guardian](https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlRVcmd6aTUtd2RhMlBCOU5OenRQYnZfM1B4ZThVWks0MjRGd2RTSGl1SzRxdGxDeGw4Q3BFZlpZQXE2Q05FUU1HWUlaTXRWS09QbFFIY3dpWUstb2tiSmVlcnFqUV9tZEdpQ1g0ZWtQVU9kTXZkdlJSYWUxWlhxb3d3X01sSUthRlZST3VRZGZJV1diQnVRQTM3cTRfOFlKTU9YbkRrVklQdDNfZUJrclg2aw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pre-eclampsia</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [The Guardian](https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlRVcmd6aTUtd2RhMlBCOU5OenRQYnZfM1B4ZThVWks0MjRGd2RTSGl1SzRxdGxDeGw4Q3BFZlpZQXE2Q05FUU1HWUlaTXRWS09QbFFIY3dpWUstb2tiSmVlcnFqUV9tZEdpQ1g0ZWtQVU9kTXZkdlJSYWUxWlhxb3d3X01sSUthRlZST3VRZGZJV1diQnVRQTM3cTRfOFlKTU9YbkRrVklQdDNfZUJrclg2aw?oc=5)
-
----
-
-### [New AI-driven solution gains EU MDR certification for brain haemorrhage detection - NeuroNews International](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb0tXeFBxS0IzSDdILXZLaFpmZ2lYc0RXV0tPWkZoekFWY09iREV2czIwd01qMG10SmJFQVQzN2dsODMwQ3pSZ2MwVmg5WUNUZThBYjRkNHE0YjVxVTlUZ1hnRG9rcU11bjh2bFM2UEJtQ3NPdzJrUy1XS09LWE5aRU4tN0oyVFFFdEJkT2U0N1pCSUlablBBekJseGptMll1ekFkQmREWlFJZWpfT3lUeGxqbmh6aFlj?oc=5)
-
-2026-12-01 <span class="news-indication-tag">brain haemorrhage</span>
-
-<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [NeuroNews International](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb0tXeFBxS0IzSDdILXZLaFpmZ2lYc0RXV0tPWkZoekFWY09iREV2czIwd01qMG10SmJFQVQzN2dsODMwQ3pSZ2MwVmg5WUNUZThBYjRkNHE0YjVxVTlUZ1hnRG9rcU11bjh2bFM2UEJtQ3NPdzJrUy1XS09LWE5aRU4tN0oyVFFFdEJkT2U0N1pCSUlablBBekJseGptMll1ekFkQmREWlFJZWpfT3lUeGxqbmh6aFlj?oc=5)
-
----
-
-### [L’incontinenza urinaria, ipertensione, fragilità ossea](https://news.google.com/rss/articles/CBMingFBVV95cUxQb2FRTG9VanZSWDY2czZ5NTY2NnNCeGp6NWJ4VTM5bVBZSHBwY2NRNkFQSllGLXkyWjZRd19IRDV0TTV0bE1NX2EtTW1VYkNkejR3SWZOZzFDakpjTG1TcW9fVDhJd1ZVSER5M0dZV0h6WjczNFNVZFluOTZGVnIxdkU2amJNLV9BYkwwYk1XVkFySW1pWG1lbGRyZ1FHdw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">ipertensione</span>
-
-<span class="news-basis">Link: “ipertensione” → original (approved) indication</span>
-
-Source: [Tv2000](https://news.google.com/rss/articles/CBMingFBVV95cUxQb2FRTG9VanZSWDY2czZ5NTY2NnNCeGp6NWJ4VTM5bVBZSHBwY2NRNkFQSllGLXkyWjZRd19IRDV0TTV0bE1NX2EtTW1VYkNkejR3SWZOZzFDakpjTG1TcW9fVDhJd1ZVSER5M0dZV0h6WjczNFNVZFluOTZGVnIxdkU2amJNLV9BYkwwYk1XVkFySW1pWG1lbGRyZ1FHdw?oc=5)
 
 ---
 

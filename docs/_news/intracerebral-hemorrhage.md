@@ -3,7 +3,7 @@ layout: default
 title: "brain bleed (intracerebral hemorrhage) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about brain bleed (intracerebral hemorrhage). 23 articles, 2 related drugs."
+description: "Health news about brain bleed (intracerebral hemorrhage). 24 articles, 2 related drugs."
 permalink: /news/intracerebral-hemorrhage/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about brain bleed (intracerebral hemorrhage)?">
-<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>23 news articles</strong> and 2 related drugs.
+<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>24 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “brain bleed” and lis
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Springfield man accused of stomping on victim, causing brain bleed, broken nose - Alaska's News Source](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaHJJZWJ2V3JsTUdod2M1bFVVRjV6UkVBY2xya3ZFZlNNSl9KVEVQaWw0S19EOGQ3RWpMX2NmYmd3UFR5YzU0WklSVWFNZHJvbVowTG8xbi1jMjRuZ3ZMOEp1ZVZLQW5KS2Z1RDZZN3otRWltSF9MVEtRWEZiOFk3dWpLV2d6bDRjVEVCaTdtd3pTQkhjUWZVSWdkV2JYS3Mtel9KQ1VpOHBWREp3UlVUWTZDTWp6dXBTdjB3bjFKaUg?oc=5)
+
+2026-12-13
+
+Source: [Alaska's News Source](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaHJJZWJ2V3JsTUdod2M1bFVVRjV6UkVBY2xya3ZFZlNNSl9KVEVQaWw0S19EOGQ3RWpMX2NmYmd3UFR5YzU0WklSVWFNZHJvbVowTG8xbi1jMjRuZ3ZMOEp1ZVZLQW5KS2Z1RDZZN3otRWltSF9MVEtRWEZiOFk3dWpLV2d6bDRjVEVCaTdtd3pTQkhjUWZVSWdkV2JYS3Mtel9KQ1VpOHBWREp3UlVUWTZDTWp6dXBTdjB3bjFKaUg?oc=5) · [KLTV.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTkxrekNQTWM2Y1RCMFZIMTZTR18xN29nM2RTRkhWeGVJQldkV1MteVNOdk9zT2JFVFZQVzZUblJlbzhzWl9kZFNSWEhfZUY0LTlhS3BSVERWRFR1RGJjMVVZdnZ1SC14azZvSWw1aGx0RkdvLWhoSlR3NHNlSHJ0QVR2X18xTGJNcVlaNlhSaS1BWDBSTXZId1ZGZU5sTE5LaVBETWc0ejNUZ2RUcC1V?oc=5) · [fox8live.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxNTEUzRTVTYzdfU3Fhd3RMLWdXMzRHMWdTNW03NUJrQ3F3ZndzMS16eTBoMkwtU3pscFJ0MUVIYm50Um9yV0hQc3d0cno3ejlCTVJYMnZ2ZEppNG9fVkZ5bUdzWkhYLU9Sakc2eDFxaVZsWGZnUDFKUV9UVG5PejVPQ3BqSnRzTHBrQjhUMjMtenNDNWpKbDFaVnNMa1QwbmRsRlRnRHNiendQNjBsVUo5dkFSSzU?oc=5) · [KCRG](https://news.google.com/rss/articles/CBMirwFBVV95cUxPV3RhNjlNTWxYRTNNZ3FTbnlfZUtpTXJkSWUzcVkwR0JOdVhWVTdSRTk2M2ItdXNhVHZNVTRLN2htOVZfSVVTUGhZYmFOZTY3cU5DcVA1STlDNnBCOW9iN08yRXo2cE9DYlJ3YTVITUdmVDVyTnZQdlp1M0xicGY0eFM3SFN5Nk1OMGtOcnA4ZGpMSy03UnAyNkYybS1DRG82b0dVdEFfZkx5cEM1MzFV?oc=5) · [WLFI](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdlVvb0pnM1dUNTFUeXVTQk9YN0tJa09hRTdpR3czaGdUMmIzU0dsbFluM2RLWUhlenhyeGd5VUtPWlRWbmVTc0I2UWlPbVM1OVdzajFNMnVmby12RE1qc3ZSaXpJanh5R0JKNm9lT21kV3R3RDUycW1DQWtFSFB1ci1RUllpYXNKZTlMWGxXWEhUX1JFMlk3cTFmX2NSZzEtdE1ENWdNNDBXVWtNUi1B?oc=5) · [KY3](https://news.google.com/rss/articles/CBMirgFBVV95cUxNaG9PVEU3T0ZMdTRNdV95TnZ0UUZMbnljTXk0V2Z3UkZleUQxNUpkUUp4bEw2NlNhcThxTU9PRnZ6RW4tdU9nLUVRUU1GSmgwZndTMG5ILUZjVG5FZURzSlBLcHR3VTc1clhGVG9KNUtWTFRzMVgtQmNzRHRyZW1nT2RMQnJaVlFid3dkZ2h3RzBjODhiZDZJamM1Rk1wMkRLQk9WbDlzR2RhUzRyM1E?oc=5)
+
+---
 
 ### [Springfield man accused of stomping on victim, causing brain bleed, broken nose](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbWhFaTA5Y0h6UVpVTUhVUl9Ib3pTUVhTV0t5ajI3eExMUzZuS3JYY1NkTVo4YkliSWhZVkFyY0VGMVBEQzJLWWpjb2g3VEdHbjl6TVVpaDhEUDNxaTJZdnBuc1c3d3k5Y2lTak9ZYUNqOVNBQmxvc1FOeVd5VExCV1JLclJuQklMVmg1UGJRWGpBR2tneHJWUTd4Q3Zlb0g5RUtKT3pB?oc=5)
 

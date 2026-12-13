@@ -3,7 +3,7 @@ layout: default
 title: "meningitis (infectious meningitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about meningitis (infectious meningitis). 27 articles, 1 related drugs."
+description: "Health news about meningitis (infectious meningitis). 28 articles, 1 related drugs."
 permalink: /news/infectious-meningitis/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about meningitis (infectious meningitis)?">
-<strong>meningitis (infectious meningitis)</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
+<strong>meningitis (infectious meningitis)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,25 @@ This page brings together the latest health news about “meningitis” and list
 </ul>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [Rory and Paige Hulmes were told four times that their premature baby boy, Frankie, would not survive after he was born 16 weeks early 😔
+
+Frankie's arrival on April 14, 2025, came completely out of the blue after his mum Paige, 33, woke up at 2am on a Friday morning with her waters partially broken.
+
+Doctors used hormones and drips to delay the labour until Monday night, and both Frankie and Paige developed meningitis during the long birth.
+
+Paige was also diagnosed with sepsis and kept walking around the ward on pure mother's instinct until a midwife explained how strong her antibiotics were and how poorly she really was 💔
+
+Because of severe complications with his brain and spinal cord, Frankie's parents were told he would never be able to breathe on his own and made the decision to move him from a ventilator to a CPAP machine.
+
+Rory said they expected him to pass away within hours or a couple of days, yet Frankie survived an extra two weeks, giving loved ones the chance to hold and ba](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaXFUbFNxRExzQWM3S0RfOGhKaU1FcHZ1R2hkcGIyMFRhYUZhY1U2U044d1BkT0ZRVU1xYVZjZUpfVFRncWgzaHhxVjZabGF1UkY5WUcxbnhrU296dFV0VGJKSmJ0T0hoNmRnTnZxV2pfbV9WbjNpUXdvUENsMHFpNmxHWWVVbmhRMWoyekVnMUYtRE9Xak9iSDBqSFlMWGdyN0luR2drcmFSRjdGRmJUOF9JZERIUVJCQUx1c0E5RUVrbldhRXprTXRBOUlzc2oxVW5QNEdTSVh3eTJyQml3akotUjJFQjg?oc=5)
+
+2026-12-12
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaXFUbFNxRExzQWM3S0RfOGhKaU1FcHZ1R2hkcGIyMFRhYUZhY1U2U044d1BkT0ZRVU1xYVZjZUpfVFRncWgzaHhxVjZabGF1UkY5WUcxbnhrU296dFV0VGJKSmJ0T0hoNmRnTnZxV2pfbV9WbjNpUXdvUENsMHFpNmxHWWVVbmhRMWoyekVnMUYtRE9Xak9iSDBqSFlMWGdyN0luR2drcmFSRjdGRmJUOF9JZERIUVJCQUx1c0E5RUVrbldhRXprTXRBOUlzc2oxVW5QNEdTSVh3eTJyQml3akotUjJFQjg?oc=5)
+
+---
 
 ### [Meningitis case confirmed at college as safety measures put in place - South Wales Argus](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMDJVLUNQbl90LU9qUFhlZmV3aUhLTURDTUpfRll3dU9xTVY5ZW1jTUp6MEV4Yk1OUDFvMFJLMkFrSFBJYUVWeVpIYzctb19KTzNYWkV0aWlIYjYwaEJyVjlkR3Y5R3o1cUM3Rng3MmJnQmE2NWQxTE9ZUVNvZmpqRnJBS3pNVkdaa2xrdlZxLTF5TGhlYVAxNEVJNVNFYmZNSlFtZTNB?oc=5)
 

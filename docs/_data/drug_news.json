@@ -140,7 +140,7 @@
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/mri-defined-brain-infarct/",
@@ -306,7 +306,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     }
   ],
@@ -565,12 +565,12 @@
     {
       "url": "/news/caffeine/",
       "title": "Caffeine News",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/thrombotic-disease/",
       "title": "blood clots (thrombotic disease) News",
-      "count": 21
+      "count": 23
     }
   ],
   "/drugs/canakinumab/": [
@@ -663,7 +663,7 @@
     {
       "url": "/news/cetuximab/",
       "title": "Cetuximab News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/cilastatin/": [
@@ -701,7 +701,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -760,12 +760,12 @@
     {
       "url": "/news/cyclosporine/",
       "title": "Cyclosporine News",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/brain-aneurysm/",
       "title": "intracranial aneurysm (brain aneurysm) News",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/eye-disease/",
@@ -786,7 +786,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -851,7 +851,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     }
   ],
@@ -928,7 +928,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -964,7 +964,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     }
   ],
@@ -976,7 +976,7 @@
     },
     {
       "url": "/news/stroke/",
-      "title": "Schlaganfall (stroke) News",
+      "title": "ictus (stroke) News",
       "count": 50
     },
     {
@@ -1004,7 +1004,7 @@
     {
       "url": "/news/depression/",
       "title": "dépression (depression) News",
-      "count": 34
+      "count": 32
     },
     {
       "url": "/news/agoraphobia/",
@@ -1104,6 +1104,13 @@
       "count": 50
     }
   ],
+  "/drugs/encorafenib/": [
+    {
+      "url": "/news/encorafenib/",
+      "title": "Encorafenib News",
+      "count": 1
+    }
+  ],
   "/drugs/entacapone/": [
     {
       "url": "/news/entacapone/",
@@ -1183,12 +1190,12 @@
     {
       "url": "/news/esketamine/",
       "title": "Esketamine News",
-      "count": 40
+      "count": 38
     },
     {
       "url": "/news/depression/",
       "title": "dépression (depression) News",
-      "count": 34
+      "count": 32
     },
     {
       "url": "/news/agoraphobia/",
@@ -1228,7 +1235,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -1274,12 +1281,12 @@
     {
       "url": "/news/fidaxomicin/",
       "title": "Fidaxomicin News",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/toxin-mediated-infectious-botulism/",
       "title": "botulism (toxin-mediated infectious botulism) News",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/impetigo/",
@@ -1587,7 +1594,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -1680,12 +1687,12 @@
     {
       "url": "/news/inotersen/",
       "title": "Inotersen News",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/infectious-meningitis/",
       "title": "meningitis (infectious meningitis) News",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/appendicitis/",
@@ -1837,7 +1844,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -1854,7 +1861,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     }
   ],
@@ -2027,7 +2034,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -2206,12 +2213,12 @@
     {
       "url": "/news/ocrelizumab/",
       "title": "Ocrelizumab News",
-      "count": 39
+      "count": 37
     },
     {
       "url": "/news/multiple-sclerosis/",
       "title": "sclérose en plaques (multiple sclerosis) News",
-      "count": 39
+      "count": 37
     }
   ],
   "/drugs/ofatumumab/": [
@@ -2222,7 +2229,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -2324,12 +2331,12 @@
     {
       "url": "/news/palbociclib/",
       "title": "Palbociclib News",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/thrombotic-disease/",
       "title": "blood clots (thrombotic disease) News",
-      "count": 21
+      "count": 23
     }
   ],
   "/drugs/paliperidone/": [
@@ -2364,7 +2371,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -2398,7 +2405,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     }
   ],
@@ -2671,6 +2678,18 @@
       "count": 50
     }
   ],
+  "/drugs/ranibizumab/": [
+    {
+      "url": "/news/ranibizumab/",
+      "title": "Ranibizumab News",
+      "count": 1
+    },
+    {
+      "url": "/news/hemorrhagic-disease-of-newborn/",
+      "title": "vitamin K deficiency bleeding (hemorrhagic disease of newborn) News",
+      "count": 1
+    }
+  ],
   "/drugs/rasagiline/": [
     {
       "url": "/news/rasagiline/",
@@ -2703,7 +2722,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -2744,7 +2763,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -3066,7 +3085,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     }
   ],
@@ -3137,7 +3156,7 @@
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/cerebral-artery-occlusion/",
@@ -3455,7 +3474,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {

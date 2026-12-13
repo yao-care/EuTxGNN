@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Inotersen?">
-<strong>Inotersen</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
+<strong>Inotersen</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Inotersen with the latest he
 <p><a href="{{ '/drugs/inotersen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (39)
 
 ### [8-Year-Old Girl’s Ruptured Appendix Reveals Extremely Rare Pancreatic Tumor (Exclusive)](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeFR6R3B6UjJNM2ktY20xMjNkOENFakx0R0thOFJ1em1Icm5sdjdrTTVzMUI0MmlOUlhvMEF3Y2RxdUt3N21jTERwYjdZRG1LSUNrVEJrT1A3MG5UMDdxbjhOaXhCbWc2TU9Hdk9jUEpzVXN6dXFlMUFlQmp4NEZxa0lIWHgzZzloNmpxOWhRNGlDaVNiTmtpSng1cEdYRTdnTzNOLVNVWGZDTVBTRkV0eFdocw?oc=5)
 
@@ -51,6 +51,26 @@ This page combines the AI-predicted indications for Inotersen with the latest he
 <span class="news-basis">Link: “ruptured appendix” → predicted indication “appendicitis” (L5)</span>
 
 Source: [People.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeFR6R3B6UjJNM2ktY20xMjNkOENFakx0R0thOFJ1em1Icm5sdjdrTTVzMUI0MmlOUlhvMEF3Y2RxdUt3N21jTERwYjdZRG1LSUNrVEJrT1A3MG5UMDdxbjhOaXhCbWc2TU9Hdk9jUEpzVXN6dXFlMUFlQmp4NEZxa0lIWHgzZzloNmpxOWhRNGlDaVNiTmtpSng1cEdYRTdnTzNOLVNVWGZDTVBTRkV0eFdocw?oc=5)
+
+---
+
+### [Rory and Paige Hulmes were told four times that their premature baby boy, Frankie, would not survive after he was born 16 weeks early 😔
+
+Frankie's arrival on April 14, 2025, came completely out of the blue after his mum Paige, 33, woke up at 2am on a Friday morning with her waters partially broken.
+
+Doctors used hormones and drips to delay the labour until Monday night, and both Frankie and Paige developed meningitis during the long birth.
+
+Paige was also diagnosed with sepsis and kept walking around the ward on pure mother's instinct until a midwife explained how strong her antibiotics were and how poorly she really was 💔
+
+Because of severe complications with his brain and spinal cord, Frankie's parents were told he would never be able to breathe on his own and made the decision to move him from a ventilator to a CPAP machine.
+
+Rory said they expected him to pass away within hours or a couple of days, yet Frankie survived an extra two weeks, giving loved ones the chance to hold and ba](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaXFUbFNxRExzQWM3S0RfOGhKaU1FcHZ1R2hkcGIyMFRhYUZhY1U2U044d1BkT0ZRVU1xYVZjZUpfVFRncWgzaHhxVjZabGF1UkY5WUcxbnhrU296dFV0VGJKSmJ0T0hoNmRnTnZxV2pfbV9WbjNpUXdvUENsMHFpNmxHWWVVbmhRMWoyekVnMUYtRE9Xak9iSDBqSFlMWGdyN0luR2drcmFSRjdGRmJUOF9JZERIUVJCQUx1c0E5RUVrbldhRXprTXRBOUlzc2oxVW5QNEdTSVh3eTJyQml3akotUjJFQjg?oc=5)
+
+2026-12-12 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaXFUbFNxRExzQWM3S0RfOGhKaU1FcHZ1R2hkcGIyMFRhYUZhY1U2U044d1BkT0ZRVU1xYVZjZUpfVFRncWgzaHhxVjZabGF1UkY5WUcxbnhrU296dFV0VGJKSmJ0T0hoNmRnTnZxV2pfbV9WbjNpUXdvUENsMHFpNmxHWWVVbmhRMWoyekVnMUYtRE9Xak9iSDBqSFlMWGdyN0luR2drcmFSRjdGRmJUOF9JZERIUVJCQUx1c0E5RUVrbldhRXprTXRBOUlzc2oxVW5QNEdTSVh3eTJyQml3akotUjJFQjg?oc=5)
 
 ---
 

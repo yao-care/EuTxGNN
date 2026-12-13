@@ -49,11 +49,59 @@ This page brings together the latest health news about “breast cancer” and l
 
 ## Related News (50)
 
+### [Woman Diagnosed With Stage 3 Breast Cancer at 49 Recalls First Symptoms: ‘Just Not Right’](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZnV5SEV1TWYyWDQzeDdVVTc4N1c3b3owWWZlOEM0QnVmZnFBeElodHhZOUxyalhzV2xZbTZ3V25oUzlMUDFfbDFLME1weXhvcFF4dnlSMkxGNEJuRktrbjM0OFkwUGlCVVR0ZzFNbm9wa20wUDlGVzN5YXZ0SDNuSXpaVDM4eGRfLVlFSVMzR185Z3RJTm9Xa0hjaVlfX2Z5Z0tOazNJOE5sV3Jl?oc=5)
+
+2026-12-13
+
+Source: [TODAY.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZnV5SEV1TWYyWDQzeDdVVTc4N1c3b3owWWZlOEM0QnVmZnFBeElodHhZOUxyalhzV2xZbTZ3V25oUzlMUDFfbDFLME1weXhvcFF4dnlSMkxGNEJuRktrbjM0OFkwUGlCVVR0ZzFNbm9wa20wUDlGVzN5YXZ0SDNuSXpaVDM4eGRfLVlFSVMzR185Z3RJTm9Xa0hjaVlfX2Z5Z0tOazNJOE5sV3Jl?oc=5)
+
+---
+
+### [Breast Cancer Treatment Timeline Delays Affect Patients Worldwide](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb1preUM2TkJzT1ZoTm1fNlFDNE5kNEFFY2hNLVU2T2dIb2k4MGRKM09UV0dHOEVfaTd1Qk9kY0pXd0JwZlJCXzFCQjFpZUZJV1dCSU1sVHk5bl8tU2ZZc1BGc093bG9PS0l4eGRTd09YNkZNVUhOODdiN19rci00dzdiYUR2emVWVGhzQnNNdU1Mcll4ZmtnS0lEbFd4bjJ1Vk1xQ0x0Q1FySEE?oc=5)
+
+2026-12-13
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb1preUM2TkJzT1ZoTm1fNlFDNE5kNEFFY2hNLVU2T2dIb2k4MGRKM09UV0dHOEVfaTd1Qk9kY0pXd0JwZlJCXzFCQjFpZUZJV1dCSU1sVHk5bl8tU2ZZc1BGc093bG9PS0l4eGRTd09YNkZNVUhOODdiN19rci00dzdiYUR2emVWVGhzQnNNdU1Mcll4ZmtnS0lEbFd4bjJ1Vk1xQ0x0Q1FySEE?oc=5)
+
+---
+
+### [Breast cancer: MRI shows which patients can skip radiotherapy after surgery](https://news.google.com/rss/articles/CBMimwFBVV95cUxOR0JmanhVTEpqR2FvdmVVeF9WTC1mMjVmbFY2NThIdWh6UnBnTzBQQmtOaFBHZzlPNmVDaHRkeFM0ZnNuTzRVVElJZ1UydjFmVnBENEVPdUxFQ1pWTXVyVExsQjc4TERiR2MxaVNhRFZKMzhBaFl0WS1iSEFrVFJHcWFYRjJDb01EbTh0YmI4TGJBY1BTN3V6a2dLVQ?oc=5)
+
+2026-12-13
+
+Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxOR0JmanhVTEpqR2FvdmVVeF9WTC1mMjVmbFY2NThIdWh6UnBnTzBQQmtOaFBHZzlPNmVDaHRkeFM0ZnNuTzRVVElJZ1UydjFmVnBENEVPdUxFQ1pWTXVyVExsQjc4TERiR2MxaVNhRFZKMzhBaFl0WS1iSEFrVFJHcWFYRjJDb01EbTh0YmI4TGJBY1BTN3V6a2dLVQ?oc=5)
+
+---
+
+### [As the Guardian’s advice columnist I know words can heal – and harm. Why didn’t the doctor who told me I had breast cancer? - The Guardian](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmwzMkk1U3NsSEc2MVVua0IwTFJfb25yTE5JYzJ1djdiOHJYWWxHSE1oeFh3LU04bmRWOHVxdVB2WGJmOEFpOUpiM2w0Y3E1S1JDeGxNOWsyOHpqLV9mQWlTby1sUjBWTzJXc0FOcldMNUhiWmFaQXpNa1RhVmJTVFExNEo0cF9DTVMyZWdwZHJwc3h6RWdLUGFXWkJqYkh0ZW02bXY2eWFNaW5vOWV0OEFWQnR3UnNIS0E2aE11YUVSRWFSakZyTXVmM25WSlJKZEI0Vm5wWmk?oc=5)
+
+2026-12-13
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmwzMkk1U3NsSEc2MVVua0IwTFJfb25yTE5JYzJ1djdiOHJYWWxHSE1oeFh3LU04bmRWOHVxdVB2WGJmOEFpOUpiM2w0Y3E1S1JDeGxNOWsyOHpqLV9mQWlTby1sUjBWTzJXc0FOcldMNUhiWmFaQXpNa1RhVmJTVFExNEo0cF9DTVMyZWdwZHJwc3h6RWdLUGFXWkJqYkh0ZW02bXY2eWFNaW5vOWV0OEFWQnR3UnNIS0E2aE11YUVSRWFSakZyTXVmM25WSlJKZEI0Vm5wWmk?oc=5)
+
+---
+
 ### [Sophia's Story: Grief and Wonder: My Life With MBC - Breast Cancer.org](https://news.google.com/rss/articles/CBMib0FVX3lxTE5tUTNnRUpuUUJZWWlud0pTNEdtcHRxVDEyYXRScXRJaUZqSEhGdXFpWjMzV0RLVzVxalppd3JzYk8wVlBnYnd3X0dOMHlKY0hnTXZRZVJxYU1mdnlIRmtTOTlUT1ZIUGFJbXBHc280Zw?oc=5)
 
 2026-12-13
 
 Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMib0FVX3lxTE5tUTNnRUpuUUJZWWlud0pTNEdtcHRxVDEyYXRScXRJaUZqSEhGdXFpWjMzV0RLVzVxalppd3JzYk8wVlBnYnd3X0dOMHlKY0hnTXZRZVJxYU1mdnlIRmtTOTlUT1ZIUGFJbXBHc280Zw?oc=5)
+
+---
+
+### [Neoadjuvant T-DXd Monotherapy Yields Lower pCR Rate Than SOC Therapy in Stage I-II HER2+ Breast Cancer](https://news.google.com/rss/articles/CBMiygFBVV95cUxOV2hYMG5kNkNSdkd6a1JrbjN1TFBWa2tTYzR3WFBWT0NQSHZfYXRkc3ZGY3pvQ016SmxJdU0tZEp6dFFJVjI0MVlSekhqcVUwYkVmeTYzb0s2N21USS0zanpLQ3FHbVhxZFlLZGFSc3RsNzhHUUZsRGREZkxabEtTazZFYUJxNmNBZjJwWG1hYVl5YVpNdVZBdFppLWplNVZqZ2VYeXQ4OVZjc1pFa1d1TFZXY2lXYzlycXNWay1ZS0ExamFZY2doRmZR?oc=5)
+
+2026-12-13
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMiygFBVV95cUxOV2hYMG5kNkNSdkd6a1JrbjN1TFBWa2tTYzR3WFBWT0NQSHZfYXRkc3ZGY3pvQ016SmxJdU0tZEp6dFFJVjI0MVlSekhqcVUwYkVmeTYzb0s2N21USS0zanpLQ3FHbVhxZFlLZGFSc3RsNzhHUUZsRGREZkxabEtTazZFYUJxNmNBZjJwWG1hYVl5YVpNdVZBdFppLWplNVZqZ2VYeXQ4OVZjc1pFa1d1TFZXY2lXYzlycXNWay1ZS0ExamFZY2doRmZR?oc=5)
+
+---
+
+### [8th Symposium on Primary Breast Cancer in Older Women 2027](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tdHFtVGxVQlJFQnVuMnN2Y2pBZE1YU3E1YUxmZExPcnVDeFJJVGxXaUVyUGF6RmMyNTlpbUlIWlJfWmJ6a2ZHVEp3Qm10ZGk3WXk2ek9qQVlGLXd6WnlvVi00Y01LMUE?oc=5)
+
+2026-12-12
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tdHFtVGxVQlJFQnVuMnN2Y2pBZE1YU3E1YUxmZExPcnVDeFJJVGxXaUVyUGF6RmMyNTlpbUlIWlJfWmJ6a2ZHVEp3Qm10ZGk3WXk2ek9qQVlGLXd6WnlvVi00Y01LMUE?oc=5)
 
 ---
 
@@ -77,11 +125,35 @@ Source: [Facebook](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZmxaNVN2
 
 ---
 
+### [Comparative analysis of female breast cancer burden in China along the global sociodemographic gradient: risk attribution, decomposition, and age-period-cohort evidence from GBD 2021](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFhtenBuWWYxU3NmOXhtXzVqcHdCT1JRQmthY1gwUm5EaXRMbWVjYlJrcTdfSmFuY2ZNVjZ6MlNBaVJEem50Y1VYRXFmTkFsRm9Fd0pwRUtHdHl5Z3loblZrNDFQTVYyQWVSOWU0aHJZOVExYkpMcV9RdEJyQ3FIQktoMElPOERSWTlUTUpJaVJJcW5jZ1ZRX3lGOW9CaWxJckVUc20yMTA2eE5pU1JSdEFLT2o?oc=5)
+
+2026-12-12
+
+Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFhtenBuWWYxU3NmOXhtXzVqcHdCT1JRQmthY1gwUm5EaXRMbWVjYlJrcTdfSmFuY2ZNVjZ6MlNBaVJEem50Y1VYRXFmTkFsRm9Fd0pwRUtHdHl5Z3loblZrNDFQTVYyQWVSOWU0aHJZOVExYkpMcV9RdEJyQ3FIQktoMElPOERSWTlUTUpJaVJJcW5jZ1ZRX3lGOW9CaWxJckVUc20yMTA2eE5pU1JSdEFLT2o?oc=5)
+
+---
+
+### [Giredestrant Plus Everolimus Doubles Complete ctDNA Clearance in ESR1-Mutated Breast Cancer - Pharmacy Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlNSMTNEd0h6OFNDWFRDd3E2UkloV0k4WjRHRWxodjV4N1BZTHdCN2V5VEtRTjNQaHd5VHNHeWxLXzBMZGxDcnlqSkY5WTdvMVY3azFsTV9rdDc3dGN4Vng0eEVlX0RrY3ZkWU5NczFWMkMyYjc0Z2VoMlZBLVpiNXJDM1Y5d0RXRTU5SDB1cTJtamdLeGw1Mko2SndNY195U1JUQlYzMm5xVFlLbERhWnJNLUdMTEU2Tnp0MFZCaS1NWHBG?oc=5)
+
+2026-12-12
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlNSMTNEd0h6OFNDWFRDd3E2UkloV0k4WjRHRWxodjV4N1BZTHdCN2V5VEtRTjNQaHd5VHNHeWxLXzBMZGxDcnlqSkY5WTdvMVY3azFsTV9rdDc3dGN4Vng0eEVlX0RrY3ZkWU5NczFWMkMyYjc0Z2VoMlZBLVpiNXJDM1Y5d0RXRTU5SDB1cTJtamdLeGw1Mko2SndNY195U1JUQlYzMm5xVFlLbERhWnJNLUdMTEU2Tnp0MFZCaS1NWHBG?oc=5)
+
+---
+
 ### [Olubukola Ayodele: Are We Ready to Rethink Breast Cancer Treatment Strategies?](https://news.google.com/rss/articles/CBMidkFVX3lxTE5vVGlQVUQ1OTBhMDZyLWZvaDVveUJwNDROQjhXNGZISzAtdWZMYjQwajhYTjZKTEFsc1NDTS1VU0NtOVU0Y1E1bjNBcXAtUnh0c2t0VlRXZWYzMGZha3d0SEJFTnQ0X0dwQTl2Y2c0UGhrc3lwNlE?oc=5)
 
 2026-12-12
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTE5vVGlQVUQ1OTBhMDZyLWZvaDVveUJwNDROQjhXNGZISzAtdWZMYjQwajhYTjZKTEFsc1NDTS1VU0NtOVU0Y1E1bjNBcXAtUnh0c2t0VlRXZWYzMGZha3d0SEJFTnQ0X0dwQTl2Y2c0UGhrc3lwNlE?oc=5)
+
+---
+
+### [Isabella Drumond: Body Weight May Influence T-DXd Tolerability in Breast Cancer](https://news.google.com/rss/articles/CBMidkFVX3lxTFBfOXBuaDd0eVFibVZXMXNTa3lGcTJ5cFlQeENqdFBCakxXdHB6MFlPcC1qUENqaUNVS2lpNWpDVFhVb25tVnJXRXlGYkFkN2VjX1VidmRZUHJoNV9sekJORkhydnBUX0Z2c0tzVi1UQkd1MEVZY0E?oc=5)
+
+2026-12-12
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTFBfOXBuaDd0eVFibVZXMXNTa3lGcTJ5cFlQeENqdFBCakxXdHB6MFlPcC1qUENqaUNVS2lpNWpDVFhVb25tVnJXRXlGYkFkN2VjX1VidmRZUHJoNV9sekJORkhydnBUX0Z2c0tzVi1UQkd1MEVZY0E?oc=5)
 
 ---
 
@@ -277,6 +349,14 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE4xUldpelZ
 
 ---
 
+### [From breakfast cereal to chocolate, genetic research reveals different links to breast cancer](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV1J4dFVHZjlGUGhlQ3FLNmYxbE42amRpZ2tITXhqOHhyT29peU4xM1FJaFMyeVpkb2dYd0V6Smk0QWtJOEZnX1BGcDlGVDNYVHVEcE14cXZpbkJPSUpEMk5BRm1xS3FiQ1ItdkVhQndia2hnMXB2VUIzV2g5U0FIZFFlZURUQUVSakZXaEJfdTFLWXkyazA5VXQ2dHB4c2Z1X1llcGROSS1NNDZzc1VTUlA1MUhqSklDZ3FHMEZxQ2RjMUR6ZXJ4Y09aTFg4OXpHTm1xSXpIWQ?oc=5)
+
+2026-12-09
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV1J4dFVHZjlGUGhlQ3FLNmYxbE42amRpZ2tITXhqOHhyT29peU4xM1FJaFMyeVpkb2dYd0V6Smk0QWtJOEZnX1BGcDlGVDNYVHVEcE14cXZpbkJPSUpEMk5BRm1xS3FiQ1ItdkVhQndia2hnMXB2VUIzV2g5U0FIZFFlZURUQUVSakZXaEJfdTFLWXkyazA5VXQ2dHB4c2Z1X1llcGROSS1NNDZzc1VTUlA1MUhqSklDZ3FHMEZxQ2RjMUR6ZXJ4Y09aTFg4OXpHTm1xSXpIWQ?oc=5)
+
+---
+
 ### [Bruker Lab Gains CAP Accreditation, CLIA Certification for Breast Cancer Assay - Clinical Lab Products](https://news.google.com/rss/articles/CBMiswFBVV95cUxOaDlqdDZweWFPRUpPT2dLMW42V0NkNXpBbklXY2F0YTIwZl9KNXlBMGVtOHBhdnFoU1ZIMDg1VVN5cDZhTTBZRkxZQzZkalJqdm9PYUk5TkxuUFZvSjJGLWpNUHpaRDJqZHg3NmpORHc4QzZYZDdjVlhhaWdjX0dfNHFvUjRHbTFuTGFmRHpnbXpQSHRLTVZrRVBFZ1V0UFBRNjE5cDNEOGZ2cWNvU0h1bVBoaw?oc=5)
 
 2026-12-08
@@ -378,86 +458,6 @@ Source: [Yahoo News UK](https://news.google.com/rss/articles/CBMiekFVX3lxTE5vWGd
 2026-12-04
 
 Source: [The New York Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ05sVlJ0WHVkbVQyd24tM3cxY3EwcFRvcUs0YXY1YmJVRENGd2IyTUNqcnhXWnUwOFlnaTh6WmVuUEFtSDhTS0N0ZG9YRF9Qalhwb01TMkhXWG5lSHpLSGNfemtfbGtTRW5zeVF0dVBTM19ELTQzUGNEQlNubmNGZDg4cktyNkla?oc=5)
-
----
-
-### [Fighting breast cancer — personally and in the lab - Harvard Gazette](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc2hCSUtncnNpSF90aUpTNUhnZUJaSWdoclRwdmROM29DeDN1dGFJTlk1TlpuV0JHX3Y4WTJ0VGw4bGZoeFlxUUhMOFZyUHJWNV9BMUxMTW9UdVZ0VnNyVnFFUFVESnU2OTE1ajF0VjRWN3hnWVdJUko5V09BWVRwSU1XUURzVWtNSlg3bnlFTVl1NHFFRzR2M3V0SHk?oc=5)
-
-2026-12-04
-
-Source: [Harvard Gazette](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc2hCSUtncnNpSF90aUpTNUhnZUJaSWdoclRwdmROM29DeDN1dGFJTlk1TlpuV0JHX3Y4WTJ0VGw4bGZoeFlxUUhMOFZyUHJWNV9BMUxMTW9UdVZ0VnNyVnFFUFVESnU2OTE1ajF0VjRWN3hnWVdJUko5V09BWVRwSU1XUURzVWtNSlg3bnlFTVl1NHFFRzR2M3V0SHk?oc=5)
-
----
-
-### [Thomasina Miers: breast cancer and how I’m getting through it - The Times](https://news.google.com/rss/articles/CBMinwFBVV95cUxORXdwU0JLS2Fzd1hIOEZXQXFuWjBJR3dFZW55NHI1WENacFFIelB0bmdHVFpvSlpEN3luR3hKYjJDUXJzWkQ5MHdfWE9Yd1NMb3prSzdzVTZ4WkpnQTlOMU9IczBYWURlbENLYzJjaVp5UWt2QzUxeDBPTmpFamVIcHRud1c0Q1hucl82U3ZKaHRod01kMFIyb2wtUUZlNUE?oc=5)
-
-2026-12-04
-
-Source: [The Times](https://news.google.com/rss/articles/CBMinwFBVV95cUxORXdwU0JLS2Fzd1hIOEZXQXFuWjBJR3dFZW55NHI1WENacFFIelB0bmdHVFpvSlpEN3luR3hKYjJDUXJzWkQ5MHdfWE9Yd1NMb3prSzdzVTZ4WkpnQTlOMU9IczBYWURlbENLYzJjaVp5UWt2QzUxeDBPTmpFamVIcHRud1c0Q1hucl82U3ZKaHRod01kMFIyb2wtUUZlNUE?oc=5)
-
----
-
-### [Jaclyn Smith on Life After Breast Cancer: “Don’t Postpone Happiness”](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HQVFQNXJBZXJUeExRa2J2QThvOGV4cXA2UVBYSV9SYkFXTEJtTWZrQXBmazZ1Yl9vdUdnbDZieGpiQnhubFNCNmotLV9oSzUyUXNEcEl2ME1IRkY3bktySm9hbXY?oc=5)
-
-2026-12-04
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HQVFQNXJBZXJUeExRa2J2QThvOGV4cXA2UVBYSV9SYkFXTEJtTWZrQXBmazZ1Yl9vdUdnbDZieGpiQnhubFNCNmotLV9oSzUyUXNEcEl2ME1IRkY3bktySm9hbXY?oc=5)
-
----
-
-### [Blocking a blood-clotting protein may delay aggressive breast cancer spread - Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUXB0cG5yRDA0N2l4UFhhcVoxZkljZFlyLW5sVkxuUGNCLWpXRDhDc1Jja1NNNTMwRzc3R0UwSmlZUm4xS2N1a3J0VUN2XzR5dlFyMFMzYmg5c3Z6eEhJYWp2RE1EUFJkcXNWY2tkdnVwWTUwam9PR0l5c0xUUnVIVG9HVjNqbFlo?oc=5)
-
-2026-12-04
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUXB0cG5yRDA0N2l4UFhhcVoxZkljZFlyLW5sVkxuUGNCLWpXRDhDc1Jja1NNNTMwRzc3R0UwSmlZUm4xS2N1a3J0VUN2XzR5dlFyMFMzYmg5c3Z6eEhJYWp2RE1EUFJkcXNWY2tkdnVwWTUwam9PR0l5c0xUUnVIVG9HVjNqbFlo?oc=5)
-
----
-
-### [Roswell Park Experts Report Latest Breast Cancer Discoveries at SABCS 2026 - Roswell Park Comprehensive Cancer Center](https://news.google.com/rss/articles/CBMivwFBVV95cUxNd0twSGVjZVRTYjAteDV1aU0xQnQ3RXV3VVpxdmJVell1dnlYZXQwWVEtb2ZEaWF1T1FWYzMxbTVFbUdwOW1jdmhSbzdHVnR5c3FiRldONWlYZE1HcDlwYUppQm1Pa2N6Q0Q2MVVibEotVzB6Y2dUUGwzRnlHc2VOT0k4aWJ2em00dTVwb3FxbHEzLUtGZXBUQzI3dmcyZnFJUEZra3pYeGNTenVMRmo0T3VwT3dxMkZsOXE3WDA5dw?oc=5)
-
-2026-12-04
-
-Source: [Roswell Park Comprehensive Cancer Center](https://news.google.com/rss/articles/CBMivwFBVV95cUxNd0twSGVjZVRTYjAteDV1aU0xQnQ3RXV3VVpxdmJVell1dnlYZXQwWVEtb2ZEaWF1T1FWYzMxbTVFbUdwOW1jdmhSbzdHVnR5c3FiRldONWlYZE1HcDlwYUppQm1Pa2N6Q0Q2MVVibEotVzB6Y2dUUGwzRnlHc2VOT0k4aWJ2em00dTVwb3FxbHEzLUtGZXBUQzI3dmcyZnFJUEZra3pYeGNTenVMRmo0T3VwT3dxMkZsOXE3WDA5dw?oc=5)
-
----
-
-### [Advances in the Management of HR+/HER2− Metastatic Breast Cancer: Key Data From the ESMO 2026 Annual Meeting](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTTZDTHRtd2FGNUgtWFcwMEpsLXROLTJrSnU5MmNINHZBdmRWQTdCcEJLWEk1dTE4YkFGa2xLNGRwNExCTm9xMjVXbU9PSk1raUMxX2U0T0gzRGs1bExialpNcENmV3NlLTgxYU5SaHZaTzZsS3BVcGJadTFVaENFYXdxSEcyWmNpMG1UN1ljWVlYZXE4Mm9JUExraFdfZlNVNWY0c3VIZF93QXdLU21FUlNXWGdsOG1nc2ZtMFZpNXZScDJ1aU5Eamg2WHE5MHNkRzhXTUxidU93d2ZpSmRfWnVTN3lQMFo4Y3UwQ1dfQW51U1ROWXlLb3I4c3Q?oc=5)
-
-2026-12-04
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTTZDTHRtd2FGNUgtWFcwMEpsLXROLTJrSnU5MmNINHZBdmRWQTdCcEJLWEk1dTE4YkFGa2xLNGRwNExCTm9xMjVXbU9PSk1raUMxX2U0T0gzRGs1bExialpNcENmV3NlLTgxYU5SaHZaTzZsS3BVcGJadTFVaENFYXdxSEcyWmNpMG1UN1ljWVlYZXE4Mm9JUExraFdfZlNVNWY0c3VIZF93QXdLU21FUlNXWGdsOG1nc2ZtMFZpNXZScDJ1aU5Eamg2WHE5MHNkRzhXTUxidU93d2ZpSmRfWnVTN3lQMFo4Y3UwQ1dfQW51U1ROWXlLb3I4c3Q?oc=5)
-
----
-
-### [Blog: Looking Forward, Even With Uncertainty - Breast Cancer.org](https://news.google.com/rss/articles/CBMia0FVX3lxTE1BLTRTa1FLTDBUeGIya0FUajZUVnFvc0hsV2RTVDJVbF9kNXdaSHh5Z1BFWkV2clhOODFadlhDV3BfSjR3c0gyYkc5ak9Feng1TzdQeWpyXzZqVWRKbkhpSkwxWjJsSG0zbmJj?oc=5)
-
-2026-12-04
-
-Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMia0FVX3lxTE1BLTRTa1FLTDBUeGIya0FUajZUVnFvc0hsV2RTVDJVbF9kNXdaSHh5Z1BFWkV2clhOODFadlhDV3BfSjR3c0gyYkc5ak9Feng1TzdQeWpyXzZqVWRKbkhpSkwxWjJsSG0zbmJj?oc=5)
-
----
-
-### [AI Pathology Test Predicts Breast Cancer Recurrence Risk in 1,700-Patient Study - Clinical Lab Products](https://news.google.com/rss/articles/CBMinAFBVV95cUxOMW5nSnRmTGRCdjlpVHRuVFpkYzd4cHZDU2RmYkU0OUgyNElicUE2RWpXQ3c1aGNSWnNzbFhDeGFMTVVRQVdQTDhCdFA2cTZTSFpzaXFBcXByWDNnMUs1emZDODdpOTlucGJrSnc1RDI5NG0xR0FlLU01LUxUZ0kzTURwa25OVVl4cjAwZ3dtR2ZDcksxazhLMGEzZ0c?oc=5)
-
-2026-12-04
-
-Source: [Clinical Lab Products](https://news.google.com/rss/articles/CBMinAFBVV95cUxOMW5nSnRmTGRCdjlpVHRuVFpkYzd4cHZDU2RmYkU0OUgyNElicUE2RWpXQ3c1aGNSWnNzbFhDeGFMTVVRQVdQTDhCdFA2cTZTSFpzaXFBcXByWDNnMUs1emZDODdpOTlucGJrSnc1RDI5NG0xR0FlLU01LUxUZ0kzTURwa25OVVl4cjAwZ3dtR2ZDcksxazhLMGEzZ0c?oc=5)
-
----
-
-### [A Doctor Says Skin Thickening, Not a Lump, Can Be the First Sign of Lobular Breast Cancer](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUpSNTNmci1SaWRCUXVOS3Q4U19ZdkFPZDlNU0FaMUFIemt3bmw2clNkWS1XUWdCeHBUR2dtNERGNlJNOGFPNEtXdnRDSUkxeml6djRRS2NvQ29tM21MTnJTRTY0cDk0OU1adTV6ajliR0NXbHhlbjZRYXZhUE1ORlFoNUd4emMzazNRWWpHR1AzYm5TUlJwOEZUckxPVi1XMXc?oc=5)
-
-2026-12-04
-
-Source: [GreaterGood](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUpSNTNmci1SaWRCUXVOS3Q4U19ZdkFPZDlNU0FaMUFIemt3bmw2clNkWS1XUWdCeHBUR2dtNERGNlJNOGFPNEtXdnRDSUkxeml6djRRS2NvQ29tM21MTnJTRTY0cDk0OU1adTV6ajliR0NXbHhlbjZRYXZhUE1ORlFoNUd4emMzazNRWWpHR1AzYm5TUlJwOEZUckxPVi1XMXc?oc=5)
-
----
-
-### [How Holistic Care Helped Royal Marsden Patient Hasna de Four Through Triple-Negative Breast Cancer](https://news.google.com/rss/articles/CBMicEFVX3lxTE5MWElhY1c3MER0bDZUNDNNM3c0UnhfX0NydFNVdFNYZjhPMXpxNjdKTktVN1g4LUxXcXRSZVUwV2xyTm44aVBmUjFrRzZTakRxSkpEMjFSZGxRa1VVZGprVDRBRF8yaEFKRkxkX3lwdEc?oc=5)
-
-2026-12-03
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTE5MWElhY1c3MER0bDZUNDNNM3c0UnhfX0NydFNVdFNYZjhPMXpxNjdKTktVN1g4LUxXcXRSZVUwV2xyTm44aVBmUjFrRzZTakRxSkpEMjFSZGxRa1VVZGprVDRBRF8yaEFKRkxkX3lwdEc?oc=5)
 
 ---
 

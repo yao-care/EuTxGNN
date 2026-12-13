@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Grazoprevir with the latest 
 
 ## Related News (50)
 
+### [Roulette mit Kondomen: Aktionstag für Schüler zum Welt-Aids-Tag in den Rosenhof-Kinos](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ1cxU1gtQWtRc192MnBoZHpGeVhDOGtJWGJMNWMxT3cyVFRoZkwxT1hkZXBRYkM0cDdpXzBucVctckZDS3BYdUNWcFVDMVhvV0pfQ1dZNGpSQ1BacnR5MmdRM0dlS0RQVVZBZnQxd2F5aTl4U0xsMHJuenBvTlVBZDFjVTlrZG9ZWXdZTzBnT25HLWFFTTgwR3Vkdkw3a2ZoQWJpN1hLWWFaZkJYVy04WTNuV0pJd1BhV3B4QTlzTW5VVW56c0JqZ0VIV2V4QVJmRjFjOTJvSnk3Y1FFM1JKc0hjU1dRMFR5ZkxJaUln?oc=5)
+
+2026-12-13 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Merkur](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ1cxU1gtQWtRc192MnBoZHpGeVhDOGtJWGJMNWMxT3cyVFRoZkwxT1hkZXBRYkM0cDdpXzBucVctckZDS3BYdUNWcFVDMVhvV0pfQ1dZNGpSQ1BacnR5MmdRM0dlS0RQVVZBZnQxd2F5aTl4U0xsMHJuenBvTlVBZDFjVTlrZG9ZWXdZTzBnT25HLWFFTTgwR3Vkdkw3a2ZoQWJpN1hLWWFaZkJYVy04WTNuV0pJd1BhV3B4QTlzTW5VVW56c0JqZ0VIV2V4QVJmRjFjOTJvSnk3Y1FFM1JKc0hjU1dRMFR5ZkxJaUln?oc=5)
+
+---
+
 ### [Zambia HIV deaths surge after DOGE cuts refuting Musk’s ‘zero dead’ claim - The Independent](https://news.google.com/rss/articles/CBMimAFBVV95cUxONE8xVkJTSXhUXzNWWkQtbXAtTXNyYjgta280LXVRbE1EOUZQdUZxTE1saGEyalRJV3dWVDVzSE9SZ0lpZkQ1ZUNISEVTLUd3dUpuVzFFN0F1RklOZ01nNTV4Y3V0cXpRUXFWX3hqMDRTUnJ3amFOcW44clNhM2Fha1hHSzNHQVBuNHJmNXJIaS0wQlRZNUpjOQ?oc=5)
 
 2026-12-11 <span class="news-indication-tag">AIDS</span>
@@ -531,16 +541,6 @@ Source: [NDR.de](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2Y1ZGNW4zY1
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [ka-news](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNDdLRTFfQlNMcWFKMXFGSXlydTQ0S0xpRUhjQlU1S085Z3pkRzBMZlZ4bEJwWEhrUW5aQzZtNkliSHpXWkRiT2ZxbVY1U2VPR3lObjdEbjVTUXI1R214QTE4U3RfNXJMZk12OEFaTDJjekhJWUhIQkVkdzBXTGU0VldUMkt4TWVLdmZHci15TDROWlBPa1VLdjk5YWYyU3d0RHdVNmNic0VTWURRZ1RveXhTaGd5UHo2ck9ldndsU1UwbzhCLW4yM1hXQlkyaXVRMEp2RHhzM2l3UG5JOFE?oc=5)
-
----
-
-### [Welt-Aids-Tag 2026: Arbeiten mit HIV - ver.di - Vereinte Dienstleistungsgewerkschaft](https://news.google.com/rss/articles/CBMic0FVX3lxTE5kYkxrSDBYMENqYlNkbE9wa2wyLUU5ZG16V3RwYjFCbjNFVUFSNzI0Q1kwRXhCUlhFT20yYVdNVDByNE1iWGpIamdpUnNUd1N5eFZ5UW51SXdNek9INTlyQ0k2Uk8yS2o2WURSalU2RXduZG8?oc=5)
-
-2026-11-30 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [ver.di - Vereinte Dienstleistungsgewerkschaft](https://news.google.com/rss/articles/CBMic0FVX3lxTE5kYkxrSDBYMENqYlNkbE9wa2wyLUU5ZG16V3RwYjFCbjNFVUFSNzI0Q1kwRXhCUlhFT20yYVdNVDByNE1iWGpIamdpUnNUd1N5eFZ5UW51SXdNek9INTlyQ0k2Uk8yS2o2WURSalU2RXduZG8?oc=5)
 
 ---
 

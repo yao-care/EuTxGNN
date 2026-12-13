@@ -3,7 +3,7 @@ layout: default
 title: "intracranial aneurysm (brain aneurysm) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about intracranial aneurysm (brain aneurysm). 22 articles, 1 related drugs."
+description: "Health news about intracranial aneurysm (brain aneurysm). 23 articles, 1 related drugs."
 permalink: /news/brain-aneurysm/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about intracranial aneurysm (brain aneurysm)?">
-<strong>intracranial aneurysm (brain aneurysm)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
+<strong>intracranial aneurysm (brain aneurysm)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “intracranial aneurysm�
 </ul>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [Photon-Counting CT Improves Image Metrics Around Brain Aneurysm Implants](https://news.google.com/rss/articles/CBMingFBVV95cUxQSjFIVko5dlVtVmtsU0JITF9fR0EyS2VOcUxSbmt0VEd4LTRyemVKeXdWN3VKZkFyYXdOdWZoaEJPVk9pQThVNFdkN0VCbW9wYlIyNGJKX2lzc1pKNVU5djZWQkJUQy1iQkh2S2RVU1Z3cnFnY1Y4WGxfNUVCVHhQUV9kUkloQk1hV0pOTmh1TDhUdEhSdDZZTXpRY0JGZw?oc=5)
+
+2026-12-13
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQSjFIVko5dlVtVmtsU0JITF9fR0EyS2VOcUxSbmt0VEd4LTRyemVKeXdWN3VKZkFyYXdOdWZoaEJPVk9pQThVNFdkN0VCbW9wYlIyNGJKX2lzc1pKNVU5djZWQkJUQy1iQkh2S2RVU1Z3cnFnY1Y4WGxfNUVCVHhQUV9kUkloQk1hV0pOTmh1TDhUdEhSdDZZTXpRY0JGZw?oc=5)
+
+---
 
 ### [Amid brain aneurysm scare, acting was Penélope Cruz's 'savior.' Always has been](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNamtpdjFHN0swR29vZEMxMVBQeWctVHdSc2diajJJenkxSGVpeXpFS3VRY1NYT2JOc2hrMy1CSlZkbXpWNUZ0R2l5ZHdFMm9ieG1UX2hzdGpOejIzLVlfVWNxN3ZfX3NxWVpZNGpMMU44TTVkaUFlUlhEb3JmWE51TzQ0RjlmcURuZm1oVzRRWTUyOWtaRjVvdUE4ME9iNmUwTmJxbVp5aDgtVlRDRmprRnBnbVJlRS1zeUQ3bnF6aFlKc1RkNXpIQkVuQWZUV2FPS1NwZU1KaWp0enJ3dGxXNW1n?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>37 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>38 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (38)
+
+### [Photon-Counting CT Improves Image Metrics Around Brain Aneurysm Implants](https://news.google.com/rss/articles/CBMingFBVV95cUxQSjFIVko5dlVtVmtsU0JITF9fR0EyS2VOcUxSbmt0VEd4LTRyemVKeXdWN3VKZkFyYXdOdWZoaEJPVk9pQThVNFdkN0VCbW9wYlIyNGJKX2lzc1pKNVU5djZWQkJUQy1iQkh2S2RVU1Z3cnFnY1Y4WGxfNUVCVHhQUV9kUkloQk1hV0pOTmh1TDhUdEhSdDZZTXpRY0JGZw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQSjFIVko5dlVtVmtsU0JITF9fR0EyS2VOcUxSbmt0VEd4LTRyemVKeXdWN3VKZkFyYXdOdWZoaEJPVk9pQThVNFdkN0VCbW9wYlIyNGJKX2lzc1pKNVU5djZWQkJUQy1iQkh2S2RVU1Z3cnFnY1Y4WGxfNUVCVHhQUV9kUkloQk1hV0pOTmh1TDhUdEhSdDZZTXpRY0JGZw?oc=5)
+
+---
 
 ### [Amid brain aneurysm scare, acting was Penélope Cruz's 'savior.' Always has been](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNamtpdjFHN0swR29vZEMxMVBQeWctVHdSc2diajJJenkxSGVpeXpFS3VRY1NYT2JOc2hrMy1CSlZkbXpWNUZ0R2l5ZHdFMm9ieG1UX2hzdGpOejIzLVlfVWNxN3ZfX3NxWVpZNGpMMU44TTVkaUFlUlhEb3JmWE51TzQ0RjlmcURuZm1oVzRRWTUyOWtaRjVvdUE4ME9iNmUwTmJxbVp5aDgtVlRDRmprRnBnbVJlRS1zeUQ3bnF6aFlKc1RkNXpIQkVuQWZUV2FPS1NwZU1KaWp0enJ3dGxXNW1n?oc=5)
 

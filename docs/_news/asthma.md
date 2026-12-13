@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about asma (asthma). 10 articles, 3 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # asma (asthma) News
@@ -33,6 +33,14 @@ This page brings together the latest health news about “asma” and lists the 
 </div>
 
 ## Related News (10)
+
+### [Quando l’asma grave somiglia a una vasculite, un indizio può arrivare dai capillari delle dita](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPS3FPaDd5TmNybWpxbjd5SGRTS2RoMTFMVm9VUGRHM2FYNUFVYXppeWJ6ajNtb0d2NVYtR0FDalBZcmRHellOQ1E2MHVwRHRka1gyMy01elBDQXhfMkoya2NMRGJUczh3OWJCcm5GR09vM1lUdzVENi1vMTNvdW8zS0thcFBqQWpnWk1uU1pwbU5Da0JGbDZZdVVvRFdWRVNXOFZpSUoyejhVT19wWWlvYVViREY3Skd4dXA1OEtDVzBMR0dZTUJFWmJnQmZCMmN1ZExfMlZ4UndCQ0FYVlpPS2hWdDdUMW8?oc=5)
+
+2026-12-13
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPS3FPaDd5TmNybWpxbjd5SGRTS2RoMTFMVm9VUGRHM2FYNUFVYXppeWJ6ajNtb0d2NVYtR0FDalBZcmRHellOQ1E2MHVwRHRka1gyMy01elBDQXhfMkoya2NMRGJUczh3OWJCcm5GR09vM1lUdzVENi1vMTNvdW8zS0thcFBqQWpnWk1uU1pwbU5Da0JGbDZZdVVvRFdWRVNXOFZpSUoyejhVT19wWWlvYVViREY3Skd4dXA1OEtDVzBMR0dZTUJFWmJnQmZCMmN1ZExfMlZ4UndCQ0FYVlpPS2hWdDdUMW8?oc=5)
+
+---
 
 ### [GLP-1s Ease Asthma Burdens in Individuals With Obesity](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
 
@@ -103,14 +111,6 @@ Source: [JeChange](https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2hzb1NK
 2026-11-18
 
 Source: [20 Minutes](https://news.google.com/rss/articles/CBMiogFBVV95cUxOaVQ3bnhFNGhqeGhObThwdHFuTWt3MXZUSk5Pc01zS05XemJ2cFNRUmI3dWUyQ3lKMExmTkVPcmxuRk5ydzFrVG0tWDc5dmpGT0Jkc3R4cDFWeTE5ZVZySEQ5Z19rY0Z5RzRvNXdZYk92clplRE1ocHV3Vml0eWNKZ1l3VGtidU1PTk9ZanNFcTZqb3FsWFpFclByTmM5RVFEdXc?oc=5)
-
----
-
-### [Les moisissures dans l’air intérieur des logements favorisent l’asthme. Pourtant, ce risque est évitable - Orange Actualités](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZFR1UDJ6NTR6eTU3X2hGQTN4cUxrZ2ZFeFJtZmpreXhwdFdqRURGb1lZTXg3TkJETlBvOWJoUDJndnFSc3dFTmZTaFdvX3FCcV9ZRHh3cTBNcmo0aWRicW5NclFoUVVlS0pFSnZuWTFhaUZEX2NnT3RZQU81R3YwcG4tcVRGLTVBeXZRMVdCaGNiaDJQSVhncC1zOG1RQm5SMzQzdFhEa0JwRGVkWkR3VFZka3oxMUw4UWwtMFB2RDlUSTZZZWdpR0MzRnZZcEl4SndVdGYzS0w1WXNTSklUZ2lsZTJuaVFPV3FUTkxSTGZpVC1mSkNWZEp5Y193Zw?oc=5)
-
-2026-11-13
-
-Source: [Orange Actualités](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZFR1UDJ6NTR6eTU3X2hGQTN4cUxrZ2ZFeFJtZmpreXhwdFdqRURGb1lZTXg3TkJETlBvOWJoUDJndnFSc3dFTmZTaFdvX3FCcV9ZRHh3cTBNcmo0aWRicW5NclFoUVVlS0pFSnZuWTFhaUZEX2NnT3RZQU81R3YwcG4tcVRGLTVBeXZRMVdCaGNiaDJQSVhncC1zOG1RQm5SMzQzdFhEa0JwRGVkWkR3VFZka3oxMUw4UWwtMFB2RDlUSTZZZWdpR0MzRnZZcEl4SndVdGYzS0w1WXNTSklUZ2lsZTJuaVFPV3FUTkxSTGZpVC1mSkNWZEp5Y193Zw?oc=5)
 
 ---
 

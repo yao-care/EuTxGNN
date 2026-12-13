@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Esketamine?">
-<strong>Esketamine</strong> currently has <strong>40 news articles</strong>, with 2 predicted indications.
+<strong>Esketamine</strong> currently has <strong>38 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Esketamine with the latest h
 <p><a href="{{ '/drugs/esketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (38)
 
 ### [IN THE MOUTH Review: Quirky, Surreal Portrait Of Agoraphobia](https://news.google.com/rss/articles/CBMiowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR0gGjAUFVX3lxTE9VUWk1RG96N09TcWlKZXBibXRpdllyVmRGVEtLa0psWGI4WDA2Sk4wQXQxZ05qbkJTdGpSUVNFWnIwV0pjSnl4eVUzaThUUm94VVgtM3gwcmRfVk9uelA2dUVsOUlHNFlUV1BycEcxdVhzTHNWR2g4b0ZrRF9DMDZfNEpoVTBFcUhnbGdoQXFqQ3JJU3g2ejBlbldvbTREcFAtY1E?oc=5)
 
@@ -413,26 +413,6 @@ Source: [El Periódico de España](https://news.google.com/rss/articles/CBMi0AFB
 <span class="news-basis">Link: “dépression” → original (approved) indication</span>
 
 Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWUZJX3I5Zkl1aXdtelpkXzVYbmk3MENLd0tGQUVIR1VYVFJTSnB1Tmg2MEtqQnEyWmRfRzY2Rm85U3NmSEJPMVBVa3ZfcWJHRG5CMjkyRzE1anhkcXNSZnN5OGRqWFNBazZpZHZaUXFEU21LNDc3eV80SS1UNTRBTEtZbHp4SmdWamxrU2x3RnBKcVhaelFXam5Cb0pRNjlsNXVRZDBNMlgzcWZtRFRIY1hfckhzR1JoNndXQW8yRDJHU1NrbDNHc3JVOW1xdm96aUw5eWxqMEY1c0gxemQtbE8xZWlMb2My?oc=5)
-
----
-
-### [El sueño irregular se asocia con más síntomas de depresión y ansiedad](https://news.google.com/rss/articles/CBMickFVX3lxTFBTaHlIYjZkWktiZmRlZENfdFdkSUJCekZWWVota0tmeHZKcWVMbHJLTUw1TWhnWUV4SEstZmtUbXZwNDJTNVQ0M3lvZ3pMVzNnRFJPVDJ5ZGdSMFZ2ak81aEM3djN4N28wd3hWUUdSalVHQQ?oc=5)
-
-2026-11-13 <span class="news-indication-tag">depresión</span>
-
-<span class="news-basis">Link: “depresión” → original (approved) indication</span>
-
-Source: [https://fomoera.com/](https://news.google.com/rss/articles/CBMickFVX3lxTFBTaHlIYjZkWktiZmRlZENfdFdkSUJCekZWWVota0tmeHZKcWVMbHJLTUw1TWhnWUV4SEstZmtUbXZwNDJTNVQ0M3lvZ3pMVzNnRFJPVDJ5ZGdSMFZ2ak81aEM3djN4N28wd3hWUUdSalVHQQ?oc=5)
-
----
-
-### [Congreso Nacional de Psiquiatría: La depresión es frecuente en el Alzheimer, incluso en etapas previas a su diagnóstico - IM Médico](https://news.google.com/rss/articles/CBMivAFBVV95cUxNV2VHZmZfZnFtNnRqY3I2dG03NXluYnJuTXZmZW5ocHhfbHJTdlE0Rm0zaTZ2aV9MdTRSRzFQSmJQSmlYS0FjQ2Mta0ZhbHNPYjNIVy1ERl9qTmFCd0xhU1RfTWN6c0tIVzBjT3h3ZTBPTjZsc2pjTVYzaXZ4dzUzeFd3ZXRiVGpNNnp0aWxjSXhUVnhpdk9JNXhKREFHZ2tJOENSTkFIU3FnUHpTb2l4TFFTVldUZWlqbGFQcdIBtwFBVV95cUxOeEt6R0VibmhES3NuNlBBX24tUWxFNkh1UWZ2bTJ1YkJQWkYzcmVCYmVuNkVLZDRvWXU2Uk85TzZXUTF6blAzTTd5NWpUZmpKM1NVMk9xYUk5eXJYc2x4SHNjbWhoWU9VRnl1Q2d5ZW1hX1FzMWdlNE5JbGRUMmtDdkJORWFETDRKdUN5dnVWVktWc0d6ZzU4ZVRWRjhaQWJaUF92TUp5aGxGUVJ2OFA2TFBaVGtSaUE?oc=5)
-
-2026-11-13 <span class="news-indication-tag">depresión</span>
-
-<span class="news-basis">Link: “depresión” → original (approved) indication</span>
-
-Source: [IM Médico](https://news.google.com/rss/articles/CBMivAFBVV95cUxNV2VHZmZfZnFtNnRqY3I2dG03NXluYnJuTXZmZW5ocHhfbHJTdlE0Rm0zaTZ2aV9MdTRSRzFQSmJQSmlYS0FjQ2Mta0ZhbHNPYjNIVy1ERl9qTmFCd0xhU1RfTWN6c0tIVzBjT3h3ZTBPTjZsc2pjTVYzaXZ4dzUzeFd3ZXRiVGpNNnp0aWxjSXhUVnhpdk9JNXhKREFHZ2tJOENSTkFIU3FnUHpTb2l4TFFTVldUZWlqbGFQcdIBtwFBVV95cUxOeEt6R0VibmhES3NuNlBBX24tUWxFNkh1UWZ2bTJ1YkJQWkYzcmVCYmVuNkVLZDRvWXU2Uk85TzZXUTF6blAzTTd5NWpUZmpKM1NVMk9xYUk5eXJYc2x4SHNjbWhoWU9VRnl1Q2d5ZW1hX1FzMWdlNE5JbGRUMmtDdkJORWFETDRKdUN5dnVWVktWc0d6ZzU4ZVRWRjhaQWJaUF92TUp5aGxGUVJ2OFA2TFBaVGtSaUE?oc=5)
 
 ---
 

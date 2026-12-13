@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Fidaxomicin?">
-<strong>Fidaxomicin</strong> currently has <strong>26 news articles</strong>, with 9 predicted indications.
+<strong>Fidaxomicin</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Fidaxomicin with the latest 
 <p><a href="{{ '/drugs/fidaxomicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (28)
+
+### [Dried roach made from a personal catch caused botulism in Mykolaiv region](https://news.google.com/rss/articles/CBMitgFBVV95cUxPR3BNOGRkNENGblUwYUZ1NDJCU2NtUlE5RzAxZ1RjNjhqSkVwZVp0T0hYQzM3UlBIeTJkLWQwZ1c2VHpNZ2t5UkhBdVZEdXVWdXVESlVPOVRXbC14OHk5MS0zQzg4WXk3TVNqc3hyVi1UckZFaGVUSkp1RGFEbHJxZjIxbmRIdko1NkszalpicEYwejE1dm5pV1NVVmZXUFR4QzFhdVpTdm5TVEV5d0RTODVRdHRBZw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [Корабелов.ІНФО](https://news.google.com/rss/articles/CBMitgFBVV95cUxPR3BNOGRkNENGblUwYUZ1NDJCU2NtUlE5RzAxZ1RjNjhqSkVwZVp0T0hYQzM3UlBIeTJkLWQwZ1c2VHpNZ2t5UkhBdVZEdXVWdXVESlVPOVRXbC14OHk5MS0zQzg4WXk3TVNqc3hyVi1UckZFaGVUSkp1RGFEbHJxZjIxbmRIdko1NkszalpicEYwejE1dm5pV1NVVmZXUFR4QzFhdVpTdm5TVEV5d0RTODVRdHRBZw?oc=5)
+
+---
+
+### [FDA Posts Nationwide Bakreu Dried Fish Recall Over Botulism Concerns](https://news.google.com/rss/articles/CBMiigFBVV95cUxObUJEN2k0aVFhMTJzYjVIN1doRlNVLVBxZmw2MURKeU5sZHVzWjFqMUZZMk1WSzJhZFVlaGtSSDdTT09HUkl3X2ZTSW04QW4zbl9TcDFLcExRU2h1Rl9mQTVJY21jSVpGTVFhQUZkNUxpTTVqWmNPR1l6TE9tSFpMd3dmUTVIUE44NkE?oc=5)
+
+2026-12-13 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [SuaraTimur](https://news.google.com/rss/articles/CBMiigFBVV95cUxObUJEN2k0aVFhMTJzYjVIN1doRlNVLVBxZmw2MURKeU5sZHVzWjFqMUZZMk1WSzJhZFVlaGtSSDdTT09HUkl3X2ZTSW04QW4zbl9TcDFLcExRU2h1Rl9mQTVJY21jSVpGTVFhQUZkNUxpTTVqWmNPR1l6TE9tSFpMd3dmUTVIUE44NkE?oc=5)
+
+---
 
 ### [Michigan Parents Say Their 10-Day-Old Son Missed Feedings, Then Turned Gray on the Highway. Doctors Found a Rare Type of Botulism, and He Had Never Had Honey - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAJBVV95cUxPSGNBZ3lfQVZHZjBsLUxnMGl3ekFpUm1CRXMtMlRQNWdjQ3BPaEZPQTNhT08yRVpuZWdNZTAzcldxQlJZNEZxZUQyQ0NYSEpGSDh5SlpFTmFSWExOYlZwNGFEUVptbnJIVHBNQlZRUzdNMzA4NnM0SGtCMDdlUklmU3luZ3NtVnh6R2lQc0hvbzgxNWkzM1ZzRnRUbjE0cE96VGVpeUVqdXpQNF9xaVp0YlFnbFBINmJFRmpZVjRhRnM4R2UtM2ZqcmNtbWkyQ0hRd1VpNERyeGRwRjVmd1F3RFZiby1qbGt0bFFjTWhzc1lrQlBBQ0hORzZ1TlJaTGZ6MVFGd0ZDd0d3bmtwZ2tXTXQ1WFBXbGpYQlVvMUYxdnBmQVg0bTdqS1VCWFlQTmFRRExCSGpibXQxN1pfUkwyYQ?oc=5)
 

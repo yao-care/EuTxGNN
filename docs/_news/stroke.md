@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Schlaganfall (stroke) News"
+title: "ictus (stroke) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Schlaganfall (stroke). 50 articles, 1 related drugs."
+description: "Health news about ictus (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
 last_modified_at: 2026-12-13
 ---
 
-# Schlaganfall (stroke) News
+# ictus (stroke) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Schlaganfall (stroke)?">
-<strong>Schlaganfall (stroke)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about ictus (stroke)?">
+<strong>ictus (stroke)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Schlaganfall” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “ictus” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,38 @@ This page brings together the latest health news about “Schlaganfall” and li
 </div>
 
 ## Related News (50)
+
+### [ChatGPT si accorge di un ictus dai messaggi di un 60enne: "Il tuo modo di scrivere mi preoccupa, cerca subito aiuto"](https://news.google.com/rss/articles/CBMinAFBVV95cUxQeGJ6NV9mdXBJY0YxaEFjQXZPVUVva2RySW5SY3hnVFZlOWE2cFN0VC1JS1VNSEJ6Q1U4OXZpZkF4WHZrOVhMWnJMTVNoblBjdnJEWVNXdHJ5RTBLVS1mdXFBSWFsUzIwektxTWNPWVhzdG0ySS1LZTFJNGQ1Q0hzWmYtdFR1MV81aF9xWC1IQXcyZUs4UmdOOV9rTXDSAWhBVV95cUxNVTFwYXBIYkRXbzZkNWdwUzNwRUJrWVp0eWJqUGE1WE5lUEtEWHRoM0Ntc0RfQXBVNDluV0hULWFaV1FRQkNHNVFBN19Gb1NST09xd0RtQTNPN2Y4c01sWFdfeGlEUmlSUw?oc=5)
+
+2026-12-13
+
+Source: [Tgcom24](https://news.google.com/rss/articles/CBMinAFBVV95cUxQeGJ6NV9mdXBJY0YxaEFjQXZPVUVva2RySW5SY3hnVFZlOWE2cFN0VC1JS1VNSEJ6Q1U4OXZpZkF4WHZrOVhMWnJMTVNoblBjdnJEWVNXdHJ5RTBLVS1mdXFBSWFsUzIwektxTWNPWVhzdG0ySS1LZTFJNGQ1Q0hzWmYtdFR1MV81aF9xWC1IQXcyZUs4UmdOOV9rTXDSAWhBVV95cUxNVTFwYXBIYkRXbzZkNWdwUzNwRUJrWVp0eWJqUGE1WE5lUEtEWHRoM0Ntc0RfQXBVNDluV0hULWFaV1FRQkNHNVFBN19Gb1NST09xd0RtQTNPN2Y4c01sWFdfeGlEUmlSUw?oc=5)
+
+---
+
+### [El ictus deja de ser cosa de mayores: los casos en jóvenes adultos se duplican en dos décadas - Diario de Noticias de Álava](https://news.google.com/rss/articles/CBMimwFBVV95cUxOOEJISkY3R2VTSnVSTDdlWkVldFFkNktobXpERE8wSW51SEIzaWtZRnF5YjJfc2FqWmhveEdOd1hBTHo1aWVpVUdXbTNxS01RSjB2Mmp6UWJDXzVhYWFQTDg4NV91eDg4VWs3azA0NUpYanhqVDExdkRQcDlZb1hCRXJfQm9vbkJqM0M1TmdZMGhvVURRa0tTU3BPTdIBoAFBVV95cUxQWTBKblhsNkVJSTh6Rmw4aWRZU2xMSHNjX3VXcll5RHVNTGVUWm52TWdMb0U3SVd6QWZKZEhScy1HNUxyY3ZVWkU2S2F4RFAxU3NfdTNvN29FQmVYVUlta2lRZW8tcTRrcUtxVXpHTE1IRFhfOERRUUFlb0gxWnNmNGJxQVY4NjV0dkJlOWpfZkM2V1VQSXNrc1FEalZ2VU9L?oc=5)
+
+2026-12-13
+
+Source: [Diario de Noticias de Álava](https://news.google.com/rss/articles/CBMimwFBVV95cUxOOEJISkY3R2VTSnVSTDdlWkVldFFkNktobXpERE8wSW51SEIzaWtZRnF5YjJfc2FqWmhveEdOd1hBTHo1aWVpVUdXbTNxS01RSjB2Mmp6UWJDXzVhYWFQTDg4NV91eDg4VWs3azA0NUpYanhqVDExdkRQcDlZb1hCRXJfQm9vbkJqM0M1TmdZMGhvVURRa0tTU3BPTdIBoAFBVV95cUxQWTBKblhsNkVJSTh6Rmw4aWRZU2xMSHNjX3VXcll5RHVNTGVUWm52TWdMb0U3SVd6QWZKZEhScy1HNUxyY3ZVWkU2S2F4RFAxU3NfdTNvN29FQmVYVUlta2lRZW8tcTRrcUtxVXpHTE1IRFhfOERRUUFlb0gxWnNmNGJxQVY4NjV0dkJlOWpfZkM2V1VQSXNrc1FEalZ2VU9L?oc=5)
+
+---
+
+### [Ictus dei piccoli vasi, un indizio nella carotide si associa alle tracce che la risonanza trova nel cervello](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPR3FZRzU0d19lYkNtWFBRYkNTS3BPd05ydXdwNlU0M1VqZ3Joek9GMjlPb2lPZEhjekthLUVPaE1qMjZ2NEV5dHBjM1V2VmNncjBqcmNiRmdFbzdVcl8tdHVFaU03SXlwTkNJaGxHbGg4ZG85bW9qTmd0MW9YYzV4b0lwRmFrSUhFSDVkcGpRNnRvb2JlVjA4T3I0U19GVnViY015ejk5YmRkNnlQT2ZfVHhuOHpKamh6dE5UdWhOcWVNSlgyRTUtV29VenBkQkNZa0NidHIyalFSWDVNcEFPX053TEt2QkZ0MWV2UHk5MkUyZm1ucHpOb0ZTaw?oc=5)
+
+2026-12-13
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPR3FZRzU0d19lYkNtWFBRYkNTS3BPd05ydXdwNlU0M1VqZ3Joek9GMjlPb2lPZEhjekthLUVPaE1qMjZ2NEV5dHBjM1V2VmNncjBqcmNiRmdFbzdVcl8tdHVFaU03SXlwTkNJaGxHbGg4ZG85bW9qTmd0MW9YYzV4b0lwRmFrSUhFSDVkcGpRNnRvb2JlVjA4T3I0U19GVnViY015ejk5YmRkNnlQT2ZfVHhuOHpKamh6dE5UdWhOcWVNSlgyRTUtV29VenBkQkNZa0NidHIyalFSWDVNcEFPX053TEt2QkZ0MWV2UHk5MkUyZm1ucHpOb0ZTaw?oc=5)
+
+---
+
+### [Guía ACC/AHA 2026 de prevención primaria cardiovascular: qué cambia y en qué difiere de la guía ESC 2021](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQmpIY29XY3pVZDgxQkhlVERrYXdkUWVtOTctQkY5bHFTdVNORjB5eG9qeVhZQTFLQnJlVWFuMDlVRHpVVkdJekgtSEhBVXZta3N1U0VlZU1CcFA1LW9BSmtOT3hYY3dad1FaRl84Z0VkU3A1dkt5Z3IzcFQzbktvQmp6ZXoxQWlxUW1YeDQtZzljUjh2ZVM5b1VDUlZkb1JZd29N?oc=5)
+
+2026-12-12
+
+Source: [CardioTeca](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQmpIY29XY3pVZDgxQkhlVERrYXdkUWVtOTctQkY5bHFTdVNORjB5eG9qeVhZQTFLQnJlVWFuMDlVRHpVVkdJekgtSEhBVXZta3N1U0VlZU1CcFA1LW9BSmtOT3hYY3dad1FaRl84Z0VkU3A1dkt5Z3IzcFQzbktvQmp6ZXoxQWlxUW1YeDQtZzljUjh2ZVM5b1VDUlZkb1JZd29N?oc=5)
+
+---
 
 ### [Kaffee als Schutz vor Schlaganfall? Studie zeigt ideale Tagesmenge - Hamburger Abendblatt](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ3FCQ2E1RlJHNU9saTE4WEVBN3NDQ0JZalpTV0hDUUM3MFpERXlTUjQ3cWRVLUNRR3pqWFN6MTBqQWZiSjUyR05GRjF0VlU3QTFLdERiLW1ETDBySGhhNFBRRlBhcHB6MnQ1U014UlFCZjVfOHhlc2tVTlloeFhzT1Nycmc1ZnNsLXlGSFJWYzY2YVhabU1icnNUZUo0bXREdUpldFZIUDU5bmFLNVVsMUtSSjVWMDZQQUhPaUY1YlN2UnM4ZS0wVw?oc=5)
 
@@ -109,6 +141,14 @@ Source: [FOCUS+](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZi1KTWhqM2
 2026-12-11
 
 Source: [DottNet](https://news.google.com/rss/articles/CBMixgFBVV95cUxNa2J6VmU1S2pGSE9lY1BNbEl6YjMxMmQ5R29vWFpFY3RCcy1YbkpnT1BnZFk0LUlQRzhVQmVPd0dRRWxzb0RZVktxMERNMWxKdUZhZ0ZvMkNkUVZkWHV2bGNBT3N1aGY3dDFHdjcyU0tCdXhIb3ZxdUhPZkNER1o1OU5xRElydEVzS1l1Q0xMSXBjNDVVVFZtM3B0M2VxYVZLV29VYjJpY0dOdTJvaHZYZGU3dlB4N3BNWGxiX0h5aVlzY3BvbHc?oc=5)
+
+---
+
+### [Petition · Scan First, Don't Dismiss: Fix Stroke Protocols in Queensland Emergency Departments - Australia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTVMVnVoN2thMzVSakFzdjhONVc2d3A2d0F5eDVCNG9kVHlQSGlCWUJ6dUtYX2g1eFNhZVpibEI1UVM0aURVUGVHRGNJZ2JhNlFnQzc2S0x2bEJDWFZFOWhEZ1lDU1BSREN0NW5iUU1QZ05DY3pOaGk5bWZHcFBxaTdreC0zTEZ4Zk5WaHc4S25SN2xsNUhfaXVKYXVBWlBoTXBmQ0lUd083QQ?oc=5)
+
+2026-12-11
+
+Source: [Change.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTVMVnVoN2thMzVSakFzdjhONVc2d3A2d0F5eDVCNG9kVHlQSGlCWUJ6dUtYX2g1eFNhZVpibEI1UVM0aURVUGVHRGNJZ2JhNlFnQzc2S0x2bEJDWFZFOWhEZ1lDU1BSREN0NW5iUU1QZ05DY3pOaGk5bWZHcFBxaTdreC0zTEZ4Zk5WaHc4S25SN2xsNUhfaXVKYXVBWlBoTXBmQ0lUd083QQ?oc=5)
 
 ---
 
@@ -389,46 +429,6 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMihgJBVV95cUxOYUZa
 2026-12-02
 
 Source: [Healthline](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ0RidzA0eDE2eEdYR1pSMTF4Z1ZoUWtvcXhIWE9YeVA4OTRDM1VXLUxJcTFid2VJakxnUVhKODR6Q2FXOHdkVE5QYW5VQ2ZxdEljYm02d19vSFpGU056U050Uk90MHpzLWNsNHdOQ0s4VXdJTWhnSGgwQXctWEI5aWFaa3RhZ0ZKLXFldGg1S05JQW5jMXc?oc=5)
-
----
-
-### [La hipertensión durante el embarazo duplica el riesgo de sufrir un infarto o un ictus años después](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGlxbnExQ1lNTjJJV3I4TUZ0bFFEZ0toYXhESW5ENTZjSXcyeThySFZOSHhDc2R1OHFQRXh2SFFaVHJMMl9NZmRWblRJSmxkWUh6YThaU2VwdDdDQ1JYUzRNVVY0Qk1FVjFJenltYVVBYlp4aXA0bjA4X1pRM3ZRdnRMbjBJblhzLVRwQWdEOUtZMS03MHJyVzJZdFk?oc=5)
-
-2026-12-02
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGlxbnExQ1lNTjJJV3I4TUZ0bFFEZ0toYXhESW5ENTZjSXcyeThySFZOSHhDc2R1OHFQRXh2SFFaVHJMMl9NZmRWblRJSmxkWUh6YThaU2VwdDdDQ1JYUzRNVVY0Qk1FVjFJenltYVVBYlp4aXA0bjA4X1pRM3ZRdnRMbjBJblhzLVRwQWdEOUtZMS03MHJyVzJZdFk?oc=5)
-
----
-
-### [Early Enteral Nutrition May Aid Short-Term Severe Stroke Recovery, Review Finds](https://news.google.com/rss/articles/CBMipgFBVV95cUxQeVhmSW8tMVI1R0VJbjVKTkh0bDY5aWViZjAwVXBfZGdib2ZQOU5TWVZxaWE1czN2SjZCa2VxbmN6SjRrVUJpMGZTa1RiR3NHUjlqaEI1azMzYXZkSlNxeTI3eDZUelhPTDVsYkc3VTJMbXdHZ2dMTVlkenpIbV9YLUROOWFvdktFS1FQSk5xVzl5RmZFRF9UaDhzX2VhZ00yRnMyOEVn?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQeVhmSW8tMVI1R0VJbjVKTkh0bDY5aWViZjAwVXBfZGdib2ZQOU5TWVZxaWE1czN2SjZCa2VxbmN6SjRrVUJpMGZTa1RiR3NHUjlqaEI1azMzYXZkSlNxeTI3eDZUelhPTDVsYkc3VTJMbXdHZ2dMTVlkenpIbV9YLUROOWFvdktFS1FQSk5xVzl5RmZFRF9UaDhzX2VhZ00yRnMyOEVn?oc=5)
-
----
-
-### [NIMHANS AI Spectral CT Facility for Faster Stroke Diagnosis - Voice of Healthcare](https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUp3aGJDeVJNMjVqMF9LbEJpMklTMzlQLTNjVHlLS281MmtjUHlPcVExVW5mX2czQkthRVAyVXpUOTJTamJoaGhFeWx2U2J1T0tFb3JJOGpFeHRpbzdBR1BCNmtqMS1yeFEwbC1NZnpWOTR1ODVwTXM3ZHN0MXFkUnBnWVprUWdBenpiVS1KbEs?oc=5)
-
-2026-12-02
-
-Source: [Voice of Healthcare](https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUp3aGJDeVJNMjVqMF9LbEJpMklTMzlQLTNjVHlLS281MmtjUHlPcVExVW5mX2czQkthRVAyVXpUOTJTamJoaGhFeWx2U2J1T0tFb3JJOGpFeHRpbzdBR1BCNmtqMS1yeFEwbC1NZnpWOTR1ODVwTXM3ZHN0MXFkUnBnWVprUWdBenpiVS1KbEs?oc=5)
-
----
-
-### [CatBoost Tops External Evaluation for MAKE30 in Hemorrhagic Stroke ICU Patients](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1dsQ1A4QThOaGh2VTJ1dzZjTTNNMzg2Zkw4RVRpbDZXQVZhYnp6OFZvdDROdXBJTm5qUG5Lb0pmdXNFNkNhS3ZUM1IyZ2F4UEVWdjhjY1FGb2diNktwT1l1NTRfV2NOUWl4WWJnSWRRcW4zemRrWFhzVDRQaVZyQ2NFV2pQTU1JdHdDcXM4cTh6aGJhelAtTHctQjhsTTRFMWJ2dmZQVQ?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1dsQ1A4QThOaGh2VTJ1dzZjTTNNMzg2Zkw4RVRpbDZXQVZhYnp6OFZvdDROdXBJTm5qUG5Lb0pmdXNFNkNhS3ZUM1IyZ2F4UEVWdjhjY1FGb2diNktwT1l1NTRfV2NOUWl4WWJnSWRRcW4zemRrWFhzVDRQaVZyQ2NFV2pQTU1JdHdDcXM4cTh6aGJhelAtTHctQjhsTTRFMWJ2dmZQVQ?oc=5)
-
----
-
-### [Preeclampsia e hipertensión gestacional: el riesgo para el corazón que puede aparecer años después del parto](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNenZyWVlHSUc1V3JSUUtHTml0Ym1sWjFDR2kxclNGdDZQOWsxNDJyM0NMZ3RyLW1iMmwyTmdQQjRNUVRMUGw3R1FMRDFOY05jMUljel9zbTlSY1A4SlZ5eU54dXpuekIxeXViMFZCbGJIeVR6NEU5dWVqOFFPRkN0YmxlUFJ5YnlSSEM1SWlqRmlFcFo1ZFNrTlk5bWdlRmxCME5RSG9Fbkt3M0NEclVEYVo2NUJvUW1UcWFWNnFrVHhSLUJRNEJFRllHeTgzd1Z6V3locFNhUVdJRllINlNj?oc=5)
-
-2026-12-02
-
-Source: [Infosalus](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNenZyWVlHSUc1V3JSUUtHTml0Ym1sWjFDR2kxclNGdDZQOWsxNDJyM0NMZ3RyLW1iMmwyTmdQQjRNUVRMUGw3R1FMRDFOY05jMUljel9zbTlSY1A4SlZ5eU54dXpuekIxeXViMFZCbGJIeVR6NEU5dWVqOFFPRkN0YmxlUFJ5YnlSSEM1SWlqRmlFcFo1ZFNrTlk5bWdlRmxCME5RSG9Fbkt3M0NEclVEYVo2NUJvUW1UcWFWNnFrVHhSLUJRNEJFRllHeTgzd1Z6V3locFNhUVdJRllINlNj?oc=5)
 
 ---
 

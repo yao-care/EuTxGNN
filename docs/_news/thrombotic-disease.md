@@ -3,7 +3,7 @@ layout: default
 title: "blood clots (thrombotic disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about blood clots (thrombotic disease). 21 articles, 2 related drugs."
+description: "Health news about blood clots (thrombotic disease). 23 articles, 2 related drugs."
 permalink: /news/thrombotic-disease/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about blood clots (thrombotic disease)?">
-<strong>blood clots (thrombotic disease)</strong> currently has <strong>21 news articles</strong> and 2 related drugs.
+<strong>blood clots (thrombotic disease)</strong> currently has <strong>23 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,29 @@ This page brings together the latest health news about “blood clots” and lis
 </ul>
 </div>
 
-## Related News (21)
+## Related News (23)
+
+### [Eating on a GLP-1; blood clots; visual impairment](https://news.google.com/rss/articles/CBMipAFBVV95cUxPMXRuQVZpdGNVTTFMdE9XdnNMZzItNkdKWEJhRVhlNFdlX2ZxcTFGQmJXajNiclA5dE0wMzltdzNJM0FEVWVabHVEdFJrQS1rRUtkVXJNenAtOUJnZjhzN1NQaXJnSEI4Yi1JdmpVaDFjUnFnc3UtTGpUZWw2d2tONmxOVW83N1g1Ym9Ob3hmcG1EY2Z2RFFuV1dWcWVtSWxaazZPSw?oc=5)
+
+2026-12-13
+
+Source: [WRVO](https://news.google.com/rss/articles/CBMipAFBVV95cUxPMXRuQVZpdGNVTTFMdE9XdnNMZzItNkdKWEJhRVhlNFdlX2ZxcTFGQmJXajNiclA5dE0wMzltdzNJM0FEVWVabHVEdFJrQS1rRUtkVXJNenAtOUJnZjhzN1NQaXJnSEI4Yi1JdmpVaDFjUnFnc3UtTGpUZWw2d2tONmxOVW83N1g1Ym9Ob3hmcG1EY2Z2RFFuV1dWcWVtSWxaazZPSw?oc=5)
+
+---
 
 ### [Serena Williams Addresses Life-Threatening Blood Clots, Rivalry With Venus in 'Intimate' New Documentary - Parade Magazine](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNS1HWE9iaVRNTWw4dHpUVmJjU0RhZE41dmZReFlqeWtiNTlJeFI0U2wtdEJCVWJfbURSZ1BVeGR5ekUxVEdIVmFucExaLTNSUnhPeGNFZ1JsQ052eXBodnlLMHFaRG1CeTIwQzZ6dHpreXZFVFNUcDBsdWtRRU8tN1BTOUE0QQ?oc=5)
 
 2026-12-12
 
 Source: [Parade Magazine](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNS1HWE9iaVRNTWw4dHpUVmJjU0RhZE41dmZReFlqeWtiNTlJeFI0U2wtdEJCVWJfbURSZ1BVeGR5ekUxVEdIVmFucExaLTNSUnhPeGNFZ1JsQ052eXBodnlLMHFaRG1CeTIwQzZ6dHpreXZFVFNUcDBsdWtRRU8tN1BTOUE0QQ?oc=5)
+
+---
+
+### [Eagles coach defends handling of Jalen Hurts' blood clots diagnosis - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTlNNlhoNDNFMUwtZDhrR1ZVWHByRDU4TXZ6cUFlbnlxVUxRbFdmWTdrdmdNVzl2bmkxV0JCY2FSUHNRd2FSdThQRktpaUxNc2NkYjNieGdIRmZFblhhbks0clZJaGFjd3hCNGtsc1N3dy1nU2YtUXNmcW1jTkhTY0RfcjhHblB2MElhekhoa255cXg2RFHSAZsBQVVfeXFMUHdZSWNmRHhfeEpNek55eDFrdzY1MnJMcC1PWjcxVmg4R3dLbDdhTTlDcWgyenl0ZnJhYkdnX2xuRzYyNkJBX3A5a3FyN2QyY1BXZFhhWGZWMkNGcG9mTU9HMWp6dnUxLXBNaXZsaW11VzNBTnppQUFkVURMRXpETnpQSzFQX09xUDZ0cEJBbHQ1OE5iUmRqQkh3N2c?oc=5)
+
+2026-12-11
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTlNNlhoNDNFMUwtZDhrR1ZVWHByRDU4TXZ6cUFlbnlxVUxRbFdmWTdrdmdNVzl2bmkxV0JCY2FSUHNRd2FSdThQRktpaUxNc2NkYjNieGdIRmZFblhhbks0clZJaGFjd3hCNGtsc1N3dy1nU2YtUXNmcW1jTkhTY0RfcjhHblB2MElhekhoa255cXg2RFHSAZsBQVVfeXFMUHdZSWNmRHhfeEpNek55eDFrdzY1MnJMcC1PWjcxVmg4R3dLbDdhTTlDcWgyenl0ZnJhYkdnX2xuRzYyNkJBX3A5a3FyN2QyY1BXZFhhWGZWMkNGcG9mTU9HMWp6dnUxLXBNaXZsaW11VzNBTnppQUFkVURMRXpETnpQSzFQX09xUDZ0cEJBbHQ1OE5iUmRqQkh3N2c?oc=5)
 
 ---
 
