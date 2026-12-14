@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about AIDS (hiv infectious disease). 50 articles, 27 related drugs."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # AIDS (hiv infectious disease) News
@@ -61,6 +61,14 @@ This page brings together the latest health news about “AIDS” and lists the 
 </div>
 
 ## Related News (50)
+
+### [Hiv, i casi tornano a crescere. Oltre 900 i pazienti in carico - Il Giornale di Vicenza](https://news.google.com/rss/articles/CBMixgFBVV95cUxOaS1JaUJ5aHJUSE16RjFqMjFLZW5ZN0VGVXU4T3pTdUpqeHM3RXBqYm9uQVZCUG1ZMVU5YnN2VU5aVjl5RVdBS21Yb3NwMy1BeG43WjJCc2dLc1RXVGg1QnFXb3FSclFYRDlqMWh1SUJyZlJEaGhKTUZMOTJtclk3bGhqZWg3aERfaGkxZnlzSDA2T3o4aVpwWGN6YndYVFNWV1JWakZKMEhCa2hodHM2NFRLeUtTTWlhYXlCNlMyeHRvc0U1TmfSAcsBQVVfeXFMTTVSc2RmSjhBZHRVREo3bGNNcEVhZlA1ZFl6YVlVSlNKM25Dd2dJY29iU0JTTmUwZnBUN2lzdkt3ZE81ZFdqWkhnaVg0amN2czJ2bGp2czVOMjdCR1F6dXJXaktwaC0zdFZPR2p2OEx1ekRLMmp1OG1hdG5sRUhDaGhwbE43V3pjcEJiWE9pM1JqNWU5MGRDZVYtWWN1Vmx6ZmlzZ3VkM2dIQmxqT256aXUwaTI0R2docTE0aXJFc0hSdWtzcGQxU1oxNEE?oc=5)
+
+2026-12-14
+
+Source: [Il Giornale di Vicenza](https://news.google.com/rss/articles/CBMixgFBVV95cUxOaS1JaUJ5aHJUSE16RjFqMjFLZW5ZN0VGVXU4T3pTdUpqeHM3RXBqYm9uQVZCUG1ZMVU5YnN2VU5aVjl5RVdBS21Yb3NwMy1BeG43WjJCc2dLc1RXVGg1QnFXb3FSclFYRDlqMWh1SUJyZlJEaGhKTUZMOTJtclk3bGhqZWg3aERfaGkxZnlzSDA2T3o4aVpwWGN6YndYVFNWV1JWakZKMEhCa2hodHM2NFRLeUtTTWlhYXlCNlMyeHRvc0U1TmfSAcsBQVVfeXFMTTVSc2RmSjhBZHRVREo3bGNNcEVhZlA1ZFl6YVlVSlNKM25Dd2dJY29iU0JTTmUwZnBUN2lzdkt3ZE81ZFdqWkhnaVg0amN2czJ2bGp2czVOMjdCR1F6dXJXaktwaC0zdFZPR2p2OEx1ekRLMmp1OG1hdG5sRUhDaGhwbE43V3pjcEJiWE9pM1JqNWU5MGRDZVYtWWN1Vmx6ZmlzZ3VkM2dIQmxqT256aXUwaTI0R2docTE0aXJFc0hSdWtzcGQxU1oxNEE?oc=5)
+
+---
 
 ### [Roulette mit Kondomen: Aktionstag für Schüler zum Welt-Aids-Tag in den Rosenhof-Kinos](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ1cxU1gtQWtRc192MnBoZHpGeVhDOGtJWGJMNWMxT3cyVFRoZkwxT1hkZXBRYkM0cDdpXzBucVctckZDS3BYdUNWcFVDMVhvV0pfQ1dZNGpSQ1BacnR5MmdRM0dlS0RQVVZBZnQxd2F5aTl4U0xsMHJuenBvTlVBZDFjVTlrZG9ZWXdZTzBnT25HLWFFTTgwR3Vkdkw3a2ZoQWJpN1hLWWFaZkJYVy04WTNuV0pJd1BhV3B4QTlzTW5VVW56c0JqZ0VIV2V4QVJmRjFjOTJvSnk3Y1FFM1JKc0hjU1dRMFR5ZkxJaUln?oc=5)
 
@@ -451,14 +459,6 @@ Source: [NDR.de](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2Y1ZGNW4zY1
 2026-11-30
 
 Source: [ka-news](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNDdLRTFfQlNMcWFKMXFGSXlydTQ0S0xpRUhjQlU1S085Z3pkRzBMZlZ4bEJwWEhrUW5aQzZtNkliSHpXWkRiT2ZxbVY1U2VPR3lObjdEbjVTUXI1R214QTE4U3RfNXJMZk12OEFaTDJjekhJWUhIQkVkdzBXTGU0VldUMkt4TWVLdmZHci15TDROWlBPa1VLdjk5YWYyU3d0RHdVNmNic0VTWURRZ1RveXhTaGd5UHo2ck9ldndsU1UwbzhCLW4yM1hXQlkyaXVRMEp2RHhzM2l3UG5JOFE?oc=5)
-
----
-
-### [Welt-Aids-Tag 2026: Arbeiten mit HIV - ver.di - Vereinte Dienstleistungsgewerkschaft](https://news.google.com/rss/articles/CBMic0FVX3lxTE5kYkxrSDBYMENqYlNkbE9wa2wyLUU5ZG16V3RwYjFCbjNFVUFSNzI0Q1kwRXhCUlhFT20yYVdNVDByNE1iWGpIamdpUnNUd1N5eFZ5UW51SXdNek9INTlyQ0k2Uk8yS2o2WURSalU2RXduZG8?oc=5)
-
-2026-11-30
-
-Source: [ver.di - Vereinte Dienstleistungsgewerkschaft](https://news.google.com/rss/articles/CBMic0FVX3lxTE5kYkxrSDBYMENqYlNkbE9wa2wyLUU5ZG16V3RwYjFCbjNFVUFSNzI0Q1kwRXhCUlhFT20yYVdNVDByNE1iWGpIamdpUnNUd1N5eFZ5UW51SXdNek9INTlyQ0k2Uk8yS2o2WURSalU2RXduZG8?oc=5)
 
 ---
 

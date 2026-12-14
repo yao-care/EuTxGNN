@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Busulfan. 10 predicted indications."
 permalink: /news/busulfan/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Busulfan News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Busulfan with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Hiv, i casi tornano a crescere. Oltre 900 i pazienti in carico - Il Giornale di Vicenza](https://news.google.com/rss/articles/CBMixgFBVV95cUxOaS1JaUJ5aHJUSE16RjFqMjFLZW5ZN0VGVXU4T3pTdUpqeHM3RXBqYm9uQVZCUG1ZMVU5YnN2VU5aVjl5RVdBS21Yb3NwMy1BeG43WjJCc2dLc1RXVGg1QnFXb3FSclFYRDlqMWh1SUJyZlJEaGhKTUZMOTJtclk3bGhqZWg3aERfaGkxZnlzSDA2T3o4aVpwWGN6YndYVFNWV1JWakZKMEhCa2hodHM2NFRLeUtTTWlhYXlCNlMyeHRvc0U1TmfSAcsBQVVfeXFMTTVSc2RmSjhBZHRVREo3bGNNcEVhZlA1ZFl6YVlVSlNKM25Dd2dJY29iU0JTTmUwZnBUN2lzdkt3ZE81ZFdqWkhnaVg0amN2czJ2bGp2czVOMjdCR1F6dXJXaktwaC0zdFZPR2p2OEx1ekRLMmp1OG1hdG5sRUhDaGhwbE43V3pjcEJiWE9pM1JqNWU5MGRDZVYtWWN1Vmx6ZmlzZ3VkM2dIQmxqT256aXUwaTI0R2docTE0aXJFc0hSdWtzcGQxU1oxNEE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Il Giornale di Vicenza](https://news.google.com/rss/articles/CBMixgFBVV95cUxOaS1JaUJ5aHJUSE16RjFqMjFLZW5ZN0VGVXU4T3pTdUpqeHM3RXBqYm9uQVZCUG1ZMVU5YnN2VU5aVjl5RVdBS21Yb3NwMy1BeG43WjJCc2dLc1RXVGg1QnFXb3FSclFYRDlqMWh1SUJyZlJEaGhKTUZMOTJtclk3bGhqZWg3aERfaGkxZnlzSDA2T3o4aVpwWGN6YndYVFNWV1JWakZKMEhCa2hodHM2NFRLeUtTTWlhYXlCNlMyeHRvc0U1TmfSAcsBQVVfeXFMTTVSc2RmSjhBZHRVREo3bGNNcEVhZlA1ZFl6YVlVSlNKM25Dd2dJY29iU0JTTmUwZnBUN2lzdkt3ZE81ZFdqWkhnaVg0amN2czJ2bGp2czVOMjdCR1F6dXJXaktwaC0zdFZPR2p2OEx1ekRLMmp1OG1hdG5sRUhDaGhwbE43V3pjcEJiWE9pM1JqNWU5MGRDZVYtWWN1Vmx6ZmlzZ3VkM2dIQmxqT256aXUwaTI0R2docTE0aXJFc0hSdWtzcGQxU1oxNEE?oc=5)
+
+---
 
 ### [Roulette mit Kondomen: Aktionstag für Schüler zum Welt-Aids-Tag in den Rosenhof-Kinos](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ1cxU1gtQWtRc192MnBoZHpGeVhDOGtJWGJMNWMxT3cyVFRoZkwxT1hkZXBRYkM0cDdpXzBucVctckZDS3BYdUNWcFVDMVhvV0pfQ1dZNGpSQ1BacnR5MmdRM0dlS0RQVVZBZnQxd2F5aTl4U0xsMHJuenBvTlVBZDFjVTlrZG9ZWXdZTzBnT25HLWFFTTgwR3Vkdkw3a2ZoQWJpN1hLWWFaZkJYVy04WTNuV0pJd1BhV3B4QTlzTW5VVW56c0JqZ0VIV2V4QVJmRjFjOTJvSnk3Y1FFM1JKc0hjU1dRMFR5ZkxJaUln?oc=5)
 
@@ -531,16 +541,6 @@ Source: [RomaToday](https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUNjWVR
 <span class="news-basis">Link: “myelodysplastic syndrome” → predicted indication “myelodysplastic syndrome” (L1)</span>
 
 Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMingFBVV95cUxNbVJEMXBzc1NidXBvczM2ZVE0M05MeER4X3EtTzBGUy00Z3hfU0NSTEdTVl82bWhCTWI5RjhYR2dqVk1DekdMV2FqbENMV1VteWxFdzBIcmJ2b0w1ay11dEhCWEk0dnRTRGpnUEpkOG5rdzdTU2NoVmYtZnpLMVZCUGRaekZlTzBDZUNqaks3bU1XRkhsSHhERjJKZG1DUQ?oc=5)
-
----
-
-### [World AIDS Day: Progress Isn’t Enough Without Access for All - Good Morning Kashmir](https://news.google.com/rss/articles/CBMioAFBVV95cUxPd3RQeTY3RnJtZm5qVUIxRkdnNGI0enM4azgzMGRmOTZKU0hJa3hNTzBkbkI3QXhMdExnRnlzQ1NZeGtLbTBoaVFydUhaSjBvSXMxWEVoUmlhS2tENlp5c1hXY2FyenRQdzJVV3R6THE3S2h6Q1hsRzd5Umx1M0FzT3dCd2R3X2ZxcVBfdGFNQ3VUOHc2ZzBoLUtyZDBlS1ds?oc=5)
-
-2026-11-30 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Good Morning Kashmir](https://news.google.com/rss/articles/CBMioAFBVV95cUxPd3RQeTY3RnJtZm5qVUIxRkdnNGI0enM4azgzMGRmOTZKU0hJa3hNTzBkbkI3QXhMdExnRnlzQ1NZeGtLbTBoaVFydUhaSjBvSXMxWEVoUmlhS2tENlp5c1hXY2FyenRQdzJVV3R6THE3S2h6Q1hsRzd5Umx1M0FzT3dCd2R3X2ZxcVBfdGFNQ3VUOHc2ZzBoLUtyZDBlS1ds?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Prilocaine. 10 predicted indications."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
 # Prilocaine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 </div>
 
 ## Related News (30)
+
+### [Is It Okay to Use Self-Tanners if You Have Atopic Dermatitis? - Yahoo Health](https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1lINnFaU2d4VER3cU5zYVZLT2JYUkk2bC1FUU5xUFRFQlFEd20wVkVvajJXaWVBVzlFNmw1OHZoTE54MkJXbkFEVnREVkdrTUpLNWsxcHJiRl85RThjRTlxVnlIeE1Ld1JoMUp2blFCSm5jRnU2MkR3LVVXN29Vem55Uk96WkFJVEtla0dzNlRucjRNSTJ0NVN2bi0xc29ZSU1tNDgwQW5VOGkzNmNsOGpWQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1lINnFaU2d4VER3cU5zYVZLT2JYUkk2bC1FUU5xUFRFQlFEd20wVkVvajJXaWVBVzlFNmw1OHZoTE54MkJXbkFEVnREVkdrTUpLNWsxcHJiRl85RThjRTlxVnlIeE1Ld1JoMUp2blFCSm5jRnU2MkR3LVVXN29Vem55Uk96WkFJVEtla0dzNlRucjRNSTJ0NVN2bi0xc29ZSU1tNDgwQW5VOGkzNmNsOGpWQQ?oc=5)
+
+---
 
 ### [Child Still Itching Despite Medication... Consider ‘This Condition’ Instead of Atopic Dermatitis](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
 
@@ -331,16 +341,6 @@ Source: [NeedToKnow.co.uk](https://news.google.com/rss/articles/CBMidEFVX3lxTE16
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaUFYanQ2NUFUUTRMZGhGZjJ4aHlwNk1Jam1NQlVxUjRJUWYwY2k0QWRzZnJqWkFhdV9SWkQtX1JESDJaekIxWk9PaXhkRGR1Z2lrcU80ODhCVnpuRUk1elFybXl1NC05YU81S2tDZ1ZzNmwyR2V4QURSQnkzbEt4Ni1LcWhPNmM?oc=5)
-
----
-
-### [Uni explores link between migraines and hallucinations](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yY3hoNklEWVdHTUhxZnlZU040Q3FJbzJRU0FzVEFGWVVCWURKYWx6WVlrNDBsLWZ4MDUtcHo3NDVFZnNUeFVoMnRlRHhuay0yTG9WOXg3WGw4cFBpRmc?oc=5)
-
-2026-11-14 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yY3hoNklEWVdHTUhxZnlZU040Q3FJbzJRU0FzVEFGWVVCWURKYWx6WVlrNDBsLWZ4MDUtcHo3NDVFZnNUeFVoMnRlRHhuay0yTG9WOXg3WGw4cFBpRmc?oc=5)
 
 ---
 

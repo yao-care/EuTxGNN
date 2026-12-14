@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cabazitaxel. 10 predicted indications."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Cabazitaxel News
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 <li>sickle cell-hemoglobin d disease syndrome</li>
 <li>HIV infectious disease</li>
 <li>hyperthyroidism</li>
-<li>neuroblastoma</li>
+<li class="indication-matched">neuroblastoma<span class="indication-tag">📰 neuroblastoma</span></li>
 <li>rheumatoid arthritis</li>
 </ul></li>
 </ul>
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 </div>
 
 ## Related News (50)
+
+### [Novaremed Reports Complete Tumor Regression with Nispomeben in a Preclinical Neuroblastoma Study - The Manila Times](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUWl3d0c3T0RYVmZlaW1ZZTlhMzA1Y0JPaTFXeWt6RGZ0ZDFseFp1d2M0Zm5qNXBkVjN0SFZOUHRNVy00QWZWUjhiUjY4YjY4TTcwazU5WXFOZXczemo0aGpNd2h3VnFxR21pNFh1b3pDQ1VYWjUyU2FqWE15VHVyNGpqQWkxeVRoZFA0aUJZYjAteGdSVjhCaWsydTlEQmlTTUZCSTAtTVZhekFtZlZxZS1qbEpTeEtUQ2JKQWc2NV91cjV3QmVQOVY4bzRlWENoTmhqUDZhTFk3UF8xTFRhUGFub1FXNzlLRklJdWVRZHNCbjRVTEs1YTQwQVh2UmvSAYQCQVVfeXFMUDNFTGg4S05KN3hRd0N0N0lZY2QtWEtaNjZmUmVtU0tjYXRUT0llX0x6UXRxdW1abW5FbC1SbVFyNDNXZHdGYzZhREwwY2FTdEdWNDdzZ3l4bW5nQ0hNSFVQc015R2tqWWc3RmZqcnFKZGtIcEczLVMyV2dzZWxCdDhxOHpfLVBGaTduY3JzdVV6dWpXS1lkUmtXNHNHekxDZVp5Q1JoTURhUUh6X3JXMTlKRk0xUEx6U1hmWGJrMFhDeVgtcnpDWGxUaVlYNHBoa3NFYUVqZldLVXB3VGYwX0M5aTlpWjFsYVRzb290UlA5WUxtQklPV0JnUmlkaUpyZERHdDA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUWl3d0c3T0RYVmZlaW1ZZTlhMzA1Y0JPaTFXeWt6RGZ0ZDFseFp1d2M0Zm5qNXBkVjN0SFZOUHRNVy00QWZWUjhiUjY4YjY4TTcwazU5WXFOZXczemo0aGpNd2h3VnFxR21pNFh1b3pDQ1VYWjUyU2FqWE15VHVyNGpqQWkxeVRoZFA0aUJZYjAteGdSVjhCaWsydTlEQmlTTUZCSTAtTVZhekFtZlZxZS1qbEpTeEtUQ2JKQWc2NV91cjV3QmVQOVY4bzRlWENoTmhqUDZhTFk3UF8xTFRhUGFub1FXNzlLRklJdWVRZHNCbjRVTEs1YTQwQVh2UmvSAYQCQVVfeXFMUDNFTGg4S05KN3hRd0N0N0lZY2QtWEtaNjZmUmVtU0tjYXRUT0llX0x6UXRxdW1abW5FbC1SbVFyNDNXZHdGYzZhREwwY2FTdEdWNDdzZ3l4bW5nQ0hNSFVQc015R2tqWWc3RmZqcnFKZGtIcEczLVMyV2dzZWxCdDhxOHpfLVBGaTduY3JzdVV6dWpXS1lkUmtXNHNHekxDZVp5Q1JoTURhUUh6X3JXMTlKRk0xUEx6U1hmWGJrMFhDeVgtcnpDWGxUaVlYNHBoa3NFYUVqZldLVXB3VGYwX0M5aTlpWjFsYVRzb290UlA5WUxtQklPV0JnUmlkaUpyZERHdDA?oc=5)
+
+---
+
+### [Hiv, i casi tornano a crescere. Oltre 900 i pazienti in carico - Il Giornale di Vicenza](https://news.google.com/rss/articles/CBMixgFBVV95cUxOaS1JaUJ5aHJUSE16RjFqMjFLZW5ZN0VGVXU4T3pTdUpqeHM3RXBqYm9uQVZCUG1ZMVU5YnN2VU5aVjl5RVdBS21Yb3NwMy1BeG43WjJCc2dLc1RXVGg1QnFXb3FSclFYRDlqMWh1SUJyZlJEaGhKTUZMOTJtclk3bGhqZWg3aERfaGkxZnlzSDA2T3o4aVpwWGN6YndYVFNWV1JWakZKMEhCa2hodHM2NFRLeUtTTWlhYXlCNlMyeHRvc0U1TmfSAcsBQVVfeXFMTTVSc2RmSjhBZHRVREo3bGNNcEVhZlA1ZFl6YVlVSlNKM25Dd2dJY29iU0JTTmUwZnBUN2lzdkt3ZE81ZFdqWkhnaVg0amN2czJ2bGp2czVOMjdCR1F6dXJXaktwaC0zdFZPR2p2OEx1ekRLMmp1OG1hdG5sRUhDaGhwbE43V3pjcEJiWE9pM1JqNWU5MGRDZVYtWWN1Vmx6ZmlzZ3VkM2dIQmxqT256aXUwaTI0R2docTE0aXJFc0hSdWtzcGQxU1oxNEE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Il Giornale di Vicenza](https://news.google.com/rss/articles/CBMixgFBVV95cUxOaS1JaUJ5aHJUSE16RjFqMjFLZW5ZN0VGVXU4T3pTdUpqeHM3RXBqYm9uQVZCUG1ZMVU5YnN2VU5aVjl5RVdBS21Yb3NwMy1BeG43WjJCc2dLc1RXVGg1QnFXb3FSclFYRDlqMWh1SUJyZlJEaGhKTUZMOTJtclk3bGhqZWg3aERfaGkxZnlzSDA2T3o4aVpwWGN6YndYVFNWV1JWakZKMEhCa2hodHM2NFRLeUtTTWlhYXlCNlMyeHRvc0U1TmfSAcsBQVVfeXFMTTVSc2RmSjhBZHRVREo3bGNNcEVhZlA1ZFl6YVlVSlNKM25Dd2dJY29iU0JTTmUwZnBUN2lzdkt3ZE81ZFdqWkhnaVg0amN2czJ2bGp2czVOMjdCR1F6dXJXaktwaC0zdFZPR2p2OEx1ekRLMmp1OG1hdG5sRUhDaGhwbE43V3pjcEJiWE9pM1JqNWU5MGRDZVYtWWN1Vmx6ZmlzZ3VkM2dIQmxqT256aXUwaTI0R2docTE0aXJFc0hSdWtzcGQxU1oxNEE?oc=5)
+
+---
 
 ### [Woman Diagnosed With Stage 3 Breast Cancer at 49 Recalls First Symptoms: ‘Just Not Right’](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZnV5SEV1TWYyWDQzeDdVVTc4N1c3b3owWWZlOEM0QnVmZnFBeElodHhZOUxyalhzV2xZbTZ3V25oUzlMUDFfbDFLME1weXhvcFF4dnlSMkxGNEJuRktrbjM0OFkwUGlCVVR0ZzFNbm9wa20wUDlGVzN5YXZ0SDNuSXpaVDM4eGRfLVlFSVMzR185Z3RJTm9Xa0hjaVlfX2Z5Z0tOazNJOE5sV3Jl?oc=5)
 
@@ -533,26 +553,6 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaGd
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Mount Sinai](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaEJabUhXS0c2MGRLOHBhZHZwVTJ6dHBvc3JUUWdEb21YSUdUVE5aY0NZVjlCRXhSOU5RZXNNLTViRDJpNjdzZmVsbzRET1VUM28wNTNjTVZzN1YxcGZMRmhWMmRvMFVzSG1zeFpwYkIxVUJEckpYQVMtMWxEbGxvUThDYTJGRzFqRGlBd0Nta2FkRGFBcHlja2ZtYzZYclY5Nkp0aGlDZktxZ0FZdG56Q0xybWZTZVhNQW9oZW05dmFqYnk1OWZGdlRqcmRMbl9jNnlmaHVhYw?oc=5)
-
----
-
-### [Techiman records 1,055 new HIV cases as 5,000-plus remain on treatment](https://news.google.com/rss/articles/CBMiyAFBVV95cUxONEx5TzRSb2o4TUdIR1lndmcxN2FRLWVKNEZFUkRiRVU4MmlOLS05V1ZVZHpvdlZDdWVVSzMxS2gyLW9YeG1FWkJEQnZMQnR1NU0yY21RT2ZBTDNLaDRiRHAwRlduVHFuNDZVQjhfMTlZNWNtdHMxNnVZWFlfYUFKWER3bExhNFYxTjRJdVVieWtVSWtIM0E2elRhVnlMd0EyV3JJMjRjWTRhbXEtU01ETUh1V1czYWExUWNoQ3hvdzRUbC1IdHRybQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [GhanaWeb](https://news.google.com/rss/articles/CBMiyAFBVV95cUxONEx5TzRSb2o4TUdIR1lndmcxN2FRLWVKNEZFUkRiRVU4MmlOLS05V1ZVZHpvdlZDdWVVSzMxS2gyLW9YeG1FWkJEQnZMQnR1NU0yY21RT2ZBTDNLaDRiRHAwRlduVHFuNDZVQjhfMTlZNWNtdHMxNnVZWFlfYUFKWER3bExhNFYxTjRJdVVieWtVSWtIM0E2elRhVnlMd0EyV3JJMjRjWTRhbXEtU01ETUh1V1czYWExUWNoQ3hvdzRUbC1IdHRybQ?oc=5)
-
----
-
-### [More than half of high-risk breast cancer patients avoided chemotherapy in the RIBOLARIS trial—but survival results are still pending - Medical Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNV3NvRUtOSEJsbDk5RDl6aS1jVnB5YlJsUnk0ZWlySU9HUUVHVldmVWVjOEFQTHRQdERhNGRtRUVYWmwwY0ptQWJFZUJZWFZZeno2ZWhuNXlFQm5RdlJPQjRTd20xcTdPcGNXYW1veGVaeTA5eFNmSkNBUUtRay14QkN4c25uZk9zOVFKbDQwS3pHb0pZakhBdXhFWkRtQURmbWhnQWpB?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNV3NvRUtOSEJsbDk5RDl6aS1jVnB5YlJsUnk0ZWlySU9HUUVHVldmVWVjOEFQTHRQdERhNGRtRUVYWmwwY0ptQWJFZUJZWFZZeno2ZWhuNXlFQm5RdlJPQjRTd20xcTdPcGNXYW1veGVaeTA5eFNmSkNBUUtRay14QkN4c25uZk9zOVFKbDQwS3pHb0pZakhBdXhFWkRtQURmbWhnQWpB?oc=5)
 
 ---
 

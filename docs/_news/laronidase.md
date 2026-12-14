@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Laronidase. 1 predicted indications."
 permalink: /news/laronidase/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Laronidase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Laronidase?">
-<strong>Laronidase</strong> currently has <strong>14 news articles</strong>, with 1 predicted indications.
+<strong>Laronidase</strong> currently has <strong>15 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Laronidase with the latest h
 <p><a href="{{ '/drugs/laronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### ['My little girl has childhood dementia and the first signs were so easy to miss' - The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWndtSjJiR1owTDdzYWFVYk4xbkk5LTRNRFVwc3NmSGs1MzZGSUFyOVFUdjgxSjFqTmxnbXdFT3JQQ0t6VDRJd0tma0FIQnVHcnRYVzJJeDl1dkEyRmxZV3BVQ0pYMHhtYkNBZVdwVHhUdmsyRUw4OFpJR2RxR2JHVVk4MWVKTk9Dbm9F?oc=5)
+
+2026-12-14 <span class="news-indication-tag">childhood dementia</span>
+
+<span class="news-basis">Link: “childhood dementia” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWndtSjJiR1owTDdzYWFVYk4xbkk5LTRNRFVwc3NmSGs1MzZGSUFyOVFUdjgxSjFqTmxnbXdFT3JQQ0t6VDRJd0tma0FIQnVHcnRYVzJJeDl1dkEyRmxZV3BVQ0pYMHhtYkNBZVdwVHhUdmsyRUw4OFpJR2RxR2JHVVk4MWVKTk9Dbm9F?oc=5)
+
+---
 
 ### [Denali Therapeutics stock clears primary endpoint in Sanfilippo trial](https://news.google.com/rss/articles/CBMizAFBVV95cUxNNGdFd29ibVl6TlFQazRYVE1RVV9rNjBGbi1vNXBtejRDdEs2SDdCbzBWUTNjZzkwUm9yMW1rdG9XNTNvZVl1V2hnUU44anNfT0IwWkxnWWRsN1JWWlJJNmxqM2MzQ3RSY28ycWFLUWRqUjFBeGFFbl96UkJPcnRGOXo1U3ZDc1NKam5ScVd4MlI5R3pmUUROcGhYVkpXNHRHWlpuMHdQeE9CTU5oX1ZOVU5sdDZjSk9Qc1BFZTVRS083NnZYVkJWZnl4bnQ?oc=5)
 

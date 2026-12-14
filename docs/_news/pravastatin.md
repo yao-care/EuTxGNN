@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pravastatin. 6 predicted indications."
 permalink: /news/pravastatin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Pravastatin News
@@ -39,6 +39,26 @@ This page combines the AI-predicted indications for Pravastatin with the latest 
 </div>
 
 ## Related News (50)
+
+### [Atorvastatin 'high risk' update as 5-year research reports back - Glasgow Live](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdXpyc1E5bVYtblVsdnNUdXRjZWl0amxYWHRaVHZVUHdSaHJWNXd2bktzVTEyYm1CS1lmVmJXc1JxdkZxSVVaNUdHR29JTzd1R25LVGxjUm53MHVZMHQxT1RuRUhpVGRoVkN2RkhyUFladDRhQkVvaUtPeldsdE9qM1pPNUE2N0NFblZDQzBORGRtUdIBlwFBVV95cUxPOEZTOEFmclBQMFp2VnM2MUpwd3NiRldMNGNaQ0tyMGpiZ0p1TGxqdlh5VXZTaVZlMXZzSnktT3VNTFoyUEFyT3l6U3V0WThDel9jdXRXUVhqUl9aM1BqNUY2VzNrV01uNmczcUd5X3NjQXhwWTVvcVNJRlVMRVJKdEU3dXJBaFE3UlVxdzJrMktKNGV5VFNj?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Pravastatin</span>
+
+<span class="news-basis">Link: “pravastatin” → the news mentions this drug</span>
+
+Source: [Glasgow Live](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdXpyc1E5bVYtblVsdnNUdXRjZWl0amxYWHRaVHZVUHdSaHJWNXd2bktzVTEyYm1CS1lmVmJXc1JxdkZxSVVaNUdHR29JTzd1R25LVGxjUm53MHVZMHQxT1RuRUhpVGRoVkN2RkhyUFladDRhQkVvaUtPeldsdE9qM1pPNUE2N0NFblZDQzBORGRtUdIBlwFBVV95cUxPOEZTOEFmclBQMFp2VnM2MUpwd3NiRldMNGNaQ0tyMGpiZ0p1TGxqdlh5VXZTaVZlMXZzSnktT3VNTFoyUEFyT3l6U3V0WThDel9jdXRXUVhqUl9aM1BqNUY2VzNrV01uNmczcUd5X3NjQXhwWTVvcVNJRlVMRVJKdEU3dXJBaFE3UlVxdzJrMktKNGV5VFNj?oc=5)
+
+---
+
+### [Hiv, i casi tornano a crescere. Oltre 900 i pazienti in carico - Il Giornale di Vicenza](https://news.google.com/rss/articles/CBMixgFBVV95cUxOaS1JaUJ5aHJUSE16RjFqMjFLZW5ZN0VGVXU4T3pTdUpqeHM3RXBqYm9uQVZCUG1ZMVU5YnN2VU5aVjl5RVdBS21Yb3NwMy1BeG43WjJCc2dLc1RXVGg1QnFXb3FSclFYRDlqMWh1SUJyZlJEaGhKTUZMOTJtclk3bGhqZWg3aERfaGkxZnlzSDA2T3o4aVpwWGN6YndYVFNWV1JWakZKMEhCa2hodHM2NFRLeUtTTWlhYXlCNlMyeHRvc0U1TmfSAcsBQVVfeXFMTTVSc2RmSjhBZHRVREo3bGNNcEVhZlA1ZFl6YVlVSlNKM25Dd2dJY29iU0JTTmUwZnBUN2lzdkt3ZE81ZFdqWkhnaVg0amN2czJ2bGp2czVOMjdCR1F6dXJXaktwaC0zdFZPR2p2OEx1ekRLMmp1OG1hdG5sRUhDaGhwbE43V3pjcEJiWE9pM1JqNWU5MGRDZVYtWWN1Vmx6ZmlzZ3VkM2dIQmxqT256aXUwaTI0R2docTE0aXJFc0hSdWtzcGQxU1oxNEE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L4)</span>
+
+Source: [Il Giornale di Vicenza](https://news.google.com/rss/articles/CBMixgFBVV95cUxOaS1JaUJ5aHJUSE16RjFqMjFLZW5ZN0VGVXU4T3pTdUpqeHM3RXBqYm9uQVZCUG1ZMVU5YnN2VU5aVjl5RVdBS21Yb3NwMy1BeG43WjJCc2dLc1RXVGg1QnFXb3FSclFYRDlqMWh1SUJyZlJEaGhKTUZMOTJtclk3bGhqZWg3aERfaGkxZnlzSDA2T3o4aVpwWGN6YndYVFNWV1JWakZKMEhCa2hodHM2NFRLeUtTTWlhYXlCNlMyeHRvc0U1TmfSAcsBQVVfeXFMTTVSc2RmSjhBZHRVREo3bGNNcEVhZlA1ZFl6YVlVSlNKM25Dd2dJY29iU0JTTmUwZnBUN2lzdkt3ZE81ZFdqWkhnaVg0amN2czJ2bGp2czVOMjdCR1F6dXJXaktwaC0zdFZPR2p2OEx1ekRLMmp1OG1hdG5sRUhDaGhwbE43V3pjcEJiWE9pM1JqNWU5MGRDZVYtWWN1Vmx6ZmlzZ3VkM2dIQmxqT256aXUwaTI0R2docTE0aXJFc0hSdWtzcGQxU1oxNEE?oc=5)
+
+---
 
 ### [Roulette mit Kondomen: Aktionstag für Schüler zum Welt-Aids-Tag in den Rosenhof-Kinos](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ1cxU1gtQWtRc192MnBoZHpGeVhDOGtJWGJMNWMxT3cyVFRoZkwxT1hkZXBRYkM0cDdpXzBucVctckZDS3BYdUNWcFVDMVhvV0pfQ1dZNGpSQ1BacnR5MmdRM0dlS0RQVVZBZnQxd2F5aTl4U0xsMHJuenBvTlVBZDFjVTlrZG9ZWXdZTzBnT25HLWFFTTgwR3Vkdkw3a2ZoQWJpN1hLWWFaZkJYVy04WTNuV0pJd1BhV3B4QTlzTW5VVW56c0JqZ0VIV2V4QVJmRjFjOTJvSnk3Y1FFM1JKc0hjU1dRMFR5ZkxJaUln?oc=5)
 
@@ -517,26 +537,6 @@ Source: [RND.de](https://news.google.com/rss/articles/CBMi8gFBVV95cUxORUJWZVRZb3
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L4)</span>
 
 Source: [EU-Schwerbehinderung](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdHl0Mk81VjVRcVc1US16WWZVUWwwMHBoWlRPUWVCd2pNLWZHb1loWTNWYkxCV1FtblVqZHZRRGlHaU01RmlkeERDak41MXhrMjI2NmZ4X08ydlQ0NHloazFjWUVJY0dlYjNoWXVHTWgxT2JSX04wTFlQbkh6a3dfUVp1X0VMRkVsNnJVWHl3N1ExT1RVUWxUa1Y5X3dNSnhSelU3dHB5Mk1MTmt2eDJXVHlES3lPQmpvS0hjTmhyLXVVTlA4cjR5VnE3R0xSZjhDR3FYeWVLX3g5ZGtKT2pZ?oc=5)
-
----
-
-### [Welt-Aids-Tag: Antidiskriminierungsstelle fordert Ende beruflicher Benachteiligung](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOEE1VTB5UXlJUDVienowLU5oSlNlLU9SakRWcENNeXEwUThfZGFQcEtSQ0E5UzFiNnRvWUhKUWpMRGFfRllVdEVHbm1SZFRsOHBTRVU1WXp1MnI4UU8zN3BHWDNCWExHdEJDM0Q1ZkRRVXJtSDdWcW5IeG1pYUJrTU8yYkVQWEdpWGtMTm1YZ1dKeEpOTHhONF9oV050cnI5SktFUmpsMkZLY3B6cHBCUFFmbDNtSWFYSV9KWFVlMmZMSWdteklmUEktcTN6Nk9CZmFSYkM5N2RydGVkNnc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L4)</span>
-
-Source: [EU-Schwerbehinderung](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOEE1VTB5UXlJUDVienowLU5oSlNlLU9SakRWcENNeXEwUThfZGFQcEtSQ0E5UzFiNnRvWUhKUWpMRGFfRllVdEVHbm1SZFRsOHBTRVU1WXp1MnI4UU8zN3BHWDNCWExHdEJDM0Q1ZkRRVXJtSDdWcW5IeG1pYUJrTU8yYkVQWEdpWGtMTm1YZ1dKeEpOTHhONF9oV050cnI5SktFUmpsMkZLY3B6cHBCUFFmbDNtSWFYSV9KWFVlMmZMSWdteklmUEktcTN6Nk9CZmFSYkM5N2RydGVkNnc?oc=5)
-
----
-
-### [Diagnosi in (forte) ritardo e adolescenti fuori dalla rete di prevenzione. Perché Roma è maglia nera per Hiv e Aids](https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUNjWVRTQ1oyZlI1YXZuTU1Da2RXNXliaHZzX3ZKVjFmYWxpbWU4RFZ4clhsbTJZbFk1cTlxNS1YTXZFVnpkSGQyTDdTdjZMV3R1U0JoWC1yYUFwS1pnclRFYzM1dmEtNENEVGxFYzFDckNqMHJ6a1VpLW0yLWoxYzBDQ1U?oc=5)
-
-2026-11-30 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L4)</span>
-
-Source: [RomaToday](https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUNjWVRTQ1oyZlI1YXZuTU1Da2RXNXliaHZzX3ZKVjFmYWxpbWU4RFZ4clhsbTJZbFk1cTlxNS1YTXZFVnpkSGQyTDdTdjZMV3R1U0JoWC1yYUFwS1pnclRFYzM1dmEtNENEVGxFYzFDckNqMHJ6a1VpLW0yLWoxYzBDQ1U?oc=5)
 
 ---
 

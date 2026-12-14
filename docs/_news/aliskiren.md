@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Aliskiren. 6 predicted indications."
 permalink: /news/aliskiren/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Aliskiren News
@@ -39,6 +39,26 @@ This page combines the AI-predicted indications for Aliskiren with the latest he
 </div>
 
 ## Related News (50)
+
+### [Hypertensive Schwangerschaftserkrankungen erhöhen langfristig das kardiovaskuläre Risiko - Biermann Medizin](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVzAydG9sampqVHdiLXYyN0YwTnhZVXQ3dTJDTk1IaWVhUTBMbkZKYV9EMFFya0I3OFpYN3JnMlJqQ0EzazJ1SG5GbXd5bnRIUGdvRkJMd3dqeHhJXzVQMDFFS0dVbGl0ZmJxcndTT3VVYWFZWVJ0RUR1dlN5bVhQSlh4STEyWVBaWGNBMllPcnBUYzNUZGdiRExxZ2tEbXN1VmpEVW9remduclp0T2YwcTFYRlp4QVdaRFU0?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Bluthochdruck</span>
+
+<span class="news-basis">Link: “Bluthochdruck” → original (approved) indication</span>
+
+Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVzAydG9sampqVHdiLXYyN0YwTnhZVXQ3dTJDTk1IaWVhUTBMbkZKYV9EMFFya0I3OFpYN3JnMlJqQ0EzazJ1SG5GbXd5bnRIUGdvRkJMd3dqeHhJXzVQMDFFS0dVbGl0ZmJxcndTT3VVYWFZWVJ0RUR1dlN5bVhQSlh4STEyWVBaWGNBMllPcnBUYzNUZGdiRExxZ2tEbXN1VmpEVW9remduclp0T2YwcTFYRlp4QVdaRFU0?oc=5)
+
+---
+
+### [Hypertension : 5 idées de recettes festives pour se faire plaisir pendant les fêtes](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNEJzV3ZFSjJhNGt1NnRIZWVFMEkyUjNSQmZLc3k0TXZMSUhKb3BmWDB4eFFXc1VTLUVsWFg0dldneG1Yckx3R1FGTXQtY2tWNDZhRFY2QkxkRnBDSWMwMXF4MmszZlJpa0xKbWFfMDhKeWFsQk9pYzdJeXZKS3JfWFMyQjRmekJHZXZsTFpoaGg2T29FQWFubl9vUk43enJSZlFkRHB4ZkZlU21jQ0N6cm1wY0JicE1NZ2dj?oc=5)
+
+2026-12-13 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">accident vasculaire cérébral</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [CNews](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNEJzV3ZFSjJhNGt1NnRIZWVFMEkyUjNSQmZLc3k0TXZMSUhKb3BmWDB4eFFXc1VTLUVsWFg0dldneG1Yckx3R1FGTXQtY2tWNDZhRFY2QkxkRnBDSWMwMXF4MmszZlJpa0xKbWFfMDhKeWFsQk9pYzdJeXZKS3JfWFMyQjRmekJHZXZsTFpoaGg2T29FQWFubl9vUk43enJSZlFkRHB4ZkZlU21jQ0N6cm1wY0JicE1NZ2dj?oc=5)
+
+---
 
 ### [Horror blood pressure warning issued to older adults as doctor reveals 7 simple fixes - Daily Express](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcm85Qmp0SnFHSVk0YTQ5ZkV0OVpPOXU4TngwNkxZRFNVTk9DWElab1ZFSGdwdGdtd09kWlRuYlh6U3FONVJ2cTJKbWlxQTdnMjZwWHREUXFWUHF0VkU3V29pODBfRnYxb21MdEhhTlZESzZnMWttLV9nbFpQLVJ5MC1DdElYcHIzVC15VWVkVkFjSnlzaVNvMXB0Z0phTHVldXfSAacBQVVfeXFMTXVZNjgzcWIyV1FPY0RFX3RvZjBTQy03cXZuNTloaE9RZXFpMU1KOURnRGdTY3poMUpUbVRRNGVydDRDMTlkSE92WGlYM2dYcnlpT3NmN1JrSFVVc0xpa3lUSEpLaWZleGJKTjFpdV9hZ2VTa25BWDBoYnktT2FXQ0FKeWJCdDNaUV9qT3luMEc2OXhhVHpBVDlMbjRpMFlZZDYxc1J6STg?oc=5)
 
@@ -132,9 +152,9 @@ Source: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZnRtcl
 
 ### [High blood pressure rewires the immune system to drive heart disease](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
 
-2026-12-09 <span class="news-indication-tag">hypertension</span>
+2026-12-09 <span class="news-indication-tag">high blood pressure</span>
 
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
 
@@ -517,26 +537,6 @@ Source: [The Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxQekRhWEhad
 <span class="news-basis">Link: “hipertensión” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxOVW9wSEM2RWJ0M3I4VkhxSVhBVFU0VXp0UU40N3ZrSGtHb05YY050LVREVVhyVzNQcXVqcDdNbzZwZ0ludWVfSDZUbEw0czlsaWdRQ3ZtMnZyLXR3Tk00N3M0alRqSjhVeHdKVlJxbTRIUjF0X1hFc2N1RlhPMW53X1piNUdnVW0zdVhsNUdjbXJIN3pzb3dTcTluaHRjMnhLcTdrY1NTUUhiekVh?oc=5)
-
----
-
-### [NHS issues huge high blood pressure warning after 'alarming' new statistic revealed - Daily Express](https://news.google.com/rss/articles/CBMid0FVX3lxTE1KM09WdklkOTlIY0dGMFVNdDRSNHRNN1lpMlhuVm9HMDlhNDdfanJTT1R1Qmx6YUg0VFJLUDE5cnlha0tOckxEUWkxTGtLMlpEZVBoRE1GekJDSXpGVkNNa1V3SDVlcmR4ZmhFa3dEa20wd1MtZWFN0gF8QVVfeXFMTU40NHN5eFVSMFU4czNtQnJGRnVjRTBLZjRJNnNlWktWd1dnQUFBZnppbmRZcGFHVllaS1VGbk01V2ZwQXN4Ri1KU2pjMkNHU1RoY25BaVBEX0VSamZIbVlfckRoYkdsRlUwSnFPRkRoNFBkSk9mSVRCSnhIbA?oc=5)
-
-2026-11-23 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Daily Express](https://news.google.com/rss/articles/CBMid0FVX3lxTE1KM09WdklkOTlIY0dGMFVNdDRSNHRNN1lpMlhuVm9HMDlhNDdfanJTT1R1Qmx6YUg0VFJLUDE5cnlha0tOckxEUWkxTGtLMlpEZVBoRE1GekJDSXpGVkNNa1V3SDVlcmR4ZmhFa3dEa20wd1MtZWFN0gF8QVVfeXFMTU40NHN5eFVSMFU4czNtQnJGRnVjRTBLZjRJNnNlWktWd1dnQUFBZnppbmRZcGFHVllaS1VGbk01V2ZwQXN4Ri1KU2pjMkNHU1RoY25BaVBEX0VSamZIbVlfckRoYkdsRlUwSnFPRkRoNFBkSk9mSVRCSnhIbA?oc=5)
-
----
-
-### [Un estudio reciente revela que un hábito de sueño muy común está relacionado con un riesgo de muerte un 50 % mayor en pacientes con enfermedades cardíacas - Fox News](https://news.google.com/rss/articles/CBMitwFBVV95cUxOcVZVU0ZucVZvU1Fjemp0TnNHNGthTVUyUDRobGttMTVkREJncU9QV1NqNWlTYXF0dUtkVWFSTkpYTnZsVWM1bjllM1FoNkFDQ0F6cWNmT0gtM213dktZcHZ1NzdneUZmRTJXVy1ZVFVaSmduU1dTa1p0aHQ4Q2xESXFBTGQ5UUVFYTBJa1ZCX1RMSVl2LUhabU9ZYWpvV0gtTExLbHBYRGdNcVZodFJtM1F6dUN5b0HSAbwBQVVfeXFMUHJFRy0tSEpsQ2xfWExlWmJkeFlDMzIwSENwbFdfRWxxX00ya09ocVVDYlJxNU5jWkVQSHJsZmJTeDJ4bW5MNlV0b3liWGdYVmZKLUpYMmRXZldpVk9qYjd3NGQtMUNuUkJGbGxTZlJKR3ByOFpqRnhIdzM3QWJfNk5FRmtCS0IzQlVHR3VIR3hPVktjX05tazd5M1RBU3pUWkVQb2FXaHBua2h4VEQ0ekNYSVRzREExM2xra3M?oc=5)
-
-2026-11-22 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Link: “hipertensión” → original (approved) indication</span>
-
-Source: [Fox News](https://news.google.com/rss/articles/CBMitwFBVV95cUxOcVZVU0ZucVZvU1Fjemp0TnNHNGthTVUyUDRobGttMTVkREJncU9QV1NqNWlTYXF0dUtkVWFSTkpYTnZsVWM1bjllM1FoNkFDQ0F6cWNmT0gtM213dktZcHZ1NzdneUZmRTJXVy1ZVFVaSmduU1dTa1p0aHQ4Q2xESXFBTGQ5UUVFYTBJa1ZCX1RMSVl2LUhabU9ZYWpvV0gtTExLbHBYRGdNcVZodFJtM1F6dUN5b0HSAbwBQVVfeXFMUHJFRy0tSEpsQ2xfWExlWmJkeFlDMzIwSENwbFdfRWxxX00ya09ocVVDYlJxNU5jWkVQSHJsZmJTeDJ4bW5MNlV0b3liWGdYVmZKLUpYMmRXZldpVk9qYjd3NGQtMUNuUkJGbGxTZlJKR3ByOFpqRnhIdzM3QWJfNk5FRmtCS0IzQlVHR3VIR3hPVktjX05tazd5M1RBU3pUWkVQb2FXaHBua2h4VEQ0ekNYSVRzREExM2xra3M?oc=5)
 
 ---
 

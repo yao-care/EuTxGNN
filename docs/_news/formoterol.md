@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Formoterol. 2 predicted indications."
 permalink: /news/formoterol/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Formoterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Formoterol?">
-<strong>Formoterol</strong> currently has <strong>10 news articles</strong>, with 2 predicted indications.
+<strong>Formoterol</strong> currently has <strong>12 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ This page combines the AI-predicted indications for Formoterol with the latest h
 <p><a href="{{ '/drugs/formoterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (12)
+
+### [Asthma Drugs Market: Introduction of Indacaterol Plus Mometasone Drives Product Innovation as a Major Industry Trend](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQW5Mb2o4T0dacFBjVVBzWFFYRFI3MHNxOUJKc1J2T295cjdGSDJNX1ZiQmZuQjlldzJTWllfRXJoR0lFYlhJMXNWSWZHSFZTekV4RjVKT0tjU0xUUWQzMV9MQUpIaUhoQjBGTkVkSVQzbGRVVnNuRHkzdGRIaWJsX0dHT3hXR215djVraVVKblZvUQ?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Indacaterol</span> <span class="news-drug-tag">Mometasone</span> <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQW5Mb2o4T0dacFBjVVBzWFFYRFI3MHNxOUJKc1J2T295cjdGSDJNX1ZiQmZuQjlldzJTWllfRXJoR0lFYlhJMXNWSWZHSFZTekV4RjVKT0tjU0xUUWQzMV9MQUpIaUhoQjBGTkVkSVQzbGRVVnNuRHkzdGRIaWJsX0dHT3hXR215djVraVVKblZvUQ?oc=5)
+
+---
+
+### [Growth in the Asthma Disease Market Fueled by Shifts in Industry Demand](https://news.google.com/rss/articles/CBMiogFBVV95cUxQd1d3dEFiMDFSN2pVbmlwbWdDQ0RqMWxselppWEdrTHp2a2FDVzNzRGk1aExBd0lJZWhQMnFhZjBaR1NTU1oxMWxVZ0MtcVM2UENlVmhzNGFmdEo2WkxIZWhLVUE1WDhCaGhlekU1VFYtM1BKQU9uaHU1Z2JBRVU4VldSblpuV29BQ2xKXzRHVlVoTGNUYUFTdmtzTHJLZ0lySkE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxQd1d3dEFiMDFSN2pVbmlwbWdDQ0RqMWxselppWEdrTHp2a2FDVzNzRGk1aExBd0lJZWhQMnFhZjBaR1NTU1oxMWxVZ0MtcVM2UENlVmhzNGFmdEo2WkxIZWhLVUE1WDhCaGhlekU1VFYtM1BKQU9uaHU1Z2JBRVU4VldSblpuV29BQ2xKXzRHVlVoTGNUYUFTdmtzTHJLZ0lySkE?oc=5)
+
+---
 
 ### [Quando l’asma grave somiglia a una vasculite, un indizio può arrivare dai capillari delle dita](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPS3FPaDd5TmNybWpxbjd5SGRTS2RoMTFMVm9VUGRHM2FYNUFVYXppeWJ6ajNtb0d2NVYtR0FDalBZcmRHellOQ1E2MHVwRHRka1gyMy01elBDQXhfMkoya2NMRGJUczh3OWJCcm5GR09vM1lUdzVENi1vMTNvdW8zS0thcFBqQWpnWk1uU1pwbU5Da0JGbDZZdVVvRFdWRVNXOFZpSUoyejhVT19wWWlvYVViREY3Skd4dXA1OEtDVzBMR0dZTUJFWmJnQmZCMmN1ZExfMlZ4UndCQ0FYVlpPS2hWdDdUMW8?oc=5)
 

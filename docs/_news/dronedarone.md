@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Dronedarone News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 
 ## Related News (50)
 
+### [“Chiama subito l’ambulanza”, così ChatGPT avvisa un 60enne con ictus in corso - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMilAFBVV95cUxPaUtTX0htZnFDcThKWXN2Mi1IMzVtZEtncGQ0eUctamg5d2pQdjBMU1BoNHl6VnE2NXMyNTRPSm9WbGR3T21Fc185OEdUYnVjdzJFbUVjY0VlZ0NNaGY1R3lWMXg0YWh4YUhKZzNMRGFuVjBnQXlNQmo1d0lneHlxbXNoYTlicEx2VzF2RDN0bmhEZ3Zf?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMilAFBVV95cUxPaUtTX0htZnFDcThKWXN2Mi1IMzVtZEtncGQ0eUctamg5d2pQdjBMU1BoNHl6VnE2NXMyNTRPSm9WbGR3T21Fc185OEdUYnVjdzJFbUVjY0VlZ0NNaGY1R3lWMXg0YWh4YUhKZzNMRGFuVjBnQXlNQmo1d0lneHlxbXNoYTlicEx2VzF2RDN0bmhEZ3Zf?oc=5)
+
+---
+
+### [Herpes-Impfung gegen Herzinfarkt und Schlaganfall? In Testphase - PTA IN LOVE](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTkEzNHpNSlNpZk53aC12c2JhQVZuWE9QNTVCbkVWWTlMYTFsN2lkWWsySVNfUGNFXzNROGRKZ3IzVzRlcE44Zzg1REF4akNRU2JZR3cxeGJnUkNOWmRkblEzTTltTnp3Z1FHR3dVcnpUbUNqbVF3MVczTk9HSERlY1MtQW5kQm9vOVY1bnEybmM1RGVNSm1YSzdlSlZ6Yk5f?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Link: “Schlaganfall” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [PTA IN LOVE](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTkEzNHpNSlNpZk53aC12c2JhQVZuWE9QNTVCbkVWWTlMYTFsN2lkWWsySVNfUGNFXzNROGRKZ3IzVzRlcE44Zzg1REF4akNRU2JZR3cxeGJnUkNOWmRkblEzTTltTnp3Z1FHR3dVcnpUbUNqbVF3MVczTk9HSERlY1MtQW5kQm9vOVY1bnEybmM1RGVNSm1YSzdlSlZ6Yk5f?oc=5)
+
+---
+
 ### [ChatGPT si accorge di un ictus dai messaggi di un 60enne: "Il tuo modo di scrivere mi preoccupa, cerca subito aiuto"](https://news.google.com/rss/articles/CBMinAFBVV95cUxQeGJ6NV9mdXBJY0YxaEFjQXZPVUVva2RySW5SY3hnVFZlOWE2cFN0VC1JS1VNSEJ6Q1U4OXZpZkF4WHZrOVhMWnJMTVNoblBjdnJEWVNXdHJ5RTBLVS1mdXFBSWFsUzIwektxTWNPWVhzdG0ySS1LZTFJNGQ1Q0hzWmYtdFR1MV81aF9xWC1IQXcyZUs4UmdOOV9rTXDSAWhBVV95cUxNVTFwYXBIYkRXbzZkNWdwUzNwRUJrWVp0eWJqUGE1WE5lUEtEWHRoM0Ntc0RfQXBVNDluV0hULWFaV1FRQkNHNVFBN19Gb1NST09xd0RtQTNPN2Y4c01sWFdfeGlEUmlSUw?oc=5)
 
 2026-12-13 <span class="news-indication-tag">ictus</span>
@@ -63,6 +83,16 @@ Source: [Diario de Noticias de Álava](https://news.google.com/rss/articles/CBMi
 
 ---
 
+### [Hypertension : 5 idées de recettes festives pour se faire plaisir pendant les fêtes](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNEJzV3ZFSjJhNGt1NnRIZWVFMEkyUjNSQmZLc3k0TXZMSUhKb3BmWDB4eFFXc1VTLUVsWFg0dldneG1Yckx3R1FGTXQtY2tWNDZhRFY2QkxkRnBDSWMwMXF4MmszZlJpa0xKbWFfMDhKeWFsQk9pYzdJeXZKS3JfWFMyQjRmekJHZXZsTFpoaGg2T29FQWFubl9vUk43enJSZlFkRHB4ZkZlU21jQ0N6cm1wY0JicE1NZ2dj?oc=5)
+
+2026-12-13 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">accident vasculaire cérébral</span>
+
+<span class="news-basis">Link: “accident vasculaire cérébral” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [CNews](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNEJzV3ZFSjJhNGt1NnRIZWVFMEkyUjNSQmZLc3k0TXZMSUhKb3BmWDB4eFFXc1VTLUVsWFg0dldneG1Yckx3R1FGTXQtY2tWNDZhRFY2QkxkRnBDSWMwMXF4MmszZlJpa0xKbWFfMDhKeWFsQk9pYzdJeXZKS3JfWFMyQjRmekJHZXZsTFpoaGg2T29FQWFubl9vUk43enJSZlFkRHB4ZkZlU21jQ0N6cm1wY0JicE1NZ2dj?oc=5)
+
+---
+
 ### [Ictus dei piccoli vasi, un indizio nella carotide si associa alle tracce che la risonanza trova nel cervello](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPR3FZRzU0d19lYkNtWFBRYkNTS3BPd05ydXdwNlU0M1VqZ3Joek9GMjlPb2lPZEhjekthLUVPaE1qMjZ2NEV5dHBjM1V2VmNncjBqcmNiRmdFbzdVcl8tdHVFaU03SXlwTkNJaGxHbGg4ZG85bW9qTmd0MW9YYzV4b0lwRmFrSUhFSDVkcGpRNnRvb2JlVjA4T3I0U19GVnViY015ejk5YmRkNnlQT2ZfVHhuOHpKamh6dE5UdWhOcWVNSlgyRTUtV29VenBkQkNZa0NidHIyalFSWDVNcEFPX053TEt2QkZ0MWV2UHk5MkUyZm1ucHpOb0ZTaw?oc=5)
 
 2026-12-13 <span class="news-indication-tag">ictus</span>
@@ -80,6 +110,16 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPR3FZ
 <span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [CardioTeca](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQmpIY29XY3pVZDgxQkhlVERrYXdkUWVtOTctQkY5bHFTdVNORjB5eG9qeVhZQTFLQnJlVWFuMDlVRHpVVkdJekgtSEhBVXZta3N1U0VlZU1CcFA1LW9BSmtOT3hYY3dad1FaRl84Z0VkU3A1dkt5Z3IzcFQzbktvQmp6ZXoxQWlxUW1YeDQtZzljUjh2ZVM5b1VDUlZkb1JZd29N?oc=5)
+
+---
+
+### [How Heart Disease Risk Differs Between Men and Women: New Guidelines](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTnFKc3lDSnJOb2Z0S2NVdmE5MkVsQldjbXc3eEpPZmMtcmZUblpCWWwwQVlTNmhaNTJUS3lOdmg1eHRhZnhJbklXUmpSUm9CeURpUkE1MU5OZFBxYTY1b2luYWJLM3Jjc2RaOVB1TVRwTHpiUDM2d2xFYzVoYjE3bjdJZXVjVEx6RjNoVjQzeFByWTRF?oc=5)
+
+2026-12-12 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTnFKc3lDSnJOb2Z0S2NVdmE5MkVsQldjbXc3eEpPZmMtcmZUblpCWWwwQVlTNmhaNTJUS3lOdmg1eHRhZnhJbklXUmpSUm9CeURpUkE1MU5OZFBxYTY1b2luYWJLM3Jjc2RaOVB1TVRwTHpiUDM2d2xFYzVoYjE3bjdJZXVjVEx6RjNoVjQzeFByWTRF?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Source: [Patient Care Online](https://news.google.com/rss/articles/CBMiqgFBVV95c
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Il Mattino](https://news.google.com/rss/articles/CBMisgFBVV95cUxPMkVKUVNySzh1SGVrOHphY3Z3cWduaEcxNmxobmRYQmxDSUp2aWNSV1FtOUJtNFhKME5LbTcydE13T0c3NmlGa0NRa3BMUE9rdmNlN3NlcmRCTHh1Xy15cHlCa1dfV1RUUUR4ZFpPQ1Ewb0lWZVJRRTcwdG9rNnpuT1BPYWhHRnhqSTBEVHBCQmY2RjFNWDNyNGdlVjE5dHFkZkRyaWY2UGR2T1VjQklIM3VB0gGyAUFVX3lxTE8yRUpRU3JLOHVIZWs4emFjdndxZ25oRzE2bGhuZFhCbENJSnZpY1JXUW05Qm00WEowTkttNzJ0TXdPRzc2aUZrQ1FrcExQT2t2Y2U3c2VyZEJMeHVfLXlweUJrV19XVFRRRHhkWk9DUTBvSVZlUlFFNzB0b2s2em5PUE9haEdGeGpJMERUcEJCZjZGMU1YM3I0Z2VWMTl0cWRmRHJpZjZQZHZPVWNCSUgzdUE?oc=5)
-
----
-
-### [Silent Signals: The Simple Neck Ultrasound That Can Help Prevent a Stroke](https://news.google.com/rss/articles/CBMijAJBVV95cUxPbFV3dEpnczVGY2dkcDhZSTRIQmRUZXlNUkg1cmliWGNlZE9SaEtQU2hZNmZBQ054QjRrX1h2a1B0WjN0bGFaNlpZb1pGUTFwbTF5TmZrRUpGVTVQNVdjVUZ2aHM2VEhaZnRZd05jVGwtTFo0UWZPRUYtaUZzcWtlWjhPc05sQVM3UDh6bnUtVUZuSFk3aDZQbFhJdmxzLTliMVhUOWZUSHlobGUta3VHdnVjc2g4ZjZ5MFZlUzNlWEdTbk1BRW5IekRUSy14enp0cDFNUHFaeHBVVWZ5SHRRNWVwLUhHT05rRGx6WXdYX2dQeXA0ZVRTbnA5cHZNSkllblRkVHhyQmZ3MDNw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [TAPinto](https://news.google.com/rss/articles/CBMijAJBVV95cUxPbFV3dEpnczVGY2dkcDhZSTRIQmRUZXlNUkg1cmliWGNlZE9SaEtQU2hZNmZBQ054QjRrX1h2a1B0WjN0bGFaNlpZb1pGUTFwbTF5TmZrRUpGVTVQNVdjVUZ2aHM2VEhaZnRZd05jVGwtTFo0UWZPRUYtaUZzcWtlWjhPc05sQVM3UDh6bnUtVUZuSFk3aDZQbFhJdmxzLTliMVhUOWZUSHlobGUta3VHdnVjc2g4ZjZ5MFZlUzNlWEdTbk1BRW5IekRUSy14enp0cDFNUHFaeHBVVWZ5SHRRNWVwLUhHT05rRGx6WXdYX2dQeXA0ZVRTbnA5cHZNSkllblRkVHhyQmZ3MDNw?oc=5)
-
----
-
-### [Silent Signals: The Simple Neck Ultrasound That Can Help Prevent a Stroke](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSFNuNE5YcFJNbnV0TjdjOEJnU1RhVUFQTl8tMi1DLW1XWjQzUTA2QlhKUV80ZlgwZktLRmFNWXNfV0hrT0VkWTFPREYxemk2UzhlQTAzZ1lQUTJSZFo2bDZDRnhSYkxKTXBTT0VfLVZ1a2NURTFfdV85Xzh0SlRjR1hQOFRZMW9ZWnRUeTNwWk84RHdJT2hELTFBbzVWQnZmNXVpS0xSVG11R0lQQ2Ewa3dlekNhQlB3VjB6NHhOZnN0SlZwbHJDRjFjLVRzajN3Y29YdlhscmNQVmtZa0ZIcjZaUUlmX01DYmw0dHZldFJYYXZlRU9EaU0tWQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [TAPinto](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSFNuNE5YcFJNbnV0TjdjOEJnU1RhVUFQTl8tMi1DLW1XWjQzUTA2QlhKUV80ZlgwZktLRmFNWXNfV0hrT0VkWTFPREYxemk2UzhlQTAzZ1lQUTJSZFo2bDZDRnhSYkxKTXBTT0VfLVZ1a2NURTFfdV85Xzh0SlRjR1hQOFRZMW9ZWnRUeTNwWk84RHdJT2hELTFBbzVWQnZmNXVpS0xSVG11R0lQQ2Ewa3dlekNhQlB3VjB6NHhOZnN0SlZwbHJDRjFjLVRzajN3Y29YdlhscmNQVmtZa0ZIcjZaUUlmX01DYmw0dHZldFJYYXZlRU9EaU0tWQ?oc=5)
-
----
-
-### [San Paolo di Savona tra i migliori ospedali d’Italia per il trattamento dell’ictus](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUTQyOF81c1BOMXIwcVBSanJJaHVneWduaEdPTHI1S1BfOGxiQzBSME1SRGc5Y0JLNGlhU0F3Y0FvcWpKNDljSlFRcVlNOXZqTk12QTh5Z243U3JsSzl5MXdLV1RPb280Y2tPQVg3NzJqY3N3OC1NaVJHaEtVVU9pWWU5czctVzN2NURCb1Y5QjFzUkRWb1RWVVdyRHJYN0lfcE1NSUpETzZlQmsw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [IVG.it](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUTQyOF81c1BOMXIwcVBSanJJaHVneWduaEdPTHI1S1BfOGxiQzBSME1SRGc5Y0JLNGlhU0F3Y0FvcWpKNDljSlFRcVlNOXZqTk12QTh5Z243U3JsSzl5MXdLV1RPb280Y2tPQVg3NzJqY3N3OC1NaVJHaEtVVU9pWWU5czctVzN2NURCb1Y5QjFzUkRWb1RWVVdyRHJYN0lfcE1NSUpETzZlQmsw?oc=5)
-
----
-
-### [Ictus, i nuovi casi di demenza sono diminuiti del 21,5% in vent’anni, ma il rischio resta più che doppio nel primo anno](https://news.google.com/rss/articles/CBMihgJBVV95cUxOYUZaR2lxRmtHVUlPTG9LVUZiVDRrLW5YdmV0aDlFek5UTWdkUnFnT2JwZER4VGRyenlfX1c2OS02LXJ1QWloRnZ0YTJFRzQ2OTl6dkVYNVJWckNxYm9VUG0yOG5BcVBaQ0w0Q1IxODlONHhyTVhYcnJRd2M5cVRjMGVWX2RsZ0wtQXk4SG1Hb25IWE5NRVVCSVVLYU5BNzA4eUZTU3d0dTJMT3pJdEpqdG4yZW1CZUNpWF9fX1drY2tMS1Y3dkRPR0pYUHh2bmE2N2U2VllsVnNadnlWZjZQUlhZai1RM1AyYjRJQjhiMmtnQ2xReHlLRGowbGdEQTlHbi0ybEJB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Mondosanità](https://news.google.com/rss/articles/CBMihgJBVV95cUxOYUZaR2lxRmtHVUlPTG9LVUZiVDRrLW5YdmV0aDlFek5UTWdkUnFnT2JwZER4VGRyenlfX1c2OS02LXJ1QWloRnZ0YTJFRzQ2OTl6dkVYNVJWckNxYm9VUG0yOG5BcVBaQ0w0Q1IxODlONHhyTVhYcnJRd2M5cVRjMGVWX2RsZ0wtQXk4SG1Hb25IWE5NRVVCSVVLYU5BNzA4eUZTU3d0dTJMT3pJdEpqdG4yZW1CZUNpWF9fX1drY2tMS1Y3dkRPR0pYUHh2bmE2N2U2VllsVnNadnlWZjZQUlhZai1RM1AyYjRJQjhiMmtnQ2xReHlLRGowbGdEQTlHbi0ybEJB?oc=5)
 
 ---
 

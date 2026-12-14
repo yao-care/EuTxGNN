@@ -3,9 +3,9 @@ layout: default
 title: "TRAPS (autosomal dominant familial periodic fever) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about TRAPS (autosomal dominant familial periodic fever). 28 articles, 1 related drugs."
+description: "Health news about TRAPS (autosomal dominant familial periodic fever). 36 articles, 1 related drugs."
 permalink: /news/autosomal-dominant-familial-periodic-fever/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # TRAPS (autosomal dominant familial periodic fever) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about TRAPS (autosomal dominant familial periodic fever)?">
-<strong>TRAPS (autosomal dominant familial periodic fever)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
+<strong>TRAPS (autosomal dominant familial periodic fever)</strong> currently has <strong>36 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “TRAPS” and lists the
 </ul>
 </div>
 
-## Related News (28)
+## Related News (36)
+
+### [IsDB Institute and LSEG Launch New Report on Overcoming Debt Traps through Islamic Finance - وكالة الأنباء السعودية](https://news.google.com/rss/articles/CBMiSkFVX3lxTE53cjlZSUlUdFhVbzZhQXVUZ2lsUnZ4QldCNDNhV09CNi1QOTJpa2piRXRISUNqRnIyY1p4azJyVGJQNWdRVEFiR2NR?oc=5)
+
+2026-12-14
+
+Source: [وكالة الأنباء السعودية](https://news.google.com/rss/articles/CBMiSkFVX3lxTE53cjlZSUlUdFhVbzZhQXVUZ2lsUnZ4QldCNDNhV09CNi1QOTJpa2piRXRISUNqRnIyY1p4azJyVGJQNWdRVEFiR2NR?oc=5)
+
+---
+
+### [Nicosia sets traps for roaming pack of stray dogs, catches one - Cyprus Mail](https://news.google.com/rss/articles/CBMinAFBVV95cUxQZEx4dlRLVWtvTnZucmg4Z0tESzdpbUNNNEEtMzEwOVAzNFhJbWNVbEtnNzRsVGZQRE8zdC1mYmhGZWcyazVrNWZRTy15NWpWY3h5Qi1NZUY3dllBYnlFampUTGF2Q3pTZHNxcDd6TGQyMUJJYkMyblFsaDlaQWQ1V0FUYThuMzFDVkN1dFB6NnhlSHpuUmJyN3NPOHo?oc=5)
+
+2026-12-14
+
+Source: [Cyprus Mail](https://news.google.com/rss/articles/CBMinAFBVV95cUxQZEx4dlRLVWtvTnZucmg4Z0tESzdpbUNNNEEtMzEwOVAzNFhJbWNVbEtnNzRsVGZQRE8zdC1mYmhGZWcyazVrNWZRTy15NWpWY3h5Qi1NZUY3dllBYnlFampUTGF2Q3pTZHNxcDd6TGQyMUJJYkMyblFsaDlaQWQ1V0FUYThuMzFDVkN1dFB6NnhlSHpuUmJyN3NPOHo?oc=5)
+
+---
+
+### [Coal Mine Blast Traps Dozens, Exposes Human Cost of Infrastructure Boom](https://news.google.com/rss/articles/CBMiywFBVV95cUxOS0xaYjZHZHZydnVkVlVJRVFPenJ5ckhWcHBoSVp4U3BZQVR1d0NQMDFkTGxCRzFyZkdfUkh2dnJfM3gyYXBQYnZ0ZHQxUEdmZVVwQS10Z0ExdWNyUTJYMWlaT2JYVktaTVVxMjB5ZmhlMmhua056UFpmQWg2VUU0ZFVIUW1SM3JETU03aHpGcFNuSnJodlJmbnp4Zzdmd0huT2tJa3RYcEFreF9FdnZwcnN1SjJtRXg5U2ExSWk0UEhSclpXSS1EMEJaNA?oc=5)
+
+2026-12-14
+
+Source: [Bloomberg](https://news.google.com/rss/articles/CBMiywFBVV95cUxOS0xaYjZHZHZydnVkVlVJRVFPenJ5ckhWcHBoSVp4U3BZQVR1d0NQMDFkTGxCRzFyZkdfUkh2dnJfM3gyYXBQYnZ0ZHQxUEdmZVVwQS10Z0ExdWNyUTJYMWlaT2JYVktaTVVxMjB5ZmhlMmhua056UFpmQWg2VUU0ZFVIUW1SM3JETU03aHpGcFNuSnJodlJmbnp4Zzdmd0huT2tJa3RYcEFreF9FdnZwcnN1SjJtRXg5U2ExSWk0UEhSclpXSS1EMEJaNA?oc=5)
+
+---
+
+### [IsDB Institute and LSEG launch new report on overcoming debt traps through Islamic finance - Trend News Agency](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OR1VVTHJ0bW9rZVZmX3JZWHBma05fTmVVb1VES3lwR0paVXJCSzhVVUgwWmI3dGRTNWIyUFlWbm5KRDNfYk9xdGlRalVXc0gz?oc=5)
+
+2026-12-14
+
+Source: [Trend News Agency](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OR1VVTHJ0bW9rZVZmX3JZWHBma05fTmVVb1VES3lwR0paVXJCSzhVVUgwWmI3dGRTNWIyUFlWbm5KRDNfYk9xdGlRalVXc0gz?oc=5)
+
+---
+
+### [India Deploys Air Force And Emergency Teams As Mine Blast Traps 40 Workers - Arise News](https://news.google.com/rss/articles/CBMinAFBVV95cUxORHU2dGxDSEtYdWFPM3B0MHFvd1ViZ0haRnBVRnlWOHIxV3dwMFlCMklORTNRTFAxSVlCLUdGVER4ZndmQjVWQXdKZm9weXJlSkgtejVBTmlpR0dtWTNsTXBsTE5ka2lQUmw1V0QzY1FMUU5jUTBYUUNzeFpJOEdqMmgweDVDN3Y0Q1lJSDhCMXRfZ2tWaENMZTlqUnE?oc=5)
+
+2026-12-14
+
+Source: [Arise News](https://news.google.com/rss/articles/CBMinAFBVV95cUxORHU2dGxDSEtYdWFPM3B0MHFvd1ViZ0haRnBVRnlWOHIxV3dwMFlCMklORTNRTFAxSVlCLUdGVER4ZndmQjVWQXdKZm9weXJlSkgtejVBTmlpR0dtWTNsTXBsTE5ka2lQUmw1V0QzY1FMUU5jUTBYUUNzeFpJOEdqMmgweDVDN3Y0Q1lJSDhCMXRfZ2tWaENMZTlqUnE?oc=5)
+
+---
+
+### [Heavy Smoke Traps Residents in Türkiye's Istanbul Building Fire - Caspian Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMkJUQmE4UjkxQ2hpVS1DV0p2LUw3d2wwSjUza3hGX1RtQjZzemxKQmRUd01ySldfc0xLcHpoR284NGxaVDhQbV9WYmlnVlF3LWV0Q2ZBTW5YZGg4ZmRlRFRvVGRIdU5BTmlIeTZncmxzUmxGZEw4YVd5T0pMY0M4RUlfcHhUbERlc256SVJoYWVzWk5hT0wxWC1TVQ?oc=5)
+
+2026-12-14
+
+Source: [Caspian Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMkJUQmE4UjkxQ2hpVS1DV0p2LUw3d2wwSjUza3hGX1RtQjZzemxKQmRUd01ySldfc0xLcHpoR284NGxaVDhQbV9WYmlnVlF3LWV0Q2ZBTW5YZGg4ZmRlRFRvVGRIdU5BTmlIeTZncmxzUmxGZEw4YVd5T0pMY0M4RUlfcHhUbERlc256SVJoYWVzWk5hT0wxWC1TVQ?oc=5)
+
+---
+
+### [Explosion at India's Chinakuri coal mine kills 2 and traps 48 workers](https://news.google.com/rss/articles/CBMikwFBVV95cUxNa0xPcTJZOVBFSEZnRk4tNXRmc1pJd3hoWXBpVGNKVUR1V2F3LTE1SHJ3RU9XcnpNa1RYRDlVbWRaalJtbHp1bkFETDRER0dsZTlNSDRFNkN5SHVyT0IyenBldnd3NXE5NDg2c1I5M2JpamxfTEJycGVlV3F6MFZobjU3V21ublR3eUNXM3ZuYnV3YUE?oc=5)
+
+2026-12-14
+
+Source: [MLQ.ai](https://news.google.com/rss/articles/CBMikwFBVV95cUxNa0xPcTJZOVBFSEZnRk4tNXRmc1pJd3hoWXBpVGNKVUR1V2F3LTE1SHJ3RU9XcnpNa1RYRDlVbWRaalJtbHp1bkFETDRER0dsZTlNSDRFNkN5SHVyT0IyenBldnd3NXE5NDg2c1I5M2JpamxfTEJycGVlV3F6MFZobjU3V21ublR3eUNXM3ZuYnV3YUE?oc=5)
+
+---
+
+### [Deadly mine collapse traps workers in eastern India | DW News - Modern Ghana](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiVGR0ay16YTJ5OUlyckNVSml2NThLVW5lNmc4S1ozTDZUZ2NVTU5jNWVKdE9rX2YzdGx4dmE2aTNLV2liQ3Z4cmc1UHdXWkI4dzM2eGpabXVNeW8zNlHSAVxBVV95cUxON28xbU5yQkZxcmRMRzlrMmxmMlB0ZWNuN0hwWVA3MzAxZ3dicEd2LVM2cjdEeUptNHNpUkd0d2RWVVBCZGpWTWZKWkw4N0tqcWRNYVhXTkxzdEdQZQ?oc=5)
+
+2026-12-14
+
+Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiVGR0ay16YTJ5OUlyckNVSml2NThLVW5lNmc4S1ozTDZUZ2NVTU5jNWVKdE9rX2YzdGx4dmE2aTNLV2liQ3Z4cmc1UHdXWkI4dzM2eGpabXVNeW8zNlHSAVxBVV95cUxON28xbU5yQkZxcmRMRzlrMmxmMlB0ZWNuN0hwWVA3MzAxZ3dicEd2LVM2cjdEeUptNHNpUkd0d2RWVVBCZGpWTWZKWkw4N0tqcWRNYVhXTkxzdEdQZQ?oc=5)
+
+---
 
 ### [Tiger spotted in Muar, Malaysia’s parks department sets up traps - The Straits Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxPVGxpRGJVS29nQWlNR1JkRXN2OG1iak5ndzh1a3hWeXJ1UkZUV1pEQkdxNjUweFNmM3l5aDBPb25WR25oWnkxbTZyYUU3MUNYUEUtWkltRG9JbzFSUHJBUWZlaVVVcDJVaURRUm9UdmVyYjVETWE2ZUlUaE1KdDhrRHdncGQtakpJdGlRdzRBZDV0VDZZRlFhUGg5OVoxWWM2ZWJwVGd5NA?oc=5)
 

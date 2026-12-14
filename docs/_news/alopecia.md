@@ -3,9 +3,9 @@ layout: default
 title: "hair loss (alopecia) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about hair loss (alopecia). 23 articles, 3 related drugs."
+description: "Health news about hair loss (alopecia). 27 articles, 3 related drugs."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # hair loss (alopecia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about hair loss (alopecia)?">
-<strong>hair loss (alopecia)</strong> currently has <strong>23 news articles</strong> and 3 related drugs.
+<strong>hair loss (alopecia)</strong> currently has <strong>27 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,39 @@ This page brings together the latest health news about “hair loss” and lists
 </ul>
 </div>
 
-## Related News (23)
+## Related News (27)
+
+### [Handok launches roll-on minoxidil treatment for male pattern hair loss - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE10WU8tOTVRaVdMN3BXd2lIR1k0Ylh1cXhvYkxGUEdYVVZ3eGJvdmRMM0s0Vk5DRFlILWY4Z3g0OEpYbFYxSkY0U2FVZkh1QU8yVERXTERzbjRqVVJ5NzFjTEhRWFI5dGRKNHhlbl9B0gFyQVVfeXFMTUY4MXFpa0NVSGxYX0RrdkRzS0ZuUmRjbnI0eWFmd3B6NXFCNjZCWWxSTjVvYzc2N3ExNjVpdUV6d3VIeTllWFBnc2tyS0xYa3cxOVcxdjZEQk1oNWdEcG1sQkx0bnBBSFB5Y05TUTVienVB?oc=5)
+
+2026-12-14
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE10WU8tOTVRaVdMN3BXd2lIR1k0Ylh1cXhvYkxGUEdYVVZ3eGJvdmRMM0s0Vk5DRFlILWY4Z3g0OEpYbFYxSkY0U2FVZkh1QU8yVERXTERzbjRqVVJ5NzFjTEhRWFI5dGRKNHhlbl9B0gFyQVVfeXFMTUY4MXFpa0NVSGxYX0RrdkRzS0ZuUmRjbnI0eWFmd3B6NXFCNjZCWWxSTjVvYzc2N3ExNjVpdUV6d3VIeTllWFBnc2tyS0xYa3cxOVcxdjZEQk1oNWdEcG1sQkx0bnBBSFB5Y05TUTVienVB?oc=5)
+
+---
+
+### [Review Finds Limited Evidence for Mometasone in Patchy Alopecia Areata](https://news.google.com/rss/articles/CBMimwFBVV95cUxNLWdfNXc5aUtsVzRrbFNVa1ZMTlItaGZkNjZzWG5NTDRwRktOV2M0bmFVeGJSRUcwU1Ztbnp0N1dWemtVYWg5aWhrZ2o2WTZjQmxjVGx4MjQ5ZFJMaV9kMTFtMmRTTkYxVFhTNl84Ni05bnZNWDNRWHczTHJ0VF9XUWxaeXNBREY4SDVFMnJHWmY4N1EyYVg3Vm9Odw?oc=5)
+
+2026-12-14
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNLWdfNXc5aUtsVzRrbFNVa1ZMTlItaGZkNjZzWG5NTDRwRktOV2M0bmFVeGJSRUcwU1Ztbnp0N1dWemtVYWg5aWhrZ2o2WTZjQmxjVGx4MjQ5ZFJMaV9kMTFtMmRTTkYxVFhTNl84Ni05bnZNWDNRWHczTHJ0VF9XUWxaeXNBREY4SDVFMnJHWmY4N1EyYVg3Vm9Odw?oc=5)
+
+---
+
+### [NXT Star Thea Hail Fires Back At Claims She Faked Alopecia - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE5JNjlkVXJfN19VSGZjdVhuUV9YeFRhRUdTbktkN01CczBpWUhwOGl0YnM1UEJLQ2NXajNON3JKMlFjLWRvbjhJeExlTEJuSWVRZVdJdmpqTUhBc0hEY2F6clRqRll6UmZpT09VNF9vX18wWnVvbmJBZ1pSTUI0TnN2YnFiTmEyLXB0WHI3WVFrRUU4TE9KdXRTQWo5TEFMV2tJWnFtVjl3aDduYkRqUUpLenJ4ekg3?oc=5)
+
+2026-12-13
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE5JNjlkVXJfN19VSGZjdVhuUV9YeFRhRUdTbktkN01CczBpWUhwOGl0YnM1UEJLQ2NXajNON3JKMlFjLWRvbjhJeExlTEJuSWVRZVdJdmpqTUhBc0hEY2F6clRqRll6UmZpT09VNF9vX18wWnVvbmJBZ1pSTUI0TnN2YnFiTmEyLXB0WHI3WVFrRUU4TE9KdXRTQWo5TEFMV2tJWnFtVjl3aDduYkRqUUpLenJ4ekg3?oc=5)
+
+---
+
+### [Thea Hail denies faking alopecia, says she has lost about 40 percent of her hair](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vTkx3TDNmc1ZBclNJTTBUd19MeWQ4d3EtUEtVYURia1lQbEpUSktwWWtoQXhuTEVCVDdsY0E3WHVyVWI2THJhb29uYnVqNFE?oc=5)
+
+2026-12-13
+
+Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vTkx3TDNmc1ZBclNJTTBUd19MeWQ4d3EtUEtVYURia1lQbEpUSktwWWtoQXhuTEVCVDdsY0E3WHVyVWI2THJhb29uYnVqNFE?oc=5)
+
+---
 
 ### [Strabane woman raises £1,000 for alopecia awareness - We Are Tyrone](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMTBfTFRHS3JWYWc1SHctSUt1TktZS2dNeW5uSHhEaDBibklMTklTdTktQ1RIcndmc0NFX0xrX0NYUFlycEs5WnlGcXRpd01KUlctM2JUOGY1eW9sRkxMNDV1cndPSUZMTVRZTGppaEM1cGxGMHc1M1ZhM0E4TVVZZGJhWlpueDFoMmUySmhlVkZRLUE?oc=5)
 

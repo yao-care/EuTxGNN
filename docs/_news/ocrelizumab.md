@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Ocrelizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Ocrelizumab?">
-<strong>Ocrelizumab</strong> currently has <strong>37 news articles</strong>, with 5 predicted indications.
+<strong>Ocrelizumab</strong> currently has <strong>38 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (38)
+
+### [Sclerosi multipla, una molecola sperimentale favorisce la riparazione della mielina nei topi](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcnM1TkE3YjF1dXpMMmNBS3ZtenA5ckoyX1l3UXlWbDhiMTFWRmFVVGxIdlBiYi03Q3pmd2x2cXB0OUxRUXpYbm9mS1ZyaGl3TEpVcXRYNlJPQ05PN0tGcnpPUWNGNWdFdnRqTjNyLWhWNVU1akU0UklkTXhpZWlzWWw5N2Q3X1RGY0Q1WmF1RWVGVVQxdmdiZVBOVTBseFlYYmhXWHRrVExHS1BSQk9IcnAzaHF1T3lTeWdkbGdESElfcHRkaWpZUXR0QzdNSmQ2TktMWDBtS21LQnUzYWRNZG9yazdEdw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">sclerosi multipla</span>
+
+<span class="news-basis">Link: “sclerosi multipla” → original (approved) indication</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcnM1TkE3YjF1dXpMMmNBS3ZtenA5ckoyX1l3UXlWbDhiMTFWRmFVVGxIdlBiYi03Q3pmd2x2cXB0OUxRUXpYbm9mS1ZyaGl3TEpVcXRYNlJPQ05PN0tGcnpPUWNGNWdFdnRqTjNyLWhWNVU1akU0UklkTXhpZWlzWWw5N2Q3X1RGY0Q1WmF1RWVGVVQxdmdiZVBOVTBseFlYYmhXWHRrVExHS1BSQk9IcnAzaHF1T3lTeWdkbGdESElfcHRkaWpZUXR0QzdNSmQ2TktMWDBtS21LQnUzYWRNZG9yazdEdw?oc=5)
+
+---
 
 ### [Pendant près de 20 ans, elle a été soignée pour une sclérose en plaques… une maladie qu'elle n'a jamais eue - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOLTc1QXdxTXY4bVk0N093SW10Tks5WHh5N1NyZUNubDQ4bGZmMkktSThZUktsS0FnN0RzdmNZdUdOWnhHek5GdE1ET1hJY3VzVFFxSmtKTG9aSDNWNUtEUHg1a2lHcHlvVERtMS1ZVDdsNWpKZ3FvX3hWRllLTlJNcU1BUW10Q1pwaHpRdTdaakJfampsV0xlaU9GN3JERklFUXY1ZlNZeDVfRVJvS2dHa3BwVWhEVDFieGthalYwenNLM0RBYWpvYjlRb0cxbkh1c0NpRjJHQ1hGdUhIOG9tM2hBSFhCTjh3?oc=5)
 

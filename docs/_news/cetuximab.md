@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cetuximab. 10 predicted indications."
 permalink: /news/cetuximab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Cetuximab News
@@ -46,7 +46,7 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 
 ### [Charité oncologist reports major progress in bowel and pancreatic cancer therapy](https://news.google.com/rss/articles/CBMitwFBVV95cUxQVFhNa3hqbmt4dzlMeTlzUTlhcTU5YWpFLWlBMzhjYWNUcVhUblBSYmVNNHFrUzd3QzN1NE5mTjF3VEUzc1M0NFpINFZnSUVIZ0hsR3lncjZ1OE5aaE1pMUJFRUZDZzVHX0VJSHI3RkVaU2l4WmdYWkJlTjI2dUVxNDRVbW5IbENHTmEwSFBMTFdJTFhsRFJ0dXVYT0N2MFBlUUZyYWJvbVNucnlTUS1ZZDJUYTR6VEk?oc=5)
 
-2026-12-13 <span class="news-drug-tag">Cetuximab</span> <span class="news-drug-tag">Encorafenib</span> <span class="news-indication-tag">cancer</span>
+2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-drug-tag">Cetuximab</span> <span class="news-drug-tag">Encorafenib</span>
 
 <span class="news-basis">Link: “cetuximab” → the news mentions this drug</span>
 

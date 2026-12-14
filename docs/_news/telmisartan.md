@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Telmisartan. 9 predicted indications."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Telmisartan News
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 <li>pulmonary hypertension owing to lung disease and/or hypoxia</li>
 <li>pulmonary hypertension with unclear multifactorial mechanism</li>
 <li>malignant hypertensive renal disease</li>
-<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 intracerebral hemorrhage</span></li>
+<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 brain bleed</span></li>
 <li>Braddock syndrome</li>
 </ul></li>
 </ul>
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 
 ## Related News (50)
 
+### [Hypertensive Schwangerschaftserkrankungen erhöhen langfristig das kardiovaskuläre Risiko - Biermann Medizin](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVzAydG9sampqVHdiLXYyN0YwTnhZVXQ3dTJDTk1IaWVhUTBMbkZKYV9EMFFya0I3OFpYN3JnMlJqQ0EzazJ1SG5GbXd5bnRIUGdvRkJMd3dqeHhJXzVQMDFFS0dVbGl0ZmJxcndTT3VVYWFZWVJ0RUR1dlN5bVhQSlh4STEyWVBaWGNBMllPcnBUYzNUZGdiRExxZ2tEbXN1VmpEVW9remduclp0T2YwcTFYRlp4QVdaRFU0?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Bluthochdruck</span>
+
+<span class="news-basis">Link: “Bluthochdruck” → original (approved) indication</span>
+
+Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVzAydG9sampqVHdiLXYyN0YwTnhZVXQ3dTJDTk1IaWVhUTBMbkZKYV9EMFFya0I3OFpYN3JnMlJqQ0EzazJ1SG5GbXd5bnRIUGdvRkJMd3dqeHhJXzVQMDFFS0dVbGl0ZmJxcndTT3VVYWFZWVJ0RUR1dlN5bVhQSlh4STEyWVBaWGNBMllPcnBUYzNUZGdiRExxZ2tEbXN1VmpEVW9remduclp0T2YwcTFYRlp4QVdaRFU0?oc=5)
+
+---
+
 ### [Springfield man accused of stomping on victim, causing brain bleed, broken nose - Alaska's News Source](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaHJJZWJ2V3JsTUdod2M1bFVVRjV6UkVBY2xya3ZFZlNNSl9KVEVQaWw0S19EOGQ3RWpMX2NmYmd3UFR5YzU0WklSVWFNZHJvbVowTG8xbi1jMjRuZ3ZMOEp1ZVZLQW5KS2Z1RDZZN3otRWltSF9MVEtRWEZiOFk3dWpLV2d6bDRjVEVCaTdtd3pTQkhjUWZVSWdkV2JYS3Mtel9KQ1VpOHBWREp3UlVUWTZDTWp6dXBTdjB3bjFKaUg?oc=5)
 
 2026-12-13 <span class="news-indication-tag">brain bleed</span>
@@ -50,6 +60,16 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 <span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [Alaska's News Source](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaHJJZWJ2V3JsTUdod2M1bFVVRjV6UkVBY2xya3ZFZlNNSl9KVEVQaWw0S19EOGQ3RWpMX2NmYmd3UFR5YzU0WklSVWFNZHJvbVowTG8xbi1jMjRuZ3ZMOEp1ZVZLQW5KS2Z1RDZZN3otRWltSF9MVEtRWEZiOFk3dWpLV2d6bDRjVEVCaTdtd3pTQkhjUWZVSWdkV2JYS3Mtel9KQ1VpOHBWREp3UlVUWTZDTWp6dXBTdjB3bjFKaUg?oc=5) · [KLTV.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTkxrekNQTWM2Y1RCMFZIMTZTR18xN29nM2RTRkhWeGVJQldkV1MteVNOdk9zT2JFVFZQVzZUblJlbzhzWl9kZFNSWEhfZUY0LTlhS3BSVERWRFR1RGJjMVVZdnZ1SC14azZvSWw1aGx0RkdvLWhoSlR3NHNlSHJ0QVR2X18xTGJNcVlaNlhSaS1BWDBSTXZId1ZGZU5sTE5LaVBETWc0ejNUZ2RUcC1V?oc=5) · [fox8live.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxNTEUzRTVTYzdfU3Fhd3RMLWdXMzRHMWdTNW03NUJrQ3F3ZndzMS16eTBoMkwtU3pscFJ0MUVIYm50Um9yV0hQc3d0cno3ejlCTVJYMnZ2ZEppNG9fVkZ5bUdzWkhYLU9Sakc2eDFxaVZsWGZnUDFKUV9UVG5PejVPQ3BqSnRzTHBrQjhUMjMtenNDNWpKbDFaVnNMa1QwbmRsRlRnRHNiendQNjBsVUo5dkFSSzU?oc=5) · [KCRG](https://news.google.com/rss/articles/CBMirwFBVV95cUxPV3RhNjlNTWxYRTNNZ3FTbnlfZUtpTXJkSWUzcVkwR0JOdVhWVTdSRTk2M2ItdXNhVHZNVTRLN2htOVZfSVVTUGhZYmFOZTY3cU5DcVA1STlDNnBCOW9iN08yRXo2cE9DYlJ3YTVITUdmVDVyTnZQdlp1M0xicGY0eFM3SFN5Nk1OMGtOcnA4ZGpMSy03UnAyNkYybS1DRG82b0dVdEFfZkx5cEM1MzFV?oc=5) · [WLFI](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdlVvb0pnM1dUNTFUeXVTQk9YN0tJa09hRTdpR3czaGdUMmIzU0dsbFluM2RLWUhlenhyeGd5VUtPWlRWbmVTc0I2UWlPbVM1OVdzajFNMnVmby12RE1qc3ZSaXpJanh5R0JKNm9lT21kV3R3RDUycW1DQWtFSFB1ci1RUllpYXNKZTlMWGxXWEhUX1JFMlk3cTFmX2NSZzEtdE1ENWdNNDBXVWtNUi1B?oc=5) · [KY3](https://news.google.com/rss/articles/CBMirgFBVV95cUxNaG9PVEU3T0ZMdTRNdV95TnZ0UUZMbnljTXk0V2Z3UkZleUQxNUpkUUp4bEw2NlNhcThxTU9PRnZ6RW4tdU9nLUVRUU1GSmgwZndTMG5ILUZjVG5FZURzSlBLcHR3VTc1clhGVG9KNUtWTFRzMVgtQmNzRHRyZW1nT2RMQnJaVlFid3dkZ2h3RzBjODhiZDZJamM1Rk1wMkRLQk9WbDlzR2RhUzRyM1E?oc=5)
+
+---
+
+### [Hypertension : 5 idées de recettes festives pour se faire plaisir pendant les fêtes](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNEJzV3ZFSjJhNGt1NnRIZWVFMEkyUjNSQmZLc3k0TXZMSUhKb3BmWDB4eFFXc1VTLUVsWFg0dldneG1Yckx3R1FGTXQtY2tWNDZhRFY2QkxkRnBDSWMwMXF4MmszZlJpa0xKbWFfMDhKeWFsQk9pYzdJeXZKS3JfWFMyQjRmekJHZXZsTFpoaGg2T29FQWFubl9vUk43enJSZlFkRHB4ZkZlU21jQ0N6cm1wY0JicE1NZ2dj?oc=5)
+
+2026-12-13 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">accident vasculaire cérébral</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [CNews](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNEJzV3ZFSjJhNGt1NnRIZWVFMEkyUjNSQmZLc3k0TXZMSUhKb3BmWDB4eFFXc1VTLUVsWFg0dldneG1Yckx3R1FGTXQtY2tWNDZhRFY2QkxkRnBDSWMwMXF4MmszZlJpa0xKbWFfMDhKeWFsQk9pYzdJeXZKS3JfWFMyQjRmekJHZXZsTFpoaGg2T29FQWFubl9vUk43enJSZlFkRHB4ZkZlU21jQ0N6cm1wY0JicE1NZ2dj?oc=5)
 
 ---
 
@@ -215,9 +235,9 @@ Source: [The Statesman](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdkt
 
 ### [High blood pressure rewires the immune system to drive heart disease](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
 
-2026-12-09 <span class="news-indication-tag">hypertension</span>
+2026-12-09 <span class="news-indication-tag">high blood pressure</span>
 
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
 
@@ -520,26 +540,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “hipertensión” → original (approved) indication</span>
 
 Source: [Infosalus](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcUxUeEQ4TDdtX1Y4X3JOc29RN1JOSE90V29TQUVDNmFwc2JJQTFEc280TTRtN01uNjRMclY3T09tYzltQ1ZZWE90YWwxUld2VkRLaDhndE9hdmE2czUwRlBubFBsRnFqc0FLSHhieXRsaTN0VEdFR2M4RkZEWXZQdTAtcy05dmRSWVpfU3I4VGdJUWd5eHU5MFk4Zk51ZldLUjZfUUdGOG81R0xJajZmTXBjVFpNV1hINmpYVFlXSVdCUTZqZWtOY2dYcWl1QzZuU2d0RDRZclBXSmJleVdkY2tKM29pREgxX0hZVTlVMA?oc=5)
-
----
-
-### [Clinical and Radiological Factors Associated With Hematoma Expansion in Spontaneous Intracerebral Hemorrhage](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc1FMLWRZa3dRQjk4c3prVUJFMThBYlpadW9GZkVoY2g3TTY5RGN5NVQzRER1NXFYdU5YVFFxdEJ3cmNKUHVWMU54RDBzZDFpQUptaTYxejJadHgxc2Q2MmVtRTdEUUJCT29RenlsU3U5R01pMU5EY01CbWdJYXBBQzJTNVZNdldJbzkxZmJ3UDItZ0VyWlZISHNjVUJMdzRsWHdrTnAzd0FqczRHT0Q3NGVOaGwzMElFT0QtajZITjNZdEZ2RHlZNXlZSnF0YVo0cG4tRTlDM3pxeXRiZXJITA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">intracerebral hemorrhage</span>
-
-<span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc1FMLWRZa3dRQjk4c3prVUJFMThBYlpadW9GZkVoY2g3TTY5RGN5NVQzRER1NXFYdU5YVFFxdEJ3cmNKUHVWMU54RDBzZDFpQUptaTYxejJadHgxc2Q2MmVtRTdEUUJCT29RenlsU3U5R01pMU5EY01CbWdJYXBBQzJTNVZNdldJbzkxZmJ3UDItZ0VyWlZISHNjVUJMdzRsWHdrTnAzd0FqczRHT0Q3NGVOaGwzMElFT0QtajZITjNZdEZ2RHlZNXlZSnF0YVo0cG4tRTlDM3pxeXRiZXJITA?oc=5)
-
----
-
-### [La hipertensión durante el embarazo duplica el riesgo de sufrir un infarto o un ictus años después](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGlxbnExQ1lNTjJJV3I4TUZ0bFFEZ0toYXhESW5ENTZjSXcyeThySFZOSHhDc2R1OHFQRXh2SFFaVHJMMl9NZmRWblRJSmxkWUh6YThaU2VwdDdDQ1JYUzRNVVY0Qk1FVjFJenltYVVBYlp4aXA0bjA4X1pRM3ZRdnRMbjBJblhzLVRwQWdEOUtZMS03MHJyVzJZdFk?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Link: “hipertensión” → original (approved) indication</span>
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGlxbnExQ1lNTjJJV3I4TUZ0bFFEZ0toYXhESW5ENTZjSXcyeThySFZOSHhDc2R1OHFQRXh2SFFaVHJMMl9NZmRWblRJSmxkWUh6YThaU2VwdDdDQ1JYUzRNVVY0Qk1FVjFJenltYVVBYlp4aXA0bjA4X1pRM3ZRdnRMbjBJblhzLVRwQWdEOUtZMS03MHJyVzJZdFk?oc=5)
 
 ---
 

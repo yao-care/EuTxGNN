@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Brodalumab. 10 predicted indications."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Brodalumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Brodalumab?">
-<strong>Brodalumab</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
+<strong>Brodalumab</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [Die Ernährungs-Docs (64) 14.12.2026 21:00](https://news.google.com/rss/articles/CBMid0FVX3lxTE82eWx5dnhmUUlSSVJIaTdEUjJyb3cxUHpGNmlDNWU0blEwbk9RQV9PTHdyekt3VV9fTVF2NGtjeWhTVXNHSk13UE5uR1VicWhFcE4yRTVaWW15b2I2b0ZMdkN1Njh1bHQtalFxbkh1bVU2UU9SZ1pV?oc=5)
+
+2026-12-14 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [rbb24.de](https://news.google.com/rss/articles/CBMid0FVX3lxTE82eWx5dnhmUUlSSVJIaTdEUjJyb3cxUHpGNmlDNWU0blEwbk9RQV9PTHdyekt3VV9fTVF2NGtjeWhTVXNHSk13UE5uR1VicWhFcE4yRTVaWW15b2I2b0ZMdkN1Njh1bHQtalFxbkh1bVU2UU9SZ1pV?oc=5)
+
+---
 
 ### [DWP confirms 46 eye conditions that could qualify for up to £778 - Wales Online](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOU5xM1RhWktKYndYTmRMWng5RE9sTnpwLThhT2x3ZkpGOEp6akdROWFLRjVJUmVxaUF6Wk1jX3JTMUdlVjdhQmVuRHZEQnJrME0ycDkyQWZINm5udGMxTXJLZ19sQkktTDVQSlhmRFVzejBORVFWcEJ1X3JYZ3JjcWlSeUVPVWZmTXdoS2N30gGTAUFVX3lxTE9WUnYxVnUyYzU4TkliV0VkMmp4ZXlkR2g3VUNCdXhSYVdUSkNxUEhvajhtUzV2cFhheUtUN1lVbWVVUlUySC1QWlBCTGduMW9PcG5xT2tuZG15N0RXbGJkMWtTSlFoeUswTmt0NTMxbDBSTks0b0JCRFRUM2dqdmtfTFNJV0ZMN0ZVWVBtT21TOXZ6SQ?oc=5)
 

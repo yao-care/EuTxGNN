@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Duloxetine News
@@ -44,6 +44,46 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 
 ## Related News (50)
 
+### [Michael Pollan über Psilocybin: Wie Pilze Depression + Sucht lösen](https://news.google.com/rss/articles/CBMivwFBVV95cUxOd3dJcWZ6MEkxZlRUTjhCcm5yeXlHakwzUGtwdENUMEtnRkx1enpLdWNRNkp5aDdKTXNIYUpudnlyckxGbXpQc3NhU0JqQlJYYWhSS3BxU01HcU9KRlFRT29fN3lTaUt3eEdFaUpTVlgzRF9PdFo1S2xEWGEweGZZVnpEVEZMNm1YYUJSbU5sdlFueHQ2YWtOM0RacWw5RE1COFlDY2luN1R2OHFMWHNOM2pSQ1NGNzZJZzRJQXZGdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [WHUDAT](https://news.google.com/rss/articles/CBMivwFBVV95cUxOd3dJcWZ6MEkxZlRUTjhCcm5yeXlHakwzUGtwdENUMEtnRkx1enpLdWNRNkp5aDdKTXNIYUpudnlyckxGbXpQc3NhU0JqQlJYYWhSS3BxU01HcU9KRlFRT29fN3lTaUt3eEdFaUpTVlgzRF9PdFo1S2xEWGEweGZZVnpEVEZMNm1YYUJSbU5sdlFueHQ2YWtOM0RacWw5RE1COFlDY2luN1R2OHFMWHNOM2pSQ1NGNzZJZzRJQXZGdw?oc=5)
+
+---
+
+### [Warum sind sowohl Blut- als auch Urintests bei Diabetes notwendig?](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeUZaTi1HY05yQ0NDcDNXMm01a05ab0lnWlZpcUkxZHhoc19jbFNtX3F5d2p2SFhBQnE5d09FWE1BTGFEbTk0VW1yNWREUGFySGo0WTRqTmV4dFY3NC03OUhzWkJPb3R3RVd3MTBGbVdXWUdEZDJXOFNzQ2xXS3MyU0ZQX1RnVVg0TjBZQW1UZ2c?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeUZaTi1HY05yQ0NDcDNXMm01a05ab0lnWlZpcUkxZHhoc19jbFNtX3F5d2p2SFhBQnE5d09FWE1BTGFEbTk0VW1yNWREUGFySGo0WTRqTmV4dFY3NC03OUhzWkJPb3R3RVd3MTBGbVdXWUdEZDJXOFNzQ2xXS3MyU0ZQX1RnVVg0TjBZQW1UZ2c?oc=5)
+
+---
+
+### [Diabete, la malattia silenziosa che colpisce sempre più giovani: cosa sapere prima che sia tardi](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdTRGU3dJTnZWWFotc0pSY3pNaG9QOW1NeVJTNlN4M1VPT2pBUkpkYzVfRjl0WUIwQUJ4VVJETnBTanJIRlVzSzVUVG1aWHhCY25XU0VIVFZwSGhqZ0dKc0RIN2JnNk5iUG1jbzIxdkc4VVZVb0IzWEZFV0Q3NVVXTHV2VkM1dFdURnJaWm9UckhGM3BIeWpTSjhCVi16SG12UTVhcERn?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [BolognaToday](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdTRGU3dJTnZWWFotc0pSY3pNaG9QOW1NeVJTNlN4M1VPT2pBUkpkYzVfRjl0WUIwQUJ4VVJETnBTanJIRlVzSzVUVG1aWHhCY25XU0VIVFZwSGhqZ0dKc0RIN2JnNk5iUG1jbzIxdkc4VVZVb0IzWEZFV0Q3NVVXTHV2VkM1dFdURnJaWm9UckhGM3BIeWpTSjhCVi16SG12UTVhcERn?oc=5)
+
+---
+
+### [CAR-T prodotte direttamente nell'organismo: la nuova frontiera contro mieloma e diabete di tipo 1](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUEN1NWpmd2kzMVRNQ1hUV2t4czYyNWhzLUhxTEhCLXEzTW85UGVEbThwSndxS3RQYmNucnFabTBzYXFTWmh5M0RVZUNodmMwRWdIc1VKS2ZuWGZMZzVYdldTQzhXU1ZkMmMxbkpsaGo0N2JsT1IzSlJsOEpjTWRxaXJqMHg0X3Fva0ZoQjc2TnJBa1ZuTExNc1ByVjcxZXBCSUpwOElkSHl2eDJHeTJkWUd3TC1pQVJpQlBsM2tJcTBmbzZCQVNyazkwczVGTjltYXh2OVhCeWhEaS1BVklIT1R4ZEEzQ21Ha0xIaw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUEN1NWpmd2kzMVRNQ1hUV2t4czYyNWhzLUhxTEhCLXEzTW85UGVEbThwSndxS3RQYmNucnFabTBzYXFTWmh5M0RVZUNodmMwRWdIc1VKS2ZuWGZMZzVYdldTQzhXU1ZkMmMxbkpsaGo0N2JsT1IzSlJsOEpjTWRxaXJqMHg0X3Fva0ZoQjc2TnJBa1ZuTExNc1ByVjcxZXBCSUpwOElkSHl2eDJHeTJkWUd3TC1pQVJpQlBsM2tJcTBmbzZCQVNyazkwczVGTjltYXh2OVhCeWhEaS1BVklIT1R4ZEEzQ21Ha0xIaw?oc=5)
+
+---
+
 ### [Schlechte Luft schadet dem Stoffwechsel bei Typ-2-Diabetes - Diabetes News Media AG](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWk0wdXo2RTlkekJzNU1XOHRTR0FTc196WWc1SnZnQnBTdFJWRDVrRzg1VmtiVUZ2S0lOdjg5dFpybHV6OUR2YU5vWVczVUdPYmJjNllHZ1JuQU5xU3R0RkVwclBlVC04bUpCZWNIT2hyRFpfSVRqcjZERlY5dzAtVGJGX0w5bUptVC1qY2JaRXJ6WFFzUEp5cFFjQ3RLVkln?oc=5)
 
 2026-12-12 <span class="news-indication-tag">diabetes</span>
@@ -51,6 +91,16 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Diabetes News Media AG](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWk0wdXo2RTlkekJzNU1XOHRTR0FTc196WWc1SnZnQnBTdFJWRDVrRzg1VmtiVUZ2S0lOdjg5dFpybHV6OUR2YU5vWVczVUdPYmJjNllHZ1JuQU5xU3R0RkVwclBlVC04bUpCZWNIT2hyRFpfSVRqcjZERlY5dzAtVGJGX0w5bUptVC1qY2JaRXJ6WFFzUEp5cFFjQ3RLVkln?oc=5)
+
+---
+
+### [Adrenocorticotropic Hormone (ACTH)-Independent Cushing Syndrome Presenting as Difficult-To-Control Type 2 Diabetes](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLU9Bd3RmRmVEenVyNkRkdl9qa1hieHBVamVYaERmX2RvLWJUb3haLUczY3hENnZOc1VzUWwzUkxia1VQOFQxVF9JM3JFMG00ODhuN1F3YkRab0ExTHNyeTZZaVREUjNxcXhoaEVoRU9ZZnNDWEQybVNQUjZRaVQ0SW9QWGsxVVF4WGNWblpHeFpTcWlOdXB3Y0t5X3dlT21CWmZ2Qjg3R3F3OGZldHNNRkRhdS05Y1prMEdRUVhCeWtBUzNYQlljSXBkOGFBNzFaelIxaUN4bWt5cHFXSGtQaWl2Q05odw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLU9Bd3RmRmVEenVyNkRkdl9qa1hieHBVamVYaERmX2RvLWJUb3haLUczY3hENnZOc1VzUWwzUkxia1VQOFQxVF9JM3JFMG00ODhuN1F3YkRab0ExTHNyeTZZaVREUjNxcXhoaEVoRU9ZZnNDWEQybVNQUjZRaVQ0SW9QWGsxVVF4WGNWblpHeFpTcWlOdXB3Y0t5X3dlT21CWmZ2Qjg3R3F3OGZldHNNRkRhdS05Y1prMEdRUVhCeWtBUzNYQlljSXBkOGFBNzFaelIxaUN4bWt5cHFXSGtQaWl2Q05odw?oc=5)
 
 ---
 
@@ -194,13 +244,13 @@ Source: [Diabetes.co.uk](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG
 
 ---
 
-### [‘In the Mouth’ Review: A Charming Black-and-White Oddity Makes a Respectable Case for Agoraphobia](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SXzdOMXJRMnN4b2ZlQmhVWUNBUjBfV0I3Mm9vMzVGWnFOVjQ3VUJIaGQyMTQ4bDlPVnFJTHl1ZXdnMm13cXNZcmJKWGRTb3c1Mk5IRmtTNmNHdk5jVkp1Z2JkaWM2UQ?oc=5)
+### [‘In the Mouth’ Review: A Charming Black-and-White Oddity Makes a Respectable Case for Agoraphobia](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVibFVCc2VYZ2l0SFFndEROa3J0R3RETVZWWUl4OXF1Z0NIZjlMSXdKV2xZZUFHRVJiSHZGd0JhcmlmZHJrU2Jtd245dmJJRXNsTEFXZjVjTUM2aFdScGJaSGozT2p4UzdZOHg5QmhYdlAzcTlmUGJ5eGY5NUU2enBiYWVSSDQ?oc=5)
 
 2026-12-09 <span class="news-indication-tag">agoraphobia</span>
 
 <span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
 
-Source: [IMDb](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SXzdOMXJRMnN4b2ZlQmhVWUNBUjBfV0I3Mm9vMzVGWnFOVjQ3VUJIaGQyMTQ4bDlPVnFJTHl1ZXdnMm13cXNZcmJKWGRTb3c1Mk5IRmtTNmNHdk5jVkp1Z2JkaWM2UQ?oc=5) · [IndieWire](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVibFVCc2VYZ2l0SFFndEROa3J0R3RETVZWWUl4OXF1Z0NIZjlMSXdKV2xZZUFHRVJiSHZGd0JhcmlmZHJrU2Jtd245dmJJRXNsTEFXZjVjTUM2aFdScGJaSGozT2p4UzdZOHg5QmhYdlAzcTlmUGJ5eGY5NUU2enBiYWVSSDQ?oc=5)
+Source: [IndieWire](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVibFVCc2VYZ2l0SFFndEROa3J0R3RETVZWWUl4OXF1Z0NIZjlMSXdKV2xZZUFHRVJiSHZGd0JhcmlmZHJrU2Jtd245dmJJRXNsTEFXZjVjTUM2aFdScGJaSGozT2p4UzdZOHg5QmhYdlAzcTlmUGJ5eGY5NUU2enBiYWVSSDQ?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [WELT](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU0FLVzEwaDVp
 <span class="news-basis">Link: “depresión” → original (approved) indication</span>
 
 Source: [La Razón](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaUlMRDdyeEVoTjM0YjZDSUFfWVpuTk9XU280SlByc3M1VkY4YjZoeWtoSEVUUk56WUplalVnV01WeXJpV1lPSGdvc3J0RkdJdDF4bnhUako5Y2lfOGlZTHdNOHA2eHdVZ3JVVV9kNWpienVmemZIQ2NHWHVQQ3JtYm9MMjJpNXpwZ0hsSlg2cE1ZVU9WZy1idzRPQlFfUmRlNXFYSkdzMEN6eldjY21oMzAxRUhMR0lVQXk4eHR1TVY3dlJCTkE0UdIB3AFBVV95cUxPcWllVTExd1lLckNwS0owcUtTWkxjbExHVXJiaU9ONEltUFdEOUQ3ZGtWcWFpYnF5b2dPU0VWSjBrVEkxNjZGZ0dQSWt5T19WMXJibXZwSzZoWnp5dUhrTDh1MFRlTVE4MXJUSy1CdzZma2ltNS14blVUYU1zM1dQYm5vV3pjZnZQWDRzVW53UHhIT1dhRXQzR1JkSXhVTEJMZlhOdXlCNklQWDVIQXJBaHRUcjIybnFEOXgtRVliaVkyTGtWSGRFU2lpNGsxZ2dIS1VJaUo4VVFNOVhn?oc=5)
-
----
-
-### [Longer Sleep Duration May Be Associated With Increased Risk of Diabetic Nephropathy in Type 2 Diabetes:... - Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSW1lTnRldHRadmpXdm9UcXV1clNHRUhzTGtoeTY2bDJMendrSUotakZPcEFDRklVM0lDWEdQYVJhd2M2SHZqSS1QZkJpa2YtTDhsaWdzdW5Jcm5KaVBtQU9qMHBtVG1SMDIwR2cyTEpjS2RmVVNRVFF4NUtpMnRqTFp1SF9zOUF3WVZGdjVybEFyT1ZEUElWZlptTVBlVTFSS0Vpcm45LXU1bkU1QjJOWm9tTF9tNTh5NWxXRmhfWXd5cmJ0ZkhDOWVOMDZTVWhWd05MUk9BV1JRaVFHcl9taDJxLUtXTWg5bDBjZWFSaHjSAfYBQVVfeXFMTlp2dWQzZnJIUFVNbFVJdEd2Skw0cTlxYnRuZDVvQmRyd1k3ZV9aRkd4QXV3M0tVanpzeVFoaFV0aF9ldW1NWkdLMUl1QXZTZzdXQXpCb0FfUkxmVUFuZlhRSFlRSElTOERFQVNjMTdlN3RCRXhIQlozaG03VWZWeEJWTHRVUjJYa2lCYjY1a3BDandJNDJwSDU5Y1Z4M2lQQXhaaTVFN0tURmhhcmFxMnl2bVotZGgzRmJVZFVWTUVXbzBBZFlXRFBTSWtBejZlX21NWHVXVktVQUg3Q3hsNGtRSUhtNmxjaUJrSUcxcDR4UXpRX3hn?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">diabetic nephropathy</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSW1lTnRldHRadmpXdm9UcXV1clNHRUhzTGtoeTY2bDJMendrSUotakZPcEFDRklVM0lDWEdQYVJhd2M2SHZqSS1QZkJpa2YtTDhsaWdzdW5Jcm5KaVBtQU9qMHBtVG1SMDIwR2cyTEpjS2RmVVNRVFF4NUtpMnRqTFp1SF9zOUF3WVZGdjVybEFyT1ZEUElWZlptTVBlVTFSS0Vpcm45LXU1bkU1QjJOWm9tTF9tNTh5NWxXRmhfWXd5cmJ0ZkhDOWVOMDZTVWhWd05MUk9BV1JRaVFHcl9taDJxLUtXTWg5bDBjZWFSaHjSAfYBQVVfeXFMTlp2dWQzZnJIUFVNbFVJdEd2Skw0cTlxYnRuZDVvQmRyd1k3ZV9aRkd4QXV3M0tVanpzeVFoaFV0aF9ldW1NWkdLMUl1QXZTZzdXQXpCb0FfUkxmVUFuZlhRSFlRSElTOERFQVNjMTdlN3RCRXhIQlozaG03VWZWeEJWTHRVUjJYa2lCYjY1a3BDandJNDJwSDU5Y1Z4M2lQQXhaaTVFN0tURmhhcmFxMnl2bVotZGgzRmJVZFVWTUVXbzBBZFlXRFBTSWtBejZlX21NWHVXVktVQUg3Q3hsNGtRSUhtNmxjaUJrSUcxcDR4UXpRX3hn?oc=5)
-
----
-
-### [Portable patient-operated retinal scanner detects diabetic macular thickening but underestimates severe edema](https://news.google.com/rss/articles/CBMizwFBVV95cUxOMHo1YkZmUHBRSjc0WVl0Yk43TEpKeFFFUGZLT3J0aFFTSVhwM01vck1tWVRlYzl0UFBydzJ1NHA1UXZob0o3ZGdEZ0dROG9DZzZQS0cybkRURnJyTFk5WEZqYy00UWU5MTVDb0ViV2hCdnR3UDl0eGRwd1RraDVFamRxRmFKOU5vNTQzQU1NTXhYRGllUzZLN0tiZkRuVlV6TVFfRDlzV0VBOGl0Zkx6UklzRFg0VkIyQ3kwTEV5Q1FYVHhFR3pVa1NNOEhXZVE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetic</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMizwFBVV95cUxOMHo1YkZmUHBRSjc0WVl0Yk43TEpKeFFFUGZLT3J0aFFTSVhwM01vck1tWVRlYzl0UFBydzJ1NHA1UXZob0o3ZGdEZ0dROG9DZzZQS0cybkRURnJyTFk5WEZqYy00UWU5MTVDb0ViV2hCdnR3UDl0eGRwd1RraDVFamRxRmFKOU5vNTQzQU1NTXhYRGllUzZLN0tiZkRuVlV6TVFfRDlzV0VBOGl0Zkx6UklzRFg0VkIyQ3kwTEV5Q1FYVHhFR3pVa1NNOEhXZVE?oc=5)
-
----
-
-### [Minor amputations rose in diabetic foot care, but survival did not improve](https://news.google.com/rss/articles/CBMinwFBVV95cUxNNW1IOXZ3LXN5VUlBZmVad2lmZ0x1R0JLV29fa1hzcFRxaEsxRmNpdC0tdU5xY1dVNXE4R2l0aEJ3VEtkSVUwMWxJenhBUTJTX3FBZHdXamNIclhRZ1JpelVGRzNzbWVMN09SRTVLdmVXS3Jmc2NXeGN0QTJna2Jzb25zX19HM1VCWUw3S3JsQ2YxVmpCcVltZHhqbG1zdU0?oc=5)
-
-2026-12-06 <span class="news-indication-tag">diabetic</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxNNW1IOXZ3LXN5VUlBZmVad2lmZ0x1R0JLV29fa1hzcFRxaEsxRmNpdC0tdU5xY1dVNXE4R2l0aEJ3VEtkSVUwMWxJenhBUTJTX3FBZHdXamNIclhRZ1JpelVGRzNzbWVMN09SRTVLdmVXS3Jmc2NXeGN0QTJna2Jzb25zX19HM1VCWUw3S3JsQ2YxVmpCcVltZHhqbG1zdU0?oc=5)
-
----
-
-### [Editorial reviewing 28 diabetic kidney disease articles finds no treatment trials](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMHlkYmRHM0hVdlRLUzBQSENZMUdiOGFDNU1maXRkU0I1QnZ1Z2pYZDlkT2FsS2J5MXdqRjlQenptZDlJX2pVbnE5X3E1QTNsT2F6djNsUUVfaE9ZQ2FOVGdTdVhtcGN2X3NjNTlGNUJUNU9iNzFuU0Vnenl0VzJGU3dsejROOThPTWp1MndHcHNvS1pJUS0wY2p6NVF0UEJ4LVZXZnBKV1VGdw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic kidney disease</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMHlkYmRHM0hVdlRLUzBQSENZMUdiOGFDNU1maXRkU0I1QnZ1Z2pYZDlkT2FsS2J5MXdqRjlQenptZDlJX2pVbnE5X3E1QTNsT2F6djNsUUVfaE9ZQ2FOVGdTdVhtcGN2X3NjNTlGNUJUNU9iNzFuU0Vnenl0VzJGU3dsejROOThPTWp1MndHcHNvS1pJUS0wY2p6NVF0UEJ4LVZXZnBKV1VGdw?oc=5)
-
----
-
-### [Recorded Charcot foot rare in primary care diabetes, Spanish database study finds](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSldESS1jLWhCalJjZl9uOEJqeUNKRGw3dHYxcWFHal9JLTkzWEMzdUI3RkJQY1FrR080QndzTWo5ZWsxcjZoRHlYZ004SFV0R2JORkZnZHVqZTVmVjVySmR5UFlsaEY2WGN2YmRZM0NvZm9rb1lQVEZKQzdGNjV2blRSSGR5N0VGa093eDdFNmwyVDNtU2RSWm5BWFhGelNxYXpSRlFSQlI?oc=5)
-
-2026-12-06 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSldESS1jLWhCalJjZl9uOEJqeUNKRGw3dHYxcWFHal9JLTkzWEMzdUI3RkJQY1FrR080QndzTWo5ZWsxcjZoRHlYZ004SFV0R2JORkZnZHVqZTVmVjVySmR5UFlsaEY2WGN2YmRZM0NvZm9rb1lQVEZKQzdGNjV2blRSSGR5N0VGa093eDdFNmwyVDNtU2RSWm5BWFhGelNxYXpSRlFSQlI?oc=5)
 
 ---
 

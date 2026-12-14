@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 10 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
 # Tecovirimat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>hordeolum</li>
-<li>vibrio infectious disease</li>
+<li class="indication-matched">vibrio infectious disease<span class="indication-tag">📰 Vibrio infection</span></li>
 <li>Klebsiella infectious disease</li>
 <li class="indication-matched">noma<span class="indication-tag">📰 noma</span></li>
 <li>coinfection</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [As measles cases rise in the US, pediatricians’ group recommends early MMR doses for more infants](https://news.google.com/rss/articles/CBMilAFBVV95cUxQN0VUc3FNMFdiWDhRZmdZS1pnR3d6VFFZdTNXVVktMHJrMkhqUy1zQzZ6VXlzejh1MC1sdUVPN2VDTEdhdkFHUDhzekljVEp0eEd6RWV6WHJqaWd3N0wtUmNkTFctcjBNb2JFdHRKRVBhdHZIbnl6eUpNejB6TE84Q0ZuX09BTUUtOFFoajIzcmZwT1Qt?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <span class="news-basis">Link: “mumps” → predicted indication “mumps infectious disease” (L5)</span>
 
 Source: [CNN](https://news.google.com/rss/articles/CBMilAFBVV95cUxQN0VUc3FNMFdiWDhRZmdZS1pnR3d6VFFZdTNXVVktMHJrMkhqUy1zQzZ6VXlzejh1MC1sdUVPN2VDTEdhdkFHUDhzekljVEp0eEd6RWV6WHJqaWd3N0wtUmNkTFctcjBNb2JFdHRKRVBhdHZIbnl6eUpNejB6TE84Q0ZuX09BTUUtOFFoajIzcmZwT1Qt?oc=5)
+
+---
+
+### [Cholera and Other Vibrio Illness Surveillance: Annual Summary, 2019 | Vibrio Infection - Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMid0FVX3lxTE1BV05TVGNpR0ZPWGJDY2Zpbm0yRnZPMnNIWEZPV0VrZXBQWGp4bEswQnpydWpOOGtCOXk0NGNvc2hxTlpDbTl1MF83MUJWa2JvU3NlUC1iR19rRU12czBsR2xXaExha1QxNkJROGFoZ2NxT2xZcWlj?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Vibrio infection</span>
+
+<span class="news-basis">Link: “Vibrio infection” → predicted indication “vibrio infectious disease” (L5)</span>
+
+Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMid0FVX3lxTE1BV05TVGNpR0ZPWGJDY2Zpbm0yRnZPMnNIWEZPV0VrZXBQWGp4bEswQnpydWpOOGtCOXk0NGNvc2hxTlpDbTl1MF83MUJWa2JvU3NlUC1iR19rRU12czBsR2xXaExha1QxNkJROGFoZ2NxT2xZcWlj?oc=5)
 
 ---
 

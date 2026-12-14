@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tildrakizumab. 4 predicted indications."
 permalink: /news/tildrakizumab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Tildrakizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Tildrakizumab?">
-<strong>Tildrakizumab</strong> currently has <strong>15 news articles</strong>, with 4 predicted indications.
+<strong>Tildrakizumab</strong> currently has <strong>16 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Tildrakizumab with the lates
 <p><a href="{{ '/drugs/tildrakizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Die Ernährungs-Docs (64) 14.12.2026 21:00](https://news.google.com/rss/articles/CBMid0FVX3lxTE82eWx5dnhmUUlSSVJIaTdEUjJyb3cxUHpGNmlDNWU0blEwbk9RQV9PTHdyekt3VV9fTVF2NGtjeWhTVXNHSk13UE5uR1VicWhFcE4yRTVaWW15b2I2b0ZMdkN1Njh1bHQtalFxbkh1bVU2UU9SZ1pV?oc=5)
+
+2026-12-14 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [rbb24.de](https://news.google.com/rss/articles/CBMid0FVX3lxTE82eWx5dnhmUUlSSVJIaTdEUjJyb3cxUHpGNmlDNWU0blEwbk9RQV9PTHdyekt3VV9fTVF2NGtjeWhTVXNHSk13UE5uR1VicWhFcE4yRTVaWW15b2I2b0ZMdkN1Njh1bHQtalFxbkh1bVU2UU9SZ1pV?oc=5)
+
+---
 
 ### [Die Haut vergisst nicht – warum Neurodermitis und Schuppenflechte immer wieder aufflammen](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlgydXJrYU9jOG56Q3pNNVc3YzVoNnpJM3ctQURmSkZxTzF0WERSa2JLOG0yTmhtQ0JmUVh4ZzZFeWZ6QjA2TF9oejZRUmwxaFJvbkUtdHZ6LWlCNHpPNl9OUnkwQlRiMEc3ZDQ4RW13V3laQTlYT3QzMTJlZWRMSzBOTExmaHhWTjFJbHBuVzh4TkNsQ045TmRGYlNieDUybnB0SldBeV9JLTVKWFBheUVzRU9idDkyMFNNSU9BWHpaYkhyUFltaV93N0ZTSHVieC1BeXQtMzVaVGc0YnViS3ozQ0tjc1hVZG1v?oc=5)
 

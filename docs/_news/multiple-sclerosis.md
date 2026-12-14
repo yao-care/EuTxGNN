@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "sclérose en plaques (multiple sclerosis) News"
+title: "sclerosi multipla (multiple sclerosis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about sclérose en plaques (multiple sclerosis). 37 articles, 2 related drugs."
+description: "Health news about sclerosi multipla (multiple sclerosis). 38 articles, 2 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
-# sclérose en plaques (multiple sclerosis) News
+# sclerosi multipla (multiple sclerosis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about sclérose en plaques (multiple sclerosis)?">
-<strong>sclérose en plaques (multiple sclerosis)</strong> currently has <strong>37 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about sclerosi multipla (multiple sclerosis)?">
+<strong>sclerosi multipla (multiple sclerosis)</strong> currently has <strong>38 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “sclérose en plaques” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “sclerosi multipla” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “sclérose en plaques�
 </ul>
 </div>
 
-## Related News (37)
+## Related News (38)
+
+### [Sclerosi multipla, una molecola sperimentale favorisce la riparazione della mielina nei topi](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcnM1TkE3YjF1dXpMMmNBS3ZtenA5ckoyX1l3UXlWbDhiMTFWRmFVVGxIdlBiYi03Q3pmd2x2cXB0OUxRUXpYbm9mS1ZyaGl3TEpVcXRYNlJPQ05PN0tGcnpPUWNGNWdFdnRqTjNyLWhWNVU1akU0UklkTXhpZWlzWWw5N2Q3X1RGY0Q1WmF1RWVGVVQxdmdiZVBOVTBseFlYYmhXWHRrVExHS1BSQk9IcnAzaHF1T3lTeWdkbGdESElfcHRkaWpZUXR0QzdNSmQ2TktMWDBtS21LQnUzYWRNZG9yazdEdw?oc=5)
+
+2026-12-13
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcnM1TkE3YjF1dXpMMmNBS3ZtenA5ckoyX1l3UXlWbDhiMTFWRmFVVGxIdlBiYi03Q3pmd2x2cXB0OUxRUXpYbm9mS1ZyaGl3TEpVcXRYNlJPQ05PN0tGcnpPUWNGNWdFdnRqTjNyLWhWNVU1akU0UklkTXhpZWlzWWw5N2Q3X1RGY0Q1WmF1RWVGVVQxdmdiZVBOVTBseFlYYmhXWHRrVExHS1BSQk9IcnAzaHF1T3lTeWdkbGdESElfcHRkaWpZUXR0QzdNSmQ2TktMWDBtS21LQnUzYWRNZG9yazdEdw?oc=5)
+
+---
 
 ### [Pendant près de 20 ans, elle a été soignée pour une sclérose en plaques… une maladie qu'elle n'a jamais eue - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOLTc1QXdxTXY4bVk0N093SW10Tks5WHh5N1NyZUNubDQ4bGZmMkktSThZUktsS0FnN0RzdmNZdUdOWnhHek5GdE1ET1hJY3VzVFFxSmtKTG9aSDNWNUtEUHg1a2lHcHlvVERtMS1ZVDdsNWpKZ3FvX3hWRllLTlJNcU1BUW10Q1pwaHpRdTdaakJfampsV0xlaU9GN3JERklFUXY1ZlNZeDVfRVJvS2dHa3BwVWhEVDFieGthalYwenNLM0RBYWpvYjlRb0cxbkh1c0NpRjJHQ1hGdUhIOG9tM2hBSFhCTjh3?oc=5)
 

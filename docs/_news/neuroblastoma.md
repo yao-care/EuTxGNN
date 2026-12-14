@@ -3,9 +3,9 @@ layout: default
 title: "neuroblastoma News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about neuroblastoma. 1 articles, 4 related drugs."
+description: "Health news about neuroblastoma. 2 articles, 4 related drugs."
 permalink: /news/neuroblastoma/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-14
 ---
 
 # neuroblastoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about neuroblastoma?">
-<strong>neuroblastoma</strong> currently has <strong>1 news articles</strong> and 4 related drugs.
+<strong>neuroblastoma</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “neuroblastoma” and l
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Novaremed Reports Complete Tumor Regression with Nispomeben in a Preclinical Neuroblastoma Study - The Manila Times](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUWl3d0c3T0RYVmZlaW1ZZTlhMzA1Y0JPaTFXeWt6RGZ0ZDFseFp1d2M0Zm5qNXBkVjN0SFZOUHRNVy00QWZWUjhiUjY4YjY4TTcwazU5WXFOZXczemo0aGpNd2h3VnFxR21pNFh1b3pDQ1VYWjUyU2FqWE15VHVyNGpqQWkxeVRoZFA0aUJZYjAteGdSVjhCaWsydTlEQmlTTUZCSTAtTVZhekFtZlZxZS1qbEpTeEtUQ2JKQWc2NV91cjV3QmVQOVY4bzRlWENoTmhqUDZhTFk3UF8xTFRhUGFub1FXNzlLRklJdWVRZHNCbjRVTEs1YTQwQVh2UmvSAYQCQVVfeXFMUDNFTGg4S05KN3hRd0N0N0lZY2QtWEtaNjZmUmVtU0tjYXRUT0llX0x6UXRxdW1abW5FbC1SbVFyNDNXZHdGYzZhREwwY2FTdEdWNDdzZ3l4bW5nQ0hNSFVQc015R2tqWWc3RmZqcnFKZGtIcEczLVMyV2dzZWxCdDhxOHpfLVBGaTduY3JzdVV6dWpXS1lkUmtXNHNHekxDZVp5Q1JoTURhUUh6X3JXMTlKRk0xUEx6U1hmWGJrMFhDeVgtcnpDWGxUaVlYNHBoa3NFYUVqZldLVXB3VGYwX0M5aTlpWjFsYVRzb290UlA5WUxtQklPV0JnUmlkaUpyZERHdDA?oc=5)
+
+2026-12-14
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUWl3d0c3T0RYVmZlaW1ZZTlhMzA1Y0JPaTFXeWt6RGZ0ZDFseFp1d2M0Zm5qNXBkVjN0SFZOUHRNVy00QWZWUjhiUjY4YjY4TTcwazU5WXFOZXczemo0aGpNd2h3VnFxR21pNFh1b3pDQ1VYWjUyU2FqWE15VHVyNGpqQWkxeVRoZFA0aUJZYjAteGdSVjhCaWsydTlEQmlTTUZCSTAtTVZhekFtZlZxZS1qbEpTeEtUQ2JKQWc2NV91cjV3QmVQOVY4bzRlWENoTmhqUDZhTFk3UF8xTFRhUGFub1FXNzlLRklJdWVRZHNCbjRVTEs1YTQwQVh2UmvSAYQCQVVfeXFMUDNFTGg4S05KN3hRd0N0N0lZY2QtWEtaNjZmUmVtU0tjYXRUT0llX0x6UXRxdW1abW5FbC1SbVFyNDNXZHdGYzZhREwwY2FTdEdWNDdzZ3l4bW5nQ0hNSFVQc015R2tqWWc3RmZqcnFKZGtIcEczLVMyV2dzZWxCdDhxOHpfLVBGaTduY3JzdVV6dWpXS1lkUmtXNHNHekxDZVp5Q1JoTURhUUh6X3JXMTlKRk0xUEx6U1hmWGJrMFhDeVgtcnpDWGxUaVlYNHBoa3NFYUVqZldLVXB3VGYwX0M5aTlpWjFsYVRzb290UlA5WUxtQklPV0JnUmlkaUpyZERHdDA?oc=5)
+
+---
 
 ### [Neuroblastoma, le cellule che sopravvivono alla chemioterapia nascondono un punto debole: la scoperta che apre nuove prospettive di cura](https://news.google.com/rss/articles/CBMinwJBVV95cUxQdjhhNnJUNjc1TTVUeGd2TWl2eFUwOHVFY1ZoMWNNYy1oRTM0RThqYlhNUWM1b0FMV3NHd1FuLWY3Z0llVHN5R29GX1JlRTV4M29tQktrdjQ5MmpiVU13bk9KUDV4QWRrdm4yM1RWaFJvc094RkxKcmY0SnNwbzhOaUI5bVB0NktuYUhpd2MyY2JxelhwSXFBeEFTMl91akVJOXd4aE1yYk5TOWVmelFHRGptNXJGbEZCd2t6R2lnZW9ZdlVWMTlKZzhXbHZkeHYtRkkzMG1uZVNIaHo5LW1odGtPa3EwNEtIc3ZaeVRDZHIxOEhHbUJaVlBKY1FxLXhFaWwwa0k3RmNfRGNrazJEQXNSRmdNYVR3QXV3WXF6cw?oc=5)
 

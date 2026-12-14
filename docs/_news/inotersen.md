@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Inotersen. 10 predicted indications."
 permalink: /news/inotersen/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Inotersen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Inotersen?">
-<strong>Inotersen</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
+<strong>Inotersen</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Inotersen with the latest he
 <p><a href="{{ '/drugs/inotersen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (41)
+
+### [Sanidad compra 42.000 dosis de la vacuna contra la meningitis para los adolescentes de 12 años](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdGxZdTI1UU1ILWFOc1FTYmdfd21zVVlYUVUxMEZDNFNnN3ltTlRRM1Zvb1p1MXVXWUk1dVZwY3J6aElpeFMyQndXRUtZNC1oeW1kZEQzVF9yUHFmLWR1cDZwaWFiUElrT1pkTjlDN2xDSVdnN3RFZXBEMTJER05UeS1FMEJHT0ZaOFNxYzRHQVI2TTV1djBsc0l4Y0F2UWpPcl80OC1rLVRJT0o1Q0xGWjNZUVVFU2NSMHlKWExtanBZQmJfUDgwU1pPZmt1MlF20gHWAUFVX3lxTE1kdWdsMzVTcE10QmpuaUJCSjJOOVRtaWx3Q0VUYmFvVFJialNSRkt5V1FwQlhwd1dHRkRRVmRtei1CcUVTOTRUSjRwTmNEclVxUHJzMVctS0VQakNUNzJWY2VGOUp0X2lYX216VllXT1huWUMxVGo1c01yTmhiWFR6aHFhNDFmUEZtcEw3ckVWb2FpaElHak44WThhNF9XODI0WXRobmE2N2Y2STlUSUMxOHNMMkZXN0l4UXNZS1R1cnRhS2VRZzdCdW1FRWo4b1g1MUZnRHc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [Información](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdGxZdTI1UU1ILWFOc1FTYmdfd21zVVlYUVUxMEZDNFNnN3ltTlRRM1Zvb1p1MXVXWUk1dVZwY3J6aElpeFMyQndXRUtZNC1oeW1kZEQzVF9yUHFmLWR1cDZwaWFiUElrT1pkTjlDN2xDSVdnN3RFZXBEMTJER05UeS1FMEJHT0ZaOFNxYzRHQVI2TTV1djBsc0l4Y0F2UWpPcl80OC1rLVRJT0o1Q0xGWjNZUVVFU2NSMHlKWExtanBZQmJfUDgwU1pPZmt1MlF20gHWAUFVX3lxTE1kdWdsMzVTcE10QmpuaUJCSjJOOVRtaWx3Q0VUYmFvVFJialNSRkt5V1FwQlhwd1dHRkRRVmRtei1CcUVTOTRUSjRwTmNEclVxUHJzMVctS0VQakNUNzJWY2VGOUp0X2lYX216VllXT1huWUMxVGo1c01yTmhiWFR6aHFhNDFmUEZtcEw3ckVWb2FpaElHak44WThhNF9XODI0WXRobmE2N2Y2STlUSUMxOHNMMkZXN0l4UXNZS1R1cnRhS2VRZzdCdW1FRWo4b1g1MUZnRHc?oc=5)
+
+---
+
+### [Family of girl killed in Kent meningitis outbreak call for vaccine change | ITV News](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFBUM1ZOQ05XeUlwZUo2Q3Z0UjZHcFo0Rng2SVpJaXpNNWNWQkNXY1U1RmctNGQtQURCQVI5eW5RVFR5ZTA1VmNpNWc1SS0wZ3lkR2MzREVUYnBkeTJ6eUNlUTh0Wjd0cVFIcmduVjU0Y3RQNlYtaHhDRGVTb0ttZS1raWd5YndsSGNUQ2hGSnJNSjlzdGIxSmxiNzRkRENkRGpZTWlwOENMQXV3WlE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [ITVX](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFBUM1ZOQ05XeUlwZUo2Q3Z0UjZHcFo0Rng2SVpJaXpNNWNWQkNXY1U1RmctNGQtQURCQVI5eW5RVFR5ZTA1VmNpNWc1SS0wZ3lkR2MzREVUYnBkeTJ6eUNlUTh0Wjd0cVFIcmduVjU0Y3RQNlYtaHhDRGVTb0ttZS1raWd5YndsSGNUQ2hGSnJNSjlzdGIxSmxiNzRkRENkRGpZTWlwOENMQXV3WlE?oc=5)
+
+---
 
 ### [8-Year-Old Girl’s Ruptured Appendix Reveals Extremely Rare Pancreatic Tumor (Exclusive)](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeFR6R3B6UjJNM2ktY20xMjNkOENFakx0R0thOFJ1em1Icm5sdjdrTTVzMUI0MmlOUlhvMEF3Y2RxdUt3N21jTERwYjdZRG1LSUNrVEJrT1A3MG5UMDdxbjhOaXhCbWc2TU9Hdk9jUEpzVXN6dXFlMUFlQmp4NEZxa0lIWHgzZzloNmpxOWhRNGlDaVNiTmtpSng1cEdYRTdnTzNOLVNVWGZDTVBTRkV0eFdocw?oc=5)
 

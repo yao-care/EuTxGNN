@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about dépression (depression). 32 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # dépression (depression) News
@@ -32,6 +32,14 @@ This page brings together the latest health news about “dépression” and lis
 </div>
 
 ## Related News (32)
+
+### [Michael Pollan über Psilocybin: Wie Pilze Depression + Sucht lösen](https://news.google.com/rss/articles/CBMivwFBVV95cUxOd3dJcWZ6MEkxZlRUTjhCcm5yeXlHakwzUGtwdENUMEtnRkx1enpLdWNRNkp5aDdKTXNIYUpudnlyckxGbXpQc3NhU0JqQlJYYWhSS3BxU01HcU9KRlFRT29fN3lTaUt3eEdFaUpTVlgzRF9PdFo1S2xEWGEweGZZVnpEVEZMNm1YYUJSbU5sdlFueHQ2YWtOM0RacWw5RE1COFlDY2luN1R2OHFMWHNOM2pSQ1NGNzZJZzRJQXZGdw?oc=5)
+
+2026-12-14
+
+Source: [WHUDAT](https://news.google.com/rss/articles/CBMivwFBVV95cUxOd3dJcWZ6MEkxZlRUTjhCcm5yeXlHakwzUGtwdENUMEtnRkx1enpLdWNRNkp5aDdKTXNIYUpudnlyckxGbXpQc3NhU0JqQlJYYWhSS3BxU01HcU9KRlFRT29fN3lTaUt3eEdFaUpTVlgzRF9PdFo1S2xEWGEweGZZVnpEVEZMNm1YYUJSbU5sdlFueHQ2YWtOM0RacWw5RE1COFlDY2luN1R2OHFMWHNOM2pSQ1NGNzZJZzRJQXZGdw?oc=5)
+
+---
 
 ### [Samuel Neuhut, MD, on Bipolar Depression, Lithium, and First-Episode Psychosis - Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
 
@@ -278,14 +286,6 @@ Source: [Madame Figaro](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeUJ
 2026-11-16
 
 Source: [El Periódico de España](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZnVJV0t1bTdSRE1LV0V0VFNMWXByLXRVX0ZSLVdINFoxMGFLU0YtQVdVMzdEZm5FcmVpbDlCY2pUNWFPSnBJb0VkTUJnODJTTkxvY3ladEMyQTNkTkU3LWptOEl1NkcwWEU4RXpETzdJMVZKVmwyN1VjbHU0bk1FV1pUWFRNQmlFSWlKbFk3U1hDT0NKMTZSYUNoZGZWT0UyMDlLY2ZNckZYZTJxLS1fdXA0X19XenUwbGJ6a3diMGUxdkZFN29VTVhISFlEU2tj0gHQAUFVX3lxTE5IRldXVEFrWk9pbHRObnktWkRzM0tYaFR0enJrTERyTE1yQUM3c3hMVzh4UDlBNmtsU2VjWEV0Z0VLNHRnRkNtMldNTVBDVU9jY1NyTDF5UWctNHptSTFUTkV4NVB1bkdueXhrNkRXLVBBRkNvTjhZNWpWc21xcEZFQkhiTmgzV2lSU2txZXN0RldJYi1SWVlMNlpveWdoWjhBLUFINmNZMlVBMkw3bjZ6eloxUjdKZFdxRTZacG5tS1BBeXE4cXhqVm5JZlpSRXI?oc=5)
-
----
-
-### [Moral en berne dès que les jours raccourcissent ? Ce que la science sait vraiment de la dépression saisonnière - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWUZJX3I5Zkl1aXdtelpkXzVYbmk3MENLd0tGQUVIR1VYVFJTSnB1Tmg2MEtqQnEyWmRfRzY2Rm85U3NmSEJPMVBVa3ZfcWJHRG5CMjkyRzE1anhkcXNSZnN5OGRqWFNBazZpZHZaUXFEU21LNDc3eV80SS1UNTRBTEtZbHp4SmdWamxrU2x3RnBKcVhaelFXam5Cb0pRNjlsNXVRZDBNMlgzcWZtRFRIY1hfckhzR1JoNndXQW8yRDJHU1NrbDNHc3JVOW1xdm96aUw5eWxqMEY1c0gxemQtbE8xZWlMb2My?oc=5)
-
-2026-11-14
-
-Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWUZJX3I5Zkl1aXdtelpkXzVYbmk3MENLd0tGQUVIR1VYVFJTSnB1Tmg2MEtqQnEyWmRfRzY2Rm85U3NmSEJPMVBVa3ZfcWJHRG5CMjkyRzE1anhkcXNSZnN5OGRqWFNBazZpZHZaUXFEU21LNDc3eV80SS1UNTRBTEtZbHp4SmdWamxrU2x3RnBKcVhaelFXam5Cb0pRNjlsNXVRZDBNMlgzcWZtRFRIY1hfckhzR1JoNndXQW8yRDJHU1NrbDNHc3JVOW1xdm96aUw5eWxqMEY1c0gxemQtbE8xZWlMb2My?oc=5)
 
 ---
 
