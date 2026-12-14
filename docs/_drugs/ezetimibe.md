@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Ezetimibe"
 predicted_indications: ["cholesterol-ester transfer protein deficiency"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-15
 description: "Ezetimibe: predicted new indication Cholesterol-ester transfer protein deficiency (evidence level L5). Approved use: Primary hypercholesterolaemia (heterozygous familial and non-familial…"
 ---
 
@@ -50,8 +50,8 @@ This prediction currently has **no registered clinical trials** and **2 publicat
 | Predicted New Indication | Cholesterol-ester transfer protein deficiency |
 | TxGNN Prediction Score | 0.9909 |
 | Evidence Level | L5 |
-| EU Market Status | Marketed (valid licences: 1 of 1) |
-| Number of Authorizations | 1 (valid: 1) |
+| EU Market Status | Marketed (valid licences: 2 of 2) |
+| Number of Authorizations | 2 (valid: 2) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -82,6 +82,7 @@ Neither publication directly studies ezetimibe in CETP deficiency.
 | Authorization Number | Product Name | Active Substance | Status |
 |------|------|------|------|
 | EMEA/H/C/004959 | Nustendi | bempedoic acid; ezetimibe | Valid |
+| EMEA/H/C/006517 | Evlarco | ezetimibe; obicetrapib hemicalcium | Valid |
 
 <!-- licenses:end -->
 

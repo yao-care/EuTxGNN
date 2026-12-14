@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Ranibizumab"
 predicted_indications: ["mature cataract", "immature cataract", "diabetes mellitus type 2 associated cataract", "craniostenosis cataract", "tetanic cataract", "cortical cataract", "nuclear senile cataract", "senile cataract", "hemorrhagic disease of newborn"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-15
 description: "Ranibizumab: predicted new indication Mature cataract (evidence level L5). Approved use: Neovascular (wet) age-related macular degeneration (AMD)…"
 ---
 
@@ -50,8 +50,8 @@ The prediction is best treated as a model artefact rather than a real therapeuti
 | Predicted New Indication | Mature cataract |
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
-| EU Market Status | Marketed (valid licences: 10 of 10) |
-| Number of Authorizations | 10 (valid: 10) |
+| EU Market Status | Marketed (valid licences: 11 of 11) |
+| Number of Authorizations | 11 (valid: 11) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -89,6 +89,7 @@ Currently no related clinical trials are registered for mature cataract.
 | EMEA/H/C/006528 | Epruvy | ranibizumab | Valid |
 | EMEA/H/C/006634 | Rexatilux | ranibizumab | Valid |
 | EMEA/H/C/006926 | Vislyfa | ranibizumab | Valid |
+| EMEA/H/C/006940 | Fovlussea | ranibizumab | Valid |
 
 <!-- licenses:end -->
 

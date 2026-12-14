@@ -879,6 +879,17 @@
     "x": 0
    },
    {
+    "t": "Ranibizumab",
+    "u": "/drugs/ranibizumab/",
+    "l": "L5",
+    "i": "mature cataract",
+    "lt": 11,
+    "lv": 11,
+    "r": 2,
+    "rs": "Removed: \"The list shows 5 of 7 authorizations. The other two are Ranluspec (EMEA/H/C/006502) and Epruvy…",
+    "x": 0
+   },
+   {
     "t": "Trastuzumab",
     "u": "/drugs/trastuzumab/",
     "l": "L5",
@@ -931,17 +942,6 @@
     "lv": 10,
     "r": 5,
     "rs": "Removed: \"with 9 valid licences of 9\"",
-    "x": 0
-   },
-   {
-    "t": "Ranibizumab",
-    "u": "/drugs/ranibizumab/",
-    "l": "L5",
-    "i": "mature cataract",
-    "lt": 10,
-    "lv": 10,
-    "r": 2,
-    "rs": "Removed: \"The list shows 5 of 7 authorizations. The other two are Ranluspec (EMEA/H/C/006502) and Epruvy…",
     "x": 0
    },
    {
@@ -1943,6 +1943,17 @@
     "lv": 2,
     "r": 1,
     "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "x": 0
+   },
+   {
+    "t": "Ezetimibe",
+    "u": "/drugs/ezetimibe/",
+    "l": "L5",
+    "i": "cholesterol-ester transfer protein deficiency",
+    "lt": 2,
+    "lv": 2,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {
@@ -3098,17 +3109,6 @@
     "lv": 1,
     "r": 2,
     "rs": "Removed: \"The EU authorization is also listed as cancelled\"",
-    "x": 0
-   },
-   {
-    "t": "Ezetimibe",
-    "u": "/drugs/ezetimibe/",
-    "l": "L5",
-    "i": "cholesterol-ester transfer protein deficiency",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {
