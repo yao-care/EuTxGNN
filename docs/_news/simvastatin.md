@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Simvastatin. 5 predicted indications."
 permalink: /news/simvastatin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Simvastatin News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Simvastatin with the latest 
 </div>
 
 ## Related News (50)
+
+### [40 Jahre AIDS - Wir leben noch im TV Programm: 15.12. - 14:45 - tagesschau24](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNjc1ZE4xQ0U3cXNYZFcySm9kRjhfSzhQUWRNU0xlVllNTVVvUGRWckJTbU1NZXhscjlpdzB3YWYwaVY1QXBlYlF3OGdXTEMzejUzak5fa3FCVUF6ZVk0X0ZZblVZSUdlMnBjbkZaT0ZtUkdwQVBVTzNtTF82MVN4UGtVVGRxSEJwSDBMM01odm5oN243TVE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [HÖRZU](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNjc1ZE4xQ0U3cXNYZFcySm9kRjhfSzhQUWRNU0xlVllNTVVvUGRWckJTbU1NZXhscjlpdzB3YWYwaVY1QXBlYlF3OGdXTEMzejUzak5fa3FCVUF6ZVk0X0ZZblVZSUdlMnBjbkZaT0ZtUkdwQVBVTzNtTF82MVN4UGtVVGRxSEJwSDBMM01odm5oN243TVE?oc=5)
+
+---
 
 ### [Hiv, i casi tornano a crescere. Oltre 900 i pazienti in carico - Il Giornale di Vicenza](https://news.google.com/rss/articles/CBMixgFBVV95cUxOaS1JaUJ5aHJUSE16RjFqMjFLZW5ZN0VGVXU4T3pTdUpqeHM3RXBqYm9uQVZCUG1ZMVU5YnN2VU5aVjl5RVdBS21Yb3NwMy1BeG43WjJCc2dLc1RXVGg1QnFXb3FSclFYRDlqMWh1SUJyZlJEaGhKTUZMOTJtclk3bGhqZWg3aERfaGkxZnlzSDA2T3o4aVpwWGN6YndYVFNWV1JWakZKMEhCa2hodHM2NFRLeUtTTWlhYXlCNlMyeHRvc0U1TmfSAcsBQVVfeXFMTTVSc2RmSjhBZHRVREo3bGNNcEVhZlA1ZFl6YVlVSlNKM25Dd2dJY29iU0JTTmUwZnBUN2lzdkt3ZE81ZFdqWkhnaVg0amN2czJ2bGp2czVOMjdCR1F6dXJXaktwaC0zdFZPR2p2OEx1ekRLMmp1OG1hdG5sRUhDaGhwbE43V3pjcEJiWE9pM1JqNWU5MGRDZVYtWWN1Vmx6ZmlzZ3VkM2dIQmxqT256aXUwaTI0R2docTE0aXJFc0hSdWtzcGQxU1oxNEE?oc=5)
 
@@ -526,16 +536,6 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxPRDk
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Good Morning Kashmir](https://news.google.com/rss/articles/CBMioAFBVV95cUxPd3RQeTY3RnJtZm5qVUIxRkdnNGI0enM4azgzMGRmOTZKU0hJa3hNTzBkbkI3QXhMdExnRnlzQ1NZeGtLbTBoaVFydUhaSjBvSXMxWEVoUmlhS2tENlp5c1hXY2FyenRQdzJVV3R6THE3S2h6Q1hsRzd5Umx1M0FzT3dCd2R3X2ZxcVBfdGFNQ3VUOHc2ZzBoLUtyZDBlS1ds?oc=5)
-
----
-
-### [Autor Axel Schock im Talk über sein Buch "AIDS. Chronik einer Pandemie"](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2Y1ZGNW4zY1lkdm1XXzl3S2lIMy0xZUtfbjNIMERQM2FBalpNSTNpbEljYVdBVDE2bnBwbjExMjF2RWJOTHRiWjJkMWc1VExxLS1MU2gzZVNoNjBRWHllMlJLajJ0ejJGOXI4UGRMUDllb2tod3lfYQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [NDR.de](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2Y1ZGNW4zY1lkdm1XXzl3S2lIMy0xZUtfbjNIMERQM2FBalpNSTNpbEljYVdBVDE2bnBwbjExMjF2RWJOTHRiWjJkMWc1VExxLS1MU2gzZVNoNjBRWHllMlJLajJ0ejJGOXI4UGRMUDllb2tod3lfYQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Granisetron. 10 predicted indications."
 permalink: /news/granisetron/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Granisetron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Granisetron?">
-<strong>Granisetron</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
+<strong>Granisetron</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Granisetron with the latest 
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (18)
+
+### [Angioedema Treatment Market Forecast Emphasizes Major Growth Prospects Through 2030](https://news.google.com/rss/articles/CBMinAFBVV95cUxQamt5a0RBeDl3STl1b3RhZ0JaenZSNmN3aUV3c2VmUEp0dmxyQklFeW1VanNKRjRweTRhejRXN2l6ZnVjWXowcm9ha1QwZzVGU1l2WmxveWF5ZDJ3andHQUZ4WmhPZFlSME1sYVpSQlBuUGZ0YWN4Z28tQjdWQ3BqNlpCamdiNlRhSXlZRlY5VGNJMVRZWk5lQjFaSUw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">angioedema</span>
+
+<span class="news-basis">Link: “angioedema” → predicted indication “angioedema” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQamt5a0RBeDl3STl1b3RhZ0JaenZSNmN3aUV3c2VmUEp0dmxyQklFeW1VanNKRjRweTRhejRXN2l6ZnVjWXowcm9ha1QwZzVGU1l2WmxveWF5ZDJ3andHQUZ4WmhPZFlSME1sYVpSQlBuUGZ0YWN4Z28tQjdWQ3BqNlpCamdiNlRhSXlZRlY5VGNJMVRZWk5lQjFaSUw?oc=5)
+
+---
+
+### [Throat swelling in HAE can turn critical quickly, review shows - Angioedema News](https://news.google.com/rss/articles/CBMikAFBVV95cUxPU3IwS1V0S1NacWY3T2c5OTFFamJrSENKODNfRnF6R0tTZEpXdjdPMERHMW9HTk1idG43UVhrTm8tbDN5M1cyU3RBckVwT3pGNFFaVmZnYi1jdUU4QWZFbFNMcjlySDdhX1BZZzc3dEVzWHlKbE9JUGJySWttSkxPa0V3UlEtSm5mRFBMcWV4N1o?oc=5)
+
+2026-12-14 <span class="news-indication-tag">angioedema</span>
+
+<span class="news-basis">Link: “angioedema” → predicted indication “angioedema” (L5)</span>
+
+Source: [Angioedema News](https://news.google.com/rss/articles/CBMikAFBVV95cUxPU3IwS1V0S1NacWY3T2c5OTFFamJrSENKODNfRnF6R0tTZEpXdjdPMERHMW9HTk1idG43UVhrTm8tbDN5M1cyU3RBckVwT3pGNFFaVmZnYi1jdUU4QWZFbFNMcjlySDdhX1BZZzc3dEVzWHlKbE9JUGJySWttSkxPa0V3UlEtSm5mRFBMcWV4N1o?oc=5)
+
+---
+
+### [Hereditary Angioedema Therapeutics Market Size to Reach USD](https://news.google.com/rss/articles/CBMimwFBVV95cUxNUnh0d1dXNF9fLXIwVXpEclJnNkNGQ3JWNVBwOXBnQTVqdVVvYlVDNkZOeTQ1MzlKMWdkZXNIVW5Ia1lmZU9FTHMxaWVJWDFqa2ZyXy1PbWR2Z203Q3U2a2xpR0NrY051MnFkZDJsc1k4Tktva2NBZmtTMHZvR012Zl9PTFJ1QWRPNmhxcmQ5d1pVdU80T1U0clR5dw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hereditary angioedema</span> <span class="news-indication-tag">angioedema</span>
+
+<span class="news-basis">Link: “angioedema” → predicted indication “angioedema” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNUnh0d1dXNF9fLXIwVXpEclJnNkNGQ3JWNVBwOXBnQTVqdVVvYlVDNkZOeTQ1MzlKMWdkZXNIVW5Ia1lmZU9FTHMxaWVJWDFqa2ZyXy1PbWR2Z203Q3U2a2xpR0NrY051MnFkZDJsc1k4Tktva2NBZmtTMHZvR012Zl9PTFJ1QWRPNmhxcmQ5d1pVdU80T1U0clR5dw?oc=5)
+
+---
 
 ### ['I feel so alone'- Bolton girl, 13, with Tourette's speaks out - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "sickle cell disease (sickle cell disease and related diseases) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about sickle cell disease (sickle cell disease and related diseases). 2 articles, 1 related drugs."
+description: "Health news about sickle cell disease (sickle cell disease and related diseases). 3 articles, 1 related drugs."
 permalink: /news/sickle-cell-disease-and-related-diseases/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # sickle cell disease (sickle cell disease and related diseases) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about sickle cell disease (sickle cell disease and related diseases)?">
-<strong>sickle cell disease (sickle cell disease and related diseases)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>sickle cell disease (sickle cell disease and related diseases)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “sickle cell disease”
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [Forecast and Industry Outlook for the Growth of the Sickle Cell Disease Treatment Market Through 2030](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdEc1MVhWWklINFZkQ0F5REphZThKN21Hcl8wNW5QS2Nkd0FqZlU3NTRRcHlhTnlQbUtyeUh6bUJZYVJuY0NGbWtlS1IxNVZjQ0MxNkotUndIdkVXVFpxc0poUWlJUEtMelZTeHV0ektSZE4xdlFfYjlLUjd1MFg1U2pyM1llQmlpOWtscDBGcFFhdkhaU1owVFMwZHpGTUN0?oc=5)
 
 2026-12-11
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdEc1MVhWWklINFZkQ0F5REphZThKN21Hcl8wNW5QS2Nkd0FqZlU3NTRRcHlhTnlQbUtyeUh6bUJZYVJuY0NGbWtlS1IxNVZjQ0MxNkotUndIdkVXVFpxc0poUWlJUEtMelZTeHV0ektSZE4xdlFfYjlLUjd1MFg1U2pyM1llQmlpOWtscDBGcFFhdkhaU1owVFMwZHpGTUN0?oc=5)
+
+---
+
+### [LHSC recognized for transforming sickle cell disease care](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNU9KUWZueV9OU0RJSm5CeWUtTmotRVlWV1BjekdKQS1STHdaUXItZUxLX2lXdjMtMjdyTndhdC0zYi1qVEpoeUpmRll4NnVBeno2RDZhYkNsS2E3Y01rTldMbmIxc0lEc01pQUZ4TDBZNmZYaUY5LW9IZTJ5S293YTBaVTlMT2VURW4zOWhB?oc=5)
+
+2026-12-10
+
+Source: [LHSC](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNU9KUWZueV9OU0RJSm5CeWUtTmotRVlWV1BjekdKQS1STHdaUXItZUxLX2lXdjMtMjdyTndhdC0zYi1qVEpoeUpmRll4NnVBeno2RDZhYkNsS2E3Y01rTldMbmIxc0lEc01pQUZ4TDBZNmZYaUY5LW9IZTJ5S293YTBaVTlMT2VURW4zOWhB?oc=5)
 
 ---
 

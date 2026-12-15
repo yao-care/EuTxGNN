@@ -3,9 +3,9 @@ layout: default
 title: "asma (asthma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about asma (asthma). 12 articles, 3 related drugs."
+description: "Health news about asma (asthma). 13 articles, 3 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # asma (asthma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about asma (asthma)?">
-<strong>asma (asthma)</strong> currently has <strong>12 news articles</strong> and 3 related drugs.
+<strong>asma (asthma)</strong> currently has <strong>13 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “asma” and lists the 
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Asthma medication is urgently pulled from UK shelves due to ‘seizure and vomiting risk’ - The Sun](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcElfeXlSdTB3UnlxaURQQUJYaVhwZWtXc2NYcXMwckkyM0thMkFSMng2cFlSSjNsQUhpNFJmZk5Qekl2ZnI2ZENnOTlyekEzaTBrRmdEWDFua3ZlbGE2eUhSYV9LMzlWRkpwMmhEZ1RMcDVYbE9yY0xFT1d3cXdYeHgwM09qVWppSmRj?oc=5)
+
+2026-12-15
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcElfeXlSdTB3UnlxaURQQUJYaVhwZWtXc2NYcXMwckkyM0thMkFSMng2cFlSSjNsQUhpNFJmZk5Qekl2ZnI2ZENnOTlyekEzaTBrRmdEWDFua3ZlbGE2eUhSYV9LMzlWRkpwMmhEZ1RMcDVYbE9yY0xFT1d3cXdYeHgwM09qVWppSmRj?oc=5)
+
+---
 
 ### [Asthma Drugs Market: Introduction of Indacaterol Plus Mometasone Drives Product Innovation as a Major Industry Trend](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQW5Mb2o4T0dacFBjVVBzWFFYRFI3MHNxOUJKc1J2T295cjdGSDJNX1ZiQmZuQjlldzJTWllfRXJoR0lFYlhJMXNWSWZHSFZTekV4RjVKT0tjU0xUUWQzMV9MQUpIaUhoQjBGTkVkSVQzbGRVVnNuRHkzdGRIaWJsX0dHT3hXR215djVraVVKblZvUQ?oc=5)
 

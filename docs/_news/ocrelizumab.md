@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Ocrelizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Ocrelizumab?">
-<strong>Ocrelizumab</strong> currently has <strong>38 news articles</strong>, with 5 predicted indications.
+<strong>Ocrelizumab</strong> currently has <strong>40 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (40)
+
+### [Los especialistas y las pacientes reclaman mayor atención al impacto de la menopausia en la esclerosis múltiple - Redacción Médica](https://news.google.com/rss/articles/CBMingJBVV95cUxNcWx1YU5SMFBmQnN1eDlSNlZxazMzT3hBTkQ0QTVJMk1Ca29PeDh4ekcxRV93MndoazNZZUFhSXdEMDlDNlMwYVVqU2FSRWtFN2VPbHVrdmZtUDl3eTUwcHAzSGxtYTkxcFY4cHVyTGVOZF9lWG80cEtrVG9yajc4b1Zsd1AyWjB6YUVPSFZ0NjJsenNjUXBXcWljSTFEUXhaTDZjNzlsSzE4bVFZTUUwRjg2dVZsTEU1Z1RkdjBpeG1DbmZfSFBsTVRWY0RGSm13d2JSXzlXTHlha0N5M3h3V1pxdHJqRmtQZlNtMDBKdDVLVC1qMGowWjJpQThRbTZoa05CTnB5SDI2UlJDSDZ5eHVoUHctSk9IYnNVcEhB0gGjAkFVX3lxTE40ZE8wakRZRkpDOFBubmpwbUVFejZFVXJjalE3SFNjaVd0VzhLd2RKbHBxS3loZFhIUTF6WVFNRFNDMDhoSEVhZUpxQTVpS0JvMjRFYjVWa1JmR0FQTDFlUmo2Nl9ZajY5VEloTW1pVU5UOXh1VWN1VFR0TnZTcFBXQWJHdUR6cmZPbUtIUWdRUEVJMlZDYnhpTU15dGprR2RJWHZYd3o0dUs2aVN6RnhBQnZFUzJEUjhQV3R0S2ZkdllxTHJuYld4UDRKMjNsb3RydWQwZ1JEQ1FycHhZUW16NXI3UXNKNHZhUENRVFo2YzZqeXJJWUlOTmtTTWZWR09OSU5HUE1vYjYyWEdwa195YjRnX1hBeWY5eEp6MFZ4TlM0UQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">esclerosis múltiple</span>
+
+<span class="news-basis">Link: “esclerosis múltiple” → original (approved) indication</span>
+
+Source: [Redacción Médica](https://news.google.com/rss/articles/CBMingJBVV95cUxNcWx1YU5SMFBmQnN1eDlSNlZxazMzT3hBTkQ0QTVJMk1Ca29PeDh4ekcxRV93MndoazNZZUFhSXdEMDlDNlMwYVVqU2FSRWtFN2VPbHVrdmZtUDl3eTUwcHAzSGxtYTkxcFY4cHVyTGVOZF9lWG80cEtrVG9yajc4b1Zsd1AyWjB6YUVPSFZ0NjJsenNjUXBXcWljSTFEUXhaTDZjNzlsSzE4bVFZTUUwRjg2dVZsTEU1Z1RkdjBpeG1DbmZfSFBsTVRWY0RGSm13d2JSXzlXTHlha0N5M3h3V1pxdHJqRmtQZlNtMDBKdDVLVC1qMGowWjJpQThRbTZoa05CTnB5SDI2UlJDSDZ5eHVoUHctSk9IYnNVcEhB0gGjAkFVX3lxTE40ZE8wakRZRkpDOFBubmpwbUVFejZFVXJjalE3SFNjaVd0VzhLd2RKbHBxS3loZFhIUTF6WVFNRFNDMDhoSEVhZUpxQTVpS0JvMjRFYjVWa1JmR0FQTDFlUmo2Nl9ZajY5VEloTW1pVU5UOXh1VWN1VFR0TnZTcFBXQWJHdUR6cmZPbUtIUWdRUEVJMlZDYnhpTU15dGprR2RJWHZYd3o0dUs2aVN6RnhBQnZFUzJEUjhQV3R0S2ZkdllxTHJuYld4UDRKMjNsb3RydWQwZ1JEQ1FycHhZUW16NXI3UXNKNHZhUENRVFo2YzZqeXJJWUlOTmtTTWZWR09OSU5HUE1vYjYyWEdwa195YjRnX1hBeWY5eEp6MFZ4TlM0UQ?oc=5)
+
+---
+
+### [Multiple sclerosis: New study points to cause and route to prevention - Medical Xpress](https://news.google.com/rss/articles/CBMid0FVX3lxTE9rVGh1ZmhhTjBqYzVvMmY2NVRDc0ZHUnFja1Z4X2xKMXpOMHhSR3JlMVZybjB4am9KU3lNS3VTYnAyeXk5OUg1RDFIVktpaVpncm1tRmEtaVBjSnM3czUxVmtLc24teWRYdFc4N3d0X2tUWndUb01j?oc=5)
+
+2026-12-14 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMid0FVX3lxTE9rVGh1ZmhhTjBqYzVvMmY2NVRDc0ZHUnFja1Z4X2xKMXpOMHhSR3JlMVZybjB4am9KU3lNS3VTYnAyeXk5OUg1RDFIVktpaVpncm1tRmEtaVBjSnM3czUxVmtLc24teWRYdFc4N3d0X2tUWndUb01j?oc=5)
+
+---
 
 ### [Sclerosi multipla, una molecola sperimentale favorisce la riparazione della mielina nei topi](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcnM1TkE3YjF1dXpMMmNBS3ZtenA5ckoyX1l3UXlWbDhiMTFWRmFVVGxIdlBiYi03Q3pmd2x2cXB0OUxRUXpYbm9mS1ZyaGl3TEpVcXRYNlJPQ05PN0tGcnpPUWNGNWdFdnRqTjNyLWhWNVU1akU0UklkTXhpZWlzWWw5N2Q3X1RGY0Q1WmF1RWVGVVQxdmdiZVBOVTBseFlYYmhXWHRrVExHS1BSQk9IcnAzaHF1T3lTeWdkbGdESElfcHRkaWpZUXR0QzdNSmQ2TktMWDBtS21LQnUzYWRNZG9yazdEdw?oc=5)
 

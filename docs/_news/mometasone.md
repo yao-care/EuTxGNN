@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Mometasone. 1 predicted indications."
 permalink: /news/mometasone/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Mometasone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Mometasone?">
-<strong>Mometasone</strong> currently has <strong>13 news articles</strong>, with 1 predicted indications.
+<strong>Mometasone</strong> currently has <strong>14 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Mometasone with the latest h
 <p><a href="{{ '/drugs/mometasone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Asthma medication is urgently pulled from UK shelves due to ‘seizure and vomiting risk’ - The Sun](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcElfeXlSdTB3UnlxaURQQUJYaVhwZWtXc2NYcXMwckkyM0thMkFSMng2cFlSSjNsQUhpNFJmZk5Qekl2ZnI2ZENnOTlyekEzaTBrRmdEWDFua3ZlbGE2eUhSYV9LMzlWRkpwMmhEZ1RMcDVYbE9yY0xFT1d3cXdYeHgwM09qVWppSmRj?oc=5)
+
+2026-12-15 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcElfeXlSdTB3UnlxaURQQUJYaVhwZWtXc2NYcXMwckkyM0thMkFSMng2cFlSSjNsQUhpNFJmZk5Qekl2ZnI2ZENnOTlyekEzaTBrRmdEWDFua3ZlbGE2eUhSYV9LMzlWRkpwMmhEZ1RMcDVYbE9yY0xFT1d3cXdYeHgwM09qVWppSmRj?oc=5)
+
+---
 
 ### [Asthma Drugs Market: Introduction of Indacaterol Plus Mometasone Drives Product Innovation as a Major Industry Trend](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQW5Mb2o4T0dacFBjVVBzWFFYRFI3MHNxOUJKc1J2T295cjdGSDJNX1ZiQmZuQjlldzJTWllfRXJoR0lFYlhJMXNWSWZHSFZTekV4RjVKT0tjU0xUUWQzMV9MQUpIaUhoQjBGTkVkSVQzbGRVVnNuRHkzdGRIaWJsX0dHT3hXR215djVraVVKblZvUQ?oc=5)
 

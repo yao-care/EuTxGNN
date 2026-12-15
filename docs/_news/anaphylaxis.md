@@ -3,9 +3,9 @@ layout: default
 title: "anaphylactic shock (anaphylaxis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about anaphylactic shock (anaphylaxis). 7 articles, 2 related drugs."
+description: "Health news about anaphylactic shock (anaphylaxis). 8 articles, 2 related drugs."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # anaphylactic shock (anaphylaxis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about anaphylactic shock (anaphylaxis)?">
-<strong>anaphylactic shock (anaphylaxis)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
+<strong>anaphylactic shock (anaphylaxis)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “anaphylactic shock” 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Top 10 Allergy Videos of 2026: HAE, Anaphylaxis, Urticaria](https://news.google.com/rss/articles/CBMidEFVX3lxTE1tRWpQR3JkaktrRGFEWTREQ3VJU0t5SU53WHkyRFhQMWMxSUg5R091OUdYaU9yU2d5MFJocG5UZUdNcVVmNmtSYkFhZDJnRFdyWlBOOTc0dnFqT2VjWnRBYTYxOExlVkNnMFBndEpNdmFaanNV?oc=5)
+
+2026-12-14
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMidEFVX3lxTE1tRWpQR3JkaktrRGFEWTREQ3VJU0t5SU53WHkyRFhQMWMxSUg5R091OUdYaU9yU2d5MFJocG5UZUdNcVVmNmtSYkFhZDJnRFdyWlBOOTc0dnFqT2VjWnRBYTYxOExlVkNnMFBndEpNdmFaanNV?oc=5)
+
+---
 
 ### [Coil Embolization for Bilateral Internal Thoracic Artery Bleeding After Brief Chest Compressions During Cardiac Arrest Following Suspected Protamine-Associated Anaphylaxis: A Case Report](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOZTNyMFhic0hyTm5QTHlKeVpCUmg4bzNhS21nVHlOUEdEbFFUUFZ3aWtqSGJCYk1Sb25WOElTTXF4dGRsYzNkTnpZcVNYRVc3OXdVQ0t2TTZRVDhsUGVYdTVoZGJrX3VsQURyaXZhYzBhdFZGaUZKb0RaU1NaT2lncTdKeFRpMVJsRmgxQUctM2gxSmQyUy1sdVVCWW9pV21KWXFqVmhHeFhldkV3S0M4WnZOaUJQdjFIYW1DWEFJSEtPNXI4OGhTZi12dlhlQVEyZEY0bS1mSFg1Tk1SRmhlcTNpMGFoMUdUd2xROUpnWllpdlljQ2RNUDlrWGZqQVh5ZnBRR0NyX0hVS21JMDY3YWNFdkl0U2pJZjBYWXFOVFlfUnhaYm54bjdNZVl3NThDNFY4X1N4WEJ1WUNOcTIybVZrZ0lvZjY1WnhUaTlwaGRKS3QwZm9jeVFFTlNQaWt3?oc=5)
 

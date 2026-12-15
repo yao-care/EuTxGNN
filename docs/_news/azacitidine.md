@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Azacitidine. 0 predicted indications."
 permalink: /news/azacitidine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-15
 ---
 
 # Azacitidine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Azacitidine?">
-<strong>Azacitidine</strong> currently has <strong>1 news articles</strong>, with 0 predicted indications.
+<strong>Azacitidine</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Azacitidine with the latest 
 <p><a href="{{ '/drugs/azacitidine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Oral Azacitidine-Cedazuridine Matches Subcutaneous Azacitidine Exposure in MDS](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNlAxeHFPYW5fcE9Ib3lVZWZGaTB3S1RXcjljVllsMUFQdm9XQzk5Y0FiSURmRzJNbTFRZm9kT0FqMTJqUUc3YVdhOEV4QVF0NW90WFVtLUxHVXFkOW5iTzhQdlRZbHJzSnVsemVxbzUzNlF5NUVkTnpQQ001VEtEN1VvTVU4Nk5oRUR3WUhQTGVITGQ3OUtwRGNRZXROVjk2dnJIX1Z0UVQ2cGU3UWx0NkstNA?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Azacitidine</span>
+
+<span class="news-basis">Link: “azacitidine” → the news mentions this drug</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNlAxeHFPYW5fcE9Ib3lVZWZGaTB3S1RXcjljVllsMUFQdm9XQzk5Y0FiSURmRzJNbTFRZm9kT0FqMTJqUUc3YVdhOEV4QVF0NW90WFVtLUxHVXFkOW5iTzhQdlRZbHJzSnVsemVxbzUzNlF5NUVkTnpQQ001VEtEN1VvTVU4Nk5oRUR3WUhQTGVITGQ3OUtwRGNRZXROVjk2dnJIX1Z0UVQ2cGU3UWx0NkstNA?oc=5)
+
+---
 
 ### [Where Oral Azacitidine Fits in AML Maintenance - Pharmacy Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVU54N1hyR1prMHZFUW1TUEprdGc4U2d1VC1xblBEaVJ6ZXZhNWFfUExOeVd5dDJjbDVfemNvRTFxRDFpMGdjT3RablhMOW03TXVhem5MVFRydlF6Um5SelRsekVtcFVDLVJZQ3BBLXc4TE5NMU1aQXl3MjQxNFVHTE03Nl93Rjla?oc=5)
 

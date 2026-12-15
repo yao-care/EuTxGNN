@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Esketamine. 2 predicted indications."
 permalink: /news/esketamine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Esketamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Esketamine?">
-<strong>Esketamine</strong> currently has <strong>38 news articles</strong>, with 2 predicted indications.
+<strong>Esketamine</strong> currently has <strong>39 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,9 +34,19 @@ This page combines the AI-predicted indications for Esketamine with the latest h
 <p><a href="{{ '/drugs/esketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (39)
 
-### [Michael Pollan über Psilocybin: Wie Pilze Depression + Sucht lösen](https://news.google.com/rss/articles/CBMivwFBVV95cUxOd3dJcWZ6MEkxZlRUTjhCcm5yeXlHakwzUGtwdENUMEtnRkx1enpLdWNRNkp5aDdKTXNIYUpudnlyckxGbXpQc3NhU0JqQlJYYWhSS3BxU01HcU9KRlFRT29fN3lTaUt3eEdFaUpTVlgzRF9PdFo1S2xEWGEweGZZVnpEVEZMNm1YYUJSbU5sdlFueHQ2YWtOM0RacWw5RE1COFlDY2luN1R2OHFMWHNOM2pSQ1NGNzZJZzRJQXZGdw?oc=5)
+### [A multi-regional single-cell transcriptomic atlas of Parkinson’s disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBobG1VVE9DQkdybnJpU181ZlhSWENJYUN3WmNnYWxHdE0xb3NiSXl0VHlPcnJQWDlCa09wTlhoS3lDQXBmbFNYellwNlZUQVc3ZEVvVkF1Vl9iRUtJazlF?oc=5)
+
+2026-12-14 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBobG1VVE9DQkdybnJpU181ZlhSWENJYUN3WmNnYWxHdE0xb3NiSXl0VHlPcnJQWDlCa09wTlhoS3lDQXBmbFNYellwNlZUQVc3ZEVvVkF1Vl9iRUtJazlF?oc=5)
+
+---
+
+### [Michael Pollan über Psilocybin: Können Pilze festgefahrenes Denken bei Depression und Sucht lösen?](https://news.google.com/rss/articles/CBMivwFBVV95cUxOd3dJcWZ6MEkxZlRUTjhCcm5yeXlHakwzUGtwdENUMEtnRkx1enpLdWNRNkp5aDdKTXNIYUpudnlyckxGbXpQc3NhU0JqQlJYYWhSS3BxU01HcU9KRlFRT29fN3lTaUt3eEdFaUpTVlgzRF9PdFo1S2xEWGEweGZZVnpEVEZMNm1YYUJSbU5sdlFueHQ2YWtOM0RacWw5RE1COFlDY2luN1R2OHFMWHNOM2pSQ1NGNzZJZzRJQXZGdw?oc=5)
 
 2026-12-14 <span class="news-indication-tag">depression</span>
 

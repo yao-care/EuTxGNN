@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ruxolitinib. 10 predicted indications."
 permalink: /news/ruxolitinib/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-15
 ---
 
 # Ruxolitinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Ruxolitinib?">
-<strong>Ruxolitinib</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Ruxolitinib</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Ruxolitinib with the latest 
 <p><a href="{{ '/drugs/ruxolitinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Pelabresib/Ruxolitinib Sustains Spleen Responses at Week 144 in Myelofibrosis](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaEx6UmZneTJRbmpiNnYxRnp5ckwtT3hBWk5VNFhxUndxQkYyeUxmMjE3cjhOUGg3YTEteTJpUkR3YnY5T3Fsd095ZHRhd2JnLXhDQ2ZuR3JGTGpab1V4Vm03SjFGQTlhT1l4SUo5TGZGR0Jvc3BvWHM0RnVYd3k0OWQtSG1EaTJkektSQ3A4SThoTEtpc2laMXF4UFFNRWhGV2pLV2lXdmdmZFpTWlpxVVBR?oc=5)
+
+2026-12-13 <span class="news-drug-tag">Ruxolitinib</span>
+
+<span class="news-basis">Link: “ruxolitinib” → the news mentions this drug</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaEx6UmZneTJRbmpiNnYxRnp5ckwtT3hBWk5VNFhxUndxQkYyeUxmMjE3cjhOUGg3YTEteTJpUkR3YnY5T3Fsd095ZHRhd2JnLXhDQ2ZuR3JGTGpab1V4Vm03SjFGQTlhT1l4SUo5TGZGR0Jvc3BvWHM0RnVYd3k0OWQtSG1EaTJkektSQ3A4SThoTEtpc2laMXF4UFFNRWhGV2pLV2lXdmdmZFpTWlpxVVBR?oc=5)
+
+---
 
 ### [Ruxolitinib Cream Add-On to Biologics Well Tolerated in Atopic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTkl5REhOT2NwbHZJcGlfR2RwdExyZkJkd3BCZTVCVnJoOHJFcmpBVkpYT2xVQU9nUUtUTlFvTFdZemZhd3MtUG5YRkEwWVdhR1BPanlfd0JIbUgyTDl4MEpwRnJqV1JiMkRWQ1lFWHluWEdSbGx2aXhTMDVnMjNmLUVWeEo0WS14RHB5TGZVdG1CNHFmN18xemlGMmxDY1Y0bmlxQ0RaTDU?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Duloxetine News
@@ -44,13 +44,83 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 
 ## Related News (50)
 
-### [Michael Pollan über Psilocybin: Wie Pilze Depression + Sucht lösen](https://news.google.com/rss/articles/CBMivwFBVV95cUxOd3dJcWZ6MEkxZlRUTjhCcm5yeXlHakwzUGtwdENUMEtnRkx1enpLdWNRNkp5aDdKTXNIYUpudnlyckxGbXpQc3NhU0JqQlJYYWhSS3BxU01HcU9KRlFRT29fN3lTaUt3eEdFaUpTVlgzRF9PdFo1S2xEWGEweGZZVnpEVEZMNm1YYUJSbU5sdlFueHQ2YWtOM0RacWw5RE1COFlDY2luN1R2OHFMWHNOM2pSQ1NGNzZJZzRJQXZGdw?oc=5)
+### [Neue Erkenntnisse zum Typ-1-Diabetes - idw – Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjSWUyMXlMX0tEYVYxWThTUjliTW5NSUJ0M19aUE04dHVQOHNtRUdvRkhSa0VlTXRNb0JNOHo5Q1pESmlPczVLajFtNA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [idw – Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjSWUyMXlMX0tEYVYxWThTUjliTW5NSUJ0M19aUE04dHVQOHNtRUdvRkhSa0VlTXRNb0JNOHo5Q1pESmlPczVLajFtNA?oc=5)
+
+---
+
+### [Un estudio de Harvard confirma que las dietas vegetales saludables reducen el riesgo de infarto y diabetes incluso con ultraprocesados de calidad - El Economista](https://news.google.com/rss/articles/CBMizAJBVV95cUxOQ29HcFU2RVYyWUZnMkk1X01wTXhHUEpuZF84SG5YRkE0d1dGQ1FhYkl6bmpkUVFEUlNxS1Y1LUlFbkhHZHJ0bTZBSktMeW43UllWZUlGLXJqOUpJQXVOTXlzWEozeWpWbjRLVUN5M21OLS1kVERfS01Ed1lzci1xeHJfZUo5X2lfUHRMUFlhcnlHQWtKajJGR3BHT1FrTVdaWnhnWHFaM3BoLUpFNHpzTVd1VHFGQUNXazl1LThsaVVXSXp5RHoyU1AyTHBUajBHTlZxRDhOMHRtaUJMY3pmaUNUWHF4MXJxLW9ZanBRZnNOT0FTQWU4Z011RTBGdk9CclJlTWM3TVVFU3hmc3NxY1VUS2NpeGtDYmJUS004UUt5U2t5YXJjaEVySGFwaFJzTV9USm12VG9GVFBoUTFMUUc4d0VQcG9vOUctQdIBtwJBVV95cUxPY3dpMTNvMUFzR3RUMV9pWkRDeU9HVTF6aGRmY1ZDV1JXNGh0aGdtZ1ZPUHowQy1PRFlPM1VOZEFwWGNjQWoyVGNDZzFiaWJNUEE2Wk1zVGpIbHR4WkZ0Wl9SMHlxQUQyUW1DdXhUbGtlNE9sa0JOTEtFYkEwTlBGTk9sVjNXY1NrM211dDJnNDNJMEwzTVN5NlYyWEhnLXF6bDNzQ0N6QVFkUjlHdGkyaXQxX09RSUxvcjVhOGRsSURfZTNJMFh4RTBtMU5fVmJvLTBNZmlraGFFNjNDMGxxMjA5dzJRNnBtR3MyS2Q4d056VzZFUHhxU0d4UW9aNWFSVGduSmNFUFRDUkFPQzJUbXBMZkp4YnB2Y25xbHVSZU1qTG9KYkR6Y0ZBOUM3MjZac01VMzJ0VQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [El Economista](https://news.google.com/rss/articles/CBMizAJBVV95cUxOQ29HcFU2RVYyWUZnMkk1X01wTXhHUEpuZF84SG5YRkE0d1dGQ1FhYkl6bmpkUVFEUlNxS1Y1LUlFbkhHZHJ0bTZBSktMeW43UllWZUlGLXJqOUpJQXVOTXlzWEozeWpWbjRLVUN5M21OLS1kVERfS01Ed1lzci1xeHJfZUo5X2lfUHRMUFlhcnlHQWtKajJGR3BHT1FrTVdaWnhnWHFaM3BoLUpFNHpzTVd1VHFGQUNXazl1LThsaVVXSXp5RHoyU1AyTHBUajBHTlZxRDhOMHRtaUJMY3pmaUNUWHF4MXJxLW9ZanBRZnNOT0FTQWU4Z011RTBGdk9CclJlTWM3TVVFU3hmc3NxY1VUS2NpeGtDYmJUS004UUt5U2t5YXJjaEVySGFwaFJzTV9USm12VG9GVFBoUTFMUUc4d0VQcG9vOUctQdIBtwJBVV95cUxPY3dpMTNvMUFzR3RUMV9pWkRDeU9HVTF6aGRmY1ZDV1JXNGh0aGdtZ1ZPUHowQy1PRFlPM1VOZEFwWGNjQWoyVGNDZzFiaWJNUEE2Wk1zVGpIbHR4WkZ0Wl9SMHlxQUQyUW1DdXhUbGtlNE9sa0JOTEtFYkEwTlBGTk9sVjNXY1NrM211dDJnNDNJMEwzTVN5NlYyWEhnLXF6bDNzQ0N6QVFkUjlHdGkyaXQxX09RSUxvcjVhOGRsSURfZTNJMFh4RTBtMU5fVmJvLTBNZmlraGFFNjNDMGxxMjA5dzJRNnBtR3MyS2Q4d056VzZFUHhxU0d4UW9aNWFSVGduSmNFUFRDUkFPQzJUbXBMZkp4YnB2Y25xbHVSZU1qTG9KYkR6Y0ZBOUM3MjZac01VMzJ0VQ?oc=5)
+
+---
+
+### [Los fármacos para la diabetes ya son también fármacos cardiovasculares](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTXItc1ZGUFNrcG5ZTXZfakpfXzdLYzIyS2IwUUNRYXI0NnV3UHJCVENENGotM0lfUU1jaHlFeEEwYnlTcVhqb0FreklzTWJ6WWR3bG04amZ2bFIyUGV2cXprR3drYm1pOEZJRU9MQThaRHdNMGR4dDgyNk1CR3Q4c0tzSW9WYWdOa1Fmem5rM285YVduQnlWT19waTB6bmRPVEh1cU5MVDBiY1VhLWNR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTXItc1ZGUFNrcG5ZTXZfakpfXzdLYzIyS2IwUUNRYXI0NnV3UHJCVENENGotM0lfUU1jaHlFeEEwYnlTcVhqb0FreklzTWJ6WWR3bG04amZ2bFIyUGV2cXprR3drYm1pOEZJRU9MQThaRHdNMGR4dDgyNk1CR3Q4c0tzSW9WYWdOa1Fmem5rM285YVduQnlWT19waTB6bmRPVEh1cU5MVDBiY1VhLWNR?oc=5)
+
+---
+
+### [Diabetes Herbsttagung in Dresden: KI, Daten, Vielfalt - Medical Tribune](https://news.google.com/rss/articles/CBMigAFBVV95cUxOM0RSNDFtQ2hIWHItUHk3RjFwWGFKd3UzZlFEb0ZjVU9oZ3NhdzJSZjAza1lUS21VZGZLV1NqQ2s1YUJvdzZ3RVV1R3c0WWh6dzJRYUxCeEdOMjRQQ3RqLUw4RWpmcU9nWUlKSlFHQTF4X3A4ZFJZa0xCaXI1Z2FlVw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Medical Tribune](https://news.google.com/rss/articles/CBMigAFBVV95cUxOM0RSNDFtQ2hIWHItUHk3RjFwWGFKd3UzZlFEb0ZjVU9oZ3NhdzJSZjAza1lUS21VZGZLV1NqQ2s1YUJvdzZ3RVV1R3c0WWh6dzJRYUxCeEdOMjRQQ3RqLUw4RWpmcU9nWUlKSlFHQTF4X3A4ZFJZa0xCaXI1Z2FlVw?oc=5)
+
+---
+
+### [Diabetes: Chronische Wunden wechseln offenbar zwischen verschiedenen Heilungsphasen - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX1YzMVp1cGZELVM0SFdMTlFuUURRQU1uMDNFdldqaUNLN1NMYkx3RVRBcFJ6S1VlV2RWakVuSkFpUUt3QmNDYWpacDF6cFRIcGROVk5yUnhBOGxIS2VaeGZjME1wRmVldDVvNTRlc2RueDBHc1RjSnBXUnpwSGdxRUl5S19LM2NCTE4wcXJCVjdyQnRHaFp1N0g5ZnhTSDVqUTN2MDVENjBsTEp6TGFVZXVxSkJJYlRBUFJ0TGZ2S21zaGpZekx0R0RISDVlc0c3M2FjTVVCZ3FBc29tdG1JRGE1MHJrQQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX1YzMVp1cGZELVM0SFdMTlFuUURRQU1uMDNFdldqaUNLN1NMYkx3RVRBcFJ6S1VlV2RWakVuSkFpUUt3QmNDYWpacDF6cFRIcGROVk5yUnhBOGxIS2VaeGZjME1wRmVldDVvNTRlc2RueDBHc1RjSnBXUnpwSGdxRUl5S19LM2NCTE4wcXJCVjdyQnRHaFp1N0g5ZnhTSDVqUTN2MDVENjBsTEp6TGFVZXVxSkJJYlRBUFJ0TGZ2S21zaGpZekx0R0RISDVlc0c3M2FjTVVCZ3FBc29tdG1JRGE1MHJrQQ?oc=5)
+
+---
+
+### [A multi-regional single-cell transcriptomic atlas of Parkinson’s disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBobG1VVE9DQkdybnJpU181ZlhSWENJYUN3WmNnYWxHdE0xb3NiSXl0VHlPcnJQWDlCa09wTlhoS3lDQXBmbFNYellwNlZUQVc3ZEVvVkF1Vl9iRUtJazlF?oc=5)
+
+2026-12-14 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBobG1VVE9DQkdybnJpU181ZlhSWENJYUN3WmNnYWxHdE0xb3NiSXl0VHlPcnJQWDlCa09wTlhoS3lDQXBmbFNYellwNlZUQVc3ZEVvVkF1Vl9iRUtJazlF?oc=5)
+
+---
+
+### [Michael Pollan über Psilocybin: Können Pilze festgefahrenes Denken bei Depression und Sucht lösen?](https://news.google.com/rss/articles/CBMivwFBVV95cUxOd3dJcWZ6MEkxZlRUTjhCcm5yeXlHakwzUGtwdENUMEtnRkx1enpLdWNRNkp5aDdKTXNIYUpudnlyckxGbXpQc3NhU0JqQlJYYWhSS3BxU01HcU9KRlFRT29fN3lTaUt3eEdFaUpTVlgzRF9PdFo1S2xEWGEweGZZVnpEVEZMNm1YYUJSbU5sdlFueHQ2YWtOM0RacWw5RE1COFlDY2luN1R2OHFMWHNOM2pSQ1NGNzZJZzRJQXZGdw?oc=5)
 
 2026-12-14 <span class="news-indication-tag">depression</span>
 
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [WHUDAT](https://news.google.com/rss/articles/CBMivwFBVV95cUxOd3dJcWZ6MEkxZlRUTjhCcm5yeXlHakwzUGtwdENUMEtnRkx1enpLdWNRNkp5aDdKTXNIYUpudnlyckxGbXpQc3NhU0JqQlJYYWhSS3BxU01HcU9KRlFRT29fN3lTaUt3eEdFaUpTVlgzRF9PdFo1S2xEWGEweGZZVnpEVEZMNm1YYUJSbU5sdlFueHQ2YWtOM0RacWw5RE1COFlDY2luN1R2OHFMWHNOM2pSQ1NGNzZJZzRJQXZGdw?oc=5)
+
+---
+
+### [Simposio: "Diabetes y resistencia a la insulina: de los mecanismos moleculares a la nuevas dianas terapéuticas" - Centro de Investigación Biomédica en Red (CIBER)](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVXlLejVIWjZ4RW1pSmU5R2VRXzI1SENrR2g1M09WVGNZdWd5a0RvcnhMNGRkeDl6aXN2ZkhqMnR4V25pY05XRnZ1ODZzakZLVDRrNW5ac0xtWjdxbFZ2N1ZtZEV5Qld5NkI5SWlBMEVoUDZDeDBGUVpua2hIUzF1ODBhM0lpQ1Z0Wkxic0tNSHRmSGloc25WSmJUTEpxNlZmdVFvSHhsQkFwVlNCb3dTTHJIVVc4c0tOZEFBNndwRDRseS1YOE1IRDJwcFJ3VGNaVnRETEs4Y0I?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Centro de Investigación Biomédica en Red (CIBER)](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVXlLejVIWjZ4RW1pSmU5R2VRXzI1SENrR2g1M09WVGNZdWd5a0RvcnhMNGRkeDl6aXN2ZkhqMnR4V25pY05XRnZ1ODZzakZLVDRrNW5ac0xtWjdxbFZ2N1ZtZEV5Qld5NkI5SWlBMEVoUDZDeDBGUVpua2hIUzF1ODBhM0lpQ1Z0Wkxic0tNSHRmSGloc25WSmJUTEpxNlZmdVFvSHhsQkFwVlNCb3dTTHJIVVc4c0tOZEFBNndwRDRseS1YOE1IRDJwcFJ3VGNaVnRETEs4Y0I?oc=5)
 
 ---
 
@@ -61,6 +131,16 @@ Source: [WHUDAT](https://news.google.com/rss/articles/CBMivwFBVV95cUxOd3dJcWZ6ME
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeUZaTi1HY05yQ0NDcDNXMm01a05ab0lnWlZpcUkxZHhoc19jbFNtX3F5d2p2SFhBQnE5d09FWE1BTGFEbTk0VW1yNWREUGFySGo0WTRqTmV4dFY3NC03OUhzWkJPb3R3RVd3MTBGbVdXWUdEZDJXOFNzQ2xXS3MyU0ZQX1RnVVg0TjBZQW1UZ2c?oc=5)
+
+---
+
+### [Plant-based diets with different food processing levels and cardiovascular disease, type 2 diabetes, and death - Oxford Academic](https://news.google.com/rss/articles/CBMikgFBVV95cUxPYkd6UTVfNjI0Ujh1RklRSzFUVUlJc1c3bTdsUk1DSTd2bTYyaTV0V1hDcXdpbmQ0ajZGQnpRN1BUbEFBR2xMQkFHNjdPYVVBYWVVTXJxNDRCQ3p2Q0hEc3ZOOU93U2dFaENjV3VON2RKU2p2Wmh2Tmh3SThjNmZsVVRWbmFxamVQdmRZVWZlSGxKZw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Oxford Academic](https://news.google.com/rss/articles/CBMikgFBVV95cUxPYkd6UTVfNjI0Ujh1RklRSzFUVUlJc1c3bTdsUk1DSTd2bTYyaTV0V1hDcXdpbmQ0ajZGQnpRN1BUbEFBR2xMQkFHNjdPYVVBYWVVTXJxNDRCQ3p2Q0hEc3ZOOU93U2dFaENjV3VON2RKU2p2Wmh2Tmh3SThjNmZsVVRWbmFxamVQdmRZVWZlSGxKZw?oc=5)
 
 ---
 
@@ -81,6 +161,16 @@ Source: [BolognaToday](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdTRG
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [Mondosanità](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUEN1NWpmd2kzMVRNQ1hUV2t4czYyNWhzLUhxTEhCLXEzTW85UGVEbThwSndxS3RQYmNucnFabTBzYXFTWmh5M0RVZUNodmMwRWdIc1VKS2ZuWGZMZzVYdldTQzhXU1ZkMmMxbkpsaGo0N2JsT1IzSlJsOEpjTWRxaXJqMHg0X3Fva0ZoQjc2TnJBa1ZuTExNc1ByVjcxZXBCSUpwOElkSHl2eDJHeTJkWUd3TC1pQVJpQlBsM2tJcTBmbzZCQVNyazkwczVGTjltYXh2OVhCeWhEaS1BVklIT1R4ZEEzQ21Ha0xIaw?oc=5)
+
+---
+
+### [La scienziata Quintarelli: “Il primo bambino curato con le nostre Car-T aveva l’età di mia figlia” - la Repubblica](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUThUWnd6ejlaLVZpZE5BcWFuQkVNSWE3VXFGSFg3eXB2Y3Ytd1VxN0dtRF91RlJ4SGgtd2RYbkNJNmwzMFY5MVZhZHMxN214aTBickVnSXJLWlZQVUJ1a1NUSGRfNVNvOXVZd1lTa013bHZfeXNhV2lBY0h3SlNvanVjVXRiQm5FbjZvekNNdkpNWml3R1NEbHB4MEJSaUYwNlFISXd6VXhPNTR0dGJoc2gwQ2JzRXM1TnBlSVRHNjFuY0dENG8wTGNDbjFYVG13Z2JDMVBPcWhXNV9uc1RrX1J5eko0Q2M?oc=5)
+
+2026-12-13 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [la Repubblica](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUThUWnd6ejlaLVZpZE5BcWFuQkVNSWE3VXFGSFg3eXB2Y3Ytd1VxN0dtRF91RlJ4SGgtd2RYbkNJNmwzMFY5MVZhZHMxN214aTBickVnSXJLWlZQVUJ1a1NUSGRfNVNvOXVZd1lTa013bHZfeXNhV2lBY0h3SlNvanVjVXRiQm5FbjZvekNNdkpNWml3R1NEbHB4MEJSaUYwNlFISXd6VXhPNTR0dGJoc2gwQ2JzRXM1TnBlSVRHNjFuY0dENG8wTGNDbjFYVG13Z2JDMVBPcWhXNV9uc1RrX1J5eko0Q2M?oc=5)
 
 ---
 
@@ -211,6 +301,16 @@ Source: [FoggiaToday](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUHlCN
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi5gJBVV95cUxQaENIbG1LZ2VSWGRlYU03LWNNRlQxUl8ybExZRW5BaVlrMU9YUVpETTlVNHJ3aXFWVUVJendHRUZsZ2l1czFfcG5NaFZUTG1PQ29qQTRyNDV0a09LUjNuYmZNa003NVhuWklsTng4VkhNX0Jvd09RT29iYXZ1SVhUS01IWnVuVXV1ZHM1MDBZLTE2b3hCNjNhblgxTkNpUWJZNjB5VUhtU0dSUmJTN0YwS0JJVUJNZGRSU0lHMDI5UHllaUFwZHR0SW03dzFxQXEtRHZlUUJYb2ZFVk4xSktZczQ4U1I3WDhPMFA5VmRwOUViYktNbjZGbUdMblh6R01zeDVaU3hIdTZsOWhYSWE5NFJKZGk3ZlNJWlBwRnhBZElQbkZNNkZJcWhoRGNLbm1zeEZiX1F5Yl8tZkQ0cE9GY2FTUHEtRF9YSm1aekFmejBuel9RVk1VWUtnVjVMcDBsbXMya2pR?oc=5)
+
+---
+
+### [Stroke awareness and prevention - Diabetes Australia](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYU8wSjltZnJzbnVIX1pyTUpkQk85RDFucWc1MlpGQWFBX2t6ajliSmN6Nzl2Yk90MTFTT1NrUUw2MzQ2V2JyV1liUmdsTnJ4TjFyN1ZhYlN3cFZ2Xy1NdnRfZkQ5eUVFU01iSlhzZU1lME1CbEdHMm14dklYb3c?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Diabetes Australia](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYU8wSjltZnJzbnVIX1pyTUpkQk85RDFucWc1MlpGQWFBX2t6ajliSmN6Nzl2Yk90MTFTT1NrUUw2MzQ2V2JyV1liUmdsTnJ4TjFyN1ZhYlN3cFZ2Xy1NdnRfZkQ5eUVFU01iSlhzZU1lME1CbEdHMm14dklYb3c?oc=5)
 
 ---
 
@@ -441,106 +541,6 @@ Source: [The Medical University of South Carolina](https://news.google.com/rss/a
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMizwFBVV95cUxOSDZRRlZVVXRJZ0hyUk5ORHFmZWVTRHJpRldMcW5wNXduNHlmTlNfMjdseUxOdnkxSVNoc2VDcVFrdWRjclM2bzktMkFKeEJLS0w0N2dYc2NsekxFRFViMW9SZGdHOXRCb1JCc2xoSnRSMTFPcTh6VDJmOGpVNklzd1RFNDdiLWROQTdMb3l4QnJWLXl3WjNIRmlfTHoyaEpnMU9nekxiOW5WUVc4Ukg2Y3dRXzVZTFBaZEY2SHVzUzRQU2h6MTRIZW13Tm9NTDQ?oc=5)
-
----
-
-### [The screen-time theory of teenage mental health needs a rethink - The Economist](https://news.google.com/rss/articles/CBMitgFBVV95cUxPaHdJT0NKdDRvQURuelktVWxKLVFKNTRDUU1kSVhDN2hyc0cwNjJvMVlsRHc5WmxPUHBINFE3cVQySkU2OUNlcjJfQlNncVlucFE3TmtXaUZLWkJlc1FCM3ROX2FuZUhsSWJmZmdUdFpSRVVqbkJkLVRVSEVCYllNZmt5d2V3UkdGX3ZMZ3NDV0Vhb2g2WjRfM1ZteXVhWTBVa2prZUpkdUl4blBDbEdjOWJjX3Vqdw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [The Economist](https://news.google.com/rss/articles/CBMitgFBVV95cUxPaHdJT0NKdDRvQURuelktVWxKLVFKNTRDUU1kSVhDN2hyc0cwNjJvMVlsRHc5WmxPUHBINFE3cVQySkU2OUNlcjJfQlNncVlucFE3TmtXaUZLWkJlc1FCM3ROX2FuZUhsSWJmZmdUdFpSRVVqbkJkLVRVSEVCYllNZmt5d2V3UkdGX3ZMZ3NDV0Vhb2g2WjRfM1ZteXVhWTBVa2prZUpkdUl4blBDbEdjOWJjX3Vqdw?oc=5)
-
----
-
-### [A man with diabetes and a stomach ulcer was mobilized the day after the medical commission – the court recognized the fitness conclusion as illegal - Судово-юридична газета](https://news.google.com/rss/articles/CBMijwJBVV95cUxPX09vcFd4a0N4RC01V2NKSDFwc2I4Qjk0WDhNYkJtYXo3N3JMZ3hQQXdKX3lRaXRNdUpoRVY2emlwdEJzQjdScEpScEtZbldfRnBCSzJzQ1FOUFBWendtSV9XaDRVN3pNWXBsS2tfZkJ5SXlVU2RWUnZxUjVOWmdjNjkySkNuRHZONXV4MzFkeVBsV1JNZGpHYjNTRE5WWFRmSWpRN3Q4N2dkZzctZUc2SWlmNENiSWlBdWFBcHlYRzY5ZEdYaXA1RlZoeHByRDlIZW5GMmcwSHdGdHluZFRPeGNCVFdTcVpUd2pjTk1xWlQwaVhWQ1YxdFY3V1hCTXRJQk9QR1pJMlQ2ZU9TbUY0?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">stomach ulcer</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMijwJBVV95cUxPX09vcFd4a0N4RC01V2NKSDFwc2I4Qjk0WDhNYkJtYXo3N3JMZ3hQQXdKX3lRaXRNdUpoRVY2emlwdEJzQjdScEpScEtZbldfRnBCSzJzQ1FOUFBWendtSV9XaDRVN3pNWXBsS2tfZkJ5SXlVU2RWUnZxUjVOWmdjNjkySkNuRHZONXV4MzFkeVBsV1JNZGpHYjNTRE5WWFRmSWpRN3Q4N2dkZzctZUc2SWlmNENiSWlBdWFBcHlYRzY5ZEdYaXA1RlZoeHByRDlIZW5GMmcwSHdGdHluZFRPeGNCVFdTcVpUd2pjTk1xWlQwaVhWQ1YxdFY3V1hCTXRJQk9QR1pJMlQ2ZU9TbUY0?oc=5)
-
----
-
-### [Radfahren oder Hanteln zuerst? Was den Blutzucker bei Diabetes beeinflusst | Studie](https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEdjVHAtR3NWVWhLSGxyalM2dkd5MVpxaTVWVmd5Y1BTZGxjYXdqMWpoQ21qQ0pnYXBhU1V2cHYzazZ5WXVNejU4Ull4LUtBTzJmek1VajVjRnlBWkFIbWVBejljZEgwdXlVS0N6VmpOSS1GaDRsUGVEU2FPZzc5b1EwNThpc29OMTZlcjlsSFVCS19kQ2t5dWplNlZDdGc2bzVlMnpoRUQ1QTJZb2Jva3A1Z19rdXVRYk5OTzdpNTJmbWhBY3c?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [T-Online](https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEdjVHAtR3NWVWhLSGxyalM2dkd5MVpxaTVWVmd5Y1BTZGxjYXdqMWpoQ21qQ0pnYXBhU1V2cHYzazZ5WXVNejU4Ull4LUtBTzJmek1VajVjRnlBWkFIbWVBejljZEgwdXlVS0N6VmpOSS1GaDRsUGVEU2FPZzc5b1EwNThpc29OMTZlcjlsSFVCS19kQ2t5dWplNlZDdGc2bzVlMnpoRUQ1QTJZb2Jva3A1Z19rdXVRYk5OTzdpNTJmbWhBY3c?oc=5)
-
----
-
-### [Arranca el programa ‘Hablemos de diabetes’ para acercar la ciencia a los pacientes](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQkxfSDZmZ2duVzF2OHUyWjR0WnktTnVyc1l0T0VzX0NlbDVIWFgxUmJJbkJYVWxUaDVQWEtiUlFoTXpKbFhJWTZmZ0xQT2RSNTBjeHdZSWlMLVQtWFo4MlpDdTM1WFJGOTBseGNhN201eW5nNEJCUGs4NWdIRUQzZWRMOUd4c3p1eXJDTzAzbTdxbjRBTDc5U0FXS045NlYzMXFXcXZGY1gzZkROcGNZMQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Servimedia](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQkxfSDZmZ2duVzF2OHUyWjR0WnktTnVyc1l0T0VzX0NlbDVIWFgxUmJJbkJYVWxUaDVQWEtiUlFoTXpKbFhJWTZmZ0xQT2RSNTBjeHdZSWlMLVQtWFo4MlpDdTM1WFJGOTBseGNhN201eW5nNEJCUGs4NWdIRUQzZWRMOUd4c3p1eXJDTzAzbTdxbjRBTDc5U0FXS045NlYzMXFXcXZGY1gzZkROcGNZMQ?oc=5)
-
----
-
-### [Damascus eye center offers free diabetic retinopathy screenings](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BNWNBS1FOUDJBUms4bG81Sk9sUG4yVXNVSEQtT1RPSDhZZ3FCS3MyRWZtSkhkdjhlVGRpRGJ5V0xmcmg1NFdvTQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic retinopathy</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [سانا](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BNWNBS1FOUDJBUms4bG81Sk9sUG4yVXNVSEQtT1RPSDhZZ3FCS3MyRWZtSkhkdjhlVGRpRGJ5V0xmcmg1NFdvTQ?oc=5)
-
----
-
-### [Therapieentscheidungen bei Typ-2-Diabetes und Adipositas - Medical Tribune](https://news.google.com/rss/articles/CBMipwFBVV95cUxNcTlqMVhhalpRanNGWGYzQTdCWTZPeTN4bVBNWDhOT2MzelBVWDZ5aExxRFlxcmRNZGs4bzZfWFAxOHRKNFdyZ0VHbC1qQXVjOF9UTUtYMzFudXppRm5wLVIxczQtemE2Z1llZ01NUWlfMnZtYW12c0dqTlk2eC1pX3ZPdFdLSkh2MEtBVEZmSEVJZnVyaTg1aWdlQWo2M3ljUVl6LUw5cw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Medical Tribune](https://news.google.com/rss/articles/CBMipwFBVV95cUxNcTlqMVhhalpRanNGWGYzQTdCWTZPeTN4bVBNWDhOT2MzelBVWDZ5aExxRFlxcmRNZGs4bzZfWFAxOHRKNFdyZ0VHbC1qQXVjOF9UTUtYMzFudXppRm5wLVIxczQtemE2Z1llZ01NUWlfMnZtYW12c0dqTlk2eC1pX3ZPdFdLSkh2MEtBVEZmSEVJZnVyaTg1aWdlQWo2M3ljUVl6LUw5cw?oc=5)
-
----
-
-### [Proteggere i più piccoli dai virus: la ricerca parte dal latte materno e chiude aiuto per gli studi - La Stampa](https://news.google.com/rss/articles/CBMi6wFBVV95cUxObTJLU1dOSE5BTFZkU1RmdzVUUTBtdi15OU9qS2ZJd1VMU2pCUUZlVzQ5UzV2Yi0wQnB4bXU0SzhDU1JqZTdOdnZ6WG1lWVZ1VzRCQ3JKQzZscF9INGZQZW1KSm5oS1VkZjBsWmwyaDN1MzBDcnljaDVyOEtoVVU5NWZrMGk2eEVRdG9jM3RpR2lZQ2hfbDQ5WWR2cjBna3QxbjJHTVgxdmh4cFc3aTVPa3FhRUgybkVzUW04YlVCSDRDZGRjM1ptdGxfR2RZd1oxdEs5M2lMbDJHZ1RiaEFJVHFtSGJUTVJyWHRV?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [La Stampa](https://news.google.com/rss/articles/CBMi6wFBVV95cUxObTJLU1dOSE5BTFZkU1RmdzVUUTBtdi15OU9qS2ZJd1VMU2pCUUZlVzQ5UzV2Yi0wQnB4bXU0SzhDU1JqZTdOdnZ6WG1lWVZ1VzRCQ3JKQzZscF9INGZQZW1KSm5oS1VkZjBsWmwyaDN1MzBDcnljaDVyOEtoVVU5NWZrMGk2eEVRdG9jM3RpR2lZQ2hfbDQ5WWR2cjBna3QxbjJHTVgxdmh4cFc3aTVPa3FhRUgybkVzUW04YlVCSDRDZGRjM1ptdGxfR2RZd1oxdEs5M2lMbDJHZ1RiaEFJVHFtSGJUTVJyWHRV?oc=5)
-
----
-
-### [Diabetes study reveals the hidden cost of keeping blood sugar too steady - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9tMHh1amM2N2x3OHFaVnIxQ19QOEJQV0lFRXVYTGt0RVpvd055ZnRERUozbFNveHFiQ1poZjR6SFQzUTdHSkJVTE5BQVh3Sl9fQTR3VjRkV1FTaGtXWXhjZnIxaDJpem8zNGtuLUxkMA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9tMHh1amM2N2x3OHFaVnIxQ19QOEJQV0lFRXVYTGt0RVpvd055ZnRERUozbFNveHFiQ1poZjR6SFQzUTdHSkJVTE5BQVh3Sl9fQTR3VjRkV1FTaGtXWXhjZnIxaDJpem8zNGtuLUxkMA?oc=5)
-
----
-
-### [Kaffee: Bei dieser Menge am Tag beobachten Forscher ein geringeres Diabetes- und Herzrisiko](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU0FLVzEwaDVpOWFLTjhMZXdMX1NFYkszcEdmUHM1eC1OYkcxeTlucGJldDl2V09PTVdwNUN5c3NSVE1Dak5qcHJSUzgzdTFkT3pJaHo1NHgyZ083TFRfMUxDc2Q3dXNYTmJ4bmEycDd3V042Wm5XR2Q0aEJBdEc0ZG5UYldaQzBNRTZnWml5N3NoNXVCMk5QUk1uME9QVHZmRFZjakZGcGl0Wlh0ZEFHVVNjQnZzWEh5bjZLSDg3ZUhhckdYZ0ktODVUa3lpX01IaUd4cHdqMklWQkgwaGN0LWg1OV9vTWM5aWhnMVBB?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [WELT](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU0FLVzEwaDVpOWFLTjhMZXdMX1NFYkszcEdmUHM1eC1OYkcxeTlucGJldDl2V09PTVdwNUN5c3NSVE1Dak5qcHJSUzgzdTFkT3pJaHo1NHgyZ083TFRfMUxDc2Q3dXNYTmJ4bmEycDd3V042Wm5XR2Q0aEJBdEc0ZG5UYldaQzBNRTZnWml5N3NoNXVCMk5QUk1uME9QVHZmRFZjakZGcGl0Wlh0ZEFHVVNjQnZzWEh5bjZLSDg3ZUhhckdYZ0ktODVUa3lpX01IaUd4cHdqMklWQkgwaGN0LWg1OV9vTWM5aWhnMVBB?oc=5)
-
----
-
-### [Así funciona la neuromodulación al servicio de la salud cerebral y emocional - La Razón](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaUlMRDdyeEVoTjM0YjZDSUFfWVpuTk9XU280SlByc3M1VkY4YjZoeWtoSEVUUk56WUplalVnV01WeXJpV1lPSGdvc3J0RkdJdDF4bnhUako5Y2lfOGlZTHdNOHA2eHdVZ3JVVV9kNWpienVmemZIQ2NHWHVQQ3JtYm9MMjJpNXpwZ0hsSlg2cE1ZVU9WZy1idzRPQlFfUmRlNXFYSkdzMEN6eldjY21oMzAxRUhMR0lVQXk4eHR1TVY3dlJCTkE0UdIB3AFBVV95cUxPcWllVTExd1lLckNwS0owcUtTWkxjbExHVXJiaU9ONEltUFdEOUQ3ZGtWcWFpYnF5b2dPU0VWSjBrVEkxNjZGZ0dQSWt5T19WMXJibXZwSzZoWnp5dUhrTDh1MFRlTVE4MXJUSy1CdzZma2ltNS14blVUYU1zM1dQYm5vV3pjZnZQWDRzVW53UHhIT1dhRXQzR1JkSXhVTEJMZlhOdXlCNklQWDVIQXJBaHRUcjIybnFEOXgtRVliaVkyTGtWSGRFU2lpNGsxZ2dIS1VJaUo4VVFNOVhn?oc=5)
-
-2026-12-07 <span class="news-indication-tag">depresión</span>
-
-<span class="news-basis">Link: “depresión” → original (approved) indication</span>
-
-Source: [La Razón](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaUlMRDdyeEVoTjM0YjZDSUFfWVpuTk9XU280SlByc3M1VkY4YjZoeWtoSEVUUk56WUplalVnV01WeXJpV1lPSGdvc3J0RkdJdDF4bnhUako5Y2lfOGlZTHdNOHA2eHdVZ3JVVV9kNWpienVmemZIQ2NHWHVQQ3JtYm9MMjJpNXpwZ0hsSlg2cE1ZVU9WZy1idzRPQlFfUmRlNXFYSkdzMEN6eldjY21oMzAxRUhMR0lVQXk4eHR1TVY3dlJCTkE0UdIB3AFBVV95cUxPcWllVTExd1lLckNwS0owcUtTWkxjbExHVXJiaU9ONEltUFdEOUQ3ZGtWcWFpYnF5b2dPU0VWSjBrVEkxNjZGZ0dQSWt5T19WMXJibXZwSzZoWnp5dUhrTDh1MFRlTVE4MXJUSy1CdzZma2ltNS14blVUYU1zM1dQYm5vV3pjZnZQWDRzVW53UHhIT1dhRXQzR1JkSXhVTEJMZlhOdXlCNklQWDVIQXJBaHRUcjIybnFEOXgtRVliaVkyTGtWSGRFU2lpNGsxZ2dIS1VJaUo4VVFNOVhn?oc=5)
 
 ---
 

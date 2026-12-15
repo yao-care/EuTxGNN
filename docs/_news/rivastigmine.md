@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Rivastigmine. 1 predicted indications."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 # Rivastigmine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Rivastigmine?">
-<strong>Rivastigmine</strong> currently has <strong>10 news articles</strong>, with 1 predicted indications.
+<strong>Rivastigmine</strong> currently has <strong>11 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Rivastigmine with the latest
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Sean Dilley, il giornalista della BBC operato a entrambi gli occhi: quando il glaucoma provoca un dolore insopportabile](https://news.google.com/rss/articles/CBMihwJBVV95cUxPOGNRUjlZak5tNzlVNG5valNOS3pfTHA5X1FkbkdaOUVWdXdDT29EbngyRTIxbVlvb2IxY1BhTDhwbFg4bTg2aHd1b3V1ektnZWNGQ1NTRXlTYW9VQkZvWGR6aklIZWd5UUYxNHFVQ213UFU1cC1RMnhScGRpb0lBVVB5Yl9YbDNDdVRpUUM4dE51SDR4OV9WYk9lTFRiam5TejBSckxydlIzaUQ1NjRQZ1lfeWVqWlgzOUE0NklILXNVQkFwcGZOc2dJaVp0NG5hNkNxdWRha3ZVZC1MaXFQUDZyakpkN3l6NFBJZU1panBFYldoUEQ3dGxfbkxyRkVUM05yU0loVQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMihwJBVV95cUxPOGNRUjlZak5tNzlVNG5valNOS3pfTHA5X1FkbkdaOUVWdXdDT29EbngyRTIxbVlvb2IxY1BhTDhwbFg4bTg2aHd1b3V1ektnZWNGQ1NTRXlTYW9VQkZvWGR6aklIZWd5UUYxNHFVQ213UFU1cC1RMnhScGRpb0lBVVB5Yl9YbDNDdVRpUUM4dE51SDR4OV9WYk9lTFRiam5TejBSckxydlIzaUQ1NjRQZ1lfeWVqWlgzOUE0NklILXNVQkFwcGZOc2dJaVp0NG5hNkNxdWRha3ZVZC1MaXFQUDZyakpkN3l6NFBJZU1panBFYldoUEQ3dGxfbkxyRkVUM05yU0loVQ?oc=5)
+
+---
 
 ### [Q&A: Common feline eye conditions, medication risks, and glaucoma emergencies](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5)
 

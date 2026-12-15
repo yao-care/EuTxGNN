@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Fosaprepitant. 10 predicted indications."
 permalink: /news/fosaprepitant/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-15
 ---
 
 # Fosaprepitant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Fosaprepitant?">
-<strong>Fosaprepitant</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Fosaprepitant</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Fosaprepitant with the lates
 <li class="indication-matched">intracranial abscess<span class="indication-tag">📰 brain abscess</span></li>
 <li>retinitis</li>
 <li>Plasmodium falciparum malaria</li>
-<li>echinococcus granulosus infectious disease</li>
+<li class="indication-matched">echinococcus granulosus infectious disease<span class="indication-tag">📰 hydatid disease</span></li>
 <li>hyperargininemia</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Seven Cases Show Thoracic Hydatid Disease’s Varied Imaging Patterns](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZy0zaW5oajdaWTJ4eEpmUmtrQ01VVFNLb0RpTHByN252T0RmaDdZUGk3MmlObVRjQlJSUDJhNVE0N2RZbi1xUTVab1IxeGhQX3hrWFZVX28zM3N0OFJzdFp6SjQ4dU95UG5FYzBYMnFsanJ2NUhWNHdxY2kwWVVoR1RDWW1aaWFsMm5wVE9OcGJnMUVGUVE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hydatid disease</span>
+
+<span class="news-basis">Link: “hydatid disease” → predicted indication “echinococcus granulosus infectious disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZy0zaW5oajdaWTJ4eEpmUmtrQ01VVFNLb0RpTHByN252T0RmaDdZUGk3MmlObVRjQlJSUDJhNVE0N2RZbi1xUTVab1IxeGhQX3hrWFZVX28zM3N0OFJzdFp6SjQ4dU95UG5FYzBYMnFsanJ2NUhWNHdxY2kwWVVoR1RDWW1aaWFsMm5wVE9OcGJnMUVGUVE?oc=5)
+
+---
 
 ### [Mistaking it for common dermatitis, the man contracted leprosy for two years.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
 

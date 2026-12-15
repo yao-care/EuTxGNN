@@ -3,9 +3,9 @@ layout: default
 title: "meningitis (infectious meningitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about meningitis (infectious meningitis). 30 articles, 1 related drugs."
+description: "Health news about meningitis (infectious meningitis). 31 articles, 1 related drugs."
 permalink: /news/infectious-meningitis/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # meningitis (infectious meningitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about meningitis (infectious meningitis)?">
-<strong>meningitis (infectious meningitis)</strong> currently has <strong>30 news articles</strong> and 1 related drugs.
+<strong>meningitis (infectious meningitis)</strong> currently has <strong>31 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “meningitis” and list
 </ul>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [Parents of meningitis outbreak victim call on government to prevent more from dying from disease](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX3l0bW5faWxwX2h6SDI3QTI1TVdXZVY0RTFFQmx6Zlc1SmRTNDdjSnV5T2ROOThoM0MybjBWU1pENXZ1Ui1LMWlRNDM4Y0tWOFNyQVZud0J5bmFQX3plR3NobW81eVdkTFBTUGd3dnhPcXE5dm95MnR0VEJiR0NkS1VMRjZfOHpncGln?oc=5)
+
+2026-12-15
+
+Source: [LBC](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX3l0bW5faWxwX2h6SDI3QTI1TVdXZVY0RTFFQmx6Zlc1SmRTNDdjSnV5T2ROOThoM0MybjBWU1pENXZ1Ui1LMWlRNDM4Y0tWOFNyQVZud0J5bmFQX3plR3NobW81eVdkTFBTUGd3dnhPcXE5dm95MnR0VEJiR0NkS1VMRjZfOHpncGln?oc=5)
+
+---
 
 ### [Sanidad compra 42.000 dosis de la vacuna contra la meningitis para los adolescentes de 12 años](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdGxZdTI1UU1ILWFOc1FTYmdfd21zVVlYUVUxMEZDNFNnN3ltTlRRM1Zvb1p1MXVXWUk1dVZwY3J6aElpeFMyQndXRUtZNC1oeW1kZEQzVF9yUHFmLWR1cDZwaWFiUElrT1pkTjlDN2xDSVdnN3RFZXBEMTJER05UeS1FMEJHT0ZaOFNxYzRHQVI2TTV1djBsc0l4Y0F2UWpPcl80OC1rLVRJT0o1Q0xGWjNZUVVFU2NSMHlKWExtanBZQmJfUDgwU1pPZmt1MlF20gHWAUFVX3lxTE1kdWdsMzVTcE10QmpuaUJCSjJOOVRtaWx3Q0VUYmFvVFJialNSRkt5V1FwQlhwd1dHRkRRVmRtei1CcUVTOTRUSjRwTmNEclVxUHJzMVctS0VQakNUNzJWY2VGOUp0X2lYX216VllXT1huWUMxVGo1c01yTmhiWFR6aHFhNDFmUEZtcEw3ckVWb2FpaElHak44WThhNF9XODI0WXRobmE2N2Y2STlUSUMxOHNMMkZXN0l4UXNZS1R1cnRhS2VRZzdCdW1FRWo4b1g1MUZnRHc?oc=5)
 

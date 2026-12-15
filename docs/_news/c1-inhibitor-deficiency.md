@@ -3,9 +3,9 @@ layout: default
 title: "hereditary angioedema (c1 inhibitor deficiency) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about hereditary angioedema (c1 inhibitor deficiency). 3 articles, 2 related drugs."
+description: "Health news about hereditary angioedema (c1 inhibitor deficiency). 4 articles, 2 related drugs."
 permalink: /news/c1-inhibitor-deficiency/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # hereditary angioedema (c1 inhibitor deficiency) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about hereditary angioedema (c1 inhibitor deficiency)?">
-<strong>hereditary angioedema (c1 inhibitor deficiency)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>hereditary angioedema (c1 inhibitor deficiency)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “hereditary angioedema�
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Hereditary Angioedema Therapeutics Market Size to Reach USD](https://news.google.com/rss/articles/CBMimwFBVV95cUxNUnh0d1dXNF9fLXIwVXpEclJnNkNGQ3JWNVBwOXBnQTVqdVVvYlVDNkZOeTQ1MzlKMWdkZXNIVW5Ia1lmZU9FTHMxaWVJWDFqa2ZyXy1PbWR2Z203Q3U2a2xpR0NrY051MnFkZDJsc1k4Tktva2NBZmtTMHZvR012Zl9PTFJ1QWRPNmhxcmQ5d1pVdU80T1U0clR5dw?oc=5)
+
+2026-12-14
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNUnh0d1dXNF9fLXIwVXpEclJnNkNGQ3JWNVBwOXBnQTVqdVVvYlVDNkZOeTQ1MzlKMWdkZXNIVW5Ia1lmZU9FTHMxaWVJWDFqa2ZyXy1PbWR2Z203Q3U2a2xpR0NrY051MnFkZDJsc1k4Tktva2NBZmtTMHZvR012Zl9PTFJ1QWRPNmhxcmQ5d1pVdU80T1U0clR5dw?oc=5)
+
+---
 
 ### [Hereditary Angioedema Market Analysis Report Providing Insights on Growth, Segmentation, and Key Players - EIN Presswire](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVGVINUxzTDN6Z1V3UVdkX0RyYmhQbzRPTTlNMlRnVzN4VEVpM2tYUUxpRlhXR0lYVTd0VFBjY0ZQbkwwcDVEZVRLdWE3bE8xR2tKckNfU1ZvRy1FZzhfYjFNS1cyaXp0RDBjU1pQend0RTFhOTZIOGJBUkkydktaUUtkVkRGTC1uODFQYUxxWC10NWFMb1pVeHA4dmdlc1daekNCSm11SWhBMVkxZnlfYm9OYlpidzY1RGtQdnYwYURqeVlsVUVfS3VnOUJXWW5wSVk0RW9iMGNDZnlDZGd1ZHhHbw?oc=5)
 

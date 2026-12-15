@@ -1,0 +1,102 @@
+---
+layout: default
+title: "hemophilia News"
+parent: 📰 Health News
+nav_exclude: true
+description: "Health news about hemophilia. 8 articles, 3 related drugs."
+permalink: /news/hemophilia/
+last_modified_at: 2026-12-15
+---
+
+# hemophilia News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about hemophilia?">
+<strong>hemophilia</strong> currently has <strong>8 news articles</strong> and 3 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “hemophilia” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/caplacizumab/' | relative_url }}">Caplacizumab</a></li>
+</ul>
+</div>
+
+## Related News (8)
+
+### [Novo Nordisk's Hemophilia Drug Cuts Bleeds in Patients Switching From Roche's Hemlibra](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWkxQQUFyQjhWZlo0NzJKSTBtUUtNSzJfMUhKSUZENms3TTVjRXl5QXNUdzVabkNkTDZ3V0w4dE1fLWk0ek1UbURUOHdnbm1fTFJaNXFqZ2xiWklra0dTV2xmVTNvWng1MHVmQ0NUc1AxN3Rudk5Yd3BhSDRqemNEcDhtbjJjVFk5VjRDaVFBOU5tczBuYUdYdlNQdDFOUURvcnlGeFlPc2Y2Umt0NHEtRGdZY01HY2JzVzI5ZVJvQXlJUQ?oc=5)
+
+2026-12-15
+
+Source: [Benzinga](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWkxQQUFyQjhWZlo0NzJKSTBtUUtNSzJfMUhKSUZENms3TTVjRXl5QXNUdzVabkNkTDZ3V0w4dE1fLWk0ek1UbURUOHdnbm1fTFJaNXFqZ2xiWklra0dTV2xmVTNvWng1MHVmQ0NUc1AxN3Rudk5Yd3BhSDRqemNEcDhtbjJjVFk5VjRDaVFBOU5tczBuYUdYdlNQdDFOUURvcnlGeFlPc2Y2Umt0NHEtRGdZY01HY2JzVzI5ZVJvQXlJUQ?oc=5)
+
+---
+
+### [Novo’s hemophilia drug denecimig shows lasting bleed protection in new data](https://news.google.com/rss/articles/CBMib0FVX3lxTE9jR2tXelJjWk91UVh0bnM0T2FfQi1NVWw0em52T2IyQllzbnhLdnJBTERGN0ZSMlYtaWJneDdLUU9QQjNLbUhXTnJyaC0xRkFldE42WUhKRnlmTm1mWGd2SndIYTR5eE1nbGV4dDJLZw?oc=5)
+
+2026-12-15
+
+Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE9jR2tXelJjWk91UVh0bnM0T2FfQi1NVWw0em52T2IyQllzbnhLdnJBTERGN0ZSMlYtaWJneDdLUU9QQjNLbUhXTnJyaC0xRkFldE42WUhKRnlmTm1mWGd2SndIYTR5eE1nbGV4dDJLZw?oc=5)
+
+---
+
+### [Denecimig shows sustained bleeding control in hemophilia A switch study - The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMitgFBVV95cUxOaDA1aE0wMUtFM1ZzVlM1dzA5WVJiS3VSVnFLekhBVXVscVNEemI1T09LWnY5dmMzbHBCNkRZYUtBNXI2NUhsbE9kZTBEN3pqVGRhN1dSMDVldHhlanRad0c3QVIzZlJkcnViWEZTdDdlUWswT1VUV2JxUGlKb1FNX29aSk9tUmVacXhJa1FOaFF6RC1sd1VkVmhaYkFCRElWd0lsQnRFV1Q2UXhrUUszbmppd1ZKUQ?oc=5)
+
+2026-12-15
+
+Source: [The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMitgFBVV95cUxOaDA1aE0wMUtFM1ZzVlM1dzA5WVJiS3VSVnFLekhBVXVscVNEemI1T09LWnY5dmMzbHBCNkRZYUtBNXI2NUhsbE9kZTBEN3pqVGRhN1dSMDVldHhlanRad0c3QVIzZlJkcnViWEZTdDdlUWswT1VUV2JxUGlKb1FNX29aSk9tUmVacXhJa1FOaFF6RC1sd1VkVmhaYkFCRElWd0lsQnRFV1Q2UXhrUUszbmppd1ZKUQ?oc=5)
+
+---
+
+### [Concizumab Shows Promise in Pediatric Hemophilia A and B with Inhibitors](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQME8xaEpPSm1YVjRCS3hWb2pieExxd2w3SnZFRnNzWUhuUlpKUnBEaWFZVDlPa0F6OWNxaVFNZ3lTMTg1Q051VWFlSV9UM0dCNWFHNWpjeEo4T2JaMmNaNVdBelJSUUF0eE15bHdyQVRUSmF6VVZNN0tTVFR5LTRZbzY0ODUxcnFHcHlNYVEyQ055eEtjX1gtem8yTFpUTVdrZ0RIQk5sY2c?oc=5)
+
+2026-12-14
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQME8xaEpPSm1YVjRCS3hWb2pieExxd2w3SnZFRnNzWUhuUlpKUnBEaWFZVDlPa0F6OWNxaVFNZ3lTMTg1Q051VWFlSV9UM0dCNWFHNWpjeEo4T2JaMmNaNVdBelJSUUF0eE15bHdyQVRUSmF6VVZNN0tTVFR5LTRZbzY0ODUxcnFHcHlNYVEyQ055eEtjX1gtem8yTFpUTVdrZ0RIQk5sY2c?oc=5)
+
+---
+
+### [Metagenomi shares MGX-001 hemophilia A preclinical data at ASH](https://news.google.com/rss/articles/CBMiugFBVV95cUxNejNBNzJldk1hMHQ4YkFGVzhwcnltNmkxMUdZV1M4cXh0bE9sSURTN1dXZmZSRW1DbVRSOVJPS1BxalpqZFlDdVdpQ0c0SHBmRTBGX0UtTm0zMkhsdnFfM2xBWkwxVTgyM0F0YmZaS1BXMkhlWmJYdlQ4Yk0zaFlGTG5pT0w2N1lJa2NkOHVsbVNWTGEwdTVCYUQySDFrOTNIVTNpMUR5SHBDNm5YYldxRUF3clJKZ2RhMkE?oc=5)
+
+2026-12-14
+
+Source: [Investing.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxNejNBNzJldk1hMHQ4YkFGVzhwcnltNmkxMUdZV1M4cXh0bE9sSURTN1dXZmZSRW1DbVRSOVJPS1BxalpqZFlDdVdpQ0c0SHBmRTBGX0UtTm0zMkhsdnFfM2xBWkwxVTgyM0F0YmZaS1BXMkhlWmJYdlQ4Yk0zaFlGTG5pT0w2N1lJa2NkOHVsbVNWTGEwdTVCYUQySDFrOTNIVTNpMUR5SHBDNm5YYldxRUF3clJKZ2RhMkE?oc=5)
+
+---
+
+### [Novo Nordisk (NVO) Hemophilia Data: Is the 4.39% Dividend Safe as Gurus Build Positions?](https://news.google.com/rss/articles/CBMivgFBVV95cUxOYjlRbXVIVmVmVmVXOGVJNG9iNGxMLXQ0UVdkTXVMOHJHZnF0Z1dVbTlMMWFEWFRNaGZyVVZDWUNKY3A2RmNleGFLTXZadjdwRnlDSHhFM0o2aXUzWmtBUEszbUxneV9ScE5uV2Frbl82SmYxZm16UXRvX3BsMHZKRUs0UkNVVW5ocXNYVktoaFVmQVpMZHgtS0xDRjJtWV9xRktWTnNVYnpGd28xd3pGWFJmRDROdmlTa0t6RE5R?oc=5)
+
+2026-12-14
+
+Source: [GuruFocus](https://news.google.com/rss/articles/CBMivgFBVV95cUxOYjlRbXVIVmVmVmVXOGVJNG9iNGxMLXQ0UVdkTXVMOHJHZnF0Z1dVbTlMMWFEWFRNaGZyVVZDWUNKY3A2RmNleGFLTXZadjdwRnlDSHhFM0o2aXUzWmtBUEszbUxneV9ScE5uV2Frbl82SmYxZm16UXRvX3BsMHZKRUs0UkNVVW5ocXNYVktoaFVmQVpMZHgtS0xDRjJtWV9xRktWTnNVYnpGd28xd3pGWFJmRDROdmlTa0t6RE5R?oc=5)
+
+---
+
+### [Preclinical tests of Metagenomi’s hemophilia A ...](https://news.google.com/rss/articles/CBMijAFBVV95cUxNeHdUOUNHZ05iTzFXbHhnTE9jUnNSMFFoSTR6TzJyQmFNQ3hJczNIWHdmNkhDSzd6TXBoVkZMbXQzZjVxeE1malZIbTQ2NFdIVTBBX0ZSYVY3a1pIeExzWG9MeXQyX0hjbm10MEZXc2hXU0ZBeGh1VEJHZWt0NU5oNDdlTkVLZVh5dTVvQg?oc=5)
+
+2026-12-14
+
+Source: [Pluang](https://news.google.com/rss/articles/CBMijAFBVV95cUxNeHdUOUNHZ05iTzFXbHhnTE9jUnNSMFFoSTR6TzJyQmFNQ3hJczNIWHdmNkhDSzd6TXBoVkZMbXQzZjVxeE1malZIbTQ2NFdIVTBBX0ZSYVY3a1pIeExzWG9MeXQyX0hjbm10MEZXc2hXU0ZBeGh1VEJHZWt0NU5oNDdlTkVLZVh5dTVvQg?oc=5)
+
+---
+
+### [Why women with hemophilia and hypermobility fall through the cracks - Hemophilia News Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTlMxZTZRR3hGbHd0ZE93NlNySkp3cmJKemotbUJYTmkxN096VHNlYlAtZEROOUR2NlN2V1JDSVFNTlUzeUNHcGRWLW9yZDZ3eFd5dTd4Q1prN2lPR3Z2T3RDTGpSRkJQN09yOFdGZWlXQTVtWGZma2YzcTFXQl94cjh4MXNYVVZiVWNMdWNUTS1Gc0RmVVc3UjQ4NA?oc=5)
+
+2026-12-11
+
+Source: [Hemophilia News Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTlMxZTZRR3hGbHd0ZE93NlNySkp3cmJKemotbUJYTmkxN096VHNlYlAtZEROOUR2NlN2V1JDSVFNTlUzeUNHcGRWLW9yZDZ3eFd5dTd4Q1prN2lPR3Z2T3RDTGpSRkJQN09yOFdGZWlXQTVtWGZma2YzcTFXQl94cjh4MXNYVVZiVWNMdWNUTS1Gc0RmVVc3UjQ4NA?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

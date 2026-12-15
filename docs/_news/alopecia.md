@@ -3,9 +3,9 @@ layout: default
 title: "hair loss (alopecia) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about hair loss (alopecia). 27 articles, 3 related drugs."
+description: "Health news about hair loss (alopecia). 32 articles, 3 related drugs."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # hair loss (alopecia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about hair loss (alopecia)?">
-<strong>hair loss (alopecia)</strong> currently has <strong>27 news articles</strong> and 3 related drugs.
+<strong>hair loss (alopecia)</strong> currently has <strong>32 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,47 @@ This page brings together the latest health news about “hair loss” and lists
 </ul>
 </div>
 
-## Related News (27)
+## Related News (32)
+
+### [Hims Headstart: A Low-Dose Chew to Prevent Hair Loss - Men's Journal](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSGVRaHJLQ29EOU11cENWWFRzMFBBd1cyckpfWTBmZl9tUWd0d3NqNjJDX05KanRKQ1JpckpjNEVuMzNlb0RkdlE1TjFJNk96NVYwc1NiNjNhV2k0LWt4VWthM21ZZVlRZDhRdFBXOFQxb1BLWEpzcjhXQWpfSUxtRS0xYnFuSmdEZWtv?oc=5)
+
+2026-12-15
+
+Source: [Men's Journal](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSGVRaHJLQ29EOU11cENWWFRzMFBBd1cyckpfWTBmZl9tUWd0d3NqNjJDX05KanRKQ1JpckpjNEVuMzNlb0RkdlE1TjFJNk96NVYwc1NiNjNhV2k0LWt4VWthM21ZZVlRZDhRdFBXOFQxb1BLWEpzcjhXQWpfSUxtRS0xYnFuSmdEZWtv?oc=5)
+
+---
+
+### [Absci Reports Positive Interim Phase 1/2a Data For ABS-201 In Pattern Hair Loss; Stock Plunges](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZVRYVXBkUlFpVkdEOHgzaS1kNUhCdE5SQUZwRHlTeU5QWU94YVlMT2ZNVnhRVHotcGtiVGZBQjh6MUNDUGFOYzNlWG13c3Nsd2U2eF9VMXdwNTd4R3c1NE9zWFg2QWpIUmhpRFlaM1BHMngtQ2JzRVBOeG1YbXVYOW9rczZGQ2F4cVI0ell3VlczamcwTkpZU1BWUHBBMGJJTEcwblRzbTg5MGVxYllsUlU0TWR3Q2VKbmc?oc=5)
+
+2026-12-15
+
+Source: [Nasdaq](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZVRYVXBkUlFpVkdEOHgzaS1kNUhCdE5SQUZwRHlTeU5QWU94YVlMT2ZNVnhRVHotcGtiVGZBQjh6MUNDUGFOYzNlWG13c3Nsd2U2eF9VMXdwNTd4R3c1NE9zWFg2QWpIUmhpRFlaM1BHMngtQ2JzRVBOeG1YbXVYOW9rczZGQ2F4cVI0ell3VlczamcwTkpZU1BWUHBBMGJJTEcwblRzbTg5MGVxYllsUlU0TWR3Q2VKbmc?oc=5)
+
+---
+
+### [Absci tumbles despite positive mid-stage trial data for hair loss therapy](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNejdZYnZxNnpWVGJyMTh5UGJ5bC1PVy1FeU5nYWhqSWkwOS0yc0pSTW5iT0hDUDIwb1hnejZPTW5JOVA0a19xSkFKTUdWM2x1NFhzVWNnRXg2WWtkYVl4VDZYMkNLZ3Q4emxCa0JHY0NRTFV6OVFsZ3FFRlhOVVhoZWpPN2NXdW5tdXFxbmRZT0NUaVhMQWtvWDhEbFM1a1puNGMzdUhBUnB6ek1XSm5hX1BtTHZfaERXaVZHVFpKcVA0MTVwanNDdHdSUVVyVnZLQjVYR1JVeUhoMzVjbi1sOWtNSGpxb2FtbHlz?oc=5)
+
+2026-12-15
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNejdZYnZxNnpWVGJyMTh5UGJ5bC1PVy1FeU5nYWhqSWkwOS0yc0pSTW5iT0hDUDIwb1hnejZPTW5JOVA0a19xSkFKTUdWM2x1NFhzVWNnRXg2WWtkYVl4VDZYMkNLZ3Q4emxCa0JHY0NRTFV6OVFsZ3FFRlhOVVhoZWpPN2NXdW5tdXFxbmRZT0NUaVhMQWtvWDhEbFM1a1puNGMzdUhBUnB6ek1XSm5hX1BtTHZfaERXaVZHVFpKcVA0MTVwanNDdHdSUVVyVnZLQjVYR1JVeUhoMzVjbi1sOWtNSGpxb2FtbHlz?oc=5) · [Seeking Alpha](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTlB4Ym4wbEJqVmJHWk4xcmRYWVFNUTFqeGRkUEVuSGdpeDljbjl0Szc0NldJTFQ4RWxfNnlta0RpWlZESXFaMFV5bDRJMUdKSk04a1B0dFRkZlVGa0NQc0VkSEZ3ZEJxNk5RTHI5My1heFFjclhXYWxiaWhvbGtVdEtGLWlaZF92UUZV?oc=5)
+
+---
+
+### [Absci's AI-designed hair loss antibody shows early gains in small trial](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGk0dDhENGFqSDMza3BKRGVjMWJxTWRodC0wUWZJUGlyYXhFR0xETkJJaGJhVUYzcXhZV1Z6NEtCMlp6cnZCTUNQMUtvTVdLQ1pnTTctNU5hX0dja3RvLUJzSF9nX1RWR3ZleHJBVlJFa2JjSUttZHR3Yy1lc3BDcnVLQTN4LW5EZEp1MTRKclJILUtPcVE?oc=5)
+
+2026-12-15
+
+Source: [MLQ.ai](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGk0dDhENGFqSDMza3BKRGVjMWJxTWRodC0wUWZJUGlyYXhFR0xETkJJaGJhVUYzcXhZV1Z6NEtCMlp6cnZCTUNQMUtvTVdLQ1pnTTctNU5hX0dja3RvLUJzSF9nX1RWR3ZleHJBVlJFa2JjSUttZHR3Yy1lc3BDcnVLQTN4LW5EZEp1MTRKclJILUtPcVE?oc=5)
+
+---
+
+### [Absci reports positive interim Phase 2a hair loss trial data](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN3U3NmRNakpsNTE3aW5yOG8tUVMyNFhRRzhURnU1Mk94cFUxVURxNHprWWYzQTBaTVVMTXpTMjFKTm5nV01ONGlDZFp0UEdtaHUyZ0FfcXNmTEREZGwxa2FjLTZTUC14ZUItN0ZZbnJjOVF2LVhtbkplYWR2NWZubG1HNUxEMHRCSUgxYmhxMGdkVEJwcDVDVDB2dkhrazhYWUJZUUp4NUcwRE90d2o2cmlqRHZZWjVZ?oc=5)
+
+2026-12-15
+
+Source: [Investing.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN3U3NmRNakpsNTE3aW5yOG8tUVMyNFhRRzhURnU1Mk94cFUxVURxNHprWWYzQTBaTVVMTXpTMjFKTm5nV01ONGlDZFp0UEdtaHUyZ0FfcXNmTEREZGwxa2FjLTZTUC14ZUItN0ZZbnJjOVF2LVhtbkplYWR2NWZubG1HNUxEMHRCSUgxYmhxMGdkVEJwcDVDVDB2dkhrazhYWUJZUUp4NUcwRE90d2o2cmlqRHZZWjVZ?oc=5)
+
+---
 
 ### [Handok launches roll-on minoxidil treatment for male pattern hair loss - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE10WU8tOTVRaVdMN3BXd2lIR1k0Ylh1cXhvYkxGUEdYVVZ3eGJvdmRMM0s0Vk5DRFlILWY4Z3g0OEpYbFYxSkY0U2FVZkh1QU8yVERXTERzbjRqVVJ5NzFjTEhRWFI5dGRKNHhlbl9B0gFyQVVfeXFMTUY4MXFpa0NVSGxYX0RrdkRzS0ZuUmRjbnI0eWFmd3B6NXFCNjZCWWxSTjVvYzc2N3ExNjVpdUV6d3VIeTllWFBnc2tyS0xYa3cxOVcxdjZEQk1oNWdEcG1sQkx0bnBBSFB5Y05TUTVienVB?oc=5)
 
