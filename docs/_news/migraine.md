@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "migraña (migraine) News"
+title: "Migräne (migraine) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about migraña (migraine). 14 articles, 1 related drugs."
+description: "Health news about Migräne (migraine). 15 articles, 1 related drugs."
 permalink: /news/migraine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
-# migraña (migraine) News
+# Migräne (migraine) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about migraña (migraine)?">
-<strong>migraña (migraine)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about Migräne (migraine)?">
+<strong>Migräne (migraine)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “migraña” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Migräne” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “migraña” and lists 
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Neue Therapien bei Migräne](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZemtGLTlGVnZPcnF1bTlodnpwdGM5RUlzaWo3QjZXdmtLMkE3S1liajNnc3U1Ry1IVWtNbGxBNmhVTEZHV09sTkI1N1d3OUZrYXV4eExR?oc=5)
+
+2026-12-16
+
+Source: [noe.ORF.at](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZemtGLTlGVnZPcnF1bTlodnpwdGM5RUlzaWo3QjZXdmtLMkE3S1liajNnc3U1Ry1IVWtNbGxBNmhVTEZHV09sTkI1N1d3OUZrYXV4eExR?oc=5)
+
+---
 
 ### [Migraine and Smoking Each Raise Premature Stroke Risk, Danish Study Finds, With Highest Risk in Women With Both](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmNfWVd3bE01VE81eXM1WmR0YVU2bl9qT3BaQ2taZjlaNW1jbTlNYk52eU5PWENMX3JnaUZ1OWNVVFg2OUZCVDZRZ2E4WmhWSHotVHFDN2RZaDVFWC1PcnVPT1AxajVFQzAzUjBfZ1VsX3Bkcm1zYUdwRjRKZ3lCS3FHRm9pOGxQdXJn?oc=5)
 

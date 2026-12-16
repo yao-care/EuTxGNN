@@ -49,6 +49,16 @@ Source: [Redacción Médica](https://news.google.com/rss/articles/CBMingJBVV95cU
 
 ---
 
+### [Reclaman más atención al impacto de la menopausia en la esclerosis múltiple, enfermedad que afecta sobre todo a mujeres - 20 Minutos](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTjdoWjVCMmNINm1oMENZb2RIWGNvUGFwUG5GSWk4bDdQbVBOd3dsbmR6bHB2Vk1xMmVJOUwyLXg0c2hVTFFKVjMxQjlJcEJXcjhCZUVoNTdWeUJickk5Tll2RV9SX2RzN201a2h1ckx3cjVodWpsWDM4SS1UVmt4LVBnNm1kcmgxOVJKZWdHRkJTOU42UnJkbUNPdG5NYU1BVzZQMF8temkyNFduOU9hSWJkbDh0RE5HQXJhb21zdzNqQ094dEt6Y2FucEhoQmszcVlaRzNqS1R5Y21zV2tjdm5XRQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">esclerosis múltiple</span>
+
+<span class="news-basis">Link: “esclerosis múltiple” → original (approved) indication</span>
+
+Source: [20 Minutos](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTjdoWjVCMmNINm1oMENZb2RIWGNvUGFwUG5GSWk4bDdQbVBOd3dsbmR6bHB2Vk1xMmVJOUwyLXg0c2hVTFFKVjMxQjlJcEJXcjhCZUVoNTdWeUJickk5Tll2RV9SX2RzN201a2h1ckx3cjVodWpsWDM4SS1UVmt4LVBnNm1kcmgxOVJKZWdHRkJTOU42UnJkbUNPdG5NYU1BVzZQMF8temkyNFduOU9hSWJkbDh0RE5HQXJhb21zdzNqQ094dEt6Y2FucEhoQmszcVlaRzNqS1R5Y21zV2tjdm5XRQ?oc=5)
+
+---
+
 ### [Células reversibles podrían ser clave para desarrollar nuevos tratamientos contra la esclerosis múltiple](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMzFkb19uSFB3a1NKbnNlbzQ3eUl2Ykc1czlRZkRrbXhCTzUzWGp6RVhHeUxDRjd0NUh6MjBsbFdRckdZN2cwek11Y1pKcno2Z2VodG9pZVQ0RXYtSXF2OHFHTXQyd0lnemRmR3hmVHNrcDQ1QlJSSmVkR2FvRnZ2RmR3TWZXNUdrMmloVmg1Vmt0VlFIQUc3bnpzTFZQZFhmcjdIbjB2VHh1ZkJ6andSYnpFRE1kN1JXdmxvY0stQXpDZm1mQkFzbzN2eXVOYTdqMG9HOGtYS0R4NFBEREhhMQ?oc=5)
 
 2026-12-15 <span class="news-indication-tag">esclerosis múltiple</span>
@@ -446,16 +456,6 @@ Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMitgFBVV95cUxQa1pBZzBPTVB6cDE2TXlxOEZvNUM3UUY0d3pVeVZPUE1UNEZiYW1EcUp3VUFLeHpscURmSjloZHRLa2pVaEkwdzlnZF9sZGdnWmd1WjZjLTlXaExob3RPR1NyV29LNDA3bTZ5TDVzS2lpWDlhZHNyNjhjT0FQVkNwMWQ1U0ptWUppYlQ5ZTd5VFd5Z3Y3eGh5WjBFRkR3TmFEc0tPT2pUNE9yQmpPUV9nclNjeFgyZw?oc=5)
-
----
-
-### [Cholesterol, inflammation shifts tied to disability in progressive MS - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVzRfNS12eTdUYnRTd3JrS0R4V1RtWUpGQ0t5ZERSeWotN3ZNU0FMS0FnUDJVd2JtVVMxSS1OeUpmSFFEb3c5ZjVjNkFYNlZtd0QtSFNWMGp4UUJuc0pyd3VCOC1KXzFiX3ZCMmFneWlxS3pwYThkZmJ6VDlmWGNiSWJxemhqWXlXNGUtU3pobmxuSzF0UzRaTjFPOEZGSUhRSzBBVGxzbllEdUZSU2F0eV9jdmFDZFdOVjhDbG41aUJWQQ?oc=5)
-
-2026-11-16 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVzRfNS12eTdUYnRTd3JrS0R4V1RtWUpGQ0t5ZERSeWotN3ZNU0FMS0FnUDJVd2JtVVMxSS1OeUpmSFFEb3c5ZjVjNkFYNlZtd0QtSFNWMGp4UUJuc0pyd3VCOC1KXzFiX3ZCMmFneWlxS3pwYThkZmJ6VDlmWGNiSWJxemhqWXlXNGUtU3pobmxuSzF0UzRaTjFPOEZGSUhRSzBBVGxzbllEdUZSU2F0eV9jdmFDZFdOVjhDbG41aUJWQQ?oc=5)
 
 ---
 

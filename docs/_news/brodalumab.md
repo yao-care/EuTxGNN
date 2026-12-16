@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Brodalumab?">
-<strong>Brodalumab</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
+<strong>Brodalumab</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (25)
 
 ### [US Records Show Distinct Seasonal Patterns Across Seven Eye Conditions](https://news.google.com/rss/articles/CBMimwFBVV95cUxOS2JaWUc1TndpU3hZT2lNRGQ4ZG0wWTFJblctQTRTNzNaN2VBM25oR2g2SG9BWS02MEd5bTVBczhCWmFsU3lid1oxRUlaVzBncDUyZUdqUlliOW9VSGl0WmgyNU9yUXFWSHRPWEMwU0pQV1ZWSUhGWnE3cVJJLVVqRGtxZERwd2I0UU91VnlweGhQc0hRWnZESG5ITQ?oc=5)
 
@@ -291,26 +291,6 @@ Source: [EFE Salud](https://news.google.com/rss/articles/CBMickFVX3lxTE1MVWxTVDI
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
 Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMilgJBVV95cUxQMTU5ajJSVm1nVERlTTNhbWJId1FIT0NjM0pSNlFhZDVjNTVFSDM4Z3pfUmwxQ1VLZTdNNUJoQU1tZFY0LXhOZFJpVmo2ak4yRTJsZ0dxQzZId2w3Sm5JQW1Oc0gyV0Ffb3o0U3NibWppajd6bEd5T2tLNG5PNzZrUjcxMTMySlhPT2p3ZHphbXp2SlloV1ZOOUZBVHlGX1dJMHc2UVRGcTlxY3JNN1NHSWZTZ2ZQb3Z3QnFiVW1xYWZPb0xDVm1icG5ZdEM3N19NdGpCUE5tclZ5alBxS3JMck5hQTY0aUdVRkMzVHI0OXIwa3dpSFBES0RzQjZnWG92Si1WcGZaWnA4dk11SHE1Tm5BX21lZw?oc=5)
-
----
-
-### [Psoriasis: Vitamin B5 derivative may help calm overactive immune cells - Medical News Today](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjFhWlk4UjRFMzhPQ0tCbVh3Y2xJRjlfRDVtTDZiUS0xMUx1SWFteHR5VHJGRzZoa3NxaTBZTXNWWjNYVXFQZWNQZnducnA4UktyU2JxMzFMR0thNU9JbjJFWlo4ZjlGWnZTWFN0cURrR0lRMXFCdEY0Z0JjZld0RTFscDNhdjlVUmxvNnRjeDlJTHJqbE8taWhVNG5jR3hwcTgxbW51YmNqUWpQRTBET20waEh4SHRy?oc=5)
-
-2026-11-16 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [Medical News Today](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjFhWlk4UjRFMzhPQ0tCbVh3Y2xJRjlfRDVtTDZiUS0xMUx1SWFteHR5VHJGRzZoa3NxaTBZTXNWWjNYVXFQZWNQZnducnA4UktyU2JxMzFMR0thNU9JbjJFWlo4ZjlGWnZTWFN0cURrR0lRMXFCdEY0Z0JjZld0RTFscDNhdjlVUmxvNnRjeDlJTHJqbE8taWhVNG5jR3hwcTgxbW51YmNqUWpQRTBET20waEh4SHRy?oc=5)
-
----
-
-### [Neue Studie zu B 5 / Panthetine](https://news.google.com/rss/articles/CBMihgFBVV95cUxPQk10RlIteHlYR3gwSmcycGdaQkx5T0JQMHQwVzN3ZU9GLUhFMkc2VjFkUmxsUVVfQjlzdkxzWmIzV0NWYkVwbXl0dzhVYkVpbXZNSjhSaGZtTVE0cWJibXN6Y25LRzV6QnBDRExVZG0yWWJVOUhDaGx0NEQxdVl6UkgwLWE2QQ?oc=5)
-
-2026-11-16 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [Psoriasis-Netz](https://news.google.com/rss/articles/CBMihgFBVV95cUxPQk10RlIteHlYR3gwSmcycGdaQkx5T0JQMHQwVzN3ZU9GLUhFMkc2VjFkUmxsUVVfQjlzdkxzWmIzV0NWYkVwbXl0dzhVYkVpbXZNSjhSaGZtTVE0cWJibXN6Y25LRzV6QnBDRExVZG0yWWJVOUhDaGx0NEQxdVl6UkgwLWE2QQ?oc=5)
 
 ---
 

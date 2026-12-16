@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Pitolisant with the latest h
 
 ### [ADHD traits associated with persistent depressive symptoms around childbirth](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVkJBOFFJQzZ0dzJGZm5hdTFvdDlIM2Qyc1RselVzY2ktdUw2TFNpRU9mRV82YUI3Q1Q3MjdMRHMxN1B2SUZRdEhDMm9lVTBpaDdQZ295anFacTNzS3NXMkE4VDJ0NVZ2ZXY1d3pCZmlPd09DeWlhMlNpOW51RGtPRlBrUk1hNk5ZVnNobUFkQy1EMU02UmY2dUZuSFIwcmIwa0pHX3ZMRkd1T091LXlKSy0wN25KeGNsWDQ0dGdTT0V1UQ?oc=5)
 
-2026-12-15 <span class="news-indication-tag">ADHD</span>
+2026-12-15 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">ADHD</span>
 
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 

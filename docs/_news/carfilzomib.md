@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Carfilzomib. 5 predicted indications."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-16
 ---
 
 # Carfilzomib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>17 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>18 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [Tumori, migliora la sopravvivenza. Aumentano melanomi e cancro pancreas](https://news.google.com/rss/articles/CBMinAJBVV95cUxPVVVtcjBHWUJUdXQ1dlNNdTBGZm4tUi03NVJsbmlpbXcwLTlyYXZKal95U01IRnFHUjAyZmhrQi1YTnZNRXlaM3Y5NGZXYjNGdTExQkJSUW1JSjFZRVh5TlNTTS14Q0MyeDR1N1VoLVByYnIxbzgxczdQblRVbk9HblE1SFhsMFdlSlNXNmotbWJnaXFEaVRWRWI0Q2lGTXVtLWdQSHpWQ3dPbDFrd3BFZ3pCMzlnNGRhTi02WDZ3b3BBQ0d5Q0N1Q1BIUC1LeVJYSGI5d1RZdWRiWGFUQmJPVXFlUkROOW9acW02WnNHeUVTVGU4UldFQzZDc3Z1MWgxWTRUa0M5alZhQ1hWaFVDSFVSbnVCdnlUSUIyUdIBogJBVV95cUxOYkpyVlNpMTNzRHJ2REJHQVhxQnVzYnVCTWg4amxmUllIZEdiM3dyYnVGZ2dwU0dlc0pkS0UxQjE3czZYQnZiNVRHbVQ2ajgzWGNTRkVDSFZLWllaUTRRUXRhc1ppd2RPbFYwS2RxM3hzQ0prQUk0dWNiTmloZl9xYzNtLXg5WDl0RERYNnZxSmE1YVBUNDZKRV9OYVpZNUNGX3hmTURqM09UTElWWHQwZC16R2ZaYVJPR2dkM1F6UW9NLVU3bW8yRTNuZkp0bmJtWDNCUVJham12dTZVb01MM2tMVVRpOHhlNTd0OFpsM2ItZFBSYmZoa3NxMDZJeDRGYU9odjdLLXFRM3JNYlhzTUprUTZId25oQzV6c1AzQm82Zw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancro</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [ANSA](https://news.google.com/rss/articles/CBMinAJBVV95cUxPVVVtcjBHWUJUdXQ1dlNNdTBGZm4tUi03NVJsbmlpbXcwLTlyYXZKal95U01IRnFHUjAyZmhrQi1YTnZNRXlaM3Y5NGZXYjNGdTExQkJSUW1JSjFZRVh5TlNTTS14Q0MyeDR1N1VoLVByYnIxbzgxczdQblRVbk9HblE1SFhsMFdlSlNXNmotbWJnaXFEaVRWRWI0Q2lGTXVtLWdQSHpWQ3dPbDFrd3BFZ3pCMzlnNGRhTi02WDZ3b3BBQ0d5Q0N1Q1BIUC1LeVJYSGI5d1RZdWRiWGFUQmJPVXFlUkROOW9acW02WnNHeUVTVGU4UldFQzZDc3Z1MWgxWTRUa0M5alZhQ1hWaFVDSFVSbnVCdnlUSUIyUdIBogJBVV95cUxOYkpyVlNpMTNzRHJ2REJHQVhxQnVzYnVCTWg4amxmUllIZEdiM3dyYnVGZ2dwU0dlc0pkS0UxQjE3czZYQnZiNVRHbVQ2ajgzWGNTRkVDSFZLWllaUTRRUXRhc1ppd2RPbFYwS2RxM3hzQ0prQUk0dWNiTmloZl9xYzNtLXg5WDl0RERYNnZxSmE1YVBUNDZKRV9OYVpZNUNGX3hmTURqM09UTElWWHQwZC16R2ZaYVJPR2dkM1F6UW9NLVU3bW8yRTNuZkp0bmJtWDNCUVJham12dTZVb01MM2tMVVRpOHhlNTd0OFpsM2ItZFBSYmZoa3NxMDZJeDRGYU9odjdLLXFRM3JNYlhzTUprUTZId25oQzV6c1AzQm82Zw?oc=5)
+
+---
 
 ### [Melanoma: regressione del tumore grazie ad una nuova combinazione di farmaci, nel 70% dei pazienti - Corriere della Sera](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOS3dwQUdjZkJfeTJ6SzMxX3BrNEhLRWlTRFVvbWtYaV8zUHUzaXoxMXNEajZjVXNWSnAxeWJZMXIwQUN4QVRvbTI4c0R4YlktUGljMmJLYXg3SjkyaHBuYlZkRTNKeUxCNmxJb3B3QUFsY2N5emQ2eFZ3YzdGTDJSdmh1dWxCZFBFcTU1cXFpZ0VLeFZLQmZCaEJJTUgzTWhtaHFuMllFUHYxMzE5amNIeHpKa1FXZENRNjY2NjB6YVVRbWNqSXpyNjRjTEc1NlJHV2Q0SjNYeE1rd2NPdGhrMU45Si1jd0hZakpEckpBcEZpQ2FjQTNDVnlBa0F0MXBKRzJIQU4zaWstVkw3LXo4NW9MMGI0S3poWlY0cWNwY0c3OXN4YlEzb9IBrgJBVV95cUxOUTc5TVVYUzZWdHpZWXFXQUFVRnVEZUo3d2NoOXZHSjFWU3BCNGlTeWFuTGhrd3dmYUZVb3lJeVhWdzJ4S0RTUFJGd1c0R2VQbjB2Q0hHd2FEMVBOYUJlRDJkYnVvN2N1OXJMV2FMSmNSWVk2Vk45WjhSVXRzYlBlVkpGUVlxN3MybElfNF9nVm1saDR3cDJXeDllcVIyeEs2SVR6c2FabE5kLXJwVF9PN0lKOV84WFc0UE1sc2d5eGpqRDJrcHRhVTh0bzEzeTdVVFprdjlZellOcFBEY1I2OFVNc0ptUWtVQUE2OC1QdDFjU2llbFhTTl9EYnZUcWhSelBMb19YbWREZHJOaUZQckw4ZE94WThzeHN3NFdwTGxoMWU3VmhTVUFNMzU5QQ?oc=5)
 

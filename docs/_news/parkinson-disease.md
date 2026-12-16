@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Parkinson-Krankheit (parkinson disease) News"
+title: "enfermedad de Parkinson (parkinson disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Parkinson-Krankheit (parkinson disease). 12 articles, 1 related drugs."
+description: "Health news about enfermedad de Parkinson (parkinson disease). 12 articles, 1 related drugs."
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
-# Parkinson-Krankheit (parkinson disease) News
+# enfermedad de Parkinson (parkinson disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Parkinson-Krankheit (parkinson disease)?">
-<strong>Parkinson-Krankheit (parkinson disease)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about enfermedad de Parkinson (parkinson disease)?">
+<strong>enfermedad de Parkinson (parkinson disease)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Parkinson-Krankheit” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “enfermedad de Parkinson” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ This page brings together the latest health news about “Parkinson-Krankheit”
 </div>
 
 ## Related News (12)
+
+### [José A. Obeso, neurólogo: “Un signo muy frecuente de la enfermedad de Parkinson, y en el que nadie se fija, es que un brazo deja de balancearse al caminar” - La Vanguardia](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUjVIODNudkllbEMyMDJ5Z3F6LUxRb2R0cFdPX0xXVzY0SGVtQlJCejNIT2tCQ0Y0Tjl0NXZod3NpRk1EUkhxVnRLQTBIZmw3VG9HS25yUEMybllCRS1xNFpsbmRqdGtaTkVYbG16dTMycmlvYXoyLU5oRmZ1UVpzZGlaSU5HWTZBQWhwbzdwTkw5LWc4dDN6RVVMbGFoRGl6RHE1bm5uMlN6dXd0RC12X2pzbVFKYThPN2tZdEZnRkZ5eUR1TFMzUEF2OW9nN3ZrX1BxbG5yVjgwZ1ZYcFdFX2VxSV9FeGF5VWYyNmZ4OE4xZ29QXzRTZVZR0gH_AUFVX3lxTFBuOXBSRzlNSTZTclhIemRvQ3FIbFU4SFNpWE5uRjlqS052YzlRbE9WVUtXdHkzRWhGc21BM2Q3bTBieEh0RGtKYzZBZ3c3anBzOVdRWHNnRUNhOTB3YkZ3OFB1ZFBrc0FIdU56aWpyZ2tBRThuZklBa0pDWTZrTjFWVFk4aTVxTkFRX1dvUHBpS0Z3SmhoRVNpcFMxNEZJM2ZIYzhaZGs4TENsT1dxQldBbzRkVG52WGp1MEhfNmZBazZ4NmlTVExqeG9KZ3JiVU5fdkJpbFAxTVlGU2pZU2RKTDhOSXFVUUZRTHZOZ1dnTVdQc3NCWWc2SXVjSUtBMA?oc=5)
+
+2026-12-16
+
+Source: [La Vanguardia](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUjVIODNudkllbEMyMDJ5Z3F6LUxRb2R0cFdPX0xXVzY0SGVtQlJCejNIT2tCQ0Y0Tjl0NXZod3NpRk1EUkhxVnRLQTBIZmw3VG9HS25yUEMybllCRS1xNFpsbmRqdGtaTkVYbG16dTMycmlvYXoyLU5oRmZ1UVpzZGlaSU5HWTZBQWhwbzdwTkw5LWc4dDN6RVVMbGFoRGl6RHE1bm5uMlN6dXd0RC12X2pzbVFKYThPN2tZdEZnRkZ5eUR1TFMzUEF2OW9nN3ZrX1BxbG5yVjgwZ1ZYcFdFX2VxSV9FeGF5VWYyNmZ4OE4xZ29QXzRTZVZR0gH_AUFVX3lxTFBuOXBSRzlNSTZTclhIemRvQ3FIbFU4SFNpWE5uRjlqS052YzlRbE9WVUtXdHkzRWhGc21BM2Q3bTBieEh0RGtKYzZBZ3c3anBzOVdRWHNnRUNhOTB3YkZ3OFB1ZFBrc0FIdU56aWpyZ2tBRThuZklBa0pDWTZrTjFWVFk4aTVxTkFRX1dvUHBpS0Z3SmhoRVNpcFMxNEZJM2ZIYzhaZGs4TENsT1dxQldBbzRkVG52WGp1MEhfNmZBazZ4NmlTVExqeG9KZ3JiVU5fdkJpbFAxTVlGU2pZU2RKTDhOSXFVUUZRTHZOZ1dnTVdQc3NCWWc2SXVjSUtBMA?oc=5)
+
+---
 
 ### [Die Entdeckung eines toxischen Proteins in Hirnmembranen eröffnet neue Wege für die Behandlung der Parkinson-Krankheit.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUnVuc1FTQ0Q5LXBJbGY0YWptZS1EVUFrZXZGVmtPa3hGQlhmNDdGZDE3emZrTEhzdjlLV2lKUWhFTXNqMmt5OGhFcTc2THpKTmt2dTA1ajNIaUJsVm5uaWV3cWFzZEUwWFBWUHFoSjR6QnVhLXFiT3F5QzI4aEJGblRTMFlma0llWjlDUFVTMTdKTmt6bGFsaEJR?oc=5)
 
@@ -117,14 +125,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxOY
 2026-11-28
 
 Source: [Rediff.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxNQlE2UkhVRmFJSTVYRmp3MVBBZHFSUmI5cm5XdmVwd1hXN2E0TzRWNWJCRWJSVGRQWkxsNXg3N3JjV3J0YS1HeG92ektOWXA4X2djR3Y0S0M1aEtCenJocUE4ZUN0WFdmY3RHM1VINjFadTNQY2h4R1RJcnVDM2V0ZkljMVotdnBnVEY1TG1iR0lCQzU3RHR0SnkxUkkzQXZHNXJBOVU1ZnBIYURC0gGvAUFVX3lxTFBidXRTWGN5bGtlSFVBWEx0ejhEMklQX3VGeFlrVF93emYzTkprc2FtVWFfUWdXdVRKSlh3cDVMQnE2aHhPR2Z3S29MZFZQMHRtdDB1RE9oZ2ZhRS1teXNpT2R2UGRQQTVsaHduNzQ2ZE5sbi01WU43MlFDdTk4OE5qNnZSYmNBTzFoU1lEbHRMODY2UEVjN0d3TkJqdnFoQ1cwZ2lUOEhnQXptTHd1N1E?oc=5)
-
----
-
-### [Pourquoi La maladie de Parkinson touche plus certains départements](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOV21DYkR3Z01CN1FPQVRQRHpMODc3M25iRFFBRFE2YkxkMWxkV0FFbGV1Q2hjeWhGblBlYUVZQ3FGTFVsVzV5aDAzNEtJWmNDTmgwY3NESGlaSDZGN1doOERkcXJaMERVNF81dk9nYUlGV1BVeENJVjJtVmRYb1ZXWW50MEpCWGFoanZGT25vUFNJTi1ieHlpNTZHVGc2bTQyRTJXTWVGUzQ3QjBCWU5ZaGV1Uk81WU1oUW5sU2tLNTkxVGNrZjQ2alBYbHk3djIwdlZabVUwdHdGbUZfeDVXdzBDeTVNdDc2NEoxcEw2QjJDeVNxdkREdkkzTFhlQQ?oc=5)
-
-2026-11-16
-
-Source: [franceinfo](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOV21DYkR3Z01CN1FPQVRQRHpMODc3M25iRFFBRFE2YkxkMWxkV0FFbGV1Q2hjeWhGblBlYUVZQ3FGTFVsVzV5aDAzNEtJWmNDTmgwY3NESGlaSDZGN1doOERkcXJaMERVNF81dk9nYUlGV1BVeENJVjJtVmRYb1ZXWW50MEpCWGFoanZGT25vUFNJTi1ieHlpNTZHVGc2bTQyRTJXTWVGUzQ3QjBCWU5ZaGV1Uk81WU1oUW5sU2tLNTkxVGNrZjQ2alBYbHk3djIwdlZabVUwdHdGbUZfeDVXdzBDeTVNdDc2NEoxcEw2QjJDeVNxdkREdkkzTFhlQQ?oc=5)
 
 ---
 

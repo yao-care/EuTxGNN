@@ -3,9 +3,9 @@ layout: default
 title: "Turner syndrome (monosomy x) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Turner syndrome (monosomy x). 4 articles, 3 related drugs."
+description: "Health news about Turner syndrome (monosomy x). 5 articles, 3 related drugs."
 permalink: /news/monosomy-x/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Turner syndrome (monosomy x) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Turner syndrome (monosomy x)?">
-<strong>Turner syndrome (monosomy x)</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
+<strong>Turner syndrome (monosomy x)</strong> currently has <strong>5 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “Turner syndrome” and
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Turner Syndrome Case Reveals Unusual Cervical Tumor Immune Pattern](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUhxRFNGRVVFV0ZQQlozaHU4YmpiTXFmamU5UmVZN0p3MzZjaVUwcDdqRGdoVm4tVHBIWDROV3J6WmFOMlNiUnRYYThwQ2RlYWFycGpSRVVoZEVEUzlpWElBMWtjQm1VNV8wazBldjR2aWNkY1d0UU5rT2xkT2J0NlkySUpvWXgzM1c4NHZ2RUJ3WHVYTWc?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUhxRFNGRVVFV0ZQQlozaHU4YmpiTXFmamU5UmVZN0p3MzZjaVUwcDdqRGdoVm4tVHBIWDROV3J6WmFOMlNiUnRYYThwQ2RlYWFycGpSRVVoZEVEUzlpWElBMWtjQm1VNV8wazBldjR2aWNkY1d0UU5rT2xkT2J0NlkySUpvWXgzM1c4NHZ2RUJ3WHVYTWc?oc=5)
+
+---
 
 ### [Case Report Details Coexisting TP53 Variant and Mosaic Turner Syndrome](https://news.google.com/rss/articles/CBMimwFBVV95cUxORFkxS0puTWtLLXlublhYY1gtay04OTE4a0VaT243MFZWZGttenptSU9uWHVNd2RWak4teUZzM0Q2S2Y5bjNNR0Q1SHlza0R6bUNfWGh2TGdLVjFVamJ1azZqanMzai1FYktxVm5xZHFlX2VGNEhOWnh6MGQza295RjlKVEZVZjFHVEFGUmVCNDFCWHAzdEtFV05VMA?oc=5)
 

@@ -104,7 +104,7 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxPdEdpT1
 
 ### [Hypertension : 5 idées de recettes festives pour se faire plaisir pendant les fêtes](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNEJzV3ZFSjJhNGt1NnRIZWVFMEkyUjNSQmZLc3k0TXZMSUhKb3BmWDB4eFFXc1VTLUVsWFg0dldneG1Yckx3R1FGTXQtY2tWNDZhRFY2QkxkRnBDSWMwMXF4MmszZlJpa0xKbWFfMDhKeWFsQk9pYzdJeXZKS3JfWFMyQjRmekJHZXZsTFpoaGg2T29FQWFubl9vUk43enJSZlFkRHB4ZkZlU21jQ0N6cm1wY0JicE1NZ2dj?oc=5)
 
-2026-12-13 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">accident vasculaire cérébral</span>
+2026-12-13 <span class="news-indication-tag">hypertension</span>
 
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 

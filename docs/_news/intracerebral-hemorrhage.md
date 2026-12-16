@@ -3,9 +3,9 @@ layout: default
 title: "brain bleed (intracerebral hemorrhage) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about brain bleed (intracerebral hemorrhage). 24 articles, 2 related drugs."
+description: "Health news about brain bleed (intracerebral hemorrhage). 37 articles, 2 related drugs."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # brain bleed (intracerebral hemorrhage) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about brain bleed (intracerebral hemorrhage)?">
-<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>24 news articles</strong> and 2 related drugs.
+<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>37 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,125 @@ This page brings together the latest health news about “brain bleed” and lis
 </ul>
 </div>
 
-## Related News (24)
+## Related News (37)
+
+### [Brain bleed, hearing loss: Teen punched outside pub - The Courier Mail](https://news.google.com/rss/articles/CBMiiwJBVV95cUxPWVh2NXJEWWo5QjVjaloteF9ZbFVkUGNzeV93QVhpR3dCbnNZczVDMkpLTFZaQTREVWtWb3o0RVpYWFdMRzR3Nmc1eWFrcE1RTE81Q2l2UG9mM2FUSnhzR2lUSFR3SGFIWUh2bGtOQmdtNUs2YVBwR1padzBWbjQ2di11S0FreS1BRURremQ5VzlEekdDTGFGSVdNVmtfcE5IOWt6MDZKWFpaRUVxN2hDVEtDTUl5a3FlVWs2Q0FBV3JwU05laUtDWjhpTUpiUW5peFA3XzlQLTFwYlRKYVFXTVFLU0dvWnI1UU1QMFZxTVN2LXRfMTJkT2NDVi1qN0QzSmtYSGVHV0VwTDg?oc=5)
+
+2026-12-16
+
+Source: [The Courier Mail](https://news.google.com/rss/articles/CBMiiwJBVV95cUxPWVh2NXJEWWo5QjVjaloteF9ZbFVkUGNzeV93QVhpR3dCbnNZczVDMkpLTFZaQTREVWtWb3o0RVpYWFdMRzR3Nmc1eWFrcE1RTE81Q2l2UG9mM2FUSnhzR2lUSFR3SGFIWUh2bGtOQmdtNUs2YVBwR1padzBWbjQ2di11S0FreS1BRURremQ5VzlEekdDTGFGSVdNVmtfcE5IOWt6MDZKWFpaRUVxN2hDVEtDTUl5a3FlVWs2Q0FBV3JwU05laUtDWjhpTUpiUW5peFA3XzlQLTFwYlRKYVFXTVFLU0dvWnI1UU1QMFZxTVN2LXRfMTJkT2NDVi1qN0QzSmtYSGVHV0VwTDg?oc=5)
+
+---
+
+### [Bay City man says he suffered brain bleed, spent 17 days in hospital following road-rage assault](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWVBtTWRxcUotaEZPQUk2QmhWOXdrQVV6U1RsSVA3YnNhR3VnQlRla3VTRFk5N0JTZG5GcmdpTGJMYjN5WjR3WTVqS05vbF90aUtia0hnRW0yRldaR2N4UnRNOFp5NVZZak5icS10UnBpcHVpMm5FTUtqSWtmV2h6azRZQnVFbW1RMTRPaWVHV3BCRkJ6TjI1MFR6XzYxeW42Q1dBa1RISUFoazdVcTdnc0pkRkltVVZPTmNVMGJXZkhLLXoxSXNRcEVZdDRrMDJTT1RrTDlUOElyY0VIQ0VkUlU2NFRlajg?oc=5)
+
+2026-12-16
+
+Source: [MLive.com](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWVBtTWRxcUotaEZPQUk2QmhWOXdrQVV6U1RsSVA3YnNhR3VnQlRla3VTRFk5N0JTZG5GcmdpTGJMYjN5WjR3WTVqS05vbF90aUtia0hnRW0yRldaR2N4UnRNOFp5NVZZak5icS10UnBpcHVpMm5FTUtqSWtmV2h6azRZQnVFbW1RMTRPaWVHV3BCRkJ6TjI1MFR6XzYxeW42Q1dBa1RISUFoazdVcTdnc0pkRkltVVZPTmNVMGJXZkhLLXoxSXNRcEVZdDRrMDJTT1RrTDlUOElyY0VIQ0VkUlU2NFRlajg?oc=5)
+
+---
+
+### [Chinese Chef Jacky Liang Suffered Fractured Skull, Brain Haemorrhage and Swelling After Violent Subway Attack - International Business Times UK](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRzVCcy10T0VoZmZBVjlFWmwxZmtlUml1clMtWGNLb3hQcTBreU02Y3pMRXhQVTVyQTBZMktzdEM1R3dib25GLUJYSlo1TWFLd240UEo0TmVpa0JtUlhhOV93Mm41RllMR0hBNDk2WUxaOEhCcThhNFlKNV9faUJoVnAwN3ViVnFhSnhN?oc=5)
+
+2026-12-16
+
+Source: [International Business Times UK](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRzVCcy10T0VoZmZBVjlFWmwxZmtlUml1clMtWGNLb3hQcTBreU02Y3pMRXhQVTVyQTBZMktzdEM1R3dib25GLUJYSlo1TWFLd240UEo0TmVpa0JtUlhhOV93Mm41RllMR0hBNDk2WUxaOEhCcThhNFlKNV9faUJoVnAwN3ViVnFhSnhN?oc=5)
+
+---
+
+### [Eli Katoa Cleared for Contact Training After Brain Bleed - The Sporting Base](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uZ0VuNGoxWnY3cEdGM3lvWnV3c0hfSG4xTXpkcTBObi0yUGVoUFFLdHR0SE03Z3JmcFhVQXc2UGRyYmZEMDA3VFhMcFhQbVB6UnNoQmU5MTZnMmpWQnhLandTanlPR2h6T05IanN5SHFkV2lUNWZzeA?oc=5)
+
+2026-12-16
+
+Source: [The Sporting Base](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uZ0VuNGoxWnY3cEdGM3lvWnV3c0hfSG4xTXpkcTBObi0yUGVoUFFLdHR0SE03Z3JmcFhVQXc2UGRyYmZEMDA3VFhMcFhQbVB6UnNoQmU5MTZnMmpWQnhLandTanlPR2h6T05IanN5SHFkV2lUNWZzeA?oc=5)
+
+---
+
+### [Melbourne's Eli Katoa cleared for return to contact training after brain bleed - ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMisgFBVV95cUxQQm1SNHJvNWhuRFk0RldvNDZkVEVYeEYydmJOU3RCdFhYWEQ4RmtEYnJ1VTVUU1dGT0xjd0toTjBRQjl3U044UzBBZnVUclpsY1pjNWkwTHVpWWNrdU1RM3Bac05hOFVRamdJUDhITU5fRnpfalg2WEVoUllneUFKWHV3WFRnaE5yU0NRZEU2a2s3bzk0OEViS3pBQVl0YzlrR012MVp5WFRTX1cydWZ5N3RR?oc=5)
+
+2026-12-16
+
+Source: [ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMisgFBVV95cUxQQm1SNHJvNWhuRFk0RldvNDZkVEVYeEYydmJOU3RCdFhYWEQ4RmtEYnJ1VTVUU1dGT0xjd0toTjBRQjl3U044UzBBZnVUclpsY1pjNWkwTHVpWWNrdU1RM3Bac05hOFVRamdJUDhITU5fRnpfalg2WEVoUllneUFKWHV3WFRnaE5yU0NRZEU2a2s3bzk0OEViS3pBQVl0YzlrR012MVp5WFRTX1cydWZ5N3RR?oc=5)
+
+---
+
+### [Man charged with assault in Crawford County after victim suffers brain bleed, broken jaw](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa3dqUGRXam0xN2pQRTZENHFjNXVpdFJnd0dlLTNWNXpmVnZxcktESXV3U21SZ0ZVM2xCRDhNT19MUFhRLTg3TjhOREZDOE5aSGh3LWVUUF9ZdHRCS2I3Ty1lbFNGRWhldUIzMHFCNFBCdWRHYlVhLUJ6ejdKWVBRWl9Nel9uSy01c1k4Mkc5VTZJRjA0cW9kVVdqd2FWNElLOU5OMURDcW4tY3ZWb2c3aEpubXdYdkpD?oc=5)
+
+2026-12-15
+
+Source: [KRCG](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa3dqUGRXam0xN2pQRTZENHFjNXVpdFJnd0dlLTNWNXpmVnZxcktESXV3U21SZ0ZVM2xCRDhNT19MUFhRLTg3TjhOREZDOE5aSGh3LWVUUF9ZdHRCS2I3Ty1lbFNGRWhldUIzMHFCNFBCdWRHYlVhLUJ6ejdKWVBRWl9Nel9uSy01c1k4Mkc5VTZJRjA0cW9kVVdqd2FWNElLOU5OMURDcW4tY3ZWb2c3aEpubXdYdkpD?oc=5)
+
+---
+
+### [32-year-old man admits to hit-and-run that left pedestrian with broken vertebrae, brain bleed - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxOejZqLXpRdExvY0djTmhtT285bmRHREtzcEFnZ09zR0pPWFFiM0xtN083VGxMTTZiak5HZktwb25XRGtZUWZ2TE9kV0hsek1DNi1tTWFhYjZHdVpPcG5GOW90MkV6ZGVSOVExQW51Z1duTjFLZzNaV0E4b3VDZkVwaFdhVVdPZ1FPYVJuTDQ3NE82WGozZEFGcWQwVkVIUQ?oc=5)
+
+2026-12-15
+
+Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxOejZqLXpRdExvY0djTmhtT285bmRHREtzcEFnZ09zR0pPWFFiM0xtN083VGxMTTZiak5HZktwb25XRGtZUWZ2TE9kV0hsek1DNi1tTWFhYjZHdVpPcG5GOW90MkV6ZGVSOVExQW51Z1duTjFLZzNaV0E4b3VDZkVwaFdhVVdPZ1FPYVJuTDQ3NE82WGozZEFGcWQwVkVIUQ?oc=5)
+
+---
+
+### [Man arrested after assault leaves victim with bleed on the brain](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWTlwZFU2YzdRNjVOMjBmY3hucERBc29DUnJMa210SjVSSExETkxSMzROM2NNbUVyajdHeEFtSzhEN21zZ0JkN0tSdHpHREVjX1NXR0JhVGl2MUJXWTU4Rkl1X0xGWDZUT0tSSE5CdXhpYm03UGJodkFXTENkYjNaZGRVRDdDUk5iY2R5c3VjVQ?oc=5)
+
+2026-12-15
+
+Source: [EDP24](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWTlwZFU2YzdRNjVOMjBmY3hucERBc29DUnJMa210SjVSSExETkxSMzROM2NNbUVyajdHeEFtSzhEN21zZ0JkN0tSdHpHREVjX1NXR0JhVGl2MUJXWTU4Rkl1X0xGWDZUT0tSSE5CdXhpYm03UGJodkFXTENkYjNaZGRVRDdDUk5iY2R5c3VjVQ?oc=5)
+
+---
+
+### [im in the black and the guy in blue is a women beater. he now has a major concussion broken nose and a brain bleed - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNDVGYkRwUU9zcld5Nzl5T19LYS01WUpGZDBuRTd2c0NBNV82QUhicG9wVjAwU0hSQm5VdEs2cU1LX3V3OG9ZT3kwcVN5cmtNU0tYN180QkprZ3ZBNnNwdE9DTFQ5cEJ3RE9XZXVTOEJJTnRlT0pzb0k1M3JCUHE4MmJsR1dhZWtuNl8wX1hFWTBCeGRld0lycGE1REJ5aTAyaFlXUTJPNmZSMTRBak5mR1JLdEkyYXU3WWN3dDdRVnhqSU9QUEZBaWdwUTZXMElTaVZtUDA2eG5HekhZWWVEczFfcXBHWEVGT2JsdzVVZ0FWN1lYTnR4YXBaNFhUZmEteWpyM1N3THA?oc=5)
+
+2026-12-15
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNDVGYkRwUU9zcld5Nzl5T19LYS01WUpGZDBuRTd2c0NBNV82QUhicG9wVjAwU0hSQm5VdEs2cU1LX3V3OG9ZT3kwcVN5cmtNU0tYN180QkprZ3ZBNnNwdE9DTFQ5cEJ3RE9XZXVTOEJJTnRlT0pzb0k1M3JCUHE4MmJsR1dhZWtuNl8wX1hFWTBCeGRld0lycGE1REJ5aTAyaFlXUTJPNmZSMTRBak5mR1JLdEkyYXU3WWN3dDdRVnhqSU9QUEZBaWdwUTZXMElTaVZtUDA2eG5HekhZWWVEczFfcXBHWEVGT2JsdzVVZ0FWN1lYTnR4YXBaNFhUZmEteWpyM1N3THA?oc=5)
+
+---
+
+### [Kansas City performer suffers brain bleed after local Christmas performance - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPd0tIZGlCc3RPYUVpOVp1Y2UzSXR2M3lNUDU1R1dqbzRQQmF5SEt0Q2xQT1JDLXVmRVZ0eTRhZHM5NXppQzNyOG50SzZPRnZ4TFFaR2dsaks2eVhmdVNXUUk5Q3Z2V1o5UExqY1hlNXA2TlVINWhXaWxxc2JmeEZueW9wWG5KZll1aEpWaHEzSzJZZ0V0bEdEWEM3YmJ6LXQwRTUxUm5fWDlTcW9pcDMyeUFrYW1KdXpJeTZtRU1OUkZWcHQyN25F?oc=5)
+
+2026-12-15
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPd0tIZGlCc3RPYUVpOVp1Y2UzSXR2M3lNUDU1R1dqbzRQQmF5SEt0Q2xQT1JDLXVmRVZ0eTRhZHM5NXppQzNyOG50SzZPRnZ4TFFaR2dsaks2eVhmdVNXUUk5Q3Z2V1o5UExqY1hlNXA2TlVINWhXaWxxc2JmeEZueW9wWG5KZll1aEpWaHEzSzJZZ0V0bEdEWEM3YmJ6LXQwRTUxUm5fWDlTcW9pcDMyeUFrYW1KdXpJeTZtRU1OUkZWcHQyN25F?oc=5)
+
+---
+
+### [Man, 19, suffers brain haemorrhage after Newcastle city centre assault - Chronicle Live](https://news.google.com/rss/articles/CBMimgFBVV95cUxNclFwNDl1YWtDckVNeTlVR1hwbHRLd2hYcWM4VVNFLWFSVEJlMm1nYkVzbWxGanozR1ltampzdmhfVkh4YTl2eWdzSk1malktMzA1N1RodDBOdE5xSDJTaDdzdTJWYk9qTms5a1hiR3d6a2hMZEhwdUF4eERNNF85R2o5SUxJSjM3VE8zbjdnRmk2NE03MDNpaDhn0gGfAUFVX3lxTE1LVG9icmhBTHJEZk5sUzlmQ0JLVVB4a3RKdDBHWndhdFNXLV9FLWpCdjYwU21OV0d3WFZQUlQ2STlSc0hCRHNnVWpBWm1XVDJ5Z0xxRm1yNnFwckRQUVFpaFpGc3NBc0o2UU4zbm5rdERUeHkzeGVoWXhuYUU4UW40TGNZXzNVY2F4N25Vc2pNcF9WTEh6NGIwZDFoQ0JzOA?oc=5)
+
+2026-12-14
+
+Source: [Chronicle Live](https://news.google.com/rss/articles/CBMimgFBVV95cUxNclFwNDl1YWtDckVNeTlVR1hwbHRLd2hYcWM4VVNFLWFSVEJlMm1nYkVzbWxGanozR1ltampzdmhfVkh4YTl2eWdzSk1malktMzA1N1RodDBOdE5xSDJTaDdzdTJWYk9qTms5a1hiR3d6a2hMZEhwdUF4eERNNF85R2o5SUxJSjM3VE8zbjdnRmk2NE03MDNpaDhn0gGfAUFVX3lxTE1LVG9icmhBTHJEZk5sUzlmQ0JLVVB4a3RKdDBHWndhdFNXLV9FLWpCdjYwU21OV0d3WFZQUlQ2STlSc0hCRHNnVWpBWm1XVDJ5Z0xxRm1yNnFwckRQUVFpaFpGc3NBc0o2UU4zbm5rdERUeHkzeGVoWXhuYUU4UW40TGNZXzNVY2F4N25Vc2pNcF9WTEh6NGIwZDFoQ0JzOA?oc=5)
+
+---
+
+### [Rachel, a history teacher from Merseyside, walked away with £78,000 on Saturday night after surviving a brain haemorrhage and an induced coma last year. ❤️👏
+
+The mum-of-two from Southport, who teaches at a school in Burscough, faced a terrifying health battle just one year ago.
+
+Doctors had to deliver her daughter Betsy early and fit a VP shunt in Rachel's brain just to keep her alive.
+
+But staff at The Walton Centre ensured she was never separated from her newborn while she recovered.
+
+"They've got an amazing accommodation, called Home From Home, and my husband was able to stay there with the baby, bring her to me, help me with her, so that I wasn't apart from her while I recovered."
+
+On Saturday night, Rachel stepped onto BBC's The Wheel hoping to win enough cash to finally take her husband Alex on a honeymoon and treat their children, Roman and Betsy, to a proper holiday.
+
+She took the gamble on the high offer of £78,000 and teamed up with Josie Gibson for the final question.
+
+Host](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZEZ2WnJqaVZWSkVYSmVfODlqVl9xdkRrRnlPWlYwYjdlQ20yRmRYamJlRWEwWUpLcUlmeXdyMGNnUHh3Z29peU1yTGg0Qk9JY21KRlU5UUw2M1RNN1hTUjJSQ2pDZVFFa3lQZFJydzJWV3dFbU5NaFR0bUtXWEU0QkNZNXkzMzVKOVB2c2Z6UDZkSjVfTUNTYm1GbU5ycmc2Ync0Y3FtYk9RZklROFMyam56TVhUdFpxdmhmbldvUDh0T2J5TXM4bXYwc25GQTZtVXZIMDNqUVJfRjdMNTg5Yw?oc=5)
+
+2026-12-14
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZEZ2WnJqaVZWSkVYSmVfODlqVl9xdkRrRnlPWlYwYjdlQ20yRmRYamJlRWEwWUpLcUlmeXdyMGNnUHh3Z29peU1yTGg0Qk9JY21KRlU5UUw2M1RNN1hTUjJSQ2pDZVFFa3lQZFJydzJWV3dFbU5NaFR0bUtXWEU0QkNZNXkzMzVKOVB2c2Z6UDZkSjVfTUNTYm1GbU5ycmc2Ync0Y3FtYk9RZklROFMyam56TVhUdFpxdmhmbldvUDh0T2J5TXM4bXYwc25GQTZtVXZIMDNqUVJfRjdMNTg5Yw?oc=5)
+
+---
+
+### [Salman Khan reveals his father Salim Khan was on ventilator for a month after brain haemorrhage, says dad...](https://news.google.com/rss/articles/CBMipAJBVV95cUxNWUZSeFRCQzlYcGVUU1M1ZHZ3c2R0VTJVTXVJeFpTQ1ZDRzBka3lLQ1poTWxJYW5mOVE4bWZRZnc2Z0l1Wm9Id2h4Qy1mT0t3OEljTHJMaFJkVnZFbDJyRGVRcXp4NTUxYmNJU1phMHFCS1o1MDBwR0toQi03SGlpWU5WT3FBbG1uTnpFMHJCY3huR0VUenpGQjRRRW41LVcwdElWbGdZemM4MWtUYVFZRTkzZnpOYzlwTTVXSjdCZ0pkUFVQS0lSaVI1eFFBRUVlbHp1WlpHeWhlUmJDTEZIWmVJVXpvbjAxa2lTcS0wU0RDY0NlM3diNzV1YUhoU3VKWGU5R19keDdrcWVQVDlfNjdzRWpCUjNwVUZMRUtqbHYyMkJX0gGqAkFVX3lxTFA5NGowQU80LU15dmNpLW91SDM4RzF2a2I5VS1ZU3lxV0FWajZuekdzeElVbkRSS25Yc015WjhSZ3YtTlB5WW5jX0dTUVpFWkY2U1g0NU9KdGVFSmt3bWVjYUNBdXBVXzZya0dsRUFrOG1JS2VzTENic0FiNE5ZZFVTVlM3eC02Z1BrSmN0Z1htaTBxV3RuVlBIZ0lraEllUUJpZzlTNi1VUlVHS291cnBVUlA1VWRXNTJ4VlltMllKODBPbVM1SDZmRDJ5TWUxUUlJd0dpSFBGYncwM01rSWp2VFJaQ1FrVkN5Nll4S0NKVmVCZlNMblp1YktnamtxSXA0MXc1YUJSZFVFOV9GS3V0UTJOS3JERVc2dE1GV1N4OGlyUC0ySGFkS0E?oc=5)
+
+2026-12-14
+
+Source: [Moneycontrol.com](https://news.google.com/rss/articles/CBMipAJBVV95cUxNWUZSeFRCQzlYcGVUU1M1ZHZ3c2R0VTJVTXVJeFpTQ1ZDRzBka3lLQ1poTWxJYW5mOVE4bWZRZnc2Z0l1Wm9Id2h4Qy1mT0t3OEljTHJMaFJkVnZFbDJyRGVRcXp4NTUxYmNJU1phMHFCS1o1MDBwR0toQi03SGlpWU5WT3FBbG1uTnpFMHJCY3huR0VUenpGQjRRRW41LVcwdElWbGdZemM4MWtUYVFZRTkzZnpOYzlwTTVXSjdCZ0pkUFVQS0lSaVI1eFFBRUVlbHp1WlpHeWhlUmJDTEZIWmVJVXpvbjAxa2lTcS0wU0RDY0NlM3diNzV1YUhoU3VKWGU5R19keDdrcWVQVDlfNjdzRWpCUjNwVUZMRUtqbHYyMkJX0gGqAkFVX3lxTFA5NGowQU80LU15dmNpLW91SDM4RzF2a2I5VS1ZU3lxV0FWajZuekdzeElVbkRSS25Yc015WjhSZ3YtTlB5WW5jX0dTUVpFWkY2U1g0NU9KdGVFSmt3bWVjYUNBdXBVXzZya0dsRUFrOG1JS2VzTENic0FiNE5ZZFVTVlM3eC02Z1BrSmN0Z1htaTBxV3RuVlBIZ0lraEllUUJpZzlTNi1VUlVHS291cnBVUlA1VWRXNTJ4VlltMllKODBPbVM1SDZmRDJ5TWUxUUlJd0dpSFBGYncwM01rSWp2VFJaQ1FrVkN5Nll4S0NKVmVCZlNMblp1YktnamtxSXA0MXc1YUJSZFVFOV9GS3V0UTJOS3JERVc2dE1GV1N4OGlyUC0ySGFkS0E?oc=5)
+
+---
 
 ### [Springfield man accused of stomping on victim, causing brain bleed, broken nose - Alaska's News Source](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaHJJZWJ2V3JsTUdod2M1bFVVRjV6UkVBY2xya3ZFZlNNSl9KVEVQaWw0S19EOGQ3RWpMX2NmYmd3UFR5YzU0WklSVWFNZHJvbVowTG8xbi1jMjRuZ3ZMOEp1ZVZLQW5KS2Z1RDZZN3otRWltSF9MVEtRWEZiOFk3dWpLV2d6bDRjVEVCaTdtd3pTQkhjUWZVSWdkV2JYS3Mtel9KQ1VpOHBWREp3UlVUWTZDTWp6dXBTdjB3bjFKaUg?oc=5)
 

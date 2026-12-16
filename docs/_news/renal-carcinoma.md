@@ -3,9 +3,9 @@ layout: default
 title: "kidney cancer (renal carcinoma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about kidney cancer (renal carcinoma). 9 articles, 1 related drugs."
+description: "Health news about kidney cancer (renal carcinoma). 10 articles, 1 related drugs."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-16
 ---
 
 # kidney cancer (renal carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about kidney cancer (renal carcinoma)?">
-<strong>kidney cancer (renal carcinoma)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>kidney cancer (renal carcinoma)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “kidney cancer” and l
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Serum Peptide Signal Distinguished Kidney Cancer From Benign Tumors](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWXl0bFZlblAyZ01DM2k3WFQ0RTdyTGZkcGhSbXNwU2VjMEdkODlQS25UbGRDOWtEalh4N0gxWjJrTkh2UlJOQ0dQYnhpdGJJYjhQS2tiQ09SdWFDMFM2d3lCNHFiSmktRUJlMDFhWGU3a0YxV0lSTE5JQXo2N1JjbnpNRXVMRURtZ0pVR2FmWHNSTTBTMVlB?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWXl0bFZlblAyZ01DM2k3WFQ0RTdyTGZkcGhSbXNwU2VjMEdkODlQS25UbGRDOWtEalh4N0gxWjJrTkh2UlJOQ0dQYnhpdGJJYjhQS2tiQ09SdWFDMFM2d3lCNHFiSmktRUJlMDFhWGU3a0YxV0lSTE5JQXo2N1JjbnpNRXVMRURtZ0pVR2FmWHNSTTBTMVlB?oc=5)
+
+---
 
 ### [Review of 3,596 Pancreatic Metastases Shows Kidney Cancer Dominance Remains Unexplained](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTktDTXRKYlpUblFYUmxkWkRDYjctMHBrSkJKYVBoUWZPYmpRY0ZGTEJqYnJkRGVaMEpRdVYtdDlVMjhlVjdjM3FNNTNPOW8zLTNlamJycGRucGNfTENlVVFmYWV6cG9NTkVHd0dCQ0RYLUpiNDN3dGhYUU9zVFkzQklmcEg5d3RPeUxYVUx6RHFXNzkydXJ1UVc1a0Rpb2dsVUR5RmZFamNzSTZ2b0hzTQ?oc=5)
 

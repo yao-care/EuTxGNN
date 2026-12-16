@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pembrolizumab. 9 predicted indications."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Pembrolizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Pembrolizumab?">
-<strong>Pembrolizumab</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
+<strong>Pembrolizumab</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Pembrolizumab with the lates
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Tumori, migliora la sopravvivenza. Aumentano melanomi e cancro pancreas](https://news.google.com/rss/articles/CBMinAJBVV95cUxPVVVtcjBHWUJUdXQ1dlNNdTBGZm4tUi03NVJsbmlpbXcwLTlyYXZKal95U01IRnFHUjAyZmhrQi1YTnZNRXlaM3Y5NGZXYjNGdTExQkJSUW1JSjFZRVh5TlNTTS14Q0MyeDR1N1VoLVByYnIxbzgxczdQblRVbk9HblE1SFhsMFdlSlNXNmotbWJnaXFEaVRWRWI0Q2lGTXVtLWdQSHpWQ3dPbDFrd3BFZ3pCMzlnNGRhTi02WDZ3b3BBQ0d5Q0N1Q1BIUC1LeVJYSGI5d1RZdWRiWGFUQmJPVXFlUkROOW9acW02WnNHeUVTVGU4UldFQzZDc3Z1MWgxWTRUa0M5alZhQ1hWaFVDSFVSbnVCdnlUSUIyUdIBogJBVV95cUxOYkpyVlNpMTNzRHJ2REJHQVhxQnVzYnVCTWg4amxmUllIZEdiM3dyYnVGZ2dwU0dlc0pkS0UxQjE3czZYQnZiNVRHbVQ2ajgzWGNTRkVDSFZLWllaUTRRUXRhc1ppd2RPbFYwS2RxM3hzQ0prQUk0dWNiTmloZl9xYzNtLXg5WDl0RERYNnZxSmE1YVBUNDZKRV9OYVpZNUNGX3hmTURqM09UTElWWHQwZC16R2ZaYVJPR2dkM1F6UW9NLVU3bW8yRTNuZkp0bmJtWDNCUVJham12dTZVb01MM2tMVVRpOHhlNTd0OFpsM2ItZFBSYmZoa3NxMDZJeDRGYU9odjdLLXFRM3JNYlhzTUprUTZId25oQzV6c1AzQm82Zw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancro</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [ANSA](https://news.google.com/rss/articles/CBMinAJBVV95cUxPVVVtcjBHWUJUdXQ1dlNNdTBGZm4tUi03NVJsbmlpbXcwLTlyYXZKal95U01IRnFHUjAyZmhrQi1YTnZNRXlaM3Y5NGZXYjNGdTExQkJSUW1JSjFZRVh5TlNTTS14Q0MyeDR1N1VoLVByYnIxbzgxczdQblRVbk9HblE1SFhsMFdlSlNXNmotbWJnaXFEaVRWRWI0Q2lGTXVtLWdQSHpWQ3dPbDFrd3BFZ3pCMzlnNGRhTi02WDZ3b3BBQ0d5Q0N1Q1BIUC1LeVJYSGI5d1RZdWRiWGFUQmJPVXFlUkROOW9acW02WnNHeUVTVGU4UldFQzZDc3Z1MWgxWTRUa0M5alZhQ1hWaFVDSFVSbnVCdnlUSUIyUdIBogJBVV95cUxOYkpyVlNpMTNzRHJ2REJHQVhxQnVzYnVCTWg4amxmUllIZEdiM3dyYnVGZ2dwU0dlc0pkS0UxQjE3czZYQnZiNVRHbVQ2ajgzWGNTRkVDSFZLWllaUTRRUXRhc1ppd2RPbFYwS2RxM3hzQ0prQUk0dWNiTmloZl9xYzNtLXg5WDl0RERYNnZxSmE1YVBUNDZKRV9OYVpZNUNGX3hmTURqM09UTElWWHQwZC16R2ZaYVJPR2dkM1F6UW9NLVU3bW8yRTNuZkp0bmJtWDNCUVJham12dTZVb01MM2tMVVRpOHhlNTd0OFpsM2ItZFBSYmZoa3NxMDZJeDRGYU9odjdLLXFRM3JNYlhzTUprUTZId25oQzV6c1AzQm82Zw?oc=5)
+
+---
 
 ### [Why Adjuvant Pembrolizumab Fell Short in Triple-Negative Breast Cancer - Pharmacy Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnIyY2loY0d5YmZBQUQza1VZcGJpTWFMcGlEeUFaWExFeUNHNGNVaW02UWthZmd5aW5qUmRNVUtEbkx5QkRVMVZaaDlSOHlHRF9uTWZGRkduakFkQU1UVlpSbkYtZ0VBNEJHeU1KQlBmbUR4YVN1WHh3Z2xQUHQtaEc0VU1xMXR3MTE0SnpPRko3YVZnTWdBaFR2Rm1CMHJON2FvRlBQZkc?oc=5)
 

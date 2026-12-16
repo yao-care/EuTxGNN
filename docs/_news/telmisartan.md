@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 <li>Prinzmetal angina</li>
 <li>brain stem infarction</li>
 <li>ABri amyloidosis</li>
-<li class="indication-matched">cerebral artery occlusion<span class="indication-tag">📰 cerebral artery occlusion</span></li>
+<li>cerebral artery occlusion</li>
 <li>pulmonary hypertension owing to lung disease and/or hypoxia</li>
 <li>pulmonary hypertension with unclear multifactorial mechanism</li>
 <li>malignant hypertensive renal disease</li>
@@ -43,6 +43,106 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 
 ## Related News (50)
 
+### [Brain bleed, hearing loss: Teen punched outside pub - The Courier Mail](https://news.google.com/rss/articles/CBMiiwJBVV95cUxPWVh2NXJEWWo5QjVjaloteF9ZbFVkUGNzeV93QVhpR3dCbnNZczVDMkpLTFZaQTREVWtWb3o0RVpYWFdMRzR3Nmc1eWFrcE1RTE81Q2l2UG9mM2FUSnhzR2lUSFR3SGFIWUh2bGtOQmdtNUs2YVBwR1padzBWbjQ2di11S0FreS1BRURremQ5VzlEekdDTGFGSVdNVmtfcE5IOWt6MDZKWFpaRUVxN2hDVEtDTUl5a3FlVWs2Q0FBV3JwU05laUtDWjhpTUpiUW5peFA3XzlQLTFwYlRKYVFXTVFLU0dvWnI1UU1QMFZxTVN2LXRfMTJkT2NDVi1qN0QzSmtYSGVHV0VwTDg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [The Courier Mail](https://news.google.com/rss/articles/CBMiiwJBVV95cUxPWVh2NXJEWWo5QjVjaloteF9ZbFVkUGNzeV93QVhpR3dCbnNZczVDMkpLTFZaQTREVWtWb3o0RVpYWFdMRzR3Nmc1eWFrcE1RTE81Q2l2UG9mM2FUSnhzR2lUSFR3SGFIWUh2bGtOQmdtNUs2YVBwR1padzBWbjQ2di11S0FreS1BRURremQ5VzlEekdDTGFGSVdNVmtfcE5IOWt6MDZKWFpaRUVxN2hDVEtDTUl5a3FlVWs2Q0FBV3JwU05laUtDWjhpTUpiUW5peFA3XzlQLTFwYlRKYVFXTVFLU0dvWnI1UU1QMFZxTVN2LXRfMTJkT2NDVi1qN0QzSmtYSGVHV0VwTDg?oc=5)
+
+---
+
+### [Bay City man says he suffered brain bleed, spent 17 days in hospital following road-rage assault](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWVBtTWRxcUotaEZPQUk2QmhWOXdrQVV6U1RsSVA3YnNhR3VnQlRla3VTRFk5N0JTZG5GcmdpTGJMYjN5WjR3WTVqS05vbF90aUtia0hnRW0yRldaR2N4UnRNOFp5NVZZak5icS10UnBpcHVpMm5FTUtqSWtmV2h6azRZQnVFbW1RMTRPaWVHV3BCRkJ6TjI1MFR6XzYxeW42Q1dBa1RISUFoazdVcTdnc0pkRkltVVZPTmNVMGJXZkhLLXoxSXNRcEVZdDRrMDJTT1RrTDlUOElyY0VIQ0VkUlU2NFRlajg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [MLive.com](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWVBtTWRxcUotaEZPQUk2QmhWOXdrQVV6U1RsSVA3YnNhR3VnQlRla3VTRFk5N0JTZG5GcmdpTGJMYjN5WjR3WTVqS05vbF90aUtia0hnRW0yRldaR2N4UnRNOFp5NVZZak5icS10UnBpcHVpMm5FTUtqSWtmV2h6azRZQnVFbW1RMTRPaWVHV3BCRkJ6TjI1MFR6XzYxeW42Q1dBa1RISUFoazdVcTdnc0pkRkltVVZPTmNVMGJXZkhLLXoxSXNRcEVZdDRrMDJTT1RrTDlUOElyY0VIQ0VkUlU2NFRlajg?oc=5)
+
+---
+
+### [Chinese Chef Jacky Liang Suffered Fractured Skull, Brain Haemorrhage and Swelling After Violent Subway Attack - International Business Times UK](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRzVCcy10T0VoZmZBVjlFWmwxZmtlUml1clMtWGNLb3hQcTBreU02Y3pMRXhQVTVyQTBZMktzdEM1R3dib25GLUJYSlo1TWFLd240UEo0TmVpa0JtUlhhOV93Mm41RllMR0hBNDk2WUxaOEhCcThhNFlKNV9faUJoVnAwN3ViVnFhSnhN?oc=5)
+
+2026-12-16 <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [International Business Times UK](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRzVCcy10T0VoZmZBVjlFWmwxZmtlUml1clMtWGNLb3hQcTBreU02Y3pMRXhQVTVyQTBZMktzdEM1R3dib25GLUJYSlo1TWFLd240UEo0TmVpa0JtUlhhOV93Mm41RllMR0hBNDk2WUxaOEhCcThhNFlKNV9faUJoVnAwN3ViVnFhSnhN?oc=5)
+
+---
+
+### [Eli Katoa Cleared for Contact Training After Brain Bleed - The Sporting Base](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uZ0VuNGoxWnY3cEdGM3lvWnV3c0hfSG4xTXpkcTBObi0yUGVoUFFLdHR0SE03Z3JmcFhVQXc2UGRyYmZEMDA3VFhMcFhQbVB6UnNoQmU5MTZnMmpWQnhLandTanlPR2h6T05IanN5SHFkV2lUNWZzeA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [The Sporting Base](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uZ0VuNGoxWnY3cEdGM3lvWnV3c0hfSG4xTXpkcTBObi0yUGVoUFFLdHR0SE03Z3JmcFhVQXc2UGRyYmZEMDA3VFhMcFhQbVB6UnNoQmU5MTZnMmpWQnhLandTanlPR2h6T05IanN5SHFkV2lUNWZzeA?oc=5)
+
+---
+
+### [Melbourne's Eli Katoa cleared for return to contact training after brain bleed - ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMisgFBVV95cUxQQm1SNHJvNWhuRFk0RldvNDZkVEVYeEYydmJOU3RCdFhYWEQ4RmtEYnJ1VTVUU1dGT0xjd0toTjBRQjl3U044UzBBZnVUclpsY1pjNWkwTHVpWWNrdU1RM3Bac05hOFVRamdJUDhITU5fRnpfalg2WEVoUllneUFKWHV3WFRnaE5yU0NRZEU2a2s3bzk0OEViS3pBQVl0YzlrR012MVp5WFRTX1cydWZ5N3RR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMisgFBVV95cUxQQm1SNHJvNWhuRFk0RldvNDZkVEVYeEYydmJOU3RCdFhYWEQ4RmtEYnJ1VTVUU1dGT0xjd0toTjBRQjl3U044UzBBZnVUclpsY1pjNWkwTHVpWWNrdU1RM3Bac05hOFVRamdJUDhITU5fRnpfalg2WEVoUllneUFKWHV3WFRnaE5yU0NRZEU2a2s3bzk0OEViS3pBQVl0YzlrR012MVp5WFRTX1cydWZ5N3RR?oc=5)
+
+---
+
+### [Man charged with assault in Crawford County after victim suffers brain bleed, broken jaw](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa3dqUGRXam0xN2pQRTZENHFjNXVpdFJnd0dlLTNWNXpmVnZxcktESXV3U21SZ0ZVM2xCRDhNT19MUFhRLTg3TjhOREZDOE5aSGh3LWVUUF9ZdHRCS2I3Ty1lbFNGRWhldUIzMHFCNFBCdWRHYlVhLUJ6ejdKWVBRWl9Nel9uSy01c1k4Mkc5VTZJRjA0cW9kVVdqd2FWNElLOU5OMURDcW4tY3ZWb2c3aEpubXdYdkpD?oc=5)
+
+2026-12-15 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [KRCG](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa3dqUGRXam0xN2pQRTZENHFjNXVpdFJnd0dlLTNWNXpmVnZxcktESXV3U21SZ0ZVM2xCRDhNT19MUFhRLTg3TjhOREZDOE5aSGh3LWVUUF9ZdHRCS2I3Ty1lbFNGRWhldUIzMHFCNFBCdWRHYlVhLUJ6ejdKWVBRWl9Nel9uSy01c1k4Mkc5VTZJRjA0cW9kVVdqd2FWNElLOU5OMURDcW4tY3ZWb2c3aEpubXdYdkpD?oc=5)
+
+---
+
+### [32-year-old man admits to hit-and-run that left pedestrian with broken vertebrae, brain bleed - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxOejZqLXpRdExvY0djTmhtT285bmRHREtzcEFnZ09zR0pPWFFiM0xtN083VGxMTTZiak5HZktwb25XRGtZUWZ2TE9kV0hsek1DNi1tTWFhYjZHdVpPcG5GOW90MkV6ZGVSOVExQW51Z1duTjFLZzNaV0E4b3VDZkVwaFdhVVdPZ1FPYVJuTDQ3NE82WGozZEFGcWQwVkVIUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxOejZqLXpRdExvY0djTmhtT285bmRHREtzcEFnZ09zR0pPWFFiM0xtN083VGxMTTZiak5HZktwb25XRGtZUWZ2TE9kV0hsek1DNi1tTWFhYjZHdVpPcG5GOW90MkV6ZGVSOVExQW51Z1duTjFLZzNaV0E4b3VDZkVwaFdhVVdPZ1FPYVJuTDQ3NE82WGozZEFGcWQwVkVIUQ?oc=5)
+
+---
+
+### [Man arrested after assault leaves victim with bleed on the brain](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWTlwZFU2YzdRNjVOMjBmY3hucERBc29DUnJMa210SjVSSExETkxSMzROM2NNbUVyajdHeEFtSzhEN21zZ0JkN0tSdHpHREVjX1NXR0JhVGl2MUJXWTU4Rkl1X0xGWDZUT0tSSE5CdXhpYm03UGJodkFXTENkYjNaZGRVRDdDUk5iY2R5c3VjVQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">bleed on the brain</span>
+
+<span class="news-basis">Link: “bleed on the brain” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [EDP24](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWTlwZFU2YzdRNjVOMjBmY3hucERBc29DUnJMa210SjVSSExETkxSMzROM2NNbUVyajdHeEFtSzhEN21zZ0JkN0tSdHpHREVjX1NXR0JhVGl2MUJXWTU4Rkl1X0xGWDZUT0tSSE5CdXhpYm03UGJodkFXTENkYjNaZGRVRDdDUk5iY2R5c3VjVQ?oc=5)
+
+---
+
+### [im in the black and the guy in blue is a women beater. he now has a major concussion broken nose and a brain bleed - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNDVGYkRwUU9zcld5Nzl5T19LYS01WUpGZDBuRTd2c0NBNV82QUhicG9wVjAwU0hSQm5VdEs2cU1LX3V3OG9ZT3kwcVN5cmtNU0tYN180QkprZ3ZBNnNwdE9DTFQ5cEJ3RE9XZXVTOEJJTnRlT0pzb0k1M3JCUHE4MmJsR1dhZWtuNl8wX1hFWTBCeGRld0lycGE1REJ5aTAyaFlXUTJPNmZSMTRBak5mR1JLdEkyYXU3WWN3dDdRVnhqSU9QUEZBaWdwUTZXMElTaVZtUDA2eG5HekhZWWVEczFfcXBHWEVGT2JsdzVVZ0FWN1lYTnR4YXBaNFhUZmEteWpyM1N3THA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNDVGYkRwUU9zcld5Nzl5T19LYS01WUpGZDBuRTd2c0NBNV82QUhicG9wVjAwU0hSQm5VdEs2cU1LX3V3OG9ZT3kwcVN5cmtNU0tYN180QkprZ3ZBNnNwdE9DTFQ5cEJ3RE9XZXVTOEJJTnRlT0pzb0k1M3JCUHE4MmJsR1dhZWtuNl8wX1hFWTBCeGRld0lycGE1REJ5aTAyaFlXUTJPNmZSMTRBak5mR1JLdEkyYXU3WWN3dDdRVnhqSU9QUEZBaWdwUTZXMElTaVZtUDA2eG5HekhZWWVEczFfcXBHWEVGT2JsdzVVZ0FWN1lYTnR4YXBaNFhUZmEteWpyM1N3THA?oc=5)
+
+---
+
+### [Kansas City performer suffers brain bleed after local Christmas performance - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPd0tIZGlCc3RPYUVpOVp1Y2UzSXR2M3lNUDU1R1dqbzRQQmF5SEt0Q2xQT1JDLXVmRVZ0eTRhZHM5NXppQzNyOG50SzZPRnZ4TFFaR2dsaks2eVhmdVNXUUk5Q3Z2V1o5UExqY1hlNXA2TlVINWhXaWxxc2JmeEZueW9wWG5KZll1aEpWaHEzSzJZZ0V0bEdEWEM3YmJ6LXQwRTUxUm5fWDlTcW9pcDMyeUFrYW1KdXpJeTZtRU1OUkZWcHQyN25F?oc=5)
+
+2026-12-15 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPd0tIZGlCc3RPYUVpOVp1Y2UzSXR2M3lNUDU1R1dqbzRQQmF5SEt0Q2xQT1JDLXVmRVZ0eTRhZHM5NXppQzNyOG50SzZPRnZ4TFFaR2dsaks2eVhmdVNXUUk5Q3Z2V1o5UExqY1hlNXA2TlVINWhXaWxxc2JmeEZueW9wWG5KZll1aEpWaHEzSzJZZ0V0bEdEWEM3YmJ6LXQwRTUxUm5fWDlTcW9pcDMyeUFrYW1KdXpJeTZtRU1OUkZWcHQyN25F?oc=5)
+
+---
+
 ### [Hypertensive Schwangerschaftserkrankungen erhöhen langfristig das kardiovaskuläre Risiko - Biermann Medizin](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVzAydG9sampqVHdiLXYyN0YwTnhZVXQ3dTJDTk1IaWVhUTBMbkZKYV9EMFFya0I3OFpYN3JnMlJqQ0EzazJ1SG5GbXd5bnRIUGdvRkJMd3dqeHhJXzVQMDFFS0dVbGl0ZmJxcndTT3VVYWFZWVJ0RUR1dlN5bVhQSlh4STEyWVBaWGNBMllPcnBUYzNUZGdiRExxZ2tEbXN1VmpEVW9remduclp0T2YwcTFYRlp4QVdaRFU0?oc=5)
 
 2026-12-14 <span class="news-indication-tag">Bluthochdruck</span>
@@ -50,6 +150,50 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 <span class="news-basis">Link: “Bluthochdruck” → original (approved) indication</span>
 
 Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVzAydG9sampqVHdiLXYyN0YwTnhZVXQ3dTJDTk1IaWVhUTBMbkZKYV9EMFFya0I3OFpYN3JnMlJqQ0EzazJ1SG5GbXd5bnRIUGdvRkJMd3dqeHhJXzVQMDFFS0dVbGl0ZmJxcndTT3VVYWFZWVJ0RUR1dlN5bVhQSlh4STEyWVBaWGNBMllPcnBUYzNUZGdiRExxZ2tEbXN1VmpEVW9remduclp0T2YwcTFYRlp4QVdaRFU0?oc=5)
+
+---
+
+### [Man, 19, suffers brain haemorrhage after Newcastle city centre assault - Chronicle Live](https://news.google.com/rss/articles/CBMimgFBVV95cUxNclFwNDl1YWtDckVNeTlVR1hwbHRLd2hYcWM4VVNFLWFSVEJlMm1nYkVzbWxGanozR1ltampzdmhfVkh4YTl2eWdzSk1malktMzA1N1RodDBOdE5xSDJTaDdzdTJWYk9qTms5a1hiR3d6a2hMZEhwdUF4eERNNF85R2o5SUxJSjM3VE8zbjdnRmk2NE03MDNpaDhn0gGfAUFVX3lxTE1LVG9icmhBTHJEZk5sUzlmQ0JLVVB4a3RKdDBHWndhdFNXLV9FLWpCdjYwU21OV0d3WFZQUlQ2STlSc0hCRHNnVWpBWm1XVDJ5Z0xxRm1yNnFwckRQUVFpaFpGc3NBc0o2UU4zbm5rdERUeHkzeGVoWXhuYUU4UW40TGNZXzNVY2F4N25Vc2pNcF9WTEh6NGIwZDFoQ0JzOA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Chronicle Live](https://news.google.com/rss/articles/CBMimgFBVV95cUxNclFwNDl1YWtDckVNeTlVR1hwbHRLd2hYcWM4VVNFLWFSVEJlMm1nYkVzbWxGanozR1ltampzdmhfVkh4YTl2eWdzSk1malktMzA1N1RodDBOdE5xSDJTaDdzdTJWYk9qTms5a1hiR3d6a2hMZEhwdUF4eERNNF85R2o5SUxJSjM3VE8zbjdnRmk2NE03MDNpaDhn0gGfAUFVX3lxTE1LVG9icmhBTHJEZk5sUzlmQ0JLVVB4a3RKdDBHWndhdFNXLV9FLWpCdjYwU21OV0d3WFZQUlQ2STlSc0hCRHNnVWpBWm1XVDJ5Z0xxRm1yNnFwckRQUVFpaFpGc3NBc0o2UU4zbm5rdERUeHkzeGVoWXhuYUU4UW40TGNZXzNVY2F4N25Vc2pNcF9WTEh6NGIwZDFoQ0JzOA?oc=5)
+
+---
+
+### [Rachel, a history teacher from Merseyside, walked away with £78,000 on Saturday night after surviving a brain haemorrhage and an induced coma last year. ❤️👏
+
+The mum-of-two from Southport, who teaches at a school in Burscough, faced a terrifying health battle just one year ago.
+
+Doctors had to deliver her daughter Betsy early and fit a VP shunt in Rachel's brain just to keep her alive.
+
+But staff at The Walton Centre ensured she was never separated from her newborn while she recovered.
+
+"They've got an amazing accommodation, called Home From Home, and my husband was able to stay there with the baby, bring her to me, help me with her, so that I wasn't apart from her while I recovered."
+
+On Saturday night, Rachel stepped onto BBC's The Wheel hoping to win enough cash to finally take her husband Alex on a honeymoon and treat their children, Roman and Betsy, to a proper holiday.
+
+She took the gamble on the high offer of £78,000 and teamed up with Josie Gibson for the final question.
+
+Host](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZEZ2WnJqaVZWSkVYSmVfODlqVl9xdkRrRnlPWlYwYjdlQ20yRmRYamJlRWEwWUpLcUlmeXdyMGNnUHh3Z29peU1yTGg0Qk9JY21KRlU5UUw2M1RNN1hTUjJSQ2pDZVFFa3lQZFJydzJWV3dFbU5NaFR0bUtXWEU0QkNZNXkzMzVKOVB2c2Z6UDZkSjVfTUNTYm1GbU5ycmc2Ync0Y3FtYk9RZklROFMyam56TVhUdFpxdmhmbldvUDh0T2J5TXM4bXYwc25GQTZtVXZIMDNqUVJfRjdMNTg5Yw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZEZ2WnJqaVZWSkVYSmVfODlqVl9xdkRrRnlPWlYwYjdlQ20yRmRYamJlRWEwWUpLcUlmeXdyMGNnUHh3Z29peU1yTGg0Qk9JY21KRlU5UUw2M1RNN1hTUjJSQ2pDZVFFa3lQZFJydzJWV3dFbU5NaFR0bUtXWEU0QkNZNXkzMzVKOVB2c2Z6UDZkSjVfTUNTYm1GbU5ycmc2Ync0Y3FtYk9RZklROFMyam56TVhUdFpxdmhmbldvUDh0T2J5TXM4bXYwc25GQTZtVXZIMDNqUVJfRjdMNTg5Yw?oc=5)
+
+---
+
+### [Salman Khan reveals his father Salim Khan was on ventilator for a month after brain haemorrhage, says dad...](https://news.google.com/rss/articles/CBMipAJBVV95cUxNWUZSeFRCQzlYcGVUU1M1ZHZ3c2R0VTJVTXVJeFpTQ1ZDRzBka3lLQ1poTWxJYW5mOVE4bWZRZnc2Z0l1Wm9Id2h4Qy1mT0t3OEljTHJMaFJkVnZFbDJyRGVRcXp4NTUxYmNJU1phMHFCS1o1MDBwR0toQi03SGlpWU5WT3FBbG1uTnpFMHJCY3huR0VUenpGQjRRRW41LVcwdElWbGdZemM4MWtUYVFZRTkzZnpOYzlwTTVXSjdCZ0pkUFVQS0lSaVI1eFFBRUVlbHp1WlpHeWhlUmJDTEZIWmVJVXpvbjAxa2lTcS0wU0RDY0NlM3diNzV1YUhoU3VKWGU5R19keDdrcWVQVDlfNjdzRWpCUjNwVUZMRUtqbHYyMkJX0gGqAkFVX3lxTFA5NGowQU80LU15dmNpLW91SDM4RzF2a2I5VS1ZU3lxV0FWajZuekdzeElVbkRSS25Yc015WjhSZ3YtTlB5WW5jX0dTUVpFWkY2U1g0NU9KdGVFSmt3bWVjYUNBdXBVXzZya0dsRUFrOG1JS2VzTENic0FiNE5ZZFVTVlM3eC02Z1BrSmN0Z1htaTBxV3RuVlBIZ0lraEllUUJpZzlTNi1VUlVHS291cnBVUlA1VWRXNTJ4VlltMllKODBPbVM1SDZmRDJ5TWUxUUlJd0dpSFBGYncwM01rSWp2VFJaQ1FrVkN5Nll4S0NKVmVCZlNMblp1YktnamtxSXA0MXc1YUJSZFVFOV9GS3V0UTJOS3JERVc2dE1GV1N4OGlyUC0ySGFkS0E?oc=5)
+
+2026-12-14 <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Moneycontrol.com](https://news.google.com/rss/articles/CBMipAJBVV95cUxNWUZSeFRCQzlYcGVUU1M1ZHZ3c2R0VTJVTXVJeFpTQ1ZDRzBka3lLQ1poTWxJYW5mOVE4bWZRZnc2Z0l1Wm9Id2h4Qy1mT0t3OEljTHJMaFJkVnZFbDJyRGVRcXp4NTUxYmNJU1phMHFCS1o1MDBwR0toQi03SGlpWU5WT3FBbG1uTnpFMHJCY3huR0VUenpGQjRRRW41LVcwdElWbGdZemM4MWtUYVFZRTkzZnpOYzlwTTVXSjdCZ0pkUFVQS0lSaVI1eFFBRUVlbHp1WlpHeWhlUmJDTEZIWmVJVXpvbjAxa2lTcS0wU0RDY0NlM3diNzV1YUhoU3VKWGU5R19keDdrcWVQVDlfNjdzRWpCUjNwVUZMRUtqbHYyMkJX0gGqAkFVX3lxTFA5NGowQU80LU15dmNpLW91SDM4RzF2a2I5VS1ZU3lxV0FWajZuekdzeElVbkRSS25Yc015WjhSZ3YtTlB5WW5jX0dTUVpFWkY2U1g0NU9KdGVFSmt3bWVjYUNBdXBVXzZya0dsRUFrOG1JS2VzTENic0FiNE5ZZFVTVlM3eC02Z1BrSmN0Z1htaTBxV3RuVlBIZ0lraEllUUJpZzlTNi1VUlVHS291cnBVUlA1VWRXNTJ4VlltMllKODBPbVM1SDZmRDJ5TWUxUUlJd0dpSFBGYncwM01rSWp2VFJaQ1FrVkN5Nll4S0NKVmVCZlNMblp1YktnamtxSXA0MXc1YUJSZFVFOV9GS3V0UTJOS3JERVc2dE1GV1N4OGlyUC0ySGFkS0E?oc=5)
 
 ---
 
@@ -65,7 +209,7 @@ Source: [Alaska's News Source](https://news.google.com/rss/articles/CBMiwAFBVV95
 
 ### [Hypertension : 5 idées de recettes festives pour se faire plaisir pendant les fêtes](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNEJzV3ZFSjJhNGt1NnRIZWVFMEkyUjNSQmZLc3k0TXZMSUhKb3BmWDB4eFFXc1VTLUVsWFg0dldneG1Yckx3R1FGTXQtY2tWNDZhRFY2QkxkRnBDSWMwMXF4MmszZlJpa0xKbWFfMDhKeWFsQk9pYzdJeXZKS3JfWFMyQjRmekJHZXZsTFpoaGg2T29FQWFubl9vUk43enJSZlFkRHB4ZkZlU21jQ0N6cm1wY0JicE1NZ2dj?oc=5)
 
-2026-12-13 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">accident vasculaire cérébral</span>
+2026-12-13 <span class="news-indication-tag">hypertension</span>
 
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
@@ -410,136 +554,6 @@ Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMio
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFd3VC1EYzMxRjVwa0FRbTY2X3hpSnZfbV81MUZyN1NfMVZqSUVxUGg3OVdoQmEtYlUtbkgyd1NHQnRJMmxBaWh0MnJvYkVVNS1abllmVWQ4RUxKY0lRYzBHbEtsYlNObDg2ZWttNXI4d0FxRVpjWUxycEVIajM5NEoxUmRPRXpWVjJwSVFnaU9pZk9lSnl2eW9VdlBEQmFwNmxiM1g1WGZwMl9qTjBDdlNxUE5yRzFa?oc=5)
-
----
-
-### [Pressione arteriosa: l'esercizio isometrico che rilassa i vasi sanguigni e frena l'ipertensione](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSGFzaGRvQS1xclJ0UHF2TGpjOEp4enBDUWFqd2d4NkprNXV6RVZsUmRYS2Z1VHJXNFpseGcyMDRYZDNSRkdORmVSd09lV1B0MnVMZHJyS3psUE1aYkdQYWg5b09ub1lQRnVFZjlyQk95cTJ4Q1VwNUlCVUJ4TVlBOUJ4QzdtZnNOc2F6RVBlSkJxWG5kMnJOUXZ2dzNyNjJCZUQ1U0FPNlZieWFDSUVZbnY5aTdURkg2eGVVSWk5cDNBY20waDJYYnFoaUFuakZwMXctOUhWcFY2OFNYYnhIbkhuVjU?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ipertensione</span>
-
-<span class="news-basis">Link: “ipertensione” → original (approved) indication</span>
-
-Source: [My-personaltrainer](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSGFzaGRvQS1xclJ0UHF2TGpjOEp4enBDUWFqd2d4NkprNXV6RVZsUmRYS2Z1VHJXNFpseGcyMDRYZDNSRkdORmVSd09lV1B0MnVMZHJyS3psUE1aYkdQYWg5b09ub1lQRnVFZjlyQk95cTJ4Q1VwNUlCVUJ4TVlBOUJ4QzdtZnNOc2F6RVBlSkJxWG5kMnJOUXZ2dzNyNjJCZUQ1U0FPNlZieWFDSUVZbnY5aTdURkg2eGVVSWk5cDNBY20waDJYYnFoaUFuakZwMXctOUhWcFY2OFNYYnhIbkhuVjU?oc=5)
-
----
-
-### [Hypertension : cette cause hormonale méconnue pourrait toucher un patient sur cinq](https://news.google.com/rss/articles/CBMiekFVX3lxTE5qYnpseWliRjVPX0xtSGpJaTc5UnNTRDN2SllRRnZBYy1oNTlCM3ZmMTRWUVNNWmh5M1NXV0YyWHdNXzVMWmZ1T05IYU1taVdfNXkzX1M5bWxrbUk4ME0zc29jMXFseXF5R0wwYTlXV283Vl9Cemw0Uk5R?oc=5)
-
-2026-12-07 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [ma-sante.news](https://news.google.com/rss/articles/CBMiekFVX3lxTE5qYnpseWliRjVPX0xtSGpJaTc5UnNTRDN2SllRRnZBYy1oNTlCM3ZmMTRWUVNNWmh5M1NXV0YyWHdNXzVMWmZ1T05IYU1taVdfNXkzX1M5bWxrbUk4ME0zc29jMXFseXF5R0wwYTlXV283Vl9Cemw0Uk5R?oc=5)
-
----
-
-### [Dangerous driver left teenager with brain bleed after hit-and-run - The National Scot](https://news.google.com/rss/articles/CBMilwFBVV95cUxQX0otMXk1VjhuamtqUVdzTUpTNlFsRHNJV2tZRDhhWVZCaEdOaE45NzRkUUtocXRmc2hHRV8tWHRpakZ1d2RsS3Vqa3AyZER1T3k1RGpOZS13eFp4ZGdJaS15S201bTg0elBJRkJpWjBzalZDVmI2NW9kTmN4THFZcjNPbkc2dm1vbEdjcUdJUHQ4ZUU3TjZz?oc=5)
-
-2026-12-07 <span class="news-indication-tag">brain bleed</span>
-
-<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [The National Scot](https://news.google.com/rss/articles/CBMilwFBVV95cUxQX0otMXk1VjhuamtqUVdzTUpTNlFsRHNJV2tZRDhhWVZCaEdOaE45NzRkUUtocXRmc2hHRV8tWHRpakZ1d2RsS3Vqa3AyZER1T3k1RGpOZS13eFp4ZGdJaS15S201bTg0elBJRkJpWjBzalZDVmI2NW9kTmN4THFZcjNPbkc2dm1vbEdjcUdJUHQ4ZUU3TjZz?oc=5)
-
----
-
-### [Danger driver left teenager with brain bleed after hit-and-run in Port Glasgow - Greenock Telegraph](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcENOS19LQkt4TEtRR1JjWXVTeXEtWjVaOGlzcl9Nemp4TDl4Q09mdE9tOHVJSHNBcGtVWEpMemxpYTM0TDB1dWR3TmdQZlFTNUpMS1lUd05ZRHllUW1yWTZWbzEycjF4aXphdUdUWXFtSy1LSXFNcXVOY1kxaHRQMWplVG95Tm0tNkwyLWY3cWc0YmsyZ09pcXpGY3JaUzZM?oc=5)
-
-2026-12-07 <span class="news-indication-tag">brain bleed</span>
-
-<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [Greenock Telegraph](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcENOS19LQkt4TEtRR1JjWXVTeXEtWjVaOGlzcl9Nemp4TDl4Q09mdE9tOHVJSHNBcGtVWEpMemxpYTM0TDB1dWR3TmdQZlFTNUpMS1lUd05ZRHllUW1yWTZWbzEycjF4aXphdUdUWXFtSy1LSXFNcXVOY1kxaHRQMWplVG95Tm0tNkwyLWY3cWc0YmsyZ09pcXpGY3JaUzZM?oc=5)
-
----
-
-### [Parakinesia Brachialis Oscitans in a Plegic Arm Following Thrombolysis for Left Middle Cerebral Artery Occlusion With Striatocapsular Infarction: A Case Report](https://news.google.com/rss/articles/CBMiowJBVV95cUxPS1NVcGRsZG8yV09WWG5nQlRmbldXRVpuMVdjQngtYUc0REdKU3VjanA4UFZROHhXMkx1ek1teG95NTZMR3FSYUZZNUtMUG8zRXFGMUZmTDE3SlpUMlU5Ul95cG55MG9CX0tTUGVfUWdxcDhKR1RvQ05ISm12Y1pWSnVVODJVVVVGcmk1NU42d1dabHVlZ1BuRl9acGNsMkxoZWhfSkt4d1NLdFU4STFiQ05Salh0RVVOWVRFcFg1djdQTm54WDdvWV8tQ3pyTXA1X1E0MVdBd2dRSDZjQ0d1dlYwdTBFbFUxQS03T2hjOHktMEhhblFOUnFRRlJ1b0FUMExEWWZxMDdST1NlVWRKZm1Wb1V5QWxYVkFpdFVCdDdta1k?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cerebral artery occlusion</span>
-
-<span class="news-basis">Link: “cerebral artery occlusion” → predicted indication “cerebral artery occlusion” (L4)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiowJBVV95cUxPS1NVcGRsZG8yV09WWG5nQlRmbldXRVpuMVdjQngtYUc0REdKU3VjanA4UFZROHhXMkx1ek1teG95NTZMR3FSYUZZNUtMUG8zRXFGMUZmTDE3SlpUMlU5Ul95cG55MG9CX0tTUGVfUWdxcDhKR1RvQ05ISm12Y1pWSnVVODJVVVVGcmk1NU42d1dabHVlZ1BuRl9acGNsMkxoZWhfSkt4d1NLdFU4STFiQ05Salh0RVVOWVRFcFg1djdQTm54WDdvWV8tQ3pyTXA1X1E0MVdBd2dRSDZjQ0d1dlYwdTBFbFUxQS03T2hjOHktMEhhblFOUnFRRlJ1b0FUMExEWWZxMDdST1NlVWRKZm1Wb1V5QWxYVkFpdFVCdDdta1k?oc=5)
-
----
-
-### [A hidden and potentially curable cause of high blood pressure may affect millions - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9RRlJxazVNZkNRMnVfU3FZY2VmZURFVWVGaTFrY2tCWFlmVHE5QlBsOHZta1lKV01SY0FNbFhUR3ExbE1FS2dGMmdFcUVpX2VyWjhOc3ItX0tjeWdkS3BWazQ5bHBmU0h3M3hfeC13OA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9RRlJxazVNZkNRMnVfU3FZY2VmZURFVWVGaTFrY2tCWFlmVHE5QlBsOHZta1lKV01SY0FNbFhUR3ExbE1FS2dGMmdFcUVpX2VyWjhOc3ItX0tjeWdkS3BWazQ5bHBmU0h3M3hfeC13OA?oc=5)
-
----
-
-### [Red Bank officer suffers brain bleed after charity boxing match: Family seeks help](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc1o2MllZcDdaazBHakMwaS0yMlg4eHNBOFl0TU5PQzQ1VDlHdXBoTVhPb0FYbW50OWxTZFZ3ZzVDYk5MSVd3UzFmZS14YmNxOU5EQURnY1pNSk53QkthVGktTFVWdkMzSEhOVjZ3ZDZ0SWVUTm5Zdk1RNGh5RXozV1FfNHRGdXVEOEdNQWlWNDRZMVcyX2JIcU81UHoxX3JTTEJKNFVFa2hRTEJmb19OVi1XTTBrTFNUbzZrbjVlZ3I2RWV0MVZ1S3FvVXNfNVBoMWc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">brain bleed</span>
-
-<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [WTVC](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc1o2MllZcDdaazBHakMwaS0yMlg4eHNBOFl0TU5PQzQ1VDlHdXBoTVhPb0FYbW50OWxTZFZ3ZzVDYk5MSVd3UzFmZS14YmNxOU5EQURnY1pNSk53QkthVGktTFVWdkMzSEhOVjZ3ZDZ0SWVUTm5Zdk1RNGh5RXozV1FfNHRGdXVEOEdNQWlWNDRZMVcyX2JIcU81UHoxX3JTTEJKNFVFa2hRTEJmb19OVi1XTTBrTFNUbzZrbjVlZ3I2RWV0MVZ1S3FvVXNfNVBoMWc?oc=5)
-
----
-
-### [A sudden brain bleed put a boy’s life at risk. Then came a remarkable recovery.](https://news.google.com/rss/articles/CBMitAFBVV95cUxOYUdZckVqbXpPSUpLaUpaVFUyb1pOR3J4VmV2dkNSOFVBVGFLNmNhTlA4VEpXczZIRTd5OEdyb0FieGtKcUVqTm5Jbkx2Tkk4YnVBRFVBVVR3YTBaRmUyRklrTlJMUEtnMlJoYjhQY0V0WW1MMkJrdEl3NWhKYVdvczdsb09qTUtHYi02NXhLM1k2Y3JZd2txZVhPWTMzWUM4WEZMSHVaU09CTGdCWjNrWW04Vng?oc=5)
-
-2026-12-04 <span class="news-indication-tag">brain bleed</span>
-
-<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [WESH](https://news.google.com/rss/articles/CBMitAFBVV95cUxOYUdZckVqbXpPSUpLaUpaVFUyb1pOR3J4VmV2dkNSOFVBVGFLNmNhTlA4VEpXczZIRTd5OEdyb0FieGtKcUVqTm5Jbkx2Tkk4YnVBRFVBVVR3YTBaRmUyRklrTlJMUEtnMlJoYjhQY0V0WW1MMkJrdEl3NWhKYVdvczdsb09qTUtHYi02NXhLM1k2Y3JZd2txZVhPWTMzWUM4WEZMSHVaU09CTGdCWjNrWW04Vng?oc=5)
-
----
-
-### [Walker County mother, stepfather charged after 6-year-old boy suffers brain bleed](https://news.google.com/rss/articles/CBMiugFBVV95cUxNVGFoQmVRQUN4YlRGNXlJYmstRHQ2bHM1eVQyVjJOTWprTlJueDBUMHFUVk4yNXpFeUFpS3pFWGUxeWZlTk5OU0xzOTBCdXlpTk9LaGQ0SjZnTnltTW1OenZWWC1EREZFcS05WmNONmxDem9vUkU2ckY5QkxRRnItaWNhMUFEN0dtQk5NWk84QnRtTUJJQjFackE2aVljeXcxNjZ5dHdDV1M5aG9oR093M3VieW1ZbXg1YlE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">brain bleed</span>
-
-<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [AL.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxNVGFoQmVRQUN4YlRGNXlJYmstRHQ2bHM1eVQyVjJOTWprTlJueDBUMHFUVk4yNXpFeUFpS3pFWGUxeWZlTk5OU0xzOTBCdXlpTk9LaGQ0SjZnTnltTW1OenZWWC1EREZFcS05WmNONmxDem9vUkU2ckY5QkxRRnItaWNhMUFEN0dtQk5NWk84QnRtTUJJQjFackE2aVljeXcxNjZ5dHdDV1M5aG9oR093M3VieW1ZbXg1YlE?oc=5)
-
----
-
-### [Man suffered fractured skull and brain bleed in 'unprovoked and senseless' attack - North Wales Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVlFFNnBCQTVFNUVTa0tDVExvdXZoN0l5YmYyUXN0VnNjM0JzZ2ZuVDFaTVRLMjFJWEdwT1BTckhES0hldDRLaWQyLWNvVG5rYUsxXy1GSXB1ZmFRRnBPQmFJMlR3eEE0amV4bG5YX1NvbGlmVWJoUVA3YTJGaE1JdFc1SGlYdDExVXNveS1feENWNk5Wa0ZldA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">brain bleed</span>
-
-<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [North Wales Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVlFFNnBCQTVFNUVTa0tDVExvdXZoN0l5YmYyUXN0VnNjM0JzZ2ZuVDFaTVRLMjFJWEdwT1BTckhES0hldDRLaWQyLWNvVG5rYUsxXy1GSXB1ZmFRRnBPQmFJMlR3eEE0amV4bG5YX1NvbGlmVWJoUVA3YTJGaE1JdFc1SGlYdDExVXNveS1feENWNk5Wa0ZldA?oc=5)
-
----
-
-### [A Conditional Green Light for Brain Bleed Embolisation - Distilled Post](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUGtlSzNSRnpScjNfUFVWS0pab2E5cVFJeWtrWWViYVdRZFc0VHo3RXhYa0oxSmhESGtSZC1RNGYzb3lzY2lrUDVaU09jZjNaTndrWFFQN0JpUmp3anU0TU1ZdnFEOHJDd3dBcWRpNkFVTXFyQWxPaVc3MS1neFVGOUxRWDVOd01aNEw2WUVpNG55NWc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">brain bleed</span>
-
-<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [Distilled Post](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUGtlSzNSRnpScjNfUFVWS0pab2E5cVFJeWtrWWViYVdRZFc0VHo3RXhYa0oxSmhESGtSZC1RNGYzb3lzY2lrUDVaU09jZjNaTndrWFFQN0JpUmp3anU0TU1ZdnFEOHJDd3dBcWRpNkFVTXFyQWxPaVc3MS1neFVGOUxRWDVOd01aNEw2WUVpNG55NWc?oc=5)
-
----
-
-### [Anti-VEGF eye injections linked to hypertension risk in people without diabetes](https://news.google.com/rss/articles/CBMipwFBVV95cUxQcUJ6bml6b0lvNFYyUzRCdWN3NmFWSGlfak80UlQwTl9rZ2l4cmNmMndfaDJMTTNselZYcEVJeTFITUtYYjNqVkpya21BaXRVVXNraEJDNW9FNFljRVFXMGVlcTJYeTZNazE3OTJfNFpwalYyOE43MDlKSGJaeUtMVUZXT3dfMTYzQkp5YjhuRVNpdWJMTVpwbWhOV1BSUEs2TlRqUXM4aw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxQcUJ6bml6b0lvNFYyUzRCdWN3NmFWSGlfak80UlQwTl9rZ2l4cmNmMndfaDJMTTNselZYcEVJeTFITUtYYjNqVkpya21BaXRVVXNraEJDNW9FNFljRVFXMGVlcTJYeTZNazE3OTJfNFpwalYyOE43MDlKSGJaeUtMVUZXT3dfMTYzQkp5YjhuRVNpdWJMTVpwbWhOV1BSUEs2TlRqUXM4aw?oc=5)
-
----
-
-### [90 Day Fiance: Kenny and Armando Say Daughter Hannah Still Has No Diagnosis Months After Her Brain Bleed - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMigwJBVV95cUxPZUVjWVRCUnVNTld3TFZncE4xT2toR3VlV01LbVQ0QWJ2OGlyOFVLcE9FQ3k5VkRMVHJKR1RvUWZRVGpCdGZkbTlReFVDNDJIbWt4Z3k5cW5vV1RUNTFUMHFmRWR6Vi1hN2tUYmVDeklhWXk3YzFtRHdsc1I0VXRPRGNjeUt2TlJFWE1TR2E0aHEyalZoamo3QzQ2X1NRMUd0YzYtb3RfaVU0NFpuaC1GVHZCNnZuTUdxZjdDck9JQW8xaFYxaGUwUnh5alpMNjR0bXBZNXoyRDVidzlrWS1YLTd4bVFxb0tlRW8yXzNTYzR3eDR4MlBWMWFjZl81NWJDblYw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">brain bleed</span>
-
-<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMigwJBVV95cUxPZUVjWVRCUnVNTld3TFZncE4xT2toR3VlV01LbVQ0QWJ2OGlyOFVLcE9FQ3k5VkRMVHJKR1RvUWZRVGpCdGZkbTlReFVDNDJIbWt4Z3k5cW5vV1RUNTFUMHFmRWR6Vi1hN2tUYmVDeklhWXk3YzFtRHdsc1I0VXRPRGNjeUt2TlJFWE1TR2E0aHEyalZoamo3QzQ2X1NRMUd0YzYtb3RfaVU0NFpuaC1GVHZCNnZuTUdxZjdDck9JQW8xaFYxaGUwUnh5alpMNjR0bXBZNXoyRDVidzlrWS1YLTd4bVFxb0tlRW8yXzNTYzR3eDR4MlBWMWFjZl81NWJDblYw?oc=5)
 
 ---
 

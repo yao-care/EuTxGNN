@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>23 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>29 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,67 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (29)
+
+### ['Blood clots developed after Moderna shot…': Witness makes explosive COVID vaccine injury claim - The Economic Times](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSy1zbE5uamIxR0p5MVdnTUl4VnF0QmZzT3d4Z0xkMk9nRmZVR085TUNtb3RDVk5sMkZPMkRrNGZVVTVzRE1RbHplZXU1Q21HbXZ0cml5NG5yeG5vZm1JcV9EaWlCYVJ4M3NIZFNlTkRHQWRLMGFSMmVTY2x1Skxidjd3bUpZcEJ1NHZiM0dYaGdGN08wRVpUWkVBUk5sUjBId2p3aXMyMm4yWWFyaXFSTmtySGVGam9iZHg2TzNjbU9RMzlEaVB1TjFVMU1PS2NuV1JUZ2hCNTJxWDFGVHZSQ3JFUHJ6WlFWOXRMX3JIcUxoalZwQkdJ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSy1zbE5uamIxR0p5MVdnTUl4VnF0QmZzT3d4Z0xkMk9nRmZVR085TUNtb3RDVk5sMkZPMkRrNGZVVTVzRE1RbHplZXU1Q21HbXZ0cml5NG5yeG5vZm1JcV9EaWlCYVJ4M3NIZFNlTkRHQWRLMGFSMmVTY2x1Skxidjd3bUpZcEJ1NHZiM0dYaGdGN08wRVpUWkVBUk5sUjBId2p3aXMyMm4yWWFyaXFSTmtySGVGam9iZHg2TzNjbU9RMzlEaVB1TjFVMU1PS2NuV1JUZ2hCNTJxWDFGVHZSQ3JFUHJ6WlFWOXRMX3JIcUxoalZwQkdJ?oc=5)
+
+---
+
+### ['Blood clots surge like never before…': Dr McCullough's chilling revelations on mRNA COVID vaccines - The Economic Times](https://news.google.com/rss/articles/CBMihwJBVV95cUxONEhsMmt2RHRLTHR5YThCNHhKTDkwczJwVGRUWGFfT1lJQ3d1SHFnaThqcXQ2Y3B3UFN5eFJ2V1FKY0VjVXJ5Q3B5ZjNwQlVoVEFjQTJHem93bWpXbVBFcks5MFVtbUlDU3JRaFBKWHE1anZfNEpxV3BrTjV0WUVWQlRfSENoM0VaN0doVGdiLVJKQUc0NTJwMm9HNGFCWTBtd2xaNnRoMmo3ejZUWjhrQlo4YXFSQVdsQ2k4aFNDZXJSbklvYlRRMmNzd0ZLWHF1WURPa1FYMkM4eFVZVnNWMG9kUldnME53M0o2aFdUMmRFaWhHVlFWMjRpd2JMdEpoZWFSWVBub9IBjAJBVV95cUxQSE9Oa1k4N3JYUEZGYVRqQXBnRlJwOXZmcDVPbkprNEh5WFA2U1R5U3lqR0VyR2d6YWdLSGtOMmVhQmtVbGRmRmVCTzlwcjNjekVBbE9XOGRpRk5vMkgyQU5hcTJtM09xdmVtQ2sxWkU2LVIxRDhTdG1sbkZabzJCZXphT2x5Y3ZnQlN0UUZTeFlhNnBaSFh3S0FiN3ZxMkFkWTdMOXVLR285a0x6c0ZtTzhYQ1k1N3JHdVVXVmNuX21wd204dXpwOTROMFFlbmtMb1FaSlBwT0luVmJlRVYxVXpqZHNlQ2s5V3F2QjBpdjdYaTlRRkgzanFVRkRwa1hFRkFCT3dKQTU0aWZ2?oc=5)
+
+2026-12-16 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMihwJBVV95cUxONEhsMmt2RHRLTHR5YThCNHhKTDkwczJwVGRUWGFfT1lJQ3d1SHFnaThqcXQ2Y3B3UFN5eFJ2V1FKY0VjVXJ5Q3B5ZjNwQlVoVEFjQTJHem93bWpXbVBFcks5MFVtbUlDU3JRaFBKWHE1anZfNEpxV3BrTjV0WUVWQlRfSENoM0VaN0doVGdiLVJKQUc0NTJwMm9HNGFCWTBtd2xaNnRoMmo3ejZUWjhrQlo4YXFSQVdsQ2k4aFNDZXJSbklvYlRRMmNzd0ZLWHF1WURPa1FYMkM4eFVZVnNWMG9kUldnME53M0o2aFdUMmRFaWhHVlFWMjRpd2JMdEpoZWFSWVBub9IBjAJBVV95cUxQSE9Oa1k4N3JYUEZGYVRqQXBnRlJwOXZmcDVPbkprNEh5WFA2U1R5U3lqR0VyR2d6YWdLSGtOMmVhQmtVbGRmRmVCTzlwcjNjekVBbE9XOGRpRk5vMkgyQU5hcTJtM09xdmVtQ2sxWkU2LVIxRDhTdG1sbkZabzJCZXphT2x5Y3ZnQlN0UUZTeFlhNnBaSFh3S0FiN3ZxMkFkWTdMOXVLR285a0x6c0ZtTzhYQ1k1N3JHdVVXVmNuX21wd204dXpwOTROMFFlbmtMb1FaSlBwT0luVmJlRVYxVXpqZHNlQ2s5V3F2QjBpdjdYaTlRRkgzanFVRkRwa1hFRkFCT3dKQTU0aWZ2?oc=5)
+
+---
+
+### [Doctors Warn Raw Beef Liver and Tripe Can Trigger Blood Clots - Seoul Economic Daily](https://news.google.com/rss/articles/CBMinwFBVV95cUxQTUhNdEpGdlJheVFJM2tvSnRvRk9LMTN2aVUtalRGN0lqc2hRdndwX1ViSUowbFpQSm96NGRTSlhqT2FsWWctWGhYQWhmRGpOUm9lRnBuZzBKNjJmdklyVk9sVUF2TEZWT2xwQnhOSW9jSFh5U3RyVldSbXlNSy1XOG5QRDlUVGQ1WGxQV0dkcWZpSC12SDQ1aUs2WmN0Tms?oc=5)
+
+2026-12-16 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMinwFBVV95cUxQTUhNdEpGdlJheVFJM2tvSnRvRk9LMTN2aVUtalRGN0lqc2hRdndwX1ViSUowbFpQSm96NGRTSlhqT2FsWWctWGhYQWhmRGpOUm9lRnBuZzBKNjJmdklyVk9sVUF2TEZWT2xwQnhOSW9jSFh5U3RyVldSbXlNSy1XOG5QRDlUVGQ1WGxQV0dkcWZpSC12SDQ1aUs2WmN0Tms?oc=5)
+
+---
+
+### [Is Damian Lillard Battling Blood Clots In His Legs? Trail Blazers Star's Response And Rumors Explored](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb2ZoZHdKQlZoSjV2aXo3MVRmb0NSNlczdG1Jb2xTR2M1aENZemhxWWF0UmRvbHdveWNvOEZidF9pdjBndUN0TFViMnBlTXZXb3J1eEZXal9ydFlXUFdoWk5VMldocHhKLXhRUnNKV09RSzVPZGRHRWpiQkZKeV9jOFpjTy1HNTZlejA2UFEydDA1eDk1RXpwdy0zcjVHX1ZMV2NJR1NpdVFjRVVfQkg5VkllM0lRTVpCTFRkLXRjZThRa1ZlanA2NE5fbjM4dGpWeFI1RHBMUXEzb293?oc=5)
+
+2026-12-16 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Sportskeeda](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb2ZoZHdKQlZoSjV2aXo3MVRmb0NSNlczdG1Jb2xTR2M1aENZemhxWWF0UmRvbHdveWNvOEZidF9pdjBndUN0TFViMnBlTXZXb3J1eEZXal9ydFlXUFdoWk5VMldocHhKLXhRUnNKV09RSzVPZGRHRWpiQkZKeV9jOFpjTy1HNTZlejA2UFEydDA1eDk1RXpwdy0zcjVHX1ZMV2NJR1NpdVFjRVVfQkg5VkllM0lRTVpCTFRkLXRjZThRa1ZlanA2NE5fbjM4dGpWeFI1RHBMUXEzb293?oc=5)
+
+---
+
+### [NBA Fitness to Play panel reviewing Damian Lillard's calf status over possible new blood clots](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GazFTRmVlcXM5dWctWFFCLWlYZTd5UGJZZHo5aUxEWktQXzUxbDYwUTBac0lqcWxBek9RMlhaNmR2SnBtOEVSQVc4Z3VqTXM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GazFTRmVlcXM5dWctWFFCLWlYZTd5UGJZZHo5aUxEWktQXzUxbDYwUTBac0lqcWxBek9RMlhaNmR2SnBtOEVSQVc4Z3VqTXM?oc=5)
+
+---
+
+### [NBA panel reviews Damian Lillard's status as possible new blood clots raise concerns: report - Fox News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWktvWjhTUWRhTjBBNDFjSGMxUVhseXBNWHB2WFd0R3hUNjhHbndwRllUWWZyQjRZbEx2dHhZRFJFWWkzeXc0R3k2eDM5ZzN2c1JzYzVUMXB0UGx6eW1LQmpmb3ZPdGVzenpQZGRaM3lSMVpjeWRMU0FLRXYwMWZnSEwydHBHTVJ0dGZOSnpWVmZqOG9janVGWXdkRkRmMVBsUnl1aUEzZEtGSUFjckMya0RwZ0lSemJma0QxSXdrUVVnNTQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWktvWjhTUWRhTjBBNDFjSGMxUVhseXBNWHB2WFd0R3hUNjhHbndwRllUWWZyQjRZbEx2dHhZRFJFWWkzeXc0R3k2eDM5ZzN2c1JzYzVUMXB0UGx6eW1LQmpmb3ZPdGVzenpQZGRaM3lSMVpjeWRMU0FLRXYwMWZnSEwydHBHTVJ0dGZOSnpWVmZqOG9janVGWXdkRkRmMVBsUnl1aUEzZEtGSUFjckMya0RwZ0lSemJma0QxSXdrUVVnNTQ?oc=5) · [AOL.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdVB3Mk41WnV0ZFVYa0gzVHZtMUdCeGZtM2cyNk9MTm15NDc2aVpSdURlWmcwdjJ3RVFRNG1nblBxU2ZpNXZWcGlrWVFXTTVtcWs3RzIyOUxMVTlKNkhVZThHb3VfcS1JUTFUN2hDT0xDTFQ4NkhrY183Y25aZW5zdmotNA?oc=5)
+
+---
 
 ### [Eating on a GLP-1; blood clots; visual impairment](https://news.google.com/rss/articles/CBMipAFBVV95cUxPMXRuQVZpdGNVTTFMdE9XdnNMZzItNkdKWEJhRVhlNFdlX2ZxcTFGQmJXajNiclA5dE0wMzltdzNJM0FEVWVabHVEdFJrQS1rRUtkVXJNenAtOUJnZjhzN1NQaXJnSEI4Yi1JdmpVaDFjUnFnc3UtTGpUZWw2d2tONmxOVW83N1g1Ym9Ob3hmcG1EY2Z2RFFuV1dWcWVtSWxaazZPSw?oc=5)
 

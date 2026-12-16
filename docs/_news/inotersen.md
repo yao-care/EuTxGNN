@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Inotersen?">
-<strong>Inotersen</strong> currently has <strong>43 news articles</strong>, with 10 predicted indications.
+<strong>Inotersen</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Inotersen with the latest he
 <p><a href="{{ '/drugs/inotersen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (44)
+
+### [York man urges people to get vaccinated after battle against near fatal illness - The York Press](https://news.google.com/rss/articles/CBMilgFBVV95cUxONkxHOHNYeEhUOVFocVRtOG5YN1VoU1ZkWENpcXZRUEwteGxjalZQZW9KQ2tKUzJQSHR5YnI3YzFZY3ZOeWZtTV9hX1FCdHo0dHoyZGdQNFJVbnlfZWZ4cWRhbDFfVGdubVpFMmhMSTJXbFVuWDFBWmY5N2FTS21LRUFZNU9sVzRtSFdTWDRmTGtlRmdtMlE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [The York Press](https://news.google.com/rss/articles/CBMilgFBVV95cUxONkxHOHNYeEhUOVFocVRtOG5YN1VoU1ZkWENpcXZRUEwteGxjalZQZW9KQ2tKUzJQSHR5YnI3YzFZY3ZOeWZtTV9hX1FCdHo0dHoyZGdQNFJVbnlfZWZ4cWRhbDFfVGdubVpFMmhMSTJXbFVuWDFBWmY5N2FTS21LRUFZNU9sVzRtSFdTWDRmTGtlRmdtMlE?oc=5)
+
+---
 
 ### [‘Her legacy needs to be this never happening to another family’ - Kent Online](https://news.google.com/rss/articles/CBMisgFBVV95cUxOdUtnSl9NaFZMdHM2ak1welltM0txYjltcXJLOExCbzQyc2RMZ05FNG02WVl0dkhHbGdTMUE2dndWSklyak1hU0VZYi1jbXZpelQyamF6aHVwME5JTEVrdDhVNkhwWGRleEJGeHdpd0tmV3JOUUJSLUd0UnFOdm9OWTE4RXctOHBCZ3BKaEk0STJDNnZwWEkxXzd2cFYwcWk1TzJKREhJV0wyRG1hWmFvMnVn?oc=5)
 

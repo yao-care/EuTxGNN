@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Mecasermin. 4 predicted indications."
 permalink: /news/mecasermin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Mecasermin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Mecasermin?">
-<strong>Mecasermin</strong> currently has <strong>4 news articles</strong>, with 4 predicted indications.
+<strong>Mecasermin</strong> currently has <strong>5 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Mecasermin with the latest h
 <p><a href="{{ '/drugs/mecasermin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Turner Syndrome Case Reveals Unusual Cervical Tumor Immune Pattern](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUhxRFNGRVVFV0ZQQlozaHU4YmpiTXFmamU5UmVZN0p3MzZjaVUwcDdqRGdoVm4tVHBIWDROV3J6WmFOMlNiUnRYYThwQ2RlYWFycGpSRVVoZEVEUzlpWElBMWtjQm1VNV8wazBldjR2aWNkY1d0UU5rT2xkT2J0NlkySUpvWXgzM1c4NHZ2RUJ3WHVYTWc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">Turner syndrome</span>
+
+<span class="news-basis">Link: “Turner syndrome” → predicted indication “monosomy X” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUhxRFNGRVVFV0ZQQlozaHU4YmpiTXFmamU5UmVZN0p3MzZjaVUwcDdqRGdoVm4tVHBIWDROV3J6WmFOMlNiUnRYYThwQ2RlYWFycGpSRVVoZEVEUzlpWElBMWtjQm1VNV8wazBldjR2aWNkY1d0UU5rT2xkT2J0NlkySUpvWXgzM1c4NHZ2RUJ3WHVYTWc?oc=5)
+
+---
 
 ### [Case Report Details Coexisting TP53 Variant and Mosaic Turner Syndrome](https://news.google.com/rss/articles/CBMimwFBVV95cUxORFkxS0puTWtLLXlublhYY1gtay04OTE4a0VaT243MFZWZGttenptSU9uWHVNd2RWak4teUZzM0Q2S2Y5bjNNR0Q1SHlza0R6bUNfWGh2TGdLVjFVamJ1azZqanMzai1FYktxVm5xZHFlX2VGNEhOWnh6MGQza295RjlKVEZVZjFHVEFGUmVCNDFCWHAzdEtFV05VMA?oc=5)
 

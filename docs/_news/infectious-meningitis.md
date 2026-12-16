@@ -3,7 +3,7 @@ layout: default
 title: "meningitis (infectious meningitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about meningitis (infectious meningitis). 32 articles, 1 related drugs."
+description: "Health news about meningitis (infectious meningitis). 33 articles, 1 related drugs."
 permalink: /news/infectious-meningitis/
 last_modified_at: 2026-12-16
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about meningitis (infectious meningitis)?">
-<strong>meningitis (infectious meningitis)</strong> currently has <strong>32 news articles</strong> and 1 related drugs.
+<strong>meningitis (infectious meningitis)</strong> currently has <strong>33 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “meningitis” and list
 </ul>
 </div>
 
-## Related News (32)
+## Related News (33)
+
+### [York man urges people to get vaccinated after battle against near fatal illness - The York Press](https://news.google.com/rss/articles/CBMilgFBVV95cUxONkxHOHNYeEhUOVFocVRtOG5YN1VoU1ZkWENpcXZRUEwteGxjalZQZW9KQ2tKUzJQSHR5YnI3YzFZY3ZOeWZtTV9hX1FCdHo0dHoyZGdQNFJVbnlfZWZ4cWRhbDFfVGdubVpFMmhMSTJXbFVuWDFBWmY5N2FTS21LRUFZNU9sVzRtSFdTWDRmTGtlRmdtMlE?oc=5)
+
+2026-12-16
+
+Source: [The York Press](https://news.google.com/rss/articles/CBMilgFBVV95cUxONkxHOHNYeEhUOVFocVRtOG5YN1VoU1ZkWENpcXZRUEwteGxjalZQZW9KQ2tKUzJQSHR5YnI3YzFZY3ZOeWZtTV9hX1FCdHo0dHoyZGdQNFJVbnlfZWZ4cWRhbDFfVGdubVpFMmhMSTJXbFVuWDFBWmY5N2FTS21LRUFZNU9sVzRtSFdTWDRmTGtlRmdtMlE?oc=5)
+
+---
 
 ### [‘Her legacy needs to be this never happening to another family’ - Kent Online](https://news.google.com/rss/articles/CBMisgFBVV95cUxOdUtnSl9NaFZMdHM2ak1welltM0txYjltcXJLOExCbzQyc2RMZ05FNG02WVl0dkhHbGdTMUE2dndWSklyak1hU0VZYi1jbXZpelQyamF6aHVwME5JTEVrdDhVNkhwWGRleEJGeHdpd0tmV3JOUUJSLUd0UnFOdm9OWTE4RXctOHBCZ3BKaEk0STJDNnZwWEkxXzd2cFYwcWk1TzJKREhJV0wyRG1hWmFvMnVn?oc=5)
 

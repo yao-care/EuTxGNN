@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Erdafitinib. 6 predicted indications."
 permalink: /news/erdafitinib/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 ---
 
 # Erdafitinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Erdafitinib?">
-<strong>Erdafitinib</strong> currently has <strong>10 news articles</strong>, with 6 predicted indications.
+<strong>Erdafitinib</strong> currently has <strong>6 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Erdafitinib with the latest 
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (6)
 
 ### [A key protein opens new avenues for amyotrophic lateral sclerosis research - Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTFQdF96SVpfaFRYc2p3MUtyWEdXWEwxallvVWRtNGY4QXVzc0ItcnZKR0o1UkxsbksyMU1zYzZfdk9mWXBwN05JRUE0UmUtUEtrendtRXZaSjFNVDA5UEh5ckxnbkxocW41UG5Ic2x1bzdfUGZrb1Z0VjczYXdpYl9nckZwMDNvUWNV?oc=5)
 
@@ -97,46 +97,6 @@ Source: [SussexWorld](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNUZwZ
 <span class="news-basis">Link: “erdafitinib” → the news mentions this drug</span>
 
 Source: [La Vanguardia](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNnRpLUNTcWdHZTY1MUk2MGthbDI3X01uVXBtbmd4Q1FBUmc3T004Y0ZNSnppT25BejFiRlNPc2VoekpwZXFqY1hma1hRQUhJZ2Jvb050OHFHWjQwS25iOUNQc3dlYkNNM0dOZ2Q2NVhiZTlkZy1iOS0yeWVfWHpWNTdkSDc3dzY5ZzNTeFZDQTJBdE13NUpxSjlIU01vZlU0QWRWMUpQNjZERkxzTW50Tzln0gG3AUFVX3lxTE5FWHhOZkZZck92MjFJSXdEc3E5YXBXdkxwQVNDMmdJejV2eEZJV0JlZWlhU0JQejRVSU9DTUE2MEwwQkVKeEhvOVh1ZU56T2JWdnduRUtaSWdjSTBRZDd3OUw1UDM1ZXlldTdNUWt3X3pXYlBKajNYakpvYUxvODJmNWx6VVlGSFBLRTduMUdsdEw4VkgteHd5aUNzV0ZyR3oyZ3YzbnlkaUxsdUE3NmZ2YUNIN1ducw?oc=5)
-
----
-
-### [Qué es el erdafitinib, el medicamento viral contra el cáncer que algunos jóvenes utilizan para 'ganar altura': estos son sus riesgos - Diario de Sevilla](https://news.google.com/rss/articles/CBMizAFBVV95cUxOT040S1NHQkZQUUxZUzU3ZHEzS2dvcWVMTndOdDhQYnNqenhHcHpQUlR6Uzg1VEx2Nk1KVmFTOXdQU0hTX2szcDcyWUNIT0g0cUxNM2M3d2hncTNjZll0LVlkQ0VjWTE2U0RHS2d5X0pIRFYtT3Q2eHEzSHhWemppQ2k2LXFpQlhmc2M3d1ZGSmtWS0VBRnctZDJuQWxjYW9NUjN3RGJ6UTc2cHZFZTE2TjJkUHM3RU5IQl9SMEJOQkhxY2NvVnlNYmRfMTTSAdIBQVVfeXFMUFFfOFUzeWt3UVNGTTJndlRfWERYZTQ5TEs2SlZkSFhSd1dFdnQyN29tZzN3S0VHWTNtckQ0M1p0Q2s1ZXJxZmExZmtaWlFVa244NkdtRFNYeEpzcVFQMlJjYW1pN3JDRHEzQXJMUUs1a25hOTQxeGVZVkllMWFfWEREcW1CN1I1WjhDX2g5U2Rob2Q2LS0zSmhRQ2pTN291RmVLR2UyOUlWTVlOV0NLaG1rTHV0WDJnNTdXa0NHME9JRWV5Y3FpZ3E3MWZIV0xidDB3?oc=5)
-
-2026-11-16 <span class="news-drug-tag">Erdafitinib</span>
-
-<span class="news-basis">Link: “erdafitinib” → the news mentions this drug</span>
-
-Source: [Diario de Sevilla](https://news.google.com/rss/articles/CBMizAFBVV95cUxOT040S1NHQkZQUUxZUzU3ZHEzS2dvcWVMTndOdDhQYnNqenhHcHpQUlR6Uzg1VEx2Nk1KVmFTOXdQU0hTX2szcDcyWUNIT0g0cUxNM2M3d2hncTNjZll0LVlkQ0VjWTE2U0RHS2d5X0pIRFYtT3Q2eHEzSHhWemppQ2k2LXFpQlhmc2M3d1ZGSmtWS0VBRnctZDJuQWxjYW9NUjN3RGJ6UTc2cHZFZTE2TjJkUHM3RU5IQl9SMEJOQkhxY2NvVnlNYmRfMTTSAdIBQVVfeXFMUFFfOFUzeWt3UVNGTTJndlRfWERYZTQ5TEs2SlZkSFhSd1dFdnQyN29tZzN3S0VHWTNtckQ0M1p0Q2s1ZXJxZmExZmtaWlFVa244NkdtRFNYeEpzcVFQMlJjYW1pN3JDRHEzQXJMUUs1a25hOTQxeGVZVkllMWFfWEREcW1CN1I1WjhDX2g5U2Rob2Q2LS0zSmhRQ2pTN291RmVLR2UyOUlWTVlOV0NLaG1rTHV0WDJnNTdXa0NHME9JRWV5Y3FpZ3E3MWZIV0xidDB3?oc=5)
-
----
-
-### [Qué es el erdafitinib, el medicamento contra el cáncer que algunos adolescentes toman para crecer - National Geographic España](https://news.google.com/rss/articles/CBMixAFBVV95cUxPVUdfS2J1ZGZkempKa3NfUkEtTGEyUDlJaFRQeWNCNHk2RjQ5WlVIeDVOemd4Y0dwZzQxemVVZ0tHT0E1ejlRSTlLNjZxUml0VTJnNDg4QWdUM0lZTlVPT1lQeUZ1djMwSkYwTUxBNDNDNUFidS1aZUtaaEJmcTJnTkJSMmhXUzlHVG4tYlVzSnM2T3ZiaHd5S1doOWlObElGU0dURlYxYVFNWFJiQWJuc2pwZlhmM1ZLSEpWUW9ZU3F1QXcw?oc=5)
-
-2026-11-16 <span class="news-drug-tag">Erdafitinib</span>
-
-<span class="news-basis">Link: “erdafitinib” → the news mentions this drug</span>
-
-Source: [National Geographic España](https://news.google.com/rss/articles/CBMixAFBVV95cUxPVUdfS2J1ZGZkempKa3NfUkEtTGEyUDlJaFRQeWNCNHk2RjQ5WlVIeDVOemd4Y0dwZzQxemVVZ0tHT0E1ejlRSTlLNjZxUml0VTJnNDg4QWdUM0lZTlVPT1lQeUZ1djMwSkYwTUxBNDNDNUFidS1aZUtaaEJmcTJnTkJSMmhXUzlHVG4tYlVzSnM2T3ZiaHd5S1doOWlObElGU0dURlYxYVFNWFJiQWJuc2pwZlhmM1ZLSEpWUW9ZU3F1QXcw?oc=5)
-
----
-
-### [El peligroso reto del heightmaxxing: adolescentes buscan un fármaco contra el cáncer para intentar ganar estatura](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRmJkZFhFa0tlWnJMOWNtNkpJZHBlYU8zYkJEWTlKajNQcTg2VWk4S01TY2JSeVR2TjQ4M2dCV0t6emVJSEY1SUxVSUJCOXlJVGZ1eVVxR2ZLamR5UHJleWZzZjVFOFphQUIzTUVBOEQ1dF85ZlI1aExHUTdxN2tkMklYdGFsRkNKbVo2Mm9DN0NvNDZudmx6YWpsN05rN0dJVy02ZXRMcGFnUi1MZnBFQW8yd3A3LWMwZEJWYW4zM0drdTM5RXZSUHpDaWkxXzYyRVNYLVVKWVJYUHVzb1REUDVYS1YySFF4MWtkVkhhXzJ5Tk80?oc=5)
-
-2026-11-16 <span class="news-drug-tag">Erdafitinib</span>
-
-<span class="news-basis">Link: “erdafitinib” → the news mentions this drug</span>
-
-Source: [ConSalud](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRmJkZFhFa0tlWnJMOWNtNkpJZHBlYU8zYkJEWTlKajNQcTg2VWk4S01TY2JSeVR2TjQ4M2dCV0t6emVJSEY1SUxVSUJCOXlJVGZ1eVVxR2ZLamR5UHJleWZzZjVFOFphQUIzTUVBOEQ1dF85ZlI1aExHUTdxN2tkMklYdGFsRkNKbVo2Mm9DN0NvNDZudmx6YWpsN05rN0dJVy02ZXRMcGFnUi1MZnBFQW8yd3A3LWMwZEJWYW4zM0drdTM5RXZSUHpDaWkxXzYyRVNYLVVKWVJYUHVzb1REUDVYS1YySFF4MWtkVkhhXzJ5Tk80?oc=5)
-
----
-
-### [Erdafitinib, el peligroso fármaco contra el cáncer que algunos adolescentes toman para intentar ser más altos](https://news.google.com/rss/articles/CBMirwFBVV95cUxOSU1CcWxDdnNqSkRqVERlOXBnejRXTTF3d1NtNS1oRnplbHMxek9ReWlXaTFxWTNERGdEeHVOZXM0UF81Z0FZeWlMVGVsbTZvdzA2SklqcEJBT0JLSmllellkejFQVGpsOHpVRlk1cHVFRWFZb2FtYXdBUEQwb0hCMmI3Nk9XOHU1YlllaHcySTdVTExsdF9tWnViWGtUUEJqalo0M3h5UnViNWZmUXBV0gG0AUFVX3lxTFBRQzRMcnhrb01hVmJYelg0bUIyaWhMZmxmQVdJSW01TTVLN3plX0FyNk1OLURHaEZQQk1uV2pxS2VTTHB6ejBNT2hkTWtlVXdtbzRzdTJGZVZsaERndFNNM002QmdvZDU2WldYVEN4UkpJZnpYM0I4bUtXTHFOMXhObkRMUGNCUVM5em5KSTM5Y3d2a0tQUDVtM00xVTFMTjZSazIzQjEwR2F3NGNGVVNhSGV6Ug?oc=5)
-
-2026-11-16 <span class="news-drug-tag">Erdafitinib</span>
-
-<span class="news-basis">Link: “erdafitinib” → the news mentions this drug</span>
-
-Source: [Telemadrid](https://news.google.com/rss/articles/CBMirwFBVV95cUxOSU1CcWxDdnNqSkRqVERlOXBnejRXTTF3d1NtNS1oRnplbHMxek9ReWlXaTFxWTNERGdEeHVOZXM0UF81Z0FZeWlMVGVsbTZvdzA2SklqcEJBT0JLSmllellkejFQVGpsOHpVRlk1cHVFRWFZb2FtYXdBUEQwb0hCMmI3Nk9XOHU1YlllaHcySTdVTExsdF9tWnViWGtUUEJqalo0M3h5UnViNWZmUXBV0gG0AUFVX3lxTFBRQzRMcnhrb01hVmJYelg0bUIyaWhMZmxmQVdJSW01TTVLN3plX0FyNk1OLURHaEZQQk1uV2pxS2VTTHB6ejBNT2hkTWtlVXdtbzRzdTJGZVZsaERndFNNM002QmdvZDU2WldYVEN4UkpJZnpYM0I4bUtXTHFOMXhObkRMUGNCUVM5em5KSTM5Y3d2a0tQUDVtM00xVTFMTjZSazIzQjEwR2F3NGNGVVNhSGV6Ug?oc=5)
 
 ---
 

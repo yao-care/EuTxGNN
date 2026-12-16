@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Vandetanib. 10 predicted indications."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Vandetanib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Vandetanib?">
-<strong>Vandetanib</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
+<strong>Vandetanib</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Vandetanib with the latest h
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (18)
+
+### [Serum Peptide Signal Distinguished Kidney Cancer From Benign Tumors](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWXl0bFZlblAyZ01DM2k3WFQ0RTdyTGZkcGhSbXNwU2VjMEdkODlQS25UbGRDOWtEalh4N0gxWjJrTkh2UlJOQ0dQYnhpdGJJYjhQS2tiQ09SdWFDMFM2d3lCNHFiSmktRUJlMDFhWGU3a0YxV0lSTE5JQXo2N1JjbnpNRXVMRURtZ0pVR2FmWHNSTTBTMVlB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWXl0bFZlblAyZ01DM2k3WFQ0RTdyTGZkcGhSbXNwU2VjMEdkODlQS25UbGRDOWtEalh4N0gxWjJrTkh2UlJOQ0dQYnhpdGJJYjhQS2tiQ09SdWFDMFM2d3lCNHFiSmktRUJlMDFhWGU3a0YxV0lSTE5JQXo2N1JjbnpNRXVMRURtZ0pVR2FmWHNSTTBTMVlB?oc=5)
+
+---
+
+### [PTTG1 Knockdown Slows ccRCC Cell Growth in Laboratory Studies](https://news.google.com/rss/articles/CBMijwFBVV95cUxOdTVreXhual9ESUJkczRZczVId0prNHQ3SkpadXJ1MXo2RDZOQzMzTDJEMVNZaExHQTc1Nm1BNm5hdjNCV0lrQkJrN3B4MmUwUkFQZExGM2U4LUdHbkpLdDlWMDV4akpRbm51MVpTM21QNHVMTFo0U2JrMnhCTW1fRGNOVUs3Zm01WmNEdHBNbw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ccRCC</span>
+
+<span class="news-basis">Link: “ccRCC” → predicted indication “clear cell renal carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxOdTVreXhual9ESUJkczRZczVId0prNHQ3SkpadXJ1MXo2RDZOQzMzTDJEMVNZaExHQTc1Nm1BNm5hdjNCV0lrQkJrN3B4MmUwUkFQZExGM2U4LUdHbkpLdDlWMDV4akpRbm51MVpTM21QNHVMTFo0U2JrMnhCTW1fRGNOVUs3Zm01WmNEdHBNbw?oc=5)
+
+---
+
+### [Telix resubmits BLA for zirconium-89 girentuximab PET in ccRCC - Urology Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdi11YmdIaDJXS28xZUh0ejQwWk9aT2E0aTNXa3owY0lMU0U5WU1XampFci11YWlneER4aXVWT2k5ME1vWWxfRTliYUMwV0M2RGdxbDdHN0ZVdXczdTJEaExRVFd6OThOb19SZHFrcUZxa1NNNFg2NWNBM20zY0hiU2JKVTJfV2YxMHZma3JIeXNrcjlfd0pvS2lPdjI?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ccRCC</span>
+
+<span class="news-basis">Link: “ccRCC” → predicted indication “clear cell renal carcinoma” (L5)</span>
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdi11YmdIaDJXS28xZUh0ejQwWk9aT2E0aTNXa3owY0lMU0U5WU1XampFci11YWlneER4aXVWT2k5ME1vWWxfRTliYUMwV0M2RGdxbDdHN0ZVdXczdTJEaExRVFd6OThOb19SZHFrcUZxa1NNNFg2NWNBM20zY0hiU2JKVTJfV2YxMHZma3JIeXNrcjlfd0pvS2lPdjI?oc=5)
+
+---
 
 ### [When Tumours Play Hide-and-Seek: Morphological Mimicry in Synchronous Renal Pelvic Urothelial Carcinoma and Clear Cell Renal Cell Carcinoma](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPYURJS3hQODlmVVNRM3ZLVnhwNnRjQ1ZjQmkwSVNnNkEtYkFRbDl2dVZ0THdocENETzQ1RmZSVHFIenFxWUpWUXZmMEE3TVZ0aW9tTTV2THNKeF9FSmJmNTExVTBGNlF2ZHhoMk1hYUxoZ1R3M3VQMnBCOUk0MHdoMldqaWVvQ2d1Z2NpZVQzdlpNVUViRFZTSElXX01VZzh5cUM4QzM4SU1kblYyS2E4b0FtYnI4Ukp0T21fSElLYlhLdUtuR0tmVnU2VnVGczdqS0NOcFhQTW93YkJoYmFiWm01VHdwX0FodFRTUVdrY042Qzk0aWRIMENNQmNfTFEtNm15Mm5vZFM?oc=5)
 

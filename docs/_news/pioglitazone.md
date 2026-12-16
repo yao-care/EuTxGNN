@@ -43,6 +43,36 @@ This page combines the AI-predicted indications for Pioglitazone with the latest
 
 ## Related News (50)
 
+### [Un fármaco para la diabetes también podría ayudar con los problemas de insuficiencia cardíaca - Muy Interesante](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSldMNjliY2x0Y2tSamRHenNRb01EalhLcndPQnpqczkxcWFTZ3I1emNhUkoyeDVmTmFRNG02a2FyVV9kOTZXdUJ3X3JWZkFHaWNBM3RzWHAwbXlmSEU5UEpYOUptT21mZ0RVamtoTFNTejVHX1ZKVVFSRkdMMG5FTlp3emRqMUtU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Muy Interesante](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSldMNjliY2x0Y2tSamRHenNRb01EalhLcndPQnpqczkxcWFTZ3I1emNhUkoyeDVmTmFRNG02a2FyVV9kOTZXdUJ3X3JWZkFHaWNBM3RzWHAwbXlmSEU5UEpYOUptT21mZ0RVamtoTFNTejVHX1ZKVVFSRkdMMG5FTlp3emRqMUtU?oc=5)
+
+---
+
+### [Blutzucker messen ohne Diabetes: Forscher warnen vor falschen Schlüssen - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiswFBVV95cUxNR29zbmhDNkhZUE1FaE94ZFJqZDZXMEJBT0hLWFdOeHhSLTJlVnVMM1huaUYxOS1pRmMyV3VfTmcxQ2toUGZyQXJnR01pYlAtWl9NRWRUUFBNNkphTHNld0hodnhLS1hqdkM4aklIUzFKeW42cy16a2ZzMnFRZHpoN2lMS0NmMXVmZVoydDNuNnJfVHNvankxRWlHeWd0ZUpPMjRSQ2NqdFZ6X3NZYXZVd2V4OA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiswFBVV95cUxNR29zbmhDNkhZUE1FaE94ZFJqZDZXMEJBT0hLWFdOeHhSLTJlVnVMM1huaUYxOS1pRmMyV3VfTmcxQ2toUGZyQXJnR01pYlAtWl9NRWRUUFBNNkphTHNld0hodnhLS1hqdkM4aklIUzFKeW42cy16a2ZzMnFRZHpoN2lMS0NmMXVmZVoydDNuNnJfVHNvankxRWlHeWd0ZUpPMjRSQ2NqdFZ6X3NZYXZVd2V4OA?oc=5)
+
+---
+
+### [Nierenfunktion sagt Risiko des Herztodes vorher](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMEpFZHpMU0Uza0E4ZXZLVWx5V3oxWE5QMzBzcEt2aXRUYmd1ejlHVmpGbUdCalNQNlVaNE1PdG93NWR1SDdpbVJGTHRub2xZb0k1R0V5aG53MXh1WkhCYTV5ckV0RVNKWFpUZjB0ZEx0b3FGYU1SU3JkbVRrd0R0dWNZakFsVEkwRkgwMA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [pressetext](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMEpFZHpMU0Uza0E4ZXZLVWx5V3oxWE5QMzBzcEt2aXRUYmd1ejlHVmpGbUdCalNQNlVaNE1PdG93NWR1SDdpbVJGTHRub2xZb0k1R0V5aG53MXh1WkhCYTV5ckV0RVNKWFpUZjB0ZEx0b3FGYU1SU3JkbVRrd0R0dWNZakFsVEkwRkgwMA?oc=5)
+
+---
+
 ### [5 einfache Gewohnheiten, die helfen, den Blutzucker zu kontrollieren und Diabetes vorzubeugen.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQc1VoUEdobGpSV0g4dmhIYkxTcnROMGNPaDRkOURrVVF3QnQxdnMwR01TdVFXVWU4LV8zWEYtcjNnNl9keHFIMlNfVWQ4Y1NJVkkwSkxVMmtfaXJiX0NDTmk5a25PZ19lSkpzbW52OHdUREt5Szg0UEU0amUtRklOTjNJcXhERDRxQ2NnbTN2MTBVbV9uN0hlaHlyQQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">diabetes</span>
@@ -70,6 +100,16 @@ Source: [Journalmed.de](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcVp
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [The Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbnI3blJsNzNOTnpmREQteWVpWmJvdVNMU292MFo2Y3lMMGZKQTVOMHFYX2NnOG5lT3R4VW1DQS1RZUxPaHI3SFJnT1padGtmTGJfdEhoNFUzV0xKMVFmZjBiQjhLcDJad1p5Vll1R2xNYm5DNjlELVZrOUFGaXI3S1gtZmNQaEhFcUdZWnVsOTNveXRsVFV2T0RraHQ?oc=5)
+
+---
+
+### [La guía 2027 de la Asociación Americana de la Diabetes amplía el uso de los sensores de glucosa desde el diagnóstico de la diabetes](https://news.google.com/rss/articles/CBMilAJBVV95cUxNOHZaNUpwU2YwUTN6QlFwNVBsRjhtVVhEb0Q3eC1wS2pwZ29qV3B3TFlOMldyMlZac2gxNnI5bkZYN3ItazZyRmktNVlicGVhZWhWZFNyclJQcU84SG1zT0szV3REbERoTEtqS290ZlRwMmVkalhuTDRyXzFpYjBTbVBzZk9Icm1IQ0pSdlg1UXRvWk1XUWdnRlM4TlFNN0ttSzQwMTFCOE0zeTBuZUtfd1Y3azFJek1MOHRPX19BOUhFVFN4V1RVQnFLZWhOVjMzWW8zalBBNHNGRndoaGVua3Z6RzFuQ2JwNFBRVWdkbzV6Q0RKUG1BX3NQNE0yRnBpSHFKTlk1ZHpYMUVwWFZ1a09sRDU?oc=5)
+
+2026-12-15 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Infodiabético](https://news.google.com/rss/articles/CBMilAJBVV95cUxNOHZaNUpwU2YwUTN6QlFwNVBsRjhtVVhEb0Q3eC1wS2pwZ29qV3B3TFlOMldyMlZac2gxNnI5bkZYN3ItazZyRmktNVlicGVhZWhWZFNyclJQcU84SG1zT0szV3REbERoTEtqS290ZlRwMmVkalhuTDRyXzFpYjBTbVBzZk9Icm1IQ0pSdlg1UXRvWk1XUWdnRlM4TlFNN0ttSzQwMTFCOE0zeTBuZUtfd1Y3azFJek1MOHRPX19BOUhFVFN4V1RVQnFLZWhOVjMzWW8zalBBNHNGRndoaGVua3Z6RzFuQ2JwNFBRVWdkbzV6Q0RKUG1BX3NQNE0yRnBpSHFKTlk1ZHpYMUVwWFZ1a09sRDU?oc=5)
 
 ---
 
@@ -240,6 +280,16 @@ Source: [Diario de Noticias de Álava](https://news.google.com/rss/articles/CBMi
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5)
+
+---
+
+### [Wenn Sie die Mahlzeiten in dieser Reihenfolge einnehmen, kann dies helfen, den Blutzucker besser zu kontrollieren.](https://news.google.com/rss/articles/CBMijwFBVV95cUxOVzNhZUI4Qi16OUJSbzRVaWlwUzl0VG5TeFNRRnJvcWFTQTVzZVFqTnNvZ2YtQlRCQ0Y3TENFMXhwSXYyNTBnYXlOUnZHdkY2UndfLXZBN3VYMVRpX003OFhWNmxiX0Jyd1JXOTRoakJPTEY1bG9QNzJOaElrWmlLdW40Qmc5TE9FclFJdFZMbw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxOVzNhZUI4Qi16OUJSbzRVaWlwUzl0VG5TeFNRRnJvcWFTQTVzZVFqTnNvZ2YtQlRCQ0Y3TENFMXhwSXYyNTBnYXlOUnZHdkY2UndfLXZBN3VYMVRpX003OFhWNmxiX0Jyd1JXOTRoakJPTEY1bG9QNzJOaElrWmlLdW40Qmc5TE9FclFJdFZMbw?oc=5)
 
 ---
 
@@ -490,56 +540,6 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [T-Online](https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEdjVHAtR3NWVWhLSGxyalM2dkd5MVpxaTVWVmd5Y1BTZGxjYXdqMWpoQ21qQ0pnYXBhU1V2cHYzazZ5WXVNejU4Ull4LUtBTzJmek1VajVjRnlBWkFIbWVBejljZEgwdXlVS0N6VmpOSS1GaDRsUGVEU2FPZzc5b1EwNThpc29OMTZlcjlsSFVCS19kQ2t5dWplNlZDdGc2bzVlMnpoRUQ1QTJZb2Jva3A1Z19rdXVRYk5OTzdpNTJmbWhBY3c?oc=5)
-
----
-
-### [Arranca el programa ‘Hablemos de diabetes’ para acercar la ciencia a los pacientes](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQkxfSDZmZ2duVzF2OHUyWjR0WnktTnVyc1l0T0VzX0NlbDVIWFgxUmJJbkJYVWxUaDVQWEtiUlFoTXpKbFhJWTZmZ0xQT2RSNTBjeHdZSWlMLVQtWFo4MlpDdTM1WFJGOTBseGNhN201eW5nNEJCUGs4NWdIRUQzZWRMOUd4c3p1eXJDTzAzbTdxbjRBTDc5U0FXS045NlYzMXFXcXZGY1gzZkROcGNZMQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Servimedia](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQkxfSDZmZ2duVzF2OHUyWjR0WnktTnVyc1l0T0VzX0NlbDVIWFgxUmJJbkJYVWxUaDVQWEtiUlFoTXpKbFhJWTZmZ0xQT2RSNTBjeHdZSWlMLVQtWFo4MlpDdTM1WFJGOTBseGNhN201eW5nNEJCUGs4NWdIRUQzZWRMOUd4c3p1eXJDTzAzbTdxbjRBTDc5U0FXS045NlYzMXFXcXZGY1gzZkROcGNZMQ?oc=5)
-
----
-
-### [Damascus eye center offers free diabetic retinopathy screenings](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BNWNBS1FOUDJBUms4bG81Sk9sUG4yVXNVSEQtT1RPSDhZZ3FCS3MyRWZtSkhkdjhlVGRpRGJ5V0xmcmg1NFdvTQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic retinopathy</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [سانا](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BNWNBS1FOUDJBUms4bG81Sk9sUG4yVXNVSEQtT1RPSDhZZ3FCS3MyRWZtSkhkdjhlVGRpRGJ5V0xmcmg1NFdvTQ?oc=5)
-
----
-
-### [Therapieentscheidungen bei Typ-2-Diabetes und Adipositas - Medical Tribune](https://news.google.com/rss/articles/CBMipwFBVV95cUxNcTlqMVhhalpRanNGWGYzQTdCWTZPeTN4bVBNWDhOT2MzelBVWDZ5aExxRFlxcmRNZGs4bzZfWFAxOHRKNFdyZ0VHbC1qQXVjOF9UTUtYMzFudXppRm5wLVIxczQtemE2Z1llZ01NUWlfMnZtYW12c0dqTlk2eC1pX3ZPdFdLSkh2MEtBVEZmSEVJZnVyaTg1aWdlQWo2M3ljUVl6LUw5cw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Medical Tribune](https://news.google.com/rss/articles/CBMipwFBVV95cUxNcTlqMVhhalpRanNGWGYzQTdCWTZPeTN4bVBNWDhOT2MzelBVWDZ5aExxRFlxcmRNZGs4bzZfWFAxOHRKNFdyZ0VHbC1qQXVjOF9UTUtYMzFudXppRm5wLVIxczQtemE2Z1llZ01NUWlfMnZtYW12c0dqTlk2eC1pX3ZPdFdLSkh2MEtBVEZmSEVJZnVyaTg1aWdlQWo2M3ljUVl6LUw5cw?oc=5)
-
----
-
-### [Proteggere i più piccoli dai virus: la ricerca parte dal latte materno e chiude aiuto per gli studi - La Stampa](https://news.google.com/rss/articles/CBMi6wFBVV95cUxObTJLU1dOSE5BTFZkU1RmdzVUUTBtdi15OU9qS2ZJd1VMU2pCUUZlVzQ5UzV2Yi0wQnB4bXU0SzhDU1JqZTdOdnZ6WG1lWVZ1VzRCQ3JKQzZscF9INGZQZW1KSm5oS1VkZjBsWmwyaDN1MzBDcnljaDVyOEtoVVU5NWZrMGk2eEVRdG9jM3RpR2lZQ2hfbDQ5WWR2cjBna3QxbjJHTVgxdmh4cFc3aTVPa3FhRUgybkVzUW04YlVCSDRDZGRjM1ptdGxfR2RZd1oxdEs5M2lMbDJHZ1RiaEFJVHFtSGJUTVJyWHRV?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [La Stampa](https://news.google.com/rss/articles/CBMi6wFBVV95cUxObTJLU1dOSE5BTFZkU1RmdzVUUTBtdi15OU9qS2ZJd1VMU2pCUUZlVzQ5UzV2Yi0wQnB4bXU0SzhDU1JqZTdOdnZ6WG1lWVZ1VzRCQ3JKQzZscF9INGZQZW1KSm5oS1VkZjBsWmwyaDN1MzBDcnljaDVyOEtoVVU5NWZrMGk2eEVRdG9jM3RpR2lZQ2hfbDQ5WWR2cjBna3QxbjJHTVgxdmh4cFc3aTVPa3FhRUgybkVzUW04YlVCSDRDZGRjM1ptdGxfR2RZd1oxdEs5M2lMbDJHZ1RiaEFJVHFtSGJUTVJyWHRV?oc=5)
-
----
-
-### [Diabetes study reveals the hidden cost of keeping blood sugar too steady - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9tMHh1amM2N2x3OHFaVnIxQ19QOEJQV0lFRXVYTGt0RVpvd055ZnRERUozbFNveHFiQ1poZjR6SFQzUTdHSkJVTE5BQVh3Sl9fQTR3VjRkV1FTaGtXWXhjZnIxaDJpem8zNGtuLUxkMA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9tMHh1amM2N2x3OHFaVnIxQ19QOEJQV0lFRXVYTGt0RVpvd055ZnRERUozbFNveHFiQ1poZjR6SFQzUTdHSkJVTE5BQVh3Sl9fQTR3VjRkV1FTaGtXWXhjZnIxaDJpem8zNGtuLUxkMA?oc=5)
 
 ---
 

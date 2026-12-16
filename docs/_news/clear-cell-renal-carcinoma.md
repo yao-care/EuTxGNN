@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "clear cell renal cell carcinoma (clear cell renal carcinoma) News"
+title: "ccRCC (clear cell renal carcinoma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about clear cell renal cell carcinoma (clear cell renal carcinoma). 6 articles, 2 related drugs."
+description: "Health news about ccRCC (clear cell renal carcinoma). 8 articles, 2 related drugs."
 permalink: /news/clear-cell-renal-carcinoma/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
-# clear cell renal cell carcinoma (clear cell renal carcinoma) News
+# ccRCC (clear cell renal carcinoma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about clear cell renal cell carcinoma (clear cell renal carcinoma)?">
-<strong>clear cell renal cell carcinoma (clear cell renal carcinoma)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about ccRCC (clear cell renal carcinoma)?">
+<strong>ccRCC (clear cell renal carcinoma)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “clear cell renal cell carcinoma” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “ccRCC” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “clear cell renal cell 
 </ul>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [PTTG1 Knockdown Slows ccRCC Cell Growth in Laboratory Studies](https://news.google.com/rss/articles/CBMijwFBVV95cUxOdTVreXhual9ESUJkczRZczVId0prNHQ3SkpadXJ1MXo2RDZOQzMzTDJEMVNZaExHQTc1Nm1BNm5hdjNCV0lrQkJrN3B4MmUwUkFQZExGM2U4LUdHbkpLdDlWMDV4akpRbm51MVpTM21QNHVMTFo0U2JrMnhCTW1fRGNOVUs3Zm01WmNEdHBNbw?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxOdTVreXhual9ESUJkczRZczVId0prNHQ3SkpadXJ1MXo2RDZOQzMzTDJEMVNZaExHQTc1Nm1BNm5hdjNCV0lrQkJrN3B4MmUwUkFQZExGM2U4LUdHbkpLdDlWMDV4akpRbm51MVpTM21QNHVMTFo0U2JrMnhCTW1fRGNOVUs3Zm01WmNEdHBNbw?oc=5)
+
+---
+
+### [Telix resubmits BLA for zirconium-89 girentuximab PET in ccRCC - Urology Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdi11YmdIaDJXS28xZUh0ejQwWk9aT2E0aTNXa3owY0lMU0U5WU1XampFci11YWlneER4aXVWT2k5ME1vWWxfRTliYUMwV0M2RGdxbDdHN0ZVdXczdTJEaExRVFd6OThOb19SZHFrcUZxa1NNNFg2NWNBM20zY0hiU2JKVTJfV2YxMHZma3JIeXNrcjlfd0pvS2lPdjI?oc=5)
+
+2026-12-15
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdi11YmdIaDJXS28xZUh0ejQwWk9aT2E0aTNXa3owY0lMU0U5WU1XampFci11YWlneER4aXVWT2k5ME1vWWxfRTliYUMwV0M2RGdxbDdHN0ZVdXczdTJEaExRVFd6OThOb19SZHFrcUZxa1NNNFg2NWNBM20zY0hiU2JKVTJfV2YxMHZma3JIeXNrcjlfd0pvS2lPdjI?oc=5)
+
+---
 
 ### [When Tumours Play Hide-and-Seek: Morphological Mimicry in Synchronous Renal Pelvic Urothelial Carcinoma and Clear Cell Renal Cell Carcinoma](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPYURJS3hQODlmVVNRM3ZLVnhwNnRjQ1ZjQmkwSVNnNkEtYkFRbDl2dVZ0THdocENETzQ1RmZSVHFIenFxWUpWUXZmMEE3TVZ0aW9tTTV2THNKeF9FSmJmNTExVTBGNlF2ZHhoMk1hYUxoZ1R3M3VQMnBCOUk0MHdoMldqaWVvQ2d1Z2NpZVQzdlpNVUViRFZTSElXX01VZzh5cUM4QzM4SU1kblYyS2E4b0FtYnI4Ukp0T21fSElLYlhLdUtuR0tmVnU2VnVGczdqS0NOcFhQTW93YkJoYmFiWm01VHdwX0FodFRTUVdrY042Qzk0aWRIMENNQmNfTFEtNm15Mm5vZFM?oc=5)
 

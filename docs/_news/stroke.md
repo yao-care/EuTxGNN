@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Schlaganfall (stroke) News"
+title: "ictus (stroke) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Schlaganfall (stroke). 50 articles, 1 related drugs."
+description: "Health news about ictus (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
 last_modified_at: 2026-12-16
 ---
 
-# Schlaganfall (stroke) News
+# ictus (stroke) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Schlaganfall (stroke)?">
-<strong>Schlaganfall (stroke)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about ictus (stroke)?">
+<strong>ictus (stroke)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Schlaganfall” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “ictus” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,30 @@ This page brings together the latest health news about “Schlaganfall” and li
 </div>
 
 ## Related News (50)
+
+### [Los cardiólogos piden integrar la vacuna antigripal como escudo frente a infartos e ictus - Redacción Médica](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbkowTlUzYlE4ZTNBWUk1WHBYaTQxQTJqYTRDWmxubXFxMEJlaFdkNVN2bk94aDdZdEFxblRPOXVwYUJ2bWVMMXdfUFM3Z1BTQ2lNVlVZX1RMOFZkZXc2TWRXR09QNW95bTNjZUd6VzY1M1VUWXJ2d2Uza1NiR2VESkQwZFVGN0VKd21fd3RzeWNHVS1IZHJTcll5ZVpTSGNveFpuLUo2NHA0RHJJeUpLSm1jWFRtNWJpVVZBMW1mbnV0b1lCNDRTUTVyUkdwaEU2anVycU9DOWNaTXY5eE5CU2gxZGM5SjVvR2RtT3AtcXTSAfYBQVVfeXFMT3NvQzVSUjZUTzJPSmRyNjE1Z2lPNzlOOEZIWE1EU1ZMQlF2ZDZGcV91RkpaVDhxVkZFVnFSTUhoMW9GN0pCT1J1T05wZ3psUkhrdE93dmtDM0phdXFGM29McURNQU5zTUgtOVoyXzZYbW1BWlN4MzRvLVBiWnF3T0JZVnc2UFh6Q0ZNZ3hjaENSYVZWbFlnR3pVV1h6ZDcwVUtFWnY4ek5JNzhnRGFkYnNTTlBPck1GSlNIUFI0ZmloOHFMVVpSRDA4TW9zQXNmd29PSllnYW9PdGdOYUFBX1ItaUhSOXBQTEt1bHZ0S3FRTnUwVmV3?oc=5)
+
+2026-12-16
+
+Source: [Redacción Médica](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbkowTlUzYlE4ZTNBWUk1WHBYaTQxQTJqYTRDWmxubXFxMEJlaFdkNVN2bk94aDdZdEFxblRPOXVwYUJ2bWVMMXdfUFM3Z1BTQ2lNVlVZX1RMOFZkZXc2TWRXR09QNW95bTNjZUd6VzY1M1VUWXJ2d2Uza1NiR2VESkQwZFVGN0VKd21fd3RzeWNHVS1IZHJTcll5ZVpTSGNveFpuLUo2NHA0RHJJeUpLSm1jWFRtNWJpVVZBMW1mbnV0b1lCNDRTUTVyUkdwaEU2anVycU9DOWNaTXY5eE5CU2gxZGM5SjVvR2RtT3AtcXTSAfYBQVVfeXFMT3NvQzVSUjZUTzJPSmRyNjE1Z2lPNzlOOEZIWE1EU1ZMQlF2ZDZGcV91RkpaVDhxVkZFVnFSTUhoMW9GN0pCT1J1T05wZ3psUkhrdE93dmtDM0phdXFGM29McURNQU5zTUgtOVoyXzZYbW1BWlN4MzRvLVBiWnF3T0JZVnc2UFh6Q0ZNZ3hjaENSYVZWbFlnR3pVV1h6ZDcwVUtFWnY4ek5JNzhnRGFkYnNTTlBPck1GSlNIUFI0ZmloOHFMVVpSRDA4TW9zQXNmd29PSllnYW9PdGdOYUFBX1ItaUhSOXBQTEt1bHZ0S3FRTnUwVmV3?oc=5)
+
+---
+
+### [Herpes Zoster (fuoco di Sant'Antonio), i cardiologi: vaccinarsi per proteggere anche il cuore - Corriere della Sera](https://news.google.com/rss/articles/CBMimgJBVV95cUxPN2tIbjZoeUZ5X3V5ZnRXM1BNYzl4a0M4MEZGWGxDRzlzS2NiNzVISk9lZTFzUFppVjZUcS1Kd1d2S1ZhcXhKMFlleENGVzl0QmJmaENCbDRuaWUxUmtSaFpBSWNDbVZNRVdSbWNfNlhNRXNRTVFEaVRRVVpBVVBvSm9WUlRReVAzamprdG5qa2Nld01xRHFReWlLM0VvMjBQOWpxZjN5bFY0R1pBaXFkSkg5NmtYTTd5aXQ2S24yUk5LTEVBTl9KVThvdXZJdkVSd3RPOU1zMVFjM29LZmNGcnZDelZ6X2QtUVRhZ1h6WnJsYVFnRXVETnlGSFI1MlowaVhoT3hvZnhZWnRnZWo3TDVYTWNueHVBOXfSAZ8CQVVfeXFMUDRTa09BU0RGQUR6SGlvM2FvQTdVM2VvZTdXaE5OWnVvVFUyUWxfSTVhSEF0QjVXWE9iekZ6TVhHdDhHS280WUpBaWNuZldObDNkNFY1cVNQdUF3MDhiem5XcVdtOHQ3cU9GVUtjdy0xNFN6anBMbWpGYnV6YkxodTNoQUVvVV9oRE5FRWplOHB6ZmJaaWhqWXlBTGNDV2VPa3ozdjM5T2N2OEk4NWRzWkpBS3FmSlNpT1FvUzVPZ2REaXRmckY3OVBxMW9YY0J1SmlZdFh1eXlac1V2SzY2dHRrSm1rMkFWY2RnUUFHUjBYVGRITG41WUMwcnZ3MGE1TFdIT3hCb0RSdHp6d2tmaldRN0ZfTjVUejdYS3lrX0U?oc=5)
+
+2026-12-16
+
+Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMimgJBVV95cUxPN2tIbjZoeUZ5X3V5ZnRXM1BNYzl4a0M4MEZGWGxDRzlzS2NiNzVISk9lZTFzUFppVjZUcS1Kd1d2S1ZhcXhKMFlleENGVzl0QmJmaENCbDRuaWUxUmtSaFpBSWNDbVZNRVdSbWNfNlhNRXNRTVFEaVRRVVpBVVBvSm9WUlRReVAzamprdG5qa2Nld01xRHFReWlLM0VvMjBQOWpxZjN5bFY0R1pBaXFkSkg5NmtYTTd5aXQ2S24yUk5LTEVBTl9KVThvdXZJdkVSd3RPOU1zMVFjM29LZmNGcnZDelZ6X2QtUVRhZ1h6WnJsYVFnRXVETnlGSFI1MlowaVhoT3hvZnhZWnRnZWo3TDVYTWNueHVBOXfSAZ8CQVVfeXFMUDRTa09BU0RGQUR6SGlvM2FvQTdVM2VvZTdXaE5OWnVvVFUyUWxfSTVhSEF0QjVXWE9iekZ6TVhHdDhHS280WUpBaWNuZldObDNkNFY1cVNQdUF3MDhiem5XcVdtOHQ3cU9GVUtjdy0xNFN6anBMbWpGYnV6YkxodTNoQUVvVV9oRE5FRWplOHB6ZmJaaWhqWXlBTGNDV2VPa3ozdjM5T2N2OEk4NWRzWkpBS3FmSlNpT1FvUzVPZ2REaXRmckY3OVBxMW9YY0J1SmlZdFh1eXlac1V2SzY2dHRrSm1rMkFWY2RnUUFHUjBYVGRITG41WUMwcnZ3MGE1TFdIT3hCb0RSdHp6d2tmaldRN0ZfTjVUejdYS3lrX0U?oc=5)
+
+---
+
+### [Herzinfarkt und Schlaganfall: Studie zeigt Warnsignale schon 30 Jahre vor der Erkrankung - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS0hFZjlOdFc1VERNSDhCZENvVENaTGhMQlNJVG9MeWYyblh2dW9ZdnFGLTlsN3N3M0ppbDkyMG9DQ010dWdEaENPX1FvbDMyLXoxT2FHanRQSWZVVXItVnY1SHl2T2UtT0YwWFVpNVhIcnlSellWS0pRbXhLYlRia2REbnNpYkFFWHhNeDNCWWQ0TFRldGJkT3lZZVB2SXdGbnBsRUlreENiUE9UNzgyOU1FQmtFa2hPYXQyUmpyT0tVbmtZQVZQdQ?oc=5)
+
+2026-12-16
+
+Source: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS0hFZjlOdFc1VERNSDhCZENvVENaTGhMQlNJVG9MeWYyblh2dW9ZdnFGLTlsN3N3M0ppbDkyMG9DQ010dWdEaENPX1FvbDMyLXoxT2FHanRQSWZVVXItVnY1SHl2T2UtT0YwWFVpNVhIcnlSellWS0pRbXhLYlRia2REbnNpYkFFWHhNeDNCWWQ0TFRldGJkT3lZZVB2SXdGbnBsRUlreENiUE9UNzgyOU1FQmtFa2hPYXQyUmpyT0tVbmtZQVZQdQ?oc=5)
+
+---
 
 ### [Shingles: increased risk of heart attack and stroke; new studies on vaccines - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd2ZKbU9SZ3dGRFVDcWZrWXRwVGw1NjFKMENwQXI4X2IzN0p2ajNsTTBKNUd0cFZNVHZ5a04tVWhnUFJ6MU1BaHRfa0F4NDlxUFFRVEwwd0NvS183U0JSNkttbUZhMGJLaU5mam16VkIxOWtKRnZERDU2Z2FpNi1ISG9vdnotUlNPQmpQN2RldTdZZDhtS2tYcEZrbzFQZFlkdkw3X0RsLVVxdw?oc=5)
 
@@ -61,6 +85,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNY
 2026-12-15
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxQbU5aaElsTjhIVTRxdHZYc0JxcUhnb0lfS0RBSVdlb0xzWVBfYkNlamhQMktEMlhLTFRrSzhwTzl6WEJvUjB5REtNVE02RUxXMmc3cFk0QzRyMndSWXVYWm85RlJxUUxNZXVYVlhhbHZ0VTFEY0xiMUFRSF9qVGo0NFFWVDNrY24wZmxqUjlDVEJ2RWhZbU5MSERWWnFLWkE2d2ZDTA?oc=5)
+
+---
+
+### [‘I had to adjust to a life I never expected’: Newry woman who suffered stroke at 20 hails charity that helped her recover - Belfast Telegraph](https://news.google.com/rss/articles/CBMinAJBVV95cUxONTF4ZXRTdFJJRkl1czQ2Q1BrQ1JIZnlkQlpodkl0VkNxcTBaQ0xpcFFFUE5VS3liY3ZzMGpEVzdIVlRldThwSldTV0JIeEcwWkJFcGN5VHdTMTJvakdJUFVKZkVIandFYXFpX3BCcW9qeXZabE1OUjQxakFKNXJYZkd5LXQwTk1mN3owRkl3anc1QmJYdlpXdkl5V0NsUlRvaGsyZXVVaFJyaXpTbVlOT3N2eXVSVXBQeXJZcWVYS1FvRFp0TjZ0a0szN08wUS1vazdleG9BRm5ZdDU4VGpXWHVtTUlTX1JBck1BRFRpT2x2ZzBjeC1LREg3LXJQOXR6OFplYXZiVG1YTEFJTjJuZ1doenlidy13XzM3ag?oc=5)
+
+2026-12-15
+
+Source: [Belfast Telegraph](https://news.google.com/rss/articles/CBMinAJBVV95cUxONTF4ZXRTdFJJRkl1czQ2Q1BrQ1JIZnlkQlpodkl0VkNxcTBaQ0xpcFFFUE5VS3liY3ZzMGpEVzdIVlRldThwSldTV0JIeEcwWkJFcGN5VHdTMTJvakdJUFVKZkVIandFYXFpX3BCcW9qeXZabE1OUjQxakFKNXJYZkd5LXQwTk1mN3owRkl3anc1QmJYdlpXdkl5V0NsUlRvaGsyZXVVaFJyaXpTbVlOT3N2eXVSVXBQeXJZcWVYS1FvRFp0TjZ0a0szN08wUS1vazdleG9BRm5ZdDU4VGpXWHVtTUlTX1JBck1BRFRpT2x2ZzBjeC1LREg3LXJQOXR6OFplYXZiVG1YTEFJTjJuZ1doenlidy13XzM3ag?oc=5)
 
 ---
 
@@ -109,14 +141,6 @@ Source: [Tgcom24](https://news.google.com/rss/articles/CBMinAFBVV95cUxQeGJ6NV9md
 2026-12-13
 
 Source: [Diario de Noticias de Álava](https://news.google.com/rss/articles/CBMimwFBVV95cUxOOEJISkY3R2VTSnVSTDdlWkVldFFkNktobXpERE8wSW51SEIzaWtZRnF5YjJfc2FqWmhveEdOd1hBTHo1aWVpVUdXbTNxS01RSjB2Mmp6UWJDXzVhYWFQTDg4NV91eDg4VWs3azA0NUpYanhqVDExdkRQcDlZb1hCRXJfQm9vbkJqM0M1TmdZMGhvVURRa0tTU3BPTdIBoAFBVV95cUxQWTBKblhsNkVJSTh6Rmw4aWRZU2xMSHNjX3VXcll5RHVNTGVUWm52TWdMb0U3SVd6QWZKZEhScy1HNUxyY3ZVWkU2S2F4RFAxU3NfdTNvN29FQmVYVUlta2lRZW8tcTRrcUtxVXpHTE1IRFhfOERRUUFlb0gxWnNmNGJxQVY4NjV0dkJlOWpfZkM2V1VQSXNrc1FEalZ2VU9L?oc=5)
-
----
-
-### [Hypertension : 5 idées de recettes festives pour se faire plaisir pendant les fêtes](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNEJzV3ZFSjJhNGt1NnRIZWVFMEkyUjNSQmZLc3k0TXZMSUhKb3BmWDB4eFFXc1VTLUVsWFg0dldneG1Yckx3R1FGTXQtY2tWNDZhRFY2QkxkRnBDSWMwMXF4MmszZlJpa0xKbWFfMDhKeWFsQk9pYzdJeXZKS3JfWFMyQjRmekJHZXZsTFpoaGg2T29FQWFubl9vUk43enJSZlFkRHB4ZkZlU21jQ0N6cm1wY0JicE1NZ2dj?oc=5)
-
-2026-12-13
-
-Source: [CNews](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNEJzV3ZFSjJhNGt1NnRIZWVFMEkyUjNSQmZLc3k0TXZMSUhKb3BmWDB4eFFXc1VTLUVsWFg0dldneG1Yckx3R1FGTXQtY2tWNDZhRFY2QkxkRnBDSWMwMXF4MmszZlJpa0xKbWFfMDhKeWFsQk9pYzdJeXZKS3JfWFMyQjRmekJHZXZsTFpoaGg2T29FQWFubl9vUk43enJSZlFkRHB4ZkZlU21jQ0N6cm1wY0JicE1NZ2dj?oc=5)
 
 ---
 
@@ -405,30 +429,6 @@ Source: [MONCLOA.COM](https://news.google.com/rss/articles/CBMi-wFBVV95cUxONWlHa
 2026-12-08
 
 Source: [AOL.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE1GbkU5cTNSZG9tN1NiS2gzNy0zcEpSWmppekpfU0ZSbURMZmxlZ1BfRTN4aWxKRFpBU25wazZ2RkxaZXVwdTNVZlRmUVBodmRQZHpaZER2Q1BtLV93OWdDdTVzOWFENDVLMlotZ1RET1FxU0o3S0NxX05DNUhlZw?oc=5)
-
----
-
-### [Sen. Chris Murphy says he's going to 'be alright' after stroke - USA Today](https://news.google.com/rss/articles/CBMipgFBVV95cUxOVExZNDJCa3JKQWg3NThsWk9KZTBFcm9nMWl3WDZyNXZZZWVCdE91UjN4MWp4VnFUclZEREN1ZkZGSHdwb2FGeUYxYnpraVJXUVlhRE9yUFVHdlc1aG92Wk9xOWVqOEVkUTYzb3VGVU9CdkFabEx1ZlpENjgtUmc1cWNScDk4d0oxdzdjRVppSDROdGg3X1FuZkZQdHdSX2xKM2xwWFBn?oc=5)
-
-2026-12-08
-
-Source: [USA Today](https://news.google.com/rss/articles/CBMipgFBVV95cUxOVExZNDJCa3JKQWg3NThsWk9KZTBFcm9nMWl3WDZyNXZZZWVCdE91UjN4MWp4VnFUclZEREN1ZkZGSHdwb2FGeUYxYnpraVJXUVlhRE9yUFVHdlc1aG92Wk9xOWVqOEVkUTYzb3VGVU9CdkFabEx1ZlpENjgtUmc1cWNScDk4d0oxdzdjRVppSDROdGg3X1FuZkZQdHdSX2xKM2xwWFBn?oc=5)
-
----
-
-### [Sen. Chris Murphy Says He'll Be a "Better Senator" in First Public Update Since His Stroke - Wide Open Country](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT0RVWk1yLXpyZi1wMVdiajdyUTRTNmVXNjFKVmpreEw4YzJtcEgwSWtqdXJFOFVnQzZSSGFCOUd1Vndqb2FQZlRxemJYVGFtb2RWVlBld08xSXB1MXQzbnpIWGUxaTQ2akFvdjNnVnh5SFB5dWhha3Q4VUF2cThJNDRIamhpcFVkNGJWMlNGbzRmTkQ5Vm82MWFUTWFVcFZBcXlRUzZXc3A2ZWZlaGhVRW9ET2ZWQ0FmcnU4?oc=5)
-
-2026-12-08
-
-Source: [Wide Open Country](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT0RVWk1yLXpyZi1wMVdiajdyUTRTNmVXNjFKVmpreEw4YzJtcEgwSWtqdXJFOFVnQzZSSGFCOUd1Vndqb2FQZlRxemJYVGFtb2RWVlBld08xSXB1MXQzbnpIWGUxaTQ2akFvdjNnVnh5SFB5dWhha3Q4VUF2cThJNDRIamhpcFVkNGJWMlNGbzRmTkQ5Vm82MWFUTWFVcFZBcXlRUzZXc3A2ZWZlaGhVRW9ET2ZWQ0FmcnU4?oc=5)
-
----
-
-### [U.S. Sen. Chris Murphy Leaves Rehab Center After Suffering Stroke](https://news.google.com/rss/articles/CBMipgFBVV95cUxORFBIU09QMEdvRWJBMEFpRHZJY25GUE0wRi15U2p6cW90cmFpN2ctOEpYbGgzUC1TZnVBZnU2M0h3ZWVFQmUtb0JfQnFvZ3VTaEw1TmY0SGFQaDVSRFdTYThpc1cwTjF3MHN0MTd4M0JxbktNVG9uU19oWkdsYy1MS1I2akJTLWR1WU5tUlBNOWk2QWRJREQzdDJrM294MVMyZFN0dzZ30gG3AUFVX3lxTE1IVndmeTNCUVBPRDg2MmU0UmdpRHhMOFNUNkU0ODVRanBEd1BEc3pJa180WVdJOHBDSHRoQWlDOWdkMk9vSlB3ZWdrTENVWmpZczhvcTlSdkpON05HaU9Jcktpb3JpaHJsNkdvUEIxSjRHQnJhRmhiY2dEZHg1VnVXMm1tTXB4Zzd6aUtDbzRPQ2FmTVJWdV84ak91WFRfMXlXOC1KQWtpeGdGcE5Gc1pNekJSTm5tWQ?oc=5)
-
-2026-12-08
-
-Source: [Patch](https://news.google.com/rss/articles/CBMipgFBVV95cUxORFBIU09QMEdvRWJBMEFpRHZJY25GUE0wRi15U2p6cW90cmFpN2ctOEpYbGgzUC1TZnVBZnU2M0h3ZWVFQmUtb0JfQnFvZ3VTaEw1TmY0SGFQaDVSRFdTYThpc1cwTjF3MHN0MTd4M0JxbktNVG9uU19oWkdsYy1MS1I2akJTLWR1WU5tUlBNOWk2QWRJREQzdDJrM294MVMyZFN0dzZ30gG3AUFVX3lxTE1IVndmeTNCUVBPRDg2MmU0UmdpRHhMOFNUNkU0ODVRanBEd1BEc3pJa180WVdJOHBDSHRoQWlDOWdkMk9vSlB3ZWdrTENVWmpZczhvcTlSdkpON05HaU9Jcktpb3JpaHJsNkdvUEIxSjRHQnJhRmhiY2dEZHg1VnVXMm1tTXB4Zzd6aUtDbzRPQ2FmTVJWdV84ak91WFRfMXlXOC1KQWtpeGdGcE5Gc1pNekJSTm5tWQ?oc=5)
 
 ---
 
