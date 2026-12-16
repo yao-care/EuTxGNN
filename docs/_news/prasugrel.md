@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Prasugrel. 9 predicted indications."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Prasugrel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Prasugrel?">
-<strong>Prasugrel</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
+<strong>Prasugrel</strong> currently has <strong>15 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Prasugrel with the latest he
 <li>migraine with brainstem aura</li>
 <li>kyphoscoliotic heart disease</li>
 <li>rheumatoid arthritis</li>
-<li>homozygous familial hypercholesterolemia</li>
+<li class="indication-matched">homozygous familial hypercholesterolemia<span class="indication-tag">📰 HoFH</span></li>
 <li>hypoalphalipoproteinemia</li>
 <li>brachydactyly-syndactyly syndrome</li>
 <li class="indication-matched">leprosy<span class="indication-tag">📰 leprosy</span></li>
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Prasugrel with the latest he
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (15)
+
+### [Infant’s cholesterol normalized after transplant in single HoFH case](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVZDZ2tySk9WdjYyZHNRZ1Y3b2lhXzNTb0g0aER4WkVnVWhaVkFTaWJseGtFc0JsUnczR0FDRnM4TWxZY3RxUmlieGpkaW1wWm11eS0wdWUyVE5vbm16bWVzZGVRYXNvaUt4QlhsSms5TGF5MFlXNU0yVjFNSERFcENfN1ZVQl8yRUZtNmU5b0t2NHdNVmE4?oc=5)
+
+2026-12-16 <span class="news-indication-tag">HoFH</span>
+
+<span class="news-basis">Link: “HoFH” → predicted indication “homozygous familial hypercholesterolemia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVZDZ2tySk9WdjYyZHNRZ1Y3b2lhXzNTb0g0aER4WkVnVWhaVkFTaWJseGtFc0JsUnczR0FDRnM4TWxZY3RxUmlieGpkaW1wWm11eS0wdWUyVE5vbm16bWVzZGVRYXNvaUt4QlhsSms5TGF5MFlXNU0yVjFNSERFcENfN1ZVQl8yRUZtNmU5b0t2NHdNVmE4?oc=5)
+
+---
+
+### [Lomitapide Review Finds Near-50% LDL-C Reduction in HoFH](https://news.google.com/rss/articles/CBMihwFBVV95cUxNeWI0YktMY1RlMzk0OEk4YWpJVDB4bF9Qc21iVHduS1ZEQ3dnVVZfX3EydlIzZ1JYVjk3d3ZTRVVBZUtNQzJSYWphajU3RzBUMEp0bmVvcjh6TWZocjFTYmhKTjJ0MGtaZFRtR0ttRXpCT0hobmhqNERORmpMTEdsbFJLOGttSWM?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Lomitapide</span> <span class="news-indication-tag">HoFH</span>
+
+<span class="news-basis">Link: “HoFH” → predicted indication “homozygous familial hypercholesterolemia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihwFBVV95cUxNeWI0YktMY1RlMzk0OEk4YWpJVDB4bF9Qc21iVHduS1ZEQ3dnVVZfX3EydlIzZ1JYVjk3d3ZTRVVBZUtNQzJSYWphajU3RzBUMEp0bmVvcjh6TWZocjFTYmhKTjJ0MGtaZFRtR0ttRXpCT0hobmhqNERORmpMTEdsbFJLOGttSWM?oc=5)
+
+---
 
 ### [Women Who Smoke and Have Migraines Face Highest Stroke Risk, Study Finds](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXh1S3U1NEdPQ3hZZTg3Q1hyNW43dURYSy1MSFZuWUROaWxUajRwa3hoakQ2RkxQWWs3SWlLajNwc2JlaHZOLUpBTkoxSkJYS2tRQjlvVUllYzlxRkxJdzFMZU5zS0ExQ3otSkJheUlJbVRPZzZkTDNMOXQwbjdIeXJjYWRDeHM?oc=5)
 

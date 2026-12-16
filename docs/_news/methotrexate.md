@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Methotrexate. 7 predicted indications."
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-16
 ---
 
 # Methotrexate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Methotrexate?">
-<strong>Methotrexate</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
+<strong>Methotrexate</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Methotrexate with the latest
 <p><a href="{{ '/drugs/methotrexate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Hodgkin Lymphoma Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMijwFBVV95cUxNb2JrSk1RRDdzSFVTa21XWDVpamVDZzBFWGJQMDFBbms0RmlCTko1V3BTN3pIS1p5ZUZNOFd2bnN3VjladnV6NE56Q3IxLUJPeS1uYlQtc3RwUWN4VGJ6X2I5d0N1SVV1dTBEcFB3MU92ZkNEanVaWDJQd2NydmFfTWxVQXJQTGIxVVo3TVVobw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxNb2JrSk1RRDdzSFVTa21XWDVpamVDZzBFWGJQMDFBbms0RmlCTko1V3BTN3pIS1p5ZUZNOFd2bnN3VjladnV6NE56Q3IxLUJPeS1uYlQtc3RwUWN4VGJ6X2I5d0N1SVV1dTBEcFB3MU92ZkNEanVaWDJQd2NydmFfTWxVQXJQTGIxVVo3TVVobw?oc=5)
+
+---
 
 ### [Learn how to help a Detroit Lakes woman diagnosed with Hodgkin's lymphoma and other ways to Lend A Hand Up](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaHhfT080cU1nQVlod3ExMFYxVzJIN3VKSjlzVXRWdGR0S2tOcDlPc1pBVS1DVGd6TFphckpyVG9TMVdfRTRwcjJOR1FKQUR2dkI1NzBHQVpIZ09nQWZGRlVienR6SWhwMDZ5M0d0dWNKVUhYTUI2cE9sN0tmcEdtNC1kNG1DLTBQMWJ2cFdaS3Z5RGdlZlk5UTFGTk13TS1iMXJDUW9KMTRVVWNwYmd3UEZtbmIwTnBVbXpxNGZjTHNiTV9mRU05WkpnSVQzNW9RSldacDdR?oc=5)
 

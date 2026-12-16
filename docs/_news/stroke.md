@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about Schlaganfall (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Schlaganfall (stroke) News
@@ -32,11 +32,35 @@ This page brings together the latest health news about “Schlaganfall” and li
 
 ## Related News (50)
 
+### [Shingles: increased risk of heart attack and stroke; new studies on vaccines - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd2ZKbU9SZ3dGRFVDcWZrWXRwVGw1NjFKMENwQXI4X2IzN0p2ajNsTTBKNUd0cFZNVHZ5a04tVWhnUFJ6MU1BaHRfa0F4NDlxUFFRVEwwd0NvS183U0JSNkttbUZhMGJLaU5mam16VkIxOWtKRnZERDU2Z2FpNi1ISG9vdnotUlNPQmpQN2RldTdZZDhtS2tYcEZrbzFQZFlkdkw3X0RsLVVxdw?oc=5)
+
+2026-12-15
+
+Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd2ZKbU9SZ3dGRFVDcWZrWXRwVGw1NjFKMENwQXI4X2IzN0p2ajNsTTBKNUd0cFZNVHZ5a04tVWhnUFJ6MU1BaHRfa0F4NDlxUFFRVEwwd0NvS183U0JSNkttbUZhMGJLaU5mam16VkIxOWtKRnZERDU2Z2FpNi1ISG9vdnotUlNPQmpQN2RldTdZZDhtS2tYcEZrbzFQZFlkdkw3X0RsLVVxdw?oc=5)
+
+---
+
 ### [Entzündungen: Der unterschätzte Auslöser von Herzinfarkt und Schlaganfall - Spektrum der Wissenschaft](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTEJKT0Jkd21RNGlCeXZ0V3VKSmI2UENyN0RoV1A0MkVMTmpHZHlld280aC1NSjUzR0pBNmphenZZQzZkQmp1WFYyaGwwT2Q5RFRmRVVReDJqTWRCTFZUNU1YejU5RFc0VWZOS1ozWllObWlHc1hlU2Q0QWY1RUJKWXFGZXBoRE5nMHAzeXdIaDRsdU9MRXc?oc=5)
 
 2026-12-15
 
 Source: [Spektrum der Wissenschaft](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTEJKT0Jkd21RNGlCeXZ0V3VKSmI2UENyN0RoV1A0MkVMTmpHZHlld280aC1NSjUzR0pBNmphenZZQzZkQmp1WFYyaGwwT2Q5RFRmRVVReDJqTWRCTFZUNU1YejU5RFc0VWZOS1ozWllObWlHc1hlU2Q0QWY1RUJKWXFGZXBoRE5nMHAzeXdIaDRsdU9MRXc?oc=5)
+
+---
+
+### [In ICU Stroke Cohort, Repeated Glucose Measures Linked to Later Infection](https://news.google.com/rss/articles/CBMingFBVV95cUxNYm5pU3dzaFdNVWZ0Y2NEUGhUUU5VTkN4dVFNUWRsdmdsLWQ5S3J4em5keVpJMmFWRjRZNXE3SjFlMW96bUctVDRSaWVpNS13RHdQdTNLZEVQMlZ2TEdvUld6YW1mc1JjenpnU3ZZMktwTV9Od2hxN2pjdmFrYi12cjl5eF9Jdkw4bFd5Vi1iRjlRZ2MxeWRCZDZwbHlLdw?oc=5)
+
+2026-12-15
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNYm5pU3dzaFdNVWZ0Y2NEUGhUUU5VTkN4dVFNUWRsdmdsLWQ5S3J4em5keVpJMmFWRjRZNXE3SjFlMW96bUctVDRSaWVpNS13RHdQdTNLZEVQMlZ2TEdvUld6YW1mc1JjenpnU3ZZMktwTV9Od2hxN2pjdmFrYi12cjl5eF9Jdkw4bFd5Vi1iRjlRZ2MxeWRCZDZwbHlLdw?oc=5)
+
+---
+
+### [PCSK9 Inhibitors Cut Stroke, TIA Recurrence in High-Risk Patients](https://news.google.com/rss/articles/CBMipAFBVV95cUxQbU5aaElsTjhIVTRxdHZYc0JxcUhnb0lfS0RBSVdlb0xzWVBfYkNlamhQMktEMlhLTFRrSzhwTzl6WEJvUjB5REtNVE02RUxXMmc3cFk0QzRyMndSWXVYWm85RlJxUUxNZXVYVlhhbHZ0VTFEY0xiMUFRSF9qVGo0NFFWVDNrY24wZmxqUjlDVEJ2RWhZbU5MSERWWnFLWkE2d2ZDTA?oc=5)
+
+2026-12-15
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxQbU5aaElsTjhIVTRxdHZYc0JxcUhnb0lfS0RBSVdlb0xzWVBfYkNlamhQMktEMlhLTFRrSzhwTzl6WEJvUjB5REtNVE02RUxXMmc3cFk0QzRyMndSWXVYWm85RlJxUUxNZXVYVlhhbHZ0VTFEY0xiMUFRSF9qVGo0NFFWVDNrY24wZmxqUjlDVEJ2RWhZbU5MSERWWnFLWkE2d2ZDTA?oc=5)
 
 ---
 
@@ -405,30 +429,6 @@ Source: [Wide Open Country](https://news.google.com/rss/articles/CBMiuwFBVV95cUx
 2026-12-08
 
 Source: [Patch](https://news.google.com/rss/articles/CBMipgFBVV95cUxORFBIU09QMEdvRWJBMEFpRHZJY25GUE0wRi15U2p6cW90cmFpN2ctOEpYbGgzUC1TZnVBZnU2M0h3ZWVFQmUtb0JfQnFvZ3VTaEw1TmY0SGFQaDVSRFdTYThpc1cwTjF3MHN0MTd4M0JxbktNVG9uU19oWkdsYy1MS1I2akJTLWR1WU5tUlBNOWk2QWRJREQzdDJrM294MVMyZFN0dzZ30gG3AUFVX3lxTE1IVndmeTNCUVBPRDg2MmU0UmdpRHhMOFNUNkU0ODVRanBEd1BEc3pJa180WVdJOHBDSHRoQWlDOWdkMk9vSlB3ZWdrTENVWmpZczhvcTlSdkpON05HaU9Jcktpb3JpaHJsNkdvUEIxSjRHQnJhRmhiY2dEZHg1VnVXMm1tTXB4Zzd6aUtDbzRPQ2FmTVJWdV84ak91WFRfMXlXOC1KQWtpeGdGcE5Gc1pNekJSTm5tWQ?oc=5)
-
----
-
-### [Chronic hypertension and leptomeningeal collateral circulation in acute ischemic stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
-
-2026-12-08
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
-
----
-
-### [Luke Perry Cause of Death: The Massive Stroke That Ended the '90210' Heartthrob's Life at 52](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcDdKdVhjaUpHV3lMS0YyUUtwY09pOTN2a1RuMmpXX3o3SHk0YXhZUXE5VzU5MTNvelVTaXcwY21SZ2MzNjdjRzZrN1kwT2tMUk9zTXhQVzJEcTN5dzByUVZtc3h5RjVCZzVsNXFUQ093LWdjUEhTRG9Xdkg4N1RyZlZhbndFaW5od0FzZk4wNi1jdU52LTdjdkRQZHRxZTl1RDVQeGZNem1kcWhHUFVDV2NDRW0?oc=5)
-
-2026-12-08
-
-Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcDdKdVhjaUpHV3lMS0YyUUtwY09pOTN2a1RuMmpXX3o3SHk0YXhZUXE5VzU5MTNvelVTaXcwY21SZ2MzNjdjRzZrN1kwT2tMUk9zTXhQVzJEcTN5dzByUVZtc3h5RjVCZzVsNXFUQ093LWdjUEhTRG9Xdkg4N1RyZlZhbndFaW5od0FzZk4wNi1jdU52LTdjdkRQZHRxZTl1RDVQeGZNem1kcWhHUFVDV2NDRW0?oc=5)
-
----
-
-### [Tu corazón envía señales hasta 30 años antes de un infarto: estudio - Su Médico](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcVlhZldqc3VxdnJYVjRqTmptTlVpVDBTV0ZQbDR0dVpOSTQwVWlJaUUwcFZkb0FFcWFjZm92VGZnTWhjOHJJWmJzemxHT2xmbU1FTVV4eHFodWpBWjd6TzNsZGYxRVBMWmpDaXlKTlAwMlZGaGhtRmlIX3lKcXJlcGFiMWhBSWNrY2hUWGFBV3pmMFNRQlpMVFQ5SE9EWkJlNTFndmJEckZobG5CV1h3RG5VSGdiRjYzc01EXzlGZDFvQi1IMklnaUxaeFNzSkh3?oc=5)
-
-2026-12-07
-
-Source: [Su Médico](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcVlhZldqc3VxdnJYVjRqTmptTlVpVDBTV0ZQbDR0dVpOSTQwVWlJaUUwcFZkb0FFcWFjZm92VGZnTWhjOHJJWmJzemxHT2xmbU1FTVV4eHFodWpBWjd6TzNsZGYxRVBMWmpDaXlKTlAwMlZGaGhtRmlIX3lKcXJlcGFiMWhBSWNrY2hUWGFBV3pmMFNRQlpMVFQ5SE9EWkJlNTFndmJEckZobG5CV1h3RG5VSGdiRjYzc01EXzlGZDFvQi1IMklnaUxaeFNzSkh3?oc=5)
 
 ---
 

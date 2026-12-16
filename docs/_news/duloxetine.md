@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Duloxetine News
@@ -43,6 +43,46 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 </div>
 
 ## Related News (50)
+
+### [5 einfache Gewohnheiten, die helfen, den Blutzucker zu kontrollieren und Diabetes vorzubeugen.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQc1VoUEdobGpSV0g4dmhIYkxTcnROMGNPaDRkOURrVVF3QnQxdnMwR01TdVFXVWU4LV8zWEYtcjNnNl9keHFIMlNfVWQ4Y1NJVkkwSkxVMmtfaXJiX0NDTmk5a25PZ19lSkpzbW52OHdUREt5Szg0UEU0amUtRklOTjNJcXhERDRxQ2NnbTN2MTBVbV9uN0hlaHlyQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQc1VoUEdobGpSV0g4dmhIYkxTcnROMGNPaDRkOURrVVF3QnQxdnMwR01TdVFXVWU4LV8zWEYtcjNnNl9keHFIMlNfVWQ4Y1NJVkkwSkxVMmtfaXJiX0NDTmk5a25PZ19lSkpzbW52OHdUREt5Szg0UEU0amUtRklOTjNJcXhERDRxQ2NnbTN2MTBVbV9uN0hlaHlyQQ?oc=5)
+
+---
+
+### [Typ-1-Diabetes: Fettstoffwechsel schädigt Betazellen](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcVpyZDRGanpKRDlOQkx3clhqMDJEdTI0ckJ0WnBMRm1Fcko3SEdNN25Vc0I4YlpuWGpYRE11eWhybTlPeHl5SXliOWlZV3cyRTM1c0pTV3ZzTU80d241N3NaVlhIc1V4VWkwcTd1MGpUd2YydjlwOVRGRk1ZSnlwWk51UXdvdWE5RHNaYW0yazJQU2RaZzVMTFdKUE4wbl9tN1BRNk1zaHVoYURHcDJ5WHlKdGlFOC0wQ1BTbjVDOF9GT0t6N2Uw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Journalmed.de](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcVpyZDRGanpKRDlOQkx3clhqMDJEdTI0ckJ0WnBMRm1Fcko3SEdNN25Vc0I4YlpuWGpYRE11eWhybTlPeHl5SXliOWlZV3cyRTM1c0pTV3ZzTU80d241N3NaVlhIc1V4VWkwcTd1MGpUd2YydjlwOVRGRk1ZSnlwWk51UXdvdWE5RHNaYW0yazJQU2RaZzVMTFdKUE4wbl9tN1BRNk1zaHVoYURHcDJ5WHlKdGlFOC0wQ1BTbjVDOF9GT0t6N2Uw?oc=5)
+
+---
+
+### [Eating nuts can help your gut crack weight gain and type 2 diabetes risk - The Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbnI3blJsNzNOTnpmREQteWVpWmJvdVNMU292MFo2Y3lMMGZKQTVOMHFYX2NnOG5lT3R4VW1DQS1RZUxPaHI3SFJnT1padGtmTGJfdEhoNFUzV0xKMVFmZjBiQjhLcDJad1p5Vll1R2xNYm5DNjlELVZrOUFGaXI3S1gtZmNQaEhFcUdZWnVsOTNveXRsVFV2T0RraHQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [The Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbnI3blJsNzNOTnpmREQteWVpWmJvdVNMU292MFo2Y3lMMGZKQTVOMHFYX2NnOG5lT3R4VW1DQS1RZUxPaHI3SFJnT1padGtmTGJfdEhoNFUzV0xKMVFmZjBiQjhLcDJad1p5Vll1R2xNYm5DNjlELVZrOUFGaXI3S1gtZmNQaEhFcUdZWnVsOTNveXRsVFV2T0RraHQ?oc=5)
+
+---
+
+### [La infertilidad masculina alerta de mayor riesgo de cáncer y diabetes](https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1lHQzRqcHdDUm1HeWJYNmZTSDBWaFlQRks0bmpWRW5GRlZFa3VDUFZObVhwcDhLZ3FxejhkNW40bGxCaFZXZk1CRjV6emcxcnpoTUFSWWV1a2ZTWTBaeDVxMm5MeVlqckhVSDZMQlNtRjVUblk1em51R2tVelZqVEVfVjN5c0pldXY2R3drT3EyRkFOOFc5RWpSUkVWM2IzMm5mMUhVZ095Y19CTXJTbXNR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Euronews.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1lHQzRqcHdDUm1HeWJYNmZTSDBWaFlQRks0bmpWRW5GRlZFa3VDUFZObVhwcDhLZ3FxejhkNW40bGxCaFZXZk1CRjV6emcxcnpoTUFSWWV1a2ZTWTBaeDVxMm5MeVlqckhVSDZMQlNtRjVUblk1em51R2tVelZqVEVfVjN5c0pldXY2R3drT3EyRkFOOFc5RWpSUkVWM2IzMm5mMUhVZ095Y19CTXJTbXNR?oc=5)
+
+---
 
 ### [Neue Erkenntnisse zum Typ-1-Diabetes - idw – Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjSWUyMXlMX0tEYVYxWThTUjliTW5NSUJ0M19aUE04dHVQOHNtRUdvRkhSa0VlTXRNb0JNOHo5Q1pESmlPczVLajFtNA?oc=5)
 
@@ -171,6 +211,16 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUEN1
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [la Repubblica](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUThUWnd6ejlaLVZpZE5BcWFuQkVNSWE3VXFGSFg3eXB2Y3Ytd1VxN0dtRF91RlJ4SGgtd2RYbkNJNmwzMFY5MVZhZHMxN214aTBickVnSXJLWlZQVUJ1a1NUSGRfNVNvOXVZd1lTa013bHZfeXNhV2lBY0h3SlNvanVjVXRiQm5FbjZvekNNdkpNWml3R1NEbHB4MEJSaUYwNlFISXd6VXhPNTR0dGJoc2gwQ2JzRXM1TnBlSVRHNjFuY0dENG8wTGNDbjFYVG13Z2JDMVBPcWhXNV9uc1RrX1J5eko0Q2M?oc=5)
+
+---
+
+### [The strange recovery in teenage mental health - Fraser Nelson's notebook](https://news.google.com/rss/articles/CBMif0FVX3lxTFBlTHZYT0tTSHJJTC1KTFBTTGUtOVN3UG1NVXBKTTlfNHNvMFdXYU5PX1Fya1JWMk1INjVwUlI0alNDVThmZ2dyOG43S3VYM0xZdER4czk2M1dGRHhmTlR5ZXo5QTVyMm1lQ3loUlBHakp0OVd4aGJmaGozek1kWk0?oc=5)
+
+2026-12-12 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Fraser Nelson's notebook](https://news.google.com/rss/articles/CBMif0FVX3lxTFBlTHZYT0tTSHJJTC1KTFBTTGUtOVN3UG1NVXBKTTlfNHNvMFdXYU5PX1Fya1JWMk1INjVwUlI0alNDVThmZ2dyOG43S3VYM0xZdER4czk2M1dGRHhmTlR5ZXo5QTVyMm1lQ3loUlBHakp0OVd4aGJmaGozek1kWk0?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [Euronews.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcHRL
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Euronews.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdEZvbERvMFR1OVN0c3pJTFhZMmhhM2Q4NXVyQ29LUV9YZlBEQzJuNjRMcFVpbng2cDFOVnJ3MnNZV0R6TUc3TG82Y3JUeVhEZEJvOWJTSS11VWlWRnhyRE9HYTlzenBoLVZTYnhZcWtsU0hNUnlySnhHS0lTbGxQdlU0d0lFcUVpZVY2anFUczM1SWhfTklubU1USWhGaFp6S19lVEdQUnNSZlhVVVJsd0VnbHV1THQwc2xzODREMWdqX28?oc=5)
-
----
-
-### [Die richtige Technologie und Ernährung helfen Menschen mit Diabetes, ein aktiveres Leben zu führen.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYmctdXBwVjVJNmM5Sy1kMEkwbndKSVF3ZTZ6aTNyRFh2OFhBeVNOdFY3aHFCUUl6eGRfbnRIS21pUUlPcTN2aHp1SjljNWFYRlNqS25MNk1MMU52SUc2Uk1sX0ViUEhJYVM2TjVKTXhvSVNVTlNhY3FRN09PaXRQYWJTdlBJcWstTGRSWG5CUG5HRmlDSUdZbjkwU1JvOEhCTzRXd21Ra24?oc=5)
-
-2026-12-08 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYmctdXBwVjVJNmM5Sy1kMEkwbndKSVF3ZTZ6aTNyRFh2OFhBeVNOdFY3aHFCUUl6eGRfbnRIS21pUUlPcTN2aHp1SjljNWFYRlNqS25MNk1MMU52SUc2Uk1sX0ViUEhJYVM2TjVKTXhvSVNVTlNhY3FRN09PaXRQYWJTdlBJcWstTGRSWG5CUG5HRmlDSUdZbjkwU1JvOEhCTzRXd21Ra24?oc=5)
-
----
-
-### [Steatosi epatica e diabete, l’ecografia potrebbe fare più che vedere il grasso](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQODNwald6dGh3ZnN4X01rTDU1S2RMN2txNVQ5RUJ1T2tEZk1YYnlaNWk1Qldod1YtT0tNWHZaQl9NOTZNcUNUdW9CczVoMXJDNG9WV2pUNmNTeTJMdVhCeUR6MnNFRlBzckphRllXRXRNaW1tLWx1VW51UUhVTjVDZ1YwaG8tMWNGMXFOZnRITmNkX0JIaTF5SjIwb0dkbzZINXY2QXRBSkNaa0RtQ1JvR2UwUXlOWG0xa2lOVFpwRy10OFJOZjhvTVhzME9iNjRMT2c?oc=5)
-
-2026-12-08 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [Mondosanità](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQODNwald6dGh3ZnN4X01rTDU1S2RMN2txNVQ5RUJ1T2tEZk1YYnlaNWk1Qldod1YtT0tNWHZaQl9NOTZNcUNUdW9CczVoMXJDNG9WV2pUNmNTeTJMdVhCeUR6MnNFRlBzckphRllXRXRNaW1tLWx1VW51UUhVTjVDZ1YwaG8tMWNGMXFOZnRITmNkX0JIaTF5SjIwb0dkbzZINXY2QXRBSkNaa0RtQ1JvR2UwUXlOWG0xa2lOVFpwRy10OFJOZjhvTVhzME9iNjRMT2c?oc=5)
-
----
-
-### [Learn the Connection Between Diabetes and Diabetic Retinopathy](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSWRMdkluelctV1hIQVZ6NlEyN1NsNXU5ODVvNF9hZ2daY1pPMmdTZGtWWTJsX1ozT1ljUmRXcDR0RE1BTzhSRUcwSGs5S25weWVTaUppYmxzOHlMcTRnZnNJSWlJTXVlWEFCWHZoYm8xYWhsWkRYTmVQbjJ4R0RFNGwxcG1aMGxRT3dIN0JEb0oxRFBvTWNoS0pzNHFRQWdwNnR1NGVxMmtrQVVkbFY5UXF2ZWxuVl9y0gG-AUFVX3lxTE96OWRZTUUtVXdhUGM4ZFFsWmdiQVNueTlXZ3NEMUtqXzQ4b1RCU01tSF9PcVpUcWd3bVVRWllHOS1KeGFlS0Fac1BlTnc0VnpldVRQT3ZnUWFkdW12RUJ2X1FENXdPbGJjWUcwNzZ4cnhEZFlFN3lNREJQOHlNaENDZnctMG1CWF9NM2ZWNGhzWjdGRnlzOVVyel96cUp4SWV5NHpvdFdaWTdKMzRWa3VPNWswYW9XdkhCeGw4ZUE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">diabetic retinopathy</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [KOIN.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSWRMdkluelctV1hIQVZ6NlEyN1NsNXU5ODVvNF9hZ2daY1pPMmdTZGtWWTJsX1ozT1ljUmRXcDR0RE1BTzhSRUcwSGs5S25weWVTaUppYmxzOHlMcTRnZnNJSWlJTXVlWEFCWHZoYm8xYWhsWkRYTmVQbjJ4R0RFNGwxcG1aMGxRT3dIN0JEb0oxRFBvTWNoS0pzNHFRQWdwNnR1NGVxMmtrQVVkbFY5UXF2ZWxuVl9y0gG-AUFVX3lxTE96OWRZTUUtVXdhUGM4ZFFsWmdiQVNueTlXZ3NEMUtqXzQ4b1RCU01tSF9PcVpUcWd3bVVRWllHOS1KeGFlS0Fac1BlTnc0VnpldVRQT3ZnUWFkdW12RUJ2X1FENXdPbGJjWUcwNzZ4cnhEZFlFN3lNREJQOHlNaENDZnctMG1CWF9NM2ZWNGhzWjdGRnlzOVVyel96cUp4SWV5NHpvdFdaWTdKMzRWa3VPNWswYW9XdkhCeGw4ZUE?oc=5)
-
----
-
-### [Health Focus: Treatment for diabetic retinopathy - The Medical University of South Carolina](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXZHRHFMV3lkeDJNYkVDWW1qUWRtdktVOF96MXA0bDZNZjZNTEl4cHFGek9MS3JvUXEzOG5oUWdsSTd0XzREODhTWnoxdUYwM0k1d1RpRWcyeldSeUpuNTN2RUw1ankxaUN5LVppaVZFdE5pdV83UW5YQko1SDlFc0ZjQ1QySkJkZ2NCTzNQWnRFb3BJeVdGbE8ydU9VVHRVV2c?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic retinopathy</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [The Medical University of South Carolina](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXZHRHFMV3lkeDJNYkVDWW1qUWRtdktVOF96MXA0bDZNZjZNTEl4cHFGek9MS3JvUXEzOG5oUWdsSTd0XzREODhTWnoxdUYwM0k1d1RpRWcyeldSeUpuNTN2RUw1ankxaUN5LVppaVZFdE5pdV83UW5YQko1SDlFc0ZjQ1QySkJkZ2NCTzNQWnRFb3BJeVdGbE8ydU9VVHRVV2c?oc=5)
-
----
-
-### [HALP Score Changes and Albuminuria Regression During SGLT2 Inhibitor Therapy in Type 2 Diabetes](https://news.google.com/rss/articles/CBMizwFBVV95cUxOSDZRRlZVVXRJZ0hyUk5ORHFmZWVTRHJpRldMcW5wNXduNHlmTlNfMjdseUxOdnkxSVNoc2VDcVFrdWRjclM2bzktMkFKeEJLS0w0N2dYc2NsekxFRFViMW9SZGdHOXRCb1JCc2xoSnRSMTFPcTh6VDJmOGpVNklzd1RFNDdiLWROQTdMb3l4QnJWLXl3WjNIRmlfTHoyaEpnMU9nekxiOW5WUVc4Ukg2Y3dRXzVZTFBaZEY2SHVzUzRQU2h6MTRIZW13Tm9NTDQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMizwFBVV95cUxOSDZRRlZVVXRJZ0hyUk5ORHFmZWVTRHJpRldMcW5wNXduNHlmTlNfMjdseUxOdnkxSVNoc2VDcVFrdWRjclM2bzktMkFKeEJLS0w0N2dYc2NsekxFRFViMW9SZGdHOXRCb1JCc2xoSnRSMTFPcTh6VDJmOGpVNklzd1RFNDdiLWROQTdMb3l4QnJWLXl3WjNIRmlfTHoyaEpnMU9nekxiOW5WUVc4Ukg2Y3dRXzVZTFBaZEY2SHVzUzRQU2h6MTRIZW13Tm9NTDQ?oc=5)
 
 ---
 

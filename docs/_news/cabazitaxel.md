@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cabazitaxel. 10 predicted indications."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Cabazitaxel News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 </div>
 
 ## Related News (50)
+
+### [2026 SAN ANTONIO BREAST CANCER SYMPOSIUM - Breast Cancer Trials](https://news.google.com/rss/articles/CBMihgFBVV95cUxPM2JfM1k5cGVQeXZFUERrM0VOb0lOVW5kXzk3OHVrT0Y5d1FhZFQ0UkZDbnF5clpZcFFsMFdlMERWOXBqMlFpRV8wczI5dHlBNGpJWDlkMEJzdGI2TlFFZFpXdUJzWnAwODFnYWk2WXQ2eHpkc2cwa1Q4SmN4QWlJMU56RjE5Zw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Breast Cancer Trials](https://news.google.com/rss/articles/CBMihgFBVV95cUxPM2JfM1k5cGVQeXZFUERrM0VOb0lOVW5kXzk3OHVrT0Y5d1FhZFQ0UkZDbnF5clpZcFFsMFdlMERWOXBqMlFpRV8wczI5dHlBNGpJWDlkMEJzdGI2TlFFZFpXdUJzWnAwODFnYWk2WXQ2eHpkc2cwa1Q4SmN4QWlJMU56RjE5Zw?oc=5)
+
+---
 
 ### [40 Jahre AIDS - Wir leben noch im TV Programm: 15.12. - 14:45 - tagesschau24](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNjc1ZE4xQ0U3cXNYZFcySm9kRjhfSzhQUWRNU0xlVllNTVVvUGRWckJTbU1NZXhscjlpdzB3YWYwaVY1QXBlYlF3OGdXTEMzejUzak5fa3FCVUF6ZVk0X0ZZblVZSUdlMnBjbkZaT0ZtUkdwQVBVTzNtTF82MVN4UGtVVGRxSEJwSDBMM01odm5oN243TVE?oc=5)
 
@@ -543,16 +553,6 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxNcXF
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE4xUldpelZLTzg4Y3o4bDNIamk0LWtTeHRIa3lyVmJiM2w2dFRFQkJ3RG44VkxBSTlSNlpYaTh3bkJDRDhlanpwR1ZKVnVqNVNrVUF0Vzk0Z2gwdlBOM2FSSlB5ZlBILW5uOHBkTFFn?oc=5)
-
----
-
-### [Welt-Aids-Tag: HIV-Zahlen, Tests in Köln, Forschung - Kölner Stadt](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zbWJpTzJvWnZTZzdWSEJRVkg4TnZhblA4eUgtWDI3T2ZGdW12djhFX2w3S3JRRXRRaUFNc0Z2Nkpzb2ZvZ2hjUTAyOWdjXzhVUzdzeWRoSnRKYjVl?oc=5)
-
-2026-12-09 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Kölner Stadt-Anzeiger](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zbWJpTzJvWnZTZzdWSEJRVkg4TnZhblA4eUgtWDI3T2ZGdW12djhFX2w3S3JRRXRRaUFNc0Z2Nkpzb2ZvZ2hjUTAyOWdjXzhVUzdzeWRoSnRKYjVl?oc=5)
 
 ---
 

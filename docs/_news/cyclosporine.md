@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Cyclosporine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>38 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>39 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (39)
+
+### [US Records Show Distinct Seasonal Patterns Across Seven Eye Conditions](https://news.google.com/rss/articles/CBMimwFBVV95cUxOS2JaWUc1TndpU3hZT2lNRGQ4ZG0wWTFJblctQTRTNzNaN2VBM25oR2g2SG9BWS02MEd5bTVBczhCWmFsU3lid1oxRUlaVzBncDUyZUdqUlliOW9VSGl0WmgyNU9yUXFWSHRPWEMwU0pQV1ZWSUhGWnE3cVJJLVVqRGtxZERwd2I0UU91VnlweGhQc0hRWnZESG5ITQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">eye conditions</span>
+
+<span class="news-basis">Link: “eye conditions” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOS2JaWUc1TndpU3hZT2lNRGQ4ZG0wWTFJblctQTRTNzNaN2VBM25oR2g2SG9BWS02MEd5bTVBczhCWmFsU3lid1oxRUlaVzBncDUyZUdqUlliOW9VSGl0WmgyNU9yUXFWSHRPWEMwU0pQV1ZWSUhGWnE3cVJJLVVqRGtxZERwd2I0UU91VnlweGhQc0hRWnZESG5ITQ?oc=5)
+
+---
 
 ### [Photon-Counting CT Improves Image Metrics Around Brain Aneurysm Implants](https://news.google.com/rss/articles/CBMingFBVV95cUxQSjFIVko5dlVtVmtsU0JITF9fR0EyS2VOcUxSbmt0VEd4LTRyemVKeXdWN3VKZkFyYXdOdWZoaEJPVk9pQThVNFdkN0VCbW9wYlIyNGJKX2lzc1pKNVU5djZWQkJUQy1iQkh2S2RVU1Z3cnFnY1Y4WGxfNUVCVHhQUV9kUkloQk1hV0pOTmh1TDhUdEhSdDZZTXpRY0JGZw?oc=5)
 

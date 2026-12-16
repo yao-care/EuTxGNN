@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about Bluthochdruck (hypertension). 50 articles, 5 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Bluthochdruck (hypertension) News
@@ -137,6 +137,14 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtC
 2026-12-09
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZbHI1NjUzSkl1WkZueHNiNUJYSC1EVUJuR2dodzVBak5qbE5uMkl4VzZBcU5fbFhPXzIzTVUtRmRqekl0UTVQWm1VeDU1NUZrNzdEaC1vbXFvUmRiNkVN?oc=5)
+
+---
+
+### [Bluthochdruck erkennen, messen und behandeln: Bielefelder Ärztin gibt Tipps - Neue Westfälische](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmhldkEyN0d5M0RZNzRxTWJGU2FSVGtHandHV3MtdWxPb3dCMGdoRWNRUVFNZGVaQW5OaE0wUGpWLU5ZbDZ1RXdUMWN1aDZmM2c5WGYwUVcxVk5PMndERGlFYVZvS0NfZWZwRE9INmdDZTdNaDlHb3JCQVJiakF2SjJvY2pxMjIxazNRZmZxRlNsem5relllcHlHdURBMFN1YVc1YjVOUEN2ZWJHUG9Hbjdpcldfd1dk?oc=5)
+
+2026-12-09
+
+Source: [Neue Westfälische](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmhldkEyN0d5M0RZNzRxTWJGU2FSVGtHandHV3MtdWxPb3dCMGdoRWNRUVFNZGVaQW5OaE0wUGpWLU5ZbDZ1RXdUMWN1aDZmM2c5WGYwUVcxVk5PMndERGlFYVZvS0NfZWZwRE9INmdDZTdNaDlHb3JCQVJiakF2SjJvY2pxMjIxazNRZmZxRlNsem5relllcHlHdURBMFN1YVc1YjVOUEN2ZWJHUG9Hbjdpcldfd1dk?oc=5)
 
 ---
 
@@ -425,14 +433,6 @@ Source: [Daily Express](https://news.google.com/rss/articles/CBMijwFBVV95cUxPaWV
 2026-11-24
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxQekRhWEhadDQ4a3lTWC05cHpab0NaWmxxWDF4cE1Xby14Z1pqaXJpY25scDBtREFHUU9TWG1SZlp4aHdBOUd6ZXFqaTBXcWpfTGdFUEVOYlVmSlJWVXNEcUl2SWFRNmNjcXFzdEUtWThOOURiQzlMckw2WF9JZC0xcWoyOHhZeWs?oc=5)
-
----
-
-### [Hipertensión pulmonar y cerebro: un vínculo inflamatorio](https://news.google.com/rss/articles/CBMirAFBVV95cUxOVW9wSEM2RWJ0M3I4VkhxSVhBVFU0VXp0UU40N3ZrSGtHb05YY050LVREVVhyVzNQcXVqcDdNbzZwZ0ludWVfSDZUbEw0czlsaWdRQ3ZtMnZyLXR3Tk00N3M0alRqSjhVeHdKVlJxbTRIUjF0X1hFc2N1RlhPMW53X1piNUdnVW0zdVhsNUdjbXJIN3pzb3dTcTluaHRjMnhLcTdrY1NTUUhiekVh?oc=5)
-
-2026-11-23
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxOVW9wSEM2RWJ0M3I4VkhxSVhBVFU0VXp0UU40N3ZrSGtHb05YY050LVREVVhyVzNQcXVqcDdNbzZwZ0ludWVfSDZUbEw0czlsaWdRQ3ZtMnZyLXR3Tk00N3M0alRqSjhVeHdKVlJxbTRIUjF0X1hFc2N1RlhPMW53X1piNUdnVW0zdVhsNUdjbXJIN3pzb3dTcTluaHRjMnhLcTdrY1NTUUhiekVh?oc=5)
 
 ---
 

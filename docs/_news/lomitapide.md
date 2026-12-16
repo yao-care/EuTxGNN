@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Lomitapide. 9 predicted indications."
 permalink: /news/lomitapide/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 ---
 
 # Lomitapide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Lomitapide?">
-<strong>Lomitapide</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Lomitapide</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Lomitapide with the latest h
 <p><a href="{{ '/drugs/lomitapide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Lomitapide Review Finds Near-50% LDL-C Reduction in HoFH](https://news.google.com/rss/articles/CBMihwFBVV95cUxNeWI0YktMY1RlMzk0OEk4YWpJVDB4bF9Qc21iVHduS1ZEQ3dnVVZfX3EydlIzZ1JYVjk3d3ZTRVVBZUtNQzJSYWphajU3RzBUMEp0bmVvcjh6TWZocjFTYmhKTjJ0MGtaZFRtR0ttRXpCT0hobmhqNERORmpMTEdsbFJLOGttSWM?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Lomitapide</span> <span class="news-indication-tag">HoFH</span>
+
+<span class="news-basis">Link: “lomitapide” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihwFBVV95cUxNeWI0YktMY1RlMzk0OEk4YWpJVDB4bF9Qc21iVHduS1ZEQ3dnVVZfX3EydlIzZ1JYVjk3d3ZTRVVBZUtNQzJSYWphajU3RzBUMEp0bmVvcjh6TWZocjFTYmhKTjJ0MGtaZFRtR0ttRXpCT0hobmhqNERORmpMTEdsbFJLOGttSWM?oc=5)
+
+---
 
 ### [Probable Teicoplanin-Induced Thrombocytopenia Following Re-exposure in an Elderly Patient With Urosepsis and Osteomyelitis: A Case Report](https://news.google.com/rss/articles/CBMihgJBVV95cUxON1pUdVhVb0JJa0FnODdtUTJoenl1NGZSRU5CZG43WXpWb3RwMXZGREg1NFhOVkVQak84S2ZxUHpGd3FJLUhEdm5NQVp5Z3RsX1ZIUXREbFY3ZnlTUVRyLWZFSWVtY1RFampzLWxSZVpoMVJHVG03RGJGdVZBbFpvdmhzUEVhRlhLSzdLRFZwMVV4cFRoWWdwaEdYRDZhVVBIMy1vZ1lUWndrc2JndlBvSmwwMlpwTTdtc2lGaldOU3paSVNZUmVZckhpal9CNDhVNFhjcWhuN0g5bUxWcDF1U01wcUxJWWN1LVZTdzVNMVQ2ajNNQXgtOFNpeHhWVFY2eU1OTFF3?oc=5)
 

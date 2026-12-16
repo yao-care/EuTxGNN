@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Remdesivir. 6 predicted indications."
 permalink: /news/remdesivir/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Remdesivir News
@@ -32,13 +32,23 @@ This page combines the AI-predicted indications for Remdesivir with the latest h
 <li>feline acquired immunodeficiency syndrome</li>
 <li>simian immunodeficiency virus infection</li>
 <li>neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter</li>
-<li>homozygous familial hypercholesterolemia</li>
+<li class="indication-matched">homozygous familial hypercholesterolemia<span class="indication-tag">📰 HoFH</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/remdesivir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Infant’s cholesterol normalized after transplant in single HoFH case](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVZDZ2tySk9WdjYyZHNRZ1Y3b2lhXzNTb0g0aER4WkVnVWhaVkFTaWJseGtFc0JsUnczR0FDRnM4TWxZY3RxUmlieGpkaW1wWm11eS0wdWUyVE5vbm16bWVzZGVRYXNvaUt4QlhsSms5TGF5MFlXNU0yVjFNSERFcENfN1ZVQl8yRUZtNmU5b0t2NHdNVmE4?oc=5)
+
+2026-12-16 <span class="news-indication-tag">HoFH</span>
+
+<span class="news-basis">Link: “HoFH” → predicted indication “homozygous familial hypercholesterolemia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVZDZ2tySk9WdjYyZHNRZ1Y3b2lhXzNTb0g0aER4WkVnVWhaVkFTaWJseGtFc0JsUnczR0FDRnM4TWxZY3RxUmlieGpkaW1wWm11eS0wdWUyVE5vbm16bWVzZGVRYXNvaUt4QlhsSms5TGF5MFlXNU0yVjFNSERFcENfN1ZVQl8yRUZtNmU5b0t2NHdNVmE4?oc=5)
+
+---
 
 ### [40 Jahre AIDS - Wir leben noch im TV Programm: 15.12. - 14:45 - tagesschau24](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNjc1ZE4xQ0U3cXNYZFcySm9kRjhfSzhQUWRNU0xlVllNTVVvUGRWckJTbU1NZXhscjlpdzB3YWYwaVY1QXBlYlF3OGdXTEMzejUzak5fa3FCVUF6ZVk0X0ZZblVZSUdlMnBjbkZaT0ZtUkdwQVBVTzNtTF82MVN4UGtVVGRxSEJwSDBMM01odm5oN243TVE?oc=5)
 
@@ -67,6 +77,16 @@ Source: [Il Giornale di Vicenza](https://news.google.com/rss/articles/CBMixgFBVV
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Merkur](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ1cxU1gtQWtRc192MnBoZHpGeVhDOGtJWGJMNWMxT3cyVFRoZkwxT1hkZXBRYkM0cDdpXzBucVctckZDS3BYdUNWcFVDMVhvV0pfQ1dZNGpSQ1BacnR5MmdRM0dlS0RQVVZBZnQxd2F5aTl4U0xsMHJuenBvTlVBZDFjVTlrZG9ZWXdZTzBnT25HLWFFTTgwR3Vkdkw3a2ZoQWJpN1hLWWFaZkJYVy04WTNuV0pJd1BhV3B4QTlzTW5VVW56c0JqZ0VIV2V4QVJmRjFjOTJvSnk3Y1FFM1JKc0hjU1dRMFR5ZkxJaUln?oc=5)
+
+---
+
+### [Lomitapide Review Finds Near-50% LDL-C Reduction in HoFH](https://news.google.com/rss/articles/CBMihwFBVV95cUxNeWI0YktMY1RlMzk0OEk4YWpJVDB4bF9Qc21iVHduS1ZEQ3dnVVZfX3EydlIzZ1JYVjk3d3ZTRVVBZUtNQzJSYWphajU3RzBUMEp0bmVvcjh6TWZocjFTYmhKTjJ0MGtaZFRtR0ttRXpCT0hobmhqNERORmpMTEdsbFJLOGttSWM?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Lomitapide</span> <span class="news-indication-tag">HoFH</span>
+
+<span class="news-basis">Link: “HoFH” → predicted indication “homozygous familial hypercholesterolemia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihwFBVV95cUxNeWI0YktMY1RlMzk0OEk4YWpJVDB4bF9Qc21iVHduS1ZEQ3dnVVZfX3EydlIzZ1JYVjk3d3ZTRVVBZUtNQzJSYWphajU3RzBUMEp0bmVvcjh6TWZocjFTYmhKTjJ0MGtaZFRtR0ttRXpCT0hobmhqNERORmpMTEdsbFJLOGttSWM?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [EU-Schwerbehinderung](https://news.google.com/rss/articles/CBMi3gFBVV95
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [RomaToday](https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUNjWVRTQ1oyZlI1YXZuTU1Da2RXNXliaHZzX3ZKVjFmYWxpbWU4RFZ4clhsbTJZbFk1cTlxNS1YTXZFVnpkSGQyTDdTdjZMV3R1U0JoWC1yYUFwS1pnclRFYzM1dmEtNENEVGxFYzFDckNqMHJ6a1VpLW0yLWoxYzBDQ1U?oc=5)
-
----
-
-### [World AIDS Day: Progress Isn’t Enough Without Access for All - Good Morning Kashmir](https://news.google.com/rss/articles/CBMioAFBVV95cUxPd3RQeTY3RnJtZm5qVUIxRkdnNGI0enM4azgzMGRmOTZKU0hJa3hNTzBkbkI3QXhMdExnRnlzQ1NZeGtLbTBoaVFydUhaSjBvSXMxWEVoUmlhS2tENlp5c1hXY2FyenRQdzJVV3R6THE3S2h6Q1hsRzd5Umx1M0FzT3dCd2R3X2ZxcVBfdGFNQ3VUOHc2ZzBoLUtyZDBlS1ds?oc=5)
-
-2026-11-30 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Good Morning Kashmir](https://news.google.com/rss/articles/CBMioAFBVV95cUxPd3RQeTY3RnJtZm5qVUIxRkdnNGI0enM4azgzMGRmOTZKU0hJa3hNTzBkbkI3QXhMdExnRnlzQ1NZeGtLbTBoaVFydUhaSjBvSXMxWEVoUmlhS2tENlp5c1hXY2FyenRQdzJVV3R6THE3S2h6Q1hsRzd5Umx1M0FzT3dCd2R3X2ZxcVBfdGFNQ3VUOHc2ZzBoLUtyZDBlS1ds?oc=5)
-
----
-
-### [Autor Axel Schock im Talk über sein Buch "AIDS. Chronik einer Pandemie"](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2Y1ZGNW4zY1lkdm1XXzl3S2lIMy0xZUtfbjNIMERQM2FBalpNSTNpbEljYVdBVDE2bnBwbjExMjF2RWJOTHRiWjJkMWc1VExxLS1MU2gzZVNoNjBRWHllMlJLajJ0ejJGOXI4UGRMUDllb2tod3lfYQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [NDR.de](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2Y1ZGNW4zY1lkdm1XXzl3S2lIMy0xZUtfbjNIMERQM2FBalpNSTNpbEljYVdBVDE2bnBwbjExMjF2RWJOTHRiWjJkMWc1VExxLS1MU2gzZVNoNjBRWHllMlJLajJ0ejJGOXI4UGRMUDllb2tod3lfYQ?oc=5)
 
 ---
 

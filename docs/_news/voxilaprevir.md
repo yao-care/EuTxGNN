@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Voxilaprevir. 10 predicted indications."
 permalink: /news/voxilaprevir/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Voxilaprevir News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Voxilaprevir with the latest
 </div>
 
 ## Related News (50)
+
+### [New York reports first decline in chronic hepatitis B cases in five years - De Último Minuto](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZExIcmRrVUluWFpXdmZ2TUdzMUh2ckwwTHptWTVXa193cXR2c0RSSUE0S05vOFk2YmIycWZtMHpvWkhRcFNQOGxnOGN0VWl5TkU2WmhHNEZtZlRFczdBa1dpRVJUSHBnMzVZaDhQcW5fVFZzenpJblhRTHhFMzFMbEJNNnNNMWhWSlN1ZkVBVFpjbEY5OVBHVC0tSWVFc1dMb1dLeXlsdV9fQ3dWei10MFljY3d3azkydV9wRHFtWTVZdWRWX19QRDZR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">chronic hepatitis B</span>
+
+<span class="news-basis">Link: “chronic hepatitis B” → predicted indication “chronic hepatitis B virus infection” (L5)</span>
+
+Source: [De Último Minuto](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZExIcmRrVUluWFpXdmZ2TUdzMUh2ckwwTHptWTVXa193cXR2c0RSSUE0S05vOFk2YmIycWZtMHpvWkhRcFNQOGxnOGN0VWl5TkU2WmhHNEZtZlRFczdBa1dpRVJUSHBnMzVZaDhQcW5fVFZzenpJblhRTHhFMzFMbEJNNnNNMWhWSlN1ZkVBVFpjbEY5OVBHVC0tSWVFc1dMb1dLeXlsdV9fQ3dWei10MFljY3d3azkydV9wRHFtWTVZdWRWX19QRDZR?oc=5)
+
+---
 
 ### [40 Jahre AIDS - Wir leben noch im TV Programm: 15.12. - 14:45 - tagesschau24](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNjc1ZE4xQ0U3cXNYZFcySm9kRjhfSzhQUWRNU0xlVllNTVVvUGRWckJTbU1NZXhscjlpdzB3YWYwaVY1QXBlYlF3OGdXTEMzejUzak5fa3FCVUF6ZVk0X0ZZblVZSUdlMnBjbkZaT0ZtUkdwQVBVTzNtTF82MVN4UGtVVGRxSEJwSDBMM01odm5oN243TVE?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [RND.de](https://news.google.com/rss/articles/CBMi8gFBVV95cUxORUJWZVRZb3J2bTEyN0tVai1PZ1J3YlN3VWRONGVmZHYyWFZjQ0RQNUl0NlItdUs3R3U0c0h0aDZudmpxV1gwVXVCUHM4aUdXejlqS1JnYVQ1ZXRPa3Z3bUQyUUZzemg1aW1UR0QtdjdlR092ZF94WFdfRzduVzFsYVhMWEVGWlNPNVRDaVgwcFlxaWlaZUlKTGpPb0FpT1hyTFdERFNqT3U2MU1qTGZWUGNaRGZrb1hsN3BvWWNfRlVpQnhZWmdfczZlWTAzWGRwcUk2SUlTSFVIRG1wZlZySHFjWVpvYmNxdHhHWmdvRHQxUQ?oc=5)
-
----
-
-### [Welt-Aids-Tag: Antidiskriminierungsstelle fordert Ende beruflicher Benachteiligung](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdHl0Mk81VjVRcVc1US16WWZVUWwwMHBoWlRPUWVCd2pNLWZHb1loWTNWYkxCV1FtblVqZHZRRGlHaU01RmlkeERDak41MXhrMjI2NmZ4X08ydlQ0NHloazFjWUVJY0dlYjNoWXVHTWgxT2JSX04wTFlQbkh6a3dfUVp1X0VMRkVsNnJVWHl3N1ExT1RVUWxUa1Y5X3dNSnhSelU3dHB5Mk1MTmt2eDJXVHlES3lPQmpvS0hjTmhyLXVVTlA4cjR5VnE3R0xSZjhDR3FYeWVLX3g5ZGtKT2pZ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [EU-Schwerbehinderung](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdHl0Mk81VjVRcVc1US16WWZVUWwwMHBoWlRPUWVCd2pNLWZHb1loWTNWYkxCV1FtblVqZHZRRGlHaU01RmlkeERDak41MXhrMjI2NmZ4X08ydlQ0NHloazFjWUVJY0dlYjNoWXVHTWgxT2JSX04wTFlQbkh6a3dfUVp1X0VMRkVsNnJVWHl3N1ExT1RVUWxUa1Y5X3dNSnhSelU3dHB5Mk1MTmt2eDJXVHlES3lPQmpvS0hjTmhyLXVVTlA4cjR5VnE3R0xSZjhDR3FYeWVLX3g5ZGtKT2pZ?oc=5)
 
 ---
 

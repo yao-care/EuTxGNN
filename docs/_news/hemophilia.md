@@ -3,9 +3,9 @@ layout: default
 title: "hemophilia News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about hemophilia. 8 articles, 3 related drugs."
+description: "Health news about hemophilia. 11 articles, 3 related drugs."
 permalink: /news/hemophilia/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # hemophilia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about hemophilia?">
-<strong>hemophilia</strong> currently has <strong>8 news articles</strong> and 3 related drugs.
+<strong>hemophilia</strong> currently has <strong>11 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “hemophilia” and list
 </ul>
 </div>
 
-## Related News (8)
+## Related News (11)
+
+### [Acquired hemophilia A mimics surgical bleeding after C-section - Hemophilia News Today](https://news.google.com/rss/articles/CBMimgFBVV95cUxNejU2VWhHcjFGc0x2endnV3c5RUVlZmM0anA1OWFETmxmdl9BRmtrMm42NXRsQXd3UTNKOWdrYjlRZWdMeDJ2ZWxTTEp3d3VHdnA5bXU4eFRoRkxxYnNwekQxV3ZQRUhmbE5vTW9RV0Uyc3FQaUJWTUt6TDh2OHJxUy01Y0lFUWY4UXBpZXRXNkxLdmFvWHRqenB3?oc=5)
+
+2026-12-15
+
+Source: [Hemophilia News Today](https://news.google.com/rss/articles/CBMimgFBVV95cUxNejU2VWhHcjFGc0x2endnV3c5RUVlZmM0anA1OWFETmxmdl9BRmtrMm42NXRsQXd3UTNKOWdrYjlRZWdMeDJ2ZWxTTEp3d3VHdnA5bXU4eFRoRkxxYnNwekQxV3ZQRUhmbE5vTW9RV0Uyc3FQaUJWTUt6TDh2OHJxUy01Y0lFUWY4UXBpZXRXNkxLdmFvWHRqenB3?oc=5)
+
+---
 
 ### [Novo Nordisk's Hemophilia Drug Cuts Bleeds in Patients Switching From Roche's Hemlibra](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWkxQQUFyQjhWZlo0NzJKSTBtUUtNSzJfMUhKSUZENms3TTVjRXl5QXNUdzVabkNkTDZ3V0w4dE1fLWk0ek1UbURUOHdnbm1fTFJaNXFqZ2xiWklra0dTV2xmVTNvWng1MHVmQ0NUc1AxN3Rudk5Yd3BhSDRqemNEcDhtbjJjVFk5VjRDaVFBOU5tczBuYUdYdlNQdDFOUURvcnlGeFlPc2Y2Umt0NHEtRGdZY01HY2JzVzI5ZVJvQXlJUQ?oc=5)
 
@@ -53,6 +61,22 @@ Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE9jR2tXelJj
 2026-12-15
 
 Source: [The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMitgFBVV95cUxOaDA1aE0wMUtFM1ZzVlM1dzA5WVJiS3VSVnFLekhBVXVscVNEemI1T09LWnY5dmMzbHBCNkRZYUtBNXI2NUhsbE9kZTBEN3pqVGRhN1dSMDVldHhlanRad0c3QVIzZlJkcnViWEZTdDdlUWswT1VUV2JxUGlKb1FNX29aSk9tUmVacXhJa1FOaFF6RC1sd1VkVmhaYkFCRElWd0lsQnRFV1Q2UXhrUUszbmppd1ZKUQ?oc=5)
+
+---
+
+### [FDA extends review of Novo Nordisk hemophilia drug denecimig](https://news.google.com/rss/articles/CBMitAFBVV95cUxQQm1qa2VKSW9falJHU0xIVDdtOG4tM2psT3pudFF3ZXk4S2J3UkRCdG55cmFXMGRQU0VwY1NwM3UwVVY4LWFnT0R5X04yV3VlNjhrN2lodjlxVHFqTlBvcFk0bWVFY09LVkpsMUNuTF93Wjl1WG0zckl5b05CcUhBYUZleWd6OHEybGNvQ1pBcFRUS2pIMU1vNDZMZl83dElrU1FPa3lud2xZM2Z6UmlmZUQ5bFY?oc=5)
+
+2026-12-15
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMitAFBVV95cUxQQm1qa2VKSW9falJHU0xIVDdtOG4tM2psT3pudFF3ZXk4S2J3UkRCdG55cmFXMGRQU0VwY1NwM3UwVVY4LWFnT0R5X04yV3VlNjhrN2lodjlxVHFqTlBvcFk0bWVFY09LVkpsMUNuTF93Wjl1WG0zckl5b05CcUhBYUZleWd6OHEybGNvQ1pBcFRUS2pIMU1vNDZMZl83dElrU1FPa3lud2xZM2Z6UmlmZUQ5bFY?oc=5)
+
+---
+
+### [Novo Nordisk gets EU CHMP nod for FREHEMGO hemophilia therapy](https://news.google.com/rss/articles/CBMirgFBVV95cUxNR0RFdkxac0laYjFuUk1kSkh5cHNHNllnT0twMzM0LUN2TDhrV0tWaEZKZEFkYlA0T0llUFV4WmpzVTh4bnlVR1hfNUZLM0ZYVHNlaVZmQUU1OTc0R2dNX2R4WmxQMjdSS3BhN2JMbmlFOUVhT2JvMEJNZ210eXZoNjk0UDBzUmNTT01uOEhuLXVySWRpQ1RQUnBZNFJMZW5XcFJ5XzNrTkI0SkhITFE?oc=5)
+
+2026-12-15
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMirgFBVV95cUxNR0RFdkxac0laYjFuUk1kSkh5cHNHNllnT0twMzM0LUN2TDhrV0tWaEZKZEFkYlA0T0llUFV4WmpzVTh4bnlVR1hfNUZLM0ZYVHNlaVZmQUU1OTc0R2dNX2R4WmxQMjdSS3BhN2JMbmlFOUVhT2JvMEJNZ210eXZoNjk0UDBzUmNTT01uOEhuLXVySWRpQ1RQUnBZNFJMZW5XcFJ5XzNrTkI0SkhITFE?oc=5)
 
 ---
 

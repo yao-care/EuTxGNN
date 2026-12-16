@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about angioedema. 10 articles, 1 related drugs."
 permalink: /news/angioedema/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # angioedema News
@@ -32,11 +32,11 @@ This page brings together the latest health news about “angioedema” and list
 
 ## Related News (10)
 
-### [Angioedema Treatment Market Forecast Emphasizes Major Growth Prospects Through 2030](https://news.google.com/rss/articles/CBMinAFBVV95cUxQamt5a0RBeDl3STl1b3RhZ0JaenZSNmN3aUV3c2VmUEp0dmxyQklFeW1VanNKRjRweTRhejRXN2l6ZnVjWXowcm9ha1QwZzVGU1l2WmxveWF5ZDJ3andHQUZ4WmhPZFlSME1sYVpSQlBuUGZ0YWN4Z28tQjdWQ3BqNlpCamdiNlRhSXlZRlY5VGNJMVRZWk5lQjFaSUw?oc=5)
+### [Hereditary Angioedema Therapeutics Market Forecast Reveals Major Growth Prospects Through 2030](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaG1DR2RwQmlERExqbkdXamt5WDZfSVF2MERXZHdUcnNtcjRzQVo1M0c3UlVSdS1jZ1BldkdjY1hkWWluR3E4VmtpMVU5aDZUbWF0dFVqcXl1dkZVRUpyMjJQUnRyWFRPVFJ4czh5S3lWUmV4T0Jvc0xfcDN6a1ZOc1c4cnpjR3kyQ2JGVEtCNGtZN0cyUE1mMm1R?oc=5)
 
 2026-12-15
 
-Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQamt5a0RBeDl3STl1b3RhZ0JaenZSNmN3aUV3c2VmUEp0dmxyQklFeW1VanNKRjRweTRhejRXN2l6ZnVjWXowcm9ha1QwZzVGU1l2WmxveWF5ZDJ3andHQUZ4WmhPZFlSME1sYVpSQlBuUGZ0YWN4Z28tQjdWQ3BqNlpCamdiNlRhSXlZRlY5VGNJMVRZWk5lQjFaSUw?oc=5)
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaG1DR2RwQmlERExqbkdXamt5WDZfSVF2MERXZHdUcnNtcjRzQVo1M0c3UlVSdS1jZ1BldkdjY1hkWWluR3E4VmtpMVU5aDZUbWF0dFVqcXl1dkZVRUpyMjJQUnRyWFRPVFJ4czh5S3lWUmV4T0Jvc0xfcDN6a1ZOc1c4cnpjR3kyQ2JGVEtCNGtZN0cyUE1mMm1R?oc=5) · [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQamt5a0RBeDl3STl1b3RhZ0JaenZSNmN3aUV3c2VmUEp0dmxyQklFeW1VanNKRjRweTRhejRXN2l6ZnVjWXowcm9ha1QwZzVGU1l2WmxveWF5ZDJ3andHQUZ4WmhPZFlSME1sYVpSQlBuUGZ0YWN4Z28tQjdWQ3BqNlpCamdiNlRhSXlZRlY5VGNJMVRZWk5lQjFaSUw?oc=5)
 
 ---
 

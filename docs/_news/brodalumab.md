@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Brodalumab. 10 predicted indications."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Brodalumab News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 </div>
 
 ## Related News (27)
+
+### [US Records Show Distinct Seasonal Patterns Across Seven Eye Conditions](https://news.google.com/rss/articles/CBMimwFBVV95cUxOS2JaWUc1TndpU3hZT2lNRGQ4ZG0wWTFJblctQTRTNzNaN2VBM25oR2g2SG9BWS02MEd5bTVBczhCWmFsU3lid1oxRUlaVzBncDUyZUdqUlliOW9VSGl0WmgyNU9yUXFWSHRPWEMwU0pQV1ZWSUhGWnE3cVJJLVVqRGtxZERwd2I0UU91VnlweGhQc0hRWnZESG5ITQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">eye conditions</span>
+
+<span class="news-basis">Link: “eye conditions” → predicted indication “eye disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOS2JaWUc1TndpU3hZT2lNRGQ4ZG0wWTFJblctQTRTNzNaN2VBM25oR2g2SG9BWS02MEd5bTVBczhCWmFsU3lid1oxRUlaVzBncDUyZUdqUlliOW9VSGl0WmgyNU9yUXFWSHRPWEMwU0pQV1ZWSUhGWnE3cVJJLVVqRGtxZERwd2I0UU91VnlweGhQc0hRWnZESG5ITQ?oc=5)
+
+---
 
 ### [Frage zu Skyrizi und Krebs](https://news.google.com/rss/articles/CBMiggFBVV95cUxOeXN3Q0JYSWxHQ0h3RnF2MHU0Q0p1Mnl5RnZFVmRJWHFQUFg4MDBLS3laRjNIWGp2ajVNZFc5STA3MUVWNTB4ZXI2MlFtV1pEY20xYjBxX1YxY1hMS3hRa0dhV1djMWIwTG9ON1dHLXEzUXVLWHByY3FrQWtFWlpHa25n?oc=5)
 
@@ -301,16 +311,6 @@ Source: [Medical News Today](https://news.google.com/rss/articles/CBMiuAFBVV95cU
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
 Source: [Psoriasis-Netz](https://news.google.com/rss/articles/CBMihgFBVV95cUxPQk10RlIteHlYR3gwSmcycGdaQkx5T0JQMHQwVzN3ZU9GLUhFMkc2VjFkUmxsUVVfQjlzdkxzWmIzV0NWYkVwbXl0dzhVYkVpbXZNSjhSaGZtTVE0cWJibXN6Y25LRzV6QnBDRExVZG0yWWJVOUhDaGx0NEQxdVl6UkgwLWE2QQ?oc=5)
-
----
-
-### [Hat jemand langfristige positive Erfahrungen bei Psoriasis an den Händen gemacht? Wenn ja, womit?](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQM2w4M2tZZ2RiTnlkaFRvVlRNcWx4Q3VxSjZoemJWQl9ndURGZ0oxejRVN2JsYmNLR0RpMTRBMGNTOWY5amxyNjJXUmhJM1djU3dDVC01UnZmc1RqSXhTU0NTYXVqRm54dWJMUTlqVVhQeGJvVjhPYTBjWGVTYTFHUkZyZl9Ed2QxcUpDTm9GTXFkTDdLVHFqUnotcHRpRE5KU1JlX1RTUE5iUlpSbmZjYkxaQjFZUHhFOERvcmN3cmxqZ01ybVJ4VHIxamxzNDhqTmFMU1ZFZnloaWkyUGd4bGZlUQ?oc=5)
-
-2026-11-15 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [Psoriasis-Netz](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQM2w4M2tZZ2RiTnlkaFRvVlRNcWx4Q3VxSjZoemJWQl9ndURGZ0oxejRVN2JsYmNLR0RpMTRBMGNTOWY5amxyNjJXUmhJM1djU3dDVC01UnZmc1RqSXhTU0NTYXVqRm54dWJMUTlqVVhQeGJvVjhPYTBjWGVTYTFHUkZyZl9Ed2QxcUpDTm9GTXFkTDdLVHFqUnotcHRpRE5KU1JlX1RTUE5iUlpSbmZjYkxaQjFZUHhFOERvcmN3cmxqZ01ybVJ4VHIxamxzNDhqTmFMU1ZFZnloaWkyUGd4bGZlUQ?oc=5)
 
 ---
 

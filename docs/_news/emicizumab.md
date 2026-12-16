@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Emicizumab. 10 predicted indications."
 permalink: /news/emicizumab/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Emicizumab News
@@ -44,13 +44,13 @@ This page combines the AI-predicted indications for Emicizumab with the latest h
 
 ## Related News (1)
 
-### [Emicizumab supply halt strains Telangana haemophilia care](https://news.google.com/rss/articles/CBMiekFVX3lxTE5wN0RmV0Q4ZVFid3oyVFloWUZEYmZNTFB0bnV5dFNmbDJtQV80eXh6UFdmeExaWTZ4b0g0VTRrQnV2eURRX1VlamZGMHU1YlhxUi04ZXNHZmtvVHJXcnYtejUxRngzbjRGTFVQVU4wcVAzT3p0cF9GUHhR?oc=5)
+### [Emicizumab supply halt strains Telangana haemophilia care - Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE5wN0RmV0Q4ZVFid3oyVFloWUZEYmZNTFB0bnV5dFNmbDJtQV80eXh6UFdmeExaWTZ4b0g0VTRrQnV2eURRX1VlamZGMHU1YlhxUi04ZXNHZmtvVHJXcnYtejUxRngzbjRGTFVQVU4wcVAzT3p0cF9GUHhR?oc=5)
 
 2026-12-15 <span class="news-drug-tag">Emicizumab</span>
 
 <span class="news-basis">Link: “emicizumab” → the news mentions this drug</span>
 
-Source: [urbanacres.in](https://news.google.com/rss/articles/CBMiekFVX3lxTE5wN0RmV0Q4ZVFid3oyVFloWUZEYmZNTFB0bnV5dFNmbDJtQV80eXh6UFdmeExaWTZ4b0g0VTRrQnV2eURRX1VlamZGMHU1YlhxUi04ZXNHZmtvVHJXcnYtejUxRngzbjRGTFVQVU4wcVAzT3p0cF9GUHhR?oc=5)
+Source: [Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE5wN0RmV0Q4ZVFid3oyVFloWUZEYmZNTFB0bnV5dFNmbDJtQV80eXh6UFdmeExaWTZ4b0g0VTRrQnV2eURRX1VlamZGMHU1YlhxUi04ZXNHZmtvVHJXcnYtejUxRngzbjRGTFVQVU4wcVAzT3p0cF9GUHhR?oc=5)
 
 ---
 

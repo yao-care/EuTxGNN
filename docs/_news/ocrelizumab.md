@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Ocrelizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Ocrelizumab?">
-<strong>Ocrelizumab</strong> currently has <strong>40 news articles</strong>, with 5 predicted indications.
+<strong>Ocrelizumab</strong> currently has <strong>42 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (42)
 
 ### [Los especialistas y las pacientes reclaman mayor atención al impacto de la menopausia en la esclerosis múltiple - Redacción Médica](https://news.google.com/rss/articles/CBMingJBVV95cUxNcWx1YU5SMFBmQnN1eDlSNlZxazMzT3hBTkQ0QTVJMk1Ca29PeDh4ekcxRV93MndoazNZZUFhSXdEMDlDNlMwYVVqU2FSRWtFN2VPbHVrdmZtUDl3eTUwcHAzSGxtYTkxcFY4cHVyTGVOZF9lWG80cEtrVG9yajc4b1Zsd1AyWjB6YUVPSFZ0NjJsenNjUXBXcWljSTFEUXhaTDZjNzlsSzE4bVFZTUUwRjg2dVZsTEU1Z1RkdjBpeG1DbmZfSFBsTVRWY0RGSm13d2JSXzlXTHlha0N5M3h3V1pxdHJqRmtQZlNtMDBKdDVLVC1qMGowWjJpQThRbTZoa05CTnB5SDI2UlJDSDZ5eHVoUHctSk9IYnNVcEhB0gGjAkFVX3lxTE40ZE8wakRZRkpDOFBubmpwbUVFejZFVXJjalE3SFNjaVd0VzhLd2RKbHBxS3loZFhIUTF6WVFNRFNDMDhoSEVhZUpxQTVpS0JvMjRFYjVWa1JmR0FQTDFlUmo2Nl9ZajY5VEloTW1pVU5UOXh1VWN1VFR0TnZTcFBXQWJHdUR6cmZPbUtIUWdRUEVJMlZDYnhpTU15dGprR2RJWHZYd3o0dUs2aVN6RnhBQnZFUzJEUjhQV3R0S2ZkdllxTHJuYld4UDRKMjNsb3RydWQwZ1JEQ1FycHhZUW16NXI3UXNKNHZhUENRVFo2YzZqeXJJWUlOTmtTTWZWR09OSU5HUE1vYjYyWEdwa195YjRnX1hBeWY5eEp6MFZ4TlM0UQ?oc=5)
 
@@ -46,6 +46,26 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 <span class="news-basis">Link: “esclerosis múltiple” → original (approved) indication</span>
 
 Source: [Redacción Médica](https://news.google.com/rss/articles/CBMingJBVV95cUxNcWx1YU5SMFBmQnN1eDlSNlZxazMzT3hBTkQ0QTVJMk1Ca29PeDh4ekcxRV93MndoazNZZUFhSXdEMDlDNlMwYVVqU2FSRWtFN2VPbHVrdmZtUDl3eTUwcHAzSGxtYTkxcFY4cHVyTGVOZF9lWG80cEtrVG9yajc4b1Zsd1AyWjB6YUVPSFZ0NjJsenNjUXBXcWljSTFEUXhaTDZjNzlsSzE4bVFZTUUwRjg2dVZsTEU1Z1RkdjBpeG1DbmZfSFBsTVRWY0RGSm13d2JSXzlXTHlha0N5M3h3V1pxdHJqRmtQZlNtMDBKdDVLVC1qMGowWjJpQThRbTZoa05CTnB5SDI2UlJDSDZ5eHVoUHctSk9IYnNVcEhB0gGjAkFVX3lxTE40ZE8wakRZRkpDOFBubmpwbUVFejZFVXJjalE3SFNjaVd0VzhLd2RKbHBxS3loZFhIUTF6WVFNRFNDMDhoSEVhZUpxQTVpS0JvMjRFYjVWa1JmR0FQTDFlUmo2Nl9ZajY5VEloTW1pVU5UOXh1VWN1VFR0TnZTcFBXQWJHdUR6cmZPbUtIUWdRUEVJMlZDYnhpTU15dGprR2RJWHZYd3o0dUs2aVN6RnhBQnZFUzJEUjhQV3R0S2ZkdllxTHJuYld4UDRKMjNsb3RydWQwZ1JEQ1FycHhZUW16NXI3UXNKNHZhUENRVFo2YzZqeXJJWUlOTmtTTWZWR09OSU5HUE1vYjYyWEdwa195YjRnX1hBeWY5eEp6MFZ4TlM0UQ?oc=5)
+
+---
+
+### [Células reversibles podrían ser clave para desarrollar nuevos tratamientos contra la esclerosis múltiple](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMzFkb19uSFB3a1NKbnNlbzQ3eUl2Ykc1czlRZkRrbXhCTzUzWGp6RVhHeUxDRjd0NUh6MjBsbFdRckdZN2cwek11Y1pKcno2Z2VodG9pZVQ0RXYtSXF2OHFHTXQyd0lnemRmR3hmVHNrcDQ1QlJSSmVkR2FvRnZ2RmR3TWZXNUdrMmloVmg1Vmt0VlFIQUc3bnpzTFZQZFhmcjdIbjB2VHh1ZkJ6andSYnpFRE1kN1JXdmxvY0stQXpDZm1mQkFzbzN2eXVOYTdqMG9HOGtYS0R4NFBEREhhMQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">esclerosis múltiple</span>
+
+<span class="news-basis">Link: “esclerosis múltiple” → original (approved) indication</span>
+
+Source: [ConSalud](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMzFkb19uSFB3a1NKbnNlbzQ3eUl2Ykc1czlRZkRrbXhCTzUzWGp6RVhHeUxDRjd0NUh6MjBsbFdRckdZN2cwek11Y1pKcno2Z2VodG9pZVQ0RXYtSXF2OHFHTXQyd0lnemRmR3hmVHNrcDQ1QlJSSmVkR2FvRnZ2RmR3TWZXNUdrMmloVmg1Vmt0VlFIQUc3bnpzTFZQZFhmcjdIbjB2VHh1ZkJ6andSYnpFRE1kN1JXdmxvY0stQXpDZm1mQkFzbzN2eXVOYTdqMG9HOGtYS0R4NFBEREhhMQ?oc=5)
+
+---
+
+### [Scoperte le cellule dove si sviluppa la sclerosi multipla](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcll3UmxCR3hzS3NQUWlrWEFUNkpGMUR1U0NvdERvb08wZ05KUWlJVWh3SGR5R3ZpSklueTF0VDJnVjNIY2hoQmVQTzc1SnctcWlTUnFuRmROcFB4TnoyQ2RYdWpQZ3NNR1hiN2RFeVQ4MVh4QXc3UFl2c2N5YUhYMXhobnU5a2NiOHpwSWRnTC0yY1Nx?oc=5)
+
+2026-12-15 <span class="news-indication-tag">sclerosi multipla</span>
+
+<span class="news-basis">Link: “sclerosi multipla” → original (approved) indication</span>
+
+Source: [AGI](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcll3UmxCR3hzS3NQUWlrWEFUNkpGMUR1U0NvdERvb08wZ05KUWlJVWh3SGR5R3ZpSklueTF0VDJnVjNIY2hoQmVQTzc1SnctcWlTUnFuRmROcFB4TnoyQ2RYdWpQZ3NNR1hiN2RFeVQ4MVh4QXc3UFl2c2N5YUhYMXhobnU5a2NiOHpwSWRnTC0yY1Nx?oc=5)
 
 ---
 

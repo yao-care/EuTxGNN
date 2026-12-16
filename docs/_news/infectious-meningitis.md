@@ -3,9 +3,9 @@ layout: default
 title: "meningitis (infectious meningitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about meningitis (infectious meningitis). 31 articles, 1 related drugs."
+description: "Health news about meningitis (infectious meningitis). 32 articles, 1 related drugs."
 permalink: /news/infectious-meningitis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # meningitis (infectious meningitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about meningitis (infectious meningitis)?">
-<strong>meningitis (infectious meningitis)</strong> currently has <strong>31 news articles</strong> and 1 related drugs.
+<strong>meningitis (infectious meningitis)</strong> currently has <strong>32 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “meningitis” and list
 </ul>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [‘Her legacy needs to be this never happening to another family’ - Kent Online](https://news.google.com/rss/articles/CBMisgFBVV95cUxOdUtnSl9NaFZMdHM2ak1welltM0txYjltcXJLOExCbzQyc2RMZ05FNG02WVl0dkhHbGdTMUE2dndWSklyak1hU0VZYi1jbXZpelQyamF6aHVwME5JTEVrdDhVNkhwWGRleEJGeHdpd0tmV3JOUUJSLUd0UnFOdm9OWTE4RXctOHBCZ3BKaEk0STJDNnZwWEkxXzd2cFYwcWk1TzJKREhJV0wyRG1hWmFvMnVn?oc=5)
+
+2026-12-15
+
+Source: [Kent Online](https://news.google.com/rss/articles/CBMisgFBVV95cUxOdUtnSl9NaFZMdHM2ak1welltM0txYjltcXJLOExCbzQyc2RMZ05FNG02WVl0dkhHbGdTMUE2dndWSklyak1hU0VZYi1jbXZpelQyamF6aHVwME5JTEVrdDhVNkhwWGRleEJGeHdpd0tmV3JOUUJSLUd0UnFOdm9OWTE4RXctOHBCZ3BKaEk0STJDNnZwWEkxXzd2cFYwcWk1TzJKREhJV0wyRG1hWmFvMnVn?oc=5)
+
+---
 
 ### [Parents of meningitis outbreak victim call on government to prevent more from dying from disease](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX3l0bW5faWxwX2h6SDI3QTI1TVdXZVY0RTFFQmx6Zlc1SmRTNDdjSnV5T2ROOThoM0MybjBWU1pENXZ1Ui1LMWlRNDM4Y0tWOFNyQVZud0J5bmFQX3plR3NobW81eVdkTFBTUGd3dnhPcXE5dm95MnR0VEJiR0NkS1VMRjZfOHpncGln?oc=5)
 
