@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Duloxetine News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 
 ## Related News (50)
 
+### [Nierenfunktion im Alter: Warum Früherkennung bei Diabetes unverzichtbar bleibt](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSGpLNHRSeUJHc0pSaHlkYkQxMHd4WFozbHRjV2kwUkhwemgybEp3dlJmaGtEcWdLcU1SM05MZGtualJ0REc4bzQ1Y005Z2ZiUjZKeW5aZjhhYWl4bDhTSGtRTGFuRTRSbG5ORGxwU0tOamg4RmNBTHp4WUhiWWFISlBvTUNVUk5tVm1QMTk0VHlOaWNtSlZ6ek5NbGxKVURNek1uUExjMUV5dEh2LTNSYzZGYjE0QlR4TDM5NnR2emozaE5ieTRkT3hLYnlwRVppNDlIN094OTBWbUU3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [mgb-medizin.de](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSGpLNHRSeUJHc0pSaHlkYkQxMHd4WFozbHRjV2kwUkhwemgybEp3dlJmaGtEcWdLcU1SM05MZGtualJ0REc4bzQ1Y005Z2ZiUjZKeW5aZjhhYWl4bDhTSGtRTGFuRTRSbG5ORGxwU0tOamg4RmNBTHp4WUhiWWFISlBvTUNVUk5tVm1QMTk0VHlOaWNtSlZ6ek5NbGxKVURNek1uUExjMUV5dEh2LTNSYzZGYjE0QlR4TDM5NnR2emozaE5ieTRkT3hLYnlwRVppNDlIN094OTBWbUU3?oc=5)
+
+---
+
 ### [Un fármaco para la diabetes también podría ayudar con los problemas de insuficiencia cardíaca - Muy Interesante](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSldMNjliY2x0Y2tSamRHenNRb01EalhLcndPQnpqczkxcWFTZ3I1emNhUkoyeDVmTmFRNG02a2FyVV9kOTZXdUJ3X3JWZkFHaWNBM3RzWHAwbXlmSEU5UEpYOUptT21mZ0RVamtoTFNTejVHX1ZKVVFSRkdMMG5FTlp3emRqMUtU?oc=5)
 
 2026-12-16 <span class="news-indication-tag">diabetes</span>
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Muy Interesante](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSldMNjliY2x0Y2tSamRHenNRb01EalhLcndPQnpqczkxcWFTZ3I1emNhUkoyeDVmTmFRNG02a2FyVV9kOTZXdUJ3X3JWZkFHaWNBM3RzWHAwbXlmSEU5UEpYOUptT21mZ0RVamtoTFNTejVHX1ZKVVFSRkdMMG5FTlp3emRqMUtU?oc=5)
+
+---
+
+### [Blutzucker messen ohne Diabetes: Forscher warnen vor falschen Schlüssen - Lauterbacher Anzeiger](https://news.google.com/rss/articles/CBMiygFBVV95cUxPT2h5WkFwUEFtSmduNWpJaUp3VWhqbTdoU3E1UnNjMUxzWjREakJZaG82dUxpa2VnUmdMMVRJOUlaaG4wejR4ZGdXNWJWWXNwSHZGTnIybWdXV3lTN0toaVFMTnF6UHp6d3lwRDlyNFVkRllhaG44ZE1OLTVaZHFxNWFMYy1YRFhBWEZxUFotY2hmYks4cnlWNEQ0Y0RqOWgwSTN1OUZKTFhORnYybjJFaFpiSUI3TjBRLVdtUE9wRzRDZnZrdVQ2RXpB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Lauterbacher Anzeiger](https://news.google.com/rss/articles/CBMiygFBVV95cUxPT2h5WkFwUEFtSmduNWpJaUp3VWhqbTdoU3E1UnNjMUxzWjREakJZaG82dUxpa2VnUmdMMVRJOUlaaG4wejR4ZGdXNWJWWXNwSHZGTnIybWdXV3lTN0toaVFMTnF6UHp6d3lwRDlyNFVkRllhaG44ZE1OLTVaZHFxNWFMYy1YRFhBWEZxUFotY2hmYks4cnlWNEQ0Y0RqOWgwSTN1OUZKTFhORnYybjJFaFpiSUI3TjBRLVdtUE9wRzRDZnZrdVQ2RXpB?oc=5)
 
 ---
 
@@ -104,6 +124,16 @@ Source: [The Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbnI3blJ
 
 ---
 
+### [La infertilidad masculina se asocia a un mayor riesgo de muerte prematura, cáncer y enfermedades crónicas](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQXIwendRdFFlaUhCT1JnZ29HR3lIWVVvV2JuVVJmdnlKWElDRnhwSGk0U2dLTXh4SjQtVGxCUEdCLTdSUHBKcmJES3dRR3RtOElRZ2NmdUt2UVU4YnpCUlJfNzR5aG92akFxbF9PVk9Lb3FkLW5VRU5tZXZySFozRm1OY3FzRjlZaG84QlNJWTBDUWZmMzVWSzI0RFBPY1ltam9acDNXeEJnSm5PT1VxbUYyempfaWR5ZW5BOXc1d1lRZXJFNUhmbU11anhhYVVHVkVtMzJOUEVCaXE3S1RZ0gH6AUFVX3lxTE1RMV9lbFdDZWppSU9US2IyWGFFaTViZDZkVHhSLUJySTV4Rk54LTRkQWJwaGszQmV2XzFOblFBZUtGQXgwS3FhQVJpcXhZbThRNEJpVFJWTEZRblZxTkxjSkR3dWlxRDR0QXNSMkhhT1hwWjAwd08zTmRtWTdZNU5SWEJqOWtRNTdKakhQRzN0aG1GakVFZm1tN0pMdGtjNTNjU0VlLWxxNzhIQ2ZOMk9FbWtyZFMzX3E3QmdTT1AzeXMwNHluN3g2cWRvUld3aEtJeVNsSmYxQURIdXJhckNoZmJtLTlZNHlJQ1RBb1JWUWpGS2FTN3NOQXc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Infobae](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQXIwendRdFFlaUhCT1JnZ29HR3lIWVVvV2JuVVJmdnlKWElDRnhwSGk0U2dLTXh4SjQtVGxCUEdCLTdSUHBKcmJES3dRR3RtOElRZ2NmdUt2UVU4YnpCUlJfNzR5aG92akFxbF9PVk9Lb3FkLW5VRU5tZXZySFozRm1OY3FzRjlZaG84QlNJWTBDUWZmMzVWSzI0RFBPY1ltam9acDNXeEJnSm5PT1VxbUYyempfaWR5ZW5BOXc1d1lRZXJFNUhmbU11anhhYVVHVkVtMzJOUEVCaXE3S1RZ0gH6AUFVX3lxTE1RMV9lbFdDZWppSU9US2IyWGFFaTViZDZkVHhSLUJySTV4Rk54LTRkQWJwaGszQmV2XzFOblFBZUtGQXgwS3FhQVJpcXhZbThRNEJpVFJWTEZRblZxTkxjSkR3dWlxRDR0QXNSMkhhT1hwWjAwd08zTmRtWTdZNU5SWEJqOWtRNTdKakhQRzN0aG1GakVFZm1tN0pMdGtjNTNjU0VlLWxxNzhIQ2ZOMk9FbWtyZFMzX3E3QmdTT1AzeXMwNHluN3g2cWRvUld3aEtJeVNsSmYxQURIdXJhckNoZmJtLTlZNHlJQ1RBb1JWUWpGS2FTN3NOQXc?oc=5)
+
+---
+
 ### [La guía 2027 de la Asociación Americana de la Diabetes amplía el uso de los sensores de glucosa desde el diagnóstico de la diabetes](https://news.google.com/rss/articles/CBMilAJBVV95cUxNOHZaNUpwU2YwUTN6QlFwNVBsRjhtVVhEb0Q3eC1wS2pwZ29qV3B3TFlOMldyMlZac2gxNnI5bkZYN3ItazZyRmktNVlicGVhZWhWZFNyclJQcU84SG1zT0szV3REbERoTEtqS290ZlRwMmVkalhuTDRyXzFpYjBTbVBzZk9Icm1IQ0pSdlg1UXRvWk1XUWdnRlM4TlFNN0ttSzQwMTFCOE0zeTBuZUtfd1Y3azFJek1MOHRPX19BOUhFVFN4V1RVQnFLZWhOVjMzWW8zalBBNHNGRndoaGVua3Z6RzFuQ2JwNFBRVWdkbzV6Q0RKUG1BX3NQNE0yRnBpSHFKTlk1ZHpYMUVwWFZ1a09sRDU?oc=5)
 
 2026-12-15 <span class="news-indication-tag">diabetes</span>
@@ -121,6 +151,16 @@ Source: [Infodiabético](https://news.google.com/rss/articles/CBMilAJBVV95cUxNOH
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Euronews.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1lHQzRqcHdDUm1HeWJYNmZTSDBWaFlQRks0bmpWRW5GRlZFa3VDUFZObVhwcDhLZ3FxejhkNW40bGxCaFZXZk1CRjV6emcxcnpoTUFSWWV1a2ZTWTBaeDVxMm5MeVlqckhVSDZMQlNtRjVUblk1em51R2tVelZqVEVfVjN5c0pldXY2R3drT3EyRkFOOFc5RWpSUkVWM2IzMm5mMUhVZ095Y19CTXJTbXNR?oc=5)
+
+---
+
+### [Diabete e dolci di Natale, i 10 consigli della Sid per controllare la glicemia - Sky TG24](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNm5hSmhrV2tmX05BRDlIZ3JaZ1ZrcGlyVWM4MGhYeVEwXy12Zlo2QTRFc0RVRU1NdkpKNmRfampaekU3SXZWeTYwMUNGeEFsVmNnT3JrZ2pfeHI2TWd2bEszNlEtRGRVaXAxMG94Q29YYjl2OVp3UTdmTlA3Y015OHFDMDBTUHc3eUpTTndwVHJ1M1luZ2xMdGUwaw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [Sky TG24](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNm5hSmhrV2tmX05BRDlIZ3JaZ1ZrcGlyVWM4MGhYeVEwXy12Zlo2QTRFc0RVRU1NdkpKNmRfampaekU3SXZWeTYwMUNGeEFsVmNnT3JrZ2pfeHI2TWd2bEszNlEtRGRVaXAxMG94Q29YYjl2OVp3UTdmTlA3Y015OHFDMDBTUHc3eUpTTndwVHJ1M1luZ2xMdGUwaw?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [Il Tirreno](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMGJJZm
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [Sanità Informazione](https://news.google.com/rss/articles/CBMizAFBVV95cUxOUkhNUkJfdHhXU1Y3Z0tTUHFudFlrb3VwT2NVQjFYejNJWThWdkhHM3otM2FXbHF4UDdEYk5rUktwUGtrYTAwWnI3NDVLbENhX2dvdnNWRGRrTnIya1lCYVpKc1dlaG13NG9nVlVoaVdLT3J0Y3o3RVFHNTBnbGxXQS0zSjhzUHZlVUJNaXUwUHdweFlNeXMzdzFHeTZzV1NDU3d4LUhqNHVNZnJKVW50MVVtSHBiTk50b1JwZlFsSlZWbVJkamVvQ1hQWjg?oc=5)
-
----
-
-### [De las patatas fritas a los envases: las sustancias que ingerimos y que pueden perjudicar nuestra salud cardiovascular - 20 Minutos](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV1N2UFF2TEZVM20yRXk4VVhUakhWNnJMVTA4WmNVenc5TjA1V0tqTVZxYmpZbm1ZV0xudkRGUXpYQ3poTmF5N0Roc1NId2QtTXJtSWtFUkEtbjN0NVR3OXdocHd6c2MwZGcyS2lMWjNFVkVVeFFzX0RBZEdMVlQ0YTA1UDVTWTVCOVJYMEQ0N1VTSkJaTHAySEhaa1d2SmFxMzVERzRleVJRakxnN2RoQkNYTm5QMmdKMjl3MlVHaUR6S2pUMzFLSm9hMEhORFlOaWVZWEFRYWlZMlJHMUJXME1yT0JLekMwMjZIYg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [20 Minutos](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV1N2UFF2TEZVM20yRXk4VVhUakhWNnJMVTA4WmNVenc5TjA1V0tqTVZxYmpZbm1ZV0xudkRGUXpYQ3poTmF5N0Roc1NId2QtTXJtSWtFUkEtbjN0NVR3OXdocHd6c2MwZGcyS2lMWjNFVkVVeFFzX0RBZEdMVlQ0YTA1UDVTWTVCOVJYMEQ0N1VTSkJaTHAySEhaa1d2SmFxMzVERzRleVJRakxnN2RoQkNYTm5QMmdKMjl3MlVHaUR6S2pUMzFLSm9hMEhORFlOaWVZWEFRYWlZMlJHMUJXME1yT0JLekMwMjZIYg?oc=5)
-
----
-
-### [Proaktives Blutzuckermanagement im stressigen Alltag.](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRTNFMlp4WFFjS3p3Y2ZpVHFjbVR3NHBWdGh4ODUwMklrLWE3QlZFeGp3Rko2ZmRBcGtzNndEZm83REVZc0VNRS14YmktbWROczVBMTRES1dsNVk2cG9lMHdGd1hNMGMzOTNVUXpqVWE3R3dwc0hFNHZQMzZhRlgyNXdpTGY?oc=5)
-
-2026-12-09 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRTNFMlp4WFFjS3p3Y2ZpVHFjbVR3NHBWdGh4ODUwMklrLWE3QlZFeGp3Rko2ZmRBcGtzNndEZm83REVZc0VNRS14YmktbWROczVBMTRES1dsNVk2cG9lMHdGd1hNMGMzOTNVUXpqVWE3R3dwc0hFNHZQMzZhRlgyNXdpTGY?oc=5)
-
----
-
-### [Certains colorants contenus dans des boissons et aliments et des substances chimiques présentes dans les emballages, peuvent favoriser certaines maladies chroniques, selon deux études françaises - Jean-Marc Morandini](https://news.google.com/rss/articles/CBMi5AJBVV95cUxQbVg5bmgtS1NZYVpzTHVnaThPT3pIWGloWGx4TkRxcmpYZXh2b3paUEVRWXZRUFYza3dLTG92Q2RyZU1mMkFMUEFxdUZsUTVsUlZnTWRFZEppaVlIYndNeDRYU2d6UUFnazR0OFNyQzgyc0xweUVuZDU2NkZIOXZzQ1JNZm42N0szQTNMMFI1VGJLVmZqLUtpWXNwRHNvQlk2VXVpZ1g5T1I0XzB4RWtnS3NHT21zMVh2ZVhTaWo2ZnNUNDVPX1R0TkJzcXpvREhxc1RBMVhkZWo1Z29JTWN3b0dEMDk0aUVYSFU5cU9OeV9uRjc0bk5oamVfanBXMVNPZmROeEl1eFlsTzk2bmlqVi1oQmUtX0VMQ3BtUVB3MGY4YlROV1lBREI3TWh2a3hzalViRUlfU1p2OWw1OFA4NF92R1QyWEVoQkEwMWFndDJlTHpyQzZxT2Z3dzB1THB4M3F2bw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">diabète</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “diabète” → original (approved) indication</span>
-
-Source: [Jean-Marc Morandini](https://news.google.com/rss/articles/CBMi5AJBVV95cUxQbVg5bmgtS1NZYVpzTHVnaThPT3pIWGloWGx4TkRxcmpYZXh2b3paUEVRWXZRUFYza3dLTG92Q2RyZU1mMkFMUEFxdUZsUTVsUlZnTWRFZEppaVlIYndNeDRYU2d6UUFnazR0OFNyQzgyc0xweUVuZDU2NkZIOXZzQ1JNZm42N0szQTNMMFI1VGJLVmZqLUtpWXNwRHNvQlk2VXVpZ1g5T1I0XzB4RWtnS3NHT21zMVh2ZVhTaWo2ZnNUNDVPX1R0TkJzcXpvREhxc1RBMVhkZWo1Z29JTWN3b0dEMDk0aUVYSFU5cU9OeV9uRjc0bk5oamVfanBXMVNPZmROeEl1eFlsTzk2bmlqVi1oQmUtX0VMQ3BtUVB3MGY4YlROV1lBREI3TWh2a3hzalViRUlfU1p2OWw1OFA4NF92R1QyWEVoQkEwMWFndDJlTHpyQzZxT2Z3dzB1THB4M3F2bw?oc=5)
-
----
-
-### [« Recommandé avant tout traitement médicamenteux » : l'Inserm place le sport en premier pour 4 maladies, 3 séances par semaine](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2VWT1Y4bnd2STBHSGJXd2diak13UjUxS2Z1V0dHMWsxRlk2M1dKMDM3WWVBRFFPVHlLeHg5TGI1ZU5UUnRzRG9OVmd6bFZDbkFmUTk3VDRvaW1CNjVtQzBGUVZRdVduS1Byc01lRGhSblpXYzd1bHBGZzBDS0JoOE5uVkVWLTQ2ZmpGRGs4MXdkZUNId2U1VUNLVVN6MVFBTHZWenpkNGV5cVdfdjU3S0lFV292dTZNaUc5UDRUUjRKSlEtblRiS0I4SFRQUGNX?oc=5)
-
-2026-12-08 <span class="news-indication-tag">dépression</span>
-
-<span class="news-basis">Link: “dépression” → original (approved) indication</span>
-
-Source: [JeChange](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2VWT1Y4bnd2STBHSGJXd2diak13UjUxS2Z1V0dHMWsxRlk2M1dKMDM3WWVBRFFPVHlLeHg5TGI1ZU5UUnRzRG9OVmd6bFZDbkFmUTk3VDRvaW1CNjVtQzBGUVZRdVduS1Byc01lRGhSblpXYzd1bHBGZzBDS0JoOE5uVkVWLTQ2ZmpGRGs4MXdkZUNId2U1VUNLVVN6MVFBTHZWenpkNGV5cVdfdjU3S0lFV292dTZNaUc5UDRUUjRKSlEtblRiS0I4SFRQUGNX?oc=5)
 
 ---
 

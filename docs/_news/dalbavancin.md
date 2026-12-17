@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dalbavancin. 10 predicted indications."
 permalink: /news/dalbavancin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Dalbavancin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Dalbavancin?">
-<strong>Dalbavancin</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Dalbavancin</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Dalbavancin with the latest 
 <li>infective urethral stricture</li>
 <li>Chagas cardiomyopathy</li>
 <li class="indication-matched">infection-related hemolytic uremic syndrome<span class="indication-tag">📰 hemolytic uremic syndrome</span></li>
-<li>otitis externa</li>
+<li class="indication-matched">otitis externa<span class="indication-tag">📰 otitis externa</span></li>
 <li>ophthalmic herpes zoster</li>
 <li class="indication-matched">infectious mononucleosis<span class="indication-tag">📰 mono</span></li>
 <li>orbital cellulitis</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Dalbavancin with the latest 
 <p><a href="{{ '/drugs/dalbavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
 
 ### [Analysis of the Atypical Hemolytic Uremic Syndrome Treatment Market Reveals Major Growth Opportunities](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUzZ5dl9VbG81UTRQZ3BQT3U4VThrdmRXR0xSTWdCQl9JNmFkZzY5TjE1bjh6TnZucjdDYUYtVldTcjYzRFI2S2RKM3QydEZ2V0UzMnlJODE4N0Z4Wmh4RkZIU0gzTjBWOGpXTGRNUnRuQ0dtNGVKM1NFN3AxeVhCMWZreFpTaU9vcUxFaFNzREo0YUlCSWQ2ZWIwUjE?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Dalbavancin with the latest 
 <span class="news-basis">Link: “hemolytic uremic syndrome” → predicted indication “infection-related hemolytic uremic syndrome” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUzZ5dl9VbG81UTRQZ3BQT3U4VThrdmRXR0xSTWdCQl9JNmFkZzY5TjE1bjh6TnZucjdDYUYtVldTcjYzRFI2S2RKM3QydEZ2V0UzMnlJODE4N0Z4Wmh4RkZIU0gzTjBWOGpXTGRNUnRuQ0dtNGVKM1NFN3AxeVhCMWZreFpTaU9vcUxFaFNzREo0YUlCSWQ2ZWIwUjE?oc=5)
+
+---
+
+### [Otitis externa ear drop suspension back in stock - Vet Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUpGQjdmR0xsTWJoVXdSUTRYQ1RkNFBJU3ZyRXB0ZS1GdThiMENfU19FVld2RmdGRHVmQ0g3c1d1ZFBjVkFGUjFCUHF2RFZ0bW1ROTRXQWEtV0I4cUpxQVpMUkNiWHQzcmNVNkU0MXJPVXgwc2dPbWpsc1hLZmFWZ2tDVDNOSzFnZzFnSGtZOF9LREZBZUdTcEpBclhSYTBVOTFv?oc=5)
+
+2026-12-12 <span class="news-indication-tag">otitis externa</span>
+
+<span class="news-basis">Link: “otitis externa” → predicted indication “otitis externa” (L5)</span>
+
+Source: [Vet Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUpGQjdmR0xsTWJoVXdSUTRYQ1RkNFBJU3ZyRXB0ZS1GdThiMENfU19FVld2RmdGRHVmQ0g3c1d1ZFBjVkFGUjFCUHF2RFZ0bW1ROTRXQWEtV0I4cUpxQVpMUkNiWHQzcmNVNkU0MXJPVXgwc2dPbWpsc1hLZmFWZ2tDVDNOSzFnZzFnSGtZOF9LREZBZUdTcEpBclhSYTBVOTFv?oc=5)
 
 ---
 

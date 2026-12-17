@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Voxilaprevir. 10 predicted indications."
 permalink: /news/voxilaprevir/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Voxilaprevir News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Voxilaprevir with the latest
 </div>
 
 ## Related News (50)
+
+### [People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQlY1ZXpDaXhfUWpFTk1CZ05WT3BrN2x3aGJHUjhObEprcmR6THdWM3pUZXQxSXVId181RFYycnlFeDRyZEttZnFNWnhybTJxN3BQWXNSQURaNUlEckM1ek5FNGYyMmNpbDZVTGZoQ2NPck1mOUY5YlAyUnFsRVlXaVhRMEl0SE9XUk1PN1diZ0lnQTNaMjFsc0tPc3ViOHFoMkg0bVd6S0JqWTRCNnBXWDZpRVhyY1c5VjhlLVByZVJQVTUzSjlHVy1KYkN3NmgxdXFONjB2YmxXeFVock1CSjlXeVNnLWNuT0dSTWREZng0WE5scjJuVjhYNA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQlY1ZXpDaXhfUWpFTk1CZ05WT3BrN2x3aGJHUjhObEprcmR6THdWM3pUZXQxSXVId181RFYycnlFeDRyZEttZnFNWnhybTJxN3BQWXNSQURaNUlEckM1ek5FNGYyMmNpbDZVTGZoQ2NPck1mOUY5YlAyUnFsRVlXaVhRMEl0SE9XUk1PN1diZ0lnQTNaMjFsc0tPc3ViOHFoMkg0bVd6S0JqWTRCNnBXWDZpRVhyY1c5VjhlLVByZVJQVTUzSjlHVy1KYkN3NmgxdXFONjB2YmxXeFVock1CSjlXeVNnLWNuT0dSTWREZng0WE5scjJuVjhYNA?oc=5)
+
+---
+
+### [CATIE | Canadian study examines drivers of aging-related health issues in older people with HIV - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMHhROENJbDExcGpEdHpxRVRzZUh5YURpX2hxZUpzbHZ6YVV6VHNneXhqenFFQTNwWUhWSXViaWdpcjhFTk9kT1p5YTlTVGJ4RkFUX2tFQVZxaTBqNjJkUzdLbmVOMDBGTTF1ZG9lWDFBRUgzdllDMXJjTTNjRGdVamNSclBmdWI2eDlKTkE3ay1RMS1qazJxR0RGRHFnZ3hhS1J4T0xLV0F5QjNUcVJmUkJDelpRU0ViSVRMNXVYaTNzZw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMHhROENJbDExcGpEdHpxRVRzZUh5YURpX2hxZUpzbHZ6YVV6VHNneXhqenFFQTNwWUhWSXViaWdpcjhFTk9kT1p5YTlTVGJ4RkFUX2tFQVZxaTBqNjJkUzdLbmVOMDBGTTF1ZG9lWDFBRUgzdllDMXJjTTNjRGdVamNSclBmdWI2eDlKTkE3ay1RMS1qazJxR0RGRHFnZ3hhS1J4T0xLV0F5QjNUcVJmUkJDelpRU0ViSVRMNXVYaTNzZw?oc=5)
+
+---
 
 ### [New York reports first decline in chronic hepatitis B cases in five years - De Último Minuto](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZExIcmRrVUluWFpXdmZ2TUdzMUh2ckwwTHptWTVXa193cXR2c0RSSUE0S05vOFk2YmIycWZtMHpvWkhRcFNQOGxnOGN0VWl5TkU2WmhHNEZtZlRFczdBa1dpRVJUSHBnMzVZaDhQcW5fVFZzenpJblhRTHhFMzFMbEJNNnNNMWhWSlN1ZkVBVFpjbEY5OVBHVC0tSWVFc1dMb1dLeXlsdV9fQ3dWei10MFljY3d3azkydV9wRHFtWTVZdWRWX19QRDZR?oc=5)
 
@@ -91,6 +111,16 @@ Source: [South China Morning Post](https://news.google.com/rss/articles/CBMi2wFB
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Merkur](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ1cxU1gtQWtRc192MnBoZHpGeVhDOGtJWGJMNWMxT3cyVFRoZkwxT1hkZXBRYkM0cDdpXzBucVctckZDS3BYdUNWcFVDMVhvV0pfQ1dZNGpSQ1BacnR5MmdRM0dlS0RQVVZBZnQxd2F5aTl4U0xsMHJuenBvTlVBZDFjVTlrZG9ZWXdZTzBnT25HLWFFTTgwR3Vkdkw3a2ZoQWJpN1hLWWFaZkJYVy04WTNuV0pJd1BhV3B4QTlzTW5VVW56c0JqZ0VIV2V4QVJmRjFjOTJvSnk3Y1FFM1JKc0hjU1dRMFR5ZkxJaUln?oc=5)
+
+---
+
+### [SAVVY SENIOR: Listen Up! Tips for Buying OTC Hearing Aids - Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [tagesschau.de](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWGF
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMivwJBVV95cUxOZ18yeXZkUnpydmxxVHJsNXk1ZGkzRTV5UC1EVF9vQUdER3FNQTMwSzJsdnJSbzd5VnlpaFVKYWlBcFlIMm5KUnN6aEtIWjZ1NktMZUhFN3BpOTVYVXoyWnRMTVV0ZnVmbkR4MmxtNmo4VExYMUFIdjk1VS1MbmtabmlLMU14TktYTzhZSnl4SHlaRFpsN29ZLWFNQ3JsMEF2LTZFa2hsSXRnakhXM19MOGZWNUEyZktTc1FMMlZQMHRnczkyYkJmbTFBYkR0dTNYdklWTWJNazBMejZzZXdqOVBLbTdlZXlxLUFPT1R4a2F6ZHNFYTRBLUNueUpvUFdDMmpHcFBGODdBMjZsTURjZWl0WHBmTlBsX0tYanJwQlNnazlpU21SNk9xX3IzVWd2QUJNZy1hUTRHdlR4cks40gHEAkFVX3lxTE4yMC0xNmF0TUMtQ3V1aHpaQllsRzBXaFpraE1VcGFtd0E4bl9MZHpsYWZCeEtobnN1eWprS3VGYVNkLUFSU0dnWVM4WTFDTEY4LVl3Nm9qWVJfWHpGLTFKdkdPM09aMHlwS1BNcEhfdEx3QVQ3ZGV2UHBQOVVFQzI1a0NPRWplSmFfZWppUkQ3T1l5YWFaSHc0YkZKVDFlVFlmX0R0VlM0ZVVERmQzT2pVUmtUOVFHd2FYRy1QTlVkMzYtZmUzXzhLN2o2N1c5cVBiRFhpekRfcW9MdElCWEM1ZFNnUXhZRE4xbFJmTWxBUElxdmEyc3QxVFJ4UUFuUGdSNFpPb0hlOFA5b1Q1OXExTF9OVU9NOUVBNzFJWXNqRkdhWk44YTE4R2RUa0ZfUlN0aE9UNUVOVlZHS2VsWEZVb2c4bA?oc=5)
-
----
-
-### [Welt-Aids-Tag - Umfrage: Zwei Drittel der Erwachsenen in Deutschland haben noch nie HIV-Test gemacht](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcnJ5UEV0Ym5kS01pc2YyZW80OWQyUUluc3NTdEUyVjJ6UFF1T3dHVTViQzZMQ3JJVGJfTFRJUXJZM0N2ZUVCVVlQRDBHTmF3bFFhbl9pYlU3cklLVmdXTkVlMG9xanpHNldvR1VHaTZVWlJlTHg0LWFXV3l0dGhRTUR6TC1XdWF5M2dCYW5faFJUNE1ueEI0OWlrNlpkd0I1eVNLakZ3QVJmWElDZDg1MFNLRUlLZGdaTTZwZWtGRzk?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Deutschlandfunk](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcnJ5UEV0Ym5kS01pc2YyZW80OWQyUUluc3NTdEUyVjJ6UFF1T3dHVTViQzZMQ3JJVGJfTFRJUXJZM0N2ZUVCVVlQRDBHTmF3bFFhbl9pYlU3cklLVmdXTkVlMG9xanpHNldvR1VHaTZVWlJlTHg0LWFXV3l0dGhRTUR6TC1XdWF5M2dCYW5faFJUNE1ueEI0OWlrNlpkd0I1eVNLakZ3QVJmWElDZDg1MFNLRUlLZGdaTTZwZWtGRzk?oc=5)
-
----
-
-### [Serum hepatitis B virus markers reflect intrahepatic covalently closed circular DNA and transcriptional activity across chronic hepatitis B phases - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE16MllzVDd1NXMyQjMzQkcwWXpsREJYTnJLTnhXQWVnbE45MjZiejVramZvVzVzYW55NFBaaWxKUWd1azRlcHFFWFY0eU5saHpqS2lLZ3d2NXpUbzN3Z2VlemtidklzUU83ekE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">chronic hepatitis B</span>
-
-<span class="news-basis">Link: “chronic hepatitis B” → predicted indication “chronic hepatitis B virus infection” (L5)</span>
-
-Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE16MllzVDd1NXMyQjMzQkcwWXpsREJYTnJLTnhXQWVnbE45MjZiejVramZvVzVzYW55NFBaaWxKUWd1azRlcHFFWFY0eU5saHpqS2lLZ3d2NXpUbzN3Z2VlemtidklzUU83ekE?oc=5)
-
----
-
-### [1989 war es ein Todesurteil – heute lebt Carsten Duka seit 37 Jahren mit HIV](https://news.google.com/rss/articles/CBMi8gFBVV95cUxORUJWZVRZb3J2bTEyN0tVai1PZ1J3YlN3VWRONGVmZHYyWFZjQ0RQNUl0NlItdUs3R3U0c0h0aDZudmpxV1gwVXVCUHM4aUdXejlqS1JnYVQ1ZXRPa3Z3bUQyUUZzemg1aW1UR0QtdjdlR092ZF94WFdfRzduVzFsYVhMWEVGWlNPNVRDaVgwcFlxaWlaZUlKTGpPb0FpT1hyTFdERFNqT3U2MU1qTGZWUGNaRGZrb1hsN3BvWWNfRlVpQnhZWmdfczZlWTAzWGRwcUk2SUlTSFVIRG1wZlZySHFjWVpvYmNxdHhHWmdvRHQxUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [RND.de](https://news.google.com/rss/articles/CBMi8gFBVV95cUxORUJWZVRZb3J2bTEyN0tVai1PZ1J3YlN3VWRONGVmZHYyWFZjQ0RQNUl0NlItdUs3R3U0c0h0aDZudmpxV1gwVXVCUHM4aUdXejlqS1JnYVQ1ZXRPa3Z3bUQyUUZzemg1aW1UR0QtdjdlR092ZF94WFdfRzduVzFsYVhMWEVGWlNPNVRDaVgwcFlxaWlaZUlKTGpPb0FpT1hyTFdERFNqT3U2MU1qTGZWUGNaRGZrb1hsN3BvWWNfRlVpQnhZWmdfczZlWTAzWGRwcUk2SUlTSFVIRG1wZlZySHFjWVpvYmNxdHhHWmdvRHQxUQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "bowel obstruction (intestinal obstruction) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about bowel obstruction (intestinal obstruction). 11 articles, 1 related drugs."
+description: "Health news about bowel obstruction (intestinal obstruction). 12 articles, 1 related drugs."
 permalink: /news/intestinal-obstruction/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # bowel obstruction (intestinal obstruction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about bowel obstruction (intestinal obstruction)?">
-<strong>bowel obstruction (intestinal obstruction)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>bowel obstruction (intestinal obstruction)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “bowel obstruction” a
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [GLP-1 Drugs Linked to Lower Bowel Obstruction Hazard After Bariatric Surgery](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEhBZWJUOGxDSkZLVGprbTRpX0t4WGYwSVNQWjNYUUtJXzd1UGZwdEc0TDdLbU5JUmJrbGhlb0ZFZ0tLck9VSmN4Z1lIcFhBVE52UElMM1A0WWdRb19oUy1zTjdScFVVRHplVmc3VFAzakxFdF95Z2N4ckhHVkhaeUpFYjhGYXUzZ0FsOUcwN2xJcnlDUS1tLXlDTWU2T0VNRTE4?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEhBZWJUOGxDSkZLVGprbTRpX0t4WGYwSVNQWjNYUUtJXzd1UGZwdEc0TDdLbU5JUmJrbGhlb0ZFZ0tLck9VSmN4Z1lIcFhBVE52UElMM1A0WWdRb19oUy1zTjdScFVVRHplVmc3VFAzakxFdF95Z2N4ckhHVkhaeUpFYjhGYXUzZ0FsOUcwN2xJcnlDUS1tLXlDTWU2T0VNRTE4?oc=5)
+
+---
 
 ### [Gastrointestinal Sarcoidosis With Suspected Small Bowel Obstruction: A Case Report and Literature Review](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUVVwZUVib0lNSVdfT0JsNmNGVU1aT2VLbC13REJKOVQ4Q19odUQ2SnRvVlNyUTUtcXdYejVGTjFKMWlYcnBLUy13RlQ1bTgyOVFYc3VFVkc4b042bVFpNUlKQzJwOHdjdW9PY2RIbWdMOGtPMjNNNUdEV3QwLTlqUUp2VmJmb1QtSUI4UUJsSnFXZ25lSE1NbE9WQ29ZaFNGc2NVeTlXc2llNUdReTN6Z3pzWG1vV2dVY1ctU1pvUUhfbV9zS1M5VkRwbHN2ck91SnRKSmpIc21BZw?oc=5)
 

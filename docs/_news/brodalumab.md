@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Brodalumab. 10 predicted indications."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Brodalumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Brodalumab?">
-<strong>Brodalumab</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
+<strong>Brodalumab</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <li>vitamin deficiency disorder</li>
 <li>von Hippel anomaly</li>
 <li>optic perineuritis</li>
-<li>isolated optic neuritis</li>
+<li class="indication-matched">isolated optic neuritis<span class="indication-tag">📰 optic neuritis</span></li>
 <li>chronic relapsing inflammatory optic neuropathy</li>
 <li>recurrent idiopathic neuroretinitis</li>
 <li>episcleritis periodica fugax</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
 
 ### [US Records Show Distinct Seasonal Patterns Across Seven Eye Conditions](https://news.google.com/rss/articles/CBMimwFBVV95cUxOS2JaWUc1TndpU3hZT2lNRGQ4ZG0wWTFJblctQTRTNzNaN2VBM25oR2g2SG9BWS02MEd5bTVBczhCWmFsU3lid1oxRUlaVzBncDUyZUdqUlliOW9VSGl0WmgyNU9yUXFWSHRPWEMwU0pQV1ZWSUhGWnE3cVJJLVVqRGtxZERwd2I0UU91VnlweGhQc0hRWnZESG5ITQ?oc=5)
 
@@ -71,6 +71,16 @@ Source: [Psoriasis-Netz](https://news.google.com/rss/articles/CBMiggFBVV95cUxOeX
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
 Source: [EL PAÍS](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNy1EZjhfMWVhUmlBTlRGWjFUdHF2RGttTDZDTGJwMWFpU245VENIVExwQ3ZfcG9aRDZOR3Y4dEhSZ1BJb3B0dUhrbnFIN1NFWmFhZS1KcC1XVXpGbU5IcU9aX2ZSYXRDT2J4U2YtVk9YUW1fVEhlaDRMS3B4UlE2eEthUlhmT1M0c3ZoNWJTVHpCWGFOdmpJNl9CTUJEalJyem1UamZrdzFHNkZ3RXJ6MFJqN2NrYmF4bkNqVXJaRGN1dzI0c3NLUGxaYmRaM1hzRWcyNE9HWkhnODYxMFM4NkZvczg4QThGLWhFUzh5bG5oRVJKX0NLTzJhb9IBjwJBVV95cUxQTFI1MUswcjJqYzM5bXVudkJjLVlaZ0Q2N2I2UnZCcno4UmJMa3ZZUnE0ckF1bjFWV0QwWVljN2psdndjdTU1cTJ0YzNJWTl4dy1RdVZobk5CZUZRQmU1XzBhRWp0cUhCU3pWRWh2dDF5Q2ZkNHRBSExvUlRGWlZieWhyLWdBM3JYRWhBZ0RaMmxRQW9OaEwyeUJUei1sSkR4U0IyeDZCdjJnYndTRzBFUWxNYjVVUjFRZHlaaUFITFpaeHZNZzJ2WnBQUVhvTHFsdHhkalZZRm1ucmxQVXFmVmpKc1BiRTM3bmN4LVBEczZWSzQ3andjODItbnNHLXZCY2tJbmNiSUlUdDcydy1r?oc=5)
+
+---
+
+### [A child regains sight after free optic neuritis care at Kandivali hospital](https://news.google.com/rss/articles/CBMinAFBVV95cUxPV0JSOFBCWDZuLU5RLUFReGxGUHV5eXE1VVhmaUtlZkJuSTNjRzZtZ1IwNDVuVEZYMjBjcWFQS0w1SE8tQl9BdlNBelVnV3JMWjBKSmYzZHN1QmZMS0wwNmxHcVBEYTc4Z3ZTQ3h0X2JQR09mSlE0amhuZXpPd3M3SHFjYm1yV2RHUjlXN1dPemE2YzNXVm1xRXpPRG8?oc=5)
+
+2026-12-15 <span class="news-indication-tag">optic neuritis</span>
+
+<span class="news-basis">Link: “optic neuritis” → predicted indication “isolated optic neuritis” (L5)</span>
+
+Source: [NYOOOZ](https://news.google.com/rss/articles/CBMinAFBVV95cUxPV0JSOFBCWDZuLU5RLUFReGxGUHV5eXE1VVhmaUtlZkJuSTNjRzZtZ1IwNDVuVEZYMjBjcWFQS0w1SE8tQl9BdlNBelVnV3JMWjBKSmYzZHN1QmZMS0wwNmxHcVBEYTc4Z3ZTQ3h0X2JQR09mSlE0amhuZXpPd3M3SHFjYm1yV2RHUjlXN1dPemE2YzNXVm1xRXpPRG8?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Roxadustat. 4 predicted indications."
 permalink: /news/roxadustat/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-17
 ---
 
 # Roxadustat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Roxadustat?">
-<strong>Roxadustat</strong> currently has <strong>12 news articles</strong>, with 4 predicted indications.
+<strong>Roxadustat</strong> currently has <strong>13 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Roxadustat with the latest h
 <p><a href="{{ '/drugs/roxadustat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Dry Eye Diagnostic Insights from OSS 2026 - Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
+
+---
 
 ### [The Market for Recurrent Head and Neck Squamous Cell Carcinoma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdklsM2NhVHliX0ZvMV9MRFBleDJ3ZGtFMDI2clFKblZaVFIwZEJyTUI1SHNjLXc4M1V2ampuT08tVnZnazJWQW9HaFluSVJDT0RqUlA4Rm9GSmwtRDZiWnA2YnItZkVjZG5SQVV5Mk5CNzlidnN2azhUd0hGSmZrV2hCbmctREczSXlGakdhU1VxWVpDeDJUVEY4UnJUNDQ?oc=5)
 

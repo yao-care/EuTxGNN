@@ -3,9 +3,9 @@ layout: default
 title: "glaucoma News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about glaucoma. 11 articles, 2 related drugs."
+description: "Health news about glaucoma. 16 articles, 2 related drugs."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # glaucoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about glaucoma?">
-<strong>glaucoma</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
+<strong>glaucoma</strong> currently has <strong>16 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,53 @@ This page brings together the latest health news about “glaucoma” and lists 
 </ul>
 </div>
 
-## Related News (11)
+## Related News (16)
+
+### [First UK patients given new glaucoma laser treatment that takes less than a minute - The Independent](https://news.google.com/rss/articles/CBMisAFBVV95cUxNNkltSXdSbTRVRVdKMWJDTS1ZRDFXNnN4amZXMEtkSkxWUlNyckVMbjRKb3d3SGY3VFFjQnltRDBWN0RabmlKVmd0QkUycWZYOG1lRHpFZ0R2bmNpU0FjVlZfUWw2OVFYTE9yb1RXX1dSdkVUVDB3NjBEMGJySGVVcDRObmhVNF93cFNCV0Y4cnNfWGJVaWNFUlRVOHJsRDNXVGp3ZTd2VXAwZFBQdF91YQ?oc=5)
+
+2026-12-17
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMisAFBVV95cUxNNkltSXdSbTRVRVdKMWJDTS1ZRDFXNnN4amZXMEtkSkxWUlNyckVMbjRKb3d3SGY3VFFjQnltRDBWN0RabmlKVmd0QkUycWZYOG1lRHpFZ0R2bmNpU0FjVlZfUWw2OVFYTE9yb1RXX1dSdkVUVDB3NjBEMGJySGVVcDRObmhVNF93cFNCV0Y4cnNfWGJVaWNFUlRVOHJsRDNXVGp3ZTd2VXAwZFBQdF91YQ?oc=5)
+
+---
+
+### [The Year in Glaucoma: 150 Rapid-fire Tips - Review of Optometry](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdTN1U2xaR0JacGtna2YtT2ZSOGtqOTBqbjl0Nl9sSVQyZE9DSkk4cFp4b2taWHlwczQ2YTB1RXBxcFVwX3Nnc2hCY183NUhuNGhKTndyUmFqUXRRbXE1anlpWU5nNV9xMHpBVXc0MHcxb3M1elRrT0c3cUQ5VlI2eGdBaHE0MFFq?oc=5)
+
+2026-12-15
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdTN1U2xaR0JacGtna2YtT2ZSOGtqOTBqbjl0Nl9sSVQyZE9DSkk4cFp4b2taWHlwczQ2YTB1RXBxcFVwX3Nnc2hCY183NUhuNGhKTndyUmFqUXRRbXE1anlpWU5nNV9xMHpBVXc0MHcxb3M1elRrT0c3cUQ5VlI2eGdBaHE0MFFq?oc=5)
+
+---
+
+### [Continued Myopic Shift in Adulthood Linked to Higher Glaucoma Risk - Review of Optometry](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUM4TDdoSWpPajYtRVFmTlNweUFDOUxmektBX19xY2ZCZ2l5ZEpqcDRxbUNUZHNRUVlHOHlPNXk1Q3M1ZDNwNkN1YW44T2RMbEFHaGRWTmt3QW5rT0hCemVXQ0NVVzRTdThFSkVJXzhUY0dGdzBZZ2JoelpiOGNsOHdRalNpUFhvZm96aURlbERja3FlaGtoWUE1aWlFVllhQWo3X3NTS3B4TUk3Q3FJTWtLYw?oc=5)
+
+2026-12-14
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUM4TDdoSWpPajYtRVFmTlNweUFDOUxmektBX19xY2ZCZ2l5ZEpqcDRxbUNUZHNRUVlHOHlPNXk1Q3M1ZDNwNkN1YW44T2RMbEFHaGRWTmt3QW5rT0hCemVXQ0NVVzRTdThFSkVJXzhUY0dGdzBZZ2JoelpiOGNsOHdRalNpUFhvZm96aURlbERja3FlaGtoWUE1aWlFVllhQWo3X3NTS3B4TUk3Q3FJTWtLYw?oc=5)
+
+---
 
 ### [Sean Dilley, il giornalista della BBC operato a entrambi gli occhi: quando il glaucoma provoca un dolore insopportabile](https://news.google.com/rss/articles/CBMihwJBVV95cUxPOGNRUjlZak5tNzlVNG5valNOS3pfTHA5X1FkbkdaOUVWdXdDT29EbngyRTIxbVlvb2IxY1BhTDhwbFg4bTg2aHd1b3V1ektnZWNGQ1NTRXlTYW9VQkZvWGR6aklIZWd5UUYxNHFVQ213UFU1cC1RMnhScGRpb0lBVVB5Yl9YbDNDdVRpUUM4dE51SDR4OV9WYk9lTFRiam5TejBSckxydlIzaUQ1NjRQZ1lfeWVqWlgzOUE0NklILXNVQkFwcGZOc2dJaVp0NG5hNkNxdWRha3ZVZC1MaXFQUDZyakpkN3l6NFBJZU1panBFYldoUEQ3dGxfbkxyRkVUM05yU0loVQ?oc=5)
 
 2026-12-14
 
 Source: [Mondosanità](https://news.google.com/rss/articles/CBMihwJBVV95cUxPOGNRUjlZak5tNzlVNG5valNOS3pfTHA5X1FkbkdaOUVWdXdDT29EbngyRTIxbVlvb2IxY1BhTDhwbFg4bTg2aHd1b3V1ektnZWNGQ1NTRXlTYW9VQkZvWGR6aklIZWd5UUYxNHFVQ213UFU1cC1RMnhScGRpb0lBVVB5Yl9YbDNDdVRpUUM4dE51SDR4OV9WYk9lTFRiam5TejBSckxydlIzaUQ1NjRQZ1lfeWVqWlgzOUE0NklILXNVQkFwcGZOc2dJaVp0NG5hNkNxdWRha3ZVZC1MaXFQUDZyakpkN3l6NFBJZU1panBFYldoUEQ3dGxfbkxyRkVUM05yU0loVQ?oc=5)
+
+---
+
+### [About 5 Extra Grams of Nuts a Day Was Tied to a Reduction in Glaucoma Odds Comparable to 94 Grams More Vegetables in a Study of 5,613 Dutch Adults - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwJBVV95cUxQdEloSk9ZM29SZHBzeGR5cVJVNFZ2Y0tZWXp6SXFRMWt1VWhWVmx4bXZqVGZqOWR4dWRsQ3dwRzRBUTFlYjBqWHo4YXlienFKUHY1U1RXOEZsMzFFeHlrSWFMWmxMSUNuRzgtSUc2aGJ3SllNVk1NVXBuUDlUa0VOSjJoX1FBVVJrOVpmR0hhQVBtVWtuMWc3dWhtOU5TTjNuV0s4eVphXy02eWpQX1YwclJURVM1Z1VxX0pfanpELVlMVzNZVUI5VHFIeWZtcktTUXBkN2QzbmFUalB2QmlXYkJyVTRRUGh5YWFpVFhBQ1ozNEpmbXl4ZFhHLUpNMFEtX2lyNEtzOFlLWlEwUGxzQWYxaUpkVHpLN3MwUVNwY0pxYnNBVG1xX1h2YVg1bkNESkJleWp0SQ?oc=5)
+
+2026-12-12
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwJBVV95cUxQdEloSk9ZM29SZHBzeGR5cVJVNFZ2Y0tZWXp6SXFRMWt1VWhWVmx4bXZqVGZqOWR4dWRsQ3dwRzRBUTFlYjBqWHo4YXlienFKUHY1U1RXOEZsMzFFeHlrSWFMWmxMSUNuRzgtSUc2aGJ3SllNVk1NVXBuUDlUa0VOSjJoX1FBVVJrOVpmR0hhQVBtVWtuMWc3dWhtOU5TTjNuV0s4eVphXy02eWpQX1YwclJURVM1Z1VxX0pfanpELVlMVzNZVUI5VHFIeWZtcktTUXBkN2QzbmFUalB2QmlXYkJyVTRRUGh5YWFpVFhBQ1ozNEpmbXl4ZFhHLUpNMFEtX2lyNEtzOFlLWlEwUGxzQWYxaUpkVHpLN3MwUVNwY0pxYnNBVG1xX1h2YVg1bkNESkJleWp0SQ?oc=5)
+
+---
+
+### [Regeneron Advances Early Test of New Glaucoma Drug](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUG5lZlFxaUl5eEtQeHRPN0lJU1hhRFFWZXdCZEUtcXJTZDdyNkY0WE5Id1MyaVlUbHlZZklFdHo4bEFoREgtcGdFbzdoT2F4OWdCRFA5S3JobmNvMzRJa0lELVBvODkxd3p0N0JvSmVTMzNyQ3R5dXF1TGpSbUx6TWU3ekFER3dreDVXeXBTTHFEek9zdk96NFVXUGhOMDlHSjhCSg?oc=5)
+
+2026-12-10
+
+Source: [TipRanks](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUG5lZlFxaUl5eEtQeHRPN0lJU1hhRFFWZXdCZEUtcXJTZDdyNkY0WE5Id1MyaVlUbHlZZklFdHo4bEFoREgtcGdFbzdoT2F4OWdCRFA5S3JobmNvMzRJa0lELVBvODkxd3p0N0JvSmVTMzNyQ3R5dXF1TGpSbUx6TWU3ekFER3dreDVXeXBTTHFEek9zdk96NFVXUGhOMDlHSjhCSg?oc=5)
 
 ---
 

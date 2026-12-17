@@ -3,9 +3,9 @@ layout: default
 title: "melanoma News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about melanoma. 18 articles, 3 related drugs."
+description: "Health news about melanoma. 19 articles, 3 related drugs."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # melanoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about melanoma?">
-<strong>melanoma</strong> currently has <strong>18 news articles</strong> and 3 related drugs.
+<strong>melanoma</strong> currently has <strong>19 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “melanoma” and lists 
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Tumori, quali sono i più diffusi e quanto si sopravvive: i dati sul cancro in Italia - Sky TG24](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNmRickdJMmJpNkhFTFZMbm1zVTRVTGRMRV9NMWotN0tseGFqRXJBMzhIVEVnN1F3Wm5Yb09rZVdIX0xuMk94UU5oWTNDRjBsdUpMWFV5Zl8zZjItdE12T2N5el92d2RwaElUbnFMRlhyRTB0LXdFSVg0dlBFemZlZ0NOY25xS1JnbjdrMllyN0M?oc=5)
+
+2026-12-16
+
+Source: [Sky TG24](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNmRickdJMmJpNkhFTFZMbm1zVTRVTGRMRV9NMWotN0tseGFqRXJBMzhIVEVnN1F3Wm5Yb09rZVdIX0xuMk94UU5oWTNDRjBsdUpMWFV5Zl8zZjItdE12T2N5el92d2RwaElUbnFMRlhyRTB0LXdFSVg0dlBFemZlZ0NOY25xS1JnbjdrMllyN0M?oc=5)
+
+---
 
 ### [Tumori, migliora la sopravvivenza. Aumentano melanomi e cancro pancreas](https://news.google.com/rss/articles/CBMinAJBVV95cUxPVVVtcjBHWUJUdXQ1dlNNdTBGZm4tUi03NVJsbmlpbXcwLTlyYXZKal95U01IRnFHUjAyZmhrQi1YTnZNRXlaM3Y5NGZXYjNGdTExQkJSUW1JSjFZRVh5TlNTTS14Q0MyeDR1N1VoLVByYnIxbzgxczdQblRVbk9HblE1SFhsMFdlSlNXNmotbWJnaXFEaVRWRWI0Q2lGTXVtLWdQSHpWQ3dPbDFrd3BFZ3pCMzlnNGRhTi02WDZ3b3BBQ0d5Q0N1Q1BIUC1LeVJYSGI5d1RZdWRiWGFUQmJPVXFlUkROOW9acW02WnNHeUVTVGU4UldFQzZDc3Z1MWgxWTRUa0M5alZhQ1hWaFVDSFVSbnVCdnlUSUIyUdIBogJBVV95cUxOYkpyVlNpMTNzRHJ2REJHQVhxQnVzYnVCTWg4amxmUllIZEdiM3dyYnVGZ2dwU0dlc0pkS0UxQjE3czZYQnZiNVRHbVQ2ajgzWGNTRkVDSFZLWllaUTRRUXRhc1ppd2RPbFYwS2RxM3hzQ0prQUk0dWNiTmloZl9xYzNtLXg5WDl0RERYNnZxSmE1YVBUNDZKRV9OYVpZNUNGX3hmTURqM09UTElWWHQwZC16R2ZaYVJPR2dkM1F6UW9NLVU3bW8yRTNuZkp0bmJtWDNCUVJham12dTZVb01MM2tMVVRpOHhlNTd0OFpsM2ItZFBSYmZoa3NxMDZJeDRGYU9odjdLLXFRM3JNYlhzTUprUTZId25oQzV6c1AzQm82Zw?oc=5)
 

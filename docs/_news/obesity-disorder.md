@@ -3,9 +3,9 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 8 articles, 1 related drugs."
+description: "Health news about obesity (obesity disorder). 17 articles, 1 related drugs."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # obesity (obesity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,79 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (8)
+## Related News (17)
+
+### [Paediatric obesity: organ dysfunction criteria risk delayed diagnosis and care - Vera Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxNQkROdldjX3hQVHUyUkxVaW9SUHhkVUdEZTRwWDAtYnlsRWcxRFRyNGNhc01WWVNXQUVnNlIyNHRaMVNtNDlDZHVwMVYtSndxQldmRzRJaUdEeDVKdktQLVlxTEhLN0k1dUJJTXBwS1ZzdVIzb0QwYVJ2X3ZBci1ac2dVMmtYVFV0SGk2dndOMERhYS05ZzFQWkZTM2hUUVVHdVk0bjg2TQ?oc=5)
+
+2026-12-16
+
+Source: [Vera Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxNQkROdldjX3hQVHUyUkxVaW9SUHhkVUdEZTRwWDAtYnlsRWcxRFRyNGNhc01WWVNXQUVnNlIyNHRaMVNtNDlDZHVwMVYtSndxQldmRzRJaUdEeDVKdktQLVlxTEhLN0k1dUJJTXBwS1ZzdVIzb0QwYVJ2X3ZBci1ac2dVMmtYVFV0SGk2dndOMERhYS05ZzFQWkZTM2hUUVVHdVk0bjg2TQ?oc=5)
+
+---
+
+### [More Evidence Links Obesity to Stomach Cancer Risk - MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTFBKMy1na1ZzRVRiUW9Cd1B2YW9fYTJQQ0djazV6NEVVa0xUcnVIM0EyejZ1bG93dENGWnJJT2xlOS1KTW5ONExMWGJIQUVHa1lnOUhpMWRGWWZFSjFZSTdla283WFJYempjQXBYRk0zUmVqS3FE?oc=5)
+
+2026-12-16
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTFBKMy1na1ZzRVRiUW9Cd1B2YW9fYTJQQ0djazV6NEVVa0xUcnVIM0EyejZ1bG93dENGWnJJT2xlOS1KTW5ONExMWGJIQUVHa1lnOUhpMWRGWWZFSjFZSTdla283WFJYempjQXBYRk0zUmVqS3FE?oc=5)
+
+---
+
+### [Switching Off Inflammatory Genes Could Protect Arteries From Obesity - Technology Networks](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOHFjZVhjS3Q4LXdydFBMbXNqd0cxQzVYa25JQkJqU1JaSWFiOWRFTzNHUk5ITGw0bnpkdGUzaUpBdnZTY0ROZ3AyWHcwMW9vU3hsbFBFblpPb2FEdWhCbVJUa2JseHkyaWdRZlNfVXNObHhYZHZQMXlveTg1am1JS2Z5Y0I1TXVwRkZzS243ck9obzlWOEljV3pqX09WeHJZUGlPSVpFc3NUX3hLOFdjZkdFejB5UHh3aWo4OUNGM0dfZw?oc=5)
+
+2026-12-16
+
+Source: [Technology Networks](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOHFjZVhjS3Q4LXdydFBMbXNqd0cxQzVYa25JQkJqU1JaSWFiOWRFTzNHUk5ITGw0bnpkdGUzaUpBdnZTY0ROZ3AyWHcwMW9vU3hsbFBFblpPb2FEdWhCbVJUa2JseHkyaWdRZlNfVXNObHhYZHZQMXlveTg1am1JS2Z5Y0I1TXVwRkZzS243ck9obzlWOEljV3pqX09WeHJZUGlPSVpFc3NUX3hLOFdjZkdFejB5UHh3aWo4OUNGM0dfZw?oc=5)
+
+---
+
+### [Childhood obesity threatens long-term health of younger generations – and it’s on the rise around the world - Japan Today](https://news.google.com/rss/articles/CBMiowJBVV95cUxObVNabUV1X0psNzEtUGVpQ1QzZk92UWJ0TUVrZzBRbHdBY0haVlNWQjJBSUtIaHkybEdjRHl6bFFXbEdUOUN6bFBELXB0NFcxOEJvQ2luVTkzLVIxYWNvbGNVeHFJRFRRMnlfak43aHJ4LXB2QUxqNG8zdFAzcVlYS04ydWJ1bnJDaDhMTmZmcE9zbE1HOGhlZ2VnSXNwdWdfWnl4Z0VmbUJkWmF4Q0wzR24tLVQ5cGUwdmltOHliNWNlMU9IOEVrWlp3UnpINXJUWVRORTdCWGhYd0lzNHJMWmduUm1kdEplZ2VkcTR5QW14bWJsZTFETWF4N2NDUEt0b0FTTWJvNGo2bjVxaEtNY2Fxa1k4ZkRnb3dyUDNlUFZsOXc?oc=5)
+
+2026-12-16
+
+Source: [Japan Today](https://news.google.com/rss/articles/CBMiowJBVV95cUxObVNabUV1X0psNzEtUGVpQ1QzZk92UWJ0TUVrZzBRbHdBY0haVlNWQjJBSUtIaHkybEdjRHl6bFFXbEdUOUN6bFBELXB0NFcxOEJvQ2luVTkzLVIxYWNvbGNVeHFJRFRRMnlfak43aHJ4LXB2QUxqNG8zdFAzcVlYS04ydWJ1bnJDaDhMTmZmcE9zbE1HOGhlZ2VnSXNwdWdfWnl4Z0VmbUJkWmF4Q0wzR24tLVQ5cGUwdmltOHliNWNlMU9IOEVrWlp3UnpINXJUWVRORTdCWGhYd0lzNHJMWmduUm1kdEplZ2VkcTR5QW14bWJsZTFETWF4N2NDUEt0b0FTTWJvNGo2bjVxaEtNY2Fxa1k4ZkRnb3dyUDNlUFZsOXc?oc=5)
+
+---
+
+### [Obesity trials: Balancing enrolment speed with long-term retention, an expert analysis - Pharmaceutical Technology](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOG1YcnZVUEVwc1FnUFJhNElZNmgtdlQyX0JwaE8xQUFYaTE2SmxrMHgwcHFnNW14bmVXY2ZxLTJkbjNjUjBTLVpwWDZKS294QlE0RnpKYnk4S1U3dE9IaTd2OTQzR3dkMWhsajA1RzlrTXpDVWlOTi1GaEpTVUhHYmJHTEtFT25maDY5RTVYdF9kcmxDbklsQ2tjdE9PWUtlclp5RnQ2ejhvSzluS2ltOW1sOXZxQ04wQ2JBY3NIeWJsTVFEd3JOcmVqa3FzdFlLblNN?oc=5)
+
+2026-12-16
+
+Source: [Pharmaceutical Technology](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOG1YcnZVUEVwc1FnUFJhNElZNmgtdlQyX0JwaE8xQUFYaTE2SmxrMHgwcHFnNW14bmVXY2ZxLTJkbjNjUjBTLVpwWDZKS294QlE0RnpKYnk4S1U3dE9IaTd2OTQzR3dkMWhsajA1RzlrTXpDVWlOTi1GaEpTVUhHYmJHTEtFT25maDY5RTVYdF9kcmxDbklsQ2tjdE9PWUtlclp5RnQ2ejhvSzluS2ltOW1sOXZxQ04wQ2JBY3NIeWJsTVFEd3JOcmVqa3FzdFlLblNN?oc=5)
+
+---
+
+### [AstraZeneca Enters Rare Obesity Disorders Through $10B Rhythm Pharma Acquisition - MedCity News](https://news.google.com/rss/articles/CBMitAFBVV95cUxONlZlc2QwTExRTm1WRTZ6OTZvdmdyWXZXbHRJai1YeUljN2VDZ2xBaWp1d3UtRUM0V3k5RzJPZmlUSXBvTDMwdE5ZN1U0RldhS0ZSSW9EVWotMUU1anFtVUI1djBsV3daZ18zcTBCTTh6d1M2b05aSWpXZ0NIdTYxa1d4RUx3RTJBUm5hQmhuWndqU1VOWnI1LWdJQUxuSmNmbXQ1Y09rakRZOW5JNEdJVU1GbWM?oc=5)
+
+2026-12-16
+
+Source: [MedCity News](https://news.google.com/rss/articles/CBMitAFBVV95cUxONlZlc2QwTExRTm1WRTZ6OTZvdmdyWXZXbHRJai1YeUljN2VDZ2xBaWp1d3UtRUM0V3k5RzJPZmlUSXBvTDMwdE5ZN1U0RldhS0ZSSW9EVWotMUU1anFtVUI1djBsV3daZ18zcTBCTTh6d1M2b05aSWpXZ0NIdTYxa1d4RUx3RTJBUm5hQmhuWndqU1VOWnI1LWdJQUxuSmNmbXQ1Y09rakRZOW5JNEdJVU1GbWM?oc=5)
+
+---
+
+### [Obesity linked to the most common form of stomach cancer for the first time - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2FtWGN0OEJ1ZENxMVZrcFpIRkVLMTNhdkI1U2FpdHA5MXB3MXcxbkZDeWZTVC1LVHNqYWphOF9NN0ZIdlhIeWZLXzlmUmFlU2lpVjk4Q25iUkl4SWxVWUhnVTNMY004TnJPek14S1ZhOFB0TmJMeXUtSmV5WThxSzZyTkwtS28?oc=5)
+
+2026-12-16
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2FtWGN0OEJ1ZENxMVZrcFpIRkVLMTNhdkI1U2FpdHA5MXB3MXcxbkZDeWZTVC1LVHNqYWphOF9NN0ZIdlhIeWZLXzlmUmFlU2lpVjk4Q25iUkl4SWxVWUhnVTNMY004TnJPek14S1ZhOFB0TmJMeXUtSmV5WThxSzZyTkwtS28?oc=5)
+
+---
+
+### [UPDATED Physician Views Results: Lilly's retatrutide is another breakthrough in obesity, but may demand some selective use, say clinicians - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nYVlSck5SUDd1cEVueDlvamtRZG44amEwRG9rZTFSUlFrTnZ2dXpzeXNKWkZqSXhSMXhvanFEVGlRT0FOYVdoSWM0Rlo0YUFhZ1Fz?oc=5)
+
+2026-12-16
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nYVlSck5SUDd1cEVueDlvamtRZG44amEwRG9rZTFSUlFrTnZ2dXpzeXNKWkZqSXhSMXhvanFEVGlRT0FOYVdoSWM0Rlo0YUFhZ1Fz?oc=5)
+
+---
+
+### [Equity Development - IP Group: A deep dive into obesity drug royalties from Pfizer - Vox Markets](https://news.google.com/rss/articles/CBMitgFBVV95cUxPdm5BMWdFLS14Wm0wQUlkNWdOdlB6Q2lUVzhYQ0Vsd1kzWlhFQ3lhdnptTXYxemU4UDk0LWx1TENEVWRRQ2QtdHFIX1g3ZlpjTmlkeGh3MmNZTG1MS0RjSFU1b3UzNU1Ka0QyU3g0cG12SkV2NklKLW80UUlJZTNUYkdtTEI4NTFqVUdoQmlKUnl6elMwQ1dWc21MdU9iemNfNFhsbF83V2tnakhNUFJfNldud2ppUQ?oc=5)
+
+2026-12-16
+
+Source: [Vox Markets](https://news.google.com/rss/articles/CBMitgFBVV95cUxPdm5BMWdFLS14Wm0wQUlkNWdOdlB6Q2lUVzhYQ0Vsd1kzWlhFQ3lhdnptTXYxemU4UDk0LWx1TENEVWRRQ2QtdHFIX1g3ZlpjTmlkeGh3MmNZTG1MS0RjSFU1b3UzNU1Ka0QyU3g0cG12SkV2NklKLW80UUlJZTNUYkdtTEI4NTFqVUdoQmlKUnl6elMwQ1dWc21MdU9iemNfNFhsbF83V2tnakhNUFJfNldud2ppUQ?oc=5)
+
+---
 
 ### [Obesity: it’s not just about medication – ‘magnets’ for weight loss are on the way - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZXh3VDl2VjJEVmFDZWVRYkhqcDJZTW1aSzg1cXJLX1d4S1dPM0lyUEFpSUJLLVBpZjNfTFZDRTgwVk43ZXo3VUtGMGZYMk5MclVVaGxBUkl3RE5Ld2xfWTdDTDRDb0FiQkNGMUJEcVVqSklMa2I4azFMWVdHR3FIdnRFenYzLXNUaHZNWThRS2htMmE5cTJQOGxPOEhScGVxYXBndmk1R01Pc2xwbHRJLWh3?oc=5)
 

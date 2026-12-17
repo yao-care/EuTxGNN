@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Adalimumab. 3 predicted indications."
 permalink: /news/adalimumab/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Adalimumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Adalimumab?">
-<strong>Adalimumab</strong> currently has <strong>15 news articles</strong>, with 3 predicted indications.
+<strong>Adalimumab</strong> currently has <strong>23 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,87 @@ This page combines the AI-predicted indications for Adalimumab with the latest h
 <p><a href="{{ '/drugs/adalimumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (23)
+
+### [Patients seek reliable evidence and safety checks for repurposed osteoarthritis drugs](https://news.google.com/rss/articles/CBMiakFVX3lxTE5sYzlLREpUeWFybmlRaWRxVmNOZHZSTUdLUlhpeU1JS2FOdE5XUWNIRjdtUk13dEcyM1BqOFNOMjdSdzUxZFZDZnJEVGNiR0tWYjFaX0pJbEFKWW5Ia1RLLUFIdU51T1FoTXc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [Daijiworld](https://news.google.com/rss/articles/CBMiakFVX3lxTE5sYzlLREpUeWFybmlRaWRxVmNOZHZSTUdLUlhpeU1JS2FOdE5XUWNIRjdtUk13dEcyM1BqOFNOMjdSdzUxZFZDZnJEVGNiR0tWYjFaX0pJbEFKWW5Ia1RLLUFIdU51T1FoTXc?oc=5)
+
+---
+
+### [One in Three South Koreans With Severe Knee Arthritis Reports No Pain](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tSUlObTExOFdQSnZvQ205UlJpeDhJODRaMVE1ekhkOHJhMC1sYkowdG16WEVTMmJtUERZaWpRTU9kaWJaUXhmMHZ2R2hyZnVOd0FsWHFSb24?oc=5)
+
+2026-12-17 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tSUlObTExOFdQSnZvQ205UlJpeDhJODRaMVE1ekhkOHJhMC1sYkowdG16WEVTMmJtUERZaWpRTU9kaWJaUXhmMHZ2R2hyZnVOd0FsWHFSb24?oc=5)
+
+---
+
+### [Prefab Molded Inserts Do Not Reduce Pain in Midfoot Osteoarthritis](https://news.google.com/rss/articles/CBMivwFBVV95cUxORkZ5ZzBYS2VsM2dxQk5hLVZWNjJSTjQteFNGd2ZNQ0dKZXRyTDVxbm9lbS1aanl4UGJHaEdkeE5DaTR0Skg2QWUzTjZ2cTVNN2tTS0hhazNSQ3IzZXdwdU9veUtSZkdWQUlnTXdrSDEwUlU2V3JVcjZ6bHFfUjZ1VDFjbTh2NkRUVTU0Vll2UklVQ054bWxUSG5QcmtXeWpHM2lSU0FTUTFwdGYzVFY2TmNRLVZiWi1SQTN3LTRGQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [HealthDay](https://news.google.com/rss/articles/CBMivwFBVV95cUxORkZ5ZzBYS2VsM2dxQk5hLVZWNjJSTjQteFNGd2ZNQ0dKZXRyTDVxbm9lbS1aanl4UGJHaEdkeE5DaTR0Skg2QWUzTjZ2cTVNN2tTS0hhazNSQ3IzZXdwdU9veUtSZkdWQUlnTXdrSDEwUlU2V3JVcjZ6bHFfUjZ1VDFjbTh2NkRUVTU0Vll2UklVQ054bWxUSG5QcmtXeWpHM2lSU0FTUTFwdGYzVFY2TmNRLVZiWi1SQTN3LTRGQQ?oc=5)
+
+---
+
+### [New pill fights osteoarthritis in mice by restoring key cellular cleanup process - Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUzdxOU1Obk9rS1pwUWUtX2FYMEk5M3JvWFJEWk42ejlEU3d4aTdWemotTW9wd3RZTnY4cHpxMUoxZGx5bmJ0NnNTY2V6enA3dzdVOUx2Y0o1cEd5REY3NU9YemdHRlBpNHlvUUQzNW10TUZocTcxUFRKMkZ2OXdITU1XOFJRUkl5?oc=5)
+
+2026-12-16 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUzdxOU1Obk9rS1pwUWUtX2FYMEk5M3JvWFJEWk42ejlEU3d4aTdWemotTW9wd3RZTnY4cHpxMUoxZGx5bmJ0NnNTY2V6enA3dzdVOUx2Y0o1cEd5REY3NU9YemdHRlBpNHlvUUQzNW10TUZocTcxUFRKMkZ2OXdITU1XOFJRUkl5?oc=5)
+
+---
+
+### [Cost Matters to Patients Using Repurposed Drugs for Osteoarthritis](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWm9peFpmYk03ajhvNWx4UGxnZ0FuSE04R3NPR1hLcjdQNWs3TnpfYXpUTldOUnRYcHpyd2dScXhBRUJYYzVocFNYdVhJYlE4Mm41RUt1NXF3YnpsSDBLd1ByMnNZLVBPaDEyNmpubXA0UkhOUmhmbk1IS2ZTMVVvODE4UTd1SWhrVHg2TUp1V19qVDhIa1BuM2wxR1BxZjdnV2RMMDh4NDRrVFZGbUgwNUtn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWm9peFpmYk03ajhvNWx4UGxnZ0FuSE04R3NPR1hLcjdQNWs3TnpfYXpUTldOUnRYcHpyd2dScXhBRUJYYzVocFNYdVhJYlE4Mm41RUt1NXF3YnpsSDBLd1ByMnNZLVBPaDEyNmpubXA0UkhOUmhmbk1IS2ZTMVVvODE4UTd1SWhrVHg2TUp1V19qVDhIa1BuM2wxR1BxZjdnV2RMMDh4NDRrVFZGbUgwNUtn?oc=5)
+
+---
+
+### [Strengthening family medicine through the ARNELI Model: preventing knee osteoarthritis among older adults in primary health care](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcG9zZHMtcmMzUWl4RUpxWmxRcWUzWVhpWDhrNVV4cG56YmxNYXAxVlpOV0MzSWRfQlZuZDNqWWczZWtINDVWWWZjV0s5SEtyNWhmU3Rpem05V1M1ZUljTDUtRFJCN2p2bHNwNTU2YUR6OXdUV013bkUwT1RUbkxFVDU4akxna0hieklScVdDOW5tdS1PcF8zMUJiLXdQY2MwNXhUUDU4ZXRJNE9DY2thV2xDZkNJa29MelV5XzIwM21JQTNUR08tNHlIWmtnd3RnWDlRcHRmTzBrd2pfOGV2dHhhR2NLNnNoal9xTVJXM3U4SjVhdzNvSjJFQURXUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [Termedia](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcG9zZHMtcmMzUWl4RUpxWmxRcWUzWVhpWDhrNVV4cG56YmxNYXAxVlpOV0MzSWRfQlZuZDNqWWczZWtINDVWWWZjV0s5SEtyNWhmU3Rpem05V1M1ZUljTDUtRFJCN2p2bHNwNTU2YUR6OXdUV013bkUwT1RUbkxFVDU4akxna0hieklScVdDOW5tdS1PcF8zMUJiLXdQY2MwNXhUUDU4ZXRJNE9DY2thV2xDZkNJa29MelV5XzIwM21JQTNUR08tNHlIWmtnd3RnWDlRcHRmTzBrd2pfOGV2dHhhR2NLNnNoal9xTVJXM3U4SjVhdzNvSjJFQURXUQ?oc=5)
+
+---
+
+### [Akkermansia eased cartilage damage in a mouse osteoarthritis study](https://news.google.com/rss/articles/CBMilgFBVV95cUxPd2xIRWUwbm9KN0tBeWpqOER1NHlOVDY3NjhSNnJwVE41VzhXMnRRRUZUazFHMjNXa0NUeDA5TGVGTjliZFNrRFRqbDVCcW9SN1QzZnU4cnEzeUo1V0dDeHlZM25XRmo4NXFrM214aEZxZE02TjlyOUdTMXl6WG44SkdJcllqZWdrMWV3RExtYXc2UDBFZ0E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPd2xIRWUwbm9KN0tBeWpqOER1NHlOVDY3NjhSNnJwVE41VzhXMnRRRUZUazFHMjNXa0NUeDA5TGVGTjliZFNrRFRqbDVCcW9SN1QzZnU4cnEzeUo1V0dDeHlZM25XRmo4NXFrM214aEZxZE02TjlyOUdTMXl6WG44SkdJcllqZWdrMWV3RExtYXc2UDBFZ0E?oc=5)
+
+---
+
+### [From empiric cell therapy to precision mesenchymal stromal cell and extracellular vesicle therapy for osteoarthritis - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE4yVkg4S1JPcUNoUWdKdDBROEdyeHE1TEEyWk9ZQ1dCSDZ3SDRIWmllZDRad292T1BFSm80aXpVZGtxdndrS1ltNzVtVVZaeTNtdzJLTE9ENFAxS3A2SDRVTnNpMzZHNllYQU13?oc=5)
+
+2026-12-16 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE4yVkg4S1JPcUNoUWdKdDBROEdyeHE1TEEyWk9ZQ1dCSDZ3SDRIWmllZDRad292T1BFSm80aXpVZGtxdndrS1ltNzVtVVZaeTNtdzJLTE9ENFAxS3A2SDRVTnNpMzZHNllYQU13?oc=5)
+
+---
 
 ### [Widely used osteoarthritis drug just failed its biggest clinical test yet - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZaEJ5LXR5ZDByMlpZQnVIWlc1SXctRU9KaWZLcEJna0FjTHpxVEpfcFphd21MR05wbTBWWk5ZNDVpXzNYZjJzTHR1ZHNuVTFqUWZuWTE5aDVsMDgwcVdtb21pY2hnQ0lRQ0tWam9paw?oc=5)
 

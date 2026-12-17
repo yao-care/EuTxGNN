@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Lanadelumab. 9 predicted indications."
 permalink: /news/lanadelumab/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Lanadelumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Lanadelumab?">
-<strong>Lanadelumab</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
+<strong>Lanadelumab</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Lanadelumab with the latest 
 <p><a href="{{ '/drugs/lanadelumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Metabolic variability linked to mortality in pancreatitis and sepsis ICU patients](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcjNRdmItNnJiT3lCbmNmWFZ5NG5qX0pDbzBTTU5jaXpyRS16U1dGSzY3d0dkOFpQZWVGZkdKV3lIUkp2Q0x6R2pfR1RXbTJvbTZJVHhfV1RJV1NNT2ZtWUllQWRoRTAwUXJTTTV1YWxWUzhBcjVTZ2pFNzIzM1RVRU9FNi04SjZkT3E5WWd1TjZHc2RyT1JfOGFmMnVqdzViSTdiRlNFZ2FiZw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcjNRdmItNnJiT3lCbmNmWFZ5NG5qX0pDbzBTTU5jaXpyRS16U1dGSzY3d0dkOFpQZWVGZkdKV3lIUkp2Q0x6R2pfR1RXbTJvbTZJVHhfV1RJV1NNT2ZtWUllQWRoRTAwUXJTTTV1YWxWUzhBcjVTZ2pFNzIzM1RVRU9FNi04SjZkT3E5WWd1TjZHc2RyT1JfOGFmMnVqdzViSTdiRlNFZ2FiZw?oc=5)
+
+---
 
 ### [(IMNM) Movement as an Input in Quant Signal Sets - Stock Traders Daily](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZWJELW52OW1WQTlvVXdPeDRUc1MyVUczZWtaOXFBWWZ1d1V5N2RpTUNudG9HM0NBQVM5U0RMbmY3OXI2ZlF6QWJVT1BnODRlZTFiOGk4WWhDSEVHXzZwRHJpS3BjUFljY0p2OG1SQ0tmX3Q0dVRXcEZtcm41dFhfdm5UMmNOQVU1b2laX3J5aW1VdzFoR0NXRTJ6bEZYRlp6NVh0LXNtMXVYSWNfMHhTMFVtUEVRZDlnNXFUeG1WN0prNUE?oc=5)
 

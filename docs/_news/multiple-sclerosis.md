@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "esclerosis múltiple (multiple sclerosis) News"
+title: "Multiple Sklerose (multiple sclerosis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about esclerosis múltiple (multiple sclerosis). 42 articles, 2 related drugs."
+description: "Health news about Multiple Sklerose (multiple sclerosis). 45 articles, 2 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
-# esclerosis múltiple (multiple sclerosis) News
+# Multiple Sklerose (multiple sclerosis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about esclerosis múltiple (multiple sclerosis)?">
-<strong>esclerosis múltiple (multiple sclerosis)</strong> currently has <strong>42 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about Multiple Sklerose (multiple sclerosis)?">
+<strong>Multiple Sklerose (multiple sclerosis)</strong> currently has <strong>45 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “esclerosis múltiple” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Multiple Sklerose” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “esclerosis múltiple�
 </ul>
 </div>
 
-## Related News (42)
+## Related News (45)
+
+### [Multiple Sklerose: Wiener Forschungsteam findet Spur für neue Therapie](https://news.google.com/rss/articles/CBMipwFBVV95cUxNSHNqSVVVNU9SUlV2LVQ4eE5LSWw1ZUxwYVBPbkVQRXAyTXdsdGhDRWNwM0VDbHVKb2R1YXRmc1hPcUcyQWdfTVRtU2F4UTJXV3hpS3daR1FhS1Q0ZjdWRHk2dlBQZGZQT2tCa0JXa3JnTTFFVWZ0a1BqQUF5MWJFWndCSkNIZzRmdXlqZENuNWk3cDV2VGlUbnpUektrUmhhWmI1d0hydw?oc=5)
+
+2026-12-17
+
+Source: [Futurezone](https://news.google.com/rss/articles/CBMipwFBVV95cUxNSHNqSVVVNU9SUlV2LVQ4eE5LSWw1ZUxwYVBPbkVQRXAyTXdsdGhDRWNwM0VDbHVKb2R1YXRmc1hPcUcyQWdfTVRtU2F4UTJXV3hpS3daR1FhS1Q0ZjdWRHk2dlBQZGZQT2tCa0JXa3JnTTFFVWZ0a1BqQUF5MWJFWndCSkNIZzRmdXlqZENuNWk3cDV2VGlUbnpUektrUmhhWmI1d0hydw?oc=5)
+
+---
+
+### [Blocking gut-brain nerve signals eases disease in MS mouse model - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZHU1WDV6LXJ2OG5sM0dmb3h1TFFkTElSYnpuNFEyazBOTEVKZmx4U1ltVlp5NTBGVndtMzk0VWNJYmcxYzNDVXd2SjM2MWk2ZjVOVkJTMV9oQk5FVnZSMEVObVRxS1BBNmNiVy1UVVRCVl9YU08yNGY2ZzNjbkRWNWlQWWViOVlXQVNPZGQxa3E2aHA2ai1OMFJPZGFlYU1Dd0JsdU1tM1U2eGNXNjZsZ1I3VkdEbjc3Snk1eFg3ZzU?oc=5)
+
+2026-12-16
+
+Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZHU1WDV6LXJ2OG5sM0dmb3h1TFFkTElSYnpuNFEyazBOTEVKZmx4U1ltVlp5NTBGVndtMzk0VWNJYmcxYzNDVXd2SjM2MWk2ZjVOVkJTMV9oQk5FVnZSMEVObVRxS1BBNmNiVy1UVVRCVl9YU08yNGY2ZzNjbkRWNWlQWWViOVlXQVNPZGQxa3E2aHA2ai1OMFJPZGFlYU1Dd0JsdU1tM1U2eGNXNjZsZ1I3VkdEbjc3Snk1eFg3ZzU?oc=5)
+
+---
 
 ### [Los especialistas y las pacientes reclaman mayor atención al impacto de la menopausia en la esclerosis múltiple - Redacción Médica](https://news.google.com/rss/articles/CBMingJBVV95cUxNcWx1YU5SMFBmQnN1eDlSNlZxazMzT3hBTkQ0QTVJMk1Ca29PeDh4ekcxRV93MndoazNZZUFhSXdEMDlDNlMwYVVqU2FSRWtFN2VPbHVrdmZtUDl3eTUwcHAzSGxtYTkxcFY4cHVyTGVOZF9lWG80cEtrVG9yajc4b1Zsd1AyWjB6YUVPSFZ0NjJsenNjUXBXcWljSTFEUXhaTDZjNzlsSzE4bVFZTUUwRjg2dVZsTEU1Z1RkdjBpeG1DbmZfSFBsTVRWY0RGSm13d2JSXzlXTHlha0N5M3h3V1pxdHJqRmtQZlNtMDBKdDVLVC1qMGowWjJpQThRbTZoa05CTnB5SDI2UlJDSDZ5eHVoUHctSk9IYnNVcEhB0gGjAkFVX3lxTE40ZE8wakRZRkpDOFBubmpwbUVFejZFVXJjalE3SFNjaVd0VzhLd2RKbHBxS3loZFhIUTF6WVFNRFNDMDhoSEVhZUpxQTVpS0JvMjRFYjVWa1JmR0FQTDFlUmo2Nl9ZajY5VEloTW1pVU5UOXh1VWN1VFR0TnZTcFBXQWJHdUR6cmZPbUtIUWdRUEVJMlZDYnhpTU15dGprR2RJWHZYd3o0dUs2aVN6RnhBQnZFUzJEUjhQV3R0S2ZkdllxTHJuYld4UDRKMjNsb3RydWQwZ1JEQ1FycHhZUW16NXI3UXNKNHZhUENRVFo2YzZqeXJJWUlOTmtTTWZWR09OSU5HUE1vYjYyWEdwa195YjRnX1hBeWY5eEp6MFZ4TlM0UQ?oc=5)
 
@@ -125,6 +141,14 @@ Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMiyAFBVV9
 2026-12-10
 
 Source: [IM Médico](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeU1WTzBhSEVwV2VPWVRabm9kWVloWjE0cC1tWnF4djIxdmlDYm5ETnlUbDhEa004SUJRX3dUcnJ4bnBuS3B2QkVBQkJiSjdFZlBmT293OC1mS0UxR01fdEl0cFNQODVZQ1ZSa0d0Ylh2VUV4NTY1YThfQ3hHZFpkSFFwVnN1eTU4bmZ2OFpfc3NHZzE2Y2NMSjhDRC1ma3l6cHJXYlpDbzdoQVIxR3Y0bXdrcWdWSmpjVjlR0gG2AUFVX3lxTFBqRlFuczNuYmxmTmlsSUZTSFM3ZjE5WGFXOElFbndNeUYtQjNHQjVCY2dFQ29ucFJSSmZ6YXMyY1M3OWd0TVV0X3FLbmpvZVBJejBNcVRGS0QtcVZuajN6MnoxVDIzM1FQV3I3a19oSEM1NEdWaXIzOXJBU3lYR05yZEJYVVBIeGJaeHVYaDVmZ3NaNG9nai0wUEkzUHJrZWYzS25LYnEwYjQyanYtaktONnFEWjFn?oc=5)
+
+---
+
+### [Find Therapeutics Announces FDA Fast Track Designation for Tasronetide (FTX-101) for Relapsing Forms of Multiple Sclerosis - Business Wire](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMEpfeDVPcE4tVzllQ19kLURFYkNYQkdZaEVodllIVHMyeWJFcWZVNzBXVnhSeUM3ZElzYllzVXdFVjU2YXlBa2UzYlpnNS1VTUJ0M2R6bHlxYXFPbTRZWUtiR2dUSlhLYk1HWG55S1hiX3J1OEZodE9NQml4MDIzUkt0UkJqSC10bVN5S2JmNHBmVDJRRFIyT0V4YTA5RFJJb3V6bmtZWGtOb0p0bThoYWZoaUNlb1JUZFZxVWhFU1ZCSWl4TnIzdno5WE95M1BGNjdrRGJta2Y0WlBfZGU1M0R2VVB6LWdCRjZKSDJlWWpabERFN3lVdHNYNWJaaGJGSG1WYU1RQWo?oc=5)
+
+2026-12-10
+
+Source: [Business Wire](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMEpfeDVPcE4tVzllQ19kLURFYkNYQkdZaEVodllIVHMyeWJFcWZVNzBXVnhSeUM3ZElzYllzVXdFVjU2YXlBa2UzYlpnNS1VTUJ0M2R6bHlxYXFPbTRZWUtiR2dUSlhLYk1HWG55S1hiX3J1OEZodE9NQml4MDIzUkt0UkJqSC10bVN5S2JmNHBmVDJRRFIyT0V4YTA5RFJJb3V6bmtZWGtOb0p0bThoYWZoaUNlb1JUZFZxVWhFU1ZCSWl4TnIzdno5WE95M1BGNjdrRGJta2Y0WlBfZGU1M0R2VVB6LWdCRjZKSDJlWWpabERFN3lVdHNYNWJaaGJGSG1WYU1RQWo?oc=5)
 
 ---
 
