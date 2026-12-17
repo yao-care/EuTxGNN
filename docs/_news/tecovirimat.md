@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [A measles, mumps and rubella virus vaccine at Union Community Care clinic in Lancaster, Pa., on Thursday, Oct. 8, 2026. A proposed Ohio law to allow unvaccinated children to return to school sooner after a measles outbreak might not make it to a vote. - Findlay News | The Courier](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqM190QjQ1bE1YUW9xYS1BQWxXVURmLTdsN1BlNVpfSHZFRFRXTU80am12bDlKdF85U2U2WDNwNDZqMmhSM3ljTnRzcmVhQndyZF85c2xPWEhuR2ZkRExSTEZGZEc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">mumps</span>
+
+<span class="news-basis">Link: “mumps” → predicted indication “mumps infectious disease” (L5)</span>
+
+Source: [Findlay News | The Courier](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqM190QjQ1bE1YUW9xYS1BQWxXVURmLTdsN1BlNVpfSHZFRFRXTU80am12bDlKdF85U2U2WDNwNDZqMmhSM3ljTnRzcmVhQndyZF85c2xPWEhuR2ZkRExSTEZGZEc?oc=5)
+
+---
 
 ### [One basin, two nations: AV-STEC Project champions Ghana-Burkina Faso cooperation - Ghana News Agency](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUXlwNlVxaDBLSU1sYTJ1TGg1cVp1SXFfRHd1MU5tamx3MURxN29fcDdnVW9LbWxKNVh4RDlxQ0dZeXl2dkpXaWVFeGxFUWVQNVQ1ckluNlJCcEp5TnFmTjEzdFk3dmZOWG9ibzVkb3pZVnBBbFNwX3ROZzQzNTNIcm92UmxkYjBYaGdVdUd4UGs0MnJTS0R2eFpPclRoQ2w1bGFzd1J5QmlSdw?oc=5)
 

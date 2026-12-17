@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Sofosbuvir with the latest h
 
 ## Related News (50)
 
+### [Sagara Monkey Fever Response Targets Five Villages - Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTFBlWDFOdWZ0UER1NkZpSEZyY1ZvMVFzYS02akFXTHp2THlJLWlwSkdQNVZkMEh6QkpEMVZ4WHZDTlU2Mkd5Q0hwNlRBM2E1djVIMUxOR2U0djlySVRPUDAwVEVBeFp2UlpuVXJnOGtZd3Qxcnh6UmZGMGV3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTFBlWDFOdWZ0UER1NkZpSEZyY1ZvMVFzYS02akFXTHp2THlJLWlwSkdQNVZkMEh6QkpEMVZ4WHZDTlU2Mkd5Q0hwNlRBM2E1djVIMUxOR2U0djlySVRPUDAwVEVBeFp2UlpuVXJnOGtZd3Qxcnh6UmZGMGV3?oc=5)
+
+---
+
 ### [People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQlY1ZXpDaXhfUWpFTk1CZ05WT3BrN2x3aGJHUjhObEprcmR6THdWM3pUZXQxSXVId181RFYycnlFeDRyZEttZnFNWnhybTJxN3BQWXNSQURaNUlEckM1ek5FNGYyMmNpbDZVTGZoQ2NPck1mOUY5YlAyUnFsRVlXaVhRMEl0SE9XUk1PN1diZ0lnQTNaMjFsc0tPc3ViOHFoMkg0bVd6S0JqWTRCNnBXWDZpRVhyY1c5VjhlLVByZVJQVTUzSjlHVy1KYkN3NmgxdXFONjB2YmxXeFVock1CSjlXeVNnLWNuT0dSTWREZng0WE5scjJuVjhYNA?oc=5)
 
 2026-12-16 <span class="news-indication-tag">AIDS</span>
@@ -122,6 +132,16 @@ Source: [Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm
 
 ---
 
+### [Woman tests positive for 'monkey fever', shifted to Manipal Hospital - Deccan Herald](https://news.google.com/rss/articles/CBMiugFBVV95cUxNTVlMM185dmdpRnNZejg4MC1OV3I4SEMwbnl1Z1FMM0c0c0RNT1BnM0REV21WWWx6RlcxeEFBeWdiNHRqSHFPeXpiUHRjYTNQS2lscHFwNkhCeXpqLUxmZzJra3JnU1M0SjhoMlpsQllvcU5ZTDU1REFiSTVKVHRBLWtHc0pIdXFmZTZ4Um9ONEsxTXdzMlB1OV9ZQ1V4RWJ3ZlQ2Z09mckRIMVBZV0lsbzhCOHQzY3JzSGc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [Deccan Herald](https://news.google.com/rss/articles/CBMiugFBVV95cUxNTVlMM185dmdpRnNZejg4MC1OV3I4SEMwbnl1Z1FMM0c0c0RNT1BnM0REV21WWWx6RlcxeEFBeWdiNHRqSHFPeXpiUHRjYTNQS2lscHFwNkhCeXpqLUxmZzJra3JnU1M0SjhoMlpsQllvcU5ZTDU1REFiSTVKVHRBLWtHc0pIdXFmZTZ4Um9ONEsxTXdzMlB1OV9ZQ1V4RWJ3ZlQ2Z09mckRIMVBZV0lsbzhCOHQzY3JzSGc?oc=5)
+
+---
+
 ### [Zambia HIV deaths surge after DOGE cuts refuting Musk’s ‘zero dead’ claim - The Independent](https://news.google.com/rss/articles/CBMimAFBVV95cUxONE8xVkJTSXhUXzNWWkQtbXAtTXNyYjgta280LXVRbE1EOUZQdUZxTE1saGEyalRJV3dWVDVzSE9SZ0lpZkQ1ZUNISEVTLUd3dUpuVzFFN0F1RklOZ01nNTV4Y3V0cXpRUXFWX3hqMDRTUnJ3amFOcW44clNhM2Fha1hHSzNHQVBuNHJmNXJIaS0wQlRZNUpjOQ?oc=5)
 
 2026-12-11 <span class="news-indication-tag">AIDS</span>
@@ -129,6 +149,16 @@ Source: [Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [The Independent](https://news.google.com/rss/articles/CBMimAFBVV95cUxONE8xVkJTSXhUXzNWWkQtbXAtTXNyYjgta280LXVRbE1EOUZQdUZxTE1saGEyalRJV3dWVDVzSE9SZ0lpZkQ1ZUNISEVTLUd3dUpuVzFFN0F1RklOZ01nNTV4Y3V0cXpRUXFWX3hqMDRTUnJ3amFOcW44clNhM2Fha1hHSzNHQVBuNHJmNXJIaS0wQlRZNUpjOQ?oc=5)
+
+---
+
+### [First Kyasanur Forest disease case of the year detected in Shivamogga - GK Today](https://news.google.com/rss/articles/CBMimAFBVV95cUxNUndDX1plYUhqOFlIcHNLNlpsc1BuczFpTnNQYUtqNDA5SVQtRGwtaWtmVHE4SV91Ri1SdnhRcGNaVXRVN21veGZpRGNwNU1lRU5ZMkp4eWY3NElEZ2REWEFzMFEtaVlYaDZDXzlZTzBvTHl2UzRjT0ZRYlptSldkZERSN1BwTzBrdUR1RUZuemxyM2psVTJKMw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">kyasanur forest disease</span>
+
+<span class="news-basis">Link: “kyasanur forest disease” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [GK Today](https://news.google.com/rss/articles/CBMimAFBVV95cUxNUndDX1plYUhqOFlIcHNLNlpsc1BuczFpTnNQYUtqNDA5SVQtRGwtaWtmVHE4SV91Ri1SdnhRcGNaVXRVN21veGZpRGNwNU1lRU5ZMkp4eWY3NElEZ2REWEFzMFEtaVlYaDZDXzlZTzBvTHl2UzRjT0ZRYlptSldkZERSN1BwTzBrdUR1RUZuemxyM2psVTJKMw?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ Source: [nd-aktuell.de](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2Z
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaFpGWDlFN0pNUkVpNnNxY3lZaVpfU3FvcDMzTVIzM1d6T2UwSVlyV2k0UW9BSXRpdGFXNDFZQTNzR0hCamR6aDdCZUFYTTNmV0xPclA4cmNlVlNYak1KaE9QS2ExVUxyTFRvbXJZMGpEV2xXa3ZiM3NaYXZVUXJHNjNXLTdBZGRqQ0RiSlljWmJTdEhyUHFLUWlsaUNJNGxSUmEtZ1FJT05WYWtydzRMc1JFYzZsenlSVjVHYU1kckZLejNkcFUwOGxFV3BqdFBGLS11ZmlUT0Z2bHBXZGFpOTRxV3Y3R28?oc=5)
-
----
-
-### [Welt-Aids-Tag: Zwei Drittel der Deutschen waren noch nie beim HIV-Test - Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRV9kTEcwMFJBVTA3aGlMLWRTci04NXo1QzMyU0tCYWVnWUV6a0RUOW5hbVljdlU4ek10UlJ6V3Z1Yk5Hc2YtT2FRVGlSdTBRcUMxU2NlX2tveHlaemstaTF0VFM4UGNJcWN0WEhYcktTaVRzYVhnc0dCMzZMNVo3aHBTbTZGLWktX2FkYTUwRXprZ3QxR24zdVliRTJMT2FZWnFuS2hUeDIta1NuaGtJTGRDNlhueGRCV3hjQndDdEFtUHZJSndLWXZhMUJXa1pwRnE4V0phT0RKMVR6LUdVVTNzNA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRV9kTEcwMFJBVTA3aGlMLWRTci04NXo1QzMyU0tCYWVnWUV6a0RUOW5hbVljdlU4ek10UlJ6V3Z1Yk5Hc2YtT2FRVGlSdTBRcUMxU2NlX2tveHlaemstaTF0VFM4UGNJcWN0WEhYcktTaVRzYVhnc0dCMzZMNVo3aHBTbTZGLWktX2FkYTUwRXprZ3QxR24zdVliRTJMT2FZWnFuS2hUeDIta1NuaGtJTGRDNlhueGRCV3hjQndDdEFtUHZJSndLWXZhMUJXa1pwRnE4V0phT0RKMVR6LUdVVTNzNA?oc=5)
-
----
-
-### [HIV heute gut behandelbar, aber oft spät erkannt: Warum Experten mehr Testangebote auf dem Land fordern](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWGFESGR5dEVvZFBHNGpnZGM5R1RhNXB6cmd0T3JSNG93UkhPbEk5RTFPWF9zdHRSTm41bmdKMlF1b2o4NS00YW42ZUpIMVI0cVJwckM1LU94czN0Wm5QT0c3dG5nTXZFV1psLUZyd1paM1h5Wk9VWktFNFZNZFFTWGwydHZnVzJRbzk1Z3B5aG9FSldhNjR2LTJMN2ExaUVMY3IxbTZyVU95YjU0d0xka2dGRFZldTZsdUNSZ3F1WVNLSl82aXdvcA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [tagesschau.de](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWGFESGR5dEVvZFBHNGpnZGM5R1RhNXB6cmd0T3JSNG93UkhPbEk5RTFPWF9zdHRSTm41bmdKMlF1b2o4NS00YW42ZUpIMVI0cVJwckM1LU94czN0Wm5QT0c3dG5nTXZFV1psLUZyd1paM1h5Wk9VWktFNFZNZFFTWGwydHZnVzJRbzk1Z3B5aG9FSldhNjR2LTJMN2ExaUVMY3IxbTZyVU95YjU0d0xka2dGRFZldTZsdUNSZ3F1WVNLSl82aXdvcA?oc=5)
-
----
-
-### [HIV, come si trasmette l'infezione e come evitare il contagio, quando fare il test (gratuito e anonimo), le terapie - Corriere della Sera](https://news.google.com/rss/articles/CBMivwJBVV95cUxOZ18yeXZkUnpydmxxVHJsNXk1ZGkzRTV5UC1EVF9vQUdER3FNQTMwSzJsdnJSbzd5VnlpaFVKYWlBcFlIMm5KUnN6aEtIWjZ1NktMZUhFN3BpOTVYVXoyWnRMTVV0ZnVmbkR4MmxtNmo4VExYMUFIdjk1VS1MbmtabmlLMU14TktYTzhZSnl4SHlaRFpsN29ZLWFNQ3JsMEF2LTZFa2hsSXRnakhXM19MOGZWNUEyZktTc1FMMlZQMHRnczkyYkJmbTFBYkR0dTNYdklWTWJNazBMejZzZXdqOVBLbTdlZXlxLUFPT1R4a2F6ZHNFYTRBLUNueUpvUFdDMmpHcFBGODdBMjZsTURjZWl0WHBmTlBsX0tYanJwQlNnazlpU21SNk9xX3IzVWd2QUJNZy1hUTRHdlR4cks40gHEAkFVX3lxTE4yMC0xNmF0TUMtQ3V1aHpaQllsRzBXaFpraE1VcGFtd0E4bl9MZHpsYWZCeEtobnN1eWprS3VGYVNkLUFSU0dnWVM4WTFDTEY4LVl3Nm9qWVJfWHpGLTFKdkdPM09aMHlwS1BNcEhfdEx3QVQ3ZGV2UHBQOVVFQzI1a0NPRWplSmFfZWppUkQ3T1l5YWFaSHc0YkZKVDFlVFlmX0R0VlM0ZVVERmQzT2pVUmtUOVFHd2FYRy1QTlVkMzYtZmUzXzhLN2o2N1c5cVBiRFhpekRfcW9MdElCWEM1ZFNnUXhZRE4xbFJmTWxBUElxdmEyc3QxVFJ4UUFuUGdSNFpPb0hlOFA5b1Q1OXExTF9OVU9NOUVBNzFJWXNqRkdhWk44YTE4R2RUa0ZfUlN0aE9UNUVOVlZHS2VsWEZVb2c4bA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMivwJBVV95cUxOZ18yeXZkUnpydmxxVHJsNXk1ZGkzRTV5UC1EVF9vQUdER3FNQTMwSzJsdnJSbzd5VnlpaFVKYWlBcFlIMm5KUnN6aEtIWjZ1NktMZUhFN3BpOTVYVXoyWnRMTVV0ZnVmbkR4MmxtNmo4VExYMUFIdjk1VS1MbmtabmlLMU14TktYTzhZSnl4SHlaRFpsN29ZLWFNQ3JsMEF2LTZFa2hsSXRnakhXM19MOGZWNUEyZktTc1FMMlZQMHRnczkyYkJmbTFBYkR0dTNYdklWTWJNazBMejZzZXdqOVBLbTdlZXlxLUFPT1R4a2F6ZHNFYTRBLUNueUpvUFdDMmpHcFBGODdBMjZsTURjZWl0WHBmTlBsX0tYanJwQlNnazlpU21SNk9xX3IzVWd2QUJNZy1hUTRHdlR4cks40gHEAkFVX3lxTE4yMC0xNmF0TUMtQ3V1aHpaQllsRzBXaFpraE1VcGFtd0E4bl9MZHpsYWZCeEtobnN1eWprS3VGYVNkLUFSU0dnWVM4WTFDTEY4LVl3Nm9qWVJfWHpGLTFKdkdPM09aMHlwS1BNcEhfdEx3QVQ3ZGV2UHBQOVVFQzI1a0NPRWplSmFfZWppUkQ3T1l5YWFaSHc0YkZKVDFlVFlmX0R0VlM0ZVVERmQzT2pVUmtUOVFHd2FYRy1QTlVkMzYtZmUzXzhLN2o2N1c5cVBiRFhpekRfcW9MdElCWEM1ZFNnUXhZRE4xbFJmTWxBUElxdmEyc3QxVFJ4UUFuUGdSNFpPb0hlOFA5b1Q1OXExTF9OVU9NOUVBNzFJWXNqRkdhWk44YTE4R2RUa0ZfUlN0aE9UNUVOVlZHS2VsWEZVb2c4bA?oc=5)
 
 ---
 

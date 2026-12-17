@@ -3,9 +3,9 @@ layout: default
 title: "motor neurone disease (amyotrophic lateral sclerosis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about motor neurone disease (amyotrophic lateral sclerosis). 4 articles, 8 related drugs."
+description: "Health news about motor neurone disease (amyotrophic lateral sclerosis). 6 articles, 8 related drugs."
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # motor neurone disease (amyotrophic lateral sclerosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about motor neurone disease (amyotrophic lateral sclerosis)?">
-<strong>motor neurone disease (amyotrophic lateral sclerosis)</strong> currently has <strong>4 news articles</strong> and 8 related drugs.
+<strong>motor neurone disease (amyotrophic lateral sclerosis)</strong> currently has <strong>6 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,23 @@ This page brings together the latest health news about “motor neurone disease�
 </ul>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [The Suffolk family running 5k every day for motor neurone disease](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pR0I0T0hDTDR6a3BMeDZwbE5RMXRjRDE1YUE1bllGbk5UT09tQmN2VUlqXzVadzFnZGNMNmVOR3pUTVBtMHVPeEZQamdZbk1BLURtcmhOVGM?oc=5)
+
+2026-12-16
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pR0I0T0hDTDR6a3BMeDZwbE5RMXRjRDE1YUE1bllGbk5UT09tQmN2VUlqXzVadzFnZGNMNmVOR3pUTVBtMHVPeEZQamdZbk1BLURtcmhOVGM?oc=5)
+
+---
+
+### [Professional footballers twice as likely to develop motor neurone disease - Female First](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMUt6NzhyeXVBd1BZVE1BdUxSWjc3aXpzNTBNLVJfYkF1V1ZGREtsXzRqV2Qza1lpN05CZXJIRE5KTEpxaGZwZGRlQ0FuU1RMWU1SblJBVGVDajlWZUdDUUlsdENmQTZuYUQzZmlrRHg4XzFkUTNmUG1sN1pVd0g4SGUyejdWb1puQnVoUER0Rm4ydkY3YUVsNFRweVJKNmdoZzdBYWRTYkxBNUpJby1YWEVZUHJQVmhz?oc=5)
+
+2026-12-16
+
+Source: [Female First](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMUt6NzhyeXVBd1BZVE1BdUxSWjc3aXpzNTBNLVJfYkF1V1ZGREtsXzRqV2Qza1lpN05CZXJIRE5KTEpxaGZwZGRlQ0FuU1RMWU1SblJBVGVDajlWZUdDUUlsdENmQTZuYUQzZmlrRHg4XzFkUTNmUG1sN1pVd0g4SGUyejdWb1puQnVoUER0Rm4ydkY3YUVsNFRweVJKNmdoZzdBYWRTYkxBNUpJby1YWEVZUHJQVmhz?oc=5)
+
+---
 
 ### [A key protein opens new avenues for amyotrophic lateral sclerosis research - Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTFQdF96SVpfaFRYc2p3MUtyWEdXWEwxallvVWRtNGY4QXVzc0ItcnZKR0o1UkxsbksyMU1zYzZfdk9mWXBwN05JRUE0UmUtUEtrendtRXZaSjFNVDA5UEh5ckxnbkxocW41UG5Ic2x1bzdfUGZrb1Z0VjczYXdpYl9nckZwMDNvUWNV?oc=5)
 

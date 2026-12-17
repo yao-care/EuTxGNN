@@ -3,9 +3,9 @@ layout: default
 title: "meningitis (infectious meningitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about meningitis (infectious meningitis). 33 articles, 1 related drugs."
+description: "Health news about meningitis (infectious meningitis). 37 articles, 1 related drugs."
 permalink: /news/infectious-meningitis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # meningitis (infectious meningitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about meningitis (infectious meningitis)?">
-<strong>meningitis (infectious meningitis)</strong> currently has <strong>33 news articles</strong> and 1 related drugs.
+<strong>meningitis (infectious meningitis)</strong> currently has <strong>37 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,45 @@ This page brings together the latest health news about “meningitis” and list
 </ul>
 </div>
 
-## Related News (33)
+## Related News (37)
 
-### [York man urges people to get vaccinated after battle against near fatal illness - The York Press](https://news.google.com/rss/articles/CBMilgFBVV95cUxONkxHOHNYeEhUOVFocVRtOG5YN1VoU1ZkWENpcXZRUEwteGxjalZQZW9KQ2tKUzJQSHR5YnI3YzFZY3ZOeWZtTV9hX1FCdHo0dHoyZGdQNFJVbnlfZWZ4cWRhbDFfVGdubVpFMmhMSTJXbFVuWDFBWmY5N2FTS21LRUFZNU9sVzRtSFdTWDRmTGtlRmdtMlE?oc=5)
+### [Deadline for first pharmacy meningitis B vaccination dose extended to February 12 - Pharmacy Magazine](https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2xNWEViVzVEM2tuXzlmXzNUeGpQMnhqTWE5Y1M3WV85Z1VKMVJXSkZPbmd0RzEwMWVfUl9UZzU2YjVWMVdvbEswY0M1MmFsZ3ZuN3NIclRHVTNXRVhvWDBqR0RJLUxEOWl0UWZYbWlraWExRTQxX09zRnhHQ3NfVkFsQ0VuREQ1ZWx0d3BTVmpsZ2Z0TXVneWZKenFTZ0cwV1lMakFvazl5aV9VdVpRVTRKTGZlc2szZDdGLWhn?oc=5)
 
-2026-12-16
+2026-12-17
 
-Source: [The York Press](https://news.google.com/rss/articles/CBMilgFBVV95cUxONkxHOHNYeEhUOVFocVRtOG5YN1VoU1ZkWENpcXZRUEwteGxjalZQZW9KQ2tKUzJQSHR5YnI3YzFZY3ZOeWZtTV9hX1FCdHo0dHoyZGdQNFJVbnlfZWZ4cWRhbDFfVGdubVpFMmhMSTJXbFVuWDFBWmY5N2FTS21LRUFZNU9sVzRtSFdTWDRmTGtlRmdtMlE?oc=5)
+Source: [Pharmacy Magazine](https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2xNWEViVzVEM2tuXzlmXzNUeGpQMnhqTWE5Y1M3WV85Z1VKMVJXSkZPbmd0RzEwMWVfUl9UZzU2YjVWMVdvbEswY0M1MmFsZ3ZuN3NIclRHVTNXRVhvWDBqR0RJLUxEOWl0UWZYbWlraWExRTQxX09zRnhHQ3NfVkFsQ0VuREQ1ZWx0d3BTVmpsZ2Z0TXVneWZKenFTZ0cwV1lMakFvazl5aV9VdVpRVTRKTGZlc2szZDdGLWhn?oc=5)
+
+---
+
+### [Everyone eligible for free NHS meningitis vaccine as deadline extended by 6 WEEKS after deadly outbreaks - The Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxORkI5ak9TV0ViUXdiZXdIWnV5cVpKVmhuaEptWkRpWkdGTFY4WGNkMjEtOGpRc3FGR1FIZ2VZQUJDRzZMRGcyN1NzdTM5bkxyU0YwN2xSeS1XVDVJVEJPUTM2eXd2c1VfdjU1ZGpfMTNvbVZyVWUtTU5taTltUUxIb09RQnJTSEtZb2c?oc=5)
+
+2026-12-17
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxORkI5ak9TV0ViUXdiZXdIWnV5cVpKVmhuaEptWkRpWkdGTFY4WGNkMjEtOGpRc3FGR1FIZ2VZQUJDRzZMRGcyN1NzdTM5bkxyU0YwN2xSeS1XVDVJVEJPUTM2eXd2c1VfdjU1ZGpfMTNvbVZyVWUtTU5taTltUUxIb09RQnJTSEtZb2c?oc=5)
+
+---
+
+### [North East meningitis warning as health ministers extend deadline for life-saving vaccine - Chronicle Live](https://news.google.com/rss/articles/CBMinwFBVV95cUxOYlFCd0VDQUdUcGV2Q1V2amE0Rktnb3ZxcV9CanZ4VDZOSWNFdFpnODRSRXk4Y3QwR0NiLWRtWnJSZnNVdkpOeGNtS2ZZSW5IOTVaRGVBV2NvSUhHUnhmd0k3eVNpZUxFdUhYSkNFRzRUNy01amlueGZ2ME00TXJ5Tko4M2pVeW15THVkNG9rNVVBSlRZWnBWbF9VdzVkTmvSAaQBQVVfeXFMUHF4YVFDaktXVnh1akt4R1ZCNmlLRFZraDR2UUgtUksyZEpmYnM3YnJiT0JQSkU1QnJ3dE1xQjk1QkdkakZMSGY1VGNINjdUdWhudVl4VFE3ZHdPZFdMN2hxQlI2blFoNHBQR1dfZTAyemxuMXlQUHJfLXVOQnZieW5pd2RpbmFwb3prYTJlMGYyMzFMSkM3R2JOZnhxWUlETmNNQnA?oc=5)
+
+2026-12-17
+
+Source: [Chronicle Live](https://news.google.com/rss/articles/CBMinwFBVV95cUxOYlFCd0VDQUdUcGV2Q1V2amE0Rktnb3ZxcV9CanZ4VDZOSWNFdFpnODRSRXk4Y3QwR0NiLWRtWnJSZnNVdkpOeGNtS2ZZSW5IOTVaRGVBV2NvSUhHUnhmd0k3eVNpZUxFdUhYSkNFRzRUNy01amlueGZ2ME00TXJ5Tko4M2pVeW15THVkNG9rNVVBSlRZWnBWbF9VdzVkTmvSAaQBQVVfeXFMUHF4YVFDaktXVnh1akt4R1ZCNmlLRFZraDR2UUgtUksyZEpmYnM3YnJiT0JQSkU1QnJ3dE1xQjk1QkdkakZMSGY1VGNINjdUdWhudVl4VFE3ZHdPZFdMN2hxQlI2blFoNHBQR1dfZTAyemxuMXlQUHJfLXVOQnZieW5pd2RpbmFwb3prYTJlMGYyMzFMSkM3R2JOZnhxWUlETmNNQnA?oc=5)
+
+---
+
+### [MenB vaccine deadline extension - Meningitis Now](https://news.google.com/rss/articles/CBMipAFBVV95cUxQenVlTlpsZ09WWFRkczEyb1Q5SGxSRDYzeG9ROEdYVXlKUU4zSnpleHlZOTJ2aHg1QzY4ejVodkhtSzFEQjdaZ09YaWVaN09mSUdLeG5MZlhnZmh0TGdBM0RRY3Exbm1nVlJfc0lYMk1DWnZ0eUZpNjlBVmtOam9RTWZEb0VwSVBsdy0xOExRR256OGxFQXdwZzRyMV9KeDlsVVNTcw?oc=5)
+
+2026-12-17
+
+Source: [Meningitis Now](https://news.google.com/rss/articles/CBMipAFBVV95cUxQenVlTlpsZ09WWFRkczEyb1Q5SGxSRDYzeG9ROEdYVXlKUU4zSnpleHlZOTJ2aHg1QzY4ejVodkhtSzFEQjdaZ09YaWVaN09mSUdLeG5MZlhnZmh0TGdBM0RRY3Exbm1nVlJfc0lYMk1DWnZ0eUZpNjlBVmtOam9RTWZEb0VwSVBsdy0xOExRR256OGxFQXdwZzRyMV9KeDlsVVNTcw?oc=5)
+
+---
+
+### [Delve Bio partners with Quest Diagnostics to improve diagnosis of meningitis and encephalitis](https://news.google.com/rss/articles/CBMiywFBVV95cUxPcGhzcUpObVV5OE1sdUVqczM5QjZhN3ZKXzdwWEhLSTBlLWtCeVdvY0xkLXNoNjJxT0s4a1YwN09xNVJOblY2ZWNXbXViLVhHWS0zV3FaMUlKV1Q2czdzdVpPUDFVYTg0VFZjczlUSVFQWGdwTWZkQURTeXlOMTZFMUhuNi1oeXhkV0RTS0dycC1mTC1KU1ZVMnhscVRtR1BfZW9kOEloWEtvMHZXWTg5dUFkYzUyd2h1cFFock93cW1EdVhhSjQtQTRDVQ?oc=5)
+
+2026-12-17
+
+Source: [SelectScience](https://news.google.com/rss/articles/CBMiywFBVV95cUxPcGhzcUpObVV5OE1sdUVqczM5QjZhN3ZKXzdwWEhLSTBlLWtCeVdvY0xkLXNoNjJxT0s4a1YwN09xNVJOblY2ZWNXbXViLVhHWS0zV3FaMUlKV1Q2czdzdVpPUDFVYTg0VFZjczlUSVFQWGdwTWZkQURTeXlOMTZFMUhuNi1oeXhkV0RTS0dycC1mTC1KU1ZVMnhscVRtR1BfZW9kOEloWEtvMHZXWTg5dUFkYzUyd2h1cFFock93cW1EdVhhSjQtQTRDVQ?oc=5)
 
 ---
 

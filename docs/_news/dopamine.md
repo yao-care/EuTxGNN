@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dopamine. 0 predicted indications."
 permalink: /news/dopamine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-17
 ---
 
 # Dopamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Dopamine?">
-<strong>Dopamine</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
+<strong>Dopamine</strong> currently has <strong>3 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Dopamine with the latest hea
 <p><a href="{{ '/drugs/dopamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [INDIGO Biosciences Launches Dopamine D2 Receptor Reporter Assay - The Detroit News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN0NSRDJabWwxeUFsRXlKazQ3MFZMQzBRY2k3MzVxM2FQVVBsZk1UOGZCZzkwXy0yV0Frako2MlV0ekZQaW1QNnFMdkZiMEcwRjU5MlpjNGFRUTR1clBUMzRMRkE3d29FR0lHdklmbHFHa0FlN3RHSWVtcXV2RTh0VnR2WlNfR0s5cWo0ZHpLZURQWk4tTmpvOWRUWGJzYUNpRG5XVmtxTlc2UmxfTjEyd2dfa29SNHVCZHNN?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Dopamine</span>
+
+<span class="news-basis">Link: “dopamine” → the news mentions this drug</span>
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN0NSRDJabWwxeUFsRXlKazQ3MFZMQzBRY2k3MzVxM2FQVVBsZk1UOGZCZzkwXy0yV0Frako2MlV0ekZQaW1QNnFMdkZiMEcwRjU5MlpjNGFRUTR1clBUMzRMRkE3d29FR0lHdklmbHFHa0FlN3RHSWVtcXV2RTh0VnR2WlNfR0s5cWo0ZHpLZURQWk4tTmpvOWRUWGJzYUNpRG5XVmtxTlc2UmxfTjEyd2dfa29SNHVCZHNN?oc=5)
+
+---
 
 ### [Interfacing With Neurons Using An Artificial Post-Synaptic Neuron](https://news.google.com/rss/articles/CBMinwFBVV95cUxPN0UyQmZfb1ktT1RINnE5b1NwS0ZXTGZ2aFBqYllleXdfbFlXN0lHbDZuNGd6cmZ5VzlWejFJSmRPUDRFZmtRRTZKSkRvSHJDTXFkU2JnTnd6NjVLUzM4LVFlUnZKalkybFlqUDZQX3JkRjhBNHEybDN5b2s0b2NCajlhZXBiM1BQTmNnS3h2dUI4anVhZ1U3SHotR2lqLTg?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Pitolisant?">
-<strong>Pitolisant</strong> currently has <strong>25 news articles</strong>, with 3 predicted indications.
+<strong>Pitolisant</strong> currently has <strong>27 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Pitolisant with the latest h
 <p><a href="{{ '/drugs/pitolisant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (27)
+
+### [The popular idea of ‘masked’ autism and ADHD doesn’t add up](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Psyche](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
+
+---
 
 ### [The popular idea of ‘masked’ autism and ADHD doesn’t add up](https://news.google.com/rss/articles/CBMikgFBVV95cUxOTTFpRkJLYU1Jam13REcyR0NtOENnUkR3NllZSE9ubDVuYVdaUHp3Yy1leERKb0NzRl83MUIxV3JSU2RGcy0yeVdSY2JWd25LcjA3LUwyalFGVVkydzd4anM0SVhwQmpTYzFpcVk4bVdYeEx2bDRvQnVPZFp2Rm5RX3lrc3RYcVhCY3JXTEJxVGFMZw?oc=5)
 
@@ -44,6 +54,16 @@ This page combines the AI-predicted indications for Pitolisant with the latest h
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Psyche](https://news.google.com/rss/articles/CBMikgFBVV95cUxOTTFpRkJLYU1Jam13REcyR0NtOENnUkR3NllZSE9ubDVuYVdaUHp3Yy1leERKb0NzRl83MUIxV3JSU2RGcy0yeVdSY2JWd25LcjA3LUwyalFGVVkydzd4anM0SVhwQmpTYzFpcVk4bVdYeEx2bDRvQnVPZFp2Rm5RX3lrc3RYcVhCY3JXTEJxVGFMZw?oc=5)
+
+---
+
+### [Viral Sim Shows What It’s Really Like Living With ADHD](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMW5Uc21RUGJtb2R6VXc2aFBkZ1BLT3BBSkZlandzY01LeUx1UlF0X0pfLVNDWW56X1lRek83ZHF5M2R5ZU9UTXgzMGxoLXkzUC1tRVFHM085ZmZqckZqYjNxdVFKYXZqRno0YnhkenRmX0xWaERwQVBnSVZ2YlFjQXhBLXJvSGdjQW5n?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Kotaku](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMW5Uc21RUGJtb2R6VXc2aFBkZ1BLT3BBSkZlandzY01LeUx1UlF0X0pfLVNDWW56X1lRek83ZHF5M2R5ZU9UTXgzMGxoLXkzUC1tRVFHM085ZmZqckZqYjNxdVFKYXZqRno0YnhkenRmX0xWaERwQVBnSVZ2YlFjQXhBLXJvSGdjQW5n?oc=5)
 
 ---
 

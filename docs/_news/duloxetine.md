@@ -54,16 +54,6 @@ Source: [es.qz.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSWFxSWJ
 
 ---
 
-### [Autofahren mit Diabetes: Dieser Blutzuckerwert ist für eine sichere Fahrt wichtig](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUTlFLUZON1Zzc0c1VElNMXNSdWdsT0tIMHdXWDUxUjhFRFJ0bGc4RWo0T0hKNVZ5Q0FpeFdBMkRPbHZyQXFEWlgyTEcxdEJRQlQ4MnJvTUVrVW9PNVlhclpZZjdfWk5OZjh5WEgyQmt4QjR6aE5mUm9LbWYzbTJIaXk0QUVYUEN1X0kzcnZUTkY1WlJrTTNTNmpJOGZuQ29xTDc0VWVkazhOYnlrVU1zX0xMNzkxVTBC?oc=5)
-
-2026-12-17 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [aponet.de](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUTlFLUZON1Zzc0c1VElNMXNSdWdsT0tIMHdXWDUxUjhFRFJ0bGc4RWo0T0hKNVZ5Q0FpeFdBMkRPbHZyQXFEWlgyTEcxdEJRQlQ4MnJvTUVrVW9PNVlhclpZZjdfWk5OZjh5WEgyQmt4QjR6aE5mUm9LbWYzbTJIaXk0QUVYUEN1X0kzcnZUTkY1WlJrTTNTNmpJOGZuQ29xTDc0VWVkazhOYnlrVU1zX0xMNzkxVTBC?oc=5)
-
----
-
 ### [Obesità e diabete, arriva una pillola per combatterli: cosa cambia per i pazienti - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitwFBVV95cUxOczhhUzUtQUU4YWwyd0padkJmYXREamJQY1lMcUJXLXJaQjQ2eHJGeE5oZVNhZS0zMHNtT1N2eHQzaHNKUjQ1a0ExTF81WmRaZGZLR1pWLUI0QjRvZkJEM0xNUDQ4QVNLeHVITGxONUdxeFBNUjdSaDUtb0hNWHo5ZnR4OWJYMUl5U3lVd2Nka3FDYVM1YUNwdXVVSEI1dkVyckhrLW9xaHlpS05fSXpUQU5kRDYtYTA?oc=5)
 
 2026-12-17 <span class="news-indication-tag">diabete</span>
@@ -71,6 +61,26 @@ Source: [aponet.de](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUTlFLUZ
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitwFBVV95cUxOczhhUzUtQUU4YWwyd0padkJmYXREamJQY1lMcUJXLXJaQjQ2eHJGeE5oZVNhZS0zMHNtT1N2eHQzaHNKUjQ1a0ExTF81WmRaZGZLR1pWLUI0QjRvZkJEM0xNUDQ4QVNLeHVITGxONUdxeFBNUjdSaDUtb0hNWHo5ZnR4OWJYMUl5U3lVd2Nka3FDYVM1YUNwdXVVSEI1dkVyckhrLW9xaHlpS05fSXpUQU5kRDYtYTA?oc=5)
+
+---
+
+### [Cosa c'entra il colesterolo "buono" con la depressione? - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZS1fdXM4NDJHMkVzQkdoVDlDZTZlTmVZaDNPQ3hSV3U3c1F3TEs5TG9qbDJCdXRJa3V5WkdqT1VHNGVPamhXSDNFTmpiVUUyV2EtTFFrbERsZ0FhWWtqVjVjeDlrUE5pZHNlYV9XVlFIQjVYXzc5emhONk53STd5MjZJTllkcjVxYldDS0Vhajl2LUwzTXRoa09TekRDRlhTM2JWRGhmQdIBrAFBVV95cUxPUEswRzhoM0pWWE93dW1KdnNHY1o3YkQ2ZmQ4QVBuVFdVZ28wc1BkRThlTElNMnJTN1BYS0szSHBKZ08wZzJSajZGMWJYaDRMU0d3V0x0cVZ3Sy1GaEhOdVdJQU5kakxVVjlJaU1LLVdpZlZ5SXFVbkdqbGNBLWE2VXQxdzRnUGVOT0hBZ001cWlpUTd4TC1kZjlOUmRITDYxWGhVb2RBbEVSWXc3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">depressione</span>
+
+<span class="news-basis">Link: “depressione” → original (approved) indication</span>
+
+Source: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZS1fdXM4NDJHMkVzQkdoVDlDZTZlTmVZaDNPQ3hSV3U3c1F3TEs5TG9qbDJCdXRJa3V5WkdqT1VHNGVPamhXSDNFTmpiVUUyV2EtTFFrbERsZ0FhWWtqVjVjeDlrUE5pZHNlYV9XVlFIQjVYXzc5emhONk53STd5MjZJTllkcjVxYldDS0Vhajl2LUwzTXRoa09TekRDRlhTM2JWRGhmQdIBrAFBVV95cUxPUEswRzhoM0pWWE93dW1KdnNHY1o3YkQ2ZmQ4QVBuVFdVZ28wc1BkRThlTElNMnJTN1BYS0szSHBKZ08wZzJSajZGMWJYaDRMU0d3V0x0cVZ3Sy1GaEhOdVdJQU5kakxVVjlJaU1LLVdpZlZ5SXFVbkdqbGNBLWE2VXQxdzRnUGVOT0hBZ001cWlpUTd4TC1kZjlOUmRITDYxWGhVb2RBbEVSWXc3?oc=5)
+
+---
+
+### [Autofahren mit Diabetes: Dieser Blutzuckerwert ist für eine sichere Fahrt wichtig](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUTlFLUZON1Zzc0c1VElNMXNSdWdsT0tIMHdXWDUxUjhFRFJ0bGc4RWo0T0hKNVZ5Q0FpeFdBMkRPbHZyQXFEWlgyTEcxdEJRQlQ4MnJvTUVrVW9PNVlhclpZZjdfWk5OZjh5WEgyQmt4QjR6aE5mUm9LbWYzbTJIaXk0QUVYUEN1X0kzcnZUTkY1WlJrTTNTNmpJOGZuQ29xTDc0VWVkazhOYnlrVU1zX0xMNzkxVTBC?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [aponet.de](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUTlFLUZON1Zzc0c1VElNMXNSdWdsT0tIMHdXWDUxUjhFRFJ0bGc4RWo0T0hKNVZ5Q0FpeFdBMkRPbHZyQXFEWlgyTEcxdEJRQlQ4MnJvTUVrVW9PNVlhclpZZjdfWk5OZjh5WEgyQmt4QjR6aE5mUm9LbWYzbTJIaXk0QUVYUEN1X0kzcnZUTkY1WlJrTTNTNmpJOGZuQ29xTDc0VWVkazhOYnlrVU1zX0xMNzkxVTBC?oc=5)
 
 ---
 
@@ -264,6 +274,16 @@ Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi5gFBVV9
 
 ---
 
+### [FDA Approves Oral GLP-1 Drug for Type 2 Diabetes​‌ - Technology Networks](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ1JYQTVnT2VnMTluQkR2Vk5rdVZrYTFwTTUtMXhTaGhSeWVIUmtuc2NoSVAxekdBX1YtS0lsLXhQZmlnVmNJaW9jdkhIZGtwczFVcUtpLU1KQ19rZkpfaWEyYlBwbG1GNnFlcU9nQ3ZMZi1XY0VkU1ZXbTVwVDF3LW82RUpUTkNwbzRoaHNpbGFDXzUxSXltdE5lNW1HNDExeUQxcjVsQUlQZV9ZSlZr?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Technology Networks](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ1JYQTVnT2VnMTluQkR2Vk5rdVZrYTFwTTUtMXhTaGhSeWVIUmtuc2NoSVAxekdBX1YtS0lsLXhQZmlnVmNJaW9jdkhIZGtwczFVcUtpLU1KQ19rZkpfaWEyYlBwbG1GNnFlcU9nQ3ZMZi1XY0VkU1ZXbTVwVDF3LW82RUpUTkNwbzRoaHNpbGFDXzUxSXltdE5lNW1HNDExeUQxcjVsQUlQZV9ZSlZr?oc=5)
+
+---
+
 ### [A multi-regional single-cell transcriptomic atlas of Parkinson’s disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBobG1VVE9DQkdybnJpU181ZlhSWENJYUN3WmNnYWxHdE0xb3NiSXl0VHlPcnJQWDlCa09wTlhoS3lDQXBmbFNYellwNlZUQVc3ZEVvVkF1Vl9iRUtJazlF?oc=5)
 
 2026-12-14 <span class="news-indication-tag">depression</span>
@@ -344,6 +364,16 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUEN1
 
 ---
 
+### [Lilly's New GLP-1 Pill Foundayo Can Be Taken Any Time Of Day Without Fasting: FDA Approves It For Type 2 Diabetes - Health and Me](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMzdLX0ZFRGZRV3o3eFFyNEdiYktmSm5SaXR2ZG1LY2RUSjM5SkJ0T2hjVk9vN1AzRUVyT3hsREF2cTE5cXRkSm1lSC1Fd2Y2eVlVVU1rR1hmMGdWNDlhOFNJRTVaTnRuTDJsam9iWXFvbEt2Zm1UTlRfNE4xeWw4bW1WMDRZTGZ6OEtIMlY4TGZpaFNJQ1d4XzdRMWlqVVAzczFQRXk2VVg0cnhqWUFjeHo5ai01dzI5SndRVldFSFV3b1EtUWo0SWZqZ1F3UG9KN0FYdk0zZGEwdEYwTFJDMXhycllvTnhuVWpuSjJtRkJOaWJuZ2tScVdQSmxfQQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMzdLX0ZFRGZRV3o3eFFyNEdiYktmSm5SaXR2ZG1LY2RUSjM5SkJ0T2hjVk9vN1AzRUVyT3hsREF2cTE5cXRkSm1lSC1Fd2Y2eVlVVU1rR1hmMGdWNDlhOFNJRTVaTnRuTDJsam9iWXFvbEt2Zm1UTlRfNE4xeWw4bW1WMDRZTGZ6OEtIMlY4TGZpaFNJQ1d4XzdRMWlqVVAzczFQRXk2VVg0cnhqWUFjeHo5ai01dzI5SndRVldFSFV3b1EtUWo0SWZqZ1F3UG9KN0FYdk0zZGEwdEYwTFJDMXhycllvTnhuVWpuSjJtRkJOaWJuZ2tScVdQSmxfQQ?oc=5)
+
+---
+
 ### [La scienziata Quintarelli: “Il primo bambino curato con le nostre Car-T aveva l’età di mia figlia” - la Repubblica](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUThUWnd6ejlaLVZpZE5BcWFuQkVNSWE3VXFGSFg3eXB2Y3Ytd1VxN0dtRF91RlJ4SGgtd2RYbkNJNmwzMFY5MVZhZHMxN214aTBickVnSXJLWlZQVUJ1a1NUSGRfNVNvOXVZd1lTa013bHZfeXNhV2lBY0h3SlNvanVjVXRiQm5FbjZvekNNdkpNWml3R1NEbHB4MEJSaUYwNlFISXd6VXhPNTR0dGJoc2gwQ2JzRXM1TnBlSVRHNjFuY0dENG8wTGNDbjFYVG13Z2JDMVBPcWhXNV9uc1RrX1J5eko0Q2M?oc=5)
 
 2026-12-13 <span class="news-indication-tag">diabete</span>
@@ -361,6 +391,16 @@ Source: [la Repubblica](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUTh
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Fraser Nelson's notebook](https://news.google.com/rss/articles/CBMif0FVX3lxTFBlTHZYT0tTSHJJTC1KTFBTTGUtOVN3UG1NVXBKTTlfNHNvMFdXYU5PX1Fya1JWMk1INjVwUlI0alNDVThmZ2dyOG43S3VYM0xZdER4czk2M1dGRHhmTlR5ZXo5QTVyMm1lQ3loUlBHakp0OVd4aGJmaGozek1kWk0?oc=5)
+
+---
+
+### [Eli Lilly Receives FDA Approval For Foundayo Oral GLP-1 Treatment For Type 2 Diabetes - Pulse 2.0](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQmoxQXRsSUJfQzJuQ2pJMkVOcWtCN0VWUW4tZ1dSV0xDUjFIRW83WGMzU0VTVlh5V0tvRFlzcjJpSFIwalJuLWFPZXE0ZUxrdjVtRUJ4dUZuVHRLbm42UFpaZ3F1VXEwTVg0X0lxNEQ2YkxqUGN1dEFBUHAyaGdvU1BuZjJpSUlXM3NudC1CVDJKazVGdUhfejVFOUZfb09kZEJGVzFjemo?oc=5)
+
+2026-12-12 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Pulse 2.0](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQmoxQXRsSUJfQzJuQ2pJMkVOcWtCN0VWUW4tZ1dSV0xDUjFIRW83WGMzU0VTVlh5V0tvRFlzcjJpSFIwalJuLWFPZXE0ZUxrdjVtRUJ4dUZuVHRLbm42UFpaZ3F1VXEwTVg0X0lxNEQ2YkxqUGN1dEFBUHAyaGdvU1BuZjJpSUlXM3NudC1CVDJKazVGdUhfejVFOUZfb09kZEJGVzFjemo?oc=5)
 
 ---
 
@@ -421,6 +461,16 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cU
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxOVzNhZUI4Qi16OUJSbzRVaWlwUzl0VG5TeFNRRnJvcWFTQTVzZVFqTnNvZ2YtQlRCQ0Y3TENFMXhwSXYyNTBnYXlOUnZHdkY2UndfLXZBN3VYMVRpX003OFhWNmxiX0Jyd1JXOTRoakJPTEY1bG9QNzJOaElrWmlLdW40Qmc5TE9FclFJdFZMbw?oc=5)
+
+---
+
+### [Orforglipron Picks Up Approval for Type 2 Diabetes - MedPage Today](https://news.google.com/rss/articles/CBMiakFVX3lxTE1xdmRWUUJ4ZnVRNndkVmZEalJ5T0Z0S001UTJhTWVCaTEwMDN2QW1KVXVnN1hKTDAxOUNqSDhVTnhvQmJBT2FWMzRvZ3VudDQzVU8wSklMMHVMTE5iU0VoU2lad1ZEeUZvd1E?oc=5)
+
+2026-12-11 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiakFVX3lxTE1xdmRWUUJ4ZnVRNndkVmZEalJ5T0Z0S001UTJhTWVCaTEwMDN2QW1KVXVnN1hKTDAxOUNqSDhVTnhvQmJBT2FWMzRvZ3VudDQzVU8wSklMMHVMTE5iU0VoU2lad1ZEeUZvd1E?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFscl
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [FoggiaToday](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUHlCNGpYNG1fR2VacU1qSTlvZnVodHpmZGNPMDQyZEtsRE96VXVaTDl2aDd2anBqWFo3WmJkdmNvUEpjMzlPNXRiRE1UcXRXR2RCaFQzejhBbFdHdjM5UVh1bmV3QVJVVGM2VlBTRDI4aG52SVZtRQ?oc=5)
-
----
-
-### [Übergewicht als Treiber: Warum das Gewicht in der Typ-2-Diabetes-Therapie schwer wiegt – News - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi5gJBVV95cUxQaENIbG1LZ2VSWGRlYU03LWNNRlQxUl8ybExZRW5BaVlrMU9YUVpETTlVNHJ3aXFWVUVJendHRUZsZ2l1czFfcG5NaFZUTG1PQ29qQTRyNDV0a09LUjNuYmZNa003NVhuWklsTng4VkhNX0Jvd09RT29iYXZ1SVhUS01IWnVuVXV1ZHM1MDBZLTE2b3hCNjNhblgxTkNpUWJZNjB5VUhtU0dSUmJTN0YwS0JJVUJNZGRSU0lHMDI5UHllaUFwZHR0SW03dzFxQXEtRHZlUUJYb2ZFVk4xSktZczQ4U1I3WDhPMFA5VmRwOUViYktNbjZGbUdMblh6R01zeDVaU3hIdTZsOWhYSWE5NFJKZGk3ZlNJWlBwRnhBZElQbkZNNkZJcWhoRGNLbm1zeEZiX1F5Yl8tZkQ0cE9GY2FTUHEtRF9YSm1aekFmejBuel9RVk1VWUtnVjVMcDBsbXMya2pR?oc=5)
-
-2026-12-10 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi5gJBVV95cUxQaENIbG1LZ2VSWGRlYU03LWNNRlQxUl8ybExZRW5BaVlrMU9YUVpETTlVNHJ3aXFWVUVJendHRUZsZ2l1czFfcG5NaFZUTG1PQ29qQTRyNDV0a09LUjNuYmZNa003NVhuWklsTng4VkhNX0Jvd09RT29iYXZ1SVhUS01IWnVuVXV1ZHM1MDBZLTE2b3hCNjNhblgxTkNpUWJZNjB5VUhtU0dSUmJTN0YwS0JJVUJNZGRSU0lHMDI5UHllaUFwZHR0SW03dzFxQXEtRHZlUUJYb2ZFVk4xSktZczQ4U1I3WDhPMFA5VmRwOUViYktNbjZGbUdMblh6R01zeDVaU3hIdTZsOWhYSWE5NFJKZGk3ZlNJWlBwRnhBZElQbkZNNkZJcWhoRGNLbm1zeEZiX1F5Yl8tZkQ0cE9GY2FTUHEtRF9YSm1aekFmejBuel9RVk1VWUtnVjVMcDBsbXMya2pR?oc=5)
-
----
-
-### [Stroke awareness and prevention - Diabetes Australia](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYU8wSjltZnJzbnVIX1pyTUpkQk85RDFucWc1MlpGQWFBX2t6ajliSmN6Nzl2Yk90MTFTT1NrUUw2MzQ2V2JyV1liUmdsTnJ4TjFyN1ZhYlN3cFZ2Xy1NdnRfZkQ5eUVFU01iSlhzZU1lME1CbEdHMm14dklYb3c?oc=5)
-
-2026-12-10 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Diabetes Australia](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYU8wSjltZnJzbnVIX1pyTUpkQk85RDFucWc1MlpGQWFBX2t6ajliSmN6Nzl2Yk90MTFTT1NrUUw2MzQ2V2JyV1liUmdsTnJ4TjFyN1ZhYlN3cFZ2Xy1NdnRfZkQ5eUVFU01iSlhzZU1lME1CbEdHMm14dklYb3c?oc=5)
-
----
-
-### ["On a ce poids émotionnel fort qui va nous éteindre" : une psychologue explique la différence entre une dépression et un burn-out - TF1 Info](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNb0ZjcW5YZW5ZYWhFSmljM1RNVGRSZTJVWl9pVDBjN3VDX3ZQOElpMndZQ0hhSXN0VkJIYV94QjJ1WjNxUjR3M05zamFsd1Q3c0hLeFhCZ2ptV1dLWFFtMnAwOExWSEFPdGNPODJVTzlXbU56dkFoOG1CRFIzbkFoZTBYejEtQ1ZNNXNPcm1fY0VYWHgtelAwYURac0YzUTRkVlhBX2hOb0VsWlRkVFhoN0FNeXVUbVFRLVpmRmRTR3NQWURMYUFuS2NEeVFMSnhEMzdlNXpnems4VWlfX2cwa2p2Rk96UkFXZ2tJWHdrMTc0VjB1dWQ0WGRzbw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">dépression</span>
-
-<span class="news-basis">Link: “dépression” → original (approved) indication</span>
-
-Source: [TF1 Info](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNb0ZjcW5YZW5ZYWhFSmljM1RNVGRSZTJVWl9pVDBjN3VDX3ZQOElpMndZQ0hhSXN0VkJIYV94QjJ1WjNxUjR3M05zamFsd1Q3c0hLeFhCZ2ptV1dLWFFtMnAwOExWSEFPdGNPODJVTzlXbU56dkFoOG1CRFIzbkFoZTBYejEtQ1ZNNXNPcm1fY0VYWHgtelAwYURac0YzUTRkVlhBX2hOb0VsWlRkVFhoN0FNeXVUbVFRLVpmRmRTR3NQWURMYUFuS2NEeVFMSnhEMzdlNXpnems4VWlfX2cwa2p2Rk96UkFXZ2tJWHdrMTc0VjB1dWQ0WGRzbw?oc=5)
-
----
-
-### [Depressione, cammina che ti passa - la Repubblica](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRlZxRTBfWktQUTF1Wl8wMlZjeU0xNHhZVTNSc184X0lFRnFqWWxjdDNOVEhlazJiRlZiTF9wQ1VDWUhudkFWdVAzcDl5SzFJNmtWZTJzX25GOS0xYXplWjVNNG5YT1VSam94LXp0R19RVjBDcjJBNWw1dEVVOGR5Q3N2em1uRXdyUENyN0FkSFJfeXc2a2VB?oc=5)
-
-2026-12-10 <span class="news-indication-tag">depressione</span>
-
-<span class="news-basis">Link: “depressione” → original (approved) indication</span>
-
-Source: [la Repubblica](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRlZxRTBfWktQUTF1Wl8wMlZjeU0xNHhZVTNSc184X0lFRnFqWWxjdDNOVEhlazJiRlZiTF9wQ1VDWUhudkFWdVAzcDl5SzFJNmtWZTJzX25GOS0xYXplWjVNNG5YT1VSam94LXp0R19RVjBDcjJBNWw1dEVVOGR5Q3N2em1uRXdyUENyN0FkSFJfeXc2a2VB?oc=5)
-
----
-
-### [Deaths involving diabetes and blood clots in the lungs have nearly tripled in 25 years in the US](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Diabetes.co.uk](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5)
 
 ---
 

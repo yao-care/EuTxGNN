@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Esketamine. 2 predicted indications."
 permalink: /news/esketamine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Esketamine News
@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Esketamine with the latest h
 </div>
 
 ## Related News (40)
+
+### [Cosa c'entra il colesterolo "buono" con la depressione? - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZS1fdXM4NDJHMkVzQkdoVDlDZTZlTmVZaDNPQ3hSV3U3c1F3TEs5TG9qbDJCdXRJa3V5WkdqT1VHNGVPamhXSDNFTmpiVUUyV2EtTFFrbERsZ0FhWWtqVjVjeDlrUE5pZHNlYV9XVlFIQjVYXzc5emhONk53STd5MjZJTllkcjVxYldDS0Vhajl2LUwzTXRoa09TekRDRlhTM2JWRGhmQdIBrAFBVV95cUxPUEswRzhoM0pWWE93dW1KdnNHY1o3YkQ2ZmQ4QVBuVFdVZ28wc1BkRThlTElNMnJTN1BYS0szSHBKZ08wZzJSajZGMWJYaDRMU0d3V0x0cVZ3Sy1GaEhOdVdJQU5kakxVVjlJaU1LLVdpZlZ5SXFVbkdqbGNBLWE2VXQxdzRnUGVOT0hBZ001cWlpUTd4TC1kZjlOUmRITDYxWGhVb2RBbEVSWXc3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">depressione</span>
+
+<span class="news-basis">Link: “depressione” → original (approved) indication</span>
+
+Source: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZS1fdXM4NDJHMkVzQkdoVDlDZTZlTmVZaDNPQ3hSV3U3c1F3TEs5TG9qbDJCdXRJa3V5WkdqT1VHNGVPamhXSDNFTmpiVUUyV2EtTFFrbERsZ0FhWWtqVjVjeDlrUE5pZHNlYV9XVlFIQjVYXzc5emhONk53STd5MjZJTllkcjVxYldDS0Vhajl2LUwzTXRoa09TekRDRlhTM2JWRGhmQdIBrAFBVV95cUxPUEswRzhoM0pWWE93dW1KdnNHY1o3YkQ2ZmQ4QVBuVFdVZ28wc1BkRThlTElNMnJTN1BYS0szSHBKZ08wZzJSajZGMWJYaDRMU0d3V0x0cVZ3Sy1GaEhOdVdJQU5kakxVVjlJaU1LLVdpZlZ5SXFVbkdqbGNBLWE2VXQxdzRnUGVOT0hBZ001cWlpUTd4TC1kZjlOUmRITDYxWGhVb2RBbEVSWXc3?oc=5)
+
+---
 
 ### [ADHD traits associated with persistent depressive symptoms around childbirth](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVkJBOFFJQzZ0dzJGZm5hdTFvdDlIM2Qyc1RselVzY2ktdUw2TFNpRU9mRV82YUI3Q1Q3MjdMRHMxN1B2SUZRdEhDMm9lVTBpaDdQZ295anFacTNzS3NXMkE4VDJ0NVZ2ZXY1d3pCZmlPd09DeWlhMlNpOW51RGtPRlBrUk1hNk5ZVnNobUFkQy1EMU02UmY2dUZuSFIwcmIwa0pHX3ZMRkd1T091LXlKSy0wN25KeGNsWDQ0dGdTT0V1UQ?oc=5)
 
@@ -423,16 +433,6 @@ Source: [TerniToday](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTHBxUG
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [YourTango](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWlg2X0pRdG5yUnpXZ3VTNzZKa0FiSnFIcWJYb0JyVkZKT0tnZ08xRlBiVWNscHU4TXB3TV9FV0cxTklkY2lhVjA4dDRQUm1FSU53X1puODRWOHQ3V1NfMDFfTXBRaUdzbUtld3RJTVVSVWFIT1NMT1ZJSEVQVVpBY1RFUlNiSF9y?oc=5)
-
----
-
-### [La dépression circadienne : en êtes-vous atteint ? - Madame Figaro](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeUJGazBCZk9aSjNPWlk0dEJSNC1SRndsejlvR05RS09nX3lHX1N3RGJPb29CWVMwaXdmcy16enVBenphMWwwc040Q3hWeUlrSEhMOXUxRkkwWGNNUGhwWnVTUzltQ3ZSSnpjSnFQQm1BQVJ1Z19EbnF3VjN2dkVSbHRnaEJmSk1vNFg4NjhWYmQ5d0dWV29tWnBMWlV3a19FdUhKcXZsaHhvQQ?oc=5)
-
-2026-11-17 <span class="news-indication-tag">dépression</span>
-
-<span class="news-basis">Link: “dépression” → original (approved) indication</span>
-
-Source: [Madame Figaro](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeUJGazBCZk9aSjNPWlk0dEJSNC1SRndsejlvR05RS09nX3lHX1N3RGJPb29CWVMwaXdmcy16enVBenphMWwwc040Q3hWeUlrSEhMOXUxRkkwWGNNUGhwWnVTUzltQ3ZSSnpjSnFQQm1BQVJ1Z19EbnF3VjN2dkVSbHRnaEJmSk1vNFg4NjhWYmQ5d0dWV29tWnBMWlV3a19FdUhKcXZsaHhvQQ?oc=5)
 
 ---
 

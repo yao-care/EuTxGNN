@@ -154,6 +154,16 @@ Source: [Breast Cancer Trials](https://news.google.com/rss/articles/CBMihgFBVV95
 
 ---
 
+### [Gilberto Lopes: STOP-HER2 Study Explores Safe Treatment Discontinuation in Metastatic Breast Cancer](https://news.google.com/rss/articles/CBMickFVX3lxTFBkdEw1VEt5NGQzUFhCY0o4VWVMNHpPUk1NblNsTnNScjZQUmV0VFNlVi1iT1Q0YzVaVUpacXVNVmUySXRoa1gyRkNfbWpvLUJqOTJ6REIyaEl5V2NhUVZ5STZOeU5yTFdnbnB5Z2p2RVhEQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMickFVX3lxTFBkdEw1VEt5NGQzUFhCY0o4VWVMNHpPUk1NblNsTnNScjZQUmV0VFNlVi1iT1Q0YzVaVUpacXVNVmUySXRoa1gyRkNfbWpvLUJqOTJ6REIyaEl5V2NhUVZ5STZOeU5yTFdnbnB5Z2p2RVhEQQ?oc=5)
+
+---
+
 ### [40 Jahre AIDS - Wir leben noch im TV Programm: 15.12. - 14:45 - tagesschau24](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNjc1ZE4xQ0U3cXNYZFcySm9kRjhfSzhQUWRNU0xlVllNTVVvUGRWckJTbU1NZXhscjlpdzB3YWYwaVY1QXBlYlF3OGdXTEMzejUzak5fa3FCVUF6ZVk0X0ZZblVZSUdlMnBjbkZaT0ZtUkdwQVBVTzNtTF82MVN4UGtVVGRxSEJwSDBMM01odm5oN243TVE?oc=5)
 
 2026-12-15 <span class="news-indication-tag">AIDS</span>
@@ -366,6 +376,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTE01aW1URjd
 
 ---
 
+### [She stopped treatment for Stage 4 breast cancer. She’s still okay. - The Boston Globe](https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEpWdzQtRFQ5VGJDQ2Z3UDFDN3pLZXd1NHhKNm1hbzd1WWpsYTFjMkRTWVBmS0JYdUsxTDVYb24wZkJXY3BlRWQtMm1peWN5eDRNUGkyR0c3eUxTRkdCVHRoNnF1dkpGY1dULVBTeE14T2lESUxsdFhYV3VWQkZsMkVYU2VSNGs2YXdnQWJoT18tdw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [The Boston Globe](https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEpWdzQtRFQ5VGJDQ2Z3UDFDN3pLZXd1NHhKNm1hbzd1WWpsYTFjMkRTWVBmS0JYdUsxTDVYb24wZkJXY3BlRWQtMm1peWN5eDRNUGkyR0c3eUxTRkdCVHRoNnF1dkpGY1dULVBTeE14T2lESUxsdFhYV3VWQkZsMkVYU2VSNGs2YXdnQWJoT18tdw?oc=5)
+
+---
+
 ### [SAVVY SENIOR: Listen Up! Tips for Buying OTC Hearing Aids - Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
 
 2026-12-12 <span class="news-indication-tag">AIDS</span>
@@ -533,26 +553,6 @@ Source: [AJMC](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRndFWmVfeS1Y
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Cancer Health](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYTl6STctSmtBVnhIM2tPdmQ0blp3SUJwbjNXb0lEdkNKcjRiVzJESGhVaXVOUjlQUW5VWmd1UGNfTVd6TVZOemZjNnZ0TklONHh4WnNQOWhuQ2pJQXBHakFRb203MDJRWFFpOVU1aUF0OHEza1o5bVBoRWNaaHE5T0tWb1laM3RzVzV1YkdsVU5oNmg5OGtTS1R2RHRQSkZocFRMbUNSNno4dVNfUy0xTlM0SG9FMHNCaXRjU2dvUVdjc1k?oc=5)
-
----
-
-### [Potentially Practice-Changing Results in Early Breast Cancer - MedPage Today](https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xS0JxbjBKNmFRUlNMMkR3VTIzS0ZELUFDZkRUR1ZqR1pvOGlodmRmQVE5dEpnazdRVUk1cmxqb1dDbEdsNjhmRjZudDlIRG5uQlVtWWkxTjB0S0JEbWg2NU1fSlBOVHpq?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xS0JxbjBKNmFRUlNMMkR3VTIzS0ZELUFDZkRUR1ZqR1pvOGlodmRmQVE5dEpnazdRVUk1cmxqb1dDbEdsNjhmRjZudDlIRG5uQlVtWWkxTjB0S0JEbWg2NU1fSlBOVHpq?oc=5)
-
----
-
-### [Giredestrant's Breast Cancer Approvals: What Nurses Should Know - Oncology Nursing News](https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ2RaWktkOUYxYXVhbWo3d19PSEhDZ2otd0piZkpvMEVlbW5MejlGb1FFTHNMa05UbDBhM3hXMmdQUjdrRVlfamN3VG15SGVMTWlxUnc0UHJvU1pRTmxDUnhjTUpubW5ZcDhnZzJITFo5R0h1aWQ4ejV6T1VkUFpnMTl0enVqWE1ldTI5cVEyb0NlWXVTOHpweVZGQQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ2RaWktkOUYxYXVhbWo3d19PSEhDZ2otd0piZkpvMEVlbW5MejlGb1FFTHNMa05UbDBhM3hXMmdQUjdrRVlfamN3VG15SGVMTWlxUnc0UHJvU1pRTmxDUnhjTUpubW5ZcDhnZzJITFo5R0h1aWQ4ejV6T1VkUFpnMTl0enVqWE1ldTI5cVEyb0NlWXVTOHpweVZGQQ?oc=5)
 
 ---
 

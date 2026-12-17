@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Rituximab. 0 predicted indications."
 permalink: /news/rituximab/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Rituximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Rituximab?">
-<strong>Rituximab</strong> currently has <strong>6 news articles</strong>, with 0 predicted indications.
+<strong>Rituximab</strong> currently has <strong>7 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Rituximab with the latest he
 <p><a href="{{ '/drugs/rituximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Zanubrutinib and Rituximab Combo Shows Promise in Older Patients With Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZmVwTTEwYkx4YVRKb2hFbUthRUloY19RY1Y1RlpDRnNkb25TbDl0RVZqNFRHVndlck9yUm1yZ0Y1dUw1RDM2bWJ1ZEVkVDY3QlJ5WlYzbWVkYXVfOXpfcGhGZ2F5OHpQbHd1ZDhncW91UTN1VkJ6eWFBVjBwTlN4NlExRnBSSXU5MjlPcGhDS0tTc2VNamp1bHpIQW1YVGF5dkk1RA?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Rituximab</span> <span class="news-drug-tag">Zanubrutinib</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “rituximab” → the news mentions this drug</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZmVwTTEwYkx4YVRKb2hFbUthRUloY19RY1Y1RlpDRnNkb25TbDl0RVZqNFRHVndlck9yUm1yZ0Y1dUw1RDM2bWJ1ZEVkVDY3QlJ5WlYzbWVkYXVfOXpfcGhGZ2F5OHpQbHd1ZDhncW91UTN1VkJ6eWFBVjBwTlN4NlExRnBSSXU5MjlPcGhDS0tTc2VNamp1bHpIQW1YVGF5dkk1RA?oc=5)
+
+---
 
 ### [Rituximab Linked to Sustained Suppression of Relapses in Relapsing-Remitting MS](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdDdDaUZjQ1M5VVRuRVdDMlNQQmhlRlN4UkNRRzZXZ3I2WHBCaGdKMFFncmJ3WG0yM1JPd0xKcHNpV2tQSGRfcWJPamg3bllFdmdTWEgwLWprczd1N1hQZ1ZLbWJwSHpaeXllVjZBRC1vb3llajBMbjNfOU85SjA3UGVuT2VXTHFfLVJURmxnM3UzVEU2VEszUlF4dWVmU1BkcXBKMkV3TjdHZnZ1V2xsdzZNbXZtR1dvcjYxa2NCVVN6djZHc2xGWHFn?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Buprenorphine?">
-<strong>Buprenorphine</strong> currently has <strong>7 news articles</strong>, with 6 predicted indications.
+<strong>Buprenorphine</strong> currently has <strong>8 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Buprenorphine with the lates
 <p><a href="{{ '/drugs/buprenorphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
 
 ### [Japan Porphyria Treatment Market | Global Market Forecast](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcHpsbGxzRHoxUGNOTFliWnB1bFBqYmRPSHc4RGVzSUZsVVRkaV9rcU5MOEFxNWlxdmlMelZlb21IamxnZXM3eG9zY1JPdnJ3Sl9xcVpDWWVENFVkQUItMUlQdEFrZC12Yzl0MGpad0poTGVLVVlYMktLNFF6QXNydDRvdm55ekpZWWdCaUFpemR5TndtaFE?oc=5)
 
@@ -57,6 +57,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcHpsbG
 <span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
 
 Source: [Porphyria News](https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1NIajVBTlYwU0RkYTlSS3dBYW1aVlJfekN2ZENKU1dhWWsycjEzQW1pY1FSTnN0VEhXTmo0dmxLYmItMGk0X3BTNkJUUWw3WndrTjFZUG9iSEdGZUhubFBHRTVxb2J2bktsMktNUEQzNzdUbzNJS1Y4X19wN3NVTi0xQzlRQQ?oc=5)
+
+---
+
+### [UT Physicians launches one-stop clinic for pediatric movement disorders](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDU3ZVZ4bHdkeFJoVjUweGtDSVJlaE13RmNCZzVOcFRjNjBKYXYwTWV0M3hKRVRfQ2hTR0ZBZWdnNENKWG1ESUgybHFfUGhoQ192bXpRQmRZMWNUQzZpQWd0dnRyX1k1NG9WYTYxc2dPRW5BV1l1MTBvN1FEN3p4b2NpcEN1LTVNV01rWFNtM2FhUnVxbkMycXBpUEZxVmdaU1AybEZnREpUdklqOTdlUnJhSkVLeHFKTnN3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">movement disorders</span>
+
+<span class="news-basis">Link: “movement disorders” → predicted indication “extrapyramidal and movement disease” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDU3ZVZ4bHdkeFJoVjUweGtDSVJlaE13RmNCZzVOcFRjNjBKYXYwTWV0M3hKRVRfQ2hTR0ZBZWdnNENKWG1ESUgybHFfUGhoQ192bXpRQmRZMWNUQzZpQWd0dnRyX1k1NG9WYTYxc2dPRW5BV1l1MTBvN1FEN3p4b2NpcEN1LTVNV01rWFNtM2FhUnVxbkMycXBpUEZxVmdaU1AybEZnREpUdklqOTdlUnJhSkVLeHFKTnN3?oc=5)
 
 ---
 

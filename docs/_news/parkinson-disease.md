@@ -3,9 +3,9 @@ layout: default
 title: "enfermedad de Parkinson (parkinson disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about enfermedad de Parkinson (parkinson disease). 12 articles, 1 related drugs."
+description: "Health news about enfermedad de Parkinson (parkinson disease). 16 articles, 1 related drugs."
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # enfermedad de Parkinson (parkinson disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about enfermedad de Parkinson (parkinson disease)?">
-<strong>enfermedad de Parkinson (parkinson disease)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>enfermedad de Parkinson (parkinson disease)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “enfermedad de Parkinso
 </ul>
 </div>
 
-## Related News (12)
+## Related News (16)
+
+### [Peter LeWitt, MD, on 5-Year InfusON Data for Continuous Subcutaneous Apomorphine Infusion in Parkinson Disease](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZFAzZTJUUjJEa3M3eHNyNlBHTVVtbkdTaHdmeHRxUVJybTFkWVBDb0pXUzJGS015UVZIdFlBMWdLZ3praTZ4amM5a2dleFlOcFh6SWZBenZkSEZTYUVaMGFNcnA3RTk5dWhxMFNxZkwza1hqbC1zRFkxNHR4akZ0aFFXdWEwRXJBc2lqMFl4dzJJVDdR?oc=5)
+
+2026-12-17
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZFAzZTJUUjJEa3M3eHNyNlBHTVVtbkdTaHdmeHRxUVJybTFkWVBDb0pXUzJGS015UVZIdFlBMWdLZ3praTZ4amM5a2dleFlOcFh6SWZBenZkSEZTYUVaMGFNcnA3RTk5dWhxMFNxZkwza1hqbC1zRFkxNHR4akZ0aFFXdWEwRXJBc2lqMFl4dzJJVDdR?oc=5)
+
+---
+
+### [Cómo puede manifestarse el Parkinson en las tareas del día a día, según un especialista](https://news.google.com/rss/articles/CBMimwFBVV95cUxPcGxhWVpYdF80Q04xZWh0RU9SZ2pPSnhVT3hEalJRRDhFVzZvZDZLRkYtSm1qX2owN2diNUFpVDVjVjRRZmlwdGRjUGk3NDhjNldLMDFyaWpYdkw5VHcyYmR1MFdrY3dYRG5DVC1iWFE1eEo1OW8xYXZQQUdhUTJLWTNfbDFpM3pydjFCTk1CNkdmdjdaQ1FyaWgyQQ?oc=5)
+
+2026-12-17
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxPcGxhWVpYdF80Q04xZWh0RU9SZ2pPSnhVT3hEalJRRDhFVzZvZDZLRkYtSm1qX2owN2diNUFpVDVjVjRRZmlwdGRjUGk3NDhjNldLMDFyaWpYdkw5VHcyYmR1MFdrY3dYRG5DVC1iWFE1eEo1OW8xYXZQQUdhUTJLWTNfbDFpM3pydjFCTk1CNkdmdjdaQ1FyaWgyQQ?oc=5)
+
+---
+
+### [Foothills is first in Western Canada to offer a new Parkinson's therapy - Calgary Citizen](https://news.google.com/rss/articles/CBMifEFVX3lxTE93b2hnWWpGR0hmcURPQ2s3Vi1nX0pVWmFvQlVhMnlPbF9WOFFtTklORE9pWVRFdE5jWnY5Z2oxVFlLZERycjFZZ2VhbXZuRmt3NVFxNkJTRGk2RUdvVnRqcGcwVXpMeUZVUFdVT2ZCMDkzT1JjdmVTaVdYdGo?oc=5)
+
+2026-12-17
+
+Source: [Calgary Citizen](https://news.google.com/rss/articles/CBMifEFVX3lxTE93b2hnWWpGR0hmcURPQ2s3Vi1nX0pVWmFvQlVhMnlPbF9WOFFtTklORE9pWVRFdE5jWnY5Z2oxVFlLZERycjFZZ2VhbXZuRmt3NVFxNkJTRGk2RUdvVnRqcGcwVXpMeUZVUFdVT2ZCMDkzT1JjdmVTaVdYdGo?oc=5)
+
+---
+
+### [Psychologist Cites Parkinson's Study While Discussing Apparent 'Motor Overflow' in Donald Trump G20 Video - International Business Times UK](https://news.google.com/rss/articles/CBMinAFBVV95cUxOY3ZWZFFhazRCUFAtREMtbVc3cm1YcFBIdHpmd19XZFpJT25nQmFjYmZZYS1fZ1piTFE3eW9lN2E3MTNWcTRZUEhzMmdud2tTcDUtdVBSY05mQUJ6RTFGSUJyS3g0OXkyT1lhMjFla0JvRUpQVk9KX19raVVGUFpObjJPZ0h4UHBtUWNMeFU2RUdFclcyQlJrTThQN0s?oc=5)
+
+2026-12-16
+
+Source: [International Business Times UK](https://news.google.com/rss/articles/CBMinAFBVV95cUxOY3ZWZFFhazRCUFAtREMtbVc3cm1YcFBIdHpmd19XZFpJT25nQmFjYmZZYS1fZ1piTFE3eW9lN2E3MTNWcTRZUEhzMmdud2tTcDUtdVBSY05mQUJ6RTFGSUJyS3g0OXkyT1lhMjFla0JvRUpQVk9KX19raVVGUFpObjJPZ0h4UHBtUWNMeFU2RUdFclcyQlJrTThQN0s?oc=5)
+
+---
 
 ### [José A. Obeso, neurólogo: “Un signo muy frecuente de la enfermedad de Parkinson, y en el que nadie se fija, es que un brazo deja de balancearse al caminar” - La Vanguardia](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUjVIODNudkllbEMyMDJ5Z3F6LUxRb2R0cFdPX0xXVzY0SGVtQlJCejNIT2tCQ0Y0Tjl0NXZod3NpRk1EUkhxVnRLQTBIZmw3VG9HS25yUEMybllCRS1xNFpsbmRqdGtaTkVYbG16dTMycmlvYXoyLU5oRmZ1UVpzZGlaSU5HWTZBQWhwbzdwTkw5LWc4dDN6RVVMbGFoRGl6RHE1bm5uMlN6dXd0RC12X2pzbVFKYThPN2tZdEZnRkZ5eUR1TFMzUEF2OW9nN3ZrX1BxbG5yVjgwZ1ZYcFdFX2VxSV9FeGF5VWYyNmZ4OE4xZ29QXzRTZVZR0gH_AUFVX3lxTFBuOXBSRzlNSTZTclhIemRvQ3FIbFU4SFNpWE5uRjlqS052YzlRbE9WVUtXdHkzRWhGc21BM2Q3bTBieEh0RGtKYzZBZ3c3anBzOVdRWHNnRUNhOTB3YkZ3OFB1ZFBrc0FIdU56aWpyZ2tBRThuZklBa0pDWTZrTjFWVFk4aTVxTkFRX1dvUHBpS0Z3SmhoRVNpcFMxNEZJM2ZIYzhaZGs4TENsT1dxQldBbzRkVG52WGp1MEhfNmZBazZ4NmlTVExqeG9KZ3JiVU5fdkJpbFAxTVlGU2pZU2RKTDhOSXFVUUZRTHZOZ1dnTVdQc3NCWWc2SXVjSUtBMA?oc=5)
 

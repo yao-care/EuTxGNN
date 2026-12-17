@@ -3,7 +3,7 @@ layout: default
 title: "Multiple Sklerose (multiple sclerosis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Multiple Sklerose (multiple sclerosis). 45 articles, 2 related drugs."
+description: "Health news about Multiple Sklerose (multiple sclerosis). 50 articles, 2 related drugs."
 permalink: /news/multiple-sclerosis/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Multiple Sklerose (multiple sclerosis)?">
-<strong>Multiple Sklerose (multiple sclerosis)</strong> currently has <strong>45 news articles</strong> and 2 related drugs.
+<strong>Multiple Sklerose (multiple sclerosis)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,55 @@ This page brings together the latest health news about “Multiple Sklerose” a
 </ul>
 </div>
 
-## Related News (45)
+## Related News (50)
+
+### [Study sheds light on how Epstein-Barr virus may trigger MS - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeWNqV2czNjlsVUZpd2lpMnUwUmFMd21mSTE5TEExSGZDOVRoM1JFWE82aTJnYlZ5WWRBZlBTcm5UakhsRkVVd3k0NEN6QXotMmlFbUZHMEctVkdxQ1N4VUJ0eTJNUzRtUnJsbHptQ1BjcVNvcU5JRkFKRERxeWd3UDhaQURYTFlkc1BsSTk3Z3FvVGRYWEhUTFdIMFFwZmQyRC1leHEzWkM2aHp4WUE?oc=5)
+
+2026-12-17
+
+Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeWNqV2czNjlsVUZpd2lpMnUwUmFMd21mSTE5TEExSGZDOVRoM1JFWE82aTJnYlZ5WWRBZlBTcm5UakhsRkVVd3k0NEN6QXotMmlFbUZHMEctVkdxQ1N4VUJ0eTJNUzRtUnJsbHptQ1BjcVNvcU5JRkFKRERxeWd3UDhaQURYTFlkc1BsSTk3Z3FvVGRYWEhUTFdIMFFwZmQyRC1leHEzWkM2aHp4WUE?oc=5)
+
+---
+
+### [Online ukulele lessons boost mood, cognition in MS pilot trial - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZjZ6WjZZTzlKalFsYmRpMW5pWW4zUFlxYnpOSnNidnNIV3ZQQ2VTdnN6TVdObE5sZ05mRjFHQ2Z6YlN6Y0Zwd19VbUo0WS1zUEd5bnBKNFVhUnYwR2VBWFh1cGRUcGtnZUkyVHE2UzFHZ2FNNWtEX0w0VGZWNXRRWHFBUmdaWjNZZjd5M2Y0cHppLUtMR2hmYlFPaXZocmMzQkVqMkxUMmNuM0lYRjBKaWI3YkhOckhnaGlaLQ?oc=5)
+
+2026-12-17
+
+Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZjZ6WjZZTzlKalFsYmRpMW5pWW4zUFlxYnpOSnNidnNIV3ZQQ2VTdnN6TVdObE5sZ05mRjFHQ2Z6YlN6Y0Zwd19VbUo0WS1zUEd5bnBKNFVhUnYwR2VBWFh1cGRUcGtnZUkyVHE2UzFHZ2FNNWtEX0w0VGZWNXRRWHFBUmdaWjNZZjd5M2Y0cHppLUtMR2hmYlFPaXZocmMzQkVqMkxUMmNuM0lYRjBKaWI3YkhOckhnaGlaLQ?oc=5)
+
+---
+
+### [Christina Applegate shares health update following multiple sclerosis misdiagnosis](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZDV4ODNDaUpqV2c1UWNjS1J5SE1oUDQzSmp5cTJkcTFUOXhZQjVKRXEycW5VSDZYeVBwZ2ZFMjRBTXhUaGUwTXNtelp1VkhOcE5HY2JQNUpmRVNMNXZyR1JTa1J4SVFGS0huaDk1WlRaSUxnRVplR3JaakR6NFBhYVV1ZU1MREJ3R050TWYxeG9CWGJieXJnanptaEo2UGUxVV82RU0wQXpTUS1MQkt3dnA3NGVOMW83TlNUWTkxOTQ4TDd0QUs1eVlHOA?oc=5)
+
+2026-12-17
+
+Source: [KYMA](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZDV4ODNDaUpqV2c1UWNjS1J5SE1oUDQzSmp5cTJkcTFUOXhZQjVKRXEycW5VSDZYeVBwZ2ZFMjRBTXhUaGUwTXNtelp1VkhOcE5HY2JQNUpmRVNMNXZyR1JTa1J4SVFGS0huaDk1WlRaSUxnRVplR3JaakR6NFBhYVV1ZU1MREJ3R050TWYxeG9CWGJieXJnanptaEo2UGUxVV82RU0wQXpTUS1MQkt3dnA3NGVOMW83TlNUWTkxOTQ4TDd0QUs1eVlHOA?oc=5)
+
+---
+
+### [Finding the link between Epstein-Barr and multiple sclerosis](https://news.google.com/rss/articles/CBMikwFBVV95cUxObEV6bGwyZUcwcVk4dlZ1S3NtdXFXeWRHdnR0MEJYSjA1Z1phVm02OFVqajdDdWgyZ0MyVUF3YnVFSVRWSk9kQXFod1QtQm05b0tjZGhUVUswb0RFclR0OTZ3Uzh4bE5STmZ2el9CTHhjSGxRa1J1Vi1sZGY3Q2hIeG1JcHRZcTB5SjlWdTlFUTZybjA?oc=5)
+
+2026-12-17
+
+Source: [YaleNews](https://news.google.com/rss/articles/CBMikwFBVV95cUxObEV6bGwyZUcwcVk4dlZ1S3NtdXFXeWRHdnR0MEJYSjA1Z1phVm02OFVqajdDdWgyZ0MyVUF3YnVFSVRWSk9kQXFod1QtQm05b0tjZGhUVUswb0RFclR0OTZ3Uzh4bE5STmZ2el9CTHhjSGxRa1J1Vi1sZGY3Q2hIeG1JcHRZcTB5SjlWdTlFUTZybjA?oc=5)
+
+---
+
+### [1990 to 2021 Saw Increase in Multiple Sclerosis Burden Across the U.S.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZnJ0cUxucGVlWWg3NjF6ZnJ5LTZtakFaUGFZd19EQTVveXExZG1kUjBDNHp4dHRMQTNwcmk5dVdMR3NSQk1ZQXk0R29OX0ZKMlIxa25icVpBeDN2U294Tk1vczl3NnB5UThMZ0tsMUlXOThHc0l1NkhuVEVlX2JDSXdHMUtHWTBDTDd6U0xCNmhlVTBZTWJ0eVBDa3ZVSmVuQm9CVDZnMmZTeWpvblRyYk9kby12aXRTd0R3?oc=5)
+
+2026-12-17
+
+Source: [HealthDay](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZnJ0cUxucGVlWWg3NjF6ZnJ5LTZtakFaUGFZd19EQTVveXExZG1kUjBDNHp4dHRMQTNwcmk5dVdMR3NSQk1ZQXk0R29OX0ZKMlIxa25icVpBeDN2U294Tk1vczl3NnB5UThMZ0tsMUlXOThHc0l1NkhuVEVlX2JDSXdHMUtHWTBDTDd6U0xCNmhlVTBZTWJ0eVBDa3ZVSmVuQm9CVDZnMmZTeWpvblRyYk9kby12aXRTd0R3?oc=5)
+
+---
+
+### [Multiple Sclerosis Burden Is Growing Throughout the U.S. - MedPage Today](https://news.google.com/rss/articles/CBMicEFVX3lxTFBTYUN1R1RVdkpNcWtrSll2N2xXRHFWdE9pY3A0WGRaLTdUTGNnZkZkU0VCVC1FTU5BMkQ3RHIySVlUTGJEVl9HeFViUEJySnhzQUFsekc0em9JVUNhYzVtV2ZZdjRka3lQVjRNNkpucGM?oc=5)
+
+2026-12-17
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMicEFVX3lxTFBTYUN1R1RVdkpNcWtrSll2N2xXRHFWdE9pY3A0WGRaLTdUTGNnZkZkU0VCVC1FTU5BMkQ3RHIySVlUTGJEVl9HeFViUEJySnhzQUFsekc0em9JVUNhYzVtV2ZZdjRka3lQVjRNNkpucGM?oc=5)
+
+---
 
 ### [Multiple Sklerose: Wiener Forschungsteam findet Spur für neue Therapie](https://news.google.com/rss/articles/CBMipwFBVV95cUxNSHNqSVVVNU9SUlV2LVQ4eE5LSWw1ZUxwYVBPbkVQRXAyTXdsdGhDRWNwM0VDbHVKb2R1YXRmc1hPcUcyQWdfTVRtU2F4UTJXV3hpS3daR1FhS1Q0ZjdWRHk2dlBQZGZQT2tCa0JXa3JnTTFFVWZ0a1BqQUF5MWJFWndCSkNIZzRmdXlqZENuNWk3cDV2VGlUbnpUektrUmhhWmI1d0hydw?oc=5)
 
@@ -117,6 +165,14 @@ Source: [Forschung und Wissen](https://news.google.com/rss/articles/CBMi0gFBVV95
 2026-12-12
 
 Source: [Redacción Médica](https://news.google.com/rss/articles/CBMi4gFBVV95cUxONG0tWWJHcG80SW5CSlZ3VXg3bFptV2NSeEltUGpIREtiZ3FjYWgxUWFQRVp6bXBvdF80d3IwZEptUUJVUVJ4cmN3SEJza2gtaFVtcE54bzhzNGVRRmQyTDVIWEhsQ0dmS003RTRQT1B1X3RVSHVyUE5QVWRvbzhOUk9YVVl6U1d4YzNpUUxRM2prMF9kbXo0TkVjN09PMGFVaEl0S0w4QXRDYjR6ZWZtY0JSc1N6cVR6bURzTWJxaFBnNmRZS0JMQ05qeDdYQ3FtMU1xUVIxMHZOeXRLcjlGcnBR0gHnAUFVX3lxTE5Yb0Q5WnhUaE5oOXZxa25CTkN1aHRUU2Vmc3VIcTFnQklzaFRWWWZ6aUpYNy1YNjF6dmR5RDl5QjlwNDUtZ1VjT0ZsUjg5ZXI2M3YzRk9IaEprak5OWDdCbzk5Rk04dFc3ZDM1RTB3ZTdjUnlNcFNOZS14TVo2am1qWGJxMGZFaVRVcmdGb3VVR0JiXzZSaU9xR2VMUlRDU0hfZU1mOHR1aG5tSWg5dEctckdIN3ZuLUZTNXk5RFZBX1p2YzRoc0xDZ1FrNndvOEZ5WGN0d3k5Xzg0YUdVcmNxUTVqaDFRbw?oc=5)
+
+---
+
+### [Multiple Sclerosis: New Study Points to Cause and Route to Prevention | Newswise](https://news.google.com/rss/articles/CBMipAFBVV95cUxPejB5Unc1ek1HMnFIYk5nOGlzMDd2U1NRRVpfX1ZMQS1JcmhSYkZtTUp2dWtPTTNtTW5pVDlUaE5JbVM4QlBqOFY1bVZxeUVZU3JhTHpDN3AwdTRzTVVHbHM0aW9EeVJ2OENuSXAydmxLSDZXdHFhMlJDc2N2YldaenU1RGgzMmVCZEx2eGRlX2tVMUQ1RHFQOUVNRmR2eGZfZkpwatIBpAFBVV95cUxPejB5Unc1ek1HMnFIYk5nOGlzMDd2U1NRRVpfX1ZMQS1JcmhSYkZtTUp2dWtPTTNtTW5pVDlUaE5JbVM4QlBqOFY1bVZxeUVZU3JhTHpDN3AwdTRzTVVHbHM0aW9EeVJ2OENuSXAydmxLSDZXdHFhMlJDc2N2YldaenU1RGgzMmVCZEx2eGRlX2tVMUQ1RHFQOUVNRmR2eGZfZkpwag?oc=5)
+
+2026-12-12
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMipAFBVV95cUxPejB5Unc1ek1HMnFIYk5nOGlzMDd2U1NRRVpfX1ZMQS1JcmhSYkZtTUp2dWtPTTNtTW5pVDlUaE5JbVM4QlBqOFY1bVZxeUVZU3JhTHpDN3AwdTRzTVVHbHM0aW9EeVJ2OENuSXAydmxLSDZXdHFhMlJDc2N2YldaenU1RGgzMmVCZEx2eGRlX2tVMUQ1RHFQOUVNRmR2eGZfZkpwatIBpAFBVV95cUxPejB5Unc1ek1HMnFIYk5nOGlzMDd2U1NRRVpfX1ZMQS1JcmhSYkZtTUp2dWtPTTNtTW5pVDlUaE5JbVM4QlBqOFY1bVZxeUVZU3JhTHpDN3AwdTRzTVVHbHM0aW9EeVJ2OENuSXAydmxLSDZXdHFhMlJDc2N2YldaenU1RGgzMmVCZEx2eGRlX2tVMUQ1RHFQOUVNRmR2eGZfZkpwag?oc=5)
 
 ---
 
@@ -373,22 +429,6 @@ Source: [IM Médico](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaUM4aE
 2026-11-19
 
 Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMisgFBVV95cUxOMnpQY2gyWWVoTHNrcTVsVmJ3T1dMTHZia2hJMFRFRDZGRnJoR1JUQ1FnYWJMMXVJR0xWZjI1Mk4wazBZU29HSjFKUWFlX21pNmNYcUt6TFpfYWh5ZEFzRHc2cHhSZWpGa015cVJUdFVSdEFDVlRuRm1SLVQ2dk9sYUlmak5kYWdVSVlFWUxSOUY2V0lmSVh5ZkJvZk9aVlVLSUh5b2VhWjRPTmtxNk9PM0VB?oc=5)
-
----
-
-### [Daily supplement may help ease MS fatigue, small trial suggests - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMivAFBVV95cUxOZHFiSVdydzFkSkJvQnY3ZGFCdWhjbmloZUZULURqaHBNNE5seWYybmRGcFk4R1ljR3Q1X19aUFZpMEJXal94ZURmZXQwelBGN05kLWdPckJWYjEyQ1pyd1lsWThfSmRpV1huNGc1a2c0anNwbnpoMlY5MDdoNEFMWEF4dF9nc1JManhpUGZGem9GeWQyeUNRb3ZnLTdnck95V1FoOWJVMkZVUGxhVnBDT3d0c0FwOGF5ckVBWA?oc=5)
-
-2026-11-18
-
-Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMivAFBVV95cUxOZHFiSVdydzFkSkJvQnY3ZGFCdWhjbmloZUZULURqaHBNNE5seWYybmRGcFk4R1ljR3Q1X19aUFZpMEJXal94ZURmZXQwelBGN05kLWdPckJWYjEyQ1pyd1lsWThfSmRpV1huNGc1a2c0anNwbnpoMlY5MDdoNEFMWEF4dF9nc1JManhpUGZGem9GeWQyeUNRb3ZnLTdnck95V1FoOWJVMkZVUGxhVnBDT3d0c0FwOGF5ckVBWA?oc=5)
-
----
-
-### [Experimental MS therapy reduces damage, helps repair myelin in mice - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMitgFBVV95cUxQa1pBZzBPTVB6cDE2TXlxOEZvNUM3UUY0d3pVeVZPUE1UNEZiYW1EcUp3VUFLeHpscURmSjloZHRLa2pVaEkwdzlnZF9sZGdnWmd1WjZjLTlXaExob3RPR1NyV29LNDA3bTZ5TDVzS2lpWDlhZHNyNjhjT0FQVkNwMWQ1U0ptWUppYlQ5ZTd5VFd5Z3Y3eGh5WjBFRkR3TmFEc0tPT2pUNE9yQmpPUV9nclNjeFgyZw?oc=5)
-
-2026-11-17
-
-Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMitgFBVV95cUxQa1pBZzBPTVB6cDE2TXlxOEZvNUM3UUY0d3pVeVZPUE1UNEZiYW1EcUp3VUFLeHpscURmSjloZHRLa2pVaEkwdzlnZF9sZGdnWmd1WjZjLTlXaExob3RPR1NyV29LNDA3bTZ5TDVzS2lpWDlhZHNyNjhjT0FQVkNwMWQ1U0ptWUppYlQ5ZTd5VFd5Z3Y3eGh5WjBFRkR3TmFEc0tPT2pUNE9yQmpPUV9nclNjeFgyZw?oc=5)
 
 ---
 

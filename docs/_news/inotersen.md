@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Inotersen?">
-<strong>Inotersen</strong> currently has <strong>46 news articles</strong>, with 10 predicted indications.
+<strong>Inotersen</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Inotersen with the latest he
 <p><a href="{{ '/drugs/inotersen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (50)
+
+### [Deadline for first pharmacy meningitis B vaccination dose extended to February 12 - Pharmacy Magazine](https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2xNWEViVzVEM2tuXzlmXzNUeGpQMnhqTWE5Y1M3WV85Z1VKMVJXSkZPbmd0RzEwMWVfUl9UZzU2YjVWMVdvbEswY0M1MmFsZ3ZuN3NIclRHVTNXRVhvWDBqR0RJLUxEOWl0UWZYbWlraWExRTQxX09zRnhHQ3NfVkFsQ0VuREQ1ZWx0d3BTVmpsZ2Z0TXVneWZKenFTZ0cwV1lMakFvazl5aV9VdVpRVTRKTGZlc2szZDdGLWhn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [Pharmacy Magazine](https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2xNWEViVzVEM2tuXzlmXzNUeGpQMnhqTWE5Y1M3WV85Z1VKMVJXSkZPbmd0RzEwMWVfUl9UZzU2YjVWMVdvbEswY0M1MmFsZ3ZuN3NIclRHVTNXRVhvWDBqR0RJLUxEOWl0UWZYbWlraWExRTQxX09zRnhHQ3NfVkFsQ0VuREQ1ZWx0d3BTVmpsZ2Z0TXVneWZKenFTZ0cwV1lMakFvazl5aV9VdVpRVTRKTGZlc2szZDdGLWhn?oc=5)
+
+---
+
+### [Everyone eligible for free NHS meningitis vaccine as deadline extended by 6 WEEKS after deadly outbreaks - The Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxORkI5ak9TV0ViUXdiZXdIWnV5cVpKVmhuaEptWkRpWkdGTFY4WGNkMjEtOGpRc3FGR1FIZ2VZQUJDRzZMRGcyN1NzdTM5bkxyU0YwN2xSeS1XVDVJVEJPUTM2eXd2c1VfdjU1ZGpfMTNvbVZyVWUtTU5taTltUUxIb09RQnJTSEtZb2c?oc=5)
+
+2026-12-17 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxORkI5ak9TV0ViUXdiZXdIWnV5cVpKVmhuaEptWkRpWkdGTFY4WGNkMjEtOGpRc3FGR1FIZ2VZQUJDRzZMRGcyN1NzdTM5bkxyU0YwN2xSeS1XVDVJVEJPUTM2eXd2c1VfdjU1ZGpfMTNvbVZyVWUtTU5taTltUUxIb09RQnJTSEtZb2c?oc=5)
+
+---
+
+### [North East meningitis warning as health ministers extend deadline for life-saving vaccine - Chronicle Live](https://news.google.com/rss/articles/CBMinwFBVV95cUxOYlFCd0VDQUdUcGV2Q1V2amE0Rktnb3ZxcV9CanZ4VDZOSWNFdFpnODRSRXk4Y3QwR0NiLWRtWnJSZnNVdkpOeGNtS2ZZSW5IOTVaRGVBV2NvSUhHUnhmd0k3eVNpZUxFdUhYSkNFRzRUNy01amlueGZ2ME00TXJ5Tko4M2pVeW15THVkNG9rNVVBSlRZWnBWbF9VdzVkTmvSAaQBQVVfeXFMUHF4YVFDaktXVnh1akt4R1ZCNmlLRFZraDR2UUgtUksyZEpmYnM3YnJiT0JQSkU1QnJ3dE1xQjk1QkdkakZMSGY1VGNINjdUdWhudVl4VFE3ZHdPZFdMN2hxQlI2blFoNHBQR1dfZTAyemxuMXlQUHJfLXVOQnZieW5pd2RpbmFwb3prYTJlMGYyMzFMSkM3R2JOZnhxWUlETmNNQnA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [Chronicle Live](https://news.google.com/rss/articles/CBMinwFBVV95cUxOYlFCd0VDQUdUcGV2Q1V2amE0Rktnb3ZxcV9CanZ4VDZOSWNFdFpnODRSRXk4Y3QwR0NiLWRtWnJSZnNVdkpOeGNtS2ZZSW5IOTVaRGVBV2NvSUhHUnhmd0k3eVNpZUxFdUhYSkNFRzRUNy01amlueGZ2ME00TXJ5Tko4M2pVeW15THVkNG9rNVVBSlRZWnBWbF9VdzVkTmvSAaQBQVVfeXFMUHF4YVFDaktXVnh1akt4R1ZCNmlLRFZraDR2UUgtUksyZEpmYnM3YnJiT0JQSkU1QnJ3dE1xQjk1QkdkakZMSGY1VGNINjdUdWhudVl4VFE3ZHdPZFdMN2hxQlI2blFoNHBQR1dfZTAyemxuMXlQUHJfLXVOQnZieW5pd2RpbmFwb3prYTJlMGYyMzFMSkM3R2JOZnhxWUlETmNNQnA?oc=5)
+
+---
+
+### [MenB vaccine deadline extension - Meningitis Now](https://news.google.com/rss/articles/CBMipAFBVV95cUxQenVlTlpsZ09WWFRkczEyb1Q5SGxSRDYzeG9ROEdYVXlKUU4zSnpleHlZOTJ2aHg1QzY4ejVodkhtSzFEQjdaZ09YaWVaN09mSUdLeG5MZlhnZmh0TGdBM0RRY3Exbm1nVlJfc0lYMk1DWnZ0eUZpNjlBVmtOam9RTWZEb0VwSVBsdy0xOExRR256OGxFQXdwZzRyMV9KeDlsVVNTcw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [Meningitis Now](https://news.google.com/rss/articles/CBMipAFBVV95cUxQenVlTlpsZ09WWFRkczEyb1Q5SGxSRDYzeG9ROEdYVXlKUU4zSnpleHlZOTJ2aHg1QzY4ejVodkhtSzFEQjdaZ09YaWVaN09mSUdLeG5MZlhnZmh0TGdBM0RRY3Exbm1nVlJfc0lYMk1DWnZ0eUZpNjlBVmtOam9RTWZEb0VwSVBsdy0xOExRR256OGxFQXdwZzRyMV9KeDlsVVNTcw?oc=5)
+
+---
 
 ### [Japan Porphyria Treatment Market | Global Market Forecast](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcHpsbGxzRHoxUGNOTFliWnB1bFBqYmRPSHc4RGVzSUZsVVRkaV9rcU5MOEFxNWlxdmlMelZlb21IamxnZXM3eG9zY1JPdnJ3Sl9xcVpDWWVENFVkQUItMUlQdEFrZC12Yzl0MGpad0poTGVLVVlYMktLNFF6QXNydDRvdm55ekpZWWdCaUFpemR5TndtaFE?oc=5)
 
@@ -54,6 +94,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcHpsbG
 
 ---
 
+### [Delve Bio partners with Quest Diagnostics to improve diagnosis of meningitis and encephalitis](https://news.google.com/rss/articles/CBMiywFBVV95cUxPcGhzcUpObVV5OE1sdUVqczM5QjZhN3ZKXzdwWEhLSTBlLWtCeVdvY0xkLXNoNjJxT0s4a1YwN09xNVJOblY2ZWNXbXViLVhHWS0zV3FaMUlKV1Q2czdzdVpPUDFVYTg0VFZjczlUSVFQWGdwTWZkQURTeXlOMTZFMUhuNi1oeXhkV0RTS0dycC1mTC1KU1ZVMnhscVRtR1BfZW9kOEloWEtvMHZXWTg5dUFkYzUyd2h1cFFock93cW1EdVhhSjQtQTRDVQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [SelectScience](https://news.google.com/rss/articles/CBMiywFBVV95cUxPcGhzcUpObVV5OE1sdUVqczM5QjZhN3ZKXzdwWEhLSTBlLWtCeVdvY0xkLXNoNjJxT0s4a1YwN09xNVJOblY2ZWNXbXViLVhHWS0zV3FaMUlKV1Q2czdzdVpPUDFVYTg0VFZjczlUSVFQWGdwTWZkQURTeXlOMTZFMUhuNi1oeXhkV0RTS0dycC1mTC1KU1ZVMnhscVRtR1BfZW9kOEloWEtvMHZXWTg5dUFkYzUyd2h1cFFock93cW1EdVhhSjQtQTRDVQ?oc=5)
+
+---
+
 ### [Urine tests may guide porphyria treatment during pregnancy - Porphyria News](https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1NIajVBTlYwU0RkYTlSS3dBYW1aVlJfekN2ZENKU1dhWWsycjEzQW1pY1FSTnN0VEhXTmo0dmxLYmItMGk0X3BTNkJUUWw3WndrTjFZUG9iSEdGZUhubFBHRTVxb2J2bktsMktNUEQzNzdUbzNJS1Y4X19wN3NVTi0xQzlRQQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">porphyria</span>
@@ -61,16 +111,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcHpsbG
 <span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
 
 Source: [Porphyria News](https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1NIajVBTlYwU0RkYTlSS3dBYW1aVlJfekN2ZENKU1dhWWsycjEzQW1pY1FSTnN0VEhXTmo0dmxLYmItMGk0X3BTNkJUUWw3WndrTjFZUG9iSEdGZUhubFBHRTVxb2J2bktsMktNUEQzNzdUbzNJS1Y4X19wN3NVTi0xQzlRQQ?oc=5)
-
----
-
-### [York man urges people to get vaccinated after battle against near fatal illness - The York Press](https://news.google.com/rss/articles/CBMilgFBVV95cUxONkxHOHNYeEhUOVFocVRtOG5YN1VoU1ZkWENpcXZRUEwteGxjalZQZW9KQ2tKUzJQSHR5YnI3YzFZY3ZOeWZtTV9hX1FCdHo0dHoyZGdQNFJVbnlfZWZ4cWRhbDFfVGdubVpFMmhMSTJXbFVuWDFBWmY5N2FTS21LRUFZNU9sVzRtSFdTWDRmTGtlRmdtMlE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">meningitis</span>
-
-<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
-
-Source: [The York Press](https://news.google.com/rss/articles/CBMilgFBVV95cUxONkxHOHNYeEhUOVFocVRtOG5YN1VoU1ZkWENpcXZRUEwteGxjalZQZW9KQ2tKUzJQSHR5YnI3YzFZY3ZOeWZtTV9hX1FCdHo0dHoyZGdQNFJVbnlfZWZ4cWRhbDFfVGdubVpFMmhMSTJXbFVuWDFBWmY5N2FTS21LRUFZNU9sVzRtSFdTWDRmTGtlRmdtMlE?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Ipilimumab?">
-<strong>Ipilimumab</strong> currently has <strong>19 news articles</strong>, with 1 predicted indications.
+<strong>Ipilimumab</strong> currently has <strong>24 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,57 @@ This page combines the AI-predicted indications for Ipilimumab with the latest h
 <p><a href="{{ '/drugs/ipilimumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (24)
+
+### [Dr Butler on Darovasertib Data for Primary Uveal Melanoma in OptimUM-09](https://news.google.com/rss/articles/CBMiO0FVX3lxTFAtU0gySXFXT3RJajBEdE1Oc2dSaHpSVzNDaGpHLWEzRnZRWUZCLWhNelZOaUFNcC02clNJ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFAtU0gySXFXT3RJajBEdE1Oc2dSaHpSVzNDaGpHLWEzRnZRWUZCLWhNelZOaUFNcC02clNJ?oc=5)
+
+---
+
+### [Melanoma in children is rare, but experts are seeing an uptick in diagnosis - Vanderbilt Health News](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFZoX3hNVWFlZ29od3dMaGU3eDZ4OWdSd1lIN0hETk5WS3lwQzl3SjE3UVF2clE0dVEwMkMxOW90aVh6bWlOUHJLY0VKWnJlVkx2aGlqTTBGajFpa3hYTC1CSUJEeENJcTdSbVZ5SnZYUmh1eXNNU0FjVlk3dzcwOGs2U2VkSUFDMzdPcEo1SFEyQkpSRWJYRjlrWHNqZ0pOS1l2R1dtRk1xV2Fq?oc=5)
+
+2026-12-17 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Vanderbilt Health News](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFZoX3hNVWFlZ29od3dMaGU3eDZ4OWdSd1lIN0hETk5WS3lwQzl3SjE3UVF2clE0dVEwMkMxOW90aVh6bWlOUHJLY0VKWnJlVkx2aGlqTTBGajFpa3hYTC1CSUJEeENJcTdSbVZ5SnZYUmh1eXNNU0FjVlk3dzcwOGs2U2VkSUFDMzdPcEo1SFEyQkpSRWJYRjlrWHNqZ0pOS1l2R1dtRk1xV2Fq?oc=5)
+
+---
+
+### [Predicting Recurrence Risk After Treatment in Stage III Melanoma: The NeoRisk Model - The ASCO Post](https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTFNbWp4X0l6VENLeXB3Y3RiWW9fQUdYY0F0dzZlbDRmQ2FWY3drbEg2U0s2R2tMWnhFbEZkdjBHQy0ySW9waWpkTXFxa28yeTVhNzFDX1RyU3ktRUdqTkpHWlJjSjFJMTM5dGE2b1pZSjFCMUxtdzVSUE5QZlUzRmdVMUNHMnduRzlnZndJMExVNjdhaHFDSmQ2SENkRFdCa3EtSktRNXJuODJHdGVBU04xdDdYWjU2SzlnaEtpOHFwdHloSUNUSnZB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTFNbWp4X0l6VENLeXB3Y3RiWW9fQUdYY0F0dzZlbDRmQ2FWY3drbEg2U0s2R2tMWnhFbEZkdjBHQy0ySW9waWpkTXFxa28yeTVhNzFDX1RyU3ktRUdqTkpHWlJjSjFJMTM5dGE2b1pZSjFCMUxtdzVSUE5QZlUzRmdVMUNHMnduRzlnZndJMExVNjdhaHFDSmQ2SENkRFdCa3EtSktRNXJuODJHdGVBU04xdDdYWjU2SzlnaEtpOHFwdHloSUNUSnZB?oc=5)
+
+---
+
+### [Plymouth patient makes history in global melanoma vaccine trial - Tavistock Times Gazette](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMVpfUFZGRi04a3FPMlpMN0Z1aFd5X09tc0R5M0x6NmU3VnlZb2FIb052ODhva1puak1LRTJlanJ5SmdLZEdiNUFCdVRnM1owd0VheFRCTUY5THZEYXk2QW5UVC1PSlNTbFBSZjFGVEczeVpIT01PVUVrTnpKaWZQRGdqU21oc29YVjdEZDJYb0w?oc=5)
+
+2026-12-17 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Tavistock Times Gazette](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMVpfUFZGRi04a3FPMlpMN0Z1aFd5X09tc0R5M0x6NmU3VnlZb2FIb052ODhva1puak1LRTJlanJ5SmdLZEdiNUFCdVRnM1owd0VheFRCTUY5THZEYXk2QW5UVC1PSlNTbFBSZjFGVEczeVpIT01PVUVrTnpKaWZQRGdqU21oc29YVjdEZDJYb0w?oc=5)
+
+---
+
+### [When will the Moderna cancer vaccine be available? FDA filing for melanoma is due by year end - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLMmw2UFdGYURYZGF2OHdaNXJXalVoUE1Gc2lKU1RENmgzY1hrTE5jaTZIdFBWd3pSNlNKd2txekFNM1dCVTJKZW03LTNJUlJsbjJJ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLMmw2UFdGYURYZGF2OHdaNXJXalVoUE1Gc2lKU1RENmgzY1hrTE5jaTZIdFBWd3pSNlNKd2txekFNM1dCVTJKZW03LTNJUlJsbjJJ?oc=5) · [Nacionale](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWENDaXFvQzR3enZkaWdqQmV4dmxzUGxlRlB0dURKZF9vVU14WFpmUWZrbUNGTGZKNVNITTUwMl9TeVA0amlSdzBlczdjMHV4dldVRUFybXRuZGs4NDRZblpZNHlZWnQ1X21iNnY4QVNiLU1ycjBLX3pFMFdRX1VxTlFuVncwRVc5ZV9xTS1UTGhwSEJBQVBLbFlsTHZheFVCRlVRYTIwcDE4RVdCZlE?oc=5)
+
+---
 
 ### [Tumori, quali sono i più diffusi e quanto si sopravvive: i dati sul cancro in Italia - Sky TG24](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNmRickdJMmJpNkhFTFZMbm1zVTRVTGRMRV9NMWotN0tseGFqRXJBMzhIVEVnN1F3Wm5Yb09rZVdIX0xuMk94UU5oWTNDRjBsdUpMWFV5Zl8zZjItdE12T2N5el92d2RwaElUbnFMRlhyRTB0LXdFSVg0dlBFemZlZ0NOY25xS1JnbjdrMllyN0M?oc=5)
 

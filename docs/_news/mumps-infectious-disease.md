@@ -3,9 +3,9 @@ layout: default
 title: "mumps (mumps infectious disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about mumps (mumps infectious disease). 5 articles, 1 related drugs."
+description: "Health news about mumps (mumps infectious disease). 6 articles, 1 related drugs."
 permalink: /news/mumps-infectious-disease/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-17
 ---
 
 # mumps (mumps infectious disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about mumps (mumps infectious disease)?">
-<strong>mumps (mumps infectious disease)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>mumps (mumps infectious disease)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “mumps” and lists the
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [A measles, mumps and rubella virus vaccine at Union Community Care clinic in Lancaster, Pa., on Thursday, Oct. 8, 2026. A proposed Ohio law to allow unvaccinated children to return to school sooner after a measles outbreak might not make it to a vote. - Findlay News | The Courier](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqM190QjQ1bE1YUW9xYS1BQWxXVURmLTdsN1BlNVpfSHZFRFRXTU80am12bDlKdF85U2U2WDNwNDZqMmhSM3ljTnRzcmVhQndyZF85c2xPWEhuR2ZkRExSTEZGZEc?oc=5)
+
+2026-12-17
+
+Source: [Findlay News | The Courier](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqM190QjQ1bE1YUW9xYS1BQWxXVURmLTdsN1BlNVpfSHZFRFRXTU80am12bDlKdF85U2U2WDNwNDZqMmhSM3ljTnRzcmVhQndyZF85c2xPWEhuR2ZkRExSTEZGZEc?oc=5)
+
+---
 
 ### [As measles cases rise in the US, pediatricians’ group recommends early MMR doses for more infants](https://news.google.com/rss/articles/CBMilAFBVV95cUxQN0VUc3FNMFdiWDhRZmdZS1pnR3d6VFFZdTNXVVktMHJrMkhqUy1zQzZ6VXlzejh1MC1sdUVPN2VDTEdhdkFHUDhzekljVEp0eEd6RWV6WHJqaWd3N0wtUmNkTFctcjBNb2JFdHRKRVBhdHZIbnl6eUpNejB6TE84Q0ZuX09BTUUtOFFoajIzcmZwT1Qt?oc=5)
 

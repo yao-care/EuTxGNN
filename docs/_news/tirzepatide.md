@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Tirzepatide?">
-<strong>Tirzepatide</strong> currently has <strong>3 news articles</strong>, with 0 predicted indications.
+<strong>Tirzepatide</strong> currently has <strong>4 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Tirzepatide with the latest 
 <p><a href="{{ '/drugs/tirzepatide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
 
 ### [Three Cushing’s Cases Raise Questions About Tirzepatide’s Effects](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdGtRVVlWaUN4S2tFUWkwb3ZCLUFBRzlKMmh4ano2azhqNFRnOWlta0xNWTFieC1LSmVFMGgwN2JFYWF6Mm5hamNwem9seEpteVpCaS1NVmtNRldXbXBJVy1EV0FzSU1PLW5VV3Z4RnJxMk4zQjhsaUQ4VE4xU2I0cTVLQ2pvdVR0Tk1ONFQxZ1NWQQ?oc=5)
 
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Tirzepatide with the latest 
 <span class="news-basis">Link: “tirzepatide” → the news mentions this drug</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdGtRVVlWaUN4S2tFUWkwb3ZCLUFBRzlKMmh4ano2azhqNFRnOWlta0xNWTFieC1LSmVFMGgwN2JFYWF6Mm5hamNwem9seEpteVpCaS1NVmtNRldXbXBJVy1EV0FzSU1PLW5VV3Z4RnJxMk4zQjhsaUQ4VE4xU2I0cTVLQ2pvdVR0Tk1ONFQxZ1NWQQ?oc=5)
+
+---
+
+### [NexLife Announces the December 2026 Edition of Its GLP-1 Price Index on the Cheapest Compounded Tirzepatide and Semaglutide Online - The Manila Times](https://news.google.com/rss/articles/CBMirAJBVV95cUxOLWREMWxuRjA2MWI0dGhYMmxvY2ZoNzRUMEV6U2VFcFdLRTlMQl9EYzlIOV9CUTVlaHJBNjFCeGVrYVNDeWdmSW9Rb0lwM051NXA5Y3ZVc3hhUEM3SndJa0NxbGgyTF9KOXRBYkpmR1lEaXVFbHdEbjlsOTJXVFFPcTcxWjhFY21LU0dwejVtdHREWlBPSGZPYWsxVEZxQmNMY3pGXzU0MDhZNUxraVh2cFlQbWkzTGpWRlRPNWFkZ1NTV3NsU0Vvdl9jRzhuZF9YODhMOW10bzRkUWhUSmprcnFwSVJlNlhNZ2NoVERkZUFiWHFWS29FZHlrZjgtdlVjaE9naWUwN0RyNDRaZHpGNWw4bzhuYVl5U1NVaGQ3ZVpTNjlxYXVwOVl5QUHSAbICQVVfeXFMT0NxRnZsdmxrdW1uaUFacnZOZ1RDX2dtVHo0Nm51OTJ3Yml5MHg3YXhfOGlidGs0T1RSQmZCZmRET0RrLXpGQ3JyTHlNMWd3NV85cFMzdTF4WmtXSWcwampQS3A2c05jVWNVaFpDSzRRcTZEYWxuUzNqRFA2Z1ptbERqRG9SWGJPbE9Fcnd3aWdLLUpyaW05WHN5NlRPYklxWXRGcFRGcW1BTVJROWZEZUZYSHh6eUNHQ0RWRmtobVpNNWdUVm0xSGo4MHRRRDRDTDdTeHU5MW84NFpXS3paOTZHU1d5SDk5Qm52cWRmcE53VTBNa05XM0RGSUtUQzVyTXdMREZqUGVBZDFrczI0ZjNZWU56N1NEd0VMSldoME5DallzTHZUUEJ6OHNOaHZUbW5n?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Tirzepatide</span>
+
+<span class="news-basis">Link: “tirzepatide” → the news mentions this drug</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMirAJBVV95cUxOLWREMWxuRjA2MWI0dGhYMmxvY2ZoNzRUMEV6U2VFcFdLRTlMQl9EYzlIOV9CUTVlaHJBNjFCeGVrYVNDeWdmSW9Rb0lwM051NXA5Y3ZVc3hhUEM3SndJa0NxbGgyTF9KOXRBYkpmR1lEaXVFbHdEbjlsOTJXVFFPcTcxWjhFY21LU0dwejVtdHREWlBPSGZPYWsxVEZxQmNMY3pGXzU0MDhZNUxraVh2cFlQbWkzTGpWRlRPNWFkZ1NTV3NsU0Vvdl9jRzhuZF9YODhMOW10bzRkUWhUSmprcnFwSVJlNlhNZ2NoVERkZUFiWHFWS29FZHlrZjgtdlVjaE9naWUwN0RyNDRaZHpGNWw4bzhuYVl5U1NVaGQ3ZVpTNjlxYXVwOVl5QUHSAbICQVVfeXFMT0NxRnZsdmxrdW1uaUFacnZOZ1RDX2dtVHo0Nm51OTJ3Yml5MHg3YXhfOGlidGs0T1RSQmZCZmRET0RrLXpGQ3JyTHlNMWd3NV85cFMzdTF4WmtXSWcwampQS3A2c05jVWNVaFpDSzRRcTZEYWxuUzNqRFA2Z1ptbERqRG9SWGJPbE9Fcnd3aWdLLUpyaW05WHN5NlRPYklxWXRGcFRGcW1BTVJROWZEZUZYSHh6eUNHQ0RWRmtobVpNNWdUVm0xSGo4MHRRRDRDTDdTeHU5MW84NFpXS3paOTZHU1d5SDk5Qm52cWRmcE53VTBNa05XM0RGSUtUQzVyTXdMREZqUGVBZDFrczI0ZjNZWU56N1NEd0VMSldoME5DallzTHZUUEJ6OHNOaHZUbW5n?oc=5)
 
 ---
 

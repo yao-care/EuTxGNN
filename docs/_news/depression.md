@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "dépression (depression) News"
+title: "depressione (depression) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about dépression (depression). 34 articles, 2 related drugs."
+description: "Health news about depressione (depression). 34 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
-# dépression (depression) News
+# depressione (depression) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about dépression (depression)?">
-<strong>dépression (depression)</strong> currently has <strong>34 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about depressione (depression)?">
+<strong>depressione (depression)</strong> currently has <strong>34 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “dépression” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “depressione” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,6 +32,14 @@ This page brings together the latest health news about “dépression” and lis
 </div>
 
 ## Related News (34)
+
+### [Cosa c'entra il colesterolo "buono" con la depressione? - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZS1fdXM4NDJHMkVzQkdoVDlDZTZlTmVZaDNPQ3hSV3U3c1F3TEs5TG9qbDJCdXRJa3V5WkdqT1VHNGVPamhXSDNFTmpiVUUyV2EtTFFrbERsZ0FhWWtqVjVjeDlrUE5pZHNlYV9XVlFIQjVYXzc5emhONk53STd5MjZJTllkcjVxYldDS0Vhajl2LUwzTXRoa09TekRDRlhTM2JWRGhmQdIBrAFBVV95cUxPUEswRzhoM0pWWE93dW1KdnNHY1o3YkQ2ZmQ4QVBuVFdVZ28wc1BkRThlTElNMnJTN1BYS0szSHBKZ08wZzJSajZGMWJYaDRMU0d3V0x0cVZ3Sy1GaEhOdVdJQU5kakxVVjlJaU1LLVdpZlZ5SXFVbkdqbGNBLWE2VXQxdzRnUGVOT0hBZ001cWlpUTd4TC1kZjlOUmRITDYxWGhVb2RBbEVSWXc3?oc=5)
+
+2026-12-17
+
+Source: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZS1fdXM4NDJHMkVzQkdoVDlDZTZlTmVZaDNPQ3hSV3U3c1F3TEs5TG9qbDJCdXRJa3V5WkdqT1VHNGVPamhXSDNFTmpiVUUyV2EtTFFrbERsZ0FhWWtqVjVjeDlrUE5pZHNlYV9XVlFIQjVYXzc5emhONk53STd5MjZJTllkcjVxYldDS0Vhajl2LUwzTXRoa09TekRDRlhTM2JWRGhmQdIBrAFBVV95cUxPUEswRzhoM0pWWE93dW1KdnNHY1o3YkQ2ZmQ4QVBuVFdVZ28wc1BkRThlTElNMnJTN1BYS0szSHBKZ08wZzJSajZGMWJYaDRMU0d3V0x0cVZ3Sy1GaEhOdVdJQU5kakxVVjlJaU1LLVdpZlZ5SXFVbkdqbGNBLWE2VXQxdzRnUGVOT0hBZ001cWlpUTd4TC1kZjlOUmRITDYxWGhVb2RBbEVSWXc3?oc=5)
+
+---
 
 ### [ADHD traits associated with persistent depressive symptoms around childbirth](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVkJBOFFJQzZ0dzJGZm5hdTFvdDlIM2Qyc1RselVzY2ktdUw2TFNpRU9mRV82YUI3Q1Q3MjdMRHMxN1B2SUZRdEhDMm9lVTBpaDdQZ295anFacTNzS3NXMkE4VDJ0NVZ2ZXY1d3pCZmlPd09DeWlhMlNpOW51RGtPRlBrUk1hNk5ZVnNobUFkQy1EMU02UmY2dUZuSFIwcmIwa0pHX3ZMRkd1T091LXlKSy0wN25KeGNsWDQ0dGdTT0V1UQ?oc=5)
 
@@ -294,14 +302,6 @@ Source: [TerniToday](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTHBxUG
 2026-11-18
 
 Source: [YourTango](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWlg2X0pRdG5yUnpXZ3VTNzZKa0FiSnFIcWJYb0JyVkZKT0tnZ08xRlBiVWNscHU4TXB3TV9FV0cxTklkY2lhVjA4dDRQUm1FSU53X1puODRWOHQ3V1NfMDFfTXBRaUdzbUtld3RJTVVSVWFIT1NMT1ZJSEVQVVpBY1RFUlNiSF9y?oc=5)
-
----
-
-### [La dépression circadienne : en êtes-vous atteint ? - Madame Figaro](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeUJGazBCZk9aSjNPWlk0dEJSNC1SRndsejlvR05RS09nX3lHX1N3RGJPb29CWVMwaXdmcy16enVBenphMWwwc040Q3hWeUlrSEhMOXUxRkkwWGNNUGhwWnVTUzltQ3ZSSnpjSnFQQm1BQVJ1Z19EbnF3VjN2dkVSbHRnaEJmSk1vNFg4NjhWYmQ5d0dWV29tWnBMWlV3a19FdUhKcXZsaHhvQQ?oc=5)
-
-2026-11-17
-
-Source: [Madame Figaro](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeUJGazBCZk9aSjNPWlk0dEJSNC1SRndsejlvR05RS09nX3lHX1N3RGJPb29CWVMwaXdmcy16enVBenphMWwwc040Q3hWeUlrSEhMOXUxRkkwWGNNUGhwWnVTUzltQ3ZSSnpjSnFQQm1BQVJ1Z19EbnF3VjN2dkVSbHRnaEJmSk1vNFg4NjhWYmQ5d0dWV29tWnBMWlV3a19FdUhKcXZsaHhvQQ?oc=5)
 
 ---
 

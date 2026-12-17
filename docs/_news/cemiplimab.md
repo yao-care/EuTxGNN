@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cemiplimab. 5 predicted indications."
 permalink: /news/cemiplimab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-17
 ---
 
 # Cemiplimab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Cemiplimab?">
-<strong>Cemiplimab</strong> currently has <strong>8 news articles</strong>, with 5 predicted indications.
+<strong>Cemiplimab</strong> currently has <strong>9 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Cemiplimab with the latest h
 <p><a href="{{ '/drugs/cemiplimab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Is Low-Dose Intralesional Cemiplimab for Early-Stage Cutaneous SCC Effective?](https://news.google.com/rss/articles/CBMirgFBVV95cUxPX1J0Ri1Kc09IV0hILWhDc2JLUmhDSFJuem5kZE9uRE1pX0V2MU9PcXVDRjRBcXF5WHAzN0JndW53OU92cUtyR0xBOHR1bDA2UzlscXBfY3JWRjA4VTVlOUZ1UVJxNzNZNmhqRFJZYThRd2NLVXlqZmlfYnJEeldPZE1LT2dlT0NMbU1LUU5XVlZPT3IxdF9OUGFPV1Nnc0VvMnFxcnh5SUpmdk91ZkE?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Cemiplimab</span>
+
+<span class="news-basis">Link: “cemiplimab” → the news mentions this drug</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMirgFBVV95cUxPX1J0Ri1Kc09IV0hILWhDc2JLUmhDSFJuem5kZE9uRE1pX0V2MU9PcXVDRjRBcXF5WHAzN0JndW53OU92cUtyR0xBOHR1bDA2UzlscXBfY3JWRjA4VTVlOUZ1UVJxNzNZNmhqRFJZYThRd2NLVXlqZmlfYnJEeldPZE1LT2dlT0NMbU1LUU5XVlZPT3IxdF9OUGFPV1Nnc0VvMnFxcnh5SUpmdk91ZkE?oc=5)
+
+---
 
 ### [The Market for Recurrent Head and Neck Squamous Cell Carcinoma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdklsM2NhVHliX0ZvMV9MRFBleDJ3ZGtFMDI2clFKblZaVFIwZEJyTUI1SHNjLXc4M1V2ampuT08tVnZnazJWQW9HaFluSVJDT0RqUlA4Rm9GSmwtRDZiWnA2YnItZkVjZG5SQVV5Mk5CNzlidnN2azhUd0hGSmZrV2hCbmctREczSXlGakdhU1VxWVpDeDJUVEY4UnJUNDQ?oc=5)
 

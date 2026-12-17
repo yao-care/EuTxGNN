@@ -3,9 +3,9 @@ layout: default
 title: "mesothelioma (pleural mesothelioma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about mesothelioma (pleural mesothelioma). 7 articles, 2 related drugs."
+description: "Health news about mesothelioma (pleural mesothelioma). 16 articles, 2 related drugs."
 permalink: /news/pleural-mesothelioma/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-17
 ---
 
 # mesothelioma (pleural mesothelioma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about mesothelioma (pleural mesothelioma)?">
-<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
+<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>16 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,79 @@ This page brings together the latest health news about “mesothelioma” and li
 </ul>
 </div>
 
-## Related News (7)
+## Related News (16)
+
+### [12 Great Holiday Gifts for Cancer Patients Receiving Treatment](https://news.google.com/rss/articles/CBMifEFVX3lxTFBZQ1hWdDdpSXRSSk9WZHF3ZUhXSkpxYlplTGVCMlBlVENFWXlpNU0tSFZmZUU4em1ySWZjLUJvQTNkN1BYN1VhY25pSXJsM1hORF9OcXFUd1Z2WDJsRzBPNnFjZkZVRUNXUzVuTHVIQmI2T2syUnpRQ1RXc3M?oc=5)
+
+2026-12-17
+
+Source: [Mesothelioma.com](https://news.google.com/rss/articles/CBMifEFVX3lxTFBZQ1hWdDdpSXRSSk9WZHF3ZUhXSkpxYlplTGVCMlBlVENFWXlpNU0tSFZmZUU4em1ySWZjLUJvQTNkN1BYN1VhY25pSXJsM1hORF9OcXFUd1Z2WDJsRzBPNnFjZkZVRUNXUzVuTHVIQmI2T2syUnpRQ1RXc3M?oc=5)
+
+---
+
+### [Study Shows Mesothelioma Care Differs Between China and the US](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTEthX1REQjc0azlGcTJJVkJySDRQT0xVM3dKTVUtdFpTUF9GRHVsWjRWTU5QQmU5SzJMQmV2dmpRc0pDekM3UGVWTjd5Wlc0eDZrY0V5OUIzVS1lUnZzd0k5YjcxN01aSk51QV9LVVdrMUFreE5lazNaM3VCSDVOdl9pUENBV0pNeDhUMk1ZcTZDVXhOUkRGb1h5eEVuRlNfVy1zdmhsbXF1Zw?oc=5)
+
+2026-12-17
+
+Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTEthX1REQjc0azlGcTJJVkJySDRQT0xVM3dKTVUtdFpTUF9GRHVsWjRWTU5QQmU5SzJMQmV2dmpRc0pDekM3UGVWTjd5Wlc0eDZrY0V5OUIzVS1lUnZzd0k5YjcxN01aSk51QV9LVVdrMUFreE5lazNaM3VCSDVOdl9pUENBV0pNeDhUMk1ZcTZDVXhOUkRGb1h5eEVuRlNfVy1zdmhsbXF1Zw?oc=5)
+
+---
+
+### [Mesothelioma Veterans Center Adds Challenge Coin to Free Veterans Packet - Corsicana Daily Sun](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQOXZ3b2JNWE43c2x2bHpFV20zVS0xaGgwR2RCUFZoa3puQllTb1FpeVUwZ3MxXzZ3Zi1hb2lQeGxLeDFaeVF5YUJIM1hUTV9NN0phdE1wNjVERzR4UjRQckFMOGwzQk42RnpnSFZkRmd6Q0FfS2JyTllYRzhBRHJtamE0d01pcEIwbWlDNnFHYTFEc0FZWDY2X1Q5a2NqYVZ3ZEVpY19IS19EbFJIeG9YaW5kOUh3RUs2ZnBVbV9BV1FrS29MLVNsQmZrY1cwQWNTMXhQNEk4Qjd3ODF4YXJXZ054UWlwYS0zOGtYbmFlT2VucmtDazZibw?oc=5)
+
+2026-12-17
+
+Source: [Corsicana Daily Sun](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQOXZ3b2JNWE43c2x2bHpFV20zVS0xaGgwR2RCUFZoa3puQllTb1FpeVUwZ3MxXzZ3Zi1hb2lQeGxLeDFaeVF5YUJIM1hUTV9NN0phdE1wNjVERzR4UjRQckFMOGwzQk42RnpnSFZkRmd6Q0FfS2JyTllYRzhBRHJtamE0d01pcEIwbWlDNnFHYTFEc0FZWDY2X1Q5a2NqYVZ3ZEVpY19IS19EbFJIeG9YaW5kOUh3RUs2ZnBVbV9BV1FrS29MLVNsQmZrY1cwQWNTMXhQNEk4Qjd3ODF4YXJXZ054UWlwYS0zOGtYbmFlT2VucmtDazZibw?oc=5)
+
+---
+
+### [Mesothelioma Hope's 2026 Year in Review: National Recognition, Original Research, and Expanded Patient Support - Times Argus](https://news.google.com/rss/articles/CBMinAJBVV95cUxQdExFbzVvRlVLclBGaDgyVjZlVDhsOHQ3cUVoWEhLYWRLZjhnSzhHQ29SeTZtWjltWmotRnpmNVhTNGlWQXNrRTdrZ054S1dMYkhXdncwSWc3V1o4TlJuRzFEUGVhdzdBWEtLdUN6R042b1B0aTdaX0FoVFhVY2FteFFJSkZUcTdRLVVwc2h1MjlXcC1NOGJSd0ZIdFNPRFNKZ0hPR2JWdjgyaV9IRFU3eEtFeWRGaGFyZkFGVEpVZnNmS2tTb0VnZlN1OXBHSG1KSmlDODBNYy00OGFjZmplMEUtVkxod2Y3d1BKTUx1NlJpdnVESUYzUnJKWExzU1VaNGFUVFUyam5GY1E0WHBSMGlCRmRXaFVva1dXeQ?oc=5)
+
+2026-12-17
+
+Source: [Times Argus](https://news.google.com/rss/articles/CBMinAJBVV95cUxQdExFbzVvRlVLclBGaDgyVjZlVDhsOHQ3cUVoWEhLYWRLZjhnSzhHQ29SeTZtWjltWmotRnpmNVhTNGlWQXNrRTdrZ054S1dMYkhXdncwSWc3V1o4TlJuRzFEUGVhdzdBWEtLdUN6R042b1B0aTdaX0FoVFhVY2FteFFJSkZUcTdRLVVwc2h1MjlXcC1NOGJSd0ZIdFNPRFNKZ0hPR2JWdjgyaV9IRFU3eEtFeWRGaGFyZkFGVEpVZnNmS2tTb0VnZlN1OXBHSG1KSmlDODBNYy00OGFjZmplMEUtVkxod2Y3d1BKTUx1NlJpdnVESUYzUnJKWExzU1VaNGFUVFUyam5GY1E0WHBSMGlCRmRXaFVva1dXeQ?oc=5)
+
+---
+
+### [AdAlta (ASX:1AD) Advances East-to-West Cell Therapy Strategy with EW-001 Mesothelioma Program on Path to Australian Trials](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQSGNmbXEyVDU0anNSWGMwRFBZNU85b1V0MDNRX3VKWkxxdWlzT1ZNc2lFMjlDa0hzaldwaVRmMDZHalJhYjJ1ZlFlT19xUnd2MUhrZ1FSNm85WGY3dk1VNmFCSklqbExSakxMMGwyRTZOemxWc2VMY3RDVzBONDNXTjhxWFhray1oYm9jU1dlYnNqMk9aQi1LUENVcGFFUE52WHBUdnF5VDZrRnVqQkJranI2RDlCMUZVMERIckQ3V25rRGpWUzdLU0ZqazRZb1MxNEZaVDZUV1diRjdDd2lMS2ljSmxKQUFKdXp3UFJPUQ?oc=5)
+
+2026-12-17
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQSGNmbXEyVDU0anNSWGMwRFBZNU85b1V0MDNRX3VKWkxxdWlzT1ZNc2lFMjlDa0hzaldwaVRmMDZHalJhYjJ1ZlFlT19xUnd2MUhrZ1FSNm85WGY3dk1VNmFCSklqbExSakxMMGwyRTZOemxWc2VMY3RDVzBONDNXTjhxWFhray1oYm9jU1dlYnNqMk9aQi1LUENVcGFFUE52WHBUdnF5VDZrRnVqQkJranI2RDlCMUZVMERIckQ3V25rRGpWUzdLU0ZqazRZb1MxNEZaVDZUV1diRjdDd2lMS2ljSmxKQUFKdXp3UFJPUQ?oc=5)
+
+---
+
+### [Harvard Oncologist Discusses Promising New Targeted Therapies for Mesothelioma in Mesothelioma Hope Interview - Rutland Herald](https://news.google.com/rss/articles/CBMipAJBVV95cUxQT3RXV2RobEJDdVl3ZF9nWFlGS2QxMnJ6OEMyZG9NUHN0ZkR0ZzZ5QlY3bDFOU3RnUm82VTBlRzNrMjV3YW1mbVJfdEhGVUhXd0VOQnluU21UekxxMFM4SExaNFZ6eWxDUmpVc1lhTzQzT0F4MzVINlFDaFJOczNMYWtxclNKZWpTSEJpN2FVLWtSRVBoSzY0ZWY2XzFEcEgxbzJrMk5VU3JiY25CWmtmWFJEZElSTEFFbUpqTmVIYUJqUFZLaXJqQ2pVT0MwT3hJcWJYZVBCTVcyWTZJSi1IeHg5d1ZxVS1CWWNUSGc5a1ZIMEZKZjJTdEgyZF9oeUI5LVI3UjNYSVlteWdKVEF6a1lSRkg4SmR6MVBid19Pb1dfSjFQ?oc=5)
+
+2026-12-16
+
+Source: [Rutland Herald](https://news.google.com/rss/articles/CBMipAJBVV95cUxQT3RXV2RobEJDdVl3ZF9nWFlGS2QxMnJ6OEMyZG9NUHN0ZkR0ZzZ5QlY3bDFOU3RnUm82VTBlRzNrMjV3YW1mbVJfdEhGVUhXd0VOQnluU21UekxxMFM4SExaNFZ6eWxDUmpVc1lhTzQzT0F4MzVINlFDaFJOczNMYWtxclNKZWpTSEJpN2FVLWtSRVBoSzY0ZWY2XzFEcEgxbzJrMk5VU3JiY25CWmtmWFJEZElSTEFFbUpqTmVIYUJqUFZLaXJqQ2pVT0MwT3hJcWJYZVBCTVcyWTZJSi1IeHg5d1ZxVS1CWWNUSGc5a1ZIMEZKZjJTdEgyZF9oeUI5LVI3UjNYSVlteWdKVEF6a1lSRkg4SmR6MVBid19Pb1dfSjFQ?oc=5)
+
+---
+
+### [EU Reports Over 16,000 Occupational Mesothelioma Cases From 2014-24 - Mesothelioma Guide](https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZZW5aZ25DWFpCZHdtOUxHUDIwSm9WSnhJQmV5bUQ1cGIyMmg1eFFKMDBKaVFWSFUwSFNyU2pycmtSOFVoZnBVRDU1dktXbUQxTmJXc1hnUExaYVF1VlhJUGZVcUFFb1Q1R25xUzhWZHhndmt1SWRZbVdDanRLZw?oc=5)
+
+2026-12-16
+
+Source: [Mesothelioma Guide](https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZZW5aZ25DWFpCZHdtOUxHUDIwSm9WSnhJQmV5bUQ1cGIyMmg1eFFKMDBKaVFWSFUwSFNyU2pycmtSOFVoZnBVRDU1dktXbUQxTmJXc1hnUExaYVF1VlhJUGZVcUFFb1Q1R25xUzhWZHhndmt1SWRZbVdDanRLZw?oc=5)
+
+---
+
+### [Mesothelioma Researcher Seeks J&J Talc Recall Records](https://news.google.com/rss/articles/CBMinAFBVV95cUxPQUVjT29zUnpsdF81TGMwMEpEbFM3R2pPMHdsTFBoTVRsQ21VV29DNkhmY2RJUFJHNGo3QXNJc3hqMmQ4NGtLX1NPaUZLZnlsaXBVc0FzMG9IemVGaXlVZ0c2WEZ5NEh0R0d2Wl9XRzVqZVZjUzlndWp5dExyNXJWWDNBODliM3hFZ05IQ0t6V3gxSWMwLXUwWFhHVDM?oc=5)
+
+2026-12-16
+
+Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMinAFBVV95cUxPQUVjT29zUnpsdF81TGMwMEpEbFM3R2pPMHdsTFBoTVRsQ21VV29DNkhmY2RJUFJHNGo3QXNJc3hqMmQ4NGtLX1NPaUZLZnlsaXBVc0FzMG9IemVGaXlVZ0c2WEZ5NEh0R0d2Wl9XRzVqZVZjUzlndWp5dExyNXJWWDNBODliM3hFZ05IQ0t6V3gxSWMwLXUwWFhHVDM?oc=5)
+
+---
+
+### [Mesothelioma patients need faster diagnosis and better access to cancer centers - Managed Healthcare Executive](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSTJ4Rlc3Rk5MYlh2ZGhVTEdUVjhrNTNFZlRYeW0zMVdFSXhubkk2c3VLUnBxT042a2ZYWThQeWxCd0txUWs0WXlUQ0U0Ti1pYUtJMUpSRDBoNGZZQkVUcmdnMWtPNlR0M3hmYll1enRmSkpHdmFaUVN5Qi1CeUVqMHJyYWtNSG5rVXppQm1DSXIzVHRrUDIxYWRVTkkxVExPVmlpZjFrQVhydTFQZ3UyV2FSaHpISkxiV0ZYbjVtaUVGbk1aNTR6eg?oc=5)
+
+2026-12-15
+
+Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSTJ4Rlc3Rk5MYlh2ZGhVTEdUVjhrNTNFZlRYeW0zMVdFSXhubkk2c3VLUnBxT042a2ZYWThQeWxCd0txUWs0WXlUQ0U0Ti1pYUtJMUpSRDBoNGZZQkVUcmdnMWtPNlR0M3hmYll1enRmSkpHdmFaUVN5Qi1CeUVqMHJyYWtNSG5rVXppQm1DSXIzVHRrUDIxYWRVTkkxVExPVmlpZjFrQVhydTFQZ3UyV2FSaHpISkxiV0ZYbjVtaUVGbk1aNTR6eg?oc=5)
+
+---
 
 ### [Alternative CAR Therapies Emerging for Mesothelioma - Mesothelioma Guide](https://news.google.com/rss/articles/CBMie0FVX3lxTE5uUHQ4NUdIM0F3cnFDa3VTc19rem9Jb1o4QTk5VUo4UHg3RENKTEJIOWsybmJtNGJJQlpCeEpBTENycF9YNWdqMC04RlNFTlhWYkQ5djVBSE1LbVROenpUQ25kV0NIZjRCcW54bnllTkNFemtqQ0VLU2ZyVQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cilastatin. 9 predicted indications."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Cilastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Cilastatin?">
-<strong>Cilastatin</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
+<strong>Cilastatin</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Four babies test positive as MRSA outbreak confirmed at hospital neonatal unit - South Wales Argus](https://news.google.com/rss/articles/CBMiowFBVV95cUxPc0J2TTNpTDIyMmt1VEVMNWNNZDVjdFYyN3h3aW5yODU5eURzNGZPMXJFZElJenNPOGwzUzY3TVdUX2ZSbXprZW9YUDhuVE5XNU4talJFRnFSZ0FzLWZHeTVPM0RJcDlNbVhlRWJfbkl3U1FudWlnLS1Tc2tFSVZJZmVaRWF4aVAwZVloX2NfeUViTGNReFhFSy1tMkU4Vlc4SE8w?oc=5)
+
+2026-12-17 <span class="news-indication-tag">MRSA</span>
+
+<span class="news-basis">Link: “MRSA” → predicted indication “staphylococcus aureus infection” (L3)</span>
+
+Source: [South Wales Argus](https://news.google.com/rss/articles/CBMiowFBVV95cUxPc0J2TTNpTDIyMmt1VEVMNWNNZDVjdFYyN3h3aW5yODU5eURzNGZPMXJFZElJenNPOGwzUzY3TVdUX2ZSbXprZW9YUDhuVE5XNU4talJFRnFSZ0FzLWZHeTVPM0RJcDlNbVhlRWJfbkl3U1FudWlnLS1Tc2tFSVZJZmVaRWF4aVAwZVloX2NfeUViTGNReFhFSy1tMkU4Vlc4SE8w?oc=5)
+
+---
 
 ### [Vancomycin-resistance-inducing activity of a peptidoglycan-derived peptide in β-lactam antibiotic-induced vancomycin-resistant MRSA](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CektjZFktaDYtVjJNNFk3ckxlMVlRcE9HNG9mMnNib0t2MHZrUkFkQ3lOd1AydjFtOG9QZk11cnJQeVJZT3ZCcGU1UGk5d0trVVZwNV9TbVhwalRqcUFj?oc=5)
 

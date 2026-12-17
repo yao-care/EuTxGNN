@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Lusutrombopag. 9 predicted indications."
 permalink: /news/lusutrombopag/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Lusutrombopag News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Lusutrombopag?">
-<strong>Lusutrombopag</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
+<strong>Lusutrombopag</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Lusutrombopag with the lates
 <p><a href="{{ '/drugs/lusutrombopag/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [The Suffolk family running 5k every day for motor neurone disease](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pR0I0T0hDTDR6a3BMeDZwbE5RMXRjRDE1YUE1bllGbk5UT09tQmN2VUlqXzVadzFnZGNMNmVOR3pUTVBtMHVPeEZQamdZbk1BLURtcmhOVGM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">motor neurone disease</span>
+
+<span class="news-basis">Link: “motor neurone disease” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pR0I0T0hDTDR6a3BMeDZwbE5RMXRjRDE1YUE1bllGbk5UT09tQmN2VUlqXzVadzFnZGNMNmVOR3pUTVBtMHVPeEZQamdZbk1BLURtcmhOVGM?oc=5)
+
+---
+
+### [Professional footballers twice as likely to develop motor neurone disease - Female First](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMUt6NzhyeXVBd1BZVE1BdUxSWjc3aXpzNTBNLVJfYkF1V1ZGREtsXzRqV2Qza1lpN05CZXJIRE5KTEpxaGZwZGRlQ0FuU1RMWU1SblJBVGVDajlWZUdDUUlsdENmQTZuYUQzZmlrRHg4XzFkUTNmUG1sN1pVd0g4SGUyejdWb1puQnVoUER0Rm4ydkY3YUVsNFRweVJKNmdoZzdBYWRTYkxBNUpJby1YWEVZUHJQVmhz?oc=5)
+
+2026-12-16 <span class="news-indication-tag">motor neurone disease</span>
+
+<span class="news-basis">Link: “motor neurone disease” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
+
+Source: [Female First](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMUt6NzhyeXVBd1BZVE1BdUxSWjc3aXpzNTBNLVJfYkF1V1ZGREtsXzRqV2Qza1lpN05CZXJIRE5KTEpxaGZwZGRlQ0FuU1RMWU1SblJBVGVDajlWZUdDUUlsdENmQTZuYUQzZmlrRHg4XzFkUTNmUG1sN1pVd0g4SGUyejdWb1puQnVoUER0Rm4ydkY3YUVsNFRweVJKNmdoZzdBYWRTYkxBNUpJby1YWEVZUHJQVmhz?oc=5)
+
+---
 
 ### [A key protein opens new avenues for amyotrophic lateral sclerosis research - Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTFQdF96SVpfaFRYc2p3MUtyWEdXWEwxallvVWRtNGY4QXVzc0ItcnZKR0o1UkxsbksyMU1zYzZfdk9mWXBwN05JRUE0UmUtUEtrendtRXZaSjFNVDA5UEh5ckxnbkxocW41UG5Ic2x1bzdfUGZrb1Z0VjczYXdpYl9nckZwMDNvUWNV?oc=5)
 

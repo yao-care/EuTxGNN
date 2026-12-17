@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Oseltamivir?">
-<strong>Oseltamivir</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
+<strong>Oseltamivir</strong> currently has <strong>3 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Oseltamivir with the latest 
 <p><a href="{{ '/drugs/oseltamivir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Intensivstation: Zweifel am Nutzen von Oseltamivir bei schwerer Influenza – News - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcWw4QUVxQXlPWWJaMVJIY052Qm5MQllpTkpybXNCNVc4VGVWVmpzVTMwS3g0dGFZSWVBTWl6cTJlcFhNRUxHeWFFVVU1UEoxSmRSNFh2aC1mWkpaX1FBblY3SzRzRUxPYXBVeWVudVc4OTl1UEJkWFV0eHpPUVNZQTI3YVV5RjlBMk1CaWFzVWdkT05GaEo5VDFNcGNhNVgxRmtRXzJGdzNhb1ZWbUJPUF9vanQwdGdUalJFaTV5QlpjV0J0SFpGeDRud1lrYnRQYnZhY09TcnM?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Oseltamivir</span>
+
+<span class="news-basis">Link: “oseltamivir” → the news mentions this drug</span>
+
+Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcWw4QUVxQXlPWWJaMVJIY052Qm5MQllpTkpybXNCNVc4VGVWVmpzVTMwS3g0dGFZSWVBTWl6cTJlcFhNRUxHeWFFVVU1UEoxSmRSNFh2aC1mWkpaX1FBblY3SzRzRUxPYXBVeWVudVc4OTl1UEJkWFV0eHpPUVNZQTI3YVV5RjlBMk1CaWFzVWdkT05GaEo5VDFNcGNhNVgxRmtRXzJGdzNhb1ZWbUJPUF9vanQwdGdUalJFaTV5QlpjV0J0SFpGeDRud1lrYnRQYnZhY09TcnM?oc=5)
+
+---
 
 ### [S3-Leitlinie: Kein routinemäßiges Oseltamivir bei schwerer Influenza-Pneumonie auf der Intensivstation](https://news.google.com/rss/articles/CBMixwFBVV95cUxOTWdpUEROb1ZubVA1VGlsSUNNQkNKUGVOVnFiVzdtOVhSOTBFbVl5S0J0Y2ZWWDJJcllnZ2oyWl9tUTY5MVYtV0lMN3I5VlBHcWxIT2NqVGNmWGZBZW1sSmQ5RXJvTk5yenFXd2VpekdHNmk0dTJCY21HQ01BOHA2X1E1Yll3XzdTWHhrR3VXb05XRE82ZVo0OFdTdVEyeUZaZFhZU3EzckQydWxObkpwdFo0NkVFWGxadlh1b2FOVlE3RmNpemZn?oc=5)
 

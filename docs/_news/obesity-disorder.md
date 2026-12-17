@@ -3,7 +3,7 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 17 articles, 1 related drugs."
+description: "Health news about obesity (obesity disorder). 16 articles, 1 related drugs."
 permalink: /news/obesity-disorder/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (17)
+## Related News (16)
 
 ### [Paediatric obesity: organ dysfunction criteria risk delayed diagnosis and care - Vera Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxNQkROdldjX3hQVHUyUkxVaW9SUHhkVUdEZTRwWDAtYnlsRWcxRFRyNGNhc01WWVNXQUVnNlIyNHRaMVNtNDlDZHVwMVYtSndxQldmRzRJaUdEeDVKdktQLVlxTEhLN0k1dUJJTXBwS1ZzdVIzb0QwYVJ2X3ZBci1ac2dVMmtYVFV0SGk2dndOMERhYS05ZzFQWkZTM2hUUVVHdVk0bjg2TQ?oc=5)
 
@@ -157,14 +157,6 @@ Source: [The Telegraph](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcEF
 2026-11-20
 
 Source: [The Conversation](https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1ZzM2EtSS1xOTk3QmktdWJBWGFacTdIM1RaQ3dkRDdNUXVKSGZNa2l4b2pXNkxrYk5aTVNpSzE1X0lVcEdVM0hBc1BzSTA1SmJKTjBjY2VmWl9vSEZieTBRSFBPN2U3QVBjbW9JRF9sQjcyclcyNUFVM3A5QzBfX3BjNkhza29RUkxhSlltRHBMQzI5VUlsRDZ3M1kwR3U5VGd3YmMtRC1OcmpYUnItN0d1bEU?oc=5)
-
----
-
-### [Five things that shape body weight – by an obesity expert - The Conversation](https://news.google.com/rss/articles/CBMilAFBVV95cUxPMXlsY2pGZ3NNMldybkh0cXZtbXd4alVUcjBzTGxPRUt6N2RfV240R1k3WUoyY1duVVRPdDFSSjVjdVZUb1czNlF1U2ozMkEwcFVpc3ktckRtSE1DZlRtc0d5azk0a0JEd0FiY0dGb09OcW5zaWQtVV9WdkZqaDk1TnhnR1hYNDUtX0ZTTHRHT3FuSDhm?oc=5)
-
-2026-11-17
-
-Source: [The Conversation](https://news.google.com/rss/articles/CBMilAFBVV95cUxPMXlsY2pGZ3NNMldybkh0cXZtbXd4alVUcjBzTGxPRUt6N2RfV240R1k3WUoyY1duVVRPdDFSSjVjdVZUb1czNlF1U2ozMkEwcFVpc3ktckRtSE1DZlRtc0d5azk0a0JEd0FiY0dGb09OcW5zaWQtVV9WdkZqaDk1TnhnR1hYNDUtX0ZTTHRHT3FuSDhm?oc=5)
 
 ---
 
