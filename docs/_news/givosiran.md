@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Givosiran. 9 predicted indications."
 permalink: /news/givosiran/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Givosiran News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Givosiran?">
-<strong>Givosiran</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Givosiran</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Givosiran with the latest he
 <p><a href="{{ '/drugs/givosiran/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Japan Porphyria Treatment Market | Global Market Forecast](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcHpsbGxzRHoxUGNOTFliWnB1bFBqYmRPSHc4RGVzSUZsVVRkaV9rcU5MOEFxNWlxdmlMelZlb21IamxnZXM3eG9zY1JPdnJ3Sl9xcVpDWWVENFVkQUItMUlQdEFrZC12Yzl0MGpad0poTGVLVVlYMktLNFF6QXNydDRvdm55ekpZWWdCaUFpemR5TndtaFE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcHpsbGxzRHoxUGNOTFliWnB1bFBqYmRPSHc4RGVzSUZsVVRkaV9rcU5MOEFxNWlxdmlMelZlb21IamxnZXM3eG9zY1JPdnJ3Sl9xcVpDWWVENFVkQUItMUlQdEFrZC12Yzl0MGpad0poTGVLVVlYMktLNFF6QXNydDRvdm55ekpZWWdCaUFpemR5TndtaFE?oc=5)
+
+---
+
+### [Urine tests may guide porphyria treatment during pregnancy - Porphyria News](https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1NIajVBTlYwU0RkYTlSS3dBYW1aVlJfekN2ZENKU1dhWWsycjEzQW1pY1FSTnN0VEhXTmo0dmxLYmItMGk0X3BTNkJUUWw3WndrTjFZUG9iSEdGZUhubFBHRTVxb2J2bktsMktNUEQzNzdUbzNJS1Y4X19wN3NVTi0xQzlRQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → original (approved) indication</span>
+
+Source: [Porphyria News](https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1NIajVBTlYwU0RkYTlSS3dBYW1aVlJfekN2ZENKU1dhWWsycjEzQW1pY1FSTnN0VEhXTmo0dmxLYmItMGk0X3BTNkJUUWw3WndrTjFZUG9iSEdGZUhubFBHRTVxb2J2bktsMktNUEQzNzdUbzNJS1Y4X19wN3NVTi0xQzlRQQ?oc=5)
+
+---
 
 ### [New York reports first decline in chronic hepatitis B cases in five years - De Último Minuto](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZExIcmRrVUluWFpXdmZ2TUdzMUh2ckwwTHptWTVXa193cXR2c0RSSUE0S05vOFk2YmIycWZtMHpvWkhRcFNQOGxnOGN0VWl5TkU2WmhHNEZtZlRFczdBa1dpRVJUSHBnMzVZaDhQcW5fVFZzenpJblhRTHhFMzFMbEJNNnNNMWhWSlN1ZkVBVFpjbEY5OVBHVC0tSWVFc1dMb1dLeXlsdV9fQ3dWei10MFljY3d3azkydV9wRHFtWTVZdWRWX19QRDZR?oc=5)
 

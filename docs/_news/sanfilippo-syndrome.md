@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "childhood dementia (sanfilippo syndrome) News"
+title: "Sanfilippo (sanfilippo syndrome) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about childhood dementia (sanfilippo syndrome). 15 articles, 2 related drugs."
+description: "Health news about Sanfilippo (sanfilippo syndrome). 23 articles, 2 related drugs."
 permalink: /news/sanfilippo-syndrome/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
-# childhood dementia (sanfilippo syndrome) News
+# Sanfilippo (sanfilippo syndrome) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about childhood dementia (sanfilippo syndrome)?">
-<strong>childhood dementia (sanfilippo syndrome)</strong> currently has <strong>15 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about Sanfilippo (sanfilippo syndrome)?">
+<strong>Sanfilippo (sanfilippo syndrome)</strong> currently has <strong>23 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “childhood dementia” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Sanfilippo” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “childhood dementia” 
 </ul>
 </div>
 
-## Related News (15)
+## Related News (23)
+
+### [A nasal peptide may restore some neurological functions in Sanfilippo syndrome - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21XY3ZZYW9ITlBjenpxcE9nSkVmbUdjaVphcUNvN2lTZmt0RlNZamdqSW12c0dyeXhpQk5ULVdRM094VXg1ekNjZjYyNzRzcDA5SGpXX0hvOUhjZU9MQUZERXFjeHI2QVNqYnRyT3VzR0xtSF9rWjFzOXhXalhuSm9BOUg3T1FkeW1lQ3ZSWThkbjV3Wmc?oc=5)
+
+2026-12-16
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21XY3ZZYW9ITlBjenpxcE9nSkVmbUdjaVphcUNvN2lTZmt0RlNZamdqSW12c0dyeXhpQk5ULVdRM094VXg1ekNjZjYyNzRzcDA5SGpXX0hvOUhjZU9MQUZERXFjeHI2QVNqYnRyT3VzR0xtSF9rWjFzOXhXalhuSm9BOUg3T1FkeW1lQ3ZSWThkbjV3Wmc?oc=5)
+
+---
+
+### [Spruce Submits BLA for Tralesinidase Alfa in Sanfilippo Type B](https://news.google.com/rss/articles/CBMilAFBVV95cUxONVpJaWZpYk9fa1V3Ynh5R1h2WDBMSnMzTDJxalJRWUUzUDNVTXFZVUZnS0hjb0xKNGNTMXlTVU1wMTYtY3ZPOGdIS3ExWjhvTkh2MWtiLUJzOVlOVVlkclpZSU1KR09XY0xwNlhEWnQyUGhkd2hIYTlSdlY4bUNhOHpMVHlIUzNRUWtpcWdmMUtHQlZf?oc=5)
+
+2026-12-16
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMilAFBVV95cUxONVpJaWZpYk9fa1V3Ynh5R1h2WDBMSnMzTDJxalJRWUUzUDNVTXFZVUZnS0hjb0xKNGNTMXlTVU1wMTYtY3ZPOGdIS3ExWjhvTkh2MWtiLUJzOVlOVVlkclpZSU1KR09XY0xwNlhEWnQyUGhkd2hIYTlSdlY4bUNhOHpMVHlIUzNRUWtpcWdmMUtHQlZf?oc=5)
+
+---
+
+### [BLA submitted for tralesinidase alfa in Sanfilippo syndrome type B - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMirwFBVV95cUxQbWFxcmwxQnJraVZ3UkxwaEE1QkVpY0ZVMmk0WU9RdTJsSVA4VE5ESGM4UWk3UmNYYUxMLUx6YnlGaW91cEt4dGI3bl82UGxvcXpFRUZpZk52WnZnTUJVYlVZN3dxZC1DUmttdnRFSVdCWW9kaEN0dzJXQ3B3dVNhN2pCUG1UV0RSNl9HMXBNYTNQdE9HbXlvcVRkaWFTQjBrSVZYNlRtSGg4THRkNXZv?oc=5)
+
+2026-12-16
+
+Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMirwFBVV95cUxQbWFxcmwxQnJraVZ3UkxwaEE1QkVpY0ZVMmk0WU9RdTJsSVA4VE5ESGM4UWk3UmNYYUxMLUx6YnlGaW91cEt4dGI3bl82UGxvcXpFRUZpZk52WnZnTUJVYlVZN3dxZC1DUmttdnRFSVdCWW9kaEN0dzJXQ3B3dVNhN2pCUG1UV0RSNl9HMXBNYTNQdE9HbXlvcVRkaWFTQjBrSVZYNlRtSGg4THRkNXZv?oc=5)
+
+---
+
+### [Spruce Biosciences files BLA with FDA for Sanfilippo syndrome therapy](https://news.google.com/rss/articles/CBMixwFBVV95cUxPXzNBeUI2YTNHZWxzYWozR0prX2pwWmtGZDZodGhqUjFrRVdyTVQybmo5RTdodWF6LTdYNmlPQzZTNEdYZlVrd0w5aURKSHRub00yenVUX19SbmloTFR3QnV0YzFiMU1WajlTUGNVc0g2V2VPNDFYMzZYWWFHdmQ5NDJsSTJ1MS1YRFdSa19BUnNGcjZFbVAxMVNvNHRtc3BaR2dSMU9MSG41aHo5aExsLTRHT2hYVXphaWxveW1sQUtoTTFfTzJN?oc=5)
+
+2026-12-16
+
+Source: [StreetInsider](https://news.google.com/rss/articles/CBMixwFBVV95cUxPXzNBeUI2YTNHZWxzYWozR0prX2pwWmtGZDZodGhqUjFrRVdyTVQybmo5RTdodWF6LTdYNmlPQzZTNEdYZlVrd0w5aURKSHRub00yenVUX19SbmloTFR3QnV0YzFiMU1WajlTUGNVc0g2V2VPNDFYMzZYWWFHdmQ5NDJsSTJ1MS1YRFdSa19BUnNGcjZFbVAxMVNvNHRtc3BaR2dSMU9MSG41aHo5aExsLTRHT2hYVXphaWxveW1sQUtoTTFfTzJN?oc=5)
+
+---
+
+### [Spruce Biosciences Submits Biologics License Application to U.S. FDA Seeking Accelerated Approval of Tralesinidase Alfa Enzyme Replacement Therapy for Sanfilippo Syndrome Type B - Business Wire](https://news.google.com/rss/articles/CBMi1AJBVV95cUxQV2I3M2lYMHplV1Qxdjd3eTFvemhEOUFpdjRrRFREaGZYUzR1LTlLcnFqMkRGYVZ4S2lYbng0S1I3WXdDSjZYaWlqYzNYR3pZcGd1ZXdMOGxIRk5vUkxlajZoZ01uV2ZTYUdSVGlQNzdmQ3dGVm05WlpVT1dBejFzdGhNUm1sVkpla1ZMX1JTM0xFbFBJd0tyTVp1Sk0yMk1wM2lmWVhna2JIaTRSRm9UeEE3TDJ2QzdNRHNJMjluZUx1ZHdxMlpPMURlVk9Lb1AzNG1LNmZVam4wQnVnZVc3Sm0tZnVMQzBOX1JlTnVuS2VMNDRsQmhONDJ1dE5vVGpXN2Y1TjRSQnVvWFhtSzJIRTB5N0hjSXNHMXY0UWF1eTI1SGZQa0dnaWcxOWVNcE5lY1ZaUTBZLWxGM3VfODhpTjZ1S3RhaGQ3M2NxVkZfUDZ2UmZt?oc=5)
+
+2026-12-16
+
+Source: [Business Wire](https://news.google.com/rss/articles/CBMi1AJBVV95cUxQV2I3M2lYMHplV1Qxdjd3eTFvemhEOUFpdjRrRFREaGZYUzR1LTlLcnFqMkRGYVZ4S2lYbng0S1I3WXdDSjZYaWlqYzNYR3pZcGd1ZXdMOGxIRk5vUkxlajZoZ01uV2ZTYUdSVGlQNzdmQ3dGVm05WlpVT1dBejFzdGhNUm1sVkpla1ZMX1JTM0xFbFBJd0tyTVp1Sk0yMk1wM2lmWVhna2JIaTRSRm9UeEE3TDJ2QzdNRHNJMjluZUx1ZHdxMlpPMURlVk9Lb1AzNG1LNmZVam4wQnVnZVc3Sm0tZnVMQzBOX1JlTnVuS2VMNDRsQmhONDJ1dE5vVGpXN2Y1TjRSQnVvWFhtSzJIRTB5N0hjSXNHMXY0UWF1eTI1SGZQa0dnaWcxOWVNcE5lY1ZaUTBZLWxGM3VfODhpTjZ1S3RhaGQ3M2NxVkZfUDZ2UmZt?oc=5)
+
+---
+
+### [John B. Sanfilippo & Son, Inc. (JBSS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuX1c2UlQ3bzM5T285QzUzOE9JTGNtWmxqekRnY0tQYjhkbFVUY3Rva1ZGZUt5bDR3b1FTRVJsNXdObE9jS0dUbVV3bGxwanAxV0E?oc=5)
+
+2026-12-16
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuX1c2UlQ3bzM5T285QzUzOE9JTGNtWmxqekRnY0tQYjhkbFVUY3Rva1ZGZUt5bDR3b1FTRVJsNXdObE9jS0dUbVV3bGxwanAxV0E?oc=5)
+
+---
+
+### [John B. Sanfilippo & SON (JBSS) Stock Chart](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxY21abzUxdTZxZ0JKcVE5OWxLWHdDNTl3WHdGTExIV1VnejR4SkdqTWZrNGZUQnZBaGQxYVdtLUlxaWkwWWFSZW9BNDNKTnZE?oc=5)
+
+2026-12-15
+
+Source: [StockTitan](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxY21abzUxdTZxZ0JKcVE5OWxLWHdDNTl3WHdGTExIV1VnejR4SkdqTWZrNGZUQnZBaGQxYVdtLUlxaWkwWWFSZW9BNDNKTnZE?oc=5)
+
+---
+
+### [John B. Sanfilippo & Son, Inc. (JBSS) Stock Forecasts - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMikwFBVV95cUxNemFzNnVld1hUREFjWm5lTzZ0Y296UjFWQ0RISHBLbWxDNjJoM1BIQWpKZnNyd1FpZHhNMmFLRlNINFRYQXZ3UF9hWW1MaHRVd08zZUJuOTRkQTVUM0o1cFdGTzE4dDd4d1dqOE1CaTI3ZzhDRE54bnoxbUcxX09MVnFRTXk2Qjd1ZkxiMzB0ZnFYckU?oc=5)
+
+2026-12-15
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMikwFBVV95cUxNemFzNnVld1hUREFjWm5lTzZ0Y296UjFWQ0RISHBLbWxDNjJoM1BIQWpKZnNyd1FpZHhNMmFLRlNINFRYQXZ3UF9hWW1MaHRVd08zZUJuOTRkQTVUM0o1cFdGTzE4dDd4d1dqOE1CaTI3ZzhDRE54bnoxbUcxX09MVnFRTXk2Qjd1ZkxiMzB0ZnFYckU?oc=5)
+
+---
 
 ### ['My little girl has childhood dementia and the first signs were so easy to miss' - The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWndtSjJiR1owTDdzYWFVYk4xbkk5LTRNRFVwc3NmSGs1MzZGSUFyOVFUdjgxSjFqTmxnbXdFT3JQQ0t6VDRJd0tma0FIQnVHcnRYVzJJeDl1dkEyRmxZV3BVQ0pYMHhtYkNBZVdwVHhUdmsyRUw4OFpJR2RxR2JHVVk4MWVKTk9Dbm9F?oc=5)
 

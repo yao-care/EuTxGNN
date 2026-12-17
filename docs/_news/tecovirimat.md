@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 10 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Tecovirimat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [One basin, two nations: AV-STEC Project champions Ghana-Burkina Faso cooperation - Ghana News Agency](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUXlwNlVxaDBLSU1sYTJ1TGg1cVp1SXFfRHd1MU5tamx3MURxN29fcDdnVW9LbWxKNVh4RDlxQ0dZeXl2dkpXaWVFeGxFUWVQNVQ1ckluNlJCcEp5TnFmTjEzdFk3dmZOWG9ibzVkb3pZVnBBbFNwX3ROZzQzNTNIcm92UmxkYjBYaGdVdUd4UGs0MnJTS0R2eFpPclRoQ2w1bGFzd1J5QmlSdw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">STEC</span>
+
+<span class="news-basis">Link: “STEC” → predicted indication “escherichia coli infection” (L5)</span>
+
+Source: [Ghana News Agency](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUXlwNlVxaDBLSU1sYTJ1TGg1cVp1SXFfRHd1MU5tamx3MURxN29fcDdnVW9LbWxKNVh4RDlxQ0dZeXl2dkpXaWVFeGxFUWVQNVQ1ckluNlJCcEp5TnFmTjEzdFk3dmZOWG9ibzVkb3pZVnBBbFNwX3ROZzQzNTNIcm92UmxkYjBYaGdVdUd4UGs0MnJTS0R2eFpPclRoQ2w1bGFzd1J5QmlSdw?oc=5)
+
+---
 
 ### [As measles cases rise in the US, pediatricians’ group recommends early MMR doses for more infants](https://news.google.com/rss/articles/CBMilAFBVV95cUxQN0VUc3FNMFdiWDhRZmdZS1pnR3d6VFFZdTNXVVktMHJrMkhqUy1zQzZ6VXlzejh1MC1sdUVPN2VDTEdhdkFHUDhzekljVEp0eEd6RWV6WHJqaWd3N0wtUmNkTFctcjBNb2JFdHRKRVBhdHZIbnl6eUpNejB6TE84Q0ZuX09BTUUtOFFoajIzcmZwT1Qt?oc=5)
 

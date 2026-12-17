@@ -3,9 +3,9 @@ layout: default
 title: "SCAD (idiopathic spontaneous coronary artery dissection) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about SCAD (idiopathic spontaneous coronary artery dissection). 3 articles, 1 related drugs."
+description: "Health news about SCAD (idiopathic spontaneous coronary artery dissection). 4 articles, 1 related drugs."
 permalink: /news/idiopathic-spontaneous-coronary-artery-dissection/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # SCAD (idiopathic spontaneous coronary artery dissection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about SCAD (idiopathic spontaneous coronary artery dissection)?">
-<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “SCAD” and lists the 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [SCAD Celebrates 32 Years of Spreading Holiday Joy at Union Mission - The Savannah Tribune](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRVlid0pkRmY1ci1vb1YtZ2thWm1YaFlyd1dhOEptVl83R0RTLTBMTjZzaklvclk4OXpYaC0zMDh0c2RqR1VyYWpsWEFCeVl1Z3NISHFCVlhUaFpUQk1DSVQ2bjA3N2VOdEpab1I5VzJQbjM4aW14dTNmTmREd3daYWhPY2pCbWhxWE5icjZvaHI3TGVTZFF1RmFZNjVxWllaajdmbU5xbHRjNmp2?oc=5)
+
+2026-12-16
+
+Source: [The Savannah Tribune](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRVlid0pkRmY1ci1vb1YtZ2thWm1YaFlyd1dhOEptVl83R0RTLTBMTjZzaklvclk4OXpYaC0zMDh0c2RqR1VyYWpsWEFCeVl1Z3NISHFCVlhUaFpUQk1DSVQ2bjA3N2VOdEpab1I5VzJQbjM4aW14dTNmTmREd3daYWhPY2pCbWhxWE5icjZvaHI3TGVTZFF1RmFZNjVxWllaajdmbU5xbHRjNmp2?oc=5)
+
+---
 
 ### [Statistics Centre – Abu Dhabi (SCAD) showcases AI-enabled solutions to enhance statistical production and evidence-based decision-making - مكتب أبوظبي الإعلامي](https://news.google.com/rss/articles/CBMilwJBVV95cUxOYlFobDFWd2RKQmRtSWJ0d0owTEZjS3NwWUItWHhlUXZBRURmNkNSMWJ5cnZvWU50LWRWU3kxcUd3eVEyTmFLbHBYX1BNZXVVTDJlLVlMX216bmR5Wm51NHNQWGhnRjJPV3J5Z0tVbXVMOXBMVEdaV3g4SU16SmdsSmg3ZXVqOE1jdjZZbmFHdHBuVDZlZ3E1U0tReHg5cHVxbXFfYUVwclpwOEdjS3FDWVEtOUUwX3R2V2ZnYUpHbDQtaExhcVBpVkdScXVNcXAwU0FNT3AxMGViYnp4cnBxZ3FYU0hmYm50SWFHa2RSWTVMYk5qNVdZNGZEN2I1TlpKblhxaGxvQnRnMnZZc1VEX04tVzNxOGc?oc=5)
 

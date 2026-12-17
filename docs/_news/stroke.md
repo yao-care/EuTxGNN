@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ictus (stroke) News"
+title: "Schlaganfall (stroke) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about ictus (stroke). 50 articles, 1 related drugs."
+description: "Health news about Schlaganfall (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
-# ictus (stroke) News
+# Schlaganfall (stroke) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about ictus (stroke)?">
-<strong>ictus (stroke)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about Schlaganfall (stroke)?">
+<strong>Schlaganfall (stroke)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “ictus” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Schlaganfall” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ This page brings together the latest health news about “ictus” and lists the
 </div>
 
 ## Related News (50)
+
+### [Studie der Universität Edinburgh: Herzinfarkt und Schlaganfall kündigen sich oft 30 Jahre vorher an](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVVKQU1VVW80V295aE1ha1JKSXJPTE04NGhKSXh3RHZKSE5LTERYUXZQbjV0MGRVWEFUVTJhQ3ZYb1MxQUNwd1hoQVpIR2h2UDREX0RiRjcxLWVpLUxrbkx1R0lsaDg3MEVDRUVpNzA1VzVwWUYxZUNMSVJqSUFUSVo3REljTnM3SkJZdkNueVlDV0JMNk1TRGMyS1N4cGFsLTNQR3l3?oc=5)
+
+2026-12-17
+
+Source: [zm-online](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVVKQU1VVW80V295aE1ha1JKSXJPTE04NGhKSXh3RHZKSE5LTERYUXZQbjV0MGRVWEFUVTJhQ3ZYb1MxQUNwd1hoQVpIR2h2UDREX0RiRjcxLWVpLUxrbkx1R0lsaDg3MEVDRUVpNzA1VzVwWUYxZUNMSVJqSUFUSVo3REljTnM3SkJZdkNueVlDV0JMNk1TRGMyS1N4cGFsLTNQR3l3?oc=5)
+
+---
 
 ### [Los cardiólogos piden integrar la vacuna antigripal como escudo frente a infartos e ictus - Redacción Médica](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbkowTlUzYlE4ZTNBWUk1WHBYaTQxQTJqYTRDWmxubXFxMEJlaFdkNVN2bk94aDdZdEFxblRPOXVwYUJ2bWVMMXdfUFM3Z1BTQ2lNVlVZX1RMOFZkZXc2TWRXR09QNW95bTNjZUd6VzY1M1VUWXJ2d2Uza1NiR2VESkQwZFVGN0VKd21fd3RzeWNHVS1IZHJTcll5ZVpTSGNveFpuLUo2NHA0RHJJeUpLSm1jWFRtNWJpVVZBMW1mbnV0b1lCNDRTUTVyUkdwaEU2anVycU9DOWNaTXY5eE5CU2gxZGM5SjVvR2RtT3AtcXTSAfYBQVVfeXFMT3NvQzVSUjZUTzJPSmRyNjE1Z2lPNzlOOEZIWE1EU1ZMQlF2ZDZGcV91RkpaVDhxVkZFVnFSTUhoMW9GN0pCT1J1T05wZ3psUkhrdE93dmtDM0phdXFGM29McURNQU5zTUgtOVoyXzZYbW1BWlN4MzRvLVBiWnF3T0JZVnc2UFh6Q0ZNZ3hjaENSYVZWbFlnR3pVV1h6ZDcwVUtFWnY4ek5JNzhnRGFkYnNTTlBPck1GSlNIUFI0ZmloOHFMVVpSRDA4TW9zQXNmd29PSllnYW9PdGdOYUFBX1ItaUhSOXBQTEt1bHZ0S3FRTnUwVmV3?oc=5)
 
@@ -421,14 +429,6 @@ Source: [Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTF3N
 2026-12-09
 
 Source: [MONCLOA.COM](https://news.google.com/rss/articles/CBMi-wFBVV95cUxONWlHaEFVV1VNZ242S1dhMjdwYXlVR0djOHA0UDJUOU9iTW0xTmhZRlBqM0tHcHhCVXcyYldZU0NYQU5YVVNHZnowV3kxalN3YktPRDJxTjZSNWlNNlF6NHpYeFU4T2QtMUF1SUxrSDhDTFZIZFBiVk1DczhEb2NQNUduckF1MU91WHhLSzZTMUUwc1RIMFhoYVJVd0VQRkVnd2ZBUHl0Rl9sWXlUZW95UndZaktFQVp4N0JCZlN4UWlOZkdPbXdLSWFzdERGZnJpTnYzZ2lHNnRJOU1VM3ZFamZiOS1qLVlQVWptOVZTZ19Pek1xVkRMaFN4QQ?oc=5)
-
----
-
-### [‘I’m going to be alright’: Murphy speaks publicly for first time since suffering stroke](https://news.google.com/rss/articles/CBMifkFVX3lxTE1GbkU5cTNSZG9tN1NiS2gzNy0zcEpSWmppekpfU0ZSbURMZmxlZ1BfRTN4aWxKRFpBU25wazZ2RkxaZXVwdTNVZlRmUVBodmRQZHpaZER2Q1BtLV93OWdDdTVzOWFENDVLMlotZ1RET1FxU0o3S0NxX05DNUhlZw?oc=5)
-
-2026-12-08
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE1GbkU5cTNSZG9tN1NiS2gzNy0zcEpSWmppekpfU0ZSbURMZmxlZ1BfRTN4aWxKRFpBU25wazZ2RkxaZXVwdTNVZlRmUVBodmRQZHpaZER2Q1BtLV93OWdDdTVzOWFENDVLMlotZ1RET1FxU0o3S0NxX05DNUhlZw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pitolisant. 3 predicted indications."
 permalink: /news/pitolisant/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Pitolisant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Pitolisant?">
-<strong>Pitolisant</strong> currently has <strong>24 news articles</strong>, with 3 predicted indications.
+<strong>Pitolisant</strong> currently has <strong>25 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Pitolisant with the latest h
 <p><a href="{{ '/drugs/pitolisant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [The popular idea of ‘masked’ autism and ADHD doesn’t add up](https://news.google.com/rss/articles/CBMikgFBVV95cUxOTTFpRkJLYU1Jam13REcyR0NtOENnUkR3NllZSE9ubDVuYVdaUHp3Yy1leERKb0NzRl83MUIxV3JSU2RGcy0yeVdSY2JWd25LcjA3LUwyalFGVVkydzd4anM0SVhwQmpTYzFpcVk4bVdYeEx2bDRvQnVPZFp2Rm5RX3lrc3RYcVhCY3JXTEJxVGFMZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Psyche](https://news.google.com/rss/articles/CBMikgFBVV95cUxOTTFpRkJLYU1Jam13REcyR0NtOENnUkR3NllZSE9ubDVuYVdaUHp3Yy1leERKb0NzRl83MUIxV3JSU2RGcy0yeVdSY2JWd25LcjA3LUwyalFGVVkydzd4anM0SVhwQmpTYzFpcVk4bVdYeEx2bDRvQnVPZFp2Rm5RX3lrc3RYcVhCY3JXTEJxVGFMZw?oc=5)
+
+---
 
 ### [ADHD traits associated with persistent depressive symptoms around childbirth](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVkJBOFFJQzZ0dzJGZm5hdTFvdDlIM2Qyc1RselVzY2ktdUw2TFNpRU9mRV82YUI3Q1Q3MjdMRHMxN1B2SUZRdEhDMm9lVTBpaDdQZ295anFacTNzS3NXMkE4VDJ0NVZ2ZXY1d3pCZmlPd09DeWlhMlNpOW51RGtPRlBrUk1hNk5ZVnNobUFkQy1EMU02UmY2dUZuSFIwcmIwa0pHX3ZMRkd1T091LXlKSy0wN25KeGNsWDQ0dGdTT0V1UQ?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "E coli outbreak (escherichia coli infection) News"
+title: "STEC (escherichia coli infection) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about E coli outbreak (escherichia coli infection). 2 articles, 1 related drugs."
+description: "Health news about STEC (escherichia coli infection). 3 articles, 1 related drugs."
 permalink: /news/escherichia-coli-infection/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-17
 ---
 
-# E coli outbreak (escherichia coli infection) News
+# STEC (escherichia coli infection) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about E coli outbreak (escherichia coli infection)?">
-<strong>E coli outbreak (escherichia coli infection)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about STEC (escherichia coli infection)?">
+<strong>STEC (escherichia coli infection)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “E coli outbreak” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “STEC” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “E coli outbreak” and
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [One basin, two nations: AV-STEC Project champions Ghana-Burkina Faso cooperation - Ghana News Agency](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUXlwNlVxaDBLSU1sYTJ1TGg1cVp1SXFfRHd1MU5tamx3MURxN29fcDdnVW9LbWxKNVh4RDlxQ0dZeXl2dkpXaWVFeGxFUWVQNVQ1ckluNlJCcEp5TnFmTjEzdFk3dmZOWG9ibzVkb3pZVnBBbFNwX3ROZzQzNTNIcm92UmxkYjBYaGdVdUd4UGs0MnJTS0R2eFpPclRoQ2w1bGFzd1J5QmlSdw?oc=5)
+
+2026-12-12
+
+Source: [Ghana News Agency](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUXlwNlVxaDBLSU1sYTJ1TGg1cVp1SXFfRHd1MU5tamx3MURxN29fcDdnVW9LbWxKNVh4RDlxQ0dZeXl2dkpXaWVFeGxFUWVQNVQ1ckluNlJCcEp5TnFmTjEzdFk3dmZOWG9ibzVkb3pZVnBBbFNwX3ROZzQzNTNIcm92UmxkYjBYaGdVdUd4UGs0MnJTS0R2eFpPclRoQ2w1bGFzd1J5QmlSdw?oc=5)
+
+---
 
 ### [E coli outbreak linked to Egypt holidays leaves one dead and dozens ill - The Independent](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUlozRUp6WXVGYmJIUkVoOUliMk9YMmp6U2tsMUNGRk1NSmFMTVNDSVgtWG9oR1hSRnJsWHY2V2JRUjM4TlJSaFlWd0I4NkJkOVdGTVk0T1gzQWN3bWVNd1k0RHZGZkZHaVJFV0VOSVNUYVdKS05iT0J3LWstVEVJRTFFVHRUR1pESFVGYlBvcy1ZU0JXZDUzMlNlTHdjeGlwR2FSQ09UVQ?oc=5)
 

@@ -44,6 +44,36 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 
 ## Related News (50)
 
+### [Los estudios vinculan la infertilidad y la disfunción eréctil con la enfermedad cardíaca.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSWFxSWJubXlxa2d4dHZVenVCTERQUnh0bVB1YmlMS1dVVnVIa1dEb0RUSlZYNl95VEo2OFFGMG1CUFNtU2dVZ0FwNnRsaG1JVFFhMThGeFRPNnFKMkZXUjNjNGpwSVNic21xU1ZDTTdUcXBBcGwzYTVwQnItc3NBUXNVSWg2ZHh1cmx4R0JET1FxdWRxTV9LMWFB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [es.qz.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSWFxSWJubXlxa2d4dHZVenVCTERQUnh0bVB1YmlMS1dVVnVIa1dEb0RUSlZYNl95VEo2OFFGMG1CUFNtU2dVZ0FwNnRsaG1JVFFhMThGeFRPNnFKMkZXUjNjNGpwSVNic21xU1ZDTTdUcXBBcGwzYTVwQnItc3NBUXNVSWg2ZHh1cmx4R0JET1FxdWRxTV9LMWFB?oc=5)
+
+---
+
+### [Autofahren mit Diabetes: Dieser Blutzuckerwert ist für eine sichere Fahrt wichtig](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUTlFLUZON1Zzc0c1VElNMXNSdWdsT0tIMHdXWDUxUjhFRFJ0bGc4RWo0T0hKNVZ5Q0FpeFdBMkRPbHZyQXFEWlgyTEcxdEJRQlQ4MnJvTUVrVW9PNVlhclpZZjdfWk5OZjh5WEgyQmt4QjR6aE5mUm9LbWYzbTJIaXk0QUVYUEN1X0kzcnZUTkY1WlJrTTNTNmpJOGZuQ29xTDc0VWVkazhOYnlrVU1zX0xMNzkxVTBC?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [aponet.de](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUTlFLUZON1Zzc0c1VElNMXNSdWdsT0tIMHdXWDUxUjhFRFJ0bGc4RWo0T0hKNVZ5Q0FpeFdBMkRPbHZyQXFEWlgyTEcxdEJRQlQ4MnJvTUVrVW9PNVlhclpZZjdfWk5OZjh5WEgyQmt4QjR6aE5mUm9LbWYzbTJIaXk0QUVYUEN1X0kzcnZUTkY1WlJrTTNTNmpJOGZuQ29xTDc0VWVkazhOYnlrVU1zX0xMNzkxVTBC?oc=5)
+
+---
+
+### [Obesità e diabete, arriva una pillola per combatterli: cosa cambia per i pazienti - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitwFBVV95cUxOczhhUzUtQUU4YWwyd0padkJmYXREamJQY1lMcUJXLXJaQjQ2eHJGeE5oZVNhZS0zMHNtT1N2eHQzaHNKUjQ1a0ExTF81WmRaZGZLR1pWLUI0QjRvZkJEM0xNUDQ4QVNLeHVITGxONUdxeFBNUjdSaDUtb0hNWHo5ZnR4OWJYMUl5U3lVd2Nka3FDYVM1YUNwdXVVSEI1dkVyckhrLW9xaHlpS05fSXpUQU5kRDYtYTA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitwFBVV95cUxOczhhUzUtQUU4YWwyd0padkJmYXREamJQY1lMcUJXLXJaQjQ2eHJGeE5oZVNhZS0zMHNtT1N2eHQzaHNKUjQ1a0ExTF81WmRaZGZLR1pWLUI0QjRvZkJEM0xNUDQ4QVNLeHVITGxONUdxeFBNUjdSaDUtb0hNWHo5ZnR4OWJYMUl5U3lVd2Nka3FDYVM1YUNwdXVVSEI1dkVyckhrLW9xaHlpS05fSXpUQU5kRDYtYTA?oc=5)
+
+---
+
 ### [Nierenfunktion im Alter: Warum Früherkennung bei Diabetes unverzichtbar bleibt](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSGpLNHRSeUJHc0pSaHlkYkQxMHd4WFozbHRjV2kwUkhwemgybEp3dlJmaGtEcWdLcU1SM05MZGtualJ0REc4bzQ1Y005Z2ZiUjZKeW5aZjhhYWl4bDhTSGtRTGFuRTRSbG5ORGxwU0tOamg4RmNBTHp4WUhiWWFISlBvTUNVUk5tVm1QMTk0VHlOaWNtSlZ6ek5NbGxKVURNek1uUExjMUV5dEh2LTNSYzZGYjE0QlR4TDM5NnR2emozaE5ieTRkT3hLYnlwRVppNDlIN094OTBWbUU3?oc=5)
 
 2026-12-16 <span class="news-indication-tag">diabetes</span>
@@ -91,6 +121,16 @@ Source: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiswFBVV9
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [pressetext](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMEpFZHpMU0Uza0E4ZXZLVWx5V3oxWE5QMzBzcEt2aXRUYmd1ejlHVmpGbUdCalNQNlVaNE1PdG93NWR1SDdpbVJGTHRub2xZb0k1R0V5aG53MXh1WkhCYTV5ckV0RVNKWFpUZjB0ZEx0b3FGYU1SU3JkbVRrd0R0dWNZakFsVEkwRkgwMA?oc=5)
+
+---
+
+### [Noci e frutta a guscio, il legame con microbiota intestinale e rischio diabete - Sanità Informazione](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaDJOQVJ1dGNiUWlrck0zcVhGWUZrYjI4M3FzckhvUDdBUEVYSVE1MXE1UDlPUE9ST1gyVTRySlJ4bHAxTXRnNlA1M1VMWFhRSW1MZEZXRWhoTUFxMUx4VUV2SEt3bVVJeXNzaURfbC14bDVkVmtodW9TS3QyU2F6U1hLVHlVZ2syaTlUOGlDVTZRYXRvQjQtSExlTkppMW9GNXBOSDRkQ1RBYXNLRnpMYmhn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [Sanità Informazione](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaDJOQVJ1dGNiUWlrck0zcVhGWUZrYjI4M3FzckhvUDdBUEVYSVE1MXE1UDlPUE9ST1gyVTRySlJ4bHAxTXRnNlA1M1VMWFhRSW1MZEZXRWhoTUFxMUx4VUV2SEt3bVVJeXNzaURfbC14bDVkVmtodW9TS3QyU2F6U1hLVHlVZ2syaTlUOGlDVTZRYXRvQjQtSExlTkppMW9GNXBOSDRkQ1RBYXNLRnpMYmhn?oc=5)
 
 ---
 
@@ -241,6 +281,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBobG1VVE9DQk
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [WHUDAT](https://news.google.com/rss/articles/CBMivwFBVV95cUxOd3dJcWZ6MEkxZlRUTjhCcm5yeXlHakwzUGtwdENUMEtnRkx1enpLdWNRNkp5aDdKTXNIYUpudnlyckxGbXpQc3NhU0JqQlJYYWhSS3BxU01HcU9KRlFRT29fN3lTaUt3eEdFaUpTVlgzRF9PdFo1S2xEWGEweGZZVnpEVEZMNm1YYUJSbU5sdlFueHQ2YWtOM0RacWw5RE1COFlDY2luN1R2OHFMWHNOM2pSQ1NGNzZJZzRJQXZGdw?oc=5)
+
+---
+
+### [Natale e diabete, dai dolci alle porzioni: dalla SID 10 consigli per godersi le feste senza trascurare la glicemia - Sanità Informazione](https://news.google.com/rss/articles/CBMi4AFBVV95cUxONzAwNzRWMVpiUzducEZWNXAzNUNDMDhmbERvOUhpSXlzbk1mQXo0SnFnOE8wS0tDMkxpNUhMZmZxeTdUaUhWeGJTeUkxOTlzVlZTdzRmSVc5aTJ4VEItVk9GWkhUUGNyVXN0NUVfall5QnVzd2ktMDZ4a1d1c2tfbEhTRkZWNjFsckswMVM1U01hMXpacG1vd2oyZE5HUWV3R1hzM2tqZ1Z1bXA2S3p5SWxwcFdBZk8xT2dvRWQwT3UtemF0TkhoZTIycTNaM281eWVrUTJNRDFnNkluVHhjWQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [Sanità Informazione](https://news.google.com/rss/articles/CBMi4AFBVV95cUxONzAwNzRWMVpiUzducEZWNXAzNUNDMDhmbERvOUhpSXlzbk1mQXo0SnFnOE8wS0tDMkxpNUhMZmZxeTdUaUhWeGJTeUkxOTlzVlZTdzRmSVc5aTJ4VEItVk9GWkhUUGNyVXN0NUVfall5QnVzd2ktMDZ4a1d1c2tfbEhTRkZWNjFsckswMVM1U01hMXpacG1vd2oyZE5HUWV3R1hzM2tqZ1Z1bXA2S3p5SWxwcFdBZk8xT2dvRWQwT3UtemF0TkhoZTIycTNaM281eWVrUTJNRDFnNkluVHhjWQ?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [la Repubblica](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRlZ
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Diabetes.co.uk](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5)
-
----
-
-### [‘In the Mouth’ Review: A Charming Black-and-White Oddity Makes a Respectable Case for Agoraphobia](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVibFVCc2VYZ2l0SFFndEROa3J0R3RETVZWWUl4OXF1Z0NIZjlMSXdKV2xZZUFHRVJiSHZGd0JhcmlmZHJrU2Jtd245dmJJRXNsTEFXZjVjTUM2aFdScGJaSGozT2p4UzdZOHg5QmhYdlAzcTlmUGJ5eGY5NUU2enBiYWVSSDQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">agoraphobia</span>
-
-<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
-
-Source: [IndieWire](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVibFVCc2VYZ2l0SFFndEROa3J0R3RETVZWWUl4OXF1Z0NIZjlMSXdKV2xZZUFHRVJiSHZGd0JhcmlmZHJrU2Jtd245dmJJRXNsTEFXZjVjTUM2aFdScGJaSGozT2p4UzdZOHg5QmhYdlAzcTlmUGJ5eGY5NUU2enBiYWVSSDQ?oc=5)
-
----
-
-### [Colin Burgess Stars in IN THE MOUTH, Cory Santilli's Black-and-White Agoraphobia Horror Film Now Available Digitally](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUTFvVUExUDY4VEozS0MxNDJ6bXFUNG5XZ1dNUUdYUkFsMXM5VTRaZjdad3RrYi1ObE01M3dzODlBSE1SaDRwOG5VbjJ5ZkViV29SQlNIRG1uSnRRZkQtckphTXZ1Y0VwRmk4a3AtU1k3MUN3QnRyNGRIVTQyYXNPTWhvRmJrOVNNbHZrWFlZeWxkQzJrRHdjQjZ3X01IVHlwYnJKY3NGdktzTHBoTV9qdS14X1pLZUJLYzJHNXg1bUxpMmRYTGdNblZxMVN3TGoxa1lWeVZ2dmFIdVBkdTdoak50RWZSeDdVR0ZlR05tc1JSV2tBN2J5WVByNA?oc=5)
-
-2026-12-09 <span class="news-indication-tag">agoraphobia</span>
-
-<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
-
-Source: [BroadwayWorld](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUTFvVUExUDY4VEozS0MxNDJ6bXFUNG5XZ1dNUUdYUkFsMXM5VTRaZjdad3RrYi1ObE01M3dzODlBSE1SaDRwOG5VbjJ5ZkViV29SQlNIRG1uSnRRZkQtckphTXZ1Y0VwRmk4a3AtU1k3MUN3QnRyNGRIVTQyYXNPTWhvRmJrOVNNbHZrWFlZeWxkQzJrRHdjQjZ3X01IVHlwYnJKY3NGdktzTHBoTV9qdS14X1pLZUJLYzJHNXg1bUxpMmRYTGdNblZxMVN3TGoxa1lWeVZ2dmFIdVBkdTdoak50RWZSeDdVR0ZlR05tc1JSV2tBN2J5WVByNA?oc=5)
-
----
-
-### [Caramel E150a, curcumine, carmin : les colorants vont de pair avec un risque d'hypertension 39 % plus élevé, selon l'Inserm](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVDVWel9wRDNROW8wVFRHMW5xcUtFeEh4b0pjVFkxVDFEWk80X0V6aFdVMEo1WlgyZ050enVOejZ3ZGdHX1lXTUV1MF81SHpWN3VTS0NtMHVEdnpsM2c2RWJ1UF9TbW9ERjA0UWgzQk8xQWpObmkwelZORV9QVHR0S1J1d29Zb1E2N21kZnZla0VNYlZHUC05X1NCeWYwS1c2REIwc1BNR3hacWpOcW92aXN2SU5Mc0ZkMzVaZFBLLXYzSnFkR3ZrdXBabUczLXNlZWxuRjcxUQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">diabète</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “diabète” → original (approved) indication</span>
-
-Source: [JeChange](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVDVWel9wRDNROW8wVFRHMW5xcUtFeEh4b0pjVFkxVDFEWk80X0V6aFdVMEo1WlgyZ050enVOejZ3ZGdHX1lXTUV1MF81SHpWN3VTS0NtMHVEdnpsM2c2RWJ1UF9TbW9ERjA0UWgzQk8xQWpObmkwelZORV9QVHR0S1J1d29Zb1E2N21kZnZla0VNYlZHUC05X1NCeWYwS1c2REIwc1BNR3hacWpOcW92aXN2SU5Mc0ZkMzVaZFBLLXYzSnFkR3ZrdXBabUczLXNlZWxuRjcxUQ?oc=5)
-
----
-
-### [Diabete, in Puglia sensori per la glicemia a più pazienti e meno burocrazia - Il Tirreno](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMGJJZmhVTElMY0R6Qy1yWWJQRXZWWWp4NjYxbVItUTBDOHRYcjd4aVJEOWs1ektjOVU5OHFvNk5tYVZ4S19yRi1VNmRGWnlSSjE0Tk12SzVJZVFWdVhjeHBTMWktOXFnZ204TDVjY0VWeU5kMWdYWUswVlJ4dHFlaXZ1OHVudXNjR3hhZWNwZEJxRGU1M0JTbGNlZDhKd0NMMFQ5aGZ1ZkJVQ0Njak9Pb0k2VG5LVmN6RHpqUTV6NllPaVFqbW1Zd0EwQVZjNFJJRUNQb3plZzlNMHFmSnNF?oc=5)
-
-2026-12-09 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [Il Tirreno](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMGJJZmhVTElMY0R6Qy1yWWJQRXZWWWp4NjYxbVItUTBDOHRYcjd4aVJEOWs1ektjOVU5OHFvNk5tYVZ4S19yRi1VNmRGWnlSSjE0Tk12SzVJZVFWdVhjeHBTMWktOXFnZ204TDVjY0VWeU5kMWdYWUswVlJ4dHFlaXZ1OHVudXNjR3hhZWNwZEJxRGU1M0JTbGNlZDhKd0NMMFQ5aGZ1ZkJVQ0Njak9Pb0k2VG5LVmN6RHpqUTV6NllPaVFqbW1Zd0EwQVZjNFJJRUNQb3plZzlNMHFmSnNF?oc=5)
-
----
-
-### [Diabete di tipo 2, mangiare in una finestra di nove ore può migliorare il controllo della glicemia - Sanità Informazione](https://news.google.com/rss/articles/CBMizAFBVV95cUxOUkhNUkJfdHhXU1Y3Z0tTUHFudFlrb3VwT2NVQjFYejNJWThWdkhHM3otM2FXbHF4UDdEYk5rUktwUGtrYTAwWnI3NDVLbENhX2dvdnNWRGRrTnIya1lCYVpKc1dlaG13NG9nVlVoaVdLT3J0Y3o3RVFHNTBnbGxXQS0zSjhzUHZlVUJNaXUwUHdweFlNeXMzdzFHeTZzV1NDU3d4LUhqNHVNZnJKVW50MVVtSHBiTk50b1JwZlFsSlZWbVJkamVvQ1hQWjg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [Sanità Informazione](https://news.google.com/rss/articles/CBMizAFBVV95cUxOUkhNUkJfdHhXU1Y3Z0tTUHFudFlrb3VwT2NVQjFYejNJWThWdkhHM3otM2FXbHF4UDdEYk5rUktwUGtrYTAwWnI3NDVLbENhX2dvdnNWRGRrTnIya1lCYVpKc1dlaG13NG9nVlVoaVdLT3J0Y3o3RVFHNTBnbGxXQS0zSjhzUHZlVUJNaXUwUHdweFlNeXMzdzFHeTZzV1NDU3d4LUhqNHVNZnJKVW50MVVtSHBiTk50b1JwZlFsSlZWbVJkamVvQ1hQWjg?oc=5)
 
 ---
 

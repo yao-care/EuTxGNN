@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Amifampridine?">
-<strong>Amifampridine</strong> currently has <strong>17 news articles</strong>, with 2 predicted indications.
+<strong>Amifampridine</strong> currently has <strong>19 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Amifampridine with the lates
 <p><a href="{{ '/drugs/amifampridine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (19)
+
+### [Japan Porphyria Treatment Market | Global Market Forecast](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcHpsbGxzRHoxUGNOTFliWnB1bFBqYmRPSHc4RGVzSUZsVVRkaV9rcU5MOEFxNWlxdmlMelZlb21IamxnZXM3eG9zY1JPdnJ3Sl9xcVpDWWVENFVkQUItMUlQdEFrZC12Yzl0MGpad0poTGVLVVlYMktLNFF6QXNydDRvdm55ekpZWWdCaUFpemR5TndtaFE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcHpsbGxzRHoxUGNOTFliWnB1bFBqYmRPSHc4RGVzSUZsVVRkaV9rcU5MOEFxNWlxdmlMelZlb21IamxnZXM3eG9zY1JPdnJ3Sl9xcVpDWWVENFVkQUItMUlQdEFrZC12Yzl0MGpad0poTGVLVVlYMktLNFF6QXNydDRvdm55ekpZWWdCaUFpemR5TndtaFE?oc=5)
+
+---
 
 ### [First UK patients given new glaucoma laser treatment that takes less than a minute - The Independent](https://news.google.com/rss/articles/CBMisAFBVV95cUxNNkltSXdSbTRVRVdKMWJDTS1ZRDFXNnN4amZXMEtkSkxWUlNyckVMbjRKb3d3SGY3VFFjQnltRDBWN0RabmlKVmd0QkUycWZYOG1lRHpFZ0R2bmNpU0FjVlZfUWw2OVFYTE9yb1RXX1dSdkVUVDB3NjBEMGJySGVVcDRObmhVNF93cFNCV0Y4cnNfWGJVaWNFUlRVOHJsRDNXVGp3ZTd2VXAwZFBQdF91YQ?oc=5)
 
@@ -43,6 +53,16 @@ This page combines the AI-predicted indications for Amifampridine with the lates
 <span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
 
 Source: [The Independent](https://news.google.com/rss/articles/CBMisAFBVV95cUxNNkltSXdSbTRVRVdKMWJDTS1ZRDFXNnN4amZXMEtkSkxWUlNyckVMbjRKb3d3SGY3VFFjQnltRDBWN0RabmlKVmd0QkUycWZYOG1lRHpFZ0R2bmNpU0FjVlZfUWw2OVFYTE9yb1RXX1dSdkVUVDB3NjBEMGJySGVVcDRObmhVNF93cFNCV0Y4cnNfWGJVaWNFUlRVOHJsRDNXVGp3ZTd2VXAwZFBQdF91YQ?oc=5)
+
+---
+
+### [Urine tests may guide porphyria treatment during pregnancy - Porphyria News](https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1NIajVBTlYwU0RkYTlSS3dBYW1aVlJfekN2ZENKU1dhWWsycjEzQW1pY1FSTnN0VEhXTmo0dmxLYmItMGk0X3BTNkJUUWw3WndrTjFZUG9iSEdGZUhubFBHRTVxb2J2bktsMktNUEQzNzdUbzNJS1Y4X19wN3NVTi0xQzlRQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
+
+Source: [Porphyria News](https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1NIajVBTlYwU0RkYTlSS3dBYW1aVlJfekN2ZENKU1dhWWsycjEzQW1pY1FSTnN0VEhXTmo0dmxLYmItMGk0X3BTNkJUUWw3WndrTjFZUG9iSEdGZUhubFBHRTVxb2J2bktsMktNUEQzNzdUbzNJS1Y4X19wN3NVTi0xQzlRQQ?oc=5)
 
 ---
 

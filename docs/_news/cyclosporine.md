@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>46 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>47 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (47)
 
 ### [Boy, 14, gravely-ill in hospital after brain aneurysm ruptured while he was playing soccer - Daily Mail](https://news.google.com/rss/articles/CBMilAFBVV95cUxOeUh2LWUwSV81ekRORnhiVVBfOFZvSjdIOENkLVFPWE9mYU9oc0gwWkI1WUgzRk9NVldENTdsclFkS1E3aTB0ZmtpeGMzQ0dKVjgwREpGRmdaWHZ6XzFfcDZsaVhRdk1vd1dEVWRYd1RoQkVzM1lHNURwaHFJOVo5bTUzZ0hrYkZvMGFEMXY0QmM1dFNt?oc=5)
 
@@ -108,6 +108,16 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMixwJBVV95cU
 <span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
 
 Source: [헬스경향](https://news.google.com/rss/articles/CBMia0FVX3lxTE1rbHdrN3NfZDU0MGxIdjJCYzhkQlpHazZBY1E2WmtwaVN3R2tpdGh4Z3hjT1BINW14VmVEZGJlb3dXSjA1UkRNVE5GdUcwYTdnaGJRR25kdVdFTDNyemNKLUh6NUtvQ29TajRr?oc=5)
+
+---
+
+### [Review Maps Senescence Pathways Across Four Age-Related Eye Diseases](https://news.google.com/rss/articles/CBMimAFBVV95cUxPVDZmeS1MaDVEMXFqMFJ3THdjWkdETlNKSER5Qm9jTlFaaV9XRXJhYVJDOWlKNXJ0US1va1lNUXcxZ0R0NEdqSWUzQWNpVmIyM29GcGpLOHR6cmFFNXVvSkQ2MzlzdkQ0bTRUTzdEODhlbEhFa2M4MWg5WFJ5dFRsT3kyMG92cV85N2F5Q0xsa0pidGZNeEtwZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">eye diseases</span>
+
+<span class="news-basis">Link: “eye diseases” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxPVDZmeS1MaDVEMXFqMFJ3THdjWkdETlNKSER5Qm9jTlFaaV9XRXJhYVJDOWlKNXJ0US1va1lNUXcxZ0R0NEdqSWUzQWNpVmIyM29GcGpLOHR6cmFFNXVvSkQ2MzlzdkQ0bTRUTzdEODhlbEhFa2M4MWg5WFJ5dFRsT3kyMG92cV85N2F5Q0xsa0pidGZNeEtwZw?oc=5)
 
 ---
 

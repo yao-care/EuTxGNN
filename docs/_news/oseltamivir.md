@@ -1,16 +1,99 @@
 ---
-layout: id_redirect
-permalink: /news/oseltamivir/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Oseltamivir News"
+parent: 📰 Health News
 nav_exclude: true
+description: "Health news related to Oseltamivir. 0 predicted indications."
+permalink: /news/oseltamivir/
+last_modified_at: 2026-12-17
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/oseltamivir/">
-<meta http-equiv="refresh" content="0; url=/drugs/oseltamivir/">
-<script>location="/drugs/oseltamivir/"</script>
-<a href="/drugs/oseltamivir/">/drugs/oseltamivir/</a>
-</html>
+
+# Oseltamivir News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Oseltamivir?">
+<strong>Oseltamivir</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Oseltamivir with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: N/A</li>
+</ul>
+<p><a href="{{ '/drugs/oseltamivir/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (2)
+
+### [S3-Leitlinie: Kein routinemäßiges Oseltamivir bei schwerer Influenza-Pneumonie auf der Intensivstation](https://news.google.com/rss/articles/CBMixwFBVV95cUxOTWdpUEROb1ZubVA1VGlsSUNNQkNKUGVOVnFiVzdtOVhSOTBFbVl5S0J0Y2ZWWDJJcllnZ2oyWl9tUTY5MVYtV0lMN3I5VlBHcWxIT2NqVGNmWGZBZW1sSmQ5RXJvTk5yenFXd2VpekdHNmk0dTJCY21HQ01BOHA2X1E1Yll3XzdTWHhrR3VXb05XRE82ZVo0OFdTdVEyeUZaZFhZU3EzckQydWxObkpwdFo0NkVFWGxadlh1b2FOVlE3RmNpemZn?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Oseltamivir</span>
+
+<span class="news-basis">Link: “oseltamivir” → the news mentions this drug</span>
+
+Source: [MedLabPortal](https://news.google.com/rss/articles/CBMixwFBVV95cUxOTWdpUEROb1ZubVA1VGlsSUNNQkNKUGVOVnFiVzdtOVhSOTBFbVl5S0J0Y2ZWWDJJcllnZ2oyWl9tUTY5MVYtV0lMN3I5VlBHcWxIT2NqVGNmWGZBZW1sSmQ5RXJvTk5yenFXd2VpekdHNmk0dTJCY21HQ01BOHA2X1E1Yll3XzdTWHhrR3VXb05XRE82ZVo0OFdTdVEyeUZaZFhZU3EzckQydWxObkpwdFo0NkVFWGxadlh1b2FOVlE3RmNpemZn?oc=5)
+
+---
+
+### [Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial - The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFBpY292NzBuQnhINzJheXVQZzdEM0tGMjFXTTlGX2JKNExsdXYyX2FFcTBHRHRrZkF6X1JoOUZXMGZoUDhsTEpnNFIyV2g2QUxOaHUxZTZHRkd3VlVvQV9XcTJMcFEtc3loOHBsMjJ1UW42OGVrTE15cEs5aXFWOEhxSDl0VmVNM3Bn?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Oseltamivir</span>
+
+<span class="news-basis">Link: “oseltamivir” → the news mentions this drug</span>
+
+Source: [The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFBpY292NzBuQnhINzJheXVQZzdEM0tGMjFXTTlGX2JKNExsdXYyX2FFcTBHRHRrZkF6X1JoOUZXMGZoUDhsTEpnNFIyV2g2QUxOaHUxZTZHRkd3VlVvQV9XcTJMcFEtc3loOHBsMjJ1UW42OGVrTE15cEs5aXFWOEhxSDl0VmVNM3Bn?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

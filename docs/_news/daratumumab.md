@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Daratumumab. 0 predicted indications."
 permalink: /news/daratumumab/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-17
 ---
 
 # Daratumumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Daratumumab?">
-<strong>Daratumumab</strong> currently has <strong>1 news articles</strong>, with 0 predicted indications.
+<strong>Daratumumab</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Daratumumab with the latest 
 <p><a href="{{ '/drugs/daratumumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Decitabine-induced CD38 upregulation augments daratumumab activity in xenograft T-cell acute lymphoblastic leukemia](https://news.google.com/rss/articles/CBMiX0FVX3lxTE05SjlhbXBsTlpsTFlYV2l3N1lmTGFIeERlUHZaWGRNeXhseXlLVWNYM2xuZENneE43NjZpYkRvbDNWWTRpVXpCRTczMmV3MDFlQ0c3OUJlSGNKZHFucDRB?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Daratumumab</span> <span class="news-drug-tag">Decitabine</span>
+
+<span class="news-basis">Link: “daratumumab” → the news mentions this drug</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE05SjlhbXBsTlpsTFlYV2l3N1lmTGFIeERlUHZaWGRNeXhseXlLVWNYM2xuZENneE43NjZpYkRvbDNWWTRpVXpCRTczMmV3MDFlQ0c3OUJlSGNKZHFucDRB?oc=5)
+
+---
 
 ### [Vincent Rajkumar: AQUILA Trial Shows Overall Survival Advantage With Daratumumab in Smoldering Myeloma](https://news.google.com/rss/articles/CBMic0FVX3lxTE45bUpxeE16MVNKeVJrYzZyRzlyak9VTWIwcnoxcFJKUEtSbTRRWnluRklBb1V0ek9SMmRvZTRvQ0R5TlZ6LUdVVXY1aVhVdXVsMHdnWDM3S2F5bllkcmUxVjZQZlRoRVJMVjJmcC1UZDdwMDg?oc=5)
 
