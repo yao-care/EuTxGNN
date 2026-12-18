@@ -3,9 +3,9 @@ layout: default
 title: "asma (asthma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about asma (asthma). 16 articles, 3 related drugs."
+description: "Health news about asma (asthma). 17 articles, 3 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # asma (asthma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about asma (asthma)?">
-<strong>asma (asthma)</strong> currently has <strong>16 news articles</strong> and 3 related drugs.
+<strong>asma (asthma)</strong> currently has <strong>17 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “asma” and lists the 
 </ul>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [Hisopos nasales identifican dos subtipos de asma infantil asociados con virus - Lab Medica en Español](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNc1p5MVNMMVNISFNzaXdiclpFcWlUQkF1bTdEbXRoZGUyMGhDWXVfcWZmZEtnUmRlSU9jbUNrbzMydDA0VFA5YjZ2RkRzQkZzM0hsSl80Y21aU25pdDVDQmNuQUo0ZndiUTN2SnFBU1BqZ2RQam5TTEJ1MDI0SWtldmhkTXJwU2lhVXdCZ3BuYjNKYm1DNzktVG9CbjQ1am52S3pqTGZNeVo5ZU5sbWsxeDRONmZ2dGhwVzRod29OSXFodm1sWFlieFJJd2oyZTNyM2s3RHRBS1R4ZkZjTkdNQ1l30gHrAUFVX3lxTE9KVUk5YkotZWRTM1IxSzBTcmg3YUhqWkdoN0hHYWZ0eDNNX1RPbmo1VGlVMk5Qcy1XWGd2VVZ4dWxZYkpvNFhPVUtIZHZzRHRZaFJidzhpZjdpMzlwUV9vdHZKTm5VV0xJVi1HVE9RRzY5NUFjOWd5NDRaTW9PV2wzaVRzRzVfQWtIZHF5SklnYWVub1VQTGV2TVU4VkY3WEtPYWtiV0tkbk9pWGM2YzE2dDk1bzNHYzJMZEFONEJiRjZIbDhtN2lRMjVjekFzbDRhajI3ODFkaE9la0JpVnBqZW1jVG1BWGoxWlk?oc=5)
+
+2026-12-17
+
+Source: [Lab Medica en Español](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNc1p5MVNMMVNISFNzaXdiclpFcWlUQkF1bTdEbXRoZGUyMGhDWXVfcWZmZEtnUmRlSU9jbUNrbzMydDA0VFA5YjZ2RkRzQkZzM0hsSl80Y21aU25pdDVDQmNuQUo0ZndiUTN2SnFBU1BqZ2RQam5TTEJ1MDI0SWtldmhkTXJwU2lhVXdCZ3BuYjNKYm1DNzktVG9CbjQ1am52S3pqTGZNeVo5ZU5sbWsxeDRONmZ2dGhwVzRod29OSXFodm1sWFlieFJJd2oyZTNyM2s3RHRBS1R4ZkZjTkdNQ1l30gHrAUFVX3lxTE9KVUk5YkotZWRTM1IxSzBTcmg3YUhqWkdoN0hHYWZ0eDNNX1RPbmo1VGlVMk5Qcy1XWGd2VVZ4dWxZYkpvNFhPVUtIZHZzRHRZaFJidzhpZjdpMzlwUV9vdHZKTm5VV0xJVi1HVE9RRzY5NUFjOWd5NDRaTW9PV2wzaVRzRzVfQWtIZHF5SklnYWVub1VQTGV2TVU4VkY3WEtPYWtiV0tkbk9pWGM2YzE2dDk1bzNHYzJMZEFONEJiRjZIbDhtN2lRMjVjekFzbDRhajI3ODFkaE9la0JpVnBqZW1jVG1BWGoxWlk?oc=5)
+
+---
 
 ### [Asthma-COPD Overlap Driven by Race and Residence](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUxLODg2clBrSlk0WmVJNWVjSW1tZS1pT3I3dnA4YXYtaXl0dDlDQks0ZW45eURoWk43UnoxTmw4YUE5VlVOSTdXbXh1UjlGQUkxdmZLRnFSOTdySnI0N1h5RXNBcGJZSFdqdjlSQmNPeEUwN2hNeng5ZXBKVzNjRnBLU1JqSzgzaE9tU3JJbjUxNC04MllhY1l5aw?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Schlaganfall (stroke) News"
+title: "ictus (stroke) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Schlaganfall (stroke). 50 articles, 1 related drugs."
+description: "Health news about ictus (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
-# Schlaganfall (stroke) News
+# ictus (stroke) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Schlaganfall (stroke)?">
-<strong>Schlaganfall (stroke)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about ictus (stroke)?">
+<strong>ictus (stroke)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Schlaganfall” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “ictus” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,22 @@ This page brings together the latest health news about “Schlaganfall” and li
 </div>
 
 ## Related News (50)
+
+### [Prevenir un infarto o un ictus: lo que dice la guía americana de 2026](https://news.google.com/rss/articles/CBMimAFBVV95cUxQekhad3R3NElya2E2QUFoVVVpMmVENFFIYmU4bHdYd3VEcEZLRy00Zl8wWWtZX1pYeTdyUmNaX2RPZEgzMkhtUWhvdkx0VC1GXy1RdWlDajJ0MkVQM1pJSVRZTWZOVHRyelVnTm53R29iby0tS0h6cjNTUmIxR0NDY0ZCWEFvRUJEcGo4dWxkZzZQRzVNcEljag?oc=5)
+
+2026-12-18
+
+Source: [CardioTeca](https://news.google.com/rss/articles/CBMimAFBVV95cUxQekhad3R3NElya2E2QUFoVVVpMmVENFFIYmU4bHdYd3VEcEZLRy00Zl8wWWtZX1pYeTdyUmNaX2RPZEgzMkhtUWhvdkx0VC1GXy1RdWlDajJ0MkVQM1pJSVRZTWZOVHRyelVnTm53R29iby0tS0h6cjNTUmIxR0NDY0ZCWEFvRUJEcGo4dWxkZzZQRzVNcEljag?oc=5)
+
+---
+
+### [Starke Temperaturstürze erhöhen das Risiko von Gesichtslähmung und Schlaganfall.](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRnY5YUlGTlZUOHltcnVjaUhyUFU4bFhnQ2NoQ2NQcVAzUzI4LVFoZk0zTVhuMWdJYjFWSDBrSGN3RGczLWdiUDJRZGdwbHB3dzVfSDRvV0ZQTzdITGlxRVQxbWFEUjd5OW0tMEhMWTN3QWFBa2xEbnFodGhRLXBWLU5CSQ?oc=5)
+
+2026-12-18
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRnY5YUlGTlZUOHltcnVjaUhyUFU4bFhnQ2NoQ2NQcVAzUzI4LVFoZk0zTVhuMWdJYjFWSDBrSGN3RGczLWdiUDJRZGdwbHB3dzVfSDRvV0ZQTzdITGlxRVQxbWFEUjd5OW0tMEhMWTN3QWFBa2xEbnFodGhRLXBWLU5CSQ?oc=5)
+
+---
 
 ### [Studie der Universität Edinburgh: Herzinfarkt und Schlaganfall kündigen sich oft 30 Jahre vorher an](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVVKQU1VVW80V295aE1ha1JKSXJPTE04NGhKSXh3RHZKSE5LTERYUXZQbjV0MGRVWEFUVTJhQ3ZYb1MxQUNwd1hoQVpIR2h2UDREX0RiRjcxLWVpLUxrbkx1R0lsaDg3MEVDRUVpNzA1VzVwWUYxZUNMSVJqSUFUSVo3REljTnM3SkJZdkNueVlDV0JMNk1TRGMyS1N4cGFsLTNQR3l3?oc=5)
 
@@ -69,6 +85,14 @@ Source: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiyAFBVV9
 2026-12-15
 
 Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd2ZKbU9SZ3dGRFVDcWZrWXRwVGw1NjFKMENwQXI4X2IzN0p2ajNsTTBKNUd0cFZNVHZ5a04tVWhnUFJ6MU1BaHRfa0F4NDlxUFFRVEwwd0NvS183U0JSNkttbUZhMGJLaU5mam16VkIxOWtKRnZERDU2Z2FpNi1ISG9vdnotUlNPQmpQN2RldTdZZDhtS2tYcEZrbzFQZFlkdkw3X0RsLVVxdw?oc=5)
+
+---
+
+### [Herpes Zoster e cuore: la vaccinazione può ridurre i rischi cardiovascolari nei pazienti più fragili](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdHRIdFk0UjhiT0NoUFBSeGZ5ZHY3S0E1U04wMnJBU1dmazltYU5pSVpYQS1uRF9BOEphdnAxUGZQa0c0Z2F4WGV4Ui1jd3VNTjF4SHNyY1RRQmxlRFI0dWNoc0U3SXZMVkVTWmdsazFKUllKdkJkS18tZkpfbDBQZmZfN0EwekdsbERHM0RubEZSaFk0bFV6cU9wUmVLSW9UWTNTNjIySDVsYVFEa28wM0RVSHh5SDJDdjA1MW5vWGJCM2p2MkUzeGhEVzFlVm1jaGp2Mw?oc=5)
+
+2026-12-15
+
+Source: [insalutenews.it](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdHRIdFk0UjhiT0NoUFBSeGZ5ZHY3S0E1U04wMnJBU1dmazltYU5pSVpYQS1uRF9BOEphdnAxUGZQa0c0Z2F4WGV4Ui1jd3VNTjF4SHNyY1RRQmxlRFI0dWNoc0U3SXZMVkVTWmdsazFKUllKdkJkS18tZkpfbDBQZmZfN0EwekdsbERHM0RubEZSaFk0bFV6cU9wUmVLSW9UWTNTNjIySDVsYVFEa28wM0RVSHh5SDJDdjA1MW5vWGJCM2p2MkUzeGhEVzFlVm1jaGp2Mw?oc=5)
 
 ---
 
@@ -405,30 +429,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMiigFBVV95cUxNdTNJUEE
 2026-12-10
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMiggFBVV95cUxQY2stcDViWG1zM3FlOXU5dl96UWxPbUFxbl9pbFVRTUlVRHo0NTJNd2JPSHpWeDBySW4xYVB0MkJ4dElWRkctaHNwYlhZREVpVFB3czFQLXZyVzV4R3FkcFhmV1dhdndxSG16NFVzVE9DOVkyUzhzMklIeHNEc0dDbXd3?oc=5)
-
----
-
-### [I had a stroke at 39. My toddler helped me learn to speak again - The Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxOT29wM2FnV3hCTTVNUzdWRmtmWXNYMk5YWFJEZEo4SzUtMUpGdG1kVU1rQmJNOWN1bTBiQ1dXWU5VM2E0SDRRWnJpeGhfaTBva0JYa1BsY19WVjR5X2JvYkhNSzNUYXFZRW8tSGxxalZFa3FnTDR2RktUSWY2dEdybDQ2N0lyTk95aUVucTQ3dmVJZw?oc=5)
-
-2026-12-10
-
-Source: [The Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxOT29wM2FnV3hCTTVNUzdWRmtmWXNYMk5YWFJEZEo4SzUtMUpGdG1kVU1rQmJNOWN1bTBiQ1dXWU5VM2E0SDRRWnJpeGhfaTBva0JYa1BsY19WVjR5X2JvYkhNSzNUYXFZRW8tSGxxalZFa3FnTDR2RktUSWY2dEdybDQ2N0lyTk95aUVucTQ3dmVJZw?oc=5)
-
----
-
-### [Stroke explained: warning signs, risk factors and prevention (WHO) - Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTF3NXhfM2pHaXcxa3BtcTFGanhRNkl5WVJmTlplSUZtejF6SG5xRnFLd05BSTJwMUFZZVVHdWdWeXpBYm5VTndQVEJRZ3BiR3VHWXNWSVM4QlZDQXhRQWIzU0tTUExrRmlXdm91a0lhNTBPRXNwRS15WG5JSWV3ak1MczNvSjMxUDJVRnoxMEgtcVRFenZwWFlMbEZ1d3M?oc=5)
-
-2026-12-10
-
-Source: [Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTF3NXhfM2pHaXcxa3BtcTFGanhRNkl5WVJmTlplSUZtejF6SG5xRnFLd05BSTJwMUFZZVVHdWdWeXpBYm5VTndQVEJRZ3BiR3VHWXNWSVM4QlZDQXhRQWIzU0tTUExrRmlXdm91a0lhNTBPRXNwRS15WG5JSWV3ak1MczNvSjMxUDJVRnoxMEgtcVRFenZwWFlMbEZ1d3M?oc=5)
-
----
-
-### [El Hospital Brigham and Women's y su triple analítica de sangre que detecta el riesgo de infarto o ictus hasta 30 años antes](https://news.google.com/rss/articles/CBMi-wFBVV95cUxONWlHaEFVV1VNZ242S1dhMjdwYXlVR0djOHA0UDJUOU9iTW0xTmhZRlBqM0tHcHhCVXcyYldZU0NYQU5YVVNHZnowV3kxalN3YktPRDJxTjZSNWlNNlF6NHpYeFU4T2QtMUF1SUxrSDhDTFZIZFBiVk1DczhEb2NQNUduckF1MU91WHhLSzZTMUUwc1RIMFhoYVJVd0VQRkVnd2ZBUHl0Rl9sWXlUZW95UndZaktFQVp4N0JCZlN4UWlOZkdPbXdLSWFzdERGZnJpTnYzZ2lHNnRJOU1VM3ZFamZiOS1qLVlQVWptOVZTZ19Pek1xVkRMaFN4QQ?oc=5)
-
-2026-12-09
-
-Source: [MONCLOA.COM](https://news.google.com/rss/articles/CBMi-wFBVV95cUxONWlHaEFVV1VNZ242S1dhMjdwYXlVR0djOHA0UDJUOU9iTW0xTmhZRlBqM0tHcHhCVXcyYldZU0NYQU5YVVNHZnowV3kxalN3YktPRDJxTjZSNWlNNlF6NHpYeFU4T2QtMUF1SUxrSDhDTFZIZFBiVk1DczhEb2NQNUduckF1MU91WHhLSzZTMUUwc1RIMFhoYVJVd0VQRkVnd2ZBUHl0Rl9sWXlUZW95UndZaktFQVp4N0JCZlN4UWlOZkdPbXdLSWFzdERGZnJpTnYzZ2lHNnRJOU1VM3ZFamZiOS1qLVlQVWptOVZTZ19Pek1xVkRMaFN4QQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Fosaprepitant. 10 predicted indications."
 permalink: /news/fosaprepitant/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Fosaprepitant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Fosaprepitant?">
-<strong>Fosaprepitant</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Fosaprepitant</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Fosaprepitant with the lates
 <p><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Florida Leprosy Cases Surge: Brevard County Leads Amid Declining Vaccination Rates - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNmRSWXBTd2NWdGIzNF81Z3VINXc5eGNlV09LRHhvVDRzSkxqUENlT3BHRHJfZEl2WmRzUHc2VWVyZXZOUlczV2JGRjR4ZHhlN2RmbVpmQ01MZ0IyZ2NTbklXS205WkUtTjVra2lnbXUzSDVmWDhsT1Fud1E5MXBmZGpud3MwSU85cWhnNEFJR3pibVpJZXFLcjN0U0hoR1hfV3BfVkZNNlVzQ0RMdkI3dF8zN2E4QjZ1bVhKMXJOQlVVTnBWdVFkYXBhYnJOQUxiSFkxU25kOWlHUVU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNmRSWXBTd2NWdGIzNF81Z3VINXc5eGNlV09LRHhvVDRzSkxqUENlT3BHRHJfZEl2WmRzUHc2VWVyZXZOUlczV2JGRjR4ZHhlN2RmbVpmQ01MZ0IyZ2NTbklXS205WkUtTjVra2lnbXUzSDVmWDhsT1Fud1E5MXBmZGpud3MwSU85cWhnNEFJR3pibVpJZXFLcjN0U0hoR1hfV3BfVkZNNlVzQ0RMdkI3dF8zN2E4QjZ1bVhKMXJOQlVVTnBWdVFkYXBhYnJOQUxiSFkxU25kOWlHUVU?oc=5)
+
+---
+
+### [Leprosy - Transmission, Bacteria, Treatment](https://news.google.com/rss/articles/CBMiZkFVX3lxTE90bGVkVjF2ZG1Wd19zaTE0ZkN6OWhwdHRZazdCY1VnaFBvVW9OeTdXbnRudXFEak5UaUxVNEg1TXFlUklGQzJRaTAyd0MzS0tOTk0weW81Z0Nna19WTlBUbUxIQzM5dw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiZkFVX3lxTE90bGVkVjF2ZG1Wd19zaTE0ZkN6OWhwdHRZazdCY1VnaFBvVW9OeTdXbnRudXFEak5UaUxVNEg1TXFlUklGQzJRaTAyd0MzS0tOTk0weW81Z0Nna19WTlBUbUxIQzM5dw?oc=5)
+
+---
 
 ### [Seven Cases Show Thoracic Hydatid Disease’s Varied Imaging Patterns](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZy0zaW5oajdaWTJ4eEpmUmtrQ01VVFNLb0RpTHByN252T0RmaDdZUGk3MmlObVRjQlJSUDJhNVE0N2RZbi1xUTVab1IxeGhQX3hrWFZVX28zM3N0OFJzdFp6SjQ4dU95UG5FYzBYMnFsanJ2NUhWNHdxY2kwWVVoR1RDWW1aaWFsMm5wVE9OcGJnMUVGUVE?oc=5)
 

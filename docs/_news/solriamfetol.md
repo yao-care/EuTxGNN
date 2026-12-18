@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Solriamfetol. 10 predicted indications."
 permalink: /news/solriamfetol/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Solriamfetol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Solriamfetol?">
-<strong>Solriamfetol</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
+<strong>Solriamfetol</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,97 @@ This page combines the AI-predicted indications for Solriamfetol with the latest
 <p><a href="{{ '/drugs/solriamfetol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Alia Bhatt on ADHD after motherhood: Why symptoms can become harder to manage after childbirth - The Indian Express](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQzlYVlI5MlNtNnVKV0JSa0pHc3ZTTlJCdW4yWVlwa0d5LXpuQ0dzR3lqSkJ5U05WQmZCWUZ0MzVTUkZxcDFRb2dkZXhzdGVKWlhNaF9Xa2hFWGpDeGdyeERXbk4wRGFrODh1ZWZBVUIzdnZVbFlOTmkyTmJCeURzbkNoem42OUNIeEtBQlB0NnBXZ203a2VLY08ySnJqZTRwZGl5a3JSaG5lQmMycTExT3Eta0pHaUlCTU800gHCAUFVX3lxTFBoQ1NkZjl4REdQOHdQMy1LcW9IUEFJOGgyUnkzMDJGTEFCUmY5elYyV0Zmdm1yaWlOVGxfTjlnUjBEY0xiMEhwRDVMS1ZQOXIxUDdJSVllYVRfZTQwakVWLURkemtXMDBObDE2ZmJYZWRSNGNUZDVuME5YbnNES05zUkNWeVc1X1VUR0hVRWJUa0V2SWZMS2lCbHpiNTdtZ2g3MVlMdm1VaFlocGQwSF9HcmFnRzRjSWUzR2hNX0pyMFFn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQzlYVlI5MlNtNnVKV0JSa0pHc3ZTTlJCdW4yWVlwa0d5LXpuQ0dzR3lqSkJ5U05WQmZCWUZ0MzVTUkZxcDFRb2dkZXhzdGVKWlhNaF9Xa2hFWGpDeGdyeERXbk4wRGFrODh1ZWZBVUIzdnZVbFlOTmkyTmJCeURzbkNoem42OUNIeEtBQlB0NnBXZ203a2VLY08ySnJqZTRwZGl5a3JSaG5lQmMycTExT3Eta0pHaUlCTU800gHCAUFVX3lxTFBoQ1NkZjl4REdQOHdQMy1LcW9IUEFJOGgyUnkzMDJGTEFCUmY5elYyV0Zmdm1yaWlOVGxfTjlnUjBEY0xiMEhwRDVMS1ZQOXIxUDdJSVllYVRfZTQwakVWLURkemtXMDBObDE2ZmJYZWRSNGNUZDVuME5YbnNES05zUkNWeVc1X1VUR0hVRWJUa0V2SWZMS2lCbHpiNTdtZ2g3MVlMdm1VaFlocGQwSF9HcmFnRzRjSWUzR2hNX0pyMFFn?oc=5)
+
+---
+
+### [Diet, supplements, and ADHD: What helps, what doesn't, and what matters most - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMitAFBVV95cUxNd1dfbk1mZm85VTJTeFhVcnBlb0VYMHNyaW9UeHZKR1FTUkRzczFUdElYNW83TVdLdXU1VGhBQ3FxOVFnVWpBWWFXZjF5aUZoTFJMaG1vbVpwdno2V0lNeGp0Y0xnV1ktZFZzY3YzalRkSFVEWTI0aF9QY0NsRHM2VGFLaWV2M0tkNWJnd1dyYzNCOTgyQklaSUcwSFJUY0NNLUZGYXF1ei1CS09pWEtnTTV0dXk?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMitAFBVV95cUxNd1dfbk1mZm85VTJTeFhVcnBlb0VYMHNyaW9UeHZKR1FTUkRzczFUdElYNW83TVdLdXU1VGhBQ3FxOVFnVWpBWWFXZjF5aUZoTFJMaG1vbVpwdno2V0lNeGp0Y0xnV1ktZFZzY3YzalRkSFVEWTI0aF9QY0NsRHM2VGFLaWV2M0tkNWJnd1dyYzNCOTgyQklaSUcwSFJUY0NNLUZGYXF1ei1CS09pWEtnTTV0dXk?oc=5)
+
+---
+
+### [On ADHD Medication & Addiction](https://news.google.com/rss/articles/CBMid0FVX3lxTE4yVnFmR2w2QW1NdGVMZ2NOSjhmaUtpLXlrWUlWSUxTSl8zNXNxS3FLVl9HbVVjem1HSjY5NFR5ZzF3dkM1WmxVTHd3LUMwZXM5bkd2RGJLdU9NVHRzVEpVZjcyaFhpdU02cnF5UmVseThJd0RtNWtr?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [ADDitude](https://news.google.com/rss/articles/CBMid0FVX3lxTE4yVnFmR2w2QW1NdGVMZ2NOSjhmaUtpLXlrWUlWSUxTSl8zNXNxS3FLVl9HbVVjem1HSjY5NFR5ZzF3dkM1WmxVTHd3LUMwZXM5bkd2RGJLdU9NVHRzVEpVZjcyaFhpdU02cnF5UmVseThJd0RtNWtr?oc=5)
+
+---
+
+### [When Dopamine Is a Drug: The Link Between ADHD and Behavioral Addictions](https://news.google.com/rss/articles/CBMieEFVX3lxTE5VaGk5TjJPdy16bTlNREZMaDlCUXZYbW1rMUUwczg1eFY1QVF2REpfSnJJZ1RPeHVRaDR2TFFNOVJ3S25NOEtKaURuWGZUMXFCaGllQ1dwM2hXeDVGZEJsYzNtS3FkTFhBeHJFemRCN3dxVmJTa1NKcw?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Dopamine</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [ADDitude](https://news.google.com/rss/articles/CBMieEFVX3lxTE5VaGk5TjJPdy16bTlNREZMaDlCUXZYbW1rMUUwczg1eFY1QVF2REpfSnJJZ1RPeHVRaDR2TFFNOVJ3S25NOEtKaURuWGZUMXFCaGllQ1dwM2hXeDVGZEJsYzNtS3FkTFhBeHJFemRCN3dxVmJTa1NKcw?oc=5)
+
+---
+
+### [What to know about new ADHD medication](https://news.google.com/rss/articles/CBMib0FVX3lxTE9nc3ZUVFVfYWpfU3YwcVdOVzdMMmwxaFVCSmdrZ28zb2dBZmNJbC1sc20yYkpsQ09VZHVmd1lfU0ZZVVVydlkyZDY3ODFTbUFrQzhVYzFWb3VJSkRzdElPQUozMlJZWE5IWU10eTY4VQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [WBUR](https://news.google.com/rss/articles/CBMib0FVX3lxTE9nc3ZUVFVfYWpfU3YwcVdOVzdMMmwxaFVCSmdrZ28zb2dBZmNJbC1sc20yYkpsQ09VZHVmd1lfU0ZZVVVydlkyZDY3ODFTbUFrQzhVYzFWb3VJSkRzdElPQUozMlJZWE5IWU10eTY4VQ?oc=5)
+
+---
+
+### [When Autism and ADHD Overlap: Recognizing and Treating Both](https://news.google.com/rss/articles/CBMirAFBVV95cUxNbGlnTlpNYTZRczdkQzZsNG15QUs5M3RiT3RrM2FjYUYyVmZrdzE2dnM1RWFPVUM3SnVVbzRTdGF6c29WVGswNkl6MkdrYTdDcHVtMFRKWG9EX1QxTG40ZUk0bWc0YnNIVGNjWDFUMHU3M2pPM2ZNbnZLQjBTX0JUT21IMUtzOTRtYnJDNXJOQkpOblhtWVE1akJ6bzVKbTJiRnk4em02WF9saFFt?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxNbGlnTlpNYTZRczdkQzZsNG15QUs5M3RiT3RrM2FjYUYyVmZrdzE2dnM1RWFPVUM3SnVVbzRTdGF6c29WVGswNkl6MkdrYTdDcHVtMFRKWG9EX1QxTG40ZUk0bWc0YnNIVGNjWDFUMHU3M2pPM2ZNbnZLQjBTX0JUT21IMUtzOTRtYnJDNXJOQkpOblhtWVE1akJ6bzVKbTJiRnk4em02WF9saFFt?oc=5)
+
+---
+
+### [‘ADHD Simulator’ Shows What Everyday Life With ADHD Can Feel Like - International Business Times](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrd1JwU2VSSjNWOE1fdUkwV0NERUNOeWRYV1VYYy1vVURnOXVWMHFDUDNWbGZjN0lhdm1kanRPQnlCQUJkbDVEbDN3M1NNU2ZybTdCbUJmQWNHeEpKWURDcWlTbnp2WjQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [International Business Times](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrd1JwU2VSSjNWOE1fdUkwV0NERUNOeWRYV1VYYy1vVURnOXVWMHFDUDNWbGZjN0lhdm1kanRPQnlCQUJkbDVEbDN3M1NNU2ZybTdCbUJmQWNHeEpKWURDcWlTbnp2WjQ?oc=5)
+
+---
+
+### [X Factor’s Janet Devlin ENGAGED to secret boyfriend as she finds happiness after booze battle and ADHD diagnosis - The Sun](https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ1AzOUs5WWNhZk9yZ1RoWUMtNExuWXIwbXB4ZnpXLU91UExsUUpTVkE2STNSd1ZaOGpVRXVfeHlqYkFKUFhLLW9DOTQ5aHNKZkNtcVdaTERkODE2VmFjVVJLdTFxZTR5WWZneFcyZFFpb2F6MlNsRUk2QkYwcW85OXpMRGpRWWVPOV9EWUpJWQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ1AzOUs5WWNhZk9yZ1RoWUMtNExuWXIwbXB4ZnpXLU91UExsUUpTVkE2STNSd1ZaOGpVRXVfeHlqYkFKUFhLLW9DOTQ5aHNKZkNtcVdaTERkODE2VmFjVVJLdTFxZTR5WWZneFcyZFFpb2F6MlNsRUk2QkYwcW85OXpMRGpRWWVPOV9EWUpJWQ?oc=5)
+
+---
+
+### ['Finding the right support can make all the difference': AutismCare and ADHD Now open Cork city clinic - echo live](https://news.google.com/rss/articles/CBMiYEFVX3lxTE12MUhtYjBqZnVyamF4aThIVWdxcnhQUWZtRE9xRGZkNTJMTzREemtESFJYUUZLUTBDdXZUZ3hNLUd1ZjV1Rk1tZ2dILWFxU21IRGtYWnpqeGRzV1AtMFE1bw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [echo live](https://news.google.com/rss/articles/CBMiYEFVX3lxTE12MUhtYjBqZnVyamF4aThIVWdxcnhQUWZtRE9xRGZkNTJMTzREemtESFJYUUZLUTBDdXZUZ3hNLUd1ZjV1Rk1tZ2dILWFxU21IRGtYWnpqeGRzV1AtMFE1bw?oc=5)
+
+---
 
 ### [The popular idea of ‘masked’ autism and ADHD doesn’t add up](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
 
@@ -451,86 +541,6 @@ Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/art
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
 
 Source: [ADDitude](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uOVVPekZxYjF3Y2U3aTJaYWJEdzlWeEhpMU9wVEdJUnRGcXBBaERTTDQtMHdfUllPRlFCLW9xWEFCZXJDeTBIbFY4dDVIM2ZnRVNSbFhsRnYzQ3hrVHZfU2dYZjNuRkZm?oc=5)
-
----
-
-### [Undiagnosed ADHD may lead to illicit drug use - Experts - Sinar Daily](https://news.google.com/rss/articles/CBMisAFBVV95cUxPQW1oR01ySDdXYW1qY0ROQnpZZGYyZnF0OTdjbVViY0F5aWZpTUIxSHE5UXZUa1Rsc0FUa0pKT0VaYjBnd2VlMVJLb3A4LW9yWlBTMXZmQWEzMXZpaDZxajMwRU5LZExqQzRFZi1pckhhRGRYTmdoUV9uWGZDTTgtemk2bGNoWmp4UFZWM2hnY0xqTWRJOFhrbXktbXdPX0VjZDc4TEw1S1hLSlFUclI4ZQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [Sinar Daily](https://news.google.com/rss/articles/CBMisAFBVV95cUxPQW1oR01ySDdXYW1qY0ROQnpZZGYyZnF0OTdjbVViY0F5aWZpTUIxSHE5UXZUa1Rsc0FUa0pKT0VaYjBnd2VlMVJLb3A4LW9yWlBTMXZmQWEzMXZpaDZxajMwRU5LZExqQzRFZi1pckhhRGRYTmdoUV9uWGZDTTgtemk2bGNoWmp4UFZWM2hnY0xqTWRJOFhrbXktbXdPX0VjZDc4TEw1S1hLSlFUclI4ZQ?oc=5)
-
----
-
-### [ADHD drugs in pregnancy not linked to neurodevelopmental disorders in children, Nordic study finds - Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbElfOHFDYl91RnpnT2tqUmNielpXbWQwblM3Wmt6ZzNwR2g4eGJTQnc1Ym0yM3ZncFZORWlhckRSckcyUU9tZTF6ZEJiZ3RsaHRqS0dvdlNHOUtNelVXeHc3Yk91N0JiR285a0FmOVV1NGMzN0I3bkZwQWZtWklYd2pRSE50LXNEb3ppSVFuRHN3OVNucE0xWU5OLWdPUjVtRXc2RzV0ZDlYZGRyT2ctaFIydXJQcWtEWDFiOWJNWnMzcTZrT1k5RjNkWGNwUk1ZdE9jNll1OFFqOVFyMVE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbElfOHFDYl91RnpnT2tqUmNielpXbWQwblM3Wmt6ZzNwR2g4eGJTQnc1Ym0yM3ZncFZORWlhckRSckcyUU9tZTF6ZEJiZ3RsaHRqS0dvdlNHOUtNelVXeHc3Yk91N0JiR285a0FmOVV1NGMzN0I3bkZwQWZtWklYd2pRSE50LXNEb3ppSVFuRHN3OVNucE0xWU5OLWdPUjVtRXc2RzV0ZDlYZGRyT2ctaFIydXJQcWtEWDFiOWJNWnMzcTZrT1k5RjNkWGNwUk1ZdE9jNll1OFFqOVFyMVE?oc=5)
-
----
-
-### [Multiple System Atrophy Market Outlook 2036: Growth Trends,](https://news.google.com/rss/articles/CBMimAFBVV95cUxPdnZ0bTVwNHZLWThIWVNQeHBKRENLQWdYTi1pRi1CZDVaUEN2WkJuSFpCY1ZOcUppRUZfUmY0VTFZQ2dDZURsRjYzanBRVG8wdDZVWWJRXzE2b0ZZdVhvZ1VuczhJb3NKWFA2bUFBVVpMRHhHV3FoR1dTOUQyLVB5NXRqSmFySTg4Z1Rqdy02UnpnMFdxY0dUSw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">multiple system atrophy</span>
-
-<span class="news-basis">Link: “multiple system atrophy” → predicted indication “multiple system atrophy” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPdnZ0bTVwNHZLWThIWVNQeHBKRENLQWdYTi1pRi1CZDVaUEN2WkJuSFpCY1ZOcUppRUZfUmY0VTFZQ2dDZURsRjYzanBRVG8wdDZVWWJRXzE2b0ZZdVhvZ1VuczhJb3NKWFA2bUFBVVpMRHhHV3FoR1dTOUQyLVB5NXRqSmFySTg4Z1Rqdy02UnpnMFdxY0dUSw?oc=5)
-
----
-
-### [Why Alterity Therapeutics (ASX:ATH) is seeking a path to fund its Phase 3 trial in multiple system atrophy](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMUgwT21CVW50cXpIUlA0MFVhRzl2RUp1OXcxZWxYSFlmQmJUV09tSHVudk8wWTdPbjM3R2RoVFJSSG1xaF9BLXV2U3VTUzhJTlBTbVVSbkVGSk8yb1JaQXNiYnFmdms4ZGR5enR5U0R1a2RJcDJCN2JSYjJNdTItOVhLcG9zXzJuV29ZQ2dPdjJlZEtLbWxCTmQxQnNIYTZFd0lVMVNNU05Jc0Vrak5wWGUxVEs4ekdFTWRYQ1h1dlRYZmstTDZ3S2FHcVZpZWlsSnhaakdBc3NpQQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">multiple system atrophy</span>
-
-<span class="news-basis">Link: “multiple system atrophy” → predicted indication “multiple system atrophy” (L5)</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMUgwT21CVW50cXpIUlA0MFVhRzl2RUp1OXcxZWxYSFlmQmJUV09tSHVudk8wWTdPbjM3R2RoVFJSSG1xaF9BLXV2U3VTUzhJTlBTbVVSbkVGSk8yb1JaQXNiYnFmdms4ZGR5enR5U0R1a2RJcDJCN2JSYjJNdTItOVhLcG9zXzJuV29ZQ2dPdjJlZEtLbWxCTmQxQnNIYTZFd0lVMVNNU05Jc0Vrak5wWGUxVEs4ekdFTWRYQ1h1dlRYZmstTDZ3S2FHcVZpZWlsSnhaakdBc3NpQQ?oc=5)
-
----
-
-### [What Does Alterity Therapeutics' (ASX:ATH) FDA Meeting Outcome Mean for Its Multiple System Atrophy Program?](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVjBPcGFCdHRybmpVWUd4dUJCdnNrblAwNE9QblEyWDhrUDJYd2pDem9HY0k4SENTcndwM1czdV9DOFpYTVlOQURCemZnbE8tUm9CemRpU3BhMDdkaDhVVlBfSGExbExvMUVuMC1BbHc4a29ybV9PTGp0cG5FSlk1RmVQYW05eC15dG15dzk1OEd4Y3Zuc1h4Z1A5eEV0c29QMmNiMWlsSEdYRXJONDlYU2JKYzVzVTRocUx6Wjl3SXdSS2p5VGVzbkJuRS1YTHE4ZXlibXF4MTZIQQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">multiple system atrophy</span>
-
-<span class="news-basis">Link: “multiple system atrophy” → predicted indication “multiple system atrophy” (L5)</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVjBPcGFCdHRybmpVWUd4dUJCdnNrblAwNE9QblEyWDhrUDJYd2pDem9HY0k4SENTcndwM1czdV9DOFpYTVlOQURCemZnbE8tUm9CemRpU3BhMDdkaDhVVlBfSGExbExvMUVuMC1BbHc4a29ybV9PTGp0cG5FSlk1RmVQYW05eC15dG15dzk1OEd4Y3Zuc1h4Z1A5eEV0c29QMmNiMWlsSEdYRXJONDlYU2JKYzVzVTRocUx6Wjl3SXdSS2p5VGVzbkJuRS1YTHE4ZXlibXF4MTZIQQ?oc=5)
-
----
-
-### [Tiziana Life Sciences Announces Positive Results from Phase 2 Study of Nasal Foralumab in Multiple System Atrophy (MSA) - Yahoo Finance](https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDRMNU1BNDB1SHRncV9pd1hKdWlINnA3c09FWmk2Mm9mOEloTDZsemFkUEVfUmhVVXc3dVo4QkVPSTRBWWpWYTAzVGt0bmZUT0Q1UUtOTmVYMHQzVTR2VHNUWm8wNUVYMWdxd3Z0SGNDLUFRUlMtS05hRUVvYzFPYVFsQ1ltLVhOOVpUQnM5WlNndm5RODRRX3JiZmF3aGZ6aVVJ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">multiple system atrophy</span>
-
-<span class="news-basis">Link: “multiple system atrophy” → predicted indication “multiple system atrophy” (L5)</span>
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDRMNU1BNDB1SHRncV9pd1hKdWlINnA3c09FWmk2Mm9mOEloTDZsemFkUEVfUmhVVXc3dVo4QkVPSTRBWWpWYTAzVGt0bmZUT0Q1UUtOTmVYMHQzVTR2VHNUWm8wNUVYMWdxd3Z0SGNDLUFRUlMtS05hRUVvYzFPYVFsQ1ltLVhOOVpUQnM5WlNndm5RODRRX3JiZmF3aGZ6aVVJ?oc=5)
-
----
-
-### [A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvT1FOQmo4SjREMzdZSnF0eGlhbnBhNlJZQ3VtNVdMX0lReUlfQmtydnBUczNqMk0yd3MwZE84bFg0N28zZmRGS0hva0s2VC1INGFIMlBUTjJtQU0?oc=5)
-
-2026-11-28 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvT1FOQmo4SjREMzdZSnF0eGlhbnBhNlJZQ3VtNVdMX0lReUlfQmtydnBUczNqMk0yd3MwZE84bFg0N28zZmRGS0hva0s2VC1INGFIMlBUTjJtQU0?oc=5)
-
----
-
-### [A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GNTFubERSZWNUbjRSRFBtemtGWlotekZDb1hFN3V5X1RNYTZDd2FESTgweFBNY1dnZmotVE5sM1FONFVKcTNJeFB6SlJwQjhmVGhUd2djX1A4S0xraWc?oc=5)
-
-2026-11-28 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GNTFubERSZWNUbjRSRFBtemtGWlotekZDb1hFN3V5X1RNYTZDd2FESTgweFBNY1dnZmotVE5sM1FONFVKcTNJeFB6SlJwQjhmVGhUd2djX1A4S0xraWc?oc=5)
 
 ---
 

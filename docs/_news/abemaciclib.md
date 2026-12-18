@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Abemaciclib. 0 predicted indications."
 permalink: /news/abemaciclib/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Abemaciclib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Abemaciclib?">
-<strong>Abemaciclib</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
+<strong>Abemaciclib</strong> currently has <strong>3 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Abemaciclib with the latest 
 <p><a href="{{ '/drugs/abemaciclib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Nearly 40% of Eligible Patients Did Not Receive Adjuvant Abemaciclib: New Study Exposes the Gap Between Evidence and Practice](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YM0w3aTFCYUlhT1V1dkhHSjQ4ejR3YWJ2Zzg0RGVvNWVtdUNYNjJkVkhvMTgxWU5NT3dwQTF1SkUzR1U5UDdRXzktdV9MeTlYU3FDeWdmZnlKcXVVSnQta1RiVFpZeGxs?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Abemaciclib</span>
+
+<span class="news-basis">Link: “abemaciclib” → the news mentions this drug</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YM0w3aTFCYUlhT1V1dkhHSjQ4ejR3YWJ2Zzg0RGVvNWVtdUNYNjJkVkhvMTgxWU5NT3dwQTF1SkUzR1U5UDdRXzktdV9MeTlYU3FDeWdmZnlKcXVVSnQta1RiVFpZeGxs?oc=5)
+
+---
 
 ### [Abemaciclib Benefit Holds Across Molecular Subtypes in High-Risk HR+ Early Breast Cancer](https://news.google.com/rss/articles/CBMitwFBVV95cUxOanNLT0pCMXVWWm5ranFUOHFRN0tYV0xZcUlWNU1jci0yWGc4V0U4V1VxeWx0VE9aVVBzLW9hcGNxQjRwWlluWmlmLUlSV18yWWI5SXp0c3BKWlN6U25Mc203YVNFZjFNRXV6bF9pcGRiYlppZ0N2dmMwS0tsVzItc1FlOGFKeGhId3dLYmcxVVFyZlB5UWdiRUlIQk5HZlhPazV1N0laUDRiZno1LXdERGRSa0Nfanc?oc=5)
 

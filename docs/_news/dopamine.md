@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dopamine. 0 predicted indications."
 permalink: /news/dopamine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Dopamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Dopamine?">
-<strong>Dopamine</strong> currently has <strong>3 news articles</strong>, with 0 predicted indications.
+<strong>Dopamine</strong> currently has <strong>4 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Dopamine with the latest hea
 <p><a href="{{ '/drugs/dopamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [When Dopamine Is a Drug: The Link Between ADHD and Behavioral Addictions](https://news.google.com/rss/articles/CBMieEFVX3lxTE5VaGk5TjJPdy16bTlNREZMaDlCUXZYbW1rMUUwczg1eFY1QVF2REpfSnJJZ1RPeHVRaDR2TFFNOVJ3S25NOEtKaURuWGZUMXFCaGllQ1dwM2hXeDVGZEJsYzNtS3FkTFhBeHJFemRCN3dxVmJTa1NKcw?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Dopamine</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “dopamine” → the news mentions this drug</span>
+
+Source: [ADDitude](https://news.google.com/rss/articles/CBMieEFVX3lxTE5VaGk5TjJPdy16bTlNREZMaDlCUXZYbW1rMUUwczg1eFY1QVF2REpfSnJJZ1RPeHVRaDR2TFFNOVJ3S25NOEtKaURuWGZUMXFCaGllQ1dwM2hXeDVGZEJsYzNtS3FkTFhBeHJFemRCN3dxVmJTa1NKcw?oc=5)
+
+---
 
 ### [INDIGO Biosciences Launches Dopamine D2 Receptor Reporter Assay - The Detroit News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN0NSRDJabWwxeUFsRXlKazQ3MFZMQzBRY2k3MzVxM2FQVVBsZk1UOGZCZzkwXy0yV0Frako2MlV0ekZQaW1QNnFMdkZiMEcwRjU5MlpjNGFRUTR1clBUMzRMRkE3d29FR0lHdklmbHFHa0FlN3RHSWVtcXV2RTh0VnR2WlNfR0s5cWo0ZHpLZURQWk4tTmpvOWRUWGJzYUNpRG5XVmtxTlc2UmxfTjEyd2dfa29SNHVCZHNN?oc=5)
 

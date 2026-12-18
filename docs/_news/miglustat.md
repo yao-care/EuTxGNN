@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Miglustat. 10 predicted indications."
 permalink: /news/miglustat/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Miglustat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Miglustat?">
-<strong>Miglustat</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Miglustat</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,23 @@ This page combines the AI-predicted indications for Miglustat with the latest he
 <li>Tay-Sachs disease</li>
 <li>benign neoplasm of adrenal gland</li>
 <li>recessive X-linked ichthyosis</li>
-<li>fatty acid hydroxylase-associated neurodegeneration</li>
+<li class="indication-matched">fatty acid hydroxylase-associated neurodegeneration<span class="indication-tag">📰 FAHN</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/miglustat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Tom Fahn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ3VYdU55dXpTQ3lta2I5bXBUek9SWUVtckRrUkxhQkdYUEc5S2ZfTXFFZkd0Sy1xdWNSVTdZYXFNVFZieW16dWIwM0g4WFdmMlZ2Zms0MUdXdUp6bUU4RVJ6T09aUXZLdkNHcG95R1JsZEUtdkN1S3RxcTdWLU9pZzVJcGhIa19MaTNCOQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">FAHN</span>
+
+<span class="news-basis">Link: “FAHN” → predicted indication “fatty acid hydroxylase-associated neurodegeneration” (L5)</span>
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ3VYdU55dXpTQ3lta2I5bXBUek9SWUVtckRrUkxhQkdYUEc5S2ZfTXFFZkd0Sy1xdWNSVTdZYXFNVFZieW16dWIwM0g4WFdmMlZ2Zms0MUdXdUp6bUU4RVJ6T09aUXZLdkNHcG95R1JsZEUtdkN1S3RxcTdWLU9pZzVJcGhIa19MaTNCOQ?oc=5)
+
+---
 
 ### [Gallbladder Abnormalities in Children: An Early Clue for Metachromatic Leukodystrophy](https://news.google.com/rss/articles/CBMixwFBVV95cUxNUmFfZWVIcGZPelhpUGZWNFhXalFTWW5nNHRpZnFKUllmTmRGVGtpNEc4S3JaNEZYa1IzSmZZTGZ4T0RXWGxaaGQzUkJrRmtqUVdiOVVkMTI4WE53TnNJVVgwTG9rOXNnWEhyaDQ4WnN1X0hOaHhrRTBYb00xZnIwUk9ncEV2NFBnX3NjZFJTY3JxWmkzOGVFVUFoZGJ5RVdpcENVVnM2SDhHbTEzU1BGb3hlX3drcjRTVHNoa2RiTl8yUXhPU2pZ?oc=5)
 

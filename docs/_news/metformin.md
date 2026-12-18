@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Metformin. 5 predicted indications."
 permalink: /news/metformin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Metformin News
@@ -39,16 +39,6 @@ This page combines the AI-predicted indications for Metformin with the latest he
 
 ## Related News (50)
 
-### [Los estudios vinculan la infertilidad y la disfunción eréctil con la enfermedad cardíaca.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSWFxSWJubXlxa2d4dHZVenVCTERQUnh0bVB1YmlMS1dVVnVIa1dEb0RUSlZYNl95VEo2OFFGMG1CUFNtU2dVZ0FwNnRsaG1JVFFhMThGeFRPNnFKMkZXUjNjNGpwSVNic21xU1ZDTTdUcXBBcGwzYTVwQnItc3NBUXNVSWg2ZHh1cmx4R0JET1FxdWRxTV9LMWFB?oc=5)
-
-2026-12-17 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [es.qz.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSWFxSWJubXlxa2d4dHZVenVCTERQUnh0bVB1YmlMS1dVVnVIa1dEb0RUSlZYNl95VEo2OFFGMG1CUFNtU2dVZ0FwNnRsaG1JVFFhMThGeFRPNnFKMkZXUjNjNGpwSVNic21xU1ZDTTdUcXBBcGwzYTVwQnItc3NBUXNVSWg2ZHh1cmx4R0JET1FxdWRxTV9LMWFB?oc=5)
-
----
-
 ### [Obesità e diabete, arriva una pillola per combatterli: cosa cambia per i pazienti - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitwFBVV95cUxOczhhUzUtQUU4YWwyd0padkJmYXREamJQY1lMcUJXLXJaQjQ2eHJGeE5oZVNhZS0zMHNtT1N2eHQzaHNKUjQ1a0ExTF81WmRaZGZLR1pWLUI0QjRvZkJEM0xNUDQ4QVNLeHVITGxONUdxeFBNUjdSaDUtb0hNWHo5ZnR4OWJYMUl5U3lVd2Nka3FDYVM1YUNwdXVVSEI1dkVyckhrLW9xaHlpS05fSXpUQU5kRDYtYTA?oc=5)
 
 2026-12-17 <span class="news-indication-tag">diabete</span>
@@ -66,6 +56,26 @@ Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitwFBVV95cUxOcz
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [aponet.de](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUTlFLUZON1Zzc0c1VElNMXNSdWdsT0tIMHdXWDUxUjhFRFJ0bGc4RWo0T0hKNVZ5Q0FpeFdBMkRPbHZyQXFEWlgyTEcxdEJRQlQ4MnJvTUVrVW9PNVlhclpZZjdfWk5OZjh5WEgyQmt4QjR6aE5mUm9LbWYzbTJIaXk0QUVYUEN1X0kzcnZUTkY1WlJrTTNTNmpJOGZuQ29xTDc0VWVkazhOYnlrVU1zX0xMNzkxVTBC?oc=5)
+
+---
+
+### [Assumere vitamina D per l'osteoporosi protegge anche dal diabete di tipo 2? - Corriere della Sera](https://news.google.com/rss/articles/CBMigAJBVV95cUxPdEJxa1hXbmVJM1FLM1VUNG53S1dVSlpFUUVMeDRpSlZWQ2lKcUozaEdUeG1sOUJrdkVjMVNoYnFBcC1sdVFyYnE2R1BYUTA1cWdfNVFpZHNZVnVTUHUyV2ZyaUZDLVNWNzduVnd4YkpmZHZBQTVzVm9aeURjZlVzTlZvbDRVT2VjRzlBeFlfejJ1a1BTTG5DNHBZVmd2T2lpSHBLeWtBZ3JKNzdNSFF2UENZWElWaVlIVk45Sk5aS2NrcTZuQ0F1clV0ald5MkNEUEZSMWEtblVLbV9BSlRqMnl6UzJpclJ0SnRPWXluZTRwb2xGTXo5Vk5KMVdNbkxY0gGGAkFVX3lxTE5SdkJjVXU1MDBMaVRkY25tbGRjTEFyLVdOTWlHcjJ4WC1MbEltSEt5TFNqMWxLOHhyM2xpNmJVT3JIQWUySEEyOVIxSEVRczJ2Y0dKWkJrMXJJSEVRNTlyR0V2a1M1bEJrSFFKSzl1WGVPeFhPUVFqWVZYTmRNSGFuLVZpZnN5TWQ1eHhSOGZOaUduNGZaLXdDUWtGU2E0NE5WNkYzMTlvb2diQ0tDNmtPUEh3dUNrY0pES2F3bEg5cUpLZ1J6aVJ6ekF2czV0S1Q4VjhZamRGZExlWlJIaFlNVm16VmtKMFZqX0VNNjJFZ3U4SUVxbkxhWFQxSHVUM01XOGZTNnc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMigAJBVV95cUxPdEJxa1hXbmVJM1FLM1VUNG53S1dVSlpFUUVMeDRpSlZWQ2lKcUozaEdUeG1sOUJrdkVjMVNoYnFBcC1sdVFyYnE2R1BYUTA1cWdfNVFpZHNZVnVTUHUyV2ZyaUZDLVNWNzduVnd4YkpmZHZBQTVzVm9aeURjZlVzTlZvbDRVT2VjRzlBeFlfejJ1a1BTTG5DNHBZVmd2T2lpSHBLeWtBZ3JKNzdNSFF2UENZWElWaVlIVk45Sk5aS2NrcTZuQ0F1clV0ald5MkNEUEZSMWEtblVLbV9BSlRqMnl6UzJpclJ0SnRPWXluZTRwb2xGTXo5Vk5KMVdNbkxY0gGGAkFVX3lxTE5SdkJjVXU1MDBMaVRkY25tbGRjTEFyLVdOTWlHcjJ4WC1MbEltSEt5TFNqMWxLOHhyM2xpNmJVT3JIQWUySEEyOVIxSEVRczJ2Y0dKWkJrMXJJSEVRNTlyR0V2a1M1bEJrSFFKSzl1WGVPeFhPUVFqWVZYTmRNSGFuLVZpZnN5TWQ1eHhSOGZOaUduNGZaLXdDUWtGU2E0NE5WNkYzMTlvb2diQ0tDNmtPUEh3dUNrY0pES2F3bEg5cUpLZ1J6aVJ6ekF2czV0S1Q4VjhZamRGZExlWlJIaFlNVm16VmtKMFZqX0VNNjJFZ3U4SUVxbkxhWFQxSHVUM01XOGZTNnc?oc=5)
+
+---
+
+### [The good nut guide: which ones will crack cholesterol and diabetes? - The Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxNTDVFdWV5azBxSEFHYVVidmx3NTZONWpweFZ5eElueWowYmlSaVN1NXpnZ0tuc21lQ1k3ZTgtV1VCV2VHcmVJam9uNEYwV0tGY0VscFpvS2NyMjI1NHZvOEYtdFQ3QUI4QXJyd2pwb3B5dkFyZUwyNF91WUJpOWxBZlQxRkV6RWk5ZGc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [The Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxNTDVFdWV5azBxSEFHYVVidmx3NTZONWpweFZ5eElueWowYmlSaVN1NXpnZ0tuc21lQ1k3ZTgtV1VCV2VHcmVJam9uNEYwV0tGY0VscFpvS2NyMjI1NHZvOEYtdFQ3QUI4QXJyd2pwb3B5dkFyZUwyNF91WUJpOWxBZlQxRkV6RWk5ZGc?oc=5)
 
 ---
 
@@ -319,6 +329,16 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUEN1
 
 ---
 
+### [Metabolic disease - Diabetes, Glycogen Storage, Hypoglycemia](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdVZNd3NhZmtEWXRPcjJFanRWVE5nR1lGUGJRTlN4MTRFblIydl9yMmhUdDYta2lIeE5VdXVsUGh4RlNyc0UtMEduUzdmVWhZcE9uS3BrYl9oRENwRGtRcVlodG9iamtQV1RiM2J5X1g5UnBTeVVCd1l2S3VHaVJPeWZ5YXp4MWd2RnNGNmVXNTBaVEk?oc=5)
+
+2026-12-13 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdVZNd3NhZmtEWXRPcjJFanRWVE5nR1lGUGJRTlN4MTRFblIydl9yMmhUdDYta2lIeE5VdXVsUGh4RlNyc0UtMEduUzdmVWhZcE9uS3BrYl9oRENwRGtRcVlodG9iamtQV1RiM2J5X1g5UnBTeVVCd1l2S3VHaVJPeWZ5YXp4MWd2RnNGNmVXNTBaVEk?oc=5)
+
+---
+
 ### [Lilly's New GLP-1 Pill Foundayo Can Be Taken Any Time Of Day Without Fasting: FDA Approves It For Type 2 Diabetes - Health and Me](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMzdLX0ZFRGZRV3o3eFFyNEdiYktmSm5SaXR2ZG1LY2RUSjM5SkJ0T2hjVk9vN1AzRUVyT3hsREF2cTE5cXRkSm1lSC1Fd2Y2eVlVVU1rR1hmMGdWNDlhOFNJRTVaTnRuTDJsam9iWXFvbEt2Zm1UTlRfNE4xeWw4bW1WMDRZTGZ6OEtIMlY4TGZpaFNJQ1d4XzdRMWlqVVAzczFQRXk2VVg0cnhqWUFjeHo5ai01dzI5SndRVldFSFV3b1EtUWo0SWZqZ1F3UG9KN0FYdk0zZGEwdEYwTFJDMXhycllvTnhuVWpuSjJtRkJOaWJuZ2tScVdQSmxfQQ?oc=5)
 
 2026-12-13 <span class="news-indication-tag">diabetes</span>
@@ -516,26 +536,6 @@ Source: [Il Tirreno](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMGJJZm
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [Sanità Informazione](https://news.google.com/rss/articles/CBMizAFBVV95cUxOUkhNUkJfdHhXU1Y3Z0tTUHFudFlrb3VwT2NVQjFYejNJWThWdkhHM3otM2FXbHF4UDdEYk5rUktwUGtrYTAwWnI3NDVLbENhX2dvdnNWRGRrTnIya1lCYVpKc1dlaG13NG9nVlVoaVdLT3J0Y3o3RVFHNTBnbGxXQS0zSjhzUHZlVUJNaXUwUHdweFlNeXMzdzFHeTZzV1NDU3d4LUhqNHVNZnJKVW50MVVtSHBiTk50b1JwZlFsSlZWbVJkamVvQ1hQWjg?oc=5)
-
----
-
-### [De las patatas fritas a los envases: las sustancias que ingerimos y que pueden perjudicar nuestra salud cardiovascular - 20 Minutos](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV1N2UFF2TEZVM20yRXk4VVhUakhWNnJMVTA4WmNVenc5TjA1V0tqTVZxYmpZbm1ZV0xudkRGUXpYQ3poTmF5N0Roc1NId2QtTXJtSWtFUkEtbjN0NVR3OXdocHd6c2MwZGcyS2lMWjNFVkVVeFFzX0RBZEdMVlQ0YTA1UDVTWTVCOVJYMEQ0N1VTSkJaTHAySEhaa1d2SmFxMzVERzRleVJRakxnN2RoQkNYTm5QMmdKMjl3MlVHaUR6S2pUMzFLSm9hMEhORFlOaWVZWEFRYWlZMlJHMUJXME1yT0JLekMwMjZIYg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [20 Minutos](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV1N2UFF2TEZVM20yRXk4VVhUakhWNnJMVTA4WmNVenc5TjA1V0tqTVZxYmpZbm1ZV0xudkRGUXpYQ3poTmF5N0Roc1NId2QtTXJtSWtFUkEtbjN0NVR3OXdocHd6c2MwZGcyS2lMWjNFVkVVeFFzX0RBZEdMVlQ0YTA1UDVTWTVCOVJYMEQ0N1VTSkJaTHAySEhaa1d2SmFxMzVERzRleVJRakxnN2RoQkNYTm5QMmdKMjl3MlVHaUR6S2pUMzFLSm9hMEhORFlOaWVZWEFRYWlZMlJHMUJXME1yT0JLekMwMjZIYg?oc=5)
-
----
-
-### [Proaktives Blutzuckermanagement im stressigen Alltag.](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRTNFMlp4WFFjS3p3Y2ZpVHFjbVR3NHBWdGh4ODUwMklrLWE3QlZFeGp3Rko2ZmRBcGtzNndEZm83REVZc0VNRS14YmktbWROczVBMTRES1dsNVk2cG9lMHdGd1hNMGMzOTNVUXpqVWE3R3dwc0hFNHZQMzZhRlgyNXdpTGY?oc=5)
-
-2026-12-09 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRTNFMlp4WFFjS3p3Y2ZpVHFjbVR3NHBWdGh4ODUwMklrLWE3QlZFeGp3Rko2ZmRBcGtzNndEZm83REVZc0VNRS14YmktbWROczVBMTRES1dsNVk2cG9lMHdGd1hNMGMzOTNVUXpqVWE3R3dwc0hFNHZQMzZhRlgyNXdpTGY?oc=5)
 
 ---
 

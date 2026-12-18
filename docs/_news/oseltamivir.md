@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Oseltamivir. 0 predicted indications."
 permalink: /news/oseltamivir/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Oseltamivir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Oseltamivir?">
-<strong>Oseltamivir</strong> currently has <strong>3 news articles</strong>, with 0 predicted indications.
+<strong>Oseltamivir</strong> currently has <strong>4 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Oseltamivir with the latest 
 <p><a href="{{ '/drugs/oseltamivir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Oseltamivir bei Influenza-Pneumonie: Neue S3-Empfehlung](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQXdxa0VPMGZoNk10ZEd4VC13RGpVa1VJNWI2bnV6eVhibmJQMXU1TUR4VkZmazNFZFpqM2lFZXJBdklUVzJRLVV3R2ZYR19JcjJIYWROSXFzd1o0b3BHSzRySEJoYk9yMXlVdVNBdHp6eE9vN3FmWDhORnkycy01VGtCNDRwcFBlTThFZTVrYURCNVFJQ1Q4X0J6aW1PMEp5Z1N3NUpNZE1nSjNRY0Z3SXdqbjZNUjc1YkFXdnh4LTJObThNQ1d1djhn?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Oseltamivir</span>
+
+<span class="news-basis">Link: “oseltamivir” → the news mentions this drug</span>
+
+Source: [Journalmed.de](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQXdxa0VPMGZoNk10ZEd4VC13RGpVa1VJNWI2bnV6eVhibmJQMXU1TUR4VkZmazNFZFpqM2lFZXJBdklUVzJRLVV3R2ZYR19JcjJIYWROSXFzd1o0b3BHSzRySEJoYk9yMXlVdVNBdHp6eE9vN3FmWDhORnkycy01VGtCNDRwcFBlTThFZTVrYURCNVFJQ1Q4X0J6aW1PMEp5Z1N3NUpNZE1nSjNRY0Z3SXdqbjZNUjc1YkFXdnh4LTJObThNQ1d1djhn?oc=5)
+
+---
 
 ### [Intensivstation: Zweifel am Nutzen von Oseltamivir bei schwerer Influenza – News - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcWw4QUVxQXlPWWJaMVJIY052Qm5MQllpTkpybXNCNVc4VGVWVmpzVTMwS3g0dGFZSWVBTWl6cTJlcFhNRUxHeWFFVVU1UEoxSmRSNFh2aC1mWkpaX1FBblY3SzRzRUxPYXBVeWVudVc4OTl1UEJkWFV0eHpPUVNZQTI3YVV5RjlBMk1CaWFzVWdkT05GaEo5VDFNcGNhNVgxRmtRXzJGdzNhb1ZWbUJPUF9vanQwdGdUalJFaTV5QlpjV0J0SFpGeDRud1lrYnRQYnZhY09TcnM?oc=5)
 
