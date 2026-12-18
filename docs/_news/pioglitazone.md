@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Pioglitazone with the latest
 
 ## Related News (50)
 
+### [Abnehmen ohne Spritze: Diese Lebensmittel können deinen Appetit zügeln (B+)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2dQQnBMSnpsM1o2RUoyS2d0MkE0Wk5tbXRQdEt4Z1BnYlFmRGJpcmkzek1SeUNNRWExaG83M3ZaeDZqWnpYamF3Z0ktWWtDNTkyTXZ2UndIemJkWnBSME5MUnhzNEtfdkxUaUEzWEVSSmUyUnNEb0txNHZDbEZmS283T0FCNDF5Vzl2cjdxZlV5NU5GSlRhT1pHTzQ0X1cwbkhQV0hlYkppSEtIVlF5YTYxTXNZWTN3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Blick](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2dQQnBMSnpsM1o2RUoyS2d0MkE0Wk5tbXRQdEt4Z1BnYlFmRGJpcmkzek1SeUNNRWExaG83M3ZaeDZqWnpYamF3Z0ktWWtDNTkyTXZ2UndIemJkWnBSME5MUnhzNEtfdkxUaUEzWEVSSmUyUnNEb0txNHZDbEZmS283T0FCNDF5Vzl2cjdxZlV5NU5GSlRhT1pHTzQ0X1cwbkhQV0hlYkppSEtIVlF5YTYxTXNZWTN3?oc=5)
+
+---
+
 ### [Menschen mit Diabetes benötigen Blut- und Urintests.](https://news.google.com/rss/articles/CBMifEFVX3lxTE43SUxtY0lLVjV3elR6WTl1bWpkM0xTSkZldFZqcHJmS3dSblVOYWdGb3FpMDFIQjZxQ2lkY0RLMml5ZG1Uczk2UVpRRFR6Z0ZNRGFKV000aklyTUZDYmNUQURhUnhHci1IZjJBcmhzS1YxZVpuQS1iWDhib2g?oc=5)
 
 2026-12-18 <span class="news-indication-tag">diabetes</span>
@@ -60,6 +70,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE43SUxtY0
 <span class="news-basis">Link: “diabète” → original (approved) indication</span>
 
 Source: [Boursorama](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNa3NHV09Ndm0xZjFCYncwWnZQRnVGMWt5Tk5qVU5EdGRvR2Jyd2F4ZkdQSF9HN1RuMzkydk5XUTF1WFdBenU2M3VkaGZIUHpnTVJldzYtcWdCTDhDY05JNmFMVGRlUzlHeHIyaUZVQmplUjJaRFBQMWs4Q3I2RkxuYXgybW1sQVlNVEdDbmg2VkRkOW1UdVUzZ0xFcjBNSjBvdUVHaTh3V2hQdVFMUXZseXhwRzFOcmpneDlJeTY5WlJiUW1tcHRrc3gyV2hpbnE4aFBNVTdBV0JYSUFadjBGQ0RWOTd3UlFYWnduQjF6Mlp5Qll5MVJlNtIB_gFBVV95cUxNTzAxUFBoWlNEaVp5dU9aUFlRT2RiaDg4cDd1U2RWVGtvZmNoQVg3UDU0WUxDb3lZc1pQT19yRGRHcmJHcUFSaE15SEUwMXdWQUpTM0xXVnRjLUk3eWctUjRkRERwbktOWUFZc3N4LTkyU3lweENfZVlMdnduaGpodU5XSEVaa0hZa3JJdFFZQllMN3NpZUFDSDFFNTRLM2dJZ0pOV2F3dVdfZHZJakdaZkN4aC1aREl5NGRQOU1lMkZkaXFOeTVpb0luRldDYld1UDJPejZvVHdHWkl2LWRRMEQ3LV9MYkppdGthVVFpUl9uS3R3QXFKVUhtZFZZdw?oc=5)
+
+---
+
+### [Diabetes im Alltag: Neue DDG-Patientenleitlinien veröffentlicht - mgo medizin](https://news.google.com/rss/articles/CBMiogFBVV95cUxPZEYxb0JHQ1FzeTRzMzlmRWotbTFSS24zLXFyVklqYkxFMkVzMnhVREo2bDhKV0JpZW9tT1huZGpiUWFzVl9KRU43WEhFUnRwM2FtWEFYYTg3SGVxZ2pXeHpwcHBQVThOdE5GcDAwWXpkRHg4YWlJS2RaQWRhVTVBMHFHUXJ0c255bXpyYjV0cGpCZTMxa2Q4Ulk0bWtiaVV0bXc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [mgo medizin](https://news.google.com/rss/articles/CBMiogFBVV95cUxPZEYxb0JHQ1FzeTRzMzlmRWotbTFSS24zLXFyVklqYkxFMkVzMnhVREo2bDhKV0JpZW9tT1huZGpiUWFzVl9KRU43WEhFUnRwM2FtWEFYYTg3SGVxZ2pXeHpwcHBQVThOdE5GcDAwWXpkRHg4YWlJS2RaQWRhVTVBMHFHUXJ0c255bXpyYjV0cGpCZTMxa2Q4Ulk0bWtiaVV0bXc?oc=5)
 
 ---
 
@@ -160,6 +180,16 @@ Source: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiswFBVV9
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [pressetext](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMEpFZHpMU0Uza0E4ZXZLVWx5V3oxWE5QMzBzcEt2aXRUYmd1ejlHVmpGbUdCalNQNlVaNE1PdG93NWR1SDdpbVJGTHRub2xZb0k1R0V5aG53MXh1WkhCYTV5ckV0RVNKWFpUZjB0ZEx0b3FGYU1SU3JkbVRrd0R0dWNZakFsVEkwRkgwMA?oc=5)
+
+---
+
+### [Via libera in Europa alla pillola contro obesità e diabete - la Repubblica](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcU1vWjRES1prNGNfWkxHb2ZkakFKejdZMTlmTnZPSkhWYklKeWZndHloWXYxLWVuRXZEbUZaVk9XTGZaUzNIdUFudWNYc0FSRW41VjhjaVotSVFlOHZEWDBIakpKVm4wNE93TG9sM0llVTExTGZxVjIwN3dteTJtR2dPWkM2TklWanItb2ZaeWFGZFNrd24wbUpTaHVnUTUwREhUMFYzNkFaZEtILVRKU3FHWnRlOHB4TmJaMWhBQjlBTkpKZDBIWHZKYXU0aE5h?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [la Repubblica](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcU1vWjRES1prNGNfWkxHb2ZkakFKejdZMTlmTnZPSkhWYklKeWZndHloWXYxLWVuRXZEbUZaVk9XTGZaUzNIdUFudWNYc0FSRW41VjhjaVotSVFlOHZEWDBIakpKVm4wNE93TG9sM0llVTExTGZxVjIwN3dteTJtR2dPWkM2TklWanItb2ZaeWFGZFNrd24wbUpTaHVnUTUwREhUMFYzNkFaZEtILVRKU3FHWnRlOHB4TmJaMWhBQjlBTkpKZDBIWHZKYXU0aE5h?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [FoggiaToday](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUHlCN
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi5gJBVV95cUxQaENIbG1LZ2VSWGRlYU03LWNNRlQxUl8ybExZRW5BaVlrMU9YUVpETTlVNHJ3aXFWVUVJendHRUZsZ2l1czFfcG5NaFZUTG1PQ29qQTRyNDV0a09LUjNuYmZNa003NVhuWklsTng4VkhNX0Jvd09RT29iYXZ1SVhUS01IWnVuVXV1ZHM1MDBZLTE2b3hCNjNhblgxTkNpUWJZNjB5VUhtU0dSUmJTN0YwS0JJVUJNZGRSU0lHMDI5UHllaUFwZHR0SW03dzFxQXEtRHZlUUJYb2ZFVk4xSktZczQ4U1I3WDhPMFA5VmRwOUViYktNbjZGbUdMblh6R01zeDVaU3hIdTZsOWhYSWE5NFJKZGk3ZlNJWlBwRnhBZElQbkZNNkZJcWhoRGNLbm1zeEZiX1F5Yl8tZkQ0cE9GY2FTUHEtRF9YSm1aekFmejBuel9RVk1VWUtnVjVMcDBsbXMya2pR?oc=5)
-
----
-
-### [Stroke awareness and prevention - Diabetes Australia](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYU8wSjltZnJzbnVIX1pyTUpkQk85RDFucWc1MlpGQWFBX2t6ajliSmN6Nzl2Yk90MTFTT1NrUUw2MzQ2V2JyV1liUmdsTnJ4TjFyN1ZhYlN3cFZ2Xy1NdnRfZkQ5eUVFU01iSlhzZU1lME1CbEdHMm14dklYb3c?oc=5)
-
-2026-12-10 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Diabetes Australia](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYU8wSjltZnJzbnVIX1pyTUpkQk85RDFucWc1MlpGQWFBX2t6ajliSmN6Nzl2Yk90MTFTT1NrUUw2MzQ2V2JyV1liUmdsTnJ4TjFyN1ZhYlN3cFZ2Xy1NdnRfZkQ5eUVFU01iSlhzZU1lME1CbEdHMm14dklYb3c?oc=5)
-
----
-
-### [Deaths involving diabetes and blood clots in the lungs have nearly tripled in 25 years in the US](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Diabetes.co.uk](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5)
-
----
-
-### [Caramel E150a, curcumine, carmin : les colorants vont de pair avec un risque d'hypertension 39 % plus élevé, selon l'Inserm](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVDVWel9wRDNROW8wVFRHMW5xcUtFeEh4b0pjVFkxVDFEWk80X0V6aFdVMEo1WlgyZ050enVOejZ3ZGdHX1lXTUV1MF81SHpWN3VTS0NtMHVEdnpsM2c2RWJ1UF9TbW9ERjA0UWgzQk8xQWpObmkwelZORV9QVHR0S1J1d29Zb1E2N21kZnZla0VNYlZHUC05X1NCeWYwS1c2REIwc1BNR3hacWpOcW92aXN2SU5Mc0ZkMzVaZFBLLXYzSnFkR3ZrdXBabUczLXNlZWxuRjcxUQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">diabète</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “diabète” → original (approved) indication</span>
-
-Source: [JeChange](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVDVWel9wRDNROW8wVFRHMW5xcUtFeEh4b0pjVFkxVDFEWk80X0V6aFdVMEo1WlgyZ050enVOejZ3ZGdHX1lXTUV1MF81SHpWN3VTS0NtMHVEdnpsM2c2RWJ1UF9TbW9ERjA0UWgzQk8xQWpObmkwelZORV9QVHR0S1J1d29Zb1E2N21kZnZla0VNYlZHUC05X1NCeWYwS1c2REIwc1BNR3hacWpOcW92aXN2SU5Mc0ZkMzVaZFBLLXYzSnFkR3ZrdXBabUczLXNlZWxuRjcxUQ?oc=5)
 
 ---
 

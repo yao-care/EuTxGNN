@@ -3,9 +3,9 @@ layout: default
 title: "meningitis (infectious meningitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about meningitis (infectious meningitis). 37 articles, 1 related drugs."
+description: "Health news about meningitis (infectious meningitis). 38 articles, 1 related drugs."
 permalink: /news/infectious-meningitis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # meningitis (infectious meningitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about meningitis (infectious meningitis)?">
-<strong>meningitis (infectious meningitis)</strong> currently has <strong>37 news articles</strong> and 1 related drugs.
+<strong>meningitis (infectious meningitis)</strong> currently has <strong>38 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “meningitis” and list
 </ul>
 </div>
 
-## Related News (37)
+## Related News (38)
+
+### [Proaktive Prävention und Kontrolle des Risikos der Ausbreitung von Meningokokken-Erkrankungen.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjk3TXo3bXlXdG81c3FxcE5tWWdQbUtmNkxvWnlSUWpYZzlyWUZMU3E2NEdZTVVuS2RmeFV2VFdCQS1jLVlGdEN1WFFwNV9jdnRKTFBnZ3Z5Q1RtTzFyeFZlM1k0RllJaVl3ZE1ERkhlNE1rb1R0Ui1RbzdMWmktdVVac1hDckFSTzFhemVIajQ?oc=5)
+
+2026-12-18
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjk3TXo3bXlXdG81c3FxcE5tWWdQbUtmNkxvWnlSUWpYZzlyWUZMU3E2NEdZTVVuS2RmeFV2VFdCQS1jLVlGdEN1WFFwNV9jdnRKTFBnZ3Z5Q1RtTzFyeFZlM1k0RllJaVl3ZE1ERkhlNE1rb1R0Ui1RbzdMWmktdVVac1hDckFSTzFhemVIajQ?oc=5)
+
+---
 
 ### [Deadline for first pharmacy meningitis B vaccination dose extended to February 12 - Pharmacy Magazine](https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2xNWEViVzVEM2tuXzlmXzNUeGpQMnhqTWE5Y1M3WV85Z1VKMVJXSkZPbmd0RzEwMWVfUl9UZzU2YjVWMVdvbEswY0M1MmFsZ3ZuN3NIclRHVTNXRVhvWDBqR0RJLUxEOWl0UWZYbWlraWExRTQxX09zRnhHQ3NfVkFsQ0VuREQ1ZWx0d3BTVmpsZ2Z0TXVneWZKenFTZ0cwV1lMakFvazl5aV9VdVpRVTRKTGZlc2szZDdGLWhn?oc=5)
 

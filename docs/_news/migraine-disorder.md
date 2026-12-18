@@ -3,9 +3,9 @@ layout: default
 title: "migraines (migraine disorder) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about migraines (migraine disorder). 12 articles, 20 related drugs."
+description: "Health news about migraines (migraine disorder). 11 articles, 20 related drugs."
 permalink: /news/migraine-disorder/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # migraines (migraine disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about migraines (migraine disorder)?">
-<strong>migraines (migraine disorder)</strong> currently has <strong>12 news articles</strong> and 20 related drugs.
+<strong>migraines (migraine disorder)</strong> currently has <strong>11 news articles</strong> and 20 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,7 @@ This page brings together the latest health news about “migraines” and lists
 </ul>
 </div>
 
-## Related News (12)
+## Related News (11)
 
 ### [Some Women Say Pregnancy Erased Allergies, Migraines, and More. The Science Is Now Catching Up. - Women's Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMlYtNGxkWHhkUDN3c0J2eGR5alZ5NXp6Mk0zQlNmaWU4WUduemJxNERBODh2MGtMYnhtTVRhdXhMZXBPaEM3cmhROV9WSnlYWklqUUxhQUN1eHl4ckhoYk5EMXcyemY5dDlsRDRiQlU2LXNsS2UtVXJMMnYtMWFadWdKVXVZRW5td0E?oc=5)
 
@@ -132,14 +132,6 @@ Source: [India Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFNtU
 2026-11-30
 
 Source: [NeedToKnow.co.uk](https://news.google.com/rss/articles/CBMidEFVX3lxTE16cndWaXJ3OXA0eHlOSUdBeEJXREd0a3V6YkFGQ1RMZVlWNEpPLXBiejQ1WmhqMGN2WTFZYmJ4ZGEtVDd4QUhzX2pFbXU3eDFUMHNZelZwbVVhTE9xS1kzX0RDSzhqT2VFQXc4LUNuaGNKeEdV?oc=5)
-
----
-
-### [Suffering from migraines linked to an increased risk of deadly condition by the age of 60 - The Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaUFYanQ2NUFUUTRMZGhGZjJ4aHlwNk1Jam1NQlVxUjRJUWYwY2k0QWRzZnJqWkFhdV9SWkQtX1JESDJaekIxWk9PaXhkRGR1Z2lrcU80ODhCVnpuRUk1elFybXl1NC05YU81S2tDZ1ZzNmwyR2V4QURSQnkzbEt4Ni1LcWhPNmM?oc=5)
-
-2026-11-18
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaUFYanQ2NUFUUTRMZGhGZjJ4aHlwNk1Jam1NQlVxUjRJUWYwY2k0QWRzZnJqWkFhdV9SWkQtX1JESDJaekIxWk9PaXhkRGR1Z2lrcU80ODhCVnpuRUk1elFybXl1NC05YU81S2tDZ1ZzNmwyR2V4QURSQnkzbEt4Ni1LcWhPNmM?oc=5)
 
 ---
 

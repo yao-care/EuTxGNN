@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Inotersen. 10 predicted indications."
 permalink: /news/inotersen/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Inotersen News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Inotersen with the latest he
 </div>
 
 ## Related News (50)
+
+### [Proaktive Prävention und Kontrolle des Risikos der Ausbreitung von Meningokokken-Erkrankungen.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjk3TXo3bXlXdG81c3FxcE5tWWdQbUtmNkxvWnlSUWpYZzlyWUZMU3E2NEdZTVVuS2RmeFV2VFdCQS1jLVlGdEN1WFFwNV9jdnRKTFBnZ3Z5Q1RtTzFyeFZlM1k0RllJaVl3ZE1ERkhlNE1rb1R0Ui1RbzdMWmktdVVac1hDckFSTzFhemVIajQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjk3TXo3bXlXdG81c3FxcE5tWWdQbUtmNkxvWnlSUWpYZzlyWUZMU3E2NEdZTVVuS2RmeFV2VFdCQS1jLVlGdEN1WFFwNV9jdnRKTFBnZ3Z5Q1RtTzFyeFZlM1k0RllJaVl3ZE1ERkhlNE1rb1R0Ui1RbzdMWmktdVVac1hDckFSTzFhemVIajQ?oc=5)
+
+---
 
 ### [Deadline for first pharmacy meningitis B vaccination dose extended to February 12 - Pharmacy Magazine](https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2xNWEViVzVEM2tuXzlmXzNUeGpQMnhqTWE5Y1M3WV85Z1VKMVJXSkZPbmd0RzEwMWVfUl9UZzU2YjVWMVdvbEswY0M1MmFsZ3ZuN3NIclRHVTNXRVhvWDBqR0RJLUxEOWl0UWZYbWlraWExRTQxX09zRnhHQ3NfVkFsQ0VuREQ1ZWx0d3BTVmpsZ2Z0TXVneWZKenFTZ0cwV1lMakFvazl5aV9VdVpRVTRKTGZlc2szZDdGLWhn?oc=5)
 
@@ -541,16 +551,6 @@ Source: [The Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnVqWU1HO
 <span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyUTdhTkhlaTYyZDhmUFVyR1FtMk93VDU3ME9vclFKMTJQc0Y5SFR1S2U4dHlyS1FIZms2TlZsblpTcm5IQzlqMlI4RU1ma3llNHc4UGVSTVpuaUE?oc=5) · [GOV.UK](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRzVsR0phc0xfOUdWOEF1WjUzRDAzSXRSdWZCckhZTnBHOTRDaEVkVjZjb3R6cXZJeWRpaXZibFloNzlsWjRkWmNVb2tkdThmOHM1OWR3M09LcE51RU9LTUlZWTBUZTRRRlFyNS1RbTlHUDctdVFhdFNBYkdhVWQxbWhEYzdSSkFpNGNz?oc=5)
-
----
-
-### [Teesside dentist died after meningitis fears dismissed, inquest told](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6SVVwcUdKVk1TMzNaU3JYNldrWDQ3czFlQ3p6UWlFemlXNmVremV6S242T3RyX1NCNHFpdjg1WDRwbkJLSDEySU9oNDJxSnpHa0tWcC1TSFBVbzQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">meningitis</span>
-
-<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6SVVwcUdKVk1TMzNaU3JYNldrWDQ3czFlQ3p6UWlFemlXNmVremV6S242T3RyX1NCNHFpdjg1WDRwbkJLSDEySU9oNDJxSnpHa0tWcC1TSFBVbzQ?oc=5)
 
 ---
 

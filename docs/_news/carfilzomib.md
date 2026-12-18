@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Carfilzomib. 5 predicted indications."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Carfilzomib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>24 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>25 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [Melanoma sulla pianta del piede, il numero del referto che conta anche dopo l’intervento](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVjNRcGJ2YUZ1bXJnekphZmNBODhfMVZYV3BRYXdRY1J2NTYxOUNqQnZfUXdjekRtQXFIT3RleXpvZy1kVEdHY3IxNzh3QV9KTnJvdWp1TjFTTzdqM1lUaV9SSktTV0N4cVRzRWNLc3pySlMydFJtdjlfdzJpeDZyZWc3X25hU1VqS0tjQzFLTEVVQnZqLWdvbzYtUWVZTWZnYmxwM1JpcExHWEY1djA4aTJnTVJuWnJwNExmcjhUWU8zZ09pc013QkJUYzVfdC1CWUx6X09zaXdERnhxMU9B?oc=5)
+
+2026-12-18 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVjNRcGJ2YUZ1bXJnekphZmNBODhfMVZYV3BRYXdRY1J2NTYxOUNqQnZfUXdjekRtQXFIT3RleXpvZy1kVEdHY3IxNzh3QV9KTnJvdWp1TjFTTzdqM1lUaV9SSktTV0N4cVRzRWNLc3pySlMydFJtdjlfdzJpeDZyZWc3X25hU1VqS0tjQzFLTEVVQnZqLWdvbzYtUWVZTWZnYmxwM1JpcExHWEY1djA4aTJnTVJuWnJwNExmcjhUWU8zZ09pc013QkJUYzVfdC1CWUx6X09zaXdERnhxMU9B?oc=5)
+
+---
 
 ### [Dr Butler on Darovasertib Data for Primary Uveal Melanoma in OptimUM-09](https://news.google.com/rss/articles/CBMiO0FVX3lxTFAtU0gySXFXT3RJajBEdE1Oc2dSaHpSVzNDaGpHLWEzRnZRWUZCLWhNelZOaUFNcC02clNJ?oc=5)
 

@@ -34,6 +34,14 @@ This page brings together the latest health news about “asma” and lists the 
 
 ## Related News (18)
 
+### [Asthma drug linked to nightmares in children - The Telegraph](https://news.google.com/rss/articles/CBMikgFBVV95cUxPR29zenNMRC1UV3B3Rk9pTEZRbUJmQ2pNc2RGVlNjNEFJcGdXS21xSXNYMUwtWE5VVkpaalR5Mmd6QUVfcUJWMGtaaktGZ2lPMjJNSHBXTXhOX1lDNkRSaDBjMS1GZXRGbzRsRkY2em93bklyV05naHhOY0dySFFmYWpOcTJHeHQ5Yk5wUjJ1LTlaQQ?oc=5)
+
+2026-12-18
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMikgFBVV95cUxPR29zenNMRC1UV3B3Rk9pTEZRbUJmQ2pNc2RGVlNjNEFJcGdXS21xSXNYMUwtWE5VVkpaalR5Mmd6QUVfcUJWMGtaaktGZ2lPMjJNSHBXTXhOX1lDNkRSaDBjMS1GZXRGbzRsRkY2em93bklyV05naHhOY0dySFFmYWpOcTJHeHQ5Yk5wUjJ1LTlaQQ?oc=5)
+
+---
+
 ### [Asthma drug linked to sleeplessness and nightmares in children - The Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmlEU2YxY1B0dk90eVRXVGtjLXMzZjF6LUJ2UVA1R0c0SUltbEttdlRSTHhyOTNLZlRSdnZISFBhZk1DZ28wa2x2OENiNHhCN3k4R0FQWGlIRkNndUNESVFkMDhWcS14MFJpd05BSHVXUzRfR2VoTURmQ29vbFh4OXdvb19Zam05cjUzcEZwTkstNmxFVHR6QUYyZ3loZTVocW1PWHF6d2steEZiQWc?oc=5)
 
 2026-12-17
@@ -167,14 +175,6 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdGt0
 2026-11-23
 
 Source: [JeChange](https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2hzb1NKUDUxUDNJLVBzMUpueV92QU5VSDhlV3hBcGZ6SE90d2J0c0RNUDVnU3llQ0dKTzlEeVZIYnRUWHd6RzdjeTE0bFBabV84QUxqck4zWDY3cnpvWUFyeXFtdnF4Yk5waXo0eUwxWEd0THF5VTdnT3U3ODdSVlBBT0J1M3o2OTZfczA1S053TlN4Uk0zLU5KTnVxaXNtcjNJQjV2VkJBQWhrYzFCQUxaNWJZVFE?oc=5)
-
----
-
-### [Attention, les moisissures sur les murs sont dangereuses pour la santé - 20 Minutes](https://news.google.com/rss/articles/CBMiogFBVV95cUxOaVQ3bnhFNGhqeGhObThwdHFuTWt3MXZUSk5Pc01zS05XemJ2cFNRUmI3dWUyQ3lKMExmTkVPcmxuRk5ydzFrVG0tWDc5dmpGT0Jkc3R4cDFWeTE5ZVZySEQ5Z19rY0Z5RzRvNXdZYk92clplRE1ocHV3Vml0eWNKZ1l3VGtidU1PTk9ZanNFcTZqb3FsWFpFclByTmM5RVFEdXc?oc=5)
-
-2026-11-18
-
-Source: [20 Minutes](https://news.google.com/rss/articles/CBMiogFBVV95cUxOaVQ3bnhFNGhqeGhObThwdHFuTWt3MXZUSk5Pc01zS05XemJ2cFNRUmI3dWUyQ3lKMExmTkVPcmxuRk5ydzFrVG0tWDc5dmpGT0Jkc3R4cDFWeTE5ZVZySEQ5Z19rY0Z5RzRvNXdZYk92clplRE1ocHV3Vml0eWNKZ1l3VGtidU1PTk9ZanNFcTZqb3FsWFpFclByTmM5RVFEdXc?oc=5)
 
 ---
 

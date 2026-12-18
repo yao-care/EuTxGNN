@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 
 ## Related News (50)
 
+### [This is Freya Punter.  She was a five-year-old whose mum thought she just needed to drink more water—until doctors found a rare cancer spreading through her body. 💔
+
+Freya Punter began suffering from constipation, which was put down to her not drinking enough water.
+
+Just a couple of months later, her mum Debbie, 44, spotted a bulge in the lower left side of her daughter's tummy, though doctors at the local walk-in centre were not worried about it.
+
+Then in six months later, before a GP appointment Debbie booked because Freya was taking ages to eat and getting stomach pain, walk-in staff referred her to hospital with a suspected eye infection.
+
+A doctor there felt the bulge during an examination, and tests soon confirmed Freya had neuroblastoma—a rare cancer starting in nerve cells near her left kidney that had already spread to her pelvis and right collarbone.
+
+Debbie said: "I was just reeling when they told us she had cancer. It was such a shock, the last thing I thought was 'cancer'](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeUxGVWNsZFB3aS1QVWlMaFlFZ0p5bm05amU4UGpzcTUwQ2xhcnpqMWt1VUFLY1IyeTZFUmhHTzIwOXJqR0ljdTZ2Z3M4N0RqTlhpN0t2MElCZGhIaHBXcGpPSzVGaE1GVnZCWmtBVGp1Vm9CNnZUV193T3BrWHEzZ1ZXajhGTU9MZWNQS09MMS1lSkNXcU5uTjVJOEFMeG5jekxEZi04YkM4UU4zQzFxOHZhZnF3TGRfTkh0LXhTcTdfZHFKdmtYN09RdVFkcmZnTnNvZWExSlBhTlpieDNHcw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeUxGVWNsZFB3aS1QVWlMaFlFZ0p5bm05amU4UGpzcTUwQ2xhcnpqMWt1VUFLY1IyeTZFUmhHTzIwOXJqR0ljdTZ2Z3M4N0RqTlhpN0t2MElCZGhIaHBXcGpPSzVGaE1GVnZCWmtBVGp1Vm9CNnZUV193T3BrWHEzZ1ZXajhGTU9MZWNQS09MMS1lSkNXcU5uTjVJOEFMeG5jekxEZi04YkM4UU4zQzFxOHZhZnF3TGRfTkh0LXhTcTdfZHFKdmtYN09RdVFkcmZnTnNvZWExSlBhTlpieDNHcw?oc=5)
+
+---
+
 ### [Male Breast Cancer: Leone on Endocrine Therapy and the ETHAN Trial - Targeted Onc](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDdEYzFSbmdseF9rdTlIRW1kRGRnNENhU1Z5dVhwLVJDYXM3WUFzQkVaS3dIWGVZRzlURkVuMWdGN3N2aGVWeDFwSFJqUkNoY19KRnhYWG80YXFpb25jaktWTTVBZEl4MGJiRkFiU2RBT2lveXp0R3dfa1RrcDZmT0Q1TUxqVm9o?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -531,16 +551,6 @@ Source: [Merkur](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ1cxU1gtQW
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb1preUM2TkJzT1ZoTm1fNlFDNE5kNEFFY2hNLVU2T2dIb2k4MGRKM09UV0dHOEVfaTd1Qk9kY0pXd0JwZlJCXzFCQjFpZUZJV1dCSU1sVHk5bl8tU2ZZc1BGc093bG9PS0l4eGRTd09YNkZNVUhOODdiN19rci00dzdiYUR2emVWVGhzQnNNdU1Mcll4ZmtnS0lEbFd4bjJ1Vk1xQ0x0Q1FySEE?oc=5)
-
----
-
-### [Breast cancer: MRI shows which patients can skip radiotherapy after surgery](https://news.google.com/rss/articles/CBMimwFBVV95cUxOR0JmanhVTEpqR2FvdmVVeF9WTC1mMjVmbFY2NThIdWh6UnBnTzBQQmtOaFBHZzlPNmVDaHRkeFM0ZnNuTzRVVElJZ1UydjFmVnBENEVPdUxFQ1pWTXVyVExsQjc4TERiR2MxaVNhRFZKMzhBaFl0WS1iSEFrVFJHcWFYRjJDb01EbTh0YmI4TGJBY1BTN3V6a2dLVQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxOR0JmanhVTEpqR2FvdmVVeF9WTC1mMjVmbFY2NThIdWh6UnBnTzBQQmtOaFBHZzlPNmVDaHRkeFM0ZnNuTzRVVElJZ1UydjFmVnBENEVPdUxFQ1pWTXVyVExsQjc4TERiR2MxaVNhRFZKMzhBaFl0WS1iSEFrVFJHcWFYRjJDb01EbTh0YmI4TGJBY1BTN3V6a2dLVQ?oc=5)
 
 ---
 

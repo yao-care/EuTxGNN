@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pembrolizumab. 9 predicted indications."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Pembrolizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Pembrolizumab?">
-<strong>Pembrolizumab</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
+<strong>Pembrolizumab</strong> currently has <strong>31 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Pembrolizumab with the lates
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (31)
+
+### [Melanoma sulla pianta del piede, il numero del referto che conta anche dopo l’intervento](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVjNRcGJ2YUZ1bXJnekphZmNBODhfMVZYV3BRYXdRY1J2NTYxOUNqQnZfUXdjekRtQXFIT3RleXpvZy1kVEdHY3IxNzh3QV9KTnJvdWp1TjFTTzdqM1lUaV9SSktTV0N4cVRzRWNLc3pySlMydFJtdjlfdzJpeDZyZWc3X25hU1VqS0tjQzFLTEVVQnZqLWdvbzYtUWVZTWZnYmxwM1JpcExHWEY1djA4aTJnTVJuWnJwNExmcjhUWU8zZ09pc013QkJUYzVfdC1CWUx6X09zaXdERnhxMU9B?oc=5)
+
+2026-12-18 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVjNRcGJ2YUZ1bXJnekphZmNBODhfMVZYV3BRYXdRY1J2NTYxOUNqQnZfUXdjekRtQXFIT3RleXpvZy1kVEdHY3IxNzh3QV9KTnJvdWp1TjFTTzdqM1lUaV9SSktTV0N4cVRzRWNLc3pySlMydFJtdjlfdzJpeDZyZWc3X25hU1VqS0tjQzFLTEVVQnZqLWdvbzYtUWVZTWZnYmxwM1JpcExHWEY1djA4aTJnTVJuWnJwNExmcjhUWU8zZ09pc013QkJUYzVfdC1CWUx6X09zaXdERnhxMU9B?oc=5)
+
+---
+
+### [Bladder cancer reports show pembrolizumab neuropathy and older-age ILD signals](https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3RfWExNbFFBc3pjNkt3NnVaNmMzMm4zNnEwZ2lFM1NfbURXU2ZILTMtZkNreUxFb2d3V3RJZkVWMWpOTUcxeUt2VGVqSTFKRzFEWnZfSUQyV29uTkhDN19sUVVVeWhOYlF1TUJYeC1UbXZhUmtSbHRuZGJ0akxPWHNDaVg3S29NRVN6b3ZjcGJoNVRUNlU5QUhsWTZha3F3emFZNHdB?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “pembrolizumab” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3RfWExNbFFBc3pjNkt3NnVaNmMzMm4zNnEwZ2lFM1NfbURXU2ZILTMtZkNreUxFb2d3V3RJZkVWMWpOTUcxeUt2VGVqSTFKRzFEWnZfSUQyV29uTkhDN19sUVVVeWhOYlF1TUJYeC1UbXZhUmtSbHRuZGJ0akxPWHNDaVg3S29NRVN6b3ZjcGJoNVRUNlU5QUhsWTZha3F3emFZNHdB?oc=5)
+
+---
+
+### [Intismeran Plus Pembrolizumab Meets Expansion Bar in Urothelial Cancer - Targeted Onc](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYVF0RzFnMDJfOVYzaGl3dDJjU05QcW90TTdBb0pWejJJWWVNeVpqZVlTVnJPRzlCaUxSNlVEM05ubS1jY0lXTDVPdll2VF84UmVXRzVBelZoRHU5MFJlbWZfT3NNNUhPTDh2eWhaR2xGRkthZTlTUlVlT0pGSkgwVWY0U2VlckhDcmYwMVIyVEc1OW8?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">urothelial cancer</span>
+
+<span class="news-basis">Link: “pembrolizumab” → the news mentions this drug</span>
+
+Source: [Targeted Onc](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYVF0RzFnMDJfOVYzaGl3dDJjU05QcW90TTdBb0pWejJJWWVNeVpqZVlTVnJPRzlCaUxSNlVEM05ubS1jY0lXTDVPdll2VF84UmVXRzVBelZoRHU5MFJlbWZfT3NNNUhPTDh2eWhaR2xGRkthZTlTUlVlT0pGSkgwVWY0U2VlckhDcmYwMVIyVEc1OW8?oc=5)
+
+---
 
 ### [Dr Butler on Darovasertib Data for Primary Uveal Melanoma in OptimUM-09](https://news.google.com/rss/articles/CBMiO0FVX3lxTFAtU0gySXFXT3RJajBEdE1Oc2dSaHpSVzNDaGpHLWEzRnZRWUZCLWhNelZOaUFNcC02clNJ?oc=5)
 
@@ -73,6 +103,16 @@ Source: [The ASCO Post](https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTF
 
 ---
 
+### [Intismeran plus pembrolizumab meets interim efficacy threshold in high-risk muscle-invasive urothelial cancer - Urology Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVU9jTzVDWl9EMlNzdWNWVFVuNGd3anRja19Nb0lQT2Z3TzI4VjhTVWF3ckFYS0hvdXJ5YTlzS2Q0UjkyeWN3Q2J6cW1XOGJoaDBnQzRUVlRQYXNxS0wwWXJQaFA5SElFRmRGVGZrQ1lDTEFkM1hRTlpuOG9walpNblZoWUJoaGpyejNlT2JrVEZqUVh0WnVOZVY3dEVJODZsUVUtQ2F0TF9sc2xyN0VDeTg3Z2RTQWJMbEY0RjdjSjdJWmRkeXlWLWJyY3FGQVdsSnlGMURFcHIyRmc?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">urothelial cancer</span>
+
+<span class="news-basis">Link: “pembrolizumab” → the news mentions this drug</span>
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVU9jTzVDWl9EMlNzdWNWVFVuNGd3anRja19Nb0lQT2Z3TzI4VjhTVWF3ckFYS0hvdXJ5YTlzS2Q0UjkyeWN3Q2J6cW1XOGJoaDBnQzRUVlRQYXNxS0wwWXJQaFA5SElFRmRGVGZrQ1lDTEFkM1hRTlpuOG9walpNblZoWUJoaGpyejNlT2JrVEZqUVh0WnVOZVY3dEVJODZsUVUtQ2F0TF9sc2xyN0VDeTg3Z2RTQWJMbEY0RjdjSjdJWmRkeXlWLWJyY3FGQVdsSnlGMURFcHIyRmc?oc=5)
+
+---
+
 ### [Plymouth patient makes history in global melanoma vaccine trial - Tavistock Times Gazette](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMVpfUFZGRi04a3FPMlpMN0Z1aFd5X09tc0R5M0x6NmU3VnlZb2FIb052ODhva1puak1LRTJlanJ5SmdLZEdiNUFCdVRnM1owd0VheFRCTUY5THZEYXk2QW5UVC1PSlNTbFBSZjFGVEczeVpIT01PVUVrTnpKaWZQRGdqU21oc29YVjdEZDJYb0w?oc=5)
 
 2026-12-17 <span class="news-indication-tag">melanoma</span>
@@ -83,6 +123,16 @@ Source: [Tavistock Times Gazette](https://news.google.com/rss/articles/CBMikAFBV
 
 ---
 
+### [Intismeran, Pembrolizumab Clear Bladder Cancer Bar for Merck, Moderna - BioPharm International](https://news.google.com/rss/articles/CBMinAFBVV95cUxOT2doXzZOZnpPY20xZlpwSy0xWVJOMjlnREc4bExpTDVnVlBlSjE1c21oaTB1U2F2SVBfRkllM2Q5Y1FOMzh5TjM5VXdYb1FLQm1veGw0a0JnSzk2RFI3a010ZmtsVFlnbUFfODJIV05qVFMyU3g0MFBIVEkyQ2MxMlFzTDVWcU12bHlZd2NDLXpkVWdNemRneTc5anI?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “pembrolizumab” → the news mentions this drug</span>
+
+Source: [BioPharm International](https://news.google.com/rss/articles/CBMinAFBVV95cUxOT2doXzZOZnpPY20xZlpwSy0xWVJOMjlnREc4bExpTDVnVlBlSjE1c21oaTB1U2F2SVBfRkllM2Q5Y1FOMzh5TjM5VXdYb1FLQm1veGw0a0JnSzk2RFI3a010ZmtsVFlnbUFfODJIV05qVFMyU3g0MFBIVEkyQ2MxMlFzTDVWcU12bHlZd2NDLXpkVWdNemRneTc5anI?oc=5)
+
+---
+
 ### [When will the Moderna cancer vaccine be available? FDA filing for melanoma is due by year end - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLMmw2UFdGYURYZGF2OHdaNXJXalVoUE1Gc2lKU1RENmgzY1hrTE5jaTZIdFBWd3pSNlNKd2txekFNM1dCVTJKZW03LTNJUlJsbjJJ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
@@ -90,6 +140,16 @@ Source: [Tavistock Times Gazette](https://news.google.com/rss/articles/CBMikAFBV
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLMmw2UFdGYURYZGF2OHdaNXJXalVoUE1Gc2lKU1RENmgzY1hrTE5jaTZIdFBWd3pSNlNKd2txekFNM1dCVTJKZW03LTNJUlJsbjJJ?oc=5) · [Nacionale](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWENDaXFvQzR3enZkaWdqQmV4dmxzUGxlRlB0dURKZF9vVU14WFpmUWZrbUNGTGZKNVNITTUwMl9TeVA0amlSdzBlczdjMHV4dldVRUFybXRuZGs4NDRZblpZNHlZWnQ1X21iNnY4QVNiLU1ycjBLX3pFMFdRX1VxTlFuVncwRVc5ZV9xTS1UTGhwSEJBQVBLbFlsTHZheFVCRlVRYTIwcDE4RVdCZlE?oc=5)
+
+---
+
+### [Merck and Moderna Announce Phase 2 INTerpath-005 Trial Evaluating Intismeran Autogene Plus KEYTRUDA® (pembrolizumab) in Patients With Radically Resected High-Risk Muscle-Invasive Urothelial Cancer Met Criteria to Support Clinical Program Expa - Business Wire](https://news.google.com/rss/articles/CBMirgNBVV95cUxQbEllT3p3UWxoTmk4TjhSY3NaOU5MMEZlNHU4aE92ZUo4SXBmZWhsUVFqbmZvdDhqYS1HS1BIUGxPSHdrUzhIaS1pX0lGOHlVZS1yaHQtNURoT0JZMHBVVUVqbVZubWJkTGJ6eTZUSkg2VGJsc1d4ODlabmJ4dkp4bTRIY1pYMlJxdUZTQ3VyMjBMbFdIbUxlM1phd1NOMkpVeVdSVXN3Z0lPMWJQdC1pVGlxaUo5OTVLRlVjNHNEYmNFbUZSUGJ1cEJ3d2RpUmxHTW1qdnFKbGpxWlBMZ1hSZVBJLVh0bGlsX1FjRWFMbm9aeDdRQVRDZElTU21lQjBQVy1xV1VGdVhuTGxKck95RjNCN2EzTzF0RkdQWV9zSGV4VDl3UGVMQXdmcmk3QjAtdkdMa0ZjZlE0al81WnIySS1HNFIxVU1lZk43TUJ3QTN2Y21ocmZKTlFsVU1hLU1sVG9nbW44SFRuVEo4VDdxemlUMTl3N25UN2hLaXpDVW1vTE5KeU9MT3o5Ymw0LXFjMFpFRVF5MmZHN3Nxa1ZaOXpQSlpUeXg2OUlqSzZn?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">urothelial cancer</span>
+
+<span class="news-basis">Link: “pembrolizumab” → the news mentions this drug</span>
+
+Source: [Business Wire](https://news.google.com/rss/articles/CBMirgNBVV95cUxQbEllT3p3UWxoTmk4TjhSY3NaOU5MMEZlNHU4aE92ZUo4SXBmZWhsUVFqbmZvdDhqYS1HS1BIUGxPSHdrUzhIaS1pX0lGOHlVZS1yaHQtNURoT0JZMHBVVUVqbVZubWJkTGJ6eTZUSkg2VGJsc1d4ODlabmJ4dkp4bTRIY1pYMlJxdUZTQ3VyMjBMbFdIbUxlM1phd1NOMkpVeVdSVXN3Z0lPMWJQdC1pVGlxaUo5OTVLRlVjNHNEYmNFbUZSUGJ1cEJ3d2RpUmxHTW1qdnFKbGpxWlBMZ1hSZVBJLVh0bGlsX1FjRWFMbm9aeDdRQVRDZElTU21lQjBQVy1xV1VGdVhuTGxKck95RjNCN2EzTzF0RkdQWV9zSGV4VDl3UGVMQXdmcmk3QjAtdkdMa0ZjZlE0al81WnIySS1HNFIxVU1lZk43TUJ3QTN2Y21ocmZKTlFsVU1hLU1sVG9nbW44SFRuVEo4VDdxemlUMTl3N25UN2hLaXpDVW1vTE5KeU9MT3o5Ymw0LXFjMFpFRVF5MmZHN3Nxa1ZaOXpQSlpUeXg2OUlqSzZn?oc=5)
 
 ---
 

@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 
 ## Related News (50)
 
+### [Herpes Zoster (fuoco di Sant'Antonio), i cardiologi: vaccinarsi per proteggere anche il cuore - Corriere della Sera](https://news.google.com/rss/articles/CBMimgJBVV95cUxPN2tIbjZoeUZ5X3V5ZnRXM1BNYzl4a0M4MEZGWGxDRzlzS2NiNzVISk9lZTFzUFppVjZUcS1Kd1d2S1ZhcXhKMFlleENGVzl0QmJmaENCbDRuaWUxUmtSaFpBSWNDbVZNRVdSbWNfNlhNRXNRTVFEaVRRVVpBVVBvSm9WUlRReVAzamprdG5qa2Nld01xRHFReWlLM0VvMjBQOWpxZjN5bFY0R1pBaXFkSkg5NmtYTTd5aXQ2S24yUk5LTEVBTl9KVThvdXZJdkVSd3RPOU1zMVFjM29LZmNGcnZDelZ6X2QtUVRhZ1h6WnJsYVFnRXVETnlGSFI1MlowaVhoT3hvZnhZWnRnZWo3TDVYTWNueHVBOXfSAZ8CQVVfeXFMUDRTa09BU0RGQUR6SGlvM2FvQTdVM2VvZTdXaE5OWnVvVFUyUWxfSTVhSEF0QjVXWE9iekZ6TVhHdDhHS280WUpBaWNuZldObDNkNFY1cVNQdUF3MDhiem5XcVdtOHQ3cU9GVUtjdy0xNFN6anBMbWpGYnV6YkxodTNoQUVvVV9oRE5FRWplOHB6ZmJaaWhqWXlBTGNDV2VPa3ozdjM5T2N2OEk4NWRzWkpBS3FmSlNpT1FvUzVPZ2REaXRmckY3OVBxMW9YY0J1SmlZdFh1eXlac1V2SzY2dHRrSm1rMkFWY2RnUUFHUjBYVGRITG41WUMwcnZ3MGE1TFdIT3hCb0RSdHp6d2tmaldRN0ZfTjVUejdYS3lrX0U?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMimgJBVV95cUxPN2tIbjZoeUZ5X3V5ZnRXM1BNYzl4a0M4MEZGWGxDRzlzS2NiNzVISk9lZTFzUFppVjZUcS1Kd1d2S1ZhcXhKMFlleENGVzl0QmJmaENCbDRuaWUxUmtSaFpBSWNDbVZNRVdSbWNfNlhNRXNRTVFEaVRRVVpBVVBvSm9WUlRReVAzamprdG5qa2Nld01xRHFReWlLM0VvMjBQOWpxZjN5bFY0R1pBaXFkSkg5NmtYTTd5aXQ2S24yUk5LTEVBTl9KVThvdXZJdkVSd3RPOU1zMVFjM29LZmNGcnZDelZ6X2QtUVRhZ1h6WnJsYVFnRXVETnlGSFI1MlowaVhoT3hvZnhZWnRnZWo3TDVYTWNueHVBOXfSAZ8CQVVfeXFMUDRTa09BU0RGQUR6SGlvM2FvQTdVM2VvZTdXaE5OWnVvVFUyUWxfSTVhSEF0QjVXWE9iekZ6TVhHdDhHS280WUpBaWNuZldObDNkNFY1cVNQdUF3MDhiem5XcVdtOHQ3cU9GVUtjdy0xNFN6anBMbWpGYnV6YkxodTNoQUVvVV9oRE5FRWplOHB6ZmJaaWhqWXlBTGNDV2VPa3ozdjM5T2N2OEk4NWRzWkpBS3FmSlNpT1FvUzVPZ2REaXRmckY3OVBxMW9YY0J1SmlZdFh1eXlac1V2SzY2dHRrSm1rMkFWY2RnUUFHUjBYVGRITG41WUMwcnZ3MGE1TFdIT3hCb0RSdHp6d2tmaldRN0ZfTjVUejdYS3lrX0U?oc=5)
+
+---
+
+### [Seien Sie während längerer Perioden mit starker Kälte wachsam gegenüber gefährlichen Krankheiten.](https://news.google.com/rss/articles/CBMifkFVX3lxTE9xMlNvclFOWTdoQ1l5NUtVU3hTbVlDVE9TckhDZElqZEVobnZqbmh0aURMMkRuY3hHMWt0UjY5ODB3VmtrODh4WlJGSTZuS1R4MDV4NnFtOHVfRS16MGZ4UWcyM25PelFHenJDdUx3eHNUclE4Wnc0eWtlTkkxUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Link: “Schlaganfall” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE9xMlNvclFOWTdoQ1l5NUtVU3hTbVlDVE9TckhDZElqZEVobnZqbmh0aURMMkRuY3hHMWt0UjY5ODB3VmtrODh4WlJGSTZuS1R4MDV4NnFtOHVfRS16MGZ4UWcyM25PelFHenJDdUx3eHNUclE4Wnc0eWtlTkkxUQ?oc=5)
+
+---
+
 ### [El Hospital Gregorio Marañón acoge un encuentro sobre el impacto de la gripe en la salud cardiovascular - Espacio Diario](https://news.google.com/rss/articles/CBMiygFBVV95cUxPcTVnUklmel9XNjZEZ3dpSEQyNnZrc250NGZnSzlaeUxmX0R4R3dqb1pYUE45SEVuTHFsNVpCZnc4UVlVOW9jelh2RFExX2NJQVI1aW12SmZzblJWWXlKX0RjUE9GcE5VZk13T3E0aGlWQ2NYM2U5Wi0ydmxHeEhCTHBabzRoU21SSDZxejBvUmJCdUZRRlRJUk9HLWJydXMwUUthSzE3N3g0SFZJbVV2dDdDUU10S1BHTkJVYjlBYldNNVhlUFQxOEhR?oc=5)
 
 2026-12-18 <span class="news-indication-tag">ictus</span>
@@ -90,6 +110,16 @@ Source: [Medianet News Hub](https://news.google.com/rss/articles/CBMi2AFBVV95cUx
 <span class="news-basis">Link: “Schlaganfall” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRnY5YUlGTlZUOHltcnVjaUhyUFU4bFhnQ2NoQ2NQcVAzUzI4LVFoZk0zTVhuMWdJYjFWSDBrSGN3RGczLWdiUDJRZGdwbHB3dzVfSDRvV0ZQTzdITGlxRVQxbWFEUjd5OW0tMEhMWTN3QWFBa2xEbnFodGhRLXBWLU5CSQ?oc=5)
+
+---
+
+### [El riesgo cardiovascular de la gripe que desconoce el 80 % de los españoles](https://news.google.com/rss/articles/CBMibkFVX3lxTE5EOFBncWJudzQtUGJfSE80QkpZQW85bi0yNDZXRjIzRkpPMU5zd0FQdHVLenRjSE1wcC1LMTJnd0Z4WTlTSklJVzh3d19TUUpzRUVqdkN5QTBHTjY4djdOZXh6a0JzLWVYS05KS3Nn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [GNDiario](https://news.google.com/rss/articles/CBMibkFVX3lxTE5EOFBncWJudzQtUGJfSE80QkpZQW85bi0yNDZXRjIzRkpPMU5zd0FQdHVLenRjSE1wcC1LMTJnd0Z4WTlTSklJVzh3d19TUUpzRUVqdkN5QTBHTjY4djdOZXh6a0JzLWVYS05KS3Nn?oc=5)
 
 ---
 
@@ -170,16 +200,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Redacción Médica](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbkowTlUzYlE4ZTNBWUk1WHBYaTQxQTJqYTRDWmxubXFxMEJlaFdkNVN2bk94aDdZdEFxblRPOXVwYUJ2bWVMMXdfUFM3Z1BTQ2lNVlVZX1RMOFZkZXc2TWRXR09QNW95bTNjZUd6VzY1M1VUWXJ2d2Uza1NiR2VESkQwZFVGN0VKd21fd3RzeWNHVS1IZHJTcll5ZVpTSGNveFpuLUo2NHA0RHJJeUpLSm1jWFRtNWJpVVZBMW1mbnV0b1lCNDRTUTVyUkdwaEU2anVycU9DOWNaTXY5eE5CU2gxZGM5SjVvR2RtT3AtcXTSAfYBQVVfeXFMT3NvQzVSUjZUTzJPSmRyNjE1Z2lPNzlOOEZIWE1EU1ZMQlF2ZDZGcV91RkpaVDhxVkZFVnFSTUhoMW9GN0pCT1J1T05wZ3psUkhrdE93dmtDM0phdXFGM29McURNQU5zTUgtOVoyXzZYbW1BWlN4MzRvLVBiWnF3T0JZVnc2UFh6Q0ZNZ3hjaENSYVZWbFlnR3pVV1h6ZDcwVUtFWnY4ek5JNzhnRGFkYnNTTlBPck1GSlNIUFI0ZmloOHFMVVpSRDA4TW9zQXNmd29PSllnYW9PdGdOYUFBX1ItaUhSOXBQTEt1bHZ0S3FRTnUwVmV3?oc=5)
-
----
-
-### [Herpes Zoster (fuoco di Sant'Antonio), i cardiologi: vaccinarsi per proteggere anche il cuore - Corriere della Sera](https://news.google.com/rss/articles/CBMimgJBVV95cUxPN2tIbjZoeUZ5X3V5ZnRXM1BNYzl4a0M4MEZGWGxDRzlzS2NiNzVISk9lZTFzUFppVjZUcS1Kd1d2S1ZhcXhKMFlleENGVzl0QmJmaENCbDRuaWUxUmtSaFpBSWNDbVZNRVdSbWNfNlhNRXNRTVFEaVRRVVpBVVBvSm9WUlRReVAzamprdG5qa2Nld01xRHFReWlLM0VvMjBQOWpxZjN5bFY0R1pBaXFkSkg5NmtYTTd5aXQ2S24yUk5LTEVBTl9KVThvdXZJdkVSd3RPOU1zMVFjM29LZmNGcnZDelZ6X2QtUVRhZ1h6WnJsYVFnRXVETnlGSFI1MlowaVhoT3hvZnhZWnRnZWo3TDVYTWNueHVBOXfSAZ8CQVVfeXFMUDRTa09BU0RGQUR6SGlvM2FvQTdVM2VvZTdXaE5OWnVvVFUyUWxfSTVhSEF0QjVXWE9iekZ6TVhHdDhHS280WUpBaWNuZldObDNkNFY1cVNQdUF3MDhiem5XcVdtOHQ3cU9GVUtjdy0xNFN6anBMbWpGYnV6YkxodTNoQUVvVV9oRE5FRWplOHB6ZmJaaWhqWXlBTGNDV2VPa3ozdjM5T2N2OEk4NWRzWkpBS3FmSlNpT1FvUzVPZ2REaXRmckY3OVBxMW9YY0J1SmlZdFh1eXlac1V2SzY2dHRrSm1rMkFWY2RnUUFHUjBYVGRITG41WUMwcnZ3MGE1TFdIT3hCb0RSdHp6d2tmaldRN0ZfTjVUejdYS3lrX0U?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMimgJBVV95cUxPN2tIbjZoeUZ5X3V5ZnRXM1BNYzl4a0M4MEZGWGxDRzlzS2NiNzVISk9lZTFzUFppVjZUcS1Kd1d2S1ZhcXhKMFlleENGVzl0QmJmaENCbDRuaWUxUmtSaFpBSWNDbVZNRVdSbWNfNlhNRXNRTVFEaVRRVVpBVVBvSm9WUlRReVAzamprdG5qa2Nld01xRHFReWlLM0VvMjBQOWpxZjN5bFY0R1pBaXFkSkg5NmtYTTd5aXQ2S24yUk5LTEVBTl9KVThvdXZJdkVSd3RPOU1zMVFjM29LZmNGcnZDelZ6X2QtUVRhZ1h6WnJsYVFnRXVETnlGSFI1MlowaVhoT3hvZnhZWnRnZWo3TDVYTWNueHVBOXfSAZ8CQVVfeXFMUDRTa09BU0RGQUR6SGlvM2FvQTdVM2VvZTdXaE5OWnVvVFUyUWxfSTVhSEF0QjVXWE9iekZ6TVhHdDhHS280WUpBaWNuZldObDNkNFY1cVNQdUF3MDhiem5XcVdtOHQ3cU9GVUtjdy0xNFN6anBMbWpGYnV6YkxodTNoQUVvVV9oRE5FRWplOHB6ZmJaaWhqWXlBTGNDV2VPa3ozdjM5T2N2OEk4NWRzWkpBS3FmSlNpT1FvUzVPZ2REaXRmckY3OVBxMW9YY0J1SmlZdFh1eXlac1V2SzY2dHRrSm1rMkFWY2RnUUFHUjBYVGRITG41WUMwcnZ3MGE1TFdIT3hCb0RSdHp6d2tmaldRN0ZfTjVUejdYS3lrX0U?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMivwFBVV95cUxQaU
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Digital Trends](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTnlUYVNWbFhoSlhxaWRiNXNBdjlLMllNRnJubEtzVlN3VkRkdkw1Z2I4c1lqaXowTjVMS3JHajdvYVNaTlVzMG9udHhkbFJkNWZNeUI2Vzh4ZE5aQnNZLXBJRkw5UUN5cUtyRkNqb3pPYlNsREl5Ty1nMXRIc2N5R1VmM3VnTmxQZUxaenU1YnVNYWpnclh2MU11VWM4UkNlaDM5X21YUlowSzhmbEZUSVRoQ011UlpVQnRWNzJTZnNFMVcyT0ZMZHQ4ZHVjMklQTHc?oc=5)
-
----
-
-### [Terumo Signs EMEA Distribution Deal for Cometiu and Comex Stroke Devices](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdUZGb1ctTWVTOFFHWW5CMHpBcm1pQjMxZ1RMMHJaTGRHcDVIbURhamxtQ3djNnh0WmRPS3Z3UEhUOVVkN0g4Rzlya3ZBRnNDQm9rNzFoLXUyRl9pWDVURlVvM2s0VEpSdzh6ZHQ1cmRoems4c3lyU1FUZE53WVRaTHBYRQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdUZGb1ctTWVTOFFHWW5CMHpBcm1pQjMxZ1RMMHJaTGRHcDVIbURhamxtQ3djNnh0WmRPS3Z3UEhUOVVkN0g4Rzlya3ZBRnNDQm9rNzFoLXUyRl9pWDVURlVvM2s0VEpSdzh6ZHQ1cmRoems4c3lyU1FUZE53WVRaTHBYRQ?oc=5)
-
----
-
-### [ChatGPT spots man is having stroke in chat about tech support](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBneC0wYzh3QkJqVzMtMzgyN0tWZFZpdjBDSHZOM0NFYmg5S3dEa2M1TlhYZ2hoS2xKTE5Rd3U5Q214OXlLZ1E3VlZQVlRORlNJWEt5MlhGczk3Z00?oc=5)
-
-2026-12-10 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBneC0wYzh3QkJqVzMtMzgyN0tWZFZpdjBDSHZOM0NFYmg5S3dEa2M1TlhYZ2hoS2xKTE5Rd3U5Q214OXlLZ1E3VlZQVlRORlNJWEt5MlhGczk3Z00?oc=5)
 
 ---
 

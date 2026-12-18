@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Apixaban. 1 predicted indications."
 permalink: /news/apixaban/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Apixaban News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Apixaban?">
-<strong>Apixaban</strong> currently has <strong>14 news articles</strong>, with 1 predicted indications.
+<strong>Apixaban</strong> currently has <strong>13 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Apixaban with the latest hea
 <p><a href="{{ '/drugs/apixaban/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (13)
 
 ### [Some Women Say Pregnancy Erased Allergies, Migraines, and More. The Science Is Now Catching Up. - Women's Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMlYtNGxkWHhkUDN3c0J2eGR5alZ5NXp6Mk0zQlNmaWU4WUduemJxNERBODh2MGtMYnhtTVRhdXhMZXBPaEM3cmhROV9WSnlYWklqUUxhQUN1eHl4ckhoYk5EMXcyemY5dDlsRDRiQlU2LXNsS2UtVXJMMnYtMWFadWdKVXVZRW5td0E?oc=5)
 
@@ -162,16 +162,6 @@ Source: [NeedToKnow.co.uk](https://news.google.com/rss/articles/CBMidEFVX3lxTE16
 <span class="news-basis">Link: “apixaban” → the news mentions this drug</span>
 
 Source: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd1BuaFNWN29yZ0dITGVySm9fWXN0VmdKSmVwSkwwZHhEdjVRNnhpd09SaUt4OXVqWVRFVjJBOUhaT2hqdlB1RzlkMDR4dlcxY1dnQmZtcFY2MnNVdUdzRk42SlhkRWZ3Z0ZFd2txMXVRSzVIZHdSMXlOM21aQ1huajNfbklRUERPbDRNUTNsM1pUak9rMnNRZVhLamFWUkc2TVd1WlFTSDRXdXRmeUJvVDZjUk9VbVFrZGRBTU5adUcwZ9IBvAFBVV95cUxNX0Z4MlpmVWdWUUV2U29zNVo1VUx0Q2ZLZUk4WE03MUZWV21taXdZUGMzTEZ2Z1c1Yk9PMU4ySHJTX1g3a3VqTU9hLTVESkxBY3lEbGVfLTRiTzhadGFqWTlpeF92WUk2VDNzTW13ZzZZaVBvTnpQbnNMYW90MVo0X2E0SHZDUGI4R2FzeldyQVB3ZmZCUndPUzdfNlNKM3REZTdVU0RNUkJ4bGMxdWhKU19lWXJOUE9rLTNqUw?oc=5)
-
----
-
-### [Suffering from migraines linked to an increased risk of deadly condition by the age of 60 - The Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaUFYanQ2NUFUUTRMZGhGZjJ4aHlwNk1Jam1NQlVxUjRJUWYwY2k0QWRzZnJqWkFhdV9SWkQtX1JESDJaekIxWk9PaXhkRGR1Z2lrcU80ODhCVnpuRUk1elFybXl1NC05YU81S2tDZ1ZzNmwyR2V4QURSQnkzbEt4Ni1LcWhPNmM?oc=5)
-
-2026-11-18 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaUFYanQ2NUFUUTRMZGhGZjJ4aHlwNk1Jam1NQlVxUjRJUWYwY2k0QWRzZnJqWkFhdV9SWkQtX1JESDJaekIxWk9PaXhkRGR1Z2lrcU80ODhCVnpuRUk1elFybXl1NC05YU81S2tDZ1ZzNmwyR2V4QURSQnkzbEt4Ni1LcWhPNmM?oc=5)
 
 ---
 
