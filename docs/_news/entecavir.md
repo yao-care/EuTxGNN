@@ -143,6 +143,16 @@ Source: [SRHE Blog](https://news.google.com/rss/articles/CBMimgFBVV95cUxNamEyOUh
 
 ---
 
+### [Primary Biliary Cholangitis-Autoimmune Hepatitis Variant Syndrome: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMy1RMGJiaktKajhDcDFUV2JvQXM3TlA0c1hnUUtfZThvNG9yRndqMEVYR3lrNHVSV2FYdjVidkQxcGNVV1NXWHM3SFVteUd6VUtMMWl1aVBob3dudC0takVRMHJ0aGo0NE1hb1lrbVk5cXFCMGdlZkljX2JFNFpzOFBJZURmT29CWGtxNHd0Q3drOXhjcFNWb3ZnVUpaeUtJZXI2WkhjNHRTQmgyOWQxNzJId0ZFQW1RUkVKX0UyemFkVHJRX2c?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMy1RMGJiaktKajhDcDFUV2JvQXM3TlA0c1hnUUtfZThvNG9yRndqMEVYR3lrNHVSV2FYdjVidkQxcGNVV1NXWHM3SFVteUd6VUtMMWl1aVBob3dudC0takVRMHJ0aGo0NE1hb1lrbVk5cXFCMGdlZkljX2JFNFpzOFBJZURmT29CWGtxNHd0Q3drOXhjcFNWb3ZnVUpaeUtJZXI2WkhjNHRTQmgyOWQxNzJId0ZFQW1RUkVKX0UyemFkVHJRX2c?oc=5)
+
+---
+
 ### [„Die Bekämpfung von AIDS beginnt mit dem Zugang zu Medikamenten.“](https://news.google.com/rss/articles/CBMid0FVX3lxTE16MER2aVhJY1hJN3hpMm42Z2xwMC02WWJYXzlEOU5kaFI4alIzZEFtN1U2OFJJY2pQZVdWbkxQVzNsN1RlM1RBaUk2N002V243NXJUMU9mcDFaRFBibUgwTndNNTN2Zi16TnlxdXdLNUZaS2V1OERZ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">AIDS</span>
@@ -150,6 +160,16 @@ Source: [SRHE Blog](https://news.google.com/rss/articles/CBMimgFBVV95cUxNamEyOUh
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE16MER2aVhJY1hJN3hpMm42Z2xwMC02WWJYXzlEOU5kaFI4alIzZEFtN1U2OFJJY2pQZVdWbkxQVzNsN1RlM1RBaUk2N002V243NXJUMU9mcDFaRFBibUgwTndNNTN2Zi16TnlxdXdLNUZaS2V1OERZ?oc=5)
+
+---
+
+### [New data on hepatitis B and C has been released, and the results are mixed](https://news.google.com/rss/articles/CBMimwFBVV95cUxQa001QkFUbDZHU1JzSzBGTjB0aXU4SXI0aW4zeDNNVEN4a3d2MjdhRkFaX1g5aHl1SlVfbk5VVmd4YXB0d24zbzk1bGx1ZjFiWjd3LXd2S0NySUJGM2F1RFc5ZVktVXlnQmZVRFZaVnE3ZU1nZDZ5YnlfdEJSVkQweUF1b2RtR3drMkhIX2psSjBfanBTbW1NS1k3SQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [QNews](https://news.google.com/rss/articles/CBMimwFBVV95cUxQa001QkFUbDZHU1JzSzBGTjB0aXU4SXI0aW4zeDNNVEN4a3d2MjdhRkFaX1g5aHl1SlVfbk5VVmd4YXB0d24zbzk1bGx1ZjFiWjd3LXd2S0NySUJGM2F1RFc5ZVktVXlnQmZVRFZaVnE3ZU1nZDZ5YnlfdEJSVkQweUF1b2RtR3drMkhIX2psSjBfanBTbW1NS1k3SQ?oc=5)
 
 ---
 
@@ -233,6 +253,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQU
 
 ---
 
+### [Screening key to eliminating hepatitis: Dr Saiful - New Age BD](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNWZjcjFOeGZ2MHpoTnlWcGdpNU1XVDNPVkRvV3h1UW9BaEIySlhuQzMtc1JMNVV6RjBxMUpfZFRPX3pBWXlRRUIxMENCV2dDUks1SVo3ZHNTRU9CMEc1VGNvd3IwR2xNaFB1eVpGQ0I4LUlkV21FZktIaHl3V2YwZ3c4UkZraUZDS0E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [New Age BD](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNWZjcjFOeGZ2MHpoTnlWcGdpNU1XVDNPVkRvV3h1UW9BaEIySlhuQzMtc1JMNVV6RjBxMUpfZFRPX3pBWXlRRUIxMENCV2dDUks1SVo3ZHNTRU9CMEc1VGNvd3IwR2xNaFB1eVpGQ0I4LUlkV21FZktIaHl3V2YwZ3c4UkZraUZDS0E?oc=5)
+
+---
+
 ### [40 Jahre AIDS - Wir leben noch im TV Programm: 15.12. - 14:45 - tagesschau24](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNjc1ZE4xQ0U3cXNYZFcySm9kRjhfSzhQUWRNU0xlVllNTVVvUGRWckJTbU1NZXhscjlpdzB3YWYwaVY1QXBlYlF3OGdXTEMzejUzak5fa3FCVUF6ZVk0X0ZZblVZSUdlMnBjbkZaT0ZtUkdwQVBVTzNtTF82MVN4UGtVVGRxSEJwSDBMM01odm5oN243TVE?oc=5)
 
 2026-12-15 <span class="news-indication-tag">AIDS</span>
@@ -250,6 +280,16 @@ Source: [HÖRZU](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNjc1ZE4xQ0
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Britannica](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSGJ2VVJGbmpEd09rSUtaOUQ3eGY1NTM5Y3BKcmgzc2JQcXlET2NSV25MWmprb0hGMjJkcFRiTVlQMDNlaDlpX1p4MER3Vjl0UXJIU0J4MUJBd2VJSW1IRDlXMi1GdGtkUkhjcTk5UXdBYkxTcTJ6QS0?oc=5)
+
+---
+
+### [Maharashtra registers 96% rise in hepatitis B cases, second-highest in country after UP | Mumbai news - Hindustan Times](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMWRaLVo4UTZxcVdRTk9RUmgzb1AyRVpTR3FHX3c0ckxwSDg2WnFDLU5hdlNCQWY2YUZSVDRjbjBPM0NQSm5RRG5zWnJuamVnd2VNajU2TVlSckt0SVJadDYtNDdRUGctQ2N3Wk5pNkExWU04QWIwOGd6VGpLdHN0VUk1VkpPWGE2QzZTVnFJemdoUkFKcWdFM0ttY3ROU3hGVzA5WTJFcjhocjVMTC1Hb2kxbmh4NVlvN1EwalhZWWNwTkc2Sm51VG1DWDNRZ0UxT3J4cDlKV1XSAd4BQVVfeXFMTklWTEJYS1ptYnVHaGowNld5Y3dxc0tVSkJ0LURyUFFzRGIybUF2cWkxVmpuRG5qc0ZKSnNGamx3QVRVcms2VGpMMmtaUkdzMUJqRFVqMC1LeUxBTUYzaVd3cDJSM1Y4T1Zyb0NaVEdHWUowQWlINnN1aFBZc09QMzIzWXQtMXFyVjZYQTFEcHFXMW5adGw1SHVCXzR4ei0zUVpOVERjWGRyTHJJanhmQmU1S3p5UWlWYWNpRU1tTHI2VU9rSDRISllMUlZyT1VCdlFrTnpQMjBwdHlvTXl3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMWRaLVo4UTZxcVdRTk9RUmgzb1AyRVpTR3FHX3c0ckxwSDg2WnFDLU5hdlNCQWY2YUZSVDRjbjBPM0NQSm5RRG5zWnJuamVnd2VNajU2TVlSckt0SVJadDYtNDdRUGctQ2N3Wk5pNkExWU04QWIwOGd6VGpLdHN0VUk1VkpPWGE2QzZTVnFJemdoUkFKcWdFM0ttY3ROU3hGVzA5WTJFcjhocjVMTC1Hb2kxbmh4NVlvN1EwalhZWWNwTkc2Sm51VG1DWDNRZ0UxT3J4cDlKV1XSAd4BQVVfeXFMTklWTEJYS1ptYnVHaGowNld5Y3dxc0tVSkJ0LURyUFFzRGIybUF2cWkxVmpuRG5qc0ZKSnNGamx3QVRVcms2VGpMMmtaUkdzMUJqRFVqMC1LeUxBTUYzaVd3cDJSM1Y4T1Zyb0NaVEdHWUowQWlINnN1aFBZc09QMzIzWXQtMXFyVjZYQTFEcHFXMW5adGw1SHVCXzR4ei0zUVpOVERjWGRyTHJJanhmQmU1S3p5UWlWYWNpRU1tTHI2VU9rSDRISllMUlZyT1VCdlFrTnpQMjBwdHlvTXl3?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Source: [Kölner Stadt-Anzeiger](https://news.google.com/rss/articles/CBMirAFBVV
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Moneycontrol.com](https://news.google.com/rss/articles/CBMimAJBVV95cUxORllINnZnZUhMekg0SmRUTGl6blR4UzgwYmc2UGtFTDh0cXdSSWhPRFRQMXRVZzNpUWF2d0d2Mm1SUXJTa1ktaE5XNWdvVFVGaDZpVGNoM3V4T1FrcHU4dThqWm5sSV8yTFhrTTRibHlkUjRrd3M2MlhOSGgwTm1wNUdJTFVGQ3pPcDNBLVFaOUktWFFzZjczY1hUQkJNRW9PZ0twcWZzdXVyMWdaV2JqNmxNM29PWHlzTkpBZEFDTmx1TzNDUnRKekdRZWFPQjhZTTZCMzZBX3Y2TF9SNnF3c0xMNXd3NWJaeWstYjIwczlSZU1HeVlHOVFlY2hNR1ZidzBUQVpOQ3FoWFNocHYtbTlNODNfOUxz0gGeAkFVX3lxTE11LWlnejFMTnBGWHVuajVEbzJFdTM0WGxuSTZ6bGZYVzU1bFpodnNSQkxfNHVMclgyZDRaaUQyQkdZdjJYdVRiN0VGbXZYNEtVWTlQNGEwZzJGX2Nkb21Gay05V2pJTXRaaTdOLS1yQlJkdVJzSGx0cFpCaHJibHFGeVV2TWhkcjdoQ0pGSDN2RHVjUjF2ZVFtX1JwNlFsaW9acXpvcm1sbF9HYjE3RlJnMFJ6V1ZQX0ZEMEwtZUZYWmhWaF8yWVdld3QzSmpTVEhicEx2OXFjQWJvdHFGbVkzUE1XWjhJeENtczNPRUNxc3g1RncxOU9YOFNHM1B3d0duVU5DSzZsN2pNMDBsc2NOQkdfYmZBdURDeVFmamc?oc=5)
-
----
-
-### ['The stigma around Aids was awful when my big brother died'](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aM0Y2UXR1YXVxeUNDLXRDN3NMS0NLcm91Z2w3eGtCNjVxaDFqdmF5T0lzQWsxa2VLQU8zblhNRHREYW9DQVFXNWdIZm5IcTBCbjEyWUFNZFFNTDg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aM0Y2UXR1YXVxeUNDLXRDN3NMS0NLcm91Z2w3eGtCNjVxaDFqdmF5T0lzQWsxa2VLQU8zblhNRHREYW9DQVFXNWdIZm5IcTBCbjEyWUFNZFFNTDg?oc=5)
-
----
-
-### [Aidshilfe an Ostsee am Limit: HIV-Tests und Beratungen kaum noch zu schaffen](https://news.google.com/rss/articles/CBMizwFBVV95cUxOYzRIXy1ic1E4YjJCSnVUbEtwUjN6THk5d2VLUTJ0eGpESEtCTWhxVFFhM1hMRHVhS2JxR0ZOT0gwdUFJZFBfdWNFVE5TejQ2eEZmQU1ZOEJCdW1DVkV5SWpMMWNxSEpsVmNGU0xsVllwdVY5YnR2alZTbEhPLXFSRnczdjI2bUtCbm9lemR6WUJxWVMzUHVpNXphaUNYZzVnYWd5U0YxOVpoU1hVVzlsLW5mdTFENG94bkxiWmh5YjNiaXk2XzVRT1NkOEZhbjQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Nordkurier](https://news.google.com/rss/articles/CBMizwFBVV95cUxOYzRIXy1ic1E4YjJCSnVUbEtwUjN6THk5d2VLUTJ0eGpESEtCTWhxVFFhM1hMRHVhS2JxR0ZOT0gwdUFJZFBfdWNFVE5TejQ2eEZmQU1ZOEJCdW1DVkV5SWpMMWNxSEpsVmNGU0xsVllwdVY5YnR2alZTbEhPLXFSRnczdjI2bUtCbm9lemR6WUJxWVMzUHVpNXphaUNYZzVnYWd5U0YxOVpoU1hVVzlsLW5mdTFENG94bkxiWmh5YjNiaXk2XzVRT1NkOEZhbjQ?oc=5)
-
----
-
-### [Aids, cure e abitudini: "L'uso costante del preservativo non è ancora una regola scontata tra i più giovani"](https://news.google.com/rss/articles/CBMirwFBVV95cUxOX1ZPcWlZYVlmVjZjNWlMdkl0TWQ4VlRoQmhJdFJBRldGem0zMHY2Wlo4WjJrRFBjR1JtUENOYzIyLVFISVdiaS1wS05hTjg4T2VfZ1BGOTJwS3dFSEpzSzFhV0Mwa2M4YlV5X2ZuXzVkd1VxMGVrMnhwZGRUcWNrNXlvMGhKR0VqM2pXTEZaY29ZWGpYcHNqWVFmVmFqZ0NJODZCenRwd21CdTFQUVRz?oc=5)
-
-2026-12-06 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [ForlìToday](https://news.google.com/rss/articles/CBMirwFBVV95cUxOX1ZPcWlZYVlmVjZjNWlMdkl0TWQ4VlRoQmhJdFJBRldGem0zMHY2Wlo4WjJrRFBjR1JtUENOYzIyLVFISVdiaS1wS05hTjg4T2VfZ1BGOTJwS3dFSEpzSzFhV0Mwa2M4YlV5X2ZuXzVkd1VxMGVrMnhwZGRUcWNrNXlvMGhKR0VqM2pXTEZaY29ZWGpYcHNqWVFmVmFqZ0NJODZCenRwd21CdTFQUVRz?oc=5)
-
----
-
-### [Das Ziel, AIDS zu beenden: Ein Weg, der noch immer mit Hindernissen gepflastert ist.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTklLa09xNHkzY1pscXdpTXFnSVZxZUZoenNuR3AtdUxpanJBcmhSRjlXUlVXb1g2SHhYaEp1cldjXzRiQW9sLW5PZzZIQVpQSHYycWJGOS1WckRYTUpQNkpHZmhyTU9JV0RiUkVLaTZCcFpxa19XVXQxOWhtY0c4akQ4SHdHQQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTklLa09xNHkzY1pscXdpTXFnSVZxZUZoenNuR3AtdUxpanJBcmhSRjlXUlVXb1g2SHhYaEp1cldjXzRiQW9sLW5PZzZIQVpQSHYycWJGOS1WckRYTUpQNkpHZmhyTU9JV0RiUkVLaTZCcFpxa19XVXQxOWhtY0c4akQ4SHdHQQ?oc=5)
 
 ---
 

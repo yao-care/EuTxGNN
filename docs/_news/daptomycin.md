@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Daptomycin. 9 predicted indications."
 permalink: /news/daptomycin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Daptomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Daptomycin?">
-<strong>Daptomycin</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
+<strong>Daptomycin</strong> currently has <strong>14 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,77 @@ This page combines the AI-predicted indications for Daptomycin with the latest h
 <p><a href="{{ '/drugs/daptomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (14)
+
+### [Proteinmaxxing Could Raise Your Risk of Gout - Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ01kOHZkX1BqWkdqVkpvSFdLWE42dVlWQTVSSTUxVnBGNEZhcXJRbVFEX0xKenBZU2tBV1h6MmkyNWlPTkFKRGJ3bzdVYWllanNSRFVwZGxUYS1lQy1rRERBSXdYVUxfTFQ3b1A2T2xpM0wtTS1fcllqdWFyeUxaem0yOHl5dTRJNmFuNGdXMkVlU2tTX3NtTjVfelBKYUl0WWZn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ01kOHZkX1BqWkdqVkpvSFdLWE42dVlWQTVSSTUxVnBGNEZhcXJRbVFEX0xKenBZU2tBV1h6MmkyNWlPTkFKRGJ3bzdVYWllanNSRFVwZGxUYS1lQy1rRERBSXdYVUxfTFQ3b1A2T2xpM0wtTS1fcllqdWFyeUxaem0yOHl5dTRJNmFuNGdXMkVlU2tTX3NtTjVfelBKYUl0WWZn?oc=5)
+
+---
+
+### [Why Gout Hits the Black Community Harder and What Needs to Change - Black Doctor](https://news.google.com/rss/articles/CBMic0FVX3lxTE1aRkhuZ0otUFlkVmc5UkQ1SWxfZ1hHMVA4bDFLaXFOLXFoc3IyRk5SQXVvUjdxbHoyOWs2NXRNRlZrSk9EN3paa3g2TUlUZDhFQzYwU1hVYWkxNjFjUXNuOWtIOEMyOUpZWGdzb1RMYWdjOVU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Black Doctor](https://news.google.com/rss/articles/CBMic0FVX3lxTE1aRkhuZ0otUFlkVmc5UkQ1SWxfZ1hHMVA4bDFLaXFOLXFoc3IyRk5SQXVvUjdxbHoyOWs2NXRNRlZrSk9EN3paa3g2TUlUZDhFQzYwU1hVYWkxNjFjUXNuOWtIOEMyOUpZWGdzb1RMYWdjOVU?oc=5)
+
+---
+
+### [Combining traditional and modern medicine in the treatment of gout and stroke.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFd5ZkltSHdjcFRvNXVfQy12cXdrdHBmSWNEUmtBRTZpWWVjUlVULTdKN2dhUEpvd1NaWkJ0SkdsWGlnbnRMT2JXYkZMUlV0M1VHVDJIR3QzVUltNFR1QXlpTmNLS2xoekZIbGVkQzdTX3hYSzhkN05oM0dwSmhmeWU0ajJaY01yUWpPREtBODRtcXM?oc=5)
+
+2026-12-17 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFd5ZkltSHdjcFRvNXVfQy12cXdrdHBmSWNEUmtBRTZpWWVjUlVULTdKN2dhUEpvd1NaWkJ0SkdsWGlnbnRMT2JXYkZMUlV0M1VHVDJIR3QzVUltNFR1QXlpTmNLS2xoekZIbGVkQzdTX3hYSzhkN05oM0dwSmhmeWU0ajJaY01yUWpPREtBODRtcXM?oc=5)
+
+---
+
+### [K-Wellness Nutrition: Brain-Like Fish Milt Packs Protein and Omega-3s, but High Purines Require Gout Caution](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnVCNmRYQWFrVUpDM3lQdzlSSExmck1Za1RwdU82eTMyZHhDZU1kajlkdFdid1FMdlBOR2lJR3pCWnJJQWZJRVdWNFYxWDR4dzlkU1NJZVc2U1p2eUtURExKRzdNelZWZV9GNFlwdVpyb3F0WjA5YkJpQS1oTldId0hWYVN6UVdUbEE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnVCNmRYQWFrVUpDM3lQdzlSSExmck1Za1RwdU82eTMyZHhDZU1kajlkdFdid1FMdlBOR2lJR3pCWnJJQWZJRVdWNFYxWDR4dzlkU1NJZVc2U1p2eUtURExKRzdNelZWZV9GNFlwdVpyb3F0WjA5YkJpQS1oTldId0hWYVN6UVdUbEE?oc=5)
+
+---
+
+### [Patients with gout develop joint deformities and adrenal insufficiency due to the use of unregulated medications.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlKRHhFUXlZR3VMTWZrMy1xb210RkpTVVBVX3h4T0h0MkVkTTVHLVhxUzBqeUZEM3BONm5WNm1tVjRWcEFScG1GaHVFRmdiZHBPbTR5LW90bU1rRWlEdlpfYmxTRmlQb3hsRFlPNW9vbXl4cDJBOGRxOTlUZjVxWmRhUXFEUVFuZkVjSEZSMTB6Nzg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlKRHhFUXlZR3VMTWZrMy1xb210RkpTVVBVX3h4T0h0MkVkTTVHLVhxUzBqeUZEM3BONm5WNm1tVjRWcEFScG1GaHVFRmdiZHBPbTR5LW90bU1rRWlEdlpfYmxTRmlQb3hsRFlPNW9vbXl4cDJBOGRxOTlUZjVxWmRhUXFEUVFuZkVjSEZSMTB6Nzg?oc=5)
+
+---
+
+### [Monte Rosa Therapeutics stock advances as gout trial enters Phase 2 - AD HOC NEWS](https://news.google.com/rss/articles/CBMixAFBVV95cUxQS1VLS21FOE40TmxhbVVFenhHX3FLbmVjM29WanBJRWpVUUxnU0ZuNVl0RFZRR25CVG92NEtUdVktVFh6ZlVJb1NEQTh2NkJTZktaa1ZFZVlLM1VERUlIdmpGZVQyejl0WFJNSktMU1MxYmo0QklKY1N0bDRRT0FIR05JYWNHdjFPVkRPWG5NR19jbGJKeVhrS1pZSGpZcHBGLUVOLW9mRUdzVHcwdklpeDJHLTZSd0ZteGdXX0toTWxmb3Q2?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMixAFBVV95cUxQS1VLS21FOE40TmxhbVVFenhHX3FLbmVjM29WanBJRWpVUUxnU0ZuNVl0RFZRR25CVG92NEtUdVktVFh6ZlVJb1NEQTh2NkJTZktaa1ZFZVlLM1VERUlIdmpGZVQyejl0WFJNSktMU1MxYmo0QklKY1N0bDRRT0FIR05JYWNHdjFPVkRPWG5NR19jbGJKeVhrS1pZSGpZcHBGLUVOLW9mRUdzVHcwdklpeDJHLTZSd0ZteGdXX0toTWxmb3Q2?oc=5)
+
+---
+
+### [Daily's night editor opens up on decade-long gout battle](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZDhqVTYxZDFQdUEwaFplc3NtX0xXWVpXQnBPY3Y5SWtyNHBsODlJakdTdVFOSDBkb3pEcE5IcDZneEtNekRkTUhTM0hoUFZLZG53VXM4b1hsZzVaLUliUFlHS3RVS2dTYUk5OEIwc3I4WTVUbkFudXVqdlZ6SFROLWpZYWFGdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [HoldtheFrontPage](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZDhqVTYxZDFQdUEwaFplc3NtX0xXWVpXQnBPY3Y5SWtyNHBsODlJakdTdVFOSDBkb3pEcE5IcDZneEtNekRkTUhTM0hoUFZLZG53VXM4b1hsZzVaLUliUFlHS3RVS2dTYUk5OEIwc3I4WTVUbkFudXVqdlZ6SFROLWpZYWFGdw?oc=5)
+
+---
 
 ### [Chronic Gout Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmtzLW1DclFkdUFwN2NDTmlySUlPWUJFd3BEd19JLW9uRUc4cjJuNzdKMVhGVEotZ1d3dmlaNmRpRnZVVVhWOWpjclVJVGMteEotWEgxYkJ6RnU5UFRWa0hMYUxoc0cwSU5kX2JVU2M1MEF6cHZzSkxGVlVjWTBhaXpoaFVXR0VKWUFSN3R2WXFjeVJwLWE4?oc=5)
 

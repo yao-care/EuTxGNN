@@ -3,7 +3,7 @@ layout: default
 title: "asma (asthma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about asma (asthma). 17 articles, 3 related drugs."
+description: "Health news about asma (asthma). 18 articles, 3 related drugs."
 permalink: /news/asthma/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about asma (asthma)?">
-<strong>asma (asthma)</strong> currently has <strong>17 news articles</strong> and 3 related drugs.
+<strong>asma (asthma)</strong> currently has <strong>18 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “asma” and lists the 
 </ul>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [Asthma drug linked to sleeplessness and nightmares in children - The Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmlEU2YxY1B0dk90eVRXVGtjLXMzZjF6LUJ2UVA1R0c0SUltbEttdlRSTHhyOTNLZlRSdnZISFBhZk1DZ28wa2x2OENiNHhCN3k4R0FQWGlIRkNndUNESVFkMDhWcS14MFJpd05BSHVXUzRfR2VoTURmQ29vbFh4OXdvb19Zam05cjUzcEZwTkstNmxFVHR6QUYyZ3loZTVocW1PWHF6d2steEZiQWc?oc=5)
+
+2026-12-17
+
+Source: [The Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmlEU2YxY1B0dk90eVRXVGtjLXMzZjF6LUJ2UVA1R0c0SUltbEttdlRSTHhyOTNLZlRSdnZISFBhZk1DZ28wa2x2OENiNHhCN3k4R0FQWGlIRkNndUNESVFkMDhWcS14MFJpd05BSHVXUzRfR2VoTURmQ29vbFh4OXdvb19Zam05cjUzcEZwTkstNmxFVHR6QUYyZ3loZTVocW1PWHF6d2steEZiQWc?oc=5)
+
+---
 
 ### [Hisopos nasales identifican dos subtipos de asma infantil asociados con virus - Lab Medica en Español](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNc1p5MVNMMVNISFNzaXdiclpFcWlUQkF1bTdEbXRoZGUyMGhDWXVfcWZmZEtnUmRlSU9jbUNrbzMydDA0VFA5YjZ2RkRzQkZzM0hsSl80Y21aU25pdDVDQmNuQUo0ZndiUTN2SnFBU1BqZ2RQam5TTEJ1MDI0SWtldmhkTXJwU2lhVXdCZ3BuYjNKYm1DNzktVG9CbjQ1am52S3pqTGZNeVo5ZU5sbWsxeDRONmZ2dGhwVzRod29OSXFodm1sWFlieFJJd2oyZTNyM2s3RHRBS1R4ZkZjTkdNQ1l30gHrAUFVX3lxTE9KVUk5YkotZWRTM1IxSzBTcmg3YUhqWkdoN0hHYWZ0eDNNX1RPbmo1VGlVMk5Qcy1XWGd2VVZ4dWxZYkpvNFhPVUtIZHZzRHRZaFJidzhpZjdpMzlwUV9vdHZKTm5VV0xJVi1HVE9RRzY5NUFjOWd5NDRaTW9PV2wzaVRzRzVfQWtIZHF5SklnYWVub1VQTGV2TVU4VkY3WEtPYWtiV0tkbk9pWGM2YzE2dDk1bzNHYzJMZEFONEJiRjZIbDhtN2lRMjVjekFzbDRhajI3ODFkaE9la0JpVnBqZW1jVG1BWGoxWlk?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Canakinumab. 9 predicted indications."
 permalink: /news/canakinumab/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Canakinumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Canakinumab?">
-<strong>Canakinumab</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
+<strong>Canakinumab</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,23 @@ This page combines the AI-predicted indications for Canakinumab with the latest 
 <li>extracutaneous mastocytoma</li>
 <li>Blau syndrome</li>
 <li>monosomy X</li>
-<li>liver angiosarcoma</li>
+<li class="indication-matched">liver angiosarcoma<span class="indication-tag">📰 hepatic angiosarcoma</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/canakinumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Hepatic Angiosarcoma Initially Suspected to Be Hepatocellular Carcinoma in Decompensated Cirrhosis](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSExrYzUzTl9NajNZLVZyREFlaUtPWlZhMG82TnV3OGlrcHU4M2w1b1JzdlJ2dFNxcnpGVmNWT3dVdUo2aVp0aDMxUGMwTDE0VmJ3aVBER3ZvdTBXTjNERmR6SVVjWndDNW1PMGYwU3JNYVNBeEpwM0pPRVVIX0pETGVNOU5rRUtOSVZFMnQzOGZDalVzLVYzSzNaOFlQM1hDeVNUWk9aTkk3ZU1rMk0xWnhpRGpvZjNlMlhsRzhYQTI4aWtGbW1aWmNBNFFBQUs0b05V?oc=5)
+
+2026-12-17 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">hepatic angiosarcoma</span>
+
+<span class="news-basis">Link: “hepatic angiosarcoma” → predicted indication “liver angiosarcoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSExrYzUzTl9NajNZLVZyREFlaUtPWlZhMG82TnV3OGlrcHU4M2w1b1JzdlJ2dFNxcnpGVmNWT3dVdUo2aVp0aDMxUGMwTDE0VmJ3aVBER3ZvdTBXTjNERmR6SVVjWndDNW1PMGYwU3JNYVNBeEpwM0pPRVVIX0pETGVNOU5rRUtOSVZFMnQzOGZDalVzLVYzSzNaOFlQM1hDeVNUWk9aTkk3ZU1rMk0xWnhpRGpvZjNlMlhsRzhYQTI4aWtGbW1aWmNBNFFBQUs0b05V?oc=5)
+
+---
 
 ### [Turner Syndrome Case Reveals Unusual Cervical Tumor Immune Pattern](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUhxRFNGRVVFV0ZQQlozaHU4YmpiTXFmamU5UmVZN0p3MzZjaVUwcDdqRGdoVm4tVHBIWDROV3J6WmFOMlNiUnRYYThwQ2RlYWFycGpSRVVoZEVEUzlpWElBMWtjQm1VNV8wazBldjR2aWNkY1d0UU5rT2xkT2J0NlkySUpvWXgzM1c4NHZ2RUJ3WHVYTWc?oc=5)
 

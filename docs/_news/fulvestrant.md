@@ -164,6 +164,16 @@ Source: [GhanaWeb](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWFJiblpK
 
 ---
 
+### [Overview of the Fulvestrant Injection Market Highlighting Major Trends and Industry Progress](https://news.google.com/rss/articles/CBMimAFBVV95cUxPeTBVOVU4RTYxTzF2NFJuS0hXbTcydVpFYXZud0h2YjFsTzZHWnc4OTloRURuLUJvRHdoNmVLX2l0RlFyd1V2TVFsVzRmam1jTERkMlV3dFlwTkYzNkJtVFJpQVV3RVVYZXM2bjF5WHZNME5oclhBME1ieDFYZ1FyMnQzQ1I0cm52Y1ZVaWY4UThhQ2ZxakhCeQ?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Fulvestrant</span>
+
+<span class="news-basis">Link: “fulvestrant” → the news mentions this drug</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPeTBVOVU4RTYxTzF2NFJuS0hXbTcydVpFYXZud0h2YjFsTzZHWnc4OTloRURuLUJvRHdoNmVLX2l0RlFyd1V2TVFsVzRmam1jTERkMlV3dFlwTkYzNkJtVFJpQVV3RVVYZXM2bjF5WHZNME5oclhBME1ieDFYZ1FyMnQzQ1I0cm52Y1ZVaWY4UThhQ2ZxakhCeQ?oc=5)
+
+---
+
 ### [People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQlY1ZXpDaXhfUWpFTk1CZ05WT3BrN2x3aGJHUjhObEprcmR6THdWM3pUZXQxSXVId181RFYycnlFeDRyZEttZnFNWnhybTJxN3BQWXNSQURaNUlEckM1ek5FNGYyMmNpbDZVTGZoQ2NPck1mOUY5YlAyUnFsRVlXaVhRMEl0SE9XUk1PN1diZ0lnQTNaMjFsc0tPc3ViOHFoMkg0bVd6S0JqWTRCNnBXWDZpRVhyY1c5VjhlLVByZVJQVTUzSjlHVy1KYkN3NmgxdXFONjB2YmxXeFVock1CSjlXeVNnLWNuT0dSTWREZng0WE5scjJuVjhYNA?oc=5)
 
 2026-12-16 <span class="news-indication-tag">AIDS</span>
@@ -531,16 +541,6 @@ Source: [Evangelische Zeitung](https://news.google.com/rss/articles/CBMipgFBVV95
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Table.Briefings](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRlJWbjl1MFg5RW5GS1JLd1pXQlBSdmlGcU5UWWk0TXNKZ3B6WnZ1QUtWYjU5aXNXTGVYMEZmUUVfb01qY1pJMjA4eXJPaFZtZ0o3cGJNT1pzcE1vaTlHYnRyejcwZlROZzVMc2JYRnlJRk5TcnpoZV9wYzUyX19TdFFLWjJ3RnF2VFBwU25oT29lLVBiWWgyZlcxWQ?oc=5)
-
----
-
-### [Recognising Early Signs of HIV on World AIDS Day 2026 - The CSR Journal](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaW1aZjVURlM5NFZoaVRtbnE2S0tsVzljbXM1VGNPd0V5ZXdPS2pOYU4tcnZaaHRkV3pVVl9lZGZRaW12STdNUUhEd2owMmZTeFp4T2ZscDNKNHNMdWdOSUhpcS14QzNUTENZeUpWWlpqdnA0Z1FPTnJqY01NSjAzME5CSmNXV3EzZW9CT3ptVWZFTlU3c0V6cU9iVmc2T04yeHNxWXZuOGdjNGFibUQ2NjN0aGlPVkNwNV9jUHM2aGdlcm5IU1lQUTJjbVJaMkl4N2lQd29FZG0zQVJRSDNfSWgyYWVvbHJPbWc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [The CSR Journal](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaW1aZjVURlM5NFZoaVRtbnE2S0tsVzljbXM1VGNPd0V5ZXdPS2pOYU4tcnZaaHRkV3pVVl9lZGZRaW12STdNUUhEd2owMmZTeFp4T2ZscDNKNHNMdWdOSUhpcS14QzNUTENZeUpWWlpqdnA0Z1FPTnJqY01NSjAzME5CSmNXV3EzZW9CT3ptVWZFTlU3c0V6cU9iVmc2T04yeHNxWXZuOGdjNGFibUQ2NjN0aGlPVkNwNV9jUHM2aGdlcm5IU1lQUTJjbVJaMkl4N2lQd29FZG0zQVJRSDNfSWgyYWVvbHJPbWc?oc=5)
 
 ---
 

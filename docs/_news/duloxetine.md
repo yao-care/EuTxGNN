@@ -44,6 +44,36 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 
 ## Related News (50)
 
+### [Menschen mit Diabetes benötigen Blut- und Urintests.](https://news.google.com/rss/articles/CBMifEFVX3lxTE43SUxtY0lLVjV3elR6WTl1bWpkM0xTSkZldFZqcHJmS3dSblVOYWdGb3FpMDFIQjZxQ2lkY0RLMml5ZG1Uczk2UVpRRFR6Z0ZNRGFKV000aklyTUZDYmNUQURhUnhHci1IZjJBcmhzS1YxZVpuQS1iWDhib2g?oc=5)
+
+2026-12-18 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE43SUxtY0lLVjV3elR6WTl1bWpkM0xTSkZldFZqcHJmS3dSblVOYWdGb3FpMDFIQjZxQ2lkY0RLMml5ZG1Uczk2UVpRRFR6Z0ZNRGFKV000aklyTUZDYmNUQURhUnhHci1IZjJBcmhzS1YxZVpuQS1iWDhib2g?oc=5)
+
+---
+
+### [Obésité, diabète: des cas de grossesses inattendues chez des femmes traitées par Mounjaro](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNa3NHV09Ndm0xZjFCYncwWnZQRnVGMWt5Tk5qVU5EdGRvR2Jyd2F4ZkdQSF9HN1RuMzkydk5XUTF1WFdBenU2M3VkaGZIUHpnTVJldzYtcWdCTDhDY05JNmFMVGRlUzlHeHIyaUZVQmplUjJaRFBQMWs4Q3I2RkxuYXgybW1sQVlNVEdDbmg2VkRkOW1UdVUzZ0xFcjBNSjBvdUVHaTh3V2hQdVFMUXZseXhwRzFOcmpneDlJeTY5WlJiUW1tcHRrc3gyV2hpbnE4aFBNVTdBV0JYSUFadjBGQ0RWOTd3UlFYWnduQjF6Mlp5Qll5MVJlNtIB_gFBVV95cUxNTzAxUFBoWlNEaVp5dU9aUFlRT2RiaDg4cDd1U2RWVGtvZmNoQVg3UDU0WUxDb3lZc1pQT19yRGRHcmJHcUFSaE15SEUwMXdWQUpTM0xXVnRjLUk3eWctUjRkRERwbktOWUFZc3N4LTkyU3lweENfZVlMdnduaGpodU5XSEVaa0hZa3JJdFFZQllMN3NpZUFDSDFFNTRLM2dJZ0pOV2F3dVdfZHZJakdaZkN4aC1aREl5NGRQOU1lMkZkaXFOeTVpb0luRldDYld1UDJPejZvVHdHWkl2LWRRMEQ3LV9MYkppdGthVVFpUl9uS3R3QXFKVUhtZFZZdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabète</span>
+
+<span class="news-basis">Link: “diabète” → original (approved) indication</span>
+
+Source: [Boursorama](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNa3NHV09Ndm0xZjFCYncwWnZQRnVGMWt5Tk5qVU5EdGRvR2Jyd2F4ZkdQSF9HN1RuMzkydk5XUTF1WFdBenU2M3VkaGZIUHpnTVJldzYtcWdCTDhDY05JNmFMVGRlUzlHeHIyaUZVQmplUjJaRFBQMWs4Q3I2RkxuYXgybW1sQVlNVEdDbmg2VkRkOW1UdVUzZ0xFcjBNSjBvdUVHaTh3V2hQdVFMUXZseXhwRzFOcmpneDlJeTY5WlJiUW1tcHRrc3gyV2hpbnE4aFBNVTdBV0JYSUFadjBGQ0RWOTd3UlFYWnduQjF6Mlp5Qll5MVJlNtIB_gFBVV95cUxNTzAxUFBoWlNEaVp5dU9aUFlRT2RiaDg4cDd1U2RWVGtvZmNoQVg3UDU0WUxDb3lZc1pQT19yRGRHcmJHcUFSaE15SEUwMXdWQUpTM0xXVnRjLUk3eWctUjRkRERwbktOWUFZc3N4LTkyU3lweENfZVlMdnduaGpodU5XSEVaa0hZa3JJdFFZQllMN3NpZUFDSDFFNTRLM2dJZ0pOV2F3dVdfZHZJakdaZkN4aC1aREl5NGRQOU1lMkZkaXFOeTVpb0luRldDYld1UDJPejZvVHdHWkl2LWRRMEQ3LV9MYkppdGthVVFpUl9uS3R3QXFKVUhtZFZZdw?oc=5)
+
+---
+
+### [Diabete, un ANSA Incontra su come le cure innovative migliorano la vita dei pazienti](https://news.google.com/rss/articles/CBMikAJBVV95cUxPTEtCN2xJa2tpcHhHaUlPcllnd2gxUjFHMkFBUlNHNnF5LU5ia0Vwa2RVR3dRQnhUeHU1RTBUMFhrY0o2ekNLcFNWeWdCUFRMSWR4Q1dFdW05MEJoNi1GdWhaYmlqZV9FeDl1d0E5YzRZXzliWTBaNGVMWk51aG5mSzJ2OHQ3SnpreFUxVGJFR1paakY2SkV5eDdxdDdfSWUyOWZuLXZ5NG9EUjVkM3kyWDBqVzh0QlM2Qkx0dFoxbkJfTFlsZ1BEQWU4R0JxeXEtbDJPU3BKTlBhZElCUlR0cmVQS3g3M0tuV3pHcTdUejcxdDZXb0x6ZExwMnZIbFdhZERlWkZPYlVRb01LRGJUUA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [ANSA](https://news.google.com/rss/articles/CBMikAJBVV95cUxPTEtCN2xJa2tpcHhHaUlPcllnd2gxUjFHMkFBUlNHNnF5LU5ia0Vwa2RVR3dRQnhUeHU1RTBUMFhrY0o2ekNLcFNWeWdCUFRMSWR4Q1dFdW05MEJoNi1GdWhaYmlqZV9FeDl1d0E5YzRZXzliWTBaNGVMWk51aG5mSzJ2OHQ3SnpreFUxVGJFR1paakY2SkV5eDdxdDdfSWUyOWZuLXZ5NG9EUjVkM3kyWDBqVzh0QlM2Qkx0dFoxbkJfTFlsZ1BEQWU4R0JxeXEtbDJPU3BKTlBhZElCUlR0cmVQS3g3M0tuV3pHcTdUejcxdDZXb0x6ZExwMnZIbFdhZERlWkZPYlVRb01LRGJUUA?oc=5)
+
+---
+
 ### [Obesità e diabete, arriva una pillola per combatterli: cosa cambia per i pazienti - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitwFBVV95cUxOczhhUzUtQUU4YWwyd0padkJmYXREamJQY1lMcUJXLXJaQjQ2eHJGeE5oZVNhZS0zMHNtT1N2eHQzaHNKUjQ1a0ExTF81WmRaZGZLR1pWLUI0QjRvZkJEM0xNUDQ4QVNLeHVITGxONUdxeFBNUjdSaDUtb0hNWHo5ZnR4OWJYMUl5U3lVd2Nka3FDYVM1YUNwdXVVSEI1dkVyckhrLW9xaHlpS05fSXpUQU5kRDYtYTA?oc=5)
 
 2026-12-17 <span class="news-indication-tag">diabete</span>
@@ -511,36 +541,6 @@ Source: [ScreenAnarchy](https://news.google.com/rss/articles/CBMiowFBVV95cUxPVVF
 <span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
 
 Source: [ScreenAnarchy](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHJzbVdCT1p0eDZtbU9HWDlwdVQxWUFpeTluMzZUc0NKcnJoT2Y2T2dtcl9fUmFpaVplNmRjenFobWc3X1psNkZEWXRNSkNvazBid2tHLVBzNXdvYXNGeDF3THVFQmJDM0QtR09aQjVMTjBhcGN3dmNTZ3gtVWMtNUhsTENybjJRWHFaN0Q4ZHo5aVJiUF9hT29MV1ZTd9IBowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR?oc=5)
-
----
-
-### [Pflanzenbetonte Ernährung und Typ-2-Diabetes: Was eine Kohortenstudie zeigt](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmJLa0VWRU5nUmVHZ3Uwem1TX2Ytc0VlREFJZVcxMEF3VHlraU5ad21vdmc2WHVudjZnVTVwNXdPZ0pURkZUTmw0YVRyU1Bqdld6ekpXRmE3TkpqNWlLdWUtUUZrb0UwbGlHUHlweEJSaU9Dak5ZTWZiR1lvTEhtM2p6azQ5SDZnZTlzYmtvTzZjeGtWZjJjNGJDRFJ3akZCd1VobXlVTF9GUUJELTVqcDhn?oc=5)
-
-2026-12-11 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [food-monitor](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmJLa0VWRU5nUmVHZ3Uwem1TX2Ytc0VlREFJZVcxMEF3VHlraU5ad21vdmc2WHVudjZnVTVwNXdPZ0pURkZUTmw0YVRyU1Bqdld6ekpXRmE3TkpqNWlLdWUtUUZrb0UwbGlHUHlweEJSaU9Dak5ZTWZiR1lvTEhtM2p6azQ5SDZnZTlzYmtvTzZjeGtWZjJjNGJDRFJ3akZCd1VobXlVTF9GUUJELTVqcDhn?oc=5)
-
----
-
-### [Diabetes y riesgo cardiovascular: 6 mensajes clave de la ADA 2026](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV2RvN0lVUHpJRlVxYVdTNkQyMVRfclg4VV84RkhhWkpRdUVrMUdSS2xqVUU1M3dXRXVsU0lGRlc1cGhkellWM2VpZmhSUEZJTWUtZ1o5aXNHaUdtcVl5dG9uNGQ2UGpiVHdEX3YwREpmQnhIcHc1aGlxakJCOWJHa2VnSWV4cXNfbC1Ta29KTG9MVnlVZGVybmRHZ0Q5MEtsRHhMUjdYMmZ5OEpWdFpJajlfVE9wZEllM01kcl9ZUVhsejZCSXUzdzRoYTNIVHRvcU1sM0R2dVdEVWhiVHFhdXRjRQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Univadis](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV2RvN0lVUHpJRlVxYVdTNkQyMVRfclg4VV84RkhhWkpRdUVrMUdSS2xqVUU1M3dXRXVsU0lGRlc1cGhkellWM2VpZmhSUEZJTWUtZ1o5aXNHaUdtcVl5dG9uNGQ2UGpiVHdEX3YwREpmQnhIcHc1aGlxakJCOWJHa2VnSWV4cXNfbC1Ta29KTG9MVnlVZGVybmRHZ0Q5MEtsRHhMUjdYMmZ5OEpWdFpJajlfVE9wZEllM01kcl9ZUVhsejZCSXUzdzRoYTNIVHRvcU1sM0R2dVdEVWhiVHFhdXRjRQ?oc=5)
-
----
-
-### [Samuel Neuhut, MD, on Bipolar Depression, Lithium, and First-Episode Psychosis - Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
-
-2026-12-10 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
 
 ---
 

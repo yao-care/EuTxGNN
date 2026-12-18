@@ -43,6 +43,36 @@ This page combines the AI-predicted indications for Glimepiride with the latest 
 
 ## Related News (50)
 
+### [Menschen mit Diabetes benötigen Blut- und Urintests.](https://news.google.com/rss/articles/CBMifEFVX3lxTE43SUxtY0lLVjV3elR6WTl1bWpkM0xTSkZldFZqcHJmS3dSblVOYWdGb3FpMDFIQjZxQ2lkY0RLMml5ZG1Uczk2UVpRRFR6Z0ZNRGFKV000aklyTUZDYmNUQURhUnhHci1IZjJBcmhzS1YxZVpuQS1iWDhib2g?oc=5)
+
+2026-12-18 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE43SUxtY0lLVjV3elR6WTl1bWpkM0xTSkZldFZqcHJmS3dSblVOYWdGb3FpMDFIQjZxQ2lkY0RLMml5ZG1Uczk2UVpRRFR6Z0ZNRGFKV000aklyTUZDYmNUQURhUnhHci1IZjJBcmhzS1YxZVpuQS1iWDhib2g?oc=5)
+
+---
+
+### [Obésité, diabète: des cas de grossesses inattendues chez des femmes traitées par Mounjaro](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNa3NHV09Ndm0xZjFCYncwWnZQRnVGMWt5Tk5qVU5EdGRvR2Jyd2F4ZkdQSF9HN1RuMzkydk5XUTF1WFdBenU2M3VkaGZIUHpnTVJldzYtcWdCTDhDY05JNmFMVGRlUzlHeHIyaUZVQmplUjJaRFBQMWs4Q3I2RkxuYXgybW1sQVlNVEdDbmg2VkRkOW1UdVUzZ0xFcjBNSjBvdUVHaTh3V2hQdVFMUXZseXhwRzFOcmpneDlJeTY5WlJiUW1tcHRrc3gyV2hpbnE4aFBNVTdBV0JYSUFadjBGQ0RWOTd3UlFYWnduQjF6Mlp5Qll5MVJlNtIB_gFBVV95cUxNTzAxUFBoWlNEaVp5dU9aUFlRT2RiaDg4cDd1U2RWVGtvZmNoQVg3UDU0WUxDb3lZc1pQT19yRGRHcmJHcUFSaE15SEUwMXdWQUpTM0xXVnRjLUk3eWctUjRkRERwbktOWUFZc3N4LTkyU3lweENfZVlMdnduaGpodU5XSEVaa0hZa3JJdFFZQllMN3NpZUFDSDFFNTRLM2dJZ0pOV2F3dVdfZHZJakdaZkN4aC1aREl5NGRQOU1lMkZkaXFOeTVpb0luRldDYld1UDJPejZvVHdHWkl2LWRRMEQ3LV9MYkppdGthVVFpUl9uS3R3QXFKVUhtZFZZdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabète</span>
+
+<span class="news-basis">Link: “diabète” → original (approved) indication</span>
+
+Source: [Boursorama](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNa3NHV09Ndm0xZjFCYncwWnZQRnVGMWt5Tk5qVU5EdGRvR2Jyd2F4ZkdQSF9HN1RuMzkydk5XUTF1WFdBenU2M3VkaGZIUHpnTVJldzYtcWdCTDhDY05JNmFMVGRlUzlHeHIyaUZVQmplUjJaRFBQMWs4Q3I2RkxuYXgybW1sQVlNVEdDbmg2VkRkOW1UdVUzZ0xFcjBNSjBvdUVHaTh3V2hQdVFMUXZseXhwRzFOcmpneDlJeTY5WlJiUW1tcHRrc3gyV2hpbnE4aFBNVTdBV0JYSUFadjBGQ0RWOTd3UlFYWnduQjF6Mlp5Qll5MVJlNtIB_gFBVV95cUxNTzAxUFBoWlNEaVp5dU9aUFlRT2RiaDg4cDd1U2RWVGtvZmNoQVg3UDU0WUxDb3lZc1pQT19yRGRHcmJHcUFSaE15SEUwMXdWQUpTM0xXVnRjLUk3eWctUjRkRERwbktOWUFZc3N4LTkyU3lweENfZVlMdnduaGpodU5XSEVaa0hZa3JJdFFZQllMN3NpZUFDSDFFNTRLM2dJZ0pOV2F3dVdfZHZJakdaZkN4aC1aREl5NGRQOU1lMkZkaXFOeTVpb0luRldDYld1UDJPejZvVHdHWkl2LWRRMEQ3LV9MYkppdGthVVFpUl9uS3R3QXFKVUhtZFZZdw?oc=5)
+
+---
+
+### [Diabete, un ANSA Incontra su come le cure innovative migliorano la vita dei pazienti](https://news.google.com/rss/articles/CBMikAJBVV95cUxPTEtCN2xJa2tpcHhHaUlPcllnd2gxUjFHMkFBUlNHNnF5LU5ia0Vwa2RVR3dRQnhUeHU1RTBUMFhrY0o2ekNLcFNWeWdCUFRMSWR4Q1dFdW05MEJoNi1GdWhaYmlqZV9FeDl1d0E5YzRZXzliWTBaNGVMWk51aG5mSzJ2OHQ3SnpreFUxVGJFR1paakY2SkV5eDdxdDdfSWUyOWZuLXZ5NG9EUjVkM3kyWDBqVzh0QlM2Qkx0dFoxbkJfTFlsZ1BEQWU4R0JxeXEtbDJPU3BKTlBhZElCUlR0cmVQS3g3M0tuV3pHcTdUejcxdDZXb0x6ZExwMnZIbFdhZERlWkZPYlVRb01LRGJUUA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [ANSA](https://news.google.com/rss/articles/CBMikAJBVV95cUxPTEtCN2xJa2tpcHhHaUlPcllnd2gxUjFHMkFBUlNHNnF5LU5ia0Vwa2RVR3dRQnhUeHU1RTBUMFhrY0o2ekNLcFNWeWdCUFRMSWR4Q1dFdW05MEJoNi1GdWhaYmlqZV9FeDl1d0E5YzRZXzliWTBaNGVMWk51aG5mSzJ2OHQ3SnpreFUxVGJFR1paakY2SkV5eDdxdDdfSWUyOWZuLXZ5NG9EUjVkM3kyWDBqVzh0QlM2Qkx0dFoxbkJfTFlsZ1BEQWU4R0JxeXEtbDJPU3BKTlBhZElCUlR0cmVQS3g3M0tuV3pHcTdUejcxdDZXb0x6ZExwMnZIbFdhZERlWkZPYlVRb01LRGJUUA?oc=5)
+
+---
+
 ### [Obesità e diabete, arriva una pillola per combatterli: cosa cambia per i pazienti - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitwFBVV95cUxOczhhUzUtQUU4YWwyd0padkJmYXREamJQY1lMcUJXLXJaQjQ2eHJGeE5oZVNhZS0zMHNtT1N2eHQzaHNKUjQ1a0ExTF81WmRaZGZLR1pWLUI0QjRvZkJEM0xNUDQ4QVNLeHVITGxONUdxeFBNUjdSaDUtb0hNWHo5ZnR4OWJYMUl5U3lVd2Nka3FDYVM1YUNwdXVVSEI1dkVyckhrLW9xaHlpS05fSXpUQU5kRDYtYTA?oc=5)
 
 2026-12-17 <span class="news-indication-tag">diabete</span>
@@ -510,36 +540,6 @@ Source: [Diabetes.co.uk](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG
 <span class="news-basis">Link: “diabète” → original (approved) indication</span>
 
 Source: [JeChange](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVDVWel9wRDNROW8wVFRHMW5xcUtFeEh4b0pjVFkxVDFEWk80X0V6aFdVMEo1WlgyZ050enVOejZ3ZGdHX1lXTUV1MF81SHpWN3VTS0NtMHVEdnpsM2c2RWJ1UF9TbW9ERjA0UWgzQk8xQWpObmkwelZORV9QVHR0S1J1d29Zb1E2N21kZnZla0VNYlZHUC05X1NCeWYwS1c2REIwc1BNR3hacWpOcW92aXN2SU5Mc0ZkMzVaZFBLLXYzSnFkR3ZrdXBabUczLXNlZWxuRjcxUQ?oc=5)
-
----
-
-### [Diabete, in Puglia sensori per la glicemia a più pazienti e meno burocrazia - Il Tirreno](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMGJJZmhVTElMY0R6Qy1yWWJQRXZWWWp4NjYxbVItUTBDOHRYcjd4aVJEOWs1ektjOVU5OHFvNk5tYVZ4S19yRi1VNmRGWnlSSjE0Tk12SzVJZVFWdVhjeHBTMWktOXFnZ204TDVjY0VWeU5kMWdYWUswVlJ4dHFlaXZ1OHVudXNjR3hhZWNwZEJxRGU1M0JTbGNlZDhKd0NMMFQ5aGZ1ZkJVQ0Njak9Pb0k2VG5LVmN6RHpqUTV6NllPaVFqbW1Zd0EwQVZjNFJJRUNQb3plZzlNMHFmSnNF?oc=5)
-
-2026-12-09 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [Il Tirreno](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMGJJZmhVTElMY0R6Qy1yWWJQRXZWWWp4NjYxbVItUTBDOHRYcjd4aVJEOWs1ektjOVU5OHFvNk5tYVZ4S19yRi1VNmRGWnlSSjE0Tk12SzVJZVFWdVhjeHBTMWktOXFnZ204TDVjY0VWeU5kMWdYWUswVlJ4dHFlaXZ1OHVudXNjR3hhZWNwZEJxRGU1M0JTbGNlZDhKd0NMMFQ5aGZ1ZkJVQ0Njak9Pb0k2VG5LVmN6RHpqUTV6NllPaVFqbW1Zd0EwQVZjNFJJRUNQb3plZzlNMHFmSnNF?oc=5)
-
----
-
-### [Diabete di tipo 2, mangiare in una finestra di nove ore può migliorare il controllo della glicemia - Sanità Informazione](https://news.google.com/rss/articles/CBMizAFBVV95cUxOUkhNUkJfdHhXU1Y3Z0tTUHFudFlrb3VwT2NVQjFYejNJWThWdkhHM3otM2FXbHF4UDdEYk5rUktwUGtrYTAwWnI3NDVLbENhX2dvdnNWRGRrTnIya1lCYVpKc1dlaG13NG9nVlVoaVdLT3J0Y3o3RVFHNTBnbGxXQS0zSjhzUHZlVUJNaXUwUHdweFlNeXMzdzFHeTZzV1NDU3d4LUhqNHVNZnJKVW50MVVtSHBiTk50b1JwZlFsSlZWbVJkamVvQ1hQWjg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [Sanità Informazione](https://news.google.com/rss/articles/CBMizAFBVV95cUxOUkhNUkJfdHhXU1Y3Z0tTUHFudFlrb3VwT2NVQjFYejNJWThWdkhHM3otM2FXbHF4UDdEYk5rUktwUGtrYTAwWnI3NDVLbENhX2dvdnNWRGRrTnIya1lCYVpKc1dlaG13NG9nVlVoaVdLT3J0Y3o3RVFHNTBnbGxXQS0zSjhzUHZlVUJNaXUwUHdweFlNeXMzdzFHeTZzV1NDU3d4LUhqNHVNZnJKVW50MVVtSHBiTk50b1JwZlFsSlZWbVJkamVvQ1hQWjg?oc=5)
-
----
-
-### [De las patatas fritas a los envases: las sustancias que ingerimos y que pueden perjudicar nuestra salud cardiovascular - 20 Minutos](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV1N2UFF2TEZVM20yRXk4VVhUakhWNnJMVTA4WmNVenc5TjA1V0tqTVZxYmpZbm1ZV0xudkRGUXpYQ3poTmF5N0Roc1NId2QtTXJtSWtFUkEtbjN0NVR3OXdocHd6c2MwZGcyS2lMWjNFVkVVeFFzX0RBZEdMVlQ0YTA1UDVTWTVCOVJYMEQ0N1VTSkJaTHAySEhaa1d2SmFxMzVERzRleVJRakxnN2RoQkNYTm5QMmdKMjl3MlVHaUR6S2pUMzFLSm9hMEhORFlOaWVZWEFRYWlZMlJHMUJXME1yT0JLekMwMjZIYg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [20 Minutos](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV1N2UFF2TEZVM20yRXk4VVhUakhWNnJMVTA4WmNVenc5TjA1V0tqTVZxYmpZbm1ZV0xudkRGUXpYQ3poTmF5N0Roc1NId2QtTXJtSWtFUkEtbjN0NVR3OXdocHd6c2MwZGcyS2lMWjNFVkVVeFFzX0RBZEdMVlQ0YTA1UDVTWTVCOVJYMEQ0N1VTSkJaTHAySEhaa1d2SmFxMzVERzRleVJRakxnN2RoQkNYTm5QMmdKMjl3MlVHaUR6S2pUMzFLSm9hMEhORFlOaWVZWEFRYWlZMlJHMUJXME1yT0JLekMwMjZIYg?oc=5)
 
 ---
 

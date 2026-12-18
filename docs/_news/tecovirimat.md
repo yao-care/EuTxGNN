@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 10 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Tecovirimat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Southwest Utah health department reports increase in infections caused by STEC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMWo2OXVselRvZFpkc2FNMW1haThneXVWaGlINWVlUzJGOGpzeTBYX2NmNUVaelJWamhhc0JIOFNSUFNRTjhxeGJ2STVvc2JCb2Y5STNyakVIUk1fQVZ4eWRUc2ducExLUy1DZU83TnMyUGpTM3hkMGc5ZUx5VWpGbGFILXROMmNESGJJOWJ6dXdaaVhjMjJsdk5abmtQLURGeXQwVjhhdFc5UQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">STEC</span>
+
+<span class="news-basis">Link: “STEC” → predicted indication “escherichia coli infection” (L5)</span>
+
+Source: [kjzz.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMWo2OXVselRvZFpkc2FNMW1haThneXVWaGlINWVlUzJGOGpzeTBYX2NmNUVaelJWamhhc0JIOFNSUFNRTjhxeGJ2STVvc2JCb2Y5STNyakVIUk1fQVZ4eWRUc2ducExLUy1DZU83TnMyUGpTM3hkMGc5ZUx5VWpGbGFILXROMmNESGJJOWJ6dXdaaVhjMjJsdk5abmtQLURGeXQwVjhhdFc5UQ?oc=5) · [KUTV](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV3hoTWZwTk9XT1lMenZzZzFpNkYybWRGWVFTMU5XOUlMeU5ONXB1b09NYVdzWUJTMDhSNTg5QzVIYnQ2cWlXTWtjb2p0MzgwZjlXaEZubmw0WkxTLXo2S05lejJJUVM3bXpvOENXS0ZNU1JNel9Cc1Q3aXI4Z25YcGdTb2FhR1YtOVNpVnlWVUJ6bDJGM3JLNEx1WmRZWWJPQ2tFdnhTdklVQQ?oc=5)
+
+---
 
 ### [A measles, mumps and rubella virus vaccine at Union Community Care clinic in Lancaster, Pa., on Thursday, Oct. 8, 2026. A proposed Ohio law to allow unvaccinated children to return to school sooner after a measles outbreak might not make it to a vote. - Findlay News | The Courier](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqM190QjQ1bE1YUW9xYS1BQWxXVURmLTdsN1BlNVpfSHZFRFRXTU80am12bDlKdF85U2U2WDNwNDZqMmhSM3ljTnRzcmVhQndyZF85c2xPWEhuR2ZkRExSTEZGZEc?oc=5)
 

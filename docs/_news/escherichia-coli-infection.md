@@ -3,9 +3,9 @@ layout: default
 title: "STEC (escherichia coli infection) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about STEC (escherichia coli infection). 3 articles, 1 related drugs."
+description: "Health news about STEC (escherichia coli infection). 4 articles, 1 related drugs."
 permalink: /news/escherichia-coli-infection/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # STEC (escherichia coli infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about STEC (escherichia coli infection)?">
-<strong>STEC (escherichia coli infection)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>STEC (escherichia coli infection)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “STEC” and lists the 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Southwest Utah health department reports increase in infections caused by STEC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMWo2OXVselRvZFpkc2FNMW1haThneXVWaGlINWVlUzJGOGpzeTBYX2NmNUVaelJWamhhc0JIOFNSUFNRTjhxeGJ2STVvc2JCb2Y5STNyakVIUk1fQVZ4eWRUc2ducExLUy1DZU83TnMyUGpTM3hkMGc5ZUx5VWpGbGFILXROMmNESGJJOWJ6dXdaaVhjMjJsdk5abmtQLURGeXQwVjhhdFc5UQ?oc=5)
+
+2026-12-18
+
+Source: [kjzz.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMWo2OXVselRvZFpkc2FNMW1haThneXVWaGlINWVlUzJGOGpzeTBYX2NmNUVaelJWamhhc0JIOFNSUFNRTjhxeGJ2STVvc2JCb2Y5STNyakVIUk1fQVZ4eWRUc2ducExLUy1DZU83TnMyUGpTM3hkMGc5ZUx5VWpGbGFILXROMmNESGJJOWJ6dXdaaVhjMjJsdk5abmtQLURGeXQwVjhhdFc5UQ?oc=5) · [KUTV](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV3hoTWZwTk9XT1lMenZzZzFpNkYybWRGWVFTMU5XOUlMeU5ONXB1b09NYVdzWUJTMDhSNTg5QzVIYnQ2cWlXTWtjb2p0MzgwZjlXaEZubmw0WkxTLXo2S05lejJJUVM3bXpvOENXS0ZNU1JNel9Cc1Q3aXI4Z25YcGdTb2FhR1YtOVNpVnlWVUJ6bDJGM3JLNEx1WmRZWWJPQ2tFdnhTdklVQQ?oc=5)
+
+---
 
 ### [One basin, two nations: AV-STEC Project champions Ghana-Burkina Faso cooperation - Ghana News Agency](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUXlwNlVxaDBLSU1sYTJ1TGg1cVp1SXFfRHd1MU5tamx3MURxN29fcDdnVW9LbWxKNVh4RDlxQ0dZeXl2dkpXaWVFeGxFUWVQNVQ1ckluNlJCcEp5TnFmTjEzdFk3dmZOWG9ibzVkb3pZVnBBbFNwX3ROZzQzNTNIcm92UmxkYjBYaGdVdUd4UGs0MnJTS0R2eFpPclRoQ2w1bGFzd1J5QmlSdw?oc=5)
 

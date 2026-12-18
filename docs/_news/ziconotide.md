@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ziconotide. 9 predicted indications."
 permalink: /news/ziconotide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Ziconotide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Ziconotide?">
-<strong>Ziconotide</strong> currently has <strong>31 news articles</strong>, with 9 predicted indications.
+<strong>Ziconotide</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ziconotide with the latest h
 <p><a href="{{ '/drugs/ziconotide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [Ozempic is less effective than surgery for weight loss, study finds - Daily Mail](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGF1aTR1OERjZGdabWVXd0xkWWpiNGlLTHNodTFGTlJ2QWhvTVJBOWV2c3NMX2UydVZ6bTFwOVFBQ25xVUVVeHNMcXotU3BiOHZxWmJWZ3FtTzU0SC1aSnRpUUxmSS12OXhFWU9oN2dsRmlWRy13Nldsa3hUOWMzUnNTZkJzdFBGUlB4YjRVYlFoYm8?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Tirzepatide</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGF1aTR1OERjZGdabWVXd0xkWWpiNGlLTHNodTFGTlJ2QWhvTVJBOWV2c3NMX2UydVZ6bTFwOVFBQ25xVUVVeHNMcXotU3BiOHZxWmJWZ3FtTzU0SC1aSnRpUUxmSS12OXhFWU9oN2dsRmlWRy13Nldsa3hUOWMzUnNTZkJzdFBGUlB4YjRVYlFoYm8?oc=5)
+
+---
 
 ### [Some Women Say Pregnancy Erased Allergies, Migraines, and More. The Science Is Now Catching Up. - Women's Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMlYtNGxkWHhkUDN3c0J2eGR5alZ5NXp6Mk0zQlNmaWU4WUduemJxNERBODh2MGtMYnhtTVRhdXhMZXBPaEM3cmhROV9WSnlYWklqUUxhQUN1eHl4ckhoYk5EMXcyemY5dDlsRDRiQlU2LXNsS2UtVXJMMnYtMWFadWdKVXVZRW5td0E?oc=5)
 

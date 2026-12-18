@@ -3,9 +3,9 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 16 articles, 1 related drugs."
+description: "Health news about obesity (obesity disorder). 17 articles, 1 related drugs."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # obesity (obesity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [Ozempic is less effective than surgery for weight loss, study finds - Daily Mail](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGF1aTR1OERjZGdabWVXd0xkWWpiNGlLTHNodTFGTlJ2QWhvTVJBOWV2c3NMX2UydVZ6bTFwOVFBQ25xVUVVeHNMcXotU3BiOHZxWmJWZ3FtTzU0SC1aSnRpUUxmSS12OXhFWU9oN2dsRmlWRy13Nldsa3hUOWMzUnNTZkJzdFBGUlB4YjRVYlFoYm8?oc=5)
+
+2026-12-17
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGF1aTR1OERjZGdabWVXd0xkWWpiNGlLTHNodTFGTlJ2QWhvTVJBOWV2c3NMX2UydVZ6bTFwOVFBQ25xVUVVeHNMcXotU3BiOHZxWmJWZ3FtTzU0SC1aSnRpUUxmSS12OXhFWU9oN2dsRmlWRy13Nldsa3hUOWMzUnNTZkJzdFBGUlB4YjRVYlFoYm8?oc=5)
+
+---
 
 ### [Paediatric obesity: organ dysfunction criteria risk delayed diagnosis and care - Vera Health](https://news.google.com/rss/articles/CBMipwFBVV95cUxNQkROdldjX3hQVHUyUkxVaW9SUHhkVUdEZTRwWDAtYnlsRWcxRFRyNGNhc01WWVNXQUVnNlIyNHRaMVNtNDlDZHVwMVYtSndxQldmRzRJaUdEeDVKdktQLVlxTEhLN0k1dUJJTXBwS1ZzdVIzb0QwYVJ2X3ZBci1ac2dVMmtYVFV0SGk2dndOMERhYS05ZzFQWkZTM2hUUVVHdVk0bjg2TQ?oc=5)
 

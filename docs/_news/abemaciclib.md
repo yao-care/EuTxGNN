@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Abemaciclib?">
-<strong>Abemaciclib</strong> currently has <strong>3 news articles</strong>, with 0 predicted indications.
+<strong>Abemaciclib</strong> currently has <strong>4 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Abemaciclib with the latest 
 <p><a href="{{ '/drugs/abemaciclib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
 
 ### [Nearly 40% of Eligible Patients Did Not Receive Adjuvant Abemaciclib: New Study Exposes the Gap Between Evidence and Practice](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YM0w3aTFCYUlhT1V1dkhHSjQ4ejR3YWJ2Zzg0RGVvNWVtdUNYNjJkVkhvMTgxWU5NT3dwQTF1SkUzR1U5UDdRXzktdV9MeTlYU3FDeWdmZnlKcXVVSnQta1RiVFpZeGxs?oc=5)
 
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Abemaciclib with the latest 
 <span class="news-basis">Link: “abemaciclib” → the news mentions this drug</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YM0w3aTFCYUlhT1V1dkhHSjQ4ejR3YWJ2Zzg0RGVvNWVtdUNYNjJkVkhvMTgxWU5NT3dwQTF1SkUzR1U5UDdRXzktdV9MeTlYU3FDeWdmZnlKcXVVSnQta1RiVFpZeGxs?oc=5)
+
+---
+
+### [Abemaciclib Market Analysis Reveals Major Growth Factors Up to 2030](https://news.google.com/rss/articles/CBMimwFBVV95cUxQLTdZTkJWSDh1bU9JamtJbllmdTBfRk5DdDhKdC12SzRSNWFKLTJxbUlTME8wY3BzX0tlcldnUjN2MkEtRnZnV2o3TjNrdEptZHMtQlNjUnZUanBCRWQ1Tnl0d1FRelJUVlg5Z1JUa0NiSmhrVi1TejZlMEs3LUd4bU9JdzlvRUM3cDhLMEJCWjhNTGR5Rk50NWRTMA?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Abemaciclib</span>
+
+<span class="news-basis">Link: “abemaciclib” → the news mentions this drug</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxQLTdZTkJWSDh1bU9JamtJbllmdTBfRk5DdDhKdC12SzRSNWFKLTJxbUlTME8wY3BzX0tlcldnUjN2MkEtRnZnV2o3TjNrdEptZHMtQlNjUnZUanBCRWQ1Tnl0d1FRelJUVlg5Z1JUa0NiSmhrVi1TejZlMEs3LUd4bU9JdzlvRUM3cDhLMEJCWjhNTGR5Rk50NWRTMA?oc=5)
 
 ---
 

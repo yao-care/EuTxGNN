@@ -3,9 +3,9 @@ layout: default
 title: "hemophilia News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about hemophilia. 11 articles, 3 related drugs."
+description: "Health news about hemophilia. 20 articles, 3 related drugs."
 permalink: /news/hemophilia/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # hemophilia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about hemophilia?">
-<strong>hemophilia</strong> currently has <strong>11 news articles</strong> and 3 related drugs.
+<strong>hemophilia</strong> currently has <strong>20 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,79 @@ This page brings together the latest health news about “hemophilia” and list
 </ul>
 </div>
 
-## Related News (11)
+## Related News (20)
+
+### [Gene Therapy Offers New Hope for UHealth Patient with Hemophilia B - University of Miami](https://news.google.com/rss/articles/CBMibkFVX3lxTE5nazRyYWFjWWFFNkYxdEl1NXhkeWlyMTdqelZFWGo1Q2YyVEZtY2pyYjRtM28zRVd5WWM3cnNBaXQtS0FFaWVJZ0Mtcm40eTllQzB3Y1pmRU9HUWdfc3hfSDR1SS1RX0VQSzEtbFZ3?oc=5)
+
+2026-12-17
+
+Source: [University of Miami](https://news.google.com/rss/articles/CBMibkFVX3lxTE5nazRyYWFjWWFFNkYxdEl1NXhkeWlyMTdqelZFWGo1Q2YyVEZtY2pyYjRtM28zRVd5WWM3cnNBaXQtS0FFaWVJZ0Mtcm40eTllQzB3Y1pmRU9HUWdfc3hfSDR1SS1RX0VQSzEtbFZ3?oc=5)
+
+---
+
+### [Sharing my chronic illness frustrations brought me closer to my son - Hemophilia News Today](https://news.google.com/rss/articles/CBMinAFBVV95cUxOMUFod0tsMGFySl9VTmxlUkE5VmxoU2Q4YzVuTHJHUVpxMDQ5dDBWMU5BcHY5aE03V2RkVkFtaTBsQmRwdzVtQ2x2enE1a2ZWRGE2aU91OC1kNy01QWUtb3BfSFJEY21XcmdGZ3V0UVRldEhtUWpTc2RTS3p3cGZvTjBleUgzelN1UVlNYmtMblVvMkQ1RndtQXE5MWY?oc=5)
+
+2026-12-17
+
+Source: [Hemophilia News Today](https://news.google.com/rss/articles/CBMinAFBVV95cUxOMUFod0tsMGFySl9VTmxlUkE5VmxoU2Q4YzVuTHJHUVpxMDQ5dDBWMU5BcHY5aE03V2RkVkFtaTBsQmRwdzVtQ2x2enE1a2ZWRGE2aU91OC1kNy01QWUtb3BfSFJEY21XcmdGZ3V0UVRldEhtUWpTc2RTS3p3cGZvTjBleUgzelN1UVlNYmtMblVvMkQ1RndtQXE5MWY?oc=5)
+
+---
+
+### [NV Therapeutics, Swedish Orphan Biovitrum Link up on Hemophilia A Genomic Medicine](https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEhVQldLcVdfaS0yS05JZ3Jad3NXbF9tODdhcmVZb2k4UnpGUVpjZnFUbks5Vy12c2FGbW0wQ0ZiQWM5c1lfenpZMVpheVlKOWxqV3JPX25OMGI3bW1XbGZ5RTFSZjZYSWk2UUFoUmM1QXNIMmlGaXVLbVRMQXNHc3c5Y2RpTFVTYUNzdWZkdEV0SDdyT0lGQ0ViS0tERGxySHF4eGJCaWE2QzRLMVZBbVBQMS1tcG5ob1lPZ01R?oc=5)
+
+2026-12-17
+
+Source: [GenomeWeb](https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEhVQldLcVdfaS0yS05JZ3Jad3NXbF9tODdhcmVZb2k4UnpGUVpjZnFUbks5Vy12c2FGbW0wQ0ZiQWM5c1lfenpZMVpheVlKOWxqV3JPX25OMGI3bW1XbGZ5RTFSZjZYSWk2UUFoUmM1QXNIMmlGaXVLbVRMQXNHc3c5Y2RpTFVTYUNzdWZkdEV0SDdyT0lGQ0ViS0tERGxySHF4eGJCaWE2QzRLMVZBbVBQMS1tcG5ob1lPZ01R?oc=5)
+
+---
+
+### [Hemophilia A drives healthcare costs higher, says study i... - London School of Business and Research (LSBR)](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWlEtTXpSZUNqUlNFMDNmZkhoUktuenBXb0J1RmZySU5lbmdmMmxjU0M2aEM0WU52VEZhMmFEX19WN21nNzdvNGozYkdVaFA3a1UtSXI2c1FNNjdGdnljLWNiT21YVkZTS1BvZVFTZEZueGV3UDJnNi1LUkFNZ1FwUWVUWXVXQ1psVVZtV2RZeU5ib1k?oc=5)
+
+2026-12-17
+
+Source: [London School of Business and Research (LSBR)](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWlEtTXpSZUNqUlNFMDNmZkhoUktuenBXb0J1RmZySU5lbmdmMmxjU0M2aEM0WU52VEZhMmFEX19WN21nNzdvNGozYkdVaFA3a1UtSXI2c1FNNjdGdnljLWNiT21YVkZTS1BvZVFTZEZueGV3UDJnNi1LUkFNZ1FwUWVUWXVXQ1psVVZtV2RZeU5ib1k?oc=5)
+
+---
+
+### [Hemophilia B patients await access to gene therapy that could end lifelong injections - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE05d2tOMWJIMXRlekV6WUhuVzNEeTlnOEhEY0Z4cGZBYl9hSVhZMnlaUnZWbXF4cndFZ21yWHpIaHdMOXphNl9NMEtkYWRGSUtrcFVIb1pPRkNja05yMHJ6OHVpZjBLeUFkdzgxUXRR0gFyQVVfeXFMUDRTdUxFNW12bVBkS2loUUFvX0MtU0x3RTdlaUQ4MjJoYWdGODdOeHVueXJUZnNXYnpQci1iMWFweDgzOFBNeDlfM2doT1ZhZFJTWV9GZmR4RlQ3WnZBN282YWZralJOTGd6RlI0UnNBb2ZB?oc=5)
+
+2026-12-17
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE05d2tOMWJIMXRlekV6WUhuVzNEeTlnOEhEY0Z4cGZBYl9hSVhZMnlaUnZWbXF4cndFZ21yWHpIaHdMOXphNl9NMEtkYWRGSUtrcFVIb1pPRkNja05yMHJ6OHVpZjBLeUFkdzgxUXRR0gFyQVVfeXFMUDRTdUxFNW12bVBkS2loUUFvX0MtU0x3RTdlaUQ4MjJoYWdGODdOeHVueXJUZnNXYnpQci1iMWFweDgzOFBNeDlfM2doT1ZhZFJTWV9GZmR4RlQ3WnZBN282YWZralJOTGd6RlI0UnNBb2ZB?oc=5)
+
+---
+
+### [Marstacimab Reduces Bleeding in Adolescents With Hemophilia | Heme Today](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLXlFTHY2RW5LQ3dBZEJXS1ZLbWFPT283MVhqYVJRb0FuRV9Yc0NJeWlvbkgyY2drNWVhYk5hdUNIMUczVERUcXpsWjBGZ0xpeUQ3SXRwb0JxYWFVOHU2VDdvQmRoSDY4eEZjQXk1Wno5QzJYeGhNVWVQRWNWRlB3RVhzeEg1X0NqVm9n?oc=5)
+
+2026-12-17
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLXlFTHY2RW5LQ3dBZEJXS1ZLbWFPT283MVhqYVJRb0FuRV9Yc0NJeWlvbkgyY2drNWVhYk5hdUNIMUczVERUcXpsWjBGZ0xpeUQ3SXRwb0JxYWFVOHU2VDdvQmRoSDY4eEZjQXk1Wno5QzJYeGhNVWVQRWNWRlB3RVhzeEg1X0NqVm9n?oc=5)
+
+---
+
+### [Hemophilia and HIV: A survivor’s fight for the next generati... - AFRO News](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1prdVJxbVFFVkNDX1hRNkVEWTN0SXk4UnpGYUFHTzE4elgxdHQ0dE5fdElGSmJMazVIYzctQkZsdkptNkQ0Y01PWkFmclEta2FQeHZadUprMGlpRWswMUIyTWVDT0VqcDdESGxlTzF4Q1d5WFk0WlN3TXpRNFNjLUh1RWxlNTZ3VVQ5eTd1XzZzTmhsTXI2LWhqaGw1UQ?oc=5)
+
+2026-12-17
+
+Source: [AFRO News](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1prdVJxbVFFVkNDX1hRNkVEWTN0SXk4UnpGYUFHTzE4elgxdHQ0dE5fdElGSmJMazVIYzctQkZsdkptNkQ0Y01PWkFmclEta2FQeHZadUprMGlpRWswMUIyTWVDT0VqcDdESGxlTzF4Q1d5WFk0WlN3TXpRNFNjLUh1RWxlNTZ3VVQ5eTd1XzZzTmhsTXI2LWhqaGw1UQ?oc=5)
+
+---
+
+### [A normal factor VIII blood test may not rule out bleeding risk in women with hemophilia A genes, UW researchers found - Medical Daily](https://news.google.com/rss/articles/CBMijgFBVV95cUxOcm9EdklJU0NxTEkzX2NQYXBIRTdFbnMyVGY2X0FzU0pZclNNVUpnV1c1Y0lWQWtFNlZTODFqTFVoUl9tTVlXR25TdVoxNThpdktKX1hZRU1wWGVmRUNTTlJSOTE2Q3NrTmpTeVdvVC14aG1xMmxWLUJoUldVYXViTURyMDNQaWVxS1dvMzFn?oc=5)
+
+2026-12-16
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMijgFBVV95cUxOcm9EdklJU0NxTEkzX2NQYXBIRTdFbnMyVGY2X0FzU0pZclNNVUpnV1c1Y0lWQWtFNlZTODFqTFVoUl9tTVlXR25TdVoxNThpdktKX1hZRU1wWGVmRUNTTlJSOTE2Q3NrTmpTeVdvVC14aG1xMmxWLUJoUldVYXViTURyMDNQaWVxS1dvMzFn?oc=5)
+
+---
+
+### [NV Therapeutics Announces Strategic Collaboration with Sobi to Advance Genomic Medicine for Hemophilia A](https://news.google.com/rss/articles/CBMihAJBVV95cUxNOU9VdVRjdFBuZ2JYekI4dEF0ZldmMUpVSUNyVmNGTDhBUkJpVUpZWDlEQmYzdklmd0pFTzhrWjFLTVFpVXNYYmtGQnJuWldpQ25INHJ4MWk4Nno4M2RkWlhFY0F4d1RvS21mLW5CTDMyUjlIeURrWDQ0Z0QzbURyLWstZUJ1ZnYyZHlScVNkekVqTVRtRktWeFE3VkR1TF85MjZQS3dXWVZQaDlzUkpoWVhBRXEwOGdDOFNMckhocU5TcG4yVkJmN1BuUWNsZE5rZW02SEYzOEJvV1dteWY0MVNvcVlHeVozRVpoU0Ixdkw1ajJwRVlrWDk4cG5takd0eGsybg?oc=5)
+
+2026-12-16
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMihAJBVV95cUxNOU9VdVRjdFBuZ2JYekI4dEF0ZldmMUpVSUNyVmNGTDhBUkJpVUpZWDlEQmYzdklmd0pFTzhrWjFLTVFpVXNYYmtGQnJuWldpQ25INHJ4MWk4Nno4M2RkWlhFY0F4d1RvS21mLW5CTDMyUjlIeURrWDQ0Z0QzbURyLWstZUJ1ZnYyZHlScVNkekVqTVRtRktWeFE3VkR1TF85MjZQS3dXWVZQaDlzUkpoWVhBRXEwOGdDOFNMckhocU5TcG4yVkJmN1BuUWNsZE5rZW02SEYzOEJvV1dteWY0MVNvcVlHeVozRVpoU0Ixdkw1ajJwRVlrWDk4cG5takd0eGsybg?oc=5)
+
+---
 
 ### [Acquired hemophilia A mimics surgical bleeding after C-section - Hemophilia News Today](https://news.google.com/rss/articles/CBMimgFBVV95cUxNejU2VWhHcjFGc0x2endnV3c5RUVlZmM0anA1OWFETmxmdl9BRmtrMm42NXRsQXd3UTNKOWdrYjlRZWdMeDJ2ZWxTTEp3d3VHdnA5bXU4eFRoRkxxYnNwekQxV3ZQRUhmbE5vTW9RV0Uyc3FQaUJWTUt6TDh2OHJxUy01Y0lFUWY4UXBpZXRXNkxLdmFvWHRqenB3?oc=5)
 

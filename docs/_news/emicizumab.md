@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Emicizumab. 10 predicted indications."
 permalink: /news/emicizumab/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Emicizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Emicizumab?">
-<strong>Emicizumab</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Emicizumab</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Emicizumab with the latest h
 <p><a href="{{ '/drugs/emicizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Bleed Rates Stay Low After Direct Switch from Emicizumab to Denecimig](https://news.google.com/rss/articles/CBMipAFBVV95cUxOY004eHFraUFDbzBJaTYwUG00Y1RZOEpsNjlsX3JFVG9fLS1yc2VvVGZOTmN1RnVYWVlXVW1Gc0ZnRHIzcWpBVEpwUDNhcDg3cUpYQ2xsMXpXN3hoYTBfbkl2cEEwWVBvbE5SZ2JuVVZXMTFrQVpONUZWbUdnWWVaVUJjenlFQXJpcjZpNkhGYUFyVHcwb09WVEhHVi11d1lUc3hocg?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Emicizumab</span>
+
+<span class="news-basis">Link: “emicizumab” → the news mentions this drug</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMipAFBVV95cUxOY004eHFraUFDbzBJaTYwUG00Y1RZOEpsNjlsX3JFVG9fLS1yc2VvVGZOTmN1RnVYWVlXVW1Gc0ZnRHIzcWpBVEpwUDNhcDg3cUpYQ2xsMXpXN3hoYTBfbkl2cEEwWVBvbE5SZ2JuVVZXMTFrQVpONUZWbUdnWWVaVUJjenlFQXJpcjZpNkhGYUFyVHcwb09WVEhHVi11d1lUc3hocg?oc=5)
+
+---
 
 ### [Emicizumab supply halt strains Telangana haemophilia care - Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE5wN0RmV0Q4ZVFid3oyVFloWUZEYmZNTFB0bnV5dFNmbDJtQV80eXh6UFdmeExaWTZ4b0g0VTRrQnV2eURRX1VlamZGMHU1YlhxUi04ZXNHZmtvVHJXcnYtejUxRngzbjRGTFVQVU4wcVAzT3p0cF9GUHhR?oc=5)
 

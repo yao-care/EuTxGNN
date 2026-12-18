@@ -3,9 +3,9 @@ layout: default
 title: "osteoarthritis (arthritis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about osteoarthritis (arthritis). 23 articles, 6 related drugs."
+description: "Health news about osteoarthritis (arthritis). 24 articles, 6 related drugs."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # osteoarthritis (arthritis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about osteoarthritis (arthritis)?">
-<strong>osteoarthritis (arthritis)</strong> currently has <strong>23 news articles</strong> and 6 related drugs.
+<strong>osteoarthritis (arthritis)</strong> currently has <strong>24 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page brings together the latest health news about “osteoarthritis” and 
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
 
 ### [Patients seek reliable evidence and safety checks for repurposed osteoarthritis drugs](https://news.google.com/rss/articles/CBMiakFVX3lxTE5sYzlLREpUeWFybmlRaWRxVmNOZHZSTUdLUlhpeU1JS2FOdE5XUWNIRjdtUk13dEcyM1BqOFNOMjdSdzUxZFZDZnJEVGNiR0tWYjFaX0pJbEFKWW5Ia1RLLUFIdU51T1FoTXc?oc=5)
 
@@ -81,6 +81,14 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWm9peFpmYk03a
 2026-12-16
 
 Source: [Termedia](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcG9zZHMtcmMzUWl4RUpxWmxRcWUzWVhpWDhrNVV4cG56YmxNYXAxVlpOV0MzSWRfQlZuZDNqWWczZWtINDVWWWZjV0s5SEtyNWhmU3Rpem05V1M1ZUljTDUtRFJCN2p2bHNwNTU2YUR6OXdUV013bkUwT1RUbkxFVDU4akxna0hieklScVdDOW5tdS1PcF8zMUJiLXdQY2MwNXhUUDU4ZXRJNE9DY2thV2xDZkNJa29MelV5XzIwM21JQTNUR08tNHlIWmtnd3RnWDlRcHRmTzBrd2pfOGV2dHhhR2NLNnNoal9xTVJXM3U4SjVhdzNvSjJFQURXUQ?oc=5)
+
+---
+
+### [Daily Step Count Decline May Precede Knee Osteoarthritis Diagnosis](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWGdOTXBXeDMzSm9obHFTZmRXYm0zY01IYlJfM2o5YS1kenFHRzNzZUFyQlRVYmViTXFUMUFqamtRUVlfOXdDSnE2MDc0MllNdTVUQnRTNVNoUjZUWjg3d1U2cTRkUzk4cnpDZXJQQjJiRHdKSmFpWlhjeVVTSzhNcXd0ME1Zd3VTNlV0NmZlUUhQeWF3bXhiRGxwdExmU0NrYjhybzViY1FrQQ?oc=5)
+
+2026-12-16
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWGdOTXBXeDMzSm9obHFTZmRXYm0zY01IYlJfM2o5YS1kenFHRzNzZUFyQlRVYmViTXFUMUFqamtRUVlfOXdDSnE2MDc0MllNdTVUQnRTNVNoUjZUWjg3d1U2cTRkUzk4cnpDZXJQQjJiRHdKSmFpWlhjeVVTSzhNcXd0ME1Zd3VTNlV0NmZlUUhQeWF3bXhiRGxwdExmU0NrYjhybzViY1FrQQ?oc=5)
 
 ---
 
