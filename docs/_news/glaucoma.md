@@ -3,7 +3,7 @@ layout: default
 title: "glaucoma News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about glaucoma. 18 articles, 2 related drugs."
+description: "Health news about glaucoma. 19 articles, 2 related drugs."
 permalink: /news/glaucoma/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about glaucoma?">
-<strong>glaucoma</strong> currently has <strong>18 news articles</strong> and 2 related drugs.
+<strong>glaucoma</strong> currently has <strong>19 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “glaucoma” and lists 
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [¿Seis meses de corticoides y riesgo de glaucoma en el lupus?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc19ST3dja2FWcnRxdlJrSnRUcVRqejdJZGtOZWtzY1Y0RGNTaHBfcVRZQ0htMjdKMkVERFctZWRjMm5RN1U1ZTQ5YUxUd2U5MW9yQVptbzl1ZFI5cmNxMWtSLWtVcjM0MFZYcEZLdnh0OTVqczVlcVNhUVNzQ251MEU0QnpuanJoWndwUlJINktUMWpzMGZXcUhZVml6T3NvNXlxZXZWbGxvc2c?oc=5)
+
+2026-12-18
+
+Source: [Univadis](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc19ST3dja2FWcnRxdlJrSnRUcVRqejdJZGtOZWtzY1Y0RGNTaHBfcVRZQ0htMjdKMkVERFctZWRjMm5RN1U1ZTQ5YUxUd2U5MW9yQVptbzl1ZFI5cmNxMWtSLWtVcjM0MFZYcEZLdnh0OTVqczVlcVNhUVNzQ251MEU0QnpuanJoWndwUlJINktUMWpzMGZXcUhZVml6T3NvNXlxZXZWbGxvc2c?oc=5)
+
+---
 
 ### [Turning 40? 5 Eye Health Warning Signs You Should Never Ignore, From Glaucoma To Cataracts](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVkJEdjkxLTV5STFUNXdicElLLXk1QThyLVRBU0pKOFZPdFRSUTNPQ1cweUFSZGdNQ2JTMWhGNmJ0Y1F5Z0NCOFdpcHRQZlVyTE5lRlczd04weWFEdlNZUG0zdU52U2JPYVFZQkFLVUtVXzVDT0xSd1RDZlVna0UyYkJtbjV2MXdKQU9XQU1NMHRIcUFaUkNJY0s5VVR0VmpDYlRUMks2QmZXa09TRFlwWk1mbERSMWRLaEhVWG90NFdYbmhhOU51TDJDNHhQV2lfTVgtVk0wVDFQZGtGOXBRSV85Mjg4Q0Z3UUHSAe8BQVVfeXFMUHdXTjJuRVUwOURMeW1PMVhGb1RPQXJBM3MyWnlNZzl4UkQxSW4wcEYzS0dOa01TUGF6MlNULVliV1NucU1zT0txYXZBcFJjb250Vm9xUDNSSVUzUVkxaUotczkwSk9iX28wVktCTFJJUlp2bDNnWlRvU0NHMlM4a0xjU21jS3FZWkwzRDBJQXAySWMxVV9ybnkyenE0WWM3eXZZVHNTa2RHOGxOMkh0Mk9uWjhxMml1M29HS1Bfbi13S3FuM3Rsd1o0YThyblh5a3JTc2NnbUVVSHRzY1JMRE1FbjM4MXhUZGo2cHFtUjQ?oc=5)
 

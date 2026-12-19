@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cabazitaxel. 10 predicted indications."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Cabazitaxel News
@@ -444,16 +444,6 @@ Source: [HÖRZU](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNjc1ZE4xQ0
 
 ---
 
-### [Breast Cancer Research Highlights From ESMO 2026 - Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5)
-
----
-
 ### [History of the AIDS Crisis: A Timeline | Emergence, AZT, World AIDS Day, PrEP, PEPFAR, UNAIDS, HAART, Prevention, & Facts](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSGJ2VVJGbmpEd09rSUtaOUQ3eGY1NTM5Y3BKcmgzc2JQcXlET2NSV25MWmprb0hGMjJkcFRiTVlQMDNlaDlpX1p4MER3Vjl0UXJIU0J4MUJBd2VJSW1IRDlXMi1GdGtkUkhjcTk5UXdBYkxTcTJ6QS0?oc=5)
 
 2026-12-15 <span class="news-indication-tag">AIDS</span>
@@ -461,6 +451,16 @@ Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Britannica](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSGJ2VVJGbmpEd09rSUtaOUQ3eGY1NTM5Y3BKcmgzc2JQcXlET2NSV25MWmprb0hGMjJkcFRiTVlQMDNlaDlpX1p4MER3Vjl0UXJIU0J4MUJBd2VJSW1IRDlXMi1GdGtkUkhjcTk5UXdBYkxTcTJ6QS0?oc=5)
+
+---
+
+### [Breast Cancer Research Highlights From ESMO 2026 - Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5)
 
 ---
 

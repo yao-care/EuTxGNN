@@ -41,12 +41,12 @@
     {
       "url": "/news/adalimumab/",
       "title": "Adalimumab News",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/arthritis/",
       "title": "osteoarthritis (arthritis) News",
-      "count": 24
+      "count": 25
     }
   ],
   "/drugs/aflibercept/": [
@@ -108,17 +108,17 @@
     {
       "url": "/news/amifampridine/",
       "title": "Amifampridine News",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/acute-intermittent-porphyria/",
       "title": "porphyria (acute intermittent porphyria) News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/amikacin/": [
@@ -169,12 +169,12 @@
     {
       "url": "/news/anakinra/",
       "title": "Anakinra News",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/arthritis/",
       "title": "osteoarthritis (arthritis) News",
-      "count": 24
+      "count": 25
     }
   ],
   "/drugs/apixaban/": [
@@ -210,17 +210,17 @@
     {
       "url": "/news/aripiprazole/",
       "title": "Aripiprazole News",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/phelan-mcdermid-syndrome/",
+      "title": "phelan-mcdermid syndrome News",
+      "count": 2
     },
     {
       "url": "/news/trichotillomania/",
       "title": "trichotillomania News",
       "count": 2
-    },
-    {
-      "url": "/news/phelan-mcdermid-syndrome/",
-      "title": "phelan-mcdermid syndrome News",
-      "count": 1
     }
   ],
   "/drugs/atosiban/": [
@@ -362,12 +362,12 @@
     {
       "url": "/news/baricitinib/",
       "title": "Baricitinib News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/arthritis/",
       "title": "osteoarthritis (arthritis) News",
-      "count": 24
+      "count": 25
     }
   ],
   "/drugs/bedaquiline/": [
@@ -480,7 +480,7 @@
     {
       "url": "/news/brodalumab/",
       "title": "Brodalumab News",
-      "count": 37
+      "count": 45
     },
     {
       "url": "/news/eye-disease/",
@@ -490,7 +490,7 @@
     {
       "url": "/news/psoriasis/",
       "title": "Schuppenflechte (psoriasis) News",
-      "count": 12
+      "count": 20
     },
     {
       "url": "/news/vitamin-deficiency-disorder/",
@@ -536,17 +536,17 @@
     {
       "url": "/news/buprenorphine/",
       "title": "Buprenorphine News",
-      "count": 8
+      "count": 9
+    },
+    {
+      "url": "/news/acute-intermittent-porphyria/",
+      "title": "porphyria (acute intermittent porphyria) News",
+      "count": 4
     },
     {
       "url": "/news/extrapyramidal-and-movement-disease/",
       "title": "movement disorders (extrapyramidal and movement disease) News",
       "count": 4
-    },
-    {
-      "url": "/news/acute-intermittent-porphyria/",
-      "title": "porphyria (acute intermittent porphyria) News",
-      "count": 3
     },
     {
       "url": "/news/lingual-facial-buccal-dyskinesia/",
@@ -758,6 +758,18 @@
     {
       "url": "/news/cetuximab/",
       "title": "Cetuximab News",
+      "count": 1
+    }
+  ],
+  "/drugs/cholecalciferol/": [
+    {
+      "url": "/news/cholecalciferol/",
+      "title": "Cholecalciferol News",
+      "count": 1
+    },
+    {
+      "url": "/news/postmenopausal-osteoporosis/",
+      "title": "postmenopausal osteoporosis News",
       "count": 1
     }
   ],
@@ -998,7 +1010,7 @@
     {
       "url": "/news/denosumab/",
       "title": "Denosumab News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/diabetic-retinopathy/",
@@ -1022,12 +1034,17 @@
     {
       "url": "/news/dexrazoxane/",
       "title": "Dexrazoxane News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/cystitis/",
       "title": "cystitis News",
       "count": 2
+    },
+    {
+      "url": "/news/peritonitis/",
+      "title": "peritonitis News",
+      "count": 1
     },
     {
       "url": "/news/bronchitis/",
@@ -1135,13 +1152,13 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
+      "title": "diabete (diabetes mellitus) News",
       "count": 50
     },
     {
       "url": "/news/depression/",
       "title": "depresión (depression) News",
-      "count": 34
+      "count": 33
     },
     {
       "url": "/news/agoraphobia/",
@@ -1259,7 +1276,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
+      "title": "diabete (diabetes mellitus) News",
       "count": 50
     }
   ],
@@ -1289,7 +1306,7 @@
     {
       "url": "/news/hepatitis/",
       "title": "epatite (hepatitis) News",
-      "count": 47
+      "count": 46
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
@@ -1335,24 +1352,29 @@
     {
       "url": "/news/eribulin/",
       "title": "Eribulin News",
-      "count": 16
+      "count": 21
     },
     {
       "url": "/news/pleural-mesothelioma/",
       "title": "mesothelioma (pleural mesothelioma) News",
-      "count": 16
+      "count": 21
+    },
+    {
+      "url": "/news/malignant-peritoneal-mesothelioma/",
+      "title": "peritoneal mesothelioma (malignant peritoneal mesothelioma) News",
+      "count": 1
     }
   ],
   "/drugs/esketamine/": [
     {
       "url": "/news/esketamine/",
       "title": "Esketamine News",
-      "count": 40
+      "count": 39
     },
     {
       "url": "/news/depression/",
       "title": "depresión (depression) News",
-      "count": 34
+      "count": 33
     },
     {
       "url": "/news/agoraphobia/",
@@ -1364,12 +1386,12 @@
     {
       "url": "/news/etanercept/",
       "title": "Etanercept News",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/arthritis/",
       "title": "osteoarthritis (arthritis) News",
-      "count": 24
+      "count": 25
     }
   ],
   "/drugs/etelcalcetide/": [
@@ -1554,17 +1576,22 @@
     {
       "url": "/news/givosiran/",
       "title": "Givosiran News",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/acute-intermittent-porphyria/",
       "title": "porphyria (acute intermittent porphyria) News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
       "title": "chronic hepatitis B (chronic hepatitis b virus infection) News",
       "count": 3
+    },
+    {
+      "url": "/news/disorder-of-phenylalanine-metabolism/",
+      "title": "phenylketonuria (disorder of phenylalanine metabolism) News",
+      "count": 1
     }
   ],
   "/drugs/glecaprevir/": [
@@ -1597,7 +1624,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
+      "title": "diabete (diabetes mellitus) News",
       "count": 50
     }
   ],
@@ -1624,12 +1651,12 @@
     {
       "url": "/news/golimumab/",
       "title": "Golimumab News",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/arthritis/",
       "title": "osteoarthritis (arthritis) News",
-      "count": 24
+      "count": 25
     }
   ],
   "/drugs/granisetron/": [
@@ -1894,7 +1921,12 @@
     {
       "url": "/news/acute-intermittent-porphyria/",
       "title": "porphyria (acute intermittent porphyria) News",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/peritonitis/",
+      "title": "peritonitis News",
+      "count": 1
     }
   ],
   "/drugs/ipilimumab/": [
@@ -1959,12 +1991,12 @@
     {
       "url": "/news/lamivudine/",
       "title": "Lamivudine News",
-      "count": 47
+      "count": 46
     },
     {
       "url": "/news/hepatitis/",
       "title": "epatite (hepatitis) News",
-      "count": 47
+      "count": 46
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
@@ -2015,7 +2047,7 @@
     {
       "url": "/news/hepatitis/",
       "title": "epatite (hepatitis) News",
-      "count": 47
+      "count": 46
     },
     {
       "url": "/news/kyasanur-forest-disease/",
@@ -2289,7 +2321,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
+      "title": "diabete (diabetes mellitus) News",
       "count": 50
     }
   ],
@@ -2389,12 +2421,12 @@
     {
       "url": "/news/natalizumab/",
       "title": "Natalizumab News",
-      "count": 13
+      "count": 21
     },
     {
       "url": "/news/psoriasis/",
       "title": "Schuppenflechte (psoriasis) News",
-      "count": 12
+      "count": 20
     },
     {
       "url": "/news/bronchitis/",
@@ -2695,12 +2727,17 @@
     {
       "url": "/news/pegvaliase/",
       "title": "Pegvaliase News",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "diabetic retinopathy News",
       "count": 3
+    },
+    {
+      "url": "/news/disorder-of-phenylalanine-metabolism/",
+      "title": "phenylketonuria (disorder of phenylalanine metabolism) News",
+      "count": 1
     }
   ],
   "/drugs/pembrolizumab/": [
@@ -2719,12 +2756,17 @@
     {
       "url": "/news/pemetrexed/",
       "title": "Pemetrexed News",
-      "count": 16
+      "count": 21
     },
     {
       "url": "/news/pleural-mesothelioma/",
       "title": "mesothelioma (pleural mesothelioma) News",
-      "count": 16
+      "count": 21
+    },
+    {
+      "url": "/news/pericardium-cancer/",
+      "title": "pericardial mesothelioma (pericardium cancer) News",
+      "count": 1
     }
   ],
   "/drugs/pemigatinib/": [
@@ -2770,7 +2812,7 @@
     {
       "url": "/news/hepatitis/",
       "title": "epatite (hepatitis) News",
-      "count": 47
+      "count": 46
     },
     {
       "url": "/news/kyasanur-forest-disease/",
@@ -2791,7 +2833,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
+      "title": "diabete (diabetes mellitus) News",
       "count": 50
     }
   ],
@@ -2975,6 +3017,18 @@
       "count": 1
     }
   ],
+  "/drugs/rasburicase/": [
+    {
+      "url": "/news/rasburicase/",
+      "title": "Rasburicase News",
+      "count": 1
+    },
+    {
+      "url": "/news/disorder-of-phenylalanine-metabolism/",
+      "title": "phenylketonuria (disorder of phenylalanine metabolism) News",
+      "count": 1
+    }
+  ],
   "/drugs/regadenoson/": [
     {
       "url": "/news/regadenoson/",
@@ -3064,24 +3118,24 @@
     {
       "url": "/news/risankizumab/",
       "title": "Risankizumab News",
-      "count": 31
+      "count": 39
+    },
+    {
+      "url": "/news/psoriasis/",
+      "title": "Schuppenflechte (psoriasis) News",
+      "count": 20
     },
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
       "count": 20
-    },
-    {
-      "url": "/news/psoriasis/",
-      "title": "Schuppenflechte (psoriasis) News",
-      "count": 12
     }
   ],
   "/drugs/risperidone/": [
     {
       "url": "/news/risperidone/",
       "title": "Risperidone News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/schizophrenia/",
@@ -3089,14 +3143,14 @@
       "count": 4
     },
     {
-      "url": "/news/trichotillomania/",
-      "title": "trichotillomania News",
+      "url": "/news/phelan-mcdermid-syndrome/",
+      "title": "phelan-mcdermid syndrome News",
       "count": 2
     },
     {
-      "url": "/news/phelan-mcdermid-syndrome/",
-      "title": "phelan-mcdermid syndrome News",
-      "count": 1
+      "url": "/news/trichotillomania/",
+      "title": "trichotillomania News",
+      "count": 2
     }
   ],
   "/drugs/rituximab/": [
@@ -3127,12 +3181,12 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Rivastigmine News",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/romiplostim/": [
@@ -3491,6 +3545,13 @@
       "count": 3
     }
   ],
+  "/drugs/teriparatide/": [
+    {
+      "url": "/news/teriparatide/",
+      "title": "Teriparatide News",
+      "count": 1
+    }
+  ],
   "/drugs/tezacaftor/": [
     {
       "url": "/news/tezacaftor/",
@@ -3512,12 +3573,12 @@
     {
       "url": "/news/tildrakizumab/",
       "title": "Tildrakizumab News",
-      "count": 15
+      "count": 23
     },
     {
       "url": "/news/psoriasis/",
       "title": "Schuppenflechte (psoriasis) News",
-      "count": 12
+      "count": 20
     },
     {
       "url": "/news/diabetic-retinopathy/",
@@ -3529,7 +3590,7 @@
     {
       "url": "/news/tirzepatide/",
       "title": "Tirzepatide News",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/tobramycin/": [
@@ -3700,17 +3761,17 @@
     {
       "url": "/news/ustekinumab/",
       "title": "Ustekinumab News",
-      "count": 31
+      "count": 39
+    },
+    {
+      "url": "/news/psoriasis/",
+      "title": "Schuppenflechte (psoriasis) News",
+      "count": 20
     },
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
       "count": 20
-    },
-    {
-      "url": "/news/psoriasis/",
-      "title": "Schuppenflechte (psoriasis) News",
-      "count": 12
     }
   ],
   "/drugs/vandetanib/": [
@@ -3771,7 +3832,7 @@
     {
       "url": "/news/hepatitis/",
       "title": "epatite (hepatitis) News",
-      "count": 47
+      "count": 46
     },
     {
       "url": "/news/kyasanur-forest-disease/",
@@ -3903,7 +3964,7 @@
     {
       "url": "/news/ziconotide/",
       "title": "Ziconotide News",
-      "count": 31
+      "count": 39
     },
     {
       "url": "/news/obesity-disorder/",
@@ -3918,7 +3979,7 @@
     {
       "url": "/news/preeclampsia/",
       "title": "pre-eclampsia (preeclampsia) News",
-      "count": 2
+      "count": 10
     },
     {
       "url": "/news/open-angle-glaucoma/",

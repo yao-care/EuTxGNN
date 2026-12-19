@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Inotersen. 10 predicted indications."
 permalink: /news/inotersen/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Inotersen News
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Inotersen with the latest he
 <li>IgG4-related pachymeningitis</li>
 <li>IgG4-related retroperitoneal fibrosis</li>
 <li>non-infectious meningitis</li>
-<li>peritonitis</li>
+<li class="indication-matched">peritonitis<span class="indication-tag">📰 peritonitis</span></li>
 <li class="indication-matched">infectious meningitis<span class="indication-tag">📰 meningitis</span></li>
 <li>IgG4-related mesenteritis</li>
 <li>IgG4-related mediastinitis</li>
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Inotersen with the latest he
 <span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjk3TXo3bXlXdG81c3FxcE5tWWdQbUtmNkxvWnlSUWpYZzlyWUZMU3E2NEdZTVVuS2RmeFV2VFdCQS1jLVlGdEN1WFFwNV9jdnRKTFBnZ3Z5Q1RtTzFyeFZlM1k0RllJaVl3ZE1ERkhlNE1rb1R0Ui1RbzdMWmktdVVac1hDckFSTzFhemVIajQ?oc=5)
+
+---
+
+### [On our anniversary, I’m grateful for my partner’s tender care - Porphyria News](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeUExRDJLekNPcjVVenRSNW9yLWlFc2ZWM0l2X1Zvak8tSWdLZ3RhZkd3aFdYSDAxX0tVZktNYi1nOGFQWGNvWjJFMEUtV3dtUUdwdUUzWEJETGl5RWFwS0d4QXNienRteHM5aHZjYUZac0YtM2lJVERMdUYxV1FQOVF3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
+
+Source: [Porphyria News](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeUExRDJLekNPcjVVenRSNW9yLWlFc2ZWM0l2X1Zvak8tSWdLZ3RhZkd3aFdYSDAxX0tVZktNYi1nOGFQWGNvWjJFMEUtV3dtUUdwdUUzWEJETGl5RWFwS0d4QXNienRteHM5aHZjYUZac0YtM2lJVERMdUYxV1FQOVF3?oc=5)
 
 ---
 
@@ -151,6 +161,16 @@ Source: [LBC](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX3l0bW5faWxwX
 <span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
 
 Source: [Información](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdGxZdTI1UU1ILWFOc1FTYmdfd21zVVlYUVUxMEZDNFNnN3ltTlRRM1Zvb1p1MXVXWUk1dVZwY3J6aElpeFMyQndXRUtZNC1oeW1kZEQzVF9yUHFmLWR1cDZwaWFiUElrT1pkTjlDN2xDSVdnN3RFZXBEMTJER05UeS1FMEJHT0ZaOFNxYzRHQVI2TTV1djBsc0l4Y0F2UWpPcl80OC1rLVRJT0o1Q0xGWjNZUVVFU2NSMHlKWExtanBZQmJfUDgwU1pPZmt1MlF20gHWAUFVX3lxTE1kdWdsMzVTcE10QmpuaUJCSjJOOVRtaWx3Q0VUYmFvVFJialNSRkt5V1FwQlhwd1dHRkRRVmRtei1CcUVTOTRUSjRwTmNEclVxUHJzMVctS0VQakNUNzJWY2VGOUp0X2lYX216VllXT1huWUMxVGo1c01yTmhiWFR6aHFhNDFmUEZtcEw3ckVWb2FpaElHak44WThhNF9XODI0WXRobmE2N2Y2STlUSUMxOHNMMkZXN0l4UXNZS1R1cnRhS2VRZzdCdW1FRWo4b1g1MUZnRHc?oc=5)
+
+---
+
+### [Full text: Pre-discharge liver acoustic radiation force impulse elastography and 90-day recurrence of spontaneous bacterial peritonitis in cirrhosis, Minjia Zhu - Clinical and Experimental Hepatology 1/2026](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb1FROHgyLVRFM2xRSXdMeWlVcVVzMktMTDl1UFJiZ0YwcjBrMG81Q1MxZ083UXV4Q3RBcnBYNlQwaXpFQmRfdGQ5d1k1Q2RTYVNTMHNPOVk5UDJQQlVTSFFYano1WUFSQk5vREwyOVpWbTRkMzAyVmVneFRYMDY2Q09KMHFnbmx6ZkJneUROV2Robnd3eWlFd3ZFbnp1QzRSbnR0M256Z0lqd0ZEdFhtYVc2Mk5XWDFWYU5EaG9FSExxWjAtSzBhWWdfWWtwZE1jWk10ODFVUWV4d2x2SXVpLUdBZXFkNHVNZHJLVXNlbzNKemREd0VSUGVfM2pjUHZnNnFyUHhWaDdoYjQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">peritonitis</span>
+
+<span class="news-basis">Link: “peritonitis” → predicted indication “peritonitis” (L5)</span>
+
+Source: [Termedia](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb1FROHgyLVRFM2xRSXdMeWlVcVVzMktMTDl1UFJiZ0YwcjBrMG81Q1MxZ083UXV4Q3RBcnBYNlQwaXpFQmRfdGQ5d1k1Q2RTYVNTMHNPOVk5UDJQQlVTSFFYano1WUFSQk5vREwyOVpWbTRkMzAyVmVneFRYMDY2Q09KMHFnbmx6ZkJneUROV2Robnd3eWlFd3ZFbnp1QzRSbnR0M256Z0lqd0ZEdFhtYVc2Mk5XWDFWYU5EaG9FSExxWjAtSzBhWWdfWWtwZE1jWk10ODFVUWV4d2x2SXVpLUdBZXFkNHVNZHJLVXNlbzNKemREd0VSUGVfM2pjUHZnNnFyUHhWaDdoYjQ?oc=5) · [Termedia](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQS0E0VWpZajU3amFaYnFoTWhLa0VYd2xhXzJsWWN3dVpFTC04R2xDRlRzNld5bDhvMnNSamVqaUFmVDB1TDZoYjJTNnJMR2R5ZXRYU0p5NnBkZGpKd3Z6aEQwZGNLcmltRE9QNkxYcWN6dXVhcFRVaWtYWTJWcnpEVkFWTnkwbkkwa3pNaGROMDh3U0d5NEQyMkdjU0M2NU8zeXRva09VdFQ3MXFJdmcyNzlOR2VTQjE3MnVOeWY1TW5FUFJSYi1xWUJhMFJpeUpXcjZGTHJXeEljd3V6SjNJdExfNUZtTm41M1g5U3NDY1VuXzhuYkN0dGtFUEdkTEhtd0FGT2M0emhNTTg?oc=5)
 
 ---
 
@@ -531,26 +551,6 @@ Source: [UA.NEWS](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb0IxX0dOT
 <span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BQXBBbGxGU2cwb002eXBSTkpDNFdUeVc2aHBqX2lUZTlkbGZxcEFQWndTeG1pX2NrNHNmenFrSGM3UVBYTmNhNE00RXc1LThrSTBKbDNxZXo3eFNFY0E?oc=5)
-
----
-
-### [Meningitis outbreak confirmed in UK schools as vaccination offered to pupils - The Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnVqWU1HOVlGWDNkYlp5NFhicjJ3SE5ZZ3p5UVpXNEphQkhkTDQydzdaT09MUFN5c3N4UmJka3ZjUk9qLXVQS2VpSlU4bkxtVlFBOENIUDRBSmZGUXVqSFVpZmxNNWNwaXA5QmdIU0cweWVxN0JfbEt4dmFaWlp0enFRczI0U0E?oc=5)
-
-2026-12-01 <span class="news-indication-tag">meningitis</span>
-
-<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnVqWU1HOVlGWDNkYlp5NFhicjJ3SE5ZZ3p5UVpXNEphQkhkTDQydzdaT09MUFN5c3N4UmJka3ZjUk9qLXVQS2VpSlU4bkxtVlFBOENIUDRBSmZGUXVqSFVpZmxNNWNwaXA5QmdIU0cweWVxN0JfbEt4dmFaWlp0enFRczI0U0E?oc=5)
-
----
-
-### [Cluster of meningitis cases in south-east London](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyUTdhTkhlaTYyZDhmUFVyR1FtMk93VDU3ME9vclFKMTJQc0Y5SFR1S2U4dHlyS1FIZms2TlZsblpTcm5IQzlqMlI4RU1ma3llNHc4UGVSTVpuaUE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">meningitis</span>
-
-<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyUTdhTkhlaTYyZDhmUFVyR1FtMk93VDU3ME9vclFKMTJQc0Y5SFR1S2U4dHlyS1FIZms2TlZsblpTcm5IQzlqMlI4RU1ma3llNHc4UGVSTVpuaUE?oc=5) · [GOV.UK](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRzVsR0phc0xfOUdWOEF1WjUzRDAzSXRSdWZCckhZTnBHOTRDaEVkVjZjb3R6cXZJeWRpaXZibFloNzlsWjRkWmNVb2tkdThmOHM1OWR3M09LcE51RU9LTUlZWTBUZTRRRlFyNS1RbTlHUDctdVFhdFNBYkdhVWQxbWhEYzdSSkFpNGNz?oc=5)
 
 ---
 

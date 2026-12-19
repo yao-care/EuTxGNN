@@ -48,14 +48,6 @@ Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMimgJBVV95c
 
 ---
 
-### [Seien Sie während längerer Perioden mit starker Kälte wachsam gegenüber gefährlichen Krankheiten.](https://news.google.com/rss/articles/CBMifkFVX3lxTE9xMlNvclFOWTdoQ1l5NUtVU3hTbVlDVE9TckhDZElqZEVobnZqbmh0aURMMkRuY3hHMWt0UjY5ODB3VmtrODh4WlJGSTZuS1R4MDV4NnFtOHVfRS16MGZ4UWcyM25PelFHenJDdUx3eHNUclE4Wnc0eWtlTkkxUQ?oc=5)
-
-2026-12-18
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE9xMlNvclFOWTdoQ1l5NUtVU3hTbVlDVE9TckhDZElqZEVobnZqbmh0aURMMkRuY3hHMWt0UjY5ODB3VmtrODh4WlJGSTZuS1R4MDV4NnFtOHVfRS16MGZ4UWcyM25PelFHenJDdUx3eHNUclE4Wnc0eWtlTkkxUQ?oc=5)
-
----
-
 ### [El Hospital Gregorio Marañón acoge un encuentro sobre el impacto de la gripe en la salud cardiovascular - Espacio Diario](https://news.google.com/rss/articles/CBMiygFBVV95cUxPcTVnUklmel9XNjZEZ3dpSEQyNnZrc250NGZnSzlaeUxmX0R4R3dqb1pYUE45SEVuTHFsNVpCZnc4UVlVOW9jelh2RFExX2NJQVI1aW12SmZzblJWWXlKX0RjUE9GcE5VZk13T3E0aGlWQ2NYM2U5Wi0ydmxHeEhCTHBabzRoU21SSDZxejBvUmJCdUZRRlRJUk9HLWJydXMwUUthSzE3N3g0SFZJbVV2dDdDUU10S1BHTkJVYjlBYldNNVhlUFQxOEhR?oc=5)
 
 2026-12-18
@@ -429,6 +421,14 @@ Source: [DottNet](https://news.google.com/rss/articles/CBMixgFBVV95cUxNa2J6VmU1S
 2026-12-11
 
 Source: [Change.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTVMVnVoN2thMzVSakFzdjhONVc2d3A2d0F5eDVCNG9kVHlQSGlCWUJ6dUtYX2g1eFNhZVpibEI1UVM0aURVUGVHRGNJZ2JhNlFnQzc2S0x2bEJDWFZFOWhEZ1lDU1BSREN0NW5iUU1QZ05DY3pOaGk5bWZHcFBxaTdreC0zTEZ4Zk5WaHc4S25SN2xsNUhfaXVKYXVBWlBoTXBmQ0lUd083QQ?oc=5)
+
+---
+
+### [Intensive Blood Pressure Treatment Cuts Repeat Cardiovascular Events 21% in Stroke Survivors](https://news.google.com/rss/articles/CBMilAFBVV95cUxPQXdZTTEteG56WXRTa2V6R1FEMjFCTlFaemtVSVlRcG4yeXNRWklJSkdkbktXZmhtUnp0aERPMzVfUkVCM0M1T3BRNnFjQ1hvdmxlRlNDMTBCMlVnNHZsQ2hkbnM3SE9IVEMtLUhxVTJfa0E2cWF6RHRoRzhwNUp5Vk12M1lLcktGOHJpWGVwUnpBbVB5?oc=5)
+
+2026-12-10
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMilAFBVV95cUxPQXdZTTEteG56WXRTa2V6R1FEMjFCTlFaemtVSVlRcG4yeXNRWklJSkdkbktXZmhtUnp0aERPMzVfUkVCM0M1T3BRNnFjQ1hvdmxlRlNDMTBCMlVnNHZsQ2hkbnM3SE9IVEMtLUhxVTJfa0E2cWF6RHRoRzhwNUp5Vk12M1lLcktGOHJpWGVwUnpBbVB5?oc=5)
 
 ---
 
