@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dupilumab. 9 predicted indications."
 permalink: /news/dupilumab/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # Dupilumab News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Dupilumab with the latest he
 </div>
 
 ## Related News (22)
+
+### [Gold Allergy Common in Dermatitis Patients, but Not Linked to Autoimmune Disease: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNlVVclV5YkdsOTJEV21wVnduVUpCRllPeTgtMktoYVFHc2tuVWFyOUpHM2E1OWY2Tnd6bDRMd3BTMF9WQWJ2MlhVV0Nyd1J6M3NVS2NYZ0VrS0h5VFJtMXdHUE1RSDR4RkxMVDVaOWswUXZRUXJxQ251X045T2tVRmZyVE9JWWg3WjBTZDdnZGRRSUE0R2Nrbk9BZWxnc01DOVdSS3h0QnBRWklXSU5QMUlCOU96SDFUcE5oR1h5VjVtVG5sOEpFa19Cd2dJRk1nYnlj0gHYAUFVX3lxTE5OeENIWk1UU3ZmYWNXdFNfTlNvYjFEb1dUTUtkallwQ0hmMzRzMjExXzZxa3RNb2JTbGVPT29Scm1EQ2lKS3ZzUS04dlBHSjdpVGVmRFB1a3FhWjE0Z2tnZDhkdXNVVnJEVGJJb0ctd1JvRXBXejhEVmZPeVFwbjl4djRzRjJtV2ZqSldxcUZhYjNhcmxuallEOF9nQlJ1YmJJeW5uZ2VBbjk3bUxfTDVjU0wzMWYxZVVfSlBPck56amlWb0lpRTVDTmJQV0ZtaHpXWGZzQW9CRg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNlVVclV5YkdsOTJEV21wVnduVUpCRllPeTgtMktoYVFHc2tuVWFyOUpHM2E1OWY2Tnd6bDRMd3BTMF9WQWJ2MlhVV0Nyd1J6M3NVS2NYZ0VrS0h5VFJtMXdHUE1RSDR4RkxMVDVaOWswUXZRUXJxQ251X045T2tVRmZyVE9JWWg3WjBTZDdnZGRRSUE0R2Nrbk9BZWxnc01DOVdSS3h0QnBRWklXSU5QMUlCOU96SDFUcE5oR1h5VjVtVG5sOEpFa19Cd2dJRk1nYnlj0gHYAUFVX3lxTE5OeENIWk1UU3ZmYWNXdFNfTlNvYjFEb1dUTUtkallwQ0hmMzRzMjExXzZxa3RNb2JTbGVPT29Scm1EQ2lKS3ZzUS04dlBHSjdpVGVmRFB1a3FhWjE0Z2tnZDhkdXNVVnJEVGJJb0ctd1JvRXBXejhEVmZPeVFwbjl4djRzRjJtV2ZqSldxcUZhYjNhcmxuallEOF9nQlJ1YmJJeW5uZ2VBbjk3bUxfTDVjU0wzMWYxZVVfSlBPck56amlWb0lpRTVDTmJQV0ZtaHpXWGZzQW9CRg?oc=5)
+
+---
 
 ### [Is It Okay to Use Self-Tanners if You Have Atopic Dermatitis? - Yahoo Health](https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1lINnFaU2d4VER3cU5zYVZLT2JYUkk2bC1FUU5xUFRFQlFEd20wVkVvajJXaWVBVzlFNmw1OHZoTE54MkJXbkFEVnREVkdrTUpLNWsxcHJiRl85RThjRTlxVnlIeE1Ld1JoMUp2blFCSm5jRnU2MkR3LVVXN29Vem55Uk96WkFJVEtla0dzNlRucjRNSTJ0NVN2bi0xc29ZSU1tNDgwQW5VOGkzNmNsOGpWQQ?oc=5)
 
@@ -250,16 +260,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxNME9JMm
 <span class="news-basis">Link: “dermatitis” → original (approved) indication; “atopic dermatitis” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1N5bS1Bb2EtbGl1UlhIc19jMEdiLU14VzVvMGtoU3BMNDVQX1VIQ3hUV2Z2V1N6YjJxN3p0dk9TQ3BuNF90bW9WVjllN1AxdDY5YnpneWR6Ny1EZUlja21IamFoTlBCRlpzY2VXazlPLWlTeC1uME1tS3dBQXV5dDJDXzhRSm1NWkRrb1JoN2EydWJGWWFyeEpKa0didmc?oc=5)
-
----
-
-### [Studie: Dupilumab bremst Fibrose bei lokalisierter Sklerodermie - Monitor Versorgungsforschung](https://news.google.com/rss/articles/CBMisgFBVV95cUxNLVh3RnBEOXpsYTdzeENPRFNPbl96ZExTcTN6ZTFLQkNmdk9XM1N0N2xRVTlUanJsTmxnaXFzTk1tak1zdDEtUzhNQksyaTZjTE1wZzZTTVZqR0tmeHN5TU45T2gzajVHSlBrRU4tSnk4cVFMU2xQLXh6el9aV0NLTWprN2VBeHVtUjNPN1p0UjM0bHBaMzZJWkpIb2NUa3ZVdnBuOU9iQ2NKR1RMX2JaVFRn?oc=5)
-
-2026-11-19 <span class="news-drug-tag">Dupilumab</span>
-
-<span class="news-basis">Link: “dupilumab” → the news mentions this drug</span>
-
-Source: [Monitor Versorgungsforschung](https://news.google.com/rss/articles/CBMisgFBVV95cUxNLVh3RnBEOXpsYTdzeENPRFNPbl96ZExTcTN6ZTFLQkNmdk9XM1N0N2xRVTlUanJsTmxnaXFzTk1tak1zdDEtUzhNQksyaTZjTE1wZzZTTVZqR0tmeHN5TU45T2gzajVHSlBrRU4tSnk4cVFMU2xQLXh6el9aV0NLTWprN2VBeHVtUjNPN1p0UjM0bHBaMzZJWkpIb2NUa3ZVdnBuOU9iQ2NKR1RMX2JaVFRn?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "eye condition (eye disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about eye condition (eye disease). 21 articles, 3 related drugs."
+description: "Health news about eye condition (eye disease). 22 articles, 3 related drugs."
 permalink: /news/eye-disease/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about eye condition (eye disease)?">
-<strong>eye condition (eye disease)</strong> currently has <strong>21 news articles</strong> and 3 related drugs.
+<strong>eye condition (eye disease)</strong> currently has <strong>22 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page brings together the latest health news about “eye condition” and l
 </ul>
 </div>
 
-## Related News (21)
+## Related News (22)
 
 ### [The FDA is fast-tracking an Italian drug for a rare eye condition - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiogFBVV95cUxNalJ5MVNlN3Z0WVBaR3Bza09ZT2s0eVZuNUpFR0tXdndtYlpGZDhOblNyckEySTQ3eXcxaEs3czhzS2tGbFdLLUJvVVdkMzVGeFZJMURTZE9IcHVXQWJTTml5N0RxcWI0UXE2RXlWZXdUQ3NCdG80VUNHaUhkTWNUZlhObXpKYWhObU5ZYnBPMEFCbU1VME5sNVhXRUtNOTlFWGc?oc=5)
 
@@ -110,6 +110,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOS
 2026-12-15
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxPVDZmeS1MaDVEMXFqMFJ3THdjWkdETlNKSER5Qm9jTlFaaV9XRXJhYVJDOWlKNXJ0US1va1lNUXcxZ0R0NEdqSWUzQWNpVmIyM29GcGpLOHR6cmFFNXVvSkQ2MzlzdkQ0bTRUTzdEODhlbEhFa2M4MWg5WFJ5dFRsT3kyMG92cV85N2F5Q0xsa0pidGZNeEtwZw?oc=5)
+
+---
+
+### [Eye disease - Retinal Detachment, Symptoms, Treatment](https://news.google.com/rss/articles/CBMic0FVX3lxTE5iQ09fbFR5SGVuN1NUcHh1OEYyYnI4LVpZOVNXdkJYck1WYmsyNks3N0VmT1JZajdKNnBtSTA4N25xV3RXNWI5X0dMN3p0ME54YjVyR2JnSlB2YzRvU2d6RGt4b193bmRxTGR5LW5NYWlXRTA?oc=5)
+
+2026-12-14
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMic0FVX3lxTE5iQ09fbFR5SGVuN1NUcHh1OEYyYnI4LVpZOVNXdkJYck1WYmsyNks3N0VmT1JZajdKNnBtSTA4N25xV3RXNWI5X0dMN3p0ME54YjVyR2JnSlB2YzRvU2d6RGt4b193bmRxTGR5LW5NYWlXRTA?oc=5)
 
 ---
 

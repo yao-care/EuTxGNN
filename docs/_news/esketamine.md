@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Esketamine?">
-<strong>Esketamine</strong> currently has <strong>39 news articles</strong>, with 2 predicted indications.
+<strong>Esketamine</strong> currently has <strong>38 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Esketamine with the latest h
 <p><a href="{{ '/drugs/esketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (38)
 
 ### [Comer pescado se asocia con un 17% menos de riesgo de depresión - 65 y más](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZENnT3VZUWR6V0xrNmhDVkZ4REpILU9OcXYwQkVjUFB2clNFVzdGbDhFak5CMHQ4eDU5WWMzdS1hN0FFLVJnNC1hTXRmVnNfTGdXRTFYRFNMYXlOOFNodFhzN0M3UERlZUszcS1WS3lBdjRaZzZ6elRUQ0F0TktZR2JiY1dOSXg1SmFDODVZcmQzTGc5WTZOQlV5a2lhMVc4dmZISGhQaw?oc=5)
 
@@ -413,16 +413,6 @@ Source: [ScienceDaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9xaTBn
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUW5qeTAtM3lMWGdqWEtUdnlHeGFUOFQxeTVsSFdlTXAwOHdGZTlSdmh5MGtsb3UtZ2xyVE5UVzh0T3ZUQU1LQ2o3c19PZFl3NjByVmdqcEhUOGlLbWRLM2I2Qk9sUFlvblVNSmV6YzdQcjFxLTBVWklaY0tuSkxjcWh2c2tmZzFPNWk5STM1SW9ZWmlWd1JXZjFwWXJfRDBHUGt5RDFWTy1OVHhTZk1FNDBNZ3lKSEt0YXVGSUJkRWNJdFBhV29jcHJ5UDZWQUQwb0Fmc29rOF9Pb3FB?oc=5)
-
----
-
-### [Coucher et réveil à heures variables : l’effet inattendu sur le moral, selon une étude - La Provence](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUmxON0FRYUZCcnJzb2I0WG9hYS1UOVFhU2c0NFdsUEJWcy1CZ04xQXNvTUpzY2M2Vl9EeTdId3pPel90eWM4WlNOX2UwazlSVlA4UXlxaW5HZXNjelhSWTNZbHlBeUgtUnhlWFJQVHhrVWktUDFjTHVUS2xMTktzaE5iYm5ockxyV2JXMnUxNlBtM25SZktYM1pRam91Uy1IaURKdDNxZmhlV1loYjJFTFZ2MVVXa0JEQ0tnamtjdzR3UVYwc2ZIWHFlYVdWSXdfQ2xKTA?oc=5)
-
-2026-11-19 <span class="news-indication-tag">dépression</span>
-
-<span class="news-basis">Link: “dépression” → original (approved) indication</span>
-
-Source: [La Provence](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUmxON0FRYUZCcnJzb2I0WG9hYS1UOVFhU2c0NFdsUEJWcy1CZ04xQXNvTUpzY2M2Vl9EeTdId3pPel90eWM4WlNOX2UwazlSVlA4UXlxaW5HZXNjelhSWTNZbHlBeUgtUnhlWFJQVHhrVWktUDFjTHVUS2xMTktzaE5iYm5ockxyV2JXMnUxNlBtM25SZktYM1pRam91Uy1IaURKdDNxZmhlV1loYjJFTFZ2MVVXa0JEQ0tnamtjdzR3UVYwc2ZIWHFlYVdWSXdfQ2xKTA?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "depresión (depression) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about depresión (depression). 33 articles, 2 related drugs."
+description: "Health news about depresión (depression). 32 articles, 2 related drugs."
 permalink: /news/depression/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about depresión (depression)?">
-<strong>depresión (depression)</strong> currently has <strong>33 news articles</strong> and 2 related drugs.
+<strong>depresión (depression)</strong> currently has <strong>32 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “depresión” and list
 </ul>
 </div>
 
-## Related News (33)
+## Related News (32)
 
 ### [Comer pescado se asocia con un 17% menos de riesgo de depresión - 65 y más](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZENnT3VZUWR6V0xrNmhDVkZ4REpILU9OcXYwQkVjUFB2clNFVzdGbDhFak5CMHQ4eDU5WWMzdS1hN0FFLVJnNC1hTXRmVnNfTGdXRTFYRFNMYXlOOFNodFhzN0M3UERlZUszcS1WS3lBdjRaZzZ6elRUQ0F0TktZR2JiY1dOSXg1SmFDODVZcmQzTGc5WTZOQlV5a2lhMVc4dmZISGhQaw?oc=5)
 
@@ -286,14 +286,6 @@ Source: [ScienceDaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9xaTBn
 2026-11-24
 
 Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUW5qeTAtM3lMWGdqWEtUdnlHeGFUOFQxeTVsSFdlTXAwOHdGZTlSdmh5MGtsb3UtZ2xyVE5UVzh0T3ZUQU1LQ2o3c19PZFl3NjByVmdqcEhUOGlLbWRLM2I2Qk9sUFlvblVNSmV6YzdQcjFxLTBVWklaY0tuSkxjcWh2c2tmZzFPNWk5STM1SW9ZWmlWd1JXZjFwWXJfRDBHUGt5RDFWTy1OVHhTZk1FNDBNZ3lKSEt0YXVGSUJkRWNJdFBhV29jcHJ5UDZWQUQwb0Fmc29rOF9Pb3FB?oc=5)
-
----
-
-### [Coucher et réveil à heures variables : l’effet inattendu sur le moral, selon une étude - La Provence](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUmxON0FRYUZCcnJzb2I0WG9hYS1UOVFhU2c0NFdsUEJWcy1CZ04xQXNvTUpzY2M2Vl9EeTdId3pPel90eWM4WlNOX2UwazlSVlA4UXlxaW5HZXNjelhSWTNZbHlBeUgtUnhlWFJQVHhrVWktUDFjTHVUS2xMTktzaE5iYm5ockxyV2JXMnUxNlBtM25SZktYM1pRam91Uy1IaURKdDNxZmhlV1loYjJFTFZ2MVVXa0JEQ0tnamtjdzR3UVYwc2ZIWHFlYVdWSXdfQ2xKTA?oc=5)
-
-2026-11-19
-
-Source: [La Provence](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUmxON0FRYUZCcnJzb2I0WG9hYS1UOVFhU2c0NFdsUEJWcy1CZ04xQXNvTUpzY2M2Vl9EeTdId3pPel90eWM4WlNOX2UwazlSVlA4UXlxaW5HZXNjelhSWTNZbHlBeUgtUnhlWFJQVHhrVWktUDFjTHVUS2xMTktzaE5iYm5ockxyV2JXMnUxNlBtM25SZktYM1pRam91Uy1IaURKdDNxZmhlV1loYjJFTFZ2MVVXa0JEQ0tnamtjdzR3UVYwc2ZIWHFlYVdWSXdfQ2xKTA?oc=5)
 
 ---
 

@@ -231,6 +231,26 @@ Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95c
 
 ---
 
+### [Severe headache, fainting: Beware of complications from a ruptured cerebral aneurysm.](https://news.google.com/rss/articles/CBMingFBVV95cUxQX0Jjd0JvamIzdEJNb3dHVXRFX2pRejNfOXpfSDk1ald0d1Q0ZFowWGZIYjFPX0l1aGFPUi1SWXNULUN4bUZRV2Q2UGhqaEMxQTFrenhRMTI2dFhDeS1LNWFrR1FZa1NSR3FSSksweTMtT2V5Qkh4Z2VnZC1FazdrZkd4Rm1weHJlTDlmNHJEY0x1UU9RZU9vaThsczQ5Zw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cerebral aneurysm</span>
+
+<span class="news-basis">Link: “cerebral aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQX0Jjd0JvamIzdEJNb3dHVXRFX2pRejNfOXpfSDk1ald0d1Q0ZFowWGZIYjFPX0l1aGFPUi1SWXNULUN4bUZRV2Q2UGhqaEMxQTFrenhRMTI2dFhDeS1LNWFrR1FZa1NSR3FSSksweTMtT2V5Qkh4Z2VnZC1FazdrZkd4Rm1weHJlTDlmNHJEY0x1UU9RZU9vaThsczQ5Zw?oc=5)
+
+---
+
+### [Eye disease - Retinal Detachment, Symptoms, Treatment](https://news.google.com/rss/articles/CBMic0FVX3lxTE5iQ09fbFR5SGVuN1NUcHh1OEYyYnI4LVpZOVNXdkJYck1WYmsyNks3N0VmT1JZajdKNnBtSTA4N25xV3RXNWI5X0dMN3p0ME54YjVyR2JnSlB2YzRvU2d6RGt4b193bmRxTGR5LW5NYWlXRTA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → original (approved) indication</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMic0FVX3lxTE5iQ09fbFR5SGVuN1NUcHh1OEYyYnI4LVpZOVNXdkJYck1WYmsyNks3N0VmT1JZajdKNnBtSTA4N25xV3RXNWI5X0dMN3p0ME54YjVyR2JnSlB2YzRvU2d6RGt4b193bmRxTGR5LW5NYWlXRTA?oc=5)
+
+---
+
 ### [Photon-Counting CT Improves Image Metrics Around Brain Aneurysm Implants](https://news.google.com/rss/articles/CBMingFBVV95cUxQSjFIVko5dlVtVmtsU0JITF9fR0EyS2VOcUxSbmt0VEd4LTRyemVKeXdWN3VKZkFyYXdOdWZoaEJPVk9pQThVNFdkN0VCbW9wYlIyNGJKX2lzc1pKNVU5djZWQkJUQy1iQkh2S2RVU1Z3cnFnY1Y4WGxfNUVCVHhQUV9kUkloQk1hV0pOTmh1TDhUdEhSdDZZTXpRY0JGZw?oc=5)
 
 2026-12-13 <span class="news-indication-tag">brain aneurysm</span>
@@ -518,26 +538,6 @@ Source: [EIN News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQi1LbFNj
 <span class="news-basis">Link: “eye conditions” → original (approved) indication</span>
 
 Source: [North Wales Live](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzRFUUF4bjV3SzY5Q1BaaU9KWmtuMTlDZkRKQllBejlCbVE3cXlmclo4WTE4N1BoWVQ1UjJYb0dHQkFwRmhZUDhzRzE4SFpyLUllNUV4VDE5UVFuNEtwZ1ZFNjFxU29vNVRhcWZwVVcxTUhZM3h4UjQ1d0tiQ1RPRHBTc25UMVd1MWt6dXFQUQ?oc=5)
-
----
-
-### [Matt Damon recalls wife Luciana Barroso's 'scary' brain aneurysm](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUGN3bjBfYTZuSThtWmprZlZ4MWhsSUFtQXZiMTZ5S0I1MktaRkdUUTZaWk90TTRzaTl1aEtaNG1pSlNmZ0pYZVUxSHE0Ty1hQ2VNeUtYekJHSUF3Tjd1TkUxaXFrZGpMYmhSc2VSTjFDQTh0dl9DNnc0YkxqeGNsR1BQaw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">brain aneurysm</span>
-
-<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
-
-Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUGN3bjBfYTZuSThtWmprZlZ4MWhsSUFtQXZiMTZ5S0I1MktaRkdUUTZaWk90TTRzaTl1aEtaNG1pSlNmZ0pYZVUxSHE0Ty1hQ2VNeUtYekJHSUF3Tjd1TkUxaXFrZGpMYmhSc2VSTjFDQTh0dl9DNnc0YkxqeGNsR1BQaw?oc=5)
-
----
-
-### [Penélope Cruz opens up about brain aneurysm scare - Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43bkN2a3VheDc2dm9tRHo5R2ttOFBCNDNIMWlxU19qVEgwdF93NlhHQmpUQmgxQXQ2SFU5dDdLVHZUYjRYMWRJR1hheXVYNDVhN3I4SGR1cWNwZkZzWGs00gFcQVVfeXFMTnA1OHc1Q1BreGJ2VGtDMUY0UEFTaklQbFNkNXVDSUQ0TDA5T2wwaDV0T3V6UDZYeXE0eWJ3dzhJMDRydlZ0UmN1QlhmWWdVZC01UXhMOVplQzRuREM?oc=5)
-
-2026-12-02 <span class="news-indication-tag">brain aneurysm</span>
-
-<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
-
-Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43bkN2a3VheDc2dm9tRHo5R2ttOFBCNDNIMWlxU19qVEgwdF93NlhHQmpUQmgxQXQ2SFU5dDdLVHZUYjRYMWRJR1hheXVYNDVhN3I4SGR1cWNwZkZzWGs00gFcQVVfeXFMTnA1OHc1Q1BreGJ2VGtDMUY0UEFTaklQbFNkNXVDSUQ0TDA5T2wwaDV0T3V6UDZYeXE0eWJ3dzhJMDRydlZ0UmN1QlhmWWdVZC01UXhMOVplQzRuREM?oc=5) · [Modern Ghana](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wNTh3NUNQa3hidlRrQzFGNFBBU2pJUGxTZDV1Q0lENEwwOU9sMGg1dE91elA2WHlxNHlid3c4STA0cnZWdFJjdUJYZllnVWQtNVF4TDlaZUM0bkRD0gFcQVVfeXFMTnA1OHc1Q1BreGJ2VGtDMUY0UEFTaklQbFNkNXVDSUQ0TDA5T2wwaDV0T3V6UDZYeXE0eWJ3dzhJMDRydlZ0UmN1QlhmWWdVZC01UXhMOVplQzRuREM?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 10 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Tecovirimat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <li class="indication-matched">vibrio infectious disease<span class="indication-tag">📰 Vibrio infection</span></li>
 <li>Klebsiella infectious disease</li>
 <li class="indication-matched">noma<span class="indication-tag">📰 noma</span></li>
-<li>coinfection</li>
+<li class="indication-matched">coinfection<span class="indication-tag">📰 coinfection</span></li>
 <li class="indication-matched">escherichia coli infection<span class="indication-tag">📰 STEC</span></li>
 <li>hookworm infectious disease</li>
 <li class="indication-matched">mumps infectious disease<span class="indication-tag">📰 mumps</span></li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [HBV and Liver Fluke Coinfection Linked to Higher Liver Cancer Odds](https://news.google.com/rss/articles/CBMilgFBVV95cUxQLXFyQ3pKUFM0VmxScHhzUldlNVdVNTFFOVVOV1BNbjVZeVc5anl1T2NxNGV5cHBaamdnR3drSnBST0doUF9VdVpLcnA2MWZGOExNSGxzSWJVZ2llbXNvcjFTZXZBcF81NkVhQU5vd2U0eUZGUHlBTVR3QnQtYW9VQjRSRGhtZ0tCaWx0ZzRJUHJQS0VoLXc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver fluke</span> <span class="news-indication-tag">coinfection</span>
+
+<span class="news-basis">Link: “coinfection” → predicted indication “coinfection” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQLXFyQ3pKUFM0VmxScHhzUldlNVdVNTFFOVVOV1BNbjVZeVc5anl1T2NxNGV5cHBaamdnR3drSnBST0doUF9VdVpLcnA2MWZGOExNSGxzSWJVZ2llbXNvcjFTZXZBcF81NkVhQU5vd2U0eUZGUHlBTVR3QnQtYW9VQjRSRGhtZ0tCaWx0ZzRJUHJQS0VoLXc?oc=5)
+
+---
 
 ### [Southwest Utah health department reports increase in infections caused by STEC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMWo2OXVselRvZFpkc2FNMW1haThneXVWaGlINWVlUzJGOGpzeTBYX2NmNUVaelJWamhhc0JIOFNSUFNRTjhxeGJ2STVvc2JCb2Y5STNyakVIUk1fQVZ4eWRUc2ducExLUy1DZU83TnMyUGpTM3hkMGc5ZUx5VWpGbGFILXROMmNESGJJOWJ6dXdaaVhjMjJsdk5abmtQLURGeXQwVjhhdFc5UQ?oc=5)
 
