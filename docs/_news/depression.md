@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "depressione (depression) News"
+title: "depresión (depression) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about depressione (depression). 33 articles, 2 related drugs."
+description: "Health news about depresión (depression). 34 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
-# depressione (depression) News
+# depresión (depression) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about depressione (depression)?">
-<strong>depressione (depression)</strong> currently has <strong>33 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about depresión (depression)?">
+<strong>depresión (depression)</strong> currently has <strong>34 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “depressione” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “depresión” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “depressione” and lis
 </ul>
 </div>
 
-## Related News (33)
+## Related News (34)
+
+### [Comer pescado se asocia con un 17% menos de riesgo de depresión - 65 y más](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZENnT3VZUWR6V0xrNmhDVkZ4REpILU9OcXYwQkVjUFB2clNFVzdGbDhFak5CMHQ4eDU5WWMzdS1hN0FFLVJnNC1hTXRmVnNfTGdXRTFYRFNMYXlOOFNodFhzN0M3UERlZUszcS1WS3lBdjRaZzZ6elRUQ0F0TktZR2JiY1dOSXg1SmFDODVZcmQzTGc5WTZOQlV5a2lhMVc4dmZISGhQaw?oc=5)
+
+2026-12-19
+
+Source: [65 y más](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZENnT3VZUWR6V0xrNmhDVkZ4REpILU9OcXYwQkVjUFB2clNFVzdGbDhFak5CMHQ4eDU5WWMzdS1hN0FFLVJnNC1hTXRmVnNfTGdXRTFYRFNMYXlOOFNodFhzN0M3UERlZUszcS1WS3lBdjRaZzZ6elRUQ0F0TktZR2JiY1dOSXg1SmFDODVZcmQzTGc5WTZOQlV5a2lhMVc4dmZISGhQaw?oc=5)
+
+---
 
 ### [Cosa c'entra il colesterolo "buono" con la depressione? - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZS1fdXM4NDJHMkVzQkdoVDlDZTZlTmVZaDNPQ3hSV3U3c1F3TEs5TG9qbDJCdXRJa3V5WkdqT1VHNGVPamhXSDNFTmpiVUUyV2EtTFFrbERsZ0FhWWtqVjVjeDlrUE5pZHNlYV9XVlFIQjVYXzc5emhONk53STd5MjZJTllkcjVxYldDS0Vhajl2LUwzTXRoa09TekRDRlhTM2JWRGhmQdIBrAFBVV95cUxPUEswRzhoM0pWWE93dW1KdnNHY1o3YkQ2ZmQ4QVBuVFdVZ28wc1BkRThlTElNMnJTN1BYS0szSHBKZ08wZzJSajZGMWJYaDRMU0d3V0x0cVZ3Sy1GaEhOdVdJQU5kakxVVjlJaU1LLVdpZlZ5SXFVbkdqbGNBLWE2VXQxdzRnUGVOT0hBZ001cWlpUTd4TC1kZjlOUmRITDYxWGhVb2RBbEVSWXc3?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Rivastigmine. 1 predicted indications."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Rivastigmine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Rivastigmine?">
-<strong>Rivastigmine</strong> currently has <strong>16 news articles</strong>, with 1 predicted indications.
+<strong>Rivastigmine</strong> currently has <strong>18 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ This page combines the AI-predicted indications for Rivastigmine with the latest
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (18)
+
+### [Turning 40? 5 Eye Health Warning Signs You Should Never Ignore, From Glaucoma To Cataracts](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVkJEdjkxLTV5STFUNXdicElLLXk1QThyLVRBU0pKOFZPdFRSUTNPQ1cweUFSZGdNQ2JTMWhGNmJ0Y1F5Z0NCOFdpcHRQZlVyTE5lRlczd04weWFEdlNZUG0zdU52U2JPYVFZQkFLVUtVXzVDT0xSd1RDZlVna0UyYkJtbjV2MXdKQU9XQU1NMHRIcUFaUkNJY0s5VVR0VmpDYlRUMks2QmZXa09TRFlwWk1mbERSMWRLaEhVWG90NFdYbmhhOU51TDJDNHhQV2lfTVgtVk0wVDFQZGtGOXBRSV85Mjg4Q0Z3UUHSAe8BQVVfeXFMUHdXTjJuRVUwOURMeW1PMVhGb1RPQXJBM3MyWnlNZzl4UkQxSW4wcEYzS0dOa01TUGF6MlNULVliV1NucU1zT0txYXZBcFJjb250Vm9xUDNSSVUzUVkxaUotczkwSk9iX28wVktCTFJJUlp2bDNnWlRvU0NHMlM4a0xjU21jS3FZWkwzRDBJQXAySWMxVV9ybnkyenE0WWM3eXZZVHNTa2RHOGxOMkh0Mk9uWjhxMml1M29HS1Bfbi13S3FuM3Rsd1o0YThyblh5a3JTc2NnbUVVSHRzY1JMRE1FbjM4MXhUZGo2cHFtUjQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [News18](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVkJEdjkxLTV5STFUNXdicElLLXk1QThyLVRBU0pKOFZPdFRSUTNPQ1cweUFSZGdNQ2JTMWhGNmJ0Y1F5Z0NCOFdpcHRQZlVyTE5lRlczd04weWFEdlNZUG0zdU52U2JPYVFZQkFLVUtVXzVDT0xSd1RDZlVna0UyYkJtbjV2MXdKQU9XQU1NMHRIcUFaUkNJY0s5VVR0VmpDYlRUMks2QmZXa09TRFlwWk1mbERSMWRLaEhVWG90NFdYbmhhOU51TDJDNHhQV2lfTVgtVk0wVDFQZGtGOXBRSV85Mjg4Q0Z3UUHSAe8BQVVfeXFMUHdXTjJuRVUwOURMeW1PMVhGb1RPQXJBM3MyWnlNZzl4UkQxSW4wcEYzS0dOa01TUGF6MlNULVliV1NucU1zT0txYXZBcFJjb250Vm9xUDNSSVUzUVkxaUotczkwSk9iX28wVktCTFJJUlp2bDNnWlRvU0NHMlM4a0xjU21jS3FZWkwzRDBJQXAySWMxVV9ybnkyenE0WWM3eXZZVHNTa2RHOGxOMkh0Mk9uWjhxMml1M29HS1Bfbi13S3FuM3Rsd1o0YThyblh5a3JTc2NnbUVVSHRzY1JMRE1FbjM4MXhUZGo2cHFtUjQ?oc=5)
+
+---
+
+### [First UK patients given laser procedure that could slash glaucoma treatment time - Daily Echo](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNnU1bWJUVGlJN1dlVWV5d2YxX2pfUGt1b2VrMWh5ajdkOXY0bEVMMEZTS0hxN1N3eklhQTVCcllveU85blB6TlNPdmlaWG5XZjA0cno4eVNEYi02SmNQNmRSVFBBTENVSENwU0h4Y01acUE1WHBSc0haYXI2WHduUlBqTGJhQWxtX1MyYlVBODMxbTkzU1hhcUhZRktBQXl5bnhoUWxON19tbVBSUF9PcXpza1FVUzlvLWRIZTln?oc=5)
+
+2026-12-17 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Daily Echo](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNnU1bWJUVGlJN1dlVWV5d2YxX2pfUGt1b2VrMWh5ajdkOXY0bEVMMEZTS0hxN1N3eklhQTVCcllveU85blB6TlNPdmlaWG5XZjA0cno4eVNEYi02SmNQNmRSVFBBTENVSENwU0h4Y01acUE1WHBSc0haYXI2WHduUlBqTGJhQWxtX1MyYlVBODMxbTkzU1hhcUhZRktBQXl5bnhoUWxON19tbVBSUF9PcXpza1FVUzlvLWRIZTln?oc=5)
+
+---
 
 ### [First UK patients given new glaucoma laser treatment that takes less than a minute - The Independent](https://news.google.com/rss/articles/CBMisAFBVV95cUxNNkltSXdSbTRVRVdKMWJDTS1ZRDFXNnN4amZXMEtkSkxWUlNyckVMbjRKb3d3SGY3VFFjQnltRDBWN0RabmlKVmd0QkUycWZYOG1lRHpFZ0R2bmNpU0FjVlZfUWw2OVFYTE9yb1RXX1dSdkVUVDB3NjBEMGJySGVVcDRObmhVNF93cFNCV0Y4cnNfWGJVaWNFUlRVOHJsRDNXVGp3ZTd2VXAwZFBQdF91YQ?oc=5)
 

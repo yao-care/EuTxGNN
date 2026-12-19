@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Brodalumab. 10 predicted indications."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Brodalumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Brodalumab?">
-<strong>Brodalumab</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Brodalumab</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (37)
+
+### [The FDA is fast-tracking an Italian drug for a rare eye condition - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiogFBVV95cUxNalJ5MVNlN3Z0WVBaR3Bza09ZT2s0eVZuNUpFR0tXdndtYlpGZDhOblNyckEySTQ3eXcxaEs3czhzS2tGbFdLLUJvVVdkMzVGeFZJMURTZE9IcHVXQWJTTml5N0RxcWI0UXE2RXlWZXdUQ3NCdG80VUNHaUhkTWNUZlhObXpKYWhObU5ZYnBPMEFCbU1VME5sNVhXRUtNOTlFWGc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">eye condition</span>
+
+<span class="news-basis">Link: “eye condition” → predicted indication “eye disease” (L5)</span>
+
+Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiogFBVV95cUxNalJ5MVNlN3Z0WVBaR3Bza09ZT2s0eVZuNUpFR0tXdndtYlpGZDhOblNyckEySTQ3eXcxaEs3czhzS2tGbFdLLUJvVVdkMzVGeFZJMURTZE9IcHVXQWJTTml5N0RxcWI0UXE2RXlWZXdUQ3NCdG80VUNHaUhkTWNUZlhObXpKYWhObU5ZYnBPMEFCbU1VME5sNVhXRUtNOTlFWGc?oc=5)
+
+---
+
+### [Atsena Will Test Gene Therapy for Rare Eye Disease in Phase III Trial](https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVV4T1hsTFNOSUJmVmZYSmlMbVJhQk95dkN3WGZpeGgzMkphcDl2eEJvR0ZhUzAwaWVBSmtxRzU5QTNYN0h2VWJqWVNRdzBaSDI4STlBSllBZXIyT2hVcWlvaXVLd0s0MldSZ1pEdXdtZ1NtQWRaZXlNNEw5YUFWUDNCZk1IZGE2Y3ZPS2VNczVVZHplS3Z3U0xiaTFjaGNRaEhfWUVWbWpGS2FBUS0ydFJKdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
+
+Source: [GenomeWeb](https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVV4T1hsTFNOSUJmVmZYSmlMbVJhQk95dkN3WGZpeGgzMkphcDl2eEJvR0ZhUzAwaWVBSmtxRzU5QTNYN0h2VWJqWVNRdzBaSDI4STlBSllBZXIyT2hVcWlvaXVLd0s0MldSZ1pEdXdtZ1NtQWRaZXlNNEw5YUFWUDNCZk1IZGE2Y3ZPS2VNczVVZHplS3Z3U0xiaTFjaGNRaEhfWUVWbWpGS2FBUS0ydFJKdw?oc=5)
+
+---
+
+### [EVERSANA INTOUCH teams up with RDH12 Alliance and Eyes on the Future to fight rare eye disease in kids](https://news.google.com/rss/articles/CBMiygFBVV95cUxOcTFwQU9pSjVIdjZFZkZ1QmxnM0htVnYyNDlBWXhZdkJQSHhXRE0xQnRzTGdjTzdTMEp1UzhBMm9OQ3R0WEQxTzVlb2NSNWU1MWFSX0RGQWpXVjNRTlNSWmhlZzVrUmlJazV0cnBTNTBDVUR0azZiSVlLemJYZ1pfRWVpZF83RXZub0JCSDA3VURPMjRieV9MUUdhcHV5UjQ5WVctT1BLc1FIWjc0OHJ5N29ZLVVEM2tGam9SSmlOcEVfSkZQeW1LM0lR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
+
+Source: [PharmaLive](https://news.google.com/rss/articles/CBMiygFBVV95cUxOcTFwQU9pSjVIdjZFZkZ1QmxnM0htVnYyNDlBWXhZdkJQSHhXRE0xQnRzTGdjTzdTMEp1UzhBMm9OQ3R0WEQxTzVlb2NSNWU1MWFSX0RGQWpXVjNRTlNSWmhlZzVrUmlJazV0cnBTNTBDVUR0azZiSVlLemJYZ1pfRWVpZF83RXZub0JCSDA3VURPMjRieV9MUUdhcHV5UjQ5WVctT1BLc1FIWjc0OHJ5N29ZLVVEM2tGam9SSmlOcEVfSkZQeW1LM0lR?oc=5)
+
+---
 
 ### [Man, 69, taking fat jab dies with brain damage after vitamin deficiency - The Mirror](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UU2pkbHFvNjd4Y3pHX0tSNDJleXdNMW5IQU1oR3ZOVk5CVUt3YVZpaXdpbEQ0QmlTSUIzVDVISnp1S2h6Ry1RZ2EwY2JSWTRzeXB3aExLRTF3TG16Q1FqOURVc1Z2S0hCQW9JUmhVN19XeHVNWnfSAXtBVV95cUxQY2s2eThlQWV5WjdQTHVjTmstTXZlUGFxam5tTkJ4WU1jdmdwekZmdDJJVkZveDUyTGpvZEd1TDdscU55cWFxZk1BSTNOVkttdG1HeVJvaGFhbG5ZWmU2SE9TUGpnOWlMeHZpeVZjVDJyX0d5aEI5VHZOdEE?oc=5)
 
@@ -51,6 +81,46 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UU2pkbHFvNjd4Y3pHX0tSNDJleXdNMW5IQU1oR3ZOVk5CVUt3YVZpaXdpbEQ0QmlTSUIzVDVISnp1S2h6Ry1RZ2EwY2JSWTRzeXB3aExLRTF3TG16Q1FqOURVc1Z2S0hCQW9JUmhVN19XeHVNWnfSAXtBVV95cUxQY2s2eThlQWV5WjdQTHVjTmstTXZlUGFxam5tTkJ4WU1jdmdwekZmdDJJVkZveDUyTGpvZEd1TDdscU55cWFxZk1BSTNOVkttdG1HeVJvaGFhbG5ZWmU2SE9TUGpnOWlMeHZpeVZjVDJyX0d5aEI5VHZOdEE?oc=5)
+
+---
+
+### [Dublin fitness teacher urges regular checks after living with eye condition for 20 years - Irish Independent](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNem81bldfX1hHX3NIeHdweTZGSUl1ZVptR0RFT3JFamtVNDNQdFFWZHE5WE0zSDJyaTJkdlZ2WVI5SmJ5VzBLemNoLV9WbTRTSk5mbTJMMnhDUjc0UkRmcTJjLTlHcTcwb1NudUVCVkFNLWcxcmZ4MnZyNFpVazJlYjRranA4MWR3MEdHdjlIWlRkOHpSUlRBdzdVUkp1MVllS1BOMXowTm9jVENSYmY1NUJGaGZjdFNIT24tLVZkY29Rb2RyY1dLU0YwclRLYUNDenMzWWFFRUJld203STVBbVZuaVM?oc=5)
+
+2026-12-17 <span class="news-indication-tag">eye condition</span>
+
+<span class="news-basis">Link: “eye condition” → predicted indication “eye disease” (L5)</span>
+
+Source: [Irish Independent](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNem81bldfX1hHX3NIeHdweTZGSUl1ZVptR0RFT3JFamtVNDNQdFFWZHE5WE0zSDJyaTJkdlZ2WVI5SmJ5VzBLemNoLV9WbTRTSk5mbTJMMnhDUjc0UkRmcTJjLTlHcTcwb1NudUVCVkFNLWcxcmZ4MnZyNFpVazJlYjRranA4MWR3MEdHdjlIWlRkOHpSUlRBdzdVUkp1MVllS1BOMXowTm9jVENSYmY1NUJGaGZjdFNIT24tLVZkY29Rb2RyY1dLU0YwclRLYUNDenMzWWFFRUJld203STVBbVZuaVM?oc=5)
+
+---
+
+### [Examination reveals serious eye condition after temporary sight loss](https://news.google.com/rss/articles/CBMiugFBVV95cUxOWGpBQ3VMdGFnOUgteExQRmxkT0NVOEhLdk1jVzltLVZzeXVLMGs2NndRU3U4STZDNVdvRE9jWWdFWm4wZWlpN3d2U1pxU0NzZG5Qa29aNVN1SmsxbmpnX3RaTXc3bEcyZWYwYlItOFlPWUdYUjg5b2pKWjRPZTNzVU1fUnF1THJMQ2otVG8tSEU0aHYzX3lxRE5PMndoWENFYXFwWG5FcGxjY2NBeXl0aEk2UTRoQkZRWVE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">eye condition</span>
+
+<span class="news-basis">Link: “eye condition” → predicted indication “eye disease” (L5)</span>
+
+Source: [AngusWorld](https://news.google.com/rss/articles/CBMiugFBVV95cUxOWGpBQ3VMdGFnOUgteExQRmxkT0NVOEhLdk1jVzltLVZzeXVLMGs2NndRU3U4STZDNVdvRE9jWWdFWm4wZWlpN3d2U1pxU0NzZG5Qa29aNVN1SmsxbmpnX3RaTXc3bEcyZWYwYlItOFlPWUdYUjg5b2pKWjRPZTNzVU1fUnF1THJMQ2otVG8tSEU0aHYzX3lxRE5PMndoWENFYXFwWG5FcGxjY2NBeXl0aEk2UTRoQkZRWVE?oc=5)
+
+---
+
+### [Celltrion expands into eye diseases in Brazil with Eydenzelt launch - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE54R1hSalpkeHNpanQwX2txdWZOV0dnX25BdDh0UVNEYVRJcFRqTTNheEk5ZXFNcXhhRjNDY1FjN0hGUENNRk8yY082ajFRSkpMdGlQYlZFR05ZaThiUjVqVkJkNk9kZUdIWUs1aEdB0gFyQVVfeXFMUEFybVljenJwYjdGZWNjZ1BGRXBrLVRjYWhwZDlnUGFMMVlZNGpOem51eG5wcW1qdlFtVXIxY21uUGFvVklyeXJLQ0JFOW9FNEh1TEhHRmRxZjFIRjBEUFEwa18ySl9aT2FmcWpfWXdNbkln?oc=5)
+
+2026-12-17 <span class="news-indication-tag">eye diseases</span>
+
+<span class="news-basis">Link: “eye diseases” → predicted indication “eye disease” (L5)</span>
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE54R1hSalpkeHNpanQwX2txdWZOV0dnX25BdDh0UVNEYVRJcFRqTTNheEk5ZXFNcXhhRjNDY1FjN0hGUENNRk8yY082ajFRSkpMdGlQYlZFR05ZaThiUjVqVkJkNk9kZUdIWUs1aEdB0gFyQVVfeXFMUEFybVljenJwYjdGZWNjZ1BGRXBrLVRjYWhwZDlnUGFMMVlZNGpOem51eG5wcW1qdlFtVXIxY21uUGFvVklyeXJLQ0JFOW9FNEh1TEhHRmRxZjFIRjBEUFEwa18ySl9aT2FmcWpfWXdNbkln?oc=5)
+
+---
+
+### [Celltrion launches eye disease biosimilar Eydenzelt in Brazil](https://news.google.com/rss/articles/CBMigAFBVV95cUxPZjJHUy1NYnduNTQ3QmVWbmpZdjNrZl94eW1JUmlVaDVMS1JIN0c2bUlTU2xybUN5d0Zpa3gxa21NRkNEcy1Db191bmhMZVZ0VVdURGpJU196QnN2Z3Q3TGttdExpc1R0NWctRFphbTAwb2NxWG0tR21qbkRhYUNHUNIBlAFBVV95cUxOTnRPdENZRjBOM2EwYkx3TU9IT2djTXFlWWVCRDRjeWZUSVdxb2g4dkV2RjROSGhwQWtmTVRQRmRBVWlpQVFXRnBVRTNqSVN3ekFOS1BqbkszU2poZGhlZ3I5MGJnTjZGSlJXMWJSc08zNDdRNW1YUWdIMlNTS0NQcHpJaVFueGcxMTZzWGVQb0R6MV9N?oc=5)
+
+2026-12-17 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
+
+Source: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxPZjJHUy1NYnduNTQ3QmVWbmpZdjNrZl94eW1JUmlVaDVMS1JIN0c2bUlTU2xybUN5d0Zpa3gxa21NRkNEcy1Db191bmhMZVZ0VVdURGpJU196QnN2Z3Q3TGttdExpc1R0NWctRFphbTAwb2NxWG0tR21qbkRhYUNHUNIBlAFBVV95cUxOTnRPdENZRjBOM2EwYkx3TU9IT2djTXFlWWVCRDRjeWZUSVdxb2g4dkV2RjROSGhwQWtmTVRQRmRBVWlpQVFXRnBVRTNqSVN3ekFOS1BqbkszU2poZGhlZ3I5MGJnTjZGSlJXMWJSc08zNDdRNW1YUWdIMlNTS0NQcHpJaVFueGcxMTZzWGVQb0R6MV9N?oc=5)
 
 ---
 

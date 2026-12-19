@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Ocrelizumab News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [Torrejón de Ardoz Town Hall lights up orange for National Multiple Sclerosis Day - La Voz de Madrid](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSnh4RW4tLUJ2NkdBdGpOUWMtNjFWMVJjNGI3OTVNQ2FBTnZtRjhTMXQxMUVzWDNPT0hjd2tDSzZBRFdDUW1YV0xPc01FY19SajJqNWgyX1VYTDdScS15VG5nMTEwLWpQZFpCOFp5THBJdXVuVzc2d0NQcGp5RjA0SG9seTJhYVp0ckpVZjV0cEFpczhBRW05YTBvY1I4azVSQi1JYkVUY1ZxYnhReHhHX2lFSUNRWXljeG5fTElJNFhobHZuQjNSUGl2UTlzYkgwX1puZk1naUVZTmc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [La Voz de Madrid](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSnh4RW4tLUJ2NkdBdGpOUWMtNjFWMVJjNGI3OTVNQ2FBTnZtRjhTMXQxMUVzWDNPT0hjd2tDSzZBRFdDUW1YV0xPc01FY19SajJqNWgyX1VYTDdScS15VG5nMTEwLWpQZFpCOFp5THBJdXVuVzc2d0NQcGp5RjA0SG9seTJhYVp0ckpVZjV0cEFpczhBRW05YTBvY1I4azVSQi1JYkVUY1ZxYnhReHhHX2lFSUNRWXljeG5fTElJNFhobHZuQjNSUGl2UTlzYkgwX1puZk1naUVZTmc?oc=5)
+
+---
 
 ### [Study sheds light on how Epstein-Barr virus may trigger MS - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeWNqV2czNjlsVUZpd2lpMnUwUmFMd21mSTE5TEExSGZDOVRoM1JFWE82aTJnYlZ5WWRBZlBTcm5UakhsRkVVd3k0NEN6QXotMmlFbUZHMEctVkdxQ1N4VUJ0eTJNUzRtUnJsbHptQ1BjcVNvcU5JRkFKRERxeWd3UDhaQURYTFlkc1BsSTk3Z3FvVGRYWEhUTFdIMFFwZmQyRC1leHEzWkM2aHp4WUE?oc=5)
 
@@ -116,6 +126,16 @@ Source: [Futurezone](https://news.google.com/rss/articles/CBMipwFBVV95cUxNSHNqSV
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZHU1WDV6LXJ2OG5sM0dmb3h1TFFkTElSYnpuNFEyazBOTEVKZmx4U1ltVlp5NTBGVndtMzk0VWNJYmcxYzNDVXd2SjM2MWk2ZjVOVkJTMV9oQk5FVnZSMEVObVRxS1BBNmNiVy1UVVRCVl9YU08yNGY2ZzNjbkRWNWlQWWViOVlXQVNPZGQxa3E2aHA2ai1OMFJPZGFlYU1Dd0JsdU1tM1U2eGNXNjZsZ1I3VkdEbjc3Snk1eFg3ZzU?oc=5)
+
+---
+
+### [AEDEM-COCEMFE requests stable public funds for its multiple sclerosis services](https://news.google.com/rss/articles/CBMitAFBVV95cUxOY0xNbzhVR0ZwZ2ZJenk5Q3JoVUplczZONmxlSzBBZlJJdUhQS010a0d4V3BQOTBhTngxS04ybHFMUGJLY0VyZVdCeVEtX2FrWVM2SlJqVTIwaDh4ZUo0YV9fUFBiMFZhV1JIY1k0dkNkSklaQnJ6S1MzUWFmam5JMzFkdGljUGFyNndOMkUwb3hvV1FjMjBCTjd4ckRES3hwaFdBRkpLS2xjMmptbThWMWgtVHbSAboBQVVfeXFMUFdfNGhYWkhyZEpFLWNzRUFSX0FTVEIwMkxoSFUwbjhMalFicFduRXJTLXRQSjF2RjdOX1ptNXQ3WUNobnA2ek55djduTkFDV3A3U3Z3VkRNSWVtLXBoQmFlZEsxQUJYZktaZmI5SGJTWHh6TnlTVW4tczhUektkeUExb1VGalNqOGQ3M1pwNnNMWUNqcGZTeG5nOGlTZ1NYbndUNnNVbWFiQjZvbEVDVzhQekZKU3ZSNk93?oc=5)
+
+2026-12-16 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMitAFBVV95cUxOY0xNbzhVR0ZwZ2ZJenk5Q3JoVUplczZONmxlSzBBZlJJdUhQS010a0d4V3BQOTBhTngxS04ybHFMUGJLY0VyZVdCeVEtX2FrWVM2SlJqVTIwaDh4ZUo0YV9fUFBiMFZhV1JIY1k0dkNkSklaQnJ6S1MzUWFmam5JMzFkdGljUGFyNndOMkUwb3hvV1FjMjBCTjd4ckRES3hwaFdBRkpLS2xjMmptbThWMWgtVHbSAboBQVVfeXFMUFdfNGhYWkhyZEpFLWNzRUFSX0FTVEIwMkxoSFUwbjhMalFicFduRXJTLXRQSjF2RjdOX1ptNXQ3WUNobnA2ek55djduTkFDV3A3U3Z3VkRNSWVtLXBoQmFlZEsxQUJYZktaZmI5SGJTWHh6TnlTVW4tczhUektkeUExb1VGalNqOGQ3M1pwNnNMWUNqcGZTeG5nOGlTZ1NYbndUNnNVbWFiQjZvbEVDVzhQekZKU3ZSNk93?oc=5)
 
 ---
 
@@ -516,26 +536,6 @@ Source: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZkpDcl
 <span class="news-basis">Link: “sclerosi multipla” → original (approved) indication</span>
 
 Source: [Corriere del Veneto](https://news.google.com/rss/articles/CBMi5gJBVV95cUxOaDRUUjY0eHJObGd1TmxSOTB5UG5lRS1mUjZKOXczQmE4a2owTnJJRnNWdElRbkYtOEk2U1hOcE1DR2p4LWhCSmU0Ul83WTdmQ3hHaTlfSGYyajg5V0J1MFFXWkdhVkFiX2RvN1hQMk9WQW9QNHRKQlRtWnJGUlFUTnFaUGNTZkdfcTBOQ1huS0ZGdXJvdGJDcXUxaFR6N1FzMV9rOW9JbTdxTkZVaTVEWW45emJwb0VTNU5IZDJzUGNHNUZGcEJCMmdzSFFxcEV2aWctTHhSdGtIaDBrUGU4WkV6dzdXWnlRZE9kUUhBSjEzY1NFb01TWWZUdV9lclFnY0htdUk0WVRuUm5lcnB3LXh5V00xSFVhNlQ4SlFKVjhHWTRLaE9VdEFMOTdhRVRfbHVmcTBDeE8zX2VZQ3VnRURROTcweDczV216QmVpRHBkYWRqYzcwWVJ5cmlEdWp6enVfM0p30gHrAkFVX3lxTE8tQ1lnQlotR1NYSWxLWk9BS2kwZFBfeEg0OTh1azFWblhaNEYwa1ZlUUlnVWV5V2kzUDR2YUc4bEpOb2lMM0lVejFER0ZIbmNyR1h4R1Bra1VfcFlWTXluRnFVdFdPdmtKSUl2T01va0dfc3ppckVZZzZsU0d5R1FzZlZudm15QVNsRXZHaks1UDZMbTgxQjlhQkMtY2xoZ1VlN19Fal8zUUFvOEl0eWNwdFh4LXE5eUJIVHJBQ1B4b0lUaTFVcl9YZmkwUmt5YW0tWXNKcF9YWVRZdTZxdG92aFptS2xFVjNnWXU1dG5CLTh1d0R1TEZkR2NFbk1QYnFoTHZONDRwdkFMVjU5RkZpZ3NYZnJ5UVRBcDF0aGVLcm0tX24tQklnRzBVY0NyaXJPaUxaeU1GdGRPTXhPdlQwZUdMckppX2tMNl9ZX1FQNHVHVXhFeEotQjlqTzJublhaMnk4cUxMYnlUbw?oc=5)
-
----
-
-### [Reunión Anual SEN: Lo que comen, cómo se mueven y sus hábitos de vida influyen en los pacientes con esclerosis múltiple - IM Médico](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaUM4aEJQbVZHREloU0RVby1vb2FoTkpnam5TZDVKem9HOE9lYkswNEZWRDlEN1JpTlhBbWNOM1dZYncxVzlMRE1fVnZuS0ZlaHBqNEVKR0RjV285OF9Id2JJQTFHUmZ0N3lHY0dCbVp1cVp1ME9Eb252c3c2RkNyTy1MVm80bXNqYnBReHYxajhkTG04ZjVwb0RqRG5jYVBMTzF5QkQxeGlZQUo4RFVDRm8zVUhYYjJnOXfSAbQBQVVfeXFMTy1HS2c5a0Z2bE8xWVJpLVJWdFBPbHRFNmhiR0pHUk0zblV5akNPYk9wSUhqM1U4eVFBSUU5Z0NaMmcyYTVsMUpCNkEzVXQ0UDlYM2w2MW82eVB6dEtkc09EMFpYLTB3Rmg0WURsdGhmcUtCWTF3SHY5U1Z2NHRCX0NMZWo5M2pKaEhES1prZmRzZ2FvVzdvc2d1LVRaZTVsTmFES2NsZWxpYUdDdzAtbnJGNEpz?oc=5)
-
-2026-11-20 <span class="news-indication-tag">esclerosis múltiple</span>
-
-<span class="news-basis">Link: “esclerosis múltiple” → original (approved) indication</span>
-
-Source: [IM Médico](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaUM4aEJQbVZHREloU0RVby1vb2FoTkpnam5TZDVKem9HOE9lYkswNEZWRDlEN1JpTlhBbWNOM1dZYncxVzlMRE1fVnZuS0ZlaHBqNEVKR0RjV285OF9Id2JJQTFHUmZ0N3lHY0dCbVp1cVp1ME9Eb252c3c2RkNyTy1MVm80bXNqYnBReHYxajhkTG04ZjVwb0RqRG5jYVBMTzF5QkQxeGlZQUo4RFVDRm8zVUhYYjJnOXfSAbQBQVVfeXFMTy1HS2c5a0Z2bE8xWVJpLVJWdFBPbHRFNmhiR0pHUk0zblV5akNPYk9wSUhqM1U4eVFBSUU5Z0NaMmcyYTVsMUpCNkEzVXQ0UDlYM2w2MW82eVB6dEtkc09EMFpYLTB3Rmg0WURsdGhmcUtCWTF3SHY5U1Z2NHRCX0NMZWo5M2pKaEhES1prZmRzZ2FvVzdvc2d1LVRaZTVsTmFES2NsZWxpYUdDdzAtbnJGNEpz?oc=5)
-
----
-
-### [Scientists identify molecule that may boost brain repair in multiple sclerosis - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMisgFBVV95cUxOMnpQY2gyWWVoTHNrcTVsVmJ3T1dMTHZia2hJMFRFRDZGRnJoR1JUQ1FnYWJMMXVJR0xWZjI1Mk4wazBZU29HSjFKUWFlX21pNmNYcUt6TFpfYWh5ZEFzRHc2cHhSZWpGa015cVJUdFVSdEFDVlRuRm1SLVQ2dk9sYUlmak5kYWdVSVlFWUxSOUY2V0lmSVh5ZkJvZk9aVlVLSUh5b2VhWjRPTmtxNk9PM0VB?oc=5)
-
-2026-11-19 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMisgFBVV95cUxOMnpQY2gyWWVoTHNrcTVsVmJ3T1dMTHZia2hJMFRFRDZGRnJoR1JUQ1FnYWJMMXVJR0xWZjI1Mk4wazBZU29HSjFKUWFlX21pNmNYcUt6TFpfYWh5ZEFzRHc2cHhSZWpGa015cVJUdFVSdEFDVlRuRm1SLVQ2dk9sYUlmak5kYWdVSVlFWUxSOUY2V0lmSVh5ZkJvZk9aVlVLSUh5b2VhWjRPTmtxNk9PM0VB?oc=5)
 
 ---
 

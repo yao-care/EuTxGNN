@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Cyclosporine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>47 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>50 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,107 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (50)
+
+### [Watery Eyes, Yet Dry Eyes? The Hidden Eye Health Problem That Gets Worse In Winter - Times Now](https://news.google.com/rss/articles/CBMizwFBVV95cUxPZmZVSDZ6X2hvUERiaVFyMmVrS1pSTm5PdFp3Z3Z1X2RZcFdya1JMYl9OUWdLenJjWVRyUG1aenJvNVY1bVl5bVduOFhNQnRmOU45UTVOSHNNOHFtTzdrUUpmVy1HenJjWl9TQVZhcWVhR3BKZ1l3bDRCa0gxWkNNYkcwa05qeWpNUktxSWFVYnYtUC01VXA3bFJQRUVPQUhLWFBLU3RUQjM2Y3lDVV9tVkxGNXdZQXp6Rjk5dXV1RFYyQjB4ZUpPdEFnUTNKVFXSAdQBQVVfeXFMTS0yd1lJQURFSEZEclktTlF1WU8yVVVLbWNOWHljaGZBbUc0MnBYOU5SMUJqNDZ6cENydHpPck41U3R3VDA0SU83SV9tRmJDNy1lMk9SblAtdVMzenVTMnNlV1NNSUVFSXJwenZpOW5YcTV0Q29jNzVRMGRwNC0tTE8weTRPZm15TS1VVmdvcVJuRU9MUEhYN1JRbHNrRnpTTmNSWFpXY1MyUUl6elJBZmFSS0NodmZyVFRoWEdCMzI3UEJCRkJ5QUlPU09CLURBQWhjNlA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">dry eyes</span>
+
+<span class="news-basis">Link: “dry eyes” → original (approved) indication</span>
+
+Source: [Times Now](https://news.google.com/rss/articles/CBMizwFBVV95cUxPZmZVSDZ6X2hvUERiaVFyMmVrS1pSTm5PdFp3Z3Z1X2RZcFdya1JMYl9OUWdLenJjWVRyUG1aenJvNVY1bVl5bVduOFhNQnRmOU45UTVOSHNNOHFtTzdrUUpmVy1HenJjWl9TQVZhcWVhR3BKZ1l3bDRCa0gxWkNNYkcwa05qeWpNUktxSWFVYnYtUC01VXA3bFJQRUVPQUhLWFBLU3RUQjM2Y3lDVV9tVkxGNXdZQXp6Rjk5dXV1RFYyQjB4ZUpPdEFnUTNKVFXSAdQBQVVfeXFMTS0yd1lJQURFSEZEclktTlF1WU8yVVVLbWNOWHljaGZBbUc0MnBYOU5SMUJqNDZ6cENydHpPck41U3R3VDA0SU83SV9tRmJDNy1lMk9SblAtdVMzenVTMnNlV1NNSUVFSXJwenZpOW5YcTV0Q29jNzVRMGRwNC0tTE8weTRPZm15TS1VVmdvcVJuRU9MUEhYN1JRbHNrRnpTTmNSWFpXY1MyUUl6elJBZmFSS0NodmZyVFRoWEdCMzI3UEJCRkJ5QUlPU09CLURBQWhjNlA?oc=5)
+
+---
+
+### [The FDA is fast-tracking an Italian drug for a rare eye condition - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiogFBVV95cUxNalJ5MVNlN3Z0WVBaR3Bza09ZT2s0eVZuNUpFR0tXdndtYlpGZDhOblNyckEySTQ3eXcxaEs3czhzS2tGbFdLLUJvVVdkMzVGeFZJMURTZE9IcHVXQWJTTml5N0RxcWI0UXE2RXlWZXdUQ3NCdG80VUNHaUhkTWNUZlhObXpKYWhObU5ZYnBPMEFCbU1VME5sNVhXRUtNOTlFWGc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">eye condition</span>
+
+<span class="news-basis">Link: “eye condition” → original (approved) indication</span>
+
+Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiogFBVV95cUxNalJ5MVNlN3Z0WVBaR3Bza09ZT2s0eVZuNUpFR0tXdndtYlpGZDhOblNyckEySTQ3eXcxaEs3czhzS2tGbFdLLUJvVVdkMzVGeFZJMURTZE9IcHVXQWJTTml5N0RxcWI0UXE2RXlWZXdUQ3NCdG80VUNHaUhkTWNUZlhObXpKYWhObU5ZYnBPMEFCbU1VME5sNVhXRUtNOTlFWGc?oc=5)
+
+---
+
+### [Atsena Will Test Gene Therapy for Rare Eye Disease in Phase III Trial](https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVV4T1hsTFNOSUJmVmZYSmlMbVJhQk95dkN3WGZpeGgzMkphcDl2eEJvR0ZhUzAwaWVBSmtxRzU5QTNYN0h2VWJqWVNRdzBaSDI4STlBSllBZXIyT2hVcWlvaXVLd0s0MldSZ1pEdXdtZ1NtQWRaZXlNNEw5YUFWUDNCZk1IZGE2Y3ZPS2VNczVVZHplS3Z3U0xiaTFjaGNRaEhfWUVWbWpGS2FBUS0ydFJKdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → original (approved) indication</span>
+
+Source: [GenomeWeb](https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVV4T1hsTFNOSUJmVmZYSmlMbVJhQk95dkN3WGZpeGgzMkphcDl2eEJvR0ZhUzAwaWVBSmtxRzU5QTNYN0h2VWJqWVNRdzBaSDI4STlBSllBZXIyT2hVcWlvaXVLd0s0MldSZ1pEdXdtZ1NtQWRaZXlNNEw5YUFWUDNCZk1IZGE2Y3ZPS2VNczVVZHplS3Z3U0xiaTFjaGNRaEhfWUVWbWpGS2FBUS0ydFJKdw?oc=5)
+
+---
+
+### [EVERSANA INTOUCH teams up with RDH12 Alliance and Eyes on the Future to fight rare eye disease in kids](https://news.google.com/rss/articles/CBMiygFBVV95cUxOcTFwQU9pSjVIdjZFZkZ1QmxnM0htVnYyNDlBWXhZdkJQSHhXRE0xQnRzTGdjTzdTMEp1UzhBMm9OQ3R0WEQxTzVlb2NSNWU1MWFSX0RGQWpXVjNRTlNSWmhlZzVrUmlJazV0cnBTNTBDVUR0azZiSVlLemJYZ1pfRWVpZF83RXZub0JCSDA3VURPMjRieV9MUUdhcHV5UjQ5WVctT1BLc1FIWjc0OHJ5N29ZLVVEM2tGam9SSmlOcEVfSkZQeW1LM0lR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → original (approved) indication</span>
+
+Source: [PharmaLive](https://news.google.com/rss/articles/CBMiygFBVV95cUxOcTFwQU9pSjVIdjZFZkZ1QmxnM0htVnYyNDlBWXhZdkJQSHhXRE0xQnRzTGdjTzdTMEp1UzhBMm9OQ3R0WEQxTzVlb2NSNWU1MWFSX0RGQWpXVjNRTlNSWmhlZzVrUmlJazV0cnBTNTBDVUR0azZiSVlLemJYZ1pfRWVpZF83RXZub0JCSDA3VURPMjRieV9MUUdhcHV5UjQ5WVctT1BLc1FIWjc0OHJ5N29ZLVVEM2tGam9SSmlOcEVfSkZQeW1LM0lR?oc=5)
+
+---
+
+### [Two Blood Indices Were Associated With Aqueous-Deficient Dry Eye](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRk9RV3piUDBUWmtFX0dtSHFfOW10U0NKSUNuMS13MS1CVHBuc2p1bVZIN1N0enBpNnBPQWdzUXhFaW1YYTNKaERKUGd4MW9pSU16X0ZPVW40b2Ixdko3bWkyYTE1d3JPQmhjcWZkeXBHRi1uVDU3MGt2bGFaVVRMdVRKLVFfRUtMQ0hwMmFHNHBXeWc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRk9RV3piUDBUWmtFX0dtSHFfOW10U0NKSUNuMS13MS1CVHBuc2p1bVZIN1N0enBpNnBPQWdzUXhFaW1YYTNKaERKUGd4MW9pSU16X0ZPVW40b2Ixdko3bWkyYTE1d3JPQmhjcWZkeXBHRi1uVDU3MGt2bGFaVVRMdVRKLVFfRUtMQ0hwMmFHNHBXeWc?oc=5)
+
+---
+
+### [Case survey launches amid dry eye food link fear - Vet Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZXlWZnVTUUdFWVQwMGZaeUhfYnVqZlJDMFRSdUN1OTU3UTBGMHJXbk9DZzNCdW1pTTVCaTRBQWRUV3pHVWtIUHl0ZDVyLXg2V1lWVVFPYnBwRllhaDFiUEtWc3NVd3dkczNGY1o5SHVKN1pKM184M1JSeUJnVG1fcVNGUWdsSUE5ZkxPREYtUHl1azZHSjZQY3JUQ2pjZDdjdHFJ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → original (approved) indication</span>
+
+Source: [Vet Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZXlWZnVTUUdFWVQwMGZaeUhfYnVqZlJDMFRSdUN1OTU3UTBGMHJXbk9DZzNCdW1pTTVCaTRBQWRUV3pHVWtIUHl0ZDVyLXg2V1lWVVFPYnBwRllhaDFiUEtWc3NVd3dkczNGY1o5SHVKN1pKM184M1JSeUJnVG1fcVNGUWdsSUE5ZkxPREYtUHl1azZHSjZQY3JUQ2pjZDdjdHFJ?oc=5)
+
+---
+
+### [Dublin fitness teacher urges regular checks after living with eye condition for 20 years - Irish Independent](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNem81bldfX1hHX3NIeHdweTZGSUl1ZVptR0RFT3JFamtVNDNQdFFWZHE5WE0zSDJyaTJkdlZ2WVI5SmJ5VzBLemNoLV9WbTRTSk5mbTJMMnhDUjc0UkRmcTJjLTlHcTcwb1NudUVCVkFNLWcxcmZ4MnZyNFpVazJlYjRranA4MWR3MEdHdjlIWlRkOHpSUlRBdzdVUkp1MVllS1BOMXowTm9jVENSYmY1NUJGaGZjdFNIT24tLVZkY29Rb2RyY1dLU0YwclRLYUNDenMzWWFFRUJld203STVBbVZuaVM?oc=5)
+
+2026-12-17 <span class="news-indication-tag">eye condition</span>
+
+<span class="news-basis">Link: “eye condition” → original (approved) indication</span>
+
+Source: [Irish Independent](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNem81bldfX1hHX3NIeHdweTZGSUl1ZVptR0RFT3JFamtVNDNQdFFWZHE5WE0zSDJyaTJkdlZ2WVI5SmJ5VzBLemNoLV9WbTRTSk5mbTJMMnhDUjc0UkRmcTJjLTlHcTcwb1NudUVCVkFNLWcxcmZ4MnZyNFpVazJlYjRranA4MWR3MEdHdjlIWlRkOHpSUlRBdzdVUkp1MVllS1BOMXowTm9jVENSYmY1NUJGaGZjdFNIT24tLVZkY29Rb2RyY1dLU0YwclRLYUNDenMzWWFFRUJld203STVBbVZuaVM?oc=5)
+
+---
+
+### [Examination reveals serious eye condition after temporary sight loss](https://news.google.com/rss/articles/CBMiugFBVV95cUxOWGpBQ3VMdGFnOUgteExQRmxkT0NVOEhLdk1jVzltLVZzeXVLMGs2NndRU3U4STZDNVdvRE9jWWdFWm4wZWlpN3d2U1pxU0NzZG5Qa29aNVN1SmsxbmpnX3RaTXc3bEcyZWYwYlItOFlPWUdYUjg5b2pKWjRPZTNzVU1fUnF1THJMQ2otVG8tSEU0aHYzX3lxRE5PMndoWENFYXFwWG5FcGxjY2NBeXl0aEk2UTRoQkZRWVE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">eye condition</span>
+
+<span class="news-basis">Link: “eye condition” → original (approved) indication</span>
+
+Source: [AngusWorld](https://news.google.com/rss/articles/CBMiugFBVV95cUxOWGpBQ3VMdGFnOUgteExQRmxkT0NVOEhLdk1jVzltLVZzeXVLMGs2NndRU3U4STZDNVdvRE9jWWdFWm4wZWlpN3d2U1pxU0NzZG5Qa29aNVN1SmsxbmpnX3RaTXc3bEcyZWYwYlItOFlPWUdYUjg5b2pKWjRPZTNzVU1fUnF1THJMQ2otVG8tSEU0aHYzX3lxRE5PMndoWENFYXFwWG5FcGxjY2NBeXl0aEk2UTRoQkZRWVE?oc=5)
+
+---
+
+### [Celltrion expands into eye diseases in Brazil with Eydenzelt launch - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE54R1hSalpkeHNpanQwX2txdWZOV0dnX25BdDh0UVNEYVRJcFRqTTNheEk5ZXFNcXhhRjNDY1FjN0hGUENNRk8yY082ajFRSkpMdGlQYlZFR05ZaThiUjVqVkJkNk9kZUdIWUs1aEdB0gFyQVVfeXFMUEFybVljenJwYjdGZWNjZ1BGRXBrLVRjYWhwZDlnUGFMMVlZNGpOem51eG5wcW1qdlFtVXIxY21uUGFvVklyeXJLQ0JFOW9FNEh1TEhHRmRxZjFIRjBEUFEwa18ySl9aT2FmcWpfWXdNbkln?oc=5)
+
+2026-12-17 <span class="news-indication-tag">eye diseases</span>
+
+<span class="news-basis">Link: “eye diseases” → original (approved) indication</span>
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE54R1hSalpkeHNpanQwX2txdWZOV0dnX25BdDh0UVNEYVRJcFRqTTNheEk5ZXFNcXhhRjNDY1FjN0hGUENNRk8yY082ajFRSkpMdGlQYlZFR05ZaThiUjVqVkJkNk9kZUdIWUs1aEdB0gFyQVVfeXFMUEFybVljenJwYjdGZWNjZ1BGRXBrLVRjYWhwZDlnUGFMMVlZNGpOem51eG5wcW1qdlFtVXIxY21uUGFvVklyeXJLQ0JFOW9FNEh1TEhHRmRxZjFIRjBEUFEwa18ySl9aT2FmcWpfWXdNbkln?oc=5)
+
+---
+
+### [Celltrion launches eye disease biosimilar Eydenzelt in Brazil](https://news.google.com/rss/articles/CBMigAFBVV95cUxPZjJHUy1NYnduNTQ3QmVWbmpZdjNrZl94eW1JUmlVaDVMS1JIN0c2bUlTU2xybUN5d0Zpa3gxa21NRkNEcy1Db191bmhMZVZ0VVdURGpJU196QnN2Z3Q3TGttdExpc1R0NWctRFphbTAwb2NxWG0tR21qbkRhYUNHUNIBlAFBVV95cUxOTnRPdENZRjBOM2EwYkx3TU9IT2djTXFlWWVCRDRjeWZUSVdxb2g4dkV2RjROSGhwQWtmTVRQRmRBVWlpQVFXRnBVRTNqSVN3ekFOS1BqbkszU2poZGhlZ3I5MGJnTjZGSlJXMWJSc08zNDdRNW1YUWdIMlNTS0NQcHpJaVFueGcxMTZzWGVQb0R6MV9N?oc=5)
+
+2026-12-17 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → original (approved) indication</span>
+
+Source: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxPZjJHUy1NYnduNTQ3QmVWbmpZdjNrZl94eW1JUmlVaDVMS1JIN0c2bUlTU2xybUN5d0Zpa3gxa21NRkNEcy1Db191bmhMZVZ0VVdURGpJU196QnN2Z3Q3TGttdExpc1R0NWctRFphbTAwb2NxWG0tR21qbkRhYUNHUNIBlAFBVV95cUxOTnRPdENZRjBOM2EwYkx3TU9IT2djTXFlWWVCRDRjeWZUSVdxb2g4dkV2RjROSGhwQWtmTVRQRmRBVWlpQVFXRnBVRTNqSVN3ekFOS1BqbkszU2poZGhlZ3I5MGJnTjZGSlJXMWJSc08zNDdRNW1YUWdIMlNTS0NQcHpJaVFueGcxMTZzWGVQb0R6MV9N?oc=5)
+
+---
 
 ### [Boy, 14, gravely-ill in hospital after brain aneurysm ruptured while he was playing soccer - Daily Mail](https://news.google.com/rss/articles/CBMilAFBVV95cUxOeUh2LWUwSV81ekRORnhiVVBfOFZvSjdIOENkLVFPWE9mYU9oc0gwWkI1WUgzRk9NVldENTdsclFkS1E3aTB0ZmtpeGMzQ0dKVjgwREpGRmdaWHZ6XzFfcDZsaVhRdk1vd1dEVWRYd1RoQkVzM1lHNURwaHFJOVo5bTUzZ0hrYkZvMGFEMXY0QmM1dFNt?oc=5)
 
@@ -438,76 +538,6 @@ Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUGN3bjB
 <span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
 
 Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43bkN2a3VheDc2dm9tRHo5R2ttOFBCNDNIMWlxU19qVEgwdF93NlhHQmpUQmgxQXQ2SFU5dDdLVHZUYjRYMWRJR1hheXVYNDVhN3I4SGR1cWNwZkZzWGs00gFcQVVfeXFMTnA1OHc1Q1BreGJ2VGtDMUY0UEFTaklQbFNkNXVDSUQ0TDA5T2wwaDV0T3V6UDZYeXE0eWJ3dzhJMDRydlZ0UmN1QlhmWWdVZC01UXhMOVplQzRuREM?oc=5) · [Modern Ghana](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wNTh3NUNQa3hidlRrQzFGNFBBU2pJUGxTZDV1Q0lENEwwOU9sMGg1dE91elA2WHlxNHlid3c4STA0cnZWdFJjdUJYZllnVWQtNVF4TDlaZUM0bkRD0gFcQVVfeXFMTnA1OHc1Q1BreGJ2VGtDMUY0UEFTaklQbFNkNXVDSUQ0TDA5T2wwaDV0T3V6UDZYeXE0eWJ3dzhJMDRydlZ0UmN1QlhmWWdVZC01UXhMOVplQzRuREM?oc=5)
-
----
-
-### [Penélope Cruz opens up about brain aneurysm scare - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tSmRNM3M2QjZHbzNlcnhWQnFSZGh5RmEzVHRHdHBaT0tuS1JaeDQ0SlhLQlJYa0tFTVBPRmNBSWpkRlVkV2dBZjJwMnM?oc=5)
-
-2026-12-02 <span class="news-indication-tag">brain aneurysm</span>
-
-<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
-
-Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tSmRNM3M2QjZHbzNlcnhWQnFSZGh5RmEzVHRHdHBaT0tuS1JaeDQ0SlhLQlJYa0tFTVBPRmNBSWpkRlVkV2dBZjJwMnM?oc=5)
-
----
-
-### [DWP lists 46 eye conditions that could qualify for up to £748 a month in PIP - Chronicle Live](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWV9uME03cnJ2OFI5b0lyTXl0NE1wZ1FIcWtFYXZRSTBfeEVjN1FfLW80MlQ5VlJFMVpwSmdkeTN3OTZXOEJFTURiLVJ1c19vUGVBZVlySEZud0NKbWd0Sm5Vc3hGMEwwSmRLQVpvN0tJOUtCWlJtbEFEQ3E5ZmhWa01VUlpkWEhuaEdqRGhaa0szZ9IBlwFBVV95cUxOcE1EV3N3V3lVclp0Z215eTJObkVVTk1EbzhNbHUtd3d2MDhzbFBPUFBKay1OMTAxcDZqMGU1SFU0dzRuaUgwcHZncWJ6YUxWa1FHU3V5S1pQVWV4OUxTRDBLX05JbWY4Snk4RFA2YnF4Ykx1V2t1NUZqSlAtbEFfOEtzdUpSRVdfcVJkZDhmZmRKbmpsMmxB?oc=5)
-
-2026-12-02 <span class="news-indication-tag">eye conditions</span>
-
-<span class="news-basis">Link: “eye conditions” → original (approved) indication</span>
-
-Source: [Chronicle Live](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWV9uME03cnJ2OFI5b0lyTXl0NE1wZ1FIcWtFYXZRSTBfeEVjN1FfLW80MlQ5VlJFMVpwSmdkeTN3OTZXOEJFTURiLVJ1c19vUGVBZVlySEZud0NKbWd0Sm5Vc3hGMEwwSmRLQVpvN0tJOUtCWlJtbEFEQ3E5ZmhWa01VUlpkWEhuaEdqRGhaa0szZ9IBlwFBVV95cUxOcE1EV3N3V3lVclp0Z215eTJObkVVTk1EbzhNbHUtd3d2MDhzbFBPUFBKay1OMTAxcDZqMGU1SFU0dzRuaUgwcHZncWJ6YUxWa1FHU3V5S1pQVWV4OUxTRDBLX05JbWY4Snk4RFA2YnF4Ykx1V2t1NUZqSlAtbEFfOEtzdUpSRVdfcVJkZDhmZmRKbmpsMmxB?oc=5)
-
----
-
-### [Case report details infectious cerebral aneurysm found two days after normal MRI](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNby1fbkI5a0hFbVcyTGdpd1FiYzVTakpLSXlINjZiZlNIcGhiRm02VEJLcEY2Q3BBTkQ2QjRNTjVqMVlYU0JMa0hkMWNDM19wLVAyOWJDRlJ5Nk9YRzVLZ0JTRGRsaGNVaU9fUzU3ZVlnSVF2SmVPUEd4X19RcmFETGpQdE9fS0Nlb2l0aHBiRy1UYjVUazV4aW1FbGRhNW13bHdPN0djVEU?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cerebral aneurysm</span>
-
-<span class="news-basis">Link: “cerebral aneurysm” → predicted indication “brain aneurysm” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNby1fbkI5a0hFbVcyTGdpd1FiYzVTakpLSXlINjZiZlNIcGhiRm02VEJLcEY2Q3BBTkQ2QjRNTjVqMVlYU0JMa0hkMWNDM19wLVAyOWJDRlJ5Nk9YRzVLZ0JTRGRsaGNVaU9fUzU3ZVlnSVF2SmVPUEd4X19RcmFETGpQdE9fS0Nlb2l0aHBiRy1UYjVUazV4aW1FbGRhNW13bHdPN0djVEU?oc=5)
-
----
-
-### [DWP confirms full list of 46 eye conditions that qualify for £748 monthly payment - Manchester Evening News](https://news.google.com/rss/articles/CBMimgFBVV95cUxNUWRuenM3ZWd2WHIzOHRGN041Qm8xbGV3N2t5OTFLcmFGUzFvNDJ0X21IbEZia2FodVE5ZmhibzE5dmgyekNaUWZmc0tNcE5oRHo4QmZSYk90OXFkeWhlRWRXRE1GWmRnNUNkaVk1cXBnN2FzSkQyV2c3YXpWZ05EUldhUnp4Z3UwSWNqUTByWEI4c2FITUlxUzdB0gGfAUFVX3lxTE9yS0Q4V0ZPV19kMlJDcVNSUFBLdVkxRWJmT2pIcGR2dkxPNlpoUlRkWldsZ2xfbHV0aWFSWXp3WWhKbkw4TzVMM3JhVTJBZjVPMDd3WEdXS3cwNnpwMDN0eUJraWxhbmxyaWZzZlUyYnZEWnllMkJ1SG14eVcyRTlUaUxpTTZIM3NGZlJLdF9qRHNicUFLeWZlelBGZjRSVQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">eye conditions</span>
-
-<span class="news-basis">Link: “eye conditions” → original (approved) indication</span>
-
-Source: [Manchester Evening News](https://news.google.com/rss/articles/CBMimgFBVV95cUxNUWRuenM3ZWd2WHIzOHRGN041Qm8xbGV3N2t5OTFLcmFGUzFvNDJ0X21IbEZia2FodVE5ZmhibzE5dmgyekNaUWZmc0tNcE5oRHo4QmZSYk90OXFkeWhlRWRXRE1GWmRnNUNkaVk1cXBnN2FzSkQyV2c3YXpWZ05EUldhUnp4Z3UwSWNqUTByWEI4c2FITUlxUzdB0gGfAUFVX3lxTE9yS0Q4V0ZPV19kMlJDcVNSUFBLdVkxRWJmT2pIcGR2dkxPNlpoUlRkWldsZ2xfbHV0aWFSWXp3WWhKbkw4TzVMM3JhVTJBZjVPMDd3WEdXS3cwNnpwMDN0eUJraWxhbmxyaWZzZlUyYnZEWnllMkJ1SG14eVcyRTlUaUxpTTZIM3NGZlJLdF9qRHNicUFLeWZlelBGZjRSVQ?oc=5)
-
----
-
-### [Stenosis Severity, Not Length, Alters Intracranial Aneurysm Flow in CFD Study](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVVlkaFM1aUQyOVZGMzRNejdIcEVyZk1rYW9RSzE4eGhNMVhaOW53UFVWNFpBcDRiNjNNYWNRZXc4SWdUUEppTTVUOUhRUFhBRGFYSFJSZ3NiTTd6dUdLN0Zfbnh2OV9qSjU0Y1I1S3JBTFpaVmE0aWxtcG9ud21jQWN0dHZRZ0ZXd3BrVTNKZWpMTUNacGdLM1kwTFlfR3NMSmc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">intracranial aneurysm</span>
-
-<span class="news-basis">Link: “intracranial aneurysm” → predicted indication “brain aneurysm” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVVlkaFM1aUQyOVZGMzRNejdIcEVyZk1rYW9RSzE4eGhNMVhaOW53UFVWNFpBcDRiNjNNYWNRZXc4SWdUUEppTTVUOUhRUFhBRGFYSFJSZ3NiTTd6dUdLN0Zfbnh2OV9qSjU0Y1I1S3JBTFpaVmE0aWxtcG9ud21jQWN0dHZRZ0ZXd3BrVTNKZWpMTUNacGdLM1kwTFlfR3NMSmc?oc=5)
-
----
-
-### [When to suspect a brain aneurysm: sudden severe headache is key warning sign - China Labour Bulletin](https://news.google.com/rss/articles/CBMioAFBVV95cUxQLTVFUm9DYWRXelpFZDRwQzZjbUkyMm5pd2lHMHVsVFF1YXF1amIwSThBNUdfbWd3aE96Q21YVkR3QlFqZFRYRmkybGNhdElCMjI2WV93ZTYwQjg0UUg5a1I2LVRlWmNqQVpHM21mV0czVld1UmJaa2hGWTlEUjJaSkxsWm5JNW9OemZxWWdjbW5yQjl4azE2RllnM2ZfRVN3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">brain aneurysm</span>
-
-<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
-
-Source: [China Labour Bulletin](https://news.google.com/rss/articles/CBMioAFBVV95cUxQLTVFUm9DYWRXelpFZDRwQzZjbUkyMm5pd2lHMHVsVFF1YXF1amIwSThBNUdfbWd3aE96Q21YVkR3QlFqZFRYRmkybGNhdElCMjI2WV93ZTYwQjg0UUg5a1I2LVRlWmNqQVpHM21mV0czVld1UmJaa2hGWTlEUjJaSkxsWm5JNW9OemZxWWdjbW5yQjl4azE2RllnM2ZfRVN3?oc=5)
-
----
-
-### [Penélope Cruz says she was wrongly 'diagnosed' with brain aneurysm in terrifying ordeal](https://news.google.com/rss/articles/CBMiswFBVV95cUxNTDBXQVJja3k4X3NqSllRVzBuQy1nMDRuLXgzZVlZSW5JQUxaczFKSVQ5X0xwZ25IUDR4VExWWnhSWF9HSF9IZjJJalFoSUpJTEU4S1BnZkQ2SnpXTXVIUmg4Z3FUN3cyeVRSYkRrc1dBbG5adHFXQWl5VkJVX3pZcUpxRjN0X0U2RTZBQXc3a1duSDc2T3hMNHJKeUI3Nm5NYVRXRDYyX0NkUDB6MU55SlRLRQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">brain aneurysm</span>
-
-<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
-
-Source: [UNILAD](https://news.google.com/rss/articles/CBMiswFBVV95cUxNTDBXQVJja3k4X3NqSllRVzBuQy1nMDRuLXgzZVlZSW5JQUxaczFKSVQ5X0xwZ25IUDR4VExWWnhSWF9HSF9IZjJJalFoSUpJTEU4S1BnZkQ2SnpXTXVIUmg4Z3FUN3cyeVRSYkRrc1dBbG5adHFXQWl5VkJVX3pZcUpxRjN0X0U2RTZBQXc3a1duSDc2T3hMNHJKeUI3Nm5NYVRXRDYyX0NkUDB6MU55SlRLRQ?oc=5)
 
 ---
 

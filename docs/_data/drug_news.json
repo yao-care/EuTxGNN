@@ -108,12 +108,12 @@
     {
       "url": "/news/amifampridine/",
       "title": "Amifampridine News",
-      "count": 19
+      "count": 21
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/acute-intermittent-porphyria/",
@@ -318,7 +318,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "tumour (cancer) News",
       "count": 50
     }
   ],
@@ -410,12 +410,12 @@
     {
       "url": "/news/bezlotoxumab/",
       "title": "Bezlotoxumab News",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/tubal-pregnancy/",
       "title": "ectopic pregnancy (tubal pregnancy) News",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/abdominal-ectopic-pregnancy/",
@@ -480,12 +480,12 @@
     {
       "url": "/news/brodalumab/",
       "title": "Brodalumab News",
-      "count": 30
+      "count": 37
     },
     {
       "url": "/news/eye-disease/",
-      "title": "eye conditions (eye disease) News",
-      "count": 14
+      "title": "eye condition (eye disease) News",
+      "count": 21
     },
     {
       "url": "/news/psoriasis/",
@@ -681,12 +681,12 @@
     {
       "url": "/news/carfilzomib/",
       "title": "Carfilzomib News",
-      "count": 25
+      "count": 24
     },
     {
       "url": "/news/melanoma/",
       "title": "melanoma News",
-      "count": 25
+      "count": 24
     }
   ],
   "/drugs/caspofungin/": [
@@ -765,17 +765,17 @@
     {
       "url": "/news/cilastatin/",
       "title": "Cilastatin News",
-      "count": 6
+      "count": 7
+    },
+    {
+      "url": "/news/staphylococcus-aureus-infection/",
+      "title": "MRSA (staphylococcus aureus infection) News",
+      "count": 3
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
       "title": "chronic sinusitis (chronic rhinosinusitis) News",
       "count": 3
-    },
-    {
-      "url": "/news/staphylococcus-aureus-infection/",
-      "title": "MRSA (staphylococcus aureus infection) News",
-      "count": 2
     },
     {
       "url": "/news/bronchitis/",
@@ -796,7 +796,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "tumour (cancer) News",
       "count": 50
     },
     {
@@ -855,7 +855,7 @@
     {
       "url": "/news/cyclosporine/",
       "title": "Cyclosporine News",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/brain-aneurysm/",
@@ -864,13 +864,13 @@
     },
     {
       "url": "/news/eye-disease/",
-      "title": "eye conditions (eye disease) News",
-      "count": 14
+      "title": "eye condition (eye disease) News",
+      "count": 21
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "dry eye (dry eye syndrome) News",
-      "count": 5
+      "title": "dry eyes (dry eye syndrome) News",
+      "count": 8
     }
   ],
   "/drugs/cytarabine/": [
@@ -881,7 +881,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "tumour (cancer) News",
       "count": 50
     },
     {
@@ -966,13 +966,13 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "tumour (cancer) News",
       "count": 50
     },
     {
       "url": "/news/ewing-sarcoma/",
       "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/decitabine/": [
@@ -1055,7 +1055,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "tumour (cancer) News",
       "count": 50
     },
     {
@@ -1066,7 +1066,7 @@
     {
       "url": "/news/ewing-sarcoma/",
       "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/dolutegravir/": [
@@ -1096,13 +1096,13 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "tumour (cancer) News",
       "count": 50
     },
     {
       "url": "/news/ewing-sarcoma/",
       "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/dronedarone/": [
@@ -1140,8 +1140,8 @@
     },
     {
       "url": "/news/depression/",
-      "title": "depressione (depression) News",
-      "count": 33
+      "title": "depresión (depression) News",
+      "count": 34
     },
     {
       "url": "/news/agoraphobia/",
@@ -1175,7 +1175,7 @@
     {
       "url": "/news/duvelisib/",
       "title": "Duvelisib News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
@@ -1193,14 +1193,14 @@
       "count": 5
     },
     {
-      "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
-      "title": "chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News",
+      "url": "/news/ewing-sarcoma/",
+      "title": "Ewing's sarcoma (ewing sarcoma) News",
       "count": 2
     },
     {
-      "url": "/news/ewing-sarcoma/",
-      "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 1
+      "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
+      "title": "chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News",
+      "count": 2
     }
   ],
   "/drugs/efavirenz/": [
@@ -1347,12 +1347,12 @@
     {
       "url": "/news/esketamine/",
       "title": "Esketamine News",
-      "count": 39
+      "count": 40
     },
     {
       "url": "/news/depression/",
-      "title": "depressione (depression) News",
-      "count": 33
+      "title": "depresión (depression) News",
+      "count": 34
     },
     {
       "url": "/news/agoraphobia/",
@@ -1392,7 +1392,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "tumour (cancer) News",
       "count": 50
     },
     {
@@ -1776,7 +1776,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "tumour (cancer) News",
       "count": 50
     },
     {
@@ -1901,12 +1901,12 @@
     {
       "url": "/news/ipilimumab/",
       "title": "Ipilimumab News",
-      "count": 25
+      "count": 24
     },
     {
       "url": "/news/melanoma/",
       "title": "melanoma News",
-      "count": 25
+      "count": 24
     }
   ],
   "/drugs/irbesartan/": [
@@ -2041,7 +2041,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "tumour (cancer) News",
       "count": 50
     },
     {
@@ -2058,7 +2058,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "tumour (cancer) News",
       "count": 50
     }
   ],
@@ -2235,6 +2235,13 @@
       "count": 1
     }
   ],
+  "/drugs/mepolizumab/": [
+    {
+      "url": "/news/mepolizumab/",
+      "title": "Mepolizumab News",
+      "count": 1
+    }
+  ],
   "/drugs/mercaptopurine/": [
     {
       "url": "/news/mercaptopurine/",
@@ -2243,7 +2250,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "tumour (cancer) News",
       "count": 50
     },
     {
@@ -2411,12 +2418,12 @@
     {
       "url": "/news/nepafenac/",
       "title": "Nepafenac News",
-      "count": 14
+      "count": 21
     },
     {
       "url": "/news/eye-disease/",
-      "title": "eye conditions (eye disease) News",
-      "count": 14
+      "title": "eye condition (eye disease) News",
+      "count": 21
     }
   ],
   "/drugs/nitisinone/": [
@@ -2458,7 +2465,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "tumour (cancer) News",
       "count": 50
     },
     {
@@ -2617,7 +2624,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "tumour (cancer) News",
       "count": 50
     },
     {
@@ -2651,7 +2658,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "tumour (cancer) News",
       "count": 50
     }
   ],
@@ -2700,12 +2707,12 @@
     {
       "url": "/news/pembrolizumab/",
       "title": "Pembrolizumab News",
-      "count": 31
+      "count": 30
     },
     {
       "url": "/news/melanoma/",
       "title": "melanoma News",
-      "count": 25
+      "count": 24
     }
   ],
   "/drugs/pemetrexed/": [
@@ -2988,7 +2995,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "tumour (cancer) News",
       "count": 50
     },
     {
@@ -3034,7 +3041,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "tumour (cancer) News",
       "count": 50
     },
     {
@@ -3120,12 +3127,12 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Rivastigmine News",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 16
+      "count": 18
     }
   ],
   "/drugs/romiplostim/": [
@@ -3166,17 +3173,17 @@
     {
       "url": "/news/roxadustat/",
       "title": "Roxadustat News",
-      "count": 13
+      "count": 16
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "dry eyes (dry eye syndrome) News",
+      "count": 8
     },
     {
       "url": "/news/squamous-cell-carcinoma/",
       "title": "squamous cell carcinoma News",
       "count": 8
-    },
-    {
-      "url": "/news/dry-eye-syndrome/",
-      "title": "dry eye (dry eye syndrome) News",
-      "count": 5
     }
   ],
   "/drugs/ruxolitinib/": [
@@ -3366,7 +3373,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "tumour (cancer) News",
       "count": 50
     }
   ],
@@ -3785,7 +3792,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "tumour (cancer) News",
       "count": 50
     },
     {
@@ -3799,6 +3806,11 @@
       "count": 3
     },
     {
+      "url": "/news/ewing-sarcoma/",
+      "title": "Ewing's sarcoma (ewing sarcoma) News",
+      "count": 2
+    },
+    {
       "url": "/news/follicular-lymphoma/",
       "title": "follicular lymphoma News",
       "count": 2
@@ -3807,11 +3819,6 @@
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News",
       "count": 2
-    },
-    {
-      "url": "/news/ewing-sarcoma/",
-      "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 1
     }
   ],
   "/drugs/vilanterol/": [
@@ -3874,7 +3881,7 @@
     {
       "url": "/news/zanubrutinib/",
       "title": "Zanubrutinib News",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -3889,7 +3896,7 @@
     {
       "url": "/news/ewing-sarcoma/",
       "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ziconotide/": [

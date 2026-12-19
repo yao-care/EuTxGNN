@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Zanubrutinib. 6 predicted indications."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Zanubrutinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Zanubrutinib?">
-<strong>Zanubrutinib</strong> currently has <strong>13 news articles</strong>, with 6 predicted indications.
+<strong>Zanubrutinib</strong> currently has <strong>14 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Zanubrutinib with the latest
 <p><a href="{{ '/drugs/zanubrutinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Is there a cancer cluster in Ladera Ranch? Yes, the state found 7.5 times the expected Ewing sarcoma cases](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMnAzOG1aYy1TaTQ3bm4tVko0M0wxQy03MzJqMlRtNTBJbmtTeWtubkdvVGdhMUJUdlp2cXRfZ3VWWC1tbHdfSGIxWjF5WkZHS1lZTU9lOXhiUzVGaVhuTUpxeDBDV3hBenRRV3ZpUW1CZnlzVE12bEVrZlVTdU04ellGS0VDQkdvclJNNWlmOGRjYlVQOU5hNUxydlVIZ1NoR3dxdzJZTUZqdFJnY3k2NlNIVnp2dFczc2c?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMnAzOG1aYy1TaTQ3bm4tVko0M0wxQy03MzJqMlRtNTBJbmtTeWtubkdvVGdhMUJUdlp2cXRfZ3VWWC1tbHdfSGIxWjF5WkZHS1lZTU9lOXhiUzVGaVhuTUpxeDBDV3hBenRRV3ZpUW1CZnlzVE12bEVrZlVTdU04ellGS0VDQkdvclJNNWlmOGRjYlVQOU5hNUxydlVIZ1NoR3dxdzJZTUZqdFJnY3k2NlNIVnp2dFczc2c?oc=5)
+
+---
 
 ### [This is Freya Punter.  She was a five-year-old whose mum thought she just needed to drink more water—until doctors found a rare cancer spreading through her body. 💔
 

@@ -3,9 +3,9 @@ layout: default
 title: "ectopic pregnancy (tubal pregnancy) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about ectopic pregnancy (tubal pregnancy). 5 articles, 1 related drugs."
+description: "Health news about ectopic pregnancy (tubal pregnancy). 8 articles, 1 related drugs."
 permalink: /news/tubal-pregnancy/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # ectopic pregnancy (tubal pregnancy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about ectopic pregnancy (tubal pregnancy)?">
-<strong>ectopic pregnancy (tubal pregnancy)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>ectopic pregnancy (tubal pregnancy)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “ectopic pregnancy” a
 </ul>
 </div>
 
-## Related News (5)
+## Related News (8)
+
+### [Study using abortion drug as birth control halted for 'ectopic pregnancy' concerns - Live Action](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNamt1YWI0dkFCT0lnODFlMHBldjNEUkFMckJocUphZ0luQ195SE5hcS1OYTQ0a09tNTI2ajNCY2RBNm11Sk01Snk0cXllY1k0OXJNcUlTNzdRbVZYdW16SllJSmcya3BVYk5mZ3YwV3ZlQUFjSFJ4Q3J3c2RUd0NEWXoxV1UxdGJKZjM0?oc=5)
+
+2026-12-18
+
+Source: [Live Action](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNamt1YWI0dkFCT0lnODFlMHBldjNEUkFMckJocUphZ0luQ195SE5hcS1OYTQ0a09tNTI2ajNCY2RBNm11Sk01Snk0cXllY1k0OXJNcUlTNzdRbVZYdW16SllJSmcya3BVYk5mZ3YwV3ZlQUFjSFJ4Q3J3c2RUd0NEWXoxV1UxdGJKZjM0?oc=5)
+
+---
+
+### [Air medical transport for woman with possible ectopic pregnancy, Roxboro NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdl9KQ3p6NE1jdEF3b09BU0pGUkw4NW5hVDIwdUZkMUZtVE9EUkNqR19fU2p4azdNeVNnMHdSdVVTZnRnUEQ0d2I2QnhMSWZtY0FsOWU2MXQ3Sld1ekRSWWFUY1p6REExSGhreUlRSG5LS2lGSkc3bVFzQ1I1Y1hzMzRWSEFFRUk3Z1J5SmFuWmZSUEgzVDdrUjdRYU9yZ29tMW8tT0hBZnBDMDRJM21UMTVpaWJWSHpzQkNlMlhpRnlKdnEzeDZFWnNNUzRwVWhIdHBv?oc=5)
+
+2026-12-17
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdl9KQ3p6NE1jdEF3b09BU0pGUkw4NW5hVDIwdUZkMUZtVE9EUkNqR19fU2p4azdNeVNnMHdSdVVTZnRnUEQ0d2I2QnhMSWZtY0FsOWU2MXQ3Sld1ekRSWWFUY1p6REExSGhreUlRSG5LS2lGSkc3bVFzQ1I1Y1hzMzRWSEFFRUk3Z1J5SmFuWmZSUEgzVDdrUjdRYU9yZ29tMW8tT0hBZnBDMDRJM21UMTVpaWJWSHpzQkNlMlhpRnlKdnEzeDZFWnNNUzRwVWhIdHBv?oc=5)
+
+---
+
+### [“I almost died”: A Wisconsin woman says a crisis pregnancy center misdiagnosed her ectopic pregnancy - Up North News](https://news.google.com/rss/articles/CBMimAFBVV95cUxPX093NXZLRkY2bXFBVmJ0S0ZJQkRyLXV3SGxwU1JQeHAyQTdoOG9TUDJrMHJHM2RxcUhFVjZ4UldMYkd1SFd6UUozLUp2eno4NjNNWFdXNUVQcFA2bmRxLWtGbUZoVXZpUG43RjVTQVFrdHpPMG1sUlkzUnZiN19Gb1d3d2J1YUpEaG51SHZlb1FlaHladnlybQ?oc=5)
+
+2026-12-17
+
+Source: [Up North News](https://news.google.com/rss/articles/CBMimAFBVV95cUxPX093NXZLRkY2bXFBVmJ0S0ZJQkRyLXV3SGxwU1JQeHAyQTdoOG9TUDJrMHJHM2RxcUhFVjZ4UldMYkd1SFd6UUozLUp2eno4NjNNWFdXNUVQcFA2bmRxLWtGbUZoVXZpUG43RjVTQVFrdHpPMG1sUlkzUnZiN19Gb1d3d2J1YUpEaG51SHZlb1FlaHladnlybQ?oc=5)
+
+---
 
 ### [Primary Abdominal Ectopic Pregnancy Presenting with Acute Abdomen, Uri | IMCRJ - Dove Medical Press](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdWpzWnJnQXh2bzgyVlFPZEw3WGJISXZDU1N5bWdMUzdxYzRJRDczY3c4TTRPMDNSZHBDWEx6LXpHNU1QbUJHb1h3TTZKMXJVWDk1MHNSMGxORDl2dXA1cU9fcXJYMGExZ2JMNF92a1hDcTc2UUFRWnhKcEg3MkY5UDdPYjE0X3lTeTJZalVqSUJDcTFOVm5SajdHTEhRNXpjVGk5SHJTc1NuTnJZS09uV2I1Q0dZSjNOeThWY0F5WlZRUVloS0c4VmJDRG1wQQ?oc=5)
 

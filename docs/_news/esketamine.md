@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Esketamine. 2 predicted indications."
 permalink: /news/esketamine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Esketamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Esketamine?">
-<strong>Esketamine</strong> currently has <strong>39 news articles</strong>, with 2 predicted indications.
+<strong>Esketamine</strong> currently has <strong>40 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Esketamine with the latest h
 <p><a href="{{ '/drugs/esketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (40)
+
+### [Comer pescado se asocia con un 17% menos de riesgo de depresión - 65 y más](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZENnT3VZUWR6V0xrNmhDVkZ4REpILU9OcXYwQkVjUFB2clNFVzdGbDhFak5CMHQ4eDU5WWMzdS1hN0FFLVJnNC1hTXRmVnNfTGdXRTFYRFNMYXlOOFNodFhzN0M3UERlZUszcS1WS3lBdjRaZzZ6elRUQ0F0TktZR2JiY1dOSXg1SmFDODVZcmQzTGc5WTZOQlV5a2lhMVc4dmZISGhQaw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">depresión</span>
+
+<span class="news-basis">Link: “depresión” → original (approved) indication</span>
+
+Source: [65 y más](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZENnT3VZUWR6V0xrNmhDVkZ4REpILU9OcXYwQkVjUFB2clNFVzdGbDhFak5CMHQ4eDU5WWMzdS1hN0FFLVJnNC1hTXRmVnNfTGdXRTFYRFNMYXlOOFNodFhzN0M3UERlZUszcS1WS3lBdjRaZzZ6elRUQ0F0TktZR2JiY1dOSXg1SmFDODVZcmQzTGc5WTZOQlV5a2lhMVc4dmZISGhQaw?oc=5)
+
+---
 
 ### [Cosa c'entra il colesterolo "buono" con la depressione? - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZS1fdXM4NDJHMkVzQkdoVDlDZTZlTmVZaDNPQ3hSV3U3c1F3TEs5TG9qbDJCdXRJa3V5WkdqT1VHNGVPamhXSDNFTmpiVUUyV2EtTFFrbERsZ0FhWWtqVjVjeDlrUE5pZHNlYV9XVlFIQjVYXzc5emhONk53STd5MjZJTllkcjVxYldDS0Vhajl2LUwzTXRoa09TekRDRlhTM2JWRGhmQdIBrAFBVV95cUxPUEswRzhoM0pWWE93dW1KdnNHY1o3YkQ2ZmQ4QVBuVFdVZ28wc1BkRThlTElNMnJTN1BYS0szSHBKZ08wZzJSajZGMWJYaDRMU0d3V0x0cVZ3Sy1GaEhOdVdJQU5kakxVVjlJaU1LLVdpZlZ5SXFVbkdqbGNBLWE2VXQxdzRnUGVOT0hBZ001cWlpUTd4TC1kZjlOUmRITDYxWGhVb2RBbEVSWXc3?oc=5)
 

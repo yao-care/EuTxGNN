@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Bezlotoxumab. 10 predicted indications."
 permalink: /news/bezlotoxumab/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # Bezlotoxumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Bezlotoxumab?">
-<strong>Bezlotoxumab</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Bezlotoxumab</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Bezlotoxumab with the latest
 <p><a href="{{ '/drugs/bezlotoxumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (8)
+
+### [Study using abortion drug as birth control halted for 'ectopic pregnancy' concerns - Live Action](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNamt1YWI0dkFCT0lnODFlMHBldjNEUkFMckJocUphZ0luQ195SE5hcS1OYTQ0a09tNTI2ajNCY2RBNm11Sk01Snk0cXllY1k0OXJNcUlTNzdRbVZYdW16SllJSmcya3BVYk5mZ3YwV3ZlQUFjSFJ4Q3J3c2RUd0NEWXoxV1UxdGJKZjM0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ectopic pregnancy</span>
+
+<span class="news-basis">Link: “ectopic pregnancy” → predicted indication “tubal pregnancy” (L5)</span>
+
+Source: [Live Action](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNamt1YWI0dkFCT0lnODFlMHBldjNEUkFMckJocUphZ0luQ195SE5hcS1OYTQ0a09tNTI2ajNCY2RBNm11Sk01Snk0cXllY1k0OXJNcUlTNzdRbVZYdW16SllJSmcya3BVYk5mZ3YwV3ZlQUFjSFJ4Q3J3c2RUd0NEWXoxV1UxdGJKZjM0?oc=5)
+
+---
+
+### [Air medical transport for woman with possible ectopic pregnancy, Roxboro NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdl9KQ3p6NE1jdEF3b09BU0pGUkw4NW5hVDIwdUZkMUZtVE9EUkNqR19fU2p4azdNeVNnMHdSdVVTZnRnUEQ0d2I2QnhMSWZtY0FsOWU2MXQ3Sld1ekRSWWFUY1p6REExSGhreUlRSG5LS2lGSkc3bVFzQ1I1Y1hzMzRWSEFFRUk3Z1J5SmFuWmZSUEgzVDdrUjdRYU9yZ29tMW8tT0hBZnBDMDRJM21UMTVpaWJWSHpzQkNlMlhpRnlKdnEzeDZFWnNNUzRwVWhIdHBv?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ectopic pregnancy</span>
+
+<span class="news-basis">Link: “ectopic pregnancy” → predicted indication “tubal pregnancy” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdl9KQ3p6NE1jdEF3b09BU0pGUkw4NW5hVDIwdUZkMUZtVE9EUkNqR19fU2p4azdNeVNnMHdSdVVTZnRnUEQ0d2I2QnhMSWZtY0FsOWU2MXQ3Sld1ekRSWWFUY1p6REExSGhreUlRSG5LS2lGSkc3bVFzQ1I1Y1hzMzRWSEFFRUk3Z1J5SmFuWmZSUEgzVDdrUjdRYU9yZ29tMW8tT0hBZnBDMDRJM21UMTVpaWJWSHpzQkNlMlhpRnlKdnEzeDZFWnNNUzRwVWhIdHBv?oc=5)
+
+---
+
+### [“I almost died”: A Wisconsin woman says a crisis pregnancy center misdiagnosed her ectopic pregnancy - Up North News](https://news.google.com/rss/articles/CBMimAFBVV95cUxPX093NXZLRkY2bXFBVmJ0S0ZJQkRyLXV3SGxwU1JQeHAyQTdoOG9TUDJrMHJHM2RxcUhFVjZ4UldMYkd1SFd6UUozLUp2eno4NjNNWFdXNUVQcFA2bmRxLWtGbUZoVXZpUG43RjVTQVFrdHpPMG1sUlkzUnZiN19Gb1d3d2J1YUpEaG51SHZlb1FlaHladnlybQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ectopic pregnancy</span>
+
+<span class="news-basis">Link: “ectopic pregnancy” → predicted indication “tubal pregnancy” (L5)</span>
+
+Source: [Up North News](https://news.google.com/rss/articles/CBMimAFBVV95cUxPX093NXZLRkY2bXFBVmJ0S0ZJQkRyLXV3SGxwU1JQeHAyQTdoOG9TUDJrMHJHM2RxcUhFVjZ4UldMYkd1SFd6UUozLUp2eno4NjNNWFdXNUVQcFA2bmRxLWtGbUZoVXZpUG43RjVTQVFrdHpPMG1sUlkzUnZiN19Gb1d3d2J1YUpEaG51SHZlb1FlaHladnlybQ?oc=5)
+
+---
 
 ### [Primary Abdominal Ectopic Pregnancy Presenting with Acute Abdomen, Uri | IMCRJ - Dove Medical Press](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdWpzWnJnQXh2bzgyVlFPZEw3WGJISXZDU1N5bWdMUzdxYzRJRDczY3c4TTRPMDNSZHBDWEx6LXpHNU1QbUJHb1h3TTZKMXJVWDk1MHNSMGxORDl2dXA1cU9fcXJYMGExZ2JMNF92a1hDcTc2UUFRWnhKcEg3MkY5UDdPYjE0X3lTeTJZalVqSUJDcTFOVm5SajdHTEhRNXpjVGk5SHJTc1NuTnJZS09uV2I1Q0dZSjNOeThWY0F5WlZRUVloS0c4VmJDRG1wQQ?oc=5)
 

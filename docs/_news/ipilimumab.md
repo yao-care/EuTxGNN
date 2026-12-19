@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ipilimumab. 1 predicted indications."
 permalink: /news/ipilimumab/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Ipilimumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Ipilimumab?">
-<strong>Ipilimumab</strong> currently has <strong>25 news articles</strong>, with 1 predicted indications.
+<strong>Ipilimumab</strong> currently has <strong>24 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,17 +33,7 @@ This page combines the AI-predicted indications for Ipilimumab with the latest h
 <p><a href="{{ '/drugs/ipilimumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
-
-### [Melanoma sulla pianta del piede, il numero del referto che conta anche dopo l’intervento](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVjNRcGJ2YUZ1bXJnekphZmNBODhfMVZYV3BRYXdRY1J2NTYxOUNqQnZfUXdjekRtQXFIT3RleXpvZy1kVEdHY3IxNzh3QV9KTnJvdWp1TjFTTzdqM1lUaV9SSktTV0N4cVRzRWNLc3pySlMydFJtdjlfdzJpeDZyZWc3X25hU1VqS0tjQzFLTEVVQnZqLWdvbzYtUWVZTWZnYmxwM1JpcExHWEY1djA4aTJnTVJuWnJwNExmcjhUWU8zZ09pc013QkJUYzVfdC1CWUx6X09zaXdERnhxMU9B?oc=5)
-
-2026-12-18 <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [Mondosanità](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVjNRcGJ2YUZ1bXJnekphZmNBODhfMVZYV3BRYXdRY1J2NTYxOUNqQnZfUXdjekRtQXFIT3RleXpvZy1kVEdHY3IxNzh3QV9KTnJvdWp1TjFTTzdqM1lUaV9SSktTV0N4cVRzRWNLc3pySlMydFJtdjlfdzJpeDZyZWc3X25hU1VqS0tjQzFLTEVVQnZqLWdvbzYtUWVZTWZnYmxwM1JpcExHWEY1djA4aTJnTVJuWnJwNExmcjhUWU8zZ09pc013QkJUYzVfdC1CWUx6X09zaXdERnhxMU9B?oc=5)
-
----
+## Related News (24)
 
 ### [Dr Butler on Darovasertib Data for Primary Uveal Melanoma in OptimUM-09](https://news.google.com/rss/articles/CBMiO0FVX3lxTFAtU0gySXFXT3RJajBEdE1Oc2dSaHpSVzNDaGpHLWEzRnZRWUZCLWhNelZOaUFNcC02clNJ?oc=5)
 
@@ -95,13 +85,13 @@ Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/art
 
 ---
 
-### [Tumori, quali sono i più diffusi e quanto si sopravvive: i dati sul cancro in Italia - Sky TG24](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNmRickdJMmJpNkhFTFZMbm1zVTRVTGRMRV9NMWotN0tseGFqRXJBMzhIVEVnN1F3Wm5Yb09rZVdIX0xuMk94UU5oWTNDRjBsdUpMWFV5Zl8zZjItdE12T2N5el92d2RwaElUbnFMRlhyRTB0LXdFSVg0dlBFemZlZ0NOY25xS1JnbjdrMllyN0M?oc=5)
+### [Melanoma sulla pianta del piede, il numero del referto che conta anche dopo l’intervento](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVjNRcGJ2YUZ1bXJnekphZmNBODhfMVZYV3BRYXdRY1J2NTYxOUNqQnZfUXdjekRtQXFIT3RleXpvZy1kVEdHY3IxNzh3QV9KTnJvdWp1TjFTTzdqM1lUaV9SSktTV0N4cVRzRWNLc3pySlMydFJtdjlfdzJpeDZyZWc3X25hU1VqS0tjQzFLTEVVQnZqLWdvbzYtUWVZTWZnYmxwM1JpcExHWEY1djA4aTJnTVJuWnJwNExmcjhUWU8zZ09pc013QkJUYzVfdC1CWUx6X09zaXdERnhxMU9B?oc=5)
 
-2026-12-16 <span class="news-indication-tag">cancro</span> <span class="news-indication-tag">melanoma</span>
+2026-12-17 <span class="news-indication-tag">melanoma</span>
 
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
-Source: [Sky TG24](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNmRickdJMmJpNkhFTFZMbm1zVTRVTGRMRV9NMWotN0tseGFqRXJBMzhIVEVnN1F3Wm5Yb09rZVdIX0xuMk94UU5oWTNDRjBsdUpMWFV5Zl8zZjItdE12T2N5el92d2RwaElUbnFMRlhyRTB0LXdFSVg0dlBFemZlZ0NOY25xS1JnbjdrMllyN0M?oc=5)
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVjNRcGJ2YUZ1bXJnekphZmNBODhfMVZYV3BRYXdRY1J2NTYxOUNqQnZfUXdjekRtQXFIT3RleXpvZy1kVEdHY3IxNzh3QV9KTnJvdWp1TjFTTzdqM1lUaV9SSktTV0N4cVRzRWNLc3pySlMydFJtdjlfdzJpeDZyZWc3X25hU1VqS0tjQzFLTEVVQnZqLWdvbzYtUWVZTWZnYmxwM1JpcExHWEY1djA4aTJnTVJuWnJwNExmcjhUWU8zZ09pc013QkJUYzVfdC1CWUx6X09zaXdERnhxMU9B?oc=5)
 
 ---
 
