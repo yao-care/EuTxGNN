@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cabazitaxel. 10 predicted indications."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Cabazitaxel News
@@ -314,6 +314,16 @@ Source: [Cure Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSnktd2
 
 ---
 
+### [People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
+
+2026-12-16 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
+
+---
+
 ### [People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQlY1ZXpDaXhfUWpFTk1CZ05WT3BrN2x3aGJHUjhObEprcmR6THdWM3pUZXQxSXVId181RFYycnlFeDRyZEttZnFNWnhybTJxN3BQWXNSQURaNUlEckM1ek5FNGYyMmNpbDZVTGZoQ2NPck1mOUY5YlAyUnFsRVlXaVhRMEl0SE9XUk1PN1diZ0lnQTNaMjFsc0tPc3ViOHFoMkg0bVd6S0JqWTRCNnBXWDZpRVhyY1c5VjhlLVByZVJQVTUzSjlHVy1KYkN3NmgxdXFONjB2YmxXeFVock1CSjlXeVNnLWNuT0dSTWREZng0WE5scjJuVjhYNA?oc=5)
 
 2026-12-16 <span class="news-indication-tag">AIDS</span>
@@ -444,16 +454,6 @@ Source: [HÖRZU](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNjc1ZE4xQ0
 
 ---
 
-### [Breast Cancer Research Highlights From ESMO 2026 - Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5)
-
----
-
 ### [History of the AIDS Crisis: A Timeline | Emergence, AZT, World AIDS Day, PrEP, PEPFAR, UNAIDS, HAART, Prevention, & Facts](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSGJ2VVJGbmpEd09rSUtaOUQ3eGY1NTM5Y3BKcmgzc2JQcXlET2NSV25MWmprb0hGMjJkcFRiTVlQMDNlaDlpX1p4MER3Vjl0UXJIU0J4MUJBd2VJSW1IRDlXMi1GdGtkUkhjcTk5UXdBYkxTcTJ6QS0?oc=5)
 
 2026-12-15 <span class="news-indication-tag">AIDS</span>
@@ -461,6 +461,16 @@ Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Britannica](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSGJ2VVJGbmpEd09rSUtaOUQ3eGY1NTM5Y3BKcmgzc2JQcXlET2NSV25MWmprb0hGMjJkcFRiTVlQMDNlaDlpX1p4MER3Vjl0UXJIU0J4MUJBd2VJSW1IRDlXMi1GdGtkUkhjcTk5UXdBYkxTcTJ6QS0?oc=5)
+
+---
+
+### [Breast Cancer Research Highlights From ESMO 2026 - Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5)
 
 ---
 
@@ -541,16 +551,6 @@ Source: [TODAY.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZnV5SEV
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Merkur](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ1cxU1gtQWtRc192MnBoZHpGeVhDOGtJWGJMNWMxT3cyVFRoZkwxT1hkZXBRYkM0cDdpXzBucVctckZDS3BYdUNWcFVDMVhvV0pfQ1dZNGpSQ1BacnR5MmdRM0dlS0RQVVZBZnQxd2F5aTl4U0xsMHJuenBvTlVBZDFjVTlrZG9ZWXdZTzBnT25HLWFFTTgwR3Vkdkw3a2ZoQWJpN1hLWWFaZkJYVy04WTNuV0pJd1BhV3B4QTlzTW5VVW56c0JqZ0VIV2V4QVJmRjFjOTJvSnk3Y1FFM1JKc0hjU1dRMFR5ZkxJaUln?oc=5)
-
----
-
-### [Breast Cancer Treatment Timeline Delays Affect Patients Worldwide](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb1preUM2TkJzT1ZoTm1fNlFDNE5kNEFFY2hNLVU2T2dIb2k4MGRKM09UV0dHOEVfaTd1Qk9kY0pXd0JwZlJCXzFCQjFpZUZJV1dCSU1sVHk5bl8tU2ZZc1BGc093bG9PS0l4eGRTd09YNkZNVUhOODdiN19rci00dzdiYUR2emVWVGhzQnNNdU1Mcll4ZmtnS0lEbFd4bjJ1Vk1xQ0x0Q1FySEE?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb1preUM2TkJzT1ZoTm1fNlFDNE5kNEFFY2hNLVU2T2dIb2k4MGRKM09UV0dHOEVfaTd1Qk9kY0pXd0JwZlJCXzFCQjFpZUZJV1dCSU1sVHk5bl8tU2ZZc1BGc093bG9PS0l4eGRTd09YNkZNVUhOODdiN19rci00dzdiYUR2emVWVGhzQnNNdU1Mcll4ZmtnS0lEbFd4bjJ1Vk1xQ0x0Q1FySEE?oc=5)
 
 ---
 

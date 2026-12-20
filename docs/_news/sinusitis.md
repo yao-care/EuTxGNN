@@ -3,9 +3,9 @@ layout: default
 title: "sinusitis News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about sinusitis. 1 articles, 2 related drugs."
+description: "Health news about sinusitis. 2 articles, 2 related drugs."
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-19
 ---
 
 # sinusitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about sinusitis?">
-<strong>sinusitis</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>sinusitis</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “sinusitis” and lists
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Doctors warn of the risk of antibiotic abuse when treating sinusitis](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmhfVUN1MnZfWjBJVkh1OEdiSDE1UktoN2VkT3YwUllvN2NXZkg2UndOUllsOUpPRjBpc3Zfbjl5Vm9kWUstWGwtM2Y2YzdjdDZHWkFoUXMwUkFULWFlV1BHdzBqcjdIRDdVeTFYVHNtQW82UVo4bVR2Z3pUbHI1aEp1UUoxOHF6TlNaVGRvVndYUmRJR0dtUmlRYlZLR21nSEc3cUJrWHVySmxLWUdwdmZGNTdXMkU?oc=5)
+
+2026-12-19
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmhfVUN1MnZfWjBJVkh1OEdiSDE1UktoN2VkT3YwUllvN2NXZkg2UndOUllsOUpPRjBpc3Zfbjl5Vm9kWUstWGwtM2Y2YzdjdDZHWkFoUXMwUkFULWFlV1BHdzBqcjdIRDdVeTFYVHNtQW82UVo4bVR2Z3pUbHI1aEp1UUoxOHF6TlNaVGRvVndYUmRJR0dtUmlRYlZLR21nSEc3cUJrWHVySmxLWUdwdmZGNTdXMkU?oc=5)
+
+---
 
 ### [Chronic sinusitis linked to higher risk of multiple inflammatory diseases: Study](https://news.google.com/rss/articles/CBMiakFVX3lxTE1qNWFGNlVXX0thRDhFTTZzT1I4R01QdVR5by1UeHZxNHY2VTRIakxOd3A2aDV6aktvX0I0Zmg4RExQVEhHb3Z0V0NQek5CUGMwZ2MtMXdsZ3J4N1pwalNzbnFLSEl3YkppVVE?oc=5)
 

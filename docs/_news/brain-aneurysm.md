@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "intracranial aneurysm (brain aneurysm) News"
+title: "cerebral aneurysm (brain aneurysm) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about intracranial aneurysm (brain aneurysm). 29 articles, 1 related drugs."
+description: "Health news about cerebral aneurysm (brain aneurysm). 30 articles, 1 related drugs."
 permalink: /news/brain-aneurysm/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
-# intracranial aneurysm (brain aneurysm) News
+# cerebral aneurysm (brain aneurysm) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about intracranial aneurysm (brain aneurysm)?">
-<strong>intracranial aneurysm (brain aneurysm)</strong> currently has <strong>29 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about cerebral aneurysm (brain aneurysm)?">
+<strong>cerebral aneurysm (brain aneurysm)</strong> currently has <strong>30 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “intracranial aneurysm” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “cerebral aneurysm” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “intracranial aneurysm�
 </ul>
 </div>
 
-## Related News (29)
+## Related News (30)
 
 ### [Boy, 14, gravely-ill in hospital after brain aneurysm ruptured while he was playing soccer - Daily Mail](https://news.google.com/rss/articles/CBMilAFBVV95cUxOeUh2LWUwSV81ekRORnhiVVBfOFZvSjdIOENkLVFPWE9mYU9oc0gwWkI1WUgzRk9NVldENTdsclFkS1E3aTB0ZmtpeGMzQ0dKVjgwREpGRmdaWHZ6XzFfcDZsaVhRdk1vd1dEVWRYd1RoQkVzM1lHNURwaHFJOVo5bTUzZ0hrYkZvMGFEMXY0QmM1dFNt?oc=5)
 
@@ -77,6 +77,14 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMixwJBVV95cU
 2026-12-16
 
 Source: [헬스경향](https://news.google.com/rss/articles/CBMia0FVX3lxTE1rbHdrN3NfZDU0MGxIdjJCYzhkQlpHazZBY1E2WmtwaVN3R2tpdGh4Z3hjT1BINW14VmVEZGJlb3dXSjA1UkRNVE5GdUcwYTdnaGJRR25kdVdFTDNyemNKLUh6NUtvQ29TajRr?oc=5)
+
+---
+
+### [Severe headache, fainting: Beware of complications from a ruptured cerebral aneurysm.](https://news.google.com/rss/articles/CBMingFBVV95cUxQX0Jjd0JvamIzdEJNb3dHVXRFX2pRejNfOXpfSDk1ald0d1Q0ZFowWGZIYjFPX0l1aGFPUi1SWXNULUN4bUZRV2Q2UGhqaEMxQTFrenhRMTI2dFhDeS1LNWFrR1FZa1NSR3FSSksweTMtT2V5Qkh4Z2VnZC1FazdrZkd4Rm1weHJlTDlmNHJEY0x1UU9RZU9vaThsczQ5Zw?oc=5)
+
+2026-12-14
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQX0Jjd0JvamIzdEJNb3dHVXRFX2pRejNfOXpfSDk1ald0d1Q0ZFowWGZIYjFPX0l1aGFPUi1SWXNULUN4bUZRV2Q2UGhqaEMxQTFrenhRMTI2dFhDeS1LNWFrR1FZa1NSR3FSSksweTMtT2V5Qkh4Z2VnZC1FazdrZkd4Rm1weHJlTDlmNHJEY0x1UU9RZU9vaThsczQ5Zw?oc=5)
 
 ---
 

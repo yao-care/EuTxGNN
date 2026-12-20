@@ -3,9 +3,9 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 17 articles, 1 related drugs."
+description: "Health news about obesity (obesity disorder). 26 articles, 1 related drugs."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # obesity (obesity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,79 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (17)
+## Related News (26)
+
+### [Effects of semaglutide on anthropometrics, cardiometabolic risk factors, and quality of life in women with overweight or obesity by menopausal status: an exploratory analysis from the STEP and STEP UP trials - The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdWdvQU1Ca2U3akFsdTIyS0U0V0VObUJSUGEzLUoxNmxucjR6ZDh1czJaZzlfVzVFZW9uWXdETHJoNG1SdHlJdTZUbVhoN2dyNGtQUjRTVDdkNm5HTTVuemN6dUxqdXlGZU9MMGxqRWg0MWN0eTRESGJ1NnlTZTdFTjYwTWpxZUVmeHB3?oc=5)
+
+2026-12-19
+
+Source: [The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdWdvQU1Ca2U3akFsdTIyS0U0V0VObUJSUGEzLUoxNmxucjR6ZDh1czJaZzlfVzVFZW9uWXdETHJoNG1SdHlJdTZUbVhoN2dyNGtQUjRTVDdkNm5HTTVuemN6dUxqdXlGZU9MMGxqRWg0MWN0eTRESGJ1NnlTZTdFTjYwTWpxZUVmeHB3?oc=5)
+
+---
+
+### [FDA Updates Obesity Drug Trial Guidance; Discontinuation Rates Now Key Design Factor - The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMixgFBVV95cUxOZHVtOTBjc1c2TlZadTNwMkx3TDRPRzZRX2dVV1Y4YWhpeF9ZOGh1ai1tclQzYV9oOWpiZGV1N1lCaktWeFd0ZXB4ZUVxYk90azg3emhvcWlub3QyYlRlQ3JwMkxmRG01cGhrVTNiNnRKYmVqWFJtXzdIMFlYZzVhSVZRa2pmYy0yel9FZEhWc2VRUmgyNjJVaXpKb2s2NFVwREc3aEZNdFQ4VzlsQTN5cXByVXNySGVhWmlDdnFIXzhCUVJlZnc?oc=5)
+
+2026-12-19
+
+Source: [The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMixgFBVV95cUxOZHVtOTBjc1c2TlZadTNwMkx3TDRPRzZRX2dVV1Y4YWhpeF9ZOGh1ai1tclQzYV9oOWpiZGV1N1lCaktWeFd0ZXB4ZUVxYk90azg3emhvcWlub3QyYlRlQ3JwMkxmRG01cGhrVTNiNnRKYmVqWFJtXzdIMFlYZzVhSVZRa2pmYy0yel9FZEhWc2VRUmgyNjJVaXpKb2s2NFVwREc3aEZNdFQ4VzlsQTN5cXByVXNySGVhWmlDdnFIXzhCUVJlZnc?oc=5)
+
+---
+
+### [Obesity trial sponsors must rethink retention](https://news.google.com/rss/articles/CBMioAFBVV95cUxQcDA5eFgtY1JGb2xqS3dlM21QcVBXalpqcW1BeElFZGpHMjg2cElCM2ZTOTQwNm5wV2c4ekdkVkZVRElWRl9kSzB5dmh5ejBFZmhXY25NNGQtY0xuREdYejEwS2tORUV1UnBqdlRfNkFDMzlSMGQ0dDhjR1E4VlpXTVYyX0xoRUZGZ2JGa0J2ck5iTTA1cE01S1pwcm83bTd2?oc=5)
+
+2026-12-19
+
+Source: [BioXconomy](https://news.google.com/rss/articles/CBMioAFBVV95cUxQcDA5eFgtY1JGb2xqS3dlM21QcVBXalpqcW1BeElFZGpHMjg2cElCM2ZTOTQwNm5wV2c4ekdkVkZVRElWRl9kSzB5dmh5ejBFZmhXY25NNGQtY0xuREdYejEwS2tORUV1UnBqdlRfNkFDMzlSMGQ0dDhjR1E4VlpXTVYyX0xoRUZGZ2JGa0J2ck5iTTA1cE01S1pwcm83bTd2?oc=5)
+
+---
+
+### [The FDA Just Approved Glemway, a New GLP-1 for Obesity - Everyday Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVUZHT2R4dXMwTW1FLVJyZFI3QjlpOERuQUNGa3lob0hJeTB4UHQzUWllLVdmVjZ4aDNiZXBmZjF4MWNBTm1oMk9YckYyRmlHWkRubnlSMWVicWtZZ0p4NWdKWVo5a0tBaHI5RkFpNE5QSEV2TV81TUFjNUhzTWstbm9aNzEzSU1UdUE?oc=5)
+
+2026-12-19
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVUZHT2R4dXMwTW1FLVJyZFI3QjlpOERuQUNGa3lob0hJeTB4UHQzUWllLVdmVjZ4aDNiZXBmZjF4MWNBTm1oMk9YckYyRmlHWkRubnlSMWVicWtZZ0p4NWdKWVo5a0tBaHI5RkFpNE5QSEV2TV81TUFjNUhzTWstbm9aNzEzSU1UdUE?oc=5)
+
+---
+
+### [Novo’s Glemway Becomes First Obesity Drug With A Physical Function Claim - Pink Sheet](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTkxaMXkxejFhMmtXc3JxQ1RsYlo1dXJ2T01YTUI0LVdOU0dDQldRcDlPcjZDY2V2VUN2TmlLT1RRMDhoSW5TU3NlUFdycTFCbUgxXy1NNlA3TVV3X0w1SDJSQlBnNWxzTFRZTmp0ZnR2WUtyZGVuX0FCLTkyemhuMjhZZGI4QzhZUXJTbDEyM3Y0Wmh3QmNDZEpzamxjeXhiY29lcUlRbzd2bzg3ODMwcFpYaUR3cTkwb0F0UmJEQ1dMUERwalppSnhTdEduZzI0NkxQYVVydnVhYmRqcWFDNWpPVWZsaFpKX1VYOWRJbFFNVWE2M3ppSS1B?oc=5)
+
+2026-12-18
+
+Source: [Pink Sheet](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTkxaMXkxejFhMmtXc3JxQ1RsYlo1dXJ2T01YTUI0LVdOU0dDQldRcDlPcjZDY2V2VUN2TmlLT1RRMDhoSW5TU3NlUFdycTFCbUgxXy1NNlA3TVV3X0w1SDJSQlBnNWxzTFRZTmp0ZnR2WUtyZGVuX0FCLTkyemhuMjhZZGI4QzhZUXJTbDEyM3Y0Wmh3QmNDZEpzamxjeXhiY29lcUlRbzd2bzg3ODMwcFpYaUR3cTkwb0F0UmJEQ1dMUERwalppSnhTdEduZzI0NkxQYVVydnVhYmRqcWFDNWpPVWZsaFpKX1VYOWRJbFFNVWE2M3ppSS1B?oc=5)
+
+---
+
+### [More than 90% of eligible teens miss obesity treatments, study finds - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1oxQmowS2FuRkRhNzZMSGV3MUZWcEtCWERVSzZubEhoak1WMEFULXlSU25LV2hyQVE0c0Rpa3dDbC1URUszRFQ4Z29MUzlkaEszZjFQbmstLXgwaGYxdl9mV2pENlN3YUl2OTA1ZkZaR1h6X1FGT2ludWJ2T3VfcjVrZHZScVRhZDc1dlphZkJaWEluVEJIU3pfeVRVdHQ2NWduOHBUT1h3eE5fVUsw?oc=5)
+
+2026-12-18
+
+Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1oxQmowS2FuRkRhNzZMSGV3MUZWcEtCWERVSzZubEhoak1WMEFULXlSU25LV2hyQVE0c0Rpa3dDbC1URUszRFQ4Z29MUzlkaEszZjFQbmstLXgwaGYxdl9mV2pENlN3YUl2OTA1ZkZaR1h6X1FGT2ludWJ2T3VfcjVrZHZScVRhZDc1dlphZkJaWEluVEJIU3pfeVRVdHQ2NWduOHBUT1h3eE5fVUsw?oc=5)
+
+---
+
+### [Chromatin and transcriptomic landscape of POMC neurons in obesity uncover Hdac11 as key regulator of insulin sensitivity and secretion](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Famx2OUZjSnNsSGJlZEhiMWtlRHlPeVVCQzNqS25jZ0djWU02ZkpLUmtDMlBPRGlIM1lyQWhaLWNNQ3c5NDlPbkl0ZU1udWZzdXNuLWZsZDFnWjVNZjZr?oc=5)
+
+2026-12-18
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Famx2OUZjSnNsSGJlZEhiMWtlRHlPeVVCQzNqS25jZ0djWU02ZkpLUmtDMlBPRGlIM1lyQWhaLWNNQ3c5NDlPbkl0ZU1udWZzdXNuLWZsZDFnWjVNZjZr?oc=5)
+
+---
+
+### [Rare genetic variants may help improve prediction of obesity risk, study finds - Medical Xpress](https://news.google.com/rss/articles/CBMifkFVX3lxTE03ZmswaXZpYWhkVGNscWNGTEswVVNJUVdoZ2kwblY0S1lXQ0c5eFNKTWxhek5IQ0J5U2p3SEpUTmxyX1BrN01FWEVfcG8zUVY2YUVRd2syVHFvaU4xQ0FpdXBFWWdKQ3hSTDE0bDE1UllFd3BNMmE4enFQQUpWdw?oc=5)
+
+2026-12-18
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMifkFVX3lxTE03ZmswaXZpYWhkVGNscWNGTEswVVNJUVdoZ2kwblY0S1lXQ0c5eFNKTWxhek5IQ0J5U2p3SEpUTmxyX1BrN01FWEVfcG8zUVY2YUVRd2syVHFvaU4xQ0FpdXBFWWdKQ3hSTDE0bDE1UllFd3BNMmE4enFQQUpWdw?oc=5)
+
+---
+
+### [Novo to undercut Lilly on price with new obesity drug - BioPharma Dive](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZlRLTldCSVplMkZGT0hEZVdGRnE4X3FCbEg3clZ6NUUycHhKVTN0R3liQ3E0dDQ3c284TWFzNTVGNl9HekxRZzNkaDllU19ILWdZbWZmNUtuWXpDX3JJYWZwSnNaM1pSREpmZXFINlptY0lZX2NXajNFbmxKc0RTM0hLclFHNjJIT3JxTWpxX29ReEpS?oc=5)
+
+2026-12-18
+
+Source: [BioPharma Dive](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZlRLTldCSVplMkZGT0hEZVdGRnE4X3FCbEg3clZ6NUUycHhKVTN0R3liQ3E0dDQ3c284TWFzNTVGNl9HekxRZzNkaDllU19ILWdZbWZmNUtuWXpDX3JJYWZwSnNaM1pSREpmZXFINlptY0lZX2NXajNFbmxKc0RTM0hLclFHNjJIT3JxTWpxX29ReEpS?oc=5)
+
+---
 
 ### [Ozempic is less effective than surgery for weight loss, study finds - Daily Mail](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGF1aTR1OERjZGdabWVXd0xkWWpiNGlLTHNodTFGTlJ2QWhvTVJBOWV2c3NMX2UydVZ6bTFwOVFBQ25xVUVVeHNMcXotU3BiOHZxWmJWZ3FtTzU0SC1aSnRpUUxmSS12OXhFWU9oN2dsRmlWRy13Nldsa3hUOWMzUnNTZkJzdFBGUlB4YjRVYlFoYm8?oc=5)
 

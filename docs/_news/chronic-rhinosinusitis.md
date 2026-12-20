@@ -3,9 +3,9 @@ layout: default
 title: "chronic sinusitis (chronic rhinosinusitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about chronic sinusitis (chronic rhinosinusitis). 3 articles, 2 related drugs."
+description: "Health news about chronic sinusitis (chronic rhinosinusitis). 4 articles, 2 related drugs."
 permalink: /news/chronic-rhinosinusitis/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-19
 ---
 
 # chronic sinusitis (chronic rhinosinusitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about chronic sinusitis (chronic rhinosinusitis)?">
-<strong>chronic sinusitis (chronic rhinosinusitis)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>chronic sinusitis (chronic rhinosinusitis)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “chronic sinusitis” a
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Upstream Bio Inc Announces Positive Results From Phase 2 VIBRANT Trial Evaluating Verekitug In Chronic Rhinosinusitis With Nasal Polyps](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYUZodE1ycC1LVkFfQjlkeDNsTl9EcnVTYzU4dnJ5OEo0cVlaUFhJTVpPNTFWOVRqRm50QnZhdE1SSktvWUNYUE52b1BRRDhDcC1hSXNGTVhVQVBkdlRvLS1BVGlWUDNGT3FZLUNuenV4XzhqUGZLaUJRNmJHMm1QT2Q2dFBxbnA3RWEtZjlwbkRaMV80NC14X2NVSDFIZWRvRHRvNkNFaE5RT3FjYkNGckN3eWNLRUdwT2hzelRoNHpfQUJ3dWxVUGZPMThZWi1hRHBnTUFRQTJwV2RTbUxQeXJ0OHBGci1TM1Foei1RWDBPLWNQVzBSMUcxTGlBQzFRemJsNndteDdKczRweUVVSTA3SHZBOWpkdFZJd0RZMHM1X2gwbnJZTkVZalRDRHl0WkN5djY0eW14X0NkYTRiemo3VHA5M3Q0SVpfTWc1TDNudG5wM3dqV3E5Wmd1VFhm?oc=5)
+
+2026-12-17
+
+Source: [www.marketscreener.com](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYUZodE1ycC1LVkFfQjlkeDNsTl9EcnVTYzU4dnJ5OEo0cVlaUFhJTVpPNTFWOVRqRm50QnZhdE1SSktvWUNYUE52b1BRRDhDcC1hSXNGTVhVQVBkdlRvLS1BVGlWUDNGT3FZLUNuenV4XzhqUGZLaUJRNmJHMm1QT2Q2dFBxbnA3RWEtZjlwbkRaMV80NC14X2NVSDFIZWRvRHRvNkNFaE5RT3FjYkNGckN3eWNLRUdwT2hzelRoNHpfQUJ3dWxVUGZPMThZWi1hRHBnTUFRQTJwV2RTbUxQeXJ0OHBGci1TM1Foei1RWDBPLWNQVzBSMUcxTGlBQzFRemJsNndteDdKczRweUVVSTA3SHZBOWpkdFZJd0RZMHM1X2gwbnJZTkVZalRDRHl0WkN5djY0eW14X0NkYTRiemo3VHA5M3Q0SVpfTWc1TDNudG5wM3dqV3E5Wmd1VFhm?oc=5)
+
+---
 
 ### [Drivers of the Chronic Rhinosinusitis With Nasal Polyps Market:](https://news.google.com/rss/articles/CBMinwFBVV95cUxOREEwV1d0dURpVzZ6SFE0Y3ZmaFJmNHZwR2RVZXluR2czWFd0RjRRU0pVc2hJT21mZ2dXYlBqRDUyOEItazc3dGttTXo4NnQyakRubXVTVHFrX0V1TlZHTjFyQ1Fvc3F4NDRpWFRpR3VLX1JNWFQxWlJEY01iREhIVVYyZlFySTc0R3hCcjNNT2ZwWE52enJac3hoWDFBTXM?oc=5)
 

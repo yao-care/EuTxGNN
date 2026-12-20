@@ -3,9 +3,9 @@ layout: default
 title: "kidney cancer (renal carcinoma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about kidney cancer (renal carcinoma). 10 articles, 1 related drugs."
+description: "Health news about kidney cancer (renal carcinoma). 16 articles, 1 related drugs."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # kidney cancer (renal carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about kidney cancer (renal carcinoma)?">
-<strong>kidney cancer (renal carcinoma)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>kidney cancer (renal carcinoma)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,61 @@ This page brings together the latest health news about “kidney cancer” and l
 </ul>
 </div>
 
-## Related News (10)
+## Related News (16)
+
+### [HIF-1α, CDK12 and Slug Linked to Kidney Cancer Progression](https://news.google.com/rss/articles/CBMikAFBVV95cUxQU0hwYnBTd081RlBoOEc1bzJDWERSNDREVjFKQU1qX1NHdjRtN3lpS3dNOGR6OTlXT0pnN3Y5THpXN04ydUo3dURJa0R5VWM1NGFFNV9WME9TMVV0YS1SUWE0ZzdVcnlhX0RjelVabjdNMzlMa3ppTGR6azVheGpILTQ3bFlxY3V5MXNzU3RXYWY?oc=5)
+
+2026-12-19
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQU0hwYnBTd081RlBoOEc1bzJDWERSNDREVjFKQU1qX1NHdjRtN3lpS3dNOGR6OTlXT0pnN3Y5THpXN04ydUo3dURJa0R5VWM1NGFFNV9WME9TMVV0YS1SUWE0ZzdVcnlhX0RjelVabjdNMzlMa3ppTGR6azVheGpILTQ3bFlxY3V5MXNzU3RXYWY?oc=5)
+
+---
+
+### [CCL8 Methylation Is Linked to Prognosis and Immune Signals in Kidney Cancer](https://news.google.com/rss/articles/CBMiogFBVV95cUxQeHRyLVUtWllCcnd0NEtMaGxQSkxSQWxSN3BLakE5N0RoTkRoSDhZWTRJRkxoSnlKck1XTVotQ2c4azBnd2dUOU52MFJfdFAxOFJfSnpDRXhDUWpFMEFFRl9XMjRnZFBEdkQxS0VyTmd5NFFqWFphVzJZZW5WbVBpZXRMV1VrUEkxUVJObGJjS1g3bTZTZTBpWWxUVnpacFAzMnc?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQeHRyLVUtWllCcnd0NEtMaGxQSkxSQWxSN3BLakE5N0RoTkRoSDhZWTRJRkxoSnlKck1XTVotQ2c4azBnd2dUOU52MFJfdFAxOFJfSnpDRXhDUWpFMEFFRl9XMjRnZFBEdkQxS0VyTmd5NFFqWFphVzJZZW5WbVBpZXRMV1VrUEkxUVJObGJjS1g3bTZTZTBpWWxUVnpacFAzMnc?oc=5)
+
+---
+
+### [In cell studies, NOL3 linked to renal cancer growth and T-cell suppression](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeUhFTGhaZWs4aEZzSFd6emtNcG8ySXhGVXU3SUt2dld6anBYVGkwX3BMWDllMEtfQ1FYajVWNE9JRW9NQkh6a3F5Y0FxSzhJMWN0eFlSYzZnN1NIMm95RTlwanE4M1RLRVJpUks1aXdJZU9zbUdwV1RpeG1MblIzLU00VTFSWmMwaHljNHYwNEJ6OVpUZ0Z2QXY5T3RXazg?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeUhFTGhaZWs4aEZzSFd6emtNcG8ySXhGVXU3SUt2dld6anBYVGkwX3BMWDllMEtfQ1FYajVWNE9JRW9NQkh6a3F5Y0FxSzhJMWN0eFlSYzZnN1NIMm95RTlwanE4M1RLRVJpUks1aXdJZU9zbUdwV1RpeG1MblIzLU00VTFSWmMwaHljNHYwNEJ6OVpUZ0Z2QXY5T3RXazg?oc=5)
+
+---
+
+### [Proteomics Maps Patient-Specific Drug Hypotheses in Two Kidney Cancer Subtypes](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYlhBd2l5OWk5Y25WbjY4dEdMV3hPRVRIY3hOOUVzMWRMTm1lTllMM1dMdVVRX3dfTkI1c3VZRHV2Z2hsUFBreGJodW5XLXdPUDdDNENpZGtQamtGUWhKVThvMGhuM3BhdVpLc3ZpZlVoNkFkbVZEcFdveEl2bVRSaHNUdjFvcGdYLVJ6dllBdkFRZTJFWUNYRFZqNnZOOWRjLUg5d0dB?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYlhBd2l5OWk5Y25WbjY4dEdMV3hPRVRIY3hOOUVzMWRMTm1lTllMM1dMdVVRX3dfTkI1c3VZRHV2Z2hsUFBreGJodW5XLXdPUDdDNENpZGtQamtGUWhKVThvMGhuM3BhdVpLc3ZpZlVoNkFkbVZEcFdveEl2bVRSaHNUdjFvcGdYLVJ6dllBdkFRZTJFWUNYRFZqNnZOOWRjLUg5d0dB?oc=5)
+
+---
+
+### [ASX 200 Telix Resubmits its US Kidney Cancer Imaging Application (ASX:TLX) - Kalkine Media](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYy1tQ0t3VjR1aXZ0YUtqTWE1ZDBLQzN5UUh4MzhISFZaQ1BGa1ZHcWNDYlhhRk16enNMRjIwVEFyZ3ZZMDYtRkNGOEFyNUgwcmJGblRtMDZNbnV2Ymh3Zk5VSDlCUl9DVllpTmJSVEV0T0tsVkNxOW5tMXhzd1NrMklzalRTcWFHamVQenN2cHNiR05DUzBtV2VaMF9SS3dSOUxGWHJNYXdjREdZYmVLVngzOVUyVFRC?oc=5)
+
+2026-12-16
+
+Source: [Kalkine Media](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYy1tQ0t3VjR1aXZ0YUtqTWE1ZDBLQzN5UUh4MzhISFZaQ1BGa1ZHcWNDYlhhRk16enNMRjIwVEFyZ3ZZMDYtRkNGOEFyNUgwcmJGblRtMDZNbnV2Ymh3Zk5VSDlCUl9DVllpTmJSVEV0T0tsVkNxOW5tMXhzd1NrMklzalRTcWFHamVQenN2cHNiR05DUzBtV2VaMF9SS3dSOUxGWHJNYXdjREdZYmVLVngzOVUyVFRC?oc=5)
+
+---
 
 ### [Serum Peptide Signal Distinguished Kidney Cancer From Benign Tumors](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWXl0bFZlblAyZ01DM2k3WFQ0RTdyTGZkcGhSbXNwU2VjMEdkODlQS25UbGRDOWtEalh4N0gxWjJrTkh2UlJOQ0dQYnhpdGJJYjhQS2tiQ09SdWFDMFM2d3lCNHFiSmktRUJlMDFhWGU3a0YxV0lSTE5JQXo2N1JjbnpNRXVMRURtZ0pVR2FmWHNSTTBTMVlB?oc=5)
 
 2026-12-16
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWXl0bFZlblAyZ01DM2k3WFQ0RTdyTGZkcGhSbXNwU2VjMEdkODlQS25UbGRDOWtEalh4N0gxWjJrTkh2UlJOQ0dQYnhpdGJJYjhQS2tiQ09SdWFDMFM2d3lCNHFiSmktRUJlMDFhWGU3a0YxV0lSTE5JQXo2N1JjbnpNRXVMRURtZ0pVR2FmWHNSTTBTMVlB?oc=5)
+
+---
+
+### [Telix Resubmits BLA For Zircaix In Detection Of Clear Cell Renal Carcinoma; FDA Decision In '27](https://news.google.com/rss/articles/CBMisgFBVV95cUxNV1J0ZUFKOVFLQUhBWnN3QmQ5ekp4bjlMQ0xMWHU3WmczZHZia2dYYWxHb0ZQY2FCdWNFd1dNYy05dXBhNkhVajJrNTRxV2tBdFgycGttbnA3YTA5V194LS1vV3dNZFM1M1FNM1ZWeUVGSF9ITzhtcTdmVXU0OWstS1JNN3RWQ1dxN0FtN2p4T3ZhbTR6UHZwbnVMUm9rSkNnUG1VYUlEVk1XZFNJWTZPVGdB?oc=5)
+
+2026-12-15
+
+Source: [Nasdaq](https://news.google.com/rss/articles/CBMisgFBVV95cUxNV1J0ZUFKOVFLQUhBWnN3QmQ5ekp4bjlMQ0xMWHU3WmczZHZia2dYYWxHb0ZQY2FCdWNFd1dNYy05dXBhNkhVajJrNTRxV2tBdFgycGttbnA3YTA5V194LS1vV3dNZFM1M1FNM1ZWeUVGSF9ITzhtcTdmVXU0OWstS1JNN3RWQ1dxN0FtN2p4T3ZhbTR6UHZwbnVMUm9rSkNnUG1VYUlEVk1XZFNJWTZPVGdB?oc=5)
 
 ---
 

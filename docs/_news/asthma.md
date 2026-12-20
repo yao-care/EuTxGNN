@@ -3,9 +3,9 @@ layout: default
 title: "asma (asthma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about asma (asthma). 18 articles, 3 related drugs."
+description: "Health news about asma (asthma). 19 articles, 3 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # asma (asthma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about asma (asthma)?">
-<strong>asma (asthma)</strong> currently has <strong>18 news articles</strong> and 3 related drugs.
+<strong>asma (asthma)</strong> currently has <strong>19 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “asma” and lists the 
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
 
 ### [Asthma drug linked to nightmares in children - The Telegraph](https://news.google.com/rss/articles/CBMikgFBVV95cUxPR29zenNMRC1UV3B3Rk9pTEZRbUJmQ2pNc2RGVlNjNEFJcGdXS21xSXNYMUwtWE5VVkpaalR5Mmd6QUVfcUJWMGtaaktGZ2lPMjJNSHBXTXhOX1lDNkRSaDBjMS1GZXRGbzRsRkY2em93bklyV05naHhOY0dySFFmYWpOcTJHeHQ5Yk5wUjJ1LTlaQQ?oc=5)
 
@@ -87,6 +87,14 @@ Source: [The Sun](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcElfeXlSd
 2026-12-15
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxOTWZ0TnluQjdSREJLdlNjZG1EV2VqWE5IWF9CWW5UOFp3SEd4aDhzaDdjblBuOEtHQXZ0UTh4dFU5ZU4zZkc4SHY0Q2RXbmpqU3VROURZOWRWNzF3QjE0aTlwTzF0enVjSkZyODZOSmN6ZHBjX1MzSDZVdS1jMThlQW9GR2pTd9IBiwFBVV95cUxQVzU1VHhsUVJJZ3daMUdDU1BBaExLSWQ1bkJMQWxuTlZUclRwWU5WbkswUllMZW9YYWJFNjhWMldjd09oMGROaGRYbkFmS19rVk9IQm5xR211VjRFQ0szSEt3YW80UmhESFR6bE05WGlvQmhIWTVaYXFWdTBYVXg4SllrSlRlb0NpUlBZ?oc=5)
+
+---
+
+### [Santiago Quirce calls for more efficient treatments for severe asthma and rhinosinusitis](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM2dqTnh6djYtRU82bDZ5ZlZHV2FHNi1fV2xURlBsR0RlUzFJeFZ3M0d1MUdMSHk4cUR4cjlLOF9QQnlNUmNJOG5fX0VKbF9jdlRaeXVuWmRTN1dEQjg0SURiZUhJREhTeTQ2MV9fWjUxSDFDNXpvd3FpdUNubmtwZEhjYTY5b083aXFmaFhkTGlRRi1OSWt1NkUwS0pzTW1sRUdsS0llSWNlWHpQLWpFU0R4c1hvOTA1ck5sWkh4cUhHZ9IBxwFBVV95cUxQcEQ1MXJ5VC1kczlRXy1KUGplS3V2RUY1X2ZOamNYTllsLW8wSEdRV0JYSU80blVaSXNPYnFyd1piOVhNS2Fud1pyTlU2WXZlQ3pBdk9zRG1xMVFDMy1UUnRUaFlRMXdGUHYwZVluYkZoSVAtOXJlUlIwcUswSDBTYkpFb29pZ3JySmF3Szh5cUZ2NENhVmNfN3RuMWU1bld4Y0ZlbFR1dWp4ZUFTOXFydEFoVmVuRHpndzVSWU5mRnhuVkUwZERj?oc=5)
+
+2026-12-14
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM2dqTnh6djYtRU82bDZ5ZlZHV2FHNi1fV2xURlBsR0RlUzFJeFZ3M0d1MUdMSHk4cUR4cjlLOF9QQnlNUmNJOG5fX0VKbF9jdlRaeXVuWmRTN1dEQjg0SURiZUhJREhTeTQ2MV9fWjUxSDFDNXpvd3FpdUNubmtwZEhjYTY5b083aXFmaFhkTGlRRi1OSWt1NkUwS0pzTW1sRUdsS0llSWNlWHpQLWpFU0R4c1hvOTA1ck5sWkh4cUhHZ9IBxwFBVV95cUxQcEQ1MXJ5VC1kczlRXy1KUGplS3V2RUY1X2ZOamNYTllsLW8wSEdRV0JYSU80blVaSXNPYnFyd1piOVhNS2Fud1pyTlU2WXZlQ3pBdk9zRG1xMVFDMy1UUnRUaFlRMXdGUHYwZVluYkZoSVAtOXJlUlIwcUswSDBTYkpFb29pZ3JySmF3Szh5cUZ2NENhVmNfN3RuMWU1bld4Y0ZlbFR1dWp4ZUFTOXFydEFoVmVuRHpndzVSWU5mRnhuVkUwZERj?oc=5)
 
 ---
 

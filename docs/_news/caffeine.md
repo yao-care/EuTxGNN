@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>29 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>30 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,14 +33,24 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <li>neuralgia</li>
 <li>glossodynia</li>
 <li>coccygodynia</li>
-<li>trigeminal autonomic cephalalgia</li>
+<li class="indication-matched">trigeminal autonomic cephalalgia<span class="indication-tag">📰 cluster headache</span></li>
 <li>vein disease</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (30)
+
+### [Cluster headache sufferer screams from the agonising pain - Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cluster headache</span>
+
+<span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
+
+---
 
 ### ['Blood clots developed after Moderna shot…': Witness makes explosive COVID vaccine injury claim - The Economic Times](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSy1zbE5uamIxR0p5MVdnTUl4VnF0QmZzT3d4Z0xkMk9nRmZVR085TUNtb3RDVk5sMkZPMkRrNGZVVTVzRE1RbHplZXU1Q21HbXZ0cml5NG5yeG5vZm1JcV9EaWlCYVJ4M3NIZFNlTkRHQWRLMGFSMmVTY2x1Skxidjd3bUpZcEJ1NHZiM0dYaGdGN08wRVpUWkVBUk5sUjBId2p3aXMyMm4yWWFyaXFSTmtySGVGam9iZHg2TzNjbU9RMzlEaVB1TjFVMU1PS2NuV1JUZ2hCNTJxWDFGVHZSQ3JFUHJ6WlFWOXRMX3JIcUxoalZwQkdJ?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pegvaliase. 3 predicted indications."
 permalink: /news/pegvaliase/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-19
 ---
 
 # Pegvaliase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Pegvaliase?">
-<strong>Pegvaliase</strong> currently has <strong>3 news articles</strong>, with 3 predicted indications.
+<strong>Pegvaliase</strong> currently has <strong>5 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ This page combines the AI-predicted indications for Pegvaliase with the latest h
 <p><a href="{{ '/drugs/pegvaliase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [UTMB's Erin Cooney: More Than Half of Her PKU Patients Are on Pegvaliase — and Not One Has Quit Over the Slow Start - BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ENkFpc2dDd0Nkdll6X2x0TEprRGVjaF9seGJDa1BLbXNUSWlkbHkxUmhoZ3dIZ3kwMEdTUF8yajNqMm04R3FQREtwcGpBRWlFUXRkcERUTzFKTkE?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Pegvaliase</span>
+
+<span class="news-basis">Link: “pegvaliase” → the news mentions this drug</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ENkFpc2dDd0Nkdll6X2x0TEprRGVjaF9seGJDa1BLbXNUSWlkbHkxUmhoZ3dIZ3kwMEdTUF8yajNqMm04R3FQREtwcGpBRWlFUXRkcERUTzFKTkE?oc=5)
+
+---
+
+### [Phenylketonuria (PKU), Cefalo: "Today it is possible to build a full and active life" - jiji press](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdjMyeFd6S2EwakxDc01GalBQVzB1LVVkcTdCRUNYb1pfNHJ2TkZfMEduazhZTDhETlVFQnA5TjFRdTloWVVaSXJsVzdsQnpzS0JwMmRPT3lwWDBsT0RWcTB2Z21LWmhQN1JVZTdDc3RNUXV1b2IxTjNmOTJBUmZNYXdaQUtwZk5VM0VlaTBzMTFNeWtWU0hQUk1UcUtMeVM1a0VB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">phenylketonuria</span>
+
+<span class="news-basis">Link: “phenylketonuria” → original (approved) indication</span>
+
+Source: [jiji press](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdjMyeFd6S2EwakxDc01GalBQVzB1LVVkcTdCRUNYb1pfNHJ2TkZfMEduazhZTDhETlVFQnA5TjFRdTloWVVaSXJsVzdsQnpzS0JwMmRPT3lwWDBsT0RWcTB2Z21LWmhQN1JVZTdDc3RNUXV1b2IxTjNmOTJBUmZNYXdaQUtwZk5VM0VlaTBzMTFNeWtWU0hQUk1UcUtMeVM1a0VB?oc=5)
+
+---
 
 ### [Learn the Connection Between Diabetes and Diabetic Retinopathy](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSWRMdkluelctV1hIQVZ6NlEyN1NsNXU5ODVvNF9hZ2daY1pPMmdTZGtWWTJsX1ozT1ljUmRXcDR0RE1BTzhSRUcwSGs5S25weWVTaUppYmxzOHlMcTRnZnNJSWlJTXVlWEFCWHZoYm8xYWhsWkRYTmVQbjJ4R0RFNGwxcG1aMGxRT3dIN0JEb0oxRFBvTWNoS0pzNHFRQWdwNnR1NGVxMmtrQVVkbFY5UXF2ZWxuVl9y0gG-AUFVX3lxTE96OWRZTUUtVXdhUGM4ZFFsWmdiQVNueTlXZ3NEMUtqXzQ4b1RCU01tSF9PcVpUcWd3bVVRWllHOS1KeGFlS0Fac1BlTnc0VnpldVRQT3ZnUWFkdW12RUJ2X1FENXdPbGJjWUcwNzZ4cnhEZFlFN3lNREJQOHlNaENDZnctMG1CWF9NM2ZWNGhzWjdGRnlzOVVyel96cUp4SWV5NHpvdFdaWTdKMzRWa3VPNWswYW9XdkhCeGw4ZUE?oc=5)
 

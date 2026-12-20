@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Denosumab. 2 predicted indications."
 permalink: /news/denosumab/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-19
 ---
 
 # Denosumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Denosumab?">
-<strong>Denosumab</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
+<strong>Denosumab</strong> currently has <strong>4 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Denosumab with the latest he
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Teva Broadens U.S. Access to Denosumab with Launch of Interchangeable Biosimilars PONLIMSI™ and DEGEVMA™](https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ3QxVVM5OXZDZWRCdnczdUZ0U3Z2cUNrZndpTVV1dnd3TzZUcEtVenFuZjc3OTRnNmtGZmxpWkF6ZjktSFRqWkRHWWxYNWFmMWlYZHdtZjJuZk8zSTg1TzNjTFlwbnV5RFJqMnJVYk9BVWo4alVpNjNJdGZydVFOcmd5MFlPLXhCd05Ybkd3SjFyZVp4MV9iQ1VWbjdCdXJjR3RnVlY5SkljUHhQYXFsMkxKcFdNajA2azRaaGlyaDRVbXJwNzJlVkUzeUQ?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Denosumab</span>
+
+<span class="news-basis">Link: “denosumab” → the news mentions this drug</span>
+
+Source: [Koreabizwire](https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ3QxVVM5OXZDZWRCdnczdUZ0U3Z2cUNrZndpTVV1dnd3TzZUcEtVenFuZjc3OTRnNmtGZmxpWkF6ZjktSFRqWkRHWWxYNWFmMWlYZHdtZjJuZk8zSTg1TzNjTFlwbnV5RFJqMnJVYk9BVWo4alVpNjNJdGZydVFOcmd5MFlPLXhCd05Ybkd3SjFyZVp4MV9iQ1VWbjdCdXJjR3RnVlY5SkljUHhQYXFsMkxKcFdNajA2azRaaGlyaDRVbXJwNzJlVkUzeUQ?oc=5)
+
+---
 
 ### [Learn the Connection Between Diabetes and Diabetic Retinopathy](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSWRMdkluelctV1hIQVZ6NlEyN1NsNXU5ODVvNF9hZ2daY1pPMmdTZGtWWTJsX1ozT1ljUmRXcDR0RE1BTzhSRUcwSGs5S25weWVTaUppYmxzOHlMcTRnZnNJSWlJTXVlWEFCWHZoYm8xYWhsWkRYTmVQbjJ4R0RFNGwxcG1aMGxRT3dIN0JEb0oxRFBvTWNoS0pzNHFRQWdwNnR1NGVxMmtrQVVkbFY5UXF2ZWxuVl9y0gG-AUFVX3lxTE96OWRZTUUtVXdhUGM4ZFFsWmdiQVNueTlXZ3NEMUtqXzQ4b1RCU01tSF9PcVpUcWd3bVVRWllHOS1KeGFlS0Fac1BlTnc0VnpldVRQT3ZnUWFkdW12RUJ2X1FENXdPbGJjWUcwNzZ4cnhEZFlFN3lNREJQOHlNaENDZnctMG1CWF9NM2ZWNGhzWjdGRnlzOVVyel96cUp4SWV5NHpvdFdaWTdKMzRWa3VPNWswYW9XdkhCeGw4ZUE?oc=5)
 

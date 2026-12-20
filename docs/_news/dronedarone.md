@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Dronedarone News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 
 ## Related News (50)
 
+### [A medical prior-guided multimodal fusion framework for predicting early neurological deterioration after acute ischemic stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oTmVubGxNYjZvaURpTks5YUI5RHQ4TlRGMG1ubDlENlhBNks0bi1aSTNTN1hCZUFaYVd2NHpJS0hxVEliQk9mNUp0ZFhlNEg4NnZiVjVBX1FwU01XQ2dZ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oTmVubGxNYjZvaURpTks5YUI5RHQ4TlRGMG1ubDlENlhBNks0bi1aSTNTN1hCZUFaYVd2NHpJS0hxVEliQk9mNUp0ZFhlNEg4NnZiVjVBX1FwU01XQ2dZ?oc=5)
+
+---
+
 ### [La gripe también amenaza al corazón: multiplica por diez el riesgo de sufrir un infarto - Libertad Digital](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTmVST2hPaFRZYTNHU3dCTnFHRlA3Q1dpeUdrWExTNXlCMGE5WlZ0c2NvWWR2QUF2d3g4V2ZoWEJTOTl1VlJUVnp4eEJlQjI0dVUxTnV5dUx5dkpocnRSLTVqeDIwaWlaMWJ5Wk5ORHVSZ1l3NmFZNkRyUnI5MnB0NTBsc1psNEVXZDV3ZnlPWjZ0ZFRjY2JmSGQwa0dpekFKRW5VaVI2ZzJIaHRVV2xvd1VqZkZVLW5NMHRnVy1hNUVIcFN0ZTF0RWl2cXpvdm9XSmp0TktVQ25TUEY2LTA1VU5SWkZ1cXlHQ2oxMlRDcmdBbG1BNWfSAYACQVVfeXFMTTlCWDhFTDNuUmIxaWZxOXJuSUVmZUZRTHlQYXZ2NDBUd3hQb2ppc2RaNEZrOTJ2dWNGNlU2SkJRYUx5VTdUQWUxTkZZWHpGT3BYSHJPbE1LT2p1X1Y2QTZsM0NiQkVJSHR5QUNXZVNTdS1CaWZkNGEzdWV3WV9kU1h4NnJVVFp5NWdNYTg3Mm1NWlRPQVRPN1NxajVQaVUyVXFPNHJFb3BHb1ZXS0d3SGVnTk50YmtJbVNGZDVqb1ZheWwydlZpRXdfc2E1bkVDeEtPa3B6bGh5VHhtRmVBNUhnS3RwU1Q4bi1CTmVTZFVReDRTNGstcE1lUTZwc0JMdg?oc=5)
 
 2026-12-19 <span class="news-indication-tag">ictus</span>
@@ -53,6 +63,36 @@ Source: [Libertad Digital](https://news.google.com/rss/articles/CBMi9gFBVV95cUxP
 
 ---
 
+### [Ictus, formaggi, muesli e frutta essiccata: cosa rivela lo studio genetico su 32 abitudini alimentari](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQR21CRkFOWGtGWnAzdGI5emRVa1dnODJUcC1kVDlqTExVbTJ4VzNnbHBYUVUyOEwySmtkZGplRjF4YVdRd2RPOXBfUG5PN3J0Wlg3U0hOd2RtZ1lLQ2tHZW1YNjZLSVZWUk9jUUxRMVdrWVZxTE5zbFVVZldRLTZDdzZVMTlrWGdCaGhWZkNyYXJGWXpLOVJ6aHVmMTVNZkltaXQxazR5SUxFYUltYkNxLUgwU01KMW0wVzF0cjhBU3RraGhPVEhxMzRnR3l2MXM1aXhnVWlXamNCcXhOQXdRd3lubGdwZUVJOHZWMkRiWQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQR21CRkFOWGtGWnAzdGI5emRVa1dnODJUcC1kVDlqTExVbTJ4VzNnbHBYUVUyOEwySmtkZGplRjF4YVdRd2RPOXBfUG5PN3J0Wlg3U0hOd2RtZ1lLQ2tHZW1YNjZLSVZWUk9jUUxRMVdrWVZxTE5zbFVVZldRLTZDdzZVMTlrWGdCaGhWZkNyYXJGWXpLOVJ6aHVmMTVNZkltaXQxazR5SUxFYUltYkNxLUgwU01KMW0wVzF0cjhBU3RraGhPVEhxMzRnR3l2MXM1aXhnVWlXamNCcXhOQXdRd3lubGdwZUVJOHZWMkRiWQ?oc=5)
+
+---
+
+### [Los médicos advierten: la gripe puede multiplicar por diez el riesgo de infarto o ictus - El Debate](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ2U3VzVjUkFIREVDZUhVWU5Bd01zaHZrU2NKN0lQQlJRcXoxLTlZR1A0RkVnLTFwa3dwMjl6Q3Y4ZThjal9MOTlyYkRmY0RycEhzYXlBd1JxS0x6QUc3MzQ0akNSYTFvYkVEX0ZXeWFkQnUwX1JqZDJzUkhtb05nZFNUcE5xUWJOaHVIaEt0XzFhS2xYdXFldE9lTjZ5cmZyNk5uWVcySGZ1bDF3S0k3UkVWM3hPVk1BRFdySVI1ZHpMRFNjWldRZGtNa004bTZrUVh30gHYAUFVX3lxTE1OS0VPQ0dIb05BcmF5ekV2ek1HWDlRdjZGdXBJTU5LX3MxdXNWWjhUVDFVS0pGQXRNczVJb1BMZjZOeEtDYUlqclVyOTBWY1FKS0lDaTVWQnFxUlg1Y2hDQ3ZrRWxEeDV0VWRXanpNN05qYm1yWWNlMmE2bkY3S0loVFp5LVhjZDBxNjlGcHZvOVFXUDhUNlZOSlN0cWdPTlRBLXJJZEt6cmRibHdTMDRzNFB4bXFqSmdMT3Q3Wks3Ni15cHVQbURvWFRHZHE5Y21FWTZQUVZVTw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [El Debate](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ2U3VzVjUkFIREVDZUhVWU5Bd01zaHZrU2NKN0lQQlJRcXoxLTlZR1A0RkVnLTFwa3dwMjl6Q3Y4ZThjal9MOTlyYkRmY0RycEhzYXlBd1JxS0x6QUc3MzQ0akNSYTFvYkVEX0ZXeWFkQnUwX1JqZDJzUkhtb05nZFNUcE5xUWJOaHVIaEt0XzFhS2xYdXFldE9lTjZ5cmZyNk5uWVcySGZ1bDF3S0k3UkVWM3hPVk1BRFdySVI1ZHpMRFNjWldRZGtNa004bTZrUVh30gHYAUFVX3lxTE1OS0VPQ0dIb05BcmF5ekV2ek1HWDlRdjZGdXBJTU5LX3MxdXNWWjhUVDFVS0pGQXRNczVJb1BMZjZOeEtDYUlqclVyOTBWY1FKS0lDaTVWQnFxUlg1Y2hDQ3ZrRWxEeDV0VWRXanpNN05qYm1yWWNlMmE2bkY3S0loVFp5LVhjZDBxNjlGcHZvOVFXUDhUNlZOSlN0cWdPTlRBLXJJZEt6cmRibHdTMDRzNFB4bXFqSmdMT3Q3Wks3Ni15cHVQbURvWFRHZHE5Y21FWTZQUVZVTw?oc=5)
+
+---
+
+### [Review Proposes Glymphatic Dysfunction May Link VBD and Stroke](https://news.google.com/rss/articles/CBMikAFBVV95cUxNM3NnT1RxY1V4UWR2RWpCaUt5YkhuUDB1WENvZzdEZ09nZml3djNkVW43TE9ySWNCNzBUbTFPaEJtM1RHM2NwOXItRmJlRExqUHoyV0pMOHhiRWl4ZnpXQTFWTWRFdUM5OXJZNmxYTXF1ckp4VXFla1RJdkJESDdjbGw0dWZzaVVBbnFYY1o0RGg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxNM3NnT1RxY1V4UWR2RWpCaUt5YkhuUDB1WENvZzdEZ09nZml3djNkVW43TE9ySWNCNzBUbTFPaEJtM1RHM2NwOXItRmJlRExqUHoyV0pMOHhiRWl4ZnpXQTFWTWRFdUM5OXJZNmxYTXF1ckp4VXFla1RJdkJESDdjbGw0dWZzaVVBbnFYY1o0RGg?oc=5)
+
+---
+
 ### [Herpes Zoster (fuoco di Sant'Antonio), i cardiologi: vaccinarsi per proteggere anche il cuore - Corriere della Sera](https://news.google.com/rss/articles/CBMimgJBVV95cUxPN2tIbjZoeUZ5X3V5ZnRXM1BNYzl4a0M4MEZGWGxDRzlzS2NiNzVISk9lZTFzUFppVjZUcS1Kd1d2S1ZhcXhKMFlleENGVzl0QmJmaENCbDRuaWUxUmtSaFpBSWNDbVZNRVdSbWNfNlhNRXNRTVFEaVRRVVpBVVBvSm9WUlRReVAzamprdG5qa2Nld01xRHFReWlLM0VvMjBQOWpxZjN5bFY0R1pBaXFkSkg5NmtYTTd5aXQ2S24yUk5LTEVBTl9KVThvdXZJdkVSd3RPOU1zMVFjM29LZmNGcnZDelZ6X2QtUVRhZ1h6WnJsYVFnRXVETnlGSFI1MlowaVhoT3hvZnhZWnRnZWo3TDVYTWNueHVBOXfSAZ8CQVVfeXFMUDRTa09BU0RGQUR6SGlvM2FvQTdVM2VvZTdXaE5OWnVvVFUyUWxfSTVhSEF0QjVXWE9iekZ6TVhHdDhHS280WUpBaWNuZldObDNkNFY1cVNQdUF3MDhiem5XcVdtOHQ3cU9GVUtjdy0xNFN6anBMbWpGYnV6YkxodTNoQUVvVV9oRE5FRWplOHB6ZmJaaWhqWXlBTGNDV2VPa3ozdjM5T2N2OEk4NWRzWkpBS3FmSlNpT1FvUzVPZ2REaXRmckY3OVBxMW9YY0J1SmlZdFh1eXlac1V2SzY2dHRrSm1rMkFWY2RnUUFHUjBYVGRITG41WUMwcnZ3MGE1TFdIT3hCb0RSdHp6d2tmaldRN0ZfTjVUejdYS3lrX0U?oc=5)
 
 2026-12-18 <span class="news-indication-tag">ictus</span>
@@ -60,16 +100,6 @@ Source: [Libertad Digital](https://news.google.com/rss/articles/CBMi9gFBVV95cUxP
 <span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMimgJBVV95cUxPN2tIbjZoeUZ5X3V5ZnRXM1BNYzl4a0M4MEZGWGxDRzlzS2NiNzVISk9lZTFzUFppVjZUcS1Kd1d2S1ZhcXhKMFlleENGVzl0QmJmaENCbDRuaWUxUmtSaFpBSWNDbVZNRVdSbWNfNlhNRXNRTVFEaVRRVVpBVVBvSm9WUlRReVAzamprdG5qa2Nld01xRHFReWlLM0VvMjBQOWpxZjN5bFY0R1pBaXFkSkg5NmtYTTd5aXQ2S24yUk5LTEVBTl9KVThvdXZJdkVSd3RPOU1zMVFjM29LZmNGcnZDelZ6X2QtUVRhZ1h6WnJsYVFnRXVETnlGSFI1MlowaVhoT3hvZnhZWnRnZWo3TDVYTWNueHVBOXfSAZ8CQVVfeXFMUDRTa09BU0RGQUR6SGlvM2FvQTdVM2VvZTdXaE5OWnVvVFUyUWxfSTVhSEF0QjVXWE9iekZ6TVhHdDhHS280WUpBaWNuZldObDNkNFY1cVNQdUF3MDhiem5XcVdtOHQ3cU9GVUtjdy0xNFN6anBMbWpGYnV6YkxodTNoQUVvVV9oRE5FRWplOHB6ZmJaaWhqWXlBTGNDV2VPa3ozdjM5T2N2OEk4NWRzWkpBS3FmSlNpT1FvUzVPZ2REaXRmckY3OVBxMW9YY0J1SmlZdFh1eXlac1V2SzY2dHRrSm1rMkFWY2RnUUFHUjBYVGRITG41WUMwcnZ3MGE1TFdIT3hCb0RSdHp6d2tmaldRN0ZfTjVUejdYS3lrX0U?oc=5)
-
----
-
-### [Seien Sie während längerer Perioden mit starker Kälte wachsam gegenüber gefährlichen Krankheiten.](https://news.google.com/rss/articles/CBMifkFVX3lxTE9xMlNvclFOWTdoQ1l5NUtVU3hTbVlDVE9TckhDZElqZEVobnZqbmh0aURMMkRuY3hHMWt0UjY5ODB3VmtrODh4WlJGSTZuS1R4MDV4NnFtOHVfRS16MGZ4UWcyM25PelFHenJDdUx3eHNUclE4Wnc0eWtlTkkxUQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">Schlaganfall</span>
-
-<span class="news-basis">Link: “Schlaganfall” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE9xMlNvclFOWTdoQ1l5NUtVU3hTbVlDVE9TckhDZElqZEVobnZqbmh0aURMMkRuY3hHMWt0UjY5ODB3VmtrODh4WlJGSTZuS1R4MDV4NnFtOHVfRS16MGZ4UWcyM25PelFHenJDdUx3eHNUclE4Wnc0eWtlTkkxUQ?oc=5)
 
 ---
 
@@ -140,6 +170,16 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxOVU
 <span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [GNDiario](https://news.google.com/rss/articles/CBMibkFVX3lxTE5EOFBncWJudzQtUGJfSE80QkpZQW85bi0yNDZXRjIzRkpPMU5zd0FQdHVLenRjSE1wcC1LMTJnd0Z4WTlTSklJVzh3d19TUUpzRUVqdkN5QTBHTjY4djdOZXh6a0JzLWVYS05KS3Nn?oc=5)
+
+---
+
+### [Prognostic Significance of Early Blood Pressure Variability Patterns Following Mechanical Thrombectomy for Acute Ischemic Stroke: A Systematic Review and Meta-Analysis With Time-Window and Hypertension-Related Analyses](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
 
 ---
 
@@ -253,13 +293,13 @@ Source: [Kalinga TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSDg2c0
 
 ---
 
-### [What is holiday heart syndrome? - USA Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxOYmFweHVpRmlyUTdRNklmVENJSlhZMFN5TTMwWmNuMkdvdzFKSG9FbjhBODVWVnhuWHFCSTVyaE5sdXBHS2FiNW90eFh3Qy1xVjZxX0RDRG84b3JPdGgxcF9lUDVpTE9CN2Jvb1lhS21yYjlwSDBselc2YjdiTDJHc2xCaDhNLWJsY0dBcFU0UUNlQUJ2TnRkUngyNA?oc=5)
+### [Severe Headache at 20 Leads to Stroke From Rare Cerebral Venous Sinus Thrombosis](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVZtbm8tN3JCSzE4dGV3bWFTWmZicDRqUmcydGNiZmU3TW9oQzFXdGU5alpZcjRrNjRmWnVjVU5vZ3E5OE05ZU41dS1FTUJSX2Vfa1ZlNFZMXzhqZnZOaXdHeUZBNVgwNkNWa3hBRW5QSlNKR2FWVGJyRUZfUmN4bXZXaldVU0lmTHc?oc=5)
 
-2026-12-15 <span class="news-indication-tag">stroke</span>
+2026-12-16 <span class="news-indication-tag">stroke</span>
 
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
-Source: [USA Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxOYmFweHVpRmlyUTdRNklmVENJSlhZMFN5TTMwWmNuMkdvdzFKSG9FbjhBODVWVnhuWHFCSTVyaE5sdXBHS2FiNW90eFh3Qy1xVjZxX0RDRG84b3JPdGgxcF9lUDVpTE9CN2Jvb1lhS21yYjlwSDBselc2YjdiTDJHc2xCaDhNLWJsY0dBcFU0UUNlQUJ2TnRkUngyNA?oc=5)
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVZtbm8tN3JCSzE4dGV3bWFTWmZicDRqUmcydGNiZmU3TW9oQzFXdGU5alpZcjRrNjRmWnVjVU5vZ3E5OE05ZU41dS1FTUJSX2Vfa1ZlNFZMXzhqZnZOaXdHeUZBNVgwNkNWa3hBRW5QSlNKR2FWVGJyRUZfUmN4bXZXaldVU0lmTHc?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMirAJBVV95c
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMie0FVX3lxTE1BbW9lOC1DUnVTemhHejh3MnVhQXRGUExEUE56VWg1QU5JOGZ5X2c1QzJSMWk0NTBhcDEwdHItcUdmOXpBUzBjRUJxMjVwN2pNVUpfanliNnFjYWVuMnVoaVR3aHp5T19oaUtpZXdSdHVFbjJ1Vmtnb0M1RdIBgAFBVV95cUxNa2dxdjE3RUZySmNqandhdkhzQ2psamltZVpTRmdPbU5wS2haY2Q4N0dlYWNnMWdCaTNaY0FqQ3BpZXk1elQ4U0dFMGlpR3ZWWlQ3VWg5QWphZ1E5enJsdFdSODRHOEhtWVZENEc2Y19SMlpSUHhtOFVNczBMQmVWdw?oc=5)
-
----
-
-### [BBC doctor's 3am stroke advice after teen's holiday nightmare - Cambridge News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd0VISTBnNjRvTFlBQ1Y5ek9iRDB5S3pXVF9xWkdEVlEwMm5qTnZIOHpLeWVLYlRwbTFkYnZId1ZZdk1CbGI2SjRHaWs2LUx2UFNpYWM1dGJ3Q0kyV0NLRHhQZGxtMjZiNXU2eTNBSGQ4bWR2V2w1MnJ0N2U5R0xqSTNKaWRBR3JZc2Rj?oc=5)
-
-2026-12-11 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Cambridge News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd0VISTBnNjRvTFlBQ1Y5ek9iRDB5S3pXVF9xWkdEVlEwMm5qTnZIOHpLeWVLYlRwbTFkYnZId1ZZdk1CbGI2SjRHaWs2LUx2UFNpYWM1dGJ3Q0kyV0NLRHhQZGxtMjZiNXU2eTNBSGQ4bWR2V2w1MnJ0N2U5R0xqSTNKaWRBR3JZc2Rj?oc=5)
-
----
-
-### [„Das würde ich jedes Jahr machen lassen“ – der Anti-Schlaganfall-Plan ab 30](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZi1KTWhqM2NtUzFGZi1LV09zZUc1ZzlldHFBMjI4TmxFd3RCbW0zNk00TC1oYktRWlU0cl81SkRoNHpFWDFmc0lyMEZGR0xfSU4yS1ZQaVV5a3JtamdSSWlLbHlGTUpmeVFSRVpHOWlZRWQwYkVhRXREb2dsNUV2TmVBMmhrVmUzWFlnRndNWU5vb0ZhSmFobVE5SHVYQTQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">Schlaganfall</span>
-
-<span class="news-basis">Link: “Schlaganfall” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [FOCUS+](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZi1KTWhqM2NtUzFGZi1LV09zZUc1ZzlldHFBMjI4TmxFd3RCbW0zNk00TC1oYktRWlU0cl81SkRoNHpFWDFmc0lyMEZGR0xfSU4yS1ZQaVV5a3JtamdSSWlLbHlGTUpmeVFSRVpHOWlZRWQwYkVhRXREb2dsNUV2TmVBMmhrVmUzWFlnRndNWU5vb0ZhSmFobVE5SHVYQTQ?oc=5)
-
----
-
-### [Lipoproteina(a) alta, ridurla non basta a prevenire l’infarto: cosa deve sapere il medico](https://news.google.com/rss/articles/CBMixgFBVV95cUxNa2J6VmU1S2pGSE9lY1BNbEl6YjMxMmQ5R29vWFpFY3RCcy1YbkpnT1BnZFk0LUlQRzhVQmVPd0dRRWxzb0RZVktxMERNMWxKdUZhZ0ZvMkNkUVZkWHV2bGNBT3N1aGY3dDFHdjcyU0tCdXhIb3ZxdUhPZkNER1o1OU5xRElydEVzS1l1Q0xMSXBjNDVVVFZtM3B0M2VxYVZLV29VYjJpY0dOdTJvaHZYZGU3dlB4N3BNWGxiX0h5aVlzY3BvbHc?oc=5)
-
-2026-12-11 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [DottNet](https://news.google.com/rss/articles/CBMixgFBVV95cUxNa2J6VmU1S2pGSE9lY1BNbEl6YjMxMmQ5R29vWFpFY3RCcy1YbkpnT1BnZFk0LUlQRzhVQmVPd0dRRWxzb0RZVktxMERNMWxKdUZhZ0ZvMkNkUVZkWHV2bGNBT3N1aGY3dDFHdjcyU0tCdXhIb3ZxdUhPZkNER1o1OU5xRElydEVzS1l1Q0xMSXBjNDVVVFZtM3B0M2VxYVZLV29VYjJpY0dOdTJvaHZYZGU3dlB4N3BNWGxiX0h5aVlzY3BvbHc?oc=5)
-
----
-
-### [Petition · Scan First, Don't Dismiss: Fix Stroke Protocols in Queensland Emergency Departments - Australia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTVMVnVoN2thMzVSakFzdjhONVc2d3A2d0F5eDVCNG9kVHlQSGlCWUJ6dUtYX2g1eFNhZVpibEI1UVM0aURVUGVHRGNJZ2JhNlFnQzc2S0x2bEJDWFZFOWhEZ1lDU1BSREN0NW5iUU1QZ05DY3pOaGk5bWZHcFBxaTdreC0zTEZ4Zk5WaHc4S25SN2xsNUhfaXVKYXVBWlBoTXBmQ0lUd083QQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Change.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTVMVnVoN2thMzVSakFzdjhONVc2d3A2d0F5eDVCNG9kVHlQSGlCWUJ6dUtYX2g1eFNhZVpibEI1UVM0aURVUGVHRGNJZ2JhNlFnQzc2S0x2bEJDWFZFOWhEZ1lDU1BSREN0NW5iUU1QZ05DY3pOaGk5bWZHcFBxaTdreC0zTEZ4Zk5WaHc4S25SN2xsNUhfaXVKYXVBWlBoTXBmQ0lUd083QQ?oc=5)
 
 ---
 

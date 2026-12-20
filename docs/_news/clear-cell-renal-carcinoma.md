@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ccRCC (clear cell renal carcinoma) News"
+title: "clear cell renal cell carcinoma (clear cell renal carcinoma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about ccRCC (clear cell renal carcinoma). 8 articles, 2 related drugs."
+description: "Health news about clear cell renal cell carcinoma (clear cell renal carcinoma). 10 articles, 2 related drugs."
 permalink: /news/clear-cell-renal-carcinoma/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
-# ccRCC (clear cell renal carcinoma) News
+# clear cell renal cell carcinoma (clear cell renal carcinoma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about ccRCC (clear cell renal carcinoma)?">
-<strong>ccRCC (clear cell renal carcinoma)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about clear cell renal cell carcinoma (clear cell renal carcinoma)?">
+<strong>clear cell renal cell carcinoma (clear cell renal carcinoma)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “ccRCC” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “clear cell renal cell carcinoma” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,13 +31,29 @@ This page brings together the latest health news about “ccRCC” and lists the
 </ul>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [TCF7L2-driven transcriptional programs integrate ferroptosis resistance and immunosuppression in clear cell renal cell carcinoma](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KanpybmNHdmlVMFVBUnJIUEc3WHdyU3ZwcUJoV2h4YjJZd0NEZVdib1RSYVF1SFVuWXVqeFgwbjZEMjFsdkYtTVV6R291UTlGS2RLZGpjNTB2SlI4ZU53?oc=5)
+
+2026-12-18
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KanpybmNHdmlVMFVBUnJIUEc3WHdyU3ZwcUJoV2h4YjJZd0NEZVdib1RSYVF1SFVuWXVqeFgwbjZEMjFsdkYtTVV6R291UTlGS2RLZGpjNTB2SlI4ZU53?oc=5)
+
+---
 
 ### [PTTG1 Knockdown Slows ccRCC Cell Growth in Laboratory Studies](https://news.google.com/rss/articles/CBMijwFBVV95cUxOdTVreXhual9ESUJkczRZczVId0prNHQ3SkpadXJ1MXo2RDZOQzMzTDJEMVNZaExHQTc1Nm1BNm5hdjNCV0lrQkJrN3B4MmUwUkFQZExGM2U4LUdHbkpLdDlWMDV4akpRbm51MVpTM21QNHVMTFo0U2JrMnhCTW1fRGNOVUs3Zm01WmNEdHBNbw?oc=5)
 
 2026-12-16
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxOdTVreXhual9ESUJkczRZczVId0prNHQ3SkpadXJ1MXo2RDZOQzMzTDJEMVNZaExHQTc1Nm1BNm5hdjNCV0lrQkJrN3B4MmUwUkFQZExGM2U4LUdHbkpLdDlWMDV4akpRbm51MVpTM21QNHVMTFo0U2JrMnhCTW1fRGNOVUs3Zm01WmNEdHBNbw?oc=5)
+
+---
+
+### [Telix Resubmits BLA For Zircaix In Detection Of Clear Cell Renal Carcinoma; FDA Decision In '27](https://news.google.com/rss/articles/CBMisgFBVV95cUxNV1J0ZUFKOVFLQUhBWnN3QmQ5ekp4bjlMQ0xMWHU3WmczZHZia2dYYWxHb0ZQY2FCdWNFd1dNYy05dXBhNkhVajJrNTRxV2tBdFgycGttbnA3YTA5V194LS1vV3dNZFM1M1FNM1ZWeUVGSF9ITzhtcTdmVXU0OWstS1JNN3RWQ1dxN0FtN2p4T3ZhbTR6UHZwbnVMUm9rSkNnUG1VYUlEVk1XZFNJWTZPVGdB?oc=5)
+
+2026-12-15
+
+Source: [Nasdaq](https://news.google.com/rss/articles/CBMisgFBVV95cUxNV1J0ZUFKOVFLQUhBWnN3QmQ5ekp4bjlMQ0xMWHU3WmczZHZia2dYYWxHb0ZQY2FCdWNFd1dNYy05dXBhNkhVajJrNTRxV2tBdFgycGttbnA3YTA5V194LS1vV3dNZFM1M1FNM1ZWeUVGSF9ITzhtcTdmVXU0OWstS1JNN3RWQ1dxN0FtN2p4T3ZhbTR6UHZwbnVMUm9rSkNnUG1VYUlEVk1XZFNJWTZPVGdB?oc=5)
 
 ---
 
