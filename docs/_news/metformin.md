@@ -39,6 +39,36 @@ This page combines the AI-predicted indications for Metformin with the latest he
 
 ## Related News (50)
 
+### [Diabete e proteine: se stimolano l’insulina senza alzare la glicemia, conviene mangiarne di più?](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQnRmTkt4TVROYVNyYXF2SEZ4S1RnTEdZMzRzbE1NZUU3anlTeW5hdnZ1cjZEZGRzVnhRQXA4T0lpWElPRWNhaU4xUmgxalM5Q1ZMc1FtWWtNMGhOSWt1TzJaV3FXTDJWSkRwYVFwTjdteEtLV2JsM1ZGQzFMTTlSRjNRcFlWTHRoNjJiMkZqc2FUdDUwMU5LNDdjdFoyWE84bENoMGo2QmdlS0hVa0o3SWhZUGpnWVd4LTc1UWlZWk12UlpSRkYxZ19fLXVhbDV4SEc0d3pCdTZnQ2I3ZVhsMnAxV1hYaW8?oc=5)
+
+2026-12-20 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQnRmTkt4TVROYVNyYXF2SEZ4S1RnTEdZMzRzbE1NZUU3anlTeW5hdnZ1cjZEZGRzVnhRQXA4T0lpWElPRWNhaU4xUmgxalM5Q1ZMc1FtWWtNMGhOSWt1TzJaV3FXTDJWSkRwYVFwTjdteEtLV2JsM1ZGQzFMTTlSRjNRcFlWTHRoNjJiMkZqc2FUdDUwMU5LNDdjdFoyWE84bENoMGo2QmdlS0hVa0o3SWhZUGpnWVd4LTc1UWlZWk12UlpSRkYxZ19fLXVhbDV4SEc0d3pCdTZnQ2I3ZVhsMnAxV1hYaW8?oc=5)
+
+---
+
+### [Fegato grasso, se il girovita cambia e gli esami no: cosa raccontano i due numeri sul rischio per cuore e diabete](https://news.google.com/rss/articles/CBMigAJBVV95cUxOMklNVEMyZXFuTFkwUXozcXd0Z0JZb1NLeTBjX3U2bDRUQnlvVmp2U1ZFZUxKTW9sc2xkQzUyOG1FWGdjb25QNVlTY25CLWwxN3BudV9odzlKell2VWd4Y2s2RlppX1JVdENjeUNTa0x4S2pRaE80NkFScU5NLU9scGczWGRFU2FSX0pUWnRXTDVMeXQ5UlZuZ2U2R2VuTVU1YU04NE8tZVZXallYcENBWGE1RTY3RG1qcG5jbFFSVWlHUXUxX3MwcGVEU2ViWkVaOURUMFFnX1hOdFMwdUZKMlJIRjlJcVdGWDJfMFRlN0x2R2tKbnhfYnBCNllyY1Yy?oc=5)
+
+2026-12-20 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMigAJBVV95cUxOMklNVEMyZXFuTFkwUXozcXd0Z0JZb1NLeTBjX3U2bDRUQnlvVmp2U1ZFZUxKTW9sc2xkQzUyOG1FWGdjb25QNVlTY25CLWwxN3BudV9odzlKell2VWd4Y2s2RlppX1JVdENjeUNTa0x4S2pRaE80NkFScU5NLU9scGczWGRFU2FSX0pUWnRXTDVMeXQ5UlZuZ2U2R2VuTVU1YU04NE8tZVZXallYcENBWGE1RTY3RG1qcG5jbFFSVWlHUXUxX3MwcGVEU2ViWkVaOURUMFFnX1hOdFMwdUZKMlJIRjlJcVdGWDJfMFRlN0x2R2tKbnhfYnBCNllyY1Yy?oc=5)
+
+---
+
+### [High-Dose Ozempic Pill Approved for Diabetes - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5)
+
+2026-12-20 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5)
+
+---
+
 ### [Experts warn of blood sugar’s hidden toll on the brain - Punch Newspapers](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qWkgxMEE0VFE3cTN2MEFjcWtVTEpYTTlldmo3YkRjdnVINlhjZzVLZEkxblNhQUFZdG4yMVRRUXpwdWxuWWhBZFp4cFdKU1hSdUxzVFZyVk1SdUFGU1RjYjR3cjY0Mm9jaE5SblBOY3dCbzFtYWR2ZG9lV1NpWEk?oc=5)
 
 2026-12-20 <span class="news-indication-tag">diabetes</span>
@@ -506,36 +536,6 @@ Source: [Pulse 2.0](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQmoxQXR
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Diabetes News Media AG](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWk0wdXo2RTlkekJzNU1XOHRTR0FTc196WWc1SnZnQnBTdFJWRDVrRzg1VmtiVUZ2S0lOdjg5dFpybHV6OUR2YU5vWVczVUdPYmJjNllHZ1JuQU5xU3R0RkVwclBlVC04bUpCZWNIT2hyRFpfSVRqcjZERlY5dzAtVGJGX0w5bUptVC1qY2JaRXJ6WFFzUEp5cFFjQ3RLVkln?oc=5)
-
----
-
-### [Adrenocorticotropic Hormone (ACTH)-Independent Cushing Syndrome Presenting as Difficult-To-Control Type 2 Diabetes](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLU9Bd3RmRmVEenVyNkRkdl9qa1hieHBVamVYaERmX2RvLWJUb3haLUczY3hENnZOc1VzUWwzUkxia1VQOFQxVF9JM3JFMG00ODhuN1F3YkRab0ExTHNyeTZZaVREUjNxcXhoaEVoRU9ZZnNDWEQybVNQUjZRaVQ0SW9QWGsxVVF4WGNWblpHeFpTcWlOdXB3Y0t5X3dlT21CWmZ2Qjg3R3F3OGZldHNNRkRhdS05Y1prMEdRUVhCeWtBUzNYQlljSXBkOGFBNzFaelIxaUN4bWt5cHFXSGtQaWl2Q05odw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLU9Bd3RmRmVEenVyNkRkdl9qa1hieHBVamVYaERmX2RvLWJUb3haLUczY3hENnZOc1VzUWwzUkxia1VQOFQxVF9JM3JFMG00ODhuN1F3YkRab0ExTHNyeTZZaVREUjNxcXhoaEVoRU9ZZnNDWEQybVNQUjZRaVQ0SW9QWGsxVVF4WGNWblpHeFpTcWlOdXB3Y0t5X3dlT21CWmZ2Qjg3R3F3OGZldHNNRkRhdS05Y1prMEdRUVhCeWtBUzNYQlljSXBkOGFBNzFaelIxaUN4bWt5cHFXSGtQaWl2Q05odw?oc=5)
-
----
-
-### [Diabetes: más avances en los tratamientos, pero aún lejos del control - Onda Vasca](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVVp4c0JtdUVSZDE2N3dVWDFRc3czTmZFV2RURVU5NWlIYTNweFhKSllDZ3pLTkpjUjlWYUpHeDhSSHlYTk9oVnVMYmZqZjNRUnV1OXNPN2ZQSFZ1eHBFN2RVTkdnOXdCVVFKZ2lSTjNOckd5X1g3dF9ud3kyZ1hzM21OX29ET0UyRG0zWXBjbFVnRWhQTGxQMnFR?oc=5)
-
-2026-12-12 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Onda Vasca](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVVp4c0JtdUVSZDE2N3dVWDFRc3czTmZFV2RURVU5NWlIYTNweFhKSllDZ3pLTkpjUjlWYUpHeDhSSHlYTk9oVnVMYmZqZjNRUnV1OXNPN2ZQSFZ1eHBFN2RVTkdnOXdCVVFKZ2lSTjNOckd5X1g3dF9ud3kyZ1hzM21OX29ET0UyRG0zWXBjbFVnRWhQTGxQMnFR?oc=5)
-
----
-
-### [Diabetes: más avances en los tratamientos, pero aún lejos del control - Diario de Noticias de Álava](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQenBlVW9zX0pSQUNZYk9wMU9lRi1oUkZ1UG9xRXZidEV4ZnBwZzJ4dzFXMllYVjBZZjB0c2NrbGxxdFlmNFFadVdFR1lyS0pxdXFJbDdvOTluNzlwWk5hMEtfeXZWRU02VFdkV1hxZy1vVk9SaXhDQVR4THkxSHMxS3lOQXE4bmVvUUxPZzlGNmZadU1aQUZTQUU5MkpKME01cE5FOG5zTEQ0d9IBrwFBVV95cUxPZG9Ed081OGlpVzg2d1g4cC1iOWQ2bTlib2dKemdEU3dQRWk2bzRGeFRqU3NELThHdVRGMld6Rl9yYjRncHVTTlBTTS1kVXpXUHdWZ3VVVFdiT0daSTFycWhuVnd3Zi1fY2pueTF0YWFvb3ZjLUcwWnJJem1VcElPZTJRRHRCZ0NqajB6ZDZqMHF0eUh1MUlOc0ZXLXd6dVJkc0UxT2tFM0Nycmo1S29r?oc=5)
-
-2026-12-12 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Diario de Noticias de Álava](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQenBlVW9zX0pSQUNZYk9wMU9lRi1oUkZ1UG9xRXZidEV4ZnBwZzJ4dzFXMllYVjBZZjB0c2NrbGxxdFlmNFFadVdFR1lyS0pxdXFJbDdvOTluNzlwWk5hMEtfeXZWRU02VFdkV1hxZy1vVk9SaXhDQVR4THkxSHMxS3lOQXE4bmVvUUxPZzlGNmZadU1aQUZTQUU5MkpKME01cE5FOG5zTEQ0d9IBrwFBVV95cUxPZG9Ed081OGlpVzg2d1g4cC1iOWQ2bTlib2dKemdEU3dQRWk2bzRGeFRqU3NELThHdVRGMld6Rl9yYjRncHVTTlBTTS1kVXpXUHdWZ3VVVFdiT0daSTFycWhuVnd3Zi1fY2pueTF0YWFvb3ZjLUcwWnJJem1VcElPZTJRRHRCZ0NqajB6ZDZqMHF0eUh1MUlOc0ZXLXd6dVJkc0UxT2tFM0Nycmo1S29r?oc=5)
 
 ---
 

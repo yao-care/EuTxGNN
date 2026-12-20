@@ -44,6 +44,36 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 
 ## Related News (50)
 
+### [Diabete e proteine: se stimolano l’insulina senza alzare la glicemia, conviene mangiarne di più?](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQnRmTkt4TVROYVNyYXF2SEZ4S1RnTEdZMzRzbE1NZUU3anlTeW5hdnZ1cjZEZGRzVnhRQXA4T0lpWElPRWNhaU4xUmgxalM5Q1ZMc1FtWWtNMGhOSWt1TzJaV3FXTDJWSkRwYVFwTjdteEtLV2JsM1ZGQzFMTTlSRjNRcFlWTHRoNjJiMkZqc2FUdDUwMU5LNDdjdFoyWE84bENoMGo2QmdlS0hVa0o3SWhZUGpnWVd4LTc1UWlZWk12UlpSRkYxZ19fLXVhbDV4SEc0d3pCdTZnQ2I3ZVhsMnAxV1hYaW8?oc=5)
+
+2026-12-20 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQnRmTkt4TVROYVNyYXF2SEZ4S1RnTEdZMzRzbE1NZUU3anlTeW5hdnZ1cjZEZGRzVnhRQXA4T0lpWElPRWNhaU4xUmgxalM5Q1ZMc1FtWWtNMGhOSWt1TzJaV3FXTDJWSkRwYVFwTjdteEtLV2JsM1ZGQzFMTTlSRjNRcFlWTHRoNjJiMkZqc2FUdDUwMU5LNDdjdFoyWE84bENoMGo2QmdlS0hVa0o3SWhZUGpnWVd4LTc1UWlZWk12UlpSRkYxZ19fLXVhbDV4SEc0d3pCdTZnQ2I3ZVhsMnAxV1hYaW8?oc=5)
+
+---
+
+### [Fegato grasso, se il girovita cambia e gli esami no: cosa raccontano i due numeri sul rischio per cuore e diabete](https://news.google.com/rss/articles/CBMigAJBVV95cUxOMklNVEMyZXFuTFkwUXozcXd0Z0JZb1NLeTBjX3U2bDRUQnlvVmp2U1ZFZUxKTW9sc2xkQzUyOG1FWGdjb25QNVlTY25CLWwxN3BudV9odzlKell2VWd4Y2s2RlppX1JVdENjeUNTa0x4S2pRaE80NkFScU5NLU9scGczWGRFU2FSX0pUWnRXTDVMeXQ5UlZuZ2U2R2VuTVU1YU04NE8tZVZXallYcENBWGE1RTY3RG1qcG5jbFFSVWlHUXUxX3MwcGVEU2ViWkVaOURUMFFnX1hOdFMwdUZKMlJIRjlJcVdGWDJfMFRlN0x2R2tKbnhfYnBCNllyY1Yy?oc=5)
+
+2026-12-20 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMigAJBVV95cUxOMklNVEMyZXFuTFkwUXozcXd0Z0JZb1NLeTBjX3U2bDRUQnlvVmp2U1ZFZUxKTW9sc2xkQzUyOG1FWGdjb25QNVlTY25CLWwxN3BudV9odzlKell2VWd4Y2s2RlppX1JVdENjeUNTa0x4S2pRaE80NkFScU5NLU9scGczWGRFU2FSX0pUWnRXTDVMeXQ5UlZuZ2U2R2VuTVU1YU04NE8tZVZXallYcENBWGE1RTY3RG1qcG5jbFFSVWlHUXUxX3MwcGVEU2ViWkVaOURUMFFnX1hOdFMwdUZKMlJIRjlJcVdGWDJfMFRlN0x2R2tKbnhfYnBCNllyY1Yy?oc=5)
+
+---
+
+### [High-Dose Ozempic Pill Approved for Diabetes - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5)
+
+2026-12-20 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5)
+
+---
+
 ### [Experts warn of blood sugar’s hidden toll on the brain - Punch Newspapers](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qWkgxMEE0VFE3cTN2MEFjcWtVTEpYTTlldmo3YkRjdnVINlhjZzVLZEkxblNhQUFZdG4yMVRRUXpwdWxuWWhBZFp4cFdKU1hSdUxzVFZyVk1SdUFGU1RjYjR3cjY0Mm9jaE5SblBOY3dCbzFtYWR2ZG9lV1NpWEk?oc=5)
 
 2026-12-20 <span class="news-indication-tag">diabetes</span>
@@ -511,36 +541,6 @@ Source: [BolognaToday](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdTRG
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [Mondosanità](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUEN1NWpmd2kzMVRNQ1hUV2t4czYyNWhzLUhxTEhCLXEzTW85UGVEbThwSndxS3RQYmNucnFabTBzYXFTWmh5M0RVZUNodmMwRWdIc1VKS2ZuWGZMZzVYdldTQzhXU1ZkMmMxbkpsaGo0N2JsT1IzSlJsOEpjTWRxaXJqMHg0X3Fva0ZoQjc2TnJBa1ZuTExNc1ByVjcxZXBCSUpwOElkSHl2eDJHeTJkWUd3TC1pQVJpQlBsM2tJcTBmbzZCQVNyazkwczVGTjltYXh2OVhCeWhEaS1BVklIT1R4ZEEzQ21Ha0xIaw?oc=5)
-
----
-
-### [Metabolic disease - Diabetes, Glycogen Storage, Hypoglycemia](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdVZNd3NhZmtEWXRPcjJFanRWVE5nR1lGUGJRTlN4MTRFblIydl9yMmhUdDYta2lIeE5VdXVsUGh4RlNyc0UtMEduUzdmVWhZcE9uS3BrYl9oRENwRGtRcVlodG9iamtQV1RiM2J5X1g5UnBTeVVCd1l2S3VHaVJPeWZ5YXp4MWd2RnNGNmVXNTBaVEk?oc=5)
-
-2026-12-13 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Britannica](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdVZNd3NhZmtEWXRPcjJFanRWVE5nR1lGUGJRTlN4MTRFblIydl9yMmhUdDYta2lIeE5VdXVsUGh4RlNyc0UtMEduUzdmVWhZcE9uS3BrYl9oRENwRGtRcVlodG9iamtQV1RiM2J5X1g5UnBTeVVCd1l2S3VHaVJPeWZ5YXp4MWd2RnNGNmVXNTBaVEk?oc=5)
-
----
-
-### [Lilly's New GLP-1 Pill Foundayo Can Be Taken Any Time Of Day Without Fasting: FDA Approves It For Type 2 Diabetes - Health and Me](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMzdLX0ZFRGZRV3o3eFFyNEdiYktmSm5SaXR2ZG1LY2RUSjM5SkJ0T2hjVk9vN1AzRUVyT3hsREF2cTE5cXRkSm1lSC1Fd2Y2eVlVVU1rR1hmMGdWNDlhOFNJRTVaTnRuTDJsam9iWXFvbEt2Zm1UTlRfNE4xeWw4bW1WMDRZTGZ6OEtIMlY4TGZpaFNJQ1d4XzdRMWlqVVAzczFQRXk2VVg0cnhqWUFjeHo5ai01dzI5SndRVldFSFV3b1EtUWo0SWZqZ1F3UG9KN0FYdk0zZGEwdEYwTFJDMXhycllvTnhuVWpuSjJtRkJOaWJuZ2tScVdQSmxfQQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMzdLX0ZFRGZRV3o3eFFyNEdiYktmSm5SaXR2ZG1LY2RUSjM5SkJ0T2hjVk9vN1AzRUVyT3hsREF2cTE5cXRkSm1lSC1Fd2Y2eVlVVU1rR1hmMGdWNDlhOFNJRTVaTnRuTDJsam9iWXFvbEt2Zm1UTlRfNE4xeWw4bW1WMDRZTGZ6OEtIMlY4TGZpaFNJQ1d4XzdRMWlqVVAzczFQRXk2VVg0cnhqWUFjeHo5ai01dzI5SndRVldFSFV3b1EtUWo0SWZqZ1F3UG9KN0FYdk0zZGEwdEYwTFJDMXhycllvTnhuVWpuSjJtRkJOaWJuZ2tScVdQSmxfQQ?oc=5)
-
----
-
-### [La scienziata Quintarelli: “Il primo bambino curato con le nostre Car-T aveva l’età di mia figlia” - la Repubblica](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUThUWnd6ejlaLVZpZE5BcWFuQkVNSWE3VXFGSFg3eXB2Y3Ytd1VxN0dtRF91RlJ4SGgtd2RYbkNJNmwzMFY5MVZhZHMxN214aTBickVnSXJLWlZQVUJ1a1NUSGRfNVNvOXVZd1lTa013bHZfeXNhV2lBY0h3SlNvanVjVXRiQm5FbjZvekNNdkpNWml3R1NEbHB4MEJSaUYwNlFISXd6VXhPNTR0dGJoc2gwQ2JzRXM1TnBlSVRHNjFuY0dENG8wTGNDbjFYVG13Z2JDMVBPcWhXNV9uc1RrX1J5eko0Q2M?oc=5)
-
-2026-12-13 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [la Repubblica](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUThUWnd6ejlaLVZpZE5BcWFuQkVNSWE3VXFGSFg3eXB2Y3Ytd1VxN0dtRF91RlJ4SGgtd2RYbkNJNmwzMFY5MVZhZHMxN214aTBickVnSXJLWlZQVUJ1a1NUSGRfNVNvOXVZd1lTa013bHZfeXNhV2lBY0h3SlNvanVjVXRiQm5FbjZvekNNdkpNWml3R1NEbHB4MEJSaUYwNlFISXd6VXhPNTR0dGJoc2gwQ2JzRXM1TnBlSVRHNjFuY0dENG8wTGNDbjFYVG13Z2JDMVBPcWhXNV9uc1RrX1J5eko0Q2M?oc=5)
 
 ---
 

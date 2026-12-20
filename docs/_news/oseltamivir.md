@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Oseltamivir. 0 predicted indications."
 permalink: /news/oseltamivir/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Oseltamivir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Oseltamivir?">
-<strong>Oseltamivir</strong> currently has <strong>6 news articles</strong>, with 0 predicted indications.
+<strong>Oseltamivir</strong> currently has <strong>7 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Oseltamivir with the latest 
 <p><a href="{{ '/drugs/oseltamivir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [El oseltamivir no mejora la supervivencia de los enfermos graves de gripe en la UCI - Estrella Digital](https://news.google.com/rss/articles/CBMiygFBVV95cUxOXzhyQlJYR3ZDY3J0TnlNbUp5M0RPQmpfeXVFOUVKZFFCRGNjQUp4LTNTOXVvaVA3VXFDQzJmZy1JVm9TQ3JYdkhBR3JVcFk3SERldUJsdFZEQnBIQVNxUjhsRmQwMjJRWjBaTXRtY2h4NFZmZW1RTVhhSXJnZUthdFdscEpBbklRV3lZTEl5QWp5cEx1TXBxVU8zMTMwUGw1X01qaGZkYWRuWmRweG0yX084b285RWNkOWlrbGhGTENhM2tIRWxWVHRR0gHPAUFVX3lxTE8tUFdTc1l3SFY0Y3hkRmtpT2NqYnRBd3prdjJZMnJmMTNOLXc1MFdDSlFzTG04WWpFamlNMHVZWDNMS1ZNOURSRHRtXzBmd1o4YzQ2MFZkMXg1XzlUSk4tX0x3a1hyWXRzWmpoaHFhdkpOZHM2ZWJmaExydExRYTJ2M3lVOEYxTTJta3FvYnV6OW1XcnhpTG50RUtDUG9aVXR3ckI0el92MDl2eTJfdF9EbE5kcmdSMVRhclJpUVMxdG5xN0tRRkNZSmpEb2N2Zw?oc=5)
+
+2026-12-20 <span class="news-drug-tag">Oseltamivir</span>
+
+<span class="news-basis">Link: “oseltamivir” → the news mentions this drug</span>
+
+Source: [Estrella Digital](https://news.google.com/rss/articles/CBMiygFBVV95cUxOXzhyQlJYR3ZDY3J0TnlNbUp5M0RPQmpfeXVFOUVKZFFCRGNjQUp4LTNTOXVvaVA3VXFDQzJmZy1JVm9TQ3JYdkhBR3JVcFk3SERldUJsdFZEQnBIQVNxUjhsRmQwMjJRWjBaTXRtY2h4NFZmZW1RTVhhSXJnZUthdFdscEpBbklRV3lZTEl5QWp5cEx1TXBxVU8zMTMwUGw1X01qaGZkYWRuWmRweG0yX084b285RWNkOWlrbGhGTENhM2tIRWxWVHRR0gHPAUFVX3lxTE8tUFdTc1l3SFY0Y3hkRmtpT2NqYnRBd3prdjJZMnJmMTNOLXc1MFdDSlFzTG04WWpFamlNMHVZWDNMS1ZNOURSRHRtXzBmd1o4YzQ2MFZkMXg1XzlUSk4tX0x3a1hyWXRzWmpoaHFhdkpOZHM2ZWJmaExydExRYTJ2M3lVOEYxTTJta3FvYnV6OW1XcnhpTG50RUtDUG9aVXR3ckI0el92MDl2eTJfdF9EbE5kcmdSMVRhclJpUVMxdG5xN0tRRkNZSmpEb2N2Zw?oc=5)
+
+---
 
 ### [Oseltamivir bei kritisch Kranken mit Influenza: Randomisierte Studie findet keinen Überlebensvorteil - Ärzte Zeitung](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQlBpU0dYLWpuZVhrQnF2NUw2WGVmXzd5NUQ2OVBVRjlLYlMwUExZX3lyRGE4VVByYUxXSFJVWFNXYnVONGVFOXdkN0stMnJLTFd3WWhDd0hKVHlwYUFsX2dVaUdwYzNTaUhoZm1iRzNIb3p3dm0tWEFnRHpoMXdFSFZLaXNkc1NXQVdhdWIzaENsdFhMZmdaTnNlUk4xQzZSVjlwemotYjlYcjdEUmpwcFdXNGJVcEpmUW1NNkg5MnlsRzF2Sk1KdzloZWctb1I2V2ktLWFVel9Gb1dPTXZXbmpVaw?oc=5)
 

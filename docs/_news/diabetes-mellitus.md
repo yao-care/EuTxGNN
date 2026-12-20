@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "diabetes (diabetes mellitus) News"
+title: "diabete (diabetes mellitus) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 50 articles, 10 related drugs."
+description: "Health news about diabete (diabetes mellitus). 50 articles, 10 related drugs."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-20
 ---
 
-# diabetes (diabetes mellitus) News
+# diabete (diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 10 related drugs.
+<p class="key-answer" data-question="What news is there about diabete (diabetes mellitus)?">
+<strong>diabete (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “diabetes” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “diabete” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -35,6 +35,30 @@ This page brings together the latest health news about “diabetes” and lists 
 </div>
 
 ## Related News (50)
+
+### [Diabete e proteine: se stimolano l’insulina senza alzare la glicemia, conviene mangiarne di più?](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQnRmTkt4TVROYVNyYXF2SEZ4S1RnTEdZMzRzbE1NZUU3anlTeW5hdnZ1cjZEZGRzVnhRQXA4T0lpWElPRWNhaU4xUmgxalM5Q1ZMc1FtWWtNMGhOSWt1TzJaV3FXTDJWSkRwYVFwTjdteEtLV2JsM1ZGQzFMTTlSRjNRcFlWTHRoNjJiMkZqc2FUdDUwMU5LNDdjdFoyWE84bENoMGo2QmdlS0hVa0o3SWhZUGpnWVd4LTc1UWlZWk12UlpSRkYxZ19fLXVhbDV4SEc0d3pCdTZnQ2I3ZVhsMnAxV1hYaW8?oc=5)
+
+2026-12-20
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQnRmTkt4TVROYVNyYXF2SEZ4S1RnTEdZMzRzbE1NZUU3anlTeW5hdnZ1cjZEZGRzVnhRQXA4T0lpWElPRWNhaU4xUmgxalM5Q1ZMc1FtWWtNMGhOSWt1TzJaV3FXTDJWSkRwYVFwTjdteEtLV2JsM1ZGQzFMTTlSRjNRcFlWTHRoNjJiMkZqc2FUdDUwMU5LNDdjdFoyWE84bENoMGo2QmdlS0hVa0o3SWhZUGpnWVd4LTc1UWlZWk12UlpSRkYxZ19fLXVhbDV4SEc0d3pCdTZnQ2I3ZVhsMnAxV1hYaW8?oc=5)
+
+---
+
+### [Fegato grasso, se il girovita cambia e gli esami no: cosa raccontano i due numeri sul rischio per cuore e diabete](https://news.google.com/rss/articles/CBMigAJBVV95cUxOMklNVEMyZXFuTFkwUXozcXd0Z0JZb1NLeTBjX3U2bDRUQnlvVmp2U1ZFZUxKTW9sc2xkQzUyOG1FWGdjb25QNVlTY25CLWwxN3BudV9odzlKell2VWd4Y2s2RlppX1JVdENjeUNTa0x4S2pRaE80NkFScU5NLU9scGczWGRFU2FSX0pUWnRXTDVMeXQ5UlZuZ2U2R2VuTVU1YU04NE8tZVZXallYcENBWGE1RTY3RG1qcG5jbFFSVWlHUXUxX3MwcGVEU2ViWkVaOURUMFFnX1hOdFMwdUZKMlJIRjlJcVdGWDJfMFRlN0x2R2tKbnhfYnBCNllyY1Yy?oc=5)
+
+2026-12-20
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMigAJBVV95cUxOMklNVEMyZXFuTFkwUXozcXd0Z0JZb1NLeTBjX3U2bDRUQnlvVmp2U1ZFZUxKTW9sc2xkQzUyOG1FWGdjb25QNVlTY25CLWwxN3BudV9odzlKell2VWd4Y2s2RlppX1JVdENjeUNTa0x4S2pRaE80NkFScU5NLU9scGczWGRFU2FSX0pUWnRXTDVMeXQ5UlZuZ2U2R2VuTVU1YU04NE8tZVZXallYcENBWGE1RTY3RG1qcG5jbFFSVWlHUXUxX3MwcGVEU2ViWkVaOURUMFFnX1hOdFMwdUZKMlJIRjlJcVdGWDJfMFRlN0x2R2tKbnhfYnBCNllyY1Yy?oc=5)
+
+---
+
+### [High-Dose Ozempic Pill Approved for Diabetes - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5)
+
+2026-12-20
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5)
+
+---
 
 ### [Experts warn of blood sugar’s hidden toll on the brain - Punch Newspapers](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qWkgxMEE0VFE3cTN2MEFjcWtVTEpYTTlldmo3YkRjdnVINlhjZzVLZEkxblNhQUFZdG4yMVRRUXpwdWxuWWhBZFp4cFdKU1hSdUxzVFZyVk1SdUFGU1RjYjR3cjY0Mm9jaE5SblBOY3dCbzFtYWR2ZG9lV1NpWEk?oc=5)
 
@@ -409,30 +433,6 @@ Source: [Diabetes News Media AG](https://news.google.com/rss/articles/CBMioAFBVV
 2026-12-12
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLU9Bd3RmRmVEenVyNkRkdl9qa1hieHBVamVYaERmX2RvLWJUb3haLUczY3hENnZOc1VzUWwzUkxia1VQOFQxVF9JM3JFMG00ODhuN1F3YkRab0ExTHNyeTZZaVREUjNxcXhoaEVoRU9ZZnNDWEQybVNQUjZRaVQ0SW9QWGsxVVF4WGNWblpHeFpTcWlOdXB3Y0t5X3dlT21CWmZ2Qjg3R3F3OGZldHNNRkRhdS05Y1prMEdRUVhCeWtBUzNYQlljSXBkOGFBNzFaelIxaUN4bWt5cHFXSGtQaWl2Q05odw?oc=5)
-
----
-
-### [Diabetes: más avances en los tratamientos, pero aún lejos del control - Onda Vasca](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVVp4c0JtdUVSZDE2N3dVWDFRc3czTmZFV2RURVU5NWlIYTNweFhKSllDZ3pLTkpjUjlWYUpHeDhSSHlYTk9oVnVMYmZqZjNRUnV1OXNPN2ZQSFZ1eHBFN2RVTkdnOXdCVVFKZ2lSTjNOckd5X1g3dF9ud3kyZ1hzM21OX29ET0UyRG0zWXBjbFVnRWhQTGxQMnFR?oc=5)
-
-2026-12-12
-
-Source: [Onda Vasca](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVVp4c0JtdUVSZDE2N3dVWDFRc3czTmZFV2RURVU5NWlIYTNweFhKSllDZ3pLTkpjUjlWYUpHeDhSSHlYTk9oVnVMYmZqZjNRUnV1OXNPN2ZQSFZ1eHBFN2RVTkdnOXdCVVFKZ2lSTjNOckd5X1g3dF9ud3kyZ1hzM21OX29ET0UyRG0zWXBjbFVnRWhQTGxQMnFR?oc=5)
-
----
-
-### [Diabetes: más avances en los tratamientos, pero aún lejos del control - Diario de Noticias de Álava](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQenBlVW9zX0pSQUNZYk9wMU9lRi1oUkZ1UG9xRXZidEV4ZnBwZzJ4dzFXMllYVjBZZjB0c2NrbGxxdFlmNFFadVdFR1lyS0pxdXFJbDdvOTluNzlwWk5hMEtfeXZWRU02VFdkV1hxZy1vVk9SaXhDQVR4THkxSHMxS3lOQXE4bmVvUUxPZzlGNmZadU1aQUZTQUU5MkpKME01cE5FOG5zTEQ0d9IBrwFBVV95cUxPZG9Ed081OGlpVzg2d1g4cC1iOWQ2bTlib2dKemdEU3dQRWk2bzRGeFRqU3NELThHdVRGMld6Rl9yYjRncHVTTlBTTS1kVXpXUHdWZ3VVVFdiT0daSTFycWhuVnd3Zi1fY2pueTF0YWFvb3ZjLUcwWnJJem1VcElPZTJRRHRCZ0NqajB6ZDZqMHF0eUh1MUlOc0ZXLXd6dVJkc0UxT2tFM0Nycmo1S29r?oc=5)
-
-2026-12-12
-
-Source: [Diario de Noticias de Álava](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQenBlVW9zX0pSQUNZYk9wMU9lRi1oUkZ1UG9xRXZidEV4ZnBwZzJ4dzFXMllYVjBZZjB0c2NrbGxxdFlmNFFadVdFR1lyS0pxdXFJbDdvOTluNzlwWk5hMEtfeXZWRU02VFdkV1hxZy1vVk9SaXhDQVR4THkxSHMxS3lOQXE4bmVvUUxPZzlGNmZadU1aQUZTQUU5MkpKME01cE5FOG5zTEQ0d9IBrwFBVV95cUxPZG9Ed081OGlpVzg2d1g4cC1iOWQ2bTlib2dKemdEU3dQRWk2bzRGeFRqU3NELThHdVRGMld6Rl9yYjRncHVTTlBTTS1kVXpXUHdWZ3VVVFdiT0daSTFycWhuVnd3Zi1fY2pueTF0YWFvb3ZjLUcwWnJJem1VcElPZTJRRHRCZ0NqajB6ZDZqMHF0eUh1MUlOc0ZXLXd6dVJkc0UxT2tFM0Nycmo1S29r?oc=5)
-
----
-
-### [Winter heart attack risk: Why cold weather can raise blood pressure, increase the heart's workload and put people with diabetes, high cholesterol or existing heart disease at greater risk, and what precautions can help protect your heart during the colder month - The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5)
-
-2026-12-12
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5)
 
 ---
 

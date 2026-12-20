@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [An illustration photo shows a dose of Merck M-M-RII (Measles, Mumps, and Rubella Virus Vaccine Live) in Schwenksville - The Lufkin Daily News](https://news.google.com/rss/articles/CBMihgJBVV95cUxOQmpFQmVZaGhaXy1HbVNuMGt2eUhVRUlibHc2MTU4bXJadVlVUFZWR2Y1Y0R1WXM3MU9Bd1RLeUJucUt3MENhUWNQTmFlZFgtQ0EyOTdqWVB0XzFOUWV6RklyM196QjBVY0w0bXNxeS1sYlNYZkVYd2psU3NOR2QzcEE5Vi03aUdBQ0FIN2dFX2FMaHRhM3RFbTY4WGJ6OWpxSXowc28zSFd6QUxpTERsdkFqeWpZb3J1c0YyUXl1THNnT1gxT092X0VwcW5KMlR2SnFjWUp5TkF5Q1ZOenIzSUhGdGplLXZTNi1KSDY5ampjWk5HOTVWNDBoZDMzUTNLZ3ZTMldR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">mumps</span>
+
+<span class="news-basis">Link: “mumps” → predicted indication “mumps infectious disease” (L5)</span>
+
+Source: [The Lufkin Daily News](https://news.google.com/rss/articles/CBMihgJBVV95cUxOQmpFQmVZaGhaXy1HbVNuMGt2eUhVRUlibHc2MTU4bXJadVlVUFZWR2Y1Y0R1WXM3MU9Bd1RLeUJucUt3MENhUWNQTmFlZFgtQ0EyOTdqWVB0XzFOUWV6RklyM196QjBVY0w0bXNxeS1sYlNYZkVYd2psU3NOR2QzcEE5Vi03aUdBQ0FIN2dFX2FMaHRhM3RFbTY4WGJ6OWpxSXowc28zSFd6QUxpTERsdkFqeWpZb3J1c0YyUXl1THNnT1gxT092X0VwcW5KMlR2SnFjWUp5TkF5Q1ZOenIzSUhGdGplLXZTNi1KSDY5ampjWk5HOTVWNDBoZDMzUTNLZ3ZTMldR?oc=5)
+
+---
 
 ### [HBV and Liver Fluke Coinfection Linked to Higher Liver Cancer Odds](https://news.google.com/rss/articles/CBMilgFBVV95cUxQLXFyQ3pKUFM0VmxScHhzUldlNVdVNTFFOVVOV1BNbjVZeVc5anl1T2NxNGV5cHBaamdnR3drSnBST0doUF9VdVpLcnA2MWZGOExNSGxzSWJVZ2llbXNvcjFTZXZBcF81NkVhQU5vd2U0eUZGUHlBTVR3QnQtYW9VQjRSRGhtZ0tCaWx0ZzRJUHJQS0VoLXc?oc=5)
 

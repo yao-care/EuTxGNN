@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pembrolizumab. 9 predicted indications."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Pembrolizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Pembrolizumab?">
-<strong>Pembrolizumab</strong> currently has <strong>30 news articles</strong>, with 9 predicted indications.
+<strong>Pembrolizumab</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,67 @@ This page combines the AI-predicted indications for Pembrolizumab with the lates
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (36)
+
+### [Silvia Martín Lluesma։ Reduced IL-2 Intensity and Outcomes in Tumor-Infiltrating Lymphocyte Therapy for Metastatic Melanoma](https://news.google.com/rss/articles/CBMiekFVX3lxTE9hQjZ2UzIxMWVfQTBpUzB6UzMwYlR5UXlrV2hsMGp2bVpRbXRfMlRPT2gxUWR3ZmFTZGZCRm9XRFA2NUhDZk1XcmMtUFgxREJTcDBCRzJJQ1ZsYVZuTnFXM0ptNGZjOFdrV0xfZ1FLSEg0UzdkQUJmS3JB?oc=5)
+
+2026-12-20 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiekFVX3lxTE9hQjZ2UzIxMWVfQTBpUzB6UzMwYlR5UXlrV2hsMGp2bVpRbXRfMlRPT2gxUWR3ZmFTZGZCRm9XRFA2NUhDZk1XcmMtUFgxREJTcDBCRzJJQ1ZsYVZuTnFXM0ptNGZjOFdrV0xfZ1FLSEg0UzdkQUJmS3JB?oc=5)
+
+---
+
+### [Francisca Kartono on NCCN Recognition of Merlin CP-GEP in Cutaneous Melanoma Guidelines - SkylineDx BV](https://news.google.com/rss/articles/CBMic0FVX3lxTE4xQ2ZlM1Z2VWZ0RU5ucGlXSzFZZDM0dmc4UmpXUTlDTHp5S0hSbWdTVi0xdmZ5NnJSc293UjFNU0xtRlFCOE9IUWlmWHRQODB2TWo4QnNQYjhteEs5NnBtZU9KUTNFMkRwNDdsNWVSbU5IOGM?oc=5)
+
+2026-12-20 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE4xQ2ZlM1Z2VWZ0RU5ucGlXSzFZZDM0dmc4UmpXUTlDTHp5S0hSbWdTVi0xdmZ5NnJSc293UjFNU0xtRlFCOE9IUWlmWHRQODB2TWo4QnNQYjhteEs5NnBtZU9KUTNFMkRwNDdsNWVSbU5IOGM?oc=5)
+
+---
+
+### [Four signs a mole could be melanoma – and when to see a doctor - NZ Herald](https://news.google.com/rss/articles/CBMiygFBVV95cUxQTTk2VkNJOTNHaDcyVFctVUhGNTJUaHJWclVhWEF5N1Z2X2xKLWNlVFh3VWs3eEc4UDJiZHlZLXRhTThSZzNEaWwxTUVyVjN5aW5vSExMMU1rbmkwYWJzT2dVamlTSjRHN2R0Sy0wVnhoa0F2eWhUcDBEVHpmNm13MzgyY3JYaW12VVZ2NlgyNURsakpkTTI3ZmI1akYyeXVodW1uN2JYWnEyd3dZR0tCbzktMXk5LXA0OUlJVzJybEFjQjZFQzlEQ3Fn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [NZ Herald](https://news.google.com/rss/articles/CBMiygFBVV95cUxQTTk2VkNJOTNHaDcyVFctVUhGNTJUaHJWclVhWEF5N1Z2X2xKLWNlVFh3VWs3eEc4UDJiZHlZLXRhTThSZzNEaWwxTUVyVjN5aW5vSExMMU1rbmkwYWJzT2dVamlTSjRHN2R0Sy0wVnhoa0F2eWhUcDBEVHpmNm13MzgyY3JYaW12VVZ2NlgyNURsakpkTTI3ZmI1akYyeXVodW1uN2JYWnEyd3dZR0tCbzktMXk5LXA0OUlJVzJybEFjQjZFQzlEQ3Fn?oc=5) · [The Washington Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxObkxLU0JxWkhVLVR1a0QxNjlnenJtTUU0eHJFbGszQVpwaFJoNWpJN1dZNWs5dzViU3cxZkFubG5adTRxWkNoc0lMMWE1RTRTMFhxWnBhSzdlTUZNNTR5U3JZLVBoZVJUbUpfWU0taWNncXRSWWkxN2h5R3hOMDZOejExRGc1NndHRlJ1XzBJMkRmdzNTalBRS1J6LW0wajA?oc=5)
+
+---
+
+### [In mice, melanoma cells borrowed mitochondrial DNA from healthy cells and became faster-growing and more invasive - Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxPaXh4TGpUT0R6RWdpam5EVU1TSmZHY0cwMGxoUU12aGF2X2pQdkVlUDB3eklDTlVKRGE0ZEhqak1FVVlNYlQ4UlNEZWlhTjBLTmxDbVlpUy1iVllyNnhzQ016SG0tRHVsUjR3eXh5WG9GWmo5bGRmZllkeklicUcybjFRcWQ2Zw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxPaXh4TGpUT0R6RWdpam5EVU1TSmZHY0cwMGxoUU12aGF2X2pQdkVlUDB3eklDTlVKRGE0ZEhqak1FVVlNYlQ4UlNEZWlhTjBLTmxDbVlpUy1iVllyNnhzQ016SG0tRHVsUjR3eXh5WG9GWmo5bGRmZllkeklicUcybjFRcWQ2Zw?oc=5)
+
+---
+
+### [How Capsaicin in Red Hot Chili Peppers Triggers Melanoma Skin Cancer Cells to Self-Destruct in Lab Studies](https://news.google.com/rss/articles/CBMiekFVX3lxTE04S0lrM3NQblNwWUZoMkpZRnNOR2VZc080N0EzYzhUQlVKRUMxaHRDQXhBZEcwb1FlOVhRNE03R3d0cDNnZWhEckhiYjdPS20yc2ZaTEhBNGpPVXNMMHV2QkN0bmlBdUdCSV93S0tqdmhkYzJSQmVaNFJn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Engineerine](https://news.google.com/rss/articles/CBMiekFVX3lxTE04S0lrM3NQblNwWUZoMkpZRnNOR2VZc080N0EzYzhUQlVKRUMxaHRDQXhBZEcwb1FlOVhRNE03R3d0cDNnZWhEckhiYjdPS20yc2ZaTEhBNGpPVXNMMHV2QkN0bmlBdUdCSV93S0tqdmhkYzJSQmVaNFJn?oc=5)
+
+---
+
+### [Melanoma took her sister and dad. Now Alex is asking for one thing this summer](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMXVBU0x2eWlKYkE4bi1uenBDeHNKaVRQbXY0TVZKVER4LUFqWXZ5d3BnUlcxOEpLdi1lLVUwNlhHY29FVVNrbDU5Z0lmalpwZC1XajJsM005ZG5WUlllaXozWWxQeW5GSWVyTkQ5eEdxRVVGdVN6ZkE1MHBXTk5VS3VRRTh1ckJaT1hQX0JEMWZFNndQMk5CSnJrdWVXWmk4YXJOY2NEUkNabWVFX3pxZGRmMHlaOUVrajNucFdjMkQzXzNvaUFoc1o0cHlRMjhiQ0xn?oc=5)
+
+2026-12-19 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Nine.com.au](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMXVBU0x2eWlKYkE4bi1uenBDeHNKaVRQbXY0TVZKVER4LUFqWXZ5d3BnUlcxOEpLdi1lLVUwNlhHY29FVVNrbDU5Z0lmalpwZC1XajJsM005ZG5WUlllaXozWWxQeW5GSWVyTkQ5eEdxRVVGdVN6ZkE1MHBXTk5VS3VRRTh1ckJaT1hQX0JEMWZFNndQMk5CSnJrdWVXWmk4YXJOY2NEUkNabWVFX3pxZGRmMHlaOUVrajNucFdjMkQzXzNvaUFoc1o0cHlRMjhiQ0xn?oc=5)
+
+---
 
 ### [Bladder cancer reports show pembrolizumab neuropathy and older-age ILD signals](https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3RfWExNbFFBc3pjNkt3NnVaNmMzMm4zNnEwZ2lFM1NfbURXU2ZILTMtZkNreUxFb2d3V3RJZkVWMWpOTUcxeUt2VGVqSTFKRzFEWnZfSUQyV29uTkhDN19sUVVVeWhOYlF1TUJYeC1UbXZhUmtSbHRuZGJ0akxPWHNDaVg3S29NRVN6b3ZjcGJoNVRUNlU5QUhsWTZha3F3emFZNHdB?oc=5)
 

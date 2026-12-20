@@ -3,9 +3,9 @@ layout: default
 title: "meningitis (infectious meningitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about meningitis (infectious meningitis). 38 articles, 1 related drugs."
+description: "Health news about meningitis (infectious meningitis). 46 articles, 1 related drugs."
 permalink: /news/infectious-meningitis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # meningitis (infectious meningitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about meningitis (infectious meningitis)?">
-<strong>meningitis (infectious meningitis)</strong> currently has <strong>38 news articles</strong> and 1 related drugs.
+<strong>meningitis (infectious meningitis)</strong> currently has <strong>46 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “meningitis” and list
 </ul>
 </div>
 
-## Related News (38)
+## Related News (46)
+
+### [WHO: Meningitis in Iraq does not constitute an epidemic » Iraqi News Agency - وكالة الانباء العراقية (واع)](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVnQyQ3hYbGtrN1pjcUZUTmpHWFg0a19fbTJUZDliQ3I2UFd0SThkMkxfQzBMMk50d1JrbEVnMFBleXNCRGQ5YmUxWG4zSkNRdzRjM0ozOEpzRElKMEhwWHFhRG9IUXFxNHVqWWZXcFhxVDhfSTRlRXRGQ1kwUHNaYWV6aU9mcE55cTJfbUdnSXkxWHc?oc=5)
+
+2026-12-20
+
+Source: [وكالة الانباء العراقية (واع)](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVnQyQ3hYbGtrN1pjcUZUTmpHWFg0a19fbTJUZDliQ3I2UFd0SThkMkxfQzBMMk50d1JrbEVnMFBleXNCRGQ5YmUxWG4zSkNRdzRjM0ozOEpzRElKMEhwWHFhRG9IUXFxNHVqWWZXcFhxVDhfSTRlRXRGQ1kwUHNaYWV6aU9mcE55cTJfbUdnSXkxWHc?oc=5)
+
+---
+
+### [South Yorkshire boy diagnosed with Leukaemia and Meningitis before Christmas - The Star](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRlo1emZfbW9VV1VvTDlFREhfaW9RQUpqdTdRc1JyMHMxS3hTYWNJMzNWS3dhYl9qRE9XUW9vaEVwN3J4TnNpWFc5RkRNZ1A0ZVlFV0taeDlSbmR3aUNtczhDWFFtaFZJVXFkNVJwYTYxclM5UzlsTzh3SG9acTJ0WXFpUVNqdFAy?oc=5)
+
+2026-12-20
+
+Source: [The Star](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRlo1emZfbW9VV1VvTDlFREhfaW9RQUpqdTdRc1JyMHMxS3hTYWNJMzNWS3dhYl9qRE9XUW9vaEVwN3J4TnNpWFc5RkRNZ1A0ZVlFV0taeDlSbmR3aUNtczhDWFFtaFZJVXFkNVJwYTYxclM5UzlsTzh3SG9acTJ0WXFpUVNqdFAy?oc=5)
+
+---
+
+### [Pain and panic as northern Nigeria races to contain deadly meningitis outbreak - Yeni Safak English](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb0F3WXNHczNBVG5qUFdZLUtjNFBRMlowdUZYRWgwVTl2U1lwT29tZUk5NGRmWWJKb19FOG5UN3RnY3FFODZMbEljQjZYbURPdzd1RzZqTnpIMUxsLS1LVDlILW92ZWZ0YVZ1eHF2bGpiY2dOOUVabUt1ZEcyZ09FUEtPYTRWb01XLVc5MGVOTlFNVjMyWmN3bE9BU1FmRlZHWm0yWTVUT0N2VHNxM2MtSjBCLXd3aWhF?oc=5)
+
+2026-12-20
+
+Source: [Yeni Safak English](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb0F3WXNHczNBVG5qUFdZLUtjNFBRMlowdUZYRWgwVTl2U1lwT29tZUk5NGRmWWJKb19FOG5UN3RnY3FFODZMbEljQjZYbURPdzd1RzZqTnpIMUxsLS1LVDlILW92ZWZ0YVZ1eHF2bGpiY2dOOUVabUt1ZEcyZ09FUEtPYTRWb01XLVc5MGVOTlFNVjMyWmN3bE9BU1FmRlZHWm0yWTVUT0N2VHNxM2MtSjBCLXd3aWhF?oc=5)
+
+---
+
+### [NHS extends free MenB meningitis jab deadline for young people in England - Birmingham Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcE0ya2ZocXNIcnhwb2JsT2lkNlBlUzNILUk4TGs0X2xfQUI3ckJndTlMVlJaaGdGYVBzVWRzcnNaVmtjWm55ZkNUcUhrOUZPVTM4aU9yc1pibVZKdUR2eU9weXR5X1JxMlpfd0h6eXNmSGZocUh3S3d2WkMzV0FWNVNhZFloREU0dXJsZFFBTEtJc3oxT0hIag?oc=5)
+
+2026-12-19
+
+Source: [Birmingham Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcE0ya2ZocXNIcnhwb2JsT2lkNlBlUzNILUk4TGs0X2xfQUI3ckJndTlMVlJaaGdGYVBzVWRzcnNaVmtjWm55ZkNUcUhrOUZPVTM4aU9yc1pibVZKdUR2eU9weXR5X1JxMlpfd0h6eXNmSGZocUh3S3d2WkMzV0FWNVNhZFloREU0dXJsZFFBTEtJc3oxT0hIag?oc=5)
+
+---
+
+### [Meningitis B jab first dose deadline extended to 12 February because of flu season](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZGhNekRFbzI1RThJeUgtWU5kazBZeEhyblJsZFJBcWRVdEx5c1MzbkYteU9pUU94SzhmT1B0eFFsLUl4Mjh4OGw3dTFUMjdUVGhpQVhZNjBDS1JWenpHaXNkTWs2aVh5aVoxeER6c0RBVTlpaUdFRnozX2NMcWxMbTdwSDQzbnZ0bWg5MVBTTkt0NHdNeENseW5hbGhMT1dHU2pDWjBTcEV6akU?oc=5)
+
+2026-12-19
+
+Source: [Deeside.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZGhNekRFbzI1RThJeUgtWU5kazBZeEhyblJsZFJBcWRVdEx5c1MzbkYteU9pUU94SzhmT1B0eFFsLUl4Mjh4OGw3dTFUMjdUVGhpQVhZNjBDS1JWenpHaXNkTWs2aVh5aVoxeER6c0RBVTlpaUdFRnozX2NMcWxMbTdwSDQzbnZ0bWg5MVBTTkt0NHdNeENseW5hbGhMT1dHU2pDWjBTcEV6akU?oc=5)
+
+---
+
+### [Young people in Teesside urged to get free Meningitis B jab](https://news.google.com/rss/articles/CBMimwFBVV95cUxQN0dOUm5ia3BRZk9QSWRYU0VpM1B3R3N4ek9oWXc0RVB5YWZQWUFwUE9aLUxsWGdYeURkRndDeGhQa0FhWVhzWU14UnQyY3kwOGo3dDhjUkFDVnNwenB5aFBfSTE4M21XX0JxNWZEUDR2UXhOdnNnVlhTbUxQZEJtdXVjcVVJUVIwbENpbTA3alpsXzhGQlZVZnRsaw?oc=5)
+
+2026-12-19
+
+Source: [Rayo](https://news.google.com/rss/articles/CBMimwFBVV95cUxQN0dOUm5ia3BRZk9QSWRYU0VpM1B3R3N4ek9oWXc0RVB5YWZQWUFwUE9aLUxsWGdYeURkRndDeGhQa0FhWVhzWU14UnQyY3kwOGo3dDhjUkFDVnNwenB5aFBfSTE4M21XX0JxNWZEUDR2UXhOdnNnVlhTbUxQZEJtdXVjcVVJUVIwbENpbTA3alpsXzhGQlZVZnRsaw?oc=5)
+
+---
+
+### [CSF Chloride Linked to Outcomes in Cryptococcal Meningitis Study](https://news.google.com/rss/articles/CBMikwFBVV95cUxPR0hhWVBwQld1ZWU2YlR5d1VHaGF0TU5lMk42NWhCVTZDc2lSanB2UzdVb0RUVkVqVWpmbnVidUFwZFV6QmRCa1ZfSVV3bjdGVXNOeV9CTXk0WkJ1UFJ0ZmVLRnFFT0hadDRucnpOdV8wNkl0V2pGd2l5X1BpZHp5NFVzTkM0NjBHeUdobk5iSjNmUGM?oc=5)
+
+2026-12-19
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxPR0hhWVBwQld1ZWU2YlR5d1VHaGF0TU5lMk42NWhCVTZDc2lSanB2UzdVb0RUVkVqVWpmbnVidUFwZFV6QmRCa1ZfSVV3bjdGVXNOeV9CTXk0WkJ1UFJ0ZmVLRnFFT0hadDRucnpOdV8wNkl0V2pGd2l5X1BpZHp5NFVzTkM0NjBHeUdobk5iSjNmUGM?oc=5)
+
+---
+
+### [Battling meningitis: patient relearns how to walk, drive after life-threatening infection - Michigan Medicine](https://news.google.com/rss/articles/CBMiygFBVV95cUxNSDF6WnplZzlvNmp4MTY0a3R2TDlHX19DcGtXMG82cG9fU1NUQXRhVzhBQkRBWWc0UllSZ050TE1qWmhlSDdmeTZtVEgtZG9aMUY0LTNDcWFxLVJVcXRELUpOU0h4T1lLWS1EOTZ1RG9qeDdYSk8zcTFleTk1UGNBR1BkTHAyc05DT1dLWjFPQzNkZTFKRi1oLXdRMWxPZXdic0dGVEtXQWFHZEhYb3pPcFduMzdtT0RhNlZSNUtlQlplUzhTQmtrQVNB?oc=5)
+
+2026-12-18
+
+Source: [Michigan Medicine](https://news.google.com/rss/articles/CBMiygFBVV95cUxNSDF6WnplZzlvNmp4MTY0a3R2TDlHX19DcGtXMG82cG9fU1NUQXRhVzhBQkRBWWc0UllSZ050TE1qWmhlSDdmeTZtVEgtZG9aMUY0LTNDcWFxLVJVcXRELUpOU0h4T1lLWS1EOTZ1RG9qeDdYSk8zcTFleTk1UGNBR1BkTHAyc05DT1dLWjFPQzNkZTFKRi1oLXdRMWxPZXdic0dGVEtXQWFHZEhYb3pPcFduMzdtT0RhNlZSNUtlQlplUzhTQmtrQVNB?oc=5)
+
+---
 
 ### [Proaktive Prävention und Kontrolle des Risikos der Ausbreitung von Meningokokken-Erkrankungen.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjk3TXo3bXlXdG81c3FxcE5tWWdQbUtmNkxvWnlSUWpYZzlyWUZMU3E2NEdZTVVuS2RmeFV2VFdCQS1jLVlGdEN1WFFwNV9jdnRKTFBnZ3Z5Q1RtTzFyeFZlM1k0RllJaVl3ZE1ERkhlNE1rb1R0Ui1RbzdMWmktdVVac1hDckFSTzFhemVIajQ?oc=5)
 

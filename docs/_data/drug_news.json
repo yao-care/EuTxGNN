@@ -41,12 +41,12 @@
     {
       "url": "/news/adalimumab/",
       "title": "Adalimumab News",
-      "count": 30
+      "count": 29
     },
     {
       "url": "/news/arthritis/",
       "title": "osteoarthritis (arthritis) News",
-      "count": 30
+      "count": 29
     }
   ],
   "/drugs/aflibercept/": [
@@ -174,24 +174,24 @@
     {
       "url": "/news/anakinra/",
       "title": "Anakinra News",
-      "count": 30
+      "count": 29
     },
     {
       "url": "/news/arthritis/",
       "title": "osteoarthritis (arthritis) News",
-      "count": 30
+      "count": 29
     }
   ],
   "/drugs/apixaban/": [
     {
       "url": "/news/apixaban/",
       "title": "Apixaban News",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraines (migraine disorder) News",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/aprepitant/": [
@@ -254,36 +254,36 @@
     {
       "url": "/news/atropine/",
       "title": "Atropine News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraines (migraine disorder) News",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/avapritinib/": [
     {
       "url": "/news/avapritinib/",
       "title": "Avapritinib News",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "motor neurone disease (amyotrophic lateral sclerosis) News",
-      "count": 6
+      "count": 8
     }
   ],
   "/drugs/avatrombopag/": [
     {
       "url": "/news/avatrombopag/",
       "title": "Avatrombopag News",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "motor neurone disease (amyotrophic lateral sclerosis) News",
-      "count": 6
+      "count": 8
     }
   ],
   "/drugs/avelumab/": [
@@ -323,7 +323,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     }
   ],
@@ -367,12 +367,12 @@
     {
       "url": "/news/baricitinib/",
       "title": "Baricitinib News",
-      "count": 31
+      "count": 30
     },
     {
       "url": "/news/arthritis/",
       "title": "osteoarthritis (arthritis) News",
-      "count": 30
+      "count": 29
     }
   ],
   "/drugs/bedaquiline/": [
@@ -549,13 +549,13 @@
       "count": 9
     },
     {
-      "url": "/news/acute-intermittent-porphyria/",
-      "title": "porphyria (acute intermittent porphyria) News",
+      "url": "/news/extrapyramidal-and-movement-disease/",
+      "title": "movement disorders (extrapyramidal and movement disease) News",
       "count": 4
     },
     {
-      "url": "/news/extrapyramidal-and-movement-disease/",
-      "title": "movement disorders (extrapyramidal and movement disease) News",
+      "url": "/news/acute-intermittent-porphyria/",
+      "title": "porphyria (acute intermittent porphyria) News",
       "count": 4
     },
     {
@@ -588,13 +588,13 @@
       "count": 50
     },
     {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "AIDS (hiv infectious disease) News",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "breast cancer (female breast carcinoma) News",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "breast cancer (female breast carcinoma) News",
+      "url": "/news/hiv-infectious-disease/",
+      "title": "AIDS (hiv infectious disease) News",
       "count": 50
     },
     {
@@ -619,12 +619,12 @@
     {
       "url": "/news/cabozantinib/",
       "title": "Cabozantinib News",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "motor neurone disease (amyotrophic lateral sclerosis) News",
-      "count": 6
+      "count": 8
     }
   ],
   "/drugs/caffeine/": [
@@ -696,12 +696,12 @@
     {
       "url": "/news/carfilzomib/",
       "title": "Carfilzomib News",
-      "count": 24
+      "count": 30
     },
     {
       "url": "/news/melanoma/",
       "title": "melanoma News",
-      "count": 24
+      "count": 30
     }
   ],
   "/drugs/caspofungin/": [
@@ -833,7 +833,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     },
     {
@@ -851,12 +851,12 @@
     {
       "url": "/news/clopidogrel/",
       "title": "Clopidogrel News",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraines (migraine disorder) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/osteoarthritis/",
@@ -868,12 +868,12 @@
     {
       "url": "/news/cobimetinib/",
       "title": "Cobimetinib News",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "motor neurone disease (amyotrophic lateral sclerosis) News",
-      "count": 6
+      "count": 8
     }
   ],
   "/drugs/crizotinib/": [
@@ -918,7 +918,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     },
     {
@@ -931,12 +931,12 @@
     {
       "url": "/news/dalbavancin/",
       "title": "Dalbavancin News",
-      "count": 23
+      "count": 32
     },
     {
       "url": "/news/infectious-mononucleosis/",
       "title": "mono (infectious mononucleosis) News",
-      "count": 18
+      "count": 27
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
@@ -1003,7 +1003,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     },
     {
@@ -1047,12 +1047,12 @@
     {
       "url": "/news/dexmedetomidine/",
       "title": "Dexmedetomidine News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraines (migraine disorder) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
@@ -1107,7 +1107,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     },
     {
@@ -1148,7 +1148,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     },
     {
@@ -1187,7 +1187,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
+      "title": "diabete (diabetes mellitus) News",
       "count": 50
     },
     {
@@ -1227,16 +1227,16 @@
     {
       "url": "/news/duvelisib/",
       "title": "Duvelisib News",
-      "count": 24
-    },
-    {
-      "url": "/news/myeloid-leukemia/",
-      "title": "myeloid leukaemia (myeloid leukemia) News",
-      "count": 8
+      "count": 26
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
       "title": "mantle cell lymphoma News",
+      "count": 10
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "myeloid leukaemia (myeloid leukemia) News",
       "count": 8
     },
     {
@@ -1276,7 +1276,7 @@
     {
       "url": "/news/kyasanur-forest-disease/",
       "title": "monkey fever (kyasanur forest disease) News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
@@ -1311,7 +1311,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
+      "title": "diabete (diabetes mellitus) News",
       "count": 50
     }
   ],
@@ -1370,12 +1370,12 @@
     {
       "url": "/news/erdafitinib/",
       "title": "Erdafitinib News",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "motor neurone disease (amyotrophic lateral sclerosis) News",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1387,12 +1387,12 @@
     {
       "url": "/news/eribulin/",
       "title": "Eribulin News",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/pleural-mesothelioma/",
       "title": "mesothelioma (pleural mesothelioma) News",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/malignant-peritoneal-mesothelioma/",
@@ -1421,12 +1421,12 @@
     {
       "url": "/news/etanercept/",
       "title": "Etanercept News",
-      "count": 30
+      "count": 29
     },
     {
       "url": "/news/arthritis/",
       "title": "osteoarthritis (arthritis) News",
-      "count": 30
+      "count": 29
     }
   ],
   "/drugs/etelcalcetide/": [
@@ -1449,7 +1449,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     },
     {
@@ -1541,12 +1541,17 @@
     {
       "url": "/news/fosaprepitant/",
       "title": "Fosaprepitant News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
       "count": 4
+    },
+    {
+      "url": "/news/cryptococcal-meningitis/",
+      "title": "cryptococcal meningitis News",
+      "count": 1
     },
     {
       "url": "/news/echinococcus-granulosus-infectious-disease/",
@@ -1575,12 +1580,12 @@
     {
       "url": "/news/fremanezumab/",
       "title": "Fremanezumab News",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/migraine/",
       "title": "Migräne (migraine) News",
-      "count": 15
+      "count": 17
     }
   ],
   "/drugs/fulvestrant/": [
@@ -1643,7 +1648,7 @@
     {
       "url": "/news/kyasanur-forest-disease/",
       "title": "monkey fever (kyasanur forest disease) News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
@@ -1659,7 +1664,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
+      "title": "diabete (diabetes mellitus) News",
       "count": 50
     }
   ],
@@ -1686,12 +1691,12 @@
     {
       "url": "/news/golimumab/",
       "title": "Golimumab News",
-      "count": 30
+      "count": 29
     },
     {
       "url": "/news/arthritis/",
       "title": "osteoarthritis (arthritis) News",
-      "count": 30
+      "count": 29
     }
   ],
   "/drugs/granisetron/": [
@@ -1740,7 +1745,7 @@
     {
       "url": "/news/kyasanur-forest-disease/",
       "title": "monkey fever (kyasanur forest disease) News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
@@ -1838,17 +1843,17 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
-    },
-    {
-      "url": "/news/myeloid-leukemia/",
-      "title": "myeloid leukaemia (myeloid leukemia) News",
-      "count": 8
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
       "title": "mantle cell lymphoma News",
+      "count": 10
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "myeloid leukaemia (myeloid leukemia) News",
       "count": 8
     },
     {
@@ -1878,12 +1883,12 @@
     {
       "url": "/news/imiglucerase/",
       "title": "Imiglucerase News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/cholesteryl-ester-storage-disease/",
-      "title": "CESD (cholesteryl ester storage disease) News",
-      "count": 1
+      "title": "lysosomal acid lipase deficiency (cholesteryl ester storage disease) News",
+      "count": 2
     }
   ],
   "/drugs/imipenem/": [
@@ -1929,12 +1934,12 @@
     {
       "url": "/news/inclisiran/",
       "title": "Inclisiran News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraines (migraine disorder) News",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/indacaterol/": [
@@ -1968,7 +1973,7 @@
     {
       "url": "/news/infectious-meningitis/",
       "title": "meningitis (infectious meningitis) News",
-      "count": 38
+      "count": 46
     },
     {
       "url": "/news/appendicitis/",
@@ -1990,12 +1995,12 @@
     {
       "url": "/news/ipilimumab/",
       "title": "Ipilimumab News",
-      "count": 24
+      "count": 30
     },
     {
       "url": "/news/melanoma/",
       "title": "melanoma News",
-      "count": 24
+      "count": 30
     }
   ],
   "/drugs/irbesartan/": [
@@ -2033,12 +2038,12 @@
     {
       "url": "/news/lacosamide/",
       "title": "Lacosamide News",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraines (migraine disorder) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -2121,7 +2126,7 @@
     {
       "url": "/news/kyasanur-forest-disease/",
       "title": "monkey fever (kyasanur forest disease) News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
@@ -2142,7 +2147,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     },
     {
@@ -2159,7 +2164,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     }
   ],
@@ -2263,12 +2268,12 @@
     {
       "url": "/news/lusutrombopag/",
       "title": "Lusutrombopag News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "motor neurone disease (amyotrophic lateral sclerosis) News",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/thrombocytopenia/",
@@ -2323,12 +2328,12 @@
     {
       "url": "/news/memantine/",
       "title": "Memantine News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraines (migraine disorder) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2351,7 +2356,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     },
     {
@@ -2395,7 +2400,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
+      "title": "diabete (diabetes mellitus) News",
       "count": 50
     }
   ],
@@ -2415,12 +2420,12 @@
     {
       "url": "/news/mexiletine/",
       "title": "Mexiletine News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraines (migraine disorder) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2444,12 +2449,12 @@
     {
       "url": "/news/miglustat/",
       "title": "Miglustat News",
-      "count": 4
+      "count": 5
     },
     {
-      "url": "/news/fatty-acid-hydroxylase-associated-neurodegeneration/",
-      "title": "FAHN (fatty acid hydroxylase-associated neurodegeneration) News",
-      "count": 1
+      "url": "/news/cholesteryl-ester-storage-disease/",
+      "title": "lysosomal acid lipase deficiency (cholesteryl ester storage disease) News",
+      "count": 2
     },
     {
       "url": "/news/metachromatic-leukodystrophy/",
@@ -2457,13 +2462,13 @@
       "count": 1
     },
     {
-      "url": "/news/krabbe-disease/",
-      "title": "krabbe disease News",
+      "url": "/news/fatty-acid-hydroxylase-associated-neurodegeneration/",
+      "title": "FAHN (fatty acid hydroxylase-associated neurodegeneration) News",
       "count": 1
     },
     {
-      "url": "/news/cholesteryl-ester-storage-disease/",
-      "title": "CESD (cholesteryl ester storage disease) News",
+      "url": "/news/krabbe-disease/",
+      "title": "krabbe disease News",
       "count": 1
     }
   ],
@@ -2571,13 +2576,13 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     },
     {
       "url": "/news/metastatic-neoplasm/",
       "title": "metastatic cancer (metastatic neoplasm) News",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/follicular-lymphoma/",
@@ -2659,7 +2664,7 @@
     {
       "url": "/news/oseltamivir/",
       "title": "Oseltamivir News",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/oxybutynin/": [
@@ -2714,12 +2719,12 @@
     {
       "url": "/news/palonosetron/",
       "title": "Palonosetron News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraines (migraine disorder) News",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/panobinostat/": [
@@ -2730,7 +2735,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     },
     {
@@ -2743,12 +2748,12 @@
     {
       "url": "/news/parecoxib/",
       "title": "Parecoxib News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraines (migraine disorder) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2764,7 +2769,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     }
   ],
@@ -2818,24 +2823,24 @@
     {
       "url": "/news/pembrolizumab/",
       "title": "Pembrolizumab News",
-      "count": 30
+      "count": 36
     },
     {
       "url": "/news/melanoma/",
       "title": "melanoma News",
-      "count": 24
+      "count": 30
     }
   ],
   "/drugs/pemetrexed/": [
     {
       "url": "/news/pemetrexed/",
       "title": "Pemetrexed News",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/pleural-mesothelioma/",
       "title": "mesothelioma (pleural mesothelioma) News",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/pericardium-cancer/",
@@ -2847,12 +2852,12 @@
     {
       "url": "/news/pemigatinib/",
       "title": "Pemigatinib News",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "motor neurone disease (amyotrophic lateral sclerosis) News",
-      "count": 6
+      "count": 8
     }
   ],
   "/drugs/pertuzumab/": [
@@ -2903,7 +2908,7 @@
     {
       "url": "/news/kyasanur-forest-disease/",
       "title": "monkey fever (kyasanur forest disease) News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
@@ -2919,7 +2924,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
+      "title": "diabete (diabetes mellitus) News",
       "count": 50
     }
   ],
@@ -2927,12 +2932,12 @@
     {
       "url": "/news/pitolisant/",
       "title": "Pitolisant News",
-      "count": 36
+      "count": 37
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 36
+      "count": 37
     }
   ],
   "/drugs/plerixafor/": [
@@ -2956,12 +2961,12 @@
     {
       "url": "/news/prasugrel/",
       "title": "Prasugrel News",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraines (migraine disorder) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/leprosy/",
@@ -2995,12 +3000,12 @@
     {
       "url": "/news/pregabalin/",
       "title": "Pregabalin News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraines (migraine disorder) News",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/pretomanid/": [
@@ -3029,7 +3034,7 @@
     {
       "url": "/news/prilocaine/",
       "title": "Prilocaine News",
-      "count": 36
+      "count": 37
     },
     {
       "url": "/news/atopic-eczema/",
@@ -3039,7 +3044,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraines (migraine disorder) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -3140,7 +3145,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     },
     {
@@ -3186,7 +3191,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     },
     {
@@ -3301,12 +3306,12 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 36
+      "count": 37
     },
     {
       "url": "/news/parkinson-disease/",
       "title": "maladie de Parkinson (parkinson disease) News",
-      "count": 20
+      "count": 24
     },
     {
       "url": "/news/schizophrenia/",
@@ -3378,12 +3383,12 @@
     {
       "url": "/news/selpercatinib/",
       "title": "Selpercatinib News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraines (migraine disorder) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -3446,7 +3451,7 @@
     {
       "url": "/news/kyasanur-forest-disease/",
       "title": "monkey fever (kyasanur forest disease) News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
@@ -3468,7 +3473,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 36
+      "count": 37
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
@@ -3518,7 +3523,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     }
   ],
@@ -3545,24 +3550,24 @@
     {
       "url": "/news/tasimelteon/",
       "title": "Tasimelteon News",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "motor neurone disease (amyotrophic lateral sclerosis) News",
-      "count": 6
+      "count": 8
     }
   ],
   "/drugs/tecovirimat/": [
     {
       "url": "/news/tecovirimat/",
       "title": "Tecovirimat News",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/mumps-infectious-disease/",
       "title": "mumps (mumps infectious disease) News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/escherichia-coli-infection/",
@@ -3698,7 +3703,7 @@
     {
       "url": "/news/tirzepatide/",
       "title": "Tirzepatide News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/tobramycin/": [
@@ -3913,7 +3918,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraines (migraine disorder) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -3945,7 +3950,7 @@
     {
       "url": "/news/kyasanur-forest-disease/",
       "title": "monkey fever (kyasanur forest disease) News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
@@ -3961,8 +3966,13 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
+    },
+    {
+      "url": "/news/metastatic-neoplasm/",
+      "title": "metastatic cancer (metastatic neoplasm) News",
+      "count": 5
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -3977,11 +3987,6 @@
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News",
-      "count": 3
-    },
-    {
-      "url": "/news/metastatic-neoplasm/",
-      "title": "metastatic cancer (metastatic neoplasm) News",
       "count": 3
     },
     {
@@ -4006,12 +4011,12 @@
     {
       "url": "/news/volanesorsen/",
       "title": "Volanesorsen News",
-      "count": 13
+      "count": 18
     },
     {
       "url": "/news/meningococcal-infection/",
       "title": "meningococcal disease (meningococcal infection) News",
-      "count": 10
+      "count": 15
     },
     {
       "url": "/news/sickle-cell-disease-and-related-diseases/",
@@ -4033,7 +4038,7 @@
     {
       "url": "/news/kyasanur-forest-disease/",
       "title": "monkey fever (kyasanur forest disease) News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
@@ -4072,17 +4077,17 @@
     {
       "url": "/news/ziconotide/",
       "title": "Ziconotide News",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/obesity-disorder/",
       "title": "obesity (obesity disorder) News",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraines (migraine disorder) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/preeclampsia/",

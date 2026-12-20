@@ -3,9 +3,9 @@ layout: default
 title: "mesothelioma (pleural mesothelioma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about mesothelioma (pleural mesothelioma). 21 articles, 2 related drugs."
+description: "Health news about mesothelioma (pleural mesothelioma). 23 articles, 2 related drugs."
 permalink: /news/pleural-mesothelioma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # mesothelioma (pleural mesothelioma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about mesothelioma (pleural mesothelioma)?">
-<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>21 news articles</strong> and 2 related drugs.
+<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>23 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ This page brings together the latest health news about “mesothelioma” and li
 </ul>
 </div>
 
-## Related News (21)
+## Related News (23)
+
+### [Study identifies a molecular "on switch" that may help asbestos-related mesothelioma grow and spread—but no treatment exists yet - Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa1dEckZXTml5XzJVVUUzVWxLeXdwLWp2YjlhVlhFNzRJYWh3SnJGVE5CZlZWZzJrbjNDb1RpLXBBRkRPTEtnUDNrYWY4OHVROV9qdTU2ZFRscHhPenhBRmxlTDdzYlQyVkVnOVpiWmJoTkFBVVhJUXZMcEMwQmwxT1J4RGpvek9MZDB3?oc=5)
+
+2026-12-20
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa1dEckZXTml5XzJVVUUzVWxLeXdwLWp2YjlhVlhFNzRJYWh3SnJGVE5CZlZWZzJrbjNDb1RpLXBBRkRPTEtnUDNrYWY4OHVROV9qdTU2ZFRscHhPenhBRmxlTDdzYlQyVkVnOVpiWmJoTkFBVVhJUXZMcEMwQmwxT1J4RGpvek9MZDB3?oc=5)
+
+---
+
+### [The Malignant Mesothelioma Market Is Projected to Grow to $3.53 Billion by 2030, Expanding at a 6.3% CAGR - EIN News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSVFRNVZrd2o3akU2Rk5rYW5vdUg5Q3g2d0hSaGh1TThzanhfX2pQeDVuWV9GQ1YyTHlGbHQxcHJxZkw3NVNMYkRoVXhFd2xOMDlhUzRMbEVuX2hfNVJWRWsxU0JVZ0N5QkxHRlA3Wm9vQ2s1VXBhNjgxY3A0TlA3T1drZWp5TE9LZ0d3NTJzenl1Y0JTTmJtWFBrcFJ2VkxZb29UUWNONVVlZHNVMVNNeHZiei0ydGpHRVhuRG0zdG5MNllodlJTNHRwUEk4S3pJSHlucEZ1NDYyR1hF?oc=5)
+
+2026-12-18
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSVFRNVZrd2o3akU2Rk5rYW5vdUg5Q3g2d0hSaGh1TThzanhfX2pQeDVuWV9GQ1YyTHlGbHQxcHJxZkw3NVNMYkRoVXhFd2xOMDlhUzRMbEVuX2hfNVJWRWsxU0JVZ0N5QkxHRlA3Wm9vQ2s1VXBhNjgxY3A0TlA3T1drZWp5TE9LZ0d3NTJzenl1Y0JTTmJtWFBrcFJ2VkxZb29UUWNONVVlZHNVMVNNeHZiei0ydGpHRVhuRG0zdG5MNllodlJTNHRwUEk4S3pJSHlucEZ1NDYyR1hF?oc=5)
+
+---
 
 ### [Immunotherapy Gives Hope for Pericardial Mesothelioma](https://news.google.com/rss/articles/CBMingFBVV95cUxONTJCeC1pRUU2TnMxdjk2d00tOU12WFdJOHF1REF2VUlldHBGU1V2cThqTmtlNVA2TDJsX1o2VVlEWVBjblM2cVdWVE9sZndTUmRUb2lDV19YTFN5Y2JCNkRrV0NuYTMxZVNVZFhkcHVtMl9jdUp1VEhKSEVZamxobWJzZFo0eVBuY0ZlSGhmaGZoSHpwNU1BRE1BTk5lZw?oc=5)
 
@@ -50,7 +66,7 @@ Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMingFBVV95cUxO
 
 ### [12 Great Holiday Gifts for Cancer Patients Receiving Treatment](https://news.google.com/rss/articles/CBMifEFVX3lxTFBZQ1hWdDdpSXRSSk9WZHF3ZUhXSkpxYlplTGVCMlBlVENFWXlpNU0tSFZmZUU4em1ySWZjLUJvQTNkN1BYN1VhY25pSXJsM1hORF9OcXFUd1Z2WDJsRzBPNnFjZkZVRUNXUzVuTHVIQmI2T2syUnpRQ1RXc3M?oc=5)
 
-2026-12-17
+2026-12-18
 
 Source: [Mesothelioma.com](https://news.google.com/rss/articles/CBMifEFVX3lxTFBZQ1hWdDdpSXRSSk9WZHF3ZUhXSkpxYlplTGVCMlBlVENFWXlpNU0tSFZmZUU4em1ySWZjLUJvQTNkN1BYN1VhY25pSXJsM1hORF9OcXFUd1Z2WDJsRzBPNnFjZkZVRUNXUzVuTHVIQmI2T2syUnpRQ1RXc3M?oc=5)
 
@@ -72,19 +88,19 @@ Source: [Corsicana Daily Sun](https://news.google.com/rss/articles/CBMi-AFBVV95c
 
 ---
 
-### [Mesothelioma Hope's 2026 Year in Review: National Recognition, Original Research, and Expanded Patient Support - Rutland Herald](https://news.google.com/rss/articles/CBMioAJBVV95cUxNeS1oN1hPVGd4bkhkTFo2SFhyUGhiTVZBU1h4SGVfSXpBMGdKZW5ZYUlTcFRTWElQcm03dHVZRTJFM1NLTGVJV1paVTBIeHVGQjhzNHNvRlZTLWZfLXZUU1Fid1ByaW15Ykt3aF9tWU9ZYTdDYlZTanZtNC1nTDh2M21ZTFc5ZDZaWHd6UHpxUUNCWTVnS0VjVjYxU3UxdnQwRzRBZlRCNnQ4LXdaa0stNlRIakVpMG5aSDZlZ0NhZnd6a1JxQ0ZnR21GMHJiTHJaYmJtUkV3QWpwTHJtRVFDS2lZZkJGWTZ1YU5xVTNIZ2cxQ25yWEcycmxpMWc3SXRsQk11eXFkdlFjbVRoLXZSaklDZjlDYVdxeVBNRzJxRWw?oc=5)
-
-2026-12-17
-
-Source: [Rutland Herald](https://news.google.com/rss/articles/CBMioAJBVV95cUxNeS1oN1hPVGd4bkhkTFo2SFhyUGhiTVZBU1h4SGVfSXpBMGdKZW5ZYUlTcFRTWElQcm03dHVZRTJFM1NLTGVJV1paVTBIeHVGQjhzNHNvRlZTLWZfLXZUU1Fid1ByaW15Ykt3aF9tWU9ZYTdDYlZTanZtNC1nTDh2M21ZTFc5ZDZaWHd6UHpxUUNCWTVnS0VjVjYxU3UxdnQwRzRBZlRCNnQ4LXdaa0stNlRIakVpMG5aSDZlZ0NhZnd6a1JxQ0ZnR21GMHJiTHJaYmJtUkV3QWpwTHJtRVFDS2lZZkJGWTZ1YU5xVTNIZ2cxQ25yWEcycmxpMWc3SXRsQk11eXFkdlFjbVRoLXZSaklDZjlDYVdxeVBNRzJxRWw?oc=5)
-
----
-
 ### [Mesothelioma Hope's 2026 Year in Review: National Recognition, Original Research, and Expanded Patient Support - Times Argus](https://news.google.com/rss/articles/CBMinAJBVV95cUxQdExFbzVvRlVLclBGaDgyVjZlVDhsOHQ3cUVoWEhLYWRLZjhnSzhHQ29SeTZtWjltWmotRnpmNVhTNGlWQXNrRTdrZ054S1dMYkhXdncwSWc3V1o4TlJuRzFEUGVhdzdBWEtLdUN6R042b1B0aTdaX0FoVFhVY2FteFFJSkZUcTdRLVVwc2h1MjlXcC1NOGJSd0ZIdFNPRFNKZ0hPR2JWdjgyaV9IRFU3eEtFeWRGaGFyZkFGVEpVZnNmS2tTb0VnZlN1OXBHSG1KSmlDODBNYy00OGFjZmplMEUtVkxod2Y3d1BKTUx1NlJpdnVESUYzUnJKWExzU1VaNGFUVFUyam5GY1E0WHBSMGlCRmRXaFVva1dXeQ?oc=5)
 
 2026-12-17
 
 Source: [Times Argus](https://news.google.com/rss/articles/CBMinAJBVV95cUxQdExFbzVvRlVLclBGaDgyVjZlVDhsOHQ3cUVoWEhLYWRLZjhnSzhHQ29SeTZtWjltWmotRnpmNVhTNGlWQXNrRTdrZ054S1dMYkhXdncwSWc3V1o4TlJuRzFEUGVhdzdBWEtLdUN6R042b1B0aTdaX0FoVFhVY2FteFFJSkZUcTdRLVVwc2h1MjlXcC1NOGJSd0ZIdFNPRFNKZ0hPR2JWdjgyaV9IRFU3eEtFeWRGaGFyZkFGVEpVZnNmS2tTb0VnZlN1OXBHSG1KSmlDODBNYy00OGFjZmplMEUtVkxod2Y3d1BKTUx1NlJpdnVESUYzUnJKWExzU1VaNGFUVFUyam5GY1E0WHBSMGlCRmRXaFVva1dXeQ?oc=5)
+
+---
+
+### [Mesothelioma Hope's 2026 Year in Review: National Recognition, Original Research, and Expanded Patient Support - Rutland Herald](https://news.google.com/rss/articles/CBMioAJBVV95cUxNeS1oN1hPVGd4bkhkTFo2SFhyUGhiTVZBU1h4SGVfSXpBMGdKZW5ZYUlTcFRTWElQcm03dHVZRTJFM1NLTGVJV1paVTBIeHVGQjhzNHNvRlZTLWZfLXZUU1Fid1ByaW15Ykt3aF9tWU9ZYTdDYlZTanZtNC1nTDh2M21ZTFc5ZDZaWHd6UHpxUUNCWTVnS0VjVjYxU3UxdnQwRzRBZlRCNnQ4LXdaa0stNlRIakVpMG5aSDZlZ0NhZnd6a1JxQ0ZnR21GMHJiTHJaYmJtUkV3QWpwTHJtRVFDS2lZZkJGWTZ1YU5xVTNIZ2cxQ25yWEcycmxpMWc3SXRsQk11eXFkdlFjbVRoLXZSaklDZjlDYVdxeVBNRzJxRWw?oc=5)
+
+2026-12-17
+
+Source: [Rutland Herald](https://news.google.com/rss/articles/CBMioAJBVV95cUxNeS1oN1hPVGd4bkhkTFo2SFhyUGhiTVZBU1h4SGVfSXpBMGdKZW5ZYUlTcFRTWElQcm03dHVZRTJFM1NLTGVJV1paVTBIeHVGQjhzNHNvRlZTLWZfLXZUU1Fid1ByaW15Ykt3aF9tWU9ZYTdDYlZTanZtNC1nTDh2M21ZTFc5ZDZaWHd6UHpxUUNCWTVnS0VjVjYxU3UxdnQwRzRBZlRCNnQ4LXdaa0stNlRIakVpMG5aSDZlZ0NhZnd6a1JxQ0ZnR21GMHJiTHJaYmJtUkV3QWpwTHJtRVFDS2lZZkJGWTZ1YU5xVTNIZ2cxQ25yWEcycmxpMWc3SXRsQk11eXFkdlFjbVRoLXZSaklDZjlDYVdxeVBNRzJxRWw?oc=5)
 
 ---
 

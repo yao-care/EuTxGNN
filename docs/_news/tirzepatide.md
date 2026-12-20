@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tirzepatide. 0 predicted indications."
 permalink: /news/tirzepatide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Tirzepatide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Tirzepatide?">
-<strong>Tirzepatide</strong> currently has <strong>4 news articles</strong>, with 0 predicted indications.
+<strong>Tirzepatide</strong> currently has <strong>5 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Tirzepatide with the latest 
 <p><a href="{{ '/drugs/tirzepatide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Is Tirzepatide Safe for Weight Loss? What the Evidence Shows](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYzZoaEFwX3F0NllHNjAxRHBHVl9qWF9WcUhMQy1PTGVFTnZmXzFGdnJnM1NFR0ROSm1vaU1MM21wbkpVZHJpMlNPUHhrT2U0YWc5YS1vLTM1dVVaVDB5anZCWVVwWTlXNlU4M0hDZGR6UXpqVDhLNTdzdEcyLTlic1dIMkFLMnRxMURrTTJUOVNpejY5NzZF?oc=5)
+
+2026-12-20 <span class="news-drug-tag">Tirzepatide</span>
+
+<span class="news-basis">Link: “tirzepatide” → the news mentions this drug</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYzZoaEFwX3F0NllHNjAxRHBHVl9qWF9WcUhMQy1PTGVFTnZmXzFGdnJnM1NFR0ROSm1vaU1MM21wbkpVZHJpMlNPUHhrT2U0YWc5YS1vLTM1dVVaVDB5anZCWVVwWTlXNlU4M0hDZGR6UXpqVDhLNTdzdEcyLTlic1dIMkFLMnRxMURrTTJUOVNpejY5NzZF?oc=5)
+
+---
 
 ### [Ozempic is less effective than surgery for weight loss, study finds - Daily Mail](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGF1aTR1OERjZGdabWVXd0xkWWpiNGlLTHNodTFGTlJ2QWhvTVJBOWV2c3NMX2UydVZ6bTFwOVFBQ25xVUVVeHNMcXotU3BiOHZxWmJWZ3FtTzU0SC1aSnRpUUxmSS12OXhFWU9oN2dsRmlWRy13Nldsa3hUOWMzUnNTZkJzdFBGUlB4YjRVYlFoYm8?oc=5)
 
