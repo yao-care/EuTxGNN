@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "enfermedad de Parkinson (parkinson disease) News"
+title: "maladie de Parkinson (parkinson disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about enfermedad de Parkinson (parkinson disease). 18 articles, 1 related drugs."
+description: "Health news about maladie de Parkinson (parkinson disease). 20 articles, 1 related drugs."
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
-# enfermedad de Parkinson (parkinson disease) News
+# maladie de Parkinson (parkinson disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about enfermedad de Parkinson (parkinson disease)?">
-<strong>enfermedad de Parkinson (parkinson disease)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about maladie de Parkinson (parkinson disease)?">
+<strong>maladie de Parkinson (parkinson disease)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “enfermedad de Parkinson” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “maladie de Parkinson” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “enfermedad de Parkinso
 </ul>
 </div>
 
-## Related News (18)
+## Related News (20)
+
+### [José Obeso, neurologue : "Un signe très fréquent de la maladie de Parkinson, auquel personne ne prête attention, est qu'un bras cesse de se balancer en marchant"](https://news.google.com/rss/articles/CBMigAFBVV95cUxNR2xCRld6QWI1Nl9mSzQtRzRzSmRjX1kxQUI0UVVvSV9KaWFTeVROMVRyTVk0VEp3UUM2dmdkM2xjVXpqWG9GYldtdkp1RzkxbUNJSHJUVkZJU25ldmVsRk1uZmIwaE5NSkljbTdUOThnM2tKR1pGZG5XVlJta1RiUQ?oc=5)
+
+2026-12-20
+
+Source: [Linternaute.com](https://news.google.com/rss/articles/CBMigAFBVV95cUxNR2xCRld6QWI1Nl9mSzQtRzRzSmRjX1kxQUI0UVVvSV9KaWFTeVROMVRyTVk0VEp3UUM2dmdkM2xjVXpqWG9GYldtdkp1RzkxbUNJSHJUVkZJU25ldmVsRk1uZmIwaE5NSkljbTdUOThnM2tKR1pGZG5XVlJta1RiUQ?oc=5)
+
+---
 
 ### [José A. Obeso, neurólogo, explica una de las primeras señales del párkinson que suele pasar desapercibida: “Se - Diario AS](https://news.google.com/rss/articles/CBMihAJBVV95cUxQc1VJNTZNdldCNTRETVZxbWtZZ3dYUE9UTkc3ZmNacFFyVC1WT1M3Y2tZUDl3a05taE5GaGgzZHRJc29jTzRKNDdWX29PUkpyNEtoMEdBYndKOERUV2NSb2tZWGp0X2FXT1FIa3NLMklMLXotaFZROU8yNUdpUUJpTV9rU1NCOUlibXMtZDM3eTRKd0xnOWpQamFkRVkxVjhFMXdrd1Buem5JV284U0pmckMyU2d5V0VZSU5kVHJ2UGtCWlNYNDg5MGVISWRUNzVFNVV0SGFLa2xMQWVFel9MaTdnQXVlN2dJVGlxS0o2SHYyNmpxcXpRczFvTFBOUjNnLTJTUdIBmAJBVV95cUxQVkpfbW5mUEFRcGhOVWFnOTFxSEs0MWhONDJweC1kSzhLSDE2MGM5QVdDdmU1RDBOODNEeVgwOWQ0emxNWFZ0OEF4RGtGYTdCTkdfSXd0NVBuZHNGdkFGNkNYeFhKa3JQWnA2NWEyMHk3b0VKQ2gxSTBYQ1FlU2pIYmdEYV8zajJZR3pGNDFfTEFxck5KZVhqTXdiRU5ZMTNGUVBSVXpCZHl2amY5RmpTaGp4YUpfU05nTTV4V0hFV19pa0cyZVB1WFNDNWt0WTQxNjNlM01naDhIWDZCYzY3S0xLTjgzMWZqY0F2RkdpZ04zd3hIR0lMcjRjelJaQ2VBb0dYX18yN0tLaEc4dWQ0UndfSEpPNHVK?oc=5)
 
@@ -69,6 +77,14 @@ Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMimgFBVV
 2026-12-17
 
 Source: [Calgary Citizen](https://news.google.com/rss/articles/CBMifEFVX3lxTE93b2hnWWpGR0hmcURPQ2s3Vi1nX0pVWmFvQlVhMnlPbF9WOFFtTklORE9pWVRFdE5jWnY5Z2oxVFlLZERycjFZZ2VhbXZuRmt3NVFxNkJTRGk2RUdvVnRqcGcwVXpMeUZVUFdVT2ZCMDkzT1JjdmVTaVdYdGo?oc=5)
+
+---
+
+### [Un neurólogo desvela una señal temprana del párkinson que casi nadie detecta y aparece al caminar](https://news.google.com/rss/articles/CBMivgFBVV95cUxOUEtjVTBpOGVSTWFkZEowYjl6WjE4R1RrN1p3RkhxQ1g5YVByVTF3MDU5RDJxNjNNdFVMM1NPcjBQRUp3ZzYtNmtoX2JWb3BqSXhfQWxocGt6N3dmdUZ1SmVvcHVrb0VWMkFpZVVfSlU0SGFrdThScTl4VEdKWnQ3NGQzcTZrSDNraWRvSEg0Tklvb1liQXMzVTNuby1wQzhGbVRKTldVTno5QndFMHA0U3NMU2laSEtmZzJyRXB30gHDAUFVX3lxTE1yQWVCTmRFXzRqSUdZWmNyOU1ldlpJWXZBM3lZRWRUMGpfYm9iRnJjYnZGc2RJc0ZJNEVjQ1Y0NEh4Y0hkNUVsQ3BjWWNSN0xVWURoNE14N2NwWEp4QXR4TzFtMUVYZGZNM05ZZ25XNGNmRGNmQ0pSNDRwdkdNV1lEVG9FMFMyZEdFQjk5LVAzN0hSeUFMNXk4cmp5V3JfYUxGbFFEY20tUE9KMC1nSUdOOVhvbFM1SWpkRUx6VmNubjg4VQ?oc=5)
+
+2026-12-17
+
+Source: [Elplural.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxOUEtjVTBpOGVSTWFkZEowYjl6WjE4R1RrN1p3RkhxQ1g5YVByVTF3MDU5RDJxNjNNdFVMM1NPcjBQRUp3ZzYtNmtoX2JWb3BqSXhfQWxocGt6N3dmdUZ1SmVvcHVrb0VWMkFpZVVfSlU0SGFrdThScTl4VEdKWnQ3NGQzcTZrSDNraWRvSEg0Tklvb1liQXMzVTNuby1wQzhGbVRKTldVTno5QndFMHA0U3NMU2laSEtmZzJyRXB30gHDAUFVX3lxTE1yQWVCTmRFXzRqSUdZWmNyOU1ldlpJWXZBM3lZRWRUMGpfYm9iRnJjYnZGc2RJc0ZJNEVjQ1Y0NEh4Y0hkNUVsQ3BjWWNSN0xVWURoNE14N2NwWEp4QXR4TzFtMUVYZGZNM05ZZ25XNGNmRGNmQ0pSNDRwdkdNV1lEVG9FMFMyZEdFQjk5LVAzN0hSeUFMNXk4cmp5V3JfYUxGbFFEY20tUE9KMC1nSUdOOVhvbFM1SWpkRUx6VmNubjg4VQ?oc=5)
 
 ---
 

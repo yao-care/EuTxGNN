@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Prilocaine. 10 predicted indications."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Prilocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Prilocaine?">
-<strong>Prilocaine</strong> currently has <strong>35 news articles</strong>, with 10 predicted indications.
+<strong>Prilocaine</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (36)
+
+### [Why the Allergic Rhinitis Market Is Expected to Grow Significantly by 2036: Key Drivers, Trends, and Opportunities](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdk41ZjFVNVoxTXVSX0lNOGVaTG0yeGlDeTlQSnRJUlg5b1BDTklXVExadGZoRjZaeXo4RU1MSXZGWnM4cU5aTVdPY2NQSV9DN3VhRi1ZdXgzWkdCbTdGTGJpLXpvaVhOQ0VMa1IzbDA3b2Z4anEwXzlPRzA2QlRNZ29ma2lxRmliNjFKNWdxUmNydw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “rhinitis” → predicted indication “rhinitis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdk41ZjFVNVoxTXVSX0lNOGVaTG0yeGlDeTlQSnRJUlg5b1BDTklXVExadGZoRjZaeXo4RU1MSXZGWnM4cU5aTVdPY2NQSV9DN3VhRi1ZdXgzWkdCbTdGTGJpLXpvaVhOQ0VMa1IzbDA3b2Z4anEwXzlPRzA2QlRNZ29ma2lxRmliNjFKNWdxUmNydw?oc=5)
+
+---
 
 ### [Some Women Say Pregnancy Erased Allergies, Migraines, and More. The Science Is Now Catching Up. - Women's Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMlYtNGxkWHhkUDN3c0J2eGR5alZ5NXp6Mk0zQlNmaWU4WUduemJxNERBODh2MGtMYnhtTVRhdXhMZXBPaEM3cmhROV9WSnlYWklqUUxhQUN1eHl4ckhoYk5EMXcyemY5dDlsRDRiQlU2LXNsS2UtVXJMMnYtMWFadWdKVXVZRW5td0E?oc=5)
 

@@ -39,6 +39,66 @@ This page combines the AI-predicted indications for Sunitinib with the latest he
 
 ## Related News (50)
 
+### [Blood and Urine Tests Found Tumor DNA in About Half of 77 Men Newly Diagnosed With Prostate Cancer - Medical Daily](https://news.google.com/rss/articles/CBMijAFBVV95cUxOWHhRTml3UEpuUVoxb2pfaG5hZ0wwZnhrN0VBS2xRcWtyQ2FhbU5MWEcwS2dPZlRfMmt0ZjlYUnZGa1U5S2hDcXM1RU9HVVVXTWVSR3Z3VWZpYWRIWGdpYkRwbF80U1c5amI5RFVCa2l0TktVdk1UTmNqSGhRNU03cGdKRXFTdUVicmtORA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMijAFBVV95cUxOWHhRTml3UEpuUVoxb2pfaG5hZ0wwZnhrN0VBS2xRcWtyQ2FhbU5MWEcwS2dPZlRfMmt0ZjlYUnZGa1U5S2hDcXM1RU9HVVVXTWVSR3Z3VWZpYWRIWGdpYkRwbF80U1c5amI5RFVCa2l0TktVdk1UTmNqSGhRNU03cGdKRXFTdUVicmtORA?oc=5)
+
+---
+
+### [Rare Intratesticular Ectopic Spleen Mimicking a Testicular Tumor: A Case Report](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUGI2VEl4SDhGRDZ4T1lyVFlocjlGY0lFR2xtUk5wSEtnUXJ3N2ROVXFFWG1aYTlBVFAyalZoUWx0UkZ2YWpNR2gtNTd5d0VLenllSXdnQUFZa0dqOWxvWUZxelRwZ19fUW9EbFlLMDJKdGZOVW5RaVdvN0l0NWN1QlhjZUNKQl9XcGtZaVo2THVjNE1ISXJuZ3hwT0NXdlRiREtUU1oya0s5bm9pT256UjlabXlmOEdo?oc=5)
+
+2026-12-20 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUGI2VEl4SDhGRDZ4T1lyVFlocjlGY0lFR2xtUk5wSEtnUXJ3N2ROVXFFWG1aYTlBVFAyalZoUWx0UkZ2YWpNR2gtNTd5d0VLenllSXdnQUFZa0dqOWxvWUZxelRwZ19fUW9EbFlLMDJKdGZOVW5RaVdvN0l0NWN1QlhjZUNKQl9XcGtZaVo2THVjNE1ISXJuZ3hwT0NXdlRiREtUU1oya0s5bm9pT256UjlabXlmOEdo?oc=5)
+
+---
+
+### [NC4K volunteers brighten holidays for families facing cancer - The Columbus Dispatch](https://news.google.com/rss/articles/CBMitAFBVV95cUxQalhfZk9hQjlrWklCV3RWTTNONVp6MldQVEszcFdJMzUwNGFRbnVxRjAyVV9zVVNwOTZFQ2Q3Yjg1aDEyMlREUzhnb0tST19SZ0F6NDVwdVN6cDdGdmFnVEowQjFETW0zUmJHd3R5QnhGdmJhczFGWGM4d3FRb0NVS2EtTk52eU5jbGdxXzVwQlFqWmZnYlZidVRRUVBQNG5TNVQyQm10S0ZFaHZqSVFkNk12YzA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [The Columbus Dispatch](https://news.google.com/rss/articles/CBMitAFBVV95cUxQalhfZk9hQjlrWklCV3RWTTNONVp6MldQVEszcFdJMzUwNGFRbnVxRjAyVV9zVVNwOTZFQ2Q3Yjg1aDEyMlREUzhnb0tST19SZ0F6NDVwdVN6cDdGdmFnVEowQjFETW0zUmJHd3R5QnhGdmJhczFGWGM4d3FRb0NVS2EtTk52eU5jbGdxXzVwQlFqWmZnYlZidVRRUVBQNG5TNVQyQm10S0ZFaHZqSVFkNk12YzA?oc=5)
+
+---
+
+### [Obésité, cancer, caries : les dangers insoupçonnés des sucres cachés et comment s’en préserver - Le Figaro Santé](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWTJjNnpGRUNxQVAxWjlZZDhneEx5MzlrRWhiRVNTeGY2RVdKM284MmRtOHlDTFVzWk5BMVQ4Ym9oZXlfbDNCQlM5V0dKeEI5QlFLbjhrczk5ZHMyaTA0cWtPT3VxVE51YlVBZ2xvdU80MlVkS3hIcnR2WnY2M052STVkbUY4S0ZBS2FWdjBaQWFWdUdMdE0zRnRpNmxEb190bkVlNDd0RW1HR3h2anZhb3FfWGZua01XY1VLMXRJVGFoY1AtV3JaQ0szdW1PZGEtTUdJTTlfMFV6RGF4Z2JOMGdqdU1la2FXa3lB?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Le Figaro Santé](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWTJjNnpGRUNxQVAxWjlZZDhneEx5MzlrRWhiRVNTeGY2RVdKM284MmRtOHlDTFVzWk5BMVQ4Ym9oZXlfbDNCQlM5V0dKeEI5QlFLbjhrczk5ZHMyaTA0cWtPT3VxVE51YlVBZ2xvdU80MlVkS3hIcnR2WnY2M052STVkbUY4S0ZBS2FWdjBaQWFWdUdMdE0zRnRpNmxEb190bkVlNDd0RW1HR3h2anZhb3FfWGZua01XY1VLMXRJVGFoY1AtV3JaQ0szdW1PZGEtTUdJTTlfMFV6RGF4Z2JOMGdqdU1la2FXa3lB?oc=5)
+
+---
+
+### [Cancer colorectal : comment des chercheurs Toulousains ont réussi à convaincre davantage de patients de se faire dépister](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOamptVUlGbzE4UjZfMWNKTHpDLXdwcHRDUWtUT0xfdy1mNTJ3LWdUMTB3MlRpQnBZYldTQmZCUTZUeGZEOUZJRTZjZXdHekVPUFNHS0M2Y3BBMmtTOEtuUENrWG9JbWhBNTBtVjZQNjN3aHhIUlUwR0dURTN1RERFMkpJdmpoa1BjWnJLdlpXbndaeGRJSWQycFI0RjRCaWkyaU56bUVYanRsTlllZ1hQSzg1a3BBLW94STlrWFMwaVpXS1ZzSENFLUYwNU42V2R4S3lwd2xpdmxDaXd1QmxuYzBBaldLQVUxcnl0Q2Z4NEVTeTJKVVlTRk1VSUo?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [ladepeche.fr](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOamptVUlGbzE4UjZfMWNKTHpDLXdwcHRDUWtUT0xfdy1mNTJ3LWdUMTB3MlRpQnBZYldTQmZCUTZUeGZEOUZJRTZjZXdHekVPUFNHS0M2Y3BBMmtTOEtuUENrWG9JbWhBNTBtVjZQNjN3aHhIUlUwR0dURTN1RERFMkpJdmpoa1BjWnJLdlpXbndaeGRJSWQycFI0RjRCaWkyaU56bUVYanRsTlllZ1hQSzg1a3BBLW94STlrWFMwaVpXS1ZzSENFLUYwNU42V2R4S3lwd2xpdmxDaXd1QmxuYzBBaldLQVUxcnl0Q2Z4NEVTeTJKVVlTRk1VSUo?oc=5)
+
+---
+
+### [Vitamin D und Magnesium: So wirken sie zusammen - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQckM0OVRVZExqaUp3UUNwYjRWelM5SlFvczZsb0doSzZ0aXRBWTNpbVJVcUNzY2xrRHNVNHJWbWprWTdURlk1Y0pRYXdyZzluYVlNREpNOEQ0YzJkZ1VxWmtiZkxvSFkyUWx2emdXMm4wekRwdVd2aGNwVjUzemNNR1RTTTJ4Zkt4cE0tMW8yUU9ENWVUZFVONmJ5ZHVHOTBEMkpZZkgwWnhTdkE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Link: “Krebs” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQckM0OVRVZExqaUp3UUNwYjRWelM5SlFvczZsb0doSzZ0aXRBWTNpbVJVcUNzY2xrRHNVNHJWbWprWTdURlk1Y0pRYXdyZzluYVlNREpNOEQ0YzJkZ1VxWmtiZkxvSFkyUWx2emdXMm4wekRwdVd2aGNwVjUzemNNR1RTTTJ4Zkt4cE0tMW8yUU9ENWVUZFVONmJ5ZHVHOTBEMkpZZkgwWnhTdkE?oc=5)
+
+---
+
 ### [How a Community Partnership Brought a Support Group Into an Oncology Clinic - Oncology Nursing News](https://news.google.com/rss/articles/CBMisAFBVV95cUxNUmNDcURrLWFkcE1Ca2V3Zzg2OTRuZ3NXYmF5Z0FpZm03NHdLQzhuc1N0dlBBd2Q1a3prVGhUdGVjTjhxc0tiSDBuZEJJQm95OFlMSWtuY1RRbGlNWnlGczVZai1odG1wYWMtTHdPbEwwY3I0SE93RkJfSS1uQndYMmdxbzlpdF9WcVVoWlNKQUoyYzFiTWwzd0pxZ2VPTWR4QS1yYlRoeWRvUGxiTUVQUA?oc=5)
 
 2026-12-19 <span class="news-indication-tag">oncology</span>
@@ -49,6 +109,16 @@ Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMisAFBVV9
 
 ---
 
+### [HCC Gene Score Tracks Survival and Immune-Rich Tumor Regions](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMzdnT2t5OXhGejctcVN2a3BRcXVXNGFIdklsZ044Nzhoa05La2hNT1dCc1dhTmIzMklncDMyZjZ3c0lKYnN3UTlCT3RyNE9kdkpsVmJGRXZUVkUxcnhIMFFzX1Nid1hTRVJHV1NfMnRhbmhyS01WNWhSYTY5dlg3anlkbFVZd3BLXzlheFR3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMzdnT2t5OXhGejctcVN2a3BRcXVXNGFIdklsZ044Nzhoa05La2hNT1dCc1dhTmIzMklncDMyZjZ3c0lKYnN3UTlCT3RyNE9kdkpsVmJGRXZUVkUxcnhIMFFzX1Nid1hTRVJHV1NfMnRhbmhyS01WNWhSYTY5dlg3anlkbFVZd3BLXzlheFR3?oc=5)
+
+---
+
 ### [From Monitoring to Escalation: How APPs Are Navigating Modern CLL Care - Oncology Nursing News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeWNnOWtWU29jbnhkaURGQi1hVWgxaDdYd3FpZm5YRm1XMThCN1FrdEVtMy11T0xJcFFtc01pMUE3S2o0REtRNy04Y0dKR2U0aGpfQnR5dUhtZ1pLaEdiMmJTMjQwcVEwMHc1SFBkamhSNjI5RVJnMXhzRDk3SmFjR3NPanRpLUt3SFZkZVhqUVdxZ2R3MFM3d1dvN0JHSXE4WnRCSk83cTc?oc=5)
 
 2026-12-19 <span class="news-indication-tag">oncology</span>
@@ -56,6 +126,16 @@ Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMisAFBVV9
 <span class="news-basis">Link: “oncology” → predicted indication “liposarcoma” (L2)</span>
 
 Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeWNnOWtWU29jbnhkaURGQi1hVWgxaDdYd3FpZm5YRm1XMThCN1FrdEVtMy11T0xJcFFtc01pMUE3S2o0REtRNy04Y0dKR2U0aGpfQnR5dUhtZ1pLaEdiMmJTMjQwcVEwMHc1SFBkamhSNjI5RVJnMXhzRDk3SmFjR3NPanRpLUt3SFZkZVhqUVdxZ2R3MFM3d1dvN0JHSXE4WnRCSk83cTc?oc=5)
+
+---
+
+### [Omental Tumor Removal Resolved Hypoglycemia in an 83-Year-Old Woman](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUWZJckRIR0RfcFoySlpBMlY3YzZLUElVM0RIQnZScXR5T2JsQ0pZR0xvenNJLVVGV2tpU0RSQkMzODJuX0RJNGNxUkJuT1pER1h2ZEZOQ1VlZXFTSVpWVnRvdXRpTm5RUVpfRV9UdURNakJ4WWRCZ2xyZnM1RE9RZDdpVHdjcTNpRXJsLVhMdGZMeUZwbXRR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUWZJckRIR0RfcFoySlpBMlY3YzZLUElVM0RIQnZScXR5T2JsQ0pZR0xvenNJLVVGV2tpU0RSQkMzODJuX0RJNGNxUkJuT1pER1h2ZEZOQ1VlZXFTSVpWVnRvdXRpTm5RUVpfRV9UdURNakJ4WWRCZ2xyZnM1RE9RZDdpVHdjcTNpRXJsLVhMdGZMeUZwbXRR?oc=5)
 
 ---
 
@@ -89,6 +169,16 @@ Source: [Le Figaro](https://news.google.com/rss/articles/CBMipAFBVV95cUxOc3oySjc
 
 ---
 
+### [Pop icon’s ex dead at 55 weeks after undergoing spinal tumor surgery](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2VGVnpQNVI1Y2VKUHZjMkZOUllqWGRGRW5KaUx0cnFRU045aHkxTlY3U2ZtaHRIMGtiUnB5OGFCWjdZN29EYWtFQVIyLThadU52TUd1X0c3WDFRSWRLSnpGMEJRZmJKamZ4VWI0TWZ1UzhvQVpPRmc1ODJ3RlBsa1hXakRpbTV5b2tjOFRrTzRsSnhjX1Z4aE40UU8wTENZbnNEakVpNkNjNmc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2VGVnpQNVI1Y2VKUHZjMkZOUllqWGRGRW5KaUx0cnFRU045aHkxTlY3U2ZtaHRIMGtiUnB5OGFCWjdZN29EYWtFQVIyLThadU52TUd1X0c3WDFRSWRLSnpGMEJRZmJKamZ4VWI0TWZ1UzhvQVpPRmc1ODJ3RlBsa1hXakRpbTV5b2tjOFRrTzRsSnhjX1Z4aE40UU8wTENZbnNEakVpNkNjNmc?oc=5) · [Syracuse.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3hJTlBaUUgtMnFlVmg1NkdXZnA5SDR5YzFMd2J2MjhVWndhUlRDdHJsZkF5cEFHWm41dzhGeV9jTWdMUnVKUXp5ZjBheXhodlBxSHFGbGlQNm15aXZjU1ZpMWd3VlhGNllDLVNsMl90TjlBYmQ3S294MS1PME9aUmZwTThnY1p2b3Bvam8yQTFpNDNiQVFmckZkYWlzcFJxRkpRNG5IVURkZnBsdC0xVS10bFAyMFFvbFFz0gHPAUFVX3lxTE15U28zWU03T21ObTJmRG1lN212UHdldFBheGdZUWVmejA5UHVpMk1MWi1fblpyanRGV2p6akdiYXNpbEdtTmVPcTdxY2o4TzR1UE1XZmpHU3VzcmxRdDVJcnpsb2pWVUR3Z1daQXZnMk1sR01BU05GZDUyeWNvZmJ1SHpGZF9meVhhcXhGZmEzVEV3RTAxZHBCZTFtSW9HTi1qRDVOUEllQ0xSeFNESFhlY1dTbC0ybjZMZkRpNE5xWjFIbWlON2tlOW04OV9lWQ?oc=5)
+
+---
+
 ### [HIF-1α, CDK12 and Slug Linked to Kidney Cancer Progression](https://news.google.com/rss/articles/CBMikAFBVV95cUxQU0hwYnBTd081RlBoOEc1bzJDWERSNDREVjFKQU1qX1NHdjRtN3lpS3dNOGR6OTlXT0pnN3Y5THpXN04ydUo3dURJa0R5VWM1NGFFNV9WME9TMVV0YS1SUWE0ZzdVcnlhX0RjelVabjdNMzlMa3ppTGR6azVheGpILTQ3bFlxY3V5MXNzU3RXYWY?oc=5)
 
 2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
@@ -96,6 +186,46 @@ Source: [Le Figaro](https://news.google.com/rss/articles/CBMipAFBVV95cUxOc3oySjc
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQU0hwYnBTd081RlBoOEc1bzJDWERSNDREVjFKQU1qX1NHdjRtN3lpS3dNOGR6OTlXT0pnN3Y5THpXN04ydUo3dURJa0R5VWM1NGFFNV9WME9TMVV0YS1SUWE0ZzdVcnlhX0RjelVabjdNMzlMa3ppTGR6azVheGpILTQ3bFlxY3V5MXNzU3RXYWY?oc=5)
+
+---
+
+### [Torin2 impairs PINK1-Parkin-mediated mitophagy to promote tumor pyroptosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XMTBaclgzWUJDV0tEZjlscm9KWDhmTTlBeXpBUlVQa0tSamFmbGpNT1R5Y0tpWHVTQ18xdnRxVzBydFR3cEhjOTVUZjhMQmUxbTBpSmk3bFhXVzBlVURz?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XMTBaclgzWUJDV0tEZjlscm9KWDhmTTlBeXpBUlVQa0tSamFmbGpNT1R5Y0tpWHVTQ18xdnRxVzBydFR3cEhjOTVUZjhMQmUxbTBpSmk3bFhXVzBlVURz?oc=5)
+
+---
+
+### [Tumor-Informed ctDNA Assay Performance in Head and Neck Cancer](https://news.google.com/rss/articles/CBMilgFBVV95cUxNRlB1ZXdOakVXNEV0UkpEZGpzUkhsVUFyS1g2cHU2Sjdkb0RwOGJYNXEyMnhTTzIzclh2ZjFxYXpDTnhrbmZCS3NGRWNjNDZfVWVLcDVxTVFidTA5SUprOUJDVU9JX3NUaGtrZHMxU0VyS3dKSXl6WFdIT2JxamhacjU0VTZWMEdYNUdkSTlGLWIyQ1VzZGc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMilgFBVV95cUxNRlB1ZXdOakVXNEV0UkpEZGpzUkhsVUFyS1g2cHU2Sjdkb0RwOGJYNXEyMnhTTzIzclh2ZjFxYXpDTnhrbmZCS3NGRWNjNDZfVWVLcDVxTVFidTA5SUprOUJDVU9JX3NUaGtrZHMxU0VyS3dKSXl6WFdIT2JxamhacjU0VTZWMEdYNUdkSTlGLWIyQ1VzZGc?oc=5)
+
+---
+
+### [Choosing Tumor-Informed vs HPV-Directed ctDNA Assays](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVU0TGZ4WWttZHZGREdnMk5nRXc3dnBTeDM4MjBEbHoxNW13U3p0d0tJTHFXX1FNOWZCakV1OEkzUVdvZzltYkxRV3A3LWI3cFlZZ295djUxN3F3dHYwbExYaElPQW5jU3NiTXRJNGk0V2tPU292X2xxXzB3YVFqTGc2QUo3Zm5y?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVU0TGZ4WWttZHZGREdnMk5nRXc3dnBTeDM4MjBEbHoxNW13U3p0d0tJTHFXX1FNOWZCakV1OEkzUVdvZzltYkxRV3A3LWI3cFlZZ295djUxN3F3dHYwbExYaElPQW5jU3NiTXRJNGk0V2tPU292X2xxXzB3YVFqTGc2QUo3Zm5y?oc=5)
+
+---
+
+### [Antagonism of the α7nAChR exerts anti-tumor and immunomodulatory activity in metastatic colorectal cancer via expansion of C1qa+ macrophages | Cell Death & Disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yd2NWd0FGTWZQX0drSGVyV1NpeW5NV2E0NVMxcFp1SG41SmMzemRYYUhjcFRQd0dRWVlleFpIbEwzX2t5NWZvb0lWQXQwcHl5cElwYTlaLTdkYzFaeTZJ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yd2NWd0FGTWZQX0drSGVyV1NpeW5NV2E0NVMxcFp1SG41SmMzemRYYUhjcFRQd0dRWVlleFpIbEwzX2t5NWZvb0lWQXQwcHl5cElwYTlaLTdkYzFaeTZJ?oc=5)
 
 ---
 
@@ -295,7 +425,7 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiakFVX3lxTE0zaU14Vmt
 
 ### [California finds cluster of rare childhood bone cancer in Orange county community - The Guardian](https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2RGLXRMS09sVDdVb2NjSGU0el84UTZtM252bFVqM1lrcUFWbmlESVE3R1FYSDBJLVFNV184MlZPUWxxcUhCNXc2RzZUR1dUQ0NzTWV4dnJjWEJtc2hlbTU2Y3RaYUxZZVFnWDBjUmVZMVBHZVZZNWJJM2RYYTJvWA?oc=5)
 
-2026-12-18 <span class="news-indication-tag">cancer</span>
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
 
@@ -430,136 +560,6 @@ Source: [International Business Times, Singapore Edition](https://news.google.co
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
 
 Source: [Ouest-France](https://news.google.com/rss/articles/CBMirgJBVV95cUxOdGV5UklCX1V1ZVZha2kwMW5DRWp4MHlnM3JZaFdwVnFzb3JDOUZxWVEyeU4wcGxtOHBNUi1PZFVKSnRad21hWktMamZ5QUUwUjdpZXBOMlBSZXZ6SFZBUmNESVBnTlM5dUduN2hGemFFNkdpUjZLMzI1MkRIcEFxWGNWdEt0ak5oQ2g2ZnFxSFFGbEEyYXpkcGZkY1ZxRnNCSEVRZ3F6RXBZdmFkRFlwNFZ0ZlROVG5uRUhDTTlOSHIzLXJPZ0t0TjY5UmZVZjlRR1NyZjUxZ01mTmprZ0hRUndFZUJQdzhGVWg2ZVFkWVE3bXNOOFNXbDhGOXFuT3pRR01fVDV6czBkc2djTXlIVmdtMkcyT2ppeTNhMnBFM093ZEc3YnZWUTdsa0dCdw?oc=5)
-
----
-
-### [Contraception and brain tumour risk: what women need to know after new UK guidance - Around Prague](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRVVoZEktTkNPY2tYWlhiWDhPZkxGLV80U25XaTl1M2xlMS1SdnlzaUlERGpURTJVaThTaXRQdDc1MlJjTjVHdXYzRklCVTZDb1hYUDdhZW5YSHc2M0VQNG1UVjBoWm52TTZGUXZRUmM1WlZiMEtQb0RINDRaUUpyclhGNlpubUJTZk1TeUZwZUNVemZWREJERDFjZVNlU0x2cTRTV2VYRjN5QW8?oc=5)
-
-2026-12-18 <span class="news-indication-tag">tumour</span>
-
-<span class="news-basis">Link: “tumour” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [Around Prague](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRVVoZEktTkNPY2tYWlhiWDhPZkxGLV80U25XaTl1M2xlMS1SdnlzaUlERGpURTJVaThTaXRQdDc1MlJjTjVHdXYzRklCVTZDb1hYUDdhZW5YSHc2M0VQNG1UVjBoWm52TTZGUXZRUmM1WlZiMEtQb0RINDRaUUpyclhGNlpubUJTZk1TeUZwZUNVemZWREJERDFjZVNlU0x2cTRTV2VYRjN5QW8?oc=5)
-
----
-
-### [Cancer du pancréas : les patients réclament l’accès à ce médicament qui double la survie](https://news.google.com/rss/articles/CBMijgFBVV95cUxOOERUMHJnc2ZjQ29YdUJFalhLQ01iNjg4OW9yVjVuRW1jcnJMbnIzRUFuaXN3V1NuUG5mM1ROTGg3aVNaUk40eExvV2w4RExkQWFNR2E4bHNnUnAzRy00d2lzSVkyMFFwdVFCeGZMSUhyckJONUlrbUZyR1dTSExZYVN2NzRhOGJmS0Rvb2hB?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [ma-sante.news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOOERUMHJnc2ZjQ29YdUJFalhLQ01iNjg4OW9yVjVuRW1jcnJMbnIzRUFuaXN3V1NuUG5mM1ROTGg3aVNaUk40eExvV2w4RExkQWFNR2E4bHNnUnAzRy00d2lzSVkyMFFwdVFCeGZMSUhyckJONUlrbUZyR1dTSExZYVN2NzRhOGJmS0Rvb2hB?oc=5)
-
----
-
-### [Do not stop taking contraception over brain tumour concerns, experts urge - The Independent](https://news.google.com/rss/articles/CBMiogFBVV95cUxNbkJ1MlpWUWxWcWY5SE94VmhoOXZFOVphY21INDEtelpQR0xUcEsxZ1dxQkgySDBwQ1JMN1FyNHRsWVFxWTJzVFA1bGpCS09jZG05SnpZTFNVaG1BZ3lRS1F6LXRCOVA3Zy15eFBIc0FTSW9qNC1JMERTVVVpYU9MZHlaeFNja0lxWDhSUFk3X0Y3djREMFFhbmFtcmRKclR2b1E?oc=5)
-
-2026-12-18 <span class="news-indication-tag">tumour</span>
-
-<span class="news-basis">Link: “tumour” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [The Independent](https://news.google.com/rss/articles/CBMiogFBVV95cUxNbkJ1MlpWUWxWcWY5SE94VmhoOXZFOVphY21INDEtelpQR0xUcEsxZ1dxQkgySDBwQ1JMN1FyNHRsWVFxWTJzVFA1bGpCS09jZG05SnpZTFNVaG1BZ3lRS1F6LXRCOVA3Zy15eFBIc0FTSW9qNC1JMERTVVVpYU9MZHlaeFNja0lxWDhSUFk3X0Y3djREMFFhbmFtcmRKclR2b1E?oc=5)
-
----
-
-### [TCF7L2-driven transcriptional programs integrate ferroptosis resistance and immunosuppression in clear cell renal cell carcinoma](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KanpybmNHdmlVMFVBUnJIUEc3WHdyU3ZwcUJoV2h4YjJZd0NEZVdib1RSYVF1SFVuWXVqeFgwbjZEMjFsdkYtTVV6R291UTlGS2RLZGpjNTB2SlI4ZU53?oc=5)
-
-2026-12-18 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">clear cell renal cell carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KanpybmNHdmlVMFVBUnJIUEc3WHdyU3ZwcUJoV2h4YjJZd0NEZVdib1RSYVF1SFVuWXVqeFgwbjZEMjFsdkYtTVV6R291UTlGS2RLZGpjNTB2SlI4ZU53?oc=5)
-
----
-
-### [Male Breast Cancer: Leone on Endocrine Therapy and the ETHAN Trial - Targeted Onc](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDdEYzFSbmdseF9rdTlIRW1kRGRnNENhU1Z5dVhwLVJDYXM3WUFzQkVaS3dIWGVZRzlURkVuMWdGN3N2aGVWeDFwSFJqUkNoY19KRnhYWG80YXFpb25jaktWTTVBZEl4MGJiRkFiU2RBT2lveXp0R3dfa1RrcDZmT0Q1TUxqVm9o?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [Targeted Onc](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDdEYzFSbmdseF9rdTlIRW1kRGRnNENhU1Z5dVhwLVJDYXM3WUFzQkVaS3dIWGVZRzlURkVuMWdGN3N2aGVWeDFwSFJqUkNoY19KRnhYWG80YXFpb25jaktWTTVBZEl4MGJiRkFiU2RBT2lveXp0R3dfa1RrcDZmT0Q1TUxqVm9o?oc=5)
-
----
-
-### [Bladder cancer reports show pembrolizumab neuropathy and older-age ILD signals](https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3RfWExNbFFBc3pjNkt3NnVaNmMzMm4zNnEwZ2lFM1NfbURXU2ZILTMtZkNreUxFb2d3V3RJZkVWMWpOTUcxeUt2VGVqSTFKRzFEWnZfSUQyV29uTkhDN19sUVVVeWhOYlF1TUJYeC1UbXZhUmtSbHRuZGJ0akxPWHNDaVg3S29NRVN6b3ZjcGJoNVRUNlU5QUhsWTZha3F3emFZNHdB?oc=5)
-
-2026-12-18 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3RfWExNbFFBc3pjNkt3NnVaNmMzMm4zNnEwZ2lFM1NfbURXU2ZILTMtZkNreUxFb2d3V3RJZkVWMWpOTUcxeUt2VGVqSTFKRzFEWnZfSUQyV29uTkhDN19sUVVVeWhOYlF1TUJYeC1UbXZhUmtSbHRuZGJ0akxPWHNDaVg3S29NRVN6b3ZjcGJoNVRUNlU5QUhsWTZha3F3emFZNHdB?oc=5)
-
----
-
-### [Health experts give verdict on taking contraception amid brain tumour fears - The Independent](https://news.google.com/rss/articles/CBMiogFBVV95cUxQdjd2QTRBa1hwVWROQlQyeGktdXNEYmRjeDc5R2VoNVJZOVR4RGZJTmotMUNMZ0VLZGVwUEtfcUFtMTdvaWFOTGhQcUl6Z2xtM3MwbGk5T0dvb2l1ak5OVGJQb3Z0Z1VQRHpWa1huX0hJU0ROdzAyXzhGTVl4dVVFWVA1UzBDQ3FDSW9HZXFicWVyWERiRGpvWG5haFFQLUdNVEE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">tumour</span>
-
-<span class="news-basis">Link: “tumour” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [The Independent](https://news.google.com/rss/articles/CBMiogFBVV95cUxQdjd2QTRBa1hwVWROQlQyeGktdXNEYmRjeDc5R2VoNVJZOVR4RGZJTmotMUNMZ0VLZGVwUEtfcUFtMTdvaWFOTGhQcUl6Z2xtM3MwbGk5T0dvb2l1ak5OVGJQb3Z0Z1VQRHpWa1huX0hJU0ROdzAyXzhGTVl4dVVFWVA1UzBDQ3FDSW9HZXFicWVyWERiRGpvWG5haFFQLUdNVEE?oc=5)
-
----
-
-### [Merck and Moderna's mRNA cancer vaccine clears interim bar in bladder cancer - The Pharma Letter](https://news.google.com/rss/articles/CBMivAFBVV95cUxQXzFlVjJ6bTBrUXBoMEtOMW9NOWZCcTk1a0MxVldRZ1BvTUJNVDdLMXdnVG1ha01CVkFwU1J0R1lDdWswRUFxWDczM0s5ajFMM18xYXdWSDQzMk95ZnBydTZUTVBFLTl6OXBkTzh1Z1QyMTgwY0NIMldrWURLcjBQMmxEZ1NaUkh4RzJqMG81WHRwOWdKZmpvSGNGdHBfY1FNSzJfQXlTcnZSRmNDRVZoOU9idFpFc0daWGlOSg?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMivAFBVV95cUxQXzFlVjJ6bTBrUXBoMEtOMW9NOWZCcTk1a0MxVldRZ1BvTUJNVDdLMXdnVG1ha01CVkFwU1J0R1lDdWswRUFxWDczM0s5ajFMM18xYXdWSDQzMk95ZnBydTZUTVBFLTl6OXBkTzh1Z1QyMTgwY0NIMldrWURLcjBQMmxEZ1NaUkh4RzJqMG81WHRwOWdKZmpvSGNGdHBfY1FNSzJfQXlTcnZSRmNDRVZoOU9idFpFc0daWGlOSg?oc=5)
-
----
-
-### [Renal Cell Carcinoma With Venous Tumor Thrombus: Can Neoadjuvant Therapy Transform Surgical Outcomes? New Insights Into Immunotherapy, Thrombectomy and Anticoagulation with Daniel V. Araujo](https://news.google.com/rss/articles/CBMib0FVX3lxTE1mVXBWS2ZBTmZKY0hrODdDOTJzTE9sdmFXYVpTTjkxY195ZmwyT3YyUG5PbWVRb2xBenZ0cmFYWkdWYXBzUE9fa2hBbkN5dUdJdFgySklPeExtR2QwSEFBMURmS2p0ZGlnZnctWW4yYw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1mVXBWS2ZBTmZKY0hrODdDOTJzTE9sdmFXYVpTTjkxY195ZmwyT3YyUG5PbWVRb2xBenZ0cmFYWkdWYXBzUE9fa2hBbkN5dUdJdFgySklPeExtR2QwSEFBMURmS2p0ZGlnZnctWW4yYw?oc=5)
-
----
-
-### [‘Colon Cancer Is Rising in Young Adults. I Was Diagnosed at 31—These Are the Signs You Shouldn’t Ignore.’ - Women's Health](https://news.google.com/rss/articles/CBMilAFBVV95cUxNengzSDJiRi1Qa1dyR1JqbGRyS08tcTU1aU5qOE9wV25QX0l0R2NoazJHa3JrS3l6Tk1OSlhYZ1ZiWE5EZ21yQ0dISjljSmhnVmxONlc1RFhnR0pOYXRId1E4U2tNakVvbGZtRWpMS2J1QzlOaXRYNzE3b1hELXY2TktweTBmUnNpMF9Mc0FDUXlCcDFS?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [Women's Health](https://news.google.com/rss/articles/CBMilAFBVV95cUxNengzSDJiRi1Qa1dyR1JqbGRyS08tcTU1aU5qOE9wV25QX0l0R2NoazJHa3JrS3l6Tk1OSlhYZ1ZiWE5EZ21yQ0dISjljSmhnVmxONlc1RFhnR0pOYXRId1E4U2tNakVvbGZtRWpMS2J1QzlOaXRYNzE3b1hELXY2TktweTBmUnNpMF9Mc0FDUXlCcDFS?oc=5)
-
----
-
-### [HBV and Liver Fluke Coinfection Linked to Higher Liver Cancer Odds](https://news.google.com/rss/articles/CBMilgFBVV95cUxQLXFyQ3pKUFM0VmxScHhzUldlNVdVNTFFOVVOV1BNbjVZeVc5anl1T2NxNGV5cHBaamdnR3drSnBST0doUF9VdVpLcnA2MWZGOExNSGxzSWJVZ2llbXNvcjFTZXZBcF81NkVhQU5vd2U0eUZGUHlBTVR3QnQtYW9VQjRSRGhtZ0tCaWx0ZzRJUHJQS0VoLXc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver fluke</span> <span class="news-indication-tag">coinfection</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQLXFyQ3pKUFM0VmxScHhzUldlNVdVNTFFOVVOV1BNbjVZeVc5anl1T2NxNGV5cHBaamdnR3drSnBST0doUF9VdVpLcnA2MWZGOExNSGxzSWJVZ2llbXNvcjFTZXZBcF81NkVhQU5vd2U0eUZGUHlBTVR3QnQtYW9VQjRSRGhtZ0tCaWx0ZzRJUHJQS0VoLXc?oc=5)
-
----
-
-### [Fixed HCC Molecular Scores Correlate Across Two Tumour Cohorts](https://news.google.com/rss/articles/CBMikAFBVV95cUxPbTRvZ09qWGM5bVBUWExPbXhJSVN2aFdjLXFFNXh5MTB2bktMdmdCa0EwYks0WUZxQzhYb2tpUDFxRmh3eEwwMGZ2OHRMWjJqOUExaUhhYklMZDdTbWR2bEh3OHFsQVhPRngyc28taGY5cmJFVmZlTWdHMVAxMFZ3dWx4dWM5Zk5kZkVYcjRCVEQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">tumour</span>
-
-<span class="news-basis">Link: “tumour” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxPbTRvZ09qWGM5bVBUWExPbXhJSVN2aFdjLXFFNXh5MTB2bktMdmdCa0EwYks0WUZxQzhYb2tpUDFxRmh3eEwwMGZ2OHRMWjJqOUExaUhhYklMZDdTbWR2bEh3OHFsQVhPRngyc28taGY5cmJFVmZlTWdHMVAxMFZ3dWx4dWM5Zk5kZkVYcjRCVEQ?oc=5)
-
----
-
-### [Cancer Vaccine News: Moderna Bladder Result and UK mRNA Rules Explained - Around Prague](https://news.google.com/rss/articles/CBMirwFBVV95cUxOalhqYXJGVk43dDJrVEJTcU5QaU5sQ2t5RDNXenJZU0pPcDA0U05BRmtGWVJiXzF5d1RPeC13RHZvd0FXWldjWmNVTnRYQlJVcjBuT1NQVERWQUVRbnhOaEw0aDAzbGFJaUxOb21aaTFHUW1OUklFdVh1VDFLUk5rY2pnRldPR245T01lZktheE1CUFM5RGxPVUhNQ0VkT2ljc19zSTdGamF5aGhLMzJr?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [Around Prague](https://news.google.com/rss/articles/CBMirwFBVV95cUxOalhqYXJGVk43dDJrVEJTcU5QaU5sQ2t5RDNXenJZU0pPcDA0U05BRmtGWVJiXzF5d1RPeC13RHZvd0FXWldjWmNVTnRYQlJVcjBuT1NQVERWQUVRbnhOaEw0aDAzbGFJaUxOb21aaTFHUW1OUklFdVh1VDFLUk5rY2pnRldPR245T01lZktheE1CUFM5RGxPVUhNQ0VkT2ljc19zSTdGamF5aGhLMzJr?oc=5)
 
 ---
 

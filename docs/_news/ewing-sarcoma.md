@@ -3,9 +3,9 @@ layout: default
 title: "Ewing's sarcoma (ewing sarcoma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Ewing's sarcoma (ewing sarcoma). 2 articles, 7 related drugs."
+description: "Health news about Ewing's sarcoma (ewing sarcoma). 3 articles, 7 related drugs."
 permalink: /news/ewing-sarcoma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Ewing's sarcoma (ewing sarcoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Ewing's sarcoma (ewing sarcoma)?">
-<strong>Ewing's sarcoma (ewing sarcoma)</strong> currently has <strong>2 news articles</strong> and 7 related drugs.
+<strong>Ewing's sarcoma (ewing sarcoma)</strong> currently has <strong>3 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,21 @@ This page brings together the latest health news about “Ewing's sarcoma” and
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [Is there a cancer cluster in Ladera Ranch? Yes, the state found 7.5 times the expected Ewing sarcoma cases](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMnAzOG1aYy1TaTQ3bm4tVko0M0wxQy03MzJqMlRtNTBJbmtTeWtubkdvVGdhMUJUdlp2cXRfZ3VWWC1tbHdfSGIxWjF5WkZHS1lZTU9lOXhiUzVGaVhuTUpxeDBDV3hBenRRV3ZpUW1CZnlzVE12bEVrZlVTdU04ellGS0VDQkdvclJNNWlmOGRjYlVQOU5hNUxydlVIZ1NoR3dxdzJZTUZqdFJnY3k2NlNIVnp2dFczc2c?oc=5)
 
 2026-12-19
 
 Source: [Nacionale](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMnAzOG1aYy1TaTQ3bm4tVko0M0wxQy03MzJqMlRtNTBJbmtTeWtubkdvVGdhMUJUdlp2cXRfZ3VWWC1tbHdfSGIxWjF5WkZHS1lZTU9lOXhiUzVGaVhuTUpxeDBDV3hBenRRV3ZpUW1CZnlzVE12bEVrZlVTdU04ellGS0VDQkdvclJNNWlmOGRjYlVQOU5hNUxydlVIZ1NoR3dxdzJZTUZqdFJnY3k2NlNIVnp2dFczc2c?oc=5)
+
+---
+
+### [California finds cluster of rare childhood bone cancer in Orange county community - The Guardian](https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2RGLXRMS09sVDdVb2NjSGU0el84UTZtM252bFVqM1lrcUFWbmlESVE3R1FYSDBJLVFNV184MlZPUWxxcUhCNXc2RzZUR1dUQ0NzTWV4dnJjWEJtc2hlbTU2Y3RaYUxZZVFnWDBjUmVZMVBHZVZZNWJJM2RYYTJvWA?oc=5)
+
+2026-12-18
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2RGLXRMS09sVDdVb2NjSGU0el84UTZtM252bFVqM1lrcUFWbmlESVE3R1FYSDBJLVFNV184MlZPUWxxcUhCNXc2RzZUR1dUQ0NzTWV4dnJjWEJtc2hlbTU2Y3RaYUxZZVFnWDBjUmVZMVBHZVZZNWJJM2RYYTJvWA?oc=5)
 
 ---
 

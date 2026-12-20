@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Rotigotine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 </div>
 
 ## Related News (50)
+
+### [José Obeso, neurologue : "Un signe très fréquent de la maladie de Parkinson, auquel personne ne prête attention, est qu'un bras cesse de se balancer en marchant"](https://news.google.com/rss/articles/CBMigAFBVV95cUxNR2xCRld6QWI1Nl9mSzQtRzRzSmRjX1kxQUI0UVVvSV9KaWFTeVROMVRyTVk0VEp3UUM2dmdkM2xjVXpqWG9GYldtdkp1RzkxbUNJSHJUVkZJU25ldmVsRk1uZmIwaE5NSkljbTdUOThnM2tKR1pGZG5XVlJta1RiUQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">maladie de Parkinson</span>
+
+<span class="news-basis">Link: “maladie de Parkinson” → original (approved) indication</span>
+
+Source: [Linternaute.com](https://news.google.com/rss/articles/CBMigAFBVV95cUxNR2xCRld6QWI1Nl9mSzQtRzRzSmRjX1kxQUI0UVVvSV9KaWFTeVROMVRyTVk0VEp3UUM2dmdkM2xjVXpqWG9GYldtdkp1RzkxbUNJSHJUVkZJU25ldmVsRk1uZmIwaE5NSkljbTdUOThnM2tKR1pGZG5XVlJta1RiUQ?oc=5)
+
+---
 
 ### [José A. Obeso, neurólogo, explica una de las primeras señales del párkinson que suele pasar desapercibida: “Se - Diario AS](https://news.google.com/rss/articles/CBMihAJBVV95cUxQc1VJNTZNdldCNTRETVZxbWtZZ3dYUE9UTkc3ZmNacFFyVC1WT1M3Y2tZUDl3a05taE5GaGgzZHRJc29jTzRKNDdWX29PUkpyNEtoMEdBYndKOERUV2NSb2tZWGp0X2FXT1FIa3NLMklMLXotaFZROU8yNUdpUUJpTV9rU1NCOUlibXMtZDM3eTRKd0xnOWpQamFkRVkxVjhFMXdrd1Buem5JV284U0pmckMyU2d5V0VZSU5kVHJ2UGtCWlNYNDg5MGVISWRUNzVFNVV0SGFLa2xMQWVFel9MaTdnQXVlN2dJVGlxS0o2SHYyNmpxcXpRczFvTFBOUjNnLTJTUdIBmAJBVV95cUxQVkpfbW5mUEFRcGhOVWFnOTFxSEs0MWhONDJweC1kSzhLSDE2MGM5QVdDdmU1RDBOODNEeVgwOWQ0emxNWFZ0OEF4RGtGYTdCTkdfSXd0NVBuZHNGdkFGNkNYeFhKa3JQWnA2NWEyMHk3b0VKQ2gxSTBYQ1FlU2pIYmdEYV8zajJZR3pGNDFfTEFxck5KZVhqTXdiRU5ZMTNGUVBSVXpCZHl2amY5RmpTaGp4YUpfU05nTTV4V0hFV19pa0cyZVB1WFNDNWt0WTQxNjNlM01naDhIWDZCYzY3S0xLTjgzMWZqY0F2RkdpZ04zd3hIR0lMcjRjelJaQ2VBb0dYX18yN0tLaEc4dWQ0UndfSEpPNHVK?oc=5)
 
@@ -201,6 +211,16 @@ Source: [Psyche](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMG
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Psyche](https://news.google.com/rss/articles/CBMikgFBVV95cUxOTTFpRkJLYU1Jam13REcyR0NtOENnUkR3NllZSE9ubDVuYVdaUHp3Yy1leERKb0NzRl83MUIxV3JSU2RGcy0yeVdSY2JWd25LcjA3LUwyalFGVVkydzd4anM0SVhwQmpTYzFpcVk4bVdYeEx2bDRvQnVPZFp2Rm5RX3lrc3RYcVhCY3JXTEJxVGFMZw?oc=5)
+
+---
+
+### [Un neurólogo desvela una señal temprana del párkinson que casi nadie detecta y aparece al caminar](https://news.google.com/rss/articles/CBMivgFBVV95cUxOUEtjVTBpOGVSTWFkZEowYjl6WjE4R1RrN1p3RkhxQ1g5YVByVTF3MDU5RDJxNjNNdFVMM1NPcjBQRUp3ZzYtNmtoX2JWb3BqSXhfQWxocGt6N3dmdUZ1SmVvcHVrb0VWMkFpZVVfSlU0SGFrdThScTl4VEdKWnQ3NGQzcTZrSDNraWRvSEg0Tklvb1liQXMzVTNuby1wQzhGbVRKTldVTno5QndFMHA0U3NMU2laSEtmZzJyRXB30gHDAUFVX3lxTE1yQWVCTmRFXzRqSUdZWmNyOU1ldlpJWXZBM3lZRWRUMGpfYm9iRnJjYnZGc2RJc0ZJNEVjQ1Y0NEh4Y0hkNUVsQ3BjWWNSN0xVWURoNE14N2NwWEp4QXR4TzFtMUVYZGZNM05ZZ25XNGNmRGNmQ0pSNDRwdkdNV1lEVG9FMFMyZEdFQjk5LVAzN0hSeUFMNXk4cmp5V3JfYUxGbFFEY20tUE9KMC1nSUdOOVhvbFM1SWpkRUx6VmNubjg4VQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">enfermedad de Parkinson</span>
+
+<span class="news-basis">Link: “enfermedad de Parkinson” → original (approved) indication</span>
+
+Source: [Elplural.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxOUEtjVTBpOGVSTWFkZEowYjl6WjE4R1RrN1p3RkhxQ1g5YVByVTF3MDU5RDJxNjNNdFVMM1NPcjBQRUp3ZzYtNmtoX2JWb3BqSXhfQWxocGt6N3dmdUZ1SmVvcHVrb0VWMkFpZVVfSlU0SGFrdThScTl4VEdKWnQ3NGQzcTZrSDNraWRvSEg0Tklvb1liQXMzVTNuby1wQzhGbVRKTldVTno5QndFMHA0U3NMU2laSEtmZzJyRXB30gHDAUFVX3lxTE1yQWVCTmRFXzRqSUdZWmNyOU1ldlpJWXZBM3lZRWRUMGpfYm9iRnJjYnZGc2RJc0ZJNEVjQ1Y0NEh4Y0hkNUVsQ3BjWWNSN0xVWURoNE14N2NwWEp4QXR4TzFtMUVYZGZNM05ZZ25XNGNmRGNmQ0pSNDRwdkdNV1lEVG9FMFMyZEdFQjk5LVAzN0hSeUFMNXk4cmp5V3JfYUxGbFFEY20tUE9KMC1nSUdOOVhvbFM1SWpkRUx6VmNubjg4VQ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Kalkine Media](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQzR
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [NeoTeo](https://news.google.com/rss/articles/CBMigwFBVV95cUxOM2VaWkRSSkVYS1hnd1l0RW16NVBodVhjOXN3N3R2SnBWZkl3cjVySURtUE12ZEZzSHBhWHlSTXRqY1FMUFNocWFaX3U2M1lfMHVQYjFHdDBac1g0NXpHZm5FNURpaFJGRE5wMUR3eGRUaWM0ZGM2ZVRnRGVMN2U0eExhWQ?oc=5)
-
----
-
-### [More Timely Access to VYALEV® for Eligible Quebecers Living with Advanced Parkinson's Disease - Investing News Network](https://news.google.com/rss/articles/CBMivgFBVV95cUxPblFxSWhWN01zdjVtUkJEY2dOY2JiNUtETGtESTIwMXdsM044ZkZjVTk1MXFnQlJNWlhNeGpHeTVHNEh4ZERtZFBwN3BSbHNRRVdfTUVUVXZudUxGd01WUUZPY3dnZVFZeTVhRjlFQTNuSmw2VHlTSEdOSmZRSkVPX2lpalZtLTRMendtd2JUQzNFWEZqQzBkTUdFU04yTGxpcE1XaDFZbnJLQXQtUy1NSW5JNXFnTi16ODVreDFB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Parkinson's</span>
-
-<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
-
-Source: [Investing News Network](https://news.google.com/rss/articles/CBMivgFBVV95cUxPblFxSWhWN01zdjVtUkJEY2dOY2JiNUtETGtESTIwMXdsM044ZkZjVTk1MXFnQlJNWlhNeGpHeTVHNEh4ZERtZFBwN3BSbHNRRVdfTUVUVXZudUxGd01WUUZPY3dnZVFZeTVhRjlFQTNuSmw2VHlTSEdOSmZRSkVPX2lpalZtLTRMendtd2JUQzNFWEZqQzBkTUdFU04yTGxpcE1XaDFZbnJLQXQtUy1NSW5JNXFnTi16ODVreDFB?oc=5)
-
----
-
-### [How Dopamine Modulates Body Movement in Mice May Provide Insights into Parkinson's - Genetic Engineering and Biotechnology News](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcmdFdTVrUGdISEt1VFI0Q1MzS25xUnlmVllVTTNYZ2l5Yk13SjB2VWZ6ZDltVEJhal9jTnR0Tjh2RjV5Ul9QSzIwMHJ5U1hNLS1FNE52YWh0TDd0a0REOUw3cUE5WjNOVW5nMU1FdFJhZTU3b19ZdElTRVZyclFsbWl4T190ZzViV2w4bk5OQ1dxeFJEdDBDUEZ5dU1kY1RSWlpfN1ZDaHRNcHZOWURPYktSUjZYcmRnMTRUcHpRc1RrVWdkbTBxbWJ4a3JVdWZmcEdyV0hB?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Dopamine</span> <span class="news-indication-tag">Parkinson's</span>
-
-<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
-
-Source: [Genetic Engineering and Biotechnology News](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcmdFdTVrUGdISEt1VFI0Q1MzS25xUnlmVllVTTNYZ2l5Yk13SjB2VWZ6ZDltVEJhal9jTnR0Tjh2RjV5Ul9QSzIwMHJ5U1hNLS1FNE52YWh0TDd0a0REOUw3cUE5WjNOVW5nMU1FdFJhZTU3b19ZdElTRVZyclFsbWl4T190ZzViV2w4bk5OQ1dxeFJEdDBDUEZ5dU1kY1RSWlpfN1ZDaHRNcHZOWURPYktSUjZYcmRnMTRUcHpRc1RrVWdkbTBxbWJ4a3JVdWZmcEdyV0hB?oc=5)
 
 ---
 

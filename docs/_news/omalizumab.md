@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Omalizumab. 9 predicted indications."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Omalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Omalizumab?">
-<strong>Omalizumab</strong> currently has <strong>43 news articles</strong>, with 9 predicted indications.
+<strong>Omalizumab</strong> currently has <strong>46 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Omalizumab with the latest h
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (46)
+
+### [LongBio Announces the Initiation of a Phase 3 Head-to-Head Study of LP-003 Versus Omalizumab in Chronic Spontaneous Urticaria - Fierce Biotech](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZWVlcmltSDR1c2pOb2t5dU5pUDN1N0lGZlp4bjZabTVnWE1MTG5kSGozelllQnJGVjJCZG9TV2FZUE94cGlMU2M1WTEyWUY5TU0tenk1ODVyTXJEX1NKOUJYQVFQOXBSY2JiNlJuUVJQS2xVSTdJRHlZbGMyWmI0NHVTTU02ZDQ0Vlk3dnFwQV9hSkNYNVBpMF9PYXd4ZG1GY2QyWGs5VlJ2Y2wyUHpQbnpYdUN2UGloS3ljU2RVcmlzN0U?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Omalizumab</span>
+
+<span class="news-basis">Link: “omalizumab” → the news mentions this drug</span>
+
+Source: [Fierce Biotech](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZWVlcmltSDR1c2pOb2t5dU5pUDN1N0lGZlp4bjZabTVnWE1MTG5kSGozelllQnJGVjJCZG9TV2FZUE94cGlMU2M1WTEyWUY5TU0tenk1ODVyTXJEX1NKOUJYQVFQOXBSY2JiNlJuUVJQS2xVSTdJRHlZbGMyWmI0NHVTTU02ZDQ0Vlk3dnFwQV9hSkNYNVBpMF9PYXd4ZG1GY2QyWGs5VlJ2Y2wyUHpQbnpYdUN2UGloS3ljU2RVcmlzN0U?oc=5)
+
+---
+
+### [New study looks at managing multiple conditions for people living with severe asthma - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYzN2djd5RWV1aFdicGlvVEpMSHJONFdTY28xeHVSdTl6cXhwcy13VHdWSld6TmVyaHpVeEVKVk1IUmNxWlFWc1NTdGI1WUtaQjJ4dXVUREZPUUsxN1lEc2FPM09sVHZFbEhHVW96TnE5eUVtU0sxdm5kREhkTE1VLTFaMEEzSk1NYWhGNXVDa2UwSUsxT05IR1QxcHlEVWJ2NG5MT1hvS1djYnZjdWZHV2J4Ny04SUw2VzhyUEw0QjA3aTZENlE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYzN2djd5RWV1aFdicGlvVEpMSHJONFdTY28xeHVSdTl6cXhwcy13VHdWSld6TmVyaHpVeEVKVk1IUmNxWlFWc1NTdGI1WUtaQjJ4dXVUREZPUUsxN1lEc2FPM09sVHZFbEhHVW96TnE5eUVtU0sxdm5kREhkTE1VLTFaMEEzSk1NYWhGNXVDa2UwSUsxT05IR1QxcHlEVWJ2NG5MT1hvS1djYnZjdWZHV2J4Ny04SUw2VzhyUEw0QjA3aTZENlE?oc=5)
+
+---
 
 ### [Asthma drug linked to nightmares in children - The Telegraph](https://news.google.com/rss/articles/CBMikgFBVV95cUxPR29zenNMRC1UV3B3Rk9pTEZRbUJmQ2pNc2RGVlNjNEFJcGdXS21xSXNYMUwtWE5VVkpaalR5Mmd6QUVfcUJWMGtaaktGZ2lPMjJNSHBXTXhOX1lDNkRSaDBjMS1GZXRGbzRsRkY2em93bklyV05naHhOY0dySFFmYWpOcTJHeHQ5Yk5wUjJ1LTlaQQ?oc=5)
 
@@ -150,6 +170,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQW5Mb2
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxQd1d3dEFiMDFSN2pVbmlwbWdDQ0RqMWxselppWEdrTHp2a2FDVzNzRGk1aExBd0lJZWhQMnFhZjBaR1NTU1oxMWxVZ0MtcVM2UENlVmhzNGFmdEo2WkxIZWhLVUE1WDhCaGhlekU1VFYtM1BKQU9uaHU1Z2JBRVU4VldSblpuV29BQ2xKXzRHVlVoTGNUYUFTdmtzTHJLZ0lySkE?oc=5)
+
+---
+
+### [Omalizumab | Description, Development, Mechanism of Action, Approval History, & Side Effects](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5Q2w3a3dkemJXTWNDNFdMOWhWbEVldG9heDQ5dWxYeE8tMWI2WUdkQmloWmY4SU9OenVBMW43QmRFZ1JsZ2thVWlDZWVPbDctbmRIME14MHU?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Omalizumab</span>
+
+<span class="news-basis">Link: “omalizumab” → the news mentions this drug</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5Q2w3a3dkemJXTWNDNFdMOWhWbEVldG9heDQ5dWxYeE8tMWI2WUdkQmloWmY4SU9OenVBMW43QmRFZ1JsZ2thVWlDZWVPbDctbmRIME14MHU?oc=5)
 
 ---
 

@@ -32,6 +32,14 @@ This page brings together the latest health news about “ictus” and lists the
 
 ## Related News (50)
 
+### [Ocho de cada diez ciudadanos desconocen que la gripe aumenta el riesgo de infarto o ictus - EFE Salud](https://news.google.com/rss/articles/CBMiakFVX3lxTFBnMTlRejRDQTI2Qk5QZWdkWEJtclZ3UGlWb0xQNXpNMTZLaTc5R3UxZjJRNFprRmxLUURPUzFNcWlXLVEwbEFaMFBZaFZqb2VUVHZLdXJOMFVmSEJNRkF2WnJvYlZnVFFBNVE?oc=5)
+
+2026-12-20
+
+Source: [EFE Salud](https://news.google.com/rss/articles/CBMiakFVX3lxTFBnMTlRejRDQTI2Qk5QZWdkWEJtclZ3UGlWb0xQNXpNMTZLaTc5R3UxZjJRNFprRmxLUURPUzFNcWlXLVEwbEFaMFBZaFZqb2VUVHZLdXJOMFVmSEJNRkF2WnJvYlZnVFFBNVE?oc=5)
+
+---
+
 ### [A medical prior-guided multimodal fusion framework for predicting early neurological deterioration after acute ischemic stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oTmVubGxNYjZvaURpTks5YUI5RHQ4TlRGMG1ubDlENlhBNks0bi1aSTNTN1hCZUFaYVd2NHpJS0hxVEliQk9mNUp0ZFhlNEg4NnZiVjVBX1FwU01XQ2dZ?oc=5)
 
 2026-12-19
@@ -421,14 +429,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmN
 2026-12-11
 
 Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMirAJBVV95cUxOcTQ5QVhzWXJodTZzLUl5MWtvVWtpa1F5cXlaYTJuYzRFcnB2N29iLU1GNDZxWE10Mzd0Ui1JWGhQVmNJQ1YtMU9pQ2lWbXU0c0p4SUFlUHBGdWJ2VEVGb1loWDNKOHMwbnoyMmU1ZWtKeWNXQ2hhdU9QRXZLRllidzFzNW1sTkxhRUJSTUFpSVlocUlUR0UzUkxRd2dhZC1tUEZQdlBSNWN0U1JxU1ZsaEdQMUh2bEdsdkEyRFlvWTZoNEdYMGhlVldiZzRqRmhFdXZtZjRsdnJyQ29LSC1PVTR0MTNVNDJ0Vk4xaUR4dnFLa2NEX3lrS3NTaEhqSXY5NW9rZ2k5NFY2dmZ2eURlR3RySmtFWVU1RFhjSEJiNW0wblhTaDJsVE1sQm3SAbICQVVfeXFMTXpoM0s0WlFmekRGeHdZUnQ0RTlKMVQ5cHFSZXFZNFNrX05fZ1hGbzY5cVQ3QlF6Y2RxMmVZUnRnYnd6RTB2Vk05QnllYkFMZEJJeGdaMUQyTHNSWlZmcHdJb1cxdVZhQ2l3em9JSXZwa1BtbHdpM3BUQUxsWDBmMEtpbXNyd2drZFNQaFFaa1VsRnc0cDR4VUxidDVxbE9TSmdRTjhnclducnNPNjEtSDhpaU5Vb0VSaW5Da3VVLTRUbVNrcWg0MG1wcXRuYTBfZFBsSWxfVVJsNnIwS2FudmZQelFyTnFGbUNpeS1Cc2pmendYdXd6ZjUzMTRQR0ZDaGRaa1FwMXRQOFB5TkhYRmhzOFJKRlFELUlJdi1LNExURXdQRnlWVnp4WUxTNXpGajNR?oc=5)
-
----
-
-### ['I woke at 3am to go to toilet and had a stroke - doctors said it saved my life' - The Mirror](https://news.google.com/rss/articles/CBMie0FVX3lxTE1BbW9lOC1DUnVTemhHejh3MnVhQXRGUExEUE56VWg1QU5JOGZ5X2c1QzJSMWk0NTBhcDEwdHItcUdmOXpBUzBjRUJxMjVwN2pNVUpfanliNnFjYWVuMnVoaVR3aHp5T19oaUtpZXdSdHVFbjJ1Vmtnb0M1RdIBgAFBVV95cUxNa2dxdjE3RUZySmNqandhdkhzQ2psamltZVpTRmdPbU5wS2haY2Q4N0dlYWNnMWdCaTNaY0FqQ3BpZXk1elQ4U0dFMGlpR3ZWWlQ3VWg5QWphZ1E5enJsdFdSODRHOEhtWVZENEc2Y19SMlpSUHhtOFVNczBMQmVWdw?oc=5)
-
-2026-12-11
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMie0FVX3lxTE1BbW9lOC1DUnVTemhHejh3MnVhQXRGUExEUE56VWg1QU5JOGZ5X2c1QzJSMWk0NTBhcDEwdHItcUdmOXpBUzBjRUJxMjVwN2pNVUpfanliNnFjYWVuMnVoaVR3aHp5T19oaUtpZXdSdHVFbjJ1Vmtnb0M1RdIBgAFBVV95cUxNa2dxdjE3RUZySmNqandhdkhzQ2psamltZVpTRmdPbU5wS2haY2Q4N0dlYWNnMWdCaTNaY0FqQ3BpZXk1elQ4U0dFMGlpR3ZWWlQ3VWg5QWphZ1E5enJsdFdSODRHOEhtWVZENEc2Y19SMlpSUHhtOFVNczBMQmVWdw?oc=5)
 
 ---
 

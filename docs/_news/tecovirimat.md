@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 10 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Tecovirimat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
 
 ### [HBV and Liver Fluke Coinfection Linked to Higher Liver Cancer Odds](https://news.google.com/rss/articles/CBMilgFBVV95cUxQLXFyQ3pKUFM0VmxScHhzUldlNVdVNTFFOVVOV1BNbjVZeVc5anl1T2NxNGV5cHBaamdnR3drSnBST0doUF9VdVpLcnA2MWZGOExNSGxzSWJVZ2llbXNvcjFTZXZBcF81NkVhQU5vd2U0eUZGUHlBTVR3QnQtYW9VQjRSRGhtZ0tCaWx0ZzRJUHJQS0VoLXc?oc=5)
 
@@ -54,13 +54,23 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQL
 
 ---
 
-### [Southwest Utah health department reports increase in infections caused by STEC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMWo2OXVselRvZFpkc2FNMW1haThneXVWaGlINWVlUzJGOGpzeTBYX2NmNUVaelJWamhhc0JIOFNSUFNRTjhxeGJ2STVvc2JCb2Y5STNyakVIUk1fQVZ4eWRUc2ducExLUy1DZU83TnMyUGpTM3hkMGc5ZUx5VWpGbGFILXROMmNESGJJOWJ6dXdaaVhjMjJsdk5abmtQLURGeXQwVjhhdFc5UQ?oc=5)
+### [Southwest Utah health department reports increase in infections caused by STEC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV3hoTWZwTk9XT1lMenZzZzFpNkYybWRGWVFTMU5XOUlMeU5ONXB1b09NYVdzWUJTMDhSNTg5QzVIYnQ2cWlXTWtjb2p0MzgwZjlXaEZubmw0WkxTLXo2S05lejJJUVM3bXpvOENXS0ZNU1JNel9Cc1Q3aXI4Z25YcGdTb2FhR1YtOVNpVnlWVUJ6bDJGM3JLNEx1WmRZWWJPQ2tFdnhTdklVQQ?oc=5)
 
 2026-12-18 <span class="news-indication-tag">STEC</span>
 
 <span class="news-basis">Link: “STEC” → predicted indication “escherichia coli infection” (L5)</span>
 
-Source: [kjzz.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMWo2OXVselRvZFpkc2FNMW1haThneXVWaGlINWVlUzJGOGpzeTBYX2NmNUVaelJWamhhc0JIOFNSUFNRTjhxeGJ2STVvc2JCb2Y5STNyakVIUk1fQVZ4eWRUc2ducExLUy1DZU83TnMyUGpTM3hkMGc5ZUx5VWpGbGFILXROMmNESGJJOWJ6dXdaaVhjMjJsdk5abmtQLURGeXQwVjhhdFc5UQ?oc=5) · [KUTV](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV3hoTWZwTk9XT1lMenZzZzFpNkYybWRGWVFTMU5XOUlMeU5ONXB1b09NYVdzWUJTMDhSNTg5QzVIYnQ2cWlXTWtjb2p0MzgwZjlXaEZubmw0WkxTLXo2S05lejJJUVM3bXpvOENXS0ZNU1JNel9Cc1Q3aXI4Z25YcGdTb2FhR1YtOVNpVnlWVUJ6bDJGM3JLNEx1WmRZWWJPQ2tFdnhTdklVQQ?oc=5)
+Source: [KUTV](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV3hoTWZwTk9XT1lMenZzZzFpNkYybWRGWVFTMU5XOUlMeU5ONXB1b09NYVdzWUJTMDhSNTg5QzVIYnQ2cWlXTWtjb2p0MzgwZjlXaEZubmw0WkxTLXo2S05lejJJUVM3bXpvOENXS0ZNU1JNel9Cc1Q3aXI4Z25YcGdTb2FhR1YtOVNpVnlWVUJ6bDJGM3JLNEx1WmRZWWJPQ2tFdnhTdklVQQ?oc=5)
+
+---
+
+### [Donna A. Stec Obituary (2026) - Glenshaw, PA - Neely Funeral Home - Glenshaw - Legacy | Obituary](https://news.google.com/rss/articles/CBMifkFVX3lxTFBFcDBCWHdmVDV3S05TZTE4bzQtT3BhbFJYTUpIQllDZldyN1QyNVRob3JIMUhfX2ttWHFDVm9GcUpWZHEtNzU0djEyeXFUZlFpVG54LTBnS2VubVZSalVwMU5CVlMtamJNLURqdWNRbFFFdC1KNmRhYWJPbXpUUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">STEC</span>
+
+<span class="news-basis">Link: “STEC” → predicted indication “escherichia coli infection” (L5)</span>
+
+Source: [Legacy | Obituary](https://news.google.com/rss/articles/CBMifkFVX3lxTFBFcDBCWHdmVDV3S05TZTE4bzQtT3BhbFJYTUpIQllDZldyN1QyNVRob3JIMUhfX2ttWHFDVm9GcUpWZHEtNzU0djEyeXFUZlFpVG54LTBnS2VubVZSalVwMU5CVlMtamJNLURqdWNRbFFFdC1KNmRhYWJPbXpUUQ?oc=5)
 
 ---
 
