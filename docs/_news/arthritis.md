@@ -3,9 +3,9 @@ layout: default
 title: "osteoarthritis (arthritis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about osteoarthritis (arthritis). 25 articles, 6 related drugs."
+description: "Health news about osteoarthritis (arthritis). 31 articles, 6 related drugs."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # osteoarthritis (arthritis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about osteoarthritis (arthritis)?">
-<strong>osteoarthritis (arthritis)</strong> currently has <strong>25 news articles</strong> and 6 related drugs.
+<strong>osteoarthritis (arthritis)</strong> currently has <strong>31 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,13 +34,61 @@ This page brings together the latest health news about “osteoarthritis” and 
 </ul>
 </div>
 
-## Related News (25)
+## Related News (31)
+
+### [Cartilage Repair Scaffold Matrices Market Demand Rises on Osteoarthritis Burden, Forecast Points Higher by 2035](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSkswQUdra0QwdnctSng5ak9uZVdpSGZpazZSXzdheUl4QXVYcGhpNmtEay04MUFWSzZjOWkwek1NTG5wREFvOVZ1cWN5MzlPcW9GdmQwcjdNMnBDcUNKaEZCVE9vNmNvWnd5YzE0ZFU0WjVjVHhaVVdpOG1rVEhad0NRY1R4MHNkZzlEWGp1WTIwNmNmWGVzelRHZTRnU0tQLTZ2eUVJSnJMZzVhb20xLW9lOUxsWXdVOUxuN2xPU3FBVG5pblZkM1RXel9NeTBIbzlSamRwRQ?oc=5)
+
+2026-12-20
+
+Source: [IndexBox](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSkswQUdra0QwdnctSng5ak9uZVdpSGZpazZSXzdheUl4QXVYcGhpNmtEay04MUFWSzZjOWkwek1NTG5wREFvOVZ1cWN5MzlPcW9GdmQwcjdNMnBDcUNKaEZCVE9vNmNvWnd5YzE0ZFU0WjVjVHhaVVdpOG1rVEhad0NRY1R4MHNkZzlEWGp1WTIwNmNmWGVzelRHZTRnU0tQLTZ2eUVJSnJMZzVhb20xLW9lOUxsWXdVOUxuN2xPU3FBVG5pblZkM1RXel9NeTBIbzlSamRwRQ?oc=5)
+
+---
+
+### [Epatite B «guarita», perché chi cura artrite o malattie autoimmuni dovrebbe controllare le tracce del virus](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOU2NkWHNPVWJPMWpEcnRYQ1lueUE1SGItcnQ2V2ZPNjRRajdhUkJ1a0MydnFGSno0U1RWbnZYZUFiXzE2akwybTZRa0VpZlNWOV8wdFhUY2g1Xzl2Xy14YWo4UkdPZW5MX2hldXFuTmlVZTkzaVdFeTVreGtidGVUSTNUdWx0amF2WFF4bFZSRWVkRlRmR3NVdDhETFozdHZRTXlLMkp6TFhxV1VDbUt1VndDNGlfdXZVNTUyWWZ3czl6YU42MFBwUnR6Tjk3T0lmbHU2MGNPT3lYR0Q5UU5fNGxGaVk3bi1ZU2FNdVdiMDZ5Q0hMM19F?oc=5)
+
+2026-12-19
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOU2NkWHNPVWJPMWpEcnRYQ1lueUE1SGItcnQ2V2ZPNjRRajdhUkJ1a0MydnFGSno0U1RWbnZYZUFiXzE2akwybTZRa0VpZlNWOV8wdFhUY2g1Xzl2Xy14YWo4UkdPZW5MX2hldXFuTmlVZTkzaVdFeTVreGtidGVUSTNUdWx0amF2WFF4bFZSRWVkRlRmR3NVdDhETFozdHZRTXlLMkp6TFhxV1VDbUt1VndDNGlfdXZVNTUyWWZ3czl6YU42MFBwUnR6Tjk3T0lmbHU2MGNPT3lYR0Q5UU5fNGxGaVk3bi1ZU2FNdVdiMDZ5Q0hMM19F?oc=5)
+
+---
 
 ### [Tabakerhitzer und rheumatoide Arthritis: Risiko?](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdWtDR2M3bXV3R0hXME9mVndiMkZnakQ4NmtvR2E0eDBtMDAtMklNMlBKOGJ2cXNHZ0M2WjBqcEdjdHhRMWR2WEhJZ3Y3STZOMzRhS2dVSVlBYkRxWl9DS2hzZTEyRFRTY1h2RXd1LVFkS2JmWVlMbmRaQ3Z2WWl5WExIV1NUZnhmTFJ6LUFEa3ZmUlNIcTVlb2VPTlFDWFdGOTc5YTUzUzltMGZFeGNZUUN4MXE3SHAyZzFRa1U1R3NON0ZSbUFYV3J0U3JaWWRMb0d3?oc=5)
 
 2026-12-19
 
 Source: [esanum](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdWtDR2M3bXV3R0hXME9mVndiMkZnakQ4NmtvR2E0eDBtMDAtMklNMlBKOGJ2cXNHZ0M2WjBqcEdjdHhRMWR2WEhJZ3Y3STZOMzRhS2dVSVlBYkRxWl9DS2hzZTEyRFRTY1h2RXd1LVFkS2JmWVlMbmRaQ3Z2WWl5WExIV1NUZnhmTFJ6LUFEa3ZmUlNIcTVlb2VPTlFDWFdGOTc5YTUzUzltMGZFeGNZUUN4MXE3SHAyZzFRa1U1R3NON0ZSbUFYV3J0U3JaWWRMb0d3?oc=5)
+
+---
+
+### [Scientists regrow knee cartilage offering new osteoarthritis therapy for the elderly | Business Mirror - newspaper](https://news.google.com/rss/articles/CBMi2gFBVV95cUxObUZ5Nk9SM2cxR25reE44eWQxU2x6MDVwXzZGUjNmc2o0TTZTU1hJWndPU1RvSWE3T3R6NU1CbUlnWTY3OFVVNnNoQXpOUjNtbVNpWk95eEZoZXp0WHRVZWJrODhTeWR4N1N3NXI4MXI5bWY0NUt5UUV5WFNiZEp1MEJXZk5Hd0ZUYlMwVFQxbTY3eEdseWMzRE9PbGN6S2Q3ZjBFQTJwdnVhclMxTG4zOTM5dzkxUXA1dHVTZmQ2QlZKdXphemY5WlpSRS16cGpTM3RiQ3lPUE5XZw?oc=5)
+
+2026-12-18
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMi2gFBVV95cUxObUZ5Nk9SM2cxR25reE44eWQxU2x6MDVwXzZGUjNmc2o0TTZTU1hJWndPU1RvSWE3T3R6NU1CbUlnWTY3OFVVNnNoQXpOUjNtbVNpWk95eEZoZXp0WHRVZWJrODhTeWR4N1N3NXI4MXI5bWY0NUt5UUV5WFNiZEp1MEJXZk5Hd0ZUYlMwVFQxbTY3eEdseWMzRE9PbGN6S2Q3ZjBFQTJwdnVhclMxTG4zOTM5dzkxUXA1dHVTZmQ2QlZKdXphemY5WlpSRS16cGpTM3RiQ3lPUE5XZw?oc=5)
+
+---
+
+### [Review proposes an autophagy-linked cell-death cycle in osteoarthritis](https://news.google.com/rss/articles/CBMimwFBVV95cUxOY2xid1h6S3oyOU9ZY1gtT1VzRGVkbURQODJYZzdLSDZoaVdvdVUwa01VSG1FOU5MOFFxdlU0di10NG9xVW5NaVhiNnNRWC1ETm9kQVJRcGhDQnNISHJNSDFmNjE4RHhEeE5yQkgxN0RMZzA1RnhQVzhNQTdQb0xFNS1WS05NOEVlQU1HSjJNN2RkdUlfNG1GVnNjOA?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOY2xid1h6S3oyOU9ZY1gtT1VzRGVkbURQODJYZzdLSDZoaVdvdVUwa01VSG1FOU5MOFFxdlU0di10NG9xVW5NaVhiNnNRWC1ETm9kQVJRcGhDQnNISHJNSDFmNjE4RHhEeE5yQkgxN0RMZzA1RnhQVzhNQTdQb0xFNS1WS05NOEVlQU1HSjJNN2RkdUlfNG1GVnNjOA?oc=5)
+
+---
+
+### [Osteoarthritis Review Maps Complement’s Two-Sided Role in Joint Damage](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVBzc1ZiSjJ3dVh1a2NNbno5Q0MwVGpmWWx1MnJzcGlwQmhQcG9DY1ZQRHFvUUV1a2xHbE5yTUhONV8yTksxOERsTTEweDdvUENJQlhRMzgzLUlEdVBhU2FqekhrUXdyUzZsRk9JRENaeGNQbHVqRXRYams0RmZCVnJ0QmZfX29faWFwNVBOV0g4SnM5cXRCRGlR?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVBzc1ZiSjJ3dVh1a2NNbno5Q0MwVGpmWWx1MnJzcGlwQmhQcG9DY1ZQRHFvUUV1a2xHbE5yTUhONV8yTksxOERsTTEweDdvUENJQlhRMzgzLUlEdVBhU2FqekhrUXdyUzZsRk9JRENaeGNQbHVqRXRYams0RmZCVnJ0QmZfX29faWFwNVBOV0g4SnM5cXRCRGlR?oc=5)
+
+---
+
+### [Contoured Inserts Offer No Edge in Midfoot Arthritis](https://news.google.com/rss/articles/CBMipAFBVV95cUxOYTJuR294ZjRFczlRTml1N0g0ZjJMZFJ3YlJRUUFyU01sc3o3SUUwanVaaEVVbGM3Y1lKazJlQUhBYjVzWkROQTlfZnlGTDA0MVVPWHFnaU8xaWpENURCSmY3TWNKVUZQQVFyUkZHVzN3MkFqT0doNFQ2RVVtMmt0Q0E2b0pLekRTWkI3VzViY0EzcFFsOEpkdDJnLUN2eDVzTVIzbw?oc=5)
+
+2026-12-18
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxOYTJuR294ZjRFczlRTml1N0g0ZjJMZFJ3YlJRUUFyU01sc3o3SUUwanVaaEVVbGM3Y1lKazJlQUhBYjVzWkROQTlfZnlGTDA0MVVPWHFnaU8xaWpENURCSmY3TWNKVUZQQVFyUkZHVzN3MkFqT0doNFQ2RVVtMmt0Q0E2b0pLekRTWkI3VzViY0EzcFFsOEpkdDJnLUN2eDVzTVIzbw?oc=5)
 
 ---
 

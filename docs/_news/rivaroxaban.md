@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Rivaroxaban. 4 predicted indications."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Rivaroxaban News
@@ -215,6 +215,16 @@ Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMixAFBVV95cUxQS1VLS
 <span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [GhanaWeb](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWFJiblpKYXJ1R2otcE50d0xQeDExN0NTNk03bkdFQnczbmF0Q3B4akpKa3l0U0FZT1R6RmZqbEdKd3RQaFdOMkRxb3dRZUJlRTBvTzFIRFNzVXhnbG1JOFB3dV9IUFZaVzFTMWxqYkpyck5laDZsMEVVZjdHU2liWG4tSWZackFPLV9NR1FNbmw5dU5GaFo0a2x3cEpzODhEVW5Kby1lb19DaUNCUWJsTkliNko5WlpMUThDOFJGWVVqLXViek9n?oc=5)
+
+---
+
+### [People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
+
+2026-12-16 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
 
 ---
 
@@ -525,16 +535,6 @@ Source: [Nachrichtenpool Lateinamerika](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [William Fry](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcDg1VWJ4TDVuUFBMQlU4RTMxSU4wTmp1Nlluem0xTGc2dGZPMmo4bTduWUl0WGxOTG1zWUc5OUlOSVE5T3YwaS1QUjRKcXNkYU5LVTlhdnlYNDBNc2UzcFlJVWlwVDdQaTZ3WTZTRTBramtsVG5Nd0hVNnhLaXJyWXJ2c2I0VlVoeVE?oc=5)
-
----
-
-### [UK AIDS Memorial Quilt panels go on display at University of Brighton](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlJBcW00b1VlbUp2OEhxWXVoMi10eWtxRVNHUWw0SzV5cTRKT2dlaFJqY0phMW1wVHJsMUlMakhPaVJrYjZNWEpYZFFaTzFHY1p2S0F0OGxDdWlBa1BodmtSRnAzSjZncmtYTnI4LUhqWG1tRUNWZ0VLR0h0V21vVW1YR2VfUlNNX1NNcnBB?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [attitude.co.uk](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlJBcW00b1VlbUp2OEhxWXVoMi10eWtxRVNHUWw0SzV5cTRKT2dlaFJqY0phMW1wVHJsMUlMakhPaVJrYjZNWEpYZFFaTzFHY1p2S0F0OGxDdWlBa1BodmtSRnAzSjZncmtYTnI4LUhqWG1tRUNWZ0VLR0h0V21vVW1YR2VfUlNNX1NNcnBB?oc=5)
 
 ---
 

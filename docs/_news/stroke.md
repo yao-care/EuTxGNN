@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about ictus (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # ictus (stroke) News
@@ -240,14 +240,6 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVZt
 
 ---
 
-### [What is holiday heart syndrome? - USA Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxOYmFweHVpRmlyUTdRNklmVENJSlhZMFN5TTMwWmNuMkdvdzFKSG9FbjhBODVWVnhuWHFCSTVyaE5sdXBHS2FiNW90eFh3Qy1xVjZxX0RDRG84b3JPdGgxcF9lUDVpTE9CN2Jvb1lhS21yYjlwSDBselc2YjdiTDJHc2xCaDhNLWJsY0dBcFU0UUNlQUJ2TnRkUngyNA?oc=5)
-
-2026-12-15
-
-Source: [USA Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxOYmFweHVpRmlyUTdRNklmVENJSlhZMFN5TTMwWmNuMkdvdzFKSG9FbjhBODVWVnhuWHFCSTVyaE5sdXBHS2FiNW90eFh3Qy1xVjZxX0RDRG84b3JPdGgxcF9lUDVpTE9CN2Jvb1lhS21yYjlwSDBselc2YjdiTDJHc2xCaDhNLWJsY0dBcFU0UUNlQUJ2TnRkUngyNA?oc=5)
-
----
-
 ### [Shingles: increased risk of heart attack and stroke; new studies on vaccines - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd2ZKbU9SZ3dGRFVDcWZrWXRwVGw1NjFKMENwQXI4X2IzN0p2ajNsTTBKNUd0cFZNVHZ5a04tVWhnUFJ6MU1BaHRfa0F4NDlxUFFRVEwwd0NvS183U0JSNkttbUZhMGJLaU5mam16VkIxOWtKRnZERDU2Z2FpNi1ISG9vdnotUlNPQmpQN2RldTdZZDhtS2tYcEZrbzFQZFlkdkw3X0RsLVVxdw?oc=5)
 
 2026-12-15
@@ -429,6 +421,14 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmN
 2026-12-11
 
 Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMirAJBVV95cUxOcTQ5QVhzWXJodTZzLUl5MWtvVWtpa1F5cXlaYTJuYzRFcnB2N29iLU1GNDZxWE10Mzd0Ui1JWGhQVmNJQ1YtMU9pQ2lWbXU0c0p4SUFlUHBGdWJ2VEVGb1loWDNKOHMwbnoyMmU1ZWtKeWNXQ2hhdU9QRXZLRllidzFzNW1sTkxhRUJSTUFpSVlocUlUR0UzUkxRd2dhZC1tUEZQdlBSNWN0U1JxU1ZsaEdQMUh2bEdsdkEyRFlvWTZoNEdYMGhlVldiZzRqRmhFdXZtZjRsdnJyQ29LSC1PVTR0MTNVNDJ0Vk4xaUR4dnFLa2NEX3lrS3NTaEhqSXY5NW9rZ2k5NFY2dmZ2eURlR3RySmtFWVU1RFhjSEJiNW0wblhTaDJsVE1sQm3SAbICQVVfeXFMTXpoM0s0WlFmekRGeHdZUnQ0RTlKMVQ5cHFSZXFZNFNrX05fZ1hGbzY5cVQ3QlF6Y2RxMmVZUnRnYnd6RTB2Vk05QnllYkFMZEJJeGdaMUQyTHNSWlZmcHdJb1cxdVZhQ2l3em9JSXZwa1BtbHdpM3BUQUxsWDBmMEtpbXNyd2drZFNQaFFaa1VsRnc0cDR4VUxidDVxbE9TSmdRTjhnclducnNPNjEtSDhpaU5Vb0VSaW5Da3VVLTRUbVNrcWg0MG1wcXRuYTBfZFBsSWxfVVJsNnIwS2FudmZQelFyTnFGbUNpeS1Cc2pmendYdXd6ZjUzMTRQR0ZDaGRaa1FwMXRQOFB5TkhYRmhzOFJKRlFELUlJdi1LNExURXdQRnlWVnp4WUxTNXpGajNR?oc=5)
+
+---
+
+### ['I woke at 3am to go to toilet and had a stroke - doctors said it saved my life' - The Mirror](https://news.google.com/rss/articles/CBMie0FVX3lxTE1BbW9lOC1DUnVTemhHejh3MnVhQXRGUExEUE56VWg1QU5JOGZ5X2c1QzJSMWk0NTBhcDEwdHItcUdmOXpBUzBjRUJxMjVwN2pNVUpfanliNnFjYWVuMnVoaVR3aHp5T19oaUtpZXdSdHVFbjJ1Vmtnb0M1RdIBgAFBVV95cUxNa2dxdjE3RUZySmNqandhdkhzQ2psamltZVpTRmdPbU5wS2haY2Q4N0dlYWNnMWdCaTNaY0FqQ3BpZXk1elQ4U0dFMGlpR3ZWWlQ3VWg5QWphZ1E5enJsdFdSODRHOEhtWVZENEc2Y19SMlpSUHhtOFVNczBMQmVWdw?oc=5)
+
+2026-12-11
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMie0FVX3lxTE1BbW9lOC1DUnVTemhHejh3MnVhQXRGUExEUE56VWg1QU5JOGZ5X2c1QzJSMWk0NTBhcDEwdHItcUdmOXpBUzBjRUJxMjVwN2pNVUpfanliNnFjYWVuMnVoaVR3aHp5T19oaUtpZXdSdHVFbjJ1Vmtnb0M1RdIBgAFBVV95cUxNa2dxdjE3RUZySmNqandhdkhzQ2psamltZVpTRmdPbU5wS2haY2Q4N0dlYWNnMWdCaTNaY0FqQ3BpZXk1elQ4U0dFMGlpR3ZWWlQ3VWg5QWphZ1E5enJsdFdSODRHOEhtWVZENEc2Y19SMlpSUHhtOFVNczBMQmVWdw?oc=5)
 
 ---
 

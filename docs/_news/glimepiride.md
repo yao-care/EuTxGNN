@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Glimepiride. 9 predicted indications."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Glimepiride News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Glimepiride with the latest 
 </div>
 
 ## Related News (50)
+
+### [Experts warn of blood sugar’s hidden toll on the brain - Punch Newspapers](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qWkgxMEE0VFE3cTN2MEFjcWtVTEpYTTlldmo3YkRjdnVINlhjZzVLZEkxblNhQUFZdG4yMVRRUXpwdWxuWWhBZFp4cFdKU1hSdUxzVFZyVk1SdUFGU1RjYjR3cjY0Mm9jaE5SblBOY3dCbzFtYWR2ZG9lV1NpWEk?oc=5)
+
+2026-12-20 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Punch Newspapers](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qWkgxMEE0VFE3cTN2MEFjcWtVTEpYTTlldmo3YkRjdnVINlhjZzVLZEkxblNhQUFZdG4yMVRRUXpwdWxuWWhBZFp4cFdKU1hSdUxzVFZyVk1SdUFGU1RjYjR3cjY0Mm9jaE5SblBOY3dCbzFtYWR2ZG9lV1NpWEk?oc=5)
+
+---
 
 ### [Noci, il nuovo studio su colesterolo e intestino: dopo tre settimane cambiano anche i segnali dell'infiammazione](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcktVMTUwUmh1Zk9pQXdFUG5sVE1QQzBYeUFDRzhsXzNXWU8za19PNU5GbHlfRUhnVHU3QVJxTnBxT3o4WmlDa0FBNWJfaWJxdElRemtTdWRZbjhnWDN1dkZqVFBjNXl2LVpqMkd5Y0M2ZFB3eGhiMEc4YkRUMHFsUE03bzY5ZFFkOWVYRHRod1RzUWRwZjJlWk5qRWpYUWtYc3F5SUk3U3ZaY19oaWdWSVNJU25ULWRfV2VRUS1NRy1yR2tNb2VOUWF6WHZYZDRwbFVnY1ZtM0ZJdm5qV3NFRXdlWnNHTDJoWV9vTnNieXZqQVk?oc=5)
 
@@ -100,6 +110,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE43SUxtY0
 <span class="news-basis">Link: “diabète” → original (approved) indication</span>
 
 Source: [Boursorama](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNa3NHV09Ndm0xZjFCYncwWnZQRnVGMWt5Tk5qVU5EdGRvR2Jyd2F4ZkdQSF9HN1RuMzkydk5XUTF1WFdBenU2M3VkaGZIUHpnTVJldzYtcWdCTDhDY05JNmFMVGRlUzlHeHIyaUZVQmplUjJaRFBQMWs4Q3I2RkxuYXgybW1sQVlNVEdDbmg2VkRkOW1UdVUzZ0xFcjBNSjBvdUVHaTh3V2hQdVFMUXZseXhwRzFOcmpneDlJeTY5WlJiUW1tcHRrc3gyV2hpbnE4aFBNVTdBV0JYSUFadjBGQ0RWOTd3UlFYWnduQjF6Mlp5Qll5MVJlNtIB_gFBVV95cUxNTzAxUFBoWlNEaVp5dU9aUFlRT2RiaDg4cDd1U2RWVGtvZmNoQVg3UDU0WUxDb3lZc1pQT19yRGRHcmJHcUFSaE15SEUwMXdWQUpTM0xXVnRjLUk3eWctUjRkRERwbktOWUFZc3N4LTkyU3lweENfZVlMdnduaGpodU5XSEVaa0hZa3JJdFFZQllMN3NpZUFDSDFFNTRLM2dJZ0pOV2F3dVdfZHZJakdaZkN4aC1aREl5NGRQOU1lMkZkaXFOeTVpb0luRldDYld1UDJPejZvVHdHWkl2LWRRMEQ3LV9MYkppdGthVVFpUl9uS3R3QXFKVUhtZFZZdw?oc=5)
+
+---
+
+### [Severe Diabetic Ketoacidosis Revealing New-Onset Type 1 Diabetes in an 83-Year-Old Woman: A Case Report](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcWZyR3I1VFU3dGRlalhaM000Vl8wcVdmZW56N1E5bVVXT3lJLXprcjJyRXA0LW8wbmtKUEtfYzBGZXFXbXBmeEJXYzRTOFhWX0t6Q0xNZjJ4VUtlYU1HMGFtaEs3TFo2U3puMW5hVWpNVlFGa1ExYmV4b21sTUZyU2x5SFlxd1NRVDVFRmU4YWVvdXVVX3hkdHV5UVk3azZjSkxTSEs5YUtESmkyLXU3ME5YUnVRYmJ1OXFSeGhFVXI3YnVkT2Utc3dIM08yNWI0T1liRW9UNjA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcWZyR3I1VFU3dGRlalhaM000Vl8wcVdmZW56N1E5bVVXT3lJLXprcjJyRXA0LW8wbmtKUEtfYzBGZXFXbXBmeEJXYzRTOFhWX0t6Q0xNZjJ4VUtlYU1HMGFtaEs3TFo2U3puMW5hVWpNVlFGa1ExYmV4b21sTUZyU2x5SFlxd1NRVDVFRmU4YWVvdXVVX3hkdHV5UVk3azZjSkxTSEs5YUtESmkyLXU3ME5YUnVRYmJ1OXFSeGhFVXI3YnVkT2Utc3dIM08yNWI0T1liRW9UNjA?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Diario de Noticias de Álava](https://news.google.com/rss/articles/CBMi
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5)
-
----
-
-### [Wenn Sie die Mahlzeiten in dieser Reihenfolge einnehmen, kann dies helfen, den Blutzucker besser zu kontrollieren.](https://news.google.com/rss/articles/CBMijwFBVV95cUxOVzNhZUI4Qi16OUJSbzRVaWlwUzl0VG5TeFNRRnJvcWFTQTVzZVFqTnNvZ2YtQlRCQ0Y3TENFMXhwSXYyNTBnYXlOUnZHdkY2UndfLXZBN3VYMVRpX003OFhWNmxiX0Jyd1JXOTRoakJPTEY1bG9QNzJOaElrWmlLdW40Qmc5TE9FclFJdFZMbw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxOVzNhZUI4Qi16OUJSbzRVaWlwUzl0VG5TeFNRRnJvcWFTQTVzZVFqTnNvZ2YtQlRCQ0Y3TENFMXhwSXYyNTBnYXlOUnZHdkY2UndfLXZBN3VYMVRpX003OFhWNmxiX0Jyd1JXOTRoakJPTEY1bG9QNzJOaElrWmlLdW40Qmc5TE9FclFJdFZMbw?oc=5)
-
----
-
-### [Orforglipron Picks Up Approval for Type 2 Diabetes - MedPage Today](https://news.google.com/rss/articles/CBMiakFVX3lxTE1xdmRWUUJ4ZnVRNndkVmZEalJ5T0Z0S001UTJhTWVCaTEwMDN2QW1KVXVnN1hKTDAxOUNqSDhVTnhvQmJBT2FWMzRvZ3VudDQzVU8wSklMMHVMTE5iU0VoU2lad1ZEeUZvd1E?oc=5)
-
-2026-12-11 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMiakFVX3lxTE1xdmRWUUJ4ZnVRNndkVmZEalJ5T0Z0S001UTJhTWVCaTEwMDN2QW1KVXVnN1hKTDAxOUNqSDhVTnhvQmJBT2FWMzRvZ3VudDQzVU8wSklMMHVMTE5iU0VoU2lad1ZEeUZvd1E?oc=5)
 
 ---
 

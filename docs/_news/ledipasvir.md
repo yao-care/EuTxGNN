@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ledipasvir. 10 predicted indications."
 permalink: /news/ledipasvir/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Ledipasvir News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Ledipasvir with the latest h
 </div>
 
 ## Related News (50)
+
+### [Epatite B «guarita», perché chi cura artrite o malattie autoimmuni dovrebbe controllare le tracce del virus](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOU2NkWHNPVWJPMWpEcnRYQ1lueUE1SGItcnQ2V2ZPNjRRajdhUkJ1a0MydnFGSno0U1RWbnZYZUFiXzE2akwybTZRa0VpZlNWOV8wdFhUY2g1Xzl2Xy14YWo4UkdPZW5MX2hldXFuTmlVZTkzaVdFeTVreGtidGVUSTNUdWx0amF2WFF4bFZSRWVkRlRmR3NVdDhETFozdHZRTXlLMkp6TFhxV1VDbUt1VndDNGlfdXZVNTUyWWZ3czl6YU42MFBwUnR6Tjk3T0lmbHU2MGNPT3lYR0Q5UU5fNGxGaVk3bi1ZU2FNdVdiMDZ5Q0hMM19F?oc=5)
+
+2026-12-19 <span class="news-indication-tag">artrite</span> <span class="news-indication-tag">epatite</span>
+
+<span class="news-basis">Link: “epatite” → original (approved) indication</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOU2NkWHNPVWJPMWpEcnRYQ1lueUE1SGItcnQ2V2ZPNjRRajdhUkJ1a0MydnFGSno0U1RWbnZYZUFiXzE2akwybTZRa0VpZlNWOV8wdFhUY2g1Xzl2Xy14YWo4UkdPZW5MX2hldXFuTmlVZTkzaVdFeTVreGtidGVUSTNUdWx0amF2WFF4bFZSRWVkRlRmR3NVdDhETFozdHZRTXlLMkp6TFhxV1VDbUt1VndDNGlfdXZVNTUyWWZ3czl6YU42MFBwUnR6Tjk3T0lmbHU2MGNPT3lYR0Q5UU5fNGxGaVk3bi1ZU2FNdVdiMDZ5Q0hMM19F?oc=5)
+
+---
 
 ### [Many people require liver transplants because they underestimate the risks of hepatitis B.](https://news.google.com/rss/articles/CBMihAFBVV95cUxNR2FhVjN2T2xqdFkya2xLNDBwcDROVXZFMkNPeHF3aUxWY3RiVkdtc2hXUExVek9HQ0Jhakp1eFlLT0dldmNFNWtxNmdUYXk4V3Z2UmI2c2Y4V3c0YkRjY0QtWnVxSzBYX3lIMnNZa0Rnazc5dEVpWms4ZFpITFdGWTRKTF8?oc=5)
 
@@ -294,6 +304,16 @@ Source: [BioSpace](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPb2RCcFFX
 
 ---
 
+### [People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
+
+2026-12-16 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
+
+---
+
 ### [People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQlY1ZXpDaXhfUWpFTk1CZ05WT3BrN2x3aGJHUjhObEprcmR6THdWM3pUZXQxSXVId181RFYycnlFeDRyZEttZnFNWnhybTJxN3BQWXNSQURaNUlEckM1ek5FNGYyMmNpbDZVTGZoQ2NPck1mOUY5YlAyUnFsRVlXaVhRMEl0SE9XUk1PN1diZ0lnQTNaMjFsc0tPc3ViOHFoMkg0bVd6S0JqWTRCNnBXWDZpRVhyY1c5VjhlLVByZVJQVTUzSjlHVy1KYkN3NmgxdXFONjB2YmxXeFVock1CSjlXeVNnLWNuT0dSTWREZng0WE5scjJuVjhYNA?oc=5)
 
 2026-12-16 <span class="news-indication-tag">AIDS</span>
@@ -521,26 +541,6 @@ Source: [Times Now](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU1NMNU8
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
-
----
-
-### [CHP Investigates Case of Human Infection of Rat Hepatitis E Virus](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc2JvQkRXalN3N0RvakMzZHg2dkw2MTVNQ3JINW5vUy1EaEpJTndaUU1iZTdvYWNaWThTUVFMWWxsYkNVejJzc1ZzVk1WTy03em1LZE8xT284NUZmTExNc1F1bU9HcVM1eGVyWnZIR1lOMzZ2Rk9mWHBjSmRROWx6ZHNzc1RsU3o4Ul92TTM1SzJEelNES3Q4bEQ4SVdvSUxwZEV2YTl5cU9Oeks4M0ptQmFaUUFvRDdh?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [巴士的報](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc2JvQkRXalN3N0RvakMzZHg2dkw2MTVNQ3JINW5vUy1EaEpJTndaUU1iZTdvYWNaWThTUVFMWWxsYkNVejJzc1ZzVk1WTy03em1LZE8xT284NUZmTExNc1F1bU9HcVM1eGVyWnZIR1lOMzZ2Rk9mWHBjSmRROWx6ZHNzc1RsU3o4Ul92TTM1SzJEelNES3Q4bEQ4SVdvSUxwZEV2YTl5cU9Oeks4M0ptQmFaUUFvRDdh?oc=5)
-
----
-
-### [Health Authorities Investigate Rat Hepatitis E Infection Case, Urge Public Hygiene Measures](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQckdMNmZzRFlCbkVBMy1hYnhCNmVuR1VxVVkwVEZzOUxITlhPYXFMTk0wOUxjTzVNVEtCNVdoT2ZWS0Jwd1FVR2pHU3hXd2pzN3MxR2h0Y2tCQ2pFTVZrNmY5VWZ1RjBJblFRVG1FOTdRVlNBNjI4dzFVb093Y1dkQkNxdVVGSm5OWHk3MGhLdWY4MjZkd290UFg0eldUNW1XNFBYcHNoSFJqdmRNTkpGbVdPejNCQXJmYjJLYzBISDRWVlFzdEt5eGplQ3JhVGhKUE9MLVgwZjB4QQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [巴士的報](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQckdMNmZzRFlCbkVBMy1hYnhCNmVuR1VxVVkwVEZzOUxITlhPYXFMTk0wOUxjTzVNVEtCNVdoT2ZWS0Jwd1FVR2pHU3hXd2pzN3MxR2h0Y2tCQ2pFTVZrNmY5VWZ1RjBJblFRVG1FOTdRVlNBNjI4dzFVb093Y1dkQkNxdVVGSm5OWHk3MGhLdWY4MjZkd290UFg0eldUNW1XNFBYcHNoSFJqdmRNTkpGbVdPejNCQXJmYjJLYzBISDRWVlFzdEt5eGplQ3JhVGhKUE9MLVgwZjB4QQ?oc=5)
 
 ---
 

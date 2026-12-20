@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cetuximab. 10 predicted indications."
 permalink: /news/cetuximab/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-20
 ---
 
 # Cetuximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Cetuximab?">
-<strong>Cetuximab</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Cetuximab</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 <li>non-seminomatous lesion</li>
 <li>bronchial adenomas/carcinoids childhood</li>
 <li>tumor of testis and paratestis</li>
-<li>odontogenic cyst</li>
+<li class="indication-matched">odontogenic cyst<span class="indication-tag">📰 odontogenic cyst</span></li>
 <li>thyroglossal duct cyst</li>
 <li>cystic neoplasm</li>
 <li>epiglottis neoplasm</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 <p><a href="{{ '/drugs/cetuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Peripheral calcifying odontogenic cyst: rare gingival finding in an older adult and brief review of the literature](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RMVRDN25JMlpESVlxU3ZtX2tYbjJibUYybTBFOGhqLW5JY3BBaENsc2pLVU9CLV96SE9vc0dNdzhhYmNHUFhuVzVwemZHbWRZckE2ZXRhaWdrRG12Wmc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">odontogenic cyst</span>
+
+<span class="news-basis">Link: “odontogenic cyst” → predicted indication “odontogenic cyst” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RMVRDN25JMlpESVlxU3ZtX2tYbjJibUYybTBFOGhqLW5JY3BBaENsc2pLVU9CLV96SE9vc0dNdzhhYmNHUFhuVzVwemZHbWRZckE2ZXRhaWdrRG12Wmc?oc=5)
+
+---
 
 ### [Cetuximab Enhances Cisplatin Against EGFR-High Esophageal Cancer in Preclinical Models](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQTZKR3EwWFgzLVJoUTI1M2tsN01BWnNlMnN2Zkc2SVY0c1ZOXzhWT3BHM0U0OFk1U1kxQWMyeWhVbGp2ZnJQMC05MTVlLV9FNHFhdUc5MGNOVmVsbTdRMmFaVVMtUUtmcGtBTm9OZVhXa2owb0RnX05MNlpBRTlvUTNrQ3lLLXR4SzZWVXY5eW00LUlXYnktV0p5cHhVU2RTa2tDYTU1MjVMZXhLaGx1QQ?oc=5)
 
