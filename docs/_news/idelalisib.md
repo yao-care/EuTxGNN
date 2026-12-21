@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Idelalisib. 6 predicted indications."
 permalink: /news/idelalisib/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Idelalisib News
@@ -40,6 +40,26 @@ This page combines the AI-predicted indications for Idelalisib with the latest h
 
 ## Related News (50)
 
+### [Isb+2301+solid+tumor+treatment](https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGxYSUgzejNOaW1qT1NieVNVYWxwVThKUFYwc2EyZnU2TzJRa3dmNmF6MzJZUGJobGp1cXVDQ1ZSMmFkcDNxcUJ5T2lLVnhCREc2aGpwVFdhemh0ZXk3LUhaMUdVd0FzNTFSN1BsWFVyN2FTT2x2eVVaZm1YM0xZc2ZNODg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “mantle cell lymphoma” (L2)</span>
+
+Source: [ETPharma](https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGxYSUgzejNOaW1qT1NieVNVYWxwVThKUFYwc2EyZnU2TzJRa3dmNmF6MzJZUGJobGp1cXVDQ1ZSMmFkcDNxcUJ5T2lLVnhCREc2aGpwVFdhemh0ZXk3LUhaMUdVd0FzNTFSN1BsWFVyN2FTT2x2eVVaZm1YM0xZc2ZNODg?oc=5)
+
+---
+
+### [Perspective Frames Sarcoma Limb Salvage Around Tumor Margins](https://news.google.com/rss/articles/CBMijgFBVV95cUxQeWNBOHRkWjBlSmNWUlgweGgwZkNRWHBtVEsyY1J5cXJfQUZvWGFNWlpEa2VnUXFxNWtiRVZ3eHROQ1h0WWJXdWlvNGNwdGFTaTI1eTBEc2c1RkVZZmVKRExZUFVWbkxpblNQUEFiZUhXZ3ZNVUY3U3FQX2dBLWJ6ODRXODJiRU5CcDJYTzd3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “mantle cell lymphoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxQeWNBOHRkWjBlSmNWUlgweGgwZkNRWHBtVEsyY1J5cXJfQUZvWGFNWlpEa2VnUXFxNWtiRVZ3eHROQ1h0WWJXdWlvNGNwdGFTaTI1eTBEc2c1RkVZZmVKRExZUFVWbkxpblNQUEFiZUhXZ3ZNVUY3U3FQX2dBLWJ6ODRXODJiRU5CcDJYTzd3?oc=5)
+
+---
+
 ### [Mohamad Mohty: Rewriting the Future of Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMia0FVX3lxTE1RYXBTVk5iUWNHdXhJN3UzRTRNNGVsT1Q5Mkh5NlBzLXRhOHMwYnZhdjZWRUdmUFdrZ0JwcWxUQk1WMktQd201OTM0am5yT3R4MWpHM2pSUjJBbTdnY0tOeHl6VUhaZHpESkww?oc=5)
 
 2026-12-20 <span class="news-indication-tag">mantle cell lymphoma</span>
@@ -70,6 +90,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiekFVX3lxTE9hQjZ2UzI
 
 ---
 
+### [Candeggina contro il cancro, la FDA autorizza una sperimentazione](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWGpYeldac0RDc3BneGFsZFlJeWVfMThyaHZlbHVKZndrZ3l1ME1qOTR6dVBlV29JY0hmTzNBbjJxaUVNV0NBeTNELXJLc1M5SkVEdnNENjNvaXp5SjNrUFdYdjJPOG9UbXZXbEl5NTFkUVJvcF9XcGZnNGRUSlg0Wjl0SDZocm45S1BMdmlYNmNwam85TVBZZTF3?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Link: “cancro” → predicted indication “mantle cell lymphoma” (L2)</span>
+
+Source: [Ticinonline](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWGpYeldac0RDc3BneGFsZFlJeWVfMThyaHZlbHVKZndrZ3l1ME1qOTR6dVBlV29JY0hmTzNBbjJxaUVNV0NBeTNELXJLc1M5SkVEdnNENjNvaXp5SjNrUFdYdjJPOG9UbXZXbEl5NTFkUVJvcF9XcGZnNGRUSlg0Wjl0SDZocm45S1BMdmlYNmNwam85TVBZZTF3?oc=5)
+
+---
+
 ### [Saratoga Springs Mother Morgan Scheib Battles Metastatic Cancer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMkJWaFBYRXdIVmxCamhMbnlZck9WM3FVODJHM2dXckE4SzFRYndIT280Vk5iSTBXTU1rdVVMYUNZM05rMlNTYW9UcWpGU2M3bWplNFNOMDRpM0hfa0hGWW5JRWNrNWJNZk1wS1pmOVI1NEhfNGl2NG9LMlA4MlUxdmFnX0hKdFlqNk94VE44NTBCNS1VNW5mZzdUamxkNnU2YmZadjVIUU9tcFU?oc=5)
 
 2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">metastatic cancer</span>
@@ -87,6 +117,26 @@ Source: [Hoodline](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMkJWaFBY
 <span class="news-basis">Link: “malignancy” → predicted indication “mantle cell lymphoma” (L2)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSHFuUjJGdElQUzdXV1UwbHhDZXFrNEVMd1VIMzZQUXdXaTFaTWs3djNPX3FpT1dPSUoyTXMxYWM0SjdLRWhPTDNOZy1TNzFaU1VfSDRqZkRPWEhWRkh4bGN2LXJoaTZ0VlZGSUdoTmtTb0E1TVZCMnJvMDdTanh2V20zMW02TFpWeTJ3dlFQQ0RzbUlxSWpYZ285RzA4WmNkSHlZbHd6d1VWRE5IVm5zdmdaNk9DSDVVeXRPeG1FX0VfUUJwbVU4RzRxaDgxaTFicy04?oc=5)
+
+---
+
+### [Rare Intratesticular Ectopic Spleen Mimicking a Testicular Tumor: A Case Report](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUGI2VEl4SDhGRDZ4T1lyVFlocjlGY0lFR2xtUk5wSEtnUXJ3N2ROVXFFWG1aYTlBVFAyalZoUWx0UkZ2YWpNR2gtNTd5d0VLenllSXdnQUFZa0dqOWxvWUZxelRwZ19fUW9EbFlLMDJKdGZOVW5RaVdvN0l0NWN1QlhjZUNKQl9XcGtZaVo2THVjNE1ISXJuZ3hwT0NXdlRiREtUU1oya0s5bm9pT256UjlabXlmOEdo?oc=5)
+
+2026-12-20 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “mantle cell lymphoma” (L2)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUGI2VEl4SDhGRDZ4T1lyVFlocjlGY0lFR2xtUk5wSEtnUXJ3N2ROVXFFWG1aYTlBVFAyalZoUWx0UkZ2YWpNR2gtNTd5d0VLenllSXdnQUFZa0dqOWxvWUZxelRwZ19fUW9EbFlLMDJKdGZOVW5RaVdvN0l0NWN1QlhjZUNKQl9XcGtZaVo2THVjNE1ISXJuZ3hwT0NXdlRiREtUU1oya0s5bm9pT256UjlabXlmOEdo?oc=5)
+
+---
+
+### [Immunogenic cell death coordinates microRNA programs in dendritic cells and tumor-derived extracellular vesicles](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtTEI5TExVS3BGQnpvVExYNmFGa0lDY3JfV3RVT0I0TmJvcXpqRnRTblN0ZUJVSFBkejBiNWhSWHMtU0RaOFJoLWpjUnJNWVZtc0pTNnpXcm14NEt2ZVhB?oc=5)
+
+2026-12-20 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “mantle cell lymphoma” (L2)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtTEI5TExVS3BGQnpvVExYNmFGa0lDY3JfV3RVT0I0TmJvcXpqRnRTblN0ZUJVSFBkejBiNWhSWHMtU0RaOFJoLWpjUnJNWVZtc0pTNnpXcm14NEt2ZVhB?oc=5)
 
 ---
 
@@ -137,16 +187,6 @@ Source: [Kauai Now](https://news.google.com/rss/articles/CBMixgFBVV95cUxNZXhOdWd
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMijAFBVV95cUxOWHhRTml3UEpuUVoxb2pfaG5hZ0wwZnhrN0VBS2xRcWtyQ2FhbU5MWEcwS2dPZlRfMmt0ZjlYUnZGa1U5S2hDcXM1RU9HVVVXTWVSR3Z3VWZpYWRIWGdpYkRwbF80U1c5amI5RFVCa2l0TktVdk1UTmNqSGhRNU03cGdKRXFTdUVicmtORA?oc=5)
-
----
-
-### [Rare Intratesticular Ectopic Spleen Mimicking a Testicular Tumor: A Case Report](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUGI2VEl4SDhGRDZ4T1lyVFlocjlGY0lFR2xtUk5wSEtnUXJ3N2ROVXFFWG1aYTlBVFAyalZoUWx0UkZ2YWpNR2gtNTd5d0VLenllSXdnQUFZa0dqOWxvWUZxelRwZ19fUW9EbFlLMDJKdGZOVW5RaVdvN0l0NWN1QlhjZUNKQl9XcGtZaVo2THVjNE1ISXJuZ3hwT0NXdlRiREtUU1oya0s5bm9pT256UjlabXlmOEdo?oc=5)
-
-2026-12-20 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “mantle cell lymphoma” (L2)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUGI2VEl4SDhGRDZ4T1lyVFlocjlGY0lFR2xtUk5wSEtnUXJ3N2ROVXFFWG1aYTlBVFAyalZoUWx0UkZ2YWpNR2gtNTd5d0VLenllSXdnQUFZa0dqOWxvWUZxelRwZ19fUW9EbFlLMDJKdGZOVW5RaVdvN0l0NWN1QlhjZUNKQl9XcGtZaVo2THVjNE1ISXJuZ3hwT0NXdlRiREtUU1oya0s5bm9pT256UjlabXlmOEdo?oc=5)
 
 ---
 
@@ -497,60 +537,6 @@ Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMidEFVX3lxTE9G
 <span class="news-basis">Link: “oncology” → predicted indication “mantle cell lymphoma” (L2)</span>
 
 Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxObGZiaVZMVW5pb3R0RmdReXVTcmZnVUtuM1E4dUFkVjFSeFI3cmN1RXMzUkswa29xU0hWYkI2NEF5VVJiVmZpNVdlNG53MDRiYXRzRDg1MGdOSmg1b3dGWTFiYURqZi1wNlllTjZhMUFhN0NxemtiWDZ1U2tNNEFSWXJpMmtsRU1ENUVaNTlzTFI2M1Zrdjk2SExFUkc3SmJWd0tqMTJPWjNSNUw5Q1dscEJNVmJ1cks5cXFhdWxoODIwM0Q4ZWpjWWFEMHh1N3c3ek1UUnY2RU11WDJaemc?oc=5)
-
----
-
-### [Red's Bar to hold annual gift wrapping fundraiser for Missoula teen battling cancer - KPAX News](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTVdRejR6YWxNV2xNZkRNU2NIQ0daa1NySWV0N0k2R21TS0dveDQ1TzAtd3ZSM2c0UkZqYUY4RFR5Q24tTTYtYVV2Mmc1QjZWckF3S2hCdVNRRklGU2hHT3RvdDA3QXR2V0VtelFhbXYtOF8xNktOOVFJQU9yVW1BdUJCeV9kdUpQUm1GOWpuOUp5VXBfZWE0Z3ItaEQtWXJLV0tYLVlXU2pJS19MZndRSUhoOFV0WFdkdlJ6MVF0VjFFQQ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
-
-Source: [KPAX News](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTVdRejR6YWxNV2xNZkRNU2NIQ0daa1NySWV0N0k2R21TS0dveDQ1TzAtd3ZSM2c0UkZqYUY4RFR5Q24tTTYtYVV2Mmc1QjZWckF3S2hCdVNRRklGU2hHT3RvdDA3QXR2V0VtelFhbXYtOF8xNktOOVFJQU9yVW1BdUJCeV9kdUpQUm1GOWpuOUp5VXBfZWE0Z3ItaEQtWXJLV0tYLVlXU2pJS19MZndRSUhoOFV0WFdkdlJ6MVF0VjFFQQ?oc=5)
-
----
-
-### [Robyn was just planning her wedding when her family dog accidentally bolted into the side of her head—setting off a chain of events that ultimately saved her life. 🙏
-
-For years Robyn, 27, had put her near-daily headaches down to stress or hormones and avoided going to the GP at all costs.
-
-Then, one Thursday afternoon, her family dog, Ember, bolted from the garden into the kitchen and ran straight into her head while she was bent down tying her sister's shoelaces.
-
-She got an instant headache, took a paracetamol, and brushed it off when it settled within an hour.
-
-But over the following days, the pain got much worse, leaving her feeling "permanently drunk" and eventually being sick.
-
-At her first trip to hospital, doctors suggested it was just stress headaches.
-
-Yet when she went back days later, another doctor checked her reflexes, noticed her left leg was not responding properly, and sent her for an urgent CT scan that found a tumour between her left ear and her brain stem.
-
-She stil](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWEwzdGdNeEl5QzdhdFdwYm1QYmFSdXVyYVllOGFvdWpFUlJKNjhVOUdxcWFTZ3kyQmJhVGd5eFJmZ3VKZVRmemZWcUx2TE5YY2dQMUdjN3c1a1gyZV9IUXZrS1V6MHd6bmVkalZ5M0ZDOHRoOE13OGVQNUJOaFdsLU9DVFdGZldIU1JRcURseHNyd280cEExU1ljMjdFUFNWS1poWkVIcnVfS0pVdDZyMW1IZk1meXFrS29nZm9RUVVWT0kwQU1ieEM4VWtHdXlDcWJfSEFTV18yS3ptR3JsRA?oc=5)
-
-2026-12-19 <span class="news-indication-tag">tumour</span>
-
-<span class="news-basis">Link: “tumour” → predicted indication “mantle cell lymphoma” (L2)</span>
-
-Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWEwzdGdNeEl5QzdhdFdwYm1QYmFSdXVyYVllOGFvdWpFUlJKNjhVOUdxcWFTZ3kyQmJhVGd5eFJmZ3VKZVRmemZWcUx2TE5YY2dQMUdjN3c1a1gyZV9IUXZrS1V6MHd6bmVkalZ5M0ZDOHRoOE13OGVQNUJOaFdsLU9DVFdGZldIU1JRcURseHNyd280cEExU1ljMjdFUFNWS1poWkVIcnVfS0pVdDZyMW1IZk1meXFrS29nZm9RUVVWT0kwQU1ieEM4VWtHdXlDcWJfSEFTV18yS3ptR3JsRA?oc=5)
-
----
-
-### [Cancer Research UK Pre-Doctoral Research Bursary 2027](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Sd2kyQnNpVm5HOVlEbXRVR3VTZWEzVXhoWUZ3bVdZR25pYUpwMGtCc3pFSS1NTVBQTy1jUkJFbW1oazJvTE9iZUxqMUt6dGpGSFlrSzZwUTQ3S0NLckhCbEo5NA?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Sd2kyQnNpVm5HOVlEbXRVR3VTZWEzVXhoWUZ3bVdZR25pYUpwMGtCc3pFSS1NTVBQTy1jUkJFbW1oazJvTE9iZUxqMUt6dGpGSFlrSzZwUTQ3S0NLckhCbEo5NA?oc=5)
-
----
-
-### ['I feel like a beggar' - the financial burden cancer patients face in Kenya](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5acjRpc29QdGdJUkxzUUpqejd1UnlNVXNsMFp0dDNZWGx4cTZEZHZRYTBoVHZQTVhtazctZHRSV19NTkV6US1xazNxRmNuV1VWdmlMNWt4OUtGenc?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5acjRpc29QdGdJUkxzUUpqejd1UnlNVXNsMFp0dDNZWGx4cTZEZHZRYTBoVHZQTVhtazctZHRSV19NTkV6US1xazNxRmNuV1VWdmlMNWt4OUtGenc?oc=5)
 
 ---
 

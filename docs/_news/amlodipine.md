@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Amlodipine News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 </div>
 
 ## Related News (50)
+
+### [NHS fruit juice warning to millions on statins, amlodipine and anxiety meds in UK - Daily Express](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVR6Ym5PT0RpdXR6YVcyWkNXNi1QM29SMXhPYWFBMHJ4dzdOVEtiaEdWY1BGd0h1SFBkYlN1ekxmVzNJNkNaSUlKdm9fLUdpRXF3dm9HY0hod29JZy10Y0pKZWh4UTRLRVZ3eVE1azdHYmRKNVJ5Q1JXMldZSTdYdVEwWTJrTWdqZlZPWtIBkgFBVV95cUxQWHlwTUVkbmd0UWtIRmFyaU1JYnFJUV9WWGhGM1F4SnBySWdhOFZzREZZY3hpUlNvYi15M2JLQ3N4bEcwMUpDRHJpR01LYmhSSHFiQnNxNDZSV3VEZjlEYTBfTHA3dEZHWU1UZmJpZmkyT0xNNkJWRW9oWDM4NFhORE5lM0pMYXU2aGd4QWV4ZThuQQ?oc=5)
+
+2026-12-20 <span class="news-drug-tag">Amlodipine</span> <span class="news-drug-tag">Simvastatin</span>
+
+<span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
+
+Source: [Daily Express](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVR6Ym5PT0RpdXR6YVcyWkNXNi1QM29SMXhPYWFBMHJ4dzdOVEtiaEdWY1BGd0h1SFBkYlN1ekxmVzNJNkNaSUlKdm9fLUdpRXF3dm9HY0hod29JZy10Y0pKZWh4UTRLRVZ3eVE1azdHYmRKNVJ5Q1JXMldZSTdYdVEwWTJrTWdqZlZPWtIBkgFBVV95cUxQWHlwTUVkbmd0UWtIRmFyaU1JYnFJUV9WWGhGM1F4SnBySWdhOFZzREZZY3hpUlNvYi15M2JLQ3N4bEcwMUpDRHJpR01LYmhSSHFiQnNxNDZSV3VEZjlEYTBfTHA3dEZHWU1UZmJpZmkyT0xNNkJWRW9oWDM4NFhORE5lM0pMYXU2aGd4QWV4ZThuQQ?oc=5)
+
+---
 
 ### [Pharmacist 'shouldn't ignore' warning for anyone on Atorvastatin - The Mirror](https://news.google.com/rss/articles/CBMikAFBVV95cUxPS2k4bGxwSEJmR0ZZQWFzUUJxVVlQaURzczg5dDVfeklNYzNpcFlKQXB3Zy1RSGpEV1dWOWxVYS1qSXFCNjN6Y0hTaFVaTmZRZXVWcUlyRnh0am55SXNoZ2ZHcDRfMWc3WXNsSEI3d1BSTnV0Q1MweDJvTzd3SExqNFZtM1QzU2RJV3BmdjBQdHjSAZYBQVVfeXFMUFZyTndKd0ZMd19ZSnVqUEpidHVIc1p5bjhBUldXUldrc285X0R5VnZDT1JFZldVbkw3bTVuczF0YjN5SlRZVkVnRDJ4bVJIWVBVcVpDOFFPU2JnVzJPczItc3NTRFhhbXZQem80OVBZR3phd0VyVUNNYzZ2NG5HWjM2eFVrcGE1Z1hHaUFiWXpDX3NzSXhR?oc=5)
 
@@ -544,16 +554,6 @@ Source: [Le Figaro Santé](https://news.google.com/rss/articles/CBMijAJBVV95cUxQ
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Euronews.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxPS29DYmFTNV9XZVpqWTh1RUM5WnpuTHJqUF9JZ1AySEFuTzVaZXB4R1RUbFgzYTd3S2FHRi10X3A3OG5KYnJIZVhIcGZiUmtneHN1Tmw3RnJnVlNYb3Vua2t2Ylh6RnFrSUgtTW5oc2ZVYTJSR0dSMi1JMHBRSmdGWXdXVVpWY0xCT1R0b1Bja1hUVU85OVNlVG5Bdzh4S1REbnlyamhfNU5zRHJTUkVfU1MtVlVhdVZGSll1cm4tdGM1aHFP?oc=5)
-
----
-
-### [Contaminantes de envases y alimentos, asociados a la hipertensión](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcHRLWkRMMmRzQ1MxVFdGZkRRSkxVSS11dnBWLTlUQlk0YnNJeGZFSjhaZEIwLWw1TGtoOGRudVM0YmVFVWRvbEZfT0x6YTYzR2t1V1dwMWVzUFN2NmwzOGg2R3lMNlo1VjhJNTdLMDdwdllHYXRGcU9sdU5qSkVPelR2SjFQZHg4Wk52WUZNazhmNXh2ZG5nQTQtNWlKT3NTSVZzUVVFRnJyU1czOS00V09CNkhKVHphQ2dBZUlsRElHQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Link: “hipertensión” → original (approved) indication</span>
-
-Source: [Euronews.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcHRLWkRMMmRzQ1MxVFdGZkRRSkxVSS11dnBWLTlUQlk0YnNJeGZFSjhaZEIwLWw1TGtoOGRudVM0YmVFVWRvbEZfT0x6YTYzR2t1V1dwMWVzUFN2NmwzOGg2R3lMNlo1VjhJNTdLMDdwdllHYXRGcU9sdU5qSkVPelR2SjFQZHg4Wk52WUZNazhmNXh2ZG5nQTQtNWlKT3NTSVZzUVVFRnJyU1czOS00V09CNkhKVHphQ2dBZUlsRElHQQ?oc=5)
 
 ---
 

@@ -237,7 +237,7 @@
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/vascular-disease/",
@@ -323,7 +323,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     }
   ],
@@ -437,12 +437,12 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Bimatoprost News",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/genetic-alopecia/",
@@ -549,13 +549,13 @@
       "count": 9
     },
     {
-      "url": "/news/extrapyramidal-and-movement-disease/",
-      "title": "movement disorders (extrapyramidal and movement disease) News",
+      "url": "/news/acute-intermittent-porphyria/",
+      "title": "porphyria (acute intermittent porphyria) News",
       "count": 4
     },
     {
-      "url": "/news/acute-intermittent-porphyria/",
-      "title": "porphyria (acute intermittent porphyria) News",
+      "url": "/news/extrapyramidal-and-movement-disease/",
+      "title": "movement disorders (extrapyramidal and movement disease) News",
       "count": 4
     },
     {
@@ -833,7 +833,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -918,7 +918,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1003,7 +1003,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1107,7 +1107,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1148,7 +1148,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1193,7 +1193,7 @@
     {
       "url": "/news/depression/",
       "title": "depresión (depression) News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/agoraphobia/",
@@ -1404,12 +1404,12 @@
     {
       "url": "/news/esketamine/",
       "title": "Esketamine News",
-      "count": 39
+      "count": 40
     },
     {
       "url": "/news/depression/",
       "title": "depresión (depression) News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/agoraphobia/",
@@ -1449,7 +1449,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1529,12 +1529,12 @@
     {
       "url": "/news/formoterol/",
       "title": "Formoterol News",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/asthma/",
       "title": "asma (asthma) News",
-      "count": 20
+      "count": 21
     }
   ],
   "/drugs/fosaprepitant/": [
@@ -1796,12 +1796,12 @@
     {
       "url": "/news/hydrocortisone/",
       "title": "Hydrocortisone News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/ibuprofen/": [
@@ -1843,7 +1843,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1946,12 +1946,12 @@
     {
       "url": "/news/indacaterol/",
       "title": "Indacaterol News",
-      "count": 13
+      "count": 19
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 8
+      "count": 14
     },
     {
       "url": "/news/myositis/",
@@ -2147,7 +2147,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -2164,7 +2164,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     }
   ],
@@ -2356,7 +2356,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -2488,12 +2488,12 @@
     {
       "url": "/news/mometasone/",
       "title": "Mometasone News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/asthma/",
       "title": "asma (asthma) News",
-      "count": 20
+      "count": 21
     }
   ],
   "/drugs/natalizumab/": [
@@ -2553,7 +2553,7 @@
     {
       "url": "/news/obinutuzumab/",
       "title": "Obinutuzumab News",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/ocrelizumab/": [
@@ -2576,7 +2576,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -2613,17 +2613,17 @@
     {
       "url": "/news/omalizumab/",
       "title": "Omalizumab News",
-      "count": 46
+      "count": 47
+    },
+    {
+      "url": "/news/asthma/",
+      "title": "asma (asthma) News",
+      "count": 21
     },
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
       "count": 21
-    },
-    {
-      "url": "/news/asthma/",
-      "title": "asma (asthma) News",
-      "count": 20
     },
     {
       "url": "/news/atopic-eczema/",
@@ -2664,7 +2664,7 @@
     {
       "url": "/news/oseltamivir/",
       "title": "Oseltamivir News",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/oxybutynin/": [
@@ -2735,7 +2735,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -2769,7 +2769,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     }
   ],
@@ -3129,12 +3129,12 @@
     {
       "url": "/news/regadenoson/",
       "title": "Regadenoson News",
-      "count": 8
+      "count": 14
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 8
+      "count": 14
     }
   ],
   "/drugs/regorafenib/": [
@@ -3145,7 +3145,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -3191,7 +3191,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -3523,7 +3523,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     }
   ],
@@ -3562,7 +3562,7 @@
     {
       "url": "/news/tecovirimat/",
       "title": "Tecovirimat News",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/mumps-infectious-disease/",
@@ -3580,13 +3580,13 @@
       "count": 3
     },
     {
-      "url": "/news/coinfection/",
-      "title": "coinfection News",
-      "count": 1
-    },
-    {
       "url": "/news/vibrio-infectious-disease/",
       "title": "Vibrio infection (vibrio infectious disease) News",
+      "count": 2
+    },
+    {
+      "url": "/news/coinfection/",
+      "title": "coinfection News",
       "count": 1
     }
   ],
@@ -3913,7 +3913,7 @@
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3966,7 +3966,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {

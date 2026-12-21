@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Esketamine. 2 predicted indications."
 permalink: /news/esketamine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Esketamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Esketamine?">
-<strong>Esketamine</strong> currently has <strong>39 news articles</strong>, with 2 predicted indications.
+<strong>Esketamine</strong> currently has <strong>40 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Esketamine with the latest h
 <p><a href="{{ '/drugs/esketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (40)
+
+### [Pescado, pollo o carne roja: qué revela la ciencia sobre su vínculo con la salud mental](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeG5IamhpaTExZklobkZualE5ODZFdEhGbVNZdzlPMnoyUEVhTi01YWxYSjd4Z3dMVkFsYWxwSDVkVG4wWlQ1N1RYT3hxRy1BNVRqWkpFbEVQRVQtZHUzWnA4NUpBTXVrRXpPVTg4NmpXWkRIQy0xclNyZlBFVjZOdVpoMjBQM1NvTG9feUwzY1llQTZfZW8xYkYtZFdQS0FFM2RBWHZ1azZnNkwwbTBwdzFwOTBlb3d1ZUdiRTFQV042eVZCWms4N3pEVEVOeWNn0gHrAUFVX3lxTE1RUkwyTEZpY25ySlQ5RDF3bHNjcVFXYUNNMUhTcGxWMV9qTGNjcHMxRUc0eHdZd01SOFpVWlkycVo1eHJCUHRYNENuVkhqNEsxVTM1amJlZE9uX2M0MWJNNDlGUW0xVUlhWnNJdEQ0bUo4TlJjQ05jOVJaM09QRE9PbHhkT2RLdWRTU2VKeWlwNmpZSkdKUVlIN0lSakNCZ0doRXRlSEtXTFdlZ1VvNzRsMVFXc2JiOVIwMDJCdWZZSEZXQmt0enhoTnRIbkx2TF91MHJoMnBRVlEwYWNYOXg5MVQtMVJock1XOTg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">depresión</span>
+
+<span class="news-basis">Link: “depresión” → original (approved) indication</span>
+
+Source: [Infobae](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeG5IamhpaTExZklobkZualE5ODZFdEhGbVNZdzlPMnoyUEVhTi01YWxYSjd4Z3dMVkFsYWxwSDVkVG4wWlQ1N1RYT3hxRy1BNVRqWkpFbEVQRVQtZHUzWnA4NUpBTXVrRXpPVTg4NmpXWkRIQy0xclNyZlBFVjZOdVpoMjBQM1NvTG9feUwzY1llQTZfZW8xYkYtZFdQS0FFM2RBWHZ1azZnNkwwbTBwdzFwOTBlb3d1ZUdiRTFQV042eVZCWms4N3pEVEVOeWNn0gHrAUFVX3lxTE1RUkwyTEZpY25ySlQ5RDF3bHNjcVFXYUNNMUhTcGxWMV9qTGNjcHMxRUc0eHdZd01SOFpVWlkycVo1eHJCUHRYNENuVkhqNEsxVTM1amJlZE9uX2M0MWJNNDlGUW0xVUlhWnNJdEQ0bUo4TlJjQ05jOVJaM09QRE9PbHhkT2RLdWRTU2VKeWlwNmpZSkdKUVlIN0lSakNCZ0doRXRlSEtXTFdlZ1VvNzRsMVFXc2JiOVIwMDJCdWZZSEZXQmt0enhoTnRIbkx2TF91MHJoMnBRVlEwYWNYOXg5MVQtMVJock1XOTg?oc=5)
+
+---
 
 ### ['Severe agoraphobia left me unable to open my front door - now I run my own business’ - Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
 

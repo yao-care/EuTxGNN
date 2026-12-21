@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Formoterol. 2 predicted indications."
 permalink: /news/formoterol/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Formoterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Formoterol?">
-<strong>Formoterol</strong> currently has <strong>20 news articles</strong>, with 2 predicted indications.
+<strong>Formoterol</strong> currently has <strong>21 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Formoterol with the latest h
 <p><a href="{{ '/drugs/formoterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Wie Sie Ihre Asthma-Patienten in Remission bringen - Ärzte Zeitung](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaWdlVGxNN0l3bXI0YzI2Q2ZhVVp6QWwxd3l5N1c2cWVNVVFCeWROalhMUC15TlZDbVRZWnowR2hYRHZTaVc1X1djVXFOczJlZEhhSlZXeXU3MG1RTnVmWmU2eXRUY054SWVETk1qSGI1RndYNjNhQUhNR3ZWdERkaVBrdFo?oc=5)
+
+2026-12-21 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaWdlVGxNN0l3bXI0YzI2Q2ZhVVp6QWwxd3l5N1c2cWVNVVFCeWROalhMUC15TlZDbVRZWnowR2hYRHZTaVc1X1djVXFOczJlZEhhSlZXeXU3MG1RTnVmWmU2eXRUY054SWVETk1qSGI1RndYNjNhQUhNR3ZWdERkaVBrdFo?oc=5)
+
+---
 
 ### [New study looks at managing multiple conditions for people living with severe asthma - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYzN2djd5RWV1aFdicGlvVEpMSHJONFdTY28xeHVSdTl6cXhwcy13VHdWSld6TmVyaHpVeEVKVk1IUmNxWlFWc1NTdGI1WUtaQjJ4dXVUREZPUUsxN1lEc2FPM09sVHZFbEhHVW96TnE5eUVtU0sxdm5kREhkTE1VLTFaMEEzSk1NYWhGNXVDa2UwSUsxT05IR1QxcHlEVWJ2NG5MT1hvS1djYnZjdWZHV2J4Ny04SUw2VzhyUEw0QjA3aTZENlE?oc=5)
 

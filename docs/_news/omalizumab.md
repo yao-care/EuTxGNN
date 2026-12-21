@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Omalizumab. 9 predicted indications."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Omalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Omalizumab?">
-<strong>Omalizumab</strong> currently has <strong>46 news articles</strong>, with 9 predicted indications.
+<strong>Omalizumab</strong> currently has <strong>47 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Omalizumab with the latest h
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (47)
+
+### [Wie Sie Ihre Asthma-Patienten in Remission bringen - Ärzte Zeitung](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaWdlVGxNN0l3bXI0YzI2Q2ZhVVp6QWwxd3l5N1c2cWVNVVFCeWROalhMUC15TlZDbVRZWnowR2hYRHZTaVc1X1djVXFOczJlZEhhSlZXeXU3MG1RTnVmWmU2eXRUY054SWVETk1qSGI1RndYNjNhQUhNR3ZWdERkaVBrdFo?oc=5)
+
+2026-12-21 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaWdlVGxNN0l3bXI0YzI2Q2ZhVVp6QWwxd3l5N1c2cWVNVVFCeWROalhMUC15TlZDbVRZWnowR2hYRHZTaVc1X1djVXFOczJlZEhhSlZXeXU3MG1RTnVmWmU2eXRUY054SWVETk1qSGI1RndYNjNhQUhNR3ZWdERkaVBrdFo?oc=5)
+
+---
 
 ### [LongBio Announces the Initiation of a Phase 3 Head-to-Head Study of LP-003 Versus Omalizumab in Chronic Spontaneous Urticaria - Fierce Biotech](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZWVlcmltSDR1c2pOb2t5dU5pUDN1N0lGZlp4bjZabTVnWE1MTG5kSGozelllQnJGVjJCZG9TV2FZUE94cGlMU2M1WTEyWUY5TU0tenk1ODVyTXJEX1NKOUJYQVFQOXBSY2JiNlJuUVJQS2xVSTdJRHlZbGMyWmI0NHVTTU02ZDQ0Vlk3dnFwQV9hSkNYNVBpMF9PYXd4ZG1GY2QyWGs5VlJ2Y2wyUHpQbnpYdUN2UGloS3ljU2RVcmlzN0U?oc=5)
 

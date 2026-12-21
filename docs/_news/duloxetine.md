@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Duloxetine News
@@ -81,6 +81,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Punch Newspapers](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qWkgxMEE0VFE3cTN2MEFjcWtVTEpYTTlldmo3YkRjdnVINlhjZzVLZEkxblNhQUFZdG4yMVRRUXpwdWxuWWhBZFp4cFdKU1hSdUxzVFZyVk1SdUFGU1RjYjR3cjY0Mm9jaE5SblBOY3dCbzFtYWR2ZG9lV1NpWEk?oc=5)
+
+---
+
+### [Pescado, pollo o carne roja: qué revela la ciencia sobre su vínculo con la salud mental](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeG5IamhpaTExZklobkZualE5ODZFdEhGbVNZdzlPMnoyUEVhTi01YWxYSjd4Z3dMVkFsYWxwSDVkVG4wWlQ1N1RYT3hxRy1BNVRqWkpFbEVQRVQtZHUzWnA4NUpBTXVrRXpPVTg4NmpXWkRIQy0xclNyZlBFVjZOdVpoMjBQM1NvTG9feUwzY1llQTZfZW8xYkYtZFdQS0FFM2RBWHZ1azZnNkwwbTBwdzFwOTBlb3d1ZUdiRTFQV042eVZCWms4N3pEVEVOeWNn0gHrAUFVX3lxTE1RUkwyTEZpY25ySlQ5RDF3bHNjcVFXYUNNMUhTcGxWMV9qTGNjcHMxRUc0eHdZd01SOFpVWlkycVo1eHJCUHRYNENuVkhqNEsxVTM1amJlZE9uX2M0MWJNNDlGUW0xVUlhWnNJdEQ0bUo4TlJjQ05jOVJaM09QRE9PbHhkT2RLdWRTU2VKeWlwNmpZSkdKUVlIN0lSakNCZ0doRXRlSEtXTFdlZ1VvNzRsMVFXc2JiOVIwMDJCdWZZSEZXQmt0enhoTnRIbkx2TF91MHJoMnBRVlEwYWNYOXg5MVQtMVJock1XOTg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">depresión</span>
+
+<span class="news-basis">Link: “depresión” → original (approved) indication</span>
+
+Source: [Infobae](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeG5IamhpaTExZklobkZualE5ODZFdEhGbVNZdzlPMnoyUEVhTi01YWxYSjd4Z3dMVkFsYWxwSDVkVG4wWlQ1N1RYT3hxRy1BNVRqWkpFbEVQRVQtZHUzWnA4NUpBTXVrRXpPVTg4NmpXWkRIQy0xclNyZlBFVjZOdVpoMjBQM1NvTG9feUwzY1llQTZfZW8xYkYtZFdQS0FFM2RBWHZ1azZnNkwwbTBwdzFwOTBlb3d1ZUdiRTFQV042eVZCWms4N3pEVEVOeWNn0gHrAUFVX3lxTE1RUkwyTEZpY25ySlQ5RDF3bHNjcVFXYUNNMUhTcGxWMV9qTGNjcHMxRUc0eHdZd01SOFpVWlkycVo1eHJCUHRYNENuVkhqNEsxVTM1amJlZE9uX2M0MWJNNDlGUW0xVUlhWnNJdEQ0bUo4TlJjQ05jOVJaM09QRE9PbHhkT2RLdWRTU2VKeWlwNmpZSkdKUVlIN0lSakNCZ0doRXRlSEtXTFdlZ1VvNzRsMVFXc2JiOVIwMDJCdWZZSEZXQmt0enhoTnRIbkx2TF91MHJoMnBRVlEwYWNYOXg5MVQtMVJock1XOTg?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Oxford Academic](https://news.google.com/rss/articles/CBMikgFBVV95cUxPY
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [BolognaToday](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdTRGU3dJTnZWWFotc0pSY3pNaG9QOW1NeVJTNlN4M1VPT2pBUkpkYzVfRjl0WUIwQUJ4VVJETnBTanJIRlVzSzVUVG1aWHhCY25XU0VIVFZwSGhqZ0dKc0RIN2JnNk5iUG1jbzIxdkc4VVZVb0IzWEZFV0Q3NVVXTHV2VkM1dFdURnJaWm9UckhGM3BIeWpTSjhCVi16SG12UTVhcERn?oc=5)
-
----
-
-### [CAR-T prodotte direttamente nell'organismo: la nuova frontiera contro mieloma e diabete di tipo 1](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUEN1NWpmd2kzMVRNQ1hUV2t4czYyNWhzLUhxTEhCLXEzTW85UGVEbThwSndxS3RQYmNucnFabTBzYXFTWmh5M0RVZUNodmMwRWdIc1VKS2ZuWGZMZzVYdldTQzhXU1ZkMmMxbkpsaGo0N2JsT1IzSlJsOEpjTWRxaXJqMHg0X3Fva0ZoQjc2TnJBa1ZuTExNc1ByVjcxZXBCSUpwOElkSHl2eDJHeTJkWUd3TC1pQVJpQlBsM2tJcTBmbzZCQVNyazkwczVGTjltYXh2OVhCeWhEaS1BVklIT1R4ZEEzQ21Ha0xIaw?oc=5)
-
-2026-12-13 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [Mondosanità](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUEN1NWpmd2kzMVRNQ1hUV2t4czYyNWhzLUhxTEhCLXEzTW85UGVEbThwSndxS3RQYmNucnFabTBzYXFTWmh5M0RVZUNodmMwRWdIc1VKS2ZuWGZMZzVYdldTQzhXU1ZkMmMxbkpsaGo0N2JsT1IzSlJsOEpjTWRxaXJqMHg0X3Fva0ZoQjc2TnJBa1ZuTExNc1ByVjcxZXBCSUpwOElkSHl2eDJHeTJkWUd3TC1pQVJpQlBsM2tJcTBmbzZCQVNyazkwczVGTjltYXh2OVhCeWhEaS1BVklIT1R4ZEEzQ21Ha0xIaw?oc=5)
 
 ---
 
