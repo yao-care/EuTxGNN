@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Mometasone?">
-<strong>Mometasone</strong> currently has <strong>22 news articles</strong>, with 1 predicted indications.
+<strong>Mometasone</strong> currently has <strong>23 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Mometasone with the latest h
 <p><a href="{{ '/drugs/mometasone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [Descubren dos nuevos perfiles de asma infantil que podrían mejorar los tratamientos personalizados](https://news.google.com/rss/articles/CBMijgJBVV95cUxQeThCSW5rMjh2NnE3ZnFCUnk1TTQtcENEQTZ2WWNUZmFBdkx2REJCMldKTFI1dnVmYnFLa3RvY084YjREbmpVVUl2d1l0OE44RTByTFlMYzhoX1QtNHdDaksxYzlfSk8zeTgyNmFqMTlyVU5rYWN1UGl5Nmh3ME96cFBrQTVSeDB1cF9mYnZkX0xqejdDRTdtbnQwWjBrTl8zZVp6VG53a1dFWVpjOEFPR0dCbWRzaTF1bTBqM3JLaTJ3UnFSSzNSREdNdlRxZDlkbFpDcGxzZFBSY010LW14bVFkSEdab3dEYjV2dy0yYnk1dXd2dFZEQjlVRVd5UTBUWkRNUEFvbFJJdEdsMkHSAY4CQVVfeXFMT215dVd0RVFTLWRzeXJSUWZJNTFxUmJwcjJ5WEJzSEgzS2QtdzlYT1gwUjNMUW1KbC1tU05sTjBRVHpHQnZ3Z1RUTDdPTWtZM3RFckZhdHlQZW9OaXZhd080aHA5VXZQR3Q2QUlZQUdTdDZaYWdCWEstZFZveFNMNXcyNGtCamFIeWx6VUFldGJtVEY1TERhNms5MFlwaU1mVEItVGQ1dFprVGJ6bThSX2xlT0F4aWVTZ0FEZTcwZXVHY3pxTEtkaVh3VTZkbjRUOTY2ZjhLWW5pdGdqTGZ0cmV0VkZjVHdhd1lHdzNCVHB2dndKVFVXVy1TOGRXUTdvWjNHUUlMR0pJcmxROFhB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">asma</span>
+
+<span class="news-basis">Link: “asma” → original (approved) indication</span>
+
+Source: [LaSexta](https://news.google.com/rss/articles/CBMijgJBVV95cUxQeThCSW5rMjh2NnE3ZnFCUnk1TTQtcENEQTZ2WWNUZmFBdkx2REJCMldKTFI1dnVmYnFLa3RvY084YjREbmpVVUl2d1l0OE44RTByTFlMYzhoX1QtNHdDaksxYzlfSk8zeTgyNmFqMTlyVU5rYWN1UGl5Nmh3ME96cFBrQTVSeDB1cF9mYnZkX0xqejdDRTdtbnQwWjBrTl8zZVp6VG53a1dFWVpjOEFPR0dCbWRzaTF1bTBqM3JLaTJ3UnFSSzNSREdNdlRxZDlkbFpDcGxzZFBSY010LW14bVFkSEdab3dEYjV2dy0yYnk1dXd2dFZEQjlVRVd5UTBUWkRNUEFvbFJJdEdsMkHSAY4CQVVfeXFMT215dVd0RVFTLWRzeXJSUWZJNTFxUmJwcjJ5WEJzSEgzS2QtdzlYT1gwUjNMUW1KbC1tU05sTjBRVHpHQnZ3Z1RUTDdPTWtZM3RFckZhdHlQZW9OaXZhd080aHA5VXZQR3Q2QUlZQUdTdDZaYWdCWEstZFZveFNMNXcyNGtCamFIeWx6VUFldGJtVEY1TERhNms5MFlwaU1mVEItVGQ1dFprVGJ6bThSX2xlT0F4aWVTZ0FEZTcwZXVHY3pxTEtkaVh3VTZkbjRUOTY2ZjhLWW5pdGdqTGZ0cmV0VkZjVHdhd1lHdzNCVHB2dndKVFVXVy1TOGRXUTdvWjNHUUlMR0pJcmxROFhB?oc=5)
+
+---
 
 ### [Wie Sie Ihre Asthma-Patienten in Remission bringen - Ärzte Zeitung](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaWdlVGxNN0l3bXI0YzI2Q2ZhVVp6QWwxd3l5N1c2cWVNVVFCeWROalhMUC15TlZDbVRZWnowR2hYRHZTaVc1X1djVXFOczJlZEhhSlZXeXU3MG1RTnVmWmU2eXRUY054SWVETk1qSGI1RndYNjNhQUhNR3ZWdERkaVBrdFo?oc=5)
 

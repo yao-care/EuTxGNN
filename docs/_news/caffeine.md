@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>30 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>32 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <li>nasal cavity disease</li>
 <li class="indication-matched">thrombotic disease<span class="indication-tag">📰 blood clots</span></li>
 <li>papillary conjunctivitis</li>
-<li>neuralgia</li>
+<li class="indication-matched">neuralgia<span class="indication-tag">📰 nerve pain</span></li>
 <li>glossodynia</li>
 <li>coccygodynia</li>
 <li class="indication-matched">trigeminal autonomic cephalalgia<span class="indication-tag">📰 cluster headache</span></li>
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (32)
+
+### [Mouse Study Links Schwann-Cell PIEZO1 to Pancreatic Cancer Nerve Pain](https://news.google.com/rss/articles/CBMimgFBVV95cUxPNWlHYzA4cUpWYjljbzVqM2hOb2hJbWtXWG9EZ1hNXzU2Tm9vTE5lRVRWRXVuX0JYcWFFNy1ORFJhb3pndDZKT0NXdklYcFJMcWlhdDJNamFsMVR2Yk5HaElvYld0UHVwWlo5VjZLbHc2R3ZiTTBjUmFDeWc5cC05Z3U1SW5nV2J6U2lubFRUeElvdG5YV0pBVlJR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">nerve pain</span>
+
+<span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPNWlHYzA4cUpWYjljbzVqM2hOb2hJbWtXWG9EZ1hNXzU2Tm9vTE5lRVRWRXVuX0JYcWFFNy1ORFJhb3pndDZKT0NXdklYcFJMcWlhdDJNamFsMVR2Yk5HaElvYld0UHVwWlo5VjZLbHc2R3ZiTTBjUmFDeWc5cC05Z3U1SW5nV2J6U2lubFRUeElvdG5YV0pBVlJR?oc=5)
+
+---
+
+### [Wounds on her arm, nerve pain: Christa Pike’s sister details three hour visit after botched execution, say - The Economic Times](https://news.google.com/rss/articles/CBMiogJBVV95cUxPam9jY2ZLNlQ4LUNqZzNTT19JLUp1S2RLMnI2X2N5akNnT29vRUJlMTcyaFU5Z3RKZGFrSlJVd2RTLV9qYmVOY1RGMVhLLVF1aXBXeWlDaUhleExfZkhZWS1mQmJ3N1lTZllTalBFdnpRZmtSeHJoRVo1WUc1am9xTGJCS2lTdmM2NVVYNGZjLUlHV2t1NDFBc2dqNWg0dlJJLUw0TGxIYzFxVGdjVHpZSlg4SVRZajhGaHJVWTQzdTNMbHowdFpDUnAtbVdjUjR6X19RVE9FYzJ3UFEzU05rdUg5c3VfOC1MdUlpZEdaNDdPN1BJSGc4cWpST1NHY2RDOVB4dzVkY0RnT3Yzb2s4OUtDYXlfSDJMa0VsRDY5NjRfUdIBpwJBVV95cUxPX0oyYUZQRlZzbDBTVUMwS2JNamxGTFNEYm1VNDJ0VHlzNUgwMHl0NDJ1WWhzcWxwNjM3eDZaNjY5b3VnbG1YZWVZXzhWSzFDREU5bnZLQnhxZm1PeTlfQllXVzdqMEJlWFFVbzBSOGNTYWl4SDE5Sl9ybHoydE5aanNmemlyVXBST2M3SHluTHpNU1MtMDM2S1FDZi1pVUltRzEyUERCMUxyQjJGbVdXSkNXZFBjRGxRY01Hc3VTZThaZlM4Nm9ONmJ6MUhqanRRVTZyOVF3N2N0MGFqbHZ0aVppS0hpMUZlSVY1S1VOcW81NUNaT2UzeXJCNG9HUndqX096TXNNZnc1dUg1U09LTU1qWUx5Tm1lOVdLMEhGUHZwTVFxalpN?oc=5)
+
+2026-12-21 <span class="news-indication-tag">nerve pain</span>
+
+<span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMiogJBVV95cUxPam9jY2ZLNlQ4LUNqZzNTT19JLUp1S2RLMnI2X2N5akNnT29vRUJlMTcyaFU5Z3RKZGFrSlJVd2RTLV9qYmVOY1RGMVhLLVF1aXBXeWlDaUhleExfZkhZWS1mQmJ3N1lTZllTalBFdnpRZmtSeHJoRVo1WUc1am9xTGJCS2lTdmM2NVVYNGZjLUlHV2t1NDFBc2dqNWg0dlJJLUw0TGxIYzFxVGdjVHpZSlg4SVRZajhGaHJVWTQzdTNMbHowdFpDUnAtbVdjUjR6X19RVE9FYzJ3UFEzU05rdUg5c3VfOC1MdUlpZEdaNDdPN1BJSGc4cWpST1NHY2RDOVB4dzVkY0RnT3Yzb2s4OUtDYXlfSDJMa0VsRDY5NjRfUdIBpwJBVV95cUxPX0oyYUZQRlZzbDBTVUMwS2JNamxGTFNEYm1VNDJ0VHlzNUgwMHl0NDJ1WWhzcWxwNjM3eDZaNjY5b3VnbG1YZWVZXzhWSzFDREU5bnZLQnhxZm1PeTlfQllXVzdqMEJlWFFVbzBSOGNTYWl4SDE5Sl9ybHoydE5aanNmemlyVXBST2M3SHluTHpNU1MtMDM2S1FDZi1pVUltRzEyUERCMUxyQjJGbVdXSkNXZFBjRGxRY01Hc3VTZThaZlM4Nm9ONmJ6MUhqanRRVTZyOVF3N2N0MGFqbHZ0aVppS0hpMUZlSVY1S1VOcW81NUNaT2UzeXJCNG9HUndqX096TXNNZnc1dUg1U09LTU1qWUx5Tm1lOVdLMEhGUHZwTVFxalpN?oc=5)
+
+---
 
 ### [Cluster headache sufferer screams from the agonising pain - Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
 

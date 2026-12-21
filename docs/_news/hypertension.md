@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about high blood pressure (hypertension). 50 articles, 5 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # high blood pressure (hypertension) News
@@ -35,6 +35,14 @@ This page brings together the latest health news about “high blood pressure”
 </div>
 
 ## Related News (50)
+
+### [Do you have high blood pressure? What I'd NEVER do at Xmas as a cardiologist - The Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNWRIaXhqdUJ0QjJiSjhQaWhrTngyVnpZTzRhX2wyRXNEeGxTRm04cnBRYmpYYVB6eHJ1bmdxV3ZiWDhla25mLWRMSWpDMEFWYW9VUWtRVEVyRkJYNUg1WjdzTXZ1U2pkR3MzTk45YWFuS0VoSzh0N2lCbkJDbzZ5ekg2aUJjSGNJblhpdkZuelVqeXRiR2xj?oc=5)
+
+2026-12-21
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNWRIaXhqdUJ0QjJiSjhQaWhrTngyVnpZTzRhX2wyRXNEeGxTRm04cnBRYmpYYVB6eHJ1bmdxV3ZiWDhla25mLWRMSWpDMEFWYW9VUWtRVEVyRkJYNUg1WjdzTXZ1U2pkR3MzTk45YWFuS0VoSzh0N2lCbkJDbzZ5ekg2aUJjSGNJblhpdkZuelVqeXRiR2xj?oc=5)
+
+---
 
 ### [NJ Assembly advances Fantasia-backed bill to strengthen screening for pregnancy-related hypertension, endometriosis - WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
 
@@ -425,14 +433,6 @@ Source: [ma-sante.news](https://news.google.com/rss/articles/CBMikwFBVV95cUxOclN
 2026-11-26
 
 Source: [Euronews.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMVVqX2lhM3VkODFKUWc3eXZOZ1dCNUpsS19qamRzV1NrMUdORkRsOWl1MGViclJxYXNuRDZVVlpQRWY3djc3U2VEX3dCMU9Lb1Y0MUkzdVl1NHNvTXlnSkdxN1FQRDRmS3IxdzZlZkZvS09xVnZNTC1FVnBlUWV3c0NiWDFqN3ZuWVFUeFNkSFEzbVNQUG1YMnFQVHpucEg3bmVqY2djejFTelJ0cVhReEhlT08tdmwy?oc=5)
-
----
-
-### [23 medicines in short supply as two common blood pressure tablets discontinued - The Sun](https://news.google.com/rss/articles/CBMigwFBVV95cUxPWHAxVi1hNTdMbVFFcS1QdlBGTVAtVW5iZFVpcFBGYkVxMVVuQ2hNcS1xbGlCbS1STU4zeF9iMURRamhkaWdpaEMtTzA2NDFqeFJHc2tvS29hT19iaTIwZ2wtZzlBUlVqOVh6dVhXZ0tpS0tLMUdSM3dCRnNGVWc2MlRnaw?oc=5)
-
-2026-11-26
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMigwFBVV95cUxPWHAxVi1hNTdMbVFFcS1QdlBGTVAtVW5iZFVpcFBGYkVxMVVuQ2hNcS1xbGlCbS1STU4zeF9iMURRamhkaWdpaEMtTzA2NDFqeFJHc2tvS29hT19iaTIwZ2wtZzlBUlVqOVh6dVhXZ0tpS0tLMUdSM3dCRnNGVWc2MlRnaw?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (21)
+
+### [Technology should take on more work so you have to do less: Utsav Malhotra on NOMA and the IntelliFlow air purifier launch](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb3dRelo4cDl6RU5XZWpvRGV0LU1lTEFfak9GMlpTUFVBN05EQTU0WDRZVDJDSWJEaE4xeVpCNmN5cy1CTkhrVHY0RnFmanEtcmd5UDRBN0E1aXRZMDhRY2hxVDlpMnVXNElZRi1QdVpnN2ltbUZJZDBUMkNqNXpFMTc2NU51RTMzaTI4YXM0UFNPaXJOeUFsZzRWNzhjX0w3TjhYLXlMT0hpNGpyQ0ZBdGh4Z25RRzNfUzdfMUs1Nm1lM2vSAcoBQVVfeXFMTWVLMHhoOXNMYjZzd05ySVE4UXRXbkNoeE9obFVHVTBJak81MVFIdzF2cXFiMU56bVNLSUctbks2SVh3UW1rN1p2akVVUVA5NGREaUo0dHl4QVh4MkFuOU5td25ka01sNGp6WFU3YVpwcHhJM1FKdHNWQnhnOTlfcGJXSU00Rl95V3VoWHVZRFlsLXBtUUQ4X2k0aW1JdWJ6SjdOLXAwSGFkWExRak1Ta2ZGN0JYMlpBMENhV3NfYzNTdFFSQWlraVhMUQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">noma</span>
+
+<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
+
+Source: [Digit](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb3dRelo4cDl6RU5XZWpvRGV0LU1lTEFfak9GMlpTUFVBN05EQTU0WDRZVDJDSWJEaE4xeVpCNmN5cy1CTkhrVHY0RnFmanEtcmd5UDRBN0E1aXRZMDhRY2hxVDlpMnVXNElZRi1QdVpnN2ltbUZJZDBUMkNqNXpFMTc2NU51RTMzaTI4YXM0UFNPaXJOeUFsZzRWNzhjX0w3TjhYLXlMT0hpNGpyQ0ZBdGh4Z25RRzNfUzdfMUs1Nm1lM2vSAcoBQVVfeXFMTWVLMHhoOXNMYjZzd05ySVE4UXRXbkNoeE9obFVHVTBJak81MVFIdzF2cXFiMU56bVNLSUctbks2SVh3UW1rN1p2akVVUVA5NGREaUo0dHl4QVh4MkFuOU5td25ka01sNGp6WFU3YVpwcHhJM1FKdHNWQnhnOTlfcGJXSU00Rl95V3VoWHVZRFlsLXBtUUQ4X2k0aW1JdWJ6SjdOLXAwSGFkWExRak1Ta2ZGN0JYMlpBMENhV3NfYzNTdFFSQWlraVhMUQ?oc=5)
+
+---
+
+### [Queen Noma – Count Your Blessings Ft. Nay Maps & Dj Maphorisa | MP3 Download](https://news.google.com/rss/articles/CBMingFBVV95cUxOWC1pdHE2UWJkbm04OG1IMEY5OThBYk5PUVFuZFY4WDZyMkhwSlVsOE0wT3hiWUxlTkZ2MDNQZE9nTEFNWEVKNEpXelN6OTYwWmx1aXBpZC1EMU05c01vODh2eUlmWUZHbjFzclgxc0JkaEZYUmZCX01xaEgtTWRPaW5OOGtVc2dZNzg4WWdUS25FWm40dVlqYUVIXzdadw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">noma</span>
+
+<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
+
+Source: [Voxtrendy](https://news.google.com/rss/articles/CBMingFBVV95cUxOWC1pdHE2UWJkbm04OG1IMEY5OThBYk5PUVFuZFY4WDZyMkhwSlVsOE0wT3hiWUxlTkZ2MDNQZE9nTEFNWEVKNEpXelN6OTYwWmx1aXBpZC1EMU05c01vODh2eUlmWUZHbjFzclgxc0JkaEZYUmZCX01xaEgtTWRPaW5OOGtVc2dZNzg4WWdUS25FWm40dVlqYUVIXzdadw?oc=5) · [TrendyHipHop](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ3B6cUtxcGxHcGFhdjl4bjJlMVVNM1IwRHNWREZmWmd0ZzJabXUyekdwWEFobGZaa1BzMmRybXgyN1VKaXhHWFprZmMtM1RLbm5oTXYyUlJHdmZBa0hqdThlLUY3bFVwWXNPV2xvR3AzX2ViWEh5eEJ4ZTZkX3NWNGZfdUlxa3FNZG9WRU9OTEFsY2EyNWF3Yw?oc=5)
+
+---
+
+### [Small Nigerian Survey Finds Mental Disorders Among Noma Caregivers](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUENXSHJHaTBvNHFfSGpnMGJXdzVJWHhram5RelJ6SXlFVzRyZGpWbUlGeFo1REZIcWdKc2FSbGp6UGNTTFlvZEQ2bjBHajRLV2FSOVhtVGE3YVRxbmhPM3NES2lyclY5OFVtVGoweWZYZWdaMVRYTE9FU19BWlZkSTBxVnJBMzRjVWtjZ2Z0cUc2ZHBKLUE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">noma</span>
+
+<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUENXSHJHaTBvNHFfSGpnMGJXdzVJWHhram5RelJ6SXlFVzRyZGpWbUlGeFo1REZIcWdKc2FSbGp6UGNTTFlvZEQ2bjBHajRLV2FSOVhtVGE3YVRxbmhPM3NES2lyclY5OFVtVGoweWZYZWdaMVRYTE9FU19BWlZkSTBxVnJBMzRjVWtjZ2Z0cUc2ZHBKLUE?oc=5)
+
+---
 
 ### [An illustration photo shows a dose of Merck M-M-RII (Measles, Mumps, and Rubella Virus Vaccine Live) in Schwenksville - The Lufkin Daily News](https://news.google.com/rss/articles/CBMihgJBVV95cUxOQmpFQmVZaGhaXy1HbVNuMGt2eUhVRUlibHc2MTU4bXJadVlVUFZWR2Y1Y0R1WXM3MU9Bd1RLeUJucUt3MENhUWNQTmFlZFgtQ0EyOTdqWVB0XzFOUWV6RklyM196QjBVY0w0bXNxeS1sYlNYZkVYd2psU3NOR2QzcEE5Vi03aUdBQ0FIN2dFX2FMaHRhM3RFbTY4WGJ6OWpxSXowc28zSFd6QUxpTERsdkFqeWpZb3J1c0YyUXl1THNnT1gxT092X0VwcW5KMlR2SnFjWUp5TkF5Q1ZOenIzSUhGdGplLXZTNi1KSDY5ampjWk5HOTVWNDBoZDMzUTNLZ3ZTMldR?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Metformin. 5 predicted indications."
 permalink: /news/metformin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Metformin News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Metformin with the latest he
 
 ## Related News (50)
 
+### [Eating Walnuts Can Lower Cholesterol, Alzheimer’s Risk, Heart Stress – And Now Diabetes - Good News Network](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQW1lVzhYYlNiSTFwRTVrV2JVV0hWc3FzQ05NWUVFMmhIWVJxYVo4VTJEYmg0MGo4M0N3YlJPUW9EQ2N3d19FTkRCamY3RDZ6STFZVFZYTkF1alRaWTJMWVJxSlp5SDZYZmZPQUNadzZFR0tnUVZRLTdRUTMzV1EzRE1aRldhNE43eUdDWEUzWQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Good News Network](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQW1lVzhYYlNiSTFwRTVrV2JVV0hWc3FzQ05NWUVFMmhIWVJxYVo4VTJEYmg0MGo4M0N3YlJPUW9EQ2N3d19FTkRCamY3RDZ6STFZVFZYTkF1alRaWTJMWVJxSlp5SDZYZmZPQUNadzZFR0tnUVZRLTdRUTMzV1EzRE1aRldhNE43eUdDWEUzWQ?oc=5)
+
+---
+
 ### [Diabete e proteine: se stimolano l’insulina senza alzare la glicemia, conviene mangiarne di più?](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQnRmTkt4TVROYVNyYXF2SEZ4S1RnTEdZMzRzbE1NZUU3anlTeW5hdnZ1cjZEZGRzVnhRQXA4T0lpWElPRWNhaU4xUmgxalM5Q1ZMc1FtWWtNMGhOSWt1TzJaV3FXTDJWSkRwYVFwTjdteEtLV2JsM1ZGQzFMTTlSRjNRcFlWTHRoNjJiMkZqc2FUdDUwMU5LNDdjdFoyWE84bENoMGo2QmdlS0hVa0o3SWhZUGpnWVd4LTc1UWlZWk12UlpSRkYxZ19fLXVhbDV4SEc0d3pCdTZnQ2I3ZVhsMnAxV1hYaW8?oc=5)
 
 2026-12-20 <span class="news-indication-tag">diabete</span>
@@ -56,6 +66,16 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQnRm
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [Mondosanità](https://news.google.com/rss/articles/CBMigAJBVV95cUxOMklNVEMyZXFuTFkwUXozcXd0Z0JZb1NLeTBjX3U2bDRUQnlvVmp2U1ZFZUxKTW9sc2xkQzUyOG1FWGdjb25QNVlTY25CLWwxN3BudV9odzlKell2VWd4Y2s2RlppX1JVdENjeUNTa0x4S2pRaE80NkFScU5NLU9scGczWGRFU2FSX0pUWnRXTDVMeXQ5UlZuZ2U2R2VuTVU1YU04NE8tZVZXallYcENBWGE1RTY3RG1qcG5jbFFSVWlHUXUxX3MwcGVEU2ViWkVaOURUMFFnX1hOdFMwdUZKMlJIRjlJcVdGWDJfMFRlN0x2R2tKbnhfYnBCNllyY1Yy?oc=5)
+
+---
+
+### [Diabete e fondo oculare, la fotografia ad ampissimo campo (che di solito non si fa) rivela prima la sofferenza delle arterie](https://news.google.com/rss/articles/CBMijgJBVV95cUxNaVhXLTVNUkl3Q3V1UUFMNUxfamdGNXFxdmpBQzg5X3RJS0Z0YTg1Y3FUUlhBY1BwUTdnV1kyZkpZaEdDWlNJWV9MZTBTNi1tSFI2WE1GdTFkZXRXMHdBTjBTblh3WkM0TXRrdHZFeW41WUJrU3pnOUoyTUNacXYzcF9hYVFVSGc5X1o3WFdkamJBcHl3alVDRE01Tks4M250NGxJaFprWWdDeWVDbDRYdWJhT2wxQWtnZWlvMVd3dWttS3Q5WmZVYjc0NkZKQWdFMmJ5cC1YSHJPMV9oOUtGQ3A5b2EtVzlfUFE5aHVOZjM5YjNlMGc1RWZyN01UdWtJRjdCMGQteXAtWUh0WEE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMijgJBVV95cUxNaVhXLTVNUkl3Q3V1UUFMNUxfamdGNXFxdmpBQzg5X3RJS0Z0YTg1Y3FUUlhBY1BwUTdnV1kyZkpZaEdDWlNJWV9MZTBTNi1tSFI2WE1GdTFkZXRXMHdBTjBTblh3WkM0TXRrdHZFeW41WUJrU3pnOUoyTUNacXYzcF9hYVFVSGc5X1o3WFdkamJBcHl3alVDRE01Tks4M250NGxJaFprWWdDeWVDbDRYdWJhT2wxQWtnZWlvMVd3dWttS3Q5WmZVYjc0NkZKQWdFMmJ5cC1YSHJPMV9oOUtGQ3A5b2EtVzlfUFE5aHVOZjM5YjNlMGc1RWZyN01UdWtJRjdCMGQteXAtWUh0WEE?oc=5)
 
 ---
 
@@ -309,16 +329,6 @@ Source: [The Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbnI3blJ
 
 ---
 
-### [La infertilidad masculina se asocia a un mayor riesgo de muerte prematura, cáncer y enfermedades crónicas](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQXIwendRdFFlaUhCT1JnZ29HR3lIWVVvV2JuVVJmdnlKWElDRnhwSGk0U2dLTXh4SjQtVGxCUEdCLTdSUHBKcmJES3dRR3RtOElRZ2NmdUt2UVU4YnpCUlJfNzR5aG92akFxbF9PVk9Lb3FkLW5VRU5tZXZySFozRm1OY3FzRjlZaG84QlNJWTBDUWZmMzVWSzI0RFBPY1ltam9acDNXeEJnSm5PT1VxbUYyempfaWR5ZW5BOXc1d1lRZXJFNUhmbU11anhhYVVHVkVtMzJOUEVCaXE3S1RZ0gH6AUFVX3lxTE1RMV9lbFdDZWppSU9US2IyWGFFaTViZDZkVHhSLUJySTV4Rk54LTRkQWJwaGszQmV2XzFOblFBZUtGQXgwS3FhQVJpcXhZbThRNEJpVFJWTEZRblZxTkxjSkR3dWlxRDR0QXNSMkhhT1hwWjAwd08zTmRtWTdZNU5SWEJqOWtRNTdKakhQRzN0aG1GakVFZm1tN0pMdGtjNTNjU0VlLWxxNzhIQ2ZOMk9FbWtyZFMzX3E3QmdTT1AzeXMwNHluN3g2cWRvUld3aEtJeVNsSmYxQURIdXJhckNoZmJtLTlZNHlJQ1RBb1JWUWpGS2FTN3NOQXc?oc=5)
-
-2026-12-15 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Infobae](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQXIwendRdFFlaUhCT1JnZ29HR3lIWVVvV2JuVVJmdnlKWElDRnhwSGk0U2dLTXh4SjQtVGxCUEdCLTdSUHBKcmJES3dRR3RtOElRZ2NmdUt2UVU4YnpCUlJfNzR5aG92akFxbF9PVk9Lb3FkLW5VRU5tZXZySFozRm1OY3FzRjlZaG84QlNJWTBDUWZmMzVWSzI0RFBPY1ltam9acDNXeEJnSm5PT1VxbUYyempfaWR5ZW5BOXc1d1lRZXJFNUhmbU11anhhYVVHVkVtMzJOUEVCaXE3S1RZ0gH6AUFVX3lxTE1RMV9lbFdDZWppSU9US2IyWGFFaTViZDZkVHhSLUJySTV4Rk54LTRkQWJwaGszQmV2XzFOblFBZUtGQXgwS3FhQVJpcXhZbThRNEJpVFJWTEZRblZxTkxjSkR3dWlxRDR0QXNSMkhhT1hwWjAwd08zTmRtWTdZNU5SWEJqOWtRNTdKakhQRzN0aG1GakVFZm1tN0pMdGtjNTNjU0VlLWxxNzhIQ2ZOMk9FbWtyZFMzX3E3QmdTT1AzeXMwNHluN3g2cWRvUld3aEtJeVNsSmYxQURIdXJhckNoZmJtLTlZNHlJQ1RBb1JWUWpGS2FTN3NOQXc?oc=5)
-
----
-
 ### [La guía 2027 de la Asociación Americana de la Diabetes amplía el uso de los sensores de glucosa desde el diagnóstico de la diabetes](https://news.google.com/rss/articles/CBMilAJBVV95cUxNOHZaNUpwU2YwUTN6QlFwNVBsRjhtVVhEb0Q3eC1wS2pwZ29qV3B3TFlOMldyMlZac2gxNnI5bkZYN3ItazZyRmktNVlicGVhZWhWZFNyclJQcU84SG1zT0szV3REbERoTEtqS290ZlRwMmVkalhuTDRyXzFpYjBTbVBzZk9Icm1IQ0pSdlg1UXRvWk1XUWdnRlM4TlFNN0ttSzQwMTFCOE0zeTBuZUtfd1Y3azFJek1MOHRPX19BOUhFVFN4V1RVQnFLZWhOVjMzWW8zalBBNHNGRndoaGVua3Z6RzFuQ2JwNFBRVWdkbzV6Q0RKUG1BX3NQNE0yRnBpSHFKTlk1ZHpYMUVwWFZ1a09sRDU?oc=5)
 
 2026-12-15 <span class="news-indication-tag">diabetes</span>
@@ -526,16 +536,6 @@ Source: [la Repubblica](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUTh
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Pulse 2.0](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQmoxQXRsSUJfQzJuQ2pJMkVOcWtCN0VWUW4tZ1dSV0xDUjFIRW83WGMzU0VTVlh5V0tvRFlzcjJpSFIwalJuLWFPZXE0ZUxrdjVtRUJ4dUZuVHRLbm42UFpaZ3F1VXEwTVg0X0lxNEQ2YkxqUGN1dEFBUHAyaGdvU1BuZjJpSUlXM3NudC1CVDJKazVGdUhfejVFOUZfb09kZEJGVzFjemo?oc=5)
-
----
-
-### [Schlechte Luft schadet dem Stoffwechsel bei Typ-2-Diabetes - Diabetes News Media AG](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWk0wdXo2RTlkekJzNU1XOHRTR0FTc196WWc1SnZnQnBTdFJWRDVrRzg1VmtiVUZ2S0lOdjg5dFpybHV6OUR2YU5vWVczVUdPYmJjNllHZ1JuQU5xU3R0RkVwclBlVC04bUpCZWNIT2hyRFpfSVRqcjZERlY5dzAtVGJGX0w5bUptVC1qY2JaRXJ6WFFzUEp5cFFjQ3RLVkln?oc=5)
-
-2026-12-12 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Diabetes News Media AG](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWk0wdXo2RTlkekJzNU1XOHRTR0FTc196WWc1SnZnQnBTdFJWRDVrRzg1VmtiVUZ2S0lOdjg5dFpybHV6OUR2YU5vWVczVUdPYmJjNllHZ1JuQU5xU3R0RkVwclBlVC04bUpCZWNIT2hyRFpfSVRqcjZERlY5dzAtVGJGX0w5bUptVC1qY2JaRXJ6WFFzUEp5cFFjQ3RLVkln?oc=5)
 
 ---
 

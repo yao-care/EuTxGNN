@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about Multiple Sklerose (multiple sclerosis). 50 articles, 2 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Multiple Sklerose (multiple sclerosis) News
@@ -45,6 +45,14 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5velBKZEpKMU
 2026-12-19
 
 Source: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1qRUl0N09PX3lsa2tGVlhRU3RsVzVNQnUta1dqcmQxbzY4Y2hDcmgzUUxPMmdOY3prSmVR?oc=5)
+
+---
+
+### [A Common Virus Helps Trigger Multiple Sclerosis – And We May Finally Know How](https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFU0QlhHNjR1TDF2TDJyVmlmNThON25BckxWd0JRVlcxb1BYVldEeV8yNVB0eDZUc3Z3T0dXbGlsZVJnSnB0VUlhMmdreXdGeFE2M1ZWcDVhVjc4cWJDaWstak9pcGtKZWMyMk5fdzlValBlV2xoU2ZTRDRsMlZXVDQ1aUZfaHBYWTgyTnRLYnN1Zi1qR2FyMjFOOWFwZ0JCcXdiZmlfUQ?oc=5)
+
+2026-12-19
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFU0QlhHNjR1TDF2TDJyVmlmNThON25BckxWd0JRVlcxb1BYVldEeV8yNVB0eDZUc3Z3T0dXbGlsZVJnSnB0VUlhMmdreXdGeFE2M1ZWcDVhVjc4cWJDaWstak9pcGtKZWMyMk5fdzlValBlV2xoU2ZTRDRsMlZXVDQ1aUZfaHBYWTgyTnRLYnN1Zi1qR2FyMjFOOWFwZ0JCcXdiZmlfUQ?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ Source: [PLOS](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVMzakctTjF4
 2026-12-03
 
 Source: [https://mt-portal.de/](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeVZQMk0xQ0VRUnFIS2trb2hzMDB2NzljWU0tbFB6aU1zUmR0WTZUMS1ZeF9aWXhzX0dXbTFURUpZeHV5MGtxWml4VFp4OGdQU1lEODdHSXE3cEg1MjNqUkpYX0FHQzB0Nmx2MjlYbzUzNlY4b1pJR2tfODBUXzd0cHh5NmU2OGlRR0RrSW9heEMwR3BFdXktWkVR?oc=5)
-
----
-
-### [Sclerosi multipla all'esordio: a Legnago torna a camminare in 13 giorni grazie all'aferesi selettiva](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSWplT3FWcXRKRVNUaEo5WmJYZWpCNUFOZGJHaHc4cnV2YllVcE05OGF4a0NrbVFHSl91OXRRbFotWWtXdzVOYzBFUDNfc1I4bkVVX3ZLM2w5cG0wNjhhQ2pya3JmeWdOdV9WX0U0UHc5VXIzRXpMY0ZvMER5LVE0N1ZVWjY4TU1jUnIyeU5VR3loQkpOTGdLcVNoZzRUT2lxc2txbEEybXl4ZW1TckZLWmp1R0lreE9lcnBwemJOemE0MHJoTV9JZUd4RVJCRmRwTUlhM3J0RVdoVlhDeDVuSV9UQ3E?oc=5)
-
-2026-12-01
-
-Source: [Mondosanità](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSWplT3FWcXRKRVNUaEo5WmJYZWpCNUFOZGJHaHc4cnV2YllVcE05OGF4a0NrbVFHSl91OXRRbFotWWtXdzVOYzBFUDNfc1I4bkVVX3ZLM2w5cG0wNjhhQ2pya3JmeWdOdV9WX0U0UHc5VXIzRXpMY0ZvMER5LVE0N1ZVWjY4TU1jUnIyeU5VR3loQkpOTGdLcVNoZzRUT2lxc2txbEEybXl4ZW1TckZLWmp1R0lreE9lcnBwemJOemE0MHJoTV9JZUd4RVJCRmRwTUlhM3J0RVdoVlhDeDVuSV9UQ3E?oc=5)
 
 ---
 

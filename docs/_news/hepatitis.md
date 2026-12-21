@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "epatite (hepatitis) News"
+title: "hépatite (hepatitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about epatite (hepatitis). 50 articles, 6 related drugs."
+description: "Health news about hépatite (hepatitis). 50 articles, 6 related drugs."
 permalink: /news/hepatitis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
-# epatite (hepatitis) News
+# hépatite (hepatitis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about epatite (hepatitis)?">
-<strong>epatite (hepatitis)</strong> currently has <strong>50 news articles</strong> and 6 related drugs.
+<p class="key-answer" data-question="What news is there about hépatite (hepatitis)?">
+<strong>hépatite (hepatitis)</strong> currently has <strong>50 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “epatite” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “hépatite” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -35,6 +35,14 @@ This page brings together the latest health news about “epatite” and lists t
 </div>
 
 ## Related News (50)
+
+### [Plus d'un million de morts par an : ce médicament rend le virus de l'hépatite B indétectable chez 1 patient sur 5 - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi8wFBVV95cUxORzhJX1dPUHpnamVqSF95dFdWNkluUVpXQ2xvM01aX0h6a1VrS1NzN2RUalFsVG5qVnRhRU5JM2JKdEdlVHpqN0xRTGlqLUhNMTNSV3NXeEZvQ2N5cUcxSm5ZUFpfQ2lvRHNmWlo4RG1ySUtZVVNzeERYanhsaV9lWl8zZXBJZmpBQjdna1Fzak0yOHpHRzdoWDYySno4VTZpaDBBdkhIRUdNV3A5RElxSmUxdFRZS2tMSHRIN1AtNmZhV2lNaEtxYzJzeWVoWGJtUnJTVW5nS2E5T1lhQ0dja0lmTTVZMXFvWng3MHVOZVptaG8?oc=5)
+
+2026-12-21
+
+Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi8wFBVV95cUxORzhJX1dPUHpnamVqSF95dFdWNkluUVpXQ2xvM01aX0h6a1VrS1NzN2RUalFsVG5qVnRhRU5JM2JKdEdlVHpqN0xRTGlqLUhNMTNSV3NXeEZvQ2N5cUcxSm5ZUFpfQ2lvRHNmWlo4RG1ySUtZVVNzeERYanhsaV9lWl8zZXBJZmpBQjdna1Fzak0yOHpHRzdoWDYySno4VTZpaDBBdkhIRUdNV3A5RElxSmUxdFRZS2tMSHRIN1AtNmZhV2lNaEtxYzJzeWVoWGJtUnJTVW5nS2E5T1lhQ0dja0lmTTVZMXFvWng3MHVOZVptaG8?oc=5)
+
+---
 
 ### [Epatite B «guarita», perché chi cura artrite o malattie autoimmuni dovrebbe controllare le tracce del virus](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOU2NkWHNPVWJPMWpEcnRYQ1lueUE1SGItcnQ2V2ZPNjRRajdhUkJ1a0MydnFGSno0U1RWbnZYZUFiXzE2akwybTZRa0VpZlNWOV8wdFhUY2g1Xzl2Xy14YWo4UkdPZW5MX2hldXFuTmlVZTkzaVdFeTVreGtidGVUSTNUdWx0amF2WFF4bFZSRWVkRlRmR3NVdDhETFozdHZRTXlLMkp6TFhxV1VDbUt1VndDNGlfdXZVNTUyWWZ3czl6YU42MFBwUnR6Tjk3T0lmbHU2MGNPT3lYR0Q5UU5fNGxGaVk3bi1ZU2FNdVdiMDZ5Q0hMM19F?oc=5)
 
@@ -425,14 +433,6 @@ Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE93MDY5
 2026-12-01
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SOU5UYnVpdXNNajEwekZfNWdERUlORmVSejlaSVk3dlhMZXJILWlJd3d3WEVra1VoUVhaS0FnaGRSQXo2WFFKY3A2OG1KTzFIXzRpcVBqNi12dV9YaEE?oc=5)
-
----
-
-### [Screening finds 351 new HIV and hepatitis cases](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TUENGcW80RjFOYnQtczNOd1hObW9pWFZneGVvNmpnN2lpMnZlQlFoVXVlRXhVbjBqenRYU3pnQ0IwaGJrbjgtNWpNbUVKQTA3WTg1UGNLdUE3R2c?oc=5)
-
-2026-12-01
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TUENGcW80RjFOYnQtczNOd1hObW9pWFZneGVvNmpnN2lpMnZlQlFoVXVlRXhVbjBqenRYU3pnQ0IwaGJrbjgtNWpNbUVKQTA3WTg1UGNLdUE3R2c?oc=5)
 
 ---
 

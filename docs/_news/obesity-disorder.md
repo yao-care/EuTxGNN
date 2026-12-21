@@ -3,9 +3,9 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 27 articles, 1 related drugs."
+description: "Health news about obesity (obesity disorder). 36 articles, 1 related drugs."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # obesity (obesity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>36 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,79 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (27)
+## Related News (36)
+
+### [AbbVie strikes up to $2.2 billion obesity drug deal with China's Raynovent](https://news.google.com/rss/articles/CBMivwFBVV95cUxOWEpSNnhucGgzZHlSTGZkM1RfdjVzWWMycXZ3TjFGSkhTdHBwRm1id1VzVTVvVjlkLWNTM0N0UVZPRV9fTno1TGc0aTV3WGRSQUtmRkZiUFJuWlhVV2xmcTgzck0zNC0yLV9LQ1dmc3JKRHRXT1BOdHJuZHJZSmRqc05OWUVHbXB2UmdQM21MT3NPakh3cG55UWxRZnN2ZFJxTUVqbzZvMUVGSFJGVG9XZkRuWWFYLWdxaEVNelFYYw?oc=5)
+
+2026-12-21
+
+Source: [Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxOWEpSNnhucGgzZHlSTGZkM1RfdjVzWWMycXZ3TjFGSkhTdHBwRm1id1VzVTVvVjlkLWNTM0N0UVZPRV9fTno1TGc0aTV3WGRSQUtmRkZiUFJuWlhVV2xmcTgzck0zNC0yLV9LQ1dmc3JKRHRXT1BOdHJuZHJZSmRqc05OWUVHbXB2UmdQM21MT3NPakh3cG55UWxRZnN2ZFJxTUVqbzZvMUVGSFJGVG9XZkRuWWFYLWdxaEVNelFYYw?oc=5)
+
+---
+
+### [AbbVie expands its obesity pipeline with a $150M upfront deal in China - Endpoints News](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHdfOXFFZk1jRjlZUnNESjNScTlod1hOQm9hY2htZC1lenJ1WDN5cllXb0hDMThVQV8tWm1RV2xvNElDSl95amMwbnc0cU1rcE8yZ2dRTXh3a0sxR0NsY214dmJqaGJMaXlwLXFxa3FpUkEwMGJuRHhINlB1NUJyUi1fTWxNQmE3LVFmdm00ck1QVTN6NWNEMg?oc=5)
+
+2026-12-21
+
+Source: [Endpoints News](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHdfOXFFZk1jRjlZUnNESjNScTlod1hOQm9hY2htZC1lenJ1WDN5cllXb0hDMThVQV8tWm1RV2xvNElDSl95amMwbnc0cU1rcE8yZ2dRTXh3a0sxR0NsY214dmJqaGJMaXlwLXFxa3FpUkEwMGJuRHhINlB1NUJyUi1fTWxNQmE3LVFmdm00ck1QVTN6NWNEMg?oc=5)
+
+---
+
+### [AbbVie takes on Eli Lilly and Novo Nordisk with $2.2 billion obesity drug deal - Proactive financial news](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ3A2YnJvUkNNOTBjUm9HcVBoWFE3TzlWdjNOMzJzTVBCSGFJMGh0d2N2NTRLdUtFSEdmOGVuSHRuUWJRNHRPRFZwNWlEb0huSWpucmhMb2gwZWM2czExZnlIMkZfNkdJYzA0WnhJcTdkYXUxUkZpdkMwVmZEM09FcVBBVHc0U0ROaDVFaUROU1BwSV9DTTlQb2NyWEpXWkpMV04yd0lMQ3R4Z1h1aDFjUWdHQU5JNC1HaFRmVV9jTDBfQnM1NnNQQkVpOFhvUXBZR1JIMEdaLXFMZjl4N3NOYUZB?oc=5)
+
+2026-12-21
+
+Source: [Proactive financial news](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ3A2YnJvUkNNOTBjUm9HcVBoWFE3TzlWdjNOMzJzTVBCSGFJMGh0d2N2NTRLdUtFSEdmOGVuSHRuUWJRNHRPRFZwNWlEb0huSWpucmhMb2gwZWM2czExZnlIMkZfNkdJYzA0WnhJcTdkYXUxUkZpdkMwVmZEM09FcVBBVHc0U0ROaDVFaUROU1BwSV9DTTlQb2NyWEpXWkpMV04yd0lMQ3R4Z1h1aDFjUWdHQU5JNC1HaFRmVV9jTDBfQnM1NnNQQkVpOFhvUXBZR1JIMEdaLXFMZjl4N3NOYUZB?oc=5)
+
+---
+
+### [AbbVie in Exclusive Licensing Pact With Raynovent for Potential Obesity Drug](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd0hURmpRa2pBdVRRUVozWV9YOENFdGpNdzRreDVhTkNsYnZFZ3lYQWtCZy1tZFVFY2luUnFHNDdnT1U2N1FfVGRxMGktYVJobVdWZzk1blBNOHR4Y0xHYnRySDJRLThqZVN6YlNtUVpKcWFGR2RfVlBBWkZ1ZFNmOVZZdEI4NnJVZDF6US01NUlGWWRxOURJazFrbVFlWEZnQWhfeVA1a3l3V0Z6NXlienFia1hCM29xS2NF?oc=5)
+
+2026-12-21
+
+Source: [WSJ](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd0hURmpRa2pBdVRRUVozWV9YOENFdGpNdzRreDVhTkNsYnZFZ3lYQWtCZy1tZFVFY2luUnFHNDdnT1U2N1FfVGRxMGktYVJobVdWZzk1blBNOHR4Y0xHYnRySDJRLThqZVN6YlNtUVpKcWFGR2RfVlBBWkZ1ZFNmOVZZdEI4NnJVZDF6US01NUlGWWRxOURJazFrbVFlWEZnQWhfeVA1a3l3V0Z6NXlienFia1hCM29xS2NF?oc=5)
+
+---
+
+### [AbbVie to pay China's Raynovent $150M upfront for phase 3, biweekly Zepbound obesity rival - Fierce Biotech](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdVo1WDVrVVpfdElQaWN5bVVCTGs2dVBrZkVrdXVEZnFkak90Um9FanpibjR0bE1UeVl3Ui1GUm9QdE52UUVSR2hmNEJxQy1ZZWJWcWl4UzQ1ZXlpRFJvQ3NMUVZVd09VUm5HZ2tMVE1Mc3BpaHh1UlVhQnMtQjlMNVdSUDhCY3RKeEZWQ0VZQS1YUzhER2lzUA?oc=5)
+
+2026-12-21
+
+Source: [Fierce Biotech](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdVo1WDVrVVpfdElQaWN5bVVCTGs2dVBrZkVrdXVEZnFkak90Um9FanpibjR0bE1UeVl3Ui1GUm9QdE52UUVSR2hmNEJxQy1ZZWJWcWl4UzQ1ZXlpRFJvQ3NMUVZVd09VUm5HZ2tMVE1Mc3BpaHh1UlVhQnMtQjlMNVdSUDhCY3RKeEZWQ0VZQS1YUzhER2lzUA?oc=5)
+
+---
+
+### [Compounders will struggle to copy new obesity drug Glemway, Novo says](https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZaXhtTjVBOWtqbTBkcG9mNXFnVlgzSWNuYXRWRENOOWlRazZEMGpuQ2JuUmZSdnVpcXhzUHdvVGVmbHVueFRIOU5jOUFubTBNamFJZmktZHRvTkJudjVuVHByUVJfMmdBSWRKdjNOcw?oc=5)
+
+2026-12-21
+
+Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZaXhtTjVBOWtqbTBkcG9mNXFnVlgzSWNuYXRWRENOOWlRazZEMGpuQ2JuUmZSdnVpcXhzUHdvVGVmbHVueFRIOU5jOUFubTBNamFJZmktZHRvTkJudjVuVHByUVJfMmdBSWRKdjNOcw?oc=5)
+
+---
+
+### [Human dental pulp stem cell derived exosomes inhibit adipogenesis and obesity by activating Wnt/β-catenin signaling](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TQ1NKSmwtUXllb1JCQm52UlNqTEp3U2J6S2dxcXNIbGV4ZS1aV1RTM21IMFFjcjg0VFJnWnU3Q0JNSTl4VFZxd0NYV296Q2lyWFcxY1J2eW5MWUwtRDdV?oc=5)
+
+2026-12-21
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TQ1NKSmwtUXllb1JCQm52UlNqTEp3U2J6S2dxcXNIbGV4ZS1aV1RTM21IMFFjcjg0VFJnWnU3Q0JNSTl4VFZxd0NYV296Q2lyWFcxY1J2eW5MWUwtRDdV?oc=5)
+
+---
+
+### [Eli Lilly stock price target raised to $1,708 by Truist on obesity growth - Investing.com UK](https://news.google.com/rss/articles/CBMizAFBVV95cUxNTnhaLWV5QldfSWsxc1BDUVhEWF9qT3duZkpmcV82TERQRjA5RDRQd1U1TjlGQ1FaRUxVaGxidGtBdFR4aVdhU2wtV2tDSGNLVVl2a1FQSl9mUURQZ2YyU2VaYUIwc3pYMkRpY055SzV3WGhramFkV2hBRlZyb042SllBUTdOX1VvVjEwS2FORXNkeW9CZ3o3b2xDMjRMaXZpM05jSTRDZHU5bkZFMUdyZ0hXVXFjVlVkTmFWMUtPb3NBWHpXYXZNdlVXc1Q?oc=5)
+
+2026-12-21
+
+Source: [Investing.com UK](https://news.google.com/rss/articles/CBMizAFBVV95cUxNTnhaLWV5QldfSWsxc1BDUVhEWF9qT3duZkpmcV82TERQRjA5RDRQd1U1TjlGQ1FaRUxVaGxidGtBdFR4aVdhU2wtV2tDSGNLVVl2a1FQSl9mUURQZ2YyU2VaYUIwc3pYMkRpY055SzV3WGhramFkV2hBRlZyb042SllBUTdOX1VvVjEwS2FORXNkeW9CZ3o3b2xDMjRMaXZpM05jSTRDZHU5bkZFMUdyZ0hXVXFjVlVkTmFWMUtPb3NBWHpXYXZNdlVXc1Q?oc=5)
+
+---
+
+### [Ascletis Starts Phase I Trial of Once-Weekly Oral Obesity Drug ASC36_37o - The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMitwFBVV95cUxNNzZRdnpVbGFxNGhUamxCdndxYlZDRHhBVTAxYTJHdkZIZXBtVktfVTFuYktpQThhREl0dUc1MlVsWm1zeVpwZW84M1dsbHBxa21NaXhMTHZwYTdMZ0tSYzdLTGhqb3RVVDlsU2pENjV3TVhtV0hFV3FfVWw5bk9CU1RxcXdUVkNITTVOaUtTZzJqb0JJZVVBUEZEYnE3OV9GeDgyRmFWZ00wczVkTG9Yakh2eHNFeDA?oc=5)
+
+2026-12-21
+
+Source: [The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMitwFBVV95cUxNNzZRdnpVbGFxNGhUamxCdndxYlZDRHhBVTAxYTJHdkZIZXBtVktfVTFuYktpQThhREl0dUc1MlVsWm1zeVpwZW84M1dsbHBxa21NaXhMTHZwYTdMZ0tSYzdLTGhqb3RVVDlsU2pENjV3TVhtV0hFV3FfVWw5bk9CU1RxcXdUVkNITTVOaUtTZzJqb0JJZVVBUEZEYnE3OV9GeDgyRmFWZ00wczVkTG9Yakh2eHNFeDA?oc=5)
+
+---
 
 ### [Effects of semaglutide on anthropometrics, cardiometabolic risk factors, and quality of life in women with overweight or obesity by menopausal status: an exploratory analysis from the STEP and STEP UP trials - The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdWdvQU1Ca2U3akFsdTIyS0U0V0VObUJSUGEzLUoxNmxucjR6ZDh1czJaZzlfVzVFZW9uWXdETHJoNG1SdHlJdTZUbVhoN2dyNGtQUjRTVDdkNm5HTTVuemN6dUxqdXlGZU9MMGxqRWg0MWN0eTRESGJ1NnlTZTdFTjYwTWpxZUVmeHB3?oc=5)
 

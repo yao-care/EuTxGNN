@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Prilocaine. 10 predicted indications."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Prilocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Prilocaine?">
-<strong>Prilocaine</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
+<strong>Prilocaine</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 bipolar mania</span></li>
 <li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
-<li>neuralgia</li>
+<li class="indication-matched">neuralgia<span class="indication-tag">📰 nerve pain</span></li>
 <li>migraine with brainstem aura</li>
 <li class="indication-matched">atopic eczema<span class="indication-tag">📰 atopic dermatitis</span></li>
 <li class="indication-matched">allergic asthma<span class="indication-tag">📰 allergic asthma</span></li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (39)
+
+### [Mouse Study Links Schwann-Cell PIEZO1 to Pancreatic Cancer Nerve Pain](https://news.google.com/rss/articles/CBMimgFBVV95cUxPNWlHYzA4cUpWYjljbzVqM2hOb2hJbWtXWG9EZ1hNXzU2Tm9vTE5lRVRWRXVuX0JYcWFFNy1ORFJhb3pndDZKT0NXdklYcFJMcWlhdDJNamFsMVR2Yk5HaElvYld0UHVwWlo5VjZLbHc2R3ZiTTBjUmFDeWc5cC05Z3U1SW5nV2J6U2lubFRUeElvdG5YV0pBVlJR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">nerve pain</span>
+
+<span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPNWlHYzA4cUpWYjljbzVqM2hOb2hJbWtXWG9EZ1hNXzU2Tm9vTE5lRVRWRXVuX0JYcWFFNy1ORFJhb3pndDZKT0NXdklYcFJMcWlhdDJNamFsMVR2Yk5HaElvYld0UHVwWlo5VjZLbHc2R3ZiTTBjUmFDeWc5cC05Z3U1SW5nV2J6U2lubFRUeElvdG5YV0pBVlJR?oc=5)
+
+---
+
+### [Wounds on her arm, nerve pain: Christa Pike’s sister details three hour visit after botched execution, say - The Economic Times](https://news.google.com/rss/articles/CBMiogJBVV95cUxPam9jY2ZLNlQ4LUNqZzNTT19JLUp1S2RLMnI2X2N5akNnT29vRUJlMTcyaFU5Z3RKZGFrSlJVd2RTLV9qYmVOY1RGMVhLLVF1aXBXeWlDaUhleExfZkhZWS1mQmJ3N1lTZllTalBFdnpRZmtSeHJoRVo1WUc1am9xTGJCS2lTdmM2NVVYNGZjLUlHV2t1NDFBc2dqNWg0dlJJLUw0TGxIYzFxVGdjVHpZSlg4SVRZajhGaHJVWTQzdTNMbHowdFpDUnAtbVdjUjR6X19RVE9FYzJ3UFEzU05rdUg5c3VfOC1MdUlpZEdaNDdPN1BJSGc4cWpST1NHY2RDOVB4dzVkY0RnT3Yzb2s4OUtDYXlfSDJMa0VsRDY5NjRfUdIBpwJBVV95cUxPX0oyYUZQRlZzbDBTVUMwS2JNamxGTFNEYm1VNDJ0VHlzNUgwMHl0NDJ1WWhzcWxwNjM3eDZaNjY5b3VnbG1YZWVZXzhWSzFDREU5bnZLQnhxZm1PeTlfQllXVzdqMEJlWFFVbzBSOGNTYWl4SDE5Sl9ybHoydE5aanNmemlyVXBST2M3SHluTHpNU1MtMDM2S1FDZi1pVUltRzEyUERCMUxyQjJGbVdXSkNXZFBjRGxRY01Hc3VTZThaZlM4Nm9ONmJ6MUhqanRRVTZyOVF3N2N0MGFqbHZ0aVppS0hpMUZlSVY1S1VOcW81NUNaT2UzeXJCNG9HUndqX096TXNNZnc1dUg1U09LTU1qWUx5Tm1lOVdLMEhGUHZwTVFxalpN?oc=5)
+
+2026-12-21 <span class="news-indication-tag">nerve pain</span>
+
+<span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMiogJBVV95cUxPam9jY2ZLNlQ4LUNqZzNTT19JLUp1S2RLMnI2X2N5akNnT29vRUJlMTcyaFU5Z3RKZGFrSlJVd2RTLV9qYmVOY1RGMVhLLVF1aXBXeWlDaUhleExfZkhZWS1mQmJ3N1lTZllTalBFdnpRZmtSeHJoRVo1WUc1am9xTGJCS2lTdmM2NVVYNGZjLUlHV2t1NDFBc2dqNWg0dlJJLUw0TGxIYzFxVGdjVHpZSlg4SVRZajhGaHJVWTQzdTNMbHowdFpDUnAtbVdjUjR6X19RVE9FYzJ3UFEzU05rdUg5c3VfOC1MdUlpZEdaNDdPN1BJSGc4cWpST1NHY2RDOVB4dzVkY0RnT3Yzb2s4OUtDYXlfSDJMa0VsRDY5NjRfUdIBpwJBVV95cUxPX0oyYUZQRlZzbDBTVUMwS2JNamxGTFNEYm1VNDJ0VHlzNUgwMHl0NDJ1WWhzcWxwNjM3eDZaNjY5b3VnbG1YZWVZXzhWSzFDREU5bnZLQnhxZm1PeTlfQllXVzdqMEJlWFFVbzBSOGNTYWl4SDE5Sl9ybHoydE5aanNmemlyVXBST2M3SHluTHpNU1MtMDM2S1FDZi1pVUltRzEyUERCMUxyQjJGbVdXSkNXZFBjRGxRY01Hc3VTZThaZlM4Nm9ONmJ6MUhqanRRVTZyOVF3N2N0MGFqbHZ0aVppS0hpMUZlSVY1S1VOcW81NUNaT2UzeXJCNG9HUndqX096TXNNZnc1dUg1U09LTU1qWUx5Tm1lOVdLMEhGUHZwTVFxalpN?oc=5)
+
+---
 
 ### [Why Bengaluru must not ignore migraines - Deccan Herald](https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzhwdy0xYnZMS1Vxbm5abkNhLWVQTngzMVp5bXFsMW1HQjBiYkFncE0tYTZsLXBDS0x5LVF6NHNtVHBhVFhtU1dndWlOU0JjWHRiekFWdzRpbzVjcGZXNXJSQ2FtQ3FpS2pRTko3MER4bThFdDNpd2luWmZScWtPTldQR0V6WS12cVpiUA?oc=5)
 
