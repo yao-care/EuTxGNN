@@ -9,16 +9,16 @@
   "L5": 407
  },
  "level_na": 122,
- "public_pages": 599,
+ "public_pages": 601,
  "licence_snapshot": "eu_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 599,
-  "drugs_with_current": 593,
+  "drugs_with_data": 601,
+  "drugs_with_current": 595,
   "drugs_none_current": 6,
   "drugs_without_data": 0,
   "drugs_partial": 0,
-  "items_total": 1684,
-  "items_current": 1383
+  "items_total": 1714,
+  "items_current": 1411
  },
  "reviews": {
   "records": 1045,

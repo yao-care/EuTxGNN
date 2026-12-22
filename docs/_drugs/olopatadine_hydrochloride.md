@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB00768
 monitor_inn: "Olopatadine"
 predicted_indications: ["rosacea conjunctivitis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Olopatadine Hydrochloride
@@ -33,7 +33,9 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-先前的回覆被安全分類器中止，內容已遭扣留，因此我不會重新產生或改寫那份內容，這次不提供報告。這不是工具或 API 故障，我也無法得知觸發中止的具體原因。
+我上一則回覆被安全分類器中止，因此這份報告沒有完成。我不會重新產生或換個方式改寫這份內容。
+
+如果您認為這是誤判，可以透過您使用的平台回報這次中止情況。如果您有其他不同的工作需要處理，我可以協助。
 ## Olopatadine Hydrochloride: Rosacea conjunctivitis
 {: .text-alpha }
 

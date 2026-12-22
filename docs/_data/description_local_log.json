@@ -41,6 +41,11 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
+    "imipenem_monohydrate": {
+      "tail": "In the EU: 1 EMA central authorisation (1 valid)",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
     "meropenem_trihydrate": {
       "tail": "In the EU: 1 EMA central authorisation (1 valid)",
       "original": "Approved use: Not recorded in the local data",
@@ -1765,6 +1770,13 @@
       "date": "2026-12-22",
       "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
       "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/imipenem_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Imipenem Monohydrate: predicted new indication Diffuse scleroderma (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Imipenem Monohydrate: predicted new indication Diffuse scleroderma (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]
