@@ -124,7 +124,7 @@ Below is the review log for this page. A statement that mechanism-of-action data
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-12-22 | "Structured mechanism-of-action data were not available in the compiled drug record, but t" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: 報告重產後原句已不在頁面；同頁已有附出處的作用機轉; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Stivarga (regorafenib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=824f19c9-0546-4a8a-8d8f-c4055c04f7c7) |
+| 2026-12-22 | "Structured mechanism-of-action data were not available in the compiled drug record, but t" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Stivarga (regorafenib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=824f19c9-0546-4a8a-8d8f-c4055c04f7c7) |
 
 <!-- review:end log -->
 
