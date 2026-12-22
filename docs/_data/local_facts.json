@@ -1,41 +1,41 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
- "drugs_total": 560,
+ "drugs_total": 599,
  "level_counts": {
-  "L1": 7,
+  "L1": 8,
   "L2": 16,
-  "L3": 13,
+  "L3": 15,
   "L4": 31,
-  "L5": 373
+  "L5": 407
  },
- "level_na": 120,
- "public_pages": 560,
+ "level_na": 122,
+ "public_pages": 599,
  "licence_snapshot": "eu_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 560,
-  "drugs_with_current": 554,
+  "drugs_with_data": 599,
+  "drugs_with_current": 593,
   "drugs_none_current": 6,
   "drugs_without_data": 0,
   "drugs_partial": 0,
-  "items_total": 1482,
-  "items_current": 1230
+  "items_total": 1684,
+  "items_current": 1383
  },
  "reviews": {
-  "records": 1016,
-  "pages": 449,
-  "public_pages_with_records": 438,
+  "records": 1045,
+  "pages": 478,
+  "public_pages_with_records": 467,
   "by_action": {
    "annotate": 7,
    "correct": 590,
    "description_level": 1,
-   "mechanism": 416,
+   "mechanism": 445,
    "rereview": 1,
    "rereview_result": 1
   }
  },
  "fhir": {
-  "medication_knowledge": 560,
-  "clinical_use_definition": 2613
+  "medication_knowledge": 599,
+  "clinical_use_definition": 2851
  },
  "top_licensed": [
   {
@@ -57,6 +57,15 @@
    "i": "focal stiff limb syndrome"
   },
   {
+   "t": "Metformin Hydrochloride",
+   "u": "/drugs/metformin-hydrochloride/",
+   "l": "L5",
+   "lt": 23,
+   "lv": 19,
+   "r": 1,
+   "i": "focal stiff limb syndrome"
+  },
+  {
    "t": "Emtricitabine",
    "u": "/drugs/emtricitabine/",
    "l": "L4",
@@ -72,6 +81,15 @@
    "lt": 32,
    "lv": 17,
    "r": 3,
+   "i": "migraine with brainstem aura"
+  },
+  {
+   "t": "Clopidogrel As Besilate",
+   "u": "/drugs/clopidogrel-as-besilate/",
+   "l": "L5",
+   "lt": 32,
+   "lv": 17,
+   "r": 1,
    "i": "migraine with brainstem aura"
   },
   {
@@ -91,24 +109,6 @@
    "lv": 14,
    "r": 2,
    "i": "feline acquired immunodeficiency syndrome"
-  },
-  {
-   "t": "Pegfilgrastim",
-   "u": "/drugs/pegfilgrastim/",
-   "l": "L5",
-   "lt": 16,
-   "lv": 13,
-   "r": 3,
-   "i": "severe nonproliferative diabetic retinopathy"
-  },
-  {
-   "t": "Sitagliptin",
-   "u": "/drugs/sitagliptin/",
-   "l": "N/A",
-   "lt": 14,
-   "lv": 13,
-   "r": 0,
-   "i": ""
   }
  ],
  "no_current": [
@@ -430,29 +430,29 @@
   }
  ],
  "files": {
-  "search_index": 560,
-  "drugs_json": 560
+  "search_index": 599,
+  "drugs_json": 599
  },
  "by_level": {
   "L1": {
-   "n": 7,
-   "current": 7
+   "n": 8,
+   "current": 8
   },
   "L2": {
    "n": 16,
    "current": 15
   },
   "L3": {
-   "n": 13,
-   "current": 13
+   "n": 15,
+   "current": 15
   },
   "L4": {
    "n": 31,
    "current": 30
   },
   "L5": {
-   "n": 373,
-   "current": 369
+   "n": 407,
+   "current": 403
   }
  },
  "cross": {

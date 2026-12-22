@@ -1,6 +1,6 @@
 {
   "description": "新聞比對用的預測適應症在地同義詞，由 scripts/build_news_synonyms.py 產生（頁面中文名＋claude CLI，過程式檢查）；人工維護的在 synonyms.json。",
-  "generated": "2026-12-02",
+  "generated": "2026-12-22",
   "synonyms": {
     "acne keloid": {
       "terms": [
@@ -80,14 +80,6 @@
       "sources": {
         "hair loss": "llm",
         "baldness": "llm"
-      }
-    },
-    "ambras type hypertrichosis universalis congenita": {
-      "terms": [
-        "werewolf syndrome"
-      ],
-      "sources": {
-        "werewolf syndrome": "llm"
       }
     },
     "amelocerebrohypohidrotic syndrome": {
@@ -1248,6 +1240,16 @@
       ],
       "sources": {
         "overactive thyroid": "llm"
+      }
+    },
+    "hypertrichosis": {
+      "terms": [
+        "excessive hair growth",
+        "Ambras syndrome"
+      ],
+      "sources": {
+        "excessive hair growth": "llm",
+        "Ambras syndrome": "llm"
       }
     },
     "hypervitaminosis": {
@@ -2850,6 +2852,9 @@
     "alopecia areata": {
       "alopecia areata": "跟英文標準名相同（已是比對鍵）"
     },
+    "ambras type hypertrichosis universalis congenita": {
+      "werewolf syndrome": "同一個詞指到 2 個預測病名（['ambras type hypertrichosis universalis congenita', 'hypertrichosis']）"
+    },
     "amyotrophic lateral sclerosis": {
       "ALS": "長度不在 4～60 字或超過 6 個詞",
       "MND": "長度不在 4～60 字或超過 6 個詞"
@@ -3009,6 +3014,9 @@
     "hurler syndrome": {
       "Hurler syndrome": "跟英文標準名相同（已是比對鍵）",
       "MPS I": "同一個詞指到 2 個預測病名（['hurler syndrome', 'scheie syndrome']）"
+    },
+    "hypertrichosis": {
+      "werewolf syndrome": "同一個詞指到 2 個預測病名（['ambras type hypertrichosis universalis congenita', 'hypertrichosis']）"
     },
     "impetigo": {
       "impetigo": "跟英文標準名相同（已是比對鍵）"
@@ -4072,6 +4080,7 @@
     "x-linked intellectual disability-cerebellar hypoplasia syndrome": "2026-12-02",
     "x-linked severe congenital neutropenia": "2026-12-02",
     "xanthogranulomatous pyelonephritis": "2026-12-02",
-    "xeroderma pigmentosum": "2026-12-02"
+    "xeroderma pigmentosum": "2026-12-02",
+    "hypertrichosis": "2026-12-22"
   }
 }

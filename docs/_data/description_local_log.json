@@ -1,10 +1,25 @@
 {
   "_note": "藥物頁 front matter description 句尾「原適應症：本地資料未記載」換成本站許可證快照事實層品項數的紀錄（母目錄 .claude/drug_meta_description.py --apply，2026-11-19 起）。pages＝目前產生的句尾（tail）與被換掉的原字樣（original）；entries＝每次改動的前後整行（from／to，可還原：把第一筆的 from 寫回該頁 description）。",
   "pages": {
+    "avibactam_sodium": {
+      "tail": "In the EU: 2 EMA central authorisations (2 valid)",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
+    "ceftolozane_sulfate": {
+      "tail": "In the EU: 1 EMA central authorisation (1 valid)",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
     "cilastatin": {
       "tail": "In the EU: 1 EMA central authorisation (1 valid)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
+    },
+    "cilastatin_sodium": {
+      "tail": "In the EU: 1 EMA central authorisation (1 valid)",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
     },
     "elbasvir": {
       "tail": "In the EU: 1 EMA central authorisation (1 valid)",
@@ -26,10 +41,25 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
+    "meropenem_trihydrate": {
+      "tail": "In the EU: 1 EMA central authorisation (1 valid)",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
+    "metformin_hydrochloride": {
+      "tail": "In the EU: 23 EMA central authorisations (19 valid)",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
     "oteracil": {
       "tail": "In the EU: 1 EMA central authorisation (1 valid)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
+    },
+    "relebactam_monohydrate": {
+      "tail": "In the EU: 1 EMA central authorisation (1 valid)",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
     },
     "salmeterol": {
       "tail": "In the EU: 4 EMA central authorisations (1 valid)",
@@ -97,6 +127,1644 @@
       "date": "2026-11-19",
       "from": "\"Tegafur: predicted new indication Cecum villous adenoma (evidence level L5). Approved use: Not recorded in the local data\"",
       "to": "\"Tegafur: predicted new indication Cecum villous adenoma (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Avibactam Sodium: predicted new indication Ureter tuberculosis (evidence level L5). In the EU: 2 EMA central authorisations (2 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ceftolozane Sulfate: predicted new indication Ureaplasma urethritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cilastatin Sodium: predicted new indication Staphylococcus aureus infection (evidence level L3). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meropenem Trihydrate: predicted new indication Bacterial arthritis (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In the EU: 23 EMA central authorisations (19 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Relebactam Monohydrate: predicted new indication Hyperamylasemia (evidence level L5). In the EU: 1 EMA central authorisation (1 valid)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]
