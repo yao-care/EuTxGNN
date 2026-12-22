@@ -8,7 +8,7 @@ indication_count: 9
 drugbank_id: DB11363
 monitor_inn: "Alectinib"
 predicted_indications: ["fibromatosis, gingival", "fibroma of lung", "hamartoma of lung", "lung benign neoplasm", "lung germ cell tumor", "pulmonary sulcus neoplasm", "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "junctional epidermolysis bullosa"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Alectinib Hydrochloride: predicted new indication Fibromatosis, gingival (evidence level L5). Approved use: Adjuvant treatment of resected non small cell lung cancer (NSCLC)&nbsp"
 ---
 
@@ -39,49 +39,35 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Alectinib hydrochloride is a selective ALK/RET tyrosine kinase inhibitor, internationally approved (as Alecensa®) for the treatment of ALK-positive non-small cell lung cancer (NSCLC).
-However, the current Evidence Pack contains **no TxGNN predicted indications**, making a formal repurposing evaluation impossible at this stage.
-All key data inputs — including mechanism of action, safety warnings, and drug-disease predictions — are absent; a **Hold decision is recommended** until these gaps are resolved.
-
----
+Alectinib hydrochloride is an oral kinase inhibitor that targets ALK and RET.
+The TxGNN model predicts it may be effective for **Gingival fibromatosis (fibromatosis, gingival)**,
+but **no clinical trials and no publications** currently support this prediction, so it is a model-based signal only.
 
 ## Quick Overview
 
 | Item | Content |
-|------|---------|
+|------|------|
 | Original Indication | Adjuvant treatment of resected non small cell lung cancer (NSCLC)&nbsp;Alecensa as monotherapy is indicated as adjuvant treatment following complete tumour resection for adult patients with ALK positive NSCLC at high risk of recurrence (see section 5.1 for selection criteria).Treatment of advanced N |
-| EU Market Status | Marketed (valid licences: 1 of 1) |
 | Predicted New Indication | Fibromatosis, gingival |
 | TxGNN Prediction Score | 0.9997 |
-| Evidence Level | N/A |
-| Taiwan Market Status | ✗ Not Marketed (0 TFDA licenses) |
+| Evidence Level | L5 |
+| EU Market Status | Marketed (valid licences: 1 of 1) |
 | Number of Authorizations | 1 (valid: 1) |
-| Recommended Decision | **Hold** |
+| Recommended Decision | Hold |
 
----
+## Why is This Prediction Reasonable?
 
-## Why Repurposing Analysis Cannot Proceed
+According to the Mechanism of Action section of the US FDA-approved prescribing information for alectinib hydrochloride: "Alectinib is a tyrosine kinase inhibitor that targets ALK and RET. In nonclinical studies, alectinib inhibited ALK phosphorylation and ALK-mediated activation of the downstream signaling proteins STAT3 and AKT, and decreased tumor cell viability in multiple cell lines harboring ALK fusions, amplifications, or activating mutations." ([DailyMed: Alecensa (alectinib hydrochloride) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=42c49deb-713b-427a-9670-08af08adcffb), label version 2026-08-21; accessed 2026-12-22.) Alectinib is known as an inhibitor of ALK and RET kinases, a class of drugs aimed at tumours driven by ALK fusions.
 
-The Evidence Pack for alectinib hydrochloride is critically incomplete in three independent dimensions.
+No ALK- or RET-driven biology has been documented in hereditary or drug-induced gingival fibromatosis. Without trials or literature, the score cannot be interpreted as evidence of benefit, and no mechanistic link to this condition is established.
 
-**First**, the `predicted_indications` array is empty — TxGNN has returned zero drug-disease repurposing candidates for this compound. Without a target indication, none of the downstream analyses (clinical trial evidence, literature review, mechanism plausibility) can be executed. This is a structural blocker: the entire report template is predicated on at least one TxGNN prediction existing.
+## Clinical Trial Evidence
 
-**Second**, the mechanism of action field is flagged as a high-severity data gap (DG002). Alectinib is known in the published literature as a second-generation ALK inhibitor that suppresses ALK, RET, and ROS1 kinase activity, with CNS penetration superior to first-generation agents. However, because this information is not present in the Evidence Pack itself, it cannot be formally cited in a mechanism-plausibility argument for any repurposing candidate.
+Currently no related clinical trials registered.
 
-**Third**, all safety fields — key warnings, contraindications, and drug-drug interactions — are absent (DG001, Blocking severity). This prevents even the most basic safety screen required before proceeding to Stage 1 evaluation.
+## Literature Evidence
 
----
-
-## Critical Data Gaps
-
-| Gap ID | Category | Missing Item | Severity | Remediation |
-|--------|----------|--------------|----------|-------------|
-| DG001 | Drug Level | Package insert warnings and contraindications | Blocking | Download SmPC PDF from TFDA or EMA website and parse |
-| DG002 | Drug Level | Mechanism of Action (MOA) | High | Query DrugBank API using INN "alectinib" |
-| — | Prediction Layer | TxGNN predicted indications | Blocking | Re-run TxGNN prediction pipeline; confirm drug node mapping for alectinib hydrochloride |
-| — | Identity | DrugBank ID | High | Required for all downstream collector calls (DDI, toxicity, MOA) |
-
----
+Currently no related literature available.
 
 ## EU Market Information
 
@@ -93,18 +79,44 @@ The Evidence Pack for alectinib hydrochloride is critically incomplete in three 
 
 <!-- licenses:end -->
 
+## Cytotoxicity
+
+| Item | Content |
+|------|------|
+| Cytotoxicity Classification | Targeted therapy (kinase inhibitor) |
+| Myelosuppression Risk | Please refer to the SmPC warnings and precautions |
+| Emetogenicity Classification | Please refer to the SmPC warnings and precautions |
+| Monitoring Items | Please refer to the SmPC warnings and precautions |
+| Handling Protection | Please refer to the SmPC warnings and precautions |
+
+## Safety Considerations
+
+Please refer to the SmPC for safety information.
+
 ## Conclusion and Next Steps
 
 **Decision: Hold**
 
 **Rationale:**
-The Evidence Pack contains no TxGNN predicted indications and is missing all safety and mechanistic data. A repurposing evaluation cannot be performed without a target disease and a minimum viable safety profile.
+There are no clinical trials or publications for gingival fibromatosis, and no ALK/RET-related biology is known for this condition.
 
 **To proceed, the following is needed:**
-- Resolve the DrugBank ID (the query log confirms a successful DrugBank hit on 2026-03-26 — retrieve and store the ID)
-- Use the DrugBank ID to populate mechanism of action and toxicity data (DG002)
-- Retrieve the EU SmPC or TFDA package insert to populate warnings and contraindications (DG001)
-- Re-generate the Evidence Pack once the above four items are complete, then proceed with standard L1–L5 evaluation
+- Any preclinical or clinical evidence that ALK or RET signalling plays a role in gingival fibromatosis
+- Detailed mechanism of action data
+- Safety information from the SmPC (warnings and contraindications)
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Alecensa (alectinib hydrochloride) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=42c49deb-713b-427a-9670-08af08adcffb) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

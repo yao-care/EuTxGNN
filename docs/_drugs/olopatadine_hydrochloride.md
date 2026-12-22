@@ -39,9 +39,8 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Olopatadine hydrochloride is an antiallergic eye medicine with one marketed product in the European Union.
-The TxGNN model predicts it may be useful for **rosacea conjunctivitis**.
-However, **no clinical trials** and **no publications** are currently listed in the data compiled for this report, so the prediction rests on the model alone.
+Olopatadine hydrochloride is an eye medicine authorised in the European Union under the product name Opatanol.
+The TxGNN model predicts it may be useful for **rosacea conjunctivitis**, but **no clinical trials or publications** were found in the data compiled for this report, so the prediction rests on the model alone.
 
 ## Quick Overview
 
@@ -57,9 +56,9 @@ However, **no clinical trials** and **no publications** are currently listed in 
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for olopatadine hydrochloride: "Olopatadine is a histamine H 1 receptor antagonist. The antihistaminic activity of olopatadine has been documented in isolated tissues, animal models, and humans." ([DailyMed: olopatadine hydrochloride prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3aa27224-7b72-38eb-0c21-b8d73525ee85), label version 2026-09-15; accessed 2026-12-22.) Olopatadine is a known antiallergic agent used in the eye, and its use is documented in the local EU licence record.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for olopatadine hydrochloride: "Olopatadine is a histamine H 1 receptor antagonist. The antihistaminic activity of olopatadine has been documented in isolated tissues, animal models, and humans." ([DailyMed: olopatadine hydrochloride prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3aa27224-7b72-38eb-0c21-b8d73525ee85), label version 2026-09-15; accessed 2026-12-22.) The following is therefore general background, not a finding from the data: olopatadine is generally known as an antihistamine with mast cell–stabilising properties, used on the eye surface. This is the reason a link to inflammatory eye-surface conditions is plausible.
 
-Rosacea conjunctivitis is an inflammatory condition of the ocular surface. Allergic and inflammatory eye conditions share some features, such as itching, redness and surface irritation, so an anti-allergic eye drug could plausibly relieve some symptoms. This link is a hypothesis only. The compiled data contain no mechanistic analysis or similarity assessment to confirm it.
+Rosacea conjunctivitis is an inflammatory condition of the conjunctiva. If allergic or histamine-related inflammation contributes to it, a drug that dampens this response could in principle help. This link has not been tested in the available evidence, and the model's reasoning is not documented here. The high score (0.9941) is a ranking output from the model and does not by itself show that the drug works for this condition.
 
 ## Clinical Trial Evidence
 
@@ -88,13 +87,13 @@ Please refer to the SmPC for safety information.
 **Decision: Hold**
 
 **Rationale:**
-The prediction score is high (0.9941), but no clinical trial or publication in the compiled data studies rosacea conjunctivitis directly, so the evidence level is L5 (model prediction only). Safety label data are also missing.
+The prediction has a high model score but no clinical trials or publications that study rosacea conjunctivitis directly, so the evidence level is L5. Safety label data (warnings and contraindications) have also not been retrieved.
 
 **To proceed, the following is needed:**
-- Safety information (warnings and contraindications) from the EMA product information
+- Review of the EMA product information (SmPC) for warnings and contraindications
 - Mechanism of action data for olopatadine
-- A literature and trial search specific to olopatadine in rosacea conjunctivitis or ocular rosacea
-- Assessment of whether the approved eye-drop route suits the new indication
+- A literature and trial search for olopatadine or similar antihistamines in rosacea-related ocular disease
+- Clinical input on whether an allergic or mast cell component plays a meaningful role in rosacea conjunctivitis
 
 <!-- review:begin log -->
 
@@ -104,7 +103,7 @@ Below is the review log for this page. A statement that mechanism-of-action data
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-12-22 | "Currently, detailed mechanism of action data is not available for this drug in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: olopatadine hydrochloride prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3aa27224-7b72-38eb-0c21-b8d73525ee85) |
+| 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: olopatadine hydrochloride prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3aa27224-7b72-38eb-0c21-b8d73525ee85) |
 
 <!-- review:end log -->
 

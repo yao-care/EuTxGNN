@@ -8,7 +8,7 @@ indication_count: 3
 drugbank_id: DB01029
 monitor_inn: "Irbesartan"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Irbesartan Hydrochloride: predicted new indication Malignant hypertensive renal disease (evidence level L5). Approved use: Treatment of essential hypertension. Treatment of renal disease in pa…"
 ---
 
@@ -39,46 +39,36 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 ## One-Sentence Summary
 
-Irbesartan hydrochloride is a salt formulation of irbesartan, a well-characterized angiotensin II receptor blocker (ARB) class antihypertensive. A repurposing evaluation cannot be completed until the drug identifier is resolved and the prediction pipeline is re-run.
-
----
+Irbesartan hydrochloride is an angiotensin II type 1 (AT1) receptor blocker that is marketed in the European Union.
+The TxGNN model predicts it may be useful for **malignant hypertensive renal disease**, but no clinical trials or publications were found for this indication, so the prediction rests on the model alone.
 
 ## Quick Overview
 
 | Item | Content |
-|------|---------|
+|------|------|
 | Original Indication | Treatment of essential hypertension. Treatment of renal disease in patients with hypertension and type-2 diabetes mellitus as part of an antihypertensive medicinal-product regimen.; Treatment of essential hypertension. Treatment of renal disease in patients with hypertension and type-2 diabetes mell |
-| EU Market Status | Marketed (valid licences: 10 of 13) |
 | Predicted New Indication | Malignant hypertensive renal disease |
 | TxGNN Prediction Score | 0.9931 |
-| Evidence Level | L5 — pipeline output absent; no actual studies |
-| Taiwan Market Status | Not marketed (0 licenses) |
+| Evidence Level | L5 |
+| EU Market Status | Marketed (valid licences: 10 of 13) |
 | Number of Authorizations | 13 (valid: 10) |
-| Recommended Decision | **Hold** |
+| Recommended Decision | Hold |
 
----
+## Why is This Prediction Reasonable?
 
-## Why No Prediction Is Available
+According to the Mechanism of Action section of the US FDA-approved prescribing information for irbesartan hydrochloride: "Angiotensin II is a potent vasoconstrictor formed from angiotensin I in a reaction catalyzed by angiotensin-converting enzyme (ACE, kininase II). Angiotensin II is the primary vasoactive hormone of the renin-angiotensin system, and an important component in the pathophysiology of hypertension. […] Irbesartan blocks the vasoconstrictor and aldosterone-secreting effects of angiotensin II by selectively binding to the AT 1 angiotensin II receptor found in many tissues (e.g., vascular smooth muscle, adrenal gland)." ([DailyMed: Avapro (irbesartan) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7885b2a8-be4e-48ab-8113-4e6ab791eb98), label version 2026-08-24; accessed 2026-12-22.) Irbesartan is known to belong to the AT1 receptor blocker class, which acts on the renin-angiotensin-aldosterone system (RAAS).
 
-The predicted indications list is empty for this entry. This is most likely a **drug identifier resolution problem**, not a true absence of repurposing candidates. Two specific issues are suspected:
+RAAS activation is central to malignant hypertension and its kidney injury, which involves fibrinoid necrosis and proliferative endarteritis. Blocking AT1 receptors is therefore mechanistically plausible for this condition. Because the drug is already used in hypertension and in kidney disease linked to hypertension and type 2 diabetes, this prediction looks more like a close extension of existing use than a true repurposing.
 
-**1. Atypical salt name may have blocked DrugBank mapping.**
-Standard irbesartan is listed in DrugBank as a free base (DB00522), not as a hydrochloride salt.
+The mechanistic link is a hypothesis only. No study in the compiled data directly examines irbesartan in malignant hypertensive renal disease.
 
-**2. Downstream pipeline skipped due to missing DrugBank ID.**
-The query log confirms a DrugBank search returned one result (`result_status: success`, `result_count: 1`), yet no `drugbank_id` was written into the Evidence Pack. This suggests a parsing or field-mapping failure in the DrugBank collector, not a true data absence.
+## Clinical Trial Evidence
 
-Until the identifier is correctly resolved to DB00522 (or an equivalent), the TxGNN repurposing score cannot be generated and no evidence sections can be populated.
+Currently no related clinical trials registered.
 
----
+## Literature Evidence
 
-## Taiwan Market Information
-
-No authorizations were found in Taiwan for the name "irbesartan hydrochloride." Standard irbesartan (free base) is widely marketed globally under brand names such as Aprovel and Avapro, but this specific salt formulation does not appear in the current TFDA license database.
-
-> **Note:** If the intent was to evaluate standard irbesartan, a separate Evidence Pack should be generated using the INN "irbesartan" to ensure correct TFDA license retrieval.
-
----
+Currently no related literature available for the main predicted indication.
 
 ## EU Market Information
 
@@ -102,26 +92,37 @@ No authorizations were found in Taiwan for the name "irbesartan hydrochloride." 
 
 <!-- licenses:end -->
 
+Five single-ingredient products are currently valid. Five fixed-dose combinations with hydrochlorothiazide are also valid, and three further licences are cancelled. The table above lists only single-ingredient products.
+
 ## Safety Considerations
 
-Please refer to the SmPC or TFDA prescribing information for safety data. No DDI, warnings, or contraindications were captured in this Evidence Pack.
-
----
+Please refer to the SmPC for safety information.
 
 ## Conclusion and Next Steps
 
 **Decision: Hold**
 
 **Rationale:**
-The Evidence Pack is structurally incomplete — no DrugBank ID was resolved, no TxGNN predictions were generated, and no original indication or safety data was captured. Proceeding with a repurposing evaluation under these conditions would have no evidence basis.
+The prediction score is high (0.9931), but there are no clinical trials or publications on malignant hypertensive renal disease, so the evidence level is L5. The mechanistic rationale is plausible but untested for this condition.
 
 **To proceed, the following is needed:**
+- Clinical or observational studies of irbesartan in malignant hypertensive renal disease
+- Mechanism of action data (for example from DrugBank)
+- Warnings and contraindications from the SmPC, which are currently missing and block safety screening
+- Clarification of whether this use falls within the existing hypertension-related renal indications
 
-- **Fix drug identifier:** Confirm whether "irbesartan hydrochloride" should be normalized and mapped to DrugBank DB00522 (irbesartan). Update the name normalization dictionary in `normalizer.py` if needed.
-- **Re-run evidence pipeline:** After resolving the DrugBank ID, re-run `collect_evidence.py` to generate TxGNN scores and fetch clinical trial / PubMed evidence.
-- **Retrieve MOA data:** Query DrugBank API for DB00522 to obtain mechanism of action (ARB, AT₁ receptor antagonist) and populate the `original_moa` field.
-- **Retrieve TFDA safety data:** Download the TFDA prescribing information PDF for irbesartan and parse warnings, contraindications, and key DDIs.
-- **Consider re-querying under INN "irbesartan":** If the intent is to evaluate the standard free-base formulation, a clean Evidence Pack should be generated using the normalized INN.
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Avapro (irbesartan) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7885b2a8-be4e-48ab-8113-4e6ab791eb98) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

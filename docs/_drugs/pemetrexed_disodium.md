@@ -8,7 +8,7 @@ indication_count: 3
 drugbank_id: DB00642
 monitor_inn: "Pemetrexed"
 predicted_indications: ["pleural adenomatoid tumor", "pericardium cancer", "iminoglycinuria"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Pemetrexed Disodium: predicted new indication Pleural adenomatoid tumor (evidence level L5). Approved use: Malignant pleural mesothelioma Alimta in combination with cisplatin i…"
 ---
 
@@ -37,17 +37,9 @@ Evidence Level: **L5** | Predicted Indications: **3**
 ## Pemetrexed Disodium: Pleural adenomatoid tumor
 {: .text-alpha }
 
-Note: the main prediction is the first entry in the predicted list, "pleural adenomatoid tumor". The H1 and summary below follow that rule.
-
-I need to correct that before proceeding. The first entry is "pleural adenomatoid tumor", so the title must use it.
-
-## Pemetrexed disodium: multi-targeted antifolate → Pleural adenomatoid tumor
-{: .text-alpha }
-
 ## One-Sentence Summary
 
-Pemetrexed disodium is a multi-targeted antifolate chemotherapy that is marketed in the European Union for malignant pleural mesothelioma and non-small-cell lung cancer.
-The TxGNN model predicts it may be effective for **pleural adenomatoid tumor**, but **no clinical trials and no publications** were compiled for this disease, so the prediction rests on the model score alone.
+Pemetrexed disodium is an antifolate chemotherapy agent that is marketed in the European Union. The TxGNN model predicts it may be useful for **pleural adenomatoid tumor**, but **no clinical trials and no publications** directly studying this disease were found in the data compiled for this report. The prediction is therefore supported by the model score alone.
 
 ## Quick Overview
 
@@ -63,9 +55,19 @@ The TxGNN model predicts it may be effective for **pleural adenomatoid tumor**, 
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for pemetrexed disodium: "Pemetrexed is a folate analog metabolic inhibitor that disrupts folate-dependent metabolic processes essential for cell replication. In vitro studies show that pemetrexed inhibits thymidylate synthase (TS), dihydrofolate reductase (DHFR), and glycinamide ribonucleotide formyltransferase (GARFT), which are folate-dependent enzymes involved in the de novo biosynthesis of thymidine and purine nucleotides." ([DailyMed: Pemfexy (pemetrexed) prescribing information, Acacia Pharma, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=caef07ce-066b-4c48-98dc-974b05ebbbe0), label version 2026-06-18; accessed 2026-12-22.) Based on known pharmacology, pemetrexed is a multi-targeted antifolate that inhibits thymidylate synthase, dihydrofolate reductase (DHFR) and glycinamide ribonucleotide formyltransferase (GARFT). This disrupts nucleotide synthesis and acts on rapidly proliferating malignant cells.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for pemetrexed disodium: "Pemetrexed is a folate analog metabolic inhibitor that disrupts folate-dependent metabolic processes essential for cell replication. In vitro studies show that pemetrexed inhibits thymidylate synthase (TS), dihydrofolate reductase (DHFR), and glycinamide ribonucleotide formyltransferase (GARFT), which are folate-dependent enzymes involved in the de novo biosynthesis of thymidine and purine nucleotides." ([DailyMed: Pemfexy (pemetrexed) prescribing information, Acacia Pharma, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=caef07ce-066b-4c48-98dc-974b05ebbbe0), label version 2026-06-18; accessed 2026-12-22.) Based on general knowledge, pemetrexed is an antifolate antimetabolite, and it is used in cancers of the pleura and lung. Its mechanistic fit for a rare benign-type tumour of the mesothelial lining of the pleura has not been demonstrated here.
 
-An adenomatoid tumor, however, is a benign mesothelial neoplasm that is usually treated by surgical removal. There is no clear reason to give a cytotoxic antifolate for a benign lesion, so the prediction is best seen as a model artifact until shown otherwise.
+The model's prediction may reflect a shared tissue site (the pleura) with diseases for which pemetrexed is already used. This is an inference only. Adenomatoid tumours are generally regarded as benign, so the rationale for cytotoxic chemotherapy would need careful clinical justification.
+
+No clinical trial or publication in the compiled data addresses pleural adenomatoid tumor itself. The literature listed for the second-ranked prediction concerns mesothelioma of the pericardium and other sites, which is a different disease, so it cannot be counted as evidence for this prediction.
+
+## Clinical Trial Evidence
+
+Currently no related clinical trials registered.
+
+## Literature Evidence
+
+Currently no related literature available.
 
 ## EU Market Information
 
@@ -88,31 +90,32 @@ An adenomatoid tumor, however, is a benign mesothelial neoplasm that is usually 
 
 <!-- licenses:end -->
 
-## Safety Considerations
-
-No label-based warnings, contraindications or interaction data were available in the data compiled for this report. Please refer to the SmPC for safety information. Pemetrexed is a cytotoxic drug, so the risk-benefit balance for a benign condition is unfavorable.
-
 ## Cytotoxicity
 
 | Item | Content |
 |------|------|
-| Cytotoxicity Classification | Conventional cytotoxic (antifolate) |
+| Cytotoxicity Classification | Conventional cytotoxic (antifolate antimetabolite) |
 | Myelosuppression Risk | Please refer to the SmPC warnings and precautions |
 | Emetogenicity Classification | Please refer to the SmPC warnings and precautions |
-| Monitoring Items | Complete blood count, liver and renal function (see SmPC) |
+| Monitoring Items | Complete blood count, liver and renal function |
 | Handling Protection | Follow cytotoxic drug handling regulations |
+
+## Safety Considerations
+
+Please refer to the SmPC for safety information.
 
 ## Conclusion and Next Steps
 
 **Decision: Hold**
 
 **Rationale:**
-No trials or publications address pleural adenomatoid tumor, and this benign tumor is normally managed surgically. The high score alone does not justify exposing patients to a cytotoxic drug.
+The prediction has a very high model score (0.9999) but no trial or publication directly studying pleural adenomatoid tumor, so the evidence level is L5. Adenomatoid tumours are typically benign, which makes a cytotoxic drug an uncertain fit.
 
 **To proceed, the following is needed:**
-- Any clinical or preclinical study that directly examines pemetrexed in adenomatoid tumor
-- Mechanism-of-action data and label safety information (warnings, contraindications, interactions)
-- A clinical argument that drug therapy would add benefit over surgical excision
+- Any clinical or preclinical data directly studying pemetrexed in pleural adenomatoid tumor
+- Mechanism of action data for pemetrexed and its relevance to this tumour type
+- Warnings and contraindications from the SmPC for a safety screen
+- Clinical review of whether cytotoxic chemotherapy is appropriate for this disease
 
 <!-- review:begin log -->
 

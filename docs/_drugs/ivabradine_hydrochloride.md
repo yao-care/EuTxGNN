@@ -8,7 +8,7 @@ indication_count: 6
 drugbank_id: DB09083
 monitor_inn: "Ivabradine"
 predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "nephrogenic syndrome of inappropriate antidiuresis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Ivabradine Hydrochloride: predicted new indication Hypertrichosis (disease) (evidence level L5). Approved use: Symptomatic treatment of chronic stable angina pectoris Ivabradine is…"
 ---
 
@@ -39,33 +39,46 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 ## One-Sentence Summary
 
-Ivabradine hydrochloride is a selective If (funny current) inhibitor with established cardiovascular applications in heart rate reduction.
-The TxGNN model has **not generated any repurposing predictions** for this compound in the current Evidence Pack, and critical data gaps — including missing DrugBank ID, mechanism of action, and regulatory records — prevent a complete evaluation from being conducted.
-
----
+Ivabradine hydrochloride is a heart-rate-lowering medicine that blocks the If current in the sinoatrial node.
+The TxGNN model predicts it may be relevant to **hypertrichosis**, but **no clinical trials and no publications** currently support this prediction, so it rests on model output alone.
 
 ## Quick Overview
 
 | Item | Content |
-|------|---------|
+|------|------|
 | Original Indication | Symptomatic treatment of chronic stable angina pectoris Ivabradine is indicated for the symptomatic treatment of chronic stable angina pectoris in coronary artery disease adults with normal sinus rhythm and heart rate ? 70 bpm. Ivabradine is indicated : in adults unable to tolerate or with a contrai |
-| EU Market Status | Marketed (valid licences: 5 of 6) |
 | Predicted New Indication | Hypertrichosis (disease) |
 | TxGNN Prediction Score | 0.9979 |
-| Evidence Level | L5 (no clinical evidence; no predictions available) |
-| Taiwan Market Status | Not marketed (Not marketed) |
+| Evidence Level | L5 |
+| EU Market Status | Marketed (valid licences: 5 of 6) |
 | Number of Authorizations | 6 (valid: 5) |
 | Recommended Decision | Hold |
 
----
+## Why is This Prediction Reasonable?
 
-## Why No Prediction is Available
+According to the Mechanism of Action section of the US FDA-approved prescribing information for ivabradine hydrochloride: "Corlanor blocks the hyperpolarization-activated cyclic nucleotide-gated (HCN) channel responsible for the cardiac pacemaker I f current, which regulates heart rate. In clinical electrophysiology studies, the cardiac effects were most pronounced in the sinoatrial (SA) node, but prolongation of the AH interval has occurred as has PR interval prolongation." ([DailyMed: Corlanor (ivabradine) prescribing information, Amgen Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=92018a65-38f6-45f7-91d4-a34921b81d0d), label version 2026-11-09; accessed 2026-12-22.) Ivabradine is generally known as an inhibitor of HCN channels (the If current) in the sinoatrial node, which slows the heart rate.
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for ivabradine hydrochloride: "Corlanor blocks the hyperpolarization-activated cyclic nucleotide-gated (HCN) channel responsible for the cardiac pacemaker I f current, which regulates heart rate. In clinical electrophysiology studies, the cardiac effects were most pronounced in the sinoatrial (SA) node, but prolongation of the AH interval has occurred as has PR interval prolongation." ([DailyMed: Corlanor (ivabradine) prescribing information, Amgen Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=92018a65-38f6-45f7-91d4-a34921b81d0d), label version 2026-11-09; accessed 2026-12-22.) Based on the drug name alone, ivabradine hydrochloride is known to be a selective inhibitor of the sinoatrial node If channel, reducing heart rate without affecting myocardial contractility — a mechanism relevant to cardiovascular conditions. However, because no DrugBank ID was resolved and `predicted_indications` is empty, the TxGNN model could not produce repurposing candidates for this compound.
+No established mechanism links HCN inhibition to the regulation of hair growth. The high score (0.9979) is a model output only, and the link is probably a computational artefact, for example from shared gene or pathway neighbours. Hypertrichosis is a known adverse effect of some other medicines, such as minoxidil, so a therapeutic role for ivabradine would be biologically counterintuitive. The prediction should therefore be treated as a weak hypothesis, not as a plausible lead.
 
-Without predicted indications, there is no repurposing hypothesis to evaluate, and no mechanistic link to a new indication can be reasonably assessed at this stage.
+Five further predictions were generated by the model, all with the same absence of trials or literature and no plausible mechanistic link:
 
----
+| Rank | Predicted Disease | TxGNN Score |
+|------|------|------|
+| 2 | Ambras type hypertrichosis universalis congenita | 0.9972 |
+| 3 | Malformation syndrome with odontal and/or periodontal component | 0.9972 |
+| 4 | Syndrome with a Dandy-Walker malformation as major feature | 0.9970 |
+| 5 | Isolated genetic hair shaft abnormality | 0.9969 |
+| 6 | Nephrogenic syndrome of inappropriate antidiuresis | 0.9908 |
+
+These are structural or genetic developmental conditions, or (in the last case) a vasopressin V2 receptor disorder. None of them involves a pathway on which ivabradine is known to act.
+
+## Clinical Trial Evidence
+
+Currently no related clinical trials registered.
+
+## Literature Evidence
+
+Currently no related literature available.
 
 ## EU Market Information
 
@@ -82,25 +95,23 @@ Without predicted indications, there is no repurposing hypothesis to evaluate, a
 
 <!-- licenses:end -->
 
+Of the 6 authorizations on record, 5 are valid and 1 is cancelled.
+
 ## Safety Considerations
 
 Please refer to the SmPC for safety information.
-
----
 
 ## Conclusion and Next Steps
 
 **Decision: Hold**
 
 **Rationale:**
-The Evidence Pack for ivabradine hydrochloride contains multiple blocking data gaps — no DrugBank ID, no MOA, no TFDA regulatory records, and most critically, no TxGNN-predicted repurposing candidates. Without a predicted indication, this report cannot fulfill its primary purpose.
+The prediction is supported only by a model score, with no clinical trials, no publications and no plausible mechanistic link between HCN channel inhibition and hair growth. The evidence level is L5.
 
 **To proceed, the following is needed:**
-- Resolve DrugBank ID for ivabradine (or ivabradine hydrochloride as salt form) to enable TxGNN model input
-- Re-run TxGNN prediction pipeline once DrugBank ID is confirmed
-- Retrieve mechanism of action data from DrugBank API
-- Download and parse TFDA package insert (仿單 PDF) to populate safety warnings and contraindications
-- Confirm original approved indications from the regulatory source to establish baseline context
+- Mechanism of action data (for example from DrugBank) and a documented biological rationale linking HCN channels to hair follicle biology
+- Preclinical or observational evidence that studies hypertrichosis directly
+- Safety information from the SmPC (warnings and contraindications), which is currently missing from the compiled data
 
 <!-- review:begin log -->
 
