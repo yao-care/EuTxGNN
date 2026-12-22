@@ -83,6 +83,16 @@ Source: [The Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNWRIaXhqd
 
 ---
 
+### [Pharmacist warns Atorvastatin users to watch for these serious symptoms - Nottingham Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjRZall4UnQyemZINlk1emwxYkdfSTJBZk9MckgyU1JXclF5bjJCSTJYVVNXekctU1JNYzN3eGk2ZnItNWZHVk9mM004ZloybjBqaEhLbGRMLVFoSVJqUHZ2b01jbUs0UjlEeTBlWWNGMDliU3J0UVRaaXFORXdYbDRON3h0WjdmVjJESktFUkZna0tVX01QdU1JNUg4aUgxWmfSAacBQVVfeXFMTnk5LVpSdVRBLUN5T2xBTjM0YlBEVVM1dDgzU1E3Rk1iZ0gzQmRva0s5d3hFTVQyNUpvUWpRM1hkdGJwOGVUZUJyc3U1QXhkVG1xVUY2MGdUSURpLTg0YlA2Qks4RVlqZkVheVhyQUpBUWpROUtwVmZneVFzU0FnZ3hoa2gwSFFyNnUtcC1ScWRKYXhwTl9hbEVpOFlHXzhiOGo2dDVVZ0E?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Amlodipine</span>
+
+<span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
+
+Source: [Nottingham Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjRZall4UnQyemZINlk1emwxYkdfSTJBZk9MckgyU1JXclF5bjJCSTJYVVNXekctU1JNYzN3eGk2ZnItNWZHVk9mM004ZloybjBqaEhLbGRMLVFoSVJqUHZ2b01jbUs0UjlEeTBlWWNGMDliU3J0UVRaaXFORXdYbDRON3h0WjdmVjJESktFUkZna0tVX01QdU1JNUg4aUgxWmfSAacBQVVfeXFMTnk5LVpSdVRBLUN5T2xBTjM0YlBEVVM1dDgzU1E3Rk1iZ0gzQmRva0s5d3hFTVQyNUpvUWpRM1hkdGJwOGVUZUJyc3U1QXhkVG1xVUY2MGdUSURpLTg0YlA2Qks4RVlqZkVheVhyQUpBUWpROUtwVmZneVFzU0FnZ3hoa2gwSFFyNnUtcC1ScWRKYXhwTl9hbEVpOFlHXzhiOGo2dDVVZ0E?oc=5)
+
+---
+
 ### [NHS fruit juice warning to millions on statins, amlodipine and anxiety meds in UK - Daily Express](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVR6Ym5PT0RpdXR6YVcyWkNXNi1QM29SMXhPYWFBMHJ4dzdOVEtiaEdWY1BGd0h1SFBkYlN1ekxmVzNJNkNaSUlKdm9fLUdpRXF3dm9HY0hod29JZy10Y0pKZWh4UTRLRVZ3eVE1azdHYmRKNVJ5Q1JXMldZSTdYdVEwWTJrTWdqZlZPWtIBkgFBVV95cUxQWHlwTUVkbmd0UWtIRmFyaU1JYnFJUV9WWGhGM1F4SnBySWdhOFZzREZZY3hpUlNvYi15M2JLQ3N4bEcwMUpDRHJpR01LYmhSSHFiQnNxNDZSV3VEZjlEYTBfTHA3dEZHWU1UZmJpZmkyT0xNNkJWRW9oWDM4NFhORE5lM0pMYXU2aGd4QWV4ZThuQQ?oc=5)
 
 2026-12-20 <span class="news-drug-tag">Amlodipine</span> <span class="news-drug-tag">Simvastatin</span>
@@ -544,16 +554,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtC
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZbHI1NjUzSkl1WkZueHNiNUJYSC1EVUJuR2dodzVBak5qbE5uMkl4VzZBcU5fbFhPXzIzTVUtRmRqekl0UTVQWm1VeDU1NUZrNzdEaC1vbXFvUmRiNkVN?oc=5)
-
----
-
-### [Bluthochdruck erkennen, messen und behandeln: Bielefelder Ärztin gibt Tipps - Neue Westfälische](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmhldkEyN0d5M0RZNzRxTWJGU2FSVGtHandHV3MtdWxPb3dCMGdoRWNRUVFNZGVaQW5OaE0wUGpWLU5ZbDZ1RXdUMWN1aDZmM2c5WGYwUVcxVk5PMndERGlFYVZvS0NfZWZwRE9INmdDZTdNaDlHb3JCQVJiakF2SjJvY2pxMjIxazNRZmZxRlNsem5relllcHlHdURBMFN1YVc1YjVOUEN2ZWJHUG9Hbjdpcldfd1dk?oc=5)
-
-2026-12-09 <span class="news-indication-tag">Bluthochdruck</span>
-
-<span class="news-basis">Link: “Bluthochdruck” → original (approved) indication</span>
-
-Source: [Neue Westfälische](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmhldkEyN0d5M0RZNzRxTWJGU2FSVGtHandHV3MtdWxPb3dCMGdoRWNRUVFNZGVaQW5OaE0wUGpWLU5ZbDZ1RXdUMWN1aDZmM2c5WGYwUVcxVk5PMndERGlFYVZvS0NfZWZwRE9INmdDZTdNaDlHb3JCQVJiakF2SjJvY2pxMjIxazNRZmZxRlNsem5relllcHlHdURBMFN1YVc1YjVOUEN2ZWJHUG9Hbjdpcldfd1dk?oc=5)
 
 ---
 

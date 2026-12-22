@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Risankizumab?">
-<strong>Risankizumab</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
+<strong>Risankizumab</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Risankizumab with the latest
 <p><a href="{{ '/drugs/risankizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
 
 ### [Topical Treatments Shift Inflammatory Markers in Mouse Dermatitis Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSjNfekhIRUpkTTJlbHFXNmFsVUNENFFxLUotWUpVajRya2ROR3ZNYUtjZmxTdDlTUTZ0ajNvMDVPMVFGaW9mcVVmeHhYV2ZiNjRHV1hfRE5FSHRRSTl1YURuOW5HU04wVzBWOHlWMHJnNnRaTUt1eU5QOXR5UFc0VnotNU5qSTRrR1VHeW9WU24zSW9VbXM0UjRjYVo?oc=5)
 
@@ -131,6 +131,26 @@ Source: [HCPLive](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPelQwd2N3d
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
 
 Source: [New Zealand Doctor](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRjNlMnU0a2ZsOUhPUnVFMm54U1hoV2hIYWV1d1hZcEZzdzVsZHpwRTZHc0JtVUpZZ2gyaWJUSDJCOXdtVm5Hc2J6WDZJdEhEM205SElfMFdyX3c5aXZST2RZUzVsRW1VRTBvNjRJay1uU2g0N2Vfb3FTLW81bUF3VHNpUUxuazRvRHprNTBsNHAzVGwzWmNHSnZKS1p6aXBnYnhPUWtKemJSNzdBYU85eTlNWm9TOU0?oc=5)
+
+---
+
+### [Emerging Nonsteroidal Options for Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5)
+
+---
+
+### [Long-Term Control and Real-World Seborrheic Dermatitis Care - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOUVlKdnJUa3VaTjBrV3VMbjJMTy1JeThfTVpaOTIyTTlUQXl1Y1JrbUFzaU1vMmVnZzh1clNWWmdBUHZQeHZUYkhyM3pXVTBOdERudUx0QUJSUlpNTERNREpMRWpqd3dVSWhZTm1NTFk4aWFsZVdFTERsSXhhd2hsQ3lpcWc4LUp6Y0dNNy1LRUEyamVKbEVaYVZwYWpuUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOUVlKdnJUa3VaTjBrV3VMbjJMTy1JeThfTVpaOTIyTTlUQXl1Y1JrbUFzaU1vMmVnZzh1clNWWmdBUHZQeHZUYkhyM3pXVTBOdERudUx0QUJSUlpNTERNREpMRWpqd3dVSWhZTm1NTFk4aWFsZVdFTERsSXhhd2hsQ3lpcWc4LUp6Y0dNNy1LRUEyamVKbEVaYVZwYWpuUQ?oc=5)
 
 ---
 
@@ -521,16 +541,6 @@ Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMie0FVX3lxTE9U
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
 Source: [EFE Salud](https://news.google.com/rss/articles/CBMickFVX3lxTE1MVWxTVDIwbUJFYTg4YnpaTk9YbTYycGdWOUJYc2RMMU81RDY5cEM5TlgydXJ0ejNWZklvQnRMRlE1NTcwQ2k4U0lTU2hPZE1BSFpKVXQyb2tQYUNXZjJZWHpQNEhFcDFuV3pLT2NuVG9CUQ?oc=5)
-
----
-
-### [Psoriasis-Arthritis bei Übergewicht: Ixekizumab plus Tirzepatid offenbar effizienter als Ixekizumab allein - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMilgJBVV95cUxQMTU5ajJSVm1nVERlTTNhbWJId1FIT0NjM0pSNlFhZDVjNTVFSDM4Z3pfUmwxQ1VLZTdNNUJoQU1tZFY0LXhOZFJpVmo2ak4yRTJsZ0dxQzZId2w3Sm5JQW1Oc0gyV0Ffb3o0U3NibWppajd6bEd5T2tLNG5PNzZrUjcxMTMySlhPT2p3ZHphbXp2SlloV1ZOOUZBVHlGX1dJMHc2UVRGcTlxY3JNN1NHSWZTZ2ZQb3Z3QnFiVW1xYWZPb0xDVm1icG5ZdEM3N19NdGpCUE5tclZ5alBxS3JMck5hQTY0aUdVRkMzVHI0OXIwa3dpSFBES0RzQjZnWG92Si1WcGZaWnA4dk11SHE1Tm5BX21lZw?oc=5)
-
-2026-11-23 <span class="news-drug-tag">Ixekizumab</span> <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMilgJBVV95cUxQMTU5ajJSVm1nVERlTTNhbWJId1FIT0NjM0pSNlFhZDVjNTVFSDM4Z3pfUmwxQ1VLZTdNNUJoQU1tZFY0LXhOZFJpVmo2ak4yRTJsZ0dxQzZId2w3Sm5JQW1Oc0gyV0Ffb3o0U3NibWppajd6bEd5T2tLNG5PNzZrUjcxMTMySlhPT2p3ZHphbXp2SlloV1ZOOUZBVHlGX1dJMHc2UVRGcTlxY3JNN1NHSWZTZ2ZQb3Z3QnFiVW1xYWZPb0xDVm1icG5ZdEM3N19NdGpCUE5tclZ5alBxS3JMck5hQTY0aUdVRkMzVHI0OXIwa3dpSFBES0RzQjZnWG92Si1WcGZaWnA4dk11SHE1Tm5BX21lZw?oc=5)
 
 ---
 

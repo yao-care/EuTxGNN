@@ -84,6 +84,16 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMTU1
 
 ---
 
+### [NHS clinic ignored order to stop giving cross-sex hormones to children - The Telegraph](https://news.google.com/rss/articles/CBMipAFBVV95cUxQbWFsSmRxTFlLS29BU1g5Y3pEV0FyZlpjLWU0aVpfRTFZQnlBVkZGWlBBN3ZKLVJWZkVCZ1hsTWlPMzJ1cDNsM1kxVWJ5Q1dYal9FWEVPbGhON3dtMjBYckV0N1lld1NISEUzc1FYSDEwbnJxVXFDSzAwcEdGdVJTYzBTUUdIN1M0OFlOSUhVY3Z4NEczVXFwQm0zM0JTZk5LdVZjTg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMipAFBVV95cUxQbWFsSmRxTFlLS29BU1g5Y3pEV0FyZlpjLWU0aVpfRTFZQnlBVkZGWlBBN3ZKLVJWZkVCZ1hsTWlPMzJ1cDNsM1kxVWJ5Q1dYal9FWEVPbGhON3dtMjBYckV0N1lld1NISEUzc1FYSDEwbnJxVXFDSzAwcEdGdVJTYzBTUUdIN1M0OFlOSUhVY3Z4NEczVXFwQm0zM0JTZk5LdVZjTg?oc=5)
+
+---
+
 ### [Youth with ADHD show weaker links between key brain networks at rest](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVW4tUU5VaGVFU2xZa0xwMWFOUEJYZFBpTDJiNlJGbFZQTkRXREdXT2tBWDhBZTQ2QnNpaTdfSTlTSU5jaFltT2JuaUt2bm5pZ3RTYTRwb09ja1B0VmVKbEhqdy1vWVVlV1FNcWlFcE9lY054RTM5d0JlV0JsczBKM2lNaFQ3SWxNYjZ5VVJzYnRIOUtodWZmTw?oc=5)
 
 2026-12-22 <span class="news-indication-tag">ADHD</span>
@@ -531,16 +541,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNz
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CZm5zVzlDOHVRSlhqeWNBUHREemtCQ1hvbHhzWlBQclRmODdaMzJIeTBGS3dGNW1RZ2NabWo4N1R4SXRZMV9kQ3NPSGhsWTk0eTdQMkxGMWlscmtu?oc=5)
-
----
-
-### [Nicky Hilton Says She Was ‘Reevaluated’ for ADHD 30 Years After Initial Diagnosis After Noticing Many Symptoms ‘Coming Back’](https://news.google.com/rss/articles/CBMihgFBVV95cUxNaV94czlmdENnTElSRG0xYXhHclNheXNKWDIwaERCMGlNVmV3SGF2ZVd3STBYcFFDdzhRYzV3S2dwWmtqaHE3UmtkYTNMczBIMEVnSkdGV0lJajZVR3p5VmlWY1I5SEFTVGlHUmIyZ2p3MENMYkZMTmZQMDRMbWpvY3RCQzA4QQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMihgFBVV95cUxNaV94czlmdENnTElSRG0xYXhHclNheXNKWDIwaERCMGlNVmV3SGF2ZVd3STBYcFFDdzhRYzV3S2dwWmtqaHE3UmtkYTNMczBIMEVnSkdGV0lJajZVR3p5VmlWY1I5SEFTVGlHUmIyZ2p3MENMYkZMTmZQMDRMbWpvY3RCQzA4QQ?oc=5)
 
 ---
 

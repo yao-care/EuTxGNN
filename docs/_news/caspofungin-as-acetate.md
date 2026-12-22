@@ -1,6 +1,6 @@
 ---
 layout: id_redirect
-permalink: /news/anagrelide-hydrochloride/
+permalink: /news/caspofungin-as-acetate/
 sitemap: false
 search_exclude: true
 nav_exclude: true

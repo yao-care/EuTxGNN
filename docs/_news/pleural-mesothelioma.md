@@ -3,7 +3,7 @@ layout: default
 title: "mesothelioma (pleural mesothelioma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about mesothelioma (pleural mesothelioma). 23 articles, 4 related drugs."
+description: "Health news about mesothelioma (pleural mesothelioma). 23 articles, 3 related drugs."
 permalink: /news/pleural-mesothelioma/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about mesothelioma (pleural mesothelioma)?">
-<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>23 news articles</strong> and 4 related drugs.
+<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>23 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">

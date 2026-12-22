@@ -3,7 +3,7 @@ layout: default
 title: "Migräne (migraine) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Migräne (migraine). 18 articles, 1 related drugs."
+description: "Health news about Migräne (migraine). 19 articles, 1 related drugs."
 permalink: /news/migraine/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Migräne (migraine)?">
-<strong>Migräne (migraine)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
+<strong>Migräne (migraine)</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “Migräne” and lists 
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [High-sensitivity C-reactive protein and ischemic stroke in young migraine patients: a case-control study](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVkw0R1d5Q3VrQW9CdExFeFlJcFBGMkQzT0VYaWhkT2pjb3V6VDFya3FHODRHODRWUElZd1l5alpBaXJEQ2lqTEdiWFo2MVZoaG5KY0VRdUVqQ2tsLVgw?oc=5)
+
+2026-12-22
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVkw0R1d5Q3VrQW9CdExFeFlJcFBGMkQzT0VYaWhkT2pjb3V6VDFya3FHODRHODRWUElZd1l5alpBaXJEQ2lqTEdiWFo2MVZoaG5KY0VRdUVqQ2tsLVgw?oc=5)
+
+---
 
 ### [Breakthrough in medicine: device created that relieves migraine pain without medication](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUW4xVE5tTF80czFfRzhVQTBnWkFFVHFXRmh1UktSQVk5VVFwRjNxS3NOZm1lOVdLY2ZjQXlWYnpkdUpGakxiVjllXy04OG1YQ1A3WU91NEw4Q2VfUjllZnBHYWxIZUg4NXh5czhDM0FyUmtHZGhrcEhVVVBZRUVLb29FaXBpN2JqWjZZUDgxR18wSmtlVlVVclJUbldGXzQ0NHZ3SnNleXY4bGJwQ25vUg?oc=5)
 

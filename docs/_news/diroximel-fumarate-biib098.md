@@ -1,6 +1,6 @@
 ---
 layout: id_redirect
-permalink: /news/dexrazoxane-hydrochloride/
+permalink: /news/diroximel-fumarate-biib098/
 sitemap: false
 search_exclude: true
 nav_exclude: true

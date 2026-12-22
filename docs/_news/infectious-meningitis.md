@@ -3,7 +3,7 @@ layout: default
 title: "meningitis (infectious meningitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about meningitis (infectious meningitis). 46 articles, 2 related drugs."
+description: "Health news about meningitis (infectious meningitis). 47 articles, 1 related drugs."
 permalink: /news/infectious-meningitis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about meningitis (infectious meningitis)?">
-<strong>meningitis (infectious meningitis)</strong> currently has <strong>46 news articles</strong> and 2 related drugs.
+<strong>meningitis (infectious meningitis)</strong> currently has <strong>47 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “meningitis” and list
 </ul>
 </div>
 
-## Related News (46)
+## Related News (47)
+
+### [Emmy H's story - Meningitis Now](https://news.google.com/rss/articles/CBMijAFBVV95cUxPUVpnSHZ5Yk1iTHRGMHFiR1RTZlctN3d0UFhEMWVSQU14bm9FcnB2NXVQWk5fbkxIX2Nqb2VtV0VfQXVqc2JRT3FLT0pZME5hY2tHZ1ZEb2I0ajRwQ3BjZFlWOGNkZEFFbllGaGFLVHZFRlJLRWNCdmFuekZRUEg3c0tWdC1ySTRrZ0VJVw?oc=5)
+
+2026-12-22
+
+Source: [Meningitis Now](https://news.google.com/rss/articles/CBMijAFBVV95cUxPUVpnSHZ5Yk1iTHRGMHFiR1RTZlctN3d0UFhEMWVSQU14bm9FcnB2NXVQWk5fbkxIX2Nqb2VtV0VfQXVqc2JRT3FLT0pZME5hY2tHZ1ZEb2I0ajRwQ3BjZFlWOGNkZEFFbllGaGFLVHZFRlJLRWNCdmFuekZRUEg3c0tWdC1ySTRrZ0VJVw?oc=5)
+
+---
 
 ### [WHO: Meningitis in Iraq does not constitute an epidemic » Iraqi News Agency - وكالة الانباء العراقية (واع)](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVnQyQ3hYbGtrN1pjcUZUTmpHWFg0a19fbTJUZDliQ3I2UFd0SThkMkxfQzBMMk50d1JrbEVnMFBleXNCRGQ5YmUxWG4zSkNRdzRjM0ozOEpzRElKMEhwWHFhRG9IUXFxNHVqWWZXcFhxVDhfSTRlRXRGQ1kwUHNaYWV6aU9mcE55cTJfbUdnSXkxWHc?oc=5)
 

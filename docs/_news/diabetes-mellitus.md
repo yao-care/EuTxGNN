@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "diabetes (diabetes mellitus) News"
+title: "diabete (diabetes mellitus) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 50 articles, 10 related drugs."
+description: "Health news about diabete (diabetes mellitus). 50 articles, 10 related drugs."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-22
 ---
 
-# diabetes (diabetes mellitus) News
+# diabete (diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 10 related drugs.
+<p class="key-answer" data-question="What news is there about diabete (diabetes mellitus)?">
+<strong>diabete (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “diabetes” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “diabete” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -36,11 +36,35 @@ This page brings together the latest health news about “diabetes” and lists 
 
 ## Related News (50)
 
+### [Le tre "V" dell'Istituto Superiore di Sanità per restare in salute durante le feste - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeHNMc2E4d3V4Y1VkSEhQWEFoUnNWUWtYa0hFckNOa0RZYmFNR2Z6dkxmZVdSeTRXeDlKX3JiRWJhTU1vVlVPRmFnRDdhWjA4UEwxQXJ4TWZaR0NwT01NbmllMjgwVmlDRUNPbjdNdHBrOVRPb25IdlhPN3ZqRm5hN0hOTUFHX1h1SnNPUUQ0bWhHWmJnTzRuMEl0X1BIY29qQ09rUHUxMHpJdWlfcEpydG1YNGUwVzRzN0gyNnBucHk1aExLUDRfXzhLamFBNXV6ZmlWczdETnlWdXd2ZHhIdtIB0gFBVV95cUxNbzNpVmtIYlZ4Sl8xbjROUGcwcnhjNkJUVUdFeS13YTQwWHVFMEpNNkt3elVycGZMNTA3S1E5TnRNMXhyb0NPT3haajhxZVQ4VzJRVzJQOUNYY2JpSThQalg4cm1OZGlxbGl4aHV5bkxqbmk2RFNwMjFyQ0ZVVk5HaWdYOUJVeWI0amhxVDMzX214WWhJTExCRFhsaW1Id3ZqUk9LdVRoUjY4SXRuLXhNQTg5OW9EaHEyVzl5UHlaRk95V1NvUWt1aEVyNldKTTNFV0E?oc=5)
+
+2026-12-22
+
+Source: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeHNMc2E4d3V4Y1VkSEhQWEFoUnNWUWtYa0hFckNOa0RZYmFNR2Z6dkxmZVdSeTRXeDlKX3JiRWJhTU1vVlVPRmFnRDdhWjA4UEwxQXJ4TWZaR0NwT01NbmllMjgwVmlDRUNPbjdNdHBrOVRPb25IdlhPN3ZqRm5hN0hOTUFHX1h1SnNPUUQ0bWhHWmJnTzRuMEl0X1BIY29qQ09rUHUxMHpJdWlfcEpydG1YNGUwVzRzN0gyNnBucHk1aExLUDRfXzhLamFBNXV6ZmlWczdETnlWdXd2ZHhIdtIB0gFBVV95cUxNbzNpVmtIYlZ4Sl8xbjROUGcwcnhjNkJUVUdFeS13YTQwWHVFMEpNNkt3elVycGZMNTA3S1E5TnRNMXhyb0NPT3haajhxZVQ4VzJRVzJQOUNYY2JpSThQalg4cm1OZGlxbGl4aHV5bkxqbmk2RFNwMjFyQ0ZVVk5HaWdYOUJVeWI0amhxVDMzX214WWhJTExCRFhsaW1Id3ZqUk9LdVRoUjY4SXRuLXhNQTg5OW9EaHEyVzl5UHlaRk95V1NvUWt1aEVyNldKTTNFV0E?oc=5)
+
+---
+
+### [Typ-1-Diabetes: Gestörter Lipidstoffwechsel könnte Betazellverlust begünstigen - Biermann Medizin](https://news.google.com/rss/articles/CBMirgFBVV95cUxNd0xMTFBqSFk2QzRGcHlUUVBWclAzOS1aNmptSXFicjJrcUVrWnltNndJZ0JwNDlNUlRIRUV0Xy1hUUtRUlpZREtqc0RWMUhxNnFuQXlKbjdFRVp1TllqVDhfa2JyZXdha3R4eHpJZ1UzM25nSFI4aGxEc0ZZX2p1MGxZUjRrcU5fVVdyYjFNNU1mS3JDVTVQZExVb3hmRmJ4WmRicEhCQ21TQUlZREE?oc=5)
+
+2026-12-22
+
+Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMirgFBVV95cUxNd0xMTFBqSFk2QzRGcHlUUVBWclAzOS1aNmptSXFicjJrcUVrWnltNndJZ0JwNDlNUlRIRUV0Xy1hUUtRUlpZREtqc0RWMUhxNnFuQXlKbjdFRVp1TllqVDhfa2JyZXdha3R4eHpJZ1UzM25nSFI4aGxEc0ZZX2p1MGxZUjRrcU5fVVdyYjFNNU1mS3JDVTVQZExVb3hmRmJ4WmRicEhCQ21TQUlZREE?oc=5)
+
+---
+
 ### [Las farmacias de Madrid impulsan la vacunación contra la gripe entre pacientes con diabetes y enfermedades respiratorias - Libertad Digital](https://news.google.com/rss/articles/CBMijwJBVV95cUxOVV9mZG5aazZDZ1lwdFNCNUYyS292ZGhLa0x2bW1CbVVYQWVKczRPbjJINWhHRjVGcm00MG5yYmhFYlNxOGZrOEtOWkpBelFFWjdHc3lPUFotakdOQmk4S2stYVNSdFBtSzl0QVJHRjhENnZ4bmt2R0hKeFBvQktyWllRVnQtT3d1bkp5OUNOOGZnTmxWa0FBeUQweUJ6aUpmUDNxQkpTZU9ma3dVRGg3LTFkeV9mczZ5c2RNUGRveTQ1Y2pQZ3M1MVlsY0o3bHE4MENZbWFVZDRhVWxCWnlFTFpoLThtdUl4TjhuakRSQk1QVkdTZDBNVmFQZ19XR01OVlo5R3c5VVpjVkhkU3Yw?oc=5)
 
 2026-12-22
 
 Source: [Libertad Digital](https://news.google.com/rss/articles/CBMijwJBVV95cUxOVV9mZG5aazZDZ1lwdFNCNUYyS292ZGhLa0x2bW1CbVVYQWVKczRPbjJINWhHRjVGcm00MG5yYmhFYlNxOGZrOEtOWkpBelFFWjdHc3lPUFotakdOQmk4S2stYVNSdFBtSzl0QVJHRjhENnZ4bmt2R0hKeFBvQktyWllRVnQtT3d1bkp5OUNOOGZnTmxWa0FBeUQweUJ6aUpmUDNxQkpTZU9ma3dVRGg3LTFkeV9mczZ5c2RNUGRveTQ1Y2pQZ3M1MVlsY0o3bHE4MENZbWFVZDRhVWxCWnlFTFpoLThtdUl4TjhuakRSQk1QVkdTZDBNVmFQZ19XR01OVlo5R3c5VVpjVkhkU3Yw?oc=5)
+
+---
+
+### [Diabete, la retina parte del sistema nervoso: la salute dell'occhio specchio di quella del cervello](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNGEwVVFicW5MODNuRkJwdGFnSlRrSHNHaU5tdG13UEp1ZV84WnpCbTNSRkdmUHpoZE5nRmFiY0V5U2RELTB4RmM0Mlp3aWxwM2QwcTNBVlZLLVR4dElYWk9kR21VdWJJUjdFMVlHUHF0NWdYTmUzVU1USkhTdjhLOV9TY2I3OHI4bndBdWZtYW9mcTRVaWE3cGVoeFVLczJhMzlhR2ZraVpudTlRNlczUC1YUV84aTh3eWlpdWM1V0VMLTlUMEtsZmJwbFU4ekxwRC1EbGk2MTJGbm10OTd1VWln?oc=5)
+
+2026-12-21
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNGEwVVFicW5MODNuRkJwdGFnSlRrSHNHaU5tdG13UEp1ZV84WnpCbTNSRkdmUHpoZE5nRmFiY0V5U2RELTB4RmM0Mlp3aWxwM2QwcTNBVlZLLVR4dElYWk9kR21VdWJJUjdFMVlHUHF0NWdYTmUzVU1USkhTdjhLOV9TY2I3OHI4bndBdWZtYW9mcTRVaWE3cGVoeFVLczJhMzlhR2ZraVpudTlRNlczUC1YUV84aTh3eWlpdWM1V0VMLTlUMEtsZmJwbFU4ekxwRC1EbGk2MTJGbm10OTd1VWln?oc=5)
 
 ---
 
@@ -57,6 +81,14 @@ Source: [Grazia](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVU01R2dhYT
 2026-12-21
 
 Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmVBTHhydDJqbmF1TUNxQllJdUd5Z0hMMGxpWS1qaGdYODQ0cXBUaV9nOFdSamc2ODNULXJYd3lWT25Xa0Z1d1oydXNYeUpwOWNSc2hINU9tVHRJY2lTLVBSZWdKVjNzN3lpeWF1YmZEYkNqVzI5MzcyRVUwR3dmSnBMUXNuVW15ZnMzanJyTVBnRmZT?oc=5)
+
+---
+
+### [Zimt macht Weihnachten lecker – gegen Diabetes hilft er laut Studien aber nicht](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZVBhNUsyaGhKUm1nZXZveDlFMGZmYkU4d013V1hUTEdRRnNSN2VsUHhOS092c0E1bEpyaHFqdTk1VjRsekpfT0szblVBZmJXSzRXZk5KZ1RPdTZlTkI4YjdLR1FDWElxaEQ5dDdiUllEeEZxSlRWM2lLdGJCV1BsWFZZNEZpYVVycnJHdThhd25JRWFmelVQMzgwRmlOUVRwOG9DU2UzcmhJRlF1ckxUMDNHZEpnb3Z6Q01RM3Vfc1ViYjUxelJxbzB1NUlIeGFMWnR1WlFZM3ZCeFRuOEZKaTZQaUZFRTVMWER2WUczNVJkZXdINmc?oc=5)
+
+2026-12-21
+
+Source: [CHIP](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZVBhNUsyaGhKUm1nZXZveDlFMGZmYkU4d013V1hUTEdRRnNSN2VsUHhOS092c0E1bEpyaHFqdTk1VjRsekpfT0szblVBZmJXSzRXZk5KZ1RPdTZlTkI4YjdLR1FDWElxaEQ5dDdiUllEeEZxSlRWM2lLdGJCV1BsWFZZNEZpYVVycnJHdThhd25JRWFmelVQMzgwRmlOUVRwOG9DU2UzcmhJRlF1ckxUMDNHZEpnb3Z6Q01RM3Vfc1ViYjUxelJxbzB1NUlIeGFMWnR1WlFZM3ZCeFRuOEZKaTZQaUZFRTVMWER2WUczNVJkZXdINmc?oc=5)
 
 ---
 
@@ -276,14 +308,6 @@ Source: [Sanità Informazione](https://news.google.com/rss/articles/CBMisgFBVV95
 
 ---
 
-### [Per dimagrire ora ci sono anche le "calamite": come funziona l'anastomosi magnetica - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQb0lfellmMTRkVDFlLS1URlRIYXE4a3J4eDdCeElLUzhvNzZCMTlrLUtjVUUzeW1lQ2xaSHhzcTlWaW9VdmJsb05fbVoyVE9YR255YVE4bzBzUjhxVkNURVZnWnRSZFp6X25MMlNrbTNoLU9HVmxJMHRFcVhBb0lfcUxnSEprVVVhZl9sM2F5aXBDQ0FxNUY3aU9Nak05YWZnWVJjUnEyMTMxd0I1SWp3MTZydkI1aVktU3BVUXVIODZ5aWNnZl9nT0tVU2tPdDdxNFQ2MWJqQVhKV1E3ZUFhdjFhSGR2cXB1a3pjR1JNU1lyU0I4amfSAb4BQVVfeXFMT0ZqYVI4Z09zWjRwUjV3MzJuS1FZSUV0VFR5RFpTMV9CaGxIRUNzTEEyVW80ZUdYZnlrdGoyNjFLUTFKdllCaE5YSFQ0cUR6SjA5akRMOS1LYS1PZ2RXb0YtdDVMSVdxeTdTMUlNaERmaEFFQl9WOTEtTDBOYkNaYTRRQzNHcE5OOWhiSi1LLV84am50SkY3UXpvSWEtZkVGRWhqc2JVUlhCSHBzbE5XZVlKNzRZUzVrVk1tY2I1Zw?oc=5)
-
-2026-12-16
-
-Source: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQb0lfellmMTRkVDFlLS1URlRIYXE4a3J4eDdCeElLUzhvNzZCMTlrLUtjVUUzeW1lQ2xaSHhzcTlWaW9VdmJsb05fbVoyVE9YR255YVE4bzBzUjhxVkNURVZnWnRSZFp6X25MMlNrbTNoLU9HVmxJMHRFcVhBb0lfcUxnSEprVVVhZl9sM2F5aXBDQ0FxNUY3aU9Nak05YWZnWVJjUnEyMTMxd0I1SWp3MTZydkI1aVktU3BVUXVIODZ5aWNnZl9nT0tVU2tPdDdxNFQ2MWJqQVhKV1E3ZUFhdjFhSGR2cXB1a3pjR1JNU1lyU0I4amfSAb4BQVVfeXFMT0ZqYVI4Z09zWjRwUjV3MzJuS1FZSUV0VFR5RFpTMV9CaGxIRUNzTEEyVW80ZUdYZnlrdGoyNjFLUTFKdllCaE5YSFQ0cUR6SjA5akRMOS1LYS1PZ2RXb0YtdDVMSVdxeTdTMUlNaERmaEFFQl9WOTEtTDBOYkNaYTRRQzNHcE5OOWhiSi1LLV84am50SkY3UXpvSWEtZkVGRWhqc2JVUlhCSHBzbE5XZVlKNzRZUzVrVk1tY2I1Zw?oc=5)
-
----
-
 ### [5 einfache Gewohnheiten, die helfen, den Blutzucker zu kontrollieren und Diabetes vorzubeugen.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQc1VoUEdobGpSV0g4dmhIYkxTcnROMGNPaDRkOURrVVF3QnQxdnMwR01TdVFXVWU4LV8zWEYtcjNnNl9keHFIMlNfVWQ4Y1NJVkkwSkxVMmtfaXJiX0NDTmk5a25PZ19lSkpzbW52OHdUREt5Szg0UEU0amUtRklOTjNJcXhERDRxQ2NnbTN2MTBVbV9uN0hlaHlyQQ?oc=5)
 
 2026-12-16
@@ -409,30 +433,6 @@ Source: [Centro de Investigación Biomédica en Red (CIBER)](https://news.google
 2026-12-14
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeUZaTi1HY05yQ0NDcDNXMm01a05ab0lnWlZpcUkxZHhoc19jbFNtX3F5d2p2SFhBQnE5d09FWE1BTGFEbTk0VW1yNWREUGFySGo0WTRqTmV4dFY3NC03OUhzWkJPb3R3RVd3MTBGbVdXWUdEZDJXOFNzQ2xXS3MyU0ZQX1RnVVg0TjBZQW1UZ2c?oc=5)
-
----
-
-### [Plant-based diets with different food processing levels and cardiovascular disease, type 2 diabetes, and death - Oxford Academic](https://news.google.com/rss/articles/CBMikgFBVV95cUxPYkd6UTVfNjI0Ujh1RklRSzFUVUlJc1c3bTdsUk1DSTd2bTYyaTV0V1hDcXdpbmQ0ajZGQnpRN1BUbEFBR2xMQkFHNjdPYVVBYWVVTXJxNDRCQ3p2Q0hEc3ZOOU93U2dFaENjV3VON2RKU2p2Wmh2Tmh3SThjNmZsVVRWbmFxamVQdmRZVWZlSGxKZw?oc=5)
-
-2026-12-14
-
-Source: [Oxford Academic](https://news.google.com/rss/articles/CBMikgFBVV95cUxPYkd6UTVfNjI0Ujh1RklRSzFUVUlJc1c3bTdsUk1DSTd2bTYyaTV0V1hDcXdpbmQ0ajZGQnpRN1BUbEFBR2xMQkFHNjdPYVVBYWVVTXJxNDRCQ3p2Q0hEc3ZOOU93U2dFaENjV3VON2RKU2p2Wmh2Tmh3SThjNmZsVVRWbmFxamVQdmRZVWZlSGxKZw?oc=5)
-
----
-
-### [Diabete, la malattia silenziosa che colpisce sempre più giovani: cosa sapere prima che sia tardi](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdTRGU3dJTnZWWFotc0pSY3pNaG9QOW1NeVJTNlN4M1VPT2pBUkpkYzVfRjl0WUIwQUJ4VVJETnBTanJIRlVzSzVUVG1aWHhCY25XU0VIVFZwSGhqZ0dKc0RIN2JnNk5iUG1jbzIxdkc4VVZVb0IzWEZFV0Q3NVVXTHV2VkM1dFdURnJaWm9UckhGM3BIeWpTSjhCVi16SG12UTVhcERn?oc=5)
-
-2026-12-14
-
-Source: [BolognaToday](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdTRGU3dJTnZWWFotc0pSY3pNaG9QOW1NeVJTNlN4M1VPT2pBUkpkYzVfRjl0WUIwQUJ4VVJETnBTanJIRlVzSzVUVG1aWHhCY25XU0VIVFZwSGhqZ0dKc0RIN2JnNk5iUG1jbzIxdkc4VVZVb0IzWEZFV0Q3NVVXTHV2VkM1dFdURnJaWm9UckhGM3BIeWpTSjhCVi16SG12UTVhcERn?oc=5)
-
----
-
-### [CAR-T prodotte direttamente nell'organismo: la nuova frontiera contro mieloma e diabete di tipo 1](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUEN1NWpmd2kzMVRNQ1hUV2t4czYyNWhzLUhxTEhCLXEzTW85UGVEbThwSndxS3RQYmNucnFabTBzYXFTWmh5M0RVZUNodmMwRWdIc1VKS2ZuWGZMZzVYdldTQzhXU1ZkMmMxbkpsaGo0N2JsT1IzSlJsOEpjTWRxaXJqMHg0X3Fva0ZoQjc2TnJBa1ZuTExNc1ByVjcxZXBCSUpwOElkSHl2eDJHeTJkWUd3TC1pQVJpQlBsM2tJcTBmbzZCQVNyazkwczVGTjltYXh2OVhCeWhEaS1BVklIT1R4ZEEzQ21Ha0xIaw?oc=5)
-
-2026-12-13
-
-Source: [Mondosanità](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUEN1NWpmd2kzMVRNQ1hUV2t4czYyNWhzLUhxTEhCLXEzTW85UGVEbThwSndxS3RQYmNucnFabTBzYXFTWmh5M0RVZUNodmMwRWdIc1VKS2ZuWGZMZzVYdldTQzhXU1ZkMmMxbkpsaGo0N2JsT1IzSlJsOEpjTWRxaXJqMHg0X3Fva0ZoQjc2TnJBa1ZuTExNc1ByVjcxZXBCSUpwOElkSHl2eDJHeTJkWUd3TC1pQVJpQlBsM2tJcTBmbzZCQVNyazkwczVGTjltYXh2OVhCeWhEaS1BVklIT1R4ZEEzQ21Ha0xIaw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Simvastatin. 5 predicted indications."
 permalink: /news/simvastatin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Simvastatin News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Simvastatin with the latest 
 </div>
 
 ## Related News (50)
+
+### [Addio all’infettivologo Carlo Contini, luminare sardo in prima linea contro l’Aids - La Nuova Sardegna](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeDZQVHhmb2NVRV9yZ0VYb2RzbnR1dDBwc0dvOTFXb1BSdzZQaUg3N2FxUlZxQVZrUEtEOWEzWUVrWTJiSTQzLUhKN3RLVXBkcFRtNUtBd1ZnLWtxdGdGNXZHWkQ4YjVIc3F5RUZESU5IZ192MzFTRk4yWFJuWkdiRGpuOTZXaUUzeDVTTGhzbHI3REtKSThiYmlvaDl0M2NUR3U4MHI1NE1lUnhOdlVpNF9zdHhmX1huM09hR3AzZHY3aVVCSFRuVk9ScUJmMDBMdnA4NlFtLXA3WU85ZnN1Y0ViMjBSYmY2Nlo0eg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [La Nuova Sardegna](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeDZQVHhmb2NVRV9yZ0VYb2RzbnR1dDBwc0dvOTFXb1BSdzZQaUg3N2FxUlZxQVZrUEtEOWEzWUVrWTJiSTQzLUhKN3RLVXBkcFRtNUtBd1ZnLWtxdGdGNXZHWkQ4YjVIc3F5RUZESU5IZ192MzFTRk4yWFJuWkdiRGpuOTZXaUUzeDVTTGhzbHI3REtKSThiYmlvaDl0M2NUR3U4MHI1NE1lUnhOdlVpNF9zdHhmX1huM09hR3AzZHY3aVVCSFRuVk9ScUJmMDBMdnA4NlFtLXA3WU85ZnN1Y0ViMjBSYmY2Nlo0eg?oc=5)
+
+---
 
 ### [NHS fruit juice warning to millions on statins, amlodipine and anxiety meds in UK - Daily Express](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVR6Ym5PT0RpdXR6YVcyWkNXNi1QM29SMXhPYWFBMHJ4dzdOVEtiaEdWY1BGd0h1SFBkYlN1ekxmVzNJNkNaSUlKdm9fLUdpRXF3dm9HY0hod29JZy10Y0pKZWh4UTRLRVZ3eVE1azdHYmRKNVJ5Q1JXMldZSTdYdVEwWTJrTWdqZlZPWtIBkgFBVV95cUxQWHlwTUVkbmd0UWtIRmFyaU1JYnFJUV9WWGhGM1F4SnBySWdhOFZzREZZY3hpUlNvYi15M2JLQ3N4bEcwMUpDRHJpR01LYmhSSHFiQnNxNDZSV3VEZjlEYTBfTHA3dEZHWU1UZmJpZmkyT0xNNkJWRW9oWDM4NFhORE5lM0pMYXU2aGd4QWV4ZThuQQ?oc=5)
 
@@ -526,16 +536,6 @@ Source: [HÖRZU](https://news.google.com/rss/articles/CBMiswFBVV95cUxPWjNDaFY3R2
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Statista](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWEFXS0VZZERHMXVFSmtvcm1QTF81Z2hHcnlmVGZjLVRvOThLdzdpWnAyZG5HNy14VlZ5VE9BWVBmX1ZhNk9YNTc5M29aYlRMM3ZvQjBJZXhvZjhYd2JsY3RuVTJ1OVpaeldZUUkxQnFOTWo3SnpLWkRpdlloN0VzN09GLWdoaFpiajdrWGJqZk5OZ3BMNkRvV1laelM?oc=5)
-
----
-
-### [alpha-thema: Aids: Aids und die 80er - Wie lebte mein queerer Onkel Fred? | BR.de](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ2dJdVd0QTNpSmNnRkl5aWtPUUZTaDZTVVgtdVRrVnZkR1A0U3ZiTmNxNnVvSlo0eWZnaVVTbExLODdodmlQc1ZnT3hoaW1rVVVFWUs2Zkt1Z1l5RzJINUZGa3BveUNTNi1vVWJPeklkbXNoOXY1bTIxSmpZczBkNmQ1ZEZjY3c?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [BR](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ2dJdVd0QTNpSmNnRkl5aWtPUUZTaDZTVVgtdVRrVnZkR1A0U3ZiTmNxNnVvSlo0eWZnaVVTbExLODdodmlQc1ZnT3hoaW1rVVVFWUs2Zkt1Z1l5RzJINUZGa3BveUNTNi1vVWJPeklkbXNoOXY1bTIxSmpZczBkNmQ1ZEZjY3c?oc=5)
 
 ---
 

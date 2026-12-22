@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Entecavir with the latest he
 
 ## Related News (50)
 
+### [Addio all’infettivologo Carlo Contini, luminare sardo in prima linea contro l’Aids - La Nuova Sardegna](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeDZQVHhmb2NVRV9yZ0VYb2RzbnR1dDBwc0dvOTFXb1BSdzZQaUg3N2FxUlZxQVZrUEtEOWEzWUVrWTJiSTQzLUhKN3RLVXBkcFRtNUtBd1ZnLWtxdGdGNXZHWkQ4YjVIc3F5RUZESU5IZ192MzFTRk4yWFJuWkdiRGpuOTZXaUUzeDVTTGhzbHI3REtKSThiYmlvaDl0M2NUR3U4MHI1NE1lUnhOdlVpNF9zdHhmX1huM09hR3AzZHY3aVVCSFRuVk9ScUJmMDBMdnA4NlFtLXA3WU85ZnN1Y0ViMjBSYmY2Nlo0eg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [La Nuova Sardegna](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeDZQVHhmb2NVRV9yZ0VYb2RzbnR1dDBwc0dvOTFXb1BSdzZQaUg3N2FxUlZxQVZrUEtEOWEzWUVrWTJiSTQzLUhKN3RLVXBkcFRtNUtBd1ZnLWtxdGdGNXZHWkQ4YjVIc3F5RUZESU5IZ192MzFTRk4yWFJuWkdiRGpuOTZXaUUzeDVTTGhzbHI3REtKSThiYmlvaDl0M2NUR3U4MHI1NE1lUnhOdlVpNF9zdHhmX1huM09hR3AzZHY3aVVCSFRuVk9ScUJmMDBMdnA4NlFtLXA3WU85ZnN1Y0ViMjBSYmY2Nlo0eg?oc=5)
+
+---
+
 ### [Plus d'un million de morts par an : ce médicament rend le virus de l'hépatite B indétectable chez 1 patient sur 5 - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi8wFBVV95cUxORzhJX1dPUHpnamVqSF95dFdWNkluUVpXQ2xvM01aX0h6a1VrS1NzN2RUalFsVG5qVnRhRU5JM2JKdEdlVHpqN0xRTGlqLUhNMTNSV3NXeEZvQ2N5cUcxSm5ZUFpfQ2lvRHNmWlo4RG1ySUtZVVNzeERYanhsaV9lWl8zZXBJZmpBQjdna1Fzak0yOHpHRzdoWDYySno4VTZpaDBBdkhIRUdNV3A5RElxSmUxdFRZS2tMSHRIN1AtNmZhV2lNaEtxYzJzeWVoWGJtUnJTVW5nS2E5T1lhQ0dja0lmTTVZMXFvWng3MHVOZVptaG8?oc=5)
 
 2026-12-21 <span class="news-indication-tag">hépatite</span>
@@ -530,16 +540,6 @@ Source: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi5gFBV
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [www.info.gov.hk](https://news.google.com/rss/articles/CBMickFVX3lxTE5nbzRMTU51QXVqR0JCUUNDaTdXYndjX2pDRUlQTWEtMFRHN2d6T19jMXlOTFdnc3NoWWtMZm9vMlpYSkJsRU9ZN3VkUjZxMVBFN1B5RjdWUGlwXzhJRnVNRXFoUHNoMi0wejNtRmJ3X185dw?oc=5)
-
----
-
-### [Hong Kong Reports Fifth Human Case Of Rat Hepatitis E Virus This Year; Here's What We Know - Times Now](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU1NMNU8tcWx4cUh3YzBCTE1kRms4emNBQ3ZCWXpSaGtFOWpRR3lud0FfT3JHaVBSMW5jYk1xS1RualhqWnAyN240NFcyWEdiUDR6enJINmpzWk9HMmRJUWtBYi14bDE2MENOeWJUSGtrX3liSmktaGJkTndWZ2xtME5jbVJfdmllV015dUVwM0dKVV85MXpvVDk2ajB0eVoxN2QxRmJUNjJRcnlEM3paQUdvaHVsYUZoTkdfYnRRRTlhX0M0MmZlbFhSeTNZamxlRWpZSS1XMWVHZ9IB3wFBVV95cUxPYThYYkFuUi1tYzNLQi1McDd1VHJwdGp1eGUxRnFvcm5FcmJyRUFTc25kSWJTWl9jdm5JNk9jZ25sS1BfZGpqdEd4eUlQU291d29CSVdXSWxLSUJ5c2w5WUZoektENlltSkUwaW9vb20wZHFRTkRnd1hOcUdjenA1bnVUcVAtQW9aYjdidVpkamJsX29yQnM5YVFtd2J1SGVIN0N3ZnF6QVpveVZhYXc1aEdqMGlmaGhSR19zbGQxNDhuT3ZfbDFuZlJNbWljVXNhQ3l4aFdWdDZLMDhyWFJN?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Times Now](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU1NMNU8tcWx4cUh3YzBCTE1kRms4emNBQ3ZCWXpSaGtFOWpRR3lud0FfT3JHaVBSMW5jYk1xS1RualhqWnAyN240NFcyWEdiUDR6enJINmpzWk9HMmRJUWtBYi14bDE2MENOeWJUSGtrX3liSmktaGJkTndWZ2xtME5jbVJfdmllV015dUVwM0dKVV85MXpvVDk2ajB0eVoxN2QxRmJUNjJRcnlEM3paQUdvaHVsYUZoTkdfYnRRRTlhX0M0MmZlbFhSeTNZamxlRWpZSS1XMWVHZ9IB3wFBVV95cUxPYThYYkFuUi1tYzNLQi1McDd1VHJwdGp1eGUxRnFvcm5FcmJyRUFTc25kSWJTWl9jdm5JNk9jZ25sS1BfZGpqdEd4eUlQU291d29CSVdXSWxLSUJ5c2w5WUZoektENlltSkUwaW9vb20wZHFRTkRnd1hOcUdjenA1bnVUcVAtQW9aYjdidVpkamJsX29yQnM5YVFtd2J1SGVIN0N3ZnF6QVpveVZhYXc1aEdqMGlmaGhSR19zbGQxNDhuT3ZfbDFuZlJNbWljVXNhQ3l4aFdWdDZLMDhyWFJN?oc=5)
 
 ---
 

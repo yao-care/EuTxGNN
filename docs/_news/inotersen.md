@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Inotersen with the latest he
 
 ## Related News (50)
 
+### [Emmy H's story - Meningitis Now](https://news.google.com/rss/articles/CBMijAFBVV95cUxPUVpnSHZ5Yk1iTHRGMHFiR1RTZlctN3d0UFhEMWVSQU14bm9FcnB2NXVQWk5fbkxIX2Nqb2VtV0VfQXVqc2JRT3FLT0pZME5hY2tHZ1ZEb2I0ajRwQ3BjZFlWOGNkZEFFbllGaGFLVHZFRlJLRWNCdmFuekZRUEg3c0tWdC1ySTRrZ0VJVw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [Meningitis Now](https://news.google.com/rss/articles/CBMijAFBVV95cUxPUVpnSHZ5Yk1iTHRGMHFiR1RTZlctN3d0UFhEMWVSQU14bm9FcnB2NXVQWk5fbkxIX2Nqb2VtV0VfQXVqc2JRT3FLT0pZME5hY2tHZ1ZEb2I0ajRwQ3BjZFlWOGNkZEFFbllGaGFLVHZFRlJLRWNCdmFuekZRUEg3c0tWdC1ySTRrZ0VJVw?oc=5)
+
+---
+
 ### [Casadei out two months with appendicitis at FC Annecy - Tu Futbolero](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbm9Ka1lMNEROSTlmQXAyY0J2eHhtZzUwSEZNbjhBNU83QmlkeExnYVFEcVMwVXBLY3dvOFlPTmJhcnVudEYwVTh2OUN4bWhFUk02VE0ycUhqQ0JmVzVhQkstRV9CelpfQi1xcDdmTF9RSHNRZ25SbURjQWJYMVFSOFNmeXE5UDZZR1ZvOURZd0xkVmRVZEhaaVBTb1g?oc=5)
 
 2026-12-20 <span class="news-indication-tag">appendicitis</span>
@@ -541,16 +551,6 @@ Source: [Pajhwok Afghan News](https://news.google.com/rss/articles/CBMikAFBVV95c
 <span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVXNrS3FtcU1IQm9QTzRvX3dmeDMza2NPRnBCVEVyajdQTXkwemZMd3pNcmVQSUwyaHVsaDNWWHNROWxWaWV0Sl9GOXVqdTdFZWQ0NEltSHN5aTJBZlBPa1RiZVZZQ2F4TEVaZ3c4QlFVTHlHLTQxNXJld3IwUWR1NnlBZXg3b3NxWDQ1X2RCaTBfRWtjZGwyR1UyUFhFM0dOUG1jajRTR1dCUG01TlB1Tnpnamg?oc=5)
-
----
-
-### [WHO Warns of Fourfold Increase in Suspected Cases of Meningitis in Gaza Palestine](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9HRVdWVDBVeEdHYl85TFcwaXplNjVGRmk4VDBsMFA5bGpEelFwTjYtcXlieTBTWTByTWpJbm5QajVWZlk?oc=5)
-
-2026-12-05 <span class="news-indication-tag">meningitis</span>
-
-<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
-
-Source: [VOI.ID](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9HRVdWVDBVeEdHYl85TFcwaXplNjVGRmk4VDBsMFA5bGpEelFwTjYtcXlieTBTWTByTWpJbm5QajVWZlk?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Darolutamide. 3 predicted indications."
 permalink: /news/darolutamide/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Darolutamide News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Darolutamide with the latest
 </div>
 
 ## Related News (50)
+
+### [Addio all’infettivologo Carlo Contini, luminare sardo in prima linea contro l’Aids - La Nuova Sardegna](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeDZQVHhmb2NVRV9yZ0VYb2RzbnR1dDBwc0dvOTFXb1BSdzZQaUg3N2FxUlZxQVZrUEtEOWEzWUVrWTJiSTQzLUhKN3RLVXBkcFRtNUtBd1ZnLWtxdGdGNXZHWkQ4YjVIc3F5RUZESU5IZ192MzFTRk4yWFJuWkdiRGpuOTZXaUUzeDVTTGhzbHI3REtKSThiYmlvaDl0M2NUR3U4MHI1NE1lUnhOdlVpNF9zdHhmX1huM09hR3AzZHY3aVVCSFRuVk9ScUJmMDBMdnA4NlFtLXA3WU85ZnN1Y0ViMjBSYmY2Nlo0eg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [La Nuova Sardegna](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeDZQVHhmb2NVRV9yZ0VYb2RzbnR1dDBwc0dvOTFXb1BSdzZQaUg3N2FxUlZxQVZrUEtEOWEzWUVrWTJiSTQzLUhKN3RLVXBkcFRtNUtBd1ZnLWtxdGdGNXZHWkQ4YjVIc3F5RUZESU5IZ192MzFTRk4yWFJuWkdiRGpuOTZXaUUzeDVTTGhzbHI3REtKSThiYmlvaDl0M2NUR3U4MHI1NE1lUnhOdlVpNF9zdHhmX1huM09hR3AzZHY3aVVCSFRuVk9ScUJmMDBMdnA4NlFtLXA3WU85ZnN1Y0ViMjBSYmY2Nlo0eg?oc=5)
+
+---
 
 ### [How did Festus Mogae respond to the HIV/AIDS epidemic in Botswana?](https://news.google.com/rss/articles/CBMiowFBVV95cUxOcnVKZUMxZFhucEVSQllBek9BdEhmb0NzeHZJTTFOR1BEa0ZCZXFJczRPb05nTlg0MkQyS2REN0Vtai1kVGRjRVFPTHVFcnM1NXZreXFmanpPdzBrNDhNX090Y0c5NEdhNmVWTDNYS0pzRVhTaVE3MkhYVmRWUlh3MmthVzhNTWgyREp5U0VoSWlFUkgxaWltSlNOYnNocGV3ay04?oc=5)
 
@@ -524,16 +534,6 @@ Source: [HÖRZU](https://news.google.com/rss/articles/CBMiswFBVV95cUxPWjNDaFY3R2
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Statista](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWEFXS0VZZERHMXVFSmtvcm1QTF81Z2hHcnlmVGZjLVRvOThLdzdpWnAyZG5HNy14VlZ5VE9BWVBmX1ZhNk9YNTc5M29aYlRMM3ZvQjBJZXhvZjhYd2JsY3RuVTJ1OVpaeldZUUkxQnFOTWo3SnpLWkRpdlloN0VzN09GLWdoaFpiajdrWGJqZk5OZ3BMNkRvV1laelM?oc=5)
-
----
-
-### [alpha-thema: Aids: Aids und die 80er - Wie lebte mein queerer Onkel Fred? | BR.de](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ2dJdVd0QTNpSmNnRkl5aWtPUUZTaDZTVVgtdVRrVnZkR1A0U3ZiTmNxNnVvSlo0eWZnaVVTbExLODdodmlQc1ZnT3hoaW1rVVVFWUs2Zkt1Z1l5RzJINUZGa3BveUNTNi1vVWJPeklkbXNoOXY1bTIxSmpZczBkNmQ1ZEZjY3c?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [BR](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ2dJdVd0QTNpSmNnRkl5aWtPUUZTaDZTVVgtdVRrVnZkR1A0U3ZiTmNxNnVvSlo0eWZnaVVTbExLODdodmlQc1ZnT3hoaW1rVVVFWUs2Zkt1Z1l5RzJINUZGa3BveUNTNi1vVWJPeklkbXNoOXY1bTIxSmpZczBkNmQ1ZEZjY3c?oc=5)
 
 ---
 

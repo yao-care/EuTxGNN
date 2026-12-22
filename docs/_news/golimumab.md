@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Golimumab. 2 predicted indications."
 permalink: /news/golimumab/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Golimumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Golimumab?">
-<strong>Golimumab</strong> currently has <strong>38 news articles</strong>, with 2 predicted indications.
+<strong>Golimumab</strong> currently has <strong>37 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Golimumab with the latest he
 <p><a href="{{ '/drugs/golimumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (37)
 
 ### [TV Chosun Examines Arthritis Risks and Joint Health](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWERnOVpmZXQwdHdueTdoY2dyRFVPb1oyR2t0Rk91aF96dktZRllwSXdWbjRUVi1EUnVraVdSQkR4OTBpLUhpbnNTbU45NE9yVDZnaFFrVFNXLVh3bi1hRVpfeFc2dFhSTTYtOHBDc3BydzBjSVVSWDc2ek9ESm1mVjBLRU1oUkRrVU1KSlFn?oc=5)
 
@@ -403,16 +403,6 @@ Source: [Tv2000](https://news.google.com/rss/articles/CBMivgFBVV95cUxQUnMyWGhETE
 <span class="news-basis">Link: “arthritis” → original (approved) indication</span>
 
 Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMilgJBVV95cUxQMTU5ajJSVm1nVERlTTNhbWJId1FIT0NjM0pSNlFhZDVjNTVFSDM4Z3pfUmwxQ1VLZTdNNUJoQU1tZFY0LXhOZFJpVmo2ak4yRTJsZ0dxQzZId2w3Sm5JQW1Oc0gyV0Ffb3o0U3NibWppajd6bEd5T2tLNG5PNzZrUjcxMTMySlhPT2p3ZHphbXp2SlloV1ZOOUZBVHlGX1dJMHc2UVRGcTlxY3JNN1NHSWZTZ2ZQb3Z3QnFiVW1xYWZPb0xDVm1icG5ZdEM3N19NdGpCUE5tclZ5alBxS3JMck5hQTY0aUdVRkMzVHI0OXIwa3dpSFBES0RzQjZnWG92Si1WcGZaWnA4dk11SHE1Tm5BX21lZw?oc=5)
-
----
-
-### [Millions Turn to Turmeric for Joint Pain. Does It Really Work?](https://news.google.com/rss/articles/CBMijwFBVV95cUxNd0tIR3dZZXFTZXljR0hpVXU2TW5MTTFuaGh4Ry04N3ZJY2h6bmFyc3JRX0VaNlVkX0ZEcW1pcmhiQlhONVNpM2NfcG1zWXNGM1ZkZGNIU0dBRmVWWUxpWmdvQTFTa0hGM3BSZ2J5aEdIVzNTb0Q1ajQ3WGdxRFFxNExRRU4tLUNfaWxJZ0Jpdw?oc=5)
-
-2026-11-22 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
-
-Source: [SciTechDaily](https://news.google.com/rss/articles/CBMijwFBVV95cUxNd0tIR3dZZXFTZXljR0hpVXU2TW5MTTFuaGh4Ry04N3ZJY2h6bmFyc3JRX0VaNlVkX0ZEcW1pcmhiQlhONVNpM2NfcG1zWXNGM1ZkZGNIU0dBRmVWWUxpWmdvQTFTa0hGM3BSZ2J5aEdIVzNTb0Q1ajQ3WGdxRFFxNExRRU4tLUNfaWxJZ0Jpdw?oc=5)
 
 ---
 

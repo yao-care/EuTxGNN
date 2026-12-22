@@ -3,7 +3,7 @@ layout: default
 title: "cluster headache (trigeminal autonomic cephalalgia) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about cluster headache (trigeminal autonomic cephalalgia). 1 articles, 8 related drugs."
+description: "Health news about cluster headache (trigeminal autonomic cephalalgia). 1 articles, 6 related drugs."
 permalink: /news/trigeminal-autonomic-cephalalgia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about cluster headache (trigeminal autonomic cephalalgia)?">
-<strong>cluster headache (trigeminal autonomic cephalalgia)</strong> currently has <strong>1 news articles</strong> and 8 related drugs.
+<strong>cluster headache (trigeminal autonomic cephalalgia)</strong> currently has <strong>1 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">

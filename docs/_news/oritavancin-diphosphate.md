@@ -1,6 +1,6 @@
 ---
 layout: id_redirect
-permalink: /news/parecoxib-sodium/
+permalink: /news/oritavancin-diphosphate/
 sitemap: false
 search_exclude: true
 nav_exclude: true

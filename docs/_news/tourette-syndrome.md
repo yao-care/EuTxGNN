@@ -3,7 +3,7 @@ layout: default
 title: "Tourette's (tourette syndrome) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Tourette's (tourette syndrome). 7 articles, 6 related drugs."
+description: "Health news about Tourette's (tourette syndrome). 7 articles, 5 related drugs."
 permalink: /news/tourette-syndrome/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Tourette's (tourette syndrome)?">
-<strong>Tourette's (tourette syndrome)</strong> currently has <strong>7 news articles</strong> and 6 related drugs.
+<strong>Tourette's (tourette syndrome)</strong> currently has <strong>7 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">

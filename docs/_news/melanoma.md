@@ -3,7 +3,7 @@ layout: default
 title: "melanoma News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about melanoma. 31 articles, 3 related drugs."
+description: "Health news about melanoma. 32 articles, 3 related drugs."
 permalink: /news/melanoma/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about melanoma?">
-<strong>melanoma</strong> currently has <strong>31 news articles</strong> and 3 related drugs.
+<strong>melanoma</strong> currently has <strong>32 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “melanoma” and lists 
 </ul>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [FDA Grants Priority Review to mRNA-Based Melanoma Therapy - Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNalA4OVZTYnFwR095dlNtbHpqRWdGRjBfY2VRLUxFVU9yVFdYMnFvQXh6cWx5V0hvRXd1UDY2aHBzQkNOZ2JwNXkzZVFJVlY5WWE1a19EdEF3S3l4VEtqREJvM1JJaXdYR0Z6V2RPUjBQNDVKX0piTkRiRlI4Mk42SFZ4SnpCY1plbkFUTXdnRG5BNkcyOEZseVJlSQ?oc=5)
+
+2026-12-22
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNalA4OVZTYnFwR095dlNtbHpqRWdGRjBfY2VRLUxFVU9yVFdYMnFvQXh6cWx5V0hvRXd1UDY2aHBzQkNOZ2JwNXkzZVFJVlY5WWE1a19EdEF3S3l4VEtqREJvM1JJaXdYR0Z6V2RPUjBQNDVKX0piTkRiRlI4Mk42SFZ4SnpCY1plbkFUTXdnRG5BNkcyOEZseVJlSQ?oc=5)
+
+---
 
 ### [Vacuna de ARNm personalizada contra el melanoma: 82 % sin recaída a los dos años - Estrella Digital](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdDBKMjQ0LWMtdm1yXzFCWWZzRGdTZHFldmhaVFBnNEk5UEpCNElrUkp3ckNRRVl0OXRZaG94U3lVaUR0am5FOEswdXlrNEwzT1dyVlg5V1p0dHQzcW0xVFNTdHJRY2R4emJLR2pCUG9mNVVfUzRjRGFld2Z4MEZFMTdkZ0NRUzYxOWRGVngtX2VqbDRjVzdNZ3J5VWlBYTMwQUFKTFM0MGIwSmJnaVNaVTVuS1N2SzRhWTBIbWpMRkVWMkgwS3Y0bG9BN2JET251Y3h1RNIB2gFBVV95cUxQZnFtSEVSbnAxYTVkMGJqYzl3em1FTFl1LWZSSnc3eDdDWEFjWkx1blZBNHZvS0drRWJEWXV0UlI4Z3dsbXJ6QkxxUVRjV2pWLVRRWGpQbTBmNVB6LU5uQ1FiWGdtMU1rVjhuWF9ab3FnMVVCZnJWY3VmZ2VFTFhrQUdudU04UE54NGhGMVNhV1NjUzhXMm5wY21wUkx4dmNydmVEcE05X0VLTl9MeVkyMXc4ZzFHRDktNmNoUVBpOUlkMEs5ck9MUmVqdFloWlpqbTNVVU1tNEVidw?oc=5)
 

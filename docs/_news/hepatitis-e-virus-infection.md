@@ -3,7 +3,7 @@ layout: default
 title: "hepatitis E (hepatitis e virus infection) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about hepatitis E (hepatitis e virus infection). 2 articles, 11 related drugs."
+description: "Health news about hepatitis E (hepatitis e virus infection). 2 articles, 10 related drugs."
 permalink: /news/hepatitis-e-virus-infection/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis E (hepatitis e virus infection)?">
-<strong>hepatitis E (hepatitis e virus infection)</strong> currently has <strong>2 news articles</strong> and 11 related drugs.
+<strong>hepatitis E (hepatitis e virus infection)</strong> currently has <strong>2 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">

@@ -3,7 +3,7 @@ layout: default
 title: "ADHD (attention deficit-hyperactivity disorder) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about ADHD (attention deficit-hyperactivity disorder). 44 articles, 3 related drugs."
+description: "Health news about ADHD (attention deficit-hyperactivity disorder). 45 articles, 3 related drugs."
 permalink: /news/attention-deficit-hyperactivity-disorder/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>44 news articles</strong> and 3 related drugs.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>45 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “ADHD” and lists the 
 </ul>
 </div>
 
-## Related News (44)
+## Related News (45)
 
 ### [The Self-Diagnosis Trap: Why Everyone On Social Media Thinks They Have ADHD](https://news.google.com/rss/articles/CBMixgFBVV95cUxPSGF6NDBqcGtqMFBBa3YxUDhLc2xkUC1fMUdPZnhnanVqVnhQcG1EdldERkc4X2laZ21mZnhTUnppX2F6T1VTcFNFQ2ljR2drZTFIU2tEcE5ETGs2QjF5YUtqaXdIbks4Y29wVEsyUldwVkZLN05CSjNnNTZRa3hhOGJOVTZ6QlFja0xROFg2akVXLVZJeEFtanJDZkR6S1E4WnN0SzZNaE9NUG5ZTUVyTTNna2tWQTZZTnIwUmNTc1dmQzlmZEHSAcwBQVVfeXFMUFdVUTI2bGF3eVdsRUVVdkNYajRsU1BWYVNlbmJQUktWUUhFOFJ3VGZWYlBGODVYLTZKcDJHVzFpX2VaM2doN0hhWmVscTJpLWJ1TUxXTE04T1R1WC1oSzA3THBGX3Z5WTNQdDRvd1JHRlQwVkkwc0FQaXhiUmZlQldFZmN5RjdXZHdYNGZWS3l2OWFhSnlZVE1pcWVUVkV0Ml9NQnBGSnl1Vm9jSkNMNkxaeEpyNnVJNFRLaEpJWk84SjFlNlYxOW9QYnZR?oc=5)
 
@@ -63,6 +63,14 @@ Source: [il Lametino.it](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOT
 2026-12-22
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMTU1ZnJoSnlDYklGRWhXMkFrOFFISUQyekN4Vl92TVpETHlLQ1NRV0w5aTFhaS1NVmU2ZzVkWVJYNGkzWFJzY0hLbFpLQktEdXRGQi1oVDk3SXpFZVJjUjM0b2lzSmhJUDMtcGNzTS1hejFpYW5OdThMM3ExQmpKNjd6a094aEhYLXc?oc=5)
+
+---
+
+### [NHS clinic ignored order to stop giving cross-sex hormones to children - The Telegraph](https://news.google.com/rss/articles/CBMipAFBVV95cUxQbWFsSmRxTFlLS29BU1g5Y3pEV0FyZlpjLWU0aVpfRTFZQnlBVkZGWlBBN3ZKLVJWZkVCZ1hsTWlPMzJ1cDNsM1kxVWJ5Q1dYal9FWEVPbGhON3dtMjBYckV0N1lld1NISEUzc1FYSDEwbnJxVXFDSzAwcEdGdVJTYzBTUUdIN1M0OFlOSUhVY3Z4NEczVXFwQm0zM0JTZk5LdVZjTg?oc=5)
+
+2026-12-22
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMipAFBVV95cUxQbWFsSmRxTFlLS29BU1g5Y3pEV0FyZlpjLWU0aVpfRTFZQnlBVkZGWlBBN3ZKLVJWZkVCZ1hsTWlPMzJ1cDNsM1kxVWJ5Q1dYal9FWEVPbGhON3dtMjBYckV0N1lld1NISEUzc1FYSDEwbnJxVXFDSzAwcEdGdVJTYzBTUUdIN1M0OFlOSUhVY3Z4NEczVXFwQm0zM0JTZk5LdVZjTg?oc=5)
 
 ---
 

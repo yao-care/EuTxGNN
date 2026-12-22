@@ -1,6 +1,6 @@
 ---
 layout: id_redirect
-permalink: /news/inotersen-sodium/
+permalink: /news/tenofovir-disoproxil-phosphate/
 sitemap: false
 search_exclude: true
 nav_exclude: true

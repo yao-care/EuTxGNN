@@ -3,7 +3,7 @@ layout: default
 title: "hair loss (alopecia) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about hair loss (alopecia). 50 articles, 3 related drugs."
+description: "Health news about hair loss (alopecia). 50 articles, 4 related drugs."
 permalink: /news/alopecia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about hair loss (alopecia)?">
-<strong>hair loss (alopecia)</strong> currently has <strong>50 news articles</strong> and 3 related drugs.
+<strong>hair loss (alopecia)</strong> currently has <strong>50 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -119,6 +119,14 @@ Source: [LBB - Little Black Book](https://news.google.com/rss/articles/CBMibkFVX
 2026-12-17
 
 Source: [WHO13.com](https://news.google.com/rss/articles/CBMiakFVX3lxTE40RFJPMkQ1bGc3N2FJTl8yMXpycWxkczVqZmRkV05mejA1THlDMERzT1NkdDY3ekVyRE5EN3NOelBBMzh1R1VYSG9ZYkVPVnU2SmtNYkRJbFFDTTlyUmR5RjA4aTZBdzN5T1E?oc=5)
+
+---
+
+### [Itchiness, dandruff, and hair loss: 8 signs you aren't washing your hair enough](https://news.google.com/rss/articles/CBMingFBVV95cUxQb0J1VzJORDUtZlVLVi1VUjl2SlpFQXRCWFpsWXN3ZlJrcmpCYURuTTNMV0FQM3N3MHUxSVBGQTZsdTJsbjlQaGpLVWM3QzFfbVpxZHVPbU5oRUpXamRyZnI1emNNbU5xYlZGTTNkSlM1N3lsM0I5WFBBR1ZHdTNjeVgxc2ZROXR6ZExTdlJYVlVVQVc4OE9oU2p5TUlFdw?oc=5)
+
+2026-12-17
+
+Source: [www.unian.info](https://news.google.com/rss/articles/CBMingFBVV95cUxQb0J1VzJORDUtZlVLVi1VUjl2SlpFQXRCWFpsWXN3ZlJrcmpCYURuTTNMV0FQM3N3MHUxSVBGQTZsdTJsbjlQaGpLVWM3QzFfbVpxZHVPbU5oRUpXamRyZnI1emNNbU5xYlZGTTNkSlM1N3lsM0I5WFBBR1ZHdTNjeVgxc2ZROXR6ZExTdlJYVlVVQVc4OE9oU2p5TUlFdw?oc=5)
 
 ---
 
@@ -423,14 +431,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxOU
 2026-12-10
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMm84aDU2UTZhbmhhVTF5cGVTY0NXWFFVYmZpS3kxWlllaHBlczluUjdpTlpPTWpJU0RrVnp3Yjd5Y1FKLVNaQ2VZMG45a0NIN0dmYWZ0ZGIwbkVQLUZwdW9URlJ2b0JtUGlLOGtUV1pHVkxvQTFqekFSaVpnUG1OX0N5QnVfdHRUaDlwMWk2ZzVfZXB2OVFqQWNidkVkYUdtNThnQllIY1hSR0lPV0NaalROTQ?oc=5)
-
----
-
-### [Alopecia Events: Pieces - WSPA 7News](https://news.google.com/rss/articles/CBMiakFVX3lxTE9Wd2FIelNFdFBya1I0ZjAycVNHS0JjUWh1c1VZN2c5aWpacVZSTktlakQwTTZWdmFxTDdJcmdpWnVWXzNuVEFFcExnWlpNcDB1andtWGtGWVBNWm5JRm1odHJZeUhPYnFRc3fSAW9BVV95cUxQTF9kUGdmZFpzeVVEMG1IZGVYdks4MGRPaDZUWXhjZVVMUXdRd3JGTy01M3RXeUw0WXFiX2dTbVZ3ekFXYjFMemN3SlQtU3ItOFNmUF9PQlZ1NWNXSmpUdTVpU3MycmhvOHoxbi1uZG8?oc=5)
-
-2026-12-09
-
-Source: [WSPA 7News](https://news.google.com/rss/articles/CBMiakFVX3lxTE9Wd2FIelNFdFBya1I0ZjAycVNHS0JjUWh1c1VZN2c5aWpacVZSTktlakQwTTZWdmFxTDdJcmdpWnVWXzNuVEFFcExnWlpNcDB1andtWGtGWVBNWm5JRm1odHJZeUhPYnFRc3fSAW9BVV95cUxQTF9kUGdmZFpzeVVEMG1IZGVYdks4MGRPaDZUWXhjZVVMUXdRd3JGTy01M3RXeUw0WXFiX2dTbVZ3ekFXYjFMemN3SlQtU3ItOFNmUF9PQlZ1NWNXSmpUdTVpU3MycmhvOHoxbi1uZG8?oc=5)
 
 ---
 

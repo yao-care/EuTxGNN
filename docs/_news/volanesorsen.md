@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Volanesorsen. 10 predicted indications."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Volanesorsen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Volanesorsen?">
-<strong>Volanesorsen</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
+<strong>Volanesorsen</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Volanesorsen with the latest
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>megaloblastic anemia (disease)</li>
-<li>sclerosing cholangitis</li>
+<li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 sclerosing cholangitis</span></li>
 <li class="indication-matched">sickle cell disease and related diseases<span class="indication-tag">📰 sickle cell disease</span></li>
 <li>sickle cell-hemoglobin c disease syndrome</li>
 <li>hereditary persistence of fetal hemoglobin-sickle cell disease syndrome</li>
@@ -42,7 +42,87 @@ This page combines the AI-predicted indications for Volanesorsen with the latest
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (28)
+
+### [Canadian approval sought for oral therapy for sickle cell disease - Sickle Cell Disease News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNcVkwdTJsTnZtREhCWDUxcFUzc0Utd3pGUG9md05JVERkNGJIUGxiSHY0WW1tZF9EX1ItQkM3THUwVW1xZXo4cnN6c1hqZWdPQk1xb2kyMG1EdHRxSFk3M2ZRZlZxOU5zdy1UT25ENm9TSjZOVUl3MXdROU81dTRId3dvNHRSQ3FBbXVLMmpHT0lmNUota2x4bzlXeXk?oc=5)
+
+2026-12-22 <span class="news-indication-tag">sickle cell disease</span>
+
+<span class="news-basis">Link: “sickle cell disease” → predicted indication “sickle cell disease and related diseases” (L5)</span>
+
+Source: [Sickle Cell Disease News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNcVkwdTJsTnZtREhCWDUxcFUzc0Utd3pGUG9md05JVERkNGJIUGxiSHY0WW1tZF9EX1ItQkM3THUwVW1xZXo4cnN6c1hqZWdPQk1xb2kyMG1EdHRxSFk3M2ZRZlZxOU5zdy1UT25ENm9TSjZOVUl3MXdROU81dTRId3dvNHRSQ3FBbXVLMmpHT0lmNUota2x4bzlXeXk?oc=5)
+
+---
+
+### [Oral Vancomycin Therapy in Adults With Primary Sclerosing Cholangitis: A Single-Center Experience](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMVJmbGphTEtLa2g5MnVkRU1VOW9BYmhOem0yTERqR1lIOWlKZE4tOVV0UXdHcUczOEc5VDdRdkVXeGRwaFoySkVwVWNpZFlHMFFXYXpsMVhGWmR2c29mTEhYXzFFMFR3WE5memx1Y09jWHFlWFdIcWJLRXItbnlkaXBoVzl3ZDJVX210YVpLR0k2UzBSUkg1OXZsQUQ1ekQxbHlkbktWNzllZS00M09iUklQU3Eyc3lRaG1Ta2tlUW5LRkhpUWRucE15?oc=5)
+
+2026-12-22 <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMVJmbGphTEtLa2g5MnVkRU1VOW9BYmhOem0yTERqR1lIOWlKZE4tOVV0UXdHcUczOEc5VDdRdkVXeGRwaFoySkVwVWNpZFlHMFFXYXpsMVhGWmR2c29mTEhYXzFFMFR3WE5memx1Y09jWHFlWFdIcWJLRXItbnlkaXBoVzl3ZDJVX210YVpLR0k2UzBSUkg1OXZsQUQ1ekQxbHlkbktWNzllZS00M09iUklQU3Eyc3lRaG1Ta2tlUW5LRkhpUWRucE15?oc=5)
+
+---
+
+### [L-Arginine May Shorten Hospital Stay and Reduce Pain in Children With Sickle Cell Disease: Meta-Analysis - Medical Dialogues](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQU25JVjlxLXVVWFJCc1hEZG52YTNYVkloUVdlc1ZCOTgyelhuSTJ2bm1xZEJ1ekJXcDBJMlpGVXNMMkRyZUdZYkRITFpmOVdZYkhKcUl1RkVNaU92QjFNM00xaE9CWmZydjBEWDZLVlVtbUstRWZianJLWnJLbDZfNHFoMEJya1ZBTFVOcHhfX0R2U2Y5RWEtRUhvdXh0bmVsV0stQk5oVUhWRkxDV3VLcWNQZGRFWEZNVV9CN2FuTXZndkJGS1NLVFFfMDNlYTNHMG5HLXBEM2Z0NWVSVVl0S25ZMWt3bjlyN25PUmUzX21ndlJ2SXFFSkZn0gH_AUFVX3lxTE9yVFJJSzItU2ZpblNkcjdsTGExc2xVdUdWVVhwZmRjdElDX29pU19QS0NLWVZPRkJPZGROaWRZOVdyS2JCZVdiS3dYaU94anZVRmI0TENOVVo0d0JEOFhGSG4yRU5WRC02YTJNTUpwQVcwSzExTkRuMzdaQzJpbk15M21PSmwyZkxkRUNKb0o0djJ4ZTAzbUN0UEhuY21xcGNuT3BkRWlQSDZDcVhsbnNqV3hZSkx2MzlJSThTc19hY3AtOUpqUzB3LWFWdU9uZlNSUW84TzZqQVRJZmVPV3V3Ny1zNUZLbFZDeWVoNmJkNWpObEdQOHQ4MjBBLVduQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">sickle cell disease</span>
+
+<span class="news-basis">Link: “sickle cell disease” → predicted indication “sickle cell disease and related diseases” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQU25JVjlxLXVVWFJCc1hEZG52YTNYVkloUVdlc1ZCOTgyelhuSTJ2bm1xZEJ1ekJXcDBJMlpGVXNMMkRyZUdZYkRITFpmOVdZYkhKcUl1RkVNaU92QjFNM00xaE9CWmZydjBEWDZLVlVtbUstRWZianJLWnJLbDZfNHFoMEJya1ZBTFVOcHhfX0R2U2Y5RWEtRUhvdXh0bmVsV0stQk5oVUhWRkxDV3VLcWNQZGRFWEZNVV9CN2FuTXZndkJGS1NLVFFfMDNlYTNHMG5HLXBEM2Z0NWVSVVl0S25ZMWt3bjlyN25PUmUzX21ndlJ2SXFFSkZn0gH_AUFVX3lxTE9yVFJJSzItU2ZpblNkcjdsTGExc2xVdUdWVVhwZmRjdElDX29pU19QS0NLWVZPRkJPZGROaWRZOVdyS2JCZVdiS3dYaU94anZVRmI0TENOVVo0d0JEOFhGSG4yRU5WRC02YTJNTUpwQVcwSzExTkRuMzdaQzJpbk15M21PSmwyZkxkRUNKb0o0djJ4ZTAzbUN0UEhuY21xcGNuT3BkRWlQSDZDcVhsbnNqV3hZSkx2MzlJSThTc19hY3AtOUpqUzB3LWFWdU9uZlNSUW84TzZqQVRJZmVPV3V3Ny1zNUZLbFZDeWVoNmJkNWpObEdQOHQ4MjBBLVduQQ?oc=5)
+
+---
+
+### [Red Cross launches advanced screening facility for thalassemia, sickle cell anaemia - The Hindu](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUThJakNPWnNHUE9rYmFHT3AxZnB1N0I4NEZGQm9aSm14VDF0WlBOS3l3RE1vUzh2cVpRdmxidkVPRExTNmlCN1B2VzJNSG1iYWJyZTJfVk5COWxWU2IzeDZtVlZGMEZoOHJRaEZ2RWFuOTZCcGxIYU9vM1F3M1hCV1VKdkEwRGRZUklIWkhpLWctZFVjSnJUdTdCbGVWMEJEb3FkWXQxcFlIV1dFV25JaFB1Nk5OOU95QzRZQVdCMy1iM0Y5dmttcHdzUkQ3dlZTeXJKWFhMQVQtdFhnMjQzX0g4aDV6UVFU0gHvAUFVX3lxTE9HRDVzUmRuM2FjX09lSG1PUXJkTVUtYmI3ZGRfcUFMMVJLeGhncVBMR0RSeEQtdnYzM1hpZzE1REdaV0pDY0NrQ2J4S2FCY1JyZGVwS3czd1ZVRXRQODV3TjFpYTNuNzNqVEU3Q3FrQjhaYzQyVXUyZWs3QXlZRXhSdEJQd0M3ZzdRRnBEdEN4ZnR5QnhCTTBXQ3lnNUtPMXYxOUFrY3ZOZ0ktcXhIbERndXpudUpWZDdqTkNlWElQR3NsS3pfVkdDSG5KZ0hxR2NTYjdUVlVCSVEwNTZqSzJKeTNtZnpMYlMzRUhsdDFn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">sickle cell anaemia</span>
+
+<span class="news-basis">Link: “sickle cell anaemia” → predicted indication “sickle cell disease and related diseases” (L5)</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUThJakNPWnNHUE9rYmFHT3AxZnB1N0I4NEZGQm9aSm14VDF0WlBOS3l3RE1vUzh2cVpRdmxidkVPRExTNmlCN1B2VzJNSG1iYWJyZTJfVk5COWxWU2IzeDZtVlZGMEZoOHJRaEZ2RWFuOTZCcGxIYU9vM1F3M1hCV1VKdkEwRGRZUklIWkhpLWctZFVjSnJUdTdCbGVWMEJEb3FkWXQxcFlIV1dFV25JaFB1Nk5OOU95QzRZQVdCMy1iM0Y5dmttcHdzUkQ3dlZTeXJKWFhMQVQtdFhnMjQzX0g4aDV6UVFU0gHvAUFVX3lxTE9HRDVzUmRuM2FjX09lSG1PUXJkTVUtYmI3ZGRfcUFMMVJLeGhncVBMR0RSeEQtdnYzM1hpZzE1REdaV0pDY0NrQ2J4S2FCY1JyZGVwS3czd1ZVRXRQODV3TjFpYTNuNzNqVEU3Q3FrQjhaYzQyVXUyZWs3QXlZRXhSdEJQd0M3ZzdRRnBEdEN4ZnR5QnhCTTBXQ3lnNUtPMXYxOUFrY3ZOZ0ktcXhIbERndXpudUpWZDdqTkNlWElQR3NsS3pfVkdDSG5KZ0hxR2NTYjdUVlVCSVEwNTZqSzJKeTNtZnpMYlMzRUhsdDFn?oc=5)
+
+---
+
+### [Sickle Cell Disease: Why Early Detection and Quality Care Can Save Children’s Lives - Rolling Out](https://news.google.com/rss/articles/CBMiekFVX3lxTFBqWEY3OVl4dnJza2ZYeC1wanB1VS0xbzAzWFBaamxXZURpc0VBUGM2dUVVLWstbFpFTFZESzctWTZzc0JVQTRnZ200X3YxenpFVjY2bGxPUEVTSVRpb1dlMFBrQ1dCWjEzS2didktfQ0xzY21ieEdrZnB3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">sickle cell disease</span>
+
+<span class="news-basis">Link: “sickle cell disease” → predicted indication “sickle cell disease and related diseases” (L5)</span>
+
+Source: [Rolling Out](https://news.google.com/rss/articles/CBMiekFVX3lxTFBqWEY3OVl4dnJza2ZYeC1wanB1VS0xbzAzWFBaamxXZURpc0VBUGM2dUVVLWstbFpFTFZESzctWTZzc0JVQTRnZ200X3YxenpFVjY2bGxPUEVTSVRpb1dlMFBrQ1dCWjEzS2didktfQ0xzY21ieEdrZnB3?oc=5)
+
+---
+
+### [Researchers urge review of malaria prevention guidelines for children with sickle cell disease - Capital FM Africa](https://news.google.com/rss/articles/CBMivAFBVV95cUxQcUJ6T0Roc0JSZ2ttZ2d2c25BRDJWOVNlZXNocGZ5MGpGNW42MjRXdlBacVNZNDAxZm1qR3NwNElCSUdYMFZHSENGQ0dPdTB5Qy1SLUZ0UTZ5bF8yY2tseS1DYTd0RDdxLVJoMmRWOWwyMENGcXNhdTRXMW5VMlU2WGx3M0sycWRiZkc5bVBSV2g1dnVWUkNQSDY3Tk5tckI1X0Z5YnBXYWU2YTZ2cklFeHRGaGNmMWdpRW1sRw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">sickle cell disease</span>
+
+<span class="news-basis">Link: “sickle cell disease” → predicted indication “sickle cell disease and related diseases” (L5)</span>
+
+Source: [Capital FM Africa](https://news.google.com/rss/articles/CBMivAFBVV95cUxQcUJ6T0Roc0JSZ2ttZ2d2c25BRDJWOVNlZXNocGZ5MGpGNW42MjRXdlBacVNZNDAxZm1qR3NwNElCSUdYMFZHSENGQ0dPdTB5Qy1SLUZ0UTZ5bF8yY2tseS1DYTd0RDdxLVJoMmRWOWwyMENGcXNhdTRXMW5VMlU2WGx3M0sycWRiZkc5bVBSV2g1dnVWUkNQSDY3Tk5tckI1X0Z5YnBXYWU2YTZ2cklFeHRGaGNmMWdpRW1sRw?oc=5)
+
+---
+
+### [Baton Rouge boy cured of sickle cell disease, headed home for the holidays](https://news.google.com/rss/articles/CBMiogFBVV95cUxQdzZOV0kxZnpTS1lsekxqYUk0Y0JHdkhOdk1hU3BwXzhJaGkyTkkzZktSczJyX0xXMklCSWJmOFdZTy1IWDdyd002S1dsQkZxQTRhTnp5QVJEUzViZ19XbExRaUxZZVBRTDhQSUpzdk1mZjk3YzVJblg4S3lWTVNGUzU5dXkxT2RNR2hDd2ZTaUlHVnhsbkdhLUFSSkxxVU4wdGc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">sickle cell disease</span>
+
+<span class="news-basis">Link: “sickle cell disease” → predicted indication “sickle cell disease and related diseases” (L5)</span>
+
+Source: [WBRZ](https://news.google.com/rss/articles/CBMiogFBVV95cUxQdzZOV0kxZnpTS1lsekxqYUk0Y0JHdkhOdk1hU3BwXzhJaGkyTkkzZktSczJyX0xXMklCSWJmOFdZTy1IWDdyd002S1dsQkZxQTRhTnp5QVJEUzViZ19XbExRaUxZZVBRTDhQSUpzdk1mZjk3YzVJblg4S3lWTVNGUzU5dXkxT2RNR2hDd2ZTaUlHVnhsbkdhLUFSSkxxVU4wdGc?oc=5)
+
+---
+
+### [Minister inaugurates Centre of Competence for Sickle Cell Disease at AIIMS-Mangalagiri - The Hindu](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQODRJU3JDUW93amo0cGRGUnE0N0J3LVV0SXg0c1gySlhZODRlNjZSSk9HSmFsZ0R0UzBXc1RMMUg0QVpvczVmSWh1aUlMb3dVM2Z4bGdncXRBTVQzMUNrWnc4cHdrTFdIeUxQdWR0Q095RnFYWE1lQlBMSjVRV2JUSHl2S1c3VDZvMDFvSUxXUTg4OVF0SjVycE51N002TUtsZXNrb00yb3pMcmNUZWE0WkUyeEx1M0xTbkNSaGZfWDR3RElwYW1CQy1KMmlpLVZlSU1zSGZRT1dfZ3dobmgtNU5GVVJJMVhRaTZPZVE0aTdWZ9IB-AFBVV95cUxOOVUwZE9xSUN0aXBnbW9TUzJKYnBteG9VYUZ4S1o0elNGOWhnUmo5YW1nN2ZXTmgzaERwSWFUelJ6c3BhSEVBNnJOT0xqdnhvMjBpVG51RmF1UlUwN29ZdDFOeDk5RE1CdXRQQ0NTbWoxME81Q0pyR09wTzNmbnpuOUgxS2VqdXhPX0ItYWVKODRvWS01MEZCOUotVWs2SFBHa211NTF2UHBLVUFqTzRtbVlMY2w3Q1BWcUNoeXhjQUNBU1BfUUxSUFZ5Y3NycDZjejRTeDNBdlZFR1JhYi10a28wam9kdHlEVHFocVJYemZzTzN1Y2lqUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">sickle cell disease</span>
+
+<span class="news-basis">Link: “sickle cell disease” → predicted indication “sickle cell disease and related diseases” (L5)</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQODRJU3JDUW93amo0cGRGUnE0N0J3LVV0SXg0c1gySlhZODRlNjZSSk9HSmFsZ0R0UzBXc1RMMUg0QVpvczVmSWh1aUlMb3dVM2Z4bGdncXRBTVQzMUNrWnc4cHdrTFdIeUxQdWR0Q095RnFYWE1lQlBMSjVRV2JUSHl2S1c3VDZvMDFvSUxXUTg4OVF0SjVycE51N002TUtsZXNrb00yb3pMcmNUZWE0WkUyeEx1M0xTbkNSaGZfWDR3RElwYW1CQy1KMmlpLVZlSU1zSGZRT1dfZ3dobmgtNU5GVVJJMVhRaTZPZVE0aTdWZ9IB-AFBVV95cUxOOVUwZE9xSUN0aXBnbW9TUzJKYnBteG9VYUZ4S1o0elNGOWhnUmo5YW1nN2ZXTmgzaERwSWFUelJ6c3BhSEVBNnJOT0xqdnhvMjBpVG51RmF1UlUwN29ZdDFOeDk5RE1CdXRQQ0NTbWoxME81Q0pyR09wTzNmbnpuOUgxS2VqdXhPX0ItYWVKODRvWS01MEZCOUotVWs2SFBHa211NTF2UHBLVUFqTzRtbVlMY2w3Q1BWcUNoeXhjQUNBU1BfUUxSUFZ5Y3NycDZjejRTeDNBdlZFR1JhYi10a28wam9kdHlEVHFocVJYemZzTzN1Y2lqUQ?oc=5)
+
+---
 
 ### [Meningococcal disease is dangerous because its symptoms, such as fever and headache, are easily overlooked.](https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWFabHVNcDQ0cndKR2hPbHNQVmRldl92ZDdPbGdwZTJTbWJkRkVVaHpXUm94QnNYSmRzVWk3UEFaZzNrR3AtVHJXcnFpZGREQTR6Q0lLQllJTnBDMms5enAyMmdGa25hTkhEUThsQW1qZGFYekcxNkFheXZzQTdsZ2ZvOUsxcW1DcnlBSzJCdVVTQW5CUlp6ZQ?oc=5)
 
@@ -61,6 +141,26 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWFabH
 <span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZE9SeW1nNjFlNTBieHNfaDcxZHVNM1hQMmpJNTc3RWVvOXQ3VktBZEEtcktkVFVlaE0yNmhiaGZlUVUzaEJkaDR1SVZCTWxsWFVJajJScVRTVzhjUy0wY2xYNHp6c0R3RzdDWVJyTFhEWHFSTlpIYVhJbmp2VlBua2NOaDVEQUtBNExxOWo0bjA?oc=5)
+
+---
+
+### ['It cost our son his life': Why sickle cell disease advocate Gautam Dongre wants the condition taught in sc...](https://news.google.com/rss/articles/CBMi7AFBVV95cUxObWotd3BTTUx5WWpkRnpHUENvXzVHcHlBLWJYbk5ZMVZoTDZGUWdXTVU3bGFibElaOHBmbzdDVTN2N2lGR3M1Y2JteFotMFlCYUMtRXpYZ1BTa1dSOThRRk1NRERtZWliU0xvUld6Y0hVbVp5SmJFbERKdFBBeS1sNURJMVp0cjNBbDlPaXBMVl9Pdzg4dzBMUnA2S1A1VzZqNFlvZGI2a1pOV3ZVN2czbC1qaGJvaVc3LWNGLUZacmE1emtZRjh5MW4tQU0zR1R6NlZ3dnZVR0lVNU5MWHJROGtmdmNXVUNNbW5WcNIB8gFBVV95cUxQRUYxaTAxc241N0FvMVFpWkRsVC1wMnBaT0d0UEhfZEsyMmY4b3NRWWs0d0JwVnpqTW10V2lnTHZWZDRrS1c3V3BsRDBGYUZ4WV95RFQ1SUR5T0VYb3NpWk80OV9yOVp4bklOZS1UbnRnU2hxNFZrRDFlMlN0RUxDN2hPNC10SWloWklRX2t2RTRHZGR3UXNzZWFEa3h2aDhXMENvaEVGR3hRcUJYbG55LWNHU2o0Mk9vNTY3LXdVUXZOalhnT2doOXhvQ1hpNS1yaG91eGxOc1N4T0Jac2RCYXdHSjJKUEYzRFo2QXBUTTZVZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">sickle cell disease</span>
+
+<span class="news-basis">Link: “sickle cell disease” → predicted indication “sickle cell disease and related diseases” (L5)</span>
+
+Source: [Firstpost](https://news.google.com/rss/articles/CBMi7AFBVV95cUxObWotd3BTTUx5WWpkRnpHUENvXzVHcHlBLWJYbk5ZMVZoTDZGUWdXTVU3bGFibElaOHBmbzdDVTN2N2lGR3M1Y2JteFotMFlCYUMtRXpYZ1BTa1dSOThRRk1NRERtZWliU0xvUld6Y0hVbVp5SmJFbERKdFBBeS1sNURJMVp0cjNBbDlPaXBMVl9Pdzg4dzBMUnA2S1A1VzZqNFlvZGI2a1pOV3ZVN2czbC1qaGJvaVc3LWNGLUZacmE1emtZRjh5MW4tQU0zR1R6NlZ3dnZVR0lVNU5MWHJROGtmdmNXVUNNbW5WcNIB8gFBVV95cUxQRUYxaTAxc241N0FvMVFpWkRsVC1wMnBaT0d0UEhfZEsyMmY4b3NRWWs0d0JwVnpqTW10V2lnTHZWZDRrS1c3V3BsRDBGYUZ4WV95RFQ1SUR5T0VYb3NpWk80OV9yOVp4bklOZS1UbnRnU2hxNFZrRDFlMlN0RUxDN2hPNC10SWloWklRX2t2RTRHZGR3UXNzZWFEa3h2aDhXMENvaEVGR3hRcUJYbG55LWNHU2o0Mk9vNTY3LXdVUXZOalhnT2doOXhvQ1hpNS1yaG91eGxOc1N4T0Jac2RCYXdHSjJKUEYzRFo2QXBUTTZVZw?oc=5)
+
+---
+
+### [Can gene editing offer lasting relief to people with sickle cell anaemia?](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBMV2hwWmNDQkdMTGVjVEdZaC1jNE5pMklmSzlUNUhsNnhlb0poUzBKSnVmb3ViVHp4bm4tclNDUDTSAUhBVV95cUxPRWt1Nl9DYmR6ZzZ6dnY0dWxCcEtMb0thUk1LMHQwZ1AzU28xaHJRcVdvZXhPTVo0Umo1bVhPajRuaTRCaW9HQ2Q?oc=5)
+
+2026-12-17 <span class="news-indication-tag">sickle cell anaemia</span>
+
+<span class="news-basis">Link: “sickle cell anaemia” → predicted indication “sickle cell disease and related diseases” (L5)</span>
+
+Source: [H-NEWS](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBMV2hwWmNDQkdMTGVjVEdZaC1jNE5pMklmSzlUNUhsNnhlb0poUzBKSnVmb3ViVHp4bm4tclNDUDTSAUhBVV95cUxPRWt1Nl9DYmR6ZzZ6dnY0dWxCcEtMb0thUk1LMHQwZ1AzU28xaHJRcVdvZXhPTVo0Umo1bVhPajRuaTRCaW9HQ2Q?oc=5)
 
 ---
 

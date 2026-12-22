@@ -3,9 +3,9 @@ layout: default
 title: "squamous cell carcinoma News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about squamous cell carcinoma. 8 articles, 2 related drugs."
+description: "Health news about squamous cell carcinoma. 10 articles, 2 related drugs."
 permalink: /news/squamous-cell-carcinoma/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-22
 ---
 
 # squamous cell carcinoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about squamous cell carcinoma?">
-<strong>squamous cell carcinoma</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
+<strong>squamous cell carcinoma</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ This page brings together the latest health news about “squamous cell carcinom
 </ul>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [Optimal neoadjuvant radiotherapy for resectable esophageal squamous cell carcinoma in the era of immunotherapy - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTFBUMjVON3RTTHYzRlVtVHkxV1FCZnVCV2tONlUyYTRUZjFOeEQyWWlFYnFnMHczMjJzandBdnA0XzVleldtRDRKUXZ5cGo4Ql8yWEtrMFFQWllNU3VBRHkzNnp2eWpEeUZYd3Rj?oc=5)
+
+2026-12-22
+
+Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTFBUMjVON3RTTHYzRlVtVHkxV1FCZnVCV2tONlUyYTRUZjFOeEQyWWlFYnFnMHczMjJzandBdnA0XzVleldtRDRKUXZ5cGo4Ql8yWEtrMFFQWllNU3VBRHkzNnp2eWpEeUZYd3Rj?oc=5)
+
+---
+
+### [The SGK1-STAT5A-CXCL11-CXCR7/CXCR3 signaling axis: prognostic value and tumor-promoting mechanisms in hypopharyngeal squamous cell carcinoma](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb0lobzRZeDJQMGFMc1hMbWlUcFAxTHdWSzlJclZnRTJWZmktOFlEdWZwWUJqNHJRY2Q0VENDVVE5eHpkaElRSXFadk91UDBaV3VZSVNqOWRoZjd2c0lsTVZKcWo3R0JXa3V5bDhsQlhpZHB4UzRUSlVkNjdVWHdaWEV6YXd0M1BJSkZlNjFkU1dEQVdYSEZDRC0zNmJoUGtYU2Y1NmpyVWhBZw?oc=5)
+
+2026-12-22
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb0lobzRZeDJQMGFMc1hMbWlUcFAxTHdWSzlJclZnRTJWZmktOFlEdWZwWUJqNHJRY2Q0VENDVVE5eHpkaElRSXFadk91UDBaV3VZSVNqOWRoZjd2c0lsTVZKcWo3R0JXa3V5bDhsQlhpZHB4UzRUSlVkNjdVWHdaWEV6YXd0M1BJSkZlNjFkU1dEQVdYSEZDRC0zNmJoUGtYU2Y1NmpyVWhBZw?oc=5)
+
+---
 
 ### [The Market for Recurrent Head and Neck Squamous Cell Carcinoma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdklsM2NhVHliX0ZvMV9MRFBleDJ3ZGtFMDI2clFKblZaVFIwZEJyTUI1SHNjLXc4M1V2ampuT08tVnZnazJWQW9HaFluSVJDT0RqUlA4Rm9GSmwtRDZiWnA2YnItZkVjZG5SQVV5Mk5CNzlidnN2azhUd0hGSmZrV2hCbmctREczSXlGakdhU1VxWVpDeDJUVEY4UnJUNDQ?oc=5)
 

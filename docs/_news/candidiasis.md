@@ -3,9 +3,9 @@ layout: default
 title: "thrush (candidiasis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about thrush (candidiasis). 4 articles, 5 related drugs."
+description: "Health news about thrush (candidiasis). 4 articles, 6 related drugs."
 permalink: /news/candidiasis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # thrush (candidiasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about thrush (candidiasis)?">
-<strong>thrush (candidiasis)</strong> currently has <strong>4 news articles</strong> and 5 related drugs.
+<strong>thrush (candidiasis)</strong> currently has <strong>4 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
