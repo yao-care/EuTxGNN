@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Clopidogrel. 7 predicted indications."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Clopidogrel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Clopidogrel?">
-<strong>Clopidogrel</strong> currently has <strong>13 news articles</strong>, with 7 predicted indications.
+<strong>Clopidogrel</strong> currently has <strong>14 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Why Bengaluru must not ignore migraines - Deccan Herald](https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzhwdy0xYnZMS1Vxbm5abkNhLWVQTngzMVp5bXFsMW1HQjBiYkFncE0tYTZsLXBDS0x5LVF6NHNtVHBhVFhtU1dndWlOU0JjWHRiekFWdzRpbzVjcGZXNXJSQ2FtQ3FpS2pRTko3MER4bThFdDNpd2luWmZScWtPTldQR0V6WS12cVpiUA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Deccan Herald](https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzhwdy0xYnZMS1Vxbm5abkNhLWVQTngzMVp5bXFsMW1HQjBiYkFncE0tYTZsLXBDS0x5LVF6NHNtVHBhVFhtU1dndWlOU0JjWHRiekFWdzRpbzVjcGZXNXJSQ2FtQ3FpS2pRTko3MER4bThFdDNpd2luWmZScWtPTldQR0V6WS12cVpiUA?oc=5)
+
+---
 
 ### [Some Women Say Pregnancy Erased Allergies, Migraines, and More. The Science Is Now Catching Up. - Women's Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMlYtNGxkWHhkUDN3c0J2eGR5alZ5NXp6Mk0zQlNmaWU4WUduemJxNERBODh2MGtMYnhtTVRhdXhMZXBPaEM3cmhROV9WSnlYWklqUUxhQUN1eHl4ckhoYk5EMXcyemY5dDlsRDRiQlU2LXNsS2UtVXJMMnYtMWFadWdKVXVZRW5td0E?oc=5)
 

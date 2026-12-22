@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Rotigotine News
@@ -44,6 +44,56 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 
 ## Related News (50)
 
+### [Scientists may have found a way to stop Parkinson’s in its tracks - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Gck9pNV9IcFc1RUtWSUs1RWpIR2JXOUFlLUMxN1A2QjlLOHhScVoxRTB2VlNObkU0MUw3Rkg5SFNCcXF1Tk5YWi1yeDNNZ3luLUJONUdGNktWVjMwZmwwR2JHUVlqTFZ2U2NuYjJaQQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Gck9pNV9IcFc1RUtWSUs1RWpIR2JXOUFlLUMxN1A2QjlLOHhScVoxRTB2VlNObkU0MUw3Rkg5SFNCcXF1Tk5YWi1yeDNNZ3luLUJONUdGNktWVjMwZmwwR2JHUVlqTFZ2U2NuYjJaQQ?oc=5)
+
+---
+
+### [Eleonora, la diagnosi di ADHD a 27 anni: "Pensavo solo di avere dei difetti. Un segnale è il fumo"](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNU42SWtiOFJoNXlxQVcyc2lfbTBWcTdhQnFyckgxVmxGUWRNeTFtQmN1alh0cjg0Rkxua3FQRmR1aWdXTHJDS3hOdlNzTUZhUjFYS1JYN0ZRUnQ4QXp5enFfTWJ4YVl1OWhQOVdua0dlUjUtb09RUldPRzNyTG1jRDBRaWJ4ZzY2MDFKY0VpTEtjV293VVMtUUMwS2NDdnp5bWhoN0Q5ZGc4ODhqaXZPRWdYLW1MWXF3Nno5dG5ITEFGa1hVcDQ3OU9vUDRrMDlaNUtj?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Fanpage](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNU42SWtiOFJoNXlxQVcyc2lfbTBWcTdhQnFyckgxVmxGUWRNeTFtQmN1alh0cjg0Rkxua3FQRmR1aWdXTHJDS3hOdlNzTUZhUjFYS1JYN0ZRUnQ4QXp5enFfTWJ4YVl1OWhQOVdua0dlUjUtb09RUldPRzNyTG1jRDBRaWJ4ZzY2MDFKY0VpTEtjV293VVMtUUMwS2NDdnp5bWhoN0Q5ZGc4ODhqaXZPRWdYLW1MWXF3Nno5dG5ITEFGa1hVcDQ3OU9vUDRrMDlaNUtj?oc=5)
+
+---
+
+### [José Obeso, neurologue : "Un signe très fréquent de la maladie de Parkinson, auquel personne ne prête attention, est qu'un bras cesse de se balancer en marchant"](https://news.google.com/rss/articles/CBMigAFBVV95cUxNR2xCRld6QWI1Nl9mSzQtRzRzSmRjX1kxQUI0UVVvSV9KaWFTeVROMVRyTVk0VEp3UUM2dmdkM2xjVXpqWG9GYldtdkp1RzkxbUNJSHJUVkZJU25ldmVsRk1uZmIwaE5NSkljbTdUOThnM2tKR1pGZG5XVlJta1RiUQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">maladie de Parkinson</span>
+
+<span class="news-basis">Link: “maladie de Parkinson” → original (approved) indication</span>
+
+Source: [Linternaute.com](https://news.google.com/rss/articles/CBMigAFBVV95cUxNR2xCRld6QWI1Nl9mSzQtRzRzSmRjX1kxQUI0UVVvSV9KaWFTeVROMVRyTVk0VEp3UUM2dmdkM2xjVXpqWG9GYldtdkp1RzkxbUNJSHJUVkZJU25ldmVsRk1uZmIwaE5NSkljbTdUOThnM2tKR1pGZG5XVlJta1RiUQ?oc=5)
+
+---
+
+### [Parkinson's Disease - Early Diagnosis and Rediscovering Independence | THE WEEK India - news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcW51aVl1bTl5T3lGUmpMM2J6MVhjVkc0Z2VKd0F1VHhuYWZ6SWZvcnV1eGlzV05CUTlrLUI0Q25LcWw2dGVSYnVyaFpYejBRdGdTNHVqNnVLYzRHaUI2Ujhoay1EU0ZfQmQ1VkhfWmEzNWlacmdIRVlBVVZTNG9BN05vWkNHTmd5cW54ZHU3YXJmNGJTNHg4NmdZTXRDVjRsVWVITG1Od3p3M1pFQ0ZqRmc5ZW5TUjBF?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcW51aVl1bTl5T3lGUmpMM2J6MVhjVkc0Z2VKd0F1VHhuYWZ6SWZvcnV1eGlzV05CUTlrLUI0Q25LcWw2dGVSYnVyaFpYejBRdGdTNHVqNnVLYzRHaUI2Ujhoay1EU0ZfQmQ1VkhfWmEzNWlacmdIRVlBVVZTNG9BN05vWkNHTmd5cW54ZHU3YXJmNGJTNHg4NmdZTXRDVjRsVWVITG1Od3p3M1pFQ0ZqRmc5ZW5TUjBF?oc=5)
+
+---
+
+### [AI assistance improved neurologists’ parkinsonism diagnoses in a controlled rater study](https://news.google.com/rss/articles/CBMisAFBVV95cUxORll0V1o0LUZwUERDUzBQSXZBRWpWNmZfWE9yM0Z2R2dzMF82WGF1UnRRejJ2RjVEWUFQOXhKa0FybzlEbks4WGR5dW51TVRKX29faEhZTXJ5TWxQNHNQLWtFaEdDLUhualF4TTdaVWZ5MjBDNjcycjRuSEE1Y1dmTDE3NkpyaWpqclkwcFd5QnFKMnVmc3E5NXVjUXpPSkkwS2NzYlpjU0NnUGprRHhZVA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">parkinsonism</span>
+
+<span class="news-basis">Link: “parkinsonism” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxORll0V1o0LUZwUERDUzBQSXZBRWpWNmZfWE9yM0Z2R2dzMF82WGF1UnRRejJ2RjVEWUFQOXhKa0FybzlEbks4WGR5dW51TVRKX29faEhZTXJ5TWxQNHNQLWtFaEdDLUhualF4TTdaVWZ5MjBDNjcycjRuSEE1Y1dmTDE3NkpyaWpqclkwcFd5QnFKMnVmc3E5NXVjUXpPSkkwS2NzYlpjU0NnUGprRHhZVA?oc=5)
+
+---
+
 ### [José A. Obeso, neurólogo, explica una de las primeras señales del párkinson que suele pasar desapercibida: “Se - Diario AS](https://news.google.com/rss/articles/CBMihAJBVV95cUxQc1VJNTZNdldCNTRETVZxbWtZZ3dYUE9UTkc3ZmNacFFyVC1WT1M3Y2tZUDl3a05taE5GaGgzZHRJc29jTzRKNDdWX29PUkpyNEtoMEdBYndKOERUV2NSb2tZWGp0X2FXT1FIa3NLMklMLXotaFZROU8yNUdpUUJpTV9rU1NCOUlibXMtZDM3eTRKd0xnOWpQamFkRVkxVjhFMXdrd1Buem5JV284U0pmckMyU2d5V0VZSU5kVHJ2UGtCWlNYNDg5MGVISWRUNzVFNVV0SGFLa2xMQWVFel9MaTdnQXVlN2dJVGlxS0o2SHYyNmpxcXpRczFvTFBOUjNnLTJTUdIBmAJBVV95cUxQVkpfbW5mUEFRcGhOVWFnOTFxSEs0MWhONDJweC1kSzhLSDE2MGM5QVdDdmU1RDBOODNEeVgwOWQ0emxNWFZ0OEF4RGtGYTdCTkdfSXd0NVBuZHNGdkFGNkNYeFhKa3JQWnA2NWEyMHk3b0VKQ2gxSTBYQ1FlU2pIYmdEYV8zajJZR3pGNDFfTEFxck5KZVhqTXdiRU5ZMTNGUVBSVXpCZHl2amY5RmpTaGp4YUpfU05nTTV4V0hFV19pa0cyZVB1WFNDNWt0WTQxNjNlM01naDhIWDZCYzY3S0xLTjgzMWZqY0F2RkdpZ04zd3hIR0lMcjRjelJaQ2VBb0dYX18yN0tLaEc4dWQ0UndfSEpPNHVK?oc=5)
 
 2026-12-18 <span class="news-indication-tag">enfermedad de Parkinson</span>
@@ -61,6 +111,16 @@ Source: [Diario AS](https://news.google.com/rss/articles/CBMihAJBVV95cUxQc1VJNTZ
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [The Indian Express](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQzlYVlI5MlNtNnVKV0JSa0pHc3ZTTlJCdW4yWVlwa0d5LXpuQ0dzR3lqSkJ5U05WQmZCWUZ0MzVTUkZxcDFRb2dkZXhzdGVKWlhNaF9Xa2hFWGpDeGdyeERXbk4wRGFrODh1ZWZBVUIzdnZVbFlOTmkyTmJCeURzbkNoem42OUNIeEtBQlB0NnBXZ203a2VLY08ySnJqZTRwZGl5a3JSaG5lQmMycTExT3Eta0pHaUlCTU800gHCAUFVX3lxTFBoQ1NkZjl4REdQOHdQMy1LcW9IUEFJOGgyUnkzMDJGTEFCUmY5elYyV0Zmdm1yaWlOVGxfTjlnUjBEY0xiMEhwRDVMS1ZQOXIxUDdJSVllYVRfZTQwakVWLURkemtXMDBObDE2ZmJYZWRSNGNUZDVuME5YbnNES05zUkNWeVc1X1VUR0hVRWJUa0V2SWZMS2lCbHpiNTdtZ2g3MVlMdm1VaFlocGQwSF9HcmFnRzRjSWUzR2hNX0pyMFFn?oc=5)
+
+---
+
+### [Lao Cai Provincial Traditional Medicine Hospital updates its knowledge on the diagnosis and treatment of Parkinson's disease.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaDdjYzhDSzB5OXNsRjIta3FjbWdzSno2ODZpYmFEY2puc0V4eWJScXJSMWVOYVR4VmRkaTZMQ0R2OHg4YnFyT1ZoWkdBck5LQzJERVgyREpTeDFTSmtwYUFXb1p3aE1RT0VibEd0SExPTFZfYjlDNUwxSHQzaTl3aFdES0NjZmVfTzJZNFViTjJ0VmVzVjQ5dTJaMEFrOTdPU0hTYVVva3dpd0ZfZm95YWxRN1Q4RThk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaDdjYzhDSzB5OXNsRjIta3FjbWdzSno2ODZpYmFEY2puc0V4eWJScXJSMWVOYVR4VmRkaTZMQ0R2OHg4YnFyT1ZoWkdBck5LQzJERVgyREpTeDFTSmtwYUFXb1p3aE1RT0VibEd0SExPTFZfYjlDNUwxSHQzaTl3aFdES0NjZmVfTzJZNFViTjJ0VmVzVjQ5dTJaMEFrOTdPU0hTYVVva3dpd0ZfZm95YWxRN1Q4RThk?oc=5)
 
 ---
 
@@ -204,6 +264,16 @@ Source: [Psyche](https://news.google.com/rss/articles/CBMikgFBVV95cUxOTTFpRkJLYU
 
 ---
 
+### [Un neurólogo desvela una señal temprana del párkinson que casi nadie detecta y aparece al caminar](https://news.google.com/rss/articles/CBMivgFBVV95cUxOUEtjVTBpOGVSTWFkZEowYjl6WjE4R1RrN1p3RkhxQ1g5YVByVTF3MDU5RDJxNjNNdFVMM1NPcjBQRUp3ZzYtNmtoX2JWb3BqSXhfQWxocGt6N3dmdUZ1SmVvcHVrb0VWMkFpZVVfSlU0SGFrdThScTl4VEdKWnQ3NGQzcTZrSDNraWRvSEg0Tklvb1liQXMzVTNuby1wQzhGbVRKTldVTno5QndFMHA0U3NMU2laSEtmZzJyRXB30gHDAUFVX3lxTE1yQWVCTmRFXzRqSUdZWmNyOU1ldlpJWXZBM3lZRWRUMGpfYm9iRnJjYnZGc2RJc0ZJNEVjQ1Y0NEh4Y0hkNUVsQ3BjWWNSN0xVWURoNE14N2NwWEp4QXR4TzFtMUVYZGZNM05ZZ25XNGNmRGNmQ0pSNDRwdkdNV1lEVG9FMFMyZEdFQjk5LVAzN0hSeUFMNXk4cmp5V3JfYUxGbFFEY20tUE9KMC1nSUdOOVhvbFM1SWpkRUx6VmNubjg4VQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">enfermedad de Parkinson</span>
+
+<span class="news-basis">Link: “enfermedad de Parkinson” → original (approved) indication</span>
+
+Source: [Elplural.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxOUEtjVTBpOGVSTWFkZEowYjl6WjE4R1RrN1p3RkhxQ1g5YVByVTF3MDU5RDJxNjNNdFVMM1NPcjBQRUp3ZzYtNmtoX2JWb3BqSXhfQWxocGt6N3dmdUZ1SmVvcHVrb0VWMkFpZVVfSlU0SGFrdThScTl4VEdKWnQ3NGQzcTZrSDNraWRvSEg0Tklvb1liQXMzVTNuby1wQzhGbVRKTldVTno5QndFMHA0U3NMU2laSEtmZzJyRXB30gHDAUFVX3lxTE1yQWVCTmRFXzRqSUdZWmNyOU1ldlpJWXZBM3lZRWRUMGpfYm9iRnJjYnZGc2RJc0ZJNEVjQ1Y0NEh4Y0hkNUVsQ3BjWWNSN0xVWURoNE14N2NwWEp4QXR4TzFtMUVYZGZNM05ZZ25XNGNmRGNmQ0pSNDRwdkdNV1lEVG9FMFMyZEdFQjk5LVAzN0hSeUFMNXk4cmp5V3JfYUxGbFFEY20tUE9KMC1nSUdOOVhvbFM1SWpkRUx6VmNubjg4VQ?oc=5)
+
+---
+
 ### [Viral Sim Shows What It’s Really Like Living With ADHD](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMW5Uc21RUGJtb2R6VXc2aFBkZ1BLT3BBSkZlandzY01LeUx1UlF0X0pfLVNDWW56X1lRek83ZHF5M2R5ZU9UTXgzMGxoLXkzUC1tRVFHM085ZmZqckZqYjNxdVFKYXZqRno0YnhkenRmX0xWaERwQVBnSVZ2YlFjQXhBLXJvSGdjQW5n?oc=5)
 
 2026-12-16 <span class="news-indication-tag">ADHD</span>
@@ -231,6 +301,16 @@ Source: [International Business Times UK](https://news.google.com/rss/articles/C
 <span class="news-basis">Link: “enfermedad de Parkinson” → original (approved) indication</span>
 
 Source: [La Vanguardia](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUjVIODNudkllbEMyMDJ5Z3F6LUxRb2R0cFdPX0xXVzY0SGVtQlJCejNIT2tCQ0Y0Tjl0NXZod3NpRk1EUkhxVnRLQTBIZmw3VG9HS25yUEMybllCRS1xNFpsbmRqdGtaTkVYbG16dTMycmlvYXoyLU5oRmZ1UVpzZGlaSU5HWTZBQWhwbzdwTkw5LWc4dDN6RVVMbGFoRGl6RHE1bm5uMlN6dXd0RC12X2pzbVFKYThPN2tZdEZnRkZ5eUR1TFMzUEF2OW9nN3ZrX1BxbG5yVjgwZ1ZYcFdFX2VxSV9FeGF5VWYyNmZ4OE4xZ29QXzRTZVZR0gH_AUFVX3lxTFBuOXBSRzlNSTZTclhIemRvQ3FIbFU4SFNpWE5uRjlqS052YzlRbE9WVUtXdHkzRWhGc21BM2Q3bTBieEh0RGtKYzZBZ3c3anBzOVdRWHNnRUNhOTB3YkZ3OFB1ZFBrc0FIdU56aWpyZ2tBRThuZklBa0pDWTZrTjFWVFk4aTVxTkFRX1dvUHBpS0Z3SmhoRVNpcFMxNEZJM2ZIYzhaZGs4TENsT1dxQldBbzRkVG52WGp1MEhfNmZBazZ4NmlTVExqeG9KZ3JiVU5fdkJpbFAxTVlGU2pZU2RKTDhOSXFVUUZRTHZOZ1dnTVdQc3NCWWc2SXVjSUtBMA?oc=5)
+
+---
+
+### [Parkinson's Disease - UF Health](https://news.google.com/rss/articles/CBMickFVX3lxTE5qY3otSnptbWtwX3dZbUtMVE5DQnVhUVNMaXVxdUd3SW50ZVdnTzNxMkpaTzFCLW1vLWVHTHZ4LUJCU0s2bElHOTJ2X2syOTNta25RdFNPWXJHTVJDQWdPYzlfaHZxd2dkQnByMjZnTGdMdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [UF Health](https://news.google.com/rss/articles/CBMickFVX3lxTE5qY3otSnptbWtwX3dZbUtMVE5DQnVhUVNMaXVxdUd3SW50ZVdnTzNxMkpaTzFCLW1vLWVHTHZ4LUJCU0s2bElHOTJ2X2syOTNta25RdFNPWXJHTVJDQWdPYzlfaHZxd2dkQnByMjZnTGdMdw?oc=5)
 
 ---
 
@@ -461,86 +541,6 @@ Source: [The Sun](https://news.google.com/rss/articles/CBMihAFBVV95cUxQbm1WVjZhW
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE05azlXT0ZIRlhtbDdPMTVaYmdnQ1c0ckI4bkFGRFczN1kwWXNJWjk2bnFSUVVvZ0ZnbDBmRk85NmZYZWJqLXZjQmNoQkkwbHJBYTNr?oc=5) · [People.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNemJ0VDhrUzJ0cFNLSXQ4bUY3Qmx2eGZhM2VvMWx3ODctRXVKYmJJeXdXdUgwN29WTHZjVWlrb1RPVk5OeEZQZzJMREpKc1V3MmtNQUVqNVN4X09fTFh0WC0tRXlLU2gtaVBXeWhzQWJvVHhwTFdJRkdheUtEYzk4Y0ZNMFRNTS1zSnVfd01HZkRndkpRUkZfLVBZLVZYNzg4bGNMaVlna0d5VDg?oc=5)
-
----
-
-### [Live Webinar January 13: Female Hormones and ADHD: The Impact on Brain and Body](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uOVVPekZxYjF3Y2U3aTJaYWJEdzlWeEhpMU9wVEdJUnRGcXBBaERTTDQtMHdfUllPRlFCLW9xWEFCZXJDeTBIbFY4dDVIM2ZnRVNSbFhsRnYzQ3hrVHZfU2dYZjNuRkZm?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [ADDitude](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uOVVPekZxYjF3Y2U3aTJaYWJEdzlWeEhpMU9wVEdJUnRGcXBBaERTTDQtMHdfUllPRlFCLW9xWEFCZXJDeTBIbFY4dDVIM2ZnRVNSbFhsRnYzQ3hrVHZfU2dYZjNuRkZm?oc=5)
-
----
-
-### [Undiagnosed ADHD may lead to illicit drug use - Experts - Sinar Daily](https://news.google.com/rss/articles/CBMisAFBVV95cUxPQW1oR01ySDdXYW1qY0ROQnpZZGYyZnF0OTdjbVViY0F5aWZpTUIxSHE5UXZUa1Rsc0FUa0pKT0VaYjBnd2VlMVJLb3A4LW9yWlBTMXZmQWEzMXZpaDZxajMwRU5LZExqQzRFZi1pckhhRGRYTmdoUV9uWGZDTTgtemk2bGNoWmp4UFZWM2hnY0xqTWRJOFhrbXktbXdPX0VjZDc4TEw1S1hLSlFUclI4ZQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Sinar Daily](https://news.google.com/rss/articles/CBMisAFBVV95cUxPQW1oR01ySDdXYW1qY0ROQnpZZGYyZnF0OTdjbVViY0F5aWZpTUIxSHE5UXZUa1Rsc0FUa0pKT0VaYjBnd2VlMVJLb3A4LW9yWlBTMXZmQWEzMXZpaDZxajMwRU5LZExqQzRFZi1pckhhRGRYTmdoUV9uWGZDTTgtemk2bGNoWmp4UFZWM2hnY0xqTWRJOFhrbXktbXdPX0VjZDc4TEw1S1hLSlFUclI4ZQ?oc=5)
-
----
-
-### [ADHD drugs in pregnancy not linked to neurodevelopmental disorders in children, Nordic study finds - Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbElfOHFDYl91RnpnT2tqUmNielpXbWQwblM3Wmt6ZzNwR2g4eGJTQnc1Ym0yM3ZncFZORWlhckRSckcyUU9tZTF6ZEJiZ3RsaHRqS0dvdlNHOUtNelVXeHc3Yk91N0JiR285a0FmOVV1NGMzN0I3bkZwQWZtWklYd2pRSE50LXNEb3ppSVFuRHN3OVNucE0xWU5OLWdPUjVtRXc2RzV0ZDlYZGRyT2ctaFIydXJQcWtEWDFiOWJNWnMzcTZrT1k5RjNkWGNwUk1ZdE9jNll1OFFqOVFyMVE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbElfOHFDYl91RnpnT2tqUmNielpXbWQwblM3Wmt6ZzNwR2g4eGJTQnc1Ym0yM3ZncFZORWlhckRSckcyUU9tZTF6ZEJiZ3RsaHRqS0dvdlNHOUtNelVXeHc3Yk91N0JiR285a0FmOVV1NGMzN0I3bkZwQWZtWklYd2pRSE50LXNEb3ppSVFuRHN3OVNucE0xWU5OLWdPUjVtRXc2RzV0ZDlYZGRyT2ctaFIydXJQcWtEWDFiOWJNWnMzcTZrT1k5RjNkWGNwUk1ZdE9jNll1OFFqOVFyMVE?oc=5)
-
----
-
-### [Parkinson's Initiative Seeks Common Language for Patient Data - Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNGgzMFlndVdCdzRnSkpwd1pqMHFzMG5JUjR0dzF5eXAtSE1RYU93MnZVelV5VEhiTnB0VUhCZmY1NlB6d2JLR1FRdElXS2J5UklZM2VDQWRwTGRfNDByVW5hRXY5UTJ3NXhLZ29QRVljVjdkVkRpOFU3bU1iQ19PR203VUtELUE1d1RF?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Parkinson's</span>
-
-<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
-
-Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNGgzMFlndVdCdzRnSkpwd1pqMHFzMG5JUjR0dzF5eXAtSE1RYU93MnZVelV5VEhiTnB0VUhCZmY1NlB6d2JLR1FRdElXS2J5UklZM2VDQWRwTGRfNDByVW5hRXY5UTJ3NXhLZ29QRVljVjdkVkRpOFU3bU1iQ19PR203VUtELUE1d1RF?oc=5)
-
----
-
-### [Alterity Therapeutics (ASX:ATH): Parkinson's Drug Developer Edges Closer to Late-Stage Trials - Kalkine Media](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQzROUHZKR2oxQ2hVU0t2SzYxRlRFS1lnb09iTnJUN3h6djBCelFRem9EeUtQbUhjMnpmT18yN1VNWDVLNk5XaTJiT01NeWloMmFkajZpRFJjYXgwcWJTVlgyUUVhWk15WGt1ZDBUT29jSVZKUTJSekFuX2hfeTBsdDJQN2RZT2tDV3BKb1NvNnNqaTdRUnFMN3pIWWdDeUZTN21YQUc0Q2lYRUFfS0pWdFBnNVhkYTVpLWIySl9tYlk2V01XZUVfMQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Parkinson's</span>
-
-<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
-
-Source: [Kalkine Media](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQzROUHZKR2oxQ2hVU0t2SzYxRlRFS1lnb09iTnJUN3h6djBCelFRem9EeUtQbUhjMnpmT18yN1VNWDVLNk5XaTJiT01NeWloMmFkajZpRFJjYXgwcWJTVlgyUUVhWk15WGt1ZDBUT29jSVZKUTJSekFuX2hfeTBsdDJQN2RZT2tDV3BKb1NvNnNqaTdRUnFMN3pIWWdDeUZTN21YQUc0Q2lYRUFfS0pWdFBnNVhkYTVpLWIySl9tYlk2V01XZUVfMQ?oc=5)
-
----
-
-### [What the Hollow-Face Illusion May Reveal About Schizophrenia](https://news.google.com/rss/articles/CBMigwFBVV95cUxOM2VaWkRSSkVYS1hnd1l0RW16NVBodVhjOXN3N3R2SnBWZkl3cjVySURtUE12ZEZzSHBhWHlSTXRqY1FMUFNocWFaX3U2M1lfMHVQYjFHdDBac1g0NXpHZm5FNURpaFJGRE5wMUR3eGRUaWM0ZGM2ZVRnRGVMN2U0eExhWQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [NeoTeo](https://news.google.com/rss/articles/CBMigwFBVV95cUxOM2VaWkRSSkVYS1hnd1l0RW16NVBodVhjOXN3N3R2SnBWZkl3cjVySURtUE12ZEZzSHBhWHlSTXRqY1FMUFNocWFaX3U2M1lfMHVQYjFHdDBac1g0NXpHZm5FNURpaFJGRE5wMUR3eGRUaWM0ZGM2ZVRnRGVMN2U0eExhWQ?oc=5)
-
----
-
-### [More Timely Access to VYALEV® for Eligible Quebecers Living with Advanced Parkinson's Disease - Investing News Network](https://news.google.com/rss/articles/CBMivgFBVV95cUxPblFxSWhWN01zdjVtUkJEY2dOY2JiNUtETGtESTIwMXdsM044ZkZjVTk1MXFnQlJNWlhNeGpHeTVHNEh4ZERtZFBwN3BSbHNRRVdfTUVUVXZudUxGd01WUUZPY3dnZVFZeTVhRjlFQTNuSmw2VHlTSEdOSmZRSkVPX2lpalZtLTRMendtd2JUQzNFWEZqQzBkTUdFU04yTGxpcE1XaDFZbnJLQXQtUy1NSW5JNXFnTi16ODVreDFB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Parkinson's</span>
-
-<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
-
-Source: [Investing News Network](https://news.google.com/rss/articles/CBMivgFBVV95cUxPblFxSWhWN01zdjVtUkJEY2dOY2JiNUtETGtESTIwMXdsM044ZkZjVTk1MXFnQlJNWlhNeGpHeTVHNEh4ZERtZFBwN3BSbHNRRVdfTUVUVXZudUxGd01WUUZPY3dnZVFZeTVhRjlFQTNuSmw2VHlTSEdOSmZRSkVPX2lpalZtLTRMendtd2JUQzNFWEZqQzBkTUdFU04yTGxpcE1XaDFZbnJLQXQtUy1NSW5JNXFnTi16ODVreDFB?oc=5)
-
----
-
-### [How Dopamine Modulates Body Movement in Mice May Provide Insights into Parkinson's - Genetic Engineering and Biotechnology News](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcmdFdTVrUGdISEt1VFI0Q1MzS25xUnlmVllVTTNYZ2l5Yk13SjB2VWZ6ZDltVEJhal9jTnR0Tjh2RjV5Ul9QSzIwMHJ5U1hNLS1FNE52YWh0TDd0a0REOUw3cUE5WjNOVW5nMU1FdFJhZTU3b19ZdElTRVZyclFsbWl4T190ZzViV2w4bk5OQ1dxeFJEdDBDUEZ5dU1kY1RSWlpfN1ZDaHRNcHZOWURPYktSUjZYcmRnMTRUcHpRc1RrVWdkbTBxbWJ4a3JVdWZmcEdyV0hB?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Dopamine</span> <span class="news-indication-tag">Parkinson's</span>
-
-<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
-
-Source: [Genetic Engineering and Biotechnology News](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcmdFdTVrUGdISEt1VFI0Q1MzS25xUnlmVllVTTNYZ2l5Yk13SjB2VWZ6ZDltVEJhal9jTnR0Tjh2RjV5Ul9QSzIwMHJ5U1hNLS1FNE52YWh0TDd0a0REOUw3cUE5WjNOVW5nMU1FdFJhZTU3b19ZdElTRVZyclFsbWl4T190ZzViV2w4bk5OQ1dxeFJEdDBDUEZ5dU1kY1RSWlpfN1ZDaHRNcHZOWURPYktSUjZYcmRnMTRUcHpRc1RrVWdkbTBxbWJ4a3JVdWZmcEdyV0hB?oc=5)
 
 ---
 

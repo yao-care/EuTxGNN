@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Mometasone. 1 predicted indications."
 permalink: /news/mometasone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Mometasone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Mometasone?">
-<strong>Mometasone</strong> currently has <strong>20 news articles</strong>, with 1 predicted indications.
+<strong>Mometasone</strong> currently has <strong>26 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,67 @@ This page combines the AI-predicted indications for Mometasone with the latest h
 <p><a href="{{ '/drugs/mometasone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (26)
+
+### [Descubren dos nuevos perfiles de asma infantil que podrían mejorar los tratamientos personalizados](https://news.google.com/rss/articles/CBMijgJBVV95cUxQeThCSW5rMjh2NnE3ZnFCUnk1TTQtcENEQTZ2WWNUZmFBdkx2REJCMldKTFI1dnVmYnFLa3RvY084YjREbmpVVUl2d1l0OE44RTByTFlMYzhoX1QtNHdDaksxYzlfSk8zeTgyNmFqMTlyVU5rYWN1UGl5Nmh3ME96cFBrQTVSeDB1cF9mYnZkX0xqejdDRTdtbnQwWjBrTl8zZVp6VG53a1dFWVpjOEFPR0dCbWRzaTF1bTBqM3JLaTJ3UnFSSzNSREdNdlRxZDlkbFpDcGxzZFBSY010LW14bVFkSEdab3dEYjV2dy0yYnk1dXd2dFZEQjlVRVd5UTBUWkRNUEFvbFJJdEdsMkHSAY4CQVVfeXFMT215dVd0RVFTLWRzeXJSUWZJNTFxUmJwcjJ5WEJzSEgzS2QtdzlYT1gwUjNMUW1KbC1tU05sTjBRVHpHQnZ3Z1RUTDdPTWtZM3RFckZhdHlQZW9OaXZhd080aHA5VXZQR3Q2QUlZQUdTdDZaYWdCWEstZFZveFNMNXcyNGtCamFIeWx6VUFldGJtVEY1TERhNms5MFlwaU1mVEItVGQ1dFprVGJ6bThSX2xlT0F4aWVTZ0FEZTcwZXVHY3pxTEtkaVh3VTZkbjRUOTY2ZjhLWW5pdGdqTGZ0cmV0VkZjVHdhd1lHdzNCVHB2dndKVFVXVy1TOGRXUTdvWjNHUUlMR0pJcmxROFhB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">asma</span>
+
+<span class="news-basis">Link: “asma” → original (approved) indication</span>
+
+Source: [LaSexta](https://news.google.com/rss/articles/CBMijgJBVV95cUxQeThCSW5rMjh2NnE3ZnFCUnk1TTQtcENEQTZ2WWNUZmFBdkx2REJCMldKTFI1dnVmYnFLa3RvY084YjREbmpVVUl2d1l0OE44RTByTFlMYzhoX1QtNHdDaksxYzlfSk8zeTgyNmFqMTlyVU5rYWN1UGl5Nmh3ME96cFBrQTVSeDB1cF9mYnZkX0xqejdDRTdtbnQwWjBrTl8zZVp6VG53a1dFWVpjOEFPR0dCbWRzaTF1bTBqM3JLaTJ3UnFSSzNSREdNdlRxZDlkbFpDcGxzZFBSY010LW14bVFkSEdab3dEYjV2dy0yYnk1dXd2dFZEQjlVRVd5UTBUWkRNUEFvbFJJdEdsMkHSAY4CQVVfeXFMT215dVd0RVFTLWRzeXJSUWZJNTFxUmJwcjJ5WEJzSEgzS2QtdzlYT1gwUjNMUW1KbC1tU05sTjBRVHpHQnZ3Z1RUTDdPTWtZM3RFckZhdHlQZW9OaXZhd080aHA5VXZQR3Q2QUlZQUdTdDZaYWdCWEstZFZveFNMNXcyNGtCamFIeWx6VUFldGJtVEY1TERhNms5MFlwaU1mVEItVGQ1dFprVGJ6bThSX2xlT0F4aWVTZ0FEZTcwZXVHY3pxTEtkaVh3VTZkbjRUOTY2ZjhLWW5pdGdqTGZ0cmV0VkZjVHdhd1lHdzNCVHB2dndKVFVXVy1TOGRXUTdvWjNHUUlMR0pJcmxROFhB?oc=5)
+
+---
+
+### [Wie Sie Ihre Asthma-Patienten in Remission bringen - Ärzte Zeitung](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaWdlVGxNN0l3bXI0YzI2Q2ZhVVp6QWwxd3l5N1c2cWVNVVFCeWROalhMUC15TlZDbVRZWnowR2hYRHZTaVc1X1djVXFOczJlZEhhSlZXeXU3MG1RTnVmWmU2eXRUY054SWVETk1qSGI1RndYNjNhQUhNR3ZWdERkaVBrdFo?oc=5)
+
+2026-12-21 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaWdlVGxNN0l3bXI0YzI2Q2ZhVVp6QWwxd3l5N1c2cWVNVVFCeWROalhMUC15TlZDbVRZWnowR2hYRHZTaVc1X1djVXFOczJlZEhhSlZXeXU3MG1RTnVmWmU2eXRUY054SWVETk1qSGI1RndYNjNhQUhNR3ZWdERkaVBrdFo?oc=5)
+
+---
+
+### [Colon-to-lung migration of IgA plasma cells drives a mucosal immune trade-off in allergic asthma](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
+
+2026-12-21 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">allergic asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
+
+---
+
+### [Pediatric Asthma Reports Show Disproportionate Allergy Signals for Omalizumab](https://news.google.com/rss/articles/CBMipAFBVV95cUxPbTdSWG53QmtUTk5rTy01SmpaOTJTcTZab0xPX2JvM1pXc3dHaVFTMnRCQ3FEajg0OHpDWnRuTkRpVktyOTBtZEwyLXJ6SG9JckRfZmtnOWZXUHlNQURCdW9MMkF0d3gyVDZNZ3BEcnRKNEdKZkZpSm1DMjZsblBOb1NTM3ZWMDN1cF81ckYyRWlTMnpLMklaNzc4YjJFQ0dYVVhiTA?oc=5)
+
+2026-12-20 <span class="news-drug-tag">Omalizumab</span> <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxPbTdSWG53QmtUTk5rTy01SmpaOTJTcTZab0xPX2JvM1pXc3dHaVFTMnRCQ3FEajg0OHpDWnRuTkRpVktyOTBtZEwyLXJ6SG9JckRfZmtnOWZXUHlNQURCdW9MMkF0d3gyVDZNZ3BEcnRKNEdKZkZpSm1DMjZsblBOb1NTM3ZWMDN1cF81ckYyRWlTMnpLMklaNzc4YjJFQ0dYVVhiTA?oc=5)
+
+---
+
+### [Season-specific associations of air pollution temperature and pollen with asthma emergency department visits in New York City](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aNlBON0FGcjcxZmVYSFoxNkJJdFpTekNjSkJwTGpORTdhbkN1bmZCTjRNcVRvaDlNU0QxOTd0N1ZKMExGeHdQM1FuOWRrTGpSWGd3Unc3aHdOWG5UdzVR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aNlBON0FGcjcxZmVYSFoxNkJJdFpTekNjSkJwTGpORTdhbkN1bmZCTjRNcVRvaDlNU0QxOTd0N1ZKMExGeHdQM1FuOWRrTGpSWGd3Unc3aHdOWG5UdzVR?oc=5)
+
+---
+
+### [New study looks at managing multiple conditions for people living with severe asthma - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYzN2djd5RWV1aFdicGlvVEpMSHJONFdTY28xeHVSdTl6cXhwcy13VHdWSld6TmVyaHpVeEVKVk1IUmNxWlFWc1NTdGI1WUtaQjJ4dXVUREZPUUsxN1lEc2FPM09sVHZFbEhHVW96TnE5eUVtU0sxdm5kREhkTE1VLTFaMEEzSk1NYWhGNXVDa2UwSUsxT05IR1QxcHlEVWJ2NG5MT1hvS1djYnZjdWZHV2J4Ny04SUw2VzhyUEw0QjA3aTZENlE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYzN2djd5RWV1aFdicGlvVEpMSHJONFdTY28xeHVSdTl6cXhwcy13VHdWSld6TmVyaHpVeEVKVk1IUmNxWlFWc1NTdGI1WUtaQjJ4dXVUREZPUUsxN1lEc2FPM09sVHZFbEhHVW96TnE5eUVtU0sxdm5kREhkTE1VLTFaMEEzSk1NYWhGNXVDa2UwSUsxT05IR1QxcHlEVWJ2NG5MT1hvS1djYnZjdWZHV2J4Ny04SUw2VzhyUEw0QjA3aTZENlE?oc=5)
+
+---
 
 ### [Asthma drug linked to nightmares in children - The Telegraph](https://news.google.com/rss/articles/CBMikgFBVV95cUxPR29zenNMRC1UV3B3Rk9pTEZRbUJmQ2pNc2RGVlNjNEFJcGdXS21xSXNYMUwtWE5VVkpaalR5Mmd6QUVfcUJWMGtaaktGZ2lPMjJNSHBXTXhOX1lDNkRSaDBjMS1GZXRGbzRsRkY2em93bklyV05naHhOY0dySFFmYWpOcTJHeHQ5Yk5wUjJ1LTlaQQ?oc=5)
 

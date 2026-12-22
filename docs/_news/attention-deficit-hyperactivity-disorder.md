@@ -3,9 +3,9 @@ layout: default
 title: "ADHD (attention deficit-hyperactivity disorder) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about ADHD (attention deficit-hyperactivity disorder). 36 articles, 3 related drugs."
+description: "Health news about ADHD (attention deficit-hyperactivity disorder). 37 articles, 3 related drugs."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # ADHD (attention deficit-hyperactivity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>36 news articles</strong> and 3 related drugs.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>37 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “ADHD” and lists the 
 </ul>
 </div>
 
-## Related News (36)
+## Related News (37)
+
+### [Eleonora, la diagnosi di ADHD a 27 anni: "Pensavo solo di avere dei difetti. Un segnale è il fumo"](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNU42SWtiOFJoNXlxQVcyc2lfbTBWcTdhQnFyckgxVmxGUWRNeTFtQmN1alh0cjg0Rkxua3FQRmR1aWdXTHJDS3hOdlNzTUZhUjFYS1JYN0ZRUnQ4QXp5enFfTWJ4YVl1OWhQOVdua0dlUjUtb09RUldPRzNyTG1jRDBRaWJ4ZzY2MDFKY0VpTEtjV293VVMtUUMwS2NDdnp5bWhoN0Q5ZGc4ODhqaXZPRWdYLW1MWXF3Nno5dG5ITEFGa1hVcDQ3OU9vUDRrMDlaNUtj?oc=5)
+
+2026-12-20
+
+Source: [Fanpage](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNU42SWtiOFJoNXlxQVcyc2lfbTBWcTdhQnFyckgxVmxGUWRNeTFtQmN1alh0cjg0Rkxua3FQRmR1aWdXTHJDS3hOdlNzTUZhUjFYS1JYN0ZRUnQ4QXp5enFfTWJ4YVl1OWhQOVdua0dlUjUtb09RUldPRzNyTG1jRDBRaWJ4ZzY2MDFKY0VpTEtjV293VVMtUUMwS2NDdnp5bWhoN0Q5ZGc4ODhqaXZPRWdYLW1MWXF3Nno5dG5ITEFGa1hVcDQ3OU9vUDRrMDlaNUtj?oc=5)
+
+---
 
 ### [Alia Bhatt on ADHD after motherhood: Why symptoms can become harder to manage after childbirth - The Indian Express](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQzlYVlI5MlNtNnVKV0JSa0pHc3ZTTlJCdW4yWVlwa0d5LXpuQ0dzR3lqSkJ5U05WQmZCWUZ0MzVTUkZxcDFRb2dkZXhzdGVKWlhNaF9Xa2hFWGpDeGdyeERXbk4wRGFrODh1ZWZBVUIzdnZVbFlOTmkyTmJCeURzbkNoem42OUNIeEtBQlB0NnBXZ203a2VLY08ySnJqZTRwZGl5a3JSaG5lQmMycTExT3Eta0pHaUlCTU800gHCAUFVX3lxTFBoQ1NkZjl4REdQOHdQMy1LcW9IUEFJOGgyUnkzMDJGTEFCUmY5elYyV0Zmdm1yaWlOVGxfTjlnUjBEY0xiMEhwRDVMS1ZQOXIxUDdJSVllYVRfZTQwakVWLURkemtXMDBObDE2ZmJYZWRSNGNUZDVuME5YbnNES05zUkNWeVc1X1VUR0hVRWJUa0V2SWZMS2lCbHpiNTdtZ2g3MVlMdm1VaFlocGQwSF9HcmFnRzRjSWUzR2hNX0pyMFFn?oc=5)
 

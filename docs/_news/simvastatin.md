@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Simvastatin. 5 predicted indications."
 permalink: /news/simvastatin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Simvastatin News
@@ -38,6 +38,26 @@ This page combines the AI-predicted indications for Simvastatin with the latest 
 </div>
 
 ## Related News (50)
+
+### [NHS fruit juice warning to millions on statins, amlodipine and anxiety meds in UK - Daily Express](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVR6Ym5PT0RpdXR6YVcyWkNXNi1QM29SMXhPYWFBMHJ4dzdOVEtiaEdWY1BGd0h1SFBkYlN1ekxmVzNJNkNaSUlKdm9fLUdpRXF3dm9HY0hod29JZy10Y0pKZWh4UTRLRVZ3eVE1azdHYmRKNVJ5Q1JXMldZSTdYdVEwWTJrTWdqZlZPWtIBkgFBVV95cUxQWHlwTUVkbmd0UWtIRmFyaU1JYnFJUV9WWGhGM1F4SnBySWdhOFZzREZZY3hpUlNvYi15M2JLQ3N4bEcwMUpDRHJpR01LYmhSSHFiQnNxNDZSV3VEZjlEYTBfTHA3dEZHWU1UZmJpZmkyT0xNNkJWRW9oWDM4NFhORE5lM0pMYXU2aGd4QWV4ZThuQQ?oc=5)
+
+2026-12-20 <span class="news-drug-tag">Amlodipine</span> <span class="news-drug-tag">Simvastatin</span>
+
+<span class="news-basis">Link: “simvastatin” → the news mentions this drug</span>
+
+Source: [Daily Express](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVR6Ym5PT0RpdXR6YVcyWkNXNi1QM29SMXhPYWFBMHJ4dzdOVEtiaEdWY1BGd0h1SFBkYlN1ekxmVzNJNkNaSUlKdm9fLUdpRXF3dm9HY0hod29JZy10Y0pKZWh4UTRLRVZ3eVE1azdHYmRKNVJ5Q1JXMldZSTdYdVEwWTJrTWdqZlZPWtIBkgFBVV95cUxQWHlwTUVkbmd0UWtIRmFyaU1JYnFJUV9WWGhGM1F4SnBySWdhOFZzREZZY3hpUlNvYi15M2JLQ3N4bEcwMUpDRHJpR01LYmhSSHFiQnNxNDZSV3VEZjlEYTBfTHA3dEZHWU1UZmJpZmkyT0xNNkJWRW9oWDM4NFhORE5lM0pMYXU2aGd4QWV4ZThuQQ?oc=5)
+
+---
+
+### [Pharmacist 'shouldn't ignore' warning for anyone on Atorvastatin - The Mirror](https://news.google.com/rss/articles/CBMikAFBVV95cUxPS2k4bGxwSEJmR0ZZQWFzUUJxVVlQaURzczg5dDVfeklNYzNpcFlKQXB3Zy1RSGpEV1dWOWxVYS1qSXFCNjN6Y0hTaFVaTmZRZXVWcUlyRnh0am55SXNoZ2ZHcDRfMWc3WXNsSEI3d1BSTnV0Q1MweDJvTzd3SExqNFZtM1QzU2RJV3BmdjBQdHjSAZYBQVVfeXFMUFZyTndKd0ZMd19ZSnVqUEpidHVIc1p5bjhBUldXUldrc285X0R5VnZDT1JFZldVbkw3bTVuczF0YjN5SlRZVkVnRDJ4bVJIWVBVcVpDOFFPU2JnVzJPczItc3NTRFhhbXZQem80OVBZR3phd0VyVUNNYzZ2NG5HWjM2eFVrcGE1Z1hHaUFiWXpDX3NzSXhR?oc=5)
+
+2026-12-20 <span class="news-drug-tag">Amlodipine</span> <span class="news-drug-tag">Simvastatin</span>
+
+<span class="news-basis">Link: “simvastatin” → the news mentions this drug</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMikAFBVV95cUxPS2k4bGxwSEJmR0ZZQWFzUUJxVVlQaURzczg5dDVfeklNYzNpcFlKQXB3Zy1RSGpEV1dWOWxVYS1qSXFCNjN6Y0hTaFVaTmZRZXVWcUlyRnh0am55SXNoZ2ZHcDRfMWc3WXNsSEI3d1BSTnV0Q1MweDJvTzd3SExqNFZtM1QzU2RJV3BmdjBQdHjSAZYBQVVfeXFMUFZyTndKd0ZMd19ZSnVqUEpidHVIc1p5bjhBUldXUldrc285X0R5VnZDT1JFZldVbkw3bTVuczF0YjN5SlRZVkVnRDJ4bVJIWVBVcVpDOFFPU2JnVzJPczItc3NTRFhhbXZQem80OVBZR3phd0VyVUNNYzZ2NG5HWjM2eFVrcGE1Z1hHaUFiWXpDX3NzSXhR?oc=5)
+
+---
 
 ### [How did Festus Mogae respond to the HIV/AIDS epidemic in Botswana?](https://news.google.com/rss/articles/CBMiowFBVV95cUxOcnVKZUMxZFhucEVSQllBek9BdEhmb0NzeHZJTTFOR1BEa0ZCZXFJczRPb05nTlg0MkQyS2REN0Vtai1kVGRjRVFPTHVFcnM1NXZreXFmanpPdzBrNDhNX090Y0c5NEdhNmVWTDNYS0pzRVhTaVE3MkhYVmRWUlh3MmthVzhNTWgyREp5U0VoSWlFUkgxaWltSlNOYnNocGV3ay04?oc=5)
 
@@ -516,26 +536,6 @@ Source: [Statista](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWEFXS0VZ
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [BR](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ2dJdVd0QTNpSmNnRkl5aWtPUUZTaDZTVVgtdVRrVnZkR1A0U3ZiTmNxNnVvSlo0eWZnaVVTbExLODdodmlQc1ZnT3hoaW1rVVVFWUs2Zkt1Z1l5RzJINUZGa3BveUNTNi1vVWJPeklkbXNoOXY1bTIxSmpZczBkNmQ1ZEZjY3c?oc=5)
-
----
-
-### [Stiftung Weltbevölkerung warnt vor Rückschritten im Kampf gegen Aids - Evangelische Zeitung](https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0hCQ3ozbXY5SWh0dFVIWW5kd2tEWktEa05kZmJQM19oV1NqZlN2VzFvcy03WEg2SWlSbDdZMHBRbEJlQV9US1RYUVh5MGhpaldhbTZDZGpWREJmMkF3cFVDOGRUb1k3WjRlLVhYYTlMNy1oaG41YlNTaU1zMDF6U3JwTlpXX2xOVjRBbnl3X0dFQWlvRUZlYmk0bHItMUxlRUhyajZn?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Evangelische Zeitung](https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0hCQ3ozbXY5SWh0dFVIWW5kd2tEWktEa05kZmJQM19oV1NqZlN2VzFvcy03WEg2SWlSbDdZMHBRbEJlQV9US1RYUVh5MGhpaldhbTZDZGpWREJmMkF3cFVDOGRUb1k3WjRlLVhYYTlMNy1oaG41YlNTaU1zMDF6U3JwTlpXX2xOVjRBbnl3X0dFQWlvRUZlYmk0bHItMUxlRUhyajZn?oc=5)
-
----
-
-### [Polizeidienst: BMI weist Diskriminierungsvorwurf bei HIV zurück](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRlJWbjl1MFg5RW5GS1JLd1pXQlBSdmlGcU5UWWk0TXNKZ3B6WnZ1QUtWYjU5aXNXTGVYMEZmUUVfb01qY1pJMjA4eXJPaFZtZ0o3cGJNT1pzcE1vaTlHYnRyejcwZlROZzVMc2JYRnlJRk5TcnpoZV9wYzUyX19TdFFLWjJ3RnF2VFBwU25oT29lLVBiWWgyZlcxWQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Table.Briefings](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRlJWbjl1MFg5RW5GS1JLd1pXQlBSdmlGcU5UWWk0TXNKZ3B6WnZ1QUtWYjU5aXNXTGVYMEZmUUVfb01qY1pJMjA4eXJPaFZtZ0o3cGJNT1pzcE1vaTlHYnRyejcwZlROZzVMc2JYRnlJRk5TcnpoZV9wYzUyX19TdFFLWjJ3RnF2VFBwU25oT29lLVBiWWgyZlcxWQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "ruptured appendix (appendicitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about ruptured appendix (appendicitis). 10 articles, 1 related drugs."
+description: "Health news about ruptured appendix (appendicitis). 13 articles, 1 related drugs."
 permalink: /news/appendicitis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # ruptured appendix (appendicitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about ruptured appendix (appendicitis)?">
-<strong>ruptured appendix (appendicitis)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>ruptured appendix (appendicitis)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “ruptured appendix” a
 </ul>
 </div>
 
-## Related News (10)
+## Related News (13)
+
+### [Casadei out two months with appendicitis at FC Annecy - Tu Futbolero](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbm9Ka1lMNEROSTlmQXAyY0J2eHhtZzUwSEZNbjhBNU83QmlkeExnYVFEcVMwVXBLY3dvOFlPTmJhcnVudEYwVTh2OUN4bWhFUk02VE0ycUhqQ0JmVzVhQkstRV9CelpfQi1xcDdmTF9RSHNRZ25SbURjQWJYMVFSOFNmeXE5UDZZR1ZvOURZd0xkVmRVZEhaaVBTb1g?oc=5)
+
+2026-12-20
+
+Source: [Tu Futbolero](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbm9Ka1lMNEROSTlmQXAyY0J2eHhtZzUwSEZNbjhBNU83QmlkeExnYVFEcVMwVXBLY3dvOFlPTmJhcnVudEYwVTh2OUN4bWhFUk02VE0ycUhqQ0JmVzVhQkstRV9CelpfQi1xcDdmTF9RSHNRZ25SbURjQWJYMVFSOFNmeXE5UDZZR1ZvOURZd0xkVmRVZEhaaVBTb1g?oc=5)
+
+---
+
+### [Child with appendicitis being taken to Masonic Children's Hospital, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSmRTMmZkb1JiUzVXTjl4SUZKajRyOHNmd2Y4Tmk3UHdNQjFkSTQtYlN5SUFOdFNDbUJUME94TDFDRExyX1JjZnBBemRUSzllbWFMbWdHVTd4eV9zSzItdVRpbVdVWUd6aEdKTlFzV0Y4WlJNV295c01RS1dsMXNyZFo5TnJmTzhqMFpHSk5ielFjS0wyX29WOUlxWFdGbXhPX2VGdm9zalRhUVlrWk1KaG5DWmh2UGt3OFd2M1BqVmtBeUU0Yzc5aGxxc3hnelQ1Rk5GNlFJRU5zUEU?oc=5)
+
+2026-12-19
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSmRTMmZkb1JiUzVXTjl4SUZKajRyOHNmd2Y4Tmk3UHdNQjFkSTQtYlN5SUFOdFNDbUJUME94TDFDRExyX1JjZnBBemRUSzllbWFMbWdHVTd4eV9zSzItdVRpbVdVWUd6aEdKTlFzV0Y4WlJNV295c01RS1dsMXNyZFo5TnJmTzhqMFpHSk5ielFjS0wyX29WOUlxWFdGbXhPX2VGdm9zalRhUVlrWk1KaG5DWmh2UGt3OFd2M1BqVmtBeUU0Yzc5aGxxc3hnelQ1Rk5GNlFJRU5zUEU?oc=5)
+
+---
+
+### [Transport requested for minor with acute appendicitis from Cape Fear Valley Hoke ER Raeford NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMWhLVEdxUWpvcEtuSEc4X2l0bllrbzZjTVdJQTcwakY0bVpqaDVkWEtraFNiRjJVaTF5aGtkS3hGZlRWQ3lkeUc4SnY2WVY1SlE4NnRNUTZMSkd2N1U4M2JlTVJzcmNGMjd6dmhqY0E0SFZ6NXo0NVp4NUdSa1Q1eHBDbEN6X081dklKUWhQRGlFZFlkQVFZQWpaWXNrNEFqT0hoYkVoMmdJWmI5TXZ1MHpLRC1tcTdScTdaRzNPT1pFWVJsa2VEOXoxTjRGX3BjRFlxeU0tS0ZpTnFVT2p2SXFYMWJUdzRrZHNmSHBR?oc=5)
+
+2026-12-19
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMWhLVEdxUWpvcEtuSEc4X2l0bllrbzZjTVdJQTcwakY0bVpqaDVkWEtraFNiRjJVaTF5aGtkS3hGZlRWQ3lkeUc4SnY2WVY1SlE4NnRNUTZMSkd2N1U4M2JlTVJzcmNGMjd6dmhqY0E0SFZ6NXo0NVp4NUdSa1Q1eHBDbEN6X081dklKUWhQRGlFZFlkQVFZQWpaWXNrNEFqT0hoYkVoMmdJWmI5TXZ1MHpLRC1tcTdScTdaRzNPT1pFWVJsa2VEOXoxTjRGX3BjRFlxeU0tS0ZpTnFVT2p2SXFYMWJUdzRrZHNmSHBR?oc=5)
+
+---
 
 ### [8-Year-Old Girl’s Ruptured Appendix Reveals Extremely Rare Pancreatic Tumor (Exclusive)](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeFR6R3B6UjJNM2ktY20xMjNkOENFakx0R0thOFJ1em1Icm5sdjdrTTVzMUI0MmlOUlhvMEF3Y2RxdUt3N21jTERwYjdZRG1LSUNrVEJrT1A3MG5UMDdxbjhOaXhCbWc2TU9Hdk9jUEpzVXN6dXFlMUFlQmp4NEZxa0lIWHgzZzloNmpxOWhRNGlDaVNiTmtpSng1cEdYRTdnTzNOLVNVWGZDTVBTRkV0eFdocw?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "neuroblastoma News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about neuroblastoma. 3 articles, 4 related drugs."
+description: "Health news about neuroblastoma. 8 articles, 4 related drugs."
 permalink: /news/neuroblastoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # neuroblastoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about neuroblastoma?">
-<strong>neuroblastoma</strong> currently has <strong>3 news articles</strong> and 4 related drugs.
+<strong>neuroblastoma</strong> currently has <strong>8 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,47 @@ This page brings together the latest health news about “neuroblastoma” and l
 </ul>
 </div>
 
-## Related News (3)
+## Related News (8)
+
+### [Neuroblastoma Gene Signature Tracks Risk in Single-Cell Analysis](https://news.google.com/rss/articles/CBMikwFBVV95cUxObHhQclg0Nm5XYTZZMHVtUjNVS1gtZUFEVkVBTUlvMnF4ejZJTkRSUEtjYlQxMUJ6SGFUWUtSRUhJdGVHVmNkaWptV1lGeHE5YTVwQWFmN2RkbDhhV0JiOXd3Snh5M1ZEcXRqSnp5TEJHMGcxRGxNYU9TMU94MEloRV9aYnRidmFJMGdhUTJSdWtmajg?oc=5)
+
+2026-12-21
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxObHhQclg0Nm5XYTZZMHVtUjNVS1gtZUFEVkVBTUlvMnF4ejZJTkRSUEtjYlQxMUJ6SGFUWUtSRUhJdGVHVmNkaWptV1lGeHE5YTVwQWFmN2RkbDhhV0JiOXd3Snh5M1ZEcXRqSnp5TEJHMGcxRGxNYU9TMU94MEloRV9aYnRidmFJMGdhUTJSdWtmajg?oc=5)
+
+---
+
+### [Small Taiwanese Neuroblastoma Study Finds No Significant Survival Difference Across Eras](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbHRoV2xPeUVRRHRqSC1MSHZBdUp3bGgwVWhpMUlmcTg5WDJtNTc5MTlwMndEd2w3RFVaSGliSlUxaklLY1YwU3lhLWVxTF8yT01oWTJXdWxEX1l3VVZsUkVTNkNISEUybnppX2FCOW5WNFJWVmRaeng0X3owYVBHT1ZaaHFxWEtja0x0ZmkxZDNzUlJ3OUctUFBZTndKU1p1cWdzZnFfZ1huVUFxOHJKYTRDaw?oc=5)
+
+2026-12-21
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbHRoV2xPeUVRRHRqSC1MSHZBdUp3bGgwVWhpMUlmcTg5WDJtNTc5MTlwMndEd2w3RFVaSGliSlUxaklLY1YwU3lhLWVxTF8yT01oWTJXdWxEX1l3VVZsUkVTNkNISEUybnppX2FCOW5WNFJWVmRaeng0X3owYVBHT1ZaaHFxWEtja0x0ZmkxZDNzUlJ3OUctUFBZTndKU1p1cWdzZnFfZ1huVUFxOHJKYTRDaw?oc=5)
+
+---
+
+### [Parents Take Child To Faith Healers For 18 Months, Ignore Cancer Treatment; Stage II Neuroblastoma Advances To Critical Stage IV](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTzlfY0pldzl3VFJIYms2c0M3a2lKbTJkdTI1U3g4TkczVzN2OHVuamFwcldIWHIxWWpYQWVWOXNWLVNtV0hpZTFwcGJndThXYVA3Q3lIZTB2b1JwU3VLNWx0NHVyYlkwWkdqelQtaUNJc0RWNlFGZlNSYjMzYWJFQlF6RmlZQlpZcnJZWTNXZ0s4M3UzRThHNlhvMmRvM0phSWZLOEdKNi0wVy1KeS1pdkhuS3kxSnRIbEdKT1BUOHVtamt6U3BjdEIwUVpQZXROdWdTcjZyQnRFUmh2YzBDVWVhNF9NVGdzdzBDRHk2NWRnLWlhanlfRlZR0gH_AUFVX3lxTE43YWh0RDFMd1M2a1dzdTJJRURvdWxSWGJ0cmZZTG1MN2xFNC1Ba0J0bDhYenh0ek9Ed3pyRXNoQVRnVFFCZXdPSnJ2SG1FX0tKT2ZnZkYzcGo3WEE5Q2h1MHp1bHp0dkRfbEpxUkctYU1YMHMzdmtrejIxZURSMjM3Um4wY0lmLTlvYndfTW9OaW1lR3M4ZFZwTUdYZmtzMWtwWDZyYkY2QlpkWkZubXQ0SW1UNm5SX1FMbXJ4cTRoNTllVEtZSTZWalp5V21tRWVmVjZZMWJFRFhyR1ZKbFJOXy14YmhNV3RWTUtPVGlQbGh2ZFBSZnBua0JHNVpadw?oc=5)
+
+2026-12-21
+
+Source: [NewsX](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTzlfY0pldzl3VFJIYms2c0M3a2lKbTJkdTI1U3g4TkczVzN2OHVuamFwcldIWHIxWWpYQWVWOXNWLVNtV0hpZTFwcGJndThXYVA3Q3lIZTB2b1JwU3VLNWx0NHVyYlkwWkdqelQtaUNJc0RWNlFGZlNSYjMzYWJFQlF6RmlZQlpZcnJZWTNXZ0s4M3UzRThHNlhvMmRvM0phSWZLOEdKNi0wVy1KeS1pdkhuS3kxSnRIbEdKT1BUOHVtamt6U3BjdEIwUVpQZXROdWdTcjZyQnRFUmh2YzBDVWVhNF9NVGdzdzBDRHk2NWRnLWlhanlfRlZR0gH_AUFVX3lxTE43YWh0RDFMd1M2a1dzdTJJRURvdWxSWGJ0cmZZTG1MN2xFNC1Ba0J0bDhYenh0ek9Ed3pyRXNoQVRnVFFCZXdPSnJ2SG1FX0tKT2ZnZkYzcGo3WEE5Q2h1MHp1bHp0dkRfbEpxUkctYU1YMHMzdmtrejIxZURSMjM3Um4wY0lmLTlvYndfTW9OaW1lR3M4ZFZwTUdYZmtzMWtwWDZyYkY2QlpkWkZubXQ0SW1UNm5SX1FMbXJ4cTRoNTllVEtZSTZWalp5V21tRWVmVjZZMWJFRFhyR1ZKbFJOXy14YmhNV3RWTUtPVGlQbGh2ZFBSZnBua0JHNVpadw?oc=5)
+
+---
+
+### [Arrotex takes over supply of the neuroblastoma therapy in Australia](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaTdRWGc0TklfWkR2Y3MzQ2dfTzNobWVyR29PU3hyLVNTT2dYRnRTYnV5eXdDUXl1WmVISFc4QkRKVEtTQW9EVzFMVEx2VVEwTjhmM18tdWZLczNzbDZmbzFJeVl0OHJHZTE0S3VEaGRjbU9WOW5XdGFYc2xidUxLYjVSY29VeXA3Y2EtbnhqNVZwS3RkU0c5U09UOUxWbUsw?oc=5)
+
+2026-12-20
+
+Source: [PharmaDispatch](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaTdRWGc0TklfWkR2Y3MzQ2dfTzNobWVyR29PU3hyLVNTT2dYRnRTYnV5eXdDUXl1WmVISFc4QkRKVEtTQW9EVzFMVEx2VVEwTjhmM18tdWZLczNzbDZmbzFJeVl0OHJHZTE0S3VEaGRjbU9WOW5XdGFYc2xidUxLYjVSY29VeXA3Y2EtbnhqNVZwS3RkU0c5U09UOUxWbUsw?oc=5)
+
+---
+
+### [Experimental mRNA Vaccine Shrank Neuroblastoma Tumors About 70% in Mice, but No Child Has Received It Yet - Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTmE2X25EV3czMHZCTW5Jd3JGX3NseGhPUHlTWmpZcFNEc3VKSWNNRkdDQUZJQVZLNWFuQmR0WWxhWjR3VmV1Wm9sbUhOc2IxLVdsVHM4ZlJGT1RvRFVWM2ZqLWJDa2lhd3RwalZQalQtNDFvaFRjT0tUOV9lLU1zNXI4ZG0?oc=5)
+
+2026-12-18
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTmE2X25EV3czMHZCTW5Jd3JGX3NseGhPUHlTWmpZcFNEc3VKSWNNRkdDQUZJQVZLNWFuQmR0WWxhWjR3VmV1Wm9sbUhOc2IxLVdsVHM4ZlJGT1RvRFVWM2ZqLWJDa2lhd3RwalZQalQtNDFvaFRjT0tUOV9lLU1zNXI4ZG0?oc=5)
+
+---
 
 ### [This is Freya Punter.  She was a five-year-old whose mum thought she just needed to drink more water—until doctors found a rare cancer spreading through her body. 💔
 

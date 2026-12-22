@@ -3,9 +3,9 @@ layout: default
 title: "depresión (depression) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about depresión (depression). 32 articles, 2 related drugs."
+description: "Health news about depresión (depression). 33 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # depresión (depression) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about depresión (depression)?">
-<strong>depresión (depression)</strong> currently has <strong>32 news articles</strong> and 2 related drugs.
+<strong>depresión (depression)</strong> currently has <strong>33 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “depresión” and list
 </ul>
 </div>
 
-## Related News (32)
+## Related News (33)
+
+### [Pescado, pollo o carne roja: qué revela la ciencia sobre su vínculo con la salud mental](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeG5IamhpaTExZklobkZualE5ODZFdEhGbVNZdzlPMnoyUEVhTi01YWxYSjd4Z3dMVkFsYWxwSDVkVG4wWlQ1N1RYT3hxRy1BNVRqWkpFbEVQRVQtZHUzWnA4NUpBTXVrRXpPVTg4NmpXWkRIQy0xclNyZlBFVjZOdVpoMjBQM1NvTG9feUwzY1llQTZfZW8xYkYtZFdQS0FFM2RBWHZ1azZnNkwwbTBwdzFwOTBlb3d1ZUdiRTFQV042eVZCWms4N3pEVEVOeWNn0gHrAUFVX3lxTE1RUkwyTEZpY25ySlQ5RDF3bHNjcVFXYUNNMUhTcGxWMV9qTGNjcHMxRUc0eHdZd01SOFpVWlkycVo1eHJCUHRYNENuVkhqNEsxVTM1amJlZE9uX2M0MWJNNDlGUW0xVUlhWnNJdEQ0bUo4TlJjQ05jOVJaM09QRE9PbHhkT2RLdWRTU2VKeWlwNmpZSkdKUVlIN0lSakNCZ0doRXRlSEtXTFdlZ1VvNzRsMVFXc2JiOVIwMDJCdWZZSEZXQmt0enhoTnRIbkx2TF91MHJoMnBRVlEwYWNYOXg5MVQtMVJock1XOTg?oc=5)
+
+2026-12-19
+
+Source: [Infobae](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeG5IamhpaTExZklobkZualE5ODZFdEhGbVNZdzlPMnoyUEVhTi01YWxYSjd4Z3dMVkFsYWxwSDVkVG4wWlQ1N1RYT3hxRy1BNVRqWkpFbEVQRVQtZHUzWnA4NUpBTXVrRXpPVTg4NmpXWkRIQy0xclNyZlBFVjZOdVpoMjBQM1NvTG9feUwzY1llQTZfZW8xYkYtZFdQS0FFM2RBWHZ1azZnNkwwbTBwdzFwOTBlb3d1ZUdiRTFQV042eVZCWms4N3pEVEVOeWNn0gHrAUFVX3lxTE1RUkwyTEZpY25ySlQ5RDF3bHNjcVFXYUNNMUhTcGxWMV9qTGNjcHMxRUc0eHdZd01SOFpVWlkycVo1eHJCUHRYNENuVkhqNEsxVTM1amJlZE9uX2M0MWJNNDlGUW0xVUlhWnNJdEQ0bUo4TlJjQ05jOVJaM09QRE9PbHhkT2RLdWRTU2VKeWlwNmpZSkdKUVlIN0lSakNCZ0doRXRlSEtXTFdlZ1VvNzRsMVFXc2JiOVIwMDJCdWZZSEZXQmt0enhoTnRIbkx2TF91MHJoMnBRVlEwYWNYOXg5MVQtMVJock1XOTg?oc=5)
+
+---
 
 ### [Comer pescado se asocia con un 17% menos de riesgo de depresión - 65 y más](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZENnT3VZUWR6V0xrNmhDVkZ4REpILU9OcXYwQkVjUFB2clNFVzdGbDhFak5CMHQ4eDU5WWMzdS1hN0FFLVJnNC1hTXRmVnNfTGdXRTFYRFNMYXlOOFNodFhzN0M3UERlZUszcS1WS3lBdjRaZzZ6elRUQ0F0TktZR2JiY1dOSXg1SmFDODVZcmQzTGc5WTZOQlV5a2lhMVc4dmZISGhQaw?oc=5)
 

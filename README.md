@@ -19,7 +19,7 @@ Drug repurposing predictions for European Union EMA-approved drugs using the TxG
 
 | Item | Count |
 |------|------|
-| **Drug Reports** | 560 |
+| **Drug Reports** | 599 |
 | **Total Predictions** | 2,608,762 |
 | **Unique Drugs** | 669 |
 | **Unique Indications** | 17,041 |

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about ictus (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # ictus (stroke) News
@@ -32,11 +32,27 @@ This page brings together the latest health news about “ictus” and lists the
 
 ## Related News (50)
 
+### [Ocho de cada diez ciudadanos desconocen que la gripe aumenta el riesgo de infarto o ictus - EFE Salud](https://news.google.com/rss/articles/CBMiakFVX3lxTFBnMTlRejRDQTI2Qk5QZWdkWEJtclZ3UGlWb0xQNXpNMTZLaTc5R3UxZjJRNFprRmxLUURPUzFNcWlXLVEwbEFaMFBZaFZqb2VUVHZLdXJOMFVmSEJNRkF2WnJvYlZnVFFBNVE?oc=5)
+
+2026-12-20
+
+Source: [EFE Salud](https://news.google.com/rss/articles/CBMiakFVX3lxTFBnMTlRejRDQTI2Qk5QZWdkWEJtclZ3UGlWb0xQNXpNMTZLaTc5R3UxZjJRNFprRmxLUURPUzFNcWlXLVEwbEFaMFBZaFZqb2VUVHZLdXJOMFVmSEJNRkF2WnJvYlZnVFFBNVE?oc=5)
+
+---
+
 ### [A medical prior-guided multimodal fusion framework for predicting early neurological deterioration after acute ischemic stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oTmVubGxNYjZvaURpTks5YUI5RHQ4TlRGMG1ubDlENlhBNks0bi1aSTNTN1hCZUFaYVd2NHpJS0hxVEliQk9mNUp0ZFhlNEg4NnZiVjVBX1FwU01XQ2dZ?oc=5)
 
 2026-12-19
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oTmVubGxNYjZvaURpTks5YUI5RHQ4TlRGMG1ubDlENlhBNks0bi1aSTNTN1hCZUFaYVd2NHpJS0hxVEliQk9mNUp0ZFhlNEg4NnZiVjVBX1FwU01XQ2dZ?oc=5)
+
+---
+
+### [Ictus, il dato dei reni che ha pesato più di glicemia e grassi nel sangue](https://news.google.com/rss/articles/CBMizAFBVV95cUxPblZYcldEYjJPWWI3MTVKOEdITGY3dkE2M00zLVZvMVFRb2hWQ3E1bWRpRzY3YWJoYUkyb01WeFNMeExUa05acEhVTUljMHhHeG9odUhjZ1U0MU11X283RGNVR0xZeHhxOG5LRmlsMmlWa1Q3OFAzTEd3Y29GNDhEd000SG9SR1VWbWhlTDhJSHM1Tnl2QVlZUGw4dEhVOVlTZloyYndGYjI4UFFjc3NFRk1YckdyRVNOTjlzQTRfWVVieFpnVFNxaEREZVI?oc=5)
+
+2026-12-19
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMizAFBVV95cUxPblZYcldEYjJPWWI3MTVKOEdITGY3dkE2M00zLVZvMVFRb2hWQ3E1bWRpRzY3YWJoYUkyb01WeFNMeExUa05acEhVTUljMHhHeG9odUhjZ1U0MU11X283RGNVR0xZeHhxOG5LRmlsMmlWa1Q3OFAzTEd3Y29GNDhEd000SG9SR1VWbWhlTDhJSHM1Tnl2QVlZUGw4dEhVOVlTZloyYndGYjI4UFFjc3NFRk1YckdyRVNOTjlzQTRfWVVieFpnVFNxaEREZVI?oc=5)
 
 ---
 
@@ -61,6 +77,14 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQR21C
 2026-12-19
 
 Source: [El Debate](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ2U3VzVjUkFIREVDZUhVWU5Bd01zaHZrU2NKN0lQQlJRcXoxLTlZR1A0RkVnLTFwa3dwMjl6Q3Y4ZThjal9MOTlyYkRmY0RycEhzYXlBd1JxS0x6QUc3MzQ0akNSYTFvYkVEX0ZXeWFkQnUwX1JqZDJzUkhtb05nZFNUcE5xUWJOaHVIaEt0XzFhS2xYdXFldE9lTjZ5cmZyNk5uWVcySGZ1bDF3S0k3UkVWM3hPVk1BRFdySVI1ZHpMRFNjWldRZGtNa004bTZrUVh30gHYAUFVX3lxTE1OS0VPQ0dIb05BcmF5ekV2ek1HWDlRdjZGdXBJTU5LX3MxdXNWWjhUVDFVS0pGQXRNczVJb1BMZjZOeEtDYUlqclVyOTBWY1FKS0lDaTVWQnFxUlg1Y2hDQ3ZrRWxEeDV0VWRXanpNN05qYm1yWWNlMmE2bkY3S0loVFp5LVhjZDBxNjlGcHZvOVFXUDhUNlZOSlN0cWdPTlRBLXJJZEt6cmRibHdTMDRzNFB4bXFqSmdMT3Q3Wks3Ni15cHVQbURvWFRHZHE5Y21FWTZQUVZVTw?oc=5)
+
+---
+
+### [7 días en 7 noticias: lo imperdible del 11 al 17 de diciembre de 2026](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMkFwOE9UblZmZ1daQmRxdGZmOFJia0hvRTFzWWhSdXNPQ3lWUlVudm1EdFVSR3l0M3d4OGtHV2tnZFV6NXhXdjZ1em1VMzZ4cFItUXlDQ212c2hjcjFibEk4OHEwa0dwVTJreUltdHNfQmdDVFIwamI5cHFybkh5ZnJjRTZIQ3FxTFNmQUlvYXBUdzVIbGZ5QWtxZXN4ZElXSTRONkVZNlJjd25BNnJncXRR?oc=5)
+
+2026-12-18
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMkFwOE9UblZmZ1daQmRxdGZmOFJia0hvRTFzWWhSdXNPQ3lWUlVudm1EdFVSR3l0M3d4OGtHV2tnZFV6NXhXdjZ1em1VMzZ4cFItUXlDQ212c2hjcjFibEk4OHEwa0dwVTJreUltdHNfQmdDVFIwamI5cHFybkh5ZnJjRTZIQ3FxTFNmQUlvYXBUdzVIbGZ5QWtxZXN4ZElXSTRONkVZNlJjd25BNnJncXRR?oc=5)
 
 ---
 
@@ -405,30 +429,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMihgFBVV95cUxPOWdtZVR
 2026-12-11
 
 Source: [Punto Informatico](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWEJ4VGpobVpYQWJsV1phOGJCYUNkakNZVGZlZ3JWT3JMMUdhSEhiSFNHWU9kZC1Nb09XSnhRb0MxWnBaYXJ2Ny1Da0xHc3dOYnhpR2kydE9VbTdvaUtjUDk0OU5fVmkycEZBb01NUDJla19NYndHSjRPTndoV3YwODg0VWc2Zw?oc=5)
-
----
-
-### [Migraine and Smoking Each Raise Premature Stroke Risk, Danish Study Finds, With Highest Risk in Women With Both](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmNfWVd3bE01VE81eXM1WmR0YVU2bl9qT3BaQ2taZjlaNW1jbTlNYk52eU5PWENMX3JnaUZ1OWNVVFg2OUZCVDZRZ2E4WmhWSHotVHFDN2RZaDVFWC1PcnVPT1AxajVFQzAzUjBfZ1VsX3Bkcm1zYUdwRjRKZ3lCS3FHRm9pOGxQdXJn?oc=5)
-
-2026-12-11
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmNfWVd3bE01VE81eXM1WmR0YVU2bl9qT3BaQ2taZjlaNW1jbTlNYk52eU5PWENMX3JnaUZ1OWNVVFg2OUZCVDZRZ2E4WmhWSHotVHFDN2RZaDVFWC1PcnVPT1AxajVFQzAzUjBfZ1VsX3Bkcm1zYUdwRjRKZ3lCS3FHRm9pOGxQdXJn?oc=5)
-
----
-
-### [ChatGpt si accorge dei sintomi di un mini-ictus: durante una conversazione invita l'utente ad andare in ospedale - Corriere della Sera](https://news.google.com/rss/articles/CBMirAJBVV95cUxOcTQ5QVhzWXJodTZzLUl5MWtvVWtpa1F5cXlaYTJuYzRFcnB2N29iLU1GNDZxWE10Mzd0Ui1JWGhQVmNJQ1YtMU9pQ2lWbXU0c0p4SUFlUHBGdWJ2VEVGb1loWDNKOHMwbnoyMmU1ZWtKeWNXQ2hhdU9QRXZLRllidzFzNW1sTkxhRUJSTUFpSVlocUlUR0UzUkxRd2dhZC1tUEZQdlBSNWN0U1JxU1ZsaEdQMUh2bEdsdkEyRFlvWTZoNEdYMGhlVldiZzRqRmhFdXZtZjRsdnJyQ29LSC1PVTR0MTNVNDJ0Vk4xaUR4dnFLa2NEX3lrS3NTaEhqSXY5NW9rZ2k5NFY2dmZ2eURlR3RySmtFWVU1RFhjSEJiNW0wblhTaDJsVE1sQm3SAbICQVVfeXFMTXpoM0s0WlFmekRGeHdZUnQ0RTlKMVQ5cHFSZXFZNFNrX05fZ1hGbzY5cVQ3QlF6Y2RxMmVZUnRnYnd6RTB2Vk05QnllYkFMZEJJeGdaMUQyTHNSWlZmcHdJb1cxdVZhQ2l3em9JSXZwa1BtbHdpM3BUQUxsWDBmMEtpbXNyd2drZFNQaFFaa1VsRnc0cDR4VUxidDVxbE9TSmdRTjhnclducnNPNjEtSDhpaU5Vb0VSaW5Da3VVLTRUbVNrcWg0MG1wcXRuYTBfZFBsSWxfVVJsNnIwS2FudmZQelFyTnFGbUNpeS1Cc2pmendYdXd6ZjUzMTRQR0ZDaGRaa1FwMXRQOFB5TkhYRmhzOFJKRlFELUlJdi1LNExURXdQRnlWVnp4WUxTNXpGajNR?oc=5)
-
-2026-12-11
-
-Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMirAJBVV95cUxOcTQ5QVhzWXJodTZzLUl5MWtvVWtpa1F5cXlaYTJuYzRFcnB2N29iLU1GNDZxWE10Mzd0Ui1JWGhQVmNJQ1YtMU9pQ2lWbXU0c0p4SUFlUHBGdWJ2VEVGb1loWDNKOHMwbnoyMmU1ZWtKeWNXQ2hhdU9QRXZLRllidzFzNW1sTkxhRUJSTUFpSVlocUlUR0UzUkxRd2dhZC1tUEZQdlBSNWN0U1JxU1ZsaEdQMUh2bEdsdkEyRFlvWTZoNEdYMGhlVldiZzRqRmhFdXZtZjRsdnJyQ29LSC1PVTR0MTNVNDJ0Vk4xaUR4dnFLa2NEX3lrS3NTaEhqSXY5NW9rZ2k5NFY2dmZ2eURlR3RySmtFWVU1RFhjSEJiNW0wblhTaDJsVE1sQm3SAbICQVVfeXFMTXpoM0s0WlFmekRGeHdZUnQ0RTlKMVQ5cHFSZXFZNFNrX05fZ1hGbzY5cVQ3QlF6Y2RxMmVZUnRnYnd6RTB2Vk05QnllYkFMZEJJeGdaMUQyTHNSWlZmcHdJb1cxdVZhQ2l3em9JSXZwa1BtbHdpM3BUQUxsWDBmMEtpbXNyd2drZFNQaFFaa1VsRnc0cDR4VUxidDVxbE9TSmdRTjhnclducnNPNjEtSDhpaU5Vb0VSaW5Da3VVLTRUbVNrcWg0MG1wcXRuYTBfZFBsSWxfVVJsNnIwS2FudmZQelFyTnFGbUNpeS1Cc2pmendYdXd6ZjUzMTRQR0ZDaGRaa1FwMXRQOFB5TkhYRmhzOFJKRlFELUlJdi1LNExURXdQRnlWVnp4WUxTNXpGajNR?oc=5)
-
----
-
-### ['I woke at 3am to go to toilet and had a stroke - doctors said it saved my life' - The Mirror](https://news.google.com/rss/articles/CBMie0FVX3lxTE1BbW9lOC1DUnVTemhHejh3MnVhQXRGUExEUE56VWg1QU5JOGZ5X2c1QzJSMWk0NTBhcDEwdHItcUdmOXpBUzBjRUJxMjVwN2pNVUpfanliNnFjYWVuMnVoaVR3aHp5T19oaUtpZXdSdHVFbjJ1Vmtnb0M1RdIBgAFBVV95cUxNa2dxdjE3RUZySmNqandhdkhzQ2psamltZVpTRmdPbU5wS2haY2Q4N0dlYWNnMWdCaTNaY0FqQ3BpZXk1elQ4U0dFMGlpR3ZWWlQ3VWg5QWphZ1E5enJsdFdSODRHOEhtWVZENEc2Y19SMlpSUHhtOFVNczBMQmVWdw?oc=5)
-
-2026-12-11
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMie0FVX3lxTE1BbW9lOC1DUnVTemhHejh3MnVhQXRGUExEUE56VWg1QU5JOGZ5X2c1QzJSMWk0NTBhcDEwdHItcUdmOXpBUzBjRUJxMjVwN2pNVUpfanliNnFjYWVuMnVoaVR3aHp5T19oaUtpZXdSdHVFbjJ1Vmtnb0M1RdIBgAFBVV95cUxNa2dxdjE3RUZySmNqandhdkhzQ2psamltZVpTRmdPbU5wS2haY2Q4N0dlYWNnMWdCaTNaY0FqQ3BpZXk1elQ4U0dFMGlpR3ZWWlQ3VWg5QWphZ1E5enJsdFdSODRHOEhtWVZENEc2Y19SMlpSUHhtOFVNczBMQmVWdw?oc=5)
 
 ---
 

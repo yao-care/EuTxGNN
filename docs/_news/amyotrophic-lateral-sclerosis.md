@@ -3,9 +3,9 @@ layout: default
 title: "motor neurone disease (amyotrophic lateral sclerosis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about motor neurone disease (amyotrophic lateral sclerosis). 6 articles, 8 related drugs."
+description: "Health news about motor neurone disease (amyotrophic lateral sclerosis). 9 articles, 8 related drugs."
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # motor neurone disease (amyotrophic lateral sclerosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about motor neurone disease (amyotrophic lateral sclerosis)?">
-<strong>motor neurone disease (amyotrophic lateral sclerosis)</strong> currently has <strong>6 news articles</strong> and 8 related drugs.
+<strong>motor neurone disease (amyotrophic lateral sclerosis)</strong> currently has <strong>9 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,31 @@ This page brings together the latest health news about “motor neurone disease�
 </ul>
 </div>
 
-## Related News (6)
+## Related News (9)
+
+### [Amyotrophic lateral sclerosis market expected to reach $2.1bn across the 8MM by 2035 - Clinical Trials Arena](https://news.google.com/rss/articles/CBMigAFBVV95cUxNcUNxODVVbTk0YmJiQmRkLTZhdzNtWENaZ2syZ1RhRElRNFZwdlVxcEFjWHNUSEtZX1gxajNEQXZfZDdJbHdyWllsalF5MHlVWS1hZjU0dFNUVm9tRWZiajFqaXJxQV9RSG1iTUlkbUpHQ3lEVklkeGEwd1luUmNZOA?oc=5)
+
+2026-12-21
+
+Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMigAFBVV95cUxNcUNxODVVbTk0YmJiQmRkLTZhdzNtWENaZ2syZ1RhRElRNFZwdlVxcEFjWHNUSEtZX1gxajNEQXZfZDdJbHdyWllsalF5MHlVWS1hZjU0dFNUVm9tRWZiajFqaXJxQV9RSG1iTUlkbUpHQ3lEVklkeGEwd1luUmNZOA?oc=5)
+
+---
+
+### [Double the motor neurone disease risk for top footballers - The Naked Scientists](https://news.google.com/rss/articles/CBMipwFBVV95cUxQYmZ1eHE0TzRNby1nbGxwLVpYRV93ekhuLWNTb2xOYzc0VExYQWtsSWdCVDhtNzFMRmVaZnJZT1U2ZEFDcE1OY3RNMEh3LXozVDRZd1JWLW1iRjdWaWUwTEFOZU1BSmFMNEdSVXdGOUZlOTh4RXlJR0ZEQnVtVG5pbjJKazZ6QXppWk9KR2VSVlNLSnF1Q2NDQUhjckJZM3FvYnhxZ2w5dw?oc=5)
+
+2026-12-18
+
+Source: [The Naked Scientists](https://news.google.com/rss/articles/CBMipwFBVV95cUxQYmZ1eHE0TzRNby1nbGxwLVpYRV93ekhuLWNTb2xOYzc0VExYQWtsSWdCVDhtNzFMRmVaZnJZT1U2ZEFDcE1OY3RNMEh3LXozVDRZd1JWLW1iRjdWaWUwTEFOZU1BSmFMNEdSVXdGOUZlOTh4RXlJR0ZEQnVtVG5pbjJKazZ6QXppWk9KR2VSVlNLSnF1Q2NDQUhjckJZM3FvYnhxZ2w5dw?oc=5)
+
+---
+
+### [The new TV ads about motor neurone disease are brutal. They need to be: take it from me, that’s the reality | Nick Varley - The Guardian](https://news.google.com/rss/articles/CBMitwFBVV95cUxPYkRmVTlHQS1oOUFZN3A2aHlpSTI4OFpZZ3hOWXBURnVLMTBwYk1vU1NveXQtby00Yjg4alpWeDA1cTVvdHV4eXBSTW1Pd09VREVTS3Y4dFNnRkd0Z0lhWno0elJPNVhLZlhrbGdyV2ZDbk5DZ2plSlJhTVMza2UwZFFCWk92UGV5TjVGWjBxVGRuRXg1MTVucTFreVpGdTRHRDdwNE81elJPQ21EOTk3T0FSRUNPenM?oc=5)
+
+2026-12-18
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMitwFBVV95cUxPYkRmVTlHQS1oOUFZN3A2aHlpSTI4OFpZZ3hOWXBURnVLMTBwYk1vU1NveXQtby00Yjg4alpWeDA1cTVvdHV4eXBSTW1Pd09VREVTS3Y4dFNnRkd0Z0lhWno0elJPNVhLZlhrbGdyV2ZDbk5DZ2plSlJhTVMza2UwZFFCWk92UGV5TjVGWjBxVGRuRXg1MTVucTFreVpGdTRHRDdwNE81elJPQ21EOTk3T0FSRUNPenM?oc=5)
+
+---
 
 ### [The Suffolk family running 5k every day for motor neurone disease](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pR0I0T0hDTDR6a3BMeDZwbE5RMXRjRDE1YUE1bllGbk5UT09tQmN2VUlqXzVadzFnZGNMNmVOR3pUTVBtMHVPeEZQamdZbk1BLURtcmhOVGM?oc=5)
 

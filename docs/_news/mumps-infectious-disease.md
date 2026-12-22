@@ -3,9 +3,9 @@ layout: default
 title: "mumps (mumps infectious disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about mumps (mumps infectious disease). 6 articles, 1 related drugs."
+description: "Health news about mumps (mumps infectious disease). 7 articles, 1 related drugs."
 permalink: /news/mumps-infectious-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # mumps (mumps infectious disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about mumps (mumps infectious disease)?">
-<strong>mumps (mumps infectious disease)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>mumps (mumps infectious disease)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “mumps” and lists the
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [An illustration photo shows a dose of Merck M-M-RII (Measles, Mumps, and Rubella Virus Vaccine Live) in Schwenksville - The Lufkin Daily News](https://news.google.com/rss/articles/CBMihgJBVV95cUxOQmpFQmVZaGhaXy1HbVNuMGt2eUhVRUlibHc2MTU4bXJadVlVUFZWR2Y1Y0R1WXM3MU9Bd1RLeUJucUt3MENhUWNQTmFlZFgtQ0EyOTdqWVB0XzFOUWV6RklyM196QjBVY0w0bXNxeS1sYlNYZkVYd2psU3NOR2QzcEE5Vi03aUdBQ0FIN2dFX2FMaHRhM3RFbTY4WGJ6OWpxSXowc28zSFd6QUxpTERsdkFqeWpZb3J1c0YyUXl1THNnT1gxT092X0VwcW5KMlR2SnFjWUp5TkF5Q1ZOenIzSUhGdGplLXZTNi1KSDY5ampjWk5HOTVWNDBoZDMzUTNLZ3ZTMldR?oc=5)
+
+2026-12-18
+
+Source: [The Lufkin Daily News](https://news.google.com/rss/articles/CBMihgJBVV95cUxOQmpFQmVZaGhaXy1HbVNuMGt2eUhVRUlibHc2MTU4bXJadVlVUFZWR2Y1Y0R1WXM3MU9Bd1RLeUJucUt3MENhUWNQTmFlZFgtQ0EyOTdqWVB0XzFOUWV6RklyM196QjBVY0w0bXNxeS1sYlNYZkVYd2psU3NOR2QzcEE5Vi03aUdBQ0FIN2dFX2FMaHRhM3RFbTY4WGJ6OWpxSXowc28zSFd6QUxpTERsdkFqeWpZb3J1c0YyUXl1THNnT1gxT092X0VwcW5KMlR2SnFjWUp5TkF5Q1ZOenIzSUhGdGplLXZTNi1KSDY5ampjWk5HOTVWNDBoZDMzUTNLZ3ZTMldR?oc=5)
+
+---
 
 ### [A measles, mumps and rubella virus vaccine at Union Community Care clinic in Lancaster, Pa., on Thursday, Oct. 8, 2026. A proposed Ohio law to allow unvaccinated children to return to school sooner after a measles outbreak might not make it to a vote. - Findlay News | The Courier](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqM190QjQ1bE1YUW9xYS1BQWxXVURmLTdsN1BlNVpfSHZFRFRXTU80am12bDlKdF85U2U2WDNwNDZqMmhSM3ljTnRzcmVhQndyZF85c2xPWEhuR2ZkRExSTEZGZEc?oc=5)
 

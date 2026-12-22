@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "enfermedad de Parkinson (parkinson disease) News"
+title: "Parkinson's (parkinson disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about enfermedad de Parkinson (parkinson disease). 18 articles, 1 related drugs."
+description: "Health news about Parkinson's (parkinson disease). 25 articles, 1 related drugs."
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
-# enfermedad de Parkinson (parkinson disease) News
+# Parkinson's (parkinson disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about enfermedad de Parkinson (parkinson disease)?">
-<strong>enfermedad de Parkinson (parkinson disease)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about Parkinson's (parkinson disease)?">
+<strong>Parkinson's (parkinson disease)</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “enfermedad de Parkinson” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Parkinson's” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,13 +30,53 @@ This page brings together the latest health news about “enfermedad de Parkinso
 </ul>
 </div>
 
-## Related News (18)
+## Related News (25)
+
+### [Scientists may have found a way to stop Parkinson’s in its tracks - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Gck9pNV9IcFc1RUtWSUs1RWpIR2JXOUFlLUMxN1A2QjlLOHhScVoxRTB2VlNObkU0MUw3Rkg5SFNCcXF1Tk5YWi1yeDNNZ3luLUJONUdGNktWVjMwZmwwR2JHUVlqTFZ2U2NuYjJaQQ?oc=5)
+
+2026-12-20
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Gck9pNV9IcFc1RUtWSUs1RWpIR2JXOUFlLUMxN1A2QjlLOHhScVoxRTB2VlNObkU0MUw3Rkg5SFNCcXF1Tk5YWi1yeDNNZ3luLUJONUdGNktWVjMwZmwwR2JHUVlqTFZ2U2NuYjJaQQ?oc=5)
+
+---
+
+### [José Obeso, neurologue : "Un signe très fréquent de la maladie de Parkinson, auquel personne ne prête attention, est qu'un bras cesse de se balancer en marchant"](https://news.google.com/rss/articles/CBMigAFBVV95cUxNR2xCRld6QWI1Nl9mSzQtRzRzSmRjX1kxQUI0UVVvSV9KaWFTeVROMVRyTVk0VEp3UUM2dmdkM2xjVXpqWG9GYldtdkp1RzkxbUNJSHJUVkZJU25ldmVsRk1uZmIwaE5NSkljbTdUOThnM2tKR1pGZG5XVlJta1RiUQ?oc=5)
+
+2026-12-20
+
+Source: [Linternaute.com](https://news.google.com/rss/articles/CBMigAFBVV95cUxNR2xCRld6QWI1Nl9mSzQtRzRzSmRjX1kxQUI0UVVvSV9KaWFTeVROMVRyTVk0VEp3UUM2dmdkM2xjVXpqWG9GYldtdkp1RzkxbUNJSHJUVkZJU25ldmVsRk1uZmIwaE5NSkljbTdUOThnM2tKR1pGZG5XVlJta1RiUQ?oc=5)
+
+---
+
+### [Parkinson's Disease - Early Diagnosis and Rediscovering Independence | THE WEEK India - news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcW51aVl1bTl5T3lGUmpMM2J6MVhjVkc0Z2VKd0F1VHhuYWZ6SWZvcnV1eGlzV05CUTlrLUI0Q25LcWw2dGVSYnVyaFpYejBRdGdTNHVqNnVLYzRHaUI2Ujhoay1EU0ZfQmQ1VkhfWmEzNWlacmdIRVlBVVZTNG9BN05vWkNHTmd5cW54ZHU3YXJmNGJTNHg4NmdZTXRDVjRsVWVITG1Od3p3M1pFQ0ZqRmc5ZW5TUjBF?oc=5)
+
+2026-12-19
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcW51aVl1bTl5T3lGUmpMM2J6MVhjVkc0Z2VKd0F1VHhuYWZ6SWZvcnV1eGlzV05CUTlrLUI0Q25LcWw2dGVSYnVyaFpYejBRdGdTNHVqNnVLYzRHaUI2Ujhoay1EU0ZfQmQ1VkhfWmEzNWlacmdIRVlBVVZTNG9BN05vWkNHTmd5cW54ZHU3YXJmNGJTNHg4NmdZTXRDVjRsVWVITG1Od3p3M1pFQ0ZqRmc5ZW5TUjBF?oc=5)
+
+---
+
+### [AI assistance improved neurologists’ parkinsonism diagnoses in a controlled rater study](https://news.google.com/rss/articles/CBMisAFBVV95cUxORll0V1o0LUZwUERDUzBQSXZBRWpWNmZfWE9yM0Z2R2dzMF82WGF1UnRRejJ2RjVEWUFQOXhKa0FybzlEbks4WGR5dW51TVRKX29faEhZTXJ5TWxQNHNQLWtFaEdDLUhualF4TTdaVWZ5MjBDNjcycjRuSEE1Y1dmTDE3NkpyaWpqclkwcFd5QnFKMnVmc3E5NXVjUXpPSkkwS2NzYlpjU0NnUGprRHhZVA?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxORll0V1o0LUZwUERDUzBQSXZBRWpWNmZfWE9yM0Z2R2dzMF82WGF1UnRRejJ2RjVEWUFQOXhKa0FybzlEbks4WGR5dW51TVRKX29faEhZTXJ5TWxQNHNQLWtFaEdDLUhualF4TTdaVWZ5MjBDNjcycjRuSEE1Y1dmTDE3NkpyaWpqclkwcFd5QnFKMnVmc3E5NXVjUXpPSkkwS2NzYlpjU0NnUGprRHhZVA?oc=5)
+
+---
 
 ### [José A. Obeso, neurólogo, explica una de las primeras señales del párkinson que suele pasar desapercibida: “Se - Diario AS](https://news.google.com/rss/articles/CBMihAJBVV95cUxQc1VJNTZNdldCNTRETVZxbWtZZ3dYUE9UTkc3ZmNacFFyVC1WT1M3Y2tZUDl3a05taE5GaGgzZHRJc29jTzRKNDdWX29PUkpyNEtoMEdBYndKOERUV2NSb2tZWGp0X2FXT1FIa3NLMklMLXotaFZROU8yNUdpUUJpTV9rU1NCOUlibXMtZDM3eTRKd0xnOWpQamFkRVkxVjhFMXdrd1Buem5JV284U0pmckMyU2d5V0VZSU5kVHJ2UGtCWlNYNDg5MGVISWRUNzVFNVV0SGFLa2xMQWVFel9MaTdnQXVlN2dJVGlxS0o2SHYyNmpxcXpRczFvTFBOUjNnLTJTUdIBmAJBVV95cUxQVkpfbW5mUEFRcGhOVWFnOTFxSEs0MWhONDJweC1kSzhLSDE2MGM5QVdDdmU1RDBOODNEeVgwOWQ0emxNWFZ0OEF4RGtGYTdCTkdfSXd0NVBuZHNGdkFGNkNYeFhKa3JQWnA2NWEyMHk3b0VKQ2gxSTBYQ1FlU2pIYmdEYV8zajJZR3pGNDFfTEFxck5KZVhqTXdiRU5ZMTNGUVBSVXpCZHl2amY5RmpTaGp4YUpfU05nTTV4V0hFV19pa0cyZVB1WFNDNWt0WTQxNjNlM01naDhIWDZCYzY3S0xLTjgzMWZqY0F2RkdpZ04zd3hIR0lMcjRjelJaQ2VBb0dYX18yN0tLaEc4dWQ0UndfSEpPNHVK?oc=5)
 
 2026-12-18
 
 Source: [Diario AS](https://news.google.com/rss/articles/CBMihAJBVV95cUxQc1VJNTZNdldCNTRETVZxbWtZZ3dYUE9UTkc3ZmNacFFyVC1WT1M3Y2tZUDl3a05taE5GaGgzZHRJc29jTzRKNDdWX29PUkpyNEtoMEdBYndKOERUV2NSb2tZWGp0X2FXT1FIa3NLMklMLXotaFZROU8yNUdpUUJpTV9rU1NCOUlibXMtZDM3eTRKd0xnOWpQamFkRVkxVjhFMXdrd1Buem5JV284U0pmckMyU2d5V0VZSU5kVHJ2UGtCWlNYNDg5MGVISWRUNzVFNVV0SGFLa2xMQWVFel9MaTdnQXVlN2dJVGlxS0o2SHYyNmpxcXpRczFvTFBOUjNnLTJTUdIBmAJBVV95cUxQVkpfbW5mUEFRcGhOVWFnOTFxSEs0MWhONDJweC1kSzhLSDE2MGM5QVdDdmU1RDBOODNEeVgwOWQ0emxNWFZ0OEF4RGtGYTdCTkdfSXd0NVBuZHNGdkFGNkNYeFhKa3JQWnA2NWEyMHk3b0VKQ2gxSTBYQ1FlU2pIYmdEYV8zajJZR3pGNDFfTEFxck5KZVhqTXdiRU5ZMTNGUVBSVXpCZHl2amY5RmpTaGp4YUpfU05nTTV4V0hFV19pa0cyZVB1WFNDNWt0WTQxNjNlM01naDhIWDZCYzY3S0xLTjgzMWZqY0F2RkdpZ04zd3hIR0lMcjRjelJaQ2VBb0dYX18yN0tLaEc4dWQ0UndfSEpPNHVK?oc=5)
+
+---
+
+### [Lao Cai Provincial Traditional Medicine Hospital updates its knowledge on the diagnosis and treatment of Parkinson's disease.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaDdjYzhDSzB5OXNsRjIta3FjbWdzSno2ODZpYmFEY2puc0V4eWJScXJSMWVOYVR4VmRkaTZMQ0R2OHg4YnFyT1ZoWkdBck5LQzJERVgyREpTeDFTSmtwYUFXb1p3aE1RT0VibEd0SExPTFZfYjlDNUwxSHQzaTl3aFdES0NjZmVfTzJZNFViTjJ0VmVzVjQ5dTJaMEFrOTdPU0hTYVVva3dpd0ZfZm95YWxRN1Q4RThk?oc=5)
+
+2026-12-18
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaDdjYzhDSzB5OXNsRjIta3FjbWdzSno2ODZpYmFEY2puc0V4eWJScXJSMWVOYVR4VmRkaTZMQ0R2OHg4YnFyT1ZoWkdBck5LQzJERVgyREpTeDFTSmtwYUFXb1p3aE1RT0VibEd0SExPTFZfYjlDNUwxSHQzaTl3aFdES0NjZmVfTzJZNFViTjJ0VmVzVjQ5dTJaMEFrOTdPU0hTYVVva3dpd0ZfZm95YWxRN1Q4RThk?oc=5)
 
 ---
 
@@ -72,6 +112,14 @@ Source: [Calgary Citizen](https://news.google.com/rss/articles/CBMifEFVX3lxTE93b
 
 ---
 
+### [Un neurólogo desvela una señal temprana del párkinson que casi nadie detecta y aparece al caminar](https://news.google.com/rss/articles/CBMivgFBVV95cUxOUEtjVTBpOGVSTWFkZEowYjl6WjE4R1RrN1p3RkhxQ1g5YVByVTF3MDU5RDJxNjNNdFVMM1NPcjBQRUp3ZzYtNmtoX2JWb3BqSXhfQWxocGt6N3dmdUZ1SmVvcHVrb0VWMkFpZVVfSlU0SGFrdThScTl4VEdKWnQ3NGQzcTZrSDNraWRvSEg0Tklvb1liQXMzVTNuby1wQzhGbVRKTldVTno5QndFMHA0U3NMU2laSEtmZzJyRXB30gHDAUFVX3lxTE1yQWVCTmRFXzRqSUdZWmNyOU1ldlpJWXZBM3lZRWRUMGpfYm9iRnJjYnZGc2RJc0ZJNEVjQ1Y0NEh4Y0hkNUVsQ3BjWWNSN0xVWURoNE14N2NwWEp4QXR4TzFtMUVYZGZNM05ZZ25XNGNmRGNmQ0pSNDRwdkdNV1lEVG9FMFMyZEdFQjk5LVAzN0hSeUFMNXk4cmp5V3JfYUxGbFFEY20tUE9KMC1nSUdOOVhvbFM1SWpkRUx6VmNubjg4VQ?oc=5)
+
+2026-12-17
+
+Source: [Elplural.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxOUEtjVTBpOGVSTWFkZEowYjl6WjE4R1RrN1p3RkhxQ1g5YVByVTF3MDU5RDJxNjNNdFVMM1NPcjBQRUp3ZzYtNmtoX2JWb3BqSXhfQWxocGt6N3dmdUZ1SmVvcHVrb0VWMkFpZVVfSlU0SGFrdThScTl4VEdKWnQ3NGQzcTZrSDNraWRvSEg0Tklvb1liQXMzVTNuby1wQzhGbVRKTldVTno5QndFMHA0U3NMU2laSEtmZzJyRXB30gHDAUFVX3lxTE1yQWVCTmRFXzRqSUdZWmNyOU1ldlpJWXZBM3lZRWRUMGpfYm9iRnJjYnZGc2RJc0ZJNEVjQ1Y0NEh4Y0hkNUVsQ3BjWWNSN0xVWURoNE14N2NwWEp4QXR4TzFtMUVYZGZNM05ZZ25XNGNmRGNmQ0pSNDRwdkdNV1lEVG9FMFMyZEdFQjk5LVAzN0hSeUFMNXk4cmp5V3JfYUxGbFFEY20tUE9KMC1nSUdOOVhvbFM1SWpkRUx6VmNubjg4VQ?oc=5)
+
+---
+
 ### [Psychologist Cites Parkinson's Study While Discussing Apparent 'Motor Overflow' in Donald Trump G20 Video - International Business Times UK](https://news.google.com/rss/articles/CBMinAFBVV95cUxOY3ZWZFFhazRCUFAtREMtbVc3cm1YcFBIdHpmd19XZFpJT25nQmFjYmZZYS1fZ1piTFE3eW9lN2E3MTNWcTRZUEhzMmdud2tTcDUtdVBSY05mQUJ6RTFGSUJyS3g0OXkyT1lhMjFla0JvRUpQVk9KX19raVVGUFpObjJPZ0h4UHBtUWNMeFU2RUdFclcyQlJrTThQN0s?oc=5)
 
 2026-12-16
@@ -85,6 +133,14 @@ Source: [International Business Times UK](https://news.google.com/rss/articles/C
 2026-12-16
 
 Source: [La Vanguardia](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUjVIODNudkllbEMyMDJ5Z3F6LUxRb2R0cFdPX0xXVzY0SGVtQlJCejNIT2tCQ0Y0Tjl0NXZod3NpRk1EUkhxVnRLQTBIZmw3VG9HS25yUEMybllCRS1xNFpsbmRqdGtaTkVYbG16dTMycmlvYXoyLU5oRmZ1UVpzZGlaSU5HWTZBQWhwbzdwTkw5LWc4dDN6RVVMbGFoRGl6RHE1bm5uMlN6dXd0RC12X2pzbVFKYThPN2tZdEZnRkZ5eUR1TFMzUEF2OW9nN3ZrX1BxbG5yVjgwZ1ZYcFdFX2VxSV9FeGF5VWYyNmZ4OE4xZ29QXzRTZVZR0gH_AUFVX3lxTFBuOXBSRzlNSTZTclhIemRvQ3FIbFU4SFNpWE5uRjlqS052YzlRbE9WVUtXdHkzRWhGc21BM2Q3bTBieEh0RGtKYzZBZ3c3anBzOVdRWHNnRUNhOTB3YkZ3OFB1ZFBrc0FIdU56aWpyZ2tBRThuZklBa0pDWTZrTjFWVFk4aTVxTkFRX1dvUHBpS0Z3SmhoRVNpcFMxNEZJM2ZIYzhaZGs4TENsT1dxQldBbzRkVG52WGp1MEhfNmZBazZ4NmlTVExqeG9KZ3JiVU5fdkJpbFAxTVlGU2pZU2RKTDhOSXFVUUZRTHZOZ1dnTVdQc3NCWWc2SXVjSUtBMA?oc=5)
+
+---
+
+### [Parkinson's Disease - UF Health](https://news.google.com/rss/articles/CBMickFVX3lxTE5qY3otSnptbWtwX3dZbUtMVE5DQnVhUVNMaXVxdUd3SW50ZVdnTzNxMkpaTzFCLW1vLWVHTHZ4LUJCU0s2bElHOTJ2X2syOTNta25RdFNPWXJHTVJDQWdPYzlfaHZxd2dkQnByMjZnTGdMdw?oc=5)
+
+2026-12-15
+
+Source: [UF Health](https://news.google.com/rss/articles/CBMickFVX3lxTE5qY3otSnptbWtwX3dZbUtMVE5DQnVhUVNMaXVxdUd3SW50ZVdnTzNxMkpaTzFCLW1vLWVHTHZ4LUJCU0s2bElHOTJ2X2syOTNta25RdFNPWXJHTVJDQWdPYzlfaHZxd2dkQnByMjZnTGdMdw?oc=5)
 
 ---
 

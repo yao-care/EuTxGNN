@@ -3,9 +3,9 @@ layout: default
 title: "melanoma News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about melanoma. 24 articles, 3 related drugs."
+description: "Health news about melanoma. 31 articles, 3 related drugs."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # melanoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about melanoma?">
-<strong>melanoma</strong> currently has <strong>24 news articles</strong> and 3 related drugs.
+<strong>melanoma</strong> currently has <strong>31 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,63 @@ This page brings together the latest health news about “melanoma” and lists 
 </ul>
 </div>
 
-## Related News (24)
+## Related News (31)
+
+### [Vacuna de ARNm personalizada contra el melanoma: 82 % sin recaída a los dos años - Estrella Digital](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdDBKMjQ0LWMtdm1yXzFCWWZzRGdTZHFldmhaVFBnNEk5UEpCNElrUkp3ckNRRVl0OXRZaG94U3lVaUR0am5FOEswdXlrNEwzT1dyVlg5V1p0dHQzcW0xVFNTdHJRY2R4emJLR2pCUG9mNVVfUzRjRGFld2Z4MEZFMTdkZ0NRUzYxOWRGVngtX2VqbDRjVzdNZ3J5VWlBYTMwQUFKTFM0MGIwSmJnaVNaVTVuS1N2SzRhWTBIbWpMRkVWMkgwS3Y0bG9BN2JET251Y3h1RNIB2gFBVV95cUxQZnFtSEVSbnAxYTVkMGJqYzl3em1FTFl1LWZSSnc3eDdDWEFjWkx1blZBNHZvS0drRWJEWXV0UlI4Z3dsbXJ6QkxxUVRjV2pWLVRRWGpQbTBmNVB6LU5uQ1FiWGdtMU1rVjhuWF9ab3FnMVVCZnJWY3VmZ2VFTFhrQUdudU04UE54NGhGMVNhV1NjUzhXMm5wY21wUkx4dmNydmVEcE05X0VLTl9MeVkyMXc4ZzFHRDktNmNoUVBpOUlkMEs5ck9MUmVqdFloWlpqbTNVVU1tNEVidw?oc=5)
+
+2026-12-21
+
+Source: [Estrella Digital](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdDBKMjQ0LWMtdm1yXzFCWWZzRGdTZHFldmhaVFBnNEk5UEpCNElrUkp3ckNRRVl0OXRZaG94U3lVaUR0am5FOEswdXlrNEwzT1dyVlg5V1p0dHQzcW0xVFNTdHJRY2R4emJLR2pCUG9mNVVfUzRjRGFld2Z4MEZFMTdkZ0NRUzYxOWRGVngtX2VqbDRjVzdNZ3J5VWlBYTMwQUFKTFM0MGIwSmJnaVNaVTVuS1N2SzRhWTBIbWpMRkVWMkgwS3Y0bG9BN2JET251Y3h1RNIB2gFBVV95cUxQZnFtSEVSbnAxYTVkMGJqYzl3em1FTFl1LWZSSnc3eDdDWEFjWkx1blZBNHZvS0drRWJEWXV0UlI4Z3dsbXJ6QkxxUVRjV2pWLVRRWGpQbTBmNVB6LU5uQ1FiWGdtMU1rVjhuWF9ab3FnMVVCZnJWY3VmZ2VFTFhrQUdudU04UE54NGhGMVNhV1NjUzhXMm5wY21wUkx4dmNydmVEcE05X0VLTl9MeVkyMXc4ZzFHRDktNmNoUVBpOUlkMEs5ck9MUmVqdFloWlpqbTNVVU1tNEVidw?oc=5)
+
+---
+
+### [Silvia Martín Lluesma։ Reduced IL-2 Intensity and Outcomes in Tumor-Infiltrating Lymphocyte Therapy for Metastatic Melanoma](https://news.google.com/rss/articles/CBMiekFVX3lxTE9hQjZ2UzIxMWVfQTBpUzB6UzMwYlR5UXlrV2hsMGp2bVpRbXRfMlRPT2gxUWR3ZmFTZGZCRm9XRFA2NUhDZk1XcmMtUFgxREJTcDBCRzJJQ1ZsYVZuTnFXM0ptNGZjOFdrV0xfZ1FLSEg0UzdkQUJmS3JB?oc=5)
+
+2026-12-20
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiekFVX3lxTE9hQjZ2UzIxMWVfQTBpUzB6UzMwYlR5UXlrV2hsMGp2bVpRbXRfMlRPT2gxUWR3ZmFTZGZCRm9XRFA2NUhDZk1XcmMtUFgxREJTcDBCRzJJQ1ZsYVZuTnFXM0ptNGZjOFdrV0xfZ1FLSEg0UzdkQUJmS3JB?oc=5)
+
+---
+
+### [Francisca Kartono on NCCN Recognition of Merlin CP-GEP in Cutaneous Melanoma Guidelines - SkylineDx BV](https://news.google.com/rss/articles/CBMic0FVX3lxTE4xQ2ZlM1Z2VWZ0RU5ucGlXSzFZZDM0dmc4UmpXUTlDTHp5S0hSbWdTVi0xdmZ5NnJSc293UjFNU0xtRlFCOE9IUWlmWHRQODB2TWo4QnNQYjhteEs5NnBtZU9KUTNFMkRwNDdsNWVSbU5IOGM?oc=5)
+
+2026-12-20
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE4xQ2ZlM1Z2VWZ0RU5ucGlXSzFZZDM0dmc4UmpXUTlDTHp5S0hSbWdTVi0xdmZ5NnJSc293UjFNU0xtRlFCOE9IUWlmWHRQODB2TWo4QnNQYjhteEs5NnBtZU9KUTNFMkRwNDdsNWVSbU5IOGM?oc=5)
+
+---
+
+### [Four signs a mole could be melanoma – and when to see a doctor - NZ Herald](https://news.google.com/rss/articles/CBMiygFBVV95cUxQTTk2VkNJOTNHaDcyVFctVUhGNTJUaHJWclVhWEF5N1Z2X2xKLWNlVFh3VWs3eEc4UDJiZHlZLXRhTThSZzNEaWwxTUVyVjN5aW5vSExMMU1rbmkwYWJzT2dVamlTSjRHN2R0Sy0wVnhoa0F2eWhUcDBEVHpmNm13MzgyY3JYaW12VVZ2NlgyNURsakpkTTI3ZmI1akYyeXVodW1uN2JYWnEyd3dZR0tCbzktMXk5LXA0OUlJVzJybEFjQjZFQzlEQ3Fn?oc=5)
+
+2026-12-20
+
+Source: [NZ Herald](https://news.google.com/rss/articles/CBMiygFBVV95cUxQTTk2VkNJOTNHaDcyVFctVUhGNTJUaHJWclVhWEF5N1Z2X2xKLWNlVFh3VWs3eEc4UDJiZHlZLXRhTThSZzNEaWwxTUVyVjN5aW5vSExMMU1rbmkwYWJzT2dVamlTSjRHN2R0Sy0wVnhoa0F2eWhUcDBEVHpmNm13MzgyY3JYaW12VVZ2NlgyNURsakpkTTI3ZmI1akYyeXVodW1uN2JYWnEyd3dZR0tCbzktMXk5LXA0OUlJVzJybEFjQjZFQzlEQ3Fn?oc=5) · [The Washington Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxObkxLU0JxWkhVLVR1a0QxNjlnenJtTUU0eHJFbGszQVpwaFJoNWpJN1dZNWs5dzViU3cxZkFubG5adTRxWkNoc0lMMWE1RTRTMFhxWnBhSzdlTUZNNTR5U3JZLVBoZVJUbUpfWU0taWNncXRSWWkxN2h5R3hOMDZOejExRGc1NndHRlJ1XzBJMkRmdzNTalBRS1J6LW0wajA?oc=5)
+
+---
+
+### [In mice, melanoma cells borrowed mitochondrial DNA from healthy cells and became faster-growing and more invasive - Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxPaXh4TGpUT0R6RWdpam5EVU1TSmZHY0cwMGxoUU12aGF2X2pQdkVlUDB3eklDTlVKRGE0ZEhqak1FVVlNYlQ4UlNEZWlhTjBLTmxDbVlpUy1iVllyNnhzQ016SG0tRHVsUjR3eXh5WG9GWmo5bGRmZllkeklicUcybjFRcWQ2Zw?oc=5)
+
+2026-12-20
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxPaXh4TGpUT0R6RWdpam5EVU1TSmZHY0cwMGxoUU12aGF2X2pQdkVlUDB3eklDTlVKRGE0ZEhqak1FVVlNYlQ4UlNEZWlhTjBLTmxDbVlpUy1iVllyNnhzQ016SG0tRHVsUjR3eXh5WG9GWmo5bGRmZllkeklicUcybjFRcWQ2Zw?oc=5)
+
+---
+
+### [How Capsaicin in Red Hot Chili Peppers Triggers Melanoma Skin Cancer Cells to Self-Destruct in Lab Studies](https://news.google.com/rss/articles/CBMiekFVX3lxTE04S0lrM3NQblNwWUZoMkpZRnNOR2VZc080N0EzYzhUQlVKRUMxaHRDQXhBZEcwb1FlOVhRNE03R3d0cDNnZWhEckhiYjdPS20yc2ZaTEhBNGpPVXNMMHV2QkN0bmlBdUdCSV93S0tqdmhkYzJSQmVaNFJn?oc=5)
+
+2026-12-20
+
+Source: [Engineerine](https://news.google.com/rss/articles/CBMiekFVX3lxTE04S0lrM3NQblNwWUZoMkpZRnNOR2VZc080N0EzYzhUQlVKRUMxaHRDQXhBZEcwb1FlOVhRNE03R3d0cDNnZWhEckhiYjdPS20yc2ZaTEhBNGpPVXNMMHV2QkN0bmlBdUdCSV93S0tqdmhkYzJSQmVaNFJn?oc=5)
+
+---
+
+### [Melanoma took her sister and dad. Now Alex is asking for one thing this summer](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMXVBU0x2eWlKYkE4bi1uenBDeHNKaVRQbXY0TVZKVER4LUFqWXZ5d3BnUlcxOEpLdi1lLVUwNlhHY29FVVNrbDU5Z0lmalpwZC1XajJsM005ZG5WUlllaXozWWxQeW5GSWVyTkQ5eEdxRVVGdVN6ZkE1MHBXTk5VS3VRRTh1ckJaT1hQX0JEMWZFNndQMk5CSnJrdWVXWmk4YXJOY2NEUkNabWVFX3pxZGRmMHlaOUVrajNucFdjMkQzXzNvaUFoc1o0cHlRMjhiQ0xn?oc=5)
+
+2026-12-19
+
+Source: [Nine.com.au](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMXVBU0x2eWlKYkE4bi1uenBDeHNKaVRQbXY0TVZKVER4LUFqWXZ5d3BnUlcxOEpLdi1lLVUwNlhHY29FVVNrbDU5Z0lmalpwZC1XajJsM005ZG5WUlllaXozWWxQeW5GSWVyTkQ5eEdxRVVGdVN6ZkE1MHBXTk5VS3VRRTh1ckJaT1hQX0JEMWZFNndQMk5CSnJrdWVXWmk4YXJOY2NEUkNabWVFX3pxZGRmMHlaOUVrajNucFdjMkQzXzNvaUFoc1o0cHlRMjhiQ0xn?oc=5)
+
+---
 
 ### [Dr Butler on Darovasertib Data for Primary Uveal Melanoma in OptimUM-09](https://news.google.com/rss/articles/CBMiO0FVX3lxTFAtU0gySXFXT3RJajBEdE1Oc2dSaHpSVzNDaGpHLWEzRnZRWUZCLWhNelZOaUFNcC02clNJ?oc=5)
 
