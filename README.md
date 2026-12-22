@@ -24,18 +24,18 @@ Drug repurposing predictions for European Union EMA-approved drugs using the TxG
 | **Unique Drugs** | 669 |
 | **Unique Indications** | 17,041 |
 | **DDI Data** | 160,235 |
-| **FHIR Resources** | 560 MK / 2,613 CUD |
+| **FHIR Resources** | 599 MK / 2,851 CUD |
 
 ### Evidence Level Distribution
 
 | Evidence Level | Report Count | Description |
 |---------|-------|------|
-| **L1** | 7 | Multiple Phase 3 RCTs |
+| **L1** | 8 | Multiple Phase 3 RCTs |
 | **L2** | 16 | Single RCT or multiple Phase 2 |
-| **L3** | 13 | Observational studies |
+| **L3** | 15 | Observational studies |
 | **L4** | 31 | Preclinical / mechanistic studies |
-| **L5** | 373 | Computational prediction only |
-| **N/A** | 120 | Known uses only (no new prediction) |
+| **L5** | 407 | Computational prediction only |
+| **N/A** | 122 | Known uses only (no new prediction) |
 
 ### By Source
 
