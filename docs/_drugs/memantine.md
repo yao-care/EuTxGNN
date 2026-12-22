@@ -3,6 +3,7 @@ layout: default
 title: Memantine
 parent: AI Predictions (L5)
 nav_order: 392
+drugbank_id: DB01043
 evidence_level: L5
 indication_count: 4
 last_modified_at: 2026-11-20

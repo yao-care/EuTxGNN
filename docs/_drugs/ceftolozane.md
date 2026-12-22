@@ -3,6 +3,7 @@ layout: default
 title: Ceftolozane
 parent: AI Predictions (L5)
 nav_order: 137
+drugbank_id: DB09050
 evidence_level: L5
 indication_count: 10
 monitor_inn: "Ceftolozane"

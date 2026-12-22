@@ -1,29 +1,29 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
- "drugs_total": 607,
+ "drugs_total": 572,
  "level_counts": {
-  "L1": 8,
+  "L1": 7,
   "L2": 16,
-  "L3": 15,
+  "L3": 13,
   "L4": 31,
-  "L5": 413
+  "L5": 383
  },
- "level_na": 124,
- "public_pages": 607,
+ "level_na": 122,
+ "public_pages": 572,
  "licence_snapshot": "eu_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 607,
-  "drugs_with_current": 601,
+  "drugs_with_data": 572,
+  "drugs_with_current": 566,
   "drugs_none_current": 6,
   "drugs_without_data": 0,
   "drugs_partial": 0,
-  "items_total": 1753,
-  "items_current": 1434
+  "items_total": 1599,
+  "items_current": 1307
  },
  "reviews": {
   "records": 1112,
   "pages": 493,
-  "public_pages_with_records": 481,
+  "public_pages_with_records": 449,
   "by_action": {
    "annotate": 7,
    "correct": 590,
@@ -34,8 +34,8 @@
   }
  },
  "fhir": {
-  "medication_knowledge": 605,
-  "clinical_use_definition": 2890
+  "medication_knowledge": 570,
+  "clinical_use_definition": 2682
  },
  "top_licensed": [
   {
@@ -54,15 +54,6 @@
    "lt": 23,
    "lv": 19,
    "r": 4,
-   "i": "focal stiff limb syndrome"
-  },
-  {
-   "t": "Metformin Hydrochloride",
-   "u": "/drugs/metformin-hydrochloride/",
-   "l": "L5",
-   "lt": 23,
-   "lv": 19,
-   "r": 1,
    "i": "focal stiff limb syndrome"
   },
   {
@@ -109,6 +100,15 @@
    "lv": 14,
    "r": 4,
    "i": "esotropia"
+  },
+  {
+   "t": "Tenofovir Disoproxil",
+   "u": "/drugs/tenofovir-disoproxil/",
+   "l": "L5",
+   "lt": 15,
+   "lv": 14,
+   "r": 2,
+   "i": "feline acquired immunodeficiency syndrome"
   }
  ],
  "no_current": [
@@ -430,29 +430,29 @@
   }
  ],
  "files": {
-  "search_index": 607,
-  "drugs_json": 607
+  "search_index": 572,
+  "drugs_json": 572
  },
  "by_level": {
   "L1": {
-   "n": 8,
-   "current": 8
+   "n": 7,
+   "current": 7
   },
   "L2": {
    "n": 16,
    "current": 15
   },
   "L3": {
-   "n": 15,
-   "current": 15
+   "n": 13,
+   "current": 13
   },
   "L4": {
    "n": 31,
    "current": 30
   },
   "L5": {
-   "n": 413,
-   "current": 409
+   "n": 383,
+   "current": 379
   }
  },
  "cross": {

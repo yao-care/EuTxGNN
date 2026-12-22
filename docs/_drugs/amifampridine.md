@@ -3,6 +3,7 @@ layout: default
 title: Amifampridine
 parent: AI Predictions (L5)
 nav_order: 42
+drugbank_id: DB11640
 evidence_level: L5
 indication_count: 2
 monitor_inn: "Amifampridine"

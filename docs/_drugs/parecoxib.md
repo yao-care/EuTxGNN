@@ -3,6 +3,7 @@ layout: default
 title: Parecoxib
 parent: Medium Evidence (L3-L4)
 nav_order: 467
+drugbank_id: DB08439
 evidence_level: L3
 indication_count: 3
 last_modified_at: 2026-11-20

@@ -3,6 +3,7 @@ layout: default
 title: Dexrazoxane
 parent: AI Predictions (L5)
 nav_order: 189
+drugbank_id: DB00380
 evidence_level: L5
 indication_count: 10
 last_modified_at: 2026-11-20

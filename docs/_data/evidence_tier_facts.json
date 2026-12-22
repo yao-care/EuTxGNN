@@ -1,15 +1,15 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
  "high": {
-  "count": 24,
+  "count": 23,
   "by_level": {
-   "L1": 8,
+   "L1": 7,
    "L2": 16
   },
-  "with_current": 23,
+  "with_current": 22,
   "none_current": 1,
   "without_data": 0,
-  "with_reviews": 24,
+  "with_reviews": 23,
   "rows": [
    {
     "t": "Busulfan",
@@ -87,17 +87,6 @@
     "r": 4,
     "rs": "Replaced \"All five authorizations are listed as valid\"",
     "x": 0
-   },
-   {
-    "t": "Tacrolimus Monohydrate",
-    "u": "/drugs/tacrolimus-monohydrate/",
-    "l": "L1",
-    "i": "seborrheic dermatitis",
-    "lt": 6,
-    "lv": 5,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Dasatinib",
@@ -292,15 +281,15 @@
   }
  },
  "medium": {
-  "count": 46,
+  "count": 44,
   "by_level": {
-   "L3": 15,
+   "L3": 13,
    "L4": 31
   },
-  "with_current": 45,
+  "with_current": 43,
   "none_current": 1,
   "without_data": 0,
-  "with_reviews": 46,
+  "with_reviews": 44,
   "rows": [
    {
     "t": "Abatacept",
@@ -334,17 +323,6 @@
     "r": 3,
     "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
     "x": 0
-   },
-   {
-    "t": "Cilastatin Sodium",
-    "u": "/drugs/cilastatin-sodium/",
-    "l": "L3",
-    "i": "staphylococcus aureus infection",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for cilastatin are not available in the data compiled for this report\"…",
-    "x": null
    },
    {
     "t": "Lenvatinib",
@@ -400,17 +378,6 @@
     "r": 2,
     "rs": "Removed: \"and the EU authorisation is cancelled\"",
     "x": 0
-   },
-   {
-    "t": "Parecoxib Sodium",
-    "u": "/drugs/parecoxib-sodium/",
-    "l": "L3",
-    "i": "migraine disorder",
-    "lt": 3,
-    "lv": 1,
-    "r": 1,
-    "rs": "\"The formal mechanism-of-action record for this drug is not available in the data compiled for this report…",
-    "x": null
    },
    {
     "t": "Pazopanib",
@@ -825,14 +792,14 @@
   }
  },
  "low": {
-  "count": 413,
+  "count": 383,
   "by_level": {
-   "L5": 413
+   "L5": 383
   },
-  "with_current": 409,
+  "with_current": 379,
   "none_current": 4,
   "without_data": 0,
-  "with_reviews": 410,
+  "with_reviews": 381,
   "rows": [
    {
     "t": "Denosumab",
@@ -855,17 +822,6 @@
     "r": 4,
     "rs": "\"approved in the EU (mainly in fixed-dose combinations) for type 2 diabetes mellitus.\" → EU authorisation…",
     "x": 0
-   },
-   {
-    "t": "Metformin Hydrochloride",
-    "u": "/drugs/metformin-hydrochloride/",
-    "l": "L5",
-    "i": "focal stiff limb syndrome",
-    "lt": 23,
-    "lv": 19,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data for metformin is not available in the data compiled for this…",
-    "x": null
    },
    {
     "t": "Clopidogrel",
@@ -921,17 +877,6 @@
     "r": 2,
     "rs": "Removed: \"with 3 valid licences out of 3\"",
     "x": 0
-   },
-   {
-    "t": "Tenofovir Disoproxil Maleate",
-    "u": "/drugs/tenofovir-disoproxil-maleate/",
-    "l": "L5",
-    "i": "feline acquired immunodeficiency syndrome",
-    "lt": 15,
-    "lv": 14,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Pegfilgrastim",
@@ -1011,17 +956,6 @@
     "x": 0
    },
    {
-    "t": "Irbesartan Hydrochloride",
-    "u": "/drugs/irbesartan-hydrochloride/",
-    "l": "L5",
-    "i": "malignant hypertensive renal disease",
-    "lt": 13,
-    "lv": 10,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
-   },
-   {
     "t": "Olanzapine",
     "u": "/drugs/olanzapine/",
     "l": "L5",
@@ -1088,17 +1022,6 @@
     "x": 0
    },
    {
-    "t": "Indacaterol Acetate",
-    "u": "/drugs/indacaterol-acetate/",
-    "l": "L5",
-    "i": "nephrogenic syndrome of inappropriate antidiuresis",
-    "lt": 10,
-    "lv": 8,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for this drug are not available in the data compiled for this report\"…",
-    "x": null
-   },
-   {
     "t": "Memantine",
     "u": "/drugs/memantine/",
     "l": "L5",
@@ -1110,17 +1033,6 @@
     "x": 0
    },
    {
-    "t": "Memantine Hydrochloride",
-    "u": "/drugs/memantine-hydrochloride/",
-    "l": "L5",
-    "i": "pulmonary hypertension",
-    "lt": 9,
-    "lv": 8,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
-    "x": null
-   },
-   {
     "t": "Telmisartan",
     "u": "/drugs/telmisartan/",
     "l": "L5",
@@ -1130,17 +1042,6 @@
     "r": 5,
     "rs": "Removed: \"with 6 valid licences of 6\"",
     "x": 0
-   },
-   {
-    "t": "Tenofovir Alafenamide Fumarate",
-    "u": "/drugs/tenofovir-alafenamide-fumarate/",
-    "l": "L5",
-    "i": "simian immunodeficiency virus infection",
-    "lt": 8,
-    "lv": 8,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Teriparatide",
@@ -1275,17 +1176,6 @@
     "x": 0
    },
    {
-    "t": "Pioglitazone Hydrochloride",
-    "u": "/drugs/pioglitazone-hydrochloride/",
-    "l": "L5",
-    "i": "opsismodysplasia",
-    "lt": 14,
-    "lv": 6,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for pioglitazone is not available in the data compiled for this report\"…",
-    "x": null
-   },
-   {
     "t": "Pregabalin",
     "u": "/drugs/pregabalin/",
     "l": "L5",
@@ -1407,17 +1297,6 @@
     "x": 0
    },
    {
-    "t": "Ivabradine Hydrochloride",
-    "u": "/drugs/ivabradine-hydrochloride/",
-    "l": "L5",
-    "i": "hypertrichosis (disease)",
-    "lt": 6,
-    "lv": 5,
-    "r": 2,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
-   },
-   {
     "t": "Miglustat",
     "u": "/drugs/miglustat/",
     "l": "L5",
@@ -1504,17 +1383,6 @@
     "r": 2,
     "rs": "Removed: \"In addition, the only EU authorization for dolutegravir in the compiled data is cancelled\"",
     "x": 0
-   },
-   {
-    "t": "Dolutegravir Sodium",
-    "u": "/drugs/dolutegravir-sodium/",
-    "l": "L5",
-    "i": "feline acquired immunodeficiency syndrome",
-    "lt": 4,
-    "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Efavirenz",
@@ -1671,17 +1539,6 @@
     "x": 0
    },
    {
-    "t": "Buprenorphine Hydrochloride",
-    "u": "/drugs/buprenorphine-hydrochloride/",
-    "l": "L5",
-    "i": "acute intermittent porphyria",
-    "lt": 5,
-    "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not currently available in the data compiled for this report\" replaced…",
-    "x": null
-   },
-   {
     "t": "Cholecalciferol",
     "u": "/drugs/cholecalciferol/",
     "l": "L5",
@@ -1737,17 +1594,6 @@
     "x": 0
    },
    {
-    "t": "Entecavir Monohydrate",
-    "u": "/drugs/entecavir-monohydrate/",
-    "l": "L5",
-    "i": "chronic hepatitis C virus infection",
-    "lt": 3,
-    "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
-    "x": null
-   },
-   {
     "t": "Enzalutamide",
     "u": "/drugs/enzalutamide/",
     "l": "L5",
@@ -1770,17 +1616,6 @@
     "x": 0
    },
    {
-    "t": "Eribulin Mesylate",
-    "u": "/drugs/eribulin-mesylate/",
-    "l": "L5",
-    "i": "autosomal recessive familial Mediterranean fever",
-    "lt": 3,
-    "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
-    "x": null
-   },
-   {
     "t": "Fentanyl",
     "u": "/drugs/fentanyl/",
     "l": "L5",
@@ -1790,17 +1625,6 @@
     "r": 1,
     "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
     "x": 0
-   },
-   {
-    "t": "Fentanyl Citrate",
-    "u": "/drugs/fentanyl-citrate/",
-    "l": "L5",
-    "i": "nephrogenic syndrome of inappropriate antidiuresis",
-    "lt": 5,
-    "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
-    "x": null
    },
    {
     "t": "Golimumab",
@@ -1878,17 +1702,6 @@
     "r": 3,
     "rs": "“marketed, 3 valid licences out of 3” → pointer",
     "x": 0
-   },
-   {
-    "t": "Rasagiline Tartrate",
-    "u": "/drugs/rasagiline-tartrate/",
-    "l": "L5",
-    "i": "PLA2G6-associated neurodegeneration",
-    "lt": 3,
-    "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Silodosin",
@@ -1979,28 +1792,6 @@
     "x": 0
    },
    {
-    "t": "Amifampridine Phosphate",
-    "u": "/drugs/amifampridine-phosphate/",
-    "l": "L5",
-    "i": "glaucoma",
-    "lt": 2,
-    "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
-   },
-   {
-    "t": "Anagrelide Hydrochloride",
-    "u": "/drugs/anagrelide-hydrochloride/",
-    "l": "L5",
-    "i": "reactive thrombocytosis",
-    "lt": 2,
-    "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
-    "x": null
-   },
-   {
     "t": "Apixaban",
     "u": "/drugs/apixaban/",
     "l": "L5",
@@ -2043,17 +1834,6 @@
     "r": 1,
     "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": 0
-   },
-   {
-    "t": "Avibactam Sodium",
-    "u": "/drugs/avibactam-sodium/",
-    "l": "L5",
-    "i": "ureter tuberculosis",
-    "lt": 2,
-    "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Aztreonam",
@@ -2144,17 +1924,6 @@
     "x": 0
    },
    {
-    "t": "Caffeine Citrate",
-    "u": "/drugs/caffeine-citrate/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 2,
-    "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
-    "x": null
-   },
-   {
     "t": "Cladribine",
     "u": "/drugs/cladribine/",
     "l": "L5",
@@ -2197,17 +1966,6 @@
     "r": 1,
     "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report, so this…",
     "x": 0
-   },
-   {
-    "t": "Degarelix Acetate",
-    "u": "/drugs/degarelix-acetate/",
-    "l": "L5",
-    "i": "hypertrichosis (disease)",
-    "lt": 2,
-    "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Dexamethasone",
@@ -2639,17 +2397,6 @@
     "x": 0
    },
    {
-    "t": "Alectinib Hydrochloride",
-    "u": "/drugs/alectinib-hydrochloride/",
-    "l": "L5",
-    "i": "fibromatosis, gingival",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
-    "x": null
-   },
-   {
     "t": "Alglucosidase Alfa",
     "u": "/drugs/alglucosidase-alfa/",
     "l": "L5",
@@ -2692,17 +2439,6 @@
     "r": 2,
     "rs": "Removed: \"The product's only EU authorisation is also cancelled\"",
     "x": 0
-   },
-   {
-    "t": "Amikacin Sulfate",
-    "u": "/drugs/amikacin-sulfate/",
-    "l": "L5",
-    "i": "paratyphoid fever",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Anakinra",
@@ -3046,17 +2782,6 @@
     "x": 0
    },
    {
-    "t": "Ceftolozane Sulfate",
-    "u": "/drugs/ceftolozane-sulfate/",
-    "l": "L5",
-    "i": "Ureaplasma urethritis",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for ceftolozane are not available in the data compiled for this report\"…",
-    "x": null
-   },
-   {
     "t": "Cemiplimab",
     "u": "/drugs/cemiplimab/",
     "l": "L5",
@@ -3253,17 +2978,6 @@
     "r": 2,
     "rs": "Removed: \"he sole EU authorization has been cancelled, and t\"",
     "x": 0
-   },
-   {
-    "t": "Dexrazoxane Hydrochloride",
-    "u": "/drugs/dexrazoxane-hydrochloride/",
-    "l": "L5",
-    "i": "sclerosing cholangitis",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Dibotermin Alfa",
@@ -3794,17 +3508,6 @@
     "x": 0
    },
    {
-    "t": "Imipenem Monohydrate",
-    "u": "/drugs/imipenem-monohydrate/",
-    "l": "L5",
-    "i": "diffuse scleroderma",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for this drug are not available in the compiled data\" replaced with a…",
-    "x": null
-   },
-   {
     "t": "Inclisiran",
     "u": "/drugs/inclisiran/",
     "l": "L5",
@@ -3825,17 +3528,6 @@
     "r": 3,
     "rs": "Removed: \"Clarification of why the EU authorization was cancelled\"",
     "x": 0
-   },
-   {
-    "t": "Inotersen Sodium",
-    "u": "/drugs/inotersen-sodium/",
-    "l": "L5",
-    "i": "acute intermittent porphyria",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Insulin Detemir",
@@ -4146,17 +3838,6 @@
     "x": 0
    },
    {
-    "t": "Meropenem Trihydrate",
-    "u": "/drugs/meropenem-trihydrate/",
-    "l": "L5",
-    "i": "bacterial arthritis",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for meropenem is not available in the data compiled for this report\"…",
-    "x": null
-   },
-   {
     "t": "Methionine",
     "u": "/drugs/methionine/",
     "l": "L5",
@@ -4210,17 +3891,6 @@
     "r": 3,
     "rs": "Removed: \"given the cancelled authorisation\"",
     "x": 0
-   },
-   {
-    "t": "Mexiletine Hydrochloride",
-    "u": "/drugs/mexiletine-hydrochloride/",
-    "l": "L5",
-    "i": "hypertrichosis (disease)",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Mogamulizumab",
@@ -4320,17 +3990,6 @@
     "r": 3,
     "rs": "Removed: \"of the cancelled EU authorization status and\"",
     "x": 0
-   },
-   {
-    "t": "Olopatadine Hydrochloride",
-    "u": "/drugs/olopatadine-hydrochloride/",
-    "l": "L5",
-    "i": "rosacea conjunctivitis",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Oritavancin",
@@ -4564,17 +4223,6 @@
     "x": 0
    },
    {
-    "t": "Prucalopride Succinate",
-    "u": "/drugs/prucalopride-succinate/",
-    "l": "L5",
-    "i": "hypoalphalipoproteinemia",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
-    "x": null
-   },
-   {
     "t": "Pseudoephedrine",
     "u": "/drugs/pseudoephedrine/",
     "l": "L5",
@@ -4650,17 +4298,6 @@
     "r": 3,
     "rs": "Removed: \"the reason for the authorization cancellation and\"",
     "x": 0
-   },
-   {
-    "t": "Relebactam Monohydrate",
-    "u": "/drugs/relebactam-monohydrate/",
-    "l": "L5",
-    "i": "hyperamylasemia",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
-    "x": null
    },
    {
     "t": "Remdesivir",

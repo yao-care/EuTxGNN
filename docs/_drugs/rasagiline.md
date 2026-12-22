@@ -3,6 +3,7 @@ layout: default
 title: Rasagiline
 parent: AI Predictions (L5)
 nav_order: 509
+drugbank_id: DB01367
 evidence_level: L5
 indication_count: 6
 last_modified_at: 2026-11-20

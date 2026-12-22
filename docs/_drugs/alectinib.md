@@ -3,6 +3,7 @@ layout: default
 title: Alectinib
 parent: AI Predictions (L5)
 nav_order: 31
+drugbank_id: DB11363
 evidence_level: L5
 indication_count: 9
 monitor_inn: "Alectinib"

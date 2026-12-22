@@ -3,6 +3,7 @@ layout: default
 title: Tenofovir Disoproxil
 parent: AI Predictions (L5)
 nav_order: 601
+drugbank_id: DB00300
 evidence_level: L5
 indication_count: 4
 last_modified_at: 2026-11-20

@@ -3,6 +3,7 @@ layout: default
 title: Metformin
 parent: AI Predictions (L5)
 nav_order: 396
+drugbank_id: DB00331
 evidence_level: L5
 indication_count: 5
 last_modified_at: 2026-11-20

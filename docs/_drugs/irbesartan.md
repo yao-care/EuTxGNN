@@ -3,6 +3,7 @@ layout: default
 title: Irbesartan
 parent: AI Predictions (L5)
 nav_order: 334
+drugbank_id: DB01029
 evidence_level: L5
 indication_count: 3
 last_modified_at: 2026-11-20

@@ -3,6 +3,7 @@ layout: default
 title: Entecavir
 parent: Medium Evidence (L3-L4)
 nav_order: 229
+drugbank_id: DB00442
 evidence_level: L4
 indication_count: 9
 last_modified_at: 2026-11-20

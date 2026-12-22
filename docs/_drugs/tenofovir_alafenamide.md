@@ -3,6 +3,7 @@ layout: default
 title: Tenofovir Alafenamide
 parent: Medium Evidence (L3-L4)
 nav_order: 600
+drugbank_id: DB09299
 evidence_level: L4
 indication_count: 3
 monitor_inn: "Tenofovir alafenamide"

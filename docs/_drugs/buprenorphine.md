@@ -3,6 +3,7 @@ layout: default
 title: Buprenorphine
 parent: AI Predictions (L5)
 nav_order: 113
+drugbank_id: DB00921
 evidence_level: L5
 indication_count: 6
 monitor_inn: "Buprenorphine"

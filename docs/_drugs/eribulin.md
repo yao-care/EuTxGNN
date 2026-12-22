@@ -3,6 +3,7 @@ layout: default
 title: Eribulin
 parent: AI Predictions (L5)
 nav_order: 238
+drugbank_id: DB08871
 evidence_level: L5
 indication_count: 9
 monitor_inn: "Eribulin"

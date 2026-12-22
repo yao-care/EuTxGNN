@@ -9,7 +9,7 @@
   "experimental": true,
   "date": "2026-12-23",
   "publisher": "EuTxGNN Project",
-  "description": "FHIR R4 server providing EU drug repurposing predictions from TxGNN. Contains 605 drugs and 2890 predicted indications.",
+  "description": "FHIR R4 server providing EU drug repurposing predictions from TxGNN. Contains 570 drugs and 2682 predicted indications.",
   "kind": "instance",
   "fhirVersion": "4.0.1",
   "format": [
@@ -44,11 +44,11 @@
       "extension": [
         {
           "url": "MedicationKnowledge",
-          "valueInteger": 605
+          "valueInteger": 570
         },
         {
           "url": "ClinicalUseDefinition",
-          "valueInteger": 2890
+          "valueInteger": 2682
         },
         {
           "url": "countedAt",

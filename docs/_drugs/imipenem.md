@@ -3,6 +3,7 @@ layout: default
 title: Imipenem
 parent: AI Predictions (L5)
 nav_order: 315
+drugbank_id: DB01598
 evidence_level: L5
 indication_count: 9
 last_modified_at: 2026-11-20
