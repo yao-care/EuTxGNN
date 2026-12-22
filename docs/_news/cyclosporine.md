@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Cyclosporine News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li>granulomatous disease, chronic, autosomal recessive</li>
-<li class="indication-matched">brain aneurysm<span class="indication-tag">📰 brain aneurysm</span></li>
+<li class="indication-matched">brain aneurysm<span class="indication-tag">📰 intracranial aneurysm</span></li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
 <li>congenital ichthyosiform erythroderma</li>
 <li>fetal erythroblastosis</li>
@@ -40,6 +40,46 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 </div>
 
 ## Related News (50)
+
+### [Family fights to save loved one after brain aneurysm scare](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTW9IWjh3ajFZYVBiTXVibmk0cFQwb0pFZkxtRUQ4Y0hzLUlEeHVnNkNSZXRacHVHOUNWVldWLWpER2t2dGw0dHVJQjJjWUlmZUFMQlNCdi1lYXB5eGNHRTdWREZETlVGdGlXdmRuSl9uLXhyeWRWVzJNTlV6aFVtU1Z3azBTTU9l0gGOAUFVX3lxTE5NVE02TlpBaTZ5Y3I0aHJKa05YT3Y0YTdvVEtxTTBXR2VyczhUMVpTNXlhUllHd2QyQy1TaEtCc0Y4XzN1VzE0OExkajd3Q0NDTnQyZ2xlX1M0OV9GZVZwWG5tVjQybzRMeWV4RlVycGh4ZDVlMHoyMlg3eVM3LUxzMF9VM2FUbjVDMlBpb2c?oc=5)
+
+2026-12-22 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [WHNT.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTW9IWjh3ajFZYVBiTXVibmk0cFQwb0pFZkxtRUQ4Y0hzLUlEeHVnNkNSZXRacHVHOUNWVldWLWpER2t2dGw0dHVJQjJjWUlmZUFMQlNCdi1lYXB5eGNHRTdWREZETlVGdGlXdmRuSl9uLXhyeWRWVzJNTlV6aFVtU1Z3azBTTU9l0gGOAUFVX3lxTE5NVE02TlpBaTZ5Y3I0aHJKa05YT3Y0YTdvVEtxTTBXR2VyczhUMVpTNXlhUllHd2QyQy1TaEtCc0Y4XzN1VzE0OExkajd3Q0NDTnQyZ2xlX1M0OV9GZVZwWG5tVjQybzRMeWV4RlVycGh4ZDVlMHoyMlg3eVM3LUxzMF9VM2FUbjVDMlBpb2c?oc=5)
+
+---
+
+### [Family Fights to Save Loved One After Brain Aneurysm Scare | Dec. 21, 2026 | News 19 at 9 p.m.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQaWc3YjJxSDVwV0dGa2EyZld0WlYzQTd5V1hONElkRXJvWTRDNlN2cUpvUWxHaW1WbTBtUEVCMFN3V0V6Tk44OUZlS1AzamdiUEdRVjlxT2RkZk5md3BVMG5pTlk3cEtBUjJVZW9MamVCZTc0NzREdEFtQnM1MGxJcEQxaw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMigwFBVV95cUxQaWc3YjJxSDVwV0dGa2EyZld0WlYzQTd5V1hONElkRXJvWTRDNlN2cUpvUWxHaW1WbTBtUEVCMFN3V0V6Tk44OUZlS1AzamdiUEdRVjlxT2RkZk5md3BVMG5pTlk3cEtBUjJVZW9MamVCZTc0NzREdEFtQnM1MGxJcEQxaw?oc=5)
+
+---
+
+### [SRN doctors save man with ruptured brain aneurysm - The Times of India](https://news.google.com/rss/articles/CBMixAFBVV95cUxNTm1xbzQ4aDNSaTZJcmI1S0hId2RneUhIYThUdVB3UURXTmQwR1Bkdk1jUjJFLVJ6UWJvM2JBMk9VMzIzc2xlM1hFR1RKMWQxemVfN3djNnJjbmh3OGRDLW1KN2NuMVJXV2NBSUhwUHpNblVqdHZQNS12aHljalVBa3ZkMHUwdnJvMEtiWFBFX0duLTE2aUwyRnVSakFMU0ppOENWME45OXNCOHdIQ3p1TnNYY0Nla0EwejItenZaVUZDZUFI0gHKAUFVX3lxTFB6Qks2UnhTcWtuNFJzS1FPa3Qtc1E0c0dDaTZzZnhQeUxMRFpsdC1qamxHQm5lSmpNWTJKSDVVNkloYWJRYjBfcUptU3IxTkhHeUxMbjVVX3g4TVd3SmxudVZKWW1tZ0hfU0FYaGh5bXg5VGVLQjNBbXdmSU1ubEl1NGtPQ3VOMnM2LWdLcTRZOFRxYThKV2VuSTRVQ085ZEZ1SEVPR3gwbDctR1R1U1JwOVdCTFhKQURFcGNJT2VmRjY0Z050d29RVnc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMixAFBVV95cUxNTm1xbzQ4aDNSaTZJcmI1S0hId2RneUhIYThUdVB3UURXTmQwR1Bkdk1jUjJFLVJ6UWJvM2JBMk9VMzIzc2xlM1hFR1RKMWQxemVfN3djNnJjbmh3OGRDLW1KN2NuMVJXV2NBSUhwUHpNblVqdHZQNS12aHljalVBa3ZkMHUwdnJvMEtiWFBFX0duLTE2aUwyRnVSakFMU0ppOENWME45OXNCOHdIQ3p1TnNYY0Nla0EwejItenZaVUZDZUFI0gHKAUFVX3lxTFB6Qks2UnhTcWtuNFJzS1FPa3Qtc1E0c0dDaTZzZnhQeUxMRFpsdC1qamxHQm5lSmpNWTJKSDVVNkloYWJRYjBfcUptU3IxTkhHeUxMbjVVX3g4TVd3SmxudVZKWW1tZ0hfU0FYaGh5bXg5VGVLQjNBbXdmSU1ubEl1NGtPQ3VOMnM2LWdLcTRZOFRxYThKV2VuSTRVQ085ZEZ1SEVPR3gwbDctR1R1U1JwOVdCTFhKQURFcGNJT2VmRjY0Z050d29RVnc?oc=5)
+
+---
+
+### [Family Fights to Save Loved One After Brain Aneurysm Scare | Dec. 21, 2026 | News 19 at 9 p.m.](https://news.google.com/rss/articles/CBMivAFBVV95cUxNU3hxVmVmeEhrb3N4XzI4anJyTWZnZ05ZU1UzS0oyQVctY1hWcUduNl92UGxseTI5WlM5TXJRLTZEYjUzZlZHbU9McnZHNVRPUUl6djlLMFdQLTlqbXBjWkM4MEpkLUdpRGxhZkZGejl3RFdWYlppck44bjgyNmx5TVd6NUg2LTZRYVI2cXkyT05IZnFjOTh5eWV3OGtpaVVYUThETkc2bTF5X3NSR2daY18tdmZfajJZZEFhdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [WHNT.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxNU3hxVmVmeEhrb3N4XzI4anJyTWZnZ05ZU1UzS0oyQVctY1hWcUduNl92UGxseTI5WlM5TXJRLTZEYjUzZlZHbU9McnZHNVRPUUl6djlLMFdQLTlqbXBjWkM4MEpkLUdpRGxhZkZGejl3RFdWYlppck44bjgyNmx5TVd6NUg2LTZRYVI2cXkyT05IZnFjOTh5eWV3OGtpaVVYUThETkc2bTF5X3NSR2daY18tdmZfajJZZEFhdw?oc=5)
+
+---
 
 ### [Watery Eyes, Yet Dry Eyes? The Hidden Eye Health Problem That Gets Worse In Winter - Times Now](https://news.google.com/rss/articles/CBMizwFBVV95cUxPZmZVSDZ6X2hvUERiaVFyMmVrS1pSTm5PdFp3Z3Z1X2RZcFdya1JMYl9OUWdLenJjWVRyUG1aenJvNVY1bVl5bVduOFhNQnRmOU45UTVOSHNNOHFtTzdrUUpmVy1HenJjWl9TQVZhcWVhR3BKZ1l3bDRCa0gxWkNNYkcwa05qeWpNUktxSWFVYnYtUC01VXA3bFJQRUVPQUhLWFBLU3RUQjM2Y3lDVV9tVkxGNXdZQXp6Rjk5dXV1RFYyQjB4ZUpPdEFnUTNKVFXSAdQBQVVfeXFMTS0yd1lJQURFSEZEclktTlF1WU8yVVVLbWNOWHljaGZBbUc0MnBYOU5SMUJqNDZ6cENydHpPck41U3R3VDA0SU83SV9tRmJDNy1lMk9SblAtdVMzenVTMnNlV1NNSUVFSXJwenZpOW5YcTV0Q29jNzVRMGRwNC0tTE8weTRPZm15TS1VVmdvcVJuRU9MUEhYN1JRbHNrRnpTTmNSWFpXY1MyUUl6elJBZmFSS0NodmZyVFRoWEdCMzI3UEJCRkJ5QUlPU09CLURBQWhjNlA?oc=5)
 
@@ -498,46 +538,6 @@ Source: [Daily Mail](https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUc2OV
 <span class="news-basis">Link: “intracranial aneurysm” → predicted indication “brain aneurysm” (L5)</span>
 
 Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMlh6bTJsbWg2SERFRGZ1ZTczYjVHRU5PV2djX2pWWkhJSHNuRUp3cF9vUVYwcTZXOTVzaFZobFY3Z3pTZmFkM2l1VU5rWWpIWVJDbTk3bTFrSlJDeWRlSDhxYlMzemhpeFlGcngtUUlGTVNPdk5yRXBKU1JEemhORUtaSmhsMVhO?oc=5)
-
----
-
-### [Blood Protein ASC Linked to Delayed Ischemia After Brain Aneurysm Rupture](https://news.google.com/rss/articles/CBMinwFBVV95cUxOREh1LTdULUlfOTcxTlBzUzl4V0czeFc0cFQ2RlhEVGpBX0xBSnVsZ2JVdW41S2FXU1lNQUpBSzRuN1BBcU5OS3MtSkQzbVVzNjRHQzI5aXZzTWhvX05EQmJDb3FjQWVfTE9DREtkS3QxaklKSHlldzNXYmtxR0FybmE4ams1TjlPaXo4dVBGR2ZDYjRVRjl2ZUZHbDdNLWc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">brain aneurysm</span>
-
-<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxOREh1LTdULUlfOTcxTlBzUzl4V0czeFc0cFQ2RlhEVGpBX0xBSnVsZ2JVdW41S2FXU1lNQUpBSzRuN1BBcU5OS3MtSkQzbVVzNjRHQzI5aXZzTWhvX05EQmJDb3FjQWVfTE9DREtkS3QxaklKSHlldzNXYmtxR0FybmE4ams1TjlPaXo4dVBGR2ZDYjRVRjl2ZUZHbDdNLWc?oc=5)
-
----
-
-### [SPONSORED The Place: Missouri Eye Institute shares information about dry eye syndrome](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVJtWUdCenhPZHk5QS1RSGhpeU81S1oxWW82aXkxOHUwWVJwdnplVWtZZVhhbDF1SkR4dmZfanVlODBJNHJNV2RjYUVUSVhUSDRueW9BeVR3ajJpcXliei1qMlFrbjlfbHhPQ3RkNk5seGJBY2pUTE1iblhqR3BKWEYzOEt1ZGh4WU1aZmhGankyX0hPTVR3Z0tlQTByNDhyaGF0VXQtWk0xcWtscTZIOVJn0gHGAUFVX3lxTE9zSUV4Ti00bUVCYnVmT0NlZ2hTNDd1cWxqU3dNMUU2V245TUNNQnM0UHI1MnhQZTVTQUlveUo3YUZNcWVKYklpcWt2YnhoMHNmY3MyTVVqSTJVT1JPY080ZTBPeFdHa2NJWjlhZGZ6Y0R0N1ZIcDNLbWhqaHRnNUkxWEM1VG5zbVA5MkV5T1UzUWNoaElNUjZaRVpta0xpdzhRYVQyb29hN0dHMy1NRXpmdjlFYnpvSFdrTUh4bENfMV9GWjVxUQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">dry eye syndrome</span>
-
-<span class="news-basis">Link: “dry eye syndrome” → original (approved) indication</span>
-
-Source: [KY3](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVJtWUdCenhPZHk5QS1RSGhpeU81S1oxWW82aXkxOHUwWVJwdnplVWtZZVhhbDF1SkR4dmZfanVlODBJNHJNV2RjYUVUSVhUSDRueW9BeVR3ajJpcXliei1qMlFrbjlfbHhPQ3RkNk5seGJBY2pUTE1iblhqR3BKWEYzOEt1ZGh4WU1aZmhGankyX0hPTVR3Z0tlQTByNDhyaGF0VXQtWk0xcWtscTZIOVJn0gHGAUFVX3lxTE9zSUV4Ti00bUVCYnVmT0NlZ2hTNDd1cWxqU3dNMUU2V245TUNNQnM0UHI1MnhQZTVTQUlveUo3YUZNcWVKYklpcWt2YnhoMHNmY3MyTVVqSTJVT1JPY080ZTBPeFdHa2NJWjlhZGZ6Y0R0N1ZIcDNLbWhqaHRnNUkxWEM1VG5zbVA5MkV5T1UzUWNoaElNUjZaRVpta0xpdzhRYVQyb29hN0dHMy1NRXpmdjlFYnpvSFdrTUh4bENfMV9GWjVxUQ?oc=5)
-
----
-
-### [Trends and Forecast Analysis of the Dry Eye Syndrome Market Indicate Significant Long-Term Growth Potential - EIN News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQi1LbFNjSGd1Z1kxTGJLY2ZaT1hnX0hXSVNWdVBYN3REb1hCZGE0dUxsUlI3T3FMRUM2UjA3RWNYNElmTGRFUUh3V2lWakRMQXBFYmlEZTRfMzhic1N0emVSUnk3RlkzSXlXYk5VZG5kcnNIZ0NBT3pubFNfQmNjS3BlbGthVkxUeGJNY1F4YnI3WXVHVkk1M0c1WFREeDJSNVpudUtJalBfdEt1V0RESnloR2JNNW1FdXozU0pHeXNKdnhBUjAxWlgwN3NGMkpqU3Zib3huZlhacEZhVWVmcGVpdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">dry eye syndrome</span>
-
-<span class="news-basis">Link: “dry eye syndrome” → original (approved) indication</span>
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQi1LbFNjSGd1Z1kxTGJLY2ZaT1hnX0hXSVNWdVBYN3REb1hCZGE0dUxsUlI3T3FMRUM2UjA3RWNYNElmTGRFUUh3V2lWakRMQXBFYmlEZTRfMzhic1N0emVSUnk3RlkzSXlXYk5VZG5kcnNIZ0NBT3pubFNfQmNjS3BlbGthVkxUeGJNY1F4YnI3WXVHVkk1M0c1WFREeDJSNVpudUtJalBfdEt1V0RESnloR2JNNW1FdXozU0pHeXNKdnhBUjAxWlgwN3NGMkpqU3Zib3huZlhacEZhVWVmcGVpdw?oc=5)
-
----
-
-### [DWP lists 46 eye conditions that could make you eligible for £700 plus PIP payment - North Wales Live](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzRFUUF4bjV3SzY5Q1BaaU9KWmtuMTlDZkRKQllBejlCbVE3cXlmclo4WTE4N1BoWVQ1UjJYb0dHQkFwRmhZUDhzRzE4SFpyLUllNUV4VDE5UVFuNEtwZ1ZFNjFxU29vNVRhcWZwVVcxTUhZM3h4UjQ1d0tiQ1RPRHBTc25UMVd1MWt6dXFQUQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">eye conditions</span>
-
-<span class="news-basis">Link: “eye conditions” → original (approved) indication</span>
-
-Source: [North Wales Live](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzRFUUF4bjV3SzY5Q1BaaU9KWmtuMTlDZkRKQllBejlCbVE3cXlmclo4WTE4N1BoWVQ1UjJYb0dHQkFwRmhZUDhzRzE4SFpyLUllNUV4VDE5UVFuNEtwZ1ZFNjFxU29vNVRhcWZwVVcxTUhZM3h4UjQ1d0tiQ1RPRHBTc25UMVd1MWt6dXFQUQ?oc=5)
 
 ---
 

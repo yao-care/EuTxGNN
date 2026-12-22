@@ -161,7 +161,7 @@ Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/art
 
 ### [Melanoma sulla pianta del piede, il numero del referto che conta anche dopo l’intervento](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVjNRcGJ2YUZ1bXJnekphZmNBODhfMVZYV3BRYXdRY1J2NTYxOUNqQnZfUXdjekRtQXFIT3RleXpvZy1kVEdHY3IxNzh3QV9KTnJvdWp1TjFTTzdqM1lUaV9SSktTV0N4cVRzRWNLc3pySlMydFJtdjlfdzJpeDZyZWc3X25hU1VqS0tjQzFLTEVVQnZqLWdvbzYtUWVZTWZnYmxwM1JpcExHWEY1djA4aTJnTVJuWnJwNExmcjhUWU8zZ09pc013QkJUYzVfdC1CWUx6X09zaXdERnhxMU9B?oc=5)
 
-2026-12-17 <span class="news-indication-tag">melanoma</span>
+2026-12-17 <span class="news-indication-tag">cancro</span> <span class="news-indication-tag">melanoma</span>
 
 <span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
 

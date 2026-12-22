@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 baldness</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
 <li class="indication-matched">genetic alopecia<span class="indication-tag">📰 male pattern baldness</span></li>
 <li>pulmonary arteriovenous malformation (disease)</li>
 </ul></li>
@@ -46,7 +46,7 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 
 ### [Scientists invent electric comb that reverses hair loss ‘nearly 100%’ - The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTV0Q2xwN0tpWDFiZTA2U01SQTc5WFl3dmwxVG11d0MtV0ZpbzRmTmdKNHhobVNVa0RRbHdDSjdOVXZjdWdoU1VUcHY4N0tFM0plNE5zWUlVRHhxcDRtRWxHSktfSXZPYjVxcEpHYUlwTGZjVHBzMnRyS2gxN0JjQ2FyRWEwVTg?oc=5)
 
-2026-12-21 <span class="news-indication-tag">hair loss</span>
+2026-12-22 <span class="news-indication-tag">hair loss</span>
 
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
@@ -61,6 +61,16 @@ Source: [The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPL
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkNEb1RFczZvWEpVMmVLWThyVVJDZk9uUnJiSnVmZS1GY0RpeGhGZWRaWHBqakY4QlBVbDRZeHhUd21rNnNaZGFQMGVrRDhzdndVSzZrb29sTG01dERjbk9qcTFEU3IyR3lGVXVFU3BnR2Qtai1kOXRrblpLQ0dwalV2V0VrYlViMVE5TmFsb0l1TE5NeUNjTVBHcnBIQ214dGhoTThCSTQ5dkNQU0NtS1FsM2FVXzVoMnJYaGhPNWI0a25La1HSAdMBQVVfeXFMTjFGSVR4ZWZGZ2lHYVJNYnVlcEY2Z1NlTTk5VEZ6M3VVRWVoajdCVTBlYWdwb3lmTzBXeEdwQ0plWTRhZkhsVkQtMzAwVG9falkxOEJyZDFieG9NcjI2N0RLTWJGLXVWa29VM25wSFk3Y2hCdkVWaUljYk1LeVVzVldsWDFqWHdVNmZZU3Zpby1pMTI3cnc5V2RHREdZaEFVTTBiOFZCenVaQkRqcDNpWFg2emZteEV0ZEFXdlMtTFJUNUNHX1N4dkY3WE1oM0tUeWhKRQ?oc=5)
+
+---
+
+### [Baldness Breakthrough: New Electric Comb Restores Nearly 100% of Hair in Study](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLWk4LTA1cjJsRjJFZnBMRElNOEs4X21sUjc2MjVEbVhzMWlrUWk2VmwyOElZRW1aNTREanhYN3RGdlJHVkhBdXlabUM4SnBXSnBUWVVRUU9FMmQ1ZDhHcjB4a1RXb2pSeW0zRzcwZ3RzeEFjNjZRUnlJclhqblRRZEp6cGtSbWNWODM3WlkwMk9PM1AtTmVMNHpXWEg0U1JpNlRVa3BqR21OYW5nWVdYZGZNV21KbFg3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [Unboxholics](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLWk4LTA1cjJsRjJFZnBMRElNOEs4X21sUjc2MjVEbVhzMWlrUWk2VmwyOElZRW1aNTREanhYN3RGdlJHVkhBdXlabUM4SnBXSnBUWVVRUU9FMmQ1ZDhHcjB4a1RXb2pSeW0zRzcwZ3RzeEFjNjZRUnlJclhqblRRZEp6cGtSbWNWODM3WlkwMk9PM1AtTmVMNHpXWEg0U1JpNlRVa3BqR21OYW5nWVdYZGZNV21KbFg3?oc=5)
 
 ---
 
@@ -151,6 +161,16 @@ Source: [WHO13.com](https://news.google.com/rss/articles/CBMiakFVX3lxTE40RFJPMkQ
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xZGM5d0RVdWtab2RyR1NfQWN0d0g2N2FhNUJCRWdmYlpFNXNCUm50eXFxLVJtS19SUWhuR3luU3VVRmk5RlRQTlNnVEIwdC1scFhsSENDZUFFRVBPYzdBT016VnJLTEU?oc=5)
+
+---
+
+### [Hair loss at age 24](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNko1YkVPZjhaTHV2N3lYOG9oUkJuY0ZXbFFMZ1djeFlENmdsam9mcE5WSW94MWctTVpKSzJjWE0wSXY3YXNLUUZJT085RF9nbEJ3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNko1YkVPZjhaTHV2N3lYOG9oUkJuY0ZXbFFMZ1djeFlENmdsam9mcE5WSW94MWctTVpKSzJjWE0wSXY3YXNLUUZJT085RF9nbEJ3?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMm84aDU2UT
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [WSPA 7News](https://news.google.com/rss/articles/CBMiakFVX3lxTE9Wd2FIelNFdFBya1I0ZjAycVNHS0JjUWh1c1VZN2c5aWpacVZSTktlakQwTTZWdmFxTDdJcmdpWnVWXzNuVEFFcExnWlpNcDB1andtWGtGWVBNWm5JRm1odHJZeUhPYnFRc3fSAW9BVV95cUxQTF9kUGdmZFpzeVVEMG1IZGVYdks4MGRPaDZUWXhjZVVMUXdRd3JGTy01M3RXeUw0WXFiX2dTbVZ3ekFXYjFMemN3SlQtU3ItOFNmUF9PQlZ1NWNXSmpUdTVpU3MycmhvOHoxbi1uZG8?oc=5)
-
----
-
-### [Alopecia Treatment Market Gains Momentum with Advanced Therapies and Growing Demand for Hair Restoration](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTV3T3dhNDVJVjJHSEktYXh5YndsS3FoSjRqMDVobnZleXdrVGRzdkNrdjR2cGVwOFFCb25XcjhPQ2xhYktfMWpubnJkSnlEOWdLNGNBcnhXZjUwSE5vVUQzWkZRSEJkbk1ZVVp0NVNDM0tPNHRnVFB6WUVYRlQ5UWprTUluMXB4cFlGYkUxdFk5dWZP?oc=5)
-
-2026-12-09 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTV3T3dhNDVJVjJHSEktYXh5YndsS3FoSjRqMDVobnZleXdrVGRzdkNrdjR2cGVwOFFCb25XcjhPQ2xhYktfMWpubnJkSnlEOWdLNGNBcnhXZjUwSE5vVUQzWkZRSEJkbk1ZVVp0NVNDM0tPNHRnVFB6WUVYRlQ5UWprTUluMXB4cFlGYkUxdFk5dWZP?oc=5)
-
----
-
-### [Baldness Creates Canvas For Second Face At Art Exhibition - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxQTXVCNl9scWRITjNUUVdCZDVOeThETTVMN013TnZ4VGxRaVI0dC12azJkRDkzUkFpTHd0SVVwbGxTTlZjWmk5aWh3VDJBZzN0bzJ1XzIxZ0FyeUNhODdTWXQ0dWUtaWxIQUt2dzBjSUVvQmVZNDNodzFrWnJmX2JFZWZBUWFROTQ5OXZ4OVdzMFk2dHlEbjl2UVNISE5mQzZyMGlTdkdvdjZ5bEJfaV8zNFhTX2sybDg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxQTXVCNl9scWRITjNUUVdCZDVOeThETTVMN013TnZ4VGxRaVI0dC12azJkRDkzUkFpTHd0SVVwbGxTTlZjWmk5aWh3VDJBZzN0bzJ1XzIxZ0FyeUNhODdTWXQ0dWUtaWxIQUt2dzBjSUVvQmVZNDNodzFrWnJmX2JFZWZBUWFROTQ5OXZ4OVdzMFk2dHlEbjl2UVNISE5mQzZyMGlTdkdvdjZ5bEJfaV8zNFhTX2sybDg?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPYU9ZdkZ1bWY3UklIdlVKR2RfM0lSMjlDbC1qSEt0a0VySFNBWDlPLUJkb1RZNHQ4LTJUTjBpQ2l5Yll5MHRrV3JGYWRZb2FQYzMzek1nZjA4U0QxWk14bkVVNHBIQng0Z3U2R0IwaTRmOFMzUFY4b05vQTRJYVRxajdFM1RNbUo4RGU0YkM1bXpaa2ROdU9TVDB2ZlhKLUZ5NUxwSFkxcFJDUmdVSWVIVlI3Y0NQdjg?oc=5)
 
 ---
 

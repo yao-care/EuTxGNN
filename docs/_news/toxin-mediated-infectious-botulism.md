@@ -3,9 +3,9 @@ layout: default
 title: "botulism (toxin-mediated infectious botulism) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about botulism (toxin-mediated infectious botulism). 36 articles, 1 related drugs."
+description: "Health news about botulism (toxin-mediated infectious botulism). 41 articles, 1 related drugs."
 permalink: /news/toxin-mediated-infectious-botulism/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # botulism (toxin-mediated infectious botulism) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about botulism (toxin-mediated infectious botulism)?">
-<strong>botulism (toxin-mediated infectious botulism)</strong> currently has <strong>36 news articles</strong> and 1 related drugs.
+<strong>botulism (toxin-mediated infectious botulism)</strong> currently has <strong>41 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “botulism” and lists 
 </ul>
 </div>
 
-## Related News (36)
+## Related News (41)
+
+### [Fujian Botulism Case Reveals Genetic Link to Earlier Chinese Strain](https://news.google.com/rss/articles/CBMilwFBVV95cUxQUUUtTEFlYm1KX1ZjY29YWmI5ekpScnNTRnd2Sm15SDA2WWFSR25tZUVINlFVSWVHZVpYU3dQbVg4NUV2MEhndXhaSkpKVE1hQTR4OXUyaXkwM1l3T3dsSkZ5UWdXR0h4dlZkQW0zSjhFb05sVUMzZndQYTZkWGpaMEl0WlhYQlh3R2dwSmZIZ250YlREeUxv?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQUUUtTEFlYm1KX1ZjY29YWmI5ekpScnNTRnd2Sm15SDA2WWFSR25tZUVINlFVSWVHZVpYU3dQbVg4NUV2MEhndXhaSkpKVE1hQTR4OXUyaXkwM1l3T3dsSkZ5UWdXR0h4dlZkQW0zSjhFb05sVUMzZndQYTZkWGpaMEl0WlhYQlh3R2dwSmZIZ250YlREeUxv?oc=5)
+
+---
+
+### [Hay Cubes Recalled Due to Potential Botulism Contamination](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMmFaSnlZTmF4QUdCQjJ0eU9WelNDcVVJR1BxdDFmNEk0WG1iNjdhdzVqbEozOU5OLXQ2NGRXajRvcy1udjdQNkU3UmpoYTBUaUg0VDluYnZQQU5XMUo5eGllOExPazVrdENjUkc2dGg5a0xhU01acXF4TWd1SFVkM3huZUNBeTRObnd4NkVIRHRtaFk0Vmc?oc=5)
+
+2026-12-22
+
+Source: [EquiManagement](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMmFaSnlZTmF4QUdCQjJ0eU9WelNDcVVJR1BxdDFmNEk0WG1iNjdhdzVqbEozOU5OLXQ2NGRXajRvcy1udjdQNkU3UmpoYTBUaUg0VDluYnZQQU5XMUo5eGllOExPazVrdENjUkc2dGg5a0xhU01acXF4TWd1SFVkM3huZUNBeTRObnd4NkVIRHRtaFk0Vmc?oc=5)
+
+---
+
+### [Dried fish sold in 25 states recalled over botulism risk - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgFBVV95cUxQeE5ZdWFES0VNM2NMNGFnVUI1dE1jOVM1a2tjQ1BmcTFXVEpIQU1feTBFVWhncHB6ZFU3SkU0RUpCLVdDQU4yYjdiTWc1QVVtc0YyU1JVUldNNzQzQnNMUUdSYjZ5aUlqcHV3WHRuS05lTHFKNzVjYzZENnVsajBha2xJdVAtSnlIdmxNdnFuZ2x4d3FETzZYSlNfemk5dXBmdXYxbTZlcWF4WXJLdm8xb2lxblp0dw?oc=5)
+
+2026-12-20
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgFBVV95cUxQeE5ZdWFES0VNM2NMNGFnVUI1dE1jOVM1a2tjQ1BmcTFXVEpIQU1feTBFVWhncHB6ZFU3SkU0RUpCLVdDQU4yYjdiTWc1QVVtc0YyU1JVUldNNzQzQnNMUUdSYjZ5aUlqcHV3WHRuS05lTHFKNzVjYzZENnVsajBha2xJdVAtSnlIdmxNdnFuZ2x4d3FETzZYSlNfemk5dXBmdXYxbTZlcWF4WXJLdm8xb2lxblp0dw?oc=5)
+
+---
+
+### [New court filings in botulism outbreak seek to expand lawsuit, name company founders - The National News Desk](https://news.google.com/rss/articles/CBMi2wJBVV95cUxPel90X3BMTU85ck1YSnFMRlc2eUtZNjBvUS1vZkJRS3N5SWZXeDhiY1dFY3lyVUZYRG9XbkpELS1tNEZkN2YxNC1SNjNsaEdKb1hlcnNzWUctQWJjN29ockVOQkhBQlJLMTFEa0JWaEx1bDBwU251NUhldmxfa0h2aVFMQmdYVVJpd0ZVQm12ZjZuODVDS3Y4cUVWUDF5S2p3UlN2S2ZRd1NsNWpCNGF5MXY4eVlMZjNIQlE3TGw1a3Y0TGwyWHMteHBUQ1JHZnhpMjI4UkJMWmZIeHV3VzRkOWlKYjU0UjItN2hJQUNTUXB6UWtUZnJwUzBKNDhYYWp1NXotSGhLWDFJNnIxLTVXM21GQ1dMNmI5QThDNC1OajBsOUlVNmJJQnZHT1p5dndxV1hScGkwOEpNRXd3RUlZcG1HXzNYanFuSDIteE5vMnd5Z1E5Tklya3o3aw?oc=5)
+
+2026-12-19
+
+Source: [The National News Desk](https://news.google.com/rss/articles/CBMi2wJBVV95cUxPel90X3BMTU85ck1YSnFMRlc2eUtZNjBvUS1vZkJRS3N5SWZXeDhiY1dFY3lyVUZYRG9XbkpELS1tNEZkN2YxNC1SNjNsaEdKb1hlcnNzWUctQWJjN29ockVOQkhBQlJLMTFEa0JWaEx1bDBwU251NUhldmxfa0h2aVFMQmdYVVJpd0ZVQm12ZjZuODVDS3Y4cUVWUDF5S2p3UlN2S2ZRd1NsNWpCNGF5MXY4eVlMZjNIQlE3TGw1a3Y0TGwyWHMteHBUQ1JHZnhpMjI4UkJMWmZIeHV3VzRkOWlKYjU0UjItN2hJQUNTUXB6UWtUZnJwUzBKNDhYYWp1NXotSGhLWDFJNnIxLTVXM21GQ1dMNmI5QThDNC1OajBsOUlVNmJJQnZHT1p5dndxV1hScGkwOEpNRXd3RUlZcG1HXzNYanFuSDIteE5vMnd5Z1E5Tklya3o3aw?oc=5) · [kmph.com](https://news.google.com/rss/articles/CBMizAJBVV95cUxNSjZxY3ZLbmhab2FBUFhrcU9fbWkxaS03dnFKWDNWaVBYM0FWcXFCYmJMYXQyc0NxbEN0YzY4aDVYYVU3ajFGUGhvcGpjVnpkV2Z1aWxqNDIxU09yc1FLZHBoeGtaTEl4Ui01X1ZMN1ZGTHRGTk43bV8zSkNZal9qTzBiMDdtTW8wc25qQkdIMU82WWtiRDRfdF9ldVZPSjBneVpMOXVKb1RLQURudkY3cGQ4TEpuX29nUFR2VGdmRThZTXpZaTB0bXZvQ0hab05ienVaNnIySXVkYjJWU25FSzl0dDFFYlBPRjBzbmZ1dklsbUZqa2lWZ3VDcFZiXy1ZZTEtay1iUVA3QmJhNEJseXRZWmhBa0VEOGVwcElVa25oOGhxaWdOQ1VNamNpdzd2MTV1dHJIQmt6UVpFOHM1NFNfUllvb1o0aVZCTA?oc=5)
+
+---
+
+### [A case of botulism was recorded in Gorenychy: a woman in serious condition was hospitalized in Boyarka](https://news.google.com/rss/articles/CBMitwFBVV95cUxPU0ExY3dKZjJLXzhfRGd0QmFJYUNEX1lLWWlnemc4N1FOQVBqWjFfLVhXazBISU5CMWIyU0J4N1ZETjhqWkh6YUQ2Yy1paUtrWVUzb3RSRkxpMEdSUEw3X3dTOW5abzdiZWtNSWh1YVdGR2wyVzNMcFJldmR2ZFFnR3hCdEpmOGoxSEZKdnplZDUtS2M0eFpRdEhpR1lia1lIVTBkNGRNa1ZIdnlEZS1fUk1zUEpyb2s?oc=5)
+
+2026-12-19
+
+Source: [Kyiv1](https://news.google.com/rss/articles/CBMitwFBVV95cUxPU0ExY3dKZjJLXzhfRGd0QmFJYUNEX1lLWWlnemc4N1FOQVBqWjFfLVhXazBISU5CMWIyU0J4N1ZETjhqWkh6YUQ2Yy1paUtrWVUzb3RSRkxpMEdSUEw3X3dTOW5abzdiZWtNSWh1YVdGR2wyVzNMcFJldmR2ZFFnR3hCdEpmOGoxSEZKdnplZDUtS2M0eFpRdEhpR1lia1lIVTBkNGRNa1ZIdnlEZS1fUk1zUEpyb2s?oc=5)
+
+---
 
 ### [France recalls Auchan and Lidl tortillas over botulism suspicion - Daily Voice Of Asia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRjUwMzE4U3l5ckdpTHRVRERfc2NYMWtaUXNTaDcwVzhmM2UtcE5CUUtJRlhTVFhibVpEMS0zNEg3bFRwbzNfeXNDTWxrY1dGZGk3M1pIR21OdTg3YnhSeXptdGZLX3MxUkFobnRodkhGNDFQQW5YUGZWelYwbEZwcE81UU9xQ3ZlbEVYbFVpZFFLbGxNYVFXdWdGaw?oc=5)
 

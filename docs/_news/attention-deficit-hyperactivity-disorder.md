@@ -3,9 +3,9 @@ layout: default
 title: "ADHD (attention deficit-hyperactivity disorder) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about ADHD (attention deficit-hyperactivity disorder). 37 articles, 3 related drugs."
+description: "Health news about ADHD (attention deficit-hyperactivity disorder). 44 articles, 3 related drugs."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # ADHD (attention deficit-hyperactivity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>37 news articles</strong> and 3 related drugs.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>44 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,63 @@ This page brings together the latest health news about “ADHD” and lists the 
 </ul>
 </div>
 
-## Related News (37)
+## Related News (44)
+
+### [The Self-Diagnosis Trap: Why Everyone On Social Media Thinks They Have ADHD](https://news.google.com/rss/articles/CBMixgFBVV95cUxPSGF6NDBqcGtqMFBBa3YxUDhLc2xkUC1fMUdPZnhnanVqVnhQcG1EdldERkc4X2laZ21mZnhTUnppX2F6T1VTcFNFQ2ljR2drZTFIU2tEcE5ETGs2QjF5YUtqaXdIbks4Y29wVEsyUldwVkZLN05CSjNnNTZRa3hhOGJOVTZ6QlFja0xROFg2akVXLVZJeEFtanJDZkR6S1E4WnN0SzZNaE9NUG5ZTUVyTTNna2tWQTZZTnIwUmNTc1dmQzlmZEHSAcwBQVVfeXFMUFdVUTI2bGF3eVdsRUVVdkNYajRsU1BWYVNlbmJQUktWUUhFOFJ3VGZWYlBGODVYLTZKcDJHVzFpX2VaM2doN0hhWmVscTJpLWJ1TUxXTE04T1R1WC1oSzA3THBGX3Z5WTNQdDRvd1JHRlQwVkkwc0FQaXhiUmZlQldFZmN5RjdXZHdYNGZWS3l2OWFhSnlZVE1pcWVUVkV0Ml9NQnBGSnl1Vm9jSkNMNkxaeEpyNnVJNFRLaEpJWk84SjFlNlYxOW9QYnZR?oc=5)
+
+2026-12-22
+
+Source: [Herzindagi](https://news.google.com/rss/articles/CBMixgFBVV95cUxPSGF6NDBqcGtqMFBBa3YxUDhLc2xkUC1fMUdPZnhnanVqVnhQcG1EdldERkc4X2laZ21mZnhTUnppX2F6T1VTcFNFQ2ljR2drZTFIU2tEcE5ETGs2QjF5YUtqaXdIbks4Y29wVEsyUldwVkZLN05CSjNnNTZRa3hhOGJOVTZ6QlFja0xROFg2akVXLVZJeEFtanJDZkR6S1E4WnN0SzZNaE9NUG5ZTUVyTTNna2tWQTZZTnIwUmNTc1dmQzlmZEHSAcwBQVVfeXFMUFdVUTI2bGF3eVdsRUVVdkNYajRsU1BWYVNlbmJQUktWUUhFOFJ3VGZWYlBGODVYLTZKcDJHVzFpX2VaM2doN0hhWmVscTJpLWJ1TUxXTE04T1R1WC1oSzA3THBGX3Z5WTNQdDRvd1JHRlQwVkkwc0FQaXhiUmZlQldFZmN5RjdXZHdYNGZWS3l2OWFhSnlZVE1pcWVUVkV0Ml9NQnBGSnl1Vm9jSkNMNkxaeEpyNnVJNFRLaEpJWk84SjFlNlYxOW9QYnZR?oc=5)
+
+---
+
+### [With one visible puberty change, girls' ADHD traits predict later rule-breaking more than twice as strongly, researchers find](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPM3VjeWU0ckNBWGJ2bDI2QVhPeFMzZVFMTTRGbGc4RGY2TG1HS1F4bEwwNGhFckFDWnZuNWlQc001b0xMcmEzY2VrUGNrMjd3WmsySHQ1NHVHbW9MVFVjSnJwMFNrZWFnR0huanh1a2h0Qlp1Ukk3NjZlVXRaQjNtTVJwd0dmTElWWHpiamdrV2Nmc3o1Y0JIX3NYVl9pNUlndERNTURJRklJUTNfYmxUVmxsWEdIcXRkS1pnbi1qekJsMUprQ0lRcTQtN1JpQnI4QW1tRVp2TVBoaGlEMjJscg?oc=5)
+
+2026-12-22
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPM3VjeWU0ckNBWGJ2bDI2QVhPeFMzZVFMTTRGbGc4RGY2TG1HS1F4bEwwNGhFckFDWnZuNWlQc001b0xMcmEzY2VrUGNrMjd3WmsySHQ1NHVHbW9MVFVjSnJwMFNrZWFnR0huanh1a2h0Qlp1Ukk3NjZlVXRaQjNtTVJwd0dmTElWWHpiamdrV2Nmc3o1Y0JIX3NYVl9pNUlndERNTURJRklJUTNfYmxUVmxsWEdIcXRkS1pnbi1qekJsMUprQ0lRcTQtN1JpQnI4QW1tRVp2TVBoaGlEMjJscg?oc=5)
+
+---
+
+### [Lamezia, uso e abuso dei social e disturbi psichici giovanili: "Aumentano anche in città le diagnosi di ADHD" - il Lametino.it](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOTlsVzdrYXBGVGxZNEZCUDFYUnZwaFUxN0NFUjN0Q1NBR1JfOVlwejVxV085dnI4dGhBenpBdUJ4ZDV4ampkV1k2N19JNXZoSWhCX29PVlRKV1FpRzFhWDBVa1B5bnBVMFhtSy1tNEhma2lEV3JrZmNIZFJMVnBqV3gyRmkxWlNDWjdZek9mYm9reUJoNHlPa1pIWl80M1M3R3lHWWlWMm9pNy1DUUR6UWVoSWhLQVJ4Y2FMZVJrclQwZzZLU1l5VEFDcnZpNS1HSGkzMzVmMzBEWXc?oc=5)
+
+2026-12-22
+
+Source: [il Lametino.it](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOTlsVzdrYXBGVGxZNEZCUDFYUnZwaFUxN0NFUjN0Q1NBR1JfOVlwejVxV085dnI4dGhBenpBdUJ4ZDV4ampkV1k2N19JNXZoSWhCX29PVlRKV1FpRzFhWDBVa1B5bnBVMFhtSy1tNEhma2lEV3JrZmNIZFJMVnBqV3gyRmkxWlNDWjdZek9mYm9reUJoNHlPa1pIWl80M1M3R3lHWWlWMm9pNy1DUUR6UWVoSWhLQVJ4Y2FMZVJrclQwZzZLU1l5VEFDcnZpNS1HSGkzMzVmMzBEWXc?oc=5)
+
+---
+
+### [Longer Infant Breastfeeding Linked to Lower ADHD Symptom Scores, Even Among Siblings](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMTU1ZnJoSnlDYklGRWhXMkFrOFFISUQyekN4Vl92TVpETHlLQ1NRV0w5aTFhaS1NVmU2ZzVkWVJYNGkzWFJzY0hLbFpLQktEdXRGQi1oVDk3SXpFZVJjUjM0b2lzSmhJUDMtcGNzTS1hejFpYW5OdThMM3ExQmpKNjd6a094aEhYLXc?oc=5)
+
+2026-12-22
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMTU1ZnJoSnlDYklGRWhXMkFrOFFISUQyekN4Vl92TVpETHlLQ1NRV0w5aTFhaS1NVmU2ZzVkWVJYNGkzWFJzY0hLbFpLQktEdXRGQi1oVDk3SXpFZVJjUjM0b2lzSmhJUDMtcGNzTS1hejFpYW5OdThMM3ExQmpKNjd6a094aEhYLXc?oc=5)
+
+---
+
+### [Youth with ADHD show weaker links between key brain networks at rest](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVW4tUU5VaGVFU2xZa0xwMWFOUEJYZFBpTDJiNlJGbFZQTkRXREdXT2tBWDhBZTQ2QnNpaTdfSTlTSU5jaFltT2JuaUt2bm5pZ3RTYTRwb09ja1B0VmVKbEhqdy1vWVVlV1FNcWlFcE9lY054RTM5d0JlV0JsczBKM2lNaFQ3SWxNYjZ5VVJzYnRIOUtodWZmTw?oc=5)
+
+2026-12-22
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVW4tUU5VaGVFU2xZa0xwMWFOUEJYZFBpTDJiNlJGbFZQTkRXREdXT2tBWDhBZTQ2QnNpaTdfSTlTSU5jaFltT2JuaUt2bm5pZ3RTYTRwb09ja1B0VmVKbEhqdy1vWVVlV1FNcWlFcE9lY054RTM5d0JlV0JsczBKM2lNaFQ3SWxNYjZ5VVJzYnRIOUtodWZmTw?oc=5)
+
+---
+
+### [Global experts publish updated consensus statement on ADHD - DD News](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3puTkpWak9qaUFfZmV1NnlZa0lyczZHTjhzT2F4SW5jWUtGejJsZWJJNVM2MGlITUF4cHR5MUYyMEVTVE4zcVpoSTdVTlczMXQ2c1g3OEtmUkxzV1pBZ1NIaFBLUVk1ZjYySHdiU21ENkxia2Nya3NPVTIzS1kyUXhsd1lLZG5tLXRjTA?oc=5)
+
+2026-12-21
+
+Source: [DD News](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3puTkpWak9qaUFfZmV1NnlZa0lyczZHTjhzT2F4SW5jWUtGejJsZWJJNVM2MGlITUF4cHR5MUYyMEVTVE4zcVpoSTdVTlczMXQ2c1g3OEtmUkxzV1pBZ1NIaFBLUVk1ZjYySHdiU21ENkxia2Nya3NPVTIzS1kyUXhsd1lLZG5tLXRjTA?oc=5)
+
+---
+
+### [Navigating the Holidays with ADHD: Six Expert Tips for a Less Stressful Season - The Manila Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZUQ2LU1ZMnNJWmpuTldhTjJKcVlMM2JIcGRVNnlGek5IMTlQWlA3VTBRazl4a1VYaWMydzVJRnRWbHZGQjdHYU05Z1hmV0NKblVKYWZycUNoV0JJQ1B5MUhVRWpBVGFOR1p2QVBYdTBNanZJeG1TVjVLdUVQQmlUNFkxV3dMVnpmVXcxdDJUVl9DOURNOGh0VHhOc3FEN0ZGWEd2a0RERGNiQUUzQTJMTjM1TmM3Q0FlXzBDclNGMzhLbWk3SzQ1ZlN1aHUzUkFWTjAwYTF5Qnl3anBLdkZuazBlN1lCQdIB6wFBVV95cUxNaHJISzVSMFQyU2k1VVRtcU9JT3NUNGV6dU9Ca1J2djVwYmlvWUhac2d5X2RHU1RKUVZLemxBYnhvN3pOeXBFVWNhT1l6SUhkT1MzRHphaU1CRWlJTTRBOWZudDNxZ1dkZFpqY3BtUnJRWi1UVGtCZVVaVXcyNHoyLUVCd01rVTdVTENHeW5aNjN2d0N3UXdlSTExaXVsQ3RFLU1JQzZkcURsdV9xdC1ZRl95c3JCQjdmZU95WGw5VTFkVmstYTY3S1NQTkgydUtEWjg2ZU9HNHY0SmJ2Q2dvOTUyLVlPY3oxU1FB?oc=5)
+
+2026-12-21
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZUQ2LU1ZMnNJWmpuTldhTjJKcVlMM2JIcGRVNnlGek5IMTlQWlA3VTBRazl4a1VYaWMydzVJRnRWbHZGQjdHYU05Z1hmV0NKblVKYWZycUNoV0JJQ1B5MUhVRWpBVGFOR1p2QVBYdTBNanZJeG1TVjVLdUVQQmlUNFkxV3dMVnpmVXcxdDJUVl9DOURNOGh0VHhOc3FEN0ZGWEd2a0RERGNiQUUzQTJMTjM1TmM3Q0FlXzBDclNGMzhLbWk3SzQ1ZlN1aHUzUkFWTjAwYTF5Qnl3anBLdkZuazBlN1lCQdIB6wFBVV95cUxNaHJISzVSMFQyU2k1VVRtcU9JT3NUNGV6dU9Ca1J2djVwYmlvWUhac2d5X2RHU1RKUVZLemxBYnhvN3pOeXBFVWNhT1l6SUhkT1MzRHphaU1CRWlJTTRBOWZudDNxZ1dkZFpqY3BtUnJRWi1UVGtCZVVaVXcyNHoyLUVCd01rVTdVTENHeW5aNjN2d0N3UXdlSTExaXVsQ3RFLU1JQzZkcURsdV9xdC1ZRl95c3JCQjdmZU95WGw5VTFkVmstYTY3S1NQTkgydUtEWjg2ZU9HNHY0SmJ2Q2dvOTUyLVlPY3oxU1FB?oc=5)
+
+---
 
 ### [Eleonora, la diagnosi di ADHD a 27 anni: "Pensavo solo di avere dei difetti. Un segnale è il fumo"](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNU42SWtiOFJoNXlxQVcyc2lfbTBWcTdhQnFyckgxVmxGUWRNeTFtQmN1alh0cjg0Rkxua3FQRmR1aWdXTHJDS3hOdlNzTUZhUjFYS1JYN0ZRUnQ4QXp5enFfTWJ4YVl1OWhQOVdua0dlUjUtb09RUldPRzNyTG1jRDBRaWJ4ZzY2MDFKY0VpTEtjV293VVMtUUMwS2NDdnp5bWhoN0Q5ZGc4ODhqaXZPRWdYLW1MWXF3Nno5dG5ITEFGa1hVcDQ3OU9vUDRrMDlaNUtj?oc=5)
 

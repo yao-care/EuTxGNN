@@ -3,9 +3,9 @@ layout: default
 title: "HoFH (homozygous familial hypercholesterolemia) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about HoFH (homozygous familial hypercholesterolemia). 2 articles, 8 related drugs."
+description: "Health news about HoFH (homozygous familial hypercholesterolemia). 2 articles, 9 related drugs."
 permalink: /news/homozygous-familial-hypercholesterolemia/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # HoFH (homozygous familial hypercholesterolemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about HoFH (homozygous familial hypercholesterolemia)?">
-<strong>HoFH (homozygous familial hypercholesterolemia)</strong> currently has <strong>2 news articles</strong> and 8 related drugs.
+<strong>HoFH (homozygous familial hypercholesterolemia)</strong> currently has <strong>2 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">

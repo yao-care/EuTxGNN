@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Palbociclib. 4 predicted indications."
 permalink: /news/palbociclib/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # Palbociclib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Palbociclib?">
-<strong>Palbociclib</strong> currently has <strong>29 news articles</strong>, with 4 predicted indications.
+<strong>Palbociclib</strong> currently has <strong>33 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,47 @@ This page combines the AI-predicted indications for Palbociclib with the latest 
 <p><a href="{{ '/drugs/palbociclib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (33)
+
+### [75-year-old woman with blood clots in catheter at apartment, Brookings SD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZFB1ODhxWVJGX3Z6dVl1Y1BmSXU0N1Zlb3JWdWhKOEtkaGhHamhFbUdyb1JpYzlPbnUwNGlZNDZFT1Byb2d3ZEFRZ1RTR1dhYUVYb3BDQzREN195c0c1R3FseUtJVG0wUl96c1VJQ1ZoLUY4d1RWUDZqc2k3MzZobThfZUxFVWhPUVhXLVNINkJOXzE2V2VESnVQMHRDdTZPNGpvV2tydzVOUjVQSERKeFp3OE1xZjFPcVdKbldITXRJUWhxWDFOVU9R?oc=5)
+
+2026-12-19 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZFB1ODhxWVJGX3Z6dVl1Y1BmSXU0N1Zlb3JWdWhKOEtkaGhHamhFbUdyb1JpYzlPbnUwNGlZNDZFT1Byb2d3ZEFRZ1RTR1dhYUVYb3BDQzREN195c0c1R3FseUtJVG0wUl96c1VJQ1ZoLUY4d1RWUDZqc2k3MzZobThfZUxFVWhPUVhXLVNINkJOXzE2V2VESnVQMHRDdTZPNGpvV2tydzVOUjVQSERKeFp3OE1xZjFPcVdKbldITXRJUWhxWDFOVU9R?oc=5)
+
+---
+
+### [Ill 63-year-old man with blood clots at Shunpike Road, Waterford PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxOY3Q5NGt6b1VaU0xWTWoyUnhZWlZYRk5VdVk0aVNPTF9UMWt1blI0Zk1jX2lsN2hzcHNWVldCZlRtU3MxT2RMYlFKNkxwWGJ1ZlRra21QMDVaam9tUEJidi04NVRfQVBQNHBlTlFMbWNmSU1XYWdaUG43TmhUcVJPUk15MkNHUlZXczVoU2w5dkM1TnBhTnFIeXhiSWtCWXRpMUdFVWJJWXFnRkNLemdtR3pVOVA5eFdENnkzTkdXZjhQQ1BkZGpF?oc=5)
+
+2026-12-19 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxOY3Q5NGt6b1VaU0xWTWoyUnhZWlZYRk5VdVk0aVNPTF9UMWt1blI0Zk1jX2lsN2hzcHNWVldCZlRtU3MxT2RMYlFKNkxwWGJ1ZlRra21QMDVaam9tUEJidi04NVRfQVBQNHBlTlFMbWNmSU1XYWdaUG43TmhUcVJPUk15MkNHUlZXczVoU2w5dkM1TnBhTnFIeXhiSWtCWXRpMUdFVWJJWXFnRkNLemdtR3pVOVA5eFdENnkzTkdXZjhQQ1BkZGpF?oc=5)
+
+---
+
+### [Woman with blood clots having shallow breathing at home, Madison OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLTI2Q1hKTXFXRWNRaDlxaTNfWTBGLXJkWHpVZVdHRmdKM0xzdHctVEpod2F4cXlxS1Z1Skp2UVVrUnVYS04xdXhzUU9MejlmeTAwcmU3bllMVU8tNU0zaV9fbHEyMnVPemQwd200VE44dkl1b0tFdEZLZ3B4Z3drNDFScGp6RDJ3Z1AxVDdRbG9xNUlWSjdXbzMtcWFNWEVibXBvVFRGNkZ3RlJIZThhd285bWlyX19yLUxobEpkdDk0dw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLTI2Q1hKTXFXRWNRaDlxaTNfWTBGLXJkWHpVZVdHRmdKM0xzdHctVEpod2F4cXlxS1Z1Skp2UVVrUnVYS04xdXhzUU9MejlmeTAwcmU3bllMVU8tNU0zaV9fbHEyMnVPemQwd200VE44dkl1b0tFdEZLZ3B4Z3drNDFScGp6RDJ3Z1AxVDdRbG9xNUlWSjdXbzMtcWFNWEVibXBvVFRGNkZ3RlJIZThhd285bWlyX19yLUxobEpkdDk0dw?oc=5)
+
+---
+
+### [One Simple Habit on Flights Can Lower Your Risk of Blood Clots](https://news.google.com/rss/articles/CBMickFVX3lxTE41TGpiM2VFekh5RkhWQ1FKMU9OVDlMdjJIaWxzRDJPdWowQWRJOGJ0ZDNzcEpRVmRLanVYRk1pZ2VzN3NoV1gxdkpKRU9qU0dkUExtQnM4ckNxWkVzT0hKekEyY2VXbzRKLVY2MUNqWlY0Zw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Health.com](https://news.google.com/rss/articles/CBMickFVX3lxTE41TGpiM2VFekh5RkhWQ1FKMU9OVDlMdjJIaWxzRDJPdWowQWRJOGJ0ZDNzcEpRVmRLanVYRk1pZ2VzN3NoV1gxdkpKRU9qU0dkUExtQnM4ckNxWkVzT0hKekEyY2VXbzRKLVY2MUNqWlY0Zw?oc=5)
+
+---
 
 ### ['Blood clots developed after Moderna shot…': Witness makes explosive COVID vaccine injury claim - The Economic Times](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSy1zbE5uamIxR0p5MVdnTUl4VnF0QmZzT3d4Z0xkMk9nRmZVR085TUNtb3RDVk5sMkZPMkRrNGZVVTVzRE1RbHplZXU1Q21HbXZ0cml5NG5yeG5vZm1JcV9EaWlCYVJ4M3NIZFNlTkRHQWRLMGFSMmVTY2x1Skxidjd3bUpZcEJ1NHZiM0dYaGdGN08wRVpUWkVBUk5sUjBId2p3aXMyMm4yWWFyaXFSTmtySGVGam9iZHg2TzNjbU9RMzlEaVB1TjFVMU1PS2NuV1JUZ2hCNTJxWDFGVHZSQ3JFUHJ6WlFWOXRMX3JIcUxoalZwQkdJ?oc=5)
 

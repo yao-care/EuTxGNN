@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Omalizumab with the latest h
 
 ## Related News (50)
 
+### [Topical Treatments Shift Inflammatory Markers in Mouse Dermatitis Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSjNfekhIRUpkTTJlbHFXNmFsVUNENFFxLUotWUpVajRya2ROR3ZNYUtjZmxTdDlTUTZ0ajNvMDVPMVFGaW9mcVVmeHhYV2ZiNjRHV1hfRE5FSHRRSTl1YURuOW5HU04wVzBWOHlWMHJnNnRaTUt1eU5QOXR5UFc0VnotNU5qSTRrR1VHeW9WU24zSW9VbXM0UjRjYVo?oc=5)
+
+2026-12-22 <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSjNfekhIRUpkTTJlbHFXNmFsVUNENFFxLUotWUpVajRya2ROR3ZNYUtjZmxTdDlTUTZ0ajNvMDVPMVFGaW9mcVVmeHhYV2ZiNjRHV1hfRE5FSHRRSTl1YURuOW5HU04wVzBWOHlWMHJnNnRaTUt1eU5QOXR5UFc0VnotNU5qSTRrR1VHeW9WU24zSW9VbXM0UjRjYVo?oc=5)
+
+---
+
+### [Active-Ingredient Emollient Improved Local Atopic Dermatitis Scores](https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkZvSHVRbWdtaWFQY01KZW9Mdk02ZG4ySmZ0UGI5dGVNRUhObGlpR05sdkFmSHdvZWpzQnRpaEE2elp6cW5yVlJKd0EwVGFYVnkzMDhfZlhjTzlNRVBUdWhEQWNsZmZ4OWVBMFZsWlQ1WUpNWFFyM005V1FIck5pWlRNTFJJcnhsODNLWkxFYWQzRlpfMmFB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkZvSHVRbWdtaWFQY01KZW9Mdk02ZG4ySmZ0UGI5dGVNRUhObGlpR05sdkFmSHdvZWpzQnRpaEE2elp6cW5yVlJKd0EwVGFYVnkzMDhfZlhjTzlNRVBUdWhEQWNsZmZ4OWVBMFZsWlQ1WUpNWFFyM005V1FIck5pWlRNTFJJcnhsODNLWkxFYWQzRlpfMmFB?oc=5)
+
+---
+
 ### [How to Protect Your Vision From Atopic Dermatitis Eye Complications - Yahoo News Singapore](https://news.google.com/rss/articles/CBMigwFBVV95cUxPTUYyY3o1cmYwTFlkLThmampqV2pDOEZiSlhva2w3UVZTLVhmWGtuUWpjdldQcENBM0Q0ZVdTSVIwdWZ4TlFaa1VSX3BwVTJNYzAwVTA5Mkh4enh0M1lKS3hoV24yakhjNnl5bV9ldlhVWlczanQ2akJ4V1o3OGFRNDhFbw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
@@ -59,7 +79,7 @@ Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMigwFBVV95
 
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
 
-Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5)
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5) · [Cureus](https://news.google.com/rss/articles/CBMilwJBVV95cUxQN01mTWVhQnFlV0VzVGpvVVROd1ZtZ1hHTHVKcEJKamMxWUdKajJUcW56ak44S3B2eDFIWUV1MkFIUk5BWXpURGg5a1lhcFFMY3NRZHVHUmhtdllxOFBfN3RWS3VwTU13M1Z0NWg2XzN6RTZEYW5xLWlEX2JXMHg1MEt3SVFzbkdEZ0Rvc1hDZkQybFhtLUxPOGlxaTJhc3hnVW1VbFZQM2ZCbzM2WWZKemFBUzItWDdrSXFMbHBsNzFWV19oM0dQa1BVbDBGSk15WkVCTENYRTFLTjFhamNtQldQUXBCN0ZyelNNT1pXdDBFdGJNTGxoUW9uWXh3X1FldnkxbFFEZ0JOOXV0YWR2cV9TN3N1UkE?oc=5)
 
 ---
 
@@ -130,6 +150,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV
 <span class="news-basis">Link: “omalizumab” → the news mentions this drug; “asthma” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxPbTdSWG53QmtUTk5rTy01SmpaOTJTcTZab0xPX2JvM1pXc3dHaVFTMnRCQ3FEajg0OHpDWnRuTkRpVktyOTBtZEwyLXJ6SG9JckRfZmtnOWZXUHlNQURCdW9MMkF0d3gyVDZNZ3BEcnRKNEdKZkZpSm1DMjZsblBOb1NTM3ZWMDN1cF81ckYyRWlTMnpLMklaNzc4YjJFQ0dYVVhiTA?oc=5)
+
+---
+
+### [Managing severe atopic dermatitis with culturally informed approach - New Zealand Doctor](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRjNlMnU0a2ZsOUhPUnVFMm54U1hoV2hIYWV1d1hZcEZzdzVsZHpwRTZHc0JtVUpZZ2gyaWJUSDJCOXdtVm5Hc2J6WDZJdEhEM205SElfMFdyX3c5aXZST2RZUzVsRW1VRTBvNjRJay1uU2g0N2Vfb3FTLW81bUF3VHNpUUxuazRvRHprNTBsNHAzVGwzWmNHSnZKS1p6aXBnYnhPUWtKemJSNzdBYU85eTlNWm9TOU0?oc=5)
+
+2026-12-20 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [New Zealand Doctor](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRjNlMnU0a2ZsOUhPUnVFMm54U1hoV2hIYWV1d1hZcEZzdzVsZHpwRTZHc0JtVUpZZ2gyaWJUSDJCOXdtVm5Hc2J6WDZJdEhEM205SElfMFdyX3c5aXZST2RZUzVsRW1VRTBvNjRJay1uU2g0N2Vfb3FTLW81bUF3VHNpUUxuazRvRHprNTBsNHAzVGwzWmNHSnZKS1p6aXBnYnhPUWtKemJSNzdBYU85eTlNWm9TOU0?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMiqgFBVV95cUx
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
 
 Source: [Vet Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxQc2ZnS3J4RW0wSEZJRjdoZ1J0Q3AzTEg4NG85Szdub2Q2NGoxM2kwWG9FMzZiRF9xaTQ1UVlxTldkMkRCaVRySkN6WkUxWWhFX0RWVm0yUEc3dmc0Unp4bGlCcl92OUtwdzNyUEYyYmxWLTB0YXdMMVNVMWN0U1lObG96RmRLWXo2SlZsTU53OTFfMERDU1BpSVg4RlhvT2lK?oc=5)
-
----
-
-### [Which Patients With Atopic Dermatitis Could Benefit From JNJ-7528? - Dermatology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGxfSkdscGZ3V2tlSjI4aWV1T09jdjZhd1JXemowd1kwYnZkRXFVOHUxblVzRDJxbmw3YmNKNHpsRWRJZ1lWSmszVWQ4R1RlcFJseEw3TEExQno2aHVNUnBQQkNsMjl1dGQxWlpOdmNiWGhTUmQwMFJhZ0tQc0MwUTdpZ2dJOE15eUhWUGlGTWRvRlFVNV9YQ1pn?oc=5)
-
-2026-12-04 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGxfSkdscGZ3V2tlSjI4aWV1T09jdjZhd1JXemowd1kwYnZkRXFVOHUxblVzRDJxbmw3YmNKNHpsRWRJZ1lWSmszVWQ4R1RlcFJseEw3TEExQno2aHVNUnBQQkNsMjl1dGQxWlpOdmNiWGhTUmQwMFJhZ0tQc0MwUTdpZ2dJOE15eUhWUGlGTWRvRlFVNV9YQ1pn?oc=5)
-
----
-
-### [Mistaking it for common dermatitis, the man contracted leprosy for two years.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
-
-2026-12-03 <span class="news-indication-tag">leprosy</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
-
----
-
-### [Un fármaco contra el asma hace gastar más energía sin activar la grasa parda, y aún no se sabe qué la consume - Muy Interesante](https://news.google.com/rss/articles/CBMijgFBVV95cUxQNVZHd1dUcjNqX0l3YjQta2JzVlA1QTVSeFdRQzVHbC04cEpxZ3EzUWladnRESkRxck5QSTBnSUR2ejVzWmk4TF9rdF9BQVNBZnZwZmVvNWlBQ1VlWTdKSm1iNzZxVXdxREFjbWp4bWFpdlZQbUpUcnVoOUdXbFU3MnNrYlAxdUdvVlVlRWtR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">asma</span>
-
-<span class="news-basis">Link: “asma” → original (approved) indication</span>
-
-Source: [Muy Interesante](https://news.google.com/rss/articles/CBMijgFBVV95cUxQNVZHd1dUcjNqX0l3YjQta2JzVlA1QTVSeFdRQzVHbC04cEpxZ3EzUWladnRESkRxck5QSTBnSUR2ejVzWmk4TF9rdF9BQVNBZnZwZmVvNWlBQ1VlWTdKSm1iNzZxVXdxREFjbWp4bWFpdlZQbUpUcnVoOUdXbFU3MnNrYlAxdUdvVlVlRWtR?oc=5)
 
 ---
 

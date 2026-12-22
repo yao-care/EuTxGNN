@@ -3,9 +3,9 @@ layout: default
 title: "high blood pressure (hypertension) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about high blood pressure (hypertension). 50 articles, 5 related drugs."
+description: "Health news about high blood pressure (hypertension). 50 articles, 6 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # high blood pressure (hypertension) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about high blood pressure (hypertension)?">
-<strong>high blood pressure (hypertension)</strong> currently has <strong>50 news articles</strong> and 5 related drugs.
+<strong>high blood pressure (hypertension)</strong> currently has <strong>50 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">

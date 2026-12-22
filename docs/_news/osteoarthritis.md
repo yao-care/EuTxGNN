@@ -3,9 +3,9 @@ layout: default
 title: "osteoarthritis News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about osteoarthritis. 2 articles, 3 related drugs."
+description: "Health news about osteoarthritis. 2 articles, 4 related drugs."
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-22
 ---
 
 # osteoarthritis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about osteoarthritis?">
-<strong>osteoarthritis</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
+<strong>osteoarthritis</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">

@@ -3,9 +3,9 @@ layout: default
 title: "sinusitis News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about sinusitis. 2 articles, 2 related drugs."
+description: "Health news about sinusitis. 2 articles, 4 related drugs."
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # sinusitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about sinusitis?">
-<strong>sinusitis</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>sinusitis</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">

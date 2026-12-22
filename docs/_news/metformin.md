@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Metformin with the latest he
 
 ## Related News (50)
 
+### [Las farmacias de Madrid impulsan la vacunación contra la gripe entre pacientes con diabetes y enfermedades respiratorias - Libertad Digital](https://news.google.com/rss/articles/CBMijwJBVV95cUxOVV9mZG5aazZDZ1lwdFNCNUYyS292ZGhLa0x2bW1CbVVYQWVKczRPbjJINWhHRjVGcm00MG5yYmhFYlNxOGZrOEtOWkpBelFFWjdHc3lPUFotakdOQmk4S2stYVNSdFBtSzl0QVJHRjhENnZ4bmt2R0hKeFBvQktyWllRVnQtT3d1bkp5OUNOOGZnTmxWa0FBeUQweUJ6aUpmUDNxQkpTZU9ma3dVRGg3LTFkeV9mczZ5c2RNUGRveTQ1Y2pQZ3M1MVlsY0o3bHE4MENZbWFVZDRhVWxCWnlFTFpoLThtdUl4TjhuakRSQk1QVkdTZDBNVmFQZ19XR01OVlo5R3c5VVpjVkhkU3Yw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Libertad Digital](https://news.google.com/rss/articles/CBMijwJBVV95cUxOVV9mZG5aazZDZ1lwdFNCNUYyS292ZGhLa0x2bW1CbVVYQWVKczRPbjJINWhHRjVGcm00MG5yYmhFYlNxOGZrOEtOWkpBelFFWjdHc3lPUFotakdOQmk4S2stYVNSdFBtSzl0QVJHRjhENnZ4bmt2R0hKeFBvQktyWllRVnQtT3d1bkp5OUNOOGZnTmxWa0FBeUQweUJ6aUpmUDNxQkpTZU9ma3dVRGg3LTFkeV9mczZ5c2RNUGRveTQ1Y2pQZ3M1MVlsY0o3bHE4MENZbWFVZDRhVWxCWnlFTFpoLThtdUl4TjhuakRSQk1QVkdTZDBNVmFQZ19XR01OVlo5R3c5VVpjVkhkU3Yw?oc=5)
+
+---
+
 ### [Natale e diabete: i consigli degli esperti per evitare i picchi di glicemia senza rinunciare a panettone e pandoro](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVU01R2dhYTVUS1p5S29JOFlCMXNmVHY0SnZuc0gxUHUtUTQ2bjc5M1pXb1RCQTRtQlAyX0dNN3U5cDV3S0tkazdQY0VOaU5TemVRMHFQZVVzWTN1YnIzZXgzVVhBeFRITXRMSnVKTHFVR2RxYlNiQXFyOE5HdExMOVhIZGlsLUJqTnJBYUhBRTVfeXExUzlubTJUalpMdzFwSURPb2o3WWFjcmpwMk9DTXZ5cC1od3VfVjRZbDZ5cjdUMEp3VktWZHNjRWJ0SzZoaUxXUmJZMXU1c29tT1NOZDZRRVRteFVOay1EMlNwXzRCLW5XWUZtQWRB?oc=5)
 
 2026-12-21 <span class="news-indication-tag">diabete</span>
@@ -46,6 +56,16 @@ This page combines the AI-predicted indications for Metformin with the latest he
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [Grazia](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVU01R2dhYTVUS1p5S29JOFlCMXNmVHY0SnZuc0gxUHUtUTQ2bjc5M1pXb1RCQTRtQlAyX0dNN3U5cDV3S0tkazdQY0VOaU5TemVRMHFQZVVzWTN1YnIzZXgzVVhBeFRITXRMSnVKTHFVR2RxYlNiQXFyOE5HdExMOVhIZGlsLUJqTnJBYUhBRTVfeXExUzlubTJUalpMdzFwSURPb2o3WWFjcmpwMk9DTXZ5cC1od3VfVjRZbDZ5cjdUMEp3VktWZHNjRWJ0SzZoaUxXUmJZMXU1c29tT1NOZDZRRVRteFVOay1EMlNwXzRCLW5XWUZtQWRB?oc=5)
+
+---
+
+### [Healthy Diets Cut Heart, Diabetes Risks Regardless of Processing](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmVBTHhydDJqbmF1TUNxQllJdUd5Z0hMMGxpWS1qaGdYODQ0cXBUaV9nOFdSamc2ODNULXJYd3lWT25Xa0Z1d1oydXNYeUpwOWNSc2hINU9tVHRJY2lTLVBSZWdKVjNzN3lpeWF1YmZEYkNqVzI5MzcyRVUwR3dmSnBMUXNuVW15ZnMzanJyTVBnRmZT?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmVBTHhydDJqbmF1TUNxQllJdUd5Z0hMMGxpWS1qaGdYODQ0cXBUaV9nOFdSamc2ODNULXJYd3lWT25Xa0Z1d1oydXNYeUpwOWNSc2hINU9tVHRJY2lTLVBSZWdKVjNzN3lpeWF1YmZEYkNqVzI5MzcyRVUwR3dmSnBMUXNuVW15ZnMzanJyTVBnRmZT?oc=5)
 
 ---
 
@@ -106,6 +126,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Punch Newspapers](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qWkgxMEE0VFE3cTN2MEFjcWtVTEpYTTlldmo3YkRjdnVINlhjZzVLZEkxblNhQUFZdG4yMVRRUXpwdWxuWWhBZFp4cFdKU1hSdUxzVFZyVk1SdUFGU1RjYjR3cjY0Mm9jaE5SblBOY3dCbzFtYWR2ZG9lV1NpWEk?oc=5)
+
+---
+
+### [Diabetes Drug Offers New Hope for Cardiovascular Protection - خبرگزاری آنا](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbTR2R2NZaHNMVlZtbUJEVTFCZUpkZGNES19uZzdlYkhuby16U3BFcl93TTJhZVZYMTlpZHlITEc0N3pCaEFOeDVNTGFiRnlzSXQtdS1wOFN6YnJaNnhVdEx3NWZ4N0dzNldRZjlTVU42Vm9xZU01VVR6MzROOXo1MmIxUXFENmVEQnBCSGJYSjkxQQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [خبرگزاری آنا](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbTR2R2NZaHNMVlZtbUJEVTFCZUpkZGNES19uZzdlYkhuby16U3BFcl93TTJhZVZYMTlpZHlITEc0N3pCaEFOeDVNTGFiRnlzSXQtdS1wOFN6YnJaNnhVdEx3NWZ4N0dzNldRZjlTVU42Vm9xZU01VVR6MzROOXo1MmIxUXFENmVEQnBCSGJYSjkxQQ?oc=5)
 
 ---
 
@@ -506,36 +536,6 @@ Source: [Oxford Academic](https://news.google.com/rss/articles/CBMikgFBVV95cUxPY
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [BolognaToday](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdTRGU3dJTnZWWFotc0pSY3pNaG9QOW1NeVJTNlN4M1VPT2pBUkpkYzVfRjl0WUIwQUJ4VVJETnBTanJIRlVzSzVUVG1aWHhCY25XU0VIVFZwSGhqZ0dKc0RIN2JnNk5iUG1jbzIxdkc4VVZVb0IzWEZFV0Q3NVVXTHV2VkM1dFdURnJaWm9UckhGM3BIeWpTSjhCVi16SG12UTVhcERn?oc=5)
-
----
-
-### [CAR-T prodotte direttamente nell'organismo: la nuova frontiera contro mieloma e diabete di tipo 1](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUEN1NWpmd2kzMVRNQ1hUV2t4czYyNWhzLUhxTEhCLXEzTW85UGVEbThwSndxS3RQYmNucnFabTBzYXFTWmh5M0RVZUNodmMwRWdIc1VKS2ZuWGZMZzVYdldTQzhXU1ZkMmMxbkpsaGo0N2JsT1IzSlJsOEpjTWRxaXJqMHg0X3Fva0ZoQjc2TnJBa1ZuTExNc1ByVjcxZXBCSUpwOElkSHl2eDJHeTJkWUd3TC1pQVJpQlBsM2tJcTBmbzZCQVNyazkwczVGTjltYXh2OVhCeWhEaS1BVklIT1R4ZEEzQ21Ha0xIaw?oc=5)
-
-2026-12-13 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [Mondosanità](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUEN1NWpmd2kzMVRNQ1hUV2t4czYyNWhzLUhxTEhCLXEzTW85UGVEbThwSndxS3RQYmNucnFabTBzYXFTWmh5M0RVZUNodmMwRWdIc1VKS2ZuWGZMZzVYdldTQzhXU1ZkMmMxbkpsaGo0N2JsT1IzSlJsOEpjTWRxaXJqMHg0X3Fva0ZoQjc2TnJBa1ZuTExNc1ByVjcxZXBCSUpwOElkSHl2eDJHeTJkWUd3TC1pQVJpQlBsM2tJcTBmbzZCQVNyazkwczVGTjltYXh2OVhCeWhEaS1BVklIT1R4ZEEzQ21Ha0xIaw?oc=5)
-
----
-
-### [Metabolic disease - Diabetes, Glycogen Storage, Hypoglycemia](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdVZNd3NhZmtEWXRPcjJFanRWVE5nR1lGUGJRTlN4MTRFblIydl9yMmhUdDYta2lIeE5VdXVsUGh4RlNyc0UtMEduUzdmVWhZcE9uS3BrYl9oRENwRGtRcVlodG9iamtQV1RiM2J5X1g5UnBTeVVCd1l2S3VHaVJPeWZ5YXp4MWd2RnNGNmVXNTBaVEk?oc=5)
-
-2026-12-13 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Britannica](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdVZNd3NhZmtEWXRPcjJFanRWVE5nR1lGUGJRTlN4MTRFblIydl9yMmhUdDYta2lIeE5VdXVsUGh4RlNyc0UtMEduUzdmVWhZcE9uS3BrYl9oRENwRGtRcVlodG9iamtQV1RiM2J5X1g5UnBTeVVCd1l2S3VHaVJPeWZ5YXp4MWd2RnNGNmVXNTBaVEk?oc=5)
-
----
-
-### [Lilly's New GLP-1 Pill Foundayo Can Be Taken Any Time Of Day Without Fasting: FDA Approves It For Type 2 Diabetes - Health and Me](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMzdLX0ZFRGZRV3o3eFFyNEdiYktmSm5SaXR2ZG1LY2RUSjM5SkJ0T2hjVk9vN1AzRUVyT3hsREF2cTE5cXRkSm1lSC1Fd2Y2eVlVVU1rR1hmMGdWNDlhOFNJRTVaTnRuTDJsam9iWXFvbEt2Zm1UTlRfNE4xeWw4bW1WMDRZTGZ6OEtIMlY4TGZpaFNJQ1d4XzdRMWlqVVAzczFQRXk2VVg0cnhqWUFjeHo5ai01dzI5SndRVldFSFV3b1EtUWo0SWZqZ1F3UG9KN0FYdk0zZGEwdEYwTFJDMXhycllvTnhuVWpuSjJtRkJOaWJuZ2tScVdQSmxfQQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMzdLX0ZFRGZRV3o3eFFyNEdiYktmSm5SaXR2ZG1LY2RUSjM5SkJ0T2hjVk9vN1AzRUVyT3hsREF2cTE5cXRkSm1lSC1Fd2Y2eVlVVU1rR1hmMGdWNDlhOFNJRTVaTnRuTDJsam9iWXFvbEt2Zm1UTlRfNE4xeWw4bW1WMDRZTGZ6OEtIMlY4TGZpaFNJQ1d4XzdRMWlqVVAzczFQRXk2VVg0cnhqWUFjeHo5ai01dzI5SndRVldFSFV3b1EtUWo0SWZqZ1F3UG9KN0FYdk0zZGEwdEYwTFJDMXhycllvTnhuVWpuSjJtRkJOaWJuZ2tScVdQSmxfQQ?oc=5)
 
 ---
 

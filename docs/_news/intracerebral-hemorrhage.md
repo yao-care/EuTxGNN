@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "brain bleed (intracerebral hemorrhage) News"
+title: "brain haemorrhage (intracerebral hemorrhage) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about brain bleed (intracerebral hemorrhage). 37 articles, 2 related drugs."
+description: "Health news about brain haemorrhage (intracerebral hemorrhage). 43 articles, 2 related drugs."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
-# brain bleed (intracerebral hemorrhage) News
+# brain haemorrhage (intracerebral hemorrhage) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about brain bleed (intracerebral hemorrhage)?">
-<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>37 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about brain haemorrhage (intracerebral hemorrhage)?">
+<strong>brain haemorrhage (intracerebral hemorrhage)</strong> currently has <strong>43 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “brain bleed” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “brain haemorrhage” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,55 @@ This page brings together the latest health news about “brain bleed” and lis
 </ul>
 </div>
 
-## Related News (37)
+## Related News (43)
+
+### [On her 22nd birthday, a 22-year-old Odisha woman lost her husband to a brain haemorrhage in Surat. Rather - The Times of India](https://news.google.com/rss/articles/CBMimgNBVV95cUxNWHEzNlRSbUxKTTdLNy1CQTViV3owWjczRFJqdkVRNmkwN2lpR1ctSHR6azVwVlNRZzl3Qko2OENKOVhFcmVTVVF0aUdUUGppZ1pLaFF6Qk1FSVRTakxzTGs2MjdzaWd6TVh6ZFBGVDdTc2l0bTBKZkRIb3llLTBwazBERTVDWTlhOVJMWEZDY0NjeWtXVHJOS1F2QlhnZ0h0OHpPVmxFTVNxSlBGSWQtNWNJQWp2M2NxVkdYc0Z6RkFrWHRIU2d6TGdsczhCN2R2ZHFQVjJ2eXZxbGtmQ29HMzdnU0xZaEp2UlN1U0ZGTDJKLURaMVl0TWlpb0hTQXkzbjE0TnZ0X2luWktvYXRnWHFSRjBHcjVMNHBYUlRSaDg1NXBQbHFQS21TaWlzUHMxaVhCc2hZVHlHOVI0U0wtci1QdVRGT2RuR1VTeXlWUElqVGZpSWtJakZUNFRwRGM5UmlUYzV5UGlPemgwQmNCYVkyWEl2ZWl1QWZlTmd2QWI2czNiQ2hadGphc0FFLWNTdHYtMTNlZ0hQZ9IBnwNBVV95cUxNa2hzb2hlcnFNbWI0QUNpeEttekMxX29KV1lNaTRJMmZaYjN6QTdnUnpieFp6U2RKYnotaVZGRFFyaU9oWlQ5anlLWHIxQnBuLXpWejdsU1FWek1kM2dSLVBOYTdDZXlZSHZjdTdCVjJtMHRsRE5FZzlnQWNEMVBNMk9seDdFdmxobHYtbGlYS29fRDhIdHlCaHgxX1Z1NjE5LTFZeU1PNHhUVkRIUWVDZHk4YVFLTzQ0N09QNmhHOUNtLVdRTXBXWk1yVEVMcllqeXBtM1VuQm1sVFVreGQ4ZzJXdFVQTWQwYktyUWNyT2JnSmxZQVVoRVRfNVRVNGJ4QU4teTFyWnJKVDhBMC1BR2kxS3RRTHF6ZDRzRU43VHdPZzIzNXlvd0RGckpWZkZ6c0tKTGVSYVBkOHNZTjFrejBGSVB4cHNhMzkwSHhsWU9EMjFzVEotRjVOYnlzMU9hT2haanJmZjlPemVCTzhwVURCb2JyV0dkaHQwZ0VnU2ktOGJ6bnFwOEJXemRrVTE5MVJlaGhaX1Ntb1dqWC1z?oc=5)
+
+2026-12-22
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMimgNBVV95cUxNWHEzNlRSbUxKTTdLNy1CQTViV3owWjczRFJqdkVRNmkwN2lpR1ctSHR6azVwVlNRZzl3Qko2OENKOVhFcmVTVVF0aUdUUGppZ1pLaFF6Qk1FSVRTakxzTGs2MjdzaWd6TVh6ZFBGVDdTc2l0bTBKZkRIb3llLTBwazBERTVDWTlhOVJMWEZDY0NjeWtXVHJOS1F2QlhnZ0h0OHpPVmxFTVNxSlBGSWQtNWNJQWp2M2NxVkdYc0Z6RkFrWHRIU2d6TGdsczhCN2R2ZHFQVjJ2eXZxbGtmQ29HMzdnU0xZaEp2UlN1U0ZGTDJKLURaMVl0TWlpb0hTQXkzbjE0TnZ0X2luWktvYXRnWHFSRjBHcjVMNHBYUlRSaDg1NXBQbHFQS21TaWlzUHMxaVhCc2hZVHlHOVI0U0wtci1QdVRGT2RuR1VTeXlWUElqVGZpSWtJakZUNFRwRGM5UmlUYzV5UGlPemgwQmNCYVkyWEl2ZWl1QWZlTmd2QWI2czNiQ2hadGphc0FFLWNTdHYtMTNlZ0hQZ9IBnwNBVV95cUxNa2hzb2hlcnFNbWI0QUNpeEttekMxX29KV1lNaTRJMmZaYjN6QTdnUnpieFp6U2RKYnotaVZGRFFyaU9oWlQ5anlLWHIxQnBuLXpWejdsU1FWek1kM2dSLVBOYTdDZXlZSHZjdTdCVjJtMHRsRE5FZzlnQWNEMVBNMk9seDdFdmxobHYtbGlYS29fRDhIdHlCaHgxX1Z1NjE5LTFZeU1PNHhUVkRIUWVDZHk4YVFLTzQ0N09QNmhHOUNtLVdRTXBXWk1yVEVMcllqeXBtM1VuQm1sVFVreGQ4ZzJXdFVQTWQwYktyUWNyT2JnSmxZQVVoRVRfNVRVNGJ4QU4teTFyWnJKVDhBMC1BR2kxS3RRTHF6ZDRzRU43VHdPZzIzNXlvd0RGckpWZkZ6c0tKTGVSYVBkOHNZTjFrejBGSVB4cHNhMzkwSHhsWU9EMjFzVEotRjVOYnlzMU9hT2haanJmZjlPemVCTzhwVURCb2JyV0dkaHQwZ0VnU2ktOGJ6bnFwOEJXemRrVTE5MVJlaGhaX1Ntb1dqWC1z?oc=5)
+
+---
+
+### [Brain Bleed Reported Among Some Eliquis Patients - Top Class Actions](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY3JTYWZDcDlLNjNjaE5VZUFiOS15Q280ZUdManhmb0l5MlAzTTBidU5DWHQ4WjRDcE5TQ3c1MkNjeHhSQ1FzZHNEUmNaTWliNmRES2RIaFA1UlVhRmZnb0hqMkpBSnB1OEM0QzFpQ1hjMldReEhHMGM2RGNZamxRUEM0NE91WkZxYTcwRU40c2J1WWd6VlV6Rk1mVmExMUtQWGlXUmppTEc?oc=5)
+
+2026-12-21
+
+Source: [Top Class Actions](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY3JTYWZDcDlLNjNjaE5VZUFiOS15Q280ZUdManhmb0l5MlAzTTBidU5DWHQ4WjRDcE5TQ3c1MkNjeHhSQ1FzZHNEUmNaTWliNmRES2RIaFA1UlVhRmZnb0hqMkpBSnB1OEM0QzFpQ1hjMldReEhHMGM2RGNZamxRUEM0NE91WkZxYTcwRU40c2J1WWd6VlV6Rk1mVmExMUtQWGlXUmppTEc?oc=5)
+
+---
+
+### [Man suffers bleed on the brain and broken leg in early hours Sunderland city centre attack - Chronicle Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM3R5bXd2OTZSdDBGVXFqWVg3ZkVkV2tkUkJvUEl4TWRiVFZSbmJrNTdqTDAzOWlIR19PcDE2MDNKbkpRenNWRF8wVlVJU3dQRkNHenQ2cDdaUjZTdlFWMkFqT3BxQ1B3WDViSGhTME1ya29SWFdjd25xbzRzaEJlMWx1eTAwUmVfNWloMzRMejJ2TmJEUTg40gGcAUFVX3lxTE1qckxFQTdZWWJQTlVfYXhoTDdXajFTRS1FRzhmM0Y4Zy1MUmF4b25JZ2swU0I4ZjBjSkl6QVRQbnhtbk1UZ05tTnlwNUlUc2hMUERma2tUTi1Gd2J5RlJ5cmVaVlF3MkNoTXdkdzhVcTZkRkRqS3MwS3ppbDlXQ2tlM0hLWW1RdktZa2JuSnJ1eXZRdEg5R05CRkFDag?oc=5)
+
+2026-12-21
+
+Source: [Chronicle Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM3R5bXd2OTZSdDBGVXFqWVg3ZkVkV2tkUkJvUEl4TWRiVFZSbmJrNTdqTDAzOWlIR19PcDE2MDNKbkpRenNWRF8wVlVJU3dQRkNHenQ2cDdaUjZTdlFWMkFqT3BxQ1B3WDViSGhTME1ya29SWFdjd25xbzRzaEJlMWx1eTAwUmVfNWloMzRMejJ2TmJEUTg40gGcAUFVX3lxTE1qckxFQTdZWWJQTlVfYXhoTDdXajFTRS1FRzhmM0Y4Zy1MUmF4b25JZ2swU0I4ZjBjSkl6QVRQbnhtbk1UZ05tTnlwNUlUc2hMUERma2tUTi1Gd2J5RlJ5cmVaVlF3MkNoTXdkdzhVcTZkRkRqS3MwS3ppbDlXQ2tlM0hLWW1RdktZa2JuSnJ1eXZRdEg5R05CRkFDag?oc=5)
+
+---
+
+### [Fundraiser launched to help Jim Boyle's long-serving yardman after brain bleed - Racing Post](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcGZnR1k3YUpqVHVITFBzWlNRVVhZWVVCM1Y4aDV1YmxhT2JPYXhKcWpCeWU4dXJTM3p6aU5rdjl1QVlkUklRbmJSQlc3dHJtQkhWZE0xV09JNmJiUUk1eHZlWnB0NnV5R1NWMWFwN3ZsakJMbUNvaERmVG1ucnRHMjlvNlBObGFBaVZyQWpLOXdwUzhwM3hEZXBHTEQxV1dUWkRBY0xTa0ZwaEdrNGtwRkdDem52RGFtOTNTTldYR1NOWGpGcVY2REZFb00xT3RKZG9CbWRvOVM5aS1LUS1LLXZn?oc=5)
+
+2026-12-20
+
+Source: [Racing Post](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcGZnR1k3YUpqVHVITFBzWlNRVVhZWVVCM1Y4aDV1YmxhT2JPYXhKcWpCeWU4dXJTM3p6aU5rdjl1QVlkUklRbmJSQlc3dHJtQkhWZE0xV09JNmJiUUk1eHZlWnB0NnV5R1NWMWFwN3ZsakJMbUNvaERmVG1ucnRHMjlvNlBObGFBaVZyQWpLOXdwUzhwM3hEZXBHTEQxV1dUWkRBY0xTa0ZwaEdrNGtwRkdDem52RGFtOTNTTldYR1NOWGpGcVY2REZFb00xT3RKZG9CbWRvOVM5aS1LUS1LLXZn?oc=5)
+
+---
+
+### [Influencer’s Vitamin K Claims Influenced Mother to Refuse Newborn Shot Before Baby Developed Brain Bleed](https://news.google.com/rss/articles/CBMiygFBVV95cUxNOHQ4NmVlb2xWYUh3X1BGSHJPNVN4R3Zqcms1REE4VG10ZnZRUUt0V0hqcVNiWG5uTlhOYjN2U0p0YmJhVTZyQzJhRGVGRGs4VTJWaDl1ZEFUUUNBbXdDN1h2OGNNWHdLNGZkT0w4ZU5KRGZNaW4xOGkzNlRCVm5CYzdRa1J0cGtTaHJZeXhpc2hCU1VqMEhGMmtIYXpMQ2J0U1VqdUYtVDhVRV9sZmgtY183VS1fUlZ5RWFVOTFVUHE3emhMX1kwT1F3?oc=5)
+
+2026-12-20
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMiygFBVV95cUxNOHQ4NmVlb2xWYUh3X1BGSHJPNVN4R3Zqcms1REE4VG10ZnZRUUt0V0hqcVNiWG5uTlhOYjN2U0p0YmJhVTZyQzJhRGVGRGs4VTJWaDl1ZEFUUUNBbXdDN1h2OGNNWHdLNGZkT0w4ZU5KRGZNaW4xOGkzNlRCVm5CYzdRa1J0cGtTaHJZeXhpc2hCU1VqMEhGMmtIYXpMQ2J0U1VqdUYtVDhVRV9sZmgtY183VS1fUlZ5RWFVOTFVUHE3emhMX1kwT1F3?oc=5)
+
+---
+
+### [Noel thought he had a migraine when he went to Ballarat hospital. He died from a brain haemorrhage while still waiting for a doctor - Herald Sun](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMjluYVVydmVXOFItMXgwTWVNQnhBXzBXZGQ0U01GV2l2Y0RvbVlvSXBKbHdXR3Q0X3BSeW55M2NNTGFGYmJNdjBjYjJxZmJsNWYtZGtoODRFT2FTemxURG9iSEJNeFZaVElmY3VtRzZGaFpFQ21zc1dFam5TNTFfbHI0RlVwNmM3azNkcHM1NmN5bEl3anpucC0yLVBfMlNoZXgzSDRjS1VoSW1mdk5BVlBWN3Q5Z2hINV9UUkNzVFE4ZzZiY25hWlFpZXJoZ21BU293OUQyTkVXWkdsZno5cWlUamtvV3dZZzExVFNiY3JaVWlpbGUxbzNPNWc1bnk1R2d4VGlaV1NxWWw1d0tn?oc=5)
+
+2026-12-18
+
+Source: [Herald Sun](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMjluYVVydmVXOFItMXgwTWVNQnhBXzBXZGQ0U01GV2l2Y0RvbVlvSXBKbHdXR3Q0X3BSeW55M2NNTGFGYmJNdjBjYjJxZmJsNWYtZGtoODRFT2FTemxURG9iSEJNeFZaVElmY3VtRzZGaFpFQ21zc1dFam5TNTFfbHI0RlVwNmM3azNkcHM1NmN5bEl3anpucC0yLVBfMlNoZXgzSDRjS1VoSW1mdk5BVlBWN3Q5Z2hINV9UUkNzVFE4ZzZiY25hWlFpZXJoZ21BU293OUQyTkVXWkdsZno5cWlUamtvV3dZZzExVFNiY3JaVWlpbGUxbzNPNWc1bnk1R2d4VGlaV1NxWWw1d0tn?oc=5)
+
+---
 
 ### [Brain bleed, hearing loss: Teen punched outside pub - The Courier Mail](https://news.google.com/rss/articles/CBMiiwJBVV95cUxPWVh2NXJEWWo5QjVjaloteF9ZbFVkUGNzeV93QVhpR3dCbnNZczVDMkpLTFZaQTREVWtWb3o0RVpYWFdMRzR3Nmc1eWFrcE1RTE81Q2l2UG9mM2FUSnhzR2lUSFR3SGFIWUh2bGtOQmdtNUs2YVBwR1padzBWbjQ2di11S0FreS1BRURremQ5VzlEekdDTGFGSVdNVmtfcE5IOWt6MDZKWFpaRUVxN2hDVEtDTUl5a3FlVWs2Q0FBV3JwU05laUtDWjhpTUpiUW5peFA3XzlQLTFwYlRKYVFXTVFLU0dvWnI1UU1QMFZxTVN2LXRfMTJkT2NDVi1qN0QzSmtYSGVHV0VwTDg?oc=5)
 

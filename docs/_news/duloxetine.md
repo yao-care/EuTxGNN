@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 
 ## Related News (50)
 
+### [Las farmacias de Madrid impulsan la vacunación contra la gripe entre pacientes con diabetes y enfermedades respiratorias - Libertad Digital](https://news.google.com/rss/articles/CBMijwJBVV95cUxOVV9mZG5aazZDZ1lwdFNCNUYyS292ZGhLa0x2bW1CbVVYQWVKczRPbjJINWhHRjVGcm00MG5yYmhFYlNxOGZrOEtOWkpBelFFWjdHc3lPUFotakdOQmk4S2stYVNSdFBtSzl0QVJHRjhENnZ4bmt2R0hKeFBvQktyWllRVnQtT3d1bkp5OUNOOGZnTmxWa0FBeUQweUJ6aUpmUDNxQkpTZU9ma3dVRGg3LTFkeV9mczZ5c2RNUGRveTQ1Y2pQZ3M1MVlsY0o3bHE4MENZbWFVZDRhVWxCWnlFTFpoLThtdUl4TjhuakRSQk1QVkdTZDBNVmFQZ19XR01OVlo5R3c5VVpjVkhkU3Yw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Libertad Digital](https://news.google.com/rss/articles/CBMijwJBVV95cUxOVV9mZG5aazZDZ1lwdFNCNUYyS292ZGhLa0x2bW1CbVVYQWVKczRPbjJINWhHRjVGcm00MG5yYmhFYlNxOGZrOEtOWkpBelFFWjdHc3lPUFotakdOQmk4S2stYVNSdFBtSzl0QVJHRjhENnZ4bmt2R0hKeFBvQktyWllRVnQtT3d1bkp5OUNOOGZnTmxWa0FBeUQweUJ6aUpmUDNxQkpTZU9ma3dVRGg3LTFkeV9mczZ5c2RNUGRveTQ1Y2pQZ3M1MVlsY0o3bHE4MENZbWFVZDRhVWxCWnlFTFpoLThtdUl4TjhuakRSQk1QVkdTZDBNVmFQZ19XR01OVlo5R3c5VVpjVkhkU3Yw?oc=5)
+
+---
+
 ### [Natale e diabete: i consigli degli esperti per evitare i picchi di glicemia senza rinunciare a panettone e pandoro](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVU01R2dhYTVUS1p5S29JOFlCMXNmVHY0SnZuc0gxUHUtUTQ2bjc5M1pXb1RCQTRtQlAyX0dNN3U5cDV3S0tkazdQY0VOaU5TemVRMHFQZVVzWTN1YnIzZXgzVVhBeFRITXRMSnVKTHFVR2RxYlNiQXFyOE5HdExMOVhIZGlsLUJqTnJBYUhBRTVfeXExUzlubTJUalpMdzFwSURPb2o3WWFjcmpwMk9DTXZ5cC1od3VfVjRZbDZ5cjdUMEp3VktWZHNjRWJ0SzZoaUxXUmJZMXU1c29tT1NOZDZRRVRteFVOay1EMlNwXzRCLW5XWUZtQWRB?oc=5)
 
 2026-12-21 <span class="news-indication-tag">diabete</span>
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [Grazia](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVU01R2dhYTVUS1p5S29JOFlCMXNmVHY0SnZuc0gxUHUtUTQ2bjc5M1pXb1RCQTRtQlAyX0dNN3U5cDV3S0tkazdQY0VOaU5TemVRMHFQZVVzWTN1YnIzZXgzVVhBeFRITXRMSnVKTHFVR2RxYlNiQXFyOE5HdExMOVhIZGlsLUJqTnJBYUhBRTVfeXExUzlubTJUalpMdzFwSURPb2o3WWFjcmpwMk9DTXZ5cC1od3VfVjRZbDZ5cjdUMEp3VktWZHNjRWJ0SzZoaUxXUmJZMXU1c29tT1NOZDZRRVRteFVOay1EMlNwXzRCLW5XWUZtQWRB?oc=5)
+
+---
+
+### [Healthy Diets Cut Heart, Diabetes Risks Regardless of Processing](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmVBTHhydDJqbmF1TUNxQllJdUd5Z0hMMGxpWS1qaGdYODQ0cXBUaV9nOFdSamc2ODNULXJYd3lWT25Xa0Z1d1oydXNYeUpwOWNSc2hINU9tVHRJY2lTLVBSZWdKVjNzN3lpeWF1YmZEYkNqVzI5MzcyRVUwR3dmSnBMUXNuVW15ZnMzanJyTVBnRmZT?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmVBTHhydDJqbmF1TUNxQllJdUd5Z0hMMGxpWS1qaGdYODQ0cXBUaV9nOFdSamc2ODNULXJYd3lWT25Xa0Z1d1oydXNYeUpwOWNSc2hINU9tVHRJY2lTLVBSZWdKVjNzN3lpeWF1YmZEYkNqVzI5MzcyRVUwR3dmSnBMUXNuVW15ZnMzanJyTVBnRmZT?oc=5)
 
 ---
 
@@ -131,6 +151,16 @@ Source: [Infobae](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeG5Iamhpa
 <span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
 
 Source: [Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
+
+---
+
+### [Diabetes Drug Offers New Hope for Cardiovascular Protection - خبرگزاری آنا](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbTR2R2NZaHNMVlZtbUJEVTFCZUpkZGNES19uZzdlYkhuby16U3BFcl93TTJhZVZYMTlpZHlITEc0N3pCaEFOeDVNTGFiRnlzSXQtdS1wOFN6YnJaNnhVdEx3NWZ4N0dzNldRZjlTVU42Vm9xZU01VVR6MzROOXo1MmIxUXFENmVEQnBCSGJYSjkxQQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [خبرگزاری آنا](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbTR2R2NZaHNMVlZtbUJEVTFCZUpkZGNES19uZzdlYkhuby16U3BFcl93TTJhZVZYMTlpZHlITEc0N3pCaEFOeDVNTGFiRnlzSXQtdS1wOFN6YnJaNnhVdEx3NWZ4N0dzNldRZjlTVU42Vm9xZU01VVR6MzROOXo1MmIxUXFENmVEQnBCSGJYSjkxQQ?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBobG1VVE9DQk
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [WHUDAT](https://news.google.com/rss/articles/CBMivwFBVV95cUxOd3dJcWZ6MEkxZlRUTjhCcm5yeXlHakwzUGtwdENUMEtnRkx1enpLdWNRNkp5aDdKTXNIYUpudnlyckxGbXpQc3NhU0JqQlJYYWhSS3BxU01HcU9KRlFRT29fN3lTaUt3eEdFaUpTVlgzRF9PdFo1S2xEWGEweGZZVnpEVEZMNm1YYUJSbU5sdlFueHQ2YWtOM0RacWw5RE1COFlDY2luN1R2OHFMWHNOM2pSQ1NGNzZJZzRJQXZGdw?oc=5)
-
----
-
-### [Clinical significance of the congenital heart disease-associated miRNA-mRNAs biomarker panel among infants of diabetic mothers](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jRjBjcmFKSWJJWGcwT21rWG9uVG12V2ZrSnBWMGEzMHhYNlJ3UlhWQWZPU3pyVTd3cHFlTVl5c3FfaDBfaHdRZk4tcE10Q01PTWc0SURvSmdQblk3NjJv?oc=5)
-
-2026-12-14 <span class="news-indication-tag">diabetic</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jRjBjcmFKSWJJWGcwT21rWG9uVG12V2ZrSnBWMGEzMHhYNlJ3UlhWQWZPU3pyVTd3cHFlTVl5c3FfaDBfaHdRZk4tcE10Q01PTWc0SURvSmdQblk3NjJv?oc=5)
-
----
-
-### [Natale e diabete, dai dolci alle porzioni: dalla SID 10 consigli per godersi le feste senza trascurare la glicemia - Sanità Informazione](https://news.google.com/rss/articles/CBMi4AFBVV95cUxONzAwNzRWMVpiUzducEZWNXAzNUNDMDhmbERvOUhpSXlzbk1mQXo0SnFnOE8wS0tDMkxpNUhMZmZxeTdUaUhWeGJTeUkxOTlzVlZTdzRmSVc5aTJ4VEItVk9GWkhUUGNyVXN0NUVfall5QnVzd2ktMDZ4a1d1c2tfbEhTRkZWNjFsckswMVM1U01hMXpacG1vd2oyZE5HUWV3R1hzM2tqZ1Z1bXA2S3p5SWxwcFdBZk8xT2dvRWQwT3UtemF0TkhoZTIycTNaM281eWVrUTJNRDFnNkluVHhjWQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [Sanità Informazione](https://news.google.com/rss/articles/CBMi4AFBVV95cUxONzAwNzRWMVpiUzducEZWNXAzNUNDMDhmbERvOUhpSXlzbk1mQXo0SnFnOE8wS0tDMkxpNUhMZmZxeTdUaUhWeGJTeUkxOTlzVlZTdzRmSVc5aTJ4VEItVk9GWkhUUGNyVXN0NUVfall5QnVzd2ktMDZ4a1d1c2tfbEhTRkZWNjFsckswMVM1U01hMXpacG1vd2oyZE5HUWV3R1hzM2tqZ1Z1bXA2S3p5SWxwcFdBZk8xT2dvRWQwT3UtemF0TkhoZTIycTNaM281eWVrUTJNRDFnNkluVHhjWQ?oc=5)
-
----
-
-### [Simposio: "Diabetes y resistencia a la insulina: de los mecanismos moleculares a la nuevas dianas terapéuticas" - Centro de Investigación Biomédica en Red (CIBER)](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVXlLejVIWjZ4RW1pSmU5R2VRXzI1SENrR2g1M09WVGNZdWd5a0RvcnhMNGRkeDl6aXN2ZkhqMnR4V25pY05XRnZ1ODZzakZLVDRrNW5ac0xtWjdxbFZ2N1ZtZEV5Qld5NkI5SWlBMEVoUDZDeDBGUVpua2hIUzF1ODBhM0lpQ1Z0Wkxic0tNSHRmSGloc25WSmJUTEpxNlZmdVFvSHhsQkFwVlNCb3dTTHJIVVc4c0tOZEFBNndwRDRseS1YOE1IRDJwcFJ3VGNaVnRETEs4Y0I?oc=5)
-
-2026-12-14 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Centro de Investigación Biomédica en Red (CIBER)](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVXlLejVIWjZ4RW1pSmU5R2VRXzI1SENrR2g1M09WVGNZdWd5a0RvcnhMNGRkeDl6aXN2ZkhqMnR4V25pY05XRnZ1ODZzakZLVDRrNW5ac0xtWjdxbFZ2N1ZtZEV5Qld5NkI5SWlBMEVoUDZDeDBGUVpua2hIUzF1ODBhM0lpQ1Z0Wkxic0tNSHRmSGloc25WSmJUTEpxNlZmdVFvSHhsQkFwVlNCb3dTTHJIVVc4c0tOZEFBNndwRDRseS1YOE1IRDJwcFJ3VGNaVnRETEs4Y0I?oc=5)
 
 ---
 

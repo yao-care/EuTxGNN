@@ -3,9 +3,9 @@ layout: default
 title: "butterfly skin (junctional epidermolysis bullosa) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about butterfly skin (junctional epidermolysis bullosa). 4 articles, 6 related drugs."
+description: "Health news about butterfly skin (junctional epidermolysis bullosa). 4 articles, 7 related drugs."
 permalink: /news/junctional-epidermolysis-bullosa/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-22
 ---
 
 # butterfly skin (junctional epidermolysis bullosa) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about butterfly skin (junctional epidermolysis bullosa)?">
-<strong>butterfly skin (junctional epidermolysis bullosa)</strong> currently has <strong>4 news articles</strong> and 6 related drugs.
+<strong>butterfly skin (junctional epidermolysis bullosa)</strong> currently has <strong>4 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">

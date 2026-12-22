@@ -3,9 +3,9 @@ layout: default
 title: "peritonitis News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about peritonitis. 1 articles, 2 related drugs."
+description: "Health news about peritonitis. 1 articles, 4 related drugs."
 permalink: /news/peritonitis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # peritonitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about peritonitis?">
-<strong>peritonitis</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>peritonitis</strong> currently has <strong>1 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">

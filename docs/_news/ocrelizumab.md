@@ -49,6 +49,16 @@ Source: [IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNakFhZE
 
 ---
 
+### [Immune signature discovery offers new clues to preventing multiple sclerosis - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWDhzNUM0ZG4zbFRjTk1UV2lxVGotZ2x4NGtNOEhxRkR2c0I4YmZHY0xOc1oyRVB4NDcyeUxrekxHZ0JMb28yV2dTSVUwY1RiTEhDQlgyWXFDZGRTZ0EwUDlpajRBU2QxMU95dDdVbDFtNXQwazFuSElvQjdnWmhVYWMxMVl3MlByOVFXTDNR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWDhzNUM0ZG4zbFRjTk1UV2lxVGotZ2x4NGtNOEhxRkR2c0I4YmZHY0xOc1oyRVB4NDcyeUxrekxHZ0JMb28yV2dTSVUwY1RiTEhDQlgyWXFDZGRTZ0EwUDlpajRBU2QxMU95dDdVbDFtNXQwazFuSElvQjdnWmhVYWMxMVl3MlByOVFXTDNR?oc=5)
+
+---
+
 ### [Exploring self-initiated health-related activities among people with multiple sclerosis: a survey study in Sweden](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5velBKZEpKMUpjcHFnLVJpa1RReWkxajJtbzRkUnVKMl9mVzhacnJsT19nQXdQbkFjYVA2WE9tVjB5TWVIdjNLYWVKbGhTeEEyWF83ZGFuR1dzNGtLcWFF?oc=5)
 
 2026-12-19 <span class="news-indication-tag">multiple sclerosis</span>
@@ -526,16 +536,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxPc
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [Chosunbiz](https://news.google.com/rss/articles/CBMilAFBVV95cUxOb0pZbGxsYXBHa1huUTFVUUZITXdDcU9zVGNBblZRT1hBZkxCY2hEa0V1V1UzMEpmYTRmbFJVTzE4NlBjWkd6MHVIN2FWdEFjdEZ3TGFqRjQxNllRdDVjbzRSRVlfYWFDZ0k5NjI1eHJKcUNEOXJqaXRKVy1feUYzcTAwTE51a01GbmpnekJaeHFEckZF0gGUAUFVX3lxTE5vSllsbGxhcEdrWG5RMVVRRkhNd0NxT3NUY0FuVlFPWEFmTEJjaERrRXVXVTMwSmZhNGZsUlVPMTg2UGNaR3owdUg3YVZ0QWN0RndMYWpGNDE2WVF0NWNvNFJFWV9hYUNnSTk2MjV4ckpxQ0Q5cmppdEpXLV95RjNxMDBMTnVrTUZuamd6Qlp4cURyRkU?oc=5)
-
----
-
-### [Sciatic nerve microstructural alterations in relapsing-remitting multiple sclerosis assessed using a unified-readout multi-parametric quantitative MRI protocol: A pilot study](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVMzakctTjF4MklQbS1QZ3lSMWUtS3lYVWNkN0VkTklFOHdzRFdSbERNQldoaUlmWV9HMXA4QXVEYkpfeHpGemtBb3BxVnYwZ19kWFJZNW50NElmVERSYzJKQVczOTM0ZldWSGFCQlJjdjdpakozOFVaZldvNEU0UU02SE9NczJC?oc=5)
-
-2026-12-03 <span class="news-indication-tag">multiple sclerosis</span> <span class="news-indication-tag">relapsing-remitting multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [PLOS](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVMzakctTjF4MklQbS1QZ3lSMWUtS3lYVWNkN0VkTklFOHdzRFdSbERNQldoaUlmWV9HMXA4QXVEYkpfeHpGemtBb3BxVnYwZ19kWFJZNW50NElmVERSYzJKQVczOTM0ZldWSGFCQlJjdjdpakozOFVaZldvNEU0UU02SE9NczJC?oc=5)
 
 ---
 

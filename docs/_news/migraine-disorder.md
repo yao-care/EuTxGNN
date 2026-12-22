@@ -3,9 +3,9 @@ layout: default
 title: "migraines (migraine disorder) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about migraines (migraine disorder). 12 articles, 20 related drugs."
+description: "Health news about migraines (migraine disorder). 12 articles, 24 related drugs."
 permalink: /news/migraine-disorder/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # migraines (migraine disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about migraines (migraine disorder)?">
-<strong>migraines (migraine disorder)</strong> currently has <strong>12 news articles</strong> and 20 related drugs.
+<strong>migraines (migraine disorder)</strong> currently has <strong>12 news articles</strong> and 24 related drugs.
 </p>
 
 <div class="key-takeaway">

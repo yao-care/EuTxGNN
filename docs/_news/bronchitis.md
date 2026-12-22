@@ -3,9 +3,9 @@ layout: default
 title: "bronchitis News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about bronchitis. 1 articles, 12 related drugs."
+description: "Health news about bronchitis. 1 articles, 14 related drugs."
 permalink: /news/bronchitis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-22
 ---
 
 # bronchitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about bronchitis?">
-<strong>bronchitis</strong> currently has <strong>1 news articles</strong> and 12 related drugs.
+<strong>bronchitis</strong> currently has <strong>1 news articles</strong> and 14 related drugs.
 </p>
 
 <div class="key-takeaway">

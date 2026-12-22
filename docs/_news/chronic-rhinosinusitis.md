@@ -3,9 +3,9 @@ layout: default
 title: "chronic sinusitis (chronic rhinosinusitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about chronic sinusitis (chronic rhinosinusitis). 4 articles, 2 related drugs."
+description: "Health news about chronic sinusitis (chronic rhinosinusitis). 4 articles, 4 related drugs."
 permalink: /news/chronic-rhinosinusitis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # chronic sinusitis (chronic rhinosinusitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about chronic sinusitis (chronic rhinosinusitis)?">
-<strong>chronic sinusitis (chronic rhinosinusitis)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
+<strong>chronic sinusitis (chronic rhinosinusitis)</strong> currently has <strong>4 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">

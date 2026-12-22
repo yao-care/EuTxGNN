@@ -3,9 +3,9 @@ layout: default
 title: "blocked arteries (coronary artery disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about blocked arteries (coronary artery disease). 10 articles, 1 related drugs."
+description: "Health news about blocked arteries (coronary artery disease). 11 articles, 1 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-22
 ---
 
 # blocked arteries (coronary artery disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about blocked arteries (coronary artery disease)?">
-<strong>blocked arteries (coronary artery disease)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>blocked arteries (coronary artery disease)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “blocked arteries” an
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Using ECG only may fail to detect blocked arteries in heart attacks - Medical Xpress](https://news.google.com/rss/articles/CBMiekFVX3lxTE5pYmw4V0FJUXROMnI2TmhmX0dIa2lYcVhKa3BfNmR6OWFwa29jTlhRMWctNDhxdGI2WjdIcEYtZWdxNVNMNkFMNVYxTUl2RkhCZXNoWGgyUjNKNFdhV0hKZEszaDdLYW5qcVNIVTlNSnN5NkRGbTY4WldR?oc=5)
+
+2026-12-22
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiekFVX3lxTE5pYmw4V0FJUXROMnI2TmhmX0dIa2lYcVhKa3BfNmR6OWFwa29jTlhRMWctNDhxdGI2WjdIcEYtZWdxNVNMNkFMNVYxTUl2RkhCZXNoWGgyUjNKNFdhV0hKZEszaDdLYW5qcVNIVTlNSnN5NkRGbTY4WldR?oc=5)
+
+---
 
 ### [Rare variant analyses identify coronary artery disease susceptibility genes and suggest HEATR5A and IFIH1 as therapeutic targets](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3cFJlcVYxSlo5b0xQV2wzUTRlNEwxdFIxaDZqWnNVT1N0c3JiNFl5MW1raTB1YTNYVXFvYTRDMUFMbGhRUGMtcWhrX29xaU5xR0thVXhMRF9NYzZ5aV9n?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "dandruff (seborrheic dermatitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about dandruff (seborrheic dermatitis). 5 articles, 1 related drugs."
+description: "Health news about dandruff (seborrheic dermatitis). 5 articles, 2 related drugs."
 permalink: /news/seborrheic-dermatitis/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-22
 ---
 
 # dandruff (seborrheic dermatitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about dandruff (seborrheic dermatitis)?">
-<strong>dandruff (seborrheic dermatitis)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>dandruff (seborrheic dermatitis)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">

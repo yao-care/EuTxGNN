@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Dronedarone News
@@ -42,6 +42,36 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 </div>
 
 ## Related News (50)
+
+### [Chonnam National University Researchers Explore Combined Exercise and miRNA Therapy for Stroke Recovery - PR Newswire](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMkZiSWQyTzhFcHRxamgyY2lOMEVUcXdvbE5YeVM1TGRlN2dQSmRFZ0FhYmFrNHpfNkpxdEdpOE0zbzZ0TTUzSzJBY0FiTXNlc3MtN0VHSHdXLXc1RG1qMVVjWW9vVUF4NnU5QWV6MThydHhqVEZ0cWVYTUt1MG1vV0dBdmQyNl90WTZsM2JfVElwTlBYaFlibE5fOU8wTUVVX25ndkVCV28wblE5Y1NpcV81dHgzRE9Kb2NURWVlM3l1Q2k0Q0R2VDlWQzdRM2JDTlk5TzQ0U0FQYloycTlyT3lFMHJ6R2JsVXJ0VWtqaXI?oc=5)
+
+2026-12-22 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMkZiSWQyTzhFcHRxamgyY2lOMEVUcXdvbE5YeVM1TGRlN2dQSmRFZ0FhYmFrNHpfNkpxdEdpOE0zbzZ0TTUzSzJBY0FiTXNlc3MtN0VHSHdXLXc1RG1qMVVjWW9vVUF4NnU5QWV6MThydHhqVEZ0cWVYTUt1MG1vV0dBdmQyNl90WTZsM2JfVElwTlBYaFlibE5fOU8wTUVVX25ndkVCV28wblE5Y1NpcV81dHgzRE9Kb2NURWVlM3l1Q2k0Q0R2VDlWQzdRM2JDTlk5TzQ0U0FQYloycTlyT3lFMHJ6R2JsVXJ0VWtqaXI?oc=5)
+
+---
+
+### [Chonnam Researchers Explore Exercise, miRNA Therapy for Stroke Recovery - Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxQV1BNb1ZNR1Bnb0VxNGpmMmtaN1BXVjV4c3BqMjFBQWFMdW5hdzFkNEhKV1hxUnM3bU9maHJvTXlHME5VRVEtQnhWTEV5dWJVQ015ODlUam1TOWs4NXJ2MWlXdS1CcnZ4em1nU1pnaGVxekxXbWxlbmQxbzFVSWYyajNOTm4?oc=5)
+
+2026-12-22 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxQV1BNb1ZNR1Bnb0VxNGpmMmtaN1BXVjV4c3BqMjFBQWFMdW5hdzFkNEhKV1hxUnM3bU9maHJvTXlHME5VRVEtQnhWTEV5dWJVQ015ODlUam1TOWs4NXJ2MWlXdS1CcnZ4em1nU1pnaGVxekxXbWxlbmQxbzFVSWYyajNOTm4?oc=5)
+
+---
+
+### [Family appeal to help dad after stroke](https://news.google.com/rss/articles/CBMikAFBVV95cUxQRC1vbTJqS1VHcmFqN2tyQlhvUmxBeWM5NUNSWDFpaHlPSElvNHVOdnJiaXZtcnljQzl5ZXh5ZE5vVTF3LWUxVWhncDRHMGV6blIxVUFya2NSMjlLR2dmZ0tmOHRsdDRHZHBXNkM1bW5XOHRnNGZDVk1UVmdQcnF5YngtZ29Oblo5MU9sMzJKNkY?oc=5)
+
+2026-12-22 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [LincolnshireWorld](https://news.google.com/rss/articles/CBMikAFBVV95cUxQRC1vbTJqS1VHcmFqN2tyQlhvUmxBeWM5NUNSWDFpaHlPSElvNHVOdnJiaXZtcnljQzl5ZXh5ZE5vVTF3LWUxVWhncDRHMGV6blIxVUFya2NSMjlLR2dmZ0tmOHRsdDRHZHBXNkM1bW5XOHRnNGZDVk1UVmdQcnF5YngtZ29Oblo5MU9sMzJKNkY?oc=5)
+
+---
 
 ### [Ocho de cada diez ciudadanos desconocen que la gripe aumenta el riesgo de infarto o ictus - EFE Salud](https://news.google.com/rss/articles/CBMiakFVX3lxTFBnMTlRejRDQTI2Qk5QZWdkWEJtclZ3UGlWb0xQNXpNMTZLaTc5R3UxZjJRNFprRmxLUURPUzFNcWlXLVEwbEFaMFBZaFZqb2VUVHZLdXJOMFVmSEJNRkF2WnJvYlZnVFFBNVE?oc=5)
 
@@ -100,6 +130,16 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQR21C
 <span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [El Debate](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ2U3VzVjUkFIREVDZUhVWU5Bd01zaHZrU2NKN0lQQlJRcXoxLTlZR1A0RkVnLTFwa3dwMjl6Q3Y4ZThjal9MOTlyYkRmY0RycEhzYXlBd1JxS0x6QUc3MzQ0akNSYTFvYkVEX0ZXeWFkQnUwX1JqZDJzUkhtb05nZFNUcE5xUWJOaHVIaEt0XzFhS2xYdXFldE9lTjZ5cmZyNk5uWVcySGZ1bDF3S0k3UkVWM3hPVk1BRFdySVI1ZHpMRFNjWldRZGtNa004bTZrUVh30gHYAUFVX3lxTE1OS0VPQ0dIb05BcmF5ekV2ek1HWDlRdjZGdXBJTU5LX3MxdXNWWjhUVDFVS0pGQXRNczVJb1BMZjZOeEtDYUlqclVyOTBWY1FKS0lDaTVWQnFxUlg1Y2hDQ3ZrRWxEeDV0VWRXanpNN05qYm1yWWNlMmE2bkY3S0loVFp5LVhjZDBxNjlGcHZvOVFXUDhUNlZOSlN0cWdPTlRBLXJJZEt6cmRibHdTMDRzNFB4bXFqSmdMT3Q3Wks3Ni15cHVQbURvWFRHZHE5Y21FWTZQUVZVTw?oc=5)
+
+---
+
+### [A Neck Bone Pinching Her Carotid Caused a 40-Year-Old's Stroke, and a Stent Wasn't the Fix - Medical Daily](https://news.google.com/rss/articles/CBMihwFBVV95cUxPRDFVZ2F4VkVUUGR1UFQ4UVpYeUxxdklDb2FSQzZrWk1KeHRfMEZ2UGtST01DOU9ZMk9lVUFEM01lbVVydDVSYU9kZGpielNxZ0NVV09JN1NDVTd1WWx6ZVRpblRienpQeDhpNXNCUmFheGdmQ2pVNnlJNDQ4MEp1b0JITjRsR00?oc=5)
+
+2026-12-18 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMihwFBVV95cUxPRDFVZ2F4VkVUUGR1UFQ4UVpYeUxxdklDb2FSQzZrWk1KeHRfMEZ2UGtST01DOU9ZMk9lVUFEM01lbVVydDVSYU9kZGpielNxZ0NVV09JN1NDVTd1WWx6ZVRpblRienpQeDhpNXNCUmFheGdmQ2pVNnlJNDQ4MEp1b0JITjRsR00?oc=5)
 
 ---
 
@@ -303,6 +343,16 @@ Source: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiyAFBVV9
 
 ---
 
+### [Ocho de cada diez españoles desconocen que la gripe puede desencadenar un infarto o un ictus - Diario Córdoba](https://news.google.com/rss/articles/CBMixwFBVV95cUxNd1l0TmtoMnFOQW5pNGdvbjZ2VGlNMzUzeDIxUVZuVElxN2RXaWhqQ3JJRmdFcjRfa3dzZE9QY3VfNjNnR1BreF9lWExITURVS2FZYzEwVzZJSFFtNHh4TVRIVEhTY0F3SU1SVGVOXzVGVXh0UlhwaFN4WG9Kbks1SjFrUkxwYThvcE5fQ3Q5bDZ2bG5pazRRWGNLQVctODctekxNanJmemRRamZ4S25MMDk5S1VuMU1OOHU3cm1tb1Vfam5nNEhN0gHMAUFVX3lxTE51VlBmQlhtbVE3bUxGMWg0OEZGbWFBckUwMjQ3LXpGc243OEJFSVE3ZDRlX0h6YmEzZmlvYUEzVTMxX1RiT1NHcGtYMlBGSC1nRGthSDdPMzZVUnRrSjVlSV9iNnNTU01pYkNxcXgtQm1MM1hVb05ZMHF5WDBZREZBS3d3dFpROGlEdjQ3YjZGaHhpd25CdFdEdGVVdTZyQ1hJbW5ITEp4OG10YURmUFNJRmFVeGhuWE1MbVZ4OUl3Mjl2c0xHS0hVSC03VQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Diario Córdoba](https://news.google.com/rss/articles/CBMixwFBVV95cUxNd1l0TmtoMnFOQW5pNGdvbjZ2VGlNMzUzeDIxUVZuVElxN2RXaWhqQ3JJRmdFcjRfa3dzZE9QY3VfNjNnR1BreF9lWExITURVS2FZYzEwVzZJSFFtNHh4TVRIVEhTY0F3SU1SVGVOXzVGVXh0UlhwaFN4WG9Kbks1SjFrUkxwYThvcE5fQ3Q5bDZ2bG5pazRRWGNLQVctODctekxNanJmemRRamZ4S25MMDk5S1VuMU1OOHU3cm1tb1Vfam5nNEhN0gHMAUFVX3lxTE51VlBmQlhtbVE3bUxGMWg0OEZGbWFBckUwMjQ3LXpGc243OEJFSVE3ZDRlX0h6YmEzZmlvYUEzVTMxX1RiT1NHcGtYMlBGSC1nRGthSDdPMzZVUnRrSjVlSV9iNnNTU01pYkNxcXgtQm1MM1hVb05ZMHF5WDBZREZBS3d3dFpROGlEdjQ3YjZGaHhpd25CdFdEdGVVdTZyQ1hJbW5ITEp4OG10YURmUFNJRmFVeGhuWE1MbVZ4OUl3Mjl2c0xHS0hVSC03VQ?oc=5)
+
+---
+
 ### [India records over 12 lakh new stroke cases annually - The News Mill](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUU9CdVhNNXZFYV9rQlNDRkNhaVlOdVVpLTM1UEI3UFR0QXZ6a0txbjVCRFpwTUp5V0d1XzR5TTQ5ajBRQTFDdmxuQjdndlowNkxzRTRZZC1TNllGMV9pNC1lUDcyZEt6SG5uZWNnaU52NFlQcndaYUdUeHA2SkloLWpyX3Y2eVdOV2xrcVB3?oc=5)
 
 2026-12-16 <span class="news-indication-tag">stroke</span>
@@ -490,56 +540,6 @@ Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTnFKc3
 <span class="news-basis">Link: “Schlaganfall” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Hamburger Abendblatt](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ3FCQ2E1RlJHNU9saTE4WEVBN3NDQ0JZalpTV0hDUUM3MFpERXlTUjQ3cWRVLUNRR3pqWFN6MTBqQWZiSjUyR05GRjF0VlU3QTFLdERiLW1ETDBySGhhNFBRRlBhcHB6MnQ1U014UlFCZjVfOHhlc2tVTlloeFhzT1Nycmc1ZnNsLXlGSFJWYzY2YVhabU1icnNUZUo0bXREdUpldFZIUDU5bmFLNVVsMUtSSjVWMDZQQUhPaUY1YlN2UnM4ZS0wVw?oc=5)
-
----
-
-### [La disfunción eréctil puede alertar de un infarto o un ictus hasta cinco años antes de que ocurra - Diario Sur](https://news.google.com/rss/articles/CBMitgFBVV95cUxPZWtkQlF4bXlfWFpoTW5mTklwMVJCNmVyc19MWDExTGhlUmMwRi1VZjRuLVhaZlc2UkYzWWJIMmtPYUg2TE03RnVxSFBHU0NzVDBhWEplUW1TYXFlelhiVUl5cXFtbHo2aXFGS0xMMEVCaTVVOUE5S215VFh5MmNMQUpoaVYyc050VGdNNFNIQUlkRWZsdWVhbXFpLUtwTjlNVi02QXh1NlBqeXV3c0JEaDB1WUY2QdIBuwFBVV95cUxNX2c0dmpjSkdyMTY0TUl3OGxkUXNpSGJRYUZSYnZ6QVpzRnVCdUlPTVR6RkJVTm12OHR0Rkx6a2NiNEY4RFZibkhFQWJnWTdVSlZpSVhrZks0VDlpeXlSM1BybTJPaThwVlhOeU1WdFlqYi1oeGRiRDdzcUtCb25YVklmaVFVZVM4T2JMN093VUYwWVppbElvTUxGa1J4cnBGLWF5aXlQMkFVQU1lMmxCRnJGalFyN1hhVlZ3?oc=5)
-
-2026-12-12 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Diario Sur](https://news.google.com/rss/articles/CBMitgFBVV95cUxPZWtkQlF4bXlfWFpoTW5mTklwMVJCNmVyc19MWDExTGhlUmMwRi1VZjRuLVhaZlc2UkYzWWJIMmtPYUg2TE03RnVxSFBHU0NzVDBhWEplUW1TYXFlelhiVUl5cXFtbHo2aXFGS0xMMEVCaTVVOUE5S215VFh5MmNMQUpoaVYyc050VGdNNFNIQUlkRWZsdWVhbXFpLUtwTjlNVi02QXh1NlBqeXV3c0JEaDB1WUY2QdIBuwFBVV95cUxNX2c0dmpjSkdyMTY0TUl3OGxkUXNpSGJRYUZSYnZ6QVpzRnVCdUlPTVR6RkJVTm12OHR0Rkx6a2NiNEY4RFZibkhFQWJnWTdVSlZpSVhrZks0VDlpeXlSM1BybTJPaThwVlhOeU1WdFlqYi1oeGRiRDdzcUtCb25YVklmaVFVZVM4T2JMN093VUYwWVppbElvTUxGa1J4cnBGLWF5aXlQMkFVQU1lMmxCRnJGalFyN1hhVlZ3?oc=5)
-
----
-
-### [Winter heart attack risk: Why cold weather can raise blood pressure, increase the heart's workload and put people with diabetes, high cholesterol or existing heart disease at greater risk, and what precautions can help protect your heart during the colder month - The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5)
-
-2026-12-12 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">silent stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5)
-
----
-
-### [Regular, moderate tea consumption lowers risk of stroke and heart disease: Study - Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hWEFFZFRsOVgyM01PX21WZncwaXBVc1FNa1hIY2JlczU1ZzY1WXFnanNNTHJLWkdKa2g1S21ROFc4UGNwOHFER1JVZ1VfUQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hWEFFZFRsOVgyM01PX21WZncwaXBVc1FNa1hIY2JlczU1ZzY1WXFnanNNTHJLWkdKa2g1S21ROFc4UGNwOHFER1JVZ1VfUQ?oc=5)
-
----
-
-### [Brain Cooling During Stroke Thrombectomy Improves Recovery in One Trial but Not Another](https://news.google.com/rss/articles/CBMihgFBVV95cUxPOWdtZVRDMnJ1Zm5KSUYtenhGLWhZOUtCNm9UaUdKUGxxRTc0THNLc0JQeXhwN0NyQXUtLXhDQ2VLWktnVThCazRKYllwRDRLLVQ3a2VzeTVBNHBDdlNoWjdWdDBBUlRTNDM0Wmc2X1BCV3JDcGZuN3F1d2VQQmp2eWJSSEwwQQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMihgFBVV95cUxPOWdtZVRDMnJ1Zm5KSUYtenhGLWhZOUtCNm9UaUdKUGxxRTc0THNLc0JQeXhwN0NyQXUtLXhDQ2VLWktnVThCazRKYllwRDRLLVQ3a2VzeTVBNHBDdlNoWjdWdDBBUlRTNDM0Wmc2X1BCV3JDcGZuN3F1d2VQQmp2eWJSSEwwQQ?oc=5)
-
----
-
-### [Chiedeva aiuto per il PC, ChatGPT ha capito che era un ictus - Punto Informatico](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWEJ4VGpobVpYQWJsV1phOGJCYUNkakNZVGZlZ3JWT3JMMUdhSEhiSFNHWU9kZC1Nb09XSnhRb0MxWnBaYXJ2Ny1Da0xHc3dOYnhpR2kydE9VbTdvaUtjUDk0OU5fVmkycEZBb01NUDJla19NYndHSjRPTndoV3YwODg0VWc2Zw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Punto Informatico](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWEJ4VGpobVpYQWJsV1phOGJCYUNkakNZVGZlZ3JWT3JMMUdhSEhiSFNHWU9kZC1Nb09XSnhRb0MxWnBaYXJ2Ny1Da0xHc3dOYnhpR2kydE9VbTdvaUtjUDk0OU5fVmkycEZBb01NUDJla19NYndHSjRPTndoV3YwODg0VWc2Zw?oc=5)
 
 ---
 
