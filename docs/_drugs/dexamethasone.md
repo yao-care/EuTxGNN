@@ -137,6 +137,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-19 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Hemady (dexamethasone) prescribing information, Edenbridge Pharmaceuticals LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6b9cf32c-6d60-4853-bbfd-2304ffc2c129) |
 | 2026-12-01 | “two valid EU marketing authorizations” → EU brand names Ozurdex and Neofordex | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | “Both authorizations are currently valid” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-22 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: 報告重產後原句已不在頁面；同頁已有附出處的作用機轉; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Ozurdex (dexamethasone) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b204f44-6e8a-4d17-803c-268f0b04679f) |
 
 <!-- review:end log -->
 

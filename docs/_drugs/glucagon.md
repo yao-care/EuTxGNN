@@ -125,6 +125,8 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: glucagon prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e4be1c0e-0fe6-45a0-9229-5cde98434b84) |
 | 2026-12-01 | “Both authorizations are valid” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-22 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: 報告重產後原句已不在頁面；同頁已有附出處的作用機轉; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: glucagon prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e4be1c0e-0fe6-45a0-9229-5cde98434b84) |
+| 2026-12-22 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: 報告重產後原句已不在頁面；同頁已有附出處的作用機轉; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: glucagon prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e4be1c0e-0fe6-45a0-9229-5cde98434b84) |
 
 <!-- review:end log -->
 

@@ -1,13 +1,13 @@
 {
   "generated": "2026-12-22",
-  "total_drugs": 599,
-  "total_indications": 2851,
+  "total_drugs": 607,
+  "total_indications": 2890,
   "level_counts": {
     "L1": 8,
     "L2": 16,
     "L3": 15,
     "L4": 31,
-    "L5": 407
+    "L5": 413
   },
   "all_drugs": [
     {
@@ -281,6 +281,12 @@
       "indication_count": 10
     },
     {
+      "name": "Atosiban As Acetate",
+      "slug": "atosiban_as_acetate",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Atropine",
       "slug": "atropine",
       "level": "L5",
@@ -440,6 +446,12 @@
       "name": "Bosentan",
       "slug": "bosentan",
       "level": "L4",
+      "indication_count": 8
+    },
+    {
+      "name": "Bosentan As Monohydrate",
+      "slug": "bosentan_as_monohydrate",
+      "level": "L5",
       "indication_count": 8
     },
     {
@@ -635,6 +647,12 @@
       "indication_count": 1
     },
     {
+      "name": "Caspofungin As Acetate",
+      "slug": "caspofungin_as_acetate",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Catridecacog",
       "slug": "catridecacog",
       "level": "L5",
@@ -701,6 +719,12 @@
       "indication_count": 10
     },
     {
+      "name": "Cetrorelix As Acetate",
+      "slug": "cetrorelix_as_acetate",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Cetuximab",
       "slug": "cetuximab",
       "level": "L5",
@@ -763,6 +787,12 @@
     {
       "name": "Clopidogrel As Besilate",
       "slug": "clopidogrel_as_besilate",
+      "level": "L5",
+      "indication_count": 7
+    },
+    {
+      "name": "Clopidogrel As Hydrochloride",
+      "slug": "clopidogrel_as_hydrochloride",
       "level": "L5",
       "indication_count": 7
     },
@@ -973,6 +1003,12 @@
     {
       "name": "Diroximel Fumarate",
       "slug": "diroximel_fumarate",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
+      "name": "Diroximel Fumarate Biib098",
+      "slug": "diroximel_fumarate_biib098",
       "level": "L5",
       "indication_count": 10
     },
@@ -1453,12 +1489,6 @@
     {
       "name": "Ganirelix",
       "slug": "ganirelix",
-      "level": "L5",
-      "indication_count": 10
-    },
-    {
-      "name": "Ganirelix Acetate",
-      "slug": "ganirelix_acetate",
       "level": "L5",
       "indication_count": 10
     },
@@ -2399,6 +2429,12 @@
       "indication_count": 3
     },
     {
+      "name": "Oritavancin Diphosphate",
+      "slug": "oritavancin_diphosphate",
+      "level": "L5",
+      "indication_count": 3
+    },
+    {
       "name": "Orlistat",
       "slug": "orlistat",
       "level": "L5",
@@ -3219,6 +3255,18 @@
       "slug": "tenofovir_disoproxil_maleate",
       "level": "L5",
       "indication_count": 4
+    },
+    {
+      "name": "Tenofovir Disoproxil Phosphate",
+      "slug": "tenofovir_disoproxil_phosphate",
+      "level": "N/A",
+      "indication_count": 0
+    },
+    {
+      "name": "Tenofovir Disoproxil Succinate",
+      "slug": "tenofovir_disoproxil_succinate",
+      "level": "N/A",
+      "indication_count": 0
     },
     {
       "name": "Teprotumumab",

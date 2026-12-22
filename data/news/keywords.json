@@ -1,6 +1,6 @@
 {
   "generated": "2026-03-04",
-  "drug_count": 599,
+  "drug_count": 607,
   "drugs": [
     {
       "slug": "abacavir",
@@ -498,6 +498,17 @@
       "url": "/drugs/atosiban/"
     },
     {
+      "slug": "atosiban-as-acetate",
+      "name": "Atosiban As Acetate",
+      "keywords": {
+        "en": [
+          "atosiban as acetate"
+        ],
+        "local": []
+      },
+      "url": "/drugs/atosiban-as-acetate/"
+    },
+    {
       "slug": "atropine",
       "name": "Atropine",
       "keywords": {
@@ -793,6 +804,17 @@
         "local": []
       },
       "url": "/drugs/bosentan/"
+    },
+    {
+      "slug": "bosentan-as-monohydrate",
+      "name": "Bosentan As Monohydrate",
+      "keywords": {
+        "en": [
+          "bosentan as monohydrate"
+        ],
+        "local": []
+      },
+      "url": "/drugs/bosentan-as-monohydrate/"
     },
     {
       "slug": "bosutinib",
@@ -1147,6 +1169,17 @@
       "url": "/drugs/caspofungin/"
     },
     {
+      "slug": "caspofungin-as-acetate",
+      "name": "Caspofungin As Acetate",
+      "keywords": {
+        "en": [
+          "caspofungin as acetate"
+        ],
+        "local": []
+      },
+      "url": "/drugs/caspofungin-as-acetate/"
+    },
+    {
       "slug": "catridecacog",
       "name": "Catridecacog",
       "keywords": {
@@ -1268,6 +1301,17 @@
       "url": "/drugs/cetrorelix/"
     },
     {
+      "slug": "cetrorelix-as-acetate",
+      "name": "Cetrorelix As Acetate",
+      "keywords": {
+        "en": [
+          "cetrorelix as acetate"
+        ],
+        "local": []
+      },
+      "url": "/drugs/cetrorelix-as-acetate/"
+    },
+    {
       "slug": "cetuximab",
       "name": "Cetuximab",
       "keywords": {
@@ -1387,6 +1431,17 @@
         "local": []
       },
       "url": "/drugs/clopidogrel-as-besilate/"
+    },
+    {
+      "slug": "clopidogrel-as-hydrochloride",
+      "name": "Clopidogrel As Hydrochloride",
+      "keywords": {
+        "en": [
+          "clopidogrel as hydrochloride"
+        ],
+        "local": []
+      },
+      "url": "/drugs/clopidogrel-as-hydrochloride/"
     },
     {
       "slug": "cobicistat",
@@ -1772,6 +1827,17 @@
         "local": []
       },
       "url": "/drugs/diroximel-fumarate/"
+    },
+    {
+      "slug": "diroximel-fumarate-biib098",
+      "name": "Diroximel Fumarate Biib098",
+      "keywords": {
+        "en": [
+          "diroximel fumarate biib098"
+        ],
+        "local": []
+      },
+      "url": "/drugs/diroximel-fumarate-biib098/"
     },
     {
       "slug": "docetaxel",
@@ -2652,17 +2718,6 @@
         "local": []
       },
       "url": "/drugs/ganirelix/"
-    },
-    {
-      "slug": "ganirelix-acetate",
-      "name": "Ganirelix Acetate",
-      "keywords": {
-        "en": [
-          "ganirelix acetate"
-        ],
-        "local": []
-      },
-      "url": "/drugs/ganirelix-acetate/"
     },
     {
       "slug": "gefitinib",
@@ -4381,6 +4436,17 @@
       "url": "/drugs/oritavancin/"
     },
     {
+      "slug": "oritavancin-diphosphate",
+      "name": "Oritavancin Diphosphate",
+      "keywords": {
+        "en": [
+          "oritavancin diphosphate"
+        ],
+        "local": []
+      },
+      "url": "/drugs/oritavancin-diphosphate/"
+    },
+    {
       "slug": "orlistat",
       "name": "Orlistat",
       "keywords": {
@@ -5888,6 +5954,28 @@
       "url": "/drugs/tenofovir-disoproxil-maleate/"
     },
     {
+      "slug": "tenofovir-disoproxil-phosphate",
+      "name": "Tenofovir Disoproxil Phosphate",
+      "keywords": {
+        "en": [
+          "tenofovir disoproxil phosphate"
+        ],
+        "local": []
+      },
+      "url": "/drugs/tenofovir-disoproxil-phosphate/"
+    },
+    {
+      "slug": "tenofovir-disoproxil-succinate",
+      "name": "Tenofovir Disoproxil Succinate",
+      "keywords": {
+        "en": [
+          "tenofovir disoproxil succinate"
+        ],
+        "local": []
+      },
+      "url": "/drugs/tenofovir-disoproxil-succinate/"
+    },
+    {
       "slug": "teprotumumab",
       "name": "Teprotumumab",
       "keywords": {
@@ -6666,6 +6754,7 @@
         "aliskiren",
         "amlodipine",
         "bosentan",
+        "bosentan-as-monohydrate",
         "irbesartan",
         "irbesartan-hydrochloride",
         "telmisartan"
@@ -8412,6 +8501,7 @@
         "azathioprine",
         "baricitinib",
         "bosentan",
+        "bosentan-as-monohydrate",
         "cyclosporine",
         "daptomycin",
         "erdafitinib",
@@ -8442,6 +8532,12 @@
           }
         ],
         "bosentan": [
+          {
+            "name": "brachydactyly-syndactyly syndrome",
+            "level": "L5"
+          }
+        ],
+        "bosentan-as-monohydrate": [
           {
             "name": "brachydactyly-syndactyly syndrome",
             "level": "L5"
@@ -8517,6 +8613,7 @@
         "azathioprine",
         "baricitinib",
         "bosentan",
+        "bosentan-as-monohydrate",
         "cabotegravir",
         "cyclosporine",
         "daptomycin",
@@ -8546,6 +8643,12 @@
           }
         ],
         "bosentan": [
+          {
+            "name": "colobomatous microphthalmia-rhizomelic dysplasia syndrome",
+            "level": "L5"
+          }
+        ],
+        "bosentan-as-monohydrate": [
           {
             "name": "colobomatous microphthalmia-rhizomelic dysplasia syndrome",
             "level": "L5"
@@ -11689,10 +11792,10 @@
         "aprepitant",
         "bimatoprost",
         "cetrorelix",
+        "cetrorelix-as-acetate",
         "degarelix",
         "degarelix-acetate",
         "ganirelix",
-        "ganirelix-acetate",
         "ivabradine",
         "ivabradine-hydrochloride",
         "mexiletine",
@@ -11728,6 +11831,12 @@
             "level": "L5"
           }
         ],
+        "cetrorelix-as-acetate": [
+          {
+            "name": "malformation syndrome with odontal and/or periodontal component",
+            "level": "L5"
+          }
+        ],
         "degarelix": [
           {
             "name": "malformation syndrome with odontal and/or periodontal component",
@@ -11741,12 +11850,6 @@
           }
         ],
         "ganirelix": [
-          {
-            "name": "malformation syndrome with odontal and/or periodontal component",
-            "level": "L5"
-          }
-        ],
-        "ganirelix-acetate": [
           {
             "name": "malformation syndrome with odontal and/or periodontal component",
             "level": "L5"
@@ -11820,6 +11923,7 @@
       "related_drugs": [
         "ambrisentan",
         "atosiban",
+        "atosiban-as-acetate",
         "bimatoprost",
         "iloprost",
         "latanoprost",
@@ -11836,6 +11940,12 @@
           }
         ],
         "atosiban": [
+          {
+            "name": "hypotrichosis simplex of the scalp",
+            "level": "L5"
+          }
+        ],
+        "atosiban-as-acetate": [
           {
             "name": "hypotrichosis simplex of the scalp",
             "level": "L5"
@@ -11899,10 +12009,10 @@
         "aprepitant",
         "bimatoprost",
         "cetrorelix",
+        "cetrorelix-as-acetate",
         "degarelix",
         "degarelix-acetate",
         "ganirelix",
-        "ganirelix-acetate",
         "ivabradine",
         "ivabradine-hydrochloride",
         "mexiletine",
@@ -11937,6 +12047,12 @@
             "level": "L5"
           }
         ],
+        "cetrorelix-as-acetate": [
+          {
+            "name": "syndrome with a Dandy-Walker malformation as major feature",
+            "level": "L5"
+          }
+        ],
         "degarelix": [
           {
             "name": "syndrome with a Dandy-Walker malformation as major feature",
@@ -11950,12 +12066,6 @@
           }
         ],
         "ganirelix": [
-          {
-            "name": "syndrome with a Dandy-Walker malformation as major feature",
-            "level": "L5"
-          }
-        ],
-        "ganirelix-acetate": [
           {
             "name": "syndrome with a Dandy-Walker malformation as major feature",
             "level": "L5"
@@ -13361,6 +13471,7 @@
         "atropine",
         "clopidogrel",
         "clopidogrel-as-besilate",
+        "clopidogrel-as-hydrochloride",
         "corifollitropin-alfa",
         "dexmedetomidine",
         "florbetaben-18f",
@@ -13402,6 +13513,12 @@
           }
         ],
         "clopidogrel-as-besilate": [
+          {
+            "name": "migraine disorder",
+            "level": "L5"
+          }
+        ],
+        "clopidogrel-as-hydrochloride": [
           {
             "name": "migraine disorder",
             "level": "L5"
@@ -13738,10 +13855,10 @@
         "aprepitant",
         "bimatoprost",
         "cetrorelix",
+        "cetrorelix-as-acetate",
         "degarelix",
         "degarelix-acetate",
         "ganirelix",
-        "ganirelix-acetate",
         "indacaterol",
         "indacaterol-acetate",
         "ivabradine",
@@ -13773,6 +13890,12 @@
             "level": "L5"
           }
         ],
+        "cetrorelix-as-acetate": [
+          {
+            "name": "Ambras type hypertrichosis universalis congenita",
+            "level": "L5"
+          }
+        ],
         "degarelix": [
           {
             "name": "Ambras type hypertrichosis universalis congenita",
@@ -13786,12 +13909,6 @@
           }
         ],
         "ganirelix": [
-          {
-            "name": "Ambras type hypertrichosis universalis congenita",
-            "level": "L5"
-          }
-        ],
-        "ganirelix-acetate": [
           {
             "name": "Ambras type hypertrichosis universalis congenita",
             "level": "L5"
@@ -13877,6 +13994,7 @@
       "related_drugs": [
         "aprepitant",
         "bosentan",
+        "bosentan-as-monohydrate",
         "corifollitropin-alfa",
         "erdafitinib",
         "memantine",
@@ -13893,6 +14011,12 @@
           }
         ],
         "bosentan": [
+          {
+            "name": "kyphoscoliotic heart disease",
+            "level": "L5"
+          }
+        ],
+        "bosentan-as-monohydrate": [
           {
             "name": "kyphoscoliotic heart disease",
             "level": "L5"
@@ -13955,10 +14079,10 @@
         "aprepitant",
         "bimatoprost",
         "cetrorelix",
+        "cetrorelix-as-acetate",
         "degarelix",
         "degarelix-acetate",
         "ganirelix",
-        "ganirelix-acetate",
         "ivabradine",
         "ivabradine-hydrochloride",
         "mexiletine",
@@ -13986,6 +14110,12 @@
             "level": "L5"
           }
         ],
+        "cetrorelix-as-acetate": [
+          {
+            "name": "isolated genetic hair shaft abnormality",
+            "level": "L5"
+          }
+        ],
         "degarelix": [
           {
             "name": "isolated genetic hair shaft abnormality",
@@ -13999,12 +14129,6 @@
           }
         ],
         "ganirelix": [
-          {
-            "name": "isolated genetic hair shaft abnormality",
-            "level": "L5"
-          }
-        ],
-        "ganirelix-acetate": [
           {
             "name": "isolated genetic hair shaft abnormality",
             "level": "L5"
@@ -16159,6 +16283,7 @@
       },
       "related_drugs": [
         "atosiban",
+        "atosiban-as-acetate",
         "glutamic-acid",
         "tryptophan",
         "varenicline",
@@ -16168,6 +16293,12 @@
         "atosiban": [
           {
             "name": "primary hereditary glaucoma",
+            "level": "L5"
+          }
+        ],
+        "atosiban-as-acetate": [
+          {
+            "name": "Primary hereditary glaucoma",
             "level": "L5"
           }
         ],
@@ -16213,12 +16344,19 @@
       ],
       "related_drugs": [
         "atosiban",
+        "atosiban-as-acetate",
         "tryptophan",
         "varenicline",
         "ziconotide"
       ],
       "related_basis": {
         "atosiban": [
+          {
+            "name": "open-angle glaucoma",
+            "level": "L5"
+          }
+        ],
+        "atosiban-as-acetate": [
           {
             "name": "open-angle glaucoma",
             "level": "L5"
@@ -16255,6 +16393,7 @@
       },
       "related_drugs": [
         "atosiban",
+        "atosiban-as-acetate",
         "bimatoprost",
         "iloprost",
         "latanoprost",
@@ -16265,6 +16404,12 @@
       ],
       "related_basis": {
         "atosiban": [
+          {
+            "name": "congenital hypotrichosis milia",
+            "level": "L5"
+          }
+        ],
+        "atosiban-as-acetate": [
           {
             "name": "congenital hypotrichosis milia",
             "level": "L5"
@@ -16332,11 +16477,18 @@
       ],
       "related_drugs": [
         "atosiban",
+        "atosiban-as-acetate",
         "bimatoprost",
         "varenicline"
       ],
       "related_basis": {
         "atosiban": [
+          {
+            "name": "alopecia",
+            "level": "L5"
+          }
+        ],
+        "atosiban-as-acetate": [
           {
             "name": "alopecia",
             "level": "L5"
@@ -16367,10 +16519,17 @@
       },
       "related_drugs": [
         "atosiban",
+        "atosiban-as-acetate",
         "travoprost"
       ],
       "related_basis": {
         "atosiban": [
+          {
+            "name": "vascular disease",
+            "level": "L5"
+          }
+        ],
+        "atosiban-as-acetate": [
           {
             "name": "vascular disease",
             "level": "L5"
@@ -16395,12 +16554,19 @@
       },
       "related_drugs": [
         "atosiban",
+        "atosiban-as-acetate",
         "bimatoprost",
         "iloprost",
         "varenicline"
       ],
       "related_basis": {
         "atosiban": [
+          {
+            "name": "diffuse alopecia areata",
+            "level": "L5"
+          }
+        ],
+        "atosiban-as-acetate": [
           {
             "name": "diffuse alopecia areata",
             "level": "L5"
@@ -16437,11 +16603,18 @@
       },
       "related_drugs": [
         "atosiban",
+        "atosiban-as-acetate",
         "latanoprost",
         "travoprost"
       ],
       "related_basis": {
         "atosiban": [
+          {
+            "name": "arterial thoracic outlet syndrome",
+            "level": "L5"
+          }
+        ],
+        "atosiban-as-acetate": [
           {
             "name": "arterial thoracic outlet syndrome",
             "level": "L5"
@@ -16479,11 +16652,18 @@
       ],
       "related_drugs": [
         "atosiban",
+        "atosiban-as-acetate",
         "latanoprost",
         "travoprost"
       ],
       "related_basis": {
         "atosiban": [
+          {
+            "name": "venous thoracic outlet syndrome",
+            "level": "L5"
+          }
+        ],
+        "atosiban-as-acetate": [
           {
             "name": "venous thoracic outlet syndrome",
             "level": "L5"
@@ -16514,11 +16694,18 @@
       },
       "related_drugs": [
         "atosiban",
+        "atosiban-as-acetate",
         "latanoprost",
         "travoprost"
       ],
       "related_basis": {
         "atosiban": [
+          {
+            "name": "visceral calciphylaxis",
+            "level": "L5"
+          }
+        ],
+        "atosiban-as-acetate": [
           {
             "name": "visceral calciphylaxis",
             "level": "L5"
@@ -16556,6 +16743,7 @@
         "atropine",
         "clopidogrel",
         "clopidogrel-as-besilate",
+        "clopidogrel-as-hydrochloride",
         "corifollitropin-alfa",
         "dexmedetomidine",
         "florbetaben-18f",
@@ -16592,6 +16780,12 @@
           }
         ],
         "clopidogrel-as-besilate": [
+          {
+            "name": "Migraine with brainstem aura",
+            "level": "L5"
+          }
+        ],
+        "clopidogrel-as-hydrochloride": [
           {
             "name": "Migraine with brainstem aura",
             "level": "L5"
@@ -17875,6 +18069,7 @@
         "azathioprine",
         "clopidogrel",
         "clopidogrel-as-besilate",
+        "clopidogrel-as-hydrochloride",
         "daptomycin"
       ],
       "related_basis": {
@@ -17891,6 +18086,12 @@
           }
         ],
         "clopidogrel-as-besilate": [
+          {
+            "name": "osteoarthritis",
+            "level": "L5"
+          }
+        ],
+        "clopidogrel-as-hydrochloride": [
           {
             "name": "osteoarthritis",
             "level": "L5"
@@ -18440,6 +18641,7 @@
         "catumaxomab",
         "denosumab",
         "diroximel-fumarate",
+        "diroximel-fumarate-biib098",
         "dupilumab",
         "guselkumab",
         "lipegfilgrastim",
@@ -18482,6 +18684,12 @@
           }
         ],
         "diroximel-fumarate": [
+          {
+            "name": "severe nonproliferative diabetic retinopathy",
+            "level": "L5"
+          }
+        ],
+        "diroximel-fumarate-biib098": [
           {
             "name": "severe nonproliferative diabetic retinopathy",
             "level": "L5"
@@ -20102,10 +20310,12 @@
       },
       "related_drugs": [
         "bosentan",
+        "bosentan-as-monohydrate",
         "cabazitaxel",
         "cabotegravir",
         "clopidogrel",
         "clopidogrel-as-besilate",
+        "clopidogrel-as-hydrochloride",
         "daptomycin",
         "eptifibatide",
         "erdafitinib",
@@ -20121,6 +20331,12 @@
           {
             "name": "rheumatoid arthritis",
             "level": "L4"
+          }
+        ],
+        "bosentan-as-monohydrate": [
+          {
+            "name": "Rheumatoid arthritis",
+            "level": "L5"
           }
         ],
         "cabazitaxel": [
@@ -20142,6 +20358,12 @@
           }
         ],
         "clopidogrel-as-besilate": [
+          {
+            "name": "rheumatoid arthritis",
+            "level": "L5"
+          }
+        ],
+        "clopidogrel-as-hydrochloride": [
           {
             "name": "rheumatoid arthritis",
             "level": "L5"
@@ -20220,10 +20442,17 @@
         "local": []
       },
       "related_drugs": [
-        "bosentan"
+        "bosentan",
+        "bosentan-as-monohydrate"
       ],
       "related_basis": {
         "bosentan": [
+          {
+            "name": "pseudoxanthoma elasticum, forme fruste",
+            "level": "L5"
+          }
+        ],
+        "bosentan-as-monohydrate": [
           {
             "name": "pseudoxanthoma elasticum, forme fruste",
             "level": "L5"
@@ -20241,10 +20470,17 @@
         "local": []
       },
       "related_drugs": [
-        "bosentan"
+        "bosentan",
+        "bosentan-as-monohydrate"
       ],
       "related_basis": {
         "bosentan": [
+          {
+            "name": "elastoma",
+            "level": "L5"
+          }
+        ],
+        "bosentan-as-monohydrate": [
           {
             "name": "elastoma",
             "level": "L5"
@@ -20263,11 +20499,18 @@
       },
       "related_drugs": [
         "bosentan",
+        "bosentan-as-monohydrate",
         "daptomycin",
         "rivaroxaban"
       ],
       "related_basis": {
         "bosentan": [
+          {
+            "name": "gout",
+            "level": "L5"
+          }
+        ],
+        "bosentan-as-monohydrate": [
           {
             "name": "gout",
             "level": "L5"
@@ -22834,12 +23077,19 @@
         "local": []
       },
       "related_drugs": [
-        "caspofungin"
+        "caspofungin",
+        "caspofungin-as-acetate"
       ],
       "related_basis": {
         "caspofungin": [
           {
             "name": "gastrin secretion abnormality",
+            "level": "L5"
+          }
+        ],
+        "caspofungin-as-acetate": [
+          {
+            "name": "Gastrin secretion abnormality",
             "level": "L5"
           }
         ]
@@ -22863,6 +23113,7 @@
         "catumaxomab",
         "denosumab",
         "diroximel-fumarate",
+        "diroximel-fumarate-biib098",
         "glucarpidase",
         "guselkumab",
         "lipegfilgrastim",
@@ -22886,6 +23137,12 @@
           }
         ],
         "diroximel-fumarate": [
+          {
+            "name": "diabetic retinopathy",
+            "level": "L5"
+          }
+        ],
+        "diroximel-fumarate-biib098": [
           {
             "name": "diabetic retinopathy",
             "level": "L5"
@@ -23344,8 +23601,8 @@
       ],
       "related_drugs": [
         "cetrorelix",
-        "ganirelix",
-        "ganirelix-acetate"
+        "cetrorelix-as-acetate",
+        "ganirelix"
       ],
       "related_basis": {
         "cetrorelix": [
@@ -23354,13 +23611,13 @@
             "level": "L5"
           }
         ],
-        "ganirelix": [
+        "cetrorelix-as-acetate": [
           {
             "name": "persistent fetal circulation syndrome",
             "level": "L5"
           }
         ],
-        "ganirelix-acetate": [
+        "ganirelix": [
           {
             "name": "persistent fetal circulation syndrome",
             "level": "L5"
@@ -23379,15 +23636,21 @@
       },
       "related_drugs": [
         "cetrorelix",
+        "cetrorelix-as-acetate",
         "degarelix",
         "degarelix-acetate",
         "ganirelix",
-        "ganirelix-acetate",
         "silodosin",
         "tadalafil"
       ],
       "related_basis": {
         "cetrorelix": [
+          {
+            "name": "familial isolated trichomegaly",
+            "level": "L5"
+          }
+        ],
+        "cetrorelix-as-acetate": [
           {
             "name": "familial isolated trichomegaly",
             "level": "L5"
@@ -23406,12 +23669,6 @@
           }
         ],
         "ganirelix": [
-          {
-            "name": "familial isolated trichomegaly",
-            "level": "L5"
-          }
-        ],
-        "ganirelix-acetate": [
           {
             "name": "familial isolated trichomegaly",
             "level": "L5"
@@ -23442,13 +23699,19 @@
       },
       "related_drugs": [
         "cetrorelix",
+        "cetrorelix-as-acetate",
         "degarelix",
         "degarelix-acetate",
-        "ganirelix",
-        "ganirelix-acetate"
+        "ganirelix"
       ],
       "related_basis": {
         "cetrorelix": [
+          {
+            "name": "familial male-limited precocious puberty",
+            "level": "L5"
+          }
+        ],
+        "cetrorelix-as-acetate": [
           {
             "name": "familial male-limited precocious puberty",
             "level": "L5"
@@ -23467,12 +23730,6 @@
           }
         ],
         "ganirelix": [
-          {
-            "name": "familial male-limited precocious puberty",
-            "level": "L5"
-          }
-        ],
-        "ganirelix-acetate": [
           {
             "name": "familial male-limited precocious puberty",
             "level": "L5"
@@ -23491,8 +23748,8 @@
       },
       "related_drugs": [
         "cetrorelix",
-        "ganirelix",
-        "ganirelix-acetate"
+        "cetrorelix-as-acetate",
+        "ganirelix"
       ],
       "related_basis": {
         "cetrorelix": [
@@ -23501,13 +23758,13 @@
             "level": "L5"
           }
         ],
-        "ganirelix": [
+        "cetrorelix-as-acetate": [
           {
             "name": "aromatase excess syndrome",
             "level": "L5"
           }
         ],
-        "ganirelix-acetate": [
+        "ganirelix": [
           {
             "name": "aromatase excess syndrome",
             "level": "L5"
@@ -23526,13 +23783,19 @@
       },
       "related_drugs": [
         "cetrorelix",
+        "cetrorelix-as-acetate",
         "degarelix",
         "degarelix-acetate",
-        "ganirelix",
-        "ganirelix-acetate"
+        "ganirelix"
       ],
       "related_basis": {
         "cetrorelix": [
+          {
+            "name": "centra precocious puberty 1",
+            "level": "L5"
+          }
+        ],
+        "cetrorelix-as-acetate": [
           {
             "name": "centra precocious puberty 1",
             "level": "L5"
@@ -23551,12 +23814,6 @@
           }
         ],
         "ganirelix": [
-          {
-            "name": "centra precocious puberty 1",
-            "level": "L5"
-          }
-        ],
-        "ganirelix-acetate": [
           {
             "name": "centra precocious puberty 1",
             "level": "L5"
@@ -24666,6 +24923,7 @@
       "related_drugs": [
         "clopidogrel",
         "clopidogrel-as-besilate",
+        "clopidogrel-as-hydrochloride",
         "pregabalin"
       ],
       "related_basis": {
@@ -24676,6 +24934,12 @@
           }
         ],
         "clopidogrel-as-besilate": [
+          {
+            "name": "tendinitis",
+            "level": "L5"
+          }
+        ],
+        "clopidogrel-as-hydrochloride": [
           {
             "name": "tendinitis",
             "level": "L5"
@@ -24701,6 +24965,7 @@
       "related_drugs": [
         "clopidogrel",
         "clopidogrel-as-besilate",
+        "clopidogrel-as-hydrochloride",
         "pregabalin"
       ],
       "related_basis": {
@@ -24711,6 +24976,12 @@
           }
         ],
         "clopidogrel-as-besilate": [
+          {
+            "name": "idiopathic granulomatous myositis",
+            "level": "L5"
+          }
+        ],
+        "clopidogrel-as-hydrochloride": [
           {
             "name": "idiopathic granulomatous myositis",
             "level": "L5"
@@ -24736,6 +25007,7 @@
       "related_drugs": [
         "clopidogrel",
         "clopidogrel-as-besilate",
+        "clopidogrel-as-hydrochloride",
         "pregabalin"
       ],
       "related_basis": {
@@ -24746,6 +25018,12 @@
           }
         ],
         "clopidogrel-as-besilate": [
+          {
+            "name": "myositis fibrosa",
+            "level": "L5"
+          }
+        ],
+        "clopidogrel-as-hydrochloride": [
           {
             "name": "myositis fibrosa",
             "level": "L5"
@@ -25504,7 +25782,8 @@
       ],
       "related_drugs": [
         "dalbavancin",
-        "oritavancin"
+        "oritavancin",
+        "oritavancin-diphosphate"
       ],
       "related_basis": {
         "dalbavancin": [
@@ -25514,6 +25793,12 @@
           }
         ],
         "oritavancin": [
+          {
+            "name": "ophthalmic herpes zoster",
+            "level": "L5"
+          }
+        ],
+        "oritavancin-diphosphate": [
           {
             "name": "ophthalmic herpes zoster",
             "level": "L5"
@@ -27340,6 +27625,7 @@
       },
       "related_drugs": [
         "diroximel-fumarate",
+        "diroximel-fumarate-biib098",
         "glucarpidase",
         "methionine",
         "pegvaliase",
@@ -27352,6 +27638,12 @@
         "diroximel-fumarate": [
           {
             "name": "diabetic cataract",
+            "level": "L5"
+          }
+        ],
+        "diroximel-fumarate-biib098": [
+          {
+            "name": "Diabetic cataract",
             "level": "L5"
           }
         ],
@@ -27410,12 +27702,19 @@
       },
       "related_drugs": [
         "diroximel-fumarate",
+        "diroximel-fumarate-biib098",
         "glucarpidase",
         "methionine",
         "ranibizumab"
       ],
       "related_basis": {
         "diroximel-fumarate": [
+          {
+            "name": "craniostenosis cataract",
+            "level": "L5"
+          }
+        ],
+        "diroximel-fumarate-biib098": [
           {
             "name": "craniostenosis cataract",
             "level": "L5"
@@ -27452,12 +27751,19 @@
       },
       "related_drugs": [
         "diroximel-fumarate",
+        "diroximel-fumarate-biib098",
         "glucarpidase",
         "methionine",
         "ranibizumab"
       ],
       "related_basis": {
         "diroximel-fumarate": [
+          {
+            "name": "immature cataract",
+            "level": "L5"
+          }
+        ],
+        "diroximel-fumarate-biib098": [
           {
             "name": "immature cataract",
             "level": "L5"
@@ -27494,12 +27800,19 @@
       },
       "related_drugs": [
         "diroximel-fumarate",
+        "diroximel-fumarate-biib098",
         "glucarpidase",
         "methionine",
         "ranibizumab"
       ],
       "related_basis": {
         "diroximel-fumarate": [
+          {
+            "name": "nuclear senile cataract",
+            "level": "L5"
+          }
+        ],
+        "diroximel-fumarate-biib098": [
           {
             "name": "nuclear senile cataract",
             "level": "L5"
@@ -27536,12 +27849,19 @@
       },
       "related_drugs": [
         "diroximel-fumarate",
+        "diroximel-fumarate-biib098",
         "glucarpidase",
         "methionine",
         "ranibizumab"
       ],
       "related_basis": {
         "diroximel-fumarate": [
+          {
+            "name": "diabetes mellitus type 2 associated cataract",
+            "level": "L5"
+          }
+        ],
+        "diroximel-fumarate-biib098": [
           {
             "name": "diabetes mellitus type 2 associated cataract",
             "level": "L5"
@@ -27578,12 +27898,19 @@
       },
       "related_drugs": [
         "diroximel-fumarate",
+        "diroximel-fumarate-biib098",
         "glucarpidase",
         "methionine",
         "ranibizumab"
       ],
       "related_basis": {
         "diroximel-fumarate": [
+          {
+            "name": "tetanic cataract",
+            "level": "L5"
+          }
+        ],
+        "diroximel-fumarate-biib098": [
           {
             "name": "tetanic cataract",
             "level": "L5"
@@ -27620,12 +27947,19 @@
       },
       "related_drugs": [
         "diroximel-fumarate",
+        "diroximel-fumarate-biib098",
         "glucarpidase",
         "methionine",
         "ranibizumab"
       ],
       "related_basis": {
         "diroximel-fumarate": [
+          {
+            "name": "cortical cataract",
+            "level": "L5"
+          }
+        ],
+        "diroximel-fumarate-biib098": [
           {
             "name": "cortical cataract",
             "level": "L5"
@@ -27662,12 +27996,19 @@
       },
       "related_drugs": [
         "diroximel-fumarate",
+        "diroximel-fumarate-biib098",
         "glucarpidase",
         "methionine",
         "ranibizumab"
       ],
       "related_basis": {
         "diroximel-fumarate": [
+          {
+            "name": "mature cataract",
+            "level": "L5"
+          }
+        ],
+        "diroximel-fumarate-biib098": [
           {
             "name": "mature cataract",
             "level": "L5"
@@ -29407,6 +29748,7 @@
       },
       "original_drugs": [
         "caspofungin",
+        "caspofungin-as-acetate",
         "micafungin"
       ]
     },
@@ -31601,34 +31943,6 @@
         "fostamatinib": [
           {
             "name": "autosomal thrombocytopenia with normal platelets",
-            "level": "L5"
-          }
-        ]
-      },
-      "original_drugs": []
-    },
-    {
-      "name": "hypertrichosis",
-      "keywords": {
-        "en": [
-          "hypertrichosis"
-        ],
-        "local": [
-          "excessive hair growth",
-          "Ambras syndrome"
-        ]
-      },
-      "auto_terms": [
-        "excessive hair growth",
-        "Ambras syndrome"
-      ],
-      "related_drugs": [
-        "ganirelix-acetate"
-      ],
-      "related_basis": {
-        "ganirelix-acetate": [
-          {
-            "name": "Hypertrichosis (hypertrichosis (disease))",
             "level": "L5"
           }
         ]
@@ -36063,10 +36377,17 @@
         "local": []
       },
       "related_drugs": [
-        "oritavancin"
+        "oritavancin",
+        "oritavancin-diphosphate"
       ],
       "related_basis": {
         "oritavancin": [
+          {
+            "name": "Bacteroidaceae infectious disease",
+            "level": "L5"
+          }
+        ],
+        "oritavancin-diphosphate": [
           {
             "name": "Bacteroidaceae infectious disease",
             "level": "L5"
@@ -36091,10 +36412,17 @@
         "mycoplasma pneumonia"
       ],
       "related_drugs": [
-        "oritavancin"
+        "oritavancin",
+        "oritavancin-diphosphate"
       ],
       "related_basis": {
         "oritavancin": [
+          {
+            "name": "Mycoplasma pneumoniae pneumonia",
+            "level": "L5"
+          }
+        ],
+        "oritavancin-diphosphate": [
           {
             "name": "Mycoplasma pneumoniae pneumonia",
             "level": "L5"
@@ -40336,6 +40664,6 @@
     }
   },
   "category_max_level": 4,
-  "indication_count": 865,
+  "indication_count": 864,
   "links_note": "related_drugs＝預測適應症對上（related_basis 記是哪個預測）；original_drugs＝原適應症含此詞，不是預測。由 scripts/news_links.py 依 search-index.json 重算。"
 }

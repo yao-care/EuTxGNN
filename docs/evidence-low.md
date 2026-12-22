@@ -4,7 +4,7 @@ title: AI Predictions (L5)
 parent: Drug Reports
 nav_order: 3
 has_children: true
-description: "407 medicines at evidence level L5 on this site (European Union), e.g. Denosumab, Metformin, Metformin Hydrochloride, with the main predicted new indication, local EMA central authorisations and review-log entries for each."
+description: "413 medicines at evidence level L5 on this site (European Union), e.g. Denosumab, Metformin, Metformin Hydrochloride, with the main predicted new indication, local EMA central authorisations and review-log entries for each."
 permalink: /evidence-low/
 ---
 

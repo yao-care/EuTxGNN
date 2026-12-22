@@ -2,9 +2,9 @@
 layout: default
 title: Tazobactam Sodium
 parent: Known Uses Only (No New Predictions)
-nav_order: 624
+nav_order: 631
 drugbank_id: DB01606
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Tazobactam Sodium: known uses and market status in the European Union; currently no new candidate indication"
 predicted_indications: []
 indication_count: 0
@@ -46,8 +46,6 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 
 ## EU Market Information
 
-The data record one valid EU authorisation involving tazobactam, for the combination product **Zerbaxa** (Merck Sharp & Dohme B.V.). Its authorisation status applies to the combination and not to tazobactam used on its own.
-
 <!-- licenses:begin -->
 
 | Authorization Number | Product Name | Active Substance | Status |
@@ -55,10 +53,6 @@ The data record one valid EU authorisation involving tazobactam, for the combina
 | EMEA/H/C/003772 | Zerbaxa | ceftolozane sulfate; tazobactam sodium | Valid |
 
 <!-- licenses:end -->
-
-## Safety Considerations
-
-Please refer to the SmPC for safety information.
 
 ## Disclaimer
 

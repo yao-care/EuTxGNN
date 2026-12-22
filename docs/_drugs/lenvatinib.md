@@ -148,6 +148,8 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data for the drug are not otherwise available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lenvima (lenvatinib) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f4bedd21-efde-44c6-9d9c-b48b78d7ed1e) |
 | 2026-12-01 | “Both authorizations are currently valid” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-22 | "Detailed mechanism-of-action data for lenvatinib was not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: 報告重產後原句已不在頁面；同頁已有附出處的作用機轉; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [ChEMBL CHEMBL2105704 (lenvatinib mesylate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2105704) |
+| 2026-12-22 | "Detailed mechanism-of-action data for lenvatinib was not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: 報告重產後原句已不在頁面；同頁已有附出處的作用機轉; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [ChEMBL CHEMBL2105704 (lenvatinib mesylate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2105704) |
 
 <!-- review:end log -->
 

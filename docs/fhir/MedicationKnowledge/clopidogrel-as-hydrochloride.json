@@ -1,0 +1,40 @@
+{
+  "resourceType": "MedicationKnowledge",
+  "id": "clopidogrel-as-hydrochloride",
+  "meta": {
+    "lastUpdated": "2026-07-26T10:06:07Z"
+  },
+  "status": "active",
+  "code": {
+    "coding": [
+      {
+        "system": "https://www.drugbank.ca/drugs",
+        "code": "DB00758",
+        "display": "CLOPIDOGREL AS HYDROCHLORIDE"
+      },
+      {
+        "system": "https://eutxgnn.yao.care/drugs",
+        "code": "clopidogrel-as-hydrochloride",
+        "display": "Clopidogrel As Hydrochloride"
+      }
+    ],
+    "text": "Clopidogrel As Hydrochloride"
+  },
+  "intendedJurisdiction": [
+    {
+      "coding": [
+        {
+          "system": "urn:iso:std:iso:3166",
+          "code": "EU",
+          "display": "European Union"
+        }
+      ]
+    }
+  ],
+  "extension": [
+    {
+      "url": "https://eutxgnn.yao.care/fhir/StructureDefinition/evidence-level",
+      "valueCode": "L5"
+    }
+  ]
+}

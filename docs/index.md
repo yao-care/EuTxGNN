@@ -2,7 +2,7 @@
 layout: default
 title: Drug Repurposing Reports
 nav_order: 1
-description: "AI-powered drug repurposing predictions for 599 EMA-approved drugs. TxGNN model identifies potential new therapeutic uses with evidence-based validation."
+description: "AI-powered drug repurposing predictions for 607 EMA-approved drugs. TxGNN model identifies potential new therapeutic uses with evidence-based validation."
 last_modified_at: 2026-11-04
 permalink: /
 ---

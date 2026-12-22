@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-22",
-  "total_count": 599,
+  "total_count": 607,
   "source": "EuTxGNN",
   "drugs": [
     {
@@ -454,6 +454,16 @@
       "url": "/drugs/atosiban/"
     },
     {
+      "slug": "atosiban-as-acetate",
+      "name": "Atosiban As Acetate",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/atosiban-as-acetate/"
+    },
+    {
       "slug": "atropine",
       "name": "Atropine",
       "evidence_level": "L5",
@@ -722,6 +732,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/bosentan/"
+    },
+    {
+      "slug": "bosentan-as-monohydrate",
+      "name": "Bosentan As Monohydrate",
+      "evidence_level": "L5",
+      "indication_count": 8,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/bosentan-as-monohydrate/"
     },
     {
       "slug": "bosutinib",
@@ -1044,6 +1064,16 @@
       "url": "/drugs/caspofungin/"
     },
     {
+      "slug": "caspofungin-as-acetate",
+      "name": "Caspofungin As Acetate",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/caspofungin-as-acetate/"
+    },
+    {
       "slug": "catridecacog",
       "name": "Catridecacog",
       "evidence_level": "L5",
@@ -1154,6 +1184,16 @@
       "url": "/drugs/cetrorelix/"
     },
     {
+      "slug": "cetrorelix-as-acetate",
+      "name": "Cetrorelix As Acetate",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/cetrorelix-as-acetate/"
+    },
+    {
       "slug": "cetuximab",
       "name": "Cetuximab",
       "evidence_level": "L5",
@@ -1262,6 +1302,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/clopidogrel-as-besilate/"
+    },
+    {
+      "slug": "clopidogrel-as-hydrochloride",
+      "name": "Clopidogrel As Hydrochloride",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/clopidogrel-as-hydrochloride/"
     },
     {
       "slug": "cobicistat",
@@ -1612,6 +1662,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/diroximel-fumarate/"
+    },
+    {
+      "slug": "diroximel-fumarate-biib098",
+      "name": "Diroximel Fumarate Biib098",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/diroximel-fumarate-biib098/"
     },
     {
       "slug": "docetaxel",
@@ -2412,16 +2472,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/ganirelix/"
-    },
-    {
-      "slug": "ganirelix-acetate",
-      "name": "Ganirelix Acetate",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/ganirelix-acetate/"
     },
     {
       "slug": "gefitinib",
@@ -3984,6 +4034,16 @@
       "url": "/drugs/oritavancin/"
     },
     {
+      "slug": "oritavancin-diphosphate",
+      "name": "Oritavancin Diphosphate",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/oritavancin-diphosphate/"
+    },
+    {
       "slug": "orlistat",
       "name": "Orlistat",
       "evidence_level": "L5",
@@ -5352,6 +5412,26 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/tenofovir-disoproxil-maleate/"
+    },
+    {
+      "slug": "tenofovir-disoproxil-phosphate",
+      "name": "Tenofovir Disoproxil Phosphate",
+      "evidence_level": "N/A",
+      "indication_count": 0,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/tenofovir-disoproxil-phosphate/"
+    },
+    {
+      "slug": "tenofovir-disoproxil-succinate",
+      "name": "Tenofovir Disoproxil Succinate",
+      "evidence_level": "N/A",
+      "indication_count": 0,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/tenofovir-disoproxil-succinate/"
     },
     {
       "slug": "teprotumumab",

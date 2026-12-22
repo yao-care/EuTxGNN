@@ -1,0 +1,40 @@
+{
+  "resourceType": "MedicationKnowledge",
+  "id": "diroximel-fumarate-biib098",
+  "meta": {
+    "lastUpdated": "2026-07-26T10:06:07Z"
+  },
+  "status": "active",
+  "code": {
+    "coding": [
+      {
+        "system": "https://www.drugbank.ca/drugs",
+        "code": "DB14783",
+        "display": "DIROXIMEL FUMARATE BIIB098"
+      },
+      {
+        "system": "https://eutxgnn.yao.care/drugs",
+        "code": "diroximel-fumarate-biib098",
+        "display": "Diroximel Fumarate Biib098"
+      }
+    ],
+    "text": "Diroximel Fumarate Biib098"
+  },
+  "intendedJurisdiction": [
+    {
+      "coding": [
+        {
+          "system": "urn:iso:std:iso:3166",
+          "code": "EU",
+          "display": "European Union"
+        }
+      ]
+    }
+  ],
+  "extension": [
+    {
+      "url": "https://eutxgnn.yao.care/fhir/StructureDefinition/evidence-level",
+      "valueCode": "L5"
+    }
+  ]
+}

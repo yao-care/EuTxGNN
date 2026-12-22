@@ -2,13 +2,14 @@
 layout: default
 title: Ganirelix
 parent: AI Predictions (L5)
-nav_order: 279
+nav_order: 299
 evidence_level: L5
 indication_count: 10
+drugbank_id: DB06785
 monitor_inn: "Ganirelix"
 predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "familial male-limited precocious puberty", "persistent fetal circulation syndrome", "aromatase excess syndrome", "centra precocious puberty 1", "familial isolated trichomegaly"]
-last_modified_at: 2026-11-24
-description: "Ganirelix: predicted new indication hypertrichosis (disease) (evidence level L5). Approved use: Prevention of premature luteinising hormone (LH) surges in women unde…"
+last_modified_at: 2026-12-23
+description: "Ganirelix: predicted new indication Hypertrichosis (disease) (evidence level L5). Approved use: The prevention of premature luteinising-hormone surges in women under…"
 ---
 
 # Ganirelix
@@ -33,7 +34,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Ganirelix: GnRH receptor antagonist → hypertrichosis (disease)
+## Ganirelix: Hypertrichosis (disease)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -45,8 +46,8 @@ The TxGNN model predicts it may be relevant for **hypertrichosis (disease)**, bu
 
 | Item | Content |
 |------|------|
-| Original Indication | Prevention of premature luteinising hormone (LH) surges in women undergoing controlled ovarian hyperstimulation (COH) for assisted reproduction techniques (ART).; The prevention of premature luteinising-hormone surges in women undergoing controlled ovarian hyperstimulation for assisted reproduction  |
-| Predicted New Indication | hypertrichosis (disease) |
+| Original Indication | The prevention of premature luteinising-hormone surges in women undergoing controlled ovarian hyperstimulation for assisted reproduction techniques. In clinical studies, Orgalutran was used with recombinant human follicle-stimulating hormone or corifollitropin alfa, the sustained follicle stimulant. |
+| Predicted New Indication | Hypertrichosis (disease) |
 | TxGNN Prediction Score | 0.9998 |
 | Evidence Level | L5 |
 | EU Market Status | Marketed (valid licences: 2 of 2) |

@@ -1,0 +1,40 @@
+{
+  "resourceType": "MedicationKnowledge",
+  "id": "cetrorelix-as-acetate",
+  "meta": {
+    "lastUpdated": "2026-07-26T10:06:07Z"
+  },
+  "status": "active",
+  "code": {
+    "coding": [
+      {
+        "system": "https://www.drugbank.ca/drugs",
+        "code": "DB00050",
+        "display": "CETRORELIX AS ACETATE"
+      },
+      {
+        "system": "https://eutxgnn.yao.care/drugs",
+        "code": "cetrorelix-as-acetate",
+        "display": "Cetrorelix As Acetate"
+      }
+    ],
+    "text": "Cetrorelix As Acetate"
+  },
+  "intendedJurisdiction": [
+    {
+      "coding": [
+        {
+          "system": "urn:iso:std:iso:3166",
+          "code": "EU",
+          "display": "European Union"
+        }
+      ]
+    }
+  ],
+  "extension": [
+    {
+      "url": "https://eutxgnn.yao.care/fhir/StructureDefinition/evidence-level",
+      "valueCode": "L5"
+    }
+  ]
+}
