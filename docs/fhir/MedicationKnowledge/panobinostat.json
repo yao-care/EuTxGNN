@@ -9,8 +9,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca/drugs",
-        "code": "panobinostat",
-        "display": "DB06603"
+        "code": "DB06603",
+        "display": "Panobinostat"
       }
     ],
     "text": "panobinostat"

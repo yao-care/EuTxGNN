@@ -9,8 +9,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca/drugs",
-        "code": "tryptophan",
-        "display": "DB00150"
+        "code": "DB00150",
+        "display": "Tryptophan"
       }
     ],
     "text": "tryptophan"

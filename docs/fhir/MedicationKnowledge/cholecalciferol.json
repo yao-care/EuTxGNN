@@ -9,8 +9,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca/drugs",
-        "code": "cholecalciferol",
-        "display": "DB00169"
+        "code": "DB00169",
+        "display": "Cholecalciferol"
       }
     ],
     "text": "cholecalciferol"

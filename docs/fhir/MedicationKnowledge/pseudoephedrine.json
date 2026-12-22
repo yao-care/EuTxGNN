@@ -9,8 +9,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca/drugs",
-        "code": "pseudoephedrine",
-        "display": "DB00852"
+        "code": "DB00852",
+        "display": "Pseudoephedrine"
       }
     ],
     "text": "pseudoephedrine"

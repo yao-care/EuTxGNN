@@ -10,12 +10,12 @@
       {
         "system": "https://www.drugbank.ca/drugs",
         "code": "DB01597",
-        "display": "ABACAVIR"
+        "display": "CILASTATIN SODIUM"
       },
       {
         "system": "https://eutxgnn.yao.care/drugs",
         "code": "cilastatin-sodium",
-        "display": "Ziagen"
+        "display": "Cilastatin Sodium"
       }
     ],
     "text": "Cilastatin Sodium"
@@ -31,14 +31,7 @@
       ]
     }
   ],
-  "synonym": [
-    "Ziagen"
-  ],
   "extension": [
-    {
-      "url": "https://eutxgnn.yao.care/fhir/StructureDefinition/ema-product-number",
-      "valueString": "EMEA/H/C/000252"
-    },
     {
       "url": "https://eutxgnn.yao.care/fhir/StructureDefinition/evidence-level",
       "valueCode": "L3"

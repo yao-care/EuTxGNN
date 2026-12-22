@@ -10,12 +10,12 @@
       {
         "system": "https://www.drugbank.ca/drugs",
         "code": "DB01367",
-        "display": "ABACAVIR"
+        "display": "RASAGILINE TARTRATE"
       },
       {
         "system": "https://eutxgnn.yao.care/drugs",
         "code": "rasagiline-tartrate",
-        "display": "Ziagen"
+        "display": "Rasagiline Tartrate"
       }
     ],
     "text": "Rasagiline Tartrate"
@@ -31,14 +31,7 @@
       ]
     }
   ],
-  "synonym": [
-    "Ziagen"
-  ],
   "extension": [
-    {
-      "url": "https://eutxgnn.yao.care/fhir/StructureDefinition/ema-product-number",
-      "valueString": "EMEA/H/C/000252"
-    },
     {
       "url": "https://eutxgnn.yao.care/fhir/StructureDefinition/evidence-level",
       "valueCode": "L5"

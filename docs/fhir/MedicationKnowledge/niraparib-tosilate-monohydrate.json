@@ -10,12 +10,12 @@
       {
         "system": "https://www.drugbank.ca/drugs",
         "code": "DB11793",
-        "display": "ABACAVIR"
+        "display": "NIRAPARIB TOSILATE MONOHYDRATE"
       },
       {
         "system": "https://eutxgnn.yao.care/drugs",
         "code": "niraparib-tosilate-monohydrate",
-        "display": "Ziagen"
+        "display": "Niraparib Tosilate Monohydrate"
       }
     ],
     "text": "Niraparib Tosilate Monohydrate"
@@ -31,14 +31,7 @@
       ]
     }
   ],
-  "synonym": [
-    "Ziagen"
-  ],
   "extension": [
-    {
-      "url": "https://eutxgnn.yao.care/fhir/StructureDefinition/ema-product-number",
-      "valueString": "EMEA/H/C/000252"
-    },
     {
       "url": "https://eutxgnn.yao.care/fhir/StructureDefinition/evidence-level",
       "valueCode": "L5"

@@ -9,8 +9,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca/drugs",
-        "code": "histidine",
-        "display": "DB00117"
+        "code": "DB00117",
+        "display": "Histidine"
       }
     ],
     "text": "histidine"

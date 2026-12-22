@@ -9,8 +9,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca/drugs",
-        "code": "phenylalanine",
-        "display": "DB00120"
+        "code": "DB00120",
+        "display": "Phenylalanine"
       }
     ],
     "text": "phenylalanine"

@@ -9,8 +9,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca/drugs",
-        "code": "remimazolam",
-        "display": "DB12404"
+        "code": "DB12404",
+        "display": "Remimazolam"
       }
     ],
     "text": "remimazolam"

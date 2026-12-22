@@ -9,8 +9,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca/drugs",
-        "code": "threonine",
-        "display": "DB00156"
+        "code": "DB00156",
+        "display": "Threonine"
       }
     ],
     "text": "threonine"

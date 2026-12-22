@@ -10,12 +10,12 @@
       {
         "system": "https://www.drugbank.ca/drugs",
         "code": "DB08930",
-        "display": "ABACAVIR"
+        "display": "DOLUTEGRAVIR SODIUM"
       },
       {
         "system": "https://eutxgnn.yao.care/drugs",
         "code": "dolutegravir-sodium",
-        "display": "Ziagen"
+        "display": "Dolutegravir Sodium"
       }
     ],
     "text": "Dolutegravir Sodium"
@@ -31,14 +31,7 @@
       ]
     }
   ],
-  "synonym": [
-    "Ziagen"
-  ],
   "extension": [
-    {
-      "url": "https://eutxgnn.yao.care/fhir/StructureDefinition/ema-product-number",
-      "valueString": "EMEA/H/C/000252"
-    },
     {
       "url": "https://eutxgnn.yao.care/fhir/StructureDefinition/evidence-level",
       "valueCode": "L5"

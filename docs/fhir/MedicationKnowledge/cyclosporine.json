@@ -9,8 +9,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca/drugs",
-        "code": "cyclosporine",
-        "display": "DB00091"
+        "code": "DB00091",
+        "display": "Cyclosporine"
       }
     ],
     "text": "cyclosporine"

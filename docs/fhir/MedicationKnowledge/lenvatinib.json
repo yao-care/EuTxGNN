@@ -9,8 +9,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca/drugs",
-        "code": "lenvatinib",
-        "display": "DB09078"
+        "code": "DB09078",
+        "display": "Lenvatinib"
       }
     ],
     "text": "lenvatinib"

@@ -9,8 +9,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca/drugs",
-        "code": "alanine",
-        "display": "DB00160"
+        "code": "DB00160",
+        "display": "Alanine"
       }
     ],
     "text": "alanine"

@@ -9,8 +9,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca/drugs",
-        "code": "salmeterol",
-        "display": "DB00938"
+        "code": "DB00938",
+        "display": "Salmeterol"
       }
     ],
     "text": "salmeterol"

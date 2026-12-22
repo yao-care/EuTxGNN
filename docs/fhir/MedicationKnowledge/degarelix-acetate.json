@@ -10,12 +10,12 @@
       {
         "system": "https://www.drugbank.ca/drugs",
         "code": "DB06699",
-        "display": "ABACAVIR"
+        "display": "DEGARELIX ACETATE"
       },
       {
         "system": "https://eutxgnn.yao.care/drugs",
         "code": "degarelix-acetate",
-        "display": "Ziagen"
+        "display": "Degarelix Acetate"
       }
     ],
     "text": "Degarelix Acetate"
@@ -31,14 +31,7 @@
       ]
     }
   ],
-  "synonym": [
-    "Ziagen"
-  ],
   "extension": [
-    {
-      "url": "https://eutxgnn.yao.care/fhir/StructureDefinition/ema-product-number",
-      "valueString": "EMEA/H/C/000252"
-    },
     {
       "url": "https://eutxgnn.yao.care/fhir/StructureDefinition/evidence-level",
       "valueCode": "L5"

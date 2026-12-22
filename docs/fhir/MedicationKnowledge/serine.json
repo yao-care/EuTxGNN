@@ -9,8 +9,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca/drugs",
-        "code": "serine",
-        "display": "DB00133"
+        "code": "DB00133",
+        "display": "Serine"
       }
     ],
     "text": "serine"

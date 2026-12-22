@@ -10,12 +10,12 @@
       {
         "system": "https://www.drugbank.ca/drugs",
         "code": "DB00201",
-        "display": "ABACAVIR"
+        "display": "CAFFEINE CITRATE"
       },
       {
         "system": "https://eutxgnn.yao.care/drugs",
         "code": "caffeine-citrate",
-        "display": "Ziagen"
+        "display": "Caffeine Citrate"
       }
     ],
     "text": "Caffeine Citrate"
@@ -31,14 +31,7 @@
       ]
     }
   ],
-  "synonym": [
-    "Ziagen"
-  ],
   "extension": [
-    {
-      "url": "https://eutxgnn.yao.care/fhir/StructureDefinition/ema-product-number",
-      "valueString": "EMEA/H/C/000252"
-    },
     {
       "url": "https://eutxgnn.yao.care/fhir/StructureDefinition/evidence-level",
       "valueCode": "L5"

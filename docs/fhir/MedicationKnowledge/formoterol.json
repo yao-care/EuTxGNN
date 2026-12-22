@@ -9,8 +9,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca/drugs",
-        "code": "formoterol",
-        "display": "DB00983"
+        "code": "DB00983",
+        "display": "Formoterol"
       }
     ],
     "text": "formoterol"

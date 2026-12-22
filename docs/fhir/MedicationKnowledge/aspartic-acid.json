@@ -9,8 +9,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca/drugs",
-        "code": "aspartic-acid",
-        "display": "DB00128"
+        "code": "DB00128",
+        "display": "Aspartic Acid"
       }
     ],
     "text": "aspartic acid"

@@ -9,8 +9,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca/drugs",
-        "code": "glycine",
-        "display": "DB00145"
+        "code": "DB00145",
+        "display": "Glycine"
       }
     ],
     "text": "glycine"

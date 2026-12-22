@@ -9,8 +9,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca/drugs",
-        "code": "glutamic-acid",
-        "display": "DB00142"
+        "code": "DB00142",
+        "display": "Glutamic Acid"
       }
     ],
     "text": "glutamic acid"

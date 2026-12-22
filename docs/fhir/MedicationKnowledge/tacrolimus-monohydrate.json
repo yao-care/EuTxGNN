@@ -10,12 +10,12 @@
       {
         "system": "https://www.drugbank.ca/drugs",
         "code": "DB00864",
-        "display": "ABACAVIR"
+        "display": "TACROLIMUS MONOHYDRATE"
       },
       {
         "system": "https://eutxgnn.yao.care/drugs",
         "code": "tacrolimus-monohydrate",
-        "display": "Ziagen"
+        "display": "Tacrolimus Monohydrate"
       }
     ],
     "text": "Tacrolimus Monohydrate"
@@ -31,14 +31,7 @@
       ]
     }
   ],
-  "synonym": [
-    "Ziagen"
-  ],
   "extension": [
-    {
-      "url": "https://eutxgnn.yao.care/fhir/StructureDefinition/ema-product-number",
-      "valueString": "EMEA/H/C/000252"
-    },
     {
       "url": "https://eutxgnn.yao.care/fhir/StructureDefinition/evidence-level",
       "valueCode": "L1"

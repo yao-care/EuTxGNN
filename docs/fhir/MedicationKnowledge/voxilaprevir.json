@@ -9,8 +9,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca/drugs",
-        "code": "voxilaprevir",
-        "display": "DB12026"
+        "code": "DB12026",
+        "display": "Voxilaprevir"
       }
     ],
     "text": "voxilaprevir"

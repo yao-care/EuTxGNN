@@ -10,12 +10,12 @@
       {
         "system": "https://www.drugbank.ca/drugs",
         "code": "DB01043",
-        "display": "ABACAVIR"
+        "display": "MEMANTINE HYDROCHLORIDE"
       },
       {
         "system": "https://eutxgnn.yao.care/drugs",
         "code": "memantine-hydrochloride",
-        "display": "Ziagen"
+        "display": "Memantine Hydrochloride"
       }
     ],
     "text": "Memantine Hydrochloride"
@@ -31,14 +31,7 @@
       ]
     }
   ],
-  "synonym": [
-    "Ziagen"
-  ],
   "extension": [
-    {
-      "url": "https://eutxgnn.yao.care/fhir/StructureDefinition/ema-product-number",
-      "valueString": "EMEA/H/C/000252"
-    },
     {
       "url": "https://eutxgnn.yao.care/fhir/StructureDefinition/evidence-level",
       "valueCode": "L5"

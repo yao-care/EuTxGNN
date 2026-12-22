@@ -10,12 +10,12 @@
       {
         "system": "https://www.drugbank.ca/drugs",
         "code": "DB00261",
-        "display": "ABACAVIR"
+        "display": "ANAGRELIDE HYDROCHLORIDE"
       },
       {
         "system": "https://eutxgnn.yao.care/drugs",
         "code": "anagrelide-hydrochloride",
-        "display": "Ziagen"
+        "display": "Anagrelide Hydrochloride"
       }
     ],
     "text": "Anagrelide Hydrochloride"
@@ -31,14 +31,7 @@
       ]
     }
   ],
-  "synonym": [
-    "Ziagen"
-  ],
   "extension": [
-    {
-      "url": "https://eutxgnn.yao.care/fhir/StructureDefinition/ema-product-number",
-      "valueString": "EMEA/H/C/000252"
-    },
     {
       "url": "https://eutxgnn.yao.care/fhir/StructureDefinition/evidence-level",
       "valueCode": "L5"

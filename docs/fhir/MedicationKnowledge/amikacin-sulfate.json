@@ -10,12 +10,12 @@
       {
         "system": "https://www.drugbank.ca/drugs",
         "code": "DB00479",
-        "display": "ABACAVIR"
+        "display": "AMIKACIN SULFATE"
       },
       {
         "system": "https://eutxgnn.yao.care/drugs",
         "code": "amikacin-sulfate",
-        "display": "Ziagen"
+        "display": "Amikacin Sulfate"
       }
     ],
     "text": "Amikacin Sulfate"
@@ -31,14 +31,7 @@
       ]
     }
   ],
-  "synonym": [
-    "Ziagen"
-  ],
   "extension": [
-    {
-      "url": "https://eutxgnn.yao.care/fhir/StructureDefinition/ema-product-number",
-      "valueString": "EMEA/H/C/000252"
-    },
     {
       "url": "https://eutxgnn.yao.care/fhir/StructureDefinition/evidence-level",
       "valueCode": "L5"

@@ -9,8 +9,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca/drugs",
-        "code": "tyrosine",
-        "display": "DB00135"
+        "code": "DB00135",
+        "display": "Tyrosine"
       }
     ],
     "text": "tyrosine"

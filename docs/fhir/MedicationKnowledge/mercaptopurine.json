@@ -9,8 +9,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca/drugs",
-        "code": "mercaptopurine",
-        "display": "DB01033"
+        "code": "DB01033",
+        "display": "Mercaptopurine"
       }
     ],
     "text": "mercaptopurine"
