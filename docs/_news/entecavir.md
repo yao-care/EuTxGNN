@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Entecavir. 9 predicted indications."
 permalink: /news/entecavir/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Entecavir News
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Entecavir with the latest he
 <span class="news-basis">Link: “hépatite” → original (approved) indication</span>
 
 Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi8wFBVV95cUxORzhJX1dPUHpnamVqSF95dFdWNkluUVpXQ2xvM01aX0h6a1VrS1NzN2RUalFsVG5qVnRhRU5JM2JKdEdlVHpqN0xRTGlqLUhNMTNSV3NXeEZvQ2N5cUcxSm5ZUFpfQ2lvRHNmWlo4RG1ySUtZVVNzeERYanhsaV9lWl8zZXBJZmpBQjdna1Fzak0yOHpHRzdoWDYySno4VTZpaDBBdkhIRUdNV3A5RElxSmUxdFRZS2tMSHRIN1AtNmZhV2lNaEtxYzJzeWVoWGJtUnJTVW5nS2E5T1lhQ0dja0lmTTVZMXFvWng3MHVOZVptaG8?oc=5)
+
+---
+
+### [El tratamiento precoz de la hepatitis delta podría reducir un 45% la mortalidad asociada a la enfermedad - IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxNaDlDbnhFRHo3SUlEVm9LaHE4eWE0a3FhZjJlaUV2WFlvbGVRemRQQVB6UGJWVmc5enFuVmxSekNubXZXYWlqUUFrUkEwWkdtSEpHREJxMVNaVUNmZ2p3REd3ZmpfdGpqODh5R1FWV1BxQXhZTGY1NzFZU252ZmVyeTI4akpab3g4NjZOR3NySHJxbWNLREFvOXRFckdpZERabXA5R29FSElmbkc1R2dxOVNoNk9sZ0RhZnIzZG5UY9IBugFBVV95cUxPdTJ6MHVMM3pmcGkyTHJpVnUwbWM4RHFrb3VWcFNpemxLcjJ3aGZPVHA5YkY5STFnNkRzcVRhWHZTaFRKUmZGbVZWQjh6UHRzSzRjaDI5ZnZYTWE0d29TeTAxSnk0TlBDS0lBSWpuN3FTa0tqMjVZQXFCUW5JdDNFaTZvTnhLREpHeS0tV2U0dllSbTFoSDhSTVRWaUl4WTZ4RVRrOHNSb0s3SGRjbjZwcEZBeUlocENFUVE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxNaDlDbnhFRHo3SUlEVm9LaHE4eWE0a3FhZjJlaUV2WFlvbGVRemRQQVB6UGJWVmc5enFuVmxSekNubXZXYWlqUUFrUkEwWkdtSEpHREJxMVNaVUNmZ2p3REd3ZmpfdGpqODh5R1FWV1BxQXhZTGY1NzFZU252ZmVyeTI4akpab3g4NjZOR3NySHJxbWNLREFvOXRFckdpZERabXA5R29FSElmbkc1R2dxOVNoNk9sZ0RhZnIzZG5UY9IBugFBVV95cUxPdTJ6MHVMM3pmcGkyTHJpVnUwbWM4RHFrb3VWcFNpemxLcjJ3aGZPVHA5YkY5STFnNkRzcVRhWHZTaFRKUmZGbVZWQjh6UHRzSzRjaDI5ZnZYTWE0d29TeTAxSnk0TlBDS0lBSWpuN3FTa0tqMjVZQXFCUW5JdDNFaTZvTnhLREpHeS0tV2U0dllSbTFoSDhSTVRWaUl4WTZ4RVRrOHNSb0s3SGRjbjZwcEZBeUlocENFUVE?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [www.info.gov.hk](https://news.google.com/rss/articles/CBMickFVX3lxTE5nb
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Times Now](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU1NMNU8tcWx4cUh3YzBCTE1kRms4emNBQ3ZCWXpSaGtFOWpRR3lud0FfT3JHaVBSMW5jYk1xS1RualhqWnAyN240NFcyWEdiUDR6enJINmpzWk9HMmRJUWtBYi14bDE2MENOeWJUSGtrX3liSmktaGJkTndWZ2xtME5jbVJfdmllV015dUVwM0dKVV85MXpvVDk2ajB0eVoxN2QxRmJUNjJRcnlEM3paQUdvaHVsYUZoTkdfYnRRRTlhX0M0MmZlbFhSeTNZamxlRWpZSS1XMWVHZ9IB3wFBVV95cUxPYThYYkFuUi1tYzNLQi1McDd1VHJwdGp1eGUxRnFvcm5FcmJyRUFTc25kSWJTWl9jdm5JNk9jZ25sS1BfZGpqdEd4eUlQU291d29CSVdXSWxLSUJ5c2w5WUZoektENlltSkUwaW9vb20wZHFRTkRnd1hOcUdjenA1bnVUcVAtQW9aYjdidVpkamJsX29yQnM5YVFtd2J1SGVIN0N3ZnF6QVpveVZhYXc1aEdqMGlmaGhSR19zbGQxNDhuT3ZfbDFuZlJNbWljVXNhQ3l4aFdWdDZLMDhyWFJN?oc=5)
-
----
-
-### [SAVVY SENIOR: Listen Up! Tips for Buying OTC Hearing Aids - Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
 
 ---
 

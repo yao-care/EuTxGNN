@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about hépatite (hepatitis). 50 articles, 6 related drugs."
 permalink: /news/hepatitis/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # hépatite (hepatitis) News
@@ -41,6 +41,14 @@ This page brings together the latest health news about “hépatite” and lists
 2026-12-21
 
 Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi8wFBVV95cUxORzhJX1dPUHpnamVqSF95dFdWNkluUVpXQ2xvM01aX0h6a1VrS1NzN2RUalFsVG5qVnRhRU5JM2JKdEdlVHpqN0xRTGlqLUhNMTNSV3NXeEZvQ2N5cUcxSm5ZUFpfQ2lvRHNmWlo4RG1ySUtZVVNzeERYanhsaV9lWl8zZXBJZmpBQjdna1Fzak0yOHpHRzdoWDYySno4VTZpaDBBdkhIRUdNV3A5RElxSmUxdFRZS2tMSHRIN1AtNmZhV2lNaEtxYzJzeWVoWGJtUnJTVW5nS2E5T1lhQ0dja0lmTTVZMXFvWng3MHVOZVptaG8?oc=5)
+
+---
+
+### [El tratamiento precoz de la hepatitis delta podría reducir un 45% la mortalidad asociada a la enfermedad - IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxNaDlDbnhFRHo3SUlEVm9LaHE4eWE0a3FhZjJlaUV2WFlvbGVRemRQQVB6UGJWVmc5enFuVmxSekNubXZXYWlqUUFrUkEwWkdtSEpHREJxMVNaVUNmZ2p3REd3ZmpfdGpqODh5R1FWV1BxQXhZTGY1NzFZU252ZmVyeTI4akpab3g4NjZOR3NySHJxbWNLREFvOXRFckdpZERabXA5R29FSElmbkc1R2dxOVNoNk9sZ0RhZnIzZG5UY9IBugFBVV95cUxPdTJ6MHVMM3pmcGkyTHJpVnUwbWM4RHFrb3VWcFNpemxLcjJ3aGZPVHA5YkY5STFnNkRzcVRhWHZTaFRKUmZGbVZWQjh6UHRzSzRjaDI5ZnZYTWE0d29TeTAxSnk0TlBDS0lBSWpuN3FTa0tqMjVZQXFCUW5JdDNFaTZvTnhLREpHeS0tV2U0dllSbTFoSDhSTVRWaUl4WTZ4RVRrOHNSb0s3SGRjbjZwcEZBeUlocENFUVE?oc=5)
+
+2026-12-21
+
+Source: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxNaDlDbnhFRHo3SUlEVm9LaHE4eWE0a3FhZjJlaUV2WFlvbGVRemRQQVB6UGJWVmc5enFuVmxSekNubXZXYWlqUUFrUkEwWkdtSEpHREJxMVNaVUNmZ2p3REd3ZmpfdGpqODh5R1FWV1BxQXhZTGY1NzFZU252ZmVyeTI4akpab3g4NjZOR3NySHJxbWNLREFvOXRFckdpZERabXA5R29FSElmbkc1R2dxOVNoNk9sZ0RhZnIzZG5UY9IBugFBVV95cUxPdTJ6MHVMM3pmcGkyTHJpVnUwbWM4RHFrb3VWcFNpemxLcjJ3aGZPVHA5YkY5STFnNkRzcVRhWHZTaFRKUmZGbVZWQjh6UHRzSzRjaDI5ZnZYTWE0d29TeTAxSnk0TlBDS0lBSWpuN3FTa0tqMjVZQXFCUW5JdDNFaTZvTnhLREpHeS0tV2U0dllSbTFoSDhSTVRWaUl4WTZ4RVRrOHNSb0s3SGRjbjZwcEZBeUlocENFUVE?oc=5)
 
 ---
 
@@ -425,14 +433,6 @@ Source: [Hep Treatment News](https://news.google.com/rss/articles/CBMilwFBVV95cU
 2026-12-01
 
 Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE93MDY5Q2h5dUxxYU1ST3A5TEt6emF5YmpyX3JtREtxRXBjUVYxbzdfbUF1OVJmbGZyLWlBR25td1l3ZnU3UnlNanRVZw?oc=5)
-
----
-
-### [Screening finds 351 new HIV and hepatitis cases](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SOU5UYnVpdXNNajEwekZfNWdERUlORmVSejlaSVk3dlhMZXJILWlJd3d3WEVra1VoUVhaS0FnaGRSQXo2WFFKY3A2OG1KTzFIXzRpcVBqNi12dV9YaEE?oc=5)
-
-2026-12-01
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SOU5UYnVpdXNNajEwekZfNWdERUlORmVSejlaSVk3dlhMZXJILWlJd3d3WEVra1VoUVhaS0FnaGRSQXo2WFFKY3A2OG1KTzFIXzRpcVBqNi12dV9YaEE?oc=5)
 
 ---
 

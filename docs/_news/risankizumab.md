@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Risankizumab. 10 predicted indications."
 permalink: /news/risankizumab/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Risankizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Risankizumab?">
-<strong>Risankizumab</strong> currently has <strong>40 news articles</strong>, with 10 predicted indications.
+<strong>Risankizumab</strong> currently has <strong>46 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ This page combines the AI-predicted indications for Risankizumab with the latest
 <p><a href="{{ '/drugs/risankizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (46)
+
+### [How to Protect Your Vision From Atopic Dermatitis Eye Complications - Yahoo News Singapore](https://news.google.com/rss/articles/CBMigwFBVV95cUxPTUYyY3o1cmYwTFlkLThmampqV2pDOEZiSlhva2w3UVZTLVhmWGtuUWpjdldQcENBM0Q0ZVdTSVIwdWZ4TlFaa1VSX3BwVTJNYzAwVTA5Mkh4enh0M1lKS3hoV24yakhjNnl5bV9ldlhVWlczanQ2akJ4V1o3OGFRNDhFbw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
+
+Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMigwFBVV95cUxPTUYyY3o1cmYwTFlkLThmampqV2pDOEZiSlhva2w3UVZTLVhmWGtuUWpjdldQcENBM0Q0ZVdTSVIwdWZ4TlFaa1VSX3BwVTJNYzAwVTA5Mkh4enh0M1lKS3hoV24yakhjNnl5bV9ldlhVWlczanQ2akJ4V1o3OGFRNDhFbw?oc=5)
+
+---
+
+### [Anxiety-Related Complaints in Adolescents With Atopic Dermatitis During the COVID-19 Pandemic: A Descriptive Cross-Sectional Report](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5)
+
+---
+
+### [Individualizing Atopic Dermatitis Treatment Across Age Groups - Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcktSRFVzLUR1RmZEbWIzSUdwOTh6Yk9OWkQ4TmJFNEpyVDlONEcxM2tNNDdBcUJFQTJKaG5SeGR5SHN5SWJWUHphbHNEVHpJMVZJeGZnS0lxbklJVUZpZXRuajE1NnZDVnFPSzViWVI3UHktU3JZeXY5MzZfdWxoQWFac2lxV3locU1FY3lvWE9vTXhJdDFIaDBlYkFYSGJ0?oc=5)
+
+2026-12-21 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcktSRFVzLUR1RmZEbWIzSUdwOTh6Yk9OWkQ4TmJFNEpyVDlONEcxM2tNNDdBcUJFQTJKaG5SeGR5SHN5SWJWUHphbHNEVHpJMVZJeGZnS0lxbklJVUZpZXRuajE1NnZDVnFPSzViWVI3UHktU3JZeXY5MzZfdWxoQWFac2lxV3locU1FY3lvWE9vTXhJdDFIaDBlYkFYSGJ0?oc=5)
+
+---
+
+### [Arcutis Submits Supplemental New Drug Application to the FDA for ZORYVE® (roflumilast) Foam 0.3% to Expand Indication for Treatment of Plaque Psoriasis of the Scalp and Body for Children Down to 2 Years of Age - The Manila Times](https://news.google.com/rss/articles/CBMijwNBVV95cUxNSl9JQ01JVXd0dG53YXZhbXpOR1ViV3lzZC1JZnpza2ZJNTdVWC1xekZDR1JWQ0ZVVUQtdHZGNDVoTlN0TFd1SzRNcnV6RWxJNHh0eVNheHJCbS05U2I2MFNnaG1pZE1XNEM2OENvMnhDUTByeGswa2sxM013aHhYWnVxWVF0dVdBTGJZRy0wSVliaFd1YmVTTnY2c2s2WTdJeGJiaFduNzhrZTVFcW5WUlZTRDdja2hYbnBna3RIMFZJZ3RCV1JvV3dUR3pncGtOUm5PSDRJTjMyaTBxU2N1cUZVQmNHRW1sMC1lbTgtQnl4RGprZXdKelk3OGNsWHRjX1ZId0NvRGlmSlpMb1l6UEVtQWtQN0xCUGNsYWZMZ0dXUmljNTdSSmF0TG4zSkVFS3RiRXp3Q2QwNVRWQWxTQzd4amlXYWFBVWMxWGFZdktCOXVfdF9IMTJaQjJhNm5PbjVhN192XzF0Vy1mcW05NVlIc3RoZE5BZTExV1ZtTXEzcF9tMk53VUlCclpBQVHSAZQDQVVfeXFMTjFiUmJDSWxVRW1oZzF5ZmNiWVU1VmxWdnRYUW8wdUFuOVJZQ3ZVQUFsOF8tMDBPY1F2U3hQeHRFSWhtNEVzV0I2NmR5ZTVLTllfdUVyLWFibDJxWWZZZDNndXp5Yjc1WDQ2N09KOXl2c0R2NlhIVFBFbjJqMTVxd3dacVNISGF6X2VRZzBLVGRtSEhUM2E0eGRSN1hBUTNWZmhTeWdQeVVpTjlWSWc5bjEzbnU4TFFCVlpwSXdNaEhwUXVsN2FILThDelpJMGt3U3FITmRfVWZ5dURjQUJJalZvZldENG1ieDAwazRob21BQVRNWG9nRTZMaF9tNlN1ZFEyOTZpM19FbmFSMmd5cUpIU2dON2diMjdxcWx3RzR3bUx3SXk4WDRIVHk5SGxjT2RYTTBtekhRQy1KVXphdGo1ZEZLMmlSVjVOVjlWU1FJOVN5S3Rob1BjWUJvMjhjYnBicV9PTWVLdVZta2RvN0RmZ1BCYXp1Y2c1Q0EtUkhhY2xpQXJhbmdDd004UndiMi1CQW4?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Roflumilast</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMijwNBVV95cUxNSl9JQ01JVXd0dG53YXZhbXpOR1ViV3lzZC1JZnpza2ZJNTdVWC1xekZDR1JWQ0ZVVUQtdHZGNDVoTlN0TFd1SzRNcnV6RWxJNHh0eVNheHJCbS05U2I2MFNnaG1pZE1XNEM2OENvMnhDUTByeGswa2sxM013aHhYWnVxWVF0dVdBTGJZRy0wSVliaFd1YmVTTnY2c2s2WTdJeGJiaFduNzhrZTVFcW5WUlZTRDdja2hYbnBna3RIMFZJZ3RCV1JvV3dUR3pncGtOUm5PSDRJTjMyaTBxU2N1cUZVQmNHRW1sMC1lbTgtQnl4RGprZXdKelk3OGNsWHRjX1ZId0NvRGlmSlpMb1l6UEVtQWtQN0xCUGNsYWZMZ0dXUmljNTdSSmF0TG4zSkVFS3RiRXp3Q2QwNVRWQWxTQzd4amlXYWFBVWMxWGFZdktCOXVfdF9IMTJaQjJhNm5PbjVhN192XzF0Vy1mcW05NVlIc3RoZE5BZTExV1ZtTXEzcF9tMk53VUlCclpBQVHSAZQDQVVfeXFMTjFiUmJDSWxVRW1oZzF5ZmNiWVU1VmxWdnRYUW8wdUFuOVJZQ3ZVQUFsOF8tMDBPY1F2U3hQeHRFSWhtNEVzV0I2NmR5ZTVLTllfdUVyLWFibDJxWWZZZDNndXp5Yjc1WDQ2N09KOXl2c0R2NlhIVFBFbjJqMTVxd3dacVNISGF6X2VRZzBLVGRtSEhUM2E0eGRSN1hBUTNWZmhTeWdQeVVpTjlWSWc5bjEzbnU4TFFCVlpwSXdNaEhwUXVsN2FILThDelpJMGt3U3FITmRfVWZ5dURjQUJJalZvZldENG1ieDAwazRob21BQVRNWG9nRTZMaF9tNlN1ZFEyOTZpM19FbmFSMmd5cUpIU2dON2diMjdxcWx3RzR3bUx3SXk4WDRIVHk5SGxjT2RYTTBtekhRQy1KVXphdGo1ZEZLMmlSVjVOVjlWU1FJOVN5S3Rob1BjWUJvMjhjYnBicV9PTWVLdVZta2RvN0RmZ1BCYXp1Y2c1Q0EtUkhhY2xpQXJhbmdDd004UndiMi1CQW4?oc=5)
+
+---
+
+### [JAK Inhibitor Acne in Atopic Dermatitis: Diego Ruiz Dasilva, MD](https://news.google.com/rss/articles/CBMilAFBVV95cUxNY3lsNzhjWGdiSVNjM2xnc0J1ZjByOGJlVG9iS2s1SlEzYWFBUDZ2SnZLTkdlZXpPNFU2d2Z4TjRIZGhRTjdWZHNnd1VsbG5iTzItNHJlZHFBd3BscFBodDR5V2tFdzhDalpzMWZrNmJlSU00MlU5ZVRQZERqUnBsSmp4QU9KeVhNT2xhTE5obW8zcXdU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMilAFBVV95cUxNY3lsNzhjWGdiSVNjM2xnc0J1ZjByOGJlVG9iS2s1SlEzYWFBUDZ2SnZLTkdlZXpPNFU2d2Z4TjRIZGhRTjdWZHNnd1VsbG5iTzItNHJlZHFBd3BscFBodDR5V2tFdzhDalpzMWZrNmJlSU00MlU5ZVRQZERqUnBsSmp4QU9KeVhNT2xhTE5obW8zcXdU?oc=5)
+
+---
+
+### [Long-Term JAK Inhibitor Selection in Moderate-to-Severe Atopic Dermatitis](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPelQwd2N3d0lNTDA5NUt0UVRtYngxQzVleVItRnM3SEhpQ252b2E3OFc4d04yZ19TVnZ0UXRPa2dMQ19MRUtUeGN6akg5VkZkQ0VpbnFLXzRsUDZfQkRsMll0YUZCUlVXdDFrWGx6blBnZmhPdUw1TjdzN0dZZHl6U29KTFhSR1h1VnpuYnUwejVKcm5NOGNydlpTWHE5bkYxeEdoZW0yWGZkdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPelQwd2N3d0lNTDA5NUt0UVRtYngxQzVleVItRnM3SEhpQ252b2E3OFc4d04yZ19TVnZ0UXRPa2dMQ19MRUtUeGN6akg5VkZkQ0VpbnFLXzRsUDZfQkRsMll0YUZCUlVXdDFrWGx6blBnZmhPdUw1TjdzN0dZZHl6U29KTFhSR1h1VnpuYnUwejVKcm5NOGNydlpTWHE5bkYxeEdoZW0yWGZkdw?oc=5)
+
+---
 
 ### [EADV Congress 2026 Key Takeaways: Advances in Plaque Psoriasis - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMisAFBVV95cUxNZE96X3d6blR5NFZlRGFzVVg2b3NyUFRCaXZBNVVEX3ZBWW1YQmNfYkNVYVpfT3NmXzBORjJfanFfUVlfakpEZUhsSFg4bmpLX05rMUFSeUVqdDA2ZVY4Tk11SEJLNmJsd1BlbjZwdlpUZ285N2FIbEY5ZmM5NURhWXYxMUxxZXl6T2dPWWhsZ0VGc2xjcV8xVWg5ZUhwOFROTEhCVGhCMUpoeERZT1Rjaw?oc=5)
 

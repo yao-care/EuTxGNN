@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Glimepiride. 9 predicted indications."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Glimepiride News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Glimepiride with the latest 
 </div>
 
 ## Related News (50)
+
+### [Natale e diabete: i consigli degli esperti per evitare i picchi di glicemia senza rinunciare a panettone e pandoro](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVU01R2dhYTVUS1p5S29JOFlCMXNmVHY0SnZuc0gxUHUtUTQ2bjc5M1pXb1RCQTRtQlAyX0dNN3U5cDV3S0tkazdQY0VOaU5TemVRMHFQZVVzWTN1YnIzZXgzVVhBeFRITXRMSnVKTHFVR2RxYlNiQXFyOE5HdExMOVhIZGlsLUJqTnJBYUhBRTVfeXExUzlubTJUalpMdzFwSURPb2o3WWFjcmpwMk9DTXZ5cC1od3VfVjRZbDZ5cjdUMEp3VktWZHNjRWJ0SzZoaUxXUmJZMXU1c29tT1NOZDZRRVRteFVOay1EMlNwXzRCLW5XWUZtQWRB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [Grazia](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVU01R2dhYTVUS1p5S29JOFlCMXNmVHY0SnZuc0gxUHUtUTQ2bjc5M1pXb1RCQTRtQlAyX0dNN3U5cDV3S0tkazdQY0VOaU5TemVRMHFQZVVzWTN1YnIzZXgzVVhBeFRITXRMSnVKTHFVR2RxYlNiQXFyOE5HdExMOVhIZGlsLUJqTnJBYUhBRTVfeXExUzlubTJUalpMdzFwSURPb2o3WWFjcmpwMk9DTXZ5cC1od3VfVjRZbDZ5cjdUMEp3VktWZHNjRWJ0SzZoaUxXUmJZMXU1c29tT1NOZDZRRVRteFVOay1EMlNwXzRCLW5XWUZtQWRB?oc=5)
+
+---
 
 ### [Eating Walnuts Can Lower Cholesterol, Alzheimer’s Risk, Heart Stress – And Now Diabetes - Good News Network](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQW1lVzhYYlNiSTFwRTVrV2JVV0hWc3FzQ05NWUVFMmhIWVJxYVo4VTJEYmg0MGo4M0N3YlJPUW9EQ2N3d19FTkRCamY3RDZ6STFZVFZYTkF1alRaWTJMWVJxSlp5SDZYZmZPQUNadzZFR0tnUVZRLTdRUTMzV1EzRE1aRldhNE43eUdDWEUzWQ?oc=5)
 
@@ -130,6 +140,16 @@ Source: [Blick](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2dQQnBMSnp
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [ANSA](https://news.google.com/rss/articles/CBMikAJBVV95cUxPTEtCN2xJa2tpcHhHaUlPcllnd2gxUjFHMkFBUlNHNnF5LU5ia0Vwa2RVR3dRQnhUeHU1RTBUMFhrY0o2ekNLcFNWeWdCUFRMSWR4Q1dFdW05MEJoNi1GdWhaYmlqZV9FeDl1d0E5YzRZXzliWTBaNGVMWk51aG5mSzJ2OHQ3SnpreFUxVGJFR1paakY2SkV5eDdxdDdfSWUyOWZuLXZ5NG9EUjVkM3kyWDBqVzh0QlM2Qkx0dFoxbkJfTFlsZ1BEQWU4R0JxeXEtbDJPU3BKTlBhZElCUlR0cmVQS3g3M0tuV3pHcTdUejcxdDZXb0x6ZExwMnZIbFdhZERlWkZPYlVRb01LRGJUUA?oc=5)
+
+---
+
+### [Healthy Plant-Based Diets Tied to Better Long-Term Outcomes](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEFPbHNsWnIzLVY2YURhek9ZM2pyd2FNcDBkbDNmVEt3N051TWVJWUpfNFRUTG93VEliMHdzWC1qQ0VzekU0WDVwR1NEbWJ5RWlQUGlUcEI4YXpQWUpLRmh4WUs5dlU1XzBZSmwzekhlS05hS29EblFRbGVZZHNTTl83SWZtLXgyQzBOR2tMMmQxd0tqaUl1ajVBdEVYRWZ6Yll4WEc2ei1lejBSLVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEFPbHNsWnIzLVY2YURhek9ZM2pyd2FNcDBkbDNmVEt3N051TWVJWUpfNFRUTG93VEliMHdzWC1qQ0VzekU0WDVwR1NEbWJ5RWlQUGlUcEI4YXpQWUpLRmh4WUs5dlU1XzBZSmwzekhlS05hS29EblFRbGVZZHNTTl83SWZtLXgyQzBOR2tMMmQxd0tqaUl1ajVBdEVYRWZ6Yll4WEc2ei1lejBSLVE?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Health and Me](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMzd
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [la Repubblica](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUThUWnd6ejlaLVZpZE5BcWFuQkVNSWE3VXFGSFg3eXB2Y3Ytd1VxN0dtRF91RlJ4SGgtd2RYbkNJNmwzMFY5MVZhZHMxN214aTBickVnSXJLWlZQVUJ1a1NUSGRfNVNvOXVZd1lTa013bHZfeXNhV2lBY0h3SlNvanVjVXRiQm5FbjZvekNNdkpNWml3R1NEbHB4MEJSaUYwNlFISXd6VXhPNTR0dGJoc2gwQ2JzRXM1TnBlSVRHNjFuY0dENG8wTGNDbjFYVG13Z2JDMVBPcWhXNV9uc1RrX1J5eko0Q2M?oc=5)
-
----
-
-### [Eli Lilly Receives FDA Approval For Foundayo Oral GLP-1 Treatment For Type 2 Diabetes - Pulse 2.0](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQmoxQXRsSUJfQzJuQ2pJMkVOcWtCN0VWUW4tZ1dSV0xDUjFIRW83WGMzU0VTVlh5V0tvRFlzcjJpSFIwalJuLWFPZXE0ZUxrdjVtRUJ4dUZuVHRLbm42UFpaZ3F1VXEwTVg0X0lxNEQ2YkxqUGN1dEFBUHAyaGdvU1BuZjJpSUlXM3NudC1CVDJKazVGdUhfejVFOUZfb09kZEJGVzFjemo?oc=5)
-
-2026-12-12 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Pulse 2.0](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQmoxQXRsSUJfQzJuQ2pJMkVOcWtCN0VWUW4tZ1dSV0xDUjFIRW83WGMzU0VTVlh5V0tvRFlzcjJpSFIwalJuLWFPZXE0ZUxrdjVtRUJ4dUZuVHRLbm42UFpaZ3F1VXEwTVg0X0lxNEQ2YkxqUGN1dEFBUHAyaGdvU1BuZjJpSUlXM3NudC1CVDJKazVGdUhfejVFOUZfb09kZEJGVzFjemo?oc=5)
-
----
-
-### [Schlechte Luft schadet dem Stoffwechsel bei Typ-2-Diabetes - Diabetes News Media AG](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWk0wdXo2RTlkekJzNU1XOHRTR0FTc196WWc1SnZnQnBTdFJWRDVrRzg1VmtiVUZ2S0lOdjg5dFpybHV6OUR2YU5vWVczVUdPYmJjNllHZ1JuQU5xU3R0RkVwclBlVC04bUpCZWNIT2hyRFpfSVRqcjZERlY5dzAtVGJGX0w5bUptVC1qY2JaRXJ6WFFzUEp5cFFjQ3RLVkln?oc=5)
-
-2026-12-12 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Diabetes News Media AG](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWk0wdXo2RTlkekJzNU1XOHRTR0FTc196WWc1SnZnQnBTdFJWRDVrRzg1VmtiVUZ2S0lOdjg5dFpybHV6OUR2YU5vWVczVUdPYmJjNllHZ1JuQU5xU3R0RkVwclBlVC04bUpCZWNIT2hyRFpfSVRqcjZERlY5dzAtVGJGX0w5bUptVC1qY2JaRXJ6WFFzUEp5cFFjQ3RLVkln?oc=5)
 
 ---
 

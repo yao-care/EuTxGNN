@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Lusutrombopag. 9 predicted indications."
 permalink: /news/lusutrombopag/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Lusutrombopag News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Lusutrombopag?">
-<strong>Lusutrombopag</strong> currently has <strong>10 news articles</strong>, with 9 predicted indications.
+<strong>Lusutrombopag</strong> currently has <strong>11 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Lusutrombopag with the lates
 <p><a href="{{ '/drugs/lusutrombopag/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Amyotrophic lateral sclerosis market expected to reach $2.1bn across the 8MM by 2035 - Clinical Trials Arena](https://news.google.com/rss/articles/CBMigAFBVV95cUxNcUNxODVVbTk0YmJiQmRkLTZhdzNtWENaZ2syZ1RhRElRNFZwdlVxcEFjWHNUSEtZX1gxajNEQXZfZDdJbHdyWllsalF5MHlVWS1hZjU0dFNUVm9tRWZiajFqaXJxQV9RSG1iTUlkbUpHQ3lEVklkeGEwd1luUmNZOA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">amyotrophic lateral sclerosis</span>
+
+<span class="news-basis">Link: “amyotrophic lateral sclerosis” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
+
+Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMigAFBVV95cUxNcUNxODVVbTk0YmJiQmRkLTZhdzNtWENaZ2syZ1RhRElRNFZwdlVxcEFjWHNUSEtZX1gxajNEQXZfZDdJbHdyWllsalF5MHlVWS1hZjU0dFNUVm9tRWZiajFqaXJxQV9RSG1iTUlkbUpHQ3lEVklkeGEwd1luUmNZOA?oc=5)
+
+---
 
 ### [Double the motor neurone disease risk for top footballers - The Naked Scientists](https://news.google.com/rss/articles/CBMipwFBVV95cUxQYmZ1eHE0TzRNby1nbGxwLVpYRV93ekhuLWNTb2xOYzc0VExYQWtsSWdCVDhtNzFMRmVaZnJZT1U2ZEFDcE1OY3RNMEh3LXozVDRZd1JWLW1iRjdWaWUwTEFOZU1BSmFMNEdSVXdGOUZlOTh4RXlJR0ZEQnVtVG5pbjJKazZ6QXppWk9KR2VSVlNLSnF1Q2NDQUhjckJZM3FvYnhxZ2w5dw?oc=5)
 

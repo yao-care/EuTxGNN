@@ -3,9 +3,9 @@ layout: default
 title: "axial spondyloarthritis (ankylosing spondylitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about axial spondyloarthritis (ankylosing spondylitis). 3 articles, 3 related drugs."
+description: "Health news about axial spondyloarthritis (ankylosing spondylitis). 4 articles, 3 related drugs."
 permalink: /news/ankylosing-spondylitis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-22
 ---
 
 # axial spondyloarthritis (ankylosing spondylitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about axial spondyloarthritis (ankylosing spondylitis)?">
-<strong>axial spondyloarthritis (ankylosing spondylitis)</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
+<strong>axial spondyloarthritis (ankylosing spondylitis)</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “axial spondyloarthriti
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Back Pain That Eases With Movement May Signal Ankylosing Spondylitis - Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxPbC1FVV9WSjk4RUZkVS00ZDc1YmVMRlpkOHowUEllYXpxXzFHbUtpNEI2YklWOU5sV2RiekR1WS01bWVqZzRTVXd2d1FuZUMtZGNycTVpdzNRZWFRYXlXczV4VnNjOERSSExkVDFoSHUzMmx3cjh6QUZDNFc5dXl2YzZzcnBlSkplUWZ4Q0tBRmU1ZE1Ka2V6VjRKOEhIX1g3?oc=5)
+
+2026-12-18
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxPbC1FVV9WSjk4RUZkVS00ZDc1YmVMRlpkOHowUEllYXpxXzFHbUtpNEI2YklWOU5sV2RiekR1WS01bWVqZzRTVXd2d1FuZUMtZGNycTVpdzNRZWFRYXlXczV4VnNjOERSSExkVDFoSHUzMmx3cjh6QUZDNFc5dXl2YzZzcnBlSkplUWZ4Q0tBRmU1ZE1Ka2V6VjRKOEhIX1g3?oc=5)
+
+---
 
 ### [The Non-Radiographic Axial Spondyloarthritis Therapeutic Market is Projected to Grow at a 10.6% CAGR Until 2030](https://news.google.com/rss/articles/CBMilwFBVV95cUxQamZuRW90X3NZZUJ6YXR4MEh5aEwyTmU5ZzFhNnZfd0VpdE0wRkI3MnBNRGFnalFsXzlWYnRNU3dWaHJvMkIyVWUwYnJUTlpTRVlCVkRsSllXcjdkLUdzSjQ4d0VuRnp0Sm5HVk5vYmNmYXRqaDkzVTk1ZWRhWHZ6NEVqOTVHSXJ1YXdhLW82NVFzSV9JS3JB?oc=5)
 

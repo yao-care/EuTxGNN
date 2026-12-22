@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Clofarabine. 8 predicted indications."
 permalink: /news/clofarabine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Clofarabine News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Clofarabine with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L1</li>
 <li><strong>Predicted indications (8)</strong>:<ul>
-<li>myeloid leukemia</li>
+<li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 myeloid leukemia</span></li>
 <li>ganglioneuroblastoma (disease)</li>
 <li class="indication-matched">neuroblastoma<span class="indication-tag">📰 neuroblastoma</span></li>
 <li>vertebral anomalies and variable endocrine and T-cell dysfunction</li>
@@ -41,6 +41,36 @@ This page combines the AI-predicted indications for Clofarabine with the latest 
 </div>
 
 ## Related News (50)
+
+### [Acute Myeloid Leukemia Pipeline 2026: Inside the Clinical Trial](https://news.google.com/rss/articles/CBMinwFBVV95cUxQQjBiMXFLWU53U0twYnZfbXJwOWUtSjdlaVFsOUt3a29TdFFKWnNjeW5TN2pRcDZBUDh0bENUc0N1QnpZQ05nNFlleC1WOXZqRnZaWlhrOGlURzY0ejYtOENhSzdEUW9IVWd0S2xkRmRqWnYxdGtqeDZGSkFhZGN3TmZxRTZyYUgwSWhHT1hsY3REdDAxQjJrYnZ3V1hXLUE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L1)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQQjBiMXFLWU53U0twYnZfbXJwOWUtSjdlaVFsOUt3a29TdFFKWnNjeW5TN2pRcDZBUDh0bENUc0N1QnpZQ05nNFlleC1WOXZqRnZaWlhrOGlURzY0ejYtOENhSzdEUW9IVWd0S2xkRmRqWnYxdGtqeDZGSkFhZGN3TmZxRTZyYUgwSWhHT1hsY3REdDAxQjJrYnZ3V1hXLUE?oc=5)
+
+---
+
+### [INFO RADIO FRANCE. Une patiente souffrant d'un cancer du pancréas annonce avoir déposé plainte à la CJR contre la ministre de la Santé Stéphanie Rist pour "non-assistance à personne en péril"](https://news.google.com/rss/articles/CBMixwJBVV95cUxNWXBKTDJJdVVBMER0LVBreEZDNGpMc3JEY3hZUUZndXRqZGZSS0NTaG82QmVpQU96Zm9sVkZtdmxhdUJob0pacFBPVkRwRjVvekF4MlJDcnZSLXVRam1QcFU0d1ZIOWNEcmd3V0ZZdzlJV283VXdXUlZuRzB2emg0bmdVZy1EdnlxWnk1UEZ5MkUxekxaaGQ4R25DN3FPX3NUSUFrZXpWT1dfdTd1ZV9LdFk1SkpjcDc3RkplbjhFMkxBbXMzSW42ajQyek9GaU5oRmtCOWlOdUdxVHYxcDVFNGZQc1FQUHJOWmktcHhrMXU0V2ZuOGstOWpIUVNrNUJmVGlJSjBxdTBZWlBUWmVTcnAzajZmTUJiSERkdF81eDJIbWFnY1NscjJvM0dZQ0pNQllQUVNUY0UySUlxRzJmWE9tcEhPTEE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
+
+Source: [franceinfo](https://news.google.com/rss/articles/CBMixwJBVV95cUxNWXBKTDJJdVVBMER0LVBreEZDNGpMc3JEY3hZUUZndXRqZGZSS0NTaG82QmVpQU96Zm9sVkZtdmxhdUJob0pacFBPVkRwRjVvekF4MlJDcnZSLXVRam1QcFU0d1ZIOWNEcmd3V0ZZdzlJV283VXdXUlZuRzB2emg0bmdVZy1EdnlxWnk1UEZ5MkUxekxaaGQ4R25DN3FPX3NUSUFrZXpWT1dfdTd1ZV9LdFk1SkpjcDc3RkplbjhFMkxBbXMzSW42ajQyek9GaU5oRmtCOWlOdUdxVHYxcDVFNGZQc1FQUHJOWmktcHhrMXU0V2ZuOGstOWpIUVNrNUJmVGlJSjBxdTBZWlBUWmVTcnAzajZmTUJiSERkdF81eDJIbWFnY1NscjJvM0dZQ0pNQllQUVNUY0UySUlxRzJmWE9tcEhPTEE?oc=5)
+
+---
+
+### [Edinburgh dad with incurable brain cancer to take on Christmas Eve challenge at Holyrood Park amid research call - Edinburgh News](https://news.google.com/rss/articles/CBMixAFBVV95cUxQaTlkYjAwbUw4LWZfdkZVcmRwYUVZUVdrV2lSX0hUdnhaaHJPR3p6QUlnOHQzaDF4Ql9aaEo4WnBUT25tdklpNnRTVUhXTWpzSU5YSmVDeWo5YUlJYXFDWWVtNjBmdlFUczV2MHpPS0JfUlltNHloU3h0NUo5dWZKMVcycERhSWNuUmRoa3p2RTBnSHBFYW4tZmZsUk1xRTJlTTE2OVJFX1pUSzNBMUoxUXhEei1iaVdUSnlMdy1lS0E0SG9w?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
+
+Source: [Edinburgh News](https://news.google.com/rss/articles/CBMixAFBVV95cUxQaTlkYjAwbUw4LWZfdkZVcmRwYUVZUVdrV2lSX0hUdnhaaHJPR3p6QUlnOHQzaDF4Ql9aaEo4WnBUT25tdklpNnRTVUhXTWpzSU5YSmVDeWo5YUlJYXFDWWVtNjBmdlFUczV2MHpPS0JfUlltNHloU3h0NUo5dWZKMVcycERhSWNuUmRoa3p2RTBnSHBFYW4tZmZsUk1xRTJlTTE2OVJFX1pUSzNBMUoxUXhEei1iaVdUSnlMdy1lS0E0SG9w?oc=5)
+
+---
 
 ### [Neuroblastoma Gene Signature Tracks Risk in Single-Cell Analysis](https://news.google.com/rss/articles/CBMikwFBVV95cUxObHhQclg0Nm5XYTZZMHVtUjNVS1gtZUFEVkVBTUlvMnF4ejZJTkRSUEtjYlQxMUJ6SGFUWUtSRUhJdGVHVmNkaWptV1lGeHE5YTVwQWFmN2RkbDhhV0JiOXd3Snh5M1ZEcXRqSnp5TEJHMGcxRGxNYU9TMU94MEloRV9aYnRidmFJMGdhUTJSdWtmajg?oc=5)
 
@@ -89,6 +119,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxQb
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
 
 Source: [Dailyhunt](https://news.google.com/rss/articles/CBMi7wJBVV95cUxQYWIwa0xCeHRNbExZcmxYeWdwLU9mWmt4eDVFbXhtWW5hekNrV0JVUEU5bm9WR0l2T2pibUJ2LWpiQUd2VkY5VF9Qd0MyWVZIUjhtSW9fMkU2TVFacDVlRnRtbXFReF9OM2FvOTlZdE5HYWsxV2RmV1lGd1Jlbkx6WkZ1OFhaMXZkNVE4YjlXWlNzdEF5Mkk1LWJxWktJT252UllMTW5FQnY0MXQzUkhaU25BcWgtYWxpR1RzcXMxY0padFBGOEVENGtMLUh0czVHdXhnMWlhTm1jTnBCVHBZMFBic1NydHFwcThrUl9jNzhScmtyT3dKcjUwbzQ1NmVwZkpBSk1iTWlsRm02YUZIeXk4c1dXVFZqaU8xMHNFT25GQTI2Zlo4M29Wa0xJOFo1YUNXOUZlYzluVFZQVkRJUmhMbE42bkZudmkwQXdYMzR0YnFXZEhzUW9Ga01NamRrNEpfSUVEWXJMWWhTYWU0?oc=5)
+
+---
+
+### [MACC fund helps Wisconsin families through childhood cancer battles - Milwaukee Journal Sentinel](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMlVWWXh5M29aV2pxUFdtMjNZaVc2VFZsWXc1ckZzQnowRUk5UVZVdktjWVotQ0dlUElxTVJTdVF0bU9tanZIMGdmRS1TeWFlOV9HZDhkbExvc1BTc2lSVFRVYTBxR2toblRac3hEcFRPY3BWZ2szSHVTZmt1VHpMMlE4MjRxby1UTWdzTEVGSUsyNWdJbVRBX2p1ZHZhSXVhSjdCSTZRdlVNaFU0Ry1yZGg2dzFkdnRFYmJ6VnNIdzZRTW53b0J5Q2dvWEZ0SURfSFNfckRR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
+
+Source: [Milwaukee Journal Sentinel](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMlVWWXh5M29aV2pxUFdtMjNZaVc2VFZsWXc1ckZzQnowRUk5UVZVdktjWVotQ0dlUElxTVJTdVF0bU9tanZIMGdmRS1TeWFlOV9HZDhkbExvc1BTc2lSVFRVYTBxR2toblRac3hEcFRPY3BWZ2szSHVTZmt1VHpMMlE4MjRxby1UTWdzTEVGSUsyNWdJbVRBX2p1ZHZhSXVhSjdCSTZRdlVNaFU0Ry1yZGg2dzFkdnRFYmJ6VnNIdzZRTW53b0J5Q2dvWEZ0SURfSFNfckRR?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2VGVnpQNVI
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
 
 Source: [The Irish Sun](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdC1ZeXJNaUkyY0tSa1FmOU9nWE9MN0pyMndkT3ZkUkdyZHY4ODZ2UmJqcE1lZlY4Y3NTQzhiZG9EZnM4N2k2M0JrOFdVdElNVFFVUHVibXZuYmdFY1k2MWxsN3VrWW1RTVVDWUs3WndSSHVmMFlEUXdRYkxKSmFlZTE1UnZodU9M?oc=5) · [The Irish Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVERZVmpOcmsxTVE5cjBrR3Vjd1N1dzlGemVCQXpnVFNxVXRoQlk3emNGZUhxZW4yYkxiLTc0a1AyMVNCQWNCLWhXWl96eV9LMXd6V1NpN2RWTl80VGlHMUdHX1NOemUzQ1VXbHpPaVNxdzNjSE5uTllZS2p6R1ZUZXo3R2I1bWs?oc=5)
-
----
-
-### [Cancer du sein : des soutiens-gorge adaptés seront bientôt remboursés par la Sécurité sociale - Orange Actualités](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMG9mbXRyaUpRdlR5TjlQS2d5WkFLY1NLZzFpRXlnWWRsMkM3UGNzdnN0SWN5SWxFTVUxNmRxOXB1NmhuZnRXRmpDU1NaX1N5dmxjaDZWTGpfUUQ1U1ZENGgzTklGaFQyWXc4X01acWJ3VEFjakl1OEFZeVZDbGJjQ2N6V0hfeC1fNmM2alNvQ0ZWM3N6b040NVU5aTA1dGdWdXRpQ3ZNeEI4MzRSUnFtZnFGTFJfVDFnVzdSc0NwSDRmN3ZVR0dnbXlXN1NZYmJ4d0tIVGUzRzRtNkhsT3hPcmV1NGo2QXpfYmRKVmJTSWROZk1vdGc?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
-
-Source: [Orange Actualités](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMG9mbXRyaUpRdlR5TjlQS2d5WkFLY1NLZzFpRXlnWWRsMkM3UGNzdnN0SWN5SWxFTVUxNmRxOXB1NmhuZnRXRmpDU1NaX1N5dmxjaDZWTGpfUUQ1U1ZENGgzTklGaFQyWXc4X01acWJ3VEFjakl1OEFZeVZDbGJjQ2N6V0hfeC1fNmM2alNvQ0ZWM3N6b040NVU5aTA1dGdWdXRpQ3ZNeEI4MzRSUnFtZnFGTFJfVDFnVzdSc0NwSDRmN3ZVR0dnbXlXN1NZYmJ4d0tIVGUzRzRtNkhsT3hPcmV1NGo2QXpfYmRKVmJTSWROZk1vdGc?oc=5)
-
----
-
-### [HIF-1α, CDK12 and Slug Linked to Kidney Cancer Progression](https://news.google.com/rss/articles/CBMikAFBVV95cUxQU0hwYnBTd081RlBoOEc1bzJDWERSNDREVjFKQU1qX1NHdjRtN3lpS3dNOGR6OTlXT0pnN3Y5THpXN04ydUo3dURJa0R5VWM1NGFFNV9WME9TMVV0YS1SUWE0ZzdVcnlhX0RjelVabjdNMzlMa3ppTGR6azVheGpILTQ3bFlxY3V5MXNzU3RXYWY?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQU0hwYnBTd081RlBoOEc1bzJDWERSNDREVjFKQU1qX1NHdjRtN3lpS3dNOGR6OTlXT0pnN3Y5THpXN04ydUo3dURJa0R5VWM1NGFFNV9WME9TMVV0YS1SUWE0ZzdVcnlhX0RjelVabjdNMzlMa3ppTGR6azVheGpILTQ3bFlxY3V5MXNzU3RXYWY?oc=5)
-
----
-
-### [Subtle sign of girl’s cancer doctors mistook for dehydration](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMk9uaWU0NjZfWVFLV05yY1pyOFJJb3l2VmltYk9GRnZpSm9wbmRQc3AxT3ctOXVzeEJsY2tRdTVOY3BEVnVVdEVMLXE3eVliV043V2taY1ZEOGFISXQ1WjAwcmJrNUZFWG5UcVh2OFlzX0E3dGZGckszdC0tNTBCU0h1QW5YWU00ZklldGphREVXdw?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
-
-Source: [Newsner](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMk9uaWU0NjZfWVFLV05yY1pyOFJJb3l2VmltYk9GRnZpSm9wbmRQc3AxT3ctOXVzeEJsY2tRdTVOY3BEVnVVdEVMLXE3eVliV043V2taY1ZEOGFISXQ1WjAwcmJrNUZFWG5UcVh2OFlzX0E3dGZGckszdC0tNTBCU0h1QW5YWU00ZklldGphREVXdw?oc=5)
-
----
-
-### [Torin2 impairs PINK1-Parkin-mediated mitophagy to promote tumor pyroptosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XMTBaclgzWUJDV0tEZjlscm9KWDhmTTlBeXpBUlVQa0tSamFmbGpNT1R5Y0tpWHVTQ18xdnRxVzBydFR3cEhjOTVUZjhMQmUxbTBpSmk3bFhXVzBlVURz?oc=5)
-
-2026-12-19 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “myeloid leukemia” (L1)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XMTBaclgzWUJDV0tEZjlscm9KWDhmTTlBeXpBUlVQa0tSamFmbGpNT1R5Y0tpWHVTQ18xdnRxVzBydFR3cEhjOTVUZjhMQmUxbTBpSmk3bFhXVzBlVURz?oc=5)
 
 ---
 

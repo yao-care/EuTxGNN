@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Idelalisib. 6 predicted indications."
 permalink: /news/idelalisib/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Idelalisib News
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Idelalisib with the latest h
 <li><strong>Predicted indications (6)</strong>:<ul>
 <li class="indication-matched">mantle cell lymphoma<span class="indication-tag">📰 mantle cell lymphoma</span></li>
 <li>Hodgkins lymphoma</li>
-<li>myeloid leukemia</li>
+<li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 myeloid leukemia</span></li>
 <li>chronic myelogenous leukemia, BCR-ABL1 positive</li>
 <li>small intestinal Burkitt lymphoma</li>
 <li>colon adenocarcinoma</li>
@@ -39,6 +39,36 @@ This page combines the AI-predicted indications for Idelalisib with the latest h
 </div>
 
 ## Related News (50)
+
+### [Acute Myeloid Leukemia Pipeline 2026: Inside the Clinical Trial](https://news.google.com/rss/articles/CBMinwFBVV95cUxQQjBiMXFLWU53U0twYnZfbXJwOWUtSjdlaVFsOUt3a29TdFFKWnNjeW5TN2pRcDZBUDh0bENUc0N1QnpZQ05nNFlleC1WOXZqRnZaWlhrOGlURzY0ejYtOENhSzdEUW9IVWd0S2xkRmRqWnYxdGtqeDZGSkFhZGN3TmZxRTZyYUgwSWhHT1hsY3REdDAxQjJrYnZ3V1hXLUE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQQjBiMXFLWU53U0twYnZfbXJwOWUtSjdlaVFsOUt3a29TdFFKWnNjeW5TN2pRcDZBUDh0bENUc0N1QnpZQ05nNFlleC1WOXZqRnZaWlhrOGlURzY0ejYtOENhSzdEUW9IVWd0S2xkRmRqWnYxdGtqeDZGSkFhZGN3TmZxRTZyYUgwSWhHT1hsY3REdDAxQjJrYnZ3V1hXLUE?oc=5)
+
+---
+
+### [INFO RADIO FRANCE. Une patiente souffrant d'un cancer du pancréas annonce avoir déposé plainte à la CJR contre la ministre de la Santé Stéphanie Rist pour "non-assistance à personne en péril"](https://news.google.com/rss/articles/CBMixwJBVV95cUxNWXBKTDJJdVVBMER0LVBreEZDNGpMc3JEY3hZUUZndXRqZGZSS0NTaG82QmVpQU96Zm9sVkZtdmxhdUJob0pacFBPVkRwRjVvekF4MlJDcnZSLXVRam1QcFU0d1ZIOWNEcmd3V0ZZdzlJV283VXdXUlZuRzB2emg0bmdVZy1EdnlxWnk1UEZ5MkUxekxaaGQ4R25DN3FPX3NUSUFrZXpWT1dfdTd1ZV9LdFk1SkpjcDc3RkplbjhFMkxBbXMzSW42ajQyek9GaU5oRmtCOWlOdUdxVHYxcDVFNGZQc1FQUHJOWmktcHhrMXU0V2ZuOGstOWpIUVNrNUJmVGlJSjBxdTBZWlBUWmVTcnAzajZmTUJiSERkdF81eDJIbWFnY1NscjJvM0dZQ0pNQllQUVNUY0UySUlxRzJmWE9tcEhPTEE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
+
+Source: [franceinfo](https://news.google.com/rss/articles/CBMixwJBVV95cUxNWXBKTDJJdVVBMER0LVBreEZDNGpMc3JEY3hZUUZndXRqZGZSS0NTaG82QmVpQU96Zm9sVkZtdmxhdUJob0pacFBPVkRwRjVvekF4MlJDcnZSLXVRam1QcFU0d1ZIOWNEcmd3V0ZZdzlJV283VXdXUlZuRzB2emg0bmdVZy1EdnlxWnk1UEZ5MkUxekxaaGQ4R25DN3FPX3NUSUFrZXpWT1dfdTd1ZV9LdFk1SkpjcDc3RkplbjhFMkxBbXMzSW42ajQyek9GaU5oRmtCOWlOdUdxVHYxcDVFNGZQc1FQUHJOWmktcHhrMXU0V2ZuOGstOWpIUVNrNUJmVGlJSjBxdTBZWlBUWmVTcnAzajZmTUJiSERkdF81eDJIbWFnY1NscjJvM0dZQ0pNQllQUVNUY0UySUlxRzJmWE9tcEhPTEE?oc=5)
+
+---
+
+### [Edinburgh dad with incurable brain cancer to take on Christmas Eve challenge at Holyrood Park amid research call - Edinburgh News](https://news.google.com/rss/articles/CBMixAFBVV95cUxQaTlkYjAwbUw4LWZfdkZVcmRwYUVZUVdrV2lSX0hUdnhaaHJPR3p6QUlnOHQzaDF4Ql9aaEo4WnBUT25tdklpNnRTVUhXTWpzSU5YSmVDeWo5YUlJYXFDWWVtNjBmdlFUczV2MHpPS0JfUlltNHloU3h0NUo5dWZKMVcycERhSWNuUmRoa3p2RTBnSHBFYW4tZmZsUk1xRTJlTTE2OVJFX1pUSzNBMUoxUXhEei1iaVdUSnlMdy1lS0E0SG9w?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
+
+Source: [Edinburgh News](https://news.google.com/rss/articles/CBMixAFBVV95cUxQaTlkYjAwbUw4LWZfdkZVcmRwYUVZUVdrV2lSX0hUdnhaaHJPR3p6QUlnOHQzaDF4Ql9aaEo4WnBUT25tdklpNnRTVUhXTWpzSU5YSmVDeWo5YUlJYXFDWWVtNjBmdlFUczV2MHpPS0JfUlltNHloU3h0NUo5dWZKMVcycERhSWNuUmRoa3p2RTBnSHBFYW4tZmZsUk1xRTJlTTE2OVJFX1pUSzNBMUoxUXhEei1iaVdUSnlMdy1lS0E0SG9w?oc=5)
+
+---
 
 ### ['My daughter had a common symptom that wouldn't go away - it was a sign of cancer' - The Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxPWnN4VE9JRFJBWjRhUjFTejBZd2VIOGc4N0RPbmR1TVkxMFlVMzQySHZ2WFY3S0ZqVWVlOTEtOGNDNTBDTnUzUmRHRmcyWk5JU3ZadzZQS3d4a0RmX0tKTzhHSkI2cTlUUXNiTjFHNmwwYzk4MlRNNUNqWGhodzRhd2FPdHNaa3RNRDZ5WDNIckVadw?oc=5)
 
@@ -67,6 +97,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPN
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
 
 Source: [Dailyhunt](https://news.google.com/rss/articles/CBMi7wJBVV95cUxQYWIwa0xCeHRNbExZcmxYeWdwLU9mWmt4eDVFbXhtWW5hekNrV0JVUEU5bm9WR0l2T2pibUJ2LWpiQUd2VkY5VF9Qd0MyWVZIUjhtSW9fMkU2TVFacDVlRnRtbXFReF9OM2FvOTlZdE5HYWsxV2RmV1lGd1Jlbkx6WkZ1OFhaMXZkNVE4YjlXWlNzdEF5Mkk1LWJxWktJT252UllMTW5FQnY0MXQzUkhaU25BcWgtYWxpR1RzcXMxY0padFBGOEVENGtMLUh0czVHdXhnMWlhTm1jTnBCVHBZMFBic1NydHFwcThrUl9jNzhScmtyT3dKcjUwbzQ1NmVwZkpBSk1iTWlsRm02YUZIeXk4c1dXVFZqaU8xMHNFT25GQTI2Zlo4M29Wa0xJOFo1YUNXOUZlYzluVFZQVkRJUmhMbE42bkZudmkwQXdYMzR0YnFXZEhzUW9Ga01NamRrNEpfSUVEWXJMWWhTYWU0?oc=5)
+
+---
+
+### [MACC fund helps Wisconsin families through childhood cancer battles - Milwaukee Journal Sentinel](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMlVWWXh5M29aV2pxUFdtMjNZaVc2VFZsWXc1ckZzQnowRUk5UVZVdktjWVotQ0dlUElxTVJTdVF0bU9tanZIMGdmRS1TeWFlOV9HZDhkbExvc1BTc2lSVFRVYTBxR2toblRac3hEcFRPY3BWZ2szSHVTZmt1VHpMMlE4MjRxby1UTWdzTEVGSUsyNWdJbVRBX2p1ZHZhSXVhSjdCSTZRdlVNaFU0Ry1yZGg2dzFkdnRFYmJ6VnNIdzZRTW53b0J5Q2dvWEZ0SURfSFNfckRR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
+
+Source: [Milwaukee Journal Sentinel](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMlVWWXh5M29aV2pxUFdtMjNZaVc2VFZsWXc1ckZzQnowRUk5UVZVdktjWVotQ0dlUElxTVJTdVF0bU9tanZIMGdmRS1TeWFlOV9HZDhkbExvc1BTc2lSVFRVYTBxR2toblRac3hEcFRPY3BWZ2szSHVTZmt1VHpMMlE4MjRxby1UTWdzTEVGSUsyNWdJbVRBX2p1ZHZhSXVhSjdCSTZRdlVNaFU0Ry1yZGg2dzFkdnRFYmJ6VnNIdzZRTW53b0J5Q2dvWEZ0SURfSFNfckRR?oc=5)
 
 ---
 
@@ -497,46 +537,6 @@ Source: [The Irish Sun](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdC1
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
 
 Source: [Orange Actualités](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMG9mbXRyaUpRdlR5TjlQS2d5WkFLY1NLZzFpRXlnWWRsMkM3UGNzdnN0SWN5SWxFTVUxNmRxOXB1NmhuZnRXRmpDU1NaX1N5dmxjaDZWTGpfUUQ1U1ZENGgzTklGaFQyWXc4X01acWJ3VEFjakl1OEFZeVZDbGJjQ2N6V0hfeC1fNmM2alNvQ0ZWM3N6b040NVU5aTA1dGdWdXRpQ3ZNeEI4MzRSUnFtZnFGTFJfVDFnVzdSc0NwSDRmN3ZVR0dnbXlXN1NZYmJ4d0tIVGUzRzRtNkhsT3hPcmV1NGo2QXpfYmRKVmJTSWROZk1vdGc?oc=5)
-
----
-
-### [HIF-1α, CDK12 and Slug Linked to Kidney Cancer Progression](https://news.google.com/rss/articles/CBMikAFBVV95cUxQU0hwYnBTd081RlBoOEc1bzJDWERSNDREVjFKQU1qX1NHdjRtN3lpS3dNOGR6OTlXT0pnN3Y5THpXN04ydUo3dURJa0R5VWM1NGFFNV9WME9TMVV0YS1SUWE0ZzdVcnlhX0RjelVabjdNMzlMa3ppTGR6azVheGpILTQ3bFlxY3V5MXNzU3RXYWY?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQU0hwYnBTd081RlBoOEc1bzJDWERSNDREVjFKQU1qX1NHdjRtN3lpS3dNOGR6OTlXT0pnN3Y5THpXN04ydUo3dURJa0R5VWM1NGFFNV9WME9TMVV0YS1SUWE0ZzdVcnlhX0RjelVabjdNMzlMa3ppTGR6azVheGpILTQ3bFlxY3V5MXNzU3RXYWY?oc=5)
-
----
-
-### [Subtle sign of girl’s cancer doctors mistook for dehydration](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMk9uaWU0NjZfWVFLV05yY1pyOFJJb3l2VmltYk9GRnZpSm9wbmRQc3AxT3ctOXVzeEJsY2tRdTVOY3BEVnVVdEVMLXE3eVliV043V2taY1ZEOGFISXQ1WjAwcmJrNUZFWG5UcVh2OFlzX0E3dGZGckszdC0tNTBCU0h1QW5YWU00ZklldGphREVXdw?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
-
-Source: [Newsner](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMk9uaWU0NjZfWVFLV05yY1pyOFJJb3l2VmltYk9GRnZpSm9wbmRQc3AxT3ctOXVzeEJsY2tRdTVOY3BEVnVVdEVMLXE3eVliV043V2taY1ZEOGFISXQ1WjAwcmJrNUZFWG5UcVh2OFlzX0E3dGZGckszdC0tNTBCU0h1QW5YWU00ZklldGphREVXdw?oc=5)
-
----
-
-### [Torin2 impairs PINK1-Parkin-mediated mitophagy to promote tumor pyroptosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XMTBaclgzWUJDV0tEZjlscm9KWDhmTTlBeXpBUlVQa0tSamFmbGpNT1R5Y0tpWHVTQ18xdnRxVzBydFR3cEhjOTVUZjhMQmUxbTBpSmk3bFhXVzBlVURz?oc=5)
-
-2026-12-19 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “mantle cell lymphoma” (L2)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XMTBaclgzWUJDV0tEZjlscm9KWDhmTTlBeXpBUlVQa0tSamFmbGpNT1R5Y0tpWHVTQ18xdnRxVzBydFR3cEhjOTVUZjhMQmUxbTBpSmk3bFhXVzBlVURz?oc=5)
-
----
-
-### [Tumor-Informed ctDNA Assay Performance in Head and Neck Cancer](https://news.google.com/rss/articles/CBMilgFBVV95cUxNRlB1ZXdOakVXNEV0UkpEZGpzUkhsVUFyS1g2cHU2Sjdkb0RwOGJYNXEyMnhTTzIzclh2ZjFxYXpDTnhrbmZCS3NGRWNjNDZfVWVLcDVxTVFidTA5SUprOUJDVU9JX3NUaGtrZHMxU0VyS3dKSXl6WFdIT2JxamhacjU0VTZWMEdYNUdkSTlGLWIyQ1VzZGc?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMilgFBVV95cUxNRlB1ZXdOakVXNEV0UkpEZGpzUkhsVUFyS1g2cHU2Sjdkb0RwOGJYNXEyMnhTTzIzclh2ZjFxYXpDTnhrbmZCS3NGRWNjNDZfVWVLcDVxTVFidTA5SUprOUJDVU9JX3NUaGtrZHMxU0VyS3dKSXl6WFdIT2JxamhacjU0VTZWMEdYNUdkSTlGLWIyQ1VzZGc?oc=5)
 
 ---
 

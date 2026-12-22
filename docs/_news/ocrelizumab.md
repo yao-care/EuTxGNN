@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Ocrelizumab News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [Menor discapacidad con natalizumab que con ocrelizumab en esclerosis múltiple recurrente - IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNakFhZEpvejJWSktCYVlVRWhHRWJWNGlfNjBoMHo0angybXc1TUNwUklsUmdEc01ZUW5JekVUbElpR3F1Q0hxdFdDTHRpS1J2R3NjQ2xGLWp2SWVudDFiWmNYZXA1Z1RmZlYyb3E5QTFKTDU4MEluQy1OUGV1SXhQcXNDaEloRGdlcWpzaWVILW1iSzJDdk4yVDJHekd0M3VIM0lRU0NJczUwaW1NLVZPLUFoMnBBc2t0aTFtRnhIMW5NNDDSAb4BQVVfeXFMTWlaNTJhLWRRTHUxOHpGVXJwY3NvSUgzTjRYNkJPc2JDYmdMVzB0dmNMR0tHcDltTU82bER6SXRGZDIyWHI4bS1zVnBqUlJNdTJHRUFzdDJGOVRkcjRPa2tUMF9lTkVtLS1OajdzbWdhOTJiQ2RiLXliS2ZUa2h2YnVyaGYwQzJqbE5MejQ2cHM2bks4b1BMSjRpRlduVmZkUnpLS2JPd3gzN01mMDh6Y0s0WHdUbTZORVFCMk5Pdw?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Natalizumab</span> <span class="news-drug-tag">Ocrelizumab</span> <span class="news-indication-tag">esclerosis múltiple</span>
+
+<span class="news-basis">Link: “ocrelizumab” → the news mentions this drug; “esclerosis múltiple” → original (approved) indication</span>
+
+Source: [IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNakFhZEpvejJWSktCYVlVRWhHRWJWNGlfNjBoMHo0angybXc1TUNwUklsUmdEc01ZUW5JekVUbElpR3F1Q0hxdFdDTHRpS1J2R3NjQ2xGLWp2SWVudDFiWmNYZXA1Z1RmZlYyb3E5QTFKTDU4MEluQy1OUGV1SXhQcXNDaEloRGdlcWpzaWVILW1iSzJDdk4yVDJHekd0M3VIM0lRU0NJczUwaW1NLVZPLUFoMnBBc2t0aTFtRnhIMW5NNDDSAb4BQVVfeXFMTWlaNTJhLWRRTHUxOHpGVXJwY3NvSUgzTjRYNkJPc2JDYmdMVzB0dmNMR0tHcDltTU82bER6SXRGZDIyWHI4bS1zVnBqUlJNdTJHRUFzdDJGOVRkcjRPa2tUMF9lTkVtLS1OajdzbWdhOTJiQ2RiLXliS2ZUa2h2YnVyaGYwQzJqbE5MejQ2cHM2bks4b1BMSjRpRlduVmZkUnpLS2JPd3gzN01mMDh6Y0s0WHdUbTZORVFCMk5Pdw?oc=5)
+
+---
 
 ### [Exploring self-initiated health-related activities among people with multiple sclerosis: a survey study in Sweden](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5velBKZEpKMUpjcHFnLVJpa1RReWkxajJtbzRkUnVKMl9mVzhacnJsT19nQXdQbkFjYVA2WE9tVjB5TWVIdjNLYWVKbGhTeEEyWF83ZGFuR1dzNGtLcWFF?oc=5)
 
@@ -526,16 +536,6 @@ Source: [Chosunbiz](https://news.google.com/rss/articles/CBMilAFBVV95cUxOb0pZbGx
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [PLOS](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVMzakctTjF4MklQbS1QZ3lSMWUtS3lYVWNkN0VkTklFOHdzRFdSbERNQldoaUlmWV9HMXA4QXVEYkpfeHpGemtBb3BxVnYwZ19kWFJZNW50NElmVERSYzJKQVczOTM0ZldWSGFCQlJjdjdpakozOFVaZldvNEU0UU02SE9NczJC?oc=5)
-
----
-
-### [Neuroimmunologie: KI soll bakterielle Wirkstoffe gegen Multiple Sklerose entwerfen](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeVZQMk0xQ0VRUnFIS2trb2hzMDB2NzljWU0tbFB6aU1zUmR0WTZUMS1ZeF9aWXhzX0dXbTFURUpZeHV5MGtxWml4VFp4OGdQU1lEODdHSXE3cEg1MjNqUkpYX0FHQzB0Nmx2MjlYbzUzNlY4b1pJR2tfODBUXzd0cHh5NmU2OGlRR0RrSW9heEMwR3BFdXktWkVR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Multiple Sklerose</span>
-
-<span class="news-basis">Link: “Multiple Sklerose” → original (approved) indication</span>
-
-Source: [https://mt-portal.de/](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeVZQMk0xQ0VRUnFIS2trb2hzMDB2NzljWU0tbFB6aU1zUmR0WTZUMS1ZeF9aWXhzX0dXbTFURUpZeHV5MGtxWml4VFp4OGdQU1lEODdHSXE3cEg1MjNqUkpYX0FHQzB0Nmx2MjlYbzUzNlY4b1pJR2tfODBUXzd0cHh5NmU2OGlRR0RrSW9heEMwR3BFdXktWkVR?oc=5)
 
 ---
 

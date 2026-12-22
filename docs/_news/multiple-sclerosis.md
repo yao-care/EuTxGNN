@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Multiple Sklerose (multiple sclerosis) News"
+title: "esclerosis múltiple (multiple sclerosis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Multiple Sklerose (multiple sclerosis). 50 articles, 2 related drugs."
+description: "Health news about esclerosis múltiple (multiple sclerosis). 50 articles, 2 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
-# Multiple Sklerose (multiple sclerosis) News
+# esclerosis múltiple (multiple sclerosis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Multiple Sklerose (multiple sclerosis)?">
-<strong>Multiple Sklerose (multiple sclerosis)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about esclerosis múltiple (multiple sclerosis)?">
+<strong>esclerosis múltiple (multiple sclerosis)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Multiple Sklerose” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “esclerosis múltiple” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ This page brings together the latest health news about “Multiple Sklerose” a
 </div>
 
 ## Related News (50)
+
+### [Menor discapacidad con natalizumab que con ocrelizumab en esclerosis múltiple recurrente - IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNakFhZEpvejJWSktCYVlVRWhHRWJWNGlfNjBoMHo0angybXc1TUNwUklsUmdEc01ZUW5JekVUbElpR3F1Q0hxdFdDTHRpS1J2R3NjQ2xGLWp2SWVudDFiWmNYZXA1Z1RmZlYyb3E5QTFKTDU4MEluQy1OUGV1SXhQcXNDaEloRGdlcWpzaWVILW1iSzJDdk4yVDJHekd0M3VIM0lRU0NJczUwaW1NLVZPLUFoMnBBc2t0aTFtRnhIMW5NNDDSAb4BQVVfeXFMTWlaNTJhLWRRTHUxOHpGVXJwY3NvSUgzTjRYNkJPc2JDYmdMVzB0dmNMR0tHcDltTU82bER6SXRGZDIyWHI4bS1zVnBqUlJNdTJHRUFzdDJGOVRkcjRPa2tUMF9lTkVtLS1OajdzbWdhOTJiQ2RiLXliS2ZUa2h2YnVyaGYwQzJqbE5MejQ2cHM2bks4b1BMSjRpRlduVmZkUnpLS2JPd3gzN01mMDh6Y0s0WHdUbTZORVFCMk5Pdw?oc=5)
+
+2026-12-21
+
+Source: [IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNakFhZEpvejJWSktCYVlVRWhHRWJWNGlfNjBoMHo0angybXc1TUNwUklsUmdEc01ZUW5JekVUbElpR3F1Q0hxdFdDTHRpS1J2R3NjQ2xGLWp2SWVudDFiWmNYZXA1Z1RmZlYyb3E5QTFKTDU4MEluQy1OUGV1SXhQcXNDaEloRGdlcWpzaWVILW1iSzJDdk4yVDJHekd0M3VIM0lRU0NJczUwaW1NLVZPLUFoMnBBc2t0aTFtRnhIMW5NNDDSAb4BQVVfeXFMTWlaNTJhLWRRTHUxOHpGVXJwY3NvSUgzTjRYNkJPc2JDYmdMVzB0dmNMR0tHcDltTU82bER6SXRGZDIyWHI4bS1zVnBqUlJNdTJHRUFzdDJGOVRkcjRPa2tUMF9lTkVtLS1OajdzbWdhOTJiQ2RiLXliS2ZUa2h2YnVyaGYwQzJqbE5MejQ2cHM2bks4b1BMSjRpRlduVmZkUnpLS2JPd3gzN01mMDh6Y0s0WHdUbTZORVFCMk5Pdw?oc=5)
+
+---
 
 ### [Exploring self-initiated health-related activities among people with multiple sclerosis: a survey study in Sweden](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5velBKZEpKMUpjcHFnLVJpa1RReWkxajJtbzRkUnVKMl9mVzhacnJsT19nQXdQbkFjYVA2WE9tVjB5TWVIdjNLYWVKbGhTeEEyWF83ZGFuR1dzNGtLcWFF?oc=5)
 
@@ -421,14 +429,6 @@ Source: [Chosunbiz](https://news.google.com/rss/articles/CBMilAFBVV95cUxOb0pZbGx
 2026-12-03
 
 Source: [PLOS](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVMzakctTjF4MklQbS1QZ3lSMWUtS3lYVWNkN0VkTklFOHdzRFdSbERNQldoaUlmWV9HMXA4QXVEYkpfeHpGemtBb3BxVnYwZ19kWFJZNW50NElmVERSYzJKQVczOTM0ZldWSGFCQlJjdjdpakozOFVaZldvNEU0UU02SE9NczJC?oc=5)
-
----
-
-### [Neuroimmunologie: KI soll bakterielle Wirkstoffe gegen Multiple Sklerose entwerfen](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeVZQMk0xQ0VRUnFIS2trb2hzMDB2NzljWU0tbFB6aU1zUmR0WTZUMS1ZeF9aWXhzX0dXbTFURUpZeHV5MGtxWml4VFp4OGdQU1lEODdHSXE3cEg1MjNqUkpYX0FHQzB0Nmx2MjlYbzUzNlY4b1pJR2tfODBUXzd0cHh5NmU2OGlRR0RrSW9heEMwR3BFdXktWkVR?oc=5)
-
-2026-12-03
-
-Source: [https://mt-portal.de/](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeVZQMk0xQ0VRUnFIS2trb2hzMDB2NzljWU0tbFB6aU1zUmR0WTZUMS1ZeF9aWXhzX0dXbTFURUpZeHV5MGtxWml4VFp4OGdQU1lEODdHSXE3cEg1MjNqUkpYX0FHQzB0Nmx2MjlYbzUzNlY4b1pJR2tfODBUXzd0cHh5NmU2OGlRR0RrSW9heEMwR3BFdXktWkVR?oc=5)
 
 ---
 

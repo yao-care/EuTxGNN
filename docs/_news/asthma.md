@@ -3,9 +3,9 @@ layout: default
 title: "asma (asthma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about asma (asthma). 22 articles, 3 related drugs."
+description: "Health news about asma (asthma). 25 articles, 3 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # asma (asthma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about asma (asthma)?">
-<strong>asma (asthma)</strong> currently has <strong>22 news articles</strong> and 3 related drugs.
+<strong>asma (asthma)</strong> currently has <strong>25 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “asma” and lists the 
 </ul>
 </div>
 
-## Related News (22)
+## Related News (25)
 
 ### [Descubren dos nuevos perfiles de asma infantil que podrían mejorar los tratamientos personalizados](https://news.google.com/rss/articles/CBMijgJBVV95cUxQeThCSW5rMjh2NnE3ZnFCUnk1TTQtcENEQTZ2WWNUZmFBdkx2REJCMldKTFI1dnVmYnFLa3RvY084YjREbmpVVUl2d1l0OE44RTByTFlMYzhoX1QtNHdDaksxYzlfSk8zeTgyNmFqMTlyVU5rYWN1UGl5Nmh3ME96cFBrQTVSeDB1cF9mYnZkX0xqejdDRTdtbnQwWjBrTl8zZVp6VG53a1dFWVpjOEFPR0dCbWRzaTF1bTBqM3JLaTJ3UnFSSzNSREdNdlRxZDlkbFpDcGxzZFBSY010LW14bVFkSEdab3dEYjV2dy0yYnk1dXd2dFZEQjlVRVd5UTBUWkRNUEFvbFJJdEdsMkHSAY4CQVVfeXFMT215dVd0RVFTLWRzeXJSUWZJNTFxUmJwcjJ5WEJzSEgzS2QtdzlYT1gwUjNMUW1KbC1tU05sTjBRVHpHQnZ3Z1RUTDdPTWtZM3RFckZhdHlQZW9OaXZhd080aHA5VXZQR3Q2QUlZQUdTdDZaYWdCWEstZFZveFNMNXcyNGtCamFIeWx6VUFldGJtVEY1TERhNms5MFlwaU1mVEItVGQ1dFprVGJ6bThSX2xlT0F4aWVTZ0FEZTcwZXVHY3pxTEtkaVh3VTZkbjRUOTY2ZjhLWW5pdGdqTGZ0cmV0VkZjVHdhd1lHdzNCVHB2dndKVFVXVy1TOGRXUTdvWjNHUUlMR0pJcmxROFhB?oc=5)
 
@@ -47,6 +47,30 @@ Source: [LaSexta](https://news.google.com/rss/articles/CBMijgJBVV95cUxQeThCSW5rM
 2026-12-21
 
 Source: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaWdlVGxNN0l3bXI0YzI2Q2ZhVVp6QWwxd3l5N1c2cWVNVVFCeWROalhMUC15TlZDbVRZWnowR2hYRHZTaVc1X1djVXFOczJlZEhhSlZXeXU3MG1RTnVmWmU2eXRUY054SWVETk1qSGI1RndYNjNhQUhNR3ZWdERkaVBrdFo?oc=5)
+
+---
+
+### [Colon-to-lung migration of IgA plasma cells drives a mucosal immune trade-off in allergic asthma](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
+
+2026-12-21
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
+
+---
+
+### [Pediatric Asthma Reports Show Disproportionate Allergy Signals for Omalizumab](https://news.google.com/rss/articles/CBMipAFBVV95cUxPbTdSWG53QmtUTk5rTy01SmpaOTJTcTZab0xPX2JvM1pXc3dHaVFTMnRCQ3FEajg0OHpDWnRuTkRpVktyOTBtZEwyLXJ6SG9JckRfZmtnOWZXUHlNQURCdW9MMkF0d3gyVDZNZ3BEcnRKNEdKZkZpSm1DMjZsblBOb1NTM3ZWMDN1cF81ckYyRWlTMnpLMklaNzc4YjJFQ0dYVVhiTA?oc=5)
+
+2026-12-20
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxPbTdSWG53QmtUTk5rTy01SmpaOTJTcTZab0xPX2JvM1pXc3dHaVFTMnRCQ3FEajg0OHpDWnRuTkRpVktyOTBtZEwyLXJ6SG9JckRfZmtnOWZXUHlNQURCdW9MMkF0d3gyVDZNZ3BEcnRKNEdKZkZpSm1DMjZsblBOb1NTM3ZWMDN1cF81ckYyRWlTMnpLMklaNzc4YjJFQ0dYVVhiTA?oc=5)
+
+---
+
+### [Season-specific associations of air pollution temperature and pollen with asthma emergency department visits in New York City](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aNlBON0FGcjcxZmVYSFoxNkJJdFpTekNjSkJwTGpORTdhbkN1bmZCTjRNcVRvaDlNU0QxOTd0N1ZKMExGeHdQM1FuOWRrTGpSWGd3Unc3aHdOWG5UdzVR?oc=5)
+
+2026-12-19
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aNlBON0FGcjcxZmVYSFoxNkJJdFpTekNjSkJwTGpORTdhbkN1bmZCTjRNcVRvaDlNU0QxOTd0N1ZKMExGeHdQM1FuOWRrTGpSWGd3Unc3aHdOWG5UdzVR?oc=5)
 
 ---
 

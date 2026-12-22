@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Inotersen. 10 predicted indications."
 permalink: /news/inotersen/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Inotersen News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Inotersen with the latest he
 
 ## Related News (50)
 
+### [Casadei out two months with appendicitis at FC Annecy - Tu Futbolero](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbm9Ka1lMNEROSTlmQXAyY0J2eHhtZzUwSEZNbjhBNU83QmlkeExnYVFEcVMwVXBLY3dvOFlPTmJhcnVudEYwVTh2OUN4bWhFUk02VE0ycUhqQ0JmVzVhQkstRV9CelpfQi1xcDdmTF9RSHNRZ25SbURjQWJYMVFSOFNmeXE5UDZZR1ZvOURZd0xkVmRVZEhaaVBTb1g?oc=5)
+
+2026-12-20 <span class="news-indication-tag">appendicitis</span>
+
+<span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
+
+Source: [Tu Futbolero](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbm9Ka1lMNEROSTlmQXAyY0J2eHhtZzUwSEZNbjhBNU83QmlkeExnYVFEcVMwVXBLY3dvOFlPTmJhcnVudEYwVTh2OUN4bWhFUk02VE0ycUhqQ0JmVzVhQkstRV9CelpfQi1xcDdmTF9RSHNRZ25SbURjQWJYMVFSOFNmeXE5UDZZR1ZvOURZd0xkVmRVZEhaaVBTb1g?oc=5)
+
+---
+
 ### [WHO: Meningitis in Iraq does not constitute an epidemic » Iraqi News Agency - وكالة الانباء العراقية (واع)](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVnQyQ3hYbGtrN1pjcUZUTmpHWFg0a19fbTJUZDliQ3I2UFd0SThkMkxfQzBMMk50d1JrbEVnMFBleXNCRGQ5YmUxWG4zSkNRdzRjM0ozOEpzRElKMEhwWHFhRG9IUXFxNHVqWWZXcFhxVDhfSTRlRXRGQ1kwUHNaYWV6aU9mcE55cTJfbUdnSXkxWHc?oc=5)
 
 2026-12-20 <span class="news-indication-tag">meningitis</span>
@@ -74,6 +84,16 @@ Source: [Yeni Safak English](https://news.google.com/rss/articles/CBMiuAFBVV95cU
 
 ---
 
+### [Child with appendicitis being taken to Masonic Children's Hospital, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSmRTMmZkb1JiUzVXTjl4SUZKajRyOHNmd2Y4Tmk3UHdNQjFkSTQtYlN5SUFOdFNDbUJUME94TDFDRExyX1JjZnBBemRUSzllbWFMbWdHVTd4eV9zSzItdVRpbVdVWUd6aEdKTlFzV0Y4WlJNV295c01RS1dsMXNyZFo5TnJmTzhqMFpHSk5ielFjS0wyX29WOUlxWFdGbXhPX2VGdm9zalRhUVlrWk1KaG5DWmh2UGt3OFd2M1BqVmtBeUU0Yzc5aGxxc3hnelQ1Rk5GNlFJRU5zUEU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">appendicitis</span>
+
+<span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSmRTMmZkb1JiUzVXTjl4SUZKajRyOHNmd2Y4Tmk3UHdNQjFkSTQtYlN5SUFOdFNDbUJUME94TDFDRExyX1JjZnBBemRUSzllbWFMbWdHVTd4eV9zSzItdVRpbVdVWUd6aEdKTlFzV0Y4WlJNV295c01RS1dsMXNyZFo5TnJmTzhqMFpHSk5ielFjS0wyX29WOUlxWFdGbXhPX2VGdm9zalRhUVlrWk1KaG5DWmh2UGt3OFd2M1BqVmtBeUU0Yzc5aGxxc3hnelQ1Rk5GNlFJRU5zUEU?oc=5)
+
+---
+
 ### [NHS extends free MenB meningitis jab deadline for young people in England - Birmingham Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcE0ya2ZocXNIcnhwb2JsT2lkNlBlUzNILUk4TGs0X2xfQUI3ckJndTlMVlJaaGdGYVBzVWRzcnNaVmtjWm55ZkNUcUhrOUZPVTM4aU9yc1pibVZKdUR2eU9weXR5X1JxMlpfd0h6eXNmSGZocUh3S3d2WkMzV0FWNVNhZFloREU0dXJsZFFBTEtJc3oxT0hIag?oc=5)
 
 2026-12-19 <span class="news-indication-tag">meningitis</span>
@@ -81,6 +101,16 @@ Source: [Yeni Safak English](https://news.google.com/rss/articles/CBMiuAFBVV95cU
 <span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
 
 Source: [Birmingham Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcE0ya2ZocXNIcnhwb2JsT2lkNlBlUzNILUk4TGs0X2xfQUI3ckJndTlMVlJaaGdGYVBzVWRzcnNaVmtjWm55ZkNUcUhrOUZPVTM4aU9yc1pibVZKdUR2eU9weXR5X1JxMlpfd0h6eXNmSGZocUh3S3d2WkMzV0FWNVNhZFloREU0dXJsZFFBTEtJc3oxT0hIag?oc=5)
+
+---
+
+### [Transport requested for minor with acute appendicitis from Cape Fear Valley Hoke ER Raeford NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMWhLVEdxUWpvcEtuSEc4X2l0bllrbzZjTVdJQTcwakY0bVpqaDVkWEtraFNiRjJVaTF5aGtkS3hGZlRWQ3lkeUc4SnY2WVY1SlE4NnRNUTZMSkd2N1U4M2JlTVJzcmNGMjd6dmhqY0E0SFZ6NXo0NVp4NUdSa1Q1eHBDbEN6X081dklKUWhQRGlFZFlkQVFZQWpaWXNrNEFqT0hoYkVoMmdJWmI5TXZ1MHpLRC1tcTdScTdaRzNPT1pFWVJsa2VEOXoxTjRGX3BjRFlxeU0tS0ZpTnFVT2p2SXFYMWJUdzRrZHNmSHBR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">appendicitis</span>
+
+<span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMWhLVEdxUWpvcEtuSEc4X2l0bllrbzZjTVdJQTcwakY0bVpqaDVkWEtraFNiRjJVaTF5aGtkS3hGZlRWQ3lkeUc4SnY2WVY1SlE4NnRNUTZMSkd2N1U4M2JlTVJzcmNGMjd6dmhqY0E0SFZ6NXo0NVp4NUdSa1Q1eHBDbEN6X081dklKUWhQRGlFZFlkQVFZQWpaWXNrNEFqT0hoYkVoMmdJWmI5TXZ1MHpLRC1tcTdScTdaRzNPT1pFWVJsa2VEOXoxTjRGX3BjRFlxeU0tS0ZpTnFVT2p2SXFYMWJUdzRrZHNmSHBR?oc=5)
 
 ---
 
@@ -521,36 +551,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVXNrS3
 <span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
 
 Source: [VOI.ID](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9HRVdWVDBVeEdHYl85TFcwaXplNjVGRmk4VDBsMFA5bGpEelFwTjYtcXlieTBTWTByTWpJbm5QajVWZlk?oc=5)
-
----
-
-### [Teesside dentist's meningitis death preventable - inquest jury](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JbnhPREtlVlZmc09YMU40RXhDOWk4SzJHMVdfd2lJU1pQOUtIUGh6TnMyZW9TZld2V3BPQldzcHhuY1otWHNka2hkQko5QjJ0amlhYUpJd1hJZW8?oc=5)
-
-2026-12-04 <span class="news-indication-tag">meningitis</span>
-
-<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JbnhPREtlVlZmc09YMU40RXhDOWk4SzJHMVdfd2lJU1pQOUtIUGh6TnMyZW9TZld2V3BPQldzcHhuY1otWHNka2hkQko5QjJ0amlhYUpJd1hJZW8?oc=5)
-
----
-
-### [Sanidad detecta dos brotes leves de meningitis vírica en Tenerife que afectan a nueve menores](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM0dPWkltak1qNWFQM0t4Sy05ckdrQ1ZleHFIRVdTdHNCRElqUjJlNkdLMU15dHg5NTN5UjdrdXRUUHNHVW1iWFZtLUtiX1lqNHgtQ2ptSEgyeEk5ZWl4b25QdjUxXzU0bWVSakx3N3dWX21tN21RaU1Ub2pJVExMbVY1TktFd2I5OURqU1c3SkxWMmVCS0JNZzU1TjRkZG11NVN3MXUyMUFLcWVQRWJtNkJSaFp3bjRTTU9FLVdudWNyN1ZoRUJYd2xKZU9aME0tMllMb001OWRiZw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">meningitis</span>
-
-<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
-
-Source: [ConSalud](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM0dPWkltak1qNWFQM0t4Sy05ckdrQ1ZleHFIRVdTdHNCRElqUjJlNkdLMU15dHg5NTN5UjdrdXRUUHNHVW1iWFZtLUtiX1lqNHgtQ2ptSEgyeEk5ZWl4b25QdjUxXzU0bWVSakx3N3dWX21tN21RaU1Ub2pJVExMbVY1TktFd2I5OURqU1c3SkxWMmVCS0JNZzU1TjRkZG11NVN3MXUyMUFLcWVQRWJtNkJSaFp3bjRTTU9FLVdudWNyN1ZoRUJYd2xKZU9aME0tMllMb001OWRiZw?oc=5)
-
----
-
-### [A male student in Ca Mau is suspected of having meningococcal meningitis, causing the entire class to stay home from school.](https://news.google.com/rss/articles/CBMijAFBVV95cUxNQU9FNWdFbGpMMFBSWndiWkdjcmRTek5ac21WNHVBVDRvX3dKQWJsM0VOWEVpOTJCUE1Ea3VLd1kwTklSM2Vobk5DSzFaODlJTjFpWktXRWlkSG9DbE0zQTBRdzFGcnNHTFRkT2laYjFpZGNrbHBqYVo1T1BCNlhTMHgwRHoxUnR3NFE4Ug?oc=5)
-
-2026-12-04 <span class="news-indication-tag">meningitis</span> <span class="news-indication-tag">meningococcal meningitis</span>
-
-<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNQU9FNWdFbGpMMFBSWndiWkdjcmRTek5ac21WNHVBVDRvX3dKQWJsM0VOWEVpOTJCUE1Ea3VLd1kwTklSM2Vobk5DSzFaODlJTjFpWktXRWlkSG9DbE0zQTBRdzFGcnNHTFRkT2laYjFpZGNrbHBqYVo1T1BCNlhTMHgwRHoxUnR3NFE4Ug?oc=5)
 
 ---
 
