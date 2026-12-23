@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Prilocaine. 10 predicted indications."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Prilocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Prilocaine?">
-<strong>Prilocaine</strong> currently has <strong>47 news articles</strong>, with 10 predicted indications.
+<strong>Prilocaine</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (48)
 
 ### [Active-Ingredient Emollient Improved Local Atopic Dermatitis Scores](https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkZvSHVRbWdtaWFQY01KZW9Mdk02ZG4ySmZ0UGI5dGVNRUhObGlpR05sdkFmSHdvZWpzQnRpaEE2elp6cW5yVlJKd0EwVGFYVnkzMDhfZlhjTzlNRVBUdWhEQWNsZmZ4OWVBMFZsWlQ1WUpNWFFyM005V1FIck5pWlRNTFJJcnhsODNLWkxFYWQzRlpfMmFB?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkZvSHVRbWdtaWFQY01KZW9Mdk02ZG4ySmZ0UGI5dGVNRUhObGlpR05sdkFmSHdvZWpzQnRpaEE2elp6cW5yVlJKd0EwVGFYVnkzMDhfZlhjTzlNRVBUdWhEQWNsZmZ4OWVBMFZsWlQ1WUpNWFFyM005V1FIck5pWlRNTFJJcnhsODNLWkxFYWQzRlpfMmFB?oc=5)
+
+---
+
+### [Bronchitis symptoms and when to worry about a cough - Her World Singapore](https://news.google.com/rss/articles/CBMisgFBVV95cUxNb2RGMUV1NTJUNUFvSjZQOS1TLWVNVVY4Z3lYUHBxZlRmU01VQUJ0QjgtN3pGc2RJZl93bEExeVV4MlF0b01HNWtMSlozWXZOU1Bmb3ZHdlB6Ry1ldGt1Tjg3NEdMVTFEcEktRElaRmd2NjhCN1ZRVlJIZDBZRHhFQUNWNzFFTnJmVU14X2ZuMEpXVEQyR2x6RllieUpqR2laZ29vSVpaeDFvSWxBWEZkMlRB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [Her World Singapore](https://news.google.com/rss/articles/CBMisgFBVV95cUxNb2RGMUV1NTJUNUFvSjZQOS1TLWVNVVY4Z3lYUHBxZlRmU01VQUJ0QjgtN3pGc2RJZl93bEExeVV4MlF0b01HNWtMSlozWXZOU1Bmb3ZHdlB6Ry1ldGt1Tjg3NEdMVTFEcEktRElaRmd2NjhCN1ZRVlJIZDBZRHhFQUNWNzFFTnJmVU14X2ZuMEpXVEQyR2x6RllieUpqR2laZ29vSVpaeDFvSWxBWEZkMlRB?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Cilastatin?">
-<strong>Cilastatin</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
+<strong>Cilastatin</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Bronchitis symptoms and when to worry about a cough - Her World Singapore](https://news.google.com/rss/articles/CBMisgFBVV95cUxNb2RGMUV1NTJUNUFvSjZQOS1TLWVNVVY4Z3lYUHBxZlRmU01VQUJ0QjgtN3pGc2RJZl93bEExeVV4MlF0b01HNWtMSlozWXZOU1Bmb3ZHdlB6Ry1ldGt1Tjg3NEdMVTFEcEktRElaRmd2NjhCN1ZRVlJIZDBZRHhFQUNWNzFFTnJmVU14X2ZuMEpXVEQyR2x6RllieUpqR2laZ29vSVpaeDFvSWxBWEZkMlRB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [Her World Singapore](https://news.google.com/rss/articles/CBMisgFBVV95cUxNb2RGMUV1NTJUNUFvSjZQOS1TLWVNVVY4Z3lYUHBxZlRmU01VQUJ0QjgtN3pGc2RJZl93bEExeVV4MlF0b01HNWtMSlozWXZOU1Bmb3ZHdlB6Ry1ldGt1Tjg3NEdMVTFEcEktRElaRmd2NjhCN1ZRVlJIZDBZRHhFQUNWNzFFTnJmVU14X2ZuMEpXVEQyR2x6RllieUpqR2laZ29vSVpaeDFvSWxBWEZkMlRB?oc=5)
+
+---
 
 ### [Verekitug Shows Promise in Treating Chronic Rhinosinusitis With Nasal Polyps, Finds Study - Medical Dialogues](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUUFyTl9SVUZsa0VjVkluRTJEZXA2Vm81YWxjRm41YVlLTmdqaHlDYjJod3Q2UVBqcGpVNWxHcnF5cDlMdXdUaEtTZmtOTmRNT2p6dHBmcDBhV2tSbGVwVWxQT3RpMmp6cGIzQmdRRUE2eTB4S3Y4R2NvdmREbE5OdXFRQnVMVGtqUXhERU9VTzh3dnVrUWRXQTkzcVBaaXBHWEIyYUcwdFphR3J6MmtKUlUwWlBxX0I4dWNtS0pkT0NpZmw2OEh4V0lJMkHSAdIBQVVfeXFMTzFQa3ZqRlFvUmpsRElTRjdZTk1TYlpYUjZBZTZPa3phWmh5U0NHWWN1SzFIS2ljSnNILVRwY05xRGN2UUVjei1UYUFqMkd5eVBObHhJZUMwMGVRS19GdHgwcXR5ZnM2RWVFM1hxVUVRVWV0WDNPaUFBVVp6blI4STFieHBEWjlPQmRBQ3RMd0VJWlBERk5zTEZqQXozWDktUDVzVnJKY3Z1cjlTT0wxMU9DaHdxZ2F1YTNuTjUyQzdXSWxlMEd4WG1lcmd4U3hoQjRR?oc=5)
 

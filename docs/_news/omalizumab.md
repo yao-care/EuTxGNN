@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Omalizumab with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li>bronchitis</li>
+<li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
 <li class="indication-matched">atopic eczema<span class="indication-tag">📰 atopic dermatitis</span></li>
 <li class="indication-matched">dermatitis<span class="indication-tag">📰 dermatitis</span></li>
 <li>bronchial neoplasm (disease)</li>
@@ -80,6 +80,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNS
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkZvSHVRbWdtaWFQY01KZW9Mdk02ZG4ySmZ0UGI5dGVNRUhObGlpR05sdkFmSHdvZWpzQnRpaEE2elp6cW5yVlJKd0EwVGFYVnkzMDhfZlhjTzlNRVBUdWhEQWNsZmZ4OWVBMFZsWlQ1WUpNWFFyM005V1FIck5pWlRNTFJJcnhsODNLWkxFYWQzRlpfMmFB?oc=5)
+
+---
+
+### [Bronchitis symptoms and when to worry about a cough - Her World Singapore](https://news.google.com/rss/articles/CBMisgFBVV95cUxNb2RGMUV1NTJUNUFvSjZQOS1TLWVNVVY4Z3lYUHBxZlRmU01VQUJ0QjgtN3pGc2RJZl93bEExeVV4MlF0b01HNWtMSlozWXZOU1Bmb3ZHdlB6Ry1ldGt1Tjg3NEdMVTFEcEktRElaRmd2NjhCN1ZRVlJIZDBZRHhFQUNWNzFFTnJmVU14X2ZuMEpXVEQyR2x6RllieUpqR2laZ29vSVpaeDFvSWxBWEZkMlRB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [Her World Singapore](https://news.google.com/rss/articles/CBMisgFBVV95cUxNb2RGMUV1NTJUNUFvSjZQOS1TLWVNVVY4Z3lYUHBxZlRmU01VQUJ0QjgtN3pGc2RJZl93bEExeVV4MlF0b01HNWtMSlozWXZOU1Bmb3ZHdlB6Ry1ldGt1Tjg3NEdMVTFEcEktRElaRmd2NjhCN1ZRVlJIZDBZRHhFQUNWNzFFTnJmVU14X2ZuMEpXVEQyR2x6RllieUpqR2laZ29vSVpaeDFvSWxBWEZkMlRB?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUHpV
 <span class="news-basis">Link: “omalizumab” → the news mentions this drug</span>
 
 Source: [Legal 500](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRTJtUmZCdlMtVU9zNGZtbHRPSHRoN0Vyc0JJeTdfOFQ4TER2V0dvbDZFbWNLX29kSC1maDNXd00zXy1JaFpVdzNPRmhvNHdOZGJBOGhKSWxiaHVYUUlFSk5mWWYtVEdqUl82aWVRWnJINkxnSDFuME9nbXVraWczLUhqSC1ZeWpCby1mLVlUX0RqaXpjNk41U281RkRhc3VncXI3eHBLQ2NxN2J6M0RaZmR1NlhLdWlNWjRvNGw0N29aUGU1OVNhcjEwY0pYQnlPb1pROGNXZmxwVkdmNkx0SXV0VkRCbTJVdGt0U2xSNDV2SzQ2R2FVZ1ZJazE?oc=5)
-
----
-
-### [Shionogi launches Vtama for atopic dermatitis in Japan - The Pharma Letter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOUQzTkxYeGhzV2I2SVFFeW5DMThscms4aWZfdmZ4WTNBeE1OVU0wMVJEbHp5T05yRWR6dllMMUwzanZWeDZVR3laOHFrNnFqTXRiWkJwdGhxN1kzRlFMQUdjX0NzNUNLT1dJc3Ryamt1bGdzWEhQUFdFM1IyWFBQZXZYZGFDdlVHZ2NpSDJKNUZBNGhXZUs4WGd1ZkFWc2s?oc=5)
-
-2026-12-07 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOUQzTkxYeGhzV2I2SVFFeW5DMThscms4aWZfdmZ4WTNBeE1OVU0wMVJEbHp5T05yRWR6dllMMUwzanZWeDZVR3laOHFrNnFqTXRiWkJwdGhxN1kzRlFMQUdjX0NzNUNLT1dJc3Ryamt1bGdzWEhQUFdFM1IyWFBQZXZYZGFDdlVHZ2NpSDJKNUZBNGhXZUs4WGd1ZkFWc2s?oc=5)
 
 ---
 

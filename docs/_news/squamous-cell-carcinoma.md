@@ -3,9 +3,9 @@ layout: default
 title: "squamous cell carcinoma News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about squamous cell carcinoma. 10 articles, 2 related drugs."
+description: "Health news about squamous cell carcinoma. 11 articles, 2 related drugs."
 permalink: /news/squamous-cell-carcinoma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # squamous cell carcinoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about squamous cell carcinoma?">
-<strong>squamous cell carcinoma</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
+<strong>squamous cell carcinoma</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “squamous cell carcinom
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Oral Squamous Cell Carcinoma During Pregnancy: A Case Report and Liter | IMCRJ - Dove Medical Press](https://news.google.com/rss/articles/CBMizgFBVV95cUxOeGNGN2dTZGYyNDVHdml6X1NHWTZMVk5CaE9pa2ZTbUh6Z015eWRHbTFfTVRha2NLZjNVT09jMHhDNHF4R3ZhQ01mOXFGNG9DOVd6WDFBS2JlLUszU3JUQ21zRDRpX1NmOHRHdjhTakJTN2NzVWwwdkxFUm1KSi1XZFR1SW8yYTJOZmZLM2VpV0NsX01xbTFTTTZuaG4tM0dKOFVSNkp6STRaRll3dS1vVDU5SFUxNWJaX00yVWdMN2UyRnZsbzlMSFdfUGFjUQ?oc=5)
+
+2026-12-23
+
+Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMizgFBVV95cUxOeGNGN2dTZGYyNDVHdml6X1NHWTZMVk5CaE9pa2ZTbUh6Z015eWRHbTFfTVRha2NLZjNVT09jMHhDNHF4R3ZhQ01mOXFGNG9DOVd6WDFBS2JlLUszU3JUQ21zRDRpX1NmOHRHdjhTakJTN2NzVWwwdkxFUm1KSi1XZFR1SW8yYTJOZmZLM2VpV0NsX01xbTFTTTZuaG4tM0dKOFVSNkp6STRaRll3dS1vVDU5SFUxNWJaX00yVWdMN2UyRnZsbzlMSFdfUGFjUQ?oc=5)
+
+---
 
 ### [Optimal neoadjuvant radiotherapy for resectable esophageal squamous cell carcinoma in the era of immunotherapy - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTFBUMjVON3RTTHYzRlVtVHkxV1FCZnVCV2tONlUyYTRUZjFOeEQyWWlFYnFnMHczMjJzandBdnA0XzVleldtRDRKUXZ5cGo4Ql8yWEtrMFFQWllNU3VBRHkzNnp2eWpEeUZYd3Rj?oc=5)
 

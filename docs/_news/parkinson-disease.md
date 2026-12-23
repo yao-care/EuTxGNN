@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Parkinson's (parkinson disease) News"
+title: "maladie de Parkinson (parkinson disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Parkinson's (parkinson disease). 25 articles, 1 related drugs."
+description: "Health news about maladie de Parkinson (parkinson disease). 24 articles, 1 related drugs."
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
-# Parkinson's (parkinson disease) News
+# maladie de Parkinson (parkinson disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Parkinson's (parkinson disease)?">
-<strong>Parkinson's (parkinson disease)</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about maladie de Parkinson (parkinson disease)?">
+<strong>maladie de Parkinson (parkinson disease)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Parkinson's” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “maladie de Parkinson” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,15 +30,7 @@ This page brings together the latest health news about “Parkinson's” and lis
 </ul>
 </div>
 
-## Related News (25)
-
-### [Scientists may have found a way to stop Parkinson’s in its tracks - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Gck9pNV9IcFc1RUtWSUs1RWpIR2JXOUFlLUMxN1A2QjlLOHhScVoxRTB2VlNObkU0MUw3Rkg5SFNCcXF1Tk5YWi1yeDNNZ3luLUJONUdGNktWVjMwZmwwR2JHUVlqTFZ2U2NuYjJaQQ?oc=5)
-
-2026-12-20
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Gck9pNV9IcFc1RUtWSUs1RWpIR2JXOUFlLUMxN1A2QjlLOHhScVoxRTB2VlNObkU0MUw3Rkg5SFNCcXF1Tk5YWi1yeDNNZ3luLUJONUdGNktWVjMwZmwwR2JHUVlqTFZ2U2NuYjJaQQ?oc=5)
-
----
+## Related News (24)
 
 ### [José Obeso, neurologue : "Un signe très fréquent de la maladie de Parkinson, auquel personne ne prête attention, est qu'un bras cesse de se balancer en marchant"](https://news.google.com/rss/articles/CBMigAFBVV95cUxNR2xCRld6QWI1Nl9mSzQtRzRzSmRjX1kxQUI0UVVvSV9KaWFTeVROMVRyTVk0VEp3UUM2dmdkM2xjVXpqWG9GYldtdkp1RzkxbUNJSHJUVkZJU25ldmVsRk1uZmIwaE5NSkljbTdUOThnM2tKR1pGZG5XVlJta1RiUQ?oc=5)
 

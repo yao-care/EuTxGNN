@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Vandetanib?">
-<strong>Vandetanib</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
+<strong>Vandetanib</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Vandetanib with the latest h
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (32)
+
+### [SHMT2 Expression Linked to Clear Cell Kidney Cancer Risk](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2hWN2YzMnJRWkEyYlc2RmRwcDd4Vm9fc3hqMFp1ZXYtenBELVJ6NXlpVHd2TXNYRWFiNlVzS0c0ckpRMDE1ajRMTXpGV05QTlVDcUpiRnV1NkRVS240dXlEM1Z4LWNHZlZMTlU3bWNNaU1YdHVpRTgyY0tGRUQ5czdyYjk2WUZ0?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">clear cell kidney cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “clear cell kidney cancer” → predicted indication “clear cell renal carcinoma” (L5); “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2hWN2YzMnJRWkEyYlc2RmRwcDd4Vm9fc3hqMFp1ZXYtenBELVJ6NXlpVHd2TXNYRWFiNlVzS0c0ckpRMDE1ajRMTXpGV05QTlVDcUpiRnV1NkRVS240dXlEM1Z4LWNHZlZMTlU3bWNNaU1YdHVpRTgyY0tGRUQ5czdyYjk2WUZ0?oc=5)
+
+---
+
+### [Higher B7-H3 Expression Associated With Poorer Survival in ccRCC](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVmFmd3BQaWpmdFJEd2VIV1A3OEd5TlkzUDBTR3hyWWx4eUpya180U1hONmdEdmFWTS1FMy12R2c3UkpUdG41YWoyR2hSZnBHX0k4aWtQZHZaZkRfMFpXNVBfekhqWjcxN1FmM0NENTBqWl9lQTNPUXN3cnlXYXB2MGZ1akNGRGtsUjl1V09BeGoxeFk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ccRCC</span>
+
+<span class="news-basis">Link: “ccRCC” → predicted indication “clear cell renal carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVmFmd3BQaWpmdFJEd2VIV1A3OEd5TlkzUDBTR3hyWWx4eUpya180U1hONmdEdmFWTS1FMy12R2c3UkpUdG41YWoyR2hSZnBHX0k4aWtQZHZaZkRfMFpXNVBfekhqWjcxN1FmM0NENTBqWl9lQTNPUXN3cnlXYXB2MGZ1akNGRGtsUjl1V09BeGoxeFk?oc=5)
+
+---
+
+### [Telix refiles Zircaix BLA, eyes first kidney cancer PET agent - BioWorld News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQdFY3Y3dMS201T3h1MDZYc0dIdHNWQlRaRDRJNzFQYk9UNlVsc1RIZEx1TXhlUVhuWERwMDVUYTU1NUZab1lEaFY3UGFoMEdxbmFyRHp6RW9Edlc3NUlLQ0JJbXAwZngyQ2xwRHkyd0EzSDg5UVJha3hwTW1sSVA5Tk9ramRUVGh4MTJSZE5lbF8xYWQtODEydFpvanQ4U0swUnk4?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
+
+Source: [BioWorld News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQdFY3Y3dMS201T3h1MDZYc0dIdHNWQlRaRDRJNzFQYk9UNlVsc1RIZEx1TXhlUVhuWERwMDVUYTU1NUZab1lEaFY3UGFoMEdxbmFyRHp6RW9Edlc3NUlLQ0JJbXAwZngyQ2xwRHkyd0EzSDg5UVJha3hwTW1sSVA5Tk9ramRUVGh4MTJSZE5lbF8xYWQtODEydFpvanQ4U0swUnk4?oc=5)
+
+---
 
 ### [Kidney Cancer Gene Overlap Tracks Loss of Normal Tubular Cells](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWVN0cVZ4NURZamZPcDV1cFdtNGpmSGxwUU5tUDdiOUlXWWFsZlVDNHlqSWhLUTJkSUMyNEZrWmxleWJyY1k0ZWloWGJPa3N0VlhYaWhjZXBDUlZ5c0hTNXgzRWR3Y1pzNXBEaHRzeFdGZmwtdWJUNUtocDlORWY3M0VZRjVKcFFNRTRMX3JjMnI?oc=5)
 

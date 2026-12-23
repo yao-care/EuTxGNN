@@ -3,7 +3,7 @@ layout: default
 title: "asma (asthma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about asma (asthma). 26 articles, 3 related drugs."
+description: "Health news about asma (asthma). 25 articles, 3 related drugs."
 permalink: /news/asthma/
 last_modified_at: 2026-12-23
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about asma (asthma)?">
-<strong>asma (asthma)</strong> currently has <strong>26 news articles</strong> and 3 related drugs.
+<strong>asma (asthma)</strong> currently has <strong>25 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “asma” and lists the 
 </ul>
 </div>
 
-## Related News (26)
+## Related News (25)
 
 ### [SEPAR alerta de los factores navideños que pueden agravar el asma y la EPOC - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNXBmbVFXNGx0bDRDMFkwWllPOFAzUnhhb3ZVWTNHUGNlVkt4ZGlBRG5MYjNWMFFIMUhiTjdUaFBfSkhSMThya21KZFFNb3dtS29Qd0NSYnNram9GZ2pMaS1OT1lKeUtsR21kajgzYkIwTTlraTUyWTctQThZdnZmODhlWVBWeThzbGVNVm5KelNJblA0RmVTNzBiZnBuZjJtWE1GWEZ6dDRLQW94eVg5VzdrVXo4TTUtXzVzYS1fVnlqUdIBvAFBVV95cUxNRGdiLTBScllqUW1RcjBLMWFPdW1kamI3emJXdVNaU204Z3VXejJhNlJDdzRrRzJFUTcycGZBbHFIVGZ4NnozaGRwM2dJV3Y4dzNCa1Nscm1HSjRNQkk4R2F5N3kyVElHeWRkbTJFbktabjJVN0FXSmpEbUZhSnRWeTdJNzR1cEdLb2JybUdKRTJ2NVBkLVpFTlB5TVVZVTljMHdLNFdPT1FFdTlWTEF5d1RYb1BhMWhmbHNpVQ?oc=5)
 
@@ -231,14 +231,6 @@ Source: [Наша Ніва](https://news.google.com/rss/articles/CBMiRkFVX3lxTFB
 2026-11-30
 
 Source: [Mondosanità](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdGt0emtRMzRWN0FISjU3eC1va01saVpmZnVrVVEtTnhKdUpWVG91RS1YMTlqSklKb1plQ3ZSM3c2N1E1SXpINDh4RGc3N1lRVS1ab1Z4bmRBMEVPME1CS3lRZ1NXbXhqS2pBUzhSamkxcGR1OU1kcnl1UFM3OFhDUDhLdXc2cU5wbHMzSVAydGM5Q1FueWpUWTg1eFVUby10bzJiVHk5N25EUGExdGtMUHN4VERXYzBQS0pjdjNINmV6cWZMUldTX1BGS0RxUm43UUk5d05rSC1UR28xRGJodTF6a2JSakhs?oc=5)
-
----
-
-### [Pourquoi l'orage aggrave l'asthme : l'humidité fait éclater les grains de pollen en fragments qui entrent dans les bronches](https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2hzb1NKUDUxUDNJLVBzMUpueV92QU5VSDhlV3hBcGZ6SE90d2J0c0RNUDVnU3llQ0dKTzlEeVZIYnRUWHd6RzdjeTE0bFBabV84QUxqck4zWDY3cnpvWUFyeXFtdnF4Yk5waXo0eUwxWEd0THF5VTdnT3U3ODdSVlBBT0J1M3o2OTZfczA1S053TlN4Uk0zLU5KTnVxaXNtcjNJQjV2VkJBQWhrYzFCQUxaNWJZVFE?oc=5)
-
-2026-11-23
-
-Source: [JeChange](https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2hzb1NKUDUxUDNJLVBzMUpueV92QU5VSDhlV3hBcGZ6SE90d2J0c0RNUDVnU3llQ0dKTzlEeVZIYnRUWHd6RzdjeTE0bFBabV84QUxqck4zWDY3cnpvWUFyeXFtdnF4Yk5waXo0eUwxWEd0THF5VTdnT3U3ODdSVlBBT0J1M3o2OTZfczA1S053TlN4Uk0zLU5KTnVxaXNtcjNJQjV2VkJBQWhrYzFCQUxaNWJZVFE?oc=5)
 
 ---
 

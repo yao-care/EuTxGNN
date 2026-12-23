@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 
 ## Related News (50)
 
+### [Protocol Sets Out Rodent Review of Acupuncture for Post-Stroke Depression](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVBVWGhfdWhyOUZMeWRueHJRTVFGdmhPb2l2MUY3cG5rREpIbzZlS2xUenBqT3U1YWtWLW1BZ2FWZUV5SC1LVUEwQ2ZXWlVwUjZidWIzQ1pxUWFUVVFvWFdwTTYzS1NJUFFwNHc3T2hPQWgwb2RVbGhUdDBPUVpqQzBGZEVhX01RYzI3Qm9MSHo2VGd6b0EzVjdXTjZhaTg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVBVWGhfdWhyOUZMeWRueHJRTVFGdmhPb2l2MUY3cG5rREpIbzZlS2xUenBqT3U1YWtWLW1BZ2FWZUV5SC1LVUEwQ2ZXWlVwUjZidWIzQ1pxUWFUVVFvWFdwTTYzS1NJUFFwNHc3T2hPQWgwb2RVbGhUdDBPUVpqQzBGZEVhX01RYzI3Qm9MSHo2VGd6b0EzVjdXTjZhaTg?oc=5)
+
+---
+
 ### [Le tre "V" dell'Istituto Superiore di Sanità per restare in salute durante le feste - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeHNMc2E4d3V4Y1VkSEhQWEFoUnNWUWtYa0hFckNOa0RZYmFNR2Z6dkxmZVdSeTRXeDlKX3JiRWJhTU1vVlVPRmFnRDdhWjA4UEwxQXJ4TWZaR0NwT01NbmllMjgwVmlDRUNPbjdNdHBrOVRPb25IdlhPN3ZqRm5hN0hOTUFHX1h1SnNPUUQ0bWhHWmJnTzRuMEl0X1BIY29qQ09rUHUxMHpJdWlfcEpydG1YNGUwVzRzN0gyNnBucHk1aExLUDRfXzhLamFBNXV6ZmlWczdETnlWdXd2ZHhIdtIB0gFBVV95cUxNbzNpVmtIYlZ4Sl8xbjROUGcwcnhjNkJUVUdFeS13YTQwWHVFMEpNNkt3elVycGZMNTA3S1E5TnRNMXhyb0NPT3haajhxZVQ4VzJRVzJQOUNYY2JpSThQalg4cm1OZGlxbGl4aHV5bkxqbmk2RFNwMjFyQ0ZVVk5HaWdYOUJVeWI0amhxVDMzX214WWhJTExCRFhsaW1Id3ZqUk9LdVRoUjY4SXRuLXhNQTg5OW9EaHEyVzl5UHlaRk95V1NvUWt1aEVyNldKTTNFV0E?oc=5)
 
 2026-12-22 <span class="news-indication-tag">diabete</span>
@@ -531,16 +541,6 @@ Source: [Euronews.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1lH
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [Sky TG24](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNm5hSmhrV2tmX05BRDlIZ3JaZ1ZrcGlyVWM4MGhYeVEwXy12Zlo2QTRFc0RVRU1NdkpKNmRfampaekU3SXZWeTYwMUNGeEFsVmNnT3JrZ2pfeHI2TWd2bEszNlEtRGRVaXAxMG94Q29YYjl2OVp3UTdmTlA3Y015OHFDMDBTUHc3eUpTTndwVHJ1M1luZ2xMdGUwaw?oc=5)
-
----
-
-### [Neue Erkenntnisse zum Typ-1-Diabetes - idw – Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjSWUyMXlMX0tEYVYxWThTUjliTW5NSUJ0M19aUE04dHVQOHNtRUdvRkhSa0VlTXRNb0JNOHo5Q1pESmlPczVLajFtNA?oc=5)
-
-2026-12-15 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [idw – Informationsdienst Wissenschaft](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjSWUyMXlMX0tEYVYxWThTUjliTW5NSUJ0M19aUE04dHVQOHNtRUdvRkhSa0VlTXRNb0JNOHo5Q1pESmlPczVLajFtNA?oc=5)
 
 ---
 

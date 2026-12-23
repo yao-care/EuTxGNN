@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Ocrelizumab News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [High-cholesterol diet may fuel inflammation in MS, mouse study finds - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMivAFBVV95cUxQQkdwUWhPZW5vM2V6SGl0Uko2ZklhYlA2WG4xbGJJV09lT2VldzRnTDZ0YkpRT2p4WVhMTFluT0cyUWRfcGxVbloyZDBRcGZsaV9QLXV1TUowcUMxSlgxLXRxbjc3a19ZQm9LOWxmRkxwVjN4OTVJUDR2VXJ2V0tuRWxZd2t1M1Y0MEVHV0lDY2kzWVJQTjl4MHZXVEw1cWNBY1JWOVZFbVEyTkZfQzdFS2dWWjBzWEVLUklUZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMivAFBVV95cUxQQkdwUWhPZW5vM2V6SGl0Uko2ZklhYlA2WG4xbGJJV09lT2VldzRnTDZ0YkpRT2p4WVhMTFluT0cyUWRfcGxVbloyZDBRcGZsaV9QLXV1TUowcUMxSlgxLXRxbjc3a19ZQm9LOWxmRkxwVjN4OTVJUDR2VXJ2V0tuRWxZd2t1M1Y0MEVHV0lDY2kzWVJQTjl4MHZXVEw1cWNBY1JWOVZFbVEyTkZfQzdFS2dWWjBzWEVLUklUZw?oc=5)
+
+---
 
 ### [Menor discapacidad con natalizumab que con ocrelizumab en esclerosis múltiple recurrente - IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNakFhZEpvejJWSktCYVlVRWhHRWJWNGlfNjBoMHo0angybXc1TUNwUklsUmdEc01ZUW5JekVUbElpR3F1Q0hxdFdDTHRpS1J2R3NjQ2xGLWp2SWVudDFiWmNYZXA1Z1RmZlYyb3E5QTFKTDU4MEluQy1OUGV1SXhQcXNDaEloRGdlcWpzaWVILW1iSzJDdk4yVDJHekd0M3VIM0lRU0NJczUwaW1NLVZPLUFoMnBBc2t0aTFtRnhIMW5NNDDSAb4BQVVfeXFMTWlaNTJhLWRRTHUxOHpGVXJwY3NvSUgzTjRYNkJPc2JDYmdMVzB0dmNMR0tHcDltTU82bER6SXRGZDIyWHI4bS1zVnBqUlJNdTJHRUFzdDJGOVRkcjRPa2tUMF9lTkVtLS1OajdzbWdhOTJiQ2RiLXliS2ZUa2h2YnVyaGYwQzJqbE5MejQ2cHM2bks4b1BMSjRpRlduVmZkUnpLS2JPd3gzN01mMDh6Y0s0WHdUbTZORVFCMk5Pdw?oc=5)
 
@@ -526,16 +536,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxQb0JJSGpYY2NxS
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxPckIwNXJxUmE5aFlseHVoaXZVT3h3a1hoQkROUFFJWUNGSXN2NE44UXMyQ3BIQ19WZVZ0ZmFiRi1hWTR5YlhkWEZaWlBhOG5XQVcydndkUC1tUEVhcTJRTWZPWWh6MnFOV2FNdmdXdUZlNF83a1BPSlIxcDdyYksyMmFWdnFGOHRHMUttd3JkTFZxMGNjVGhnMGNJYXhOUE9kZWFzRE1xNmlSMmRCTlRXWG5R?oc=5)
-
----
-
-### [Shared mechanisms in Alzheimer’s and multiple sclerosis may guide treatments](https://news.google.com/rss/articles/CBMilAFBVV95cUxOb0pZbGxsYXBHa1huUTFVUUZITXdDcU9zVGNBblZRT1hBZkxCY2hEa0V1V1UzMEpmYTRmbFJVTzE4NlBjWkd6MHVIN2FWdEFjdEZ3TGFqRjQxNllRdDVjbzRSRVlfYWFDZ0k5NjI1eHJKcUNEOXJqaXRKVy1feUYzcTAwTE51a01GbmpnekJaeHFEckZF0gGUAUFVX3lxTE5vSllsbGxhcEdrWG5RMVVRRkhNd0NxT3NUY0FuVlFPWEFmTEJjaERrRXVXVTMwSmZhNGZsUlVPMTg2UGNaR3owdUg3YVZ0QWN0RndMYWpGNDE2WVF0NWNvNFJFWV9hYUNnSTk2MjV4ckpxQ0Q5cmppdEpXLV95RjNxMDBMTnVrTUZuamd6Qlp4cURyRkU?oc=5)
-
-2026-12-04 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [Chosunbiz](https://news.google.com/rss/articles/CBMilAFBVV95cUxOb0pZbGxsYXBHa1huUTFVUUZITXdDcU9zVGNBblZRT1hBZkxCY2hEa0V1V1UzMEpmYTRmbFJVTzE4NlBjWkd6MHVIN2FWdEFjdEZ3TGFqRjQxNllRdDVjbzRSRVlfYWFDZ0k5NjI1eHJKcUNEOXJqaXRKVy1feUYzcTAwTE51a01GbmpnekJaeHFEckZF0gGUAUFVX3lxTE5vSllsbGxhcEdrWG5RMVVRRkhNd0NxT3NUY0FuVlFPWEFmTEJjaERrRXVXVTMwSmZhNGZsUlVPMTg2UGNaR3owdUg3YVZ0QWN0RndMYWpGNDE2WVF0NWNvNFJFWV9hYUNnSTk2MjV4ckpxQ0Q5cmppdEpXLV95RjNxMDBMTnVrTUZuamd6Qlp4cURyRkU?oc=5)
 
 ---
 

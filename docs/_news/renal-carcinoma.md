@@ -3,7 +3,7 @@ layout: default
 title: "kidney cancer (renal carcinoma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about kidney cancer (renal carcinoma). 20 articles, 1 related drugs."
+description: "Health news about kidney cancer (renal carcinoma). 22 articles, 1 related drugs."
 permalink: /news/renal-carcinoma/
 last_modified_at: 2026-12-23
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about kidney cancer (renal carcinoma)?">
-<strong>kidney cancer (renal carcinoma)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
+<strong>kidney cancer (renal carcinoma)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “kidney cancer” and l
 </ul>
 </div>
 
-## Related News (20)
+## Related News (22)
+
+### [SHMT2 Expression Linked to Clear Cell Kidney Cancer Risk](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2hWN2YzMnJRWkEyYlc2RmRwcDd4Vm9fc3hqMFp1ZXYtenBELVJ6NXlpVHd2TXNYRWFiNlVzS0c0ckpRMDE1ajRMTXpGV05QTlVDcUpiRnV1NkRVS240dXlEM1Z4LWNHZlZMTlU3bWNNaU1YdHVpRTgyY0tGRUQ5czdyYjk2WUZ0?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2hWN2YzMnJRWkEyYlc2RmRwcDd4Vm9fc3hqMFp1ZXYtenBELVJ6NXlpVHd2TXNYRWFiNlVzS0c0ckpRMDE1ajRMTXpGV05QTlVDcUpiRnV1NkRVS240dXlEM1Z4LWNHZlZMTlU3bWNNaU1YdHVpRTgyY0tGRUQ5czdyYjk2WUZ0?oc=5)
+
+---
+
+### [Telix refiles Zircaix BLA, eyes first kidney cancer PET agent - BioWorld News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQdFY3Y3dMS201T3h1MDZYc0dIdHNWQlRaRDRJNzFQYk9UNlVsc1RIZEx1TXhlUVhuWERwMDVUYTU1NUZab1lEaFY3UGFoMEdxbmFyRHp6RW9Edlc3NUlLQ0JJbXAwZngyQ2xwRHkyd0EzSDg5UVJha3hwTW1sSVA5Tk9ramRUVGh4MTJSZE5lbF8xYWQtODEydFpvanQ4U0swUnk4?oc=5)
+
+2026-12-22
+
+Source: [BioWorld News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQdFY3Y3dMS201T3h1MDZYc0dIdHNWQlRaRDRJNzFQYk9UNlVsc1RIZEx1TXhlUVhuWERwMDVUYTU1NUZab1lEaFY3UGFoMEdxbmFyRHp6RW9Edlc3NUlLQ0JJbXAwZngyQ2xwRHkyd0EzSDg5UVJha3hwTW1sSVA5Tk9ramRUVGh4MTJSZE5lbF8xYWQtODEydFpvanQ4U0swUnk4?oc=5)
+
+---
 
 ### [Kidney Cancer Gene Overlap Tracks Loss of Normal Tubular Cells](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWVN0cVZ4NURZamZPcDV1cFdtNGpmSGxwUU5tUDdiOUlXWWFsZlVDNHlqSWhLUTJkSUMyNEZrWmxleWJyY1k0ZWloWGJPa3N0VlhYaWhjZXBDUlZ5c0hTNXgzRWR3Y1pzNXBEaHRzeFdGZmwtdWJUNUtocDlORWY3M0VZRjVKcFFNRTRMX3JjMnI?oc=5)
 
