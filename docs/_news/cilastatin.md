@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cilastatin. 9 predicted indications."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Cilastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Cilastatin?">
-<strong>Cilastatin</strong> currently has <strong>17 news articles</strong>, with 9 predicted indications.
+<strong>Cilastatin</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (18)
 
 ### [Verekitug Shows Promise in Treating Chronic Rhinosinusitis With Nasal Polyps, Finds Study - Medical Dialogues](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUUFyTl9SVUZsa0VjVkluRTJEZXA2Vm81YWxjRm41YVlLTmdqaHlDYjJod3Q2UVBqcGpVNWxHcnF5cDlMdXdUaEtTZmtOTmRNT2p6dHBmcDBhV2tSbGVwVWxQT3RpMmp6cGIzQmdRRUE2eTB4S3Y4R2NvdmREbE5OdXFRQnVMVGtqUXhERU9VTzh3dnVrUWRXQTkzcVBaaXBHWEIyYUcwdFphR3J6MmtKUlUwWlBxX0I4dWNtS0pkT0NpZmw2OEh4V0lJMkHSAdIBQVVfeXFMTzFQa3ZqRlFvUmpsRElTRjdZTk1TYlpYUjZBZTZPa3phWmh5U0NHWWN1SzFIS2ljSnNILVRwY05xRGN2UUVjei1UYUFqMkd5eVBObHhJZUMwMGVRS19GdHgwcXR5ZnM2RWVFM1hxVUVRVWV0WDNPaUFBVVp6blI4STFieHBEWjlPQmRBQ3RMd0VJWlBERk5zTEZqQXozWDktUDVzVnJKY3Z1cjlTT0wxMU9DaHdxZ2F1YTNuTjUyQzdXSWxlMEd4WG1lcmd4U3hoQjRR?oc=5)
 
@@ -150,6 +150,16 @@ Source: [South Wales Argus](https://news.google.com/rss/articles/CBMiowFBVV95cUx
 <span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
 
 Source: [www.marketscreener.com](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYUZodE1ycC1LVkFfQjlkeDNsTl9EcnVTYzU4dnJ5OEo0cVlaUFhJTVpPNTFWOVRqRm50QnZhdE1SSktvWUNYUE52b1BRRDhDcC1hSXNGTVhVQVBkdlRvLS1BVGlWUDNGT3FZLUNuenV4XzhqUGZLaUJRNmJHMm1QT2Q2dFBxbnA3RWEtZjlwbkRaMV80NC14X2NVSDFIZWRvRHRvNkNFaE5RT3FjYkNGckN3eWNLRUdwT2hzelRoNHpfQUJ3dWxVUGZPMThZWi1hRHBnTUFRQTJwV2RTbUxQeXJ0OHBGci1TM1Foei1RWDBPLWNQVzBSMUcxTGlBQzFRemJsNndteDdKczRweUVVSTA3SHZBOWpkdFZJd0RZMHM1X2gwbnJZTkVZalRDRHl0WkN5djY0eW14X0NkYTRiemo3VHA5M3Q0SVpfTWc1TDNudG5wM3dqV3E5Wmd1VFhm?oc=5)
+
+---
+
+### [The Lancet Respiratory Medicine Publishes Positive Results from Phase 2 VIBRANT Trial Evaluating Verekitug in Chronic Rhinosinusitis with Nasal Polyps - Yahoo Finance](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUg4TkJqTHZTaVJEQ2xZWlV2cnV4LWlfekJzNHVkUm1ad0wxRjZqZjJxVkpzNWJQX1dwMGtJVXpxclE4NVJwUkdMMndrdVZFczVJT2ZWU2J5YVdydFBMQVp0Y2FfeFNnWmFMY1BKYW91S0ZjblRFQkpGNFBQNW9hZTN0bFhRN2FhenpMMEp4LUZvWlFIT01WX3Z2cDNjOWtRQWZaNnZwNzBHdHM?oc=5)
+
+2026-12-17 <span class="news-indication-tag">chronic rhinosinusitis</span>
+
+<span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUg4TkJqTHZTaVJEQ2xZWlV2cnV4LWlfekJzNHVkUm1ad0wxRjZqZjJxVkpzNWJQX1dwMGtJVXpxclE4NVJwUkdMMndrdVZFczVJT2ZWU2J5YVdydFBMQVp0Y2FfeFNnWmFMY1BKYW91S0ZjblRFQkpGNFBQNW9hZTN0bFhRN2FhenpMMEp4LUZvWlFIT01WX3Z2cDNjOWtRQWZaNnZwNzBHdHM?oc=5)
 
 ---
 

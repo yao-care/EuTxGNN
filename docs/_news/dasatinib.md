@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dasatinib. 9 predicted indications."
 permalink: /news/dasatinib/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Dasatinib News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Dasatinib with the latest he
 </div>
 
 ## Related News (50)
+
+### [Incapable de se soigner en France, une malade du cancer en appelle à la Cour de justice de la République - Yahoo Actualités](https://news.google.com/rss/articles/CBMijgFBVV95cUxQdHY3b1dDRmNoeDVyd195ZkxPb0FrejcxelRUbnI2djhFTU14T0tVRWRvejRyX2NUME9yY1JSc2REdk5pX1Z2WFVMZXRfRFZDUTJhY2VRakhfZlFEWWJWU0Q1VkFuMlQxLXQ1QmJtNUNKZlR5SWR4OWJFNmhVak9EUG00UzRRZjBGakp4UzJn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Yahoo Actualités](https://news.google.com/rss/articles/CBMijgFBVV95cUxQdHY3b1dDRmNoeDVyd195ZkxPb0FrejcxelRUbnI2djhFTU14T0tVRWRvejRyX2NUME9yY1JSc2REdk5pX1Z2WFVMZXRfRFZDUTJhY2VRakhfZlFEWWJWU0Q1VkFuMlQxLXQ1QmJtNUNKZlR5SWR4OWJFNmhVak9EUG00UzRRZjBGakp4UzJn?oc=5)
+
+---
 
 ### [Access to Molecular Testing for Lung Cancer Still Not Equitably Available - MedPage Today](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wc01Cc0RHRnRGeGo3OFpHNWRKT1k2WGJCZFN4dkhpVmtSQkhBUHpfalpfY3B0bmF3S1FtMTNJV0RyTXl0VC1wR1FwdURKbzRlWXdlNkM5QTNzQ216aWI0bg?oc=5)
 
@@ -203,6 +213,16 @@ Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMiqgFBVV9
 
 ---
 
+### [Integrative multi-omics characterization of integrin alpha 11 in gastric cancer and identification of candidate therapeutic compounds - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE1mVWNGMkREaEU4U1p1V0FsSHJuRExtZ0Q0UzdTVTZfYUJYZHI3MmVVZEdxenVjaGFLTHF5ZTVPTnEyWEliZ1BxUk5tMm5LS1JtQUJYVks2Uk5ZYlB3YkplMGYtdjFndDhaay1V?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE1mVWNGMkREaEU4U1p1V0FsSHJuRExtZ0Q0UzdTVTZfYUJYZHI3MmVVZEdxenVjaGFLTHF5ZTVPTnEyWEliZ1BxUk5tMm5LS1JtQUJYVks2Uk5ZYlB3YkplMGYtdjFndDhaay1V?oc=5)
+
+---
+
 ### [Optimal neoadjuvant radiotherapy for resectable esophageal squamous cell carcinoma in the era of immunotherapy - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTFBUMjVON3RTTHYzRlVtVHkxV1FCZnVCV2tONlUyYTRUZjFOeEQyWWlFYnFnMHczMjJzandBdnA0XzVleldtRDRKUXZ5cGo4Ql8yWEtrMFFQWllNU3VBRHkzNnp2eWpEeUZYd3Rj?oc=5)
 
 2026-12-22 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">squamous cell carcinoma</span>
@@ -333,6 +353,16 @@ Source: [The Independent](https://news.google.com/rss/articles/CBMimwFBVV95cUxNX
 
 ---
 
+### [Iron chelation lowered viability in a 3D colon cancer cell model](https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ20yU29mVWZuTjhDblNadXRHRXBFRlhwbnhQY3BzbUt5RG9hWk82dTF2cFRNdTdjRUxTQW4yd0ZaRlVZYnZKclhLVFN4WHNpckpaNUhVaEdSY2xSZml1TXlNVFF2bnVldERVRWlWM2VZSGFONWszT3I3S0dJRXpWcWJYWUlTcGd5cWdvNUpXUHVVdWs?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ20yU29mVWZuTjhDblNadXRHRXBFRlhwbnhQY3BzbUt5RG9hWk82dTF2cFRNdTdjRUxTQW4yd0ZaRlVZYnZKclhLVFN4WHNpckpaNUhVaEdSY2xSZml1TXlNVFF2bnVldERVRWlWM2VZSGFONWszT3I3S0dJRXpWcWJYWUlTcGd5cWdvNUpXUHVVdWs?oc=5)
+
+---
+
 ### [LBC star Nick Ferrari reveals skin cancer diagnosis - Daily Mail](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRzN1TjdwZlV0QmJzYmNRblNXWUZMZWpRZFFKZ29lNV9QQVMxaDNhTUZOVk5XLWhtZmpjTFdyeTdGeVFEdktSWWk4UThMQXFDbVBwajItWGdLSEl0a29EeTV6dkptNWRqN25EV2ZzNVVXM1psd092R0x3MFhETGxBeWFrQ19fOThqa19mU0h6TVVHR3hCM3ZCQU9VUmY4TUhYWTd0MXliM3d0SjA?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cancer</span>
@@ -403,6 +433,16 @@ Source: [RaiNews](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOb1hRdW9oN
 
 ---
 
+### [Liver Cancer Deaths Could Rise at Least 55% by 2040 Without Stronger Prevention and Early Detection Policies](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSzI4anR0Sl90THdoOXhVWXV5ekt1R2p3X2NWaFdNZmQyLTJndGl0VUhlOG02M3NIcFVqS0huRU9Eb0RVc3gyV1F5M2JmZFB3amxpWFV5ZUUtRDVwV1VKRlJuMmlSS1d5VkdSR080TFpUUzFLU09jNnFYMTJoSGVsZ1pocE1uMmJFenc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSzI4anR0Sl90THdoOXhVWXV5ekt1R2p3X2NWaFdNZmQyLTJndGl0VUhlOG02M3NIcFVqS0huRU9Eb0RVc3gyV1F5M2JmZFB3amxpWFV5ZUUtRDVwV1VKRlJuMmlSS1d5VkdSR080TFpUUzFLU09jNnFYMTJoSGVsZ1pocE1uMmJFenc?oc=5)
+
+---
+
 ### [Fusion nucléaire, vaccins contre le cancer, IA: les découvertes qui pourraient changer nos vies](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa2RzVmlpUFVhMVBTUnRNNU5NeGREcTYtVXppSjBtMVhka2lFVFFJTHNjM0JYUEpaQjYtVm9qd3l2Q2NCVmRDS21OS3h2TXpfcE04Mkhkc005SkJnTm9aT1IyT3lOanZEMWdVOFBBN3BqcDZZODI4aUo4V19Kb01CRTJ4UkNxaDZYSTgyQzNiOWNlenl5VUdtOE5QMHpxRGszUTVqbXBqTzFmaTBKOXIwY2lzZzBGMmV3aEZIb3lWdlRiYkppRTh6aDhqR0s0d3N6T2tpcDVnS1dZU211OWtXbg?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cancer</span>
@@ -410,6 +450,16 @@ Source: [RaiNews](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOb1hRdW9oN
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [RFI](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa2RzVmlpUFVhMVBTUnRNNU5NeGREcTYtVXppSjBtMVhka2lFVFFJTHNjM0JYUEpaQjYtVm9qd3l2Q2NCVmRDS21OS3h2TXpfcE04Mkhkc005SkJnTm9aT1IyT3lOanZEMWdVOFBBN3BqcDZZODI4aUo4V19Kb01CRTJ4UkNxaDZYSTgyQzNiOWNlenl5VUdtOE5QMHpxRGszUTVqbXBqTzFmaTBKOXIwY2lzZzBGMmV3aEZIb3lWdlRiYkppRTh6aDhqR0s0d3N6T2tpcDVnS1dZU211OWtXbg?oc=5)
+
+---
+
+### [Kidney Cancer Gene Overlap Tracks Loss of Normal Tubular Cells](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWVN0cVZ4NURZamZPcDV1cFdtNGpmSGxwUU5tUDdiOUlXWWFsZlVDNHlqSWhLUTJkSUMyNEZrWmxleWJyY1k0ZWloWGJPa3N0VlhYaWhjZXBDUlZ5c0hTNXgzRWR3Y1pzNXBEaHRzeFdGZmwtdWJUNUtocDlORWY3M0VZRjVKcFFNRTRMX3JjMnI?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWVN0cVZ4NURZamZPcDV1cFdtNGpmSGxwUU5tUDdiOUlXWWFsZlVDNHlqSWhLUTJkSUMyNEZrWmxleWJyY1k0ZWloWGJPa3N0VlhYaWhjZXBDUlZ5c0hTNXgzRWR3Y1pzNXBEaHRzeFdGZmwtdWJUNUtocDlORWY3M0VZRjVKcFFNRTRMX3JjMnI?oc=5)
 
 ---
 
@@ -490,56 +540,6 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxPWnN4VE
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPNWlHYzA4cUpWYjljbzVqM2hOb2hJbWtXWG9EZ1hNXzU2Tm9vTE5lRVRWRXVuX0JYcWFFNy1ORFJhb3pndDZKT0NXdklYcFJMcWlhdDJNamFsMVR2Yk5HaElvYld0UHVwWlo5VjZLbHc2R3ZiTTBjUmFDeWc5cC05Z3U1SW5nV2J6U2lubFRUeElvdG5YV0pBVlJR?oc=5)
-
----
-
-### [Child's Stage 2 Cancer Progresses to Stage 4 After Reliance on Unproven Treatments](https://news.google.com/rss/articles/CBMi7wJBVV95cUxQYWIwa0xCeHRNbExZcmxYeWdwLU9mWmt4eDVFbXhtWW5hekNrV0JVUEU5bm9WR0l2T2pibUJ2LWpiQUd2VkY5VF9Qd0MyWVZIUjhtSW9fMkU2TVFacDVlRnRtbXFReF9OM2FvOTlZdE5HYWsxV2RmV1lGd1Jlbkx6WkZ1OFhaMXZkNVE4YjlXWlNzdEF5Mkk1LWJxWktJT252UllMTW5FQnY0MXQzUkhaU25BcWgtYWxpR1RzcXMxY0padFBGOEVENGtMLUh0czVHdXhnMWlhTm1jTnBCVHBZMFBic1NydHFwcThrUl9jNzhScmtyT3dKcjUwbzQ1NmVwZkpBSk1iTWlsRm02YUZIeXk4c1dXVFZqaU8xMHNFT25GQTI2Zlo4M29Wa0xJOFo1YUNXOUZlYzluVFZQVkRJUmhMbE42bkZudmkwQXdYMzR0YnFXZEhzUW9Ga01NamRrNEpfSUVEWXJMWWhTYWU0?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Dailyhunt](https://news.google.com/rss/articles/CBMi7wJBVV95cUxQYWIwa0xCeHRNbExZcmxYeWdwLU9mWmt4eDVFbXhtWW5hekNrV0JVUEU5bm9WR0l2T2pibUJ2LWpiQUd2VkY5VF9Qd0MyWVZIUjhtSW9fMkU2TVFacDVlRnRtbXFReF9OM2FvOTlZdE5HYWsxV2RmV1lGd1Jlbkx6WkZ1OFhaMXZkNVE4YjlXWlNzdEF5Mkk1LWJxWktJT252UllMTW5FQnY0MXQzUkhaU25BcWgtYWxpR1RzcXMxY0padFBGOEVENGtMLUh0czVHdXhnMWlhTm1jTnBCVHBZMFBic1NydHFwcThrUl9jNzhScmtyT3dKcjUwbzQ1NmVwZkpBSk1iTWlsRm02YUZIeXk4c1dXVFZqaU8xMHNFT25GQTI2Zlo4M29Wa0xJOFo1YUNXOUZlYzluVFZQVkRJUmhMbE42bkZudmkwQXdYMzR0YnFXZEhzUW9Ga01NamRrNEpfSUVEWXJMWWhTYWU0?oc=5)
-
----
-
-### [MACC fund helps Wisconsin families through childhood cancer battles - Milwaukee Journal Sentinel](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMlVWWXh5M29aV2pxUFdtMjNZaVc2VFZsWXc1ckZzQnowRUk5UVZVdktjWVotQ0dlUElxTVJTdVF0bU9tanZIMGdmRS1TeWFlOV9HZDhkbExvc1BTc2lSVFRVYTBxR2toblRac3hEcFRPY3BWZ2szSHVTZmt1VHpMMlE4MjRxby1UTWdzTEVGSUsyNWdJbVRBX2p1ZHZhSXVhSjdCSTZRdlVNaFU0Ry1yZGg2dzFkdnRFYmJ6VnNIdzZRTW53b0J5Q2dvWEZ0SURfSFNfckRR?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Milwaukee Journal Sentinel](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMlVWWXh5M29aV2pxUFdtMjNZaVc2VFZsWXc1ckZzQnowRUk5UVZVdktjWVotQ0dlUElxTVJTdVF0bU9tanZIMGdmRS1TeWFlOV9HZDhkbExvc1BTc2lSVFRVYTBxR2toblRac3hEcFRPY3BWZ2szSHVTZmt1VHpMMlE4MjRxby1UTWdzTEVGSUsyNWdJbVRBX2p1ZHZhSXVhSjdCSTZRdlVNaFU0Ry1yZGg2dzFkdnRFYmJ6VnNIdzZRTW53b0J5Q2dvWEZ0SURfSFNfckRR?oc=5)
-
----
-
-### [Tumori, Fda autorizza test su terapia con candeggina. Le critiche - Sky TG24](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQnZ6ZzJ1X2NrS0pFREt5Y1VYVkhEdlNlWFJLZUpiUVA1Z3pfMFJndmg2R2x0QmVoS2FGdlNJaEJPZ2J5dlNqYWJ1Qy1vbWUyUGs0dFZBZXBzdkkxck5GamdtT0NzdVN3VVhqMDBTcW5ScEZnNUNzcmF1ZS1OOFFwUUhjcTZqQQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Link: “cancro” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Sky TG24](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQnZ6ZzJ1X2NrS0pFREt5Y1VYVkhEdlNlWFJLZUpiUVA1Z3pfMFJndmg2R2x0QmVoS2FGdlNJaEJPZ2J5dlNqYWJ1Qy1vbWUyUGs0dFZBZXBzdkkxck5GamdtT0NzdVN3VVhqMDBTcW5ScEZnNUNzcmF1ZS1OOFFwUUhjcTZqQQ?oc=5)
-
----
-
-### [New Immune Cell Strategy Targets High-Risk Childhood Cancer - خبرگزاری آنا](https://news.google.com/rss/articles/CBMikgFBVV95cUxOclFPeFhBS2dxNWNqWkN1R0pqc3prZ2NTR0ZoR2dFbEtuWWtrZV83bnJtYWxWOTdKSlVLZ1FkLW5naXp3bFVQX2lDUU40eUJZM3FPSjdnaVIzRmpxdkR6TzhVYUxuR1Rkc2kzZ0N3aVM2TGdsSFpQQzJQV2tLb1RKclV4WEU5Ul9fTnRKalh2eVlRdw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [خبرگزاری آنا](https://news.google.com/rss/articles/CBMikgFBVV95cUxOclFPeFhBS2dxNWNqWkN1R0pqc3prZ2NTR0ZoR2dFbEtuWWtrZV83bnJtYWxWOTdKSlVLZ1FkLW5naXp3bFVQX2lDUU40eUJZM3FPSjdnaVIzRmpxdkR6TzhVYUxuR1Rkc2kzZ0N3aVM2TGdsSFpQQzJQV2tLb1RKclV4WEU5Ul9fTnRKalh2eVlRdw?oc=5)
-
----
-
-### [Parents Take Child To Faith Healers For 18 Months, Ignore Cancer Treatment; Stage II Neuroblastoma Advances To Critical Stage IV](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTzlfY0pldzl3VFJIYms2c0M3a2lKbTJkdTI1U3g4TkczVzN2OHVuamFwcldIWHIxWWpYQWVWOXNWLVNtV0hpZTFwcGJndThXYVA3Q3lIZTB2b1JwU3VLNWx0NHVyYlkwWkdqelQtaUNJc0RWNlFGZlNSYjMzYWJFQlF6RmlZQlpZcnJZWTNXZ0s4M3UzRThHNlhvMmRvM0phSWZLOEdKNi0wVy1KeS1pdkhuS3kxSnRIbEdKT1BUOHVtamt6U3BjdEIwUVpQZXROdWdTcjZyQnRFUmh2YzBDVWVhNF9NVGdzdzBDRHk2NWRnLWlhanlfRlZR0gH_AUFVX3lxTE43YWh0RDFMd1M2a1dzdTJJRURvdWxSWGJ0cmZZTG1MN2xFNC1Ba0J0bDhYenh0ek9Ed3pyRXNoQVRnVFFCZXdPSnJ2SG1FX0tKT2ZnZkYzcGo3WEE5Q2h1MHp1bHp0dkRfbEpxUkctYU1YMHMzdmtrejIxZURSMjM3Um4wY0lmLTlvYndfTW9OaW1lR3M4ZFZwTUdYZmtzMWtwWDZyYkY2QlpkWkZubXQ0SW1UNm5SX1FMbXJ4cTRoNTllVEtZSTZWalp5V21tRWVmVjZZMWJFRFhyR1ZKbFJOXy14YmhNV3RWTUtPVGlQbGh2ZFBSZnBua0JHNVpadw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">neuroblastoma</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [NewsX](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTzlfY0pldzl3VFJIYms2c0M3a2lKbTJkdTI1U3g4TkczVzN2OHVuamFwcldIWHIxWWpYQWVWOXNWLVNtV0hpZTFwcGJndThXYVA3Q3lIZTB2b1JwU3VLNWx0NHVyYlkwWkdqelQtaUNJc0RWNlFGZlNSYjMzYWJFQlF6RmlZQlpZcnJZWTNXZ0s4M3UzRThHNlhvMmRvM0phSWZLOEdKNi0wVy1KeS1pdkhuS3kxSnRIbEdKT1BUOHVtamt6U3BjdEIwUVpQZXROdWdTcjZyQnRFUmh2YzBDVWVhNF9NVGdzdzBDRHk2NWRnLWlhanlfRlZR0gH_AUFVX3lxTE43YWh0RDFMd1M2a1dzdTJJRURvdWxSWGJ0cmZZTG1MN2xFNC1Ba0J0bDhYenh0ek9Ed3pyRXNoQVRnVFFCZXdPSnJ2SG1FX0tKT2ZnZkYzcGo3WEE5Q2h1MHp1bHp0dkRfbEpxUkctYU1YMHMzdmtrejIxZURSMjM3Um4wY0lmLTlvYndfTW9OaW1lR3M4ZFZwTUdYZmtzMWtwWDZyYkY2QlpkWkZubXQ0SW1UNm5SX1FMbXJ4cTRoNTllVEtZSTZWalp5V21tRWVmVjZZMWJFRFhyR1ZKbFJOXy14YmhNV3RWTUtPVGlQbGh2ZFBSZnBua0JHNVpadw?oc=5)
 
 ---
 

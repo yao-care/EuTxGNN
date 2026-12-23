@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Granisetron. 10 predicted indications."
 permalink: /news/granisetron/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Granisetron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Granisetron?">
-<strong>Granisetron</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
+<strong>Granisetron</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Granisetron with the latest 
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
 <li class="indication-matched">trichotillomania<span class="indication-tag">📰 trichotillomania</span></li>
 <li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
-<li>cold urticaria</li>
+<li class="indication-matched">cold urticaria<span class="indication-tag">📰 cold urticaria</span></li>
 <li>conjunctivitis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (28)
+
+### [Does cold weather make your skin itch?: It could be cold urticaria: 7 warning signs you shouldn't ignore - Bhaskar English](https://news.google.com/rss/articles/CBMiugFBVV95cUxQZkVpVExoZ1JIRVphdE82WmZ3SkMxV0hPTG9fbjZtTkpBLW9FclpVQW5jNkJ4aUVmWjVTSUMzalhhZE56Zm5OZ1Vjb2F2cWpadW9FVWg1aGh3TDFoV29wN09qZ2ZYQTF5c1k5VEd2TjZwQ2FnaExuZElsamRqNGN2S0RFcWtXX3BmS29mMVRqQlAzbjV1TndDeV93ZHRvUUZBOU1JR3BVbTdydmE0RnVnV0Z6QndVdC05Wnc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cold urticaria</span>
+
+<span class="news-basis">Link: “cold urticaria” → predicted indication “cold urticaria” (L5)</span>
+
+Source: [Bhaskar English](https://news.google.com/rss/articles/CBMiugFBVV95cUxQZkVpVExoZ1JIRVphdE82WmZ3SkMxV0hPTG9fbjZtTkpBLW9FclpVQW5jNkJ4aUVmWjVTSUMzalhhZE56Zm5OZ1Vjb2F2cWpadW9FVWg1aGh3TDFoV29wN09qZ2ZYQTF5c1k5VEd2TjZwQ2FnaExuZElsamRqNGN2S0RFcWtXX3BmS29mMVRqQlAzbjV1TndDeV93ZHRvUUZBOU1JR3BVbTdydmE0RnVnV0Z6QndVdC05Wnc?oc=5)
+
+---
 
 ### [ADARx Completes Enrollment in Phase 3 Clinical Trial for Onvuzosiran in Hereditary Angioedema - The Manila Times](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbWNfMmNfMkF0NWRCVFJRcmM2ZkFLdW5fZXVldTRJamR5Y0FQb0RiblE0NjJMV1lrT1ZraTlUc0Q1cXlDTmtFejZfTWc2VjdzMGxnbnJSZm9wNmNCcVFqSEZIc1hpSFo4X2l5amZmWGNEdU1ZeU1kb1NFRTR4U2tJMkZCZjE1ZUROdkw2dDhPZFo3RDlTbGNVZmttZ0FPYzEtSTJxU0pBeTg4a050T29NS0N6VU8wVTRaM3B2Ry16b3JPT1kyR3VrVERnbkJGbjhEVFRCSXBrWTBhQ0lveC0zeEFzZnM2MloxVXQ3aGdzOTRrWU9SdjlXSkxVb9IBgAJBVV95cUxOd1AwRlpHWnE0T1VlcXEtdXl0ZXlFaW4yMWpfTzR6Nkx4VllxSEtzck51N0dmR0dYa2gxcEpDQ0lILXFCR0tCRU8xUDZkcFpUV3htdEJYOGJlQWRtLXVjMEVJZENJTXJTemVUaXlaZk1pV19xR3NkMF9Ea2ZmaEFzSjlCcm9jaHZaY3UxSG9vVVd1elNEclVnUzlCazU2WTZ6V3dIallObG54SEtkYU9kSG5sazBYR09DalRFczBOdTlzNWxvejFUcVduSVM2MXdFOE1vT1VnWkNUdlR4ZkNkNjRkdWlzUTVpdEo0NzRLcXpxZUdDNE9Sa0NIM2ZjRmtw?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Granisetron with the latest 
 <span class="news-basis">Link: “angioedema” → predicted indication “angioedema” (L5)</span>
 
 Source: [The Manila Times](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbWNfMmNfMkF0NWRCVFJRcmM2ZkFLdW5fZXVldTRJamR5Y0FQb0RiblE0NjJMV1lrT1ZraTlUc0Q1cXlDTmtFejZfTWc2VjdzMGxnbnJSZm9wNmNCcVFqSEZIc1hpSFo4X2l5amZmWGNEdU1ZeU1kb1NFRTR4U2tJMkZCZjE1ZUROdkw2dDhPZFo3RDlTbGNVZmttZ0FPYzEtSTJxU0pBeTg4a050T29NS0N6VU8wVTRaM3B2Ry16b3JPT1kyR3VrVERnbkJGbjhEVFRCSXBrWTBhQ0lveC0zeEFzZnM2MloxVXQ3aGdzOTRrWU9SdjlXSkxVb9IBgAJBVV95cUxOd1AwRlpHWnE0T1VlcXEtdXl0ZXlFaW4yMWpfTzR6Nkx4VllxSEtzck51N0dmR0dYa2gxcEpDQ0lILXFCR0tCRU8xUDZkcFpUV3htdEJYOGJlQWRtLXVjMEVJZENJTXJTemVUaXlaZk1pV19xR3NkMF9Ea2ZmaEFzSjlCcm9jaHZaY3UxSG9vVVd1elNEclVnUzlCazU2WTZ6V3dIallObG54SEtkYU9kSG5sazBYR09DalRFczBOdTlzNWxvejFUcVduSVM2MXdFOE1vT1VnWkNUdlR4ZkNkNjRkdWlzUTVpdEo0NzRLcXpxZUdDNE9Sa0NIM2ZjRmtw?oc=5)
+
+---
+
+### [Can you be allergic to winter? Cold urticaria can turn an ice cream into a health risk](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYlRHSFdMT19ocFRrWTR5OUVodUNiNjl4Y2NVOW91TjAydEtUX1k1UEVyLUJVZTg2X0lKQ2F0QjR1YmlvdWljNUZKZV9RSVpRcUJNZ2pRUnVSS3lJS3h0dFZ4OC0xQmZ6NGRrUDlFQkNfaU9fdTQ3NXJNVmhRckh2N3dfTnRtd3FDV1pFY25zT1ZNYlXSAZgBQVVfeXFMTkQya0FZWUVGVmh3ODR5YjM1M1c5ODItbTlXMmZBYzVtWXB4ZjVXRlVaWmRSMXVUNDNfTHZLcnR0bkFTQ2lsWG40aE5BMjdKUDZGUkZCUWtzanBtVGpSc29jeHFpbk44V1RxYXJVQ01xaHhEZTktQmJ2OE90Vk9RV0JobzNncTR6dFJnRnRTTTJoVFMzbnJoMDk?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cold urticaria</span>
+
+<span class="news-basis">Link: “cold urticaria” → predicted indication “cold urticaria” (L5)</span>
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYlRHSFdMT19ocFRrWTR5OUVodUNiNjl4Y2NVOW91TjAydEtUX1k1UEVyLUJVZTg2X0lKQ2F0QjR1YmlvdWljNUZKZV9RSVpRcUJNZ2pRUnVSS3lJS3h0dFZ4OC0xQmZ6NGRrUDlFQkNfaU9fdTQ3NXJNVmhRckh2N3dfTnRtd3FDV1pFY25zT1ZNYlXSAZgBQVVfeXFMTkQya0FZWUVGVmh3ODR5YjM1M1c5ODItbTlXMmZBYzVtWXB4ZjVXRlVaWmRSMXVUNDNfTHZLcnR0bkFTQ2lsWG40aE5BMjdKUDZGUkZCUWtzanBtVGpSc29jeHFpbk44V1RxYXJVQ01xaHhEZTktQmJ2OE90Vk9RV0JobzNncTR6dFJnRnRTTTJoVFMzbnJoMDk?oc=5)
 
 ---
 

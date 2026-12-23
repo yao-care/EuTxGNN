@@ -3,9 +3,9 @@ layout: default
 title: "Schuppenflechte (psoriasis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Schuppenflechte (psoriasis). 21 articles, 5 related drugs."
+description: "Health news about Schuppenflechte (psoriasis). 22 articles, 5 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Schuppenflechte (psoriasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Schuppenflechte (psoriasis)?">
-<strong>Schuppenflechte (psoriasis)</strong> currently has <strong>21 news articles</strong> and 5 related drugs.
+<strong>Schuppenflechte (psoriasis)</strong> currently has <strong>22 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ This page brings together the latest health news about “Schuppenflechte” and
 </ul>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [Ekzem und Psoriasis: Wo Gedächtniszellen in der Haut überdauern - Biermann Medizin](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOHVUV1FQNlBzOU5oaUtfOVltYlNYeGJ1cnBjbWhJV2pRZ005bHZFdkpsNkxWbElqU1JSN196b2loSExmbjJ1SjlNdC1FX28xOWgxWWpvdm5Pdy1IUEl6ZkotQTdfLW91Y0IwVVZHcmpCbzYxeEdjU1p4RjdBeDNQcjNoVXVWVGNEaE1yMm1Ga1RvUzk0RWFvcw?oc=5)
+
+2026-12-23
+
+Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOHVUV1FQNlBzOU5oaUtfOVltYlNYeGJ1cnBjbWhJV2pRZ005bHZFdkpsNkxWbElqU1JSN196b2loSExmbjJ1SjlNdC1FX28xOWgxWWpvdm5Pdy1IUEl6ZkotQTdfLW91Y0IwVVZHcmpCbzYxeEdjU1p4RjdBeDNQcjNoVXVWVGNEaE1yMm1Ga1RvUzk0RWFvcw?oc=5)
+
+---
 
 ### [Arcutis Submits Supplemental New Drug Application to the FDA for ZORYVE® (roflumilast) Foam 0.3% to Expand Indication for Treatment of Plaque Psoriasis of the Scalp and Body for Children Down to 2 Years of Age - The Manila Times](https://news.google.com/rss/articles/CBMijwNBVV95cUxNSl9JQ01JVXd0dG53YXZhbXpOR1ViV3lzZC1JZnpza2ZJNTdVWC1xekZDR1JWQ0ZVVUQtdHZGNDVoTlN0TFd1SzRNcnV6RWxJNHh0eVNheHJCbS05U2I2MFNnaG1pZE1XNEM2OENvMnhDUTByeGswa2sxM013aHhYWnVxWVF0dVdBTGJZRy0wSVliaFd1YmVTTnY2c2s2WTdJeGJiaFduNzhrZTVFcW5WUlZTRDdja2hYbnBna3RIMFZJZ3RCV1JvV3dUR3pncGtOUm5PSDRJTjMyaTBxU2N1cUZVQmNHRW1sMC1lbTgtQnl4RGprZXdKelk3OGNsWHRjX1ZId0NvRGlmSlpMb1l6UEVtQWtQN0xCUGNsYWZMZ0dXUmljNTdSSmF0TG4zSkVFS3RiRXp3Q2QwNVRWQWxTQzd4amlXYWFBVWMxWGFZdktCOXVfdF9IMTJaQjJhNm5PbjVhN192XzF0Vy1mcW05NVlIc3RoZE5BZTExV1ZtTXEzcF9tMk53VUlCclpBQVHSAZQDQVVfeXFMTjFiUmJDSWxVRW1oZzF5ZmNiWVU1VmxWdnRYUW8wdUFuOVJZQ3ZVQUFsOF8tMDBPY1F2U3hQeHRFSWhtNEVzV0I2NmR5ZTVLTllfdUVyLWFibDJxWWZZZDNndXp5Yjc1WDQ2N09KOXl2c0R2NlhIVFBFbjJqMTVxd3dacVNISGF6X2VRZzBLVGRtSEhUM2E0eGRSN1hBUTNWZmhTeWdQeVVpTjlWSWc5bjEzbnU4TFFCVlpwSXdNaEhwUXVsN2FILThDelpJMGt3U3FITmRfVWZ5dURjQUJJalZvZldENG1ieDAwazRob21BQVRNWG9nRTZMaF9tNlN1ZFEyOTZpM19FbmFSMmd5cUpIU2dON2diMjdxcWx3RzR3bUx3SXk4WDRIVHk5SGxjT2RYTTBtekhRQy1KVXphdGo1ZEZLMmlSVjVOVjlWU1FJOVN5S3Rob1BjWUJvMjhjYnBicV9PTWVLdVZta2RvN0RmZ1BCYXp1Y2c1Q0EtUkhhY2xpQXJhbmdDd004UndiMi1CQW4?oc=5)
 

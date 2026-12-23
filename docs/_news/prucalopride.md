@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Prucalopride. 10 predicted indications."
 permalink: /news/prucalopride/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Prucalopride News
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Prucalopride with the latest
 <li class="indication-matched">oral candidiasis<span class="indication-tag">📰 oral thrush</span></li>
 <li>obsolete familial combined hyperlipidemia</li>
 <li>amyloidosis (disease)</li>
-<li>strongyloidiasis</li>
+<li class="indication-matched">strongyloidiasis<span class="indication-tag">📰 Strongyloides</span></li>
 <li>HIV infectious disease</li>
 <li>primary amyloidosis</li>
 <li>acquired amyloid peripheral neuropathy</li>
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Prucalopride with the latest
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [La Nuova Sardegna](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeDZQVHhmb2NVRV9yZ0VYb2RzbnR1dDBwc0dvOTFXb1BSdzZQaUg3N2FxUlZxQVZrUEtEOWEzWUVrWTJiSTQzLUhKN3RLVXBkcFRtNUtBd1ZnLWtxdGdGNXZHWkQ4YjVIc3F5RUZESU5IZ192MzFTRk4yWFJuWkdiRGpuOTZXaUUzeDVTTGhzbHI3REtKSThiYmlvaDl0M2NUR3U4MHI1NE1lUnhOdlVpNF9zdHhmX1huM09hR3AzZHY3aVVCSFRuVk9ScUJmMDBMdnA4NlFtLXA3WU85ZnN1Y0ViMjBSYmY2Nlo0eg?oc=5)
+
+---
+
+### [Warning: There is a risk of lifelong infection with Strongyloides worms.](https://news.google.com/rss/articles/CBMikgFBVV95cUxORGhNaXJGR2h1N251dFBmOWZRSmRLT2pWMzdLbjZLRm9HbGVPRl93VmxlYWdDU1dMbXNQdHVOdURxcDJRdlNLaElMZUpqVHh0T041QjdXaEVJbEpraFhMd092dTVfQllCOGZoYkc2YVNxMDBIa3ZMQV9nTWI3d2Nka1FGcnhvT3FSZGw1eVVZM2VuZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Strongyloides</span>
+
+<span class="news-basis">Link: “Strongyloides” → predicted indication “strongyloidiasis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxORGhNaXJGR2h1N251dFBmOWZRSmRLT2pWMzdLbjZLRm9HbGVPRl93VmxlYWdDU1dMbXNQdHVOdURxcDJRdlNLaElMZUpqVHh0T041QjdXaEVJbEpraFhMd092dTVfQllCOGZoYkc2YVNxMDBIa3ZMQV9nTWI3d2Nka1FGcnhvT3FSZGw1eVVZM2VuZw?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [maenner.media](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWF
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [MDR.de](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNTFmQmc4QmJhek1oT0FEa1MzVEtDNzIxS1BBNktySkZ4LTE0T2s5ZkpKSkVRVUQwTGkxZkxjMnA4Ml90SVBVV1UybmwySVhXV2ZTaExCaGt3bVc3RVI0NGlpV1FSdF9heDk5QVNZNXE3a09aQlZ0VzE0OEFqbzJSTG9KVlppNEVkTmJEbXJDYU5paDRQM3k2M1dJS1k2c1Q1eXNnY3BHUXJsSmxUMHc?oc=5)
-
----
-
-### [Aids und die 80er - Wie lebte mein queerer Onkel Fred? im TV Programm: 02.12. - 16:00 - ARD alpha](https://news.google.com/rss/articles/CBMiswFBVV95cUxPWjNDaFY3R2g5MHlvaGQxOFNOZjE2eHVycFQ0dUNRX1BQMlhueEgwSjl2d1djQmxoUk5waDh5V0NiODJ3ekJUQ1FoakV5QUxVaFdqODcwMDVycGFSWmJJLTZKcTd6eGFod1E1dl91QmN6elllOVRIY2JzWkVMdlBEYWtaa3A1eV93NndxQVlzcWE5TG9Za0hianhhbnJSbHcyeFJ6a19RWldKa3FmdDNjd1pOaw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [HÖRZU](https://news.google.com/rss/articles/CBMiswFBVV95cUxPWjNDaFY3R2g5MHlvaGQxOFNOZjE2eHVycFQ0dUNRX1BQMlhueEgwSjl2d1djQmxoUk5waDh5V0NiODJ3ekJUQ1FoakV5QUxVaFdqODcwMDVycGFSWmJJLTZKcTd6eGFod1E1dl91QmN6elllOVRIY2JzWkVMdlBEYWtaa3A1eV93NndxQVlzcWE5TG9Za0hianhhbnJSbHcyeFJ6a19RWldKa3FmdDNjd1pOaw?oc=5)
 
 ---
 

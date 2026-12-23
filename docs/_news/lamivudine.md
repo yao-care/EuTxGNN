@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Lamivudine. 5 predicted indications."
 permalink: /news/lamivudine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Lamivudine News
@@ -38,6 +38,96 @@ This page combines the AI-predicted indications for Lamivudine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Top 5 Hepatitis Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiaEFVX3lxTE83YkVVVEkzNFlHYWpHTXYzQWNsd1c3aDN4cmdBRFBvN2FOVkN3RVJfbGJpRjEzaVh0S3hkLTNpcG5FTU1GQjYyQTIzWWo1ZUpzR2tLVmI4ZkJQQU1DR3J3MkFVcUhjSU1s?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiaEFVX3lxTE83YkVVVEkzNFlHYWpHTXYzQWNsd1c3aDN4cmdBRFBvN2FOVkN3RVJfbGJpRjEzaVh0S3hkLTNpcG5FTU1GQjYyQTIzWWo1ZUpzR2tLVmI4ZkJQQU1DR3J3MkFVcUhjSU1s?oc=5)
+
+---
+
+### [China approves first targeted hepatitis B fibrosis drug - BioWorld News](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVmtlaC12LTBtdGFyck9qcF8wVUZwc21aakc2RngzbEx2TEZKWTJWX0ZPZFJXbGVPalgxVXVwbzVhanJDSF91XzZZYXNfUWxQLUloNGxzOW9xaW5DRG16VEFELUJLVk5vOGdBMDJWbzA1QUNtalJCMWJzeFdyeXNjenpGejRpTk82emR3dVc5cGhtdVI4WDZrOVVXWm8?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [BioWorld News](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVmtlaC12LTBtdGFyck9qcF8wVUZwc21aakc2RngzbEx2TEZKWTJWX0ZPZFJXbGVPalgxVXVwbzVhanJDSF91XzZZYXNfUWxQLUloNGxzOW9xaW5DRG16VEFELUJLVk5vOGdBMDJWbzA1QUNtalJCMWJzeFdyeXNjenpGejRpTk82emR3dVc5cGhtdVI4WDZrOVVXWm8?oc=5)
+
+---
+
+### [Hepatitis C, finger amputation, and hand paresis: man challenged mobilization, but the court sided with the Territorial Recruitment Center - Судово-юридична газета](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS3kwS3JPV2lBbUtaRFM0WnBTRWNleGJWSEhjTlVQdUdQSXc3aDdpZFNrM1dWOERNSDBaNF9qWUlPWHdFa2hyRjJwN0twN1prTDRMakgwX25TV0JSRnRFTXFXcmp4TlA4cHR5V2p2U0RPdGZlc0dFaWNJdF96bnQ0bFFHNkNMeHE3S1RPdmV3aTl3MEJrbmpscHdMOGZld3FGYUlvRG5BWVFkVHNjQWlpc0FfemZHSEFDWGFGYWNrNVRvMFVRVTgzUk1QVlE0b2hnTGt0WkdHSnRqeWJUVnl5UQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS3kwS3JPV2lBbUtaRFM0WnBTRWNleGJWSEhjTlVQdUdQSXc3aDdpZFNrM1dWOERNSDBaNF9qWUlPWHdFa2hyRjJwN0twN1prTDRMakgwX25TV0JSRnRFTXFXcmp4TlA4cHR5V2p2U0RPdGZlc0dFaWNJdF96bnQ0bFFHNkNMeHE3S1RPdmV3aTl3MEJrbmpscHdMOGZld3FGYUlvRG5BWVFkVHNjQWlpc0FfemZHSEFDWGFGYWNrNVRvMFVRVTgzUk1QVlE0b2hnTGt0WkdHSnRqeWJUVnl5UQ?oc=5)
+
+---
+
+### [Mavyret Weight Loss: Does This Hepatitis C Drug Cause It?](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ2k1WGVKdHRhR1dXVEZieDZrUWpTOXRMd2U2RjBOLVZJSF9UNnUwb1V6dmVJcnRtVTRwR29wT0JCT09hVklYU3ZQa0xpWGZuQUR1VFk0OFFuSFlTVEdHRUQ4c2ZfeVNGX2VmR1NGRDdBYnF0NldLOURBYTZFcXdEZVJ1VVhYZXhWZXVWbEstbEVLb3YwdGdZ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ2k1WGVKdHRhR1dXVEZieDZrUWpTOXRMd2U2RjBOLVZJSF9UNnUwb1V6dmVJcnRtVTRwR29wT0JCT09hVklYU3ZQa0xpWGZuQUR1VFk0OFFuSFlTVEdHRUQ4c2ZfeVNGX2VmR1NGRDdBYnF0NldLOURBYTZFcXdEZVJ1VVhYZXhWZXVWbEstbEVLb3YwdGdZ?oc=5)
+
+---
+
+### [Aligos Therapeutics (NASDAQ:ALGS) Sets Sights on 2027 Hepatitis B Study Milestones](https://news.google.com/rss/articles/CBMiugFBVV95cUxPOXZIU0lpWkhhVUZwZ2dWMnJoM2hVX2hBTmtpQ2Z5c2ppaG5hUGt2MXpIMVd3U0EtbDAyeDJ6MlFFeGxxTWNLQmhCdk1yVDdGTGJndURyeW03R0xSX19OTUoyenV6MVBib2IxWWhxSng4UDBnTkZ1bTMtQ1lEMThmb1I5LWpzRU1WUlhUb0NpcTE1TTZPa293UVMtaW9lcDhDeEhCUDdvVHZ4OTRwX3lpZWpQdXVPX09DNWc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMiugFBVV95cUxPOXZIU0lpWkhhVUZwZ2dWMnJoM2hVX2hBTmtpQ2Z5c2ppaG5hUGt2MXpIMVd3U0EtbDAyeDJ6MlFFeGxxTWNLQmhCdk1yVDdGTGJndURyeW03R0xSX19OTUoyenV6MVBib2IxWWhxSng4UDBnTkZ1bTMtQ1lEMThmb1I5LWpzRU1WUlhUb0NpcTE1TTZPa293UVMtaW9lcDhDeEhCUDdvVHZ4OTRwX3lpZWpQdXVPX09DNWc?oc=5)
+
+---
+
+### [Gut Microbiome Differences Mark Liver Failure in a Hepatitis B Study](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlpKb04zTnlQdE4zVWx6eTFvN2dUTklJLUFaNVFSMDFoUHpPdlpNN2RSVmRnMUlaVlhZMkhCMElsRGY1ci16YjFvVFM3X2M5eUpfV3dFeDhkMkhKV04tQ0Y2bnRkc1pGQWF2cnk4OTNVMTlqMGdnZDdRQlRwMlN6VVNnMXNkTW0tb2hjdkVXdUQ3OUtyMkxJdg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlpKb04zTnlQdE4zVWx6eTFvN2dUTklJLUFaNVFSMDFoUHpPdlpNN2RSVmRnMUlaVlhZMkhCMElsRGY1ci16YjFvVFM3X2M5eUpfV3dFeDhkMkhKV04tQ0Y2bnRkc1pGQWF2cnk4OTNVMTlqMGdnZDdRQlRwMlN6VVNnMXNkTW0tb2hjdkVXdUQ3OUtyMkxJdg?oc=5)
+
+---
+
+### [Hepatitis B: Silent infection Zimbabwe must not overlook](https://news.google.com/rss/articles/CBMikAFBVV95cUxQaE85XzNrbkloZktyTXB0cVVkTUVUazFUZzdwVkcxSEpXR0hxQko0OFg4OFdkR0VzbF9CemVvZVB5c0JUWWc3aFlsb3ptajNGOWFBdUc3UW9lMFhLWlV0bC1YQUdGMDVPVmttc1pUQkhJcGt0TS04LXVDcXU1YmNnT3JzemVCeU9vTkU0cm5oWnE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Herald.co.zw](https://news.google.com/rss/articles/CBMikAFBVV95cUxQaE85XzNrbkloZktyTXB0cVVkTUVUazFUZzdwVkcxSEpXR0hxQko0OFg4OFdkR0VzbF9CemVvZVB5c0JUWWc3aFlsb3ptajNGOWFBdUc3UW9lMFhLWlV0bC1YQUdGMDVPVmttc1pUQkhJcGt0TS04LXVDcXU1YmNnT3JzemVCeU9vTkU0cm5oWnE?oc=5)
+
+---
+
+### [Models Show Distinct Hepatitis E Paths on Belgian Pig Farms](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNzRNN3RHOGhMbWlJQm9kWExVTnQxdmFuOXJZSkVuWWpfUkdJSnZvVzBoQlhlcU1ZRzZJc2pBVmZ4anlaQ0JUcUgtVUtTdG5PaE4tbk5ZT1Fhem91d0djR096SE9tOFV1dFJQNTVGWFU0SmZ2WEdZTVlEQWtyNjlWOWw4TFBValFxbFBUVg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNzRNN3RHOGhMbWlJQm9kWExVTnQxdmFuOXJZSkVuWWpfUkdJSnZvVzBoQlhlcU1ZRzZJc2pBVmZ4anlaQ0JUcUgtVUtTdG5PaE4tbk5ZT1Fhem91d0djR096SE9tOFV1dFJQNTVGWFU0SmZ2WEdZTVlEQWtyNjlWOWw4TFBValFxbFBUVg?oc=5)
+
+---
+
+### [Clinical association of miR-4791 and FGL1 expression in hepatitis B infection and preliminary regulatory evidence in HepG2 cells](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zYlZvVlk3UmgzX0hkOEthamtXODNDRktnRlIyTUFYSm5ISWtBS3BWckExU1BwTGhjVV9lS2g0WHFSRTRWRkdfcHdPSjVUa2xsbzRMRE5QRXlYbGI3cFZj?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zYlZvVlk3UmgzX0hkOEthamtXODNDRktnRlIyTUFYSm5ISWtBS3BWckExU1BwTGhjVV9lS2g0WHFSRTRWRkdfcHdPSjVUa2xsbzRMRE5QRXlYbGI3cFZj?oc=5)
+
+---
 
 ### [Plus d'un million de morts par an : ce médicament rend le virus de l'hépatite B indétectable chez 1 patient sur 5 - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi8wFBVV95cUxORzhJX1dPUHpnamVqSF95dFdWNkluUVpXQ2xvM01aX0h6a1VrS1NzN2RUalFsVG5qVnRhRU5JM2JKdEdlVHpqN0xRTGlqLUhNMTNSV3NXeEZvQ2N5cUcxSm5ZUFpfQ2lvRHNmWlo4RG1ySUtZVVNzeERYanhsaV9lWl8zZXBJZmpBQjdna1Fzak0yOHpHRzdoWDYySno4VTZpaDBBdkhIRUdNV3A5RElxSmUxdFRZS2tMSHRIN1AtNmZhV2lNaEtxYzJzeWVoWGJtUnJTVW5nS2E5T1lhQ0dja0lmTTVZMXFvWng3MHVOZVptaG8?oc=5)
 
@@ -139,13 +229,13 @@ Source: [Nasdaq](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRkNlSXNiaF
 
 ---
 
-### [Abbott Launches Next-Generation Alinity Anti-HCV Assay to Enable Early Detection of Hepatitis C Antibodies - The Week](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVEh6RUtKMTcxSG5jbDU1c1REUDYzMi1zLWMxc2RUem0zTFRmckc0ZGNvWmhaczFmQTNLZU1SNm5DbU5vSEZ2TzNITnlSOEM2WS1FenZxTlhEeHJJWWlQSmllRVhoelA2WUZYTlk2VXhaeFlaNWQtdVp1OXlObkRWblBUQzRkdzVGLWpueTJ5VXdfY0hwNlk5TkFMdDBodGhXOGl4ZXpvZ3pZQ0p1ekJsSWFKNkhibTVyRzdKT3dFdEVoQkFHSjhNQVB2SEk2cU4tOVhUSDN3dW9rTUladV9qeGM3UEhaV2dDS09XcHNRQVRRNkRZZ3dhY3Ayc9IBgAJBVV95cUxQQnVnTHRTdzhJVmNnUm5abS1LQ1lZWVN6UlNUUDRJbGpkVzBmWURIdktydDRSWnpUUHRiQndoMnN4bFFIRV8yc3Ixc1hOWUpIQzBrTi15bGFTdWo0RG1sYzFwaTRmYXloS2FYeXhScXVsSnJGTFFDZFJTS2FoYVVKRGlydUt5WjE5X2tuVHRMNDZKUnJTY0FzMW5IU2t6cGU1ZlV5Z2VhTklXdGZDM1ZwbzBmS3RDUF9ZTkVIVU13OU40eFIwT1ItYWwxWHQ5NFN2ZERGMDBwTEI0a01HRjNoMFZYUnUzWm5ITGNwT2hTbGttOFFrSXZTLVotTXJER2ZS?oc=5)
+### [Abbott Launches Next-Generation Alinity Anti-HCV Assay To Enable Early Detection Of Hepatitis C Antibodies - Free Press Journal](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSmQxRmxSWGUzTTIzenVDSl84Z2Q3ZUlkOU5xaTBIeXpJRGJVVExyT3UzOXA3UXhIWHNfRGpaMmdxVlhfRGpfQVdVdHNvVy1reGxIOGFERTVVYnlldlR5ejdfYVhVZVZnLTNfaFZlMjctbzdmZEVKbE0zRWROV295UnFIVkdOdmEyek5mUmx0WDFBNDRMWUQ3c3BtY2UxV2dYX1FfeGw4VzJHU3ZaQjU2ZUpuamtlbGIweldzUUZ2Vng2VndOb2pZNU5XY0tpY2gzZExsbFRMWWpfOXEzQVV1VWpjNlBPUdIB6wFBVV95cUxPeG9IcDZ0WVJxcy1GRVlfZTV4VnlJSEpiczRLdFZObllrcElsNjJieFhEQ2ZiRnRPVFNiVzBGc0RjaTBSaDRlQ0kwM3BRVmhrTVNoN2lWdW1IZG9RbmhTc3RFWjFkVWxocWgzOFExM1NRNmpCQjM0YkFyT2pGeGZQYnZLNzlqWjRnTWx1WHhaaG9ZSkUta2pMQzBjTXF5UjdWNkxRUmpLTDcxS09TbFlMWXpZNTdHRXhYR1ZJRjN4VjFzZ04wYThiMFNDVVZCLUIxellobl9INmY2d2J0ZURyV19QSzZXd05qMzVN?oc=5)
 
 2026-12-17 <span class="news-indication-tag">hepatitis</span>
 
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
-Source: [The Week](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVEh6RUtKMTcxSG5jbDU1c1REUDYzMi1zLWMxc2RUem0zTFRmckc0ZGNvWmhaczFmQTNLZU1SNm5DbU5vSEZ2TzNITnlSOEM2WS1FenZxTlhEeHJJWWlQSmllRVhoelA2WUZYTlk2VXhaeFlaNWQtdVp1OXlObkRWblBUQzRkdzVGLWpueTJ5VXdfY0hwNlk5TkFMdDBodGhXOGl4ZXpvZ3pZQ0p1ekJsSWFKNkhibTVyRzdKT3dFdEVoQkFHSjhNQVB2SEk2cU4tOVhUSDN3dW9rTUladV9qeGM3UEhaV2dDS09XcHNRQVRRNkRZZ3dhY3Ayc9IBgAJBVV95cUxQQnVnTHRTdzhJVmNnUm5abS1LQ1lZWVN6UlNUUDRJbGpkVzBmWURIdktydDRSWnpUUHRiQndoMnN4bFFIRV8yc3Ixc1hOWUpIQzBrTi15bGFTdWo0RG1sYzFwaTRmYXloS2FYeXhScXVsSnJGTFFDZFJTS2FoYVVKRGlydUt5WjE5X2tuVHRMNDZKUnJTY0FzMW5IU2t6cGU1ZlV5Z2VhTklXdGZDM1ZwbzBmS3RDUF9ZTkVIVU13OU40eFIwT1ItYWwxWHQ5NFN2ZERGMDBwTEI0a01HRjNoMFZYUnUzWm5ITGNwT2hTbGttOFFrSXZTLVotTXJER2ZS?oc=5)
+Source: [Free Press Journal](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSmQxRmxSWGUzTTIzenVDSl84Z2Q3ZUlkOU5xaTBIeXpJRGJVVExyT3UzOXA3UXhIWHNfRGpaMmdxVlhfRGpfQVdVdHNvVy1reGxIOGFERTVVYnlldlR5ejdfYVhVZVZnLTNfaFZlMjctbzdmZEVKbE0zRWROV295UnFIVkdOdmEyek5mUmx0WDFBNDRMWUQ3c3BtY2UxV2dYX1FfeGw4VzJHU3ZaQjU2ZUpuamtlbGIweldzUUZ2Vng2VndOb2pZNU5XY0tpY2gzZExsbFRMWWpfOXEzQVV1VWpjNlBPUdIB6wFBVV95cUxPeG9IcDZ0WVJxcy1GRVlfZTV4VnlJSEpiczRLdFZObllrcElsNjJieFhEQ2ZiRnRPVFNiVzBGc0RjaTBSaDRlQ0kwM3BRVmhrTVNoN2lWdW1IZG9RbmhTc3RFWjFkVWxocWgzOFExM1NRNmpCQjM0YkFyT2pGeGZQYnZLNzlqWjRnTWx1WHhaaG9ZSkUta2pMQzBjTXF5UjdWNkxRUmpLTDcxS09TbFlMWXpZNTdHRXhYR1ZJRjN4VjFzZ04wYThiMFNDVVZCLUIxellobl9INmY2d2J0ZURyV19QSzZXd05qMzVN?oc=5) · [The Week](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVEh6RUtKMTcxSG5jbDU1c1REUDYzMi1zLWMxc2RUem0zTFRmckc0ZGNvWmhaczFmQTNLZU1SNm5DbU5vSEZ2TzNITnlSOEM2WS1FenZxTlhEeHJJWWlQSmllRVhoelA2WUZYTlk2VXhaeFlaNWQtdVp1OXlObkRWblBUQzRkdzVGLWpueTJ5VXdfY0hwNlk5TkFMdDBodGhXOGl4ZXpvZ3pZQ0p1ekJsSWFKNkhibTVyRzdKT3dFdEVoQkFHSjhNQVB2SEk2cU4tOVhUSDN3dW9rTUladV9qeGM3UEhaV2dDS09XcHNRQVRRNkRZZ3dhY3Ayc9IBgAJBVV95cUxQQnVnTHRTdzhJVmNnUm5abS1LQ1lZWVN6UlNUUDRJbGpkVzBmWURIdktydDRSWnpUUHRiQndoMnN4bFFIRV8yc3Ixc1hOWUpIQzBrTi15bGFTdWo0RG1sYzFwaTRmYXloS2FYeXhScXVsSnJGTFFDZFJTS2FoYVVKRGlydUt5WjE5X2tuVHRMNDZKUnJTY0FzMW5IU2t6cGU1ZlV5Z2VhTklXdGZDM1ZwbzBmS3RDUF9ZTkVIVU13OU40eFIwT1ItYWwxWHQ5NFN2ZERGMDBwTEI0a01HRjNoMFZYUnUzWm5ITGNwT2hTbGttOFFrSXZTLVotTXJER2ZS?oc=5)
 
 ---
 
@@ -446,96 +536,6 @@ Source: [The Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxQTXI2OGo1U
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3VFcDRnMjRDUWxScVJvTDhybEhpMjZ6ODNxZURoRHBWcUV2R1plMWYtMDNoa2s2ZlZ4eEUxTlN1aVRTd1h2M0ItbW5rdUNSMFAzWXlyamgzdmhMRDdWQnk0d05SaTB2a21WQzZIbVZXY1hQSGR1Z1UyTUk0QVd4U1VNMGtTOEnSAYwBQVVfeXFMTldkc2V2VUxrUmRPd2VBUnhWcldwT1ZCVEwyUzJqXzh5ekdsU3VkYXNzLURSUk8xeDU0TFZsdTlJa1NTd1Eyci1NQnk4ZjhRSUxJbGh5WVZkNmxKSUpUTXBLNGE2WTI2VjJKTHBORXJBY2VkRzl0MTRGaVZveVMzdzA5YlFpN1FrNFktZGw?oc=5)
-
----
-
-### [Decrease in hepatitis B newborn vaccination could lead to disease resurgence](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdWRjcEFLQ0xOeEVMT2xzUU1jMVlxZF9RanNFb3RlT3dzSDZOeTJmRWYzNGdvNWt4MEJFa3lBN25qeTk3b1h0SEFUdnR1aFNrTDBER2JMM2FRQVZjVTRad1FHdUxscDRYQkpibURTTnl2QklBUjMzblVTd3M2VFV2S09rRFRhNmIxSVY0?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Substack](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdWRjcEFLQ0xOeEVMT2xzUU1jMVlxZF9RanNFb3RlT3dzSDZOeTJmRWYzNGdvNWt4MEJFa3lBN25qeTk3b1h0SEFUdnR1aFNrTDBER2JMM2FRQVZjVTRad1FHdUxscDRYQkpibURTTnl2QklBUjMzblVTd3M2VFV2S09rRFRhNmIxSVY0?oc=5)
-
----
-
-### [FDA approves Hibsago for chronic hepatitis B - Briefs Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0JJRUhhTV9mamlaWUtNU0N6TTlIWUFPWkpsS1lUaFNVcjdhMmZEUlZGMkpHZ28wa2JYVkJaSHl4enpUTWdsdzV5b0FaUlZ1SmI5MGFMR3d3c2pTcUM3ZDJmS3NHZURqbmhGcEE5Ni01WENjOWtpbS1Lb3g2T2M4YnRIQ2ZId3RHVlFYWjRXLTk?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">chronic hepatitis B</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication; “chronic hepatitis B” → original (approved) indication</span>
-
-Source: [Briefs Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0JJRUhhTV9mamlaWUtNU0N6TTlIWUFPWkpsS1lUaFNVcjdhMmZEUlZGMkpHZ28wa2JYVkJaSHl4enpUTWdsdzV5b0FaUlZ1SmI5MGFMR3d3c2pTcUM3ZDJmS3NHZURqbmhGcEE5Ni01WENjOWtpbS1Lb3g2T2M4YnRIQ2ZId3RHVlFYWjRXLTk?oc=5) · [Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVXZIRVFleERlMUJteGtQcDNpbGZzZjFZT19BVThacGRpeDVTMnVRYnlnQ0RPY3NfaHIyTFA1czE3eGpWNU5LdTVyQnctTHBzOUhLMWxlUUlpQ2xtNFpvLTdGUWk0UXZQTXdkOHVwQ0JFWVhaVy1EbEpsR011REtDUzhmZF9oRXRERUd6eUItVm1pZw?oc=5)
-
----
-
-### [Growth in the Chronic Hepatitis B Market Driven by Innovation and Increasing Applications](https://news.google.com/rss/articles/CBMingFBVV95cUxNd0x1Tm54QWVTamNmWDJiMkVGXzVUTEtxQURYdGF3VUo3a3ptdnFoOGplLWRzS0drd3NFNU5ZWmNGTGpVZzJUdmJXVGlNaFF3Z3Z5LUFPaEFLS1pXQWluMklQN1RsMEp6eDAyWE1SZk9vRk51YTNKMzlGcTIyamlQOEo2b2t1SHVQUVlRQndfcm1TRXRNMHFqTHRFMFlnUQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxNd0x1Tm54QWVTamNmWDJiMkVGXzVUTEtxQURYdGF3VUo3a3ptdnFoOGplLWRzS0drd3NFNU5ZWmNGTGpVZzJUdmJXVGlNaFF3Z3Z5LUFPaEFLS1pXQWluMklQN1RsMEp6eDAyWE1SZk9vRk51YTNKMzlGcTIyamlQOEo2b2t1SHVQUVlRQndfcm1TRXRNMHFqTHRFMFlnUQ?oc=5)
-
----
-
-### [Lower Nitric Oxide Linked to Liver Cancer After Antiviral Hepatitis C Cure](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Nitric Oxide</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
-
----
-
-### [Four-antigen mRNA vaccine lowers hepatitis B markers in chronic mouse models](https://news.google.com/rss/articles/CBMiowFBVV95cUxQV3pUUWhpTlFxRjdZYm9hWE1KRy11UHBRYkxzNGdKSmd3OXo0MUdDMkxhM2RUNDBFYTY2dlQ2SUJ5UW9oTWR0b3N0cG9OcEd4cDZLVkp3dHJDbldkR3NXT2pqRU44d29TYUItcUVueGR1VmtJSkpxNi02cmpmSEE0LW1VVUNlZWtvNVl0V09HLWUzM3NmS09OblhtU1FGSnlnZF9V?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQV3pUUWhpTlFxRjdZYm9hWE1KRy11UHBRYkxzNGdKSmd3OXo0MUdDMkxhM2RUNDBFYTY2dlQ2SUJ5UW9oTWR0b3N0cG9OcEd4cDZLVkp3dHJDbldkR3NXT2pqRU44d29TYUItcUVueGR1VmtJSkpxNi02cmpmSEE0LW1VVUNlZWtvNVl0V09HLWUzM3NmS09OblhtU1FGSnlnZF9V?oc=5)
-
----
-
-### [Diagnosing MASLD in Chronic Hepatitis B - Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxPSi1GcnowX2YzV3pxMTBDdk1JZDY1Y0ItVElFMG9ELXVXZXM1QWdfTXdwQUhGa2V1RTU0QVR2bDJ5RlF0Qzg3cWs4WTZ5bnZuZUxlUVRWeV9QSk5rV1NhY1Nna2JpS2ZrM2tqTjdTY0swNUg4d3V5cWFsaWJzQXJBREJ6Qk9IMDhrTUlPSi1GazRwS294NkFCUmlXdmluUQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxPSi1GcnowX2YzV3pxMTBDdk1JZDY1Y0ItVElFMG9ELXVXZXM1QWdfTXdwQUhGa2V1RTU0QVR2bDJ5RlF0Qzg3cWs4WTZ5bnZuZUxlUVRWeV9QSk5rV1NhY1Nna2JpS2ZrM2tqTjdTY0swNUg4d3V5cWFsaWJzQXJBREJ6Qk9IMDhrTUlPSi1GazRwS294NkFCUmlXdmluUQ?oc=5)
-
----
-
-### [More states nix barriers to hepatitis C cure — but many people still don’t get treated - The Miami Times](https://news.google.com/rss/articles/CBMimgJBVV95cUxPVVNoTkwwVEt2dWV4VXRWTEIweHpfUGI5eVdELTZPQXU3T2V6ZDl0UnQ2Y0h2T09Xb1BrdVlodnJiWWg1Y3ZPdy1OSE9XcXkzZFlUSGZyelJVREtKUzQ2blJhR1otVnB0U3VhMmtFRmZ6bF8zSlNVajc2ZlU4NW9xTWs4SkNfREtwYTJVMDRJVGFPRG95eEtRYlRGQlFYV3E2WVBPLVRUaVlBMlRFRXdCekNHRndFWFJBWGp1ZVNYSGxzaVlORG13czlXRDNuWmdLZVJYN045RXZ0RVQwelRmM1Q5WGI5WFVTSVBzcWNNRzNXVjF4MEVEQ3oxQ2wzaVpVc3FTSk5BVHE5dE41anBXUG0wb1ZXTm02M1HSAZoCQVVfeXFMT1VTaE5MMFRLdnVleFV0VkxCMHh6X1BiOXlXRC02T0F1N09lemQ5dFJ0NmNIdk9PV29Qa3VZaHZyYlloNWN2T3ctTkhPV3F5M2RZVEhmcnpSVURLSlM0Nm5SYUdaLVZwdFN1YTJrRUZmemxfM0pTVWo3NmZVODVvcU1rOEpDX0RLcGEyVTA0SVRhT0RveXhLUWJURkJRWFdxNllQTy1UVGlZQTJURUV3QnpDR0Z3RVhSQVhqdWVTWEhsc2lZTkRtd3M5V0QzblpnS2VSWDdOOUV2dEVUMHpUZjNUOVhiOVhVU0lQc3FjTUczV1YxeDBFREN6MUNsM2laVXNxU0pOQVRxOXRONWpwV1BtMG9WV05tNjNR?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [The Miami Times](https://news.google.com/rss/articles/CBMimgJBVV95cUxPVVNoTkwwVEt2dWV4VXRWTEIweHpfUGI5eVdELTZPQXU3T2V6ZDl0UnQ2Y0h2T09Xb1BrdVlodnJiWWg1Y3ZPdy1OSE9XcXkzZFlUSGZyelJVREtKUzQ2blJhR1otVnB0U3VhMmtFRmZ6bF8zSlNVajc2ZlU4NW9xTWs4SkNfREtwYTJVMDRJVGFPRG95eEtRYlRGQlFYV3E2WVBPLVRUaVlBMlRFRXdCekNHRndFWFJBWGp1ZVNYSGxzaVlORG13czlXRDNuWmdLZVJYN045RXZ0RVQwelRmM1Q5WGI5WFVTSVBzcWNNRzNXVjF4MEVEQ3oxQ2wzaVpVc3FTSk5BVHE5dE41anBXUG0wb1ZXTm02M1HSAZoCQVVfeXFMT1VTaE5MMFRLdnVleFV0VkxCMHh6X1BiOXlXRC02T0F1N09lemQ5dFJ0NmNIdk9PV29Qa3VZaHZyYlloNWN2T3ctTkhPV3F5M2RZVEhmcnpSVURLSlM0Nm5SYUdaLVZwdFN1YTJrRUZmemxfM0pTVWo3NmZVODVvcU1rOEpDX0RLcGEyVTA0SVRhT0RveXhLUWJURkJRWFdxNllQTy1UVGlZQTJURUV3QnpDR0Z3RVhSQVhqdWVTWEhsc2lZTkRtd3M5V0QzblpnS2VSWDdOOUV2dEVUMHpUZjNUOVhiOVhVU0lQc3FjTUczV1YxeDBFREN6MUNsM2laVXNxU0pOQVRxOXRONWpwV1BtMG9WV05tNjNR?oc=5)
-
----
-
-### [Hepatitis B Vaccine Rate Drops in Newborns Following CDC Changes - Hep Treatment News](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ3lhOFJPN0MyVFV2OWhFRFRnaXgtdkFBREtMRlU5SG5scWdxcTZLRUZqSThfTUNVN1dtN0M0TUYwYTZUQmFwakd3eEEwZXBfTUozazFrdTN3OVZPTWRoTHo1X3ZoNk41RkV1M0pYd3c3NjF1elpOSmFLMC1heldOTHJSVUk4S0dySm81cDdnV0l0V1MzTGRF?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Hep Treatment News](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ3lhOFJPN0MyVFV2OWhFRFRnaXgtdkFBREtMRlU5SG5scWdxcTZLRUZqSThfTUNVN1dtN0M0TUYwYTZUQmFwakd3eEEwZXBfTUozazFrdTN3OVZPTWRoTHo1X3ZoNk41RkV1M0pYd3c3NjF1elpOSmFLMC1heldOTHJSVUk4S0dySm81cDdnV0l0V1MzTGRF?oc=5)
-
----
-
-### [Liver Cancer Risk Varies by Up to Sixfold in Treated Hepatitis B Patients](https://news.google.com/rss/articles/CBMiS0FVX3lxTE93MDY5Q2h5dUxxYU1ST3A5TEt6emF5YmpyX3JtREtxRXBjUVYxbzdfbUF1OVJmbGZyLWlBR25td1l3ZnU3UnlNanRVZw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE93MDY5Q2h5dUxxYU1ST3A5TEt6emF5YmpyX3JtREtxRXBjUVYxbzdfbUF1OVJmbGZyLWlBR25td1l3ZnU3UnlNanRVZw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Natalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Natalizumab?">
-<strong>Natalizumab</strong> currently has <strong>23 news articles</strong>, with 5 predicted indications.
+<strong>Natalizumab</strong> currently has <strong>24 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Ekzem und Psoriasis: Wo Gedächtniszellen in der Haut überdauern - Biermann Medizin](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOHVUV1FQNlBzOU5oaUtfOVltYlNYeGJ1cnBjbWhJV2pRZ005bHZFdkpsNkxWbElqU1JSN196b2loSExmbjJ1SjlNdC1FX28xOWgxWWpvdm5Pdy1IUEl6ZkotQTdfLW91Y0IwVVZHcmpCbzYxeEdjU1p4RjdBeDNQcjNoVXVWVGNEaE1yMm1Ga1RvUzk0RWFvcw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOHVUV1FQNlBzOU5oaUtfOVltYlNYeGJ1cnBjbWhJV2pRZ005bHZFdkpsNkxWbElqU1JSN196b2loSExmbjJ1SjlNdC1FX28xOWgxWWpvdm5Pdy1IUEl6ZkotQTdfLW91Y0IwVVZHcmpCbzYxeEdjU1p4RjdBeDNQcjNoVXVWVGNEaE1yMm1Ga1RvUzk0RWFvcw?oc=5)
+
+---
 
 ### [Menor discapacidad con natalizumab que con ocrelizumab en esclerosis múltiple recurrente - IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNakFhZEpvejJWSktCYVlVRWhHRWJWNGlfNjBoMHo0angybXc1TUNwUklsUmdEc01ZUW5JekVUbElpR3F1Q0hxdFdDTHRpS1J2R3NjQ2xGLWp2SWVudDFiWmNYZXA1Z1RmZlYyb3E5QTFKTDU4MEluQy1OUGV1SXhQcXNDaEloRGdlcWpzaWVILW1iSzJDdk4yVDJHekd0M3VIM0lRU0NJczUwaW1NLVZPLUFoMnBBc2t0aTFtRnhIMW5NNDDSAb4BQVVfeXFMTWlaNTJhLWRRTHUxOHpGVXJwY3NvSUgzTjRYNkJPc2JDYmdMVzB0dmNMR0tHcDltTU82bER6SXRGZDIyWHI4bS1zVnBqUlJNdTJHRUFzdDJGOVRkcjRPa2tUMF9lTkVtLS1OajdzbWdhOTJiQ2RiLXliS2ZUa2h2YnVyaGYwQzJqbE5MejQ2cHM2bks4b1BMSjRpRlduVmZkUnpLS2JPd3gzN01mMDh6Y0s0WHdUbTZORVFCMk5Pdw?oc=5)
 
