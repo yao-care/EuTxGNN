@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about breast cancer (female breast carcinoma). 50 articles, 11 related drugs."
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # breast cancer (female breast carcinoma) News
@@ -48,6 +48,14 @@ This page brings together the latest health news about “breast cancer” and l
 </div>
 
 ## Related News (50)
+
+### [New Triple-Negative Breast Cancer First-Line Option: SABCS 2026](https://news.google.com/rss/articles/CBMipwFBVV95cUxOeGR0eHlkODZpQVpHNDR6Yklic245QmVqeExjcmEzdF9XMUZSTDBKQzNSNVBjQWZFakRuZ0l4N091emdYVEQ3SG5oMGxUcHVhUUFnTFNUN2NsMURXTFVtcGl5Ul9CMW9wVHZkRm9lVUFkYU1nRmF3bUZHTjFyeDFBbzdTT1lYd1k0TTcwdzZDbVhxM05kS3duNy1IRG96MDJXQmhCRG9JZw?oc=5)
+
+2026-12-23
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxOeGR0eHlkODZpQVpHNDR6Yklic245QmVqeExjcmEzdF9XMUZSTDBKQzNSNVBjQWZFakRuZ0l4N091emdYVEQ3SG5oMGxUcHVhUUFnTFNUN2NsMURXTFVtcGl5Ul9CMW9wVHZkRm9lVUFkYU1nRmF3bUZHTjFyeDFBbzdTT1lYd1k0TTcwdzZDbVhxM05kS3duNy1IRG96MDJXQmhCRG9JZw?oc=5)
+
+---
 
 ### [New Targeted Breast Cancer Drug Inavolisib Seeks Approval in Japan](https://news.google.com/rss/articles/CBMieEFVX3lxTE5tOGYyeGNyVnZPZEIxM0w5dEZCNTFBZjNYMjZmX3J1Z1JsVUNfX1pQVWQzNE9vMkowX292dkg3c1hsNXZOWUdNVUFLSnUzeHVPWE9hZmFIaWE4dFd0VHNXWWtNbG1hVWtmWnFhc2Z6bzFfeVlPb2tEVw?oc=5)
 
@@ -450,14 +458,6 @@ Source: [Facebook](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZmxaNVN2
 2026-12-12
 
 Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFhtenBuWWYxU3NmOXhtXzVqcHdCT1JRQmthY1gwUm5EaXRMbWVjYlJrcTdfSmFuY2ZNVjZ6MlNBaVJEem50Y1VYRXFmTkFsRm9Fd0pwRUtHdHl5Z3loblZrNDFQTVYyQWVSOWU0aHJZOVExYkpMcV9RdEJyQ3FIQktoMElPOERSWTlUTUpJaVJJcW5jZ1ZRX3lGOW9CaWxJckVUc20yMTA2eE5pU1JSdEFLT2o?oc=5)
-
----
-
-### [Giredestrant Plus Everolimus Doubles Complete ctDNA Clearance in ESR1-Mutated Breast Cancer - Pharmacy Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlNSMTNEd0h6OFNDWFRDd3E2UkloV0k4WjRHRWxodjV4N1BZTHdCN2V5VEtRTjNQaHd5VHNHeWxLXzBMZGxDcnlqSkY5WTdvMVY3azFsTV9rdDc3dGN4Vng0eEVlX0RrY3ZkWU5NczFWMkMyYjc0Z2VoMlZBLVpiNXJDM1Y5d0RXRTU5SDB1cTJtamdLeGw1Mko2SndNY195U1JUQlYzMm5xVFlLbERhWnJNLUdMTEU2Tnp0MFZCaS1NWHBG?oc=5)
-
-2026-12-12
-
-Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlNSMTNEd0h6OFNDWFRDd3E2UkloV0k4WjRHRWxodjV4N1BZTHdCN2V5VEtRTjNQaHd5VHNHeWxLXzBMZGxDcnlqSkY5WTdvMVY3azFsTV9rdDc3dGN4Vng0eEVlX0RrY3ZkWU5NczFWMkMyYjc0Z2VoMlZBLVpiNXJDM1Y5d0RXRTU5SDB1cTJtamdLeGw1Mko2SndNY195U1JUQlYzMm5xVFlLbERhWnJNLUdMTEU2Tnp0MFZCaS1NWHBG?oc=5)
 
 ---
 

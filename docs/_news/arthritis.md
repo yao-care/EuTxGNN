@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "osteoarthritis (arthritis) News"
+title: "artritis (arthritis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about osteoarthritis (arthritis). 37 articles, 6 related drugs."
+description: "Health news about artritis (arthritis). 42 articles, 6 related drugs."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
-# osteoarthritis (arthritis) News
+# artritis (arthritis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about osteoarthritis (arthritis)?">
-<strong>osteoarthritis (arthritis)</strong> currently has <strong>37 news articles</strong> and 6 related drugs.
+<p class="key-answer" data-question="What news is there about artritis (arthritis)?">
+<strong>artritis (arthritis)</strong> currently has <strong>42 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “osteoarthritis” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “artritis” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -34,7 +34,47 @@ This page brings together the latest health news about “osteoarthritis” and 
 </ul>
 </div>
 
-## Related News (37)
+## Related News (42)
+
+### [Experiencias adversas en la infancia pueden desencadenar artritis en la edad adulta - IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYVd5ODlwM21DZk9JT0VvcE9VQVZPRGpUa3lCNmxwZU9tZFg3My1NamhpRzNiMWdBV19HblV0ZXU4a3ZKYzVLWm9ZeURRZXZ3OEgyMHhXOVBzOW44aDR3Z2FDQjRLd00yWWdaUy1UaDNmbFk0NDdwR2VhZGxZTFBfMVhNd0s1dXc5OWZ4QXc3Y2I5SnI3eno1TlNVT1JJVTIyckY3U21Mb2N5ZElYX2V0WDdibHp1QU1wYk1LbVl6dDFOdmvSAb4BQVVfeXFMUFRlQk1sZ0t5b2prU1RtR2hGUk5zVXMwUXpyTGF3M2RZbTg4bmVWUzZmNkJzTFlVWXVSZlpIYjE2T3ZBUWZBSE5CYTVGSUE1TkE0LWdXYWk3dlVmb05KT2xVdmY2Y2xXMGpuNWEwckthbVozMDlQbzZpNE9PdER1TmRBTVpTbXVGM3A2NE5kaUVwazZ5TWtCdUFTRDFITVV6WW84M1NzWDlFVE5ZSzNGNkxyd0dwQzBsSzZaVjNxZw?oc=5)
+
+2026-12-23
+
+Source: [IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYVd5ODlwM21DZk9JT0VvcE9VQVZPRGpUa3lCNmxwZU9tZFg3My1NamhpRzNiMWdBV19HblV0ZXU4a3ZKYzVLWm9ZeURRZXZ3OEgyMHhXOVBzOW44aDR3Z2FDQjRLd00yWWdaUy1UaDNmbFk0NDdwR2VhZGxZTFBfMVhNd0s1dXc5OWZ4QXc3Y2I5SnI3eno1TlNVT1JJVTIyckY3U21Mb2N5ZElYX2V0WDdibHp1QU1wYk1LbVl6dDFOdmvSAb4BQVVfeXFMUFRlQk1sZ0t5b2prU1RtR2hGUk5zVXMwUXpyTGF3M2RZbTg4bmVWUzZmNkJzTFlVWXVSZlpIYjE2T3ZBUWZBSE5CYTVGSUE1TkE0LWdXYWk3dlVmb05KT2xVdmY2Y2xXMGpuNWEwckthbVozMDlQbzZpNE9PdER1TmRBTVpTbXVGM3A2NE5kaUVwazZ5TWtCdUFTRDFITVV6WW84M1NzWDlFVE5ZSzNGNkxyd0dwQzBsSzZaVjNxZw?oc=5)
+
+---
+
+### [PRP Reduces Recurrent Knee Arthritis Pain 48% Six Months After BMAC Treatment, Study Finds](https://news.google.com/rss/articles/CBMiigFBVV95cUxQRVVRWnlvSXdpbXI4NTFFTDJyek1OdTR6UnppUy15RUc4V2hjaDdncENEaDJJNHlPUVBNcTdBVDdral8yX24tcjRjUENSSFNtYlZZbVQwQ2tlOEFuLWo3blZidkx3SVdFNGo2aXpMb1JCUEZveGI0aHBsZldsYzM0bEQ1dnc2WkJ1QkE?oc=5)
+
+2026-12-23
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQRVVRWnlvSXdpbXI4NTFFTDJyek1OdTR6UnppUy15RUc4V2hjaDdncENEaDJJNHlPUVBNcTdBVDdral8yX24tcjRjUENSSFNtYlZZbVQwQ2tlOEFuLWo3blZidkx3SVdFNGo2aXpMb1JCUEZveGI0aHBsZldsYzM0bEQ1dnc2WkJ1QkE?oc=5)
+
+---
+
+### [Nghe An Traditional Medicine Hospital: Combining Eastern and Western medicine helps patients with knee osteoarthritis improve mobility.](https://news.google.com/rss/articles/CBMizAFBVV95cUxOREtVcEY0TXBiNV9BRUNJLUZHa2dXSjJqaUs0cm9yazVHa3B2c1NiekFtNXRDSURCejQxR3lrMnEwaEdMUTlkanI1aU9CMTBJaGRDTk9pZVUzRGw5Tmdvb2F6SHlELTA1bG9wTnRQM1F4ek1ITURqTnFwRzZFZVFNWXhMVzAtWFRUYm53M2YwZjFRem5LUFdqNUwwX1hfTkNfUGdaaFV6Zlc3Tk9IMlBnSnI3WERQV2s5VTRZTHY5aG9ZWXJHc3ZPWFozTXQ?oc=5)
+
+2026-12-23
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMizAFBVV95cUxOREtVcEY0TXBiNV9BRUNJLUZHa2dXSjJqaUs0cm9yazVHa3B2c1NiekFtNXRDSURCejQxR3lrMnEwaEdMUTlkanI1aU9CMTBJaGRDTk9pZVUzRGw5Tmdvb2F6SHlELTA1bG9wTnRQM1F4ek1ITURqTnFwRzZFZVFNWXhMVzAtWFRUYm53M2YwZjFRem5LUFdqNUwwX1hfTkNfUGdaaFV6Zlc3Tk9IMlBnSnI3WERQV2s5VTRZTHY5aG9ZWXJHc3ZPWFozTXQ?oc=5)
+
+---
+
+### [ScienceAlert spotlight on osteoarthritis research - University of Colorado Boulder](https://news.google.com/rss/articles/CBMijwFBVV95cUxOOHhaM1czbFJzR3FMekVKQXIycS1xc3VPVVEtbFJ2M0w3d25qemk2V2h5eE1HWEFnZDN6NTZVbnIyRlY0Umg4VTduWFVNeFptTXRxckVBdkRwazJGelVObkZ5SGlrR1BnSEFzSU5GMFFMNGRMbWJmbU80ZW5UQ3pESzgtWHZoUEhZVkRIQ1RPUQ?oc=5)
+
+2026-12-23
+
+Source: [University of Colorado Boulder](https://news.google.com/rss/articles/CBMijwFBVV95cUxOOHhaM1czbFJzR3FMekVKQXIycS1xc3VPVVEtbFJ2M0w3d25qemk2V2h5eE1HWEFnZDN6NTZVbnIyRlY0Umg4VTduWFVNeFptTXRxckVBdkRwazJGelVObkZ5SGlrR1BnSEFzSU5GMFFMNGRMbWJmbU80ZW5UQ3pESzgtWHZoUEhZVkRIQ1RPUQ?oc=5)
+
+---
+
+### [Fuoco di Sant'Antonio, chi soffre di artrite reumatoide corre un rischio maggiore? Le novità sul vaccino](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNc2s1azVzMGVZVXRjMDVkSzdaemRHQ3FIdExZWDNJMkN3WVB6UVNrYXpCcFdjVlhGMFlpbmU0SnpoMXF5ZXlBVW1XQUVmc2NJeDQ0LU1KZ0NNREkzWndXUUZ0SHhwZXJBZ2RyMFpmRDhLeHVjS0hncmJPT2puTmVKVVJLalc4bjR2bmFrbEt6ejBvdEVxb1N6VUpzTm5iOEQwMDBQdmEtMVc2T3NYU2hUcHZmalF4VTZtdDFrZ2tlSXhrRTlkb1prSHBhOFJnRkxIbTJtck1rSW90OTk0VEtia1lCTUpNYm9z?oc=5)
+
+2026-12-22
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNc2s1azVzMGVZVXRjMDVkSzdaemRHQ3FIdExZWDNJMkN3WVB6UVNrYXpCcFdjVlhGMFlpbmU0SnpoMXF5ZXlBVW1XQUVmc2NJeDQ0LU1KZ0NNREkzWndXUUZ0SHhwZXJBZ2RyMFpmRDhLeHVjS0hncmJPT2puTmVKVVJLalc4bjR2bmFrbEt6ejBvdEVxb1N6VUpzTm5iOEQwMDBQdmEtMVc2T3NYU2hUcHZmalF4VTZtdDFrZ2tlSXhrRTlkb1prSHBhOFJnRkxIbTJtck1rSW90OTk0VEtia1lCTUpNYm9z?oc=5)
+
+---
 
 ### [TV Chosun Examines Arthritis Risks and Joint Health](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWERnOVpmZXQwdHdueTdoY2dyRFVPb1oyR2t0Rk91aF96dktZRllwSXdWbjRUVi1EUnVraVdSQkR4OTBpLUhpbnNTbU45NE9yVDZnaFFrVFNXLVh3bi1hRVpfeFc2dFhSTTYtOHBDc3BydzBjSVVSWDc2ek9ESm1mVjBLRU1oUkRrVU1KSlFn?oc=5)
 

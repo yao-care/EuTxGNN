@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Trastuzumab. 6 predicted indications."
 permalink: /news/trastuzumab/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Trastuzumab News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Trastuzumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [New Triple-Negative Breast Cancer First-Line Option: SABCS 2026](https://news.google.com/rss/articles/CBMipwFBVV95cUxOeGR0eHlkODZpQVpHNDR6Yklic245QmVqeExjcmEzdF9XMUZSTDBKQzNSNVBjQWZFakRuZ0l4N091emdYVEQ3SG5oMGxUcHVhUUFnTFNUN2NsMURXTFVtcGl5Ul9CMW9wVHZkRm9lVUFkYU1nRmF3bUZHTjFyeDFBbzdTT1lYd1k0TTcwdzZDbVhxM05kS3duNy1IRG96MDJXQmhCRG9JZw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxOeGR0eHlkODZpQVpHNDR6Yklic245QmVqeExjcmEzdF9XMUZSTDBKQzNSNVBjQWZFakRuZ0l4N091emdYVEQ3SG5oMGxUcHVhUUFnTFNUN2NsMURXTFVtcGl5Ul9CMW9wVHZkRm9lVUFkYU1nRmF3bUZHTjFyeDFBbzdTT1lYd1k0TTcwdzZDbVhxM05kS3duNy1IRG96MDJXQmhCRG9JZw?oc=5)
+
+---
 
 ### [New Targeted Breast Cancer Drug Inavolisib Seeks Approval in Japan](https://news.google.com/rss/articles/CBMieEFVX3lxTE5tOGYyeGNyVnZPZEIxM0w5dEZCNTFBZjNYMjZmX3J1Z1JsVUNfX1pQVWQzNE9vMkowX292dkg3c1hsNXZOWUdNVUFLSnUzeHVPWE9hZmFIaWE4dFd0VHNXWWtNbG1hVWtmWnFhc2Z6bzFfeVlPb2tEVw?oc=5)
 
@@ -527,28 +537,6 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMiygFBVV95cUxOV2hYMG5kN
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tdHFtVGxVQlJFQnVuMnN2Y2pBZE1YU3E1YUxmZExPcnVDeFJJVGxXaUVyUGF6RmMyNTlpbUlIWlJfWmJ6a2ZHVEp3Qm10ZGk3WXk2ek9qQVlGLXd6WnlvVi00Y01LMUE?oc=5)
-
----
-
-### [This is Gary. The dad said he didn't know that men could get breast cancer - then was diagnosed with the disease.
-
-Gary had a conversation about breast cancer at work one day, which prompted him to check his own chest, leading to the devastating discovery.
-
-He now wants all men to be aware that the disease is not just something women get. 
-
-He says he was intimidated by the lack of information catered to men, with most people assuming it was his wife getting treatment when he attended the hospital's breast clinic.
-
-Gary was given a diagnosis of stage 2 male breast cancer diagnosis and has now had a mastectomy. 
-
-He said he was praised by nurses for getting checked as "a lot of men leave it too late". Gary said: "I want every man to realise they have breast tissue too - taking 30 seconds on the sofa or in the shower to check yourself could save your life and protect your children's future."
-
-Gary found the lump on his chest in July this year after chatting to a colleague at work, who me](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZmxaNVN2S3BNQXpEdjhYLUNZTlJDQUZZNHBQenhDT1QyblBBZHBVWVZiek1PUjl2YXIxMl9pZlhVQ3RoNHRCc2RDNmw1NmpUemM1VmF4QmlqOFcxQUtteTZ6SEN0ZGRQYWRTM0V4SUJyZEFYX3k1ZnJOeHBjanZ2bGpBaDN5amh4MXRqb1lMZFJ4TGZpZGtvR2gxQU91TWJYZVdwZG9oSzgyWHY5aGdhUXhaTXYzaDc5NlFzMEpnV3ZiTUxzOUtCTlRmeWNsejBHVHEwYkJ6WjE4X3o2N3YxLXctRldZRmM?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [Facebook](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZmxaNVN2S3BNQXpEdjhYLUNZTlJDQUZZNHBQenhDT1QyblBBZHBVWVZiek1PUjl2YXIxMl9pZlhVQ3RoNHRCc2RDNmw1NmpUemM1VmF4QmlqOFcxQUtteTZ6SEN0ZGRQYWRTM0V4SUJyZEFYX3k1ZnJOeHBjanZ2bGpBaDN5amh4MXRqb1lMZFJ4TGZpZGtvR2gxQU91TWJYZVdwZG9oSzgyWHY5aGdhUXhaTXYzaDc5NlFzMEpnV3ZiTUxzOUtCTlRmeWNsejBHVHEwYkJ6WjE4X3o2N3YxLXctRldZRmM?oc=5)
 
 ---
 

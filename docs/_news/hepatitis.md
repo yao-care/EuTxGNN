@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "hépatite (hepatitis) News"
+title: "epatite (hepatitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about hépatite (hepatitis). 50 articles, 6 related drugs."
+description: "Health news about epatite (hepatitis). 50 articles, 6 related drugs."
 permalink: /news/hepatitis/
 last_modified_at: 2026-12-23
 ---
 
-# hépatite (hepatitis) News
+# epatite (hepatitis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about hépatite (hepatitis)?">
-<strong>hépatite (hepatitis)</strong> currently has <strong>50 news articles</strong> and 6 related drugs.
+<p class="key-answer" data-question="What news is there about epatite (hepatitis)?">
+<strong>epatite (hepatitis)</strong> currently has <strong>50 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “hépatite” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “epatite” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -35,6 +35,14 @@ This page brings together the latest health news about “hépatite” and lists
 </div>
 
 ## Related News (50)
+
+### [Morbillo a Natale, 47enne ricoverato a Genova con una grave epatite: l'allarme di Bassetti](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYllkYXRSQUxDYUxQVlRwRWE1ZVhaTFVESjdpenhTWTVvZGdjMm9GLXFIT1NmZmFIcHB6WDVEeEE1S3lsVDlzMlF4aldFWlNGZHhkWHV1Ti1Fa1ROcHZkTFFWZ1MtTmtiUW1EZDUxVEVBLWdDVEozaGltRXZwSGl3ZG9zV1ZteDRidmgtQ3lQdnljRXZjVzRyY1hQMHJMRTFtZWhqd9IBqgFBVV95cUxNTUMyYnZGNlY3T0s2aWJSWlBaUzVsTjR0WjlYZ3MxTy10bTBWX0VxYkJ3VURXWDM1WXBKaXo4dFVqVW55NkkwWlFWbkItU2JVbm9YdnoxZW5vd041U3d2VEVzSVdIX1RXQTlqdFlMSy16cDIzVmVoVDAtX1g3WmVNaWdyZHc1SzNpUnliM0RyZVd2T1RvUDNKQnhENTZ4YnY2MEc0UzV6TXZ4Zw?oc=5)
+
+2026-12-22
+
+Source: [Primocanale](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYllkYXRSQUxDYUxQVlRwRWE1ZVhaTFVESjdpenhTWTVvZGdjMm9GLXFIT1NmZmFIcHB6WDVEeEE1S3lsVDlzMlF4aldFWlNGZHhkWHV1Ti1Fa1ROcHZkTFFWZ1MtTmtiUW1EZDUxVEVBLWdDVEozaGltRXZwSGl3ZG9zV1ZteDRidmgtQ3lQdnljRXZjVzRyY1hQMHJMRTFtZWhqd9IBqgFBVV95cUxNTUMyYnZGNlY3T0s2aWJSWlBaUzVsTjR0WjlYZ3MxTy10bTBWX0VxYkJ3VURXWDM1WXBKaXo4dFVqVW55NkkwWlFWbkItU2JVbm9YdnoxZW5vd041U3d2VEVzSVdIX1RXQTlqdFlMSy16cDIzVmVoVDAtX1g3WmVNaWdyZHc1SzNpUnliM0RyZVd2T1RvUDNKQnhENTZ4YnY2MEc0UzV6TXZ4Zw?oc=5)
+
+---
 
 ### [Top 5 Hepatitis Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiaEFVX3lxTE83YkVVVEkzNFlHYWpHTXYzQWNsd1c3aDN4cmdBRFBvN2FOVkN3RVJfbGJpRjEzaVh0S3hkLTNpcG5FTU1GQjYyQTIzWWo1ZUpzR2tLVmI4ZkJQQU1DR3J3MkFVcUhjSU1s?oc=5)
 
@@ -425,14 +433,6 @@ Source: [Kölner Stadt-Anzeiger](https://news.google.com/rss/articles/CBMirAFBVV
 2026-12-04
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxQTXI2OGo1UThWVXBpaUNvYndOM3l4WlRWUFlxZ1ROZGJaZ2I4R1FJMlpzNGhXWXMxSnhXRDdkRUNHZk1acjFueFRnQkItUXlqbWtHWW5JOElUYW85MjVCakdPM3FLMkRTMjdNWFNvSkpUOFU2YjUycG1LM1lIQzB3RHh2VHhhVC1wdGc?oc=5)
-
----
-
-### [Hepatitis B warning after record number diagnosed with deadly virus as health officials issue urgent alert - The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3VFcDRnMjRDUWxScVJvTDhybEhpMjZ6ODNxZURoRHBWcUV2R1plMWYtMDNoa2s2ZlZ4eEUxTlN1aVRTd1h2M0ItbW5rdUNSMFAzWXlyamgzdmhMRDdWQnk0d05SaTB2a21WQzZIbVZXY1hQSGR1Z1UyTUk0QVd4U1VNMGtTOEnSAYwBQVVfeXFMTldkc2V2VUxrUmRPd2VBUnhWcldwT1ZCVEwyUzJqXzh5ekdsU3VkYXNzLURSUk8xeDU0TFZsdTlJa1NTd1Eyci1NQnk4ZjhRSUxJbGh5WVZkNmxKSUpUTXBLNGE2WTI2VjJKTHBORXJBY2VkRzl0MTRGaVZveVMzdzA5YlFpN1FrNFktZGw?oc=5)
-
-2026-12-04
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3VFcDRnMjRDUWxScVJvTDhybEhpMjZ6ODNxZURoRHBWcUV2R1plMWYtMDNoa2s2ZlZ4eEUxTlN1aVRTd1h2M0ItbW5rdUNSMFAzWXlyamgzdmhMRDdWQnk0d05SaTB2a21WQzZIbVZXY1hQSGR1Z1UyTUk0QVd4U1VNMGtTOEnSAYwBQVVfeXFMTldkc2V2VUxrUmRPd2VBUnhWcldwT1ZCVEwyUzJqXzh5ekdsU3VkYXNzLURSUk8xeDU0TFZsdTlJa1NTd1Eyci1NQnk4ZjhRSUxJbGh5WVZkNmxKSUpUTXBLNGE2WTI2VjJKTHBORXJBY2VkRzl0MTRGaVZveVMzdzA5YlFpN1FrNFktZGw?oc=5)
 
 ---
 

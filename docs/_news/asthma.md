@@ -3,9 +3,9 @@ layout: default
 title: "asma (asthma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about asma (asthma). 25 articles, 3 related drugs."
+description: "Health news about asma (asthma). 26 articles, 3 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # asma (asthma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about asma (asthma)?">
-<strong>asma (asthma)</strong> currently has <strong>25 news articles</strong> and 3 related drugs.
+<strong>asma (asthma)</strong> currently has <strong>26 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “asma” and lists the 
 </ul>
 </div>
 
-## Related News (25)
+## Related News (26)
+
+### [SEPAR alerta de los factores navideños que pueden agravar el asma y la EPOC - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNXBmbVFXNGx0bDRDMFkwWllPOFAzUnhhb3ZVWTNHUGNlVkt4ZGlBRG5MYjNWMFFIMUhiTjdUaFBfSkhSMThya21KZFFNb3dtS29Qd0NSYnNram9GZ2pMaS1OT1lKeUtsR21kajgzYkIwTTlraTUyWTctQThZdnZmODhlWVBWeThzbGVNVm5KelNJblA0RmVTNzBiZnBuZjJtWE1GWEZ6dDRLQW94eVg5VzdrVXo4TTUtXzVzYS1fVnlqUdIBvAFBVV95cUxNRGdiLTBScllqUW1RcjBLMWFPdW1kamI3emJXdVNaU204Z3VXejJhNlJDdzRrRzJFUTcycGZBbHFIVGZ4NnozaGRwM2dJV3Y4dzNCa1Nscm1HSjRNQkk4R2F5N3kyVElHeWRkbTJFbktabjJVN0FXSmpEbUZhSnRWeTdJNzR1cEdLb2JybUdKRTJ2NVBkLVpFTlB5TVVZVTljMHdLNFdPT1FFdTlWTEF5d1RYb1BhMWhmbHNpVQ?oc=5)
+
+2026-12-23
+
+Source: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNXBmbVFXNGx0bDRDMFkwWllPOFAzUnhhb3ZVWTNHUGNlVkt4ZGlBRG5MYjNWMFFIMUhiTjdUaFBfSkhSMThya21KZFFNb3dtS29Qd0NSYnNram9GZ2pMaS1OT1lKeUtsR21kajgzYkIwTTlraTUyWTctQThZdnZmODhlWVBWeThzbGVNVm5KelNJblA0RmVTNzBiZnBuZjJtWE1GWEZ6dDRLQW94eVg5VzdrVXo4TTUtXzVzYS1fVnlqUdIBvAFBVV95cUxNRGdiLTBScllqUW1RcjBLMWFPdW1kamI3emJXdVNaU204Z3VXejJhNlJDdzRrRzJFUTcycGZBbHFIVGZ4NnozaGRwM2dJV3Y4dzNCa1Nscm1HSjRNQkk4R2F5N3kyVElHeWRkbTJFbktabjJVN0FXSmpEbUZhSnRWeTdJNzR1cEdLb2JybUdKRTJ2NVBkLVpFTlB5TVVZVTljMHdLNFdPT1FFdTlWTEF5d1RYb1BhMWhmbHNpVQ?oc=5)
+
+---
 
 ### [Descubren dos nuevos perfiles de asma infantil que podrían mejorar los tratamientos personalizados](https://news.google.com/rss/articles/CBMijgJBVV95cUxQeThCSW5rMjh2NnE3ZnFCUnk1TTQtcENEQTZ2WWNUZmFBdkx2REJCMldKTFI1dnVmYnFLa3RvY084YjREbmpVVUl2d1l0OE44RTByTFlMYzhoX1QtNHdDaksxYzlfSk8zeTgyNmFqMTlyVU5rYWN1UGl5Nmh3ME96cFBrQTVSeDB1cF9mYnZkX0xqejdDRTdtbnQwWjBrTl8zZVp6VG53a1dFWVpjOEFPR0dCbWRzaTF1bTBqM3JLaTJ3UnFSSzNSREdNdlRxZDlkbFpDcGxzZFBSY010LW14bVFkSEdab3dEYjV2dy0yYnk1dXd2dFZEQjlVRVd5UTBUWkRNUEFvbFJJdEdsMkHSAY4CQVVfeXFMT215dVd0RVFTLWRzeXJSUWZJNTFxUmJwcjJ5WEJzSEgzS2QtdzlYT1gwUjNMUW1KbC1tU05sTjBRVHpHQnZ3Z1RUTDdPTWtZM3RFckZhdHlQZW9OaXZhd080aHA5VXZQR3Q2QUlZQUdTdDZaYWdCWEstZFZveFNMNXcyNGtCamFIeWx6VUFldGJtVEY1TERhNms5MFlwaU1mVEItVGQ1dFprVGJ6bThSX2xlT0F4aWVTZ0FEZTcwZXVHY3pxTEtkaVh3VTZkbjRUOTY2ZjhLWW5pdGdqTGZ0cmV0VkZjVHdhd1lHdzNCVHB2dndKVFVXVy1TOGRXUTdvWjNHUUlMR0pJcmxROFhB?oc=5)
 

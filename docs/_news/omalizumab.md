@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Omalizumab. 9 predicted indications."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Omalizumab News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Omalizumab with the latest h
 </div>
 
 ## Related News (50)
+
+### [SEPAR alerta de los factores navideños que pueden agravar el asma y la EPOC - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNXBmbVFXNGx0bDRDMFkwWllPOFAzUnhhb3ZVWTNHUGNlVkt4ZGlBRG5MYjNWMFFIMUhiTjdUaFBfSkhSMThya21KZFFNb3dtS29Qd0NSYnNram9GZ2pMaS1OT1lKeUtsR21kajgzYkIwTTlraTUyWTctQThZdnZmODhlWVBWeThzbGVNVm5KelNJblA0RmVTNzBiZnBuZjJtWE1GWEZ6dDRLQW94eVg5VzdrVXo4TTUtXzVzYS1fVnlqUdIBvAFBVV95cUxNRGdiLTBScllqUW1RcjBLMWFPdW1kamI3emJXdVNaU204Z3VXejJhNlJDdzRrRzJFUTcycGZBbHFIVGZ4NnozaGRwM2dJV3Y4dzNCa1Nscm1HSjRNQkk4R2F5N3kyVElHeWRkbTJFbktabjJVN0FXSmpEbUZhSnRWeTdJNzR1cEdLb2JybUdKRTJ2NVBkLVpFTlB5TVVZVTljMHdLNFdPT1FFdTlWTEF5d1RYb1BhMWhmbHNpVQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">asma</span>
+
+<span class="news-basis">Link: “asma” → original (approved) indication</span>
+
+Source: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNXBmbVFXNGx0bDRDMFkwWllPOFAzUnhhb3ZVWTNHUGNlVkt4ZGlBRG5MYjNWMFFIMUhiTjdUaFBfSkhSMThya21KZFFNb3dtS29Qd0NSYnNram9GZ2pMaS1OT1lKeUtsR21kajgzYkIwTTlraTUyWTctQThZdnZmODhlWVBWeThzbGVNVm5KelNJblA0RmVTNzBiZnBuZjJtWE1GWEZ6dDRLQW94eVg5VzdrVXo4TTUtXzVzYS1fVnlqUdIBvAFBVV95cUxNRGdiLTBScllqUW1RcjBLMWFPdW1kamI3emJXdVNaU204Z3VXejJhNlJDdzRrRzJFUTcycGZBbHFIVGZ4NnozaGRwM2dJV3Y4dzNCa1Nscm1HSjRNQkk4R2F5N3kyVElHeWRkbTJFbktabjJVN0FXSmpEbUZhSnRWeTdJNzR1cEdLb2JybUdKRTJ2NVBkLVpFTlB5TVVZVTljMHdLNFdPT1FFdTlWTEF5d1RYb1BhMWhmbHNpVQ?oc=5)
+
+---
+
+### [Review Links Workplace Dermatitis to Barrier Damage and Sensitization](https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ1UzUEFwOU5GYmt6TFlfOEI2QnlDUHY1Sl9QT2JNLXNpWFFHNHRaNU5acFZoQzVCR2VWdF9KWFJOcENWUW0yTTFDZTY2UzNiaUo2eUc1bG43elMwZEFLN2tWTnBKUTgyYjVXY3dwU3VBTl9oNFBEZFI1aE8zWEtHSjdXWTZFUUZzT3dJZTlQLWhveXlKS1BEZU53?oc=5)
+
+2026-12-23 <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ1UzUEFwOU5GYmt6TFlfOEI2QnlDUHY1Sl9QT2JNLXNpWFFHNHRaNU5acFZoQzVCR2VWdF9KWFJOcENWUW0yTTFDZTY2UzNiaUo2eUc1bG43elMwZEFLN2tWTnBKUTgyYjVXY3dwU3VBTl9oNFBEZFI1aE8zWEtHSjdXWTZFUUZzT3dJZTlQLWhveXlKS1BEZU53?oc=5)
+
+---
 
 ### [Topical Treatments Shift Inflammatory Markers in Mouse Dermatitis Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSjNfekhIRUpkTTJlbHFXNmFsVUNENFFxLUotWUpVajRya2ROR3ZNYUtjZmxTdDlTUTZ0ajNvMDVPMVFGaW9mcVVmeHhYV2ZiNjRHV1hfRE5FSHRRSTl1YURuOW5HU04wVzBWOHlWMHJnNnRaTUt1eU5QOXR5UFc0VnotNU5qSTRrR1VHeW9WU24zSW9VbXM0UjRjYVo?oc=5)
 
@@ -520,26 +540,6 @@ Source: [Legal 500](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRTJtUmZ
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
 
 Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOUQzTkxYeGhzV2I2SVFFeW5DMThscms4aWZfdmZ4WTNBeE1OVU0wMVJEbHp5T05yRWR6dllMMUwzanZWeDZVR3laOHFrNnFqTXRiWkJwdGhxN1kzRlFMQUdjX0NzNUNLT1dJc3Ryamt1bGdzWEhQUFdFM1IyWFBQZXZYZGFDdlVHZ2NpSDJKNUZBNGhXZUs4WGd1ZkFWc2s?oc=5)
-
----
-
-### [Asthma: Adipositas erhöht Krankheitslast ohne vermehrte Typ-2-Inflammation](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNFpKVE9FbTRuampGeFNIdFRXMHBZWDljWmk0aGM5WWlGZHEwRHVoV2dSaVVuNE5QN3ViSFNXS1FIZ3dkcE52ZlhCLS0yNVBOanA2YU9wdVF1YU5XSV9fTlcwLUNtSUZ4SUFmZ2owSTBsdWticmxMS1U4dnZCXzlPbkZHYm9taVJVQVRQRkxFcFlxREdTaDBNNjdja3E3Q3ZnLWlIS3pMbjdnd1d1SERsaS0wTEJkX1VhV01Pd3hTU1hsb0VJb0ZXTndYT1BrTHh1SjBmUFItcFkyQQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">asthma</span>
-
-<span class="news-basis">Link: “asthma” → original (approved) indication</span>
-
-Source: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNFpKVE9FbTRuampGeFNIdFRXMHBZWDljWmk0aGM5WWlGZHEwRHVoV2dSaVVuNE5QN3ViSFNXS1FIZ3dkcE52ZlhCLS0yNVBOanA2YU9wdVF1YU5XSV9fTlcwLUNtSUZ4SUFmZ2owSTBsdWticmxMS1U4dnZCXzlPbkZHYm9taVJVQVRQRkxFcFlxREdTaDBNNjdja3E3Q3ZnLWlIS3pMbjdnd1d1SERsaS0wTEJkX1VhV01Pd3hTU1hsb0VJb0ZXTndYT1BrTHh1SjBmUFItcFkyQQ?oc=5)
-
----
-
-### [US Adults Continuing Tralokinumab Reported 52-Week Atopic Dermatitis Improvements in Uncontrolled Cohort](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcjNYU0M4RC1YUjgxZjhKT2ZKVjYtY1ZLeHpjY3ZydnRVRlNNU1RfM1JZd2FrSmhscUxoSWFlQlY5Y1NqcC1zbGdFcURSRWxIOG01NEpzaEhaQWtNMnFpQlJ3NUl2bFVfRmF6bHFmRm1McjhFMW9rbkRzc2JZS1U5bllpdzhDN1hRRUZBd2s2OW1KaFJ2aGtnWkQwS0ZJOTFsU1ZncmFoRkpKakxrNHlnWVpGdkhUQUVEYVhHUmNyU0ZlME5McEhaYw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcjNYU0M4RC1YUjgxZjhKT2ZKVjYtY1ZLeHpjY3ZydnRVRlNNU1RfM1JZd2FrSmhscUxoSWFlQlY5Y1NqcC1zbGdFcURSRWxIOG01NEpzaEhaQWtNMnFpQlJ3NUl2bFVfRmF6bHFmRm1McjhFMW9rbkRzc2JZS1U5bllpdzhDN1hRRUZBd2s2OW1KaFJ2aGtnWkQwS0ZJOTFsU1ZncmFoRkpKakxrNHlnWVpGdkhUQUVEYVhHUmNyU0ZlME5McEhaYw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dalbavancin. 10 predicted indications."
 permalink: /news/dalbavancin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Dalbavancin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Dalbavancin?">
-<strong>Dalbavancin</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
+<strong>Dalbavancin</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dalbavancin with the latest 
 <p><a href="{{ '/drugs/dalbavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
+
+### [Persistent Ear Itching Reveals Ear Mites in 63-Year-Old Man, Raising Otitis Externa Risk](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHFTWlBndlFvZjJobnF4NkQzaWl3Vmg0M1Vvc2tJRHM2UjdTTlA2eE9wSDRMYXFjaWJvb2MxcTFuTUlBTGF2Qjh3T3BJdlU4RmcyNTRydUVnSExrVVQtWWJfVUp6cGxLenV6WGw4ejR1dzE0N09pV3RmcjdULXdnWDFlS0ZqVzBid0E?oc=5)
+
+2026-12-23 <span class="news-indication-tag">otitis externa</span>
+
+<span class="news-basis">Link: “otitis externa” → predicted indication “otitis externa” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHFTWlBndlFvZjJobnF4NkQzaWl3Vmg0M1Vvc2tJRHM2UjdTTlA2eE9wSDRMYXFjaWJvb2MxcTFuTUlBTGF2Qjh3T3BJdlU4RmcyNTRydUVnSExrVVQtWWJfVUp6cGxLenV6WGw4ejR1dzE0N09pV3RmcjdULXdnWDFlS0ZqVzBid0E?oc=5)
+
+---
 
 ### [Seven Hundred Twenty-Four Miles in a Cockpit Built for One: The Mono R Market Speaks](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmc2cG1lQzlSVXFWZTBZQ1MzYldZSVZ3aXdBbzZEYnpFcDZoSzBCNTZZU214cTkzbUYxR25JN1hvVnJqUXhPR0R6N0RXV2NmUlNjYXhxN0hTSmZ6TEl2SlY2YUJ5T2ZNRjI2SEJOTi1iQ3JrT2Rhb2MxLTdRbXpqamtiU2M4cUNGajlMS3BDU1hIUk5YQTBlczcwSjNLbWwxaFdwTTVaY3dUV0tUdEFtemN5eDhaQQ?oc=5)
 

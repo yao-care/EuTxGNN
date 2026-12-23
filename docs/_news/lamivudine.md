@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Lamivudine with the latest h
 
 ## Related News (50)
 
+### [Morbillo a Natale, 47enne ricoverato a Genova con una grave epatite: l'allarme di Bassetti](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYllkYXRSQUxDYUxQVlRwRWE1ZVhaTFVESjdpenhTWTVvZGdjMm9GLXFIT1NmZmFIcHB6WDVEeEE1S3lsVDlzMlF4aldFWlNGZHhkWHV1Ti1Fa1ROcHZkTFFWZ1MtTmtiUW1EZDUxVEVBLWdDVEozaGltRXZwSGl3ZG9zV1ZteDRidmgtQ3lQdnljRXZjVzRyY1hQMHJMRTFtZWhqd9IBqgFBVV95cUxNTUMyYnZGNlY3T0s2aWJSWlBaUzVsTjR0WjlYZ3MxTy10bTBWX0VxYkJ3VURXWDM1WXBKaXo4dFVqVW55NkkwWlFWbkItU2JVbm9YdnoxZW5vd041U3d2VEVzSVdIX1RXQTlqdFlMSy16cDIzVmVoVDAtX1g3WmVNaWdyZHc1SzNpUnliM0RyZVd2T1RvUDNKQnhENTZ4YnY2MEc0UzV6TXZ4Zw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">epatite</span>
+
+<span class="news-basis">Link: “epatite” → original (approved) indication</span>
+
+Source: [Primocanale](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYllkYXRSQUxDYUxQVlRwRWE1ZVhaTFVESjdpenhTWTVvZGdjMm9GLXFIT1NmZmFIcHB6WDVEeEE1S3lsVDlzMlF4aldFWlNGZHhkWHV1Ti1Fa1ROcHZkTFFWZ1MtTmtiUW1EZDUxVEVBLWdDVEozaGltRXZwSGl3ZG9zV1ZteDRidmgtQ3lQdnljRXZjVzRyY1hQMHJMRTFtZWhqd9IBqgFBVV95cUxNTUMyYnZGNlY3T0s2aWJSWlBaUzVsTjR0WjlYZ3MxTy10bTBWX0VxYkJ3VURXWDM1WXBKaXo4dFVqVW55NkkwWlFWbkItU2JVbm9YdnoxZW5vd041U3d2VEVzSVdIX1RXQTlqdFlMSy16cDIzVmVoVDAtX1g3WmVNaWdyZHc1SzNpUnliM0RyZVd2T1RvUDNKQnhENTZ4YnY2MEc0UzV6TXZ4Zw?oc=5)
+
+---
+
 ### [Top 5 Hepatitis Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiaEFVX3lxTE83YkVVVEkzNFlHYWpHTXYzQWNsd1c3aDN4cmdBRFBvN2FOVkN3RVJfbGJpRjEzaVh0S3hkLTNpcG5FTU1GQjYyQTIzWWo1ZUpzR2tLVmI4ZkJQQU1DR3J3MkFVcUhjSU1s?oc=5)
 
 2026-12-22 <span class="news-indication-tag">hepatitis</span>
@@ -526,16 +536,6 @@ Source: [Kölner Stadt-Anzeiger](https://news.google.com/rss/articles/CBMirAFBVV
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxQTXI2OGo1UThWVXBpaUNvYndOM3l4WlRWUFlxZ1ROZGJaZ2I4R1FJMlpzNGhXWXMxSnhXRDdkRUNHZk1acjFueFRnQkItUXlqbWtHWW5JOElUYW85MjVCakdPM3FLMkRTMjdNWFNvSkpUOFU2YjUycG1LM1lIQzB3RHh2VHhhVC1wdGc?oc=5)
-
----
-
-### [Hepatitis B warning after record number diagnosed with deadly virus as health officials issue urgent alert - The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3VFcDRnMjRDUWxScVJvTDhybEhpMjZ6ODNxZURoRHBWcUV2R1plMWYtMDNoa2s2ZlZ4eEUxTlN1aVRTd1h2M0ItbW5rdUNSMFAzWXlyamgzdmhMRDdWQnk0d05SaTB2a21WQzZIbVZXY1hQSGR1Z1UyTUk0QVd4U1VNMGtTOEnSAYwBQVVfeXFMTldkc2V2VUxrUmRPd2VBUnhWcldwT1ZCVEwyUzJqXzh5ekdsU3VkYXNzLURSUk8xeDU0TFZsdTlJa1NTd1Eyci1NQnk4ZjhRSUxJbGh5WVZkNmxKSUpUTXBLNGE2WTI2VjJKTHBORXJBY2VkRzl0MTRGaVZveVMzdzA5YlFpN1FrNFktZGw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3VFcDRnMjRDUWxScVJvTDhybEhpMjZ6ODNxZURoRHBWcUV2R1plMWYtMDNoa2s2ZlZ4eEUxTlN1aVRTd1h2M0ItbW5rdUNSMFAzWXlyamgzdmhMRDdWQnk0d05SaTB2a21WQzZIbVZXY1hQSGR1Z1UyTUk0QVd4U1VNMGtTOEnSAYwBQVVfeXFMTldkc2V2VUxrUmRPd2VBUnhWcldwT1ZCVEwyUzJqXzh5ekdsU3VkYXNzLURSUk8xeDU0TFZsdTlJa1NTd1Eyci1NQnk4ZjhRSUxJbGh5WVZkNmxKSUpUTXBLNGE2WTI2VjJKTHBORXJBY2VkRzl0MTRGaVZveVMzdzA5YlFpN1FrNFktZGw?oc=5)
 
 ---
 

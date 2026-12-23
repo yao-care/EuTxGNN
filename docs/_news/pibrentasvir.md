@@ -54,6 +54,16 @@ Source: [La Nuova Sardegna](https://news.google.com/rss/articles/CBMi7AFBVV95cUx
 
 ---
 
+### [Morbillo a Natale, 47enne ricoverato a Genova con una grave epatite: l'allarme di Bassetti](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYllkYXRSQUxDYUxQVlRwRWE1ZVhaTFVESjdpenhTWTVvZGdjMm9GLXFIT1NmZmFIcHB6WDVEeEE1S3lsVDlzMlF4aldFWlNGZHhkWHV1Ti1Fa1ROcHZkTFFWZ1MtTmtiUW1EZDUxVEVBLWdDVEozaGltRXZwSGl3ZG9zV1ZteDRidmgtQ3lQdnljRXZjVzRyY1hQMHJMRTFtZWhqd9IBqgFBVV95cUxNTUMyYnZGNlY3T0s2aWJSWlBaUzVsTjR0WjlYZ3MxTy10bTBWX0VxYkJ3VURXWDM1WXBKaXo4dFVqVW55NkkwWlFWbkItU2JVbm9YdnoxZW5vd041U3d2VEVzSVdIX1RXQTlqdFlMSy16cDIzVmVoVDAtX1g3WmVNaWdyZHc1SzNpUnliM0RyZVd2T1RvUDNKQnhENTZ4YnY2MEc0UzV6TXZ4Zw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">epatite</span>
+
+<span class="news-basis">Link: “epatite” → original (approved) indication</span>
+
+Source: [Primocanale](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYllkYXRSQUxDYUxQVlRwRWE1ZVhaTFVESjdpenhTWTVvZGdjMm9GLXFIT1NmZmFIcHB6WDVEeEE1S3lsVDlzMlF4aldFWlNGZHhkWHV1Ti1Fa1ROcHZkTFFWZ1MtTmtiUW1EZDUxVEVBLWdDVEozaGltRXZwSGl3ZG9zV1ZteDRidmgtQ3lQdnljRXZjVzRyY1hQMHJMRTFtZWhqd9IBqgFBVV95cUxNTUMyYnZGNlY3T0s2aWJSWlBaUzVsTjR0WjlYZ3MxTy10bTBWX0VxYkJ3VURXWDM1WXBKaXo4dFVqVW55NkkwWlFWbkItU2JVbm9YdnoxZW5vd041U3d2VEVzSVdIX1RXQTlqdFlMSy16cDIzVmVoVDAtX1g3WmVNaWdyZHc1SzNpUnliM0RyZVd2T1RvUDNKQnhENTZ4YnY2MEc0UzV6TXZ4Zw?oc=5)
+
+---
+
 ### [Top 5 Hepatitis Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiaEFVX3lxTE83YkVVVEkzNFlHYWpHTXYzQWNsd1c3aDN4cmdBRFBvN2FOVkN3RVJfbGJpRjEzaVh0S3hkLTNpcG5FTU1GQjYyQTIzWWo1ZUpzR2tLVmI4ZkJQQU1DR3J3MkFVcUhjSU1s?oc=5)
 
 2026-12-22 <span class="news-indication-tag">hepatitis</span>
@@ -531,16 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQU
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [OUTinPerth](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVF3R3Z4QTZNNUJEMXBJNHdhYUp0cVdMUHR0WjJsZGZNYkpCRndpZ0tUWHVmMV9LNXV1aXZCazlId3pfY3FiYW1IOWJ6bWxqc1ZTQmVXeUZuV3hERE9HWjl5cmVnRGp5RW9BRHJ6ZVNaRndIVG5qUGlOVXF6QUJ2eGRRR0dkSlFRMHVhVDY0Qk9KWHZJNjNaU1QzS3E4NXJ5QW9HLW93?oc=5)
-
----
-
-### [Screening key to eliminating hepatitis: Dr Saiful - New Age BD](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNWZjcjFOeGZ2MHpoTnlWcGdpNU1XVDNPVkRvV3h1UW9BaEIySlhuQzMtc1JMNVV6RjBxMUpfZFRPX3pBWXlRRUIxMENCV2dDUks1SVo3ZHNTRU9CMEc1VGNvd3IwR2xNaFB1eVpGQ0I4LUlkV21FZktIaHl3V2YwZ3c4UkZraUZDS0E?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [New Age BD](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNWZjcjFOeGZ2MHpoTnlWcGdpNU1XVDNPVkRvV3h1UW9BaEIySlhuQzMtc1JMNVV6RjBxMUpfZFRPX3pBWXlRRUIxMENCV2dDUks1SVo3ZHNTRU9CMEc1VGNvd3IwR2xNaFB1eVpGQ0I4LUlkV21FZktIaHl3V2YwZ3c4UkZraUZDS0E?oc=5)
 
 ---
 

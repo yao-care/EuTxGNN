@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about diabete (diabetes mellitus). 50 articles, 10 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # diabete (diabetes mellitus) News
@@ -52,11 +52,35 @@ Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMirgFBVV95cUxN
 
 ---
 
+### [Gastbeitrag: Zimt: Im Keks ja, gegen Diabetes nein](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YT1I2dGtnZl94clA0QmNmUTBzRF9YaGJwdDhqdjI4djRsYmVYMllOdlk5VU52VkYxb2ZpMU5ScEZZSXI1VGFpRzFwa1MwSkpK?oc=5)
+
+2026-12-22
+
+Source: [science.ORF.at](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YT1I2dGtnZl94clA0QmNmUTBzRF9YaGJwdDhqdjI4djRsYmVYMllOdlk5VU52VkYxb2ZpMU5ScEZZSXI1VGFpRzFwa1MwSkpK?oc=5)
+
+---
+
 ### [Las farmacias de Madrid impulsan la vacunación contra la gripe entre pacientes con diabetes y enfermedades respiratorias - Libertad Digital](https://news.google.com/rss/articles/CBMijwJBVV95cUxOVV9mZG5aazZDZ1lwdFNCNUYyS292ZGhLa0x2bW1CbVVYQWVKczRPbjJINWhHRjVGcm00MG5yYmhFYlNxOGZrOEtOWkpBelFFWjdHc3lPUFotakdOQmk4S2stYVNSdFBtSzl0QVJHRjhENnZ4bmt2R0hKeFBvQktyWllRVnQtT3d1bkp5OUNOOGZnTmxWa0FBeUQweUJ6aUpmUDNxQkpTZU9ma3dVRGg3LTFkeV9mczZ5c2RNUGRveTQ1Y2pQZ3M1MVlsY0o3bHE4MENZbWFVZDRhVWxCWnlFTFpoLThtdUl4TjhuakRSQk1QVkdTZDBNVmFQZ19XR01OVlo5R3c5VVpjVkhkU3Yw?oc=5)
 
 2026-12-22
 
 Source: [Libertad Digital](https://news.google.com/rss/articles/CBMijwJBVV95cUxOVV9mZG5aazZDZ1lwdFNCNUYyS292ZGhLa0x2bW1CbVVYQWVKczRPbjJINWhHRjVGcm00MG5yYmhFYlNxOGZrOEtOWkpBelFFWjdHc3lPUFotakdOQmk4S2stYVNSdFBtSzl0QVJHRjhENnZ4bmt2R0hKeFBvQktyWllRVnQtT3d1bkp5OUNOOGZnTmxWa0FBeUQweUJ6aUpmUDNxQkpTZU9ma3dVRGg3LTFkeV9mczZ5c2RNUGRveTQ1Y2pQZ3M1MVlsY0o3bHE4MENZbWFVZDRhVWxCWnlFTFpoLThtdUl4TjhuakRSQk1QVkdTZDBNVmFQZ19XR01OVlo5R3c5VVpjVkhkU3Yw?oc=5)
+
+---
+
+### [Japan steps up warnings on improper use of Diabetes drug Mounjaro - Manila Bulletin](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHhQZ0pBbkIwaDNMZEI4TzVGYkJHTG5maVhQNHNhTlgtMUVFallFeW1mVmJneUcxOEFiRkZmLTlPcHNpTWd6RHFsQjJnakxGY3lyZHRRN0dQVWhjRnhBdkdSQVRNeThIZkpnY2dseV9BNlhhN3h1R0Y3ZHdwazBCZG5GTGZmTGdmcU1DN0p5WDhDVXNaaXZQYlN3?oc=5)
+
+2026-12-22
+
+Source: [Manila Bulletin](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHhQZ0pBbkIwaDNMZEI4TzVGYkJHTG5maVhQNHNhTlgtMUVFallFeW1mVmJneUcxOEFiRkZmLTlPcHNpTWd6RHFsQjJnakxGY3lyZHRRN0dQVWhjRnhBdkdSQVRNeThIZkpnY2dseV9BNlhhN3h1R0Y3ZHdwazBCZG5GTGZmTGdmcU1DN0p5WDhDVXNaaXZQYlN3?oc=5)
+
+---
+
+### [Cross-Sectional Study Finds Thicker Central Macula in Diabetes](https://news.google.com/rss/articles/CBMikAFBVV95cUxQeUhudTJzMm45MUJoR2dOVG9iWWptVDFhZ2hGOV9JX0JPemt1WFhBdFExanhSTmMxVENRM3I3S1BaOHI2STR2RHZqNndOdFlUSmRObEYzS2pZdGZCVDRwbjFuUklJT3BzX3EzdU9ZekJSYjdNdUpYMlRwOUhoNFUwS1Vtd1pXb3FpMy11QzdHX3Y?oc=5)
+
+2026-12-21
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQeUhudTJzMm45MUJoR2dOVG9iWWptVDFhZ2hGOV9JX0JPemt1WFhBdFExanhSTmMxVENRM3I3S1BaOHI2STR2RHZqNndOdFlUSmRObEYzS2pZdGZCVDRwbjFuUklJT3BzX3EzdU9ZekJSYjdNdUpYMlRwOUhoNFUwS1Vtd1pXb3FpMy11QzdHX3Y?oc=5)
 
 ---
 
@@ -161,6 +185,14 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcktV
 2026-12-18
 
 Source: [Blick](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2dQQnBMSnpsM1o2RUoyS2d0MkE0Wk5tbXRQdEt4Z1BnYlFmRGJpcmkzek1SeUNNRWExaG83M3ZaeDZqWnpYamF3Z0ktWWtDNTkyTXZ2UndIemJkWnBSME5MUnhzNEtfdkxUaUEzWEVSSmUyUnNEb0txNHZDbEZmS283T0FCNDF5Vzl2cjdxZlV5NU5GSlRhT1pHTzQ0X1cwbkhQV0hlYkppSEtIVlF5YTYxTXNZWTN3?oc=5)
+
+---
+
+### [8 Skin Changes That Can Signal Diabetes, From Dark Patches to Slow-Healing Sores](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGdhWVJKVUxRVzcyTzhYaTA3Tmdna21nZnY3TEw0YnY1NnladjNhMmd0R1o2WnZKMjh0dnpSWTBUdDlpNW1lX2o3RnFQckx6dzhqcGdKR0NjXzJSc2dKU1RlT2d3eVZXaGNqWjBEbXZkN0hHNUZUVGsxOUpPWXJDc1k4LVhRcFFnTGd5a0Y2ZFdNUlVjN0dhNldKS0xxUUxPZmV4ejY5ZlZ6Zm51MmxsUnFjU0FxZUdHNjRMRw?oc=5)
+
+2026-12-18
+
+Source: [GreaterGood](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGdhWVJKVUxRVzcyTzhYaTA3Tmdna21nZnY3TEw0YnY1NnladjNhMmd0R1o2WnZKMjh0dnpSWTBUdDlpNW1lX2o3RnFQckx6dzhqcGdKR0NjXzJSc2dKU1RlT2d3eVZXaGNqWjBEbXZkN0hHNUZUVGsxOUpPWXJDc1k4LVhRcFFnTGd5a0Y2ZFdNUlVjN0dhNldKS0xxUUxPZmV4ejY5ZlZ6Zm51MmxsUnFjU0FxZUdHNjRMRw?oc=5)
 
 ---
 
@@ -401,38 +433,6 @@ Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi5gFBVV9
 2026-12-14
 
 Source: [Technology Networks](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ1JYQTVnT2VnMTluQkR2Vk5rdVZrYTFwTTUtMXhTaGhSeWVIUmtuc2NoSVAxekdBX1YtS0lsLXhQZmlnVmNJaW9jdkhIZGtwczFVcUtpLU1KQ19rZkpfaWEyYlBwbG1GNnFlcU9nQ3ZMZi1XY0VkU1ZXbTVwVDF3LW82RUpUTkNwbzRoaHNpbGFDXzUxSXltdE5lNW1HNDExeUQxcjVsQUlQZV9ZSlZr?oc=5)
-
----
-
-### [Clinical significance of the congenital heart disease-associated miRNA-mRNAs biomarker panel among infants of diabetic mothers](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jRjBjcmFKSWJJWGcwT21rWG9uVG12V2ZrSnBWMGEzMHhYNlJ3UlhWQWZPU3pyVTd3cHFlTVl5c3FfaDBfaHdRZk4tcE10Q01PTWc0SURvSmdQblk3NjJv?oc=5)
-
-2026-12-14
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jRjBjcmFKSWJJWGcwT21rWG9uVG12V2ZrSnBWMGEzMHhYNlJ3UlhWQWZPU3pyVTd3cHFlTVl5c3FfaDBfaHdRZk4tcE10Q01PTWc0SURvSmdQblk3NjJv?oc=5)
-
----
-
-### [Natale e diabete, dai dolci alle porzioni: dalla SID 10 consigli per godersi le feste senza trascurare la glicemia - Sanità Informazione](https://news.google.com/rss/articles/CBMi4AFBVV95cUxONzAwNzRWMVpiUzducEZWNXAzNUNDMDhmbERvOUhpSXlzbk1mQXo0SnFnOE8wS0tDMkxpNUhMZmZxeTdUaUhWeGJTeUkxOTlzVlZTdzRmSVc5aTJ4VEItVk9GWkhUUGNyVXN0NUVfall5QnVzd2ktMDZ4a1d1c2tfbEhTRkZWNjFsckswMVM1U01hMXpacG1vd2oyZE5HUWV3R1hzM2tqZ1Z1bXA2S3p5SWxwcFdBZk8xT2dvRWQwT3UtemF0TkhoZTIycTNaM281eWVrUTJNRDFnNkluVHhjWQ?oc=5)
-
-2026-12-14
-
-Source: [Sanità Informazione](https://news.google.com/rss/articles/CBMi4AFBVV95cUxONzAwNzRWMVpiUzducEZWNXAzNUNDMDhmbERvOUhpSXlzbk1mQXo0SnFnOE8wS0tDMkxpNUhMZmZxeTdUaUhWeGJTeUkxOTlzVlZTdzRmSVc5aTJ4VEItVk9GWkhUUGNyVXN0NUVfall5QnVzd2ktMDZ4a1d1c2tfbEhTRkZWNjFsckswMVM1U01hMXpacG1vd2oyZE5HUWV3R1hzM2tqZ1Z1bXA2S3p5SWxwcFdBZk8xT2dvRWQwT3UtemF0TkhoZTIycTNaM281eWVrUTJNRDFnNkluVHhjWQ?oc=5)
-
----
-
-### [Simposio: "Diabetes y resistencia a la insulina: de los mecanismos moleculares a la nuevas dianas terapéuticas" - Centro de Investigación Biomédica en Red (CIBER)](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVXlLejVIWjZ4RW1pSmU5R2VRXzI1SENrR2g1M09WVGNZdWd5a0RvcnhMNGRkeDl6aXN2ZkhqMnR4V25pY05XRnZ1ODZzakZLVDRrNW5ac0xtWjdxbFZ2N1ZtZEV5Qld5NkI5SWlBMEVoUDZDeDBGUVpua2hIUzF1ODBhM0lpQ1Z0Wkxic0tNSHRmSGloc25WSmJUTEpxNlZmdVFvSHhsQkFwVlNCb3dTTHJIVVc4c0tOZEFBNndwRDRseS1YOE1IRDJwcFJ3VGNaVnRETEs4Y0I?oc=5)
-
-2026-12-14
-
-Source: [Centro de Investigación Biomédica en Red (CIBER)](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVXlLejVIWjZ4RW1pSmU5R2VRXzI1SENrR2g1M09WVGNZdWd5a0RvcnhMNGRkeDl6aXN2ZkhqMnR4V25pY05XRnZ1ODZzakZLVDRrNW5ac0xtWjdxbFZ2N1ZtZEV5Qld5NkI5SWlBMEVoUDZDeDBGUVpua2hIUzF1ODBhM0lpQ1Z0Wkxic0tNSHRmSGloc25WSmJUTEpxNlZmdVFvSHhsQkFwVlNCb3dTTHJIVVc4c0tOZEFBNndwRDRseS1YOE1IRDJwcFJ3VGNaVnRETEs4Y0I?oc=5)
-
----
-
-### [Warum sind sowohl Blut- als auch Urintests bei Diabetes notwendig?](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeUZaTi1HY05yQ0NDcDNXMm01a05ab0lnWlZpcUkxZHhoc19jbFNtX3F5d2p2SFhBQnE5d09FWE1BTGFEbTk0VW1yNWREUGFySGo0WTRqTmV4dFY3NC03OUhzWkJPb3R3RVd3MTBGbVdXWUdEZDJXOFNzQ2xXS3MyU0ZQX1RnVVg0TjBZQW1UZ2c?oc=5)
-
-2026-12-14
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeUZaTi1HY05yQ0NDcDNXMm01a05ab0lnWlZpcUkxZHhoc19jbFNtX3F5d2p2SFhBQnE5d09FWE1BTGFEbTk0VW1yNWREUGFySGo0WTRqTmV4dFY3NC03OUhzWkJPb3R3RVd3MTBGbVdXWUdEZDJXOFNzQ2xXS3MyU0ZQX1RnVVg0TjBZQW1UZ2c?oc=5)
 
 ---
 

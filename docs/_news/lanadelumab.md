@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Lanadelumab. 9 predicted indications."
 permalink: /news/lanadelumab/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Lanadelumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Lanadelumab?">
-<strong>Lanadelumab</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
+<strong>Lanadelumab</strong> currently has <strong>14 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ This page combines the AI-predicted indications for Lanadelumab with the latest 
 <p><a href="{{ '/drugs/lanadelumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (14)
+
+### [Etiology, radiological severity, and in-hospital outcomes of acute pancreatitis in two hospitals in the Aseer region of Saudi Arabia](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GaW5sTGZkOE9MU3UxMDVSaEFxUEJYZlNtS1ZSZmJsNmp4clp2TldlWUFmODNEVkNvRjdUaU1yeU5USm9jQjhHd1RQTmE5ZjBsZmlQOGtYc1hEeno4WUhF?oc=5)
+
+2026-12-23 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GaW5sTGZkOE9MU3UxMDVSaEFxUEJYZlNtS1ZSZmJsNmp4clp2TldlWUFmODNEVkNvRjdUaU1yeU5USm9jQjhHd1RQTmE5ZjBsZmlQOGtYc1hEeno4WUhF?oc=5)
+
+---
+
+### [Hemoadsorption in Severe Hypertriglyceridemia-Induced Acute Pancreatitis: An 87% Reduction in Serum Triglycerides After a Single Session](https://news.google.com/rss/articles/CBMigwJBVV95cUxPcDR5bGVEZVJrWUxWck9rQ1k0TGdtZ1Y5TmlKNFVJVXJ5Z3hMWXFwc2doYU1VV2dfc0JNZWJLMUkzcDJ3d0J5aEVTSmpXS1pXTDRrRW15Uk9RQkNwLWwzNFlZd09IdFVIdUlEaW45a18wUkdydzQ0ZXcyTkI1cUZkUzI4LWE5MmJhUm5hYm1SQTF4T1d5anZ3MVJIY0ZvVTJKNHlxcUdEZUNleFBiUHdXak9FSG1qeUh5a2t6b2RtQzlEVGlhZ1htMl9HOTRFaVRRTTROSEpnTUNDMXRZbjQwaXFhWjFGYzdTTDdnUkdSeG1Xb3RheWU2Wk1tRkRTX0kzdnVB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMigwJBVV95cUxPcDR5bGVEZVJrWUxWck9rQ1k0TGdtZ1Y5TmlKNFVJVXJ5Z3hMWXFwc2doYU1VV2dfc0JNZWJLMUkzcDJ3d0J5aEVTSmpXS1pXTDRrRW15Uk9RQkNwLWwzNFlZd09IdFVIdUlEaW45a18wUkdydzQ0ZXcyTkI1cUZkUzI4LWE5MmJhUm5hYm1SQTF4T1d5anZ3MVJIY0ZvVTJKNHlxcUdEZUNleFBiUHdXak9FSG1qeUh5a2t6b2RtQzlEVGlhZ1htMl9HOTRFaVRRTTROSEpnTUNDMXRZbjQwaXFhWjFGYzdTTDdnUkdSeG1Xb3RheWU2Wk1tRkRTX0kzdnVB?oc=5)
+
+---
+
+### [Machine learning predicts pancreatitis risk after extracorporeal shock wave lithotripsy](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTmdQaFRvMWVIeGd4VU5aRkxNVzBYWXdSQnhiYUNpaF9PSTNsOG96VnpVWS03M1J5WDNWaGVzVVEwZHduSHNGM2dXQnhqMldEWVZqbFNJR01ORWVFc19FMWdEQURFZjZFSWtxNVliLWpCNlF2TzNWQzNYZW5hMlVXaVhBbWJfWW9ZeEcyNXZJcFhxUDdGZ1hvdGZkYTRQSTRXZHNzNWhaVlQtTUEtSkFFT3dQaWJ0N1pmWjFtbGZiUU5zWEprb3YtbmVfQUwyUWJP?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTmdQaFRvMWVIeGd4VU5aRkxNVzBYWXdSQnhiYUNpaF9PSTNsOG96VnpVWS03M1J5WDNWaGVzVVEwZHduSHNGM2dXQnhqMldEWVZqbFNJR01ORWVFc19FMWdEQURFZjZFSWtxNVliLWpCNlF2TzNWQzNYZW5hMlVXaVhBbWJfWW9ZeEcyNXZJcFhxUDdGZ1hvdGZkYTRQSTRXZHNzNWhaVlQtTUEtSkFFT3dQaWJ0N1pmWjFtbGZiUU5zWEprb3YtbmVfQUwyUWJP?oc=5)
+
+---
+
+### [Young girl with pancreatitis suffers hemorrhage, Bremen GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgFBVV95cUxPMkxLNnhYX0lYLTRPdG43M05aT09DTFYxd001aGdfczQyUlo2Z1F6OGQyVERNOXBNczJwYnZadzNoWFh2Tk9faUxCVVpoWmR0NExQV1JqbmtrbDdPR1JQOGdqRkFMYWxSWUNseHN0RlRldWRsa3ZvNWQxdE9EcWYteHRvV3lFeUM5SFlEMDh3Rlo1UTdJaHVpXy1QaHViYTdIUFliOV9hbktzWnpoT2ROS0JseFdhdw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgFBVV95cUxPMkxLNnhYX0lYLTRPdG43M05aT09DTFYxd001aGdfczQyUlo2Z1F6OGQyVERNOXBNczJwYnZadzNoWFh2Tk9faUxCVVpoWmR0NExQV1JqbmtrbDdPR1JQOGdqRkFMYWxSWUNseHN0RlRldWRsa3ZvNWQxdE9EcWYteHRvV3lFeUM5SFlEMDh3Rlo1UTdJaHVpXy1QaHViYTdIUFliOV9hbktzWnpoT2ROS0JseFdhdw?oc=5)
+
+---
+
+### [Clinically Diagnosed Mumps in an Adult With Bilateral Parotid Swelling and Diffuse Pancreatic Enlargement Mimicking Autoimmune Pancreatitis](https://news.google.com/rss/articles/CBMiigJBVV95cUxOYm4tcXhYUDcxUjJzWWlLSGxQNnA1TTlTRW1sZ3NEa1lER0V4M1cxRzBMUXgyWVpCbTlJb2Jzb2ZpcXdfZ2E4OHFIaGVxT2xyMTJuSVhSd05SZ2JsS3ZobkhNZ1Q2Z2pmRnRsRFJyY0hiTmR0UTJoUm1zQS1jdmJ5N1A3djQ4Z3RGNUpvcFVyNldJb2MxOG5MYkdEQ0NKQkI3UHM1MXBBaUdBRi1yczk4enFyeVJQSjNPWWZiUjZNdHVSU2hJVVdLdFY4SU83d2tJd0pSRmJfRFpmSUhnZ05reEZfeXRUSDRMWjZXZ2V4RmJJQ0dCQURubkxsY0I5c3UxbTFUa2VYZGpmZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pancreatitis</span> <span class="news-indication-tag">mumps</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiigJBVV95cUxOYm4tcXhYUDcxUjJzWWlLSGxQNnA1TTlTRW1sZ3NEa1lER0V4M1cxRzBMUXgyWVpCbTlJb2Jzb2ZpcXdfZ2E4OHFIaGVxT2xyMTJuSVhSd05SZ2JsS3ZobkhNZ1Q2Z2pmRnRsRFJyY0hiTmR0UTJoUm1zQS1jdmJ5N1A3djQ4Z3RGNUpvcFVyNldJb2MxOG5MYkdEQ0NKQkI3UHM1MXBBaUdBRi1yczk4enFyeVJQSjNPWWZiUjZNdHVSU2hJVVdLdFY4SU83d2tJd0pSRmJfRFpmSUhnZ05reEZfeXRUSDRMWjZXZ2V4RmJJQ0dCQURubkxsY0I5c3UxbTFUa2VYZGpmZw?oc=5)
+
+---
 
 ### [James Paget dietitian wins award for pancreatitis nutrition research - Great Yarmouth Mercury](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYkNocXVhWERhcnEzMVlIUU8wczEyVG10cmJfOHlFRnRyS3BTM0NaY29sUWVRV2Y4MTQxQ0JJczlBb3ZDMHpnM1JJVWI1RUVKU3B6dEJQNWxOaHp6YThnOGdMX19DRkhtYVQ2S0pJNDVhTU1NbmFPc19BU3V1cDljZWlFZkttcGZkYVBOV1dGdkFqR0ZnU09VUGl6ajRNUkxEY2dKbjlqS3NjT1lkMlVz?oc=5)
 

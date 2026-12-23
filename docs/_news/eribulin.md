@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Eribulin. 9 predicted indications."
 permalink: /news/eribulin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Eribulin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Eribulin?">
-<strong>Eribulin</strong> currently has <strong>23 news articles</strong>, with 9 predicted indications.
+<strong>Eribulin</strong> currently has <strong>24 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Eribulin with the latest hea
 <p><a href="{{ '/drugs/eribulin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
 
 ### [Study identifies a molecular "on switch" that may help asbestos-related mesothelioma grow and spread—but no treatment exists yet - Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa1dEckZXTml5XzJVVUUzVWxLeXdwLWp2YjlhVlhFNzRJYWh3SnJGVE5CZlZWZzJrbjNDb1RpLXBBRkRPTEtnUDNrYWY4OHVROV9qdTU2ZFRscHhPenhBRmxlTDdzYlQyVkVnOVpiWmJoTkFBVVhJUXZMcEMwQmwxT1J4RGpvek9MZDB3?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Eribulin with the latest hea
 <span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa1dEckZXTml5XzJVVUUzVWxLeXdwLWp2YjlhVlhFNzRJYWh3SnJGVE5CZlZWZzJrbjNDb1RpLXBBRkRPTEtnUDNrYWY4OHVROV9qdTU2ZFRscHhPenhBRmxlTDdzYlQyVkVnOVpiWmJoTkFBVVhJUXZMcEMwQmwxT1J4RGpvek9MZDB3?oc=5)
+
+---
+
+### [What Is the Mesothelioma Lawsuit About in 2026? - Sokolove Law](https://news.google.com/rss/articles/CBMid0FVX3lxTE51Q2pYYW5oai1QMGJmTTUwLS1Wb2pxVWxjMVhHbUNCQnZjc3lPaHhhVHItSG15ekZVM1FaWjJCQmRLOGNNRFlwdDlqTVl5OXBTcmljY0JXQzhLQ2xfR2dvYzVWRTZvY1E0MzJPa3pVUGVtc0t4MHJB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [Sokolove Law](https://news.google.com/rss/articles/CBMid0FVX3lxTE51Q2pYYW5oai1QMGJmTTUwLS1Wb2pxVWxjMVhHbUNCQnZjc3lPaHhhVHItSG15ekZVM1FaWjJCQmRLOGNNRFlwdDlqTVl5OXBTcmljY0JXQzhLQ2xfR2dvYzVWRTZvY1E0MzJPa3pVUGVtc0t4MHJB?oc=5)
 
 ---
 
@@ -153,13 +163,13 @@ Source: [Mesothelioma Guide](https://news.google.com/rss/articles/CBMifkFVX3lxTE
 
 ---
 
-### [Harvard Oncologist Discusses Promising New Targeted Therapies for Mesothelioma in Mesothelioma Hope Interview - Times Argus](https://news.google.com/rss/articles/CBMioAJBVV95cUxOZTktVWFfV2VjRVNwMVNETUZFcVJSbjZXOC1wSXBtMGUyWGF4RkVoR1JlX2FOa0xVaUtEM2FtY3AwakNod3hIRTJlMFJDNHdpcGQtMWR3OHVfeWJoVVFwZlBJZXBLUHFtZUhCeUVTSVctQTZBNWlvaWI1Y0NubmIxWk8xaVJ3Y3VDeTc1dkVTa21SejVmeERremMxbHJMcVU4OTlfQjZNM0NEcHZLRHlSdHVaS3gxcURCRHkyS2tVR2cxU1pDY3hCMEl4ZExhOThudXBDSnBwR2JHbVhoSnFqbXVTX19jVFJOaDNFWVE5RzlPWXdwQXI3LWhOTVFYN2N4ZkVPb3NSZV85cDh4VXh5ZVNFWlk4T3V0eGlsbzhBV3c?oc=5)
+### [Harvard Oncologist Discusses Promising New Targeted Therapies for Mesothelioma in Mesothelioma Hope Interview - Yahoo Finance](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUEQ0c0tXS3FiSG41aDVsOGJVWGVtYllsdWJaaEZEdGo1VTR1eUtFX0dzbUJrRWxuMWRUSl9jdG1xWmg3dTI5QzJCLVhYOHlPSEVCTmlUd3Qyd1FjcHpXWnpGU05fcVBHa3lFSlJuUXg2bl9QSm96WS0ta2psRlM3c1RIWDFFNG5COG1yLVJYMTdPUFRqWUc4NmtxUmVjLTJRYjdyZWt5NXpqdm1W?oc=5)
 
 2026-12-16 <span class="news-indication-tag">mesothelioma</span>
 
 <span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
 
-Source: [Times Argus](https://news.google.com/rss/articles/CBMioAJBVV95cUxOZTktVWFfV2VjRVNwMVNETUZFcVJSbjZXOC1wSXBtMGUyWGF4RkVoR1JlX2FOa0xVaUtEM2FtY3AwakNod3hIRTJlMFJDNHdpcGQtMWR3OHVfeWJoVVFwZlBJZXBLUHFtZUhCeUVTSVctQTZBNWlvaWI1Y0NubmIxWk8xaVJ3Y3VDeTc1dkVTa21SejVmeERremMxbHJMcVU4OTlfQjZNM0NEcHZLRHlSdHVaS3gxcURCRHkyS2tVR2cxU1pDY3hCMEl4ZExhOThudXBDSnBwR2JHbVhoSnFqbXVTX19jVFJOaDNFWVE5RzlPWXdwQXI3LWhOTVFYN2N4ZkVPb3NSZV85cDh4VXh5ZVNFWlk4T3V0eGlsbzhBV3c?oc=5) · [Yahoo Finance](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUEQ0c0tXS3FiSG41aDVsOGJVWGVtYllsdWJaaEZEdGo1VTR1eUtFX0dzbUJrRWxuMWRUSl9jdG1xWmg3dTI5QzJCLVhYOHlPSEVCTmlUd3Qyd1FjcHpXWnpGU05fcVBHa3lFSlJuUXg2bl9QSm96WS0ta2psRlM3c1RIWDFFNG5COG1yLVJYMTdPUFRqWUc4NmtxUmVjLTJRYjdyZWt5NXpqdm1W?oc=5)
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUEQ0c0tXS3FiSG41aDVsOGJVWGVtYllsdWJaaEZEdGo1VTR1eUtFX0dzbUJrRWxuMWRUSl9jdG1xWmg3dTI5QzJCLVhYOHlPSEVCTmlUd3Qyd1FjcHpXWnpGU05fcVBHa3lFSlJuUXg2bl9QSm96WS0ta2psRlM3c1RIWDFFNG5COG1yLVJYMTdPUFRqWUc4NmtxUmVjLTJRYjdyZWt5NXpqdm1W?oc=5)
 
 ---
 

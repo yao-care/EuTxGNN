@@ -53,6 +53,16 @@ Source: [La Nuova Sardegna](https://news.google.com/rss/articles/CBMi7AFBVV95cUx
 
 ---
 
+### [Morbillo a Natale, 47enne ricoverato a Genova con una grave epatite: l'allarme di Bassetti](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYllkYXRSQUxDYUxQVlRwRWE1ZVhaTFVESjdpenhTWTVvZGdjMm9GLXFIT1NmZmFIcHB6WDVEeEE1S3lsVDlzMlF4aldFWlNGZHhkWHV1Ti1Fa1ROcHZkTFFWZ1MtTmtiUW1EZDUxVEVBLWdDVEozaGltRXZwSGl3ZG9zV1ZteDRidmgtQ3lQdnljRXZjVzRyY1hQMHJMRTFtZWhqd9IBqgFBVV95cUxNTUMyYnZGNlY3T0s2aWJSWlBaUzVsTjR0WjlYZ3MxTy10bTBWX0VxYkJ3VURXWDM1WXBKaXo4dFVqVW55NkkwWlFWbkItU2JVbm9YdnoxZW5vd041U3d2VEVzSVdIX1RXQTlqdFlMSy16cDIzVmVoVDAtX1g3WmVNaWdyZHc1SzNpUnliM0RyZVd2T1RvUDNKQnhENTZ4YnY2MEc0UzV6TXZ4Zw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">epatite</span>
+
+<span class="news-basis">Link: “epatite” → original (approved) indication</span>
+
+Source: [Primocanale](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYllkYXRSQUxDYUxQVlRwRWE1ZVhaTFVESjdpenhTWTVvZGdjMm9GLXFIT1NmZmFIcHB6WDVEeEE1S3lsVDlzMlF4aldFWlNGZHhkWHV1Ti1Fa1ROcHZkTFFWZ1MtTmtiUW1EZDUxVEVBLWdDVEozaGltRXZwSGl3ZG9zV1ZteDRidmgtQ3lQdnljRXZjVzRyY1hQMHJMRTFtZWhqd9IBqgFBVV95cUxNTUMyYnZGNlY3T0s2aWJSWlBaUzVsTjR0WjlYZ3MxTy10bTBWX0VxYkJ3VURXWDM1WXBKaXo4dFVqVW55NkkwWlFWbkItU2JVbm9YdnoxZW5vd041U3d2VEVzSVdIX1RXQTlqdFlMSy16cDIzVmVoVDAtX1g3WmVNaWdyZHc1SzNpUnliM0RyZVd2T1RvUDNKQnhENTZ4YnY2MEc0UzV6TXZ4Zw?oc=5)
+
+---
+
 ### [Top 5 Hepatitis Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiaEFVX3lxTE83YkVVVEkzNFlHYWpHTXYzQWNsd1c3aDN4cmdBRFBvN2FOVkN3RVJfbGJpRjEzaVh0S3hkLTNpcG5FTU1GQjYyQTIzWWo1ZUpzR2tLVmI4ZkJQQU1DR3J3MkFVcUhjSU1s?oc=5)
 
 2026-12-22 <span class="news-indication-tag">hepatitis</span>
@@ -530,16 +540,6 @@ Source: [HÖRZU](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNjc1ZE4xQ0
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Britannica](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSGJ2VVJGbmpEd09rSUtaOUQ3eGY1NTM5Y3BKcmgzc2JQcXlET2NSV25MWmprb0hGMjJkcFRiTVlQMDNlaDlpX1p4MER3Vjl0UXJIU0J4MUJBd2VJSW1IRDlXMi1GdGtkUkhjcTk5UXdBYkxTcTJ6QS0?oc=5)
-
----
-
-### [Maharashtra registers 96% rise in hepatitis B cases, second-highest in country after UP | Mumbai news - Hindustan Times](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMWRaLVo4UTZxcVdRTk9RUmgzb1AyRVpTR3FHX3c0ckxwSDg2WnFDLU5hdlNCQWY2YUZSVDRjbjBPM0NQSm5RRG5zWnJuamVnd2VNajU2TVlSckt0SVJadDYtNDdRUGctQ2N3Wk5pNkExWU04QWIwOGd6VGpLdHN0VUk1VkpPWGE2QzZTVnFJemdoUkFKcWdFM0ttY3ROU3hGVzA5WTJFcjhocjVMTC1Hb2kxbmh4NVlvN1EwalhZWWNwTkc2Sm51VG1DWDNRZ0UxT3J4cDlKV1XSAd4BQVVfeXFMTklWTEJYS1ptYnVHaGowNld5Y3dxc0tVSkJ0LURyUFFzRGIybUF2cWkxVmpuRG5qc0ZKSnNGamx3QVRVcms2VGpMMmtaUkdzMUJqRFVqMC1LeUxBTUYzaVd3cDJSM1Y4T1Zyb0NaVEdHWUowQWlINnN1aFBZc09QMzIzWXQtMXFyVjZYQTFEcHFXMW5adGw1SHVCXzR4ei0zUVpOVERjWGRyTHJJanhmQmU1S3p5UWlWYWNpRU1tTHI2VU9rSDRISllMUlZyT1VCdlFrTnpQMjBwdHlvTXl3?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMWRaLVo4UTZxcVdRTk9RUmgzb1AyRVpTR3FHX3c0ckxwSDg2WnFDLU5hdlNCQWY2YUZSVDRjbjBPM0NQSm5RRG5zWnJuamVnd2VNajU2TVlSckt0SVJadDYtNDdRUGctQ2N3Wk5pNkExWU04QWIwOGd6VGpLdHN0VUk1VkpPWGE2QzZTVnFJemdoUkFKcWdFM0ttY3ROU3hGVzA5WTJFcjhocjVMTC1Hb2kxbmh4NVlvN1EwalhZWWNwTkc2Sm51VG1DWDNRZ0UxT3J4cDlKV1XSAd4BQVVfeXFMTklWTEJYS1ptYnVHaGowNld5Y3dxc0tVSkJ0LURyUFFzRGIybUF2cWkxVmpuRG5qc0ZKSnNGamx3QVRVcms2VGpMMmtaUkdzMUJqRFVqMC1LeUxBTUYzaVd3cDJSM1Y4T1Zyb0NaVEdHWUowQWlINnN1aFBZc09QMzIzWXQtMXFyVjZYQTFEcHFXMW5adGw1SHVCXzR4ei0zUVpOVERjWGRyTHJJanhmQmU1S3p5UWlWYWNpRU1tTHI2VU9rSDRISllMUlZyT1VCdlFrTnpQMjBwdHlvTXl3?oc=5)
 
 ---
 

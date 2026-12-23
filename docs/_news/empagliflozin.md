@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Empagliflozin. 3 predicted indications."
 permalink: /news/empagliflozin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Empagliflozin News
@@ -57,6 +57,16 @@ Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMirgFBVV95cUxN
 
 ---
 
+### [Gastbeitrag: Zimt: Im Keks ja, gegen Diabetes nein](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YT1I2dGtnZl94clA0QmNmUTBzRF9YaGJwdDhqdjI4djRsYmVYMllOdlk5VU52VkYxb2ZpMU5ScEZZSXI1VGFpRzFwa1MwSkpK?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [science.ORF.at](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YT1I2dGtnZl94clA0QmNmUTBzRF9YaGJwdDhqdjI4djRsYmVYMllOdlk5VU52VkYxb2ZpMU5ScEZZSXI1VGFpRzFwa1MwSkpK?oc=5)
+
+---
+
 ### [Las farmacias de Madrid impulsan la vacunación contra la gripe entre pacientes con diabetes y enfermedades respiratorias - Libertad Digital](https://news.google.com/rss/articles/CBMijwJBVV95cUxOVV9mZG5aazZDZ1lwdFNCNUYyS292ZGhLa0x2bW1CbVVYQWVKczRPbjJINWhHRjVGcm00MG5yYmhFYlNxOGZrOEtOWkpBelFFWjdHc3lPUFotakdOQmk4S2stYVNSdFBtSzl0QVJHRjhENnZ4bmt2R0hKeFBvQktyWllRVnQtT3d1bkp5OUNOOGZnTmxWa0FBeUQweUJ6aUpmUDNxQkpTZU9ma3dVRGg3LTFkeV9mczZ5c2RNUGRveTQ1Y2pQZ3M1MVlsY0o3bHE4MENZbWFVZDRhVWxCWnlFTFpoLThtdUl4TjhuakRSQk1QVkdTZDBNVmFQZ19XR01OVlo5R3c5VVpjVkhkU3Yw?oc=5)
 
 2026-12-22 <span class="news-indication-tag">diabetes</span>
@@ -64,6 +74,26 @@ Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMirgFBVV95cUxN
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Libertad Digital](https://news.google.com/rss/articles/CBMijwJBVV95cUxOVV9mZG5aazZDZ1lwdFNCNUYyS292ZGhLa0x2bW1CbVVYQWVKczRPbjJINWhHRjVGcm00MG5yYmhFYlNxOGZrOEtOWkpBelFFWjdHc3lPUFotakdOQmk4S2stYVNSdFBtSzl0QVJHRjhENnZ4bmt2R0hKeFBvQktyWllRVnQtT3d1bkp5OUNOOGZnTmxWa0FBeUQweUJ6aUpmUDNxQkpTZU9ma3dVRGg3LTFkeV9mczZ5c2RNUGRveTQ1Y2pQZ3M1MVlsY0o3bHE4MENZbWFVZDRhVWxCWnlFTFpoLThtdUl4TjhuakRSQk1QVkdTZDBNVmFQZ19XR01OVlo5R3c5VVpjVkhkU3Yw?oc=5)
+
+---
+
+### [Japan steps up warnings on improper use of Diabetes drug Mounjaro - Manila Bulletin](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHhQZ0pBbkIwaDNMZEI4TzVGYkJHTG5maVhQNHNhTlgtMUVFallFeW1mVmJneUcxOEFiRkZmLTlPcHNpTWd6RHFsQjJnakxGY3lyZHRRN0dQVWhjRnhBdkdSQVRNeThIZkpnY2dseV9BNlhhN3h1R0Y3ZHdwazBCZG5GTGZmTGdmcU1DN0p5WDhDVXNaaXZQYlN3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Manila Bulletin](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHhQZ0pBbkIwaDNMZEI4TzVGYkJHTG5maVhQNHNhTlgtMUVFallFeW1mVmJneUcxOEFiRkZmLTlPcHNpTWd6RHFsQjJnakxGY3lyZHRRN0dQVWhjRnhBdkdSQVRNeThIZkpnY2dseV9BNlhhN3h1R0Y3ZHdwazBCZG5GTGZmTGdmcU1DN0p5WDhDVXNaaXZQYlN3?oc=5)
+
+---
+
+### [Cross-Sectional Study Finds Thicker Central Macula in Diabetes](https://news.google.com/rss/articles/CBMikAFBVV95cUxQeUhudTJzMm45MUJoR2dOVG9iWWptVDFhZ2hGOV9JX0JPemt1WFhBdFExanhSTmMxVENRM3I3S1BaOHI2STR2RHZqNndOdFlUSmRObEYzS2pZdGZCVDRwbjFuUklJT3BzX3EzdU9ZekJSYjdNdUpYMlRwOUhoNFUwS1Vtd1pXb3FpMy11QzdHX3Y?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQeUhudTJzMm45MUJoR2dOVG9iWWptVDFhZ2hGOV9JX0JPemt1WFhBdFExanhSTmMxVENRM3I3S1BaOHI2STR2RHZqNndOdFlUSmRObEYzS2pZdGZCVDRwbjFuUklJT3BzX3EzdU9ZekJSYjdNdUpYMlRwOUhoNFUwS1Vtd1pXb3FpMy11QzdHX3Y?oc=5)
 
 ---
 
@@ -204,6 +234,16 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcktV
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Blick](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2dQQnBMSnpsM1o2RUoyS2d0MkE0Wk5tbXRQdEt4Z1BnYlFmRGJpcmkzek1SeUNNRWExaG83M3ZaeDZqWnpYamF3Z0ktWWtDNTkyTXZ2UndIemJkWnBSME5MUnhzNEtfdkxUaUEzWEVSSmUyUnNEb0txNHZDbEZmS283T0FCNDF5Vzl2cjdxZlV5NU5GSlRhT1pHTzQ0X1cwbkhQV0hlYkppSEtIVlF5YTYxTXNZWTN3?oc=5)
+
+---
+
+### [8 Skin Changes That Can Signal Diabetes, From Dark Patches to Slow-Healing Sores](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGdhWVJKVUxRVzcyTzhYaTA3Tmdna21nZnY3TEw0YnY1NnladjNhMmd0R1o2WnZKMjh0dnpSWTBUdDlpNW1lX2o3RnFQckx6dzhqcGdKR0NjXzJSc2dKU1RlT2d3eVZXaGNqWjBEbXZkN0hHNUZUVGsxOUpPWXJDc1k4LVhRcFFnTGd5a0Y2ZFdNUlVjN0dhNldKS0xxUUxPZmV4ejY5ZlZ6Zm51MmxsUnFjU0FxZUdHNjRMRw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [GreaterGood](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGdhWVJKVUxRVzcyTzhYaTA3Tmdna21nZnY3TEw0YnY1NnladjNhMmd0R1o2WnZKMjh0dnpSWTBUdDlpNW1lX2o3RnFQckx6dzhqcGdKR0NjXzJSc2dKU1RlT2d3eVZXaGNqWjBEbXZkN0hHNUZUVGsxOUpPWXJDc1k4LVhRcFFnTGd5a0Y2ZFdNUlVjN0dhNldKS0xxUUxPZmV4ejY5ZlZ6Zm51MmxsUnFjU0FxZUdHNjRMRw?oc=5)
 
 ---
 
@@ -494,46 +534,6 @@ Source: [El Economista](https://news.google.com/rss/articles/CBMizAJBVV95cUxOQ29
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTXItc1ZGUFNrcG5ZTXZfakpfXzdLYzIyS2IwUUNRYXI0NnV3UHJCVENENGotM0lfUU1jaHlFeEEwYnlTcVhqb0FreklzTWJ6WWR3bG04amZ2bFIyUGV2cXprR3drYm1pOEZJRU9MQThaRHdNMGR4dDgyNk1CR3Q4c0tzSW9WYWdOa1Fmem5rM285YVduQnlWT19waTB6bmRPVEh1cU5MVDBiY1VhLWNR?oc=5)
-
----
-
-### [Diabetes Herbsttagung in Dresden: KI, Daten, Vielfalt - Medical Tribune](https://news.google.com/rss/articles/CBMigAFBVV95cUxOM0RSNDFtQ2hIWHItUHk3RjFwWGFKd3UzZlFEb0ZjVU9oZ3NhdzJSZjAza1lUS21VZGZLV1NqQ2s1YUJvdzZ3RVV1R3c0WWh6dzJRYUxCeEdOMjRQQ3RqLUw4RWpmcU9nWUlKSlFHQTF4X3A4ZFJZa0xCaXI1Z2FlVw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Medical Tribune](https://news.google.com/rss/articles/CBMigAFBVV95cUxOM0RSNDFtQ2hIWHItUHk3RjFwWGFKd3UzZlFEb0ZjVU9oZ3NhdzJSZjAza1lUS21VZGZLV1NqQ2s1YUJvdzZ3RVV1R3c0WWh6dzJRYUxCeEdOMjRQQ3RqLUw4RWpmcU9nWUlKSlFHQTF4X3A4ZFJZa0xCaXI1Z2FlVw?oc=5)
-
----
-
-### [Diabetes: Chronische Wunden wechseln offenbar zwischen verschiedenen Heilungsphasen - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX1YzMVp1cGZELVM0SFdMTlFuUURRQU1uMDNFdldqaUNLN1NMYkx3RVRBcFJ6S1VlV2RWakVuSkFpUUt3QmNDYWpacDF6cFRIcGROVk5yUnhBOGxIS2VaeGZjME1wRmVldDVvNTRlc2RueDBHc1RjSnBXUnpwSGdxRUl5S19LM2NCTE4wcXJCVjdyQnRHaFp1N0g5ZnhTSDVqUTN2MDVENjBsTEp6TGFVZXVxSkJJYlRBUFJ0TGZ2S21zaGpZekx0R0RISDVlc0c3M2FjTVVCZ3FBc29tdG1JRGE1MHJrQQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX1YzMVp1cGZELVM0SFdMTlFuUURRQU1uMDNFdldqaUNLN1NMYkx3RVRBcFJ6S1VlV2RWakVuSkFpUUt3QmNDYWpacDF6cFRIcGROVk5yUnhBOGxIS2VaeGZjME1wRmVldDVvNTRlc2RueDBHc1RjSnBXUnpwSGdxRUl5S19LM2NCTE4wcXJCVjdyQnRHaFp1N0g5ZnhTSDVqUTN2MDVENjBsTEp6TGFVZXVxSkJJYlRBUFJ0TGZ2S21zaGpZekx0R0RISDVlc0c3M2FjTVVCZ3FBc29tdG1JRGE1MHJrQQ?oc=5)
-
----
-
-### [FDA Approves Oral GLP-1 Drug for Type 2 Diabetes​‌ - Technology Networks](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ1JYQTVnT2VnMTluQkR2Vk5rdVZrYTFwTTUtMXhTaGhSeWVIUmtuc2NoSVAxekdBX1YtS0lsLXhQZmlnVmNJaW9jdkhIZGtwczFVcUtpLU1KQ19rZkpfaWEyYlBwbG1GNnFlcU9nQ3ZMZi1XY0VkU1ZXbTVwVDF3LW82RUpUTkNwbzRoaHNpbGFDXzUxSXltdE5lNW1HNDExeUQxcjVsQUlQZV9ZSlZr?oc=5)
-
-2026-12-14 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Technology Networks](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ1JYQTVnT2VnMTluQkR2Vk5rdVZrYTFwTTUtMXhTaGhSeWVIUmtuc2NoSVAxekdBX1YtS0lsLXhQZmlnVmNJaW9jdkhIZGtwczFVcUtpLU1KQ19rZkpfaWEyYlBwbG1GNnFlcU9nQ3ZMZi1XY0VkU1ZXbTVwVDF3LW82RUpUTkNwbzRoaHNpbGFDXzUxSXltdE5lNW1HNDExeUQxcjVsQUlQZV9ZSlZr?oc=5)
-
----
-
-### [Clinical significance of the congenital heart disease-associated miRNA-mRNAs biomarker panel among infants of diabetic mothers](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jRjBjcmFKSWJJWGcwT21rWG9uVG12V2ZrSnBWMGEzMHhYNlJ3UlhWQWZPU3pyVTd3cHFlTVl5c3FfaDBfaHdRZk4tcE10Q01PTWc0SURvSmdQblk3NjJv?oc=5)
-
-2026-12-14 <span class="news-indication-tag">diabetic</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jRjBjcmFKSWJJWGcwT21rWG9uVG12V2ZrSnBWMGEzMHhYNlJ3UlhWQWZPU3pyVTd3cHFlTVl5c3FfaDBfaHdRZk4tcE10Q01PTWc0SURvSmdQblk3NjJv?oc=5)
 
 ---
 
