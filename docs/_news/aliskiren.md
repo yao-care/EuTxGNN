@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Aliskiren. 6 predicted indications."
 permalink: /news/aliskiren/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Aliskiren News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Aliskiren with the latest he
 </div>
 
 ## Related News (50)
+
+### [Atorvastatin users issued ‘risk of damage’ alert over 1 side effect - The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb25sZkllX19QMVRpeVREcTZNSTlGOFdybkpLT25qeXBrSVV6c1VyTmV1OFRqTklBTVpmeEsxUmJpSC1nZFlBRC10ZjlYaVpsMTFuek9seFNtbmxzcXlMVlB0YnFzQzBrcjZQSHoxZ0ZsdjhvdVFWZUEyYjA0elpOWjhaMmRlSlBzWEpB0gGQAUFVX3lxTE1mZkJNaFBBRmFvcDJVSXVQUUQ1a1laaW9HM09nT1drS05qX0dhdF9zS0N2Y0pIOWt6NFJMWmx3ZnZvOEZtUmlMWWRXQ1dwVzlQZFlkMUd6RlozS2FkRlItcW0weFREMi1XT1A4LWRGOTNJOTVkT0NnUGFmSFFfbDdwNFVIVldqdkk2LXRNZ0J5aA?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-drug-tag">Simvastatin</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb25sZkllX19QMVRpeVREcTZNSTlGOFdybkpLT25qeXBrSVV6c1VyTmV1OFRqTklBTVpmeEsxUmJpSC1nZFlBRC10ZjlYaVpsMTFuek9seFNtbmxzcXlMVlB0YnFzQzBrcjZQSHoxZ0ZsdjhvdVFWZUEyYjA0elpOWjhaMmRlSlBzWEpB0gGQAUFVX3lxTE1mZkJNaFBBRmFvcDJVSXVQUUQ1a1laaW9HM09nT1drS05qX0dhdF9zS0N2Y0pIOWt6NFJMWmx3ZnZvOEZtUmlMWWRXQ1dwVzlQZFlkMUd6RlozS2FkRlItcW0weFREMi1XT1A4LWRGOTNJOTVkT0NnUGFmSFFfbDdwNFVIVldqdkk2LXRNZ0J5aA?oc=5)
+
+---
 
 ### [Do you have high blood pressure? What I'd NEVER do at Xmas as a cardiologist - The Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNWRIaXhqdUJ0QjJiSjhQaWhrTngyVnpZTzRhX2wyRXNEeGxTRm04cnBRYmpYYVB6eHJ1bmdxV3ZiWDhla25mLWRMSWpDMEFWYW9VUWtRVEVyRkJYNUg1WjdzTXZ1U2pkR3MzTk45YWFuS0VoSzh0N2lCbkJDbzZ5ekg2aUJjSGNJblhpdkZuelVqeXRiR2xj?oc=5)
 
@@ -527,16 +537,6 @@ Source: [La Provence](https://news.google.com/rss/articles/CBMilAJBVV95cUxNRWtOV
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [ma-sante.news](https://news.google.com/rss/articles/CBMikwFBVV95cUxOclNYRU9YbE1Fd2tBTS1uSnRxRHE3aHpNeTBvSkxpa20wOEFBZ1BQelNhY09rTy1kcl9PVDJCN0dHbFVVSGxWbXVYWkkyVjJDQXBfcnI0M1lYQkJZYk02SHpXYkFHeWh0bllsWjB0T3ZpaDJOZFIzRlVDcjcyTkxPVk1ZSUJNV244TW1xbzlqMXZONDQ?oc=5)
-
----
-
-### [¿Hipertensión infantil si el futuro padre tomaba antidepresivos?](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMVVqX2lhM3VkODFKUWc3eXZOZ1dCNUpsS19qamRzV1NrMUdORkRsOWl1MGViclJxYXNuRDZVVlpQRWY3djc3U2VEX3dCMU9Lb1Y0MUkzdVl1NHNvTXlnSkdxN1FQRDRmS3IxdzZlZkZvS09xVnZNTC1FVnBlUWV3c0NiWDFqN3ZuWVFUeFNkSFEzbVNQUG1YMnFQVHpucEg3bmVqY2djejFTelJ0cVhReEhlT08tdmwy?oc=5)
-
-2026-11-26 <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Link: “hipertensión” → original (approved) indication</span>
-
-Source: [Euronews.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMVVqX2lhM3VkODFKUWc3eXZOZ1dCNUpsS19qamRzV1NrMUdORkRsOWl1MGViclJxYXNuRDZVVlpQRWY3djc3U2VEX3dCMU9Lb1Y0MUkzdVl1NHNvTXlnSkdxN1FQRDRmS3IxdzZlZkZvS09xVnZNTC1FVnBlUWV3c0NiWDFqN3ZuWVFUeFNkSFEzbVNQUG1YMnFQVHpucEg3bmVqY2djejFTelJ0cVhReEhlT08tdmwy?oc=5)
 
 ---
 

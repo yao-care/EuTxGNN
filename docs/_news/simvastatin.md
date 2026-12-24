@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Simvastatin. 5 predicted indications."
 permalink: /news/simvastatin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Simvastatin News
@@ -51,7 +51,7 @@ Source: [La Nuova Sardegna](https://news.google.com/rss/articles/CBMi7AFBVV95cUx
 
 ### [Atorvastatin users issued ‘risk of damage’ alert over 1 side effect - The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb25sZkllX19QMVRpeVREcTZNSTlGOFdybkpLT25qeXBrSVV6c1VyTmV1OFRqTklBTVpmeEsxUmJpSC1nZFlBRC10ZjlYaVpsMTFuek9seFNtbmxzcXlMVlB0YnFzQzBrcjZQSHoxZ0ZsdjhvdVFWZUEyYjA0elpOWjhaMmRlSlBzWEpB0gGQAUFVX3lxTE1mZkJNaFBBRmFvcDJVSXVQUUQ1a1laaW9HM09nT1drS05qX0dhdF9zS0N2Y0pIOWt6NFJMWmx3ZnZvOEZtUmlMWWRXQ1dwVzlQZFlkMUd6RlozS2FkRlItcW0weFREMi1XT1A4LWRGOTNJOTVkT0NnUGFmSFFfbDdwNFVIVldqdkk2LXRNZ0J5aA?oc=5)
 
-2026-12-22 <span class="news-drug-tag">Amlodipine</span> <span class="news-drug-tag">Simvastatin</span>
+2026-12-22 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-drug-tag">Simvastatin</span>
 
 <span class="news-basis">Link: “simvastatin” → the news mentions this drug</span>
 

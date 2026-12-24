@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Volanesorsen. 10 predicted indications."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Volanesorsen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Volanesorsen?">
-<strong>Volanesorsen</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
+<strong>Volanesorsen</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Volanesorsen with the latest
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (30)
+
+### [Vaccinations, Tafuri: "Teens Are at Risk from Meningococcal Disease—It's Essential to Get Them Vaccinated" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUZCRFpTZmd0dV9uS1hTdHZtS282eDktc1FWdURZeGV2T1B3eWRkVms4SVNwbl8yMnpaS0ZHUlA4dmtZZHp2TGpXNVRGcVhLeUQzVk5TYUk1TGtFZWtfanZKZGZrdURnZWUtelduMlE0TlNvZWxSX1N3NXpDX0Z4UUU2Nl8?oc=5)
+
+2026-12-23 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUZCRFpTZmd0dV9uS1hTdHZtS282eDktc1FWdURZeGV2T1B3eWRkVms4SVNwbl8yMnpaS0ZHUlA4dmtZZHp2TGpXNVRGcVhLeUQzVk5TYUk1TGtFZWtfanZKZGZrdURnZWUtelduMlE0TlNvZWxSX1N3NXpDX0Z4UUU2Nl8?oc=5)
+
+---
 
 ### [Canadian approval sought for oral therapy for sickle cell disease - Sickle Cell Disease News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNcVkwdTJsTnZtREhCWDUxcFUzc0Utd3pGUG9md05JVERkNGJIUGxiSHY0WW1tZF9EX1ItQkM3THUwVW1xZXo4cnN6c1hqZWdPQk1xb2kyMG1EdHRxSFk3M2ZRZlZxOU5zdy1UT25ENm9TSjZOVUl3MXdROU81dTRId3dvNHRSQ3FBbXVLMmpHT0lmNUota2x4bzlXeXk?oc=5)
 
@@ -151,6 +161,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZE9SeW
 <span class="news-basis">Link: “sickle cell disease” → predicted indication “sickle cell disease and related diseases” (L5)</span>
 
 Source: [Firstpost](https://news.google.com/rss/articles/CBMi7AFBVV95cUxObWotd3BTTUx5WWpkRnpHUENvXzVHcHlBLWJYbk5ZMVZoTDZGUWdXTVU3bGFibElaOHBmbzdDVTN2N2lGR3M1Y2JteFotMFlCYUMtRXpYZ1BTa1dSOThRRk1NRERtZWliU0xvUld6Y0hVbVp5SmJFbERKdFBBeS1sNURJMVp0cjNBbDlPaXBMVl9Pdzg4dzBMUnA2S1A1VzZqNFlvZGI2a1pOV3ZVN2czbC1qaGJvaVc3LWNGLUZacmE1emtZRjh5MW4tQU0zR1R6NlZ3dnZVR0lVNU5MWHJROGtmdmNXVUNNbW5WcNIB8gFBVV95cUxQRUYxaTAxc241N0FvMVFpWkRsVC1wMnBaT0d0UEhfZEsyMmY4b3NRWWs0d0JwVnpqTW10V2lnTHZWZDRrS1c3V3BsRDBGYUZ4WV95RFQ1SUR5T0VYb3NpWk80OV9yOVp4bklOZS1UbnRnU2hxNFZrRDFlMlN0RUxDN2hPNC10SWloWklRX2t2RTRHZGR3UXNzZWFEa3h2aDhXMENvaEVGR3hRcUJYbG55LWNHU2o0Mk9vNTY3LXdVUXZOalhnT2doOXhvQ1hpNS1yaG91eGxOc1N4T0Jac2RCYXdHSjJKUEYzRFo2QXBUTTZVZw?oc=5)
+
+---
+
+### [MENINGOCOCCAL INFECTION: EXPERTS WARN OF RISK OF SPREAD, RECOMMEND PROACTIVE PREVENTION MEASURES](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYjFKX0tzeVk0MmRySmZMVFRZMnJ3aTBQS3JkNnJMQTJaa1QwdDVndzNCbEp3U3pWNFZmN1JlcU93bVlnNTJ4TkJjVXlXRUJvVlZmU0F0UWdkcjNBYVJ2RG0zVmp4ZTFMRGZuQS0wUnVXN2FXUTg1bld4YmRIdUN0VWdfM01WbEFnUEFmRld2Q21oT3pYS0tVbHFaM2t6Q1JQSWdCUmdB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">meningococcal infection</span>
+
+<span class="news-basis">Link: “meningococcal infection” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYjFKX0tzeVk0MmRySmZMVFRZMnJ3aTBQS3JkNnJMQTJaa1QwdDVndzNCbEp3U3pWNFZmN1JlcU93bVlnNTJ4TkJjVXlXRUJvVlZmU0F0UWdkcjNBYVJ2RG0zVmp4ZTFMRGZuQS0wUnVXN2FXUTg1bld4YmRIdUN0VWdfM01WbEFnUEFmRld2Q21oT3pYS0tVbHFaM2t6Q1JQSWdCUmdB?oc=5)
 
 ---
 

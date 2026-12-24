@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Duloxetine News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 
 ## Related News (50)
 
+### [Si tienes diabetes y gripe, cuidado: así puedes detectar la complicación que avanza en horas](https://news.google.com/rss/articles/CBMiugFBVV95cUxORzl6b1RkZl9WRExOV3I5dEp5cW45b1hnUE5DNzE5dXM2N1U2ZHNsVzZxR0g1c2x2eGtUQmVnYV92NjJQajY3cmNMRWlIdHQ0aW9XTEs3T0FMYmtCb1h5NUJFcWJLclNCVTk0aTR5dmpMX1JFNG51aG5Bam1VeWZfYVlId3QwcVdSS0lPNnNqV1JlQlRObXQ1aFEtTmFaZlMyamppdWpYTGpRRjdJRFB6TnVOdU1JNDlQUkHSAb8BQVVfeXFMTXQ2RnJxMS16aXgwMV8ycTRVejJaQm5mbGl4b0VYX2pRVmI2Vmoza0w4QnQ4Tm5acjRuV1hPdjh6TWtDU2RDZ1RneXJDeTBHQnhMbzcwZW9TOXhOVy0zelREZlZUSlVJaXFOcXpJUWJxUjB0ZDFRUmlhSFpVcTVMNnlqem5iQjBaR2N5OWFYT0diUjFDbFkzRFdhSFBkeHBfWHZWeW9TSzhzWDAzeHlKa2Nsd0dyUmJQazlETW04UDg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [OkDiario](https://news.google.com/rss/articles/CBMiugFBVV95cUxORzl6b1RkZl9WRExOV3I5dEp5cW45b1hnUE5DNzE5dXM2N1U2ZHNsVzZxR0g1c2x2eGtUQmVnYV92NjJQajY3cmNMRWlIdHQ0aW9XTEs3T0FMYmtCb1h5NUJFcWJLclNCVTk0aTR5dmpMX1JFNG51aG5Bam1VeWZfYVlId3QwcVdSS0lPNnNqV1JlQlRObXQ1aFEtTmFaZlMyamppdWpYTGpRRjdJRFB6TnVOdU1JNDlQUkHSAb8BQVVfeXFMTXQ2RnJxMS16aXgwMV8ycTRVejJaQm5mbGl4b0VYX2pRVmI2Vmoza0w4QnQ4Tm5acjRuV1hPdjh6TWtDU2RDZ1RneXJDeTBHQnhMbzcwZW9TOXhOVy0zelREZlZUSlVJaXFOcXpJUWJxUjB0ZDFRUmlhSFpVcTVMNnlqem5iQjBaR2N5OWFYT0diUjFDbFkzRFdhSFBkeHBfWHZWeW9TSzhzWDAzeHlKa2Nsd0dyUmJQazlETW04UDg?oc=5)
+
+---
+
 ### [Protocol Sets Out Rodent Review of Acupuncture for Post-Stroke Depression](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVBVWGhfdWhyOUZMeWRueHJRTVFGdmhPb2l2MUY3cG5rREpIbzZlS2xUenBqT3U1YWtWLW1BZ2FWZUV5SC1LVUEwQ2ZXWlVwUjZidWIzQ1pxUWFUVVFvWFdwTTYzS1NJUFFwNHc3T2hPQWgwb2RVbGhUdDBPUVpqQzBGZEVhX01RYzI3Qm9MSHo2VGd6b0EzVjdXTjZhaTg?oc=5)
 
 2026-12-23 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">stroke</span>
@@ -54,6 +64,26 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPW
 
 ---
 
+### [Zimt macht Weihnachten lecker – gegen Diabetes hilft er laut Studien aber nicht](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZVBhNUsyaGhKUm1nZXZveDlFMGZmYkU4d013V1hUTEdRRnNSN2VsUHhOS092c0E1bEpyaHFqdTk1VjRsekpfT0szblVBZmJXSzRXZk5KZ1RPdTZlTkI4YjdLR1FDWElxaEQ5dDdiUllEeEZxSlRWM2lLdGJCV1BsWFZZNEZpYVVycnJHdThhd25JRWFmelVQMzgwRmlOUVRwOG9DU2UzcmhJRlF1ckxUMDNHZEpnb3Z6Q01RM3Vfc1ViYjUxelJxbzB1NUlIeGFMWnR1WlFZM3ZCeFRuOEZKaTZQaUZFRTVMWER2WUczNVJkZXdINmc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [CHIP](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZVBhNUsyaGhKUm1nZXZveDlFMGZmYkU4d013V1hUTEdRRnNSN2VsUHhOS092c0E1bEpyaHFqdTk1VjRsekpfT0szblVBZmJXSzRXZk5KZ1RPdTZlTkI4YjdLR1FDWElxaEQ5dDdiUllEeEZxSlRWM2lLdGJCV1BsWFZZNEZpYVVycnJHdThhd25JRWFmelVQMzgwRmlOUVRwOG9DU2UzcmhJRlF1ckxUMDNHZEpnb3Z6Q01RM3Vfc1ViYjUxelJxbzB1NUlIeGFMWnR1WlFZM3ZCeFRuOEZKaTZQaUZFRTVMWER2WUczNVJkZXdINmc?oc=5)
+
+---
+
+### [Diabetic Shots to Lose Weight: What They Are, How They Work, and Realistic Expectations](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaFkwVzlZdjdTX2JaSmNYLU1TRTBBUnlmcHB4OWNXR0Jtam5CUVlQVnZkeVFlU2NIVWQxS3N1N3BkZzFVMDZ4Ql8tWWM0SnlUbUtzZWM2YWxCdk9UTTU2N0FXdFBySjBzOEFwQzgwY1djZjBKNjhudnVralJHRlF2M0MtWHJOcWowbG93S0xfZkZsVkFleGxv?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetic</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaFkwVzlZdjdTX2JaSmNYLU1TRTBBUnlmcHB4OWNXR0Jtam5CUVlQVnZkeVFlU2NIVWQxS3N1N3BkZzFVMDZ4Ql8tWWM0SnlUbUtzZWM2YWxCdk9UTTU2N0FXdFBySjBzOEFwQzgwY1djZjBKNjhudnVralJHRlF2M0MtWHJOcWowbG93S0xfZkZsVkFleGxv?oc=5)
+
+---
+
 ### [Le tre "V" dell'Istituto Superiore di Sanità per restare in salute durante le feste - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeHNMc2E4d3V4Y1VkSEhQWEFoUnNWUWtYa0hFckNOa0RZYmFNR2Z6dkxmZVdSeTRXeDlKX3JiRWJhTU1vVlVPRmFnRDdhWjA4UEwxQXJ4TWZaR0NwT01NbmllMjgwVmlDRUNPbjdNdHBrOVRPb25IdlhPN3ZqRm5hN0hOTUFHX1h1SnNPUUQ0bWhHWmJnTzRuMEl0X1BIY29qQ09rUHUxMHpJdWlfcEpydG1YNGUwVzRzN0gyNnBucHk1aExLUDRfXzhLamFBNXV6ZmlWczdETnlWdXd2ZHhIdtIB0gFBVV95cUxNbzNpVmtIYlZ4Sl8xbjROUGcwcnhjNkJUVUdFeS13YTQwWHVFMEpNNkt3elVycGZMNTA3S1E5TnRNMXhyb0NPT3haajhxZVQ4VzJRVzJQOUNYY2JpSThQalg4cm1OZGlxbGl4aHV5bkxqbmk2RFNwMjFyQ0ZVVk5HaWdYOUJVeWI0amhxVDMzX214WWhJTExCRFhsaW1Id3ZqUk9LdVRoUjY4SXRuLXhNQTg5OW9EaHEyVzl5UHlaRk95V1NvUWt1aEVyNldKTTNFV0E?oc=5)
 
 2026-12-22 <span class="news-indication-tag">diabete</span>
@@ -61,6 +91,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPW
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeHNMc2E4d3V4Y1VkSEhQWEFoUnNWUWtYa0hFckNOa0RZYmFNR2Z6dkxmZVdSeTRXeDlKX3JiRWJhTU1vVlVPRmFnRDdhWjA4UEwxQXJ4TWZaR0NwT01NbmllMjgwVmlDRUNPbjdNdHBrOVRPb25IdlhPN3ZqRm5hN0hOTUFHX1h1SnNPUUQ0bWhHWmJnTzRuMEl0X1BIY29qQ09rUHUxMHpJdWlfcEpydG1YNGUwVzRzN0gyNnBucHk1aExLUDRfXzhLamFBNXV6ZmlWczdETnlWdXd2ZHhIdtIB0gFBVV95cUxNbzNpVmtIYlZ4Sl8xbjROUGcwcnhjNkJUVUdFeS13YTQwWHVFMEpNNkt3elVycGZMNTA3S1E5TnRNMXhyb0NPT3haajhxZVQ4VzJRVzJQOUNYY2JpSThQalg4cm1OZGlxbGl4aHV5bkxqbmk2RFNwMjFyQ0ZVVk5HaWdYOUJVeWI0amhxVDMzX214WWhJTExCRFhsaW1Id3ZqUk9LdVRoUjY4SXRuLXhNQTg5OW9EaHEyVzl5UHlaRk95V1NvUWt1aEVyNldKTTNFV0E?oc=5)
+
+---
+
+### [High-Dose Ozempic Pill Approved for Diabetes - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5)
 
 ---
 
@@ -144,16 +184,6 @@ Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmVBTH
 
 ---
 
-### [Zimt macht Weihnachten lecker – gegen Diabetes hilft er laut Studien aber nicht](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZVBhNUsyaGhKUm1nZXZveDlFMGZmYkU4d013V1hUTEdRRnNSN2VsUHhOS092c0E1bEpyaHFqdTk1VjRsekpfT0szblVBZmJXSzRXZk5KZ1RPdTZlTkI4YjdLR1FDWElxaEQ5dDdiUllEeEZxSlRWM2lLdGJCV1BsWFZZNEZpYVVycnJHdThhd25JRWFmelVQMzgwRmlOUVRwOG9DU2UzcmhJRlF1ckxUMDNHZEpnb3Z6Q01RM3Vfc1ViYjUxelJxbzB1NUlIeGFMWnR1WlFZM3ZCeFRuOEZKaTZQaUZFRTVMWER2WUczNVJkZXdINmc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [CHIP](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZVBhNUsyaGhKUm1nZXZveDlFMGZmYkU4d013V1hUTEdRRnNSN2VsUHhOS092c0E1bEpyaHFqdTk1VjRsekpfT0szblVBZmJXSzRXZk5KZ1RPdTZlTkI4YjdLR1FDWElxaEQ5dDdiUllEeEZxSlRWM2lLdGJCV1BsWFZZNEZpYVVycnJHdThhd25JRWFmelVQMzgwRmlOUVRwOG9DU2UzcmhJRlF1ckxUMDNHZEpnb3Z6Q01RM3Vfc1ViYjUxelJxbzB1NUlIeGFMWnR1WlFZM3ZCeFRuOEZKaTZQaUZFRTVMWER2WUczNVJkZXdINmc?oc=5)
-
----
-
 ### [Schizoid (1980)](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
 
 2026-12-21 <span class="news-indication-tag">schizoid</span>
@@ -201,16 +231,6 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMigAJBVV95cUxOMklN
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [Mondosanità](https://news.google.com/rss/articles/CBMijgJBVV95cUxNaVhXLTVNUkl3Q3V1UUFMNUxfamdGNXFxdmpBQzg5X3RJS0Z0YTg1Y3FUUlhBY1BwUTdnV1kyZkpZaEdDWlNJWV9MZTBTNi1tSFI2WE1GdTFkZXRXMHdBTjBTblh3WkM0TXRrdHZFeW41WUJrU3pnOUoyTUNacXYzcF9hYVFVSGc5X1o3WFdkamJBcHl3alVDRE01Tks4M250NGxJaFprWWdDeWVDbDRYdWJhT2wxQWtnZWlvMVd3dWttS3Q5WmZVYjc0NkZKQWdFMmJ5cC1YSHJPMV9oOUtGQ3A5b2EtVzlfUFE5aHVOZjM5YjNlMGc1RWZyN01UdWtJRjdCMGQteXAtWUh0WEE?oc=5)
-
----
-
-### [High-Dose Ozempic Pill Approved for Diabetes - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5)
-
-2026-12-20 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [The Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbnI3blJ
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Infodiabético](https://news.google.com/rss/articles/CBMilAJBVV95cUxNOHZaNUpwU2YwUTN6QlFwNVBsRjhtVVhEb0Q3eC1wS2pwZ29qV3B3TFlOMldyMlZac2gxNnI5bkZYN3ItazZyRmktNVlicGVhZWhWZFNyclJQcU84SG1zT0szV3REbERoTEtqS290ZlRwMmVkalhuTDRyXzFpYjBTbVBzZk9Icm1IQ0pSdlg1UXRvWk1XUWdnRlM4TlFNN0ttSzQwMTFCOE0zeTBuZUtfd1Y3azFJek1MOHRPX19BOUhFVFN4V1RVQnFLZWhOVjMzWW8zalBBNHNGRndoaGVua3Z6RzFuQ2JwNFBRVWdkbzV6Q0RKUG1BX3NQNE0yRnBpSHFKTlk1ZHpYMUVwWFZ1a09sRDU?oc=5)
-
----
-
-### [La infertilidad masculina alerta de mayor riesgo de cáncer y diabetes](https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1lHQzRqcHdDUm1HeWJYNmZTSDBWaFlQRks0bmpWRW5GRlZFa3VDUFZObVhwcDhLZ3FxejhkNW40bGxCaFZXZk1CRjV6emcxcnpoTUFSWWV1a2ZTWTBaeDVxMm5MeVlqckhVSDZMQlNtRjVUblk1em51R2tVelZqVEVfVjN5c0pldXY2R3drT3EyRkFOOFc5RWpSUkVWM2IzMm5mMUhVZ095Y19CTXJTbXNR?oc=5)
-
-2026-12-15 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Euronews.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1lHQzRqcHdDUm1HeWJYNmZTSDBWaFlQRks0bmpWRW5GRlZFa3VDUFZObVhwcDhLZ3FxejhkNW40bGxCaFZXZk1CRjV6emcxcnpoTUFSWWV1a2ZTWTBaeDVxMm5MeVlqckhVSDZMQlNtRjVUblk1em51R2tVelZqVEVfVjN5c0pldXY2R3drT3EyRkFOOFc5RWpSUkVWM2IzMm5mMUhVZ095Y19CTXJTbXNR?oc=5)
-
----
-
-### [Diabete e dolci di Natale, i 10 consigli della Sid per controllare la glicemia - Sky TG24](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNm5hSmhrV2tmX05BRDlIZ3JaZ1ZrcGlyVWM4MGhYeVEwXy12Zlo2QTRFc0RVRU1NdkpKNmRfampaekU3SXZWeTYwMUNGeEFsVmNnT3JrZ2pfeHI2TWd2bEszNlEtRGRVaXAxMG94Q29YYjl2OVp3UTdmTlA3Y015OHFDMDBTUHc3eUpTTndwVHJ1M1luZ2xMdGUwaw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [Sky TG24](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNm5hSmhrV2tmX05BRDlIZ3JaZ1ZrcGlyVWM4MGhYeVEwXy12Zlo2QTRFc0RVRU1NdkpKNmRfampaekU3SXZWeTYwMUNGeEFsVmNnT3JrZ2pfeHI2TWd2bEszNlEtRGRVaXAxMG94Q29YYjl2OVp3UTdmTlA3Y015OHFDMDBTUHc3eUpTTndwVHJ1M1luZ2xMdGUwaw?oc=5)
 
 ---
 

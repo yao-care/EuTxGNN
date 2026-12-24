@@ -3,9 +3,9 @@ layout: default
 title: "meningitis (infectious meningitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about meningitis (infectious meningitis). 47 articles, 1 related drugs."
+description: "Health news about meningitis (infectious meningitis). 50 articles, 1 related drugs."
 permalink: /news/infectious-meningitis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # meningitis (infectious meningitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about meningitis (infectious meningitis)?">
-<strong>meningitis (infectious meningitis)</strong> currently has <strong>47 news articles</strong> and 1 related drugs.
+<strong>meningitis (infectious meningitis)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “meningitis” and list
 </ul>
 </div>
 
-## Related News (47)
+## Related News (50)
+
+### [Meningitis Cases Quadruple in Gaza, Infants Hit Hardest - - IMEMC News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPXzRHdDMwbDEtVGRtLUtQS3pPTGo1YXFFM0Vkdkk1R0hWMnBhdF9EbXQ3eG9PUVM2RDVXdzZZSWRYbXVKbVo5ZGgtVnhWTE4xaDhqSEpGR1VtNVQ4bXFLMkVpcUZnLVFFaGtJa0x5anp5TnJweTVnbklXZHVvLVdMMkVnSXZ2eE44?oc=5)
+
+2026-12-24
+
+Source: [- IMEMC News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPXzRHdDMwbDEtVGRtLUtQS3pPTGo1YXFFM0Vkdkk1R0hWMnBhdF9EbXQ3eG9PUVM2RDVXdzZZSWRYbXVKbVo5ZGgtVnhWTE4xaDhqSEpGR1VtNVQ4bXFLMkVpcUZnLVFFaGtJa0x5anp5TnJweTVnbklXZHVvLVdMMkVnSXZ2eE44?oc=5)
+
+---
+
+### [Comedian Lee Kyung-sil Reveals Childhood Meningitis on YouTube](https://news.google.com/rss/articles/CBMid0FVX3lxTE9PVU9wOEEwdDhwLU1TTjR4MjJaRTZTSVlwc0RSajkxUjlhUzg2S2dIRzcxSWZiWnEwR3V5ei05RXhuM2pkUFkyR2RENFVzWlAxZnJMRlFYaEpZay1kTU1fZEt5aUxGVm1Ga3FvR0NCbVJMZXU3Q2ow?oc=5)
+
+2026-12-23
+
+Source: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE9PVU9wOEEwdDhwLU1TTjR4MjJaRTZTSVlwc0RSajkxUjlhUzg2S2dIRzcxSWZiWnEwR3V5ei05RXhuM2pkUFkyR2RENFVzWlAxZnJMRlFYaEpZay1kTU1fZEt5aUxGVm1Ga3FvR0NCbVJMZXU3Q2ow?oc=5)
+
+---
+
+### [Lee Kyung-shil: “Didn’t Know It Was Meningitis, Took Only Painkillers... No Money to Go to the Hospital”](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1ckJOV2VrbHJ2SjNfaHQ5dG1YX01qb3JqZS1WcG5GUmRiRzFEUzg4U3EwWkFhb01sVkwzM1l4Z0VaRlh0Q2I3NG4tLTNxN2ZydThhUkpTM1llTDczYkstZzgyTQ?oc=5)
+
+2026-12-23
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1ckJOV2VrbHJ2SjNfaHQ5dG1YX01qb3JqZS1WcG5GUmRiRzFEUzg4U3EwWkFhb01sVkwzM1l4Z0VaRlh0Q2I3NG4tLTNxN2ZydThhUkpTM1llTDczYkstZzgyTQ?oc=5)
+
+---
+
+### [Lee Kyung-sil Took Only Painkillers Despite Having Meningitis... “It Was the Most Painful Thing, Except for Giving Birth” ('Our Mom')](https://news.google.com/rss/articles/CBMigwFBVV95cUxQS2RyNzJ5UFBPV000U1phc0dKcUE4TUhORlhYX0loNTNKTGRpVUxvMFlaWGZhaXFGLWpUZTBtc0N1blpzQVV3aGpIUVNkY2hmQ2ZjU24yX3Fld1NRODRSaU1ONVl1bzI3NGdvRmtuVXNHdWdOYy1GZk9COU45RzdBUjFwTQ?oc=5)
+
+2026-12-23
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxQS2RyNzJ5UFBPV000U1phc0dKcUE4TUhORlhYX0loNTNKTGRpVUxvMFlaWGZhaXFGLWpUZTBtc0N1blpzQVV3aGpIUVNkY2hmQ2ZjU24yX3Fld1NRODRSaU1ONVl1bzI3NGdvRmtuVXNHdWdOYy1GZk9COU45RzdBUjFwTQ?oc=5)
+
+---
+
+### [Atypical Presentation of Group B Streptococcus Meningitis With Acute Optic Neuropathy in a Toddler: A Case Report](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNENQQjFNSWVQbEhpNDdud2drYTVyNFZUNUlyVEN3X3E1SGpXRnZZdTRkekZmX3Y4bUhuN0lLblZwNDBQRHNRcllnTzFQc0xmTlNreGRMX1dhVW85YUUzQ3B3NkRYOFNLZFlfUlF5SEpPVXRPaG9YaXRzN0R2cS1KaTJZZGZ6THZTRjRodHFycEhzNFFuMzQtNVBFNVk4R0k4UkpJSVdpMGZMX2JPNnVwNXVxWWhvalFuWjZwc2xnTGlMazhaYXBfQ01CWF9sd0ZjOEVLeWJLZW50eTN2dzNTenBkTmpUZw?oc=5)
+
+2026-12-23
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNENQQjFNSWVQbEhpNDdud2drYTVyNFZUNUlyVEN3X3E1SGpXRnZZdTRkekZmX3Y4bUhuN0lLblZwNDBQRHNRcllnTzFQc0xmTlNreGRMX1dhVW85YUUzQ3B3NkRYOFNLZFlfUlF5SEpPVXRPaG9YaXRzN0R2cS1KaTJZZGZ6THZTRjRodHFycEhzNFFuMzQtNVBFNVk4R0k4UkpJSVdpMGZMX2JPNnVwNXVxWWhvalFuWjZwc2xnTGlMazhaYXBfQ01CWF9sd0ZjOEVLeWJLZW50eTN2dzNTenBkTmpUZw?oc=5)
+
+---
+
+### [Progressive obstruction of election boards: Hibernation, resignations, and even meningitis](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNU95a0IwSGJWSjhJLS1wVUZHcDc4VU5kdHNLYUNmX0l1Rzh4TUFENnNuZFdWdHQ1WXdfQm1kWUdmS1ZHT0NZZm1tbjNGU1ZxNk1qaG9nX0VGZUlybkFzV1V1QjJJN3I5bWJyd2xQbWVlVm1hV2hGSmc1bWdLZlZKbGVQMU9LTE5KdmlwaGZqNEk1MzV1czgw?oc=5)
+
+2026-12-23
+
+Source: [vreme.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNU95a0IwSGJWSjhJLS1wVUZHcDc4VU5kdHNLYUNmX0l1Rzh4TUFENnNuZFdWdHQ1WXdfQm1kWUdmS1ZHT0NZZm1tbjNGU1ZxNk1qaG9nX0VGZUlybkFzV1V1QjJJN3I5bWJyd2xQbWVlVm1hV2hGSmc1bWdLZlZKbGVQMU9LTE5KdmlwaGZqNEk1MzV1czgw?oc=5)
+
+---
+
+### [Meningitis Cases Quadruple, Threatening Gaza’s Infants... - Jordan News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbnlWMkt6X2t1N1g0QXZuTFZMem1MU0VNUy1rVnhxdXFhSmRIdkxBTWZfTHZFdjc4Vy1pXy1aMFNSdHRMa1RZUnc1c3Y5RllRYUVUNm9UOHczaUR2UXNLbURUNTVELUtNaFNvTzlDYnZ4d2tzVHIya2xzOFg3ZUJtN3FwNmxjenk0aTYtank5TlRNVUU5bG9QQ09DZzJ5VWNxNHFFdWhqNjdKV1NB?oc=5)
+
+2026-12-23
+
+Source: [Jordan News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbnlWMkt6X2t1N1g0QXZuTFZMem1MU0VNUy1rVnhxdXFhSmRIdkxBTWZfTHZFdjc4Vy1pXy1aMFNSdHRMa1RZUnc1c3Y5RllRYUVUNm9UOHczaUR2UXNLbURUNTVELUtNaFNvTzlDYnZ4d2tzVHIya2xzOFg3ZUJtN3FwNmxjenk0aTYtank5TlRNVUU5bG9QQ09DZzJ5VWNxNHFFdWhqNjdKV1NB?oc=5)
+
+---
+
+### [UNRWA reports eightfold surge in meningitis cases in Gaza amid deteriorating health conditions - İlke Haber Ajansı](https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ01INmJjTWUzUnBzSVlmTUZxRDQzU1lUcTU1Y211clJwQnpwTUZueHpaUC1vZU1KX1VhMlFmOW9XTWd4bmMwN0k2YzhNeUdaNHZtVG1kRlA2cUk0SUxyOGJBZlRYelM2N2ZJX0pLdnlaTUhBbmc1b1p0TDVrQVFCVlhUcVdnNTVUU1pkQXltUkpRT3cwcEtKdC1TcUwwWE94SERCSTFhNUFXRFM1aTUxWnRjVjAzMUtUVTBWLVZHRnZyd0JRUXpxNXdjcmtOQQ?oc=5)
+
+2026-12-23
+
+Source: [İlke Haber Ajansı](https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ01INmJjTWUzUnBzSVlmTUZxRDQzU1lUcTU1Y211clJwQnpwTUZueHpaUC1vZU1KX1VhMlFmOW9XTWd4bmMwN0k2YzhNeUdaNHZtVG1kRlA2cUk0SUxyOGJBZlRYelM2N2ZJX0pLdnlaTUhBbmc1b1p0TDVrQVFCVlhUcVdnNTVUU1pkQXltUkpRT3cwcEtKdC1TcUwwWE94SERCSTFhNUFXRFM1aTUxWnRjVjAzMUtUVTBWLVZHRnZyd0JRUXpxNXdjcmtOQQ?oc=5)
+
+---
 
 ### [Emmy H's story - Meningitis Now](https://news.google.com/rss/articles/CBMijAFBVV95cUxPUVpnSHZ5Yk1iTHRGMHFiR1RTZlctN3d0UFhEMWVSQU14bm9FcnB2NXVQWk5fbkxIX2Nqb2VtV0VfQXVqc2JRT3FLT0pZME5hY2tHZ1ZEb2I0ajRwQ3BjZFlWOGNkZEFFbllGaGFLVHZFRlJLRWNCdmFuekZRUEg3c0tWdC1ySTRrZ0VJVw?oc=5)
 
@@ -375,46 +439,6 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KMEcybFdrQ0o4e
 2026-12-02
 
 Source: [News Anyway](https://news.google.com/rss/articles/CBMiogFBVV95cUxNQXN0d1U0TzV3dHdyUGVXVDJxcEdqbTBKVXpBekdBM3NET19Dbm5jcG1OUjB6b3NqR29ZZWpIcEVXb2dMNWhSbk1CZFFLRUlnMTIxMU9TcmdwVk9oLWVJWHh0UVdKT2c1c0FFRVRkcTRjVWxuTDdiT0stMmlTQm9WcjluUExSa3ZOZ3dNOVUzc0JSY2ZGOTg4NlR0RzM1VHNxZ0E?oc=5)
-
----
-
-### [Five people have been diagnosed with meningitis at two schools in London](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb0IxX0dOT0s3a2lwUkliYVBFcWliTVJBcmRKRGhpZDgtSkgtRXl0VC1Ld25uekNhWXBkd1JKeTF5Rk5pdVJ3dnFnVUxmZEcxRzJpYUstQ1BNdWIyQzV2ckhtM1EzbWlVaDlDZjJVYXJsZllSYjJ2TlctMDJ2Y2lXZjlOTlRSaWVhdGxBeg?oc=5)
-
-2026-12-01
-
-Source: [UA.NEWS](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb0IxX0dOT0s3a2lwUkliYVBFcWliTVJBcmRKRGhpZDgtSkgtRXl0VC1Ld25uekNhWXBkd1JKeTF5Rk5pdVJ3dnFnVUxmZEcxRzJpYUstQ1BNdWIyQzV2ckhtM1EzbWlVaDlDZjJVYXJsZllSYjJ2TlctMDJ2Y2lXZjlOTlRSaWVhdGxBeg?oc=5)
-
----
-
-### [Cluster of meningitis cases in south-east London](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BQXBBbGxGU2cwb002eXBSTkpDNFdUeVc2aHBqX2lUZTlkbGZxcEFQWndTeG1pX2NrNHNmenFrSGM3UVBYTmNhNE00RXc1LThrSTBKbDNxZXo3eFNFY0E?oc=5)
-
-2026-12-01
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BQXBBbGxGU2cwb002eXBSTkpDNFdUeVc2aHBqX2lUZTlkbGZxcEFQWndTeG1pX2NrNHNmenFrSGM3UVBYTmNhNE00RXc1LThrSTBKbDNxZXo3eFNFY0E?oc=5)
-
----
-
-### [Meningitis outbreak confirmed in UK schools as vaccination offered to pupils - The Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnVqWU1HOVlGWDNkYlp5NFhicjJ3SE5ZZ3p5UVpXNEphQkhkTDQydzdaT09MUFN5c3N4UmJka3ZjUk9qLXVQS2VpSlU4bkxtVlFBOENIUDRBSmZGUXVqSFVpZmxNNWNwaXA5QmdIU0cweWVxN0JfbEt4dmFaWlp0enFRczI0U0E?oc=5)
-
-2026-12-01
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnVqWU1HOVlGWDNkYlp5NFhicjJ3SE5ZZ3p5UVpXNEphQkhkTDQydzdaT09MUFN5c3N4UmJka3ZjUk9qLXVQS2VpSlU4bkxtVlFBOENIUDRBSmZGUXVqSFVpZmxNNWNwaXA5QmdIU0cweWVxN0JfbEt4dmFaWlp0enFRczI0U0E?oc=5)
-
----
-
-### [Cluster of meningitis cases in south-east London](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyUTdhTkhlaTYyZDhmUFVyR1FtMk93VDU3ME9vclFKMTJQc0Y5SFR1S2U4dHlyS1FIZms2TlZsblpTcm5IQzlqMlI4RU1ma3llNHc4UGVSTVpuaUE?oc=5)
-
-2026-12-01
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyUTdhTkhlaTYyZDhmUFVyR1FtMk93VDU3ME9vclFKMTJQc0Y5SFR1S2U4dHlyS1FIZms2TlZsblpTcm5IQzlqMlI4RU1ma3llNHc4UGVSTVpuaUE?oc=5) · [GOV.UK](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRzVsR0phc0xfOUdWOEF1WjUzRDAzSXRSdWZCckhZTnBHOTRDaEVkVjZjb3R6cXZJeWRpaXZibFloNzlsWjRkWmNVb2tkdThmOHM1OWR3M09LcE51RU9LTUlZWTBUZTRRRlFyNS1RbTlHUDctdVFhdFNBYkdhVWQxbWhEYzdSSkFpNGNz?oc=5)
-
----
-
-### [Teesside dentist died after meningitis fears dismissed, inquest told](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6SVVwcUdKVk1TMzNaU3JYNldrWDQ3czFlQ3p6UWlFemlXNmVremV6S242T3RyX1NCNHFpdjg1WDRwbkJLSDEySU9oNDJxSnpHa0tWcC1TSFBVbzQ?oc=5)
-
-2026-11-30
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6SVVwcUdKVk1TMzNaU3JYNldrWDQ3czFlQ3p6UWlFemlXNmVremV6S242T3RyX1NCNHFpdjg1WDRwbkJLSDEySU9oNDJxSnpHa0tWcC1TSFBVbzQ?oc=5)
 
 ---
 

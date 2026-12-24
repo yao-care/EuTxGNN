@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "diabete (diabetes mellitus) News"
+title: "diabetes (diabetes mellitus) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about diabete (diabetes mellitus). 50 articles, 10 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 50 articles, 10 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
-# diabete (diabetes mellitus) News
+# diabetes (diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about diabete (diabetes mellitus)?">
-<strong>diabete (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 10 related drugs.
+<p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “diabete” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “diabetes” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -36,11 +36,43 @@ This page brings together the latest health news about “diabete” and lists t
 
 ## Related News (50)
 
+### [Si tienes diabetes y gripe, cuidado: así puedes detectar la complicación que avanza en horas](https://news.google.com/rss/articles/CBMiugFBVV95cUxORzl6b1RkZl9WRExOV3I5dEp5cW45b1hnUE5DNzE5dXM2N1U2ZHNsVzZxR0g1c2x2eGtUQmVnYV92NjJQajY3cmNMRWlIdHQ0aW9XTEs3T0FMYmtCb1h5NUJFcWJLclNCVTk0aTR5dmpMX1JFNG51aG5Bam1VeWZfYVlId3QwcVdSS0lPNnNqV1JlQlRObXQ1aFEtTmFaZlMyamppdWpYTGpRRjdJRFB6TnVOdU1JNDlQUkHSAb8BQVVfeXFMTXQ2RnJxMS16aXgwMV8ycTRVejJaQm5mbGl4b0VYX2pRVmI2Vmoza0w4QnQ4Tm5acjRuV1hPdjh6TWtDU2RDZ1RneXJDeTBHQnhMbzcwZW9TOXhOVy0zelREZlZUSlVJaXFOcXpJUWJxUjB0ZDFRUmlhSFpVcTVMNnlqem5iQjBaR2N5OWFYT0diUjFDbFkzRFdhSFBkeHBfWHZWeW9TSzhzWDAzeHlKa2Nsd0dyUmJQazlETW04UDg?oc=5)
+
+2026-12-24
+
+Source: [OkDiario](https://news.google.com/rss/articles/CBMiugFBVV95cUxORzl6b1RkZl9WRExOV3I5dEp5cW45b1hnUE5DNzE5dXM2N1U2ZHNsVzZxR0g1c2x2eGtUQmVnYV92NjJQajY3cmNMRWlIdHQ0aW9XTEs3T0FMYmtCb1h5NUJFcWJLclNCVTk0aTR5dmpMX1JFNG51aG5Bam1VeWZfYVlId3QwcVdSS0lPNnNqV1JlQlRObXQ1aFEtTmFaZlMyamppdWpYTGpRRjdJRFB6TnVOdU1JNDlQUkHSAb8BQVVfeXFMTXQ2RnJxMS16aXgwMV8ycTRVejJaQm5mbGl4b0VYX2pRVmI2Vmoza0w4QnQ4Tm5acjRuV1hPdjh6TWtDU2RDZ1RneXJDeTBHQnhMbzcwZW9TOXhOVy0zelREZlZUSlVJaXFOcXpJUWJxUjB0ZDFRUmlhSFpVcTVMNnlqem5iQjBaR2N5OWFYT0diUjFDbFkzRFdhSFBkeHBfWHZWeW9TSzhzWDAzeHlKa2Nsd0dyUmJQazlETW04UDg?oc=5)
+
+---
+
+### [Zimt macht Weihnachten lecker – gegen Diabetes hilft er laut Studien aber nicht](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZVBhNUsyaGhKUm1nZXZveDlFMGZmYkU4d013V1hUTEdRRnNSN2VsUHhOS092c0E1bEpyaHFqdTk1VjRsekpfT0szblVBZmJXSzRXZk5KZ1RPdTZlTkI4YjdLR1FDWElxaEQ5dDdiUllEeEZxSlRWM2lLdGJCV1BsWFZZNEZpYVVycnJHdThhd25JRWFmelVQMzgwRmlOUVRwOG9DU2UzcmhJRlF1ckxUMDNHZEpnb3Z6Q01RM3Vfc1ViYjUxelJxbzB1NUlIeGFMWnR1WlFZM3ZCeFRuOEZKaTZQaUZFRTVMWER2WUczNVJkZXdINmc?oc=5)
+
+2026-12-23
+
+Source: [CHIP](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZVBhNUsyaGhKUm1nZXZveDlFMGZmYkU4d013V1hUTEdRRnNSN2VsUHhOS092c0E1bEpyaHFqdTk1VjRsekpfT0szblVBZmJXSzRXZk5KZ1RPdTZlTkI4YjdLR1FDWElxaEQ5dDdiUllEeEZxSlRWM2lLdGJCV1BsWFZZNEZpYVVycnJHdThhd25JRWFmelVQMzgwRmlOUVRwOG9DU2UzcmhJRlF1ckxUMDNHZEpnb3Z6Q01RM3Vfc1ViYjUxelJxbzB1NUlIeGFMWnR1WlFZM3ZCeFRuOEZKaTZQaUZFRTVMWER2WUczNVJkZXdINmc?oc=5)
+
+---
+
+### [Diabetic Shots to Lose Weight: What They Are, How They Work, and Realistic Expectations](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaFkwVzlZdjdTX2JaSmNYLU1TRTBBUnlmcHB4OWNXR0Jtam5CUVlQVnZkeVFlU2NIVWQxS3N1N3BkZzFVMDZ4Ql8tWWM0SnlUbUtzZWM2YWxCdk9UTTU2N0FXdFBySjBzOEFwQzgwY1djZjBKNjhudnVralJHRlF2M0MtWHJOcWowbG93S0xfZkZsVkFleGxv?oc=5)
+
+2026-12-22
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaFkwVzlZdjdTX2JaSmNYLU1TRTBBUnlmcHB4OWNXR0Jtam5CUVlQVnZkeVFlU2NIVWQxS3N1N3BkZzFVMDZ4Ql8tWWM0SnlUbUtzZWM2YWxCdk9UTTU2N0FXdFBySjBzOEFwQzgwY1djZjBKNjhudnVralJHRlF2M0MtWHJOcWowbG93S0xfZkZsVkFleGxv?oc=5)
+
+---
+
 ### [Le tre "V" dell'Istituto Superiore di Sanità per restare in salute durante le feste - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeHNMc2E4d3V4Y1VkSEhQWEFoUnNWUWtYa0hFckNOa0RZYmFNR2Z6dkxmZVdSeTRXeDlKX3JiRWJhTU1vVlVPRmFnRDdhWjA4UEwxQXJ4TWZaR0NwT01NbmllMjgwVmlDRUNPbjdNdHBrOVRPb25IdlhPN3ZqRm5hN0hOTUFHX1h1SnNPUUQ0bWhHWmJnTzRuMEl0X1BIY29qQ09rUHUxMHpJdWlfcEpydG1YNGUwVzRzN0gyNnBucHk1aExLUDRfXzhLamFBNXV6ZmlWczdETnlWdXd2ZHhIdtIB0gFBVV95cUxNbzNpVmtIYlZ4Sl8xbjROUGcwcnhjNkJUVUdFeS13YTQwWHVFMEpNNkt3elVycGZMNTA3S1E5TnRNMXhyb0NPT3haajhxZVQ4VzJRVzJQOUNYY2JpSThQalg4cm1OZGlxbGl4aHV5bkxqbmk2RFNwMjFyQ0ZVVk5HaWdYOUJVeWI0amhxVDMzX214WWhJTExCRFhsaW1Id3ZqUk9LdVRoUjY4SXRuLXhNQTg5OW9EaHEyVzl5UHlaRk95V1NvUWt1aEVyNldKTTNFV0E?oc=5)
 
 2026-12-22
 
 Source: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeHNMc2E4d3V4Y1VkSEhQWEFoUnNWUWtYa0hFckNOa0RZYmFNR2Z6dkxmZVdSeTRXeDlKX3JiRWJhTU1vVlVPRmFnRDdhWjA4UEwxQXJ4TWZaR0NwT01NbmllMjgwVmlDRUNPbjdNdHBrOVRPb25IdlhPN3ZqRm5hN0hOTUFHX1h1SnNPUUQ0bWhHWmJnTzRuMEl0X1BIY29qQ09rUHUxMHpJdWlfcEpydG1YNGUwVzRzN0gyNnBucHk1aExLUDRfXzhLamFBNXV6ZmlWczdETnlWdXd2ZHhIdtIB0gFBVV95cUxNbzNpVmtIYlZ4Sl8xbjROUGcwcnhjNkJUVUdFeS13YTQwWHVFMEpNNkt3elVycGZMNTA3S1E5TnRNMXhyb0NPT3haajhxZVQ4VzJRVzJQOUNYY2JpSThQalg4cm1OZGlxbGl4aHV5bkxqbmk2RFNwMjFyQ0ZVVk5HaWdYOUJVeWI0amhxVDMzX214WWhJTExCRFhsaW1Id3ZqUk9LdVRoUjY4SXRuLXhNQTg5OW9EaHEyVzl5UHlaRk95V1NvUWt1aEVyNldKTTNFV0E?oc=5)
+
+---
+
+### [High-Dose Ozempic Pill Approved for Diabetes - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5)
+
+2026-12-22
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5)
 
 ---
 
@@ -108,14 +140,6 @@ Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmVBTH
 
 ---
 
-### [Zimt macht Weihnachten lecker – gegen Diabetes hilft er laut Studien aber nicht](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZVBhNUsyaGhKUm1nZXZveDlFMGZmYkU4d013V1hUTEdRRnNSN2VsUHhOS092c0E1bEpyaHFqdTk1VjRsekpfT0szblVBZmJXSzRXZk5KZ1RPdTZlTkI4YjdLR1FDWElxaEQ5dDdiUllEeEZxSlRWM2lLdGJCV1BsWFZZNEZpYVVycnJHdThhd25JRWFmelVQMzgwRmlOUVRwOG9DU2UzcmhJRlF1ckxUMDNHZEpnb3Z6Q01RM3Vfc1ViYjUxelJxbzB1NUlIeGFMWnR1WlFZM3ZCeFRuOEZKaTZQaUZFRTVMWER2WUczNVJkZXdINmc?oc=5)
-
-2026-12-21
-
-Source: [CHIP](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZVBhNUsyaGhKUm1nZXZveDlFMGZmYkU4d013V1hUTEdRRnNSN2VsUHhOS092c0E1bEpyaHFqdTk1VjRsekpfT0szblVBZmJXSzRXZk5KZ1RPdTZlTkI4YjdLR1FDWElxaEQ5dDdiUllEeEZxSlRWM2lLdGJCV1BsWFZZNEZpYVVycnJHdThhd25JRWFmelVQMzgwRmlOUVRwOG9DU2UzcmhJRlF1ckxUMDNHZEpnb3Z6Q01RM3Vfc1ViYjUxelJxbzB1NUlIeGFMWnR1WlFZM3ZCeFRuOEZKaTZQaUZFRTVMWER2WUczNVJkZXdINmc?oc=5)
-
----
-
 ### [Eating Walnuts Can Lower Cholesterol, Alzheimer’s Risk, Heart Stress – And Now Diabetes - Good News Network](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQW1lVzhYYlNiSTFwRTVrV2JVV0hWc3FzQ05NWUVFMmhIWVJxYVo4VTJEYmg0MGo4M0N3YlJPUW9EQ2N3d19FTkRCamY3RDZ6STFZVFZYTkF1alRaWTJMWVJxSlp5SDZYZmZPQUNadzZFR0tnUVZRLTdRUTMzV1EzRE1aRldhNE43eUdDWEUzWQ?oc=5)
 
 2026-12-20
@@ -145,14 +169,6 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMigAJBVV95cUxOMklN
 2026-12-20
 
 Source: [Mondosanità](https://news.google.com/rss/articles/CBMijgJBVV95cUxNaVhXLTVNUkl3Q3V1UUFMNUxfamdGNXFxdmpBQzg5X3RJS0Z0YTg1Y3FUUlhBY1BwUTdnV1kyZkpZaEdDWlNJWV9MZTBTNi1tSFI2WE1GdTFkZXRXMHdBTjBTblh3WkM0TXRrdHZFeW41WUJrU3pnOUoyTUNacXYzcF9hYVFVSGc5X1o3WFdkamJBcHl3alVDRE01Tks4M250NGxJaFprWWdDeWVDbDRYdWJhT2wxQWtnZWlvMVd3dWttS3Q5WmZVYjc0NkZKQWdFMmJ5cC1YSHJPMV9oOUtGQ3A5b2EtVzlfUFE5aHVOZjM5YjNlMGc1RWZyN01UdWtJRjdCMGQteXAtWUh0WEE?oc=5)
-
----
-
-### [High-Dose Ozempic Pill Approved for Diabetes - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5)
-
-2026-12-20
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5)
 
 ---
 
@@ -417,22 +433,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTXItc1ZG
 2026-12-14
 
 Source: [Medical Tribune](https://news.google.com/rss/articles/CBMigAFBVV95cUxOM0RSNDFtQ2hIWHItUHk3RjFwWGFKd3UzZlFEb0ZjVU9oZ3NhdzJSZjAza1lUS21VZGZLV1NqQ2s1YUJvdzZ3RVV1R3c0WWh6dzJRYUxCeEdOMjRQQ3RqLUw4RWpmcU9nWUlKSlFHQTF4X3A4ZFJZa0xCaXI1Z2FlVw?oc=5)
-
----
-
-### [Diabetes: Chronische Wunden wechseln offenbar zwischen verschiedenen Heilungsphasen - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX1YzMVp1cGZELVM0SFdMTlFuUURRQU1uMDNFdldqaUNLN1NMYkx3RVRBcFJ6S1VlV2RWakVuSkFpUUt3QmNDYWpacDF6cFRIcGROVk5yUnhBOGxIS2VaeGZjME1wRmVldDVvNTRlc2RueDBHc1RjSnBXUnpwSGdxRUl5S19LM2NCTE4wcXJCVjdyQnRHaFp1N0g5ZnhTSDVqUTN2MDVENjBsTEp6TGFVZXVxSkJJYlRBUFJ0TGZ2S21zaGpZekx0R0RISDVlc0c3M2FjTVVCZ3FBc29tdG1JRGE1MHJrQQ?oc=5)
-
-2026-12-14
-
-Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX1YzMVp1cGZELVM0SFdMTlFuUURRQU1uMDNFdldqaUNLN1NMYkx3RVRBcFJ6S1VlV2RWakVuSkFpUUt3QmNDYWpacDF6cFRIcGROVk5yUnhBOGxIS2VaeGZjME1wRmVldDVvNTRlc2RueDBHc1RjSnBXUnpwSGdxRUl5S19LM2NCTE4wcXJCVjdyQnRHaFp1N0g5ZnhTSDVqUTN2MDVENjBsTEp6TGFVZXVxSkJJYlRBUFJ0TGZ2S21zaGpZekx0R0RISDVlc0c3M2FjTVVCZ3FBc29tdG1JRGE1MHJrQQ?oc=5)
-
----
-
-### [FDA Approves Oral GLP-1 Drug for Type 2 Diabetes​‌ - Technology Networks](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ1JYQTVnT2VnMTluQkR2Vk5rdVZrYTFwTTUtMXhTaGhSeWVIUmtuc2NoSVAxekdBX1YtS0lsLXhQZmlnVmNJaW9jdkhIZGtwczFVcUtpLU1KQ19rZkpfaWEyYlBwbG1GNnFlcU9nQ3ZMZi1XY0VkU1ZXbTVwVDF3LW82RUpUTkNwbzRoaHNpbGFDXzUxSXltdE5lNW1HNDExeUQxcjVsQUlQZV9ZSlZr?oc=5)
-
-2026-12-14
-
-Source: [Technology Networks](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ1JYQTVnT2VnMTluQkR2Vk5rdVZrYTFwTTUtMXhTaGhSeWVIUmtuc2NoSVAxekdBX1YtS0lsLXhQZmlnVmNJaW9jdkhIZGtwczFVcUtpLU1KQ19rZkpfaWEyYlBwbG1GNnFlcU9nQ3ZMZi1XY0VkU1ZXbTVwVDF3LW82RUpUTkNwbzRoaHNpbGFDXzUxSXltdE5lNW1HNDExeUQxcjVsQUlQZV9ZSlZr?oc=5)
 
 ---
 

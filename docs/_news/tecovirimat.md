@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 10 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Tecovirimat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [MUMPS: "Nice Day" Clockwise **Upper** Lake Washington Loop (Steady) - Cascade Bicycle Club](https://news.google.com/rss/articles/CBMifEFVX3lxTE5DRkE4THNxZlNtb09sUjNvc2JnaGlyN25FbXJPYVZ0eE5VdF9jVFE4VV92eXNzdnh3MzRGNUJudkpYMVBZUk9mNGdtMjRxMFZQYUx5dmdzV0xMdlFWZ2VfWXlZWFpJTVFIanJwdlJBX2Z1M0RWdV8yOFVfSEk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">mumps</span>
+
+<span class="news-basis">Link: “mumps” → predicted indication “mumps infectious disease” (L5)</span>
+
+Source: [Cascade Bicycle Club](https://news.google.com/rss/articles/CBMifEFVX3lxTE5DRkE4THNxZlNtb09sUjNvc2JnaGlyN25FbXJPYVZ0eE5VdF9jVFE4VV92eXNzdnh3MzRGNUJudkpYMVBZUk9mNGdtMjRxMFZQYUx5dmdzV0xMdlFWZ2VfWXlZWFpJTVFIanJwdlJBX2Z1M0RWdV8yOFVfSEk?oc=5)
+
+---
 
 ### [Clinically Diagnosed Mumps in an Adult With Bilateral Parotid Swelling and Diffuse Pancreatic Enlargement Mimicking Autoimmune Pancreatitis](https://news.google.com/rss/articles/CBMiigJBVV95cUxOYm4tcXhYUDcxUjJzWWlLSGxQNnA1TTlTRW1sZ3NEa1lER0V4M1cxRzBMUXgyWVpCbTlJb2Jzb2ZpcXdfZ2E4OHFIaGVxT2xyMTJuSVhSd05SZ2JsS3ZobkhNZ1Q2Z2pmRnRsRFJyY0hiTmR0UTJoUm1zQS1jdmJ5N1A3djQ4Z3RGNUpvcFVyNldJb2MxOG5MYkdEQ0NKQkI3UHM1MXBBaUdBRi1yczk4enFyeVJQSjNPWWZiUjZNdHVSU2hJVVdLdFY4SU83d2tJd0pSRmJfRFpmSUhnZ05reEZfeXRUSDRMWjZXZ2V4RmJJQ0dCQURubkxsY0I5c3UxbTFUa2VYZGpmZw?oc=5)
 

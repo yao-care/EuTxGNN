@@ -3,9 +3,9 @@ layout: default
 title: "mesothelioma (pleural mesothelioma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about mesothelioma (pleural mesothelioma). 24 articles, 3 related drugs."
+description: "Health news about mesothelioma (pleural mesothelioma). 32 articles, 3 related drugs."
 permalink: /news/pleural-mesothelioma/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # mesothelioma (pleural mesothelioma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about mesothelioma (pleural mesothelioma)?">
-<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>24 news articles</strong> and 3 related drugs.
+<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>32 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,71 @@ This page brings together the latest health news about “mesothelioma” and li
 </ul>
 </div>
 
-## Related News (24)
+## Related News (32)
+
+### [Indianapolis Woman Convicted of Selling Fake Asbestos Abatement Credentials - Mesothelioma Guide](https://news.google.com/rss/articles/CBMie0FVX3lxTE94Y3JMRU5ObTdBc0xDQlU5bUVzM1hTcDlGRDRNVEpzcjJ5dVQyaGRKbXRpSC0wZDY2TllTU1dmRV9LYnRfOGNJXzVHUHI2UDM5V3RNS2JSR3hsVG9hc2dTUVNlSE5zcVVHbW1KTTc4M1pvMkpyQktPQzlldw?oc=5)
+
+2026-12-23
+
+Source: [Mesothelioma Guide](https://news.google.com/rss/articles/CBMie0FVX3lxTE94Y3JMRU5ObTdBc0xDQlU5bUVzM1hTcDlGRDRNVEpzcjJ5dVQyaGRKbXRpSC0wZDY2TllTU1dmRV9LYnRfOGNJXzVHUHI2UDM5V3RNS2JSR3hsVG9hc2dTUVNlSE5zcVVHbW1KTTc4M1pvMkpyQktPQzlldw?oc=5)
+
+---
+
+### [Mesothelioma Doctor Says J&J’s Own Records Will Defeat Libel Suit](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMVBWbW9rZEVIc2ZLWWZrd3Y1U29UZHRYd0l6a3JvTFN0dmpUVXBfUHN2SXh4ZHF2VGR4X1hZYTV6bXk4anlOX1Y2Qi1tdnAyVjB6MnNua3U4WVBuUVB2OFB3S2tOdWFOd1V2Y0VjTzh6aXc5UGhUTnp0TS1JdE9SeHdmTXR6VVJzMFMyQWFGX2NPZXB4eWN2aHpfR3U1Sk0zaURlQkRPb2ZsWDg?oc=5)
+
+2026-12-23
+
+Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMVBWbW9rZEVIc2ZLWWZrd3Y1U29UZHRYd0l6a3JvTFN0dmpUVXBfUHN2SXh4ZHF2VGR4X1hZYTV6bXk4anlOX1Y2Qi1tdnAyVjB6MnNua3U4WVBuUVB2OFB3S2tOdWFOd1V2Y0VjTzh6aXc5UGhUTnp0TS1JdE9SeHdmTXR6VVJzMFMyQWFGX2NPZXB4eWN2aHpfR3U1Sk0zaURlQkRPb2ZsWDg?oc=5)
+
+---
+
+### [Ricky LeBlanc on tapping asbestos trusts to pay for mesothelioma care - Managed Healthcare Executive](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlhkOHZjaEV3b0lyZ18xOGpTRWR0S3lwTVZueGN3MnU5NDVfX2RhbnF2X1ZNUmROdUNiM0RKZ1BkWmFNSmFSaHVsdVJUOFpVRUxTdkJjY1MwTlcxeWJPVTNMZWVncEI4RFpNZGwweXQwZ2JJdGhTRGt5RkdaU3JkWTNNZTU1TFVhNnN6WWNxVHg5dDQxZVA2enhvQVZObHJqXzlLNWNlZ3VFS1Y2c28zYjlwaG1qR1RiYjVJ?oc=5)
+
+2026-12-23
+
+Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlhkOHZjaEV3b0lyZ18xOGpTRWR0S3lwTVZueGN3MnU5NDVfX2RhbnF2X1ZNUmROdUNiM0RKZ1BkWmFNSmFSaHVsdVJUOFpVRUxTdkJjY1MwTlcxeWJPVTNMZWVncEI4RFpNZGwweXQwZ2JJdGhTRGt5RkdaU3JkWTNNZTU1TFVhNnN6WWNxVHg5dDQxZVA2enhvQVZObHJqXzlLNWNlZ3VFS1Y2c28zYjlwaG1qR1RiYjVJ?oc=5)
+
+---
+
+### [Scientists Discover Protein Switch That Helps Mesothelioma Cancer Grow](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRHVkMTVwWmduR1h1eEFwTUZXMGpFeUxfa0tGeXB2Q3JVTW9MUmZaTm9SYkg5bnZZME9CeU4wTUpRWlBieTNjZVVxQWoxcG1wN2hWWmlpcnBpampzTWZWWm4zSmxYcTdTYjVFSTZXY1pzMklGdGxNSU1EQ3JJdzR1TGx0dllqNFdDQ0ow?oc=5)
+
+2026-12-23
+
+Source: [Medtruth](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRHVkMTVwWmduR1h1eEFwTUZXMGpFeUxfa0tGeXB2Q3JVTW9MUmZaTm9SYkg5bnZZME9CeU4wTUpRWlBieTNjZVVxQWoxcG1wN2hWWmlpcnBpampzTWZWWm4zSmxYcTdTYjVFSTZXY1pzMklGdGxNSU1EQ3JJdzR1TGx0dllqNFdDQ0ow?oc=5)
+
+---
+
+### [Volrustomig Development Is Discontinued Across HNSCC, Cervical Cancer, and Mesothelioma](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOUdrY25BN29VTmxrSGljQklUUFFRNFoxZTNGOEgtLS0wbEVSNTJZNm1LVUtNOC1LYjc0bHZMT2ZrNHZDWVo1RzUzeU04U1FVYzJITklnczFXSHU0a0dBQ0VvbjBlVGFoeXlZU05ITGdUall4TGk0ZUI2eGhEczNsa3lEXzh2em42ZlRROENGMlgzaFdFYnFNYjR5WUU2MlpSXzRhZDZuc2NBOGlJbjVSY3ZVWUE?oc=5)
+
+2026-12-22
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOUdrY25BN29VTmxrSGljQklUUFFRNFoxZTNGOEgtLS0wbEVSNTJZNm1LVUtNOC1LYjc0bHZMT2ZrNHZDWVo1RzUzeU04U1FVYzJITklnczFXSHU0a0dBQ0VvbjBlVGFoeXlZU05ITGdUall4TGk0ZUI2eGhEczNsa3lEXzh2em42ZlRROENGMlgzaFdFYnFNYjR5WUU2MlpSXzRhZDZuc2NBOGlJbjVSY3ZVWUE?oc=5)
+
+---
+
+### [Baron & Budd Announces Fall 2026 Mesothelioma Cancer Victims Memorial Scholarship Winners - Yahoo Finance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNSGFXcHBfX1NzZXg0bTdZOXNiVGpTU19KU01wREpOR3RuMkcwbG5fZzFjeXl1Z3JROFVlQ1hXZGF6eVZHd3hYajRGOVRvNlA4aHNiQm1rUTFycXp5X1FGZDFwaGRBb3hwRkE5aFNOQWlHYlliQjlGMUJKYjhyVDZkUGFBVEZRSVNmRHFLM0E3UTB3dGVXY1E?oc=5)
+
+2026-12-22
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNSGFXcHBfX1NzZXg0bTdZOXNiVGpTU19KU01wREpOR3RuMkcwbG5fZzFjeXl1Z3JROFVlQ1hXZGF6eVZHd3hYajRGOVRvNlA4aHNiQm1rUTFycXp5X1FGZDFwaGRBb3hwRkE5aFNOQWlHYlliQjlGMUJKYjhyVDZkUGFBVEZRSVNmRHFLM0E3UTB3dGVXY1E?oc=5)
+
+---
+
+### [Mesothelioma Family Defeats Shipyard’s Immunity Defense](https://news.google.com/rss/articles/CBMinwFBVV95cUxOWHA2dmxTS25paXJ0UlBteFdKR2stYldkODhmMTV1bXlwYk42QVAxdmxxMENsaWxYMGFXclFvX1hVdlc4WmwyUjRXSXhtVXAtN0s4b3lQVXNtMk42eDVnSGc0akpFdno0RVk2RnEzSnl3OHp0M01jcGlvQTY3MF9RcS1yZURBeVI4UGZnaWgtNy1xbG82aFVOU3huUlAtY2s?oc=5)
+
+2026-12-22
+
+Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMinwFBVV95cUxOWHA2dmxTS25paXJ0UlBteFdKR2stYldkODhmMTV1bXlwYk42QVAxdmxxMENsaWxYMGFXclFvX1hVdlc4WmwyUjRXSXhtVXAtN0s4b3lQVXNtMk42eDVnSGc0akpFdno0RVk2RnEzSnl3OHp0M01jcGlvQTY3MF9RcS1yZURBeVI4UGZnaWgtNy1xbG82aFVOU3huUlAtY2s?oc=5)
+
+---
+
+### [AstraZeneca Discontinues Volrustomig Clinical Development Programme, Including Phase III Trials in HNSCC, Cervical Cancer and Mesothelioma](https://news.google.com/rss/articles/CBMinAJBVV95cUxPSEhDUEZZeWM2bUVVcld2QTJyVXVPQkt3M09iNHFHWXVSczJzOFpBek5CT1lQTzk2Mi1rQUJTTUlPT1UxYlpWU3VkVWNIdVI2eW0wMy16YXBOWWMzWm1QVkNfTl93QnBZUmdQa3E1SDBmTWwyQzVDdGI2UGZlNHlyWldsZ2Z3UTE5ZUpYODNFY293YUVrSFBIeTdOR3hNRUJSTy1fZHdxYXpxcUpDRE0xelV1VzdIVWkwRHNJTURLaWFJVVRsOGxtYmdfY0pNZGZNVExXWFBSM3oyTWU3SU9YRFVjZ2VxdFJsRF9VMzVyVVMtWVJqY1B3QWRPOUtCSm1oZnVYSmoxTUZDU1F5ODFaQmg2TWJ3MElubDdkRw?oc=5)
+
+2026-12-22
+
+Source: [Minichart](https://news.google.com/rss/articles/CBMinAJBVV95cUxPSEhDUEZZeWM2bUVVcld2QTJyVXVPQkt3M09iNHFHWXVSczJzOFpBek5CT1lQTzk2Mi1rQUJTTUlPT1UxYlpWU3VkVWNIdVI2eW0wMy16YXBOWWMzWm1QVkNfTl93QnBZUmdQa3E1SDBmTWwyQzVDdGI2UGZlNHlyWldsZ2Z3UTE5ZUpYODNFY293YUVrSFBIeTdOR3hNRUJSTy1fZHdxYXpxcUpDRE0xelV1VzdIVWkwRHNJTURLaWFJVVRsOGxtYmdfY0pNZGZNVExXWFBSM3oyTWU3SU9YRFVjZ2VxdFJsRF9VMzVyVVMtWVJqY1B3QWRPOUtCSm1oZnVYSmoxTUZDU1F5ODFaQmg2TWJ3MElubDdkRw?oc=5)
+
+---
 
 ### [Study identifies a molecular "on switch" that may help asbestos-related mesothelioma grow and spread—but no treatment exists yet - Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa1dEckZXTml5XzJVVUUzVWxLeXdwLWp2YjlhVlhFNzRJYWh3SnJGVE5CZlZWZzJrbjNDb1RpLXBBRkRPTEtnUDNrYWY4OHVROV9qdTU2ZFRscHhPenhBRmxlTDdzYlQyVkVnOVpiWmJoTkFBVVhJUXZMcEMwQmwxT1J4RGpvek9MZDB3?oc=5)
 

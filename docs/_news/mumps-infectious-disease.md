@@ -3,9 +3,9 @@ layout: default
 title: "mumps (mumps infectious disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about mumps (mumps infectious disease). 8 articles, 1 related drugs."
+description: "Health news about mumps (mumps infectious disease). 9 articles, 1 related drugs."
 permalink: /news/mumps-infectious-disease/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # mumps (mumps infectious disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about mumps (mumps infectious disease)?">
-<strong>mumps (mumps infectious disease)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
+<strong>mumps (mumps infectious disease)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “mumps” and lists the
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [MUMPS: "Nice Day" Clockwise **Upper** Lake Washington Loop (Steady) - Cascade Bicycle Club](https://news.google.com/rss/articles/CBMifEFVX3lxTE5DRkE4THNxZlNtb09sUjNvc2JnaGlyN25FbXJPYVZ0eE5VdF9jVFE4VV92eXNzdnh3MzRGNUJudkpYMVBZUk9mNGdtMjRxMFZQYUx5dmdzV0xMdlFWZ2VfWXlZWFpJTVFIanJwdlJBX2Z1M0RWdV8yOFVfSEk?oc=5)
+
+2026-12-24
+
+Source: [Cascade Bicycle Club](https://news.google.com/rss/articles/CBMifEFVX3lxTE5DRkE4THNxZlNtb09sUjNvc2JnaGlyN25FbXJPYVZ0eE5VdF9jVFE4VV92eXNzdnh3MzRGNUJudkpYMVBZUk9mNGdtMjRxMFZQYUx5dmdzV0xMdlFWZ2VfWXlZWFpJTVFIanJwdlJBX2Z1M0RWdV8yOFVfSEk?oc=5)
+
+---
 
 ### [Clinically Diagnosed Mumps in an Adult With Bilateral Parotid Swelling and Diffuse Pancreatic Enlargement Mimicking Autoimmune Pancreatitis](https://news.google.com/rss/articles/CBMiigJBVV95cUxOYm4tcXhYUDcxUjJzWWlLSGxQNnA1TTlTRW1sZ3NEa1lER0V4M1cxRzBMUXgyWVpCbTlJb2Jzb2ZpcXdfZ2E4OHFIaGVxT2xyMTJuSVhSd05SZ2JsS3ZobkhNZ1Q2Z2pmRnRsRFJyY0hiTmR0UTJoUm1zQS1jdmJ5N1A3djQ4Z3RGNUpvcFVyNldJb2MxOG5MYkdEQ0NKQkI3UHM1MXBBaUdBRi1yczk4enFyeVJQSjNPWWZiUjZNdHVSU2hJVVdLdFY4SU83d2tJd0pSRmJfRFpmSUhnZ05reEZfeXRUSDRMWjZXZ2V4RmJJQ0dCQURubkxsY0I5c3UxbTFUa2VYZGpmZw?oc=5)
 

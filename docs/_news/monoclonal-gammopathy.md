@@ -3,9 +3,9 @@ layout: default
 title: "MGUS (monoclonal gammopathy) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about MGUS (monoclonal gammopathy). 2 articles, 2 related drugs."
+description: "Health news about MGUS (monoclonal gammopathy). 3 articles, 2 related drugs."
 permalink: /news/monoclonal-gammopathy/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-24
 ---
 
 # MGUS (monoclonal gammopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about MGUS (monoclonal gammopathy)?">
-<strong>MGUS (monoclonal gammopathy)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>MGUS (monoclonal gammopathy)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “MGUS” and lists the 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [MGUS on Your Blood Test: 3 Questions to Ask Your Doctor](https://news.google.com/rss/articles/CBMiQkFVX3lxTE04Z3g5eUM1elFySnNvYkdaS3lrVS1idTY3N2hpMGx3a1dQSE16SzJRdExfbUtuOGRrV2poVEYwTFNVUQ?oc=5)
+
+2026-12-22
+
+Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE04Z3g5eUM1elFySnNvYkdaS3lrVS1idTY3N2hpMGx3a1dQSE16SzJRdExfbUtuOGRrV2poVEYwTFNVUQ?oc=5)
+
+---
 
 ### [Veterans With Agent Orange-Linked MGUS Not at Greater Risk for Subsequent Cancers - U.S. Medicine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd0dLanBPQ096a0ZaOVFiTHJCOE1kejVBeThRZWpHNEJLT1h5N0ZvSGNtZmNXMkk1V0poZUV5c3Yya0kybURHMkRPX0Utb0FkSmlDLVZ3eVZZaFpwOURQWWJ6eTdNMmkwMmFNMnNxY2MzOE5YU0N0cFJ0bnA2d2kwQ0E0X3p6ZVpqOXJTczJEQmJ0ZGFPMmp1WjJ3TUppTk1pS2FXNUNpbTBuSHFLUnFIaVEzUVJqVkNRTXA5RVMtcUJ0SVdKZUo2cFI3RzZFQTd2cWZyekN6aw?oc=5)
 

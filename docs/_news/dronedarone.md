@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Dronedarone News
@@ -43,13 +43,13 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 
 ## Related News (50)
 
-### [I thought I'd had an allergic reaction to an éclair - but common daily medication had triggered a stroke at 21 - The Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxOT3Yxb1FZN3lqODAzUWhpbERyVDJJOGhTdXJRVGRQOHVhS1RBaXk4SkhJaFB1Zk93LVBISG03UF84aVN2eDZtR1Z6QVp2c1pvMXhSRThBYW5zQW91MTdXdXM1U0VNMlhfbFQ3aUFlbktDTGVWeUU4WldKdHRLS3Vzd1paN3dEc1hjWFE?oc=5)
+### [I thought I'd had an allergic reaction to an éclair - but common daily medication had triggered a stroke at 21](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWEg3VmJoUFFVRW02QzZVTzdTc3ZhRVdGYjJKMnFzbEFNY1JfbF8tcUZJUWFvU2M5R3oyLVJZdDlWel9NbEsxczM4Z0FJbW15VWg3aFctc3IxOUk1dHQxcmVjWDVrZG5NU2FuUnBXSGJ4dkQyUkJxTXNyaDZxdWdRcVBnRTBFZjV4?oc=5)
 
 2026-12-23 <span class="news-indication-tag">stroke</span>
 
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
-Source: [The Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxOT3Yxb1FZN3lqODAzUWhpbERyVDJJOGhTdXJRVGRQOHVhS1RBaXk4SkhJaFB1Zk93LVBISG03UF84aVN2eDZtR1Z6QVp2c1pvMXhSRThBYW5zQW91MTdXdXM1U0VNMlhfbFQ3aUFlbktDTGVWeUU4WldKdHRLS3Vzd1paN3dEc1hjWFE?oc=5)
+Source: [www.the-sun.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWEg3VmJoUFFVRW02QzZVTzdTc3ZhRVdGYjJKMnFzbEFNY1JfbF8tcUZJUWFvU2M5R3oyLVJZdDlWel9NbEsxczM4Z0FJbW15VWg3aFctc3IxOUk1dHQxcmVjWDVrZG5NU2FuUnBXSGJ4dkQyUkJxTXNyaDZxdWdRcVBnRTBFZjV4?oc=5) · [The Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxOT3Yxb1FZN3lqODAzUWhpbERyVDJJOGhTdXJRVGRQOHVhS1RBaXk4SkhJaFB1Zk93LVBISG03UF84aVN2eDZtR1Z6QVp2c1pvMXhSRThBYW5zQW91MTdXdXM1U0VNMlhfbFQ3aUFlbktDTGVWeUU4WldKdHRLS3Vzd1paN3dEc1hjWFE?oc=5)
 
 ---
 
@@ -270,6 +270,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQeEo0aFFWR01VTXZ3b05RdlFGNUFULXlubmNkNWdGY2FYOVlTWVdrb29wX3ZseXcyd3JjcUFUdWtnX1FYSHU2YnFqVDlrNndVd2k5NGJSRkN1SlRVdDBtSFBiOWN4R1FnYUhRYW5YV2dFMWdEN2d1OUp0eks0LU8ydU01MUxKWHRJbEFoblVaT0pQclQ0ZUQ2MEVZZw?oc=5)
+
+---
+
+### [Heart surgeon names early leg symptom that your heart is already in trouble - Daily Express](https://news.google.com/rss/articles/CBMilwFBVV95cUxOeVF1Ui1RRGh0aHktR0l2cEd6SldGYnZkRDhNN3R6Mk1XTXhicHNjdE55RDhOOTVhWklSTDNoUGZnMm53RXdyb3hmcGFtYzBpMlRwS0cxbFNSbXJVbTRGbFVIc1lSRC12R1FzLUlhZW1FQUdxVFpfT0NJZUVodHJ6NWZuR3dhaTh3M0J4Ump6cUdGTF9kT2ww0gGcAUFVX3lxTE9sWGtNVHU0SnEtZDZvQXRNc1p0bHFEeGl1TjNsN0M0VjJGbGpWU3htdnp6UE45M3dXMEVRMFBtaUl3WGdiczhlMXRiMzRNZWU3VUNQQzZvYTNUMmRJaFhZQ2EyNU54VE5lZXVSOFdZNk9COGdhdkE4ZXN1NjRmRlJITGhpRVozQmFsd21Gbkt6R2lqNGhrU3dWbW5XaA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Daily Express](https://news.google.com/rss/articles/CBMilwFBVV95cUxOeVF1Ui1RRGh0aHktR0l2cEd6SldGYnZkRDhNN3R6Mk1XTXhicHNjdE55RDhOOTVhWklSTDNoUGZnMm53RXdyb3hmcGFtYzBpMlRwS0cxbFNSbXJVbTRGbFVIc1lSRC12R1FzLUlhZW1FQUdxVFpfT0NJZUVodHJ6NWZuR3dhaTh3M0J4Ump6cUdGTF9kT2ww0gGcAUFVX3lxTE9sWGtNVHU0SnEtZDZvQXRNc1p0bHFEeGl1TjNsN0M0VjJGbGpWU3htdnp6UE45M3dXMEVRMFBtaUl3WGdiczhlMXRiMzRNZWU3VUNQQzZvYTNUMmRJaFhZQ2EyNU54VE5lZXVSOFdZNk9COGdhdkE4ZXN1NjRmRlJITGhpRVozQmFsd21Gbkt6R2lqNGhrU3dWbW5XaA?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [News12 | Long Island](https://news.google.com/rss/articles/CBMirgFBVV95
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOYlNGRkt5cnJ1TEtUVkRzQUpTc3ExbS1JNFJjZGZJcFE5clMya3ZOYXhfNEwtcUFEZW13TFlPZ1B0U0VpaTg5dXdJY1RvaUktV2stYllvcWtDQWEtUUVlOTFOZVJOUzZlb2NlZ2ZaWU9RbGpDam9PNm5zN29Bdld6X2VTUkNNVXJkTklyWHlJOWdLUHBvR0RsQWxWWXFCQjdqX2ZQaV9ET1dIU0RQVDJCRFEyNk1DZFVYbUhQN3UtbzYyUk9tNjV3NzV2aWlJczQ?oc=5)
-
----
-
-### [Air medical transport for possible hemorrhagic stroke patient, Lancaster OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdW9Sa0ZFV0ZwRHd4TmxDQXZIaDVpWnVMaXhHREtkclhGM1pTN3NPRjhQWWRiTDc5d0VtQ2JyNEV5ZExwUEg3RUdHdjNZNUJVZjhyTWE2QzRSUWxlMmVOM2NJM1pDUjlLYnFoS2lqM1B2c2FRZGJqXy1vWURRVUJwaExwc1hyWlBmOGV6ZzNQbkU0cmhZa2V2TjNtT2Jwd3VVdkhNNVNtcFd2V3dyZzkxdHpxSmJsVmJCeFo1Sy1nejVlTmhHTmdaNWU4UkVIYXczNWdB?oc=5)
-
-2026-12-16 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdW9Sa0ZFV0ZwRHd4TmxDQXZIaDVpWnVMaXhHREtkclhGM1pTN3NPRjhQWWRiTDc5d0VtQ2JyNEV5ZExwUEg3RUdHdjNZNUJVZjhyTWE2QzRSUWxlMmVOM2NJM1pDUjlLYnFoS2lqM1B2c2FRZGJqXy1vWURRVUJwaExwc1hyWlBmOGV6ZzNQbkU0cmhZa2V2TjNtT2Jwd3VVdkhNNVNtcFd2V3dyZzkxdHpxSmJsVmJCeFo1Sy1nejVlTmhHTmdaNWU4UkVIYXczNWdB?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYVJYd1VWUFZIYnZLNkgwQVZ1VXBXeFl5TTFuZmZoOTZuN2prUXVoSzJWc1UxTndTWTBjV2hJbHktMUFwZ0sxY2JmS3VtbEZqeTVFNk9yMGVpWkN5RjRQeFRfSU1HTjk1SEJUVlA4VkRYSWlOelNvUEMzbTBXWHRkWWR5RUFvWUdENHFtX3B4Q0N4MFBPMkJaUVczcFVjaTJZTXFoaFhkamE1anA4MEpfTE9aX3JsOXo2dGxQbjEwMUpSYXJEU2c?oc=5)
 
 ---
 
