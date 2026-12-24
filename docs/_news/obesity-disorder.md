@@ -3,9 +3,9 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 36 articles, 1 related drugs."
+description: "Health news about obesity (obesity disorder). 35 articles, 1 related drugs."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # obesity (obesity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>36 news articles</strong> and 1 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (36)
+## Related News (35)
 
 ### [GLP-1 obesity drugs not linked to higher risk of major eye complications](https://news.google.com/rss/articles/CBMipAFBVV95cUxObnVuN2k4ZHRmNjhGYVhVeVF1ZUhNaHJTaGlDOHpFY2hxT0licEMtYml3enBSbldzekE4UTFNcnZWcHZwT3RLMzZrXzNQclNqcHFhOVZMMENtZFNBaXdRWDBOcVJ2V1pGVkVYN0xteTVrNGs5N1FtZnMteHNSczd0eDRSRGx4U0d5d0l0aGZKQzhhNGdMUGlLaVhsakwzcVBsVHEtMQ?oc=5)
 
@@ -309,14 +309,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxPelozQUxF
 2026-12-02
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQXZZYzVJeHVtMHVvazY4QXNoZ2RmUGMzSlgtZ0FhdGFQZ2hFdjA2V19LWHp4M2psVlJGN0w4UG9FS0NLNkx1bHZMckU1OG14djJITjBkdGRvM1JIUVNlMEc3dmhXeVRza1VrZHEwODhTWFNrMzlacTBwb04zZ0VIa0hnN3VvSFhoTm5Db0hhanlmSGNiQm9TRVlEcXZoZF9iLUo5d0g2Vjlha0s2OHU4MEpmbDF5dzY2TVZUMnVsR25jdlU?oc=5)
-
----
-
-### [Ozempic-Like Drugs Have an Unexpected Effect on Sperm Quality, Scientists Discover](https://news.google.com/rss/articles/CBMingFBVV95cUxQY0RvbGdOWllUQkJGV2Y2X0pGaHhLU0xUVGkzR2NLY3NObDhlbWZoUnJlWk9jQ000S2xmdUhpUmRHWkZYS0EtYXVrenhpOGNKX1NSMUdJRUdqZDFVOWo1SEp5SUVWNGxDSENwMktyZU55Wkp2S2VVUzhqRXVJVGg1ZURMQk93U3BnTTZIazI2VFVSZ0ZqRUIzTlVUR3VrUQ?oc=5)
-
-2026-11-24
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMingFBVV95cUxQY0RvbGdOWllUQkJGV2Y2X0pGaHhLU0xUVGkzR2NLY3NObDhlbWZoUnJlWk9jQ000S2xmdUhpUmRHWkZYS0EtYXVrenhpOGNKX1NSMUdJRUdqZDFVOWo1SEp5SUVWNGxDSENwMktyZU55Wkp2S2VVUzhqRXVJVGg1ZURMQk93U3BnTTZIazI2VFVSZ0ZqRUIzTlVUR3VrUQ?oc=5)
 
 ---
 

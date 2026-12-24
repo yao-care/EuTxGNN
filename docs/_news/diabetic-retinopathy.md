@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "diabetic retinopathy News"
+title: "diabetic eye disease (diabetic retinopathy) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about diabetic retinopathy. 3 articles, 12 related drugs."
+description: "Health news about diabetic eye disease (diabetic retinopathy). 4 articles, 12 related drugs."
 permalink: /news/diabetic-retinopathy/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
-# diabetic retinopathy News
+# diabetic eye disease (diabetic retinopathy) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about diabetic retinopathy?">
-<strong>diabetic retinopathy</strong> currently has <strong>3 news articles</strong> and 12 related drugs.
+<p class="key-answer" data-question="What news is there about diabetic eye disease (diabetic retinopathy)?">
+<strong>diabetic eye disease (diabetic retinopathy)</strong> currently has <strong>4 news articles</strong> and 12 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “diabetic retinopathy” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “diabetic eye disease” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “diabetic retinopathy�
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
+
+2026-12-24
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
+
+---
 
 ### [Learn the Connection Between Diabetes and Diabetic Retinopathy](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSWRMdkluelctV1hIQVZ6NlEyN1NsNXU5ODVvNF9hZ2daY1pPMmdTZGtWWTJsX1ozT1ljUmRXcDR0RE1BTzhSRUcwSGs5S25weWVTaUppYmxzOHlMcTRnZnNJSWlJTXVlWEFCWHZoYm8xYWhsWkRYTmVQbjJ4R0RFNGwxcG1aMGxRT3dIN0JEb0oxRFBvTWNoS0pzNHFRQWdwNnR1NGVxMmtrQVVkbFY5UXF2ZWxuVl9y0gG-AUFVX3lxTE96OWRZTUUtVXdhUGM4ZFFsWmdiQVNueTlXZ3NEMUtqXzQ4b1RCU01tSF9PcVpUcWd3bVVRWllHOS1KeGFlS0Fac1BlTnc0VnpldVRQT3ZnUWFkdW12RUJ2X1FENXdPbGJjWUcwNzZ4cnhEZFlFN3lNREJQOHlNaENDZnctMG1CWF9NM2ZWNGhzWjdGRnlzOVVyel96cUp4SWV5NHpvdFdaWTdKMzRWa3VPNWswYW9XdkhCeGw4ZUE?oc=5)
 

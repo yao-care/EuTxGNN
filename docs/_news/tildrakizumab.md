@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tildrakizumab. 4 predicted indications."
 permalink: /news/tildrakizumab/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Tildrakizumab News
@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Tildrakizumab with the lates
 </div>
 
 ## Related News (24)
+
+### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">eye disease</span> <span class="news-indication-tag">diabetic eye disease</span>
+
+<span class="news-basis">Link: “diabetic eye disease” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
+
+---
 
 ### [Ekzem und Psoriasis: Wo Gedächtniszellen in der Haut überdauern - Biermann Medizin](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOHVUV1FQNlBzOU5oaUtfOVltYlNYeGJ1cnBjbWhJV2pRZ005bHZFdkpsNkxWbElqU1JSN196b2loSExmbjJ1SjlNdC1FX28xOWgxWWpvdm5Pdy1IUEl6ZkotQTdfLW91Y0IwVVZHcmpCbzYxeEdjU1p4RjdBeDNQcjNoVXVWVGNEaE1yMm1Ga1RvUzk0RWFvcw?oc=5)
 
@@ -265,16 +275,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOe
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
 Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMie0FVX3lxTE9UM01BVVRkck5MQXoxSmx2dDg1b2diWkpMZFpWMGx2ZldtaGw1Szg1NXRmcmZmUktfTjV1TWRmNE1FU3VvRWc4YU5ZV0hYS0poOVo2eUU1bDVjNk10SHFka0pCdlR6azJPMTNVcXBMV0hkREpaRXcyeTltQQ?oc=5)
-
----
-
-### [La psoriasis bajo el control de los fármacos biológicos - EFE Salud](https://news.google.com/rss/articles/CBMickFVX3lxTE1MVWxTVDIwbUJFYTg4YnpaTk9YbTYycGdWOUJYc2RMMU81RDY5cEM5TlgydXJ0ejNWZklvQnRMRlE1NTcwQ2k4U0lTU2hPZE1BSFpKVXQyb2tQYUNXZjJZWHpQNEhFcDFuV3pLT2NuVG9CUQ?oc=5)
-
-2026-11-24 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [EFE Salud](https://news.google.com/rss/articles/CBMickFVX3lxTE1MVWxTVDIwbUJFYTg4YnpaTk9YbTYycGdWOUJYc2RMMU81RDY5cEM5TlgydXJ0ejNWZklvQnRMRlE1NTcwQ2k4U0lTU2hPZE1BSFpKVXQyb2tQYUNXZjJZWHpQNEhFcDFuV3pLT2NuVG9CUQ?oc=5)
 
 ---
 

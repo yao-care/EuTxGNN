@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 
 ## Related News (50)
 
+### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">eye disease</span> <span class="news-indication-tag">diabetic eye disease</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
+
+---
+
+### [Glicemia appena sopra la norma, perché anche il cuore merita attenzione prima della diagnosi di diabete](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTExFaEh3ZnZubGVDa2lhY2RXaUw3OC1wczNGSlhndUs5X1cyaE5vWGs3bE9XV3J5Um41NmdYVUdpOE1wVVVubVQ0dDZ5ZjEzc3VPbUJVTXdVZHNxTVA0dGx4MkNtLUdkWDBFak96T09SVUZoREVCVVZXM2ZOdjNiWXA5MHpOMHk0MXR3cm83RG5GRVN6MmlZZU9IVHMtVXNQNl93MW0xZnd2aVIwVFgxRFA2dld2em5fdWdhdDlIX3JVVjFUYVFVMV92bzFLVWFFbUF2TEc5dUVNbnFCSVM2QXBSLVNlRnV1bkY4VmRSdXlLblgx?oc=5)
+
+2026-12-24 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTExFaEh3ZnZubGVDa2lhY2RXaUw3OC1wczNGSlhndUs5X1cyaE5vWGs3bE9XV3J5Um41NmdYVUdpOE1wVVVubVQ0dDZ5ZjEzc3VPbUJVTXdVZHNxTVA0dGx4MkNtLUdkWDBFak96T09SVUZoREVCVVZXM2ZOdjNiWXA5MHpOMHk0MXR3cm83RG5GRVN6MmlZZU9IVHMtVXNQNl93MW0xZnd2aVIwVFgxRFA2dld2em5fdWdhdDlIX3JVVjFUYVFVMV92bzFLVWFFbUF2TEc5dUVNbnFCSVM2QXBSLVNlRnV1bkY4VmRSdXlLblgx?oc=5)
+
+---
+
 ### [Si tienes diabetes y gripe, cuidado: así puedes detectar la complicación que avanza en horas](https://news.google.com/rss/articles/CBMiugFBVV95cUxORzl6b1RkZl9WRExOV3I5dEp5cW45b1hnUE5DNzE5dXM2N1U2ZHNsVzZxR0g1c2x2eGtUQmVnYV92NjJQajY3cmNMRWlIdHQ0aW9XTEs3T0FMYmtCb1h5NUJFcWJLclNCVTk0aTR5dmpMX1JFNG51aG5Bam1VeWZfYVlId3QwcVdSS0lPNnNqV1JlQlRObXQ1aFEtTmFaZlMyamppdWpYTGpRRjdJRFB6TnVOdU1JNDlQUkHSAb8BQVVfeXFMTXQ2RnJxMS16aXgwMV8ycTRVejJaQm5mbGl4b0VYX2pRVmI2Vmoza0w4QnQ4Tm5acjRuV1hPdjh6TWtDU2RDZ1RneXJDeTBHQnhMbzcwZW9TOXhOVy0zelREZlZUSlVJaXFOcXpJUWJxUjB0ZDFRUmlhSFpVcTVMNnlqem5iQjBaR2N5OWFYT0diUjFDbFkzRFdhSFBkeHBfWHZWeW9TSzhzWDAzeHlKa2Nsd0dyUmJQazlETW04UDg?oc=5)
 
 2026-12-24 <span class="news-indication-tag">diabetes</span>
@@ -51,6 +71,26 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [OkDiario](https://news.google.com/rss/articles/CBMiugFBVV95cUxORzl6b1RkZl9WRExOV3I5dEp5cW45b1hnUE5DNzE5dXM2N1U2ZHNsVzZxR0g1c2x2eGtUQmVnYV92NjJQajY3cmNMRWlIdHQ0aW9XTEs3T0FMYmtCb1h5NUJFcWJLclNCVTk0aTR5dmpMX1JFNG51aG5Bam1VeWZfYVlId3QwcVdSS0lPNnNqV1JlQlRObXQ1aFEtTmFaZlMyamppdWpYTGpRRjdJRFB6TnVOdU1JNDlQUkHSAb8BQVVfeXFMTXQ2RnJxMS16aXgwMV8ycTRVejJaQm5mbGl4b0VYX2pRVmI2Vmoza0w4QnQ4Tm5acjRuV1hPdjh6TWtDU2RDZ1RneXJDeTBHQnhMbzcwZW9TOXhOVy0zelREZlZUSlVJaXFOcXpJUWJxUjB0ZDFRUmlhSFpVcTVMNnlqem5iQjBaR2N5OWFYT0diUjFDbFkzRFdhSFBkeHBfWHZWeW9TSzhzWDAzeHlKa2Nsd0dyUmJQazlETW04UDg?oc=5)
+
+---
+
+### [Gliflozine e diabete: perché l’ematocrito aumenta e che cosa significa se non sale?](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMUlkVS1vZ0V3X2YwYTVFMUUxX0Roak93dzdlZUd4ZkNnT0FtM3E3UHVkRk9zZmpkU0hwem03WmRvZTBkQ3E1M2ZDMndlMUZrU2RZZi12bWhub2tPY2QyWTZKZ1lPbS04VTBFSEJSWDlwRVhtVFFLLS1SaC1ZSFBtX09aX1kxZTF5NkVwWHdrTDdGNUFwZmJRb3dKTGRzQkcybEY0SjNrWUhqSzB3WWlScW5HeGFsUGhIZTBNWW4ydjM1Rm8ycUxzWXp1amFrQkY2MExFWW8ydw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMUlkVS1vZ0V3X2YwYTVFMUUxX0Roak93dzdlZUd4ZkNnT0FtM3E3UHVkRk9zZmpkU0hwem03WmRvZTBkQ3E1M2ZDMndlMUZrU2RZZi12bWhub2tPY2QyWTZKZ1lPbS04VTBFSEJSWDlwRVhtVFFLLS1SaC1ZSFBtX09aX1kxZTF5NkVwWHdrTDdGNUFwZmJRb3dKTGRzQkcybEY0SjNrWUhqSzB3WWlScW5HeGFsUGhIZTBNWW4ydjM1Rm8ycUxzWXp1amFrQkY2MExFWW8ydw?oc=5)
+
+---
+
+### [Diabete, pressione alta e anticoagulanti al brindisi delle feste: le 4 aree da gestire per proteggere cuore, glicemia e salute mentale](https://news.google.com/rss/articles/CBMihgJBVV95cUxOY3VqRm0yVzJUMVhGbzJlX1pldG1WVHJNN0laNmNjSzhJV1d5Sm15QjJXWndCMGxKSk1uWERGYTRGaFJzWWg5TG0yQmFVZEhMNUVUbzZjM3dVTVZnVzk1OGVCazQwM3NhR2R3TV9rbHpWS0NxYjRHTjBHbUlQSkZUVGpZdEpxUjRmZkc5cTZZb2tYeHhLc0VYVTg2cHFsX1dMU25IZEkwVmJFRFFudFdNdkZXVXNrTEhGOGJUZDNNZEpza1hXRy1LdF96ek5PMG9Vd3BWOE1ENjk5LWVNX2dWYzR5TVRISDNfd3JuSnhxSmUwR2xlSGROMC15ZEtibUg5UllYVVhB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [My-personaltrainer](https://news.google.com/rss/articles/CBMihgJBVV95cUxOY3VqRm0yVzJUMVhGbzJlX1pldG1WVHJNN0laNmNjSzhJV1d5Sm15QjJXWndCMGxKSk1uWERGYTRGaFJzWWg5TG0yQmFVZEhMNUVUbzZjM3dVTVZnVzk1OGVCazQwM3NhR2R3TV9rbHpWS0NxYjRHTjBHbUlQSkZUVGpZdEpxUjRmZkc5cTZZb2tYeHhLc0VYVTg2cHFsX1dMU25IZEkwVmJFRFFudFdNdkZXVXNrTEhGOGJUZDNNZEpza1hXRy1LdF96ek5PMG9Vd3BWOE1ENjk5LWVNX2dWYzR5TVRISDNfd3JuSnhxSmUwR2xlSGROMC15ZEtibUg5UllYVVhB?oc=5)
 
 ---
 
@@ -184,6 +224,16 @@ Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmVBTH
 
 ---
 
+### [Fegato grasso: 2 milioni di italiani ci convivono senza saperlo. Le possibili complicazioni - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUUVwMTJPTFNjYXhwelE2WmltWTlLaGJKSXFJdTZVczRKZ3N0enNGV1pMUEZ4YTJCNlk5eUNnSkEwcFZmWWc4NDg1eURpVG9WVy1USjFXSGxSalI2NnRWam50aGFpa1huSEprcnA4cXhoV0pFQ3IzdDB3WXNHMmE5N2FyU2N1TzJqWkJ6UTV4LXBfN092bUtfUzZMVU9zdzIwcDBUNk5rM2lIYU9xdC01cUpMYnZCQlhtbUNVVFVFYlVWOFppOEh1bHlmN2kzY1M3RzhMb1B2TVU3bTVQZUVYZjdWeVRtVXJYSzNWaUhVb9IBygFBVV95cUxNY0hycVNIWFo1bDNnWjNkUXJjX3pRVjJsS3FBQmpTQk1lb3lrT3J2X3Y4TnM3ajZFS1ViUXpaek5YZUwyaUZjd1BEZTJYNUNGLUo3ekdpMkxjc0twY1R4a0RoOGpoRGp5d2ZCc1RJZU0tYTNySURnUmVFNzZOOVNkM0lwSkR2M2hsdk5JVnBGUWtWMWdtSXJUejAwZFdPWDlyY0lNUjBZQi1ram14SlJYTlo4TjMyWFBCQ0R0MmhFLTBfQlZyZHQwQ1ln?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUUVwMTJPTFNjYXhwelE2WmltWTlLaGJKSXFJdTZVczRKZ3N0enNGV1pMUEZ4YTJCNlk5eUNnSkEwcFZmWWc4NDg1eURpVG9WVy1USjFXSGxSalI2NnRWam50aGFpa1huSEprcnA4cXhoV0pFQ3IzdDB3WXNHMmE5N2FyU2N1TzJqWkJ6UTV4LXBfN092bUtfUzZMVU9zdzIwcDBUNk5rM2lIYU9xdC01cUpMYnZCQlhtbUNVVFVFYlVWOFppOEh1bHlmN2kzY1M3RzhMb1B2TVU3bTVQZUVYZjdWeVRtVXJYSzNWaUhVb9IBygFBVV95cUxNY0hycVNIWFo1bDNnWjNkUXJjX3pRVjJsS3FBQmpTQk1lb3lrT3J2X3Y4TnM3ajZFS1ViUXpaek5YZUwyaUZjd1BEZTJYNUNGLUo3ekdpMkxjc0twY1R4a0RoOGpoRGp5d2ZCc1RJZU0tYTNySURnUmVFNzZOOVNkM0lwSkR2M2hsdk5JVnBGUWtWMWdtSXJUejAwZFdPWDlyY0lNUjBZQi1ram14SlJYTlo4TjMyWFBCQ0R0MmhFLTBfQlZyZHQwQ1ln?oc=5)
+
+---
+
 ### [Schizoid (1980)](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
 
 2026-12-21 <span class="news-indication-tag">schizoid</span>
@@ -191,6 +241,16 @@ Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmVBTH
 <span class="news-basis">Link: “schizoid” → predicted indication “schizoid personality disorder” (L5)</span>
 
 Source: [IMDb](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
+
+---
+
+### [On the Depression Epidemic](https://news.google.com/rss/articles/CBMifEFVX3lxTFAybncweFh3TkVsWUhOZjBQWllFdTI0dFBpWS01dTl0TDRVa0k0cm85WVM2bXFGcmNhWTlJc3FPMkZha29ZdE8wOGp3TGJKY1FST0pMM2dzN1U3NzdsYW1wQnVzbmZ6NkwxV1JoQjVHTlQxcUdlSFBjREJKUXg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Quadrant](https://news.google.com/rss/articles/CBMifEFVX3lxTFAybncweFh3TkVsWUhOZjBQWllFdTI0dFBpWS01dTl0TDRVa0k0cm85WVM2bXFGcmNhWTlJc3FPMkZha29ZdE8wOGp3TGJKY1FST0pMM2dzN1U3NzdsYW1wQnVzbmZ6NkwxV1JoQjVHTlQxcUdlSFBjREJKUXg?oc=5)
 
 ---
 
@@ -481,66 +541,6 @@ Source: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiswFBVV9
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [pressetext](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMEpFZHpMU0Uza0E4ZXZLVWx5V3oxWE5QMzBzcEt2aXRUYmd1ejlHVmpGbUdCalNQNlVaNE1PdG93NWR1SDdpbVJGTHRub2xZb0k1R0V5aG53MXh1WkhCYTV5ckV0RVNKWFpUZjB0ZEx0b3FGYU1SU3JkbVRrd0R0dWNZakFsVEkwRkgwMA?oc=5)
-
----
-
-### [Via libera in Europa alla pillola contro obesità e diabete - la Repubblica](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcU1vWjRES1prNGNfWkxHb2ZkakFKejdZMTlmTnZPSkhWYklKeWZndHloWXYxLWVuRXZEbUZaVk9XTGZaUzNIdUFudWNYc0FSRW41VjhjaVotSVFlOHZEWDBIakpKVm4wNE93TG9sM0llVTExTGZxVjIwN3dteTJtR2dPWkM2TklWanItb2ZaeWFGZFNrd24wbUpTaHVnUTUwREhUMFYzNkFaZEtILVRKU3FHWnRlOHB4TmJaMWhBQjlBTkpKZDBIWHZKYXU0aE5h?oc=5)
-
-2026-12-16 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [la Repubblica](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcU1vWjRES1prNGNfWkxHb2ZkakFKejdZMTlmTnZPSkhWYklKeWZndHloWXYxLWVuRXZEbUZaVk9XTGZaUzNIdUFudWNYc0FSRW41VjhjaVotSVFlOHZEWDBIakpKVm4wNE93TG9sM0llVTExTGZxVjIwN3dteTJtR2dPWkM2TklWanItb2ZaeWFGZFNrd24wbUpTaHVnUTUwREhUMFYzNkFaZEtILVRKU3FHWnRlOHB4TmJaMWhBQjlBTkpKZDBIWHZKYXU0aE5h?oc=5)
-
----
-
-### [Noci e frutta a guscio, il legame con microbiota intestinale e rischio diabete - Sanità Informazione](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaDJOQVJ1dGNiUWlrck0zcVhGWUZrYjI4M3FzckhvUDdBUEVYSVE1MXE1UDlPUE9ST1gyVTRySlJ4bHAxTXRnNlA1M1VMWFhRSW1MZEZXRWhoTUFxMUx4VUV2SEt3bVVJeXNzaURfbC14bDVkVmtodW9TS3QyU2F6U1hLVHlVZ2syaTlUOGlDVTZRYXRvQjQtSExlTkppMW9GNXBOSDRkQ1RBYXNLRnpMYmhn?oc=5)
-
-2026-12-16 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [Sanità Informazione](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaDJOQVJ1dGNiUWlrck0zcVhGWUZrYjI4M3FzckhvUDdBUEVYSVE1MXE1UDlPUE9ST1gyVTRySlJ4bHAxTXRnNlA1M1VMWFhRSW1MZEZXRWhoTUFxMUx4VUV2SEt3bVVJeXNzaURfbC14bDVkVmtodW9TS3QyU2F6U1hLVHlVZ2syaTlUOGlDVTZRYXRvQjQtSExlTkppMW9GNXBOSDRkQ1RBYXNLRnpMYmhn?oc=5)
-
----
-
-### [5 einfache Gewohnheiten, die helfen, den Blutzucker zu kontrollieren und Diabetes vorzubeugen.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQc1VoUEdobGpSV0g4dmhIYkxTcnROMGNPaDRkOURrVVF3QnQxdnMwR01TdVFXVWU4LV8zWEYtcjNnNl9keHFIMlNfVWQ4Y1NJVkkwSkxVMmtfaXJiX0NDTmk5a25PZ19lSkpzbW52OHdUREt5Szg0UEU0amUtRklOTjNJcXhERDRxQ2NnbTN2MTBVbV9uN0hlaHlyQQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQc1VoUEdobGpSV0g4dmhIYkxTcnROMGNPaDRkOURrVVF3QnQxdnMwR01TdVFXVWU4LV8zWEYtcjNnNl9keHFIMlNfVWQ4Y1NJVkkwSkxVMmtfaXJiX0NDTmk5a25PZ19lSkpzbW52OHdUREt5Szg0UEU0amUtRklOTjNJcXhERDRxQ2NnbTN2MTBVbV9uN0hlaHlyQQ?oc=5)
-
----
-
-### [Typ-1-Diabetes: Wie Entzündungsbotenstoffe den Fettstoffwechsel der Betazellen verändern](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcVpyZDRGanpKRDlOQkx3clhqMDJEdTI0ckJ0WnBMRm1Fcko3SEdNN25Vc0I4YlpuWGpYRE11eWhybTlPeHl5SXliOWlZV3cyRTM1c0pTV3ZzTU80d241N3NaVlhIc1V4VWkwcTd1MGpUd2YydjlwOVRGRk1ZSnlwWk51UXdvdWE5RHNaYW0yazJQU2RaZzVMTFdKUE4wbl9tN1BRNk1zaHVoYURHcDJ5WHlKdGlFOC0wQ1BTbjVDOF9GT0t6N2Uw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Journalmed.de](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcVpyZDRGanpKRDlOQkx3clhqMDJEdTI0ckJ0WnBMRm1Fcko3SEdNN25Vc0I4YlpuWGpYRE11eWhybTlPeHl5SXliOWlZV3cyRTM1c0pTV3ZzTU80d241N3NaVlhIc1V4VWkwcTd1MGpUd2YydjlwOVRGRk1ZSnlwWk51UXdvdWE5RHNaYW0yazJQU2RaZzVMTFdKUE4wbl9tN1BRNk1zaHVoYURHcDJ5WHlKdGlFOC0wQ1BTbjVDOF9GT0t6N2Uw?oc=5)
-
----
-
-### [Eating nuts can help your gut crack weight gain and type 2 diabetes risk - The Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbnI3blJsNzNOTnpmREQteWVpWmJvdVNMU292MFo2Y3lMMGZKQTVOMHFYX2NnOG5lT3R4VW1DQS1RZUxPaHI3SFJnT1padGtmTGJfdEhoNFUzV0xKMVFmZjBiQjhLcDJad1p5Vll1R2xNYm5DNjlELVZrOUFGaXI3S1gtZmNQaEhFcUdZWnVsOTNveXRsVFV2T0RraHQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [The Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbnI3blJsNzNOTnpmREQteWVpWmJvdVNMU292MFo2Y3lMMGZKQTVOMHFYX2NnOG5lT3R4VW1DQS1RZUxPaHI3SFJnT1padGtmTGJfdEhoNFUzV0xKMVFmZjBiQjhLcDJad1p5Vll1R2xNYm5DNjlELVZrOUFGaXI3S1gtZmNQaEhFcUdZWnVsOTNveXRsVFV2T0RraHQ?oc=5)
-
----
-
-### [La guía 2027 de la Asociación Americana de la Diabetes amplía el uso de los sensores de glucosa desde el diagnóstico de la diabetes](https://news.google.com/rss/articles/CBMilAJBVV95cUxNOHZaNUpwU2YwUTN6QlFwNVBsRjhtVVhEb0Q3eC1wS2pwZ29qV3B3TFlOMldyMlZac2gxNnI5bkZYN3ItazZyRmktNVlicGVhZWhWZFNyclJQcU84SG1zT0szV3REbERoTEtqS290ZlRwMmVkalhuTDRyXzFpYjBTbVBzZk9Icm1IQ0pSdlg1UXRvWk1XUWdnRlM4TlFNN0ttSzQwMTFCOE0zeTBuZUtfd1Y3azFJek1MOHRPX19BOUhFVFN4V1RVQnFLZWhOVjMzWW8zalBBNHNGRndoaGVua3Z6RzFuQ2JwNFBRVWdkbzV6Q0RKUG1BX3NQNE0yRnBpSHFKTlk1ZHpYMUVwWFZ1a09sRDU?oc=5)
-
-2026-12-15 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Infodiabético](https://news.google.com/rss/articles/CBMilAJBVV95cUxNOHZaNUpwU2YwUTN6QlFwNVBsRjhtVVhEb0Q3eC1wS2pwZ29qV3B3TFlOMldyMlZac2gxNnI5bkZYN3ItazZyRmktNVlicGVhZWhWZFNyclJQcU84SG1zT0szV3REbERoTEtqS290ZlRwMmVkalhuTDRyXzFpYjBTbVBzZk9Icm1IQ0pSdlg1UXRvWk1XUWdnRlM4TlFNN0ttSzQwMTFCOE0zeTBuZUtfd1Y3azFJek1MOHRPX19BOUhFVFN4V1RVQnFLZWhOVjMzWW8zalBBNHNGRndoaGVua3Z6RzFuQ2JwNFBRVWdkbzV6Q0RKUG1BX3NQNE0yRnBpSHFKTlk1ZHpYMUVwWFZ1a09sRDU?oc=5)
 
 ---
 

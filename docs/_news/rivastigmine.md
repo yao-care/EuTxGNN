@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Rivastigmine. 1 predicted indications."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Rivastigmine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Rivastigmine?">
-<strong>Rivastigmine</strong> currently has <strong>31 news articles</strong>, with 1 predicted indications.
+<strong>Rivastigmine</strong> currently has <strong>32 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Rivastigmine with the latest
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [Glaucoma: 94% Of Nigerians With Condition Undiagnosed – Experts - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNU0ta1Z4V1NKeTg3WF9fSFBIQWNaclRiOWlKbzd1WmFZWUJVR0xzVEZqSTRGWHhucEN4RHZSOGtmWENZV0t1ajVONmtKa1lYZDk5SHkyZHhtYVZsVkwwR0YzWUNHWmhQd1p2RzhMOEdhem14MHEwZ0lQZ20yUXFZS0hnT2dncFRYOGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNU0ta1Z4V1NKeTg3WF9fSFBIQWNaclRiOWlKbzd1WmFZWUJVR0xzVEZqSTRGWHhucEN4RHZSOGtmWENZV0t1ajVONmtKa1lYZDk5SHkyZHhtYVZsVkwwR0YzWUNHWmhQd1p2RzhMOEdhem14MHEwZ0lQZ20yUXFZS0hnT2dncFRYOGc?oc=5)
+
+---
 
 ### [Statins linked to lower glaucoma risk and less treatment escalation - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHNZTFNfV1hRNGNqZ1YtQk1hX2tmZTNWZHhJSWtRamc2NXNpWVF3NXcxYlU5SS0yME5mN3QwQi02M0ZudXdGOGEyNzJYamlRb1BORW8xNExTRU81M1k1YnJXQ2J1SHMtLWdzVUw1TVh6SEpoWU81Zm1zeXlUbnhERFpWNWhPNGZkekpydDBjR1d3LW5qNXZIU2NpUloydnRRaS1IdHlOWklLcmM?oc=5)
 

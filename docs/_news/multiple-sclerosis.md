@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "esclerosis múltiple (multiple sclerosis) News"
+title: "Multiple Sklerose (multiple sclerosis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about esclerosis múltiple (multiple sclerosis). 50 articles, 2 related drugs."
+description: "Health news about Multiple Sklerose (multiple sclerosis). 50 articles, 2 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
-# esclerosis múltiple (multiple sclerosis) News
+# Multiple Sklerose (multiple sclerosis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about esclerosis múltiple (multiple sclerosis)?">
-<strong>esclerosis múltiple (multiple sclerosis)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about Multiple Sklerose (multiple sclerosis)?">
+<strong>Multiple Sklerose (multiple sclerosis)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “esclerosis múltiple” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Multiple Sklerose” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ This page brings together the latest health news about “esclerosis múltiple�
 </div>
 
 ## Related News (50)
+
+### [CAR-T-Zelltherapie gegen Multiple Sklerose](https://news.google.com/rss/articles/CBMirgFBVV95cUxOWWpYSzh0akhhUUhnREpZSzdQWWU1ZXNLcHQzMlZBazRzWmQ4NG1kM0lnSld0dkY2QnZRLVNxREZqc3FyQzNBV2o4ZmJYZ1lySXJSVk1ROUJhUUdReTdOVEpJSlU3ME4zcVFYWHRpb2dsUkJhcDM5WDVNRy1LaDU0X3RrMVEtdXpFSlNldXZJSjROV3BBbmUwbVl3MDJMV0tra2gwQWR1b2owMU9obEE?oc=5)
+
+2026-12-23
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxOWWpYSzh0akhhUUhnREpZSzdQWWU1ZXNLcHQzMlZBazRzWmQ4NG1kM0lnSld0dkY2QnZRLVNxREZqc3FyQzNBV2o4ZmJYZ1lySXJSVk1ROUJhUUdReTdOVEpJSlU3ME4zcVFYWHRpb2dsUkJhcDM5WDVNRy1LaDU0X3RrMVEtdXpFSlNldXZJSjROV3BBbmUwbVl3MDJMV0tra2gwQWR1b2owMU9obEE?oc=5)
+
+---
 
 ### [High-cholesterol diet may fuel inflammation in MS, mouse study finds - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMivAFBVV95cUxQQkdwUWhPZW5vM2V6SGl0Uko2ZklhYlA2WG4xbGJJV09lT2VldzRnTDZ0YkpRT2p4WVhMTFluT0cyUWRfcGxVbloyZDBRcGZsaV9QLXV1TUowcUMxSlgxLXRxbjc3a19ZQm9LOWxmRkxwVjN4OTVJUDR2VXJ2V0tuRWxZd2t1M1Y0MEVHV0lDY2kzWVJQTjl4MHZXVEw1cWNBY1JWOVZFbVEyTkZfQzdFS2dWWjBzWEVLUklUZw?oc=5)
 
@@ -421,14 +429,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxPY1
 2026-12-04
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxQb0JJSGpYY2NxSUdwU1FwM3JBVXhpUkxPX2Z4b05WNXdwLWcwMEktZlBMbE0wb0pkRVVrV21QNlN1LVZCMUVQcl9kbmdVclpmcWlTM1UwRlE1aDFEOXFpS0EtSThQYmJ6elp6NF84cE16RWFWbzZadlFpNjVVVjd2d3pmUGVxMi1Vc3FHZktLcFlMUEJCei1FS2NwanY4YVJYd3FCaWVxNA?oc=5)
-
----
-
-### [Adaptive smartphone algorithm detects gait events in multiple sclerosis across settings](https://news.google.com/rss/articles/CBMisgFBVV95cUxPckIwNXJxUmE5aFlseHVoaXZVT3h3a1hoQkROUFFJWUNGSXN2NE44UXMyQ3BIQ19WZVZ0ZmFiRi1hWTR5YlhkWEZaWlBhOG5XQVcydndkUC1tUEVhcTJRTWZPWWh6MnFOV2FNdmdXdUZlNF83a1BPSlIxcDdyYksyMmFWdnFGOHRHMUttd3JkTFZxMGNjVGhnMGNJYXhOUE9kZWFzRE1xNmlSMmRCTlRXWG5R?oc=5)
-
-2026-12-04
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxPckIwNXJxUmE5aFlseHVoaXZVT3h3a1hoQkROUFFJWUNGSXN2NE44UXMyQ3BIQ19WZVZ0ZmFiRi1hWTR5YlhkWEZaWlBhOG5XQVcydndkUC1tUEVhcTJRTWZPWWh6MnFOV2FNdmdXdUZlNF83a1BPSlIxcDdyYksyMmFWdnFGOHRHMUttd3JkTFZxMGNjVGhnMGNJYXhOUE9kZWFzRE1xNmlSMmRCTlRXWG5R?oc=5)
 
 ---
 

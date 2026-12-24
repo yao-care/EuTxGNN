@@ -49,16 +49,6 @@ Source: [La Nuova Sardegna](https://news.google.com/rss/articles/CBMi7AFBVV95cUx
 
 ---
 
-### [Atorvastatin users issued ‘risk of damage’ alert over 1 side effect - The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb25sZkllX19QMVRpeVREcTZNSTlGOFdybkpLT25qeXBrSVV6c1VyTmV1OFRqTklBTVpmeEsxUmJpSC1nZFlBRC10ZjlYaVpsMTFuek9seFNtbmxzcXlMVlB0YnFzQzBrcjZQSHoxZ0ZsdjhvdVFWZUEyYjA0elpOWjhaMmRlSlBzWEpB0gGQAUFVX3lxTE1mZkJNaFBBRmFvcDJVSXVQUUQ1a1laaW9HM09nT1drS05qX0dhdF9zS0N2Y0pIOWt6NFJMWmx3ZnZvOEZtUmlMWWRXQ1dwVzlQZFlkMUd6RlozS2FkRlItcW0weFREMi1XT1A4LWRGOTNJOTVkT0NnUGFmSFFfbDdwNFVIVldqdkk2LXRNZ0J5aA?oc=5)
-
-2026-12-22 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-drug-tag">Simvastatin</span>
-
-<span class="news-basis">Link: “simvastatin” → the news mentions this drug</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb25sZkllX19QMVRpeVREcTZNSTlGOFdybkpLT25qeXBrSVV6c1VyTmV1OFRqTklBTVpmeEsxUmJpSC1nZFlBRC10ZjlYaVpsMTFuek9seFNtbmxzcXlMVlB0YnFzQzBrcjZQSHoxZ0ZsdjhvdVFWZUEyYjA0elpOWjhaMmRlSlBzWEpB0gGQAUFVX3lxTE1mZkJNaFBBRmFvcDJVSXVQUUQ1a1laaW9HM09nT1drS05qX0dhdF9zS0N2Y0pIOWt6NFJMWmx3ZnZvOEZtUmlMWWRXQ1dwVzlQZFlkMUd6RlozS2FkRlItcW0weFREMi1XT1A4LWRGOTNJOTVkT0NnUGFmSFFfbDdwNFVIVldqdkk2LXRNZ0J5aA?oc=5)
-
----
-
 ### [NHS fruit juice warning to millions on statins, amlodipine and anxiety meds in UK - Daily Express](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVR6Ym5PT0RpdXR6YVcyWkNXNi1QM29SMXhPYWFBMHJ4dzdOVEtiaEdWY1BGd0h1SFBkYlN1ekxmVzNJNkNaSUlKdm9fLUdpRXF3dm9HY0hod29JZy10Y0pKZWh4UTRLRVZ3eVE1azdHYmRKNVJ5Q1JXMldZSTdYdVEwWTJrTWdqZlZPWtIBkgFBVV95cUxQWHlwTUVkbmd0UWtIRmFyaU1JYnFJUV9WWGhGM1F4SnBySWdhOFZzREZZY3hpUlNvYi15M2JLQ3N4bEcwMUpDRHJpR01LYmhSSHFiQnNxNDZSV3VEZjlEYTBfTHA3dEZHWU1UZmJpZmkyT0xNNkJWRW9oWDM4NFhORE5lM0pMYXU2aGd4QWV4ZThuQQ?oc=5)
 
 2026-12-20 <span class="news-drug-tag">Amlodipine</span> <span class="news-drug-tag">Simvastatin</span>
@@ -536,6 +526,16 @@ Source: [MDR.de](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNTFmQmc4Qm
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [HÖRZU](https://news.google.com/rss/articles/CBMiswFBVV95cUxPWjNDaFY3R2g5MHlvaGQxOFNOZjE2eHVycFQ0dUNRX1BQMlhueEgwSjl2d1djQmxoUk5waDh5V0NiODJ3ekJUQ1FoakV5QUxVaFdqODcwMDVycGFSWmJJLTZKcTd6eGFod1E1dl91QmN6elllOVRIY2JzWkVMdlBEYWtaa3A1eV93NndxQVlzcWE5TG9Za0hianhhbnJSbHcyeFJ6a19RWldKa3FmdDNjd1pOaw?oc=5)
+
+---
+
+### [Infografik: Wie stark kann sich HIV in Europa ausbreiten?](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWEFXS0VZZERHMXVFSmtvcm1QTF81Z2hHcnlmVGZjLVRvOThLdzdpWnAyZG5HNy14VlZ5VE9BWVBmX1ZhNk9YNTc5M29aYlRMM3ZvQjBJZXhvZjhYd2JsY3RuVTJ1OVpaeldZUUkxQnFOTWo3SnpLWkRpdlloN0VzN09GLWdoaFpiajdrWGJqZk5OZ3BMNkRvV1laelM?oc=5)
+
+2026-12-02 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Statista](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWEFXS0VZZERHMXVFSmtvcm1QTF81Z2hHcnlmVGZjLVRvOThLdzdpWnAyZG5HNy14VlZ5VE9BWVBmX1ZhNk9YNTc5M29aYlRMM3ZvQjBJZXhvZjhYd2JsY3RuVTJ1OVpaeldZUUkxQnFOTWo3SnpLWkRpdlloN0VzN09GLWdoaFpiajdrWGJqZk5OZ3BMNkRvV1laelM?oc=5)
 
 ---
 

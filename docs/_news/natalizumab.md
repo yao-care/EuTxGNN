@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Natalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Natalizumab?">
-<strong>Natalizumab</strong> currently has <strong>24 news articles</strong>, with 5 predicted indications.
+<strong>Natalizumab</strong> currently has <strong>23 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (23)
 
 ### [Ekzem und Psoriasis: Wo Gedächtniszellen in der Haut überdauern - Biermann Medizin](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOHVUV1FQNlBzOU5oaUtfOVltYlNYeGJ1cnBjbWhJV2pRZ005bHZFdkpsNkxWbElqU1JSN196b2loSExmbjJ1SjlNdC1FX28xOWgxWWpvdm5Pdy1IUEl6ZkotQTdfLW91Y0IwVVZHcmpCbzYxeEdjU1p4RjdBeDNQcjNoVXVWVGNEaE1yMm1Ga1RvUzk0RWFvcw?oc=5)
 
@@ -266,16 +266,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxNME9JMm
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
 
 Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMie0FVX3lxTE9UM01BVVRkck5MQXoxSmx2dDg1b2diWkpMZFpWMGx2ZldtaGw1Szg1NXRmcmZmUktfTjV1TWRmNE1FU3VvRWc4YU5ZV0hYS0poOVo2eUU1bDVjNk10SHFka0pCdlR6azJPMTNVcXBMV0hkREpaRXcyeTltQQ?oc=5)
-
----
-
-### [La psoriasis bajo el control de los fármacos biológicos - EFE Salud](https://news.google.com/rss/articles/CBMickFVX3lxTE1MVWxTVDIwbUJFYTg4YnpaTk9YbTYycGdWOUJYc2RMMU81RDY5cEM5TlgydXJ0ejNWZklvQnRMRlE1NTcwQ2k4U0lTU2hPZE1BSFpKVXQyb2tQYUNXZjJZWHpQNEhFcDFuV3pLT2NuVG9CUQ?oc=5)
-
-2026-11-24 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
-
-Source: [EFE Salud](https://news.google.com/rss/articles/CBMickFVX3lxTE1MVWxTVDIwbUJFYTg4YnpaTk9YbTYycGdWOUJYc2RMMU81RDY5cEM5TlgydXJ0ejNWZklvQnRMRlE1NTcwQ2k4U0lTU2hPZE1BSFpKVXQyb2tQYUNXZjJZWHpQNEhFcDFuV3pLT2NuVG9CUQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about epatite (hepatitis). 50 articles, 6 related drugs."
 permalink: /news/hepatitis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # epatite (hepatitis) News
@@ -41,6 +41,14 @@ This page brings together the latest health news about “epatite” and lists t
 2026-12-23
 
 Source: [Bushwick Daily](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcmZKTmdZY0ZBbzdVNDlHZWEzaTBmTFV6bDZQTk5INURlNnVaQUgxX0VPRHJqVnVpLXlRYWpRc2h2OUxha1hiaHdTdjRuS3JxbXBCZUJSeU00eDM4UnFLMU1TVjJRZ0NRdHdrNDNNQW1nSW4xWU1rVElJeXF1RW1vNFBUTy1nMkgwZHU3NGdxVU51LUh0MlQzR0FtRkxOMWdiSjFJSGw2OTdkR2Nk?oc=5)
+
+---
+
+### [Morbillo a Genova, 47enne non vaccinato ricoverato con epatite: 22 casi da fine estate](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeTlLa0FfX0tUbWJNZWNnQjBkY0tVMjQ2S2RMaHpGYmpHTnJmU3hoOVN4c01Cc082QWRaMHExajFzYU5lb0NpTERXSUNFLTFGVFpEeGNiTDAtRGxwakJLNXVURmRtWm9TeE9WZkU3R2xNWUx4UEsxLXNPWjhtWE8wTHNfMkZ3VDU1N21keQ?oc=5)
+
+2026-12-23
+
+Source: [GenovaToday](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeTlLa0FfX0tUbWJNZWNnQjBkY0tVMjQ2S2RMaHpGYmpHTnJmU3hoOVN4c01Cc082QWRaMHExajFzYU5lb0NpTERXSUNFLTFGVFpEeGNiTDAtRGxwakJLNXVURmRtWm9TeE9WZkU3R2xNWUx4UEsxLXNPWjhtWE8wTHNfMkZ3VDU1N21keQ?oc=5)
 
 ---
 
@@ -425,14 +433,6 @@ Source: [South China Morning Post](https://news.google.com/rss/articles/CBMiwAFB
 2026-12-09
 
 Source: [The Tribune](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRlJNWTc2a2hvMFBUODdxX3RRc1d1RjRXcmdOWHA2RXdDcFc1UkY3cE5uM1FyRVR6VHZTbU5YV000MUlDWDZSVHdGWWNHLUtPelprNUZ5WW5aN3Q1RHd3QW1zQmg3UkI1Ymg2ZUxjbU52V2N1WnJ3RW9QTXdMUFdEZ0NmSHAxUkM0ZUxLa3prMFpiOGZndWRKYtIBnAFBVV95cUxQcTFiWEFIX2NIZ0cyZ1I0M3hBTF93dFN6czhfSWotejRoN0hGZFZFaTRlQUNSSkU1dFpyUHhxVE0xVDBmM0lzWHFacUppVTBiQ2RINEVOaHdKZ1dKWE9oOWNib3JDS2VfMlJXWkU0LU1WcC1uUTJfWjRia3BEY1BRaUlGeDgwQWVFSjFtYkdwM1Vjelo5ampwV0x6NUI?oc=5)
-
----
-
-### [What’s New in Viral Hepatitis – December 2026](https://news.google.com/rss/articles/CBMif0FVX3lxTE1EV1lxREZVZ3ZoQXNsWnhpeUhOU3JaZkJ3aDdOMlYtdFBPUmZOV2tLUS03bmxDakp3R043ME5USXcxSVRhb2pTZGpjdGxlOXN1a3lSUkRmVE5lX0pSZGFJQnBQRU1sSUtkU2VZRGdlVjY1WFNxSWhnTkpOQ01lbE0?oc=5)
-
-2026-12-08
-
-Source: [HepVu](https://news.google.com/rss/articles/CBMif0FVX3lxTE1EV1lxREZVZ3ZoQXNsWnhpeUhOU3JaZkJ3aDdOMlYtdFBPUmZOV2tLUS03bmxDakp3R043ME5USXcxSVRhb2pTZGpjdGxlOXN1a3lSUkRmVE5lX0pSZGFJQnBQRU1sSUtkU2VZRGdlVjY1WFNxSWhnTkpOQ01lbE0?oc=5)
 
 ---
 

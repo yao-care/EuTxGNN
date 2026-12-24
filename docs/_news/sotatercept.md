@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Sotatercept. 10 predicted indications."
 permalink: /news/sotatercept/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Sotatercept News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Sotatercept?">
-<strong>Sotatercept</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
+<strong>Sotatercept</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Sotatercept with the latest 
 <p><a href="{{ '/drugs/sotatercept/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">eye disease</span> <span class="news-indication-tag">diabetic eye disease</span>
+
+<span class="news-basis">Link: “diabetic eye disease” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
+
+---
 
 ### [The VOLGA Trial: A Multidisciplinary Perspective on Urothelial Carcinoma Care](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUkRnMUhhblRqcXhHdVRnaHZJUkJOWnE4STBxWWk1bHhxRHczMXNDelVDLTNrcDFkMlVyRnFPUjVveGJOb2JxMXI1QThVbFh3T1l0R3VkRTNzQjVyN0ptZ2lFeHp6V251SlZVZGFJbnFMeW1pVVNEbTRHc0tsQlprdll2Mjl4SmdJR0RocGk3dnVuQUJiWFIzemRoVURoYXVKcW5VZkVobF91UXZKRDdIQQ?oc=5)
 

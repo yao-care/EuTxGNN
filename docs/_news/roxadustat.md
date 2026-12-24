@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Roxadustat. 4 predicted indications."
 permalink: /news/roxadustat/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Roxadustat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Roxadustat?">
-<strong>Roxadustat</strong> currently has <strong>19 news articles</strong>, with 4 predicted indications.
+<strong>Roxadustat</strong> currently has <strong>20 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Roxadustat with the latest h
 <p><a href="{{ '/drugs/roxadustat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [Cambium Bio (ASX:CMB): What Is Planned for Elate Ocular in Dry Eye?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMU40bDl2aWJIT0lSUjdrMGRicXhVRU5PSjVCeTByamVhZXM0anAtQWJoMGJZNWhQLUJpV1AwYzNveGJkSWhvcHdBeVdJSlBiclVsRk9jY3lZLUUzbG5RZmxSQzQxVHd5SGx5aTZaYW1tZjh2bExLYmV5djhtSUV5eVh3TGhDNHc4a0dDU3JFRTQ1a0tEcjNkVkE4VGtYeWJ3b2JFWGhmRmdFRlk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMU40bDl2aWJIT0lSUjdrMGRicXhVRU5PSjVCeTByamVhZXM0anAtQWJoMGJZNWhQLUJpV1AwYzNveGJkSWhvcHdBeVdJSlBiclVsRk9jY3lZLUUzbG5RZmxSQzQxVHd5SGx5aTZaYW1tZjh2bExLYmV5djhtSUV5eVh3TGhDNHc4a0dDU3JFRTQ1a0tEcjNkVkE4VGtYeWJ3b2JFWGhmRmdFRlk?oc=5)
+
+---
 
 ### [Oral Squamous Cell Carcinoma During Pregnancy: A Case Report and Liter | IMCRJ - Dove Medical Press](https://news.google.com/rss/articles/CBMizgFBVV95cUxOeGNGN2dTZGYyNDVHdml6X1NHWTZMVk5CaE9pa2ZTbUh6Z015eWRHbTFfTVRha2NLZjNVT09jMHhDNHF4R3ZhQ01mOXFGNG9DOVd6WDFBS2JlLUszU3JUQ21zRDRpX1NmOHRHdjhTakJTN2NzVWwwdkxFUm1KSi1XZFR1SW8yYTJOZmZLM2VpV0NsX01xbTFTTTZuaG4tM0dKOFVSNkp6STRaRll3dS1vVDU5SFUxNWJaX00yVWdMN2UyRnZsbzlMSFdfUGFjUQ?oc=5)
 

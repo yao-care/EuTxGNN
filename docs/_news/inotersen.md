@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Inotersen with the latest he
 
 ## Related News (50)
 
+### [Appendicitis-Like Right Iliac Fossa Pain With a Left-Sided Appendix After Gastroschisis Repair](https://news.google.com/rss/articles/CBMizgFBVV95cUxQVW1zaTNtT3RfWFZmZWdaZTZXMmFiNk5yYWhXSW9qWlUtNUd2Rm1sQk5jQ3ZLano0RGpMMWw1Sl9oT2R1WWxiRm9feFd1WWh2Sjc5Ykp3clkxRl9lVE9BOG01R2ZMQzZzemNnWFZrS0tJcGxIaDdTXy1nVTRYanF3aTQ1RWJvczc2UEY4b2RNcTZ5WHVWOE5VSTVhaTQ3X0xlSklQdTdUaHZ6WFVianhWWU5ZcTduak55Q2NuU1lDYnFWV0RGUWJGTjBGaWh4QQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">appendicitis</span>
+
+<span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMizgFBVV95cUxQVW1zaTNtT3RfWFZmZWdaZTZXMmFiNk5yYWhXSW9qWlUtNUd2Rm1sQk5jQ3ZLano0RGpMMWw1Sl9oT2R1WWxiRm9feFd1WWh2Sjc5Ykp3clkxRl9lVE9BOG01R2ZMQzZzemNnWFZrS0tJcGxIaDdTXy1nVTRYanF3aTQ1RWJvczc2UEY4b2RNcTZ5WHVWOE5VSTVhaTQ3X0xlSklQdTdUaHZ6WFVianhWWU5ZcTduak55Q2NuU1lDYnFWV0RGUWJGTjBGaWh4QQ?oc=5)
+
+---
+
 ### [Meningitis Cases Quadruple in Gaza, Infants Hit Hardest - - IMEMC News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPXzRHdDMwbDEtVGRtLUtQS3pPTGo1YXFFM0Vkdkk1R0hWMnBhdF9EbXQ3eG9PUVM2RDVXdzZZSWRYbXVKbVo5ZGgtVnhWTE4xaDhqSEpGR1VtNVQ4bXFLMkVpcUZnLVFFaGtJa0x5anp5TnJweTVnbklXZHVvLVdMMkVnSXZ2eE44?oc=5)
 
 2026-12-24 <span class="news-indication-tag">meningitis</span>
@@ -541,16 +551,6 @@ Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OZFppdXp
 <span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
 
 Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE4tak1hcmRfNWRjdzRnQlpVMUNiSFdQR3BFOUp2aGI1SDYwNG9ybm1qY0VyMko2MmY4Mmxyc0R3MUR4Nml3YlR3RFNMNmk4Q1pzVDQtbG9vT0xfOVRPWWx0SkdHSUJGdjFCU0dj?oc=5)
-
----
-
-### [Acute Appendicitis Within a Large Incisional Hernia: A Rare Clinical Presentation](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbVd4RHVabElkZXZpUFZhSk1JdEZzX05DTURuNnNzVjB2RDNHbUNQUWtSUVZNRVR6NFZNZEVPRHQzd0xnVWhsdkpyZklvOEhaRV9vRmFoZE5GX1F4UTRIOUxmWlhEUERlZlQxWEx5MHN0UzNtOHI5LWtjOVFmMVk1NE9FOHZpTEVCUFNkRkx0UEo3QWx1UmxJemw2d2NaNU9kTk5iTXpabUgteUJRQ0hxS2F2cGxaN0VLZW14LUx6RWZaYmsydmNhNHgtUHNVa3dXd2hwUg?oc=5)
-
-2026-12-06 <span class="news-indication-tag">appendicitis</span>
-
-<span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbVd4RHVabElkZXZpUFZhSk1JdEZzX05DTURuNnNzVjB2RDNHbUNQUWtSUVZNRVR6NFZNZEVPRHQzd0xnVWhsdkpyZklvOEhaRV9vRmFoZE5GX1F4UTRIOUxmWlhEUERlZlQxWEx5MHN0UzNtOHI5LWtjOVFmMVk1NE9FOHZpTEVCUFNkRkx0UEo3QWx1UmxJemw2d2NaNU9kTk5iTXpabUgteUJRQ0hxS2F2cGxaN0VLZW14LUx6RWZaYmsydmNhNHgtUHNVa3dXd2hwUg?oc=5)
 
 ---
 

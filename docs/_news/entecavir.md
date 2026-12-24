@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Entecavir. 9 predicted indications."
 permalink: /news/entecavir/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Entecavir News
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Entecavir with the latest he
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Bushwick Daily](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcmZKTmdZY0ZBbzdVNDlHZWEzaTBmTFV6bDZQTk5INURlNnVaQUgxX0VPRHJqVnVpLXlRYWpRc2h2OUxha1hiaHdTdjRuS3JxbXBCZUJSeU00eDM4UnFLMU1TVjJRZ0NRdHdrNDNNQW1nSW4xWU1rVElJeXF1RW1vNFBUTy1nMkgwZHU3NGdxVU51LUh0MlQzR0FtRkxOMWdiSjFJSGw2OTdkR2Nk?oc=5)
+
+---
+
+### [Morbillo a Genova, 47enne non vaccinato ricoverato con epatite: 22 casi da fine estate](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeTlLa0FfX0tUbWJNZWNnQjBkY0tVMjQ2S2RMaHpGYmpHTnJmU3hoOVN4c01Cc082QWRaMHExajFzYU5lb0NpTERXSUNFLTFGVFpEeGNiTDAtRGxwakJLNXVURmRtWm9TeE9WZkU3R2xNWUx4UEsxLXNPWjhtWE8wTHNfMkZ3VDU1N21keQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">epatite</span>
+
+<span class="news-basis">Link: “epatite” → original (approved) indication</span>
+
+Source: [GenovaToday](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeTlLa0FfX0tUbWJNZWNnQjBkY0tVMjQ2S2RMaHpGYmpHTnJmU3hoOVN4c01Cc082QWRaMHExajFzYU5lb0NpTERXSUNFLTFGVFpEeGNiTDAtRGxwakJLNXVURmRtWm9TeE9WZkU3R2xNWUx4UEsxLXNPWjhtWE8wTHNfMkZ3VDU1N21keQ?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQU
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [OUTinPerth](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVF3R3Z4QTZNNUJEMXBJNHdhYUp0cVdMUHR0WjJsZGZNYkpCRndpZ0tUWHVmMV9LNXV1aXZCazlId3pfY3FiYW1IOWJ6bWxqc1ZTQmVXeUZuV3hERE9HWjl5cmVnRGp5RW9BRHJ6ZVNaRndIVG5qUGlOVXF6QUJ2eGRRR0dkSlFRMHVhVDY0Qk9KWHZJNjNaU1QzS3E4NXJ5QW9HLW93?oc=5)
-
----
-
-### [Screening key to eliminating hepatitis: Dr Saiful - New Age BD](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNWZjcjFOeGZ2MHpoTnlWcGdpNU1XVDNPVkRvV3h1UW9BaEIySlhuQzMtc1JMNVV6RjBxMUpfZFRPX3pBWXlRRUIxMENCV2dDUks1SVo3ZHNTRU9CMEc1VGNvd3IwR2xNaFB1eVpGQ0I4LUlkV21FZktIaHl3V2YwZ3c4UkZraUZDS0E?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [New Age BD](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNWZjcjFOeGZ2MHpoTnlWcGdpNU1XVDNPVkRvV3h1UW9BaEIySlhuQzMtc1JMNVV6RjBxMUpfZFRPX3pBWXlRRUIxMENCV2dDUks1SVo3ZHNTRU9CMEc1VGNvd3IwR2xNaFB1eVpGQ0I4LUlkV21FZktIaHl3V2YwZ3c4UkZraUZDS0E?oc=5)
 
 ---
 

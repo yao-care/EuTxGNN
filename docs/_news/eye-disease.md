@@ -3,9 +3,9 @@ layout: default
 title: "eye condition (eye disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about eye condition (eye disease). 22 articles, 3 related drugs."
+description: "Health news about eye condition (eye disease). 29 articles, 3 related drugs."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
 # eye condition (eye disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about eye condition (eye disease)?">
-<strong>eye condition (eye disease)</strong> currently has <strong>22 news articles</strong> and 3 related drugs.
+<strong>eye condition (eye disease)</strong> currently has <strong>29 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,63 @@ This page brings together the latest health news about “eye condition” and l
 </ul>
 </div>
 
-## Related News (22)
+## Related News (29)
+
+### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
+
+2026-12-24
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
+
+---
+
+### [Dompé wins breakthrough status for rare eye disease therapy](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOGJYRkFILU5rNUg5LV9FY1BfQmFJY21iT2N1RVhMTEY4LUwwcHpSeEZtWF90anA2S0RsMHZyZjhPSk1iTHVOaEVTMFpxZ2RDeEtabXk4UFZIT0lraHRFUU9FQVItYWhNaklia3Z6WXpjdDBPd25oQkJwVDFKOWMtam12bFJGZDlWSUFQMlNB?oc=5)
+
+2026-12-24
+
+Source: [Pharmaphorum](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOGJYRkFILU5rNUg5LV9FY1BfQmFJY21iT2N1RVhMTEY4LUwwcHpSeEZtWF90anA2S0RsMHZyZjhPSk1iTHVOaEVTMFpxZ2RDeEtabXk4UFZIT0lraHRFUU9FQVItYWhNaklia3Z6WXpjdDBPd25oQkJwVDFKOWMtam12bFJGZDlWSUFQMlNB?oc=5)
+
+---
+
+### [Drug for Sight-Threatening Eye Condition Receives FDA Breakthrough Therapy Designation - Technology Networks](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVjBSQTY5c2hvek9HWGxNNTZJOThVNXZrSXdUSVBJLXh1U0JwRnhxb1VxZGYxUTdMTzVfVkdSd3JwYVB1dHppYkJaSDlZd2plT0lkNnNKbDhNMmplaEVrQVVJR0dxS25BcHBMenp1bTA3NGx4Vkc3bjNJNTZxTmhwVFhUQ1lYbERrVTluY0wwczdpYy03Uy1Ed2hndzFHRjQ4amVtVmpISVB3Z2VsY19tcjE4eWJIZ2x0dlhSTS0tR21VM1pDLVFTaTk2Rzl0c1pYZkFYVGRaaS1mQTRzMnNCdDNB?oc=5)
+
+2026-12-23
+
+Source: [Technology Networks](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVjBSQTY5c2hvek9HWGxNNTZJOThVNXZrSXdUSVBJLXh1U0JwRnhxb1VxZGYxUTdMTzVfVkdSd3JwYVB1dHppYkJaSDlZd2plT0lkNnNKbDhNMmplaEVrQVVJR0dxS25BcHBMenp1bTA3NGx4Vkc3bjNJNTZxTmhwVFhUQ1lYbERrVTluY0wwczdpYy03Uy1Ed2hndzFHRjQ4amVtVmpISVB3Z2VsY19tcjE4eWJIZ2x0dlhSTS0tR21VM1pDLVFTaTk2Rzl0c1pYZkFYVGRaaS1mQTRzMnNCdDNB?oc=5)
+
+---
+
+### [Competition Authority and antitrust: cartel found in the market for biological medicines for eye conditions - la Repubblica](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZDh1VDBQUUl1MUV3RmdpMnNwbTFiY01qUnc4WGxvaUpIdmZIeDg4QUM1RFBYT0xVR2wyRkF5TVpVYm9mQi0wZjVka01QQ1JrWE5pZHVySWRndVh0WHNQdEI1VVExeU01RmIyNjNfQ1MtU2RtdS1BbXVTMGRlYTZHSW1SaWgxSlhha1l1dnQzWnd4Tng4RUVtV25yZVVTZ21MenA0QmlPOE1XeDBVc05GelZ4TGFhbndvWFRjU2ZEMGJNUGFIUXpLY29tMTlUeEUzQTZUa1RUNmdvSUtia2wwZzhQZ1VQVjZRU0VSSVR2a0hISW5ZY0FJclVDMlc4RFI3NUJJcm0ycmw?oc=5)
+
+2026-12-23
+
+Source: [la Repubblica](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZDh1VDBQUUl1MUV3RmdpMnNwbTFiY01qUnc4WGxvaUpIdmZIeDg4QUM1RFBYT0xVR2wyRkF5TVpVYm9mQi0wZjVka01QQ1JrWE5pZHVySWRndVh0WHNQdEI1VVExeU01RmIyNjNfQ1MtU2RtdS1BbXVTMGRlYTZHSW1SaWgxSlhha1l1dnQzWnd4Tng4RUVtV25yZVVTZ21MenA0QmlPOE1XeDBVc05GelZ4TGFhbndvWFRjU2ZEMGJNUGFIUXpLY29tMTlUeEUzQTZUa1RUNmdvSUtia2wwZzhQZ1VQVjZRU0VSSVR2a0hISW5ZY0FJclVDMlc4RFI3NUJJcm0ycmw?oc=5)
+
+---
+
+### [AI in Ophthalmology: Transforming Eye Disease Detection and Clinical Decision-Making - eHealth Magazine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZWhISTZvMnJmU29YdWc5R0NYR3ZWSUZlN3JzWEIxN0hYODhyQjBFMWdVblhfMFZCc1JjRFQzTVFHYVhWeWZpdkdxb3FVYzFKWGlrcjYtbmduSUwyMHhXc1kxV1VJMUN6TWlacUY1dmN4UFF1UXpjUlpDWlU2WDZ3UEt5d0RxSFdONUdXLV9xNFpyaTVMd0FLWTZMRm5GOVZ5c0h6MmV1dTNJbGg1TlRRM1FnM0lyNWUxTjNIaHZfMDRTdw?oc=5)
+
+2026-12-23
+
+Source: [eHealth Magazine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZWhISTZvMnJmU29YdWc5R0NYR3ZWSUZlN3JzWEIxN0hYODhyQjBFMWdVblhfMFZCc1JjRFQzTVFHYVhWeWZpdkdxb3FVYzFKWGlrcjYtbmduSUwyMHhXc1kxV1VJMUN6TWlacUY1dmN4UFF1UXpjUlpDWlU2WDZ3UEt5d0RxSFdONUdXLV9xNFpyaTVMd0FLWTZMRm5GOVZ5c0h6MmV1dTNJbGg1TlRRM1FnM0lyNWUxTjNIaHZfMDRTdw?oc=5)
+
+---
+
+### [Study finds inherited eye disease variants across unexpected dog breeds](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT3dvTlk4ZHRwSFlUMWNKLXpWOUZpZ2JFWkNpcXBTeTlPZGh3Z3Btc0NUbmJzV3dsbFBCVXlGeGpQbHFLZ2dwaHNCRHB4MkJEQnRFRmkyNGVxTTBCbmIxQUpRd0M5M1N3cjRqbUpvYnlfblNoWDY4eDJWc2laaXlMTE1ES25aZUN5Sko3Q1RIN05GcEFfLVJXNlllT2I3c3NqUXRIQ0lXOVBBX095N3FDdFVqRHpCSUNBYUVr?oc=5)
+
+2026-12-22
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT3dvTlk4ZHRwSFlUMWNKLXpWOUZpZ2JFWkNpcXBTeTlPZGh3Z3Btc0NUbmJzV3dsbFBCVXlGeGpQbHFLZ2dwaHNCRHB4MkJEQnRFRmkyNGVxTTBCbmIxQUpRd0M5M1N3cjRqbUpvYnlfblNoWDY4eDJWc2laaXlMTE1ES25aZUN5Sko3Q1RIN05GcEFfLVJXNlllT2I3c3NqUXRIQ0lXOVBBX095N3FDdFVqRHpCSUNBYUVr?oc=5)
+
+---
+
+### [Ryan Searle shares promising news on rare eye condition that could make ‘massive difference’ to his vision](https://news.google.com/rss/articles/CBMiowFBVV95cUxQc2QzQ1dtU0N3di1nWU04c2JoazZtVjR0M19nRTJweG41aGtOTXYzWUNVcy1zMzNJUzBZSTNlYU1RUVUyRkY4NzlBbm5BTnQ0N2J1MlhWVkR3MmNXcXF3My1fZjFEUXprclFYSFFVREU5VG13S2IzUUNxSU82U21GQldWLVl1OWs2N0pHX0RwUkFnQnhvWk1ST1VmWnV5UzV5RXow?oc=5)
+
+2026-12-22
+
+Source: [SPORTbible](https://news.google.com/rss/articles/CBMiowFBVV95cUxQc2QzQ1dtU0N3di1nWU04c2JoazZtVjR0M19nRTJweG41aGtOTXYzWUNVcy1zMzNJUzBZSTNlYU1RUVUyRkY4NzlBbm5BTnQ0N2J1MlhWVkR3MmNXcXF3My1fZjFEUXprclFYSFFVREU5VG13S2IzUUNxSU82U21GQldWLVl1OWs2N0pHX0RwUkFnQnhvWk1ST1VmWnV5UzV5RXow?oc=5)
+
+---
 
 ### [The FDA is fast-tracking an Italian drug for a rare eye condition - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiogFBVV95cUxNalJ5MVNlN3Z0WVBaR3Bza09ZT2s0eVZuNUpFR0tXdndtYlpGZDhOblNyckEySTQ3eXcxaEs3czhzS2tGbFdLLUJvVVdkMzVGeFZJMURTZE9IcHVXQWJTTml5N0RxcWI0UXE2RXlWZXdUQ3NCdG80VUNHaUhkTWNUZlhObXpKYWhObU5ZYnBPMEFCbU1VME5sNVhXRUtNOTlFWGc?oc=5)
 

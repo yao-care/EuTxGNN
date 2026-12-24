@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Apixaban?">
-<strong>Apixaban</strong> currently has <strong>16 news articles</strong>, with 1 predicted indications.
+<strong>Apixaban</strong> currently has <strong>15 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Apixaban with the latest hea
 <p><a href="{{ '/drugs/apixaban/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (15)
 
 ### [Elderly woman suffers migraines at airport pole 1, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPRDFaa0h1YXdGeE94T0J1cDJ0dGRJUGxycTYtbHpyQnpnTnUzMUU5YVlFTkI4SzZGa3RnR0VDUEthWE9abjdYX24yMl8wQkVMWmUxZ1NDazZwZHBBbXdwZXpYNVNYYUJ6MTk5SWxITktUSGs0UDV0RUtFT3dBWGJ2U01pUzIyd0hEekpZYWNmUkFBenBJa1lOMXpOVWw3aUpmSFRROXVVSWxBS1VTT3VMSjludktTNkQydWxfR3BVUjlUMzVHZGs3WG13?oc=5)
 
@@ -182,16 +182,6 @@ Source: [India Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFNtU
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [NeedToKnow.co.uk](https://news.google.com/rss/articles/CBMidEFVX3lxTE16cndWaXJ3OXA0eHlOSUdBeEJXREd0a3V6YkFGQ1RMZVlWNEpPLXBiejQ1WmhqMGN2WTFZYmJ4ZGEtVDd4QUhzX2pFbXU3eDFUMHNZelZwbVVhTE9xS1kzX0RDSzhqT2VFQXc4LUNuaGNKeEdV?oc=5)
-
----
-
-### [KRKA lanza Apixaban TAD en España y refuerza su apuesta por la anticoagulación oral - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd1BuaFNWN29yZ0dITGVySm9fWXN0VmdKSmVwSkwwZHhEdjVRNnhpd09SaUt4OXVqWVRFVjJBOUhaT2hqdlB1RzlkMDR4dlcxY1dnQmZtcFY2MnNVdUdzRk42SlhkRWZ3Z0ZFd2txMXVRSzVIZHdSMXlOM21aQ1huajNfbklRUERPbDRNUTNsM1pUak9rMnNRZVhLamFWUkc2TVd1WlFTSDRXdXRmeUJvVDZjUk9VbVFrZGRBTU5adUcwZ9IBvAFBVV95cUxNX0Z4MlpmVWdWUUV2U29zNVo1VUx0Q2ZLZUk4WE03MUZWV21taXdZUGMzTEZ2Z1c1Yk9PMU4ySHJTX1g3a3VqTU9hLTVESkxBY3lEbGVfLTRiTzhadGFqWTlpeF92WUk2VDNzTW13ZzZZaVBvTnpQbnNMYW90MVo0X2E0SHZDUGI4R2FzeldyQVB3ZmZCUndPUzdfNlNKM3REZTdVU0RNUkJ4bGMxdWhKU19lWXJOUE9rLTNqUw?oc=5)
-
-2026-11-24 <span class="news-drug-tag">Apixaban</span>
-
-<span class="news-basis">Link: “apixaban” → the news mentions this drug</span>
-
-Source: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd1BuaFNWN29yZ0dITGVySm9fWXN0VmdKSmVwSkwwZHhEdjVRNnhpd09SaUt4OXVqWVRFVjJBOUhaT2hqdlB1RzlkMDR4dlcxY1dnQmZtcFY2MnNVdUdzRk42SlhkRWZ3Z0ZFd2txMXVRSzVIZHdSMXlOM21aQ1huajNfbklRUERPbDRNUTNsM1pUak9rMnNRZVhLamFWUkc2TVd1WlFTSDRXdXRmeUJvVDZjUk9VbVFrZGRBTU5adUcwZ9IBvAFBVV95cUxNX0Z4MlpmVWdWUUV2U29zNVo1VUx0Q2ZLZUk4WE03MUZWV21taXdZUGMzTEZ2Z1c1Yk9PMU4ySHJTX1g3a3VqTU9hLTVESkxBY3lEbGVfLTRiTzhadGFqWTlpeF92WUk2VDNzTW13ZzZZaVBvTnpQbnNMYW90MVo0X2E0SHZDUGI4R2FzeldyQVB3ZmZCUndPUzdfNlNKM3REZTdVU0RNUkJ4bGMxdWhKU19lWXJOUE9rLTNqUw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Velpatasvir. 10 predicted indications."
 permalink: /news/velpatasvir/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Velpatasvir News
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Velpatasvir with the latest 
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Bushwick Daily](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcmZKTmdZY0ZBbzdVNDlHZWEzaTBmTFV6bDZQTk5INURlNnVaQUgxX0VPRHJqVnVpLXlRYWpRc2h2OUxha1hiaHdTdjRuS3JxbXBCZUJSeU00eDM4UnFLMU1TVjJRZ0NRdHdrNDNNQW1nSW4xWU1rVElJeXF1RW1vNFBUTy1nMkgwZHU3NGdxVU51LUh0MlQzR0FtRkxOMWdiSjFJSGw2OTdkR2Nk?oc=5)
+
+---
+
+### [Morbillo a Genova, 47enne non vaccinato ricoverato con epatite: 22 casi da fine estate](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeTlLa0FfX0tUbWJNZWNnQjBkY0tVMjQ2S2RMaHpGYmpHTnJmU3hoOVN4c01Cc082QWRaMHExajFzYU5lb0NpTERXSUNFLTFGVFpEeGNiTDAtRGxwakJLNXVURmRtWm9TeE9WZkU3R2xNWUx4UEsxLXNPWjhtWE8wTHNfMkZ3VDU1N21keQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">epatite</span>
+
+<span class="news-basis">Link: “epatite” → original (approved) indication</span>
+
+Source: [GenovaToday](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeTlLa0FfX0tUbWJNZWNnQjBkY0tVMjQ2S2RMaHpGYmpHTnJmU3hoOVN4c01Cc082QWRaMHExajFzYU5lb0NpTERXSUNFLTFGVFpEeGNiTDAtRGxwakJLNXVURmRtWm9TeE9WZkU3R2xNWUx4UEsxLXNPWjhtWE8wTHNfMkZ3VDU1N21keQ?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLW12WWtzND
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [De Último Minuto](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZExIcmRrVUluWFpXdmZ2TUdzMUh2ckwwTHptWTVXa193cXR2c0RSSUE0S05vOFk2YmIycWZtMHpvWkhRcFNQOGxnOGN0VWl5TkU2WmhHNEZtZlRFczdBa1dpRVJUSHBnMzVZaDhQcW5fVFZzenpJblhRTHhFMzFMbEJNNnNNMWhWSlN1ZkVBVFpjbEY5OVBHVC0tSWVFc1dMb1dLeXlsdV9fQ3dWei10MFljY3d3azkydV9wRHFtWTVZdWRWX19QRDZR?oc=5)
-
----
-
-### [Hepatitis B vaccination rates in US newborns falling, Public Health Alerts report shows](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdGtIZGk1S2ZGWEVDNHlDSG5tVXN1RHFLMmlBaVpBQWJZcktNdG5jS1lldjY0Wk1rcW42N1NGNzBmb1pSeEUxY04yYVZmVnpEaGpfcHB1TXE0NHl1Y1Y2OWZ6OFQ0UU5lWS1oZ1BxZHhlUHdZSkNJbEkwckhZb2tkWGIwM0ktdUNuUUlmNnFNZW5BTjFiQ05nOUF2eTN6Y2c2bmpIT2NrV0NmVVgxNEZB?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [CIDRAP](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdGtIZGk1S2ZGWEVDNHlDSG5tVXN1RHFLMmlBaVpBQWJZcktNdG5jS1lldjY0Wk1rcW42N1NGNzBmb1pSeEUxY04yYVZmVnpEaGpfcHB1TXE0NHl1Y1Y2OWZ6OFQ0UU5lWS1oZ1BxZHhlUHdZSkNJbEkwckhZb2tkWGIwM0ktdUNuUUlmNnFNZW5BTjFiQ05nOUF2eTN6Y2c2bmpIT2NrV0NmVVgxNEZB?oc=5)
 
 ---
 

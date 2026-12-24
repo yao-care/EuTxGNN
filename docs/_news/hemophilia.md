@@ -3,9 +3,9 @@ layout: default
 title: "hemophilia News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about hemophilia. 20 articles, 3 related drugs."
+description: "Health news about hemophilia. 21 articles, 3 related drugs."
 permalink: /news/hemophilia/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-24
 ---
 
 # hemophilia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about hemophilia?">
-<strong>hemophilia</strong> currently has <strong>20 news articles</strong> and 3 related drugs.
+<strong>hemophilia</strong> currently has <strong>21 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “hemophilia” and list
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Acquired Coagulation Factor Autoantibodies in Pediatric Renal Diseases: Two Rare Cases of Anti-factor X Antibodies and Acquired Hemophilia A](https://news.google.com/rss/articles/CBMiigJBVV95cUxOcTBEcFp1N21SczVFZXpLYng0aFphTWs4NEozc2piRUozY1JPUE9iSjZSbTVGdnRHUHZPZlhlTUoxbXdnRGFQOHpiZ0xiQkc0aE54SGc5MU11VHpmcFFrVEVwMmFVRUpQejNid1J6Y04tbXZaYTZpN1p6eW1RdkptaUhibFlSLTZyc0xXNlVZVXJaMlprRE9tUWZDbFpVVmRsSkhqY2x2UlZ0VG56Qm9RcFlCUWZsdUtwR1JHZWk4UmU3NnQ0QS1zcnF0WVdHbGJjRWxDblVEYVF2d1doWGhDMG16LURuYkliV0RZZG5WRVVNVGFTYU1VTjl4cHp2N2F3dlJSdmdQaFNsUQ?oc=5)
+
+2026-12-22
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiigJBVV95cUxOcTBEcFp1N21SczVFZXpLYng0aFphTWs4NEozc2piRUozY1JPUE9iSjZSbTVGdnRHUHZPZlhlTUoxbXdnRGFQOHpiZ0xiQkc0aE54SGc5MU11VHpmcFFrVEVwMmFVRUpQejNid1J6Y04tbXZaYTZpN1p6eW1RdkptaUhibFlSLTZyc0xXNlVZVXJaMlprRE9tUWZDbFpVVmRsSkhqY2x2UlZ0VG56Qm9RcFlCUWZsdUtwR1JHZWk4UmU3NnQ0QS1zcnF0WVdHbGJjRWxDblVEYVF2d1doWGhDMG16LURuYkliV0RZZG5WRVVNVGFTYU1VTjl4cHp2N2F3dlJSdmdQaFNsUQ?oc=5)
+
+---
 
 ### [Gene Therapy Offers New Hope for UHealth Patient with Hemophilia B - University of Miami](https://news.google.com/rss/articles/CBMibkFVX3lxTE5nazRyYWFjWWFFNkYxdEl1NXhkeWlyMTdqelZFWGo1Q2YyVEZtY2pyYjRtM28zRVd5WWM3cnNBaXQtS0FFaWVJZ0Mtcm40eTllQzB3Y1pmRU9HUWdfc3hfSDR1SS1RX0VQSzEtbFZ3?oc=5)
 

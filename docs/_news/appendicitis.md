@@ -3,9 +3,9 @@ layout: default
 title: "ruptured appendix (appendicitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about ruptured appendix (appendicitis). 13 articles, 1 related drugs."
+description: "Health news about ruptured appendix (appendicitis). 14 articles, 1 related drugs."
 permalink: /news/appendicitis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # ruptured appendix (appendicitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about ruptured appendix (appendicitis)?">
-<strong>ruptured appendix (appendicitis)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<strong>ruptured appendix (appendicitis)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “ruptured appendix” a
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Appendicitis-Like Right Iliac Fossa Pain With a Left-Sided Appendix After Gastroschisis Repair](https://news.google.com/rss/articles/CBMizgFBVV95cUxQVW1zaTNtT3RfWFZmZWdaZTZXMmFiNk5yYWhXSW9qWlUtNUd2Rm1sQk5jQ3ZLano0RGpMMWw1Sl9oT2R1WWxiRm9feFd1WWh2Sjc5Ykp3clkxRl9lVE9BOG01R2ZMQzZzemNnWFZrS0tJcGxIaDdTXy1nVTRYanF3aTQ1RWJvczc2UEY4b2RNcTZ5WHVWOE5VSTVhaTQ3X0xlSklQdTdUaHZ6WFVianhWWU5ZcTduak55Q2NuU1lDYnFWV0RGUWJGTjBGaWh4QQ?oc=5)
+
+2026-12-24
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMizgFBVV95cUxQVW1zaTNtT3RfWFZmZWdaZTZXMmFiNk5yYWhXSW9qWlUtNUd2Rm1sQk5jQ3ZLano0RGpMMWw1Sl9oT2R1WWxiRm9feFd1WWh2Sjc5Ykp3clkxRl9lVE9BOG01R2ZMQzZzemNnWFZrS0tJcGxIaDdTXy1nVTRYanF3aTQ1RWJvczc2UEY4b2RNcTZ5WHVWOE5VSTVhaTQ3X0xlSklQdTdUaHZ6WFVianhWWU5ZcTduak55Q2NuU1lDYnFWV0RGUWJGTjBGaWh4QQ?oc=5)
+
+---
 
 ### [Casadei out two months with appendicitis at FC Annecy - Tu Futbolero](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbm9Ka1lMNEROSTlmQXAyY0J2eHhtZzUwSEZNbjhBNU83QmlkeExnYVFEcVMwVXBLY3dvOFlPTmJhcnVudEYwVTh2OUN4bWhFUk02VE0ycUhqQ0JmVzVhQkstRV9CelpfQi1xcDdmTF9RSHNRZ25SbURjQWJYMVFSOFNmeXE5UDZZR1ZvOURZd0xkVmRVZEhaaVBTb1g?oc=5)
 

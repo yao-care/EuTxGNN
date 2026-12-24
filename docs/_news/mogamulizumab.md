@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Mogamulizumab. 7 predicted indications."
 permalink: /news/mogamulizumab/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-24
 ---
 
 # Mogamulizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Mogamulizumab?">
-<strong>Mogamulizumab</strong> currently has <strong>5 news articles</strong>, with 7 predicted indications.
+<strong>Mogamulizumab</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Mogamulizumab with the lates
 <p><a href="{{ '/drugs/mogamulizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Airway-Threatening Multifocal Kaposi Sarcoma of the Tonsil, Epiglottis, and Supraglottis as the First Presentation of Undiagnosed HIV Infection: A Case Report](https://news.google.com/rss/articles/CBMinwJBVV95cUxQeW16dmJIMzBzME9obTl6WVNaVFBFWTkzemNZYjh1YjdPRDZNX3FzSTdVYWpQUWwxX1kxdFppUmVnbDV0MThDZjljVnk3bU1WdFNaMms1ampsUG13SjVzY0E5X0RINW1nVXlSUWM2Wm5JVmZEYWprdjlxdnhEdWs2dGYybmZOY3hGZlJ6dDd5RUx4VTdmdjlCMklzczlGNEEtUDgtNkRRRHkzNlpaNnhJQnphckRCdTBuNHZFeFk2T21acnRibUlvUTE3WUFJVF96X04tZm50NXEyWTlscTZyR0tHdi14czdSeUt2b09qSlRISUE0MklpWEg3aGJlcXl4TmNxR3U1QXVWMUJBaGRucmtqTWVCb3NaaFNsMG1zOA?oc=5)
 
@@ -78,16 +78,6 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMiogJBVV95cUxO
 <span class="news-basis">Link: “mogamulizumab” → the news mentions this drug</span>
 
 Source: [PMFarma](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTUczUEl6bkV2aTRpTGE2cHJPMUVCaWhDYXozUEFsN1htQmNzbGZtRm01UjNkUldhLXNUa0NiVmFHOHFGS3dJT0NGZVItaGtPamU1cVFKTHFGVk42UkRTeDlqd0lGZWJwWWdRaG55MTRiNUhXX1gyMjBGbHVOUzNaQXROWm5vREU0U2UtTHBBNjNIeDNEZHVfa0wzZldxaU1UV1puRFh2RUZsSkFhN2p4VTNmeXRBb19hT1pKaW83dE5pQzJpdC1OX2g1V295RTVNdGQwZFIxRjJMQkNaSVAyRl9mLVBSVlUzWUE?oc=5)
-
----
-
-### [Menos síntomas y mejor calidad de vida con mogamulizumab en linfomas cutáneos - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRVV6N3lnM1ZxZHpEeGtLSzhVZHBmd1RyWkg2VGVleGZWeTFDTGVOWGxhLVg3YURxdFlRV0hTT1Yxd19XUmlqak15Si1PZFlkRWJyLTNtamNrSHpVVEhNZDV0ZFlSaFV6SHR6MkNIRGY4YjRpTEp0RTFIdXJHamp1QUpOWjdKdHBQdm1DcUlyem0zY0d0MW5Ya3pMRzF3ZVpJME5WU2ZNZ0ZOYXBrRWl1dTZkVmZhdWZnTDdaV250a2fSAbsBQVVfeXFMTkp5bGY2RmRwR1RaSGxNX2t6SHVjaG0xejFFaDV6ZnNod0JRTUpJcDFFRUhSWGh1Nk9ZdnlDZ0JReXEwR2xydV9tUHlJekhhdFBLU2RweEg2X09jUEl1LWdQT1ltTkktS3lnS2VBUFc0cUVtX3RYMVZsYW1KSXlnWHRFelIzWEhtQ0JNMjVQYlVrQ2stVnVCMDJyNE9hazRyQkNscVI3TlBPQW56WjV0UXJOMkM3MHNpRnhRMA?oc=5)
-
-2026-11-24 <span class="news-drug-tag">Mogamulizumab</span>
-
-<span class="news-basis">Link: “mogamulizumab” → the news mentions this drug</span>
-
-Source: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRVV6N3lnM1ZxZHpEeGtLSzhVZHBmd1RyWkg2VGVleGZWeTFDTGVOWGxhLVg3YURxdFlRV0hTT1Yxd19XUmlqak15Si1PZFlkRWJyLTNtamNrSHpVVEhNZDV0ZFlSaFV6SHR6MkNIRGY4YjRpTEp0RTFIdXJHamp1QUpOWjdKdHBQdm1DcUlyem0zY0d0MW5Ya3pMRzF3ZVpJME5WU2ZNZ0ZOYXBrRWl1dTZkVmZhdWZnTDdaV250a2fSAbsBQVVfeXFMTkp5bGY2RmRwR1RaSGxNX2t6SHVjaG0xejFFaDV6ZnNod0JRTUpJcDFFRUhSWGh1Nk9ZdnlDZ0JReXEwR2xydV9tUHlJekhhdFBLU2RweEg2X09jUEl1LWdQT1ltTkktS3lnS2VBUFc0cUVtX3RYMVZsYW1KSXlnWHRFelIzWEhtQ0JNMjVQYlVrQ2stVnVCMDJyNE9hazRyQkNscVI3TlBPQW56WjV0UXJOMkM3MHNpRnhRMA?oc=5)
 
 ---
 

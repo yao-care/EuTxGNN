@@ -3,9 +3,9 @@ layout: default
 title: "depresión (depression) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about depresión (depression). 34 articles, 2 related drugs."
+description: "Health news about depresión (depression). 32 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # depresión (depression) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about depresión (depression)?">
-<strong>depresión (depression)</strong> currently has <strong>34 news articles</strong> and 2 related drugs.
+<strong>depresión (depression)</strong> currently has <strong>32 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “depresión” and list
 </ul>
 </div>
 
-## Related News (34)
+## Related News (32)
 
 ### [Protocol Sets Out Rodent Review of Acupuncture for Post-Stroke Depression](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVBVWGhfdWhyOUZMeWRueHJRTVFGdmhPb2l2MUY3cG5rREpIbzZlS2xUenBqT3U1YWtWLW1BZ2FWZUV5SC1LVUEwQ2ZXWlVwUjZidWIzQ1pxUWFUVVFvWFdwTTYzS1NJUFFwNHc3T2hPQWgwb2RVbGhUdDBPUVpqQzBGZEVhX01RYzI3Qm9MSHo2VGd6b0EzVjdXTjZhaTg?oc=5)
 
 2026-12-23
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVBVWGhfdWhyOUZMeWRueHJRTVFGdmhPb2l2MUY3cG5rREpIbzZlS2xUenBqT3U1YWtWLW1BZ2FWZUV5SC1LVUEwQ2ZXWlVwUjZidWIzQ1pxUWFUVVFvWFdwTTYzS1NJUFFwNHc3T2hPQWgwb2RVbGhUdDBPUVpqQzBGZEVhX01RYzI3Qm9MSHo2VGd6b0EzVjdXTjZhaTg?oc=5)
+
+---
+
+### [On the Depression Epidemic](https://news.google.com/rss/articles/CBMifEFVX3lxTFAybncweFh3TkVsWUhOZjBQWllFdTI0dFBpWS01dTl0TDRVa0k0cm85WVM2bXFGcmNhWTlJc3FPMkZha29ZdE8wOGp3TGJKY1FST0pMM2dzN1U3NzdsYW1wQnVzbmZ6NkwxV1JoQjVHTlQxcUdlSFBjREJKUXg?oc=5)
+
+2026-12-20
+
+Source: [Quadrant](https://news.google.com/rss/articles/CBMifEFVX3lxTFAybncweFh3TkVsWUhOZjBQWllFdTI0dFBpWS01dTl0TDRVa0k0cm85WVM2bXFGcmNhWTlJc3FPMkZha29ZdE8wOGp3TGJKY1FST0pMM2dzN1U3NzdsYW1wQnVzbmZ6NkwxV1JoQjVHTlQxcUdlSFBjREJKUXg?oc=5)
 
 ---
 
@@ -278,30 +286,6 @@ Source: [ma-sante.news](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNXl
 2026-11-25
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNUVuVVd6N3Q3NDNEcXAwYTNPdzluZXlENHpDYi1Sazk5M3FucUVIUG9NbGxnNXpYWlVwRWRtYU1vTUZRV2l5NXQzRVNFRTRjT0hORGlWZUtjMWEtM3FQSmZaNmpDUmloRXkteDRrSjhLeGh2dThVTGlmVkE0VE91MVZ1VDhfWkhLMkRyQ3ln?oc=5)
-
----
-
-### [Hochfunktionale Depression: Warum sie lange unentdeckt bleibt](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbzdNMUcyUGdjTWpRYThzLUNmRG13c19aUU51dmJvU25sTTVjX3hEN2NqN2NNZ0xuaG84ZlF4c1NFd3NSNzdkaUF2Um1STnROekFlWE1SZ21VRjFrbU9laEpWMVM4VTlpZzNIRGxxdEJfMWd1VzF4WDVhNEJRS3JEVFhHWEhkNDJycjg2WjNVZTV2cllkY0hhMENB?oc=5)
-
-2026-11-24
-
-Source: [WEB.DE](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbzdNMUcyUGdjTWpRYThzLUNmRG13c19aUU51dmJvU25sTTVjX3hEN2NqN2NNZ0xuaG84ZlF4c1NFd3NSNzdkaUF2Um1STnROekFlWE1SZ21VRjFrbU9laEpWMVM4VTlpZzNIRGxxdEJfMWd1VzF4WDVhNEJRS3JEVFhHWEhkNDJycjg2WjNVZTV2cllkY0hhMENB?oc=5)
-
----
-
-### [Scientists discover a new type of depression that common antidepressants struggle to treat](https://news.google.com/rss/articles/CBMib0FVX3lxTE9xaTBnMVRZTHhvNy0xREtKQlU1ajJVaVhJSHkxZDNKWnhaS3VYa0pQb01vMlJXczJ1aHhmeFY5clRCWmVXZ2dmNWVWWUhNdlo2SUFjZFRiM0FpS0VYdkZoZXpvMnE4cncxSHNPeHpGaw?oc=5)
-
-2026-11-24
-
-Source: [ScienceDaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9xaTBnMVRZTHhvNy0xREtKQlU1ajJVaVhJSHkxZDNKWnhaS3VYa0pQb01vMlJXczJ1aHhmeFY5clRCWmVXZ2dmNWVWWUhNdlo2SUFjZFRiM0FpS0VYdkZoZXpvMnE4cncxSHNPeHpGaw?oc=5)
-
----
-
-### [Neue Forschungsergebnisse könnten zirkadianen Subtyp der Depression stützen – News - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUW5qeTAtM3lMWGdqWEtUdnlHeGFUOFQxeTVsSFdlTXAwOHdGZTlSdmh5MGtsb3UtZ2xyVE5UVzh0T3ZUQU1LQ2o3c19PZFl3NjByVmdqcEhUOGlLbWRLM2I2Qk9sUFlvblVNSmV6YzdQcjFxLTBVWklaY0tuSkxjcWh2c2tmZzFPNWk5STM1SW9ZWmlWd1JXZjFwWXJfRDBHUGt5RDFWTy1OVHhTZk1FNDBNZ3lKSEt0YXVGSUJkRWNJdFBhV29jcHJ5UDZWQUQwb0Fmc29rOF9Pb3FB?oc=5)
-
-2026-11-24
-
-Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUW5qeTAtM3lMWGdqWEtUdnlHeGFUOFQxeTVsSFdlTXAwOHdGZTlSdmh5MGtsb3UtZ2xyVE5UVzh0T3ZUQU1LQ2o3c19PZFl3NjByVmdqcEhUOGlLbWRLM2I2Qk9sUFlvblVNSmV6YzdQcjFxLTBVWklaY0tuSkxjcWh2c2tmZzFPNWk5STM1SW9ZWmlWd1JXZjFwWXJfRDBHUGt5RDFWTy1OVHhTZk1FNDBNZ3lKSEt0YXVGSUJkRWNJdFBhV29jcHJ5UDZWQUQwb0Fmc29rOF9Pb3FB?oc=5)
 
 ---
 

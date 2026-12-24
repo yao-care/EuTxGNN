@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Bezlotoxumab. 10 predicted indications."
 permalink: /news/bezlotoxumab/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
 # Bezlotoxumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Bezlotoxumab?">
-<strong>Bezlotoxumab</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Bezlotoxumab</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,33 @@ This page combines the AI-predicted indications for Bezlotoxumab with the latest
 <p><a href="{{ '/drugs/bezlotoxumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Joanne Young has bravely spoken about the moment she became pregnant and miscarried after being raped by a stranger, as her husband watched.
+
+Men raped and sexually assaulted Joanne while she was unconscious as her husband “stood by recording, directing”.
+
+As her ex-husband was jailed for a minimum of 25 years yesterday, the court heard how Joanne had an ectopic pregnancy by one of her rapists in 2017. 
+
+Addressing her ectopic pregnancy in her statement outside court, Joanne Young said: “I became pregnant during the years of abuse, and I miscarried.
+
+“The investigation found messages stating that the pregnancy was the result of one of the rapes.
+
+“The men deliberately used no protection and my ex husband’s own messages show he found the thought of a pregnancy from rape exciting.
+
+“It was one of the most painful times of my life and I am heartbroken.
+
+“My children live with this, too. Philip Young put them at risk, bringing other men into the house whilst they slept.
+
+“When my eldest ch](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWnM3UU4wRTV1YnJaY05GZ09PdHctODJ4WTBxYTBTZm5VNVRtU0dxU2plSWNBd3FaTG8teHVrVm82NnUwSVQ4NzJ3SzEwLTZkQ2dBbk5NNDFqYnZkREVTMHVnT1ZxdkRQeEZSbTVsQXRnY3VXYWxCYnhobkRBMUE4UW9RdHdZNDBvSS1hbEl2cTZ6M1VLaThwVC1aaFZrbTZMaDBPeGRpVE9yV2V2bHFvUVZKVXFOb3FFSXJYTEQ1c04xbDZ1cmlObE1ORnYtcm1rNDduTWRDM1p0RmFubXNKakU1RGpteWM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ectopic pregnancy</span>
+
+<span class="news-basis">Link: “ectopic pregnancy” → predicted indication “tubal pregnancy” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWnM3UU4wRTV1YnJaY05GZ09PdHctODJ4WTBxYTBTZm5VNVRtU0dxU2plSWNBd3FaTG8teHVrVm82NnUwSVQ4NzJ3SzEwLTZkQ2dBbk5NNDFqYnZkREVTMHVnT1ZxdkRQeEZSbTVsQXRnY3VXYWxCYnhobkRBMUE4UW9RdHdZNDBvSS1hbEl2cTZ6M1VLaThwVC1aaFZrbTZMaDBPeGRpVE9yV2V2bHFvUVZKVXFOb3FFSXJYTEQ1c04xbDZ1cmlObE1ORnYtcm1rNDduTWRDM1p0RmFubXNKakU1RGpteWM?oc=5)
+
+---
 
 ### [Study using abortion drug as birth control halted for 'ectopic pregnancy' concerns - Live Action](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNamt1YWI0dkFCT0lnODFlMHBldjNEUkFMckJocUphZ0luQ195SE5hcS1OYTQ0a09tNTI2ajNCY2RBNm11Sk01Snk0cXllY1k0OXJNcUlTNzdRbVZYdW16SllJSmcya3BVYk5mZ3YwV3ZlQUFjSFJ4Q3J3c2RUd0NEWXoxV1UxdGJKZjM0?oc=5)
 

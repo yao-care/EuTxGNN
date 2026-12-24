@@ -43,13 +43,13 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 
 ## Related News (50)
 
-### [I thought I'd had an allergic reaction to an éclair - but common daily medication had triggered a stroke at 21](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWEg3VmJoUFFVRW02QzZVTzdTc3ZhRVdGYjJKMnFzbEFNY1JfbF8tcUZJUWFvU2M5R3oyLVJZdDlWel9NbEsxczM4Z0FJbW15VWg3aFctc3IxOUk1dHQxcmVjWDVrZG5NU2FuUnBXSGJ4dkQyUkJxTXNyaDZxdWdRcVBnRTBFZjV4?oc=5)
+### [I thought I'd had an allergic reaction to an éclair - but common daily medication had triggered a stroke at 21 - The Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxOT3Yxb1FZN3lqODAzUWhpbERyVDJJOGhTdXJRVGRQOHVhS1RBaXk4SkhJaFB1Zk93LVBISG03UF84aVN2eDZtR1Z6QVp2c1pvMXhSRThBYW5zQW91MTdXdXM1U0VNMlhfbFQ3aUFlbktDTGVWeUU4WldKdHRLS3Vzd1paN3dEc1hjWFE?oc=5)
 
 2026-12-23 <span class="news-indication-tag">stroke</span>
 
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
-Source: [www.the-sun.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWEg3VmJoUFFVRW02QzZVTzdTc3ZhRVdGYjJKMnFzbEFNY1JfbF8tcUZJUWFvU2M5R3oyLVJZdDlWel9NbEsxczM4Z0FJbW15VWg3aFctc3IxOUk1dHQxcmVjWDVrZG5NU2FuUnBXSGJ4dkQyUkJxTXNyaDZxdWdRcVBnRTBFZjV4?oc=5) · [The Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxOT3Yxb1FZN3lqODAzUWhpbERyVDJJOGhTdXJRVGRQOHVhS1RBaXk4SkhJaFB1Zk93LVBISG03UF84aVN2eDZtR1Z6QVp2c1pvMXhSRThBYW5zQW91MTdXdXM1U0VNMlhfbFQ3aUFlbktDTGVWeUU4WldKdHRLS3Vzd1paN3dEc1hjWFE?oc=5)
+Source: [The Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxOT3Yxb1FZN3lqODAzUWhpbERyVDJJOGhTdXJRVGRQOHVhS1RBaXk4SkhJaFB1Zk93LVBISG03UF84aVN2eDZtR1Z6QVp2c1pvMXhSRThBYW5zQW91MTdXdXM1U0VNMlhfbFQ3aUFlbktDTGVWeUU4WldKdHRLS3Vzd1paN3dEc1hjWFE?oc=5)
 
 ---
 
