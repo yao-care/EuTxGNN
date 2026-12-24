@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Rivastigmine. 1 predicted indications."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Rivastigmine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Rivastigmine?">
-<strong>Rivastigmine</strong> currently has <strong>29 news articles</strong>, with 1 predicted indications.
+<strong>Rivastigmine</strong> currently has <strong>31 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,37 @@ This page combines the AI-predicted indications for Rivastigmine with the latest
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (31)
+
+### [Statins linked to lower glaucoma risk and less treatment escalation - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHNZTFNfV1hRNGNqZ1YtQk1hX2tmZTNWZHhJSWtRamc2NXNpWVF3NXcxYlU5SS0yME5mN3QwQi02M0ZudXdGOGEyNzJYamlRb1BORW8xNExTRU81M1k1YnJXQ2J1SHMtLWdzVUw1TVh6SEpoWU81Zm1zeXlUbnhERFpWNWhPNGZkekpydDBjR1d3LW5qNXZIU2NpUloydnRRaS1IdHlOWklLcmM?oc=5)
+
+2026-12-23 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHNZTFNfV1hRNGNqZ1YtQk1hX2tmZTNWZHhJSWtRamc2NXNpWVF3NXcxYlU5SS0yME5mN3QwQi02M0ZudXdGOGEyNzJYamlRb1BORW8xNExTRU81M1k1YnJXQ2J1SHMtLWdzVUw1TVh6SEpoWU81Zm1zeXlUbnhERFpWNWhPNGZkekpydDBjR1d3LW5qNXZIU2NpUloydnRRaS1IdHlOWklLcmM?oc=5)
+
+---
+
+### [Glaucoma Severity Linked to Eye-Movement Pressure Changes](https://news.google.com/rss/articles/CBMiigFBVV95cUxNY09rSlhtWmgzTFRKS3Znc2t2ZFJnclV6LVpISE43M2E4YlpkNFVlczRJOTF5WVNCWXRsVTRCeGFaVHFraHZsWms1VG5DLTRrTGx4WFhYVkZscVhFTHpfTVdyZ0x1TXdYa294OGRNaEc2cEtLLU5xUkRQbHlkckJ1OGJiOEwzZ2FNS2c?oc=5)
+
+2026-12-22 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxNY09rSlhtWmgzTFRKS3Znc2t2ZFJnclV6LVpISE43M2E4YlpkNFVlczRJOTF5WVNCWXRsVTRCeGFaVHFraHZsWms1VG5DLTRrTGx4WFhYVkZscVhFTHpfTVdyZ0x1TXdYa294OGRNaEc2cEtLLU5xUkRQbHlkckJ1OGJiOEwzZ2FNS2c?oc=5)
+
+---
+
+### [Bausch + Lomb Receives FDA Clearance for Elios System for Implant-Free Glaucoma Intervention](https://news.google.com/rss/articles/CBMitwFBVV95cUxOckUwTUNSelBTZGdNOXA0VFZLRnY0WmQya0lrUVhFTFY5dWhaRkFXU2kyREhiOFotUGJPZWFNWFdOdWE2WjRwZXlnS2U1N2ZRYU1ySzNHVGlScGZETGxJZXp5TkhsMU9KNnJQUFY2M3F0bHBZRHB0V1ZIcGRxTHJIcFJFTjBYdUR3WFZ4M3BQU0JHRkRuOU9EU3IteHBBYjBoVjJERmVBc2NucDF1ZHJtRjI1ams2eWc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Eyewire+](https://news.google.com/rss/articles/CBMitwFBVV95cUxOckUwTUNSelBTZGdNOXA0VFZLRnY0WmQya0lrUVhFTFY5dWhaRkFXU2kyREhiOFotUGJPZWFNWFdOdWE2WjRwZXlnS2U1N2ZRYU1ySzNHVGlScGZETGxJZXp5TkhsMU9KNnJQUFY2M3F0bHBZRHB0V1ZIcGRxTHJIcFJFTjBYdUR3WFZ4M3BQU0JHRkRuOU9EU3IteHBBYjBoVjJERmVBc2NucDF1ZHJtRjI1ams2eWc?oc=5)
+
+---
 
 ### [The Early Signs of Glaucoma May be Hard to Notice](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdTU0Qk1FSUZ3Z21vMHZ4Wml6ZnJhazFMaUt4aGdwU3pzLXNBN3NkX1cxUkgzVGd1LWlyb0RYdUl2SXg4ckpFXy1nbVViaklOUzFSTFFVQkRaVmFnckRyd2owSjhEOGFJazFIbndHOURYY3BFMVp6UFROeFJsdEdVclZReDU5anphWWFLZkIwM0FpQQ?oc=5)
 
@@ -42,16 +72,6 @@ This page combines the AI-predicted indications for Rivastigmine with the latest
 <span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
 
 Source: [NewYork-Presbyterian](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdTU0Qk1FSUZ3Z21vMHZ4Wml6ZnJhazFMaUt4aGdwU3pzLXNBN3NkX1cxUkgzVGd1LWlyb0RYdUl2SXg4ckpFXy1nbVViaklOUzFSTFFVQkRaVmFnckRyd2owSjhEOGFJazFIbndHOURYY3BFMVp6UFROeFJsdEdVclZReDU5anphWWFLZkIwM0FpQQ?oc=5)
-
----
-
-### [Bausch + Lomb Receives FDA Clearance for Elios System for Implant-Free Glaucoma Intervention](https://news.google.com/rss/articles/CBMitwFBVV95cUxOckUwTUNSelBTZGdNOXA0VFZLRnY0WmQya0lrUVhFTFY5dWhaRkFXU2kyREhiOFotUGJPZWFNWFdOdWE2WjRwZXlnS2U1N2ZRYU1ySzNHVGlScGZETGxJZXp5TkhsMU9KNnJQUFY2M3F0bHBZRHB0V1ZIcGRxTHJIcFJFTjBYdUR3WFZ4M3BQU0JHRkRuOU9EU3IteHBBYjBoVjJERmVBc2NucDF1ZHJtRjI1ams2eWc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
-
-Source: [Eyewire+](https://news.google.com/rss/articles/CBMitwFBVV95cUxOckUwTUNSelBTZGdNOXA0VFZLRnY0WmQya0lrUVhFTFY5dWhaRkFXU2kyREhiOFotUGJPZWFNWFdOdWE2WjRwZXlnS2U1N2ZRYU1ySzNHVGlScGZETGxJZXp5TkhsMU9KNnJQUFY2M3F0bHBZRHB0V1ZIcGRxTHJIcFJFTjBYdUR3WFZ4M3BQU0JHRkRuOU9EU3IteHBBYjBoVjJERmVBc2NucDF1ZHJtRjI1ams2eWc?oc=5)
 
 ---
 

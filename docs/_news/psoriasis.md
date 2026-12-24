@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about Schuppenflechte (psoriasis). 21 articles, 5 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Schuppenflechte (psoriasis) News
@@ -42,6 +42,14 @@ This page brings together the latest health news about “Schuppenflechte” and
 </div>
 
 ## Related News (21)
+
+### [Ekzem und Psoriasis: Wo Gedächtniszellen in der Haut überdauern - Biermann Medizin](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOHVUV1FQNlBzOU5oaUtfOVltYlNYeGJ1cnBjbWhJV2pRZ005bHZFdkpsNkxWbElqU1JSN196b2loSExmbjJ1SjlNdC1FX28xOWgxWWpvdm5Pdy1IUEl6ZkotQTdfLW91Y0IwVVZHcmpCbzYxeEdjU1p4RjdBeDNQcjNoVXVWVGNEaE1yMm1Ga1RvUzk0RWFvcw?oc=5)
+
+2026-12-23
+
+Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOHVUV1FQNlBzOU5oaUtfOVltYlNYeGJ1cnBjbWhJV2pRZ005bHZFdkpsNkxWbElqU1JSN196b2loSExmbjJ1SjlNdC1FX28xOWgxWWpvdm5Pdy1IUEl6ZkotQTdfLW91Y0IwVVZHcmpCbzYxeEdjU1p4RjdBeDNQcjNoVXVWVGNEaE1yMm1Ga1RvUzk0RWFvcw?oc=5)
+
+---
 
 ### [Arcutis Submits Supplemental New Drug Application to the FDA for ZORYVE® (roflumilast) Foam 0.3% to Expand Indication for Treatment of Plaque Psoriasis of the Scalp and Body for Children Down to 2 Years of Age - The Manila Times](https://news.google.com/rss/articles/CBMijwNBVV95cUxNSl9JQ01JVXd0dG53YXZhbXpOR1ViV3lzZC1JZnpza2ZJNTdVWC1xekZDR1JWQ0ZVVUQtdHZGNDVoTlN0TFd1SzRNcnV6RWxJNHh0eVNheHJCbS05U2I2MFNnaG1pZE1XNEM2OENvMnhDUTByeGswa2sxM013aHhYWnVxWVF0dVdBTGJZRy0wSVliaFd1YmVTTnY2c2s2WTdJeGJiaFduNzhrZTVFcW5WUlZTRDdja2hYbnBna3RIMFZJZ3RCV1JvV3dUR3pncGtOUm5PSDRJTjMyaTBxU2N1cUZVQmNHRW1sMC1lbTgtQnl4RGprZXdKelk3OGNsWHRjX1ZId0NvRGlmSlpMb1l6UEVtQWtQN0xCUGNsYWZMZ0dXUmljNTdSSmF0TG4zSkVFS3RiRXp3Q2QwNVRWQWxTQzd4amlXYWFBVWMxWGFZdktCOXVfdF9IMTJaQjJhNm5PbjVhN192XzF0Vy1mcW05NVlIc3RoZE5BZTExV1ZtTXEzcF9tMk53VUlCclpBQVHSAZQDQVVfeXFMTjFiUmJDSWxVRW1oZzF5ZmNiWVU1VmxWdnRYUW8wdUFuOVJZQ3ZVQUFsOF8tMDBPY1F2U3hQeHRFSWhtNEVzV0I2NmR5ZTVLTllfdUVyLWFibDJxWWZZZDNndXp5Yjc1WDQ2N09KOXl2c0R2NlhIVFBFbjJqMTVxd3dacVNISGF6X2VRZzBLVGRtSEhUM2E0eGRSN1hBUTNWZmhTeWdQeVVpTjlWSWc5bjEzbnU4TFFCVlpwSXdNaEhwUXVsN2FILThDelpJMGt3U3FITmRfVWZ5dURjQUJJalZvZldENG1ieDAwazRob21BQVRNWG9nRTZMaF9tNlN1ZFEyOTZpM19FbmFSMmd5cUpIU2dON2diMjdxcWx3RzR3bUx3SXk4WDRIVHk5SGxjT2RYTTBtekhRQy1KVXphdGo1ZEZLMmlSVjVOVjlWU1FJOVN5S3Rob1BjWUJvMjhjYnBicV9PTWVLdVZta2RvN0RmZ1BCYXp1Y2c1Q0EtUkhhY2xpQXJhbmdDd004UndiMi1CQW4?oc=5)
 
@@ -200,14 +208,6 @@ Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMie0FVX3lxTE9U
 2026-11-24
 
 Source: [EFE Salud](https://news.google.com/rss/articles/CBMickFVX3lxTE1MVWxTVDIwbUJFYTg4YnpaTk9YbTYycGdWOUJYc2RMMU81RDY5cEM5TlgydXJ0ejNWZklvQnRMRlE1NTcwQ2k4U0lTU2hPZE1BSFpKVXQyb2tQYUNXZjJZWHpQNEhFcDFuV3pLT2NuVG9CUQ?oc=5)
-
----
-
-### [Psoriasis-Arthritis bei Übergewicht: Ixekizumab plus Tirzepatid offenbar effizienter als Ixekizumab allein - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMilgJBVV95cUxQMTU5ajJSVm1nVERlTTNhbWJId1FIT0NjM0pSNlFhZDVjNTVFSDM4Z3pfUmwxQ1VLZTdNNUJoQU1tZFY0LXhOZFJpVmo2ak4yRTJsZ0dxQzZId2w3Sm5JQW1Oc0gyV0Ffb3o0U3NibWppajd6bEd5T2tLNG5PNzZrUjcxMTMySlhPT2p3ZHphbXp2SlloV1ZOOUZBVHlGX1dJMHc2UVRGcTlxY3JNN1NHSWZTZ2ZQb3Z3QnFiVW1xYWZPb0xDVm1icG5ZdEM3N19NdGpCUE5tclZ5alBxS3JMck5hQTY0aUdVRkMzVHI0OXIwa3dpSFBES0RzQjZnWG92Si1WcGZaWnA4dk11SHE1Tm5BX21lZw?oc=5)
-
-2026-11-23
-
-Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMilgJBVV95cUxQMTU5ajJSVm1nVERlTTNhbWJId1FIT0NjM0pSNlFhZDVjNTVFSDM4Z3pfUmwxQ1VLZTdNNUJoQU1tZFY0LXhOZFJpVmo2ak4yRTJsZ0dxQzZId2w3Sm5JQW1Oc0gyV0Ffb3o0U3NibWppajd6bEd5T2tLNG5PNzZrUjcxMTMySlhPT2p3ZHphbXp2SlloV1ZOOUZBVHlGX1dJMHc2UVRGcTlxY3JNN1NHSWZTZ2ZQb3Z3QnFiVW1xYWZPb0xDVm1icG5ZdEM3N19NdGpCUE5tclZ5alBxS3JMck5hQTY0aUdVRkMzVHI0OXIwa3dpSFBES0RzQjZnWG92Si1WcGZaWnA4dk11SHE1Tm5BX21lZw?oc=5)
 
 ---
 

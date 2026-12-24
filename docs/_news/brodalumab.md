@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Brodalumab. 10 predicted indications."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Brodalumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Brodalumab?">
-<strong>Brodalumab</strong> currently has <strong>47 news articles</strong>, with 10 predicted indications.
+<strong>Brodalumab</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li>strongyloidiasis</li>
+<li class="indication-matched">strongyloidiasis<span class="indication-tag">📰 Strongyloides</span></li>
 <li class="indication-matched">eye disease<span class="indication-tag">📰 eye conditions</span></li>
 <li class="indication-matched">vitamin deficiency disorder<span class="indication-tag">📰 vitamin deficiency</span></li>
 <li>von Hippel anomaly</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (48)
+
+### [Ekzem und Psoriasis: Wo Gedächtniszellen in der Haut überdauern - Biermann Medizin](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOHVUV1FQNlBzOU5oaUtfOVltYlNYeGJ1cnBjbWhJV2pRZ005bHZFdkpsNkxWbElqU1JSN196b2loSExmbjJ1SjlNdC1FX28xOWgxWWpvdm5Pdy1IUEl6ZkotQTdfLW91Y0IwVVZHcmpCbzYxeEdjU1p4RjdBeDNQcjNoVXVWVGNEaE1yMm1Ga1RvUzk0RWFvcw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOHVUV1FQNlBzOU5oaUtfOVltYlNYeGJ1cnBjbWhJV2pRZ005bHZFdkpsNkxWbElqU1JSN196b2loSExmbjJ1SjlNdC1FX28xOWgxWWpvdm5Pdy1IUEl6ZkotQTdfLW91Y0IwVVZHcmpCbzYxeEdjU1p4RjdBeDNQcjNoVXVWVGNEaE1yMm1Ga1RvUzk0RWFvcw?oc=5)
+
+---
 
 ### [Arcutis Submits Supplemental New Drug Application to the FDA for ZORYVE® (roflumilast) Foam 0.3% to Expand Indication for Treatment of Plaque Psoriasis of the Scalp and Body for Children Down to 2 Years of Age - The Manila Times](https://news.google.com/rss/articles/CBMijwNBVV95cUxNSl9JQ01JVXd0dG53YXZhbXpOR1ViV3lzZC1JZnpza2ZJNTdVWC1xekZDR1JWQ0ZVVUQtdHZGNDVoTlN0TFd1SzRNcnV6RWxJNHh0eVNheHJCbS05U2I2MFNnaG1pZE1XNEM2OENvMnhDUTByeGswa2sxM013aHhYWnVxWVF0dVdBTGJZRy0wSVliaFd1YmVTTnY2c2s2WTdJeGJiaFduNzhrZTVFcW5WUlZTRDdja2hYbnBna3RIMFZJZ3RCV1JvV3dUR3pncGtOUm5PSDRJTjMyaTBxU2N1cUZVQmNHRW1sMC1lbTgtQnl4RGprZXdKelk3OGNsWHRjX1ZId0NvRGlmSlpMb1l6UEVtQWtQN0xCUGNsYWZMZ0dXUmljNTdSSmF0TG4zSkVFS3RiRXp3Q2QwNVRWQWxTQzd4amlXYWFBVWMxWGFZdktCOXVfdF9IMTJaQjJhNm5PbjVhN192XzF0Vy1mcW05NVlIc3RoZE5BZTExV1ZtTXEzcF9tMk53VUlCclpBQVHSAZQDQVVfeXFMTjFiUmJDSWxVRW1oZzF5ZmNiWVU1VmxWdnRYUW8wdUFuOVJZQ3ZVQUFsOF8tMDBPY1F2U3hQeHRFSWhtNEVzV0I2NmR5ZTVLTllfdUVyLWFibDJxWWZZZDNndXp5Yjc1WDQ2N09KOXl2c0R2NlhIVFBFbjJqMTVxd3dacVNISGF6X2VRZzBLVGRtSEhUM2E0eGRSN1hBUTNWZmhTeWdQeVVpTjlWSWc5bjEzbnU4TFFCVlpwSXdNaEhwUXVsN2FILThDelpJMGt3U3FITmRfVWZ5dURjQUJJalZvZldENG1ieDAwazRob21BQVRNWG9nRTZMaF9tNlN1ZFEyOTZpM19FbmFSMmd5cUpIU2dON2diMjdxcWx3RzR3bUx3SXk4WDRIVHk5SGxjT2RYTTBtekhRQy1KVXphdGo1ZEZLMmlSVjVOVjlWU1FJOVN5S3Rob1BjWUJvMjhjYnBicV9PTWVLdVZta2RvN0RmZ1BCYXp1Y2c1Q0EtUkhhY2xpQXJhbmdDd004UndiMi1CQW4?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
 Source: [The Manila Times](https://news.google.com/rss/articles/CBMijwNBVV95cUxNSl9JQ01JVXd0dG53YXZhbXpOR1ViV3lzZC1JZnpza2ZJNTdVWC1xekZDR1JWQ0ZVVUQtdHZGNDVoTlN0TFd1SzRNcnV6RWxJNHh0eVNheHJCbS05U2I2MFNnaG1pZE1XNEM2OENvMnhDUTByeGswa2sxM013aHhYWnVxWVF0dVdBTGJZRy0wSVliaFd1YmVTTnY2c2s2WTdJeGJiaFduNzhrZTVFcW5WUlZTRDdja2hYbnBna3RIMFZJZ3RCV1JvV3dUR3pncGtOUm5PSDRJTjMyaTBxU2N1cUZVQmNHRW1sMC1lbTgtQnl4RGprZXdKelk3OGNsWHRjX1ZId0NvRGlmSlpMb1l6UEVtQWtQN0xCUGNsYWZMZ0dXUmljNTdSSmF0TG4zSkVFS3RiRXp3Q2QwNVRWQWxTQzd4amlXYWFBVWMxWGFZdktCOXVfdF9IMTJaQjJhNm5PbjVhN192XzF0Vy1mcW05NVlIc3RoZE5BZTExV1ZtTXEzcF9tMk53VUlCclpBQVHSAZQDQVVfeXFMTjFiUmJDSWxVRW1oZzF5ZmNiWVU1VmxWdnRYUW8wdUFuOVJZQ3ZVQUFsOF8tMDBPY1F2U3hQeHRFSWhtNEVzV0I2NmR5ZTVLTllfdUVyLWFibDJxWWZZZDNndXp5Yjc1WDQ2N09KOXl2c0R2NlhIVFBFbjJqMTVxd3dacVNISGF6X2VRZzBLVGRtSEhUM2E0eGRSN1hBUTNWZmhTeWdQeVVpTjlWSWc5bjEzbnU4TFFCVlpwSXdNaEhwUXVsN2FILThDelpJMGt3U3FITmRfVWZ5dURjQUJJalZvZldENG1ieDAwazRob21BQVRNWG9nRTZMaF9tNlN1ZFEyOTZpM19FbmFSMmd5cUpIU2dON2diMjdxcWx3RzR3bUx3SXk4WDRIVHk5SGxjT2RYTTBtekhRQy1KVXphdGo1ZEZLMmlSVjVOVjlWU1FJOVN5S3Rob1BjWUJvMjhjYnBicV9PTWVLdVZta2RvN0RmZ1BCYXp1Y2c1Q0EtUkhhY2xpQXJhbmdDd004UndiMi1CQW4?oc=5)
+
+---
+
+### [Warning: There is a risk of lifelong infection with Strongyloides worms.](https://news.google.com/rss/articles/CBMikgFBVV95cUxORGhNaXJGR2h1N251dFBmOWZRSmRLT2pWMzdLbjZLRm9HbGVPRl93VmxlYWdDU1dMbXNQdHVOdURxcDJRdlNLaElMZUpqVHh0T041QjdXaEVJbEpraFhMd092dTVfQllCOGZoYkc2YVNxMDBIa3ZMQV9nTWI3d2Nka1FGcnhvT3FSZGw1eVVZM2VuZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Strongyloides</span>
+
+<span class="news-basis">Link: “Strongyloides” → predicted indication “strongyloidiasis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxORGhNaXJGR2h1N251dFBmOWZRSmRLT2pWMzdLbjZLRm9HbGVPRl93VmxlYWdDU1dMbXNQdHVOdURxcDJRdlNLaElMZUpqVHh0T041QjdXaEVJbEpraFhMd092dTVfQllCOGZoYkc2YVNxMDBIa3ZMQV9nTWI3d2Nka1FGcnhvT3FSZGw1eVVZM2VuZw?oc=5)
 
 ---
 
@@ -501,16 +521,6 @@ Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMie0FVX3lxTE9U
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
 Source: [EFE Salud](https://news.google.com/rss/articles/CBMickFVX3lxTE1MVWxTVDIwbUJFYTg4YnpaTk9YbTYycGdWOUJYc2RMMU81RDY5cEM5TlgydXJ0ejNWZklvQnRMRlE1NTcwQ2k4U0lTU2hPZE1BSFpKVXQyb2tQYUNXZjJZWHpQNEhFcDFuV3pLT2NuVG9CUQ?oc=5)
-
----
-
-### [Psoriasis-Arthritis bei Übergewicht: Ixekizumab plus Tirzepatid offenbar effizienter als Ixekizumab allein - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMilgJBVV95cUxQMTU5ajJSVm1nVERlTTNhbWJId1FIT0NjM0pSNlFhZDVjNTVFSDM4Z3pfUmwxQ1VLZTdNNUJoQU1tZFY0LXhOZFJpVmo2ak4yRTJsZ0dxQzZId2w3Sm5JQW1Oc0gyV0Ffb3o0U3NibWppajd6bEd5T2tLNG5PNzZrUjcxMTMySlhPT2p3ZHphbXp2SlloV1ZOOUZBVHlGX1dJMHc2UVRGcTlxY3JNN1NHSWZTZ2ZQb3Z3QnFiVW1xYWZPb0xDVm1icG5ZdEM3N19NdGpCUE5tclZ5alBxS3JMck5hQTY0aUdVRkMzVHI0OXIwa3dpSFBES0RzQjZnWG92Si1WcGZaWnA4dk11SHE1Tm5BX21lZw?oc=5)
-
-2026-11-23 <span class="news-drug-tag">Ixekizumab</span> <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMilgJBVV95cUxQMTU5ajJSVm1nVERlTTNhbWJId1FIT0NjM0pSNlFhZDVjNTVFSDM4Z3pfUmwxQ1VLZTdNNUJoQU1tZFY0LXhOZFJpVmo2ak4yRTJsZ0dxQzZId2w3Sm5JQW1Oc0gyV0Ffb3o0U3NibWppajd6bEd5T2tLNG5PNzZrUjcxMTMySlhPT2p3ZHphbXp2SlloV1ZOOUZBVHlGX1dJMHc2UVRGcTlxY3JNN1NHSWZTZ2ZQb3Z3QnFiVW1xYWZPb0xDVm1icG5ZdEM3N19NdGpCUE5tclZ5alBxS3JMck5hQTY0aUdVRkMzVHI0OXIwa3dpSFBES0RzQjZnWG92Si1WcGZaWnA4dk11SHE1Tm5BX21lZw?oc=5)
 
 ---
 

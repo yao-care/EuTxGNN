@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "anaphylactic shock (anaphylaxis) News"
+title: "severe allergic reaction (anaphylaxis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about anaphylactic shock (anaphylaxis). 16 articles, 3 related drugs."
+description: "Health news about severe allergic reaction (anaphylaxis). 20 articles, 2 related drugs."
 permalink: /news/anaphylaxis/
 last_modified_at: 2026-12-22
 ---
 
-# anaphylactic shock (anaphylaxis) News
+# severe allergic reaction (anaphylaxis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about anaphylactic shock (anaphylaxis)?">
-<strong>anaphylactic shock (anaphylaxis)</strong> currently has <strong>16 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about severe allergic reaction (anaphylaxis)?">
+<strong>severe allergic reaction (anaphylaxis)</strong> currently has <strong>20 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “anaphylactic shock” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “severe allergic reaction” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,13 +31,37 @@ This page brings together the latest health news about “anaphylactic shock” 
 </ul>
 </div>
 
-## Related News (16)
+## Related News (20)
+
+### [Woman suffers severe allergic reaction near Lakeside Drive, Macon MO - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWhYODFFSTNoUHIwMGFVeTY1ZUx6RFRYRlJ0NkZ3dk9kWU91dDdIWXpGZkJlWmRrTFRFamNpa1FYYnZITTU2cjlwaFJ1cTFhOEh3WWV3bF9oaW1BaFQ2Z01pM3Q0djZnX214Q1YxblF6bzFpR3JpMUVYaHduRUJQR1NKQkhJdkk3eVJvd0Z1dVVETk1KUmhJQVBfQmwzaU5sWVZKcnUybUVVNDNUS2tCZ2lMeHA5Sy1CcGgwT3dES0lhUDQ?oc=5)
+
+2026-12-22
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWhYODFFSTNoUHIwMGFVeTY1ZUx6RFRYRlJ0NkZ3dk9kWU91dDdIWXpGZkJlWmRrTFRFamNpa1FYYnZITTU2cjlwaFJ1cTFhOEh3WWV3bF9oaW1BaFQ2Z01pM3Q0djZnX214Q1YxblF6bzFpR3JpMUVYaHduRUJQR1NKQkhJdkk3eVJvd0Z1dVVETk1KUmhJQVBfQmwzaU5sWVZKcnUybUVVNDNUS2tCZ2lMeHA5Sy1CcGgwT3dES0lhUDQ?oc=5)
+
+---
 
 ### [Food Triggers Most Infant and Toddler Anaphylaxis Cases, Usually Requiring One Epinephrine Dose: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbmd6UFhFdTNlOW41WnJ1Z2kyZzdXNVRYT2F4YUNPMEdkM0FKSHAxNmFOR3NzQ3owRlZyQ2JJR3d1dUxMU3VTUTRZVXA0YVBsLWdrY1NkMGlVUzkyZUhfNXhSVkFXY3IxN3R0SThiNVk3cHZkRVFfc0w4Z3h3ZGlza1BUcXBFMkwxcGtrTmVrTHgzWkJrVFBpelZqTlR1anllYmFUR3hWZzBMMFJ6SlVfczFpcEt6bURZb095bllRN2ZmVGJDRUpHS1RpLXN2VjJnTkZhWldoLVJxR29TQjMwSGtQdGFKMnNIVlJWWVhNUUV3dC1SSlHSAfsBQVVfeXFMUENmYlc4RkQwQ0J1aWdQcG1zSWtMMFh3M3NzRDA2dVBjc000aWdSZllEWXVqS3RDNHluTHY5cHBpMTVPTUZjaGdGVHRmZ0Z5Y3RSQzJQZmxKWUEzRENENi1NRk9CT0pQVVFzXy10Q0pWZUR1N0ZZWklRVzFPYkpmMmw5eHZobm9MQ3FDX1oyWWZoTFJyc2V2YzhBWjA2Z0g0SWlOSk8tRm9hTno3bmdzNUpmWEFHMUt2cS1xLXk5QWRKUTg1Rk52ZC1zYkwyUlVNOVYyZFRfeXN5SEZYSXJIdUp6OEd5UmxOLUUySHdsMFZwMVhxYjZLS01ESDA?oc=5)
 
 2026-12-21
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbmd6UFhFdTNlOW41WnJ1Z2kyZzdXNVRYT2F4YUNPMEdkM0FKSHAxNmFOR3NzQ3owRlZyQ2JJR3d1dUxMU3VTUTRZVXA0YVBsLWdrY1NkMGlVUzkyZUhfNXhSVkFXY3IxN3R0SThiNVk3cHZkRVFfc0w4Z3h3ZGlza1BUcXBFMkwxcGtrTmVrTHgzWkJrVFBpelZqTlR1anllYmFUR3hWZzBMMFJ6SlVfczFpcEt6bURZb095bllRN2ZmVGJDRUpHS1RpLXN2VjJnTkZhWldoLVJxR29TQjMwSGtQdGFKMnNIVlJWWVhNUUV3dC1SSlHSAfsBQVVfeXFMUENmYlc4RkQwQ0J1aWdQcG1zSWtMMFh3M3NzRDA2dVBjc000aWdSZllEWXVqS3RDNHluTHY5cHBpMTVPTUZjaGdGVHRmZ0Z5Y3RSQzJQZmxKWUEzRENENi1NRk9CT0pQVVFzXy10Q0pWZUR1N0ZZWklRVzFPYkpmMmw5eHZobm9MQ3FDX1oyWWZoTFJyc2V2YzhBWjA2Z0g0SWlOSk8tRm9hTno3bmdzNUpmWEFHMUt2cS1xLXk5QWRKUTg1Rk52ZC1zYkwyUlVNOVYyZFRfeXN5SEZYSXJIdUp6OEd5UmxOLUUySHdsMFZwMVhxYjZLS01ESDA?oc=5)
+
+---
+
+### [Person has severe allergic reaction in Cupertino, Cupertino CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLUJUTnRmaFUzQ3l3SGloWkQzZHMtMjZPYTJVd2lzbDRDeXAweGFubGh6Y1pHWDl6OEVhWkxCSkZvckFpcGhVOGc1S05JRzE2MmhLeEYycUFiV1JDcFVKQzlFVk5xX2N0R1o4a0lzLTBSZkMzLU8xcm9hZ3pTRjFsbGpuLUdZc3NMTFlmMkVtVVJMUVVDcEVBd3Fzc2hwcng2WHBvWnAwb0sxYml4YVJLVm5vWk1yRG00TUFaeU00RmFwTGNzZ2RnNzNpNndzVWl6LTBJ?oc=5)
+
+2026-12-21
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLUJUTnRmaFUzQ3l3SGloWkQzZHMtMjZPYTJVd2lzbDRDeXAweGFubGh6Y1pHWDl6OEVhWkxCSkZvckFpcGhVOGc1S05JRzE2MmhLeEYycUFiV1JDcFVKQzlFVk5xX2N0R1o4a0lzLTBSZkMzLU8xcm9hZ3pTRjFsbGpuLUdZc3NMTFlmMkVtVVJMUVVDcEVBd3Fzc2hwcng2WHBvWnAwb0sxYml4YVJLVm5vWk1yRG00TUFaeU00RmFwTGNzZ2RnNzNpNndzVWl6LTBJ?oc=5)
+
+---
+
+### [Person has severe allergic reaction at Groton apartment, Groton CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQTRUWWFwNWQzdjZLMTQ5Z0NvYlhIS21qMHVZQlJ3QmdIX09BbU9fUE1pUkhjSGdzUzdHOXJuY252NmpwbjlodnlFZkxhQ29adkdOQklOMzB1SHByUTBDWkJtNlNqbGFtTjNnMVd1MDJaN2RTcERIODJ3dC11TU5mTWJadEtidXhIVEZfUWlWODdQeFZmQUlfeC03SjAzRTVlbkFGRnBaR3VKb0lWdGN6WW1SZXJsa3UyS1FEclltVzU?oc=5)
+
+2026-12-20
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQTRUWWFwNWQzdjZLMTQ5Z0NvYlhIS21qMHVZQlJ3QmdIX09BbU9fUE1pUkhjSGdzUzdHOXJuY252NmpwbjlodnlFZkxhQ29adkdOQklOMzB1SHByUTBDWkJtNlNqbGFtTjNnMVd1MDJaN2RTcERIODJ3dC11TU5mTWJadEtidXhIVEZfUWlWODdQeFZmQUlfeC03SjAzRTVlbkFGRnBaR3VKb0lWdGN6WW1SZXJsa3UyS1FEclltVzU?oc=5)
 
 ---
 
@@ -62,6 +86,14 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 2026-12-18
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNSWNmY3JtdUxVcUUycTQ0NlVoN0hvNHpZWlBieDRpNDFHbnhHejJ6dncxeDRCWFpOby1GdTlnTmpzdjhEaGRwT3lFVnBiMUNPaUhtaWF1ZFYyZm9qOURDeWk5QmRYcHQ5STJEejBTTlpVNHN5RnVIekVGTTRQNE5Gd1drcDJaN20ya2hHdlhsZi1NM2sxTFQ0YTdKSG9GeTFB?oc=5)
+
+---
+
+### [Patient having severe allergic reaction at East Holmes Road, Memphis TN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzA5UVh5WVByS0hCblF3b3JRQ0dvWGlfLVE3MTFoYldUZU1QcUJ5WFFxMnFrOFVlbVV0bWRYYy1uUThIcWRjZFJoaEplSG9oZFptMlM3MkVFUUZ6bTVUTGMzSjAyUWt0ckdjSmVRSGdwOGFUX1R6LVY0LWVOSlNmbzBGaDFXX0FNWEh4d2N0R3hNcEF6SXVuZ2lYa2wxMUxfeTJBeFdUdmxqUTdJREpMVTdHcFRJbEtHWm5YU3Fid1JtbFc0ZXRV?oc=5)
+
+2026-12-18
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzA5UVh5WVByS0hCblF3b3JRQ0dvWGlfLVE3MTFoYldUZU1QcUJ5WFFxMnFrOFVlbVV0bWRYYy1uUThIcWRjZFJoaEplSG9oZFptMlM3MkVFUUZ6bTVUTGMzSjAyUWt0ckdjSmVRSGdwOGFUX1R6LVY0LWVOSlNmbzBGaDFXX0FNWEh4d2N0R3hNcEF6SXVuZ2lYa2wxMUxfeTJBeFdUdmxqUTdJREpMVTdHcFRJbEtHWm5YU3Fid1JtbFc0ZXRV?oc=5)
 
 ---
 

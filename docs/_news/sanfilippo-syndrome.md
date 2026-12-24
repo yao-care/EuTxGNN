@@ -3,9 +3,9 @@ layout: default
 title: "Sanfilippo (sanfilippo syndrome) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Sanfilippo (sanfilippo syndrome). 24 articles, 2 related drugs."
+description: "Health news about Sanfilippo (sanfilippo syndrome). 25 articles, 2 related drugs."
 permalink: /news/sanfilippo-syndrome/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Sanfilippo (sanfilippo syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Sanfilippo (sanfilippo syndrome)?">
-<strong>Sanfilippo (sanfilippo syndrome)</strong> currently has <strong>24 news articles</strong> and 2 related drugs.
+<strong>Sanfilippo (sanfilippo syndrome)</strong> currently has <strong>25 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “Sanfilippo” and list
 </ul>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [Palos Heights alderman plays Santa for family of boy with Sanfilippo syndrome - Southwest Regional Publishing](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb0dGVURscXpyZzlKYkszSkVpX3dUMXlsclkzR2QtTENwdm5LQzRXT2NIdS1WOTVVV1VxdEF5SFl1OFJWY1d4Y0s5TDFka0NVUTVfNEdTUzVIWlR6NDNtbFhHLWhjNEtCdC1WWW1pQW1yT3p0N09SQ0doQkNMQ2dVNHpLdTNXOHZVZGVuSS0yTzhlUVFhNTFGQjRibE5fa1JSZmpldFNkQnFUaDEtMkh0V0FHejJKQkx6OHpkTDI0WmNlUEk0anVrMg?oc=5)
+
+2026-12-23
+
+Source: [Southwest Regional Publishing](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb0dGVURscXpyZzlKYkszSkVpX3dUMXlsclkzR2QtTENwdm5LQzRXT2NIdS1WOTVVV1VxdEF5SFl1OFJWY1d4Y0s5TDFka0NVUTVfNEdTUzVIWlR6NDNtbFhHLWhjNEtCdC1WWW1pQW1yT3p0N09SQ0doQkNMQ2dVNHpLdTNXOHZVZGVuSS0yTzhlUVFhNTFGQjRibE5fa1JSZmpldFNkQnFUaDEtMkh0V0FHejJKQkx6OHpkTDI0WmNlUEk0anVrMg?oc=5)
+
+---
 
 ### [John B. Sanfilippo & Son, Inc. (JBSS) Stock Forecasts - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaFNKVm9xR01RdkZqb2xPS0JVWjFMQW1tZExyVjJ4NERHMXJwT3QwT0RVWEpFb3NxQ3lkM3Z2VWVCb3FZZnNWSmZpOWNkOFo4aVQtdHNjTjM0Z0xiX2JPRnZhRk9fRzVUWWFmOHhPYjZQeXVwVThoYmk5Mm1UdHBtQnNMYy1VNllNZXJJUmp3MlhMMWs?oc=5)
 

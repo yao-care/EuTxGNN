@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Imipenem. 9 predicted indications."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Imipenem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Imipenem?">
-<strong>Imipenem</strong> currently has <strong>22 news articles</strong>, with 9 predicted indications.
+<strong>Imipenem</strong> currently has <strong>26 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Imipenem with the latest hea
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (26)
+
+### [Verekitug Shows Promise in Treating Chronic Rhinosinusitis With Nasal Polyps, Finds Study - Medical Dialogues](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUUFyTl9SVUZsa0VjVkluRTJEZXA2Vm81YWxjRm41YVlLTmdqaHlDYjJod3Q2UVBqcGpVNWxHcnF5cDlMdXdUaEtTZmtOTmRNT2p6dHBmcDBhV2tSbGVwVWxQT3RpMmp6cGIzQmdRRUE2eTB4S3Y4R2NvdmREbE5OdXFRQnVMVGtqUXhERU9VTzh3dnVrUWRXQTkzcVBaaXBHWEIyYUcwdFphR3J6MmtKUlUwWlBxX0I4dWNtS0pkT0NpZmw2OEh4V0lJMkHSAdIBQVVfeXFMTzFQa3ZqRlFvUmpsRElTRjdZTk1TYlpYUjZBZTZPa3phWmh5U0NHWWN1SzFIS2ljSnNILVRwY05xRGN2UUVjei1UYUFqMkd5eVBObHhJZUMwMGVRS19GdHgwcXR5ZnM2RWVFM1hxVUVRVWV0WDNPaUFBVVp6blI4STFieHBEWjlPQmRBQ3RMd0VJWlBERk5zTEZqQXozWDktUDVzVnJKY3Z1cjlTT0wxMU9DaHdxZ2F1YTNuTjUyQzdXSWxlMEd4WG1lcmd4U3hoQjRR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">chronic rhinosinusitis</span>
+
+<span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUUFyTl9SVUZsa0VjVkluRTJEZXA2Vm81YWxjRm41YVlLTmdqaHlDYjJod3Q2UVBqcGpVNWxHcnF5cDlMdXdUaEtTZmtOTmRNT2p6dHBmcDBhV2tSbGVwVWxQT3RpMmp6cGIzQmdRRUE2eTB4S3Y4R2NvdmREbE5OdXFRQnVMVGtqUXhERU9VTzh3dnVrUWRXQTkzcVBaaXBHWEIyYUcwdFphR3J6MmtKUlUwWlBxX0I4dWNtS0pkT0NpZmw2OEh4V0lJMkHSAdIBQVVfeXFMTzFQa3ZqRlFvUmpsRElTRjdZTk1TYlpYUjZBZTZPa3phWmh5U0NHWWN1SzFIS2ljSnNILVRwY05xRGN2UUVjei1UYUFqMkd5eVBObHhJZUMwMGVRS19GdHgwcXR5ZnM2RWVFM1hxVUVRVWV0WDNPaUFBVVp6blI4STFieHBEWjlPQmRBQ3RMd0VJWlBERk5zTEZqQXozWDktUDVzVnJKY3Z1cjlTT0wxMU9DaHdxZ2F1YTNuTjUyQzdXSWxlMEd4WG1lcmd4U3hoQjRR?oc=5)
+
+---
 
 ### [Doctors warn of the risk of antibiotic abuse when treating sinusitis](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmhfVUN1MnZfWjBJVkh1OEdiSDE1UktoN2VkT3YwUllvN2NXZkg2UndOUllsOUpPRjBpc3Zfbjl5Vm9kWUstWGwtM2Y2YzdjdDZHWkFoUXMwUkFULWFlV1BHdzBqcjdIRDdVeTFYVHNtQW82UVo4bVR2Z3pUbHI1aEp1UUoxOHF6TlNaVGRvVndYUmRJR0dtUmlRYlZLR21nSEc3cUJrWHVySmxLWUdwdmZGNTdXMkU?oc=5)
 
@@ -50,6 +60,26 @@ This page combines the AI-predicted indications for Imipenem with the latest hea
 <span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmhfVUN1MnZfWjBJVkh1OEdiSDE1UktoN2VkT3YwUllvN2NXZkg2UndOUllsOUpPRjBpc3Zfbjl5Vm9kWUstWGwtM2Y2YzdjdDZHWkFoUXMwUkFULWFlV1BHdzBqcjdIRDdVeTFYVHNtQW82UVo4bVR2Z3pUbHI1aEp1UUoxOHF6TlNaVGRvVndYUmRJR0dtUmlRYlZLR21nSEc3cUJrWHVySmxLWUdwdmZGNTdXMkU?oc=5)
+
+---
+
+### [Umar Khalid to get electric kettle, plastic chair in jail after citing sinusitis and neck pain](https://news.google.com/rss/articles/CBMi4wFBVV95cUxORzQwX1c5U08xVEV3a2tvckozYXAzNkVQYmJMTUFUdTNRdXhSZzk0S1VZRExnUUwxVjRpcjNRbGRldVFqSFdkNC02MXFLeWRZWi1GRHBoWkVwV2V6REdfVllUd21CT296UEZwb0Q4T2ZIRUx1cS1OT3hEQmFMU09MOHZ2eEI0MnIzckFMZnJ3SFA1d184X3QxSjdfT3VyellBV2EwMU9iempud1F1MHhlVzVYbk9ycTV1bTc0OEJTNVVSX2N0LXh3dktVNHdDM3JWQXBUYlJoN0tRWjhwR0pUbklQd9IB6AFBVV95cUxNTTY1Rmxrc3JzRDM2S2hUNmN5bHc0WThSWHFHRC16bTV5a2laZlJ1X19GY2doYWhYcDRZSUJWUE9YWHBZMUczN0V2RUJFMEJESTlPdjRnMWszTmVXWmlHQXNhZ0lMaGRrVzZiNWVkM2w0LUhSbFFjVjNqU1FGenFKeWkwS2VsTVJWaGVrd091am9EeFJQbmdXNFZSdVc5dDVvejljaUx2Slo1U0xVX3hWT00yM3huWmVlWHdxa1F6SUh5cGU5dEJROHlRLW5CYlM2MVJtQ2JNbGh1U3BKaVZYYThGN3FfSF91?oc=5)
+
+2026-12-19 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [Moneycontrol.com](https://news.google.com/rss/articles/CBMi4wFBVV95cUxORzQwX1c5U08xVEV3a2tvckozYXAzNkVQYmJMTUFUdTNRdXhSZzk0S1VZRExnUUwxVjRpcjNRbGRldVFqSFdkNC02MXFLeWRZWi1GRHBoWkVwV2V6REdfVllUd21CT296UEZwb0Q4T2ZIRUx1cS1OT3hEQmFMU09MOHZ2eEI0MnIzckFMZnJ3SFA1d184X3QxSjdfT3VyellBV2EwMU9iempud1F1MHhlVzVYbk9ycTV1bTc0OEJTNVVSX2N0LXh3dktVNHdDM3JWQXBUYlJoN0tRWjhwR0pUbklQd9IB6AFBVV95cUxNTTY1Rmxrc3JzRDM2S2hUNmN5bHc0WThSWHFHRC16bTV5a2laZlJ1X19GY2doYWhYcDRZSUJWUE9YWHBZMUczN0V2RUJFMEJESTlPdjRnMWszTmVXWmlHQXNhZ0lMaGRrVzZiNWVkM2w0LUhSbFFjVjNqU1FGenFKeWkwS2VsTVJWaGVrd091am9EeFJQbmdXNFZSdVc5dDVvejljaUx2Slo1U0xVX3hWT00yM3huWmVlWHdxa1F6SUh5cGU5dEJROHlRLW5CYlM2MVJtQ2JNbGh1U3BKaVZYYThGN3FfSF91?oc=5)
+
+---
+
+### [Electric kettle for sinusitis, chair for neck pain: Delhi court grants Umar Khalid’s plea - Telegraph India](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX1Q1U1UxdlA0OXQ0dnFkYUVLVGt6bDVfOWNTRkZkcjFCYUlJYVVCQTBGWkRjTjloek8zcXl4cV92SGF2NDlCanAxdllTejYzVlBvb2NCLWhNTW1VeXo4MTl0dU9VNnRPeURWcUl4NjMzWXNxRUMycFRJZEN5MFFIMkFyRnhsU2NmY0g4Q1VEZUtGYnNwVi1pUXcwUGFJaXRQNXdUQ3FWZWY2YUlva1J3aVJMT0dNSGs3aGFoTXFEZm1JUjcyVHFxbkJLRTljVzVq0gHWAUFVX3lxTE9TUHY3dnBHYWxUb1J2SmpPV3JqcTFpbm5IVThWcUIwQ1Jod2hnTGhobC1vSEZTdVFTWEpodDlpUVRYMUwzS3p1RmE3bm1iMTZXMzNZUVVFMG4zVkNvcXZjUFNQY2t2TW96ZFhnZUVwQTl1aGlrakhzRWdocFBWSS1zZjc2UUU3Ukt0R3ZtVUx4VkxOaHM2UllaTUdQTTRVYWt2RFhtSjlSaWd2MnZXNHF5QnhPUFpsRzdFQU1jcWdlaXgzVDVLUGxKalVzR1pOU3RVaWMyZVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [Telegraph India](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX1Q1U1UxdlA0OXQ0dnFkYUVLVGt6bDVfOWNTRkZkcjFCYUlJYVVCQTBGWkRjTjloek8zcXl4cV92SGF2NDlCanAxdllTejYzVlBvb2NCLWhNTW1VeXo4MTl0dU9VNnRPeURWcUl4NjMzWXNxRUMycFRJZEN5MFFIMkFyRnhsU2NmY0g4Q1VEZUtGYnNwVi1pUXcwUGFJaXRQNXdUQ3FWZWY2YUlva1J3aVJMT0dNSGs3aGFoTXFEZm1JUjcyVHFxbkJLRTljVzVq0gHWAUFVX3lxTE9TUHY3dnBHYWxUb1J2SmpPV3JqcTFpbm5IVThWcUIwQ1Jod2hnTGhobC1vSEZTdVFTWEpodDlpUVRYMUwzS3p1RmE3bm1iMTZXMzNZUVVFMG4zVkNvcXZjUFNQY2t2TW96ZFhnZUVwQTl1aGlrakhzRWdocFBWSS1zZjc2UUU3Ukt0R3ZtVUx4VkxOaHM2UllaTUdQTTRVYWt2RFhtSjlSaWd2MnZXNHF5QnhPUFpsRzdFQU1jcWdlaXgzVDVLUGxKalVzR1pOU3RVaWMyZVE?oc=5)
 
 ---
 
@@ -80,6 +110,16 @@ Source: [New Age BD](https://news.google.com/rss/articles/CBMidkFVX3lxTFAyZFJ6MW
 <span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
 
 Source: [www.marketscreener.com](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYUZodE1ycC1LVkFfQjlkeDNsTl9EcnVTYzU4dnJ5OEo0cVlaUFhJTVpPNTFWOVRqRm50QnZhdE1SSktvWUNYUE52b1BRRDhDcC1hSXNGTVhVQVBkdlRvLS1BVGlWUDNGT3FZLUNuenV4XzhqUGZLaUJRNmJHMm1QT2Q2dFBxbnA3RWEtZjlwbkRaMV80NC14X2NVSDFIZWRvRHRvNkNFaE5RT3FjYkNGckN3eWNLRUdwT2hzelRoNHpfQUJ3dWxVUGZPMThZWi1hRHBnTUFRQTJwV2RTbUxQeXJ0OHBGci1TM1Foei1RWDBPLWNQVzBSMUcxTGlBQzFRemJsNndteDdKczRweUVVSTA3SHZBOWpkdFZJd0RZMHM1X2gwbnJZTkVZalRDRHl0WkN5djY0eW14X0NkYTRiemo3VHA5M3Q0SVpfTWc1TDNudG5wM3dqV3E5Wmd1VFhm?oc=5)
+
+---
+
+### [The Lancet Respiratory Medicine Publishes Positive Results from Phase 2 VIBRANT Trial Evaluating Verekitug in Chronic Rhinosinusitis with Nasal Polyps - Yahoo Finance](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUg4TkJqTHZTaVJEQ2xZWlV2cnV4LWlfekJzNHVkUm1ad0wxRjZqZjJxVkpzNWJQX1dwMGtJVXpxclE4NVJwUkdMMndrdVZFczVJT2ZWU2J5YVdydFBMQVp0Y2FfeFNnWmFMY1BKYW91S0ZjblRFQkpGNFBQNW9hZTN0bFhRN2FhenpMMEp4LUZvWlFIT01WX3Z2cDNjOWtRQWZaNnZwNzBHdHM?oc=5)
+
+2026-12-17 <span class="news-indication-tag">chronic rhinosinusitis</span>
+
+<span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUg4TkJqTHZTaVJEQ2xZWlV2cnV4LWlfekJzNHVkUm1ad0wxRjZqZjJxVkpzNWJQX1dwMGtJVXpxclE4NVJwUkdMMndrdVZFczVJT2ZWU2J5YVdydFBMQVp0Y2FfeFNnWmFMY1BKYW91S0ZjblRFQkpGNFBQNW9hZTN0bFhRN2FhenpMMEp4LUZvWlFIT01WX3Z2cDNjOWtRQWZaNnZwNzBHdHM?oc=5)
 
 ---
 

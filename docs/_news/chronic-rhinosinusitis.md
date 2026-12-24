@@ -3,9 +3,9 @@ layout: default
 title: "chronic sinusitis (chronic rhinosinusitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about chronic sinusitis (chronic rhinosinusitis). 4 articles, 4 related drugs."
+description: "Health news about chronic sinusitis (chronic rhinosinusitis). 6 articles, 2 related drugs."
 permalink: /news/chronic-rhinosinusitis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # chronic sinusitis (chronic rhinosinusitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about chronic sinusitis (chronic rhinosinusitis)?">
-<strong>chronic sinusitis (chronic rhinosinusitis)</strong> currently has <strong>4 news articles</strong> and 4 related drugs.
+<strong>chronic sinusitis (chronic rhinosinusitis)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,29 @@ This page brings together the latest health news about “chronic sinusitis” a
 </ul>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Verekitug Shows Promise in Treating Chronic Rhinosinusitis With Nasal Polyps, Finds Study - Medical Dialogues](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUUFyTl9SVUZsa0VjVkluRTJEZXA2Vm81YWxjRm41YVlLTmdqaHlDYjJod3Q2UVBqcGpVNWxHcnF5cDlMdXdUaEtTZmtOTmRNT2p6dHBmcDBhV2tSbGVwVWxQT3RpMmp6cGIzQmdRRUE2eTB4S3Y4R2NvdmREbE5OdXFRQnVMVGtqUXhERU9VTzh3dnVrUWRXQTkzcVBaaXBHWEIyYUcwdFphR3J6MmtKUlUwWlBxX0I4dWNtS0pkT0NpZmw2OEh4V0lJMkHSAdIBQVVfeXFMTzFQa3ZqRlFvUmpsRElTRjdZTk1TYlpYUjZBZTZPa3phWmh5U0NHWWN1SzFIS2ljSnNILVRwY05xRGN2UUVjei1UYUFqMkd5eVBObHhJZUMwMGVRS19GdHgwcXR5ZnM2RWVFM1hxVUVRVWV0WDNPaUFBVVp6blI4STFieHBEWjlPQmRBQ3RMd0VJWlBERk5zTEZqQXozWDktUDVzVnJKY3Z1cjlTT0wxMU9DaHdxZ2F1YTNuTjUyQzdXSWxlMEd4WG1lcmd4U3hoQjRR?oc=5)
+
+2026-12-21
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUUFyTl9SVUZsa0VjVkluRTJEZXA2Vm81YWxjRm41YVlLTmdqaHlDYjJod3Q2UVBqcGpVNWxHcnF5cDlMdXdUaEtTZmtOTmRNT2p6dHBmcDBhV2tSbGVwVWxQT3RpMmp6cGIzQmdRRUE2eTB4S3Y4R2NvdmREbE5OdXFRQnVMVGtqUXhERU9VTzh3dnVrUWRXQTkzcVBaaXBHWEIyYUcwdFphR3J6MmtKUlUwWlBxX0I4dWNtS0pkT0NpZmw2OEh4V0lJMkHSAdIBQVVfeXFMTzFQa3ZqRlFvUmpsRElTRjdZTk1TYlpYUjZBZTZPa3phWmh5U0NHWWN1SzFIS2ljSnNILVRwY05xRGN2UUVjei1UYUFqMkd5eVBObHhJZUMwMGVRS19GdHgwcXR5ZnM2RWVFM1hxVUVRVWV0WDNPaUFBVVp6blI4STFieHBEWjlPQmRBQ3RMd0VJWlBERk5zTEZqQXozWDktUDVzVnJKY3Z1cjlTT0wxMU9DaHdxZ2F1YTNuTjUyQzdXSWxlMEd4WG1lcmd4U3hoQjRR?oc=5)
+
+---
 
 ### [Upstream Bio Inc Announces Positive Results From Phase 2 VIBRANT Trial Evaluating Verekitug In Chronic Rhinosinusitis With Nasal Polyps](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYUZodE1ycC1LVkFfQjlkeDNsTl9EcnVTYzU4dnJ5OEo0cVlaUFhJTVpPNTFWOVRqRm50QnZhdE1SSktvWUNYUE52b1BRRDhDcC1hSXNGTVhVQVBkdlRvLS1BVGlWUDNGT3FZLUNuenV4XzhqUGZLaUJRNmJHMm1QT2Q2dFBxbnA3RWEtZjlwbkRaMV80NC14X2NVSDFIZWRvRHRvNkNFaE5RT3FjYkNGckN3eWNLRUdwT2hzelRoNHpfQUJ3dWxVUGZPMThZWi1hRHBnTUFRQTJwV2RTbUxQeXJ0OHBGci1TM1Foei1RWDBPLWNQVzBSMUcxTGlBQzFRemJsNndteDdKczRweUVVSTA3SHZBOWpkdFZJd0RZMHM1X2gwbnJZTkVZalRDRHl0WkN5djY0eW14X0NkYTRiemo3VHA5M3Q0SVpfTWc1TDNudG5wM3dqV3E5Wmd1VFhm?oc=5)
 
 2026-12-17
 
 Source: [www.marketscreener.com](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYUZodE1ycC1LVkFfQjlkeDNsTl9EcnVTYzU4dnJ5OEo0cVlaUFhJTVpPNTFWOVRqRm50QnZhdE1SSktvWUNYUE52b1BRRDhDcC1hSXNGTVhVQVBkdlRvLS1BVGlWUDNGT3FZLUNuenV4XzhqUGZLaUJRNmJHMm1QT2Q2dFBxbnA3RWEtZjlwbkRaMV80NC14X2NVSDFIZWRvRHRvNkNFaE5RT3FjYkNGckN3eWNLRUdwT2hzelRoNHpfQUJ3dWxVUGZPMThZWi1hRHBnTUFRQTJwV2RTbUxQeXJ0OHBGci1TM1Foei1RWDBPLWNQVzBSMUcxTGlBQzFRemJsNndteDdKczRweUVVSTA3SHZBOWpkdFZJd0RZMHM1X2gwbnJZTkVZalRDRHl0WkN5djY0eW14X0NkYTRiemo3VHA5M3Q0SVpfTWc1TDNudG5wM3dqV3E5Wmd1VFhm?oc=5)
+
+---
+
+### [The Lancet Respiratory Medicine Publishes Positive Results from Phase 2 VIBRANT Trial Evaluating Verekitug in Chronic Rhinosinusitis with Nasal Polyps - Yahoo Finance](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUg4TkJqTHZTaVJEQ2xZWlV2cnV4LWlfekJzNHVkUm1ad0wxRjZqZjJxVkpzNWJQX1dwMGtJVXpxclE4NVJwUkdMMndrdVZFczVJT2ZWU2J5YVdydFBMQVp0Y2FfeFNnWmFMY1BKYW91S0ZjblRFQkpGNFBQNW9hZTN0bFhRN2FhenpMMEp4LUZvWlFIT01WX3Z2cDNjOWtRQWZaNnZwNzBHdHM?oc=5)
+
+2026-12-17
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUg4TkJqTHZTaVJEQ2xZWlV2cnV4LWlfekJzNHVkUm1ad0wxRjZqZjJxVkpzNWJQX1dwMGtJVXpxclE4NVJwUkdMMndrdVZFczVJT2ZWU2J5YVdydFBMQVp0Y2FfeFNnWmFMY1BKYW91S0ZjblRFQkpGNFBQNW9hZTN0bFhRN2FhenpMMEp4LUZvWlFIT01WX3Z2cDNjOWtRQWZaNnZwNzBHdHM?oc=5)
 
 ---
 

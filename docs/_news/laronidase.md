@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Laronidase. 1 predicted indications."
 permalink: /news/laronidase/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Laronidase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Laronidase?">
-<strong>Laronidase</strong> currently has <strong>24 news articles</strong>, with 1 predicted indications.
+<strong>Laronidase</strong> currently has <strong>25 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Laronidase with the latest h
 <p><a href="{{ '/drugs/laronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [Palos Heights alderman plays Santa for family of boy with Sanfilippo syndrome - Southwest Regional Publishing](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb0dGVURscXpyZzlKYkszSkVpX3dUMXlsclkzR2QtTENwdm5LQzRXT2NIdS1WOTVVV1VxdEF5SFl1OFJWY1d4Y0s5TDFka0NVUTVfNEdTUzVIWlR6NDNtbFhHLWhjNEtCdC1WWW1pQW1yT3p0N09SQ0doQkNMQ2dVNHpLdTNXOHZVZGVuSS0yTzhlUVFhNTFGQjRibE5fa1JSZmpldFNkQnFUaDEtMkh0V0FHejJKQkx6OHpkTDI0WmNlUEk0anVrMg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">sanfilippo syndrome</span>
+
+<span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [Southwest Regional Publishing](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb0dGVURscXpyZzlKYkszSkVpX3dUMXlsclkzR2QtTENwdm5LQzRXT2NIdS1WOTVVV1VxdEF5SFl1OFJWY1d4Y0s5TDFka0NVUTVfNEdTUzVIWlR6NDNtbFhHLWhjNEtCdC1WWW1pQW1yT3p0N09SQ0doQkNMQ2dVNHpLdTNXOHZVZGVuSS0yTzhlUVFhNTFGQjRibE5fa1JSZmpldFNkQnFUaDEtMkh0V0FHejJKQkx6OHpkTDI0WmNlUEk0anVrMg?oc=5)
+
+---
 
 ### [John B. Sanfilippo & Son, Inc. (JBSS) Stock Forecasts - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaFNKVm9xR01RdkZqb2xPS0JVWjFMQW1tZExyVjJ4NERHMXJwT3QwT0RVWEpFb3NxQ3lkM3Z2VWVCb3FZZnNWSmZpOWNkOFo4aVQtdHNjTjM0Z0xiX2JPRnZhRk9fRzVUWWFmOHhPYjZQeXVwVThoYmk5Mm1UdHBtQnNMYy1VNllNZXJJUmp3MlhMMWs?oc=5)
 

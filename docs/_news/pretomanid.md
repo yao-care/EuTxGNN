@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pretomanid. 5 predicted indications."
 permalink: /news/pretomanid/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Pretomanid News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Pretomanid?">
-<strong>Pretomanid</strong> currently has <strong>19 news articles</strong>, with 5 predicted indications.
+<strong>Pretomanid</strong> currently has <strong>23 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,14 +30,34 @@ This page combines the AI-predicted indications for Pretomanid with the latest h
 <li class="indication-matched">candidiasis<span class="indication-tag">📰 candidiasis</span></li>
 <li class="indication-matched">leprosy<span class="indication-tag">📰 leprosy</span></li>
 <li class="indication-matched">coronary artery disease<span class="indication-tag">📰 coronary artery disease</span></li>
-<li>myocardial ischemia</li>
+<li class="indication-matched">myocardial ischemia<span class="indication-tag">📰 myocardial ischemia</span></li>
 <li>anomalous left coronary artery from the pulmonary artery</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/pretomanid/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (23)
+
+### [Men with candidiasis contract it from a woman carrier – Akua Oduraa Nuamah](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2xfTEdOMjF1VGtKVGhueEs2RTVCTkNPV2QzWm91NmdkVHo4SDhFZDI5SmVVZU9yVDk4dGduVnNLa3lGYlVYVjd4Y3BsdmNkR0oyVjk0cWV3MF92S0VwbTM4Rm9ScnhuMEh2T2ZReVBENVR1c0dFOXlCWnd1WWVuanh2UUNHU3h2UWhRamdZSXBaR2lQQ3ZqNkU5VFRnMkd5Z0dtaV8tMnJJZU9tR0l6dEMzcGxHWHlwVWJFV1dMRHN5MzhGSU1WRElnSlJsZlF6ZW1CakRsZWRmQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">candidiasis</span>
+
+<span class="news-basis">Link: “candidiasis” → predicted indication “candidiasis” (L5)</span>
+
+Source: [GhanaWeb](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2xfTEdOMjF1VGtKVGhueEs2RTVCTkNPV2QzWm91NmdkVHo4SDhFZDI5SmVVZU9yVDk4dGduVnNLa3lGYlVYVjd4Y3BsdmNkR0oyVjk0cWV3MF92S0VwbTM4Rm9ScnhuMEh2T2ZReVBENVR1c0dFOXlCWnd1WWVuanh2UUNHU3h2UWhRamdZSXBaR2lQQ3ZqNkU5VFRnMkd5Z0dtaV8tMnJJZU9tR0l6dEMzcGxHWHlwVWJFV1dMRHN5MzhGSU1WRElnSlJsZlF6ZW1CakRsZWRmQQ?oc=5)
+
+---
+
+### [Genetic risk shapes heart failure progression in coronary artery disease patients](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQajluU0VHamhLQk9xUXRnN0dzRFQ2STd1d2QtQXkwOGFaMEs0dUNjV29fTDJubWNJTVMtMjdZVkRsN0NGT1pqczVjLS1MQkhyLW05ZGR5RlpjUkVHejRNYUlWRVZ4akVvQ3l1UDFzTU1wMXItWjBxRWpEZHFvT0tjV3Z4WkpnblAxYlFDUEZ2NjBUaENCengwV2NlLUsycF9DR09zaFIzaHJTdUUzc2J1OGRWMXplVlI0OF9NdW9fY2YwbUE1VG43Mw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQajluU0VHamhLQk9xUXRnN0dzRFQ2STd1d2QtQXkwOGFaMEs0dUNjV29fTDJubWNJTVMtMjdZVkRsN0NGT1pqczVjLS1MQkhyLW05ZGR5RlpjUkVHejRNYUlWRVZ4akVvQ3l1UDFzTU1wMXItWjBxRWpEZHFvT0tjV3Z4WkpnblAxYlFDUEZ2NjBUaENCengwV2NlLUsycF9DR09zaFIzaHJTdUUzc2J1OGRWMXplVlI0OF9NdW9fY2YwbUE1VG43Mw?oc=5)
+
+---
 
 ### [Using ECG only may fail to detect blocked arteries in heart attacks - Medical Xpress](https://news.google.com/rss/articles/CBMiekFVX3lxTE5pYmw4V0FJUXROMnI2TmhmX0dIa2lYcVhKa3BfNmR6OWFwa29jTlhRMWctNDhxdGI2WjdIcEYtZWdxNVNMNkFMNVYxTUl2RkhCZXNoWGgyUjNKNFdhV0hKZEszaDdLYW5qcVNIVTlNSnN5NkRGbTY4WldR?oc=5)
 
@@ -46,6 +66,26 @@ This page combines the AI-predicted indications for Pretomanid with the latest h
 <span class="news-basis">Link: “blocked arteries” → predicted indication “coronary artery disease” (L5)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiekFVX3lxTE5pYmw4V0FJUXROMnI2TmhmX0dIa2lYcVhKa3BfNmR6OWFwa29jTlhRMWctNDhxdGI2WjdIcEYtZWdxNVNMNkFMNVYxTUl2RkhCZXNoWGgyUjNKNFdhV0hKZEszaDdLYW5qcVNIVTlNSnN5NkRGbTY4WldR?oc=5)
+
+---
+
+### [Development of ST-Elevation Myocardial Infarction During the Recovery Phase of Exercise Stress Testing in a Patient With Established Coronary Artery Disease](https://news.google.com/rss/articles/CBMioAJBVV95cUxNLXFzbGxXTnVHNXZlVm96ajdpdGtEcVRYelZpV3ZxQVBSbHdzWXdIVGsxMDRVcXNLYnE4TE9BMXpPSmxZUmVXaE03MWQySm9NbEhaMGpOUjFic09MakZnQko1OEtmNHhBQURLMS1YcU9FN1AwS0FOckxwQ045ZVdjVDRZVGxZZU9BcVBCRmRzMjJGV1RKbHBNOE5PdTNHd0tqdmxXeTZvU29rMF8zRVFvOTdOVUQ3WWMzbWk3MlV6ODNkcHBwTGpvNm1kaGFsMEZEM084cVNqUnk3blBZcmNoSnRTOExyVzd6NURJZWxjZVFqSFlCd3JBUGtCY2oxb0VuVjZrSk53S2VxeTNCam5qQmtfTXJJVFp0OWsxblpsRVo?oc=5)
+
+2026-12-21 <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMioAJBVV95cUxNLXFzbGxXTnVHNXZlVm96ajdpdGtEcVRYelZpV3ZxQVBSbHdzWXdIVGsxMDRVcXNLYnE4TE9BMXpPSmxZUmVXaE03MWQySm9NbEhaMGpOUjFic09MakZnQko1OEtmNHhBQURLMS1YcU9FN1AwS0FOckxwQ045ZVdjVDRZVGxZZU9BcVBCRmRzMjJGV1RKbHBNOE5PdTNHd0tqdmxXeTZvU29rMF8zRVFvOTdOVUQ3WWMzbWk3MlV6ODNkcHBwTGpvNm1kaGFsMEZEM084cVNqUnk3blBZcmNoSnRTOExyVzd6NURJZWxjZVFqSFlCd3JBUGtCY2oxb0VuVjZrSk53S2VxeTNCam5qQmtfTXJJVFp0OWsxblpsRVo?oc=5)
+
+---
+
+### [Gelated macrophage-nanoparticle conjugate enables cytosolic miRNA delivery and microenvironment remodeling in myocardial ischemia-reperfusion injury](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mX1lnZ3ZQOElSOHg0NHhXZW93RlNncmtXOFo4d0FXaGJ4dnZKZmpRM0NMblhMQzFlX3dBTS1yM0JKTkdJaXM3a1hONUU5WGZIWWg2V0RGMHNCUExvNXNz?oc=5)
+
+2026-12-21 <span class="news-indication-tag">myocardial ischemia</span>
+
+<span class="news-basis">Link: “myocardial ischemia” → predicted indication “myocardial ischemia” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mX1lnZ3ZQOElSOHg0NHhXZW93RlNncmtXOFo4d0FXaGJ4dnZKZmpRM0NMblhMQzFlX3dBTS1yM0JKTkdJaXM3a1hONUU5WGZIWWg2V0RGMHNCUExvNXNz?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Abacavir. 3 predicted indications."
 permalink: /news/abacavir/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Abacavir News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Abacavir with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Addio all’infettivologo Carlo Contini, luminare sardo in prima linea contro l’Aids - La Nuova Sardegna](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeDZQVHhmb2NVRV9yZ0VYb2RzbnR1dDBwc0dvOTFXb1BSdzZQaUg3N2FxUlZxQVZrUEtEOWEzWUVrWTJiSTQzLUhKN3RLVXBkcFRtNUtBd1ZnLWtxdGdGNXZHWkQ4YjVIc3F5RUZESU5IZ192MzFTRk4yWFJuWkdiRGpuOTZXaUUzeDVTTGhzbHI3REtKSThiYmlvaDl0M2NUR3U4MHI1NE1lUnhOdlVpNF9zdHhmX1huM09hR3AzZHY3aVVCSFRuVk9ScUJmMDBMdnA4NlFtLXA3WU85ZnN1Y0ViMjBSYmY2Nlo0eg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
+
+Source: [La Nuova Sardegna](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeDZQVHhmb2NVRV9yZ0VYb2RzbnR1dDBwc0dvOTFXb1BSdzZQaUg3N2FxUlZxQVZrUEtEOWEzWUVrWTJiSTQzLUhKN3RLVXBkcFRtNUtBd1ZnLWtxdGdGNXZHWkQ4YjVIc3F5RUZESU5IZ192MzFTRk4yWFJuWkdiRGpuOTZXaUUzeDVTTGhzbHI3REtKSThiYmlvaDl0M2NUR3U4MHI1NE1lUnhOdlVpNF9zdHhmX1huM09hR3AzZHY3aVVCSFRuVk9ScUJmMDBMdnA4NlFtLXA3WU85ZnN1Y0ViMjBSYmY2Nlo0eg?oc=5)
+
+---
 
 ### [How did Festus Mogae respond to the HIV/AIDS epidemic in Botswana?](https://news.google.com/rss/articles/CBMiowFBVV95cUxOcnVKZUMxZFhucEVSQllBek9BdEhmb0NzeHZJTTFOR1BEa0ZCZXFJczRPb05nTlg0MkQyS2REN0Vtai1kVGRjRVFPTHVFcnM1NXZreXFmanpPdzBrNDhNX090Y0c5NEdhNmVWTDNYS0pzRVhTaVE3MkhYVmRWUlh3MmthVzhNTWgyREp5U0VoSWlFUkgxaWltSlNOYnNocGV3ay04?oc=5)
 
@@ -524,16 +534,6 @@ Source: [BR](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ2dJdVd0QTNpSm
 <span class="news-basis">Link: “AIDS” → original (approved) indication</span>
 
 Source: [Evangelische Zeitung](https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0hCQ3ozbXY5SWh0dFVIWW5kd2tEWktEa05kZmJQM19oV1NqZlN2VzFvcy03WEg2SWlSbDdZMHBRbEJlQV9US1RYUVh5MGhpaldhbTZDZGpWREJmMkF3cFVDOGRUb1k3WjRlLVhYYTlMNy1oaG41YlNTaU1zMDF6U3JwTlpXX2xOVjRBbnl3X0dFQWlvRUZlYmk0bHItMUxlRUhyajZn?oc=5)
-
----
-
-### [Polizeidienst: BMI weist Diskriminierungsvorwurf bei HIV zurück](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRlJWbjl1MFg5RW5GS1JLd1pXQlBSdmlGcU5UWWk0TXNKZ3B6WnZ1QUtWYjU5aXNXTGVYMEZmUUVfb01qY1pJMjA4eXJPaFZtZ0o3cGJNT1pzcE1vaTlHYnRyejcwZlROZzVMc2JYRnlJRk5TcnpoZV9wYzUyX19TdFFLWjJ3RnF2VFBwU25oT29lLVBiWWgyZlcxWQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
-
-Source: [Table.Briefings](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRlJWbjl1MFg5RW5GS1JLd1pXQlBSdmlGcU5UWWk0TXNKZ3B6WnZ1QUtWYjU5aXNXTGVYMEZmUUVfb01qY1pJMjA4eXJPaFZtZ0o3cGJNT1pzcE1vaTlHYnRyejcwZlROZzVMc2JYRnlJRk5TcnpoZV9wYzUyX19TdFFLWjJ3RnF2VFBwU25oT29lLVBiWWgyZlcxWQ?oc=5)
 
 ---
 

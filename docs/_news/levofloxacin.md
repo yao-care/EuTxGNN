@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Levofloxacin. 9 predicted indications."
 permalink: /news/levofloxacin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-24
 ---
 
 # Levofloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Levofloxacin?">
-<strong>Levofloxacin</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Levofloxacin</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Levofloxacin with the latest
 <p><a href="{{ '/drugs/levofloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [MGUS on Your Blood Test: 3 Questions to Ask Your Doctor](https://news.google.com/rss/articles/CBMiQkFVX3lxTE04Z3g5eUM1elFySnNvYkdaS3lrVS1idTY3N2hpMGx3a1dQSE16SzJRdExfbUtuOGRrV2poVEYwTFNVUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">MGUS</span>
+
+<span class="news-basis">Link: “MGUS” → predicted indication “monoclonal gammopathy” (L5)</span>
+
+Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE04Z3g5eUM1elFySnNvYkdaS3lrVS1idTY3N2hpMGx3a1dQSE16SzJRdExfbUtuOGRrV2poVEYwTFNVUQ?oc=5)
+
+---
 
 ### [Veterans With Agent Orange-Linked MGUS Not at Greater Risk for Subsequent Cancers - U.S. Medicine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd0dLanBPQ096a0ZaOVFiTHJCOE1kejVBeThRZWpHNEJLT1h5N0ZvSGNtZmNXMkk1V0poZUV5c3Yya0kybURHMkRPX0Utb0FkSmlDLVZ3eVZZaFpwOURQWWJ6eTdNMmkwMmFNMnNxY2MzOE5YU0N0cFJ0bnA2d2kwQ0E0X3p6ZVpqOXJTczJEQmJ0ZGFPMmp1WjJ3TUppTk1pS2FXNUNpbTBuSHFLUnFIaVEzUVJqVkNRTXA5RVMtcUJ0SVdKZUo2cFI3RzZFQTd2cWZyekN6aw?oc=5)
 

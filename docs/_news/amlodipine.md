@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Amlodipine News
@@ -35,13 +35,53 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <li>Braddock syndrome</li>
 <li>MRI defined brain infarct</li>
 <li>ABri amyloidosis</li>
-<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 brain haemorrhage</span></li>
+<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 brain bleed</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Brain Bleed Reported Among Some Eliquis Patients - Top Class Actions](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY3JTYWZDcDlLNjNjaE5VZUFiOS15Q280ZUdManhmb0l5MlAzTTBidU5DWHQ4WjRDcE5TQ3c1MkNjeHhSQ1FzZHNEUmNaTWliNmRES2RIaFA1UlVhRmZnb0hqMkpBSnB1OEM0QzFpQ1hjMldReEhHMGM2RGNZamxRUEM0NE91WkZxYTcwRU40c2J1WWd6VlV6Rk1mVmExMUtQWGlXUmppTEc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Top Class Actions](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY3JTYWZDcDlLNjNjaE5VZUFiOS15Q280ZUdManhmb0l5MlAzTTBidU5DWHQ4WjRDcE5TQ3c1MkNjeHhSQ1FzZHNEUmNaTWliNmRES2RIaFA1UlVhRmZnb0hqMkpBSnB1OEM0QzFpQ1hjMldReEhHMGM2RGNZamxRUEM0NE91WkZxYTcwRU40c2J1WWd6VlV6Rk1mVmExMUtQWGlXUmppTEc?oc=5)
+
+---
+
+### [This Common Nutrient Shortfall May Raise Brain Bleed Risk By 74%](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTUVHR09wSlp2LXdFaDhPTWZOVEdyNzJyT0gwMXk0SU5wYzQ4cnAybGluSHQxMzlYMFdEU01vZ3JlRy1qTlRMaWtxZWpESFVYWHdyUUx0Q21jTTltSEYyTDM4ZFh6aVh2Y0V5WF96bm1rbDYzMjVxR1dxSEppRW9hUTUxR3A2cXVjZF8xV29NZ2l5VC1JRHVGandDSU9SUzNWQjNpcTFmTm8tLUVEVnhvajlDcmJwY0FM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [MindBodyGreen](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTUVHR09wSlp2LXdFaDhPTWZOVEdyNzJyT0gwMXk0SU5wYzQ4cnAybGluSHQxMzlYMFdEU01vZ3JlRy1qTlRMaWtxZWpESFVYWHdyUUx0Q21jTTltSEYyTDM4ZFh6aVh2Y0V5WF96bm1rbDYzMjVxR1dxSEppRW9hUTUxR3A2cXVjZF8xV29NZ2l5VC1JRHVGandDSU9SUzNWQjNpcTFmTm8tLUVEVnhvajlDcmJwY0FM?oc=5)
+
+---
+
+### [MGM Healthcare Saves 44-Year-Old Woman with Brain Haemorrhage Through Minimally Invasive Procedure Under A ...](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPU25PQmdGZ1RiR2Y2WURmUzVDamJPNURLVktTS2hSODJQc0Z5YzVPOW1waElxMGNLUm9SYVpEUEh4UUVDSzJRMVdodVpFcVRZNFVsNndNREpzNy1TQ2JjS2dxcVhfUmtmX2VSbkh5dkNhNklfeldkU0dpZk90am5zV3ZZakVtam13UE9VNFE1VTdyR1VsV3RNTGdsRkFFOXBSaUNXOEZKRlIzV1BRVkNud19uT3BGeUpZYjlha0JvMnVuek85UlpUTTlmN25McGNPbkJGT0swZWlfZFdfbnFGQWxXV0VkRUdjWGNXdFlXTjNobmxxUVFsOE5tU0FGOWPSAf8BQVVfeXFMT1NuT0JnRmdUYkdmNllEZlM1Q2piTzVES1ZLU0toUjgyUHNGeWM1TzltcGhJcTBjS1JvUmFaRFBIeFFFQ0syUTFXaHVaRXFUWTRVbDZ3TURKczctU0NiY0tncXFYX1JrZl9lUm5IeXZDYTZJX3pXZFNHaWZPdGpuc1d2WWpFbWptd1BPVTRRNVU3ckdVbFd0TUxnbEZBRTlwUmlDVzhGSkZSM1dQUVZDbndfbk9wRnlKWWI5YWtCbzJ1bnpPOVJaVE05ZjduTHBjT25CRk9LMGVpX2RXX25xRkFsV1dFZEVHY1hjV3RZV04zaG5scVFRbDhObVNBRjlj?oc=5)
+
+2026-12-22 <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Chennaionline](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPU25PQmdGZ1RiR2Y2WURmUzVDamJPNURLVktTS2hSODJQc0Z5YzVPOW1waElxMGNLUm9SYVpEUEh4UUVDSzJRMVdodVpFcVRZNFVsNndNREpzNy1TQ2JjS2dxcVhfUmtmX2VSbkh5dkNhNklfeldkU0dpZk90am5zV3ZZakVtam13UE9VNFE1VTdyR1VsV3RNTGdsRkFFOXBSaUNXOEZKRlIzV1BRVkNud19uT3BGeUpZYjlha0JvMnVuek85UlpUTTlmN25McGNPbkJGT0swZWlfZFdfbnFGQWxXV0VkRUdjWGNXdFlXTjNobmxxUVFsOE5tU0FGOWPSAf8BQVVfeXFMT1NuT0JnRmdUYkdmNllEZlM1Q2piTzVES1ZLU0toUjgyUHNGeWM1TzltcGhJcTBjS1JvUmFaRFBIeFFFQ0syUTFXaHVaRXFUWTRVbDZ3TURKczctU0NiY0tncXFYX1JrZl9lUm5IeXZDYTZJX3pXZFNHaWZPdGpuc1d2WWpFbWptd1BPVTRRNVU3ckdVbFd0TUxnbEZBRTlwUmlDVzhGSkZSM1dQUVZDbndfbk9wRnlKWWI5YWtCbzJ1bnpPOVJaVE05ZjduTHBjT25CRk9LMGVpX2RXX25xRkFsV1dFZEVHY1hjV3RZV04zaG5scVFRbDhObVNBRjlj?oc=5)
+
+---
+
+### [Atorvastatin users issued ‘risk of damage’ alert over 1 side effect - The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb25sZkllX19QMVRpeVREcTZNSTlGOFdybkpLT25qeXBrSVV6c1VyTmV1OFRqTklBTVpmeEsxUmJpSC1nZFlBRC10ZjlYaVpsMTFuek9seFNtbmxzcXlMVlB0YnFzQzBrcjZQSHoxZ0ZsdjhvdVFWZUEyYjA0elpOWjhaMmRlSlBzWEpB0gGQAUFVX3lxTE1mZkJNaFBBRmFvcDJVSXVQUUQ1a1laaW9HM09nT1drS05qX0dhdF9zS0N2Y0pIOWt6NFJMWmx3ZnZvOEZtUmlMWWRXQ1dwVzlQZFlkMUd6RlozS2FkRlItcW0weFREMi1XT1A4LWRGOTNJOTVkT0NnUGFmSFFfbDdwNFVIVldqdkk2LXRNZ0J5aA?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-drug-tag">Simvastatin</span>
+
+<span class="news-basis">Link: “amlodipine” → the news mentions this drug; “high blood pressure” → original (approved) indication</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb25sZkllX19QMVRpeVREcTZNSTlGOFdybkpLT25qeXBrSVV6c1VyTmV1OFRqTklBTVpmeEsxUmJpSC1nZFlBRC10ZjlYaVpsMTFuek9seFNtbmxzcXlMVlB0YnFzQzBrcjZQSHoxZ0ZsdjhvdVFWZUEyYjA0elpOWjhaMmRlSlBzWEpB0gGQAUFVX3lxTE1mZkJNaFBBRmFvcDJVSXVQUUQ1a1laaW9HM09nT1drS05qX0dhdF9zS0N2Y0pIOWt6NFJMWmx3ZnZvOEZtUmlMWWRXQ1dwVzlQZFlkMUd6RlozS2FkRlItcW0weFREMi1XT1A4LWRGOTNJOTVkT0NnUGFmSFFfbDdwNFVIVldqdkk2LXRNZ0J5aA?oc=5)
+
+---
 
 ### [On her 22nd birthday, a 22-year-old Odisha woman lost her husband to a brain haemorrhage in Surat. Rather - The Times of India](https://news.google.com/rss/articles/CBMimgNBVV95cUxNWHEzNlRSbUxKTTdLNy1CQTViV3owWjczRFJqdkVRNmkwN2lpR1ctSHR6azVwVlNRZzl3Qko2OENKOVhFcmVTVVF0aUdUUGppZ1pLaFF6Qk1FSVRTakxzTGs2MjdzaWd6TVh6ZFBGVDdTc2l0bTBKZkRIb3llLTBwazBERTVDWTlhOVJMWEZDY0NjeWtXVHJOS1F2QlhnZ0h0OHpPVmxFTVNxSlBGSWQtNWNJQWp2M2NxVkdYc0Z6RkFrWHRIU2d6TGdsczhCN2R2ZHFQVjJ2eXZxbGtmQ29HMzdnU0xZaEp2UlN1U0ZGTDJKLURaMVl0TWlpb0hTQXkzbjE0TnZ0X2luWktvYXRnWHFSRjBHcjVMNHBYUlRSaDg1NXBQbHFQS21TaWlzUHMxaVhCc2hZVHlHOVI0U0wtci1QdVRGT2RuR1VTeXlWUElqVGZpSWtJakZUNFRwRGM5UmlUYzV5UGlPemgwQmNCYVkyWEl2ZWl1QWZlTmd2QWI2czNiQ2hadGphc0FFLWNTdHYtMTNlZ0hQZ9IBnwNBVV95cUxNa2hzb2hlcnFNbWI0QUNpeEttekMxX29KV1lNaTRJMmZaYjN6QTdnUnpieFp6U2RKYnotaVZGRFFyaU9oWlQ5anlLWHIxQnBuLXpWejdsU1FWek1kM2dSLVBOYTdDZXlZSHZjdTdCVjJtMHRsRE5FZzlnQWNEMVBNMk9seDdFdmxobHYtbGlYS29fRDhIdHlCaHgxX1Z1NjE5LTFZeU1PNHhUVkRIUWVDZHk4YVFLTzQ0N09QNmhHOUNtLVdRTXBXWk1yVEVMcllqeXBtM1VuQm1sVFVreGQ4ZzJXdFVQTWQwYktyUWNyT2JnSmxZQVVoRVRfNVRVNGJ4QU4teTFyWnJKVDhBMC1BR2kxS3RRTHF6ZDRzRU43VHdPZzIzNXlvd0RGckpWZkZ6c0tKTGVSYVBkOHNZTjFrejBGSVB4cHNhMzkwSHhsWU9EMjFzVEotRjVOYnlzMU9hT2haanJmZjlPemVCTzhwVURCb2JyV0dkaHQwZ0VnU2ktOGJ6bnFwOEJXemRrVTE5MVJlaGhaX1Ntb1dqWC1z?oc=5)
 
@@ -50,16 +90,6 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMimgNBVV95cUxNWHEzNlRSbUxKTTdLNy1CQTViV3owWjczRFJqdkVRNmkwN2lpR1ctSHR6azVwVlNRZzl3Qko2OENKOVhFcmVTVVF0aUdUUGppZ1pLaFF6Qk1FSVRTakxzTGs2MjdzaWd6TVh6ZFBGVDdTc2l0bTBKZkRIb3llLTBwazBERTVDWTlhOVJMWEZDY0NjeWtXVHJOS1F2QlhnZ0h0OHpPVmxFTVNxSlBGSWQtNWNJQWp2M2NxVkdYc0Z6RkFrWHRIU2d6TGdsczhCN2R2ZHFQVjJ2eXZxbGtmQ29HMzdnU0xZaEp2UlN1U0ZGTDJKLURaMVl0TWlpb0hTQXkzbjE0TnZ0X2luWktvYXRnWHFSRjBHcjVMNHBYUlRSaDg1NXBQbHFQS21TaWlzUHMxaVhCc2hZVHlHOVI0U0wtci1QdVRGT2RuR1VTeXlWUElqVGZpSWtJakZUNFRwRGM5UmlUYzV5UGlPemgwQmNCYVkyWEl2ZWl1QWZlTmd2QWI2czNiQ2hadGphc0FFLWNTdHYtMTNlZ0hQZ9IBnwNBVV95cUxNa2hzb2hlcnFNbWI0QUNpeEttekMxX29KV1lNaTRJMmZaYjN6QTdnUnpieFp6U2RKYnotaVZGRFFyaU9oWlQ5anlLWHIxQnBuLXpWejdsU1FWek1kM2dSLVBOYTdDZXlZSHZjdTdCVjJtMHRsRE5FZzlnQWNEMVBNMk9seDdFdmxobHYtbGlYS29fRDhIdHlCaHgxX1Z1NjE5LTFZeU1PNHhUVkRIUWVDZHk4YVFLTzQ0N09QNmhHOUNtLVdRTXBXWk1yVEVMcllqeXBtM1VuQm1sVFVreGQ4ZzJXdFVQTWQwYktyUWNyT2JnSmxZQVVoRVRfNVRVNGJ4QU4teTFyWnJKVDhBMC1BR2kxS3RRTHF6ZDRzRU43VHdPZzIzNXlvd0RGckpWZkZ6c0tKTGVSYVBkOHNZTjFrejBGSVB4cHNhMzkwSHhsWU9EMjFzVEotRjVOYnlzMU9hT2haanJmZjlPemVCTzhwVURCb2JyV0dkaHQwZ0VnU2ktOGJ6bnFwOEJXemRrVTE5MVJlaGhaX1Ntb1dqWC1z?oc=5)
-
----
-
-### [Brain Bleed Reported Among Some Eliquis Patients - Top Class Actions](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY3JTYWZDcDlLNjNjaE5VZUFiOS15Q280ZUdManhmb0l5MlAzTTBidU5DWHQ4WjRDcE5TQ3c1MkNjeHhSQ1FzZHNEUmNaTWliNmRES2RIaFA1UlVhRmZnb0hqMkpBSnB1OEM0QzFpQ1hjMldReEhHMGM2RGNZamxRUEM0NE91WkZxYTcwRU40c2J1WWd6VlV6Rk1mVmExMUtQWGlXUmppTEc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">brain bleed</span>
-
-<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [Top Class Actions](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY3JTYWZDcDlLNjNjaE5VZUFiOS15Q280ZUdManhmb0l5MlAzTTBidU5DWHQ4WjRDcE5TQ3c1MkNjeHhSQ1FzZHNEUmNaTWliNmRES2RIaFA1UlVhRmZnb0hqMkpBSnB1OEM0QzFpQ1hjMldReEhHMGM2RGNZamxRUEM0NE91WkZxYTcwRU40c2J1WWd6VlV6Rk1mVmExMUtQWGlXUmppTEc?oc=5)
 
 ---
 
@@ -80,6 +110,16 @@ Source: [Chronicle Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM3
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNWRIaXhqdUJ0QjJiSjhQaWhrTngyVnpZTzRhX2wyRXNEeGxTRm04cnBRYmpYYVB6eHJ1bmdxV3ZiWDhla25mLWRMSWpDMEFWYW9VUWtRVEVyRkJYNUg1WjdzTXZ1U2pkR3MzTk45YWFuS0VoSzh0N2lCbkJDbzZ5ekg2aUJjSGNJblhpdkZuelVqeXRiR2xj?oc=5)
+
+---
+
+### [Pharmacist warns Atorvastatin users to watch for these serious symptoms - Nottingham Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjRZall4UnQyemZINlk1emwxYkdfSTJBZk9MckgyU1JXclF5bjJCSTJYVVNXekctU1JNYzN3eGk2ZnItNWZHVk9mM004ZloybjBqaEhLbGRMLVFoSVJqUHZ2b01jbUs0UjlEeTBlWWNGMDliU3J0UVRaaXFORXdYbDRON3h0WjdmVjJESktFUkZna0tVX01QdU1JNUg4aUgxWmfSAacBQVVfeXFMTnk5LVpSdVRBLUN5T2xBTjM0YlBEVVM1dDgzU1E3Rk1iZ0gzQmRva0s5d3hFTVQyNUpvUWpRM1hkdGJwOGVUZUJyc3U1QXhkVG1xVUY2MGdUSURpLTg0YlA2Qks4RVlqZkVheVhyQUpBUWpROUtwVmZneVFzU0FnZ3hoa2gwSFFyNnUtcC1ScWRKYXhwTl9hbEVpOFlHXzhiOGo2dDVVZ0E?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Amlodipine</span>
+
+<span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
+
+Source: [Nottingham Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjRZall4UnQyemZINlk1emwxYkdfSTJBZk9MckgyU1JXclF5bjJCSTJYVVNXekctU1JNYzN3eGk2ZnItNWZHVk9mM004ZloybjBqaEhLbGRMLVFoSVJqUHZ2b01jbUs0UjlEeTBlWWNGMDliU3J0UVRaaXFORXdYbDRON3h0WjdmVjJESktFUkZna0tVX01QdU1JNUg4aUgxWmfSAacBQVVfeXFMTnk5LVpSdVRBLUN5T2xBTjM0YlBEVVM1dDgzU1E3Rk1iZ0gzQmRva0s5d3hFTVQyNUpvUWpRM1hkdGJwOGVUZUJyc3U1QXhkVG1xVUY2MGdUSURpLTg0YlA2Qks4RVlqZkVheVhyQUpBUWpROUtwVmZneVFzU0FnZ3hoa2gwSFFyNnUtcC1ScWRKYXhwTl9hbEVpOFlHXzhiOGo2dDVVZ0E?oc=5)
 
 ---
 
@@ -514,46 +554,6 @@ Source: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZnRtcl
 <span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [NeedToKnow.co.uk](https://news.google.com/rss/articles/CBMiggFBVV95cUxNOTM1N0xRS0k4eEc5eUl5NDM4OWlhc3htbG9XY1k1R1RKMUV4ZUNfTE1hZEtRamVoQllkcVJYc1U4cFZvdE9uOFVJdU1EZTk1VVptek9QLVUyOWNNeDN5ZGJpVmg1WVlXbzdPWFJRanFXNUJvZlpkZTNmMkhvbjY4UFl3?oc=5)
-
----
-
-### [Swara Bhasker’s father-in-law Zirar Ahmad dies in Bareilly, a year after suffering brain haemorrhage - The Statesman](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdktHMXVtMnI5Y2FERDJuYXppS2lyYkszYUJldGVBWHk4U1pOSW9vZGUzcXV1VjNZa01TOEtFeXNSZ3UtZFctb3F4aEVoamM2R0lBdFVab0x5dFlzZXNLakh3QU54UUNUa2NuT3R4Z1RQSWFFWlVXRm5qYXE2aEYtb0xKbnpuYTkxaUg4RlBTNlQtRjJnOFAxbjBxdlNIOENkdTdSb0JoRlFzQ1RxaW1LNmY1WmJWYUtvR3R3dFVMWnExUnVuWG1sdlo4OHRhc09jOGZ1dmFFX2MyX1pRYklnZF85LWoxdXRhaWt3dGE0RlFQaDJXNFdOQ1d30gH_AUFVX3lxTFBkVGRjY05vbExOOHF0aU53c0hUbGZiUktnQlpqV1FRZ1FmWHlWSUVSZ0pBTXZacngyUkxycVJkRmtHRHl0WHVZM0FjejQ2VFBhMG11NW42THlnRkg1YnBCMVFMUG5aYUg4UlJXUm1ZeE9VcGFXMGdwR3c0RzZ0Yjg1SXBFNml4eExTYXFxRHlxbFZqYlhHZUptZFpSeVVwSm42RVlYUGRlNmo3OVVrRlh2eWFqZEg2QXBhU0dueGNhVGotNlYyeWlQeGhjX1BRRElWZnd1QlBXbHRiMlkzQ0FIdkxmc1ZiYkdrZl9lcjd5ei1SQ1JNZ1FQeEV3VVRHNA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">brain haemorrhage</span>
-
-<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [The Statesman](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdktHMXVtMnI5Y2FERDJuYXppS2lyYkszYUJldGVBWHk4U1pOSW9vZGUzcXV1VjNZa01TOEtFeXNSZ3UtZFctb3F4aEVoamM2R0lBdFVab0x5dFlzZXNLakh3QU54UUNUa2NuT3R4Z1RQSWFFWlVXRm5qYXE2aEYtb0xKbnpuYTkxaUg4RlBTNlQtRjJnOFAxbjBxdlNIOENkdTdSb0JoRlFzQ1RxaW1LNmY1WmJWYUtvR3R3dFVMWnExUnVuWG1sdlo4OHRhc09jOGZ1dmFFX2MyX1pRYklnZF85LWoxdXRhaWt3dGE0RlFQaDJXNFdOQ1d30gH_AUFVX3lxTFBkVGRjY05vbExOOHF0aU53c0hUbGZiUktnQlpqV1FRZ1FmWHlWSUVSZ0pBTXZacngyUkxycVJkRmtHRHl0WHVZM0FjejQ2VFBhMG11NW42THlnRkg1YnBCMVFMUG5aYUg4UlJXUm1ZeE9VcGFXMGdwR3c0RzZ0Yjg1SXBFNml4eExTYXFxRHlxbFZqYlhHZUptZFpSeVVwSm42RVlYUGRlNmo3OVVrRlh2eWFqZEg2QXBhU0dueGNhVGotNlYyeWlQeGhjX1BRRElWZnd1QlBXbHRiMlkzQ0FIdkxmc1ZiYkdrZl9lcjd5ei1SQ1JNZ1FQeEV3VVRHNA?oc=5)
-
----
-
-### [High blood pressure rewires the immune system to drive heart disease](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
-
-2026-12-09 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
-
----
-
-### [Angiotensin II-induced hypertension induces innate immune memory and promotes atherosclerosis progression](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZbHI1NjUzSkl1WkZueHNiNUJYSC1EVUJuR2dodzVBak5qbE5uMkl4VzZBcU5fbFhPXzIzTVUtRmRqekl0UTVQWm1VeDU1NUZrNzdEaC1vbXFvUmRiNkVN?oc=5)
-
-2026-12-09 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZbHI1NjUzSkl1WkZueHNiNUJYSC1EVUJuR2dodzVBak5qbE5uMkl4VzZBcU5fbFhPXzIzTVUtRmRqekl0UTVQWm1VeDU1NUZrNzdEaC1vbXFvUmRiNkVN?oc=5)
-
----
-
-### [Bluthochdruck erkennen, messen und behandeln: Bielefelder Ärztin gibt Tipps - Neue Westfälische](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmhldkEyN0d5M0RZNzRxTWJGU2FSVGtHandHV3MtdWxPb3dCMGdoRWNRUVFNZGVaQW5OaE0wUGpWLU5ZbDZ1RXdUMWN1aDZmM2c5WGYwUVcxVk5PMndERGlFYVZvS0NfZWZwRE9INmdDZTdNaDlHb3JCQVJiakF2SjJvY2pxMjIxazNRZmZxRlNsem5relllcHlHdURBMFN1YVc1YjVOUEN2ZWJHUG9Hbjdpcldfd1dk?oc=5)
-
-2026-12-09 <span class="news-indication-tag">Bluthochdruck</span>
-
-<span class="news-basis">Link: “Bluthochdruck” → original (approved) indication</span>
-
-Source: [Neue Westfälische](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmhldkEyN0d5M0RZNzRxTWJGU2FSVGtHandHV3MtdWxPb3dCMGdoRWNRUVFNZGVaQW5OaE0wUGpWLU5ZbDZ1RXdUMWN1aDZmM2c5WGYwUVcxVk5PMndERGlFYVZvS0NfZWZwRE9INmdDZTdNaDlHb3JCQVJiakF2SjJvY2pxMjIxazNRZmZxRlNsem5relllcHlHdURBMFN1YVc1YjVOUEN2ZWJHUG9Hbjdpcldfd1dk?oc=5)
 
 ---
 

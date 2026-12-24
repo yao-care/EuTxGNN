@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Telmisartan. 9 predicted indications."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Telmisartan News
@@ -43,6 +43,46 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 
 ## Related News (50)
 
+### [Brain Bleed Reported Among Some Eliquis Patients - Top Class Actions](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY3JTYWZDcDlLNjNjaE5VZUFiOS15Q280ZUdManhmb0l5MlAzTTBidU5DWHQ4WjRDcE5TQ3c1MkNjeHhSQ1FzZHNEUmNaTWliNmRES2RIaFA1UlVhRmZnb0hqMkpBSnB1OEM0QzFpQ1hjMldReEhHMGM2RGNZamxRUEM0NE91WkZxYTcwRU40c2J1WWd6VlV6Rk1mVmExMUtQWGlXUmppTEc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Top Class Actions](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY3JTYWZDcDlLNjNjaE5VZUFiOS15Q280ZUdManhmb0l5MlAzTTBidU5DWHQ4WjRDcE5TQ3c1MkNjeHhSQ1FzZHNEUmNaTWliNmRES2RIaFA1UlVhRmZnb0hqMkpBSnB1OEM0QzFpQ1hjMldReEhHMGM2RGNZamxRUEM0NE91WkZxYTcwRU40c2J1WWd6VlV6Rk1mVmExMUtQWGlXUmppTEc?oc=5)
+
+---
+
+### [This Common Nutrient Shortfall May Raise Brain Bleed Risk By 74%](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTUVHR09wSlp2LXdFaDhPTWZOVEdyNzJyT0gwMXk0SU5wYzQ4cnAybGluSHQxMzlYMFdEU01vZ3JlRy1qTlRMaWtxZWpESFVYWHdyUUx0Q21jTTltSEYyTDM4ZFh6aVh2Y0V5WF96bm1rbDYzMjVxR1dxSEppRW9hUTUxR3A2cXVjZF8xV29NZ2l5VC1JRHVGandDSU9SUzNWQjNpcTFmTm8tLUVEVnhvajlDcmJwY0FM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [MindBodyGreen](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTUVHR09wSlp2LXdFaDhPTWZOVEdyNzJyT0gwMXk0SU5wYzQ4cnAybGluSHQxMzlYMFdEU01vZ3JlRy1qTlRMaWtxZWpESFVYWHdyUUx0Q21jTTltSEYyTDM4ZFh6aVh2Y0V5WF96bm1rbDYzMjVxR1dxSEppRW9hUTUxR3A2cXVjZF8xV29NZ2l5VC1JRHVGandDSU9SUzNWQjNpcTFmTm8tLUVEVnhvajlDcmJwY0FM?oc=5)
+
+---
+
+### [MGM Healthcare Saves 44-Year-Old Woman with Brain Haemorrhage Through Minimally Invasive Procedure Under A ...](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPU25PQmdGZ1RiR2Y2WURmUzVDamJPNURLVktTS2hSODJQc0Z5YzVPOW1waElxMGNLUm9SYVpEUEh4UUVDSzJRMVdodVpFcVRZNFVsNndNREpzNy1TQ2JjS2dxcVhfUmtmX2VSbkh5dkNhNklfeldkU0dpZk90am5zV3ZZakVtam13UE9VNFE1VTdyR1VsV3RNTGdsRkFFOXBSaUNXOEZKRlIzV1BRVkNud19uT3BGeUpZYjlha0JvMnVuek85UlpUTTlmN25McGNPbkJGT0swZWlfZFdfbnFGQWxXV0VkRUdjWGNXdFlXTjNobmxxUVFsOE5tU0FGOWPSAf8BQVVfeXFMT1NuT0JnRmdUYkdmNllEZlM1Q2piTzVES1ZLU0toUjgyUHNGeWM1TzltcGhJcTBjS1JvUmFaRFBIeFFFQ0syUTFXaHVaRXFUWTRVbDZ3TURKczctU0NiY0tncXFYX1JrZl9lUm5IeXZDYTZJX3pXZFNHaWZPdGpuc1d2WWpFbWptd1BPVTRRNVU3ckdVbFd0TUxnbEZBRTlwUmlDVzhGSkZSM1dQUVZDbndfbk9wRnlKWWI5YWtCbzJ1bnpPOVJaVE05ZjduTHBjT25CRk9LMGVpX2RXX25xRkFsV1dFZEVHY1hjV3RZV04zaG5scVFRbDhObVNBRjlj?oc=5)
+
+2026-12-22 <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Chennaionline](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPU25PQmdGZ1RiR2Y2WURmUzVDamJPNURLVktTS2hSODJQc0Z5YzVPOW1waElxMGNLUm9SYVpEUEh4UUVDSzJRMVdodVpFcVRZNFVsNndNREpzNy1TQ2JjS2dxcVhfUmtmX2VSbkh5dkNhNklfeldkU0dpZk90am5zV3ZZakVtam13UE9VNFE1VTdyR1VsV3RNTGdsRkFFOXBSaUNXOEZKRlIzV1BRVkNud19uT3BGeUpZYjlha0JvMnVuek85UlpUTTlmN25McGNPbkJGT0swZWlfZFdfbnFGQWxXV0VkRUdjWGNXdFlXTjNobmxxUVFsOE5tU0FGOWPSAf8BQVVfeXFMT1NuT0JnRmdUYkdmNllEZlM1Q2piTzVES1ZLU0toUjgyUHNGeWM1TzltcGhJcTBjS1JvUmFaRFBIeFFFQ0syUTFXaHVaRXFUWTRVbDZ3TURKczctU0NiY0tncXFYX1JrZl9lUm5IeXZDYTZJX3pXZFNHaWZPdGpuc1d2WWpFbWptd1BPVTRRNVU3ckdVbFd0TUxnbEZBRTlwUmlDVzhGSkZSM1dQUVZDbndfbk9wRnlKWWI5YWtCbzJ1bnpPOVJaVE05ZjduTHBjT25CRk9LMGVpX2RXX25xRkFsV1dFZEVHY1hjV3RZV04zaG5scVFRbDhObVNBRjlj?oc=5)
+
+---
+
+### [Atorvastatin users issued ‘risk of damage’ alert over 1 side effect - The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb25sZkllX19QMVRpeVREcTZNSTlGOFdybkpLT25qeXBrSVV6c1VyTmV1OFRqTklBTVpmeEsxUmJpSC1nZFlBRC10ZjlYaVpsMTFuek9seFNtbmxzcXlMVlB0YnFzQzBrcjZQSHoxZ0ZsdjhvdVFWZUEyYjA0elpOWjhaMmRlSlBzWEpB0gGQAUFVX3lxTE1mZkJNaFBBRmFvcDJVSXVQUUQ1a1laaW9HM09nT1drS05qX0dhdF9zS0N2Y0pIOWt6NFJMWmx3ZnZvOEZtUmlMWWRXQ1dwVzlQZFlkMUd6RlozS2FkRlItcW0weFREMi1XT1A4LWRGOTNJOTVkT0NnUGFmSFFfbDdwNFVIVldqdkk2LXRNZ0J5aA?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-drug-tag">Simvastatin</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb25sZkllX19QMVRpeVREcTZNSTlGOFdybkpLT25qeXBrSVV6c1VyTmV1OFRqTklBTVpmeEsxUmJpSC1nZFlBRC10ZjlYaVpsMTFuek9seFNtbmxzcXlMVlB0YnFzQzBrcjZQSHoxZ0ZsdjhvdVFWZUEyYjA0elpOWjhaMmRlSlBzWEpB0gGQAUFVX3lxTE1mZkJNaFBBRmFvcDJVSXVQUUQ1a1laaW9HM09nT1drS05qX0dhdF9zS0N2Y0pIOWt6NFJMWmx3ZnZvOEZtUmlMWWRXQ1dwVzlQZFlkMUd6RlozS2FkRlItcW0weFREMi1XT1A4LWRGOTNJOTVkT0NnUGFmSFFfbDdwNFVIVldqdkk2LXRNZ0J5aA?oc=5)
+
+---
+
 ### [On her 22nd birthday, a 22-year-old Odisha woman lost her husband to a brain haemorrhage in Surat. Rather - The Times of India](https://news.google.com/rss/articles/CBMimgNBVV95cUxNWHEzNlRSbUxKTTdLNy1CQTViV3owWjczRFJqdkVRNmkwN2lpR1ctSHR6azVwVlNRZzl3Qko2OENKOVhFcmVTVVF0aUdUUGppZ1pLaFF6Qk1FSVRTakxzTGs2MjdzaWd6TVh6ZFBGVDdTc2l0bTBKZkRIb3llLTBwazBERTVDWTlhOVJMWEZDY0NjeWtXVHJOS1F2QlhnZ0h0OHpPVmxFTVNxSlBGSWQtNWNJQWp2M2NxVkdYc0Z6RkFrWHRIU2d6TGdsczhCN2R2ZHFQVjJ2eXZxbGtmQ29HMzdnU0xZaEp2UlN1U0ZGTDJKLURaMVl0TWlpb0hTQXkzbjE0TnZ0X2luWktvYXRnWHFSRjBHcjVMNHBYUlRSaDg1NXBQbHFQS21TaWlzUHMxaVhCc2hZVHlHOVI0U0wtci1QdVRGT2RuR1VTeXlWUElqVGZpSWtJakZUNFRwRGM5UmlUYzV5UGlPemgwQmNCYVkyWEl2ZWl1QWZlTmd2QWI2czNiQ2hadGphc0FFLWNTdHYtMTNlZ0hQZ9IBnwNBVV95cUxNa2hzb2hlcnFNbWI0QUNpeEttekMxX29KV1lNaTRJMmZaYjN6QTdnUnpieFp6U2RKYnotaVZGRFFyaU9oWlQ5anlLWHIxQnBuLXpWejdsU1FWek1kM2dSLVBOYTdDZXlZSHZjdTdCVjJtMHRsRE5FZzlnQWNEMVBNMk9seDdFdmxobHYtbGlYS29fRDhIdHlCaHgxX1Z1NjE5LTFZeU1PNHhUVkRIUWVDZHk4YVFLTzQ0N09QNmhHOUNtLVdRTXBXWk1yVEVMcllqeXBtM1VuQm1sVFVreGQ4ZzJXdFVQTWQwYktyUWNyT2JnSmxZQVVoRVRfNVRVNGJ4QU4teTFyWnJKVDhBMC1BR2kxS3RRTHF6ZDRzRU43VHdPZzIzNXlvd0RGckpWZkZ6c0tKTGVSYVBkOHNZTjFrejBGSVB4cHNhMzkwSHhsWU9EMjFzVEotRjVOYnlzMU9hT2haanJmZjlPemVCTzhwVURCb2JyV0dkaHQwZ0VnU2ktOGJ6bnFwOEJXemRrVTE5MVJlaGhaX1Ntb1dqWC1z?oc=5)
 
 2026-12-22 <span class="news-indication-tag">brain haemorrhage</span>
@@ -50,16 +90,6 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 <span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMimgNBVV95cUxNWHEzNlRSbUxKTTdLNy1CQTViV3owWjczRFJqdkVRNmkwN2lpR1ctSHR6azVwVlNRZzl3Qko2OENKOVhFcmVTVVF0aUdUUGppZ1pLaFF6Qk1FSVRTakxzTGs2MjdzaWd6TVh6ZFBGVDdTc2l0bTBKZkRIb3llLTBwazBERTVDWTlhOVJMWEZDY0NjeWtXVHJOS1F2QlhnZ0h0OHpPVmxFTVNxSlBGSWQtNWNJQWp2M2NxVkdYc0Z6RkFrWHRIU2d6TGdsczhCN2R2ZHFQVjJ2eXZxbGtmQ29HMzdnU0xZaEp2UlN1U0ZGTDJKLURaMVl0TWlpb0hTQXkzbjE0TnZ0X2luWktvYXRnWHFSRjBHcjVMNHBYUlRSaDg1NXBQbHFQS21TaWlzUHMxaVhCc2hZVHlHOVI0U0wtci1QdVRGT2RuR1VTeXlWUElqVGZpSWtJakZUNFRwRGM5UmlUYzV5UGlPemgwQmNCYVkyWEl2ZWl1QWZlTmd2QWI2czNiQ2hadGphc0FFLWNTdHYtMTNlZ0hQZ9IBnwNBVV95cUxNa2hzb2hlcnFNbWI0QUNpeEttekMxX29KV1lNaTRJMmZaYjN6QTdnUnpieFp6U2RKYnotaVZGRFFyaU9oWlQ5anlLWHIxQnBuLXpWejdsU1FWek1kM2dSLVBOYTdDZXlZSHZjdTdCVjJtMHRsRE5FZzlnQWNEMVBNMk9seDdFdmxobHYtbGlYS29fRDhIdHlCaHgxX1Z1NjE5LTFZeU1PNHhUVkRIUWVDZHk4YVFLTzQ0N09QNmhHOUNtLVdRTXBXWk1yVEVMcllqeXBtM1VuQm1sVFVreGQ4ZzJXdFVQTWQwYktyUWNyT2JnSmxZQVVoRVRfNVRVNGJ4QU4teTFyWnJKVDhBMC1BR2kxS3RRTHF6ZDRzRU43VHdPZzIzNXlvd0RGckpWZkZ6c0tKTGVSYVBkOHNZTjFrejBGSVB4cHNhMzkwSHhsWU9EMjFzVEotRjVOYnlzMU9hT2haanJmZjlPemVCTzhwVURCb2JyV0dkaHQwZ0VnU2ktOGJ6bnFwOEJXemRrVTE5MVJlaGhaX1Ntb1dqWC1z?oc=5)
-
----
-
-### [Brain Bleed Reported Among Some Eliquis Patients - Top Class Actions](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY3JTYWZDcDlLNjNjaE5VZUFiOS15Q280ZUdManhmb0l5MlAzTTBidU5DWHQ4WjRDcE5TQ3c1MkNjeHhSQ1FzZHNEUmNaTWliNmRES2RIaFA1UlVhRmZnb0hqMkpBSnB1OEM0QzFpQ1hjMldReEhHMGM2RGNZamxRUEM0NE91WkZxYTcwRU40c2J1WWd6VlV6Rk1mVmExMUtQWGlXUmppTEc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">brain bleed</span>
-
-<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [Top Class Actions](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY3JTYWZDcDlLNjNjaE5VZUFiOS15Q280ZUdManhmb0l5MlAzTTBidU5DWHQ4WjRDcE5TQ3c1MkNjeHhSQ1FzZHNEUmNaTWliNmRES2RIaFA1UlVhRmZnb0hqMkpBSnB1OEM0QzFpQ1hjMldReEhHMGM2RGNZamxRUEM0NE91WkZxYTcwRU40c2J1WWd6VlV6Rk1mVmExMUtQWGlXUmppTEc?oc=5)
 
 ---
 
@@ -80,6 +110,16 @@ Source: [Chronicle Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM3
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNWRIaXhqdUJ0QjJiSjhQaWhrTngyVnpZTzRhX2wyRXNEeGxTRm04cnBRYmpYYVB6eHJ1bmdxV3ZiWDhla25mLWRMSWpDMEFWYW9VUWtRVEVyRkJYNUg1WjdzTXZ1U2pkR3MzTk45YWFuS0VoSzh0N2lCbkJDbzZ5ekg2aUJjSGNJblhpdkZuelVqeXRiR2xj?oc=5)
+
+---
+
+### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">vasospastic angina</span>
+
+<span class="news-basis">Link: “vasospastic angina” → predicted indication “Prinzmetal angina” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
 
 ---
 
@@ -514,46 +554,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtC
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZbHI1NjUzSkl1WkZueHNiNUJYSC1EVUJuR2dodzVBak5qbE5uMkl4VzZBcU5fbFhPXzIzTVUtRmRqekl0UTVQWm1VeDU1NUZrNzdEaC1vbXFvUmRiNkVN?oc=5)
-
----
-
-### [Bluthochdruck erkennen, messen und behandeln: Bielefelder Ärztin gibt Tipps - Neue Westfälische](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmhldkEyN0d5M0RZNzRxTWJGU2FSVGtHandHV3MtdWxPb3dCMGdoRWNRUVFNZGVaQW5OaE0wUGpWLU5ZbDZ1RXdUMWN1aDZmM2c5WGYwUVcxVk5PMndERGlFYVZvS0NfZWZwRE9INmdDZTdNaDlHb3JCQVJiakF2SjJvY2pxMjIxazNRZmZxRlNsem5relllcHlHdURBMFN1YVc1YjVOUEN2ZWJHUG9Hbjdpcldfd1dk?oc=5)
-
-2026-12-09 <span class="news-indication-tag">Bluthochdruck</span>
-
-<span class="news-basis">Link: “Bluthochdruck” → original (approved) indication</span>
-
-Source: [Neue Westfälische](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmhldkEyN0d5M0RZNzRxTWJGU2FSVGtHandHV3MtdWxPb3dCMGdoRWNRUVFNZGVaQW5OaE0wUGpWLU5ZbDZ1RXdUMWN1aDZmM2c5WGYwUVcxVk5PMndERGlFYVZvS0NfZWZwRE9INmdDZTdNaDlHb3JCQVJiakF2SjJvY2pxMjIxazNRZmZxRlNsem5relllcHlHdURBMFN1YVc1YjVOUEN2ZWJHUG9Hbjdpcldfd1dk?oc=5)
-
----
-
-### [Caramel E150a, curcumine, carmin : les colorants vont de pair avec un risque d'hypertension 39 % plus élevé, selon l'Inserm](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVDVWel9wRDNROW8wVFRHMW5xcUtFeEh4b0pjVFkxVDFEWk80X0V6aFdVMEo1WlgyZ050enVOejZ3ZGdHX1lXTUV1MF81SHpWN3VTS0NtMHVEdnpsM2c2RWJ1UF9TbW9ERjA0UWgzQk8xQWpObmkwelZORV9QVHR0S1J1d29Zb1E2N21kZnZla0VNYlZHUC05X1NCeWYwS1c2REIwc1BNR3hacWpOcW92aXN2SU5Mc0ZkMzVaZFBLLXYzSnFkR3ZrdXBabUczLXNlZWxuRjcxUQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">diabète</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [JeChange](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVDVWel9wRDNROW8wVFRHMW5xcUtFeEh4b0pjVFkxVDFEWk80X0V6aFdVMEo1WlgyZ050enVOejZ3ZGdHX1lXTUV1MF81SHpWN3VTS0NtMHVEdnpsM2c2RWJ1UF9TbW9ERjA0UWgzQk8xQWpObmkwelZORV9QVHR0S1J1d29Zb1E2N21kZnZla0VNYlZHUC05X1NCeWYwS1c2REIwc1BNR3hacWpOcW92aXN2SU5Mc0ZkMzVaZFBLLXYzSnFkR3ZrdXBabUczLXNlZWxuRjcxUQ?oc=5)
-
----
-
-### [De las patatas fritas a los envases: las sustancias que ingerimos y que pueden perjudicar nuestra salud cardiovascular - 20 Minutos](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV1N2UFF2TEZVM20yRXk4VVhUakhWNnJMVTA4WmNVenc5TjA1V0tqTVZxYmpZbm1ZV0xudkRGUXpYQ3poTmF5N0Roc1NId2QtTXJtSWtFUkEtbjN0NVR3OXdocHd6c2MwZGcyS2lMWjNFVkVVeFFzX0RBZEdMVlQ0YTA1UDVTWTVCOVJYMEQ0N1VTSkJaTHAySEhaa1d2SmFxMzVERzRleVJRakxnN2RoQkNYTm5QMmdKMjl3MlVHaUR6S2pUMzFLSm9hMEhORFlOaWVZWEFRYWlZMlJHMUJXME1yT0JLekMwMjZIYg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Link: “hipertensión” → original (approved) indication</span>
-
-Source: [20 Minutos](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV1N2UFF2TEZVM20yRXk4VVhUakhWNnJMVTA4WmNVenc5TjA1V0tqTVZxYmpZbm1ZV0xudkRGUXpYQ3poTmF5N0Roc1NId2QtTXJtSWtFUkEtbjN0NVR3OXdocHd6c2MwZGcyS2lMWjNFVkVVeFFzX0RBZEdMVlQ0YTA1UDVTWTVCOVJYMEQ0N1VTSkJaTHAySEhaa1d2SmFxMzVERzRleVJRakxnN2RoQkNYTm5QMmdKMjl3MlVHaUR6S2pUMzFLSm9hMEhORFlOaWVZWEFRYWlZMlJHMUJXME1yT0JLekMwMjZIYg?oc=5)
-
----
-
-### [Certains colorants contenus dans des boissons et aliments et des substances chimiques présentes dans les emballages, peuvent favoriser certaines maladies chroniques, selon deux études françaises - Jean-Marc Morandini](https://news.google.com/rss/articles/CBMi5AJBVV95cUxQbVg5bmgtS1NZYVpzTHVnaThPT3pIWGloWGx4TkRxcmpYZXh2b3paUEVRWXZRUFYza3dLTG92Q2RyZU1mMkFMUEFxdUZsUTVsUlZnTWRFZEppaVlIYndNeDRYU2d6UUFnazR0OFNyQzgyc0xweUVuZDU2NkZIOXZzQ1JNZm42N0szQTNMMFI1VGJLVmZqLUtpWXNwRHNvQlk2VXVpZ1g5T1I0XzB4RWtnS3NHT21zMVh2ZVhTaWo2ZnNUNDVPX1R0TkJzcXpvREhxc1RBMVhkZWo1Z29JTWN3b0dEMDk0aUVYSFU5cU9OeV9uRjc0bk5oamVfanBXMVNPZmROeEl1eFlsTzk2bmlqVi1oQmUtX0VMQ3BtUVB3MGY4YlROV1lBREI3TWh2a3hzalViRUlfU1p2OWw1OFA4NF92R1QyWEVoQkEwMWFndDJlTHpyQzZxT2Z3dzB1THB4M3F2bw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">diabète</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Jean-Marc Morandini](https://news.google.com/rss/articles/CBMi5AJBVV95cUxQbVg5bmgtS1NZYVpzTHVnaThPT3pIWGloWGx4TkRxcmpYZXh2b3paUEVRWXZRUFYza3dLTG92Q2RyZU1mMkFMUEFxdUZsUTVsUlZnTWRFZEppaVlIYndNeDRYU2d6UUFnazR0OFNyQzgyc0xweUVuZDU2NkZIOXZzQ1JNZm42N0szQTNMMFI1VGJLVmZqLUtpWXNwRHNvQlk2VXVpZ1g5T1I0XzB4RWtnS3NHT21zMVh2ZVhTaWo2ZnNUNDVPX1R0TkJzcXpvREhxc1RBMVhkZWo1Z29JTWN3b0dEMDk0aUVYSFU5cU9OeV9uRjc0bk5oamVfanBXMVNPZmROeEl1eFlsTzk2bmlqVi1oQmUtX0VMQ3BtUVB3MGY4YlROV1lBREI3TWh2a3hzalViRUlfU1p2OWw1OFA4NF92R1QyWEVoQkEwMWFndDJlTHpyQzZxT2Z3dzB1THB4M3F2bw?oc=5)
 
 ---
 

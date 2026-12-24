@@ -3,7 +3,7 @@ layout: default
 title: "bilharzia (urinary schistosomiasis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about bilharzia (urinary schistosomiasis). 3 articles, 2 related drugs."
+description: "Health news about bilharzia (urinary schistosomiasis). 3 articles, 1 related drugs."
 permalink: /news/urinary-schistosomiasis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about bilharzia (urinary schistosomiasis)?">
-<strong>bilharzia (urinary schistosomiasis)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>bilharzia (urinary schistosomiasis)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">

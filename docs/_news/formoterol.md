@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Formoterol. 2 predicted indications."
 permalink: /news/formoterol/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Formoterol News
@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Formoterol with the latest h
 </div>
 
 ## Related News (25)
+
+### [SEPAR alerta de los factores navideños que pueden agravar el asma y la EPOC - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNXBmbVFXNGx0bDRDMFkwWllPOFAzUnhhb3ZVWTNHUGNlVkt4ZGlBRG5MYjNWMFFIMUhiTjdUaFBfSkhSMThya21KZFFNb3dtS29Qd0NSYnNram9GZ2pMaS1OT1lKeUtsR21kajgzYkIwTTlraTUyWTctQThZdnZmODhlWVBWeThzbGVNVm5KelNJblA0RmVTNzBiZnBuZjJtWE1GWEZ6dDRLQW94eVg5VzdrVXo4TTUtXzVzYS1fVnlqUdIBvAFBVV95cUxNRGdiLTBScllqUW1RcjBLMWFPdW1kamI3emJXdVNaU204Z3VXejJhNlJDdzRrRzJFUTcycGZBbHFIVGZ4NnozaGRwM2dJV3Y4dzNCa1Nscm1HSjRNQkk4R2F5N3kyVElHeWRkbTJFbktabjJVN0FXSmpEbUZhSnRWeTdJNzR1cEdLb2JybUdKRTJ2NVBkLVpFTlB5TVVZVTljMHdLNFdPT1FFdTlWTEF5d1RYb1BhMWhmbHNpVQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">asma</span>
+
+<span class="news-basis">Link: “asma” → original (approved) indication</span>
+
+Source: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNXBmbVFXNGx0bDRDMFkwWllPOFAzUnhhb3ZVWTNHUGNlVkt4ZGlBRG5MYjNWMFFIMUhiTjdUaFBfSkhSMThya21KZFFNb3dtS29Qd0NSYnNram9GZ2pMaS1OT1lKeUtsR21kajgzYkIwTTlraTUyWTctQThZdnZmODhlWVBWeThzbGVNVm5KelNJblA0RmVTNzBiZnBuZjJtWE1GWEZ6dDRLQW94eVg5VzdrVXo4TTUtXzVzYS1fVnlqUdIBvAFBVV95cUxNRGdiLTBScllqUW1RcjBLMWFPdW1kamI3emJXdVNaU204Z3VXejJhNlJDdzRrRzJFUTcycGZBbHFIVGZ4NnozaGRwM2dJV3Y4dzNCa1Nscm1HSjRNQkk4R2F5N3kyVElHeWRkbTJFbktabjJVN0FXSmpEbUZhSnRWeTdJNzR1cEdLb2JybUdKRTJ2NVBkLVpFTlB5TVVZVTljMHdLNFdPT1FFdTlWTEF5d1RYb1BhMWhmbHNpVQ?oc=5)
+
+---
 
 ### [Descubren dos nuevos perfiles de asma infantil que podrían mejorar los tratamientos personalizados](https://news.google.com/rss/articles/CBMijgJBVV95cUxQeThCSW5rMjh2NnE3ZnFCUnk1TTQtcENEQTZ2WWNUZmFBdkx2REJCMldKTFI1dnVmYnFLa3RvY084YjREbmpVVUl2d1l0OE44RTByTFlMYzhoX1QtNHdDaksxYzlfSk8zeTgyNmFqMTlyVU5rYWN1UGl5Nmh3ME96cFBrQTVSeDB1cF9mYnZkX0xqejdDRTdtbnQwWjBrTl8zZVp6VG53a1dFWVpjOEFPR0dCbWRzaTF1bTBqM3JLaTJ3UnFSSzNSREdNdlRxZDlkbFpDcGxzZFBSY010LW14bVFkSEdab3dEYjV2dy0yYnk1dXd2dFZEQjlVRVd5UTBUWkRNUEFvbFJJdEdsMkHSAY4CQVVfeXFMT215dVd0RVFTLWRzeXJSUWZJNTFxUmJwcjJ5WEJzSEgzS2QtdzlYT1gwUjNMUW1KbC1tU05sTjBRVHpHQnZ3Z1RUTDdPTWtZM3RFckZhdHlQZW9OaXZhd080aHA5VXZQR3Q2QUlZQUdTdDZaYWdCWEstZFZveFNMNXcyNGtCamFIeWx6VUFldGJtVEY1TERhNms5MFlwaU1mVEItVGQ1dFprVGJ6bThSX2xlT0F4aWVTZ0FEZTcwZXVHY3pxTEtkaVh3VTZkbjRUOTY2ZjhLWW5pdGdqTGZ0cmV0VkZjVHdhd1lHdzNCVHB2dndKVFVXVy1TOGRXUTdvWjNHUUlMR0pJcmxROFhB?oc=5)
 
@@ -273,16 +283,6 @@ Source: [Наша Ніва](https://news.google.com/rss/articles/CBMiRkFVX3lxTFB
 <span class="news-basis">Link: “asma” → original (approved) indication</span>
 
 Source: [Mondosanità](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdGt0emtRMzRWN0FISjU3eC1va01saVpmZnVrVVEtTnhKdUpWVG91RS1YMTlqSklKb1plQ3ZSM3c2N1E1SXpINDh4RGc3N1lRVS1ab1Z4bmRBMEVPME1CS3lRZ1NXbXhqS2pBUzhSamkxcGR1OU1kcnl1UFM3OFhDUDhLdXc2cU5wbHMzSVAydGM5Q1FueWpUWTg1eFVUby10bzJiVHk5N25EUGExdGtMUHN4VERXYzBQS0pjdjNINmV6cWZMUldTX1BGS0RxUm43UUk5d05rSC1UR28xRGJodTF6a2JSakhs?oc=5)
-
----
-
-### [Pourquoi l'orage aggrave l'asthme : l'humidité fait éclater les grains de pollen en fragments qui entrent dans les bronches](https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2hzb1NKUDUxUDNJLVBzMUpueV92QU5VSDhlV3hBcGZ6SE90d2J0c0RNUDVnU3llQ0dKTzlEeVZIYnRUWHd6RzdjeTE0bFBabV84QUxqck4zWDY3cnpvWUFyeXFtdnF4Yk5waXo0eUwxWEd0THF5VTdnT3U3ODdSVlBBT0J1M3o2OTZfczA1S053TlN4Uk0zLU5KTnVxaXNtcjNJQjV2VkJBQWhrYzFCQUxaNWJZVFE?oc=5)
-
-2026-11-23 <span class="news-indication-tag">asthme</span>
-
-<span class="news-basis">Link: “asthme” → original (approved) indication</span>
-
-Source: [JeChange](https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2hzb1NKUDUxUDNJLVBzMUpueV92QU5VSDhlV3hBcGZ6SE90d2J0c0RNUDVnU3llQ0dKTzlEeVZIYnRUWHd6RzdjeTE0bFBabV84QUxqck4zWDY3cnpvWUFyeXFtdnF4Yk5waXo0eUwxWEd0THF5VTdnT3U3ODdSVlBBT0J1M3o2OTZfczA1S053TlN4Uk0zLU5KTnVxaXNtcjNJQjV2VkJBQWhrYzFCQUxaNWJZVFE?oc=5)
 
 ---
 

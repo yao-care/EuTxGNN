@@ -1,6 +1,6 @@
 ---
 layout: id_redirect
-permalink: /news/irbesartan-hydrochloride/
+permalink: /news/tenofovir-disoproxil-succinate/
 sitemap: false
 search_exclude: true
 nav_exclude: true

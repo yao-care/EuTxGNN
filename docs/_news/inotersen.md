@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Inotersen. 10 predicted indications."
 permalink: /news/inotersen/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Inotersen News
@@ -43,6 +43,96 @@ This page combines the AI-predicted indications for Inotersen with the latest he
 </div>
 
 ## Related News (50)
+
+### [Meningitis Cases Quadruple in Gaza, Infants Hit Hardest - - IMEMC News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPXzRHdDMwbDEtVGRtLUtQS3pPTGo1YXFFM0Vkdkk1R0hWMnBhdF9EbXQ3eG9PUVM2RDVXdzZZSWRYbXVKbVo5ZGgtVnhWTE4xaDhqSEpGR1VtNVQ4bXFLMkVpcUZnLVFFaGtJa0x5anp5TnJweTVnbklXZHVvLVdMMkVnSXZ2eE44?oc=5)
+
+2026-12-24 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [- IMEMC News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPXzRHdDMwbDEtVGRtLUtQS3pPTGo1YXFFM0Vkdkk1R0hWMnBhdF9EbXQ3eG9PUVM2RDVXdzZZSWRYbXVKbVo5ZGgtVnhWTE4xaDhqSEpGR1VtNVQ4bXFLMkVpcUZnLVFFaGtJa0x5anp5TnJweTVnbklXZHVvLVdMMkVnSXZ2eE44?oc=5)
+
+---
+
+### [Comedian Lee Kyung-sil Reveals Childhood Meningitis on YouTube](https://news.google.com/rss/articles/CBMid0FVX3lxTE9PVU9wOEEwdDhwLU1TTjR4MjJaRTZTSVlwc0RSajkxUjlhUzg2S2dIRzcxSWZiWnEwR3V5ei05RXhuM2pkUFkyR2RENFVzWlAxZnJMRlFYaEpZay1kTU1fZEt5aUxGVm1Ga3FvR0NCbVJMZXU3Q2ow?oc=5)
+
+2026-12-23 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE9PVU9wOEEwdDhwLU1TTjR4MjJaRTZTSVlwc0RSajkxUjlhUzg2S2dIRzcxSWZiWnEwR3V5ei05RXhuM2pkUFkyR2RENFVzWlAxZnJMRlFYaEpZay1kTU1fZEt5aUxGVm1Ga3FvR0NCbVJMZXU3Q2ow?oc=5)
+
+---
+
+### [Lee Kyung-shil: “Didn’t Know It Was Meningitis, Took Only Painkillers... No Money to Go to the Hospital”](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1ckJOV2VrbHJ2SjNfaHQ5dG1YX01qb3JqZS1WcG5GUmRiRzFEUzg4U3EwWkFhb01sVkwzM1l4Z0VaRlh0Q2I3NG4tLTNxN2ZydThhUkpTM1llTDczYkstZzgyTQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1ckJOV2VrbHJ2SjNfaHQ5dG1YX01qb3JqZS1WcG5GUmRiRzFEUzg4U3EwWkFhb01sVkwzM1l4Z0VaRlh0Q2I3NG4tLTNxN2ZydThhUkpTM1llTDczYkstZzgyTQ?oc=5)
+
+---
+
+### [Lee Kyung-sil Took Only Painkillers Despite Having Meningitis... “It Was the Most Painful Thing, Except for Giving Birth” ('Our Mom')](https://news.google.com/rss/articles/CBMigwFBVV95cUxQS2RyNzJ5UFBPV000U1phc0dKcUE4TUhORlhYX0loNTNKTGRpVUxvMFlaWGZhaXFGLWpUZTBtc0N1blpzQVV3aGpIUVNkY2hmQ2ZjU24yX3Fld1NRODRSaU1ONVl1bzI3NGdvRmtuVXNHdWdOYy1GZk9COU45RzdBUjFwTQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxQS2RyNzJ5UFBPV000U1phc0dKcUE4TUhORlhYX0loNTNKTGRpVUxvMFlaWGZhaXFGLWpUZTBtc0N1blpzQVV3aGpIUVNkY2hmQ2ZjU24yX3Fld1NRODRSaU1ONVl1bzI3NGdvRmtuVXNHdWdOYy1GZk9COU45RzdBUjFwTQ?oc=5)
+
+---
+
+### [Atypical Presentation of Group B Streptococcus Meningitis With Acute Optic Neuropathy in a Toddler: A Case Report](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNENQQjFNSWVQbEhpNDdud2drYTVyNFZUNUlyVEN3X3E1SGpXRnZZdTRkekZmX3Y4bUhuN0lLblZwNDBQRHNRcllnTzFQc0xmTlNreGRMX1dhVW85YUUzQ3B3NkRYOFNLZFlfUlF5SEpPVXRPaG9YaXRzN0R2cS1KaTJZZGZ6THZTRjRodHFycEhzNFFuMzQtNVBFNVk4R0k4UkpJSVdpMGZMX2JPNnVwNXVxWWhvalFuWjZwc2xnTGlMazhaYXBfQ01CWF9sd0ZjOEVLeWJLZW50eTN2dzNTenBkTmpUZw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNENQQjFNSWVQbEhpNDdud2drYTVyNFZUNUlyVEN3X3E1SGpXRnZZdTRkekZmX3Y4bUhuN0lLblZwNDBQRHNRcllnTzFQc0xmTlNreGRMX1dhVW85YUUzQ3B3NkRYOFNLZFlfUlF5SEpPVXRPaG9YaXRzN0R2cS1KaTJZZGZ6THZTRjRodHFycEhzNFFuMzQtNVBFNVk4R0k4UkpJSVdpMGZMX2JPNnVwNXVxWWhvalFuWjZwc2xnTGlMazhaYXBfQ01CWF9sd0ZjOEVLeWJLZW50eTN2dzNTenBkTmpUZw?oc=5)
+
+---
+
+### [Progressive obstruction of election boards: Hibernation, resignations, and even meningitis](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNU95a0IwSGJWSjhJLS1wVUZHcDc4VU5kdHNLYUNmX0l1Rzh4TUFENnNuZFdWdHQ1WXdfQm1kWUdmS1ZHT0NZZm1tbjNGU1ZxNk1qaG9nX0VGZUlybkFzV1V1QjJJN3I5bWJyd2xQbWVlVm1hV2hGSmc1bWdLZlZKbGVQMU9LTE5KdmlwaGZqNEk1MzV1czgw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [vreme.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNU95a0IwSGJWSjhJLS1wVUZHcDc4VU5kdHNLYUNmX0l1Rzh4TUFENnNuZFdWdHQ1WXdfQm1kWUdmS1ZHT0NZZm1tbjNGU1ZxNk1qaG9nX0VGZUlybkFzV1V1QjJJN3I5bWJyd2xQbWVlVm1hV2hGSmc1bWdLZlZKbGVQMU9LTE5KdmlwaGZqNEk1MzV1czgw?oc=5)
+
+---
+
+### [Meningitis Cases Quadruple, Threatening Gaza’s Infants... - Jordan News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbnlWMkt6X2t1N1g0QXZuTFZMem1MU0VNUy1rVnhxdXFhSmRIdkxBTWZfTHZFdjc4Vy1pXy1aMFNSdHRMa1RZUnc1c3Y5RllRYUVUNm9UOHczaUR2UXNLbURUNTVELUtNaFNvTzlDYnZ4d2tzVHIya2xzOFg3ZUJtN3FwNmxjenk0aTYtank5TlRNVUU5bG9QQ09DZzJ5VWNxNHFFdWhqNjdKV1NB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [Jordan News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbnlWMkt6X2t1N1g0QXZuTFZMem1MU0VNUy1rVnhxdXFhSmRIdkxBTWZfTHZFdjc4Vy1pXy1aMFNSdHRMa1RZUnc1c3Y5RllRYUVUNm9UOHczaUR2UXNLbURUNTVELUtNaFNvTzlDYnZ4d2tzVHIya2xzOFg3ZUJtN3FwNmxjenk0aTYtank5TlRNVUU5bG9QQ09DZzJ5VWNxNHFFdWhqNjdKV1NB?oc=5)
+
+---
+
+### [UNRWA reports eightfold surge in meningitis cases in Gaza amid deteriorating health conditions - İlke Haber Ajansı](https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ01INmJjTWUzUnBzSVlmTUZxRDQzU1lUcTU1Y211clJwQnpwTUZueHpaUC1vZU1KX1VhMlFmOW9XTWd4bmMwN0k2YzhNeUdaNHZtVG1kRlA2cUk0SUxyOGJBZlRYelM2N2ZJX0pLdnlaTUhBbmc1b1p0TDVrQVFCVlhUcVdnNTVUU1pkQXltUkpRT3cwcEtKdC1TcUwwWE94SERCSTFhNUFXRFM1aTUxWnRjVjAzMUtUVTBWLVZHRnZyd0JRUXpxNXdjcmtOQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [İlke Haber Ajansı](https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ01INmJjTWUzUnBzSVlmTUZxRDQzU1lUcTU1Y211clJwQnpwTUZueHpaUC1vZU1KX1VhMlFmOW9XTWd4bmMwN0k2YzhNeUdaNHZtVG1kRlA2cUk0SUxyOGJBZlRYelM2N2ZJX0pLdnlaTUhBbmc1b1p0TDVrQVFCVlhUcVdnNTVUU1pkQXltUkpRT3cwcEtKdC1TcUwwWE94SERCSTFhNUFXRFM1aTUxWnRjVjAzMUtUVTBWLVZHRnZyd0JRUXpxNXdjcmtOQQ?oc=5)
+
+---
+
+### [Emmy H's story - Meningitis Now](https://news.google.com/rss/articles/CBMijAFBVV95cUxPUVpnSHZ5Yk1iTHRGMHFiR1RTZlctN3d0UFhEMWVSQU14bm9FcnB2NXVQWk5fbkxIX2Nqb2VtV0VfQXVqc2JRT3FLT0pZME5hY2tHZ1ZEb2I0ajRwQ3BjZFlWOGNkZEFFbllGaGFLVHZFRlJLRWNCdmFuekZRUEg3c0tWdC1ySTRrZ0VJVw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [Meningitis Now](https://news.google.com/rss/articles/CBMijAFBVV95cUxPUVpnSHZ5Yk1iTHRGMHFiR1RTZlctN3d0UFhEMWVSQU14bm9FcnB2NXVQWk5fbkxIX2Nqb2VtV0VfQXVqc2JRT3FLT0pZME5hY2tHZ1ZEb2I0ajRwQ3BjZFlWOGNkZEFFbllGaGFLVHZFRlJLRWNCdmFuekZRUEg3c0tWdC1ySTRrZ0VJVw?oc=5)
+
+---
 
 ### [Casadei out two months with appendicitis at FC Annecy - Tu Futbolero](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbm9Ka1lMNEROSTlmQXAyY0J2eHhtZzUwSEZNbjhBNU83QmlkeExnYVFEcVMwVXBLY3dvOFlPTmJhcnVudEYwVTh2OUN4bWhFUk02VE0ycUhqQ0JmVzVhQkstRV9CelpfQi1xcDdmTF9RSHNRZ25SbURjQWJYMVFSOFNmeXE5UDZZR1ZvOURZd0xkVmRVZEhaaVBTb1g?oc=5)
 
@@ -461,96 +551,6 @@ Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia
 <span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbVd4RHVabElkZXZpUFZhSk1JdEZzX05DTURuNnNzVjB2RDNHbUNQUWtSUVZNRVR6NFZNZEVPRHQzd0xnVWhsdkpyZklvOEhaRV9vRmFoZE5GX1F4UTRIOUxmWlhEUERlZlQxWEx5MHN0UzNtOHI5LWtjOVFmMVk1NE9FOHZpTEVCUFNkRkx0UEo3QWx1UmxJemw2d2NaNU9kTk5iTXpabUgteUJRQ0hxS2F2cGxaN0VLZW14LUx6RWZaYmsydmNhNHgtUHNVa3dXd2hwUg?oc=5)
-
----
-
-### [Death rate from meningitis, 2023 | Global Health - Our World in Data](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdjItUHhGNDJmR2d3QzlKUVhiNTJVMnpBaWI0V3Q3OW1NblZSV3VBVWJ6TXJ0bEgzVWhCTjNTdXRkSFh6UFUyTDZQaHR6MjFVa0F3Y0FhTmZIQVpJSTI2amFiaDlXZU4xZmF2REcwUUhvR3ZnUk9QVkpHbDlqZmlhcW5EU3FBZ05VZmRRRXJVYWppS1ZLRHh3VTNacHFfbU15ZzlTMWkzSFNXZnNEWWNZV0UyOHFBY0Q0ejNhRmI5SkUwQnpkMjUxUVBxVQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">meningitis</span>
-
-<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
-
-Source: [Our World in Data](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdjItUHhGNDJmR2d3QzlKUVhiNTJVMnpBaWI0V3Q3OW1NblZSV3VBVWJ6TXJ0bEgzVWhCTjNTdXRkSFh6UFUyTDZQaHR6MjFVa0F3Y0FhTmZIQVpJSTI2amFiaDlXZU4xZmF2REcwUUhvR3ZnUk9QVkpHbDlqZmlhcW5EU3FBZ05VZmRRRXJVYWppS1ZLRHh3VTNacHFfbU15ZzlTMWkzSFNXZnNEWWNZV0UyOHFBY0Q0ejNhRmI5SkUwQnpkMjUxUVBxVQ?oc=5)
-
----
-
-### [COGAT accuses WHO of misleading claims on Gaza medical aid amid meningitis rise - The Jerusalem Post](https://news.google.com/rss/articles/CBMiXEFVX3lxTE84dDFaR0ZjWlJTRUYxaGtmMU9Wcllxc2piWTZ2UHdNcC1sX2RlV1B2WjJzd1RiM3VGa2I3TmxpSFRibk1DVlMzeVRZb2c3RmZUaFZXRExZbmFUd3RZ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">meningitis</span>
-
-<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
-
-Source: [The Jerusalem Post](https://news.google.com/rss/articles/CBMiXEFVX3lxTE84dDFaR0ZjWlJTRUYxaGtmMU9Wcllxc2piWTZ2UHdNcC1sX2RlV1B2WjJzd1RiM3VGa2I3TmxpSFRibk1DVlMzeVRZb2c3RmZUaFZXRExZbmFUd3RZ?oc=5)
-
----
-
-### [A Cal Poly meningitis case and undersheriff out. This week’s top stories - San Luis Obispo Tribune](https://news.google.com/rss/articles/CBMib0FVX3lxTE0wTnJEZklhVHFkLXA3VFEyN0ZlYjNpR2tlWENKYkpZd2sxbEF6RUZtY1BxMi1ad1BnZ3djYVJsQTRhWTNYODItZUZ0bjZ6MjFuMmFhNFlBNy1UQ1BqOU9FOTRPclBzZ2F0MVJsSzJmONIBb0FVX3lxTE04bmhjbVhCN2pMMGFYSWRhNDk0NEtyOFNwX1E0cERqUnRMLXBIYXo3b1dwR0tkMzFaeVFNaDBqWkJDSWhlYTItQjJwMTVEZG9Wb3pSb2hPeXBSUlFvaS1ncnk2QWJmaEhyc0Zxbzduaw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">meningitis</span>
-
-<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
-
-Source: [San Luis Obispo Tribune](https://news.google.com/rss/articles/CBMib0FVX3lxTE0wTnJEZklhVHFkLXA3VFEyN0ZlYjNpR2tlWENKYkpZd2sxbEF6RUZtY1BxMi1ad1BnZ3djYVJsQTRhWTNYODItZUZ0bjZ6MjFuMmFhNFlBNy1UQ1BqOU9FOTRPclBzZ2F0MVJsSzJmONIBb0FVX3lxTE04bmhjbVhCN2pMMGFYSWRhNDk0NEtyOFNwX1E0cERqUnRMLXBIYXo3b1dwR0tkMzFaeVFNaDBqWkJDSWhlYTItQjJwMTVEZG9Wb3pSb2hPeXBSUlFvaS1ncnk2QWJmaEhyc0Zxbzduaw?oc=5)
-
----
-
-### [Today's Headlines: US F-16 Shot Down over Hormuz | Floods Hit Gaza Camps | Meningitis Spreads - Palestine Chronicle](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQXzQ2bGo4OWM2SGNZMVR6eHhQaW82UDUyOGhJWDhfdF8xUmdCYWRTT2pmVGRFZDgxSDVQMGJRWi1jQkk0VWVhSmMwZW16Q19pbGJzQ1VQUkU5bGVLZmEtaXpENE5rYVUxVmMxX2xTdnJyekRaYjhOUnRDTndfUVU0WWl1R3hrZzdNb3hoYjBLaVFoUVI0ZHAtZEs4REFoalRXbUYtUWluSS13WWlCUG83UWFUZXdqdFQteFk5NVg5a3k?oc=5)
-
-2026-12-05 <span class="news-indication-tag">meningitis</span>
-
-<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
-
-Source: [Palestine Chronicle](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQXzQ2bGo4OWM2SGNZMVR6eHhQaW82UDUyOGhJWDhfdF8xUmdCYWRTT2pmVGRFZDgxSDVQMGJRWi1jQkk0VWVhSmMwZW16Q19pbGJzQ1VQUkU5bGVLZmEtaXpENE5rYVUxVmMxX2xTdnJyekRaYjhOUnRDTndfUVU0WWl1R3hrZzdNb3hoYjBLaVFoUVI0ZHAtZEs4REFoalRXbUYtUWluSS13WWlCUG83UWFUZXdqdFQteFk5NVg5a3k?oc=5)
-
----
-
-### [Flooding hits 12 displacement camps in Gaza, meningitis cases rise](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbmhDN0JhRFVLTWlBSzBBODlNR0lIaUZEeTdHUVU1WEpIczNBVmZRX1ZBWnlZeC14ODFYQ2NMUmZNSDREM0FBOXVLcDV0UEg5c3lEdkg2QlQ5bG1mX2J3OGF1WWxlTHdvUDVPeWRRRllxdklmXzFqSGFJRmNfbS1vNml1Q0FWSFpaSldWaml5eE5QNHYtbWlnejRNUUJpYjVMeFY3NU1tUWhKTUZWY2VJOU5hUdIBuAFBVV95cUxQZm5JOWRzeEI0SVlGbk5yRTB5V3BMcmlQSWc0bUJfbkMtS2VidFpLemlWbVFPQ2ZUazJJWjE1cGV6eDRmVHlfd2lpa2hwSU9MWTdmN1ZhdFlFOFlIcjNkVUlWU3YxWVJGR0ZRYUk2QUtZdGE2aHQwSVY0anYtMzF3clh0QVp6eVNuUkR4VHpBQWRCSUZHVXRuSlhQNDJ5WHY3cDBKaTNrazdoZlJFbHZoWTVCRmh1YllC?oc=5)
-
-2026-12-05 <span class="news-indication-tag">meningitis</span>
-
-<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
-
-Source: [Madhyamam](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbmhDN0JhRFVLTWlBSzBBODlNR0lIaUZEeTdHUVU1WEpIczNBVmZRX1ZBWnlZeC14ODFYQ2NMUmZNSDREM0FBOXVLcDV0UEg5c3lEdkg2QlQ5bG1mX2J3OGF1WWxlTHdvUDVPeWRRRllxdklmXzFqSGFJRmNfbS1vNml1Q0FWSFpaSldWaml5eE5QNHYtbWlnejRNUUJpYjVMeFY3NU1tUWhKTUZWY2VJOU5hUdIBuAFBVV95cUxQZm5JOWRzeEI0SVlGbk5yRTB5V3BMcmlQSWc0bUJfbkMtS2VidFpLemlWbVFPQ2ZUazJJWjE1cGV6eDRmVHlfd2lpa2hwSU9MWTdmN1ZhdFlFOFlIcjNkVUlWU3YxWVJGR0ZRYUk2QUtZdGE2aHQwSVY0anYtMzF3clh0QVp6eVNuUkR4VHpBQWRCSUZHVXRuSlhQNDJ5WHY3cDBKaTNrazdoZlJFbHZoWTVCRmh1YllC?oc=5)
-
----
-
-### [WHO: Over 570 Suspected Meningitis Cases, 3 Deaths Recorded in Gaza - اسلام تايمز](https://news.google.com/rss/articles/CBMirAFBVV95cUxQU2pjaU9KWHAtOUhVc0dJU0s4dmF4SS02cjZMOHB6cU95MUItb2RoYS1KOEl0b3c5ckpscHRWUDJkZldfNjFzaVpobkVTbU5VVkktUkdlY2xSZ2VhQkd4bUdpUGpuaVk5Z1FpWVpTZ3BzM21WRDY2VEpaeTB4bWJQTnQ2VzZfNzNENFVfWXF0bzFKbUI2cHYyM3pfajBNS0FTRnplOThKQzR3MG41?oc=5)
-
-2026-12-05 <span class="news-indication-tag">meningitis</span>
-
-<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
-
-Source: [اسلام تايمز](https://news.google.com/rss/articles/CBMirAFBVV95cUxQU2pjaU9KWHAtOUhVc0dJU0s4dmF4SS02cjZMOHB6cU95MUItb2RoYS1KOEl0b3c5ckpscHRWUDJkZldfNjFzaVpobkVTbU5VVkktUkdlY2xSZ2VhQkd4bUdpUGpuaVk5Z1FpWVpTZ3BzM21WRDY2VEpaeTB4bWJQTnQ2VzZfNzNENFVfWXF0bzFKbUI2cHYyM3pfajBNS0FTRnplOThKQzR3MG41?oc=5)
-
----
-
-### [WHO reports over 570 suspected meningitis cases in Gaza - Pajhwok Afghan News](https://news.google.com/rss/articles/CBMikAFBVV95cUxOMElaZ19ydnp1eWRWU3lMQWxDWXRCaXVKc0ZWU01vaTNvWEdMVDA2TlJCam1wb3VYMGdBYVBtMDJiYTE2WmpxQk1kZWg0XzFXdnU1WEQxbFMybEtVMndUM3c5WlUwWXpKZG5TMHlOcUFpc2VsUTFJMlVCU1JmRTluRy1zbDR4aDMxX0Z5TjNLVTE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">meningitis</span>
-
-<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
-
-Source: [Pajhwok Afghan News](https://news.google.com/rss/articles/CBMikAFBVV95cUxOMElaZ19ydnp1eWRWU3lMQWxDWXRCaXVKc0ZWU01vaTNvWEdMVDA2TlJCam1wb3VYMGdBYVBtMDJiYTE2WmpxQk1kZWg0XzFXdnU1WEQxbFMybEtVMndUM3c5WlUwWXpKZG5TMHlOcUFpc2VsUTFJMlVCU1JmRTluRy1zbDR4aDMxX0Z5TjNLVTE?oc=5) · [ABNA English](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUTk5VmVkUEt5SGJGZEpwTFl1aWpyMU56ME9sdVNPU3RHSmR6LWdycHoxZURyVFZjeXlmQm1KOXRYd0RmZHA3bURmRFJsS1hhcXRWR2hibjdPVE1PejdhWHRqZXRoU0lRWnVTUmVZVlNVT2RTdnlVMnR3Rm5PajdMMUpZWTNhazRsbUlUUlJncWN2ZXhv?oc=5)
-
----
-
-### [Hunderte von Menschen müssen vorbeugend Antibiotika einnehmen, um einer Meningokokken-Erkrankung vorzubeugen, was Besorgnis über das Infektionsrisiko auslöst.](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVXNrS3FtcU1IQm9QTzRvX3dmeDMza2NPRnBCVEVyajdQTXkwemZMd3pNcmVQSUwyaHVsaDNWWHNROWxWaWV0Sl9GOXVqdTdFZWQ0NEltSHN5aTJBZlBPa1RiZVZZQ2F4TEVaZ3c4QlFVTHlHLTQxNXJld3IwUWR1NnlBZXg3b3NxWDQ1X2RCaTBfRWtjZGwyR1UyUFhFM0dOUG1jajRTR1dCUG01TlB1Tnpnamg?oc=5)
-
-2026-12-05 <span class="news-indication-tag">meningitis</span>
-
-<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVXNrS3FtcU1IQm9QTzRvX3dmeDMza2NPRnBCVEVyajdQTXkwemZMd3pNcmVQSUwyaHVsaDNWWHNROWxWaWV0Sl9GOXVqdTdFZWQ0NEltSHN5aTJBZlBPa1RiZVZZQ2F4TEVaZ3c4QlFVTHlHLTQxNXJld3IwUWR1NnlBZXg3b3NxWDQ1X2RCaTBfRWtjZGwyR1UyUFhFM0dOUG1jajRTR1dCUG01TlB1Tnpnamg?oc=5)
-
----
-
-### [WHO Warns of Fourfold Increase in Suspected Cases of Meningitis in Gaza Palestine](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9HRVdWVDBVeEdHYl85TFcwaXplNjVGRmk4VDBsMFA5bGpEelFwTjYtcXlieTBTWTByTWpJbm5QajVWZlk?oc=5)
-
-2026-12-05 <span class="news-indication-tag">meningitis</span>
-
-<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
-
-Source: [VOI.ID](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9HRVdWVDBVeEdHYl85TFcwaXplNjVGRmk4VDBsMFA5bGpEelFwTjYtcXlieTBTWTByTWpJbm5QajVWZlk?oc=5)
 
 ---
 

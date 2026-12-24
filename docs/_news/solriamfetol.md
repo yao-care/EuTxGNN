@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Solriamfetol. 10 predicted indications."
 permalink: /news/solriamfetol/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Solriamfetol News
@@ -84,6 +84,16 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMTU1
 
 ---
 
+### [NHS clinic ignored order to stop giving cross-sex hormones to children - The Telegraph](https://news.google.com/rss/articles/CBMipAFBVV95cUxQbWFsSmRxTFlLS29BU1g5Y3pEV0FyZlpjLWU0aVpfRTFZQnlBVkZGWlBBN3ZKLVJWZkVCZ1hsTWlPMzJ1cDNsM1kxVWJ5Q1dYal9FWEVPbGhON3dtMjBYckV0N1lld1NISEUzc1FYSDEwbnJxVXFDSzAwcEdGdVJTYzBTUUdIN1M0OFlOSUhVY3Z4NEczVXFwQm0zM0JTZk5LdVZjTg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMipAFBVV95cUxQbWFsSmRxTFlLS29BU1g5Y3pEV0FyZlpjLWU0aVpfRTFZQnlBVkZGWlBBN3ZKLVJWZkVCZ1hsTWlPMzJ1cDNsM1kxVWJ5Q1dYal9FWEVPbGhON3dtMjBYckV0N1lld1NISEUzc1FYSDEwbnJxVXFDSzAwcEdGdVJTYzBTUUdIN1M0OFlOSUhVY3Z4NEczVXFwQm0zM0JTZk5LdVZjTg?oc=5)
+
+---
+
 ### [Youth with ADHD show weaker links between key brain networks at rest](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVW4tUU5VaGVFU2xZa0xwMWFOUEJYZFBpTDJiNlJGbFZQTkRXREdXT2tBWDhBZTQ2QnNpaTdfSTlTSU5jaFltT2JuaUt2bm5pZ3RTYTRwb09ja1B0VmVKbEhqdy1vWVVlV1FNcWlFcE9lY054RTM5d0JlV0JsczBKM2lNaFQ3SWxNYjZ5VVJzYnRIOUtodWZmTw?oc=5)
 
 2026-12-22 <span class="news-indication-tag">ADHD</span>
@@ -111,6 +121,16 @@ Source: [DD News](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3puTkpWa
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
 
 Source: [The Manila Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZUQ2LU1ZMnNJWmpuTldhTjJKcVlMM2JIcGRVNnlGek5IMTlQWlA3VTBRazl4a1VYaWMydzVJRnRWbHZGQjdHYU05Z1hmV0NKblVKYWZycUNoV0JJQ1B5MUhVRWpBVGFOR1p2QVBYdTBNanZJeG1TVjVLdUVQQmlUNFkxV3dMVnpmVXcxdDJUVl9DOURNOGh0VHhOc3FEN0ZGWEd2a0RERGNiQUUzQTJMTjM1TmM3Q0FlXzBDclNGMzhLbWk3SzQ1ZlN1aHUzUkFWTjAwYTF5Qnl3anBLdkZuazBlN1lCQdIB6wFBVV95cUxNaHJISzVSMFQyU2k1VVRtcU9JT3NUNGV6dU9Ca1J2djVwYmlvWUhac2d5X2RHU1RKUVZLemxBYnhvN3pOeXBFVWNhT1l6SUhkT1MzRHphaU1CRWlJTTRBOWZudDNxZ1dkZFpqY3BtUnJRWi1UVGtCZVVaVXcyNHoyLUVCd01rVTdVTENHeW5aNjN2d0N3UXdlSTExaXVsQ3RFLU1JQzZkcURsdV9xdC1ZRl95c3JCQjdmZU95WGw5VTFkVmstYTY3S1NQTkgydUtEWjg2ZU9HNHY0SmJ2Q2dvOTUyLVlPY3oxU1FB?oc=5)
+
+---
+
+### [Sarah Chihaya Dies At 44 After Medically Assisted Death; What Is Multiple System Atrophy? - Health and Me](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN2RBQzBlUXF5MGt5eGVmUExlUzU3eG03MEtJczZKNTVKSHJqV3BPajQyODFsZzlPSm0tUW5EUXV4a09VRUdkWjdsME1fUk9wN0NVZGEwVGRnNG9yN0VZdmU0RXVwTEJEclJkd0VzM0pMckZxWnRibFZTM3JLYmpNc3JjbkRYTmRRNEtkcXN1alp3bVZyMHVNN0VJbjJyNXJiUGRCamtHQWZDZjVsV1MxNEJadlBrODdMb0FBZDZncXBVRk44ZnpSRHIyU1NuNnhpWUxvcWtxU055Z3VmTFE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">multiple system atrophy</span>
+
+<span class="news-basis">Link: “multiple system atrophy” → predicted indication “multiple system atrophy” (L5)</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN2RBQzBlUXF5MGt5eGVmUExlUzU3eG03MEtJczZKNTVKSHJqV3BPajQyODFsZzlPSm0tUW5EUXV4a09VRUdkWjdsME1fUk9wN0NVZGEwVGRnNG9yN0VZdmU0RXVwTEJEclJkd0VzM0pMckZxWnRibFZTM3JLYmpNc3JjbkRYTmRRNEtkcXN1alp3bVZyMHVNN0VJbjJyNXJiUGRCamtHQWZDZjVsV1MxNEJadlBrODdMb0FBZDZncXBVRk44ZnpSRHIyU1NuNnhpWUxvcWtxU055Z3VmTFE?oc=5)
 
 ---
 
@@ -171,6 +191,16 @@ Source: [ADDitude](https://news.google.com/rss/articles/CBMieEFVX3lxTE5VaGk5TjJP
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
 
 Source: [WBUR](https://news.google.com/rss/articles/CBMib0FVX3lxTE9nc3ZUVFVfYWpfU3YwcVdOVzdMMmwxaFVCSmdrZ28zb2dBZmNJbC1sc20yYkpsQ09VZHVmd1lfU0ZZVVVydlkyZDY3ODFTbUFrQzhVYzFWb3VJSkRzdElPQUozMlJZWE5IWU10eTY4VQ?oc=5)
+
+---
+
+### [Dad accused of breaking both baby's legs gets legal guardian because he has autism and ADHD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQU11OXFXbnhXZjVLVDZLVGptUXI3MlpqcEhDUmRNN2pjeUhpVkxPenVJUjlNV01ldE15MTlCdi1zWjBia1cxamJIUHV3RldzODl2UTdZVlphQkNaNzRNcGRFNzRFNU42NDVXZ0w2TGl5S3VsNUNUaVZzTDNOc2FNMzRoLXpZTUI4Njl6R2RRanQza3R6UXN0SDNDamN4THgxODlOV0lrbFlZR3AzYmRRbDR6Q3dZRmFITXgzWjJCWlNrbVBmU0p6LTdOdTdrWEswTjItVFFISXlSWUxNXzl6ekZQWQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQU11OXFXbnhXZjVLVDZLVGptUXI3MlpqcEhDUmRNN2pjeUhpVkxPenVJUjlNV01ldE15MTlCdi1zWjBia1cxamJIUHV3RldzODl2UTdZVlphQkNaNzRNcGRFNzRFNU42NDVXZ0w2TGl5S3VsNUNUaVZzTDNOc2FNMzRoLXpZTUI4Njl6R2RRanQza3R6UXN0SDNDamN4THgxODlOV0lrbFlZR3AzYmRRbDR6Q3dZRmFITXgzWjJCWlNrbVBmU0p6LTdOdTdrWEswTjItVFFISXlSWUxNXzl6ekZQWQ?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Pensions Age](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVGpG
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLVVfOG1URGdiVnUxSFpRc3RYTnA2ajE0TVFNQWVKX05pT3ZYVVpyWjZVa1ZpbFJHWVdjNm9KZzFUbThzZWZVVWx1bkxlcjhHVHdveHNPd2lybEIwWHdZS1ZIb2k4cExoR1VWeTJSVVBPQVoyX0JSYmVCcFN3c0p4bUUtSmJXeWw5?oc=5)
-
----
-
-### [Review offers guide to the nature, diagnosis and treatment of ADHD - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNzA3S2JzWmZ1ZVBYc3pta1gwNDZvMzdnU3F6ZHF2THFsU09qUm5ZWUNJSWF4V2ZHQ3FYMTBacHJ0M2RxQllxblk3YWtzaEVSU1JHV3NZd0o2dGp2S3NyRGl4c3otVnZteHdfVTJfOVdfUnBXOEtiWHYtV25yRFNTag?oc=5)
-
-2026-12-08 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNzA3S2JzWmZ1ZVBYc3pta1gwNDZvMzdnU3F6ZHF2THFsU09qUm5ZWUNJSWF4V2ZHQ3FYMTBacHJ0M2RxQllxblk3YWtzaEVSU1JHV3NZd0o2dGp2S3NyRGl4c3otVnZteHdfVTJfOVdfUnBXOEtiWHYtV25yRFNTag?oc=5)
-
----
-
-### [Upstate researcher Stephen Faraone leads landmark JAMA review on ADHD across the lifespan](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CZm5zVzlDOHVRSlhqeWNBUHREemtCQ1hvbHhzWlBQclRmODdaMzJIeTBGS3dGNW1RZ2NabWo4N1R4SXRZMV9kQ3NPSGhsWTk0eTdQMkxGMWlscmtu?oc=5)
-
-2026-12-08 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CZm5zVzlDOHVRSlhqeWNBUHREemtCQ1hvbHhzWlBQclRmODdaMzJIeTBGS3dGNW1RZ2NabWo4N1R4SXRZMV9kQ3NPSGhsWTk0eTdQMkxGMWlscmtu?oc=5)
-
----
-
-### [Nicky Hilton Says She Was ‘Reevaluated’ for ADHD 30 Years After Initial Diagnosis After Noticing Many Symptoms ‘Coming Back’](https://news.google.com/rss/articles/CBMihgFBVV95cUxNaV94czlmdENnTElSRG0xYXhHclNheXNKWDIwaERCMGlNVmV3SGF2ZVd3STBYcFFDdzhRYzV3S2dwWmtqaHE3UmtkYTNMczBIMEVnSkdGV0lJajZVR3p5VmlWY1I5SEFTVGlHUmIyZ2p3MENMYkZMTmZQMDRMbWpvY3RCQzA4QQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMihgFBVV95cUxNaV94czlmdENnTElSRG0xYXhHclNheXNKWDIwaERCMGlNVmV3SGF2ZVd3STBYcFFDdzhRYzV3S2dwWmtqaHE3UmtkYTNMczBIMEVnSkdGV0lJajZVR3p5VmlWY1I5SEFTVGlHUmIyZ2p3MENMYkZMTmZQMDRMbWpvY3RCQzA4QQ?oc=5)
 
 ---
 

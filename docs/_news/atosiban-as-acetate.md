@@ -1,6 +1,6 @@
 ---
 layout: id_redirect
-permalink: /news/pioglitazone-hydrochloride/
+permalink: /news/atosiban-as-acetate/
 sitemap: false
 search_exclude: true
 nav_exclude: true

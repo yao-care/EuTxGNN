@@ -3,7 +3,7 @@ layout: default
 title: "kidney infection (pyelonephritis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about kidney infection (pyelonephritis). 1 articles, 3 related drugs."
+description: "Health news about kidney infection (pyelonephritis). 1 articles, 2 related drugs."
 permalink: /news/pyelonephritis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about kidney infection (pyelonephritis)?">
-<strong>kidney infection (pyelonephritis)</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
+<strong>kidney infection (pyelonephritis)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">

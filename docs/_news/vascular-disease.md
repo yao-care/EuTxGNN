@@ -3,9 +3,9 @@ layout: default
 title: "vascular disease News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about vascular disease. 8 articles, 2 related drugs."
+description: "Health news about vascular disease. 8 articles, 3 related drugs."
 permalink: /news/vascular-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # vascular disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about vascular disease?">
-<strong>vascular disease</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
+<strong>vascular disease</strong> currently has <strong>8 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">

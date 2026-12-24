@@ -154,6 +154,16 @@ Source: [WHO13.com](https://news.google.com/rss/articles/CBMiakFVX3lxTE40RFJPMkQ
 
 ---
 
+### [Itchiness, dandruff, and hair loss: 8 signs you aren't washing your hair enough](https://news.google.com/rss/articles/CBMingFBVV95cUxQb0J1VzJORDUtZlVLVi1VUjl2SlpFQXRCWFpsWXN3ZlJrcmpCYURuTTNMV0FQM3N3MHUxSVBGQTZsdTJsbjlQaGpLVWM3QzFfbVpxZHVPbU5oRUpXamRyZnI1emNNbU5xYlZGTTNkSlM1N3lsM0I5WFBBR1ZHdTNjeVgxc2ZROXR6ZExTdlJYVlVVQVc4OE9oU2p5TUlFdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hair loss</span> <span class="news-indication-tag">dandruff</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [www.unian.info](https://news.google.com/rss/articles/CBMingFBVV95cUxQb0J1VzJORDUtZlVLVi1VUjl2SlpFQXRCWFpsWXN3ZlJrcmpCYURuTTNMV0FQM3N3MHUxSVBGQTZsdTJsbjlQaGpLVWM3QzFfbVpxZHVPbU5oRUpXamRyZnI1emNNbU5xYlZGTTNkSlM1N3lsM0I5WFBBR1ZHdTNjeVgxc2ZROXR6ZExTdlJYVlVVQVc4OE9oU2p5TUlFdw?oc=5)
+
+---
+
 ### [Top 5 Alopecia Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xZGM5d0RVdWtab2RyR1NfQWN0d0g2N2FhNUJCRWdmYlpFNXNCUm50eXFxLVJtS19SUWhuR3luU3VVRmk5RlRQTlNnVEIwdC1scFhsSENDZUFFRVBPYzdBT016VnJLTEU?oc=5)
 
 2026-12-17 <span class="news-indication-tag">alopecia</span>
@@ -531,16 +541,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxOU
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMm84aDU2UTZhbmhhVTF5cGVTY0NXWFFVYmZpS3kxWlllaHBlczluUjdpTlpPTWpJU0RrVnp3Yjd5Y1FKLVNaQ2VZMG45a0NIN0dmYWZ0ZGIwbkVQLUZwdW9URlJ2b0JtUGlLOGtUV1pHVkxvQTFqekFSaVpnUG1OX0N5QnVfdHRUaDlwMWk2ZzVfZXB2OVFqQWNidkVkYUdtNThnQllIY1hSR0lPV0NaalROTQ?oc=5)
-
----
-
-### [Alopecia Events: Pieces - WSPA 7News](https://news.google.com/rss/articles/CBMiakFVX3lxTE9Wd2FIelNFdFBya1I0ZjAycVNHS0JjUWh1c1VZN2c5aWpacVZSTktlakQwTTZWdmFxTDdJcmdpWnVWXzNuVEFFcExnWlpNcDB1andtWGtGWVBNWm5JRm1odHJZeUhPYnFRc3fSAW9BVV95cUxQTF9kUGdmZFpzeVVEMG1IZGVYdks4MGRPaDZUWXhjZVVMUXdRd3JGTy01M3RXeUw0WXFiX2dTbVZ3ekFXYjFMemN3SlQtU3ItOFNmUF9PQlZ1NWNXSmpUdTVpU3MycmhvOHoxbi1uZG8?oc=5)
-
-2026-12-09 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [WSPA 7News](https://news.google.com/rss/articles/CBMiakFVX3lxTE9Wd2FIelNFdFBya1I0ZjAycVNHS0JjUWh1c1VZN2c5aWpacVZSTktlakQwTTZWdmFxTDdJcmdpWnVWXzNuVEFFcExnWlpNcDB1andtWGtGWVBNWm5JRm1odHJZeUhPYnFRc3fSAW9BVV95cUxQTF9kUGdmZFpzeVVEMG1IZGVYdks4MGRPaDZUWXhjZVVMUXdRd3JGTy01M3RXeUw0WXFiX2dTbVZ3ekFXYjFMemN3SlQtU3ItOFNmUF9PQlZ1NWNXSmpUdTVpU3MycmhvOHoxbi1uZG8?oc=5)
 
 ---
 

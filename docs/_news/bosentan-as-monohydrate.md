@@ -1,6 +1,6 @@
 ---
 layout: id_redirect
-permalink: /news/tacrolimus-monohydrate/
+permalink: /news/bosentan-as-monohydrate/
 sitemap: false
 search_exclude: true
 nav_exclude: true

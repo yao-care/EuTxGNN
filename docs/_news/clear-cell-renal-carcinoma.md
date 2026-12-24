@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "clear cell renal cell carcinoma (clear cell renal carcinoma) News"
+title: "clear cell kidney cancer (clear cell renal carcinoma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about clear cell renal cell carcinoma (clear cell renal carcinoma). 10 articles, 2 related drugs."
+description: "Health news about clear cell kidney cancer (clear cell renal carcinoma). 12 articles, 2 related drugs."
 permalink: /news/clear-cell-renal-carcinoma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
-# clear cell renal cell carcinoma (clear cell renal carcinoma) News
+# clear cell kidney cancer (clear cell renal carcinoma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about clear cell renal cell carcinoma (clear cell renal carcinoma)?">
-<strong>clear cell renal cell carcinoma (clear cell renal carcinoma)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about clear cell kidney cancer (clear cell renal carcinoma)?">
+<strong>clear cell kidney cancer (clear cell renal carcinoma)</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “clear cell renal cell carcinoma” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “clear cell kidney cancer” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “clear cell renal cell 
 </ul>
 </div>
 
-## Related News (10)
+## Related News (12)
+
+### [SHMT2 Expression Linked to Clear Cell Kidney Cancer Risk](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2hWN2YzMnJRWkEyYlc2RmRwcDd4Vm9fc3hqMFp1ZXYtenBELVJ6NXlpVHd2TXNYRWFiNlVzS0c0ckpRMDE1ajRMTXpGV05QTlVDcUpiRnV1NkRVS240dXlEM1Z4LWNHZlZMTlU3bWNNaU1YdHVpRTgyY0tGRUQ5czdyYjk2WUZ0?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2hWN2YzMnJRWkEyYlc2RmRwcDd4Vm9fc3hqMFp1ZXYtenBELVJ6NXlpVHd2TXNYRWFiNlVzS0c0ckpRMDE1ajRMTXpGV05QTlVDcUpiRnV1NkRVS240dXlEM1Z4LWNHZlZMTlU3bWNNaU1YdHVpRTgyY0tGRUQ5czdyYjk2WUZ0?oc=5)
+
+---
+
+### [Higher B7-H3 Expression Associated With Poorer Survival in ccRCC](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVmFmd3BQaWpmdFJEd2VIV1A3OEd5TlkzUDBTR3hyWWx4eUpya180U1hONmdEdmFWTS1FMy12R2c3UkpUdG41YWoyR2hSZnBHX0k4aWtQZHZaZkRfMFpXNVBfekhqWjcxN1FmM0NENTBqWl9lQTNPUXN3cnlXYXB2MGZ1akNGRGtsUjl1V09BeGoxeFk?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVmFmd3BQaWpmdFJEd2VIV1A3OEd5TlkzUDBTR3hyWWx4eUpya180U1hONmdEdmFWTS1FMy12R2c3UkpUdG41YWoyR2hSZnBHX0k4aWtQZHZaZkRfMFpXNVBfekhqWjcxN1FmM0NENTBqWl9lQTNPUXN3cnlXYXB2MGZ1akNGRGtsUjl1V09BeGoxeFk?oc=5)
+
+---
 
 ### [TCF7L2-driven transcriptional programs integrate ferroptosis resistance and immunosuppression in clear cell renal cell carcinoma](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KanpybmNHdmlVMFVBUnJIUEc3WHdyU3ZwcUJoV2h4YjJZd0NEZVdib1RSYVF1SFVuWXVqeFgwbjZEMjFsdkYtTVV6R291UTlGS2RLZGpjNTB2SlI4ZU53?oc=5)
 

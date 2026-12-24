@@ -1,6 +1,6 @@
 ---
 layout: id_redirect
-permalink: /news/amikacin-sulfate/
+permalink: /news/cetrorelix-as-acetate/
 sitemap: false
 search_exclude: true
 nav_exclude: true

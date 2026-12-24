@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Teprotumumab. 10 predicted indications."
 permalink: /news/teprotumumab/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-23
 ---
 
 # Teprotumumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Teprotumumab?">
-<strong>Teprotumumab</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Teprotumumab</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Teprotumumab with the latest
 <p><a href="{{ '/drugs/teprotumumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (8)
 
 ### [Veniselle Review Can This Cream Help With Varicose Veins - The Arab Tribune](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYkJXdlMzSHZPeXdDcm5OdU5peDNlRXJxMWNzX1hGdU13bFZ4OWhLMnlnWnRhOGt3RTdSWlBoVlB2Q1J5RkdkRUZIbmVNenJtYk5RM214aTNUVWRsaENEUTRfemRDZmoxWnduVEZXY3JfTHRuUmMyODVrVDRycjhKV2xzem5pSFdEZ19OZnFpMnNvTmtVdjN1R0VnNGs0a05EUmd4QTl5RHp5UGUwbG9keldqZHBidFBTWmRxamMteENzTWg4RG1ZRnpmbWs5TjhG?oc=5)
 
@@ -121,16 +121,6 @@ Source: [The Paducah Sun](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPV
 <span class="news-basis">Link: “varicose veins” → predicted indication “varicose disease” (L5)</span>
 
 Source: [KX News](https://news.google.com/rss/articles/CBMilgFBVV95cUxPOUlfTXVhUkpzOFFjb3hVY0ZNZjkzNGdCUU9pc0J0Y3FSVENSdC1FUFV3VXY2cUQyRGNuZmtGUUVXYUJIUDR1YVE0UmJrMHBXTktPOExuT21NNkw0WkloempJRUlmNTg3QWRlUHlTa1ZpM2ZmQWpENEtXUUtNU29jaGh0ZUZPblhpXzJjLWtOaVc1RHBLaUHSAZsBQVVfeXFMUENTeDNLelBoTVN5TjltcllXZlZLZ0NYVFE5R09TOWt5MlNRT3BTVjFDS0Z1T0RLR0hRWFdXeEJ1YkRXUTJZSnd1WFFmemx0eTA4MlhSdFU2ek9fakd3YWljRlhxTXhnczNhUUVoS2R1bkJiS2ZSRGx2ME5vbWxLZTB2M2pVNEtOdUxLbllDSHJIM3ZyeG5wY2dqSVE?oc=5)
-
----
-
-### [Lanzado en España teprotumumab, el primer tratamiento aprobado para la enfermedad ocular tiroidea](https://news.google.com/rss/articles/CBMivwFBVV95cUxQVkNDcmxYNFpOOWZFcDVUSDJEU2YtNl9lMG1Uc1ZNNURTeGVsUkt6VHhEeS1obnZkMElYeUc2YkNRUTE1aTFlMzItRFo5M21VeUtEU3pXYTNoQ1BHckR1U3hOSVBkamtpOVYwdEFsVkxRdGhLZ3M1cnFKRHh2M1pmckdFZ2J5aXAxQ0dtN3ZvMGFVWldkOWswRDVaWGc5UUQwLU1aQ2h0SUtJd3dPenJXbE5ibDFqMVFsdFp0NHdVMA?oc=5)
-
-2026-11-23 <span class="news-drug-tag">Teprotumumab</span>
-
-<span class="news-basis">Link: “teprotumumab” → the news mentions this drug</span>
-
-Source: [Farmacosalud](https://news.google.com/rss/articles/CBMivwFBVV95cUxQVkNDcmxYNFpOOWZFcDVUSDJEU2YtNl9lMG1Uc1ZNNURTeGVsUkt6VHhEeS1obnZkMElYeUc2YkNRUTE1aTFlMzItRFo5M21VeUtEU3pXYTNoQ1BHckR1U3hOSVBkamtpOVYwdEFsVkxRdGhLZ3M1cnFKRHh2M1pmckdFZ2J5aXAxQ0dtN3ZvMGFVWldkOWswRDVaWGc5UUQwLU1aQ2h0SUtJd3dPenJXbE5ibDFqMVFsdFp0NHdVMA?oc=5)
 
 ---
 

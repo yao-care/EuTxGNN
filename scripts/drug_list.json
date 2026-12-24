@@ -1,6 +1,6 @@
 {
-  "total": 477,
-  "generated_at": "2026-12-22T18:26:44.456212",
+  "total": 450,
+  "generated_at": "2026-12-24T03:57:41.831616",
   "drugs": [
     {
       "name": "Abacavir",
@@ -161,26 +161,6 @@
       "approved_indication": "Adjuvant treatment of resected non small cell lung"
     },
     {
-      "name": "Alectinib Hydrochloride",
-      "file": "alectinib_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 9,
-      "predicted_indication": "",
-      "inn": "Alectinib",
-      "predicted_indications": [
-        "fibromatosis, gingival",
-        "fibroma of lung",
-        "hamartoma of lung",
-        "lung benign neoplasm",
-        "lung germ cell tumor",
-        "pulmonary sulcus neoplasm",
-        "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome",
-        "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia",
-        "junctional epidermolysis bullosa"
-      ],
-      "approved_indication": "Adjuvant treatment of resected non small cell lung"
-    },
-    {
       "name": "Alglucosidase Alfa",
       "file": "alglucosidase_alfa.md",
       "evidence_level": "L5",
@@ -279,19 +259,6 @@
       "approved_indication": "Symptomatic treatment of Lambert-Eaton myasthenic"
     },
     {
-      "name": "Amifampridine Phosphate",
-      "file": "amifampridine_phosphate.md",
-      "evidence_level": "L5",
-      "indication_count": 2,
-      "predicted_indication": "",
-      "inn": "Amifampridine",
-      "predicted_indications": [
-        "glaucoma",
-        "acute intermittent porphyria"
-      ],
-      "approved_indication": "Symptomatic treatment of Lambert-Eaton myasthenic"
-    },
-    {
       "name": "Amikacin",
       "file": "amikacin.md",
       "evidence_level": "L5",
@@ -311,27 +278,6 @@
         "meningococcemia"
       ],
       "approved_indication": "NTM lung infections caused by *Mycobacterium avium"
-    },
-    {
-      "name": "Amikacin Sulfate",
-      "file": "amikacin_sulfate.md",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "predicted_indication": "",
-      "inn": "Amikacin",
-      "predicted_indications": [
-        "paratyphoid fever",
-        "diffuse scleroderma",
-        "punctate epithelial keratoconjunctivitis",
-        "typhoid fever",
-        "epiglottitis",
-        "salmonellosis",
-        "congenital analbuminemia",
-        "polyclonal hyperviscosity syndrome",
-        "hyperamylasemia",
-        "meningococcemia"
-      ],
-      "approved_indication": "Arikayce liposomal is indicated for the treatment"
     },
     {
       "name": "Amlodipine",
@@ -365,19 +311,6 @@
         "inverse Klippel-Trenaunay syndrome"
       ],
       "approved_indication": "Reduction of elevated platelet counts in at-risk e"
-    },
-    {
-      "name": "Anagrelide Hydrochloride",
-      "file": "anagrelide_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 2,
-      "predicted_indication": "",
-      "inn": "Anagrelide",
-      "predicted_indications": [
-        "reactive thrombocytosis",
-        "inverse Klippel-Trenaunay syndrome"
-      ],
-      "approved_indication": "Xagrid is indicated for the reduction of elevated"
     },
     {
       "name": "Anakinra",
@@ -594,6 +527,27 @@
       "approved_indication": "Delay of imminent pre-term birth in pregnant adult"
     },
     {
+      "name": "Atosiban As Acetate",
+      "file": "atosiban_as_acetate.md",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "predicted_indication": "",
+      "inn": "Atosiban",
+      "predicted_indications": [
+        "primary hereditary glaucoma",
+        "open-angle glaucoma",
+        "congenital hypotrichosis milia",
+        "alopecia",
+        "hypotrichosis simplex of the scalp",
+        "vascular disease",
+        "diffuse alopecia areata",
+        "arterial thoracic outlet syndrome",
+        "venous thoracic outlet syndrome",
+        "visceral calciphylaxis"
+      ],
+      "approved_indication": "Tractotile is indicated to delay imminent pre-term"
+    },
+    {
       "name": "Atropine",
       "file": "atropine.md",
       "evidence_level": "L5",
@@ -680,21 +634,6 @@
         "hyperamylasemia"
       ],
       "approved_indication": "Complicated intra-abdominal infection (cIAI), hosp"
-    },
-    {
-      "name": "Avibactam Sodium",
-      "file": "avibactam_sodium.md",
-      "evidence_level": "L5",
-      "indication_count": 4,
-      "predicted_indication": "",
-      "inn": "Avibactam",
-      "predicted_indications": [
-        "ureter tuberculosis",
-        "urinary schistosomiasis",
-        "polyclonal hyperviscosity syndrome",
-        "hyperamylasemia"
-      ],
-      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Axitinib",
@@ -941,6 +880,25 @@
       "approved_indication": "Pulmonary arterial hypertension (WHO functional cl"
     },
     {
+      "name": "Bosentan As Monohydrate",
+      "file": "bosentan_as_monohydrate.md",
+      "evidence_level": "L5",
+      "indication_count": 8,
+      "predicted_indication": "",
+      "inn": "Bosentan",
+      "predicted_indications": [
+        "rheumatoid arthritis",
+        "brachydactyly-syndactyly syndrome",
+        "colobomatous microphthalmia-rhizomelic dysplasia syndrome",
+        "pseudoxanthoma elasticum, forme fruste",
+        "kyphoscoliotic heart disease",
+        "elastoma",
+        "gout",
+        "hypertrichosis (disease)"
+      ],
+      "approved_indication": "Treatment of pulmonary arterial hypertension (PAH)"
+    },
+    {
       "name": "Brentuximab Vedotin",
       "file": "brentuximab_vedotin.md",
       "evidence_level": "L3",
@@ -1083,23 +1041,6 @@
       "approved_indication": "Treatment of opioid dependence within a framework"
     },
     {
-      "name": "Buprenorphine Hydrochloride",
-      "file": "buprenorphine_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 6,
-      "predicted_indication": "",
-      "inn": "Buprenorphine",
-      "predicted_indications": [
-        "acute intermittent porphyria",
-        "lingual-facial-buccal dyskinesia",
-        "chronic tic disorder",
-        "continuous spikes and waves during sleep",
-        "benign shuddering attacks",
-        "extrapyramidal and movement disease"
-      ],
-      "approved_indication": "Treatment of opioid dependence within a framework"
-    },
-    {
       "name": "Busulfan",
       "file": "busulfan.md",
       "evidence_level": "L1",
@@ -1193,25 +1134,6 @@
       "approved_indication": "Treatment of primary apnoea of premature newborns"
     },
     {
-      "name": "Caffeine Citrate",
-      "file": "caffeine_citrate.md",
-      "evidence_level": "L5",
-      "indication_count": 8,
-      "predicted_indication": "",
-      "inn": "Caffeine",
-      "predicted_indications": [
-        "nasal cavity disease",
-        "thrombotic disease",
-        "papillary conjunctivitis",
-        "neuralgia",
-        "glossodynia",
-        "coccygodynia",
-        "trigeminal autonomic cephalalgia",
-        "vein disease"
-      ],
-      "approved_indication": "Treatment of primary apnoea of premature newborns."
-    },
-    {
       "name": "Canakinumab",
       "file": "canakinumab.md",
       "evidence_level": "L5",
@@ -1292,6 +1214,18 @@
       "approved_indication": "Invasive candidiasis; invasive aspergillosis refra"
     },
     {
+      "name": "Caspofungin As Acetate",
+      "file": "caspofungin_as_acetate.md",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "predicted_indication": "",
+      "inn": "Caspofungin",
+      "predicted_indications": [
+        "gastrin secretion abnormality"
+      ],
+      "approved_indication": "Treatment of invasive candidiasis in adult or paed"
+    },
+    {
       "name": "Catridecacog",
       "file": "catridecacog.md",
       "evidence_level": "L5",
@@ -1339,27 +1273,6 @@
         "premalignant hematological system disease"
       ],
       "approved_indication": "Complicated intra-abdominal infections; acute pyel"
-    },
-    {
-      "name": "Ceftolozane Sulfate",
-      "file": "ceftolozane_sulfate.md",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "predicted_indication": "",
-      "inn": "Ceftolozane",
-      "predicted_indications": [
-        "Ureaplasma urethritis",
-        "gonococcal urethritis",
-        "uterine inflammatory disease",
-        "xanthogranulomatous pyelonephritis",
-        "polyclonal hyperviscosity syndrome",
-        "hyperamylasemia",
-        "urogenital tuberculosis",
-        "congenital analbuminemia",
-        "blood group incompatibility",
-        "premalignant hematological system disease"
-      ],
-      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Cemiplimab",
@@ -1434,6 +1347,27 @@
     {
       "name": "Cetrorelix",
       "file": "cetrorelix.md",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "predicted_indication": "",
+      "inn": "Cetrorelix",
+      "predicted_indications": [
+        "hypertrichosis (disease)",
+        "Ambras type hypertrichosis universalis congenita",
+        "malformation syndrome with odontal and/or periodontal component",
+        "syndrome with a Dandy-Walker malformation as major feature",
+        "isolated genetic hair shaft abnormality",
+        "persistent fetal circulation syndrome",
+        "familial isolated trichomegaly",
+        "familial male-limited precocious puberty",
+        "aromatase excess syndrome",
+        "centra precocious puberty 1"
+      ],
+      "approved_indication": "Prevention of premature ovulation in patients unde"
+    },
+    {
+      "name": "Cetrorelix As Acetate",
+      "file": "cetrorelix_as_acetate.md",
       "evidence_level": "L5",
       "indication_count": 10,
       "predicted_indication": "",
@@ -1546,26 +1480,6 @@
       "approved_indication": "Not recorded in the local data"
     },
     {
-      "name": "Cilastatin Sodium",
-      "file": "cilastatin_sodium.md",
-      "evidence_level": "L3",
-      "indication_count": 9,
-      "predicted_indication": "",
-      "inn": "Cilastatin",
-      "predicted_indications": [
-        "staphylococcus aureus infection",
-        "chronic rhinosinusitis",
-        "chronic ethmoidal sinusitis",
-        "sinusitis",
-        "paranasal sinus neoplasm (disease)",
-        "paratyphoid fever",
-        "bronchitis",
-        "diffuse scleroderma",
-        "salmonellosis"
-      ],
-      "approved_indication": "Not recorded in the local data"
-    },
-    {
       "name": "Cladribine",
       "file": "cladribine.md",
       "evidence_level": "L5",
@@ -1623,6 +1537,24 @@
     {
       "name": "Clopidogrel As Besilate",
       "file": "clopidogrel_as_besilate.md",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "predicted_indication": "",
+      "inn": "Clopidogrel",
+      "predicted_indications": [
+        "migraine with brainstem aura",
+        "migraine disorder",
+        "osteoarthritis",
+        "tendinitis",
+        "idiopathic granulomatous myositis",
+        "myositis fibrosa",
+        "rheumatoid arthritis"
+      ],
+      "approved_indication": "Secondary prevention of atherothrombotic events Cl"
+    },
+    {
+      "name": "Clopidogrel As Hydrochloride",
+      "file": "clopidogrel_as_hydrochloride.md",
       "evidence_level": "L5",
       "indication_count": 7,
       "predicted_indication": "",
@@ -1962,27 +1894,6 @@
       "approved_indication": "FIRMAGON is a gonadotrophin releasing hormone (GnR"
     },
     {
-      "name": "Degarelix Acetate",
-      "file": "degarelix_acetate.md",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "predicted_indication": "",
-      "inn": "Degarelix",
-      "predicted_indications": [
-        "hypertrichosis (disease)",
-        "Ambras type hypertrichosis universalis congenita",
-        "syndrome with a Dandy-Walker malformation as major feature",
-        "malformation syndrome with odontal and/or periodontal component",
-        "isolated genetic hair shaft abnormality",
-        "allergic urticaria",
-        "cold urticaria",
-        "familial male-limited precocious puberty",
-        "centra precocious puberty 1",
-        "familial isolated trichomegaly"
-      ],
-      "approved_indication": "FIRMAGON is a gonadotrophin releasing hormone (GnR"
-    },
-    {
       "name": "Delamanid",
       "file": "delamanid.md",
       "evidence_level": "L5",
@@ -2080,27 +1991,6 @@
       "approved_indication": "Treatment of anthracycline extravasation"
     },
     {
-      "name": "Dexrazoxane Hydrochloride",
-      "file": "dexrazoxane_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "predicted_indication": "",
-      "inn": "Dexrazoxane",
-      "predicted_indications": [
-        "sclerosing cholangitis",
-        "bronchitis",
-        "paratyphoid fever",
-        "conjunctivitis",
-        "epiglottitis",
-        "peritonitis",
-        "laryngitis",
-        "urinary tract infection (disease)",
-        "pyelonephritis",
-        "cystitis"
-      ],
-      "approved_indication": "Savene is indicated for the treatment of anthracyc"
-    },
-    {
       "name": "Dibotermin Alfa",
       "file": "dibotermin_alfa.md",
       "evidence_level": "L5",
@@ -2161,6 +2051,27 @@
       "approved_indication": "Treatment of adult patients with relapsing remitti"
     },
     {
+      "name": "Diroximel Fumarate Biib098",
+      "file": "diroximel_fumarate_biib098.md",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "predicted_indication": "",
+      "inn": "Diroximel fumarate",
+      "predicted_indications": [
+        "diabetic cataract",
+        "diabetic retinopathy",
+        "severe nonproliferative diabetic retinopathy",
+        "craniostenosis cataract",
+        "immature cataract",
+        "nuclear senile cataract",
+        "diabetes mellitus type 2 associated cataract",
+        "tetanic cataract",
+        "cortical cataract",
+        "mature cataract"
+      ],
+      "approved_indication": "Vumerity is indicated for the treatment of adult p"
+    },
+    {
       "name": "Docetaxel",
       "file": "docetaxel.md",
       "evidence_level": "L2",
@@ -2191,20 +2102,6 @@
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
       "approved_indication": "HIV infection, in combination with other antiretro"
-    },
-    {
-      "name": "Dolutegravir Sodium",
-      "file": "dolutegravir_sodium.md",
-      "evidence_level": "L5",
-      "indication_count": 3,
-      "predicted_indication": "",
-      "inn": "Dolutegravir",
-      "predicted_indications": [
-        "feline acquired immunodeficiency syndrome",
-        "simian immunodeficiency virus infection",
-        "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
-      ],
-      "approved_indication": "Tivicay is indicated in combination with other ant"
     },
     {
       "name": "Doravirine",
@@ -2599,26 +2496,6 @@
       "approved_indication": "Chronic hepatitis B virus (HBV) infection in adult"
     },
     {
-      "name": "Entecavir Monohydrate",
-      "file": "entecavir_monohydrate.md",
-      "evidence_level": "L5",
-      "indication_count": 9,
-      "predicted_indication": "",
-      "inn": "Entecavir",
-      "predicted_indications": [
-        "chronic hepatitis C virus infection",
-        "HIV infectious disease",
-        "hepatitis C virus infection",
-        "feline acquired immunodeficiency syndrome",
-        "simian immunodeficiency virus infection",
-        "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
-        "hepatitis, viral, animal",
-        "hepatitis E virus infection",
-        "hepatitis A virus infection"
-      ],
-      "approved_indication": "Baraclude is indicated for the treatment of chroni"
-    },
-    {
       "name": "Enzalutamide",
       "file": "enzalutamide.md",
       "evidence_level": "L5",
@@ -2705,26 +2582,6 @@
         "heart fibrosarcoma"
       ],
       "approved_indication": "Eribulin Baxter is indicated for the treatment of"
-    },
-    {
-      "name": "Eribulin Mesylate",
-      "file": "eribulin_mesylate.md",
-      "evidence_level": "L5",
-      "indication_count": 9,
-      "predicted_indication": "",
-      "inn": "Eribulin",
-      "predicted_indications": [
-        "autosomal recessive familial Mediterranean fever",
-        "dermatofibrosarcoma protuberans",
-        "pleural mesothelioma",
-        "malignant peritoneal mesothelioma",
-        "pleural adenomatoid tumor",
-        "pleural biphasic mesothelioma",
-        "fibroblastic neoplasm",
-        "pleural epithelioid mesothelioma",
-        "heart fibrosarcoma"
-      ],
-      "approved_indication": "Halaven monotherapy is indicated for the treatment"
     },
     {
       "name": "Ertapenem",
@@ -2912,19 +2769,6 @@
         "Tourette syndrome"
       ],
       "approved_indication": "Instanyl is indicated for the management of breakt"
-    },
-    {
-      "name": "Fentanyl Citrate",
-      "file": "fentanyl_citrate.md",
-      "evidence_level": "L5",
-      "indication_count": 2,
-      "predicted_indication": "",
-      "inn": "Fentanyl",
-      "predicted_indications": [
-        "nephrogenic syndrome of inappropriate antidiuresis",
-        "Tourette syndrome"
-      ],
-      "approved_indication": "Effentora is indicated for the treatment of breakt"
     },
     {
       "name": "Ferric Maltol",
@@ -3121,27 +2965,6 @@
     {
       "name": "Ganirelix",
       "file": "ganirelix.md",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "predicted_indication": "",
-      "inn": "Ganirelix",
-      "predicted_indications": [
-        "hypertrichosis (disease)",
-        "Ambras type hypertrichosis universalis congenita",
-        "malformation syndrome with odontal and/or periodontal component",
-        "syndrome with a Dandy-Walker malformation as major feature",
-        "isolated genetic hair shaft abnormality",
-        "familial male-limited precocious puberty",
-        "persistent fetal circulation syndrome",
-        "aromatase excess syndrome",
-        "centra precocious puberty 1",
-        "familial isolated trichomegaly"
-      ],
-      "approved_indication": "Prevention of premature luteinising hormone (LH) s"
-    },
-    {
-      "name": "Ganirelix Acetate",
-      "file": "ganirelix_acetate.md",
       "evidence_level": "L5",
       "indication_count": 10,
       "predicted_indication": "",
@@ -3626,26 +3449,6 @@
       "approved_indication": "Hospital-acquired pneumonia (including ventilator-"
     },
     {
-      "name": "Imipenem Monohydrate",
-      "file": "imipenem_monohydrate.md",
-      "evidence_level": "L5",
-      "indication_count": 9,
-      "predicted_indication": "",
-      "inn": "Imipenem",
-      "predicted_indications": [
-        "diffuse scleroderma",
-        "paratyphoid fever",
-        "salmonellosis",
-        "sinusitis",
-        "chronic rhinosinusitis",
-        "typhoid fever",
-        "chronic ethmoidal sinusitis",
-        "paranasal sinus neoplasm (disease)",
-        "eosinophilia-myalgia syndrome"
-      ],
-      "approved_indication": "Not recorded in the local data"
-    },
-    {
       "name": "Imiquimod",
       "file": "imiquimod.md",
       "evidence_level": "L5",
@@ -3708,27 +3511,6 @@
       "approved_indication": "Maintenance bronchodilator treatment of airflow ob"
     },
     {
-      "name": "Indacaterol Acetate",
-      "file": "indacaterol_acetate.md",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "predicted_indication": "",
-      "inn": "Indacaterol",
-      "predicted_indications": [
-        "nephrogenic syndrome of inappropriate antidiuresis",
-        "headache disorder",
-        "trigeminal autonomic cephalalgia",
-        "paratenonitis",
-        "calcific tendinitis",
-        "hypertrichosis (disease)",
-        "bronchial disease",
-        "myositis",
-        "anaphylaxis",
-        "Ambras type hypertrichosis universalis congenita"
-      ],
-      "approved_indication": "Onbrez Breezhaler is indicated for maintenance bro"
-    },
-    {
       "name": "Inotersen",
       "file": "inotersen.md",
       "evidence_level": "L5",
@@ -3748,27 +3530,6 @@
         "eosinophilic angiocentric fibrosis"
       ],
       "approved_indication": "Treatment of stage 1 or stage 2 polyneuropathy in"
-    },
-    {
-      "name": "Inotersen Sodium",
-      "file": "inotersen_sodium.md",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "predicted_indication": "",
-      "inn": "Inotersen",
-      "predicted_indications": [
-        "acute intermittent porphyria",
-        "appendicitis",
-        "IgG4-related pachymeningitis",
-        "IgG4-related retroperitoneal fibrosis",
-        "non-infectious meningitis",
-        "peritonitis",
-        "infectious meningitis",
-        "IgG4-related mesenteritis",
-        "IgG4-related mediastinitis",
-        "eosinophilic angiocentric fibrosis"
-      ],
-      "approved_indication": "Treatment of stage 1 or Stage 2 polyneuropathy in"
     },
     {
       "name": "Insulin Aspart",
@@ -3947,39 +3708,8 @@
       "approved_indication": "Treatment of essential hypertension. Treatment of"
     },
     {
-      "name": "Irbesartan Hydrochloride",
-      "file": "irbesartan_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 3,
-      "predicted_indication": "",
-      "inn": "Irbesartan",
-      "predicted_indications": [
-        "malignant hypertensive renal disease",
-        "pulmonary hypertension with unclear multifactorial mechanism",
-        "pulmonary hypertension owing to lung disease and/or hypoxia"
-      ],
-      "approved_indication": "Treatment of essential hypertension. Treatment of"
-    },
-    {
       "name": "Ivabradine",
       "file": "ivabradine.md",
-      "evidence_level": "L5",
-      "indication_count": 6,
-      "predicted_indication": "",
-      "inn": "Ivabradine",
-      "predicted_indications": [
-        "hypertrichosis (disease)",
-        "Ambras type hypertrichosis universalis congenita",
-        "malformation syndrome with odontal and/or periodontal component",
-        "syndrome with a Dandy-Walker malformation as major feature",
-        "isolated genetic hair shaft abnormality",
-        "nephrogenic syndrome of inappropriate antidiuresis"
-      ],
-      "approved_indication": "Symptomatic treatment of chronic stable angina pec"
-    },
-    {
-      "name": "Ivabradine Hydrochloride",
-      "file": "ivabradine_hydrochloride.md",
       "evidence_level": "L5",
       "indication_count": 6,
       "predicted_indication": "",
@@ -4587,21 +4317,6 @@
       "approved_indication": "Treatment of patients with moderate to severe Alzh"
     },
     {
-      "name": "Memantine Hydrochloride",
-      "file": "memantine_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 4,
-      "predicted_indication": "",
-      "inn": "Memantine",
-      "predicted_indications": [
-        "pulmonary hypertension",
-        "migraine disorder",
-        "kyphoscoliotic heart disease",
-        "migraine with brainstem aura"
-      ],
-      "approved_indication": "Treatment of patients with moderate to severe Alzh"
-    },
-    {
       "name": "Mepolizumab",
       "file": "mepolizumab.md",
       "evidence_level": "L5",
@@ -4655,24 +4370,6 @@
       "approved_indication": "Complicated urinary tract infection (cUTI) includi"
     },
     {
-      "name": "Meropenem Trihydrate",
-      "file": "meropenem_trihydrate.md",
-      "evidence_level": "L5",
-      "indication_count": 7,
-      "predicted_indication": "",
-      "inn": "Meropenem",
-      "predicted_indications": [
-        "bacterial arthritis",
-        "epiglottitis",
-        "laryngitis",
-        "paratyphoid fever",
-        "Lyme disease",
-        "Ureaplasma urethritis",
-        "gonococcal urethritis"
-      ],
-      "approved_indication": "Not recorded in the local data"
-    },
-    {
       "name": "Metformin",
       "file": "metformin.md",
       "evidence_level": "L5",
@@ -4687,22 +4384,6 @@
         "drug-induced localized lipodystrophy"
       ],
       "approved_indication": "Type 2 diabetes mellitus (adjunct to diet and exer"
-    },
-    {
-      "name": "Metformin Hydrochloride",
-      "file": "metformin_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 5,
-      "predicted_indication": "",
-      "inn": "Metformin",
-      "predicted_indications": [
-        "focal stiff limb syndrome",
-        "classic stiff person syndrome",
-        "opsismodysplasia",
-        "thiamine-responsive dysfunction syndrome",
-        "drug-induced localized lipodystrophy"
-      ],
-      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Methionine",
@@ -4817,27 +4498,6 @@
         "headache disorder"
       ],
       "approved_indication": "Symptomatic treatment of myotonia in adult patient"
-    },
-    {
-      "name": "Mexiletine Hydrochloride",
-      "file": "mexiletine_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "predicted_indication": "",
-      "inn": "Mexiletine",
-      "predicted_indications": [
-        "hypertrichosis (disease)",
-        "nephrogenic syndrome of inappropriate antidiuresis",
-        "Ambras type hypertrichosis universalis congenita",
-        "malformation syndrome with odontal and/or periodontal component",
-        "syndrome with a Dandy-Walker malformation as major feature",
-        "migraine disorder",
-        "isolated genetic hair shaft abnormality",
-        "pulmonary hypertension",
-        "migraine with brainstem aura",
-        "headache disorder"
-      ],
-      "approved_indication": "Namuscla is indicated for the symptomatic treatmen"
     },
     {
       "name": "Micafungin",
@@ -5208,18 +4868,6 @@
       "approved_indication": "Treatment of ocular signs and symptoms of seasonal"
     },
     {
-      "name": "Olopatadine Hydrochloride",
-      "file": "olopatadine_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 1,
-      "predicted_indication": "",
-      "inn": "Olopatadine",
-      "predicted_indications": [
-        "rosacea conjunctivitis"
-      ],
-      "approved_indication": "Treatment of ocular signs and symptoms of seasonal"
-    },
-    {
       "name": "Omalizumab",
       "file": "omalizumab.md",
       "evidence_level": "L5",
@@ -5242,6 +4890,20 @@
     {
       "name": "Oritavancin",
       "file": "oritavancin.md",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "predicted_indication": "",
+      "inn": "Oritavancin",
+      "predicted_indications": [
+        "Bacteroidaceae infectious disease",
+        "ophthalmic herpes zoster",
+        "Mycoplasma pneumoniae pneumonia"
+      ],
+      "approved_indication": "Tenkasi is indicated for the treatment of acute ba"
+    },
+    {
+      "name": "Oritavancin Diphosphate",
+      "file": "oritavancin_diphosphate.md",
       "evidence_level": "L5",
       "indication_count": 3,
       "predicted_indication": "",
@@ -5453,20 +5115,6 @@
         "pulmonary hypertension"
       ],
       "approved_indication": "Short-term treatment of postoperative pain in adul"
-    },
-    {
-      "name": "Parecoxib Sodium",
-      "file": "parecoxib_sodium.md",
-      "evidence_level": "L3",
-      "indication_count": 3,
-      "predicted_indication": "",
-      "inn": "Parecoxib",
-      "predicted_indications": [
-        "migraine disorder",
-        "migraine with brainstem aura",
-        "pulmonary hypertension"
-      ],
-      "approved_indication": "For the short-term treatment of postoperative pain"
     },
     {
       "name": "Pazopanib",
@@ -5729,26 +5377,6 @@
       "approved_indication": "Type 2 diabetes mellitus (monotherapy, dual or tri"
     },
     {
-      "name": "Pioglitazone Hydrochloride",
-      "file": "pioglitazone_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 9,
-      "predicted_indication": "",
-      "inn": "Pioglitazone",
-      "predicted_indications": [
-        "opsismodysplasia",
-        "focal stiff limb syndrome",
-        "classic stiff person syndrome",
-        "thiamine-responsive dysfunction syndrome",
-        "drug-induced localized lipodystrophy",
-        "centrifugal lipodystrophy",
-        "pressure-induced localized lipoatrophy",
-        "idiopathic localized lipodystrophy",
-        "pancreatic agenesis"
-      ],
-      "approved_indication": "Pioglitazone is indicated in the treatment of type"
-    },
-    {
       "name": "Pirfenidone",
       "file": "pirfenidone.md",
       "evidence_level": "L5",
@@ -5986,27 +5614,6 @@
       "approved_indication": "Symptomatic treatment of chronic constipation in a"
     },
     {
-      "name": "Prucalopride Succinate",
-      "file": "prucalopride_succinate.md",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "predicted_indication": "",
-      "inn": "Prucalopride",
-      "predicted_indications": [
-        "hypoalphalipoproteinemia",
-        "homozygous familial hypercholesterolemia",
-        "duodenal ulcer (disease)",
-        "oral candidiasis",
-        "obsolete familial combined hyperlipidemia",
-        "amyloidosis (disease)",
-        "strongyloidiasis",
-        "HIV infectious disease",
-        "primary amyloidosis",
-        "acquired amyloid peripheral neuropathy"
-      ],
-      "approved_indication": "Resolor is indicated for symptomatic treatment of"
-    },
-    {
       "name": "Pseudoephedrine",
       "file": "pseudoephedrine.md",
       "evidence_level": "L5",
@@ -6119,23 +5726,6 @@
       "approved_indication": "Rasagiline Viatris is indicated for the treatment"
     },
     {
-      "name": "Rasagiline Tartrate",
-      "file": "rasagiline_tartrate.md",
-      "evidence_level": "L5",
-      "indication_count": 6,
-      "predicted_indication": "",
-      "inn": "Rasagiline",
-      "predicted_indications": [
-        "PLA2G6-associated neurodegeneration",
-        "Rasmussen subacute encephalitis",
-        "myelitis",
-        "paralysis agitans, juvenile, of Hunt",
-        "transaldolase deficiency",
-        "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis"
-      ],
-      "approved_indication": "Azilect is indicated for the treatment of idiopath"
-    },
-    {
       "name": "Rasburicase",
       "file": "rasburicase.md",
       "evidence_level": "L5",
@@ -6224,20 +5814,6 @@
         "congenital analbuminemia"
       ],
       "approved_indication": "Hospital-acquired pneumonia (HAP), including venti"
-    },
-    {
-      "name": "Relebactam Monohydrate",
-      "file": "relebactam_monohydrate.md",
-      "evidence_level": "L5",
-      "indication_count": 3,
-      "predicted_indication": "",
-      "inn": "Relebactam",
-      "predicted_indications": [
-        "hyperamylasemia",
-        "polyclonal hyperviscosity syndrome",
-        "congenital analbuminemia"
-      ],
-      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Remdesivir",
@@ -6954,19 +6530,6 @@
       "approved_indication": "Prophylaxis of transplant rejection in adult kidne"
     },
     {
-      "name": "Tacrolimus Monohydrate",
-      "file": "tacrolimus_monohydrate.md",
-      "evidence_level": "L1",
-      "indication_count": 2,
-      "predicted_indication": "",
-      "inn": "Tacrolimus",
-      "predicted_indications": [
-        "seborrheic dermatitis",
-        "parapsoriasis"
-      ],
-      "approved_indication": "Flare treatment Adults and adolescents (16 years o"
-    },
-    {
       "name": "Tadalafil",
       "file": "tadalafil.md",
       "evidence_level": "L5",
@@ -7202,20 +6765,6 @@
       "approved_indication": "Chronic hepatitis B (CHB) in adults and paediatric"
     },
     {
-      "name": "Tenofovir Alafenamide Fumarate",
-      "file": "tenofovir_alafenamide_fumarate.md",
-      "evidence_level": "L5",
-      "indication_count": 3,
-      "predicted_indication": "",
-      "inn": "Tenofovir alafenamide",
-      "predicted_indications": [
-        "simian immunodeficiency virus infection",
-        "feline acquired immunodeficiency syndrome",
-        "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
-      ],
-      "approved_indication": "Vemlidy is indicated for the treatment of chronic"
-    },
-    {
       "name": "Tenofovir Disoproxil",
       "file": "tenofovir_disoproxil.md",
       "evidence_level": "L5",
@@ -7229,21 +6778,6 @@
         "obsolete familial combined hyperlipidemia"
       ],
       "approved_indication": "HIV?1 infection Tenofovir disoproxil Zentiva is in"
-    },
-    {
-      "name": "Tenofovir Disoproxil Maleate",
-      "file": "tenofovir_disoproxil_maleate.md",
-      "evidence_level": "L5",
-      "indication_count": 4,
-      "predicted_indication": "",
-      "inn": "Tenofovir disoproxil",
-      "predicted_indications": [
-        "feline acquired immunodeficiency syndrome",
-        "simian immunodeficiency virus infection",
-        "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
-        "obsolete familial combined hyperlipidemia"
-      ],
-      "approved_indication": "HIV 1 infection Viread 123 mg film coated tablets"
     },
     {
       "name": "Teprotumumab",

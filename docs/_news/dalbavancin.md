@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dalbavancin. 10 predicted indications."
 permalink: /news/dalbavancin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # Dalbavancin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Dalbavancin?">
-<strong>Dalbavancin</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
+<strong>Dalbavancin</strong> currently has <strong>43 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,117 @@ This page combines the AI-predicted indications for Dalbavancin with the latest 
 <p><a href="{{ '/drugs/dalbavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (43)
+
+### [Monteray "Mono Ray" Patrick Obituary (2026) - Pontiac, MI - Lawrence E. Moon Funeral Home - Pontiac - Legacy | Obituary](https://news.google.com/rss/articles/CBMihgFBVV95cUxOTEt3aHRYS3Z6MGQ3YWZhMm1pajJHR013WEQ0NGRHMEtzaHdkU1JrM25QdlFLNVZEbmpxSDRFaG5mTmdmMDV0QzFJdGo0WDM5b0haZEd2VEJHdmR6WXhnTHZobkhkalBoTk4zOG9KbmFzN3dudzIwa1FNVGw5TnI3b2d2MU1EQQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">mono</span>
+
+<span class="news-basis">Link: “mono” → predicted indication “infectious mononucleosis” (L5)</span>
+
+Source: [Legacy | Obituary](https://news.google.com/rss/articles/CBMihgFBVV95cUxOTEt3aHRYS3Z6MGQ3YWZhMm1pajJHR013WEQ0NGRHMEtzaHdkU1JrM25QdlFLNVZEbmpxSDRFaG5mTmdmMDV0QzFJdGo0WDM5b0haZEd2VEJHdmR6WXhnTHZobkhkalBoTk4zOG9KbmFzN3dudzIwa1FNVGw5TnI3b2d2MU1EQQ?oc=5)
+
+---
+
+### [Mono County under a winter storm watch Saturday and Sunday, says the NWS - Sacramento Bee](https://news.google.com/rss/articles/CBMib0FVX3lxTE9uRTBSamFicExHQ0JNdDVjLWE2ak44YUUzbEUtQjRuMmRwNjVLdF9iVGxDWDlrYmZ5cWtVT0ZfeF9aZXJoUTNfR2Q0YVNPTTgyNlpzUXJvc1dsVzZwek9kaVJDNVRJNXRmVy1HMFFqTQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">mono</span>
+
+<span class="news-basis">Link: “mono” → predicted indication “infectious mononucleosis” (L5)</span>
+
+Source: [Sacramento Bee](https://news.google.com/rss/articles/CBMib0FVX3lxTE9uRTBSamFicExHQ0JNdDVjLWE2ak44YUUzbEUtQjRuMmRwNjVLdF9iVGxDWDlrYmZ5cWtVT0ZfeF9aZXJoUTNfR2Q0YVNPTTgyNlpzUXJvc1dsVzZwek9kaVJDNVRJNXRmVy1HMFFqTQ?oc=5)
+
+---
+
+### [Mono Lake Revisited by RolandC](https://news.google.com/rss/articles/CBMibkFVX3lxTE0yTUpMUlE5MTZEQ3VKMG9VaGVxTW5hU19rVVVNel9VNVI3Q01iZndKcVgtV2U4WWw4ZVNDblVwOFJhaFY2dkt5ZFNWTS1oLUstWUtJRF94NFFwd21KUldHSXRwX2pVSzdxcE1lNWNR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">mono</span>
+
+<span class="news-basis">Link: “mono” → predicted indication “infectious mononucleosis” (L5)</span>
+
+Source: [ePHOTOzine](https://news.google.com/rss/articles/CBMibkFVX3lxTE0yTUpMUlE5MTZEQ3VKMG9VaGVxTW5hU19rVVVNel9VNVI3Q01iZndKcVgtV2U4WWw4ZVNDblVwOFJhaFY2dkt5ZFNWTS1oLUstWUtJRF94NFFwd21KUldHSXRwX2pVSzdxcE1lNWNR?oc=5)
+
+---
+
+### [How MONO Delivers Excellence as a China Femtosecond Laser Etching Solution Provider Under ISO 9001 Standards - EIN Presswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY2lzYjhpbjdvemwtcm1SWmFObHAyMHI2RzJ5dXlZel9OMnVhWjF2VjNCdVBnMjNwcGJrdThONVZOMXFEeDV4MWNEdVRPUy00OUFNMDEzZHRKUE5vZ1dPU3pYZXBFeUlaZ3VoT3ppNXB1ZHRvVFN0R1loSU1fcjlmY3dvVmJGRUhCQzFwNFBmMFpoUGVwbTR1czJJUFI2MEYzNmtkQktqdjFJWTZCM0lPT3NZanlTUFpDdDBKR1hGUDViSVFOcklsVXhqd3UyWEpJYnZ2ZENNTVlGSU9ZY3lsT2VmS0sxT3NYajVF?oc=5)
+
+2026-12-23 <span class="news-indication-tag">mono</span>
+
+<span class="news-basis">Link: “mono” → predicted indication “infectious mononucleosis” (L5)</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY2lzYjhpbjdvemwtcm1SWmFObHAyMHI2RzJ5dXlZel9OMnVhWjF2VjNCdVBnMjNwcGJrdThONVZOMXFEeDV4MWNEdVRPUy00OUFNMDEzZHRKUE5vZ1dPU3pYZXBFeUlaZ3VoT3ppNXB1ZHRvVFN0R1loSU1fcjlmY3dvVmJGRUhCQzFwNFBmMFpoUGVwbTR1czJJUFI2MEYzNmtkQktqdjFJWTZCM0lPT3NZanlTUFpDdDBKR1hGUDViSVFOcklsVXhqd3UyWEpJYnZ2ZENNTVlGSU9ZY3lsT2VmS0sxT3NYajVF?oc=5)
+
+---
+
+### [Mono portrait 114 - Ella by nellacphoto](https://news.google.com/rss/articles/CBMidEFVX3lxTE42cW1qdVRhSEt4U1pwY3JzUjJNRld0QnByUUEzUG1CVUpFVS1ENmtBUVVJSXBQWE1kUl8tTW52YnRJTWZsSXlyWU5nR1JCVVlQV1NDQU5wSXpoNXdCLXRWWHVSSEV0czdDNF9WNldRWG5tRTZ0?oc=5)
+
+2026-12-23 <span class="news-indication-tag">mono</span>
+
+<span class="news-basis">Link: “mono” → predicted indication “infectious mononucleosis” (L5)</span>
+
+Source: [ePHOTOzine](https://news.google.com/rss/articles/CBMidEFVX3lxTE42cW1qdVRhSEt4U1pwY3JzUjJNRld0QnByUUEzUG1CVUpFVS1ENmtBUVVJSXBQWE1kUl8tTW52YnRJTWZsSXlyWU5nR1JCVVlQV1NDQU5wSXpoNXdCLXRWWHVSSEV0czdDNF9WNldRWG5tRTZ0?oc=5)
+
+---
+
+### [Magnitude 2.6 Earthquake Strikes Near Bridgeport in Mono County](https://news.google.com/rss/articles/CBMibEFVX3lxTE9yTlVZN19ZTlJfazJlRGlsZ1VpaV9pMm9xd3p3LVd4QmpDVUFqQ25jTlJjYkRtUTF0NmU1bzltZUhKSnZnUzBRdkVtc294czFLUEtHNjdDbldLRHNjMVNnMjJVYV9lSmpWMGJEUw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">mono</span>
+
+<span class="news-basis">Link: “mono” → predicted indication “infectious mononucleosis” (L5)</span>
+
+Source: [Limapagi](https://news.google.com/rss/articles/CBMibEFVX3lxTE9yTlVZN19ZTlJfazJlRGlsZ1VpaV9pMm9xd3p3LVd4QmpDVUFqQ25jTlJjYkRtUTF0NmU1bzltZUhKSnZnUzBRdkVtc294czFLUEtHNjdDbldLRHNjMVNnMjJVYV9lSmpWMGJEUw?oc=5)
+
+---
+
+### [High-Precision Femtosecond Laser Micro Drilling Machine Exporter MONO Delivers Advanced Industrial Systems - EIN Presswire](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUEY2QnVRQVB0Z0VveDdybEU4NkIxQ3VHQTBqR3VLeGVTbGFkNW0zaXdNLWxSRFZEQzcybmV3dE5NNjdBZlAwN2hSUlBjWlZTYzdUM2F3Vm9DNzdqT1pCeDhldUgzNHowSkxPWkFKZ09ySEIzd0J3VU5PSFF6N0hEM20wMkotRHF0TjM3T21zSERCakNncXp3STFjSDAyTWhZc3RHT2huNWhHejk0Mk43RVppektTcG9Nc0FnZThQLVl1dDdISUtRQVJEdTExSEhXYXRxY0dMdFdSWTlQRnpZVkJscGFqTXRZ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">mono</span>
+
+<span class="news-basis">Link: “mono” → predicted indication “infectious mononucleosis” (L5)</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUEY2QnVRQVB0Z0VveDdybEU4NkIxQ3VHQTBqR3VLeGVTbGFkNW0zaXdNLWxSRFZEQzcybmV3dE5NNjdBZlAwN2hSUlBjWlZTYzdUM2F3Vm9DNzdqT1pCeDhldUgzNHowSkxPWkFKZ09ySEIzd0J3VU5PSFF6N0hEM20wMkotRHF0TjM3T21zSERCakNncXp3STFjSDAyTWhZc3RHT2huNWhHejk0Mk43RVppektTcG9Nc0FnZThQLVl1dDdISUtRQVJEdTExSEhXYXRxY0dMdFdSWTlQRnpZVkJscGFqTXRZ?oc=5)
+
+---
+
+### [Advancing Industrial Standards with MONO, a Professional Femtosecond Laser Equipment Manufacturer - EIN Presswire](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWktRRkxKRUgxR0dmUnItZWxudTNRcm42OHdDMVpjYUo3QUpKQTd0dGItUTJDaW5tN2xidnJsc3VWbFVVeE9hLUdmVXVHN2NaR3R3bXpiWkJJVVVGc3ZhSkZJTHZBbzlkaTgybjM2X3FFR01jTkRPTklBZFVZN0NNbHRLTW5pZ0pLWHVvYTNkdlJ2ZXJLa0pRTUhGbWxaaW13ZWJRcWlRcHNYWURFWUVZTVVOa25jcGZRUXo5V2lhWnktYUFndm1sZXNEcTFTTWtMQlNfemIzbHVsUEU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">mono</span>
+
+<span class="news-basis">Link: “mono” → predicted indication “infectious mononucleosis” (L5)</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWktRRkxKRUgxR0dmUnItZWxudTNRcm42OHdDMVpjYUo3QUpKQTd0dGItUTJDaW5tN2xidnJsc3VWbFVVeE9hLUdmVXVHN2NaR3R3bXpiWkJJVVVGc3ZhSkZJTHZBbzlkaTgybjM2X3FFR01jTkRPTklBZFVZN0NNbHRLTW5pZ0pLWHVvYTNkdlJ2ZXJLa0pRTUhGbWxaaW13ZWJRcWlRcHNYWURFWUVZTVVOa25jcGZRUXo5V2lhWnktYUFndm1sZXNEcTFTTWtMQlNfemIzbHVsUEU?oc=5)
+
+---
+
+### [Optimizing Medical Production via MONO Custom Femtosecond Laser Film Stripping Services Certified by CE - EIN Presswire](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMDZjMDU1bGJrYm5rdk03d3FtWGpFMzUxWFdQOG9oVUVxWnBDVFJ3Sk50ZXIwQ090SE5DOHdGbTdpN2Q2V0ZmbHh2SU1vZk83dWNKQXFtcTg2NTllNW56RDFCRGhPOEdzUEJ6Ujl3ZDZsZWhESm5BLWhIRmY2U1hjUGs1dnFWSk1rSWdqU2piTWRORzZkYlRCdWstSEZqaFAwNVItOFMyR2xMLWFGdDVhWGVSTE54aXpHa1o3STNGdUpUcmRWbUFJOFZDSmtVWUlETVRNcmtnOXRDY2Fhc2MtRDRBdUw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">mono</span>
+
+<span class="news-basis">Link: “mono” → predicted indication “infectious mononucleosis” (L5)</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMDZjMDU1bGJrYm5rdk03d3FtWGpFMzUxWFdQOG9oVUVxWnBDVFJ3Sk50ZXIwQ090SE5DOHdGbTdpN2Q2V0ZmbHh2SU1vZk83dWNKQXFtcTg2NTllNW56RDFCRGhPOEdzUEJ6Ujl3ZDZsZWhESm5BLWhIRmY2U1hjUGs1dnFWSk1rSWdqU2piTWRORzZkYlRCdWstSEZqaFAwNVItOFMyR2xMLWFGdDVhWGVSTE54aXpHa1o3STNGdUpUcmRWbUFJOFZDSmtVWUlETVRNcmtnOXRDY2Fhc2MtRDRBdUw?oc=5)
+
+---
+
+### [What Makes MONO Turnkey Probe Card Laser Drilling Solutions Essential for Semiconductor Production - EIN Presswire](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdnNRa3JTb2thcF9GOE9Ka0kwV0xTdEZoc0NrelBJakI4TmVQN3NKazhwcHdJTFFNWGY4UDZjZHo2WmZQcW5WSHpIMzRCclFCbGtJdV9rRUdzTjlMVTl6aVh6ZVVsRWh5TzR6S0ZhV2VHWWtyd2xOamEzNDlPaWJPUTBGSWlNZmM5WjFTc21VbWFVSE9EOWxETFdtVldQYnUtYUh5YThCNzlSLUlRN3dySHQ2UzNKSHZITXBveElUUWUyTEEtVmNqVFJGS2lZMFkwODVELW9vN18yOFJ3SWc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">mono</span>
+
+<span class="news-basis">Link: “mono” → predicted indication “infectious mononucleosis” (L5)</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdnNRa3JTb2thcF9GOE9Ka0kwV0xTdEZoc0NrelBJakI4TmVQN3NKazhwcHdJTFFNWGY4UDZjZHo2WmZQcW5WSHpIMzRCclFCbGtJdV9rRUdzTjlMVTl6aVh6ZVVsRWh5TzR6S0ZhV2VHWWtyd2xOamEzNDlPaWJPUTBGSWlNZmM5WjFTc21VbWFVSE9EOWxETFdtVldQYnUtYUh5YThCNzlSLUlRN3dySHQ2UzNKSHZITXBveElUUWUyTEEtVmNqVFJGS2lZMFkwODVELW9vN18yOFJ3SWc?oc=5)
+
+---
+
+### [Persistent Ear Itching Reveals Ear Mites in 63-Year-Old Man, Raising Otitis Externa Risk](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHFTWlBndlFvZjJobnF4NkQzaWl3Vmg0M1Vvc2tJRHM2UjdTTlA2eE9wSDRMYXFjaWJvb2MxcTFuTUlBTGF2Qjh3T3BJdlU4RmcyNTRydUVnSExrVVQtWWJfVUp6cGxLenV6WGw4ejR1dzE0N09pV3RmcjdULXdnWDFlS0ZqVzBid0E?oc=5)
+
+2026-12-23 <span class="news-indication-tag">otitis externa</span>
+
+<span class="news-basis">Link: “otitis externa” → predicted indication “otitis externa” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHFTWlBndlFvZjJobnF4NkQzaWl3Vmg0M1Vvc2tJRHM2UjdTTlA2eE9wSDRMYXFjaWJvb2MxcTFuTUlBTGF2Qjh3T3BJdlU4RmcyNTRydUVnSExrVVQtWWJfVUp6cGxLenV6WGw4ejR1dzE0N09pV3RmcjdULXdnWDFlS0ZqVzBid0E?oc=5)
+
+---
 
 ### [Seven Hundred Twenty-Four Miles in a Cockpit Built for One: The Mono R Market Speaks](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmc2cG1lQzlSVXFWZTBZQ1MzYldZSVZ3aXdBbzZEYnpFcDZoSzBCNTZZU214cTkzbUYxR25JN1hvVnJqUXhPR0R6N0RXV2NmUlNjYXhxN0hTSmZ6TEl2SlY2YUJ5T2ZNRjI2SEJOTi1iQ3JrT2Rhb2MxLTdRbXpqamtiU2M4cUNGajlMS3BDU1hIUk5YQTBlczcwSjNLbWwxaFdwTTVaY3dUV0tUdEFtemN5eDhaQQ?oc=5)
 

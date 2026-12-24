@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ipilimumab. 1 predicted indications."
 permalink: /news/ipilimumab/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Ipilimumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Ipilimumab?">
-<strong>Ipilimumab</strong> currently has <strong>31 news articles</strong>, with 1 predicted indications.
+<strong>Ipilimumab</strong> currently has <strong>39 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,87 @@ This page combines the AI-predicted indications for Ipilimumab with the latest h
 <p><a href="{{ '/drugs/ipilimumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (39)
+
+### [Primary Anorectal Malignant Melanoma: A Case Report and Review of the Literature](https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTdfdWduN0IxNnptS1l4d2J5TkZsSlRVMl93LTZPejNzYThKTlA2NkhMQk1STE5DalZuLWxmQkYtVldEdHZVZDE0UG9LMkN0dDZjTEdGUW9saE9OSi1wS1NXSUp2V3lGdmV6RU52MjQ3bHVFX2RXYktBbUdnVTMxbUJNMjRLUDJ6Y29ENXNLVkRNbGdaa0pYX1hFejR5cDRQRWxib0VsS21CWGVtWjBYd2U3SU9TQldHX0E?oc=5)
+
+2026-12-24 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTdfdWduN0IxNnptS1l4d2J5TkZsSlRVMl93LTZPejNzYThKTlA2NkhMQk1STE5DalZuLWxmQkYtVldEdHZVZDE0UG9LMkN0dDZjTEdGUW9saE9OSi1wS1NXSUp2V3lGdmV6RU52MjQ3bHVFX2RXYktBbUdnVTMxbUJNMjRLUDJ6Y29ENXNLVkRNbGdaa0pYX1hFejR5cDRQRWxib0VsS21CWGVtWjBYd2U3SU9TQldHX0E?oc=5)
+
+---
+
+### [Dermatologists Perceive AI-Based Clinical Decision Support as Promising for Melanoma Detection](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT3V3eTBHeTdfV3J5NTBaa3BBUFFWQ1lpUk44OGNJT08ydWlEZHI3M0M0ZE9MSWVPZGZ6TmlpU1hTX0hsb2pzV1Jzam5YR3NRZGRqTXFYTTU0M2RmWTRaRHk2X19hbm1TLTJMeDU3WU9PbF9MT2xEbEIzZzRwYy1IM2g0YUFnX01qQUxvUVBuZ3RKUWdld184dHRxYkZMdnl1dnhlZTlmaDVLaWYtQk9NZUpZcDRFQjlQTlB0MldWdW1QTm1pVDFzbFdHX1lLLWRTMUFFemhUbw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [HealthDay](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT3V3eTBHeTdfV3J5NTBaa3BBUFFWQ1lpUk44OGNJT08ydWlEZHI3M0M0ZE9MSWVPZGZ6TmlpU1hTX0hsb2pzV1Jzam5YR3NRZGRqTXFYTTU0M2RmWTRaRHk2X19hbm1TLTJMeDU3WU9PbF9MT2xEbEIzZzRwYy1IM2g0YUFnX01qQUxvUVBuZ3RKUWdld184dHRxYkZMdnl1dnhlZTlmaDVLaWYtQk9NZUpZcDRFQjlQTlB0MldWdW1QTm1pVDFzbFdHX1lLLWRTMUFFemhUbw?oc=5)
+
+---
+
+### [US FDA Grants Priority Review to Personalized mRNA Vaccine Combo in Resected Melanoma; PDUFA Date Set - The Dermatology Digest](https://news.google.com/rss/articles/CBMixgFBVV95cUxOMHdBR2lLams3a2RLZl8wVW1aT2JWdW5rYVYyX3JXUDh1SWtkNHAwcDNDZHdGN0YxWGVqVktoVS1WWnpCVHVqSlpBay1DcXBZZDFKRnJPY0ZSeGVHNmRaanpqRXF6Z19BZkQ4Z0gwaTJrNlExNWZVZTJFZ20tcFYyNGE4VGhHUGJLU2otWF9iYmRlRm1PMWpUbkZPUTNCb2ZXRWJXdjkwMU9JZWt4ZFh0dUdFdmFBckNfTFBEM3J2NXp0Ml9RZVE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [The Dermatology Digest](https://news.google.com/rss/articles/CBMixgFBVV95cUxOMHdBR2lLams3a2RLZl8wVW1aT2JWdW5rYVYyX3JXUDh1SWtkNHAwcDNDZHdGN0YxWGVqVktoVS1WWnpCVHVqSlpBay1DcXBZZDFKRnJPY0ZSeGVHNmRaanpqRXF6Z19BZkQ4Z0gwaTJrNlExNWZVZTJFZ20tcFYyNGE4VGhHUGJLU2otWF9iYmRlRm1PMWpUbkZPUTNCb2ZXRWJXdjkwMU9JZWt4ZFh0dUdFdmFBckNfTFBEM3J2NXp0Ml9RZVE?oc=5)
+
+---
+
+### [Dermatologists See Promise in AI for Melanoma, With Caveats](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM3FpM1FTUUQtTXpfVktEeVFUUVp0amJIVHAzNnYxcm9feExYQ2NaLVV5OVVoX2o5OE9wOEZuUHFqLXZ0OFBhUEU2NlBrVEFwOEYyV0cwMnV4TmRYTlJQVGplU0VGUHpBSTdpYU5FNWpJOHdNNlpUV0VsaDNpS21QRDF5ZmhLYWt2SGY1WFBQeS1iLVBKcWV2bDB5NVFwcjlMRm43Wi10cmk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM3FpM1FTUUQtTXpfVktEeVFUUVp0amJIVHAzNnYxcm9feExYQ2NaLVV5OVVoX2o5OE9wOEZuUHFqLXZ0OFBhUEU2NlBrVEFwOEYyV0cwMnV4TmRYTlJQVGplU0VGUHpBSTdpYU5FNWpJOHdNNlpUV0VsaDNpS21QRDF5ZmhLYWt2SGY1WFBQeS1iLVBKcWV2bDB5NVFwcjlMRm43Wi10cmk?oc=5)
+
+---
+
+### [personalized tumor DNA melanoma recurrence death risk - Startup Fortune](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdm9hMXYzMUlNQWRwNGZVSGxuN0NMQk9INVFaWWwzdUJrR3UyOUFZNUNmUXRlUTV0cHoySEhuNE1UM18wRm1YU2l6ZGtYWFRzRG5NZnJvVjZaVjE0VnFxN2VybkxqZ3IyQXE3WmVRNGpDaHpBMzdnQkpqdUs4RDJSUnFVNW9pRmh1dlBJcnlB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Startup Fortune](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdm9hMXYzMUlNQWRwNGZVSGxuN0NMQk9INVFaWWwzdUJrR3UyOUFZNUNmUXRlUTV0cHoySEhuNE1UM18wRm1YU2l6ZGtYWFRzRG5NZnJvVjZaVjE0VnFxN2VybkxqZ3IyQXE3WmVRNGpDaHpBMzdnQkpqdUs4RDJSUnFVNW9pRmh1dlBJcnlB?oc=5)
+
+---
+
+### [Merck, Moderna's Personalized mRNA Cancer Vaccine Gets USFDA Priority Review for Melanoma - Medical Dialogues](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRURxVXplTWpVdVZxU2MxalpJeS1pbDN5UlJodVZ5Wms5cldiYmRpdFcyWXd4OExIbFdjTUxaQlVPRmNJaWxodVRSb0N5RkFMN1FRalRMaFBsRkY1dmVnOHl1UDdGeVNVV3FFRDlPd1AzQ3Q2bVB1Vkh1MjY4aEF3VW41cjMzdlRQbV9CeTRiZHNEblE3U3ZWY1Mzc0VwQzV5VmdySFRmdGJTN2hsR1p3WEZ5cUEtVE1QSzFYN3gxZTRWRTlfS1plTjRKV1ktVVZ2Qi1PcHBYOUhZRlXSAeABQVVfeXFMUEtFSWtVenVpMS1Lckp4VjY1QnJ1UzFfM2tRcU5pVDhuWXpfQnpPU3ZlZDZoMjRMZkVoNV9QRWItY2JlOHZOejFBbFkyZWZid1F1dWlITzNuLWllUWVnUGEtVnBXRVFKNFM2THF4S3cyZHFHRHlsZWZzZURKOEJhV1pSeFRiNnZhX3VWYTRtWTdQWHRPV2xGU1hlcFVLVk4yQnVKR21nUUlac1dpaGxpU0d4SElacW8xZUVWdlJCR3JSeFJwbUVZMmYtaS1uajlWVHR3a1BhMVBja3VyUHdPYzQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRURxVXplTWpVdVZxU2MxalpJeS1pbDN5UlJodVZ5Wms5cldiYmRpdFcyWXd4OExIbFdjTUxaQlVPRmNJaWxodVRSb0N5RkFMN1FRalRMaFBsRkY1dmVnOHl1UDdGeVNVV3FFRDlPd1AzQ3Q2bVB1Vkh1MjY4aEF3VW41cjMzdlRQbV9CeTRiZHNEblE3U3ZWY1Mzc0VwQzV5VmdySFRmdGJTN2hsR1p3WEZ5cUEtVE1QSzFYN3gxZTRWRTlfS1plTjRKV1ktVVZ2Qi1PcHBYOUhZRlXSAeABQVVfeXFMUEtFSWtVenVpMS1Lckp4VjY1QnJ1UzFfM2tRcU5pVDhuWXpfQnpPU3ZlZDZoMjRMZkVoNV9QRWItY2JlOHZOejFBbFkyZWZid1F1dWlITzNuLWllUWVnUGEtVnBXRVFKNFM2THF4S3cyZHFHRHlsZWZzZURKOEJhV1pSeFRiNnZhX3VWYTRtWTdQWHRPV2xGU1hlcFVLVk4yQnVKR21nUUlac1dpaGxpU0d4SElacW8xZUVWdlJCR3JSeFJwbUVZMmYtaS1uajlWVHR3a1BhMVBja3VyUHdPYzQ?oc=5)
+
+---
+
+### [Personalized mRNA Melanoma Treatment Gets June 28 FDA Decision Date, but Survival Benefit Is Still Unknown - Medical Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxOWDNtcmJlSWFGOU9NdUhKY0gtNmJaZ0ppTGJrR2NRMG1acmVqVF9RamZObkJfc3Rmc0hzQ0pDMWZla21kaW5BMFBnNFpCMDBWY3c4UzFZMGtiTmhrazNxLTFLWkJqTTVLRmwwN2JZdDlDNnplVXoyRGxwZnNpc2N4TnFLbU4wbVhrVkhGRlVPb3liRDJf?oc=5)
+
+2026-12-23 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxOWDNtcmJlSWFGOU9NdUhKY0gtNmJaZ0ppTGJrR2NRMG1acmVqVF9RamZObkJfc3Rmc0hzQ0pDMWZla21kaW5BMFBnNFpCMDBWY3c4UzFZMGtiTmhrazNxLTFLWkJqTTVLRmwwN2JZdDlDNnplVXoyRGxwZnNpc2N4TnFLbU4wbVhrVkhGRlVPb3liRDJf?oc=5)
+
+---
+
+### [FDA Grants Priority Review to mRNA-Based Melanoma Therapy - Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNalA4OVZTYnFwR095dlNtbHpqRWdGRjBfY2VRLUxFVU9yVFdYMnFvQXh6cWx5V0hvRXd1UDY2aHBzQkNOZ2JwNXkzZVFJVlY5WWE1a19EdEF3S3l4VEtqREJvM1JJaXdYR0Z6V2RPUjBQNDVKX0piTkRiRlI4Mk42SFZ4SnpCY1plbkFUTXdnRG5BNkcyOEZseVJlSQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNalA4OVZTYnFwR095dlNtbHpqRWdGRjBfY2VRLUxFVU9yVFdYMnFvQXh6cWx5V0hvRXd1UDY2aHBzQkNOZ2JwNXkzZVFJVlY5WWE1a19EdEF3S3l4VEtqREJvM1JJaXdYR0Z6V2RPUjBQNDVKX0piTkRiRlI4Mk42SFZ4SnpCY1plbkFUTXdnRG5BNkcyOEZseVJlSQ?oc=5)
+
+---
 
 ### [Vacuna de ARNm personalizada contra el melanoma: 82 % sin recaída a los dos años - Estrella Digital](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdDBKMjQ0LWMtdm1yXzFCWWZzRGdTZHFldmhaVFBnNEk5UEpCNElrUkp3ckNRRVl0OXRZaG94U3lVaUR0am5FOEswdXlrNEwzT1dyVlg5V1p0dHQzcW0xVFNTdHJRY2R4emJLR2pCUG9mNVVfUzRjRGFld2Z4MEZFMTdkZ0NRUzYxOWRGVngtX2VqbDRjVzdNZ3J5VWlBYTMwQUFKTFM0MGIwSmJnaVNaVTVuS1N2SzRhWTBIbWpMRkVWMkgwS3Y0bG9BN2JET251Y3h1RNIB2gFBVV95cUxQZnFtSEVSbnAxYTVkMGJqYzl3em1FTFl1LWZSSnc3eDdDWEFjWkx1blZBNHZvS0drRWJEWXV0UlI4Z3dsbXJ6QkxxUVRjV2pWLVRRWGpQbTBmNVB6LU5uQ1FiWGdtMU1rVjhuWF9ab3FnMVVCZnJWY3VmZ2VFTFhrQUdudU04UE54NGhGMVNhV1NjUzhXMm5wY21wUkx4dmNydmVEcE05X0VLTl9MeVkyMXc4ZzFHRDktNmNoUVBpOUlkMEs5ck9MUmVqdFloWlpqbTNVVU1tNEVidw?oc=5)
 

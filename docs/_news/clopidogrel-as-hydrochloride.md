@@ -1,6 +1,6 @@
 ---
 layout: id_redirect
-permalink: /news/alectinib-hydrochloride/
+permalink: /news/clopidogrel-as-hydrochloride/
 sitemap: false
 search_exclude: true
 nav_exclude: true
