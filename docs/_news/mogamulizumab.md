@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Mogamulizumab?">
-<strong>Mogamulizumab</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
+<strong>Mogamulizumab</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Mogamulizumab with the lates
 <p><a href="{{ '/drugs/mogamulizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Mycosis Fungoides Lawsuit Claims Dupixent Caused or Accelerated Rare Form of Lymphoma](https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWoyTWthZ0kxUW50UVJBMGxDQXZUYTNzdzdLYUF3Ukl2UWZWMEltMGF6UEducUdiYkxFcTN0SEd2MkpLMVFtMm1TT2tQaXJoeV83M2hoN1daNjcxMUpMR1dqamlhSWRMLTVWOW5sVDNCd0o5RmFvWFpfNnUycU5YbG0taExFeUFZT3pfeGdMcmkzYXFZZU0zRmZjbnBBVFJXQ1pwVm9SQkNCNDBtN3Zn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">mycosis fungoides</span>
+
+<span class="news-basis">Link: “mycosis fungoides” → original (approved) indication</span>
+
+Source: [AboutLawsuits.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWoyTWthZ0kxUW50UVJBMGxDQXZUYTNzdzdLYUF3Ukl2UWZWMEltMGF6UEducUdiYkxFcTN0SEd2MkpLMVFtMm1TT2tQaXJoeV83M2hoN1daNjcxMUpMR1dqamlhSWRMLTVWOW5sVDNCd0o5RmFvWFpfNnUycU5YbG0taExFeUFZT3pfeGdMcmkzYXFZZU0zRmZjbnBBVFJXQ1pwVm9SQkNCNDBtN3Zn?oc=5)
+
+---
 
 ### [Airway-Threatening Multifocal Kaposi Sarcoma of the Tonsil, Epiglottis, and Supraglottis as the First Presentation of Undiagnosed HIV Infection: A Case Report](https://news.google.com/rss/articles/CBMinwJBVV95cUxQeW16dmJIMzBzME9obTl6WVNaVFBFWTkzemNZYjh1YjdPRDZNX3FzSTdVYWpQUWwxX1kxdFppUmVnbDV0MThDZjljVnk3bU1WdFNaMms1ampsUG13SjVzY0E5X0RINW1nVXlSUWM2Wm5JVmZEYWprdjlxdnhEdWs2dGYybmZOY3hGZlJ6dDd5RUx4VTdmdjlCMklzczlGNEEtUDgtNkRRRHkzNlpaNnhJQnphckRCdTBuNHZFeFk2T21acnRibUlvUTE3WUFJVF96X04tZm50NXEyWTlscTZyR0tHdi14czdSeUt2b09qSlRISUE0MklpWEg3aGJlcXl4TmNxR3U1QXVWMUJBaGRucmtqTWVCb3NaaFNsMG1zOA?oc=5)
 

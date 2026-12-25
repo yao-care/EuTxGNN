@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Ocrelizumab News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [The Business of Beating Multiple Sclerosis - UC Berkeley Haas News](https://news.google.com/rss/articles/CBMiowFBVV95cUxORWJEeW9xYkE2Szc3eVFUQUhGdnRhSTBrVERYLWVzWGtuUWZ3X2E0WW5fSFp2NFl5anNNZ3ZKclpBalRzWU1WMWhYRUg2dmFVTVZCR1ltRHVvWFNyUkZmUXlja3B4eGkzdzR2cGotZlhVcmhqQVA5cXdQZkl5a3g3RllpMzhOV0xveVNXczRHejRMdnlBQjQ0bTN6N1dCSjFLUzZr?oc=5)
+
+2026-12-25 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [UC Berkeley Haas News](https://news.google.com/rss/articles/CBMiowFBVV95cUxORWJEeW9xYkE2Szc3eVFUQUhGdnRhSTBrVERYLWVzWGtuUWZ3X2E0WW5fSFp2NFl5anNNZ3ZKclpBalRzWU1WMWhYRUg2dmFVTVZCR1ltRHVvWFNyUkZmUXlja3B4eGkzdzR2cGotZlhVcmhqQVA5cXdQZkl5a3g3RllpMzhOV0xveVNXczRHejRMdnlBQjQ0bTN6N1dCSjFLUzZr?oc=5)
+
+---
 
 ### [CAR-T-Zelltherapie gegen Multiple Sklerose](https://news.google.com/rss/articles/CBMirgFBVV95cUxOWWpYSzh0akhhUUhnREpZSzdQWWU1ZXNLcHQzMlZBazRzWmQ4NG1kM0lnSld0dkY2QnZRLVNxREZqc3FyQzNBV2o4ZmJYZ1lySXJSVk1ROUJhUUdReTdOVEpJSlU3ME4zcVFYWHRpb2dsUkJhcDM5WDVNRy1LaDU0X3RrMVEtdXpFSlNldXZJSjROV3BBbmUwbVl3MDJMV0tra2gwQWR1b2owMU9obEE?oc=5)
 
@@ -526,16 +536,6 @@ Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFdWaW
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxPY1VyazQyM011NWptU1I2a2hSc3E2ekxEREtMQS1KWFhfVDNBbHR5c1g2bWlwLTBxMHI0eGJmUFlkZkFIeHoydjNJUk9vWkFmcVFXdXhEal9fSGJzZWVhR0oyTGstbU54eFRxekZ2YW9CakdnTVA3Q3FUQ0plM0ZFYmJ3RTRQeUE?oc=5)
-
----
-
-### [Brain Structure Genetics Linked to Risk of Multiple Sclerosis](https://news.google.com/rss/articles/CBMipwFBVV95cUxQb0JJSGpYY2NxSUdwU1FwM3JBVXhpUkxPX2Z4b05WNXdwLWcwMEktZlBMbE0wb0pkRVVrV21QNlN1LVZCMUVQcl9kbmdVclpmcWlTM1UwRlE1aDFEOXFpS0EtSThQYmJ6elp6NF84cE16RWFWbzZadlFpNjVVVjd2d3pmUGVxMi1Vc3FHZktLcFlMUEJCei1FS2NwanY4YVJYd3FCaWVxNA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxQb0JJSGpYY2NxSUdwU1FwM3JBVXhpUkxPX2Z4b05WNXdwLWcwMEktZlBMbE0wb0pkRVVrV21QNlN1LVZCMUVQcl9kbmdVclpmcWlTM1UwRlE1aDFEOXFpS0EtSThQYmJ6elp6NF84cE16RWFWbzZadlFpNjVVVjd2d3pmUGVxMi1Vc3FHZktLcFlMUEJCei1FS2NwanY4YVJYd3FCaWVxNA?oc=5)
 
 ---
 

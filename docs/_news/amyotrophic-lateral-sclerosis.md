@@ -3,9 +3,9 @@ layout: default
 title: "motor neurone disease (amyotrophic lateral sclerosis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about motor neurone disease (amyotrophic lateral sclerosis). 9 articles, 8 related drugs."
+description: "Health news about motor neurone disease (amyotrophic lateral sclerosis). 10 articles, 8 related drugs."
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # motor neurone disease (amyotrophic lateral sclerosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about motor neurone disease (amyotrophic lateral sclerosis)?">
-<strong>motor neurone disease (amyotrophic lateral sclerosis)</strong> currently has <strong>9 news articles</strong> and 8 related drugs.
+<strong>motor neurone disease (amyotrophic lateral sclerosis)</strong> currently has <strong>10 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,15 @@ This page brings together the latest health news about “motor neurone disease�
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Kevin Sinfield Knighted for Lifelong Motor Neurone Disease Fundraising](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdXctbC1yV0RQZThLcjhVdlJvVW8tLUtCeFpWMFRoWjF2b01uNi1aYlJIM3FjQV9hR0tyY2NjbUdzb2RLcGxiN1NCQUJWQUVCSWNEVHM3c1psNGptZ21BVGdEcVE2cHFLai1OUE40c2MtRWtUOTcwSkg5Z0FtQjl6Sg?oc=5)
+
+2026-12-24
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdXctbC1yV0RQZThLcjhVdlJvVW8tLUtCeFpWMFRoWjF2b01uNi1aYlJIM3FjQV9hR0tyY2NjbUdzb2RLcGxiN1NCQUJWQUVCSWNEVHM3c1psNGptZ21BVGdEcVE2cHFLai1OUE40c2MtRWtUOTcwSkg5Z0FtQjl6Sg?oc=5)
+
+---
 
 ### [Amyotrophic lateral sclerosis market expected to reach $2.1bn across the 8MM by 2035 - Clinical Trials Arena](https://news.google.com/rss/articles/CBMigAFBVV95cUxNcUNxODVVbTk0YmJiQmRkLTZhdzNtWENaZ2syZ1RhRElRNFZwdlVxcEFjWHNUSEtZX1gxajNEQXZfZDdJbHdyWllsalF5MHlVWS1hZjU0dFNUVm9tRWZiajFqaXJxQV9RSG1iTUlkbUpHQ3lEVklkeGEwd1luUmNZOA?oc=5)
 

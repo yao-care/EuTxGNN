@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Plerixafor. 6 predicted indications."
 permalink: /news/plerixafor/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Plerixafor News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Plerixafor?">
-<strong>Plerixafor</strong> currently has <strong>17 news articles</strong>, with 6 predicted indications.
+<strong>Plerixafor</strong> currently has <strong>18 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,11 +38,21 @@ This page combines the AI-predicted indications for Plerixafor with the latest h
 <p><a href="{{ '/drugs/plerixafor/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [Severe Fatigue and Night Sweats Mistaken for Menopause Revealed as Acute Myeloid Leukemia](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFBTVDFaQkhpVXlkUVFzRThJdXp6Q3pxZEFxZ2FXYTB6TTJwOVpzMVoyNnA2WFFYVU85Z3g0SnJyYk1tcm9RbWhwaGVCdGVsU0NITHRJcEJFUjdWc3o2TlAyZlI3aHNxNG8tX2tCRE13TUEyQTRkVndmdGEwTkRaR1BKV0cyRExRcEE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFBTVDFaQkhpVXlkUVFzRThJdXp6Q3pxZEFxZ2FXYTB6TTJwOVpzMVoyNnA2WFFYVU85Z3g0SnJyYk1tcm9RbWhwaGVCdGVsU0NITHRJcEJFUjdWc3o2TlAyZlI3aHNxNG8tX2tCRE13TUEyQTRkVndmdGEwTkRaR1BKV0cyRExRcEE?oc=5)
+
+---
 
 ### [Genome-Wide Association Study Identifies 23 Genetic Variants Linked to Acute Myeloid Leukemia Susceptibility](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTDZPb0VkM2FMcmxfdGVJc2ZhS2NsdUc0X3JxcnlTSmVyMy1wYW9pMlFTVGZYaXgxbTVteFlkSUlaSUdmTG1wZzFQb0tmaGFSTXNtaDRBMkhLR1JXdEkwbFhfQm9YUlM3TW1IUU5FQWpJenRDcEdmTUFDaXFZcDFLQ3J4STFjMi1hdWsyZUVkTUlfVDF2akdrUko0c0RBdGdpcElVNWpwSENSNjJ2d0RmV2djVlViM0Nzc2otRU5qOWpkTGNyczZ1dGdJdHZmVmV5MXc?oc=5)
 
-2026-12-23 <span class="news-indication-tag">myeloid leukemia</span>
+2026-12-24 <span class="news-indication-tag">myeloid leukemia</span>
 
 <span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
 

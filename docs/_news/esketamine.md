@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Esketamine. 2 predicted indications."
 permalink: /news/esketamine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Esketamine News
@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Esketamine with the latest h
 </div>
 
 ## Related News (39)
+
+### [Genetic risk for depression consistently linked to heart and metabolic disease - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
+
+---
 
 ### [Protocol Sets Out Rodent Review of Acupuncture for Post-Stroke Depression](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVBVWGhfdWhyOUZMeWRueHJRTVFGdmhPb2l2MUY3cG5rREpIbzZlS2xUenBqT3U1YWtWLW1BZ2FWZUV5SC1LVUEwQ2ZXWlVwUjZidWIzQ1pxUWFUVVFvWFdwTTYzS1NJUFFwNHc3T2hPQWgwb2RVbGhUdDBPUVpqQzBGZEVhX01RYzI3Qm9MSHo2VGd6b0EzVjdXTjZhaTg?oc=5)
 
@@ -413,16 +423,6 @@ Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUj
 <span class="news-basis">Link: “dépression” → original (approved) indication</span>
 
 Source: [ma-sante.news](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNXlqZGxJekh0RjlYNHZNZlhqTlJiak1zam9EMmh2MUFwZjNXMmRTUnU1VXpxTmpwZUpvUmZsZENCTE9nRlJXRUFzbHkyb0YyYmU2RDBhLTdQVWVVNnFITGFKUC1pcmRYNmg1bU5BT0FqOHdKWnhYYjM2aFVkbDc1aHZsRTIxM09NU3oyTg?oc=5)
-
----
-
-### [Loved one’s depression may be early sign of deadly condition affecting one in 11 - The Sun](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNUVuVVd6N3Q3NDNEcXAwYTNPdzluZXlENHpDYi1Sazk5M3FucUVIUG9NbGxnNXpYWlVwRWRtYU1vTUZRV2l5NXQzRVNFRTRjT0hORGlWZUtjMWEtM3FQSmZaNmpDUmloRXkteDRrSjhLeGh2dThVTGlmVkE0VE91MVZ1VDhfWkhLMkRyQ3ln?oc=5)
-
-2026-11-25 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNUVuVVd6N3Q3NDNEcXAwYTNPdzluZXlENHpDYi1Sazk5M3FucUVIUG9NbGxnNXpYWlVwRWRtYU1vTUZRV2l5NXQzRVNFRTRjT0hORGlWZUtjMWEtM3FQSmZaNmpDUmloRXkteDRrSjhLeGh2dThVTGlmVkE0VE91MVZ1VDhfWkhLMkRyQ3ln?oc=5)
 
 ---
 

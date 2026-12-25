@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 
 ## Related News (50)
 
+### [Come riconoscere i primi segnali di un fegato in sofferenza, prima ancora delle analisi del sangue? - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ3prUGNBZDNwRGxobkVBYXBIa21faXBpNVdBNVhBS2dkVlZYV0VrOE9GdW9KWnFrUnZoVElxMDJ6d1k5VFdOankxMHNVaWg1blpXcmk1ZzdXdnN4UEp6R251LS1PY2twYW5FWUo5WnJIWXhxTUNuQzdGSjZoQjJXWklPbFd0LVkwWGxXejBFbmZEam5DTEVBbmtsbDRmZWU0anlEUUl3RnMtSC13MDBoUFU2R25XMThab29oUEZrbExGcWRqYmhKTHMzQ1ZiTndHVk4wNVJER3VFR2h2amRV?oc=5)
+
+2026-12-25 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ3prUGNBZDNwRGxobkVBYXBIa21faXBpNVdBNVhBS2dkVlZYV0VrOE9GdW9KWnFrUnZoVElxMDJ6d1k5VFdOankxMHNVaWg1blpXcmk1ZzdXdnN4UEp6R251LS1PY2twYW5FWUo5WnJIWXhxTUNuQzdGSjZoQjJXWklPbFd0LVkwWGxXejBFbmZEam5DTEVBbmtsbDRmZWU0anlEUUl3RnMtSC13MDBoUFU2R25XMThab29oUEZrbExGcWRqYmhKTHMzQ1ZiTndHVk4wNVJER3VFR2h2amRV?oc=5)
+
+---
+
 ### [Intermittent Fasting Reversed Diabetes in Mice in Just 5 Weeks](https://news.google.com/rss/articles/CBMilgFBVV95cUxQazBvbEhwRnlSemxvOW1nc1JLS1p3OGNmejB2Uzh5eDBIS1BLalNKNHpnZ2NlUE5SS1F1cnUtczJGaHBVekNLTVk4SXNHR0lKd3k5VGV4UDdqRTlTSHhRai1mejc3RzN3MnpxMG1vMFFoNkZTb1BXX1VnNjA3M09CRXN0MzU5Q2NFWGRwMU93ZHdQdWVSVkE?oc=5)
 
 2026-12-24 <span class="news-indication-tag">diabetes</span>
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMilgFBVV95cUxQazBvbEhwRnlSemxvOW1nc1JLS1p3OGNmejB2Uzh5eDBIS1BLalNKNHpnZ2NlUE5SS1F1cnUtczJGaHBVekNLTVk4SXNHR0lKd3k5VGV4UDdqRTlTSHhRai1mejc3RzN3MnpxMG1vMFFoNkZTb1BXX1VnNjA3M09CRXN0MzU5Q2NFWGRwMU93ZHdQdWVSVkE?oc=5)
+
+---
+
+### [Genetic risk for depression consistently linked to heart and metabolic disease - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
 
 ---
 
@@ -364,6 +384,16 @@ Source: [65 y más](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZENnT3V
 
 ---
 
+### [FDA approves Foundayo, new pill for treatment of type 2 diabetes](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbVhyT0p1dUlsb2ZtSGRiTlFIOXg4eVlyX1c3enRzeFVPTWVHdW5JNU1OOFJlTU1haU1wNTJMcG9QdTdaRk1rSmNrMkJSaHQySG1pNU9oYzZVaHJhaTVQN21YZlkwSGFCclJQUjZLX2pWN0tmZTRuUmhGMGs4VnRIdURqY19vVTIybnZrYWo0bF9LUy1EZ185d01QSTBwY0hwLWVjOG1sX0hubWxJbEw3UkJibVV3cGxOR0E?oc=5)
+
+2026-12-18 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [voz.us](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbVhyT0p1dUlsb2ZtSGRiTlFIOXg4eVlyX1c3enRzeFVPTWVHdW5JNU1OOFJlTU1haU1wNTJMcG9QdTdaRk1rSmNrMkJSaHQySG1pNU9oYzZVaHJhaTVQN21YZlkwSGFCclJQUjZLX2pWN0tmZTRuUmhGMGs4VnRIdURqY19vVTIybnZrYWo0bF9LUy1EZ185d01QSTBwY0hwLWVjOG1sX0hubWxJbEw3UkJibVV3cGxOR0E?oc=5)
+
+---
+
 ### [Abnehmen ohne Spritze: Diese Lebensmittel können deinen Appetit zügeln (B+)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2dQQnBMSnpsM1o2RUoyS2d0MkE0Wk5tbXRQdEt4Z1BnYlFmRGJpcmkzek1SeUNNRWExaG83M3ZaeDZqWnpYamF3Z0ktWWtDNTkyTXZ2UndIemJkWnBSME5MUnhzNEtfdkxUaUEzWEVSSmUyUnNEb0txNHZDbEZmS283T0FCNDF5Vzl2cjdxZlV5NU5GSlRhT1pHTzQ0X1cwbkhQV0hlYkppSEtIVlF5YTYxTXNZWTN3?oc=5)
 
 2026-12-18 <span class="news-indication-tag">diabetes</span>
@@ -511,36 +541,6 @@ Source: [The Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxNTDVFdWV
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [mgb-medizin.de](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSGpLNHRSeUJHc0pSaHlkYkQxMHd4WFozbHRjV2kwUkhwemgybEp3dlJmaGtEcWdLcU1SM05MZGtualJ0REc4bzQ1Y005Z2ZiUjZKeW5aZjhhYWl4bDhTSGtRTGFuRTRSbG5ORGxwU0tOamg4RmNBTHp4WUhiWWFISlBvTUNVUk5tVm1QMTk0VHlOaWNtSlZ6ek5NbGxKVURNek1uUExjMUV5dEh2LTNSYzZGYjE0QlR4TDM5NnR2emozaE5ieTRkT3hLYnlwRVppNDlIN094OTBWbUU3?oc=5)
-
----
-
-### [Un fármaco para la diabetes también podría ayudar con los problemas de insuficiencia cardíaca - Muy Interesante](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSldMNjliY2x0Y2tSamRHenNRb01EalhLcndPQnpqczkxcWFTZ3I1emNhUkoyeDVmTmFRNG02a2FyVV9kOTZXdUJ3X3JWZkFHaWNBM3RzWHAwbXlmSEU5UEpYOUptT21mZ0RVamtoTFNTejVHX1ZKVVFSRkdMMG5FTlp3emRqMUtU?oc=5)
-
-2026-12-16 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Muy Interesante](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSldMNjliY2x0Y2tSamRHenNRb01EalhLcndPQnpqczkxcWFTZ3I1emNhUkoyeDVmTmFRNG02a2FyVV9kOTZXdUJ3X3JWZkFHaWNBM3RzWHAwbXlmSEU5UEpYOUptT21mZ0RVamtoTFNTejVHX1ZKVVFSRkdMMG5FTlp3emRqMUtU?oc=5)
-
----
-
-### [Blutzucker messen ohne Diabetes: Forscher warnen vor falschen Schlüssen - Lauterbacher Anzeiger](https://news.google.com/rss/articles/CBMiygFBVV95cUxPT2h5WkFwUEFtSmduNWpJaUp3VWhqbTdoU3E1UnNjMUxzWjREakJZaG82dUxpa2VnUmdMMVRJOUlaaG4wejR4ZGdXNWJWWXNwSHZGTnIybWdXV3lTN0toaVFMTnF6UHp6d3lwRDlyNFVkRllhaG44ZE1OLTVaZHFxNWFMYy1YRFhBWEZxUFotY2hmYks4cnlWNEQ0Y0RqOWgwSTN1OUZKTFhORnYybjJFaFpiSUI3TjBRLVdtUE9wRzRDZnZrdVQ2RXpB?oc=5)
-
-2026-12-16 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Lauterbacher Anzeiger](https://news.google.com/rss/articles/CBMiygFBVV95cUxPT2h5WkFwUEFtSmduNWpJaUp3VWhqbTdoU3E1UnNjMUxzWjREakJZaG82dUxpa2VnUmdMMVRJOUlaaG4wejR4ZGdXNWJWWXNwSHZGTnIybWdXV3lTN0toaVFMTnF6UHp6d3lwRDlyNFVkRllhaG44ZE1OLTVaZHFxNWFMYy1YRFhBWEZxUFotY2hmYks4cnlWNEQ0Y0RqOWgwSTN1OUZKTFhORnYybjJFaFpiSUI3TjBRLVdtUE9wRzRDZnZrdVQ2RXpB?oc=5)
-
----
-
-### [Blutzucker messen ohne Diabetes: Forscher warnen vor falschen Schlüssen - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiswFBVV95cUxNR29zbmhDNkhZUE1FaE94ZFJqZDZXMEJBT0hLWFdOeHhSLTJlVnVMM1huaUYxOS1pRmMyV3VfTmcxQ2toUGZyQXJnR01pYlAtWl9NRWRUUFBNNkphTHNld0hodnhLS1hqdkM4aklIUzFKeW42cy16a2ZzMnFRZHpoN2lMS0NmMXVmZVoydDNuNnJfVHNvankxRWlHeWd0ZUpPMjRSQ2NqdFZ6X3NZYXZVd2V4OA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiswFBVV95cUxNR29zbmhDNkhZUE1FaE94ZFJqZDZXMEJBT0hLWFdOeHhSLTJlVnVMM1huaUYxOS1pRmMyV3VfTmcxQ2toUGZyQXJnR01pYlAtWl9NRWRUUFBNNkphTHNld0hodnhLS1hqdkM4aklIUzFKeW42cy16a2ZzMnFRZHpoN2lMS0NmMXVmZVoydDNuNnJfVHNvankxRWlHeWd0ZUpPMjRSQ2NqdFZ6X3NZYXZVd2V4OA?oc=5)
 
 ---
 

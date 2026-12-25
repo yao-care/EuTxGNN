@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 10 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Tecovirimat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (30)
 
 ### [MUMPS: "Nice Day" Clockwise **Upper** Lake Washington Loop (Steady) - Cascade Bicycle Club](https://news.google.com/rss/articles/CBMifEFVX3lxTE5DRkE4THNxZlNtb09sUjNvc2JnaGlyN25FbXJPYVZ0eE5VdF9jVFE4VV92eXNzdnh3MzRGNUJudkpYMVBZUk9mNGdtMjRxMFZQYUx5dmdzV0xMdlFWZ2VfWXlZWFpJTVFIanJwdlJBX2Z1M0RWdV8yOFVfSEk?oc=5)
 
@@ -51,6 +51,76 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <span class="news-basis">Link: “mumps” → predicted indication “mumps infectious disease” (L5)</span>
 
 Source: [Cascade Bicycle Club](https://news.google.com/rss/articles/CBMifEFVX3lxTE5DRkE4THNxZlNtb09sUjNvc2JnaGlyN25FbXJPYVZ0eE5VdF9jVFE4VV92eXNzdnh3MzRGNUJudkpYMVBZUk9mNGdtMjRxMFZQYUx5dmdzV0xMdlFWZ2VfWXlZWFpJTVFIanJwdlJBX2Z1M0RWdV8yOFVfSEk?oc=5)
+
+---
+
+### [Discover a new kind of neighbourhood with NOMA Abu Dhabi](https://news.google.com/rss/articles/CBMimwFBVV95cUxPT0w3SG84MG5SSkszcXFxRjIzRnpEUDVJMTBVRTZMRElycldpcmpJbjUyNkpjbl9PTEhrc29OTV9mYTlGRG1SUG40LUo0d2ZrRTFlNE9xa3JqOW85YXJqdDl0TGdxc1Rpd2d2dXcxdS1jVTY5ajNtSUZTTnlONjBwWDFtOFFBLW1yLTBLcFJZTXc3a0VmVXdBdkZTRQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">noma</span>
+
+<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
+
+Source: [Monocle](https://news.google.com/rss/articles/CBMimwFBVV95cUxPT0w3SG84MG5SSkszcXFxRjIzRnpEUDVJMTBVRTZMRElycldpcmpJbjUyNkpjbl9PTEhrc29OTV9mYTlGRG1SUG40LUo0d2ZrRTFlNE9xa3JqOW85YXJqdDl0TGdxc1Rpd2d2dXcxdS1jVTY5ajNtSUZTTnlONjBwWDFtOFFBLW1yLTBLcFJZTXc3a0VmVXdBdkZTRQ?oc=5)
+
+---
+
+### [[LIFESTYLE] Noma, named the world's best restaurant five times, is writing a new chapter in its history - Luxus Plus](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdmN6aVhNY25MZXk5ZG92ZGRGSnRucllKd0stS3RaTmlQNVFPUTJmQm1TLXpWRW1pcXdGUjl3blRIMWlNX3oyc2lhZnVsOWZCSXZ1Q0ZzRzZVM3dqLXlNT1VVYW5TT2U5MGVJOUlSdWNKd3l4SUpFTl9nLVBFakJNYWtIUkp6MUJqbWhnaWZlT3h0TlEyZU1qTTJ5c1c5bm5VTFc0SWRjS3JBY0hqQWFka3RvMmpjMXFMRWRKS0YtWmZ0UE0?oc=5)
+
+2026-12-23 <span class="news-indication-tag">noma</span>
+
+<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
+
+Source: [Luxus Plus](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdmN6aVhNY25MZXk5ZG92ZGRGSnRucllKd0stS3RaTmlQNVFPUTJmQm1TLXpWRW1pcXdGUjl3blRIMWlNX3oyc2lhZnVsOWZCSXZ1Q0ZzRzZVM3dqLXlNT1VVYW5TT2U5MGVJOUlSdWNKd3l4SUpFTl9nLVBFakJNYWtIUkp6MUJqbWhnaWZlT3h0TlEyZU1qTTJ5c1c5bm5VTFc0SWRjS3JBY0hqQWFka3RvMmpjMXFMRWRKS0YtWmZ0UE0?oc=5)
+
+---
+
+### [Noma Copenhagen 2027: 12 Seasons Menu, Prices and Bookings - Haute Living](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTE9UdmR6T01xbVV6c2M0bURNNnpiYkR0VDdVUm13d2lHT2R5RTlGd1Y2TDJkTW9lX3JDYjZVMnN2YTFtX0ZNaUYyUUlTUFpmZWw3RkNiMkJMdHU0YWlCanFlcFRGTnZqVG9WYktENERCbEt0dW10aWFQX0FVdXZjLUU1THIxdVNPSW5uY3VBb3NZR3c?oc=5)
+
+2026-12-23 <span class="news-indication-tag">noma</span>
+
+<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
+
+Source: [Haute Living](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTE9UdmR6T01xbVV6c2M0bURNNnpiYkR0VDdVUm13d2lHT2R5RTlGd1Y2TDJkTW9lX3JDYjZVMnN2YTFtX0ZNaUYyUUlTUFpmZWw3RkNiMkJMdHU0YWlCanFlcFRGTnZqVG9WYktENERCbEt0dW10aWFQX0FVdXZjLUU1THIxdVNPSW5uY3VBb3NZR3c?oc=5)
+
+---
+
+### [HSE issue warning to schools and colleges after widespread mumps outbreak](https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEh4NmxVaGI1aXZnTVptd1NWTjRQRFV1OWJvalZQdWt5aWRKWWthTnhoMG9ZelR5V2VGa3ZtQUhNT1JSS3lVdjItQlNrMHAwSXlUTmlISVhUS0JPX1FETHh0aTJ6WDY1M25nNHBkOUtCLXo0c1cxTk9oN1RQaUQ0Q1NCTkN1ZUFSeTZfSEJraWlzREt1NEFpQjhvX3ZNY3NzUlhJeUZ3bGltZ2lHZjdBajM2b0w?oc=5)
+
+2026-12-23 <span class="news-indication-tag">mumps</span>
+
+<span class="news-basis">Link: “mumps” → predicted indication “mumps infectious disease” (L5)</span>
+
+Source: [rollercoaster.ie](https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEh4NmxVaGI1aXZnTVptd1NWTjRQRFV1OWJvalZQdWt5aWRKWWthTnhoMG9ZelR5V2VGa3ZtQUhNT1JSS3lVdjItQlNrMHAwSXlUTmlISVhUS0JPX1FETHh0aTJ6WDY1M25nNHBkOUtCLXo0c1cxTk9oN1RQaUQ0Q1NCTkN1ZUFSeTZfSEJraWlzREt1NEFpQjhvX3ZNY3NzUlhJeUZ3bGltZ2lHZjdBajM2b0w?oc=5)
+
+---
+
+### [Marie Antoinette Style at NOMA | New Orleans, Nov 14, 2027-Mar 12, 2028](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTFNRN0gtalhHV014aU5menRLczIyc0tER0NwcTBGVkxrSjF6Z0ZoN1JhRDUzclkteVFkaUczbFdMUkJjaDczTFVIQ2tKckMzbjc2NzdZbkVVcmFQODBEMURLWjVVekZUSHpMdkhXSUh6LXphMW1HckNmRzNGVmFTWVdxdWQtOUsxU1VoNE1n?oc=5)
+
+2026-12-22 <span class="news-indication-tag">noma</span>
+
+<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
+
+Source: [stupidDOPE](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTFNRN0gtalhHV014aU5menRLczIyc0tER0NwcTBGVkxrSjF6Z0ZoN1JhRDUzclkteVFkaUczbFdMUkJjaDczTFVIQ2tKckMzbjc2NzdZbkVVcmFQODBEMURLWjVVekZUSHpMdkhXSUh6LXphMW1HckNmRzNGVmFTWVdxdWQtOUsxU1VoNE1n?oc=5)
+
+---
+
+### [Flats 130 in NoMa sells to California investor FPA Multifamily - The Business Journals](https://news.google.com/rss/articles/CBMif0FVX3lxTE56dDg1MnRrVGVfcFEwUFY5bFhIcTlYRUh5bmJqWUlBUVF3eXZpMW5UaVQtVDlwR1ByWEJyTXZkWFk1M01NRkF4UVlTY2lVX1F4R1F0aFpWRUVtTk1UekNka2gzc29zeDEySmpBN24zX29URHBmaldOMlZianhCNnc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">noma</span>
+
+<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
+
+Source: [The Business Journals](https://news.google.com/rss/articles/CBMif0FVX3lxTE56dDg1MnRrVGVfcFEwUFY5bFhIcTlYRUh5bmJqWUlBUVF3eXZpMW5UaVQtVDlwR1ByWEJyTXZkWFk1M01NRkF4UVlTY2lVX1F4R1F0aFpWRUVtTk1UekNka2gzc29zeDEySmpBN24zX29URHBmaldOMlZianhCNnc?oc=5)
+
+---
+
+### [NOMADAR Corp. Market Cap – NASDAQ:NOMA](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrVnFBbDNqMk1xeGlMOWdhc0l6eklEcWtMSF9BM2RtUWRHbmxvSnVmMUpnWWtRSXNGSUo2WUh2eDBGekJuOGljV2U0bHF6Yk5JTVJTOUhGeVI0UDVJaktuUWZTdldiUml3T0lTbGNMY2VTU2R0emU0LWZ3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">noma</span>
+
+<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrVnFBbDNqMk1xeGlMOWdhc0l6eklEcWtMSF9BM2RtUWRHbmxvSnVmMUpnWWtRSXNGSUo2WUh2eDBGekJuOGljV2U0bHF6Yk5JTVJTOUhGeVI0UDVJaktuUWZTdldiUml3T0lTbGNMY2VTU2R0emU0LWZ3?oc=5)
 
 ---
 

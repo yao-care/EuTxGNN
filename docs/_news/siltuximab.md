@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Siltuximab. 8 predicted indications."
 permalink: /news/siltuximab/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
 # Siltuximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Siltuximab?">
-<strong>Siltuximab</strong> currently has <strong>44 news articles</strong>, with 8 predicted indications.
+<strong>Siltuximab</strong> currently has <strong>45 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Siltuximab with the latest h
 <p><a href="{{ '/drugs/siltuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (45)
+
+### [Manufactured sponge traps microplastics and uses sunlight to clean them for recycling](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YSzJnUjNmbTlFeWwtVV96Y05hc1ZvNVZISDRoQnBGWUdHYmJEX3pvV1Y1RFdlY2ZIakRUUTdhN21jZkRsRXctSzlGV2JUSmc3UEJ2QmI3M1lDUTk0MmxMWTZaenc5ZTVqVUItUDRZREp6TXk4YmU5RXE4TUhVTTA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Phys.org](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YSzJnUjNmbTlFeWwtVV96Y05hc1ZvNVZISDRoQnBGWUdHYmJEX3pvV1Y1RFdlY2ZIakRUUTdhN21jZkRsRXctSzlGV2JUSmc3UEJ2QmI3M1lDUTk0MmxMWTZaenc5ZTVqVUItUDRZREp6TXk4YmU5RXE4TUhVTTA?oc=5)
+
+---
 
 ### [Frost, cobwebs or lethal traps? Truth behind Ukraine's glistening forest webs - The Sun](https://news.google.com/rss/articles/CBMifEFVX3lxTE1tcExCVWZ1S2hXbWx1by1URF94LVpjZHczZGRPZUdHZVA4SUdBTTVBQnhKb1FJcnZ2Y3ByWHBJOEczOGItRVpoOEV6ZTF6aHhUVXFVUHA4d3VuaUxkLXNTbG1nbzhVblMtZGRwQVcyajFJd0tkZFBkVDFYY2E?oc=5)
 

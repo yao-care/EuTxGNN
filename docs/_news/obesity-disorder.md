@@ -3,9 +3,9 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 35 articles, 1 related drugs."
+description: "Health news about obesity (obesity disorder). 36 articles, 1 related drugs."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # obesity (obesity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>36 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (35)
+## Related News (36)
 
 ### [GLP-1 obesity drugs not linked to higher risk of major eye complications](https://news.google.com/rss/articles/CBMipAFBVV95cUxObnVuN2k4ZHRmNjhGYVhVeVF1ZUhNaHJTaGlDOHpFY2hxT0licEMtYml3enBSbldzekE4UTFNcnZWcHZwT3RLMzZrXzNQclNqcHFhOVZMMENtZFNBaXdRWDBOcVJ2V1pGVkVYN0xteTVrNGs5N1FtZnMteHNSczd0eDRSRGx4U0d5d0l0aGZKQzhhNGdMUGlLaVhsakwzcVBsVHEtMQ?oc=5)
 
@@ -45,6 +45,14 @@ Source: [더파마뉴스](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb
 2026-12-21
 
 Source: [Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxOWEpSNnhucGgzZHlSTGZkM1RfdjVzWWMycXZ3TjFGSkhTdHBwRm1id1VzVTVvVjlkLWNTM0N0UVZPRV9fTno1TGc0aTV3WGRSQUtmRkZiUFJuWlhVV2xmcTgzck0zNC0yLV9LQ1dmc3JKRHRXT1BOdHJuZHJZSmRqc05OWUVHbXB2UmdQM21MT3NPakh3cG55UWxRZnN2ZFJxTUVqbzZvMUVGSFJGVG9XZkRuWWFYLWdxaEVNelFYYw?oc=5)
+
+---
+
+### [FDA Approves First GLP-1, Amylin Combination for Obesity - Drug Topics](https://news.google.com/rss/articles/CBMikAFBVV95cUxNN2RieGVWMm1JR20xYWtWWWhxQ01oUEt5MVJITU03ZTNxVEJRSEhPZjVxZ0RsbFdKZnpwWlYwMDh3ZEFiTV8ySHN4eEw3VUdFSUtKRThQNWVnS2I0VDFoVGJiX0NOMnhDQ3UzMTZ4d3RIOU1FWjhsV25Qei1fYWx2aWk2d2xJRVBoVmQ3UVN3TXg?oc=5)
+
+2026-12-21
+
+Source: [Drug Topics](https://news.google.com/rss/articles/CBMikAFBVV95cUxNN2RieGVWMm1JR20xYWtWWWhxQ01oUEt5MVJITU03ZTNxVEJRSEhPZjVxZ0RsbFdKZnpwWlYwMDh3ZEFiTV8ySHN4eEw3VUdFSUtKRThQNWVnS2I0VDFoVGJiX0NOMnhDQ3UzMTZ4d3RIOU1FWjhsV25Qei1fYWx2aWk2d2xJRVBoVmQ3UVN3TXg?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "diabetes (diabetes mellitus) News"
+title: "diabete (diabetes mellitus) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 50 articles, 10 related drugs."
+description: "Health news about diabete (diabetes mellitus). 50 articles, 10 related drugs."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-25
 ---
 
-# diabetes (diabetes mellitus) News
+# diabete (diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 10 related drugs.
+<p class="key-answer" data-question="What news is there about diabete (diabetes mellitus)?">
+<strong>diabete (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “diabetes” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “diabete” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -35,6 +35,14 @@ This page brings together the latest health news about “diabetes” and lists 
 </div>
 
 ## Related News (50)
+
+### [Come riconoscere i primi segnali di un fegato in sofferenza, prima ancora delle analisi del sangue? - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ3prUGNBZDNwRGxobkVBYXBIa21faXBpNVdBNVhBS2dkVlZYV0VrOE9GdW9KWnFrUnZoVElxMDJ6d1k5VFdOankxMHNVaWg1blpXcmk1ZzdXdnN4UEp6R251LS1PY2twYW5FWUo5WnJIWXhxTUNuQzdGSjZoQjJXWklPbFd0LVkwWGxXejBFbmZEam5DTEVBbmtsbDRmZWU0anlEUUl3RnMtSC13MDBoUFU2R25XMThab29oUEZrbExGcWRqYmhKTHMzQ1ZiTndHVk4wNVJER3VFR2h2amRV?oc=5)
+
+2026-12-25
+
+Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ3prUGNBZDNwRGxobkVBYXBIa21faXBpNVdBNVhBS2dkVlZYV0VrOE9GdW9KWnFrUnZoVElxMDJ6d1k5VFdOankxMHNVaWg1blpXcmk1ZzdXdnN4UEp6R251LS1PY2twYW5FWUo5WnJIWXhxTUNuQzdGSjZoQjJXWklPbFd0LVkwWGxXejBFbmZEam5DTEVBbmtsbDRmZWU0anlEUUl3RnMtSC13MDBoUFU2R25XMThab29oUEZrbExGcWRqYmhKTHMzQ1ZiTndHVk4wNVJER3VFR2h2amRV?oc=5)
+
+---
 
 ### [Intermittent Fasting Reversed Diabetes in Mice in Just 5 Weeks](https://news.google.com/rss/articles/CBMilgFBVV95cUxQazBvbEhwRnlSemxvOW1nc1JLS1p3OGNmejB2Uzh5eDBIS1BLalNKNHpnZ2NlUE5SS1F1cnUtczJGaHBVekNLTVk4SXNHR0lKd3k5VGV4UDdqRTlTSHhRai1mejc3RzN3MnpxMG1vMFFoNkZTb1BXX1VnNjA3M09CRXN0MzU5Q2NFWGRwMU93ZHdQdWVSVkE?oc=5)
 
@@ -244,6 +252,14 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcktV
 
 ---
 
+### [FDA approves Foundayo, new pill for treatment of type 2 diabetes](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbVhyT0p1dUlsb2ZtSGRiTlFIOXg4eVlyX1c3enRzeFVPTWVHdW5JNU1OOFJlTU1haU1wNTJMcG9QdTdaRk1rSmNrMkJSaHQySG1pNU9oYzZVaHJhaTVQN21YZlkwSGFCclJQUjZLX2pWN0tmZTRuUmhGMGs4VnRIdURqY19vVTIybnZrYWo0bF9LUy1EZ185d01QSTBwY0hwLWVjOG1sX0hubWxJbEw3UkJibVV3cGxOR0E?oc=5)
+
+2026-12-18
+
+Source: [voz.us](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbVhyT0p1dUlsb2ZtSGRiTlFIOXg4eVlyX1c3enRzeFVPTWVHdW5JNU1OOFJlTU1haU1wNTJMcG9QdTdaRk1rSmNrMkJSaHQySG1pNU9oYzZVaHJhaTVQN21YZlkwSGFCclJQUjZLX2pWN0tmZTRuUmhGMGs4VnRIdURqY19vVTIybnZrYWo0bF9LUy1EZ185d01QSTBwY0hwLWVjOG1sX0hubWxJbEw3UkJibVV3cGxOR0E?oc=5)
+
+---
+
 ### [Abnehmen ohne Spritze: Diese Lebensmittel können deinen Appetit zügeln (B+)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2dQQnBMSnpsM1o2RUoyS2d0MkE0Wk5tbXRQdEt4Z1BnYlFmRGJpcmkzek1SeUNNRWExaG83M3ZaeDZqWnpYamF3Z0ktWWtDNTkyTXZ2UndIemJkWnBSME5MUnhzNEtfdkxUaUEzWEVSSmUyUnNEb0txNHZDbEZmS283T0FCNDF5Vzl2cjdxZlV5NU5GSlRhT1pHTzQ0X1cwbkhQV0hlYkppSEtIVlF5YTYxTXNZWTN3?oc=5)
 
 2026-12-18
@@ -417,22 +433,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQc1VoUE
 2026-12-16
 
 Source: [Journalmed.de](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcVpyZDRGanpKRDlOQkx3clhqMDJEdTI0ckJ0WnBMRm1Fcko3SEdNN25Vc0I4YlpuWGpYRE11eWhybTlPeHl5SXliOWlZV3cyRTM1c0pTV3ZzTU80d241N3NaVlhIc1V4VWkwcTd1MGpUd2YydjlwOVRGRk1ZSnlwWk51UXdvdWE5RHNaYW0yazJQU2RaZzVMTFdKUE4wbl9tN1BRNk1zaHVoYURHcDJ5WHlKdGlFOC0wQ1BTbjVDOF9GT0t6N2Uw?oc=5)
-
----
-
-### [Eating nuts can help your gut crack weight gain and type 2 diabetes risk - The Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbnI3blJsNzNOTnpmREQteWVpWmJvdVNMU292MFo2Y3lMMGZKQTVOMHFYX2NnOG5lT3R4VW1DQS1RZUxPaHI3SFJnT1padGtmTGJfdEhoNFUzV0xKMVFmZjBiQjhLcDJad1p5Vll1R2xNYm5DNjlELVZrOUFGaXI3S1gtZmNQaEhFcUdZWnVsOTNveXRsVFV2T0RraHQ?oc=5)
-
-2026-12-15
-
-Source: [The Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbnI3blJsNzNOTnpmREQteWVpWmJvdVNMU292MFo2Y3lMMGZKQTVOMHFYX2NnOG5lT3R4VW1DQS1RZUxPaHI3SFJnT1padGtmTGJfdEhoNFUzV0xKMVFmZjBiQjhLcDJad1p5Vll1R2xNYm5DNjlELVZrOUFGaXI3S1gtZmNQaEhFcUdZWnVsOTNveXRsVFV2T0RraHQ?oc=5)
-
----
-
-### [La guía 2027 de la Asociación Americana de la Diabetes amplía el uso de los sensores de glucosa desde el diagnóstico de la diabetes](https://news.google.com/rss/articles/CBMilAJBVV95cUxNOHZaNUpwU2YwUTN6QlFwNVBsRjhtVVhEb0Q3eC1wS2pwZ29qV3B3TFlOMldyMlZac2gxNnI5bkZYN3ItazZyRmktNVlicGVhZWhWZFNyclJQcU84SG1zT0szV3REbERoTEtqS290ZlRwMmVkalhuTDRyXzFpYjBTbVBzZk9Icm1IQ0pSdlg1UXRvWk1XUWdnRlM4TlFNN0ttSzQwMTFCOE0zeTBuZUtfd1Y3azFJek1MOHRPX19BOUhFVFN4V1RVQnFLZWhOVjMzWW8zalBBNHNGRndoaGVua3Z6RzFuQ2JwNFBRVWdkbzV6Q0RKUG1BX3NQNE0yRnBpSHFKTlk1ZHpYMUVwWFZ1a09sRDU?oc=5)
-
-2026-12-15
-
-Source: [Infodiabético](https://news.google.com/rss/articles/CBMilAJBVV95cUxNOHZaNUpwU2YwUTN6QlFwNVBsRjhtVVhEb0Q3eC1wS2pwZ29qV3B3TFlOMldyMlZac2gxNnI5bkZYN3ItazZyRmktNVlicGVhZWhWZFNyclJQcU84SG1zT0szV3REbERoTEtqS290ZlRwMmVkalhuTDRyXzFpYjBTbVBzZk9Icm1IQ0pSdlg1UXRvWk1XUWdnRlM4TlFNN0ttSzQwMTFCOE0zeTBuZUtfd1Y3azFJek1MOHRPX19BOUhFVFN4V1RVQnFLZWhOVjMzWW8zalBBNHNGRndoaGVua3Z6RzFuQ2JwNFBRVWdkbzV6Q0RKUG1BX3NQNE0yRnBpSHFKTlk1ZHpYMUVwWFZ1a09sRDU?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Azacitidine. 0 predicted indications."
 permalink: /news/azacitidine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-25
 ---
 
 # Azacitidine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Azacitidine?">
-<strong>Azacitidine</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
+<strong>Azacitidine</strong> currently has <strong>3 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Azacitidine with the latest 
 <p><a href="{{ '/drugs/azacitidine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [TAG Triplet: Tagraxofusp, Venetoclax and Azacitidine in Blastic Plasmacytoid Dendritic Cell Neoplasm](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYml5NUQwT3pCa3RQcTFYWG1hWTJRSWpCdS14Q053WXhtSF85dWJSN0hoUzUzamx6TWxrM3BFTXFJR0prVGpaaHhrOG80ODZUZy14U3JCUEdZeTdyOWZyRTR3YklDQ2lSeUZvU3h2REp1WmRqM201aFdQNm1BMl9IcWxyMVViRk94enZWR2R3TUoyZGtEeWNxZXFDcGJGUEVyeHgtV0JBaUs?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Azacitidine</span> <span class="news-drug-tag">Tagraxofusp</span> <span class="news-drug-tag">Venetoclax</span> <span class="news-indication-tag">neoplasm</span>
+
+<span class="news-basis">Link: “azacitidine” → the news mentions this drug</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYml5NUQwT3pCa3RQcTFYWG1hWTJRSWpCdS14Q053WXhtSF85dWJSN0hoUzUzamx6TWxrM3BFTXFJR0prVGpaaHhrOG80ODZUZy14U3JCUEdZeTdyOWZyRTR3YklDQ2lSeUZvU3h2REp1WmRqM201aFdQNm1BMl9IcWxyMVViRk94enZWR2R3TUoyZGtEeWNxZXFDcGJGUEVyeHgtV0JBaUs?oc=5)
+
+---
 
 ### [Oral Azacitidine-Cedazuridine Matches Subcutaneous Azacitidine Exposure in MDS](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNlAxeHFPYW5fcE9Ib3lVZWZGaTB3S1RXcjljVllsMUFQdm9XQzk5Y0FiSURmRzJNbTFRZm9kT0FqMTJqUUc3YVdhOEV4QVF0NW90WFVtLUxHVXFkOW5iTzhQdlRZbHJzSnVsemVxbzUzNlF5NUVkTnpQQ001VEtEN1VvTVU4Nk5oRUR3WUhQTGVITGQ3OUtwRGNRZXROVjk2dnJIX1Z0UVQ2cGU3UWx0NkstNA?oc=5)
 

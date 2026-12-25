@@ -3,9 +3,9 @@ layout: default
 title: "mumps (mumps infectious disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about mumps (mumps infectious disease). 9 articles, 1 related drugs."
+description: "Health news about mumps (mumps infectious disease). 10 articles, 1 related drugs."
 permalink: /news/mumps-infectious-disease/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # mumps (mumps infectious disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about mumps (mumps infectious disease)?">
-<strong>mumps (mumps infectious disease)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>mumps (mumps infectious disease)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “mumps” and lists the
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [MUMPS: "Nice Day" Clockwise **Upper** Lake Washington Loop (Steady) - Cascade Bicycle Club](https://news.google.com/rss/articles/CBMifEFVX3lxTE5DRkE4THNxZlNtb09sUjNvc2JnaGlyN25FbXJPYVZ0eE5VdF9jVFE4VV92eXNzdnh3MzRGNUJudkpYMVBZUk9mNGdtMjRxMFZQYUx5dmdzV0xMdlFWZ2VfWXlZWFpJTVFIanJwdlJBX2Z1M0RWdV8yOFVfSEk?oc=5)
 
 2026-12-24
 
 Source: [Cascade Bicycle Club](https://news.google.com/rss/articles/CBMifEFVX3lxTE5DRkE4THNxZlNtb09sUjNvc2JnaGlyN25FbXJPYVZ0eE5VdF9jVFE4VV92eXNzdnh3MzRGNUJudkpYMVBZUk9mNGdtMjRxMFZQYUx5dmdzV0xMdlFWZ2VfWXlZWFpJTVFIanJwdlJBX2Z1M0RWdV8yOFVfSEk?oc=5)
+
+---
+
+### [HSE issue warning to schools and colleges after widespread mumps outbreak](https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEh4NmxVaGI1aXZnTVptd1NWTjRQRFV1OWJvalZQdWt5aWRKWWthTnhoMG9ZelR5V2VGa3ZtQUhNT1JSS3lVdjItQlNrMHAwSXlUTmlISVhUS0JPX1FETHh0aTJ6WDY1M25nNHBkOUtCLXo0c1cxTk9oN1RQaUQ0Q1NCTkN1ZUFSeTZfSEJraWlzREt1NEFpQjhvX3ZNY3NzUlhJeUZ3bGltZ2lHZjdBajM2b0w?oc=5)
+
+2026-12-23
+
+Source: [rollercoaster.ie](https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEh4NmxVaGI1aXZnTVptd1NWTjRQRFV1OWJvalZQdWt5aWRKWWthTnhoMG9ZelR5V2VGa3ZtQUhNT1JSS3lVdjItQlNrMHAwSXlUTmlISVhUS0JPX1FETHh0aTJ6WDY1M25nNHBkOUtCLXo0c1cxTk9oN1RQaUQ0Q1NCTkN1ZUFSeTZfSEJraWlzREt1NEFpQjhvX3ZNY3NzUlhJeUZ3bGltZ2lHZjdBajM2b0w?oc=5)
 
 ---
 

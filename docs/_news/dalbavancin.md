@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Dalbavancin?">
-<strong>Dalbavancin</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
+<strong>Dalbavancin</strong> currently has <strong>45 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dalbavancin with the latest 
 <p><a href="{{ '/drugs/dalbavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (45)
+
+### [Girl, 16, dies of mononucleosis complications](https://news.google.com/rss/articles/CBMijgFBVV95cUxNcHBjclVKX004eHdnc2w4V3ZpOEZtdXFCSTAwTF9KQUpmZXB3UzhMQjRJNUotMHY3SnBkQWhfc1o3anBFcWh2d1dPdFdIQ1JJaXNIaEJkcmNCVFRWREMzNS1ydlFka29VM2w2YWlteG1fdlBrYUVQY3o2OXVjc2lLRGp1NjI3bnlydXlzRDVn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">mononucleosis</span>
+
+<span class="news-basis">Link: “mononucleosis” → predicted indication “infectious mononucleosis” (L5)</span>
+
+Source: [eKathimerini.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxNcHBjclVKX004eHdnc2w4V3ZpOEZtdXFCSTAwTF9KQUpmZXB3UzhMQjRJNUotMHY3SnBkQWhfc1o3anBFcWh2d1dPdFdIQ1JJaXNIaEJkcmNCVFRWREMzNS1ydlFka29VM2w2YWlteG1fdlBrYUVQY3o2OXVjc2lLRGp1NjI3bnlydXlzRDVn?oc=5)
+
+---
 
 ### [Brasil: São Paulo concentra la mayor demanda de vacunas contra la viruela del mono antes del Carnaval](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdmVlSkNHX0NhMUYxSWQ5eGY3RkdZeXV0LVp0eTZMVTZrX0dlcXJiNmY3eXFzdURkSEV3Y2JsMDFON2p1R0NtQzVJVlFmaGxucUxZb1F3bkxDZGQzNVk5ZlhhN1lVcERZcUttWnlkWUNyQlVKaGRkWnY4TG5leHYyM0hiNDUyRTRUalE1MzBkX1IzZ3h0cjNHSlozaUNNcm45ajdYam1VbXFRaFM1eHJoQlZfbFNxSUlUNE43cUhNd3VySGhLMVZmZTNvaUUyR2lmNFl0SU5RcHR2S0dwYWRaTkpwMlp3V1hpdFZmdXpNelPSAYsCQVVfeXFMUGtMV3FqZHBPMHFaam93SE1PUEEtMWFKOFR2dXA4TXl1SFpYRDdKMVVBN3Nza213RGNUR1JHaWtFRDdVYmpfUHlzLUxhT3B0THVfeHlnNVZPUmtfdm9wZEhSclYweWpLbjhpRHdoYkRlTzByZUxBMWIxZHk3TmZRRktYVDF4dy1BWnFDV2NSbE5oeHMwUXFyakVVcHc0blFsMzZVQ1E4ZGhzaFNQWW1LU3N3bm92VUVxY2lDbTlTQ3NKa2h5WWZaNmJUVU5kaV9JTkZ3ZkVvUHFiRHV1emhBTU45TzY5Q2lVSWNiVEs4VkNySGlKb19US25rLXdyYkdoaS00YTFCNjVUUG84?oc=5)
 

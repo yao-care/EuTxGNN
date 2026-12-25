@@ -3,9 +3,9 @@ layout: default
 title: "TRAPS (autosomal dominant familial periodic fever) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about TRAPS (autosomal dominant familial periodic fever). 44 articles, 1 related drugs."
+description: "Health news about TRAPS (autosomal dominant familial periodic fever). 45 articles, 1 related drugs."
 permalink: /news/autosomal-dominant-familial-periodic-fever/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
 # TRAPS (autosomal dominant familial periodic fever) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about TRAPS (autosomal dominant familial periodic fever)?">
-<strong>TRAPS (autosomal dominant familial periodic fever)</strong> currently has <strong>44 news articles</strong> and 1 related drugs.
+<strong>TRAPS (autosomal dominant familial periodic fever)</strong> currently has <strong>45 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “TRAPS” and lists the
 </ul>
 </div>
 
-## Related News (44)
+## Related News (45)
+
+### [Manufactured sponge traps microplastics and uses sunlight to clean them for recycling](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YSzJnUjNmbTlFeWwtVV96Y05hc1ZvNVZISDRoQnBGWUdHYmJEX3pvV1Y1RFdlY2ZIakRUUTdhN21jZkRsRXctSzlGV2JUSmc3UEJ2QmI3M1lDUTk0MmxMWTZaenc5ZTVqVUItUDRZREp6TXk4YmU5RXE4TUhVTTA?oc=5)
+
+2026-12-24
+
+Source: [Phys.org](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YSzJnUjNmbTlFeWwtVV96Y05hc1ZvNVZISDRoQnBGWUdHYmJEX3pvV1Y1RFdlY2ZIakRUUTdhN21jZkRsRXctSzlGV2JUSmc3UEJ2QmI3M1lDUTk0MmxMWTZaenc5ZTVqVUItUDRZREp6TXk4YmU5RXE4TUhVTTA?oc=5)
+
+---
 
 ### [Frost, cobwebs or lethal traps? Truth behind Ukraine's glistening forest webs - The Sun](https://news.google.com/rss/articles/CBMifEFVX3lxTE1tcExCVWZ1S2hXbWx1by1URF94LVpjZHczZGRPZUdHZVA4SUdBTTVBQnhKb1FJcnZ2Y3ByWHBJOEczOGItRVpoOEV6ZTF6aHhUVXFVUHA4d3VuaUxkLXNTbG1nbzhVblMtZGRwQVcyajFJd0tkZFBkVDFYY2E?oc=5)
 
