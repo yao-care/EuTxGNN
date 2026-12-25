@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "Empagliflozin"
 predicted_indications: ["focal stiff limb syndrome", "classic stiff person syndrome", "opsismodysplasia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Empagliflozin: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Type 2 diabetes mellitus Jardiance is indicated in adults and childre…"
 ---
 
@@ -93,6 +93,19 @@ The table above lists the EMA authorisations: Jardiance is the single-ingredient
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-empagliflozin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Jardiance (EMA product number EMEA/H/C/002677), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Type 2 diabetes mellitus
+> Jardiance is indicated in adults and children aged 10 years and above for the treatment of insufficiently controlled type 2 diabetes mellitus as an adjunct to diet and exercise
+
+Source: [Jardiance — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/jardiance-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002677; product information updated 24/03/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-empagliflozin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were recorded in the interaction database. The first 20 listed are mostly of Moderate level, for example:
@@ -126,6 +139,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jardiance (empagliflozin) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565) |
 | 2026-11-24 | Replaced "The data compiled for this report list 1 authorization, a single-ingredient product with valid status" | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Jardiance added as a quotation | Added a sourced section | [Jardiance — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/jardiance-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

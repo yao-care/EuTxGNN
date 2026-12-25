@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 458
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Paclitaxel"
 predicted_indications: ["parameningeal embryonal rhabdomyosarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina"]
 description: "Paclitaxel: predicted new indication Parameningeal embryonal rhabdomyosarcoma (evidence level L5). Approved use: Pazenir monotherapy is indicated for the treatment of metastatic brea…"
@@ -126,6 +126,19 @@ The 10 most relevant trials are listed below. The supplied list for this indicat
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-paclitaxel-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Abraxane (EMA product number EMEA/H/C/000778), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Abraxane monotherapy is indicated for the treatment of metastatic breast cancer in adult patients who have failed first-line treatment for metastatic disease and for whom standard, anthracycline containing therapy is not indicated (see section 4.4).
+> Abraxane in combination with gemcitabine is indicated for the first-line treatment of adult patients with metastatic adenocarcinoma of the pancreas.
+
+Source: [Abraxane — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/abraxane-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000778; product information updated 21/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-paclitaxel-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -175,6 +188,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Paclitaxel Protein-Bound Particles For Injectable Suspension (Albumin-Bound) (paclitaxel) prescribing information, NorthStar Rx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e9d5093-fbfc-470a-8520-811c46a8870c) |
 | 2026-12-01 | "(marketed in the EU as albumin-bound nab-paclitaxel)" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Abraxane added as a quotation | Added a sourced section | [Abraxane — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/abraxane-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

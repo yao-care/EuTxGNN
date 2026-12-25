@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 495
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Prasterone: predicted new indication Heparin cofactor 2 deficiency (evidence level L5). Approved use: Treatment of vulvar and vaginal atrophy in postmenopausal women havin…"
 monitor_inn: "Prasterone"
 predicted_indications: ["heparin cofactor 2 deficiency", "factor 5 excess with spontaneous thrombosis", "antithrombin deficiency type 2", "thrombophilia", "severe nonproliferative diabetic retinopathy", "thrombophilia due to protein S deficiency, autosomal recessive", "scleroderma (disease)", "complement component 4a deficiency", "pseudo-von Willebrand disease", "primary release disorder of platelets"]
@@ -73,6 +73,18 @@ Other top-ranked predictions are also mostly coagulation or haematology disorder
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-prasterone-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Intrarosa (EMA product number EMEA/H/C/004138), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Intrarosa is indicated for the treatment of vulvar and vaginal atrophy in postmenopausal women having moderate to severe symptoms.
+
+Source: [Intrarosa — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/intrarosa-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004138; product information updated 12/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-prasterone-1 -->
+
 ## Safety Considerations
 
 Please refer to the SmPC for safety information.
@@ -111,6 +123,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "There are no clinical trials or publications, no established mechanism, and the only EU authorisation has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Intrarosa (prasterone) prescribing information, Millicent US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ada639d4-bac0-2ad0-e053-2a95a90afce7) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Intrarosa added as a quotation | Added a sourced section | [Intrarosa — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/intrarosa-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

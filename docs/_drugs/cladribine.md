@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 151
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Cladribine: predicted new indication Parameningeal embryonal rhabdomyosarcoma (evidence level L5). Approved use: Treatment of adult patients with highly active relapsing multiple scl…"
 monitor_inn: "Cladribine"
 predicted_indications: ["parameningeal embryonal rhabdomyosarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "embryonal extrahepatic bile duct rhabdomyosarcoma", "prostate embryonal rhabdomyosarcoma", "extrahepatic bile duct rhabdomyosarcoma", "rhabdomyosarcoma (disease)", "liver sarcoma"]
@@ -89,6 +89,18 @@ Among the lower-ranked predictions, the only publication found is PMID [15241520
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-cladribine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Litak (EMA product number EMEA/H/C/000504), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> LITAK is indicated for the treatment of hairy cell leukaemia.
+
+Source: [Litak — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/litak-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000504; product information updated 03/04/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-cladribine-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -147,6 +159,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "Both EU authorizations are cancelled, and t" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "since both authorizations are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data for the original indication is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Mavenclad (cladribine) prescribing information, EMD Serono, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9c75e30a-a410-40f1-b653-04d532bd9144) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Litak added as a quotation | Added a sourced section | [Litak — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/litak-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

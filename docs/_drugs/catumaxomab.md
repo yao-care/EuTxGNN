@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 135
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Catumaxomab: predicted new indication Severe nonproliferative diabetic retinopathy (evidence level L5). Approved use: Intraperitoneal treatment of malignant ascites in adults with EpCAM-p…"
 monitor_inn: "Catumaxomab"
 predicted_indications: ["severe nonproliferative diabetic retinopathy", "drug-induced osteoporosis", "diabetic retinopathy"]
@@ -88,6 +88,18 @@ Reference data note that an earlier EMA approval (as Removab) was withdrawn at t
 
 <!-- review:end eu-lic-20261106-catumaxomab-1 -->
 
+<!-- review:begin eu-lsmpc-20261225-catumaxomab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Korjuny (EMA product number EMEA/H/C/005697), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Korjuny is indicated for the intraperitoneal treatment of malignant ascites in adults with epithelial cellular adhesion molecule (EpCAM)-positive carcinomas, who are not eligible for further systemic anticancer therapy.
+
+Source: [Korjuny — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/korjuny-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005697; product information updated 06/05/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-catumaxomab-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -136,6 +148,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The compiled regulatory record, however, currently shows the license as cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "The only EU authorisation on record is cancelled, which also limits practical access" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in a structured form" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2108581 (catumaxomab): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108581) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Korjuny added as a quotation | Added a sourced section | [Korjuny — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/korjuny-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

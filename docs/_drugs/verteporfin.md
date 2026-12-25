@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 665
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Verteporfin"
 predicted_indications: ["mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies"]
 description: "Verteporfin: predicted new indication Mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies (evidence level L5). Approved use: Visudyne is indicated for the treatment of: adul…"
@@ -79,6 +79,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-verteporfin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Visudyne (EMA product number EMEA/H/C/000305), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Visudyne is indicated for the treatment of
+> - adults with exudative (wet) age-related macular degeneration (AMD) with predominantly classic subfoveal choroidal neovascularisation (CNV) or
+
+Source: [Visudyne — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/visudyne-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000305; product information updated 08/12/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-verteporfin-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (not label text): inherited porphyria, porphyrin metabolism disease, porphyria, liver disease, gallbladder disease.
@@ -125,6 +138,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "of why the EU authorization was cancelled and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "The EU authorization has also been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL5314346 (verteporfin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL5314346) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Visudyne added as a quotation | Added a sourced section | [Visudyne — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/visudyne-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

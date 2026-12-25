@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 105
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Brigatinib: predicted new indication fibromatosis, gingival (evidence level L5). Approved use: ALK-positive advanced NSCLC (first-line, and after prior crizotinib)"
 monitor_inn: "Brigatinib"
 predicted_indications: ["fibromatosis, gingival", "fibroma of lung", "hamartoma of lung", "lung benign neoplasm", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "pulmonary sulcus neoplasm", "lung germ cell tumor", "junctional epidermolysis bullosa", "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome"]
@@ -113,6 +113,19 @@ For reference, the literature that surfaced under other predicted terms is summa
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-brigatinib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Alunbrig (EMA product number EMEA/H/C/004248), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Alunbrig is indicated as monotherapy for the treatment of adult patients with anaplastic lymphoma kinase (ALK)-positive advanced non-small cell lung cancer (NSCLC) previously not treated with an ALK inhibitor.
+> Alunbrig is indicated as monotherapy for the treatment of adult patients with ALK-positive advanced NSCLC previously treated with crizotinib.
+
+Source: [Alunbrig — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/alunbrig-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004248; product information updated 25/04/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-brigatinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -178,6 +191,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The authorization status is **cancelled**" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "the reason for the cancelled EU authorization and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Alunbrig (brigatinib) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fe9ff20-d402-41f3-bc1e-7002ea7007db) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Alunbrig added as a quotation | Added a sourced section | [Alunbrig — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/alunbrig-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

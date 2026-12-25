@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 295
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Granisetron"
 predicted_indications: ["manic bipolar affective disorder", "Tourette syndrome", "acute contagious conjunctivitis", "angioedema", "allergic urticaria", "nephrogenic syndrome of inappropriate antidiuresis", "trichotillomania", "bronchitis", "cold urticaria", "conjunctivitis"]
 description: "Granisetron: predicted new indication Manic bipolar affective disorder (evidence level L5). Approved use: Prevention of nausea and vomiting in patients receiving moderately or…"
@@ -79,6 +79,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-granisetron-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Sancuso (EMA product number EMEA/H/C/002296), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> SANCUSO transdermal patch is indicated in adults for the prevention of nausea and vomiting associated with moderately or highly emetogenic chemotherapy, for a planned duration of 3 to 5 consecutive days, where oral anti-emetic administration is complicated by factors making swallowing difficult (see section 5.1).
+
+Source: [Sancuso — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/sancuso-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002296; product information updated 02/12/2024; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-granisetron-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from a computational knowledge graph, not label text): long QT syndrome, familial long QT syndrome, potassium deficiency disease (hypokalaemia), sudden cardiac arrest, heart conduction disease.
@@ -118,6 +130,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "There are no registered trials or publications, the mechanistic link is speculative, and the only EU authorization is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sustol (granisetron) prescribing information, Heron Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f7c7ffdd-8270-4030-bc1e-a1cb28a6de56) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Sancuso added as a quotation | Added a sourced section | [Sancuso — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/sancuso-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

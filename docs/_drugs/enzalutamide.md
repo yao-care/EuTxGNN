@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "Enzalutamide"
 predicted_indications: ["prostate leiomyoma", "Brenner tumor", "fibroma of prostate", "benign reproductive system neoplasm", "benign prostate phyllodes tumor"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Enzalutamide: predicted new indication prostate leiomyoma (evidence level L5). Approved use: Enzalutamide Viatris is indicated:• as monotherapy or in combination…"
 ---
 
@@ -86,6 +86,23 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-enzalutamide-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Enzalutamide Accordpharma (EMA product number EMEA/H/C/006612), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Enzalutamide Accordpharma is indicated:
+> • as monotherapy or in combination with androgen deprivation therapy for the treatment of adult men with high-risk biochemical recurrent (BCR) non-metastatic hormone-sensitive prostate cancer (nmHSPC) who are unsuitable for salvage-radiotherapy (see section 5.1).
+> • in combination with androgen deprivation therapy for the treatment of adult men with metastatic hormone-sensitive prostate cancer (mHSPC) (see section 5.1).
+> • for the treatment of adult men with high-risk non-metastatic castration-resistant prostate cancer (CRPC) (see section 5.1).
+> • for the treatment of adult men with metastatic CRPC who are asymptomatic or mildly symptomatic after failure of androgen deprivation therapy in whom chemotherapy is not yet clinically indicated (see section 5.1).
+> • for the treatment of adult men with metastatic CRPC whose disease has progressed on or after docetaxel therapy.
+
+Source: [Enzalutamide Accordpharma — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/enzalutamide-accordpharma-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/006612; product information updated —; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-enzalutamide-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -127,6 +144,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xtandi (enzalutamide) prescribing information, Astellas Pharma US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b129fdc9-1d8e-425c-a5a9-8a2ed36dfbdf) |
 | 2026-12-01 | "that is already marketed in the European Union." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Enzalutamide Accordpharma added as a quotation | Added a sourced section | [Enzalutamide Accordpharma — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/enzalutamide-accordpharma-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Eltrombopag"
 predicted_indications: ["HIV infectious disease"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Eltrombopag: predicted new indication HIV infectious disease (evidence level L5). Approved use: Revolade is indicated for the treatment of adult patients with primar…"
 ---
 
@@ -95,6 +95,19 @@ Note on the evidence level: none of the cited studies directly tests eltrombopag
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-eltrombopag-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Eltrombopag Accord (EMA product number EMEA/H/C/006459), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Eltrombopag Accord is indicated for the treatment of adult patients with primary immune thrombocytopenia (ITP) who are refractory to other treatments (e.g. corticosteroids, immunoglobulins) (see sections 4.2 and 5.1).
+> Eltrombopag Accord is indicated for the treatment of paediatric patients aged 1 year and above with primary immune thrombocytopenia (ITP) lasting 6 months or longer from diagnosis and who are refractory to other treatments (e.g. corticosteroids, immunoglobulins) (see sections 4.2 and 5.1).
+
+Source: [Eltrombopag Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/eltrombopag-accord-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/006459; product information updated 19/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-eltrombopag-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction screen. Most are moderate and involve polyvalent cation products such as calcium, magnesium, aluminium and iron preparations, antacids and kaolin/attapulgite. One major interaction was flagged with eluxadoline, and a moderate one with glyburide.
@@ -118,11 +131,12 @@ The high TxGNN score (0.9926) is not matched by direct evidence. The only trial 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Eltrombopag Olamine (eltrombopag) prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4af8f855-f710-e96f-e063-6294a90abb46) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Eltrombopag Accord added as a quotation | Added a sourced section | [Eltrombopag Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/eltrombopag-accord-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

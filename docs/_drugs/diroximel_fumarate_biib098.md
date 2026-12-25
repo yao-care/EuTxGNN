@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB14783
 monitor_inn: "Diroximel fumarate"
 predicted_indications: ["diabetic cataract", "diabetic retinopathy", "severe nonproliferative diabetic retinopathy", "craniostenosis cataract", "immature cataract", "nuclear senile cataract", "diabetes mellitus type 2 associated cataract", "tetanic cataract", "cortical cataract", "mature cataract"]
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 description: "Diroximel Fumarate Biib098: predicted new indication Diabetic cataract (evidence level L5). Approved use: Vumerity is indicated for the treatment of adult patients with relaps…"
 ---
 
@@ -91,6 +91,18 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-diroximel_fumarate_biib098-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Vumerity (EMA product number EMEA/H/C/005437), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Vumerity is indicated for the treatment of adult patients with relapsing remitting multiple sclerosis (RRMS) (see section 5.1 for important information on the populations for which efficacy has been established).
+
+Source: [Vumerity — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/vumerity-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005437; product information updated 06/08/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-diroximel_fumarate_biib098-1 -->
+
 ## Safety Considerations
 
 Please refer to the SmPC for safety information.
@@ -114,11 +126,12 @@ The prediction is supported only by the TxGNN model score. There are no clinical
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-22 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vumerity (diroximel fumarate) prescribing information, Biogen Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d74414f-6b83-4ea2-9a95-3cecabbce774) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Vumerity added as a quotation | Added a sourced section | [Vumerity — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/vumerity-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

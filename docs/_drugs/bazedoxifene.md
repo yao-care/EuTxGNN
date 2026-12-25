@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 84
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Bazedoxifene: known uses and market status in the European Union; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -83,6 +83,18 @@ The TxGNN deep-learning model has no candidate indication with a score of 0.99 o
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-bazedoxifene-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Conbriza (EMA product number EMEA/H/C/000913), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> CONBRIZA is indicated for the treatment of postmenopausal osteoporosis in women at increased risk of fracture. A significant reduction in the incidence of vertebral fractures has been demonstrated;
+
+Source: [Conbriza — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/conbriza-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000913; product information updated 20/05/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-bazedoxifene-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions** (4 records found):
@@ -92,6 +104,18 @@ The TxGNN deep-learning model has no candidate indication with a score of 0.99 o
 - **VTE risk**: The assessment of the predicted indications notes that bazedoxifene carries a venous thromboembolism warning. This makes use in thrombophilic or coagulation-related conditions a particular concern.
 
 For full warnings and contraindications, please refer to the SmPC.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Conbriza added as a quotation | Added a sourced section | [Conbriza — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/conbriza-epar-product-information_en.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

@@ -8,7 +8,7 @@ indication_count: 3
 drugbank_id: DB04911
 monitor_inn: "Oritavancin"
 predicted_indications: ["Bacteroidaceae infectious disease", "ophthalmic herpes zoster", "Mycoplasma pneumoniae pneumonia"]
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 description: "Oritavancin Diphosphate: predicted new indication Bacteroidaceae infectious disease (evidence level L5). Approved use: Tenkasi is indicated for the treatment of acute bacterial skin and sk…"
 ---
 
@@ -78,6 +78,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-oritavancin_diphosphate-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Tenkasi (previously Orbactiv) (EMA product number EMEA/H/C/003785), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Tenkasi is indicated for the treatment of acute bacterial skin and skin structure infections (ABSSSI) in adults and paediatric patients aged 3 months and older (see sections 4.2, 4.4 and 5.1).
+> Consideration should be given to official guidance on the appropriate use of antibacterial agents.
+
+Source: [Tenkasi (previously Orbactiv) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tenkasi-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/003785; product information updated 10/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-oritavancin_diphosphate-1 -->
+
 ## Safety Considerations
 
 Please refer to the SmPC for safety information. No drug interaction records were found in the data compiled for this report.
@@ -99,11 +112,12 @@ The only support is a model score. There are no trials or publications on this d
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-22 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Orbactiv (oritavancin) prescribing information, Melinta Therapeutics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ff09a726-9f9b-4e30-b509-396781293220) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Tenkasi (previously Orbactiv) added as a quotation | Added a sourced section | [Tenkasi (previously Orbactiv) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tenkasi-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

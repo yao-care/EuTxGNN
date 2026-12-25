@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "Lasmiditan"
 predicted_indications: ["atrophoderma vermiculata", "ulerythema ophryogenesis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Lasmiditan: predicted new indication atrophoderma vermiculata (evidence level L5). Approved use: RAYVOW is indicated for the acute treatment of the headache phase of…"
 ---
 
@@ -96,6 +96,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-lasmiditan-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Rayvow (EMA product number EMEA/H/C/005332), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> RAYVOW is indicated for the acute treatment of the headache phase of migraine attacks, with or without aura in adults.
+
+Source: [Rayvow — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/rayvow-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005332; product information updated 21/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-lasmiditan-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 potential interactions were identified in the interaction databases. Among those reviewed, three are rated **Major**:
@@ -139,6 +151,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Reyvow (lasmiditan) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aea3358c-ff41-4490-9e6d-c7bf7b3de13f) |
 | 2026-12-01 | “marketed in the EU” → EU brand name Rayvow | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Rayvow added as a quotation | Added a sourced section | [Rayvow — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/rayvow-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

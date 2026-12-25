@@ -5,7 +5,7 @@ parent: High Evidence (L1-L2)
 nav_order: 310
 evidence_level: L2
 indication_count: 6
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Idelalisib: predicted new indication Mantle cell lymphoma (evidence level L2). Approved use: CLL (in combination with rituximab or ofatumumab) and refractory foll…"
 monitor_inn: "Idelalisib"
 predicted_indications: ["mantle cell lymphoma", "Hodgkins lymphoma", "myeloid leukemia", "chronic myelogenous leukemia, BCR-ABL1 positive", "small intestinal Burkitt lymphoma", "colon adenocarcinoma"]
@@ -119,6 +119,20 @@ No randomized controlled trials were identified for MCL.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-idelalisib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Zydelig (EMA product number EMEA/H/C/003843), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Zydelig is indicated in combination with rituximab for the treatment of adult patients with chronic lymphocytic leukaemia (CLL):
+> • who have received at least one prior therapy (see section 4.4), or
+> • as first line treatment in the presence of 17p deletion or TP53 mutation in patients who are not eligible for any other therapies (see section 4.4).
+
+Source: [Zydelig — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/zydelig-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/003843; product information updated 21/10/2024; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-idelalisib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -170,6 +184,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The EU authorisation is now cancelled, and s" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "its EU authorisation is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zydelig (idelalisib) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=efbdafa9-d18c-4e85-b4a2-1e620fc74e50) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Zydelig added as a quotation | Added a sourced section | [Zydelig — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/zydelig-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

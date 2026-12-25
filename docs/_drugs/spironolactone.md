@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 575
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Spironolactone"
 predicted_indications: ["hypotrichosis simplex of the scalp", "congenital hypotrichosis milia"]
 description: "Spironolactone: predicted new indication Hypotrichosis simplex of the scalp (evidence level L5). Approved use: In the management of refractory oedema associated with congestive car…"
@@ -94,6 +94,19 @@ Use in men is limited by feminising effects.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-spironolactone-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Qaialdo (EMA product number EMEA/H/C/005535), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> In the management of refractory oedema associated with congestive cardiac failure; hepatic cirrhosis with ascites and oedema, malignant ascites, nephrotic syndrome, diagnosis and treatment of primary aldosteronism, essential hypertension.
+> Neonates, children and adolescents should only be treated under guidance of a paediatric specialist.
+
+Source: [Qaialdo — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/qaialdo-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005535; product information updated 14/07/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-spironolactone-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged by the knowledge graph** (derived from drug-disease relationships, not from label text): kidney disease, anuria, potassium deficiency disease, diabetes mellitus, diabetic ketoacidosis, hyperuricaemia, gout, hyperparathyroidism, osteitis fibrosa, hypercalcaemia, nephrocalcinosis, phosphorus metabolism disease, hepatic coma, hepatic encephalopathy, pancreatitis, pyoureter, systemic lupus erythematosus (including paediatric), neonatal jaundice.
@@ -131,6 +144,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "Confirmation of current EU availability, since the only authorisation is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aldactone (spironolactone) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Qaialdo added as a quotation | Added a sourced section | [Qaialdo — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/qaialdo-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

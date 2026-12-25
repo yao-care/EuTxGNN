@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Lacosamide"
 predicted_indications: ["manic bipolar affective disorder", "Tourette syndrome", "trichotillomania", "nephrogenic syndrome of inappropriate antidiuresis", "migraine disorder", "insomnia (disease)", "migraine with brainstem aura", "myofascial pain syndrome", "obsessive-compulsive disorder", "papillary conjunctivitis"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Lacosamide: predicted new indication manic bipolar affective disorder (evidence level L5). Approved use: Lacosamide UCB is indicated as monotherapy and adjunctive therapy in…"
 ---
 
@@ -90,6 +90,19 @@ No retrieved study directly tests lacosamide in a manic episode of bipolar disor
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-lacosamide-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Lacosamide Accord (EMA product number EMEA/H/C/004443), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Lacosamide Accord is indicated as monotherapy in the treatment of partial-onset seizures with or without secondary generalisation in adults, adolescents and children from 2 years of age with epilepsy.
+> Lacosamide Accord is indicated as adjunctive therapy
+
+Source: [Lacosamide Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/lacosamide-accord-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004443; product information updated 06/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-lacosamide-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 25 interactions were identified in the interaction screen. Major-level interactions include dolasetron, ceritinib and siponimod. Moderate-level interactions include clarithromycin, ethanol, cobicistat, chloroquine, hydroxychloroquine, mefloquine, lidocaine, ketoconazole, pasireotide, alectinib, brigatinib, crizotinib, fingolimod, idelalisib, imatinib, ozanimod and sunitinib. Many of these are QT- or conduction-related, which suggests caution with cardiac rhythm effects.
@@ -114,11 +127,12 @@ The TxGNN score is very high (0.9996), but no clinical trial studies lacosamide 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lacosamide Oral Solution (lacosamide) prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b10986e-0809-b6d1-e063-6394a90a5738) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Lacosamide Accord added as a quotation | Added a sourced section | [Lacosamide Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/lacosamide-accord-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

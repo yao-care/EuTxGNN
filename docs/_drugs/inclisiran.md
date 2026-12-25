@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 318
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Inclisiran: predicted new indication Potassium deficiency disease (evidence level L5). Approved use: Primary hypercholesterolaemia (heterozygous familial and non-familial…"
 monitor_inn: "Inclisiran"
 predicted_indications: ["potassium deficiency disease", "esophageal disease", "atypical coarctation of aorta", "migraine disorder", "non-syndromic esophageal malformation", "migraine with brainstem aura", "aortic malformation", "esophageal ulcer", "Raynaud disease"]
@@ -79,6 +79,20 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-inclisiran-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Leqvio (EMA product number EMEA/H/C/005333), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Leqvio is indicated in adults with primary hypercholesterolaemia (heterozygous familial and non- familial) or mixed dyslipidaemia, as an adjunct to diet, and in paediatric patients aged 12 years and older with heterozygous familial hypercholesterolaemia (HeFH):
+> • in combination with a statin or statin with other lipid-lowering therapies in patients unable to reach LDL-C goals with the maximum tolerated dose of a statin, or
+> • alone or in combination with other lipid-lowering therapies in patients who are statin-intolerant, or for whom a statin is contraindicated.
+
+Source: [Leqvio — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/leqvio-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005333; product information updated 18/12/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-inclisiran-1 -->
+
 ## Safety Considerations
 
 Please refer to the SmPC for safety information. No drug-interaction records were found in the data compiled for this report.
@@ -113,6 +127,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The EU authorization for the original indication is also listed as cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Leqvio (inclisiran) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fc0afca-4513-4c35-b594-6544aee29a44) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Leqvio added as a quotation | Added a sourced section | [Leqvio — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/leqvio-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

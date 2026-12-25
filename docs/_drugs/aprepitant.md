@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 58
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Aprepitant: predicted new indication Nephrogenic syndrome of inappropriate antidiuresis (evidence level L5). Approved use: Prevention of postoperative nausea and vomiting (PONV) in adults"
 monitor_inn: "Aprepitant"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "hypertrichosis (disease)", "pulmonary hypertension", "leprosy", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "kyphoscoliotic heart disease", "syndrome with a Dandy-Walker malformation as major feature", "subarachnoid hemorrhage (disease)", "isolated genetic hair shaft abnormality"]
@@ -82,6 +82,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-aprepitant-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Emend (EMA product number EMEA/H/C/000527), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Prevention nausea and vomiting associated with highly and moderately emetogenic cancer chemotherapy in adults and adolescents from the age of 12.
+> EMEND 125 mg/80 mg is given as part of combination therapy (see section 4.2).
+
+Source: [Emend — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/emend-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000527; product information updated 24/10/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-aprepitant-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (knowledge graph, not label text)**: The TxGNN knowledge graph lists liver failure as a drug-disease contraindication.
@@ -131,6 +144,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The EU authorization is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "the cancelled EU authorization status and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-20 | "Detailed mechanism of action data is not available in the data compiled for this report, so this description relies on its known drug class" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Cinvanti (aprepitant) prescribing information, Heron Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4c218d3a-a508-4abc-9ed8-a6e8e191d1b4) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Emend added as a quotation | Added a sourced section | [Emend — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/emend-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

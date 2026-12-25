@@ -5,7 +5,7 @@ parent: Medium Evidence (L3-L4)
 nav_order: 643
 evidence_level: L3
 indication_count: 8
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Tryptophan: predicted new indication Restless legs syndrome (evidence level L3). Approved use: Maple syrup urine disease (MSUD) presenting with an acute decompensat…"
 monitor_inn: "tryptophan"
 predicted_indications: ["restless legs syndrome", "primary hereditary glaucoma", "open-angle glaucoma", "insomnia (disease)", "methemoglobinemia", "methemoglobinemia, alpha type", "methemoglobin reductase deficiency", "congenital prothrombin deficiency"]
@@ -110,6 +110,18 @@ Currently no related clinical trials registered.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-tryptophan-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Maapliv (EMA product number EMEA/H/C/005557), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Maapliv is indicated for the treatment of maple syrup urine disease (MSUD) presenting with an acute decompensation episode in patients from birth who are not eligible for an oral and enteral branched- chain amino acids free (BCAA- free) formulation.
+
+Source: [Maapliv — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/maapliv-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005557; product information updated 30/09/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-tryptophan-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals from the knowledge graph (not label text)**: autoimmune disease, systemic lupus erythematosus (including paediatric), anxiety disorder, neurotic disorder, dysthymic disorder, schizophrenia, phenylketonuria and other disorders of phenylalanine metabolism, and eosinophilia-myalgia syndrome (including the form associated with tryptophan). The eosinophilia-myalgia syndrome link reflects a historical outbreak linked to contaminated L-tryptophan supplements.
@@ -161,6 +173,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "why the authorisation was cancelled and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | Original Indication: «Maple syrup urine disease (MSUD) present» → «Not recorded in the local data» | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | note: Tryptophan (marketed as Maapliv) was ori | Annotated | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Maapliv added as a quotation | Added a sourced section | [Maapliv — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/maapliv-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

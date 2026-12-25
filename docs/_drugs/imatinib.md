@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Imatinib"
 predicted_indications: ["heart fibrosarcoma", "fibroblastic neoplasm", "conventional fibrosarcoma", "kidney fibrosarcoma", "low grade fibromyxoid sarcoma", "liposarcoma", "liver fibrosarcoma", "autosomal recessive familial Mediterranean fever", "ovarian myxoid liposarcoma", "familial rhabdoid tumor"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Imatinib: predicted new indication heart fibrosarcoma (evidence level L5). Approved use: Imatinib Teva is indicated for the treatment of Adult and paediatric…"
 ---
 
@@ -87,6 +87,19 @@ Currently no related clinical trials registered.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-imatinib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Glivec (EMA product number EMEA/H/C/000406), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Glivec is indicated for the treatment of
+> • adult and paediatric patients with newly diagnosed Philadelphia chromosome (bcr-abl) positive (Ph+) chronic myeloid leukaemia (CML) for whom bone marrow transplantation is not considered as the first line of treatment.
+
+Source: [Glivec — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/glivec-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000406; product information updated 10/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-imatinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -120,11 +133,12 @@ The prediction rests on model output and a plausible but unverified PDGFR-based 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Gleevec (imatinib mesylate) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=211ef2da-2868-4a77-8055-1cb2cd78e24b) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Glivec added as a quotation | Added a sourced section | [Glivec — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/glivec-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

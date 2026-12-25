@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "Eftrenonacog alfa"
 predicted_indications: ["pseudo-von Willebrand disease", "primary release disorder of platelets", "Glanzmann thrombasthenia"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Eftrenonacog Alfa: predicted new indication pseudo-von Willebrand disease (evidence level L5). Approved use: Treatment and prophylaxis of bleeding in patients with haemophilia B…"
 ---
 
@@ -77,6 +77,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-eftrenonacog_alfa-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Alprolix (EMA product number EMEA/H/C/004142), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Treatment and prophylaxis of bleeding in patients with haemophilia B (congenital factor IX deficiency).
+> ALPROLIX can be used for all age groups.
+
+Source: [Alprolix — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/alprolix-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004142; product information updated 06/07/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-eftrenonacog_alfa-1 -->
+
 ## Safety Considerations
 
 Please refer to the SmPC for safety information.
@@ -98,11 +111,12 @@ The prediction has no supporting clinical trials or publications (evidence level
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL4594598 (eftrenonacog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4594598) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Alprolix added as a quotation | Added a sourced section | [Alprolix — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/alprolix-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

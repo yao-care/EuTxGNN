@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 139
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Cenobamate: known uses and market status in the European Union; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -81,6 +81,18 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Cenobamate, 
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-cenobamate-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Ontozry (EMA product number EMEA/H/C/005377), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Ontozry is indicated for the adjunctive treatment of focal-onset seizures with or without secondary generalisation in adult patients with epilepsy who have not been adequately controlled despite a history of treatment with at least 2 anti-epileptic medicinal products.
+
+Source: [Ontozry — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/ontozry-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005377; product information updated 20/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-cenobamate-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions**: The interaction screen returned 100 interactions in total. The entries listed, all rated Moderate, include hydrocortisone, bupropion, aprepitant, triamcinolone, morphine, omeprazole, dexamethasone, chlorpropamide, cisapride, clarithromycin, dronabinol, eliglustat, esomeprazole, granisetron, linagliptin and metoclopramide.
@@ -88,6 +100,18 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Cenobamate, 
 Literature notes that cenobamate inhibits CYP2C19, which affects concomitant phenytoin and phenobarbital and requires dose adjustment of other antiseizure medications. Drug reaction with eosinophilia and systemic symptoms (DRESS) occurred during development, so slow up-titration is used. These points come from published articles, not from the label.
 
 Please refer to the SmPC for full warnings and contraindications.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Ontozry added as a quotation | Added a sourced section | [Ontozry — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/ontozry-epar-product-information_en.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

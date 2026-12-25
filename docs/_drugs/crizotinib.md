@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Crizotinib"
 predicted_indications: ["fibromatosis, gingival", "fibroma of lung", "hamartoma of lung", "lung benign neoplasm", "lung germ cell tumor", "pulmonary sulcus neoplasm", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "junctional epidermolysis bullosa", "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Crizotinib: predicted new indication Gingival fibromatosis (fibromatosis, gingival) (evidence level L5). Approved use: Xalkori as monotherapy is indicated for: The first line treatment of…"
 ---
 
@@ -78,6 +78,23 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-crizotinib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Xalkori (EMA product number EMEA/H/C/002489), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> XALKORI as monotherapy is indicated for:
+> - The first-line treatment of adults with anaplastic lymphoma kinase (ALK)-positive advanced non-small cell lung cancer (NSCLC)
+> - The treatment of adults with previously treated anaplastic lymphoma kinase (ALK)-positive advanced non-small cell lung cancer (NSCLC)
+> - The treatment of adults with ROS1-positive advanced non-small cell lung cancer (NSCLC)
+> - The treatment of paediatric patients (age ≥1 to &lt;18 years) with relapsed or refractory systemic anaplastic lymphoma kinase (ALK)-positive anaplastic large cell lymphoma (ALCL)
+> - The treatment of paediatric patients (age ≥1 to &lt;18 years) with recurrent or refractory anaplastic lymphoma kinase (ALK)-positive unresectable inflammatory myofibroblastic tumour (IMT)
+
+Source: [Xalkori — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/xalkori-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002489; product information updated 26/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-crizotinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -111,11 +128,12 @@ The prediction has a very high model score, but there are no trials or publicati
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xalkori (crizotinib) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2a51b0de-47d6-455e-a94c-d2c737b04ff7) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Xalkori added as a quotation | Added a sourced section | [Xalkori — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/xalkori-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

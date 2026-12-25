@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 207
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Eculizumab: predicted new indication Cyclic hematopoiesis (evidence level L5). Approved use: Paroxysmal nocturnal haemoglobinuria (PNH) and atypical haemolytic ur…"
 monitor_inn: "Eculizumab"
 predicted_indications: ["cyclic hematopoiesis", "autosomal recessive severe congenital neutropenia due to JAGN1 deficiency", "X-linked severe congenital neutropenia", "congenital neutropenia-myelofibrosis-nephromegaly syndrome", "adult idiopathic neutropenia", "autosomal recessive severe congenital neutropenia due to CXCR2 deficiency", "primary immunodeficiency syndrome due to p14 deficiency", "autosomal recessive severe congenital neutropenia due to CSF3R deficiency", "severe congenital neutropenia", "primary release disorder of platelets"]
@@ -81,6 +81,19 @@ No publications specific to cyclic hematopoiesis were found. The literature retr
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-eculizumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Bekemv (EMA product number EMEA/H/C/005652), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> BEKEMV is indicated in adults and children for the treatment of
+> - Paroxysmal nocturnal haemoglobinuria (PNH). Evidence of clinical benefit is demonstrated in patients with haemolysis with clinical symptom(s) indicative of high disease activity, regardless of transfusion history (see section 5.1).
+
+Source: [Bekemv — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/bekemv-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005652; product information updated 26/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-eculizumab-1 -->
+
 ## Cytotoxicity
 
 Eculizumab is a monoclonal antibody against complement C5, not a cytotoxic antineoplastic drug, so this section does not apply.
@@ -129,6 +142,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "the cancelled EU authorization status and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Soliris (eculizumab) prescribing information, Alexion Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ebcd67fa-b4d1-4a22-b33d-ee8bf6b9c722) |
 | 2026-12-01 | “all three EU authorizations currently valid” → pointer to Quick Overview and table | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Bekemv added as a quotation | Added a sourced section | [Bekemv — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/bekemv-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

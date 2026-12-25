@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 57
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Apremilast: known uses and market status in the European Union; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -84,12 +84,37 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Apremilast, 
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-apremilast-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Otezla (EMA product number EMEA/H/C/003746), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Psoriatic arthritis
+> Otezla, alone or in combination with Disease Modifying Antirheumatic Drugs (DMARDs), is indicated for the treatment of active psoriatic arthritis (PsA) in adult patients who have had an inadequate response or who have been intolerant to a prior DMARD therapy (see section 5.1).
+
+Source: [Otezla — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/otezla-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/003746; product information updated 04/03/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-apremilast-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 75 interactions were identified. Major-level interactions include lumacaftor, fosphenytoin and apalutamide. Many are enzyme inducers that may reduce apremilast exposure. Moderate-level examples include dexamethasone, bexarotene, bosentan, griseofulvin and aminoglutethimide.
 - **Adverse events**: Headache is a known adverse event of apremilast, which is relevant when considering a migraine indication.
 
 Please refer to the SmPC for warnings and contraindications.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Otezla added as a quotation | Added a sourced section | [Otezla — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/otezla-epar-product-information_en.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

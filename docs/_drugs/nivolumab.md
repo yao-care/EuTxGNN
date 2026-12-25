@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 434
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Nivolumab: known uses and market status in the European Union; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -93,6 +93,19 @@ The TxGNN deep-learning model has no candidate with a score of 0.99 or higher fo
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-nivolumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Opdivo (EMA product number EMEA/H/C/003985), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Melanoma
+> OPDIVO as monotherapy is indicated for the adjuvant treatment of adults and adolescents 12 years of age and older with Stage IIB or IIC melanoma, or melanoma with involvement of lymph nodes or metastatic disease who have undergone complete resection (see section 5.1).
+
+Source: [Opdivo — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/opdivo-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/003985; product information updated 29/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-nivolumab-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -111,6 +124,18 @@ The TxGNN deep-learning model has no candidate with a score of 0.99 or higher fo
 - **Immune-related adverse events (from the literature)**: Case reports describe fatal or fulminant myocarditis with checkpoint inhibitors, capillary leak syndrome, bullous pemphigoid, pulmonary sarcoid-like granulomatosis, and vitiligo-like depigmentation. A series of 79 cases reported severe late-onset grade III-IV adverse events.
 
 Please refer to the SmPC for formal warnings and contraindications.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Opdivo added as a quotation | Added a sourced section | [Opdivo — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/opdivo-epar-product-information_en.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

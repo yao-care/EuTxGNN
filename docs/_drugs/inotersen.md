@@ -6,7 +6,7 @@ nav_order: 322
 drugbank_id: DB14713
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Inotersen: predicted new indication Acute intermittent porphyria (evidence level L5). Approved use: Treatment of stage 1 or stage 2 polyneuropathy in adult patients with…"
 monitor_inn: "Inotersen"
 predicted_indications: ["acute intermittent porphyria", "appendicitis", "IgG4-related pachymeningitis", "IgG4-related retroperitoneal fibrosis", "non-infectious meningitis", "peritonitis", "infectious meningitis", "IgG4-related mesenteritis", "IgG4-related mediastinitis", "eosinophilic angiocentric fibrosis"]
@@ -80,6 +80,18 @@ Currently no related clinical trials registered.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-inotersen-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Tegsedi (EMA product number EMEA/H/C/004782), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Tegsedi is indicated for the treatment of stage 1 or stage 2 polyneuropathy in adult patients with hereditary transthyretin amyloidosis (hATTR).
+
+Source: [Tegsedi — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tegsedi-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004782; product information updated 04/06/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-inotersen-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from the knowledge graph, not label text)**: Thrombocytopenia and glomerulonephritis are recorded as contraindicated diseases in the TxGNN knowledge graph (PrimeKG).
@@ -125,6 +137,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The mechanism is not supported, and the only EU authorization has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Clarification of why the EU authorization was cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | "Detailed mechanism-of-action data was not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL4297537 (inotersen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297537) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Tegsedi added as a quotation | Added a sourced section | [Tegsedi — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tegsedi-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

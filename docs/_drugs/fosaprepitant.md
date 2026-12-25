@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 272
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Fosaprepitant: predicted new indication Nephrogenic syndrome of inappropriate antidiuresis (evidence level L5). Approved use: Prevention of nausea and vomiting associated with highly and moderate…"
 monitor_inn: "Fosaprepitant"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "pneumocystosis", "leprosy", "Cryptococcal meningitis", "multiple endocrine neoplasia", "intracranial abscess", "retinitis", "Plasmodium falciparum malaria", "echinococcus granulosus infectious disease", "hyperargininemia"]
@@ -80,6 +80,19 @@ Currently no related literature available for nephrogenic syndrome of inappropri
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-fosaprepitant-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Ivemend (EMA product number EMEA/H/C/000743), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Prevention of nausea and vomiting associated with highly and moderately emetogenic cancer chemotherapy in adults and paediatric patients aged 6 months and older.
+> IVEMEND 150 mg is given as part of a combination therapy (see section 4.2).
+
+Source: [Ivemend — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/ivemend-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000743; product information updated 01/12/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-fosaprepitant-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from knowledge graph, not label text)**: The TxGNN knowledge graph lists a drug-disease contraindication edge with **liver failure**.
@@ -128,6 +141,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The only EU authorization is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "given the cancelled authorization" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Navitrux (fosaprepitant) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a41b7c3a-1376-43a7-b5b9-6ba2eba1e169) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Ivemend added as a quotation | Added a sourced section | [Ivemend — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/ivemend-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

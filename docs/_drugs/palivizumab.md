@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 461
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Palivizumab: predicted new indication Benign neoplasm of tongue (evidence level L5). Approved use: Prevention of serious lower-respiratory-tract disease requiring hospi…"
 monitor_inn: "Palivizumab"
 predicted_indications: ["benign neoplasm of tongue", "epiglottis neoplasm", "cervical neuroblastoma", "benign neoplasm of hypopharynx", "benign neoplasm of floor of mouth", "tumor of testis and paratestis", "cystic neoplasm", "schwannoma of jugular foramen", "mesenchymoma", "thyroglossal duct cyst"]
@@ -82,6 +82,21 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-palivizumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Synagis (EMA product number EMEA/H/C/000257), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Synagis is indicated for the prevention of serious lower respiratory tract disease requiring hospitalisation caused by respiratory syncytial virus (RSV) in children at high risk for RSV disease:
+> • Children born at 35 weeks of gestation or less and less than 6 months of age at the onset of the RSV season.
+> • Children less than 2 years of age and requiring treatment for bronchopulmonary dysplasia within the last 6 months.
+> • Children less than 2 years of age and with haemodynamically significant congenital heart disease.
+
+Source: [Synagis — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/synagis-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000257; product information updated 15/12/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-palivizumab-1 -->
+
 ## Safety Considerations
 
 Please refer to the SmPC for safety information.
@@ -123,6 +138,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The only EU authorization has been cancelled, and key safety information is missing" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "the cancelled EU authorization status and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data compiled for this report is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1201586 (palivizumab): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201586) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Synagis added as a quotation | Added a sourced section | [Synagis — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/synagis-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

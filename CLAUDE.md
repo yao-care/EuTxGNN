@@ -43,3 +43,59 @@
 - 量測（2026-12-02 本機：搜尋跑一輪 60 詞＋既有來源）：新聞 1964 則、對到 1034 則；新聞頁 藥物 162、適應症 44；關鍵字 864 個（有預測藥物 855、有原適應症藥物 40；太寬的詞 9 個）。新聞頁由每小時排程產生，本機產生的頁沒有提交。gate exit 0。
 - 異常追蹤（2026-12-03 用戶決定「每個 repo 固定一個 issue」）：news-monitor.yml 最後一步 `scripts/news_health.py`（`if: always()`，不論前面成敗都跑）。異常＝本次有步驟失敗，或某個新聞來源（data/news/*.json 裡有 fetched_at 與筆數的檔，例如 google_rss、google_search、本站 *_news）連續 3 次排程收 0 則或沒更新（google_search 全部查詢失敗也算 0 則；單次 0 則可能剛好沒新聞，不算）。異常時重開本 repo 唯一的 `news-health` issue（標題「新聞排程異常追蹤（自動）」）並留言，同樣的異常不重複留言；恢復時留言並關閉。issue 不另開，歷次重開與留言就是反覆發生的紀錄；各來源連續次數存在 issue 內文的隱藏註解，不寫進 repo。google_search.py 連線失敗或回錯誤頁（feedparser 不丟例外）改算查詢失敗。
 - 來源修正（2026-12-03，用戶要求檢查 CH、FR 的 google_rss 0 則與 Tw 的慈濟嘉義來源）：`scripts/process_news.py`（30 站同一份）以前只讀來源檔的 `news` 欄，存在 `articles`／`items`（Ca／Hk／Sg 是 `{"articles": {"all": [...]}}`）的來源（多站的 google_rss.json、Ca／Hk／Sg／Eu／Th 的在地新聞）一直沒被讀到；改由 `source_items()` 轉成統一格式（日期解析不了用來源檔 fetched_at），已是統一格式的不動。`scripts/news_health.py` 來源檔從 repo 移除後不再追蹤。
+
+## 在地仿單（SmPC）區塊：EMA 的英文 EPAR（2026-12-25）
+
+用戶 2026-12-25 決定：藥物頁差異化改做**在地資料**。頁面既有的作用機轉區塊取自**美國 FDA 仿單**，
+英文各站逐字相同、反而加重跨站重複；EMA 自己的 EPAR product information 4.1 才是本站（歐盟集中許可）
+主管機關的原文。做法照試點站 NlTxGNN（見 NlTxGNN/CLAUDE.md 同名一節）。
+
+### 架構（母 repo 共用、本站只放薄殼）
+
+| 層 | 檔案 | 內容 |
+|----|------|------|
+| 共用 | 母 repo `.claude/local_smpc_lib.py` → `tools/txgnn/.claude/`（sync_site_tools.py 同步） | 流程、切段、節錄、區塊產生、紀錄寫入、gate、CLI |
+| adapter | 母 repo `.claude/local_smpc_ema.py` → 同上 | EMA 索引、各語言 EPAR PDF 取文字、語言檢查；**一支吃 FI／NO／DE／Eu 四站** |
+| 薄殼 | `scripts/build_local_smpc_reviews.py` | 只有一份 `CFG`：adapter 名 `ema`、語言 `en`、段落字樣、從快照取哪個欄位當鍵、頁面文字 |
+
+### 取哪一節：4.1 Therapeutic indications（不是 5.1）
+
+頁面已有取自美國 FDA 仿單的作用機轉區塊，5.1（藥效學）會重複；4.1 是「這個藥在歐盟核准治什麼」，
+頁面原本沒有（EU 市場段落的程式表只有產品名、成分與狀態）。EMA 的 4.1 跟 FDA 仿單是兩個主管機關的
+兩份不同文字。本站語言就是英文，**不翻譯**，2026-11-19 的自動翻譯與譯文 gate 一律不跑。
+
+### 來源、鍵與挑選規則
+
+- 索引：EMA `medicines-output-medicines-report_en.xlsx`（2,376 列人用藥）。
+- 文件：`https://www.ema.europa.eu/en/documents/product-information/<slug>-epar-product-information_en.pdf`；
+  取得文字後一律再驗一次文件語言（`doc_lang_re`），不是英文就列待查。
+- 鍵：`snapshots/eu_licenses.json.gz` 的 `own`（EMA 產品編號）→ 索引的 `EMA product number` **完全比對**，
+  對不到就列待查、**不做名稱比對**。快照把編號存成小寫，薄殼讀進來就統一成大寫，頁面上跟同頁的
+  程式許可證表寫法一致（adapter 本來就不分大小寫比對，命中結果不變）。
+- 只用 `Medicine status = Authorised`、**單一活性主體**的產品。
+- 節錄：`pdftotext -layout`，切 4.1 到 4.2 之間、只用段落所在的那一頁，照原文取 1～4 句、清單一路收完，
+  **不改寫、不跳句、不重排**；同一段原文永遠得到同一個節錄。
+
+### 紀錄與 gate
+
+- 紀錄走既有的 `action: section`，id `eu-lsmpc-<日期>-<藥>-1`，由 `scripts/apply_drug_reviews.py` 套用；
+  切段結果（整段原文＋來源 PDF 的 sha256）存 `config/local_smpc_sections.json`。
+- gate：`scripts/check_seo_docs.py` 最後一項（`build_local_smpc_reviews.gate_errors`）五條——
+  (1) 紀錄的 EMA 產品編號不在本藥快照的 `own` 裡；(2) 區塊 ≠ 依紀錄的 url＋段落重算的結果；
+  (3) 公開頁沒有區塊也沒列待查、同頁兩個同名標題；(4) 沒有 data/ 時只比頁面與紀錄；
+  (5) 段落原文或紀錄的語言不是 `en`。七種假資料實測都會擋（改編號、改區塊內的頁面文字、改紀錄
+  markdown、刪紀錄與區塊、插第二個標題、移走段落原文、把紀錄語言改成 de 或把段落原文換成德文）。
+  `--check` 走薄殼的 gate_errors，跟 check_seo_docs.py 一致。
+- 查不到的進 `docs/_data/drug_reviews_uncertain.json`（source＝`local smpc`），`searched` 逐筆寫明。
+
+### 2026-12-25 結果
+
+公開藥物頁 572：**新區塊 499（87.2%）**、**列待查 73**（499＋73＝572）。
+待查原因：71 筆是這個成分的 EMA 編號下沒有現行、單一成分的產品（只有複方，或已不是 Authorised），
+2 筆是 EMA 沒有該 slug 的英文 PDF（HTTP 404：Arikayce liposomal、Briviact/Nubriveo）。
+鍵命中率：572/572（100%）公開頁的快照有 EMA 編號、且都對得到索引的列；501 頁（87.6%）有可用候選。
+
+驗證：全量跑不抽樣；另寫一支規則不同的獨立偵測全量掃（引文是否逐字在 PDF 原文裡、語言、編號是否
+屬本頁、引文是否落在 4.1 段內、區塊有沒有套到頁面）五項都是 0；`--verify` 對原始 PDF 重新切段 499 筆
+不符 0（另清 15 份快取真的重新下載，也是 0）；抽樣讀 3 頁成品；`scripts/check_seo_docs.py` exit 0；
+母目錄 `full_check.sh EuTxGNN` checker 0、skipped 0、row-status 0。

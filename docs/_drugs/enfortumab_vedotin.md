@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 225
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Enfortumab Vedotin: predicted new indication Leprosy (evidence level L5). Approved use: Padcev, in combination with pembrolizumab…"
 monitor_inn: "Enfortumab vedotin"
 predicted_indications: ["leprosy", "multiple endocrine neoplasia", "cytomegalovirus infection", "candidiasis", "cerebral infarction", "HIV infectious disease", "homozygous familial hypercholesterolemia", "malignant catarrh", "infectious bovine rhinotracheitis"]
@@ -112,6 +112,19 @@ There is currently no related literature for leprosy. The literature below was r
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-enfortumab_vedotin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Padcev (EMA product number EMEA/H/C/005392), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Muscle invasive bladder cancer (MIBC)
+> Padcev, in combination with pembrolizumab, as neoadjuvant treatment and then continued after radical cystectomy as adjuvant treatment, is indicated for the treatment of adult patients with resectable muscle invasive bladder cancer (MIBC).
+
+Source: [Padcev — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/padcev-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005392; product information updated 16/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-enfortumab_vedotin-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -171,6 +184,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The Padcev EU marketing authorization is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "and clarification of the reasons for and implications of the cancelled EU authorization" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Padcev Ejfv (enfortumab vedotin) prescribing information, SEAGEN INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b5631d3e-4604-4363-8f20-11dfc5a4a8ed) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Padcev added as a quotation | Added a sourced section | [Padcev — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/padcev-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

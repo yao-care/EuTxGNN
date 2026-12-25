@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 145
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Chenodeoxycholic Acid: predicted new indication Homozygous familial hypercholesterolemia (evidence level L5). Approved use: Inborn errors of primary bile acid synthesis due to sterol 27-hydroxy…"
 monitor_inn: "Chenodeoxycholic acid"
 predicted_indications: ["homozygous familial hypercholesterolemia", "brain small vessel disease 1 with or without ocular anomalies", "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome", "obsolete familial combined hyperlipidemia", "obsolete hyperuricemia (disease)"]
@@ -94,6 +94,18 @@ Currently no related clinical trials registered.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-chenodeoxycholic_acid-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Chenodeoxycholic acid Leadiant (previously Chenodeoxycholic acid sigma-tau) (EMA product number EMEA/H/C/004061), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Chenodeoxycholic acid is indicated for the treatment of inborn errors of primary bile acid synthesis due to sterol 27-hydroxylase deficiency (presenting as cerebrotendinous xanthomatosis (CTX)) in infants, children and adolescents aged 1 month to 18 years and adults.
+
+Source: [Chenodeoxycholic acid Leadiant (previously Chenodeoxycholic acid sigma-tau) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/chenodeoxycholic-acid-leadiant-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004061; product information updated 24/08/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-chenodeoxycholic_acid-1 -->
+
 ## Safety Considerations
 
 - **Disease associations of concern (knowledge graph, not label text)**: The drug-disease contraindication links in the TxGNN knowledge graph include liver disease, gallbladder disease, diarrheal disease, cholestasis, benign recurrent intrahepatic cholestasis, familial intrahepatic cholestasis, sclerosing cholangitis, primary biliary cholangitis and Reynolds syndrome. These come from the knowledge graph rather than a product label and need confirmation against the SmPC.
@@ -154,6 +166,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The only EU authorisation has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "(the cancelled SmPC)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Chenodeoxycholic acid Leadiant (previously Chenodeoxycholic acid sigma-tau) added as a quotation | Added a sourced section | [Chenodeoxycholic acid Leadiant (previously Chenodeoxycholic acid sigma-tau) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/chenodeoxycholic-acid-leadiant-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

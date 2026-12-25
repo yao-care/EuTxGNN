@@ -6,7 +6,7 @@ nav_order: 467
 drugbank_id: DB08439
 evidence_level: L3
 indication_count: 3
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Parecoxib: predicted new indication Migraine disorder (evidence level L3). Approved use: Short-term treatment of postoperative pain in adults"
 monitor_inn: "Parecoxib"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "pulmonary hypertension"]
@@ -99,6 +99,19 @@ Currently no related clinical trials registered.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-parecoxib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Dynastat (EMA product number EMEA/H/C/000381), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> For the short-term treatment of postoperative pain in adults.
+> The decision to prescribe a selective cyclooxygenase-2 (COX-2) inhibitor should be based on an assessment of the individual patient's overall risks (see sections 4.3 and 4.4).
+
+Source: [Dynastat — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/dynastat-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000381; product information updated 05/03/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-parecoxib-1 -->
+
 ## Safety Considerations
 
 - **Class cardiovascular risk**: Literature on COX-2 inhibitors describes increased risk of myocardial infarction and stroke with long-term use, and valdecoxib (the active metabolite) has been linked to serious skin reactions. This weighs on any chronic or repeated use, such as migraine.
@@ -136,6 +149,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "and the EU authorisation is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism-of-action data were not available in the data compiled for this report, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1206690 (parecoxib): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1206690) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Dynastat added as a quotation | Added a sourced section | [Dynastat — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/dynastat-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

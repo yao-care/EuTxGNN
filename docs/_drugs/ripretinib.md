@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 526
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Ripretinib: known uses and market status in the European Union; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -80,6 +80,18 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Ripretinib, 
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-ripretinib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Qinlock (EMA product number EMEA/H/C/005614), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> QINLOCK is indicated for the treatment of adult patients with advanced gastrointestinal stromal tumour (GIST) who have received prior treatment with three or more kinase inhibitors, including imatinib.
+
+Source: [Qinlock — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/qinlock-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005614; product information updated 17/09/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-ripretinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -99,6 +111,18 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Ripretinib, 
   Several of these are CYP3A4-related, which is consistent with a pharmacokinetic study showing that a P-gp/CYP3A4 inhibitor altered ripretinib exposure in rats.
 
 Please refer to the SmPC for warnings and contraindications.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Qinlock added as a quotation | Added a sourced section | [Qinlock — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/qinlock-epar-product-information_en.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

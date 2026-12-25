@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 553
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Selinexor: predicted new indication Drug-induced osteoporosis (evidence level L5). Approved use: Multiple myeloma: in combination with bortezomib and dexamethasone af…"
 monitor_inn: "Selinexor"
 predicted_indications: ["drug-induced osteoporosis"]
@@ -80,6 +80,20 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-selinexor-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Nexpovio (EMA product number EMEA/H/C/005127), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> NEXPOVIO is indicated:
+> • in combination with bortezomib and dexamethasone for the treatment of adult patients with multiple myeloma who have received at least one prior therapy.
+> • in combination with dexamethasone for the treatment of multiple myeloma in adult patients who have received at least four prior therapies and whose disease is refractory to at least two proteasome inhibitors, two immunomodulatory agents and an anti-CD38 monoclonal antibody, and who have demonstrated disease progression on the last therapy.
+
+Source: [Nexpovio — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/nexpovio-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005127; product information updated 05/08/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-selinexor-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -125,6 +139,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The only EU authorization is cancelled, and the safety label data are incomplete" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xpovio (selinexor) prescribing information, Karyopharm Therapeutics Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f6dd2682-75a6-4863-90a8-a3197f6f78a8) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Nexpovio added as a quotation | Added a sourced section | [Nexpovio — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/nexpovio-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

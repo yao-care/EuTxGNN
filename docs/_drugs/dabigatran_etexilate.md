@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 164
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Dabigatran Etexilate: predicted new indication Sclerosing cholangitis (evidence level L5). Approved use: Primary prevention of venous thromboembolic events in adults after el…"
 monitor_inn: "dabigatran etexilate"
 predicted_indications: ["sclerosing cholangitis", "obsolete familial combined hyperlipidemia", "hypoalphalipoproteinemia", "homozygous familial hypercholesterolemia", "primary release disorder of platelets"]
@@ -78,6 +78,19 @@ No direct mechanistic link to sclerosing cholangitis has been established. A rol
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-dabigatran_etexilate-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Dabigatran Etexilate Accord (EMA product number EMEA/H/C/005639), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Primary prevention of venous thromboembolic events (VTE) in adult patients who have undergone elective total hip replacement surgery or total knee replacement surgery.
+> Treatment of VTE and prevention of recurrent VTE in paediatric patients from the time the child is able to swallow soft food to less than 18 years of age.
+
+Source: [Dabigatran Etexilate Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/dabigatran-etexilate-accord-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005639; product information updated 22/04/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-dabigatran_etexilate-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged in the knowledge graph (not label text)**: The TxGNN knowledge graph lists contraindication links with blood coagulation disease, anemia, macrocytic anemia, and intracerebral hemorrhage. These are consistent with the bleeding risk expected of an anticoagulant and should be verified against the official product information.
@@ -120,6 +133,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Dabigatran (dabigatran etexilate) prescribing information, AvPAK](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=39ac558a-b375-f3c1-e063-6394a90aa901) |
 | 2026-12-01 | “marketed with 3 valid licences out of 3, and bleeding risk” → bleeding risk only | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | “marketed, 3 valid licences out of 3” → pointer to Quick Overview and table | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Dabigatran Etexilate Accord added as a quotation | Added a sourced section | [Dabigatran Etexilate Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/dabigatran-etexilate-accord-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

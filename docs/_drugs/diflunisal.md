@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 191
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Diflunisal: predicted new indication Acromesomelic dysplasia, Hunter-Thompson type (evidence level L5). Approved use: Hereditary transthyretin-mediated amyloidosis (ATTRv) in adults with…"
 monitor_inn: "Diflunisal"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "ankylosing spondylitis", "brachyolmia", "hypermobility of coccyx", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "inflammatory spondylopathy"]
@@ -104,6 +104,18 @@ The evidence is old (1979-1989), small, and largely indirect. Only PMIDs 3524970
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-diflunisal-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Attrogy (EMA product number EMEA/H/C/006248), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Attrogy is indicated for the treatment of hereditary transthyretin-mediated amyloidosis (hATTR amyloidosis) in adult patients with stage 1 or stage 2 polyneuropathy.
+
+Source: [Attrogy — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/attrogy-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/006248; product information updated 19/12/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-diflunisal-1 -->
+
 ## Safety Considerations
 
 - **Disease contraindications flagged in the knowledge graph** (these come from knowledge-graph drug-disease edges, not from label text): hypertension/hypertensive disorder, kidney disease, liver disease, gallbladder disease, peptic ulcer disease (including active), blood coagulation disease, myocardial infarction, coronary thrombosis, cardiovascular and heart disease, hemoglobinopathy, pyoureter.
@@ -154,6 +166,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "In addition, the only EU authorisation has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "of the reasons for the cancelled Attrogy authorisation and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Dolobid (diflunisal) prescribing information, INA Pharmaceutics Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=725234b2-0e23-45c3-a42d-eb4e62273f9b) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Attrogy added as a quotation | Added a sourced section | [Attrogy — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/attrogy-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

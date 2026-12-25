@@ -6,7 +6,7 @@ nav_order: 487
 drugbank_id: DB01132
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Pioglitazone: predicted new indication Opsismodysplasia (evidence level L5). Approved use: Type 2 diabetes mellitus (monotherapy, dual or triple oral therapy…"
 monitor_inn: "Pioglitazone"
 predicted_indications: ["opsismodysplasia", "focal stiff limb syndrome", "classic stiff person syndrome", "thiamine-responsive dysfunction syndrome", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy", "pancreatic agenesis"]
@@ -126,6 +126,18 @@ For reference, seven publications were retrieved for the rank-9 prediction (panc
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-pioglitazone-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Actos (EMA product number EMEA/H/C/000285), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Pioglitazone is indicated as second or third line treatment of type 2 diabetes mellitus as described below:
+
+Source: [Actos — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/actos-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000285; product information updated 28/08/2023; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-pioglitazone-1 -->
+
 ## Safety Considerations
 
 - **Disease contraindications flagged in the knowledge graph** (not taken from label text): kidney disease, liver disease, gallbladder disease, congestive heart failure, and a broad group of pituitary and gonadal hormone deficiencies (e.g. hypopituitarism, hypogonadotropic hypogonadism, Kallmann syndrome, Sheehan syndrome), as well as adrenocortical insufficiency/Addison disease, thymus gland disease and infectious disease.
@@ -172,6 +184,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-12-01 | Removed: "with 3 of 3 licences valid" | Corrected (revised 2026-12-01; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | Removed: "with 3 valid licences of 3" | Corrected (revised 2026-12-01; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Actos (pioglitazone) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d2ddc491-88a9-4063-9150-443b4fa4330c) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Actos added as a quotation | Added a sourced section | [Actos — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/actos-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

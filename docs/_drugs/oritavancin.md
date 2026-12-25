@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 450
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Oritavancin"
 predicted_indications: ["Bacteroidaceae infectious disease", "ophthalmic herpes zoster", "Mycoplasma pneumoniae pneumonia"]
 description: "Oritavancin: predicted new indication Bacteroidaceae infectious disease (evidence level L5). Approved use: Tenkasi is indicated for the treatment of acute bacterial skin and sk…"
@@ -80,6 +80,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-oritavancin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Tenkasi (previously Orbactiv) (EMA product number EMEA/H/C/003785), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Tenkasi is indicated for the treatment of acute bacterial skin and skin structure infections (ABSSSI) in adults and paediatric patients aged 3 months and older (see sections 4.2, 4.4 and 5.1).
+> Consideration should be given to official guidance on the appropriate use of antibacterial agents.
+
+Source: [Tenkasi (previously Orbactiv) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tenkasi-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/003785; product information updated 10/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-oritavancin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 38 interactions were identified (DDInter). The only one rated Major is **heparin**. Moderate interactions include **warfarin**, **ticagrelor**, **cobicistat**, **fostamatinib**, **ethinylestradiol**, **hydrocodone**, and several oncology agents (abemaciclib, acalabrutinib, alpelisib, brigatinib, cabozantinib, crizotinib). Bortezomib is rated Minor. Only 20 of the 38 interactions were supplied.
@@ -122,6 +135,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The EU authorization is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "given the cancelled EU authorization" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Orbactiv (oritavancin) prescribing information, Melinta Therapeutics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ff09a726-9f9b-4e30-b509-396781293220) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Tenkasi (previously Orbactiv) added as a quotation | Added a sourced section | [Tenkasi (previously Orbactiv) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tenkasi-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

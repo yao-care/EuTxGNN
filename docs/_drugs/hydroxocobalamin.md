@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "Hydroxocobalamin"
 predicted_indications: ["esophageal varices without bleeding", "esophageal varices with bleeding"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Hydroxocobalamin: predicted new indication Esophageal varices without bleeding (evidence level L5). Approved use: Treatment of known or suspected cyanide poisoning (given together wit…"
 ---
 
@@ -86,6 +86,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-hydroxocobalamin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Cyanokit (EMA product number EMEA/H/C/000806), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Treatment of known or suspected cyanide poisoning in all age ranges.
+> Cyanokit is to be administered together with appropriate decontamination and supportive measures (see section 4.4).
+
+Source: [Cyanokit — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cyanokit-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000806; product information updated 16/12/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-hydroxocobalamin-1 -->
+
 ## Safety Considerations
 
 - **Contraindications recorded in the knowledge graph** (these are graph relations, not label text): hypertensive disorder and hypertension. This fits with the blood pressure rise linked to hydroxocobalamin's NO scavenging.
@@ -125,6 +138,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data for hydroxocobalamin is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cyanokit (hydroxocobalamin) prescribing information, BTG INTERNATIONAL INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d56fcc8d-bd64-46ab-b0c0-2124bd745a6b) |
 | 2026-12-01 | "that is authorized in the EU as Cyanokit for" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Cyanokit added as a quotation | Added a sourced section | [Cyanokit — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cyanokit-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Lonafarnib"
 predicted_indications: ["leprosy"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Lonafarnib: predicted new indication leprosy (evidence level L5). Approved use: Zokinvy is indicated for the treatment of patients 12 months of age a…"
 ---
 
@@ -76,6 +76,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-lonafarnib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Zokinvy (EMA product number EMEA/H/C/005271), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Zokinvy is indicated for the treatment of patients 12 months of age and older with a genetically confirmed diagnosis of Hutchinson-Gilford progeria syndrome or a processing-deficient progeroid laminopathy associated with either a heterozygous LMNA mutation with progerin-like protein accumulation or a homozygous or compound heterozygous ZMPSTE24 mutation.
+
+Source: [Zokinvy — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/zokinvy-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005271; product information updated 03/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-lonafarnib-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction query returned 100 records; those shown are listed below.
@@ -101,11 +113,12 @@ The prediction has no supporting clinical trials or publications and no evident 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zokinvy (lonafarnib) prescribing information, Sentynl Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=97391d0c-943e-4c5a-8423-68e163aa7f50) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Zokinvy added as a quotation | Added a sourced section | [Zokinvy — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/zokinvy-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

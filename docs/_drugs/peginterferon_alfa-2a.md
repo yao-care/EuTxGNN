@@ -5,7 +5,7 @@ parent: High Evidence (L1-L2)
 nav_order: 473
 evidence_level: L1
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Peginterferon alfa-2a"
 predicted_indications: ["hepatitis E virus infection", "hepatitis A virus infection", "hepatitis, viral, animal", "Omsk hemorrhagic fever", "Kyasanur forest disease", "heart conduction disease", "heart neoplasm", "heart valve disease", "congenital anomaly of ventricular septum"]
 description: "Peginterferon Alfa-2A: predicted new indication Hepatitis E virus infection (evidence level L1). Approved use: Polycythaemia veraPegasys is indicated as monotherapy in adults for t…"
@@ -115,6 +115,19 @@ Note on evidence level: the data assign L1, but the listed Phase 3 trials are sm
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-peginterferon_alfa-2a-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Pegasys (EMA product number EMEA/H/C/000395), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Polycythaemia vera
+> Pegasys is indicated as monotherapy in adults for the treatment of polycythaemia vera.
+
+Source: [Pegasys — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/pegasys-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000395; product information updated 22/09/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-peginterferon_alfa-2a-1 -->
+
 ## Safety Considerations
 
 Key warnings and contraindications were not available in the data compiled for this report. Please refer to the SmPC for safety information.
@@ -163,6 +176,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "and the EU authorisation is currently cancelled, so market availability needs clarification" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Clarification of the reason for the cancelled EU authorisation and confirmation of current availability" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pegasys (peginterferon alfa-2a) prescribing information, pharmaand GmbH](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9290e5b-6d40-2318-e053-2995a90a9916) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Pegasys added as a quotation | Added a sourced section | [Pegasys — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/pegasys-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: High Evidence (L1-L2)
 nav_order: 464
 evidence_level: L2
 indication_count: 1
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Panobinostat: predicted new indication Myeloid leukemia (evidence level L2). Approved use: Relapsed and/or refractory multiple myeloma (with bortezomib and dexa…"
 monitor_inn: "panobinostat"
 predicted_indications: ["myeloid leukemia"]
@@ -118,6 +118,18 @@ The table lists the 10 most relevant of the 17 trials compiled.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-panobinostat-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Farydak (EMA product number EMEA/H/C/003725), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Farydak, in combination with bortezomib and dexamethasone, is indicated for the treatment of adult patients with relapsed and/or refractory multiple myeloma who have received at least two prior regimens including bortezomib and an immunomodulatory agent.
+
+Source: [Farydak — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/farydak-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/003725; product information updated 01/10/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-panobinostat-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -180,6 +192,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The EU authorisation has been cancelled, so no marketed product is currently available" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "given the cancelled EU authorisation" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3545368 (panobinostat lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545368) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Farydak added as a quotation | Added a sourced section | [Farydak — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/farydak-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

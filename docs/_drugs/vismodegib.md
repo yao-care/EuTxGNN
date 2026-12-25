@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 672
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Vismodegib: predicted new indication Medulloblastoma with extensive nodularity (evidence level L5). Approved use: Symptomatic metastatic basal cell carcinoma…"
 monitor_inn: "Vismodegib"
 predicted_indications: ["medulloblastoma with extensive nodularity", "xeroderma pigmentosum", "annular epidermolytic ichthyosis", "epidermolysis bullosa simplex with mottled pigmentation", "Brenner tumor", "cutaneous adenocystic carcinoma", "prostate leiomyoma", "benign neoplasm of sweat gland"]
@@ -95,6 +95,19 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-vismodegib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Erivedge (EMA product number EMEA/H/C/002602), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Erivedge is indicated for the treatment of adult patients with:
+> symptomatic metastatic basal cell carcinoma locally advanced basal cell carcinoma inappropriate for surgery or radiotherapy (see section 5.1).
+
+Source: [Erivedge — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/erivedge-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002602; product information updated 22/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-vismodegib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -146,6 +159,7 @@ Below is the review log for this page: statements checked against official Europ
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "The only EU authorization is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Erivedge added as a quotation | Added a sourced section | [Erivedge — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/erivedge-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

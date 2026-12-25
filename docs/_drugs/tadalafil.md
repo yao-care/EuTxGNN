@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 582
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Tadalafil"
 predicted_indications: ["Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "familial isolated trichomegaly", "kyphoscoliotic heart disease", "migraine with brainstem aura"]
 description: "Tadalafil: predicted new indication Ambras type hypertrichosis universalis congenita (evidence level L5). Approved use: Treatment of erectile dysfunction. In order for tadalafil to be effec…"
@@ -99,6 +99,19 @@ The current EU authorisation status is shown in the Quick Overview and in the ta
 
 <!-- review:end eu-lic-20261106-tadalafil-1 -->
 
+<!-- review:begin eu-lsmpc-20261225-tadalafil-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Adcirca (previously Tadalafil Lilly) (EMA product number EMEA/H/C/001021), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Adults
+> Treatment of pulmonary arterial hypertension (PAH) classified as WHO functional class II and III, to improve exercise capacity (see section 5.1).
+
+Source: [Adcirca (previously Tadalafil Lilly) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/adcirca-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/001021; product information updated 27/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-tadalafil-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals from the knowledge graph** (derived from drug-disease edges, not label text): liver failure, epilepsy, aortic stenosis and other aortic valve disease, hypotensive disorder, blood coagulation disease, acute coronary syndrome, myocardial infarction, stroke and cerebrovascular disorders, sickle cell anemia and other hemoglobinopathies, plasma cell myeloma, leukemia, priapism, Peyronie disease, hearing loss disorder, and hypertrophic cardiomyopathy.
@@ -131,6 +144,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-12-01 | Removed: ": all 5 of 5 licences are valid" | Corrected (revised 2026-12-01; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cialis (tadalafil) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bcd8f8ab-81a2-4891-83db-24a0b0e25895) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Adcirca (previously Tadalafil Lilly) added as a quotation | Added a sourced section | [Adcirca (previously Tadalafil Lilly) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/adcirca-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

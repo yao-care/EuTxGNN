@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Fulvestrant"
 predicted_indications: ["HIV infectious disease", "multiple endocrine neoplasia", "simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "rheumatoid arthritis", "acne (disease)", "brachydactyly-syndactyly syndrome", "hemoglobinopathy", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Fulvestrant: predicted new indication HIV infectious disease (evidence level L5). Approved use: Fulvestrant is indicated for the treatment of estrogen receptor posit…"
 ---
 
@@ -83,6 +83,22 @@ Currently no related clinical trials registered.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-fulvestrant-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Faslodex (EMA product number EMEA/H/C/000540), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Faslodex is indicated:
+> • as monotherapy for the treatment of estrogen receptor positive, locally advanced or metastatic breast cancer in postmenopausal women:
+> - not previously treated with endocrine therapy, or
+> - with disease relapse on or after adjuvant antiestrogen therapy, or disease progression on antiestrogen therapy.
+> • in combination with palbociclib for the treatment of hormone receptor (HR)-positive, human epidermal growth factor receptor 2 (HER2)-negative locally advanced or metastatic breast cancer in women who have received prior endocrine therapy (see section 5.1).
+
+Source: [Faslodex — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/faslodex-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000540; product information updated 15/05/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-fulvestrant-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -116,11 +132,12 @@ The only direct support is one preclinical in vitro study of ER signaling in CD4
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cligavyx (fulvestrant) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e20d8ca3-8837-4003-8b01-1ebec342062a) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Faslodex added as a quotation | Added a sourced section | [Faslodex — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/faslodex-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 510
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Rasburicase: predicted new indication Hypouricemia, renal (evidence level L5). Approved use: Treatment and prophylaxis of acute hyperuricaemia…"
 monitor_inn: "Rasburicase"
 predicted_indications: ["hypouricemia, renal", "hypoxanthine guanine phosphoribosyltransferase partial deficiency", "hepatic porphyria", "hepatoportal sclerosis", "hepatopulmonary syndrome", "idiopathic copper-associated cirrhosis", "primitive portal vein thrombosis", "early-onset familial noncirrhotic portal hypertension", "renal tubular acidosis", "disorder of phenylalanine metabolism"]
@@ -72,6 +72,18 @@ Other top-ranked predictions are also weakly supported. Partial HPRT deficiency 
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-rasburicase-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Fasturtec (EMA product number EMEA/H/C/000331), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Treatment and prophylaxis of acute hyperuricaemia, in order to prevent acute renal failure, in adults, children and adolescents (aged 0 to 17 years) with haematological malignancy with a high tumour burden and at risk of a rapid tumour lysis or shrinkage at initiation of chemotherapy.
+
+Source: [Fasturtec — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/fasturtec-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000331; product information updated 12/08/2024; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-rasburicase-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 13 interactions were identified in the DDI database. Two are rated **Major**: prilocaine and nitrous acid. Most of the others are rated Moderate and involve topical or ophthalmic local anaesthetics (tetracaine, lidocaine, benzocaine, cocaine, proparacaine, oxybuprocaine, cinchocaine). Idelalisib is also rated Moderate.
@@ -115,6 +127,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The product's only EU authorization is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Clarification of the regulatory status, given that the only EU authorization is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Elitek (rasburicase) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0ae10bc4-6b65-402f-9db5-2d7753054922) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Fasturtec added as a quotation | Added a sourced section | [Fasturtec — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/fasturtec-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

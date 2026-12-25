@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 499
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Pretomanid"
 predicted_indications: ["candidiasis", "leprosy", "coronary artery disease", "myocardial ischemia", "anomalous left coronary artery from the pulmonary artery"]
 description: "Pretomanid: predicted new indication Candidiasis (evidence level L5). Approved use: Dovprela is indicated in combination with bedaquiline and linezolid…"
@@ -90,6 +90,19 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-pretomanid-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Dovprela (previously Pretomanid FGK) (EMA product number EMEA/H/C/005167), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Dovprela is indicated in combination with bedaquiline, linezolid and moxifloxacin for the treatment of
+> − adults with pulmonary tuberculosis (TB) due to Mycobacterium tuberculosis resistant to rifampicin, with or without resistance to isoniazid.
+
+Source: [Dovprela (previously Pretomanid FGK) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/dovprela-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005167; product information updated 14/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-pretomanid-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 14 interactions were recorded. Major-level interactions are listed with:
@@ -152,6 +165,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The EU authorization is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Clarification of the status of the cancelled EU authorization" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: pretomanid prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f1906fc9-cb3c-4e13-8a4a-da76100c1bf3) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Dovprela (previously Pretomanid FGK) added as a quotation | Added a sourced section | [Dovprela (previously Pretomanid FGK) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/dovprela-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

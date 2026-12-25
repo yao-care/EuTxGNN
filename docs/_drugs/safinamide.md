@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 545
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Safinamide: predicted new indication Rasmussen subacute encephalitis (evidence level L5). Approved use: Add-on therapy to a stable dose of levodopa (alone or with other Park…"
 monitor_inn: "safinamide"
 predicted_indications: ["Rasmussen subacute encephalitis", "myelitis", "PLA2G6-associated neurodegeneration"]
@@ -89,6 +89,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-safinamide-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Xadago (EMA product number EMEA/H/C/002396), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Xadago is indicated for the treatment of adult patients with idiopathic Parkinson’s disease (PD) as add- on therapy to a stable dose of levodopa (L-dopa) alone or in combination with other PD medicinal products in mid-to late-stage fluctuating patients.
+
+Source: [Xadago — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/xadago-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002396; product information updated 09/02/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-safinamide-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screening returned 110 interacting drugs in total. Among the entries compiled for this report, the one rated **Major** is:
@@ -132,6 +144,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "Clarification of the current EU authorization status, since the only license is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "The only authorization on record has a cancelled status" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xadago (safinamide mesylate) prescribing information, MDD US Operations LLC, a subsidiary of Supernus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4d65f28-983f-42b4-bb23-023ae0fe81b2) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Xadago added as a quotation | Added a sourced section | [Xadago — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/xadago-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

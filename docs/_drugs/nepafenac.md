@@ -5,7 +5,7 @@ parent: High Evidence (L1-L2)
 nav_order: 424
 evidence_level: L1
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Nepafenac: predicted new indication Eye disease (evidence level L1). Approved use: Prevention and treatment of postoperative pain and inflammation assoc…"
 monitor_inn: "Nepafenac"
 predicted_indications: ["eye disease", "optic papillitis", "hypotrichosis simplex of the scalp", "seborrheic keratosis", "von Hippel anomaly", "congenital hypotrichosis milia", "mcpherson robertson cammarano syndrome", "lagophthalmos", "vulvar inverted follicular keratosis", "vitreous detachment"]
@@ -115,6 +115,20 @@ Other registered trials explore off-label retinal uses, for example epiretinal m
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-nepafenac-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Nevanac (EMA product number EMEA/H/C/000818), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> NEVANAC 1 mg/ml is indicated in adults for:
+> - Prevention and treatment of postoperative pain and inflammation associated with cataract surgery
+> - Reduction in the risk of postoperative macular oedema associated with cataract surgery in diabetic patients (see section 5.1)
+
+Source: [Nevanac — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/nevanac-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000818; product information updated 23/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-nepafenac-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged by the knowledge graph** (from a drug-disease contraindication network, not from label text): rheumatoid arthritis, diabetes mellitus, diabetic ketoacidosis, blood coagulation disease, keratitis, keratoconjunctivitis, dry eye syndrome, xerophthalmia, and corneal ulcer. These should be checked against the SmPC, as the diabetes flag sits alongside an approved use in diabetic patients.
@@ -159,6 +173,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The U authorization is cancelled, and e" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism-of-action data were not available in the drug record" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ilevro (nepafenac) prescribing information, Harrow Eye, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10f411d3-a81e-074a-e063-6294a90ab547) |
 | 2026-12-01 | ", though the registered EU product is now cancelled." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Nevanac added as a quotation | Added a sourced section | [Nevanac — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/nevanac-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

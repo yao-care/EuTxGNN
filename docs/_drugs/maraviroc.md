@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 387
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Maraviroc: predicted new indication Multiple endocrine neoplasia (evidence level L5). Approved use: Treatment of treatment-experienced adults…"
 monitor_inn: "Maraviroc"
 predicted_indications: ["multiple endocrine neoplasia", "acne (disease)", "primary cutaneous T-cell lymphoma", "pediatric systemic lupus erythematosus", "primary cutaneous T-cell non-Hodgkin lymphoma", "primary cutaneous B-cell lymphoma", "candidiasis", "complement component 4a deficiency", "cytomegalovirus infection", "HER2 positive breast carcinoma"]
@@ -87,6 +87,18 @@ Currently no related literature available for multiple endocrine neoplasia.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-maraviroc-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Celsentri (EMA product number EMEA/H/C/000811), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> CELSENTRI film-coated tablets, in combination with other antiretroviral medicinal products, is indicated for treatment-experienced adults, adolescents and children weighing at least 30 kg infected with only CCR5-tropic HIV-1 detectable (see sections 4.2 and 5.1).
+
+Source: [Celsentri — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/celsentri-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000811; product information updated 12/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-maraviroc-1 -->
+
 ## Safety Considerations
 
 - **Disease associations from the knowledge graph** (derived from drug-disease contraindication links in the TxGNN knowledge graph, not from label text): multiple system atrophy, postural orthostatic tachycardia syndrome, orthostatic hypotension, kidney disease (including chronic and end-stage renal failure), liver disease (including drug-induced liver injury), gallbladder disease, pyoureter, infectious disease, chronic hepatitis B and hepatitis C virus infection, coronary artery disease, myocardial infarction, myocardial ischemia, coronary thrombosis and hemoglobinopathy.
@@ -132,6 +144,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "In addition, the only EU authorization for maraviroc has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "the cancelled EU authorization status and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data was not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Selzentry (maraviroc) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3c52dddd-0457-41cd-99e0-d30d4fd00ec5) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Celsentri added as a quotation | Added a sourced section | [Celsentri — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/celsentri-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

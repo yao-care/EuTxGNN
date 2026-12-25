@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 588
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Tasimelteon: predicted new indication Bilateral parasagittal parieto-occipital polymicrogyria (evidence level L5). Approved use: Non-24-Hour Sleep-Wake Disorder (Non-24) in totally blind adults"
 monitor_inn: "Tasimelteon"
 predicted_indications: ["bilateral parasagittal parieto-occipital polymicrogyria", "insomnia (disease)", "amyotrophic lateral sclerosis", "endogenous depression", "axial spondylometaphyseal dysplasia", "monomelic amyotrophy", "lower motor neuron syndrome with late-adult onset", "Mills syndrome", "amyotrohpic lateral sclerosis type 22"]
@@ -92,6 +92,18 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-tasimelteon-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Hetlioz (EMA product number EMEA/H/C/003870), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> HETLIOZ is indicated for the treatment of Non-24-Hour Sleep-Wake Disorder (Non-24) in totally blind adults.
+
+Source: [Hetlioz — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/hetlioz-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/003870; product information updated 04/12/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-tasimelteon-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 99 interactions were recorded. The two classified as **Major** are:
@@ -158,6 +170,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "Clarification of the regulatory status of the cancelled authorisation" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Hetlioz (tasimelteon) prescribing information, Vanda Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ca4a9b63-708e-49e9-8f9b-010625443b90) |
 | 2026-12-01 | “marketed, 1 valid licence of 1” → pointer | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Hetlioz added as a quotation | Added a sourced section | [Hetlioz — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/hetlioz-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

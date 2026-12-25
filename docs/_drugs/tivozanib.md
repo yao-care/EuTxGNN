@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 622
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Tivozanib: predicted new indication Endocervical carcinoma (evidence level L5). Approved use: First-line treatment of adult patients with advanced renal cell carci…"
 monitor_inn: "Tivozanib"
 predicted_indications: ["endocervical carcinoma", "uterine ligament adenocarcinoma", "adenoid cystic carcinoma of the cervix uteri", "uterine ligament serous adenocarcinoma", "signet ring cell variant cervical mucinous adenocarcinoma", "cervical adenosquamous carcinoma, glassy cell variant", "uterine ligament endometrioid adenocarcinoma", "uterine ligament mucinous adenocarcinoma", "intestinal variant cervical mucinous adenocarcinoma", "cervical mucinous adenocarcinoma, minimal deviation variant"]
@@ -80,6 +80,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-tivozanib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Fotivda (EMA product number EMEA/H/C/004131), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Fotivda is indicated for the first line treatment of adult patients with advanced renal cell carcinoma (RCC) and for adult patients who are VEGFR and mTOR pathway inhibitor-naïve following disease progression after one prior treatment with cytokine therapy for advanced RCC.
+
+Source: [Fotivda — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/fotivda-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004131; product information updated 17/07/2023; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-tivozanib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -135,6 +147,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "In addition, the only EU marketing authorization for tivozanib is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "the reason for the cancelled EU authorization and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-20 | "Detailed mechanism of action data from the original drug record is not available; the description here comes from target pharmacology data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Fotivda (tivozanib) prescribing information, AVEO Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de77155c-ecf2-4f15-9758-21d271449d83) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Fotivda added as a quotation | Added a sourced section | [Fotivda — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/fotivda-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

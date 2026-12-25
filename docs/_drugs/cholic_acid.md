@@ -5,7 +5,7 @@ parent: Medium Evidence (L3-L4)
 nav_order: 147
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Cholic Acid: predicted new indication HIV infectious disease (evidence level L4). Approved use: Inborn errors in primary bile acid synthesis due to 3β-hydroxy-Δ5-C27…"
 monitor_inn: "Cholic Acid"
 predicted_indications: ["HIV infectious disease", "obsolete familial combined hyperlipidemia", "homozygous familial hypercholesterolemia", "biotin metabolic disease", "vitamin deficiency disorder", "hereditary hemochromatosis", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "hemosiderosis", "disorder of phenylalanine metabolism", "bone Paget disease"]
@@ -92,6 +92,18 @@ Currently no related clinical trials registered.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-cholic_acid-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Orphacol (EMA product number EMEA/H/C/001250), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Orphacol is indicated for the treatment of inborn errors in primary bile acid synthesis due to 3β-Hydroxy-Δ5-C27-steroid oxidoreductase deficiency or Δ4-3-Oxosteroid-5β-reductase deficiency in infants, children and adolescents aged 1 month to 18 years and adults.
+
+Source: [Orphacol — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/orphacol-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/001250; product information updated 19/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-cholic_acid-1 -->
+
 ## Safety Considerations
 
 - **Possible disease-related cautions (knowledge graph, not label text)**: The TxGNN knowledge graph lists contraindication links with liver disease, gallbladder disease, diarrhoeal disease, cholestasis (including benign recurrent and familial intrahepatic forms), appendicitis, sclerosing cholangitis, primary biliary cholangitis and Reynolds syndrome. These come from graph edges, not product labelling, and should be verified against the SmPC.
@@ -146,6 +158,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "Clarification of why the authorisation was cancelled and whether a valid marketed product exists" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cholbam (cholic acid) prescribing information, Mirum Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5c6e4c9d-b85e-493f-9420-ab2fd0ff3723) |
 | 2026-12-01 | "authorised in the EU as Orphacol for" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Orphacol added as a quotation | Added a sourced section | [Orphacol — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/orphacol-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

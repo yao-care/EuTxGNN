@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 598
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Temsirolimus"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "vulva sarcoma"]
 description: "Temsirolimus: predicted new indication Liposarcoma (evidence level L5). Approved use: Renal-cell carcinoma Torisel is indicated for the first-line treatmen…"
@@ -93,6 +93,19 @@ The supporting evidence is still indirect. The listed trials enrolled mixed sarc
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-temsirolimus-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Torisel (EMA product number EMEA/H/C/000799), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Renal cell carcinoma
+> Torisel is indicated for the first-line treatment of adult patients with advanced renal cell carcinoma (RCC) who have at least three of six prognostic risk factors (see section 5.1).
+
+Source: [Torisel — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/torisel-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000799; product information updated 08/12/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-temsirolimus-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -158,6 +171,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "of why the EU authorisation was cancelled, and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Temsirolimus's EU authorisation is cancelled, and l" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: temsirolimus prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1c207bed-10e3-46f0-ad2c-69d5e5c97736) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Torisel added as a quotation | Added a sourced section | [Torisel — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/torisel-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

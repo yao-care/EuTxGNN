@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 50
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Anakinra"
 predicted_indications: ["extracutaneous mastocytoma", "hepatic infarction", "aggressive systemic mastocytosis", "hepatic veno-occlusive disease", "peliosis hepatis", "oligoarticular juvenile idiopathic arthritis with anti-nuclear antibodies", "oligoarticular juvenile idiopathic arthritis without anti-nuclear antibodies", "pyogenic autoinflammatory syndrome", "unclassified autoinflammatory syndrome"]
 description: "Anakinra: predicted new indication Extracutaneous mastocytoma (evidence level L5). Approved use: Rheumatoid Arthritis (RA) Kineret is indicated in adults for the trea…"
@@ -84,6 +84,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-anakinra-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Kineret (EMA product number EMEA/H/C/000363), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Rheumatoid Arthritis (RA)
+> Kineret is indicated in adults for the treatment of the signs and symptoms of RA in combination with methotrexate, with an inadequate response to methotrexate alone.
+
+Source: [Kineret — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/kineret-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000363; product information updated 09/06/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-anakinra-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: Interaction screening returned 100 entries in total. Examples:
@@ -117,6 +130,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-12-01 | “marketed in the EU” → EU brand name Kineret | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Kineret (anakinra) prescribing information, Swedish Orphan Biovitrum AB (publ)](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9d74915-6606-4570-9c52-c4001d3177de) |
 | 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Kineret (anakinra) prescribing information, Swedish Orphan Biovitrum AB (publ)](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9d74915-6606-4570-9c52-c4001d3177de) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Kineret added as a quotation | Added a sourced section | [Kineret — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/kineret-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

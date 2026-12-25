@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 232
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Epinephrine: predicted new indication Obstructive lung disease (evidence level L5). Approved use: Emergency treatment of allergic reactions (anaphylaxis) due to insect…"
 monitor_inn: "Epinephrine"
 predicted_indications: ["obstructive lung disease", "Rienhoff syndrome", "respiratory malformation"]
@@ -99,6 +99,18 @@ The evidence is strongest for asthma, where several Phase 3 trials of an inhaled
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-epinephrine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Eurneffy (EMA product number EMEA/H/C/006139), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> EURneffy is indicated in the emergency treatment of allergic reactions (anaphylaxis) due to insect stings or bites, foods, medicinal products and other allergens as well as idiopathic or exercise induced anaphylaxis. Treatment is indicated for adults and children aged 4 years and over with a body weight of 15 kg or more.
+
+Source: [Eurneffy — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/eurneffy-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/006139; product information updated 10/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-epinephrine-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals from the knowledge graph** (disease-drug links in the TxGNN knowledge graph, not label text): hypertension, coronary artery disease, myocardial infarction, atrial fibrillation, heart conduction disease, sudden cardiac arrest, hyperthyroidism, diabetes mellitus and diabetic ketoacidosis, angle-closure glaucoma, epilepsy, liver and kidney disease, benign prostatic hyperplasia, and myasthenia gravis, among others.
@@ -146,6 +158,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "Clarification of the regulatory pathway, since the only EU authorisation is cancelled and covers a different indication" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "and the only EU authorisation on record is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Auvi-Q (epinephrine) prescribing information, Sportpharm LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f40988b-8365-4f7b-84d1-b88e053725cf) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Eurneffy added as a quotation | Added a sourced section | [Eurneffy — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/eurneffy-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

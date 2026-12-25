@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "Interferon beta-1b"
 predicted_indications: ["hairy cell leukemia", "autoimmune disease of central nervous system"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Interferon Beta-1B: predicted new indication hairy cell leukemia (evidence level L5). Approved use: Betaferon is indicated for the treatment of patients with a single de…"
 ---
 
@@ -77,6 +77,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-interferon_beta-1b-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Betaferon (EMA product number EMEA/H/C/000081), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Betaferon is indicated for the treatment of
+> • patients with a single demyelinating event with an active inflammatory process, if it is severe enough to warrant treatment with intravenous corticosteroids, if alternative diagnoses have been excluded, and if they are determined to be at high risk of developing clinically definite multiple sclerosis (see section 5.1).
+
+Source: [Betaferon — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/betaferon-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000081; product information updated 23/11/2023; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-interferon_beta-1b-1 -->
+
 ## Cytotoxicity
 
 Hairy cell leukemia is a cancer, but interferon beta-1b is an immunomodulator rather than a cytotoxic chemotherapy, so no cytotoxicity profile is given here. Please refer to the SmPC warnings and precautions.
@@ -105,11 +118,12 @@ The prediction score is high (0.9916), but there are no clinical trials or publi
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data for interferon beta-1b is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Betaseron (interferon beta-1b) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=66311f74-0472-4fa3-848a-06002ca0def5) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Betaferon added as a quotation | Added a sourced section | [Betaferon — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/betaferon-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

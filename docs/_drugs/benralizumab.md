@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "Benralizumab"
 predicted_indications: ["thrombocytopenia due to immune destruction", "dermatitis", "acne keloid", "neonatal dermatomyositis", "amyopathic dermatomyositis"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Benralizumab: predicted new indication Thrombocytopenia due to immune destruction (evidence level L5). Approved use: AsthmaFasenra is indicated as an add on maintenance treatment in adul…"
 ---
 
@@ -77,6 +77,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-benralizumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Fasenra (EMA product number EMEA/H/C/004433), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Asthma
+> Fasenra is indicated as an add-on maintenance treatment in adult patients with severe eosinophilic asthma inadequately controlled despite high-dose inhaled corticosteroids plus long-acting β-agonists (see section 5.1).
+
+Source: [Fasenra — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/fasenra-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004433; product information updated 19/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-benralizumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The only interaction record is a pharmacological target relation (IL-5 receptor alpha subunit, IL5RA), not a drug–drug interaction.
@@ -99,11 +112,12 @@ The prediction rests only on a model score. No trials or publications address th
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data are not otherwise available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Fasenra (benralizumab) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=da6aca1a-19ed-44a4-abb7-696c7d58b784) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Fasenra added as a quotation | Added a sourced section | [Fasenra — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/fasenra-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

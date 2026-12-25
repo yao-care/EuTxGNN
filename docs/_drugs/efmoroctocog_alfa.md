@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 210
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Efmoroctocog Alfa: predicted new indication Pseudo-von Willebrand disease (evidence level L5). Approved use: Treatment and prophylaxis of bleeding in patients with haemophilia A…"
 monitor_inn: "Efmoroctocog alfa"
 predicted_indications: ["pseudo-von Willebrand disease", "primary release disorder of platelets", "Glanzmann thrombasthenia", "Scott syndrome", "acquired coagulation factor deficiency", "bleeding diathesis due to a collagen receptor defect", "hemorrhagic disorder due to a constitutional thrombocytopenia", "fetal and neonatal alloimmune thrombocytopenia", "thrombotic thrombocytopenic purpura"]
@@ -99,6 +99,19 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-efmoroctocog_alfa-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Elocta (EMA product number EMEA/H/C/003964), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Treatment and prophylaxis of bleeding in patients with haemophilia A (congenital factor VIII deficiency).
+> ELOCTA can be used for all age groups.
+
+Source: [Elocta — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/elocta-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/003964; product information updated 16/07/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-efmoroctocog_alfa-1 -->
+
 ## Safety Considerations
 
 Please refer to the SmPC for safety information.
@@ -138,6 +151,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The product's only EU authorization is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL4297945 (efmoroctocog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297945) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Elocta added as a quotation | Added a sourced section | [Elocta — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/elocta-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

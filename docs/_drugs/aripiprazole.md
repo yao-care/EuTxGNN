@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 59
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Aripiprazole"
 predicted_indications: ["gaze palsy, familial horizontal, with progressive scoliosis", "Phelan-McDermid syndrome", "amelocerebrohypohidrotic syndrome", "distal 17p13.3 microdeletion syndrome", "trichotillomania", "Malan overgrowth syndrome", "retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)"]
 description: "Aripiprazole: predicted new indication Gaze palsy, familial horizontal, with progressive scoliosis (evidence level L5)."
@@ -87,6 +87,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-aripiprazole-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Abilify (EMA product number EMEA/H/C/000471), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> ABILIFY is indicated for the treatment of schizophrenia in adults and in adolescents aged 15 years and older.
+
+Source: [Abilify — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/abilify-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000471; product information updated 12/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-aripiprazole-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction query returned 100 records; the first 20 are summarised here. The most significant is **Bupropion (Major)**. Moderate-level interactions include antidiabetic agents (acarbose, albiglutide, alogliptin, metformin, pioglitazone, canagliflozin, acetohexamide, chlorpropamide), anticholinergic or antispasmodic agents (atropine, hyoscyamine, clidinium), and others such as epinephrine, famotidine, cimetidine, loperamide, aprepitant, cisapride, clarithromycin and clotrimazole.
@@ -116,6 +128,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-19 | "Currently, detailed mechanism of action data for aripiprazole is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Abilify Asimtufii (aripiprazole) prescribing information, Otsuka America Pharmaceutical, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=da4c07fd-1130-4341-bb44-63acfa4162be) |
 | 2026-12-01 | "that is currently marketed in the European Union." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-22 | "Note that formal mechanism-of-action data were not available in the data compiled for this report. The mechanistic description above is based on the drug's generally known pharmacology" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Opipza (aripiprazole) prescribing information, Carwin Pharmaceutical Associates, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b47ede68-8942-4432-af7e-57afc14b2ba4) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Abilify added as a quotation | Added a sourced section | [Abilify — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/abilify-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

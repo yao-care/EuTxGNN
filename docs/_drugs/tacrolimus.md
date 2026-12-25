@@ -6,7 +6,7 @@ nav_order: 581
 drugbank_id: DB00864
 evidence_level: L1
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Tacrolimus: predicted new indication Seborrheic dermatitis (evidence level L1). Approved use: Prophylaxis of transplant rejection in adult kidney or liver allograf…"
 monitor_inn: "Tacrolimus"
 predicted_indications: ["seborrheic dermatitis", "parapsoriasis"]
@@ -108,6 +108,19 @@ The current status of each authorisation is shown in the table above.
 
 <!-- review:end eu-lic-20261124-tacrolimus-1 -->
 
+<!-- review:begin eu-lsmpc-20261225-tacrolimus-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Advagraf (EMA product number EMEA/H/C/000712), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Prophylaxis of transplant rejection in adult kidney or liver allograft recipients.
+> Treatment of allograft rejection resistant to treatment with other immunosuppressive medicinal products in adult patients.
+
+Source: [Advagraf — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/advagraf-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000712; product information updated 10/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-tacrolimus-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related disease associations (knowledge graph, not label text)**: The TxGNN knowledge graph links tacrolimus to contraindication-type edges with hypertension, long QT syndrome and torsades de pointes, liver failure, kidney disease, epilepsy, hyperglycemia and diabetes mellitus, diabetic ketoacidosis, active or latent infections (herpes simplex, herpes zoster, infectious mononucleosis, chronic Epstein-Barr virus infection), cancer and lymphoma (including primary CNS lymphoma), progressive multifocal leukoencephalopathy, and posterior leukoencephalopathy syndrome. These are mostly relevant to systemic use, but the malignancy and infection signals are discussed for topical calcineurin inhibitors as well.
@@ -153,6 +166,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "and the only EU topical product (Protopic) is currently cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data from DrugBank is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Envarsus Xr (tacrolimus) prescribing information, Veloxis Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de2315b0-6344-43ac-9aea-3e3b68d828e7) |
 | 2026-11-24 | Replaced "All five authorizations are listed as valid" | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Advagraf added as a quotation | Added a sourced section | [Advagraf — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/advagraf-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

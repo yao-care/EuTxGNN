@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 664
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 monitor_inn: "Vernakalant"
 predicted_indications: ["stroke disorder", "sick sinus syndrome 2, autosomal dominant", "sarcoglycanopathy", "Wildervanck syndrome", "ABri amyloidosis"]
 description: "Vernakalant: predicted new indication Stroke disorder (evidence level L5). Approved use: Rapid conversion of recent onset atrial fibrillation to sinus rhythm…"
@@ -89,6 +89,19 @@ These publications concern AF in general. None demonstrates that vernakalant red
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-vernakalant-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Brinavess (EMA product number EMEA/H/C/001215), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Brinavess is indicated in adults for rapid conversion of recent onset atrial fibrillation to sinus rhythm
+> -For non-surgery patients: atrial fibrillation ≤ 7 days duration
+
+Source: [Brinavess — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/brinavess-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/001215; product information updated 19/05/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-vernakalant-1 -->
+
 ## Safety Considerations
 
 Please refer to the SmPC for safety information.
@@ -130,6 +143,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "he only EU marketing authorization has been cancelled, and t" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Clarification of why the EU authorization was cancelled and whether the drug is available in the EU" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2107383 (vernakalant hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107383) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Brinavess added as a quotation | Added a sourced section | [Brinavess — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/brinavess-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

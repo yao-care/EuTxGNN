@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 316
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Imiquimod: predicted new indication Pre-malignant neoplasm (evidence level L5). Approved use: External genital and perianal warts (condylomata acuminata)…"
 monitor_inn: "Imiquimod"
 predicted_indications: ["pre-malignant neoplasm", "benign neoplasm of buccal mucosa", "cervical neuroblastoma", "odontogenic cyst", "benign neoplasm of tongue", "nasopharyngeal teratoma", "cystic neoplasm", "inner ear neoplasm", "neoplasm of major salivary gland", "schwannoma of jugular foramen"]
@@ -96,6 +96,21 @@ The supporting trials are small, and one was terminated early. Confirmatory evid
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-imiquimod-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Aldara (EMA product number EMEA/H/C/000179), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Imiquimod cream is indicated for the topical treatment of:
+> - External genital and perianal warts (condylomata acuminata) in adults.
+> - Small superficial basal cell carcinomas (sBCCs) in adults.
+> - Clinically typical, nonhyperkeratotic, nonhypertrophic actinic keratoses (AKs) on the face or scalp in immunocompetent adult patients when size or number of lesions limit the efficacy and/or acceptability of cryotherapy and other topical treatment options are contraindicated or less appropriate.
+
+Source: [Aldara — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/aldara-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000179; product information updated 18/07/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-imiquimod-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged in the knowledge graph (not label text):** photoparoxysmal response, photosensitivity disease, autoimmune disease, graft versus host disease and sunburn. These come from drug-disease contraindication links in the TxGNN knowledge graph and should be verified against the SmPC.
@@ -141,6 +156,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "Both EU authorizations are cancelled, so any development would need a new regulatory pathway" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "given the cancelled EU status" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | "Detailed mechanism-of-action data from DrugBank is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL1282 (imiquimod): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Aldara added as a quotation | Added a sourced section | [Aldara — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/aldara-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

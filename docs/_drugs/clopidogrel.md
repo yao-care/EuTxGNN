@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 154
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Clopidogrel: predicted new indication migraine with brainstem aura (evidence level L5). Approved use: Secondary prevention of atherothrombotic events (myocardial infarctio…"
 monitor_inn: "Clopidogrel"
 predicted_indications: ["migraine with brainstem aura", "migraine disorder", "osteoarthritis", "tendinitis", "idiopathic granulomatous myositis", "myositis fibrosa", "rheumatoid arthritis"]
@@ -141,6 +141,23 @@ Showing 20 of 32 EMA authorisations.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-clopidogrel-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Clopidogrel BGR (previously Zylagren) (EMA product number EMEA/H/C/001138), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Secondary prevention of atherothrombotic events
+> Clopidogrel is indicated in:
+> - Adult patients suffering from myocardial infarction (from a few days until less than 35 days), ischaemic stroke (from 7 days until less than 6 months) or established peripheral arterial disease.
+> - Adult patients suffering from acute coronary syndrome:
+> - Non-ST segment elevation acute coronary syndrome (unstable angina or non-Q-wave myocardial infarction), including patients undergoing a stent placement following percutaneous coronary intervention, in combination with acetylsalicylic acid (ASA).
+> - ST segment elevation acute myocardial infarction, in combination with ASA in medically treated patients eligible for thrombolytic therapy.
+
+Source: [Clopidogrel BGR (previously Zylagren) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/clopidogrel-bgr-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/001138; product information updated 11/03/2020; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-clopidogrel-1 -->
+
 ## Safety Considerations
 
 - **Disease-level contraindication signals (knowledge graph, not label text):** acute liver failure, hepatitis, blood coagulation disease, injury, thrombocytopenic purpura, active peptic ulcer disease, intracranial haemorrhage.
@@ -186,6 +203,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "All 12 centralised authorisations in the data compiled are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "since all 12 EU centralised authorisations in the data compiled are valid and the drug is marketed" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Plavix (clopidogrel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Clopidogrel BGR (previously Zylagren) added as a quotation | Added a sourced section | [Clopidogrel BGR (previously Zylagren) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/clopidogrel-bgr-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

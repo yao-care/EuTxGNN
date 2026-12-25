@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 7
 monitor_inn: "Abatacept"
 predicted_indications: ["ankylosing spondylitis", "hypermobility of coccyx", "inflammatory spondylopathy", "Kummell disease", "vertebral disease", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Abatacept: predicted new indication Ankylosing spondylitis (evidence level L3). Approved use: Rheumatoid arthritisOrencia, in combination with methotrexate…"
 ---
 
@@ -99,6 +99,21 @@ The only direct clinical evidence is a small, uncontrolled, open-label pilot pro
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-abatacept-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Orencia (EMA product number EMEA/H/C/000701), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Rheumatoid arthritis
+> ORENCIA, in combination with methotrexate, is indicated for:
+> - the treatment of moderate to severe active rheumatoid arthritis (RA) in adult patients who responded inadequately to previous therapy with one or more disease-modifying anti-rheumatic drugs (DMARDs) including methotrexate (MTX) or a tumour necrosis factor (TNF)-alpha inhibitor.
+> - the treatment of highly active and progressive disease in adult patients with rheumatoid arthritis not previously treated with methotrexate.
+
+Source: [Orencia — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/orencia-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000701; product information updated 15/12/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-abatacept-1 -->
+
 ## Safety Considerations
 
 Specific warnings and contraindications for this product are not available in the data compiled for this report. Please refer to the SmPC.
@@ -133,6 +148,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Orencia (abatacept) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0836c6ac-ee37-5640-2fed-a3185a0b16eb) |
 | 2026-12-01 | “marketed in the EU” → EU brand name Orencia | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Orencia added as a quotation | Added a sourced section | [Orencia — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/orencia-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

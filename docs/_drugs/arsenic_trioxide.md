@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 60
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Arsenic Trioxide: predicted new indication Unclassified myelodysplastic syndrome (evidence level L5). Approved use: Induction of remission and consolidation in adults with newly diagnos…"
 monitor_inn: "Arsenic trioxide"
 predicted_indications: ["unclassified myelodysplastic syndrome", "refractory cytopenia of childhood", "severe congenital hypochromic anemia with ringed sideroblasts", "aregenerative anemia", "partial deletion of the long arm of chromosome 5", "myelodysplastic syndrome", "Ewing sarcoma", "dermatofibrosarcoma protuberans", "liposarcoma", "ovarian myxoid liposarcoma"]
@@ -129,6 +129,20 @@ No publications are linked to "unclassified myelodysplastic syndrome" itself. Th
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-arsenic_trioxide-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Arsenic trioxide Accord (EMA product number EMEA/H/C/005175), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Arsenic trioxide is indicated for induction of remission, and consolidation in adult patients with:
+> • Newly diagnosed low-to-intermediate risk acute promyelocytic leukaemia (APL) (white blood cell count, ≤ 10 x 103/µl) in combination with all-trans-retinoic acid (ATRA)
+> • Relapsed/refractory acute promyelocytic leukaemia (APL) (previous treatment should have included a retinoid and chemotherapy) characterised by the presence of the t(15;17) translocation and/or the presence of the promyelocytic leukaemia/retinoic-acid-receptor-alpha (PML/RAR-alpha) gene.
+
+Source: [Arsenic trioxide Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/arsenic-trioxide-accord-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005175; product information updated 02/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-arsenic_trioxide-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -198,6 +212,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-12-01 | Removed: "with 3 of 3 licences valid" | Corrected (revised 2026-12-01; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "(3 of 3 licences are valid)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism-of-action data for arsenic trioxide are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Trisenox (arsenic trioxide) prescribing information, Cephalon, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=101fc347-d0ad-4aee-8b06-9feb187fd741) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Arsenic trioxide Accord added as a quotation | Added a sourced section | [Arsenic trioxide Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/arsenic-trioxide-accord-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

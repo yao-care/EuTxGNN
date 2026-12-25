@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 589
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Tasonermin: predicted new indication Prostatic urethra urothelial carcinoma (evidence level L5). Approved use: Adjunct to surgery to prevent or delay amputation…"
 monitor_inn: "Tasonermin"
 predicted_indications: ["prostatic urethra urothelial carcinoma", "kidney pelvis sarcomatoid transitional cell carcinoma", "infiltrating bladder urothelial carcinoma sarcomatoid variant", "renal pelvis papillary urothelial carcinoma", "HER2 positive breast carcinoma", "uterine ligament adenocarcinoma", "endocervical carcinoma", "uterine ligament serous adenocarcinoma", "adenoid cystic carcinoma of the cervix uteri", "uterine ligament clear cell adenocarcinoma"]
@@ -82,6 +82,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-tasonermin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Beromun (EMA product number EMEA/H/C/000206), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Beromun is indicated in adults. as an adjunct to surgery for subsequent removal of the tumour so as to prevent or delay amputation, or in the palliative situation, for irresectable soft tissue sarcoma of the limbs, used in combination with melphalan via mild hyperthermic isolated limb perfusion (ILP).
+
+Source: [Beromun — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/beromun-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000206; product information updated 19/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-tasonermin-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -132,6 +144,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The approved regional-perfusion delivery cannot be applied to a urethral tumour, systemic TNF-alpha toxicity is a concern, and the only EU a" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "A review of the regulatory status of the cancelled authorization" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2107891 (tasonermin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107891) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Beromun added as a quotation | Added a sourced section | [Beromun — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/beromun-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

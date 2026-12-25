@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 611
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Thyrotropin Alfa: predicted new indication Migraine disorder (evidence level L5). Approved use: Use with serum thyroglobulin (Tg) testing…"
 monitor_inn: "Thyrotropin alfa"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "Raynaud disease", "atrophoderma vermiculata", "ulerythema ophryogenesis", "pulmonary hypertension", "kyphoscoliotic heart disease", "postural orthostatic tachycardia syndrome", "hyperthyroidism"]
@@ -78,6 +78,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-thyrotropin_alfa-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Thyrogen (EMA product number EMEA/H/C/000220), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Thyrogen is indicated for use with serum thyroglobulin (Tg) testing with or without radioiodine imaging for the detection of thyroid remnants and well-differentiated thyroid cancer in post-thyroidectomy patients maintained on hormone suppression therapy (THST).
+> Low risk patients with well-differentiated thyroid carcinoma who have undetectable serum Tg levels on THST and no rh (recombinant human) TSH-stimulated increase of Tg levels may be followed-up by assaying rhTSH-stimulated Tg levels.
+
+Source: [Thyrogen — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/thyrogen-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000220; product information updated 19/02/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-thyrotropin_alfa-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 45 interactions were identified in total. The 20 listed in the compiled data are all of moderate severity and mainly involve antidiabetic drugs, including:
@@ -125,6 +138,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "given the cancelled authorization" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Thyrogen (thyrotropin alfa) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b52dfa36-f90b-4e19-9b5e-26db9d04df2b) |
 | 2026-12-01 | “…, and marketed (1 valid licence of 1)” → evidence points only | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Thyrogen added as a quotation | Added a sourced section | [Thyrogen — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/thyrogen-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

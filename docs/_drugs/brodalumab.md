@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 109
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Brodalumab: predicted new indication Strongyloidiasis (evidence level L5). Approved use: Moderate to severe plaque psoriasis in adult patients who are candida…"
 monitor_inn: "Brodalumab"
 predicted_indications: ["strongyloidiasis", "eye disease", "vitamin deficiency disorder", "von Hippel anomaly", "optic perineuritis", "isolated optic neuritis", "chronic relapsing inflammatory optic neuropathy", "recurrent idiopathic neuroretinitis", "episcleritis periodica fugax", "nodular episcleritis"]
@@ -82,6 +82,18 @@ Currently no related literature available for strongyloidiasis.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-brodalumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Kyntheum (EMA product number EMEA/H/C/003959), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Kyntheum is indicated for the treatment of moderate to severe plaque psoriasis in adult patients who are candidates for systemic therapy.
+
+Source: [Kyntheum — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/kyntheum-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/003959; product information updated 27/08/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-brodalumab-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals**: Crohn disease, inflammatory bowel disease, and Crohn's colitis. These come from drug-disease edges in the TxGNN knowledge graph, not from label text, and should be verified against the SmPC.
@@ -122,6 +134,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "In addition, the only EU authorization has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Siliq (brodalumab) prescribing information, Bausch Health US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a550c33-456a-4833-814e-8591aea7c688) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Kyntheum added as a quotation | Added a sourced section | [Kyntheum — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/kyntheum-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

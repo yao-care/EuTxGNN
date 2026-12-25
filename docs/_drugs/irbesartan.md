@@ -6,7 +6,7 @@ nav_order: 334
 drugbank_id: DB01029
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Irbesartan: predicted new indication Malignant hypertensive renal disease (evidence level L5). Approved use: Treatment of essential hypertension. Treatment of renal disease in pa…"
 monitor_inn: "Irbesartan"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia"]
@@ -101,6 +101,19 @@ Currently no related literature available for malignant hypertensive renal disea
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-irbesartan-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Aprovel (EMA product number EMEA/H/C/000141), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Aprovel is indicated in adults for the treatment of essential hypertension.
+> It is also indicated for the treatment of renal disease in adult patients with hypertension and type 2 diabetes mellitus as part of an antihypertensive medicinal product regimen (see sections 4.3, 4.4, 4.5 and 5.1).
+
+Source: [Aprovel — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/aprovel-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000141; product information updated 19/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-irbesartan-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals from the knowledge graph** (drug-disease contraindication links, not label text): angioedema (including RAAS-blocker-induced and hereditary forms), pancreatitis, systemic lupus erythematosus, anuria, renal artery obstruction, hypotensive disorders, hepatic coma/encephalopathy, diabetic ketoacidosis, gout, hypercalcaemia, hyperparathyroidism, myopathy/rhabdomyolysis, and potassium-related disorders such as familial periodic paralysis.
@@ -141,6 +154,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "All five authorizations are valid; irbesartan as a single agent is currently marketed" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | Removed: "with all 5 authorizations currently valid" | Corrected (revised 2026-12-01; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Avapro (irbesartan) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7885b2a8-be4e-48ab-8113-4e6ab791eb98) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Aprovel added as a quotation | Added a sourced section | [Aprovel — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/aprovel-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

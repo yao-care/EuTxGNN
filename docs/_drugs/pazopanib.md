@@ -5,7 +5,7 @@ parent: Medium Evidence (L3-L4)
 nav_order: 470
 evidence_level: L3
 indication_count: 6
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Pazopanib"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "heart fibrosarcoma", "fibroblastic neoplasm", "kidney fibrosarcoma", "dermatofibrosarcoma protuberans"]
 description: "Pazopanib: predicted new indication Liposarcoma (evidence level L3). Approved use: Renal-cell carcinoma (RCC) Votrient is indicated in adults for the fi…"
@@ -112,6 +112,19 @@ For reference, the most relevant trials for the liposarcoma prediction, the stro
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-pazopanib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Votrient (EMA product number EMEA/H/C/001141), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Renal cell carcinoma (RCC)
+> Votrient is indicated in adults for the first-line treatment of advanced renal cell carcinoma (RCC) and for patients who have received prior cytokine therapy for advanced disease.
+
+Source: [Votrient — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/votrient-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/001141; product information updated 28/10/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-pazopanib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -165,6 +178,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "noting that the only EU authorization on record is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Votrient (pazopanib hydrochloride) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eeaaaf38-fb86-4d9f-a19d-0f61daac2fd7) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Votrient added as a quotation | Added a sourced section | [Votrient — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/votrient-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

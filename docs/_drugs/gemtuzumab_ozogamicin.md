@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 281
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Gemtuzumab Ozogamicin: known uses and market status in the European Union; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -93,6 +93,18 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Gemtuzumab O
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-gemtuzumab_ozogamicin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Mylotarg (EMA product number EMEA/H/C/004204), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> MYLOTARG is indicated for combination therapy with daunorubicin (DNR) and cytarabine (AraC) for the treatment of patients aged 15 years and above with previously untreated, de novo CD33-positive acute myeloid leukaemia (AML), except acute promyelocytic leukaemia (APL) (see sections 4.4 and 5.1).
+
+Source: [Mylotarg — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/mylotarg-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004204; product information updated 08/12/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-gemtuzumab_ozogamicin-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -119,6 +131,18 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Gemtuzumab O
 Please refer to the SmPC for the official warnings and contraindications.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Mylotarg added as a quotation | Added a sourced section | [Mylotarg — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/mylotarg-epar-product-information_en.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

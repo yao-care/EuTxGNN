@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 651
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Upadacitinib"
 predicted_indications: ["colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome"]
 description: "Upadacitinib: predicted new indication Colobomatous microphthalmia-rhizomelic dysplasia syndrome (evidence level L5). Approved use: Rheumatoid arthritisRINVOQ is indicated for the treatment of modera…"
@@ -86,6 +86,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-upadacitinib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Rinvoq (EMA product number EMEA/H/C/004760), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Rheumatoid arthritis
+> RINVOQ is indicated for the treatment of moderate to severe active rheumatoid arthritis in adult patients who have responded inadequately to, or who are intolerant to one or more disease-modifying anti-rheumatic drugs (DMARDs). RINVOQ may be used as monotherapy or in combination with methotrexate.
+
+Source: [Rinvoq — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/rinvoq-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004760; product information updated 03/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-upadacitinib-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified in total. Representative major interactions include:
@@ -122,6 +135,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The data compiled for this report list this single authorization as cancelled. Since the same record carries a current indication text, the " | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Rinvoq (upadacitinib) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2966aec7-2ef0-923c-d8ff-fe1a957bf095) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Rinvoq added as a quotation | Added a sourced section | [Rinvoq — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/rinvoq-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 421
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Natalizumab: predicted new indication Bronchitis (evidence level L5). Approved use: Highly active relapsing remitting multiple sclerosis (RRMS) in adults…"
 monitor_inn: "Natalizumab"
 predicted_indications: ["bronchitis", "parapsoriasis", "psoriasis", "severe nonproliferative diabetic retinopathy", "acute lichenoid pityriasis"]
@@ -92,6 +92,20 @@ Currently no related literature available for bronchitis.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-natalizumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Tyruko (EMA product number EMEA/H/C/005752), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Tyruko is indicated as single disease modifying therapy in adults with highly active relapsing remitting multiple sclerosis (RRMS) for the following patient groups:
+> • Patients with highly active disease despite a full and adequate course of treatment with at least one disease modifying therapy (DMT) (for exceptions and information about washout periods see sections 4.4 and 5.1) or
+> • Patients with rapidly evolving severe RRMS defined by 2 or more disabling relapses in one year, and with 1 or more Gadolinium enhancing lesions on brain Magnetic Resonance Imaging (MRI) or a significant increase in T2 lesion load as compared to a previous recent MRI.
+
+Source: [Tyruko — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tyruko-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005752; product information updated 25/09/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-natalizumab-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (knowledge graph)**: The knowledge graph lists progressive multifocal leukoencephalopathy (PML) as a disease contraindicated with natalizumab. The literature reviewed documents natalizumab-associated PML, a rare and often fatal brain infection caused by JC virus.
@@ -137,6 +151,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "Both EU authorizations are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "the reasons for the authorization cancellations and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tysabri (natalizumab) prescribing information, Biogen Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c5fdde91-1989-4dd2-9129-4f3323ea2962) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Tyruko added as a quotation | Added a sourced section | [Tyruko — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tyruko-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Dupilumab"
 predicted_indications: ["bronchitis", "acne keloid", "exanthem (disease)", "neonatal dermatomyositis", "acrodermatitis chronica atrophicans", "amyopathic dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "hydroa vacciniforme, familial", "severe nonproliferative diabetic retinopathy"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Dupilumab: predicted new indication bronchitis (evidence level L5). Approved use: Atopic dermatitis Adults and adolescentsDupixent is indicated for the…"
 ---
 
@@ -98,6 +98,20 @@ However, the evidence is indirect. No cited trial or publication tests dupilumab
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-dupilumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Dupixent (EMA product number EMEA/H/C/004390), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Atopic dermatitis
+> Adults and adolescents
+> Dupixent is indicated for the treatment of moderate-to-severe atopic dermatitis in adults and adolescents 12 years and older who are candidates for systemic therapy.
+
+Source: [Dupixent — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/dupixent-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004390; product information updated 18/08/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-dupilumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 53 interactions were recorded. Major-level interactions include adalimumab, baricitinib, certolizumab pegol and cladribine. Moderate-level interactions include warfarin, roflumilast, azathioprine, cyclosporine, denosumab and dimethyl fumarate. Zinc salts are minor.
@@ -126,6 +140,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data are not available in the data compiled for this report, so this description relies on the known pharmacology of the drug class" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Dupixent (dupilumab) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=595f437d-2729-40bb-9c62-c8ece1f82780) |
 | 2026-12-01 | “marketed in the EU for type 2 diseases” → used for type 2 diseases (EU brand name Dupixent) | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Dupixent added as a quotation | Added a sourced section | [Dupixent — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/dupixent-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

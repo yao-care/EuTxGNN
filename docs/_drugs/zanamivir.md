@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 680
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Zanamivir: predicted new indication Pyelonephritis (evidence level L5). Approved use: Treatment of complicated and potentially life-threatening influenza A…"
 monitor_inn: "Zanamivir"
 predicted_indications: ["pyelonephritis", "disorder of tyrosine metabolism"]
@@ -70,6 +70,20 @@ Pyelonephritis is a kidney infection caused predominantly by bacteria such as *E
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-zanamivir-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Dectova (EMA product number EMEA/H/C/004102), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Dectova is indicated for the treatment of complicated and potentially life-threatening influenza A or B virus infection in adult and paediatric patients (aged ≥ 6 months) when:
+> • The patient’s influenza virus is known or suspected to be resistant to anti-influenza medicinal products other than zanamivir, and/or
+> • Other anti-viral medicinal products for treatment of influenza, including inhaled zanamivir, are not suitable for the individual patient.
+
+Source: [Dectova — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/dectova-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004102; product information updated 10/11/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-zanamivir-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 8 potential interactions were identified. One is rated Moderate: insulin human (inhalation, rapid acting). Seven others have an unclassified severity: clarithromycin, loratadine, montelukast, ketotifen, fexofenadine, ibuprofen and diclofenac.
@@ -106,6 +120,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The EU authorization is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Relenza (zanamivir) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b4e68930-4e6d-4d27-b1f0-abf60d12e28d) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Dectova added as a quotation | Added a sourced section | [Dectova — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/dectova-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

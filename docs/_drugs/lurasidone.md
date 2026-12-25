@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Lurasidone"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)", "congenital disorder of glycosylation with defective fucosylation", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "myopia X-linked", "syndromic myopia", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "myopia 26, X-linked, female-limited", "atypical glycine encephalopathy"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Lurasidone: predicted new indication retinal dystrophy with or without extraocular anomalies (evidence level L5). Approved use: Treatment of schizophrenia in adults aged 18 years and over"
 ---
 
@@ -84,6 +84,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-lurasidone-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Latuda (EMA product number EMEA/H/C/002713), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Latuda is indicated for the treatment of schizophrenia in adults and adolescent aged 13 years and over.
+
+Source: [Latuda — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/latuda-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002713; product information updated 16/12/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-lurasidone-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were recorded in the interaction data. Major-level examples include:
@@ -125,6 +137,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for lurasidone are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Latuda (lurasidone hydrochloride) prescribing information, Sumitomo Pharma America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=afad3051-9df2-4c54-9684-e8262a133af8) |
 | 2026-12-01 | “authorized in the European Union” → EU brand name Latuda | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Latuda added as a quotation | Added a sourced section | [Latuda — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/latuda-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

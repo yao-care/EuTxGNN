@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 92
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Bexarotene"
 predicted_indications: ["primary cutaneous B-cell lymphoma", "lymphosarcoma"]
 description: "Bexarotene: predicted new indication Primary cutaneous B-cell lymphoma (evidence level L5). Approved use: Targretin capsules are indicated for the treatment of skin manifestat…"
@@ -113,6 +113,18 @@ None of these publications tests bexarotene in primary cutaneous B-cell lymphoma
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-bexarotene-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Targretin (EMA product number EMEA/H/C/000326), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Targretin is indicated for the treatment of skin manifestations of advanced stage cutaneous T-cell lymphoma (CTCL) in adult patients refractory to at least one systemic treatment.
+
+Source: [Targretin — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/targretin-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000326; product information updated 12/08/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-bexarotene-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -163,6 +175,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-12-01 | “marketed, with one valid licence” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Targretin (bexarotene) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1d056725-0576-4338-8089-6336e768ccdc) |
 | 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Targretin (bexarotene) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1d056725-0576-4338-8089-6336e768ccdc) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Targretin added as a quotation | Added a sourced section | [Targretin — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/targretin-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

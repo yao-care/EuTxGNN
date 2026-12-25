@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 451
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Orlistat"
 predicted_indications: ["hypervitaminosis"]
 description: "Orlistat: predicted new indication Hypervitaminosis (evidence level L5). Approved use: Xenical is indicated in conjunction with a mildly hypocaloric diet fo…"
@@ -91,6 +91,18 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-orlistat-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Alli (previously Orlistat GSK) (EMA product number EMEA/H/C/000854), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> alli is indicated for weight loss in adults who are overweight (body mass index, BMI, ≥28 kg/m2) and should be taken in conjunction with a mildly hypocaloric, lower-fat diet.
+
+Source: [Alli (previously Orlistat GSK) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/alli-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000854; product information updated 05/12/2024; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-orlistat-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals from the knowledge graph** (these come from drug-disease links in the model's knowledge graph, not from label text): liver failure, primary hyperoxaluria, anorexia nervosa, bulimia nervosa, vitamin deficiency disorder, cholestasis, benign recurrent intrahepatic cholestasis, familial intrahepatic cholestasis, and drug-induced liver injury.
@@ -124,11 +136,12 @@ Any benefit is likely driven by weight loss rather than a liver-specific effect.
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xenical (orlistat) prescribing information, H2-Pharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6240792b-9224-2d10-e053-2a91aa0a2c3e) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Alli (previously Orlistat GSK) added as a quotation | Added a sourced section | [Alli (previously Orlistat GSK) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/alli-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

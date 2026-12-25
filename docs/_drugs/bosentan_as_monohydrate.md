@@ -8,7 +8,7 @@ indication_count: 8
 drugbank_id: DB00559
 monitor_inn: "Bosentan"
 predicted_indications: ["rheumatoid arthritis", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "pseudoxanthoma elasticum, forme fruste", "kyphoscoliotic heart disease", "elastoma", "gout", "hypertrichosis (disease)"]
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 description: "Bosentan As Monohydrate: predicted new indication Rheumatoid arthritis (evidence level L5). Approved use: Treatment of pulmonary arterial hypertension (PAH) to improve exercis…"
 ---
 
@@ -92,6 +92,21 @@ Currently no related clinical trials registered.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-bosentan_as_monohydrate-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Stayveer (EMA product number EMEA/H/C/002644), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Treatment of pulmonary arterial hypertension (PAH) to improve exercise capacity and symptoms in patients with WHO functional class III. Efficacy has been shown in:
+> - Primary (idiopathic and heritable) pulmonary arterial hypertension
+> - Pulmonary arterial hypertension secondary to scleroderma without significant interstitial pulmonary disease
+> - Pulmonary arterial hypertension associated with congenital systemic-to-pulmonary shunts and Eisenmenger’s physiology
+
+Source: [Stayveer — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/stayveer-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002644; product information updated 24/10/2024; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-bosentan_as_monohydrate-1 -->
+
 ## Safety Considerations
 
 Please refer to the SmPC for safety information.
@@ -113,11 +128,12 @@ No clinical trial or publication directly studies bosentan in rheumatoid arthrit
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tracleer (bosentan) prescribing information, Actelion Pharmaceuticals US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=749e42fb-2fe0-45dd-9268-b43bb3f4081c) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Stayveer added as a quotation | Added a sourced section | [Stayveer — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/stayveer-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

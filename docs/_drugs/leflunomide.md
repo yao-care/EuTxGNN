@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "Leflunomide"
 predicted_indications: ["brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Leflunomide: predicted new indication brachydactyly-syndactyly syndrome (evidence level L5). Approved use: Leflunomide is indicated for the treatment of adult patients with: ac…"
 ---
 
@@ -83,6 +83,20 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-leflunomide-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Arava (EMA product number EMEA/H/C/000235), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Leflunomide is indicated for the treatment of adult patients with:
+> • active rheumatoid arthritis as a "disease-modifying antirheumatic drug" (DMARD),
+> • active psoriatic arthritis.
+
+Source: [Arava — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/arava-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000235; product information updated 07/09/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-leflunomide-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction screening. Major-level examples include acarbose, hydrocortisone, pioglitazone, bupropion, triamcinolone, acetylsalicylic acid, dexamethasone, betamethasone, budesonide, chenodeoxycholic acid, clarithromycin, minocycline, oxandrolone, oxymetholone and naltrexone. Moderate-level examples include metronidazole, chlorpropamide and acetohexamide.
@@ -106,11 +120,12 @@ The prediction rests only on a model score, with no clinical trials, no publicat
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Arava (leflunomide) prescribing information, sanofi-aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=320f63f2-fac3-4aee-aff8-85724e00ef52) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Arava added as a quotation | Added a sourced section | [Arava — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/arava-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

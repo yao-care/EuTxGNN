@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "Aliskiren"
 predicted_indications: ["pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "malignant hypertensive renal disease", "Braddock syndrome", "chronic pulmonary heart disease", "cerebrovascular disorder"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Aliskiren: predicted new indication Pulmonary hypertension with unclear multifactorial mechanism (evidence level L5). Approved use: Treatment of essential hypertension"
 ---
 
@@ -98,6 +98,18 @@ Currently no related literature available for this predicted indication.
 
 <!-- review:end eu-lic-20261201s-aliskiren-1 -->
 
+<!-- review:begin eu-lsmpc-20261225-aliskiren-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Rasilez (EMA product number EMEA/H/C/000780), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Treatment of essential hypertension in adults.
+
+Source: [Rasilez — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/rasilez-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000780; product information updated 02/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-aliskiren-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen returned 100 records. The ones shown here are all rated Moderate, and the full list may be longer. Examples:
@@ -135,6 +147,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled records" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: aliskiren prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f3fd2503-25ef-4660-a29a-f62c491e28fb) |
 | 2026-12-01 | “a single-ingredient product with a valid status” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | "authorised in the EU for the treatment of essential hypertension." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Rasilez added as a quotation | Added a sourced section | [Rasilez — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/rasilez-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

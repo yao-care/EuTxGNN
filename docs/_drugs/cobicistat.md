@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 155
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Cobicistat: predicted new indication Simian immunodeficiency virus infection (evidence level L5). Approved use: Pharmacokinetic enhancer of atazanavir 300 mg or darunavir 800 mg onc…"
 monitor_inn: "Cobicistat"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
@@ -109,6 +109,20 @@ Currently no related literature available for simian immunodeficiency virus infe
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-cobicistat-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Tybost (EMA product number EMEA/H/C/002572), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Tybost is indicated as a pharmacokinetic enhancer of atazanavir 300 mg once daily or darunavir 800 mg once daily as part of antiretroviral combination therapy in human immunodeficiency virus-1 (HIV-1) infected adults and adolescents aged 12 years and older:
+> • weighing at least 35 kg co-administered with atazanavir or
+> • weighing at least 40 kg co-administered with darunavir.
+
+Source: [Tybost — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tybost-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002572; product information updated 14/02/2023; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-cobicistat-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified in the interaction database. Examples among those listed:
@@ -144,6 +158,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "This authorization is recorded as valid, and the drug is marketed in this country (1 valid licence of 1)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tybost (cobicistat) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3784c35c-e87f-410c-900b-8fd6313c6010) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Tybost added as a quotation | Added a sourced section | [Tybost — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tybost-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

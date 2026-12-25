@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 580
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Susoctocog Alfa: predicted new indication Primary release disorder of platelets (evidence level L5). Approved use: Treatment of bleeding episodes in patients with acquired haemophilia…"
 monitor_inn: "Susoctocog alfa"
 predicted_indications: ["primary release disorder of platelets", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "Scott syndrome", "bleeding diathesis due to a collagen receptor defect", "hemorrhagic disorder due to a constitutional thrombocytopenia", "congenital factor XIII deficiency", "adenosine deaminase deficiency"]
@@ -101,6 +101,19 @@ No literature is available for the top-ranked prediction.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-susoctocog_alfa-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Obizur (EMA product number EMEA/H/C/002792), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Treatment of bleeding episodes in patients with acquired haemophilia caused by antibodies to factor VIII.
+> OBIZUR is indicated in adults.
+
+Source: [Obizur — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/obizur-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002792; product information updated 21/11/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-susoctocog_alfa-1 -->
+
 ## Safety Considerations
 
 Please refer to the SmPC for safety information. No drug-interaction records were found in the data compiled for this report.
@@ -141,6 +154,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The only EU authorization is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Clarification of why the EU authorization was cancelled and whether any marketed supply remains" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL5315075 (susoctocog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL5315075) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Obizur added as a quotation | Added a sourced section | [Obizur — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/obizur-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

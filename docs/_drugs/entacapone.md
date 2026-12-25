@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 228
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-25
 description: "Entacapone: predicted new indication PLA2G6-associated neurodegeneration (evidence level L5). Approved use: Adjunct to standard levodopa/benserazide or levodopa/carbidopa in adu…"
 monitor_inn: "Entacapone"
 predicted_indications: ["PLA2G6-associated neurodegeneration", "Rasmussen subacute encephalitis", "myelitis", "paralysis agitans, juvenile, of Hunt", "transaldolase deficiency", "lethal infantile mitochondrial myopathy", "Lewy body dementia", "fructose-1,6-bisphosphatase deficiency", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "progressive supranuclear palsy-corticobasal syndrome"]
@@ -86,6 +86,18 @@ Currently no related literature available for PLA2G6-associated neurodegeneratio
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-entacapone-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Comtan (EMA product number EMEA/H/C/000171), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Entacapone is indicated as an adjunct to standard preparations of levodopa/benserazide or levodopa/carbidopa for use in adult patients with Parkinson’s disease and end-of-dose motor fluctuations, who cannot be stabilised on those combinations.
+
+Source: [Comtan — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/comtan-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000171; product information updated 07/05/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-entacapone-1 -->
+
 ## Safety Considerations
 
 - **Disease-level contraindication signals (knowledge graph, not label text)**: The TxGNN knowledge graph links entacapone to contraindications in several areas:
@@ -137,6 +149,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "of why the EU authorizations were cancelled and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | Removed: "All four EU authorizations are valid, and t" | Corrected (revised 2026-12-01; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: entacapone prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ee02a04a-4b42-4cfa-8d9d-b1459c0ee9fd) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Comtan added as a quotation | Added a sourced section | [Comtan — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/comtan-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

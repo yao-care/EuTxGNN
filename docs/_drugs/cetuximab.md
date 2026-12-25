@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Cetuximab"
 predicted_indications: ["chondroid hamartoma", "ductal or ductular proliferation", "non-seminomatous lesion", "bronchial adenomas/carcinoids childhood", "tumor of testis and paratestis", "odontogenic cyst", "thyroglossal duct cyst", "cystic neoplasm", "epiglottis neoplasm", "pre-malignant neoplasm"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Cetuximab: predicted new indication Chondroid hamartoma (evidence level L5). Approved use: EGFR-expressing, RAS wild-type metastatic colorectal cancer"
 ---
 
@@ -80,6 +80,19 @@ Currently no related literature available.
 
 The same authorisation also covers squamous cell cancer of the head and neck: in combination with radiation therapy for locally advanced disease, and with platinum-based chemotherapy for recurrent and/or metastatic disease.
 
+<!-- review:begin eu-lsmpc-20261225-cetuximab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Erbitux (EMA product number EMEA/H/C/000558), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Erbitux is indicated for the treatment of patients with epidermal growth factor receptor (EGFR)- expressing, RAS wild-type metastatic colorectal cancer
+> • in combination with irinotecan-based chemotherapy,
+
+Source: [Erbitux — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/erbitux-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000558; product information updated 15/07/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-cetuximab-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -117,11 +130,12 @@ The prediction for chondroid hamartoma has no supporting trials or publications,
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Erbitux (cetuximab) prescribing information, ImClone LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bc6397e-4bd8-4d37-a007-a327e4da34d9) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Erbitux added as a quotation | Added a sourced section | [Erbitux — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/erbitux-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

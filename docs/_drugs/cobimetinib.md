@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 156
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Cobimetinib: predicted new indication Amyotrophic lateral sclerosis (evidence level L5). Approved use: Use in combination with vemurafenib for adult patients with unresecta…"
 monitor_inn: "cobimetinib"
 predicted_indications: ["amyotrophic lateral sclerosis", "bilateral parasagittal parieto-occipital polymicrogyria", "axial spondylometaphyseal dysplasia", "Mills syndrome", "lower motor neuron syndrome with late-adult onset", "trichomegaly-retina pigmentary degeneration-dwarfism syndrome", "lethal arthrogryposis-anterior horn cell disease syndrome", "amyotrohpic lateral sclerosis type 22", "monomelic amyotrophy"]
@@ -94,6 +94,18 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-cobimetinib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Cotellic (EMA product number EMEA/H/C/003960), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Cotellic is indicated for use in combination with vemurafenib for the treatment of adult patients with unresectable or metastatic melanoma with a BRAF V600 mutation (see sections 4.4 and 5.1).
+
+Source: [Cotellic — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cotellic-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/003960; product information updated 24/06/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-cobimetinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -160,6 +172,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The only EU authorization has been cancelled, and brain penetration and the toxicity profile raise concerns for a chronic neurodegenerative " | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "of the cancelled EU authorization status and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cotellic (cobimetinib) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c387579e-cee0-4334-bd1e-73f93ac1bde6) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Cotellic added as a quotation | Added a sourced section | [Cotellic — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cotellic-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

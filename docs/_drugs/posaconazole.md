@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 494
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Posaconazole"
 predicted_indications: ["pneumocystosis"]
 description: "Posaconazole: predicted new indication Pneumocystosis (evidence level L5). Approved use: Noxafil gastro-resistant tablets are indicated for use in the treatme…"
@@ -98,6 +98,23 @@ Other predictions in the top 10 are similarly weak:
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-posaconazole-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Noxafil (EMA product number EMEA/H/C/000610), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Noxafil oral suspension is indicated for use in the treatment of the following fungal infections in adults (see section 5.1):
+> - Invasive aspergillosis in patients with disease that is refractory to amphotericin B or itraconazole or in patients who are intolerant of these medicinal products;
+> - Fusariosis in patients with disease that is refractory to amphotericin B or in patients who are intolerant of amphotericin B;
+> - Chromoblastomycosis and mycetoma in patients with disease that is refractory to itraconazole or in patients who are intolerant of itraconazole;
+> - Coccidioidomycosis in patients with disease that is refractory to amphotericin B, itraconazole or fluconazole or in patients who are intolerant of these medicinal products;
+> - Oropharyngeal candidiasis: as first-line therapy in patients who have severe disease or are immunocompromised, in whom response to topical therapy is expected to be poor.
+
+Source: [Noxafil — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/noxafil-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000610; product information updated 01/07/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-posaconazole-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions** (100 interactions recorded; examples of the main ones):
@@ -140,6 +157,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "All three authorizations are valid, so posaconazole is currently marketed with valid authorization in the data compiled for this report" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | Removed: "with 3 of 3 licences valid" | Corrected (revised 2026-12-01; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Noxafil (posaconazole) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b073b082-7b57-4423-8c06-4fd4263d6f84) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Noxafil added as a quotation | Added a sourced section | [Noxafil — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/noxafil-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

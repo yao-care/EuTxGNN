@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 488
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Pirfenidone: predicted new indication Extracutaneous mastocytoma (evidence level L5). Approved use: Idiopathic pulmonary fibrosis (IPF) in adults (mild to moderate IPF f…"
 monitor_inn: "Pirfenidone"
 predicted_indications: ["extracutaneous mastocytoma", "dermatofibrosarcoma protuberans", "aggressive systemic mastocytosis", "heart fibrosarcoma", "conventional fibrosarcoma", "autosomal recessive familial Mediterranean fever", "kidney fibrosarcoma", "hepatic infarction", "fibroblastic neoplasm", "low grade fibromyxoid sarcoma"]
@@ -91,6 +91,18 @@ No literature is available for extracutaneous mastocytoma. For reference, the ta
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-pirfenidone-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Esbriet (EMA product number EMEA/H/C/002154), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Esbriet is indicated in adults for the treatment of idiopathic pulmonary fibrosis (IPF).
+
+Source: [Esbriet — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/esbriet-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002154; product information updated 10/07/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-pirfenidone-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in total. The 20 listed in the data compiled for this report are all rated Moderate, including bupropion, omeprazole, esomeprazole, lansoprazole, cimetidine, eliglustat, obeticholic acid, oxandrolone, naltrexone, miconazole, nitisinone, glycerol phenylbutyrate, rolapitant, deferasirox, ticlopidine, lumefantrine, disulfiram, primaquine, thiabendazole and ivacaftor.
@@ -136,6 +148,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Esbriet (pirfenidone) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e8c3537-36d7-4de5-9b5c-7a624b9a9e6e) |
 | 2026-12-01 | “marketed and all 3 authorisations valid” → pointer | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | “marketed, all three valid (3 of 3), and case reports …” → case reports call for caution | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Esbriet added as a quotation | Added a sourced section | [Esbriet — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/esbriet-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

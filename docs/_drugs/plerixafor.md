@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 490
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Plerixafor"
 predicted_indications: ["CMM7", "pediatric leptomeningeal melanoma", "epithelioid cell uveal melanoma", "bronchitis", "vulvar melanoma (disease)", "myeloid leukemia"]
 description: "Plerixafor: predicted new indication CMM7 (evidence level L5). Approved use: Mozobil is indicated in combination with granulocyte-colony-stimulati…"
@@ -110,6 +110,19 @@ For reference, key publications for myeloid leukemia (10 of 20 listed):
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-plerixafor-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Mozobil (EMA product number EMEA/H/C/001030), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Adult patients
+> Mozobil is indicated in combination with granulocyte-colony stimulating factor (G-CSF) to enhance mobilisation of haematopoietic stem cells to the peripheral blood for collection and subsequent autologous transplantation in adult patients with lymphoma or multiple myeloma whose cells mobilise poorly (see section 4.2).
+
+Source: [Mozobil — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/mozobil-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/001030; product information updated 31/07/2024; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-plerixafor-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -145,11 +158,12 @@ The myeloid leukemia direction has more support (L2, early-phase trials) and cou
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Mozobil (plerixafor) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0ed08d2b-5051-46b2-aa37-1d6275bf9003) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Mozobil added as a quotation | Added a sourced section | [Mozobil — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/mozobil-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

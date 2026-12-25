@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Lomitapide"
 predicted_indications: ["marcothrombocytopenia with mitral valve insufficiency", "hereditary thrombocytopenia with normal platelets", "dense granule disease", "transient neonatal thrombocytopenia", "thrombocytopenia", "primary release disorder of platelets", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "platelet storage pool deficiency"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Lomitapide: predicted new indication marcothrombocytopenia with mitral valve insufficiency (evidence level L5). Approved use: Lojuxta is indicated as an adjunct to a low?fat diet and other lipid?…"
 ---
 
@@ -77,6 +77,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-lomitapide-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Lojuxta (EMA product number EMEA/H/C/002578), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Lojuxta is indicated as an adjunct to a low-fat diet and other lipid-lowering medicinal products with or without low density lipoprotein (LDL) apheresis for the treatment of adult and paediatric patients aged 5 years and older with homozygous familial hypercholesterolaemia (HoFH).
+> Genetic confirmation of HoFH should be obtained whenever possible. Other forms of primary hyperlipoproteinemia and secondary causes of hypercholesterolaemia (e.g. nephrotic syndrome, hypothyroidism) must be excluded.
+
+Source: [Lojuxta — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/lojuxta-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002578; product information updated 25/06/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-lomitapide-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interacting drugs are recorded. Major-level interactions in the data include acarbose, doxycycline, pioglitazone, bupropion, aprepitant, tetracycline, chenodeoxycholic acid, clarithromycin, minocycline, naltrexone, oxandrolone and oxymetholone. Moderate-level interactions include ranitidine, loperamide, budesonide, cimetidine, saxagliptin, eliglustat and linagliptin.
@@ -100,11 +113,12 @@ The prediction has no supporting clinical trials or publications and no identifi
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Juxtapid (lomitapide mesylate) prescribing information, Chiesi USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=61a0be9d-ee58-43e0-b5cb-141011835081) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Lojuxta added as a quotation | Added a sourced section | [Lojuxta — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/lojuxta-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

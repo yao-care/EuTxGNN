@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 572
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Sorafenib"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "female breast carcinoma", "renal pelvis carcinoma", "vulva sarcoma", "dermatofibrosarcoma protuberans"]
 description: "Sorafenib: predicted new indication Liposarcoma (evidence level L5). Approved use: Hepatocellular carcinoma Nexavar is indicated for the treatment of he…"
@@ -107,6 +107,19 @@ The high TxGNN score fits this mechanistic plausibility, but it is a model outpu
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-sorafenib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Nexavar (EMA product number EMEA/H/C/000690), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Hepatocellular carcinoma
+> Nexavar is indicated for the treatment of hepatocellular carcinoma (see section 5.1).
+
+Source: [Nexavar — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/nexavar-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000690; product information updated 28/03/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-sorafenib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -151,6 +164,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data were not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nexavar (sorafenib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b50667e4-5ebc-4968-a646-d605058dbef0) |
 | 2026-12-01 | "that is already marketed in the European Union as an anticancer drug." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Nexavar added as a quotation | Added a sourced section | [Nexavar — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/nexavar-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

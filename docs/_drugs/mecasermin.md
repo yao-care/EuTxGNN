@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Mecasermin"
 predicted_indications: ["monosomy X", "Wolman disease with hypolipoproteinemia and acanthocytosis", "esophageal varices with bleeding", "esophageal varices without bleeding"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Mecasermin: predicted new indication monosomy X (evidence level L5). Approved use: For the long-term treatment of growth failure in children and adolesc…"
 ---
 
@@ -79,6 +79,23 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-mecasermin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Increlex (EMA product number EMEA/H/C/000704), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> For the long-term treatment of growth failure in children and adolescents from 2 to 18 years with confirmed severe primary insulin-like growth factor-1 deficiency (Primary IGFD).
+> Severe Primary IGFD is defined by:
+> • height standard deviation score ≤ –3.0 and
+> • basal IGF-1 levels below the 2.5th percentile for age and gender and
+> • GH sufficiency.
+> • Exclusion of secondary forms of IGF-1 deficiency, such as malnutrition, hypopituitarism, hypothyroidism, or chronic treatment with pharmacologic doses of anti-inflammatory steroids.
+
+Source: [Increlex — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/increlex-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000704; product information updated 08/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-mecasermin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 24 interactions were recorded, all rated Moderate. The 20 listed in the data compiled for this report are glucose-lowering agents, which suggests an additive risk of hypoglycaemia:
@@ -105,11 +122,12 @@ The prediction rests on a model score alone, with no trials or publications on m
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Increlex (mecasermin) prescribing information, Eton Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d5b2b0e1-c523-468d-9a0b-4ae4e4a8dbce) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Increlex added as a quotation | Added a sourced section | [Increlex — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/increlex-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

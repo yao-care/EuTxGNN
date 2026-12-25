@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Desloratadine"
 predicted_indications: ["nasal cavity disease", "recalcitrant atopic dermatitis", "IgE responsiveness, atopic", "rosacea conjunctivitis"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Desloratadine: predicted new indication nasal cavity disease (evidence level L5). Approved use: Desloratadine ratiopharm is indicated in adults for the relief of sym…"
 ---
 
@@ -98,6 +98,20 @@ Both publications are animal studies. Neither directly studies desloratadine in 
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-desloratadine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Aerius (EMA product number EMEA/H/C/000313), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Aerius is indicated in adults and adolescents aged 12 years and older for the relief of symptoms associated with:
+> - allergic rhinitis (see section 5.1)
+> - urticaria (see section 5.1)
+
+Source: [Aerius — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/aerius-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000313; product information updated 19/03/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-desloratadine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen returned 100 records, all of unknown severity level. Examples include calcitriol, phentermine, pantoprazole, doxycycline, morphine, metformin, omeprazole, cimetidine, simvastatin and epinephrine. Their clinical significance has not been graded.
@@ -127,6 +141,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Desloratadine Oral Solution (desloratadine) prescribing information, INA Pharmaceutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=41d5e0d4-6188-847b-e063-6294a90a2e2f) |
 | 2026-12-01 | "licensed in the EU for allergy-related conditions." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Aerius added as a quotation | Added a sourced section | [Aerius — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/aerius-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

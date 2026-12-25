@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 352
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Laronidase"
 predicted_indications: ["Sanfilippo syndrome"]
 description: "Laronidase: predicted new indication Sanfilippo syndrome (evidence level L5). Approved use: Aldurazyme is indicated for long-term enzyme replacement therapy in p…"
@@ -96,6 +96,18 @@ Currently no related clinical trials registered.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-laronidase-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Aldurazyme (EMA product number EMEA/H/C/000477), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Aldurazyme is indicated for long-term enzyme replacement therapy in patients with a confirmed diagnosis of Mucopolysaccharidosis I (MPS I; α-L-iduronidase deficiency) to treat the non- neurological manifestations of the disease (see section 5.1).
+
+Source: [Aldurazyme — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/aldurazyme-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000477; product information updated 06/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-laronidase-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: Two minor interactions were recorded, with chloroquine and procaine.
@@ -134,6 +146,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "Bone penetration of intravenous enzyme replacement is also known to be limited, and the only EU authorization is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aldurazyme (laronidase) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a80ac249-cae4-41f3-88bb-344088b20e60) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Aldurazyme added as a quotation | Added a sourced section | [Aldurazyme — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/aldurazyme-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

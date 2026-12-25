@@ -8,7 +8,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "Fentanyl"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "Tourette syndrome"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Fentanyl: predicted new indication nephrogenic syndrome of inappropriate antidiuresis (evidence level L5). Approved use: Instanyl is indicated for the management of breakthrough pain in adul…"
 ---
 
@@ -82,6 +82,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-fentanyl-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Effentora (EMA product number EMEA/H/C/000833), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Effentora is indicated for the treatment of breakthrough pain (BTP) in adults with cancer who are already receiving maintenance opioid therapy for chronic cancer pain.
+> BTP is a transitory exacerbation of pain that occurs on a background of otherwise controlled persistent pain.
+
+Source: [Effentora — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/effentora-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000833; product information updated 19/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-fentanyl-1 -->
+
 ## Cytotoxicity
 
 Fentanyl is an opioid analgesic, not an antineoplastic agent, so no cytotoxicity assessment applies.
@@ -110,11 +123,12 @@ The prediction rests on a model score alone. No trials or publications address n
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: fentanyl citrate prescribing information, Phlow Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=58dcd3f7-e3d8-4929-a186-8f680a51ff11) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Effentora added as a quotation | Added a sourced section | [Effentora — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/effentora-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

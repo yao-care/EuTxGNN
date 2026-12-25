@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 541
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Rufinamide"
 predicted_indications: ["perioral myoclonia with absences"]
 description: "Rufinamide: predicted new indication Perioral myoclonia with absences (evidence level L5). Approved use: Inovelon is indicated as adjunctive therapy in the treatment of seizu…"
@@ -80,6 +80,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-rufinamide-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Inovelon (EMA product number EMEA/H/C/000660), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Inovelon is indicated as adjunctive therapy in the treatment of seizures associated with Lennox-Gastaut syndrome (LGS) in patients 1 year of age and older.
+
+Source: [Inovelon — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/inovelon-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000660; product information updated 15/04/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-rufinamide-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from drug-disease links in the TxGNN knowledge graph, not from label text): liver failure, liver disease, gallbladder disease, leukopenia, anxiety disorder, neurotic disorder, dysthymic disorder.
@@ -121,6 +133,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The only EU authorisation is also cancelled, which may limit practical availability" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Banzel (rufinamide) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a3fa925-1abd-458a-bd57-4ae780a1ef2d) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Inovelon added as a quotation | Added a sourced section | [Inovelon — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/inovelon-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

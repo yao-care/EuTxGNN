@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 550
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Sebelipase alfa"
 predicted_indications: ["Scheie syndrome", "Hurler syndrome", "growth hormone insensitivity syndrome with immune dysregulation 2, autosomal dominant", "Gaucher disease", "lysosomal storage disease with skeletal involvement", "autosomal ichthyosis syndrome with fatal disease course", "Tay-Sachs disease", "benign neoplasm of adrenal gland"]
 description: "Sebelipase Alfa: predicted new indication Scheie syndrome (evidence level L5). Approved use: Kanuma is indicated for long-term enzyme replacement therapy (ERT) in…"
@@ -79,6 +79,18 @@ Currently no related literature available for Scheie syndrome.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-sebelipase_alfa-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Kanuma (EMA product number EMEA/H/C/004004), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> KANUMA is indicated for long-term enzyme replacement therapy (ERT) in patients of all ages with lysosomal acid lipase (LAL) deficiency.
+
+Source: [Kanuma — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/kanuma-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004004; product information updated 24/03/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-sebelipase_alfa-1 -->
+
 ## Safety Considerations
 
 Please refer to the SmPC for safety information.
@@ -100,11 +112,12 @@ The prediction rests on model output alone. Sebelipase alfa replaces a different
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3039537 (sebelipase alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3039537) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Kanuma added as a quotation | Added a sourced section | [Kanuma — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/kanuma-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

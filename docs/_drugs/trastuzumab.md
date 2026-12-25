@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 635
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Trastuzumab"
 predicted_indications: ["malignant cutaneous granular cell skin tumor", "ectomesenchymoma", "human herpesvirus 8-related tumor", "middle ear neuroendocrine tumor", "kidney pelvis sarcomatoid transitional cell carcinoma", "prostatic urethra urothelial carcinoma"]
 description: "Trastuzumab: predicted new indication Malignant cutaneous granular cell skin tumor (evidence level L5). Approved use: Metastatic breast cancer (MBC) For the treatment of adult patients wi…"
@@ -135,6 +135,22 @@ Five further authorizations are on record: Tuznue, Herwenda, Zercepac, Ogivri an
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-trastuzumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Dazublys (EMA product number EMEA/H/C/006219), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Breast cancer
+> Metastatic breast cancer
+> Dazublys is indicated for the treatment of adult patients with HER2-positive metastatic breast cancer (MBC):
+> - as monotherapy for the treatment of those patients who have received at least two chemotherapy regimens for their metastatic disease. Prior chemotherapy must have included at least an anthracycline and a taxane unless patients are unsuitable for these treatments. Hormone receptor- positive patients must also have failed hormonal therapy unless patients are unsuitable for these treatments.
+> - in combination with paclitaxel for the treatment of those patients who have not received chemotherapy for their metastatic disease and for whom an anthracycline is not suitable.
+
+Source: [Dazublys — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/dazublys-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/006219; product information updated 29/06/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-trastuzumab-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -179,6 +195,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism-of-action data were not available in the drug record, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ogivri (trastuzumab-dkst) prescribing information, Biocon Biologics Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6465b44-a6dd-f99c-d009-6851cf05169c) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Dazublys added as a quotation | Added a sourced section | [Dazublys — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/dazublys-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

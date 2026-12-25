@@ -8,7 +8,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "Buprenorphine"
 predicted_indications: ["acute intermittent porphyria", "lingual-facial-buccal dyskinesia", "chronic tic disorder", "continuous spikes and waves during sleep", "benign shuddering attacks", "extrapyramidal and movement disease"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Buprenorphine: predicted new indication acute intermittent porphyria (evidence level L5). Approved use: Treatment of opioid dependence within a framework of medical…"
 ---
 
@@ -86,6 +86,18 @@ Currently no related clinical trials registered.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-buprenorphine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Buprenorphine Neuraxpharm (EMA product number EMEA/H/C/006188), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Substitution treatment of opioid drug dependence, within a comprehensive therapeutic monitoring framework of medical, social and psychological treatment.
+
+Source: [Buprenorphine Neuraxpharm — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/buprenorphine-neuraxpharm-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/006188; product information updated 16/05/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-buprenorphine-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-type relations in the data (not label text)**: Conditions flagged include long QT syndrome and torsades de pointes, respiratory failure, chronic obstructive pulmonary disease, liver disease, paralytic ileus and intestinal obstruction, adrenocortical insufficiency, hypothyroidism, benign prostatic hyperplasia, intracranial hypertension, and orthostatic hypotension. These need confirmation against the SmPC.
@@ -110,11 +122,12 @@ The prediction has a high model score but no clinical trials and only a single c
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sublocade (buprenorphine) prescribing information, Indivior Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6189fb21-9432-45f8-8481-0bfaf3ccde95) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Buprenorphine Neuraxpharm added as a quotation | Added a sourced section | [Buprenorphine Neuraxpharm — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/buprenorphine-neuraxpharm-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

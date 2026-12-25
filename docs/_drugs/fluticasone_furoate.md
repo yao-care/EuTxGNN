@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 268
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Fluticasone Furoate: predicted new indication Atopic eczema (evidence level L5). Approved use: Treatment of the symptoms of allergic rhinitis in adults…"
 monitor_inn: "Fluticasone furoate"
 predicted_indications: ["atopic eczema", "bronchitis", "2-hydroxyethyl methacrylate sensitization", "dermatitis, atopic", "contact dermatitis", "occupational dermatitis", "phototoxic dermatitis"]
@@ -90,6 +90,19 @@ Currently no related clinical trials registered for atopic eczema.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-fluticasone_furoate-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Avamys (EMA product number EMEA/H/C/000770), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Avamys is indicated in adults, adolescents and children (6 years and over)
+> Avamys is indicated for the treatment of the symptoms of allergic rhinitis.
+
+Source: [Avamys — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/avamys-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000770; product information updated 27/06/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-fluticasone_furoate-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals from the knowledge graph** (drug-disease contraindication edges, not label text): measles, herpes simplex virus keratitis, varicella zoster infection, fungal infectious disease, dermatophytosis, pulmonary tuberculosis, parasitic infection, infectious disease, adrenocortical insufficiency, Addison disease, adrenal gland hyperfunction, Cushing syndrome, ocular hypertension, glaucoma, and several upper and lower respiratory tract, nasal cavity and paranasal sinus diseases.
@@ -136,6 +149,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The only EU authorization is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Verification of current product availability, since the only EU authorization is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Fluticasone Furoate Ellipta (fluticasone furoate) prescribing information, Prasco Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d3e797fc-2636-49a0-b89e-5246b18ee440) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Avamys added as a quotation | Added a sourced section | [Avamys — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/avamys-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

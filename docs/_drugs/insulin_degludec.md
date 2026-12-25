@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "Insulin degludec"
 predicted_indications: ["autoimmune oophoritis", "opsismodysplasia", "thiamine-responsive dysfunction syndrome", "classic stiff person syndrome", "focal stiff limb syndrome"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Insulin Degludec: predicted new indication autoimmune oophoritis (evidence level L5). Approved use: Treatment of diabetes mellitus in adults"
 ---
 
@@ -86,6 +86,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-insulin_degludec-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Tresiba (EMA product number EMEA/H/C/002498), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Treatment of diabetes mellitus in adults, adolescents and children from the age of 1 year.
+
+Source: [Tresiba — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tresiba-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002498; product information updated 27/06/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-insulin_degludec-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screening returned 100 interacting drugs. Most of those listed are of moderate severity, and a few are minor. Examples:
@@ -117,6 +129,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tresiba (insulin degludec) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8ccd2f4-6ba9-4839-87f8-4742dc9b1c17) |
 | 2026-12-01 | "that is marketed in the European Union." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Tresiba added as a quotation | Added a sourced section | [Tresiba — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tresiba-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

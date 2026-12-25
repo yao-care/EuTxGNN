@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 282
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Gilteritinib: predicted new indication Bulbar polio (evidence level L5). Approved use: Monotherapy for adults with relapsed or refractory AML with a FLT3 mu…"
 monitor_inn: "Gilteritinib"
 predicted_indications: ["bulbar polio"]
@@ -89,6 +89,18 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-gilteritinib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Xospata (EMA product number EMEA/H/C/004752), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Xospata is indicated as monotherapy for the treatment of adult patients who have relapsed or refractory acute myeloid leukaemia (AML) with a FLT3 mutation (see sections 4.2 and 5.1).
+
+Source: [Xospata — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/xospata-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004752; product information updated 16/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-gilteritinib-1 -->
+
 ## Cytotoxicity
 
 Gilteritinib is an antineoplastic drug, indicated for AML.
@@ -150,6 +162,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The only EU authorization has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "given the cancelled authorization" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xospata (gilteritinib) prescribing information, Astellas Pharma US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b5ff59aa-9c0d-49a8-9053-1f179b482383) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Xospata added as a quotation | Added a sourced section | [Xospata — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/xospata-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

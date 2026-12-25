@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 666
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Vestronidase Alfa: predicted new indication Scheie syndrome (evidence level L5). Approved use: Treatment of non-neurological manifestations of Mucopolysaccharidosis…"
 monitor_inn: "Vestronidase alfa"
 predicted_indications: ["Scheie syndrome", "Hurler syndrome", "Sanfilippo syndrome", "camptodactyly, myopia, and fibrosis of the medial rectus muscle of eye", "ptosis-vocal cord paralysis syndrome", "ptosis-strabismus-ectopic pupils syndrome", "ptosis-upper ocular movement limitation-absence of lacrimal punctum syndrome", "congenital Horner syndrome (disease)"]
@@ -79,6 +79,18 @@ Currently no related literature available for Scheie syndrome.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-vestronidase_alfa-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Mepsevii (EMA product number EMEA/H/C/004438), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Mepsevii is indicated for the treatment of non-neurological manifestations of Mucopolysaccharidosis VII (MPS VII; Sly syndrome).
+
+Source: [Mepsevii — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/mepsevii-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004438; product information updated 08/07/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-vestronidase_alfa-1 -->
+
 ## Safety Considerations
 
 Please refer to the SmPC for safety information.
@@ -120,6 +132,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The only EU authorization has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "since the EU authorization is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Mepsevii (vestronidase alfa) prescribing information, Ultragenyx Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=925d4e21-fd98-474d-a34d-a0b3558ed750) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Mepsevii added as a quotation | Added a sourced section | [Mepsevii — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/mepsevii-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

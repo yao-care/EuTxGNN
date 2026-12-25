@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Tecovirimat"
 predicted_indications: ["hordeolum", "vibrio infectious disease", "Klebsiella infectious disease", "noma", "coinfection", "escherichia coli infection", "hookworm infectious disease", "mumps infectious disease", "polyomavirus infectious disease", "Proteus infectious disease"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Tecovirimat: predicted new indication Hordeolum (evidence level L5). Approved use: Smallpox…"
 ---
 
@@ -105,6 +105,19 @@ These do not address hordeolum.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-tecovirimat-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Tecovirimat SIGA (EMA product number EMEA/H/C/005248), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Tecovirimat SIGA is indicated for the treatment of the following viral infections in adults and children with body weight at least 13 kg:
+> o Smallpox o Cowpox
+
+Source: [Tecovirimat SIGA — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tecovirimat-siga-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005248; product information updated 17/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-tecovirimat-1 -->
+
 ## Safety Considerations
 
 Please refer to the SmPC for safety information.
@@ -134,6 +147,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1257073 (tecovirimat): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257073) |
 | 2026-12-01 | "an antiviral licensed in the EU for" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Tecovirimat SIGA added as a quotation | Added a sourced section | [Tecovirimat SIGA — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tecovirimat-siga-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 516
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Remdesivir"
 predicted_indications: ["multiple endocrine neoplasia", "HIV infectious disease", "feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "homozygous familial hypercholesterolemia"]
 description: "Remdesivir: predicted new indication Multiple endocrine neoplasia (evidence level L5). Approved use: Veklury is indicated for the treatment of coronavirus disease 2019 (C…"
@@ -92,6 +92,20 @@ Currently no related literature available for multiple endocrine neoplasia.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-remdesivir-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Veklury (EMA product number EMEA/H/C/005622), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Veklury is indicated for the treatment of coronavirus disease 2019 (COVID-19) in adults and paediatric patients (at least 4 weeks of age and weighing at least 3 kg):
+> • with pneumonia requiring supplemental oxygen (low- or high-flow oxygen or other non- invasive ventilation at start of treatment)
+> • who do not require supplemental oxygen and who are at increased risk of progressing to severe COVID-19 (see section 5.1)
+
+Source: [Veklury — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/veklury-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005622; product information updated 01/12/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-remdesivir-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screening returned 100 interactions in total. The 20 shown are all rated Moderate, including:
@@ -134,6 +148,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "There are no clinical trials or publications, no plausible mechanism links an antiviral polymerase inhibitor to a hereditary endocrine tumou" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Veklury (remdesivir) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0978fa8-53ff-4ca2-82a7-567fd3e958ca) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Veklury added as a quotation | Added a sourced section | [Veklury — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/veklury-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

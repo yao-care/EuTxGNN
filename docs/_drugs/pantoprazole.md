@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 465
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Pantoprazole"
 predicted_indications: ["duodenal obstruction"]
 description: "Pantoprazole: predicted new indication Duodenal obstruction (evidence level L5). Approved use: Short-term treatment of reflux symptoms (e.g. heartburn…"
@@ -112,6 +112,18 @@ Most retrieved publications are reviews or comparisons among PPIs. Direct random
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-pantoprazole-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Controloc Control (EMA product number EMEA/H/C/001097), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> CONTROLOC Control is indicated for short-term treatment of reflux symptoms (e.g. heartburn, acid regurgitation) in adults.
+
+Source: [Controloc Control — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/controloc-control-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/001097; product information updated 25/05/2023; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-pantoprazole-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from drug-disease relationships in the TxGNN knowledge graph, not from label text): osteoporosis, postmenopausal osteoporosis, bone fracture, and pernicious anemia. These are consistent with known concerns about long-term acid suppression (reduced calcium and vitamin B12 absorption) and should be verified against the SmPC.
@@ -167,6 +179,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "since the EU centrally authorized licences are all cancelled (national authorizations should be checked)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "that all three EU centrally authorized products are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data was not available in the structured drug record, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Protonix I.V. (pantoprazole sodium) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3cde88e6-28f2-4cbe-8c3f-770b05cc0e1b) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Controloc Control added as a quotation | Added a sourced section | [Controloc Control — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/controloc-control-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

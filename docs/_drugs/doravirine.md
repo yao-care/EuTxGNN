@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 197
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Doravirine: predicted new indication Simian immunodeficiency virus infection (evidence level L5). Approved use: HIV-1 infection in adults and adolescents aged 12 years and older wei…"
 monitor_inn: "Doravirine"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
@@ -86,6 +86,18 @@ Currently no related clinical trials registered.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-doravirine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Pifeltro (EMA product number EMEA/H/C/004747), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Pifeltro is indicated, in combination with other antiretroviral medicinal products, for the treatment of adults, and adolescents aged 12 years and older weighing at least 35 kg infected with human immunodeficiency virus type 1 (HIV-1) without past or present evidence of resistance to the non- nucleoside reverse transcriptase inhibitors (NNRTI) class (see sections 4.4 and 5.1).
+
+Source: [Pifeltro — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/pifeltro-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004747; product information updated 19/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-doravirine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 59 interactions were identified in the interaction databases. Examples include:
@@ -125,6 +137,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "In addition, the only EU authorization on record is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pifeltro (doravirine) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ff06e5cc-f47a-4779-816b-0e5b13e88a25) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Pifeltro added as a quotation | Added a sourced section | [Pifeltro — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/pifeltro-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

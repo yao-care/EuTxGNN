@@ -5,7 +5,7 @@ parent: Medium Evidence (L3-L4)
 nav_order: 522
 evidence_level: L4
 indication_count: 3
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Rilpivirine: predicted new indication Simian immunodeficiency virus infection (evidence level L4). Approved use: HIV-1 infection…"
 monitor_inn: "Rilpivirine"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
@@ -91,6 +91,19 @@ Currently no related clinical trials registered.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-rilpivirine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Edurant (EMA product number EMEA/H/C/002264), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> EDURANT, in combination with other antiretroviral medicinal products, is indicated for the treatment of human immunodeficiency virus type 1 (HIV-1) infection in adults and paediatric patients weighing at least 25 kg without known mutations associated with resistance to the non-nucleoside reverse transcriptase inhibitor (NNRTI) class, and with a viral load ≤ 100,000 HIV-1 RNA copies/ml (see sections 4.4 and 5.1).
+> Genotypic resistance testing should guide the use of EDURANT (see sections 4.4 and 5.1).
+
+Source: [Edurant — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/edurant-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002264; product information updated 11/04/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-rilpivirine-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from drug-disease links in the TxGNN knowledge graph, not label text): long QT syndrome, familial long QT syndrome, torsades de pointes, liver failure, liver disease, fatty liver disease, non-alcoholic steatohepatitis, kidney disease, chronic hepatitis B virus infection, gallbladder disease, lactic acidosis, Fanconi renotubular syndrome, hypophosphatemia, osteomalacia, rickets, obesity disorder, monogenic obesity, pyoureter and obsolete pathologic fracture. Some of these (for example renal, bone and lactic acidosis signals) may reflect other antiretrovirals and should be verified against the label.
@@ -128,6 +141,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "Both EU authorizations are cancelled, and o" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Edurant (rilpivirine hydrochloride) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=03880372-2c68-45c6-a53a-f420c49541d6) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Edurant added as a quotation | Added a sourced section | [Edurant — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/edurant-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

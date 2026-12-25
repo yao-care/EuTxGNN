@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 353
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Larotrectinib: predicted new indication Multiple endocrine neoplasia (evidence level L5). Approved use: Solid tumours with an NTRK gene fusion that are locally advanced…"
 monitor_inn: "Larotrectinib"
 predicted_indications: ["multiple endocrine neoplasia", "HER2 positive breast carcinoma"]
@@ -84,6 +84,19 @@ Any benefit would probably be limited to the rare tumours in these patients that
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-larotrectinib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Vitrakvi (EMA product number EMEA/H/C/004919), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> VITRAKVI as monotherapy is indicated for the treatment of adult and paediatric patients with solid tumours that display a Neurotrophic Tyrosine Receptor Kinase (NTRK) gene fusion,
+> - who have a disease that is locally advanced, metastatic or where surgical resection is likely to result in severe morbidity, and
+
+Source: [Vitrakvi — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/vitrakvi-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004919; product information updated 04/08/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-larotrectinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -138,6 +151,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "Clarification of the EU regulatory status, since the only authorization is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "The EU authorization is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vitrakvi (larotrectinib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c8ca614-58b2-4aa4-83d3-0387a8f782fd) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Vitrakvi added as a quotation | Added a sourced section | [Vitrakvi — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/vitrakvi-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 492
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Pomalidomide: known uses and market status in the European Union; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -85,6 +85,19 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Pomalidomide
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-pomalidomide-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Imnovid (previously Pomalidomide Celgene) (EMA product number EMEA/H/C/002682), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Imnovid in combination with bortezomib and dexamethasone is indicated in the treatment of adult patients with multiple myeloma who have received at least one prior treatment regimen including lenalidomide.
+> Imnovid in combination with dexamethasone is indicated in the treatment of adult patients with relapsed and refractory multiple myeloma who have received at least two prior treatment regimens, including both lenalidomide and bortezomib, and have demonstrated disease progression on the last therapy.
+
+Source: [Imnovid (previously Pomalidomide Celgene) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/imnovid-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002682; product information updated 20/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-pomalidomide-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -102,6 +115,18 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Pomalidomide
   - **Moderate**: clarithromycin, obeticholic acid, metronidazole, tinidazole, secnidazole, rosuvastatin, simvastatin, cobicistat, palifermin, strontium chloride Sr-89, fostamatinib, chloroquine, disulfiram.
 
 Please refer to the SmPC for warnings and contraindications.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Imnovid (previously Pomalidomide Celgene) added as a quotation | Added a sourced section | [Imnovid (previously Pomalidomide Celgene) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/imnovid-epar-product-information_en.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

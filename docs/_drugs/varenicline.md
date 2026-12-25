@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 658
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Varenicline: predicted new indication Migraine disorder (evidence level L5). Approved use: Smoking cessation in adults"
 monitor_inn: "Varenicline"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "congenital hypotrichosis milia", "hypotrichosis simplex of the scalp", "diffuse alopecia areata", "alopecia", "open-angle glaucoma", "primary hereditary glaucoma", "headache disorder", "pulmonary hypertension"]
@@ -83,6 +83,18 @@ Currently no related clinical trials registered.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-varenicline-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Champix (EMA product number EMEA/H/C/000699), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> CHAMPIX is indicated for smoking cessation in adults.
+
+Source: [Champix — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/champix-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000699; product information updated 11/09/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-varenicline-1 -->
+
 ## Safety Considerations
 
 - **Possible contraindication signals from the knowledge graph** (drug-disease links in the TxGNN knowledge graph, not taken from product label text): anxiety disorder, neurotic disorder, dysthymic disorder, bipolar disorder, major affective disorder, substance abuse/dependence, schizophrenia, acute coronary syndrome, peripheral vascular disease, intermittent claudication, and peripheral arterial disease. These flag psychiatric and cardiovascular cautions that need verification against the official label.
@@ -128,6 +140,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "of why the EU authorization was cancelled and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Varenicline's EU authorization is cancelled, and t" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-20 | "The mechanism of action data compiled for this report is not available in structured form, so this description comes from the mechanistic rationale in the prediction data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Chantix (varenicline tartrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f0ff4f27-5185-4881-a749-c6b7a0ca5696) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Champix added as a quotation | Added a sourced section | [Champix — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/champix-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

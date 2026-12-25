@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Lanadelumab"
 predicted_indications: ["serpinopathy with toxic serpin polymerization", "pancreatitis", "pseudo-von Willebrand disease", "primary release disorder of platelets", "immune-mediated necrotizing myopathy", "Glanzmann thrombasthenia", "antisynthetase syndrome", "focal myositis", "Scott syndrome"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Lanadelumab: predicted new indication Serpinopathy with toxic serpin polymerization (evidence level L5). Approved use: Takhzyro is indicated for routine prevention of recurrent attacks of…"
 ---
 
@@ -83,6 +83,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-lanadelumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Takhzyro (EMA product number EMEA/H/C/004806), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> TAKHZYRO is indicated for routine prevention of recurrent attacks of hereditary angioedema (HAE) in patients aged 2 years and older.
+
+Source: [Takhzyro — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/takhzyro-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004806; product information updated 10/12/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-lanadelumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: One pharmacology-based entry is recorded, describing the drug's own target, plasma kallikrein (KLKB1). It is not a drug-drug interaction in the clinical sense.
@@ -115,6 +127,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-12-01 | "and it is authorised in the EU for routine prevention" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-22 | "Detailed mechanism-of-action data are not available in the compiled data" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Takhzyro (lanadelumab-flyo) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=15f99d8c-efe7-4f7d-aa20-0d0f1e30c6e8) |
 | 2026-12-22 | "Detailed mechanism-of-action data are not available in the compiled data" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Takhzyro (lanadelumab-flyo) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=15f99d8c-efe7-4f7d-aa20-0d0f1e30c6e8) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Takhzyro added as a quotation | Added a sourced section | [Takhzyro — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/takhzyro-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

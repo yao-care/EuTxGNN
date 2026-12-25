@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "Melphalan"
 predicted_indications: ["female breast carcinoma", "rectum mucinous adenocarcinoma", "colon mucinous adenocarcinoma", "gallbladder mucinous adenocarcinoma", "cervical mucinous adenocarcinoma", "endometrial mucinous adenocarcinoma"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Melphalan: predicted new indication female breast carcinoma (evidence level L5). Approved use: High-dose of Phelinun used alone or in combination with other cytotox…"
 ---
 
@@ -93,6 +93,22 @@ High-dose melphalan has been studied with autologous stem cell support in high-r
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-melphalan-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Phelinun (EMA product number EMEA/H/C/005173), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> High-dose of PHELINUN used alone or in combination with other cytotoxic medicinal products and/or total body irradiation is indicated in the treatment of:
+> - multiple myeloma,
+> - malignant lymphoma (Hodgkin, non-Hodgkin lymphoma),
+> - acute lymphoblastic and myeloblastic leukemia,
+> - childhood neuroblastoma,
+
+Source: [Phelinun — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/phelinun-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005173; product information updated 18/06/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-melphalan-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -127,11 +143,12 @@ Support for this indication comes mainly from older, small or single-arm studies
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Evomela (melphalan) prescribing information, Acrotech Biopharma Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69f55869-dc11-408e-8fc7-47634269a52c) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Phelinun added as a quotation | Added a sourced section | [Phelinun — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/phelinun-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 687
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Zonisamide"
 predicted_indications: ["Tourette syndrome", "trichotillomania", "methemoglobinemia, alpha type", "methemoglobinemia", "Prinzmetal angina", "methemoglobin reductase deficiency", "manic bipolar affective disorder", "fibromyalgia", "conjunctivitis"]
 description: "Zonisamide: predicted new indication Tourette syndrome (evidence level L5). Approved use: Zonegran is indicated as: monotherapy in the treatment of partial sei…"
@@ -123,6 +123,20 @@ The literature below relates to other predicted indications and is shown for con
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-zonisamide-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Zonegran (EMA product number EMEA/H/C/000577), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Zonegran is indicated as:
+> - monotherapy in the treatment of partial seizures, with or without secondary generalisation, in adults with newly diagnosed epilepsy (see section 5.1);
+> - adjunctive therapy in the treatment of partial seizures, with or without secondary generalisation, in adults, adolescents, and children aged 6 years and above.
+
+Source: [Zonegran — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/zonegran-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000577; product information updated 22/07/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-zonisamide-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (these come from network-level drug-disease links, not from label text):
@@ -170,6 +184,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "Fibromyalgia (score 0.9920) has a class-level rationale, since pregabalin and gabapentin are used for it, but its only trial was withdrawn" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "since both EU authorizations are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zonegran (zonisamide) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12de43e-3ac3-4335-bc85-70d7366a91eb) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Zonegran added as a quotation | Added a sourced section | [Zonegran — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/zonegran-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

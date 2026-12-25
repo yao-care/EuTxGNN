@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Ranibizumab"
 predicted_indications: ["mature cataract", "immature cataract", "diabetes mellitus type 2 associated cataract", "craniostenosis cataract", "tetanic cataract", "cortical cataract", "nuclear senile cataract", "senile cataract", "hemorrhagic disease of newborn"]
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-25
 description: "Ranibizumab: predicted new indication Mature cataract (evidence level L5). Approved use: Neovascular (wet) age-related macular degeneration (AMD)…"
 ---
 
@@ -101,6 +101,23 @@ None of the authorizations covers cataract.
 
 <!-- review:end eu-lic-20261106-ranibizumab-1 -->
 
+<!-- review:begin eu-lsmpc-20261225-ranibizumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Byooviz (EMA product number EMEA/H/C/005545), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Byooviz is indicated in adults for:
+> - The treatment of neovascular (wet) age-related macular degeneration (AMD)
+> - The treatment of visual impairment due to diabetic macular oedema (DME)
+> - The treatment of proliferative diabetic retinopathy (PDR)
+> - The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)
+> - The treatment of visual impairment due to choroidal neovascularisation (CNV)
+
+Source: [Byooviz — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/byooviz-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005545; product information updated 05/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-ranibizumab-1 -->
+
 ## Safety Considerations
 
 - **Relations recorded in the knowledge graph (not label text)**: The knowledge graph records contraindication relations with eye infectious disease and conjunctivitis. These are not taken from product label text and should be checked against the SmPC.
@@ -131,6 +148,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The list shows 5 of 7 authorizations. The other two are Ranluspec (EMEA/H/C/006502) and Epruvy, previously Ranibizumab Midas (EMEA/H/C/00652" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nufymco (ranibizumab-leyk) prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05ed75bc-ae21-480b-9be4-cbc51689dd8a) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Byooviz added as a quotation | Added a sourced section | [Byooviz — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/byooviz-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 501
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Propranolol: predicted new indication Distal myopathy, Tateyama type (evidence level L5). Approved use: Proliferating infantile haemangioma requiring systemic therapy (life-…"
 monitor_inn: "Propranolol"
 predicted_indications: ["distal myopathy, Tateyama type", "congenital myopathy with excess of thin filaments", "chondroma", "cirrhotic cardiomyopathy"]
@@ -109,6 +109,21 @@ No related literature is available for the top-ranked prediction (distal myopath
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-propranolol-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Hemangiol (EMA product number EMEA/H/C/002621), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> HEMANGIOL is indicated in the treatment of proliferating infantile haemangioma requiring systemic therapy:
+> • Life- or function-threatening haemangioma,
+> • Ulcerated haemangioma with pain and/or lack of response to simple wound care measures,
+> • Haemangioma with a risk of permanent scars or disfigurement.
+
+Source: [Hemangiol — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/hemangiol-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002621; product information updated 23/06/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-propranolol-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: Interaction screening returned 100 records. Listed examples include:
@@ -152,6 +167,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The EU authorisation for the original indication is cancelled, and w" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Inderal Xl (propranolol hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ac196ff5-9215-402b-bc57-69aa87f8bade) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Hemangiol added as a quotation | Added a sourced section | [Hemangiol — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/hemangiol-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

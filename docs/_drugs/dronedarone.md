@@ -5,7 +5,7 @@ parent: Medium Evidence (L3-L4)
 nav_order: 200
 evidence_level: L4
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Dronedarone"
 predicted_indications: ["stroke disorder", "ABri amyloidosis", "cerebrovascular disorder", "brain stem infarction", "sick sinus syndrome 2, autosomal dominant", "duodenal obstruction", "cerebral artery occlusion", "sarcoglycanopathy", "Wildervanck syndrome"]
 description: "Dronedarone: predicted new indication Stroke disorder (evidence level L4). Approved use: Multaq is indicated for the maintenance of sinus rhythm after success…"
@@ -92,6 +92,18 @@ Stroke appears in these publications only as an outcome within AF studies, not a
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-dronedarone-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Multaq (EMA product number EMEA/H/C/001043), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> MULTAQ is indicated for the maintenance of sinus rhythm after successful cardioversion in adult clinically stable patients with paroxysmal or persistent atrial fibrillation (AF). Due to its safety profile (see sections 4.3 and 4.4), MULTAQ should only be prescribed after alternative treatment options have been considered.
+
+Source: [Multaq — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/multaq-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/001043; product information updated 31/07/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-dronedarone-1 -->
+
 ## Safety Considerations
 
 - **Contraindications recorded for related conditions** (relations not drawn from label text): long QT syndrome, familial long QT syndrome, torsades de pointes, liver failure, potassium deficiency disease, atrioventricular block, sick sinus syndrome.
@@ -127,6 +139,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Multaq (dronedarone) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3bd4006a-8bad-4909-ac6d-b6d84390155c) |
 | 2026-12-22 | "Detailed mechanism of action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Multaq (dronedarone) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3bd4006a-8bad-4909-ac6d-b6d84390155c) |
 | 2026-12-22 | "Detailed mechanism of action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Multaq (dronedarone) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3bd4006a-8bad-4909-ac6d-b6d84390155c) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Multaq added as a quotation | Added a sourced section | [Multaq — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/multaq-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

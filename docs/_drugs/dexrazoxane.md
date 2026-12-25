@@ -6,7 +6,7 @@ nav_order: 189
 drugbank_id: DB00380
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Dexrazoxane: predicted new indication Sclerosing cholangitis (evidence level L5). Approved use: Treatment of anthracycline extravasation"
 monitor_inn: "Dexrazoxane"
 predicted_indications: ["sclerosing cholangitis", "bronchitis", "paratyphoid fever", "conjunctivitis", "epiglottitis", "peritonitis", "laryngitis", "urinary tract infection (disease)", "pyelonephritis", "cystitis"]
@@ -80,6 +80,18 @@ Currently no related literature available for sclerosing cholangitis.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-dexrazoxane-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Savene (EMA product number EMEA/H/C/000682), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Savene is indicated in adults for the treatment of anthracycline extravasation.
+
+Source: [Savene — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/savene-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000682; product information updated 06/09/2024; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-dexrazoxane-1 -->
+
 ## Cytotoxicity
 
 Dexrazoxane is a chemoprotectant used with anthracycline chemotherapy rather than a cytotoxic anticancer drug in its own right, so it is not classified as antineoplastic and a full cytotoxicity profile is not provided. Please refer to the SmPC warnings and precautions for haematological monitoring and handling guidance.
@@ -123,6 +135,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "he sole EU authorization has been cancelled, and t" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: dexrazoxane prescribing information, Novadoz Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a7c01089-85f5-40aa-b679-f53a425b4d68) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Savene added as a quotation | Added a sourced section | [Savene — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/savene-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -8,7 +8,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Alectinib"
 predicted_indications: ["fibromatosis, gingival", "fibroma of lung", "hamartoma of lung", "lung benign neoplasm", "lung germ cell tumor", "pulmonary sulcus neoplasm", "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "junctional epidermolysis bullosa"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Alectinib: predicted new indication fibromatosis, gingival (evidence level L5). Approved use: Adjuvant treatment of resected non small cell lung cancer (NSCLC)&nbsp"
 ---
 
@@ -78,6 +78,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-alectinib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Alecensa (EMA product number EMEA/H/C/004164), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Adjuvant treatment of resected non-small cell lung cancer (NSCLC)
+> Alecensa as monotherapy is indicated as adjuvant treatment following complete tumour resection for adult patients with ALK-positive NSCLC at high risk of recurrence (see section 5.1 for selection criteria).
+
+Source: [Alecensa — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/alecensa-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004164; product information updated 08/06/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-alectinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -110,11 +123,12 @@ The prediction has no supporting trials or publications and no plausible ALK-rel
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Alecensa (alectinib hydrochloride) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=42c49deb-713b-427a-9670-08af08adcffb) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Alecensa added as a quotation | Added a sourced section | [Alecensa — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/alecensa-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

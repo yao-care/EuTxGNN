@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Capecitabine"
 predicted_indications: ["gastric adenocarcinoma and proximal polyposis of the stomach"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Capecitabine: predicted new indication Gastric adenocarcinoma and proximal polyposis of the stomach (GAPPS) (evidence level L5). Approved use: Adjuvant treatment of stage III (Dukes' stage C) colon c…"
 ---
 
@@ -89,6 +89,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-capecitabine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Capecitabine Accord (EMA product number EMEA/H/C/002386), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Capecitabine Accord is indicated for the treatment of:
+
+Source: [Capecitabine Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/capecitabine-accord-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002386; product information updated 05/05/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-capecitabine-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -129,6 +141,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xeloda (capecitabine) prescribing information, H2-Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e702d84d-7162-4751-bf37-d724cc7e45a5) |
 | 2026-12-01 | "licensed in the EU for colon cancer" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Capecitabine Accord added as a quotation | Added a sourced section | [Capecitabine Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/capecitabine-accord-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

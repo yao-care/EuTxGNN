@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "Certolizumab pegol"
 predicted_indications: ["hypermobility of coccyx", "Kummell disease", "vertebral disease"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Certolizumab Pegol: predicted new indication hypermobility of coccyx (evidence level L5). Approved use: Rheumatoid arthritis Cimzia, in combination with methotrexate (MTX)…"
 ---
 
@@ -78,6 +78,21 @@ Currently no related literature available for hypermobility of coccyx.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-certolizumab_pegol-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Cimzia (EMA product number EMEA/H/C/001037), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Rheumatoid arthritis
+> Cimzia, in combination with methotrexate (MTX), is indicated for:
+> • the treatment of moderate to severe, active rheumatoid arthritis (RA) in adult patients when the response to disease-modifying antirheumatic drugs (DMARDs) including MTX, has been inadequate. Cimzia can be given as monotherapy in case of intolerance to MTX or when continued treatment with MTX is inappropriate
+> • the treatment of severe, active and progressive RA in adults not previously treated with MTX or other DMARDs.
+
+Source: [Cimzia — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cimzia-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/001037; product information updated 19/05/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-certolizumab_pegol-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction screening. The ones listed below are examples.
@@ -104,11 +119,12 @@ The prediction rests only on a model score. No clinical trials or publications a
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cimzia (certolizumab pegol) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b4c2c9dc-a0bb-4d64-a667-a67ebe88392d) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Cimzia added as a quotation | Added a sourced section | [Cimzia — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cimzia-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

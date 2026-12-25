@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 542
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Ruxolitinib: predicted new indication Uterine corpus perivascular epithelioid cell tumor (evidence level L5). Approved use: Myelofibrosis (disease-related splenomegaly or symptoms)…"
 monitor_inn: "Ruxolitinib"
 predicted_indications: ["uterine corpus perivascular epithelioid cell tumor", "benign PEComa", "lymphangiomyoma", "lymphangioleiomyomatosis", "liposarcoma", "familial rhabdoid tumor", "lung PEComa", "ovarian myxoid liposarcoma", "hemophagocytic syndrome associated with an infection", "acquired hemophagocytic lymphohistiocytosis associated with malignant disease"]
@@ -80,6 +80,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-ruxolitinib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Jakavi (EMA product number EMEA/H/C/002464), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Myelofibrosis (MF)
+> Jakavi is indicated for the treatment of disease-related splenomegaly or symptoms in adult patients with primary myelofibrosis (also known as chronic idiopathic myelofibrosis), post polycythaemia vera myelofibrosis or post essential thrombocythaemia myelofibrosis.
+
+Source: [Jakavi — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/jakavi-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002464; product information updated 10/11/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-ruxolitinib-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions are recorded in total. The data reviewed for this report list the following main ones:
@@ -118,6 +131,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "Both EU authorisations are currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jakafi (ruxolitinib) prescribing information, Incyte Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f1c82580-87ae-11e0-bc84-0002a5d5c51b) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Jakavi added as a quotation | Added a sourced section | [Jakavi — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/jakavi-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

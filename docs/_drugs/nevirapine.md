@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "Nevirapine"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Nevirapine: predicted new indication Feline acquired immunodeficiency syndrome (evidence level L5). Approved use: HIV-1 infection (in combination with other antiretroviral medicines)…"
 ---
 
@@ -93,6 +93,19 @@ Only one publication directly studies the predicted disease:
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-nevirapine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Viramune (EMA product number EMEA/H/C/000183), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Viramune is indicated in combination with other anti-retroviral medicinal products for the treatment of HIV-1 infected adults, adolescents, and children of any age (see section 4.2).
+> Most of the experience with Viramune is in combination with nucleoside reverse transcriptase inhibitors (NRTIs). The choice of a subsequent therapy after Viramune should be based on clinical experience and resistance testing (see section 5.1).
+
+Source: [Viramune — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/viramune-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000183; product information updated 07/04/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-nevirapine-1 -->
+
 ## Safety Considerations
 
 Label warnings and contraindications were not available in the data compiled for this report. Please refer to the SmPC for safety information.
@@ -134,6 +147,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: nevirapine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f6c3eed-2a5d-46ed-9a7c-59715f338a15) |
 | 2026-12-01 | “established and marketed in the EU” → established | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Viramune added as a quotation | Added a sourced section | [Viramune — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/viramune-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

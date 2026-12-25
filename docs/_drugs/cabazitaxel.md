@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Cabazitaxel"
 predicted_indications: ["female breast carcinoma", "sickle cell-hemoglobin E disease syndrome", "sickle cell-hemoglobin c disease syndrome", "sickle cell-beta-thalassemia disease syndrome", "hereditary persistence of fetal hemoglobin-sickle cell disease syndrome", "sickle cell-hemoglobin d disease syndrome", "HIV infectious disease", "hyperthyroidism", "neuroblastoma", "rheumatoid arthritis"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Cabazitaxel: predicted new indication female breast carcinoma (evidence level L5). Approved use: Treatment of patients with hormone refractory metastatic prostate can…"
 ---
 
@@ -90,6 +90,18 @@ Several publications address cabazitaxel in breast cancer directly. The most rel
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-cabazitaxel-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Cabazitaxel Accord (EMA product number EMEA/H/C/005178), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Cabazitaxel Accord in combination with prednisone or prednisolone is indicated for the treatment of adult patients with metastatic castration resistant prostate cancer previously treated with a docetaxel-containing regimen (see section 5.1).
+
+Source: [Cabazitaxel Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cabazitaxel-accord-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005178; product information updated 20/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-cabazitaxel-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -125,11 +137,12 @@ Cabazitaxel is a taxane, and a randomized phase II neoadjuvant breast cancer stu
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jevtana (cabazitaxel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de3d9c26-572b-4ea4-9b2d-dd58a2b3e8fa) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Cabazitaxel Accord added as a quotation | Added a sourced section | [Cabazitaxel Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cabazitaxel-accord-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

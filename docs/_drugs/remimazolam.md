@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 517
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Remimazolam: predicted new indication Insomnia (evidence level L5). Approved use: Procedural sedation in adults"
 monitor_inn: "remimazolam"
 predicted_indications: ["insomnia (disease)", "alcohol withdrawal delirium"]
@@ -81,6 +81,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-remimazolam-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Byfavo (EMA product number EMEA/H/C/005246), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Remimazolam is indicated in adults for procedural sedation.
+
+Source: [Byfavo — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/byfavo-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005246; product information updated 22/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-remimazolam-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 54 interactions were identified. Examples of the **Major**-level interactions are:
@@ -135,6 +147,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The only EU authorization is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Byfavo (remimazolam besylate) prescribing information, Acacia Pharma, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4e1838f2-b999-41a7-a761-d94f09aa531f) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Byfavo added as a quotation | Added a sourced section | [Byfavo — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/byfavo-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

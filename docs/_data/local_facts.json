@@ -21,16 +21,17 @@
   "items_current": 1307
  },
  "reviews": {
-  "records": 1112,
-  "pages": 493,
-  "public_pages_with_records": 449,
+  "records": 1611,
+  "pages": 599,
+  "public_pages_with_records": 555,
   "by_action": {
    "annotate": 7,
    "correct": 590,
    "description_level": 1,
    "mechanism": 512,
    "rereview": 1,
-   "rereview_result": 1
+   "rereview_result": 1,
+   "section": 499
   }
  },
  "fhir": {
@@ -44,7 +45,7 @@
    "l": "L5",
    "lt": 32,
    "lv": 32,
-   "r": 1,
+   "r": 2,
    "i": "severe nonproliferative diabetic retinopathy"
   },
   {
@@ -62,7 +63,7 @@
    "l": "L4",
    "lt": 19,
    "lv": 18,
-   "r": 2,
+   "r": 3,
    "i": "simian immunodeficiency virus infection"
   },
   {
@@ -71,7 +72,7 @@
    "l": "L5",
    "lt": 32,
    "lv": 17,
-   "r": 3,
+   "r": 4,
    "i": "migraine with brainstem aura"
   },
   {
@@ -80,7 +81,7 @@
    "l": "L5",
    "lt": 32,
    "lv": 17,
-   "r": 1,
+   "r": 2,
    "i": "migraine with brainstem aura"
   },
   {
@@ -89,7 +90,7 @@
    "l": "L5",
    "lt": 32,
    "lv": 17,
-   "r": 1,
+   "r": 2,
    "i": "migraine with brainstem aura"
   },
   {
@@ -98,7 +99,7 @@
    "l": "L5",
    "lt": 14,
    "lv": 14,
-   "r": 4,
+   "r": 5,
    "i": "esotropia"
   },
   {
@@ -107,7 +108,7 @@
    "l": "L5",
    "lt": 15,
    "lv": 14,
-   "r": 2,
+   "r": 3,
    "i": "feline acquired immunodeficiency syndrome"
   }
  ],
@@ -175,7 +176,7 @@
    "l": "L4",
    "lt": 1,
    "lv": 1,
-   "r": 10,
+   "r": 11,
    "i": "Hodgkins lymphoma"
   },
   {
@@ -184,17 +185,8 @@
    "l": "L5",
    "lt": 1,
    "lv": 1,
-   "r": 6,
+   "r": 7,
    "i": "primary cutaneous B-cell lymphoma"
-  },
-  {
-   "t": "Amlodipine",
-   "u": "/drugs/amlodipine/",
-   "l": "L5",
-   "lt": 12,
-   "lv": 8,
-   "r": 5,
-   "i": "brain stem infarction"
   },
   {
    "t": "Cyclosporine",
@@ -202,7 +194,7 @@
    "l": "L4",
    "lt": 3,
    "lv": 3,
-   "r": 5,
+   "r": 6,
    "i": "granulomatous disease, chronic, autosomal recessive"
   },
   {
@@ -211,7 +203,7 @@
    "l": "L5",
    "lt": 13,
    "lv": 10,
-   "r": 5,
+   "r": 6,
    "i": "benign paroxysmal torticollis of infancy"
   },
   {
@@ -220,8 +212,17 @@
    "l": "L5",
    "lt": 9,
    "lv": 6,
-   "r": 5,
+   "r": 6,
    "i": "tendinitis"
+  },
+  {
+   "t": "Risperidone",
+   "u": "/drugs/risperidone/",
+   "l": "L5",
+   "lt": 1,
+   "lv": 1,
+   "r": 6,
+   "i": "gaze palsy, familial horizontal, with progressive scoliosis"
   }
  ],
  "example": {
@@ -230,68 +231,160 @@
   "l": "L1",
   "lt": 6,
   "lv": 5,
-  "r": 4,
+  "r": 5,
   "i": "seborrheic dermatitis"
  },
  "recent_reviews": [
   {
+   "t": "Zonisamide",
+   "u": "/drugs/zonisamide/",
+   "s": "Section 4.1 Therapeutic indications of the EMA product information for Zonegran added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zoledronic Acid",
+   "u": "/drugs/zoledronic-acid/",
+   "s": "Section 4.1 Therapeutic indications of the EMA product information for Aclasta added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zinc",
+   "u": "/drugs/zinc/",
+   "s": "Section 4.1 Therapeutic indications of the EMA product information for Wilzin added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Ziconotide",
+   "u": "/drugs/ziconotide/",
+   "s": "Section 4.1 Therapeutic indications of the EMA product information for Prialt added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zanubrutinib",
+   "u": "/drugs/zanubrutinib/",
+   "s": "Section 4.1 Therapeutic indications of the EMA product information for Brukinsa added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zanamivir",
+   "u": "/drugs/zanamivir/",
+   "s": "Section 4.1 Therapeutic indications of the EMA product information for Dectova added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vortioxetine",
+   "u": "/drugs/vortioxetine/",
+   "s": "Section 4.1 Therapeutic indications of the EMA product information for Brintellix added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Voriconazole",
+   "u": "/drugs/voriconazole/",
+   "s": "Section 4.1 Therapeutic indications of the EMA product information for Vfend added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vonicog Alfa",
+   "u": "/drugs/vonicog-alfa/",
+   "s": "Section 4.1 Therapeutic indications of the EMA product information for Veyvondi added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Volanesorsen",
+   "u": "/drugs/volanesorsen/",
+   "s": "Section 4.1 Therapeutic indications of the EMA product information for Waylivra added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Voclosporin",
+   "u": "/drugs/voclosporin/",
+   "s": "Section 4.1 Therapeutic indications of the EMA product information for Lupkynis added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vismodegib",
+   "u": "/drugs/vismodegib/",
+   "s": "Section 4.1 Therapeutic indications of the EMA product information for Erivedge added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vildagliptin",
+   "u": "/drugs/vildagliptin/",
+   "s": "Section 4.1 Therapeutic indications of the EMA product information for Galvus added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vigabatrin",
+   "u": "/drugs/vigabatrin/",
+   "s": "Section 4.1 Therapeutic indications of the EMA product information for Kigabeq added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vestronidase Alfa",
+   "u": "/drugs/vestronidase-alfa/",
+   "s": "Section 4.1 Therapeutic indications of the EMA product information for Mepsevii added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Verteporfin",
+   "u": "/drugs/verteporfin/",
+   "s": "Section 4.1 Therapeutic indications of the EMA product information for Visudyne added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vernakalant",
+   "u": "/drugs/vernakalant/",
+   "s": "Section 4.1 Therapeutic indications of the EMA product information for Brinavess added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
    "t": "Venetoclax",
    "u": "/drugs/venetoclax/",
-   "s": "Decision rationale refers to CLL/SLL",
-   "d": "2026-12-01"
+   "s": "Section 4.1 Therapeutic indications of the EMA product information for Venclyxto added as a quotation",
+   "d": "2026-12-25"
   },
   {
-   "t": "Tryptophan",
-   "u": "/drugs/tryptophan/",
-   "s": "note: Tryptophan (marketed as Maapliv) was ori",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Serine",
-   "u": "/drugs/serine/",
-   "s": "Original Indication: «Maapliv is indicated for the treatment o» → «Not recorded in the local data»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Phenylalanine",
-   "u": "/drugs/phenylalanine/",
-   "s": "note: Phenylalanine (as the product Maapliv) w",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Methionine",
-   "u": "/drugs/methionine/",
-   "s": "note: Methionine (Maapliv) has been authorised",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Histidine",
-   "u": "/drugs/histidine/",
-   "s": "Original Indication: «Maapliv is indicated for the treatment o» → «Not recorded in the local data»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Zidovudine",
-   "u": "/drugs/zidovudine/",
-   "s": "“marketed in the EU as Combivir and Trizivir” → EU brand names include Combivir and Trizivir",
-   "d": "2026-12-01"
+   "t": "Varenicline",
+   "u": "/drugs/varenicline/",
+   "s": "Section 4.1 Therapeutic indications of the EMA product information for Champix added as a quotation",
+   "d": "2026-12-25"
   },
   {
    "t": "Vandetanib",
    "u": "/drugs/vandetanib/",
-   "s": "“already authorised in the EU” → EU brand name Caprelsa",
-   "d": "2026-12-01"
+   "s": "Section 4.1 Therapeutic indications of the EMA product information for Caprelsa added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Ustekinumab",
+   "u": "/drugs/ustekinumab/",
+   "s": "Section 4.1 Therapeutic indications of the EMA product information for Fymskina added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Urea",
+   "u": "/drugs/urea/",
+   "s": "Section 4.1 Therapeutic indications of the EMA product information for Helicobacter Test INFAI added as a…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Upadacitinib",
+   "u": "/drugs/upadacitinib/",
+   "s": "Section 4.1 Therapeutic indications of the EMA product information for Rinvoq added as a quotation",
+   "d": "2026-12-25"
   },
   {
    "t": "Tyrosine",
    "u": "/drugs/tyrosine/",
-   "s": "“marketed in the EU as Maapliv” → EU product Maapliv",
-   "d": "2026-12-01"
-  },
+   "s": "Section 4.1 Therapeutic indications of the EMA product information for Maapliv added as a quotation",
+   "d": "2026-12-25"
+  }
+ ],
+ "recent_licence_reviews": [
   {
-   "t": "Thyrotropin Alfa",
-   "u": "/drugs/thyrotropin-alfa/",
-   "s": "“…, and marketed (1 valid licence of 1)” → evidence points only",
+   "t": "Zidovudine",
+   "u": "/drugs/zidovudine/",
+   "s": "“marketed in the EU as Combivir and Trizivir” → EU brand names include Combivir and Trizivir",
    "d": "2026-12-01"
   },
   {
@@ -301,39 +394,9 @@
    "d": "2026-12-01"
   },
   {
-   "t": "Teriparatide",
-   "u": "/drugs/teriparatide/",
-   "s": "“…, and all EU authorizations are currently valid” → evidence points only",
-   "d": "2026-12-01"
-  },
-  {
    "t": "Tegafur",
    "u": "/drugs/tegafur/",
    "s": "“one valid EU licence” → removed",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tasimelteon",
-   "u": "/drugs/tasimelteon/",
-   "s": "“marketed, 1 valid licence of 1” → pointer",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Silodosin",
-   "u": "/drugs/silodosin/",
-   "s": "“marketed, 3 valid licences out of 3” → pointer",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Rivaroxaban",
-   "u": "/drugs/rivaroxaban/",
-   "s": "“all four EU authorizations currently valid” → pointer",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Risperidone",
-   "u": "/drugs/risperidone/",
-   "s": "“marketed in the EU” → EU brand name Okedi",
    "d": "2026-12-01"
   },
   {
@@ -343,89 +406,27 @@
    "d": "2026-12-01"
   },
   {
-   "t": "Rasagiline",
-   "u": "/drugs/rasagiline/",
-   "s": "“marketed, 3 valid licences out of 3” → pointer",
+   "t": "Mometasone",
+   "u": "/drugs/mometasone/",
+   "s": "“marketed with 4 of 4 licences valid” → pointer",
    "d": "2026-12-01"
   },
   {
-   "t": "Prucalopride",
-   "u": "/drugs/prucalopride/",
-   "s": "“marketed, 1 valid licence out of 1” → pointer",
+   "t": "Meropenem",
+   "u": "/drugs/meropenem/",
+   "s": "“Vaborem valid (1 of 1), marketed” → pointer to Quick Overview and table",
    "d": "2026-12-01"
   },
   {
-   "t": "Pregabalin",
-   "u": "/drugs/pregabalin/",
-   "s": "“A sixth authorisation … is also cancelled” → the table includes EMEA/H/C/004078",
+   "t": "Lusutrombopag",
+   "u": "/drugs/lusutrombopag/",
+   "s": "“why the EU authorization was cancelled” → EU authorisation history (pointer)",
    "d": "2026-12-01"
   },
   {
-   "t": "Prasugrel",
-   "u": "/drugs/prasugrel/",
-   "s": "“bleeding risk and lack of a valid EU authorization” → bleeding risk",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Pitolisant",
-   "u": "/drugs/pitolisant/",
-   "s": "“marketed, 2 valid licences out of 2” → pointer",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Pirfenidone",
-   "u": "/drugs/pirfenidone/",
-   "s": "“marketed, all three valid (3 of 3), and case reports …” → case reports call for caution",
-   "d": "2026-12-01"
-  }
- ],
- "recent_licence_reviews": [
-  {
-   "t": "Tryptophan",
-   "u": "/drugs/tryptophan/",
-   "s": "note: Tryptophan (marketed as Maapliv) was ori",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Serine",
-   "u": "/drugs/serine/",
-   "s": "Original Indication: «Maapliv is indicated for the treatment o» → «Not recorded in the local data»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Phenylalanine",
-   "u": "/drugs/phenylalanine/",
-   "s": "note: Phenylalanine (as the product Maapliv) w",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Methionine",
-   "u": "/drugs/methionine/",
-   "s": "note: Methionine (Maapliv) has been authorised",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Histidine",
-   "u": "/drugs/histidine/",
-   "s": "Original Indication: «Maapliv is indicated for the treatment o» → «Not recorded in the local data»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Zidovudine",
-   "u": "/drugs/zidovudine/",
-   "s": "“marketed in the EU as Combivir and Trizivir” → EU brand names include Combivir and Trizivir",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vandetanib",
-   "u": "/drugs/vandetanib/",
-   "s": "“already authorised in the EU” → EU brand name Caprelsa",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tyrosine",
-   "u": "/drugs/tyrosine/",
-   "s": "“marketed in the EU as Maapliv” → EU product Maapliv",
+   "t": "Lidocaine",
+   "u": "/drugs/lidocaine/",
+   "s": "“the only authorised product is for premature ejaculation” → the named products are for premature ejaculation",
    "d": "2026-12-01"
   }
  ],

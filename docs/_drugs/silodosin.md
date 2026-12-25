@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 561
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Silodosin: predicted new indication Ambras type hypertrichosis universalis congenita (evidence level L5). Approved use: Treatment of the signs and symptoms of benign prostatic hyperplasia (…"
 monitor_inn: "Silodosin"
 predicted_indications: ["Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "familial isolated trichomegaly"]
@@ -74,6 +74,18 @@ The high score (0.9999) comes from the TxGNN model (deep learning) and may refle
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-silodosin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Silodosin Recordati (EMA product number EMEA/H/C/004964), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Treatment of the signs and symptoms of benign prostatic hyperplasia (BPH) in adult men.
+
+Source: [Silodosin Recordati — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/silodosin-recordati-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004964; product information updated 10/03/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-silodosin-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged in the knowledge graph (not label text)**: multiple system atrophy, postural orthostatic tachycardia syndrome, orthostatic hypotension, liver failure, kidney disease, pyoureter, intraoperative floppy iris syndrome.
@@ -111,6 +123,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: silodosin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=94bca72c-c74a-4181-8b6a-a0a2f654a0a7) |
 | 2026-12-01 | “marketed, 3 valid licences out of 3” → pointer | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Silodosin Recordati added as a quotation | Added a sourced section | [Silodosin Recordati — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/silodosin-recordati-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

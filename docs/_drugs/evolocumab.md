@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 250
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Evolocumab: predicted new indication Symptomatic form of hemophilia in female carriers (evidence level L5). Approved use: Hypercholesterolaemia and mixed dyslipidaemia"
 monitor_inn: "Evolocumab"
 predicted_indications: ["symptomatic form of hemophilia in female carriers", "familial apolipoprotein C-II deficiency", "thrombocytopenic purpura", "factor XI deficiency", "hemophilia A with vascular abnormality", "disease of catalytic activity"]
@@ -80,6 +80,21 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-evolocumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Repatha (EMA product number EMEA/H/C/003766), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Hypercholesterolaemia and mixed dyslipidaemia
+> Repatha is indicated in adults with primary hypercholesterolaemia (heterozygous familial and non-familial) or mixed dyslipidaemia, and in paediatric patients aged 10 years and over with heterozygous familial hypercholesterolaemia, as an adjunct to diet:
+> • in combination with a statin or statin with other lipid-lowering therapies in patients unable to reach LDL-C goals with the maximum tolerated dose of a statin or,
+> • alone or in combination with other lipid-lowering therapies in patients who are statin-intolerant, or for whom a statin is contraindicated.
+
+Source: [Repatha — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/repatha-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/003766; product information updated 14/12/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-evolocumab-1 -->
+
 ## Safety Considerations
 
 Please refer to the SmPC for safety information.
@@ -116,6 +131,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The EU authorization is also listed as cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Repatha (evolocumab) prescribing information, Amgen USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cd61e902-166d-4aa6-9f3c-a18c1008d07e) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Repatha added as a quotation | Added a sourced section | [Repatha — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/repatha-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

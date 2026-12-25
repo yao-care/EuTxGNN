@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 512
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Regadenoson: predicted new indication Anaphylaxis (evidence level L5). Approved use: Pharmacological stress agent for radionuclide myocardial perfusion im…"
 monitor_inn: "Regadenoson"
 predicted_indications: ["anaphylaxis", "food-dependent exercise-induced anaphylaxis", "esotropia", "pseudoallergy"]
@@ -100,6 +100,21 @@ Literature exists only for other conditions, and it shows adverse effects rather
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-regadenoson-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Rapiscan (EMA product number EMEA/H/C/001176), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> This medicinal product is for diagnostic use only.
+> Rapiscan is a selective coronary vasodilator for use in adults as a pharmacological stress agent for:
+> • myocardial perfusion imaging (MPI) in patients unable to undergo adequate exercise stress.
+> • the measurement of fractional flow reserve (FFR) of a single coronary artery stenosis during invasive coronary angiography, when repeated FFR measurements are not anticipated (see sections 4.2 and 5.1).
+
+Source: [Rapiscan — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/rapiscan-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/001176; product information updated 17/12/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-regadenoson-1 -->
+
 ## Safety Considerations
 
 **Contraindications (from knowledge graph, not label text):** The TxGNN knowledge graph lists contraindication links with the following conditions. These are model-derived and must be confirmed against the SmPC.
@@ -153,6 +168,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The EU authorization is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lexiscan (regadenoson) prescribing information, Astellas Pharma US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=057289f4-2e18-4c1e-bed4-6c1858e2ef16) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Rapiscan added as a quotation | Added a sourced section | [Rapiscan — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/rapiscan-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

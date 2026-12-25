@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Levodopa"
 predicted_indications: ["Rasmussen subacute encephalitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Levodopa: predicted new indication Rasmussen subacute encephalitis (evidence level L5). Approved use: Inbrija is indicated for the intermittent treatment of episodic motor…"
 ---
 
@@ -90,6 +90,18 @@ The table above lists the EMA authorisations and their current status; Inbrija i
 
 <!-- review:end eu-lic-20261124-levodopa-1 -->
 
+<!-- review:begin eu-lsmpc-20261225-levodopa-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Inbrija (EMA product number EMEA/H/C/004786), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Inbrija is indicated for the intermittent treatment of episodic motor fluctuations (OFF episodes) in adult patients with Parkinson’s disease (PD) treated with a levodopa/dopa-decarboxylase inhibitor.
+
+Source: [Inbrija — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/inbrija-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004786; product information updated 09/12/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-levodopa-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction screening. Examples at moderate level include epinephrine, ephedrine, bupropion, metoclopramide, metronidazole, pyridoxine, iron, and anticholinergics (atropine, hyoscyamine, glycopyrronium, dicyclomine). Antacids containing aluminium, calcium or magnesium are listed at minor level.
@@ -119,6 +131,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Inbrija (levodopa) prescribing information, Merz Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=077c0f39-a3a2-4b2b-a184-09131889dcfb) |
 | 2026-11-24 | Replaced "The data compiled for this report list one authorization, and it is currently recorded as valid" | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Inbrija added as a quotation | Added a sourced section | [Inbrija — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/inbrija-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

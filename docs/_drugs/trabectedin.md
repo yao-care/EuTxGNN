@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 632
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Trabectedin: predicted new indication Female breast carcinoma (evidence level L5). Approved use: Advanced soft-tissue sarcoma after failure of anthracyclines and ifos…"
 monitor_inn: "Trabectedin"
 predicted_indications: ["female breast carcinoma"]
@@ -94,6 +94,18 @@ The link remains plausible rather than proven. Clinical activity in breast cance
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-trabectedin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Trabectedin Accord (EMA product number EMEA/H/C/006433), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Trabectedin Accord is indicated for the treatment of adult patients with advanced soft tissue sarcoma, after failure of anthracyclines and ifosfamide, or who are unsuited to receive these agents. Efficacy data are based mainly on liposarcoma and leiomyosarcoma patients.
+
+Source: [Trabectedin Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/trabectedin-accord-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/006433; product information updated 25/03/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-trabectedin-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -148,6 +160,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "Clarification of the cancelled EU status, including whether any product remains available" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "and both EU authorizations are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the compiled drug record" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Evdi (trabectedin) prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c1d50f5c-4202-27f3-4798-a9708114ddea) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Trabectedin Accord added as a quotation | Added a sourced section | [Trabectedin Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/trabectedin-accord-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

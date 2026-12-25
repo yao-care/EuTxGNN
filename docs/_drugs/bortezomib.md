@@ -3,7 +3,7 @@ layout: default
 title: Bortezomib
 parent: Known Uses Only (No New Predictions)
 nav_order: 99
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Bortezomib: known uses and market status in the European Union; currently no new candidate indication"
 predicted_indications: []
 indication_count: 0
@@ -88,6 +88,19 @@ The TxGNN deep-learning model has no candidate with a score of 0.99 or higher fo
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-bortezomib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Bortezomib Accord (EMA product number EMEA/H/C/003984), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Bortezomib Accord as monotherapy or in combination with pegylated liposomal doxorubicin or dexamethasone is indicated for the treatment of adult patients with progressive multiple myeloma who have received at least 1 prior therapy and who have already undergone or are unsuitable for haematopoietic stem cell transplantation.
+> Bortezomib Accord in combination with melphalan and prednisone is indicated for the treatment of adult patients with previously untreated multiple myeloma who are not eligible for high-dose chemotherapy with haematopoietic stem cell transplantation.
+
+Source: [Bortezomib Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/bortezomib-accord-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/003984; product information updated 25/03/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-bortezomib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -104,6 +117,18 @@ The TxGNN deep-learning model has no candidate with a score of 0.99 or higher fo
 - **Peripheral neuropathy**: preclinical literature notes it occurs in about 20–30% of patients, often leading to dose reduction or discontinuation. A preclinical paper also reports bortezomib-induced bone growth impairment in mice, which is relevant to paediatric use.
 
 Label warnings and contraindications from the EU product information were not available; please refer to the SmPC for authoritative safety information.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Bortezomib Accord added as a quotation | Added a sourced section | [Bortezomib Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/bortezomib-accord-epar-product-information_en.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

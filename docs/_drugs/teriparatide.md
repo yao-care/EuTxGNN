@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 605
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Teriparatide: predicted new indication Duodenal ulcer (evidence level L5). Approved use: Treatment of osteoporosis in postmenopausal women and in men at incre…"
 monitor_inn: "Teriparatide"
 predicted_indications: ["duodenal ulcer (disease)", "non-syndromic esophageal malformation", "duodenal obstruction", "duodenogastric reflux", "esophageal disease", "Worth syndrome", "autosomal dominant neovascular inflammatory vitreoretinopathy", "succinyl-CoA:3-ketoacid CoA transferase deficiency", "amenorrhea (disease)"]
@@ -105,6 +105,19 @@ The table lists five of them.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-teriparatide-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Forsteo (EMA product number EMEA/H/C/000425), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> FORSTEO is indicated in adults.
+> Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture (see section 5.1). In postmenopausal women, a significant reduction in the incidence of vertebral and non- vertebral fractures but not hip fractures has been demonstrated.
+
+Source: [Forsteo — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/forsteo-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000425; product information updated 28/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-teriparatide-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals (from a drug-disease knowledge graph, not from label text):** hypotensive disorder, hypercalcemia, nephrocalcinosis, phosphorus metabolism disease, bone osteosarcoma, bone Paget disease, juvenile Paget disease, osteomalacia, rickets, urolithiasis, renal osteodystrophy, osteitis fibrosa, hyperparathyroidism. These should be verified against the SmPC.
@@ -146,6 +159,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "All seven EU centralized authorizations are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Bonsity (teriparatide) prescribing information, Alvogen Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d0c89a2-3849-adf6-007d-aeca21cf417c) |
 | 2026-12-01 | “…, and all EU authorizations are currently valid” → evidence points only | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Forsteo added as a quotation | Added a sourced section | [Forsteo — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/forsteo-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

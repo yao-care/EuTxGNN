@@ -7,7 +7,7 @@ evidence_level: L2
 indication_count: 4
 monitor_inn: "Ofatumumab"
 predicted_indications: ["follicular lymphoma", "metastatic neoplasm", "malignant spiradenoma", "Langerhans cell histiocytosis"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Ofatumumab: predicted new indication Follicular lymphoma (evidence level L2). Approved use: Treatment of adult patients with relapsing forms of multiple sclerosi…"
 ---
 
@@ -111,6 +111,18 @@ Two further trials (NCT01397591, terminated with 3 patients; NCT01263418, withdr
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-ofatumumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Kesimpta (EMA product number EMEA/H/C/005410), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Kesimpta is indicated for the treatment of adult patients with relapsing forms of multiple sclerosis (RMS) with active disease defined by clinical or imaging features (see section 5.1).
+
+Source: [Kesimpta — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/kesimpta-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005410; product information updated 10/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-ofatumumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 80 interactions were recorded in the interaction database. Major-level examples include deferiprone, samarium (153Sm) lexidronam, adalimumab, baricitinib, certolizumab pegol, cladribine and clozapine. Moderate-level examples include alemtuzumab, azathioprine, anakinra, canakinumab, chloramphenicol, zidovudine, and several vaccines (anthrax, tetanus toxoid, live cholera). Most of these reflect additive immunosuppression or myelosuppression. Vaccine interactions are relevant to a B-cell-depleting antibody.
@@ -141,6 +153,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data from the drug database is not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Kesimpta (ofatumumab) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a8a3f53-2062-48ff-9dbe-b939df133ca3) |
 | 2026-12-01 | "antibody authorized in the EU for adults" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Kesimpta added as a quotation | Added a sourced section | [Kesimpta — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/kesimpta-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 133
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Caspofungin: predicted new indication Gastrin secretion abnormality (evidence level L5). Approved use: Invasive candidiasis"
 monitor_inn: "Caspofungin"
 predicted_indications: ["gastrin secretion abnormality"]
@@ -70,6 +70,19 @@ This mechanism does not obviously extend to gastrin secretion abnormality. Mamma
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-caspofungin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Cancidas (previously Caspofungin MSD) (EMA product number EMEA/H/C/000379), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> • Treatment of invasive candidiasis in adult or paediatric patients.
+> • Treatment of invasive aspergillosis in adult or paediatric patients who are refractory to or intolerant of amphotericin B, lipid formulations of amphotericin B and/or itraconazole.
+
+Source: [Cancidas (previously Caspofungin MSD) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cancidas-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000379; product information updated 08/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-caspofungin-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged by the knowledge graph** (these come from drug-disease links in the TxGNN knowledge graph, not from the product label): liver disease, gallbladder disease, and potassium deficiency disease.
@@ -116,6 +129,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "Verification of the current regulatory and supply status in the EU, since the only authorization is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "The EU authorization for the product is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cancidas (caspofungin acetate) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3bad23a6-09a6-4194-9182-093ed61bc71c) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Cancidas (previously Caspofungin MSD) added as a quotation | Added a sourced section | [Cancidas (previously Caspofungin MSD) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cancidas-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

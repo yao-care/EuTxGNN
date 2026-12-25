@@ -6,7 +6,7 @@ nav_order: 502
 drugbank_id: DB06480
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Prucalopride: predicted new indication Hypoalphalipoproteinemia (evidence level L5). Approved use: Symptomatic treatment of chronic constipation in adults in whom laxat…"
 monitor_inn: "Prucalopride"
 predicted_indications: ["hypoalphalipoproteinemia", "homozygous familial hypercholesterolemia", "duodenal ulcer (disease)", "oral candidiasis", "obsolete familial combined hyperlipidemia", "amyloidosis (disease)", "strongyloidiasis", "HIV infectious disease", "primary amyloidosis", "acquired amyloid peripheral neuropathy"]
@@ -90,6 +90,18 @@ For context, literature was found only for the amyloidosis-related predictions (
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-prucalopride-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Resolor (EMA product number EMEA/H/C/001012), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Resolor is indicated for symptomatic treatment of chronic constipation in adults in whom laxatives fail to provide adequate relief.
+
+Source: [Resolor — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/resolor-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/001012; product information updated 12/09/2024; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-prucalopride-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from drug-disease edges in the TxGNN knowledge graph, not label text): ulcerative colitis, inflammatory bowel disease, intestinal perforation.
@@ -128,6 +140,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data was not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Motegrity (prucalopride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bca1e4c6-4b2b-4876-8ab3-654629c4ff1b) |
 | 2026-12-01 | “marketed, 1 valid licence out of 1” → pointer | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Resolor added as a quotation | Added a sourced section | [Resolor — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/resolor-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

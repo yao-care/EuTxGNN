@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 309
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Idebenone: predicted new indication Hepatic porphyria (evidence level L5). Approved use: Treatment of visual impairment in adolescent and adult patients with…"
 monitor_inn: "Idebenone"
 predicted_indications: ["hepatic porphyria", "primitive portal vein thrombosis", "early-onset familial noncirrhotic portal hypertension", "idiopathic copper-associated cirrhosis", "hepatoportal sclerosis", "hepatopulmonary syndrome", "immune-mediated necrotizing myopathy", "osteogenesis imperfecta-retinopathy-seizures-intellectual disability syndrome", "antisynthetase syndrome", "focal myositis"]
@@ -80,6 +80,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-idebenone-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Raxone (EMA product number EMEA/H/C/003834), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Raxone is indicated for the treatment of visual impairment in adolescent and adult patients with Leber’s Hereditary Optic Neuropathy (LHON) (see section 5.1).
+
+Source: [Raxone — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/raxone-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/003834; product information updated 20/08/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-idebenone-1 -->
+
 ## Safety Considerations
 
 Please refer to the SmPC for safety information. No warnings, contraindications, or drug interaction data were available for this report.
@@ -115,6 +127,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The only EU authorization (Raxone) is cancelled, and safety data could not be retrieved, so the candidate cannot advance to safety screening" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL252556 (idebenone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL252556) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Raxone added as a quotation | Added a sourced section | [Raxone — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/raxone-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

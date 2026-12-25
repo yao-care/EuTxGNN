@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "Lipegfilgrastim"
 predicted_indications: ["primary release disorder of platelets", "severe nonproliferative diabetic retinopathy", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "diabetic retinopathy"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Lipegfilgrastim: predicted new indication primary release disorder of platelets (evidence level L5). Approved use: Lonquex is indicated in adults and in children 2 years of age and old…"
 ---
 
@@ -78,6 +78,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-lipegfilgrastim-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Lonquex (EMA product number EMEA/H/C/002556), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Lonquex is indicated in adults and in children 2 years of age and older for reduction in the duration of neutropenia and the incidence of febrile neutropenia in patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).
+
+Source: [Lonquex — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/lonquex-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002556; product information updated 15/06/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-lipegfilgrastim-1 -->
+
 ## Cytotoxicity
 
 Lipegfilgrastim is a supportive-care growth factor and not an antineoplastic agent itself, so a cytotoxicity assessment does not apply.
@@ -102,11 +114,12 @@ The prediction rests on a model score alone. No trials or publications address p
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL4594230 (lipegfilgrastim): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4594230) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Lonquex added as a quotation | Added a sourced section | [Lonquex — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/lonquex-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

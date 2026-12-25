@@ -5,7 +5,7 @@ parent: High Evidence (L1-L2)
 nav_order: 653
 evidence_level: L2
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Ustekinumab: predicted new indication Dermatitis (evidence level L2). Approved use: Moderate to severe plaque psoriasis in adults who failed…"
 monitor_inn: "Ustekinumab"
 predicted_indications: ["dermatitis", "neonatal dermatomyositis", "acne keloid", "acrodermatitis chronica atrophicans", "amyopathic dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "hydroa vacciniforme, familial", "severe nonproliferative diabetic retinopathy", "pityriasis lichenoides", "acute lichenoid pityriasis"]
@@ -129,6 +129,19 @@ Main entries:
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-ustekinumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Fymskina (EMA product number EMEA/H/C/005805), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Adult Crohn’s disease
+> Fymskina is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist.
+
+Source: [Fymskina — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/fymskina-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005805; product information updated 21/12/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-ustekinumab-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions** (100 interactions recorded; main examples):
@@ -169,6 +182,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "All 13 authorizations are currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "In addition, the drug is currently marketed, with 13 valid licences out of 13" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Selarsdi (ustekinumab-aekn) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87f75b59-e48b-47c7-a4c0-5fe5965660e7) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Fymskina added as a quotation | Added a sourced section | [Fymskina — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/fymskina-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

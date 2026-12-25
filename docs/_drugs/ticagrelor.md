@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Ticagrelor"
 predicted_indications: ["intracranial arteriosclerosis", "Monckeberg arteriosclerosis", "priapism", "ischemic disease", "May-Thurner syndrome", "livedo reticularis", "vascular ectasia", "angiodysplasia", "fibrocartilaginous embolism"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Ticagrelor: predicted new indication Intracranial arteriosclerosis (evidence level L5). Approved use: Prevention of atherothrombotic events in adults with acute coronary s…"
 ---
 
@@ -95,6 +95,19 @@ Direct evidence for ticagrelor in this disease is limited. In the main Phase 3 t
 
 The approved indication covers ACS and prior MI, not intracranial arteriosclerosis.
 
+<!-- review:begin eu-lsmpc-20261225-ticagrelor-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Brilique (EMA product number EMEA/H/C/001241), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Brilique, co-administered with acetylsalicylic acid (ASA), is indicated for the prevention of atherothrombotic events in adult patients with
+> - acute coronary syndromes (ACS) or
+
+Source: [Brilique — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/brilique-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/001241; product information updated 18/08/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-ticagrelor-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-type relations recorded in the knowledge graph (not label text):** liver failure, liver disease, gallbladder disease, intracranial hemorrhage. Intracranial hemorrhage is particularly relevant for a cerebrovascular indication.
@@ -129,6 +142,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Brilinta (ticagrelor) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f7b3f443-e83d-4bf2-0e96-023448fed9a8) |
 | 2026-12-01 | "drug authorised in the EU (as Brilique) to prevent" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Brilique added as a quotation | Added a sourced section | [Brilique — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/brilique-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

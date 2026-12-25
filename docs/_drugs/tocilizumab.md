@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 624
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Tocilizumab"
 predicted_indications: ["ankylosing spondylitis", "hypermobility of coccyx", "inflammatory spondylopathy", "Kummell disease", "vertebral disease"]
 description: "Tocilizumab: predicted new indication Ankylosing spondylitis (evidence level L5). Approved use: Avtozma, in combination with methotrexate (MTX)…"
@@ -92,6 +92,21 @@ In practice this link has not held up. Two Phase 3 placebo-controlled trials in 
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-tocilizumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Avtozma (EMA product number EMEA/H/C/006196), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Rheumatoid arthritis (RA)
+> Avtozma, in combination with methotrexate (MTX), is indicated for:
+> • the treatment of severe, active and progressive RA in adults not previously treated with MTX.
+> • the treatment of moderate to severe active RA in adult patients who have either responded inadequately to, or who were intolerant to, previous therapy with one or more disease- modifying anti-rheumatic drugs (DMARDs) or tumour necrosis factor (TNF) antagonists.
+
+Source: [Avtozma — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/avtozma-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/006196; product information updated 18/09/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-tocilizumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were recorded. Major: deferiprone. Moderate: anticoagulants (warfarin, apixaban, rivaroxaban, dicoumarol), statins (simvastatin, rosuvastatin), nitroimidazoles (metronidazole, tinidazole, secnidazole, benznidazole), chloroquine, hydroxychloroquine, naltrexone, disulfiram and lidocaine. Minor: zinc salts.
@@ -114,13 +129,14 @@ The only direct studies in ankylosing spondylitis were two terminated placebo-co
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Avtozma (tocilizumab) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=581c288f-8015-40ef-a4c3-683c96db193d) |
 | 2026-12-22 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Avtozma (tocilizumab) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=581c288f-8015-40ef-a4c3-683c96db193d) |
 | 2026-12-22 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Avtozma (tocilizumab) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=581c288f-8015-40ef-a4c3-683c96db193d) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Avtozma added as a quotation | Added a sourced section | [Avtozma — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/avtozma-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

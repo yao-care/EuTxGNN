@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 481
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Perampanel"
 predicted_indications: ["beta-ketothiolase deficiency"]
 description: "Perampanel: predicted new indication Beta-ketothiolase deficiency (evidence level L5). Approved use: Fycompa is indicated for the adjunctive treatment of partial-onset se…"
@@ -112,6 +112,20 @@ No visual-epilepsy-specific publications were found. The table below lists the m
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-perampanel-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Fycompa (EMA product number EMEA/H/C/002434), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Fycompa (perampanel) is indicated for the adjunctive treatment of:
+> - partial-onset seizures (POS) with or without secondarily generalised seizures in patients from 4 years of age and older.
+> - primary generalised tonic-clonic (PGTC) seizures in patients from 7 years of age and older with idiopathic generalised epilepsy (IGE).
+
+Source: [Fycompa — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/fycompa-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002434; product information updated 10/07/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-perampanel-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 56 interactions were identified. The ones listed are mostly moderate, with CNS depressants and sedating drugs being the main concern: opioids (morphine, codeine, hydrocodone, opium, difenoxin, diphenoxylate), ethanol, promethazine, chlorpheniramine, dextromethorphan, dronabinol, nabilone, metoclopramide, chloroquine, hydroxychloroquine, dexamethasone and sibutramine. Clarithromycin is a minor interaction.
@@ -157,6 +171,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The only EU authorization is cancelled, and safety label data could not be retrieved" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "and clarification of why the EU authorization was cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-20 | "Detailed mechanism data were not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Fycompa (perampanel) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=71cf3309-e182-473c-8b0b-280cabd0e122) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Fycompa added as a quotation | Added a sourced section | [Fycompa — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/fycompa-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

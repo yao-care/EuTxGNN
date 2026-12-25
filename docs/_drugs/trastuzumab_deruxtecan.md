@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 636
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Trastuzumab deruxtecan"
 predicted_indications: ["drug-induced osteoporosis"]
 description: "Trastuzumab Deruxtecan: predicted new indication Drug-induced osteoporosis (evidence level L5). Approved use: Breast cancerHER2-positive breast cancerEnhertu as monotherapy is ind…"
@@ -91,6 +91,20 @@ Currently no related literature available for drug-induced osteoporosis.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-trastuzumab_deruxtecan-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Enhertu (EMA product number EMEA/H/C/005124), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Breast cancer
+> HER2-positive breast cancer
+> Enhertu in combination with pertuzumab is indicated for the first-line treatment of adult patients with unresectable or metastatic HER2-positive breast cancer (for biomarker-based patient selection, see section 4.2).
+
+Source: [Enhertu — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/enhertu-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005124; product information updated 11/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-trastuzumab_deruxtecan-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -148,6 +162,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "he EU license is also cancelled, and t" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Clarification of the cancelled EU license status" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Enhertu (fam-trastuzumab deruxtecan-nxki) prescribing information, Daiichi Sankyo Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e67e73e-ddf4-4e4d-8b50-09d7514910b6) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Enhertu added as a quotation | Added a sourced section | [Enhertu — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/enhertu-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

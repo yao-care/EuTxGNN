@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 432
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Nitisinone"
 predicted_indications: ["renal tubular acidosis", "galactosemia", "serpinopathy with toxic serpin polymerization", "C1 inhibitor deficiency", "glycogen storage disease", "adult polyglucosan body disease", "glycogen storage disease due to glucose-6-phosphatase deficiency", "Griscelli syndrome", "granulomatous disease, chronic, X-linked", "ermine phenotype"]
 description: "Nitisinone: predicted new indication Renal tubular acidosis (evidence level L5). Approved use: Hereditary tyrosinemia type 1 (HT 1)Orfadin is indicated for the trea…"
@@ -91,6 +91,19 @@ Currently no related literature available for renal tubular acidosis.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-nitisinone-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Nityr (EMA product number EMEA/H/C/004582), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Hereditary tyrosinemia type 1 (HT-1)
+> Nityr is indicated for the treatment of adult and paediatric patients with confirmed diagnosis of hereditary tyrosinemia type 1 (HT-1) in combination with dietary restriction of tyrosine and phenylalanine.
+
+Source: [Nityr — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/nityr-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004582; product information updated 05/06/2023; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-nitisinone-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged in the knowledge graph (not label text):** kidney disease, pyoureter, thrombocytopenia, leukopenia, hypophosphatemia, tyrosinemia. These come from drug-disease contraindication edges in the TxGNN knowledge graph and need confirmation against the official product information. Kidney disease is directly relevant to the predicted indication.
@@ -131,6 +144,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "Clarification of why both EU authorizations are cancelled (for example commercial withdrawal versus a safety reason)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-20 | "Detailed mechanism of action data is not available in the data compiled for this report, so this description relies on the drug's known pharmacology" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Nityr (nitisinone) prescribing information, Cycle Pharmaceuticals Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00fd1905-27e4-420e-8dc5-a69e4ddc1526) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Nityr added as a quotation | Added a sourced section | [Nityr — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/nityr-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

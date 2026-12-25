@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 220
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Emicizumab: predicted new indication Pseudo-von Willebrand disease (evidence level L5). Approved use: Routine prophylaxis of bleeding episodes in patients with haemophilia…"
 monitor_inn: "Emicizumab"
 predicted_indications: ["pseudo-von Willebrand disease", "primary release disorder of platelets", "Glanzmann thrombasthenia", "Scott syndrome", "acquired coagulation factor deficiency", "bleeding diathesis due to a collagen receptor defect", "hemorrhagic disorder due to a constitutional thrombocytopenia", "thrombotic thrombocytopenic purpura", "fetal and neonatal alloimmune thrombocytopenia", "flood factor deficiency"]
@@ -83,6 +83,19 @@ Currently no related literature available.
 
 <!-- review:end eu-lic-20261201s-emicizumab-1 -->
 
+<!-- review:begin eu-lsmpc-20261225-emicizumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Hemlibra (EMA product number EMEA/H/C/004406), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Hemlibra is indicated for routine prophylaxis of bleeding episodes in patients with haemophilia A (congenital factor VIII deficiency):
+> ● with factor VIII inhibitors
+
+Source: [Hemlibra — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/hemlibra-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004406; product information updated 27/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-emicizumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions** (5 interaction records were found; the three below carry a severity rating):
@@ -127,6 +140,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "Clarification of the cancelled EU authorization status" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | “marketed, 1 valid licence out of 1” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Hemlibra added as a quotation | Added a sourced section | [Hemlibra — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/hemlibra-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

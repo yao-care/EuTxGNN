@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Caplacizumab"
 predicted_indications: ["primary release disorder of platelets", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "Scott syndrome", "bleeding diathesis due to a collagen receptor defect", "hemorrhagic disorder due to a constitutional thrombocytopenia", "fetal and neonatal alloimmune thrombocytopenia", "hemophilia", "platelet-type bleeding disorder"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Caplacizumab: predicted new indication primary release disorder of platelets (evidence level L5). Approved use: Cablivi is indicated for the treatment of adults experiencing an epis…"
 ---
 
@@ -80,6 +80,18 @@ Currently no related literature available for the predicted disease.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-caplacizumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Cablivi (EMA product number EMEA/H/C/004426), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Cablivi is indicated for the treatment of adults and adolescents of 12 years of age and older weighing at least 40 kg experiencing an episode of acquired thrombotic thrombocytopenic purpura (aTTP), in conjunction with plasma exchange and immunosuppression.
+
+Source: [Cablivi — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cablivi-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004426; product information updated 27/05/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-caplacizumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen returned 100 records. Examples of Major-level interactions include acetylsalicylic acid, abciximab, alteplase, fondaparinux, acalabrutinib, anagrelide, deferasirox, trastuzumab emtansine, ibritumomab tiuxetan and tositumomab. Most of these involve antiplatelet, anticoagulant or thrombolytic agents, so additive bleeding risk is the main concern. Moderate-level examples include ibuprofen, ketorolac, celecoxib, fluvoxamine, fenfluramine, dexfenfluramine and sibutramine.
@@ -104,11 +116,12 @@ The prediction has a very high model score but no clinical trials, no publicatio
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cablivi (caplacizumab) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2348f06e-8004-4040-832e-e9e86a39f905) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Cablivi added as a quotation | Added a sourced section | [Cablivi — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cablivi-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

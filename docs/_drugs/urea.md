@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 652
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Urea: known uses and market status in the European Union; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -82,6 +82,20 @@ The TxGNN deep-learning model produced candidates for Urea, but every candidate 
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-urea-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Helicobacter Test INFAI (EMA product number EMEA/H/C/000140), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Helicobacter Test INFAI may be used for in vivo diagnosis of gastroduodenal Helicobacter pylori infection in:
+> - adults,
+> - adolescents, who are likely to have peptic ulcer disease.
+
+Source: [Helicobacter Test INFAI — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/helicobacter-test-infai-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000140; product information updated 06/02/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-urea-1 -->
+
 ## Safety Considerations
 
 - **Disease-level contraindication signals (knowledge graph, not label text):** purulent otitis media, ear infection and otitis media.
@@ -93,6 +107,18 @@ The TxGNN deep-learning model produced candidates for Urea, but every candidate 
 These interaction data relate to systemic exposure and may not apply to topical use. Please refer to the SmPC for warnings and contraindications from the label.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Helicobacter Test INFAI added as a quotation | Added a sourced section | [Helicobacter Test INFAI — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/helicobacter-test-infai-epar-product-information_en.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

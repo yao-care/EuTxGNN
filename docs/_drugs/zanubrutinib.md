@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 681
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Zanubrutinib: predicted new indication Myeloid leukemia (evidence level L5). Approved use: Waldenström's macroglobulinaemia (WM) after at least one prior therap…"
 monitor_inn: "Zanubrutinib"
 predicted_indications: ["myeloid leukemia", "vertebral anomalies and variable endocrine and T-cell dysfunction", "ganglioneuroblastoma (disease)", "retroperitoneal neoplasm", "Ewing sarcoma", "neuroblastoma"]
@@ -106,6 +106,19 @@ None of these publications studies zanubrutinib in myeloid leukemia. They are th
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-zanubrutinib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Brukinsa (EMA product number EMEA/H/C/004978), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> BRUKINSA as monotherapy is indicated for the treatment of adult patients with Waldenström’s macroglobulinaemia (WM) who have received at least one prior therapy, or in first line treatment for patients unsuitable for chemo-immunotherapy.
+> BRUKINSA as monotherapy is indicated for the treatment of adult patients with marginal zone lymphoma (MZL) who have received at least one prior anti-CD20-based therapy.
+
+Source: [Brukinsa — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/brukinsa-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004978; product information updated 09/12/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-zanubrutinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -166,6 +179,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The compiled data also show the EU authorization as cancelled, which should be verified" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Verification of the current EU marketing authorization status, since the data show it as cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data for zanubrutinib is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Brukinsa (zanubrutinib) prescribing information, BeOne Medicines USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e08fe23-d70e-424c-bc51-1222e320f902) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Brukinsa added as a quotation | Added a sourced section | [Brukinsa — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/brukinsa-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 625
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Tocofersolan: predicted new indication amenorrhea (disease) (evidence level L5). Approved use: Vitamin E deficiency due to digestive malabsorption in paediatric pat…"
 monitor_inn: "Tocofersolan"
 predicted_indications: ["amenorrhea (disease)", "acne (disease)"]
@@ -77,6 +77,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-tocofersolan-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Vedrop (EMA product number EMEA/H/C/000920), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Vedrop is indicated in vitamin E deficiency due to digestive malabsorption in paediatric patients with congenital chronic cholestasis or hereditary chronic cholestasis, from birth (full term newborns) up to 18 years of age.
+
+Source: [Vedrop — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/vedrop-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000920; product information updated 16/12/2024; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-tocofersolan-1 -->
+
 ## Safety Considerations
 
 Please refer to the SmPC for safety information. No drug interaction records were found in the data compiled for this report. High-dose vitamin E has been associated with bleeding risk, and any future development should assess this, particularly with anticoagulants.
@@ -120,6 +132,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The only EU authorization is cancelled, and safety and mechanism data are incomplete" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "the cancelled authorization status and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2108106 (tocofersolan): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108106) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Vedrop added as a quotation | Added a sourced section | [Vedrop — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/vedrop-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

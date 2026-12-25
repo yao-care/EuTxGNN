@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "Dexmedetomidine"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "migraine disorder", "migraine with brainstem aura", "headache disorder", "trigeminal autonomic cephalalgia"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Dexmedetomidine: predicted new indication nephrogenic syndrome of inappropriate antidiuresis (evidence level L5). Approved use: For sedation of adult intensive care unit patients requiring a sedati…"
 ---
 
@@ -78,6 +78,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-dexmedetomidine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Dexdor (EMA product number EMEA/H/C/002268), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> For sedation of adult ICU (Intensive Care Unit) patients requiring a sedation level not deeper than arousal in response to verbal stimulation (corresponding to Richmond Agitation-Sedation Scale (RASS) 0 to -3).
+> For sedation of non-intubated adult patients prior to and/or during diagnostic or surgical procedures requiring sedation, i.e. procedural/awake sedation.
+
+Source: [Dexdor — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/dexdor-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002268; product information updated 28/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-dexmedetomidine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 59 interacting drugs were identified. Those with a moderate level include morphine, liposomal morphine, opium, dronabinol, nabilone, papaverine, sibutramine, diphenoxylate, ethanol, amyl nitrite, diazoxide and phentolamine. This suggests additive sedative or blood-pressure effects, so co-administration needs monitoring. Several others (e.g. pantoprazole, lansoprazole, vancomycin, atropine, amphotericin B, potassium chloride, famotidine, ursodeoxycholic acid) have an unclassified interaction level.
@@ -102,11 +115,12 @@ The prediction has no supporting trials or literature, and the known pathology (
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Precedex (dexmedetomidine hydrochloride) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=92b7ddaa-e45a-4b64-a802-bb5df8771dd6) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Dexdor added as a quotation | Added a sourced section | [Dexdor — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/dexdor-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

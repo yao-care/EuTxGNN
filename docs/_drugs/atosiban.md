@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 68
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Atosiban: predicted new indication Primary hereditary glaucoma (evidence level L5). Approved use: Delay of imminent pre-term birth in pregnant adult women (regular ute…"
 monitor_inn: "Atosiban"
 predicted_indications: ["primary hereditary glaucoma", "open-angle glaucoma", "congenital hypotrichosis milia", "alopecia", "hypotrichosis simplex of the scalp", "vascular disease", "diffuse alopecia areata", "arterial thoracic outlet syndrome", "venous thoracic outlet syndrome", "visceral calciphylaxis"]
@@ -80,6 +80,22 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-atosiban-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Atosiban SUN (EMA product number EMEA/H/C/002329), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Atosiban is indicated to delay imminent pre-term birth in pregnant adult women with:
+> - regular uterine contractions of at least 30 seconds duration at a rate of ≥ 4 per 30 minutes
+> - a cervical dilation of 1 to 3 cm (0-3 for nulliparas) and effacement of ≥ 50%
+> - a gestational age from 24 until 33 completed weeks
+> - a normal foetal heart rate
+
+Source: [Atosiban SUN — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/atosiban-sun-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002329; product information updated 20/06/2024; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-atosiban-1 -->
+
 ## Safety Considerations
 
 - **Pharmacological targets**: Atosiban acts on the oxytocin receptor and the vasopressin V1A, V1B and V2 receptors. Any new use would need to account for effects on these pathways.
@@ -117,6 +133,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-12 | Removed: "The product is also no longer authorized in the EU" | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL382301 (atosiban): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL382301) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Atosiban SUN added as a quotation | Added a sourced section | [Atosiban SUN — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/atosiban-sun-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

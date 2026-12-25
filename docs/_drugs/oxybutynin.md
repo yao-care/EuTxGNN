@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 456
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Oxybutynin"
 predicted_indications: ["restless legs syndrome", "gastroduodenitis", "peptic ulcer disease"]
 description: "Oxybutynin: predicted new indication Restless legs syndrome (evidence level L5). Approved use: Symptomatic treatment of urge incontinence and/or increased urinary f…"
@@ -94,6 +94,18 @@ Currently no related literature available for restless legs syndrome.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-oxybutynin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Kentera (previously Oxybutynin Nicobrand) (EMA product number EMEA/H/C/000532), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Symptomatic treatment of urge incontinence and/or increased urinary frequency and urgency as may occur in adult patients with unstable bladder.
+
+Source: [Kentera (previously Oxybutynin Nicobrand) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/kentera-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000532; product information updated 08/04/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-oxybutynin-1 -->
+
 ## Safety Considerations
 
 **Contraindications suggested by the knowledge graph** (these come from drug-disease relationships in the TxGNN knowledge graph, not from label text, and should be confirmed against the SmPC):
@@ -128,11 +140,12 @@ The restless legs syndrome prediction is supported only by a model score, with n
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Oxybutynin Chloride Extended Release (oxybutynin chloride) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b5653b7e-1e3b-4da3-b3a2-33318f448c67) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Kentera (previously Oxybutynin Nicobrand) added as a quotation | Added a sourced section | [Kentera (previously Oxybutynin Nicobrand) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/kentera-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

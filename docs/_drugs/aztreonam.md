@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 80
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Aztreonam: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Suppressive therapy of chronic pulmonary infections due to Pseudomona…"
 monitor_inn: "Aztreonam"
 predicted_indications: ["hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "gonococcal urethritis", "Ureaplasma urethritis", "blood group incompatibility", "premalignant hematological system disease", "epiglottitis", "monoclonal gammopathy", "xanthogranulomatous pyelonephritis"]
@@ -108,6 +108,19 @@ Currently no related literature is available for hyperamylasemia. The table belo
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-aztreonam-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Cayston (EMA product number EMEA/H/C/000996), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Cayston is indicated for the suppressive therapy of chronic pulmonary infections due to Pseudomonas aeruginosa in patients with cystic fibrosis (CF) aged 6 years and older.
+> Consideration should be given to official guidance on the appropriate use of antibacterial agents.
+
+Source: [Cayston — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cayston-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000996; product information updated 09/03/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-aztreonam-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals from the knowledge graph (not label text):** kidney disease, pyoureter, liver disease, gallbladder disease, *Clostridium difficile* colitis, perinatal necrotizing enterocolitis, bronchial disease.
@@ -160,6 +173,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "Both EU authorizations are cancelled, so there is no currently marketed product" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "why EU authorizations were cancelled and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: aztreonam prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d4500795-3b07-4a7d-b432-73cafbb3dbc6) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Cayston added as a quotation | Added a sourced section | [Cayston — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cayston-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

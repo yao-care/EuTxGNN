@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 280
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Gefitinib: predicted new indication Fibromatosis, gingival (evidence level L5). Approved use: Locally advanced or metastatic NSCLC with activating EGFR tyrosine ki…"
 monitor_inn: "Gefitinib"
 predicted_indications: ["fibromatosis, gingival", "fibroma of lung", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "hamartoma of lung", "lung benign neoplasm", "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome", "lung germ cell tumor", "pulmonary sulcus neoplasm", "junctional epidermolysis bullosa"]
@@ -80,6 +80,18 @@ Currently no related literature available for gingival fibromatosis.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-gefitinib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Iressa (EMA product number EMEA/H/C/001016), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> IRESSA is indicated as monotherapy for the treatment of adult patients with locally advanced or metastatic non-small cell lung cancer (NSCLC) with activating mutations of EGFR-TK (see section 4.4).
+
+Source: [Iressa — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/iressa-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/001016; product information updated 19/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-gefitinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -138,6 +150,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The only EU authorization is cancelled, and the safety data compiled are incomplete" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "given the cancelled EU authorization" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Iressa (gefitinib) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=827d60e8-7e07-41b7-c28b-49ef1c4a5a41) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Iressa added as a quotation | Added a sourced section | [Iressa — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/iressa-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

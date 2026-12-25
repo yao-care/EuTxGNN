@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Niraparib"
 predicted_indications: ["epiglottis neoplasm", "cystic neoplasm", "benign neoplasm of hypopharynx", "benign neoplasm of tongue", "benign neoplasm of floor of mouth", "cervical neuroblastoma", "tumor of testis and paratestis", "inner ear neoplasm", "pre-malignant neoplasm", "schwannoma of jugular foramen"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Niraparib: predicted new indication epiglottis neoplasm (evidence level L5). Approved use: Zejula is indicated: as monotherapy for the maintenance treatment of…"
 ---
 
@@ -80,6 +80,20 @@ Currently no related literature available for epiglottis neoplasm.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-niraparib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Zejula (EMA product number EMEA/H/C/004249), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Zejula is indicated:
+> • as monotherapy for the maintenance treatment of adult patients with advanced epithelial (FIGO Stages III and IV) high-grade ovarian, fallopian tube or primary peritoneal cancer who are in response (complete or partial) following completion of first-line platinum-based chemotherapy.
+> • as monotherapy for the maintenance treatment of adult patients with platinum-sensitive relapsed high grade serous epithelial ovarian, fallopian tube, or primary peritoneal cancer who are in response (complete or partial) to platinum-based chemotherapy.
+
+Source: [Zejula — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/zejula-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004249; product information updated 10/06/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-niraparib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -115,11 +129,12 @@ The prediction score is high (0.9999), but no trials or publications study nirap
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zejula (niraparib) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b7f675e2-159c-490c-b6f4-3f16d9492b7d) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Zejula added as a quotation | Added a sourced section | [Zejula — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/zejula-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

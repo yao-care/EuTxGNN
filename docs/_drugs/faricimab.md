@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 253
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Faricimab: known uses and market status in the European Union; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -82,11 +82,38 @@ The TxGNN deep-learning model produced no candidate with a score of 0.99 or high
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-faricimab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Vabysmo (EMA product number EMEA/H/C/005642), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Vabysmo is indicated for the treatment of adult patients with:
+> • neovascular (wet) age-related macular degeneration (nAMD),
+> • visual impairment due to diabetic macular oedema (DME),
+> • visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO).
+
+Source: [Vabysmo — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/vabysmo-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005642; product information updated 11/12/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-faricimab-1 -->
+
 ## Safety Considerations
 
 Please refer to the SmPC for safety information.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Vabysmo added as a quotation | Added a sourced section | [Vabysmo — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/vabysmo-epar-product-information_en.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

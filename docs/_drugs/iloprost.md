@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Iloprost"
 predicted_indications: ["hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "pulmonary arteriovenous malformation (disease)", "diffuse alopecia areata"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Iloprost: predicted new indication hypotrichosis simplex of the scalp (evidence level L5). Approved use: Treatment of patients with primary pulmonary hypertension…"
 ---
 
@@ -77,6 +77,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-iloprost-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Ventavis (EMA product number EMEA/H/C/000474), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Treatment of adult patients with primary pulmonary hypertension, classified as NYHA functional class III, to improve exercise capacity and symptoms.
+
+Source: [Ventavis — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/ventavis-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000474; product information updated 16/12/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-iloprost-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction query. Those listed as Moderate include epinephrine, acetylsalicylic acid, canagliflozin, dapagliflozin, empagliflozin, ertugliflozin, ephedrine, mannitol, glycerin, papaverine, fenfluramine, dexfenfluramine and sibutramine. Some further interactions have an unknown severity level (e.g. calcitriol, pantoprazole, morphine, metformin, omeprazole).
@@ -101,11 +113,12 @@ The prediction has no supporting trials or publications, no mechanistic link is 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for iloprost are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aurlumyn (iloprost) prescribing information, BTG International Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=34036fc0-6832-d066-e063-6394a90a18a4) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Ventavis added as a quotation | Added a sourced section | [Ventavis — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/ventavis-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

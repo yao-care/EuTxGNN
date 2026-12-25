@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "Denosumab"
 predicted_indications: ["severe nonproliferative diabetic retinopathy", "diabetic retinopathy"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Denosumab: predicted new indication severe nonproliferative diabetic retinopathy (evidence level L5). Approved use: Treatment of osteoporosis in postmenopausal women and in men at incre…"
 ---
 
@@ -101,6 +101,18 @@ Showing 20 of 32 EMA authorisations.
 
 The licence list is partial; more records exist in the local data.
 
+<!-- review:begin eu-lsmpc-20261225-denosumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Acvybra (EMA product number EMEA/H/C/006734), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Acvybra significantly reduces the risk of vertebral, non-vertebral and hip fractures.
+
+Source: [Acvybra — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/acvybra-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/006734; product information updated 14/07/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-denosumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen returned 100 entries, all of Moderate level among those shown. The main ones are corticosteroids (hydrocortisone, triamcinolone, dexamethasone, betamethasone, budesonide, prednisolone, prednisone, methylprednisolone), immunosuppressants (tacrolimus, mercaptopurine), and radiopharmaceuticals or biologics (ibritumomab tiuxetan, tositumomab, dupilumab).
@@ -124,11 +136,12 @@ The model score is high, but no trial or publication studies denosumab in severe
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Conexxence (denosumab) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=39a0a789-778f-4695-b3a9-61643e6396cd) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Acvybra added as a quotation | Added a sourced section | [Acvybra — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/acvybra-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

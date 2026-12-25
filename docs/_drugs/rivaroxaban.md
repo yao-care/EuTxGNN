@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 532
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Rivaroxaban: predicted new indication Rheumatoid arthritis (evidence level L5). Approved use: Prevention of venous thromboembolism (VTE) in adults undergoing elect…"
 monitor_inn: "Rivaroxaban"
 predicted_indications: ["rheumatoid arthritis", "gout", "HIV infectious disease", "brachydactyly-syndactyly syndrome"]
@@ -92,6 +92,19 @@ Currently no related clinical trials registered.
 
 <!-- review:end eu-lic-20261201s-rivaroxaban-1 -->
 
+<!-- review:begin eu-lsmpc-20261225-rivaroxaban-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Rivaroxaban Accord (EMA product number EMEA/H/C/005279), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Rivaroxaban Accord, co-administered with acetylsalicylic acid (ASA) alone or with ASA plus clopidogrel or ticlopidine, is indicated for the prevention of atherothrombotic events in adult patients after an acute coronary syndrome (ACS) with elevated cardiac biomarkers (see sections 4.3, 4.4 and 5.1).
+> Rivaroxaban Accord, co-administered with acetylsalicylic acid (ASA), is indicated for the prevention of atherothrombotic events in adult patients with coronary artery disease (CAD) or symptomatic peripheral artery disease (PAD) at high risk of ischaemic events.
+
+Source: [Rivaroxaban Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/rivaroxaban-accord-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005279; product information updated 28/08/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-rivaroxaban-1 -->
+
 ## Safety Considerations
 
 - **Disease contraindications flagged in the knowledge graph (not label text)**: liver failure, kidney disease, pyoureter, liver disease, gallbladder disease, blood coagulation disease.
@@ -130,6 +143,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xarelto (rivaroxaban) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610) |
 | 2026-12-01 | “All four EU authorizations are valid” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | “all four EU authorizations currently valid” → pointer | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Rivaroxaban Accord added as a quotation | Added a sourced section | [Rivaroxaban Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/rivaroxaban-accord-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

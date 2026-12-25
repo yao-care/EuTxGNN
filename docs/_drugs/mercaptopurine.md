@@ -5,7 +5,7 @@ parent: Medium Evidence (L3-L4)
 nav_order: 394
 evidence_level: L3
 indication_count: 8
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "mercaptopurine"
 predicted_indications: ["myeloid leukemia", "pregerminal center chronic lymphocytic leukemia/small lymphocytic lymphoma", "chronic lymphocytic leukemia/small lymphocytic lymphoma with immunoglobulin heavy chain variable-region gene somatic hypermutation", "pulmonary blastoma", "Hodgkins lymphoma", "primary pulmonary lymphoma", "small cell lung carcinoma", "well-differentiated fetal adenocarcinoma of the lung"]
 description: "Mercaptopurine: predicted new indication Myeloid leukemia (evidence level L3). Approved use: Xaluprine is indicated for the treatment of acute lymphoblastic leuka…"
@@ -123,6 +123,18 @@ Most registered trials below are multi-agent protocols in which mercaptopurine's
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-mercaptopurine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Xaluprine (previously Mercaptopurine Nova Laboratories) (EMA product number EMEA/H/C/002022), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Xaluprine is indicated for the treatment of acute lymphoblastic leukaemia (ALL) in adults, adolescents and children.
+
+Source: [Xaluprine (previously Mercaptopurine Nova Laboratories) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/xaluprine-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002022; product information updated 25/09/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-mercaptopurine-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -173,6 +185,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-12-01 | “marketed in the EU” → EU brand name Xaluprine | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-22 | "Detailed mechanism-of-action data for mercaptopurine are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: mercaptopurine prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a366cf3-91f0-4aa4-8f34-a7a27cad8f15) |
 | 2026-12-22 | "Detailed mechanism-of-action data for mercaptopurine are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: mercaptopurine prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a366cf3-91f0-4aa4-8f34-a7a27cad8f15) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Xaluprine (previously Mercaptopurine Nova Laboratories) added as a quotation | Added a sourced section | [Xaluprine (previously Mercaptopurine Nova Laboratories) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/xaluprine-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 26
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Aflibercept: predicted new indication Esotropia (evidence level L5). Approved use: Neovascular (wet) age-related macular degeneration (AMD)…"
 monitor_inn: "Aflibercept"
 predicted_indications: ["esotropia"]
@@ -110,6 +110,19 @@ Nine further biosimilar authorisations (Afiveg, Afqlir, Yesafili, Vgenfli, Eyden
 
 <!-- review:end eu-lic-20261106-aflibercept-1 -->
 
+<!-- review:begin eu-lsmpc-20261225-aflibercept-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Afiveg (EMA product number EMEA/H/C/006761), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Afiveg is indicated for adults for the treatment of
+> • neovascular (wet) age-related macular degeneration (AMD) (see section 5.1),
+
+Source: [Afiveg — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/afiveg-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/006761; product information updated 19/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-aflibercept-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -159,6 +172,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pavblu (aflibercept-ayyh) prescribing information, Amgen, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c61062f3-80ec-4a20-8c28-46e468592a06) |
 | 2026-12-01 | “All 14 listed authorisations are valid” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | “marketed, 14 of 14 valid, …” → safety review point only | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Afiveg added as a quotation | Added a sourced section | [Afiveg — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/afiveg-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

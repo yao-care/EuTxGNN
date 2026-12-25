@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Ivosidenib"
 predicted_indications: ["bulbar polio"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Ivosidenib: predicted new indication bulbar polio (evidence level L5). Approved use: Tibsovo in combination with azacitidine is indicated for the treatmen…"
 ---
 
@@ -77,6 +77,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-ivosidenib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Tibsovo (EMA product number EMEA/H/C/005936), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Tibsovo in combination with azacitidine is indicated for the treatment of adult patients with newly diagnosed acute myeloid leukaemia (AML) with an isocitrate dehydrogenase-1 (IDH1) R132 mutation who are not eligible to receive standard induction chemotherapy (see section 5.1).
+> Tibsovo monotherapy is indicated for the treatment of adult patients with locally advanced or metastatic cholangiocarcinoma with an IDH1 R132 mutation who were previously treated by at least one prior line of systemic therapy (see section 5.1).
+
+Source: [Tibsovo — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tibsovo-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005936; product information updated 25/02/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-ivosidenib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -109,11 +122,12 @@ The prediction rests only on a model score. No clinical trials or publications a
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tibsovo (ivosidenib) prescribing information, Servier Pharmaceutical LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=65d254c0-67ad-42c4-b972-ad463b755b2d) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Tibsovo added as a quotation | Added a sourced section | [Tibsovo — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tibsovo-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

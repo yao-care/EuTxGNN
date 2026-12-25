@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 535
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Romiplostim: predicted new indication Primary release disorder of platelets (evidence level L5). Approved use: Primary immune thrombocytopenia (ITP) in adults refractory to other t…"
 monitor_inn: "Romiplostim"
 predicted_indications: ["primary release disorder of platelets", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "fetal and neonatal alloimmune thrombocytopenia", "Scott syndrome", "hemorrhagic disorder due to a constitutional thrombocytopenia", "bleeding diathesis due to a collagen receptor defect", "platelet-type bleeding disorder", "autosomal dominant macrothrombocytopenia", "Ehlers-Danlos syndrome, fibronectinemic type"]
@@ -81,6 +81,19 @@ Currently no related clinical trials registered.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-romiplostim-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Nplate (EMA product number EMEA/H/C/000942), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Adults:
+> Nplate is indicated for the treatment of primary immune thrombocytopenia (ITP) in adult patients who are refractory to other treatments (e.g. corticosteroids, immunoglobulins) (see sections 4.2 and 5.1).
+
+Source: [Nplate — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/nplate-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000942; product information updated 15/10/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-romiplostim-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: A **Major**-level interaction with carfilzomib is recorded. The pharmacology data also confirms the thrombopoietin receptor (MPL) as the drug's target.
@@ -122,6 +135,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The EU authorization is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "(cancelled)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Nplate added as a quotation | Added a sourced section | [Nplate — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/nplate-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

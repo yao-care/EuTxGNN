@@ -5,7 +5,7 @@ parent: Medium Evidence (L3-L4)
 nav_order: 569
 evidence_level: L3
 indication_count: 8
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Sofosbuvir"
 predicted_indications: ["hepatitis B virus infection", "hepatitis E virus infection", "hepatitis, viral, animal", "hepatitis A virus infection", "Omsk hemorrhagic fever", "chronic hepatitis B virus infection", "Kyasanur forest disease", "HIV infectious disease"]
 description: "Sofosbuvir: predicted new indication Hepatitis B virus infection (evidence level L3). Approved use: Sovaldi is indicated in combination with other medicinal products for…"
@@ -108,6 +108,19 @@ One signal does support further study. A retrospective observation in patients w
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-sofosbuvir-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Sovaldi (EMA product number EMEA/H/C/002798), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Sovaldi is indicated in combination with other medicinal products for the treatment of chronic hepatitis C (CHC) in adults and paediatric patients aged 3 years and above (see sections 4.2, 4.4 and 5.1).
+> For hepatitis C virus (HCV) genotype specific activity, see sections 4.4 and 5.1.
+
+Source: [Sovaldi — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/sovaldi-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002798; product information updated 09/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-sofosbuvir-1 -->
+
 ## Safety Considerations
 
 - **Hepatitis B reactivation**: Published reports and cohort data describe HBV reactivation in people with HBV exposure who receive sofosbuvir-based regimens for hepatitis C. This matters directly for any use in hepatitis B.
@@ -143,6 +156,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-12-01 | "and it is currently marketed in the EU." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-22 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Sovaldi (sofosbuvir) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=80beab2c-396e-4a37-a4dc-40fdb62859cf) |
 | 2026-12-22 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Sovaldi (sofosbuvir) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=80beab2c-396e-4a37-a4dc-40fdb62859cf) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Sovaldi added as a quotation | Added a sourced section | [Sovaldi — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/sovaldi-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

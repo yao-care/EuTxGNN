@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 143
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Cetrorelix: predicted new indication hypertrichosis (evidence level L5). Approved use: Prevention of premature ovulation in patients undergoing controlled o…"
 monitor_inn: "Cetrorelix"
 predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "persistent fetal circulation syndrome", "familial isolated trichomegaly", "familial male-limited precocious puberty", "aromatase excess syndrome", "centra precocious puberty 1"]
@@ -81,6 +81,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-cetrorelix-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Cetrotide (EMA product number EMEA/H/C/000233), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Prevention of premature ovulation in patients undergoing a controlled ovarian stimulation, followed by oocyte pick-up and assisted reproductive techniques.
+> In clinical trials Cetrotide was used with human menopausal gonadotropin (HMG), however, limited experience with recombinant follicle-stimulating hormone (FSH) suggested similar efficacy.
+
+Source: [Cetrotide — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cetrotide-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000233; product information updated 27/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-cetrorelix-1 -->
+
 ## Safety Considerations
 
 Pharmacology data identify the GnRH1 receptor (GNRHR) as the target of cetrorelix. No interaction data with other drugs were available.
@@ -124,6 +137,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "the cancelled EU authorization status and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism-of-action data were not available in the data compiled for this report, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cetrotide (cetrorelix acetate) prescribing information, EMD Serono, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aca7768e-28a7-4027-b1d8-e66247665f79) |
 | 2026-12-01 | “marketed, 1 valid licence of 1” → pointer to Quick Overview and table | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Cetrotide added as a quotation | Added a sourced section | [Cetrotide — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cetrotide-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

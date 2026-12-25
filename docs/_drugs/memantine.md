@@ -6,7 +6,7 @@ nav_order: 392
 drugbank_id: DB01043
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Memantine: predicted new indication Pulmonary hypertension (evidence level L5). Approved use: Treatment of patients with moderate to severe Alzheimer's disease"
 monitor_inn: "Memantine"
 predicted_indications: ["pulmonary hypertension", "migraine disorder", "kyphoscoliotic heart disease", "migraine with brainstem aura"]
@@ -115,6 +115,18 @@ The remaining three authorisations (Axura, Ebixa, Marixino) carry the same indic
 
 <!-- review:end eu-lic-20261106-memantine-2 -->
 
+<!-- review:begin eu-lsmpc-20261225-memantine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Axura (EMA product number EMEA/H/C/000378), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Treatment of patients with moderate to severe Alzheimer’s disease.
+
+Source: [Axura — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/axura-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000378; product information updated 20/06/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-memantine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (derived from drug-disease links in the TxGNN knowledge graph, not from label text): liver disease, gallbladder disease, impaired renal function.
@@ -156,6 +168,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "and are also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | Removed: "with 8 valid licences out of 8" | Corrected (revised 2026-12-01; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: memantine hydrochloride prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0e6977ef-6a0a-4bd9-b500-6ceb15abbd5e) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Axura added as a quotation | Added a sourced section | [Axura — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/axura-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

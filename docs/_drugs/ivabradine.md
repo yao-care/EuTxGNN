@@ -6,7 +6,7 @@ nav_order: 338
 drugbank_id: DB09083
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ivabradine: predicted new indication hypertrichosis (disease) (evidence level L5). Approved use: Symptomatic treatment of chronic stable angina pectoris"
 monitor_inn: "Ivabradine"
 predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "nephrogenic syndrome of inappropriate antidiuresis"]
@@ -104,6 +104,21 @@ The current status of each authorisation is shown in the table below. Dosage for
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-ivabradine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Corlentor (EMA product number EMEA/H/C/000598), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Symptomatic treatment of chronic stable angina pectoris
+> Ivabradine is indicated for the symptomatic treatment of chronic stable angina pectoris in coronary artery disease adults with normal sinus rhythm and heart rate ≥ 70 bpm. Ivabradine is indicated :
+> - in adults unable to tolerate or with a contraindication to the use of beta-blockers
+> - or in combination with beta-blockers in patients inadequately controlled with an optimal beta- blocker dose.
+
+Source: [Corlentor — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/corlentor-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000598; product information updated 17/11/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-ivabradine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were recorded. The first 20 retrieved included these **Major** interactions: aprepitant, clarithromycin, clotrimazole, cobicistat, cisapride, dolasetron, granisetron, levofloxacin, ondansetron, palonosetron and papaverine.
@@ -152,6 +167,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Replaced "All five authorizations are listed as valid" | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "In addition, no EU authorization for ivabradine is currently valid" | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "since all five authorizations are listed as valid" | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Corlentor added as a quotation | Added a sourced section | [Corlentor — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/corlentor-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

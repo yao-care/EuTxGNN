@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 543
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Sacituzumab Govitecan: predicted new indication Drug-induced osteoporosis (evidence level L5). Approved use: Monotherapy for adult patients with unresectable or metastatic triple…"
 monitor_inn: "Sacituzumab govitecan"
 predicted_indications: ["drug-induced osteoporosis", "severe nonproliferative diabetic retinopathy", "diabetic retinopathy", "diabetic cataract"]
@@ -80,6 +80,22 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-sacituzumab_govitecan-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Trodelvy (EMA product number EMEA/H/C/005182), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Triple-Negative Breast Cancer
+> Trodelvy is indicated:
+> • in combination with pembrolizumab, for the treatment of adult patients with unresectable locally advanced or metastatic triple-negative breast cancer (TNBC) who have not received prior systemic therapy for metastatic disease and whose tumours express PD-L1 with a combined positive score (CPS) ≥ 10 (see sections 4.2 and 5.1).
+> • as monotherapy for the treatment of adult patients with unresectable locally advanced or metastatic triple-negative breast cancer (TNBC) who have not received prior systemic therapy for metastatic disease and who are not candidates for PD-1 or PD-L1 inhibitor therapy (see section 5.1).
+> • as monotherapy for the treatment of adult patients with unresectable or metastatic TNBC who have received two or more prior systemic therapies, including at least one of them for advanced disease (see section 5.1)
+
+Source: [Trodelvy — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/trodelvy-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005182; product information updated 15/12/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-sacituzumab_govitecan-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -138,6 +154,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The EU authorization is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "of why the EU authorization was cancelled and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Trodelvy (sacituzumab govitecan) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=57a597d2-03f0-472e-b148-016d7169169d) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Trodelvy added as a quotation | Added a sourced section | [Trodelvy — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/trodelvy-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

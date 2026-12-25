@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 493
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Ponatinib"
 predicted_indications: ["fibromatosis, gingival", "liposarcoma"]
 description: "Ponatinib: predicted new indication Fibromatosis, gingival (evidence level L5). Approved use: Iclusig is indicated in adult patients with chronic phase…"
@@ -80,6 +80,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-ponatinib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Iclusig (EMA product number EMEA/H/C/002695), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Iclusig is indicated as monotherapy in adult patients with
+> • chronic phase, accelerated phase, or blast phase chronic myeloid leukaemia (CML) who are resistant to dasatinib or nilotinib; who are intolerant to dasatinib or nilotinib and for whom subsequent treatment with imatinib is not clinically appropriate; or who have the T315I mutation
+
+Source: [Iclusig — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/iclusig-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002695; product information updated 31/07/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-ponatinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -125,11 +138,12 @@ Other predictions for ponatinib have somewhat more support than the lead predict
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Iclusig (ponatinib hydrochloride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=16d804b6-4957-43ee-b18c-3b36ec37c5ac) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Iclusig added as a quotation | Added a sourced section | [Iclusig — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/iclusig-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

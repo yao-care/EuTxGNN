@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 132
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Carmustine: known uses and market status in the European Union; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -93,6 +93,23 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Carmustine, 
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-carmustine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Carmustine medac (previously Carmustine Obvius) (EMA product number EMEA/H/C/004326), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Carmustine is indicated in adults in the following malignant neoplasms as a single agent or in combination with other antineoplastic agents and/or other therapeutic measures (radiotherapy, surgery):
+> - Brain tumours (glioblastoma, Brain-stem gliomas, medulloblastoma, astrocytoma and ependymoma), brain metastases
+> - Secondary therapy in non-Hodgkin’s lymphoma and Hodgkin’s disease
+> - Tumours of the gastrointestinal tract,
+> - Malignant melanoma in combination with other antineoplastic medicinal products.
+> - as conditioning treatment prior to autologous haematopoietic progenitor cell transplantation (HPCT) in malignant haematological diseases (Hodgkin’s disease / Non-hodgkin’s lymphoma).
+
+Source: [Carmustine medac (previously Carmustine Obvius) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/carmustine-medac-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004326; product information updated 03/09/2024; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-carmustine-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -113,6 +130,18 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Carmustine, 
   - Level unknown: pantoprazole, omeprazole, lansoprazole, ranitidine, famotidine, morphine, vancomycin, prednisone, prednisolone, hydrocortisone, dexamethasone, aprepitant, ondansetron, metronidazole, loperamide, potassium chloride, vitamin A
 
 Label warnings and contraindications were not available, so please refer to the SmPC for full safety information.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Carmustine medac (previously Carmustine Obvius) added as a quotation | Added a sourced section | [Carmustine medac (previously Carmustine Obvius) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/carmustine-medac-epar-product-information_en.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

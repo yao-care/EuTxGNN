@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 192
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Dimethyl Fumarate: known uses and market status in the European Union; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -90,6 +90,18 @@ The TxGNN deep-learning model has no candidate indication with a score of 0.99 o
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-dimethyl_fumarate-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Dimethyl fumarate Accord (EMA product number EMEA/H/C/006471), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Dimethyl fumarate Accord is indicated for the treatment of adult and paediatric patients aged 13 years and older with relapsing remitting multiple sclerosis (RRMS).
+
+Source: [Dimethyl fumarate Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/dimethyl-fumarate-accord-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/006471; product information updated 23/09/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-dimethyl_fumarate-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen returned 100 entries, all of the ones shown being moderate-level. The main groups are:
@@ -100,6 +112,18 @@ The TxGNN deep-learning model has no candidate indication with a score of 0.99 o
 - **Safety signals from the literature**: DMF can cause sustained moderate to severe lymphopenia, which is associated with progressive multifocal leukoencephalopathy (PML). The reported PML incidence in DMF-treated patients is low (about 0.02 per 1000 patients).
 
 Please refer to the SmPC for full warnings and contraindications.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Dimethyl fumarate Accord added as a quotation | Added a sourced section | [Dimethyl fumarate Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/dimethyl-fumarate-accord-epar-product-information_en.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

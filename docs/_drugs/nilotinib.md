@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 429
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Nilotinib"
 predicted_indications: ["dermatofibrosarcoma protuberans"]
 description: "Nilotinib: predicted new indication Dermatofibrosarcoma protuberans (evidence level L5). Approved use: Tasigna is indicated for the treatment of: adult and paediatric patie…"
@@ -83,6 +83,21 @@ Currently no related clinical trials registered for dermatofibrosarcoma protuber
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-nilotinib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Nilotinib Accord (EMA product number EMEA/H/C/006315), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Nilotinib Accord is indicated for the treatment of:
+> - adult and paediatric patients with newly diagnosed Philadelphia chromosome positive chronic myelogenous leukaemia (CML) in the chronic phase,
+> - adult patients with chronic phase and accelerated phase Philadelphia chromosome positive CML with resistance or intolerance to prior therapy including imatinib. Efficacy data in patients with CML in blast crisis are not available,
+> - paediatric patients with chronic phase Philadelphia chromosome positive CML with resistance or intolerance to prior therapy including imatinib.
+
+Source: [Nilotinib Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/nilotinib-accord-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/006315; product information updated 11/09/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-nilotinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -139,6 +154,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "since both authorizations are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cavhanza (nilotinib) prescribing information, Cycle Pharmaceuticals Ltd](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98b197ea-bca4-427e-8737-97f70a3262bc) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Nilotinib Accord added as a quotation | Added a sourced section | [Nilotinib Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/nilotinib-accord-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

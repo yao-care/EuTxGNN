@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 498
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Pregabalin"
 predicted_indications: ["tendinitis", "myositis fibrosa", "idiopathic granulomatous myositis", "inclusion body myositis", "migraine disorder", "migraine with brainstem aura"]
 description: "Pregabalin: predicted new indication Tendinitis (evidence level L5). Approved use: Neuropathic painPregabalin Viatris Pharma is indicated for the treatm…"
@@ -129,6 +129,19 @@ The authorisations in the table above include EMEA/H/C/004078 (Pregabalin Viatri
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-pregabalin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Lyrica (EMA product number EMEA/H/C/000546), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Neuropathic pain
+> Lyrica is indicated for the treatment of peripheral and central neuropathic pain in adults.
+
+Source: [Lyrica — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/lyrica-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000546; product information updated 13/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-pregabalin-1 -->
+
 ## Safety Considerations
 
 **Contraindication signals from the knowledge graph** (these are drug-disease edges from the TxGNN knowledge graph, not label text, and need confirmation against the SmPC): anxiety disorder, neurotic disorder, dysthymic disorder, thrombocytopenia, angioedema (including hereditary and acquired forms), myopathy and other skeletal muscle diseases, rhabdomyolysis, familial periodic paralysis, nodular fasciitis, impaired renal function, and atrioventricular block.
@@ -180,6 +193,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "All six authorisations are valid, and the drug is marketed" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-20 | "Detailed mechanism of action data was not available in the data compiled for this report, so this description comes from the mechanistic rationale prepared for the predictions" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Lyrica Cr (pregabalin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f280bbd8-2af2-444a-bd96-e409337ca6dd) |
 | 2026-12-01 | “A sixth authorisation … is also cancelled” → the table includes EMEA/H/C/004078 | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Lyrica added as a quotation | Added a sourced section | [Lyrica — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/lyrica-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

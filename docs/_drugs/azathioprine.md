@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 78
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Azathioprine: predicted new indication Colobomatous microphthalmia-rhizomelic dysplasia syndrome (evidence level L5). Approved use: Prophylaxis of transplant rejection (kidney, liver, heart, lung…"
 monitor_inn: "Azathioprine"
 predicted_indications: ["colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome", "WHIM syndrome", "granulomatous disease, chronic, autosomal recessive, 5", "osteoarthritis", "granulomatous disease with defect in neutrophil chemotaxis", "acromesomelic dysplasia, Hunter-Thompson type"]
@@ -94,6 +94,19 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-azathioprine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Jayempi (EMA product number EMEA/H/C/005055), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Transplantation
+> Jayempi is indicated in combination with other immunosuppressive agents for the prophylaxis of transplant rejection in patients receiving allogenic kidney, liver, heart, lung or pancreas transplants.
+
+Source: [Jayempi — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/jayempi-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005055; product information updated 23/04/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-azathioprine-1 -->
+
 ## Safety Considerations
 
 - **Conditions flagged in the knowledge graph as potential contraindications** (drug-disease contraindication links, not label text): pancreatitis, thrombocytopenia, anaemia (including macrocytic anaemia), impaired renal function, infectious disease (including fungal infection and dermatophytosis), lymphoma (including primary central nervous system lymphoma, lymphosarcoma and hepatosplenic T-cell lymphoma), hepatic vein thrombosis and Budd-Chiari syndrome.
@@ -134,6 +147,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "Confirmation of the product's current regulatory status in the EU, since the only authorization is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1542 (azathioprine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1542) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Jayempi added as a quotation | Added a sourced section | [Jayempi — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/jayempi-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

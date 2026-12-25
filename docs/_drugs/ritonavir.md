@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "Ritonavir"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Ritonavir: predicted new indication Feline acquired immunodeficiency syndrome (evidence level L5). Approved use: HIV-1 infection…"
 ---
 
@@ -103,6 +103,18 @@ For context, the closest related literature concerns SIV infection (a different 
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-ritonavir-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Norvir (EMA product number EMEA/H/C/000127), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Ritonavir is indicated as a pharmacokinetic enhancer of co-administered protease inhibitors as part of antiretroviral combination therapy in human immunodeficiency virus-1 (HIV-1) infected patients (adults and children of 2 years of age and older) (see sections 4.2, 4.4, 5.1, 5.2).
+
+Source: [Norvir — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/norvir-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000127; product information updated 07/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-ritonavir-1 -->
+
 ## Safety Considerations
 
 Label-based warnings and contraindications were not available in the data compiled for this report. Please refer to the SmPC for authoritative safety information.
@@ -133,6 +145,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Norvir (ritonavir) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2849298e-de6e-47bb-8194-56e075b33fc3) |
 | 2026-12-01 | "medicine approved in the EU, used together" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Norvir added as a quotation | Added a sourced section | [Norvir — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/norvir-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

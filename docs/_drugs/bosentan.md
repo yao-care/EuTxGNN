@@ -5,7 +5,7 @@ parent: Medium Evidence (L3-L4)
 nav_order: 100
 evidence_level: L4
 indication_count: 8
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Bosentan: predicted new indication Rheumatoid arthritis (evidence level L4). Approved use: Pulmonary arterial hypertension (WHO functional class III…"
 monitor_inn: "Bosentan"
 predicted_indications: ["rheumatoid arthritis", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "pseudoxanthoma elasticum, forme fruste", "kyphoscoliotic heart disease", "elastoma", "gout", "hypertrichosis (disease)"]
@@ -104,6 +104,21 @@ Currently no related clinical trials registered.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-bosentan-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Stayveer (EMA product number EMEA/H/C/002644), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Treatment of pulmonary arterial hypertension (PAH) to improve exercise capacity and symptoms in patients with WHO functional class III. Efficacy has been shown in:
+> - Primary (idiopathic and heritable) pulmonary arterial hypertension
+> - Pulmonary arterial hypertension secondary to scleroderma without significant interstitial pulmonary disease
+> - Pulmonary arterial hypertension associated with congenital systemic-to-pulmonary shunts and Eisenmenger’s physiology
+
+Source: [Stayveer — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/stayveer-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002644; product information updated 24/10/2024; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-bosentan-1 -->
+
 ## Safety Considerations
 
 - **Conditions linked to contraindications in the knowledge graph** (derived from drug-disease relationships, not from label text): liver failure, liver disease, drug-induced liver injury, gallbladder disease, hyperbilirubinemia (including hereditary forms and Gilbert syndrome), thrombocytopenia, anemia (including macrocytic anemia), congestive heart failure, pulmonary edema, and pulmonary veno-occlusive disease.
@@ -153,6 +168,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "given the cancelled EU status" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "and the EU authorizations are currently cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism-of-action data were not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tracleer (bosentan) prescribing information, Actelion Pharmaceuticals US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=749e42fb-2fe0-45dd-9268-b43bb3f4081c) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Stayveer added as a quotation | Added a sourced section | [Stayveer — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/stayveer-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

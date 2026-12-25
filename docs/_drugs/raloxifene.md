@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 504
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Raloxifene: predicted new indication duodenal ulcer (disease) (evidence level L5). Approved use: Treatment and prevention of osteoporosis in postmenopausal women"
 monitor_inn: "Raloxifene"
 predicted_indications: ["duodenal ulcer (disease)", "hypoalphalipoproteinemia", "duodenal obstruction", "duodenogastric reflux"]
@@ -85,6 +85,18 @@ Currently no related literature available for duodenal ulcer.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-raloxifene-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Evista (EMA product number EMEA/H/C/000184), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Evista is indicated for the treatment and prevention of osteoporosis in postmenopausal women. A significant reduction in the incidence of vertebral, but not hip fractures has been demonstrated.
+
+Source: [Evista — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/evista-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000184; product information updated 01/04/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-raloxifene-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (disease-drug links in the TxGNN knowledge graph, not label text): hypertensive disorder, hypertension, liver disease, gallbladder disease, atrial fibrillation, hypertriglyceridemia, thrombophlebitis, coronary artery disease, stroke disorder, cerebrovascular disorder, cerebral infarction, pulmonary embolism, retinal artery occlusion, thrombophilia, impaired renal function, transient ischemic attack, vertebrobasilar insufficiency, antiphospholipid syndrome. Many of these are thromboembolic or cardiovascular conditions, consistent with the known venous thromboembolism risk of raloxifene.
@@ -130,6 +142,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The product is marketed, with 3 valid licences out of 3" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Clarification of the cancelled EU status, including whether other marketing routes exist" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Evista (raloxifene hydrochloride) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fcaaa6dc-74e8-4fb8-800c-5574bf0f8de9) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Evista added as a quotation | Added a sourced section | [Evista — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/evista-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

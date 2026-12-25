@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 366
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Levofloxacin: predicted new indication Punctate epithelial keratoconjunctivitis (evidence level L5). Approved use: Management of chronic pulmonary infections due to Pseudomonas aerugin…"
 monitor_inn: "Levofloxacin"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "blood group incompatibility", "premalignant hematological system disease", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy", "congenital hematological disorder"]
@@ -79,6 +79,19 @@ Currently no related clinical trials registered.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-levofloxacin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Quinsair (EMA product number EMEA/H/C/002789), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Quinsair is indicated for the management of chronic pulmonary infections due to Pseudomonas aeruginosa in adult patients with cystic fibrosis (CF, see section 5.1).
+> Consideration should be given to official guidance on the appropriate use of antibacterial medicinal products.
+
+Source: [Quinsair — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/quinsair-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002789; product information updated 09/04/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-levofloxacin-1 -->
+
 ## Safety Considerations
 
 - **Safety signals from the knowledge graph (not label text):** The TxGNN knowledge graph links levofloxacin to contraindication-type relationships with the following groups of conditions:
@@ -123,6 +136,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The only EU authorization is cancelled, and the systemic safety profile raises concerns for any new use" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: levofloxacin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=814450ae-439e-4a5d-8c60-9b21b6f14be5) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Quinsair added as a quotation | Added a sourced section | [Quinsair — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/quinsair-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

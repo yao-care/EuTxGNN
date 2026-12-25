@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Givosiran"
 predicted_indications: ["primitive portal vein thrombosis", "hepatoportal sclerosis", "idiopathic copper-associated cirrhosis", "early-onset familial noncirrhotic portal hypertension", "hepatopulmonary syndrome", "chronic hepatitis C virus infection", "glycogen storage disease due to hepatic glycogen synthase deficiency", "chronic hepatitis B virus infection", "disorder of phenylalanine metabolism"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Givosiran: predicted new indication Primitive portal vein thrombosis (evidence level L5). Approved use: Treatment of acute hepatic porphyria (AHP) in adults and adolescents…"
 ---
 
@@ -80,6 +80,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-givosiran-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Givlaari (EMA product number EMEA/H/C/004775), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Givlaari is indicated for the treatment of acute hepatic porphyria (AHP) in adults and adolescents aged 12 years and older.
+
+Source: [Givlaari — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/givlaari-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004775; product information updated 24/09/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-givosiran-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 87 interactions were recorded, and the first 20 are listed in the compiled data. One is rated Major: **eliglustat**. The others listed are rated Moderate, including amphotericin B (several formulations), aminoglycosides (kanamycin, neomycin, streptomycin), vancomycin, mesalazine and related aminosalicylates (balsalazide, olsalazine, sulfasalazine), metoclopramide, naltrexone, exenatide, fenfluramine, dexfenfluramine, alosetron and caffeine.
@@ -103,11 +115,12 @@ The prediction has no supporting trials or publications and no plausible mechani
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Givlaari (givosiran sodium) prescribing information, Alnylam Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=167e663c-11e1-497b-a3fc-951d65d58eaa) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Givlaari added as a quotation | Added a sourced section | [Givlaari — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/givlaari-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

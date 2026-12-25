@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 273
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Fostamatinib: predicted new indication Autosomal thrombocytopenia with normal platelets (evidence level L5). Approved use: Chronic immune thrombocytopenia (ITP) in adult patients who are refra…"
 monitor_inn: "Fostamatinib"
 predicted_indications: ["autosomal thrombocytopenia with normal platelets", "non-syndromic esophageal malformation"]
@@ -89,6 +89,18 @@ Publications retrieved for lower-ranked predictions are only indirectly relevant
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-fostamatinib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Tavlesse (EMA product number EMEA/H/C/005012), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> TAVLESSE is indicated for the treatment of chronic immune thrombocytopenia (ITP) in adult patients who are refractory to other treatments (see section 5.1).
+
+Source: [Tavlesse — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tavlesse-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005012; product information updated 02/12/2024; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-fostamatinib-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screening completed and returned 100 interacting drugs; the 20 listed in the compiled data are mostly Moderate severity.
@@ -133,6 +145,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The EU authorization is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Clarification of why the EU authorization was cancelled and what that means for availability" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-20 | "Detailed mechanism-of-action data was not available in the data compiled for this report, so this description relies on the known pharmacology of the drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Tavalisse (fostamatinib) prescribing information, Rigel Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21149cc3-049b-43e2-b141-c9499160556c) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Tavlesse added as a quotation | Added a sourced section | [Tavlesse — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tavlesse-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

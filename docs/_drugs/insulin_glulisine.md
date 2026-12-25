@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Insulin glulisine"
 predicted_indications: ["thiamine-responsive dysfunction syndrome", "opsismodysplasia", "focal stiff limb syndrome", "classic stiff person syndrome", "autoimmune oophoritis", "pancreatic agenesis", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Insulin Glulisine: predicted new indication thiamine-responsive dysfunction syndrome (evidence level L5). Approved use: Treatment of adults, adolescents and children…"
 ---
 
@@ -83,6 +83,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-insulin_glulisine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Apidra (EMA product number EMEA/H/C/000557), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Treatment of adults, adolescents and children 6 years or older, with diabetes mellitus, where treatment with insulin is required.
+
+Source: [Apidra — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/apidra-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000557; product information updated 05/03/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-insulin_glulisine-1 -->
+
 ## Safety Considerations
 
 Warnings and contraindications from the product label are not available in the data compiled for this report. Please refer to the SmPC for safety information.
@@ -117,6 +129,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Apidra (insulin glulisine) prescribing information, sanofi-aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e7af6a7a-8046-4fb4-9979-4ec4230b23aa) |
 | 2026-12-01 | “marketed in the EU” → EU brand name Apidra | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Apidra added as a quotation | Added a sourced section | [Apidra — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/apidra-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

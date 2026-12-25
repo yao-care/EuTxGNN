@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 111
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Budesonide: predicted new indication Atopic eczema (evidence level L5). Approved use: Eosinophilic esophagitis (EoE) in adults (older than 18 years of age)"
 monitor_inn: "Budesonide"
 predicted_indications: ["atopic eczema", "bronchitis", "dermatitis, atopic", "polyp of vocal cord", "polyp of middle ear", "epulis", "fibroepithelial polyp", "uterine polyp", "polyp of frontal sinus", "polyp of external auditory canal"]
@@ -112,6 +112,18 @@ Currently no related clinical trials registered.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-budesonide-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Jorveza (EMA product number EMEA/H/C/004655), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Jorveza is indicated for the treatment of eosinophilic esophagitis (EoE) in adults (older than 18 years of age).
+
+Source: [Jorveza — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/jorveza-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004655; product information updated 24/09/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-budesonide-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified. Selected higher-severity examples:
@@ -156,6 +168,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "and the only EU authorization for budesonide in this data has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Budesonide Inhalation Suspension (budesonide) prescribing information, Cipla USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c52c5382-1400-44b9-95be-a30e1cf706da) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Jorveza added as a quotation | Added a sourced section | [Jorveza — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/jorveza-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

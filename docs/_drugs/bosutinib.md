@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 101
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Bosutinib: known uses and market status in the European Union; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -80,6 +80,21 @@ The TxGNN deep-learning model has no candidate with a score of 0.99 or higher fo
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-bosutinib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Bosulif (EMA product number EMEA/H/C/002373), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Bosulif is indicated for the treatment of:
+> - Adult and paediatric patients aged 6 years and older with newly-diagnosed (ND) chronic phase (CP) Philadelphia chromosome-positive chronic myelogenous leukaemia (Ph+ CML).
+> - Adult and paediatric patients aged 6 years and older with CP Ph+ CML previously treated with one or more tyrosine kinase inhibitor(s) \[TKI(s)\] and for whom imatinib, nilotinib and dasatinib are not considered appropriate treatment options.
+> - Adult patients with accelerated phase (AP), and blast phase (BP) Ph+ CML previously treated with one or more tyrosine kinase inhibitor(s) \[TKI(s)\] and for whom imatinib, nilotinib and dasatinib are not considered appropriate treatment options.
+
+Source: [Bosulif — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/bosulif-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002373; product information updated 12/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-bosutinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -102,6 +117,18 @@ The TxGNN deep-learning model has no candidate with a score of 0.99 or higher fo
 Please refer to the SmPC for warnings and contraindications.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Bosulif added as a quotation | Added a sourced section | [Bosulif — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/bosulif-epar-product-information_en.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

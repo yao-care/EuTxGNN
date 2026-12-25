@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "dantrolene"
 predicted_indications: ["moderate multiminicore disease with hand involvement", "King-Denborough syndrome", "congenital multicore myopathy with external ophthalmoplegia", "central core myopathy", "hypokalemic periodic paralysis", "thyrotoxic periodic paralysis", "myopathy, centronuclear"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dantrolene: predicted new indication moderate multiminicore disease with hand involvement (evidence level L5). Approved use: In combination with adequate support measures…"
 ---
 
@@ -96,6 +96,18 @@ Currently no related literature available.
 
 <!-- review:end eu-lic-20261201s-dantrolene-2 -->
 
+<!-- review:begin eu-lsmpc-20261225-dantrolene-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Agilus (EMA product number EMEA/H/C/006009), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> In combination with adequate support measures, Agilus is indicated for the treatment of malignant hyperthermia in adults and children of all ages.
+
+Source: [Agilus — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/agilus-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/006009; product information updated 18/07/2024; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-dantrolene-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 72 interaction records were found. The main ones are:
@@ -129,6 +141,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The authorization details are provided separately by the site program." | Corrected (revised 2026-12-01; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | “marketed in the European Union” → EU brand name Agilus | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | “currently has a marketed status” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Agilus added as a quotation | Added a sourced section | [Agilus — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/agilus-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 646
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Turoctocog Alfa Pegol: predicted new indication Primary release disorder of platelets (evidence level L5). Approved use: Treatment and prophylaxis of bleeding in patients with haemophilia A…"
 monitor_inn: "Turoctocog alfa pegol"
 predicted_indications: ["primary release disorder of platelets", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "acquired coagulation factor deficiency", "Scott syndrome", "bleeding diathesis due to a collagen receptor defect", "hemorrhagic disorder due to a constitutional thrombocytopenia", "flood factor deficiency", "hereditary thrombocytosis with transverse limb defect", "fetal and neonatal alloimmune thrombocytopenia"]
@@ -84,6 +84,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-turoctocog_alfa_pegol-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Esperoct (EMA product number EMEA/H/C/004883), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Treatment and prophylaxis of bleeding in patients with haemophilia A (congenital factor VIII deficiency).
+> Esperoct can be used for all age groups.
+
+Source: [Esperoct — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/esperoct-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004883; product information updated 05/12/2024; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-turoctocog_alfa_pegol-1 -->
+
 ## Safety Considerations
 
 Please refer to the SmPC for safety information.
@@ -127,6 +140,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The mechanism does not fit a platelet disorder, and the only EU authorisation is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "and confirm the reason the EU authorisation was cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL5315071 (turoctocog alfa pegol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL5315071) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Esperoct added as a quotation | Added a sourced section | [Esperoct — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/esperoct-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

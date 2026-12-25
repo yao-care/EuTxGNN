@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Bevacizumab"
 predicted_indications: ["epiglottis neoplasm", "benign neoplasm of tongue", "tumor of testis and paratestis", "benign neoplasm of hypopharynx", "benign neoplasm of floor of mouth", "cervical neuroblastoma", "cystic neoplasm", "nasal cavity inverting papilloma", "mesenchymoma", "schwannoma of jugular foramen"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Bevacizumab: predicted new indication epiglottis neoplasm (evidence level L5). Approved use: Alymsys in combination with fluoropyrimidine based chemotherapy is in…"
 ---
 
@@ -89,6 +89,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-bevacizumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Abevmy (EMA product number EMEA/H/C/005327), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Abevmy in combination with fluoropyrimidine-based chemotherapy is indicated for treatment of adult patients with metastatic carcinoma of the colon or rectum.
+> Abevmy in combination with paclitaxel is indicated for first-line treatment of adult patients with metastatic breast cancer. For further information as to human epidermal growth factor receptor 2 (HER2) status, please refer to section 5.1.
+
+Source: [Abevmy — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/abevmy-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005327; product information updated 07/07/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-bevacizumab-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -129,11 +142,12 @@ The prediction for epiglottis neoplasm has a high model score but no supporting 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vegzelma (bevacizumab-adcd) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4cdcccda-7b9a-49d0-ac50-f4605a3c0ebe) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Abevmy added as a quotation | Added a sourced section | [Abevmy — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/abevmy-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

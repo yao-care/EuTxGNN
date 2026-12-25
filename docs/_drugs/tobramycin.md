@@ -5,7 +5,7 @@ parent: Medium Evidence (L3-L4)
 nav_order: 623
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Tobramycin: predicted new indication Exposure keratitis (evidence level L4). Approved use: Suppressive therapy of chronic pulmonary infection due to Pseudomonas…"
 monitor_inn: "Tobramycin"
 predicted_indications: ["exposure keratitis", "non-human animal disease", "otitis externa", "postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "Chagas cardiomyopathy", "infection-related hemolytic uremic syndrome", "epidemic keratoconjunctivitis"]
@@ -90,6 +90,19 @@ Currently no related clinical trials registered for exposure keratitis.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-tobramycin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Tobi Podhaler (EMA product number EMEA/H/C/002155), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> TOBI Podhaler is indicated for the suppressive therapy of chronic pulmonary infection due to Pseudomonas aeruginosa in adults and children aged 6 years and older with cystic fibrosis.
+> See sections 4.4 and 5.1 regarding data in different age groups.
+
+Source: [Tobi Podhaler — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tobi-podhaler-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002155; product information updated 11/05/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-tobramycin-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals from the knowledge graph** (drug-disease contraindication links in the TxGNN knowledge graph, not label text): kidney disease, myasthenia gravis and other neuromuscular junction disorders, Parkinson disease and parkinsonian disorders, open-angle glaucoma and ocular hypertension, diabetes mellitus and diabetic ketoacidosis, hypercalcemia, nephrocalcinosis, *Clostridium difficile* colitis, perinatal necrotizing enterocolitis, and several eye infections and conditions (herpes simplex keratitis, viral and fungal eye infection, conjunctivitis, ocular tuberculosis, ophthalmic herpes zoster, corneal pigmentation). Because the proposed use is ocular, the eye-related entries deserve particular attention.
@@ -133,6 +146,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "Both EU authorizations for tobramycin are valid (2 valid licences of 2), and they cover inhaled products for cystic fibrosis rather than ocu" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tobi Podhaler (tobramycin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4b5bb1f-e158-4ac1-9c35-e98a416c743a) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Tobi Podhaler added as a quotation | Added a sourced section | [Tobi Podhaler — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tobi-podhaler-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Darunavir"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Darunavir: predicted new indication feline acquired immunodeficiency syndrome (evidence level L5). Approved use: Darunavir…"
 ---
 
@@ -82,6 +82,21 @@ Currently no related literature available for this prediction.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-darunavir-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Darunavir Krka (EMA product number EMEA/H/C/004273), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Darunavir Krka, co-administered with low dose ritonavir is indicated in combination with other antiretroviral medicinal products for the treatment of patients with human immunodeficiency virus (HIV-1) infection.
+> Darunavir Krka 400 mg and 800 mg tablets may be used to provide suitable dose regimens for the treatment of HIV-1 infection in adult and paediatric patients from the age of 3 years and at least 40 kg body weight who are:
+> - antiretroviral therapy (ART)-naïve (see section 4.2).
+> - ART-experienced with no darunavir resistance associated mutations (DRV-RAMs) and who have plasma HIV-1 RNA &lt; 100 000 copies/ml and CD4+ cell count ≥ 100 cells x 106/l. In deciding to initiate treatment with darunavir in such ART-experienced patients, genotypic testing should guide the use of darunavir (see sections 4.2, 4.3, 4.4 and 5.1).
+
+Source: [Darunavir Krka — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/darunavir-krka-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004273; product information updated 28/01/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-darunavir-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction database. Those listed include mostly moderate-level interactions, such as with antidiabetic drugs (acarbose, metformin, pioglitazone, alogliptin, saxagliptin, canagliflozin, dapagliflozin), corticosteroids (hydrocortisone, dexamethasone, betamethasone, budesonide, triamcinolone), clarithromycin and aprepitant. **Cisapride** is listed as a **major** interaction.
@@ -105,11 +120,12 @@ The prediction rests on model output alone. No trials or publications address fe
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Prezista (darunavir) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=814301f9-c990-46a5-b481-2879a521a16f) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Darunavir Krka added as a quotation | Added a sourced section | [Darunavir Krka — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/darunavir-krka-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

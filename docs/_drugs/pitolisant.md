@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 489
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Pitolisant: predicted new indication insomnia (disease) (evidence level L5). Approved use: Improving wakefulness and reducing excessive daytime sleepiness (EDS)…"
 monitor_inn: "Pitolisant"
 predicted_indications: ["insomnia (disease)", "attention deficit-hyperactivity disorder", "faciodigitogenital syndrome"]
@@ -112,6 +112,18 @@ None of these publications evaluates pitolisant for insomnia. They are listed as
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-pitolisant-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Ozawade (EMA product number EMEA/H/C/005117), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Ozawade is indicated to improve wakefulness and reduce excessive daytime sleepiness (EDS) in adult patients with obstructive sleep apnoea (OSA) whose EDS has not been satisfactorily treated by, or who have not tolerated, OSA primary therapy, such as continuous positive airway pressure (CPAP).
+
+Source: [Ozawade — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/ozawade-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005117; product information updated 06/08/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-pitolisant-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were recorded in the interaction databases, mostly of moderate severity. The two **major** interactions listed are:
@@ -163,6 +175,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "Both authorisations are currently recorded as cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "given the "cancelled only" EU market status" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | “marketed, 2 valid licences out of 2” → pointer | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Ozawade added as a quotation | Added a sourced section | [Ozawade — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/ozawade-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

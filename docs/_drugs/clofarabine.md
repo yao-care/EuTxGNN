@@ -7,7 +7,7 @@ evidence_level: L1
 indication_count: 8
 monitor_inn: "Clofarabine"
 predicted_indications: ["myeloid leukemia", "ganglioneuroblastoma (disease)", "neuroblastoma", "vertebral anomalies and variable endocrine and T-cell dysfunction", "retroperitoneal neoplasm", "blast phase chronic myelogenous leukemia, BCR-ABL1 positive", "pregerminal center chronic lymphocytic leukemia/small lymphocytic lymphoma", "chronic lymphocytic leukemia/small lymphocytic lymphoma with immunoglobulin heavy chain variable-region gene somatic hypermutation"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Clofarabine: predicted new indication myeloid leukemia (evidence level L1). Approved use: Treatment of acute lymphoblastic leukaemia (ALL) in paediatric patien…"
 ---
 
@@ -119,6 +119,18 @@ No randomized trial publications were identified. The table lists reviews first,
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-clofarabine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Evoltra (EMA product number EMEA/H/C/000613), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Treatment of acute lymphoblastic leukaemia (ALL) in paediatric patients who have relapsed or are refractory after receiving at least two prior regimens and where there is no other treatment option anticipated to result in a durable response. Safety and efficacy have been assessed in studies of patients ≤ 21 years old at initial diagnosis (see section 5.1).
+
+Source: [Evoltra — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/evoltra-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000613; product information updated 22/07/2024; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-clofarabine-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -169,11 +181,12 @@ Two completed Phase 3 randomized trials (n=727 and n=326) directly study clofara
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: clofarabine prescribing information, Novadoz Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26b2de66-6518-49ab-820e-492454cbc873) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Evoltra added as a quotation | Added a sourced section | [Evoltra — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/evoltra-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

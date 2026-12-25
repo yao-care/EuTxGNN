@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 288
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Glucagon"
 predicted_indications: ["irritable bowel syndrome"]
 description: "Glucagon: predicted new indication Irritable bowel syndrome (evidence level L5). Approved use: Ogluo is indicated for the treatment of severe hypoglycaemia in adult…"
@@ -96,6 +96,18 @@ None of these publications studies glucagon in irritable bowel syndrome.
 
 <!-- review:end eu-lic-20261201s-glucagon-1 -->
 
+<!-- review:begin eu-lsmpc-20261225-glucagon-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Baqsimi (EMA product number EMEA/H/C/003848), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Baqsimi is indicated for the treatment of severe hypoglycaemia in adults, adolescents, and children aged 1 year and over with diabetes mellitus.
+
+Source: [Baqsimi — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/baqsimi-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/003848; product information updated 15/09/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-glucagon-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 25 interactions are recorded, all graded Minor. They include warfarin and a range of beta-blockers (for example atenolol, bisoprolol, carvedilol, metoprolol, propranolol and timolol, including ophthalmic forms).
@@ -127,6 +139,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-12-01 | “Both authorizations are valid” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-22 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: glucagon prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e4be1c0e-0fe6-45a0-9229-5cde98434b84) |
 | 2026-12-22 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: glucagon prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e4be1c0e-0fe6-45a0-9229-5cde98434b84) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Baqsimi added as a quotation | Added a sourced section | [Baqsimi — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/baqsimi-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 306
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Icatibant"
 predicted_indications: ["serpinopathy with toxic serpin polymerization", "pseudo-von Willebrand disease", "primary release disorder of platelets", "immune-mediated necrotizing myopathy", "antisynthetase syndrome", "Glanzmann thrombasthenia"]
 description: "Icatibant: predicted new indication Serpinopathy with toxic serpin polymerization (evidence level L5). Approved use: Firazyr is indicated for symptomatic treatment of acute attacks of he…"
@@ -87,6 +87,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-icatibant-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Firazyr (EMA product number EMEA/H/C/000899), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Firazyr is indicated for symptomatic treatment of acute attacks of hereditary angioedema (HAE) in adults, adolescents and children aged 2 years and older, with C1-esterase-inhibitor deficiency.
+
+Source: [Firazyr — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/firazyr-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000899; product information updated 06/08/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-icatibant-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 12 interaction records were found. Ten are moderate-level interactions with ACE inhibitors: benazepril, captopril, enalapril, perindopril, trandolapril, moexipril, lisinopril, quinapril, ramipril and fosinopril. The other two records describe icatibant's binding to the bradykinin B1 and B2 receptors rather than drug-drug interactions.
@@ -118,6 +130,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-12-01 | "and is currently marketed in the EU." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-22 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Firazyr (icatibant acetate) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ed6657ca-ab68-477a-9968-e12dc928b540) |
 | 2026-12-22 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Firazyr (icatibant acetate) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ed6657ca-ab68-477a-9968-e12dc928b540) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Firazyr added as a quotation | Added a sourced section | [Firazyr — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/firazyr-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

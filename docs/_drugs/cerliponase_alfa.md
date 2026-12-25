@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 141
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Cerliponase Alfa: predicted new indication Scheie syndrome (evidence level L5). Approved use: Neuronal ceroid lipofuscinosis type 2 (CLN2) disease…"
 monitor_inn: "Cerliponase alfa"
 predicted_indications: ["Scheie syndrome", "Hurler syndrome", "lysosomal storage disease with skeletal involvement", "cholesteryl ester storage disease", "Gaucher disease", "familial encephalopathy with neuroserpin inclusion bodies", "Wolman disease with hypolipoproteinemia and acanthocytosis", "proximal myopathy with extrapyramidal signs", "autosomal ichthyosis syndrome with fatal disease course"]
@@ -80,6 +80,18 @@ Currently no related literature available for Scheie syndrome.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-cerliponase_alfa-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Brineura (EMA product number EMEA/H/C/004065), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Brineura is indicated for the treatment of neuronal ceroid lipofuscinosis type 2 (CLN2) disease, also known as tripeptidyl peptidase 1 (TPP1) deficiency.
+
+Source: [Brineura — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/brineura-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004065; product information updated 11/06/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-cerliponase_alfa-1 -->
+
 ## Safety Considerations
 
 Please refer to the SmPC for safety information.
@@ -114,6 +126,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The only EU authorization is also listed as cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Brineura (cerliponase alfa) prescribing information, BioMarin Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=485ab3c5-0359-4878-872f-2fe1e7df4047) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Brineura added as a quotation | Added a sourced section | [Brineura — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/brineura-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

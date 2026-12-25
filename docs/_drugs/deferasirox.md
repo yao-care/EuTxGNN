@@ -5,7 +5,7 @@ parent: Medium Evidence (L3-L4)
 nav_order: 179
 evidence_level: L4
 indication_count: 5
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Deferasirox"
 predicted_indications: ["HIV infectious disease", "chronic hepatitis C virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia", "dermatofibrosarcoma protuberans"]
 description: "Deferasirox: predicted new indication HIV infectious disease (evidence level L4). Approved use: Deferasirox Mylan is indicated for the treatment of chronic iron over…"
@@ -97,6 +97,22 @@ Currently no related clinical trials registered.
 
 <!-- review:end eu-lic-20261201s-deferasirox-2 -->
 
+<!-- review:begin eu-lsmpc-20261225-deferasirox-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Deferasirox Accord (EMA product number EMEA/H/C/005156), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Deferasirox Accord is indicated for the treatment of chronic iron overload due to frequent blood transfusions (≥7 ml/kg/month of packed red blood cells) in patients with beta thalassaemia major aged 6 years and older.
+> Deferasirox Accord is also indicated for the treatment of chronic iron overload due to blood transfusions when deferoxamine therapy is contraindicated or inadequate in the following patient groups:
+> - in paediatric patients with beta thalassaemia major with iron overload due to frequent blood transfusions (≥7 ml/kg/month of packed red blood cells) aged 2 to 5 years,
+> - in adult and paediatric patients with beta thalassaemia major with iron overload due to infrequent blood transfusions (&lt;7 ml/kg/month of packed red blood cells) aged 2 years and older,
+> - in adult and paediatric patients with other anaemias aged 2 years and older.
+
+Source: [Deferasirox Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/deferasirox-accord-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005156; product information updated 20/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-deferasirox-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified in total. Major-level examples include hydrocortisone, dexamethasone, betamethasone, triamcinolone, amphotericin B (including lipid complex, cholesteryl sulfate and liposomal forms), mesalazine, balsalazide and acetylsalicylic acid. Moderate-level examples include rabeprazole, pioglitazone, clarithromycin, aluminum hydroxide, aprepitant, saxagliptin, alosetron, cisapride and dexfenfluramine.
@@ -141,6 +157,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Exjade (deferasirox) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3495a70c-870c-4968-940e-8baea152cf85) |
 | 2026-12-01 | “all three authorizations currently valid” → pointer to Quick Overview and table | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | “All three authorizations are listed as valid” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Deferasirox Accord added as a quotation | Added a sourced section | [Deferasirox Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/deferasirox-accord-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 460
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Paliperidone: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). Approved use: Schizophrenia in adults and adolescents 15 years and older"
 monitor_inn: "Paliperidone"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "myopia X-linked", "syndromic myopia", "hydranencephaly (disease)", "congenital disorder of glycosylation with defective fucosylation", "myopia 26, X-linked, female-limited", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "atypical glycine encephalopathy"]
@@ -96,6 +96,19 @@ Currently no related literature available for retinal dystrophy.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-paliperidone-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Invega (EMA product number EMEA/H/C/000746), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> INVEGA is indicated for the treatment of schizophrenia in adults and in adolescents 15 years and older.
+> INVEGA is indicated for the treatment of schizoaffective disorder in adults.
+
+Source: [Invega — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/invega-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000746; product information updated 03/12/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-paliperidone-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals from the knowledge graph** (these are graph-derived drug-disease edges, not label text). They include:
@@ -142,6 +155,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "There are no trials or publications, no plausible mechanistic link, and the only EU authorization is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Invega (paliperidone) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7b8e5b26-b9e4-4704-921b-3c3c0d159916) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Invega added as a quotation | Added a sourced section | [Invega — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/invega-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

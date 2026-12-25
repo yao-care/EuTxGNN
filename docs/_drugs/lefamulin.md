@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 359
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Lefamulin: predicted new indication Leishmaniasis, diffuse cutaneous (evidence level L5). Approved use: Community-acquired pneumonia (CAP) in adults…"
 monitor_inn: "Lefamulin"
 predicted_indications: ["leishmaniasis, diffuse cutaneous", "polyclonal hyperviscosity syndrome", "hyperamylasemia"]
@@ -80,6 +80,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-lefamulin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Xenleta (EMA product number EMEA/H/C/005048), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Xenleta is indicated for the treatment of community-acquired pneumonia (CAP) in adults when it is considered inappropriate to use antibacterial agents that are commonly recommended for the initial treatment of CAP or when these have failed (see section 5.1).
+> Consideration should be given to official guidance on the appropriate use of antibacterial agents.
+
+Source: [Xenleta — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/xenleta-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005048; product information updated 27/05/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-lefamulin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screening returned 100 potential interactions, mostly of Moderate severity. Those with a **Major** level among the entries reviewed are:
@@ -128,6 +141,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The product's only EU authorization has also been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "given the cancelled EU authorization" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3545309 (lefamulin acetate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545309) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Xenleta added as a quotation | Added a sourced section | [Xenleta — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/xenleta-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Medium Evidence (L3-L4)
 nav_order: 405
 evidence_level: L3
 indication_count: 1
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Micafungin: predicted new indication Urinary tract infection (disease) (evidence level L3). Approved use: Invasive candidiasis"
 monitor_inn: "Micafungin"
 predicted_indications: ["urinary tract infection (disease)"]
@@ -89,6 +89,22 @@ These studies are small and non-randomized. No prospective randomized evidence i
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-micafungin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Mycamine (EMA product number EMEA/H/C/000734), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Mycamine is indicated for:
+> Adults, adolescents ≥ 16 years of age and elderly:
+> - Treatment of invasive candidiasis.
+> - Treatment of oesophageal candidiasis in patients for whom intravenous therapy is appropriate.
+> - Prophylaxis of Candida infection in patients undergoing allogeneic haematopoietic stem cell transplantation or patients who are expected to have neutropenia (absolute neutrophil count &lt; 500 cells / µl) for 10 or more days.
+
+Source: [Mycamine — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/mycamine-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000734; product information updated 13/10/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-micafungin-1 -->
+
 ## Safety Considerations
 
 - **Label warning on liver tumours**: The approved indication text states that the decision to use micafungin should consider a potential risk of liver tumours, so it should be used only when other antifungals are not appropriate.
@@ -135,6 +151,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The only EU authorization is cancelled, and the label's liver-tumour warning and the kidney-related contraindication signals require careful" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "given the cancelled EU authorization" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Micafungin (micafungin sodium) prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33e579c1-b315-44cb-a690-e2dd2cdf44ee) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Mycamine added as a quotation | Added a sourced section | [Mycamine — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/mycamine-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

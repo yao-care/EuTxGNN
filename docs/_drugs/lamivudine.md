@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "Lamivudine"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia", "chronic hepatitis C virus infection"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Lamivudine: predicted new indication Feline acquired immunodeficiency syndrome (evidence level L5). Approved use: Chronic hepatitis B in adults with compensated liver disease (also HI…"
 ---
 
@@ -103,6 +103,18 @@ Currently no related clinical trials registered.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-lamivudine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Epivir (EMA product number EMEA/H/C/000107), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Epivir is indicated as part of antiretroviral combination therapy for the treatment of Human Immunodeficiency Virus (HIV) infected adults and children.
+
+Source: [Epivir — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/epivir-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000107; product information updated 20/08/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-lamivudine-1 -->
+
 ## Safety Considerations
 
 **Contraindication-type relations recorded in the knowledge graph** (these come from the TxGNN knowledge graph, not from label text): liver failure, liver disease, fatty liver disease, non-alcoholic steatohepatitis, kidney disease, pancreatitis, gallbladder disease, pyoureter, neutropenia, agranulocytosis, anemia (including macrocytic anemia), lactic acidosis, myopathy and other muscle diseases (including myositis and dermatomyositis), familial periodic paralysis, hypertriglyceridemia, obesity disorders.
@@ -148,6 +160,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Epivir (lamivudine) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89226149-47fa-4f7d-bb1f-1aa7034486b8) |
 | 2026-12-01 | "authorised in the EU for chronic hepatitis B and, as part of combination therapy, for HIV infection." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | "Lamivudine is already authorised in the EU for HIV and hepatitis B," → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Epivir added as a quotation | Added a sourced section | [Epivir — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/epivir-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

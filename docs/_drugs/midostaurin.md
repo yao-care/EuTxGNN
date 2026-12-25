@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 407
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Midostaurin: known uses and market status in the European Union; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -93,6 +93,20 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Midostaurin,
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-midostaurin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Rydapt (EMA product number EMEA/H/C/004095), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Rydapt is indicated:
+> • in combination with standard daunorubicin and cytarabine induction and high-dose cytarabine consolidation chemotherapy, and for patients in complete response followed by Rydapt single agent maintenance therapy, for adult patients with newly diagnosed acute myeloid leukaemia (AML) who are FLT3 mutation-positive (see section 4.2);
+> • as monotherapy for the treatment of adult patients with aggressive systemic mastocytosis (ASM), systemic mastocytosis with associated haematological neoplasm (SM-AHN), or mast cell leukaemia (MCL).
+
+Source: [Rydapt — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/rydapt-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004095; product information updated 14/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-midostaurin-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -108,6 +122,18 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Midostaurin,
 - **Drug Interactions**: 100 interactions were identified in the interaction database. Most are rated Moderate. Major-rated examples include **clarithromycin** and **dolasetron**. Moderate-rated examples include antidiabetic agents (metformin, pioglitazone, alogliptin, dapagliflozin), famotidine, cimetidine, aprepitant, dexamethasone and loperamide.
 
 Please refer to the SmPC for warnings and contraindications.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Rydapt added as a quotation | Added a sourced section | [Rydapt — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/rydapt-epar-product-information_en.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

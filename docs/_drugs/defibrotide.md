@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 181
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Defibrotide: predicted new indication Pseudo-von Willebrand disease (evidence level L5). Approved use: Severe hepatic veno-occlusive disease (VOD/SOS) in HSCT therapy…"
 monitor_inn: "Defibrotide"
 predicted_indications: ["pseudo-von Willebrand disease", "primary release disorder of platelets", "Glanzmann thrombasthenia", "thrombotic thrombocytopenic purpura", "Scott syndrome", "bleeding diathesis due to a collagen receptor defect", "hemorrhagic disorder due to a constitutional thrombocytopenia", "congenital factor V deficiency", "fetal and neonatal alloimmune thrombocytopenia", "thrombocytopenic purpura"]
@@ -90,6 +90,19 @@ The table below covers TTP. The broader entry "thrombocytopenic purpura" shares 
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-defibrotide-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Defitelio (EMA product number EMEA/H/C/002393), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Defitelio is indicated for the treatment of severe hepatic veno-occlusive disease (VOD) also known as sinusoidal obstruction syndrome (SOS) in haematopoietic stem-cell transplantation (HSCT) therapy.
+> It is indicated in adults and in adolescents, children and infants over 1 month of age.
+
+Source: [Defitelio — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/defitelio-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002393; product information updated 20/12/2023; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-defibrotide-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The data compiled for this report list 100 interactions. The main ones are **Major** interactions with agents that affect bleeding or clotting: acetylsalicylic acid, abciximab, acalabrutinib, alteplase, anagrelide, fondaparinux, deferasirox, ibritumomab tiuxetan and tositumomab. **Moderate** interactions include NSAIDs (ibuprofen, ketorolac, celecoxib, topical diclofenac), omega-3 fatty acids, fluvoxamine, and fenfluramine-type agents (dexfenfluramine, fenfluramine, sibutramine).
@@ -136,6 +149,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "(the authorisation is cancelled)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "and the single EU authorisation is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Defitelio (defibrotide sodium) prescribing information, Jazz Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2c3db989-d7ad-41ed-9ebf-698dcf6c24ec) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Defitelio added as a quotation | Added a sourced section | [Defitelio — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/defitelio-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

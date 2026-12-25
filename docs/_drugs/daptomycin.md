@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 170
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Daptomycin: predicted new indication Osteoarthritis (evidence level L5). Approved use: Complicated skin and soft-tissue infections (cSSTI) in adults and chi…"
 monitor_inn: "Daptomycin"
 predicted_indications: ["osteoarthritis", "rheumatoid arthritis", "gout", "pseudoachondroplasia", "acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachyolmia-amelogenesis imperfecta syndrome"]
@@ -94,6 +94,19 @@ None of these studies tests daptomycin as a treatment for degenerative osteoarth
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-daptomycin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Cubicin (EMA product number EMEA/H/C/000637), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Cubicin is indicated for the treatment of the following infections (see sections 4.4 and 5.1).
+> - Adult and paediatric (1 to 17 years of age) patients with complicated skin and soft-tissue infections (cSSTI).
+
+Source: [Cubicin — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cubicin-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000637; product information updated 07/11/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-daptomycin-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from the TxGNN knowledge graph, not from label text): myopathy, muscular disease, skeletal muscle disease, familial periodic paralysis, diarrhoeal disease, *Clostridium difficile* colitis, perinatal necrotizing enterocolitis, eosinophilic pneumonia, pulmonary eosinophilia, peripheral neuropathy, and peripheral nervous system disease.
@@ -133,6 +146,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Dapzura Rt (daptomycin) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb1283e1-35b8-425c-b338-d9ac0c7161f8) |
 | 2026-12-01 | “not authorized in the EU, and IV dosing …” → IV dosing point only | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Cubicin added as a quotation | Added a sourced section | [Cubicin — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cubicin-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

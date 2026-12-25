@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 629
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Topotecan: predicted new indication Female breast carcinoma (evidence level L5). Approved use: Relapsed small cell lung cancer (SCLC) and metastatic ovarian cancer…"
 monitor_inn: "Topotecan"
 predicted_indications: ["female breast carcinoma", "adult germ cell tumor"]
@@ -107,6 +107,20 @@ The data compiled for this report do not list dosage forms.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-topotecan-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Hycamtin (EMA product number EMEA/H/C/000123), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Topotecan monotherapy is indicated for the treatment of:
+> • patients with metastatic carcinoma of the ovary after failure of first-line or subsequent therapy.
+> • patients with relapsed small cell lung cancer (SCLC) for whom re-treatment with the first-line regimen is not considered appropriate (see section 5.1).
+
+Source: [Hycamtin — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/hycamtin-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000123; product information updated 20/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-topotecan-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -147,6 +161,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "All three licences are valid, and the product is marketed" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Hycamtin (topotecan) prescribing information, Sandoz Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b23b46f5-c276-47f5-8bbd-940680b3f579) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Hycamtin added as a quotation | Added a sourced section | [Hycamtin — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/hycamtin-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

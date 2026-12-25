@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 213
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Elafibranor: predicted new indication amenorrhea (evidence level L5). Approved use: Primary biliary cholangitis (PBC)…"
 monitor_inn: "Elafibranor"
 predicted_indications: ["amenorrhea (disease)"]
@@ -77,6 +77,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-elafibranor-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Iqirvo (EMA product number EMEA/H/C/006231), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Iqirvo is indicated for the treatment of primary biliary cholangitis (PBC) in combination with ursodeoxycholic acid (UDCA) in adults with an inadequate response to UDCA, or as monotherapy in patients unable to tolerate UDCA.
+
+Source: [Iqirvo — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/iqirvo-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/006231; product information updated 05/08/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-elafibranor-1 -->
+
 ## Safety Considerations
 
 Please refer to the SmPC for safety information.
@@ -120,6 +132,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "Because the EU authorization is recorded as cancelled, current label information should be verified directly" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "In addition, the EU authorization for the original indication is recorded as cancelled, which needs clarifying" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism-of-action data from DrugBank were also not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Iqirvo (elafibranor) prescribing information, Ipsen Biopharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d78aa14f-6ec1-4b1d-a4ae-e48658137a25) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Iqirvo added as a quotation | Added a sourced section | [Iqirvo — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/iqirvo-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

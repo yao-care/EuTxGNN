@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 260
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Fidaxomicin: predicted new indication Staphylococcal scalded skin syndrome (evidence level L5). Approved use: Treatment of Clostridioides difficile infections (CDI…"
 monitor_inn: "Fidaxomicin"
 predicted_indications: ["staphylococcal scalded skin syndrome", "bullous impetigo", "inhalational botulism", "impetigo", "toxin-mediated infectious botulism", "vulvovaginal candidiasis", "hordeolum", "staphylococcus aureus pneumonia", "punctate epithelial keratoconjunctivitis"]
@@ -80,6 +80,19 @@ Currently no literature directly related to the predicted indication (staphyloco
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-fidaxomicin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Dificlir (EMA product number EMEA/H/C/002087), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> DIFICLIR film-coated tablets is indicated for the treatment of Clostridioides difficile infections (CDI) also known as C. difficile-associated diarrhoea (CDAD) in adult and paediatric patients with a body weight of at least 12.5 kg (see section 4.2 and 5.1).
+> Consideration should be given to official guidelines on the appropriate use of antibacterial agents.
+
+Source: [Dificlir — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/dificlir-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002087; product information updated 30/09/2024; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-fidaxomicin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 79 interactions were identified in the interaction screening. Examples:
@@ -119,6 +132,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "Oral fidaxomicin has minimal systemic absorption, so it is unlikely to reach skin tissue, and the only EU authorization is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Dificid (fidaxomicin) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dd966338-c820-4270-b704-09ef75fa3ceb) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Dificlir added as a quotation | Added a sourced section | [Dificlir — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/dificlir-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

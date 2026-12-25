@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 538
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Rotigotine: predicted new indication Attention deficit-hyperactivity disorder (evidence level L5). Approved use: Parkinson's disease (early to late stage…"
 monitor_inn: "Rotigotine"
 predicted_indications: ["attention deficit-hyperactivity disorder", "schizophrenia", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "faciodigitogenital syndrome", "congenital disorder of glycosylation with defective fucosylation", "retinal dystrophy with or without extraocular anomalies", "myopia X-linked", "atypical glycine encephalopathy", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "myopia 26, X-linked, female-limited"]
@@ -86,6 +86,18 @@ None of these studies tested rotigotine in ADHD.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-rotigotine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Neupro (EMA product number EMEA/H/C/000626), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Neupro is indicated for the symptomatic treatment of moderate to severe idiopathic Restless Legs Syndrome (RLS) in adults.
+
+Source: [Neupro — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/neupro-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000626; product information updated 07/04/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-rotigotine-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from drug-disease links, not label text): hypertensive disorder, hypertension, multiple system atrophy, postural orthostatic tachycardia syndrome, orthostatic hypotension, drug-induced dyskinesia.
@@ -126,6 +138,7 @@ Below is the review log for this page: statements checked against official Europ
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "Rotigotine's EU authorisation is also cancelled in the data compiled for this report" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Neupro added as a quotation | Added a sourced section | [Neupro — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/neupro-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

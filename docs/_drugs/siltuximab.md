@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 562
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Siltuximab"
 predicted_indications: ["extracutaneous mastocytoma", "hepatic infarction", "hepatic veno-occlusive disease", "peliosis hepatis", "Kaposi's sarcoma (disease)", "autosomal recessive familial Mediterranean fever", "aggressive systemic mastocytosis", "autosomal dominant familial periodic fever"]
 description: "Siltuximab: predicted new indication Extracutaneous mastocytoma (evidence level L5). Approved use: Sylvant is indicated for the treatment of adult patients with multice…"
@@ -79,6 +79,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-siltuximab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Sylvant (EMA product number EMEA/H/C/003708), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> SYLVANT is indicated for the treatment of adult patients with multicentric Castleman’s disease (MCD) who are human immunodeficiency virus (HIV) negative and human herpesvirus-8 (HHV-8) negative.
+
+Source: [Sylvant — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/sylvant-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/003708; product information updated 30/07/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-siltuximab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction query returned 100 interactions in total. The entries listed below come from the DDInter database.
@@ -124,6 +136,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The only EU authorization is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "the cancelled EU authorization and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sylvant (siltuximab) prescribing information, Recordati Rare Diseases, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d663642-f52e-49c0-a023-2da083fdfc0b) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Sylvant added as a quotation | Added a sourced section | [Sylvant — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/sylvant-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

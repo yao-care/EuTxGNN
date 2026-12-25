@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 305
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Ibuprofen: predicted new indication Acromesomelic dysplasia, Hunter-Thompson type (evidence level L5). Approved use: Treatment of a haemodynamically significant patent ductus arteriosus…"
 monitor_inn: "Ibuprofen"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "brachydactyly-syndactyly syndrome", "pseudoachondroplasia", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
@@ -73,6 +73,18 @@ The very high TxGNN score is a TxGNN model (deep learning) prediction. It is mos
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-ibuprofen-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Pedea (EMA product number EMEA/H/C/000549), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Treatment of a haemodynamically significant patent ductus arteriosus in preterm newborn infants less than 34 weeks of gestational age.
+
+Source: [Pedea — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/pedea-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000549; product information updated 25/11/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-ibuprofen-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals from the knowledge graph** (drug-disease contraindication links, not label text): hypertension and hypotensive disorders, liver failure and liver disease, kidney disease, peptic ulcer disease, inflammatory bowel disease, thrombocytopenia, blood coagulation disease, stroke and cerebrovascular disorders, cerebral infarction, myocardial infarction, diabetes mellitus and diabetic ketoacidosis, hypothyroidism, epilepsy, COPD, systemic lupus erythematosus, and others.
@@ -113,6 +125,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "and both EU authorisations have been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Caldolor (ibuprofen) prescribing information, Cumberland Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1eaa7790-f1a1-4f51-b10a-cbbaf033f684) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Pedea added as a quotation | Added a sourced section | [Pedea — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/pedea-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 95
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Bimatoprost: predicted new indication Malformation syndrome with odontal and/or periodontal component (evidence level L5). Approved use: Reduction of elevated intraocular pressure in chronic open-ang…"
 monitor_inn: "Bimatoprost"
 predicted_indications: ["malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "Ambras type hypertrichosis universalis congenita", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "alopecia", "genetic alopecia", "pulmonary arteriovenous malformation (disease)"]
@@ -90,6 +90,18 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-bimatoprost-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Lumigan (EMA product number EMEA/H/C/000391), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Reduction of elevated intraocular pressure in chronic open-angle glaucoma and ocular hypertension in adults (as monotherapy or as adjunctive therapy to beta-blockers).
+
+Source: [Lumigan — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/lumigan-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000391; product information updated 18/11/2024; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-bimatoprost-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from drug-disease contraindication links in the TxGNN knowledge graph, not from label text): liver disease, gallbladder disease, uveitis, iris disease, ciliary body disease, panuveitis, macular retinal edema, cystoid macular edema, and iritis.
@@ -129,6 +141,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The marketing authorization has also been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Durysta (bimatoprost) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3f59da84-0bcc-4c84-b3e2-e215681ef341) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Lumigan added as a quotation | Added a sourced section | [Lumigan — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/lumigan-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

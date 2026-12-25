@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 119
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Cabozantinib: predicted new indication Liposarcoma (evidence level L5). Approved use: Progressive…"
 monitor_inn: "Cabozantinib"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "amyotrophic lateral sclerosis", "bilateral parasagittal parieto-occipital polymicrogyria", "angiolipoma"]
@@ -97,6 +97,19 @@ Note that lower-ranked predictions have more evidence than the top-ranked one. U
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-cabozantinib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Cabometyx (EMA product number EMEA/H/C/004163), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Renal cell carcinoma (RCC)
+> CABOMETYX is indicated as monotherapy for advanced renal cell carcinoma
+
+Source: [Cabometyx — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cabometyx-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004163; product information updated 15/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-cabozantinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -163,6 +176,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The authorisation status is cancelled. The data compiled for this report suggest the "Cancelled only" status may reflect a labelling artefac" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Verification of the "Cancelled only" EU market status" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cabometyx (cabozantinib) prescribing information, Exelixis, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3850cce2-6137-42e5-a792-d318c4a4b3b5) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Cabometyx added as a quotation | Added a sourced section | [Cabometyx — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cabometyx-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

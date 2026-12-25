@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 262
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Filgrastim: predicted new indication Primary release disorder of platelets (evidence level L5). Approved use: Reduction in the duration of neutropenia and the incidence of febrile…"
 monitor_inn: "Filgrastim"
 predicted_indications: ["primary release disorder of platelets", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "Scott syndrome", "hemorrhagic disorder due to a constitutional thrombocytopenia", "bleeding diathesis due to a collagen receptor defect", "C1 inhibitor deficiency", "serpinopathy with toxic serpin polymerization", "fetal and neonatal alloimmune thrombocytopenia", "platelet-type bleeding disorder"]
@@ -100,6 +100,18 @@ For context, seven trials were retrieved for a lower-ranked prediction, platelet
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-filgrastim-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Accofil (EMA product number EMEA/H/C/003956), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Accofil is indicated for the reduction in the duration of neutropenia and the incidence of febrile neutropenia in patients treated with established cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes) and for the reduction in the duration of neutropenia in patients undergoing myeloablative therapy followed by bone marrow transplantation considered to be at increased risk of prolonged severe neutropenia. The safety and efficacy of Accofil are similar in adults and children receiving cytotoxic chemotherapy.
+
+Source: [Accofil — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/accofil-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/003956; product information updated 25/11/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-filgrastim-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified, and the 20 reviewed were all of moderate severity. Examples include radiopharmaceuticals and radioimmunotherapy (iobenguane I-131, fludeoxyglucose F-18, ibritumomab tiuxetan, tositumomab), and cytotoxic or targeted anticancer agents (paclitaxel, mercaptopurine, azacitidine, bendamustine, arsenic trioxide, abemaciclib, acalabrutinib, alemtuzumab). Levamisole, aldesleukin and trimetrexate also appear.
@@ -129,6 +141,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The drug is marketed: all 7 of 7 EU authorisations are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Releuko (filgrastim) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74e1ec6e-1630-4654-895c-2bd355f939e7) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Accofil added as a quotation | Added a sourced section | [Accofil — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/accofil-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

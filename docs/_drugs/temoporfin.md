@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 596
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Temoporfin: predicted new indication Nasopharyngeal teratoma (evidence level L5). Approved use: Palliative treatment of patients with advanced head and neck squamous…"
 monitor_inn: "Temoporfin"
 predicted_indications: ["nasopharyngeal teratoma", "odontogenic cyst", "pre-malignant neoplasm", "epiglottis neoplasm", "tumor of testis and paratestis", "cystic neoplasm", "benign neoplasm of floor of mouth", "benign neoplasm of tongue", "benign neoplasm of hypopharynx", "cervical neuroblastoma"]
@@ -98,6 +98,18 @@ Two publications were found for lower-ranked predictions. They offer only indire
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-temoporfin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Foscan (EMA product number EMEA/H/C/000318), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Foscan is indicated for the palliative treatment of patients with advanced head and neck squamous cell carcinoma failing prior therapies and unsuitable for radiotherapy, surgery or systemic chemotherapy.
+
+Source: [Foscan — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/foscan-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000318; product information updated 12/02/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-temoporfin-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -148,6 +160,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The only EU authorization is cancelled, and warnings and contraindications from the label could not be obtained, so safety screening cannot " | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Confirmation of why the EU authorization was cancelled and whether any formulation remains available" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL500576 (temoporfin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL500576) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Foscan added as a quotation | Added a sourced section | [Foscan — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/foscan-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

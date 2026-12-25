@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "Etravirine"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "fibroma of prostate", "Brenner tumor", "benign reproductive system neoplasm", "benign prostate phyllodes tumor", "obsolete familial combined hyperlipidemia"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Etravirine: predicted new indication Simian immunodeficiency virus infection (evidence level L5). Approved use: HIV-1 infection in antiretroviral-treatment-experienced adults and pa…"
 ---
 
@@ -87,6 +87,18 @@ Currently no related clinical trials registered.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-etravirine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Intelence (EMA product number EMEA/H/C/000900), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> INTELENCE, in combination with a boosted protease inhibitor and other antiretroviral medicinal products, is indicated for the treatment of human immunodeficiency virus type 1 (HIV-1) infection in antiretroviral treatment-experienced adult patients and in antiretroviral treatment-experienced paediatric patients from 2 years of age (see sections 4.4, 4.5 and 5.1).
+
+Source: [Intelence — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/intelence-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000900; product information updated 13/08/2024; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-etravirine-1 -->
+
 ## Safety Considerations
 
 - **Relations recorded in the knowledge graph (not label text)**: The knowledge graph records contraindication relations with chronic hepatitis C virus infection, hepatitis C virus infection, chronic hepatitis B virus infection, peripheral nervous system disease and peripheral neuropathy. These are not taken from the product label and should be checked against the SmPC.
@@ -121,6 +133,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data are not available in the compiled data, so this class assignment comes from general knowledge of the drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Intelence (etravirine) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a9cbc29-9f15-4b24-8d86-206b82887f3d) |
 | 2026-12-01 | "authorized in the EU for treating" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Intelence added as a quotation | Added a sourced section | [Intelence — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/intelence-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

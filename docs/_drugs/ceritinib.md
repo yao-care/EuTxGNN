@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 140
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Ceritinib: predicted new indication Fibromatosis, gingival (evidence level L5). Approved use: ALK-positive advanced non-small cell lung cancer (NSCLC) previously t…"
 monitor_inn: "Ceritinib"
 predicted_indications: ["fibromatosis, gingival", "fibroma of lung", "hamartoma of lung", "lung benign neoplasm", "lung germ cell tumor", "pulmonary sulcus neoplasm", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome", "junctional epidermolysis bullosa"]
@@ -91,6 +91,19 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-ceritinib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Zykadia (EMA product number EMEA/H/C/003819), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Zykadia as monotherapy is indicated for the first-line treatment of adult patients with anaplastic lymphoma kinase (ALK)-positive advanced non-small cell lung cancer (NSCLC).
+> Zykadia as monotherapy is indicated for the treatment of adult patients with anaplastic lymphoma kinase (ALK)-positive advanced non-small cell lung cancer (NSCLC) previously treated with crizotinib.
+
+Source: [Zykadia — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/zykadia-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/003819; product information updated 29/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-ceritinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -154,6 +167,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The only EU authorization for ceritinib is cancelled, and i" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "the cancelled EU authorization status and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zykadia (ceritinib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fff5d805-4ffd-4e8e-8e63-6f129697563e) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Zykadia added as a quotation | Added a sourced section | [Zykadia — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/zykadia-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

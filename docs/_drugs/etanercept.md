@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "Etanercept"
 predicted_indications: ["hypermobility of coccyx", "Kummell disease", "vertebral disease"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Etanercept: predicted new indication hypermobility of coccyx (evidence level L5). Approved use: Rheumatoid arthritis Enbrel in combination with methotrexate is indic…"
 ---
 
@@ -93,6 +93,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-etanercept-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Benepali (EMA product number EMEA/H/C/004007), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Rheumatoid arthritis
+> Benepali in combination with methotrexate is indicated for the treatment of moderate to severe active rheumatoid arthritis in adults when the response to disease-modifying antirheumatic drugs, including methotrexate (unless contraindicated), has been inadequate.
+
+Source: [Benepali — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/benepali-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004007; product information updated 01/12/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-etanercept-1 -->
+
 ## Safety Considerations
 
 Detailed label warnings and contraindications are not available in the data compiled for this report. Please refer to the SmPC for these.
@@ -125,6 +138,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "All four are single-ingredient etanercept products (the originator and biosimilars)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Enbrel (etanercept) prescribing information, Immunex Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a002b40c-097d-47a5-957f-7a7b1807af7f) |
 | 2026-12-01 | "and it is marketed in the EU in several products." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Benepali added as a quotation | Added a sourced section | [Benepali — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/benepali-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

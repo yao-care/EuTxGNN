@@ -5,7 +5,7 @@ parent: Medium Evidence (L3-L4)
 nav_order: 521
 evidence_level: L4
 indication_count: 4
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Ribociclib: predicted new indication Myeloid leukemia (evidence level L4). Approved use: HR-positive…"
 monitor_inn: "Ribociclib"
 predicted_indications: ["myeloid leukemia", "thrombocytopenia", "marcothrombocytopenia with mitral valve insufficiency", "hereditary thrombocytopenia with normal platelets"]
@@ -95,6 +95,19 @@ A second publication returned for this prediction is a case report of vulvar ade
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-ribociclib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Kisqali (EMA product number EMEA/H/C/004213), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Early breast cancer
+> Kisqali in combination with an aromatase inhibitor is indicated for the adjuvant treatment of patients with hormone receptor (HR)-positive, human epidermal growth factor receptor 2 (HER2)-negative early breast cancer at high risk of recurrence (see section 5.1 for selection criteria).
+
+Source: [Kisqali — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/kisqali-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004213; product information updated 19/08/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-ribociclib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -147,6 +160,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "Its only EU authorization is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Kisqali (ribociclib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aaeaef94-f3f5-4367-8ea2-b181d7be2da8) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Kisqali added as a quotation | Added a sourced section | [Kisqali — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/kisqali-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 677
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Voriconazole: known uses and market status in the European Union; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -82,6 +82,19 @@ The TxGNN model's candidates for Voriconazole were all checked against known sou
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-voriconazole-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Vfend (EMA product number EMEA/H/C/000387), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> VFEND, is a broad-spectrum, triazole antifungal agent and is indicated in adults and children aged 2 years and above as follows:
+> Treatment of invasive aspergillosis.
+
+Source: [Vfend — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/vfend-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000387; product information updated 21/07/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-voriconazole-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen returned 100 interacting drugs. Examples of **Major** interactions: loperamide, triamcinolone, budesonide, chlorpropamide. Examples of **Moderate** interactions: famotidine, rabeprazole, omeprazole, hydrocortisone, dexamethasone, betamethasone, pioglitazone, alosetron, aprepitant, clarithromycin, bisacodyl. Minor interactions include amphotericin B and cimetidine.
@@ -90,6 +103,18 @@ The TxGNN model's candidates for Voriconazole were all checked against known sou
 Official warnings and contraindications from the product information were not available for this report. Please refer to the SmPC for the full safety information.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Vfend added as a quotation | Added a sourced section | [Vfend — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/vfend-epar-product-information_en.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

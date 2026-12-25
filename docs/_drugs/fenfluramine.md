@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 255
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Fenfluramine: predicted new indication Proximal 16p11.2 microdeletion syndrome (evidence level L5). Approved use: Seizures associated with Dravet syndrome as add-on therapy to other a…"
 monitor_inn: "Fenfluramine"
 predicted_indications: ["proximal 16p11.2 microdeletion syndrome", "hypervitaminosis", "obsolete hypertelorism (disease)", "frontorhiny"]
@@ -77,6 +77,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-fenfluramine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Fintepla (EMA product number EMEA/H/C/003933), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Fintepla is indicated for the treatment of seizures associated with Dravet syndrome and Lennox- Gastaut syndrome as an add-on therapy to other anti-epileptic medicines for patients 2 years of age and older.
+
+Source: [Fintepla — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/fintepla-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/003933; product information updated 18/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-fenfluramine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph (not label text):** hypertension and hypertensive disorder, pulmonary hypertension, type 1 and type 2 diabetes mellitus, diabetic ketoacidosis, glaucoma, and substance abuse/dependence. Fenfluramine was historically withdrawn from the market as an appetite suppressant because of valvular heart disease and pulmonary hypertension, so cardiac and pulmonary monitoring is a key concern.
@@ -120,6 +132,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The only EU authorization has been cancelled, and the drug carries known cardiopulmonary safety concerns" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "the cancelled EU authorization status and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Fintepla (fenfluramine) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e88f360e-33ad-4cd6-b2de-5ef885857c5d) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Fintepla added as a quotation | Added a sourced section | [Fintepla — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/fintepla-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

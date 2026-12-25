@@ -5,7 +5,7 @@ parent: Medium Evidence (L3-L4)
 nav_order: 663
 evidence_level: L4
 indication_count: 6
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 monitor_inn: "Venetoclax"
 predicted_indications: ["Hodgkins lymphoma", "chronic myelogenous leukemia, BCR-ABL1 positive", "Ewing sarcoma", "follicular lymphoma", "metastatic neoplasm", "malignant spiradenoma"]
 description: "Venetoclax: predicted new indication Hodgkins lymphoma (evidence level L4). Approved use: Venclyxto in combination with obinutuzumab is indicated for the treat…"
@@ -129,6 +129,21 @@ Currently no related clinical trials are registered for the predicted indication
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-venetoclax-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Venclyxto (EMA product number EMEA/H/C/004106), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Venclyxto is indicated for the treatment of adult patients with previously untreated chronic lymphocytic leukaemia (CLL):
+> • in combination with acalabrutinib with or without obinutuzumab
+> • in combination with obinutuzumab (see section 5.1)
+> • in combination with ibrutinib
+
+Source: [Venclyxto — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/venclyxto-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004106; product information updated 10/07/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-venetoclax-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -193,6 +208,7 @@ Below is the review log for this page: statements checked against official EMA d
 | 2026-12-01 | Reasoning addresses CLL/SLL, not Hodgkin lymphoma | Annotated | [EuTxGNN – Methodology: evidence levels L1–L5](https://eutxgnn.yao.care/methodology/); [PubMed: Apoptotic regulator BCL-2 blockade as a potential therapy in classical Hodgkin Lymphoma (PMID 33421528)](https://pubmed.ncbi.nlm.nih.gov/33421528/) |
 | 2026-12-01 | Decision rationale refers to CLL/SLL | Annotated | [EuTxGNN – Methodology: evidence levels L1–L5](https://eutxgnn.yao.care/methodology/); [PubMed: Apoptotic regulator BCL-2 blockade as a potential therapy in classical Hodgkin Lymphoma (PMID 33421528)](https://pubmed.ncbi.nlm.nih.gov/33421528/); [PubMed: Venetoclax combined with chidamide and decitabine successfully induced remission in relapsed/refractory classical Hodgkin lymphoma: a case report and literature review (PMID 42220531)](https://pubmed.ncbi.nlm.nih.gov/42220531/) |
 | 2026-12-01 | Evidence level in page description | Page description: "evidence level L5" changed to "evidence level L4" (follows the header level; other text unchanged, original kept in the record) | [EuTxGNN – Methodology: evidence levels L1–L5](https://eutxgnn.yao.care/methodology/) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Venclyxto added as a quotation | Added a sourced section | [Venclyxto — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/venclyxto-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

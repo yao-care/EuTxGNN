@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Nitric Oxide"
 predicted_indications: ["malformation syndrome with odontal and/or periodontal component", "hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "pulmonary arteriovenous malformation (disease)", "pulmonary arterial hypertension associated with congenital heart disease", "pulmonary arterial hypertension associated with connective tissue disease", "pulmonary arterial hypertension associated with schistosomiasis"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Nitric Oxide: predicted new indication Malformation syndrome with odontal and/or periodontal component (evidence level L5). Approved use: Newborns ≥34 weeks gestation with hypoxic respiratory failure…"
 ---
 
@@ -103,6 +103,19 @@ No retrieved paper directly studies the predicted syndrome. There are no RCTs, a
 
 <!-- review:end eu-lic-20261201s-nitric_oxide-2 -->
 
+<!-- review:begin eu-lsmpc-20261225-nitric_oxide-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for INOmax (EMA product number EMEA/H/C/000337), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> INOmax, in conjunction with ventilatory support and other appropriate active substances, is indicated:
+> ▪ for the treatment of newborn infants - 34 weeks gestation with hypoxic respiratory failure associated with clinical or echocardiographic evidence of pulmonary hypertension, in order to improve oxygenation and to reduce the need for extracorporeal membrane oxygenation.
+
+Source: [INOmax — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/inomax-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000337; product information updated 29/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-nitric_oxide-1 -->
+
 ## Safety Considerations
 
 - **Relations recorded in the knowledge graph (not label text):** methemoglobinemia, sulfhemoglobinemia, and heart failure are listed as contraindication-type relations. They should be checked against the official product information.
@@ -139,6 +152,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Inomax (nitric oxide) prescribing information, INO Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=762b51be-1893-4cd1-9511-e645fc420d3a) |
 | 2026-12-01 | “marketed in the EU” → EU brand name INOmax | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | “The list is complete (1 of 1)” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for INOmax added as a quotation | Added a sourced section | [INOmax — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/inomax-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

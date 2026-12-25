@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Enoxaparin"
 predicted_indications: ["thrombophilia due to protein C deficiency, autosomal recessive"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Enoxaparin: predicted new indication thrombophilia due to protein C deficiency, autosomal recessive (evidence level L5). Approved use: Inhixa is indicated for adults for: Prophylaxis of venous thromb…"
 ---
 
@@ -81,6 +81,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-enoxaparin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Inhixa (EMA product number EMEA/H/C/004264), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Inhixa is indicated in adults for:
+> Prophylaxis of venous thromboembolic disease in moderate and high risk surgical patients, in particular those undergoing orthopaedic or general surgery including cancer surgery.
+
+Source: [Inhixa — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/inhixa-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004264; product information updated 16/07/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-enoxaparin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction query returned 100 records; the main ones listed here are all rated Major.
@@ -116,11 +129,12 @@ The prediction is mechanistically plausible, but no trials or publications addre
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lovenox (enoxaparin sodium) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5017a927-2a24-4f27-89f9-27c805bf7d59) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Inhixa added as a quotation | Added a sourced section | [Inhixa — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/inhixa-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

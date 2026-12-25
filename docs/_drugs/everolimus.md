@@ -7,7 +7,7 @@ evidence_level: L2
 indication_count: 8
 monitor_inn: "Everolimus"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "dermatofibrosarcoma protuberans", "parameningeal embryonal rhabdomyosarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "embryonal extrahepatic bile duct rhabdomyosarcoma", "rhabdomyosarcoma (disease)", "prostate embryonal rhabdomyosarcoma"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Everolimus: predicted new indication liposarcoma (evidence level L2). Approved use: Hormone-receptor-positive advanced breast cancer Afinitor is indicate…"
 ---
 
@@ -91,6 +91,19 @@ Dedifferentiated liposarcoma is characterized by CDK4/MDM2 amplification and fre
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-everolimus-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Afinitor (EMA product number EMEA/H/C/001038), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Hormone receptor-positive advanced breast cancer
+> Afinitor is indicated for the treatment of hormone receptor-positive, HER2/neu negative advanced breast cancer, in combination with exemestane, in postmenopausal women without symptomatic visceral disease after recurrence or progression following a non-steroidal aromatase inhibitor.
+
+Source: [Afinitor — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/afinitor-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/001038; product information updated 01/12/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-everolimus-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -133,6 +146,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zortress (everolimus) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e082a024-7850-400b-a5c2-2a140612562a) |
 | 2026-12-01 | "marketed in the EU under the brand names Afinitor and Votubia." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Afinitor added as a quotation | Added a sourced section | [Afinitor — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/afinitor-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

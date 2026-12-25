@@ -5,7 +5,7 @@ parent: Medium Evidence (L3-L4)
 nav_order: 222
 evidence_level: L4
 indication_count: 3
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Emtricitabine: predicted new indication Simian immunodeficiency virus infection (evidence level L4). Approved use: Treatment of HIV-1 infected adults and children…"
 monitor_inn: "Emtricitabine"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
@@ -123,6 +123,19 @@ Selected publications for the top prediction (SIV infection), which are all prec
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-emtricitabine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Emtriva (EMA product number EMEA/H/C/000533), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Emtriva is indicated in combination with other antiretroviral medicinal products for the treatment of human immunodeficiency virus-1 (HIV-1) infected adults and children aged 4 months and over.
+> This indication is based on studies in treatment-naïve patients and treatment-experienced patients with stable virological control. There is no experience of the use of Emtriva in patients who are failing their current regimen or who have failed multiple regimens (see section 5.1).
+
+Source: [Emtriva — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/emtriva-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000533; product information updated 18/04/2023; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-emtricitabine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 20 interactions were identified. The two rated Major are **leflunomide** and **teriflunomide**. Most of the others are rated Moderate, including orlistat, naltrexone, cobicistat, interferon beta-1a/1b, peginterferon beta-1a, methotrexate, cladribine, clofarabine, epirubicin, idelalisib, cabozantinib, brentuximab vedotin, asparaginase, pegaspargase, tioguanine and trabectedin. Eribulin is rated Minor.
@@ -159,6 +172,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The only EU authorization (Emtriva) is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Emtriva (emtricitabine) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d6599395-3944-44f9-97f2-e0424c6b6a1f) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Emtriva added as a quotation | Added a sourced section | [Emtriva — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/emtriva-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

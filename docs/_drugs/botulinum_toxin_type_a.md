@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 102
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Botulinum Toxin Type A: known uses and market status in the European Union; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -80,6 +80,18 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Botulinum To
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-botulinum_toxin_type_a-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Nuceiva (EMA product number EMEA/H/C/004587), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> NUCEIVA is indicated for the temporary improvement in the appearance of moderate to severe vertical lines between the eyebrows seen at maximum frown (glabellar lines), when the severity of the above facial lines has an important psychological impact in adults below 65 years of age.
+
+Source: [Nuceiva — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/nuceiva-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004587; product information updated 03/12/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-botulinum_toxin_type_a-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions:** 41 interactions were identified in total. The main ones are:
@@ -87,6 +99,18 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Botulinum To
   - **Moderate:** anticholinergic agents (Atropine, Clidinium, Dicyclomine, Glycopyrronium, Hyoscyamine, Mepenzolate, Methscopolamine, Propantheline, Scopolamine, Trospium) and sedating antihistamines (Promethazine, Acrivastine, Azatadine, Brompheniramine, Carbinoxamine, Chlorcyclizine).
 
 For warnings and contraindications, please refer to the SmPC.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Nuceiva added as a quotation | Added a sourced section | [Nuceiva — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/nuceiva-epar-product-information_en.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 403
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Metreleptin: predicted new indication Familial generalized lentiginosis (evidence level L5). Approved use: Adjunct to diet as replacement therapy for complications of leptin de…"
 monitor_inn: "Metreleptin"
 predicted_indications: ["familial generalized lentiginosis", "gastrocutaneous syndrome", "Moynahan syndrome", "rhabdoid tumor", "osteopathia striata-pigmentary dermopathy-white forelock syndrome", "congenital multiple café-au-lait macules-increased sister chromatid exchange syndrome", "acromelanosis", "leukonychia totalis-acanthosis-nigricans-like lesions-abnormal hair syndrome", "benign neoplasm of adrenal gland", "peripheral nerve schwannoma"]
@@ -71,6 +71,20 @@ The other top-ranked predictions (gastrocutaneous syndrome, Moynahan syndrome, r
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-metreleptin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Myalepta (EMA product number EMEA/H/C/004218), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Myalepta is indicated as an adjunct to diet as a replacement therapy to treat the complications of leptin deficiency in lipodystrophy (LD) patients:
+> • with confirmed congenital generalised LD (Berardinelli-Seip syndrome) or acquired generalised LD (Lawrence syndrome) in adults and children 2 years of age and above
+> • with confirmed familial partial LD or acquired partial LD (Barraquer-Simons syndrome), in adults and children 12 years of age and above for whom standard treatments have failed to achieve adequate metabolic control.
+
+Source: [Myalepta — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/myalepta-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004218; product information updated 12/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-metreleptin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction screening. The ones listed here are mostly rated Moderate, for example abemaciclib, fentanyl, acalabrutinib, ethinylestradiol, alfentanil, alpelisib, norethisterone, desogestrel, avapritinib, and chlorpropamide. Bortezomib is rated Minor.
@@ -108,6 +122,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "There are no clinical trials or publications, no mechanistic link, and the only EU authorization is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Myalept (metreleptin) prescribing information, Chiesi USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d3b50bbd-140b-425c-b5ec-d4682aad62bc) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Myalepta added as a quotation | Added a sourced section | [Myalepta — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/myalepta-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

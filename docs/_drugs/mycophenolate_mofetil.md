@@ -7,7 +7,7 @@ evidence_level: L2
 indication_count: 10
 monitor_inn: "Mycophenolate mofetil"
 predicted_indications: ["HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "bone Paget disease", "feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "multiple sclerosis", "hemosiderosis", "Heiner syndrome", "African iron overload", "neonatal hemochromatosis"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Mycophenolate Mofetil: predicted new indication HIV infectious disease (evidence level L2). Approved use: Myfenax is indicated in combination with ciclosporin and corticostero…"
 ---
 
@@ -118,6 +118,18 @@ The current EU authorisation status is shown in the Quick Overview and in the ta
 
 <!-- review:end eu-lic-20261201s-mycophenolate_mofetil-1 -->
 
+<!-- review:begin eu-lsmpc-20261225-mycophenolate_mofetil-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for CellCept (EMA product number EMEA/H/C/000082), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> CellCept is indicated in combination with ciclosporin and corticosteroids for the prophylaxis of acute transplant rejection in adult and paediatric (1 to 18 years of age) patients receiving allogeneic renal, cardiac or hepatic transplants.
+
+Source: [CellCept — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cellcept-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000082; product information updated 11/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-mycophenolate_mofetil-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 92 interactions are recorded in total. The main ones are:
@@ -156,6 +168,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-12-01 | “All 4 authorisations are valid” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | "and is marketed in the EU." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | "Mycophenolate mofetil is marketed in the EU." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for CellCept added as a quotation | Added a sourced section | [CellCept — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cellcept-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

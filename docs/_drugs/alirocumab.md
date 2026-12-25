@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 37
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Alirocumab: predicted new indication Ichthyosis, X-linked, without steroid sulfatase deficiency (evidence level L5). Approved use: Primary hypercholesterolaemia and mixed dyslipidaemia"
 monitor_inn: "Alirocumab"
 predicted_indications: ["ichthyosis, X-linked, without steroid sulfatase deficiency", "disorder of other vitamins and cofactors metabolism and transport", "xanthomatosis (disease)", "46,XY disorder of sexual development due to dihydrotestosterone backdoor pathway biosynthesis defect", "cholesterol catabolic process disease", "46,XY disorder of sex development due to a cholesterol synthesis defect", "dappled diaphyseal dysplasia", "neutral lipid storage disease", "3-hydroxyacyl-CoA dehydrogenase deficiency", "spastic paraplegia-optic atrophy-neuropathy and spastic paraplegia-optic atrophy-neuropathy-related disorder"]
@@ -83,6 +83,21 @@ Currently no related literature available for the predicted indication.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-alirocumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Praluent (EMA product number EMEA/H/C/003882), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Primary hypercholesterolaemia and mixed dyslipidaemia
+> Praluent is indicated in adults with primary hypercholesterolaemia (heterozygous familial and non-familial) or mixed dyslipidaemia, and in paediatric patients 8 years of age and older with heterozygous familial hypercholesterolaemia (HeFH) as an adjunct to diet:
+> - in combination with a statin or statin with other lipid lowering therapies in patients unable to reach LDL-C goals with the maximum tolerated dose of a statin or,
+> - alone or in combination with other lipid-lowering therapies in patients who are statin-intolerant, or for whom a statin is contraindicated.
+
+Source: [Praluent — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/praluent-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/003882; product information updated 09/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-alirocumab-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions**: The only interaction record is a pharmacological target relationship: alirocumab binds PCSK9, its intended target. No drug-drug interactions with other medicinal products were identified.
@@ -119,6 +134,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "In addition, the only EU authorization is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Praluent (alirocumab) prescribing information, Regeneron Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7bcfbac2-e8ac-4569-8edc-bcde3b1fd172) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Praluent added as a quotation | Added a sourced section | [Praluent — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/praluent-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

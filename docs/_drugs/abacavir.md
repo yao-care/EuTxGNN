@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 11
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Abacavir: predicted new indication Simian immunodeficiency virus infection (evidence level L5). Approved use: HIV infection…"
 monitor_inn: "Abacavir"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
@@ -98,6 +98,19 @@ The approved indication text also states that HLA-B*5701 screening must be perfo
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-abacavir-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Ziagen (EMA product number EMEA/H/C/000252), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Ziagen is indicated in antiretroviral combination therapy for the treatment of Human Immunodeficiency Virus (HIV) infection in adults, adolescents and children (see sections 4.4 and 5.1).
+> The demonstration of the benefit of Ziagen is mainly based on results of studies performed with a twice daily regimen, in treatment-naïve adult patients on combination therapy (see section 5.1).
+
+Source: [Ziagen — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/ziagen-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000252; product information updated 19/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-abacavir-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged in the knowledge graph** (drug-disease links in the TxGNN knowledge graph, not label text): liver failure, liver disease, fatty liver disease, non-alcoholic steatohepatitis, kidney disease, pancreatitis, gallbladder disease, lactic acidosis, neutropenia, agranulocytosis, anemia (including macrocytic anemia), hypertriglyceridemia, obesity disorders, myopathy and other muscle diseases (including myositis and dermatomyositis), familial periodic paralysis, and pyoureter.
@@ -143,6 +156,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "Clarification of current EU availability of abacavir products, since the only record found is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "The EU authorization for the reference product is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL4303288 (abacavir sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4303288) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Ziagen added as a quotation | Added a sourced section | [Ziagen — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/ziagen-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

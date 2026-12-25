@@ -8,7 +8,7 @@ indication_count: 7
 drugbank_id: DB00758
 monitor_inn: "Clopidogrel"
 predicted_indications: ["migraine with brainstem aura", "migraine disorder", "osteoarthritis", "tendinitis", "idiopathic granulomatous myositis", "myositis fibrosa", "rheumatoid arthritis"]
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 description: "Clopidogrel As Hydrochloride: predicted new indication Migraine with brainstem aura (evidence level L5). Approved use: Secondary prevention of atherothrombotic events Clopidogrel is indica…"
 ---
 
@@ -113,6 +113,23 @@ Showing 20 of 32 EMA authorisations.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-clopidogrel_as_hydrochloride-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Clopidogrel BGR (previously Zylagren) (EMA product number EMEA/H/C/001138), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Secondary prevention of atherothrombotic events
+> Clopidogrel is indicated in:
+> - Adult patients suffering from myocardial infarction (from a few days until less than 35 days), ischaemic stroke (from 7 days until less than 6 months) or established peripheral arterial disease.
+> - Adult patients suffering from acute coronary syndrome:
+> - Non-ST segment elevation acute coronary syndrome (unstable angina or non-Q-wave myocardial infarction), including patients undergoing a stent placement following percutaneous coronary intervention, in combination with acetylsalicylic acid (ASA).
+> - ST segment elevation acute myocardial infarction, in combination with ASA in medically treated patients eligible for thrombolytic therapy.
+
+Source: [Clopidogrel BGR (previously Zylagren) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/clopidogrel-bgr-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/001138; product information updated 11/03/2020; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-clopidogrel_as_hydrochloride-1 -->
+
 ## Safety Considerations
 
 Please refer to the SmPC for safety information. No drug-interaction records were found in the data compiled for this report.
@@ -134,11 +151,12 @@ The prediction score is very high (0.9944), but there are no registered trials f
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-22 | "Currently, detailed mechanism of action data is not available in the compiled record" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Plavix (clopidogrel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Clopidogrel BGR (previously Zylagren) added as a quotation | Added a sourced section | [Clopidogrel BGR (previously Zylagren) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/clopidogrel-bgr-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

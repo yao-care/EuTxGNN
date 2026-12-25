@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "Atezolizumab"
 predicted_indications: ["uterine ligament adenocarcinoma", "endocervical carcinoma", "adenoid cystic carcinoma of the cervix uteri", "uterine ligament serous adenocarcinoma", "signet ring cell variant cervical mucinous adenocarcinoma", "intestinal variant cervical mucinous adenocarcinoma"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Atezolizumab: predicted new indication Uterine ligament adenocarcinoma (evidence level L5). Approved use: Locally advanced or metastatic urothelial carcinoma (after prior plat…"
 ---
 
@@ -80,6 +80,21 @@ Currently no related literature available.
 
 The authorisation covers single-agent use of Tecentriq in several cancers (urothelial carcinoma, early-stage and advanced NSCLC, ES-SCLC, TNBC, HCC). The uterine ligament adenocarcinoma prediction is not part of any of these approved indications.
 
+<!-- review:begin eu-lsmpc-20261225-atezolizumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Tecentriq (EMA product number EMEA/H/C/004143), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Urothelial carcinoma (UC)
+> Tecentriq as monotherapy is indicated for the treatment of adult patients with locally advanced or metastatic UC:
+> -- after prior platinum-containing chemotherapy, or
+> -- who are considered cisplatin ineligible, and whose tumours have a PD-L1 expression ≥ 5% (see section 5.1).
+
+Source: [Tecentriq — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tecentriq-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004143; product information updated 08/12/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-atezolizumab-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -117,11 +132,12 @@ No clinical trial or publication studies atezolizumab in uterine ligament adenoc
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tecentriq (atezolizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Tecentriq added as a quotation | Added a sourced section | [Tecentriq — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tecentriq-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

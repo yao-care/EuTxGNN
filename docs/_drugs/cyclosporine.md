@@ -5,7 +5,7 @@ parent: Medium Evidence (L3-L4)
 nav_order: 162
 evidence_level: L4
 indication_count: 7
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Cyclosporine: predicted new indication Granulomatous disease, chronic, autosomal recessive (evidence level L4). Approved use: Treatment of moderate to severe dry eye disease (keratoconjunctivitis…"
 monitor_inn: "cyclosporine"
 predicted_indications: ["granulomatous disease, chronic, autosomal recessive", "brain aneurysm", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "congenital ichthyosiform erythroderma", "fetal erythroblastosis", "brachydactyly-syndactyly syndrome", "prolapse of lacrimal gland"]
@@ -105,6 +105,18 @@ Currently no related clinical trials registered.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-cyclosporine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Ikervis (EMA product number EMEA/H/C/002066), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Treatment of severe keratitis in adult patients with dry eye disease, which has not improved despite treatment with tear substitutes (see section 5.1).
+
+Source: [Ikervis — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/ikervis-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002066; product information updated 23/06/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-cyclosporine-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged in the knowledge graph (not label text):** The drug-disease contraindication links in the TxGNN knowledge graph include hypertension, kidney disease, liver disease, epilepsy, infectious diseases (including eye infections and conjunctivitis), hyperbilirubinemia (including Gilbert syndrome), hypertriglyceridemia, thrombocytopenic purpura, intracranial hypertension (pseudotumor cerebri), and cancers (including lymphoma and primary CNS lymphoma). These need to be checked against the SmPC.
@@ -168,6 +180,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available from the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cyclosporine, Modfied (cyclosporine) prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5baaf78c-90f6-abcf-52c8-814490f3cf9f) |
 | 2026-12-01 | “All three authorizations are currently valid” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | "authorized in the EU as an ophthalmic product for" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Ikervis added as a quotation | Added a sourced section | [Ikervis — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/ikervis-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

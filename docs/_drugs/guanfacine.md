@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "Guanfacine"
 predicted_indications: ["faciodigitogenital syndrome", "specific developmental disorder", "chondromyxoid fibroma", "trichotillomania", "manic bipolar affective disorder", "restless legs syndrome", "Tourette syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Guanfacine: predicted new indication faciodigitogenital syndrome (evidence level L5). Approved use: Intuniv is indicated for the treatment of attention deficit hyperacti…"
 ---
 
@@ -78,6 +78,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-guanfacine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Intuniv (EMA product number EMEA/H/C/003759), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Intuniv is indicated for the treatment of attention deficit hyperactivity disorder (ADHD) in children and adolescents 6-17 years old for whom stimulants are not suitable, not tolerated or have been shown to be ineffective.
+> Intuniv must be used as a part of a comprehensive ADHD treatment programme, typically including psychological, educational and social measures.
+
+Source: [Intuniv — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/intuniv-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/003759; product information updated 18/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-guanfacine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interacting drugs are recorded. Major-level interactions include aprepitant, dexamethasone and clarithromycin. Many moderate-level interactions are also recorded, including other corticosteroids (hydrocortisone, prednisone, prednisolone), metformin and SGLT2 inhibitors (canagliflozin, dapagliflozin, empagliflozin).
@@ -100,11 +113,12 @@ The prediction rests on the model score alone. No trials or publications address
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for guanfacine is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Guanfacine Extended-Release (guanfacine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3ec4fed6-cafc-49a0-9540-8d70ac435769) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Intuniv added as a quotation | Added a sourced section | [Intuniv — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/intuniv-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

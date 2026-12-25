@@ -7,7 +7,7 @@ evidence_level: L1
 indication_count: 10
 monitor_inn: "Busulfan"
 predicted_indications: ["myelodysplastic syndrome", "refractory cytopenia of childhood", "unclassified myelodysplastic syndrome", "partial deletion of the long arm of chromosome 5", "aregenerative anemia", "severe congenital hypochromic anemia with ringed sideroblasts", "HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "seborrheic keratosis", "feline acquired immunodeficiency syndrome"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Busulfan: predicted new indication Myelodysplastic syndrome (evidence level L1). Approved use: Conditioning treatment before conventional HPCT (BuCy2 in adults"
 ---
 
@@ -112,6 +112,19 @@ In most of these trials busulfan is one part of a combination regimen, so its in
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-busulfan-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Busulfan Fresenius Kabi (EMA product number EMEA/H/C/002806), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Busulfan followed by cyclophosphamide (BuCy2) is indicated as conditioning treatment prior to conventional haematopoietic progenitor cell transplantation (HPCT) in adult patients when the combination is considered the best available option.
+> Busulfan following fludarabine (FB) is indicated as conditioning treatment prior to haematopoietic progenitor cell transplantation (HPCT) in adult patients who are candidates for a reduced-intensity conditioning (RIC) regimen.
+
+Source: [Busulfan Fresenius Kabi — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/busulfan-fresenius-kabi-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002806; product information updated 01/07/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-busulfan-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -155,6 +168,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data were not included in the compiled data, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: busulfan prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=086a715e-4958-4bb5-9ebd-86171e6b6203) |
 | 2026-12-01 | "In the EU it is authorised as conditioning treatment" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Busulfan Fresenius Kabi added as a quotation | Added a sourced section | [Busulfan Fresenius Kabi — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/busulfan-fresenius-kabi-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

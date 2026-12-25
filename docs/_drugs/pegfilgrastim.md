@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 472
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Pegfilgrastim"
 predicted_indications: ["severe nonproliferative diabetic retinopathy", "diabetic retinopathy"]
 description: "Pegfilgrastim: predicted new indication Severe nonproliferative diabetic retinopathy (evidence level L5). Approved use: Reduction in the duration of neutropenia and the incidence of febrile…"
@@ -114,6 +114,18 @@ Dosage form data are not available.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-pegfilgrastim-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Cavoley (EMA product number EMEA/H/C/006937), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).
+
+Source: [Cavoley — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cavoley-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/006937; product information updated 15/12/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-pegfilgrastim-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen returned 100 interacting drugs, all shown here at Moderate level. Examples include:
@@ -155,6 +167,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The drug is marketed in this country: all 11 authorizations below are valid (11 valid licences of 11)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "In addition, the drug is marketed in this country, with all 11 authorizations valid (11 valid licences of 11)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Armlupeg (pegfilgrastim-unne) prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c48fe1a7-63d7-4dce-bb53-a913cb0ade83) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Cavoley added as a quotation | Added a sourced section | [Cavoley — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cavoley-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

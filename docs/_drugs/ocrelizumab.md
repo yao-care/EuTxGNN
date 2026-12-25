@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 441
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Ocrelizumab: predicted new indication HER2 positive breast carcinoma (evidence level L5). Approved use: Relapsing forms of multiple sclerosis (RMS) with active disease"
 monitor_inn: "Ocrelizumab"
 predicted_indications: ["HER2 positive breast carcinoma", "progesterone-receptor positive breast cancer", "normal breast-like subtype of breast carcinoma", "breast tumor luminal A or B", "progesterone-receptor negative breast cancer"]
@@ -81,6 +81,19 @@ Publications were retrieved only for the fourth-ranked prediction (breast tumor 
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-ocrelizumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Ocrevus (EMA product number EMEA/H/C/004043), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Ocrevus is indicated for the treatment of adult patients and paediatric patients aged 10 years and older with relapsing forms of multiple sclerosis (RMS) with active disease defined by clinical or imaging features (see section 5.1).
+> Ocrevus is indicated for the treatment of adult patients with early primary progressive multiple sclerosis (PPMS) in terms of disease duration and level of disability, and with imaging features characteristic of inflammatory activity (see section 5.1).
+
+Source: [Ocrevus — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/ocrevus-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004043; product information updated 26/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-ocrelizumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified in the interaction screening. The entries reviewed include:
@@ -124,6 +137,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The only EU authorization is recorded as cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Clarification of the cancelled EU authorization status" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ocrevus (ocrelizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9da42362-3bb5-4b83-b4bb-b59fd4e55f0d) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Ocrevus added as a quotation | Added a sourced section | [Ocrevus — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/ocrevus-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 398
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Methotrexate"
 predicted_indications: ["pulmonary blastoma", "primary pulmonary lymphoma", "well-differentiated fetal adenocarcinoma of the lung", "Hodgkins lymphoma", "rhabdomyosarcoma (disease)", "parameningeal embryonal rhabdomyosarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina"]
 description: "Methotrexate: predicted new indication Pulmonary blastoma (evidence level L5). Approved use: In rheumatological and dermatological diseases Active rheumatoid arth…"
@@ -120,6 +120,22 @@ No literature was retrieved for pulmonary blastoma. Selected publications for ot
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-methotrexate-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Jylamvo (EMA product number EMEA/H/C/003756), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Jylamvo is for use in the following indications:
+> In rheumatological and dermatological diseases
+> • Active rheumatoid arthritis in adult patients.
+> • Polyarthritic forms of active, severe juvenile idiopathic arthritis (JIA) in adolescents and children aged 3 years and over when the response to non-steroidal anti-inflammatory drugs (NSAIDs) has been inadequate.
+> • Severe, treatment-refractory, disabling psoriasis which does not respond sufficiently to other forms of treatment such as phototherapy, psoralen and ultraviolet A radiation (PUVA) therapy and retinoids, and severe psoriatic arthritis in adult patients.
+
+Source: [Jylamvo — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/jylamvo-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/003756; product information updated 24/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-methotrexate-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -173,6 +189,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "both EU authorizations are cancelled, and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jylamvo (methotrexate) prescribing information, SHORLA ONCOLOGY INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=96e931f5-51ae-4bdf-a441-bb0dd26d4c0e) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Jylamvo added as a quotation | Added a sourced section | [Jylamvo — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/jylamvo-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

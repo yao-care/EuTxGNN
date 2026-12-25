@@ -7,7 +7,7 @@ evidence_level: L4
 indication_count: 4
 monitor_inn: "Axitinib"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "angiolipoma", "familial spontaneous pneumothorax"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Axitinib: predicted new indication liposarcoma (evidence level L4). Approved use: Axitinib Accord is indicated for the treatment of adult patients with…"
 ---
 
@@ -83,6 +83,18 @@ Currently no related clinical trials registered.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-axitinib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Axitinib Accord (EMA product number EMEA/H/C/006206), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Axitinib Accord is indicated for the treatment of adult patients with advanced renal cell carcinoma (RCC) after failure of prior treatment with sunitinib or a cytokine.
+
+Source: [Axitinib Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/axitinib-accord-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/006206; product information updated 11/09/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-axitinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -120,11 +132,12 @@ The only support is a single preclinical study in one liposarcoma subtype, with 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Inlyta (axitinib) prescribing information, U.S. Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8a903e31-936e-4ed7-8a59-59f32374f338) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Axitinib Accord added as a quotation | Added a sourced section | [Axitinib Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/axitinib-accord-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

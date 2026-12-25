@@ -6,7 +6,7 @@ nav_order: 229
 drugbank_id: DB00442
 evidence_level: L4
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Entecavir: predicted new indication Chronic hepatitis C virus infection (evidence level L4). Approved use: Chronic hepatitis B virus (HBV) infection in adults with compensated…"
 monitor_inn: "Entecavir"
 predicted_indications: ["chronic hepatitis C virus infection", "HIV infectious disease", "hepatitis C virus infection", "feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "hepatitis, viral, animal", "hepatitis E virus infection", "hepatitis A virus infection"]
@@ -117,6 +117,19 @@ The literature is centred on HBV and co-infection, and none of it shows entecavi
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-entecavir-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Baraclude (EMA product number EMEA/H/C/000623), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Baraclude is indicated for the treatment of chronic hepatitis B virus (HBV) infection (see section 5.1) in adults with:
+> ▪ compensated liver disease and evidence of active viral replication, persistently elevated serum alanine aminotransferase (ALT) levels and histological evidence of active inflammation and/or fibrosis.
+
+Source: [Baraclude — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/baraclude-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000623; product information updated 03/12/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-entecavir-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from drug-disease links, not label text): impaired renal function, fatty liver disease, non-alcoholic steatohepatitis, and lactic acidosis.
@@ -172,6 +185,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Baraclude (entecavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046e61c9-9298-4b2e-b76e-b26b81fecd20) |
 | 2026-12-01 | “All three authorizations are recorded as valid” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | “(all 3 licenses shown as valid)” → pointer | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Baraclude added as a quotation | Added a sourced section | [Baraclude — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/baraclude-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

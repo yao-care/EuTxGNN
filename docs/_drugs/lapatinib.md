@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Lapatinib"
 predicted_indications: ["dermatofibrosarcoma protuberans"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Lapatinib: predicted new indication dermatofibrosarcoma protuberans (evidence level L5). Approved use: Tyverb is indicated for the treatment of patients with breast cancer…"
 ---
 
@@ -78,6 +78,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-lapatinib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Tyverb (EMA product number EMEA/H/C/000795), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Tyverb is indicated for the treatment of adult patients with breast cancer, whose tumours overexpress HER2 (ErbB2);
+> • in combination with capecitabine for patients with advanced or metastatic disease with progression following prior therapy, which must have included anthracyclines and taxanes and therapy with trastuzumab in the metastatic setting (see section 5.1).
+
+Source: [Tyverb — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tyverb-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000795; product information updated 06/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-lapatinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -111,11 +124,12 @@ The prediction has a high score, but there are no clinical trials or publication
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tykerb (lapatinib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eee37f88-ec6a-4c30-b8aa-e2c71f93088c) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Tyverb added as a quotation | Added a sourced section | [Tyverb — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tyverb-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

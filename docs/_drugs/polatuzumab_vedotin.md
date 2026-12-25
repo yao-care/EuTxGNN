@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 491
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Polatuzumab Vedotin: predicted new indication HER2 positive breast carcinoma (evidence level L5). Approved use: Relapsed/refractory DLBCL (with bendamustine and rituximab) in adults…"
 monitor_inn: "Polatuzumab vedotin"
 predicted_indications: ["HER2 positive breast carcinoma"]
@@ -96,6 +96,19 @@ No publications directly address HER2-positive breast carcinoma. The compiled da
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-polatuzumab_vedotin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Polivy (EMA product number EMEA/H/C/004870), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Polivy in combination with rituximab, cyclophosphamide, doxorubicin, and prednisone (R-CHP) is indicated for the treatment of adult patients with previously untreated diffuse large B-cell lymphoma (DLBCL).
+> Polivy in combination with bendamustine and rituximab is indicated for the treatment of adult patients with relapsed/refractory diffuse large B-cell lymphoma (DLBCL) who are not candidates for haematopoietic stem cell transplant.
+
+Source: [Polivy — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/polivy-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004870; product information updated 20/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-polatuzumab_vedotin-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -142,6 +155,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The authorization status in the compiled data is "cancelled". Verify the current status against the official EMA register before relying on " | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Polivy (polatuzumab vedotin) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=20a16ab2-f338-4abb-9dcd-254bd949a2bc) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Polivy added as a quotation | Added a sourced section | [Polivy — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/polivy-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

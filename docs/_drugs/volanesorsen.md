@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 674
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Volanesorsen: predicted new indication megaloblastic anemia (disease) (evidence level L5). Approved use: Adjunct to diet in adult patients with genetically confirmed familial…"
 monitor_inn: "Volanesorsen"
 predicted_indications: ["megaloblastic anemia (disease)", "sclerosing cholangitis", "sickle cell disease and related diseases", "sickle cell-hemoglobin c disease syndrome", "hereditary persistence of fetal hemoglobin-sickle cell disease syndrome", "sickle cell-hemoglobin E disease syndrome", "sickle cell-hemoglobin d disease syndrome", "sickle cell-beta-thalassemia disease syndrome", "meningococcal infection", "paroxysmal nocturnal hemoglobinuria"]
@@ -85,6 +85,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-volanesorsen-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Waylivra (EMA product number EMEA/H/C/004538), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Waylivra is indicated as an adjunct to diet in adult patients with genetically confirmed familial chylomicronemia syndrome (FCS) and at high risk for pancreatitis, in whom response to diet and triglyceride lowering therapy has been inadequate.
+
+Source: [Waylivra — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/waylivra-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004538; product information updated 23/03/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-volanesorsen-1 -->
+
 ## Cytotoxicity
 
 Not applicable. Volanesorsen is not an antineoplastic drug, so this section is omitted.
@@ -133,6 +145,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "given that the EU authorization is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "and the EU authorization has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3544989 (volanesorsen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3544989) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Waylivra added as a quotation | Added a sourced section | [Waylivra — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/waylivra-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

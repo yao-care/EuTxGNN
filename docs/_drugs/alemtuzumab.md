@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 33
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Alemtuzumab: known uses and market status in the European Union; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -81,6 +81,20 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Alemtuzumab,
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-alemtuzumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Lemtrada (EMA product number EMEA/H/C/003718), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> LEMTRADA is indicated as a single disease modifying therapy in adults with highly active relapsing remitting multiple sclerosis (RRMS) for the following patient groups:
+> • Patients with highly active disease despite a full and adequate course of treatment with at least one disease modifying therapy (DMT) or
+> • Patients with rapidly evolving severe relapsing remitting multiple sclerosis defined by 2 or more disabling relapses in one year, and with 1 or more Gadolinium enhancing lesions on brain MRI or a significant increase in T2 lesion load as compared to a previous recent MRI.
+
+Source: [Lemtrada — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/lemtrada-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/003718; product information updated 30/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-alemtuzumab-1 -->
+
 ## Cytotoxicity
 
 Alemtuzumab is an immunosuppressive monoclonal antibody, and its original indication here (RRMS) is not an oncology indication. It is not classed as an antineoplastic in the data compiled for this report, so a cytotoxicity profile is not provided.
@@ -100,6 +114,18 @@ Alemtuzumab is an immunosuppressive monoclonal antibody, and its original indica
 Warnings and contraindications from the product information are not available in the data compiled for this report. Please refer to the SmPC for full safety information.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Lemtrada added as a quotation | Added a sourced section | [Lemtrada — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/lemtrada-epar-product-information_en.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

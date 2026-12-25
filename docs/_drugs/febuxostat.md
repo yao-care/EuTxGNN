@@ -5,7 +5,7 @@ parent: Medium Evidence (L3-L4)
 nav_order: 254
 evidence_level: L4
 indication_count: 3
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Febuxostat: predicted new indication hypouricemia, renal (evidence level L4). Approved use: Treatment of chronic hyperuricaemia where urate deposition has alread…"
 monitor_inn: "Febuxostat"
 predicted_indications: ["hypouricemia, renal", "hypoxanthine guanine phosphoribosyltransferase partial deficiency", "Lesch-Nyhan syndrome"]
@@ -107,6 +107,19 @@ Other predictions in the list (HPRT partial deficiency and Lesch-Nyhan syndrome)
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-febuxostat-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Adenuric (EMA product number EMEA/H/C/000777), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Treatment of chronic hyperuricaemia in conditions where urate deposition has already occurred (including a history, or presence of, tophus and/or gouty arthritis).
+> ADENURIC is indicated in adults.
+
+Source: [Adenuric — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/adenuric-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000777; product information updated 26/02/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-febuxostat-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from the TxGNN knowledge graph, not label text): stroke disorder, cerebrovascular disorder, cerebral infarction, myocardial infarction, coronary thrombosis, and hemoglobinopathy.
@@ -151,6 +164,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Uloric (febuxostat) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=54de10ef-fe5f-4930-b91d-6bbb04c664bd) |
 | 2026-12-01 | “All three authorizations are valid” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | “all 3 of 3 licences valid” → pointer to Quick Overview and table | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Adenuric added as a quotation | Added a sourced section | [Adenuric — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/adenuric-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

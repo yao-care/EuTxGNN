@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 329
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Insulin Human: predicted new indication Autoimmune oophoritis (evidence level L5). Approved use: Treatment of diabetes mellitus"
 monitor_inn: "Insulin human"
 predicted_indications: ["autoimmune oophoritis", "focal stiff limb syndrome", "classic stiff person syndrome", "thiamine-responsive dysfunction syndrome", "opsismodysplasia", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "pancreatic agenesis", "idiopathic localized lipodystrophy"]
@@ -100,6 +100,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-insulin_human-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Actraphane (EMA product number EMEA/H/C/000427), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Actraphane is indicated for treatment of diabetes mellitus.
+
+Source: [Actraphane — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/actraphane-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000427; product information updated 02/02/2024; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-insulin_human-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: An interaction screen returned 100 interacting drugs in total; 20 were available for review, almost all rated Moderate, with a few Minor. Main groups:
@@ -151,6 +163,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "In addition, the drug is marketed in this country, with 5 valid licences of 5" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "since 5 of 5 licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Humulin R U-500 Kwikpen (insulin human) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b60e8dd0-1d48-4dc9-87fd-e14675255e8c) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Actraphane added as a quotation | Added a sourced section | [Actraphane — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/actraphane-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

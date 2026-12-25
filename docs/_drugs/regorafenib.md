@@ -5,7 +5,7 @@ parent: High Evidence (L1-L2)
 nav_order: 513
 evidence_level: L2
 indication_count: 8
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 monitor_inn: "Regorafenib"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "clear cell renal carcinoma", "unclassified renal cell carcinoma", "renal cell carcinoma associated with Xp11.2 translocations/TFE3 gene fusions", "renal cell carcinoma associated with neuroblastoma", "childhood kidney cell carcinoma", "vulva sarcoma"]
 description: "Regorafenib: predicted new indication Liposarcoma (evidence level L2). Approved use: Stivarga is indicated as monotherapy for the treatment of adult patie…"
@@ -87,6 +87,19 @@ The clinical evidence is more cautious than the model score suggests. In the pla
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-regorafenib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Stivarga (EMA product number EMEA/H/C/002573), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Stivarga is indicated as monotherapy for the treatment of adult patients with
+> - metastatic colorectal cancer (CRC) who have been previously treated with, or are not considered candidates for, available therapies. These include fluoropyrimidine-based chemotherapy, an anti-VEGF therapy and an anti-EGFR therapy (see section 5.1)
+
+Source: [Stivarga — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/stivarga-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002573; product information updated 24/03/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-regorafenib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -120,11 +133,12 @@ The evidence level is L2: the randomized placebo-controlled phase 2 trials (REGO
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-22 | "Structured mechanism-of-action data were not available in the compiled drug record, but t" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Stivarga (regorafenib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=824f19c9-0546-4a8a-8d8f-c4055c04f7c7) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Stivarga added as a quotation | Added a sourced section | [Stivarga — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/stivarga-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

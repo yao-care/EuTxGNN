@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 447
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Omalizumab"
 predicted_indications: ["bronchitis", "atopic eczema", "dermatitis", "bronchial neoplasm (disease)", "acne keloid", "acrodermatitis chronica atrophicans", "hydroa vacciniforme, familial", "neonatal dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease"]
 description: "Omalizumab: predicted new indication Bronchitis (evidence level L5). Approved use: Allergic asthma Omlyclo is indicated in adults…"
@@ -91,6 +91,19 @@ The two trials linked to this prediction do not directly show efficacy in bronch
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-omalizumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Omlyclo (EMA product number EMEA/H/C/005958), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Allergic asthma
+> Omlyclo is indicated in adults, adolescents and children (6 to &lt; 12 years of age).
+
+Source: [Omlyclo — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/omlyclo-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005958; product information updated 11/05/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-omalizumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 8 interaction records were found. One is rated Moderate (omacetaxine mepesuccinate). Six are rated Minor (zinc sulfate, zinc acetate, zinc gluconate, zinc chloride, Echinacea, vitamin E). The remaining record is the drug's pharmacological target, IgE (immunoglobulin heavy constant epsilon), rather than an interacting drug.
@@ -113,11 +126,12 @@ No published study supports omalizumab in bronchitis. The linked trials and pape
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Omlyclo (omalizumab-igec) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dbd8709f-1636-45d9-ba94-5a3bc5f22f84) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Omlyclo added as a quotation | Added a sourced section | [Omlyclo — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/omlyclo-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

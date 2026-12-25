@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 28
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Agomelatine: predicted new indication Benign paroxysmal torticollis of infancy (evidence level L5). Approved use: Treatment of major depressive episodes in adults"
 monitor_inn: "Agomelatine"
 predicted_indications: ["benign paroxysmal torticollis of infancy", "agoraphobia", "neurotic disorder", "Ohdo syndrome and variants", "ligneous conjunctivitis", "blepharophimosis - intellectual disability syndrome, Ohdo type", "Keppen-Lubinsky syndrome"]
@@ -83,6 +83,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-agomelatine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Valdoxan (EMA product number EMEA/H/C/000915), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Valdoxan is indicated for the treatment of major depressive episodes in adults.
+
+Source: [Valdoxan — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/valdoxan-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000915; product information updated 15/04/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-agomelatine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction query returned no drug-drug interactions with graded severity. It returned only pharmacological target data: agomelatine binds 5-HT2A, 5-HT2B and 5-HT2C receptors and MT1 and MT2 melatonin receptors.
@@ -125,6 +137,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The only authorisation has been cancelled, and use in infants raises major safety concerns" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Clarification of the cancelled EU authorisation status" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL10878 (agomelatine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL10878) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Valdoxan added as a quotation | Added a sourced section | [Valdoxan — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/valdoxan-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

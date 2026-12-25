@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Temozolomide"
 predicted_indications: ["cauda equina neoplasm"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Temozolomide: predicted new indication Cauda equina neoplasm (evidence level L5). Approved use: Newly diagnosed glioblastoma multiforme (with radiotherapy…"
 ---
 
@@ -89,6 +89,20 @@ The evidence level is L5 because no cited clinical trial or publication provides
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-temozolomide-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Temodal (EMA product number EMEA/H/C/000229), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Temodal is indicated for the treatment of:
+> - adult patients with newly-diagnosed glioblastoma multiforme concomitantly with radiotherapy (RT) and subsequently as monotherapy treatment.
+> - children from the age of three years, adolescents and adult patients with malignant glioma, such as glioblastoma multiforme or anaplastic astrocytoma, showing recurrence or progression after standard therapy.
+
+Source: [Temodal — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/temodal-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000229; product information updated 18/08/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-temozolomide-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -124,11 +138,12 @@ Temozolomide is well established in glioma, and a CNS glial-tumour extension is 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Temodar (temozolomide) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046a9011-3911-4d3f-a15f-fbb56d5aad56) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Temodal added as a quotation | Added a sourced section | [Temodal — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/temodal-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

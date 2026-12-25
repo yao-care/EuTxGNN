@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "Pegaspargase"
 predicted_indications: ["pregerminal center chronic lymphocytic leukemia/small lymphocytic lymphoma", "chronic lymphocytic leukemia/small lymphocytic lymphoma with immunoglobulin heavy chain variable-region gene somatic hypermutation", "follicular lymphoma", "methylcobalamin deficiency type cblE", "lymphoid neoplasm", "Hodgkins lymphoma", "blast phase chronic myelogenous leukemia, BCR-ABL1 positive"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Pegaspargase: predicted new indication Pregerminal center chronic lymphocytic leukemia/small lymphocytic lymphoma (evidence level L5). Approved use: Oncaspar is indicated as a component of antineopla…"
 ---
 
@@ -109,6 +109,18 @@ Related literature in NK/T-cell lymphoma, which is the Hodgkin lymphoma entry's 
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-pegaspargase-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Oncaspar (EMA product number EMEA/H/C/003789), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Oncaspar is indicated as a component of antineoplastic combination therapy in acute lymphoblastic leukaemia (ALL) in paediatric patients from birth to 18 years, and adult patients.
+
+Source: [Oncaspar — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/oncaspar-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/003789; product information updated 16/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-pegaspargase-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -143,11 +155,12 @@ Pegaspargase is well established in ALL, but that is its approved use. No cited 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Oncaspar (pegaspargase) prescribing information, Servier Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ac7b6a6f-6ddb-48c6-8088-d8a8e3fea6ce) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Oncaspar added as a quotation | Added a sourced section | [Oncaspar — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/oncaspar-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 223
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Enalapril: known uses and market status in the European Union; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -80,6 +80,18 @@ The TxGNN deep-learning model (score ≥ 0.99) produced candidates for Enalapril
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-enalapril-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Aqumeldi (EMA product number EMEA/H/C/005731), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> AQUMELDI is indicated for the treatment of heart failure in children from birth to less than 18 years.
+
+Source: [Aqumeldi — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/aqumeldi-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005731; product information updated 21/10/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-enalapril-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (knowledge-graph based, not label text)**: The TxGNN knowledge graph links enalapril to contraindications in angioedema, including acquired angioedema, hereditary angioedema, hereditary angioedema with C1 inhibitor deficiency, non-histaminic angioedema, and RAAS-blocker-induced angioedema.
@@ -87,6 +99,18 @@ The TxGNN deep-learning model (score ≥ 0.99) produced candidates for Enalapril
 - **Indication-specific concerns**: Vasodilators can worsen ventilation-perfusion matching in hypoxic lung disease. Hypotension is also a risk, particularly in acute haemodynamic instability.
 
 Please refer to the SmPC for the full warnings and precautions.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Aqumeldi added as a quotation | Added a sourced section | [Aqumeldi — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/aqumeldi-epar-product-information_en.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

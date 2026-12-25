@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 533
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Rivastigmine: predicted new indication Glaucoma (evidence level L5). Approved use: Symptomatic treatment of mild to moderately severe Alzheimer's dement…"
 monitor_inn: "Rivastigmine"
 predicted_indications: ["glaucoma"]
@@ -105,6 +105,19 @@ Dosage form is not available in the compiled data.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-rivastigmine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Exelon (EMA product number EMEA/H/C/000169), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Symptomatic treatment of mild to moderately severe Alzheimer’s dementia.
+> Symptomatic treatment of mild to moderately severe dementia in patients with idiopathic Parkinson’s disease.
+
+Source: [Exelon — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/exelon-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000169; product information updated 18/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-rivastigmine-1 -->
+
 ## Safety Considerations
 
 - **Disease-level contraindication signals (knowledge graph, not label text):** The TxGNN knowledge graph links rivastigmine to contraindications in several conditions. These include:
@@ -161,6 +174,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "(A sixth cancelled authorization, Rivastigmine Sandoz, EMEA/H/C/001183, carries the same indication.)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "of why the EU authorizations were cancelled, and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: rivastigmine tartrate prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52781229-ee82-43f9-a113-4419a611978d) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Exelon added as a quotation | Added a sourced section | [Exelon — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/exelon-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

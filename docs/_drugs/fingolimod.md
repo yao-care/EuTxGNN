@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 263
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Fingolimod: known uses and market status in the European Union; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -83,6 +83,19 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Fingolimod, 
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-fingolimod-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Fingolimod Accord (EMA product number EMEA/H/C/005191), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Fingolimod Accord is indicated as single disease modifying therapy in highly active relapsing remitting multiple sclerosis for the following groups of adult patients and paediatric patients aged 10 years and older:
+> - Patients with highly active disease despite a full and adequate course of treatment with at least one disease modifying therapy (for exceptions and information about washout periods see sections 4.4 and 5.1).
+
+Source: [Fingolimod Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/fingolimod-accord-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005191; product information updated 13/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-fingolimod-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from drug-disease links in the TxGNN knowledge graph, not label text): liver failure, kidney disease, pyoureter, diabetes mellitus, diabetic ketoacidosis, lung disease, leukopenia, uveitis, iris disease, ciliary body disease, panuveitis, macular retinal edema, cystoid macular edema, atrioventricular block, sick sinus syndrome, familial sick sinus syndrome.
@@ -92,6 +105,18 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Fingolimod, 
   - **Minor**: metronidazole.
 
 Please refer to the SmPC for the official warnings and contraindications.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Fingolimod Accord added as a quotation | Added a sourced section | [Fingolimod Accord — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/fingolimod-accord-epar-product-information_en.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

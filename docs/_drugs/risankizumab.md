@@ -5,7 +5,7 @@ parent: High Evidence (L1-L2)
 nav_order: 527
 evidence_level: L2
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Risankizumab: predicted new indication Dermatitis (evidence level L2). Approved use: Moderate to severe plaque psoriasis in adults who are candidates for…"
 monitor_inn: "Risankizumab"
 predicted_indications: ["dermatitis", "neonatal dermatomyositis", "amyopathic dermatomyositis", "acrodermatitis chronica atrophicans", "acne keloid", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "hydroa vacciniforme, familial", "severe nonproliferative diabetic retinopathy", "pityriasis lichenoides", "acute lichenoid pityriasis"]
@@ -94,6 +94,19 @@ The published literature suggests risankizumab may be most relevant to psoriasis
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-risankizumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Skyrizi (EMA product number EMEA/H/C/004759), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Adult plaque psoriasis
+> Skyrizi is indicated for the treatment of moderate to severe plaque psoriasis in adults who are candidates for systemic therapy.
+
+Source: [Skyrizi — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/skyrizi-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004759; product information updated 14/12/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-risankizumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen identified 78 interacting drugs. Examples of those flagged as **Major** are adalimumab, baricitinib, certolizumab pegol and cladribine. Examples flagged as **Moderate** are tacrolimus, azathioprine, cyclosporine, anakinra, alemtuzumab, denosumab, roflumilast and several vaccines (tetanus toxoid, anthrax, live cholera). Zinc salts are flagged as Minor. Most of the major and moderate interactions involve combined immunosuppression.
@@ -139,6 +152,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The market authorisation is also recorded as cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Clarification of the cancelled EU authorisation status" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Skyrizi (risankizumab-rzaa) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7148c8eb-b39e-e20a-6494-a6df82392858) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Skyrizi added as a quotation | Added a sourced section | [Skyrizi — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/skyrizi-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

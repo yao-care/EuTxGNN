@@ -6,7 +6,7 @@ nav_order: 195
 drugbank_id: DB08930
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Dolutegravir: predicted new indication Feline acquired immunodeficiency syndrome (evidence level L5). Approved use: HIV infection…"
 monitor_inn: "Dolutegravir"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
@@ -86,6 +86,18 @@ Currently no related clinical trials registered.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-dolutegravir-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Tivicay (EMA product number EMEA/H/C/002753), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Tivicay is indicated in combination with other anti-retroviral medicinal products for the treatment of Human Immunodeficiency Virus (HIV) infected adults, adolescents and children of at least 6 years of age or older and weighing at least 14 kg.
+
+Source: [Tivicay — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tivicay-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002753; product information updated 17/12/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-dolutegravir-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 62 interactions were identified in total. Among those listed, the main **Major** interactions are with polyvalent cation products, which can reduce dolutegravir absorption: aluminum hydroxide, magaldrate, attapulgite, kaolin, calcium salts (acetate, carbonate, citrate, glubionate, gluconate, lactate, phosphate), iron, and magnesium salts (carbonate, chloride, citrate). **Minor** interactions include aprepitant, cimetidine, clarithromycin, clotrimazole and dexamethasone.
@@ -121,6 +133,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "In addition, the only EU authorization for dolutegravir in the compiled data is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tivicay (dolutegravir sodium) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=63df5af3-b8ac-4e76-9830-2dbb340af922) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Tivicay added as a quotation | Added a sourced section | [Tivicay — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/tivicay-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

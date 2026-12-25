@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 678
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Vortioxetine"
 predicted_indications: ["neurotic disorder", "benign paroxysmal torticollis of infancy"]
 description: "Vortioxetine: predicted new indication Neurotic disorder (evidence level L5). Approved use: Treatment of major depressive episodes in adults"
@@ -85,6 +85,18 @@ Currently no related clinical trials are registered for neurotic disorder.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-vortioxetine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Brintellix (EMA product number EMEA/H/C/002717), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Brintellix is indicated for the treatment of major depressive episodes in adults.
+
+Source: [Brintellix — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/brintellix-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002717; product information updated 19/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-vortioxetine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction query returned 100 interacting drugs in total. The ones listed in the data compiled for this report include:
@@ -129,6 +141,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "Vortioxetine's EU authorization is also cancelled, which adds a regulatory hurdle" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Clarification of the cancelled EU authorization status and its reasons" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Trintellix (vortioxetine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bd0107e5-1cb9-4b40-a6af-fa65fcbe6b4e) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Brintellix added as a quotation | Added a sourced section | [Brintellix — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/brintellix-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

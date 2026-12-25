@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Levetiracetam"
 predicted_indications: ["beta-ketothiolase deficiency"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Levetiracetam: predicted new indication beta-ketothiolase deficiency (evidence level L5). Approved use: Keppra is indicated as monotherapy in the treatment of partial-onset…"
 ---
 
@@ -88,6 +88,19 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-levetiracetam-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Keppra (EMA product number EMEA/H/C/000277), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Keppra is indicated as monotherapy in the treatment of partial onset seizures with or without secondary generalisation in adults and adolescents from 16 years of age with newly diagnosed epilepsy.
+> Keppra is indicated as adjunctive therapy
+
+Source: [Keppra — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/keppra-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000277; product information updated 01/04/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-levetiracetam-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction screen. The ones listed at moderate level include morphine (including liposomal), dronabinol, metoclopramide, nabilone, opium and sibutramine. Several others (e.g. metformin, omeprazole, pantoprazole, vancomycin) are of unknown significance.
@@ -111,11 +124,12 @@ The prediction has a high model score (0.9990) but no supporting trials or liter
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Keppra (levetiracetam) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c6d5784d-abf9-45fe-ac5a-d5c53bd50f7e) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Keppra added as a quotation | Added a sourced section | [Keppra — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/keppra-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 475
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Pegvaliase: predicted new indication Diabetic retinopathy (evidence level L5). Approved use: Treatment of patients with phenylketonuria (PKU) aged 16 years and ol…"
 monitor_inn: "Pegvaliase"
 predicted_indications: ["diabetic retinopathy", "severe nonproliferative diabetic retinopathy", "diabetic cataract"]
@@ -71,6 +71,18 @@ The other top predictions are both eye conditions: severe nonproliferative diabe
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-pegvaliase-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Palynziq (EMA product number EMEA/H/C/004744), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Palynziq is indicated for the treatment of patients with phenylketonuria (PKU) aged 12 years and older who have inadequate blood phenylalanine control (blood phenylalanine levels greater than 600 micromol/l) despite prior management with available treatment options.
+
+Source: [Palynziq — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/palynziq-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004744; product information updated 25/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-pegvaliase-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions**: The interaction screen found 16 interactions, all rated Moderate. They mainly involve other PEGylated or biologic products and a few other drugs:
@@ -117,6 +129,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The EU authorization for the original indication is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "of why the EU authorization was cancelled and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available from the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Palynziq (pegvaliase-pqpz) prescribing information, BioMarin Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6dba844a-db02-44f8-8593-ce497ed9406c) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Palynziq added as a quotation | Added a sourced section | [Palynziq — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/palynziq-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

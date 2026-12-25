@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Loxapine"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)", "myopia X-linked", "congenital disorder of glycosylation with defective fucosylation", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "myopia 26, X-linked, female-limited", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "syndromic myopia", "atypical glycine encephalopathy"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Loxapine: predicted new indication retinal dystrophy with or without extraocular anomalies (evidence level L5). Approved use: Adasuve is indicated for the rapid control of mild-to-moderate agitat…"
 ---
 
@@ -76,6 +76,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-loxapine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Adasuve (EMA product number EMEA/H/C/002400), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> ADASUVE is indicated for the rapid control of mild-to-moderate agitation in adult patients with schizophrenia or bipolar disorder. Patients should receive regular treatment immediately after control of acute agitation symptoms.
+
+Source: [Adasuve — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/adasuve-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002400; product information updated 09/10/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-loxapine-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions** (100 interactions were recorded; the main ones are listed below):
@@ -102,11 +114,12 @@ The prediction has a high model score but no supporting clinical or literature e
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: loxapine prescribing information, Chartwell RX, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e412c36-66b0-444b-833b-cea79976844e) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Adasuve added as a quotation | Added a sourced section | [Adasuve — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/adasuve-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

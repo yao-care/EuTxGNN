@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 478
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Pemetrexed"
 predicted_indications: ["pleural adenomatoid tumor", "pericardium cancer", "iminoglycinuria"]
 description: "Pemetrexed: predicted new indication Pleural adenomatoid tumor (evidence level L5). Approved use: Malignant pleural mesothelioma Pemetrexed Fresenius Kabi in combinati…"
@@ -121,6 +121,19 @@ Other predictions in the list fall into three groups. Pleural mesothelioma and i
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-pemetrexed-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Alimta (EMA product number EMEA/H/C/000564), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Malignant pleural mesothelioma
+> ALIMTA in combination with cisplatin is indicated for the treatment of chemotherapy naïve patients with unresectable malignant pleural mesothelioma.
+
+Source: [Alimta — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/alimta-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000564; product information updated 18/08/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-pemetrexed-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -163,11 +176,12 @@ Cisplatin plus pemetrexed is a well-established regimen for pleural mesothelioma
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data are not available in the compiled data, so this description comes from the repurposing analysis" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Pemfexy (pemetrexed) prescribing information, Acacia Pharma, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=caef07ce-066b-4c48-98dc-974b05ebbbe0) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Alimta added as a quotation | Added a sourced section | [Alimta — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/alimta-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

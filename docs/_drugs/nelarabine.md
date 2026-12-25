@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 422
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Nelarabine"
 predicted_indications: ["relapsing-remitting multiple sclerosis"]
 description: "Nelarabine: predicted new indication Relapsing-remitting multiple sclerosis (evidence level L5). Approved use: Nelarabine is indicated for the treatment of patients with T-cell acu…"
@@ -79,6 +79,19 @@ Currently no related literature available for relapsing-remitting multiple scler
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-nelarabine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Atriance (EMA product number EMEA/H/C/000752), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Nelarabine is indicated for the treatment of patients with T-cell acute lymphoblastic leukaemia (T-ALL) and T-cell lymphoblastic lymphoma (T-LBL) whose disease has not responded to or has relapsed following treatment with at least two chemotherapy regimens.
+> Due to the small patient populations in these disease settings, the information to support these indications is based on limited data.
+
+Source: [Atriance — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/atriance-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000752; product information updated 09/12/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-nelarabine-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -131,6 +144,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The EU authorization is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Arranon (nelarabine) prescribing information, Sandoz Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0f9051de-5c4d-4c0f-8c19-e15214498cca) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Atriance added as a quotation | Added a sourced section | [Atriance — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/atriance-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

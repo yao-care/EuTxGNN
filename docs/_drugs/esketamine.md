@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 241
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Esketamine: predicted new indication Agoraphobia (evidence level L5). Approved use: Treatment-resistant Major Depressive Disorder in adults who have not…"
 monitor_inn: "Esketamine"
 predicted_indications: ["agoraphobia", "benign paroxysmal torticollis of infancy"]
@@ -90,6 +90,19 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-esketamine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Spravato (EMA product number EMEA/H/C/004535), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Spravato, in combination with a SSRI or SNRI, is indicated for adults with treatment-resistant Major Depressive Disorder, who have not responded to at least two different treatments with antidepressants in the current moderate to severe depressive episode.
+> Spravato, co-administered with oral antidepressant therapy, is indicated in adults with a moderate to severe episode of Major Depressive Disorder, as acute short-term treatment, for the rapid reduction of depressive symptoms, which according to clinical judgement constitute a psychiatric emergency.
+
+Source: [Spravato — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/spravato-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004535; product information updated 10/09/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-esketamine-1 -->
+
 ## Safety Considerations
 
 - **Disease-level contraindications (from the knowledge graph, not label text)**: vascular disease; arteriovenous hemangioma/malformation. These come from drug-disease contraindication links and should be checked against the official product information.
@@ -132,6 +145,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "In addition, the only EU authorization on record is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Spravato (esketamine hydrochloride) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d81a6a79-a74a-44b7-822c-0dfa3036eaed) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Spravato added as a quotation | Added a sourced section | [Spravato — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/spravato-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

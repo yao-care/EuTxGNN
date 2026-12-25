@@ -5,7 +5,7 @@ parent: Medium Evidence (L3-L4)
 nav_order: 406
 evidence_level: L3
 indication_count: 1
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Midazolam: predicted new indication insomnia (evidence level L3). Approved use: Treatment of prolonged, acute…"
 monitor_inn: "Midazolam"
 predicted_indications: ["insomnia (disease)"]
@@ -108,6 +108,19 @@ There are limits. Midazolam has a short half-life, and benzodiazepines carry tol
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-midazolam-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Buccolam (EMA product number EMEA/H/C/002267), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Treatment of prolonged, acute, convulsive seizures in infants from 3 months to adults.
+> BUCCOLAM must only be used by parents/carers where the patient has been diagnosed to have epilepsy.
+
+Source: [Buccolam — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/buccolam-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002267; product information updated 13/11/2024; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-midazolam-1 -->
+
 ## Safety Considerations
 
 - **Disease associations from the knowledge graph (not label text)**: Contraindication links were recorded for chronic obstructive pulmonary disease, liver cirrhosis, angle-closure glaucoma, and chronic kidney disease or renal failure (including end-stage).
@@ -151,6 +164,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The only EU authorisation is cancelled, and safety label data are missing" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Midazolam In Sodium Chloride (midazolam) prescribing information, WG Critical Care, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f051776f-94c5-4e34-80ed-f45b9c36881e) |
 | 2026-12-01 | "authorised in the EU (as Buccolam) for" → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Buccolam added as a quotation | Added a sourced section | [Buccolam — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/buccolam-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

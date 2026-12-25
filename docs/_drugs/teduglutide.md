@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 593
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Teduglutide: known uses and market status in the European Union; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -81,11 +81,35 @@ The TxGNN model's candidates for Teduglutide are all known uses. Every candidate
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-teduglutide-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Revestive (EMA product number EMEA/H/C/002345), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Revestive is indicated for the treatment of patients 4 months corrected gestational age and above with Short Bowel Syndrome (SBS). Patients should be stable following a period of intestinal adaptation after surgery.
+
+Source: [Revestive — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/revestive-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002345; product information updated 23/05/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-teduglutide-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 17 interaction records were found. The only one rated Major is **bexarotene**. Fifteen benzodiazepines are rated Moderate, including alprazolam, chlordiazepoxide, clobazam, clonazepam, clorazepic acid, diazepam, estazolam, flurazepam, halazepam, lorazepam, midazolam, oxazepam, quazepam, temazepam and triazolam. The 17th record is the GLP-2 receptor, which is the drug's pharmacological target rather than an interacting drug.
 
 Please refer to the SmPC for warnings and contraindications, as these were not available in the data compiled for this report.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Revestive added as a quotation | Added a sourced section | [Revestive — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/revestive-epar-product-information_en.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

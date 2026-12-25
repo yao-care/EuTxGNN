@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Esomeprazole"
 predicted_indications: ["duodenal obstruction"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Esomeprazole: predicted new indication duodenal obstruction (evidence level L5). Approved use: Nexium Control is indicated for the short-term treatment of reflux sy…"
 ---
 
@@ -83,6 +83,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-esomeprazole-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Nexium Control (EMA product number EMEA/H/C/002618), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Nexium Control is indicated for the short-term treatment of reflux symptoms (e.g. heartburn and acid regurgitation) in adults.
+
+Source: [Nexium Control — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/nexium-control-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002618; product information updated 13/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-esomeprazole-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction query. Examples of those listed:
@@ -115,6 +127,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-06 | Removed: "The EU authorization record for this single-ingredient product is marked as cancelled in the compiled licence list, while the overall market" | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nexium (esomeprazole magnesium) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f4853677-1622-4037-688b-fdf533a11d96) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Nexium Control added as a quotation | Added a sourced section | [Nexium Control — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/nexium-control-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

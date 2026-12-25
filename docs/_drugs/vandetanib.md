@@ -5,7 +5,7 @@ parent: Medium Evidence (L3-L4)
 nav_order: 656
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Vandetanib"
 predicted_indications: ["renal cell carcinoma (disease)", "unclassified renal cell carcinoma", "renal cell carcinoma associated with neuroblastoma", "renal cell carcinoma associated with Xp11.2 translocations/TFE3 gene fusions", "renal pelvis carcinoma", "clear cell renal carcinoma", "childhood kidney cell carcinoma", "renal carcinoma", "angiolipoma", "familial spontaneous pneumothorax"]
 description: "Vandetanib: predicted new indication Renal cell carcinoma (disease) (evidence level L3). Approved use: Caprelsa is indicated for the treatment of aggressive and symptomatic…"
@@ -97,6 +97,19 @@ There are limits. The available trials are small, there are no Phase 3 data, and
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-vandetanib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Caprelsa (EMA product number EMEA/H/C/002315), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Caprelsa is indicated for the treatment of aggressive and symptomatic Rearranged during Transfection (RET) mutant medullary thyroid cancer (MTC) in patients with unresectable locally advanced or metastatic disease.
+> Caprelsa is indicated in adults, children and adolescents aged 5 years and older.
+
+Source: [Caprelsa — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/caprelsa-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002315; product information updated 05/08/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-vandetanib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -140,6 +153,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-12-01 | “already authorised in the EU” → EU brand name Caprelsa | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Caprelsa (vandetanib) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e5721cb8-4185-47b9-bbb3-1c587e558a03) |
 | 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Caprelsa (vandetanib) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e5721cb8-4185-47b9-bbb3-1c587e558a03) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Caprelsa added as a quotation | Added a sourced section | [Caprelsa — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/caprelsa-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

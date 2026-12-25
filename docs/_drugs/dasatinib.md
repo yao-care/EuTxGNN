@@ -5,7 +5,7 @@ parent: High Evidence (L1-L2)
 nav_order: 176
 evidence_level: L2
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Dasatinib: predicted new indication Ewing sarcoma (evidence level L2). Approved use: Paediatric and adult Ph+ CML (chronic phase…"
 monitor_inn: "Dasatinib"
 predicted_indications: ["Ewing sarcoma", "liposarcoma", "fibromatosis, gingival", "dermatofibrosarcoma protuberans", "ovarian myxoid liposarcoma", "ganglioneuroblastoma (disease)", "vertebral anomalies and variable endocrine and T-cell dysfunction", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "hamartoma of lung"]
@@ -103,6 +103,19 @@ However, the original indication (a blood cancer driven by a fusion kinase) is b
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-dasatinib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Dasatinib Accord Healthcare (EMA product number EMEA/H/C/006251), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Dasatinib Accord Healthcare is indicated for the treatment of adult patients with:
+> ▪ newly diagnosed Philadelphia chromosome positive (Ph+) chronic myelogenous leukaemia (CML) in the chronic phase.
+
+Source: [Dasatinib Accord Healthcare — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/dasatinib-accord-healthcare-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/006251; product information updated 05/02/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-dasatinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -161,6 +174,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "Both EU authorizations are also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "given that both authorizations are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sprycel (dasatinib) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4764f37b-c9e6-4ede-bcc2-8a03b7c521df) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Dasatinib Accord Healthcare added as a quotation | Added a sourced section | [Dasatinib Accord Healthcare — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/dasatinib-accord-healthcare-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

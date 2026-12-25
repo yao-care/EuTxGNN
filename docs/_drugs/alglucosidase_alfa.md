@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 36
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Alglucosidase Alfa: predicted new indication Adult polyglucosan body disease (evidence level L5). Approved use: Long-term enzyme-replacement therapy (ERT) in patients with a confirm…"
 monitor_inn: "Alglucosidase alfa"
 predicted_indications: ["adult polyglucosan body disease", "congenital entropion", "congenital ectropion", "congenital Horner syndrome (disease)", "ptosis-vocal cord paralysis syndrome", "camptodactyly, myopia, and fibrosis of the medial rectus muscle of eye", "epiblepharon", "ptosis-strabismus-ectopic pupils syndrome"]
@@ -94,6 +94,19 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-alglucosidase_alfa-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Myozyme (EMA product number EMEA/H/C/000636), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Myozyme is indicated for long-term enzyme replacement therapy (ERT) in patients with a confirmed diagnosis of Pompe disease (acid α-glucosidase deficiency).
+> Myozyme is indicated in adults and paediatric patients of all ages.
+
+Source: [Myozyme — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/myozyme-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000636; product information updated 16/08/2024; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-alglucosidase_alfa-1 -->
+
 ## Safety Considerations
 
 Please refer to the SmPC for safety information.
@@ -136,6 +149,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The only EU authorization is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "Clarification of the regulatory situation, given that the only EU authorization is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lumizyme (alglucosidase alfa) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d6bfbc45-2d34-439e-8aad-59ee2d53d4df) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Myozyme added as a quotation | Added a sourced section | [Myozyme — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/myozyme-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

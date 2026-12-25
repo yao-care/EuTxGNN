@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB00520
 monitor_inn: "Caspofungin"
 predicted_indications: ["gastrin secretion abnormality"]
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 description: "Caspofungin As Acetate: predicted new indication Gastrin secretion abnormality (evidence level L5). Approved use: Treatment of invasive candidiasis in adult or paediatric patients"
 ---
 
@@ -81,6 +81,19 @@ Currently no related literature available.
 
 At least one single-ingredient authorization is currently valid; the other has been cancelled.
 
+<!-- review:begin eu-lsmpc-20261225-caspofungin_as_acetate-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Cancidas (previously Caspofungin MSD) (EMA product number EMEA/H/C/000379), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> • Treatment of invasive candidiasis in adult or paediatric patients.
+> • Treatment of invasive aspergillosis in adult or paediatric patients who are refractory to or intolerant of amphotericin B, lipid formulations of amphotericin B and/or itraconazole.
+
+Source: [Cancidas (previously Caspofungin MSD) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cancidas-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000379; product information updated 08/01/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-caspofungin_as_acetate-1 -->
+
 ## Safety Considerations
 
 Please refer to the SmPC for safety information.
@@ -101,11 +114,12 @@ The prediction is supported only by a model score, with no trials, no publicatio
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cancidas (caspofungin acetate) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3bad23a6-09a6-4194-9182-093ed61bc71c) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Cancidas (previously Caspofungin MSD) added as a quotation | Added a sourced section | [Cancidas (previously Caspofungin MSD) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/cancidas-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

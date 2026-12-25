@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 122
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Canakinumab: predicted new indication Hepatic infarction (evidence level L5). Approved use: Autoinflammatory periodic fever syndromes (CAPS, TRAPS, HIDS/MKD…"
 monitor_inn: "Canakinumab"
 predicted_indications: ["hepatic infarction", "hepatic veno-occlusive disease", "peliosis hepatis", "syndrome with combined immunodeficiency", "periodic fever-infantile enterocolitis-autoinflammatory syndrome", "extracutaneous mastocytoma", "Blau syndrome", "monosomy X", "liver angiosarcoma"]
@@ -90,6 +90,20 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-canakinumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Ilaris (EMA product number EMEA/H/C/001109), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Periodic fever syndromes
+> Ilaris is indicated for the treatment of the following autoinflammatory periodic fever syndromes in adults, adolescents and children aged 2 years and older:
+> Cryopyrin-associated periodic syndromes
+
+Source: [Ilaris — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/ilaris-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/001109; product information updated 05/05/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-canakinumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen returned 100 records, of which the 20 reviewed here are mostly Moderate.
@@ -134,6 +148,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The EU authorization is also recorded as cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ilaris (canakinumab) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7d271f3b-e4f9-4d80-8dcf-28d49123f80e) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Ilaris added as a quotation | Added a sourced section | [Ilaris — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/ilaris-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

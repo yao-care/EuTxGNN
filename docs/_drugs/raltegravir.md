@@ -5,7 +5,7 @@ parent: Medium Evidence (L3-L4)
 nav_order: 505
 evidence_level: L4
 indication_count: 3
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Raltegravir: predicted new indication Simian immunodeficiency virus infection (evidence level L4). Approved use: Treatment of HIV-1 infection…"
 monitor_inn: "Raltegravir"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
@@ -99,6 +99,18 @@ The 15 retrieved publications are mostly preclinical. Selected key papers:
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-raltegravir-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Isentress (EMA product number EMEA/H/C/000860), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> ISENTRESS is indicated in combination with other anti-retroviral medicinal products for the treatment of human immunodeficiency virus (HIV-1) infection (see sections 4.2, 4.4, 5.1 and 5.2).
+
+Source: [Isentress — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/isentress-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000860; product information updated 17/11/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-raltegravir-1 -->
+
 ## Safety Considerations
 
 - **Disease associations from the knowledge graph** (not label text): the TxGNN knowledge graph links raltegravir to myopathy, muscular disease, skeletal muscle disease, familial periodic paralysis, rhabdomyolysis and nodular fasciitis as contraindication-type edges. These should be verified against the SmPC.
@@ -146,6 +158,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "Clarification of the cancelled EU authorization status and of any current market availability" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | Removed: "with 1 valid licence out of 1" | Corrected (revised 2026-12-01; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Isentress (raltegravir) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e659505-c902-4906-9461-1cc83e2236d2) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Isentress added as a quotation | Added a sourced section | [Isentress — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/isentress-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

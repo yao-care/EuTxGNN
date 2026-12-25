@@ -5,7 +5,7 @@ parent: Medium Evidence (L3-L4)
 nav_order: 180
 evidence_level: L4
 indication_count: 8
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Deferiprone: predicted new indication Hepatic porphyria (evidence level L4). Approved use: Iron overload in patients with thalassaemia major when current chelat…"
 monitor_inn: "Deferiprone"
 predicted_indications: ["hepatic porphyria", "hepatopulmonary syndrome", "hepatoportal sclerosis", "early-onset familial noncirrhotic portal hypertension", "primitive portal vein thrombosis", "idiopathic copper-associated cirrhosis", "pyruvate kinase deficiency of red cells", "pyropoikilocytosis, hereditary"]
@@ -83,6 +83,19 @@ Currently no related clinical trials are registered.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-deferiprone-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Deferiprone Lipomed (EMA product number EMEA/H/C/004710), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Deferiprone Lipomed monotherapy is indicated for the treatment of iron overload in patients with thalassaemia major when current chelation therapy is contraindicated or inadequate.
+> Deferiprone Lipomed in combination with another chelator (see section 4.4) is indicated in patients with thalassaemia major when monotherapy with any iron chelator is ineffective, or when prevention or treatment of life-threatening consequences of iron overload (mainly cardiac overload) justifies rapid or intensive correction (see section 4.2).
+
+Source: [Deferiprone Lipomed — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/deferiprone-lipomed-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004710; product information updated 14/07/2022; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-deferiprone-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen returned 100 interactions. The 20 listed in the data compiled for this report are all rated Moderate. They are mainly polyvalent-cation products that can bind iron chelators and may reduce absorption, namely:
@@ -130,6 +143,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The EU authorizations are also all cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "since both authorizations are listed as cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ferriprox (deferiprone) prescribing information, Chiesi USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=946718ff-df43-1baa-74d1-e5bcfbe8ad86) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Deferiprone Lipomed added as a quotation | Added a sourced section | [Deferiprone Lipomed — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/deferiprone-lipomed-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

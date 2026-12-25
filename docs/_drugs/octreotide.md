@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "Octreotide"
 predicted_indications: ["vulvar inverted follicular keratosis", "seborrheic keratosis"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Octreotide: predicted new indication vulvar inverted follicular keratosis (evidence level L5). Approved use: Oczyesa is indicated for maintenance treatment in adult patients with…"
 ---
 
@@ -83,6 +83,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-octreotide-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Oczyesa (EMA product number EMEA/H/C/006322), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Oczyesa is indicated for maintenance treatment in adult patients with acromegaly who have responded to and tolerated treatment with somatostatin analogues.
+
+Source: [Oczyesa — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/oczyesa-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/006322; product information updated 23/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-octreotide-1 -->
+
 ## Cytotoxicity
 
 This drug is not an antineoplastic agent, so this section does not apply.
@@ -116,6 +128,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sandostatin (octreotide acetate) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4e2c9856-1836-49f0-9472-4dbeeb408f39) |
 | 2026-12-01 | "with a product authorized in the European Union." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Oczyesa added as a quotation | Added a sourced section | [Oczyesa — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/oczyesa-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

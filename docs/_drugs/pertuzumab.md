@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 483
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-25
 monitor_inn: "Pertuzumab"
 predicted_indications: ["ectomesenchymoma", "malignant cutaneous granular cell skin tumor", "human herpesvirus 8-related tumor", "middle ear neuroendocrine tumor", "prostatic urethra urothelial carcinoma", "kidney pelvis sarcomatoid transitional cell carcinoma"]
 description: "Pertuzumab: predicted new indication Ectomesenchymoma (evidence level L5). Approved use: Metastatic Breast Cancer: Perjeta is indicated for use in combination…"
@@ -93,6 +93,21 @@ HER2-positive tumors that also express PR (HR+/HER2+) are covered by this mechan
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-pertuzumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Pebrilzo (EMA product number EMEA/H/C/006844), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Early breast cancer
+> Pebrilzo is indicated for use in combination with trastuzumab and chemotherapy in:
+> • the neoadjuvant treatment of adult patients with HER2-positive, locally advanced, inflammatory, or early stage breast cancer at high risk of recurrence (see section 5.1)
+> • the adjuvant treatment of adult patients with HER2-positive early breast cancer at high risk of recurrence (see section 5.1)
+
+Source: [Pebrilzo — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/pebrilzo-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/006844; product information updated 26/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-pertuzumab-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -139,6 +154,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "since the only EU authorization on record is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Perjeta (pertuzumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=17f85d17-ab71-4f5b-9fe3-0b8c822f69ff) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Pebrilzo added as a quotation | Added a sourced section | [Pebrilzo — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/pebrilzo-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

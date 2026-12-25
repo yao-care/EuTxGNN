@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 670
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Vildagliptin"
 predicted_indications: ["classic stiff person syndrome", "focal stiff limb syndrome", "thiamine-responsive dysfunction syndrome", "opsismodysplasia", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy", "pancreatic agenesis"]
 description: "Vildagliptin: predicted new indication Classic stiff person syndrome (evidence level L5). Approved use: Vildagliptin is indicated as an adjunct to diet and exercise to impro…"
@@ -103,6 +103,20 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-vildagliptin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Galvus (EMA product number EMEA/H/C/000771), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Vildagliptin is indicated as an adjunct to diet and exercise to improve glycaemic control in adults with type 2 diabetes mellitus:
+> • as monotherapy in patients in whom metformin is inappropriate due to contraindications or intolerance.
+> • in combination with other medicinal products for the treatment of diabetes, including insulin, when these do not provide adequate glycaemic control (see sections 4.4, 4.5 and 5.1 for available data on different combinations).
+
+Source: [Galvus — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/galvus-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000771; product information updated 19/02/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-vildagliptin-1 -->
+
 ## Safety Considerations
 
 Please refer to the SmPC for safety information.
@@ -138,6 +152,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "All three authorizations are currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | Removed: "with 3 valid licences out of 3" | Corrected (revised 2026-12-01; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled record" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL142703 (vildagliptin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL142703) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Galvus added as a quotation | Added a sourced section | [Galvus — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/galvus-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

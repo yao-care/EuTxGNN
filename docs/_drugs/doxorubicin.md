@@ -7,7 +7,7 @@ evidence_level: L1
 indication_count: 8
 monitor_inn: "Doxorubicin"
 predicted_indications: ["Ewing sarcoma", "well-differentiated fetal adenocarcinoma of the lung", "primary pulmonary lymphoma", "pulmonary blastoma", "monocytic leukemia", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "parameningeal embryonal rhabdomyosarcoma", "rhabdomyosarcoma (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Doxorubicin: predicted new indication Ewing sarcoma (evidence level L1). Approved use: Caelyx&nbsp"
 ---
 
@@ -117,6 +117,22 @@ All the authorisations in the table above are for liposomal formulations, so the
 
 <!-- review:end eu-lic-20261124-doxorubicin-1 -->
 
+<!-- review:begin eu-lsmpc-20261225-doxorubicin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Caelyx pegylated liposomal (EMA product number EMEA/H/C/000089), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Caelyx pegylated liposomal is indicated:
+> - As monotherapy for patients with metastatic breast cancer, where there is an increased cardiac risk.
+> - For treatment of advanced ovarian cancer in women who have failed a first-line platinum-based chemotherapy regimen.
+> - In combination with bortezomib for the treatment of progressive multiple myeloma in patients who have received at least one prior therapy and who have already undergone or are unsuitable for bone marrow transplant.
+> - For treatment of AIDS-related Kaposi’s sarcoma (KS) in patients with low CD4 counts (&lt; 200 CD4 lymphocytes/mm3) and extensive mucocutaneous or visceral disease.
+
+Source: [Caelyx pegylated liposomal — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/caelyx-pegylated-liposomal-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000089; product information updated 24/04/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-doxorubicin-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -161,6 +177,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-20 | "Detailed mechanism-of-action data were not available in the data compiled for this report, so this description draws on the drug's established pharmacology" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Oxderys (doxorubicin hydrochloride) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f280fb2e-5070-46e1-a4ed-ba191359cedd) |
 | 2026-11-24 | Replaced "Both authorisations" with "All the authorisations in the table above" | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | "and its liposomal forms are authorised in the EU for several cancers." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Caelyx pegylated liposomal added as a quotation | Added a sourced section | [Caelyx pegylated liposomal — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/caelyx-pegylated-liposomal-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 400
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Methylnaltrexone: known uses and market status in the European Union; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -80,6 +80,18 @@ The TxGNN deep-learning model has no candidate indication with a score of 0.99 o
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-methylnaltrexone-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Relistor (EMA product number EMEA/H/C/000870), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Relistor is indicated for the treatment of opioid-induced constipation when response to laxative therapy has not been sufficient in adult patients, aged 18 years and older.
+
+Source: [Relistor — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/relistor-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000870; product information updated 24/09/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-methylnaltrexone-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 13 interaction records were found. Ten are rated Moderate in DDInter:
@@ -89,6 +101,18 @@ The TxGNN deep-learning model has no candidate indication with a score of 0.99 o
   The remaining three records are receptor-binding entries (delta, kappa and mu opioid receptors), not drug-drug interactions.
 
 For warnings and contraindications, please refer to the SmPC.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Relistor added as a quotation | Added a sourced section | [Relistor — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/relistor-epar-product-information_en.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

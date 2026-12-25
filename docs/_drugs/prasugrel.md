@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 496
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Prasugrel: predicted new indication Pulmonary hypertension (evidence level L5). Approved use: Prevention of atherothrombotic events in acute coronary syndrome (UA/…"
 monitor_inn: "Prasugrel"
 predicted_indications: ["pulmonary hypertension", "migraine disorder", "migraine with brainstem aura", "kyphoscoliotic heart disease", "rheumatoid arthritis", "homozygous familial hypercholesterolemia", "hypoalphalipoproteinemia", "brachydactyly-syndactyly syndrome", "leprosy"]
@@ -99,6 +99,19 @@ Literature for the migraine predictions (indirect):
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-prasugrel-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Efient (EMA product number EMEA/H/C/000984), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Efient, co-administered with acetylsalicylic acid (ASA), is indicated for the prevention of atherothrombotic events in adult patients with acute coronary syndrome (i.e. unstable angina, non-ST segment elevation myocardial infarction \[UA/NSTEMI\] or ST segment elevation myocardial infarction \[STEMI\]) undergoing primary or delayed percutaneous coronary intervention (PCI).
+> For further information please refer to section 5.1.
+
+Source: [Efient — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/efient-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000984; product information updated 13/11/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-prasugrel-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from knowledge graph, not label text)**: The TxGNN knowledge graph links prasugrel to contraindications in liver failure, hypotensive disorder, blood coagulation disease, stroke disorder, cerebrovascular disorder, susceptibility to ischemic stroke, cerebral infarction, injury, thrombocytopenic purpura, intracranial hemorrhage, transient ischemic attack, and vertebrobasilar insufficiency.
@@ -144,6 +157,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "(the sole authorization is cancelled)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Effient (prasugrel hydrochloride) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69ea2d58-5353-4222-b61f-cab976fa7e5e) |
 | 2026-12-01 | “bleeding risk and lack of a valid EU authorization” → bleeding risk | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Efient added as a quotation | Added a sourced section | [Efient — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/efient-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

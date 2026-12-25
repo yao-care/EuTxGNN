@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 628
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Tolvaptan"
 predicted_indications: ["renal-hepatic-pancreatic dysplasia", "karyomegalic interstitial nephritis", "thoracic malformation", "Joubert syndrome with renal defect", "adult familial nephronophthisis-spastic quadriparesia syndrome", "Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature"]
 description: "Tolvaptan: predicted new indication Renal-hepatic-pancreatic dysplasia (evidence level L5). Approved use: Tolvaptan is indicated in adults for the treatment of hyponatremia se…"
@@ -98,6 +98,18 @@ Currently no related clinical trials registered for this specific subtype. The p
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-tolvaptan-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Jinarc (EMA product number EMEA/H/C/002788), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Jinarc is indicated to slow the progression of cyst development and renal insufficiency of autosomal dominant polycystic kidney disease (ADPKD) in adults with chronic kidney disease (CKD) stage 1 to 4 at initiation of treatment with evidence of rapidly progressing disease (see section 5.1).
+
+Source: [Jinarc — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/jinarc-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002788; product information updated 19/08/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-tolvaptan-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged by the knowledge graph** (not label text): liver failure, cirrhosis of the liver, substance abuse/dependence, active peptic ulcer disease, demyelinating disease.
@@ -133,6 +145,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jynarque (tolvaptan) prescribing information, Otsuka America Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3febc0a1-9e5a-4ce0-843d-210f21d862c4) |
 | 2026-12-01 | "ADPKD is already an approved use of tolvaptan in the EU (Jinarc)." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Jinarc added as a quotation | Added a sourced section | [Jinarc — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/jinarc-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

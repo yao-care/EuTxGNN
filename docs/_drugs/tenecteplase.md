@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 599
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Tenecteplase"
 predicted_indications: ["congenital coronary artery anomaly", "coronary stenosis", "partial deletion of the short arm of chromosome 16", "beta-thalassemia with other manifestations", "hemolytic anemia due to glucophosphate isomerase deficiency", "pyropoikilocytosis, hereditary", "pyruvate kinase deficiency of red cells"]
 description: "Tenecteplase: predicted new indication Congenital coronary artery anomaly (evidence level L5). Approved use: Metalyse is indicated for the thrombolytic treatment of suspected myo…"
@@ -88,6 +88,18 @@ For context, other predicted indications have some indirect literature. For coro
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-tenecteplase-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Metalyse (EMA product number EMEA/H/C/000306), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Metalyse is indicated in adults for the thrombolytic treatment of suspected myocardial infarction with persistent ST elevation or recent left Bundle Branch Block within 6 hours after the onset of acute myocardial infarction (AMI) symptoms.
+
+Source: [Metalyse — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/metalyse-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000306; product information updated 21/07/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-tenecteplase-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were recorded; the first 20 retrieved are summarized here.
@@ -127,6 +139,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The authorization status is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "and the EU authorization is recorded as cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tnkase (tenecteplase) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e647640d-c395-4b4b-a0be-1162f9c21d84) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Metalyse added as a quotation | Added a sourced section | [Metalyse — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/metalyse-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

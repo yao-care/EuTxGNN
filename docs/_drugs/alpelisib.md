@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Alpelisib"
 predicted_indications: ["pulmonary hypertension"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Alpelisib: predicted new indication pulmonary hypertension (evidence level L5). Approved use: Piqray is indicated in combination with fulvestrant for the treatment…"
 ---
 
@@ -87,6 +87,18 @@ Currently no related clinical trials registered.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-alpelisib-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Piqray (EMA product number EMEA/H/C/004804), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Piqray is indicated in combination with fulvestrant for the treatment of postmenopausal women, and men, with hormone receptor (HR)-positive, human epidermal growth factor receptor 2 (HER2)- negative, locally advanced or metastatic breast cancer with a PIK3CA mutation after disease progression following an endocrine-based regimen (see section 5.1 and for biomarker-based patient selection see section 4.2).
+
+Source: [Piqray — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/piqray-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004804; product information updated 16/09/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-alpelisib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -128,6 +140,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Piqray (alpelisib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b20b4e18-7a4b-4500-a08f-06c6dab0ee5b) |
 | 2026-12-01 | "Alpelisib is a drug authorized in the European Union for a breast cancer indication." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Piqray added as a quotation | Added a sourced section | [Piqray — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/piqray-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

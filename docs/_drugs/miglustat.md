@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 410
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Miglustat: predicted new indication autosomal ichthyosis syndrome with fatal disease course (evidence level L5). Approved use: Mild to moderate type 1 Gaucher disease (when enzyme replacement ther…"
 monitor_inn: "Miglustat"
 predicted_indications: ["autosomal ichthyosis syndrome with fatal disease course", "cholesteryl ester storage disease", "Krabbe disease", "metachromatic leukodystrophy", "Wolman disease with hypolipoproteinemia and acanthocytosis", "encephalopathy due to prosaposin deficiency", "Tay-Sachs disease", "benign neoplasm of adrenal gland", "recessive X-linked ichthyosis", "fatty acid hydroxylase-associated neurodegeneration"]
@@ -114,6 +114,19 @@ The other nine top predictions have no trials or literature. Several have weak o
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-miglustat-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Miglustat Dipharma (EMA product number EMEA/H/C/004904), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Miglustat Dipharma is indicated for the oral treatment of adult patients with mild to moderate type 1 Gaucher disease.
+> Miglustat Dipharma may be used only in the treatment of patients for whom enzyme replacement therapy is unsuitable (see sections 4.4 and 5.1).
+
+Source: [Miglustat Dipharma — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/miglustat-dipharma-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004904; product information updated 04/09/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-miglustat-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from drug-disease links in the TxGNN knowledge graph, not from label text): peripheral nervous system disease, peripheral neuropathy, and impaired renal function disease.
@@ -161,6 +174,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Yargesa (miglustat) prescribing information, Edenbridge Pharmaceuticals LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2b371dfe-e2b0-47fe-b677-a7bde7149f87) |
 | 2026-12-01 | “marketed, all 5 authorizations valid, …” → other predictions have no supporting data | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-12-01 | “marketed with 5 valid authorizations of 5” → pointer | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Miglustat Dipharma added as a quotation | Added a sourced section | [Miglustat Dipharma — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/miglustat-dipharma-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

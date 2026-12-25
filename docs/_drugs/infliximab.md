@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 321
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Infliximab: known uses and market status in the European Union; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -90,6 +90,21 @@ The TxGNN deep-learning model has no candidate indication with a score of 0.99 o
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-infliximab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Flixabi (EMA product number EMEA/H/C/004020), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Rheumatoid arthritis
+> Flixabi, in combination with methotrexate, is indicated for the reduction of signs and symptoms as well as the improvement in physical function in:
+> - adult patients with active disease when the response to disease-modifying antirheumatic drugs (DMARDs), including methotrexate, has been inadequate.
+> - adult patients with severe, active and progressive disease not previously treated with methotrexate or other DMARDs.
+
+Source: [Flixabi — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/flixabi-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004020; product information updated 11/11/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-infliximab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified in total. The main ones are:
@@ -99,6 +114,18 @@ The TxGNN deep-learning model has no candidate indication with a score of 0.99 o
 - **Class-related concerns from the literature**: cutaneous vasculitis as a paradoxical adverse effect, serious infection (including respiratory infections, tuberculosis reactivation and *Pneumocystis* pneumonia), progressive multifocal leukoencephalopathy, and anti-drug antibodies with infusion-related anaphylaxis.
 
 Please refer to the SmPC for label warnings and contraindications.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Flixabi added as a quotation | Added a sourced section | [Flixabi — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/flixabi-epar-product-information_en.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

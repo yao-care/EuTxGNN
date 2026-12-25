@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 327
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Insulin Glargine: predicted new indication Autoimmune oophoritis (evidence level L5). Approved use: Treatment of diabetes mellitus in adults…"
 monitor_inn: "Insulin glargine"
 predicted_indications: ["autoimmune oophoritis", "thiamine-responsive dysfunction syndrome", "classic stiff person syndrome", "focal stiff limb syndrome", "opsismodysplasia", "pancreatic agenesis", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy"]
@@ -103,6 +103,18 @@ None of these studies tests insulin glargine in pancreatic agenesis or in autoim
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-insulin_glargine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Abasaglar (previously Abasria) (EMA product number EMEA/H/C/002835), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Treatment of diabetes mellitus in adults, adolescents and children aged 2 years and above.
+
+Source: [Abasaglar (previously Abasria) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/abasaglar-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002835; product information updated 13/07/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-insulin_glargine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction screening. The main ones shown are mostly Moderate severity:
@@ -151,6 +163,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "The market status is also cancelled for all current EU licenses" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "of the cancelled EU market status and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Langlara (insulin glargine-aldy) prescribing information, Lanexa Biologics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5328761e-59d3-ca7a-e063-6394a90ae810) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Abasaglar (previously Abasria) added as a quotation | Added a sourced section | [Abasaglar (previously Abasria) — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/abasaglar-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

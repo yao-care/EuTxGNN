@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 539
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Roxadustat"
 predicted_indications: ["dry eye syndrome", "bone Paget disease", "dentinogenesis imperfecta", "squamous cell carcinoma"]
 description: "Roxadustat: predicted new indication Dry eye syndrome (evidence level L5). Approved use: Evrenzo is indicated for treatment of adult patients with symptomatic…"
@@ -80,6 +80,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-roxadustat-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Evrenzo (EMA product number EMEA/H/C/004871), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Evrenzo is indicated for treatment of adult patients with symptomatic anaemia associated with chronic kidney disease (CKD).
+
+Source: [Evrenzo — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/evrenzo-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004871; product information updated 12/05/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-roxadustat-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: One pharmacological entry was found, in which roxadustat acts on its target, egl-9 family hypoxia inducible factor 2 (EGLN2). This is its mechanism of action rather than a clinical drug-drug interaction. No interaction severity level is available.
@@ -117,6 +129,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "The effect direction is uncertain, and the only EU authorization has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data from DrugBank are not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2338329 (roxadustat): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2338329) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Evrenzo added as a quotation | Added a sourced section | [Evrenzo — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/evrenzo-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

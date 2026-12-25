@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 617
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Tipranavir: predicted new indication Simian immunodeficiency virus infection (evidence level L5). Approved use: HIV-1 infection in highly pretreated adults and adolescents aged 12 y…"
 monitor_inn: "Tipranavir"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia", "fibroma of prostate", "Brenner tumor", "benign reproductive system neoplasm", "benign prostate phyllodes tumor"]
@@ -82,6 +82,18 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-tipranavir-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Aptivus (EMA product number EMEA/H/C/000631), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Aptivus, co-administered with low dose ritonavir, is indicated for combination antiretroviral treatment of HIV-1 infection in highly pre-treated adults and adolescents 12 years of age or older who have a Body Surface Area (BSA) of ≥ 1.3 m2 or weight ≥ 36 kg and with virus resistant to multiple protease inhibitors. Aptivus should only be used as part of an active combination antiretroviral regimen in patients with no other therapeutic options.
+
+Source: [Aptivus — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/aptivus-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000631; product information updated 23/04/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-tipranavir-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (derived from drug-disease relationships in the TxGNN knowledge graph, not from label text): liver failure, liver disease, hepatitis, chronic hepatitis B and C virus infection, gallbladder disease, hyperglycemia, diabetes mellitus, diabetic ketoacidosis, blood coagulation disease, hemophilia, hypertriglyceridemia, hyperbilirubinemia (including Gilbert syndrome), injury, brain neoplasm, and intracranial hemorrhage.
@@ -120,6 +132,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "In addition, the only EU authorization has been cancelled, and the drug carries significant hepatic and bleeding safety concerns" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL222559 (tipranavir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL222559) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Aptivus added as a quotation | Added a sourced section | [Aptivus — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/aptivus-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 21
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Aclidinium: known uses and market status in the European Union; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -83,6 +83,18 @@ The TxGNN model has no candidate with a score of 0.99 or higher for Aclidinium, 
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-aclidinium-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Bretaris Genuair (EMA product number EMEA/H/C/002706), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Bretaris Genuair is indicated as a maintenance bronchodilator treatment to relieve symptoms in adult patients with chronic obstructive pulmonary disease (COPD) (see section 5.1).
+
+Source: [Bretaris Genuair — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/bretaris-genuair-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002706; product information updated 27/10/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-aclidinium-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions**: The interaction screen identified 100 interacting drugs, all of the 20 listed being Moderate level. The main ones are other anticholinergic or antimuscarinic agents, where additive effects are expected:
@@ -98,6 +110,18 @@ Other moderate interactions include eluxadoline, prucalopride, acetylcholine, ph
 For warnings and contraindications, please refer to the SmPC.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Bretaris Genuair added as a quotation | Added a sourced section | [Bretaris Genuair — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/bretaris-genuair-epar-product-information_en.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

@@ -6,7 +6,7 @@ nav_order: 120
 drugbank_id: DB00201
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Caffeine: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Treatment of primary apnoea of premature newborns"
 monitor_inn: "Caffeine"
 predicted_indications: ["nasal cavity disease", "thrombotic disease", "papillary conjunctivitis", "neuralgia", "glossodynia", "coccygodynia", "trigeminal autonomic cephalalgia", "vein disease"]
@@ -86,6 +86,18 @@ Currently no related clinical trials registered.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-caffeine-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Gencebok (EMA product number EMEA/H/C/005435), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Treatment of primary apnoea of premature newborns.
+
+Source: [Gencebok — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/gencebok-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/005435; product information updated 12/03/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-caffeine-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals (knowledge graph, not label text)**: The TxGNN knowledge graph links caffeine to contraindications in the following conditions:
@@ -142,6 +154,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "all EU authorisations for caffeine in this dataset are cancelled, and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "since the cancelled products' dosage forms are not recorded" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available from the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: caffeine citrate prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f38c395-0093-4afd-89ec-f96e5dc0934a) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Gencebok added as a quotation | Added a sourced section | [Gencebok — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/gencebok-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

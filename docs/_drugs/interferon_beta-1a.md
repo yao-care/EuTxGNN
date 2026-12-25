@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 331
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-25
 description: "Interferon Beta-1A: known uses and market status in the European Union; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -81,6 +81,18 @@ The TxGNN model produced candidates for Interferon Beta-1A, but every candidate 
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-interferon_beta-1a-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Rebif (EMA product number EMEA/H/C/000136), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Rebif is indicated for the treatment of relapsing multiple sclerosis. In clinical trials, this was characterised by two or more acute exacerbations in the previous two years (see section 5.1).
+
+Source: [Rebif — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/rebif-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/000136; product information updated 02/09/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-interferon_beta-1a-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified in the interaction databases. One is classified as Major, and the rest listed are Moderate.
@@ -88,6 +100,18 @@ The TxGNN model produced candidates for Interferon Beta-1A, but every candidate 
   - **Moderate (examples)**: Acarbose, pioglitazone, rosiglitazone, clarithromycin, levofloxacin, minocycline, naltrexone, rosuvastatin, simvastatin, orlistat, and anabolic steroids (oxandrolone, oxymetholone, stanozolol)
 
 Please refer to the SmPC for warnings and contraindications.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official European Medicines Agency data (centrally authorised medicines). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Rebif added as a quotation | Added a sourced section | [Rebif — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/rebif-epar-product-information_en.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

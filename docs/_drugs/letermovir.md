@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 363
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Letermovir: predicted new indication Vulvovaginal candidiasis (evidence level L5). Approved use: Prophylaxis of CMV reactivation and disease in CMV-seropositive allog…"
 monitor_inn: "Letermovir"
 predicted_indications: ["vulvovaginal candidiasis"]
@@ -98,6 +98,19 @@ Currently no related literature available for vulvovaginal candidiasis.
 
 ---
 
+<!-- review:begin eu-lsmpc-20261225-letermovir-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Prevymis (EMA product number EMEA/H/C/004536), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> PREVYMIS is indicated for prophylaxis of cytomegalovirus (CMV) reactivation and disease in adult and paediatric patients weighing at least 15 kg who are CMV-seropositive recipients \[R+\] of an allogeneic haematopoietic stem cell transplant (HSCT).
+> PREVYMIS is indicated for prophylaxis of CMV disease in CMV-seronegative adult and paediatric patients weighing at least 40 kg who have received a kidney transplant from a CMV-seropositive donor \[D+/R-\].
+
+Source: [Prevymis — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/prevymis-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004536; product information updated 12/12/2025; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-letermovir-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction database. The 20 shown here include:
@@ -137,6 +150,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "Clarification of the cancelled EU authorization status" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Prevymis (letermovir) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1b49df80-be4f-47e0-a0b7-123f3e69395b) |
 | 2026-12-01 | “recorded as valid … 1 valid licence out of 1” → removed | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Prevymis added as a quotation | Added a sourced section | [Prevymis — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/prevymis-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

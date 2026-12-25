@@ -5,7 +5,7 @@ parent: Medium Evidence (L3-L4)
 nav_order: 103
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 description: "Brentuximab Vedotin: predicted new indication Follicular lymphoma (evidence level L3). Approved use: Hodgkin lymphoma (CD30+ Hodgkin lymphoma…"
 monitor_inn: "Brentuximab vedotin"
 predicted_indications: ["follicular lymphoma", "myeloid leukemia", "acute lymphoblastic/lymphocytic leukemia", "B-cell neoplasm", "chronic lymphocytic leukemia/small lymphocytic lymphoma with immunoglobulin heavy chain variable-region gene somatic hypermutation", "pregerminal center chronic lymphocytic leukemia/small lymphocytic lymphoma", "Richter syndrome", "mantle cell lymphoma", "ganglioneuroblastoma (disease)", "vertebral anomalies and variable endocrine and T-cell dysfunction"]
@@ -100,6 +100,19 @@ Follicular lymphoma is a B-cell lymphoma, and the link to the original indicatio
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-brentuximab_vedotin-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Adcetris (EMA product number EMEA/H/C/002455), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Hodgkin lymphoma
+> ADCETRIS is indicated for adult patients with previously untreated CD30+ Stage III or IV Hodgkin lymphoma (HL) in combination with doxorubicin, vinblastine and dacarbazine (AVD) (see sections 4.2 and 5.1).
+
+Source: [Adcetris — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/adcetris-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/002455; product information updated 20/03/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-brentuximab_vedotin-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -145,6 +158,7 @@ Below is the review log for this page: statements checked against official Europ
 | 2026-11-24 | Removed: "Clarification of the EU regulatory status, since the only authorization is recorded as cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-24 | Removed: "This authorization is recorded as cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Adcetris (brentuximab vedotin) prescribing information, SEAGEN INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3904f8dd-1aef-3490-e48f-bd55f32ed67f) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Adcetris added as a quotation | Added a sourced section | [Adcetris — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/adcetris-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: AI Predictions (L5)
 nav_order: 480
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-25
 monitor_inn: "Pentosan polysulfate"
 predicted_indications: ["primary release disorder of platelets", "Glanzmann thrombasthenia", "pseudo-von Willebrand disease"]
 description: "Pentosan Polysulfate: predicted new indication Primary release disorder of platelets (evidence level L5). Approved use: Elmiron is indicated for the treatment of bladder pain syndrome chara…"
@@ -79,6 +79,18 @@ Currently no related literature available for the primary predicted indication.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-pentosan_polysulfate-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Elmiron (EMA product number EMEA/H/C/004246), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> elmiron is indicated for the treatment of bladder pain syndrome characterized by either glomerulations or Hunner’s lesions in adults with moderate to severe pain, urgency and frequency of micturition (see section 4.4).
+
+Source: [Elmiron — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/elmiron-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004246; product information updated 04/08/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-pentosan_polysulfate-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (these come from drug-disease relationships in the TxGNN knowledge graph, not from label text): liver disease, gallbladder disease, thrombocytopenia, blood coagulation disease, hemophilia, and heparin-induced thrombocytopenia.
@@ -116,6 +128,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-24 | Removed: "In addition, the only EU authorisation is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Elmiron (pentosan polysulfate sodium) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f0ba651e-3d8a-11df-8fbe-119855d89593) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Elmiron added as a quotation | Added a sourced section | [Elmiron — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/elmiron-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 

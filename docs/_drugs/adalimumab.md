@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "Adalimumab"
 predicted_indications: ["hypermobility of coccyx", "Kummell disease", "vertebral disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Adalimumab: predicted new indication hypermobility of coccyx (evidence level L5). Approved use: Rheumatoid arthritis Amsparity in combination with methotrexate…"
 ---
 
@@ -98,6 +98,21 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
+<!-- review:begin eu-lsmpc-20261225-adalimumab-1 -->
+
+## Authorised indications (EMA product information)
+
+The text below is quoted verbatim from section 4.1 Therapeutic indications of the product information (summary of product characteristics) for Amgevita (EMA product number EMEA/H/C/004212), as published by the European Medicines Agency (EPAR product information). It is the authorised indication of the medicine itself — not a prediction made on this page. Other products containing the same active substance may have a different authorised indication.
+
+> Rheumatoid arthritis
+> AMGEVITA in combination with methotrexate, is indicated for:
+> • the treatment of moderate to severe, active rheumatoid arthritis in adult patients when the response to disease-modifying anti-rheumatic drugs (DMARDs) including methotrexate has been inadequate.
+> • the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate.
+
+Source: [Amgevita — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/amgevita-epar-product-information_en.pdf), section 4.1 Therapeutic indications; EMA product number EMEA/H/C/004212; product information updated 18/08/2026; accessed 2026-12-25.
+
+<!-- review:end eu-lsmpc-20261225-adalimumab-1 -->
+
 ## Safety Considerations
 
 No label-based warnings or contraindications were available in the compiled data. Please refer to the SmPC for these.
@@ -133,6 +148,7 @@ Below is the review log for this page: statements checked against official Europ
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for adalimumab are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Simlandi (adalimumab-ryvk) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12f609c9-2088-bb05-e063-6394a90a9ecc) |
 | 2026-12-01 | "and is authorised in the European Union." → EU authorisation status no longer hard-coded | Corrected | [EMA – Medicines (centrally authorised)](https://www.ema.europa.eu/en/medicines) |
+| 2026-12-25 | Section 4.1 Therapeutic indications of the EMA product information for Amgevita added as a quotation | Added a sourced section | [Amgevita — product information (EMA)](https://www.ema.europa.eu/en/documents/product-information/amgevita-epar-product-information_en.pdf) |
 
 <!-- review:end log -->
 
