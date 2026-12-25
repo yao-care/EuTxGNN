@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Trastuzumab. 6 predicted indications."
 permalink: /news/trastuzumab/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Trastuzumab News
@@ -257,6 +257,26 @@ Source: [Open Access Government](https://news.google.com/rss/articles/CBMixAFBVV
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE93NHZVcGlXZG1IYUFkNFpQNldzNWw3dG5CZEpWVWdGbzZicW1HT1M5VFVkNHVISlJEZDg5WUpVbkJ6VER6aVY4Z3VmampHeU9pY1lVMkpOaGtZWW1SU2FtMlpqczVRYXNlWEtjZFVaTQ?oc=5)
+
+---
+
+### [Trastuzumab brengitecan enters phase 3 trial for HER2-expressing metastatic urothelial cancer - Urology Times](https://news.google.com/rss/articles/CBMixgFBVV95cUxOcjh0Yjh0WDJmQlpkWnpfT3VfQ2ZIMXJtb0NOUmtEeHVXal9valZxWUxrcUVDQVZyZkJ4eENSZ282cmkxS2VIdFRYM0lMQ1lhbVJtVlo4ZFptQmRNc1Azc3VkbWUtTE5ua2owT3FLNUdoSGNrR3lHQUZEWUhXcmdPY241OTlHanR0dE1ORFRwNFI2SGFtcGc0QzZGOEFzVmUycVRIck95WlJUUWo2WnlVMk5SeG82MXp4U1BHOUkwbHZPR1JSRlE?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Trastuzumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">urothelial cancer</span>
+
+<span class="news-basis">Link: “trastuzumab” → the news mentions this drug</span>
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMixgFBVV95cUxOcjh0Yjh0WDJmQlpkWnpfT3VfQ2ZIMXJtb0NOUmtEeHVXal9valZxWUxrcUVDQVZyZkJ4eENSZ282cmkxS2VIdFRYM0lMQ1lhbVJtVlo4ZFptQmRNc1Azc3VkbWUtTE5ua2owT3FLNUdoSGNrR3lHQUZEWUhXcmdPY241OTlHanR0dE1ORFRwNFI2SGFtcGc0QzZGOEFzVmUycVRIck95WlJUUWo2WnlVMk5SeG82MXp4U1BHOUkwbHZPR1JSRlE?oc=5)
+
+---
+
+### [SystImmune Announces First Patient Dosed in Global Phase 3 Trial of Trastuzumab Brengitecan in Second Line Metastatic Urothelial Cancer](https://news.google.com/rss/articles/CBMiogJBVV95cUxQQ29nSUNUMWFRZTlnQmVqUHJuSmJzRE5wV0o0eTIyTDlpTVpySm5fOEhkT1gwaXBTTjhib0xXSUx2S2NIVjRBYmN5SDFDOE05eUxWVVRFUzBvbmpJWHJBTjJKOXJYbDVReFVYeVprb3ptbTF1LVhDNlVveXMyX0NXcE94OG1ITV9aMzBLcExkTElJWnIxQzExQkFCcFExQl9BNGNuOEJNTG1pbjZHRTVlaHJmNTIzSk9kWW1PVnZSU0p0Q0hrODRxaWlRY2lxa3Y0RjFmaGNoa3B2cGZ1eElzM1EwQ09HZkRKa3Zxc25vdW1iVVEwZGowQVIzTXlTSV9EcFhQZTZ1b1lsTkJ1VmRScWIyT3Nad1Jwc01SelZ3R3NUZw?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Trastuzumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">urothelial cancer</span>
+
+<span class="news-basis">Link: “trastuzumab” → the news mentions this drug</span>
+
+Source: [Morningstar](https://news.google.com/rss/articles/CBMiogJBVV95cUxQQ29nSUNUMWFRZTlnQmVqUHJuSmJzRE5wV0o0eTIyTDlpTVpySm5fOEhkT1gwaXBTTjhib0xXSUx2S2NIVjRBYmN5SDFDOE05eUxWVVRFUzBvbmpJWHJBTjJKOXJYbDVReFVYeVprb3ptbTF1LVhDNlVveXMyX0NXcE94OG1ITV9aMzBLcExkTElJWnIxQzExQkFCcFExQl9BNGNuOEJNTG1pbjZHRTVlaHJmNTIzSk9kWW1PVnZSU0p0Q0hrODRxaWlRY2lxa3Y0RjFmaGNoa3B2cGZ1eElzM1EwQ09HZkRKa3Zxc25vdW1iVVEwZGowQVIzTXlTSV9EcFhQZTZ1b1lsTkJ1VmRScWIyT3Nad1Jwc01SelZ3R3NUZw?oc=5) · [PR Newswire](https://news.google.com/rss/articles/CBMimwJBVV95cUxPWVNOc2kzTXdpbHRQOVBTOVhmZmExQmxTNVRHQ09rWUtOX3V6THI4MEhqcTZSYTEyVHFPVm5GN1hyd1lHU2FlamxsT2Y2cWVlRGNheGJuV25hNzV6clF4bnhZXzF3Y0ZUWjB2d3FhVnkzTlpuOGY4YTlUV1FtTXpRUUtrTDJDVWMwaktWdXduNmpTMGxselN3MUl3WDV4RE5LaFFYZDU0WlBlQTdZcjZjcUtaZ1M2QllyOG9meFZvc1NhX21wUVpBYmhEeTBROC1nMlV0dEI5VUdxNnZtakN1Q1BYZnpFQ2h2aUN0R2gzUmNPcmcxVFB3VU90eFRGYW1aS0hrQTdqckJ0T0l4OUo0S1dMS0h2RkFPdGJ3?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiygFBVV95cUxNe
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [Targeted Onc](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaHFxUG4yOVlibFpKeWRBaUxrWnAzWWVjVTFTdEhTaWJPazFHaGUwR05lQ2pmY082RGlRRl83YVVCY3ZqQTRzSndCWEJYZ1BxeTl4Wk4zS2FMTFd5bGk0YnlKUkdDZmRqYnlvZ0VKYmhFRWdmR0xibjBJcDkxOUt4bm9nN21LUXNtMXZsbmV4SDJ0dTRCLVFqWQ?oc=5)
-
----
-
-### [Breast Cancer Research Highlights From ESMO 2026 - Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5)
-
----
-
-### [Solti contribuye con 14 comunicaciones científicas al último congreso internacional en cáncer de mama del año: San Antonio Breast Cancer Symposium 2026 - Radio Faro del Noroeste](https://news.google.com/rss/articles/CBMivgJBVV95cUxQSUcyaENjNGRLNFhCaWU3SC1WRi1KTDdyYzZjYXhsOFdtY01VWWN5bDRkZWxDU0VLbm0tUTB2dlZDSHdOaWZ0Uzc4UlZfZGthS09nRnRIZkV2cFNvSFBjRVlPSlhnc2RuWm1kZ1N3cnZjT0oycFNSVHF1UGdrd0djbHROY1VGazZaVFZEelBzNk90bU5wWDBWQ1BNbE4wRU92Qm1EQV84dENaWHd5Q2dhVzBTLVR5MHc2c2tFbGNYVFpHdVNkWHdjMDBVRlVtaldQZnlnTmUwMFJ4dzVXWTE5Slg4NE1DNTRhbzJKaDVpZmlDRk5pSXh1QkoyN3dyd1o4UzlKZFhONmpocHBmQ1lMUXNPQ2F0dzdnLXNjTm42QUtuUVJjS2ltS1lwcjRjU0xSV1RBVzF5VDJaQktxN2c?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [Radio Faro del Noroeste](https://news.google.com/rss/articles/CBMivgJBVV95cUxQSUcyaENjNGRLNFhCaWU3SC1WRi1KTDdyYzZjYXhsOFdtY01VWWN5bDRkZWxDU0VLbm0tUTB2dlZDSHdOaWZ0Uzc4UlZfZGthS09nRnRIZkV2cFNvSFBjRVlPSlhnc2RuWm1kZ1N3cnZjT0oycFNSVHF1UGdrd0djbHROY1VGazZaVFZEelBzNk90bU5wWDBWQ1BNbE4wRU92Qm1EQV84dENaWHd5Q2dhVzBTLVR5MHc2c2tFbGNYVFpHdVNkWHdjMDBVRlVtaldQZnlnTmUwMFJ4dzVXWTE5Slg4NE1DNTRhbzJKaDVpZmlDRk5pSXh1QkoyN3dyd1o4UzlKZFhONmpocHBmQ1lMUXNPQ2F0dzdnLXNjTm42QUtuUVJjS2ltS1lwcjRjU0xSV1RBVzF5VDJaQktxN2c?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about high blood pressure (hypertension). 50 articles, 6 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # high blood pressure (hypertension) News
@@ -35,6 +35,14 @@ This page brings together the latest health news about “high blood pressure”
 </div>
 
 ## Related News (50)
+
+### [Atorvastatin users told ‘stop’ if they have 1 ‘dangerous’ side effect - The Mirror](https://news.google.com/rss/articles/CBMiggFBVV95cUxPaGIxNzN5UFZKekZMWTdKMmM4NDVGQ1ZlVm1ZY2hob0ViRnBpYl8zeXVLaEIwSnVPdFVSTVVqNE1wVlk0R0UtUkRwVFVhMG5DcnVXRE5fblZ4djVtdWVLQjJNUzJXMFlteHJiMTI2UnZEMTFPT0hPOFByMFFyNlBiNkpB0gGHAUFVX3lxTE53czViNDBjTmF5cXRMbGZfZGZZeDYtSFJOVGxtQzg3aldnT3pQNkp2My1ZNjY3bmloaDhvRGdEUEdZSnFXVlYyTWo3REFQTXpvMndGUy1JYkx6aW9sMmJGTTNTczZhUnZ0YXJnQ1YyMDhGcGd4alZzd2VGSHB3MUUxSGs2ZzlGbw?oc=5)
+
+2026-12-24
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMiggFBVV95cUxPaGIxNzN5UFZKekZMWTdKMmM4NDVGQ1ZlVm1ZY2hob0ViRnBpYl8zeXVLaEIwSnVPdFVSTVVqNE1wVlk0R0UtUkRwVFVhMG5DcnVXRE5fblZ4djVtdWVLQjJNUzJXMFlteHJiMTI2UnZEMTFPT0hPOFByMFFyNlBiNkpB0gGHAUFVX3lxTE53czViNDBjTmF5cXRMbGZfZGZZeDYtSFJOVGxtQzg3aldnT3pQNkp2My1ZNjY3bmloaDhvRGdEUEdZSnFXVlYyTWo3REFQTXpvMndGUy1JYkx6aW9sMmJGTTNTczZhUnZ0YXJnQ1YyMDhGcGd4alZzd2VGSHB3MUUxSGs2ZzlGbw?oc=5)
+
+---
 
 ### [Atorvastatin users issued ‘risk of damage’ alert over 1 side effect - The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb25sZkllX19QMVRpeVREcTZNSTlGOFdybkpLT25qeXBrSVV6c1VyTmV1OFRqTklBTVpmeEsxUmJpSC1nZFlBRC10ZjlYaVpsMTFuek9seFNtbmxzcXlMVlB0YnFzQzBrcjZQSHoxZ0ZsdjhvdVFWZUEyYjA0elpOWjhaMmRlSlBzWEpB0gGQAUFVX3lxTE1mZkJNaFBBRmFvcDJVSXVQUUQ1a1laaW9HM09nT1drS05qX0dhdF9zS0N2Y0pIOWt6NFJMWmx3ZnZvOEZtUmlMWWRXQ1dwVzlQZFlkMUd6RlozS2FkRlItcW0weFREMi1XT1A4LWRGOTNJOTVkT0NnUGFmSFFfbDdwNFVIVldqdkk2LXRNZ0J5aA?oc=5)
 
@@ -425,14 +433,6 @@ Source: [The Sun](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ3ZhTV9tQ
 2026-11-27
 
 Source: [Daily Express](https://news.google.com/rss/articles/CBMijwFBVV95cUxNT0gtTG51TVVJX3l3T0VrdFFvOEZjWkxCR05ZUjlQdmRHXzFHUGhONUlua0pBbWdtYlY3aXk2eTIwWmN3ZGZpRU1ieHpTTGNTUDcwdmpQeS16LTZUUWptcm1UdFJMM2hGSERya3RxV01YNHZDWHlRN0dUR1pKOUFqN19FM2VHM1V3elVkY0N6TdIBlAFBVV95cUxQQnBhc3ZnSzVaX25lS2RQSHFGZ0NMWVo0Ul9JcTZ2aUlHYmFyTVk1NmFIUUdzb1NZV01HTWRQWkxZNU9iOXVRUjAxeExCU1BxY1MzVnhfaEZnRElZU3FRcVVMd3loeWN2V1ZLLUdhM2F0SFdaUjVvN2w0WDFsVVU2VjJac3ZSbVU1dnBBSTAtRDRZVjJm?oc=5)
-
----
-
-### [Après 60 ans, cet exercice immobile de quelques minutes serait l'un des plus efficaces contre l'hypertension, selon les cardiologues - La Provence](https://news.google.com/rss/articles/CBMilAJBVV95cUxNRWtOVWlPazc1dTVVQ1FhWHQzSG9FWlh5WFN1MllJSk9LbVRRc1ZySmladlM1R0w4WGFoYkdYMmk0X2QydWV3TmJmcFNtOTJJZ1I4ZFMySnpBNldMdFphWV9pd3dDcklaMFlxQjZXVFVCdVotdmhtU2M0R0ZKbld4Z2xVTFlkMTVXODdZdGI1OEpJNDJZMUo3cjFIZERLR19Sb2NqbTRLSGJ3MWxsMVo1X09WVmxaRDhsWTlYNlJWZWFvQng2ZXhmVVV1cGdBVXhzc1hmQ0VrTzZDdDdZbEFoT0JDVmF0aDRsYWhQbG5EVnZQSExfWjhOSzA5SzRaN3piNU1sLTN6VXgzbnNkSkVnd0dOVlE?oc=5)
-
-2026-11-27
-
-Source: [La Provence](https://news.google.com/rss/articles/CBMilAJBVV95cUxNRWtOVWlPazc1dTVVQ1FhWHQzSG9FWlh5WFN1MllJSk9LbVRRc1ZySmladlM1R0w4WGFoYkdYMmk0X2QydWV3TmJmcFNtOTJJZ1I4ZFMySnpBNldMdFphWV9pd3dDcklaMFlxQjZXVFVCdVotdmhtU2M0R0ZKbld4Z2xVTFlkMTVXODdZdGI1OEpJNDJZMUo3cjFIZERLR19Sb2NqbTRLSGJ3MWxsMVo1X09WVmxaRDhsWTlYNlJWZWFvQng2ZXhmVVV1cGdBVXhzc1hmQ0VrTzZDdDdZbEFoT0JDVmF0aDRsYWhQbG5EVnZQSExfWjhOSzA5SzRaN3piNU1sLTN6VXgzbnNkSkVnd0dOVlE?oc=5)
 
 ---
 

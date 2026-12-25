@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cabazitaxel. 10 predicted indications."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Cabazitaxel News
@@ -43,6 +43,66 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 </div>
 
 ## Related News (50)
+
+### [NASA's OSIRIS-APEX aids scientists in search for habitable worlds - University of Arizona News](https://news.google.com/rss/articles/CBMikAFBVV95cUxOMDA1dFk2bmZsZkFLakk4ME9wU3dWVFNJYUhHWFdsTldnNVVPNXFJbUFLczd5ZnM3c0dIRU45eklLOS1yMTBmNXBxM01BOGhJVzVsd1RiRlZIMG5kRHpLS2JFcUR6NmwwNFJaWEE4X2NNeDNiNjB6WktyMTNiVnpGV0hxMU5fVHNCbTJucW9TdzI?oc=5)
+
+2026-12-24 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [University of Arizona News](https://news.google.com/rss/articles/CBMikAFBVV95cUxOMDA1dFk2bmZsZkFLakk4ME9wU3dWVFNJYUhHWFdsTldnNVVPNXFJbUFLczd5ZnM3c0dIRU45eklLOS1yMTBmNXBxM01BOGhJVzVsd1RiRlZIMG5kRHpLS2JFcUR6NmwwNFJaWEE4X2NNeDNiNjB6WktyMTNiVnpGV0hxMU5fVHNCbTJucW9TdzI?oc=5)
+
+---
+
+### [Haredi battalion commander aids stranded defense minister's wife - Israel National News](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WTEhxRmoyaGdDaGZ1ZEpERU1VeFdqbFpWMGZDTHE5cVpnWDNyMC1uOFdtdnM5UDQtRVFGa1FQS0FrZnZETE54bC0xWUtpTk5TTUhiX0I0Wi1QZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Israel National News](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WTEhxRmoyaGdDaGZ1ZEpERU1VeFdqbFpWMGZDTHE5cVpnWDNyMC1uOFdtdnM5UDQtRVFGa1FQS0FrZnZETE54bC0xWUtpTk5TTUhiX0I0Wi1QZw?oc=5)
+
+---
+
+### [Tether Aids Singapore Police in Recovering $3.84M in Stolen Cryptocurrency](https://news.google.com/rss/articles/CBMingFBVV95cUxNb2gydDY4aDhfdFFTcG5YYWhqb2tGMDZ4QTNRQnFpRklYem9LRGRUcTc2OXBjdi1kUDRsSkhFbkI5U2xydkxXQ3VlVmJIVUduYkRXanFMb1ozQmx2TEw2dVRuZi1pTVlIdEg1YTZKZGR0TFdNSUFwQXk3aXBsRVhQVFNBOHVJamYwcjdxUmwtTk5mR29WNFNHSzZJeEltdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [ForkLog](https://news.google.com/rss/articles/CBMingFBVV95cUxNb2gydDY4aDhfdFFTcG5YYWhqb2tGMDZ4QTNRQnFpRklYem9LRGRUcTc2OXBjdi1kUDRsSkhFbkI5U2xydkxXQ3VlVmJIVUduYkRXanFMb1ozQmx2TEw2dVRuZi1pTVlIdEg1YTZKZGR0TFdNSUFwQXk3aXBsRVhQVFNBOHVJamYwcjdxUmwtTk5mR29WNFNHSzZJeEltdw?oc=5)
+
+---
+
+### [World AIDS Day: Sustaining Nigeria’s HIV Response Beyond Donor Funding - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDNoWlctbnlKdDRCQWoxTnNLNWZJRnFQTTU5MVhkMUdHSEdHQURYaGZRZTk0QVNtMDJ5V1k3dlZoTzFER1RDRWlFRWVoZUhtYUxiSTdPTGxfSy1tcWNXNWV3UTVIc1piZnJhUGRMUmd1NThFRWV6cS1zeUhtVHVuQ3YwUTR0SThEcU5JeFpIQUkwR3NXRUE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDNoWlctbnlKdDRCQWoxTnNLNWZJRnFQTTU5MVhkMUdHSEdHQURYaGZRZTk0QVNtMDJ5V1k3dlZoTzFER1RDRWlFRWVoZUhtYUxiSTdPTGxfSy1tcWNXNWV3UTVIc1piZnJhUGRMUmd1NThFRWV6cS1zeUhtVHVuQ3YwUTR0SThEcU5JeFpIQUkwR3NXRUE?oc=5)
+
+---
+
+### [Château Le Fantôme Collaborates with (RED) in Its Fight to End AIDS as a Public Health Crisis. - Wine Business](https://news.google.com/rss/articles/CBMibEFVX3lxTE4tTU5UcThTOWg2bGFYQjdDUE1yWE5icDZKbWhmZk9RZGl4Rld1NEtyVFdCNl9VbjR0X2xxWFdBNTg3X2J3N1Q3bVRETnhMbkpNVkREOXpWWS1HMGpLazhUVGdXOW9Udlg0cEZEXw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Wine Business](https://news.google.com/rss/articles/CBMibEFVX3lxTE4tTU5UcThTOWg2bGFYQjdDUE1yWE5icDZKbWhmZk9RZGl4Rld1NEtyVFdCNl9VbjR0X2xxWFdBNTg3X2J3N1Q3bVRETnhMbkpNVkREOXpWWS1HMGpLazhUVGdXOW9Udlg0cEZEXw?oc=5)
+
+---
+
+### [People’s Pharmacy: Reader recommends barnyard beauty aids - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxQQTlwOHZxWVowTHBRVmNzQV9ubTM1Sm1sQkpNTnFoOVZHcmwxaDBxN3BDSVJ3UHlTTnBUWGFJeEJHLUlJcVlBQ3lzSGNrSFJzTDBNT3RXVnB2WjktVTJMbnFubGV1RnA1OHg5ckduYUVJNk5ERU5iY0FIaTA2OTVZTHljeGVGWmp4Sjl6dzloSFowRlJMbWU0QnlLRlpRUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxQQTlwOHZxWVowTHBRVmNzQV9ubTM1Sm1sQkpNTnFoOVZHcmwxaDBxN3BDSVJ3UHlTTnBUWGFJeEJHLUlJcVlBQ3lzSGNrSFJzTDBNT3RXVnB2WjktVTJMbnFubGV1RnA1OHg5ckduYUVJNk5ERU5iY0FIaTA2OTVZTHljeGVGWmp4Sjl6dzloSFowRlJMbWU0QnlLRlpRUQ?oc=5)
+
+---
 
 ### [Kefah Mokbel: How Much Cardiac Risk Can We Attribute to Modern Breast Cancer Radiotherapy?](https://news.google.com/rss/articles/CBMicEFVX3lxTE42c1N4bG9WaGNzRkVQUGJMaTgzakI3SjhKZWI0TXpCVXppVjFhanQ3X3dMclNKV1E3UUg1UXAyUk95V3ZWRlFjVnBOcG1EaVpHeGtIT09zakRaMGpMazRZZUhrTy1ybmF3SjQtWC10Qlg?oc=5)
 
@@ -491,66 +551,6 @@ Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMimgFBVV
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Deadline News](https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ1VMTVloVll4ZTRhTVRXZ3Z4cjN4Q0RyZkJqMXNHaHYtaGIwTnk1MzlBbFJMVm5QcHgxdUo1ckRUclpaWXVsbHpzWUZjMmVXSU5rVkdjWmRlMEpQU25CWmVpSEk0U3p1VXVwcmdUTXMxblBzVmVCcTJVTnVqek1RZ0hlcUhiWDVwREVTT21ub3pHUjhWaEIyVFlXLV9zWWY2VHBJLWFYT2ZOaklCRjJXSFp2M04zdXdoNUHSAcIBQVVfeXFMTTZyUlBadTIxeDBCRW5zbk1DblhGYkc1cXhTbTVjTUFYNW4zQ05vbGtkejRGbEtRM0hYMzBXcmJOLWd2NlpFWGt2cUFqZHV4TGNMMEg0MWhlSUl2LUxJOGJnbWNyZFdaMUpjbWh6bmJzVkxBUHFhYWFqWmIyZjRUWkhUVmZGZGFsU2NqWXY4U29ESGsxUGN2RzRaR3cxOG44dFAzcUQ1S0JBVmdLdUZ4TmR0UDhPRWpRRjRHLWtWSVFsWlE?oc=5)
-
----
-
-### [STOP-HER2 Treatment Discontinuation in Exceptional Responders With HER2-Positive Metastatic Breast Cancer - The ASCO Post](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcmdsSkR6dGdfOGFJTXRWSTMwcnRya056bUdQY3daNGlZZ2dKbVpuQkZYQWgtSE0wcGFHRXFIWmp6SjlJVGxEMk5SRUltNV9RbzJEOXlRWVhKS25NeHljTFJBdjhCbnJrdTFSV2xHUGhSNHhIRnBpZHZzR2daSWpadk9QWFV2MEZndWt3Y212aHV6NWVMTGV5cHRyMUJsU1VjMjd6ckNnS04zVmhqM2psRUFPR3drOXY3UUJhUlc5YjFMdnJhQm5ya3pSeUFFcVpUWFA1WVpub3N4SEN1UDQwU3VHSHhhVVpkUGVGOFZBMzJWeWJuMndKbg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcmdsSkR6dGdfOGFJTXRWSTMwcnRya056bUdQY3daNGlZZ2dKbVpuQkZYQWgtSE0wcGFHRXFIWmp6SjlJVGxEMk5SRUltNV9RbzJEOXlRWVhKS25NeHljTFJBdjhCbnJrdTFSV2xHUGhSNHhIRnBpZHZzR2daSWpadk9QWFV2MEZndWt3Y212aHV6NWVMTGV5cHRyMUJsU1VjMjd6ckNnS04zVmhqM2psRUFPR3drOXY3UUJhUlc5YjFMdnJhQm5ya3pSeUFFcVpUWFA1WVpub3N4SEN1UDQwU3VHSHhhVVpkUGVGOFZBMzJWeWJuMndKbg?oc=5)
-
----
-
-### [How a Patient Has Lived Nearly 40 Years With HER2-Positive Breast Cancer - Cure Today](https://news.google.com/rss/articles/CBMipgFBVV95cUxPaFRfQkRyd2xjdUpESGZlX1BmcFJlV2Nqb0lKVF9TMjBaTGo5UDRhbEdjVUtiYURrZm5UWXBqZEd2WldlVmNndDdYbzA4UmtZSDlVeGk0a3ZoVUh3SkI3UGhXNUNKU0NLaEJXMW9ObGRZN3g1bEswTGR3MVNodEZaNEk1dFlWWE4yWXhpQ3FtRDVac3M5MUE4MUZLeWplZkNYMmR2eXBR?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Cure Today](https://news.google.com/rss/articles/CBMipgFBVV95cUxPaFRfQkRyd2xjdUpESGZlX1BmcFJlV2Nqb0lKVF9TMjBaTGo5UDRhbEdjVUtiYURrZm5UWXBqZEd2WldlVmNndDdYbzA4UmtZSDlVeGk0a3ZoVUh3SkI3UGhXNUNKU0NLaEJXMW9ObGRZN3g1bEswTGR3MVNodEZaNEk1dFlWWE4yWXhpQ3FtRDVac3M5MUE4MUZLeWplZkNYMmR2eXBR?oc=5)
-
----
-
-### [Beyond Band-Aids: Redesigning Learning Ecosystems for Students - SRHE Blog](https://news.google.com/rss/articles/CBMimgFBVV95cUxNamEyOUhIUHNsT2lHM0FSSWg1eXZtR1BQQkhUTkctMC1qR2JJSy1aS1ZtSzVTclZuYmhhcGxKZ2hjelktWlV3c1BhSVVsLWJJZFZTMGtSNTdGMVU0Uk9mV0c0a0lRTUN1VHY5ckN3eHdORGt3Vm1NRk1tUUQ3cHN4TnBmbHo2NXRraDE0V3pqV0hYRjk5U01jaXhn0gGfAUFVX3lxTE51b3pDc2loVnhTcnIzaGxYZWFhUnZ3aVZ3SUs4QnA2QjQ2MGRtUF9fNDdZRGNMam5rMWlsakxlTTJuSGJURzIwSjhfTXVoMFlFaUlOakJtTVhNOVl1SlU2WWp1TkZZSTZRNHF0aVRzaGV5OVNDSHFBNHpDcjRtRVY3OFMxSGNxRXlERnpoUFZiUE9WMFJzYXh6QUlqNHJXSQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [SRHE Blog](https://news.google.com/rss/articles/CBMimgFBVV95cUxNamEyOUhIUHNsT2lHM0FSSWg1eXZtR1BQQkhUTkctMC1qR2JJSy1aS1ZtSzVTclZuYmhhcGxKZ2hjelktWlV3c1BhSVVsLWJJZFZTMGtSNTdGMVU0Uk9mV0c0a0lRTUN1VHY5ckN3eHdORGt3Vm1NRk1tUUQ3cHN4TnBmbHo2NXRraDE0V3pqV0hYRjk5U01jaXhn0gGfAUFVX3lxTE51b3pDc2loVnhTcnIzaGxYZWFhUnZ3aVZ3SUs4QnA2QjQ2MGRtUF9fNDdZRGNMam5rMWlsakxlTTJuSGJURzIwSjhfTXVoMFlFaUlOakJtTVhNOVl1SlU2WWp1TkZZSTZRNHF0aVRzaGV5OVNDSHFBNHpDcjRtRVY3OFMxSGNxRXlERnpoUFZiUE9WMFJzYXh6QUlqNHJXSQ?oc=5)
-
----
-
-### [AI model flags chemotherapy benefit in intermediate-risk breast cancer](https://news.google.com/rss/articles/CBMimwFBVV95cUxONXdhZGNSdXNsbGVlTTAtdXUyWmwwMFE3NGdFaVZMeGpBd21OWEROeVZKWkI2YjY1bWtRRjQ4cVZiSWJWVnMwWFI2TUl6S1RBN2ZKVW1GbEdXdk51a0FaenYwS2FzUEdIazVNXzRHbUY3NEZqdE5RVzZ0YkZEVTJ0Q19sbnI4RkVxbU5FOGJMODUwNFF6cHlrM2w5OA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxONXdhZGNSdXNsbGVlTTAtdXUyWmwwMFE3NGdFaVZMeGpBd21OWEROeVZKWkI2YjY1bWtRRjQ4cVZiSWJWVnMwWFI2TUl6S1RBN2ZKVW1GbEdXdk51a0FaenYwS2FzUEdIazVNXzRHbUY3NEZqdE5RVzZ0YkZEVTJ0Q19sbnI4RkVxbU5FOGJMODUwNFF6cHlrM2w5OA?oc=5)
-
----
-
-### [Dr Tarantino on AI-Based Patient Selection for Chemotherapy De-escalation in PHERGain and PHERGain-2 in HER2+ Early Breast Cancer](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWkJ3NGFacUVibERFV2tGUzJlRnZRcEg1Vnd0cW5PWC0xeWkxTXN0TWIzTHJuUDJQWVV6NzNBY21rcW82ZDRoVUVVdE43UHJrQ3FYeFlwZlNkZ3k3MTg0VHF2SHliQmd6QUJudVV0OWN1TkN0U0RNTWNXRWQ4UFpFTlBBTmRBOEEtUDViclM0bDVtYnV0RThTNXZ1cnhoZWlPVndvRFdiZUJHSnd1Y293WWozQTVRYS1XWHBJLS02SmhLdDhHYkRfZ0dWSDRIeTRuVTZGdkZjNUFZOUpLa2hvem85NlIxaFBqWThUQ3Fn?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWkJ3NGFacUVibERFV2tGUzJlRnZRcEg1Vnd0cW5PWC0xeWkxTXN0TWIzTHJuUDJQWVV6NzNBY21rcW82ZDRoVUVVdE43UHJrQ3FYeFlwZlNkZ3k3MTg0VHF2SHliQmd6QUJudVV0OWN1TkN0U0RNTWNXRWQ4UFpFTlBBTmRBOEEtUDViclM0bDVtYnV0RThTNXZ1cnhoZWlPVndvRFdiZUJHSnd1Y293WWozQTVRYS1XWHBJLS02SmhLdDhHYkRfZ0dWSDRIeTRuVTZGdkZjNUFZOUpLa2hvem85NlIxaFBqWThUQ3Fn?oc=5)
-
----
-
-### [„Die Bekämpfung von AIDS beginnt mit dem Zugang zu Medikamenten.“](https://news.google.com/rss/articles/CBMid0FVX3lxTE16MER2aVhJY1hJN3hpMm42Z2xwMC02WWJYXzlEOU5kaFI4alIzZEFtN1U2OFJJY2pQZVdWbkxQVzNsN1RlM1RBaUk2N002V243NXJUMU9mcDFaRFBibUgwTndNNTN2Zi16TnlxdXdLNUZaS2V1OERZ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE16MER2aVhJY1hJN3hpMm42Z2xwMC02WWJYXzlEOU5kaFI4alIzZEFtN1U2OFJJY2pQZVdWbkxQVzNsN1RlM1RBaUk2N002V243NXJUMU9mcDFaRFBibUgwTndNNTN2Zi16TnlxdXdLNUZaS2V1OERZ?oc=5)
 
 ---
 

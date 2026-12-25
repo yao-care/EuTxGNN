@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>36 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>37 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (37)
+
+### [Center for Vein Restoration to spotlight blood clots and new vein treatments at national conference - PR Newswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkdvSmRpV2VLRHFpWDh1dG52cjdKWW5ORHh3WWVZTE1QYzhHYXFQVnRSRElFLWlIbVNzMDg2OWxjUTc3VjBralRMVnUxWFVqZ0ZyZ3dJOVFxSkR5UmtCb3E1MGJQTDN3d1pkR3k0aHpRUV80akIzQ0hOOFVtRmoxMElVWG04Z0dqRDZRODRhNjY4Y2xLWFpGMVN5aHVhTkZHZWIzRUg2UEdLTHpzMUhoS3NYX3NrM0c0VVd0WnB6dFhjMVJQbllFdjB1YWlfVzJ4ZWVpOTRWZExKS2pMZUhKUktfdW9YTjNiUTFn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkdvSmRpV2VLRHFpWDh1dG52cjdKWW5ORHh3WWVZTE1QYzhHYXFQVnRSRElFLWlIbVNzMDg2OWxjUTc3VjBralRMVnUxWFVqZ0ZyZ3dJOVFxSkR5UmtCb3E1MGJQTDN3d1pkR3k0aHpRUV80akIzQ0hOOFVtRmoxMElVWG04Z0dqRDZRODRhNjY4Y2xLWFpGMVN5aHVhTkZHZWIzRUg2UEdLTHpzMUhoS3NYX3NrM0c0VVd0WnB6dFhjMVJQbllFdjB1YWlfVzJ4ZWVpOTRWZExKS2pMZUhKUktfdW9YTjNiUTFn?oc=5)
+
+---
 
 ### [Mouse Study Links Schwann-Cell PIEZO1 to Pancreatic Cancer Nerve Pain](https://news.google.com/rss/articles/CBMimgFBVV95cUxPNWlHYzA4cUpWYjljbzVqM2hOb2hJbWtXWG9EZ1hNXzU2Tm9vTE5lRVRWRXVuX0JYcWFFNy1ORFJhb3pndDZKT0NXdklYcFJMcWlhdDJNamFsMVR2Yk5HaElvYld0UHVwWlo5VjZLbHc2R3ZiTTBjUmFDeWc5cC05Z3U1SW5nV2J6U2lubFRUeElvdG5YV0pBVlJR?oc=5)
 

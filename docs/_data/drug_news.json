@@ -247,7 +247,7 @@
     {
       "url": "/news/vascular-disease/",
       "title": "vascular disease News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/open-angle-glaucoma/",
@@ -539,7 +539,7 @@
     {
       "url": "/news/budesonide/",
       "title": "Budesonide News",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/atopic-eczema/",
@@ -550,6 +550,11 @@
       "url": "/news/bronchitis/",
       "title": "bronchitis News",
       "count": 2
+    },
+    {
+      "url": "/news/polyp-of-vocal-cord/",
+      "title": "vocal cord polyp (polyp of vocal cord) News",
+      "count": 1
     },
     {
       "url": "/news/fibroepithelial-polyp/",
@@ -603,13 +608,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "breast cancer (female breast carcinoma) News",
+      "url": "/news/hiv-infectious-disease/",
+      "title": "AIDS (hiv infectious disease) News",
       "count": 50
     },
     {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "AIDS (hiv infectious disease) News",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "breast cancer (female breast carcinoma) News",
       "count": 50
     },
     {
@@ -651,12 +656,12 @@
     {
       "url": "/news/caffeine/",
       "title": "Caffeine News",
-      "count": 36
+      "count": 37
     },
     {
       "url": "/news/thrombotic-disease/",
       "title": "blood clots (thrombotic disease) News",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/neuralgia/",
@@ -956,12 +961,12 @@
     {
       "url": "/news/dalbavancin/",
       "title": "Dalbavancin News",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/infectious-mononucleosis/",
       "title": "mono (infectious mononucleosis) News",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
@@ -1101,16 +1106,16 @@
     {
       "url": "/news/dexrazoxane/",
       "title": "Dexrazoxane News",
-      "count": 8
-    },
-    {
-      "url": "/news/bronchitis/",
-      "title": "bronchitis News",
-      "count": 2
+      "count": 9
     },
     {
       "url": "/news/cystitis/",
       "title": "cystitis News",
+      "count": 3
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "bronchitis News",
       "count": 2
     },
     {
@@ -1212,7 +1217,7 @@
     },
     {
       "url": "/news/stroke/",
-      "title": "Schlaganfall (stroke) News",
+      "title": "ictus (stroke) News",
       "count": 50
     },
     {
@@ -1234,7 +1239,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
+      "title": "diabetes (diabetes mellitus) News",
       "count": 50
     },
     {
@@ -1370,7 +1375,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
+      "title": "diabetes (diabetes mellitus) News",
       "count": 50
     },
     {
@@ -1398,13 +1403,13 @@
       "count": 50
     },
     {
-      "url": "/news/hepatitis/",
-      "title": "epatite (hepatitis) News",
+      "url": "/news/hiv-infectious-disease/",
+      "title": "AIDS (hiv infectious disease) News",
       "count": 50
     },
     {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "AIDS (hiv infectious disease) News",
+      "url": "/news/hepatitis/",
+      "title": "epatite (hepatitis) News",
       "count": 50
     },
     {
@@ -1651,12 +1656,12 @@
     {
       "url": "/news/fremanezumab/",
       "title": "Fremanezumab News",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/migraine/",
       "title": "migraña (migraine) News",
-      "count": 17
+      "count": 16
     }
   ],
   "/drugs/fulvestrant/": [
@@ -1735,7 +1740,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
+      "title": "diabetes (diabetes mellitus) News",
       "count": 50
     },
     {
@@ -1901,7 +1906,7 @@
     {
       "url": "/news/ibuprofen/",
       "title": "Ibuprofen News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/icatibant/": [
@@ -2212,13 +2217,13 @@
       "count": 50
     },
     {
-      "url": "/news/hepatitis/",
-      "title": "epatite (hepatitis) News",
+      "url": "/news/hiv-infectious-disease/",
+      "title": "AIDS (hiv infectious disease) News",
       "count": 50
     },
     {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "AIDS (hiv infectious disease) News",
+      "url": "/news/hepatitis/",
+      "title": "epatite (hepatitis) News",
       "count": 50
     },
     {
@@ -2503,7 +2508,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
+      "title": "diabetes (diabetes mellitus) News",
       "count": 50
     },
     {
@@ -2596,7 +2601,7 @@
     {
       "url": "/news/mogamulizumab/",
       "title": "Mogamulizumab News",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/human-herpesvirus-8-related-tumor/",
@@ -2815,12 +2820,12 @@
     {
       "url": "/news/palbociclib/",
       "title": "Palbociclib News",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/thrombotic-disease/",
       "title": "blood clots (thrombotic disease) News",
-      "count": 33
+      "count": 34
     }
   ],
   "/drugs/paliperidone/": [
@@ -2943,7 +2948,7 @@
     {
       "url": "/news/pembrolizumab/",
       "title": "Pembrolizumab News",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/melanoma/",
@@ -3028,13 +3033,13 @@
       "count": 50
     },
     {
-      "url": "/news/hepatitis/",
-      "title": "epatite (hepatitis) News",
+      "url": "/news/hiv-infectious-disease/",
+      "title": "AIDS (hiv infectious disease) News",
       "count": 50
     },
     {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "AIDS (hiv infectious disease) News",
+      "url": "/news/hepatitis/",
+      "title": "epatite (hepatitis) News",
       "count": 50
     },
     {
@@ -3056,7 +3061,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
+      "title": "diabetes (diabetes mellitus) News",
       "count": 50
     },
     {
@@ -3069,12 +3074,12 @@
     {
       "url": "/news/pitolisant/",
       "title": "Pitolisant News",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 46
+      "count": 50
     }
   ],
   "/drugs/plerixafor/": [
@@ -3465,7 +3470,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/parkinson-disease/",
@@ -3644,7 +3649,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
@@ -3673,12 +3678,12 @@
     {
       "url": "/news/sotatercept/",
       "title": "Sotatercept News",
-      "count": 21
+      "count": 24
     },
     {
       "url": "/news/transitional-cell-carcinoma/",
       "title": "urothelial carcinoma (transitional cell carcinoma) News",
-      "count": 17
+      "count": 20
     },
     {
       "url": "/news/diabetic-retinopathy/",
@@ -3985,12 +3990,12 @@
     {
       "url": "/news/travoprost/",
       "title": "Travoprost News",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/vascular-disease/",
       "title": "vascular disease News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
@@ -4131,13 +4136,13 @@
       "count": 50
     },
     {
-      "url": "/news/hepatitis/",
-      "title": "epatite (hepatitis) News",
+      "url": "/news/hiv-infectious-disease/",
+      "title": "AIDS (hiv infectious disease) News",
       "count": 50
     },
     {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "AIDS (hiv infectious disease) News",
+      "url": "/news/hepatitis/",
+      "title": "epatite (hepatitis) News",
       "count": 50
     },
     {

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about AIDS (hiv infectious disease). 50 articles, 27 related drugs."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # AIDS (hiv infectious disease) News
@@ -61,6 +61,54 @@ This page brings together the latest health news about “AIDS” and lists the 
 </div>
 
 ## Related News (50)
+
+### [NASA's OSIRIS-APEX aids scientists in search for habitable worlds - University of Arizona News](https://news.google.com/rss/articles/CBMikAFBVV95cUxOMDA1dFk2bmZsZkFLakk4ME9wU3dWVFNJYUhHWFdsTldnNVVPNXFJbUFLczd5ZnM3c0dIRU45eklLOS1yMTBmNXBxM01BOGhJVzVsd1RiRlZIMG5kRHpLS2JFcUR6NmwwNFJaWEE4X2NNeDNiNjB6WktyMTNiVnpGV0hxMU5fVHNCbTJucW9TdzI?oc=5)
+
+2026-12-24
+
+Source: [University of Arizona News](https://news.google.com/rss/articles/CBMikAFBVV95cUxOMDA1dFk2bmZsZkFLakk4ME9wU3dWVFNJYUhHWFdsTldnNVVPNXFJbUFLczd5ZnM3c0dIRU45eklLOS1yMTBmNXBxM01BOGhJVzVsd1RiRlZIMG5kRHpLS2JFcUR6NmwwNFJaWEE4X2NNeDNiNjB6WktyMTNiVnpGV0hxMU5fVHNCbTJucW9TdzI?oc=5)
+
+---
+
+### [Haredi battalion commander aids stranded defense minister's wife - Israel National News](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WTEhxRmoyaGdDaGZ1ZEpERU1VeFdqbFpWMGZDTHE5cVpnWDNyMC1uOFdtdnM5UDQtRVFGa1FQS0FrZnZETE54bC0xWUtpTk5TTUhiX0I0Wi1QZw?oc=5)
+
+2026-12-24
+
+Source: [Israel National News](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WTEhxRmoyaGdDaGZ1ZEpERU1VeFdqbFpWMGZDTHE5cVpnWDNyMC1uOFdtdnM5UDQtRVFGa1FQS0FrZnZETE54bC0xWUtpTk5TTUhiX0I0Wi1QZw?oc=5)
+
+---
+
+### [Tether Aids Singapore Police in Recovering $3.84M in Stolen Cryptocurrency](https://news.google.com/rss/articles/CBMingFBVV95cUxNb2gydDY4aDhfdFFTcG5YYWhqb2tGMDZ4QTNRQnFpRklYem9LRGRUcTc2OXBjdi1kUDRsSkhFbkI5U2xydkxXQ3VlVmJIVUduYkRXanFMb1ozQmx2TEw2dVRuZi1pTVlIdEg1YTZKZGR0TFdNSUFwQXk3aXBsRVhQVFNBOHVJamYwcjdxUmwtTk5mR29WNFNHSzZJeEltdw?oc=5)
+
+2026-12-24
+
+Source: [ForkLog](https://news.google.com/rss/articles/CBMingFBVV95cUxNb2gydDY4aDhfdFFTcG5YYWhqb2tGMDZ4QTNRQnFpRklYem9LRGRUcTc2OXBjdi1kUDRsSkhFbkI5U2xydkxXQ3VlVmJIVUduYkRXanFMb1ozQmx2TEw2dVRuZi1pTVlIdEg1YTZKZGR0TFdNSUFwQXk3aXBsRVhQVFNBOHVJamYwcjdxUmwtTk5mR29WNFNHSzZJeEltdw?oc=5)
+
+---
+
+### [World AIDS Day: Sustaining Nigeria’s HIV Response Beyond Donor Funding - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDNoWlctbnlKdDRCQWoxTnNLNWZJRnFQTTU5MVhkMUdHSEdHQURYaGZRZTk0QVNtMDJ5V1k3dlZoTzFER1RDRWlFRWVoZUhtYUxiSTdPTGxfSy1tcWNXNWV3UTVIc1piZnJhUGRMUmd1NThFRWV6cS1zeUhtVHVuQ3YwUTR0SThEcU5JeFpIQUkwR3NXRUE?oc=5)
+
+2026-12-24
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDNoWlctbnlKdDRCQWoxTnNLNWZJRnFQTTU5MVhkMUdHSEdHQURYaGZRZTk0QVNtMDJ5V1k3dlZoTzFER1RDRWlFRWVoZUhtYUxiSTdPTGxfSy1tcWNXNWV3UTVIc1piZnJhUGRMUmd1NThFRWV6cS1zeUhtVHVuQ3YwUTR0SThEcU5JeFpIQUkwR3NXRUE?oc=5)
+
+---
+
+### [Château Le Fantôme Collaborates with (RED) in Its Fight to End AIDS as a Public Health Crisis. - Wine Business](https://news.google.com/rss/articles/CBMibEFVX3lxTE4tTU5UcThTOWg2bGFYQjdDUE1yWE5icDZKbWhmZk9RZGl4Rld1NEtyVFdCNl9VbjR0X2xxWFdBNTg3X2J3N1Q3bVRETnhMbkpNVkREOXpWWS1HMGpLazhUVGdXOW9Udlg0cEZEXw?oc=5)
+
+2026-12-24
+
+Source: [Wine Business](https://news.google.com/rss/articles/CBMibEFVX3lxTE4tTU5UcThTOWg2bGFYQjdDUE1yWE5icDZKbWhmZk9RZGl4Rld1NEtyVFdCNl9VbjR0X2xxWFdBNTg3X2J3N1Q3bVRETnhMbkpNVkREOXpWWS1HMGpLazhUVGdXOW9Udlg0cEZEXw?oc=5)
+
+---
+
+### [People’s Pharmacy: Reader recommends barnyard beauty aids - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxQQTlwOHZxWVowTHBRVmNzQV9ubTM1Sm1sQkpNTnFoOVZHcmwxaDBxN3BDSVJ3UHlTTnBUWGFJeEJHLUlJcVlBQ3lzSGNrSFJzTDBNT3RXVnB2WjktVTJMbnFubGV1RnA1OHg5ckduYUVJNk5ERU5iY0FIaTA2OTVZTHljeGVGWmp4Sjl6dzloSFowRlJMbWU0QnlLRlpRUQ?oc=5)
+
+2026-12-24
+
+Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxQQTlwOHZxWVowTHBRVmNzQV9ubTM1Sm1sQkpNTnFoOVZHcmwxaDBxN3BDSVJ3UHlTTnBUWGFJeEJHLUlJcVlBQ3lzSGNrSFJzTDBNT3RXVnB2WjktVTJMbnFubGV1RnA1OHg5ckduYUVJNk5ERU5iY0FIaTA2OTVZTHljeGVGWmp4Sjl6dzloSFowRlJMbWU0QnlLRlpRUQ?oc=5)
+
+---
 
 ### [Addio all’infettivologo Carlo Contini, luminare sardo in prima linea contro l’Aids - La Nuova Sardegna](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeDZQVHhmb2NVRV9yZ0VYb2RzbnR1dDBwc0dvOTFXb1BSdzZQaUg3N2FxUlZxQVZrUEtEOWEzWUVrWTJiSTQzLUhKN3RLVXBkcFRtNUtBd1ZnLWtxdGdGNXZHWkQ4YjVIc3F5RUZESU5IZ192MzFTRk4yWFJuWkdiRGpuOTZXaUUzeDVTTGhzbHI3REtKSThiYmlvaDl0M2NUR3U4MHI1NE1lUnhOdlVpNF9zdHhmX1huM09hR3AzZHY3aVVCSFRuVk9ScUJmMDBMdnA4NlFtLXA3WU85ZnN1Y0ViMjBSYmY2Nlo0eg?oc=5)
 
@@ -411,54 +459,6 @@ Source: [World Health Organization (WHO)](https://news.google.com/rss/articles/C
 2026-12-03
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxPVVQ1VklqNHRCVVkySnNEdEpFbEFpZFlqN3hKT3BoVTZrdEk3M25xZ2ltaVpNVF9qV0t1MVhRQ0g0V1hOUHFBNURab3NXUUVvcFpPeUU3ZWRvYUsxS2ZFRGlzZ29qQW9MQm56R1pHMHNkRHQ5bXVLMnFyQWgxN2NwYU5iaw?oc=5)
-
----
-
-### [HIV/AIDS-Beratung und -Tests](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWFBVERGMVljQno5d2pkempxZ0hybE9wMjFuZmZsa3lVcVJ0YzB4OWJJcHhxSmJHczdrRDktWF9UMEp3bWR0S0pRVUVHRGJja1EzMzRPN2d4OF9CV0ZTSC1wRHVDV0pSNGMycGxUZEo4SGw3OXVNUlotS1hnY3lhdG1qMXNYcC1XLWVRakZNR2hPSk1vcUVlUDM4UzE3eGtEZGhUQnhqdDFLSEh3RmFfemtJRlBTcFo1eTZz?oc=5)
-
-2026-12-02
-
-Source: [maenner.media](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWFBVERGMVljQno5d2pkempxZ0hybE9wMjFuZmZsa3lVcVJ0YzB4OWJJcHhxSmJHczdrRDktWF9UMEp3bWR0S0pRVUVHRGJja1EzMzRPN2d4OF9CV0ZTSC1wRHVDV0pSNGMycGxUZEo4SGw3OXVNUlotS1hnY3lhdG1qMXNYcC1XLWVRakZNR2hPSk1vcUVlUDM4UzE3eGtEZGhUQnhqdDFLSEh3RmFfemtJRlBTcFo1eTZz?oc=5)
-
----
-
-### [Leichte Sprache: Viele Menschen wissen zu wenig über Geschlechts-Krankheiten](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNTFmQmc4QmJhek1oT0FEa1MzVEtDNzIxS1BBNktySkZ4LTE0T2s5ZkpKSkVRVUQwTGkxZkxjMnA4Ml90SVBVV1UybmwySVhXV2ZTaExCaGt3bVc3RVI0NGlpV1FSdF9heDk5QVNZNXE3a09aQlZ0VzE0OEFqbzJSTG9KVlppNEVkTmJEbXJDYU5paDRQM3k2M1dJS1k2c1Q1eXNnY3BHUXJsSmxUMHc?oc=5)
-
-2026-12-02
-
-Source: [MDR.de](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNTFmQmc4QmJhek1oT0FEa1MzVEtDNzIxS1BBNktySkZ4LTE0T2s5ZkpKSkVRVUQwTGkxZkxjMnA4Ml90SVBVV1UybmwySVhXV2ZTaExCaGt3bVc3RVI0NGlpV1FSdF9heDk5QVNZNXE3a09aQlZ0VzE0OEFqbzJSTG9KVlppNEVkTmJEbXJDYU5paDRQM3k2M1dJS1k2c1Q1eXNnY3BHUXJsSmxUMHc?oc=5)
-
----
-
-### [Aids und die 80er - Wie lebte mein queerer Onkel Fred? im TV Programm: 02.12. - 16:00 - ARD alpha](https://news.google.com/rss/articles/CBMiswFBVV95cUxPWjNDaFY3R2g5MHlvaGQxOFNOZjE2eHVycFQ0dUNRX1BQMlhueEgwSjl2d1djQmxoUk5waDh5V0NiODJ3ekJUQ1FoakV5QUxVaFdqODcwMDVycGFSWmJJLTZKcTd6eGFod1E1dl91QmN6elllOVRIY2JzWkVMdlBEYWtaa3A1eV93NndxQVlzcWE5TG9Za0hianhhbnJSbHcyeFJ6a19RWldKa3FmdDNjd1pOaw?oc=5)
-
-2026-12-02
-
-Source: [HÖRZU](https://news.google.com/rss/articles/CBMiswFBVV95cUxPWjNDaFY3R2g5MHlvaGQxOFNOZjE2eHVycFQ0dUNRX1BQMlhueEgwSjl2d1djQmxoUk5waDh5V0NiODJ3ekJUQ1FoakV5QUxVaFdqODcwMDVycGFSWmJJLTZKcTd6eGFod1E1dl91QmN6elllOVRIY2JzWkVMdlBEYWtaa3A1eV93NndxQVlzcWE5TG9Za0hianhhbnJSbHcyeFJ6a19RWldKa3FmdDNjd1pOaw?oc=5)
-
----
-
-### [Infografik: Wie stark kann sich HIV in Europa ausbreiten?](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWEFXS0VZZERHMXVFSmtvcm1QTF81Z2hHcnlmVGZjLVRvOThLdzdpWnAyZG5HNy14VlZ5VE9BWVBmX1ZhNk9YNTc5M29aYlRMM3ZvQjBJZXhvZjhYd2JsY3RuVTJ1OVpaeldZUUkxQnFOTWo3SnpLWkRpdlloN0VzN09GLWdoaFpiajdrWGJqZk5OZ3BMNkRvV1laelM?oc=5)
-
-2026-12-02
-
-Source: [Statista](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWEFXS0VZZERHMXVFSmtvcm1QTF81Z2hHcnlmVGZjLVRvOThLdzdpWnAyZG5HNy14VlZ5VE9BWVBmX1ZhNk9YNTc5M29aYlRMM3ZvQjBJZXhvZjhYd2JsY3RuVTJ1OVpaeldZUUkxQnFOTWo3SnpLWkRpdlloN0VzN09GLWdoaFpiajdrWGJqZk5OZ3BMNkRvV1laelM?oc=5)
-
----
-
-### [alpha-thema: Aids: Aids und die 80er - Wie lebte mein queerer Onkel Fred? | BR.de](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ2dJdVd0QTNpSmNnRkl5aWtPUUZTaDZTVVgtdVRrVnZkR1A0U3ZiTmNxNnVvSlo0eWZnaVVTbExLODdodmlQc1ZnT3hoaW1rVVVFWUs2Zkt1Z1l5RzJINUZGa3BveUNTNi1vVWJPeklkbXNoOXY1bTIxSmpZczBkNmQ1ZEZjY3c?oc=5)
-
-2026-12-01
-
-Source: [BR](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ2dJdVd0QTNpSmNnRkl5aWtPUUZTaDZTVVgtdVRrVnZkR1A0U3ZiTmNxNnVvSlo0eWZnaVVTbExLODdodmlQc1ZnT3hoaW1rVVVFWUs2Zkt1Z1l5RzJINUZGa3BveUNTNi1vVWJPeklkbXNoOXY1bTIxSmpZczBkNmQ1ZEZjY3c?oc=5)
-
----
-
-### [Stiftung Weltbevölkerung warnt vor Rückschritten im Kampf gegen Aids - Evangelische Zeitung](https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0hCQ3ozbXY5SWh0dFVIWW5kd2tEWktEa05kZmJQM19oV1NqZlN2VzFvcy03WEg2SWlSbDdZMHBRbEJlQV9US1RYUVh5MGhpaldhbTZDZGpWREJmMkF3cFVDOGRUb1k3WjRlLVhYYTlMNy1oaG41YlNTaU1zMDF6U3JwTlpXX2xOVjRBbnl3X0dFQWlvRUZlYmk0bHItMUxlRUhyajZn?oc=5)
-
-2026-12-01
-
-Source: [Evangelische Zeitung](https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0hCQ3ozbXY5SWh0dFVIWW5kd2tEWktEa05kZmJQM19oV1NqZlN2VzFvcy03WEg2SWlSbDdZMHBRbEJlQV9US1RYUVh5MGhpaldhbTZDZGpWREJmMkF3cFVDOGRUb1k3WjRlLVhYYTlMNy1oaG41YlNTaU1zMDF6U3JwTlpXX2xOVjRBbnl3X0dFQWlvRUZlYmk0bHItMUxlRUhyajZn?oc=5)
 
 ---
 

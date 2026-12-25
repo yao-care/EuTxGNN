@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Rotigotine News
@@ -43,6 +43,96 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Jessica McCabe makes 'How to ADHD' with the help of these digital organization tools](https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RPQXJYT0pMeWFDY0VvQkZzbjdQaWlBRTdoQnBoeEFDR2RsMWtZRHQyS3M0ZTJYNzBCdUtMN3BjbUdIVjhMSTh2U2tTUG9UcWZaeFhXdU5Xb3FkX3VxaWI3RTN6YUQ4SzhBVUhVRUZrUDdFa1J6WjNzVzNPdWEyQUljNA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Mashable](https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RPQXJYT0pMeWFDY0VvQkZzbjdQaWlBRTdoQnBoeEFDR2RsMWtZRHQyS3M0ZTJYNzBCdUtMN3BjbUdIVjhMSTh2U2tTUG9UcWZaeFhXdU5Xb3FkX3VxaWI3RTN6YUQ4SzhBVUhVRUZrUDdFa1J6WjNzVzNPdWEyQUljNA?oc=5)
+
+---
+
+### [Can a weekend workshop ease ADHD relationship strain? A new clinical trial suggests it takes more](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVVpSZUM5MUh6SjZ2YWJOS1ZUdndPRno3YUZqUnk4UWMyX0IxeVUxb0J3M0hJUlZLQUFRM0hjWFNtbTdScHZkcUMzaDdSRjliSXVHd3U4NlBFOC1RVXNtZE5VaTlBekJRYlZyck9ENkk4TjlCTHZYVmNyTjR5MVpqSVQ4QVJtN2lvUFRjUkd3TG9EODdYS1VjYkF0Wkp5cVFrQ1NLMmJYbjl5S2xaenBRMnlENjZMaHVGd0UzOWtR?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVVpSZUM5MUh6SjZ2YWJOS1ZUdndPRno3YUZqUnk4UWMyX0IxeVUxb0J3M0hJUlZLQUFRM0hjWFNtbTdScHZkcUMzaDdSRjliSXVHd3U4NlBFOC1RVXNtZE5VaTlBekJRYlZyck9ENkk4TjlCTHZYVmNyTjR5MVpqSVQ4QVJtN2lvUFRjUkd3TG9EODdYS1VjYkF0Wkp5cVFrQ1NLMmJYbjl5S2xaenBRMnlENjZMaHVGd0UzOWtR?oc=5)
+
+---
+
+### [ADHD Movie Night: Pendulum - St Pete Catalyst](https://news.google.com/rss/articles/CBMibEFVX3lxTE15d2MyOU1LV0plZjJoYkplZVRTUzB6R0ZoWTFad1JuaG5YZ1pOcy1KX1VIYWFTOHZnaUVDNE9aeHdEYkxxNVFzd2MwclFVb2JlMWxBY0U1ZVVETGIzX1FZSlBYVTlzR0V1M0tLSw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [St Pete Catalyst](https://news.google.com/rss/articles/CBMibEFVX3lxTE15d2MyOU1LV0plZjJoYkplZVRTUzB6R0ZoWTFad1JuaG5YZ1pOcy1KX1VIYWFTOHZnaUVDNE9aeHdEYkxxNVFzd2MwclFVb2JlMWxBY0U1ZVVETGIzX1FZSlBYVTlzR0V1M0tLSw?oc=5)
+
+---
+
+### [A Brain Scan Model Classified ADHD Across Five Dataset Sites](https://news.google.com/rss/articles/CBMijgFBVV95cUxNMC1KNzh2QU51UEpsNWF5X3RqaDFxcXliZXMzWUM3WTByTUxnV243VmdNVmllM1RBQXZvdlg5WFA3MmhOTmZXQVhTSE5taHpSVEVxZXpxMmw0VHRjcnE4cGIweklWcHFWemhKeDFKbTZ5ZzlZMlVrTUVHMDJOc2JsR3p1anoxSDk3eFo0VGtR?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxNMC1KNzh2QU51UEpsNWF5X3RqaDFxcXliZXMzWUM3WTByTUxnV243VmdNVmllM1RBQXZvdlg5WFA3MmhOTmZXQVhTSE5taHpSVEVxZXpxMmw0VHRjcnE4cGIweklWcHFWemhKeDFKbTZ5ZzlZMlVrTUVHMDJOc2JsR3p1anoxSDk3eFo0VGtR?oc=5)
+
+---
+
+### [EEG Study Finds No Clear Accuracy Edge for GraphODE ADHD Classifier](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaWxlbGV4M1ZraHBVX2s1S2N5N3drWGRnbzJ0RXdQbGxCNVVZRkxFd3laVEttQTZUSzhTX3J6cllHNFAxY1dmTE14T1M0cEp0MXpUeWdhRjQwRHRLOFVXdGZwbXFPUEtzUnBITVZuenNfTVgwbTNUalZEN2pEeGk2YUtBNzVRWlZMaHVhbFlQUmlrdUlPeVBR?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaWxlbGV4M1ZraHBVX2s1S2N5N3drWGRnbzJ0RXdQbGxCNVVZRkxFd3laVEttQTZUSzhTX3J6cllHNFAxY1dmTE14T1M0cEp0MXpUeWdhRjQwRHRLOFVXdGZwbXFPUEtzUnBITVZuenNfTVgwbTNUalZEN2pEeGk2YUtBNzVRWlZMaHVhbFlQUmlrdUlPeVBR?oc=5)
+
+---
+
+### [My sons and I have ADHD and autism — here’s how we do Christmas - The Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPclhUcDR2UWNJM05fTm1PeFVZd0VNeW10NHV2SWpqNmw2aHllMjNSYjZ0TFN2by1IQkJfS1lUUThCb0xjN0JENDRPWktLXy04SjQ4cXB3d294VDllQmVPRWppcWpkUFBLWkg5aG9ERU5LbktvbVd1SGRxRU1JWEI5dzdQalpiamY2R0Qzb1VZcERVdHlSZjdaM1JPTDFTTmlhNU0wa3Rreno?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [The Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPclhUcDR2UWNJM05fTm1PeFVZd0VNeW10NHV2SWpqNmw2aHllMjNSYjZ0TFN2by1IQkJfS1lUUThCb0xjN0JENDRPWktLXy04SjQ4cXB3d294VDllQmVPRWppcWpkUFBLWkg5aG9ERU5LbktvbVd1SGRxRU1JWEI5dzdQalpiamY2R0Qzb1VZcERVdHlSZjdaM1JPTDFTTmlhNU0wa3Rreno?oc=5)
+
+---
+
+### [Medication for ADHD and Risk of Psychosis and Mania: A Systematic Review and Meta-Analysis](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVZla2VJYzdPX2VrSTZGaEtvZFZCVGZ6N3VjUTdoN1RaOTFReW9fWkJMMUZFNVgxd3NsOS10NU5iNlZ6Vm9GeUNYSi1HOUV1UW5KcG1RZEUtUjFKTnJhSjY3S1VVYUdHWVJlQlRjc0pXbC14c1VzSDBKMVdPbVRUd3hzY3pkZzJRMnJsZ0hiQS1vZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Psychiatrist.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVZla2VJYzdPX2VrSTZGaEtvZFZCVGZ6N3VjUTdoN1RaOTFReW9fWkJMMUZFNVgxd3NsOS10NU5iNlZ6Vm9GeUNYSi1HOUV1UW5KcG1RZEUtUjFKTnJhSjY3S1VVYUdHWVJlQlRjc0pXbC14c1VzSDBKMVdPbVRUd3hzY3pkZzJRMnJsZ0hiQS1vZw?oc=5)
+
+---
+
+### [Experts, Families Call for Collective Action Against Malnutrition, Address Nutrition Challenges in Autism, ADHD](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbUVsSGhPYm1BTndpRlRiWXI3akxlenBpSU1BaWV5cWFqYzljYmM3dXdSYXhmUGp6dkhaX3VUVzVrcDB2bVRnODRkR053WVdhNEpfU1I1QVJrdTZsQXZEU1NEdEVZbDNNZ0s3dEs5YlpYcGUxN096U29uR0hSc3ZRcUpUdng1dkFEZTJmV2tQNGFYbDFORGFrMTdrZnYwU0JDWWtZWHNhTGdkci1TSmNyQWdUUmJlcEkzU2V5Wm4wbC1pa1MyRkNZdDJEam91N3EwRzRvbEd4eHRZSkU5VUtXOGhn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [THISDAYLIVE](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbUVsSGhPYm1BTndpRlRiWXI3akxlenBpSU1BaWV5cWFqYzljYmM3dXdSYXhmUGp6dkhaX3VUVzVrcDB2bVRnODRkR053WVdhNEpfU1I1QVJrdTZsQXZEU1NEdEVZbDNNZ0s3dEs5YlpYcGUxN096U29uR0hSc3ZRcUpUdng1dkFEZTJmV2tQNGFYbDFORGFrMTdrZnYwU0JDWWtZWHNhTGdkci1TSmNyQWdUUmJlcEkzU2V5Wm4wbC1pa1MyRkNZdDJEam91N3EwRzRvbEd4eHRZSkU5VUtXOGhn?oc=5)
+
+---
+
+### [Experts seek inclusive nutrition support for children with autism, ADHD - The Guardian Nigeria News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVU05QzZxUXJVbnhaVzNfTFRaNGtTMU9YM0t5Wm11eWtfQW1HLXFCTzBndUNJQi13T2JpN3MzZlFwUzhCWlphQmFORkhTbzNKNEZUMjhNVlBZekM2ZjFHTzRPNWE5SWh3UlNiUHpQTUp5bGhsdXJDanQ5SHJSN21hWUhueEJ1Vnkzc3lXWHZaNk5wZ1J1UWQ3UXFKUU1JOEpzcW9ndkdjMzVCSEU?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [The Guardian Nigeria News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVU05QzZxUXJVbnhaVzNfTFRaNGtTMU9YM0t5Wm11eWtfQW1HLXFCTzBndUNJQi13T2JpN3MzZlFwUzhCWlphQmFORkhTbzNKNEZUMjhNVlBZekM2ZjFHTzRPNWE5SWh3UlNiUHpQTUp5bGhsdXJDanQ5SHJSN21hWUhueEJ1Vnkzc3lXWHZaNk5wZ1J1UWQ3UXFKUU1JOEpzcW9ndkdjMzVCSEU?oc=5)
+
+---
 
 ### [Locus Coeruleus Volumes Link to Blood Pressure in Parkinsonism](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRGp1MVlKdElLZkRYdlJiU2FSYnVqTjM4NnJ5aTdkZkhvSkNFRERVZy1CckxuZ0otYUR5U0tsVk9zeS1odXoyanZKb0w2VWJfSU9JNU50N3V1UGhQeE15UWpkeXFFM3phaGoyc2kwYmlpVTRsUmNrWElUSkpPUllVWFZCc0tEVm5ISzVlRXl6ZTM?oc=5)
 
@@ -451,96 +541,6 @@ Source: [The Sun](https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ1AzOUs5W
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [echo live](https://news.google.com/rss/articles/CBMiYEFVX3lxTE12MUhtYjBqZnVyamF4aThIVWdxcnhQUWZtRE9xRGZkNTJMTzREemtESFJYUUZLUTBDdXZUZ3hNLUd1ZjV1Rk1tZ2dILWFxU21IRGtYWnpqeGRzV1AtMFE1bw?oc=5)
-
----
-
-### [Foothills is first in Western Canada to offer a new Parkinson's therapy - Calgary Citizen](https://news.google.com/rss/articles/CBMifEFVX3lxTE93b2hnWWpGR0hmcURPQ2s3Vi1nX0pVWmFvQlVhMnlPbF9WOFFtTklORE9pWVRFdE5jWnY5Z2oxVFlLZERycjFZZ2VhbXZuRmt3NVFxNkJTRGk2RUdvVnRqcGcwVXpMeUZVUFdVT2ZCMDkzT1JjdmVTaVdYdGo?oc=5)
-
-2026-12-17 <span class="news-indication-tag">Parkinson's</span>
-
-<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
-
-Source: [Calgary Citizen](https://news.google.com/rss/articles/CBMifEFVX3lxTE93b2hnWWpGR0hmcURPQ2s3Vi1nX0pVWmFvQlVhMnlPbF9WOFFtTklORE9pWVRFdE5jWnY5Z2oxVFlLZERycjFZZ2VhbXZuRmt3NVFxNkJTRGk2RUdvVnRqcGcwVXpMeUZVUFdVT2ZCMDkzT1JjdmVTaVdYdGo?oc=5)
-
----
-
-### [The popular idea of ‘masked’ autism and ADHD doesn’t add up](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
-
-2026-12-17 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Psyche](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
-
----
-
-### [The popular idea of ‘masked’ autism and ADHD doesn’t add up](https://news.google.com/rss/articles/CBMikgFBVV95cUxOTTFpRkJLYU1Jam13REcyR0NtOENnUkR3NllZSE9ubDVuYVdaUHp3Yy1leERKb0NzRl83MUIxV3JSU2RGcy0yeVdSY2JWd25LcjA3LUwyalFGVVkydzd4anM0SVhwQmpTYzFpcVk4bVdYeEx2bDRvQnVPZFp2Rm5RX3lrc3RYcVhCY3JXTEJxVGFMZw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Psyche](https://news.google.com/rss/articles/CBMikgFBVV95cUxOTTFpRkJLYU1Jam13REcyR0NtOENnUkR3NllZSE9ubDVuYVdaUHp3Yy1leERKb0NzRl83MUIxV3JSU2RGcy0yeVdSY2JWd25LcjA3LUwyalFGVVkydzd4anM0SVhwQmpTYzFpcVk4bVdYeEx2bDRvQnVPZFp2Rm5RX3lrc3RYcVhCY3JXTEJxVGFMZw?oc=5)
-
----
-
-### [Un neurólogo desvela una señal temprana del párkinson que casi nadie detecta y aparece al caminar](https://news.google.com/rss/articles/CBMivgFBVV95cUxOUEtjVTBpOGVSTWFkZEowYjl6WjE4R1RrN1p3RkhxQ1g5YVByVTF3MDU5RDJxNjNNdFVMM1NPcjBQRUp3ZzYtNmtoX2JWb3BqSXhfQWxocGt6N3dmdUZ1SmVvcHVrb0VWMkFpZVVfSlU0SGFrdThScTl4VEdKWnQ3NGQzcTZrSDNraWRvSEg0Tklvb1liQXMzVTNuby1wQzhGbVRKTldVTno5QndFMHA0U3NMU2laSEtmZzJyRXB30gHDAUFVX3lxTE1yQWVCTmRFXzRqSUdZWmNyOU1ldlpJWXZBM3lZRWRUMGpfYm9iRnJjYnZGc2RJc0ZJNEVjQ1Y0NEh4Y0hkNUVsQ3BjWWNSN0xVWURoNE14N2NwWEp4QXR4TzFtMUVYZGZNM05ZZ25XNGNmRGNmQ0pSNDRwdkdNV1lEVG9FMFMyZEdFQjk5LVAzN0hSeUFMNXk4cmp5V3JfYUxGbFFEY20tUE9KMC1nSUdOOVhvbFM1SWpkRUx6VmNubjg4VQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">enfermedad de Parkinson</span>
-
-<span class="news-basis">Link: “enfermedad de Parkinson” → original (approved) indication</span>
-
-Source: [Elplural.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxOUEtjVTBpOGVSTWFkZEowYjl6WjE4R1RrN1p3RkhxQ1g5YVByVTF3MDU5RDJxNjNNdFVMM1NPcjBQRUp3ZzYtNmtoX2JWb3BqSXhfQWxocGt6N3dmdUZ1SmVvcHVrb0VWMkFpZVVfSlU0SGFrdThScTl4VEdKWnQ3NGQzcTZrSDNraWRvSEg0Tklvb1liQXMzVTNuby1wQzhGbVRKTldVTno5QndFMHA0U3NMU2laSEtmZzJyRXB30gHDAUFVX3lxTE1yQWVCTmRFXzRqSUdZWmNyOU1ldlpJWXZBM3lZRWRUMGpfYm9iRnJjYnZGc2RJc0ZJNEVjQ1Y0NEh4Y0hkNUVsQ3BjWWNSN0xVWURoNE14N2NwWEp4QXR4TzFtMUVYZGZNM05ZZ25XNGNmRGNmQ0pSNDRwdkdNV1lEVG9FMFMyZEdFQjk5LVAzN0hSeUFMNXk4cmp5V3JfYUxGbFFEY20tUE9KMC1nSUdOOVhvbFM1SWpkRUx6VmNubjg4VQ?oc=5)
-
----
-
-### [Viral Sim Shows What It’s Really Like Living With ADHD](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMW5Uc21RUGJtb2R6VXc2aFBkZ1BLT3BBSkZlandzY01LeUx1UlF0X0pfLVNDWW56X1lRek83ZHF5M2R5ZU9UTXgzMGxoLXkzUC1tRVFHM085ZmZqckZqYjNxdVFKYXZqRno0YnhkenRmX0xWaERwQVBnSVZ2YlFjQXhBLXJvSGdjQW5n?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Kotaku](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMW5Uc21RUGJtb2R6VXc2aFBkZ1BLT3BBSkZlandzY01LeUx1UlF0X0pfLVNDWW56X1lRek83ZHF5M2R5ZU9UTXgzMGxoLXkzUC1tRVFHM085ZmZqckZqYjNxdVFKYXZqRno0YnhkenRmX0xWaERwQVBnSVZ2YlFjQXhBLXJvSGdjQW5n?oc=5)
-
----
-
-### [Psychologist Cites Parkinson's Study While Discussing Apparent 'Motor Overflow' in Donald Trump G20 Video - International Business Times UK](https://news.google.com/rss/articles/CBMinAFBVV95cUxOY3ZWZFFhazRCUFAtREMtbVc3cm1YcFBIdHpmd19XZFpJT25nQmFjYmZZYS1fZ1piTFE3eW9lN2E3MTNWcTRZUEhzMmdud2tTcDUtdVBSY05mQUJ6RTFGSUJyS3g0OXkyT1lhMjFla0JvRUpQVk9KX19raVVGUFpObjJPZ0h4UHBtUWNMeFU2RUdFclcyQlJrTThQN0s?oc=5)
-
-2026-12-16 <span class="news-indication-tag">Parkinson's</span>
-
-<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
-
-Source: [International Business Times UK](https://news.google.com/rss/articles/CBMinAFBVV95cUxOY3ZWZFFhazRCUFAtREMtbVc3cm1YcFBIdHpmd19XZFpJT25nQmFjYmZZYS1fZ1piTFE3eW9lN2E3MTNWcTRZUEhzMmdud2tTcDUtdVBSY05mQUJ6RTFGSUJyS3g0OXkyT1lhMjFla0JvRUpQVk9KX19raVVGUFpObjJPZ0h4UHBtUWNMeFU2RUdFclcyQlJrTThQN0s?oc=5)
-
----
-
-### [José A. Obeso, neurólogo: “Un signo muy frecuente de la enfermedad de Parkinson, y en el que nadie se fija, es que un brazo deja de balancearse al caminar” - La Vanguardia](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUjVIODNudkllbEMyMDJ5Z3F6LUxRb2R0cFdPX0xXVzY0SGVtQlJCejNIT2tCQ0Y0Tjl0NXZod3NpRk1EUkhxVnRLQTBIZmw3VG9HS25yUEMybllCRS1xNFpsbmRqdGtaTkVYbG16dTMycmlvYXoyLU5oRmZ1UVpzZGlaSU5HWTZBQWhwbzdwTkw5LWc4dDN6RVVMbGFoRGl6RHE1bm5uMlN6dXd0RC12X2pzbVFKYThPN2tZdEZnRkZ5eUR1TFMzUEF2OW9nN3ZrX1BxbG5yVjgwZ1ZYcFdFX2VxSV9FeGF5VWYyNmZ4OE4xZ29QXzRTZVZR0gH_AUFVX3lxTFBuOXBSRzlNSTZTclhIemRvQ3FIbFU4SFNpWE5uRjlqS052YzlRbE9WVUtXdHkzRWhGc21BM2Q3bTBieEh0RGtKYzZBZ3c3anBzOVdRWHNnRUNhOTB3YkZ3OFB1ZFBrc0FIdU56aWpyZ2tBRThuZklBa0pDWTZrTjFWVFk4aTVxTkFRX1dvUHBpS0Z3SmhoRVNpcFMxNEZJM2ZIYzhaZGs4TENsT1dxQldBbzRkVG52WGp1MEhfNmZBazZ4NmlTVExqeG9KZ3JiVU5fdkJpbFAxTVlGU2pZU2RKTDhOSXFVUUZRTHZOZ1dnTVdQc3NCWWc2SXVjSUtBMA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">enfermedad de Parkinson</span>
-
-<span class="news-basis">Link: “enfermedad de Parkinson” → original (approved) indication</span>
-
-Source: [La Vanguardia](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUjVIODNudkllbEMyMDJ5Z3F6LUxRb2R0cFdPX0xXVzY0SGVtQlJCejNIT2tCQ0Y0Tjl0NXZod3NpRk1EUkhxVnRLQTBIZmw3VG9HS25yUEMybllCRS1xNFpsbmRqdGtaTkVYbG16dTMycmlvYXoyLU5oRmZ1UVpzZGlaSU5HWTZBQWhwbzdwTkw5LWc4dDN6RVVMbGFoRGl6RHE1bm5uMlN6dXd0RC12X2pzbVFKYThPN2tZdEZnRkZ5eUR1TFMzUEF2OW9nN3ZrX1BxbG5yVjgwZ1ZYcFdFX2VxSV9FeGF5VWYyNmZ4OE4xZ29QXzRTZVZR0gH_AUFVX3lxTFBuOXBSRzlNSTZTclhIemRvQ3FIbFU4SFNpWE5uRjlqS052YzlRbE9WVUtXdHkzRWhGc21BM2Q3bTBieEh0RGtKYzZBZ3c3anBzOVdRWHNnRUNhOTB3YkZ3OFB1ZFBrc0FIdU56aWpyZ2tBRThuZklBa0pDWTZrTjFWVFk4aTVxTkFRX1dvUHBpS0Z3SmhoRVNpcFMxNEZJM2ZIYzhaZGs4TENsT1dxQldBbzRkVG52WGp1MEhfNmZBazZ4NmlTVExqeG9KZ3JiVU5fdkJpbFAxTVlGU2pZU2RKTDhOSXFVUUZRTHZOZ1dnTVdQc3NCWWc2SXVjSUtBMA?oc=5)
-
----
-
-### [Parkinson's Disease - UF Health](https://news.google.com/rss/articles/CBMickFVX3lxTE5qY3otSnptbWtwX3dZbUtMVE5DQnVhUVNMaXVxdUd3SW50ZVdnTzNxMkpaTzFCLW1vLWVHTHZ4LUJCU0s2bElHOTJ2X2syOTNta25RdFNPWXJHTVJDQWdPYzlfaHZxd2dkQnByMjZnTGdMdw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Parkinson's</span>
-
-<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
-
-Source: [UF Health](https://news.google.com/rss/articles/CBMickFVX3lxTE5qY3otSnptbWtwX3dZbUtMVE5DQnVhUVNMaXVxdUd3SW50ZVdnTzNxMkpaTzFCLW1vLWVHTHZ4LUJCU0s2bElHOTJ2X2syOTNta25RdFNPWXJHTVJDQWdPYzlfaHZxd2dkQnByMjZnTGdMdw?oc=5)
-
----
-
-### [ADHD traits associated with persistent depressive symptoms around childbirth](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVkJBOFFJQzZ0dzJGZm5hdTFvdDlIM2Qyc1RselVzY2ktdUw2TFNpRU9mRV82YUI3Q1Q3MjdMRHMxN1B2SUZRdEhDMm9lVTBpaDdQZ295anFacTNzS3NXMkE4VDJ0NVZ2ZXY1d3pCZmlPd09DeWlhMlNpOW51RGtPRlBrUk1hNk5ZVnNobUFkQy1EMU02UmY2dUZuSFIwcmIwa0pHX3ZMRkd1T091LXlKSy0wN25KeGNsWDQ0dGdTT0V1UQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVkJBOFFJQzZ0dzJGZm5hdTFvdDlIM2Qyc1RselVzY2ktdUw2TFNpRU9mRV82YUI3Q1Q3MjdMRHMxN1B2SUZRdEhDMm9lVTBpaDdQZ295anFacTNzS3NXMkE4VDJ0NVZ2ZXY1d3pCZmlPd09DeWlhMlNpOW51RGtPRlBrUk1hNk5ZVnNobUFkQy1EMU02UmY2dUZuSFIwcmIwa0pHX3ZMRkd1T091LXlKSy0wN25KeGNsWDQ0dGdTT0V1UQ?oc=5)
 
 ---
 

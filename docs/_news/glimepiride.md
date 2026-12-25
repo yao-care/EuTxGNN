@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Glimepiride. 9 predicted indications."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Glimepiride News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Glimepiride with the latest 
 </div>
 
 ## Related News (50)
+
+### [Intermittent Fasting Reversed Diabetes in Mice in Just 5 Weeks](https://news.google.com/rss/articles/CBMilgFBVV95cUxQazBvbEhwRnlSemxvOW1nc1JLS1p3OGNmejB2Uzh5eDBIS1BLalNKNHpnZ2NlUE5SS1F1cnUtczJGaHBVekNLTVk4SXNHR0lKd3k5VGV4UDdqRTlTSHhRai1mejc3RzN3MnpxMG1vMFFoNkZTb1BXX1VnNjA3M09CRXN0MzU5Q2NFWGRwMU93ZHdQdWVSVkE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMilgFBVV95cUxQazBvbEhwRnlSemxvOW1nc1JLS1p3OGNmejB2Uzh5eDBIS1BLalNKNHpnZ2NlUE5SS1F1cnUtczJGaHBVekNLTVk4SXNHR0lKd3k5VGV4UDdqRTlTSHhRai1mejc3RzN3MnpxMG1vMFFoNkZTb1BXX1VnNjA3M09CRXN0MzU5Q2NFWGRwMU93ZHdQdWVSVkE?oc=5)
+
+---
 
 ### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Sanità Informazione](https://news.google.com/rss/articles/CBMisgFBVV95
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQc1VoUEdobGpSV0g4dmhIYkxTcnROMGNPaDRkOURrVVF3QnQxdnMwR01TdVFXVWU4LV8zWEYtcjNnNl9keHFIMlNfVWQ4Y1NJVkkwSkxVMmtfaXJiX0NDTmk5a25PZ19lSkpzbW52OHdUREt5Szg0UEU0amUtRklOTjNJcXhERDRxQ2NnbTN2MTBVbV9uN0hlaHlyQQ?oc=5)
-
----
-
-### [Typ-1-Diabetes: Wie Entzündungsbotenstoffe den Fettstoffwechsel der Betazellen verändern](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcVpyZDRGanpKRDlOQkx3clhqMDJEdTI0ckJ0WnBMRm1Fcko3SEdNN25Vc0I4YlpuWGpYRE11eWhybTlPeHl5SXliOWlZV3cyRTM1c0pTV3ZzTU80d241N3NaVlhIc1V4VWkwcTd1MGpUd2YydjlwOVRGRk1ZSnlwWk51UXdvdWE5RHNaYW0yazJQU2RaZzVMTFdKUE4wbl9tN1BRNk1zaHVoYURHcDJ5WHlKdGlFOC0wQ1BTbjVDOF9GT0t6N2Uw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Journalmed.de](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcVpyZDRGanpKRDlOQkx3clhqMDJEdTI0ckJ0WnBMRm1Fcko3SEdNN25Vc0I4YlpuWGpYRE11eWhybTlPeHl5SXliOWlZV3cyRTM1c0pTV3ZzTU80d241N3NaVlhIc1V4VWkwcTd1MGpUd2YydjlwOVRGRk1ZSnlwWk51UXdvdWE5RHNaYW0yazJQU2RaZzVMTFdKUE4wbl9tN1BRNk1zaHVoYURHcDJ5WHlKdGlFOC0wQ1BTbjVDOF9GT0t6N2Uw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Enfortumab Vedotin. 9 predicted indications."
 permalink: /news/enfortumab-vedotin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-25
 ---
 
 # Enfortumab Vedotin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Enfortumab Vedotin?">
-<strong>Enfortumab Vedotin</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Enfortumab Vedotin</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Enfortumab Vedotin with the 
 
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Survival After First-Line Platinum-Based Chemotherapy With Complete Later-Line Treatment Compared With First-Line Enfortumab Vedotin Plus Pembrolizumab in Advanced Urothelial Carcinoma: A Virtual Cohort Simulation](https://news.google.com/rss/articles/CBMihANBVV95cUxOSlNVYkFNRHYxdVlkNE9uRzZqMkVmT3hZcXhvaWxZaG00M1NxY0tjVndHQTFoV3F1aTBSb0JENUJBMnU1VlVaaUVkQngyMjJsS0UwZ0ZEUFF4WkxJTEhiMmtUTzFuUXlyay1qOENjbm9kRFZfeXNJUU0zdzNkYUZ6eUhFREFIbGFUa2xQZDhyV0R0OTFmQ1lsZTNJbjNDVXQ0M0hCTUJONExuYld2M3RacnkybENZVmdRTnNGM3ZxVGlwMGt0R2dJTjc2dGpGRzBsUERuMHRDbWM4MlBmRzlObTdWMElfN0I0SGs2UTlaejduUHdvLUZJTndqbG1sbUpLQUdFUHcxZU9fRTFkMXVwdkxUdERPajdzWHRXeHlqaWNaYVBocEpFQlI3RHNtc2NPY0FUOEVGN1lmaWtqaHlwMW9aUnNncE9Ya3BWMmNKWWJoa1BHYnp3Q0pNTkRIeE9kQV94VHZoY0hpdGdya1lCT0FRMEU3VFEwQTVoVWNTdTVqRmd6?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Enfortumab Vedotin</span> <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">urothelial carcinoma</span>
+
+<span class="news-basis">Link: “enfortumab vedotin” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihANBVV95cUxOSlNVYkFNRHYxdVlkNE9uRzZqMkVmT3hZcXhvaWxZaG00M1NxY0tjVndHQTFoV3F1aTBSb0JENUJBMnU1VlVaaUVkQngyMjJsS0UwZ0ZEUFF4WkxJTEhiMmtUTzFuUXlyay1qOENjbm9kRFZfeXNJUU0zdzNkYUZ6eUhFREFIbGFUa2xQZDhyV0R0OTFmQ1lsZTNJbjNDVXQ0M0hCTUJONExuYld2M3RacnkybENZVmdRTnNGM3ZxVGlwMGt0R2dJTjc2dGpGRzBsUERuMHRDbWM4MlBmRzlObTdWMElfN0I0SGs2UTlaejduUHdvLUZJTndqbG1sbUpLQUdFUHcxZU9fRTFkMXVwdkxUdERPajdzWHRXeHlqaWNaYVBocEpFQlI3RHNtc2NPY0FUOEVGN1lmaWtqaHlwMW9aUnNncE9Ya3BWMmNKWWJoa1BHYnp3Q0pNTkRIeE9kQV94VHZoY0hpdGdya1lCT0FRMEU3VFEwQTVoVWNTdTVqRmd6?oc=5)
+
+---
 
 ### [Niklas Klümper: Sac-TMT and Enfortumab Vedotin Target Complementary Pathways in Urothelial Cancer](https://news.google.com/rss/articles/CBMieEFVX3lxTE1hdzhrQV8zLVQ0THZ1TE56T2FBcXlpT3VQVDdxUF9reVZfYzRyaVlMUGpoaUtfY3RVRkV6SG1tZHhBd3hBdUc5TGVRb0VQOGtwX0NMT19meGNuV3VURzNpXzBhSVpGWmZ6bzl5alNnZ0hXUWZyM2xwNg?oc=5)
 

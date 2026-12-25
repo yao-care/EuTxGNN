@@ -3,9 +3,9 @@ layout: default
 title: "ADHD (attention deficit-hyperactivity disorder) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about ADHD (attention deficit-hyperactivity disorder). 46 articles, 3 related drugs."
+description: "Health news about ADHD (attention deficit-hyperactivity disorder). 50 articles, 3 related drugs."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # ADHD (attention deficit-hyperactivity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>46 news articles</strong> and 3 related drugs.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>50 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,79 @@ This page brings together the latest health news about “ADHD” and lists the 
 </ul>
 </div>
 
-## Related News (46)
+## Related News (50)
+
+### [Jessica McCabe makes 'How to ADHD' with the help of these digital organization tools](https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RPQXJYT0pMeWFDY0VvQkZzbjdQaWlBRTdoQnBoeEFDR2RsMWtZRHQyS3M0ZTJYNzBCdUtMN3BjbUdIVjhMSTh2U2tTUG9UcWZaeFhXdU5Xb3FkX3VxaWI3RTN6YUQ4SzhBVUhVRUZrUDdFa1J6WjNzVzNPdWEyQUljNA?oc=5)
+
+2026-12-25
+
+Source: [Mashable](https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RPQXJYT0pMeWFDY0VvQkZzbjdQaWlBRTdoQnBoeEFDR2RsMWtZRHQyS3M0ZTJYNzBCdUtMN3BjbUdIVjhMSTh2U2tTUG9UcWZaeFhXdU5Xb3FkX3VxaWI3RTN6YUQ4SzhBVUhVRUZrUDdFa1J6WjNzVzNPdWEyQUljNA?oc=5)
+
+---
+
+### [Can a weekend workshop ease ADHD relationship strain? A new clinical trial suggests it takes more](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVVpSZUM5MUh6SjZ2YWJOS1ZUdndPRno3YUZqUnk4UWMyX0IxeVUxb0J3M0hJUlZLQUFRM0hjWFNtbTdScHZkcUMzaDdSRjliSXVHd3U4NlBFOC1RVXNtZE5VaTlBekJRYlZyck9ENkk4TjlCTHZYVmNyTjR5MVpqSVQ4QVJtN2lvUFRjUkd3TG9EODdYS1VjYkF0Wkp5cVFrQ1NLMmJYbjl5S2xaenBRMnlENjZMaHVGd0UzOWtR?oc=5)
+
+2026-12-24
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVVpSZUM5MUh6SjZ2YWJOS1ZUdndPRno3YUZqUnk4UWMyX0IxeVUxb0J3M0hJUlZLQUFRM0hjWFNtbTdScHZkcUMzaDdSRjliSXVHd3U4NlBFOC1RVXNtZE5VaTlBekJRYlZyck9ENkk4TjlCTHZYVmNyTjR5MVpqSVQ4QVJtN2lvUFRjUkd3TG9EODdYS1VjYkF0Wkp5cVFrQ1NLMmJYbjl5S2xaenBRMnlENjZMaHVGd0UzOWtR?oc=5)
+
+---
+
+### [ADHD Movie Night: Pendulum - St Pete Catalyst](https://news.google.com/rss/articles/CBMibEFVX3lxTE15d2MyOU1LV0plZjJoYkplZVRTUzB6R0ZoWTFad1JuaG5YZ1pOcy1KX1VIYWFTOHZnaUVDNE9aeHdEYkxxNVFzd2MwclFVb2JlMWxBY0U1ZVVETGIzX1FZSlBYVTlzR0V1M0tLSw?oc=5)
+
+2026-12-24
+
+Source: [St Pete Catalyst](https://news.google.com/rss/articles/CBMibEFVX3lxTE15d2MyOU1LV0plZjJoYkplZVRTUzB6R0ZoWTFad1JuaG5YZ1pOcy1KX1VIYWFTOHZnaUVDNE9aeHdEYkxxNVFzd2MwclFVb2JlMWxBY0U1ZVVETGIzX1FZSlBYVTlzR0V1M0tLSw?oc=5)
+
+---
+
+### [A Brain Scan Model Classified ADHD Across Five Dataset Sites](https://news.google.com/rss/articles/CBMijgFBVV95cUxNMC1KNzh2QU51UEpsNWF5X3RqaDFxcXliZXMzWUM3WTByTUxnV243VmdNVmllM1RBQXZvdlg5WFA3MmhOTmZXQVhTSE5taHpSVEVxZXpxMmw0VHRjcnE4cGIweklWcHFWemhKeDFKbTZ5ZzlZMlVrTUVHMDJOc2JsR3p1anoxSDk3eFo0VGtR?oc=5)
+
+2026-12-24
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxNMC1KNzh2QU51UEpsNWF5X3RqaDFxcXliZXMzWUM3WTByTUxnV243VmdNVmllM1RBQXZvdlg5WFA3MmhOTmZXQVhTSE5taHpSVEVxZXpxMmw0VHRjcnE4cGIweklWcHFWemhKeDFKbTZ5ZzlZMlVrTUVHMDJOc2JsR3p1anoxSDk3eFo0VGtR?oc=5)
+
+---
+
+### [EEG Study Finds No Clear Accuracy Edge for GraphODE ADHD Classifier](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaWxlbGV4M1ZraHBVX2s1S2N5N3drWGRnbzJ0RXdQbGxCNVVZRkxFd3laVEttQTZUSzhTX3J6cllHNFAxY1dmTE14T1M0cEp0MXpUeWdhRjQwRHRLOFVXdGZwbXFPUEtzUnBITVZuenNfTVgwbTNUalZEN2pEeGk2YUtBNzVRWlZMaHVhbFlQUmlrdUlPeVBR?oc=5)
+
+2026-12-24
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaWxlbGV4M1ZraHBVX2s1S2N5N3drWGRnbzJ0RXdQbGxCNVVZRkxFd3laVEttQTZUSzhTX3J6cllHNFAxY1dmTE14T1M0cEp0MXpUeWdhRjQwRHRLOFVXdGZwbXFPUEtzUnBITVZuenNfTVgwbTNUalZEN2pEeGk2YUtBNzVRWlZMaHVhbFlQUmlrdUlPeVBR?oc=5)
+
+---
+
+### [My sons and I have ADHD and autism — here’s how we do Christmas - The Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPclhUcDR2UWNJM05fTm1PeFVZd0VNeW10NHV2SWpqNmw2aHllMjNSYjZ0TFN2by1IQkJfS1lUUThCb0xjN0JENDRPWktLXy04SjQ4cXB3d294VDllQmVPRWppcWpkUFBLWkg5aG9ERU5LbktvbVd1SGRxRU1JWEI5dzdQalpiamY2R0Qzb1VZcERVdHlSZjdaM1JPTDFTTmlhNU0wa3Rreno?oc=5)
+
+2026-12-24
+
+Source: [The Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPclhUcDR2UWNJM05fTm1PeFVZd0VNeW10NHV2SWpqNmw2aHllMjNSYjZ0TFN2by1IQkJfS1lUUThCb0xjN0JENDRPWktLXy04SjQ4cXB3d294VDllQmVPRWppcWpkUFBLWkg5aG9ERU5LbktvbVd1SGRxRU1JWEI5dzdQalpiamY2R0Qzb1VZcERVdHlSZjdaM1JPTDFTTmlhNU0wa3Rreno?oc=5)
+
+---
+
+### [Medication for ADHD and Risk of Psychosis and Mania: A Systematic Review and Meta-Analysis](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVZla2VJYzdPX2VrSTZGaEtvZFZCVGZ6N3VjUTdoN1RaOTFReW9fWkJMMUZFNVgxd3NsOS10NU5iNlZ6Vm9GeUNYSi1HOUV1UW5KcG1RZEUtUjFKTnJhSjY3S1VVYUdHWVJlQlRjc0pXbC14c1VzSDBKMVdPbVRUd3hzY3pkZzJRMnJsZ0hiQS1vZw?oc=5)
+
+2026-12-24
+
+Source: [Psychiatrist.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVZla2VJYzdPX2VrSTZGaEtvZFZCVGZ6N3VjUTdoN1RaOTFReW9fWkJMMUZFNVgxd3NsOS10NU5iNlZ6Vm9GeUNYSi1HOUV1UW5KcG1RZEUtUjFKTnJhSjY3S1VVYUdHWVJlQlRjc0pXbC14c1VzSDBKMVdPbVRUd3hzY3pkZzJRMnJsZ0hiQS1vZw?oc=5)
+
+---
+
+### [Experts, Families Call for Collective Action Against Malnutrition, Address Nutrition Challenges in Autism, ADHD](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbUVsSGhPYm1BTndpRlRiWXI3akxlenBpSU1BaWV5cWFqYzljYmM3dXdSYXhmUGp6dkhaX3VUVzVrcDB2bVRnODRkR053WVdhNEpfU1I1QVJrdTZsQXZEU1NEdEVZbDNNZ0s3dEs5YlpYcGUxN096U29uR0hSc3ZRcUpUdng1dkFEZTJmV2tQNGFYbDFORGFrMTdrZnYwU0JDWWtZWHNhTGdkci1TSmNyQWdUUmJlcEkzU2V5Wm4wbC1pa1MyRkNZdDJEam91N3EwRzRvbEd4eHRZSkU5VUtXOGhn?oc=5)
+
+2026-12-24
+
+Source: [THISDAYLIVE](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbUVsSGhPYm1BTndpRlRiWXI3akxlenBpSU1BaWV5cWFqYzljYmM3dXdSYXhmUGp6dkhaX3VUVzVrcDB2bVRnODRkR053WVdhNEpfU1I1QVJrdTZsQXZEU1NEdEVZbDNNZ0s3dEs5YlpYcGUxN096U29uR0hSc3ZRcUpUdng1dkFEZTJmV2tQNGFYbDFORGFrMTdrZnYwU0JDWWtZWHNhTGdkci1TSmNyQWdUUmJlcEkzU2V5Wm4wbC1pa1MyRkNZdDJEam91N3EwRzRvbEd4eHRZSkU5VUtXOGhn?oc=5)
+
+---
+
+### [Experts seek inclusive nutrition support for children with autism, ADHD - The Guardian Nigeria News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVU05QzZxUXJVbnhaVzNfTFRaNGtTMU9YM0t5Wm11eWtfQW1HLXFCTzBndUNJQi13T2JpN3MzZlFwUzhCWlphQmFORkhTbzNKNEZUMjhNVlBZekM2ZjFHTzRPNWE5SWh3UlNiUHpQTUp5bGhsdXJDanQ5SHJSN21hWUhueEJ1Vnkzc3lXWHZaNk5wZ1J1UWQ3UXFKUU1JOEpzcW9ndkdjMzVCSEU?oc=5)
+
+2026-12-24
+
+Source: [The Guardian Nigeria News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVU05QzZxUXJVbnhaVzNfTFRaNGtTMU9YM0t5Wm11eWtfQW1HLXFCTzBndUNJQi13T2JpN3MzZlFwUzhCWlphQmFORkhTbzNKNEZUMjhNVlBZekM2ZjFHTzRPNWE5SWh3UlNiUHpQTUp5bGhsdXJDanQ5SHJSN21hWUhueEJ1Vnkzc3lXWHZaNk5wZ1J1UWQ3UXFKUU1JOEpzcW9ndkdjMzVCSEU?oc=5)
+
+---
 
 ### [The Self-Diagnosis Trap: Why Everyone On Social Media Thinks They Have ADHD](https://news.google.com/rss/articles/CBMixgFBVV95cUxPSGF6NDBqcGtqMFBBa3YxUDhLc2xkUC1fMUdPZnhnanVqVnhQcG1EdldERkc4X2laZ21mZnhTUnppX2F6T1VTcFNFQ2ljR2drZTFIU2tEcE5ETGs2QjF5YUtqaXdIbks4Y29wVEsyUldwVkZLN05CSjNnNTZRa3hhOGJOVTZ6QlFja0xROFg2akVXLVZJeEFtanJDZkR6S1E4WnN0SzZNaE9NUG5ZTUVyTTNna2tWQTZZTnIwUmNTc1dmQzlmZEHSAcwBQVVfeXFMUFdVUTI2bGF3eVdsRUVVdkNYajRsU1BWYVNlbmJQUktWUUhFOFJ3VGZWYlBGODVYLTZKcDJHVzFpX2VaM2doN0hhWmVscTJpLWJ1TUxXTE04T1R1WC1oSzA3THBGX3Z5WTNQdDRvd1JHRlQwVkkwc0FQaXhiUmZlQldFZmN5RjdXZHdYNGZWS3l2OWFhSnlZVE1pcWVUVkV0Ml9NQnBGSnl1Vm9jSkNMNkxaeEpyNnVJNFRLaEpJWk84SjFlNlYxOW9QYnZR?oc=5)
 
@@ -359,46 +431,6 @@ Source: [The Sun](https://news.google.com/rss/articles/CBMihAFBVV95cUxQbm1WVjZhW
 2026-12-04
 
 Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE05azlXT0ZIRlhtbDdPMTVaYmdnQ1c0ckI4bkFGRFczN1kwWXNJWjk2bnFSUVVvZ0ZnbDBmRk85NmZYZWJqLXZjQmNoQkkwbHJBYTNr?oc=5) · [People.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNemJ0VDhrUzJ0cFNLSXQ4bUY3Qmx2eGZhM2VvMWx3ODctRXVKYmJJeXdXdUgwN29WTHZjVWlrb1RPVk5OeEZQZzJMREpKc1V3MmtNQUVqNVN4X09fTFh0WC0tRXlLU2gtaVBXeWhzQWJvVHhwTFdJRkdheUtEYzk4Y0ZNMFRNTS1zSnVfd01HZkRndkpRUkZfLVBZLVZYNzg4bGNMaVlna0d5VDg?oc=5)
-
----
-
-### [Live Webinar January 13: Female Hormones and ADHD: The Impact on Brain and Body](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uOVVPekZxYjF3Y2U3aTJaYWJEdzlWeEhpMU9wVEdJUnRGcXBBaERTTDQtMHdfUllPRlFCLW9xWEFCZXJDeTBIbFY4dDVIM2ZnRVNSbFhsRnYzQ3hrVHZfU2dYZjNuRkZm?oc=5)
-
-2026-12-04
-
-Source: [ADDitude](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uOVVPekZxYjF3Y2U3aTJaYWJEdzlWeEhpMU9wVEdJUnRGcXBBaERTTDQtMHdfUllPRlFCLW9xWEFCZXJDeTBIbFY4dDVIM2ZnRVNSbFhsRnYzQ3hrVHZfU2dYZjNuRkZm?oc=5)
-
----
-
-### [Undiagnosed ADHD may lead to illicit drug use - Experts - Sinar Daily](https://news.google.com/rss/articles/CBMisAFBVV95cUxPQW1oR01ySDdXYW1qY0ROQnpZZGYyZnF0OTdjbVViY0F5aWZpTUIxSHE5UXZUa1Rsc0FUa0pKT0VaYjBnd2VlMVJLb3A4LW9yWlBTMXZmQWEzMXZpaDZxajMwRU5LZExqQzRFZi1pckhhRGRYTmdoUV9uWGZDTTgtemk2bGNoWmp4UFZWM2hnY0xqTWRJOFhrbXktbXdPX0VjZDc4TEw1S1hLSlFUclI4ZQ?oc=5)
-
-2026-12-04
-
-Source: [Sinar Daily](https://news.google.com/rss/articles/CBMisAFBVV95cUxPQW1oR01ySDdXYW1qY0ROQnpZZGYyZnF0OTdjbVViY0F5aWZpTUIxSHE5UXZUa1Rsc0FUa0pKT0VaYjBnd2VlMVJLb3A4LW9yWlBTMXZmQWEzMXZpaDZxajMwRU5LZExqQzRFZi1pckhhRGRYTmdoUV9uWGZDTTgtemk2bGNoWmp4UFZWM2hnY0xqTWRJOFhrbXktbXdPX0VjZDc4TEw1S1hLSlFUclI4ZQ?oc=5)
-
----
-
-### [ADHD drugs in pregnancy not linked to neurodevelopmental disorders in children, Nordic study finds - Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbElfOHFDYl91RnpnT2tqUmNielpXbWQwblM3Wmt6ZzNwR2g4eGJTQnc1Ym0yM3ZncFZORWlhckRSckcyUU9tZTF6ZEJiZ3RsaHRqS0dvdlNHOUtNelVXeHc3Yk91N0JiR285a0FmOVV1NGMzN0I3bkZwQWZtWklYd2pRSE50LXNEb3ppSVFuRHN3OVNucE0xWU5OLWdPUjVtRXc2RzV0ZDlYZGRyT2ctaFIydXJQcWtEWDFiOWJNWnMzcTZrT1k5RjNkWGNwUk1ZdE9jNll1OFFqOVFyMVE?oc=5)
-
-2026-12-04
-
-Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbElfOHFDYl91RnpnT2tqUmNielpXbWQwblM3Wmt6ZzNwR2g4eGJTQnc1Ym0yM3ZncFZORWlhckRSckcyUU9tZTF6ZEJiZ3RsaHRqS0dvdlNHOUtNelVXeHc3Yk91N0JiR285a0FmOVV1NGMzN0I3bkZwQWZtWklYd2pRSE50LXNEb3ppSVFuRHN3OVNucE0xWU5OLWdPUjVtRXc2RzV0ZDlYZGRyT2ctaFIydXJQcWtEWDFiOWJNWnMzcTZrT1k5RjNkWGNwUk1ZdE9jNll1OFFqOVFyMVE?oc=5)
-
----
-
-### [A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvT1FOQmo4SjREMzdZSnF0eGlhbnBhNlJZQ3VtNVdMX0lReUlfQmtydnBUczNqMk0yd3MwZE84bFg0N28zZmRGS0hva0s2VC1INGFIMlBUTjJtQU0?oc=5)
-
-2026-11-28
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvT1FOQmo4SjREMzdZSnF0eGlhbnBhNlJZQ3VtNVdMX0lReUlfQmtydnBUczNqMk0yd3MwZE84bFg0N28zZmRGS0hva0s2VC1INGFIMlBUTjJtQU0?oc=5)
-
----
-
-### [A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GNTFubERSZWNUbjRSRFBtemtGWlotekZDb1hFN3V5X1RNYTZDd2FESTgweFBNY1dnZmotVE5sM1FONFVKcTNJeFB6SlJwQjhmVGhUd2djX1A4S0xraWc?oc=5)
-
-2026-11-28
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GNTFubERSZWNUbjRSRFBtemtGWlotekZDb1hFN3V5X1RNYTZDd2FESTgweFBNY1dnZmotVE5sM1FONFVKcTNJeFB6SlJwQjhmVGhUd2djX1A4S0xraWc?oc=5)
 
 ---
 

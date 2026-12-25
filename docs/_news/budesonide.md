@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Budesonide. 10 predicted indications."
 permalink: /news/budesonide/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Budesonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Budesonide?">
-<strong>Budesonide</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
+<strong>Budesonide</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <li class="indication-matched">atopic eczema<span class="indication-tag">📰 atopic dermatitis</span></li>
 <li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
 <li>dermatitis, atopic</li>
-<li>polyp of vocal cord</li>
+<li class="indication-matched">polyp of vocal cord<span class="indication-tag">📰 vocal cord polyp</span></li>
 <li>polyp of middle ear</li>
 <li>epulis</li>
 <li class="indication-matched">fibroepithelial polyp<span class="indication-tag">📰 skin tag</span></li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
 
 ### ["Thought it was a skin tag": Nick Ferrari reveals how a routine This Morning visit led to his skin cancer diagnosis - Soap Central](https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1I1T0NUSVhzYzY3UjBFQ1BaaWoxdUlQSHVKUUFmTWNYM0NGenFIdGJOeGxOUW1HYUZaWGtRQnZpTndwT0JETk4xNGY1WUEyRUtuOGVwbXNVcjJ1c05saVFRTS0xeldGankzazFNNzJBc0F4R0ktYWRuT3R6MFpUbGMwOG1KVnBVZ0ZSWWpVUGhWYUxYNENhYVAzSzlSbWFkMzZGYmZCNWU3TmJ5VENzc2ZiRHp0UGF5T3lGNUgza3A1aVpGTHplemFrU2k?oc=5)
 
@@ -71,6 +71,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPV
 <span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
 
 Source: [Her World Singapore](https://news.google.com/rss/articles/CBMisgFBVV95cUxNb2RGMUV1NTJUNUFvSjZQOS1TLWVNVVY4Z3lYUHBxZlRmU01VQUJ0QjgtN3pGc2RJZl93bEExeVV4MlF0b01HNWtMSlozWXZOU1Bmb3ZHdlB6Ry1ldGt1Tjg3NEdMVTFEcEktRElaRmd2NjhCN1ZRVlJIZDBZRHhFQUNWNzFFTnJmVU14X2ZuMEpXVEQyR2x6RllieUpqR2laZ29vSVpaeDFvSWxBWEZkMlRB?oc=5)
+
+---
+
+### [Mika Nakashima Pauses Singing Activities After Vocal Cord Polyp Diagnosis, Hopes to Return for Upcoming Festival - 玩具人 TOY PEOPLE](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaRjAyaW1rd1poOS03c1hzT1BxNWVJNTVFeFdreWZKWXFac0lUbXpwNDE0RXhVLUNOQVBXZExRS0xjeHNoTmpHczFPTGszMWps?oc=5)
+
+2026-12-22 <span class="news-indication-tag">vocal cord polyp</span>
+
+<span class="news-basis">Link: “vocal cord polyp” → predicted indication “polyp of vocal cord” (L5)</span>
+
+Source: [玩具人 TOY PEOPLE](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaRjAyaW1rd1poOS03c1hzT1BxNWVJNTVFeFdreWZKWXFac0lUbXpwNDE0RXhVLUNOQVBXZExRS0xjeHNoTmpHczFPTGszMWps?oc=5)
 
 ---
 

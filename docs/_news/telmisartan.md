@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Telmisartan. 9 predicted indications."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Telmisartan News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 </div>
 
 ## Related News (50)
+
+### [Atorvastatin users told ‘stop’ if they have 1 ‘dangerous’ side effect - The Mirror](https://news.google.com/rss/articles/CBMiggFBVV95cUxPaGIxNzN5UFZKekZMWTdKMmM4NDVGQ1ZlVm1ZY2hob0ViRnBpYl8zeXVLaEIwSnVPdFVSTVVqNE1wVlk0R0UtUkRwVFVhMG5DcnVXRE5fblZ4djVtdWVLQjJNUzJXMFlteHJiMTI2UnZEMTFPT0hPOFByMFFyNlBiNkpB0gGHAUFVX3lxTE53czViNDBjTmF5cXRMbGZfZGZZeDYtSFJOVGxtQzg3aldnT3pQNkp2My1ZNjY3bmloaDhvRGdEUEdZSnFXVlYyTWo3REFQTXpvMndGUy1JYkx6aW9sMmJGTTNTczZhUnZ0YXJnQ1YyMDhGcGd4alZzd2VGSHB3MUUxSGs2ZzlGbw?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMiggFBVV95cUxPaGIxNzN5UFZKekZMWTdKMmM4NDVGQ1ZlVm1ZY2hob0ViRnBpYl8zeXVLaEIwSnVPdFVSTVVqNE1wVlk0R0UtUkRwVFVhMG5DcnVXRE5fblZ4djVtdWVLQjJNUzJXMFlteHJiMTI2UnZEMTFPT0hPOFByMFFyNlBiNkpB0gGHAUFVX3lxTE53czViNDBjTmF5cXRMbGZfZGZZeDYtSFJOVGxtQzg3aldnT3pQNkp2My1ZNjY3bmloaDhvRGdEUEdZSnFXVlYyTWo3REFQTXpvMndGUy1JYkx6aW9sMmJGTTNTczZhUnZ0YXJnQ1YyMDhGcGd4alZzd2VGSHB3MUUxSGs2ZzlGbw?oc=5)
+
+---
 
 ### [Brain Bleed Reported Among Some Eliquis Patients - Top Class Actions](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY3JTYWZDcDlLNjNjaE5VZUFiOS15Q280ZUdManhmb0l5MlAzTTBidU5DWHQ4WjRDcE5TQ3c1MkNjeHhSQ1FzZHNEUmNaTWliNmRES2RIaFA1UlVhRmZnb0hqMkpBSnB1OEM0QzFpQ1hjMldReEhHMGM2RGNZamxRUEM0NE91WkZxYTcwRU40c2J1WWd6VlV6Rk1mVmExMUtQWGlXUmppTEc?oc=5)
 
@@ -544,16 +554,6 @@ Source: [NeedToKnow.co.uk](https://news.google.com/rss/articles/CBMiggFBVV95cUxN
 <span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [The Statesman](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdktHMXVtMnI5Y2FERDJuYXppS2lyYkszYUJldGVBWHk4U1pOSW9vZGUzcXV1VjNZa01TOEtFeXNSZ3UtZFctb3F4aEVoamM2R0lBdFVab0x5dFlzZXNLakh3QU54UUNUa2NuT3R4Z1RQSWFFWlVXRm5qYXE2aEYtb0xKbnpuYTkxaUg4RlBTNlQtRjJnOFAxbjBxdlNIOENkdTdSb0JoRlFzQ1RxaW1LNmY1WmJWYUtvR3R3dFVMWnExUnVuWG1sdlo4OHRhc09jOGZ1dmFFX2MyX1pRYklnZF85LWoxdXRhaWt3dGE0RlFQaDJXNFdOQ1d30gH_AUFVX3lxTFBkVGRjY05vbExOOHF0aU53c0hUbGZiUktnQlpqV1FRZ1FmWHlWSUVSZ0pBTXZacngyUkxycVJkRmtHRHl0WHVZM0FjejQ2VFBhMG11NW42THlnRkg1YnBCMVFMUG5aYUg4UlJXUm1ZeE9VcGFXMGdwR3c0RzZ0Yjg1SXBFNml4eExTYXFxRHlxbFZqYlhHZUptZFpSeVVwSm42RVlYUGRlNmo3OVVrRlh2eWFqZEg2QXBhU0dueGNhVGotNlYyeWlQeGhjX1BRRElWZnd1QlBXbHRiMlkzQ0FIdkxmc1ZiYkdrZl9lcjd5ei1SQ1JNZ1FQeEV3VVRHNA?oc=5)
-
----
-
-### [High blood pressure rewires the immune system to drive heart disease](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
-
-2026-12-09 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
 
 ---
 

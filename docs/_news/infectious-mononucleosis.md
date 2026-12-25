@@ -3,9 +3,9 @@ layout: default
 title: "mono (infectious mononucleosis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about mono (infectious mononucleosis). 37 articles, 1 related drugs."
+description: "Health news about mono (infectious mononucleosis). 38 articles, 1 related drugs."
 permalink: /news/infectious-mononucleosis/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # mono (infectious mononucleosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about mono (infectious mononucleosis)?">
-<strong>mono (infectious mononucleosis)</strong> currently has <strong>37 news articles</strong> and 1 related drugs.
+<strong>mono (infectious mononucleosis)</strong> currently has <strong>38 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “mono” and lists the 
 </ul>
 </div>
 
-## Related News (37)
+## Related News (38)
+
+### [Brasil: São Paulo concentra la mayor demanda de vacunas contra la viruela del mono antes del Carnaval](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdmVlSkNHX0NhMUYxSWQ5eGY3RkdZeXV0LVp0eTZMVTZrX0dlcXJiNmY3eXFzdURkSEV3Y2JsMDFON2p1R0NtQzVJVlFmaGxucUxZb1F3bkxDZGQzNVk5ZlhhN1lVcERZcUttWnlkWUNyQlVKaGRkWnY4TG5leHYyM0hiNDUyRTRUalE1MzBkX1IzZ3h0cjNHSlozaUNNcm45ajdYam1VbXFRaFM1eHJoQlZfbFNxSUlUNE43cUhNd3VySGhLMVZmZTNvaUUyR2lmNFl0SU5RcHR2S0dwYWRaTkpwMlp3V1hpdFZmdXpNelPSAYsCQVVfeXFMUGtMV3FqZHBPMHFaam93SE1PUEEtMWFKOFR2dXA4TXl1SFpYRDdKMVVBN3Nza213RGNUR1JHaWtFRDdVYmpfUHlzLUxhT3B0THVfeHlnNVZPUmtfdm9wZEhSclYweWpLbjhpRHdoYkRlTzByZUxBMWIxZHk3TmZRRktYVDF4dy1BWnFDV2NSbE5oeHMwUXFyakVVcHc0blFsMzZVQ1E4ZGhzaFNQWW1LU3N3bm92VUVxY2lDbTlTQ3NKa2h5WWZaNmJUVU5kaV9JTkZ3ZkVvUHFiRHV1emhBTU45TzY5Q2lVSWNiVEs4VkNySGlKb19US25rLXdyYkdoaS00YTFCNjVUUG84?oc=5)
+
+2026-12-24
+
+Source: [Infobae](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdmVlSkNHX0NhMUYxSWQ5eGY3RkdZeXV0LVp0eTZMVTZrX0dlcXJiNmY3eXFzdURkSEV3Y2JsMDFON2p1R0NtQzVJVlFmaGxucUxZb1F3bkxDZGQzNVk5ZlhhN1lVcERZcUttWnlkWUNyQlVKaGRkWnY4TG5leHYyM0hiNDUyRTRUalE1MzBkX1IzZ3h0cjNHSlozaUNNcm45ajdYam1VbXFRaFM1eHJoQlZfbFNxSUlUNE43cUhNd3VySGhLMVZmZTNvaUUyR2lmNFl0SU5RcHR2S0dwYWRaTkpwMlp3V1hpdFZmdXpNelPSAYsCQVVfeXFMUGtMV3FqZHBPMHFaam93SE1PUEEtMWFKOFR2dXA4TXl1SFpYRDdKMVVBN3Nza213RGNUR1JHaWtFRDdVYmpfUHlzLUxhT3B0THVfeHlnNVZPUmtfdm9wZEhSclYweWpLbjhpRHdoYkRlTzByZUxBMWIxZHk3TmZRRktYVDF4dy1BWnFDV2NSbE5oeHMwUXFyakVVcHc0blFsMzZVQ1E4ZGhzaFNQWW1LU3N3bm92VUVxY2lDbTlTQ3NKa2h5WWZaNmJUVU5kaV9JTkZ3ZkVvUHFiRHV1emhBTU45TzY5Q2lVSWNiVEs4VkNySGlKb19US25rLXdyYkdoaS00YTFCNjVUUG84?oc=5)
+
+---
 
 ### [Monteray "Mono Ray" Patrick Obituary (2026) - Pontiac, MI - Lawrence E. Moon Funeral Home - Pontiac - Legacy | Obituary](https://news.google.com/rss/articles/CBMihgFBVV95cUxOTEt3aHRYS3Z6MGQ3YWZhMm1pajJHR013WEQ0NGRHMEtzaHdkU1JrM25QdlFLNVZEbmpxSDRFaG5mTmdmMDV0QzFJdGo0WDM5b0haZEd2VEJHdmR6WXhnTHZobkhkalBoTk4zOG9KbmFzN3dudzIwa1FNVGw5TnI3b2d2MU1EQQ?oc=5)
 

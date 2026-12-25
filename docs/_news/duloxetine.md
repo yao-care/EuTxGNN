@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Duloxetine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Intermittent Fasting Reversed Diabetes in Mice in Just 5 Weeks](https://news.google.com/rss/articles/CBMilgFBVV95cUxQazBvbEhwRnlSemxvOW1nc1JLS1p3OGNmejB2Uzh5eDBIS1BLalNKNHpnZ2NlUE5SS1F1cnUtczJGaHBVekNLTVk4SXNHR0lKd3k5VGV4UDdqRTlTSHhRai1mejc3RzN3MnpxMG1vMFFoNkZTb1BXX1VnNjA3M09CRXN0MzU5Q2NFWGRwMU93ZHdQdWVSVkE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMilgFBVV95cUxQazBvbEhwRnlSemxvOW1nc1JLS1p3OGNmejB2Uzh5eDBIS1BLalNKNHpnZ2NlUE5SS1F1cnUtczJGaHBVekNLTVk4SXNHR0lKd3k5VGV4UDdqRTlTSHhRai1mejc3RzN3MnpxMG1vMFFoNkZTb1BXX1VnNjA3M09CRXN0MzU5Q2NFWGRwMU93ZHdQdWVSVkE?oc=5)
+
+---
 
 ### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Lauterbacher Anzeiger](https://news.google.com/rss/articles/CBMiygFBVV9
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiswFBVV95cUxNR29zbmhDNkhZUE1FaE94ZFJqZDZXMEJBT0hLWFdOeHhSLTJlVnVMM1huaUYxOS1pRmMyV3VfTmcxQ2toUGZyQXJnR01pYlAtWl9NRWRUUFBNNkphTHNld0hodnhLS1hqdkM4aklIUzFKeW42cy16a2ZzMnFRZHpoN2lMS0NmMXVmZVoydDNuNnJfVHNvankxRWlHeWd0ZUpPMjRSQ2NqdFZ6X3NZYXZVd2V4OA?oc=5)
-
----
-
-### [Nierenfunktion sagt Risiko des Herztodes vorher](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMEpFZHpMU0Uza0E4ZXZLVWx5V3oxWE5QMzBzcEt2aXRUYmd1ejlHVmpGbUdCalNQNlVaNE1PdG93NWR1SDdpbVJGTHRub2xZb0k1R0V5aG53MXh1WkhCYTV5ckV0RVNKWFpUZjB0ZEx0b3FGYU1SU3JkbVRrd0R0dWNZakFsVEkwRkgwMA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [pressetext](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMEpFZHpMU0Uza0E4ZXZLVWx5V3oxWE5QMzBzcEt2aXRUYmd1ejlHVmpGbUdCalNQNlVaNE1PdG93NWR1SDdpbVJGTHRub2xZb0k1R0V5aG53MXh1WkhCYTV5ckV0RVNKWFpUZjB0ZEx0b3FGYU1SU3JkbVRrd0R0dWNZakFsVEkwRkgwMA?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Schlaganfall (stroke) News"
+title: "ictus (stroke) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Schlaganfall (stroke). 50 articles, 1 related drugs."
+description: "Health news about ictus (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
-# Schlaganfall (stroke) News
+# ictus (stroke) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Schlaganfall (stroke)?">
-<strong>Schlaganfall (stroke)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about ictus (stroke)?">
+<strong>ictus (stroke)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Schlaganfall” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “ictus” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ This page brings together the latest health news about “Schlaganfall” and li
 </div>
 
 ## Related News (50)
+
+### [Aurelio Rojas, cardiólogo: «La gripe incrementa por seis el riesgo de infarto. La inflamación que produce el virus en nuestros vasos sanguíneos es capaz de formar trombos»](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdEdXTlVYR2QyYi1EYlAtR3BIX1Btd1U2YmVlaHdweVdmYUF1WDA0WGxmR0R0eGxiTXRVeE9kU0JmdUNjcXRDS3p4a3FjbDRRcWppWFZYQVBJbzk2R19ROERTQ19DN21WSnZLUk5CaFlNcUpMYzF1ajVIY2FlenFTSDFWQmttbGJkN1M3aW5hOHRKUHhQMDhFaHdKeHhnQmN3M0N3bjR5eGTSAa4BQVVfeXFMTmplMUg0clYzc25QSTZTSTFPRjNZZ3dnaEFCVHB4bGZVeUdPTm95ejJNaFhveVZFZkZtNUFjdVVzS0dIZGpheVdhR0R0UWFJSVM4Vmh0d28yWTJERzFQUUhTX0hTcFdxZ1Z5c0diU01OTk5zVkxvSldaTGMtSlF4YzluZGNDMDJyaUM1bWF1Qzc4Z3NRTHNnYXJaUVBmOGpCQTJyblV1OTRkY2Ewck9B?oc=5)
+
+2026-12-25
+
+Source: [ABC](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdEdXTlVYR2QyYi1EYlAtR3BIX1Btd1U2YmVlaHdweVdmYUF1WDA0WGxmR0R0eGxiTXRVeE9kU0JmdUNjcXRDS3p4a3FjbDRRcWppWFZYQVBJbzk2R19ROERTQ19DN21WSnZLUk5CaFlNcUpMYzF1ajVIY2FlenFTSDFWQmttbGJkN1M3aW5hOHRKUHhQMDhFaHdKeHhnQmN3M0N3bjR5eGTSAa4BQVVfeXFMTmplMUg0clYzc25QSTZTSTFPRjNZZ3dnaEFCVHB4bGZVeUdPTm95ejJNaFhveVZFZkZtNUFjdVVzS0dIZGpheVdhR0R0UWFJSVM4Vmh0d28yWTJERzFQUUhTX0hTcFdxZ1Z5c0diU01OTk5zVkxvSldaTGMtSlF4YzluZGNDMDJyaUM1bWF1Qzc4Z3NRTHNnYXJaUVBmOGpCQTJyblV1OTRkY2Ewck9B?oc=5)
+
+---
 
 ### [I thought I'd had an allergic reaction to an éclair - but common daily medication had triggered a stroke at 21 - The Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxOT3Yxb1FZN3lqODAzUWhpbERyVDJJOGhTdXJRVGRQOHVhS1RBaXk4SkhJaFB1Zk93LVBISG03UF84aVN2eDZtR1Z6QVp2c1pvMXhSRThBYW5zQW91MTdXdXM1U0VNMlhfbFQ3aUFlbktDTGVWeUU4WldKdHRLS3Vzd1paN3dEc1hjWFE?oc=5)
 
@@ -421,14 +429,6 @@ Source: [zm-online](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVVKQU1
 2026-12-16
 
 Source: [News12 | Long Island](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSmlheDlkWDc1TmtraEc1TTVFZ2J5ZVVRS1FjTmJSZkN5ZHk3NjhsdWtzSFlDQ1g3SkIySXc5bEFEelVtT1BJcUF4SzQzVmh1X003d0FwUUdwQncxTDRpYmNUOVhGai1QRFBvb1ZOV1hoaGsyNHltaHdlTmJtT1dUYWI5RDA2eVZQLV95YkkyWG5rdlF6YXJUUGpscFcwbG5SSFJtT2ZpM0lnYS1POGc?oc=5)
-
----
-
-### [44-year-old male with hemorrhagic stroke at medical center, Lancaster OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOYlNGRkt5cnJ1TEtUVkRzQUpTc3ExbS1JNFJjZGZJcFE5clMya3ZOYXhfNEwtcUFEZW13TFlPZ1B0U0VpaTg5dXdJY1RvaUktV2stYllvcWtDQWEtUUVlOTFOZVJOUzZlb2NlZ2ZaWU9RbGpDam9PNm5zN29Bdld6X2VTUkNNVXJkTklyWHlJOWdLUHBvR0RsQWxWWXFCQjdqX2ZQaV9ET1dIU0RQVDJCRFEyNk1DZFVYbUhQN3UtbzYyUk9tNjV3NzV2aWlJczQ?oc=5)
-
-2026-12-16
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOYlNGRkt5cnJ1TEtUVkRzQUpTc3ExbS1JNFJjZGZJcFE5clMya3ZOYXhfNEwtcUFEZW13TFlPZ1B0U0VpaTg5dXdJY1RvaUktV2stYllvcWtDQWEtUUVlOTFOZVJOUzZlb2NlZ2ZaWU9RbGpDam9PNm5zN29Bdld6X2VTUkNNVXJkTklyWHlJOWdLUHBvR0RsQWxWWXFCQjdqX2ZQaV9ET1dIU0RQVDJCRFEyNk1DZFVYbUhQN3UtbzYyUk9tNjV3NzV2aWlJczQ?oc=5)
 
 ---
 

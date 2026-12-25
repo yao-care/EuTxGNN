@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Sotatercept. 10 predicted indications."
 permalink: /news/sotatercept/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Sotatercept News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Sotatercept?">
-<strong>Sotatercept</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Sotatercept</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Sotatercept with the latest 
 <p><a href="{{ '/drugs/sotatercept/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (24)
 
 ### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
 
@@ -61,6 +61,36 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV
 <span class="news-basis">Link: “urothelial carcinoma” → predicted indication “transitional cell carcinoma” (L5)</span>
 
 Source: [CancerNetwork](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUkRnMUhhblRqcXhHdVRnaHZJUkJOWnE4STBxWWk1bHhxRHczMXNDelVDLTNrcDFkMlVyRnFPUjVveGJOb2JxMXI1QThVbFh3T1l0R3VkRTNzQjVyN0ptZ2lFeHp6V251SlZVZGFJbnFMeW1pVVNEbTRHc0tsQlprdll2Mjl4SmdJR0RocGk3dnVuQUJiWFIzemRoVURoYXVKcW5VZkVobF91UXZKRDdIQQ?oc=5)
+
+---
+
+### [Survival After First-Line Platinum-Based Chemotherapy With Complete Later-Line Treatment Compared With First-Line Enfortumab Vedotin Plus Pembrolizumab in Advanced Urothelial Carcinoma: A Virtual Cohort Simulation](https://news.google.com/rss/articles/CBMihANBVV95cUxOSlNVYkFNRHYxdVlkNE9uRzZqMkVmT3hZcXhvaWxZaG00M1NxY0tjVndHQTFoV3F1aTBSb0JENUJBMnU1VlVaaUVkQngyMjJsS0UwZ0ZEUFF4WkxJTEhiMmtUTzFuUXlyay1qOENjbm9kRFZfeXNJUU0zdzNkYUZ6eUhFREFIbGFUa2xQZDhyV0R0OTFmQ1lsZTNJbjNDVXQ0M0hCTUJONExuYld2M3RacnkybENZVmdRTnNGM3ZxVGlwMGt0R2dJTjc2dGpGRzBsUERuMHRDbWM4MlBmRzlObTdWMElfN0I0SGs2UTlaejduUHdvLUZJTndqbG1sbUpLQUdFUHcxZU9fRTFkMXVwdkxUdERPajdzWHRXeHlqaWNaYVBocEpFQlI3RHNtc2NPY0FUOEVGN1lmaWtqaHlwMW9aUnNncE9Ya3BWMmNKWWJoa1BHYnp3Q0pNTkRIeE9kQV94VHZoY0hpdGdya1lCT0FRMEU3VFEwQTVoVWNTdTVqRmd6?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Enfortumab Vedotin</span> <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">urothelial carcinoma</span>
+
+<span class="news-basis">Link: “urothelial carcinoma” → predicted indication “transitional cell carcinoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihANBVV95cUxOSlNVYkFNRHYxdVlkNE9uRzZqMkVmT3hZcXhvaWxZaG00M1NxY0tjVndHQTFoV3F1aTBSb0JENUJBMnU1VlVaaUVkQngyMjJsS0UwZ0ZEUFF4WkxJTEhiMmtUTzFuUXlyay1qOENjbm9kRFZfeXNJUU0zdzNkYUZ6eUhFREFIbGFUa2xQZDhyV0R0OTFmQ1lsZTNJbjNDVXQ0M0hCTUJONExuYld2M3RacnkybENZVmdRTnNGM3ZxVGlwMGt0R2dJTjc2dGpGRzBsUERuMHRDbWM4MlBmRzlObTdWMElfN0I0SGs2UTlaejduUHdvLUZJTndqbG1sbUpLQUdFUHcxZU9fRTFkMXVwdkxUdERPajdzWHRXeHlqaWNaYVBocEpFQlI3RHNtc2NPY0FUOEVGN1lmaWtqaHlwMW9aUnNncE9Ya3BWMmNKWWJoa1BHYnp3Q0pNTkRIeE9kQV94VHZoY0hpdGdya1lCT0FRMEU3VFEwQTVoVWNTdTVqRmd6?oc=5)
+
+---
+
+### [Trastuzumab brengitecan enters phase 3 trial for HER2-expressing metastatic urothelial cancer - Urology Times](https://news.google.com/rss/articles/CBMixgFBVV95cUxOcjh0Yjh0WDJmQlpkWnpfT3VfQ2ZIMXJtb0NOUmtEeHVXal9valZxWUxrcUVDQVZyZkJ4eENSZ282cmkxS2VIdFRYM0lMQ1lhbVJtVlo4ZFptQmRNc1Azc3VkbWUtTE5ua2owT3FLNUdoSGNrR3lHQUZEWUhXcmdPY241OTlHanR0dE1ORFRwNFI2SGFtcGc0QzZGOEFzVmUycVRIck95WlJUUWo2WnlVMk5SeG82MXp4U1BHOUkwbHZPR1JSRlE?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Trastuzumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">urothelial cancer</span>
+
+<span class="news-basis">Link: “urothelial cancer” → predicted indication “transitional cell carcinoma” (L5)</span>
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMixgFBVV95cUxOcjh0Yjh0WDJmQlpkWnpfT3VfQ2ZIMXJtb0NOUmtEeHVXal9valZxWUxrcUVDQVZyZkJ4eENSZ282cmkxS2VIdFRYM0lMQ1lhbVJtVlo4ZFptQmRNc1Azc3VkbWUtTE5ua2owT3FLNUdoSGNrR3lHQUZEWUhXcmdPY241OTlHanR0dE1ORFRwNFI2SGFtcGc0QzZGOEFzVmUycVRIck95WlJUUWo2WnlVMk5SeG82MXp4U1BHOUkwbHZPR1JSRlE?oc=5)
+
+---
+
+### [SystImmune Announces First Patient Dosed in Global Phase 3 Trial of Trastuzumab Brengitecan in Second Line Metastatic Urothelial Cancer](https://news.google.com/rss/articles/CBMiogJBVV95cUxQQ29nSUNUMWFRZTlnQmVqUHJuSmJzRE5wV0o0eTIyTDlpTVpySm5fOEhkT1gwaXBTTjhib0xXSUx2S2NIVjRBYmN5SDFDOE05eUxWVVRFUzBvbmpJWHJBTjJKOXJYbDVReFVYeVprb3ptbTF1LVhDNlVveXMyX0NXcE94OG1ITV9aMzBLcExkTElJWnIxQzExQkFCcFExQl9BNGNuOEJNTG1pbjZHRTVlaHJmNTIzSk9kWW1PVnZSU0p0Q0hrODRxaWlRY2lxa3Y0RjFmaGNoa3B2cGZ1eElzM1EwQ09HZkRKa3Zxc25vdW1iVVEwZGowQVIzTXlTSV9EcFhQZTZ1b1lsTkJ1VmRScWIyT3Nad1Jwc01SelZ3R3NUZw?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Trastuzumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">urothelial cancer</span>
+
+<span class="news-basis">Link: “urothelial cancer” → predicted indication “transitional cell carcinoma” (L5)</span>
+
+Source: [Morningstar](https://news.google.com/rss/articles/CBMiogJBVV95cUxQQ29nSUNUMWFRZTlnQmVqUHJuSmJzRE5wV0o0eTIyTDlpTVpySm5fOEhkT1gwaXBTTjhib0xXSUx2S2NIVjRBYmN5SDFDOE05eUxWVVRFUzBvbmpJWHJBTjJKOXJYbDVReFVYeVprb3ptbTF1LVhDNlVveXMyX0NXcE94OG1ITV9aMzBLcExkTElJWnIxQzExQkFCcFExQl9BNGNuOEJNTG1pbjZHRTVlaHJmNTIzSk9kWW1PVnZSU0p0Q0hrODRxaWlRY2lxa3Y0RjFmaGNoa3B2cGZ1eElzM1EwQ09HZkRKa3Zxc25vdW1iVVEwZGowQVIzTXlTSV9EcFhQZTZ1b1lsTkJ1VmRScWIyT3Nad1Jwc01SelZ3R3NUZw?oc=5) · [PR Newswire](https://news.google.com/rss/articles/CBMimwJBVV95cUxPWVNOc2kzTXdpbHRQOVBTOVhmZmExQmxTNVRHQ09rWUtOX3V6THI4MEhqcTZSYTEyVHFPVm5GN1hyd1lHU2FlamxsT2Y2cWVlRGNheGJuV25hNzV6clF4bnhZXzF3Y0ZUWjB2d3FhVnkzTlpuOGY4YTlUV1FtTXpRUUtrTDJDVWMwaktWdXduNmpTMGxselN3MUl3WDV4RE5LaFFYZDU0WlBlQTdZcjZjcUtaZ1M2QllyOG9meFZvc1NhX21wUVpBYmhEeTBROC1nMlV0dEI5VUdxNnZtakN1Q1BYZnpFQ2h2aUN0R2gzUmNPcmcxVFB3VU90eFRGYW1aS0hrQTdqckJ0T0l4OUo0S1dMS0h2RkFPdGJ3?oc=5)
 
 ---
 
