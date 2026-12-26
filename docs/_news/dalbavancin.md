@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dalbavancin. 10 predicted indications."
 permalink: /news/dalbavancin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Dalbavancin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Dalbavancin?">
-<strong>Dalbavancin</strong> currently has <strong>45 news articles</strong>, with 10 predicted indications.
+<strong>Dalbavancin</strong> currently has <strong>46 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dalbavancin with the latest 
 <p><a href="{{ '/drugs/dalbavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (46)
+
+### [Carnaval de Brasil se enfrenta a la amenaza de la viruela del simio y el poco acceso a las vacunas - Bloomberg Línea](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNXJWVTdWbGJ2dkItaU0yVVZXS2x4UThlNi1xRUF2OFBEOHpMQjJUdUdlZDZ4ZUppalNEZjYwS2dnQ2VKclFPeW94cU9ZQkMtbDFrNlBPNUhKVy1jTlc2Q1FjNWd3R2VRUEduR3VkSHVDaXE3UlQ5WXRyeFYwelFGLTJzeGtIaGUyNXFoeEltVlVud0hQd19wWm8tcURYRFI2WGN5d0RmQmxDQy1QRWZzdUs0WDRCS1pGY0hoMDVxQVk5YjhDZFpZTkFYdy12Qlo1SG9GbWIwRXNkTW9CcnNSbFUxWEpzUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">mono</span>
+
+<span class="news-basis">Link: “mono” → predicted indication “infectious mononucleosis” (L5)</span>
+
+Source: [Bloomberg Línea](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNXJWVTdWbGJ2dkItaU0yVVZXS2x4UThlNi1xRUF2OFBEOHpMQjJUdUdlZDZ4ZUppalNEZjYwS2dnQ2VKclFPeW94cU9ZQkMtbDFrNlBPNUhKVy1jTlc2Q1FjNWd3R2VRUEduR3VkSHVDaXE3UlQ5WXRyeFYwelFGLTJzeGtIaGUyNXFoeEltVlVud0hQd19wWm8tcURYRFI2WGN5d0RmQmxDQy1QRWZzdUs0WDRCS1pGY0hoMDVxQVk5YjhDZFpZTkFYdy12Qlo1SG9GbWIwRXNkTW9CcnNSbFUxWEpzUQ?oc=5)
+
+---
 
 ### [Girl, 16, dies of mononucleosis complications](https://news.google.com/rss/articles/CBMijgFBVV95cUxNcHBjclVKX004eHdnc2w4V3ZpOEZtdXFCSTAwTF9KQUpmZXB3UzhMQjRJNUotMHY3SnBkQWhfc1o3anBFcWh2d1dPdFdIQ1JJaXNIaEJkcmNCVFRWREMzNS1ydlFka29VM2w2YWlteG1fdlBrYUVQY3o2OXVjc2lLRGp1NjI3bnlydXlzRDVn?oc=5)
 

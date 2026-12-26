@@ -244,6 +244,16 @@ Source: [science.ORF.at](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YT1
 
 ---
 
+### [Las farmacias de Madrid impulsan la vacunación contra la gripe entre pacientes con diabetes y enfermedades respiratorias - Libertad Digital](https://news.google.com/rss/articles/CBMijwJBVV95cUxOVV9mZG5aazZDZ1lwdFNCNUYyS292ZGhLa0x2bW1CbVVYQWVKczRPbjJINWhHRjVGcm00MG5yYmhFYlNxOGZrOEtOWkpBelFFWjdHc3lPUFotakdOQmk4S2stYVNSdFBtSzl0QVJHRjhENnZ4bmt2R0hKeFBvQktyWllRVnQtT3d1bkp5OUNOOGZnTmxWa0FBeUQweUJ6aUpmUDNxQkpTZU9ma3dVRGg3LTFkeV9mczZ5c2RNUGRveTQ1Y2pQZ3M1MVlsY0o3bHE4MENZbWFVZDRhVWxCWnlFTFpoLThtdUl4TjhuakRSQk1QVkdTZDBNVmFQZ19XR01OVlo5R3c5VVpjVkhkU3Yw0gGaAkFVX3lxTE1mYUZpdW9OWEoydWhhOWtwSTN4SGo3dFl2S3VBTlpXUnRoMGpUZWVxSHRPN3VLbHU4bFBzdC1Sc0Z6YUdUVC1PSnV4a21yVGxFeDFoX05wRDEyV2V2SU55MU1CbHNPMUZTaTdteTIyeVpXSFIycng4MHRMX3dyMDd1WjlBTGphcWtEVDZ0ZHFEWURFbXFoNUZ4azFwdDVja3BYRlFNd3J6WWJxMGtPcVRNbUF6TFFIMWppM0phcks4T2NnY0NCaHRDeVZjNTFkLUljQ1B0ZE5sQmVRZGNjY0JzbGo2S3EyQ1JXajBGV2c4c0U2RDloY19RT00zazB4VXB3MTByS3ExMU0xa1kwc0ZQT2dBVE0wbE4wQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Libertad Digital](https://news.google.com/rss/articles/CBMijwJBVV95cUxOVV9mZG5aazZDZ1lwdFNCNUYyS292ZGhLa0x2bW1CbVVYQWVKczRPbjJINWhHRjVGcm00MG5yYmhFYlNxOGZrOEtOWkpBelFFWjdHc3lPUFotakdOQmk4S2stYVNSdFBtSzl0QVJHRjhENnZ4bmt2R0hKeFBvQktyWllRVnQtT3d1bkp5OUNOOGZnTmxWa0FBeUQweUJ6aUpmUDNxQkpTZU9ma3dVRGg3LTFkeV9mczZ5c2RNUGRveTQ1Y2pQZ3M1MVlsY0o3bHE4MENZbWFVZDRhVWxCWnlFTFpoLThtdUl4TjhuakRSQk1QVkdTZDBNVmFQZ19XR01OVlo5R3c5VVpjVkhkU3Yw0gGaAkFVX3lxTE1mYUZpdW9OWEoydWhhOWtwSTN4SGo3dFl2S3VBTlpXUnRoMGpUZWVxSHRPN3VLbHU4bFBzdC1Sc0Z6YUdUVC1PSnV4a21yVGxFeDFoX05wRDEyV2V2SU55MU1CbHNPMUZTaTdteTIyeVpXSFIycng4MHRMX3dyMDd1WjlBTGphcWtEVDZ0ZHFEWURFbXFoNUZ4azFwdDVja3BYRlFNd3J6WWJxMGtPcVRNbUF6TFFIMWppM0phcks4T2NnY0NCaHRDeVZjNTFkLUljQ1B0ZE5sQmVRZGNjY0JzbGo2S3EyQ1JXajBGV2c4c0U2RDloY19RT00zazB4VXB3MTByS3ExMU0xa1kwc0ZQT2dBVE0wbE4wQQ?oc=5)
+
+---
+
 ### [Las farmacias de Madrid impulsan la vacunación contra la gripe entre pacientes con diabetes y enfermedades respiratorias - Libertad Digital](https://news.google.com/rss/articles/CBMijwJBVV95cUxOVV9mZG5aazZDZ1lwdFNCNUYyS292ZGhLa0x2bW1CbVVYQWVKczRPbjJINWhHRjVGcm00MG5yYmhFYlNxOGZrOEtOWkpBelFFWjdHc3lPUFotakdOQmk4S2stYVNSdFBtSzl0QVJHRjhENnZ4bmt2R0hKeFBvQktyWllRVnQtT3d1bkp5OUNOOGZnTmxWa0FBeUQweUJ6aUpmUDNxQkpTZU9ma3dVRGg3LTFkeV9mczZ5c2RNUGRveTQ1Y2pQZ3M1MVlsY0o3bHE4MENZbWFVZDRhVWxCWnlFTFpoLThtdUl4TjhuakRSQk1QVkdTZDBNVmFQZ19XR01OVlo5R3c5VVpjVkhkU3Yw?oc=5)
 
 2026-12-22 <span class="news-indication-tag">diabetes</span>
@@ -531,16 +541,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEFPbHNs
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [T-Online](https://news.google.com/rss/articles/CBMixwFBVV95cUxNaEJEajFJOU1FRWY4X0g5d3gzTk12U3pEdzNCQlRRTEd2QklhX28tWnc1eXUtRmZVQTBlSElkOU5vZy1OMF8xLXVvMU1XQ2JBVUluMHVXNm5TM0FqTUgwS3VuUFBLZ2tESnp4OFZ0MkU4NDc0ZHRfQ3NlN2hNM3M5U21aNGxqSDJlOC1UcFNsUUliQmxxeEdURGtFUVBIZzVhOHBDRnJWT2RFYmtXVTA2WC1Vd0JQSzF1QXdGbEEzS2t0Vjh0alZZ?oc=5)
-
----
-
-### [Menschen mit Diabetes benötigen Blut- und Urintests.](https://news.google.com/rss/articles/CBMifEFVX3lxTE43SUxtY0lLVjV3elR6WTl1bWpkM0xTSkZldFZqcHJmS3dSblVOYWdGb3FpMDFIQjZxQ2lkY0RLMml5ZG1Uczk2UVpRRFR6Z0ZNRGFKV000aklyTUZDYmNUQURhUnhHci1IZjJBcmhzS1YxZVpuQS1iWDhib2g?oc=5)
-
-2026-12-18 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE43SUxtY0lLVjV3elR6WTl1bWpkM0xTSkZldFZqcHJmS3dSblVOYWdGb3FpMDFIQjZxQ2lkY0RLMml5ZG1Uczk2UVpRRFR6Z0ZNRGFKV000aklyTUZDYmNUQURhUnhHci1IZjJBcmhzS1YxZVpuQS1iWDhib2g?oc=5)
 
 ---
 

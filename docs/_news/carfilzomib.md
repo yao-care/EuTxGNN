@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Carfilzomib. 5 predicted indications."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Carfilzomib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>39 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>40 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (40)
 
 ### [Primary Anorectal Malignant Melanoma: A Case Report and Review of the Literature](https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTdfdWduN0IxNnptS1l4d2J5TkZsSlRVMl93LTZPejNzYThKTlA2NkhMQk1STE5DalZuLWxmQkYtVldEdHZVZDE0UG9LMkN0dDZjTEdGUW9saE9OSi1wS1NXSUp2V3lGdmV6RU52MjQ3bHVFX2RXYktBbUdnVTMxbUJNMjRLUDJ6Y29ENXNLVkRNbGdaa0pYX1hFejR5cDRQRWxib0VsS21CWGVtWjBYd2U3SU9TQldHX0E?oc=5)
 
@@ -86,6 +86,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM3FpM1FT
 <span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
 
 Source: [Startup Fortune](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdm9hMXYzMUlNQWRwNGZVSGxuN0NMQk9INVFaWWwzdUJrR3UyOUFZNUNmUXRlUTV0cHoySEhuNE1UM18wRm1YU2l6ZGtYWFRzRG5NZnJvVjZaVjE0VnFxN2VybkxqZ3IyQXE3WmVRNGpDaHpBMzdnQkpqdUs4RDJSUnFVNW9pRmh1dlBJcnlB?oc=5)
+
+---
+
+### [Moderna leads the S&P 500 after its personalized cancer vaccine succeeds in a Phase 3 melanoma trial with Merck.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGNPVmlrZU82LWZmYVRmYVBwQWMtZzhocmYycjlXcGdTdmR2bGp0bXhBOG1neXR6T280T0VTbnB4ZW5hVldjeVl0azlNLW8zM1JubGkxYjJ5eE05WDVkNlduTVdwZmNfaEpyZnBoQTlYaFdPZnNfYzdfbVgtSDQtLXdOc0thNE1pSW1sR3JrcVY?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Pluang](https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGNPVmlrZU82LWZmYVRmYVBwQWMtZzhocmYycjlXcGdTdmR2bGp0bXhBOG1neXR6T280T0VTbnB4ZW5hVldjeVl0azlNLW8zM1JubGkxYjJ5eE05WDVkNlduTVdwZmNfaEpyZnBoQTlYaFdPZnNfYzdfbVgtSDQtLXdOc0thNE1pSW1sR3JrcVY?oc=5)
 
 ---
 

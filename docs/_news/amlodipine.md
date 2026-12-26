@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 
 ## Related News (50)
 
+### [Pharmacist says Amlodipine users must 'always check' - Wales Online](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlJrNG5KMlBnNEZ2bVVsa1k5Z1hYLTlLcG9odDF0dlZ2OUNGVENLdHNsNXNxU2UtVnhFQzVjczI2bUZ0akFTOTJSR1FyZnF5bVVfaE5vRHNIUEhDaXpHZHE5WkgteHphSFJzMXN2d1pUMVh4dU9rZXBUNHNiVmVXeEFyN2hHT3VjUVZWQm5Fbmp4QdIBlwFBVV95cUxQUUFqLUVRcjJyLW91R09oemZtUVlfcEZOdnBMbFpHZWFOcFJMQkpuWFg3aFBkbVRzM0xzOWJ1WEpxVjY2cDd3dDVLT0JxdGVhUXp3eXNzQ3ZNOEpOMXRHU1VSQ204REtSN2EwUUFxVE1ESEwtODJTV0JleWVWWEJ4cExnckJfSXlIUGMtbWtnM0RnaHZENm53?oc=5)
+
+2026-12-25 <span class="news-drug-tag">Amlodipine</span>
+
+<span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
+
+Source: [Wales Online](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlJrNG5KMlBnNEZ2bVVsa1k5Z1hYLTlLcG9odDF0dlZ2OUNGVENLdHNsNXNxU2UtVnhFQzVjczI2bUZ0akFTOTJSR1FyZnF5bVVfaE5vRHNIUEhDaXpHZHE5WkgteHphSFJzMXN2d1pUMVh4dU9rZXBUNHNiVmVXeEFyN2hHT3VjUVZWQm5Fbmp4QdIBlwFBVV95cUxQUUFqLUVRcjJyLW91R09oemZtUVlfcEZOdnBMbFpHZWFOcFJMQkpuWFg3aFBkbVRzM0xzOWJ1WEpxVjY2cDd3dDVLT0JxdGVhUXp3eXNzQ3ZNOEpOMXRHU1VSQ204REtSN2EwUUFxVE1ESEwtODJTV0JleWVWWEJ4cExnckJfSXlIUGMtbWtnM0RnaHZENm53?oc=5)
+
+---
+
 ### [Atorvastatin users told ‘stop’ if they have 1 ‘dangerous’ side effect - The Mirror](https://news.google.com/rss/articles/CBMiggFBVV95cUxPaGIxNzN5UFZKekZMWTdKMmM4NDVGQ1ZlVm1ZY2hob0ViRnBpYl8zeXVLaEIwSnVPdFVSTVVqNE1wVlk0R0UtUkRwVFVhMG5DcnVXRE5fblZ4djVtdWVLQjJNUzJXMFlteHJiMTI2UnZEMTFPT0hPOFByMFFyNlBiNkpB0gGHAUFVX3lxTE53czViNDBjTmF5cXRMbGZfZGZZeDYtSFJOVGxtQzg3aldnT3pQNkp2My1ZNjY3bmloaDhvRGdEUEdZSnFXVlYyTWo3REFQTXpvMndGUy1JYkx6aW9sMmJGTTNTczZhUnZ0YXJnQ1YyMDhGcGd4alZzd2VGSHB3MUUxSGs2ZzlGbw?oc=5)
 
 2026-12-24 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">high blood pressure</span>
@@ -100,6 +110,16 @@ Source: [MindBodyGreen](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTUV
 <span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [Chennaionline](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPU25PQmdGZ1RiR2Y2WURmUzVDamJPNURLVktTS2hSODJQc0Z5YzVPOW1waElxMGNLUm9SYVpEUEh4UUVDSzJRMVdodVpFcVRZNFVsNndNREpzNy1TQ2JjS2dxcVhfUmtmX2VSbkh5dkNhNklfeldkU0dpZk90am5zV3ZZakVtam13UE9VNFE1VTdyR1VsV3RNTGdsRkFFOXBSaUNXOEZKRlIzV1BRVkNud19uT3BGeUpZYjlha0JvMnVuek85UlpUTTlmN25McGNPbkJGT0swZWlfZFdfbnFGQWxXV0VkRUdjWGNXdFlXTjNobmxxUVFsOE5tU0FGOWPSAf8BQVVfeXFMT1NuT0JnRmdUYkdmNllEZlM1Q2piTzVES1ZLU0toUjgyUHNGeWM1TzltcGhJcTBjS1JvUmFaRFBIeFFFQ0syUTFXaHVaRXFUWTRVbDZ3TURKczctU0NiY0tncXFYX1JrZl9lUm5IeXZDYTZJX3pXZFNHaWZPdGpuc1d2WWpFbWptd1BPVTRRNVU3ckdVbFd0TUxnbEZBRTlwUmlDVzhGSkZSM1dQUVZDbndfbk9wRnlKWWI5YWtCbzJ1bnpPOVJaVE05ZjduTHBjT25CRk9LMGVpX2RXX25xRkFsV1dFZEVHY1hjV3RZV04zaG5scVFRbDhObVNBRjlj?oc=5)
+
+---
+
+### [Atorvastatin users warned of 'most common side effect' by pharmacist - Wales Online](https://news.google.com/rss/articles/CBMikgFBVV95cUxPLUhXQzAtY3JHd2o3RnZYVmtNdVl1N2dmY0ZQMkNJYWNRN0dnalpZcDVELWFwcVAyLTVJSXF4QlNDejM1dW5ONEFuMWwzWV9SMFZZSUlWQlRfdmZCOVN0bl9sdUZta0Z5R2h3QWp6N2ozSW1OSWo0Vm02UkpRRDhRMHozWjJXU2ZNZ3lGUlFuZVhiQdIBlwFBVV95cUxQNGR0MEFMV2VYV3huWVAyb0lIWjJNazVPTC05TUVYa3RKWm8xZ295RHVlbzJwN1BQaDdIc2J2d1hsalJyM0EtamhSczctLU9vc1dlMjNHMlRVWDFBNGo1aFdzMlJUM2EyOElqWk54RXVWdjZJMXR2dC1OTFJnMGZzQXVGbXdQLTF4amlEcW5Ba1FYMU1IT2Jn?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “amlodipine” → the news mentions this drug; “high blood pressure” → original (approved) indication</span>
+
+Source: [Wales Online](https://news.google.com/rss/articles/CBMikgFBVV95cUxPLUhXQzAtY3JHd2o3RnZYVmtNdVl1N2dmY0ZQMkNJYWNRN0dnalpZcDVELWFwcVAyLTVJSXF4QlNDejM1dW5ONEFuMWwzWV9SMFZZSUlWQlRfdmZCOVN0bl9sdUZta0Z5R2h3QWp6N2ozSW1OSWo0Vm02UkpRRDhRMHozWjJXU2ZNZ3lGUlFuZVhiQdIBlwFBVV95cUxQNGR0MEFMV2VYV3huWVAyb0lIWjJNazVPTC05TUVYa3RKWm8xZ295RHVlbzJwN1BQaDdIc2J2d1hsalJyM0EtamhSczctLU9vc1dlMjNHMlRVWDFBNGo1aFdzMlJUM2EyOElqWk54RXVWdjZJMXR2dC1OTFJnMGZzQXVGbXdQLTF4amlEcW5Ba1FYMU1IT2Jn?oc=5)
 
 ---
 
@@ -534,26 +554,6 @@ Source: [Yorkshire Live](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNW
 <span class="news-basis">Link: “hipertensión” → original (approved) indication</span>
 
 Source: [IM Farmacias](https://news.google.com/rss/articles/CBMitgFBVV95cUxNOU04Nk9wTHl4SzFGMGxBT0VMOXlDOVVEMkVZZGI1UzcxbE82aW1jRS1fNmYwOU1SX2hfS2N0eU1hbzFJeXFkd0dXa18zQ1A3TmZ0Tm1qZFRkeExwMUZQeHFZUXY5anlMcWZ3eVQyc1F4LW9sdi1vOGVSX1lMcHp5SVRWQ0QyWFZyLThQZW5MSEpSYjFIYzdpNU1Xb1RlZmlOVE92UjVsamtveE4xU1JEeXRDNG9oZ9IBsAFBVV95cUxQbkJPdHBRZV82UFdPenRPbkVjWWV5Um9JTzhOZTd2cVIxR3VMVXd6U3NkenBLeXJra1JtZWtTd0docXd0Q3BILWVmekhRZXlMWF96X1BiZ1RRclFXd2VvU05TR2VOcjM2WG5kYWZkLTlKQjFWYlRCR3hHbGM0b1hNM2JwYkpRTjlsajhCQ1hDMlZPQkZZWV9TY3ZndXVNNDIxaWJCM2c5WGZNYkg2X0ZQag?oc=5)
-
----
-
-### [Brains co-opted by cancer can unleash damage across the body](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lTTdrcW95RTZPUFhiMldDdlpyQjVxV29kZlN0eG1tUkc1Q0Y4SHlZR0NnLWhZQ0w4dUV3VVFUTWwySkRtb0U2QmVvNEp4WEJnMWo2RExVOWxTRk1jUDZJ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lTTdrcW95RTZPUFhiMldDdlpyQjVxV29kZlN0eG1tUkc1Q0Y4SHlZR0NnLWhZQ0w4dUV3VVFUTWwySkRtb0U2QmVvNEp4WEJnMWo2RExVOWxTRk1jUDZJ?oc=5)
-
----
-
-### [A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers - Science | AAAS](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzdmtLemZ6YXdldmpmdTMwdk1ld2RBRWRDRUNNQ25qNFgzZGRTeEhLSGZ2TG4xX0ZRQjhaLWQ2OV9GOVRRbXlFQTA0S3daYzZOR0EtTEJoQ2FpSWdkM1JGeQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Science | AAAS](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzdmtLemZ6YXdldmpmdTMwdk1ld2RBRWRDRUNNQ25qNFgzZGRTeEhLSGZ2TG4xX0ZRQjhaLWQ2OV9GOVRRbXlFQTA0S3daYzZOR0EtTEJoQ2FpSWdkM1JGeQ?oc=5)
 
 ---
 

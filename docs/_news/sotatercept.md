@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Sotatercept?">
-<strong>Sotatercept</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
+<strong>Sotatercept</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Sotatercept with the latest 
 <p><a href="{{ '/drugs/sotatercept/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
 
 ### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
 
@@ -81,6 +81,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxQUUNGcm
 <span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
 
 Source: [New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEppMFROdHpkdkZ1eEpCYmRFN1YtRmVMVnhURkFTZmVGdzhac2dlb3pCYWpZbm8xRXB5WWdBWW1Ka2NOQ3FEaUpCN0Q0aHh3aFloQVBKLUdLNnpCNWZsWjIwa05QVlRXWm5wakg1Y2NILWQ1aC1JbEFOb1JjYV9kWUw4VmljV3cwczNVZ1ZZMUNiV0k?oc=5)
+
+---
+
+### [Survival After First-Line Platinum-Based Chemotherapy With Complete Later-Line Treatment Compared With First-Line Enfortumab Vedotin Plus Pembrolizumab in Advanced Urothelial Carcinoma: A Virtual Cohort Simulation](https://news.google.com/rss/articles/CBMi6wJBVV95cUxPelFwODhRNmoyZC1HZ3J4RDBFSW1va0R5ZU5RR2lJb21pcHpCM3BSakNtQjBrVmhZc0QwTWZWQThrVkxqSmhFdElibjlIclZWRm5qdFh1T2N5aTZBM0VCQ0k3ZnlFd2NqdWV0NXJMZS1ac0NFUzR3UFB1VEp0d0xMZ25COXI5ZjVJWU5uWHVNekxTQUtwYkRmYk1Sd213RE1uSU5SVk5zdDZCcVNTWndtaW44eGlwU2Z2UjI1T2N6LXVIV1kxNGxNaUlHZ3RYNGJnM21JOENsMEJKTlEwMHJlTkNMSnk0bEk0aEZ4bl9YT3ZMLThtN21GT1RXUlBmV19oOHRGQ2hPcXVuNXVhb3pDM1Y2a3V1dm5yOGZaRk13Y1NqSzZKNnZUbG5ra0NHLWdDd3pfbTY5dDZacjF1bVFWdHV1ZlZFdEFDbW1EZnhpQ1lQdDJBU1BFOVZWSkdkZkt4ZkoxaUVvX2loODg?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Enfortumab Vedotin</span> <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">urothelial carcinoma</span>
+
+<span class="news-basis">Link: “urothelial carcinoma” → predicted indication “transitional cell carcinoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6wJBVV95cUxPelFwODhRNmoyZC1HZ3J4RDBFSW1va0R5ZU5RR2lJb21pcHpCM3BSakNtQjBrVmhZc0QwTWZWQThrVkxqSmhFdElibjlIclZWRm5qdFh1T2N5aTZBM0VCQ0k3ZnlFd2NqdWV0NXJMZS1ac0NFUzR3UFB1VEp0d0xMZ25COXI5ZjVJWU5uWHVNekxTQUtwYkRmYk1Sd213RE1uSU5SVk5zdDZCcVNTWndtaW44eGlwU2Z2UjI1T2N6LXVIV1kxNGxNaUlHZ3RYNGJnM21JOENsMEJKTlEwMHJlTkNMSnk0bEk0aEZ4bl9YT3ZMLThtN21GT1RXUlBmV19oOHRGQ2hPcXVuNXVhb3pDM1Y2a3V1dm5yOGZaRk13Y1NqSzZKNnZUbG5ra0NHLWdDd3pfbTY5dDZacjF1bVFWdHV1ZlZFdEFDbW1EZnhpQ1lQdDJBU1BFOVZWSkdkZkt4ZkoxaUVvX2loODg?oc=5)
 
 ---
 

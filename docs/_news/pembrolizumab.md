@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pembrolizumab. 9 predicted indications."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Pembrolizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Pembrolizumab?">
-<strong>Pembrolizumab</strong> currently has <strong>46 news articles</strong>, with 9 predicted indications.
+<strong>Pembrolizumab</strong> currently has <strong>48 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Pembrolizumab with the lates
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (48)
 
 ### [Primary Anorectal Malignant Melanoma: A Case Report and Review of the Literature](https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTdfdWduN0IxNnptS1l4d2J5TkZsSlRVMl93LTZPejNzYThKTlA2NkhMQk1STE5DalZuLWxmQkYtVldEdHZVZDE0UG9LMkN0dDZjTEdGUW9saE9OSi1wS1NXSUp2V3lGdmV6RU52MjQ3bHVFX2RXYktBbUdnVTMxbUJNMjRLUDJ6Y29ENXNLVkRNbGdaa0pYX1hFejR5cDRQRWxib0VsS21CWGVtWjBYd2U3SU9TQldHX0E?oc=5)
 
@@ -93,6 +93,16 @@ Source: [Startup Fortune](https://news.google.com/rss/articles/CBMijgFBVV95cUxOd
 
 ---
 
+### [Moderna leads the S&P 500 after its personalized cancer vaccine succeeds in a Phase 3 melanoma trial with Merck.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGNPVmlrZU82LWZmYVRmYVBwQWMtZzhocmYycjlXcGdTdmR2bGp0bXhBOG1neXR6T280T0VTbnB4ZW5hVldjeVl0azlNLW8zM1JubGkxYjJ5eE05WDVkNlduTVdwZmNfaEpyZnBoQTlYaFdPZnNfYzdfbVgtSDQtLXdOc0thNE1pSW1sR3JrcVY?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Pluang](https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGNPVmlrZU82LWZmYVRmYVBwQWMtZzhocmYycjlXcGdTdmR2bGp0bXhBOG1neXR6T280T0VTbnB4ZW5hVldjeVl0azlNLW8zM1JubGkxYjJ5eE05WDVkNlduTVdwZmNfaEpyZnBoQTlYaFdPZnNfYzdfbVgtSDQtLXdOc0thNE1pSW1sR3JrcVY?oc=5)
+
+---
+
 ### [Merck, Moderna's Personalized mRNA Cancer Vaccine Gets USFDA Priority Review for Melanoma - Medical Dialogues](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRURxVXplTWpVdVZxU2MxalpJeS1pbDN5UlJodVZ5Wms5cldiYmRpdFcyWXd4OExIbFdjTUxaQlVPRmNJaWxodVRSb0N5RkFMN1FRalRMaFBsRkY1dmVnOHl1UDdGeVNVV3FFRDlPd1AzQ3Q2bVB1Vkh1MjY4aEF3VW41cjMzdlRQbV9CeTRiZHNEblE3U3ZWY1Mzc0VwQzV5VmdySFRmdGJTN2hsR1p3WEZ5cUEtVE1QSzFYN3gxZTRWRTlfS1plTjRKV1ktVVZ2Qi1PcHBYOUhZRlXSAeABQVVfeXFMUEtFSWtVenVpMS1Lckp4VjY1QnJ1UzFfM2tRcU5pVDhuWXpfQnpPU3ZlZDZoMjRMZkVoNV9QRWItY2JlOHZOejFBbFkyZWZid1F1dWlITzNuLWllUWVnUGEtVnBXRVFKNFM2THF4S3cyZHFHRHlsZWZzZURKOEJhV1pSeFRiNnZhX3VWYTRtWTdQWHRPV2xGU1hlcFVLVk4yQnVKR21nUUlac1dpaGxpU0d4SElacW8xZUVWdlJCR3JSeFJwbUVZMmYtaS1uajlWVHR3a1BhMVBja3VyUHdPYzQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
@@ -120,6 +130,16 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxOWDN
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNalA4OVZTYnFwR095dlNtbHpqRWdGRjBfY2VRLUxFVU9yVFdYMnFvQXh6cWx5V0hvRXd1UDY2aHBzQkNOZ2JwNXkzZVFJVlY5WWE1a19EdEF3S3l4VEtqREJvM1JJaXdYR0Z6V2RPUjBQNDVKX0piTkRiRlI4Mk42SFZ4SnpCY1plbkFUTXdnRG5BNkcyOEZseVJlSQ?oc=5)
+
+---
+
+### [Survival After First-Line Platinum-Based Chemotherapy With Complete Later-Line Treatment Compared With First-Line Enfortumab Vedotin Plus Pembrolizumab in Advanced Urothelial Carcinoma: A Virtual Cohort Simulation](https://news.google.com/rss/articles/CBMi6wJBVV95cUxPelFwODhRNmoyZC1HZ3J4RDBFSW1va0R5ZU5RR2lJb21pcHpCM3BSakNtQjBrVmhZc0QwTWZWQThrVkxqSmhFdElibjlIclZWRm5qdFh1T2N5aTZBM0VCQ0k3ZnlFd2NqdWV0NXJMZS1ac0NFUzR3UFB1VEp0d0xMZ25COXI5ZjVJWU5uWHVNekxTQUtwYkRmYk1Sd213RE1uSU5SVk5zdDZCcVNTWndtaW44eGlwU2Z2UjI1T2N6LXVIV1kxNGxNaUlHZ3RYNGJnM21JOENsMEJKTlEwMHJlTkNMSnk0bEk0aEZ4bl9YT3ZMLThtN21GT1RXUlBmV19oOHRGQ2hPcXVuNXVhb3pDM1Y2a3V1dm5yOGZaRk13Y1NqSzZKNnZUbG5ra0NHLWdDd3pfbTY5dDZacjF1bVFWdHV1ZlZFdEFDbW1EZnhpQ1lQdDJBU1BFOVZWSkdkZkt4ZkoxaUVvX2loODg?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Enfortumab Vedotin</span> <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">urothelial carcinoma</span>
+
+<span class="news-basis">Link: “pembrolizumab” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6wJBVV95cUxPelFwODhRNmoyZC1HZ3J4RDBFSW1va0R5ZU5RR2lJb21pcHpCM3BSakNtQjBrVmhZc0QwTWZWQThrVkxqSmhFdElibjlIclZWRm5qdFh1T2N5aTZBM0VCQ0k3ZnlFd2NqdWV0NXJMZS1ac0NFUzR3UFB1VEp0d0xMZ25COXI5ZjVJWU5uWHVNekxTQUtwYkRmYk1Sd213RE1uSU5SVk5zdDZCcVNTWndtaW44eGlwU2Z2UjI1T2N6LXVIV1kxNGxNaUlHZ3RYNGJnM21JOENsMEJKTlEwMHJlTkNMSnk0bEk0aEZ4bl9YT3ZMLThtN21GT1RXUlBmV19oOHRGQ2hPcXVuNXVhb3pDM1Y2a3V1dm5yOGZaRk13Y1NqSzZKNnZUbG5ra0NHLWdDd3pfbTY5dDZacjF1bVFWdHV1ZlZFdEFDbW1EZnhpQ1lQdDJBU1BFOVZWSkdkZkt4ZkoxaUVvX2loODg?oc=5)
 
 ---
 

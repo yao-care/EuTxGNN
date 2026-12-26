@@ -3,9 +3,9 @@ layout: default
 title: "urothelial carcinoma (transitional cell carcinoma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about urothelial carcinoma (transitional cell carcinoma). 20 articles, 1 related drugs."
+description: "Health news about urothelial carcinoma (transitional cell carcinoma). 21 articles, 1 related drugs."
 permalink: /news/transitional-cell-carcinoma/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # urothelial carcinoma (transitional cell carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about urothelial carcinoma (transitional cell carcinoma)?">
-<strong>urothelial carcinoma (transitional cell carcinoma)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
+<strong>urothelial carcinoma (transitional cell carcinoma)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “urothelial carcinoma�
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
 
 ### [The VOLGA Trial: A Multidisciplinary Perspective on Urothelial Carcinoma Care](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUkRnMUhhblRqcXhHdVRnaHZJUkJOWnE4STBxWWk1bHhxRHczMXNDelVDLTNrcDFkMlVyRnFPUjVveGJOb2JxMXI1QThVbFh3T1l0R3VkRTNzQjVyN0ptZ2lFeHp6V251SlZVZGFJbnFMeW1pVVNEbTRHc0tsQlprdll2Mjl4SmdJR0RocGk3dnVuQUJiWFIzemRoVURoYXVKcW5VZkVobF91UXZKRDdIQQ?oc=5)
 
 2026-12-23
 
 Source: [CancerNetwork](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUkRnMUhhblRqcXhHdVRnaHZJUkJOWnE4STBxWWk1bHhxRHczMXNDelVDLTNrcDFkMlVyRnFPUjVveGJOb2JxMXI1QThVbFh3T1l0R3VkRTNzQjVyN0ptZ2lFeHp6V251SlZVZGFJbnFMeW1pVVNEbTRHc0tsQlprdll2Mjl4SmdJR0RocGk3dnVuQUJiWFIzemRoVURoYXVKcW5VZkVobF91UXZKRDdIQQ?oc=5)
+
+---
+
+### [Survival After First-Line Platinum-Based Chemotherapy With Complete Later-Line Treatment Compared With First-Line Enfortumab Vedotin Plus Pembrolizumab in Advanced Urothelial Carcinoma: A Virtual Cohort Simulation](https://news.google.com/rss/articles/CBMi6wJBVV95cUxPelFwODhRNmoyZC1HZ3J4RDBFSW1va0R5ZU5RR2lJb21pcHpCM3BSakNtQjBrVmhZc0QwTWZWQThrVkxqSmhFdElibjlIclZWRm5qdFh1T2N5aTZBM0VCQ0k3ZnlFd2NqdWV0NXJMZS1ac0NFUzR3UFB1VEp0d0xMZ25COXI5ZjVJWU5uWHVNekxTQUtwYkRmYk1Sd213RE1uSU5SVk5zdDZCcVNTWndtaW44eGlwU2Z2UjI1T2N6LXVIV1kxNGxNaUlHZ3RYNGJnM21JOENsMEJKTlEwMHJlTkNMSnk0bEk0aEZ4bl9YT3ZMLThtN21GT1RXUlBmV19oOHRGQ2hPcXVuNXVhb3pDM1Y2a3V1dm5yOGZaRk13Y1NqSzZKNnZUbG5ra0NHLWdDd3pfbTY5dDZacjF1bVFWdHV1ZlZFdEFDbW1EZnhpQ1lQdDJBU1BFOVZWSkdkZkt4ZkoxaUVvX2loODg?oc=5)
+
+2026-12-22
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6wJBVV95cUxPelFwODhRNmoyZC1HZ3J4RDBFSW1va0R5ZU5RR2lJb21pcHpCM3BSakNtQjBrVmhZc0QwTWZWQThrVkxqSmhFdElibjlIclZWRm5qdFh1T2N5aTZBM0VCQ0k3ZnlFd2NqdWV0NXJMZS1ac0NFUzR3UFB1VEp0d0xMZ25COXI5ZjVJWU5uWHVNekxTQUtwYkRmYk1Sd213RE1uSU5SVk5zdDZCcVNTWndtaW44eGlwU2Z2UjI1T2N6LXVIV1kxNGxNaUlHZ3RYNGJnM21JOENsMEJKTlEwMHJlTkNMSnk0bEk0aEZ4bl9YT3ZMLThtN21GT1RXUlBmV19oOHRGQ2hPcXVuNXVhb3pDM1Y2a3V1dm5yOGZaRk13Y1NqSzZKNnZUbG5ra0NHLWdDd3pfbTY5dDZacjF1bVFWdHV1ZlZFdEFDbW1EZnhpQ1lQdDJBU1BFOVZWSkdkZkt4ZkoxaUVvX2loODg?oc=5)
 
 ---
 

@@ -103,6 +103,16 @@ Source: [Chennaionline](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPU25
 
 ---
 
+### [Atorvastatin users warned of 'most common side effect' by pharmacist - Wales Online](https://news.google.com/rss/articles/CBMikgFBVV95cUxPLUhXQzAtY3JHd2o3RnZYVmtNdVl1N2dmY0ZQMkNJYWNRN0dnalpZcDVELWFwcVAyLTVJSXF4QlNDejM1dW5ONEFuMWwzWV9SMFZZSUlWQlRfdmZCOVN0bl9sdUZta0Z5R2h3QWp6N2ozSW1OSWo0Vm02UkpRRDhRMHozWjJXU2ZNZ3lGUlFuZVhiQdIBlwFBVV95cUxQNGR0MEFMV2VYV3huWVAyb0lIWjJNazVPTC05TUVYa3RKWm8xZ295RHVlbzJwN1BQaDdIc2J2d1hsalJyM0EtamhSczctLU9vc1dlMjNHMlRVWDFBNGo1aFdzMlJUM2EyOElqWk54RXVWdjZJMXR2dC1OTFJnMGZzQXVGbXdQLTF4amlEcW5Ba1FYMU1IT2Jn?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Wales Online](https://news.google.com/rss/articles/CBMikgFBVV95cUxPLUhXQzAtY3JHd2o3RnZYVmtNdVl1N2dmY0ZQMkNJYWNRN0dnalpZcDVELWFwcVAyLTVJSXF4QlNDejM1dW5ONEFuMWwzWV9SMFZZSUlWQlRfdmZCOVN0bl9sdUZta0Z5R2h3QWp6N2ozSW1OSWo0Vm02UkpRRDhRMHozWjJXU2ZNZ3lGUlFuZVhiQdIBlwFBVV95cUxQNGR0MEFMV2VYV3huWVAyb0lIWjJNazVPTC05TUVYa3RKWm8xZ295RHVlbzJwN1BQaDdIc2J2d1hsalJyM0EtamhSczctLU9vc1dlMjNHMlRVWDFBNGo1aFdzMlJUM2EyOElqWk54RXVWdjZJMXR2dC1OTFJnMGZzQXVGbXdQLTF4amlEcW5Ba1FYMU1IT2Jn?oc=5)
+
+---
+
 ### [Atorvastatin users issued ‘risk of damage’ alert over 1 side effect - The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb25sZkllX19QMVRpeVREcTZNSTlGOFdybkpLT25qeXBrSVV6c1VyTmV1OFRqTklBTVpmeEsxUmJpSC1nZFlBRC10ZjlYaVpsMTFuek9seFNtbmxzcXlMVlB0YnFzQzBrcjZQSHoxZ0ZsdjhvdVFWZUEyYjA0elpOWjhaMmRlSlBzWEpB0gGQAUFVX3lxTE1mZkJNaFBBRmFvcDJVSXVQUUQ1a1laaW9HM09nT1drS05qX0dhdF9zS0N2Y0pIOWt6NFJMWmx3ZnZvOEZtUmlMWWRXQ1dwVzlQZFlkMUd6RlozS2FkRlItcW0weFREMi1XT1A4LWRGOTNJOTVkT0NnUGFmSFFfbDdwNFVIVldqdkk2LXRNZ0J5aA?oc=5)
 
 2026-12-22 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">high blood pressure</span>
@@ -544,16 +554,6 @@ Source: [Science | AAAS](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzdm
 <span class="news-basis">Link: “hipertensión” → original (approved) indication</span>
 
 Source: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZnRtclpyZzQtQ01CR0ZyVTBEcnFQWENTeG9QTkMzQ1BDc3R2WDVXUlByeUdzU2Zqc2dEbFVWMUpwMDJKVnlYaFV0a1d6ck0wWGVWLURpTXBITExuNEF0amxlSFZGckdYZllnTEdsVy0zQUxsdEQxNXN6M0tHRjBJTndFX0otTmtIT1NoQWNaNnV5NkZwLXJfNmw4ZVF5NDQ1Z2ljQzlCaVVnWk9DYWI2aVFGQzNUWUdfRXZGSGZ1WU5NUdIBvAFBVV95cUxOY1RCU29wZTQ4V21IcllzU1ZkcFg5NlJ6V051MVBVTGJtNnU1aFNUREdqdnlpdDdLdV81bjg2ZUlpZ1A1WDlsWndOWUt5TXRCNUFkdjg1UkQ1dnpEWHRzcjhHVld4czIxX1FvZUg0RXcxbjY3dG9OZzVmZ0ZYQXZUaERqNThLWnc3ck83emE2WmNsODJMTFB5U2VCdnlkbUVCYVdlWG16bEc4MTRYSGRNdUk3X2tHZjNpbEh5Uw?oc=5)
-
----
-
-### [England fan 63 in coma with brain bleed after fall abroad](https://news.google.com/rss/articles/CBMiggFBVV95cUxNOTM1N0xRS0k4eEc5eUl5NDM4OWlhc3htbG9XY1k1R1RKMUV4ZUNfTE1hZEtRamVoQllkcVJYc1U4cFZvdE9uOFVJdU1EZTk1VVptek9QLVUyOWNNeDN5ZGJpVmg1WVlXbzdPWFJRanFXNUJvZlpkZTNmMkhvbjY4UFl3?oc=5)
-
-2026-12-10 <span class="news-indication-tag">brain bleed</span>
-
-<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [NeedToKnow.co.uk](https://news.google.com/rss/articles/CBMiggFBVV95cUxNOTM1N0xRS0k4eEc5eUl5NDM4OWlhc3htbG9XY1k1R1RKMUV4ZUNfTE1hZEtRamVoQllkcVJYc1U4cFZvdE9uOFVJdU1EZTk1VVptek9QLVUyOWNNeDN5ZGJpVmg1WVlXbzdPWFJRanFXNUJvZlpkZTNmMkhvbjY4UFl3?oc=5)
 
 ---
 

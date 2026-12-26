@@ -72,6 +72,16 @@ Source: [Nottingham Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOY
 
 ---
 
+### [Atorvastatin users warned of 'most common side effect' by pharmacist - Wales Online](https://news.google.com/rss/articles/CBMikgFBVV95cUxPLUhXQzAtY3JHd2o3RnZYVmtNdVl1N2dmY0ZQMkNJYWNRN0dnalpZcDVELWFwcVAyLTVJSXF4QlNDejM1dW5ONEFuMWwzWV9SMFZZSUlWQlRfdmZCOVN0bl9sdUZta0Z5R2h3QWp6N2ozSW1OSWo0Vm02UkpRRDhRMHozWjJXU2ZNZ3lGUlFuZVhiQdIBlwFBVV95cUxQNGR0MEFMV2VYV3huWVAyb0lIWjJNazVPTC05TUVYa3RKWm8xZ295RHVlbzJwN1BQaDdIc2J2d1hsalJyM0EtamhSczctLU9vc1dlMjNHMlRVWDFBNGo1aFdzMlJUM2EyOElqWk54RXVWdjZJMXR2dC1OTFJnMGZzQXVGbXdQLTF4amlEcW5Ba1FYMU1IT2Jn?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Wales Online](https://news.google.com/rss/articles/CBMikgFBVV95cUxPLUhXQzAtY3JHd2o3RnZYVmtNdVl1N2dmY0ZQMkNJYWNRN0dnalpZcDVELWFwcVAyLTVJSXF4QlNDejM1dW5ONEFuMWwzWV9SMFZZSUlWQlRfdmZCOVN0bl9sdUZta0Z5R2h3QWp6N2ozSW1OSWo0Vm02UkpRRDhRMHozWjJXU2ZNZ3lGUlFuZVhiQdIBlwFBVV95cUxQNGR0MEFMV2VYV3huWVAyb0lIWjJNazVPTC05TUVYa3RKWm8xZ295RHVlbzJwN1BQaDdIc2J2d1hsalJyM0EtamhSczctLU9vc1dlMjNHMlRVWDFBNGo1aFdzMlJUM2EyOElqWk54RXVWdjZJMXR2dC1OTFJnMGZzQXVGbXdQLTF4amlEcW5Ba1FYMU1IT2Jn?oc=5)
+
+---
+
 ### [Atorvastatin users issued ‘risk of damage’ alert over 1 side effect - The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb25sZkllX19QMVRpeVREcTZNSTlGOFdybkpLT25qeXBrSVV6c1VyTmV1OFRqTklBTVpmeEsxUmJpSC1nZFlBRC10ZjlYaVpsMTFuek9seFNtbmxzcXlMVlB0YnFzQzBrcjZQSHoxZ0ZsdjhvdVFWZUEyYjA0elpOWjhaMmRlSlBzWEpB0gGQAUFVX3lxTE1mZkJNaFBBRmFvcDJVSXVQUUQ1a1laaW9HM09nT1drS05qX0dhdF9zS0N2Y0pIOWt6NFJMWmx3ZnZvOEZtUmlMWWRXQ1dwVzlQZFlkMUd6RlozS2FkRlItcW0weFREMi1XT1A4LWRGOTNJOTVkT0NnUGFmSFFfbDdwNFVIVldqdkk2LXRNZ0J5aA?oc=5)
 
 2026-12-22 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">high blood pressure</span>
@@ -529,16 +539,6 @@ Source: [My-personaltrainer](https://news.google.com/rss/articles/CBMi5AFBVV95cU
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [ma-sante.news](https://news.google.com/rss/articles/CBMiekFVX3lxTE5qYnpseWliRjVPX0xtSGpJaTc5UnNTRDN2SllRRnZBYy1oNTlCM3ZmMTRWUVNNWmh5M1NXV0YyWHdNXzVMWmZ1T05IYU1taVdfNXkzX1M5bWxrbUk4ME0zc29jMXFseXF5R0wwYTlXV283Vl9Cemw0Uk5R?oc=5)
-
----
-
-### [A hidden and potentially curable cause of high blood pressure may affect millions - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9RRlJxazVNZkNRMnVfU3FZY2VmZURFVWVGaTFrY2tCWFlmVHE5QlBsOHZta1lKV01SY0FNbFhUR3ExbE1FS2dGMmdFcUVpX2VyWjhOc3ItX0tjeWdkS3BWazQ5bHBmU0h3M3hfeC13OA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9RRlJxazVNZkNRMnVfU3FZY2VmZURFVWVGaTFrY2tCWFlmVHE5QlBsOHZta1lKV01SY0FNbFhUR3ExbE1FS2dGMmdFcUVpX2VyWjhOc3ItX0tjeWdkS3BWazQ5bHBmU0h3M3hfeC13OA?oc=5)
 
 ---
 

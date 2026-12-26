@@ -70,6 +70,16 @@ Source: [Nottingham Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOY
 
 ---
 
+### [Atorvastatin users warned of 'most common side effect' by pharmacist - Wales Online](https://news.google.com/rss/articles/CBMikgFBVV95cUxPLUhXQzAtY3JHd2o3RnZYVmtNdVl1N2dmY0ZQMkNJYWNRN0dnalpZcDVELWFwcVAyLTVJSXF4QlNDejM1dW5ONEFuMWwzWV9SMFZZSUlWQlRfdmZCOVN0bl9sdUZta0Z5R2h3QWp6N2ozSW1OSWo0Vm02UkpRRDhRMHozWjJXU2ZNZ3lGUlFuZVhiQdIBlwFBVV95cUxQNGR0MEFMV2VYV3huWVAyb0lIWjJNazVPTC05TUVYa3RKWm8xZ295RHVlbzJwN1BQaDdIc2J2d1hsalJyM0EtamhSczctLU9vc1dlMjNHMlRVWDFBNGo1aFdzMlJUM2EyOElqWk54RXVWdjZJMXR2dC1OTFJnMGZzQXVGbXdQLTF4amlEcW5Ba1FYMU1IT2Jn?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Wales Online](https://news.google.com/rss/articles/CBMikgFBVV95cUxPLUhXQzAtY3JHd2o3RnZYVmtNdVl1N2dmY0ZQMkNJYWNRN0dnalpZcDVELWFwcVAyLTVJSXF4QlNDejM1dW5ONEFuMWwzWV9SMFZZSUlWQlRfdmZCOVN0bl9sdUZta0Z5R2h3QWp6N2ozSW1OSWo0Vm02UkpRRDhRMHozWjJXU2ZNZ3lGUlFuZVhiQdIBlwFBVV95cUxQNGR0MEFMV2VYV3huWVAyb0lIWjJNazVPTC05TUVYa3RKWm8xZ295RHVlbzJwN1BQaDdIc2J2d1hsalJyM0EtamhSczctLU9vc1dlMjNHMlRVWDFBNGo1aFdzMlJUM2EyOElqWk54RXVWdjZJMXR2dC1OTFJnMGZzQXVGbXdQLTF4amlEcW5Ba1FYMU1IT2Jn?oc=5)
+
+---
+
 ### [Atorvastatin users issued ‘risk of damage’ alert over 1 side effect - The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb25sZkllX19QMVRpeVREcTZNSTlGOFdybkpLT25qeXBrSVV6c1VyTmV1OFRqTklBTVpmeEsxUmJpSC1nZFlBRC10ZjlYaVpsMTFuek9seFNtbmxzcXlMVlB0YnFzQzBrcjZQSHoxZ0ZsdjhvdVFWZUEyYjA0elpOWjhaMmRlSlBzWEpB0gGQAUFVX3lxTE1mZkJNaFBBRmFvcDJVSXVQUUQ1a1laaW9HM09nT1drS05qX0dhdF9zS0N2Y0pIOWt6NFJMWmx3ZnZvOEZtUmlMWWRXQ1dwVzlQZFlkMUd6RlozS2FkRlItcW0weFREMi1XT1A4LWRGOTNJOTVkT0NnUGFmSFFfbDdwNFVIVldqdkk2LXRNZ0J5aA?oc=5)
 
 2026-12-22 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">high blood pressure</span>
@@ -527,16 +537,6 @@ Source: [The Sun](https://news.google.com/rss/articles/CBMikAFBVV95cUxQLUJJSTQ5Q
 <span class="news-basis">Link: “hipertensión” → original (approved) indication</span>
 
 Source: [ConSalud](https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3ZQVnRvX1JlUXd2NGRNNHM4aWtuY3E0YXdndEpkb3hsVHc1XzRmT3RWTllLZHlZOEZYWXp1QWlxU25tYXJ2cUVraWtHZzNnalh6RVdxWXFBMnMxRl93RzdqZ2lpNXFrYmNKZXhmNkNPTVdLY0cwUjVsNmxkaktZU2E0cHpGQnYxbW5SWUJjdE5qZnNMZUhJLU1oZjlQT1hPRXVFTXJwQlF6ZnU2RXdRZF9aYzRQdzA?oc=5)
-
----
-
-### [Hope for millions as cheap 6p supplement found to slash 'silent killer' high blood pressure in DAYS - The Sun](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ3ZhTV9tQTY4WjAxaERTM0JNWGlpMlctZVVtOW9RMmdtZm5ESjA3SXFBcHJWblctX2w4R0ZQWThnNlgxVlp3SkowUzJaaHRuR1k3REVHMkdMVk53aHB6enZrUnkyTkU2dXJ6ZDA2NnFETHFFT1hUUkpKYTZRMjJINlV2d2lBQWV6?oc=5)
-
-2026-11-27 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ3ZhTV9tQTY4WjAxaERTM0JNWGlpMlctZVVtOW9RMmdtZm5ESjA3SXFBcHJWblctX2w4R0ZQWThnNlgxVlp3SkowUzJaaHRuR1k3REVHMkdMVk53aHB6enZrUnkyTkU2dXJ6ZDA2NnFETHFFT1hUUkpKYTZRMjJINlV2d2lBQWV6?oc=5)
 
 ---
 

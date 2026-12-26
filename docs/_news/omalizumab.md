@@ -53,6 +53,16 @@ Source: [KISS FM](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa1ZOR0o3M
 
 ---
 
+### [Atypical Carcinoid Tumor Mimicking Asthma: A Case Report](https://news.google.com/rss/articles/CBMimgFBVV95cUxOenY3SHZZZ2VHbkhYQnhMR3N0blB0eG44dDVxM2Y4LURDdjVaTFNGNHg4YklkeXk4QldLQ2Nyak10elVZUFZGQks2a3M4d3g4ZkFTY3UwVlVLRnlFLTNsZDkxTXRVRjlkQmdGY2Z3QzhWRnlkTTc5ZEdaZjNmTlNsdnNOTG1veXFkVWNWdkpNMWtXZE0wWFhQRDdR?oc=5)
+
+2026-12-25 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimgFBVV95cUxOenY3SHZZZ2VHbkhYQnhMR3N0blB0eG44dDVxM2Y4LURDdjVaTFNGNHg4YklkeXk4QldLQ2Nyak10elVZUFZGQks2a3M4d3g4ZkFTY3UwVlVLRnlFLTNsZDkxTXRVRjlkQmdGY2Z3QzhWRnlkTTc5ZEdaZjNmTlNsdnNOTG1veXFkVWNWdkpNMWtXZE0wWFhQRDdR?oc=5)
+
+---
+
 ### [Top 5 pediatric atopic dermatitis videos of 2026: Diagnosis, topicals, and escalation - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOEwzNHFJcndjTjVIdEhrTUR3S0o4MjYxWHNENzR2MDlCUVNLV3YtZGxQZFhNU1BvbWgzVWlkM0xqbVotX3Bsd2JYVk50djUtU1Y1M29GNGFleFptVUdzZnlfNEJxNGtOOVlxU25na1dldXZPUEVJNjVESVdyZ3NVWEs4MHc0eXAzQ3ByYkltUDlYRVl4RU40?oc=5)
 
 2026-12-24 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
@@ -530,16 +540,6 @@ Source: [The Dermatology Digest](https://news.google.com/rss/articles/CBMiswFBVV
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [Tribal News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ0JsWG55RHhNN2x6ZVRKaGQ1cXlLMGNOcVlUdDJWd0hickVRWEJKOXBhMGhuOTZsU0ZqOTE3NTcxN0owNFUxTUlkTE54ZzkzcThBQkJaUWpzRElTNDVGbFJ3MF9haUxxWHprWHpkbGpsQklldWZtOURaVmFhZ2pzSE1SS0V3S29ZOUVnVXB3bnU0UHBxdk82cnVyTGljRGtwRHVfbmZZN1k0b3M?oc=5)
-
----
-
-### [Ruxolitinib Cream Add-On to Biologics Well Tolerated in Atopic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTkl5REhOT2NwbHZJcGlfR2RwdExyZkJkd3BCZTVCVnJoOHJFcmpBVkpYT2xVQU9nUUtUTlFvTFdZemZhd3MtUG5YRkEwWVdhR1BPanlfd0JIbUgyTDl4MEpwRnJqV1JiMkRWQ1lFWHluWEdSbGx2aXhTMDVnMjNmLUVWeEo0WS14RHB5TGZVdG1CNHFmN18xemlGMmxDY1Y0bmlxQ0RaTDU?oc=5)
-
-2026-12-07 <span class="news-drug-tag">Ruxolitinib</span> <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTkl5REhOT2NwbHZJcGlfR2RwdExyZkJkd3BCZTVCVnJoOHJFcmpBVkpYT2xVQU9nUUtUTlFvTFdZemZhd3MtUG5YRkEwWVdhR1BPanlfd0JIbUgyTDl4MEpwRnJqV1JiMkRWQ1lFWHluWEdSbGx2aXhTMDVnMjNmLUVWeEo0WS14RHB5TGZVdG1CNHFmN18xemlGMmxDY1Y0bmlxQ0RaTDU?oc=5)
 
 ---
 

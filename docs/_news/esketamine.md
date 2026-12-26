@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Esketamine. 2 predicted indications."
 permalink: /news/esketamine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Esketamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Esketamine?">
-<strong>Esketamine</strong> currently has <strong>39 news articles</strong>, with 2 predicted indications.
+<strong>Esketamine</strong> currently has <strong>38 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Esketamine with the latest h
 <p><a href="{{ '/drugs/esketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (38)
 
 ### [Genetic risk for depression consistently linked to heart and metabolic disease - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
 
@@ -413,16 +413,6 @@ Source: [franceinfo](https://news.google.com/rss/articles/CBMirgJBVV95cUxPVXFxUV
 <span class="news-basis">Link: “depressione” → original (approved) indication</span>
 
 Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUjNMeGxFdlozSUFUV2dPdE9YMU8xcm5qakVXY2ExT091OWJlb3ppRDIwSWJVNVlldUJZejhCRlRrQUxmYU5UTGtWOXQ4RElid0U5VHN5TXk3QWoxZWwwUmxGNF9SRV9nWXpjYkNmb2FTZU5qQ29YRVpEcWdWcEM2dnhNUGl2MFVCY1dfNXFXeDFWdVA2MGZjUzk3YlRGTTlPc1RoZjJScHR1eEhHbnNYa2tuQjlXMG9m?oc=5)
-
----
-
-### [Alzheimer : la dépression pourrait être l’un des premiers signes](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNXlqZGxJekh0RjlYNHZNZlhqTlJiak1zam9EMmh2MUFwZjNXMmRTUnU1VXpxTmpwZUpvUmZsZENCTE9nRlJXRUFzbHkyb0YyYmU2RDBhLTdQVWVVNnFITGFKUC1pcmRYNmg1bU5BT0FqOHdKWnhYYjM2aFVkbDc1aHZsRTIxM09NU3oyTg?oc=5)
-
-2026-11-26 <span class="news-indication-tag">dépression</span>
-
-<span class="news-basis">Link: “dépression” → original (approved) indication</span>
-
-Source: [ma-sante.news](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNXlqZGxJekh0RjlYNHZNZlhqTlJiak1zam9EMmh2MUFwZjNXMmRTUnU1VXpxTmpwZUpvUmZsZENCTE9nRlJXRUFzbHkyb0YyYmU2RDBhLTdQVWVVNnFITGFKUC1pcmRYNmg1bU5BT0FqOHdKWnhYYjM2aFVkbDc1aHZsRTIxM09NU3oyTg?oc=5)
 
 ---
 

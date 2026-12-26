@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "parkinsonism (parkinson disease) News"
+title: "maladie de Parkinson (parkinson disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about parkinsonism (parkinson disease). 28 articles, 1 related drugs."
+description: "Health news about maladie de Parkinson (parkinson disease). 30 articles, 1 related drugs."
 permalink: /news/parkinson-disease/
 last_modified_at: 2026-12-26
 ---
 
-# parkinsonism (parkinson disease) News
+# maladie de Parkinson (parkinson disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about parkinsonism (parkinson disease)?">
-<strong>parkinsonism (parkinson disease)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about maladie de Parkinson (parkinson disease)?">
+<strong>maladie de Parkinson (parkinson disease)</strong> currently has <strong>30 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “parkinsonism” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “maladie de Parkinson” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “parkinsonism” and li
 </ul>
 </div>
 
-## Related News (28)
+## Related News (30)
+
+### [Pourquoi la maladie de Parkinson touche-t-elle plus les hommes que les femmes ? - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRHZvckpiMHhsODItR2pmaGhUUll4dUF4RmMtUXJndklnSGlDc0tKa214NTFmMmtrNFBIUGZQdkpKYk9QWEdQWXFKTG1BeDIwXzJWd2xYMmxCS21sT1NxZDNDRUhxWGI4ZmJ1ZmFfZDVJU20tV2pzcVd5S1Z4ZWJsY3NtTnNnY0JEQkZsdXZfVmoxWkNHQnlHUUxGdUtfTThZLV9XYlRZdWc5b0E3TzJZek8wc1BzVzlNdklSblF0NXlfdw?oc=5)
+
+2026-12-26
+
+Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRHZvckpiMHhsODItR2pmaGhUUll4dUF4RmMtUXJndklnSGlDc0tKa214NTFmMmtrNFBIUGZQdkpKYk9QWEdQWXFKTG1BeDIwXzJWd2xYMmxCS21sT1NxZDNDRUhxWGI4ZmJ1ZmFfZDVJU20tV2pzcVd5S1Z4ZWJsY3NtTnNnY0JEQkZsdXZfVmoxWkNHQnlHUUxGdUtfTThZLV9XYlRZdWc5b0E3TzJZek8wc1BzVzlNdklSblF0NXlfdw?oc=5)
+
+---
+
+### [Pneumonia Tops Direct Causes of Death in Neurodegeneration](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORG5kS1BJRS1RVXZ4Sm1HWmdEUGROcFg1eUZtb0JZVkdhLVhfU3VXQmlfMXZiV0VmbFhfVnB2Z3Mwc2NnWnFqOHRHSDJoVlF6OVRvNW5CUzdtSmNaajdta1pkMjZxbmF5LU1NSEJfYXVEWldlQVp4UGYxcS1udDB0VHpNdDQteTNfSVIzYjlZLTh3S3FEVEVXeUVySDVQT3dlMHN4Q2RvWUs?oc=5)
+
+2026-12-24
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORG5kS1BJRS1RVXZ4Sm1HWmdEUGROcFg1eUZtb0JZVkdhLVhfU3VXQmlfMXZiV0VmbFhfVnB2Z3Mwc2NnWnFqOHRHSDJoVlF6OVRvNW5CUzdtSmNaajdta1pkMjZxbmF5LU1NSEJfYXVEWldlQVp4UGYxcS1udDB0VHpNdDQteTNfSVIzYjlZLTh3S3FEVEVXeUVySDVQT3dlMHN4Q2RvWUs?oc=5)
+
+---
 
 ### [Locus Coeruleus Volumes Link to Blood Pressure in Parkinsonism](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRGp1MVlKdElLZkRYdlJiU2FSYnVqTjM4NnJ5aTdkZkhvSkNFRERVZy1CckxuZ0otYUR5U0tsVk9zeS1odXoyanZKb0w2VWJfSU9JNU50N3V1UGhQeE15UWpkeXFFM3phaGoyc2kwYmlpVTRsUmNrWElUSkpPUllVWFZCc0tEVm5ISzVlRXl6ZTM?oc=5)
 

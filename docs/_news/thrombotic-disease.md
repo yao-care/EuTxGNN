@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about blood clots (thrombotic disease). 34 articles, 2 related drugs."
 permalink: /news/thrombotic-disease/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # blood clots (thrombotic disease) News
@@ -33,11 +33,11 @@ This page brings together the latest health news about “blood clots” and lis
 
 ## Related News (34)
 
-### [Center for Vein Restoration to spotlight blood clots and new vein treatments at national conference - PR Newswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkdvSmRpV2VLRHFpWDh1dG52cjdKWW5ORHh3WWVZTE1QYzhHYXFQVnRSRElFLWlIbVNzMDg2OWxjUTc3VjBralRMVnUxWFVqZ0ZyZ3dJOVFxSkR5UmtCb3E1MGJQTDN3d1pkR3k0aHpRUV80akIzQ0hOOFVtRmoxMElVWG04Z0dqRDZRODRhNjY4Y2xLWFpGMVN5aHVhTkZHZWIzRUg2UEdLTHpzMUhoS3NYX3NrM0c0VVd0WnB6dFhjMVJQbllFdjB1YWlfVzJ4ZWVpOTRWZExKS2pMZUhKUktfdW9YTjNiUTFn?oc=5)
+### [Center for Vein Restoration to spotlight blood clots and new vein treatments at national conference](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNalFOSldzMVJXeG9NNHFoTDl0VkdPNEhGc1BIMTVWN1I1Z19Sc1duVnlYYy1uVlJBQWZTNy1lV1FXTlBrNGNEMjFRMVgxOXN1WWhCSE5OWFpPcF9UX1VncURpcEp3bGJMVEpmNVRBSUpHTmJ2WXROenlhQ3lic0E3YW5XSVlKY2dvZGJIVDJuVU5MQ1lTTW5VQkctR2tQQmlQX2ZRWlJHTE5OWEFia080SFk2SGJJVnlpV3MyeGp3ODFLUjVvWXdaSGh3dG41UDBUYl9wMzlhNGJIdThlZE02cHVrTS1IRXNtenc?oc=5)
 
 2026-12-23
 
-Source: [PR Newswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkdvSmRpV2VLRHFpWDh1dG52cjdKWW5ORHh3WWVZTE1QYzhHYXFQVnRSRElFLWlIbVNzMDg2OWxjUTc3VjBralRMVnUxWFVqZ0ZyZ3dJOVFxSkR5UmtCb3E1MGJQTDN3d1pkR3k0aHpRUV80akIzQ0hOOFVtRmoxMElVWG04Z0dqRDZRODRhNjY4Y2xLWFpGMVN5aHVhTkZHZWIzRUg2UEdLTHpzMUhoS3NYX3NrM0c0VVd0WnB6dFhjMVJQbllFdjB1YWlfVzJ4ZWVpOTRWZExKS2pMZUhKUktfdW9YTjNiUTFn?oc=5)
+Source: [StreetInsider](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNalFOSldzMVJXeG9NNHFoTDl0VkdPNEhGc1BIMTVWN1I1Z19Sc1duVnlYYy1uVlJBQWZTNy1lV1FXTlBrNGNEMjFRMVgxOXN1WWhCSE5OWFpPcF9UX1VncURpcEp3bGJMVEpmNVRBSUpHTmJ2WXROenlhQ3lic0E3YW5XSVlKY2dvZGJIVDJuVU5MQ1lTTW5VQkctR2tQQmlQX2ZRWlJHTE5OWEFia080SFk2SGJJVnlpV3MyeGp3ODFLUjVvWXdaSGh3dG41UDBUYl9wMzlhNGJIdThlZE02cHVrTS1IRXNtenc?oc=5) · [PR Newswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkdvSmRpV2VLRHFpWDh1dG52cjdKWW5ORHh3WWVZTE1QYzhHYXFQVnRSRElFLWlIbVNzMDg2OWxjUTc3VjBralRMVnUxWFVqZ0ZyZ3dJOVFxSkR5UmtCb3E1MGJQTDN3d1pkR3k0aHpRUV80akIzQ0hOOFVtRmoxMElVWG04Z0dqRDZRODRhNjY4Y2xLWFpGMVN5aHVhTkZHZWIzRUg2UEdLTHpzMUhoS3NYX3NrM0c0VVd0WnB6dFhjMVJQbllFdjB1YWlfVzJ4ZWVpOTRWZExKS2pMZUhKUktfdW9YTjNiUTFn?oc=5)
 
 ---
 
