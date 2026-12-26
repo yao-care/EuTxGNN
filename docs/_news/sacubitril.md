@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Sacubitril. 5 predicted indications."
 permalink: /news/sacubitril/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-26
 ---
 
 # Sacubitril News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Sacubitril?">
-<strong>Sacubitril</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
+<strong>Sacubitril</strong> currently has <strong>5 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Sacubitril with the latest h
 <p><a href="{{ '/drugs/sacubitril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Diabetic Kidney Disease Pipeline Analysis 2026: Phase III](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0xHU3YtTGdwNTJCSVhmRWhlMXEyVFZvXzJ1S05ybjBod2V5WWo2c2J6TzZYcE43QUloLUtucHRyZExIZHY5ak1WVnpEUFlzQVZTdk9EQ1FTZE1KVFJzNmhFNXB0TjMzYkx3cEhHWGE5MzJiTXR6c3dhaFQtTWpIQkhRUmhwOTVfV25hZldLNkg5X3FlUTFJ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0xHU3YtTGdwNTJCSVhmRWhlMXEyVFZvXzJ1S05ybjBod2V5WWo2c2J6TzZYcE43QUloLUtucHRyZExIZHY5ak1WVnpEUFlzQVZTdk9EQ1FTZE1KVFJzNmhFNXB0TjMzYkx3cEhHWGE5MzJiTXR6c3dhaFQtTWpIQkhRUmhwOTVfV25hZldLNkg5X3FlUTFJ?oc=5)
+
+---
 
 ### [Longer Sleep Duration May Be Associated With Increased Risk of Diabetic Nephropathy in Type 2 Diabetes:... - Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSW1lTnRldHRadmpXdm9UcXV1clNHRUhzTGtoeTY2bDJMendrSUotakZPcEFDRklVM0lDWEdQYVJhd2M2SHZqSS1QZkJpa2YtTDhsaWdzdW5Jcm5KaVBtQU9qMHBtVG1SMDIwR2cyTEpjS2RmVVNRVFF4NUtpMnRqTFp1SF9zOUF3WVZGdjVybEFyT1ZEUElWZlptTVBlVTFSS0Vpcm45LXU1bkU1QjJOWm9tTF9tNTh5NWxXRmhfWXd5cmJ0ZkhDOWVOMDZTVWhWd05MUk9BV1JRaVFHcl9taDJxLUtXTWg5bDBjZWFSaHjSAfYBQVVfeXFMTlp2dWQzZnJIUFVNbFVJdEd2Skw0cTlxYnRuZDVvQmRyd1k3ZV9aRkd4QXV3M0tVanpzeVFoaFV0aF9ldW1NWkdLMUl1QXZTZzdXQXpCb0FfUkxmVUFuZlhRSFlRSElTOERFQVNjMTdlN3RCRXhIQlozaG03VWZWeEJWTHRVUjJYa2lCYjY1a3BDandJNDJwSDU5Y1Z4M2lQQXhaaTVFN0tURmhhcmFxMnl2bVotZGgzRmJVZFVWTUVXbzBBZFlXRFBTSWtBejZlX21NWHVXVktVQUg3Q3hsNGtRSUhtNmxjaUJrSUcxcDR4UXpRX3hn?oc=5)
 

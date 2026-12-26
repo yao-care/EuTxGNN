@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Prilocaine. 10 predicted indications."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Prilocaine News
@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 
 ## Related News (50)
 
+### [Top 5 pediatric atopic dermatitis videos of 2026: Diagnosis, topicals, and escalation - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOEwzNHFJcndjTjVIdEhrTUR3S0o4MjYxWHNENzR2MDlCUVNLV3YtZGxQZFhNU1BvbWgzVWlkM0xqbVotX3Bsd2JYVk50djUtU1Y1M29GNGFleFptVUdzZnlfNEJxNGtOOVlxU25na1dldXZPUEVJNjVESVdyZ3NVWEs4MHc0eXAzQ3ByYkltUDlYRVl4RU40?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOEwzNHFJcndjTjVIdEhrTUR3S0o4MjYxWHNENzR2MDlCUVNLV3YtZGxQZFhNU1BvbWgzVWlkM0xqbVotX3Bsd2JYVk50djUtU1Y1M29GNGFleFptVUdzZnlfNEJxNGtOOVlxU25na1dldXZPUEVJNjVESVdyZ3NVWEs4MHc0eXAzQ3ByYkltUDlYRVl4RU40?oc=5)
+
+---
+
+### [Abrocitinib Demonstrates Sustained Efficacy in Atopic Dermatitis Through 2 Years: JADE EXTEND Trial - Medical Dialogues](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOHoxWDJROEpyV1ZLOEpLak53Tk9SMzktOWtZRENlUXhFMHo5QVN6ZHhmS0QxZEZKeWlpQ3hMOEhFaHVYWlVROUp1RXVmU2RESjAzdWtSZ05hMFFvcEU1QXZEM1RtUVFTWEZlNnpJX1NEQnJfVy1HOGhUVTRzOHdVQ0EwQWJfX3RmcWNNV0NqaklfeWphNnllSjUwSzl0b0kzUXQxNVlYam9zY2hOeGRMa2RxRnFQQkMwel8weGhMaHM3Z2Noa3gyX19uTm1DYVpWLWZTa1JLUWc4RXotZnJ4OFFMdEXSAeoBQVVfeXFMUEJHczVuMHE3b3pIa2VEZk9hblJvSjBwQVZTbjI4U0pXUy1XYW9BVlNySVp2R0xNTkY0SFNiZlNLbW9GM3VRS1pjVUdMRk5UbFEweXRGOXBjek5haFY2SXRZYTJiWEJBWWV0bE1nRVFNbHpPTVRqUWNNVWlyOW1LNlFPRlJnd0dLNFBRZVlvcjdZS1R3bDYzMDRTN0d3dm9IVUhHVXhYQXB4NUJ3cktVODItcU5ZU1N4amtiQUtiUzRjTHJEMWFyUS1aSjROai1jdFQ1ZlFxTGNRU3d5MUwzTXJ6eVExN0dfTGZ3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOHoxWDJROEpyV1ZLOEpLak53Tk9SMzktOWtZRENlUXhFMHo5QVN6ZHhmS0QxZEZKeWlpQ3hMOEhFaHVYWlVROUp1RXVmU2RESjAzdWtSZ05hMFFvcEU1QXZEM1RtUVFTWEZlNnpJX1NEQnJfVy1HOGhUVTRzOHdVQ0EwQWJfX3RmcWNNV0NqaklfeWphNnllSjUwSzl0b0kzUXQxNVlYam9zY2hOeGRMa2RxRnFQQkMwel8weGhMaHM3Z2Noa3gyX19uTm1DYVpWLWZTa1JLUWc4RXotZnJ4OFFMdEXSAeoBQVVfeXFMUEJHczVuMHE3b3pIa2VEZk9hblJvSjBwQVZTbjI4U0pXUy1XYW9BVlNySVp2R0xNTkY0SFNiZlNLbW9GM3VRS1pjVUdMRk5UbFEweXRGOXBjek5haFY2SXRZYTJiWEJBWWV0bE1nRVFNbHpPTVRqUWNNVWlyOW1LNlFPRlJnd0dLNFBRZVlvcjdZS1R3bDYzMDRTN0d3dm9IVUhHVXhYQXB4NUJ3cktVODItcU5ZU1N4amtiQUtiUzRjTHJEMWFyUS1aSjROai1jdFQ1ZlFxTGNRU3d5MUwzTXJ6eVExN0dfTGZ3?oc=5)
+
+---
+
 ### [Smaller surgery helps MU Health Care doctors treat back, nerve pain with fewer side effect](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWtMSFhMaXRHV0NGV0xsTzhQSzZqcW01TXhfaHlpUW9DZWg5YjRWTm1raVRXNmNiQVBTei1TQWt4TXotbnlzLTRDd2c0a2p2TVIzNUxjaExIRGdUOGZGVVVMa1NQZUtfVWFnU0xjVnVNbU56c2NtNS1iSld0dE05dVZZSldXdnBZZUdxSXBmMXBld1VXN1JNVmtkV014Vk9JbTFMMWV3SzBpdmdYMUY0cjBFRXdQcGYwM2NuWlZCR0daaXVDUndaa0lxRU01UGREVEZOTw?oc=5)
 
 2026-12-24 <span class="news-indication-tag">nerve pain</span>
@@ -51,6 +71,16 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
 
 Source: [KRCG](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWtMSFhMaXRHV0NGV0xsTzhQSzZqcW01TXhfaHlpUW9DZWg5YjRWTm1raVRXNmNiQVBTei1TQWt4TXotbnlzLTRDd2c0a2p2TVIzNUxjaExIRGdUOGZGVVVMa1NQZUtfVWFnU0xjVnVNbU56c2NtNS1iSld0dE05dVZZSldXdnBZZUdxSXBmMXBld1VXN1JNVmtkV014Vk9JbTFMMWV3SzBpdmdYMUY0cjBFRXdQcGYwM2NuWlZCR0daaXVDUndaa0lxRU01UGREVEZOTw?oc=5)
+
+---
+
+### [Shaperon Receives Japanese Patent Grant Decision for Drug Candidates Targeting Atopic Dermatitis and Dry Eye Disease](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oQWFjamltQkxjMFR1NnI1ZjRzN2tTYkNVQVJjOFRmeVltZHZBZFJtR1hxU0ZLZEhaWmdqUEtOUmVkODg1N1F6TnozTmxSSFFoall4U053?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">eye disease</span> <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oQWFjamltQkxjMFR1NnI1ZjRzN2tTYkNVQVJjOFRmeVltZHZBZFJtR1hxU0ZLZEhaWmdqUEtOUmVkODg1N1F6TnozTmxSSFFoall4U053?oc=5)
 
 ---
 
@@ -81,6 +111,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Syracuse.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMTQxbFU0WUg0SGpWb1lsUi1fb1R4LTZhdU50UWp5RkpVSy1qUXlRY04xZ0dVaFdteXJMVWFSeU94RHdPVk12QnZuZUtPa3E3eTZoU0JOaEdFSlR2dUxtOXRWOUM5QmtYY2Z1ZG1wcVhhY1RmdEMxeVNGRThtQ1BieEtzbGs5VDRITXY1cFF4eUFnSV9oa0hhdXI5RGs0YThBTUg5UTc5c1hYRjNFc2IzTURXSDEtMHZBcUZLekVucUtJV0ppSndzbzgxVFQ2RTF2aXc?oc=5)
+
+---
+
+### [Adults With Atopic Dermatitis Had More Positive Patch Reactions in Study](https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlxNWwzLUl6dnduX1JrNUtIV3NaZ0g2ekZzWjRQU3AxblFyY3UxUDhXRVl2dXlwVlJGNzBQbURPaFpCd2VRTXhwWXU2bWV2Y0F1VENJejh5YTVLOEJTUGZZQ2xlemRRSTBQS2NCMzZWdGhwcUlXZzRSckFuelFwVHZCb0JGTHRYTDU0YWxrdjVUc0xYdWxEbnI0dFF1dw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlxNWwzLUl6dnduX1JrNUtIV3NaZ0g2ekZzWjRQU3AxblFyY3UxUDhXRVl2dXlwVlJGNzBQbURPaFpCd2VRTXhwWXU2bWV2Y0F1VENJejh5YTVLOEJTUGZZQ2xlemRRSTBQS2NCMzZWdGhwcUlXZzRSckFuelFwVHZCb0JGTHRYTDU0YWxrdjVUc0xYdWxEbnI0dFF1dw?oc=5)
 
 ---
 
@@ -181,6 +221,16 @@ Source: [The Economic Times](https://news.google.com/rss/articles/CBMiogJBVV95cU
 <span class="news-basis">Link: “allergic asthma” → predicted indication “allergic asthma” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
+
+---
+
+### [Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5); “rhinitis” → predicted indication “rhinitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMinwFBVV95cUx
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [PC Gamer](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbzM1SmRNU3VSTklPWXMzeGJQNk1xamxaTFM2X1BrVmxZNGdkUGNxWGctZE56OUxkZEhxd1FUN1phUHBGNEtKV3hlNU5zREdla21tLUxmZm10TjZFWE9UWUk2TVR0TjBYeHRwZmFGbzR5eEF0cjFtenBxb0NxakI4ZzFGdHNLR0tQSFFJeGdodVpDYUZvN0thdElxQVNzdHJnSjBsQThTelQwd1k5UUVhdHFEU015VmZ4amhJOVJMdmFHdUxKZW9yS2Y1NlNnQXU2alFvR1ZIdw?oc=5)
-
----
-
-### [Allergic Rhinitis Linked to Sex-Specific Corneal and Pupil Differences in Children](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHVnSm9FUFdhNllIdEx0Z0E4YnlSZ0xFZ2NvZ2JpSU1ycGFkUTEtdDlJRXBxYkM1algxYkV5WW1feGtCV3dxOVNtUVlLRWRIZzNSWWxhYXVJNVQ0OFJOeXQzQV84bmh5UjVncmJVMEhDcGhCRzV1SlRnQ01qbGNMTkw3Q2JCRS0zaE53ZEVHbXN5ZnhnUG1LX0RSUTFPVmw4by1mWDJ5UWlGQTA?oc=5)
-
-2026-12-06 <span class="news-indication-tag">rhinitis</span>
-
-<span class="news-basis">Link: “rhinitis” → predicted indication “rhinitis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHVnSm9FUFdhNllIdEx0Z0E4YnlSZ0xFZ2NvZ2JpSU1ycGFkUTEtdDlJRXBxYkM1algxYkV5WW1feGtCV3dxOVNtUVlLRWRIZzNSWWxhYXVJNVQ0OFJOeXQzQV84bmh5UjVncmJVMEhDcGhCRzV1SlRnQ01qbGNMTkw3Q2JCRS0zaE53ZEVHbXN5ZnhnUG1LX0RSUTFPVmw4by1mWDJ5UWlGQTA?oc=5)
-
----
-
-### [US Adults Continuing Tralokinumab Reported 52-Week Atopic Dermatitis Improvements in Uncontrolled Cohort](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcjNYU0M4RC1YUjgxZjhKT2ZKVjYtY1ZLeHpjY3ZydnRVRlNNU1RfM1JZd2FrSmhscUxoSWFlQlY5Y1NqcC1zbGdFcURSRWxIOG01NEpzaEhaQWtNMnFpQlJ3NUl2bFVfRmF6bHFmRm1McjhFMW9rbkRzc2JZS1U5bllpdzhDN1hRRUZBd2s2OW1KaFJ2aGtnWkQwS0ZJOTFsU1ZncmFoRkpKakxrNHlnWVpGdkhUQUVEYVhHUmNyU0ZlME5McEhaYw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcjNYU0M4RC1YUjgxZjhKT2ZKVjYtY1ZLeHpjY3ZydnRVRlNNU1RfM1JZd2FrSmhscUxoSWFlQlY5Y1NqcC1zbGdFcURSRWxIOG01NEpzaEhaQWtNMnFpQlJ3NUl2bFVfRmF6bHFmRm1McjhFMW9rbkRzc2JZS1U5bllpdzhDN1hRRUZBd2s2OW1KaFJ2aGtnWkQwS0ZJOTFsU1ZncmFoRkpKakxrNHlnWVpGdkhUQUVEYVhHUmNyU0ZlME5McEhaYw?oc=5)
-
----
-
-### [This is Holly Vivian. She spent five years being dismissed by doctors who laughed in her face and called her a time-waster before she was diagnosed with stage 4 brain cancer. 😢 Holly first went to see a doctor in her early 30s with severe migraines and visual](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOU2RxOXZJSnhCZ2RjajJnTHkzb1ByQVV2cmxJQy0tbF9weUhHLXhQZXZCbl9kdTBwVFlsaFMxUTA0RTY3Y1BGRl9yYzhWQk42Z3hJc3VkTjRSNG1DY012OUdUSk5zYlprY1hFR3FIN0ZCc3R0YUlqQWJKQVdsajhhQ3VsZjZOWldWZXJpNndmQ3JLY18tUTAzZFF5QkVPRVJOTzVkMGVWamF6V2xjMkF1d1JwcW4wYUNCVWZ2LXhqaDVHMk9uRlAyeldfYWY2ZHVyc0Y5U0JpMk1ycUk3MXZKeg?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOU2RxOXZJSnhCZ2RjajJnTHkzb1ByQVV2cmxJQy0tbF9weUhHLXhQZXZCbl9kdTBwVFlsaFMxUTA0RTY3Y1BGRl9yYzhWQk42Z3hJc3VkTjRSNG1DY012OUdUSk5zYlprY1hFR3FIN0ZCc3R0YUlqQWJKQVdsajhhQ3VsZjZOWldWZXJpNndmQ3JLY18tUTAzZFF5QkVPRVJOTzVkMGVWamF6V2xjMkF1d1JwcW4wYUNCVWZ2LXhqaDVHMk9uRlAyeldfYWY2ZHVyc0Y5U0JpMk1ycUk3MXZKeg?oc=5)
-
----
-
-### [Oilers Recall Marjala as Hyman Misses Road Trip with Migraines](https://news.google.com/rss/articles/CBMikwFBVV95cUxPNUNISHU5UW1XT1AzZHFJa2xER2ttQXlUWlVDQzJhM2hPWWVESDVqNHhMWWtKUjlVQnlpc2NuZ3FaMHIzS2dlbkFuOFNneTNmc0w2X3BzanNEUVMzVFROOFZETjFxSVJ6N204Q0VIM0dwY2I2LTV5ZmhrMTk5MUE1Vnh3aHlXRWpXejJyRkotMmhzSEU?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [SSBCrack](https://news.google.com/rss/articles/CBMikwFBVV95cUxPNUNISHU5UW1XT1AzZHFJa2xER2ttQXlUWlVDQzJhM2hPWWVESDVqNHhMWWtKUjlVQnlpc2NuZ3FaMHIzS2dlbkFuOFNneTNmc0w2X3BzanNEUVMzVFROOFZETjFxSVJ6N204Q0VIM0dwY2I2LTV5ZmhrMTk5MUE1Vnh3aHlXRWpXejJyRkotMmhzSEU?oc=5)
-
----
-
-### [Oilers place Hyman (migraines) on IR; call up Marjala](https://news.google.com/rss/articles/CBMikwFBVV95cUxOMkVUWnBYRk4wLWxBS0ZTVE0xSUJMOTlVajVrMWMxSV9FdnlJc1F3X25OSHZnSnZuckFJUHVwOHVHZmMtV2JSZEtmamJscWtyM3hGckNhaTk2UTV6N0FBMW5yTWdlWXhXSGFjSEVHZFRsRUs3VDJXUkFrLXMtdG16R3lXbUJWT1VrRHBTZ01TWDRPeGs?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [TSN](https://news.google.com/rss/articles/CBMikwFBVV95cUxOMkVUWnBYRk4wLWxBS0ZTVE0xSUJMOTlVajVrMWMxSV9FdnlJc1F3X25OSHZnSnZuckFJUHVwOHVHZmMtV2JSZEtmamJscWtyM3hGckNhaTk2UTV6N0FBMW5yTWdlWXhXSGFjSEVHZFRsRUs3VDJXUkFrLXMtdG16R3lXbUJWT1VrRHBTZ01TWDRPeGs?oc=5)
 
 ---
 

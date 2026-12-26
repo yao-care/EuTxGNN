@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Telmisartan. 9 predicted indications."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Telmisartan News
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 <li>pulmonary hypertension owing to lung disease and/or hypoxia</li>
 <li>pulmonary hypertension with unclear multifactorial mechanism</li>
 <li>malignant hypertensive renal disease</li>
-<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 brain haemorrhage</span></li>
+<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 brain bleed</span></li>
 <li>Braddock syndrome</li>
 </ul></li>
 </ul>
@@ -50,6 +50,26 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMiggFBVV95cUxPaGIxNzN5UFZKekZMWTdKMmM4NDVGQ1ZlVm1ZY2hob0ViRnBpYl8zeXVLaEIwSnVPdFVSTVVqNE1wVlk0R0UtUkRwVFVhMG5DcnVXRE5fblZ4djVtdWVLQjJNUzJXMFlteHJiMTI2UnZEMTFPT0hPOFByMFFyNlBiNkpB0gGHAUFVX3lxTE53czViNDBjTmF5cXRMbGZfZGZZeDYtSFJOVGxtQzg3aldnT3pQNkp2My1ZNjY3bmloaDhvRGdEUEdZSnFXVlYyTWo3REFQTXpvMndGUy1JYkx6aW9sMmJGTTNTczZhUnZ0YXJnQ1YyMDhGcGd4alZzd2VGSHB3MUUxSGs2ZzlGbw?oc=5)
+
+---
+
+### [Beta-Blockers Linked to Higher Risk of Microvascular Complications in Hypertension: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeGpuYmlSazNZQUZBcTAtWi1rcVV0RlZtaVBnWklOWFZ1bzRRUV9SNDVKY2wtTWhOdEtlWV9UTjVyNzQ3azlaTEFfMDBYV1daY3ZuYnI5d0ViaDBIZTZ5VWNrTXdiNDQ1M2VZMFhqZHBQNWNGYTJCWW1vR2RlUDZiY1FjMU5IOUNWS2NQanlkQjN3dUVRQlBCUVVnZ0t4SUFHazN3YkljdnlmN2pEQU1GWndGTHV5aWxIektBM0lxaHN0VmM4TzlyZVVEMzFvMUQxS1o4MjBDT0xQVlAw0gHiAUFVX3lxTFB4Mk9YMlJKYk1kWkVvQnhpSXZSakp1dVlUbmtiVXJpenlwV09hMU92cDd6OE00WWNaX2M2SzRHY1pTbUFSSEtNclBReFkzbXN2R3JsWkhiWTFWYnp5dXB4ZHFVS2d0RlJIdFpHQUZoanFRNTZ6VE82QVFxYV9jaXBjWkppV0w2M2VLcXVrYS16WDZXMWx4aTdUY3JsTkVKa1B0a0FLalZDSDItbzZ6eVg5MkFReDZwMVAwek5qaW1laXQxcFJUQnVzV3h3VUxvV1RxeGh5akVVcmU5ZmFPQ2RPNkE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeGpuYmlSazNZQUZBcTAtWi1rcVV0RlZtaVBnWklOWFZ1bzRRUV9SNDVKY2wtTWhOdEtlWV9UTjVyNzQ3azlaTEFfMDBYV1daY3ZuYnI5d0ViaDBIZTZ5VWNrTXdiNDQ1M2VZMFhqZHBQNWNGYTJCWW1vR2RlUDZiY1FjMU5IOUNWS2NQanlkQjN3dUVRQlBCUVVnZ0t4SUFHazN3YkljdnlmN2pEQU1GWndGTHV5aWxIektBM0lxaHN0VmM4TzlyZVVEMzFvMUQxS1o4MjBDT0xQVlAw0gHiAUFVX3lxTFB4Mk9YMlJKYk1kWkVvQnhpSXZSakp1dVlUbmtiVXJpenlwV09hMU92cDd6OE00WWNaX2M2SzRHY1pTbUFSSEtNclBReFkzbXN2R3JsWkhiWTFWYnp5dXB4ZHFVS2d0RlJIdFpHQUZoanFRNTZ6VE82QVFxYV9jaXBjWkppV0w2M2VLcXVrYS16WDZXMWx4aTdUY3JsTkVKa1B0a0FLalZDSDItbzZ6eVg5MkFReDZwMVAwek5qaW1laXQxcFJUQnVzV3h3VUxvV1RxeGh5akVVcmU5ZmFPQ2RPNkE?oc=5)
+
+---
+
+### [Pharmacist warns Atorvastatin users to watch for these serious symptoms - Nottingham Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjRZall4UnQyemZINlk1emwxYkdfSTJBZk9MckgyU1JXclF5bjJCSTJYVVNXekctU1JNYzN3eGk2ZnItNWZHVk9mM004ZloybjBqaEhLbGRMLVFoSVJqUHZ2b01jbUs0UjlEeTBlWWNGMDliU3J0UVRaaXFORXdYbDRON3h0WjdmVjJESktFUkZna0tVX01QdU1JNUg4aUgxWmfSAacBQVVfeXFMTnk5LVpSdVRBLUN5T2xBTjM0YlBEVVM1dDgzU1E3Rk1iZ0gzQmRva0s5d3hFTVQyNUpvUWpRM1hkdGJwOGVUZUJyc3U1QXhkVG1xVUY2MGdUSURpLTg0YlA2Qks4RVlqZkVheVhyQUpBUWpROUtwVmZneVFzU0FnZ3hoa2gwSFFyNnUtcC1ScWRKYXhwTl9hbEVpOFlHXzhiOGo2dDVVZ0E?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Nottingham Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjRZall4UnQyemZINlk1emwxYkdfSTJBZk9MckgyU1JXclF5bjJCSTJYVVNXekctU1JNYzN3eGk2ZnItNWZHVk9mM004ZloybjBqaEhLbGRMLVFoSVJqUHZ2b01jbUs0UjlEeTBlWWNGMDliU3J0UVRaaXFORXdYbDRON3h0WjdmVjJESktFUkZna0tVX01QdU1JNUg4aUgxWmfSAacBQVVfeXFMTnk5LVpSdVRBLUN5T2xBTjM0YlBEVVM1dDgzU1E3Rk1iZ0gzQmRva0s5d3hFTVQyNUpvUWpRM1hkdGJwOGVUZUJyc3U1QXhkVG1xVUY2MGdUSURpLTg0YlA2Qks4RVlqZkVheVhyQUpBUWpROUtwVmZneVFzU0FnZ3hoa2gwSFFyNnUtcC1ScWRKYXhwTl9hbEVpOFlHXzhiOGo2dDVVZ0E?oc=5)
 
 ---
 
@@ -120,16 +140,6 @@ Source: [Chronicle Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM3
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNWRIaXhqdUJ0QjJiSjhQaWhrTngyVnpZTzRhX2wyRXNEeGxTRm04cnBRYmpYYVB6eHJ1bmdxV3ZiWDhla25mLWRMSWpDMEFWYW9VUWtRVEVyRkJYNUg1WjdzTXZ1U2pkR3MzTk45YWFuS0VoSzh0N2lCbkJDbzZ5ekg2aUJjSGNJblhpdkZuelVqeXRiR2xj?oc=5)
-
----
-
-### [Pharmacist warns Atorvastatin users to watch for these serious symptoms - Nottingham Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjRZall4UnQyemZINlk1emwxYkdfSTJBZk9MckgyU1JXclF5bjJCSTJYVVNXekctU1JNYzN3eGk2ZnItNWZHVk9mM004ZloybjBqaEhLbGRMLVFoSVJqUHZ2b01jbUs0UjlEeTBlWWNGMDliU3J0UVRaaXFORXdYbDRON3h0WjdmVjJESktFUkZna0tVX01QdU1JNUg4aUgxWmfSAacBQVVfeXFMTnk5LVpSdVRBLUN5T2xBTjM0YlBEVVM1dDgzU1E3Rk1iZ0gzQmRva0s5d3hFTVQyNUpvUWpRM1hkdGJwOGVUZUJyc3U1QXhkVG1xVUY2MGdUSURpLTg0YlA2Qks4RVlqZkVheVhyQUpBUWpROUtwVmZneVFzU0FnZ3hoa2gwSFFyNnUtcC1ScWRKYXhwTl9hbEVpOFlHXzhiOGo2dDVVZ0E?oc=5)
-
-2026-12-21 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Nottingham Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjRZall4UnQyemZINlk1emwxYkdfSTJBZk9MckgyU1JXclF5bjJCSTJYVVNXekctU1JNYzN3eGk2ZnItNWZHVk9mM004ZloybjBqaEhLbGRMLVFoSVJqUHZ2b01jbUs0UjlEeTBlWWNGMDliU3J0UVRaaXFORXdYbDRON3h0WjdmVjJESktFUkZna0tVX01QdU1JNUg4aUgxWmfSAacBQVVfeXFMTnk5LVpSdVRBLUN5T2xBTjM0YlBEVVM1dDgzU1E3Rk1iZ0gzQmRva0s5d3hFTVQyNUpvUWpRM1hkdGJwOGVUZUJyc3U1QXhkVG1xVUY2MGdUSURpLTg0YlA2Qks4RVlqZkVheVhyQUpBUWpROUtwVmZneVFzU0FnZ3hoa2gwSFFyNnUtcC1ScWRKYXhwTl9hbEVpOFlHXzhiOGo2dDVVZ0E?oc=5)
 
 ---
 
@@ -544,16 +554,6 @@ Source: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZnRtcl
 <span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [NeedToKnow.co.uk](https://news.google.com/rss/articles/CBMiggFBVV95cUxNOTM1N0xRS0k4eEc5eUl5NDM4OWlhc3htbG9XY1k1R1RKMUV4ZUNfTE1hZEtRamVoQllkcVJYc1U4cFZvdE9uOFVJdU1EZTk1VVptek9QLVUyOWNNeDN5ZGJpVmg1WVlXbzdPWFJRanFXNUJvZlpkZTNmMkhvbjY4UFl3?oc=5)
-
----
-
-### [Swara Bhasker’s father-in-law Zirar Ahmad dies in Bareilly, a year after suffering brain haemorrhage - The Statesman](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdktHMXVtMnI5Y2FERDJuYXppS2lyYkszYUJldGVBWHk4U1pOSW9vZGUzcXV1VjNZa01TOEtFeXNSZ3UtZFctb3F4aEVoamM2R0lBdFVab0x5dFlzZXNLakh3QU54UUNUa2NuT3R4Z1RQSWFFWlVXRm5qYXE2aEYtb0xKbnpuYTkxaUg4RlBTNlQtRjJnOFAxbjBxdlNIOENkdTdSb0JoRlFzQ1RxaW1LNmY1WmJWYUtvR3R3dFVMWnExUnVuWG1sdlo4OHRhc09jOGZ1dmFFX2MyX1pRYklnZF85LWoxdXRhaWt3dGE0RlFQaDJXNFdOQ1d30gH_AUFVX3lxTFBkVGRjY05vbExOOHF0aU53c0hUbGZiUktnQlpqV1FRZ1FmWHlWSUVSZ0pBTXZacngyUkxycVJkRmtHRHl0WHVZM0FjejQ2VFBhMG11NW42THlnRkg1YnBCMVFMUG5aYUg4UlJXUm1ZeE9VcGFXMGdwR3c0RzZ0Yjg1SXBFNml4eExTYXFxRHlxbFZqYlhHZUptZFpSeVVwSm42RVlYUGRlNmo3OVVrRlh2eWFqZEg2QXBhU0dueGNhVGotNlYyeWlQeGhjX1BRRElWZnd1QlBXbHRiMlkzQ0FIdkxmc1ZiYkdrZl9lcjd5ei1SQ1JNZ1FQeEV3VVRHNA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">brain haemorrhage</span>
-
-<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [The Statesman](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdktHMXVtMnI5Y2FERDJuYXppS2lyYkszYUJldGVBWHk4U1pOSW9vZGUzcXV1VjNZa01TOEtFeXNSZ3UtZFctb3F4aEVoamM2R0lBdFVab0x5dFlzZXNLakh3QU54UUNUa2NuT3R4Z1RQSWFFWlVXRm5qYXE2aEYtb0xKbnpuYTkxaUg4RlBTNlQtRjJnOFAxbjBxdlNIOENkdTdSb0JoRlFzQ1RxaW1LNmY1WmJWYUtvR3R3dFVMWnExUnVuWG1sdlo4OHRhc09jOGZ1dmFFX2MyX1pRYklnZF85LWoxdXRhaWt3dGE0RlFQaDJXNFdOQ1d30gH_AUFVX3lxTFBkVGRjY05vbExOOHF0aU53c0hUbGZiUktnQlpqV1FRZ1FmWHlWSUVSZ0pBTXZacngyUkxycVJkRmtHRHl0WHVZM0FjejQ2VFBhMG11NW42THlnRkg1YnBCMVFMUG5aYUg4UlJXUm1ZeE9VcGFXMGdwR3c0RzZ0Yjg1SXBFNml4eExTYXFxRHlxbFZqYlhHZUptZFpSeVVwSm42RVlYUGRlNmo3OVVrRlh2eWFqZEg2QXBhU0dueGNhVGotNlYyeWlQeGhjX1BRRElWZnd1QlBXbHRiMlkzQ0FIdkxmc1ZiYkdrZl9lcjd5ei1SQ1JNZ1FQeEV3VVRHNA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tacrolimus. 2 predicted indications."
 permalink: /news/tacrolimus/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Tacrolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Tacrolimus?">
-<strong>Tacrolimus</strong> currently has <strong>9 news articles</strong>, with 2 predicted indications.
+<strong>Tacrolimus</strong> currently has <strong>15 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,67 @@ This page combines the AI-predicted indications for Tacrolimus with the latest h
 <p><a href="{{ '/drugs/tacrolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (15)
+
+### [Reasons why you still have dandruff even though you shower regularly.](https://news.google.com/rss/articles/CBMic0FVX3lxTE1pWW4xUGg4ME1ieUZnbGU2R1FlMzVYd09PeVNOQUpGckxXQjFUY1RqS1kxY0tDckNENHFScDdQSzl2dU1GaE1FQW05SUFWQnVMYktlYk1oaXMxblpibXRfY0FFQ1V1Tkl2QjVWaktEMFZNaDQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">dandruff</span>
+
+<span class="news-basis">Link: “dandruff” → predicted indication “seborrheic dermatitis” (L1)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE1pWW4xUGg4ME1ieUZnbGU2R1FlMzVYd09PeVNOQUpGckxXQjFUY1RqS1kxY0tDckNENHFScDdQSzl2dU1GaE1FQW05SUFWQnVMYktlYk1oaXMxblpibXRfY0FFQ1V1Tkl2QjVWaktEMFZNaDQ?oc=5)
+
+---
+
+### [Winter hairfall and dandruff Is it seasonal or your scalp needs attention Dermatologist explains](https://news.google.com/rss/articles/CBMizwFBVV95cUxPNTREMXd2TnBIenFoX0FCRjduTlZ5M2t4VHY2ZFMxYjlybDZ2cmdCNmRzMHBxWFRramRFUUFYQk9hLVgxM2lPYjBMcW1SYUstd0JNaVBlUTdyb3RrSzBwa0d5MDctZW9nRUVOS2RPWDFCSVFBSTRENmI1ODJuNVM5OXpleWhqcUl0d1FXMDFVU2s5cDRGNk1sdzVZTjdEanVuNWR2Z0tBUk5yeXVyUC0tTDktM04xZG50LXdidlZGMDJBa0RaNmU4RlZua2I0V1k?oc=5)
+
+2026-12-25 <span class="news-indication-tag">dandruff</span>
+
+<span class="news-basis">Link: “dandruff” → predicted indication “seborrheic dermatitis” (L1)</span>
+
+Source: [India.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxPNTREMXd2TnBIenFoX0FCRjduTlZ5M2t4VHY2ZFMxYjlybDZ2cmdCNmRzMHBxWFRramRFUUFYQk9hLVgxM2lPYjBMcW1SYUstd0JNaVBlUTdyb3RrSzBwa0d5MDctZW9nRUVOS2RPWDFCSVFBSTRENmI1ODJuNVM5OXpleWhqcUl0d1FXMDFVU2s5cDRGNk1sdzVZTjdEanVuNWR2Z0tBUk5yeXVyUC0tTDktM04xZG50LXdidlZGMDJBa0RaNmU4RlZua2I0V1k?oc=5)
+
+---
+
+### [Harry’s Inc. Updates Labeling for 1% Zinc Pyrithione Anti-Dandruff Shampoo](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ2x4SFYzZ2tOS05JdzZOeG51ZzRLSWRoemFkZ2tQQlF6c24xRDBPZF9ZQ0VEeGVhX2RnUDFHMXB6Y2VUTmR5TVBJWGg0MXAzci1wU0ZyeXhXTUdsc3VBNldOYmZySnZUaFpMaElPckpkOE5ybktwUXZ1dkZ2eDZBOEtmTzcxR1JPV0VNWWgwN2wyWkR4QUxVaUZlS3VTWGVY?oc=5)
+
+2026-12-25 <span class="news-drug-tag">Zinc</span> <span class="news-indication-tag">dandruff</span>
+
+<span class="news-basis">Link: “dandruff” → predicted indication “seborrheic dermatitis” (L1)</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ2x4SFYzZ2tOS05JdzZOeG51ZzRLSWRoemFkZ2tQQlF6c24xRDBPZF9ZQ0VEeGVhX2RnUDFHMXB6Y2VUTmR5TVBJWGg0MXAzci1wU0ZyeXhXTUdsc3VBNldOYmZySnZUaFpMaElPckpkOE5ybktwUXZ1dkZ2eDZBOEtmTzcxR1JPV0VNWWgwN2wyWkR4QUxVaUZlS3VTWGVY?oc=5)
+
+---
+
+### [Is Your Postpartum Scalp Feeling Itchy? This $14 Lotion Offers Quick Relief and Helps Keep Dandruff Away - Real Simple](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLVZSaVY5UWxtRUoxV3BWWmtEX2s3VF8zSWg0Tl93dUFkc19qY2pEYVoxbWFPekFIbld6a1ppdWtLSkZGV3h2UXpjQ21qamJfTHcwbVYtQkxraktSV2ZYVlBGTjROaC1HR09VS2xUNDhvMjRXa2NPVk91bWtMWUxnUWFRYmRtTDBkdUhqU0xvdWpna1k?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dandruff</span>
+
+<span class="news-basis">Link: “dandruff” → predicted indication “seborrheic dermatitis” (L1)</span>
+
+Source: [Real Simple](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLVZSaVY5UWxtRUoxV3BWWmtEX2s3VF8zSWg0Tl93dUFkc19qY2pEYVoxbWFPekFIbld6a1ppdWtLSkZGV3h2UXpjQ21qamJfTHcwbVYtQkxraktSV2ZYVlBGTjROaC1HR09VS2xUNDhvMjRXa2NPVk91bWtMWUxnUWFRYmRtTDBkdUhqU0xvdWpna1k?oc=5)
+
+---
+
+### [Can You Use Dandruff Shampoo Every Day? Experts Explain Your Best Haircare Routine](https://news.google.com/rss/articles/CBMid0FVX3lxTE5oMGRVQWxHVG5MWjVXakNVWG84dFlBV1hSSG4wQXNCMEZUNktoVTZicTJpOVdiQkNzYTR1RUtpODJFMkpudEpDQlJ4T3RJYUNvcTVpR3pjY2ZmMS1iTWtUSVpwXzNBY3hCbkRfUnd0RGp6OXJKY1RR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">dandruff</span>
+
+<span class="news-basis">Link: “dandruff” → predicted indication “seborrheic dermatitis” (L1)</span>
+
+Source: [People.com](https://news.google.com/rss/articles/CBMid0FVX3lxTE5oMGRVQWxHVG5MWjVXakNVWG84dFlBV1hSSG4wQXNCMEZUNktoVTZicTJpOVdiQkNzYTR1RUtpODJFMkpudEpDQlJ4T3RJYUNvcTVpR3pjY2ZmMS1iTWtUSVpwXzNBY3hCbkRfUnd0RGp6OXJKY1RR?oc=5)
+
+---
+
+### [Can You Use Dandruff Shampoo on Color-Treated Hair? Experts Explain](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNEtoZ21iUXdHdkpOdEVnY3hFVXY3VFFTMFkxclljWlk1SUhhZk05aTMzYkdSaWJlZml5cERJcmhaYlpNaURUSjMzSkxhdUhwbHk4M0hzbTJuVTRCTXlUWXo4S3dnS09yeEFVRV9WRWVLUEc3WnBEVmFTdTEtRE9mSlpjeVpXT21KV3c?oc=5)
+
+2026-12-22 <span class="news-indication-tag">dandruff</span>
+
+<span class="news-basis">Link: “dandruff” → predicted indication “seborrheic dermatitis” (L1)</span>
+
+Source: [Byrdie](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNEtoZ21iUXdHdkpOdEVnY3hFVXY3VFFTMFkxclljWlk1SUhhZk05aTMzYkdSaWJlZml5cERJcmhaYlpNaURUSjMzSkxhdUhwbHk4M0hzbTJuVTRCTXlUWXo4S3dnS09yeEFVRV9WRWVLUEc3WnBEVmFTdTEtRE9mSlpjeVpXT21KV3c?oc=5)
+
+---
 
 ### [Emerging Nonsteroidal Options for Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5)
 

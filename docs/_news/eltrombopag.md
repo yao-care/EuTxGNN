@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Eltrombopag. 1 predicted indications."
 permalink: /news/eltrombopag/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Eltrombopag News
@@ -92,6 +92,26 @@ Source: [Wine Business](https://news.google.com/rss/articles/CBMibEFVX3lxTE4tTU5
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxQQTlwOHZxWVowTHBRVmNzQV9ubTM1Sm1sQkpNTnFoOVZHcmwxaDBxN3BDSVJ3UHlTTnBUWGFJeEJHLUlJcVlBQ3lzSGNrSFJzTDBNT3RXVnB2WjktVTJMbnFubGV1RnA1OHg5ckduYUVJNk5ERU5iY0FIaTA2OTVZTHljeGVGWmp4Sjl6dzloSFowRlJMbWU0QnlLRlpRUQ?oc=5)
+
+---
+
+### [AIDS - HIV Life Cycle](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LNkEwMVVHam8zWEM2R2phbGNXWGF2Nm0wN2JuM1ZtREpkcU1DZVFmY05CMG0tUnI1ckh2QWR5dTQxbS1lcmJIdFlyUWRlZEpCYVhjMmRqbjFyWFg0T3FMdVpZd3FUbUMy?oc=5)
+
+2026-12-23 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LNkEwMVVHam8zWEM2R2phbGNXWGF2Nm0wN2JuM1ZtREpkcU1DZVFmY05CMG0tUnI1ckh2QWR5dTQxbS1lcmJIdFlyUWRlZEpCYVhjMmRqbjFyWFg0T3FMdVpZd3FUbUMy?oc=5)
+
+---
+
+### [AIDS - HIV Origin, Retrovirus, Pandemic](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HWGFpQkxTeVExQ09aUzJqOFd2aUNNQmtHWnFmSDhPMjRZMUNRYVA3RmE5UzBSWUo2STRIUllBWUplNXR0OHRzbGlmbzlnLXRxdkNTSF9QbVFWWEZEZ2F2VGNwVlYtQ0ZZ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HWGFpQkxTeVExQ09aUzJqOFd2aUNNQmtHWnFmSDhPMjRZMUNRYVA3RmE5UzBSWUo2STRIUllBWUplNXR0OHRzbGlmbzlnLXRxdkNTSF9QbVFWWEZEZ2F2VGNwVlYtQ0ZZ?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ Source: [France 24](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZmJUaEs
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [The Argus](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTlZXb2lpVUVrVkR0N1JnUk82X2NKZVV1S0F5UUZPaHR0VUVhb1NmWUlWVDAxY3RxcFhLanZUWFVxU0lNZ3RCWGVRajdranVSM2dld0YtRHozZm5CRllhTnlVaEhlRC15aHB5SXBQcVlXd0Z1akxMakEtdmZqUlZiVWg4RXRnNk1Hbl9kZUp1am1JVmZrQzc5aW40R0pkZTQ?oc=5)
-
----
-
-### [World AIDS Day 2026: Ending AIDS starts with access - World Health Organization (WHO)](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMjdrUVg4WnF2RDM1enVYZVBsYm9vR1FyTXJLQ3gxdFNwRDItUFNBVjJNNTBGN29IYzlSRkRKR3dtcWw5cWdvMzhVYm92VEVVaVlLNm5ZODVIQ1Vfbm5iMVNQVk9LcGVJYnMtRWF6NjhSd1gza3VrX2pfX21XcXVSeXI2NUY3dERvYjZFaWQ4NmhRRmlGZFE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [World Health Organization (WHO)](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMjdrUVg4WnF2RDM1enVYZVBsYm9vR1FyTXJLQ3gxdFNwRDItUFNBVjJNNTBGN29IYzlSRkRKR3dtcWw5cWdvMzhVYm92VEVVaVlLNm5ZODVIQ1Vfbm5iMVNQVk9LcGVJYnMtRWF6NjhSd1gza3VrX2pfX21XcXVSeXI2NUY3dERvYjZFaWQ4NmhRRmlGZFE?oc=5)
-
----
-
-### [Die Vereinten Nationen warnen vor einem Wiederaufleben des HIV-Risikos.](https://news.google.com/rss/articles/CBMigwFBVV95cUxPVVQ1VklqNHRCVVkySnNEdEpFbEFpZFlqN3hKT3BoVTZrdEk3M25xZ2ltaVpNVF9qV0t1MVhRQ0g0V1hOUHFBNURab3NXUUVvcFpPeUU3ZWRvYUsxS2ZFRGlzZ29qQW9MQm56R1pHMHNkRHQ5bXVLMnFyQWgxN2NwYU5iaw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxPVVQ1VklqNHRCVVkySnNEdEpFbEFpZFlqN3hKT3BoVTZrdEk3M25xZ2ltaVpNVF9qV0t1MVhRQ0g0V1hOUHFBNURab3NXUUVvcFpPeUU3ZWRvYUsxS2ZFRGlzZ29qQW9MQm56R1pHMHNkRHQ5bXVLMnFyQWgxN2NwYU5iaw?oc=5)
 
 ---
 

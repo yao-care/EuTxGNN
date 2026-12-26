@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Irbesartan. 3 predicted indications."
 permalink: /news/irbesartan/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Irbesartan News
@@ -47,6 +47,26 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMiggFBVV95cUxPaGIxNz
 
 ---
 
+### [Beta-Blockers Linked to Higher Risk of Microvascular Complications in Hypertension: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeGpuYmlSazNZQUZBcTAtWi1rcVV0RlZtaVBnWklOWFZ1bzRRUV9SNDVKY2wtTWhOdEtlWV9UTjVyNzQ3azlaTEFfMDBYV1daY3ZuYnI5d0ViaDBIZTZ5VWNrTXdiNDQ1M2VZMFhqZHBQNWNGYTJCWW1vR2RlUDZiY1FjMU5IOUNWS2NQanlkQjN3dUVRQlBCUVVnZ0t4SUFHazN3YkljdnlmN2pEQU1GWndGTHV5aWxIektBM0lxaHN0VmM4TzlyZVVEMzFvMUQxS1o4MjBDT0xQVlAw0gHiAUFVX3lxTFB4Mk9YMlJKYk1kWkVvQnhpSXZSakp1dVlUbmtiVXJpenlwV09hMU92cDd6OE00WWNaX2M2SzRHY1pTbUFSSEtNclBReFkzbXN2R3JsWkhiWTFWYnp5dXB4ZHFVS2d0RlJIdFpHQUZoanFRNTZ6VE82QVFxYV9jaXBjWkppV0w2M2VLcXVrYS16WDZXMWx4aTdUY3JsTkVKa1B0a0FLalZDSDItbzZ6eVg5MkFReDZwMVAwek5qaW1laXQxcFJUQnVzV3h3VUxvV1RxeGh5akVVcmU5ZmFPQ2RPNkE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeGpuYmlSazNZQUZBcTAtWi1rcVV0RlZtaVBnWklOWFZ1bzRRUV9SNDVKY2wtTWhOdEtlWV9UTjVyNzQ3azlaTEFfMDBYV1daY3ZuYnI5d0ViaDBIZTZ5VWNrTXdiNDQ1M2VZMFhqZHBQNWNGYTJCWW1vR2RlUDZiY1FjMU5IOUNWS2NQanlkQjN3dUVRQlBCUVVnZ0t4SUFHazN3YkljdnlmN2pEQU1GWndGTHV5aWxIektBM0lxaHN0VmM4TzlyZVVEMzFvMUQxS1o4MjBDT0xQVlAw0gHiAUFVX3lxTFB4Mk9YMlJKYk1kWkVvQnhpSXZSakp1dVlUbmtiVXJpenlwV09hMU92cDd6OE00WWNaX2M2SzRHY1pTbUFSSEtNclBReFkzbXN2R3JsWkhiWTFWYnp5dXB4ZHFVS2d0RlJIdFpHQUZoanFRNTZ6VE82QVFxYV9jaXBjWkppV0w2M2VLcXVrYS16WDZXMWx4aTdUY3JsTkVKa1B0a0FLalZDSDItbzZ6eVg5MkFReDZwMVAwek5qaW1laXQxcFJUQnVzV3h3VUxvV1RxeGh5akVVcmU5ZmFPQ2RPNkE?oc=5)
+
+---
+
+### [Pharmacist warns Atorvastatin users to watch for these serious symptoms - Nottingham Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjRZall4UnQyemZINlk1emwxYkdfSTJBZk9MckgyU1JXclF5bjJCSTJYVVNXekctU1JNYzN3eGk2ZnItNWZHVk9mM004ZloybjBqaEhLbGRMLVFoSVJqUHZ2b01jbUs0UjlEeTBlWWNGMDliU3J0UVRaaXFORXdYbDRON3h0WjdmVjJESktFUkZna0tVX01QdU1JNUg4aUgxWmfSAacBQVVfeXFMTnk5LVpSdVRBLUN5T2xBTjM0YlBEVVM1dDgzU1E3Rk1iZ0gzQmRva0s5d3hFTVQyNUpvUWpRM1hkdGJwOGVUZUJyc3U1QXhkVG1xVUY2MGdUSURpLTg0YlA2Qks4RVlqZkVheVhyQUpBUWpROUtwVmZneVFzU0FnZ3hoa2gwSFFyNnUtcC1ScWRKYXhwTl9hbEVpOFlHXzhiOGo2dDVVZ0E?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Nottingham Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjRZall4UnQyemZINlk1emwxYkdfSTJBZk9MckgyU1JXclF5bjJCSTJYVVNXekctU1JNYzN3eGk2ZnItNWZHVk9mM004ZloybjBqaEhLbGRMLVFoSVJqUHZ2b01jbUs0UjlEeTBlWWNGMDliU3J0UVRaaXFORXdYbDRON3h0WjdmVjJESktFUkZna0tVX01QdU1JNUg4aUgxWmfSAacBQVVfeXFMTnk5LVpSdVRBLUN5T2xBTjM0YlBEVVM1dDgzU1E3Rk1iZ0gzQmRva0s5d3hFTVQyNUpvUWpRM1hkdGJwOGVUZUJyc3U1QXhkVG1xVUY2MGdUSURpLTg0YlA2Qks4RVlqZkVheVhyQUpBUWpROUtwVmZneVFzU0FnZ3hoa2gwSFFyNnUtcC1ScWRKYXhwTl9hbEVpOFlHXzhiOGo2dDVVZ0E?oc=5)
+
+---
+
 ### [Atorvastatin users issued ‘risk of damage’ alert over 1 side effect - The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb25sZkllX19QMVRpeVREcTZNSTlGOFdybkpLT25qeXBrSVV6c1VyTmV1OFRqTklBTVpmeEsxUmJpSC1nZFlBRC10ZjlYaVpsMTFuek9seFNtbmxzcXlMVlB0YnFzQzBrcjZQSHoxZ0ZsdjhvdVFWZUEyYjA0elpOWjhaMmRlSlBzWEpB0gGQAUFVX3lxTE1mZkJNaFBBRmFvcDJVSXVQUUQ1a1laaW9HM09nT1drS05qX0dhdF9zS0N2Y0pIOWt6NFJMWmx3ZnZvOEZtUmlMWWRXQ1dwVzlQZFlkMUd6RlozS2FkRlItcW0weFREMi1XT1A4LWRGOTNJOTVkT0NnUGFmSFFfbDdwNFVIVldqdkk2LXRNZ0J5aA?oc=5)
 
 2026-12-22 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">high blood pressure</span>
@@ -64,16 +84,6 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb25sZk
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNWRIaXhqdUJ0QjJiSjhQaWhrTngyVnpZTzRhX2wyRXNEeGxTRm04cnBRYmpYYVB6eHJ1bmdxV3ZiWDhla25mLWRMSWpDMEFWYW9VUWtRVEVyRkJYNUg1WjdzTXZ1U2pkR3MzTk45YWFuS0VoSzh0N2lCbkJDbzZ5ekg2aUJjSGNJblhpdkZuelVqeXRiR2xj?oc=5)
-
----
-
-### [Pharmacist warns Atorvastatin users to watch for these serious symptoms - Nottingham Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjRZall4UnQyemZINlk1emwxYkdfSTJBZk9MckgyU1JXclF5bjJCSTJYVVNXekctU1JNYzN3eGk2ZnItNWZHVk9mM004ZloybjBqaEhLbGRMLVFoSVJqUHZ2b01jbUs0UjlEeTBlWWNGMDliU3J0UVRaaXFORXdYbDRON3h0WjdmVjJESktFUkZna0tVX01QdU1JNUg4aUgxWmfSAacBQVVfeXFMTnk5LVpSdVRBLUN5T2xBTjM0YlBEVVM1dDgzU1E3Rk1iZ0gzQmRva0s5d3hFTVQyNUpvUWpRM1hkdGJwOGVUZUJyc3U1QXhkVG1xVUY2MGdUSURpLTg0YlA2Qks4RVlqZkVheVhyQUpBUWpROUtwVmZneVFzU0FnZ3hoa2gwSFFyNnUtcC1ScWRKYXhwTl9hbEVpOFlHXzhiOGo2dDVVZ0E?oc=5)
-
-2026-12-21 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Nottingham Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjRZall4UnQyemZINlk1emwxYkdfSTJBZk9MckgyU1JXclF5bjJCSTJYVVNXekctU1JNYzN3eGk2ZnItNWZHVk9mM004ZloybjBqaEhLbGRMLVFoSVJqUHZ2b01jbUs0UjlEeTBlWWNGMDliU3J0UVRaaXFORXdYbDRON3h0WjdmVjJESktFUkZna0tVX01QdU1JNUg4aUgxWmfSAacBQVVfeXFMTnk5LVpSdVRBLUN5T2xBTjM0YlBEVVM1dDgzU1E3Rk1iZ0gzQmRva0s5d3hFTVQyNUpvUWpRM1hkdGJwOGVUZUJyc3U1QXhkVG1xVUY2MGdUSURpLTg0YlA2Qks4RVlqZkVheVhyQUpBUWpROUtwVmZneVFzU0FnZ3hoa2gwSFFyNnUtcC1ScWRKYXhwTl9hbEVpOFlHXzhiOGo2dDVVZ0E?oc=5)
 
 ---
 
@@ -524,16 +534,6 @@ Source: [ConSalud](https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3ZQVnRv
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ3ZhTV9tQTY4WjAxaERTM0JNWGlpMlctZVVtOW9RMmdtZm5ESjA3SXFBcHJWblctX2w4R0ZQWThnNlgxVlp3SkowUzJaaHRuR1k3REVHMkdMVk53aHB6enZrUnkyTkU2dXJ6ZDA2NnFETHFFT1hUUkpKYTZRMjJINlV2d2lBQWV6?oc=5)
-
----
-
-### [UK drug ‘crisis’ as 23 medications hit by shortages - full list - Daily Express](https://news.google.com/rss/articles/CBMijwFBVV95cUxNT0gtTG51TVVJX3l3T0VrdFFvOEZjWkxCR05ZUjlQdmRHXzFHUGhONUlua0pBbWdtYlY3aXk2eTIwWmN3ZGZpRU1ieHpTTGNTUDcwdmpQeS16LTZUUWptcm1UdFJMM2hGSERya3RxV01YNHZDWHlRN0dUR1pKOUFqN19FM2VHM1V3elVkY0N6TdIBlAFBVV95cUxQQnBhc3ZnSzVaX25lS2RQSHFGZ0NMWVo0Ul9JcTZ2aUlHYmFyTVk1NmFIUUdzb1NZV01HTWRQWkxZNU9iOXVRUjAxeExCU1BxY1MzVnhfaEZnRElZU3FRcVVMd3loeWN2V1ZLLUdhM2F0SFdaUjVvN2w0WDFsVVU2VjJac3ZSbVU1dnBBSTAtRDRZVjJm?oc=5)
-
-2026-11-27 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Daily Express](https://news.google.com/rss/articles/CBMijwFBVV95cUxNT0gtTG51TVVJX3l3T0VrdFFvOEZjWkxCR05ZUjlQdmRHXzFHUGhONUlua0pBbWdtYlY3aXk2eTIwWmN3ZGZpRU1ieHpTTGNTUDcwdmpQeS16LTZUUWptcm1UdFJMM2hGSERya3RxV01YNHZDWHlRN0dUR1pKOUFqN19FM2VHM1V3elVkY0N6TdIBlAFBVV95cUxQQnBhc3ZnSzVaX25lS2RQSHFGZ0NMWVo0Ul9JcTZ2aUlHYmFyTVk1NmFIUUdzb1NZV01HTWRQWkxZNU9iOXVRUjAxeExCU1BxY1MzVnhfaEZnRElZU3FRcVVMd3loeWN2V1ZLLUdhM2F0SFdaUjVvN2w0WDFsVVU2VjJac3ZSbVU1dnBBSTAtRDRZVjJm?oc=5)
 
 ---
 

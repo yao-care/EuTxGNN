@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Cyclosporine News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li>granulomatous disease, chronic, autosomal recessive</li>
-<li class="indication-matched">brain aneurysm<span class="indication-tag">📰 intracranial aneurysm</span></li>
+<li class="indication-matched">brain aneurysm<span class="indication-tag">📰 brain aneurysm</span></li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
 <li>congenital ichthyosiform erythroderma</li>
 <li>fetal erythroblastosis</li>
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 </div>
 
 ## Related News (50)
+
+### [Sequencing dry eye treatment around cataract and refractive surgery - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1kxdnJjcUY3TldXS1FIb05zaHRiSnpvNEZjRzRlTDlxazdOU2Jra1hUYV94cUROa1NXQVJueGVvWmZzei1vYndqbWpVd213ZXVDc3lJekpfdG55TXZsa0ctVHU2RGJxR1FNa2pqZjNZOU90NklzWlVOOVZHX0VhUDhZUVJ1OVV5OGMyb205eGROdzQ5dnY5MGZHRC1naF9vXzR5UzcxT19MSkU?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → original (approved) indication</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1kxdnJjcUY3TldXS1FIb05zaHRiSnpvNEZjRzRlTDlxazdOU2Jra1hUYV94cUROa1NXQVJueGVvWmZzei1vYndqbWpVd213ZXVDc3lJekpfdG55TXZsa0ctVHU2RGJxR1FNa2pqZjNZOU90NklzWlVOOVZHX0VhUDhZUVJ1OVV5OGMyb205eGROdzQ5dnY5MGZHRC1naF9vXzR5UzcxT19MSkU?oc=5)
+
+---
 
 ### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
 
@@ -58,6 +68,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV
 <span class="news-basis">Link: “eye disease” → original (approved) indication</span>
 
 Source: [Pharmaphorum](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOGJYRkFILU5rNUg5LV9FY1BfQmFJY21iT2N1RVhMTEY4LUwwcHpSeEZtWF90anA2S0RsMHZyZjhPSk1iTHVOaEVTMFpxZ2RDeEtabXk4UFZIT0lraHRFUU9FQVItYWhNaklia3Z6WXpjdDBPd25oQkJwVDFKOWMtam12bFJGZDlWSUFQMlNB?oc=5)
+
+---
+
+### [Shaperon Receives Japanese Patent Grant Decision for Drug Candidates Targeting Atopic Dermatitis and Dry Eye Disease](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oQWFjamltQkxjMFR1NnI1ZjRzN2tTYkNVQVJjOFRmeVltZHZBZFJtR1hxU0ZLZEhaWmdqUEtOUmVkODg1N1F6TnozTmxSSFFoall4U053?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">eye disease</span> <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “eye disease” → original (approved) indication; “dry eye” → original (approved) indication</span>
+
+Source: [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oQWFjamltQkxjMFR1NnI1ZjRzN2tTYkNVQVJjOFRmeVltZHZBZFJtR1hxU0ZLZEhaWmdqUEtOUmVkODg1N1F6TnozTmxSSFFoall4U053?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ Source: [Midlands 103](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVkZa
 <span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
 
 Source: [Hoodline](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYWRVaV9aamt3RVk0cjlFVEhZdFltZVhTcEN5WFJPaHBYd1Z1MzlOUEhSMU1HMGhJSlVVcHd4NVg5ZkZQQVFWNm1jR1I2X1EwZDB0YkE0bzdLSDRtZURxbEc2VzQ4ZTRPbmtsemxHS0pUUFplNUVWellwbVNrOUU1YmIxZUZsNTE2OUoyTGEwM0hGZXczQlpIYndfLWVKUHExMDFLeFhmT2hMWW0zX0RkNzNxaHlSUUk?oc=5)
-
----
-
-### [Minneapolis DJ Sophia Eris makes 'wonderful progress' after brain aneurysm - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbTJ4TmdXZkVTMl9LMHB4d21zUGt0QVBldmlOdFhBb0NoVjFFLVNtekV4ZllBUm1IdVI2Yk9rVVFoYU9LZVJ6dlIxUDlRc3NOa1dZUkl2OWhWMUZmRTVnMUxfNkdYM0dRZk1ZZkgyTUpzWDdnanZTNDFsWkhQTjdfdTVUeGlJanVteFJKZWxYY2pibEtjSVlrTC05eDhHcklXNXp4SFkwQXJhdGJCUHZPZlJpR1VvNWwybWtTUjVFb2MzU1Y0MmpVMHFrcXEtQWtxY1dJ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">brain aneurysm</span>
-
-<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbTJ4TmdXZkVTMl9LMHB4d21zUGt0QVBldmlOdFhBb0NoVjFFLVNtekV4ZllBUm1IdVI2Yk9rVVFoYU9LZVJ6dlIxUDlRc3NOa1dZUkl2OWhWMUZmRTVnMUxfNkdYM0dRZk1ZZkgyTUpzWDdnanZTNDFsWkhQTjdfdTVUeGlJanVteFJKZWxYY2pibEtjSVlrTC05eDhHcklXNXp4SFkwQXJhdGJCUHZPZlJpR1VvNWwybWtTUjVFb2MzU1Y0MmpVMHFrcXEtQWtxY1dJ?oc=5)
-
----
-
-### [Growth in the Intracranial Aneurysm Market Fueled by Shifting Industry Needs](https://news.google.com/rss/articles/CBMingFBVV95cUxPRm9VYnVCS0lIYW82cGQtRlBhWHllcEl6S2JRb0RNWEFKRktMckdrU0IzTWczMUpyalQtYlhpUDR1M3k0SHJaSXA1NHBQbHlOc0NQcFVVZHZVZUVBVVhBenVMYTl0UVdwdEkzNm95clpfZWt4RFlucENrSi1WTWU3NnhocDJJa3Q0ZnpVMWFxSXRhSTVFSVpZLXkxYzlXUQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">intracranial aneurysm</span>
-
-<span class="news-basis">Link: “intracranial aneurysm” → predicted indication “brain aneurysm” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxPRm9VYnVCS0lIYW82cGQtRlBhWHllcEl6S2JRb0RNWEFKRktMckdrU0IzTWczMUpyalQtYlhpUDR1M3k0SHJaSXA1NHBQbHlOc0NQcFVVZHZVZUVBVVhBenVMYTl0UVdwdEkzNm95clpfZWt4RFlucENrSi1WTWU3NnhocDJJa3Q0ZnpVMWFxSXRhSTVFSVpZLXkxYzlXUQ?oc=5)
 
 ---
 

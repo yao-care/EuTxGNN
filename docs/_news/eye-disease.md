@@ -3,9 +3,9 @@ layout: default
 title: "eye condition (eye disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about eye condition (eye disease). 29 articles, 3 related drugs."
+description: "Health news about eye condition (eye disease). 30 articles, 3 related drugs."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # eye condition (eye disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about eye condition (eye disease)?">
-<strong>eye condition (eye disease)</strong> currently has <strong>29 news articles</strong> and 3 related drugs.
+<strong>eye condition (eye disease)</strong> currently has <strong>30 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page brings together the latest health news about “eye condition” and l
 </ul>
 </div>
 
-## Related News (29)
+## Related News (30)
 
 ### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
 
@@ -54,6 +54,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV
 2026-12-24
 
 Source: [Pharmaphorum](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOGJYRkFILU5rNUg5LV9FY1BfQmFJY21iT2N1RVhMTEY4LUwwcHpSeEZtWF90anA2S0RsMHZyZjhPSk1iTHVOaEVTMFpxZ2RDeEtabXk4UFZIT0lraHRFUU9FQVItYWhNaklia3Z6WXpjdDBPd25oQkJwVDFKOWMtam12bFJGZDlWSUFQMlNB?oc=5)
+
+---
+
+### [Shaperon Receives Japanese Patent Grant Decision for Drug Candidates Targeting Atopic Dermatitis and Dry Eye Disease](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oQWFjamltQkxjMFR1NnI1ZjRzN2tTYkNVQVJjOFRmeVltZHZBZFJtR1hxU0ZLZEhaWmdqUEtOUmVkODg1N1F6TnozTmxSSFFoall4U053?oc=5)
+
+2026-12-24
+
+Source: [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oQWFjamltQkxjMFR1NnI1ZjRzN2tTYkNVQVJjOFRmeVltZHZBZFJtR1hxU0ZLZEhaWmdqUEtOUmVkODg1N1F6TnozTmxSSFFoall4U053?oc=5)
 
 ---
 

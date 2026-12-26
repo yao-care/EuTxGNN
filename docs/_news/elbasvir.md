@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Elbasvir. 10 predicted indications."
 permalink: /news/elbasvir/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Elbasvir News
@@ -101,6 +101,26 @@ Source: [Wine Business](https://news.google.com/rss/articles/CBMibEFVX3lxTE4tTU5
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxQQTlwOHZxWVowTHBRVmNzQV9ubTM1Sm1sQkpNTnFoOVZHcmwxaDBxN3BDSVJ3UHlTTnBUWGFJeEJHLUlJcVlBQ3lzSGNrSFJzTDBNT3RXVnB2WjktVTJMbnFubGV1RnA1OHg5ckduYUVJNk5ERU5iY0FIaTA2OTVZTHljeGVGWmp4Sjl6dzloSFowRlJMbWU0QnlLRlpRUQ?oc=5)
+
+---
+
+### [AIDS - HIV Life Cycle](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LNkEwMVVHam8zWEM2R2phbGNXWGF2Nm0wN2JuM1ZtREpkcU1DZVFmY05CMG0tUnI1ckh2QWR5dTQxbS1lcmJIdFlyUWRlZEpCYVhjMmRqbjFyWFg0T3FMdVpZd3FUbUMy?oc=5)
+
+2026-12-23 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LNkEwMVVHam8zWEM2R2phbGNXWGF2Nm0wN2JuM1ZtREpkcU1DZVFmY05CMG0tUnI1ckh2QWR5dTQxbS1lcmJIdFlyUWRlZEpCYVhjMmRqbjFyWFg0T3FMdVpZd3FUbUMy?oc=5)
+
+---
+
+### [AIDS - HIV Origin, Retrovirus, Pandemic](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HWGFpQkxTeVExQ09aUzJqOFd2aUNNQmtHWnFmSDhPMjRZMUNRYVA3RmE5UzBSWUo2STRIUllBWUplNXR0OHRzbGlmbzlnLXRxdkNTSF9QbVFWWEZEZ2F2VGNwVlYtQ0ZZ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HWGFpQkxTeVExQ09aUzJqOFd2aUNNQmtHWnFmSDhPMjRZMUNRYVA3RmE5UzBSWUo2STRIUllBWUplNXR0OHRzbGlmbzlnLXRxdkNTSF9QbVFWWEZEZ2F2VGNwVlYtQ0ZZ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE01dXNlR2dXZzRDMk55V0d2eXpWalFQWjFCY1RudnVnb0h4bG9UejREbVRCSzNvVDg2RGhvRndMWFJFZm56UFVkaFVjLW9hMlhqamlQQzlpNUg1MG9GR0hxR2Q5RmFLUFRwX0pjUTl4TFdVN1M0VG5iS2RjTEcyNVU?oc=5)
-
----
-
-### [LLUH marks World AIDS Day, December 1 - Loma Linda University](https://news.google.com/rss/articles/CBMidkFVX3lxTFBhc2xCVm5lQ2o5aERIUzM0dlZpTmgxRVFKcUo3VEgxSUJDSFpFMWRMaFZ5UTZvU1FSU25waWtjTG83MWFPTlN5OUd4V3IwR0c5dXJwNThyRGl6c09PaGhEZ1hWREpwRzhldDVMRUZTMXJWeERFSWc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Loma Linda University](https://news.google.com/rss/articles/CBMidkFVX3lxTFBhc2xCVm5lQ2o5aERIUzM0dlZpTmgxRVFKcUo3VEgxSUJDSFpFMWRMaFZ5UTZvU1FSU25waWtjTG83MWFPTlN5OUd4V3IwR0c5dXJwNThyRGl6c09PaGhEZ1hWREpwRzhldDVMRUZTMXJWeERFSWc?oc=5)
-
----
-
-### [World AIDS Day 2026 | Ending AIDS starts with access. We are still here - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXUzcFZDa0pvd3dsTmxReWJ5U252bzhNLXM2TWlsXzI2emJUNlQwZHYtazlPT1NhLW9Cd3FYeFlDRWsxVTFUSTl6RGZsMTdPbEV6TlVmTC1lUHZrZHpyd01FRm1PU041Zm9Tdjh4Q05CZWNGZGJfVzZaUHQ1Ql9JRHRna0pvdklMTUctdDNJZE1BUkJHRDBhVnZYSQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXUzcFZDa0pvd3dsTmxReWJ5U252bzhNLXM2TWlsXzI2emJUNlQwZHYtazlPT1NhLW9Cd3FYeFlDRWsxVTFUSTl6RGZsMTdPbEV6TlVmTC1lUHZrZHpyd01FRm1PU041Zm9Tdjh4Q05CZWNGZGJfVzZaUHQ1Ql9JRHRna0pvdklMTUctdDNJZE1BUkJHRDBhVnZYSQ?oc=5)
 
 ---
 

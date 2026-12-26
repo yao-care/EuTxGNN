@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about oncology (cancer). 50 articles, 19 related drugs."
 permalink: /news/cancer/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # oncology (cancer) News
@@ -51,7 +51,7 @@ This page brings together the latest health news about “oncology” and lists 
 
 ### [100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target - The Guardian](https://news.google.com/rss/articles/CBMilgFBVV95cUxOWld6dUtWWXViTjlkRVNMRE45NXpDVFlxMkd0Yk00TE1Dc2NpZEhlT2c5Sy13ZEo2YWI2bVRoYVE4OWVqcjZJT3F3ZV9lVXBxZ2JQYklzWHZ0eC1kY3BJOHZ3dms5Q1Y3WXBQc3p2TlRnSFBydEdYQ3BDbjl1X0ZKNUd5VlpqU1NQTmJ4SXpnb25wM0t5ZVE?oc=5)
 
-2026-12-25
+2026-12-26
 
 Source: [The Guardian](https://news.google.com/rss/articles/CBMilgFBVV95cUxOWld6dUtWWXViTjlkRVNMRE45NXpDVFlxMkd0Yk00TE1Dc2NpZEhlT2c5Sy13ZEo2YWI2bVRoYVE4OWVqcjZJT3F3ZV9lVXBxZ2JQYklzWHZ0eC1kY3BJOHZ3dms5Q1Y3WXBQc3p2TlRnSFBydEdYQ3BDbjl1X0ZKNUd5VlpqU1NQTmJ4SXpnb25wM0t5ZVE?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "blocked arteries (coronary artery disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about blocked arteries (coronary artery disease). 13 articles, 1 related drugs."
+description: "Health news about blocked arteries (coronary artery disease). 12 articles, 1 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # blocked arteries (coronary artery disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about blocked arteries (coronary artery disease)?">
-<strong>blocked arteries (coronary artery disease)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<strong>blocked arteries (coronary artery disease)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “blocked arteries” an
 </ul>
 </div>
 
-## Related News (13)
+## Related News (12)
 
 ### [Genetic risk shapes heart failure progression in coronary artery disease patients](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQajluU0VHamhLQk9xUXRnN0dzRFQ2STd1d2QtQXkwOGFaMEs0dUNjV29fTDJubWNJTVMtMjdZVkRsN0NGT1pqczVjLS1MQkhyLW05ZGR5RlpjUkVHejRNYUlWRVZ4akVvQ3l1UDFzTU1wMXItWjBxRWpEZHFvT0tjV3Z4WkpnblAxYlFDUEZ2NjBUaENCengwV2NlLUsycF9DR09zaFIzaHJTdUUzc2J1OGRWMXplVlI0OF9NdW9fY2YwbUE1VG43Mw?oc=5)
 
@@ -125,14 +125,6 @@ Source: [Imaging Technology News](https://news.google.com/rss/articles/CBMiuwFBV
 2026-12-04
 
 Source: [Engineerine](https://news.google.com/rss/articles/CBMijwFBVV95cUxOdHY5VFFCMEZjcEhLYlVCaTdHTUI0WFo2Q3NwZ2w0enRwdnBWU3otaHd6WTdPczRYaG12QVZ2LU1aTzByTjY4c0RvVGtoTHdDOWxsM2dSS3plX000X2tnQjNPbFhhbGcyZDJiall0eWZLbjg3Z0xLckNqS1FBbHdnYmtlU2xZbTJYcWRtcFotYw?oc=5)
-
----
-
-### [Single-cell variant-to-enhancer-to-gene map for coronary artery disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2TEViX2Vac2ZvQXFZV2VuN0UtT1ZoeDd1d1VBS2E5b3QzYURRWWRuUG5vc2FMTEVDdDRVUUZGVEo0ZzI4NDZfYU5ZWVJ3VkJCY3dvZ084Q21yeXZ4Q1pn?oc=5)
-
-2026-11-25
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2TEViX2Vac2ZvQXFZV2VuN0UtT1ZoeDd1d1VBS2E5b3QzYURRWWRuUG5vc2FMTEVDdDRVUUZGVEo0ZzI4NDZfYU5ZWVJ3VkJCY3dvZ084Q21yeXZ4Q1pn?oc=5)
 
 ---
 

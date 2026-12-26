@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cabazitaxel. 10 predicted indications."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Cabazitaxel News
@@ -221,6 +221,26 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQV
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxOeGR0eHlkODZpQVpHNDR6Yklic245QmVqeExjcmEzdF9XMUZSTDBKQzNSNVBjQWZFakRuZ0l4N091emdYVEQ3SG5oMGxUcHVhUUFnTFNUN2NsMURXTFVtcGl5Ul9CMW9wVHZkRm9lVUFkYU1nRmF3bUZHTjFyeDFBbzdTT1lYd1k0TTcwdzZDbVhxM05kS3duNy1IRG96MDJXQmhCRG9JZw?oc=5)
+
+---
+
+### [AIDS - HIV Life Cycle](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LNkEwMVVHam8zWEM2R2phbGNXWGF2Nm0wN2JuM1ZtREpkcU1DZVFmY05CMG0tUnI1ckh2QWR5dTQxbS1lcmJIdFlyUWRlZEpCYVhjMmRqbjFyWFg0T3FMdVpZd3FUbUMy?oc=5)
+
+2026-12-23 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LNkEwMVVHam8zWEM2R2phbGNXWGF2Nm0wN2JuM1ZtREpkcU1DZVFmY05CMG0tUnI1ckh2QWR5dTQxbS1lcmJIdFlyUWRlZEpCYVhjMmRqbjFyWFg0T3FMdVpZd3FUbUMy?oc=5)
+
+---
+
+### [AIDS - HIV Origin, Retrovirus, Pandemic](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HWGFpQkxTeVExQ09aUzJqOFd2aUNNQmtHWnFmSDhPMjRZMUNRYVA3RmE5UzBSWUo2STRIUllBWUplNXR0OHRzbGlmbzlnLXRxdkNTSF9QbVFWWEZEZ2F2VGNwVlYtQ0ZZ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HWGFpQkxTeVExQ09aUzJqOFd2aUNNQmtHWnFmSDhPMjRZMUNRYVA3RmE5UzBSWUo2STRIUllBWUplNXR0OHRzbGlmbzlnLXRxdkNTSF9QbVFWWEZEZ2F2VGNwVlYtQ0ZZ?oc=5)
 
 ---
 
@@ -531,26 +551,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTE1Rd29aZ2h
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [amfAR | The Foundation for AIDS Research](https://news.google.com/rss/articles/CBMiekFVX3lxTE5FSDVpR2xwM19EdWF6Qzl3NHpXcHZsVjdVOEQ2bTl2TTdXc1A1V2NIaHkwMkc4bHpjM29HLTQ3Y3daNUJpOHdHdDV3NmFCMHRMLVpKeXd0d0gtNnVBS2gyVDNDSEFXbkdTbG8xRXZna282bWpERWtnS09n?oc=5)
-
----
-
-### [Ten years without HIV action plan, four left to end AIDS - EU Perspectives](https://news.google.com/rss/articles/CBMiekFVX3lxTE1fYVJ0eDMxTnFIc29sYUtYZjAyalpCZDYyYU53dFo4eUFSZXBqUExZQ2l4aGhPV1ZUTmRIZUpBSjJKTFdtRFNub21ZcXl0VlVxQ2owWU1ZN3NTaDhmbHQwTHNxLW1CWU9wUmRlV1FGUmsyaFZRb1hZR0dn?oc=5)
-
-2026-12-17 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [EU Perspectives](https://news.google.com/rss/articles/CBMiekFVX3lxTE1fYVJ0eDMxTnFIc29sYUtYZjAyalpCZDYyYU53dFo4eUFSZXBqUExZQ2l4aGhPV1ZUTmRIZUpBSjJKTFdtRFNub21ZcXl0VlVxQ2owWU1ZN3NTaDhmbHQwTHNxLW1CWU9wUmRlV1FGUmsyaFZRb1hZR0dn?oc=5)
-
----
-
-### [We tested these clip-on hearing aids to see how they compare to their in-ear cousins](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYXhudjFwNUdUU3VLVmgwUUlMd0VUbG81NWlaSGtMeV9xWFdNRERfZE9XLW8tRVlpNDVlQmxxbVJxNWdrWGt0c1pMd2JCcktoZlhPQ29nY2lQenAtancteEtqeE5UV3ZVWnpFVDNIZDRXS1JQVTdTSGxsOVdMeXFmTUJ5N3NjTUF5aEtGd2k4SHZBMHlkcnc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Reviewed](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYXhudjFwNUdUU3VLVmgwUUlMd0VUbG81NWlaSGtMeV9xWFdNRERfZE9XLW8tRVlpNDVlQmxxbVJxNWdrWGt0c1pMd2JCcktoZlhPQ29nY2lQenAtancteEtqeE5UV3ZVWnpFVDNIZDRXS1JQVTdTSGxsOVdMeXFmTUJ5N3NjTUF5aEtGd2k4SHZBMHlkcnc?oc=5)
 
 ---
 

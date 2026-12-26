@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about diabete (diabetes mellitus). 50 articles, 10 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # diabete (diabetes mellitus) News
@@ -68,6 +68,14 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTExF
 
 ---
 
+### [Partnership advances diabetic eye screening](https://news.google.com/rss/articles/CBMizgFBVV95cUxQTGZkX3RCYUxlcEpXekFsQkVVd1Bmb3p6bDd6aGJqSWNpLVh2YWFNbDZjeDlYZm5CMnR6d0NvQll1NVdCbTlGMC0xb1A1aEZCZUZ2ZTBVS3dzdUVlbkRmbjg2Z002UEhGSEFBQXZ1eTUzME1qTUtEUU80ZGtvUi0xYUtTQmRIMXRQU1UzMGJWZ0diRTh5dWR3NU9VYmN2Q3FST0ZnVUYxMFlFcUlCcVNBbVczNUNuZUtzVi1uV2x5a2hJQ245RndYa1FqS2wzUQ?oc=5)
+
+2026-12-24
+
+Source: [Times-Georgian](https://news.google.com/rss/articles/CBMizgFBVV95cUxQTGZkX3RCYUxlcEpXekFsQkVVd1Bmb3p6bDd6aGJqSWNpLVh2YWFNbDZjeDlYZm5CMnR6d0NvQll1NVdCbTlGMC0xb1A1aEZCZUZ2ZTBVS3dzdUVlbkRmbjg2Z002UEhGSEFBQXZ1eTUzME1qTUtEUU80ZGtvUi0xYUtTQmRIMXRQU1UzMGJWZ0diRTh5dWR3NU9VYmN2Q3FST0ZnVUYxMFlFcUlCcVNBbVczNUNuZUtzVi1uV2x5a2hJQ245RndYa1FqS2wzUQ?oc=5)
+
+---
+
 ### [Si tienes diabetes y gripe, cuidado: así puedes detectar la complicación que avanza en horas](https://news.google.com/rss/articles/CBMiugFBVV95cUxORzl6b1RkZl9WRExOV3I5dEp5cW45b1hnUE5DNzE5dXM2N1U2ZHNsVzZxR0g1c2x2eGtUQmVnYV92NjJQajY3cmNMRWlIdHQ0aW9XTEs3T0FMYmtCb1h5NUJFcWJLclNCVTk0aTR5dmpMX1JFNG51aG5Bam1VeWZfYVlId3QwcVdSS0lPNnNqV1JlQlRObXQ1aFEtTmFaZlMyamppdWpYTGpRRjdJRFB6TnVOdU1JNDlQUkHSAb8BQVVfeXFMTXQ2RnJxMS16aXgwMV8ycTRVejJaQm5mbGl4b0VYX2pRVmI2Vmoza0w4QnQ4Tm5acjRuV1hPdjh6TWtDU2RDZ1RneXJDeTBHQnhMbzcwZW9TOXhOVy0zelREZlZUSlVJaXFOcXpJUWJxUjB0ZDFRUmlhSFpVcTVMNnlqem5iQjBaR2N5OWFYT0diUjFDbFkzRFdhSFBkeHBfWHZWeW9TSzhzWDAzeHlKa2Nsd0dyUmJQazlETW04UDg?oc=5)
 
 2026-12-24
@@ -81,6 +89,22 @@ Source: [OkDiario](https://news.google.com/rss/articles/CBMiugFBVV95cUxORzl6b1Rk
 2026-12-23
 
 Source: [Mondosanità](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMUlkVS1vZ0V3X2YwYTVFMUUxX0Roak93dzdlZUd4ZkNnT0FtM3E3UHVkRk9zZmpkU0hwem03WmRvZTBkQ3E1M2ZDMndlMUZrU2RZZi12bWhub2tPY2QyWTZKZ1lPbS04VTBFSEJSWDlwRVhtVFFLLS1SaC1ZSFBtX09aX1kxZTF5NkVwWHdrTDdGNUFwZmJRb3dKTGRzQkcybEY0SjNrWUhqSzB3WWlScW5HeGFsUGhIZTBNWW4ydjM1Rm8ycUxzWXp1amFrQkY2MExFWW8ydw?oc=5)
+
+---
+
+### [Review Links Kidney Disease Features With Carotid Plaque in Diabetes](https://news.google.com/rss/articles/CBMimAFBVV95cUxQM2J2NDlnVk16NWxFel9qbG5sZ05PMUk2dS1CZGtKNFJidDBsU01nb25MWkxFMDItNVhKd3VYQl96QlJ0QlFYRzhWc0t3VWlwbzRWbF9aQlgyNV9mQ21vdzRzaDZ5T19wb2kxVEZUV1BWV2ZUdmxsaTNpcmNxaGlEeEI3N2o1czU1LXVFRnA3dUtLam5kQ2h6Mw?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQM2J2NDlnVk16NWxFel9qbG5sZ05PMUk2dS1CZGtKNFJidDBsU01nb25MWkxFMDItNVhKd3VYQl96QlJ0QlFYRzhWc0t3VWlwbzRWbF9aQlgyNV9mQ21vdzRzaDZ5T19wb2kxVEZUV1BWV2ZUdmxsaTNpcmNxaGlEeEI3N2o1czU1LXVFRnA3dUtLam5kQ2h6Mw?oc=5)
+
+---
+
+### [2026 in diabetic macular edema: 11 developments retina specialists should know | Eye Care Network - Modern Retina - Ophthalmology Times](https://news.google.com/rss/articles/CBMitAFBVV95cUxOd04xekU3YXh0ckpKWmZzZXRrRzZ0SnJwdnhsZnE0Y3dpT3RPZGxSbUF2Rl9Uc1FZTDdjNVhhUGdWY2VOcGhnc25IWjQzd1NlYkNmS1RDUGVQcnRVdHN6SDZiNUN5UWZBTEJXMGVZeml4aGVDR3FyOVhhS05MQ0R4R0haczVPN0tZNzBVVFp6bjhYWjFKV0JPd0RGdHZZRjQxb1JwMDY5WVlMN01FMHVCamZ5RTU?oc=5)
+
+2026-12-23
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMitAFBVV95cUxOd04xekU3YXh0ckpKWmZzZXRrRzZ0SnJwdnhsZnE0Y3dpT3RPZGxSbUF2Rl9Uc1FZTDdjNVhhUGdWY2VOcGhnc25IWjQzd1NlYkNmS1RDUGVQcnRVdHN6SDZiNUN5UWZBTEJXMGVZeml4aGVDR3FyOVhhS05MQ0R4R0haczVPN0tZNzBVVFp6bjhYWjFKV0JPd0RGdHZZRjQxb1JwMDY5WVlMN01FMHVCamZ5RTU?oc=5)
 
 ---
 
@@ -105,6 +129,22 @@ Source: [CHIP](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZVBhNUsyaGhK
 2026-12-22
 
 Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaFkwVzlZdjdTX2JaSmNYLU1TRTBBUnlmcHB4OWNXR0Jtam5CUVlQVnZkeVFlU2NIVWQxS3N1N3BkZzFVMDZ4Ql8tWWM0SnlUbUtzZWM2YWxCdk9UTTU2N0FXdFBySjBzOEFwQzgwY1djZjBKNjhudnVralJHRlF2M0MtWHJOcWowbG93S0xfZkZsVkFleGxv?oc=5)
+
+---
+
+### [Diabetic Retinopathy Drugs in Development 2026: Pipeline](https://news.google.com/rss/articles/CBMilgFBVV95cUxQUUNGcmdnQ2Q3Nk5vVXdZNWtKaURSQ3AzbDRzaEFVS0o3OHRtcmw4anBjNnRqcU1uY0FnYTdkUkV6cHE4UHh5XzF0QU44dTZIa0NxN3N1WVY0NTRaMC0zMExsMnU4LTB3S05YSm9ZMl8zWGdPNjJuRUR6bklST2tFQVNtVUVtZkt2WkxzMDktRDlmUlRJUFE?oc=5)
+
+2026-12-22
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxQUUNGcmdnQ2Q3Nk5vVXdZNWtKaURSQ3AzbDRzaEFVS0o3OHRtcmw4anBjNnRqcU1uY0FnYTdkUkV6cHE4UHh5XzF0QU44dTZIa0NxN3N1WVY0NTRaMC0zMExsMnU4LTB3S05YSm9ZMl8zWGdPNjJuRUR6bklST2tFQVNtVUVtZkt2WkxzMDktRDlmUlRJUFE?oc=5)
+
+---
+
+### [BMU holds seminar on diabetic retinopathy - New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEppMFROdHpkdkZ1eEpCYmRFN1YtRmVMVnhURkFTZmVGdzhac2dlb3pCYWpZbm8xRXB5WWdBWW1Ka2NOQ3FEaUpCN0Q0aHh3aFloQVBKLUdLNnpCNWZsWjIwa05QVlRXWm5wakg1Y2NILWQ1aC1JbEFOb1JjYV9kWUw4VmljV3cwczNVZ1ZZMUNiV0k?oc=5)
+
+2026-12-22
+
+Source: [New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEppMFROdHpkdkZ1eEpCYmRFN1YtRmVMVnhURkFTZmVGdzhac2dlb3pCYWpZbm8xRXB5WWdBWW1Ka2NOQ3FEaUpCN0Q0aHh3aFloQVBKLUdLNnpCNWZsWjIwa05QVlRXWm5wakg1Y2NILWQ1aC1JbEFOb1JjYV9kWUw4VmljV3cwczNVZ1ZZMUNiV0k?oc=5)
 
 ---
 
@@ -156,6 +196,22 @@ Source: [Manila Bulletin](https://news.google.com/rss/articles/CBMimgFBVV95cUxQe
 
 ---
 
+### ['Diabetes causes kidney failure — but only half the time': Seoul researchers call for precision medicine approach](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LR0JHMmFPZ2t3cjNFalNObHRPaURhdjBpT0wzcmJZN2hncXBMYmYxZDgyNVpVdGVyT3BGc2k0SjFiYTh6Tng2LWI0WlluWmpaSTJwTTN3?oc=5)
+
+2026-12-22
+
+Source: [헤럴드경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LR0JHMmFPZ2t3cjNFalNObHRPaURhdjBpT0wzcmJZN2hncXBMYmYxZDgyNVpVdGVyT3BGc2k0SjFiYTh6Tng2LWI0WlluWmpaSTJwTTN3?oc=5)
+
+---
+
+### [Kidney Disease in Diabetic Patients Has Different Causes in About Half of Cases, Study Finds](https://news.google.com/rss/articles/CBMiigFBVV95cUxOcGZCM0RGUHRjaWZ3NkotUlV6THA0bDVuSkRGRHFxYmNLdHg0cTI0LVVQN3dlTy05c08wejN6MHpEYVpLNXNMTnpxblJ2NGpFcnBoNmV6UFlXOTQzNXlpWHhjMi1kZk5ocFVwTXJtdXhybXdPOWRXMTFVWmYzWEhOZ0VUdzFxNGhNMlE?oc=5)
+
+2026-12-22
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOcGZCM0RGUHRjaWZ3NkotUlV6THA0bDVuSkRGRHFxYmNLdHg0cTI0LVVQN3dlTy05c08wejN6MHpEYVpLNXNMTnpxblJ2NGpFcnBoNmV6UFlXOTQzNXlpWHhjMi1kZk5ocFVwTXJtdXhybXdPOWRXMTFVWmYzWEhOZ0VUdzFxNGhNMlE?oc=5)
+
+---
+
 ### [Cross-Sectional Study Finds Thicker Central Macula in Diabetes](https://news.google.com/rss/articles/CBMikAFBVV95cUxQeUhudTJzMm45MUJoR2dOVG9iWWptVDFhZ2hGOV9JX0JPemt1WFhBdFExanhSTmMxVENRM3I3S1BaOHI2STR2RHZqNndOdFlUSmRObEYzS2pZdGZCVDRwbjFuUklJT3BzX3EzdU9ZekJSYjdNdUpYMlRwOUhoNFUwS1Vtd1pXb3FpMy11QzdHX3Y?oc=5)
 
 2026-12-21
@@ -169,6 +225,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQe
 2026-12-21
 
 Source: [Mondosanità](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNGEwVVFicW5MODNuRkJwdGFnSlRrSHNHaU5tdG13UEp1ZV84WnpCbTNSRkdmUHpoZE5nRmFiY0V5U2RELTB4RmM0Mlp3aWxwM2QwcTNBVlZLLVR4dElYWk9kR21VdWJJUjdFMVlHUHF0NWdYTmUzVU1USkhTdjhLOV9TY2I3OHI4bndBdWZtYW9mcTRVaWE3cGVoeFVLczJhMzlhR2ZraVpudTlRNlczUC1YUV84aTh3eWlpdWM1V0VMLTlUMEtsZmJwbFU4ekxwRC1EbGk2MTJGbm10OTd1VWln?oc=5)
+
+---
+
+### [Diabetic Kidney Disease Pipeline Analysis 2026: Phase III](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0xHU3YtTGdwNTJCSVhmRWhlMXEyVFZvXzJ1S05ybjBod2V5WWo2c2J6TzZYcE43QUloLUtucHRyZExIZHY5ak1WVnpEUFlzQVZTdk9EQ1FTZE1KVFJzNmhFNXB0TjMzYkx3cEhHWGE5MzJiTXR6c3dhaFQtTWpIQkhRUmhwOTVfV25hZldLNkg5X3FlUTFJ?oc=5)
+
+2026-12-21
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0xHU3YtTGdwNTJCSVhmRWhlMXEyVFZvXzJ1S05ybjBod2V5WWo2c2J6TzZYcE43QUloLUtucHRyZExIZHY5ak1WVnpEUFlzQVZTdk9EQ1FTZE1KVFJzNmhFNXB0TjMzYkx3cEhHWGE5MzJiTXR6c3dhaFQtTWpIQkhRUmhwOTVfV25hZldLNkg5X3FlUTFJ?oc=5)
 
 ---
 
@@ -193,6 +257,14 @@ Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmVBTH
 2026-12-21
 
 Source: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUUVwMTJPTFNjYXhwelE2WmltWTlLaGJKSXFJdTZVczRKZ3N0enNGV1pMUEZ4YTJCNlk5eUNnSkEwcFZmWWc4NDg1eURpVG9WVy1USjFXSGxSalI2NnRWam50aGFpa1huSEprcnA4cXhoV0pFQ3IzdDB3WXNHMmE5N2FyU2N1TzJqWkJ6UTV4LXBfN092bUtfUzZMVU9zdzIwcDBUNk5rM2lIYU9xdC01cUpMYnZCQlhtbUNVVFVFYlVWOFppOEh1bHlmN2kzY1M3RzhMb1B2TVU3bTVQZUVYZjdWeVRtVXJYSzNWaUhVb9IBygFBVV95cUxNY0hycVNIWFo1bDNnWjNkUXJjX3pRVjJsS3FBQmpTQk1lb3lrT3J2X3Y4TnM3ajZFS1ViUXpaek5YZUwyaUZjd1BEZTJYNUNGLUo3ekdpMkxjc0twY1R4a0RoOGpoRGp5d2ZCc1RJZU0tYTNySURnUmVFNzZOOVNkM0lwSkR2M2hsdk5JVnBGUWtWMWdtSXJUejAwZFdPWDlyY0lNUjBZQi1ram14SlJYTlo4TjMyWFBCQ0R0MmhFLTBfQlZyZHQwQ1ln?oc=5)
+
+---
+
+### [Metformin Downgraded In New US Guidelines For Type 2 Diabetes](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQWJHVWRLX1dNbzRucGRZZGxkLXFydnVCbl9zRUw2RjBNdjIxMDg3TV9ZYUNnTmwyT0oyQWY0WTQ4ZjdIWW5QQkIxVkl1UHhJb3V5dm9rUEZCWTVYSjY4QTlwVzNSSGR6VFVRMmRKSURsMFg5bERyUGFhZlFoMURJN3Bhd2M0cnRUcHhlMTdWQXk2QTVoWDNjcFFudEhxcVQ5bWppZkpn?oc=5)
+
+2026-12-21
+
+Source: [CodeBlue](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQWJHVWRLX1dNbzRucGRZZGxkLXFydnVCbl9zRUw2RjBNdjIxMDg3TV9ZYUNnTmwyT0oyQWY0WTQ4ZjdIWW5QQkIxVkl1UHhJb3V5dm9rUEZCWTVYSjY4QTlwVzNSSGR6VFVRMmRKSURsMFg5bERyUGFhZlFoMURJN3Bhd2M0cnRUcHhlMTdWQXk2QTVoWDNjcFFudEhxcVQ5bWppZkpn?oc=5)
 
 ---
 
@@ -361,78 +433,6 @@ Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMigAJBVV95c
 2026-12-16
 
 Source: [The Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxNTDVFdWV5azBxSEFHYVVidmx3NTZONWpweFZ5eElueWowYmlSaVN1NXpnZ0tuc21lQ1k3ZTgtV1VCV2VHcmVJam9uNEYwV0tGY0VscFpvS2NyMjI1NHZvOEYtdFQ3QUI4QXJyd2pwb3B5dkFyZUwyNF91WUJpOWxBZlQxRkV6RWk5ZGc?oc=5)
-
----
-
-### [Nierenfunktion im Alter: Warum Früherkennung bei Diabetes unverzichtbar bleibt](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSGpLNHRSeUJHc0pSaHlkYkQxMHd4WFozbHRjV2kwUkhwemgybEp3dlJmaGtEcWdLcU1SM05MZGtualJ0REc4bzQ1Y005Z2ZiUjZKeW5aZjhhYWl4bDhTSGtRTGFuRTRSbG5ORGxwU0tOamg4RmNBTHp4WUhiWWFISlBvTUNVUk5tVm1QMTk0VHlOaWNtSlZ6ek5NbGxKVURNek1uUExjMUV5dEh2LTNSYzZGYjE0QlR4TDM5NnR2emozaE5ieTRkT3hLYnlwRVppNDlIN094OTBWbUU3?oc=5)
-
-2026-12-16
-
-Source: [mgb-medizin.de](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSGpLNHRSeUJHc0pSaHlkYkQxMHd4WFozbHRjV2kwUkhwemgybEp3dlJmaGtEcWdLcU1SM05MZGtualJ0REc4bzQ1Y005Z2ZiUjZKeW5aZjhhYWl4bDhTSGtRTGFuRTRSbG5ORGxwU0tOamg4RmNBTHp4WUhiWWFISlBvTUNVUk5tVm1QMTk0VHlOaWNtSlZ6ek5NbGxKVURNek1uUExjMUV5dEh2LTNSYzZGYjE0QlR4TDM5NnR2emozaE5ieTRkT3hLYnlwRVppNDlIN094OTBWbUU3?oc=5)
-
----
-
-### [Un fármaco para la diabetes también podría ayudar con los problemas de insuficiencia cardíaca - Muy Interesante](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSldMNjliY2x0Y2tSamRHenNRb01EalhLcndPQnpqczkxcWFTZ3I1emNhUkoyeDVmTmFRNG02a2FyVV9kOTZXdUJ3X3JWZkFHaWNBM3RzWHAwbXlmSEU5UEpYOUptT21mZ0RVamtoTFNTejVHX1ZKVVFSRkdMMG5FTlp3emRqMUtU?oc=5)
-
-2026-12-16
-
-Source: [Muy Interesante](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSldMNjliY2x0Y2tSamRHenNRb01EalhLcndPQnpqczkxcWFTZ3I1emNhUkoyeDVmTmFRNG02a2FyVV9kOTZXdUJ3X3JWZkFHaWNBM3RzWHAwbXlmSEU5UEpYOUptT21mZ0RVamtoTFNTejVHX1ZKVVFSRkdMMG5FTlp3emRqMUtU?oc=5)
-
----
-
-### [Blutzucker messen ohne Diabetes: Forscher warnen vor falschen Schlüssen - Lauterbacher Anzeiger](https://news.google.com/rss/articles/CBMiygFBVV95cUxPT2h5WkFwUEFtSmduNWpJaUp3VWhqbTdoU3E1UnNjMUxzWjREakJZaG82dUxpa2VnUmdMMVRJOUlaaG4wejR4ZGdXNWJWWXNwSHZGTnIybWdXV3lTN0toaVFMTnF6UHp6d3lwRDlyNFVkRllhaG44ZE1OLTVaZHFxNWFMYy1YRFhBWEZxUFotY2hmYks4cnlWNEQ0Y0RqOWgwSTN1OUZKTFhORnYybjJFaFpiSUI3TjBRLVdtUE9wRzRDZnZrdVQ2RXpB?oc=5)
-
-2026-12-16
-
-Source: [Lauterbacher Anzeiger](https://news.google.com/rss/articles/CBMiygFBVV95cUxPT2h5WkFwUEFtSmduNWpJaUp3VWhqbTdoU3E1UnNjMUxzWjREakJZaG82dUxpa2VnUmdMMVRJOUlaaG4wejR4ZGdXNWJWWXNwSHZGTnIybWdXV3lTN0toaVFMTnF6UHp6d3lwRDlyNFVkRllhaG44ZE1OLTVaZHFxNWFMYy1YRFhBWEZxUFotY2hmYks4cnlWNEQ0Y0RqOWgwSTN1OUZKTFhORnYybjJFaFpiSUI3TjBRLVdtUE9wRzRDZnZrdVQ2RXpB?oc=5)
-
----
-
-### [Blutzucker messen ohne Diabetes: Forscher warnen vor falschen Schlüssen - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiswFBVV95cUxNR29zbmhDNkhZUE1FaE94ZFJqZDZXMEJBT0hLWFdOeHhSLTJlVnVMM1huaUYxOS1pRmMyV3VfTmcxQ2toUGZyQXJnR01pYlAtWl9NRWRUUFBNNkphTHNld0hodnhLS1hqdkM4aklIUzFKeW42cy16a2ZzMnFRZHpoN2lMS0NmMXVmZVoydDNuNnJfVHNvankxRWlHeWd0ZUpPMjRSQ2NqdFZ6X3NZYXZVd2V4OA?oc=5)
-
-2026-12-16
-
-Source: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiswFBVV95cUxNR29zbmhDNkhZUE1FaE94ZFJqZDZXMEJBT0hLWFdOeHhSLTJlVnVMM1huaUYxOS1pRmMyV3VfTmcxQ2toUGZyQXJnR01pYlAtWl9NRWRUUFBNNkphTHNld0hodnhLS1hqdkM4aklIUzFKeW42cy16a2ZzMnFRZHpoN2lMS0NmMXVmZVoydDNuNnJfVHNvankxRWlHeWd0ZUpPMjRSQ2NqdFZ6X3NZYXZVd2V4OA?oc=5)
-
----
-
-### [Nierenfunktion sagt Risiko des Herztodes vorher](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMEpFZHpMU0Uza0E4ZXZLVWx5V3oxWE5QMzBzcEt2aXRUYmd1ejlHVmpGbUdCalNQNlVaNE1PdG93NWR1SDdpbVJGTHRub2xZb0k1R0V5aG53MXh1WkhCYTV5ckV0RVNKWFpUZjB0ZEx0b3FGYU1SU3JkbVRrd0R0dWNZakFsVEkwRkgwMA?oc=5)
-
-2026-12-16
-
-Source: [pressetext](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMEpFZHpMU0Uza0E4ZXZLVWx5V3oxWE5QMzBzcEt2aXRUYmd1ejlHVmpGbUdCalNQNlVaNE1PdG93NWR1SDdpbVJGTHRub2xZb0k1R0V5aG53MXh1WkhCYTV5ckV0RVNKWFpUZjB0ZEx0b3FGYU1SU3JkbVRrd0R0dWNZakFsVEkwRkgwMA?oc=5)
-
----
-
-### [Via libera in Europa alla pillola contro obesità e diabete - la Repubblica](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcU1vWjRES1prNGNfWkxHb2ZkakFKejdZMTlmTnZPSkhWYklKeWZndHloWXYxLWVuRXZEbUZaVk9XTGZaUzNIdUFudWNYc0FSRW41VjhjaVotSVFlOHZEWDBIakpKVm4wNE93TG9sM0llVTExTGZxVjIwN3dteTJtR2dPWkM2TklWanItb2ZaeWFGZFNrd24wbUpTaHVnUTUwREhUMFYzNkFaZEtILVRKU3FHWnRlOHB4TmJaMWhBQjlBTkpKZDBIWHZKYXU0aE5h?oc=5)
-
-2026-12-16
-
-Source: [la Repubblica](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcU1vWjRES1prNGNfWkxHb2ZkakFKejdZMTlmTnZPSkhWYklKeWZndHloWXYxLWVuRXZEbUZaVk9XTGZaUzNIdUFudWNYc0FSRW41VjhjaVotSVFlOHZEWDBIakpKVm4wNE93TG9sM0llVTExTGZxVjIwN3dteTJtR2dPWkM2TklWanItb2ZaeWFGZFNrd24wbUpTaHVnUTUwREhUMFYzNkFaZEtILVRKU3FHWnRlOHB4TmJaMWhBQjlBTkpKZDBIWHZKYXU0aE5h?oc=5)
-
----
-
-### [Noci e frutta a guscio, il legame con microbiota intestinale e rischio diabete - Sanità Informazione](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaDJOQVJ1dGNiUWlrck0zcVhGWUZrYjI4M3FzckhvUDdBUEVYSVE1MXE1UDlPUE9ST1gyVTRySlJ4bHAxTXRnNlA1M1VMWFhRSW1MZEZXRWhoTUFxMUx4VUV2SEt3bVVJeXNzaURfbC14bDVkVmtodW9TS3QyU2F6U1hLVHlVZ2syaTlUOGlDVTZRYXRvQjQtSExlTkppMW9GNXBOSDRkQ1RBYXNLRnpMYmhn?oc=5)
-
-2026-12-16
-
-Source: [Sanità Informazione](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaDJOQVJ1dGNiUWlrck0zcVhGWUZrYjI4M3FzckhvUDdBUEVYSVE1MXE1UDlPUE9ST1gyVTRySlJ4bHAxTXRnNlA1M1VMWFhRSW1MZEZXRWhoTUFxMUx4VUV2SEt3bVVJeXNzaURfbC14bDVkVmtodW9TS3QyU2F6U1hLVHlVZ2syaTlUOGlDVTZRYXRvQjQtSExlTkppMW9GNXBOSDRkQ1RBYXNLRnpMYmhn?oc=5)
-
----
-
-### [5 einfache Gewohnheiten, die helfen, den Blutzucker zu kontrollieren und Diabetes vorzubeugen.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQc1VoUEdobGpSV0g4dmhIYkxTcnROMGNPaDRkOURrVVF3QnQxdnMwR01TdVFXVWU4LV8zWEYtcjNnNl9keHFIMlNfVWQ4Y1NJVkkwSkxVMmtfaXJiX0NDTmk5a25PZ19lSkpzbW52OHdUREt5Szg0UEU0amUtRklOTjNJcXhERDRxQ2NnbTN2MTBVbV9uN0hlaHlyQQ?oc=5)
-
-2026-12-16
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQc1VoUEdobGpSV0g4dmhIYkxTcnROMGNPaDRkOURrVVF3QnQxdnMwR01TdVFXVWU4LV8zWEYtcjNnNl9keHFIMlNfVWQ4Y1NJVkkwSkxVMmtfaXJiX0NDTmk5a25PZ19lSkpzbW52OHdUREt5Szg0UEU0amUtRklOTjNJcXhERDRxQ2NnbTN2MTBVbV9uN0hlaHlyQQ?oc=5)
-
----
-
-### [Typ-1-Diabetes: Wie Entzündungsbotenstoffe den Fettstoffwechsel der Betazellen verändern](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcVpyZDRGanpKRDlOQkx3clhqMDJEdTI0ckJ0WnBMRm1Fcko3SEdNN25Vc0I4YlpuWGpYRE11eWhybTlPeHl5SXliOWlZV3cyRTM1c0pTV3ZzTU80d241N3NaVlhIc1V4VWkwcTd1MGpUd2YydjlwOVRGRk1ZSnlwWk51UXdvdWE5RHNaYW0yazJQU2RaZzVMTFdKUE4wbl9tN1BRNk1zaHVoYURHcDJ5WHlKdGlFOC0wQ1BTbjVDOF9GT0t6N2Uw?oc=5)
-
-2026-12-16
-
-Source: [Journalmed.de](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcVpyZDRGanpKRDlOQkx3clhqMDJEdTI0ckJ0WnBMRm1Fcko3SEdNN25Vc0I4YlpuWGpYRE11eWhybTlPeHl5SXliOWlZV3cyRTM1c0pTV3ZzTU80d241N3NaVlhIc1V4VWkwcTd1MGpUd2YydjlwOVRGRk1ZSnlwWk51UXdvdWE5RHNaYW0yazJQU2RaZzVMTFdKUE4wbl9tN1BRNk1zaHVoYURHcDJ5WHlKdGlFOC0wQ1BTbjVDOF9GT0t6N2Uw?oc=5)
 
 ---
 

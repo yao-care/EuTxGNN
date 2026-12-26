@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Rotigotine News
@@ -294,6 +294,16 @@ Source: [PsyPost](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVW4tUU5Va
 
 ---
 
+### [Os Mutantes Co-Founder Sérgio Dias Retires From Music Following Atypical Parkinsonism Diagnosis - Rolling Stone](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWwwZGluNWRhWmFUTXQycHlIbV9hcnkxYjFCdFdNRF9JMUtvcnRLVk5TSEVNeXgyUWdUZU14SEJtcVhON2hRcE1kRi0yYnpTaWZwWDEtTkwtMVRlOEpLdEcyMjRmV1RtdU9HLWlrcXMwckMzNlBMRTFjc1NQT3RFWllTTzVGZjRWanhTd05ySFlLWHhtQ3VFb085MlNOUnhGRlJmSmtRaFp3MUVWcXloUEhPY1o?oc=5)
+
+2026-12-21 <span class="news-indication-tag">parkinsonism</span>
+
+<span class="news-basis">Link: “parkinsonism” → original (approved) indication</span>
+
+Source: [Rolling Stone](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWwwZGluNWRhWmFUTXQycHlIbV9hcnkxYjFCdFdNRF9JMUtvcnRLVk5TSEVNeXgyUWdUZU14SEJtcVhON2hRcE1kRi0yYnpTaWZwWDEtTkwtMVRlOEpLdEcyMjRmV1RtdU9HLWlrcXMwckMzNlBMRTFjc1NQT3RFWllTTzVGZjRWanhTd05ySFlLWHhtQ3VFb085MlNOUnhGRlJmSmtRaFp3MUVWcXloUEhPY1o?oc=5)
+
+---
+
 ### [Global experts publish updated consensus statement on ADHD - DD News](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3puTkpWak9qaUFfZmV1NnlZa0lyczZHTjhzT2F4SW5jWUtGejJsZWJJNVM2MGlITUF4cHR5MUYyMEVTVE4zcVpoSTdVTlczMXQ2c1g3OEtmUkxzV1pBZ1NIaFBLUVk1ZjYySHdiU21ENkxia2Nya3NPVTIzS1kyUXhsd1lLZG5tLXRjTA?oc=5)
 
 2026-12-21 <span class="news-indication-tag">ADHD</span>
@@ -531,16 +541,6 @@ Source: [International Business Times](https://news.google.com/rss/articles/CBMi
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ1AzOUs5WWNhZk9yZ1RoWUMtNExuWXIwbXB4ZnpXLU91UExsUUpTVkE2STNSd1ZaOGpVRXVfeHlqYkFKUFhLLW9DOTQ5aHNKZkNtcVdaTERkODE2VmFjVVJLdTFxZTR5WWZneFcyZFFpb2F6MlNsRUk2QkYwcW85OXpMRGpRWWVPOV9EWUpJWQ?oc=5)
-
----
-
-### ['Finding the right support can make all the difference': AutismCare and ADHD Now open Cork city clinic - echo live](https://news.google.com/rss/articles/CBMiYEFVX3lxTE12MUhtYjBqZnVyamF4aThIVWdxcnhQUWZtRE9xRGZkNTJMTzREemtESFJYUUZLUTBDdXZUZ3hNLUd1ZjV1Rk1tZ2dILWFxU21IRGtYWnpqeGRzV1AtMFE1bw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [echo live](https://news.google.com/rss/articles/CBMiYEFVX3lxTE12MUhtYjBqZnVyamF4aThIVWdxcnhQUWZtRE9xRGZkNTJMTzREemtESFJYUUZLUTBDdXZUZ3hNLUd1ZjV1Rk1tZ2dILWFxU21IRGtYWnpqeGRzV1AtMFE1bw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Oseltamivir. 0 predicted indications."
 permalink: /news/oseltamivir/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Oseltamivir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Oseltamivir?">
-<strong>Oseltamivir</strong> currently has <strong>9 news articles</strong>, with 0 predicted indications.
+<strong>Oseltamivir</strong> currently has <strong>8 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,17 +30,7 @@ This page combines the AI-predicted indications for Oseltamivir with the latest 
 <p><a href="{{ '/drugs/oseltamivir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
-
-### [Grippemittel Tamiflu versagt bei schwerkranken Patienten - Forschung und Wissen](https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXpIdU5aYU1zeTRnMVNVdGhWblF1TjV5MVNuWEVfVjZ2Rm5jb0NXM09GcXRvOG5GTW8yNHdQSll2THc4dHpKZmpld3lNejBFanloU25CbFdsaUZQNm5aN0p4U2hvOUp5SzNldDRaaVB3QkRkSEdpc3RGbEhhdDZvdlg3eW9LOFVUSk85QmlNOVpObzM5eEJ1Um1NUVkyS3VlbHY5X0hpcW43TzhPZks0V25ZVTE2dHhUMXlWUEN2Zw?oc=5)
-
-2026-12-22 <span class="news-drug-tag">Oseltamivir</span>
-
-<span class="news-basis">Link: “oseltamivir” → the news mentions this drug</span>
-
-Source: [Forschung und Wissen](https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXpIdU5aYU1zeTRnMVNVdGhWblF1TjV5MVNuWEVfVjZ2Rm5jb0NXM09GcXRvOG5GTW8yNHdQSll2THc4dHpKZmpld3lNejBFanloU25CbFdsaUZQNm5aN0p4U2hvOUp5SzNldDRaaVB3QkRkSEdpc3RGbEhhdDZvdlg3eW9LOFVUSk85QmlNOVpObzM5eEJ1Um1NUVkyS3VlbHY5X0hpcW43TzhPZks0V25ZVTE2dHhUMXlWUEN2Zw?oc=5)
-
----
+## Related News (8)
 
 ### [Un ensayo clínico revela que oseltamivir no mejora la supervivencia de los pacientes críticos con gripe](https://news.google.com/rss/articles/CBMihgFBVV95cUxOV0pXZmY5UlhETVVPWm9HS2dYeHVZeDZUd0VvcDJUUFN0bXVKZ2NNdGRQZnlMTFA3QVJTWEJ0bXN0cHQzMEp6UzZYdllsSlFzX3IwczhKblRkX1R0UnZKTVhGRGtlZm43dy1vVndsYTE3VjVaS3ZzSjl4TFcwTW9JS25aMDh5dw?oc=5)
 

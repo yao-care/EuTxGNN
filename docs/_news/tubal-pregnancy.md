@@ -3,9 +3,9 @@ layout: default
 title: "ectopic pregnancy (tubal pregnancy) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about ectopic pregnancy (tubal pregnancy). 9 articles, 1 related drugs."
+description: "Health news about ectopic pregnancy (tubal pregnancy). 10 articles, 1 related drugs."
 permalink: /news/tubal-pregnancy/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # ectopic pregnancy (tubal pregnancy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about ectopic pregnancy (tubal pregnancy)?">
-<strong>ectopic pregnancy (tubal pregnancy)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>ectopic pregnancy (tubal pregnancy)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “ectopic pregnancy” a
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Anti-abortion center listed on federal website accused of missing ectopic pregnancy - News From The States](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdmhiZnQzWnpXSXdJLW1rbWlQcFY0NFd2N3FxbHZTMGRIVEI0X0lxbm80eUFSQWhodGRTZEREdzU1Zlc5S3Ftd0U4emc5ZTh1UmpySHNWUUxLTm9QTDdycEtmNFJ3blh3Y3ZQejBuemdQQ1czVG4xdkNBQTNNTEVLU2VoRFNVSnBSUVVLeG5TZ3pDWV9qT1JpRVFpZVp5cUZwSndOT1hqZElGeG5DYXI5NktXcVpNZDUtSGpj?oc=5)
+
+2026-12-23
+
+Source: [News From The States](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdmhiZnQzWnpXSXdJLW1rbWlQcFY0NFd2N3FxbHZTMGRIVEI0X0lxbm80eUFSQWhodGRTZEREdzU1Zlc5S3Ftd0U4emc5ZTh1UmpySHNWUUxLTm9QTDdycEtmNFJ3blh3Y3ZQejBuemdQQ1czVG4xdkNBQTNNTEVLU2VoRFNVSnBSUVVLeG5TZ3pDWV9qT1JpRVFpZVp5cUZwSndOT1hqZElGeG5DYXI5NktXcVpNZDUtSGpj?oc=5)
+
+---
 
 ### [Joanne Young has bravely spoken about the moment she became pregnant and miscarried after being raped by a stranger, as her husband watched.
 

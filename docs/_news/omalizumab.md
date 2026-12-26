@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Omalizumab. 9 predicted indications."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Omalizumab News
@@ -53,6 +53,36 @@ Source: [KISS FM](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa1ZOR0o3M
 
 ---
 
+### [Top 5 pediatric atopic dermatitis videos of 2026: Diagnosis, topicals, and escalation - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOEwzNHFJcndjTjVIdEhrTUR3S0o4MjYxWHNENzR2MDlCUVNLV3YtZGxQZFhNU1BvbWgzVWlkM0xqbVotX3Bsd2JYVk50djUtU1Y1M29GNGFleFptVUdzZnlfNEJxNGtOOVlxU25na1dldXZPUEVJNjVESVdyZ3NVWEs4MHc0eXAzQ3ByYkltUDlYRVl4RU40?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOEwzNHFJcndjTjVIdEhrTUR3S0o4MjYxWHNENzR2MDlCUVNLV3YtZGxQZFhNU1BvbWgzVWlkM0xqbVotX3Bsd2JYVk50djUtU1Y1M29GNGFleFptVUdzZnlfNEJxNGtOOVlxU25na1dldXZPUEVJNjVESVdyZ3NVWEs4MHc0eXAzQ3ByYkltUDlYRVl4RU40?oc=5)
+
+---
+
+### [Abrocitinib Demonstrates Sustained Efficacy in Atopic Dermatitis Through 2 Years: JADE EXTEND Trial - Medical Dialogues](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOHoxWDJROEpyV1ZLOEpLak53Tk9SMzktOWtZRENlUXhFMHo5QVN6ZHhmS0QxZEZKeWlpQ3hMOEhFaHVYWlVROUp1RXVmU2RESjAzdWtSZ05hMFFvcEU1QXZEM1RtUVFTWEZlNnpJX1NEQnJfVy1HOGhUVTRzOHdVQ0EwQWJfX3RmcWNNV0NqaklfeWphNnllSjUwSzl0b0kzUXQxNVlYam9zY2hOeGRMa2RxRnFQQkMwel8weGhMaHM3Z2Noa3gyX19uTm1DYVpWLWZTa1JLUWc4RXotZnJ4OFFMdEXSAeoBQVVfeXFMUEJHczVuMHE3b3pIa2VEZk9hblJvSjBwQVZTbjI4U0pXUy1XYW9BVlNySVp2R0xNTkY0SFNiZlNLbW9GM3VRS1pjVUdMRk5UbFEweXRGOXBjek5haFY2SXRZYTJiWEJBWWV0bE1nRVFNbHpPTVRqUWNNVWlyOW1LNlFPRlJnd0dLNFBRZVlvcjdZS1R3bDYzMDRTN0d3dm9IVUhHVXhYQXB4NUJ3cktVODItcU5ZU1N4amtiQUtiUzRjTHJEMWFyUS1aSjROai1jdFQ1ZlFxTGNRU3d5MUwzTXJ6eVExN0dfTGZ3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOHoxWDJROEpyV1ZLOEpLak53Tk9SMzktOWtZRENlUXhFMHo5QVN6ZHhmS0QxZEZKeWlpQ3hMOEhFaHVYWlVROUp1RXVmU2RESjAzdWtSZ05hMFFvcEU1QXZEM1RtUVFTWEZlNnpJX1NEQnJfVy1HOGhUVTRzOHdVQ0EwQWJfX3RmcWNNV0NqaklfeWphNnllSjUwSzl0b0kzUXQxNVlYam9zY2hOeGRMa2RxRnFQQkMwel8weGhMaHM3Z2Noa3gyX19uTm1DYVpWLWZTa1JLUWc4RXotZnJ4OFFMdEXSAeoBQVVfeXFMUEJHczVuMHE3b3pIa2VEZk9hblJvSjBwQVZTbjI4U0pXUy1XYW9BVlNySVp2R0xNTkY0SFNiZlNLbW9GM3VRS1pjVUdMRk5UbFEweXRGOXBjek5haFY2SXRZYTJiWEJBWWV0bE1nRVFNbHpPTVRqUWNNVWlyOW1LNlFPRlJnd0dLNFBRZVlvcjdZS1R3bDYzMDRTN0d3dm9IVUhHVXhYQXB4NUJ3cktVODItcU5ZU1N4amtiQUtiUzRjTHJEMWFyUS1aSjROai1jdFQ1ZlFxTGNRU3d5MUwzTXJ6eVExN0dfTGZ3?oc=5)
+
+---
+
+### [Shaperon Receives Japanese Patent Grant Decision for Drug Candidates Targeting Atopic Dermatitis and Dry Eye Disease](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oQWFjamltQkxjMFR1NnI1ZjRzN2tTYkNVQVJjOFRmeVltZHZBZFJtR1hxU0ZLZEhaWmdqUEtOUmVkODg1N1F6TnozTmxSSFFoall4U053?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">eye disease</span> <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oQWFjamltQkxjMFR1NnI1ZjRzN2tTYkNVQVJjOFRmeVltZHZBZFJtR1hxU0ZLZEhaWmdqUEtOUmVkODg1N1F6TnozTmxSSFFoall4U053?oc=5)
+
+---
+
 ### [SEPAR alerta de los factores navideños que pueden agravar el asma y la EPOC - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNXBmbVFXNGx0bDRDMFkwWllPOFAzUnhhb3ZVWTNHUGNlVkt4ZGlBRG5MYjNWMFFIMUhiTjdUaFBfSkhSMThya21KZFFNb3dtS29Qd0NSYnNram9GZ2pMaS1OT1lKeUtsR21kajgzYkIwTTlraTUyWTctQThZdnZmODhlWVBWeThzbGVNVm5KelNJblA0RmVTNzBiZnBuZjJtWE1GWEZ6dDRLQW94eVg5VzdrVXo4TTUtXzVzYS1fVnlqUdIBvAFBVV95cUxNRGdiLTBScllqUW1RcjBLMWFPdW1kamI3emJXdVNaU204Z3VXejJhNlJDdzRrRzJFUTcycGZBbHFIVGZ4NnozaGRwM2dJV3Y4dzNCa1Nscm1HSjRNQkk4R2F5N3kyVElHeWRkbTJFbktabjJVN0FXSmpEbUZhSnRWeTdJNzR1cEdLb2JybUdKRTJ2NVBkLVpFTlB5TVVZVTljMHdLNFdPT1FFdTlWTEF5d1RYb1BhMWhmbHNpVQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">asma</span>
@@ -60,6 +90,16 @@ Source: [KISS FM](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa1ZOR0o3M
 <span class="news-basis">Link: “asma” → original (approved) indication</span>
 
 Source: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNXBmbVFXNGx0bDRDMFkwWllPOFAzUnhhb3ZVWTNHUGNlVkt4ZGlBRG5MYjNWMFFIMUhiTjdUaFBfSkhSMThya21KZFFNb3dtS29Qd0NSYnNram9GZ2pMaS1OT1lKeUtsR21kajgzYkIwTTlraTUyWTctQThZdnZmODhlWVBWeThzbGVNVm5KelNJblA0RmVTNzBiZnBuZjJtWE1GWEZ6dDRLQW94eVg5VzdrVXo4TTUtXzVzYS1fVnlqUdIBvAFBVV95cUxNRGdiLTBScllqUW1RcjBLMWFPdW1kamI3emJXdVNaU204Z3VXejJhNlJDdzRrRzJFUTcycGZBbHFIVGZ4NnozaGRwM2dJV3Y4dzNCa1Nscm1HSjRNQkk4R2F5N3kyVElHeWRkbTJFbktabjJVN0FXSmpEbUZhSnRWeTdJNzR1cEdLb2JybUdKRTJ2NVBkLVpFTlB5TVVZVTljMHdLNFdPT1FFdTlWTEF5d1RYb1BhMWhmbHNpVQ?oc=5)
+
+---
+
+### [Adults With Atopic Dermatitis Had More Positive Patch Reactions in Study](https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlxNWwzLUl6dnduX1JrNUtIV3NaZ0g2ekZzWjRQU3AxblFyY3UxUDhXRVl2dXlwVlJGNzBQbURPaFpCd2VRTXhwWXU2bWV2Y0F1VENJejh5YTVLOEJTUGZZQ2xlemRRSTBQS2NCMzZWdGhwcUlXZzRSckFuelFwVHZCb0JGTHRYTDU0YWxrdjVUc0xYdWxEbnI0dFF1dw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlxNWwzLUl6dnduX1JrNUtIV3NaZ0g2ekZzWjRQU3AxblFyY3UxUDhXRVl2dXlwVlJGNzBQbURPaFpCd2VRTXhwWXU2bWV2Y0F1VENJejh5YTVLOEJTUGZZQ2xlemRRSTBQS2NCMzZWdGhwcUlXZzRSckFuelFwVHZCb0JGTHRYTDU0YWxrdjVUc0xYdWxEbnI0dFF1dw?oc=5)
 
 ---
 
@@ -180,6 +220,16 @@ Source: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaW
 <span class="news-basis">Link: “asthma” → original (approved) indication; “allergic asthma” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
+
+---
+
+### [Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
 
 ---
 
@@ -490,56 +540,6 @@ Source: [Tribal News Network](https://news.google.com/rss/articles/CBMiqwFBVV95c
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTkl5REhOT2NwbHZJcGlfR2RwdExyZkJkd3BCZTVCVnJoOHJFcmpBVkpYT2xVQU9nUUtUTlFvTFdZemZhd3MtUG5YRkEwWVdhR1BPanlfd0JIbUgyTDl4MEpwRnJqV1JiMkRWQ1lFWHluWEdSbGx2aXhTMDVnMjNmLUVWeEo0WS14RHB5TGZVdG1CNHFmN18xemlGMmxDY1Y0bmlxQ0RaTDU?oc=5)
-
----
-
-### [What Dual IL-13/TSLP Blockade Could Offer in Atopic Dermatitis](https://news.google.com/rss/articles/CBMie0FVX3lxTFBiaHZLVEo4T3FVckk2YlNaZWFpdTdVYWZZOGdwZnhTOXp4eXU2MUtzMkoxMGkyR1FXdUJRaEhENmZPaXFKd0ZVZmw5R21iVnBVb3BFWUgyeXByYl9UaEtQYm9yVWZtazhhRVowX0Jxd1h3Zi1WMERNa1hWbw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMie0FVX3lxTFBiaHZLVEo4T3FVckk2YlNaZWFpdTdVYWZZOGdwZnhTOXp4eXU2MUtzMkoxMGkyR1FXdUJRaEhENmZPaXFKd0ZVZmw5R21iVnBVb3BFWUgyeXByYl9UaEtQYm9yVWZtazhhRVowX0Jxd1h3Zi1WMERNa1hWbw?oc=5)
-
----
-
-### [Treating allergic asthma with Tulane University School of Medicine - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNcGdHOUVKb2R3SEt3bEpNcTFZeVdiRFpUYV9xRmw1MzlaRFJLbTM1R0NrWi1WMmM5QTBPYkRSUU53LUJaMGVBM2R1UmlWaGs2UlRCeDB1eDZHQWJFZ19VTzRScV9qM2hkWXlKVU4tRjlyREk5UFFFMlU0X1duMHFJYUY3ZEhfaE1FaXh1d0FzYkJTQkRGVjlIUjZNay1UbS1LYXdWSm5tOVItdjBrQ19Cb25KUFhJTllxRXRlbg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">allergic asthma</span>
-
-<span class="news-basis">Link: “asthma” → original (approved) indication; “allergic asthma” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNcGdHOUVKb2R3SEt3bEpNcTFZeVdiRFpUYV9xRmw1MzlaRFJLbTM1R0NrWi1WMmM5QTBPYkRSUU53LUJaMGVBM2R1UmlWaGs2UlRCeDB1eDZHQWJFZ19VTzRScV9qM2hkWXlKVU4tRjlyREk5UFFFMlU0X1duMHFJYUY3ZEhfaE1FaXh1d0FzYkJTQkRGVjlIUjZNay1UbS1LYXdWSm5tOVItdjBrQ19Cb25KUFhJTllxRXRlbg?oc=5)
-
----
-
-### [Clinical Trial Waste in Dermatology: A Cross-Sectional Analysis of Non-completion of Clinical Trials in Atopic Dermatitis, Urticaria, and Psoriasis](https://news.google.com/rss/articles/CBMikAJBVV95cUxPOUlpLU4xMUJlN1REWW5vbWVRXzhvM2tmdWg4aGZLTVZ4eDl5R3ZfbExaZmVKVWJkNmVOV0pRYWg1cUt6bDFnYVBiNFJXTVpHZE9FVVJEcmdRZDBSNGwzd1Y2d3MzVnZaazhmOWJZZVZJajRVcEU1Wi00bnVheDVqNVdHOXg0VmRHS1ZLZFVVcFZGMWVOV1ZnLXVvQUxNam9WQl82S1BRa0hkYnM0VWJPVU56OEo3LXdpM3Fkd3RpVGxZcWt0YlBuUmxHaHNjYUh6VTVCeHdiM2dJN0Z3ZjJ6VE9sZm9TeEozYzdSbkI3cG5kUEt1OE5vUk5RZVR6dkRidlN2OURnemFwekhfeVBVeg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">psoriasis</span> <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxPOUlpLU4xMUJlN1REWW5vbWVRXzhvM2tmdWg4aGZLTVZ4eDl5R3ZfbExaZmVKVWJkNmVOV0pRYWg1cUt6bDFnYVBiNFJXTVpHZE9FVVJEcmdRZDBSNGwzd1Y2d3MzVnZaazhmOWJZZVZJajRVcEU1Wi00bnVheDVqNVdHOXg0VmRHS1ZLZFVVcFZGMWVOV1ZnLXVvQUxNam9WQl82S1BRa0hkYnM0VWJPVU56OEo3LXdpM3Fkd3RpVGxZcWt0YlBuUmxHaHNjYUh6VTVCeHdiM2dJN0Z3ZjJ6VE9sZm9TeEozYzdSbkI3cG5kUEt1OE5vUk5RZVR6dkRidlN2OURnemFwekhfeVBVeg?oc=5)
-
----
-
-### [Children with atopic dermatitis in Brazil eat few carotenoid-rich foods](https://news.google.com/rss/articles/CBMinAFBVV95cUxOcmlnUFZJa2M1X1NXSFMzRDM1UGFsSXVNcUhadkJFTEpLbnloaHhhZ2dkX3BHRHdMY2NPM213NEtLOTBKbGdXS0c3X0x4TmxOYVZlS3ZBbXNnZDRJYUN3a0o0emRsRFJzOHZvbDdPaGhvZUROTkVUZFZ5QVJVQXotZWpYWnJiSDdCMFo4TkpPRTlpQmNhVDFPNWF3Mlk?oc=5)
-
-2026-12-07 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOcmlnUFZJa2M1X1NXSFMzRDM1UGFsSXVNcUhadkJFTEpLbnloaHhhZ2dkX3BHRHdMY2NPM213NEtLOTBKbGdXS0c3X0x4TmxOYVZlS3ZBbXNnZDRJYUN3a0o0emRsRFJzOHZvbDdPaGhvZUROTkVUZFZ5QVJVQXotZWpYWnJiSDdCMFo4TkpPRTlpQmNhVDFPNWF3Mlk?oc=5)
-
----
-
-### [6 Other Health Conditions You May Have if You Live With Atopic Dermatitis - Yahoo Health](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUHpVbzI2YmhFSVF3akppQU5sYjlqZS1KZl9KeklvR1ZXNXdTLVRneklFRkl4TVZzTEx4NmlJdFZnbUJBZ0xOWjlRdXE4NFJMdDRjNlJtOUkxd0Y5aDVxVTZhS2VOUkhMSEtNWlRPTTh4UklHNGNpSTlXRUx6UVc2cWt1dlRTdlY1dGpfNXNRUFBHWkQ5Y0hnQVJUVUFjXzJKdHFjMkVmeHh4Z0U?oc=5)
-
-2026-12-07 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUHpVbzI2YmhFSVF3akppQU5sYjlqZS1KZl9KeklvR1ZXNXdTLVRneklFRkl4TVZzTEx4NmlJdFZnbUJBZ0xOWjlRdXE4NFJMdDRjNlJtOUkxd0Y5aDVxVTZhS2VOUkhMSEtNWlRPTTh4UklHNGNpSTlXRUx6UVc2cWt1dlRTdlY1dGpfNXNRUFBHWkQ5Y0hnQVJUVUFjXzJKdHFjMkVmeHh4Z0U?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Bezlotoxumab. 10 predicted indications."
 permalink: /news/bezlotoxumab/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Bezlotoxumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Bezlotoxumab?">
-<strong>Bezlotoxumab</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Bezlotoxumab</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Bezlotoxumab with the latest
 <p><a href="{{ '/drugs/bezlotoxumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Anti-abortion center listed on federal website accused of missing ectopic pregnancy - News From The States](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdmhiZnQzWnpXSXdJLW1rbWlQcFY0NFd2N3FxbHZTMGRIVEI0X0lxbm80eUFSQWhodGRTZEREdzU1Zlc5S3Ftd0U4emc5ZTh1UmpySHNWUUxLTm9QTDdycEtmNFJ3blh3Y3ZQejBuemdQQ1czVG4xdkNBQTNNTEVLU2VoRFNVSnBSUVVLeG5TZ3pDWV9qT1JpRVFpZVp5cUZwSndOT1hqZElGeG5DYXI5NktXcVpNZDUtSGpj?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ectopic pregnancy</span>
+
+<span class="news-basis">Link: “ectopic pregnancy” → predicted indication “tubal pregnancy” (L5)</span>
+
+Source: [News From The States](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdmhiZnQzWnpXSXdJLW1rbWlQcFY0NFd2N3FxbHZTMGRIVEI0X0lxbm80eUFSQWhodGRTZEREdzU1Zlc5S3Ftd0U4emc5ZTh1UmpySHNWUUxLTm9QTDdycEtmNFJ3blh3Y3ZQejBuemdQQ1czVG4xdkNBQTNNTEVLU2VoRFNVSnBSUVVLeG5TZ3pDWV9qT1JpRVFpZVp5cUZwSndOT1hqZElGeG5DYXI5NktXcVpNZDUtSGpj?oc=5)
+
+---
 
 ### [Joanne Young has bravely spoken about the moment she became pregnant and miscarried after being raped by a stranger, as her husband watched.
 

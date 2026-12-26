@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pibrentasvir. 10 predicted indications."
 permalink: /news/pibrentasvir/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Pibrentasvir News
@@ -121,6 +121,26 @@ Source: [Bushwick Daily](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcm
 <span class="news-basis">Link: “epatite” → original (approved) indication</span>
 
 Source: [GenovaToday](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeTlLa0FfX0tUbWJNZWNnQjBkY0tVMjQ2S2RMaHpGYmpHTnJmU3hoOVN4c01Cc082QWRaMHExajFzYU5lb0NpTERXSUNFLTFGVFpEeGNiTDAtRGxwakJLNXVURmRtWm9TeE9WZkU3R2xNWUx4UEsxLXNPWjhtWE8wTHNfMkZ3VDU1N21keQ?oc=5)
+
+---
+
+### [AIDS - HIV Life Cycle](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LNkEwMVVHam8zWEM2R2phbGNXWGF2Nm0wN2JuM1ZtREpkcU1DZVFmY05CMG0tUnI1ckh2QWR5dTQxbS1lcmJIdFlyUWRlZEpCYVhjMmRqbjFyWFg0T3FMdVpZd3FUbUMy?oc=5)
+
+2026-12-23 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LNkEwMVVHam8zWEM2R2phbGNXWGF2Nm0wN2JuM1ZtREpkcU1DZVFmY05CMG0tUnI1ckh2QWR5dTQxbS1lcmJIdFlyUWRlZEpCYVhjMmRqbjFyWFg0T3FMdVpZd3FUbUMy?oc=5)
+
+---
+
+### [AIDS - HIV Origin, Retrovirus, Pandemic](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HWGFpQkxTeVExQ09aUzJqOFd2aUNNQmtHWnFmSDhPMjRZMUNRYVA3RmE5UzBSWUo2STRIUllBWUplNXR0OHRzbGlmbzlnLXRxdkNTSF9QbVFWWEZEZ2F2VGNwVlYtQ0ZZ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HWGFpQkxTeVExQ09aUzJqOFd2aUNNQmtHWnFmSDhPMjRZMUNRYVA3RmE5UzBSWUo2STRIUllBWUplNXR0OHRzbGlmbzlnLXRxdkNTSF9QbVFWWEZEZ2F2VGNwVlYtQ0ZZ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTFBlWDFOd
 <span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [GhanaWeb](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWFJiblpKYXJ1R2otcE50d0xQeDExN0NTNk03bkdFQnczbmF0Q3B4akpKa3l0U0FZT1R6RmZqbEdKd3RQaFdOMkRxb3dRZUJlRTBvTzFIRFNzVXhnbG1JOFB3dV9IUFZaVzFTMWxqYkpyck5laDZsMEVVZjdHU2liWG4tSWZackFPLV9NR1FNbmw5dU5GaFo0a2x3cEpzODhEVW5Kby1lb19DaUNCUWJsTkliNko5WlpMUThDOFJGWVVqLXViek9n?oc=5)
-
----
-
-### [Early detection can save lives – Dr Dodzi-Antwi intensifies Hepatitis awareness campaign](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVE14UDZURnJjVDlkcFlrZVQzTVJxYUt0VE1HNGI2TURNaTMtVWNNbW9tUHkyYXl5cEdJZ1Y4bHZIUFlfd2ctY0c5SlNsM3UyQjZUTkQ5V1ZOLTVSTDVmUXJXVWRzUmV2cjFuRS1IRHp4TXA1czlpNVNwc1I2bmRMNmVteXFnZF85TU9PUU43RkdJQ3M0R1lmOVNsNE1yYVpDZjh2eUU0elZrRDRIT3gwWUlzYU9DUQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [MyJoyOnline](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVE14UDZURnJjVDlkcFlrZVQzTVJxYUt0VE1HNGI2TURNaTMtVWNNbW9tUHkyYXl5cEdJZ1Y4bHZIUFlfd2ctY0c5SlNsM3UyQjZUTkQ5V1ZOLTVSTDVmUXJXVWRzUmV2cjFuRS1IRHp4TXA1czlpNVNwc1I2bmRMNmVteXFnZF85TU9PUU43RkdJQ3M0R1lmOVNsNE1yYVpDZjh2eUU0elZrRDRIT3gwWUlzYU9DUQ?oc=5)
-
----
-
-### [Gilead Concludes Pan-Canadian Negotiations for HEPCLUDEX® (bulevirtide), Advancing Public Access for Canadians with Hepatitis Delta](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPb2RCcFFXd0hQQVdqcEJhSUx2ZTNDLTU1Vk91M1ZxclhEUXBjaGNqN3pRd01NOTlyQlFxU3BfdVIydnZ6Wm1najlSQkgweDVBUjFRTndPMnRFaWUxbC00TGxKdW1IcjZxVzhIamRoeHhRU0Q1dUFyY01tMFU3RzR6cFI1LU1iUi1HOTQwSEFhbzFUSVRPTnlNdzBVUHdOcmJsbzdlbE1HdS1EZXJ0V2ttU0d1RDN4WWpaVFc4VUtfWmFBcnIyV0dQZjNqXzBsdi1YZE1hUzUyeWZuYXJwWFc0VzA3a1h4UUY2aDJ5bEZ0UEcxcHJaQ3Y3UHRITQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [BioSpace](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPb2RCcFFXd0hQQVdqcEJhSUx2ZTNDLTU1Vk91M1ZxclhEUXBjaGNqN3pRd01NOTlyQlFxU3BfdVIydnZ6Wm1najlSQkgweDVBUjFRTndPMnRFaWUxbC00TGxKdW1IcjZxVzhIamRoeHhRU0Q1dUFyY01tMFU3RzR6cFI1LU1iUi1HOTQwSEFhbzFUSVRPTnlNdzBVUHdOcmJsbzdlbE1HdS1EZXJ0V2ttU0d1RDN4WWpaVFc4VUtfWmFBcnIyV0dQZjNqXzBsdi1YZE1hUzUyeWZuYXJwWFc0VzA3a1h4UUY2aDJ5bEZ0UEcxcHJaQ3Y3UHRITQ?oc=5)
 
 ---
 
