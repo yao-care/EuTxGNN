@@ -54,6 +54,28 @@ Source: [Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95c
 
 ---
 
+### [Meet baby Caleb. His parents were told he would not survive before they even met him—now they just want to watch a film together in matching Christmas pyjamas ❤️‍🩹
+
+Caleb was born at Royal Manchester Children's Hospital on December 3 last year.
+
+During pregnancy, doctors discovered the left side of his diaphragm had not formed properly, pushing his stomach into his chest and his heart to the right.
+
+At 26 weeks, his family also learned he had Pallister-Killian syndrome, a rare genetic condition affecting muscle tone and development.
+
+He had major surgery when he was just eight days old. And even after he went home with oxygen and feeding tubes, the setbacks kept coming.
+
+"We had him home for eight nights... He then ended up at Blackburn Hospital for three nights with bronchitis. We got him home for another five nights, and then on May 5 we took him back because his oxygen requirement just tripled."
+
+Another procedure on June 2 changed everything, with his mum saying it was like having](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZml6RVc2b1BfSGxROFlnS3licXlpZ3pVcjZuLTAtY3hGcU51QnhSYkxraTV4QUtjdW81dGY4TWttaVdBZlY0d0lBVjl5QnhlajRkNk03MG0zM1AyY0RrNHNObTNJZGUwMVV5X3RtdVpXSnRrRE9OT0loQi0yNDJHYUJWc2g1Tm81SEdpcXM5Qy0zTEJYQlNPUHNwNGZqUE1lUnZtdGRyaXJCVTFKQjBOQXQ1VW1mVHNDdm55UXo4ZGZfMWlfN1p0UW9ad2h3OXpTcXFvSzFuWDd1bVF0MkhPUUN4ZnhpeHc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZml6RVc2b1BfSGxROFlnS3licXlpZ3pVcjZuLTAtY3hGcU51QnhSYkxraTV4QUtjdW81dGY4TWttaVdBZlY0d0lBVjl5QnhlajRkNk03MG0zM1AyY0RrNHNObTNJZGUwMVV5X3RtdVpXSnRrRE9OT0loQi0yNDJHYUJWc2g1Tm81SEdpcXM5Qy0zTEJYQlNPUHNwNGZqUE1lUnZtdGRyaXJCVTFKQjBOQXQ1VW1mVHNDdm55UXo4ZGZfMWlfN1p0UW9ad2h3OXpTcXFvSzFuWDd1bVF0MkhPUUN4ZnhpeHc?oc=5)
+
+---
+
 ### [Taking a cold shower can trigger an anaphylactic reaction in people with cold urticaria.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
 
 2026-12-25 <span class="news-indication-tag">cold urticaria</span> <span class="news-indication-tag">anaphylactic reaction</span>
@@ -401,16 +423,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQNlpCdlFxdF
 <span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxNME9JMmJRZjUwXzlkdzZkcHlaWnFRV2hEa2gyaHA0dTNoQUxzSUhMVktTNWhUTmJoVklRNmhvYW03LUdxUlhVV0lsWmJIY3pMTmhJMHY3bFJBX1hPYzJaUnVCZ3VqWU5WeElGckJkT0VEdGJRX0RfcXhsN1ZJb0tKbmc5MVVNX2ROQVNCVVZNZnYzb3A3NUhxN1RYN0pPSVRJWkE?oc=5)
-
----
-
-### [▼ (sebetralstat) the First Oral, On-Demand Treatment Option for Hereditary Angioedema (HAE) Attacks - Business Wire](https://news.google.com/rss/articles/CBMipAJBVV95cUxNTU1TT1dkRzRkc0p6X1lvWnRDUTJ2ZWMxZmdibU41ak1SZmh2V2c1cmg3d1VPYjVHakVFZk9HWGxUdTc2NjNWdjkydG41eVRvLWRQX1p0d2RCcVVURWFyS3VQZWZZZHc0Y1BBRVVRbDZWRUcxUm5QRFRuX211ZnRiNnFsSlRBLUM4bTgtamwySXRuN3dGSTNDNkhaUUg5dktxY2dOUjBnbWFQaTlNOVo2RlhFaVcyNWhiMXZQeVItYy1nU3p4OVhBWmd3NXYweGQxVEpNc1ZhLWFfV1ZUUGNPeWZZSVFmYTN6ODdTNzVEWk5TN2ZmdzZfT01LUlZ0YU0xU1ZGQ0lDOE16aXhMZmhEYy1sb1NpOEJFS1JwaFdoUlg4dE5f?oc=5)
-
-2026-11-26 <span class="news-indication-tag">hereditary angioedema</span> <span class="news-indication-tag">angioedema</span>
-
-<span class="news-basis">Link: “angioedema” → predicted indication “angioedema” (L5)</span>
-
-Source: [Business Wire](https://news.google.com/rss/articles/CBMipAJBVV95cUxNTU1TT1dkRzRkc0p6X1lvWnRDUTJ2ZWMxZmdibU41ak1SZmh2V2c1cmg3d1VPYjVHakVFZk9HWGxUdTc2NjNWdjkydG41eVRvLWRQX1p0d2RCcVVURWFyS3VQZWZZZHc0Y1BBRVVRbDZWRUcxUm5QRFRuX211ZnRiNnFsSlRBLUM4bTgtamwySXRuN3dGSTNDNkhaUUg5dktxY2dOUjBnbWFQaTlNOVo2RlhFaVcyNWhiMXZQeVItYy1nU3p4OVhBWmd3NXYweGQxVEpNc1ZhLWFfV1ZUUGNPeWZZSVFmYTN6ODdTNzVEWk5TN2ZmdzZfT01LUlZ0YU0xU1ZGQ0lDOE16aXhMZmhEYy1sb1NpOEJFS1JwaFdoUlg4dE5f?oc=5)
 
 ---
 

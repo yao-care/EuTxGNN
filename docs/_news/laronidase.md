@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Laronidase. 1 predicted indications."
 permalink: /news/laronidase/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Laronidase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Laronidase?">
-<strong>Laronidase</strong> currently has <strong>25 news articles</strong>, with 1 predicted indications.
+<strong>Laronidase</strong> currently has <strong>27 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ This page combines the AI-predicted indications for Laronidase with the latest h
 <p><a href="{{ '/drugs/laronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (27)
+
+### [Mom Raising Money for Son, 6, with Childhood Dementia Learns Someone Is Using His Story to Scam Donors](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3dYSUY1Y2FXWU96aFFCclpVQ0ozZi1Ucmc3Rk1yYnVLaVN2UGhodFlRYVV4M2JObXMtZ19VZVp4SkE5TFVwUTc3dXFGNkMzM3RaNU1PVGxfN203QXczY2Zwc1hXMURmakVmVGJhaUFvcVpMdWFLc3YzZkxtZmh2ZjVGQnVEZE5Mb1J2bDBiY3dKLUc4bTBQcGFlR0Y4dVJwY2Fv?oc=5)
+
+2026-12-26 <span class="news-indication-tag">childhood dementia</span>
+
+<span class="news-basis">Link: “childhood dementia” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [People.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3dYSUY1Y2FXWU96aFFCclpVQ0ozZi1Ucmc3Rk1yYnVLaVN2UGhodFlRYVV4M2JObXMtZ19VZVp4SkE5TFVwUTc3dXFGNkMzM3RaNU1PVGxfN203QXczY2Zwc1hXMURmakVmVGJhaUFvcVpMdWFLc3YzZkxtZmh2ZjVGQnVEZE5Mb1J2bDBiY3dKLUc4bTBQcGFlR0Y4dVJwY2Fv?oc=5)
+
+---
+
+### [Parents of girl, 8, with rare childhood dementia wish for 'more time' this Christmas - The Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDcxVmotNlV0bXFsbEdVd3lQUHhBbDNSbndiandsQ1Npam9VUUxUZ0ZRM1BydUd2SHRfdm9rX3VzY1h0OVZSYUlvOFlTampZaHpiMjdUVmlOcXE2ZDA1MGx6QVJnRzNrdWFLdnFJcEM3YU9GdzlVZC1POFlXZHFGVDFreDg0VS05bm1ocThNVHdpd9IBlwFBVV95cUxQejdQWnZOQW9feEtZaEV6Rzl4bzJDbXhuazd0YjhQNENTSGVYclBRUGhzcjdQd3NpS0U3QVZraHBMeTRibVZsQl9yUWpTRWpCZ0ptcm9oUG9WaFcwYWRUMkxMX0MxVXhRQjlRNTVUT0tnNW94QlNsWm14MElCcE9DRXhwSDNRMmpCTVhqVTMtS1JYeWlQdy1Z?oc=5)
+
+2026-12-25 <span class="news-indication-tag">childhood dementia</span>
+
+<span class="news-basis">Link: “childhood dementia” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDcxVmotNlV0bXFsbEdVd3lQUHhBbDNSbndiandsQ1Npam9VUUxUZ0ZRM1BydUd2SHRfdm9rX3VzY1h0OVZSYUlvOFlTampZaHpiMjdUVmlOcXE2ZDA1MGx6QVJnRzNrdWFLdnFJcEM3YU9GdzlVZC1POFlXZHFGVDFreDg0VS05bm1ocThNVHdpd9IBlwFBVV95cUxQejdQWnZOQW9feEtZaEV6Rzl4bzJDbXhuazd0YjhQNENTSGVYclBRUGhzcjdQd3NpS0U3QVZraHBMeTRibVZsQl9yUWpTRWpCZ0ptcm9oUG9WaFcwYWRUMkxMX0MxVXhRQjlRNTVUT0tnNW94QlNsWm14MElCcE9DRXhwSDNRMmpCTVhqVTMtS1JYeWlQdy1Z?oc=5)
+
+---
 
 ### [Palos Heights alderman plays Santa for family of boy with Sanfilippo syndrome - Southwest Regional Publishing](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb0dGVURscXpyZzlKYkszSkVpX3dUMXlsclkzR2QtTENwdm5LQzRXT2NIdS1WOTVVV1VxdEF5SFl1OFJWY1d4Y0s5TDFka0NVUTVfNEdTUzVIWlR6NDNtbFhHLWhjNEtCdC1WWW1pQW1yT3p0N09SQ0doQkNMQ2dVNHpLdTNXOHZVZGVuSS0yTzhlUVFhNTFGQjRibE5fa1JSZmpldFNkQnFUaDEtMkh0V0FHejJKQkx6OHpkTDI0WmNlUEk0anVrMg?oc=5)
 

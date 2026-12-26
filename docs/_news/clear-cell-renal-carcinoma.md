@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "clear cell kidney cancer (clear cell renal carcinoma) News"
+title: "ccRCC (clear cell renal carcinoma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about clear cell kidney cancer (clear cell renal carcinoma). 12 articles, 2 related drugs."
+description: "Health news about ccRCC (clear cell renal carcinoma). 13 articles, 2 related drugs."
 permalink: /news/clear-cell-renal-carcinoma/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
-# clear cell kidney cancer (clear cell renal carcinoma) News
+# ccRCC (clear cell renal carcinoma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about clear cell kidney cancer (clear cell renal carcinoma)?">
-<strong>clear cell kidney cancer (clear cell renal carcinoma)</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about ccRCC (clear cell renal carcinoma)?">
+<strong>ccRCC (clear cell renal carcinoma)</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “clear cell kidney cancer” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “ccRCC” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “clear cell kidney canc
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Andrea Necchi: Rethinking First-Line Treatment Strategies in Advanced ccRCC](https://news.google.com/rss/articles/CBMibkFVX3lxTFBUUmhpNE5vcVNmeFBBWUJwbjJXbHZZYWwyQThRUGNoU3JXMFE4bTc4bVl3Q0FBZzVzVjk1bnF1WlpjWmlaODQ0dVFzaWZrNFJWMERvMHM0bEhNUjZOTWU0VGhaaWFIRzJwVHd0bmRB?oc=5)
+
+2026-12-24
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBUUmhpNE5vcVNmeFBBWUJwbjJXbHZZYWwyQThRUGNoU3JXMFE4bTc4bVl3Q0FBZzVzVjk1bnF1WlpjWmlaODQ0dVFzaWZrNFJWMERvMHM0bEhNUjZOTWU0VGhaaWFIRzJwVHd0bmRB?oc=5)
+
+---
 
 ### [SHMT2 Expression Linked to Clear Cell Kidney Cancer Risk](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2hWN2YzMnJRWkEyYlc2RmRwcDd4Vm9fc3hqMFp1ZXYtenBELVJ6NXlpVHd2TXNYRWFiNlVzS0c0ckpRMDE1ajRMTXpGV05QTlVDcUpiRnV1NkRVS240dXlEM1Z4LWNHZlZMTlU3bWNNaU1YdHVpRTgyY0tGRUQ5czdyYjk2WUZ0?oc=5)
 

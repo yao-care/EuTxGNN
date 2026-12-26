@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Palbociclib?">
-<strong>Palbociclib</strong> currently has <strong>34 news articles</strong>, with 4 predicted indications.
+<strong>Palbociclib</strong> currently has <strong>35 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Palbociclib with the latest 
 <p><a href="{{ '/drugs/palbociclib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (35)
+
+### [Breast Cancer Pill Palbociclib Slowed Spread of Triple-Negative Tumors in Mice, Pointing to a Possible Weak Spot - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxObUZsc1czZHVSTnlhbml1a1lqVVcyeWdLSVpUUDRfNVJ0V2k3dEFxcEgyTmFwM0lRRXowQldpZm1haElMYm15cmd5NzJQN2Rqc0EyNWV5d2dNSFlmcmhWeS1UOE81bzRteTdoT3B0TFRwOXpSdG93a1RtbUEzUl9GcHdqZzN0aGhyRklxaWJjWmtnQQ?oc=5)
+
+2026-12-26 <span class="news-drug-tag">Palbociclib</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “palbociclib” → the news mentions this drug</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxObUZsc1czZHVSTnlhbml1a1lqVVcyeWdLSVpUUDRfNVJ0V2k3dEFxcEgyTmFwM0lRRXowQldpZm1haElMYm15cmd5NzJQN2Rqc0EyNWV5d2dNSFlmcmhWeS1UOE81bzRteTdoT3B0TFRwOXpSdG93a1RtbUEzUl9GcHdqZzN0aGhyRklxaWJjWmtnQQ?oc=5)
+
+---
 
 ### [Center for Vein Restoration to spotlight blood clots and new vein treatments at national conference](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNalFOSldzMVJXeG9NNHFoTDl0VkdPNEhGc1BIMTVWN1I1Z19Sc1duVnlYYy1uVlJBQWZTNy1lV1FXTlBrNGNEMjFRMVgxOXN1WWhCSE5OWFpPcF9UX1VncURpcEp3bGJMVEpmNVRBSUpHTmJ2WXROenlhQ3lic0E3YW5XSVlKY2dvZGJIVDJuVU5MQ1lTTW5VQkctR2tQQmlQX2ZRWlJHTE5OWEFia080SFk2SGJJVnlpV3MyeGp3ODFLUjVvWXdaSGh3dG41UDBUYl9wMzlhNGJIdThlZE02cHVrTS1IRXNtenc?oc=5)
 

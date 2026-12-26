@@ -91,6 +91,16 @@ Source: [Kalkine](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMU40bDl2a
 
 ---
 
+### [Hyperelastic modeling reveals mechanical markers that differentiate stable and unstable cerebral aneurysm tissue](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iSDh1em0xYVFpRXo5SFlkRFozUk44WDJvLS01S0piSUxTX3JmcVBFQXpaZFRaOVFpNXRGOVR6TGltcXJuREJOeUc3SzhDMVVmbHJzZWNDUGxqa2dPV1Ew?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cerebral aneurysm</span>
+
+<span class="news-basis">Link: “cerebral aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iSDh1em0xYVFpRXo5SFlkRFozUk44WDJvLS01S0piSUxTX3JmcVBFQXpaZFRaOVFpNXRGOVR6TGltcXJuREJOeUc3SzhDMVVmbHJzZWNDUGxqa2dPV1Ew?oc=5)
+
+---
+
 ### [Drug for Sight-Threatening Eye Condition Receives FDA Breakthrough Therapy Designation - Technology Networks](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVjBSQTY5c2hvek9HWGxNNTZJOThVNXZrSXdUSVBJLXh1U0JwRnhxb1VxZGYxUTdMTzVfVkdSd3JwYVB1dHppYkJaSDlZd2plT0lkNnNKbDhNMmplaEVrQVVJR0dxS25BcHBMenp1bTA3NGx4Vkc3bjNJNTZxTmhwVFhUQ1lYbERrVTluY0wwczdpYy03Uy1Ed2hndzFHRjQ4amVtVmpISVB3Z2VsY19tcjE4eWJIZ2x0dlhSTS0tR21VM1pDLVFTaTk2Rzl0c1pYZkFYVGRaaS1mQTRzMnNCdDNB?oc=5)
 
 2026-12-23 <span class="news-indication-tag">eye condition</span>
@@ -528,16 +538,6 @@ Source: [Birmingham Live](https://news.google.com/rss/articles/CBMikAFBVV95cUxNN
 <span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
 
 Source: [Midlands 103](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVkZaYldfWVRIeWxvekJ5M25yZmhFd1VweE10dmJUZjhJbGdCTVlTeHlVdmZfUXhfSmd1WElBaS1LOUNoS09NbW1fVWo1WVY5djN4amxTRy1HelNrRENBVFZUM1pJMDJ2bkdrYmZOTGNZSmNHVENFRnNkNGprYkx5UWVPYWNGMUYzSlFESGUwNUk5alFjWFJ0SmNGOTNYeUtHcUNKeg?oc=5)
-
----
-
-### [Minneapolis DJ Sophia Eris Recovering From Brain Aneurysm](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYWRVaV9aamt3RVk0cjlFVEhZdFltZVhTcEN5WFJPaHBYd1Z1MzlOUEhSMU1HMGhJSlVVcHd4NVg5ZkZQQVFWNm1jR1I2X1EwZDB0YkE0bzdLSDRtZURxbEc2VzQ4ZTRPbmtsemxHS0pUUFplNUVWellwbVNrOUU1YmIxZUZsNTE2OUoyTGEwM0hGZXczQlpIYndfLWVKUHExMDFLeFhmT2hMWW0zX0RkNzNxaHlSUUk?oc=5)
-
-2026-12-08 <span class="news-indication-tag">brain aneurysm</span>
-
-<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
-
-Source: [Hoodline](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYWRVaV9aamt3RVk0cjlFVEhZdFltZVhTcEN5WFJPaHBYd1Z1MzlOUEhSMU1HMGhJSlVVcHd4NVg5ZkZQQVFWNm1jR1I2X1EwZDB0YkE0bzdLSDRtZURxbEc2VzQ4ZTRPbmtsemxHS0pUUFplNUVWellwbVNrOUU1YmIxZUZsNTE2OUoyTGEwM0hGZXczQlpIYndfLWVKUHExMDFLeFhmT2hMWW0zX0RkNzNxaHlSUUk?oc=5)
 
 ---
 

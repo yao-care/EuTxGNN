@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cilastatin. 9 predicted indications."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Cilastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Cilastatin?">
-<strong>Cilastatin</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
+<strong>Cilastatin</strong> currently has <strong>20 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,29 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [Meet baby Caleb. His parents were told he would not survive before they even met him—now they just want to watch a film together in matching Christmas pyjamas ❤️‍🩹
+
+Caleb was born at Royal Manchester Children's Hospital on December 3 last year.
+
+During pregnancy, doctors discovered the left side of his diaphragm had not formed properly, pushing his stomach into his chest and his heart to the right.
+
+At 26 weeks, his family also learned he had Pallister-Killian syndrome, a rare genetic condition affecting muscle tone and development.
+
+He had major surgery when he was just eight days old. And even after he went home with oxygen and feeding tubes, the setbacks kept coming.
+
+"We had him home for eight nights... He then ended up at Blackburn Hospital for three nights with bronchitis. We got him home for another five nights, and then on May 5 we took him back because his oxygen requirement just tripled."
+
+Another procedure on June 2 changed everything, with his mum saying it was like having](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZml6RVc2b1BfSGxROFlnS3licXlpZ3pVcjZuLTAtY3hGcU51QnhSYkxraTV4QUtjdW81dGY4TWttaVdBZlY0d0lBVjl5QnhlajRkNk03MG0zM1AyY0RrNHNObTNJZGUwMVV5X3RtdVpXSnRrRE9OT0loQi0yNDJHYUJWc2g1Tm81SEdpcXM5Qy0zTEJYQlNPUHNwNGZqUE1lUnZtdGRyaXJCVTFKQjBOQXQ1VW1mVHNDdm55UXo4ZGZfMWlfN1p0UW9ad2h3OXpTcXFvSzFuWDd1bVF0MkhPUUN4ZnhpeHc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZml6RVc2b1BfSGxROFlnS3licXlpZ3pVcjZuLTAtY3hGcU51QnhSYkxraTV4QUtjdW81dGY4TWttaVdBZlY0d0lBVjl5QnhlajRkNk03MG0zM1AyY0RrNHNObTNJZGUwMVV5X3RtdVpXSnRrRE9OT0loQi0yNDJHYUJWc2g1Tm81SEdpcXM5Qy0zTEJYQlNPUHNwNGZqUE1lUnZtdGRyaXJCVTFKQjBOQXQ1VW1mVHNDdm55UXo4ZGZfMWlfN1p0UW9ad2h3OXpTcXFvSzFuWDd1bVF0MkhPUUN4ZnhpeHc?oc=5)
+
+---
 
 ### [Bronchitis symptoms and when to worry about a cough - Her World Singapore](https://news.google.com/rss/articles/CBMisgFBVV95cUxNb2RGMUV1NTJUNUFvSjZQOS1TLWVNVVY4Z3lYUHBxZlRmU01VQUJ0QjgtN3pGc2RJZl93bEExeVV4MlF0b01HNWtMSlozWXZOU1Bmb3ZHdlB6Ry1ldGt1Tjg3NEdMVTFEcEktRElaRmd2NjhCN1ZRVlJIZDBZRHhFQUNWNzFFTnJmVU14X2ZuMEpXVEQyR2x6RllieUpqR2laZ29vSVpaeDFvSWxBWEZkMlRB?oc=5)
 

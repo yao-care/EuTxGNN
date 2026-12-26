@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 
 ## Related News (50)
 
+### [Said Dermime Explores Immune Reprogramming in Triple-Negative Breast Cancer](https://news.google.com/rss/articles/CBMie0FVX3lxTE00b3g3YTFpeWwzMzR4WFlXblp4WU1JdDZUYndUSVhpWW96bDRZVXdSNi1HazZXYW9YMHJQVHE0TzB1bzJJbHV6QjE4M0hLaUxUVlhYZEFBRndLblBaU041V3ZjcjYxMTJhTnZsRDJVcG4ySHhoY0JCVTFJcw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMie0FVX3lxTE00b3g3YTFpeWwzMzR4WFlXblp4WU1JdDZUYndUSVhpWW96bDRZVXdSNi1HazZXYW9YMHJQVHE0TzB1bzJJbHV6QjE4M0hLaUxUVlhYZEFBRndLblBaU041V3ZjcjYxMTJhTnZsRDJVcG4ySHhoY0JCVTFJcw?oc=5)
+
+---
+
+### [Davina McCall Opens Up About Breast Cancer, Radiotherapy and Finding a Sense of Safety Againv](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qcVNiSW15eFpBV3MwM2hYN2NWLUwyaHZaQThEcWhFSWZkNFlqUTFSc3AxMjVUaEV1MC1qRFlxLWR1bGtnUGh4eG5FM3lOWXNaV1ZDYkN0SGlXUG5QTG9ucWVwWkhUZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qcVNiSW15eFpBV3MwM2hYN2NWLUwyaHZaQThEcWhFSWZkNFlqUTFSc3AxMjVUaEV1MC1qRFlxLWR1bGtnUGh4eG5FM3lOWXNaV1ZDYkN0SGlXUG5QTG9ucWVwWkhUZw?oc=5)
+
+---
+
 ### [Breast Cancer Case Links Extreme Leukocytosis to Tumor Burden](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmF3XzRSV1YyM0ozZEtNUEVSNDhpaXE4ZHczRkdCdEVpeDFyTmREUXJ5SjJYcVBpTG5IWUhDQkNoUUpIQ1FTWi1HVzJLU1p4NW5SWHY4ZkhLNnhpcU5RMTlwaHdDYkpDanBKSEd6WFV6dmc1MjZBWXlzOHVNejRzVWNuN0F5ck9SQTE3dVV2QQ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -51,6 +71,66 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmF3XzRSV1YyM0ozZEtNUEVSNDhpaXE4ZHczRkdCdEVpeDFyTmREUXJ5SjJYcVBpTG5IWUhDQkNoUUpIQ1FTWi1HVzJLU1p4NW5SWHY4ZkhLNnhpcU5RMTlwaHdDYkpDanBKSEd6WFV6dmc1MjZBWXlzOHVNejRzVWNuN0F5ck9SQTE3dVV2QQ?oc=5)
+
+---
+
+### [Here's how a Pembrokeshire hospital is helping breast cancer patients after surgery - The Western Telegraph](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZkhvUGFNQzhTSlU5Tm5RWmVzT2NacVMtaS1xMG15NUtERlB4UGhCbmE5a1A4cmVJQWIxUS12SDNmRmJ5cU5mbGtmOXVRLVQ4UmNiRVhjbGdCREpkcXVFYTNqYlBpV2JvdWhVUmhKWjFSM1pTbmVjdGFRdUJ5eGlDSWZxZklxWEZOWlpZMDdnVk5VUThUR1pvOXBKRHk4eW4yUExhNnBR?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [The Western Telegraph](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZkhvUGFNQzhTSlU5Tm5RWmVzT2NacVMtaS1xMG15NUtERlB4UGhCbmE5a1A4cmVJQWIxUS12SDNmRmJ5cU5mbGtmOXVRLVQ4UmNiRVhjbGdCREpkcXVFYTNqYlBpV2JvdWhVUmhKWjFSM1pTbmVjdGFRdUJ5eGlDSWZxZklxWEZOWlpZMDdnVk5VUThUR1pvOXBKRHk4eW4yUExhNnBR?oc=5)
+
+---
+
+### [Breast cancer support group receives £1,500 donation - Newark Advertiser](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZm1nT2JwRVhGdnNWZVdQLUpYRk9HZ09SbDJtdVM2TEwyZ3c3SFlveGhVcU50MVZvM0FBWFoyTnVja1B3YWo4SzlDMDhJdFNGVk45RWFUcU1hQjlyMzQ1TWEydGM1bXFSN2hWRDRhdkFfdlFfWTRULVJMaDN1NzhvbmRxY2FURmxZNFBkd3dDN1Z5OHZMWTRkeTBTYm43UmkzY2c?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Newark Advertiser](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZm1nT2JwRVhGdnNWZVdQLUpYRk9HZ09SbDJtdVM2TEwyZ3c3SFlveGhVcU50MVZvM0FBWFoyTnVja1B3YWo4SzlDMDhJdFNGVk45RWFUcU1hQjlyMzQ1TWEydGM1bXFSN2hWRDRhdkFfdlFfWTRULVJMaDN1NzhvbmRxY2FURmxZNFBkd3dDN1Z5OHZMWTRkeTBTYm43UmkzY2c?oc=5)
+
+---
+
+### [Host immune signatures offer new avenues for early breast cancer detection](https://news.google.com/rss/articles/CBMivwFBVV95cUxPWGt6YTN1TmhGdGF3YTZZZHJRT3NRZ0t2WFZ1dElXYnNDdlVMUnJuNnBfUU9QN3U4bThPVEpVb2RkSWw1bmZJRDY3elVhaEdDZVBfSWR0cGhHc1NwMXhCRXZMZldzYXduQWoxUWxmdGdjN0tLUzBiVWpLR09iT0dDNzI2azlySnB2S3N5MzhRVlRWSE9sa3hJZ29DVjNraHdfSzRpdUdEalJ2ZEh3ZmQ5RVR5YmttcmJQYkNFemlOSQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxPWGt6YTN1TmhGdGF3YTZZZHJRT3NRZ0t2WFZ1dElXYnNDdlVMUnJuNnBfUU9QN3U4bThPVEpVb2RkSWw1bmZJRDY3elVhaEdDZVBfSWR0cGhHc1NwMXhCRXZMZldzYXduQWoxUWxmdGdjN0tLUzBiVWpLR09iT0dDNzI2azlySnB2S3N5MzhRVlRWSE9sa3hJZ29DVjNraHdfSzRpdUdEalJ2ZEh3ZmQ5RVR5YmttcmJQYkNFemlOSQ?oc=5)
+
+---
+
+### [Breast Cancer Pill Palbociclib Slowed Spread of Triple-Negative Tumors in Mice, Pointing to a Possible Weak Spot - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxObUZsc1czZHVSTnlhbml1a1lqVVcyeWdLSVpUUDRfNVJ0V2k3dEFxcEgyTmFwM0lRRXowQldpZm1haElMYm15cmd5NzJQN2Rqc0EyNWV5d2dNSFlmcmhWeS1UOE81bzRteTdoT3B0TFRwOXpSdG93a1RtbUEzUl9GcHdqZzN0aGhyRklxaWJjWmtnQQ?oc=5)
+
+2026-12-26 <span class="news-drug-tag">Palbociclib</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxObUZsc1czZHVSTnlhbml1a1lqVVcyeWdLSVpUUDRfNVJ0V2k3dEFxcEgyTmFwM0lRRXowQldpZm1haElMYm15cmd5NzJQN2Rqc0EyNWV5d2dNSFlmcmhWeS1UOE81bzRteTdoT3B0TFRwOXpSdG93a1RtbUEzUl9GcHdqZzN0aGhyRklxaWJjWmtnQQ?oc=5)
+
+---
+
+### [Laura Esserman։ Exploring Breast Cancer Risk Reduction Through the Lens of Women's Health at SABCS](https://news.google.com/rss/articles/CBMickFVX3lxTE5oUUFwcjNTeWhkZldsRTVkZXJUbWxENDN2VnROZkVmQXFLbUc3WmVKNUtzSGZJeGdndXkxcHpTdTVUeTcydkNEMHVybkMxRW11V201NXRqbWhCdnl5UllBY3Fkb3gwa2RSTk50NnQwVEF3UQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMickFVX3lxTE5oUUFwcjNTeWhkZldsRTVkZXJUbWxENDN2VnROZkVmQXFLbUc3WmVKNUtzSGZJeGdndXkxcHpTdTVUeTcydkNEMHVybkMxRW11V201NXRqbWhCdnl5UllBY3Fkb3gwa2RSTk50NnQwVEF3UQ?oc=5)
+
+---
+
+### [Can Breast Cancer Care Keep Pace With 3 Million New Cases a Year?](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EVl9zTzBmelFpUWNEQlJyUzN3Y05DNXhBNVdXUzdhZmdYdGZ4NU5JUDhfMEszWTYtZ0JONU9CWHB4bDVyQ0tiS0VMVGNmYW9hWm5VUzBNNW1RakQ2VW4tNTlEb3dWdm8?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EVl9zTzBmelFpUWNEQlJyUzN3Y05DNXhBNVdXUzdhZmdYdGZ4NU5JUDhfMEszWTYtZ0JONU9CWHB4bDVyQ0tiS0VMVGNmYW9hWm5VUzBNNW1RakQ2VW4tNTlEb3dWdm8?oc=5)
 
 ---
 
@@ -471,86 +551,6 @@ Source: [Targeted Onc](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDdE
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQdUNJX0RLb2lWR2xHa0d5ZDBoT1pHckEzUzNUVmpRZzRjeXJzcFJITlJwSDRndnRjQTZLWGdqRnd5bjNlZm1yVDQzWUh3d0h4UXRqdE53OGFYX1ZrS1NUdkgwc1dMTGxzUENtSUkzUzVCcnFRVEd4Z3JMZFQtTDhTWTNnQlFhS0tKc0lBVG1HNHFjOWwwRFMyQkJCTUhPZw?oc=5)
-
----
-
-### [How did Festus Mogae respond to the HIV/AIDS epidemic in Botswana?](https://news.google.com/rss/articles/CBMiowFBVV95cUxOcnVKZUMxZFhucEVSQllBek9BdEhmb0NzeHZJTTFOR1BEa0ZCZXFJczRPb05nTlg0MkQyS2REN0Vtai1kVGRjRVFPTHVFcnM1NXZreXFmanpPdzBrNDhNX090Y0c5NEdhNmVWTDNYS0pzRVhTaVE3MkhYVmRWUlh3MmthVzhNTWgyREp5U0VoSWlFUkgxaWltSlNOYnNocGV3ay04?oc=5)
-
-2026-12-17 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Britannica](https://news.google.com/rss/articles/CBMiowFBVV95cUxOcnVKZUMxZFhucEVSQllBek9BdEhmb0NzeHZJTTFOR1BEa0ZCZXFJczRPb05nTlg0MkQyS2REN0Vtai1kVGRjRVFPTHVFcnM1NXZreXFmanpPdzBrNDhNX090Y0c5NEdhNmVWTDNYS0pzRVhTaVE3MkhYVmRWUlh3MmthVzhNTWgyREp5U0VoSWlFUkgxaWltSlNOYnNocGV3ay04?oc=5)
-
----
-
-### [You could win a set of premium hearing aids in the Gift of Hearing](https://news.google.com/rss/articles/CBMiswFBVV95cUxQRWpRcmFiS3Y1TjlldWJSZFRrMlJJWXpsaEFMaldYYmFGRW55cnNNQ2x6d1pUUElISEcxVnRLUjA1dFBIaFpwTzZhYldfR1MyU1k1dGV6WW5aUGJWQUpPdF9sRkM5ZXhBbHRUYzFTNlhveHlQSHJhcnllQ05KS1NNeERYOG1lblZjSzZpRGQ0akFjc3UteC1TY2xvSUo3Vm91MDg5cUhXMjNfU3VBUWZfWlRhY9IBuAFBVV95cUxOYjVMWmkzSkkzdURrdm1UWlVNTzdjZnVzRGVwMDFIZW5FOFZNRDhweHVZcVp6OGxQWWNsVFNDV05neVp2QjFFdC1wd1NWeWNFTmRuVXJOM0Z2b1pTTEVqWHFTMlNMbnNlVk95azhzRU5ZWmlqVktnR2hseGRXWVJhZ1VEVDZiUlh3ZmVtcHowWTNNcnhoZVJJVlVwNEFqbjNZWW1aRmxMYXJTcWFpaHVWSGp2ZkdWTEI0?oc=5)
-
-2026-12-17 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [OurQuadCities](https://news.google.com/rss/articles/CBMiswFBVV95cUxQRWpRcmFiS3Y1TjlldWJSZFRrMlJJWXpsaEFMaldYYmFGRW55cnNNQ2x6d1pUUElISEcxVnRLUjA1dFBIaFpwTzZhYldfR1MyU1k1dGV6WW5aUGJWQUpPdF9sRkM5ZXhBbHRUYzFTNlhveHlQSHJhcnllQ05KS1NNeERYOG1lblZjSzZpRGQ0akFjc3UteC1TY2xvSUo3Vm91MDg5cUhXMjNfU3VBUWZfWlRhY9IBuAFBVV95cUxOYjVMWmkzSkkzdURrdm1UWlVNTzdjZnVzRGVwMDFIZW5FOFZNRDhweHVZcVp6OGxQWWNsVFNDV05neVp2QjFFdC1wd1NWeWNFTmRuVXJOM0Z2b1pTTEVqWHFTMlNMbnNlVk95azhzRU5ZWmlqVktnR2hseGRXWVJhZ1VEVDZiUlh3ZmVtcHowWTNNcnhoZVJJVlVwNEFqbjNZWW1aRmxMYXJTcWFpaHVWSGp2ZkdWTEI0?oc=5)
-
----
-
-### [Lowcountry children receive high-tech vision aids at no cost to families - Live 5 News](https://news.google.com/rss/articles/CBMipwFBVV95cUxOeGNBbmM0SU53Q3g0WmhhYWttMG1nekczbUcwelNfckZxTG8xLS13dEcxRmpkUHZjWHE0WlFGOEtSLTBYSFZLMzFQemRxblZrblBjODg1bDVJNnU3cjhuU1F4TVp6U1VmR2haS0JPY001T1FaVUpkNU5lUmpkSnJEeGdlWFVNYlhHNXFzd3oyeHZuaHNZNm5TV1VZdlBDektyQmJnV0dwc9IBuwFBVV95cUxPT05sQ1FkVXNXV2h0X0ZNelN5U0MyLXZFc3hwYjBDX2FtQjlSQmRLQ3pYVW1yUXI0ZERmOEdFYTFqN3JYalJ4VGt3MnJMSkY1YmJTSEN0bVBEU19VNmkwYkpyX3I4RWNHdFd6R21xcC14d3I0ZVB1LThNWU9STlJjclBIek1OeWNKVGNSV0NiSkc1M1hqVkJ6TGUxbWRucHl5cjVaUlg1UGhHcURjVEptcUxyaUxXNkhTQ1pR?oc=5)
-
-2026-12-17 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Live 5 News](https://news.google.com/rss/articles/CBMipwFBVV95cUxOeGNBbmM0SU53Q3g0WmhhYWttMG1nekczbUcwelNfckZxTG8xLS13dEcxRmpkUHZjWHE0WlFGOEtSLTBYSFZLMzFQemRxblZrblBjODg1bDVJNnU3cjhuU1F4TVp6U1VmR2haS0JPY001T1FaVUpkNU5lUmpkSnJEeGdlWFVNYlhHNXFzd3oyeHZuaHNZNm5TV1VZdlBDektyQmJnV0dwc9IBuwFBVV95cUxPT05sQ1FkVXNXV2h0X0ZNelN5U0MyLXZFc3hwYjBDX2FtQjlSQmRLQ3pYVW1yUXI0ZERmOEdFYTFqN3JYalJ4VGt3MnJMSkY1YmJTSEN0bVBEU19VNmkwYkpyX3I4RWNHdFd6R21xcC14d3I0ZVB1LThNWU9STlJjclBIek1OeWNKVGNSV0NiSkc1M1hqVkJ6TGUxbWRucHl5cjVaUlg1UGhHcURjVEptcUxyaUxXNkhTQ1pR?oc=5)
-
----
-
-### [SABCS 2026: Key Metastatic and Adjuvant Updates in HR+/HER2- Breast Cancer](https://news.google.com/rss/articles/CBMirAFBVV95cUxOR3JNc3h2c05JdmZMOWozMmp5VjB3YUYyNEFhdG5XTGJXcTlPX0lRdFYxWDZ3a256YUdBWmw4dUFWS1NrS3NCLUVKU3hvZkVZQ1pQSmxOZVVQUDhuVzN1MEFLOGZldkdJOUNrOGxFMlBrQmo3dHlTZC1HSnI2TjBxWEcwcmI1cEVNd3hoX3I1NnpnQzBWcUZscjNOaUp5WjBEVnhPeFRIakFkMTZQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxOR3JNc3h2c05JdmZMOWozMmp5VjB3YUYyNEFhdG5XTGJXcTlPX0lRdFYxWDZ3a256YUdBWmw4dUFWS1NrS3NCLUVKU3hvZkVZQ1pQSmxOZVVQUDhuVzN1MEFLOGZldkdJOUNrOGxFMlBrQmo3dHlTZC1HSnI2TjBxWEcwcmI1cEVNd3hoX3I1NnpnQzBWcUZscjNOaUp5WjBEVnhPeFRIakFkMTZQ?oc=5)
-
----
-
-### [Ontario Federation of Labour Statement on World AIDS Day 2026 - The Ontario Federation of Labour](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Od3dPTzlYdlp3aTV3SkdtOWtkZy1FRzFldHhRdjFXdHpCVUViMnNoVW1sLTJKSzRkbVpLbGtOOExwSkhTeldhaklscw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [The Ontario Federation of Labour](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Od3dPTzlYdlp3aTV3SkdtOWtkZy1FRzFldHhRdjFXdHpCVUViMnNoVW1sLTJKSzRkbVpLbGtOOExwSkhTeldhaklscw?oc=5)
-
----
-
-### [New four-armed robot aids HCA Gulf Coast Hospital surgeries](https://news.google.com/rss/articles/CBMimAFBVV95cUxOSlZZTHZuOF9MSU1aLXBMZXRta2xHdXY2TldJNmN4ck1jTjdMZE5GZ0xHQzU4QV8xQjBSS1FZTDFkSkg5UmlMXzcxWFNmcGtkVG1fRUNCeVNMNFRGaW5nU2RldkpNRlMwZHE2VHpEWk1tck40OUZaUUNlV294MDFySTg3dnZ6SlNrUzNBcGZ6UHRNM0pKNWtmN9IBngFBVV95cUxOa3VBQUNJRnVLUWR6al9sMlRmZkRMRzNqM25EZ3VDYzhjemJnM2FpTmJxMjI3NlNja19pR2d1bUFnamd4cnhKWWN2dG1McUFqOFpxa29ldXhjXzU2ay1FSzZFZExza2d6N1Q1TkZWTHE5WW5MTWE4UEVzZEJ3RGZzSGhGWF85SWRRR2pwanAtME5sZFdBVUE3NWI1UzUyQQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [mypanhandle.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOSlZZTHZuOF9MSU1aLXBMZXRta2xHdXY2TldJNmN4ck1jTjdMZE5GZ0xHQzU4QV8xQjBSS1FZTDFkSkg5UmlMXzcxWFNmcGtkVG1fRUNCeVNMNFRGaW5nU2RldkpNRlMwZHE2VHpEWk1tck40OUZaUUNlV294MDFySTg3dnZ6SlNrUzNBcGZ6UHRNM0pKNWtmN9IBngFBVV95cUxOa3VBQUNJRnVLUWR6al9sMlRmZkRMRzNqM25EZ3VDYzhjemJnM2FpTmJxMjI3NlNja19pR2d1bUFnamd4cnhKWWN2dG1McUFqOFpxa29ldXhjXzU2ay1FSzZFZExza2d6N1Q1TkZWTHE5WW5MTWE4UEVzZEJ3RGZzSGhGWF85SWRRR2pwanAtME5sZFdBVUE3NWI1UzUyQQ?oc=5)
-
----
-
-### [When HER2-Positive Breast Cancer Stops Behaving Like HER2-Positive Disease: A New Mechanism of Treatment Resistance](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ea2FaZ3Q0dTktMFlPRjk5VV9yNExFWnpoWWd0WVcxWC1ndEg4dVlRbkdlRlM1UHFzbWktVzJWeE9GMm1QeWx4eFV3NlRnQS1zTGNJYi1fVXBHM29mcUphZDF3UjAtamlT?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ea2FaZ3Q0dTktMFlPRjk5VV9yNExFWnpoWWd0WVcxWC1ndEg4dVlRbkdlRlM1UHFzbWktVzJWeE9GMm1QeWx4eFV3NlRnQS1zTGNJYi1fVXBHM29mcUphZDF3UjAtamlT?oc=5)
-
----
-
-### [Hospital Clínic Announces the Launch of IDIBAPS’ CAR-T Trial for HER2-Positive Breast Cancer](https://news.google.com/rss/articles/CBMid0FVX3lxTE1Rd29aZ2hDRWw1S0h1TnlCeGZza05pWkxwU1FVTHFxOFRjZ0EtUGdGT3BmdGxRRmptVHIxT3ZaRTU1V3ktam1IdkxwNWNUOE1XNmNObklQdVlwZVRaZFFGcEZSczc4eXBnd1RMaDVWbTBQMUxFaVA0?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTE1Rd29aZ2hDRWw1S0h1TnlCeGZza05pWkxwU1FVTHFxOFRjZ0EtUGdGT3BmdGxRRmptVHIxT3ZaRTU1V3ktam1IdkxwNWNUOE1XNmNObklQdVlwZVRaZFFGcEZSczc4eXBnd1RMaDVWbTBQMUxFaVA0?oc=5)
 
 ---
 

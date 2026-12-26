@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Entecavir with the latest he
 
 ## Related News (50)
 
+### [Chinese Medical Undergraduates Show Gaps in Hepatitis B Knowledge and Prevention](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQzFhd3J3aEZQRFN5Y09xaDJNT2UzeXZKQU56bWxWdndmMTNpSzRkRkU5RUY0TXpHdkNsR2Q5M3hkSXJKTFdxV2lkNlZXcUF6ZjQ4N2NDbUFCOGhUa3BPU3MwS1g5OUxpNndKMWVyNlFwUjYyT0FlWlBtenJKVVZ1SXhNYXE2bTZLSVZheXQzVDQxNXFYRmtKeDlCM2M2czVJRTdvaDRoOTI?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQzFhd3J3aEZQRFN5Y09xaDJNT2UzeXZKQU56bWxWdndmMTNpSzRkRkU5RUY0TXpHdkNsR2Q5M3hkSXJKTFdxV2lkNlZXcUF6ZjQ4N2NDbUFCOGhUa3BPU3MwS1g5OUxpNndKMWVyNlFwUjYyT0FlWlBtenJKVVZ1SXhNYXE2bTZLSVZheXQzVDQxNXFYRmtKeDlCM2M2czVJRTdvaDRoOTI?oc=5)
+
+---
+
+### [Fighting Hepatitis B Among the Matsés in Peru - The Borgen Project](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QcTdDNkloa2FNYTd3aTA3Z2pPanhVbENJSURWX28tc2ZPbnd3emhQbGVpVVVkRE0wMDk0VnVZN1Zqd3hXQUdfZWg3RDJwMXljeXVn?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [The Borgen Project](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QcTdDNkloa2FNYTd3aTA3Z2pPanhVbENJSURWX28tc2ZPbnd3emhQbGVpVVVkRE0wMDk0VnVZN1Zqd3hXQUdfZWg3RDJwMXljeXVn?oc=5)
+
+---
+
 ### [NASA's OSIRIS-APEX aids scientists in search for habitable worlds - University of Arizona News](https://news.google.com/rss/articles/CBMikAFBVV95cUxOMDA1dFk2bmZsZkFLakk4ME9wU3dWVFNJYUhHWFdsTldnNVVPNXFJbUFLczd5ZnM3c0dIRU45eklLOS1yMTBmNXBxM01BOGhJVzVsd1RiRlZIMG5kRHpLS2JFcUR6NmwwNFJaWEE4X2NNeDNiNjB6WktyMTNiVnpGV0hxMU5fVHNCbTJucW9TdzI?oc=5)
 
 2026-12-24 <span class="news-indication-tag">AIDS</span>
@@ -100,6 +120,36 @@ Source: [Wine Business](https://news.google.com/rss/articles/CBMibEFVX3lxTE4tTU5
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxQQTlwOHZxWVowTHBRVmNzQV9ubTM1Sm1sQkpNTnFoOVZHcmwxaDBxN3BDSVJ3UHlTTnBUWGFJeEJHLUlJcVlBQ3lzSGNrSFJzTDBNT3RXVnB2WjktVTJMbnFubGV1RnA1OHg5ckduYUVJNk5ERU5iY0FIaTA2OTVZTHljeGVGWmp4Sjl6dzloSFowRlJMbWU0QnlLRlpRUQ?oc=5)
+
+---
+
+### [HBV Biomarkers May Refine Hepatitis B Treatment-Stop Decisions](https://news.google.com/rss/articles/CBMikAFBVV95cUxOSHlSVzdVQ1Jxa1ZocnptWnd1WmdzZFlfRl9WMVl0dFRkdDc5R05kZi1XQU1OYWVBZVZHUlBRbWoycWpvNEVFZ2pTZWpwbGZZSXBaZm91a1QyZHh0VkNEazd3VFIyTmlsdVBPdG9hT253V3BpV2RuX19sZXNic0VJSGNfS1BwRlFSSXN3d0ZNdU8?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOSHlSVzdVQ1Jxa1ZocnptWnd1WmdzZFlfRl9WMVl0dFRkdDc5R05kZi1XQU1OYWVBZVZHUlBRbWoycWpvNEVFZ2pTZWpwbGZZSXBaZm91a1QyZHh0VkNEazd3VFIyTmlsdVBPdG9hT253V3BpV2RuX19sZXNic0VJSGNfS1BwRlFSSXN3d0ZNdU8?oc=5)
+
+---
+
+### [Hepatitis B Screening Gaps Persist as Functional Cure Option Arrives - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxNeHNOcnBDY3Vfb2dGVWZWdTd3SHlqUGZzZmN5MTR4V2JqdDlYSGt6M1ZLZG9KSmdJQTRFZHc2ZGs3QVJLcmE1b2QtUDd4d1pNNDVFSlN4c0RYMWZ4aVBaN3FTRmlVUkZWVHYyLXdDNzFaeUtnUlM0T19VaTFhOFBwNEFLMnV1UFNEZlN2LVdoMkpGSHZQdkdjcHlR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxNeHNOcnBDY3Vfb2dGVWZWdTd3SHlqUGZzZmN5MTR4V2JqdDlYSGt6M1ZLZG9KSmdJQTRFZHc2ZGs3QVJLcmE1b2QtUDd4d1pNNDVFSlN4c0RYMWZ4aVBaN3FTRmlVUkZWVHYyLXdDNzFaeUtnUlM0T19VaTFhOFBwNEFLMnV1UFNEZlN2LVdoMkpGSHZQdkdjcHlR?oc=5)
+
+---
+
+### [Abbott Launches Next-Generation Alinity Anti-HCV Assay to Enable Early Detection of Hepatitis C Antibodies](https://news.google.com/rss/articles/CBMihwNBVV95cUxOaUNqQ2dxU3h4S1g1UkEwbXd3b2tJaVJsWU15NEo4RWhmOXVlOVM1ZDhtQ3B4Ylk4TzhhV0ZyN0FpWUNxSjdmaXZINkxjYm5pUnNzM3NmNUNLY3V6aU5EaTN0bVZpVlZvMEhHaXlsQzBORUFMd2NSWjZQbkFUSmIybHBneUFacThJcXpDMTlIMkZnVFJUaXFETzhIVnZwcTBOQjhUbW4td1g4SlJhVS1hbUlSeDNhT0locUxtWDctZlhpMmc3R3NXMTM2UDhOR3RTYU50Y29Kbmd1SG5PUUE0Mk9nVjdQVTloY0g2ZGtSQ0JkYUthUm1hZkZtcnFZLW5yVXlYX3ZScjVwOXlYMnhUSEdHTjNVc2tvOXhlZmN2OVpCeDhzZTZ2V1UtZW1JamVyN3RFX0RMdHFjbDhWZ0J5MGJCU0RXVEdFTm90eEFlZnh1ZjgxNUxYRC1TMDdya1JHRzM2MmFmYXc4ajdZdmZ2R1dHMjktUnpBbWlXdWxnUE4zS0Z2S3dF?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Dailyhunt](https://news.google.com/rss/articles/CBMihwNBVV95cUxOaUNqQ2dxU3h4S1g1UkEwbXd3b2tJaVJsWU15NEo4RWhmOXVlOVM1ZDhtQ3B4Ylk4TzhhV0ZyN0FpWUNxSjdmaXZINkxjYm5pUnNzM3NmNUNLY3V6aU5EaTN0bVZpVlZvMEhHaXlsQzBORUFMd2NSWjZQbkFUSmIybHBneUFacThJcXpDMTlIMkZnVFJUaXFETzhIVnZwcTBOQjhUbW4td1g4SlJhVS1hbUlSeDNhT0locUxtWDctZlhpMmc3R3NXMTM2UDhOR3RTYU50Y29Kbmd1SG5PUUE0Mk9nVjdQVTloY0g2ZGtSQ0JkYUthUm1hZkZtcnFZLW5yVXlYX3ZScjVwOXlYMnhUSEdHTjNVc2tvOXhlZmN2OVpCeDhzZTZ2V1UtZW1JamVyN3RFX0RMdHFjbDhWZ0J5MGJCU0RXVEdFTm90eEFlZnh1ZjgxNUxYRC1TMDdya1JHRzM2MmFmYXc4ajdZdmZ2R1dHMjktUnpBbWlXdWxnUE4zS0Z2S3dF?oc=5)
 
 ---
 
@@ -490,56 +540,6 @@ Source: [TipRanks](https://news.google.com/rss/articles/CBMihAJBVV95cUxOLVcySExY
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE16MER2aVhJY1hJN3hpMm42Z2xwMC02WWJYXzlEOU5kaFI4alIzZEFtN1U2OFJJY2pQZVdWbkxQVzNsN1RlM1RBaUk2N002V243NXJUMU9mcDFaRFBibUgwTndNNTN2Zi16TnlxdXdLNUZaS2V1OERZ?oc=5)
-
----
-
-### [New data on hepatitis B and C has been released, and the results are mixed](https://news.google.com/rss/articles/CBMimwFBVV95cUxQa001QkFUbDZHU1JzSzBGTjB0aXU4SXI0aW4zeDNNVEN4a3d2MjdhRkFaX1g5aHl1SlVfbk5VVmd4YXB0d24zbzk1bGx1ZjFiWjd3LXd2S0NySUJGM2F1RFc5ZVktVXlnQmZVRFZaVnE3ZU1nZDZ5YnlfdEJSVkQweUF1b2RtR3drMkhIX2psSjBfanBTbW1NS1k3SQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [QNews](https://news.google.com/rss/articles/CBMimwFBVV95cUxQa001QkFUbDZHU1JzSzBGTjB0aXU4SXI0aW4zeDNNVEN4a3d2MjdhRkFaX1g5aHl1SlVfbk5VVmd4YXB0d24zbzk1bGx1ZjFiWjd3LXd2S0NySUJGM2F1RFc5ZVktVXlnQmZVRFZaVnE3ZU1nZDZ5YnlfdEJSVkQweUF1b2RtR3drMkhIX2psSjBfanBTbW1NS1k3SQ?oc=5)
-
----
-
-### [Galamsey menace stoking new HIV infection rate — Dr Atuahene](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWFJiblpKYXJ1R2otcE50d0xQeDExN0NTNk03bkdFQnczbmF0Q3B4akpKa3l0U0FZT1R6RmZqbEdKd3RQaFdOMkRxb3dRZUJlRTBvTzFIRFNzVXhnbG1JOFB3dV9IUFZaVzFTMWxqYkpyck5laDZsMEVVZjdHU2liWG4tSWZackFPLV9NR1FNbmw5dU5GaFo0a2x3cEpzODhEVW5Kby1lb19DaUNCUWJsTkliNko5WlpMUThDOFJGWVVqLXViek9n?oc=5)
-
-2026-12-17 <span class="news-indication-tag">HIV infection</span>
-
-<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [GhanaWeb](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWFJiblpKYXJ1R2otcE50d0xQeDExN0NTNk03bkdFQnczbmF0Q3B4akpKa3l0U0FZT1R6RmZqbEdKd3RQaFdOMkRxb3dRZUJlRTBvTzFIRFNzVXhnbG1JOFB3dV9IUFZaVzFTMWxqYkpyck5laDZsMEVVZjdHU2liWG4tSWZackFPLV9NR1FNbmw5dU5GaFo0a2x3cEpzODhEVW5Kby1lb19DaUNCUWJsTkliNko5WlpMUThDOFJGWVVqLXViek9n?oc=5)
-
----
-
-### [Early detection can save lives – Dr Dodzi-Antwi intensifies Hepatitis awareness campaign](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVE14UDZURnJjVDlkcFlrZVQzTVJxYUt0VE1HNGI2TURNaTMtVWNNbW9tUHkyYXl5cEdJZ1Y4bHZIUFlfd2ctY0c5SlNsM3UyQjZUTkQ5V1ZOLTVSTDVmUXJXVWRzUmV2cjFuRS1IRHp4TXA1czlpNVNwc1I2bmRMNmVteXFnZF85TU9PUU43RkdJQ3M0R1lmOVNsNE1yYVpDZjh2eUU0elZrRDRIT3gwWUlzYU9DUQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [MyJoyOnline](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVE14UDZURnJjVDlkcFlrZVQzTVJxYUt0VE1HNGI2TURNaTMtVWNNbW9tUHkyYXl5cEdJZ1Y4bHZIUFlfd2ctY0c5SlNsM3UyQjZUTkQ5V1ZOLTVSTDVmUXJXVWRzUmV2cjFuRS1IRHp4TXA1czlpNVNwc1I2bmRMNmVteXFnZF85TU9PUU43RkdJQ3M0R1lmOVNsNE1yYVpDZjh2eUU0elZrRDRIT3gwWUlzYU9DUQ?oc=5)
-
----
-
-### [Gilead Concludes Pan-Canadian Negotiations for HEPCLUDEX® (bulevirtide), Advancing Public Access for Canadians with Hepatitis Delta](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPb2RCcFFXd0hQQVdqcEJhSUx2ZTNDLTU1Vk91M1ZxclhEUXBjaGNqN3pRd01NOTlyQlFxU3BfdVIydnZ6Wm1najlSQkgweDVBUjFRTndPMnRFaWUxbC00TGxKdW1IcjZxVzhIamRoeHhRU0Q1dUFyY01tMFU3RzR6cFI1LU1iUi1HOTQwSEFhbzFUSVRPTnlNdzBVUHdOcmJsbzdlbE1HdS1EZXJ0V2ttU0d1RDN4WWpaVFc4VUtfWmFBcnIyV0dQZjNqXzBsdi1YZE1hUzUyeWZuYXJwWFc0VzA3a1h4UUY2aDJ5bEZ0UEcxcHJaQ3Y3UHRITQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [BioSpace](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPb2RCcFFXd0hQQVdqcEJhSUx2ZTNDLTU1Vk91M1ZxclhEUXBjaGNqN3pRd01NOTlyQlFxU3BfdVIydnZ6Wm1najlSQkgweDVBUjFRTndPMnRFaWUxbC00TGxKdW1IcjZxVzhIamRoeHhRU0Q1dUFyY01tMFU3RzR6cFI1LU1iUi1HOTQwSEFhbzFUSVRPTnlNdzBVUHdOcmJsbzdlbE1HdS1EZXJ0V2ttU0d1RDN4WWpaVFc4VUtfWmFBcnIyV0dQZjNqXzBsdi1YZE1hUzUyeWZuYXJwWFc0VzA3a1h4UUY2aDJ5bEZ0UEcxcHJaQ3Y3UHRITQ?oc=5)
-
----
-
-### [People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
-
-2026-12-16 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Sanfilippo (sanfilippo syndrome) News"
+title: "childhood dementia (sanfilippo syndrome) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Sanfilippo (sanfilippo syndrome). 25 articles, 2 related drugs."
+description: "Health news about childhood dementia (sanfilippo syndrome). 27 articles, 2 related drugs."
 permalink: /news/sanfilippo-syndrome/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
-# Sanfilippo (sanfilippo syndrome) News
+# childhood dementia (sanfilippo syndrome) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Sanfilippo (sanfilippo syndrome)?">
-<strong>Sanfilippo (sanfilippo syndrome)</strong> currently has <strong>25 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about childhood dementia (sanfilippo syndrome)?">
+<strong>childhood dementia (sanfilippo syndrome)</strong> currently has <strong>27 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Sanfilippo” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “childhood dementia” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “Sanfilippo” and list
 </ul>
 </div>
 
-## Related News (25)
+## Related News (27)
+
+### [Mom Raising Money for Son, 6, with Childhood Dementia Learns Someone Is Using His Story to Scam Donors](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3dYSUY1Y2FXWU96aFFCclpVQ0ozZi1Ucmc3Rk1yYnVLaVN2UGhodFlRYVV4M2JObXMtZ19VZVp4SkE5TFVwUTc3dXFGNkMzM3RaNU1PVGxfN203QXczY2Zwc1hXMURmakVmVGJhaUFvcVpMdWFLc3YzZkxtZmh2ZjVGQnVEZE5Mb1J2bDBiY3dKLUc4bTBQcGFlR0Y4dVJwY2Fv?oc=5)
+
+2026-12-26
+
+Source: [People.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3dYSUY1Y2FXWU96aFFCclpVQ0ozZi1Ucmc3Rk1yYnVLaVN2UGhodFlRYVV4M2JObXMtZ19VZVp4SkE5TFVwUTc3dXFGNkMzM3RaNU1PVGxfN203QXczY2Zwc1hXMURmakVmVGJhaUFvcVpMdWFLc3YzZkxtZmh2ZjVGQnVEZE5Mb1J2bDBiY3dKLUc4bTBQcGFlR0Y4dVJwY2Fv?oc=5)
+
+---
+
+### [Parents of girl, 8, with rare childhood dementia wish for 'more time' this Christmas - The Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDcxVmotNlV0bXFsbEdVd3lQUHhBbDNSbndiandsQ1Npam9VUUxUZ0ZRM1BydUd2SHRfdm9rX3VzY1h0OVZSYUlvOFlTampZaHpiMjdUVmlOcXE2ZDA1MGx6QVJnRzNrdWFLdnFJcEM3YU9GdzlVZC1POFlXZHFGVDFreDg0VS05bm1ocThNVHdpd9IBlwFBVV95cUxQejdQWnZOQW9feEtZaEV6Rzl4bzJDbXhuazd0YjhQNENTSGVYclBRUGhzcjdQd3NpS0U3QVZraHBMeTRibVZsQl9yUWpTRWpCZ0ptcm9oUG9WaFcwYWRUMkxMX0MxVXhRQjlRNTVUT0tnNW94QlNsWm14MElCcE9DRXhwSDNRMmpCTVhqVTMtS1JYeWlQdy1Z?oc=5)
+
+2026-12-25
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDcxVmotNlV0bXFsbEdVd3lQUHhBbDNSbndiandsQ1Npam9VUUxUZ0ZRM1BydUd2SHRfdm9rX3VzY1h0OVZSYUlvOFlTampZaHpiMjdUVmlOcXE2ZDA1MGx6QVJnRzNrdWFLdnFJcEM3YU9GdzlVZC1POFlXZHFGVDFreDg0VS05bm1ocThNVHdpd9IBlwFBVV95cUxQejdQWnZOQW9feEtZaEV6Rzl4bzJDbXhuazd0YjhQNENTSGVYclBRUGhzcjdQd3NpS0U3QVZraHBMeTRibVZsQl9yUWpTRWpCZ0ptcm9oUG9WaFcwYWRUMkxMX0MxVXhRQjlRNTVUT0tnNW94QlNsWm14MElCcE9DRXhwSDNRMmpCTVhqVTMtS1JYeWlQdy1Z?oc=5)
+
+---
 
 ### [Palos Heights alderman plays Santa for family of boy with Sanfilippo syndrome - Southwest Regional Publishing](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb0dGVURscXpyZzlKYkszSkVpX3dUMXlsclkzR2QtTENwdm5LQzRXT2NIdS1WOTVVV1VxdEF5SFl1OFJWY1d4Y0s5TDFka0NVUTVfNEdTUzVIWlR6NDNtbFhHLWhjNEtCdC1WWW1pQW1yT3p0N09SQ0doQkNMQ2dVNHpLdTNXOHZVZGVuSS0yTzhlUVFhNTFGQjRibE5fa1JSZmpldFNkQnFUaDEtMkh0V0FHejJKQkx6OHpkTDI0WmNlUEk0anVrMg?oc=5)
 

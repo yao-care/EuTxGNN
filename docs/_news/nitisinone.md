@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Nitisinone. 10 predicted indications."
 permalink: /news/nitisinone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Nitisinone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Nitisinone?">
-<strong>Nitisinone</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Nitisinone</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Nitisinone with the latest h
 <p><a href="{{ '/drugs/nitisinone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (6)
 
 ### [ADARx Completes Enrollment in Phase 3 Clinical Trial for Onvuzosiran in Hereditary Angioedema - The Manila Times](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbWNfMmNfMkF0NWRCVFJRcmM2ZkFLdW5fZXVldTRJamR5Y0FQb0RiblE0NjJMV1lrT1ZraTlUc0Q1cXlDTmtFejZfTWc2VjdzMGxnbnJSZm9wNmNCcVFqSEZIc1hpSFo4X2l5amZmWGNEdU1ZeU1kb1NFRTR4U2tJMkZCZjE1ZUROdkw2dDhPZFo3RDlTbGNVZmttZ0FPYzEtSTJxU0pBeTg4a050T29NS0N6VU8wVTRaM3B2Ry16b3JPT1kyR3VrVERnbkJGbjhEVFRCSXBrWTBhQ0lveC0zeEFzZnM2MloxVXQ3aGdzOTRrWU9SdjlXSkxVb9IBgAJBVV95cUxOd1AwRlpHWnE0T1VlcXEtdXl0ZXlFaW4yMWpfTzR6Nkx4VllxSEtzck51N0dmR0dYa2gxcEpDQ0lILXFCR0tCRU8xUDZkcFpUV3htdEJYOGJlQWRtLXVjMEVJZENJTXJTemVUaXlaZk1pV19xR3NkMF9Ea2ZmaEFzSjlCcm9jaHZaY3UxSG9vVVd1elNEclVnUzlCazU2WTZ6V3dIallObG54SEtkYU9kSG5sazBYR09DalRFczBOdTlzNWxvejFUcVduSVM2MXdFOE1vT1VnWkNUdlR4ZkNkNjRkdWlzUTVpdEo0NzRLcXpxZUdDNE9Sa0NIM2ZjRmtw?oc=5)
 
@@ -101,16 +101,6 @@ Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVGV
 <span class="news-basis">Link: “hereditary angioedema” → predicted indication “C1 inhibitor deficiency” (L5)</span>
 
 Source: [EIN News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOHFzTTB5WUh4ZGxLbkx5dEE4SU96UTRndGQteVNDQkoyWGhPZHB3bnZqVlFoMDJIZHdjdmFvdHJVSUQzX3I3bFEzM0ZIYVZ1MFpidUlWMks3RGswTXE4bUNnRGhOR1E4NmF0NFJvU1FPNHY0WW9XX29XZlVNUEt2d1FOVHhXMzRBOXVBZ3NyQUpqdnBSUW0zSmlqZlRDUkJYTmdIcG4wUGNUN3phMEJSV21ia0Q4WWV5Vmgxa2d5cnVvMmhlTGhFYWtUd1B6NEhHaE5sOURyeV9mXzdCNnRZRkJVd2lVVUszekYtdg?oc=5)
-
----
-
-### [▼ (sebetralstat) the First Oral, On-Demand Treatment Option for Hereditary Angioedema (HAE) Attacks - Business Wire](https://news.google.com/rss/articles/CBMipAJBVV95cUxNTU1TT1dkRzRkc0p6X1lvWnRDUTJ2ZWMxZmdibU41ak1SZmh2V2c1cmg3d1VPYjVHakVFZk9HWGxUdTc2NjNWdjkydG41eVRvLWRQX1p0d2RCcVVURWFyS3VQZWZZZHc0Y1BBRVVRbDZWRUcxUm5QRFRuX211ZnRiNnFsSlRBLUM4bTgtamwySXRuN3dGSTNDNkhaUUg5dktxY2dOUjBnbWFQaTlNOVo2RlhFaVcyNWhiMXZQeVItYy1nU3p4OVhBWmd3NXYweGQxVEpNc1ZhLWFfV1ZUUGNPeWZZSVFmYTN6ODdTNzVEWk5TN2ZmdzZfT01LUlZ0YU0xU1ZGQ0lDOE16aXhMZmhEYy1sb1NpOEJFS1JwaFdoUlg4dE5f?oc=5)
-
-2026-11-26 <span class="news-indication-tag">hereditary angioedema</span> <span class="news-indication-tag">angioedema</span>
-
-<span class="news-basis">Link: “hereditary angioedema” → predicted indication “C1 inhibitor deficiency” (L5)</span>
-
-Source: [Business Wire](https://news.google.com/rss/articles/CBMipAJBVV95cUxNTU1TT1dkRzRkc0p6X1lvWnRDUTJ2ZWMxZmdibU41ak1SZmh2V2c1cmg3d1VPYjVHakVFZk9HWGxUdTc2NjNWdjkydG41eVRvLWRQX1p0d2RCcVVURWFyS3VQZWZZZHc0Y1BBRVVRbDZWRUcxUm5QRFRuX211ZnRiNnFsSlRBLUM4bTgtamwySXRuN3dGSTNDNkhaUUg5dktxY2dOUjBnbWFQaTlNOVo2RlhFaVcyNWhiMXZQeVItYy1nU3p4OVhBWmd3NXYweGQxVEpNc1ZhLWFfV1ZUUGNPeWZZSVFmYTN6ODdTNzVEWk5TN2ZmdzZfT01LUlZ0YU0xU1ZGQ0lDOE16aXhMZmhEYy1sb1NpOEJFS1JwaFdoUlg4dE5f?oc=5)
 
 ---
 

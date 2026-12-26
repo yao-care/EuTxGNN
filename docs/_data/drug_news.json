@@ -150,14 +150,14 @@
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "high blood pressure (hypertension) News",
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "brain haemorrhage (intracerebral hemorrhage) News",
       "count": 50
     },
     {
-      "url": "/news/intracerebral-hemorrhage/",
-      "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 45
+      "url": "/news/hypertension/",
+      "title": "high blood pressure (hypertension) News",
+      "count": 50
     },
     {
       "url": "/news/mri-defined-brain-infarct/",
@@ -328,7 +328,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumour (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     }
   ],
@@ -539,7 +539,7 @@
     {
       "url": "/news/budesonide/",
       "title": "Budesonide News",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/atopic-eczema/",
@@ -549,7 +549,7 @@
     {
       "url": "/news/bronchitis/",
       "title": "bronchitis News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/polyp-of-vocal-cord/",
@@ -627,12 +627,12 @@
     {
       "url": "/news/cabotegravir/",
       "title": "Cabotegravir News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/bronchitis/",
       "title": "bronchitis News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -827,7 +827,7 @@
     {
       "url": "/news/cilastatin/",
       "title": "Cilastatin News",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/staphylococcus-aureus-infection/",
@@ -847,7 +847,7 @@
     {
       "url": "/news/bronchitis/",
       "title": "bronchitis News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/paratyphoid-fever/",
@@ -863,7 +863,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumour (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -927,7 +927,7 @@
     {
       "url": "/news/brain-aneurysm/",
       "title": "cerebral aneurysm (brain aneurysm) News",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/eye-disease/",
@@ -948,7 +948,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumour (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -1033,7 +1033,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumour (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -1106,7 +1106,7 @@
     {
       "url": "/news/dexrazoxane/",
       "title": "Dexrazoxane News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/cystitis/",
@@ -1116,7 +1116,7 @@
     {
       "url": "/news/bronchitis/",
       "title": "bronchitis News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -1159,7 +1159,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumour (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -1200,7 +1200,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumour (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -1245,7 +1245,7 @@
     {
       "url": "/news/depression/",
       "title": "depresión (depression) News",
-      "count": 31
+      "count": 30
     },
     {
       "url": "/news/agoraphobia/",
@@ -1262,7 +1262,7 @@
     {
       "url": "/news/dupilumab/",
       "title": "Dupilumab News",
-      "count": 39
+      "count": 40
     },
     {
       "url": "/news/dermatitis/",
@@ -1277,7 +1277,7 @@
     {
       "url": "/news/bronchitis/",
       "title": "bronchitis News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/duvelisib/": [
@@ -1297,13 +1297,13 @@
       "count": 14
     },
     {
-      "url": "/news/ewing-sarcoma/",
-      "title": "Ewing's sarcoma (ewing sarcoma) News",
+      "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
+      "title": "chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News",
       "count": 6
     },
     {
-      "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
-      "title": "chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News",
+      "url": "/news/ewing-sarcoma/",
+      "title": "Ewing's sarcoma (ewing sarcoma) News",
       "count": 6
     },
     {
@@ -1480,12 +1480,12 @@
     {
       "url": "/news/esketamine/",
       "title": "Esketamine News",
-      "count": 38
+      "count": 37
     },
     {
       "url": "/news/depression/",
       "title": "depresión (depression) News",
-      "count": 31
+      "count": 30
     },
     {
       "url": "/news/agoraphobia/",
@@ -1525,7 +1525,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumour (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -1593,12 +1593,12 @@
     {
       "url": "/news/filgrastim/",
       "title": "Filgrastim News",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/c1-inhibitor-deficiency/",
       "title": "hereditary angioedema (c1 inhibitor deficiency) News",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/formoterol/": [
@@ -1787,13 +1787,13 @@
       "count": 37
     },
     {
-      "url": "/news/angioedema/",
-      "title": "angioedema News",
-      "count": 12
-    },
-    {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
+      "count": 11
+    },
+    {
+      "url": "/news/angioedema/",
+      "title": "angioedema News",
       "count": 11
     },
     {
@@ -1802,14 +1802,14 @@
       "count": 7
     },
     {
-      "url": "/news/cold-urticaria/",
-      "title": "cold urticaria News",
+      "url": "/news/bronchitis/",
+      "title": "bronchitis News",
       "count": 3
     },
     {
-      "url": "/news/bronchitis/",
-      "title": "bronchitis News",
-      "count": 2
+      "url": "/news/cold-urticaria/",
+      "title": "cold urticaria News",
+      "count": 3
     },
     {
       "url": "/news/trichotillomania/",
@@ -1941,7 +1941,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumour (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -2190,12 +2190,12 @@
     {
       "url": "/news/laronidase/",
       "title": "Laronidase News",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/sanfilippo-syndrome/",
-      "title": "Sanfilippo (sanfilippo syndrome) News",
-      "count": 25
+      "title": "childhood dementia (sanfilippo syndrome) News",
+      "count": 27
     }
   ],
   "/drugs/latanoprost/": [
@@ -2250,7 +2250,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumour (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -2267,7 +2267,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumour (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     }
   ],
@@ -2413,13 +2413,13 @@
       "count": 5
     },
     {
-      "url": "/news/primary-cutaneous-t-cell-lymphoma/",
-      "title": "mycosis fungoides (primary cutaneous t-cell lymphoma) News",
+      "url": "/news/pediatric-systemic-lupus-erythematosus/",
+      "title": "pediatric systemic lupus erythematosus News",
       "count": 1
     },
     {
-      "url": "/news/pediatric-systemic-lupus-erythematosus/",
-      "title": "pediatric systemic lupus erythematosus News",
+      "url": "/news/primary-cutaneous-t-cell-lymphoma/",
+      "title": "mycosis fungoides (primary cutaneous t-cell lymphoma) News",
       "count": 1
     }
   ],
@@ -2486,7 +2486,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumour (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -2657,7 +2657,7 @@
     {
       "url": "/news/natalizumab/",
       "title": "Natalizumab News",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/psoriasis/",
@@ -2667,7 +2667,7 @@
     {
       "url": "/news/bronchitis/",
       "title": "bronchitis News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/nelarabine/": [
@@ -2705,12 +2705,12 @@
     {
       "url": "/news/nitisinone/",
       "title": "Nitisinone News",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/c1-inhibitor-deficiency/",
       "title": "hereditary angioedema (c1 inhibitor deficiency) News",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/obinutuzumab/": [
@@ -2740,7 +2740,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumour (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -2790,7 +2790,7 @@
     {
       "url": "/news/bronchitis/",
       "title": "bronchitis News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/allergic-asthma/",
@@ -2852,7 +2852,7 @@
     {
       "url": "/news/palbociclib/",
       "title": "Palbociclib News",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -2892,7 +2892,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumour (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -2926,7 +2926,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumour (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     }
   ],
@@ -3118,7 +3118,7 @@
     {
       "url": "/news/plerixafor/",
       "title": "Plerixafor News",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -3128,7 +3128,7 @@
     {
       "url": "/news/bronchitis/",
       "title": "bronchitis News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/prasugrel/": [
@@ -3236,14 +3236,14 @@
       "count": 6
     },
     {
-      "url": "/news/rhinitis/",
-      "title": "rhinitis News",
+      "url": "/news/bronchitis/",
+      "title": "bronchitis News",
       "count": 3
     },
     {
-      "url": "/news/bronchitis/",
-      "title": "bronchitis News",
-      "count": 2
+      "url": "/news/rhinitis/",
+      "title": "rhinitis News",
+      "count": 3
     },
     {
       "url": "/news/allergic-asthma/",
@@ -3334,13 +3334,13 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumour (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
       "url": "/news/clear-cell-renal-carcinoma/",
-      "title": "clear cell kidney cancer (clear cell renal carcinoma) News",
-      "count": 12
+      "title": "ccRCC (clear cell renal carcinoma) News",
+      "count": 13
     }
   ],
   "/drugs/remdesivir/": [
@@ -3380,7 +3380,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumour (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -3731,7 +3731,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumour (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     }
   ],
@@ -3805,14 +3805,14 @@
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "high blood pressure (hypertension) News",
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "brain haemorrhage (intracerebral hemorrhage) News",
       "count": 50
     },
     {
-      "url": "/news/intracerebral-hemorrhage/",
-      "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 45
+      "url": "/news/hypertension/",
+      "title": "high blood pressure (hypertension) News",
+      "count": 50
     },
     {
       "url": "/news/prinzmetal-angina/",
@@ -4121,7 +4121,7 @@
     {
       "url": "/news/vandetanib/",
       "title": "Vandetanib News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/renal-carcinoma/",
@@ -4130,8 +4130,8 @@
     },
     {
       "url": "/news/clear-cell-renal-carcinoma/",
-      "title": "clear cell kidney cancer (clear cell renal carcinoma) News",
-      "count": 12
+      "title": "ccRCC (clear cell renal carcinoma) News",
+      "count": 13
     }
   ],
   "/drugs/varenicline/": [
@@ -4196,17 +4196,17 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumour (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
-    },
-    {
-      "url": "/news/ewing-sarcoma/",
-      "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 6
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News",
+      "count": 6
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "Ewing's sarcoma (ewing sarcoma) News",
       "count": 6
     },
     {
