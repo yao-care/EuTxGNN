@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Carfilzomib. 5 predicted indications."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Carfilzomib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>40 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>38 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (38)
 
 ### [Primary Anorectal Malignant Melanoma: A Case Report and Review of the Literature](https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTdfdWduN0IxNnptS1l4d2J5TkZsSlRVMl93LTZPejNzYThKTlA2NkhMQk1STE5DalZuLWxmQkYtVldEdHZVZDE0UG9LMkN0dDZjTEdGUW9saE9OSi1wS1NXSUp2V3lGdmV6RU52MjQ3bHVFX2RXYktBbUdnVTMxbUJNMjRLUDJ6Y29ENXNLVkRNbGdaa0pYX1hFejR5cDRQRWxib0VsS21CWGVtWjBYd2U3SU9TQldHX0E?oc=5)
 
@@ -416,26 +416,6 @@ Source: [Tgcom24](https://news.google.com/rss/articles/CBMilwFBVV95cUxONnMyVG13Q
 <span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
 
 Source: [la Repubblica](https://news.google.com/rss/articles/CBMinwFBVV95cUxOLUc0VE1nUUtkZUk1Y094LWRxdmFxT1JZSWNmQlZyaW56S1FDSVVJTktUVUgwNGdLektrU3dJOTRjWFcyamZDbm40WmR2eHNtU2NpZ2hOLUZrNnRXNHNCU29hUXlfS2h1VWFfSlZNZnh4UGJFbkI3REZNZXd1bHJFTS01Rm43VUVTSVNkeGpRTksxbnhJOXVqQV83Mi0wSVE?oc=5)
-
----
-
-### [Scientists ‘reprogramme’ immune system to fight melanoma - The Times](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeUZvaGtzWVg5LUtZcFBOWjd6bE5XMDNoc2pLanI2blJ1MnlOVm93c21JR1F5SDRZZlk4ODZsaHpzc1IwTWFpdU9GbnhRMkd3ZjlqWWVwclo5M0ZHOThMRTQ3b1ZVa28wZURzWlVOQ1ZZd2lhN2FqdWFNR1ZTbHBZYVEtTHRKaDdrT2dWNlpzT2RqeEx5aUpoQ3Vjak9iQ0VEQ0E?oc=5)
-
-2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
-
-Source: [The Times](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeUZvaGtzWVg5LUtZcFBOWjd6bE5XMDNoc2pLanI2blJ1MnlOVm93c21JR1F5SDRZZlk4ODZsaHpzc1IwTWFpdU9GbnhRMkd3ZjlqWWVwclo5M0ZHOThMRTQ3b1ZVa28wZURzWlVOQ1ZZd2lhN2FqdWFNR1ZTbHBZYVEtTHRKaDdrT2dWNlpzT2RqeEx5aUpoQ3Vjak9iQ0VEQ0E?oc=5)
-
----
-
-### [Skin cancer patients’ immune systems reprogrammed to fight disease - The Telegraph](https://news.google.com/rss/articles/CBMimAFBVV95cUxORlQxbkZTalZudTBHa1FURVVGX1RvMnBiLS05WjhBc2tMT0VkRWxRSjF2VDFKU3JuZng2RE0xU2N2Q2lQT1czc1hGTHJvRWl3a0lQT2ladTFlVjRjNkxUYlhhZVBQVjFfbVR0Z0ViYmRsT3BGYlNtc2hnbGRpblowX0pjc0RIQ1U2MW85VDNwYTRCajBPdTdFVQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
-
-Source: [The Telegraph](https://news.google.com/rss/articles/CBMimAFBVV95cUxORlQxbkZTalZudTBHa1FURVVGX1RvMnBiLS05WjhBc2tMT0VkRWxRSjF2VDFKU3JuZng2RE0xU2N2Q2lQT1czc1hGTHJvRWl3a0lQT2ladTFlVjRjNkxUYlhhZVBQVjFfbVR0Z0ViYmRsT3BGYlNtc2hnbGRpblowX0pjc0RIQ1U2MW85VDNwYTRCajBPdTdFVQ?oc=5)
 
 ---
 

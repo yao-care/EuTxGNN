@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (30)
 
 ### [Kugwemeni ukubofela noma yini ngamaholidi: Ungoti](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZmY1emtvNVZ1SjM2QndNbUtqR1RHbC1NQkE4MmVlVEp2TEhmWFJBWXJpUlpnVW80QnV6dEZiVkd0X3pRWVlaLXVPWXoxMzNVT0dBUnpiOFhxcHRWcEZOUjFXVzIyRlIzVGxRXzNBN3YwcVVaQ2NvOERELTdoZWxXbXh2MEpTMVE0akRJUzBkWFFxdy1PSmNTOTh6ZEhRcDVjOGdVOUpXUElTNDQ?oc=5)
 
@@ -341,16 +341,6 @@ Source: [Head Topics](https://news.google.com/rss/articles/CBMioAFBVV95cUxNTFo1c
 <span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
 
 Source: [Punch Newspapers](https://news.google.com/rss/articles/CBMieEFVX3lxTE42TW9RcnlhNnNENG5fRk9wZ29zX0RhMXVBQ2hLMWc4cnpqN3UtWUlIOVZkaTZEZTkzNGtDN0pST2hKT3AyU1FGQnNQS2g3Q3ozRFVCN2t1aHNld1pES2NYUUdKX3hQZ1FKRnI2ejZRVGl0ODBlcG0wVA?oc=5)
-
----
-
-### [Noma Disease: What You Need To Know About The Condition Affecting Children In Sokoto - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiqgFBVV95cUxORWRIUURHSmhKVTR6dnVKYkFRNkJUd29veC1SMjBoNlgtclB3aVlYOHhKQWFqR1ZYUU5Fb0xCZVVzX0Z6OWFsU215Q3Fva1M1d0hnRkVkdUVSejZnd3Z3MEVXZDVwMmRYbUVXY2h3SzBZX0FSNDJ0UDd6TXJ3Q2JycWI1S3BmOEtFRUpiV0xQSjhnOF9XTlhkVGwtdjlOVVRTS0RjRHd6VFdRUQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">noma</span>
-
-<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
-
-Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiqgFBVV95cUxORWRIUURHSmhKVTR6dnVKYkFRNkJUd29veC1SMjBoNlgtclB3aVlYOHhKQWFqR1ZYUU5Fb0xCZVVzX0Z6OWFsU215Q3Fva1M1d0hnRkVkdUVSejZnd3Z3MEVXZDVwMmRYbUVXY2h3SzBZX0FSNDJ0UDd6TXJ3Q2JycWI1S3BmOEtFRUpiV0xQSjhnOF9XTlhkVGwtdjlOVVRTS0RjRHd6VFdRUQ?oc=5)
 
 ---
 

@@ -333,16 +333,6 @@ Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmVBTH
 
 ---
 
-### [Fegato grasso: 2 milioni di italiani ci convivono senza saperlo. Le possibili complicazioni - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUUVwMTJPTFNjYXhwelE2WmltWTlLaGJKSXFJdTZVczRKZ3N0enNGV1pMUEZ4YTJCNlk5eUNnSkEwcFZmWWc4NDg1eURpVG9WVy1USjFXSGxSalI2NnRWam50aGFpa1huSEprcnA4cXhoV0pFQ3IzdDB3WXNHMmE5N2FyU2N1TzJqWkJ6UTV4LXBfN092bUtfUzZMVU9zdzIwcDBUNk5rM2lIYU9xdC01cUpMYnZCQlhtbUNVVFVFYlVWOFppOEh1bHlmN2kzY1M3RzhMb1B2TVU3bTVQZUVYZjdWeVRtVXJYSzNWaUhVb9IBygFBVV95cUxNY0hycVNIWFo1bDNnWjNkUXJjX3pRVjJsS3FBQmpTQk1lb3lrT3J2X3Y4TnM3ajZFS1ViUXpaek5YZUwyaUZjd1BEZTJYNUNGLUo3ekdpMkxjc0twY1R4a0RoOGpoRGp5d2ZCc1RJZU0tYTNySURnUmVFNzZOOVNkM0lwSkR2M2hsdk5JVnBGUWtWMWdtSXJUejAwZFdPWDlyY0lNUjBZQi1ram14SlJYTlo4TjMyWFBCQ0R0MmhFLTBfQlZyZHQwQ1ln?oc=5)
-
-2026-12-21 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUUVwMTJPTFNjYXhwelE2WmltWTlLaGJKSXFJdTZVczRKZ3N0enNGV1pMUEZ4YTJCNlk5eUNnSkEwcFZmWWc4NDg1eURpVG9WVy1USjFXSGxSalI2NnRWam50aGFpa1huSEprcnA4cXhoV0pFQ3IzdDB3WXNHMmE5N2FyU2N1TzJqWkJ6UTV4LXBfN092bUtfUzZMVU9zdzIwcDBUNk5rM2lIYU9xdC01cUpMYnZCQlhtbUNVVFVFYlVWOFppOEh1bHlmN2kzY1M3RzhMb1B2TVU3bTVQZUVYZjdWeVRtVXJYSzNWaUhVb9IBygFBVV95cUxNY0hycVNIWFo1bDNnWjNkUXJjX3pRVjJsS3FBQmpTQk1lb3lrT3J2X3Y4TnM3ajZFS1ViUXpaek5YZUwyaUZjd1BEZTJYNUNGLUo3ekdpMkxjc0twY1R4a0RoOGpoRGp5d2ZCc1RJZU0tYTNySURnUmVFNzZOOVNkM0lwSkR2M2hsdk5JVnBGUWtWMWdtSXJUejAwZFdPWDlyY0lNUjBZQi1ram14SlJYTlo4TjMyWFBCQ0R0MmhFLTBfQlZyZHQwQ1ln?oc=5)
-
----
-
 ### [Mivocabtagene Autoleucel Gets FDA Priority Review for Stiff Person Syndrome - Neurology Advisor](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGNBWWtWcVktdGNYdGJfMElRbjl0ZFBWY203SnBEdGhyc0tLYkk5ZWFlSV9xYXZNNUN0WEpPdC1heTdUWTRsSXRBRm13VmdWRlFUQTZOSjRGdVowcXZBcDc2clNQWURES1hUQkRwQkliVDJJT0dCYWQzSko4NFFCaHFOdXZFTHdUVjZmUVhMdFFMWURsd3ZpR2xsMmFDYkI5UkVET1YwSmh0cjVCNlU3Zm9tdw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">stiff person syndrome</span>
@@ -540,6 +530,16 @@ Source: [TradingView](https://news.google.com/rss/articles/CBMinAJBVV95cUxONGdGR
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcWZyR3I1VFU3dGRlalhaM000Vl8wcVdmZW56N1E5bVVXT3lJLXprcjJyRXA0LW8wbmtKUEtfYzBGZXFXbXBmeEJXYzRTOFhWX0t6Q0xNZjJ4VUtlYU1HMGFtaEs3TFo2U3puMW5hVWpNVlFGa1ExYmV4b21sTUZyU2x5SFlxd1NRVDVFRmU4YWVvdXVVX3hkdHV5UVk3azZjSkxTSEs5YUtESmkyLXU3ME5YUnVRYmJ1OXFSeGhFVXI3YnVkT2Utc3dIM08yNWI0T1liRW9UNjA?oc=5)
+
+---
+
+### [Diabetes im Alltag: Neue DDG-Patientenleitlinien veröffentlicht - mgo medizin](https://news.google.com/rss/articles/CBMiogFBVV95cUxPZEYxb0JHQ1FzeTRzMzlmRWotbTFSS24zLXFyVklqYkxFMkVzMnhVREo2bDhKV0JpZW9tT1huZGpiUWFzVl9KRU43WEhFUnRwM2FtWEFYYTg3SGVxZ2pXeHpwcHBQVThOdE5GcDAwWXpkRHg4YWlJS2RaQWRhVTVBMHFHUXJ0c255bXpyYjV0cGpCZTMxa2Q4Ulk0bWtiaVV0bXc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [mgo medizin](https://news.google.com/rss/articles/CBMiogFBVV95cUxPZEYxb0JHQ1FzeTRzMzlmRWotbTFSS24zLXFyVklqYkxFMkVzMnhVREo2bDhKV0JpZW9tT1huZGpiUWFzVl9KRU43WEhFUnRwM2FtWEFYYTg3SGVxZ2pXeHpwcHBQVThOdE5GcDAwWXpkRHg4YWlJS2RaQWRhVTVBMHFHUXJ0c255bXpyYjV0cGpCZTMxa2Q4Ulk0bWtiaVV0bXc?oc=5)
 
 ---
 

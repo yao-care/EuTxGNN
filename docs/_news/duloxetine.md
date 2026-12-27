@@ -354,16 +354,6 @@ Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmVBTH
 
 ---
 
-### [Fegato grasso: 2 milioni di italiani ci convivono senza saperlo. Le possibili complicazioni - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUUVwMTJPTFNjYXhwelE2WmltWTlLaGJKSXFJdTZVczRKZ3N0enNGV1pMUEZ4YTJCNlk5eUNnSkEwcFZmWWc4NDg1eURpVG9WVy1USjFXSGxSalI2NnRWam50aGFpa1huSEprcnA4cXhoV0pFQ3IzdDB3WXNHMmE5N2FyU2N1TzJqWkJ6UTV4LXBfN092bUtfUzZMVU9zdzIwcDBUNk5rM2lIYU9xdC01cUpMYnZCQlhtbUNVVFVFYlVWOFppOEh1bHlmN2kzY1M3RzhMb1B2TVU3bTVQZUVYZjdWeVRtVXJYSzNWaUhVb9IBygFBVV95cUxNY0hycVNIWFo1bDNnWjNkUXJjX3pRVjJsS3FBQmpTQk1lb3lrT3J2X3Y4TnM3ajZFS1ViUXpaek5YZUwyaUZjd1BEZTJYNUNGLUo3ekdpMkxjc0twY1R4a0RoOGpoRGp5d2ZCc1RJZU0tYTNySURnUmVFNzZOOVNkM0lwSkR2M2hsdk5JVnBGUWtWMWdtSXJUejAwZFdPWDlyY0lNUjBZQi1ram14SlJYTlo4TjMyWFBCQ0R0MmhFLTBfQlZyZHQwQ1ln?oc=5)
-
-2026-12-21 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUUVwMTJPTFNjYXhwelE2WmltWTlLaGJKSXFJdTZVczRKZ3N0enNGV1pMUEZ4YTJCNlk5eUNnSkEwcFZmWWc4NDg1eURpVG9WVy1USjFXSGxSalI2NnRWam50aGFpa1huSEprcnA4cXhoV0pFQ3IzdDB3WXNHMmE5N2FyU2N1TzJqWkJ6UTV4LXBfN092bUtfUzZMVU9zdzIwcDBUNk5rM2lIYU9xdC01cUpMYnZCQlhtbUNVVFVFYlVWOFppOEh1bHlmN2kzY1M3RzhMb1B2TVU3bTVQZUVYZjdWeVRtVXJYSzNWaUhVb9IBygFBVV95cUxNY0hycVNIWFo1bDNnWjNkUXJjX3pRVjJsS3FBQmpTQk1lb3lrT3J2X3Y4TnM3ajZFS1ViUXpaek5YZUwyaUZjd1BEZTJYNUNGLUo3ekdpMkxjc0twY1R4a0RoOGpoRGp5d2ZCc1RJZU0tYTNySURnUmVFNzZOOVNkM0lwSkR2M2hsdk5JVnBGUWtWMWdtSXJUejAwZFdPWDlyY0lNUjBZQi1ram14SlJYTlo4TjMyWFBCQ0R0MmhFLTBfQlZyZHQwQ1ln?oc=5)
-
----
-
 ### [Schizoid (1980)](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
 
 2026-12-21 <span class="news-indication-tag">schizoid</span>
@@ -541,6 +531,16 @@ Source: [ANSA](https://news.google.com/rss/articles/CBMikAJBVV95cUxPTEtCN2xJa2tp
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEFPbHNsWnIzLVY2YURhek9ZM2pyd2FNcDBkbDNmVEt3N051TWVJWUpfNFRUTG93VEliMHdzWC1qQ0VzekU0WDVwR1NEbWJ5RWlQUGlUcEI4YXpQWUpLRmh4WUs5dlU1XzBZSmwzekhlS05hS29EblFRbGVZZHNTTl83SWZtLXgyQzBOR2tMMmQxd0tqaUl1ajVBdEVYRWZ6Yll4WEc2ei1lejBSLVE?oc=5)
+
+---
+
+### [Autofahren mit Diabetes: Bei diesem Blutzuckerwert sollten Sie nicht losfahren](https://news.google.com/rss/articles/CBMixwFBVV95cUxNaEJEajFJOU1FRWY4X0g5d3gzTk12U3pEdzNCQlRRTEd2QklhX28tWnc1eXUtRmZVQTBlSElkOU5vZy1OMF8xLXVvMU1XQ2JBVUluMHVXNm5TM0FqTUgwS3VuUFBLZ2tESnp4OFZ0MkU4NDc0ZHRfQ3NlN2hNM3M5U21aNGxqSDJlOC1UcFNsUUliQmxxeEdURGtFUVBIZzVhOHBDRnJWT2RFYmtXVTA2WC1Vd0JQSzF1QXdGbEEzS2t0Vjh0alZZ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [T-Online](https://news.google.com/rss/articles/CBMixwFBVV95cUxNaEJEajFJOU1FRWY4X0g5d3gzTk12U3pEdzNCQlRRTEd2QklhX28tWnc1eXUtRmZVQTBlSElkOU5vZy1OMF8xLXVvMU1XQ2JBVUluMHVXNm5TM0FqTUgwS3VuUFBLZ2tESnp4OFZ0MkU4NDc0ZHRfQ3NlN2hNM3M5U21aNGxqSDJlOC1UcFNsUUliQmxxeEdURGtFUVBIZzVhOHBDRnJWT2RFYmtXVTA2WC1Vd0JQSzF1QXdGbEEzS2t0Vjh0alZZ?oc=5)
 
 ---
 
