@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 10 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Tecovirimat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [Kugwemeni ukubofela noma yini ngamaholidi: Ungoti](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZmY1emtvNVZ1SjM2QndNbUtqR1RHbC1NQkE4MmVlVEp2TEhmWFJBWXJpUlpnVW80QnV6dEZiVkd0X3pRWVlaLXVPWXoxMzNVT0dBUnpiOFhxcHRWcEZOUjFXVzIyRlIzVGxRXzNBN3YwcVVaQ2NvOERELTdoZWxXbXh2MEpTMVE0akRJUzBkWFFxdy1PSmNTOTh6ZEhRcDVjOGdVOUpXUElTNDQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">noma</span>
+
+<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
+
+Source: [Isolezwe](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZmY1emtvNVZ1SjM2QndNbUtqR1RHbC1NQkE4MmVlVEp2TEhmWFJBWXJpUlpnVW80QnV6dEZiVkd0X3pRWVlaLXVPWXoxMzNVT0dBUnpiOFhxcHRWcEZOUjFXVzIyRlIzVGxRXzNBN3YwcVVaQ2NvOERELTdoZWxXbXh2MEpTMVE0akRJUzBkWFFxdy1PSmNTOTh6ZEhRcDVjOGdVOUpXUElTNDQ?oc=5)
+
+---
 
 ### [MUMPS: "Nice Day" Clockwise **Upper** Lake Washington Loop (Steady) - Cascade Bicycle Club](https://news.google.com/rss/articles/CBMifEFVX3lxTE5DRkE4THNxZlNtb09sUjNvc2JnaGlyN25FbXJPYVZ0eE5VdF9jVFE4VV92eXNzdnh3MzRGNUJudkpYMVBZUk9mNGdtMjRxMFZQYUx5dmdzV0xMdlFWZ2VfWXlZWFpJTVFIanJwdlJBX2Z1M0RWdV8yOFVfSEk?oc=5)
 

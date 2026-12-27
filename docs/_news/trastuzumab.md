@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Trastuzumab. 6 predicted indications."
 permalink: /news/trastuzumab/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Trastuzumab News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Trastuzumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [Signs you could have breast cancer that DOESN'T cause lumps - Daily Mail](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSnp0Tzd1NjNiZnhlTTFVWGpoaGlpRjJyT0JvdE8zQnVtdmxmRUh0QXJBbEFoamtmYlh4U2VXRU92cWxqbTNvRFF1YjZqeDJnalhWM0NYbEUzbFhmVTVaTk1ZNWNtd01aUEtUSDJuTTVXSXBjVnA2TnFiRVktdW1BOGdhdzRKaHFwVE5FeW9iS2Z6MzlubnY4cVJhaXdYVk43MXY3RDVCcWkwTW9scWRFckJudDc5Z1Y5Wk1FcHJLWXpqbG8ydFpudmRwejdGS09GY2dmbkNsa1k3VkVnY3JKQnk3UQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSnp0Tzd1NjNiZnhlTTFVWGpoaGlpRjJyT0JvdE8zQnVtdmxmRUh0QXJBbEFoamtmYlh4U2VXRU92cWxqbTNvRFF1YjZqeDJnalhWM0NYbEUzbFhmVTVaTk1ZNWNtd01aUEtUSDJuTTVXSXBjVnA2TnFiRVktdW1BOGdhdzRKaHFwVE5FeW9iS2Z6MzlubnY4cVJhaXdYVk43MXY3RDVCcWkwTW9scWRFckJudDc5Z1Y5Wk1FcHJLWXpqbG8ydFpudmRwejdGS09GY2dmbkNsa1k3VkVnY3JKQnk3UQ?oc=5)
+
+---
 
 ### [Said Dermime Explores Immune Reprogramming in Triple-Negative Breast Cancer](https://news.google.com/rss/articles/CBMie0FVX3lxTE00b3g3YTFpeWwzMzR4WFlXblp4WU1JdDZUYndUSVhpWW96bDRZVXdSNi1HazZXYW9YMHJQVHE0TzB1bzJJbHV6QjE4M0hLaUxUVlhYZEFBRndLblBaU041V3ZjcjYxMTJhTnZsRDJVcG4ySHhoY0JCVTFJcw?oc=5)
 
@@ -527,16 +537,6 @@ Source: [Cure Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSnktd2
 <span class="news-basis">Link: “Kaposi sarcoma” → predicted indication “human herpesvirus 8-related tumor” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQeW16dmJIMzBzME9obTl6WVNaVFBFWTkzemNZYjh1YjdPRDZNX3FzSTdVYWpQUWwxX1kxdFppUmVnbDV0MThDZjljVnk3bU1WdFNaMms1ampsUG13SjVzY0E5X0RINW1nVXlSUWM2Wm5JVmZEYWprdjlxdnhEdWs2dGYybmZOY3hGZlJ6dDd5RUx4VTdmdjlCMklzczlGNEEtUDgtNkRRRHkzNlpaNnhJQnphckRCdTBuNHZFeFk2T21acnRibUlvUTE3WUFJVF96X04tZm50NXEyWTlscTZyR0tHdi14czdSeUt2b09qSlRISUE0MklpWEg3aGJlcXl4TmNxR3U1QXVWMUJBaGRucmtqTWVCb3NaaFNsMG1zOA?oc=5)
-
----
-
-### [GPR89 emerges as potential new target in breast cancer - BioWorld News](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaW1OX2Job1R0TGZIdWI0c2xaazBvd1dlUDFDREw3eWs3LVB6d0dkV0sxVXpGSWZsazFHY1ZGVVJHMk1MYzJGZ2FhLXNlN0lJNkpBV2V4Ry0wR1RXR016SV96bTRydHV3aHFFYlNyUXBJMkhwSjJycUN4VXlISDRJVXROaGdvNVRnVkEzUlp2QVhiUE5HOC1LM1lhQQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [BioWorld News](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaW1OX2Job1R0TGZIdWI0c2xaazBvd1dlUDFDREw3eWs3LVB6d0dkV0sxVXpGSWZsazFHY1ZGVVJHMk1MYzJGZ2FhLXNlN0lJNkpBV2V4Ry0wR1RXR016SV96bTRydHV3aHFFYlNyUXBJMkhwSjJycUN4VXlISDRJVXROaGdvNVRnVkEzUlp2QVhiUE5HOC1LM1lhQQ?oc=5)
 
 ---
 

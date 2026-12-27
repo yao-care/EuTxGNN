@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ziconotide. 9 predicted indications."
 permalink: /news/ziconotide/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Ziconotide News
@@ -32,16 +32,86 @@ This page combines the AI-predicted indications for Ziconotide with the latest h
 <li>cauda equina syndrome</li>
 <li class="indication-matched">obesity disorder<span class="indication-tag">📰 obesity</span></li>
 <li>transient ischemic attack (disease)</li>
-<li>open-angle glaucoma</li>
+<li class="indication-matched">open-angle glaucoma<span class="indication-tag">📰 open-angle glaucoma</span></li>
 <li>obsolete neurogenic bladder (disease)</li>
 <li>primary hereditary glaucoma</li>
-<li class="indication-matched">preeclampsia<span class="indication-tag">📰 pre-eclampsia</span></li>
+<li class="indication-matched">preeclampsia<span class="indication-tag">📰 preeclampsia</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ziconotide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Optical Coherence Tomography-Based Comparison of Retinal Thickness Profile in Patients With Primary Open-Angle Glaucoma Versus Alzheimer’s Disease](https://news.google.com/rss/articles/CBMiqwJBVV95cUxQZk9GdnhySGIxVGhKZFgyZFhUQ3VDbnkxTG9xT3FNdmtQbXRSQlBXRnItekFMVWt3TWVwMXhBLVo0TWcxcmk4X1lfQ3JhZ1pvaDhXS0k0Q1hzZGdiYnNWUDdNZER3LTVLOTlBcVhERDJYb0lLcFl4QTAtdjVUTElBeFZqbUpmd1RqOE5LMlN2Z2VsbXVRQlVxQktQSVRvZFFYclc1b0VaeUVERnFyUVl6eElkNDJnaGVBejBsRkEyenJBcENpRDdXVEhHWnlQUElWNWw3ZGRaV2N3dUVYRF9wLWZQLTMxMG9aYVo5c1hGWWw2ZWNuWkZCZ2ZLYnRmOWduSFNSODBic0dNX0tmTFl2R05objM3RnRsSzVvWlJSY1lKTW5UV28yZC1vbw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
+
+<span class="news-basis">Link: “open-angle glaucoma” → predicted indication “open-angle glaucoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxQZk9GdnhySGIxVGhKZFgyZFhUQ3VDbnkxTG9xT3FNdmtQbXRSQlBXRnItekFMVWt3TWVwMXhBLVo0TWcxcmk4X1lfQ3JhZ1pvaDhXS0k0Q1hzZGdiYnNWUDdNZER3LTVLOTlBcVhERDJYb0lLcFl4QTAtdjVUTElBeFZqbUpmd1RqOE5LMlN2Z2VsbXVRQlVxQktQSVRvZFFYclc1b0VaeUVERnFyUVl6eElkNDJnaGVBejBsRkEyenJBcENpRDdXVEhHWnlQUElWNWw3ZGRaV2N3dUVYRF9wLWZQLTMxMG9aYVo5c1hGWWw2ZWNuWkZCZ2ZLYnRmOWduSFNSODBic0dNX0tmTFl2R05objM3RnRsSzVvWlJSY1lKTW5UV28yZC1vbw?oc=5)
+
+---
+
+### [Not Eli Lilly. Not Novo Nordisk. This Could Be the Biggest Winner of the Next Wave of Obesity Drugs - The Motley Fool](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUVptd1MyeHlTYWFGdFZ5ZVFMM2JtdVlCcDB0djRUS0lzUjJEQm9LRms0WndtdTBSVEw1WDVEeGlmQ2RQM0UxZlBsei1DZkZBRzhoYkVnb3VCSnhqMzF0NFQ0VTktZVhva252Tjd4MUNtbmVLZXR2TTk1bDhUVW4wR2Z0WTlqZk9yZUdNUUdFVE5TU2R5bjNkY3BfZFVMYmxQTUNDdGZ2emo1NzB0eWRBRGRkMWVWLUxBMllVOWE5ZjJaVkxwQ2J1aUEycWlRMWJXYnd3NF90dw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [The Motley Fool](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUVptd1MyeHlTYWFGdFZ5ZVFMM2JtdVlCcDB0djRUS0lzUjJEQm9LRms0WndtdTBSVEw1WDVEeGlmQ2RQM0UxZlBsei1DZkZBRzhoYkVnb3VCSnhqMzF0NFQ0VTktZVhva252Tjd4MUNtbmVLZXR2TTk1bDhUVW4wR2Z0WTlqZk9yZUdNUUdFVE5TU2R5bjNkY3BfZFVMYmxQTUNDdGZ2emo1NzB0eWRBRGRkMWVWLUxBMllVOWE5ZjJaVkxwQ2J1aUEycWlRMWJXYnd3NF90dw?oc=5)
+
+---
+
+### [Higher ultraprocessed food intake associated with cardiovascular events, cancer, obesity/overweight, and mortality in meta-analysis of 8.8 million adults. - 2 Minute Medicine](https://news.google.com/rss/articles/CBMikAJBVV95cUxPdFJKaEVqLUxxemstQklJeEVfM25HMEJsVWpLNk1tYXJlMW9RdjE2WDE1NlNWSE1mcXlDYjFvZW9xMmxTVnVTQUsyejZ2b1BpNjdEbmxYY1RJbHZsb0p1STY3Z1lWWU1FTWpMdXFDc2tCM1djazhPM2E3TXZTT09kM29pM0xKVHM4cU5RaGRBVlp3SkMyZVN4LUJteXFYMmRKdWVOSnFSdlhsRzgzUE9xcFVXS0hpeWZheDlyZG13NHZpa0J3YXRDamJWd1VjNi00QW1LSzlpLXVadi1fSDdvQkc2bUhPVzFFelZxQU8yanNMSTNiUzNaUEUxbGlDZjRPQlNIYmR5S3ljZ005bXUweA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMikAJBVV95cUxPdFJKaEVqLUxxemstQklJeEVfM25HMEJsVWpLNk1tYXJlMW9RdjE2WDE1NlNWSE1mcXlDYjFvZW9xMmxTVnVTQUsyejZ2b1BpNjdEbmxYY1RJbHZsb0p1STY3Z1lWWU1FTWpMdXFDc2tCM1djazhPM2E3TXZTT09kM29pM0xKVHM4cU5RaGRBVlp3SkMyZVN4LUJteXFYMmRKdWVOSnFSdlhsRzgzUE9xcFVXS0hpeWZheDlyZG13NHZpa0J3YXRDamJWd1VjNi00QW1LSzlpLXVadi1fSDdvQkc2bUhPVzFFelZxQU8yanNMSTNiUzNaUEUxbGlDZjRPQlNIYmR5S3ljZ005bXUweA?oc=5)
+
+---
+
+### [Obesity rate in Latvia second-highest in EU in 2025 / Article - Latvian Public Service Media](https://news.google.com/rss/articles/CBMiswFBVV95cUxNVUdJTFlVOHh1a3JSWno2UDUzYW5ZN3VmVHNWQ2ZzM1RYYVdVVUJWbm1lRjF5cWZ2LVc2ZWxXT0Y3MTE0cjZYWGNMVTV4THc4OGtmSmtCTWhhR0I0dDRKMmV1Ujd3em5mUXZwbW1VTGJudm5SOU5DRXlocElid0lsb2stWVhuSVA5UXY1RDRuOFN4MHR2cFluMjM5bTNneV96cmRCUFRxRkJfaE1iUTVnX3NNQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Latvian Public Service Media](https://news.google.com/rss/articles/CBMiswFBVV95cUxNVUdJTFlVOHh1a3JSWno2UDUzYW5ZN3VmVHNWQ2ZzM1RYYVdVVUJWbm1lRjF5cWZ2LVc2ZWxXT0Y3MTE0cjZYWGNMVTV4THc4OGtmSmtCTWhhR0I0dDRKMmV1Ujd3em5mUXZwbW1VTGJudm5SOU5DRXlocElid0lsb2stWVhuSVA5UXY1RDRuOFN4MHR2cFluMjM5bTNneV96cmRCUFRxRkJfaE1iUTVnX3NNQQ?oc=5)
+
+---
+
+### [Brain cell map points to obesity drugs with fewer nausea-related side effects - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxOS2tfWlNjMWpJX0hwTEtZRGc1b200dEtJY0VIbnR6UmZxcDd4d191aHR2MTc0Yl8xeGVFWDVJUEFwT05iVEdJa2V4OWVzZlVxby00cExUZE1Yb2VERmNWY3NQcThOMHQ5amlHU2RGMWlvQlp1STFxUTg0V194S3k3dg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxOS2tfWlNjMWpJX0hwTEtZRGc1b200dEtJY0VIbnR6UmZxcDd4d191aHR2MTc0Yl8xeGVFWDVJUEFwT05iVEdJa2V4OWVzZlVxby00cExUZE1Yb2VERmNWY3NQcThOMHQ5amlHU2RGMWlvQlp1STFxUTg0V194S3k3dg?oc=5)
+
+---
+
+### [Lilly’s obesity drug Foundayo approved in Japan - The Pharma Letter](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUENwN1h4NFlPRXVvUjN4RWZYOG5qZzZEMnpJN3FhVkRLV25zaVlVa2RUTjZrbS14ZzI4NWVEdGE2SGFtUjMxV0swMnYzaFFoRzcxOENjczRXZnlldjRPQU9FSjBINFA0UWFqVi1WUWI2VFpVbWpkVmk1NkhtNWczRXp4VzVGc20yeUNvX244RjlkeVZT?oc=5)
+
+2026-12-24 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUENwN1h4NFlPRXVvUjN4RWZYOG5qZzZEMnpJN3FhVkRLV25zaVlVa2RUTjZrbS14ZzI4NWVEdGE2SGFtUjMxV0swMnYzaFFoRzcxOENjczRXZnlldjRPQU9FSjBINFA0UWFqVi1WUWI2VFpVbWpkVmk1NkhtNWczRXp4VzVGc20yeUNvX244RjlkeVZT?oc=5)
+
+---
+
+### [Unhealthy food environment puts children at risk of obesity](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTF9EREpyc2w5ZE12ZUVtOF9DMEhjRV96bGZDZExOLXdPSk4xYkpnUVkxOTBGN1NvTjJmam5QX3UydGdSV3h0dTQwQjFzdW5EZGRFbVlyZDZWV0dCMkdiQm9VM0dibGFBLXR6TS1FOUxRZm9Gb1F1OEUxbHRtVnV4TlhESy16dmhVQjNkTUJqNWtOSDA5UUE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Unicef](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTF9EREpyc2w5ZE12ZUVtOF9DMEhjRV96bGZDZExOLXdPSk4xYkpnUVkxOTBGN1NvTjJmam5QX3UydGdSV3h0dTQwQjFzdW5EZGRFbVlyZDZWV0dCMkdiQm9VM0dibGFBLXR6TS1FOUxRZm9Gb1F1OEUxbHRtVnV4TlhESy16dmhVQjNkTUJqNWtOSDA5UUE?oc=5)
+
+---
 
 ### [Elderly woman suffers migraines at airport pole 1, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPRDFaa0h1YXdGeE94T0J1cDJ0dGRJUGxycTYtbHpyQnpnTnUzMUU5YVlFTkI4SzZGa3RnR0VDUEthWE9abjdYX24yMl8wQkVMWmUxZ1NDazZwZHBBbXdwZXpYNVNYYUJ6MTk5SWxITktUSGs0UDV0RUtFT3dBWGJ2U01pUzIyd0hEekpZYWNmUkFBenBJa1lOMXpOVWw3aUpmSFRROXVVSWxBS1VTT3VMSjludktTNkQydWxfR3BVUjlUMzVHZGs3WG13?oc=5)
 
@@ -470,76 +540,6 @@ Source: [Northampton Chronicle and Echo](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2FtWGN0OEJ1ZENxMVZrcFpIRkVLMTNhdkI1U2FpdHA5MXB3MXcxbkZDeWZTVC1LVHNqYWphOF9NN0ZIdlhIeWZLXzlmUmFlU2lpVjk4Q25iUkl4SWxVWUhnVTNMY004TnJPek14S1ZhOFB0TmJMeXUtSmV5WThxSzZyTkwtS28?oc=5)
-
----
-
-### [UPDATED Physician Views Results: Lilly's retatrutide is another breakthrough in obesity, but may demand some selective use, say clinicians - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nYVlSck5SUDd1cEVueDlvamtRZG44amEwRG9rZTFSUlFrTnZ2dXpzeXNKWkZqSXhSMXhvanFEVGlRT0FOYVdoSWM0Rlo0YUFhZ1Fz?oc=5)
-
-2026-12-16 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nYVlSck5SUDd1cEVueDlvamtRZG44amEwRG9rZTFSUlFrTnZ2dXpzeXNKWkZqSXhSMXhvanFEVGlRT0FOYVdoSWM0Rlo0YUFhZ1Fz?oc=5)
-
----
-
-### [Equity Development - IP Group: A deep dive into obesity drug royalties from Pfizer - Vox Markets](https://news.google.com/rss/articles/CBMitgFBVV95cUxPdm5BMWdFLS14Wm0wQUlkNWdOdlB6Q2lUVzhYQ0Vsd1kzWlhFQ3lhdnptTXYxemU4UDk0LWx1TENEVWRRQ2QtdHFIX1g3ZlpjTmlkeGh3MmNZTG1MS0RjSFU1b3UzNU1Ka0QyU3g0cG12SkV2NklKLW80UUlJZTNUYkdtTEI4NTFqVUdoQmlKUnl6elMwQ1dWc21MdU9iemNfNFhsbF83V2tnakhNUFJfNldud2ppUQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [Vox Markets](https://news.google.com/rss/articles/CBMitgFBVV95cUxPdm5BMWdFLS14Wm0wQUlkNWdOdlB6Q2lUVzhYQ0Vsd1kzWlhFQ3lhdnptTXYxemU4UDk0LWx1TENEVWRRQ2QtdHFIX1g3ZlpjTmlkeGh3MmNZTG1MS0RjSFU1b3UzNU1Ka0QyU3g0cG12SkV2NklKLW80UUlJZTNUYkdtTEI4NTFqVUdoQmlKUnl6elMwQ1dWc21MdU9iemNfNFhsbF83V2tnakhNUFJfNldud2ppUQ?oc=5)
-
----
-
-### [Identification of candidate biomarkers for preeclampsia using widely-targeted quantitative lipidomics](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWTTlESC1zSnZUc1JNcUMyQ2d4WU1ka3NqNzN3Z2lkQmlscDNnRnI0MVZhR0tfU3U3ZXpEREJTRDl0WERWbDlTQ29sb0VBc3ktTWJsVHRiZl9sakFwVlVj?oc=5)
-
-2026-12-16 <span class="news-indication-tag">preeclampsia</span>
-
-<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWTTlESC1zSnZUc1JNcUMyQ2d4WU1ka3NqNzN3Z2lkQmlscDNnRnI0MVZhR0tfU3U3ZXpEREJTRDl0WERWbDlTQ29sb0VBc3ktTWJsVHRiZl9sakFwVlVj?oc=5)
-
----
-
-### [Royal Bolton Hospital trials new pregnancy screening test to detect pre-eclampsia earlier - National Health Executive](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTW1wMWRNOEpXRGhrNFU4MmdTUnEzVzF2Rm9SbF9tcHVTYmNIZV8tamYxX2N1cF9XRHg0U3RGZHlOMmhCdGwzYUp5TFR1eldKei1YaFluTjNadW1zQnRIajNRNHZ4YmZGSUVySUN4YW1Xa3lKQ1hMUFVwR0JDYTAyMDRWQWdRc0FJc2s2Z2hvenZXelZ3UVV3OXRReldVUUZTWldjRXpNak1UN3NwYW84XzdmTDRvT0M0cGZTRHgyT2N1RGVHb1FZNGhVclROSy1M?oc=5)
-
-2026-12-16 <span class="news-indication-tag">pre-eclampsia</span>
-
-<span class="news-basis">Link: “pre-eclampsia” → predicted indication “preeclampsia” (L5)</span>
-
-Source: [National Health Executive](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTW1wMWRNOEpXRGhrNFU4MmdTUnEzVzF2Rm9SbF9tcHVTYmNIZV8tamYxX2N1cF9XRHg0U3RGZHlOMmhCdGwzYUp5TFR1eldKei1YaFluTjNadW1zQnRIajNRNHZ4YmZGSUVySUN4YW1Xa3lKQ1hMUFVwR0JDYTAyMDRWQWdRc0FJc2s2Z2hvenZXelZ3UVV3OXRReldVUUZTWldjRXpNak1UN3NwYW84XzdmTDRvT0M0cGZTRHgyT2N1RGVHb1FZNGhVclROSy1M?oc=5)
-
----
-
-### [Obesity: it’s not just about medication – ‘magnets’ for weight loss are on the way - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZXh3VDl2VjJEVmFDZWVRYkhqcDJZTW1aSzg1cXJLX1d4S1dPM0lyUEFpSUJLLVBpZjNfTFZDRTgwVk43ZXo3VUtGMGZYMk5MclVVaGxBUkl3RE5Ld2xfWTdDTDRDb0FiQkNGMUJEcVVqSklMa2I4azFMWVdHR3FIdnRFenYzLXNUaHZNWThRS2htMmE5cTJQOGxPOEhScGVxYXBndmk1R01Pc2xwbHRJLWh3?oc=5)
-
-2026-12-11 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZXh3VDl2VjJEVmFDZWVRYkhqcDJZTW1aSzg1cXJLX1d4S1dPM0lyUEFpSUJLLVBpZjNfTFZDRTgwVk43ZXo3VUtGMGZYMk5MclVVaGxBUkl3RE5Ld2xfWTdDTDRDb0FiQkNGMUJEcVVqSklMa2I4azFMWVdHR3FIdnRFenYzLXNUaHZNWThRS2htMmE5cTJQOGxPOEhScGVxYXBndmk1R01Pc2xwbHRJLWh3?oc=5)
-
----
-
-### [GLP-1s Ease Asthma Burdens in Individuals With Obesity](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
-
-2026-12-10 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
-
----
-
-### [Women Who Smoke and Have Migraines Face Highest Stroke Risk, Study Finds](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXh1S3U1NEdPQ3hZZTg3Q1hyNW43dURYSy1MSFZuWUROaWxUajRwa3hoakQ2RkxQWWs3SWlLajNwc2JlaHZOLUpBTkoxSkJYS2tRQjlvVUllYzlxRkxJdzFMZU5zS0ExQ3otSkJheUlJbVRPZzZkTDNMOXQwbjdIeXJjYWRDeHM?oc=5)
-
-2026-12-10 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L4)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXh1S3U1NEdPQ3hZZTg3Q1hyNW43dURYSy1MSFZuWUROaWxUajRwa3hoakQ2RkxQWWs3SWlLajNwc2JlaHZOLUpBTkoxSkJYS2tRQjlvVUllYzlxRkxJdzFMZU5zS0ExQ3otSkJheUlJbVRPZzZkTDNMOXQwbjdIeXJjYWRDeHM?oc=5)
 
 ---
 

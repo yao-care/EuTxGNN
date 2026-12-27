@@ -3,9 +3,9 @@ layout: default
 title: "maladie de Parkinson (parkinson disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about maladie de Parkinson (parkinson disease). 30 articles, 1 related drugs."
+description: "Health news about maladie de Parkinson (parkinson disease). 31 articles, 1 related drugs."
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # maladie de Parkinson (parkinson disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about maladie de Parkinson (parkinson disease)?">
-<strong>maladie de Parkinson (parkinson disease)</strong> currently has <strong>30 news articles</strong> and 1 related drugs.
+<strong>maladie de Parkinson (parkinson disease)</strong> currently has <strong>31 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “maladie de Parkinson�
 </ul>
 </div>
 
-## Related News (30)
+## Related News (31)
 
 ### [Pourquoi la maladie de Parkinson touche-t-elle plus les hommes que les femmes ? - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRHZvckpiMHhsODItR2pmaGhUUll4dUF4RmMtUXJndklnSGlDc0tKa214NTFmMmtrNFBIUGZQdkpKYk9QWEdQWXFKTG1BeDIwXzJWd2xYMmxCS21sT1NxZDNDRUhxWGI4ZmJ1ZmFfZDVJU20tV2pzcVd5S1Z4ZWJsY3NtTnNnY0JEQkZsdXZfVmoxWkNHQnlHUUxGdUtfTThZLV9XYlRZdWc5b0E3TzJZek8wc1BzVzlNdklSblF0NXlfdw?oc=5)
 
@@ -53,6 +53,14 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORG5kS1BJ
 2026-12-23
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRGp1MVlKdElLZkRYdlJiU2FSYnVqTjM4NnJ5aTdkZkhvSkNFRERVZy1CckxuZ0otYUR5U0tsVk9zeS1odXoyanZKb0w2VWJfSU9JNU50N3V1UGhQeE15UWpkeXFFM3phaGoyc2kwYmlpVTRsUmNrWElUSkpPUllVWFZCc0tEVm5ISzVlRXl6ZTM?oc=5)
+
+---
+
+### [Frequent exposure to X-rays is linked to Parkinson's in alarming study of hospital staff - Daily Mail](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQV83OHNUSTVuWXdjQThxQXlOSHItZ3kwemR0S0UxR3JIeVpmSE93Um9rdG1xNWJPMHBBQXFta1QwOE1DNkNVZlp0OUlaQTZfSXhrcWdHaERMY2ZONWRwMnY5SHg4bFE1aTBSNnFUV3hwV1JJNTNibnkwRGtRdHZuVUpuR0tHTmhZVzBkTkl4S3NOT3paTnRqQXRpdU9XaDJy?oc=5)
+
+2026-12-22
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQV83OHNUSTVuWXdjQThxQXlOSHItZ3kwemR0S0UxR3JIeVpmSE93Um9rdG1xNWJPMHBBQXFta1QwOE1DNkNVZlp0OUlaQTZfSXhrcWdHaERMY2ZONWRwMnY5SHg4bFE1aTBSNnFUV3hwV1JJNTNibnkwRGtRdHZuVUpuR0tHTmhZVzBkTkl4S3NOT3paTnRqQXRpdU9XaDJy?oc=5)
 
 ---
 

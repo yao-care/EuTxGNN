@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Telmisartan. 9 predicted indications."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Telmisartan News
@@ -130,6 +130,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Nottingham Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjRZall4UnQyemZINlk1emwxYkdfSTJBZk9MckgyU1JXclF5bjJCSTJYVVNXekctU1JNYzN3eGk2ZnItNWZHVk9mM004ZloybjBqaEhLbGRMLVFoSVJqUHZ2b01jbUs0UjlEeTBlWWNGMDliU3J0UVRaaXFORXdYbDRON3h0WjdmVjJESktFUkZna0tVX01QdU1JNUg4aUgxWmfSAacBQVVfeXFMTnk5LVpSdVRBLUN5T2xBTjM0YlBEVVM1dDgzU1E3Rk1iZ0gzQmRva0s5d3hFTVQyNUpvUWpRM1hkdGJwOGVUZUJyc3U1QXhkVG1xVUY2MGdUSURpLTg0YlA2Qks4RVlqZkVheVhyQUpBUWpROUtwVmZneVFzU0FnZ3hoa2gwSFFyNnUtcC1ScWRKYXhwTl9hbEVpOFlHXzhiOGo2dDVVZ0E?oc=5)
+
+---
+
+### [Idiopathic Intracranial Hypertension Initially Suspected to Be Vogt-Koyanagi-Harada Disease](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcGtETDhKVDJ5eG44N1hodnYtT3JuSVBaNm54R0w5RWt6RjdKUVlocnNzazgwSjFPRS1ndnFKUjdTd29hQXIzNGxTbXlBOTMzYzlXNWF1SXdJRWFpa29JSDlSTGk5emd0eXpxWlBLSWhRUUpteUJ2N2c3OHJVNG41dGdXMGVJWGstUFhkUUxFOWlNRmxZcUpoQlR0LVE3aGNpbVdsSjFaam5JVFpHRzVwQW5WbERUTExhNW45S2NCczNGWGRNT1l1QmVB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcGtETDhKVDJ5eG44N1hodnYtT3JuSVBaNm54R0w5RWt6RjdKUVlocnNzazgwSjFPRS1ndnFKUjdTd29hQXIzNGxTbXlBOTMzYzlXNWF1SXdJRWFpa29JSDlSTGk5emd0eXpxWlBLSWhRUUpteUJ2N2c3OHJVNG41dGdXMGVJWGstUFhkUUxFOWlNRmxZcUpoQlR0LVE3aGNpbVdsSjFaam5JVFpHRzVwQW5WbERUTExhNW45S2NCczNGWGRNT1l1QmVB?oc=5)
 
 ---
 
@@ -544,16 +554,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cU
 <span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [KCTV](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMm8weWxyYndNci1VUnZDa0k0Rzc4dnptNUNiRHo2RjBqODdfWG1wYm1paDNrV3NNdFZuRVZiYWlqNzhVREszb3F3V0hEVjZ6VFZ6M1hyX2JQR3otVVVLSURUcEZPVl81NHBlbnVXMHpRb0tlRktwTDZPMnprU0FxcXlnZnNrUWplSU9kRWFFQ2NLLTRLanR5eThZZUl2WmY5N2FxSEU2eGQyR3JvMGfSAcIBQVVfeXFMUEZ3bWZPNllHSHZLcmVJX0lRUDkyWmZSNGpWc3ZBWjF3a2ZmLUFIeWVKcWdBODgyelBnN2RHMzFDbFpGZHNzY0NFWlc2WDBNanc2RFhlaGdkQVFrbUd1WUZiaEIxci1PY2w4Z0p5dWFhWDF3N1NmOUNJTEZnM253M2FXRGNEdk9jekUwZUE5czd5LVE4dEVQQlRfQUctOEVPMU1pWTB3S2FEWWp2RTVBdGFoMllPYVlSRXhOWHc3ang2M3c?oc=5) · [KCTV](https://news.google.com/rss/articles/CBMitgFBVV95cUxQd3RwRnpSUTlyWXpwSFFXN0NHNXhkRGlNTWotX09pYnlOdjR0bVI5OWF6VFFReXBVMzM5SW1SOS1TLUZPWG9vaFBEdkM4X1lXZVY2SnhfUzh6ZWZUQkttaUVmbUxWYXpVTTZrVENTX2Q2UTB0b0R6NUI3eXdzaGkyajg4YkxwSl85UFVWcnIzb05TVkM5dG1CV0l1MTVnNC1uOVAyazA5S3NEUUdJcExIb0g0c3V5Zw?oc=5)
-
----
-
-### [Devon building firm fined £32k after carpenter suffered brain bleed in roof fall - Devon Live](https://news.google.com/rss/articles/CBMihwFBVV95cUxPQnFpNC1MdGRXUXRhb1p5TDVsVWRZVDVIeVZ1RThvbUJWVVNkQ3lNckpOZjVJVUswcDlYWnQyS1ZqbnViVzFXXzZMVDlPZDZHV1lwVnBsblRESG5NTGNOZTd1U29adHVYeTh3YS1VRk1YemlOYlBKV1paY1g0Qk5oTG5ITVExVFHSAYwBQVVfeXFMTW5xUHlFZjFPTGRrbE9mc0JNTW9fWjlUc1hLOHdPNWZxVzBPbHBxVkFwU1NNNGlNUVFQU0ZZOU05dGNqVnUxeTBkTHFTaHV3SnE0dnZsLWtndm5sS0pEbVVVOE5mbUlPdFdBd2JGUlBvdTZpdnRhZVhnbVRNU3l6MmtyRkdKTTdnUDhscTI?oc=5)
-
-2026-12-11 <span class="news-indication-tag">brain bleed</span>
-
-<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [Devon Live](https://news.google.com/rss/articles/CBMihwFBVV95cUxPQnFpNC1MdGRXUXRhb1p5TDVsVWRZVDVIeVZ1RThvbUJWVVNkQ3lNckpOZjVJVUswcDlYWnQyS1ZqbnViVzFXXzZMVDlPZDZHV1lwVnBsblRESG5NTGNOZTd1U29adHVYeTh3YS1VRk1YemlOYlBKV1paY1g0Qk5oTG5ITVExVFHSAYwBQVVfeXFMTW5xUHlFZjFPTGRrbE9mc0JNTW9fWjlUc1hLOHdPNWZxVzBPbHBxVkFwU1NNNGlNUVFQU0ZZOU05dGNqVnUxeTBkTHFTaHV3SnE0dnZsLWtndm5sS0pEbVVVOE5mbUlPdFdBd2JGUlBvdTZpdnRhZVhnbVRNU3l6MmtyRkdKTTdnUDhscTI?oc=5)
 
 ---
 

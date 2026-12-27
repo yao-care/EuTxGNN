@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "diabete (diabetes mellitus) News"
+title: "diabetes (diabetes mellitus) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about diabete (diabetes mellitus). 50 articles, 10 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 50 articles, 10 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
-# diabete (diabetes mellitus) News
+# diabetes (diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about diabete (diabetes mellitus)?">
-<strong>diabete (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 10 related drugs.
+<p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “diabete” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “diabetes” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -35,6 +35,14 @@ This page brings together the latest health news about “diabete” and lists t
 </div>
 
 ## Related News (50)
+
+### [El ayuno intermitente cura la diabetes mientras que la restricción de calorías no](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWjRqSFdCZXhnWFFGSEZfQ1A5dFZ6cGZGSzZScll3aDNjNXA1WVBldmJFeEhHR1RsYmh4aUdwV3kxRzM1ZW1nVUtfWkJtOFZwY296Zm4tWGkzcmtpNHVFaENxT1E2QjBSd2o0VnFzSG1yNnF0TklFMGRQZGZFNEZkelZHTTFGRENQT0syc3lna3M4T295YVVwc1d6SlJzajQwNGNmdGs1c25wSTRPV2JvbzFmdXFRX2pYRmtqZ1hjV0o?oc=5)
+
+2026-12-26
+
+Source: [elDiario.es](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWjRqSFdCZXhnWFFGSEZfQ1A5dFZ6cGZGSzZScll3aDNjNXA1WVBldmJFeEhHR1RsYmh4aUdwV3kxRzM1ZW1nVUtfWkJtOFZwY296Zm4tWGkzcmtpNHVFaENxT1E2QjBSd2o0VnFzSG1yNnF0TklFMGRQZGZFNEZkelZHTTFGRENQT0syc3lna3M4T295YVVwc1d6SlJzajQwNGNmdGs1c25wSTRPV2JvbzFmdXFRX2pYRmtqZ1hjV0o?oc=5)
+
+---
 
 ### [Come riconoscere i primi segnali di un fegato in sofferenza, prima ancora delle analisi del sangue? - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ3prUGNBZDNwRGxobkVBYXBIa21faXBpNVdBNVhBS2dkVlZYV0VrOE9GdW9KWnFrUnZoVElxMDJ6d1k5VFdOankxMHNVaWg1blpXcmk1ZzdXdnN4UEp6R251LS1PY2twYW5FWUo5WnJIWXhxTUNuQzdGSjZoQjJXWklPbFd0LVkwWGxXejBFbmZEam5DTEVBbmtsbDRmZWU0anlEUUl3RnMtSC13MDBoUFU2R25XMThab29oUEZrbExGcWRqYmhKTHMzQ1ZiTndHVk4wNVJER3VFR2h2amRV?oc=5)
 
@@ -425,14 +433,6 @@ Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitwFBVV95cUxOcz
 2026-12-17
 
 Source: [aponet.de](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUTlFLUZON1Zzc0c1VElNMXNSdWdsT0tIMHdXWDUxUjhFRFJ0bGc4RWo0T0hKNVZ5Q0FpeFdBMkRPbHZyQXFEWlgyTEcxdEJRQlQ4MnJvTUVrVW9PNVlhclpZZjdfWk5OZjh5WEgyQmt4QjR6aE5mUm9LbWYzbTJIaXk0QUVYUEN1X0kzcnZUTkY1WlJrTTNTNmpJOGZuQ29xTDc0VWVkazhOYnlrVU1zX0xMNzkxVTBC?oc=5)
-
----
-
-### [Assumere vitamina D per l'osteoporosi protegge anche dal diabete di tipo 2? - Corriere della Sera](https://news.google.com/rss/articles/CBMigAJBVV95cUxPdEJxa1hXbmVJM1FLM1VUNG53S1dVSlpFUUVMeDRpSlZWQ2lKcUozaEdUeG1sOUJrdkVjMVNoYnFBcC1sdVFyYnE2R1BYUTA1cWdfNVFpZHNZVnVTUHUyV2ZyaUZDLVNWNzduVnd4YkpmZHZBQTVzVm9aeURjZlVzTlZvbDRVT2VjRzlBeFlfejJ1a1BTTG5DNHBZVmd2T2lpSHBLeWtBZ3JKNzdNSFF2UENZWElWaVlIVk45Sk5aS2NrcTZuQ0F1clV0ald5MkNEUEZSMWEtblVLbV9BSlRqMnl6UzJpclJ0SnRPWXluZTRwb2xGTXo5Vk5KMVdNbkxY0gGGAkFVX3lxTE5SdkJjVXU1MDBMaVRkY25tbGRjTEFyLVdOTWlHcjJ4WC1MbEltSEt5TFNqMWxLOHhyM2xpNmJVT3JIQWUySEEyOVIxSEVRczJ2Y0dKWkJrMXJJSEVRNTlyR0V2a1M1bEJrSFFKSzl1WGVPeFhPUVFqWVZYTmRNSGFuLVZpZnN5TWQ1eHhSOGZOaUduNGZaLXdDUWtGU2E0NE5WNkYzMTlvb2diQ0tDNmtPUEh3dUNrY0pES2F3bEg5cUpLZ1J6aVJ6ekF2czV0S1Q4VjhZamRGZExlWlJIaFlNVm16VmtKMFZqX0VNNjJFZ3U4SUVxbkxhWFQxSHVUM01XOGZTNnc?oc=5)
-
-2026-12-17
-
-Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMigAJBVV95cUxPdEJxa1hXbmVJM1FLM1VUNG53S1dVSlpFUUVMeDRpSlZWQ2lKcUozaEdUeG1sOUJrdkVjMVNoYnFBcC1sdVFyYnE2R1BYUTA1cWdfNVFpZHNZVnVTUHUyV2ZyaUZDLVNWNzduVnd4YkpmZHZBQTVzVm9aeURjZlVzTlZvbDRVT2VjRzlBeFlfejJ1a1BTTG5DNHBZVmd2T2lpSHBLeWtBZ3JKNzdNSFF2UENZWElWaVlIVk45Sk5aS2NrcTZuQ0F1clV0ald5MkNEUEZSMWEtblVLbV9BSlRqMnl6UzJpclJ0SnRPWXluZTRwb2xGTXo5Vk5KMVdNbkxY0gGGAkFVX3lxTE5SdkJjVXU1MDBMaVRkY25tbGRjTEFyLVdOTWlHcjJ4WC1MbEltSEt5TFNqMWxLOHhyM2xpNmJVT3JIQWUySEEyOVIxSEVRczJ2Y0dKWkJrMXJJSEVRNTlyR0V2a1M1bEJrSFFKSzl1WGVPeFhPUVFqWVZYTmRNSGFuLVZpZnN5TWQ1eHhSOGZOaUduNGZaLXdDUWtGU2E0NE5WNkYzMTlvb2diQ0tDNmtPUEh3dUNrY0pES2F3bEg5cUpLZ1J6aVJ6ekF2czV0S1Q4VjhZamRGZExlWlJIaFlNVm16VmtKMFZqX0VNNjJFZ3U4SUVxbkxhWFQxSHVUM01XOGZTNnc?oc=5)
 
 ---
 

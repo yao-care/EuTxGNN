@@ -3,9 +3,9 @@ layout: default
 title: "mono (infectious mononucleosis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about mono (infectious mononucleosis). 40 articles, 1 related drugs."
+description: "Health news about mono (infectious mononucleosis). 41 articles, 1 related drugs."
 permalink: /news/infectious-mononucleosis/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # mono (infectious mononucleosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about mono (infectious mononucleosis)?">
-<strong>mono (infectious mononucleosis)</strong> currently has <strong>40 news articles</strong> and 1 related drugs.
+<strong>mono (infectious mononucleosis)</strong> currently has <strong>41 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “mono” and lists the 
 </ul>
 </div>
 
-## Related News (40)
+## Related News (41)
+
+### [Carnaval de Brasil se enfrenta a la amenaza de la viruela del simio y el poco acceso a las vacunas - Bloomberg Línea](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNXJWVTdWbGJ2dkItaU0yVVZXS2x4UThlNi1xRUF2OFBEOHpMQjJUdUdlZDZ4ZUppalNEZjYwS2dnQ2VKclFPeW94cU9ZQkMtbDFrNlBPNUhKVy1jTlc2Q1FjNWd3R2VRUEduR3VkSHVDaXE3UlQ5WXRyeFYwelFGLTJzeGtIaGUyNXFoeEltVlVud0hQd19wWm8tcURYRFI2WGN5d0RmQmxDQy1QRWZzdUs0WDRCS1pGY0hoMDVxQVk5YjhDZFpZTkFYdy12Qlo1SG9GbWIwRXNkTW9CcnNSbFUxWEpzUdIB-gFBVV95cUxPQ3UtMlFUN0tneVJoemZMcDMybVFjdEpsaGpqcWI3a3c2ZS04X1NRQmtBWTdaZENPLTFPX0RVS25DNjc1Y045aldhMVJibkhzTktRRVFNMjl6M3hZSV82aWtMSWJTdDRrVk1zN1hub2lHcl8tN2hLWXNBV25remVVLU53SEh1b1ItNVNMU3J5YXNaSk5EbkRDbU5JUmp3MTBGWmpXUTJ0MGk2NnBxcXZHM25QRkNPdUNmOXpGQTY1dHJYMXNpZmQtQkhUM2lGZ2ZERlNsU09kMkxXb1RTem1ZY1RfR0J0bHZPclQzVWtzYkpHUmZ3MkIzNEJR?oc=5)
+
+2026-12-26
+
+Source: [Bloomberg Línea](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNXJWVTdWbGJ2dkItaU0yVVZXS2x4UThlNi1xRUF2OFBEOHpMQjJUdUdlZDZ4ZUppalNEZjYwS2dnQ2VKclFPeW94cU9ZQkMtbDFrNlBPNUhKVy1jTlc2Q1FjNWd3R2VRUEduR3VkSHVDaXE3UlQ5WXRyeFYwelFGLTJzeGtIaGUyNXFoeEltVlVud0hQd19wWm8tcURYRFI2WGN5d0RmQmxDQy1QRWZzdUs0WDRCS1pGY0hoMDVxQVk5YjhDZFpZTkFYdy12Qlo1SG9GbWIwRXNkTW9CcnNSbFUxWEpzUdIB-gFBVV95cUxPQ3UtMlFUN0tneVJoemZMcDMybVFjdEpsaGpqcWI3a3c2ZS04X1NRQmtBWTdaZENPLTFPX0RVS25DNjc1Y045aldhMVJibkhzTktRRVFNMjl6M3hZSV82aWtMSWJTdDRrVk1zN1hub2lHcl8tN2hLWXNBV25remVVLU53SEh1b1ItNVNMU3J5YXNaSk5EbkRDbU5JUmp3MTBGWmpXUTJ0MGk2NnBxcXZHM25QRkNPdUNmOXpGQTY1dHJYMXNpZmQtQkhUM2lGZ2ZERlNsU09kMkxXb1RTem1ZY1RfR0J0bHZPclQzVWtzYkpHUmZ3MkIzNEJR?oc=5)
+
+---
 
 ### [Carnaval de Brasil se enfrenta a la amenaza de la viruela del simio y el poco acceso a las vacunas - Bloomberg Línea](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNXJWVTdWbGJ2dkItaU0yVVZXS2x4UThlNi1xRUF2OFBEOHpMQjJUdUdlZDZ4ZUppalNEZjYwS2dnQ2VKclFPeW94cU9ZQkMtbDFrNlBPNUhKVy1jTlc2Q1FjNWd3R2VRUEduR3VkSHVDaXE3UlQ5WXRyeFYwelFGLTJzeGtIaGUyNXFoeEltVlVud0hQd19wWm8tcURYRFI2WGN5d0RmQmxDQy1QRWZzdUs0WDRCS1pGY0hoMDVxQVk5YjhDZFpZTkFYdy12Qlo1SG9GbWIwRXNkTW9CcnNSbFUxWEpzUQ?oc=5)
 

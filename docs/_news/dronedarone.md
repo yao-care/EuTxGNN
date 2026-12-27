@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Dronedarone News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 
 ## Related News (50)
 
+### [El 80% de los españoles desconoce que la gripe aumenta el riesgo de infarto e ictus - 65 y más](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUnkxZWw0NENnUzU1Y0Q1Njh6ZU9UdzdEbGxuWnlRU0NsVVB6dEVJbnpLUkpWWHVRTlo0ZWFPZjFhTG9HMjZoRDJkX2tGeVdKWkJhcTVGM0VWSHQ2eUtveHJnZU5mRURuRllyWGl2cW1VdUdYMFJZaEpKQ1U1am9lN0x6VGxGdmhIVnBWUVJrdmJWYWVCUF9RUmI0UWJvemZ1UVdz?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [65 y más](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUnkxZWw0NENnUzU1Y0Q1Njh6ZU9UdzdEbGxuWnlRU0NsVVB6dEVJbnpLUkpWWHVRTlo0ZWFPZjFhTG9HMjZoRDJkX2tGeVdKWkJhcTVGM0VWSHQ2eUtveHJnZU5mRURuRllyWGl2cW1VdUdYMFJZaEpKQ1U1am9lN0x6VGxGdmhIVnBWUVJrdmJWYWVCUF9RUmI0UWJvemZ1UVdz?oc=5)
+
+---
+
 ### [Early MRA Suggests Recanalization After Neonatal Stroke, but Cannot Confirm It](https://news.google.com/rss/articles/CBMipAFBVV95cUxOTnY1Z2huUTAyMkdEZGVabFBFWFlJTElWX2tPbEZEVndYOFdVRWFwaHZLNmhuWHBSVUVBUGllLUxNdkJoSDdUWUNURGlRbnJ2SDN3NFdKYWVUWmxlMW1lQmlaM3F2cElBSXlCNnllYkNmZi1aSnJMVEtac1gxak9xS1BqMmQxSkdmZU5MSURicmVKRUVlb0N2VGVUT04xWVByTlZWdQ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">stroke</span>
@@ -60,6 +70,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxOT
 <span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [ABC](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdEdXTlVYR2QyYi1EYlAtR3BIX1Btd1U2YmVlaHdweVdmYUF1WDA0WGxmR0R0eGxiTXRVeE9kU0JmdUNjcXRDS3p4a3FjbDRRcWppWFZYQVBJbzk2R19ROERTQ19DN21WSnZLUk5CaFlNcUpMYzF1ajVIY2FlenFTSDFWQmttbGJkN1M3aW5hOHRKUHhQMDhFaHdKeHhnQmN3M0N3bjR5eGTSAa4BQVVfeXFMTmplMUg0clYzc25QSTZTSTFPRjNZZ3dnaEFCVHB4bGZVeUdPTm95ejJNaFhveVZFZkZtNUFjdVVzS0dIZGpheVdhR0R0UWFJSVM4Vmh0d28yWTJERzFQUUhTX0hTcFdxZ1Z5c0diU01OTk5zVkxvSldaTGMtSlF4YzluZGNDMDJyaUM1bWF1Qzc4Z3NRTHNnYXJaUVBmOGpCQTJyblV1OTRkY2Ewck9B?oc=5)
+
+---
+
+### [Northern Vietnam experiences severe cold: Doctors at Bach Mai Hospital warn that stroke can easily be mistaken for a common cold.](https://news.google.com/rss/articles/CBMingFBVV95cUxOR05pY21PaklZQ3FmWV80bG5YTWZBM1M4bDJ0MW1IQ2xYcEpkbTBOb2dvMFZ3Ylg2M1BoM3JYN2VMOG1ZM1RleUxUM1lERU5OUU9Bc3VUMEM4R0FPQzRhSi0wbWhPZWNDaHprNVRaZEd0S2NWeEFnRnFsUjNiYnZJUUxsN3p5cUw2ZWxNTUNXWHVkRW54azRaQkdIbnFJQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOR05pY21PaklZQ3FmWV80bG5YTWZBM1M4bDJ0MW1IQ2xYcEpkbTBOb2dvMFZ3Ylg2M1BoM3JYN2VMOG1ZM1RleUxUM1lERU5OUU9Bc3VUMEM4R0FPQzRhSi0wbWhPZWNDaHprNVRaZEd0S2NWeEFnRnFsUjNiYnZJUUxsN3p5cUw2ZWxNTUNXWHVkRW54azRaQkdIbnFJQQ?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMG
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFd5ZkltSHdjcFRvNXVfQy12cXdrdHBmSWNEUmtBRTZpWWVjUlVULTdKN2dhUEpvd1NaWkJ0SkdsWGlnbnRMT2JXYkZMUlV0M1VHVDJIR3QzVUltNFR1QXlpTmNLS2xoekZIbGVkQzdTX3hYSzhkN05oM0dwSmhmeWU0ajJaY01yUWpPREtBODRtcXM?oc=5)
-
----
-
-### [New stroke guideline calls for faster diagnosis, coordinated treatment of bleeding strokes](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ2NtbjdxS2htSTRCRW85X3JHVFo4VXNZWFd5ZHBEUmtVbzYzMlcwS0l0ZDVUQ0xqRG1HZkFTNjV4bHRSbG9MQTgycU12UFBoR1ZEeHFZc242bE5pQjUwaHhmUWJsWWVCUXdOejFwZkRKbGhtTjF3dHlRQ2VNdlA4VF9UNkJtRzZ4RmxrSWg5OUlHdW9GbXRJdEpKazA1cUZzZms5dXFqNmF0LUIza09YM0dEYnVqX09DQ0dlaXp3?oc=5)
-
-2026-12-17 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [www.heart.org](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ2NtbjdxS2htSTRCRW85X3JHVFo4VXNZWFd5ZHBEUmtVbzYzMlcwS0l0ZDVUQ0xqRG1HZkFTNjV4bHRSbG9MQTgycU12UFBoR1ZEeHFZc242bE5pQjUwaHhmUWJsWWVCUXdOejFwZkRKbGhtTjF3dHlRQ2VNdlA4VF9UNkJtRzZ4RmxrSWg5OUlHdW9GbXRJdEpKazA1cUZzZms5dXFqNmF0LUIza09YM0dEYnVqX09DQ0dlaXp3?oc=5)
-
----
-
-### [Digital Stroke Education Improved Literacy; Blood Pressure Gains Varied](https://news.google.com/rss/articles/CBMimwFBVV95cUxQU0x2ZF8tY1VJcGl3OXllN1FUSkh2cXdHekJGcDRqcWJ5YV90R0dtaTBMZEd6dmRPY3QtVWptZlYxVjRodWhBUXNVV3hxSU44OUtlYVFtSTBVaDhjX0VlbDI3ZGlxazZXZFBBQlFBNER5SHdvV2tJUm1GdjZiYnNnMlM0dVhZZGtFZ3JUZURlTzdJZERCN0tiaXVUOA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQU0x2ZF8tY1VJcGl3OXllN1FUSkh2cXdHekJGcDRqcWJ5YV90R0dtaTBMZEd6dmRPY3QtVWptZlYxVjRodWhBUXNVV3hxSU44OUtlYVFtSTBVaDhjX0VlbDI3ZGlxazZXZFBBQlFBNER5SHdvV2tJUm1GdjZiYnNnMlM0dVhZZGtFZ3JUZURlTzdJZERCN0tiaXVUOA?oc=5)
 
 ---
 

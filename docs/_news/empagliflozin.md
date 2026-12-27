@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Empagliflozin. 3 predicted indications."
 permalink: /news/empagliflozin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Empagliflozin News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Empagliflozin with the lates
 </div>
 
 ## Related News (50)
+
+### [El ayuno intermitente cura la diabetes mientras que la restricción de calorías no](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWjRqSFdCZXhnWFFGSEZfQ1A5dFZ6cGZGSzZScll3aDNjNXA1WVBldmJFeEhHR1RsYmh4aUdwV3kxRzM1ZW1nVUtfWkJtOFZwY296Zm4tWGkzcmtpNHVFaENxT1E2QjBSd2o0VnFzSG1yNnF0TklFMGRQZGZFNEZkelZHTTFGRENQT0syc3lna3M4T295YVVwc1d6SlJzajQwNGNmdGs1c25wSTRPV2JvbzFmdXFRX2pYRmtqZ1hjV0o?oc=5)
+
+2026-12-26 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [elDiario.es](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWjRqSFdCZXhnWFFGSEZfQ1A5dFZ6cGZGSzZScll3aDNjNXA1WVBldmJFeEhHR1RsYmh4aUdwV3kxRzM1ZW1nVUtfWkJtOFZwY296Zm4tWGkzcmtpNHVFaENxT1E2QjBSd2o0VnFzSG1yNnF0TklFMGRQZGZFNEZkelZHTTFGRENQT0syc3lna3M4T295YVVwc1d6SlJzajQwNGNmdGs1c25wSTRPV2JvbzFmdXFRX2pYRmtqZ1hjV0o?oc=5)
+
+---
 
 ### [Come riconoscere i primi segnali di un fegato in sofferenza, prima ancora delle analisi del sangue? - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ3prUGNBZDNwRGxobkVBYXBIa21faXBpNVdBNVhBS2dkVlZYV0VrOE9GdW9KWnFrUnZoVElxMDJ6d1k5VFdOankxMHNVaWg1blpXcmk1ZzdXdnN4UEp6R251LS1PY2twYW5FWUo5WnJIWXhxTUNuQzdGSjZoQjJXWklPbFd0LVkwWGxXejBFbmZEam5DTEVBbmtsbDRmZWU0anlEUUl3RnMtSC13MDBoUFU2R25XMThab29oUEZrbExGcWRqYmhKTHMzQ1ZiTndHVk4wNVJER3VFR2h2amRV?oc=5)
 
@@ -524,16 +534,6 @@ Source: [TradingView](https://news.google.com/rss/articles/CBMinAJBVV95cUxONGdGR
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcWZyR3I1VFU3dGRlalhaM000Vl8wcVdmZW56N1E5bVVXT3lJLXprcjJyRXA0LW8wbmtKUEtfYzBGZXFXbXBmeEJXYzRTOFhWX0t6Q0xNZjJ4VUtlYU1HMGFtaEs3TFo2U3puMW5hVWpNVlFGa1ExYmV4b21sTUZyU2x5SFlxd1NRVDVFRmU4YWVvdXVVX3hkdHV5UVk3azZjSkxTSEs5YUtESmkyLXU3ME5YUnVRYmJ1OXFSeGhFVXI3YnVkT2Utc3dIM08yNWI0T1liRW9UNjA?oc=5)
-
----
-
-### [Diabetes im Alltag: Neue DDG-Patientenleitlinien veröffentlicht - mgo medizin](https://news.google.com/rss/articles/CBMiogFBVV95cUxPZEYxb0JHQ1FzeTRzMzlmRWotbTFSS24zLXFyVklqYkxFMkVzMnhVREo2bDhKV0JpZW9tT1huZGpiUWFzVl9KRU43WEhFUnRwM2FtWEFYYTg3SGVxZ2pXeHpwcHBQVThOdE5GcDAwWXpkRHg4YWlJS2RaQWRhVTVBMHFHUXJ0c255bXpyYjV0cGpCZTMxa2Q4Ulk0bWtiaVV0bXc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [mgo medizin](https://news.google.com/rss/articles/CBMiogFBVV95cUxPZEYxb0JHQ1FzeTRzMzlmRWotbTFSS24zLXFyVklqYkxFMkVzMnhVREo2bDhKV0JpZW9tT1huZGpiUWFzVl9KRU43WEhFUnRwM2FtWEFYYTg3SGVxZ2pXeHpwcHBQVThOdE5GcDAwWXpkRHg4YWlJS2RaQWRhVTVBMHFHUXJ0c255bXpyYjV0cGpCZTMxa2Q4Ulk0bWtiaVV0bXc?oc=5)
 
 ---
 

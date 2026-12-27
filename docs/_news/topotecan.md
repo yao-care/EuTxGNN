@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Topotecan. 2 predicted indications."
 permalink: /news/topotecan/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Topotecan News
@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Topotecan with the latest he
 </div>
 
 ## Related News (50)
+
+### [Signs you could have breast cancer that DOESN'T cause lumps - Daily Mail](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSnp0Tzd1NjNiZnhlTTFVWGpoaGlpRjJyT0JvdE8zQnVtdmxmRUh0QXJBbEFoamtmYlh4U2VXRU92cWxqbTNvRFF1YjZqeDJnalhWM0NYbEUzbFhmVTVaTk1ZNWNtd01aUEtUSDJuTTVXSXBjVnA2TnFiRVktdW1BOGdhdzRKaHFwVE5FeW9iS2Z6MzlubnY4cVJhaXdYVk43MXY3RDVCcWkwTW9scWRFckJudDc5Z1Y5Wk1FcHJLWXpqbG8ydFpudmRwejdGS09GY2dmbkNsa1k3VkVnY3JKQnk3UQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSnp0Tzd1NjNiZnhlTTFVWGpoaGlpRjJyT0JvdE8zQnVtdmxmRUh0QXJBbEFoamtmYlh4U2VXRU92cWxqbTNvRFF1YjZqeDJnalhWM0NYbEUzbFhmVTVaTk1ZNWNtd01aUEtUSDJuTTVXSXBjVnA2TnFiRVktdW1BOGdhdzRKaHFwVE5FeW9iS2Z6MzlubnY4cVJhaXdYVk43MXY3RDVCcWkwTW9scWRFckJudDc5Z1Y5Wk1FcHJLWXpqbG8ydFpudmRwejdGS09GY2dmbkNsa1k3VkVnY3JKQnk3UQ?oc=5)
+
+---
 
 ### [Said Dermime Explores Immune Reprogramming in Triple-Negative Breast Cancer](https://news.google.com/rss/articles/CBMie0FVX3lxTE00b3g3YTFpeWwzMzR4WFlXblp4WU1JdDZUYndUSVhpWW96bDRZVXdSNi1HazZXYW9YMHJQVHE0TzB1bzJJbHV6QjE4M0hLaUxUVlhYZEFBRndLblBaU041V3ZjcjYxMTJhTnZsRDJVcG4ySHhoY0JCVTFJcw?oc=5)
 
@@ -523,16 +533,6 @@ Source: [Newsmax](https://news.google.com/rss/articles/CBMioAFBVV95cUxPYVRFem5BR
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGtQcGJwOHlUZGEyTnMtS25lc0ZhalQ4YXcxWEVNX2JTSGlkZWgxME5kUVVuSGRyNGpoUVNCS1pmU0VvVUs4WXZKMlhubnMyQ2hlbVBpVS1OeTBnZlRWdWxXNGZLaXdyS2N4VnBkS3B4T3ZLMEkyNWZBLTZCMzZjS2ZvRHRFWEVyMk9xUWNPMFV5MmRYZy1WQjE1S3hjRU94WUtRYw?oc=5)
-
----
-
-### [Some Women With Early-Stage Breast Cancer Can Skip Surgery, Trial Finds](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWZRYUx6cWYxRVdhQnpYTWRMVTVqd01UTnJyUC1tUTlmSzdBMjNqR1E3R3VpcVpPZWthdHBnbU1tYVMxR1RCQzZDMzUzdFFKMnBIbUotbGpWcVB0clBoUXVzREFfYzJZbzd4dUtzX1lNOXpXT2hFY2xsN0VoN19XTWVDZ0ljdkFhQ05nSnc2cDUtdlVybmRTTm5LN0MxdzE5VGd4a2tNUktQOEpsb1d4Z0V3OUxZUQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [HealthDay](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWZRYUx6cWYxRVdhQnpYTWRMVTVqd01UTnJyUC1tUTlmSzdBMjNqR1E3R3VpcVpPZWthdHBnbU1tYVMxR1RCQzZDMzUzdFFKMnBIbUotbGpWcVB0clBoUXVzREFfYzJZbzd4dUtzX1lNOXpXT2hFY2xsN0VoN19XTWVDZ0ljdkFhQ05nSnc2cDUtdlVybmRTTm5LN0MxdzE5VGd4a2tNUktQOEpsb1d4Z0V3OUxZUQ?oc=5)
 
 ---
 

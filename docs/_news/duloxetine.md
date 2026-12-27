@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Duloxetine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 </div>
 
 ## Related News (50)
+
+### [El ayuno intermitente cura la diabetes mientras que la restricción de calorías no](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWjRqSFdCZXhnWFFGSEZfQ1A5dFZ6cGZGSzZScll3aDNjNXA1WVBldmJFeEhHR1RsYmh4aUdwV3kxRzM1ZW1nVUtfWkJtOFZwY296Zm4tWGkzcmtpNHVFaENxT1E2QjBSd2o0VnFzSG1yNnF0TklFMGRQZGZFNEZkelZHTTFGRENQT0syc3lna3M4T295YVVwc1d6SlJzajQwNGNmdGs1c25wSTRPV2JvbzFmdXFRX2pYRmtqZ1hjV0o?oc=5)
+
+2026-12-26 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [elDiario.es](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWjRqSFdCZXhnWFFGSEZfQ1A5dFZ6cGZGSzZScll3aDNjNXA1WVBldmJFeEhHR1RsYmh4aUdwV3kxRzM1ZW1nVUtfWkJtOFZwY296Zm4tWGkzcmtpNHVFaENxT1E2QjBSd2o0VnFzSG1yNnF0TklFMGRQZGZFNEZkelZHTTFGRENQT0syc3lna3M4T295YVVwc1d6SlJzajQwNGNmdGs1c25wSTRPV2JvbzFmdXFRX2pYRmtqZ1hjV0o?oc=5)
+
+---
 
 ### [Come riconoscere i primi segnali di un fegato in sofferenza, prima ancora delle analisi del sangue? - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ3prUGNBZDNwRGxobkVBYXBIa21faXBpNVdBNVhBS2dkVlZYV0VrOE9GdW9KWnFrUnZoVElxMDJ6d1k5VFdOankxMHNVaWg1blpXcmk1ZzdXdnN4UEp6R251LS1PY2twYW5FWUo5WnJIWXhxTUNuQzdGSjZoQjJXWklPbFd0LVkwWGxXejBFbmZEam5DTEVBbmtsbDRmZWU0anlEUUl3RnMtSC13MDBoUFU2R25XMThab29oUEZrbExGcWRqYmhKTHMzQ1ZiTndHVk4wNVJER3VFR2h2amRV?oc=5)
 
@@ -531,16 +541,6 @@ Source: [ANSA](https://news.google.com/rss/articles/CBMikAJBVV95cUxPTEtCN2xJa2tp
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEFPbHNsWnIzLVY2YURhek9ZM2pyd2FNcDBkbDNmVEt3N051TWVJWUpfNFRUTG93VEliMHdzWC1qQ0VzekU0WDVwR1NEbWJ5RWlQUGlUcEI4YXpQWUpLRmh4WUs5dlU1XzBZSmwzekhlS05hS29EblFRbGVZZHNTTl83SWZtLXgyQzBOR2tMMmQxd0tqaUl1ajVBdEVYRWZ6Yll4WEc2ei1lejBSLVE?oc=5)
-
----
-
-### [Autofahren mit Diabetes: Bei diesem Blutzuckerwert sollten Sie nicht losfahren](https://news.google.com/rss/articles/CBMixwFBVV95cUxNaEJEajFJOU1FRWY4X0g5d3gzTk12U3pEdzNCQlRRTEd2QklhX28tWnc1eXUtRmZVQTBlSElkOU5vZy1OMF8xLXVvMU1XQ2JBVUluMHVXNm5TM0FqTUgwS3VuUFBLZ2tESnp4OFZ0MkU4NDc0ZHRfQ3NlN2hNM3M5U21aNGxqSDJlOC1UcFNsUUliQmxxeEdURGtFUVBIZzVhOHBDRnJWT2RFYmtXVTA2WC1Vd0JQSzF1QXdGbEEzS2t0Vjh0alZZ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [T-Online](https://news.google.com/rss/articles/CBMixwFBVV95cUxNaEJEajFJOU1FRWY4X0g5d3gzTk12U3pEdzNCQlRRTEd2QklhX28tWnc1eXUtRmZVQTBlSElkOU5vZy1OMF8xLXVvMU1XQ2JBVUluMHVXNm5TM0FqTUgwS3VuUFBLZ2tESnp4OFZ0MkU4NDc0ZHRfQ3NlN2hNM3M5U21aNGxqSDJlOC1UcFNsUUliQmxxeEdURGtFUVBIZzVhOHBDRnJWT2RFYmtXVTA2WC1Vd0JQSzF1QXdGbEEzS2t0Vjh0alZZ?oc=5)
 
 ---
 

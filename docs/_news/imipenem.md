@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Imipenem. 9 predicted indications."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Imipenem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Imipenem?">
-<strong>Imipenem</strong> currently has <strong>29 news articles</strong>, with 9 predicted indications.
+<strong>Imipenem</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Imipenem with the latest hea
 <li class="indication-matched">paratyphoid fever<span class="indication-tag">📰 paratyphoid fever</span></li>
 <li>salmonellosis</li>
 <li class="indication-matched">sinusitis<span class="indication-tag">📰 sinusitis</span></li>
-<li class="indication-matched">chronic rhinosinusitis<span class="indication-tag">📰 chronic rhinosinusitis</span></li>
+<li class="indication-matched">chronic rhinosinusitis<span class="indication-tag">📰 chronic sinusitis</span></li>
 <li class="indication-matched">typhoid fever<span class="indication-tag">📰 typhoid</span></li>
 <li>chronic ethmoidal sinusitis</li>
 <li>paranasal sinus neoplasm (disease)</li>
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Imipenem with the latest hea
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (28)
 
 ### [Suspected Enteric Fever Presenting As Acute Emphysematous Cholangitis and Pneumobilia: A Rare Case](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNXlnbGZMbWNfMnZIVXYyTi1fTEpKZHRYWjU5U1d4aENMeWNycEY2VlY0U1hKNzZsMzZ6OE9hNFY3cXBWTVNjaXNvbHhrQUJkSjFLV2d4UlU2OEZjSnlTUy1zNlVZeFh0bEhiMDBuZTU5X2QxX3B2R1poNWhTUWZ1YzhJcmFta2l2RFYwVmpjZFJSTzJmMmY0RW5Tb0h6SkNCUG0xc0NwdzZfV2YzbzlWc3AtTmFlZ2tDa2ZMdUsySjdWQUNvelBlbW5QS2t3OVBjUVE?oc=5)
 
@@ -320,16 +320,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOREEwV1
 <span class="news-basis">Link: “chronic sinusitis” → predicted indication “chronic rhinosinusitis” (L5); “sinusitis” → predicted indication “sinusitis” (L5)</span>
 
 Source: [Daijiworld](https://news.google.com/rss/articles/CBMiakFVX3lxTE1qNWFGNlVXX0thRDhFTTZzT1I4R01QdVR5by1UeHZxNHY2VTRIakxOd3A2aDV6aktvX0I0Zmg4RExQVEhHb3Z0V0NQek5CUGMwZ2MtMXdsZ3J4N1pwalNzbnFLSEl3YkppVVE?oc=5)
-
----
-
-### [Biyuanshu Oral Liquid May Relieve Symptoms in Chronic Rhinosinusitis Meta-Analysis](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYzFrU2JWSldiQTNMZFQ2VEJpaDNHR19GVHg1SkRoQTBEZ0hwb2cyX09vWVYtTUhQSjlUM2Z3Ukg1anRreEN5MlcxR1NWQ193ZmwzcnliWnVsRTJzYVg1LTR4eE5wUHZEUlVDeDN4b1EtaXlHUDBORXFVV2FZTk0tS1BVbGRYU25fRUUwM3YtQ0RlVlpZOWllQ1M4Ym9YR0dwamxsdGZXZHRiNjQ?oc=5)
-
-2026-11-26 <span class="news-indication-tag">chronic rhinosinusitis</span>
-
-<span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYzFrU2JWSldiQTNMZFQ2VEJpaDNHR19GVHg1SkRoQTBEZ0hwb2cyX09vWVYtTUhQSjlUM2Z3Ukg1anRreEN5MlcxR1NWQ193ZmwzcnliWnVsRTJzYVg1LTR4eE5wUHZEUlVDeDN4b1EtaXlHUDBORXFVV2FZTk0tS1BVbGRYU25fRUUwM3YtQ0RlVlpZOWllQ1M4Ym9YR0dwamxsdGZXZHRiNjQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "chronic sinusitis (chronic rhinosinusitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about chronic sinusitis (chronic rhinosinusitis). 6 articles, 2 related drugs."
+description: "Health news about chronic sinusitis (chronic rhinosinusitis). 5 articles, 2 related drugs."
 permalink: /news/chronic-rhinosinusitis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # chronic sinusitis (chronic rhinosinusitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about chronic sinusitis (chronic rhinosinusitis)?">
-<strong>chronic sinusitis (chronic rhinosinusitis)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
+<strong>chronic sinusitis (chronic rhinosinusitis)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “chronic sinusitis” a
 </ul>
 </div>
 
-## Related News (6)
+## Related News (5)
 
 ### [Verekitug Shows Promise in Treating Chronic Rhinosinusitis With Nasal Polyps, Finds Study - Medical Dialogues](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUUFyTl9SVUZsa0VjVkluRTJEZXA2Vm81YWxjRm41YVlLTmdqaHlDYjJod3Q2UVBqcGpVNWxHcnF5cDlMdXdUaEtTZmtOTmRNT2p6dHBmcDBhV2tSbGVwVWxQT3RpMmp6cGIzQmdRRUE2eTB4S3Y4R2NvdmREbE5OdXFRQnVMVGtqUXhERU9VTzh3dnVrUWRXQTkzcVBaaXBHWEIyYUcwdFphR3J6MmtKUlUwWlBxX0I4dWNtS0pkT0NpZmw2OEh4V0lJMkHSAdIBQVVfeXFMTzFQa3ZqRlFvUmpsRElTRjdZTk1TYlpYUjZBZTZPa3phWmh5U0NHWWN1SzFIS2ljSnNILVRwY05xRGN2UUVjei1UYUFqMkd5eVBObHhJZUMwMGVRS19GdHgwcXR5ZnM2RWVFM1hxVUVRVWV0WDNPaUFBVVp6blI4STFieHBEWjlPQmRBQ3RMd0VJWlBERk5zTEZqQXozWDktUDVzVnJKY3Z1cjlTT0wxMU9DaHdxZ2F1YTNuTjUyQzdXSWxlMEd4WG1lcmd4U3hoQjRR?oc=5)
 
@@ -70,14 +70,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOREEwV1
 2026-11-28
 
 Source: [Daijiworld](https://news.google.com/rss/articles/CBMiakFVX3lxTE1qNWFGNlVXX0thRDhFTTZzT1I4R01QdVR5by1UeHZxNHY2VTRIakxOd3A2aDV6aktvX0I0Zmg4RExQVEhHb3Z0V0NQek5CUGMwZ2MtMXdsZ3J4N1pwalNzbnFLSEl3YkppVVE?oc=5)
-
----
-
-### [Biyuanshu Oral Liquid May Relieve Symptoms in Chronic Rhinosinusitis Meta-Analysis](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYzFrU2JWSldiQTNMZFQ2VEJpaDNHR19GVHg1SkRoQTBEZ0hwb2cyX09vWVYtTUhQSjlUM2Z3Ukg1anRreEN5MlcxR1NWQ193ZmwzcnliWnVsRTJzYVg1LTR4eE5wUHZEUlVDeDN4b1EtaXlHUDBORXFVV2FZTk0tS1BVbGRYU25fRUUwM3YtQ0RlVlpZOWllQ1M4Ym9YR0dwamxsdGZXZHRiNjQ?oc=5)
-
-2026-11-26
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYzFrU2JWSldiQTNMZFQ2VEJpaDNHR19GVHg1SkRoQTBEZ0hwb2cyX09vWVYtTUhQSjlUM2Z3Ukg1anRreEN5MlcxR1NWQ193ZmwzcnliWnVsRTJzYVg1LTR4eE5wUHZEUlVDeDN4b1EtaXlHUDBORXFVV2FZTk0tS1BVbGRYU25fRUUwM3YtQ0RlVlpZOWllQ1M4Ym9YR0dwamxsdGZXZHRiNjQ?oc=5)
 
 ---
 

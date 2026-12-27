@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Rotigotine News
@@ -284,6 +284,16 @@ Source: [il Lametino.it](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOT
 
 ---
 
+### [Frequent exposure to X-rays is linked to Parkinson's in alarming study of hospital staff - Daily Mail](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQV83OHNUSTVuWXdjQThxQXlOSHItZ3kwemR0S0UxR3JIeVpmSE93Um9rdG1xNWJPMHBBQXFta1QwOE1DNkNVZlp0OUlaQTZfSXhrcWdHaERMY2ZONWRwMnY5SHg4bFE1aTBSNnFUV3hwV1JJNTNibnkwRGtRdHZuVUpuR0tHTmhZVzBkTkl4S3NOT3paTnRqQXRpdU9XaDJy?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQV83OHNUSTVuWXdjQThxQXlOSHItZ3kwemR0S0UxR3JIeVpmSE93Um9rdG1xNWJPMHBBQXFta1QwOE1DNkNVZlp0OUlaQTZfSXhrcWdHaERMY2ZONWRwMnY5SHg4bFE1aTBSNnFUV3hwV1JJNTNibnkwRGtRdHZuVUpuR0tHTmhZVzBkTkl4S3NOT3paTnRqQXRpdU9XaDJy?oc=5)
+
+---
+
 ### [Longer Infant Breastfeeding Linked to Lower ADHD Symptom Scores, Even Among Siblings](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMTU1ZnJoSnlDYklGRWhXMkFrOFFISUQyekN4Vl92TVpETHlLQ1NRV0w5aTFhaS1NVmU2ZzVkWVJYNGkzWFJzY0hLbFpLQktEdXRGQi1oVDk3SXpFZVJjUjM0b2lzSmhJUDMtcGNzTS1hejFpYW5OdThMM3ExQmpKNjd6a094aEhYLXc?oc=5)
 
 2026-12-22 <span class="news-indication-tag">ADHD</span>
@@ -531,16 +541,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
 
 Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMimgFBVV95cUxQY3EtSEpTaE11WEFXa3k0WDZhLTR5MDB1OG9sdENDcWx4c01qS2tjbDlReVktS3drTXZ1ZzdTSEs5TF9uWUNkY2o3Sk9qNEVUSmtTb1ZkRUt0ZEV6ZUotdzFSZGtlSWhEVkZ0ME5xemlxV1dURlB1VU1JMVlzN3BUWTE1aDMxWUpoRmM0bm9ZejczTC1SdGN5Yzl3?oc=5)
-
----
-
-### [When Autism and ADHD Overlap: Recognizing and Treating Both](https://news.google.com/rss/articles/CBMirAFBVV95cUxNbGlnTlpNYTZRczdkQzZsNG15QUs5M3RiT3RrM2FjYUYyVmZrdzE2dnM1RWFPVUM3SnVVbzRTdGF6c29WVGswNkl6MkdrYTdDcHVtMFRKWG9EX1QxTG40ZUk0bWc0YnNIVGNjWDFUMHU3M2pPM2ZNbnZLQjBTX0JUT21IMUtzOTRtYnJDNXJOQkpOblhtWVE1akJ6bzVKbTJiRnk4em02WF9saFFt?oc=5)
-
-2026-12-17 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxNbGlnTlpNYTZRczdkQzZsNG15QUs5M3RiT3RrM2FjYUYyVmZrdzE2dnM1RWFPVUM3SnVVbzRTdGF6c29WVGswNkl6MkdrYTdDcHVtMFRKWG9EX1QxTG40ZUk0bWc0YnNIVGNjWDFUMHU3M2pPM2ZNbnZLQjBTX0JUT21IMUtzOTRtYnJDNXJOQkpOblhtWVE1akJ6bzVKbTJiRnk4em02WF9saFFt?oc=5)
 
 ---
 

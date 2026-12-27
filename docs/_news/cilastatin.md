@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cilastatin. 9 predicted indications."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Cilastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Cilastatin?">
-<strong>Cilastatin</strong> currently has <strong>20 news articles</strong>, with 9 predicted indications.
+<strong>Cilastatin</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <li><strong>Evidence level</strong>: L3</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li class="indication-matched">staphylococcus aureus infection<span class="indication-tag">📰 MRSA</span></li>
-<li class="indication-matched">chronic rhinosinusitis<span class="indication-tag">📰 chronic rhinosinusitis</span></li>
+<li class="indication-matched">chronic rhinosinusitis<span class="indication-tag">📰 chronic sinusitis</span></li>
 <li>chronic ethmoidal sinusitis</li>
 <li class="indication-matched">sinusitis<span class="indication-tag">📰 sinusitis</span></li>
 <li>paranasal sinus neoplasm (disease)</li>
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (19)
 
 ### [Meet baby Caleb. His parents were told he would not survive before they even met him—now they just want to watch a film together in matching Christmas pyjamas ❤️‍🩹
 
@@ -242,16 +242,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxNME9JMm
 <span class="news-basis">Link: “chronic sinusitis” → predicted indication “chronic rhinosinusitis” (L5); “sinusitis” → predicted indication “sinusitis” (L5)</span>
 
 Source: [Daijiworld](https://news.google.com/rss/articles/CBMiakFVX3lxTE1qNWFGNlVXX0thRDhFTTZzT1I4R01QdVR5by1UeHZxNHY2VTRIakxOd3A2aDV6aktvX0I0Zmg4RExQVEhHb3Z0V0NQek5CUGMwZ2MtMXdsZ3J4N1pwalNzbnFLSEl3YkppVVE?oc=5)
-
----
-
-### [Biyuanshu Oral Liquid May Relieve Symptoms in Chronic Rhinosinusitis Meta-Analysis](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYzFrU2JWSldiQTNMZFQ2VEJpaDNHR19GVHg1SkRoQTBEZ0hwb2cyX09vWVYtTUhQSjlUM2Z3Ukg1anRreEN5MlcxR1NWQ193ZmwzcnliWnVsRTJzYVg1LTR4eE5wUHZEUlVDeDN4b1EtaXlHUDBORXFVV2FZTk0tS1BVbGRYU25fRUUwM3YtQ0RlVlpZOWllQ1M4Ym9YR0dwamxsdGZXZHRiNjQ?oc=5)
-
-2026-11-26 <span class="news-indication-tag">chronic rhinosinusitis</span>
-
-<span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYzFrU2JWSldiQTNMZFQ2VEJpaDNHR19GVHg1SkRoQTBEZ0hwb2cyX09vWVYtTUhQSjlUM2Z3Ukg1anRreEN5MlcxR1NWQ193ZmwzcnliWnVsRTJzYVg1LTR4eE5wUHZEUlVDeDN4b1EtaXlHUDBORXFVV2FZTk0tS1BVbGRYU25fRUUwM3YtQ0RlVlpZOWllQ1M4Ym9YR0dwamxsdGZXZHRiNjQ?oc=5)
 
 ---
 

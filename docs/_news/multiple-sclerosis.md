@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Multiple Sklerose (multiple sclerosis) News"
+title: "esclerosis múltiple (multiple sclerosis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Multiple Sklerose (multiple sclerosis). 50 articles, 2 related drugs."
+description: "Health news about esclerosis múltiple (multiple sclerosis). 50 articles, 2 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
-# Multiple Sklerose (multiple sclerosis) News
+# esclerosis múltiple (multiple sclerosis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Multiple Sklerose (multiple sclerosis)?">
-<strong>Multiple Sklerose (multiple sclerosis)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about esclerosis múltiple (multiple sclerosis)?">
+<strong>esclerosis múltiple (multiple sclerosis)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Multiple Sklerose” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “esclerosis múltiple” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,11 +32,27 @@ This page brings together the latest health news about “Multiple Sklerose” a
 
 ## Related News (50)
 
+### [Las células Jekyll y Hyde que podrían cambiar el tratamiento de la esclerosis múltiple - La Razón](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVzcyaDJnMkF2RXQ1TFp3cDdwRUU1dGZHVzNMa2oyQmpJOS0zckdfYjlIMFFyeGtFTHBpcE9CVjNxMVh0VVRCclZ5NUlxTXNnT0toZXdfclh2cHA0X0U1QjVSX2ZOMkRTcGdxYUVHYVg5Q09ZZXRMMGVmX2gzTHVyWnJJTUZGY3BBUlhqazZxMEtDazFVaFNzRWhsbGJJMVlVbW1LSFFuYUhSV3NHU2lTYkg3bDg1TTE0bzkwUkJITC1YamQ2cmhheWE2MF9uemVaMnR6Q1BHMUjSAewBQVVfeXFMUHVJVGNZRXRFbUF6WUJiR2lKeXEwTnFiN3U0WW85bnZuRHVUVUMxZ0hSSHMyc1RELXhjc01EOWhNRHVnWEV5M3l5cjA5RDlJRHZHNWF2cVduNkc0VTJFZnB5YUlsd2VFWHVVaU9lN3JMeExSQmZ5MVdsaVBiTUxmQThfaWltVV9Lak9oc0ppU1JhcjZmTHJyTVBMMDBfNWNaZFNKLWxhaENMZGdNUWZ1Xy12LTVTeGVzZzhFY1RjSEYwNm5ucDJzb1lJVmRWZHBKdm9UMzlJdXJpX3JTaHNQMzFJTVlZQnhXcEFBTmk?oc=5)
+
+2026-12-27
+
+Source: [La Razón](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVzcyaDJnMkF2RXQ1TFp3cDdwRUU1dGZHVzNMa2oyQmpJOS0zckdfYjlIMFFyeGtFTHBpcE9CVjNxMVh0VVRCclZ5NUlxTXNnT0toZXdfclh2cHA0X0U1QjVSX2ZOMkRTcGdxYUVHYVg5Q09ZZXRMMGVmX2gzTHVyWnJJTUZGY3BBUlhqazZxMEtDazFVaFNzRWhsbGJJMVlVbW1LSFFuYUhSV3NHU2lTYkg3bDg1TTE0bzkwUkJITC1YamQ2cmhheWE2MF9uemVaMnR6Q1BHMUjSAewBQVVfeXFMUHVJVGNZRXRFbUF6WUJiR2lKeXEwTnFiN3U0WW85bnZuRHVUVUMxZ0hSSHMyc1RELXhjc01EOWhNRHVnWEV5M3l5cjA5RDlJRHZHNWF2cVduNkc0VTJFZnB5YUlsd2VFWHVVaU9lN3JMeExSQmZ5MVdsaVBiTUxmQThfaWltVV9Lak9oc0ppU1JhcjZmTHJyTVBMMDBfNWNaZFNKLWxhaENMZGdNUWZ1Xy12LTVTeGVzZzhFY1RjSEYwNm5ucDJzb1lJVmRWZHBKdm9UMzlJdXJpX3JTaHNQMzFJTVlZQnhXcEFBTmk?oc=5)
+
+---
+
 ### [The Business of Beating Multiple Sclerosis - UC Berkeley Haas News](https://news.google.com/rss/articles/CBMiowFBVV95cUxORWJEeW9xYkE2Szc3eVFUQUhGdnRhSTBrVERYLWVzWGtuUWZ3X2E0WW5fSFp2NFl5anNNZ3ZKclpBalRzWU1WMWhYRUg2dmFVTVZCR1ltRHVvWFNyUkZmUXlja3B4eGkzdzR2cGotZlhVcmhqQVA5cXdQZkl5a3g3RllpMzhOV0xveVNXczRHejRMdnlBQjQ0bTN6N1dCSjFLUzZr?oc=5)
 
 2026-12-25
 
 Source: [UC Berkeley Haas News](https://news.google.com/rss/articles/CBMiowFBVV95cUxORWJEeW9xYkE2Szc3eVFUQUhGdnRhSTBrVERYLWVzWGtuUWZ3X2E0WW5fSFp2NFl5anNNZ3ZKclpBalRzWU1WMWhYRUg2dmFVTVZCR1ltRHVvWFNyUkZmUXlja3B4eGkzdzR2cGotZlhVcmhqQVA5cXdQZkl5a3g3RllpMzhOV0xveVNXczRHejRMdnlBQjQ0bTN6N1dCSjFLUzZr?oc=5)
+
+---
+
+### [Moisés, neurólogo: "Hay que desechar de la cabeza que la esclerosis múltiple es igual a una silla de ruedas"](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQY1RtcHF5bUwzWXc5ejRkMHRvdFpnc0VqS2h2ekp4OXZKcWFVMmpISUVrRzhEbFVINXhNOHhlb0FZRm1ZNWc0aklNZ00xUWtlTGpjaUY3cnlsWUZtN1VHS2tuZzVlbWRSUkZlclhjTktGVUxXckttVVdnS3ZKS3RNYzVGREY3N0pXYmkwNnUyTmRUZVF4R0FsWThsYzhLTUpHbHp6bGwtc3E5dDlOeGRSR3VCa0VPVy1PYnJnLW5DbGMwaXJXU3RfUlROM1RvMnNmcE1LRkxuSDNYY3RQWUhsYTMtai12NFBoai1OZXl4cHVkbHZSLXdoRWF30gH_AUFVX3lxTFBvSWE5LXRCZ1BRZXM4VlBJY1lrbGtGakpNeUlReEhjbTMway1rcF94Zmg5OUs5TXl2UWZ4aXI3T3dZVnJPU3VHT2ZUYW03LWt5ZkZIdFh3aVltbjYtQnlCOHlWN0tmVXQwWm1id2NhM0x6ZEdaaWtZanJOaEc0VmJhbU5MSl9ic29yRUk3dXkyMUVwV3VWVXJSN3VJemdmUlFSbDAwcjdZcnBFRkJUOFMyZXM1NTVmSW1TcHFBS1BWTVZCdEo5UkFxYzFiMDFaQlpodk5GeWVUUlQ5Q0VhcmJ2eW5ZSFJ0bkstR05iLVQ3eTBjNkJCd0ozMWtEXy1PRQ?oc=5)
+
+2026-12-23
+
+Source: [COPE](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQY1RtcHF5bUwzWXc5ejRkMHRvdFpnc0VqS2h2ekp4OXZKcWFVMmpISUVrRzhEbFVINXhNOHhlb0FZRm1ZNWc0aklNZ00xUWtlTGpjaUY3cnlsWUZtN1VHS2tuZzVlbWRSUkZlclhjTktGVUxXckttVVdnS3ZKS3RNYzVGREY3N0pXYmkwNnUyTmRUZVF4R0FsWThsYzhLTUpHbHp6bGwtc3E5dDlOeGRSR3VCa0VPVy1PYnJnLW5DbGMwaXJXU3RfUlROM1RvMnNmcE1LRkxuSDNYY3RQWUhsYTMtai12NFBoai1OZXl4cHVkbHZSLXdoRWF30gH_AUFVX3lxTFBvSWE5LXRCZ1BRZXM4VlBJY1lrbGtGakpNeUlReEhjbTMway1rcF94Zmg5OUs5TXl2UWZ4aXI3T3dZVnJPU3VHT2ZUYW03LWt5ZkZIdFh3aVltbjYtQnlCOHlWN0tmVXQwWm1id2NhM0x6ZEdaaWtZanJOaEc0VmJhbU5MSl9ic29yRUk3dXkyMUVwV3VWVXJSN3VJemdmUlFSbDAwcjdZcnBFRkJUOFMyZXM1NTVmSW1TcHFBS1BWTVZCdEo5UkFxYzFiMDFaQlpodk5GeWVUUlQ5Q0VhcmJ2eW5ZSFJ0bkstR05iLVQ3eTBjNkJCd0ozMWtEXy1PRQ?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBM
 2026-12-04
 
 Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxPbS1wN2R0SGhXNjJac01lVUotM1NHZzBORUxDcG9kREpVWm9RVm10d1Y4SnhNa2p1eFVKbi1uRWEwT09HUHF1ZXFxUC1WRlA1OG45bEFJUFBOWUtsbzN1ZzFJN05pcDlBcnZSUjJZNTRGc2dJN1M5cjdDRlhhMVZxeERHSVE?oc=5)
-
----
-
-### [Multiple sclerosis, Šeredová and Laudadio: "With Aism to raise more funds" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFdWaWlBZHdlbEF1LU1HOUtqY2lFNGRBWXZrbmNTMDR2SEZiVUhtZERYa3lGbnRCaDZLSU5XVXl4OHhkX0ZfeXRKYjZlTUM4c0VPVTZZSkRZSUpCVUNwN2JQZmxmM0hsNkFyR2dJR0NwRk9icnJkRlY4UXZRbGV0SlJpUjM?oc=5)
-
-2026-12-04
-
-Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFdWaWlBZHdlbEF1LU1HOUtqY2lFNGRBWXZrbmNTMDR2SEZiVUhtZERYa3lGbnRCaDZLSU5XVXl4OHhkX0ZfeXRKYjZlTUM4c0VPVTZZSkRZSUpCVUNwN2JQZmxmM0hsNkFyR2dJR0NwRk9icnJkRlY4UXZRbGV0SlJpUjM?oc=5)
-
----
-
-### [Vagus nerve disruption shifts immune cells toward gut and eases disease in multiple sclerosis model - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxPY1VyazQyM011NWptU1I2a2hSc3E2ekxEREtMQS1KWFhfVDNBbHR5c1g2bWlwLTBxMHI0eGJmUFlkZkFIeHoydjNJUk9vWkFmcVFXdXhEal9fSGJzZWVhR0oyTGstbU54eFRxekZ2YW9CakdnTVA3Q3FUQ0plM0ZFYmJ3RTRQeUE?oc=5)
-
-2026-12-04
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxPY1VyazQyM011NWptU1I2a2hSc3E2ekxEREtMQS1KWFhfVDNBbHR5c1g2bWlwLTBxMHI0eGJmUFlkZkFIeHoydjNJUk9vWkFmcVFXdXhEal9fSGJzZWVhR0oyTGstbU54eFRxekZ2YW9CakdnTVA3Q3FUQ0plM0ZFYmJ3RTRQeUE?oc=5)
 
 ---
 
