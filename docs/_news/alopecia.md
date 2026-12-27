@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about hair loss (alopecia). 50 articles, 4 related drugs."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # hair loss (alopecia) News
@@ -33,6 +33,14 @@ This page brings together the latest health news about “hair loss” and lists
 </div>
 
 ## Related News (50)
+
+### [Obesity pills, layoffs, hair loss and FDA top BioSpace’s stories of 2026](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
+
+2026-12-23
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
+
+---
 
 ### [Scientists invent electric comb that reverses hair loss ‘nearly 100%’ - The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTV0Q2xwN0tpWDFiZTA2U01SQTc5WFl3dmwxVG11d0MtV0ZpbzRmTmdKNHhobVNVa0RRbHdDSjdOVXZjdWdoU1VUcHY4N0tFM0plNE5zWUlVRHhxcDRtRWxHSktfSXZPYjVxcEpHYUlwTGZjVHBzMnRyS2gxN0JjQ2FyRWEwVTg?oc=5)
 
@@ -423,14 +431,6 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 2026-12-10
 
 Source: [The State](https://news.google.com/rss/articles/CBMiekFVX3lxTE1Cel9qc0I0T3N2QXBJRHFTbVpvYngtNlRsLTExVmlfWjRmVG1FeUE1ekpXQ1h4RWM2QUtldDVzYWU4bFI5d2txc1V6c0cwQjBkb2g4WmRCakR5UmU3SW9oLVE0NEpUYVpvSUo2YWJTc09MOGYwZTdfbmdn?oc=5)
-
----
-
-### [Dermatologist explains hair loss in men can be early sign of hormonal imbalance and nutritional deficiency | Health - Hindustan Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxOUk5ZZm8wRE1hS0N6S2o1Z2g1T055MURKQ1BVSjBBR2JvM3hUUkVvd2lHNmZuTnk4aTRlYUlIV3d0bWFrdDNWaU9tVU54VmE0R1FBZG9tSXZrU3h0UUJZd2dqTHQzV0x1S1V5ZTNKVVBsMzZVNjFVYWhlRU16a1J4cnRoNUF0dG44ZXpxUE9XWlZDVUpIWmYxek1qTjJodXJFYUJYbnVqTUJZQ2NLRXZkNHVRcnFoNDZWZ2Z6RVQ5b3lQSXpEZzNNdnRDdmtGQmF0NHFWcEo1alFUWFNWSXdGZmFjaERtLVExNVF1dm1VSEJsdDVwUDBlbUFFbjJwOFNzdEUwelFR0gGLAkFVX3lxTE9JckJlaFM2SDJfQVdoOUxDckhacDNsN0VmMGE1ZDhnQU9VVXVDN182RjY3UmxFUDZMV1ljSmEyUmhtZ1psYWpxczFyaEQyRlVzRGJzanM4dmVLdnllTHI2WUg5c29oV29hcHRVUGpYNTh2cE5IZ0ZRWDJkc2p6d21UNTZwWWFaS2dGZml4Tms5QVhqNXA4QnZVZ0VTUzYzcmZwSVNmZGxURGJWMndEMV9QRXNtVnlvS0ZHbmhBbFhKMEMyaTIxLUk5MWVzV1hsdVUwaWpreTNyVmFvbVgwbmsxVjd4dU5hQzBOb2N3UEd6M1VpT0dZY3RPYm9WUkxOdTM2dlVSelpzemVGOA?oc=5)
-
-2026-12-10
-
-Source: [Hindustan Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxOUk5ZZm8wRE1hS0N6S2o1Z2g1T055MURKQ1BVSjBBR2JvM3hUUkVvd2lHNmZuTnk4aTRlYUlIV3d0bWFrdDNWaU9tVU54VmE0R1FBZG9tSXZrU3h0UUJZd2dqTHQzV0x1S1V5ZTNKVVBsMzZVNjFVYWhlRU16a1J4cnRoNUF0dG44ZXpxUE9XWlZDVUpIWmYxek1qTjJodXJFYUJYbnVqTUJZQ2NLRXZkNHVRcnFoNDZWZ2Z6RVQ5b3lQSXpEZzNNdnRDdmtGQmF0NHFWcEo1alFUWFNWSXdGZmFjaERtLVExNVF1dm1VSEJsdDVwUDBlbUFFbjJwOFNzdEUwelFR0gGLAkFVX3lxTE9JckJlaFM2SDJfQVdoOUxDckhacDNsN0VmMGE1ZDhnQU9VVXVDN182RjY3UmxFUDZMV1ljSmEyUmhtZ1psYWpxczFyaEQyRlVzRGJzanM4dmVLdnllTHI2WUg5c29oV29hcHRVUGpYNTh2cE5IZ0ZRWDJkc2p6d21UNTZwWWFaS2dGZml4Tms5QVhqNXA4QnZVZ0VTUzYzcmZwSVNmZGxURGJWMndEMV9QRXNtVnlvS0ZHbmhBbFhKMEMyaTIxLUk5MWVzV1hsdVUwaWpreTNyVmFvbVgwbmsxVjd4dU5hQzBOb2N3UEd6M1VpT0dZY3RPYm9WUkxOdTM2dlVSelpzemVGOA?oc=5)
 
 ---
 

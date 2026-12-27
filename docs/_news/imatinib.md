@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Imatinib. 10 predicted indications."
 permalink: /news/imatinib/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-27
 ---
 
 # Imatinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Imatinib?">
-<strong>Imatinib</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Imatinib</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Imatinib with the latest hea
 <li>conventional fibrosarcoma</li>
 <li>kidney fibrosarcoma</li>
 <li>low grade fibromyxoid sarcoma</li>
-<li>liposarcoma</li>
+<li class="indication-matched">liposarcoma<span class="indication-tag">📰 liposarcoma</span></li>
 <li>liver fibrosarcoma</li>
 <li>autosomal recessive familial Mediterranean fever</li>
 <li>ovarian myxoid liposarcoma</li>
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Imatinib with the latest hea
 <p><a href="{{ '/drugs/imatinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (4)
+
+### [When Imaging Guides Complex Visceral Surgery in a Giant Dedifferentiated Retroperitoneal Liposarcoma: A Case Report](https://news.google.com/rss/articles/CBMi6AFBVV95cUxORGVSRmtxN1Izby1ibGN3NW9iWjFWdmNLZnRQX0FlUEVMdF9scXBSa2JqMlU5UTVQeFkzNHAtazBSVlBQV3Q5WTh3WUZ3cUp3VUNUblhrODFRcFRtOHZIdEFLdGpNUTRXZDVrS2UtcWk5Vkd6SWFmbGh2YTNFZ1ZxdnBDRUNLaG52UExBWnMtam0zSmxscUJpOWdVRmNUbVg5ZVhLeXQyMTJwanFSclphQUZjbmxUNHkxOWxGM0JUd1RVd003SmpreVFwWnVEM0RBSU5KdWpjQ285WHdINDFCemdXVFdmR1df?oc=5)
+
+2026-12-24 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6AFBVV95cUxORGVSRmtxN1Izby1ibGN3NW9iWjFWdmNLZnRQX0FlUEVMdF9scXBSa2JqMlU5UTVQeFkzNHAtazBSVlBQV3Q5WTh3WUZ3cUp3VUNUblhrODFRcFRtOHZIdEFLdGpNUTRXZDVrS2UtcWk5Vkd6SWFmbGh2YTNFZ1ZxdnBDRUNLaG52UExBWnMtam0zSmxscUJpOWdVRmNUbVg5ZVhLeXQyMTJwanFSclphQUZjbmxUNHkxOWxGM0JUd1RVd003SmpreVFwWnVEM0RBSU5KdWpjQ285WHdINDFCemdXVFdmR1df?oc=5)
+
+---
+
+### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+---
+
+### [Antoine Italiano: Important Advances and Unresolved Challenges in Liposarcoma Treatment](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJN1R4azZ4QV9FU1c2aG5RZnZWeUdkN3lMS1VIVXZ4Y3ZPQVI5YzZxbG1lc3QtVWZzV0JOR3cwSkJscDFZVW5CWm5XV3lvMlFyYUk1RmItcS1kN2JUZXJTcVFkdnVJUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJN1R4azZ4QV9FU1c2aG5RZnZWeUdkN3lMS1VIVXZ4Y3ZPQVI5YzZxbG1lc3QtVWZzV0JOR3cwSkJscDFZVW5CWm5XV3lvMlFyYUk1RmItcS1kN2JUZXJTcVFkdnVJUQ?oc=5)
+
+---
 
 ### [Novel CUX1::PDGFRA Fusion Responds to Imatinib in Eosinophilic Neoplasm Case](https://news.google.com/rss/articles/CBMioAFBVV95cUxNLVpVUXEtWXd4amwwemxBSXh2dEJ3WVdYY2ZtRmJsZ09FRkVXZ2VVTWpXQ0RQTC1jalpNRVJIN1ljNDJjWDAyMVJiY0hweS1vYkJYOUN1WEhPUENNQ0NLaVNWc1Z1amRVY1BMUlJJN3VvNERUSTdIWEp0dUdQNEN4Q284dm5kYzJlVks1NXdaSXVYSzBRWS1zdE5BM1l4NzU2?oc=5)
 

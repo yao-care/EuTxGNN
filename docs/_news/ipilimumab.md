@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Ipilimumab?">
-<strong>Ipilimumab</strong> currently has <strong>38 news articles</strong>, with 1 predicted indications.
+<strong>Ipilimumab</strong> currently has <strong>45 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,77 @@ This page combines the AI-predicted indications for Ipilimumab with the latest h
 <p><a href="{{ '/drugs/ipilimumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (45)
+
+### [Matthias Guckenberger: A Scientific Highlight in the Development of e-FLASH for Melanoma Skin Metastases](https://news.google.com/rss/articles/CBMidkFVX3lxTE96aWs0WGlGcl9BVFkxa1dlNHQ3Q2tTMTZaTkVHVktXOW1mc1kyUlBUX0cyYWxHZHFLcWhkNDRybjNJN1p6N1labm13Rzg0eHZMVlFXVlJiMEhGTWZIb3FBLTFvTmlVTVByLWoxTFNVQ05mNHNueXc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTE96aWs0WGlGcl9BVFkxa1dlNHQ3Q2tTMTZaTkVHVktXOW1mc1kyUlBUX0cyYWxHZHFLcWhkNDRybjNJN1p6N1labm13Rzg0eHZMVlFXVlJiMEhGTWZIb3FBLTFvTmlVTVByLWoxTFNVQ05mNHNueXc?oc=5)
+
+---
+
+### [Ballina, Lismore and Byron top NSW melanoma hotspots - Times News Group](https://news.google.com/rss/articles/CBMiogFBVV95cUxNQTc4eG9OamlBa3JYcUJkYlNJYTZmS1Bvcy1YVzZMeW5LdDE5dXVTRWpOa3pvMVZLeUZ2QmlIdm42bGpqTlpFaUIwVk9TQ0Fmc3N0d1dnLXVRWVFDSThFYTJfNS04Z2MxTE1NN1RmcGltc1FuTndCdzBrYTJzOExPNVBuTENkNVZSeDA0ZlY0dVBaNEtNWGtrWU5lckptM21VLXc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Times News Group](https://news.google.com/rss/articles/CBMiogFBVV95cUxNQTc4eG9OamlBa3JYcUJkYlNJYTZmS1Bvcy1YVzZMeW5LdDE5dXVTRWpOa3pvMVZLeUZ2QmlIdm42bGpqTlpFaUIwVk9TQ0Fmc3N0d1dnLXVRWVFDSThFYTJfNS04Z2MxTE1NN1RmcGltc1FuTndCdzBrYTJzOExPNVBuTENkNVZSeDA0ZlY0dVBaNEtNWGtrWU5lckptM21VLXc?oc=5)
+
+---
+
+### [Top 5 Melanoma and Skin Cancer Articles of 2026 - Cure Today](https://news.google.com/rss/articles/CBMihAFBVV95cUxOWFE0WG92WE5hYS1qNEtodTlSRlhrN0ZjVFNsTm9CLThCOTNBZ0JQMEpWLXJVT3UxWXBGTTJGWWZUSkx3cll3NFp4ektBaEVZaHFHRUwweFB0dmN2U0psZHY4X056RDIwUEhFRS0tbVNsckdYZk8xNkphS2xxWVF3N3hqYkc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMihAFBVV95cUxOWFE0WG92WE5hYS1qNEtodTlSRlhrN0ZjVFNsTm9CLThCOTNBZ0JQMEpWLXJVT3UxWXBGTTJGWWZUSkx3cll3NFp4ektBaEVZaHFHRUwweFB0dmN2U0psZHY4X056RDIwUEhFRS0tbVNsckdYZk8xNkphS2xxWVF3N3hqYkc?oc=5)
+
+---
+
+### [Family of late Northumberland mum who battled melanoma takes on Boxing Day dip - Chronicle Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxQZW53c3NRUzR5VlRTUm1kTGtGYzdoVVlEUmJGSTlJSWE0VlZQX3RpYU5pYnRWV2d3NTIwODF4dW12dVk3OEI4YlZ5UUhkVXRPbG9Ub0h4SldHdkYwcE1iYkI2anBaMXdlZVJYanlCZXVVMUZOWk13Q3VmNDRTcVpUbFpRcnpad1VRWC1MSldkSlpXVDNKUkRPNGQ1V1TSAaIBQVVfeXFMTWRPVVVmdFJFR0NIOUFfWThPa0N2NkxNTmJrU2VsVmtNRFUyNUpMWkp4RzBBTUVEaS01MjFoVDFUanUwa2RiN3RjNi14bmtNOG1lZ3JWeU0zYTJLb0htMVFwaDdoNHhlakpib2U2djRxMEJsTFZURC1Kb3hEU0xaYVNGbXNkOS1GYzU4MlMxZ1FlR2djdVEtY1RsLWR6dFREY3d3?oc=5)
+
+2026-12-26 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Chronicle Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxQZW53c3NRUzR5VlRTUm1kTGtGYzdoVVlEUmJGSTlJSWE0VlZQX3RpYU5pYnRWV2d3NTIwODF4dW12dVk3OEI4YlZ5UUhkVXRPbG9Ub0h4SldHdkYwcE1iYkI2anBaMXdlZVJYanlCZXVVMUZOWk13Q3VmNDRTcVpUbFpRcnpad1VRWC1MSldkSlpXVDNKUkRPNGQ1V1TSAaIBQVVfeXFMTWRPVVVmdFJFR0NIOUFfWThPa0N2NkxNTmJrU2VsVmtNRFUyNUpMWkp4RzBBTUVEaS01MjFoVDFUanUwa2RiN3RjNi14bmtNOG1lZ3JWeU0zYTJLb0htMVFwaDdoNHhlakpib2U2djRxMEJsTFZURC1Kb3hEU0xaYVNGbXNkOS1GYzU4MlMxZ1FlR2djdVEtY1RsLWR6dFREY3d3?oc=5)
+
+---
+
+### [Review Finds Uneven Melanoma Prevention Knowledge and Diagnostic Skills in Medical Students](https://news.google.com/rss/articles/CBMitwFBVV95cUxNaVViRWEybExYX2F1TFowSGFOTTRzUGdremFJOUtJdUJJbC1fU1IzM1NRdUlXcG1iT1RIczZXbDNkTmR2NHdBekFfQWVYSHRjVTRxeWE3aGQxSXV2Y2VpdkdMUWVvTHVrZjFJcDBxUGtoUDlEeTRYa3NRaTN1SFd5RjJsdnhrR2N3b3RzdnBZWTRVY2FYY0YzcEkyWmxqMUhvMmdaQmU2YzN6SVFiOGZMbVFzblFBcUE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxNaVViRWEybExYX2F1TFowSGFOTTRzUGdremFJOUtJdUJJbC1fU1IzM1NRdUlXcG1iT1RIczZXbDNkTmR2NHdBekFfQWVYSHRjVTRxeWE3aGQxSXV2Y2VpdkdMUWVvTHVrZjFJcDBxUGtoUDlEeTRYa3NRaTN1SFd5RjJsdnhrR2N3b3RzdnBZWTRVY2FYY0YzcEkyWmxqMUhvMmdaQmU2YzN6SVFiOGZMbVFzblFBcUE?oc=5)
+
+---
+
+### [Machine Learning-Assisted Multispectral, Hyperspectral, and Autofluorescence Imaging for Melanoma Detection: A Systematic Review and Diagnostic Test Accuracy Meta-Analysis](https://news.google.com/rss/articles/CBMisAJBVV95cUxOMnk1ZFEtNW1HdDFaRUttU25nMFpIUlZkNGxlb2hWQVNtcXdIZnQxQ3A0MUZERUFKQTdJdnA4b0gwSlJYV2tYVWo2WDFZQ3dkYzZxZk13dmg2dE5lVVBqRzl6QV9HM0xVR2h4M0MteGZCMUpvQWNzdVNpRTJ2RzdTNGVfSjRGUTVrVVkzaFBPUDBBNFh2NWlaNGdVWWlBSUsyTXcxRlRZYWdMVTdCS2M4VmFiRldfMmxrdGpiblBxQlJSQ0c2TVkzWTA0QlZydjNUZVBuRHBqNlhDNDhwS21kNk5YeTdUS0RRTEx4T29kclh6YkJUU2JPX3JyRzNLR3RfUzc5N3VBaExlUWY3NEN0UWdqSjYybk5PTnV0QVQybGh1d3dPLXJLaG9RcjF3LWNY?oc=5)
+
+2026-12-26 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMisAJBVV95cUxOMnk1ZFEtNW1HdDFaRUttU25nMFpIUlZkNGxlb2hWQVNtcXdIZnQxQ3A0MUZERUFKQTdJdnA4b0gwSlJYV2tYVWo2WDFZQ3dkYzZxZk13dmg2dE5lVVBqRzl6QV9HM0xVR2h4M0MteGZCMUpvQWNzdVNpRTJ2RzdTNGVfSjRGUTVrVVkzaFBPUDBBNFh2NWlaNGdVWWlBSUsyTXcxRlRZYWdMVTdCS2M4VmFiRldfMmxrdGpiblBxQlJSQ0c2TVkzWTA0QlZydjNUZVBuRHBqNlhDNDhwS21kNk5YeTdUS0RRTEx4T29kclh6YkJUU2JPX3JyRzNLR3RfUzc5N3VBaExlUWY3NEN0UWdqSjYybk5PTnV0QVQybGh1d3dPLXJLaG9RcjF3LWNY?oc=5)
+
+---
+
+### [Rare Colon Melanoma Case Highlights Diagnostic and Treatment Challenges](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWmNQU2Rfek9FYjRyUkVWZG5fSDQ1RXJtRURwZHFhT3BlTFR3WWRqclBweVpDbF9idFFqWW9mYkY3Y0pGYW4xTlhFRmU0THJzUy1Mb0E4LWZNWmpITWJhVXBzVXpucFU4VXk0MFZJUkFKbllpTnd2aUxpcUFNN2JzOTlSbDRZell6dnpGZjVXVXJfcE1VYUFVdE4xRkQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWmNQU2Rfek9FYjRyUkVWZG5fSDQ1RXJtRURwZHFhT3BlTFR3WWRqclBweVpDbF9idFFqWW9mYkY3Y0pGYW4xTlhFRmU0THJzUy1Mb0E4LWZNWmpITWJhVXBzVXpucFU4VXk0MFZJUkFKbllpTnd2aUxpcUFNN2JzOTlSbDRZell6dnpGZjVXVXJfcE1VYUFVdE4xRkQ?oc=5)
+
+---
 
 ### [Primary Anorectal Malignant Melanoma: A Case Report and Review of the Literature](https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTdfdWduN0IxNnptS1l4d2J5TkZsSlRVMl93LTZPejNzYThKTlA2NkhMQk1STE5DalZuLWxmQkYtVldEdHZVZDE0UG9LMkN0dDZjTEdGUW9saE9OSi1wS1NXSUp2V3lGdmV6RU52MjQ3bHVFX2RXYktBbUdnVTMxbUJNMjRLUDJ6Y29ENXNLVkRNbGdaa0pYX1hFejR5cDRQRWxib0VsS21CWGVtWjBYd2U3SU9TQldHX0E?oc=5)
 

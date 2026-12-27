@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Rituximab. 0 predicted indications."
 permalink: /news/rituximab/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Rituximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Rituximab?">
-<strong>Rituximab</strong> currently has <strong>9 news articles</strong>, with 0 predicted indications.
+<strong>Rituximab</strong> currently has <strong>10 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Rituximab with the latest he
 <p><a href="{{ '/drugs/rituximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Severe Cardiac Involvement in Polyarteritis Nodosa: Recurrent Myopericarditis Treated With Rituximab](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOUpXX3BRYjYzMVd3bWpiSWNxdEpJeVN3T3gxNGxVWjFGVHhXVE1ETDBLM190eTFYQnhJdXJ6bU5RTlBYOUZGNUJBUXVnM0VyQVBHSlhyR2RSUkg4cGFteloyMlA4M1JydzU2YVB6bzB1cXFaaGItclBxRE1fLS1WZ2paS1lza3F6TVdFTldxZ3Zsb2w1T1ZLdUZpTFRCMFNHUkFReTUxS0VQOUJYb29HSGstbjZ5SDJoaTF4V2FpQVZXLTNOb0xzaXlkM3hMUlcyZkhycA?oc=5)
+
+2026-12-27 <span class="news-drug-tag">Rituximab</span>
+
+<span class="news-basis">Link: “rituximab” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOUpXX3BRYjYzMVd3bWpiSWNxdEpJeVN3T3gxNGxVWjFGVHhXVE1ETDBLM190eTFYQnhJdXJ6bU5RTlBYOUZGNUJBUXVnM0VyQVBHSlhyR2RSUkg4cGFteloyMlA4M1JydzU2YVB6bzB1cXFaaGItclBxRE1fLS1WZ2paS1lza3F6TVdFTldxZ3Zsb2w1T1ZLdUZpTFRCMFNHUkFReTUxS0VQOUJYb29HSGstbjZ5SDJoaTF4V2FpQVZXLTNOb0xzaXlkM3hMUlcyZkhycA?oc=5)
+
+---
 
 ### [Yucai Wang, MD, PhD, on Previously Untreated Mantle Cell Lymphoma: Pirtobrutinib, Venetoclax, and Rituximab - The ASCO Post](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVXpHSWpGR3VwVWhaUWlHU0pTak9rbmQtT2Rlei1oYWFteTdrUmdaUURXVG1tajY5d01UT0lvNEdtM1VEcE93SnBNVDlyX0FFUGdvVVZZUjRfMzg5SXREQlRYS0pWR0dxRTZRV1hVNTJCUl9pZ0ZmSC1CWVgwaXM3b3UtRkNkVE9SeGFzMl9oSGZCTjYyWEhvMldoSndSQ0RPbHY4c0JaYTFVWEtneUZnZktmZ1M3cXdCckI4bkRVaW55OGtzRVBmcThPbEl6WmZNUG5hYlNVUQ?oc=5)
 

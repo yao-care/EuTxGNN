@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Prilocaine. 10 predicted indications."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Prilocaine News
@@ -83,6 +83,16 @@ Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMilwFBV
 <span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOHoxWDJROEpyV1ZLOEpLak53Tk9SMzktOWtZRENlUXhFMHo5QVN6ZHhmS0QxZEZKeWlpQ3hMOEhFaHVYWlVROUp1RXVmU2RESjAzdWtSZ05hMFFvcEU1QXZEM1RtUVFTWEZlNnpJX1NEQnJfVy1HOGhUVTRzOHdVQ0EwQWJfX3RmcWNNV0NqaklfeWphNnllSjUwSzl0b0kzUXQxNVlYam9zY2hOeGRMa2RxRnFQQkMwel8weGhMaHM3Z2Noa3gyX19uTm1DYVpWLWZTa1JLUWc4RXotZnJ4OFFMdEXSAeoBQVVfeXFMUEJHczVuMHE3b3pIa2VEZk9hblJvSjBwQVZTbjI4U0pXUy1XYW9BVlNySVp2R0xNTkY0SFNiZlNLbW9GM3VRS1pjVUdMRk5UbFEweXRGOXBjek5haFY2SXRZYTJiWEJBWWV0bE1nRVFNbHpPTVRqUWNNVWlyOW1LNlFPRlJnd0dLNFBRZVlvcjdZS1R3bDYzMDRTN0d3dm9IVUhHVXhYQXB4NUJ3cktVODItcU5ZU1N4amtiQUtiUzRjTHJEMWFyUS1aSjROai1jdFQ1ZlFxTGNRU3d5MUwzTXJ6eVExN0dfTGZ3?oc=5)
+
+---
+
+### [‘I had a complete mental breakdown’: Georgina Njenga opens up about her worst manic episode - Radio47 - Hapa Ndipo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWjN4OUN6WW85WTFLRlNFQVE2aWlyUzJSTEg5ZWI4Q2MxUUJPLURqc1NMNmJjSjNSNk82SVctV2RnSm1iTDd5VWNIbG1YWW41cHRIakRUbXZYSi1qTl9yOGx6bmN0d0JjVHNNNmFCSmdjVFBNYk9zeWRBa1V4bTNSWXdTZ2p6Z0Y1bDFwMlNFdVZDMHZTei1MUEJFa21pbHVGT1hwRHZoMTAzc2JpR2oxT2V0LWloWFU1NVBVVFJOTHFkRGZuTkVBMjZmOWJmejYybHl6cWlZTElkUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [Radio47 - Hapa Ndipo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWjN4OUN6WW85WTFLRlNFQVE2aWlyUzJSTEg5ZWI4Q2MxUUJPLURqc1NMNmJjSjNSNk82SVctV2RnSm1iTDd5VWNIbG1YWW41cHRIakRUbXZYSi1qTl9yOGx6bmN0d0JjVHNNNmFCSmdjVFBNYk9zeWRBa1V4bTNSWXdTZ2p6Z0Y1bDFwMlNFdVZDMHZTei1MUEJFa21pbHVGT1hwRHZoMTAzc2JpR2oxT2V0LWloWFU1NVBVVFJOTHFkRGZuTkVBMjZmOWJmejYybHl6cWlZTElkUQ?oc=5)
 
 ---
 
@@ -253,6 +263,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV
 <span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5); “rhinitis” → predicted indication “rhinitis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
+
+---
+
+### [Man having manic episode threatens to kill people, Saginaw MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxQNmZRY3RPN2ZONmhYVUJ5XzRObW8tX1JlZGhMQnlrNi1EVXROZlVCUlNNNXM4dVlFc25McVJPVWEtNEdvTUt3OFJnYUQ5RC1sMjYxS0tkb3dSel9Ob3RHaEdQNU9Wa1J2dHNVSzVzbzZyaEdmczQzRkRPV1dsRHBhQnZnQmNZNkUxVkpKY01hWmZuY054NzFkOVJaQk1VSFpUSXFZbzlDbFRWNmFTMUN6MzBtNnB6SkhqOHc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxQNmZRY3RPN2ZONmhYVUJ5XzRObW8tX1JlZGhMQnlrNi1EVXROZlVCUlNNNXM4dVlFc25McVJPVWEtNEdvTUt3OFJnYUQ5RC1sMjYxS0tkb3dSel9Ob3RHaEdQNU9Wa1J2dHNVSzVzbzZyaEdmczQzRkRPV1dsRHBhQnZnQmNZNkUxVkpKY01hWmZuY054NzFkOVJaQk1VSFpUSXFZbzlDbFRWNmFTMUN6MzBtNnB6SkhqOHc?oc=5)
 
 ---
 
@@ -533,26 +553,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxPOUlpLU4xMU
 <span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOcmlnUFZJa2M1X1NXSFMzRDM1UGFsSXVNcUhadkJFTEpLbnloaHhhZ2dkX3BHRHdMY2NPM213NEtLOTBKbGdXS0c3X0x4TmxOYVZlS3ZBbXNnZDRJYUN3a0o0emRsRFJzOHZvbDdPaGhvZUROTkVUZFZ5QVJVQXotZWpYWnJiSDdCMFo4TkpPRTlpQmNhVDFPNWF3Mlk?oc=5)
-
----
-
-### [6 Other Health Conditions You May Have if You Live With Atopic Dermatitis - Yahoo Health](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUHpVbzI2YmhFSVF3akppQU5sYjlqZS1KZl9KeklvR1ZXNXdTLVRneklFRkl4TVZzTEx4NmlJdFZnbUJBZ0xOWjlRdXE4NFJMdDRjNlJtOUkxd0Y5aDVxVTZhS2VOUkhMSEtNWlRPTTh4UklHNGNpSTlXRUx6UVc2cWt1dlRTdlY1dGpfNXNRUFBHWkQ5Y0hnQVJUVUFjXzJKdHFjMkVmeHh4Z0U?oc=5)
-
-2026-12-07 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUHpVbzI2YmhFSVF3akppQU5sYjlqZS1KZl9KeklvR1ZXNXdTLVRneklFRkl4TVZzTEx4NmlJdFZnbUJBZ0xOWjlRdXE4NFJMdDRjNlJtOUkxd0Y5aDVxVTZhS2VOUkhMSEtNWlRPTTh4UklHNGNpSTlXRUx6UVc2cWt1dlRTdlY1dGpfNXNRUFBHWkQ5Y0hnQVJUVUFjXzJKdHFjMkVmeHh4Z0U?oc=5)
-
----
-
-### [Shionogi launches Vtama for atopic dermatitis in Japan - The Pharma Letter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOUQzTkxYeGhzV2I2SVFFeW5DMThscms4aWZfdmZ4WTNBeE1OVU0wMVJEbHp5T05yRWR6dllMMUwzanZWeDZVR3laOHFrNnFqTXRiWkJwdGhxN1kzRlFMQUdjX0NzNUNLT1dJc3Ryamt1bGdzWEhQUFdFM1IyWFBQZXZYZGFDdlVHZ2NpSDJKNUZBNGhXZUs4WGd1ZkFWc2s?oc=5)
-
-2026-12-07 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOUQzTkxYeGhzV2I2SVFFeW5DMThscms4aWZfdmZ4WTNBeE1OVU0wMVJEbHp5T05yRWR6dllMMUwzanZWeDZVR3laOHFrNnFqTXRiWkJwdGhxN1kzRlFMQUdjX0NzNUNLT1dJc3Ryamt1bGdzWEhQUFdFM1IyWFBQZXZYZGFDdlVHZ2NpSDJKNUZBNGhXZUs4WGd1ZkFWc2s?oc=5)
 
 ---
 

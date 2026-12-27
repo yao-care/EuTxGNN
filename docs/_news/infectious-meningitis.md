@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about meningitis (infectious meningitis). 50 articles, 1 related drugs."
 permalink: /news/infectious-meningitis/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # meningitis (infectious meningitis) News
@@ -31,6 +31,38 @@ This page brings together the latest health news about “meningitis” and list
 </div>
 
 ## Related News (50)
+
+### [Uni students urged to get meningitis vaccine before deadline](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OdTdTdXlrdnF0UU94RVEtaDF6T0p2RGdxSHB4TnVJQlFvSHE3R29lQWd6QS1aaVpESkpkVUNpYnBOY1pBOWpBSnhrQU9zZEpGUzlzYUVoVlBja2dsSmc?oc=5)
+
+2026-12-27
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OdTdTdXlrdnF0UU94RVEtaDF6T0p2RGdxSHB4TnVJQlFvSHE3R29lQWd6QS1aaVpESkpkVUNpYnBOY1pBOWpBSnhrQU9zZEpGUzlzYUVoVlBja2dsSmc?oc=5)
+
+---
+
+### [Meningitis B vaccine deadline extended - Cambrian News](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYzhnLUtSWUg0T0ZFaHNSZFBMV3FuMFNnOGRlZFdNRVJNdC1xb3dVVkdsa1FEUHptdUV1X0ZSckgtejhJWUpnTlZFdm1tN01MTWRUY3E2RjRMVnhkcFoyQldLcDJzUHFkRGdYRVI0dzJZYXFxdTVEMF81U2tFdlBtczdkUUZWWHFNMGRCRXJWZEFOWkE?oc=5)
+
+2026-12-27
+
+Source: [Cambrian News](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYzhnLUtSWUg0T0ZFaHNSZFBMV3FuMFNnOGRlZFdNRVJNdC1xb3dVVkdsa1FEUHptdUV1X0ZSckgtejhJWUpnTlZFdm1tN01MTWRUY3E2RjRMVnhkcFoyQldLcDJzUHFkRGdYRVI0dzJZYXFxdTVEMF81U2tFdlBtczdkUUZWWHFNMGRCRXJWZEFOWkE?oc=5)
+
+---
+
+### [Gaza Meningitis Cases Quadruple Amid Flooding and Water Contamination](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOei1hcUdmTURoYWVMMnRZbE1OYUtvVzd4cE5RV3VPSW1xU1hRM1NVTS1GbTBxdlJIS1Y5dzhCdWNqb0t2TjM0N2tNb1dOUFgwZ0ltNy1GaURZUW1BbDRuWkcwZFpXaXpmUHZFNTZQYVBCZ1NMRHFnTG5KcmVFSl9vWm01bExlMHEwOF9WcTEtOE5FUm5MTmdPZ2I1SnRWWTZqX2R2UFhfLTZjdw?oc=5)
+
+2026-12-25
+
+Source: [Countercurrents](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOei1hcUdmTURoYWVMMnRZbE1OYUtvVzd4cE5RV3VPSW1xU1hRM1NVTS1GbTBxdlJIS1Y5dzhCdWNqb0t2TjM0N2tNb1dOUFgwZ0ltNy1GaURZUW1BbDRuWkcwZFpXaXpmUHZFNTZQYVBCZ1NMRHFnTG5KcmVFSl9vWm01bExlMHEwOF9WcTEtOE5FUm5MTmdPZ2I1SnRWWTZqX2R2UFhfLTZjdw?oc=5) · [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE14eDRyTno5Y2Vla1ZwQUg0alBPMDJNMGJGM1NVYWNXYmlNb0RVblBNdGZwODNNQmFfc0JV?oc=5)
+
+---
+
+### [I’m so proud of everything achieved in the decade since my son died of meningitis - Blackpool Gazette](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMFl4UjhfejhOVFVDdFdBSWdRQkZ0cEt5V1lJNnJkVUxfazFnYU01TkxvU00tUF9uTEFzdXNYZDJqc01SNGpOS1BJcXF6UVhJWVlLdnB4RXZ0ejVLelhRZDVvR3NEczFJZE01bnJ6eDdYSFNKbkNlbmYwRWVxRnhEZi1IWGhyRTIyeDNyR2RGSHU5elFiSXB1RzBmcDQzRW9jOTZsNGZFR0UzS05FbTFON3pNLV82TlZ5eE9JSTYxTkxPLUo5YlFKOGlEMkNGaUlZNlhCd3ZTa1ZadGdyblJjR21ZNWo?oc=5)
+
+2026-12-25
+
+Source: [Blackpool Gazette](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMFl4UjhfejhOVFVDdFdBSWdRQkZ0cEt5V1lJNnJkVUxfazFnYU01TkxvU00tUF9uTEFzdXNYZDJqc01SNGpOS1BJcXF6UVhJWVlLdnB4RXZ0ejVLelhRZDVvR3NEczFJZE01bnJ6eDdYSFNKbkNlbmYwRWVxRnhEZi1IWGhyRTIyeDNyR2RGSHU5elFiSXB1RzBmcDQzRW9jOTZsNGZFR0UzS05FbTFON3pNLV82TlZ5eE9JSTYxTkxPLUo5YlFKOGlEMkNGaUlZNlhCd3ZTa1ZadGdyblJjR21ZNWo?oc=5)
+
+---
 
 ### [Meningitis Cases Quadruple in Gaza, Infants Hit Hardest - - IMEMC News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPXzRHdDMwbDEtVGRtLUtQS3pPTGo1YXFFM0Vkdkk1R0hWMnBhdF9EbXQ3eG9PUVM2RDVXdzZZSWRYbXVKbVo5ZGgtVnhWTE4xaDhqSEpGR1VtNVQ4bXFLMkVpcUZnLVFFaGtJa0x5anp5TnJweTVnbklXZHVvLVdMMkVnSXZ2eE44?oc=5)
 
@@ -101,6 +133,14 @@ Source: [İlke Haber Ajansı](https://news.google.com/rss/articles/CBMizgFBVV95c
 2026-12-22
 
 Source: [Meningitis Now](https://news.google.com/rss/articles/CBMijAFBVV95cUxPUVpnSHZ5Yk1iTHRGMHFiR1RTZlctN3d0UFhEMWVSQU14bm9FcnB2NXVQWk5fbkxIX2Nqb2VtV0VfQXVqc2JRT3FLT0pZME5hY2tHZ1ZEb2I0ajRwQ3BjZFlWOGNkZEFFbllGaGFLVHZFRlJLRWNCdmFuekZRUEg3c0tWdC1ySTRrZ0VJVw?oc=5)
+
+---
+
+### [Young people across Kent urged to get Meningitis B jab as deadline extended | News - Greatest Hits Radio (Kent)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdHNKZ1hkeW1mZ2dDUjF0eHFJRzhManZVckJzZndNNU5UT3doWGtzdkxNWWFSZXRJWFFmWEpCZHVQXy1kQVgtN1BLNlA3UW52NDVjRERzOXhQcDZ5RWpqNTNRaFRJck9WUkdXU09YbHUwSkR6S2EtSTlIeFVFOWJNeTdJRmpQOGlPOTl5VVB5QlZvWUxMeFRfUVNxOGtmZURxMUd1aXBiLXY5QQ?oc=5)
+
+2026-12-21
+
+Source: [Rayo](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdHNKZ1hkeW1mZ2dDUjF0eHFJRzhManZVckJzZndNNU5UT3doWGtzdkxNWWFSZXRJWFFmWEpCZHVQXy1kQVgtN1BLNlA3UW52NDVjRERzOXhQcDZ5RWpqNTNRaFRJck9WUkdXU09YbHUwSkR6S2EtSTlIeFVFOWJNeTdJRmpQOGlPOTl5VVB5QlZvWUxMeFRfUVNxOGtmZURxMUd1aXBiLXY5QQ?oc=5)
 
 ---
 
@@ -399,46 +439,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNQU9FNW
 2026-12-04
 
 Source: [3tres3.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxPUW94VGQ5MUVJdVkxZXlCaEx5Ti1sVUxBeV9JY0wwTWJWMGFOWVdtbG95MnljbENVWDEtRE1GVlZ5QjdRNTBacS1yVS1pZjR1VHEycGhDcmlvTDFGdEdXUVVwTUdiY1RHTm13M0tIUGtfQ2JvSGpXbnFWeEtwZTVqLU9WNjR4c1NjSmxKa3Yta1czQXB5ZDdnbnNLSjZLRF96UkRmS0g1N2YxbHpkcmJURlF2Yw?oc=5)
-
----
-
-### [Teesside dentist 'did not recognise family' before meningitis death, inquest hears](https://news.google.com/rss/articles/CBMiW0FVX3lxTE02aDJBc1dCQk5zcjluNGpsU3BlbWZrQlRyVDlkSkRXMW1iM256WVFrZVAyTS1XejRmY0hYN2hIQWtKYVVEdUpoeUJNRFRwYlQ0aDJmZG9Sa2JFTG8?oc=5)
-
-2026-12-03
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE02aDJBc1dCQk5zcjluNGpsU3BlbWZrQlRyVDlkSkRXMW1iM256WVFrZVAyTS1XejRmY0hYN2hIQWtKYVVEdUpoeUJNRFRwYlQ0aDJmZG9Sa2JFTG8?oc=5)
-
----
-
-### [What puts children at risk of meningitis B and how can parents protect them? Expert Q&A - The Conversation](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUWpCOWVsNDd6WHRrRThlYnhCRm9jVU1aOGlqaTNRS3FhbDkzQmJVMkE0QTJjTFdJUmxyX2M1WUNSclIwcHU0a1ZTZERqa0xDSFd6V2U5TnZLVEtNYzktaU5JdWhNVDVMVVhVd1BTQVZTam50X0VCZjY4dHp5N0VKc0lwNlRES1dPOV93RWxPXzQ2NGllLUJIZzVqVG5qVi1QUmprUy0yVm9SYV9wUnpHRHJLN202MjdLWGczMlhQWUE?oc=5)
-
-2026-12-03
-
-Source: [The Conversation](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUWpCOWVsNDd6WHRrRThlYnhCRm9jVU1aOGlqaTNRS3FhbDkzQmJVMkE0QTJjTFdJUmxyX2M1WUNSclIwcHU0a1ZTZERqa0xDSFd6V2U5TnZLVEtNYzktaU5JdWhNVDVMVVhVd1BTQVZTam50X0VCZjY4dHp5N0VKc0lwNlRES1dPOV93RWxPXzQ2NGllLUJIZzVqVG5qVi1QUmprUy0yVm9SYV9wUnpHRHJLN202MjdLWGczMlhQWUE?oc=5)
-
----
-
-### [London meningitis outbreak ‘linked to special needs schools’ - The Times](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLWdLUXdUdGhkSnVJaXJvZmZIYXdZZ1JxS0tpRVAxdjRnNUFhYzVZdnVybVBLU2M1bXJFaFQ5cmZ0enFTQlVSRnZ3OURsaENnWVlWM1pNc1F4MDZfQkpJeEs5eHAxQ0oxcjE2UDBDbXJuZ0hxajZfemJHMEZtLTZ0c0pIUU5MRlc5SHlDSU1VZDJDblNSMEdlSnBuNVJ6Z25HYm9CWVFPczJVQVZiZ2lKME1ZZXdvYkNvXzd2ZnRnV0tMZw?oc=5)
-
-2026-12-02
-
-Source: [The Times](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLWdLUXdUdGhkSnVJaXJvZmZIYXdZZ1JxS0tpRVAxdjRnNUFhYzVZdnVybVBLU2M1bXJFaFQ5cmZ0enFTQlVSRnZ3OURsaENnWVlWM1pNc1F4MDZfQkpJeEs5eHAxQ0oxcjE2UDBDbXJuZ0hxajZfemJHMEZtLTZ0c0pIUU5MRlc5SHlDSU1VZDJDblNSMEdlSnBuNVJ6Z25HYm9CWVFPczJVQVZiZ2lKME1ZZXdvYkNvXzd2ZnRnV0tMZw?oc=5)
-
----
-
-### [Teesside dentist 'not confused' before meningitis death](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KMEcybFdrQ0o4eEtna0t6RVk3S256LW10bC1XLTlZSUJIODJUMFlFYXBxMl8wVGx2Z0I2elhRZF9QdjJlTTA3eXh4RENiMkJ4S1RnZFZfZWlXeEk?oc=5)
-
-2026-12-02
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KMEcybFdrQ0o4eEtna0t6RVk3S256LW10bC1XLTlZSUJIODJUMFlFYXBxMl8wVGx2Z0I2elhRZF9QdjJlTTA3eXh4RENiMkJ4S1RnZFZfZWlXeEk?oc=5)
-
----
-
-### [UKHSA reports five meningitis cases in South East London, four confirmed as MenB - News Anyway](https://news.google.com/rss/articles/CBMiogFBVV95cUxNQXN0d1U0TzV3dHdyUGVXVDJxcEdqbTBKVXpBekdBM3NET19Dbm5jcG1OUjB6b3NqR29ZZWpIcEVXb2dMNWhSbk1CZFFLRUlnMTIxMU9TcmdwVk9oLWVJWHh0UVdKT2c1c0FFRVRkcTRjVWxuTDdiT0stMmlTQm9WcjluUExSa3ZOZ3dNOVUzc0JSY2ZGOTg4NlR0RzM1VHNxZ0E?oc=5)
-
-2026-12-02
-
-Source: [News Anyway](https://news.google.com/rss/articles/CBMiogFBVV95cUxNQXN0d1U0TzV3dHdyUGVXVDJxcEdqbTBKVXpBekdBM3NET19Dbm5jcG1OUjB6b3NqR29ZZWpIcEVXb2dMNWhSbk1CZFFLRUlnMTIxMU9TcmdwVk9oLWVJWHh0UVdKT2c1c0FFRVRkcTRjVWxuTDdiT0stMmlTQm9WcjluUExSa3ZOZ3dNOVUzc0JSY2ZGOTg4NlR0RzM1VHNxZ0E?oc=5)
 
 ---
 

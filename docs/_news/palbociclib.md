@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Palbociclib. 4 predicted indications."
 permalink: /news/palbociclib/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Palbociclib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Palbociclib?">
-<strong>Palbociclib</strong> currently has <strong>35 news articles</strong>, with 4 predicted indications.
+<strong>Palbociclib</strong> currently has <strong>36 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Palbociclib with the latest 
 <p><a href="{{ '/drugs/palbociclib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (36)
+
+### [Breast Cancer Pill Palbociclib Slowed Spread of Triple-Negative Tumors in Mice, Pointing to a Possible Weak Spot](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTGhVTjAwRzBOQXdpRkUyZEpHcUJDRnZjMjh0dE4wVUxtSGZmODRFbXRwSW9Sc1VFTDZuRE5QZUxrNWxlTzNBUlNhYWhpbC1JZ0FrN3IxT1l0bFBwdUhzMVFaYWRZMEpNREY3d0ZhRmV6dE5hT25BTV9nSTM0Z3BLcmFfNTg4SVVnb0I2RUVTc0dtaUE5bEsxNHZCWndNU29IM0RvVE42YlhaYXVEQWZ1bWZHQ1J3MnAzM2pGMmpHMDloWWRBWEtGVjVKSXk2R1IyRVdR?oc=5)
+
+2026-12-26 <span class="news-drug-tag">Palbociclib</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “palbociclib” → the news mentions this drug</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTGhVTjAwRzBOQXdpRkUyZEpHcUJDRnZjMjh0dE4wVUxtSGZmODRFbXRwSW9Sc1VFTDZuRE5QZUxrNWxlTzNBUlNhYWhpbC1JZ0FrN3IxT1l0bFBwdUhzMVFaYWRZMEpNREY3d0ZhRmV6dE5hT25BTV9nSTM0Z3BLcmFfNTg4SVVnb0I2RUVTc0dtaUE5bEsxNHZCWndNU29IM0RvVE42YlhaYXVEQWZ1bWZHQ1J3MnAzM2pGMmpHMDloWWRBWEtGVjVKSXk2R1IyRVdR?oc=5)
+
+---
 
 ### [Breast Cancer Pill Palbociclib Slowed Spread of Triple-Negative Tumors in Mice, Pointing to a Possible Weak Spot - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxObUZsc1czZHVSTnlhbml1a1lqVVcyeWdLSVpUUDRfNVJ0V2k3dEFxcEgyTmFwM0lRRXowQldpZm1haElMYm15cmd5NzJQN2Rqc0EyNWV5d2dNSFlmcmhWeS1UOE81bzRteTdoT3B0TFRwOXpSdG93a1RtbUEzUl9GcHdqZzN0aGhyRklxaWJjWmtnQQ?oc=5)
 

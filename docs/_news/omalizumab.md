@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Omalizumab. 9 predicted indications."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Omalizumab News
@@ -82,6 +82,16 @@ Source: [KISS FM](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa1ZOR0o3M
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMimgFBVV95cUxOenY3SHZZZ2VHbkhYQnhMR3N0blB0eG44dDVxM2Y4LURDdjVaTFNGNHg4YklkeXk4QldLQ2Nyak10elVZUFZGQks2a3M4d3g4ZkFTY3UwVlVLRnlFLTNsZDkxTXRVRjlkQmdGY2Z3QzhWRnlkTTc5ZEdaZjNmTlNsdnNOTG1veXFkVWNWdkpNMWtXZE0wWFhQRDdR?oc=5)
+
+---
+
+### [Los neumólogos alertan de que los cambios de domicilio y la exposición a humos en Navidad agudizan el asma](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUxrTFhMalpnRUpSelg4MHBGWF9VdGlpV2R0bU5kOTc2cU1sS3hkbVJ1ejBoVVNueTFBS0xzYVVJdFJDU2lMbkpaNXJib3M5NmFBNW1UMWdzdmstT0lqYXZTMDU4MzhTM0pIMGEwY2pqUXFMN0VTXzljRDdJaUc1Q3dzejdoNGV5c3NiRlZYMW9GaS1ZS18xOFlnZi1RdWJmSnhhdTZ2Y25vSmEwa1lMMkhaSGdhLXFNb01fX1Jn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">asma</span>
+
+<span class="news-basis">Link: “asma” → original (approved) indication</span>
+
+Source: [Servimedia](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUxrTFhMalpnRUpSelg4MHBGWF9VdGlpV2R0bU5kOTc2cU1sS3hkbVJ1ejBoVVNueTFBS0xzYVVJdFJDU2lMbkpaNXJib3M5NmFBNW1UMWdzdmstT0lqYXZTMDU4MzhTM0pIMGEwY2pqUXFMN0VTXzljRDdJaUc1Q3dzejdoNGV5c3NiRlZYMW9GaS1ZS18xOFlnZi1RdWJmSnhhdTZ2Y25vSmEwa1lMMkhaSGdhLXFNb01fX1Jn?oc=5)
 
 ---
 
@@ -542,16 +552,6 @@ Source: [AJMC](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0NyUTJ3dzRS
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
 
 Source: [조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUlpkcjQ2cmhrcUphOWhnaGRhSXZBajN2cnItTXQzLTBnVng2TDRyTnY0anJmSEJOZDNza1J1OVZyLWR2eTdGRmEwYXQ5M1Zld010bkFtR2J1eTR4aXhxLXZ0dWZBTy1fTTFIcklrV3c3aHRNeDlGQzNuNUJvQnhzbFc5cWM3cDE2?oc=5)
-
----
-
-### [Meet The Future of Biologic Therapy in Atopic Dermatitis: Extended Half-life Antibodies - The Dermatology Digest](https://news.google.com/rss/articles/CBMiswFBVV95cUxPd1pMYXFwZUVMMmp5X0FDYWNnT3cyNnRHRTNZY0diSHNyYVAyNFM0WEd3R19UVlJWdjZ1MkhsNkNWcUdMLWJXZmdBUEVRTE1YVlViYUdLaE5uaTk4ejQ0aGNSRm5oV0VfMzQzNEFvRDdabjRzQmtheXhxQV9mUGl0RDNJMTdIcGF2X1BpNWttMWlkTk1ROFdRbUZLdEhmUXgweUwyZXg1UlJ2ZnkxX2lYRjYwRQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [The Dermatology Digest](https://news.google.com/rss/articles/CBMiswFBVV95cUxPd1pMYXFwZUVMMmp5X0FDYWNnT3cyNnRHRTNZY0diSHNyYVAyNFM0WEd3R19UVlJWdjZ1MkhsNkNWcUdMLWJXZmdBUEVRTE1YVlViYUdLaE5uaTk4ejQ0aGNSRm5oV0VfMzQzNEFvRDdabjRzQmtheXhxQV9mUGl0RDNJMTdIcGF2X1BpNWttMWlkTk1ROFdRbUZLdEhmUXgweUwyZXg1UlJ2ZnkxX2lYRjYwRQ?oc=5)
 
 ---
 

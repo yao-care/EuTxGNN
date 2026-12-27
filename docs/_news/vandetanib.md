@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Vandetanib. 10 predicted indications."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Vandetanib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Vandetanib?">
-<strong>Vandetanib</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
+<strong>Vandetanib</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Vandetanib with the latest h
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (31)
 
 ### [Andrea Necchi: Rethinking First-Line Treatment Strategies in Advanced ccRCC](https://news.google.com/rss/articles/CBMibkFVX3lxTFBUUmhpNE5vcVNmeFBBWUJwbjJXbHZZYWwyQThRUGNoU3JXMFE4bTc4bVl3Q0FBZzVzVjk1bnF1WlpjWmlaODQ0dVFzaWZrNFJWMERvMHM0bEhNUjZOTWU0VGhaaWFIRzJwVHd0bmRB?oc=5)
 
@@ -351,26 +351,6 @@ Source: [North Wales Live](https://news.google.com/rss/articles/CBMiiAFBVV95cUxP
 <span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
 
 Source: [Bristol Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxOM2hkM213cDk4YU1jY3hyVXlaVTJaSG9SbVlJUkdCVVZvell5WWIyTEhmU3d4MWxsZ19BUkpaazV1LTdUZE5KT0EyeGhHbjZjWE43ZDJFN2dnSTFhY2RWcFhRVjdkVng0RVBJQk45QmRzWl9ieTd3YzBldXRRb1N1ZmRRMzFUZDVHNUE?oc=5)
-
----
-
-### [Novel oral drug delivers lasting responses in advanced kidney cancer](https://news.google.com/rss/articles/CBMitwFBVV95cUxPMFJKR3lvQ0xHYl94bS1OaFc5elFNSk5nTU9sUEtoYndSRE92TE85TVhMMlpBSFplVHFBZVNqZU50ZWdKU3RZcG5zdkFYY2o0d2hPQjBOSF9fd1RCRnVxUHZLWUhYY2pXVkdUQVNmenQ3UnhlV2EwYlFPLVR6QU9tS0Q5c1hMeThPWEVvVDNrWlRWbzBJQ1g3MzB1bjl1bkI5d29UUlgtTWdMd1NpMmM1d1NybndyTzQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
-
-<span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxPMFJKR3lvQ0xHYl94bS1OaFc5elFNSk5nTU9sUEtoYndSRE92TE85TVhMMlpBSFplVHFBZVNqZU50ZWdKU3RZcG5zdkFYY2o0d2hPQjBOSF9fd1RCRnVxUHZLWUhYY2pXVkdUQVNmenQ3UnhlV2EwYlFPLVR6QU9tS0Q5c1hMeThPWEVvVDNrWlRWbzBJQ1g3MzB1bjl1bkI5d29UUlgtTWdMd1NpMmM1d1NybndyTzQ?oc=5)
-
----
-
-### [NiKang reports first-in-human data for potential Welireg rival in kidney cancer - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oQlRjWEpTdGJaM2RPUU5WZzJlSi14VnFSSWQweVdkeTk4TEExdDdhTE1Yb1hZeENIRUpYTXMwMjFVYTBUVXdBbUFpOHRMOWZvX0pj?oc=5)
-
-2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
-
-<span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
-
-Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oQlRjWEpTdGJaM2RPUU5WZzJlSi14VnFSSWQweVdkeTk4TEExdDdhTE1Yb1hZeENIRUpYTXMwMjFVYTBUVXdBbUFpOHRMOWZvX0pj?oc=5)
 
 ---
 

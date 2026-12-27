@@ -106,6 +106,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxPWGt6
 
 ---
 
+### [Breast Cancer Pill Palbociclib Slowed Spread of Triple-Negative Tumors in Mice, Pointing to a Possible Weak Spot](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTGhVTjAwRzBOQXdpRkUyZEpHcUJDRnZjMjh0dE4wVUxtSGZmODRFbXRwSW9Sc1VFTDZuRE5QZUxrNWxlTzNBUlNhYWhpbC1JZ0FrN3IxT1l0bFBwdUhzMVFaYWRZMEpNREY3d0ZhRmV6dE5hT25BTV9nSTM0Z3BLcmFfNTg4SVVnb0I2RUVTc0dtaUE5bEsxNHZCWndNU29IM0RvVE42YlhaYXVEQWZ1bWZHQ1J3MnAzM2pGMmpHMDloWWRBWEtGVjVKSXk2R1IyRVdR?oc=5)
+
+2026-12-26 <span class="news-drug-tag">Palbociclib</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTGhVTjAwRzBOQXdpRkUyZEpHcUJDRnZjMjh0dE4wVUxtSGZmODRFbXRwSW9Sc1VFTDZuRE5QZUxrNWxlTzNBUlNhYWhpbC1JZ0FrN3IxT1l0bFBwdUhzMVFaYWRZMEpNREY3d0ZhRmV6dE5hT25BTV9nSTM0Z3BLcmFfNTg4SVVnb0I2RUVTc0dtaUE5bEsxNHZCWndNU29IM0RvVE42YlhaYXVEQWZ1bWZHQ1J3MnAzM2pGMmpHMDloWWRBWEtGVjVKSXk2R1IyRVdR?oc=5)
+
+---
+
 ### [Breast Cancer Pill Palbociclib Slowed Spread of Triple-Negative Tumors in Mice, Pointing to a Possible Weak Spot - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxObUZsc1czZHVSTnlhbml1a1lqVVcyeWdLSVpUUDRfNVJ0V2k3dEFxcEgyTmFwM0lRRXowQldpZm1haElMYm15cmd5NzJQN2Rqc0EyNWV5d2dNSFlmcmhWeS1UOE81bzRteTdoT3B0TFRwOXpSdG93a1RtbUEzUl9GcHdqZzN0aGhyRklxaWJjWmtnQQ?oc=5)
 
 2026-12-26 <span class="news-drug-tag">Palbociclib</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -243,6 +253,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQV
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxOeGR0eHlkODZpQVpHNDR6Yklic245QmVqeExjcmEzdF9XMUZSTDBKQzNSNVBjQWZFakRuZ0l4N091emdYVEQ3SG5oMGxUcHVhUUFnTFNUN2NsMURXTFVtcGl5Ul9CMW9wVHZkRm9lVUFkYU1nRmF3bUZHTjFyeDFBbzdTT1lYd1k0TTcwdzZDbVhxM05kS3duNy1IRG96MDJXQmhCRG9JZw?oc=5)
+
+---
+
+### [GLP-1s and Breast Cancer: What Does the Research Say? - Breast Cancer.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WNGtkLV92LTdaZHUyemF6TFNpN2diUHZLUUpvanB2R1RyLWdBX1A2RVY1Y2Z6c3N5NW5kcGdZdmdKSThhcnFnanBaQ2xXdHRYb3hCOXIwNDR3SnN6M1FKUGlmSm1qdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WNGtkLV92LTdaZHUyemF6TFNpN2diUHZLUUpvanB2R1RyLWdBX1A2RVY1Y2Z6c3N5NW5kcGdZdmdKSThhcnFnanBaQ2xXdHRYb3hCOXIwNDR3SnN6M1FKUGlmSm1qdw?oc=5)
 
 ---
 
@@ -513,26 +533,6 @@ Source: [BioWorld News](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaW1
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMirwFBVV95cUxOSWk5cFhzaTFjYkdsdzNkdDNFLTlNak1IY1pxTGxTM0hFcFM2X0o4QmlBOEUzMUVpVDEzUXQwU2IyRENMOFhrX1hQQU43MVBZTmlha1dNLUtBNVhFU2xlRXV0VnlMUDNQS0tGRjdhVFV3TDEtZUdQY0gxY2VMVkoxVU1ZVzZraEVLWWRHWlFDYTcyQk5FLUlid1JURWdUR3JkU2ppei1TRHhtREQxd1F3?oc=5)
-
----
-
-### [Some Women With Early-Stage Breast Cancer Can Skip Surgery, Trial Finds](https://news.google.com/rss/articles/CBMioAFBVV95cUxPYVRFem5BRzBQbzlHaE5jeGg2V1QtX1V1aXA0b2JpeTJnb1lwTVMwcW5KTHVXV3FoZkVmNzRCeEZZOTh2cmJzWnVfaWVxZWhBb1kwZU1TOFpNdlN4cjlHM2EtVVRYU0xKRkphbUxOdXJ0Z0FCSDBBNXJVRzZ5TVNYdlJQeEFScXdEU1R5bVA2UXpNTnBRR1A1OHFHbDVIU3BF?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Newsmax](https://news.google.com/rss/articles/CBMioAFBVV95cUxPYVRFem5BRzBQbzlHaE5jeGg2V1QtX1V1aXA0b2JpeTJnb1lwTVMwcW5KTHVXV3FoZkVmNzRCeEZZOTh2cmJzWnVfaWVxZWhBb1kwZU1TOFpNdlN4cjlHM2EtVVRYU0xKRkphbUxOdXJ0Z0FCSDBBNXJVRzZ5TVNYdlJQeEFScXdEU1R5bVA2UXpNTnBRR1A1OHFHbDVIU3BF?oc=5)
-
----
-
-### [Who Can Skip Breast Cancer Radiotherapy? MRI May Help](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGtQcGJwOHlUZGEyTnMtS25lc0ZhalQ4YXcxWEVNX2JTSGlkZWgxME5kUVVuSGRyNGpoUVNCS1pmU0VvVUs4WXZKMlhubnMyQ2hlbVBpVS1OeTBnZlRWdWxXNGZLaXdyS2N4VnBkS3B4T3ZLMEkyNWZBLTZCMzZjS2ZvRHRFWEVyMk9xUWNPMFV5MmRYZy1WQjE1S3hjRU94WUtRYw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGtQcGJwOHlUZGEyTnMtS25lc0ZhalQ4YXcxWEVNX2JTSGlkZWgxME5kUVVuSGRyNGpoUVNCS1pmU0VvVUs4WXZKMlhubnMyQ2hlbVBpVS1OeTBnZlRWdWxXNGZLaXdyS2N4VnBkS3B4T3ZLMEkyNWZBLTZCMzZjS2ZvRHRFWEVyMk9xUWNPMFV5MmRYZy1WQjE1S3hjRU94WUtRYw?oc=5)
 
 ---
 

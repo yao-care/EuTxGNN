@@ -53,6 +53,16 @@ Source: [65 y más](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUnkxZWw
 
 ---
 
+### [Sembrava fuoco di Sant'Antonio, poi la febbre e gli ictus: la risposta era in due croste sulla schiena](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYjJjejRrSnNjSzhLMEs0RXR0bXlGU2VLMVBqY09BaHZkOGNvdmM5SHlQUEM4b3I5amI5b0VIZnpocldWX2c4a0FoMWZJZ1lUZTZqdlVuVlVwSXJUQXE0LUpXcDJaVndrcHFQa0dqaWVTNnNPOUZvbU1BWDdDT2xmRjRXeFR6X3RySU85YXBWSTY0a0t5aUdQVVVmY29ibldRb1F2WkJPQUZZM09QeWFhYWxiT2NtYms1Q2s4a0U5eW1JQjBpWHYxQ0lUYUFNcVBIYUI1dHZFNFB3Y2dQZFg4VUJQVm52Zw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYjJjejRrSnNjSzhLMEs0RXR0bXlGU2VLMVBqY09BaHZkOGNvdmM5SHlQUEM4b3I5amI5b0VIZnpocldWX2c4a0FoMWZJZ1lUZTZqdlVuVlVwSXJUQXE0LUpXcDJaVndrcHFQa0dqaWVTNnNPOUZvbU1BWDdDT2xmRjRXeFR6X3RySU85YXBWSTY0a0t5aUdQVVVmY29ibldRb1F2WkJPQUZZM09QeWFhYWxiT2NtYms1Q2s4a0U5eW1JQjBpWHYxQ0lUYUFNcVBIYUI1dHZFNFB3Y2dQZFg4VUJQVm52Zw?oc=5)
+
+---
+
 ### [Early MRA Suggests Recanalization After Neonatal Stroke, but Cannot Confirm It](https://news.google.com/rss/articles/CBMipAFBVV95cUxOTnY1Z2huUTAyMkdEZGVabFBFWFlJTElWX2tPbEZEVndYOFdVRWFwaHZLNmhuWHBSVUVBUGllLUxNdkJoSDdUWUNURGlRbnJ2SDN3NFdKYWVUWmxlMW1lQmlaM3F2cElBSXlCNnllYkNmZi1aSnJMVEtac1gxak9xS1BqMmQxSkdmZU5MSURicmVKRUVlb0N2VGVUT04xWVByTlZWdQ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">stroke</span>
@@ -530,16 +540,6 @@ Source: [GNDiario](https://news.google.com/rss/articles/CBMibkFVX3lxTE5EOFBncWJu
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
-
----
-
-### [Combining traditional and modern medicine in the treatment of gout and stroke.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFd5ZkltSHdjcFRvNXVfQy12cXdrdHBmSWNEUmtBRTZpWWVjUlVULTdKN2dhUEpvd1NaWkJ0SkdsWGlnbnRMT2JXYkZMUlV0M1VHVDJIR3QzVUltNFR1QXlpTmNLS2xoekZIbGVkQzdTX3hYSzhkN05oM0dwSmhmeWU0ajJaY01yUWpPREtBODRtcXM?oc=5)
-
-2026-12-17 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFd5ZkltSHdjcFRvNXVfQy12cXdrdHBmSWNEUmtBRTZpWWVjUlVULTdKN2dhUEpvd1NaWkJ0SkdsWGlnbnRMT2JXYkZMUlV0M1VHVDJIR3QzVUltNFR1QXlpTmNLS2xoekZIbGVkQzdTX3hYSzhkN05oM0dwSmhmeWU0ajJaY01yUWpPREtBODRtcXM?oc=5)
 
 ---
 

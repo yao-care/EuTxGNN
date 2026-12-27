@@ -3,9 +3,9 @@ layout: default
 title: "mesothelioma (pleural mesothelioma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about mesothelioma (pleural mesothelioma). 32 articles, 3 related drugs."
+description: "Health news about mesothelioma (pleural mesothelioma). 34 articles, 3 related drugs."
 permalink: /news/pleural-mesothelioma/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # mesothelioma (pleural mesothelioma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about mesothelioma (pleural mesothelioma)?">
-<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>32 news articles</strong> and 3 related drugs.
+<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>34 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “mesothelioma” and li
 </ul>
 </div>
 
-## Related News (32)
+## Related News (34)
+
+### [Ex BT manager with mesothelioma seeks answers over Cambridge asbestos exposure - Ely Standard](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQlp1UjJRUzFnbF9sV0xDX1d4Ujh0Z05YcndDT2x6YnctSFdQeFlFaERoRDNIQzBIWGUybnEydUFCeDA0eXEyRm5jbkJCak12WFJ5SEgwTm1uMVA2VDhiZWFUODc0U19fUGFJWE9JYnY3emhCdks4SklqN2hac054VFlaekhnTTVRdXFjZEM5ZjZaOWRCOHRRNEVkd2tOenU5?oc=5)
+
+2026-12-24
+
+Source: [Ely Standard](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQlp1UjJRUzFnbF9sV0xDX1d4Ujh0Z05YcndDT2x6YnctSFdQeFlFaERoRDNIQzBIWGUybnEydUFCeDA0eXEyRm5jbkJCak12WFJ5SEgwTm1uMVA2VDhiZWFUODc0U19fUGFJWE9JYnY3emhCdks4SklqN2hac054VFlaekhnTTVRdXFjZEM5ZjZaOWRCOHRRNEVkd2tOenU5?oc=5)
+
+---
 
 ### [Indianapolis Woman Convicted of Selling Fake Asbestos Abatement Credentials - Mesothelioma Guide](https://news.google.com/rss/articles/CBMie0FVX3lxTE94Y3JMRU5ObTdBc0xDQlU5bUVzM1hTcDlGRDRNVEpzcjJ5dVQyaGRKbXRpSC0wZDY2TllTU1dmRV9LYnRfOGNJXzVHUHI2UDM5V3RNS2JSR3hsVG9hc2dTUVNlSE5zcVVHbW1KTTc4M1pvMkpyQktPQzlldw?oc=5)
 
@@ -61,6 +69,14 @@ Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQ
 2026-12-23
 
 Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlhkOHZjaEV3b0lyZ18xOGpTRWR0S3lwTVZueGN3MnU5NDVfX2RhbnF2X1ZNUmROdUNiM0RKZ1BkWmFNSmFSaHVsdVJUOFpVRUxTdkJjY1MwTlcxeWJPVTNMZWVncEI4RFpNZGwweXQwZ2JJdGhTRGt5RkdaU3JkWTNNZTU1TFVhNnN6WWNxVHg5dDQxZVA2enhvQVZObHJqXzlLNWNlZ3VFS1Y2c28zYjlwaG1qR1RiYjVJ?oc=5)
+
+---
+
+### [Pleural Mesothelioma: How Asbestos Exposure Affects the Lining of the Lungs - Out South Florida](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDl1LVpwdEdrTG93Q0lWWE4wOUp4QUlCLWQxQzloeFRLalBzN05lSktOa0F0MGlWN1NhLUNaWnFsMTNUSFlPLTJhRlNvd1JlVTkxeGt1NXlCcGw5aEJuVDJVckh5dE91akN5SjhRbGhyNzdnY0JaZ2RfZHdBY0JPeDNNaktLaU9RTFh2d0JIOHRoUWFBUndnaFhOUFE1cVU5d1NQYmY0VWFDaW45S3c?oc=5)
+
+2026-12-23
+
+Source: [Out South Florida](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDl1LVpwdEdrTG93Q0lWWE4wOUp4QUlCLWQxQzloeFRLalBzN05lSktOa0F0MGlWN1NhLUNaWnFsMTNUSFlPLTJhRlNvd1JlVTkxeGt1NXlCcGw5aEJuVDJVckh5dE91akN5SjhRbGhyNzdnY0JaZ2RfZHdBY0JPeDNNaktLaU9RTFh2d0JIOHRoUWFBUndnaFhOUFE1cVU5d1NQYmY0VWFDaW45S3c?oc=5)
 
 ---
 

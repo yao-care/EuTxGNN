@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Pertuzumab with the latest h
 <li><strong>Predicted indications (6)</strong>:<ul>
 <li>ectomesenchymoma</li>
 <li>malignant cutaneous granular cell skin tumor</li>
-<li class="indication-matched">human herpesvirus 8-related tumor<span class="indication-tag">📰 Kaposi sarcoma</span></li>
+<li>human herpesvirus 8-related tumor</li>
 <li>middle ear neuroendocrine tumor</li>
 <li>prostatic urethra urothelial carcinoma</li>
 <li>kidney pelvis sarcomatoid transitional cell carcinoma</li>
@@ -107,6 +107,16 @@ Source: [Newark Advertiser](https://news.google.com/rss/articles/CBMiogFBVV95cUx
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxPWGt6YTN1TmhGdGF3YTZZZHJRT3NRZ0t2WFZ1dElXYnNDdlVMUnJuNnBfUU9QN3U4bThPVEpVb2RkSWw1bmZJRDY3elVhaEdDZVBfSWR0cGhHc1NwMXhCRXZMZldzYXduQWoxUWxmdGdjN0tLUzBiVWpLR09iT0dDNzI2azlySnB2S3N5MzhRVlRWSE9sa3hJZ29DVjNraHdfSzRpdUdEalJ2ZEh3ZmQ5RVR5YmttcmJQYkNFemlOSQ?oc=5)
+
+---
+
+### [Breast Cancer Pill Palbociclib Slowed Spread of Triple-Negative Tumors in Mice, Pointing to a Possible Weak Spot](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTGhVTjAwRzBOQXdpRkUyZEpHcUJDRnZjMjh0dE4wVUxtSGZmODRFbXRwSW9Sc1VFTDZuRE5QZUxrNWxlTzNBUlNhYWhpbC1JZ0FrN3IxT1l0bFBwdUhzMVFaYWRZMEpNREY3d0ZhRmV6dE5hT25BTV9nSTM0Z3BLcmFfNTg4SVVnb0I2RUVTc0dtaUE5bEsxNHZCWndNU29IM0RvVE42YlhaYXVEQWZ1bWZHQ1J3MnAzM2pGMmpHMDloWWRBWEtGVjVKSXk2R1IyRVdR?oc=5)
+
+2026-12-26 <span class="news-drug-tag">Palbociclib</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTGhVTjAwRzBOQXdpRkUyZEpHcUJDRnZjMjh0dE4wVUxtSGZmODRFbXRwSW9Sc1VFTDZuRE5QZUxrNWxlTzNBUlNhYWhpbC1JZ0FrN3IxT1l0bFBwdUhzMVFaYWRZMEpNREY3d0ZhRmV6dE5hT25BTV9nSTM0Z3BLcmFfNTg4SVVnb0I2RUVTc0dtaUE5bEsxNHZCWndNU29IM0RvVE42YlhaYXVEQWZ1bWZHQ1J3MnAzM2pGMmpHMDloWWRBWEtGVjVKSXk2R1IyRVdR?oc=5)
 
 ---
 
@@ -247,6 +257,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQV
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxOeGR0eHlkODZpQVpHNDR6Yklic245QmVqeExjcmEzdF9XMUZSTDBKQzNSNVBjQWZFakRuZ0l4N091emdYVEQ3SG5oMGxUcHVhUUFnTFNUN2NsMURXTFVtcGl5Ul9CMW9wVHZkRm9lVUFkYU1nRmF3bUZHTjFyeDFBbzdTT1lYd1k0TTcwdzZDbVhxM05kS3duNy1IRG96MDJXQmhCRG9JZw?oc=5)
+
+---
+
+### [GLP-1s and Breast Cancer: What Does the Research Say? - Breast Cancer.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WNGtkLV92LTdaZHUyemF6TFNpN2diUHZLUUpvanB2R1RyLWdBX1A2RVY1Y2Z6c3N5NW5kcGdZdmdKSThhcnFnanBaQ2xXdHRYb3hCOXIwNDR3SnN6M1FKUGlmSm1qdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WNGtkLV92LTdaZHUyemF6TFNpN2diUHZLUUpvanB2R1RyLWdBX1A2RVY1Y2Z6c3N5NW5kcGdZdmdKSThhcnFnanBaQ2xXdHRYb3hCOXIwNDR3SnN6M1FKUGlmSm1qdw?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [APS Journals](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0bXRy
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [Cure Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSnktd25RamNhYXVhUW1xTGpDdzhsclNLVF8xSGFGdjQyNE9GcHVVT3NCdlNqcEZaXzlpc05GVnBDTjJyS2ttbGZxa00wMWpXUWFpYVAtdDd0YWlSUnJqZHM5Vl96b3pxV3lwZ2VIak9uWEFsU3VmQ194NEpQTEtoMV9RR09Bdk5oVEI2d1RDNDJCUUJuTEE?oc=5)
-
----
-
-### [Airway-Threatening Multifocal Kaposi Sarcoma of the Tonsil, Epiglottis, and Supraglottis as the First Presentation of Undiagnosed HIV Infection: A Case Report](https://news.google.com/rss/articles/CBMinwJBVV95cUxQeW16dmJIMzBzME9obTl6WVNaVFBFWTkzemNZYjh1YjdPRDZNX3FzSTdVYWpQUWwxX1kxdFppUmVnbDV0MThDZjljVnk3bU1WdFNaMms1ampsUG13SjVzY0E5X0RINW1nVXlSUWM2Wm5JVmZEYWprdjlxdnhEdWs2dGYybmZOY3hGZlJ6dDd5RUx4VTdmdjlCMklzczlGNEEtUDgtNkRRRHkzNlpaNnhJQnphckRCdTBuNHZFeFk2T21acnRibUlvUTE3WUFJVF96X04tZm50NXEyWTlscTZyR0tHdi14czdSeUt2b09qSlRISUE0MklpWEg3aGJlcXl4TmNxR3U1QXVWMUJBaGRucmtqTWVCb3NaaFNsMG1zOA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">Kaposi sarcoma</span>
-
-<span class="news-basis">Link: “Kaposi sarcoma” → predicted indication “human herpesvirus 8-related tumor” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQeW16dmJIMzBzME9obTl6WVNaVFBFWTkzemNZYjh1YjdPRDZNX3FzSTdVYWpQUWwxX1kxdFppUmVnbDV0MThDZjljVnk3bU1WdFNaMms1ampsUG13SjVzY0E5X0RINW1nVXlSUWM2Wm5JVmZEYWprdjlxdnhEdWs2dGYybmZOY3hGZlJ6dDd5RUx4VTdmdjlCMklzczlGNEEtUDgtNkRRRHkzNlpaNnhJQnphckRCdTBuNHZFeFk2T21acnRibUlvUTE3WUFJVF96X04tZm50NXEyWTlscTZyR0tHdi14czdSeUt2b09qSlRISUE0MklpWEg3aGJlcXl4TmNxR3U1QXVWMUJBaGRucmtqTWVCb3NaaFNsMG1zOA?oc=5)
-
----
-
-### [GPR89 emerges as potential new target in breast cancer - BioWorld News](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaW1OX2Job1R0TGZIdWI0c2xaazBvd1dlUDFDREw3eWs3LVB6d0dkV0sxVXpGSWZsazFHY1ZGVVJHMk1MYzJGZ2FhLXNlN0lJNkpBV2V4Ry0wR1RXR016SV96bTRydHV3aHFFYlNyUXBJMkhwSjJycUN4VXlISDRJVXROaGdvNVRnVkEzUlp2QVhiUE5HOC1LM1lhQQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [BioWorld News](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaW1OX2Job1R0TGZIdWI0c2xaazBvd1dlUDFDREw3eWs3LVB6d0dkV0sxVXpGSWZsazFHY1ZGVVJHMk1MYzJGZ2FhLXNlN0lJNkpBV2V4Ry0wR1RXR016SV96bTRydHV3aHFFYlNyUXBJMkhwSjJycUN4VXlISDRJVXROaGdvNVRnVkEzUlp2QVhiUE5HOC1LM1lhQQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pibrentasvir. 10 predicted indications."
 permalink: /news/pibrentasvir/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Pibrentasvir News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Pibrentasvir with the latest
 
 ## Related News (50)
 
+### [OMS, de la hepatitis a la malaria, muchos países eliminaron enfermedades - ANSA Latina](https://news.google.com/rss/articles/CBMiigJBVV95cUxOTHN5OXhkaGJycnBhZjVrcHNKcktIcERFelJ1Tm5RaGNsSG1yWUVSS0dFUnhmMmd4Z0hocmZjZ1F5RW9TRWQ5TjlCQlduaWFibG4xM1A0cllDZldVbDdrT3lSdEVVTzFybjdyU0kwM2hLSElISUpmckFiVzMzamFUZnp3elgwSmxGOWI0TXNCcC1ET1Z1Z1Ffb0E2RDNEMG4tcV9GX1BXQmx2MV9zaWVDdnNSU3VVaEJrbnN3TTBKdEl2Zk5FZTBpbk83M1lvWEhzd2kxVmZfQ1B3d0Q2UVRObWZXdUJlbHo2akUzdFBZZmpLUEhOcHNGZDJLOWQ1cEJKOUtFaEJQdXVEUdIBjwJBVV95cUxQX09IZFlLXzRRUlltZFU3Y1J3ZExWSVNSRXVIZTV1eklPa3J3UWc4Y3kzWVYtRW4waEFqY0JySFNRb1pCMzBFVlhLOEVqS2p4UElTM3JUMnNMdXJienRHZld6LTRVQnQ2RENiR3lCb2xfTTBLdUlyQVVnWHlXbC1aZk1HTDdCbUpBaENQdzdDVGt3ZnIyMHFhWkIwUF9ROTQ3SVpEemUxLVZha05uM3k4Znh2Q2dJLU81STJwVXFndjFMYmdQS2hEbmp4Q1RULXFueEhBRnRLZmNlRF8yMnlxdmx4QlNJYkhWdTdpRWZfM3NRTk5TbS16c1psS19EeW5maTV1azVGU2wwb2hRRjdR?oc=5)
+
+2026-12-27 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [ANSA Latina](https://news.google.com/rss/articles/CBMiigJBVV95cUxOTHN5OXhkaGJycnBhZjVrcHNKcktIcERFelJ1Tm5RaGNsSG1yWUVSS0dFUnhmMmd4Z0hocmZjZ1F5RW9TRWQ5TjlCQlduaWFibG4xM1A0cllDZldVbDdrT3lSdEVVTzFybjdyU0kwM2hLSElISUpmckFiVzMzamFUZnp3elgwSmxGOWI0TXNCcC1ET1Z1Z1Ffb0E2RDNEMG4tcV9GX1BXQmx2MV9zaWVDdnNSU3VVaEJrbnN3TTBKdEl2Zk5FZTBpbk83M1lvWEhzd2kxVmZfQ1B3d0Q2UVRObWZXdUJlbHo2akUzdFBZZmpLUEhOcHNGZDJLOWQ1cEJKOUtFaEJQdXVEUdIBjwJBVV95cUxQX09IZFlLXzRRUlltZFU3Y1J3ZExWSVNSRXVIZTV1eklPa3J3UWc4Y3kzWVYtRW4waEFqY0JySFNRb1pCMzBFVlhLOEVqS2p4UElTM3JUMnNMdXJienRHZld6LTRVQnQ2RENiR3lCb2xfTTBLdUlyQVVnWHlXbC1aZk1HTDdCbUpBaENQdzdDVGt3ZnIyMHFhWkIwUF9ROTQ3SVpEemUxLVZha05uM3k4Znh2Q2dJLU81STJwVXFndjFMYmdQS2hEbmp4Q1RULXFueEhBRnRLZmNlRF8yMnlxdmx4QlNJYkhWdTdpRWZfM3NRTk5TbS16c1psS19EeW5maTV1azVGU2wwb2hRRjdR?oc=5)
+
+---
+
 ### [Chinese Medical Undergraduates Show Gaps in Hepatitis B Knowledge and Prevention](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQzFhd3J3aEZQRFN5Y09xaDJNT2UzeXZKQU56bWxWdndmMTNpSzRkRkU5RUY0TXpHdkNsR2Q5M3hkSXJKTFdxV2lkNlZXcUF6ZjQ4N2NDbUFCOGhUa3BPU3MwS1g5OUxpNndKMWVyNlFwUjYyT0FlWlBtenJKVVZ1SXhNYXE2bTZLSVZheXQzVDQxNXFYRmtKeDlCM2M2czVJRTdvaDRoOTI?oc=5)
 
 2026-12-26 <span class="news-indication-tag">hepatitis</span>
@@ -61,6 +71,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [The Borgen Project](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QcTdDNkloa2FNYTd3aTA3Z2pPanhVbENJSURWX28tc2ZPbnd3emhQbGVpVVVkRE0wMDk0VnVZN1Zqd3hXQUdfZWg3RDJwMXljeXVn?oc=5)
+
+---
+
+### [I 12 motivi per essere ottimisti sulla salute globale nel 2026 - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMingFBVV95cUxPOFBaTjZCYkh5SGF6WndjTmltd3h4ZHpxT0J2alhCbjJtTElLaHQ1YzVKSUtKWjA1MDZRQzJzZm92MDgyX1lpX0lWOE9sN3pybDg1OGo0VmpkdFhDejk3a0ZTdHBLZFR2TEt2X0hXV2M3c0hoMWlhYWxVcWVEbFhMWF9QQXh6YlVsQVczaGNORW5rTzJkSnJoNXptVWpTQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">epatite</span>
+
+<span class="news-basis">Link: “epatite” → original (approved) indication</span>
+
+Source: [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMingFBVV95cUxPOFBaTjZCYkh5SGF6WndjTmltd3h4ZHpxT0J2alhCbjJtTElLaHQ1YzVKSUtKWjA1MDZRQzJzZm92MDgyX1lpX0lWOE9sN3pybDg1OGo0VmpkdFhDejk3a0ZTdHBLZFR2TEt2X0hXV2M3c0hoMWlhYWxVcWVEbFhMWF9QQXh6YlVsQVczaGNORW5rTzJkSnJoNXptVWpTQQ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [SRHE Blog](https://news.google.com/rss/articles/CBMimgFBVV95cUxNamEyOUh
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMy1RMGJiaktKajhDcDFUV2JvQXM3TlA0c1hnUUtfZThvNG9yRndqMEVYR3lrNHVSV2FYdjVidkQxcGNVV1NXWHM3SFVteUd6VUtMMWl1aVBob3dudC0takVRMHJ0aGo0NE1hb1lrbVk5cXFCMGdlZkljX2JFNFpzOFBJZURmT29CWGtxNHd0Q3drOXhjcFNWb3ZnVUpaeUtJZXI2WkhjNHRTQmgyOWQxNzJId0ZFQW1RUkVKX0UyemFkVHJRX2c?oc=5)
-
----
-
-### [Gyre (GYRE) Wins China Approval For Conpray In Hepatitis B-Related Liver Fibrosis](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRkNlSXNiaFBURmZOOS1PSWstM054ZDlxR2dqNl85WHhwSi10RURCOWdIUW04YUdJc0JSNDdKSUpvekVOTDgzczdfZ1BiaU1xTDFFaHNBcDJFX0ZvaHQ4NDRQdzYyeFEyUmxmRzBpOHA5NWhtMzBFXzlqcFpUdGtKTTJST010WGNxWHk3Mzc3alp0TTk5TnFwNnhfNmxLZGxlNHdBRENWcw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Nasdaq](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRkNlSXNiaFBURmZOOS1PSWstM054ZDlxR2dqNl85WHhwSi10RURCOWdIUW04YUdJc0JSNDdKSUpvekVOTDgzczdfZ1BiaU1xTDFFaHNBcDJFX0ZvaHQ4NDRQdzYyeFEyUmxmRzBpOHA5NWhtMzBFXzlqcFpUdGtKTTJST010WGNxWHk3Mzc3alp0TTk5TnFwNnhfNmxLZGxlNHdBRENWcw?oc=5)
-
----
-
-### [Abbott Launches Next-Generation Alinity Anti-HCV Assay to Enable Early Detection of Hepatitis C Antibodies - The Week](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVEh6RUtKMTcxSG5jbDU1c1REUDYzMi1zLWMxc2RUem0zTFRmckc0ZGNvWmhaczFmQTNLZU1SNm5DbU5vSEZ2TzNITnlSOEM2WS1FenZxTlhEeHJJWWlQSmllRVhoelA2WUZYTlk2VXhaeFlaNWQtdVp1OXlObkRWblBUQzRkdzVGLWpueTJ5VXdfY0hwNlk5TkFMdDBodGhXOGl4ZXpvZ3pZQ0p1ekJsSWFKNkhibTVyRzdKT3dFdEVoQkFHSjhNQVB2SEk2cU4tOVhUSDN3dW9rTUladV9qeGM3UEhaV2dDS09XcHNRQVRRNkRZZ3dhY3Ayc9IBgAJBVV95cUxQQnVnTHRTdzhJVmNnUm5abS1LQ1lZWVN6UlNUUDRJbGpkVzBmWURIdktydDRSWnpUUHRiQndoMnN4bFFIRV8yc3Ixc1hOWUpIQzBrTi15bGFTdWo0RG1sYzFwaTRmYXloS2FYeXhScXVsSnJGTFFDZFJTS2FoYVVKRGlydUt5WjE5X2tuVHRMNDZKUnJTY0FzMW5IU2t6cGU1ZlV5Z2VhTklXdGZDM1ZwbzBmS3RDUF9ZTkVIVU13OU40eFIwT1ItYWwxWHQ5NFN2ZERGMDBwTEI0a01HRjNoMFZYUnUzWm5ITGNwT2hTbGttOFFrSXZTLVotTXJER2ZS?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [The Week](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVEh6RUtKMTcxSG5jbDU1c1REUDYzMi1zLWMxc2RUem0zTFRmckc0ZGNvWmhaczFmQTNLZU1SNm5DbU5vSEZ2TzNITnlSOEM2WS1FenZxTlhEeHJJWWlQSmllRVhoelA2WUZYTlk2VXhaeFlaNWQtdVp1OXlObkRWblBUQzRkdzVGLWpueTJ5VXdfY0hwNlk5TkFMdDBodGhXOGl4ZXpvZ3pZQ0p1ekJsSWFKNkhibTVyRzdKT3dFdEVoQkFHSjhNQVB2SEk2cU4tOVhUSDN3dW9rTUladV9qeGM3UEhaV2dDS09XcHNRQVRRNkRZZ3dhY3Ayc9IBgAJBVV95cUxQQnVnTHRTdzhJVmNnUm5abS1LQ1lZWVN6UlNUUDRJbGpkVzBmWURIdktydDRSWnpUUHRiQndoMnN4bFFIRV8yc3Ixc1hOWUpIQzBrTi15bGFTdWo0RG1sYzFwaTRmYXloS2FYeXhScXVsSnJGTFFDZFJTS2FoYVVKRGlydUt5WjE5X2tuVHRMNDZKUnJTY0FzMW5IU2t6cGU1ZlV5Z2VhTklXdGZDM1ZwbzBmS3RDUF9ZTkVIVU13OU40eFIwT1ItYWwxWHQ5NFN2ZERGMDBwTEI0a01HRjNoMFZYUnUzWm5ITGNwT2hTbGttOFFrSXZTLVotTXJER2ZS?oc=5)
 
 ---
 

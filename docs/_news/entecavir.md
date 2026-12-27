@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Entecavir. 9 predicted indications."
 permalink: /news/entecavir/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Entecavir News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Entecavir with the latest he
 
 ## Related News (50)
 
+### [OMS, de la hepatitis a la malaria, muchos países eliminaron enfermedades - ANSA Latina](https://news.google.com/rss/articles/CBMiigJBVV95cUxOTHN5OXhkaGJycnBhZjVrcHNKcktIcERFelJ1Tm5RaGNsSG1yWUVSS0dFUnhmMmd4Z0hocmZjZ1F5RW9TRWQ5TjlCQlduaWFibG4xM1A0cllDZldVbDdrT3lSdEVVTzFybjdyU0kwM2hLSElISUpmckFiVzMzamFUZnp3elgwSmxGOWI0TXNCcC1ET1Z1Z1Ffb0E2RDNEMG4tcV9GX1BXQmx2MV9zaWVDdnNSU3VVaEJrbnN3TTBKdEl2Zk5FZTBpbk83M1lvWEhzd2kxVmZfQ1B3d0Q2UVRObWZXdUJlbHo2akUzdFBZZmpLUEhOcHNGZDJLOWQ1cEJKOUtFaEJQdXVEUdIBjwJBVV95cUxQX09IZFlLXzRRUlltZFU3Y1J3ZExWSVNSRXVIZTV1eklPa3J3UWc4Y3kzWVYtRW4waEFqY0JySFNRb1pCMzBFVlhLOEVqS2p4UElTM3JUMnNMdXJienRHZld6LTRVQnQ2RENiR3lCb2xfTTBLdUlyQVVnWHlXbC1aZk1HTDdCbUpBaENQdzdDVGt3ZnIyMHFhWkIwUF9ROTQ3SVpEemUxLVZha05uM3k4Znh2Q2dJLU81STJwVXFndjFMYmdQS2hEbmp4Q1RULXFueEhBRnRLZmNlRF8yMnlxdmx4QlNJYkhWdTdpRWZfM3NRTk5TbS16c1psS19EeW5maTV1azVGU2wwb2hRRjdR?oc=5)
+
+2026-12-27 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [ANSA Latina](https://news.google.com/rss/articles/CBMiigJBVV95cUxOTHN5OXhkaGJycnBhZjVrcHNKcktIcERFelJ1Tm5RaGNsSG1yWUVSS0dFUnhmMmd4Z0hocmZjZ1F5RW9TRWQ5TjlCQlduaWFibG4xM1A0cllDZldVbDdrT3lSdEVVTzFybjdyU0kwM2hLSElISUpmckFiVzMzamFUZnp3elgwSmxGOWI0TXNCcC1ET1Z1Z1Ffb0E2RDNEMG4tcV9GX1BXQmx2MV9zaWVDdnNSU3VVaEJrbnN3TTBKdEl2Zk5FZTBpbk83M1lvWEhzd2kxVmZfQ1B3d0Q2UVRObWZXdUJlbHo2akUzdFBZZmpLUEhOcHNGZDJLOWQ1cEJKOUtFaEJQdXVEUdIBjwJBVV95cUxQX09IZFlLXzRRUlltZFU3Y1J3ZExWSVNSRXVIZTV1eklPa3J3UWc4Y3kzWVYtRW4waEFqY0JySFNRb1pCMzBFVlhLOEVqS2p4UElTM3JUMnNMdXJienRHZld6LTRVQnQ2RENiR3lCb2xfTTBLdUlyQVVnWHlXbC1aZk1HTDdCbUpBaENQdzdDVGt3ZnIyMHFhWkIwUF9ROTQ3SVpEemUxLVZha05uM3k4Znh2Q2dJLU81STJwVXFndjFMYmdQS2hEbmp4Q1RULXFueEhBRnRLZmNlRF8yMnlxdmx4QlNJYkhWdTdpRWZfM3NRTk5TbS16c1psS19EeW5maTV1azVGU2wwb2hRRjdR?oc=5)
+
+---
+
 ### [Chinese Medical Undergraduates Show Gaps in Hepatitis B Knowledge and Prevention](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQzFhd3J3aEZQRFN5Y09xaDJNT2UzeXZKQU56bWxWdndmMTNpSzRkRkU5RUY0TXpHdkNsR2Q5M3hkSXJKTFdxV2lkNlZXcUF6ZjQ4N2NDbUFCOGhUa3BPU3MwS1g5OUxpNndKMWVyNlFwUjYyT0FlWlBtenJKVVZ1SXhNYXE2bTZLSVZheXQzVDQxNXFYRmtKeDlCM2M2czVJRTdvaDRoOTI?oc=5)
 
 2026-12-26 <span class="news-indication-tag">hepatitis</span>
@@ -60,6 +70,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [The Borgen Project](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QcTdDNkloa2FNYTd3aTA3Z2pPanhVbENJSURWX28tc2ZPbnd3emhQbGVpVVVkRE0wMDk0VnVZN1Zqd3hXQUdfZWg3RDJwMXljeXVn?oc=5)
+
+---
+
+### [I 12 motivi per essere ottimisti sulla salute globale nel 2026 - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMingFBVV95cUxPOFBaTjZCYkh5SGF6WndjTmltd3h4ZHpxT0J2alhCbjJtTElLaHQ1YzVKSUtKWjA1MDZRQzJzZm92MDgyX1lpX0lWOE9sN3pybDg1OGo0VmpkdFhDejk3a0ZTdHBLZFR2TEt2X0hXV2M3c0hoMWlhYWxVcWVEbFhMWF9QQXh6YlVsQVczaGNORW5rTzJkSnJoNXptVWpTQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">epatite</span>
+
+<span class="news-basis">Link: “epatite” → original (approved) indication</span>
+
+Source: [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMingFBVV95cUxPOFBaTjZCYkh5SGF6WndjTmltd3h4ZHpxT0J2alhCbjJtTElLaHQ1YzVKSUtKWjA1MDZRQzJzZm92MDgyX1lpX0lWOE9sN3pybDg1OGo0VmpkdFhDejk3a0ZTdHBLZFR2TEt2X0hXV2M3c0hoMWlhYWxVcWVEbFhMWF9QQXh6YlVsQVczaGNORW5rTzJkSnJoNXptVWpTQQ?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Nasdaq](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRkNlSXNiaF
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [The Week](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVEh6RUtKMTcxSG5jbDU1c1REUDYzMi1zLWMxc2RUem0zTFRmckc0ZGNvWmhaczFmQTNLZU1SNm5DbU5vSEZ2TzNITnlSOEM2WS1FenZxTlhEeHJJWWlQSmllRVhoelA2WUZYTlk2VXhaeFlaNWQtdVp1OXlObkRWblBUQzRkdzVGLWpueTJ5VXdfY0hwNlk5TkFMdDBodGhXOGl4ZXpvZ3pZQ0p1ekJsSWFKNkhibTVyRzdKT3dFdEVoQkFHSjhNQVB2SEk2cU4tOVhUSDN3dW9rTUladV9qeGM3UEhaV2dDS09XcHNRQVRRNkRZZ3dhY3Ayc9IBgAJBVV95cUxQQnVnTHRTdzhJVmNnUm5abS1LQ1lZWVN6UlNUUDRJbGpkVzBmWURIdktydDRSWnpUUHRiQndoMnN4bFFIRV8yc3Ixc1hOWUpIQzBrTi15bGFTdWo0RG1sYzFwaTRmYXloS2FYeXhScXVsSnJGTFFDZFJTS2FoYVVKRGlydUt5WjE5X2tuVHRMNDZKUnJTY0FzMW5IU2t6cGU1ZlV5Z2VhTklXdGZDM1ZwbzBmS3RDUF9ZTkVIVU13OU40eFIwT1ItYWwxWHQ5NFN2ZERGMDBwTEI0a01HRjNoMFZYUnUzWm5ITGNwT2hTbGttOFFrSXZTLVotTXJER2ZS?oc=5)
-
----
-
-### [GNI Group Announces China Approval of CONPRAY for Hepatitis B Liver Fibrosis](https://news.google.com/rss/articles/CBMihAJBVV95cUxOLVcySExYVDBfb1J5SVJUT0RRalBuWlFDM0tvU01kQlUxTDNUVVYtWURyVFhyMGY1TnpIdGs0WFREbEtZdnVKTWpGdGMtR1Z3cWtGSEFad0NrcFpwbUdlNms2cXJoZHVXaEszVlZMczFzeWJ5cnBNdXVLYUQ4aXM2bUo5UnVPb3pkRTBFazg2M0RjcHZZLVJSWWRwOUgta1Z1eHZYSzl3ZlRpV0ZvYzh4ZHllSXpwQi15bEhRenVyUVVJZUo5TmU2dEdKQTNoLXpoenN3ekVneVRFRmVhbFZ5b2ctbGpKVHd5YktCYlVyU20zSkY5X2g2NUlLN3NHNGgwM0Y5dg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [TipRanks](https://news.google.com/rss/articles/CBMihAJBVV95cUxOLVcySExYVDBfb1J5SVJUT0RRalBuWlFDM0tvU01kQlUxTDNUVVYtWURyVFhyMGY1TnpIdGs0WFREbEtZdnVKTWpGdGMtR1Z3cWtGSEFad0NrcFpwbUdlNms2cXJoZHVXaEszVlZMczFzeWJ5cnBNdXVLYUQ4aXM2bUo5UnVPb3pkRTBFazg2M0RjcHZZLVJSWWRwOUgta1Z1eHZYSzl3ZlRpV0ZvYzh4ZHllSXpwQi15bEhRenVyUVVJZUo5TmU2dEdKQTNoLXpoenN3ekVneVRFRmVhbFZ5b2ctbGpKVHd5YktCYlVyU20zSkY5X2g2NUlLN3NHNGgwM0Y5dg?oc=5)
-
----
-
-### [„Die Bekämpfung von AIDS beginnt mit dem Zugang zu Medikamenten.“](https://news.google.com/rss/articles/CBMid0FVX3lxTE16MER2aVhJY1hJN3hpMm42Z2xwMC02WWJYXzlEOU5kaFI4alIzZEFtN1U2OFJJY2pQZVdWbkxQVzNsN1RlM1RBaUk2N002V243NXJUMU9mcDFaRFBibUgwTndNNTN2Zi16TnlxdXdLNUZaS2V1OERZ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE16MER2aVhJY1hJN3hpMm42Z2xwMC02WWJYXzlEOU5kaFI4alIzZEFtN1U2OFJJY2pQZVdWbkxQVzNsN1RlM1RBaUk2N002V243NXJUMU9mcDFaRFBibUgwTndNNTN2Zi16TnlxdXdLNUZaS2V1OERZ?oc=5)
 
 ---
 

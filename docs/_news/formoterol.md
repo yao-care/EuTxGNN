@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Formoterol. 2 predicted indications."
 permalink: /news/formoterol/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Formoterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Formoterol?">
-<strong>Formoterol</strong> currently has <strong>27 news articles</strong>, with 2 predicted indications.
+<strong>Formoterol</strong> currently has <strong>28 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Formoterol with the latest h
 <p><a href="{{ '/drugs/formoterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
 
 ### [Los neumólogos alertan: los cambios de domicilio y el humo en Navidad disparan las crisis de asma y EPOC - KISS FM](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa1ZOR0o3MGQxT2F0cE5mZ3lTX0QxZHNkXzY5dUJVdkt1b1MzRS1wZWVIS1dXNDRVcnJFSWxRZWcyR3BCU092eVd3enYtUjZJZk5ET0RjYTRfYWhVUng4VW96M2xoWm9lemF0bHo5dnJFU2pPM2lReUNXSFYtQWpGZGt5QkpFd0l2akNaSzFZVVFXVlRCSExaZ0dnMzNPdGFaTHRJaUZTQXEtTDJHVWQ5NGxSTGM4TkFjbGp1aHJRdl91ckNOT1lTWWx3Vkl0aENaQmtZ?oc=5)
 
@@ -53,6 +53,16 @@ Source: [KISS FM](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa1ZOR0o3M
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMimgFBVV95cUxOenY3SHZZZ2VHbkhYQnhMR3N0blB0eG44dDVxM2Y4LURDdjVaTFNGNHg4YklkeXk4QldLQ2Nyak10elVZUFZGQks2a3M4d3g4ZkFTY3UwVlVLRnlFLTNsZDkxTXRVRjlkQmdGY2Z3QzhWRnlkTTc5ZEdaZjNmTlNsdnNOTG1veXFkVWNWdkpNMWtXZE0wWFhQRDdR?oc=5)
+
+---
+
+### [Los neumólogos alertan de que los cambios de domicilio y la exposición a humos en Navidad agudizan el asma](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUxrTFhMalpnRUpSelg4MHBGWF9VdGlpV2R0bU5kOTc2cU1sS3hkbVJ1ejBoVVNueTFBS0xzYVVJdFJDU2lMbkpaNXJib3M5NmFBNW1UMWdzdmstT0lqYXZTMDU4MzhTM0pIMGEwY2pqUXFMN0VTXzljRDdJaUc1Q3dzejdoNGV5c3NiRlZYMW9GaS1ZS18xOFlnZi1RdWJmSnhhdTZ2Y25vSmEwa1lMMkhaSGdhLXFNb01fX1Jn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">asma</span>
+
+<span class="news-basis">Link: “asma” → original (approved) indication</span>
+
+Source: [Servimedia](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUxrTFhMalpnRUpSelg4MHBGWF9VdGlpV2R0bU5kOTc2cU1sS3hkbVJ1ejBoVVNueTFBS0xzYVVJdFJDU2lMbkpaNXJib3M5NmFBNW1UMWdzdmstT0lqYXZTMDU4MzhTM0pIMGEwY2pqUXFMN0VTXzljRDdJaUc1Q3dzejdoNGV5c3NiRlZYMW9GaS1ZS18xOFlnZi1RdWJmSnhhdTZ2Y25vSmEwa1lMMkhaSGdhLXFNb01fX1Jn?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "mantle cell lymphoma News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about mantle cell lymphoma. 14 articles, 3 related drugs."
+description: "Health news about mantle cell lymphoma. 16 articles, 3 related drugs."
 permalink: /news/mantle-cell-lymphoma/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # mantle cell lymphoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about mantle cell lymphoma?">
-<strong>mantle cell lymphoma</strong> currently has <strong>14 news articles</strong> and 3 related drugs.
+<strong>mantle cell lymphoma</strong> currently has <strong>16 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,29 @@ This page brings together the latest health news about “mantle cell lymphoma�
 </ul>
 </div>
 
-## Related News (14)
+## Related News (16)
+
+### [Study links chemotherapy plus radiation to longer survival in early mantle cell lymphoma—but cannot prove radiation caused the benefit - Medical Daily](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnVuUUVNN2pRbmtyRWx1clRTU3E1enF3dHFGemhfQWx0VEF0S3pGQjRWa2o5ekl3WXBiTnk4RFdjYUpQelN0NjhmV2NLMmlzcF9rVG1IQ2RSejRabWN3VXlfa21ZMktubXljSUhkRmJ0Nlg5ZUtBcWgyNWNmLUE5cDVxZFpWb1c1bVhqbVRlTFc4WlFDYm9pT3J3?oc=5)
+
+2026-12-26
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnVuUUVNN2pRbmtyRWx1clRTU3E1enF3dHFGemhfQWx0VEF0S3pGQjRWa2o5ekl3WXBiTnk4RFdjYUpQelN0NjhmV2NLMmlzcF9rVG1IQ2RSejRabWN3VXlfa21ZMktubXljSUhkRmJ0Nlg5ZUtBcWgyNWNmLUE5cDVxZFpWb1c1bVhqbVRlTFc4WlFDYm9pT3J3?oc=5)
+
+---
 
 ### [Mantle Cell Lymphoma Market to Reach USD 4.53 Billion by 2035 as](https://news.google.com/rss/articles/CBMiogFBVV95cUxPUmlXMThDYzVWYlJFNXZkNGs2aFZTUTUzX0xWbGI4c1EzQklUSlFIdXdSVjFBcVVqcmVRelotaHZuR1Y3ODB5ck9KV3l5c2plc1Z0cF9PdkwzNUE0bjBwZXc3QXFVQnlxRDUySVRjc2F5OGdmNnNRYTl4YjdJZTY3X01KcHdJUk5hdzduUGtKei01eWZZZGtOUm94QmlQT21xeUE?oc=5)
 
 2026-12-23
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxPUmlXMThDYzVWYlJFNXZkNGs2aFZTUTUzX0xWbGI4c1EzQklUSlFIdXdSVjFBcVVqcmVRelotaHZuR1Y3ODB5ck9KV3l5c2plc1Z0cF9PdkwzNUE0bjBwZXc3QXFVQnlxRDUySVRjc2F5OGdmNnNRYTl4YjdJZTY3X01KcHdJUk5hdzduUGtKei01eWZZZGtOUm94QmlQT21xeUE?oc=5)
+
+---
+
+### [From Mantle Cell Lymphoma to Half-Marathon Finisher - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiswFBVV95cUxONWFTSG9wZ3JCc0tPU2VGcFkzTGRCUnJycDd4Y19QWTUwS1JoZzJRclpqbmh6RDV4bE91eGVKUjhnZEpQWjM0OWZ2TXJwNm5fWDdJMGZYcFJ0blpqcDRfdldzcVo0NTREVFpoV0pDOGl4VjRzWlFJQzRzczc2VGhZT1pRNG9iQ3NuakdEU3JBWkVjOEpqMVZTMjJVLWZBa0k0c000OTZIOW5HS1VYMjYwb0xaVQ?oc=5)
+
+2026-12-23
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiswFBVV95cUxONWFTSG9wZ3JCc0tPU2VGcFkzTGRCUnJycDd4Y19QWTUwS1JoZzJRclpqbmh6RDV4bE91eGVKUjhnZEpQWjM0OWZ2TXJwNm5fWDdJMGZYcFJ0blpqcDRfdldzcVo0NTREVFpoV0pDOGl4VjRzWlFJQzRzczc2VGhZT1pRNG9iQ3NuakdEU3JBWkVjOEpqMVZTMjJVLWZBa0k0c000OTZIOW5HS1VYMjYwb0xaVQ?oc=5)
 
 ---
 

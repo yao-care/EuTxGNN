@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pemetrexed. 3 predicted indications."
 permalink: /news/pemetrexed/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Pemetrexed News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Pemetrexed?">
-<strong>Pemetrexed</strong> currently has <strong>32 news articles</strong>, with 3 predicted indications.
+<strong>Pemetrexed</strong> currently has <strong>34 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Pemetrexed with the latest h
 <p><a href="{{ '/drugs/pemetrexed/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (34)
+
+### [Ex BT manager with mesothelioma seeks answers over Cambridge asbestos exposure - Ely Standard](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQlp1UjJRUzFnbF9sV0xDX1d4Ujh0Z05YcndDT2x6YnctSFdQeFlFaERoRDNIQzBIWGUybnEydUFCeDA0eXEyRm5jbkJCak12WFJ5SEgwTm1uMVA2VDhiZWFUODc0U19fUGFJWE9JYnY3emhCdks4SklqN2hac054VFlaekhnTTVRdXFjZEM5ZjZaOWRCOHRRNEVkd2tOenU5?oc=5)
+
+2026-12-24 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → original (approved) indication</span>
+
+Source: [Ely Standard](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQlp1UjJRUzFnbF9sV0xDX1d4Ujh0Z05YcndDT2x6YnctSFdQeFlFaERoRDNIQzBIWGUybnEydUFCeDA0eXEyRm5jbkJCak12WFJ5SEgwTm1uMVA2VDhiZWFUODc0U19fUGFJWE9JYnY3emhCdks4SklqN2hac054VFlaekhnTTVRdXFjZEM5ZjZaOWRCOHRRNEVkd2tOenU5?oc=5)
+
+---
 
 ### [Indianapolis Woman Convicted of Selling Fake Asbestos Abatement Credentials - Mesothelioma Guide](https://news.google.com/rss/articles/CBMie0FVX3lxTE94Y3JMRU5ObTdBc0xDQlU5bUVzM1hTcDlGRDRNVEpzcjJ5dVQyaGRKbXRpSC0wZDY2TllTU1dmRV9LYnRfOGNJXzVHUHI2UDM5V3RNS2JSR3hsVG9hc2dTUVNlSE5zcVVHbW1KTTc4M1pvMkpyQktPQzlldw?oc=5)
 
@@ -64,6 +74,16 @@ Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQ
 <span class="news-basis">Link: “mesothelioma” → original (approved) indication</span>
 
 Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlhkOHZjaEV3b0lyZ18xOGpTRWR0S3lwTVZueGN3MnU5NDVfX2RhbnF2X1ZNUmROdUNiM0RKZ1BkWmFNSmFSaHVsdVJUOFpVRUxTdkJjY1MwTlcxeWJPVTNMZWVncEI4RFpNZGwweXQwZ2JJdGhTRGt5RkdaU3JkWTNNZTU1TFVhNnN6WWNxVHg5dDQxZVA2enhvQVZObHJqXzlLNWNlZ3VFS1Y2c28zYjlwaG1qR1RiYjVJ?oc=5)
+
+---
+
+### [Pleural Mesothelioma: How Asbestos Exposure Affects the Lining of the Lungs - Out South Florida](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDl1LVpwdEdrTG93Q0lWWE4wOUp4QUlCLWQxQzloeFRLalBzN05lSktOa0F0MGlWN1NhLUNaWnFsMTNUSFlPLTJhRlNvd1JlVTkxeGt1NXlCcGw5aEJuVDJVckh5dE91akN5SjhRbGhyNzdnY0JaZ2RfZHdBY0JPeDNNaktLaU9RTFh2d0JIOHRoUWFBUndnaFhOUFE1cVU5d1NQYmY0VWFDaW45S3c?oc=5)
+
+2026-12-23 <span class="news-indication-tag">pleural mesothelioma</span>
+
+<span class="news-basis">Link: “pleural mesothelioma” → original (approved) indication</span>
+
+Source: [Out South Florida](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDl1LVpwdEdrTG93Q0lWWE4wOUp4QUlCLWQxQzloeFRLalBzN05lSktOa0F0MGlWN1NhLUNaWnFsMTNUSFlPLTJhRlNvd1JlVTkxeGt1NXlCcGw5aEJuVDJVckh5dE91akN5SjhRbGhyNzdnY0JaZ2RfZHdBY0JPeDNNaktLaU9RTFh2d0JIOHRoUWFBUndnaFhOUFE1cVU5d1NQYmY0VWFDaW45S3c?oc=5)
 
 ---
 
