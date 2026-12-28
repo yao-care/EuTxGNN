@@ -3,9 +3,9 @@ layout: default
 title: "varicose veins (varicose disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about varicose veins (varicose disease). 3 articles, 2 related drugs."
+description: "Health news about varicose veins (varicose disease). 5 articles, 2 related drugs."
 permalink: /news/varicose-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-28
 ---
 
 # varicose veins (varicose disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about varicose veins (varicose disease)?">
-<strong>varicose veins (varicose disease)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>varicose veins (varicose disease)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “varicose veins” and 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Leg pain and swelling in the elderly: Beware of varicose veins.](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSTl0Z0xidU9WZXRoMUVnMUR0MzFXVVJranZQR21SaVRxZXgxOE05VTF0ZzJ4T3ZPT1J4T1FNaURXdjBjRkgwb1RWb0NEb3g4NTZyU0pJOW5ZOUlreTRqUW1ua3MyRG12UzBNbVhqVEp6ZlZFeU9hdkRlRS10OEZGbnJGQlVjSE1BajEzQg?oc=5)
+
+2026-12-28
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSTl0Z0xidU9WZXRoMUVnMUR0MzFXVVJranZQR21SaVRxZXgxOE05VTF0ZzJ4T3ZPT1J4T1FNaURXdjBjRkgwb1RWb0NEb3g4NTZyU0pJOW5ZOUlreTRqUW1ua3MyRG12UzBNbVhqVEp6ZlZFeU9hdkRlRS10OEZGbnJGQlVjSE1BajEzQg?oc=5)
+
+---
+
+### [Can Varicose Veins Affect Erectile Dysfunction? - View knYpda9qM](https://news.google.com/rss/articles/CBMilwFBVV95cUxNYmtid0lhRS02MU9xYTdiUnhqQ2ZQOVQ2ZXQ2VUxfU1pUN2l1SW1fdEZOZTVoakJpcjcxNTd1SnNEZTZOeENaZVo0RkUzU0J6N2lRb2dtTEpGY2cwcHhDVDI5Z1BrQUhIRHNxRGJTM2d2ei1zV2NvR3U4S19OUGx0SU9Yeko2VHpISEw5czhWcjg3dktUalBr?oc=5)
+
+2026-12-26
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxNYmtid0lhRS02MU9xYTdiUnhqQ2ZQOVQ2ZXQ2VUxfU1pUN2l1SW1fdEZOZTVoakJpcjcxNTd1SnNEZTZOeENaZVo0RkUzU0J6N2lRb2dtTEpGY2cwcHhDVDI5Z1BrQUhIRHNxRGJTM2d2ei1zV2NvR3U4S19OUGx0SU9Yeko2VHpISEw5czhWcjg3dktUalBr?oc=5)
+
+---
 
 ### [Veniselle Review Can This Cream Help With Varicose Veins - The Arab Tribune](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYkJXdlMzSHZPeXdDcm5OdU5peDNlRXJxMWNzX1hGdU13bFZ4OWhLMnlnWnRhOGt3RTdSWlBoVlB2Q1J5RkdkRUZIbmVNenJtYk5RM214aTNUVWRsaENEUTRfemRDZmoxWnduVEZXY3JfTHRuUmMyODVrVDRycjhKV2xzem5pSFdEZ19OZnFpMnNvTmtVdjN1R0VnNGs0a05EUmd4QTl5RHp5UGUwbG9keldqZHBidFBTWmRxamMteENzTWg4RG1ZRnpmbWs5TjhG?oc=5)
 

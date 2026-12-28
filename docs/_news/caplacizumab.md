@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Caplacizumab. 9 predicted indications."
 permalink: /news/caplacizumab/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-28
 ---
 
 # Caplacizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Caplacizumab?">
-<strong>Caplacizumab</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
+<strong>Caplacizumab</strong> currently has <strong>22 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Caplacizumab with the latest
 <p><a href="{{ '/drugs/caplacizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [FDA Expands Caplacizumab Use in aTTP Without Plasma Exchange - Pharmacy Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRmNFOWcySVRnSHNacDdNMUpmbXphVEZ5ZmhPdHpMUmd6aVNMVWtMRjZVN1ZCOVhPQmJ0X1YzS243TWw1TEJsMmdnWlVLcXc1QnA3TXllcnFuWWUtejZ2bmNGNVdYOUI3U2NBcW5BU3kyNEY2cUY5TVY0ZFZTN0pUQ1dpTnlUNVBDbXBkaGdIcG9iSzVGUEJ5anB1NA?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Caplacizumab</span>
+
+<span class="news-basis">Link: “caplacizumab” → the news mentions this drug</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRmNFOWcySVRnSHNacDdNMUpmbXphVEZ5ZmhPdHpMUmd6aVNMVWtMRjZVN1ZCOVhPQmJ0X1YzS243TWw1TEJsMmdnWlVLcXc1QnA3TXllcnFuWWUtejZ2bmNGNVdYOUI3U2NBcW5BU3kyNEY2cUY5TVY0ZFZTN0pUQ1dpTnlUNVBDbXBkaGdIcG9iSzVGUEJ5anB1NA?oc=5)
+
+---
 
 ### [Acquired Coagulation Factor Autoantibodies in Pediatric Renal Diseases: Two Rare Cases of Anti-factor X Antibodies and Acquired Hemophilia A](https://news.google.com/rss/articles/CBMiigJBVV95cUxOcTBEcFp1N21SczVFZXpLYng0aFphTWs4NEozc2piRUozY1JPUE9iSjZSbTVGdnRHUHZPZlhlTUoxbXdnRGFQOHpiZ0xiQkc0aE54SGc5MU11VHpmcFFrVEVwMmFVRUpQejNid1J6Y04tbXZaYTZpN1p6eW1RdkptaUhibFlSLTZyc0xXNlVZVXJaMlprRE9tUWZDbFpVVmRsSkhqY2x2UlZ0VG56Qm9RcFlCUWZsdUtwR1JHZWk4UmU3NnQ0QS1zcnF0WVdHbGJjRWxDblVEYVF2d1doWGhDMG16LURuYkliV0RZZG5WRVVNVGFTYU1VTjl4cHp2N2F3dlJSdmdQaFNsUQ?oc=5)
 

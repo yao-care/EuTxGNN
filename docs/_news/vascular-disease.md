@@ -3,9 +3,9 @@ layout: default
 title: "vascular disease News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about vascular disease. 11 articles, 3 related drugs."
+description: "Health news about vascular disease. 12 articles, 3 related drugs."
 permalink: /news/vascular-disease/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # vascular disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about vascular disease?">
-<strong>vascular disease</strong> currently has <strong>11 news articles</strong> and 3 related drugs.
+<strong>vascular disease</strong> currently has <strong>12 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “vascular disease” an
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Viagra and Vascular Disease: What the Science Actually Says About Penile Health and Heart Risk - View GIpwr6DJY](https://news.google.com/rss/articles/CBMilwFBVV95cUxQV3NUTjd5N0JhUnUyTW5RRy1VNVZ4alVjU01vNDVOakpOeTllc0lmWUg4a0xUTFRTNkdQSHFRY1ZJb2FCUXp2R29IYVdkQkxlcVlWckRPNGNLN05YNVQxSWFFMTlHNWdSUGdOb2UyQ2pQQ25adWhGQ1dPSHA3OHBqRmE4eDRSdURxb0NDckRVMlRIZnNMdDVF?oc=5)
+
+2026-12-27
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxQV3NUTjd5N0JhUnUyTW5RRy1VNVZ4alVjU01vNDVOakpOeTllc0lmWUg4a0xUTFRTNkdQSHFRY1ZJb2FCUXp2R29IYVdkQkxlcVlWckRPNGNLN05YNVQxSWFFMTlHNWdSUGdOb2UyQ2pQQ25adWhGQ1dPSHA3OHBqRmE4eDRSdURxb0NDckRVMlRIZnNMdDVF?oc=5)
+
+---
 
 ### [The Cardiovascular Care Group Takes Aim at Silent Vascular Disease with Preventive Screening Program - Knoxville News Sentinel](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeXBOTWNXVHVLQmVKQV9NcHpCRnhJZnh5eVRPRDdDYmR0RjdxSFdCLU9DWU9aSEpMdUVQeUNTZWlJSXNseWs2SGhEa2NHQlRKZ1NVVmxDc2dGMnlYdTR4RlRodV9hT2NGWFltRkRoQl9OdmlRSjVrcFhjenBPdUNKeU14R2FSWGNqaGs4S2ZiX2VYd2JzMUgwcVhYMG1PTHNDeUNIUGdvWWtZQUxDYW9fa0YzVTFwVEZ6Y0lRa051QmgzTE5kcnp5WEN0SlM3TTgyMDZNUHlVRDJuQW5xMlVvMEdYd0JCQkN1?oc=5)
 

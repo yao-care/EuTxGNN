@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Teprotumumab. 10 predicted indications."
 permalink: /news/teprotumumab/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Teprotumumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Teprotumumab?">
-<strong>Teprotumumab</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Teprotumumab</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Teprotumumab with the latest
 <p><a href="{{ '/drugs/teprotumumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [Leg pain and swelling in the elderly: Beware of varicose veins.](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSTl0Z0xidU9WZXRoMUVnMUR0MzFXVVJranZQR21SaVRxZXgxOE05VTF0ZzJ4T3ZPT1J4T1FNaURXdjBjRkgwb1RWb0NEb3g4NTZyU0pJOW5ZOUlreTRqUW1ua3MyRG12UzBNbVhqVEp6ZlZFeU9hdkRlRS10OEZGbnJGQlVjSE1BajEzQg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">varicose veins</span>
+
+<span class="news-basis">Link: “varicose veins” → predicted indication “varicose disease” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSTl0Z0xidU9WZXRoMUVnMUR0MzFXVVJranZQR21SaVRxZXgxOE05VTF0ZzJ4T3ZPT1J4T1FNaURXdjBjRkgwb1RWb0NEb3g4NTZyU0pJOW5ZOUlreTRqUW1ua3MyRG12UzBNbVhqVEp6ZlZFeU9hdkRlRS10OEZGbnJGQlVjSE1BajEzQg?oc=5)
+
+---
+
+### [Can Varicose Veins Affect Erectile Dysfunction? - View knYpda9qM](https://news.google.com/rss/articles/CBMilwFBVV95cUxNYmtid0lhRS02MU9xYTdiUnhqQ2ZQOVQ2ZXQ2VUxfU1pUN2l1SW1fdEZOZTVoakJpcjcxNTd1SnNEZTZOeENaZVo0RkUzU0J6N2lRb2dtTEpGY2cwcHhDVDI5Z1BrQUhIRHNxRGJTM2d2ei1zV2NvR3U4S19OUGx0SU9Yeko2VHpISEw5czhWcjg3dktUalBr?oc=5)
+
+2026-12-26 <span class="news-indication-tag">varicose veins</span>
+
+<span class="news-basis">Link: “varicose veins” → predicted indication “varicose disease” (L5)</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxNYmtid0lhRS02MU9xYTdiUnhqQ2ZQOVQ2ZXQ2VUxfU1pUN2l1SW1fdEZOZTVoakJpcjcxNTd1SnNEZTZOeENaZVo0RkUzU0J6N2lRb2dtTEpGY2cwcHhDVDI5Z1BrQUhIRHNxRGJTM2d2ei1zV2NvR3U4S19OUGx0SU9Yeko2VHpISEw5czhWcjg3dktUalBr?oc=5)
+
+---
 
 ### [Veniselle Review Can This Cream Help With Varicose Veins - The Arab Tribune](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYkJXdlMzSHZPeXdDcm5OdU5peDNlRXJxMWNzX1hGdU13bFZ4OWhLMnlnWnRhOGt3RTdSWlBoVlB2Q1J5RkdkRUZIbmVNenJtYk5RM214aTNUVWRsaENEUTRfemRDZmoxWnduVEZXY3JfTHRuUmMyODVrVDRycjhKV2xzem5pSFdEZ19OZnFpMnNvTmtVdjN1R0VnNGs0a05EUmd4QTl5RHp5UGUwbG9keldqZHBidFBTWmRxamMteENzTWg4RG1ZRnpmbWs5TjhG?oc=5)
 

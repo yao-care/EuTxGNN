@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Imipenem?">
-<strong>Imipenem</strong> currently has <strong>27 news articles</strong>, with 9 predicted indications.
+<strong>Imipenem</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Imipenem with the latest hea
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [Five crore children to get typhoid vaccine - New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxQLXQzM1dpaDVhWFNqUmVSeXBJMGVlYmlhQXBKaHNJbDNuekNPZzdSMkFqT0c3Q2QyOFQ1YVd0c3Jia1hKYnB6ZE95aldlMWktZllFMk5sckVMekhCdXZjbEU4X3MtTUV4X0VIOWN4a1QxZ0Y3Q1RMZFlTQk91ejRwM0RHV2J2YUZ1RmpqZ095Q1QzNnc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxQLXQzM1dpaDVhWFNqUmVSeXBJMGVlYmlhQXBKaHNJbDNuekNPZzdSMkFqT0c3Q2QyOFQ1YVd0c3Jia1hKYnB6ZE95aldlMWktZllFMk5sckVMekhCdXZjbEU4X3MtTUV4X0VIOWN4a1QxZ0Y3Q1RMZFlTQk91ejRwM0RHV2J2YUZ1RmpqZ095Q1QzNnc?oc=5)
+
+---
 
 ### [Suspected Enteric Fever Presenting As Acute Emphysematous Cholangitis and Pneumobilia: A Rare Case](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNXlnbGZMbWNfMnZIVXYyTi1fTEpKZHRYWjU5U1d4aENMeWNycEY2VlY0U1hKNzZsMzZ6OE9hNFY3cXBWTVNjaXNvbHhrQUJkSjFLV2d4UlU2OEZjSnlTUy1zNlVZeFh0bEhiMDBuZTU5X2QxX3B2R1poNWhTUWZ1YzhJcmFta2l2RFYwVmpjZFJSTzJmMmY0RW5Tb0h6SkNCUG0xc0NwdzZfV2YzbzlWc3AtTmFlZ2tDa2ZMdUsySjdWQUNvelBlbW5QS2t3OVBjUVE?oc=5)
 

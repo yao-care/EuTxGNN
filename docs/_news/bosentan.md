@@ -72,6 +72,16 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi3AFBVV95cUx
 
 ---
 
+### [FDA clears new hypertension drug and widens Cablivi use as Saphnelo succeeds in lupus trial - Manufacturing Chemist](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSExzcEtmeDZ0bXpRMTdaNVAyM3JBaVlzaktCamhtRFpFcE9zR0dzOThrekR5UkxIaE9zZkhhbWFYWldjT1BLQktXdmRnSkpQY00wU2doazdKbTJTR3Q0dUp6cmRHUzhqcUhJeXdGbGlfTVhhTG5BN01xLXFWRGtlMkYtSlMta2tzcHpHWg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Manufacturing Chemist](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSExzcEtmeDZ0bXpRMTdaNVAyM3JBaVlzaktCamhtRFpFcE9zR0dzOThrekR5UkxIaE9zZkhhbWFYWldjT1BLQktXdmRnSkpQY00wU2doazdKbTJTR3Q0dUp6cmRHUzhqcUhJeXdGbGlfTVhhTG5BN01xLXFWRGtlMkYtSlMta2tzcHpHWg?oc=5)
+
+---
+
 ### [Idiopathic Intracranial Hypertension Initially Suspected to Be Vogt-Koyanagi-Harada Disease](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcGtETDhKVDJ5eG44N1hodnYtT3JuSVBaNm54R0w5RWt6RjdKUVlocnNzazgwSjFPRS1ndnFKUjdTd29hQXIzNGxTbXlBOTMzYzlXNWF1SXdJRWFpa29JSDlSTGk5emd0eXpxWlBLSWhRUUpteUJ2N2c3OHJVNG41dGdXMGVJWGstUFhkUUxFOWlNRmxZcUpoQlR0LVE3aGNpbVdsSjFaam5JVFpHRzVwQW5WbERUTExhNW45S2NCczNGWGRNT1l1QmVB?oc=5)
 
 2026-12-23 <span class="news-indication-tag">hypertension</span>
@@ -529,16 +539,6 @@ Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMio
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFd3VC1EYzMxRjVwa0FRbTY2X3hpSnZfbV81MUZyN1NfMVZqSUVxUGg3OVdoQmEtYlUtbkgyd1NHQnRJMmxBaWh0MnJvYkVVNS1abllmVWQ4RUxKY0lRYzBHbEtsYlNObDg2ZWttNXI4d0FxRVpjWUxycEVIajM5NEoxUmRPRXpWVjJwSVFnaU9pZk9lSnl2eW9VdlBEQmFwNmxiM1g1WGZwMl9qTjBDdlNxUE5yRzFa?oc=5)
-
----
-
-### [Pressione arteriosa: l'esercizio isometrico che rilassa i vasi sanguigni e frena l'ipertensione](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSGFzaGRvQS1xclJ0UHF2TGpjOEp4enBDUWFqd2d4NkprNXV6RVZsUmRYS2Z1VHJXNFpseGcyMDRYZDNSRkdORmVSd09lV1B0MnVMZHJyS3psUE1aYkdQYWg5b09ub1lQRnVFZjlyQk95cTJ4Q1VwNUlCVUJ4TVlBOUJ4QzdtZnNOc2F6RVBlSkJxWG5kMnJOUXZ2dzNyNjJCZUQ1U0FPNlZieWFDSUVZbnY5aTdURkg2eGVVSWk5cDNBY20waDJYYnFoaUFuakZwMXctOUhWcFY2OFNYYnhIbkhuVjU?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ipertensione</span>
-
-<span class="news-basis">Link: “ipertensione” → original (approved) indication</span>
-
-Source: [My-personaltrainer](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSGFzaGRvQS1xclJ0UHF2TGpjOEp4enBDUWFqd2d4NkprNXV6RVZsUmRYS2Z1VHJXNFpseGcyMDRYZDNSRkdORmVSd09lV1B0MnVMZHJyS3psUE1aYkdQYWg5b09ub1lQRnVFZjlyQk95cTJ4Q1VwNUlCVUJ4TVlBOUJ4QzdtZnNOc2F6RVBlSkJxWG5kMnJOUXZ2dzNyNjJCZUQ1U0FPNlZieWFDSUVZbnY5aTdURkg2eGVVSWk5cDNBY20waDJYYnFoaUFuakZwMXctOUhWcFY2OFNYYnhIbkhuVjU?oc=5)
 
 ---
 

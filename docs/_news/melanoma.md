@@ -3,9 +3,9 @@ layout: default
 title: "melanoma News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about melanoma. 45 articles, 3 related drugs."
+description: "Health news about melanoma. 46 articles, 3 related drugs."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # melanoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about melanoma?">
-<strong>melanoma</strong> currently has <strong>45 news articles</strong> and 3 related drugs.
+<strong>melanoma</strong> currently has <strong>46 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “melanoma” and lists 
 </ul>
 </div>
 
-## Related News (45)
+## Related News (46)
+
+### [Moderna-Merck Cancer Vaccine Shows Potential Beyond Melanoma, Bladder Cancer, Piper Sandler Says - Yahoo Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxOa3djcTdyRXBVb1lCUjR1T0ZvZjZCMXVmYThGdHl1b1ptUzY0WUFFMFJTUkw2d295UXVhd0RTd0Y1TDhLUF9xZVY5NFNhXy1qOURHalVyYjNXR0dQYmRvX2NrZzJEaEM5eG14QnJxeG9FNlgzM0MtMUs4VjdCLW5naUtfSVNXc0hOekEyYTFYNndtTnVCMVg2YndMdw?oc=5)
+
+2026-12-28
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxOa3djcTdyRXBVb1lCUjR1T0ZvZjZCMXVmYThGdHl1b1ptUzY0WUFFMFJTUkw2d295UXVhd0RTd0Y1TDhLUF9xZVY5NFNhXy1qOURHalVyYjNXR0dQYmRvX2NrZzJEaEM5eG14QnJxeG9FNlgzM0MtMUs4VjdCLW5naUtfSVNXc0hOekEyYTFYNndtTnVCMVg2YndMdw?oc=5) · [Stocktwits](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYTlpbnIzaXRrblVMWGh3UHVDOXFGZkpHSWpWTEFSeUlmOXlkZUhvUHA3RkRaNFliOUNfXzJyU3dieFBYZTNtRGJhOGhfYTB3MGFsOVRXVUJSZWxwZWg5Rm9mSmVnM2kzakZXRWR4NHhEcGZzNV8xbUFtMzR0alRRT3JBQXczaXFsQWZZNFFVbDNpY3BHV09ULVhKMWJWRV9PdGxVSUh0aDZ5d2Y1QTB5dkF2MVdLUGtMRE5EY3NPWkxHQ2FHLUs3ZnlYeG9wUjh0VF9UTDRRYzVTc295RVRwazltLVRnT0hZb0tBT1R4cw?oc=5)
+
+---
 
 ### [Matthias Guckenberger: A Scientific Highlight in the Development of e-FLASH for Melanoma Skin Metastases](https://news.google.com/rss/articles/CBMidkFVX3lxTE96aWs0WGlGcl9BVFkxa1dlNHQ3Q2tTMTZaTkVHVktXOW1mc1kyUlBUX0cyYWxHZHFLcWhkNDRybjNJN1p6N1labm13Rzg0eHZMVlFXVlJiMEhGTWZIb3FBLTFvTmlVTVByLWoxTFNVQ05mNHNueXc?oc=5)
 

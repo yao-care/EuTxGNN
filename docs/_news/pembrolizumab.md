@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pembrolizumab. 9 predicted indications."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Pembrolizumab News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Pembrolizumab with the lates
 </div>
 
 ## Related News (50)
+
+### [Moderna-Merck Cancer Vaccine Shows Potential Beyond Melanoma, Bladder Cancer, Piper Sandler Says - Yahoo Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxOa3djcTdyRXBVb1lCUjR1T0ZvZjZCMXVmYThGdHl1b1ptUzY0WUFFMFJTUkw2d295UXVhd0RTd0Y1TDhLUF9xZVY5NFNhXy1qOURHalVyYjNXR0dQYmRvX2NrZzJEaEM5eG14QnJxeG9FNlgzM0MtMUs4VjdCLW5naUtfSVNXc0hOekEyYTFYNndtTnVCMVg2YndMdw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxOa3djcTdyRXBVb1lCUjR1T0ZvZjZCMXVmYThGdHl1b1ptUzY0WUFFMFJTUkw2d295UXVhd0RTd0Y1TDhLUF9xZVY5NFNhXy1qOURHalVyYjNXR0dQYmRvX2NrZzJEaEM5eG14QnJxeG9FNlgzM0MtMUs4VjdCLW5naUtfSVNXc0hOekEyYTFYNndtTnVCMVg2YndMdw?oc=5) · [Stocktwits](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYTlpbnIzaXRrblVMWGh3UHVDOXFGZkpHSWpWTEFSeUlmOXlkZUhvUHA3RkRaNFliOUNfXzJyU3dieFBYZTNtRGJhOGhfYTB3MGFsOVRXVUJSZWxwZWg5Rm9mSmVnM2kzakZXRWR4NHhEcGZzNV8xbUFtMzR0alRRT3JBQXczaXFsQWZZNFFVbDNpY3BHV09ULVhKMWJWRV9PdGxVSUh0aDZ5d2Y1QTB5dkF2MVdLUGtMRE5EY3NPWkxHQ2FHLUs3ZnlYeG9wUjh0VF9UTDRRYzVTc295RVRwazltLVRnT0hZb0tBT1R4cw?oc=5)
+
+---
 
 ### [Matthias Guckenberger: A Scientific Highlight in the Development of e-FLASH for Melanoma Skin Metastases](https://news.google.com/rss/articles/CBMidkFVX3lxTE96aWs0WGlGcl9BVFkxa1dlNHQ3Q2tTMTZaTkVHVktXOW1mc1kyUlBUX0cyYWxHZHFLcWhkNDRybjNJN1p6N1labm13Rzg0eHZMVlFXVlJiMEhGTWZIb3FBLTFvTmlVTVByLWoxTFNVQ05mNHNueXc?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTE52YnpnUWg
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdk1fMjRoUmVIMTN6bHRnamlEb2hlaC1ZcGxzNWxwWHFVUUh1bGRRdGYyY1pFYTRHMEVFcFN2WkwxTWlIcmtET0c0Z1ZOTmdBMFlNV2hLeHlNSC1rSl9EcUdBbjBWU0d2d3lVaTFGV2U2TFhWVGZlbk5FN1NSYUFXNTVYTkVMMTE5em9hOURfXzhmbjVZZWRLUHQ4TFVQc1BNUWNiUDRGNWlYWS1sSFV4cA?oc=5)
-
----
-
-### [SEER study links melanoma primary site and social factors to survival](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSGZOWENxaFptRVE2RkxpWFV4LWpQVzdvU3huTDEtZVlPWnhvVlFiWFBpQU45bXlUNWtyN0ZBTEE3cFZSZTg1bFJsSVVqVDF0eVgtakZ4NVFDeFdBUm5ZcC01aS1YTTFWeUdUR3JFRlg3aF9fY2ZqRjRGbXYxak81WXpubjIxUVdOMEh3dFU5eWlPdllhRkxBX0RR?oc=5)
-
-2026-12-05 <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSGZOWENxaFptRVE2RkxpWFV4LWpQVzdvU3huTDEtZVlPWnhvVlFiWFBpQU45bXlUNWtyN0ZBTEE3cFZSZTg1bFJsSVVqVDF0eVgtakZ4NVFDeFdBUm5ZcC01aS1YTTFWeUdUR3JFRlg3aF9fY2ZqRjRGbXYxak81WXpubjIxUVdOMEh3dFU5eWlPdllhRkxBX0RR?oc=5)
 
 ---
 
