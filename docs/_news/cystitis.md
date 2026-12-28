@@ -3,9 +3,9 @@ layout: default
 title: "cystitis News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about cystitis. 5 articles, 1 related drugs."
+description: "Health news about cystitis. 4 articles, 1 related drugs."
 permalink: /news/cystitis/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # cystitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about cystitis?">
-<strong>cystitis</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>cystitis</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “cystitis” and lists 
 </ul>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Rare Case Reports Bladder Amyloidosis Coexisting With Eosinophilic Cystitis Mimicking Bladder Cancer - Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOG9peDFfX1B4dGVJd3dXZVIxYjhaVTZLOVFmb25neXN4Z2ZLbFRWY29OZFdNNHRfUGNwQkdLS3J3NWdTNkpSZWJoNlZzNWR6SlhBUWI4djlLb2ItNUItVS1PeUk5RlhqdDAzTG14b2E0RXpmNHBNT1V0TmpjdUx5dG9KR28yMHJzTS12dG9fdkFfQWpIYWxlMmpNbWRLS0NGa19OanZaY1BoYzdCa0xNR0tBQ2s0NVhtQ1VuZXF6eDN2SndhTlZtQmJQSDhsT09EVVp3QmhGSjBMdVhIM0ZhSnJjS3BpUEXSAewBQVVfeXFMUFF0YjZxNG5pY3d3WXhnMHl2X3NnaWZGdF9WanNKUnR3aVNzRnVOT21STHpmQVJUN3I5bGhLOTdqOE9sTXVqWW9SVmJMVlA0WkotYWtsWkxNQnhoQkV4dXgtbWpNa0podDZrV1ZpeVRGRkpOSmdocEhTdmtnODhJbzhVbmlqSU9YTk1nTmFNMVRhdUZKMzQxai11bmhzN0RUc0ZjRE5nc1NENVcxdEs0VHZrWkVpdjhET3lHY19IQi02WkpwVnczTG80dERPdUhVLVN0NFNoa3pUU1loRDdoRExfYlJycjFmUlBrZ3k?oc=5)
 
@@ -61,14 +61,6 @@ Source: [Daily Mail](https://news.google.com/rss/articles/CBMipgFBVV95cUxPYVFycl
 2026-12-07
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxObzd1V2c4TndHUDU1dndieUJoXzBvV1dWTWdwak94T05WTVEtWnpGVFd4b2dlZWJPVk1xN24yQ2ViQl9GZHJlcEwxcUYxdy1MYmFwU0ZqTy1QRGk5LUhrcW1kRDFOVDlfWklUbUYzcFQ0R045MVBNOE1nNWhIZDNBbjRpRUo1XzBVcGpWdV9mUTlVcTA?oc=5)
-
----
-
-### [Bladder Amyloidosis and Eosinophilic Cystitis Coexist in Newly Documented Case Report](https://news.google.com/rss/articles/CBMirwFBVV95cUxQd1FueHRGaWZlTTlhY1VKSjJRWi1MNzJ1OTJjTzc1a3MtTnN2ajJHaGM1UWZDVXBvTTdOZTR1R0VXdGRLd3RfU1VnQzJhbFFfQ2w1dDZETzdiZk9TMTJEXzJUTkNsWnlTSFVjTzN6eWZCOGpLbHlzWkN2bDIzR3FMNFptZEdjNm1TWVFPWlZNbFBpanVUVk1tTWZfX1ZNOXJTZEhCaWNHR2lhdHNWM0JZ?oc=5)
-
-2026-11-28
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxQd1FueHRGaWZlTTlhY1VKSjJRWi1MNzJ1OTJjTzc1a3MtTnN2ajJHaGM1UWZDVXBvTTdOZTR1R0VXdGRLd3RfU1VnQzJhbFFfQ2w1dDZETzdiZk9TMTJEXzJUTkNsWnlTSFVjTzN6eWZCOGpLbHlzWkN2bDIzR3FMNFptZEdjNm1TWVFPWlZNbFBpanVUVk1tTWZfX1ZNOXJTZEhCaWNHR2lhdHNWM0JZ?oc=5)
 
 ---
 

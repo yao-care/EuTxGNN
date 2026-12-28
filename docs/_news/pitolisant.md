@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pitolisant. 3 predicted indications."
 permalink: /news/pitolisant/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # Pitolisant News
@@ -36,6 +36,26 @@ This page combines the AI-predicted indications for Pitolisant with the latest h
 </div>
 
 ## Related News (50)
+
+### [The surprising link between ADHD and dementia - The Telegraph](https://news.google.com/rss/articles/CBMikwFBVV95cUxOdDBmMDU2VDVRYnViVU1kZ0p5V3lGT2xCTnpFeHdjNXJFQUpid3VZQUJxWWIxYWsyRDJBZWFrSm1SLW9kM3pzR0VWdF82bXJyN3JxeGhQWU9zRUYwaHNFN2d6REtTdThoYmNLaE1JVlpNRVNmTUkxWl84MDB6UUhUc3lqOUFsRVpMM1p4a09MQ0ZHYlE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMikwFBVV95cUxOdDBmMDU2VDVRYnViVU1kZ0p5V3lGT2xCTnpFeHdjNXJFQUpid3VZQUJxWWIxYWsyRDJBZWFrSm1SLW9kM3pzR0VWdF82bXJyN3JxeGhQWU9zRUYwaHNFN2d6REtTdThoYmNLaE1JVlpNRVNmTUkxWl84MDB6UUhUc3lqOUFsRVpMM1p4a09MQ0ZHYlE?oc=5)
+
+---
+
+### [Low Placental Growth Factor Levels in Late Pregnancy Linked to Higher ADHD Risk in Children: JAMA... - Medical Dialogues](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTVJJQkRuXzhweXhUYWZETWhHNWRMblNqeE1SdUxPTmg4UVUtTjY0Y3QzanlVZ2VlOEhnVGZUWkltZWh4alVtcEI4a1FEOUhhOEc2U0h6ZGtobm5FRkFBSWotQl9WQnY5Rnh6R0dZM0VzZXVRSUhIOW9pUXI0NVJIQ2hkTnlwa29XQjJHQ0RGMFVVbmlSVlBJVFR5akRuUTE1ekVIelJsdjNWeWdrUEZycjlKenU5ZHJoT054WmJXQWxRSGM4NTd2eEEzUXVpOTI1TUZBd3VORy1iQndyZmpWWk9ydnZ3alRfUVdBamp4SzVXdmV6OUNV0gH8AUFVX3lxTE9SZFlkQnB5MGlibTJEck1tQ214TGo5NDdaU0l5VWJLUFMwS0VQT2FoZW9OZ1NkWjJBZXk0cDNzcnZ2eGJkS1RGSUE5SDc4SktzNkNRaXlnSkMxZ3ZObTNPWmd2QVlxM1VZVTZmZXhmTjMzMWgxaVVRX05FRHVvdjRGX20wNEpreXVwdk4zbFVqSEZJSFpYbWI3NjlsbjN5c1B2ZlVYODBSaDNUNVNqVUhxY1l5cEI0T2o3ZjV4R0JMV3NuLURVcDd0Z1FaR1FnQmNWR2YyM1lVdzQ1VzFQeU1uV3BxeXA0UktZYnN0Sl8xSUxubUJlZ3VSZWtsTQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTVJJQkRuXzhweXhUYWZETWhHNWRMblNqeE1SdUxPTmg4UVUtTjY0Y3QzanlVZ2VlOEhnVGZUWkltZWh4alVtcEI4a1FEOUhhOEc2U0h6ZGtobm5FRkFBSWotQl9WQnY5Rnh6R0dZM0VzZXVRSUhIOW9pUXI0NVJIQ2hkTnlwa29XQjJHQ0RGMFVVbmlSVlBJVFR5akRuUTE1ekVIelJsdjNWeWdrUEZycjlKenU5ZHJoT054WmJXQWxRSGM4NTd2eEEzUXVpOTI1TUZBd3VORy1iQndyZmpWWk9ydnZ3alRfUVdBamp4SzVXdmV6OUNV0gH8AUFVX3lxTE9SZFlkQnB5MGlibTJEck1tQ214TGo5NDdaU0l5VWJLUFMwS0VQT2FoZW9OZ1NkWjJBZXk0cDNzcnZ2eGJkS1RGSUE5SDc4SktzNkNRaXlnSkMxZ3ZObTNPWmd2QVlxM1VZVTZmZXhmTjMzMWgxaVVRX05FRHVvdjRGX20wNEpreXVwdk4zbFVqSEZJSFpYbWI3NjlsbjN5c1B2ZlVYODBSaDNUNVNqVUhxY1l5cEI0T2o3ZjV4R0JMV3NuLURVcDd0Z1FaR1FnQmNWR2YyM1lVdzQ1VzFQeU1uV3BxeXA0UktZYnN0Sl8xSUxubUJlZ3VSZWtsTQ?oc=5)
+
+---
 
 ### [Jessica McCabe makes 'How to ADHD' with the help of these digital organization tools](https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RPQXJYT0pMeWFDY0VvQkZzbjdQaWlBRTdoQnBoeEFDR2RsMWtZRHQyS3M0ZTJYNzBCdUtMN3BjbUdIVjhMSTh2U2tTUG9UcWZaeFhXdU5Xb3FkX3VxaWI3RTN6YUQ4SzhBVUhVRUZrUDdFa1J6WjNzVzNPdWEyQUljNA?oc=5)
 
@@ -514,26 +534,6 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMipAFBVV95cUx
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Leader Live](https://news.google.com/rss/articles/CBMioAFBVV95cUxQRk8yLUI0S040SHJjS05qbDZJTzlBeC1wSmhySVN3UkxfRlVCSHhOYVV3VWN3bWVzVzVvQlNnaThWeUJNT0YzRXo0RUpwX2tDVW5palk0Um5NWjIxNWdkYmREbXZQbEdmbkRBUTJnTzI3cldTZTV3aTVqY2dqSlMyWERfU19BQ2VhX1g3RHpVOUJFLUU3S0ZodDItMG9VZHhC?oc=5)
-
----
-
-### [Over 100k Brits on disability benefits for ADHD can get reduced train fares - The Sun](https://news.google.com/rss/articles/CBMihAFBVV95cUxQbm1WVjZhWUFDTEMyWENoVUxzOUYtdG1LQlotOUczU2VocWY5TU1iMGxSa3pMaDZrSlc0NW5IazFMcERib1NrVV9EU3Jya1kycEd0WDBrUlZIS19wTGoxbXpHNnFpSk1nSnMtbXVJWDkwY3dLVm1tQWRsNGhlbFRRZEY1Wk8?oc=5)
-
-2026-12-05 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMihAFBVV95cUxQbm1WVjZhWUFDTEMyWENoVUxzOUYtdG1LQlotOUczU2VocWY5TU1iMGxSa3pMaDZrSlc0NW5IazFMcERib1NrVV9EU3Jya1kycEd0WDBrUlZIS19wTGoxbXpHNnFpSk1nSnMtbXVJWDkwY3dLVm1tQWRsNGhlbFRRZEY1Wk8?oc=5)
-
----
-
-### [Katie Thurston Reveals She Was Diagnosed with ADHD amid Breast Cancer Journey - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE05azlXT0ZIRlhtbDdPMTVaYmdnQ1c0ckI4bkFGRFczN1kwWXNJWjk2bnFSUVVvZ0ZnbDBmRk85NmZYZWJqLXZjQmNoQkkwbHJBYTNr?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE05azlXT0ZIRlhtbDdPMTVaYmdnQ1c0ckI4bkFGRFczN1kwWXNJWjk2bnFSUVVvZ0ZnbDBmRk85NmZYZWJqLXZjQmNoQkkwbHJBYTNr?oc=5) · [People.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNemJ0VDhrUzJ0cFNLSXQ4bUY3Qmx2eGZhM2VvMWx3ODctRXVKYmJJeXdXdUgwN29WTHZjVWlrb1RPVk5OeEZQZzJMREpKc1V3MmtNQUVqNVN4X09fTFh0WC0tRXlLU2gtaVBXeWhzQWJvVHhwTFdJRkdheUtEYzk4Y0ZNMFRNTS1zSnVfd01HZkRndkpRUkZfLVBZLVZYNzg4bGNMaVlna0d5VDg?oc=5)
 
 ---
 

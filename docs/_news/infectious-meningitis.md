@@ -34,7 +34,7 @@ This page brings together the latest health news about “meningitis” and list
 
 ### [Uni students urged to get meningitis vaccine before deadline](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xZ0NvTVlnLVZJWTdQYzJZSkhLM1h1cnVQQTlGZ0d6VEgyV0FVWVhlVTJMMldaQmRSWlVxaEZTQ1Nwc3ZIeUtUNFpVMmxPVGtwT3FBMjRPWEJwNUE?oc=5)
 
-2026-12-27
+2026-12-28
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xZ0NvTVlnLVZJWTdQYzJZSkhLM1h1cnVQQTlGZ0d6VEgyV0FVWVhlVTJMMldaQmRSWlVxaEZTQ1Nwc3ZIeUtUNFpVMmxPVGtwT3FBMjRPWEJwNUE?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Esketamine?">
-<strong>Esketamine</strong> currently has <strong>35 news articles</strong>, with 2 predicted indications.
+<strong>Esketamine</strong> currently has <strong>34 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Esketamine with the latest h
 <p><a href="{{ '/drugs/esketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (34)
 
 ### [Hirnalter bei Depression: Ab 55 Jahren beträgt die Lücke 4,3 Jahre - AD HOC NEWS](https://news.google.com/rss/articles/CBMitwFBVV95cUxNaUpLVGFaQmFycnFFdXlsbjJHS1hwWDB1QkdvOHl6MXRzWE1DS01CMXhtQVExNVIwcjR0aUtXWlJpYXNHdF9TSDVodUhGYjgxVGZGVG4wTVE5S0NrcVVIeEIxNVcwVU1YYzBxZnlITmFTem0tWkJuTm9uZl8xSS1BdkVqUWxhUkZBVDFNZGloeE5nMXNlNHRXVnptWGVlZW1zazhlUW50MDJvSDBJN21qZnhqYm53OW8?oc=5)
 
@@ -373,16 +373,6 @@ Source: [Interempresas Media](https://news.google.com/rss/articles/CBMiwAFBVV95c
 <span class="news-basis">Link: “depressione” → original (approved) indication</span>
 
 Source: [Mondosanità](https://news.google.com/rss/articles/CBMigAJBVV95cUxQSEJSRmpiSU5XZFBJSXAtc0JGdDcxZW1TaWlpM1ZxVU9NaFozaTJtWXVkTW50SnlwQWUwV2FhTTJ1VzN1dHNzaXA3ZXdvb0doR0dOOG9UR0MwN0Fhdm1mNkF6eWJ2WmcyV3gyU1llSHZsMWRUR2NldlBQbngzSk9Ubi1sSEszYnpjdlpEQWZ6bHMtT01hMVhPZ3lLc0RieW04MUVqUVFnQkoyeFdBMWNQX0h5N0tQb0tfZmt2RjFPWWd2enJScVVwblRXME9hT2FIQTdET1pRVXlkVm10SExtRHJhcDBKcHNiUGxIa3Z5U3lLVVN4VlotcVdkUGFmelJj?oc=5)
-
----
-
-### [Relacionan los efectos de un fármaco contra el VIH en la microbiota intestinal con la depresión - Junta de Andalucía](https://news.google.com/rss/articles/CBMiywFBVV95cUxQa2NLRDFvaFZPQXI4MXk4MHUyeVZEMzd1OEp5N1p1LUZsRjNSM1VRUldGS3BObFJaZmk0Q2dkeXVuT3dfNEsyRWQ1c3ZEM1BfTU5wV0YxQ3NvaWJpdmZINUl4Uk1Jd0gwZmlZT3hkVnlRSEV3dE9MaTRrYl9WdGVLNF9VaHg0R29DQzh6VE5rT1lKOHFmREFlV2tKZkNQT25GaklMdDhaSi1hSTBFaG5zMWRsakpxUC1MM3JZc2dwTVJSeWhwNndOUVJhWQ?oc=5)
-
-2026-11-28 <span class="news-indication-tag">depresión</span>
-
-<span class="news-basis">Link: “depresión” → original (approved) indication</span>
-
-Source: [Junta de Andalucía](https://news.google.com/rss/articles/CBMiywFBVV95cUxQa2NLRDFvaFZPQXI4MXk4MHUyeVZEMzd1OEp5N1p1LUZsRjNSM1VRUldGS3BObFJaZmk0Q2dkeXVuT3dfNEsyRWQ1c3ZEM1BfTU5wV0YxQ3NvaWJpdmZINUl4Uk1Jd0gwZmlZT3hkVnlRSEV3dE9MaTRrYl9WdGVLNF9VaHg0R29DQzh6VE5rT1lKOHFmREFlV2tKZkNQT25GaklMdDhaSi1hSTBFaG5zMWRsakpxUC1MM3JZc2dwTVJSeWhwNndOUVJhWQ?oc=5)
 
 ---
 

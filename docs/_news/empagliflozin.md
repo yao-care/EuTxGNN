@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Empagliflozin with the lates
 
 ### [30-Year Study Challenges What We Know About Ultra-Processed Foods](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
 
-2026-12-27 <span class="news-indication-tag">diabetes</span>
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">diabetes</span>
 
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 

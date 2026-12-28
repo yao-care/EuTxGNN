@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Fosaprepitant?">
-<strong>Fosaprepitant</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Fosaprepitant</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Fosaprepitant with the lates
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
-<li>pneumocystosis</li>
+<li class="indication-matched">pneumocystosis<span class="indication-tag">📰 pneumocystis pneumonia</span></li>
 <li class="indication-matched">leprosy<span class="indication-tag">📰 leprosy</span></li>
 <li>Cryptococcal meningitis</li>
 <li>multiple endocrine neoplasia</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Fosaprepitant with the lates
 <p><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [Leprosy Village - A place where memories linger.](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTb0dwcU5aZ2w5aTZCbjBjQUgzX3F5aDNod3o1czhBU1h3cmRDOGxjN1kwQi1FcWl1MFJnXzU5N3ktWnB4TlI1clJLYkJmTlZJRnA5bmRkbnFkbmh4NlJxcDNLcjFzUGR5?oc=5)
 
@@ -81,6 +81,16 @@ Source: [Bhaskar English](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPc
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Honolulu Civil Beat](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSFBBaVNyT0p5RGRtamNveWFxQkpqbWZSN09fd0ZUS2xDdWZjV3doV0VJc1YwQ0lCWHktbWNmZk43NnZhNFpfSzlxSTBKR3VYSWNvNFRCekhMT1I2dnFERldZVW1hQ2lIZjVOam40NjlrRjl6OGROb29HWUQyWjFsUURENVdiTHc?oc=5)
+
+---
+
+### [Good Syndrome Diagnosed Following Probable Pneumocystis Pneumonia Two Years After Thymectomy During Maintenance Prednisolone Therapy for Pure Red Cell Aplasia: A Case Report](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">pneumocystis pneumonia</span>
+
+<span class="news-basis">Link: “pneumocystis pneumonia” → predicted indication “pneumocystosis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5)
 
 ---
 

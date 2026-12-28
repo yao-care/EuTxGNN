@@ -3,7 +3,7 @@ layout: default
 title: "high blood pressure (hypertension) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about high blood pressure (hypertension). 50 articles, 6 related drugs."
+description: "Health news about high blood pressure (hypertension). 49 articles, 6 related drugs."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about high blood pressure (hypertension)?">
-<strong>high blood pressure (hypertension)</strong> currently has <strong>50 news articles</strong> and 6 related drugs.
+<strong>high blood pressure (hypertension)</strong> currently has <strong>49 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “high blood pressure”
 </ul>
 </div>
 
-## Related News (50)
+## Related News (49)
+
+### [Pregnant woman with abdominal pain and high blood pressure, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQLWJDaUxKaW9Eblk3V3RKNnkwd085dHpySVVJYVE3YU1DaGtfTXAyT1F1RzB1SEpBNmhGb3YzalpjamI3N0s5Q3ktQTMxcEg5MXA1WW1lMzVBZzlYM1dBbjRJMjhXSEllSm5NZHg4Mm5yMENsdjZhdUEwUUhVbk8zXzRwLUdoMTE4c1VETnBOOE9ZbG9fcGlFSUZjWlZ0anFlS2dzVDhGWE9salBDUm94em1Lb09sTTFmWDZmYjc2WUVWTngwa0RsZzMtWjNtVjg?oc=5)
+
+2026-12-25
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQLWJDaUxKaW9Eblk3V3RKNnkwd085dHpySVVJYVE3YU1DaGtfTXAyT1F1RzB1SEpBNmhGb3YzalpjamI3N0s5Q3ktQTMxcEg5MXA1WW1lMzVBZzlYM1dBbjRJMjhXSEllSm5NZHg4Mm5yMENsdjZhdUEwUUhVbk8zXzRwLUdoMTE4c1VETnBOOE9ZbG9fcGlFSUZjWlZ0anFlS2dzVDhGWE9salBDUm94em1Lb09sTTFmWDZmYjc2WUVWTngwa0RsZzMtWjNtVjg?oc=5)
+
+---
 
 ### [Atorvastatin users told ‘stop’ if they have 1 ‘dangerous’ side effect - The Mirror](https://news.google.com/rss/articles/CBMiggFBVV95cUxPaGIxNzN5UFZKekZMWTdKMmM4NDVGQ1ZlVm1ZY2hob0ViRnBpYl8zeXVLaEIwSnVPdFVSTVVqNE1wVlk0R0UtUkRwVFVhMG5DcnVXRE5fblZ4djVtdWVLQjJNUzJXMFlteHJiMTI2UnZEMTFPT0hPOFByMFFyNlBiNkpB0gGHAUFVX3lxTE53czViNDBjTmF5cXRMbGZfZGZZeDYtSFJOVGxtQzg3aldnT3pQNkp2My1ZNjY3bmloaDhvRGdEUEdZSnFXVlYyTWo3REFQTXpvMndGUy1JYkx6aW9sMmJGTTNTczZhUnZ0YXJnQ1YyMDhGcGd4alZzd2VGSHB3MUUxSGs2ZzlGbw?oc=5)
 
@@ -417,22 +425,6 @@ Source: [Daily Express](https://news.google.com/rss/articles/CBMikAFBVV95cUxOZHo
 2026-11-29
 
 Source: [BikeRadar](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWDBpczRkdTVnckRFcUg1THVvU2RnQ3lHU3VKZVNrNEJxendZQ284Q1BNSllLYjdNZVhSRjhZd1hVQW8wVTFzaWRQeWtZTWo5aGZydk1TenJHZWtsaDhrS0NWaGxsekwxejRycUx3U0hrN0oyT1NQRV9JQlFUd1hDZ3kxZw?oc=5)
-
----
-
-### [Exact date TWO common blood pressure tablets are set to be discontinued in UK as urgent supply statement issued - The Sun](https://news.google.com/rss/articles/CBMikAFBVV95cUxQLUJJSTQ5Qmp4NmRObF9MYWNhUHh0bk9fSF9mczQxdlZLQTRXRzF2VDlmV2FnV3R5SHhfRkxBUHYwR2E0VFM1NFF4ZFlFMWdlSW0wNmFfT3UzcXlZcl9WSm8xTV8wX0ZRc281SE5fN2pUMmFSeUNuRm9oQTRGRjBGZmpBTzBDT0YtNzY1QlZzWFc?oc=5)
-
-2026-11-28
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMikAFBVV95cUxQLUJJSTQ5Qmp4NmRObF9MYWNhUHh0bk9fSF9mczQxdlZLQTRXRzF2VDlmV2FnV3R5SHhfRkxBUHYwR2E0VFM1NFF4ZFlFMWdlSW0wNmFfT3UzcXlZcl9WSm8xTV8wX0ZRc281SE5fN2pUMmFSeUNuRm9oQTRGRjBGZmpBTzBDT0YtNzY1QlZzWFc?oc=5)
-
----
-
-### [Mantener un horario fijo para dormir puede ser clave para proteger el corazón](https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3ZQVnRvX1JlUXd2NGRNNHM4aWtuY3E0YXdndEpkb3hsVHc1XzRmT3RWTllLZHlZOEZYWXp1QWlxU25tYXJ2cUVraWtHZzNnalh6RVdxWXFBMnMxRl93RzdqZ2lpNXFrYmNKZXhmNkNPTVdLY0cwUjVsNmxkaktZU2E0cHpGQnYxbW5SWUJjdE5qZnNMZUhJLU1oZjlQT1hPRXVFTXJwQlF6ZnU2RXdRZF9aYzRQdzA?oc=5)
-
-2026-11-28
-
-Source: [ConSalud](https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3ZQVnRvX1JlUXd2NGRNNHM4aWtuY3E0YXdndEpkb3hsVHc1XzRmT3RWTllLZHlZOEZYWXp1QWlxU25tYXJ2cUVraWtHZzNnalh6RVdxWXFBMnMxRl93RzdqZ2lpNXFrYmNKZXhmNkNPTVdLY0cwUjVsNmxkaktZU2E0cHpGQnYxbW5SWUJjdE5qZnNMZUhJLU1oZjlQT1hPRXVFTXJwQlF6ZnU2RXdRZF9aYzRQdzA?oc=5)
 
 ---
 

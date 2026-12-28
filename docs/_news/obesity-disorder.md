@@ -3,7 +3,7 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 45 articles, 1 related drugs."
+description: "Health news about obesity (obesity disorder). 47 articles, 1 related drugs."
 permalink: /news/obesity-disorder/
 last_modified_at: 2026-12-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>45 news articles</strong> and 1 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>47 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (45)
+## Related News (47)
 
 ### [Obesity crisis fuelled by food firms’ ‘addictive’ products, UK’s top children’s doctor says - The Guardian](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZzBaTkVnVnV2YVhlTUplUlZuQlhuS2tUMFlCcWdIcVVxSmZvT3ItckxfMWNqQ1B0WEhCZC1GNWlNc1hEdXlmMUlEU2cwNzVUUTNiZkwxdzdoT0RaZEF6cUF4THQ5bUpSX2NlaDU5dHpBZTFyb3JvbkYwY2ZTSU9uQ1JBejdhVGVLQzBGNkpqbEI4b3A3cnctNTVDSGM4QlloazRJVGJ1SU9nQQ?oc=5)
 
@@ -40,11 +40,27 @@ Source: [The Guardian](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZzBa
 
 ---
 
+### [30-Year Study Challenges What We Know About Ultra-Processed Foods](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
+
+2026-12-27
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
+
+---
+
 ### [Not Eli Lilly. Not Novo Nordisk. This Could Be the Biggest Winner of the Next Wave of Obesity Drugs - The Motley Fool](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUVptd1MyeHlTYWFGdFZ5ZVFMM2JtdVlCcDB0djRUS0lzUjJEQm9LRms0WndtdTBSVEw1WDVEeGlmQ2RQM0UxZlBsei1DZkZBRzhoYkVnb3VCSnhqMzF0NFQ0VTktZVhva252Tjd4MUNtbmVLZXR2TTk1bDhUVW4wR2Z0WTlqZk9yZUdNUUdFVE5TU2R5bjNkY3BfZFVMYmxQTUNDdGZ2emo1NzB0eWRBRGRkMWVWLUxBMllVOWE5ZjJaVkxwQ2J1aUEycWlRMWJXYnd3NF90dw?oc=5)
 
 2026-12-25
 
 Source: [The Motley Fool](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUVptd1MyeHlTYWFGdFZ5ZVFMM2JtdVlCcDB0djRUS0lzUjJEQm9LRms0WndtdTBSVEw1WDVEeGlmQ2RQM0UxZlBsei1DZkZBRzhoYkVnb3VCSnhqMzF0NFQ0VTktZVhva252Tjd4MUNtbmVLZXR2TTk1bDhUVW4wR2Z0WTlqZk9yZUdNUUdFVE5TU2R5bjNkY3BfZFVMYmxQTUNDdGZ2emo1NzB0eWRBRGRkMWVWLUxBMllVOWE5ZjJaVkxwQ2J1aUEycWlRMWJXYnd3NF90dw?oc=5)
+
+---
+
+### [How does obesity affect fertility and pregnancy outcomes? | Tap to know more | Inshorts](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ2xSMWx2RXFCZG55S3BmYUVCaHJfdHV5TlBuS2JxeDlkVHpLWkRTWUwwRFB3OXhrYk9TaUZlV2oybHhvS3QxT0hab1h4c1RwY3l4aWRxUTFUSWhid0RhX3ZJSXB5VnVHYkVUTTV5ZEpMZ01acERxazdrUGk3NXRadWJvMHdlMWJpdXZJUUd3cmpGVXdULUpGbEwydkhpb0toQkHSAacBQVVfeXFMUDR2Q2VyUXdyUDJfWDFlLVhUU1d6di0xUTBWSlNaZUlES1BoT0Z6UHNTWHNFMjlieFNON0YxNlZZSXU0TXRTcGFCYU9haFM4U1Fvb044Rkxrdk1tNzdVVGdZd0RKVUJWdmwtcTQzVEFIS1JHdWozcDgyby03WlAtcjl3VnZ6d0xmRWdJN3JFZjN5T2hPWDFtVXV6R0F5WXlETzdUWGFFR3c?oc=5)
+
+2026-12-25
+
+Source: [Inshorts](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ2xSMWx2RXFCZG55S3BmYUVCaHJfdHV5TlBuS2JxeDlkVHpLWkRTWUwwRFB3OXhrYk9TaUZlV2oybHhvS3QxT0hab1h4c1RwY3l4aWRxUTFUSWhid0RhX3ZJSXB5VnVHYkVUTTV5ZEpMZ01acERxazdrUGk3NXRadWJvMHdlMWJpdXZJUUd3cmpGVXdULUpGbEwydkhpb0toQkHSAacBQVVfeXFMUDR2Q2VyUXdyUDJfWDFlLVhUU1d6di0xUTBWSlNaZUlES1BoT0Z6UHNTWHNFMjlieFNON0YxNlZZSXU0TXRTcGFCYU9haFM4U1Fvb044Rkxrdk1tNzdVVGdZd0RKVUJWdmwtcTQzVEFIS1JHdWozcDgyby03WlAtcjl3VnZ6d0xmRWdJN3JFZjN5T2hPWDFtVXV6R0F5WXlETzdUWGFFR3c?oc=5)
 
 ---
 

@@ -89,12 +89,12 @@
     {
       "url": "/news/aliskiren/",
       "title": "Aliskiren News",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 50
+      "count": 49
     }
   ],
   "/drugs/alpelisib/": [
@@ -150,14 +150,14 @@
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "high blood pressure (hypertension) News",
-      "count": 50
-    },
-    {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain haemorrhage (intracerebral hemorrhage) News",
       "count": 50
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "high blood pressure (hypertension) News",
+      "count": 49
     },
     {
       "url": "/news/mri-defined-brain-infarct/",
@@ -197,6 +197,13 @@
       "url": "/news/migraine-disorder/",
       "title": "migraines (migraine disorder) News",
       "count": 14
+    }
+  ],
+  "/drugs/apremilast/": [
+    {
+      "url": "/news/apremilast/",
+      "title": "Apremilast News",
+      "count": 1
     }
   ],
   "/drugs/aprepitant/": [
@@ -328,7 +335,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -469,7 +476,7 @@
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/gout/",
@@ -510,7 +517,7 @@
     {
       "url": "/news/psoriasis/",
       "title": "Schuppenflechte (psoriasis) News",
-      "count": 20
+      "count": 28
     },
     {
       "url": "/news/vitamin-deficiency-disorder/",
@@ -603,7 +610,7 @@
     {
       "url": "/news/myelodysplastic-syndrome/",
       "title": "myelodysplastic syndrome News",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/cabazitaxel/": [
@@ -837,7 +844,7 @@
     {
       "url": "/news/cilastatin/",
       "title": "Cilastatin News",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/staphylococcus-aureus-infection/",
@@ -846,17 +853,17 @@
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
-      "title": "chronic sinusitis (chronic rhinosinusitis) News",
-      "count": 5
-    },
-    {
-      "url": "/news/sinusitis/",
-      "title": "sinusitis News",
+      "title": "chronic rhinosinusitis News",
       "count": 4
     },
     {
       "url": "/news/bronchitis/",
       "title": "bronchitis News",
+      "count": 3
+    },
+    {
+      "url": "/news/sinusitis/",
+      "title": "sinusitis News",
       "count": 3
     },
     {
@@ -873,7 +880,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -958,7 +965,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -1043,7 +1050,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -1092,7 +1099,7 @@
     {
       "url": "/news/denosumab/",
       "title": "Denosumab News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/diabetic-retinopathy/",
@@ -1126,12 +1133,17 @@
     {
       "url": "/news/cystitis/",
       "title": "cystitis News",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/bronchitis/",
       "title": "bronchitis News",
       "count": 3
+    },
+    {
+      "url": "/news/peritonitis/",
+      "title": "peritonitis News",
+      "count": 2
     },
     {
       "url": "/news/laryngitis/",
@@ -1151,11 +1163,6 @@
     {
       "url": "/news/paratyphoid-fever/",
       "title": "paratyphoid fever News",
-      "count": 1
-    },
-    {
-      "url": "/news/peritonitis/",
-      "title": "peritonitis News",
       "count": 1
     }
   ],
@@ -1179,7 +1186,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -1220,7 +1227,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -1265,7 +1272,7 @@
     {
       "url": "/news/depression/",
       "title": "depresión (depression) News",
-      "count": 28
+      "count": 27
     },
     {
       "url": "/news/agoraphobia/",
@@ -1505,12 +1512,12 @@
     {
       "url": "/news/esketamine/",
       "title": "Esketamine News",
-      "count": 35
+      "count": 34
     },
     {
       "url": "/news/depression/",
       "title": "depresión (depression) News",
-      "count": 28
+      "count": 27
     },
     {
       "url": "/news/agoraphobia/",
@@ -1550,7 +1557,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -1635,24 +1642,29 @@
     {
       "url": "/news/formoterol/",
       "title": "Formoterol News",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/asthma/",
       "title": "asma (asthma) News",
-      "count": 28
+      "count": 29
     }
   ],
   "/drugs/fosaprepitant/": [
     {
       "url": "/news/fosaprepitant/",
       "title": "Fosaprepitant News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
       "count": 8
+    },
+    {
+      "url": "/news/pneumocystosis/",
+      "title": "pneumocystis pneumonia (pneumocystosis) News",
+      "count": 1
     },
     {
       "url": "/news/cryptococcal-meningitis/",
@@ -1966,7 +1978,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -2023,7 +2035,7 @@
     {
       "url": "/news/imipenem/",
       "title": "Imipenem News",
-      "count": 28
+      "count": 27
     },
     {
       "url": "/news/typhoid-fever/",
@@ -2032,13 +2044,13 @@
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
-      "title": "chronic sinusitis (chronic rhinosinusitis) News",
-      "count": 5
+      "title": "chronic rhinosinusitis News",
+      "count": 4
     },
     {
       "url": "/news/sinusitis/",
       "title": "sinusitis News",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/paratyphoid-fever/",
@@ -2121,7 +2133,7 @@
     {
       "url": "/news/peritonitis/",
       "title": "peritonitis News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ipilimumab/": [
@@ -2140,12 +2152,12 @@
     {
       "url": "/news/irbesartan/",
       "title": "Irbesartan News",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 50
+      "count": 49
     }
   ],
   "/drugs/ketorolac/": [
@@ -2208,12 +2220,12 @@
     {
       "url": "/news/lanadelumab/",
       "title": "Lanadelumab News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/pancreatitis/",
       "title": "pancreatitis News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/immune-mediated-necrotizing-myopathy/",
@@ -2285,7 +2297,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -2302,7 +2314,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -2526,7 +2538,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -2685,12 +2697,12 @@
     {
       "url": "/news/mometasone/",
       "title": "Mometasone News",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/asthma/",
       "title": "asma (asthma) News",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/primary-cutaneous-t-cell-lymphoma/",
@@ -2702,12 +2714,12 @@
     {
       "url": "/news/natalizumab/",
       "title": "Natalizumab News",
-      "count": 24
+      "count": 32
     },
     {
       "url": "/news/psoriasis/",
       "title": "Schuppenflechte (psoriasis) News",
-      "count": 20
+      "count": 28
     },
     {
       "url": "/news/bronchitis/",
@@ -2797,7 +2809,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -2835,14 +2847,14 @@
       "count": 37
     },
     {
-      "url": "/news/atopic-eczema/",
-      "title": "atopic dermatitis (atopic eczema) News",
+      "url": "/news/asthma/",
+      "title": "asma (asthma) News",
       "count": 29
     },
     {
-      "url": "/news/asthma/",
-      "title": "asma (asthma) News",
-      "count": 28
+      "url": "/news/atopic-eczema/",
+      "title": "atopic dermatitis (atopic eczema) News",
+      "count": 29
     },
     {
       "url": "/news/bronchitis/",
@@ -2949,7 +2961,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -2983,7 +2995,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -3205,6 +3217,18 @@
       "count": 3
     }
   ],
+  "/drugs/posaconazole/": [
+    {
+      "url": "/news/posaconazole/",
+      "title": "Posaconazole News",
+      "count": 1
+    },
+    {
+      "url": "/news/pneumocystosis/",
+      "title": "pneumocystis pneumonia (pneumocystosis) News",
+      "count": 1
+    }
+  ],
   "/drugs/prasugrel/": [
     {
       "url": "/news/prasugrel/",
@@ -3408,7 +3432,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -3459,7 +3483,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -3492,7 +3516,7 @@
     {
       "url": "/news/psoriasis/",
       "title": "Schuppenflechte (psoriasis) News",
-      "count": 20
+      "count": 28
     }
   ],
   "/drugs/risperidone/": [
@@ -3586,7 +3610,7 @@
     {
       "url": "/news/parkinson-disease/",
       "title": "maladie de Parkinson (parkinson disease) News",
-      "count": 31
+      "count": 30
     },
     {
       "url": "/news/schizophrenia/",
@@ -3832,7 +3856,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -3911,14 +3935,14 @@
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "high blood pressure (hypertension) News",
-      "count": 50
-    },
-    {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain haemorrhage (intracerebral hemorrhage) News",
       "count": 50
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "high blood pressure (hypertension) News",
+      "count": 49
     },
     {
       "url": "/news/prinzmetal-angina/",
@@ -4017,12 +4041,12 @@
     {
       "url": "/news/tildrakizumab/",
       "title": "Tildrakizumab News",
-      "count": 26
+      "count": 34
     },
     {
       "url": "/news/psoriasis/",
       "title": "Schuppenflechte (psoriasis) News",
-      "count": 20
+      "count": 28
     },
     {
       "url": "/news/diabetic-retinopathy/",
@@ -4225,7 +4249,7 @@
     {
       "url": "/news/psoriasis/",
       "title": "Schuppenflechte (psoriasis) News",
-      "count": 20
+      "count": 28
     }
   ],
   "/drugs/valsartan/": [
@@ -4319,7 +4343,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -4476,17 +4500,17 @@
     {
       "url": "/news/obesity-disorder/",
       "title": "obesity (obesity disorder) News",
-      "count": 45
+      "count": 47
+    },
+    {
+      "url": "/news/preeclampsia/",
+      "title": "pre-eclampsia (preeclampsia) News",
+      "count": 15
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraines (migraine disorder) News",
       "count": 14
-    },
-    {
-      "url": "/news/preeclampsia/",
-      "title": "pre-eclampsia (preeclampsia) News",
-      "count": 10
     },
     {
       "url": "/news/open-angle-glaucoma/",

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dexrazoxane. 10 predicted indications."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Dexrazoxane News
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <span class="news-basis">Link: “laryngitis” → predicted indication “laryngitis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNTVlVdXJ4bTRjUHVtZGhaN3JELXN4Qmp2SXB1QTlYZXJLS3RiQUlrb2VHVDQ4X0tpZE8tLVBTbzNhcUNFaTR6YldUTjFJSk9EbWVzWnZBZHZHNWpnUGxrUzEyRDZQc2xYZGJmU3VPcVR6dGIxdUtKUFNocTEwcDFvRndNNE93d0RTTlN0eW5rREc0OUxmd20wdEVQZGFIRVNNWUozaURHaFhhLTZNOU1LaWY0TDhNN1FWenlTVw?oc=5)
+
+---
+
+### [Pseudomyxoma Peritonei Presenting With Ascites and Bacterial Peritonitis: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjVyMTJ3YUZSdjBHclpVODhsVGlsMUVDVm5BcENQd3BleEQ0LS1uRzdxVDRSeHJfRnVVOVJCdE1tX25pYkxocXJKVTlySU84MmFJSU5kSWxfY25ianJ5cjl6RXU2XzQxalJGOTlUV0p6bk5BekpqQXZBU3otQ0F5TTBpdm5jOGVHdjV2NnV4WV9BcGlhbG9SMVFtTkt3WUlOaEZsb1FES2hoOE1uaHRiclhyODFzbVhRdnZoeDdpRERIVlZUQVM3eHNVU2FnWXM?oc=5)
+
+2026-12-27 <span class="news-indication-tag">peritonitis</span>
+
+<span class="news-basis">Link: “peritonitis” → predicted indication “peritonitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjVyMTJ3YUZSdjBHclpVODhsVGlsMUVDVm5BcENQd3BleEQ0LS1uRzdxVDRSeHJfRnVVOVJCdE1tX25pYkxocXJKVTlySU84MmFJSU5kSWxfY25ianJ5cjl6RXU2XzQxalJGOTlUV0p6bk5BekpqQXZBU3otQ0F5TTBpdm5jOGVHdjV2NnV4WV9BcGlhbG9SMVFtTkt3WUlOaEZsb1FES2hoOE1uaHRiclhyODFzbVhRdnZoeDdpRERIVlZUQVM3eHNVU2FnWXM?oc=5)
 
 ---
 
@@ -173,16 +183,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxObzd1V2
 <span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxNME9JMmJRZjUwXzlkdzZkcHlaWnFRV2hEa2gyaHA0dTNoQUxzSUhMVktTNWhUTmJoVklRNmhvYW03LUdxUlhVV0lsWmJIY3pMTmhJMHY3bFJBX1hPYzJaUnVCZ3VqWU5WeElGckJkT0VEdGJRX0RfcXhsN1ZJb0tKbmc5MVVNX2ROQVNCVVZNZnYzb3A3NUhxN1RYN0pPSVRJWkE?oc=5)
-
----
-
-### [Bladder Amyloidosis and Eosinophilic Cystitis Coexist in Newly Documented Case Report](https://news.google.com/rss/articles/CBMirwFBVV95cUxQd1FueHRGaWZlTTlhY1VKSjJRWi1MNzJ1OTJjTzc1a3MtTnN2ajJHaGM1UWZDVXBvTTdOZTR1R0VXdGRLd3RfU1VnQzJhbFFfQ2w1dDZETzdiZk9TMTJEXzJUTkNsWnlTSFVjTzN6eWZCOGpLbHlzWkN2bDIzR3FMNFptZEdjNm1TWVFPWlZNbFBpanVUVk1tTWZfX1ZNOXJTZEhCaWNHR2lhdHNWM0JZ?oc=5)
-
-2026-11-28 <span class="news-indication-tag">cystitis</span>
-
-<span class="news-basis">Link: “cystitis” → predicted indication “cystitis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxQd1FueHRGaWZlTTlhY1VKSjJRWi1MNzJ1OTJjTzc1a3MtTnN2ajJHaGM1UWZDVXBvTTdOZTR1R0VXdGRLd3RfU1VnQzJhbFFfQ2w1dDZETzdiZk9TMTJEXzJUTkNsWnlTSFVjTzN6eWZCOGpLbHlzWkN2bDIzR3FMNFptZEdjNm1TWVFPWlZNbFBpanVUVk1tTWZfX1ZNOXJTZEhCaWNHR2lhdHNWM0JZ?oc=5)
 
 ---
 

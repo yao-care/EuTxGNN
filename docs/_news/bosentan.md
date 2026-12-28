@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 
 ## Related News (50)
 
+### [Pregnant woman with abdominal pain and high blood pressure, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQLWJDaUxKaW9Eblk3V3RKNnkwd085dHpySVVJYVE3YU1DaGtfTXAyT1F1RzB1SEpBNmhGb3YzalpjamI3N0s5Q3ktQTMxcEg5MXA1WW1lMzVBZzlYM1dBbjRJMjhXSEllSm5NZHg4Mm5yMENsdjZhdUEwUUhVbk8zXzRwLUdoMTE4c1VETnBOOE9ZbG9fcGlFSUZjWlZ0anFlS2dzVDhGWE9salBDUm94em1Lb09sTTFmWDZmYjc2WUVWTngwa0RsZzMtWjNtVjg?oc=5)
+
+2026-12-25 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQLWJDaUxKaW9Eblk3V3RKNnkwd085dHpySVVJYVE3YU1DaGtfTXAyT1F1RzB1SEpBNmhGb3YzalpjamI3N0s5Q3ktQTMxcEg5MXA1WW1lMzVBZzlYM1dBbjRJMjhXSEllSm5NZHg4Mm5yMENsdjZhdUEwUUhVbk8zXzRwLUdoMTE4c1VETnBOOE9ZbG9fcGlFSUZjWlZ0anFlS2dzVDhGWE9salBDUm94em1Lb09sTTFmWDZmYjc2WUVWTngwa0RsZzMtWjNtVjg?oc=5)
+
+---
+
 ### [Atorvastatin users told ‘stop’ if they have 1 ‘dangerous’ side effect - The Mirror](https://news.google.com/rss/articles/CBMiggFBVV95cUxPaGIxNzN5UFZKekZMWTdKMmM4NDVGQ1ZlVm1ZY2hob0ViRnBpYl8zeXVLaEIwSnVPdFVSTVVqNE1wVlk0R0UtUkRwVFVhMG5DcnVXRE5fblZ4djVtdWVLQjJNUzJXMFlteHJiMTI2UnZEMTFPT0hPOFByMFFyNlBiNkpB0gGHAUFVX3lxTE53czViNDBjTmF5cXRMbGZfZGZZeDYtSFJOVGxtQzg3aldnT3pQNkp2My1ZNjY3bmloaDhvRGdEUEdZSnFXVlYyTWo3REFQTXpvMndGUy1JYkx6aW9sMmJGTTNTczZhUnZ0YXJnQ1YyMDhGcGd4alZzd2VGSHB3MUUxSGs2ZzlGbw?oc=5)
 
 2026-12-24 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">high blood pressure</span>
@@ -529,16 +539,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFd3
 <span class="news-basis">Link: “ipertensione” → original (approved) indication</span>
 
 Source: [My-personaltrainer](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSGFzaGRvQS1xclJ0UHF2TGpjOEp4enBDUWFqd2d4NkprNXV6RVZsUmRYS2Z1VHJXNFpseGcyMDRYZDNSRkdORmVSd09lV1B0MnVMZHJyS3psUE1aYkdQYWg5b09ub1lQRnVFZjlyQk95cTJ4Q1VwNUlCVUJ4TVlBOUJ4QzdtZnNOc2F6RVBlSkJxWG5kMnJOUXZ2dzNyNjJCZUQ1U0FPNlZieWFDSUVZbnY5aTdURkg2eGVVSWk5cDNBY20waDJYYnFoaUFuakZwMXctOUhWcFY2OFNYYnhIbkhuVjU?oc=5)
-
----
-
-### [Hypertension : cette cause hormonale méconnue pourrait toucher un patient sur cinq](https://news.google.com/rss/articles/CBMiekFVX3lxTE5qYnpseWliRjVPX0xtSGpJaTc5UnNTRDN2SllRRnZBYy1oNTlCM3ZmMTRWUVNNWmh5M1NXV0YyWHdNXzVMWmZ1T05IYU1taVdfNXkzX1M5bWxrbUk4ME0zc29jMXFseXF5R0wwYTlXV283Vl9Cemw0Uk5R?oc=5)
-
-2026-12-07 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [ma-sante.news](https://news.google.com/rss/articles/CBMiekFVX3lxTE5qYnpseWliRjVPX0xtSGpJaTc5UnNTRDN2SllRRnZBYy1oNTlCM3ZmMTRWUVNNWmh5M1NXV0YyWHdNXzVMWmZ1T05IYU1taVdfNXkzX1M5bWxrbUk4ME0zc29jMXFseXF5R0wwYTlXV283Vl9Cemw0Uk5R?oc=5)
 
 ---
 

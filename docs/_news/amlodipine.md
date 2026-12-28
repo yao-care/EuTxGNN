@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 
 ## Related News (50)
 
+### [NHS blood pressure medicine alert issued to anyone on amlodipine and ramipril - Daily Express](https://news.google.com/rss/articles/CBMioAFBVV95cUxNOTZ3V21ncFE3cHlRa19xVWpfeVFrSjVGbzFITDBBaFNrTG9KdVVzbElmdEtIOXJqY0o0OEZjR1V1U0dKbEh2Y0N4RDlaTnRzdGMydE94S3lIdjcxOTRJMzBhN29oRVhfU1FhWVJlZVhHeFN2WGtQQ09ka0VVUkRfQXZ6Nk5vNHBXQU5jQzJnU21tSzQxT3Q3WVhFZGF6b3hr0gGmAUFVX3lxTE9idDR0UjlsU1dUUGJPRUNUUzFOa3pvZjdiTEtzb0RXVjJ5Z21Qb0pvSVJMYWRyQ0FCRlNwcWRmZVJPSWxHZGdWem9hZGp1QUZEMHZVZU5nWFpSYlFfWnRVSm5EWm1Dc1lvMG9hSHRXTTFXVUo0T056WGFEa05Sclk2dGdqbkJ5VGRWNEN0bzdraXZGd1dJYjdSUVFKY1l2SXF0Rk5GaUE?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Amlodipine</span>
+
+<span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
+
+Source: [Daily Express](https://news.google.com/rss/articles/CBMioAFBVV95cUxNOTZ3V21ncFE3cHlRa19xVWpfeVFrSjVGbzFITDBBaFNrTG9KdVVzbElmdEtIOXJqY0o0OEZjR1V1U0dKbEh2Y0N4RDlaTnRzdGMydE94S3lIdjcxOTRJMzBhN29oRVhfU1FhWVJlZVhHeFN2WGtQQ09ka0VVUkRfQXZ6Nk5vNHBXQU5jQzJnU21tSzQxT3Q3WVhFZGF6b3hr0gGmAUFVX3lxTE9idDR0UjlsU1dUUGJPRUNUUzFOa3pvZjdiTEtzb0RXVjJ5Z21Qb0pvSVJMYWRyQ0FCRlNwcWRmZVJPSWxHZGdWem9hZGp1QUZEMHZVZU5nWFpSYlFfWnRVSm5EWm1Dc1lvMG9hSHRXTTFXVUo0T056WGFEa05Sclk2dGdqbkJ5VGRWNEN0bzdraXZGd1dJYjdSUVFKY1l2SXF0Rk5GaUE?oc=5)
+
+---
+
 ### [Doctor gives 'issue' statement to anyone on Amlodipine, Ramipril or Losartan - Wales Online](https://news.google.com/rss/articles/CBMimwFBVV95cUxObHlCc3dQU1o0Q18wTFpOSVJ6RXo1RXJDbUZvTTNrRGluTlpZS1NEWkRLM0VCWEhIb2hTSWpJeUFWR0ltRHpIbi1pTWxocDNoZzAySFBtQjhNa2xka3EtY0NqT2x0WE1CVHdHNjhQcHY1RHJfV2NqejBLWURwSHlyd2htZkQxUnlZWXhNOXlrSEtyanNtU2JIUFlhONIBoAFBVV95cUxPSk9TUy1YcUtjclpXRHk4cHBhYkpGRHVTRmFfZExyMnZCcUNEWjZ3N3Vxc25TZVN0RnBDbFhqbU0yazVXOTQ1blEtNHAzMmlNZ1l3czhnaXJzSDNsd09DX09CX2xOSEVRcGx6WE92WWdsWU5jQWZGRTdONC1pd1h1SUkyYnFaMnZhejAzNkpJNUQtZUlZUnI3bm5yOUl5ZE1z?oc=5)
 
 2026-12-27 <span class="news-drug-tag">Amlodipine</span>
@@ -100,6 +110,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
 
 Source: [Wales Online](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlJrNG5KMlBnNEZ2bVVsa1k5Z1hYLTlLcG9odDF0dlZ2OUNGVENLdHNsNXNxU2UtVnhFQzVjczI2bUZ0akFTOTJSR1FyZnF5bVVfaE5vRHNIUEhDaXpHZHE5WkgteHphSFJzMXN2d1pUMVh4dU9rZXBUNHNiVmVXeEFyN2hHT3VjUVZWQm5Fbmp4QdIBlwFBVV95cUxQUUFqLUVRcjJyLW91R09oemZtUVlfcEZOdnBMbFpHZWFOcFJMQkpuWFg3aFBkbVRzM0xzOWJ1WEpxVjY2cDd3dDVLT0JxdGVhUXp3eXNzQ3ZNOEpOMXRHU1VSQ204REtSN2EwUUFxVE1ESEwtODJTV0JleWVWWEJ4cExnckJfSXlIUGMtbWtnM0RnaHZENm53?oc=5)
+
+---
+
+### [Pregnant woman with abdominal pain and high blood pressure, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQLWJDaUxKaW9Eblk3V3RKNnkwd085dHpySVVJYVE3YU1DaGtfTXAyT1F1RzB1SEpBNmhGb3YzalpjamI3N0s5Q3ktQTMxcEg5MXA1WW1lMzVBZzlYM1dBbjRJMjhXSEllSm5NZHg4Mm5yMENsdjZhdUEwUUhVbk8zXzRwLUdoMTE4c1VETnBOOE9ZbG9fcGlFSUZjWlZ0anFlS2dzVDhGWE9salBDUm94em1Lb09sTTFmWDZmYjc2WUVWTngwa0RsZzMtWjNtVjg?oc=5)
+
+2026-12-25 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQLWJDaUxKaW9Eblk3V3RKNnkwd085dHpySVVJYVE3YU1DaGtfTXAyT1F1RzB1SEpBNmhGb3YzalpjamI3N0s5Q3ktQTMxcEg5MXA1WW1lMzVBZzlYM1dBbjRJMjhXSEllSm5NZHg4Mm5yMENsdjZhdUEwUUhVbk8zXzRwLUdoMTE4c1VETnBOOE9ZbG9fcGlFSUZjWlZ0anFlS2dzVDhGWE9salBDUm94em1Lb09sTTFmWDZmYjc2WUVWTngwa0RsZzMtWjNtVjg?oc=5)
 
 ---
 
@@ -534,26 +554,6 @@ Source: [CNews](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNEJzV3ZFSjJ
 <span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [KY3](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbWhFaTA5Y0h6UVpVTUhVUl9Ib3pTUVhTV0t5ajI3eExMUzZuS3JYY1NkTVo4YkliSWhZVkFyY0VGMVBEQzJLWWpjb2g3VEdHbjl6TVVpaDhEUDNxaTJZdnBuc1c3d3k5Y2lTak9ZYUNqOVNBQmxvc1FOeVd5VExCV1JLclJuQklMVmg1UGJRWGpBR2tneHJWUTd4Q3Zlb0g5RUtKT3pB?oc=5)
-
----
-
-### [Boxer undergoes surgery after collapsing and suffering brain bleed in defeat - The Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxPTV9LX2RiWk1WcTNaRGFHTExPLU04cVV6T1FCdU4zc19tanVNTjV4Ty1xLU9HZVZZLWhWUVVsSVBjMWhKd2RCeWFaMGtFcndXNG5yNWdWclJLV01ZSFVEcmlJbUd2NkZSTnNwTk4yOXEwMU1GdVpldEdVV3gyUHF5TDR3SUkxVk1OX3c?oc=5)
-
-2026-12-12 <span class="news-indication-tag">brain bleed</span>
-
-<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxPTV9LX2RiWk1WcTNaRGFHTExPLU04cVV6T1FCdU4zc19tanVNTjV4Ty1xLU9HZVZZLWhWUVVsSVBjMWhKd2RCeWFaMGtFcndXNG5yNWdWclJLV01ZSFVEcmlJbUd2NkZSTnNwTk4yOXEwMU1GdVpldEdVV3gyUHF5TDR3SUkxVk1OX3c?oc=5)
-
----
-
-### [Horror blood pressure warning issued to older adults as doctor reveals 7 simple fixes - Daily Express](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcm85Qmp0SnFHSVk0YTQ5ZkV0OVpPOXU4TngwNkxZRFNVTk9DWElab1ZFSGdwdGdtd09kWlRuYlh6U3FONVJ2cTJKbWlxQTdnMjZwWHREUXFWUHF0VkU3V29pODBfRnYxb21MdEhhTlZESzZnMWttLV9nbFpQLVJ5MC1DdElYcHIzVC15VWVkVkFjSnlzaVNvMXB0Z0phTHVldXfSAacBQVVfeXFMTXVZNjgzcWIyV1FPY0RFX3RvZjBTQy03cXZuNTloaE9RZXFpMU1KOURnRGdTY3poMUpUbVRRNGVydDRDMTlkSE92WGlYM2dYcnlpT3NmN1JrSFVVc0xpa3lUSEpLaWZleGJKTjFpdV9hZ2VTa25BWDBoYnktT2FXQ0FKeWJCdDNaUV9qT3luMEc2OXhhVHpBVDlMbjRpMFlZZDYxc1J6STg?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Daily Express](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcm85Qmp0SnFHSVk0YTQ5ZkV0OVpPOXU4TngwNkxZRFNVTk9DWElab1ZFSGdwdGdtd09kWlRuYlh6U3FONVJ2cTJKbWlxQTdnMjZwWHREUXFWUHF0VkU3V29pODBfRnYxb21MdEhhTlZESzZnMWttLV9nbFpQLVJ5MC1DdElYcHIzVC15VWVkVkFjSnlzaVNvMXB0Z0phTHVldXfSAacBQVVfeXFMTXVZNjgzcWIyV1FPY0RFX3RvZjBTQy03cXZuNTloaE9RZXFpMU1KOURnRGdTY3poMUpUbVRRNGVydDRDMTlkSE92WGlYM2dYcnlpT3NmN1JrSFVVc0xpa3lUSEpLaWZleGJKTjFpdV9hZ2VTa25BWDBoYnktT2FXQ0FKeWJCdDNaUV9qT3luMEc2OXhhVHpBVDlMbjRpMFlZZDYxc1J6STg?oc=5)
 
 ---
 

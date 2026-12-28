@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Rotigotine News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 
 ## Related News (50)
 
+### [The surprising link between ADHD and dementia - The Telegraph](https://news.google.com/rss/articles/CBMikwFBVV95cUxOdDBmMDU2VDVRYnViVU1kZ0p5V3lGT2xCTnpFeHdjNXJFQUpid3VZQUJxWWIxYWsyRDJBZWFrSm1SLW9kM3pzR0VWdF82bXJyN3JxeGhQWU9zRUYwaHNFN2d6REtTdThoYmNLaE1JVlpNRVNmTUkxWl84MDB6UUhUc3lqOUFsRVpMM1p4a09MQ0ZHYlE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMikwFBVV95cUxOdDBmMDU2VDVRYnViVU1kZ0p5V3lGT2xCTnpFeHdjNXJFQUpid3VZQUJxWWIxYWsyRDJBZWFrSm1SLW9kM3pzR0VWdF82bXJyN3JxeGhQWU9zRUYwaHNFN2d6REtTdThoYmNLaE1JVlpNRVNmTUkxWl84MDB6UUhUc3lqOUFsRVpMM1p4a09MQ0ZHYlE?oc=5)
+
+---
+
 ### [Pourquoi la maladie de Parkinson touche-t-elle plus les hommes que les femmes ? - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRHZvckpiMHhsODItR2pmaGhUUll4dUF4RmMtUXJndklnSGlDc0tKa214NTFmMmtrNFBIUGZQdkpKYk9QWEdQWXFKTG1BeDIwXzJWd2xYMmxCS21sT1NxZDNDRUhxWGI4ZmJ1ZmFfZDVJU20tV2pzcVd5S1Z4ZWJsY3NtTnNnY0JEQkZsdXZfVmoxWkNHQnlHUUxGdUtfTThZLV9XYlRZdWc5b0E3TzJZek8wc1BzVzlNdklSblF0NXlfdw?oc=5)
 
 2026-12-26 <span class="news-indication-tag">maladie de Parkinson</span>
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 <span class="news-basis">Link: “maladie de Parkinson” → original (approved) indication</span>
 
 Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRHZvckpiMHhsODItR2pmaGhUUll4dUF4RmMtUXJndklnSGlDc0tKa214NTFmMmtrNFBIUGZQdkpKYk9QWEdQWXFKTG1BeDIwXzJWd2xYMmxCS21sT1NxZDNDRUhxWGI4ZmJ1ZmFfZDVJU20tV2pzcVd5S1Z4ZWJsY3NtTnNnY0JEQkZsdXZfVmoxWkNHQnlHUUxGdUtfTThZLV9XYlRZdWc5b0E3TzJZek8wc1BzVzlNdklSblF0NXlfdw?oc=5)
+
+---
+
+### [Low Placental Growth Factor Levels in Late Pregnancy Linked to Higher ADHD Risk in Children: JAMA... - Medical Dialogues](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTVJJQkRuXzhweXhUYWZETWhHNWRMblNqeE1SdUxPTmg4UVUtTjY0Y3QzanlVZ2VlOEhnVGZUWkltZWh4alVtcEI4a1FEOUhhOEc2U0h6ZGtobm5FRkFBSWotQl9WQnY5Rnh6R0dZM0VzZXVRSUhIOW9pUXI0NVJIQ2hkTnlwa29XQjJHQ0RGMFVVbmlSVlBJVFR5akRuUTE1ekVIelJsdjNWeWdrUEZycjlKenU5ZHJoT054WmJXQWxRSGM4NTd2eEEzUXVpOTI1TUZBd3VORy1iQndyZmpWWk9ydnZ3alRfUVdBamp4SzVXdmV6OUNV0gH8AUFVX3lxTE9SZFlkQnB5MGlibTJEck1tQ214TGo5NDdaU0l5VWJLUFMwS0VQT2FoZW9OZ1NkWjJBZXk0cDNzcnZ2eGJkS1RGSUE5SDc4SktzNkNRaXlnSkMxZ3ZObTNPWmd2QVlxM1VZVTZmZXhmTjMzMWgxaVVRX05FRHVvdjRGX20wNEpreXVwdk4zbFVqSEZJSFpYbWI3NjlsbjN5c1B2ZlVYODBSaDNUNVNqVUhxY1l5cEI0T2o3ZjV4R0JMV3NuLURVcDd0Z1FaR1FnQmNWR2YyM1lVdzQ1VzFQeU1uV3BxeXA0UktZYnN0Sl8xSUxubUJlZ3VSZWtsTQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTVJJQkRuXzhweXhUYWZETWhHNWRMblNqeE1SdUxPTmg4UVUtTjY0Y3QzanlVZ2VlOEhnVGZUWkltZWh4alVtcEI4a1FEOUhhOEc2U0h6ZGtobm5FRkFBSWotQl9WQnY5Rnh6R0dZM0VzZXVRSUhIOW9pUXI0NVJIQ2hkTnlwa29XQjJHQ0RGMFVVbmlSVlBJVFR5akRuUTE1ekVIelJsdjNWeWdrUEZycjlKenU5ZHJoT054WmJXQWxRSGM4NTd2eEEzUXVpOTI1TUZBd3VORy1iQndyZmpWWk9ydnZ3alRfUVdBamp4SzVXdmV6OUNV0gH8AUFVX3lxTE9SZFlkQnB5MGlibTJEck1tQ214TGo5NDdaU0l5VWJLUFMwS0VQT2FoZW9OZ1NkWjJBZXk0cDNzcnZ2eGJkS1RGSUE5SDc4SktzNkNRaXlnSkMxZ3ZObTNPWmd2QVlxM1VZVTZmZXhmTjMzMWgxaVVRX05FRHVvdjRGX20wNEpreXVwdk4zbFVqSEZJSFpYbWI3NjlsbjN5c1B2ZlVYODBSaDNUNVNqVUhxY1l5cEI0T2o3ZjV4R0JMV3NuLURVcDd0Z1FaR1FnQmNWR2YyM1lVdzQ1VzFQeU1uV3BxeXA0UktZYnN0Sl8xSUxubUJlZ3VSZWtsTQ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [WBUR](https://news.google.com/rss/articles/CBMib0FVX3lxTE9nc3ZUVFVfYWpf
 <span class="news-basis">Link: “enfermedad de Parkinson” → original (approved) indication</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxPcGxhWVpYdF80Q04xZWh0RU9SZ2pPSnhVT3hEalJRRDhFVzZvZDZLRkYtSm1qX2owN2diNUFpVDVjVjRRZmlwdGRjUGk3NDhjNldLMDFyaWpYdkw5VHcyYmR1MFdrY3dYRG5DVC1iWFE1eEo1OW8xYXZQQUdhUTJLWTNfbDFpM3pydjFCTk1CNkdmdjdaQ1FyaWgyQQ?oc=5)
-
----
-
-### [Dad accused of breaking both baby's legs gets legal guardian because he has autism and ADHD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQU11OXFXbnhXZjVLVDZLVGptUXI3MlpqcEhDUmRNN2pjeUhpVkxPenVJUjlNV01ldE15MTlCdi1zWjBia1cxamJIUHV3RldzODl2UTdZVlphQkNaNzRNcGRFNzRFNU42NDVXZ0w2TGl5S3VsNUNUaVZzTDNOc2FNMzRoLXpZTUI4Njl6R2RRanQza3R6UXN0SDNDamN4THgxODlOV0lrbFlZR3AzYmRRbDR6Q3dZRmFITXgzWjJCWlNrbVBmU0p6LTdOdTdrWEswTjItVFFISXlSWUxNXzl6ekZQWQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQU11OXFXbnhXZjVLVDZLVGptUXI3MlpqcEhDUmRNN2pjeUhpVkxPenVJUjlNV01ldE15MTlCdi1zWjBia1cxamJIUHV3RldzODl2UTdZVlphQkNaNzRNcGRFNzRFNU42NDVXZ0w2TGl5S3VsNUNUaVZzTDNOc2FNMzRoLXpZTUI4Njl6R2RRanQza3R6UXN0SDNDamN4THgxODlOV0lrbFlZR3AzYmRRbDR6Q3dZRmFITXgzWjJCWlNrbVBmU0p6LTdOdTdrWEswTjItVFFISXlSWUxNXzl6ekZQWQ?oc=5)
-
----
-
-### [Trial tests whether modified DBS aids Parkinson’s speech, thinking - Parkinson's News Today](https://news.google.com/rss/articles/CBMimgFBVV95cUxQY3EtSEpTaE11WEFXa3k0WDZhLTR5MDB1OG9sdENDcWx4c01qS2tjbDlReVktS3drTXZ1ZzdTSEs5TF9uWUNkY2o3Sk9qNEVUSmtTb1ZkRUt0ZEV6ZUotdzFSZGtlSWhEVkZ0ME5xemlxV1dURlB1VU1JMVlzN3BUWTE1aDMxWUpoRmM0bm9ZejczTC1SdGN5Yzl3?oc=5)
-
-2026-12-17 <span class="news-indication-tag">Parkinson's</span> <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
-
-Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMimgFBVV95cUxQY3EtSEpTaE11WEFXa3k0WDZhLTR5MDB1OG9sdENDcWx4c01qS2tjbDlReVktS3drTXZ1ZzdTSEs5TF9uWUNkY2o3Sk9qNEVUSmtTb1ZkRUt0ZEV6ZUotdzFSZGtlSWhEVkZ0ME5xemlxV1dURlB1VU1JMVlzN3BUWTE1aDMxWUpoRmM0bm9ZejczTC1SdGN5Yzl3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Lanadelumab. 9 predicted indications."
 permalink: /news/lanadelumab/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Lanadelumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Lanadelumab?">
-<strong>Lanadelumab</strong> currently has <strong>15 news articles</strong>, with 9 predicted indications.
+<strong>Lanadelumab</strong> currently has <strong>16 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Lanadelumab with the latest 
 <p><a href="{{ '/drugs/lanadelumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
 
 ### ['Healthy' dad had stomach pain - 17 days later he was dead - The Mirror](https://news.google.com/rss/articles/CBMifkFVX3lxTFBvdWNreklLM3BfWjVhTThnSWZ4dGVzUUVHT2c1bTl4SnZ0Y21rR3EwZWJlM1dJRjhHbVFEaFJHQ0thM3lRMFpmbVB6c0l5c2UxekN2SDRkZlhfLUtmc0JwM1VGbGpCVnoyZ05ySEt6VHh1OERHT19Ed1Q3M0pjUdIBgwFBVV95cUxPY3pfVXdnek50NVdsRFZ3OGJqRmstZ0pTR0MyZFRQUG13WW1POUJieEV0NjgyREg5V2pzczNRbzlRblc1UlY4NVR6Rk9NYmR0b0kzTUdWc21uYXR1YjlkelB3cXJUUFlyZVNfN2psS2ZIdVJzV3paWW5UcFBZRG9uWWlUOA?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Lanadelumab with the latest 
 <span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMifkFVX3lxTFBvdWNreklLM3BfWjVhTThnSWZ4dGVzUUVHT2c1bTl4SnZ0Y21rR3EwZWJlM1dJRjhHbVFEaFJHQ0thM3lRMFpmbVB6c0l5c2UxekN2SDRkZlhfLUtmc0JwM1VGbGpCVnoyZ05ySEt6VHh1OERHT19Ed1Q3M0pjUdIBgwFBVV95cUxPY3pfVXdnek50NVdsRFZ3OGJqRmstZ0pTR0MyZFRQUG13WW1POUJieEV0NjgyREg5V2pzczNRbzlRblc1UlY4NVR6Rk9NYmR0b0kzTUdWc21uYXR1YjlkelB3cXJUUFlyZVNfN2psS2ZIdVJzV3paWW5UcFBZRG9uWWlUOA?oc=5)
+
+---
+
+### [Twin-Pregnancy Chemotherapy Case Mimicked Pancreatitis, Report Finds](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNEtHRTJVM0RVS0lqdTJIY3pGWFEzUWNDRF9Sek1HVHloODBtVXNxQlNrVm51eEYzWkp2UkhwbzgzLVZuN0RMVnhld0pKRkNDZEhUdmNFTEtfeWI1YVRhS2ctVjVlMWZYbUhXa0xpcHRLdFRNQXFkYzA4anZ1cGRtdXlfRFNybklaUFVRa0ZTTGc4YUh6d2ZJ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNEtHRTJVM0RVS0lqdTJIY3pGWFEzUWNDRF9Sek1HVHloODBtVXNxQlNrVm51eEYzWkp2UkhwbzgzLVZuN0RMVnhld0pKRkNDZEhUdmNFTEtfeWI1YVRhS2ctVjVlMWZYbUhXa0xpcHRLdFRNQXFkYzA4anZ1cGRtdXlfRFNybklaUFVRa0ZTTGc4YUh6d2ZJ?oc=5)
 
 ---
 

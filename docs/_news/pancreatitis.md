@@ -3,9 +3,9 @@ layout: default
 title: "pancreatitis News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about pancreatitis. 12 articles, 1 related drugs."
+description: "Health news about pancreatitis. 13 articles, 1 related drugs."
 permalink: /news/pancreatitis/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # pancreatitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about pancreatitis?">
-<strong>pancreatitis</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>pancreatitis</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “pancreatitis” and li
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
 
 ### ['Healthy' dad had stomach pain - 17 days later he was dead - The Mirror](https://news.google.com/rss/articles/CBMifkFVX3lxTFBvdWNreklLM3BfWjVhTThnSWZ4dGVzUUVHT2c1bTl4SnZ0Y21rR3EwZWJlM1dJRjhHbVFEaFJHQ0thM3lRMFpmbVB6c0l5c2UxekN2SDRkZlhfLUtmc0JwM1VGbGpCVnoyZ05ySEt6VHh1OERHT19Ed1Q3M0pjUdIBgwFBVV95cUxPY3pfVXdnek50NVdsRFZ3OGJqRmstZ0pTR0MyZFRQUG13WW1POUJieEV0NjgyREg5V2pzczNRbzlRblc1UlY4NVR6Rk9NYmR0b0kzTUdWc21uYXR1YjlkelB3cXJUUFlyZVNfN2psS2ZIdVJzV3paWW5UcFBZRG9uWWlUOA?oc=5)
 
 2026-12-27
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMifkFVX3lxTFBvdWNreklLM3BfWjVhTThnSWZ4dGVzUUVHT2c1bTl4SnZ0Y21rR3EwZWJlM1dJRjhHbVFEaFJHQ0thM3lRMFpmbVB6c0l5c2UxekN2SDRkZlhfLUtmc0JwM1VGbGpCVnoyZ05ySEt6VHh1OERHT19Ed1Q3M0pjUdIBgwFBVV95cUxPY3pfVXdnek50NVdsRFZ3OGJqRmstZ0pTR0MyZFRQUG13WW1POUJieEV0NjgyREg5V2pzczNRbzlRblc1UlY4NVR6Rk9NYmR0b0kzTUdWc21uYXR1YjlkelB3cXJUUFlyZVNfN2psS2ZIdVJzV3paWW5UcFBZRG9uWWlUOA?oc=5)
+
+---
+
+### [Twin-Pregnancy Chemotherapy Case Mimicked Pancreatitis, Report Finds](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNEtHRTJVM0RVS0lqdTJIY3pGWFEzUWNDRF9Sek1HVHloODBtVXNxQlNrVm51eEYzWkp2UkhwbzgzLVZuN0RMVnhld0pKRkNDZEhUdmNFTEtfeWI1YVRhS2ctVjVlMWZYbUhXa0xpcHRLdFRNQXFkYzA4anZ1cGRtdXlfRFNybklaUFVRa0ZTTGc4YUh6d2ZJ?oc=5)
+
+2026-12-26
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNEtHRTJVM0RVS0lqdTJIY3pGWFEzUWNDRF9Sek1HVHloODBtVXNxQlNrVm51eEYzWkp2UkhwbzgzLVZuN0RMVnhld0pKRkNDZEhUdmNFTEtfeWI1YVRhS2ctVjVlMWZYbUhXa0xpcHRLdFRNQXFkYzA4anZ1cGRtdXlfRFNybklaUFVRa0ZTTGc4YUh6d2ZJ?oc=5)
 
 ---
 

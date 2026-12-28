@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "chronic sinusitis (chronic rhinosinusitis) News"
+title: "chronic rhinosinusitis News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about chronic sinusitis (chronic rhinosinusitis). 5 articles, 2 related drugs."
+description: "Health news about chronic rhinosinusitis. 4 articles, 2 related drugs."
 permalink: /news/chronic-rhinosinusitis/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
-# chronic sinusitis (chronic rhinosinusitis) News
+# chronic rhinosinusitis News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about chronic sinusitis (chronic rhinosinusitis)?">
-<strong>chronic sinusitis (chronic rhinosinusitis)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about chronic rhinosinusitis?">
+<strong>chronic rhinosinusitis</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “chronic sinusitis” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “chronic rhinosinusitis” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “chronic sinusitis” a
 </ul>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Verekitug Shows Promise in Treating Chronic Rhinosinusitis With Nasal Polyps, Finds Study - Medical Dialogues](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUUFyTl9SVUZsa0VjVkluRTJEZXA2Vm81YWxjRm41YVlLTmdqaHlDYjJod3Q2UVBqcGpVNWxHcnF5cDlMdXdUaEtTZmtOTmRNT2p6dHBmcDBhV2tSbGVwVWxQT3RpMmp6cGIzQmdRRUE2eTB4S3Y4R2NvdmREbE5OdXFRQnVMVGtqUXhERU9VTzh3dnVrUWRXQTkzcVBaaXBHWEIyYUcwdFphR3J6MmtKUlUwWlBxX0I4dWNtS0pkT0NpZmw2OEh4V0lJMkHSAdIBQVVfeXFMTzFQa3ZqRlFvUmpsRElTRjdZTk1TYlpYUjZBZTZPa3phWmh5U0NHWWN1SzFIS2ljSnNILVRwY05xRGN2UUVjei1UYUFqMkd5eVBObHhJZUMwMGVRS19GdHgwcXR5ZnM2RWVFM1hxVUVRVWV0WDNPaUFBVVp6blI4STFieHBEWjlPQmRBQ3RMd0VJWlBERk5zTEZqQXozWDktUDVzVnJKY3Z1cjlTT0wxMU9DaHdxZ2F1YTNuTjUyQzdXSWxlMEd4WG1lcmd4U3hoQjRR?oc=5)
 
@@ -62,14 +62,6 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUg
 2026-12-03
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOREEwV1d0dURpVzZ6SFE0Y3ZmaFJmNHZwR2RVZXluR2czWFd0RjRRU0pVc2hJT21mZ2dXYlBqRDUyOEItazc3dGttTXo4NnQyakRubXVTVHFrX0V1TlZHTjFyQ1Fvc3F4NDRpWFRpR3VLX1JNWFQxWlJEY01iREhIVVYyZlFySTc0R3hCcjNNT2ZwWE52enJac3hoWDFBTXM?oc=5)
-
----
-
-### [Chronic sinusitis linked to higher risk of multiple inflammatory diseases: Study](https://news.google.com/rss/articles/CBMiakFVX3lxTE1qNWFGNlVXX0thRDhFTTZzT1I4R01QdVR5by1UeHZxNHY2VTRIakxOd3A2aDV6aktvX0I0Zmg4RExQVEhHb3Z0V0NQek5CUGMwZ2MtMXdsZ3J4N1pwalNzbnFLSEl3YkppVVE?oc=5)
-
-2026-11-28
-
-Source: [Daijiworld](https://news.google.com/rss/articles/CBMiakFVX3lxTE1qNWFGNlVXX0thRDhFTTZzT1I4R01QdVR5by1UeHZxNHY2VTRIakxOd3A2aDV6aktvX0I0Zmg4RExQVEhHb3Z0V0NQek5CUGMwZ2MtMXdsZ3J4N1pwalNzbnFLSEl3YkppVVE?oc=5)
 
 ---
 

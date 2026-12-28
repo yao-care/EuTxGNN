@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Omalizumab. 9 predicted indications."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Omalizumab News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Omalizumab with the latest h
 </div>
 
 ## Related News (50)
+
+### [El humo de las chimeneas puede agravar el asma y la EPOC - Diario de Sevilla](https://news.google.com/rss/articles/CBMinwFBVV95cUxORDFoQ0lPaDAxbDh2cDJUOUk3em5Rd0ZqSWdRVUN5UnlqT2tEV1B5UlBaajY5LVNPQ081bTdmS0t1NE1VNVE5TGlpQzU1N25WemxaOWQwWG1MTHJPWDVGZDdXQVZHVTZaT2MySmZpX3NiMmY2RlJyMUVVSlptbTdwRlRxd096cE1SRGliWi1DTDhfeVQ2VXJEdURtVmdHc0HSAaQBQVVfeXFMTVdnaE1pLUwwN1I3WFhudC1ydnExSzBlWmRnbUlCT3JmR2xGcjZQQjg3ZDhESEdDbDZyRDBGanhSSVAxR3phUnpKeVlBbkF3bHE3aGJ6MEpPTk9lOFFzcjlHN3VCU1hzcE1JcVNJeVhZblVTYlJRamI1N1JXZnJUZVVST2NfRHUwX3lmbjRocE5RRGExVk1nUnlFVThsT3NUTFl5TTY?oc=5)
+
+2026-12-28 <span class="news-indication-tag">asma</span>
+
+<span class="news-basis">Link: “asma” → original (approved) indication</span>
+
+Source: [Diario de Sevilla](https://news.google.com/rss/articles/CBMinwFBVV95cUxORDFoQ0lPaDAxbDh2cDJUOUk3em5Rd0ZqSWdRVUN5UnlqT2tEV1B5UlBaajY5LVNPQ081bTdmS0t1NE1VNVE5TGlpQzU1N25WemxaOWQwWG1MTHJPWDVGZDdXQVZHVTZaT2MySmZpX3NiMmY2RlJyMUVVSlptbTdwRlRxd096cE1SRGliWi1DTDhfeVQ2VXJEdURtVmdHc0HSAaQBQVVfeXFMTVdnaE1pLUwwN1I3WFhudC1ydnExSzBlWmRnbUlCT3JmR2xGcjZQQjg3ZDhESEdDbDZyRDBGanhSSVAxR3phUnpKeVlBbkF3bHE3aGJ6MEpPTk9lOFFzcjlHN3VCU1hzcE1JcVNJeVhZblVTYlJRamI1N1JXZnJUZVVST2NfRHUwX3lmbjRocE5RRGExVk1nUnlFVThsT3NUTFl5TTY?oc=5)
+
+---
 
 ### [Meet baby Caleb. His parents were told he would not survive before they even met him—now they just want to watch a film together in matching Christmas pyjamas ❤️‍🩹
 
@@ -542,16 +552,6 @@ Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMiqAFBVV95cUx
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
 
 Source: [AJMC](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0NyUTJ3dzRScGRLUEQzS3p1NkkwOTdBMzVuT0FOYVNITnZsa1pLVU9jZWR3Qmh1WUVlTUhoVVhFWnlkaTJpa3VfMUREOXVwRlFRcFlpMnpwM2tWQWlBSzVrTW5uaVRlOHcyQlRaaWJ6X3JJVmpGWlF0NjNsSzhJMzhIZndvZUhuYWV2VnBISllHTnB6RXZlSmdWd2pfQnli?oc=5)
-
----
-
-### [Atopic Dermatitis Can Reach Symptom '0' With Active Treatment](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUlpkcjQ2cmhrcUphOWhnaGRhSXZBajN2cnItTXQzLTBnVng2TDRyTnY0anJmSEJOZDNza1J1OVZyLWR2eTdGRmEwYXQ5M1Zld010bkFtR2J1eTR4aXhxLXZ0dWZBTy1fTTFIcklrV3c3aHRNeDlGQzNuNUJvQnhzbFc5cWM3cDE2?oc=5)
-
-2026-12-08 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUlpkcjQ2cmhrcUphOWhnaGRhSXZBajN2cnItTXQzLTBnVng2TDRyTnY0anJmSEJOZDNza1J1OVZyLWR2eTdGRmEwYXQ5M1Zld010bkFtR2J1eTR4aXhxLXZ0dWZBTy1fTTFIcklrV3c3aHRNeDlGQzNuNUJvQnhzbFc5cWM3cDE2?oc=5)
 
 ---
 

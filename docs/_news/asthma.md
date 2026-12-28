@@ -3,9 +3,9 @@ layout: default
 title: "asma (asthma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about asma (asthma). 28 articles, 3 related drugs."
+description: "Health news about asma (asthma). 29 articles, 3 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # asma (asthma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about asma (asthma)?">
-<strong>asma (asthma)</strong> currently has <strong>28 news articles</strong> and 3 related drugs.
+<strong>asma (asthma)</strong> currently has <strong>29 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “asma” and lists the 
 </ul>
 </div>
 
-## Related News (28)
+## Related News (29)
+
+### [El humo de las chimeneas puede agravar el asma y la EPOC - Diario de Sevilla](https://news.google.com/rss/articles/CBMinwFBVV95cUxORDFoQ0lPaDAxbDh2cDJUOUk3em5Rd0ZqSWdRVUN5UnlqT2tEV1B5UlBaajY5LVNPQ081bTdmS0t1NE1VNVE5TGlpQzU1N25WemxaOWQwWG1MTHJPWDVGZDdXQVZHVTZaT2MySmZpX3NiMmY2RlJyMUVVSlptbTdwRlRxd096cE1SRGliWi1DTDhfeVQ2VXJEdURtVmdHc0HSAaQBQVVfeXFMTVdnaE1pLUwwN1I3WFhudC1ydnExSzBlWmRnbUlCT3JmR2xGcjZQQjg3ZDhESEdDbDZyRDBGanhSSVAxR3phUnpKeVlBbkF3bHE3aGJ6MEpPTk9lOFFzcjlHN3VCU1hzcE1JcVNJeVhZblVTYlJRamI1N1JXZnJUZVVST2NfRHUwX3lmbjRocE5RRGExVk1nUnlFVThsT3NUTFl5TTY?oc=5)
+
+2026-12-28
+
+Source: [Diario de Sevilla](https://news.google.com/rss/articles/CBMinwFBVV95cUxORDFoQ0lPaDAxbDh2cDJUOUk3em5Rd0ZqSWdRVUN5UnlqT2tEV1B5UlBaajY5LVNPQ081bTdmS0t1NE1VNVE5TGlpQzU1N25WemxaOWQwWG1MTHJPWDVGZDdXQVZHVTZaT2MySmZpX3NiMmY2RlJyMUVVSlptbTdwRlRxd096cE1SRGliWi1DTDhfeVQ2VXJEdURtVmdHc0HSAaQBQVVfeXFMTVdnaE1pLUwwN1I3WFhudC1ydnExSzBlWmRnbUlCT3JmR2xGcjZQQjg3ZDhESEdDbDZyRDBGanhSSVAxR3phUnpKeVlBbkF3bHE3aGJ6MEpPTk9lOFFzcjlHN3VCU1hzcE1JcVNJeVhZblVTYlJRamI1N1JXZnJUZVVST2NfRHUwX3lmbjRocE5RRGExVk1nUnlFVThsT3NUTFl5TTY?oc=5)
+
+---
 
 ### [Los neumólogos alertan: los cambios de domicilio y el humo en Navidad disparan las crisis de asma y EPOC - KISS FM](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa1ZOR0o3MGQxT2F0cE5mZ3lTX0QxZHNkXzY5dUJVdkt1b1MzRS1wZWVIS1dXNDRVcnJFSWxRZWcyR3BCU092eVd3enYtUjZJZk5ET0RjYTRfYWhVUng4VW96M2xoWm9lemF0bHo5dnJFU2pPM2lReUNXSFYtQWpGZGt5QkpFd0l2akNaSzFZVVFXVlRCSExaZ0dnMzNPdGFaTHRJaUZTQXEtTDJHVWQ5NGxSTGM4TkFjbGp1aHJRdl91ckNOT1lTWWx3Vkl0aENaQmtZ?oc=5)
 

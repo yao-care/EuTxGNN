@@ -46,7 +46,7 @@ This page combines the AI-predicted indications for Inotersen with the latest he
 
 ### [Uni students urged to get meningitis vaccine before deadline](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xZ0NvTVlnLVZJWTdQYzJZSkhLM1h1cnVQQTlGZ0d6VEgyV0FVWVhlVTJMMldaQmRSWlVxaEZTQ1Nwc3ZIeUtUNFpVMmxPVGtwT3FBMjRPWEJwNUE?oc=5)
 
-2026-12-27 <span class="news-indication-tag">meningitis</span>
+2026-12-28 <span class="news-indication-tag">meningitis</span>
 
 <span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
 
@@ -71,6 +71,16 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OdTdTdXlrdnF0U
 <span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
 
 Source: [Cambrian News](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYzhnLUtSWUg0T0ZFaHNSZFBMV3FuMFNnOGRlZFdNRVJNdC1xb3dVVkdsa1FEUHptdUV1X0ZSckgtejhJWUpnTlZFdm1tN01MTWRUY3E2RjRMVnhkcFoyQldLcDJzUHFkRGdYRVI0dzJZYXFxdTVEMF81U2tFdlBtczdkUUZWWHFNMGRCRXJWZEFOWkE?oc=5)
+
+---
+
+### [Pseudomyxoma Peritonei Presenting With Ascites and Bacterial Peritonitis: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjVyMTJ3YUZSdjBHclpVODhsVGlsMUVDVm5BcENQd3BleEQ0LS1uRzdxVDRSeHJfRnVVOVJCdE1tX25pYkxocXJKVTlySU84MmFJSU5kSWxfY25ianJ5cjl6RXU2XzQxalJGOTlUV0p6bk5BekpqQXZBU3otQ0F5TTBpdm5jOGVHdjV2NnV4WV9BcGlhbG9SMVFtTkt3WUlOaEZsb1FES2hoOE1uaHRiclhyODFzbVhRdnZoeDdpRERIVlZUQVM3eHNVU2FnWXM?oc=5)
+
+2026-12-27 <span class="news-indication-tag">peritonitis</span>
+
+<span class="news-basis">Link: “peritonitis” → predicted indication “peritonitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjVyMTJ3YUZSdjBHclpVODhsVGlsMUVDVm5BcENQd3BleEQ0LS1uRzdxVDRSeHJfRnVVOVJCdE1tX25pYkxocXJKVTlySU84MmFJSU5kSWxfY25ianJ5cjl6RXU2XzQxalJGOTlUV0p6bk5BekpqQXZBU3otQ0F5TTBpdm5jOGVHdjV2NnV4WV9BcGlhbG9SMVFtTkt3WUlOaEZsb1FES2hoOE1uaHRiclhyODFzbVhRdnZoeDdpRERIVlZUQVM3eHNVU2FnWXM?oc=5)
 
 ---
 
@@ -541,16 +551,6 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iMVh4RHZGRWNXb
 <span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
 
 Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMXNUb3RKeWx0eF96MUZpdDI0QkhfWHhra2Jra2tLQm1XSzdVb2N3bVZDVnE5bmJnNFpjT2tMSzd5XzA4Q05zYmkyZEY5Ql9iYl9MeUdKaVI1ZVJVQUtwODVSa2swcHVTSXJyc244T2dUYkJuZlAwMUhpTGJKZ21zMURtMEktVnJMV2lISUFQdWx1aXBabm1ZWDEtZE1HVmE2cjZBTUhWQ1pyQQ?oc=5)
-
----
-
-### [Pablo Guede's appendicitis wound reopens during Alianza Lima's 1-0 final win over Universitario](https://news.google.com/rss/articles/CBMiT0FVX3lxTE90bWZNNi1fYlktNXQyTjM5VFNCR1dVQ0M1LU5fTDcyV0FkQVhIOXJiMzV5UGdYRlV4UWxMRGl1RkI4eUg2azFjaW5QeFdpSVk?oc=5)
-
-2026-12-09 <span class="news-indication-tag">appendicitis</span>
-
-<span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
-
-Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE90bWZNNi1fYlktNXQyTjM5VFNCR1dVQ0M1LU5fTDcyV0FkQVhIOXJiMzV5UGdYRlV4UWxMRGl1RkI4eUg2azFjaW5QeFdpSVk?oc=5)
 
 ---
 
