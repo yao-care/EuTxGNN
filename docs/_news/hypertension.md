@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about high blood pressure (hypertension). 50 articles, 6 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # high blood pressure (hypertension) News
@@ -49,14 +49,6 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMiggFBVV95cUxPaGIxNz
 2026-12-24
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeGpuYmlSazNZQUZBcTAtWi1rcVV0RlZtaVBnWklOWFZ1bzRRUV9SNDVKY2wtTWhOdEtlWV9UTjVyNzQ3azlaTEFfMDBYV1daY3ZuYnI5d0ViaDBIZTZ5VWNrTXdiNDQ1M2VZMFhqZHBQNWNGYTJCWW1vR2RlUDZiY1FjMU5IOUNWS2NQanlkQjN3dUVRQlBCUVVnZ0t4SUFHazN3YkljdnlmN2pEQU1GWndGTHV5aWxIektBM0lxaHN0VmM4TzlyZVVEMzFvMUQxS1o4MjBDT0xQVlAw0gHiAUFVX3lxTFB4Mk9YMlJKYk1kWkVvQnhpSXZSakp1dVlUbmtiVXJpenlwV09hMU92cDd6OE00WWNaX2M2SzRHY1pTbUFSSEtNclBReFkzbXN2R3JsWkhiWTFWYnp5dXB4ZHFVS2d0RlJIdFpHQUZoanFRNTZ6VE82QVFxYV9jaXBjWkppV0w2M2VLcXVrYS16WDZXMWx4aTdUY3JsTkVKa1B0a0FLalZDSDItbzZ6eVg5MkFReDZwMVAwek5qaW1laXQxcFJUQnVzV3h3VUxvV1RxeGh5akVVcmU5ZmFPQ2RPNkE?oc=5)
-
----
-
-### [Pharmacist warns Atorvastatin users to watch for these serious symptoms - Nottingham Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjRZall4UnQyemZINlk1emwxYkdfSTJBZk9MckgyU1JXclF5bjJCSTJYVVNXekctU1JNYzN3eGk2ZnItNWZHVk9mM004ZloybjBqaEhLbGRMLVFoSVJqUHZ2b01jbUs0UjlEeTBlWWNGMDliU3J0UVRaaXFORXdYbDRON3h0WjdmVjJESktFUkZna0tVX01QdU1JNUg4aUgxWmfSAacBQVVfeXFMTnk5LVpSdVRBLUN5T2xBTjM0YlBEVVM1dDgzU1E3Rk1iZ0gzQmRva0s5d3hFTVQyNUpvUWpRM1hkdGJwOGVUZUJyc3U1QXhkVG1xVUY2MGdUSURpLTg0YlA2Qks4RVlqZkVheVhyQUpBUWpROUtwVmZneVFzU0FnZ3hoa2gwSFFyNnUtcC1ScWRKYXhwTl9hbEVpOFlHXzhiOGo2dDVVZ0E?oc=5)
-
-2026-12-23
-
-Source: [Nottingham Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjRZall4UnQyemZINlk1emwxYkdfSTJBZk9MckgyU1JXclF5bjJCSTJYVVNXekctU1JNYzN3eGk2ZnItNWZHVk9mM004ZloybjBqaEhLbGRMLVFoSVJqUHZ2b01jbUs0UjlEeTBlWWNGMDliU3J0UVRaaXFORXdYbDRON3h0WjdmVjJESktFUkZna0tVX01QdU1JNUg4aUgxWmfSAacBQVVfeXFMTnk5LVpSdVRBLUN5T2xBTjM0YlBEVVM1dDgzU1E3Rk1iZ0gzQmRva0s5d3hFTVQyNUpvUWpRM1hkdGJwOGVUZUJyc3U1QXhkVG1xVUY2MGdUSURpLTg0YlA2Qks4RVlqZkVheVhyQUpBUWpROUtwVmZneVFzU0FnZ3hoa2gwSFFyNnUtcC1ScWRKYXhwTl9hbEVpOFlHXzhiOGo2dDVVZ0E?oc=5)
 
 ---
 
@@ -433,6 +425,14 @@ Source: [BikeRadar](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWDBpczR
 2026-11-28
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMikAFBVV95cUxQLUJJSTQ5Qmp4NmRObF9MYWNhUHh0bk9fSF9mczQxdlZLQTRXRzF2VDlmV2FnV3R5SHhfRkxBUHYwR2E0VFM1NFF4ZFlFMWdlSW0wNmFfT3UzcXlZcl9WSm8xTV8wX0ZRc281SE5fN2pUMmFSeUNuRm9oQTRGRjBGZmpBTzBDT0YtNzY1QlZzWFc?oc=5)
+
+---
+
+### [Mantener un horario fijo para dormir puede ser clave para proteger el corazón](https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3ZQVnRvX1JlUXd2NGRNNHM4aWtuY3E0YXdndEpkb3hsVHc1XzRmT3RWTllLZHlZOEZYWXp1QWlxU25tYXJ2cUVraWtHZzNnalh6RVdxWXFBMnMxRl93RzdqZ2lpNXFrYmNKZXhmNkNPTVdLY0cwUjVsNmxkaktZU2E0cHpGQnYxbW5SWUJjdE5qZnNMZUhJLU1oZjlQT1hPRXVFTXJwQlF6ZnU2RXdRZF9aYzRQdzA?oc=5)
+
+2026-11-28
+
+Source: [ConSalud](https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3ZQVnRvX1JlUXd2NGRNNHM4aWtuY3E0YXdndEpkb3hsVHc1XzRmT3RWTllLZHlZOEZYWXp1QWlxU25tYXJ2cUVraWtHZzNnalh6RVdxWXFBMnMxRl93RzdqZ2lpNXFrYmNKZXhmNkNPTVdLY0cwUjVsNmxkaktZU2E0cHpGQnYxbW5SWUJjdE5qZnNMZUhJLU1oZjlQT1hPRXVFTXJwQlF6ZnU2RXdRZF9aYzRQdzA?oc=5)
 
 ---
 

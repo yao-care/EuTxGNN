@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Amlodipine News
@@ -150,16 +150,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS3BXOWZLN2NHS0xJeTdIckwzanNYZkQ2cDhoc2ROWS05NGxjTkp1ME1sb1JJSVM3YlpKakQtV1dWSUlOcWNBNUpPeF9FTDRCak83bjlZUzdVbHVGdXFLaHppb1IxS3UwOVIwd3ppUUlSaWhhQVhRUnd5Q3dWV2RiSTVhYVJ4RUF5RGxOakFBMmdYQjBHaG96QXRmQl9QOUhqTXNmakxiM0wwdnZ5OHpUQWcySzFVNVh1STVWc2M5aU51eGRYdmtmVQ?oc=5)
-
----
-
-### [Pharmacist warns Atorvastatin users to watch for these serious symptoms - Nottingham Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjRZall4UnQyemZINlk1emwxYkdfSTJBZk9MckgyU1JXclF5bjJCSTJYVVNXekctU1JNYzN3eGk2ZnItNWZHVk9mM004ZloybjBqaEhLbGRMLVFoSVJqUHZ2b01jbUs0UjlEeTBlWWNGMDliU3J0UVRaaXFORXdYbDRON3h0WjdmVjJESktFUkZna0tVX01QdU1JNUg4aUgxWmfSAacBQVVfeXFMTnk5LVpSdVRBLUN5T2xBTjM0YlBEVVM1dDgzU1E3Rk1iZ0gzQmRva0s5d3hFTVQyNUpvUWpRM1hkdGJwOGVUZUJyc3U1QXhkVG1xVUY2MGdUSURpLTg0YlA2Qks4RVlqZkVheVhyQUpBUWpROUtwVmZneVFzU0FnZ3hoa2gwSFFyNnUtcC1ScWRKYXhwTl9hbEVpOFlHXzhiOGo2dDVVZ0E?oc=5)
-
-2026-12-23 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “amlodipine” → the news mentions this drug; “high blood pressure” → original (approved) indication</span>
-
-Source: [Nottingham Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjRZall4UnQyemZINlk1emwxYkdfSTJBZk9MckgyU1JXclF5bjJCSTJYVVNXekctU1JNYzN3eGk2ZnItNWZHVk9mM004ZloybjBqaEhLbGRMLVFoSVJqUHZ2b01jbUs0UjlEeTBlWWNGMDliU3J0UVRaaXFORXdYbDRON3h0WjdmVjJESktFUkZna0tVX01QdU1JNUg4aUgxWmfSAacBQVVfeXFMTnk5LVpSdVRBLUN5T2xBTjM0YlBEVVM1dDgzU1E3Rk1iZ0gzQmRva0s5d3hFTVQyNUpvUWpRM1hkdGJwOGVUZUJyc3U1QXhkVG1xVUY2MGdUSURpLTg0YlA2Qks4RVlqZkVheVhyQUpBUWpROUtwVmZneVFzU0FnZ3hoa2gwSFFyNnUtcC1ScWRKYXhwTl9hbEVpOFlHXzhiOGo2dDVVZ0E?oc=5)
 
 ---
 
@@ -554,6 +544,16 @@ Source: [KY3](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbWhFaTA5Y0h6U
 <span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxPTV9LX2RiWk1WcTNaRGFHTExPLU04cVV6T1FCdU4zc19tanVNTjV4Ty1xLU9HZVZZLWhWUVVsSVBjMWhKd2RCeWFaMGtFcndXNG5yNWdWclJLV01ZSFVEcmlJbUd2NkZSTnNwTk4yOXEwMU1GdVpldEdVV3gyUHF5TDR3SUkxVk1OX3c?oc=5)
+
+---
+
+### [Horror blood pressure warning issued to older adults as doctor reveals 7 simple fixes - Daily Express](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcm85Qmp0SnFHSVk0YTQ5ZkV0OVpPOXU4TngwNkxZRFNVTk9DWElab1ZFSGdwdGdtd09kWlRuYlh6U3FONVJ2cTJKbWlxQTdnMjZwWHREUXFWUHF0VkU3V29pODBfRnYxb21MdEhhTlZESzZnMWttLV9nbFpQLVJ5MC1DdElYcHIzVC15VWVkVkFjSnlzaVNvMXB0Z0phTHVldXfSAacBQVVfeXFMTXVZNjgzcWIyV1FPY0RFX3RvZjBTQy03cXZuNTloaE9RZXFpMU1KOURnRGdTY3poMUpUbVRRNGVydDRDMTlkSE92WGlYM2dYcnlpT3NmN1JrSFVVc0xpa3lUSEpLaWZleGJKTjFpdV9hZ2VTa25BWDBoYnktT2FXQ0FKeWJCdDNaUV9qT3luMEc2OXhhVHpBVDlMbjRpMFlZZDYxc1J6STg?oc=5)
+
+2026-12-12 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Daily Express](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcm85Qmp0SnFHSVk0YTQ5ZkV0OVpPOXU4TngwNkxZRFNVTk9DWElab1ZFSGdwdGdtd09kWlRuYlh6U3FONVJ2cTJKbWlxQTdnMjZwWHREUXFWUHF0VkU3V29pODBfRnYxb21MdEhhTlZESzZnMWttLV9nbFpQLVJ5MC1DdElYcHIzVC15VWVkVkFjSnlzaVNvMXB0Z0phTHVldXfSAacBQVVfeXFMTXVZNjgzcWIyV1FPY0RFX3RvZjBTQy03cXZuNTloaE9RZXFpMU1KOURnRGdTY3poMUpUbVRRNGVydDRDMTlkSE92WGlYM2dYcnlpT3NmN1JrSFVVc0xpa3lUSEpLaWZleGJKTjFpdV9hZ2VTa25BWDBoYnktT2FXQ0FKeWJCdDNaUV9qT3luMEc2OXhhVHpBVDlMbjRpMFlZZDYxc1J6STg?oc=5)
 
 ---
 

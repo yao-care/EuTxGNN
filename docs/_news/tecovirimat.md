@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 10 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Tecovirimat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
 
 ### [Kugwemeni ukubofela noma yini ngamaholidi: Ungoti](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZmY1emtvNVZ1SjM2QndNbUtqR1RHbC1NQkE4MmVlVEp2TEhmWFJBWXJpUlpnVW80QnV6dEZiVkd0X3pRWVlaLXVPWXoxMzNVT0dBUnpiOFhxcHRWcEZOUjFXVzIyRlIzVGxRXzNBN3YwcVVaQ2NvOERELTdoZWxXbXh2MEpTMVE0akRJUzBkWFFxdy1PSmNTOTh6ZEhRcDVjOGdVOUpXUElTNDQ?oc=5)
 
@@ -91,6 +91,16 @@ Source: [Luxus Plus](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdmN6aV
 <span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
 
 Source: [Haute Living](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTE9UdmR6T01xbVV6c2M0bURNNnpiYkR0VDdVUm13d2lHT2R5RTlGd1Y2TDJkTW9lX3JDYjZVMnN2YTFtX0ZNaUYyUUlTUFpmZWw3RkNiMkJMdHU0YWlCanFlcFRGTnZqVG9WYktENERCbEt0dW10aWFQX0FVdXZjLUU1THIxdVNPSW5uY3VBb3NZR3c?oc=5)
+
+---
+
+### [SureTech Investments Limited Partnership Market Cap – TASE:STEC](https://news.google.com/rss/articles/CBMid0FVX3lxTE5wMjBtLUxCanF4eTRBT3BCRzV5LUxiTEJJNVJwNUYzdE5yOWJQYy02c2RlMXVBQUxmV2VyLXFpdGZNbHNIQWhPZFdpN1F4Z2JLVEllcjBDOThJbks3NVF4Wk5ON3B3Y1RjNE9lZmp3c3VvSlAzOXRZ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">STEC</span>
+
+<span class="news-basis">Link: “STEC” → predicted indication “escherichia coli infection” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE5wMjBtLUxCanF4eTRBT3BCRzV5LUxiTEJJNVJwNUYzdE5yOWJQYy02c2RlMXVBQUxmV2VyLXFpdGZNbHNIQWhPZFdpN1F4Z2JLVEllcjBDOThJbks3NVF4Wk5ON3B3Y1RjNE9lZmp3c3VvSlAzOXRZ?oc=5)
 
 ---
 

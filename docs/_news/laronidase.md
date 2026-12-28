@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Laronidase. 1 predicted indications."
 permalink: /news/laronidase/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Laronidase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Laronidase?">
-<strong>Laronidase</strong> currently has <strong>27 news articles</strong>, with 1 predicted indications.
+<strong>Laronidase</strong> currently has <strong>28 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Laronidase with the latest h
 <p><a href="{{ '/drugs/laronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [Scott Sanfilippo records U.S. war ship from MS Volendam cruise ship near Cuba - WPLG Local 10](https://news.google.com/rss/articles/CBMivwFBVV95cUxOekpJYnJCWHpKNUhseUdFV2tHSGtLRncwVm9LREdZRG9ackRlXzIzZmlZb3l4aTZtNlRUZ3dVUUs0Q25TQkZLSXdULVRyTEROdFRTUjlBWmpTSEJWdW1NUjJvcjJTWHFrLVhZQUFwVlhSemxCOU1PSVBpZ3Y1ZmFpRGhTVFBodC10RTFJVzUwajgyV1hhTUNkWFY2SWd0NkxCdFNkLWlDcFdFWjZNeHhaT2RTRGlFRzJlM0t5TmhQZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Sanfilippo</span>
+
+<span class="news-basis">Link: “Sanfilippo” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [WPLG Local 10](https://news.google.com/rss/articles/CBMivwFBVV95cUxOekpJYnJCWHpKNUhseUdFV2tHSGtLRncwVm9LREdZRG9ackRlXzIzZmlZb3l4aTZtNlRUZ3dVUUs0Q25TQkZLSXdULVRyTEROdFRTUjlBWmpTSEJWdW1NUjJvcjJTWHFrLVhZQUFwVlhSemxCOU1PSVBpZ3Y1ZmFpRGhTVFBodC10RTFJVzUwajgyV1hhTUNkWFY2SWd0NkxCdFNkLWlDcFdFWjZNeHhaT2RTRGlFRzJlM0t5TmhQZw?oc=5)
+
+---
 
 ### [Mom Raising Money for Son, 6, with Childhood Dementia Learns Someone Is Using His Story to Scam Donors](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3dYSUY1Y2FXWU96aFFCclpVQ0ozZi1Ucmc3Rk1yYnVLaVN2UGhodFlRYVV4M2JObXMtZ19VZVp4SkE5TFVwUTc3dXFGNkMzM3RaNU1PVGxfN203QXczY2Zwc1hXMURmakVmVGJhaUFvcVpMdWFLc3YzZkxtZmh2ZjVGQnVEZE5Mb1J2bDBiY3dKLUc4bTBQcGFlR0Y4dVJwY2Fv?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about meningitis (infectious meningitis). 50 articles, 1 related drugs."
 permalink: /news/infectious-meningitis/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # meningitis (infectious meningitis) News
@@ -31,6 +31,14 @@ This page brings together the latest health news about “meningitis” and list
 </div>
 
 ## Related News (50)
+
+### [Uni students urged to get meningitis vaccine before deadline](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xZ0NvTVlnLVZJWTdQYzJZSkhLM1h1cnVQQTlGZ0d6VEgyV0FVWVhlVTJMMldaQmRSWlVxaEZTQ1Nwc3ZIeUtUNFpVMmxPVGtwT3FBMjRPWEJwNUE?oc=5)
+
+2026-12-27
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xZ0NvTVlnLVZJWTdQYzJZSkhLM1h1cnVQQTlGZ0d6VEgyV0FVWVhlVTJMMldaQmRSWlVxaEZTQ1Nwc3ZIeUtUNFpVMmxPVGtwT3FBMjRPWEJwNUE?oc=5)
+
+---
 
 ### [Uni students urged to get meningitis vaccine before deadline](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OdTdTdXlrdnF0UU94RVEtaDF6T0p2RGdxSHB4TnVJQlFvSHE3R29lQWd6QS1aaVpESkpkVUNpYnBOY1pBOWpBSnhrQU9zZEpGUzlzYUVoVlBja2dsSmc?oc=5)
 
@@ -431,14 +439,6 @@ Source: [ConSalud](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM0dPWklt
 2026-12-04
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNQU9FNWdFbGpMMFBSWndiWkdjcmRTek5ac21WNHVBVDRvX3dKQWJsM0VOWEVpOTJCUE1Ea3VLd1kwTklSM2Vobk5DSzFaODlJTjFpWktXRWlkSG9DbE0zQTBRdzFGcnNHTFRkT2laYjFpZGNrbHBqYVo1T1BCNlhTMHgwRHoxUnR3NFE4Ug?oc=5)
-
----
-
-### [Brote de meningitis por S. suis serotipo 2 en lechones de transición - Artículos](https://news.google.com/rss/articles/CBMiswFBVV95cUxPUW94VGQ5MUVJdVkxZXlCaEx5Ti1sVUxBeV9JY0wwTWJWMGFOWVdtbG95MnljbENVWDEtRE1GVlZ5QjdRNTBacS1yVS1pZjR1VHEycGhDcmlvTDFGdEdXUVVwTUdiY1RHTm13M0tIUGtfQ2JvSGpXbnFWeEtwZTVqLU9WNjR4c1NjSmxKa3Yta1czQXB5ZDdnbnNLSjZLRF96UkRmS0g1N2YxbHpkcmJURlF2Yw?oc=5)
-
-2026-12-04
-
-Source: [3tres3.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxPUW94VGQ5MUVJdVkxZXlCaEx5Ti1sVUxBeV9JY0wwTWJWMGFOWVdtbG95MnljbENVWDEtRE1GVlZ5QjdRNTBacS1yVS1pZjR1VHEycGhDcmlvTDFGdEdXUVVwTUdiY1RHTm13M0tIUGtfQ2JvSGpXbnFWeEtwZTVqLU9WNjR4c1NjSmxKa3Yta1czQXB5ZDdnbnNLSjZLRF96UkRmS0g1N2YxbHpkcmJURlF2Yw?oc=5)
 
 ---
 

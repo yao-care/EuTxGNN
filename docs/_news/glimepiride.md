@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Glimepiride. 9 predicted indications."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Glimepiride News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Glimepiride with the latest 
 </div>
 
 ## Related News (50)
+
+### [30-Year Study Challenges What We Know About Ultra-Processed Foods](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
+
+---
+
+### [‘It’s changed my life’: The cell transplant that ‘cures’ type 1 diabetes - The i Paper](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSnBJcVhQSnh6Q2RhSl8tWWh1QTAwOG1NUmZBaTNueGVlaGhpRFY2SEVsVVJOelROZUpJdjk0QmlIUUI5dmQyc3UzRHo1SVhtTEVyeEpMRS0xWHRyTDltYVZPSHNQbWtaR3VwSGZlVzdzNjRwUXVqOWs2VlNiaG40WlEtMDAtek10d01SYnFMT25zRGxWWDVYNmFR?oc=5)
+
+2026-12-27 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [The i Paper](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSnBJcVhQSnh6Q2RhSl8tWWh1QTAwOG1NUmZBaTNueGVlaGhpRFY2SEVsVVJOelROZUpJdjk0QmlIUUI5dmQyc3UzRHo1SVhtTEVyeEpMRS0xWHRyTDltYVZPSHNQbWtaR3VwSGZlVzdzNjRwUXVqOWs2VlNiaG40WlEtMDAtek10d01SYnFMT25zRGxWWDVYNmFR?oc=5)
+
+---
 
 ### [El ayuno intermitente cura la diabetes mientras que la restricción de calorías no](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWjRqSFdCZXhnWFFGSEZfQ1A5dFZ6cGZGSzZScll3aDNjNXA1WVBldmJFeEhHR1RsYmh4aUdwV3kxRzM1ZW1nVUtfWkJtOFZwY296Zm4tWGkzcmtpNHVFaENxT1E2QjBSd2o0VnFzSG1yNnF0TklFMGRQZGZFNEZkelZHTTFGRENQT0syc3lna3M4T295YVVwc1d6SlJzajQwNGNmdGs1c25wSTRPV2JvbzFmdXFRX2pYRmtqZ1hjV0o?oc=5)
 
@@ -520,26 +540,6 @@ Source: [Boursorama](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNa3NHV0
 <span class="news-basis">Link: “stiff person syndrome” → predicted indication “classic stiff person syndrome” (L5)</span>
 
 Source: [TradingView](https://news.google.com/rss/articles/CBMinAJBVV95cUxONGdGRWltSS14eUhfeGFsaVNKVGRkZXNhaEwzMVRQYXloejdndEZrV2pxQ0lVLVJnMGRjMWdqMDZSZ0dCUE8zZUtHb1ljX0NhaTZ3dVZTWWV1eEMzdE1yZFNLWmpCcEJxS21sZ1FLMmpaRU95QmtyZ1dlRGwzdEFaZUZwSWJFaWV0TzFoaUtGVW1LT2I0d3NQN0FiRmd0ZmNDa3JhdTQ2OWRMNzg0WHRoZU41eUROTkdnSUVLSjhibEpMWDU4alJRal8zOGV6ay1XZmlJTDQ1N1FTcVQtZUZ3R1Z3dHVobFptTGRyNWhwVEZUQ0lUaEpQZUU1NEVfUTNha0NQY2JnNW1yOFk1cktBc2pZakEwc29oVjRaSg?oc=5) · [Yahoo Finance](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSGxWdm4zTnBSWjd4WWdwcFF0cXhKa2htQXR2cXliWHR1U0oyS1RQdUxJLThvYks1dmtqVy1EdThIQ1ZLSU00a3VGYWFwZEtRT3FQLWt2eDRFc3JBNDVVOEJIdXdmS09JSTdwcUJVZEhCYldZdFE4RUFJdC0wQnUwQTB2ZUpQcnR4YnJyM2FOOUJyYzkydUE?oc=5)
-
----
-
-### [Severe Diabetic Ketoacidosis Revealing New-Onset Type 1 Diabetes in an 83-Year-Old Woman: A Case Report](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcWZyR3I1VFU3dGRlalhaM000Vl8wcVdmZW56N1E5bVVXT3lJLXprcjJyRXA0LW8wbmtKUEtfYzBGZXFXbXBmeEJXYzRTOFhWX0t6Q0xNZjJ4VUtlYU1HMGFtaEs3TFo2U3puMW5hVWpNVlFGa1ExYmV4b21sTUZyU2x5SFlxd1NRVDVFRmU4YWVvdXVVX3hkdHV5UVk3azZjSkxTSEs5YUtESmkyLXU3ME5YUnVRYmJ1OXFSeGhFVXI3YnVkT2Utc3dIM08yNWI0T1liRW9UNjA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcWZyR3I1VFU3dGRlalhaM000Vl8wcVdmZW56N1E5bVVXT3lJLXprcjJyRXA0LW8wbmtKUEtfYzBGZXFXbXBmeEJXYzRTOFhWX0t6Q0xNZjJ4VUtlYU1HMGFtaEs3TFo2U3puMW5hVWpNVlFGa1ExYmV4b21sTUZyU2x5SFlxd1NRVDVFRmU4YWVvdXVVX3hkdHV5UVk3azZjSkxTSEs5YUtESmkyLXU3ME5YUnVRYmJ1OXFSeGhFVXI3YnVkT2Utc3dIM08yNWI0T1liRW9UNjA?oc=5)
-
----
-
-### [Diabetes im Alltag: Neue DDG-Patientenleitlinien veröffentlicht - mgo medizin](https://news.google.com/rss/articles/CBMiogFBVV95cUxPZEYxb0JHQ1FzeTRzMzlmRWotbTFSS24zLXFyVklqYkxFMkVzMnhVREo2bDhKV0JpZW9tT1huZGpiUWFzVl9KRU43WEhFUnRwM2FtWEFYYTg3SGVxZ2pXeHpwcHBQVThOdE5GcDAwWXpkRHg4YWlJS2RaQWRhVTVBMHFHUXJ0c255bXpyYjV0cGpCZTMxa2Q4Ulk0bWtiaVV0bXc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [mgo medizin](https://news.google.com/rss/articles/CBMiogFBVV95cUxPZEYxb0JHQ1FzeTRzMzlmRWotbTFSS24zLXFyVklqYkxFMkVzMnhVREo2bDhKV0JpZW9tT1huZGpiUWFzVl9KRU43WEhFUnRwM2FtWEFYYTg3SGVxZ2pXeHpwcHBQVThOdE5GcDAwWXpkRHg4YWlJS2RaQWRhVTVBMHFHUXJ0c255bXpyYjV0cGpCZTMxa2Q4Ulk0bWtiaVV0bXc?oc=5)
 
 ---
 

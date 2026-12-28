@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Esketamine. 2 predicted indications."
 permalink: /news/esketamine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Esketamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Esketamine?">
-<strong>Esketamine</strong> currently has <strong>36 news articles</strong>, with 2 predicted indications.
+<strong>Esketamine</strong> currently has <strong>35 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Esketamine with the latest h
 <p><a href="{{ '/drugs/esketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (35)
+
+### [Hirnalter bei Depression: Ab 55 Jahren beträgt die Lücke 4,3 Jahre - AD HOC NEWS](https://news.google.com/rss/articles/CBMitwFBVV95cUxNaUpLVGFaQmFycnFFdXlsbjJHS1hwWDB1QkdvOHl6MXRzWE1DS01CMXhtQVExNVIwcjR0aUtXWlJpYXNHdF9TSDVodUhGYjgxVGZGVG4wTVE5S0NrcVVIeEIxNVcwVU1YYzBxZnlITmFTem0tWkJuTm9uZl8xSS1BdkVqUWxhUkZBVDFNZGloeE5nMXNlNHRXVnptWGVlZW1zazhlUW50MDJvSDBJN21qZnhqYm53OW8?oc=5)
+
+2026-12-26 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMitwFBVV95cUxNaUpLVGFaQmFycnFFdXlsbjJHS1hwWDB1QkdvOHl6MXRzWE1DS01CMXhtQVExNVIwcjR0aUtXWlJpYXNHdF9TSDVodUhGYjgxVGZGVG4wTVE5S0NrcVVIeEIxNVcwVU1YYzBxZnlITmFTem0tWkJuTm9uZl8xSS1BdkVqUWxhUkZBVDFNZGloeE5nMXNlNHRXVnptWGVlZW1zazhlUW50MDJvSDBJN21qZnhqYm53OW8?oc=5)
+
+---
 
 ### [Genetic risk for depression consistently linked to heart and metabolic disease - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
 
@@ -373,26 +383,6 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMigAJBVV95cUxQSEJS
 <span class="news-basis">Link: “depresión” → original (approved) indication</span>
 
 Source: [Junta de Andalucía](https://news.google.com/rss/articles/CBMiywFBVV95cUxQa2NLRDFvaFZPQXI4MXk4MHUyeVZEMzd1OEp5N1p1LUZsRjNSM1VRUldGS3BObFJaZmk0Q2dkeXVuT3dfNEsyRWQ1c3ZEM1BfTU5wV0YxQ3NvaWJpdmZINUl4Uk1Jd0gwZmlZT3hkVnlRSEV3dE9MaTRrYl9WdGVLNF9VaHg0R29DQzh6VE5rT1lKOHFmREFlV2tKZkNQT25GaklMdDhaSi1hSTBFaG5zMWRsakpxUC1MM3JZc2dwTVJSeWhwNndOUVJhWQ?oc=5)
-
----
-
-### [Relacionan los efectos de un fármaco contra el VIH en la microbiota intestinal con la depresión - Fundación Descubre](https://news.google.com/rss/articles/CBMizwFBVV95cUxQY3ZuN2xOdFlkM1djWEdnQ2VVTzRtNjU2b3hXN242NWZzc0NhbzM3TmRncEFUYWllWnA2XzhYdmR3TUZxYTRDZTdDWm81V3lremN3YmppMHRrdlhCM09LcUoxVHVHQTNFUUJoYWtEcDJWNWVaYV9XSm5nM21LbnRJeXNBUHFqZnRYWjRBeDQ3a1l0US11bmpXa093bkJfcVhYWTV4V2gwZTNoOXVmMGZtRnN2R1dzdV8tU1lNUXNuVUdMTnREWEhiR2xGN2ZVMDg?oc=5)
-
-2026-11-28 <span class="news-indication-tag">depresión</span>
-
-<span class="news-basis">Link: “depresión” → original (approved) indication</span>
-
-Source: [Fundación Descubre](https://news.google.com/rss/articles/CBMizwFBVV95cUxQY3ZuN2xOdFlkM1djWEdnQ2VVTzRtNjU2b3hXN242NWZzc0NhbzM3TmRncEFUYWllWnA2XzhYdmR3TUZxYTRDZTdDWm81V3lremN3YmppMHRrdlhCM09LcUoxVHVHQTNFUUJoYWtEcDJWNWVaYV9XSm5nM21LbnRJeXNBUHFqZnRYWjRBeDQ3a1l0US11bmpXa093bkJfcVhYWTV4V2gwZTNoOXVmMGZtRnN2R1dzdV8tU1lNUXNuVUdMTnREWEhiR2xGN2ZVMDg?oc=5)
-
----
-
-### [IQS abre una nueva vía para llevar terapias contra la depresión al cerebro - The New Barcelona Post](https://news.google.com/rss/articles/CBMinAFBVV95cUxOR1l0Yko5X3hYY0Y5Xy1qWEJ4VHBvNGVmYUVtRkozblRrSG5lWWpWdGR3eFRSRnltcF9UeWg4cTUzcDNDcERGWXRxd2Q2LVpTQWpSby1hZHQ3Nk5GeGRwWW9DdTdKVDB5N2NKUXJlaU5hd3dnQWxoQTh6aEVrcC1zeDRfV2M5S0psODlidDFMNlJNRGV5dGwybm9qSnc?oc=5)
-
-2026-11-28 <span class="news-indication-tag">depresión</span>
-
-<span class="news-basis">Link: “depresión” → original (approved) indication</span>
-
-Source: [The New Barcelona Post](https://news.google.com/rss/articles/CBMinAFBVV95cUxOR1l0Yko5X3hYY0Y5Xy1qWEJ4VHBvNGVmYUVtRkozblRrSG5lWWpWdGR3eFRSRnltcF9UeWg4cTUzcDNDcERGWXRxd2Q2LVpTQWpSby1hZHQ3Nk5GeGRwWW9DdTdKVDB5N2NKUXJlaU5hd3dnQWxoQTh6aEVrcC1zeDRfV2M5S0psODlidDFMNlJNRGV5dGwybm9qSnc?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "TRAPS (autosomal dominant familial periodic fever) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about TRAPS (autosomal dominant familial periodic fever). 45 articles, 1 related drugs."
+description: "Health news about TRAPS (autosomal dominant familial periodic fever). 50 articles, 1 related drugs."
 permalink: /news/autosomal-dominant-familial-periodic-fever/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # TRAPS (autosomal dominant familial periodic fever) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about TRAPS (autosomal dominant familial periodic fever)?">
-<strong>TRAPS (autosomal dominant familial periodic fever)</strong> currently has <strong>45 news articles</strong> and 1 related drugs.
+<strong>TRAPS (autosomal dominant familial periodic fever)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,79 @@ This page brings together the latest health news about “TRAPS” and lists the
 </ul>
 </div>
 
-## Related News (45)
+## Related News (50)
+
+### [The elephant in the room: Hidden traps, locked doors, and who guards the guards in banking | Daily FT - newspaper](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUk5FRlctSU52dTFIQU5TZWlEQmVFbUhFRHZ4UnpWbW1EVUdEdjROZm1PV253eFlnd1ZxWlFpbnFqZUpkRTlhM2hFY2JXY1V3Njl0aE5vUUs4ZVdCU0JFWmpXNHdnbEQ4ZEthNV9qYWNjNHlUQ0RMYTA3UE5JT0xBNlBSQVdMcVFxaXJkNFV5V1RiaWdzc1N0akc0Nml4Y1pVNTNRVmNQa09LUnNRQ0xYY2VmMHRSSDJ4RjdUc1Rna0dBS3NwLXp2akFVamlENzM4OEZHRA?oc=5)
+
+2026-12-28
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUk5FRlctSU52dTFIQU5TZWlEQmVFbUhFRHZ4UnpWbW1EVUdEdjROZm1PV253eFlnd1ZxWlFpbnFqZUpkRTlhM2hFY2JXY1V3Njl0aE5vUUs4ZVdCU0JFWmpXNHdnbEQ4ZEthNV9qYWNjNHlUQ0RMYTA3UE5JT0xBNlBSQVdMcVFxaXJkNFV5V1RiaWdzc1N0akc0Nml4Y1pVNTNRVmNQa09LUnNRQ0xYY2VmMHRSSDJ4RjdUc1Rna0dBS3NwLXp2akFVamlENzM4OEZHRA?oc=5)
+
+---
+
+### [Litter traps to combat pollution in Ekurhuleni’s Kaalspruit well into 2027](https://news.google.com/rss/articles/CBMiyAFBVV95cUxONkg1OFlxT1BMbms5Vndia2lIdE1qSFV6Z1dNSmFvSE5tdmJlNDJrX3p6R2RQaVlrckpXeFZCZkFqb0pZYXZYcVNqVnVCdUpaS0dybWtNMDM1cGtuSldLdFhiWWRoT2tOV0FYeGhuR1J4ZkhlN2RWVXpsSnlWZzMwQllQTk93cER5djV4bElpa0tZOE14NlVTeldVS25QS3hxUGszVmppTUhnN1A1WHpDNFNDNk9JZXlrcktQUzZDUmxZbG1memVfUw?oc=5)
+
+2026-12-27
+
+Source: [IOL](https://news.google.com/rss/articles/CBMiyAFBVV95cUxONkg1OFlxT1BMbms5Vndia2lIdE1qSFV6Z1dNSmFvSE5tdmJlNDJrX3p6R2RQaVlrckpXeFZCZkFqb0pZYXZYcVNqVnVCdUpaS0dybWtNMDM1cGtuSldLdFhiWWRoT2tOV0FYeGhuR1J4ZkhlN2RWVXpsSnlWZzMwQllQTk93cER5djV4bElpa0tZOE14NlVTeldVS25QS3hxUGszVmppTUhnN1A1WHpDNFNDNk9JZXlrcktQUzZDUmxZbG1memVfUw?oc=5)
+
+---
+
+### [Firefighters rescue two people and a dog after blaze traps them in the bathroom](https://news.google.com/rss/articles/CBMipgFBVV95cUxObnRRV2RURnV1SlNVMlNnTGM3LWlScDY2X3ViWkhKNWR0a3BEdFhaYVpVNTgtOWNkR0hYZnVoRHkxUzJvVms1ZzRiNEptNDJlVy1uNW5lbXhaNmt5a3F3SUw4dVlEdnBSazFONjloTzIzcXRXclNZSlZfOU82UER4S1pWOXVteGo1RTVsV09QWU9CSERyYkxIOG5Sa3I0Q2J2VlVLS0VR?oc=5)
+
+2026-12-27
+
+Source: [YorkMix](https://news.google.com/rss/articles/CBMipgFBVV95cUxObnRRV2RURnV1SlNVMlNnTGM3LWlScDY2X3ViWkhKNWR0a3BEdFhaYVpVNTgtOWNkR0hYZnVoRHkxUzJvVms1ZzRiNEptNDJlVy1uNW5lbXhaNmt5a3F3SUw4dVlEdnBSazFONjloTzIzcXRXclNZSlZfOU82UER4S1pWOXVteGo1RTVsV09QWU9CSERyYkxIOG5Sa3I0Q2J2VlVLS0VR?oc=5)
+
+---
+
+### [Germany’s New Pension Depot Aims to Avoid Riester’s Traps](https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ1I1UlhjT0k4TU1IT1dZUzJYVW1DMWt3bXUxNHdkNDY1eFZrYWxlMzNwakpmVnZMYWI4NW5pUHphT0ltd3lEV3hFTzhLU1JVMkxkRjhWaFNSRWlIWHo0QWpQV1NoZ3N6bnQ3NHItZTdadEktMzZxZW9HOVhNNHlldG5FMTZScHB1RjdJN25IX0FocTBfZnk4eTNDbUpwVmxoeEVrNGhiSTlNZllF?oc=5)
+
+2026-12-27
+
+Source: [dukagjini.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ1I1UlhjT0k4TU1IT1dZUzJYVW1DMWt3bXUxNHdkNDY1eFZrYWxlMzNwakpmVnZMYWI4NW5pUHphT0ltd3lEV3hFTzhLU1JVMkxkRjhWaFNSRWlIWHo0QWpQV1NoZ3N6bnQ3NHItZTdadEktMzZxZW9HOVhNNHlldG5FMTZScHB1RjdJN25IX0FocTBfZnk4eTNDbUpwVmxoeEVrNGhiSTlNZllF?oc=5)
+
+---
+
+### [Five health insurance traps that can catch even well-informed policyholders off guard](https://news.google.com/rss/articles/CBMixgFBVV95cUxQU3dXTVNRR0V0MjdFUVBPcktGOEdLV2RlTjRmeDlfNS0taWtmVU1vdnM0NlRZcmpURXc5UTNDS1dpNk84Rm9CYjk0dzNJT193TWZyNXB5dHBFRlZZTWxUaWpsbG1qdm9aSkVoVjZKX0tLR1RwbHdfSk5kN0pPOUpYSHd0SDUzeVFtU0VzcjNaOEkyVEFTUmRkYl8tSVNSX05zNFUxbC0zdk1jQVJJVTI5TkMyVHc2SW9lckFFdEJ4dm9DUjRkZXfSAcsBQVVfeXFMTWgtWG54Qk51UW0wdGRPSnBublMwUGQ1MElaYkRnd0tUcHNGX2RucEpzTTRYdU5iY0FVLWE0OTVQR0lqU0pDdmpMdmprUWlfSnYxOFBMS294YnE3MTMzYUFBRHRfZldmeDQ2ZVUzMmNaOTFsZlZib09BTHhEc01VYzMzemhhdmQxWk1SQkV3SmFvNVJPaU02SHRMaGxkTUExOHJFRHhSUFRVeEgwbXdXRTF4SDJhTXVTNFBrb0xnOVh4MldkMWM4aXVFZGs?oc=5)
+
+2026-12-27
+
+Source: [Livemint](https://news.google.com/rss/articles/CBMixgFBVV95cUxQU3dXTVNRR0V0MjdFUVBPcktGOEdLV2RlTjRmeDlfNS0taWtmVU1vdnM0NlRZcmpURXc5UTNDS1dpNk84Rm9CYjk0dzNJT193TWZyNXB5dHBFRlZZTWxUaWpsbG1qdm9aSkVoVjZKX0tLR1RwbHdfSk5kN0pPOUpYSHd0SDUzeVFtU0VzcjNaOEkyVEFTUmRkYl8tSVNSX05zNFUxbC0zdk1jQVJJVTI5TkMyVHc2SW9lckFFdEJ4dm9DUjRkZXfSAcsBQVVfeXFMTWgtWG54Qk51UW0wdGRPSnBublMwUGQ1MElaYkRnd0tUcHNGX2RucEpzTTRYdU5iY0FVLWE0OTVQR0lqU0pDdmpMdmprUWlfSnYxOFBMS294YnE3MTMzYUFBRHRfZldmeDQ2ZVUzMmNaOTFsZlZib09BTHhEc01VYzMzemhhdmQxWk1SQkV3SmFvNVJPaU02SHRMaGxkTUExOHJFRHhSUFRVeEgwbXdXRTF4SDJhTXVTNFBrb0xnOVh4MldkMWM4aXVFZGs?oc=5)
+
+---
+
+### [TRAPS allege Renegade Paws foster dog was shot by Pooler officer](https://news.google.com/rss/articles/CBMingFBVV95cUxPczIyLW5WbUxIWHM1MWpTM1NoNTZpY3czQl9SeXZBZUk1N3V2dFE1Y29tcC0yZUVzUVRvVTNFZko1cFNfU3kteDJySXFFdjVaSmtYMGdzQU43NkcwaGFVRVltYnhsWjNWOV9HdTZaY3JSVElFbXZ6eXJUSWhnZmRpSnExb2dfVTlERkgzaEZYUzRnOVFZY1ZZRUZzYXBEZw?oc=5)
+
+2026-12-26
+
+Source: [WTOC](https://news.google.com/rss/articles/CBMingFBVV95cUxPczIyLW5WbUxIWHM1MWpTM1NoNTZpY3czQl9SeXZBZUk1N3V2dFE1Y29tcC0yZUVzUVRvVTNFZko1cFNfU3kteDJySXFFdjVaSmtYMGdzQU43NkcwaGFVRVltYnhsWjNWOV9HdTZaY3JSVElFbXZ6eXJUSWhnZmRpSnExb2dfVTlERkgzaEZYUzRnOVFZY1ZZRUZzYXBEZw?oc=5)
+
+---
+
+### [Why EV chargers in condo basements are fire traps - The Times of India](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMXQyc05nQmRrVzQ5UjZIdF9RVEFOMXdQU0kzbkZhbGdUaGZ1c3dSVGM1aFJiSzh6Z1FvZ2w4TUtuX0RvRzh4dzI5aVRWYV8yTDZuSHVlWDNseGZ6Sk1lV3RDNTVnNGQ3RmdHUlJpSXp3eWVaT3o5OUxFVUNiN3Y0NWNDbnJtYllzMnFiUnVacmhqMHlrVkF6U0s4MzU2cy1UWkJMU09JUnBxWDE2ZkhlTTVaMVFCQ21UdncyYk5lRG9SUdIBxwFBVV95cUxPcU9pekduVUpURXI2c2MxWGgzWXJtempSMXpxaUdQZ1dkeXp2eEtINmNiUzFuUTFnS0dKd2szZ2dtbVUtVGx4eVlIVmV5QW1QU0lqMVY4dGdBWmdpY0xscVpjcDY4cHdkejljSFFfTWFkWVJseUs4RTlHaG9ZN0M5NFRtMUdJcTRtRTJwbmZmSlVEWlYtRU93WXAyTTdZMVlRU180ZUNwV19ydzZwa05RNFVHeDlHLXRVZ0R2QkpmOXVFY2tRVi1N?oc=5)
+
+2026-12-26
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMXQyc05nQmRrVzQ5UjZIdF9RVEFOMXdQU0kzbkZhbGdUaGZ1c3dSVGM1aFJiSzh6Z1FvZ2w4TUtuX0RvRzh4dzI5aVRWYV8yTDZuSHVlWDNseGZ6Sk1lV3RDNTVnNGQ3RmdHUlJpSXp3eWVaT3o5OUxFVUNiN3Y0NWNDbnJtYllzMnFiUnVacmhqMHlrVkF6U0s4MzU2cy1UWkJMU09JUnBxWDE2ZkhlTTVaMVFCQ21UdncyYk5lRG9SUdIBxwFBVV95cUxPcU9pekduVUpURXI2c2MxWGgzWXJtempSMXpxaUdQZ1dkeXp2eEtINmNiUzFuUTFnS0dKd2szZ2dtbVUtVGx4eVlIVmV5QW1QU0lqMVY4dGdBWmdpY0xscVpjcDY4cHdkejljSFFfTWFkWVJseUs4RTlHaG9ZN0M5NFRtMUdJcTRtRTJwbmZmSlVEWlYtRU93WXAyTTdZMVlRU180ZUNwV19ydzZwa05RNFVHeDlHLXRVZ0R2QkpmOXVFY2tRVi1N?oc=5)
+
+---
+
+### [Fa La Laaawd! The Hottest Thirst Traps & Treats Of The Week, Vol. 174 - Page 22](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSEh2MXhSZUx4aXRQRFpsVngtRUJkdk5GQlZKZGhfRDgtbDNmVFFta0Q3Wm5vLVJLaWxqeVpnSVBqMTRWeThLa0ItcEdRTGdhT3ZzRG52elNvWTh2aEotZnVGUWs5a2NTLVBraU1yQnZtaVBlOVV3Zi1UMklIX1Q5SXQ2Wno?oc=5)
+
+2026-12-26
+
+Source: [Bossip](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSEh2MXhSZUx4aXRQRFpsVngtRUJkdk5GQlZKZGhfRDgtbDNmVFFta0Q3Wm5vLVJLaWxqeVpnSVBqMTRWeThLa0ItcEdRTGdhT3ZzRG52elNvWTh2aEotZnVGUWs5a2NTLVBraU1yQnZtaVBlOVV3Zi1UMklIX1Q5SXQ2Wno?oc=5) · [Bossip](https://news.google.com/rss/articles/CBMigAFBVV95cUxNRkpMSGdUUkV1eVJwaTF6TUV2bHkzcUtSSkNlTVg4ZmdteFFFUWtkMC1yNVVvbWF0OGl4c1RVLWVFVjVoZmMzQ28yNjBBc0U5cHJINmg4NzZ4OEI5dTRCQzJqbm9JNG5BOTF0RWY3ZndfalNUdDZqdW1CbXFfY3FIZg?oc=5)
+
+---
+
+### [Christmas morning fire traps two women and baby behind locked door in Detroit - WXYZ 7 News Detroit](https://news.google.com/rss/articles/CBMipgFBVV95cUxPOFNUVUw3UlR4M3JJWUsyZVJLcUxTbG5XOXUtMjNCWElFdTBzWjZBcmViWElHaVZuNkwwQjNsRURNMms0QTM2bkJxLWk2MXFZanhRTW5jVnYzSDNJVlhmcTVrQzJ6QlFTN3J1Z3Rvd19YM3VZa2tuSDBCQ2ZxWjRuVHlHdVZLZk9IbjhtODU5N1YtUUtDbWhmcFdEZDRrejhNQzJ1Rnpn?oc=5)
+
+2026-12-26
+
+Source: [WXYZ 7 News Detroit](https://news.google.com/rss/articles/CBMipgFBVV95cUxPOFNUVUw3UlR4M3JJWUsyZVJLcUxTbG5XOXUtMjNCWElFdTBzWjZBcmViWElHaVZuNkwwQjNsRURNMms0QTM2bkJxLWk2MXFZanhRTW5jVnYzSDNJVlhmcTVrQzJ6QlFTN3J1Z3Rvd19YM3VZa2tuSDBCQ2ZxWjRuVHlHdVZLZk9IbjhtODU5N1YtUUtDbWhmcFdEZDRrejhNQzJ1Rnpn?oc=5)
+
+---
 
 ### [Manufactured sponge traps microplastics and uses sunlight to clean them for recycling](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YSzJnUjNmbTlFeWwtVV96Y05hc1ZvNVZISDRoQnBGWUdHYmJEX3pvV1Y1RFdlY2ZIakRUUTdhN21jZkRsRXctSzlGV2JUSmc3UEJ2QmI3M1lDUTk0MmxMWTZaenc5ZTVqVUItUDRZREp6TXk4YmU5RXE4TUhVTTA?oc=5)
 
@@ -357,38 +429,6 @@ Source: [ABC News & Headlines – Australian Broadcasting Corporation](https://n
 2026-12-09
 
 Source: [The Providence Journal](https://news.google.com/rss/articles/CBMigAJBVV95cUxQMmVROEVrZVhrcGtuVXl1cE4xWjA5NGZ6bWdCaG9jQnYyVEpEby1GdWVNX09iQ0RQWkg3cGdDVFZTWTF4enMwLWhoQmpUY0VKU0pmYm42eXg5YXVsZ0pvRXJRZHg1UFNGc1FNd0liZTR5OUxYY2kzQTJhTGYtOHRNRWJvbUtYQi1mZmtkX0hoS0hEdVJxLXk3Y09MVkNLdWRmLVI1VUUtNEQtM19rcDJwbkY3V3R3NktWVEswcGNNbXE0RnVTU3N4LWFBdGZWX3cyb1Z5LTdMc2M1QVJ2TUZoSzl1UmprdzRmVXQxNFBPWG9YRXRxQnlDWDFPOUdLdk82?oc=5)
-
----
-
-### [PAYDAY TO PAYDAY: How to avoid festive spending traps](https://news.google.com/rss/articles/CBMipAFBVV95cUxOS3A1cmtRSVludVNfb18wX2RoQmZmSHVsMGt5Nk5yb3p3bEE1a1dxcTYxNlVWR2xUdzVXTzhHcGs5VUJkZDdzWmJZeTd2RUVJd1VaLWZtdklPN2tmMFNJUGZSWWtQeVRkVHhXTkFfbl91amFYemI5SEdtUGtQcE9vYTBuclMtSjRaWlRlR3BETVNFTDZjckVVX0ZIQThPQ3pjOS16ag?oc=5)
-
-2026-12-09
-
-Source: [Sowetan](https://news.google.com/rss/articles/CBMipAFBVV95cUxOS3A1cmtRSVludVNfb18wX2RoQmZmSHVsMGt5Nk5yb3p3bEE1a1dxcTYxNlVWR2xUdzVXTzhHcGs5VUJkZDdzWmJZeTd2RUVJd1VaLWZtdklPN2tmMFNJUGZSWWtQeVRkVHhXTkFfbl91amFYemI5SEdtUGtQcE9vYTBuclMtSjRaWlRlR3BETVNFTDZjckVVX0ZIQThPQ3pjOS16ag?oc=5)
-
----
-
-### [Bigger Isn’t Always Cheaper. 6 Unit-Price Traps at the Grocery Store - Money Talks News](https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTNFTEJqeGM1SjVmU09naFpxUlhBNHVTUlI3Qy1LNGlkRXZWdnlmTlFtb1U2clZYbHhXOVV6WWozSGZlSzExUVhGMGlyRWRmODI3RkM3TnQ0NW82cVZXOVFFTnl5OUlCOUw2NmRqTUF5RjI5MXR3TThweVlGV2NwYkRmdUJaTFdvTVBmTkhuRHEtY3BveUhNdDNoRzE?oc=5)
-
-2026-12-09
-
-Source: [Money Talks News](https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTNFTEJqeGM1SjVmU09naFpxUlhBNHVTUlI3Qy1LNGlkRXZWdnlmTlFtb1U2clZYbHhXOVV6WWozSGZlSzExUVhGMGlyRWRmODI3RkM3TnQ0NW82cVZXOVFFTnl5OUlCOUw2NmRqTUF5RjI5MXR3TThweVlGV2NwYkRmdUJaTFdvTVBmTkhuRHEtY3BveUhNdDNoRzE?oc=5)
-
----
-
-### [Bill Betts posthumously honored as TRAPS Central Region Advocate of the Year](https://news.google.com/rss/articles/CBMiigJBVV95cUxPbG5JejdBQzVadFdHWVhOVzJJT2ZpUGtfb1BoRjFkWXJQalhBM3ltZHdiNEJtMXpuYUh6NThwQTJpb2E5bWxSbHE5THUyX05CZUxDU09BYVdwcFZ3aVF4VHRJM0JvREtpNzhoN2x0TEVCdGVXMko5UDRxa29Mc25XTl84UHluS1J4OVZNQXRpMVlZZThuLWIyaWNPV2ljX1VQVVdMR05OQ2FSem5NTmROOFVFZWZSYnU2TVVMeGU2UUowMTM3cHZjQTg1NHJDbzVXUFF2UE5wYl9aQjJFdlpzR0JTZU8tSEp5MFhVZlpJSEk4eEI1X3FES1BUNm9xZW1hS2luUDVWeW15UQ?oc=5)
-
-2026-12-09
-
-Source: [SouthTexasNews.com](https://news.google.com/rss/articles/CBMiigJBVV95cUxPbG5JejdBQzVadFdHWVhOVzJJT2ZpUGtfb1BoRjFkWXJQalhBM3ltZHdiNEJtMXpuYUh6NThwQTJpb2E5bWxSbHE5THUyX05CZUxDU09BYVdwcFZ3aVF4VHRJM0JvREtpNzhoN2x0TEVCdGVXMko5UDRxa29Mc25XTl84UHluS1J4OVZNQXRpMVlZZThuLWIyaWNPV2ljX1VQVVdMR05OQ2FSem5NTmROOFVFZWZSYnU2TVVMeGU2UUowMTM3cHZjQTg1NHJDbzVXUFF2UE5wYl9aQjJFdlpzR0JTZU8tSEp5MFhVZlpJSEk4eEI1X3FES1BUNm9xZW1hS2luUDVWeW15UQ?oc=5)
-
----
-
-### [Toppled tree traps couple, destroys Mosses home - Lowndes Signal](https://news.google.com/rss/articles/CBMilAFBVV95cUxPMWF3S3lEeXprU3J6V1owdkNHZmNMbmR3TV96VUdJS1V4Q3E2Z0IyRHBFeVZwamVYa2R1Z285YjVad2lFWmNhWjdXMHFxNlMyTWpvdjBCUG9TemF0UkNiQ0tBb1pjeGJPVkpHaUhqTkoyWHlBMUV6STI2N0t5dXJDdWxaMUZYZmJoWkNoUlh4UkkwMTds?oc=5)
-
-2026-12-09
-
-Source: [Lowndes Signal](https://news.google.com/rss/articles/CBMilAFBVV95cUxPMWF3S3lEeXprU3J6V1owdkNHZmNMbmR3TV96VUdJS1V4Q3E2Z0IyRHBFeVZwamVYa2R1Z285YjVad2lFWmNhWjdXMHFxNlMyTWpvdjBCUG9TemF0UkNiQ0tBb1pjeGJPVkpHaUhqTkoyWHlBMUV6STI2N0t5dXJDdWxaMUZYZmJoWkNoUlh4UkkwMTds?oc=5)
 
 ---
 

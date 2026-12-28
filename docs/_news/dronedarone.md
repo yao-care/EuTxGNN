@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Dronedarone News
@@ -100,6 +100,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOR05pY2
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUHBMU2pFWTl5WEJjUEh5SUhOcmh2WTU1TmVlT0NIdnVSNmR4OHEyYjhVRWpheFpxLUNyOUVyS3pDMk43VHNaZ0dYZW5tWkxZRms5bXFwOGpaMWE2MWpOYnRHR2h0cW9nd0MxNXR0VXBWWENHUUNxLWxIVWVHUnJmLVA1SFFNMVc2cW9rN05VeHJjS3gtVEZF?oc=5)
+
+---
+
+### [Ribo beantragt EU-Genehmigung für Phase-2-Studie zu FXI-siRNA RBD1119 zur Sekundärprävention von Schlaganfällen (ORBIT-XI-Stroke) - PR Newswire](https://news.google.com/rss/articles/CBMikAJBVV95cUxNYm1tdmNfNmJJTkVmOFlnSXZuclcwU2FTVGJqeWR1TDBoQV9sbWJwY085c0lIRDhYcFlXaEs3eXdPNlpvVUVMNGlnY2hXRl83WElVQk42dkJYTjl6aFI0N0NPQzYzYlUwbHlHVXR5cEpZT2txZmpfdEFHNTR4cjJXSWNCamN0UEVPRERJeE15cEI2TUxMVTZQc1hNUkMtZUZ3QkRCSm9MVDFaVVYzc2h5dmFUenctZExyQ3loWmR1eWEyUnF6VTExRDRXOG9QaGJsakNpSmRCRFpuYnVQZVNRbTV4ZkNJdGlxV3gzQ1otMHI2RGNMSkstZU51WmJkRVdrb0l2R01XNXNhWVA4RDZMcw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMikAJBVV95cUxNYm1tdmNfNmJJTkVmOFlnSXZuclcwU2FTVGJqeWR1TDBoQV9sbWJwY085c0lIRDhYcFlXaEs3eXdPNlpvVUVMNGlnY2hXRl83WElVQk42dkJYTjl6aFI0N0NPQzYzYlUwbHlHVXR5cEpZT2txZmpfdEFHNTR4cjJXSWNCamN0UEVPRERJeE15cEI2TUxMVTZQc1hNUkMtZUZ3QkRCSm9MVDFaVVYzc2h5dmFUenctZExyQ3loWmR1eWEyUnF6VTExRDRXOG9QaGJsakNpSmRCRFpuYnVQZVNRbTV4ZkNJdGlxV3gzQ1otMHI2RGNMSkstZU51WmJkRVdrb0l2R01XNXNhWVA4RDZMcw?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxOVU
 <span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [GNDiario](https://news.google.com/rss/articles/CBMibkFVX3lxTE5EOFBncWJudzQtUGJfSE80QkpZQW85bi0yNDZXRjIzRkpPMU5zd0FQdHVLenRjSE1wcC1LMTJnd0Z4WTlTSklJVzh3d19TUUpzRUVqdkN5QTBHTjY4djdOZXh6a0JzLWVYS05KS3Nn?oc=5)
-
----
-
-### [Prognostic Significance of Early Blood Pressure Variability Patterns Following Mechanical Thrombectomy for Acute Ischemic Stroke: A Systematic Review and Meta-Analysis With Time-Window and Hypertension-Related Analyses](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
 
 ---
 

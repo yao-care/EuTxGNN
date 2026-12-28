@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "childhood dementia (sanfilippo syndrome) News"
+title: "Sanfilippo (sanfilippo syndrome) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about childhood dementia (sanfilippo syndrome). 27 articles, 2 related drugs."
+description: "Health news about Sanfilippo (sanfilippo syndrome). 28 articles, 2 related drugs."
 permalink: /news/sanfilippo-syndrome/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
-# childhood dementia (sanfilippo syndrome) News
+# Sanfilippo (sanfilippo syndrome) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about childhood dementia (sanfilippo syndrome)?">
-<strong>childhood dementia (sanfilippo syndrome)</strong> currently has <strong>27 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about Sanfilippo (sanfilippo syndrome)?">
+<strong>Sanfilippo (sanfilippo syndrome)</strong> currently has <strong>28 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “childhood dementia” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Sanfilippo” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “childhood dementia” 
 </ul>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [Scott Sanfilippo records U.S. war ship from MS Volendam cruise ship near Cuba - WPLG Local 10](https://news.google.com/rss/articles/CBMivwFBVV95cUxOekpJYnJCWHpKNUhseUdFV2tHSGtLRncwVm9LREdZRG9ackRlXzIzZmlZb3l4aTZtNlRUZ3dVUUs0Q25TQkZLSXdULVRyTEROdFRTUjlBWmpTSEJWdW1NUjJvcjJTWHFrLVhZQUFwVlhSemxCOU1PSVBpZ3Y1ZmFpRGhTVFBodC10RTFJVzUwajgyV1hhTUNkWFY2SWd0NkxCdFNkLWlDcFdFWjZNeHhaT2RTRGlFRzJlM0t5TmhQZw?oc=5)
+
+2026-12-27
+
+Source: [WPLG Local 10](https://news.google.com/rss/articles/CBMivwFBVV95cUxOekpJYnJCWHpKNUhseUdFV2tHSGtLRncwVm9LREdZRG9ackRlXzIzZmlZb3l4aTZtNlRUZ3dVUUs0Q25TQkZLSXdULVRyTEROdFRTUjlBWmpTSEJWdW1NUjJvcjJTWHFrLVhZQUFwVlhSemxCOU1PSVBpZ3Y1ZmFpRGhTVFBodC10RTFJVzUwajgyV1hhTUNkWFY2SWd0NkxCdFNkLWlDcFdFWjZNeHhaT2RTRGlFRzJlM0t5TmhQZw?oc=5)
+
+---
 
 ### [Mom Raising Money for Son, 6, with Childhood Dementia Learns Someone Is Using His Story to Scam Donors](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3dYSUY1Y2FXWU96aFFCclpVQ0ozZi1Ucmc3Rk1yYnVLaVN2UGhodFlRYVV4M2JObXMtZ19VZVp4SkE5TFVwUTc3dXFGNkMzM3RaNU1PVGxfN203QXczY2Zwc1hXMURmakVmVGJhaUFvcVpMdWFLc3YzZkxtZmh2ZjVGQnVEZE5Mb1J2bDBiY3dKLUc4bTBQcGFlR0Y4dVJwY2Fv?oc=5)
 

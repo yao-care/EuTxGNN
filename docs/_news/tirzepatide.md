@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tirzepatide. 0 predicted indications."
 permalink: /news/tirzepatide/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Tirzepatide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Tirzepatide?">
-<strong>Tirzepatide</strong> currently has <strong>6 news articles</strong>, with 0 predicted indications.
+<strong>Tirzepatide</strong> currently has <strong>5 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Tirzepatide with the latest 
 <p><a href="{{ '/drugs/tirzepatide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (5)
 
 ### [Starting Semaglutide or Tirzepatide Linked to Lower Sleep Apnea Risk - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxNOWpUVExtb3JLblAwMHNzMGNvZUJwYW5RUnRoNUhEd1J5YzZyM2JiT01qY0JxX2FvMVVEQjd0N2U1VlhkbkdhQTBhWkEyN2VxaF92X3plT3FrNUFXb0o1RDdOb09ESUc2Q192UUh5Qnd1TTA2X0xGSkZHQWZFd0xyMG9vVzh4bXYweUdpeFlRMmt4bmtJRlBUUUpn?oc=5)
 
@@ -79,16 +79,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxQd
 <span class="news-basis">Link: “tirzepatide” → the news mentions this drug</span>
 
 Source: [The Manila Times](https://news.google.com/rss/articles/CBMirAJBVV95cUxOLWREMWxuRjA2MWI0dGhYMmxvY2ZoNzRUMEV6U2VFcFdLRTlMQl9EYzlIOV9CUTVlaHJBNjFCeGVrYVNDeWdmSW9Rb0lwM051NXA5Y3ZVc3hhUEM3SndJa0NxbGgyTF9KOXRBYkpmR1lEaXVFbHdEbjlsOTJXVFFPcTcxWjhFY21LU0dwejVtdHREWlBPSGZPYWsxVEZxQmNMY3pGXzU0MDhZNUxraVh2cFlQbWkzTGpWRlRPNWFkZ1NTV3NsU0Vvdl9jRzhuZF9YODhMOW10bzRkUWhUSmprcnFwSVJlNlhNZ2NoVERkZUFiWHFWS29FZHlrZjgtdlVjaE9naWUwN0RyNDRaZHpGNWw4bzhuYVl5U1NVaGQ3ZVpTNjlxYXVwOVl5QUHSAbICQVVfeXFMT0NxRnZsdmxrdW1uaUFacnZOZ1RDX2dtVHo0Nm51OTJ3Yml5MHg3YXhfOGlidGs0T1RSQmZCZmRET0RrLXpGQ3JyTHlNMWd3NV85cFMzdTF4WmtXSWcwampQS3A2c05jVWNVaFpDSzRRcTZEYWxuUzNqRFA2Z1ptbERqRG9SWGJPbE9Fcnd3aWdLLUpyaW05WHN5NlRPYklxWXRGcFRGcW1BTVJROWZEZUZYSHh6eUNHQ0RWRmtobVpNNWdUVm0xSGo4MHRRRDRDTDdTeHU5MW84NFpXS3paOTZHU1d5SDk5Qm52cWRmcE53VTBNa05XM0RGSUtUQzVyTXdMREZqUGVBZDFrczI0ZjNZWU56N1NEd0VMSldoME5DallzTHZUUEJ6OHNOaHZUbW5n?oc=5)
-
----
-
-### [Diabete di tipo 1 e obesità, con tirzepatide si può ridurre il fabbisogno di insulina? Cosa dice la ricerca](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWWtTNlZfSVpTU1Z2WmxEZHVodEJzT2tXVmVpZlNxdVhsemIzbVR2V2JnZ0sxcHcyVHhCTDI2cThSVU5HbDh2SEFNLURlVnJQZUk2Y1FQcUdYR3htQ2F0Y1JaZTNxSjVaWEJFQkRvbE9JQjdIRUVLdDVmWW5wUmV6VmxFalhrck9YeGFMV1YtdjlGNFB4aF9qY2E3OFZaWE9NQURfS0lnclk3VGY4UkhiNnFDV2JQS24yQVJvUEM5dEo3WHNpUnVVaW5KZF9EN2R3TnBLbEVKQm8yZGE3cEVmV3ZBVlhBeWtScjNrUUJ3eW5NSW5fWW9XTA?oc=5)
-
-2026-11-27 <span class="news-drug-tag">Tirzepatide</span> <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “tirzepatide” → the news mentions this drug</span>
-
-Source: [Mondosanità](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWWtTNlZfSVpTU1Z2WmxEZHVodEJzT2tXVmVpZlNxdVhsemIzbVR2V2JnZ0sxcHcyVHhCTDI2cThSVU5HbDh2SEFNLURlVnJQZUk2Y1FQcUdYR3htQ2F0Y1JaZTNxSjVaWEJFQkRvbE9JQjdIRUVLdDVmWW5wUmV6VmxFalhrck9YeGFMV1YtdjlGNFB4aF9qY2E3OFZaWE9NQURfS0lnclk3VGY4UkhiNnFDV2JQS24yQVJvUEM5dEo3WHNpUnVVaW5KZF9EN2R3TnBLbEVKQm8yZGE3cEVmV3ZBVlhBeWtScjNrUUJ3eW5NSW5fWW9XTA?oc=5)
 
 ---
 

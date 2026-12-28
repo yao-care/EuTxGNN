@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Inotersen. 10 predicted indications."
 permalink: /news/inotersen/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Inotersen News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Inotersen with the latest he
 </div>
 
 ## Related News (50)
+
+### [Uni students urged to get meningitis vaccine before deadline](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xZ0NvTVlnLVZJWTdQYzJZSkhLM1h1cnVQQTlGZ0d6VEgyV0FVWVhlVTJMMldaQmRSWlVxaEZTQ1Nwc3ZIeUtUNFpVMmxPVGtwT3FBMjRPWEJwNUE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">meningitis</span>
+
+<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xZ0NvTVlnLVZJWTdQYzJZSkhLM1h1cnVQQTlGZ0d6VEgyV0FVWVhlVTJMMldaQmRSWlVxaEZTQ1Nwc3ZIeUtUNFpVMmxPVGtwT3FBMjRPWEJwNUE?oc=5)
+
+---
 
 ### [Uni students urged to get meningitis vaccine before deadline](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OdTdTdXlrdnF0UU94RVEtaDF6T0p2RGdxSHB4TnVJQlFvSHE3R29lQWd6QS1aaVpESkpkVUNpYnBOY1pBOWpBSnhrQU9zZEpGUzlzYUVoVlBja2dsSmc?oc=5)
 
@@ -541,16 +551,6 @@ Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95
 <span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
 
 Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE90bWZNNi1fYlktNXQyTjM5VFNCR1dVQ0M1LU5fTDcyV0FkQVhIOXJiMzV5UGdYRlV4UWxMRGl1RkI4eUg2azFjaW5QeFdpSVk?oc=5)
-
----
-
-### [Estimated Global Pediatric Appendicitis Death Rates Declined From 1990 to 2021](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQWxFcHFCc2FYaGtoU0d4MEhNUHhYSnhTOHRaVldhTS1qaEU2QlR3T3NMQnloNjUzVzk2SF9xN1U2MTZVT3E0UkdZcU1jZDRLcnhxS0dkcFJmQ2hWM25HY091cENPMUhVb0RneFV0dGxXVkxoTDViWFBBc3VpWWNMUG9nUUlrRTBGSE5xa1R5bDdBU3h5cUVIRUg2dmN6aDNiOURmcHdB?oc=5)
-
-2026-12-08 <span class="news-indication-tag">appendicitis</span>
-
-<span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQWxFcHFCc2FYaGtoU0d4MEhNUHhYSnhTOHRaVldhTS1qaEU2QlR3T3NMQnloNjUzVzk2SF9xN1U2MTZVT3E0UkdZcU1jZDRLcnhxS0dkcFJmQ2hWM25HY091cENPMUhVb0RneFV0dGxXVkxoTDViWFBBc3VpWWNMUG9nUUlrRTBGSE5xa1R5bDdBU3h5cUVIRUg2dmN6aDNiOURmcHdB?oc=5)
 
 ---
 

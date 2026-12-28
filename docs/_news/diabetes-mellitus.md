@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about diabetes (diabetes mellitus). 50 articles, 10 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # diabetes (diabetes mellitus) News
@@ -35,6 +35,22 @@ This page brings together the latest health news about “diabetes” and lists 
 </div>
 
 ## Related News (50)
+
+### [30-Year Study Challenges What We Know About Ultra-Processed Foods](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
+
+2026-12-27
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
+
+---
+
+### [‘It’s changed my life’: The cell transplant that ‘cures’ type 1 diabetes - The i Paper](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSnBJcVhQSnh6Q2RhSl8tWWh1QTAwOG1NUmZBaTNueGVlaGhpRFY2SEVsVVJOelROZUpJdjk0QmlIUUI5dmQyc3UzRHo1SVhtTEVyeEpMRS0xWHRyTDltYVZPSHNQbWtaR3VwSGZlVzdzNjRwUXVqOWs2VlNiaG40WlEtMDAtek10d01SYnFMT25zRGxWWDVYNmFR?oc=5)
+
+2026-12-27
+
+Source: [The i Paper](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSnBJcVhQSnh6Q2RhSl8tWWh1QTAwOG1NUmZBaTNueGVlaGhpRFY2SEVsVVJOelROZUpJdjk0QmlIUUI5dmQyc3UzRHo1SVhtTEVyeEpMRS0xWHRyTDltYVZPSHNQbWtaR3VwSGZlVzdzNjRwUXVqOWs2VlNiaG40WlEtMDAtek10d01SYnFMT25zRGxWWDVYNmFR?oc=5)
+
+---
 
 ### [El ayuno intermitente cura la diabetes mientras que la restricción de calorías no](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWjRqSFdCZXhnWFFGSEZfQ1A5dFZ6cGZGSzZScll3aDNjNXA1WVBldmJFeEhHR1RsYmh4aUdwV3kxRzM1ZW1nVUtfWkJtOFZwY296Zm4tWGkzcmtpNHVFaENxT1E2QjBSd2o0VnFzSG1yNnF0TklFMGRQZGZFNEZkelZHTTFGRENQT0syc3lna3M4T295YVVwc1d6SlJzajQwNGNmdGs1c25wSTRPV2JvbzFmdXFRX2pYRmtqZ1hjV0o?oc=5)
 
@@ -417,22 +433,6 @@ Source: [mgo medizin](https://news.google.com/rss/articles/CBMiogFBVV95cUxPZEYxb
 2026-12-17
 
 Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitwFBVV95cUxOczhhUzUtQUU4YWwyd0padkJmYXREamJQY1lMcUJXLXJaQjQ2eHJGeE5oZVNhZS0zMHNtT1N2eHQzaHNKUjQ1a0ExTF81WmRaZGZLR1pWLUI0QjRvZkJEM0xNUDQ4QVNLeHVITGxONUdxeFBNUjdSaDUtb0hNWHo5ZnR4OWJYMUl5U3lVd2Nka3FDYVM1YUNwdXVVSEI1dkVyckhrLW9xaHlpS05fSXpUQU5kRDYtYTA?oc=5)
-
----
-
-### [Autofahren mit Diabetes: Dieser Blutzuckerwert ist für eine sichere Fahrt wichtig](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUTlFLUZON1Zzc0c1VElNMXNSdWdsT0tIMHdXWDUxUjhFRFJ0bGc4RWo0T0hKNVZ5Q0FpeFdBMkRPbHZyQXFEWlgyTEcxdEJRQlQ4MnJvTUVrVW9PNVlhclpZZjdfWk5OZjh5WEgyQmt4QjR6aE5mUm9LbWYzbTJIaXk0QUVYUEN1X0kzcnZUTkY1WlJrTTNTNmpJOGZuQ29xTDc0VWVkazhOYnlrVU1zX0xMNzkxVTBC?oc=5)
-
-2026-12-17
-
-Source: [aponet.de](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUTlFLUZON1Zzc0c1VElNMXNSdWdsT0tIMHdXWDUxUjhFRFJ0bGc4RWo0T0hKNVZ5Q0FpeFdBMkRPbHZyQXFEWlgyTEcxdEJRQlQ4MnJvTUVrVW9PNVlhclpZZjdfWk5OZjh5WEgyQmt4QjR6aE5mUm9LbWYzbTJIaXk0QUVYUEN1X0kzcnZUTkY1WlJrTTNTNmpJOGZuQ29xTDc0VWVkazhOYnlrVU1zX0xMNzkxVTBC?oc=5)
-
----
-
-### [Assumere vitamina D per l'osteoporosi protegge anche dal diabete di tipo 2? - Corriere della Sera](https://news.google.com/rss/articles/CBMigAJBVV95cUxPdEJxa1hXbmVJM1FLM1VUNG53S1dVSlpFUUVMeDRpSlZWQ2lKcUozaEdUeG1sOUJrdkVjMVNoYnFBcC1sdVFyYnE2R1BYUTA1cWdfNVFpZHNZVnVTUHUyV2ZyaUZDLVNWNzduVnd4YkpmZHZBQTVzVm9aeURjZlVzTlZvbDRVT2VjRzlBeFlfejJ1a1BTTG5DNHBZVmd2T2lpSHBLeWtBZ3JKNzdNSFF2UENZWElWaVlIVk45Sk5aS2NrcTZuQ0F1clV0ald5MkNEUEZSMWEtblVLbV9BSlRqMnl6UzJpclJ0SnRPWXluZTRwb2xGTXo5Vk5KMVdNbkxY0gGGAkFVX3lxTE5SdkJjVXU1MDBMaVRkY25tbGRjTEFyLVdOTWlHcjJ4WC1MbEltSEt5TFNqMWxLOHhyM2xpNmJVT3JIQWUySEEyOVIxSEVRczJ2Y0dKWkJrMXJJSEVRNTlyR0V2a1M1bEJrSFFKSzl1WGVPeFhPUVFqWVZYTmRNSGFuLVZpZnN5TWQ1eHhSOGZOaUduNGZaLXdDUWtGU2E0NE5WNkYzMTlvb2diQ0tDNmtPUEh3dUNrY0pES2F3bEg5cUpLZ1J6aVJ6ekF2czV0S1Q4VjhZamRGZExlWlJIaFlNVm16VmtKMFZqX0VNNjJFZ3U4SUVxbkxhWFQxSHVUM01XOGZTNnc?oc=5)
-
-2026-12-17
-
-Source: [Corriere della Sera](https://news.google.com/rss/articles/CBMigAJBVV95cUxPdEJxa1hXbmVJM1FLM1VUNG53S1dVSlpFUUVMeDRpSlZWQ2lKcUozaEdUeG1sOUJrdkVjMVNoYnFBcC1sdVFyYnE2R1BYUTA1cWdfNVFpZHNZVnVTUHUyV2ZyaUZDLVNWNzduVnd4YkpmZHZBQTVzVm9aeURjZlVzTlZvbDRVT2VjRzlBeFlfejJ1a1BTTG5DNHBZVmd2T2lpSHBLeWtBZ3JKNzdNSFF2UENZWElWaVlIVk45Sk5aS2NrcTZuQ0F1clV0ald5MkNEUEZSMWEtblVLbV9BSlRqMnl6UzJpclJ0SnRPWXluZTRwb2xGTXo5Vk5KMVdNbkxY0gGGAkFVX3lxTE5SdkJjVXU1MDBMaVRkY25tbGRjTEFyLVdOTWlHcjJ4WC1MbEltSEt5TFNqMWxLOHhyM2xpNmJVT3JIQWUySEEyOVIxSEVRczJ2Y0dKWkJrMXJJSEVRNTlyR0V2a1M1bEJrSFFKSzl1WGVPeFhPUVFqWVZYTmRNSGFuLVZpZnN5TWQ1eHhSOGZOaUduNGZaLXdDUWtGU2E0NE5WNkYzMTlvb2diQ0tDNmtPUEh3dUNrY0pES2F3bEg5cUpLZ1J6aVJ6ekF2czV0S1Q4VjhZamRGZExlWlJIaFlNVm16VmtKMFZqX0VNNjJFZ3U4SUVxbkxhWFQxSHVUM01XOGZTNnc?oc=5)
 
 ---
 

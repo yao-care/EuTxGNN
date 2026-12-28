@@ -220,12 +220,12 @@
     {
       "url": "/news/aripiprazole/",
       "title": "Aripiprazole News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/phelan-mcdermid-syndrome/",
       "title": "phelan-mcdermid syndrome News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/trichotillomania/",
@@ -328,7 +328,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "cancro (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -873,7 +873,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "cancro (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -958,7 +958,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "cancro (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1043,7 +1043,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "cancro (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1179,7 +1179,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "cancro (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1220,7 +1220,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "cancro (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1265,7 +1265,7 @@
     {
       "url": "/news/depression/",
       "title": "depresión (depression) News",
-      "count": 29
+      "count": 28
     },
     {
       "url": "/news/agoraphobia/",
@@ -1505,12 +1505,12 @@
     {
       "url": "/news/esketamine/",
       "title": "Esketamine News",
-      "count": 36
+      "count": 35
     },
     {
       "url": "/news/depression/",
       "title": "depresión (depression) News",
-      "count": 29
+      "count": 28
     },
     {
       "url": "/news/agoraphobia/",
@@ -1550,7 +1550,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "cancro (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1647,7 +1647,7 @@
     {
       "url": "/news/fosaprepitant/",
       "title": "Fosaprepitant News",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/leprosy/",
@@ -1662,11 +1662,6 @@
     {
       "url": "/news/echinococcus-granulosus-infectious-disease/",
       "title": "hydatid disease (echinococcus granulosus infectious disease) News",
-      "count": 1
-    },
-    {
-      "url": "/news/intracranial-abscess/",
-      "title": "brain abscess (intracranial abscess) News",
       "count": 1
     }
   ],
@@ -1832,13 +1827,13 @@
       "count": 9
     },
     {
-      "url": "/news/bronchitis/",
-      "title": "bronchitis News",
+      "url": "/news/cold-urticaria/",
+      "title": "cold urticaria News",
       "count": 3
     },
     {
-      "url": "/news/cold-urticaria/",
-      "title": "cold urticaria News",
+      "url": "/news/bronchitis/",
+      "title": "bronchitis News",
       "count": 3
     },
     {
@@ -1971,7 +1966,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "cancro (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -2230,12 +2225,12 @@
     {
       "url": "/news/laronidase/",
       "title": "Laronidase News",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/sanfilippo-syndrome/",
-      "title": "childhood dementia (sanfilippo syndrome) News",
-      "count": 27
+      "title": "Sanfilippo (sanfilippo syndrome) News",
+      "count": 28
     }
   ],
   "/drugs/latanoprost/": [
@@ -2290,7 +2285,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "cancro (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -2307,7 +2302,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "cancro (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -2531,7 +2526,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "cancro (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -2724,12 +2719,12 @@
     {
       "url": "/news/nelarabine/",
       "title": "Nelarabine News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/relapsing-remitting-multiple-sclerosis/",
       "title": "RRMS (relapsing-remitting multiple sclerosis) News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/nepafenac/": [
@@ -2802,7 +2797,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "cancro (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -2954,7 +2949,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "cancro (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -2988,7 +2983,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "cancro (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -3347,13 +3342,13 @@
       "count": 2
     },
     {
-      "url": "/news/oral-candidiasis/",
-      "title": "oral thrush (oral candidiasis) News",
+      "url": "/news/strongyloidiasis/",
+      "title": "Strongyloides (strongyloidiasis) News",
       "count": 1
     },
     {
-      "url": "/news/strongyloidiasis/",
-      "title": "Strongyloides (strongyloidiasis) News",
+      "url": "/news/oral-candidiasis/",
+      "title": "oral thrush (oral candidiasis) News",
       "count": 1
     }
   ],
@@ -3413,7 +3408,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "cancro (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -3464,7 +3459,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "cancro (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -3504,7 +3499,7 @@
     {
       "url": "/news/risperidone/",
       "title": "Risperidone News",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/schizophrenia/",
@@ -3514,7 +3509,7 @@
     {
       "url": "/news/phelan-mcdermid-syndrome/",
       "title": "phelan-mcdermid syndrome News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/trichotillomania/",
@@ -3709,12 +3704,12 @@
     {
       "url": "/news/siltuximab/",
       "title": "Siltuximab News",
-      "count": 45
+      "count": 50
     },
     {
       "url": "/news/autosomal-dominant-familial-periodic-fever/",
       "title": "TRAPS (autosomal dominant familial periodic fever) News",
-      "count": 45
+      "count": 50
     }
   ],
   "/drugs/simvastatin/": [
@@ -3837,7 +3832,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "cancro (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -3881,7 +3876,7 @@
     {
       "url": "/news/tecovirimat/",
       "title": "Tecovirimat News",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/noma/",
@@ -3896,7 +3891,7 @@
     {
       "url": "/news/escherichia-coli-infection/",
       "title": "STEC (escherichia coli infection) News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/vibrio-infectious-disease/",
@@ -4039,7 +4034,7 @@
     {
       "url": "/news/tirzepatide/",
       "title": "Tirzepatide News",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/tobramycin/": [
@@ -4150,7 +4145,7 @@
     {
       "url": "/news/travoprost/",
       "title": "Travoprost News",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/vascular-disease/",
@@ -4159,8 +4154,8 @@
     },
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
-      "title": "spontaneous coronary artery dissection (idiopathic spontaneous coronary artery dissection) News",
-      "count": 5
+      "title": "SCAD (idiopathic spontaneous coronary artery dissection) News",
+      "count": 6
     },
     {
       "url": "/news/blue-toe-syndrome/",
@@ -4324,7 +4319,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "cancro (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -4481,7 +4476,7 @@
     {
       "url": "/news/obesity-disorder/",
       "title": "obesity (obesity disorder) News",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/migraine-disorder/",
