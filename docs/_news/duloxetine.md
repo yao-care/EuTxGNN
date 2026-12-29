@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 
 ## Related News (50)
 
+### [One Diabetes Drug Seems to Also Protect Against Heart Attack And Stroke. Here's Why. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMib0FVX3lxTE15RlZEal9yUG83YTNzN2ZOSTN3b0w4amktanQxN1lQT3lrYzlHeWxZb0g1ZVZzMXMxY2pVd3VjSF8zZkhVNWp4bWhuNDAwNHhDbk5oTnZEdkpiNkhxaXN6RFFUc0o2QXJza3I0YWFDMA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMib0FVX3lxTE15RlZEal9yUG83YTNzN2ZOSTN3b0w4amktanQxN1lQT3lrYzlHeWxZb0g1ZVZzMXMxY2pVd3VjSF8zZkhVNWp4bWhuNDAwNHhDbk5oTnZEdkpiNkhxaXN6RFFUc0o2QXJza3I0YWFDMA?oc=5)
+
+---
+
 ### [‘It’s changed my life’: The cell transplant that ‘cures’ type 1 diabetes - The i Paper](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSnBJcVhQSnh6Q2RhSl8tWWh1QTAwOG1NUmZBaTNueGVlaGhpRFY2SEVsVVJOelROZUpJdjk0QmlIUUI5dmQyc3UzRHo1SVhtTEVyeEpMRS0xWHRyTDltYVZPSHNQbWtaR3VwSGZlVzdzNjRwUXVqOWs2VlNiaG40WlEtMDAtek10d01SYnFMT25zRGxWWDVYNmFR?oc=5)
 
 2026-12-27 <span class="news-indication-tag">diabetes</span>
@@ -531,16 +541,6 @@ Source: [voz.us](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbVhyT0p1dU
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Blick](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2dQQnBMSnpsM1o2RUoyS2d0MkE0Wk5tbXRQdEt4Z1BnYlFmRGJpcmkzek1SeUNNRWExaG83M3ZaeDZqWnpYamF3Z0ktWWtDNTkyTXZ2UndIemJkWnBSME5MUnhzNEtfdkxUaUEzWEVSSmUyUnNEb0txNHZDbEZmS283T0FCNDF5Vzl2cjdxZlV5NU5GSlRhT1pHTzQ0X1cwbkhQV0hlYkppSEtIVlF5YTYxTXNZWTN3?oc=5)
-
----
-
-### [8 Skin Changes That Can Signal Diabetes, From Dark Patches to Slow-Healing Sores](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGdhWVJKVUxRVzcyTzhYaTA3Tmdna21nZnY3TEw0YnY1NnladjNhMmd0R1o2WnZKMjh0dnpSWTBUdDlpNW1lX2o3RnFQckx6dzhqcGdKR0NjXzJSc2dKU1RlT2d3eVZXaGNqWjBEbXZkN0hHNUZUVGsxOUpPWXJDc1k4LVhRcFFnTGd5a0Y2ZFdNUlVjN0dhNldKS0xxUUxPZmV4ejY5ZlZ6Zm51MmxsUnFjU0FxZUdHNjRMRw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [GreaterGood](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGdhWVJKVUxRVzcyTzhYaTA3Tmdna21nZnY3TEw0YnY1NnladjNhMmd0R1o2WnZKMjh0dnpSWTBUdDlpNW1lX2o3RnFQckx6dzhqcGdKR0NjXzJSc2dKU1RlT2d3eVZXaGNqWjBEbXZkN0hHNUZUVGsxOUpPWXJDc1k4LVhRcFFnTGd5a0Y2ZFdNUlVjN0dhNldKS0xxUUxPZmV4ejY5ZlZ6Zm51MmxsUnFjU0FxZUdHNjRMRw?oc=5)
 
 ---
 

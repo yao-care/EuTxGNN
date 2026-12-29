@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "brain haemorrhage (intracerebral hemorrhage) News"
+title: "brain bleed (intracerebral hemorrhage) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about brain haemorrhage (intracerebral hemorrhage). 50 articles, 2 related drugs."
+description: "Health news about brain bleed (intracerebral hemorrhage). 50 articles, 2 related drugs."
 permalink: /news/intracerebral-hemorrhage/
 last_modified_at: 2026-12-29
 ---
 
-# brain haemorrhage (intracerebral hemorrhage) News
+# brain bleed (intracerebral hemorrhage) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about brain haemorrhage (intracerebral hemorrhage)?">
-<strong>brain haemorrhage (intracerebral hemorrhage)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about brain bleed (intracerebral hemorrhage)?">
+<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “brain haemorrhage” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “brain bleed” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,6 +32,62 @@ This page brings together the latest health news about “brain haemorrhage” a
 </div>
 
 ## Related News (50)
+
+### [Anderson man charged with neglect after infant suffers skull fracture, brain bleed](https://news.google.com/rss/articles/CBMitAFBVV95cUxQdHZFc0RIOVBTUkZFNDF2MHhHY1JQLW9GS3RpUXVvUEM2LW8zNHJwajJPTnJkVzk1ZFQxS2FJWklWWUNJaW1mV0M1YU5qQ3g2dzYyTWRTYTFxVWZOUmtiZFNleDVpVUY0TGVSRWliRWFpSFJpNERTMWxYVGE4Y01Fd0lKcTBIRnFlMmRLRWJQYi1jZzdGNVRPQk9qN1ZSUVRpQ2xKZDgtb2ZHZk5LbmljeThXeTA?oc=5)
+
+2026-12-28
+
+Source: [WRTV](https://news.google.com/rss/articles/CBMitAFBVV95cUxQdHZFc0RIOVBTUkZFNDF2MHhHY1JQLW9GS3RpUXVvUEM2LW8zNHJwajJPTnJkVzk1ZFQxS2FJWklWWUNJaW1mV0M1YU5qQ3g2dzYyTWRTYTFxVWZOUmtiZFNleDVpVUY0TGVSRWliRWFpSFJpNERTMWxYVGE4Y01Fd0lKcTBIRnFlMmRLRWJQYi1jZzdGNVRPQk9qN1ZSUVRpQ2xKZDgtb2ZHZk5LbmljeThXeTA?oc=5)
+
+---
+
+### [Priest is fighting for his life after suffering a brain haemorrhage days after meeting the Pope - Daily Mail](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaGJDM292SzBWNHNSeThUNWUteWhweHpZTFY1dHJCdmdmeW05OG4waF9wNG5obW91TldkcDJHN3d2UHgySzFxR0RwSDVUaUhUeGJjeXZEc3M3Y1g1dm5FbGJrM2tpOU1GX0Q4Ry1WblBodUdfbFFKb3FBWVU1XzVxMzdHZ0JqSGtiZFVFUEVwRWRWVUFYQ2F1Vi1FMWF1WXdZcjRQOThYZFBvdTZESW5ra0V0amx5NjF0clM0?oc=5)
+
+2026-12-27
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaGJDM292SzBWNHNSeThUNWUteWhweHpZTFY1dHJCdmdmeW05OG4waF9wNG5obW91TldkcDJHN3d2UHgySzFxR0RwSDVUaUhUeGJjeXZEc3M3Y1g1dm5FbGJrM2tpOU1GX0Q4Ry1WblBodUdfbFFKb3FBWVU1XzVxMzdHZ0JqSGtiZFVFUEVwRWRWVUFYQ2F1Vi1FMWF1WXdZcjRQOThYZFBvdTZESW5ra0V0amx5NjF0clM0?oc=5)
+
+---
+
+### [84-year-old with suspected brain bleed in Rockdale County, Conyers GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSjFTS1l0eHNfNmF5LWYxWjFlakxMQzBQOUFOOXlHazVkdzR5V1pIMVlCLThtcm1OY2Ixc2diRWphWTFlWkp4OG5xSlpDMUR5cVljRllJRFhMYmJnU3l0WGk1NG1qUktacFNMcFpoUGlHaEZlVnQ2R19PN3pGWEtCc3ZaZ0tsMnVmLXNBaUtPZFNwbDdRVUdBYWx6ZmlYcjF6RWRzNFNHWF9JV3lUVXI0c3ZYMm90TWpXQzM5OFo4dVJja1E?oc=5)
+
+2026-12-27
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSjFTS1l0eHNfNmF5LWYxWjFlakxMQzBQOUFOOXlHazVkdzR5V1pIMVlCLThtcm1OY2Ixc2diRWphWTFlWkp4OG5xSlpDMUR5cVljRllJRFhMYmJnU3l0WGk1NG1qUktacFNMcFpoUGlHaEZlVnQ2R19PN3pGWEtCc3ZaZ0tsMnVmLXNBaUtPZFNwbDdRVUdBYWx6ZmlYcjF6RWRzNFNHWF9JV3lUVXI0c3ZYMm90TWpXQzM5OFo4dVJja1E?oc=5)
+
+---
+
+### [Straining on the Toilet Raises Brain Bleed Risk 37.6 Times for an Hour - Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDh3LWQyLWtmYzIwQjYteDFqUmRfVWdranBwZWlSTWpCclVkRVEzZ0lUYkxJYi02UXItU1ZaTU9jU0VnLS1IZXZ2SkwwazJwU0V1am41REZIQzE1Y0hQWXBhZGN5bFJYa1hOa2xMNFpFQkM2WjZXa1hrdEp1bUtYM292cW9OY0U3Y2pBQ0dCdFVnVU5ZczNFNmpEUFM3Wm1n?oc=5)
+
+2026-12-27
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDh3LWQyLWtmYzIwQjYteDFqUmRfVWdranBwZWlSTWpCclVkRVEzZ0lUYkxJYi02UXItU1ZaTU9jU0VnLS1IZXZ2SkwwazJwU0V1am41REZIQzE1Y0hQWXBhZGN5bFJYa1hOa2xMNFpFQkM2WjZXa1hrdEp1bUtYM292cW9OY0U3Y2pBQ0dCdFVnVU5ZczNFNmpEUFM3Wm1n?oc=5)
+
+---
+
+### [Chandkheda Man Suffers Brain Haemorrhage in Cow Attack](https://news.google.com/rss/articles/CBMilAFBVV95cUxNdUVyVnpWaXhQOVV5T212SXlpQW82SllyVmdzX1p6VUZWQnNWYzIwQ2wyQkw0ZF8ydFZrZHlVRDlPeXBDLTI2UkJWRXl0VG5iWjhoTVJlMDhoaE9RTnV1ejQwMFAxRmwwWnlyQWp5NlZJQVdhY0R5SHBkMXNOeDJlUVVuVzNRT2tZT1IxY0VvUHhoMHN6?oc=5)
+
+2026-12-27
+
+Source: [DeshGujarat](https://news.google.com/rss/articles/CBMilAFBVV95cUxNdUVyVnpWaXhQOVV5T212SXlpQW82SllyVmdzX1p6VUZWQnNWYzIwQ2wyQkw0ZF8ydFZrZHlVRDlPeXBDLTI2UkJWRXl0VG5iWjhoTVJlMDhoaE9RTnV1ejQwMFAxRmwwWnlyQWp5NlZJQVdhY0R5SHBkMXNOeDJlUVVuVzNRT2tZT1IxY0VvUHhoMHN6?oc=5)
+
+---
+
+### [Ahmedabad: Chandkheda man suffers brain haemorrhage after being attacked by stray cow - The Times of India](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPMVJJVGhRUjZLeEVGX3JMN3hOXy1XbFdQRHRQVFhNQXpSUFNybHNsY0dxMEd3LXo5WTlWbDN4WkI5UTJzVjZJYWJTYTNUdUd1M28wa2JJUGZqRGdicWRXaWNNcXBsX0didmluOGY5R3ZDeVd2aW9QQVhlMl84TUdvWEIzQ0tvTDhyWFlCenF6SE9ZdlZnN0F1eThXSkhzMjdTZlJWZ1lvZy00TXl2M2JaWnZSdEtTbGF2bEszTUZqc0RuUXk4alNhOTZVZVN6VnpDUXZyZzlVZnhTWFlpUG1BR0tsSlh4YXpVYUtEczA1dm54SGPSAfgBQVVfeXFMTzlNMndXdE9NUkRKOFNlcEVpM014SUZtMkYycHFJeW1CZTgwTU9DcElsQ1dUdVY1UFhzNkd1NHRmbjRrdVdGY1ZfekhEMDFHeEg2YUdGc3RLM05hZ0hWaFlibi1YV0FhX2FIdG5kRW5qWGZmUmZrSHN3aHh5Y0QxU0sxOVRKUGZ3YlUwTjVoWDFJbE51T2NTMEp6T1kydkpiQVNyU2VlOHFmdUtmTS1fSGM0VTdicWtXWVd1SW56ekFWVVVTMVpZc0NBU2lPS2R6M3IzU0ZwM1dtcGlhblozTDNIZHZsc0owVTlybFd1bWRQb1dLM0J6Qlc?oc=5)
+
+2026-12-26
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPMVJJVGhRUjZLeEVGX3JMN3hOXy1XbFdQRHRQVFhNQXpSUFNybHNsY0dxMEd3LXo5WTlWbDN4WkI5UTJzVjZJYWJTYTNUdUd1M28wa2JJUGZqRGdicWRXaWNNcXBsX0didmluOGY5R3ZDeVd2aW9QQVhlMl84TUdvWEIzQ0tvTDhyWFlCenF6SE9ZdlZnN0F1eThXSkhzMjdTZlJWZ1lvZy00TXl2M2JaWnZSdEtTbGF2bEszTUZqc0RuUXk4alNhOTZVZVN6VnpDUXZyZzlVZnhTWFlpUG1BR0tsSlh4YXpVYUtEczA1dm54SGPSAfgBQVVfeXFMTzlNMndXdE9NUkRKOFNlcEVpM014SUZtMkYycHFJeW1CZTgwTU9DcElsQ1dUdVY1UFhzNkd1NHRmbjRrdVdGY1ZfekhEMDFHeEg2YUdGc3RLM05hZ0hWaFlibi1YV0FhX2FIdG5kRW5qWGZmUmZrSHN3aHh5Y0QxU0sxOVRKUGZ3YlUwTjVoWDFJbE51T2NTMEp6T1kydkpiQVNyU2VlOHFmdUtmTS1fSGM0VTdicWtXWVd1SW56ekFWVVVTMVpZc0NBU2lPS2R6M3IzU0ZwM1dtcGlhblozTDNIZHZsc0owVTlybFd1bWRQb1dLM0J6Qlc?oc=5)
+
+---
+
+### [Elderly woman requests hospital transport after brain bleed fall, Sandwich IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSl9VWWdTd2RoMFVpbmVzS1hDQmNXRVdVb2lGU3BpalVBNVpSR1lnV2R0Uzd6dGxyQjE1X1VWbTRrSkhTS2VIeDM1QjJ0eEw0Wk9tRUpXM1I3T3RJT3JUZWVzaXpKa0x5eGt1WEUzZHZldE9IcmxQeEU5aUVKRFRBdjdYcjVoaFZZZjdjald2Slo0ZWxDMEw0aWp2ajY0Z2s3M2RaMVlOa1lpWkVWLVpLNzF2cEpOVmFEdmNjaENNb2NRSjRtUnRod1Y5RXBFcU02NlZR?oc=5)
+
+2026-12-26
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSl9VWWdTd2RoMFVpbmVzS1hDQmNXRVdVb2lGU3BpalVBNVpSR1lnV2R0Uzd6dGxyQjE1X1VWbTRrSkhTS2VIeDM1QjJ0eEw0Wk9tRUpXM1I3T3RJT3JUZWVzaXpKa0x5eGt1WEUzZHZldE9IcmxQeEU5aUVKRFRBdjdYcjVoaFZZZjdjald2Slo0ZWxDMEw0aWp2ajY0Z2s3M2RaMVlOa1lpWkVWLVpLNzF2cEpOVmFEdmNjaENNb2NRSjRtUnRod1Y5RXBFcU02NlZR?oc=5)
+
+---
 
 ### [Elderly woman dies of brain haemorrhage; son alleges murder - The Times of India](https://news.google.com/rss/articles/CBMizAFBVV95cUxORTAxZVJwZGtlUGJrM1dWaDVwczFRRmhnVDFscS11OGl3cUhUZU1kQkg1VWJPMmFaQWg5VVdjV0JYRFJsSnFaakZqVWs4WjJFS3dGanlObTBrWURZbGdSeWVMaWh4SUZUcl8xbkZmNXZsZGhURU91Y3A1d005M0JjMHdrZDJ5U1FrT1JibnNaZE05MlUyOWVxVTdYSDRBR25vVXJjWlNhbkF1NDh3OVJRaG5fRlNsWEFOa2hHSGVWUGNZMW1Ed3dMcU1fQWzSAdIBQVVfeXFMTkszRkY3MmpZVHZVdDRSQ1JiUVI5OGt3MTItRWZ0aXBJeWlDSXA4djV4dWFUTDlTZUw2SGVpcVdkeGdwbmwzMnV6SXA2RkZlQlJrZnAtNXR1cllfVlp1WHNNbUxlRXpRSXd1a0hsOGtEVV9NUWxldmtZc1p6czk3UDRxdUowRUNBRGNOR01jZ3Q1a2ZRamZuZ05Xam1kcUFCdERGNDBsM29vdTJTWm5QQ1p4VTRvdVVVa0EzV3J0Y3hNWHQ5Z2JoNVRHcUxXamFGQXBB?oc=5)
 
@@ -388,62 +444,6 @@ Source: [Greenock Telegraph](https://news.google.com/rss/articles/CBMioAFBVV95cU
 2026-12-04
 
 Source: [WTVC](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc1o2MllZcDdaazBHakMwaS0yMlg4eHNBOFl0TU5PQzQ1VDlHdXBoTVhPb0FYbW50OWxTZFZ3ZzVDYk5MSVd3UzFmZS14YmNxOU5EQURnY1pNSk53QkthVGktTFVWdkMzSEhOVjZ3ZDZ0SWVUTm5Zdk1RNGh5RXozV1FfNHRGdXVEOEdNQWlWNDRZMVcyX2JIcU81UHoxX3JTTEJKNFVFa2hRTEJmb19OVi1XTTBrTFNUbzZrbjVlZ3I2RWV0MVZ1S3FvVXNfNVBoMWc?oc=5)
-
----
-
-### [A sudden brain bleed put a boy’s life at risk. Then came a remarkable recovery.](https://news.google.com/rss/articles/CBMitAFBVV95cUxOYUdZckVqbXpPSUpLaUpaVFUyb1pOR3J4VmV2dkNSOFVBVGFLNmNhTlA4VEpXczZIRTd5OEdyb0FieGtKcUVqTm5Jbkx2Tkk4YnVBRFVBVVR3YTBaRmUyRklrTlJMUEtnMlJoYjhQY0V0WW1MMkJrdEl3NWhKYVdvczdsb09qTUtHYi02NXhLM1k2Y3JZd2txZVhPWTMzWUM4WEZMSHVaU09CTGdCWjNrWW04Vng?oc=5)
-
-2026-12-04
-
-Source: [WESH](https://news.google.com/rss/articles/CBMitAFBVV95cUxOYUdZckVqbXpPSUpLaUpaVFUyb1pOR3J4VmV2dkNSOFVBVGFLNmNhTlA4VEpXczZIRTd5OEdyb0FieGtKcUVqTm5Jbkx2Tkk4YnVBRFVBVVR3YTBaRmUyRklrTlJMUEtnMlJoYjhQY0V0WW1MMkJrdEl3NWhKYVdvczdsb09qTUtHYi02NXhLM1k2Y3JZd2txZVhPWTMzWUM4WEZMSHVaU09CTGdCWjNrWW04Vng?oc=5)
-
----
-
-### [Walker County mother, stepfather charged after 6-year-old boy suffers brain bleed](https://news.google.com/rss/articles/CBMiugFBVV95cUxNVGFoQmVRQUN4YlRGNXlJYmstRHQ2bHM1eVQyVjJOTWprTlJueDBUMHFUVk4yNXpFeUFpS3pFWGUxeWZlTk5OU0xzOTBCdXlpTk9LaGQ0SjZnTnltTW1OenZWWC1EREZFcS05WmNONmxDem9vUkU2ckY5QkxRRnItaWNhMUFEN0dtQk5NWk84QnRtTUJJQjFackE2aVljeXcxNjZ5dHdDV1M5aG9oR093M3VieW1ZbXg1YlE?oc=5)
-
-2026-12-04
-
-Source: [AL.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxNVGFoQmVRQUN4YlRGNXlJYmstRHQ2bHM1eVQyVjJOTWprTlJueDBUMHFUVk4yNXpFeUFpS3pFWGUxeWZlTk5OU0xzOTBCdXlpTk9LaGQ0SjZnTnltTW1OenZWWC1EREZFcS05WmNONmxDem9vUkU2ckY5QkxRRnItaWNhMUFEN0dtQk5NWk84QnRtTUJJQjFackE2aVljeXcxNjZ5dHdDV1M5aG9oR093M3VieW1ZbXg1YlE?oc=5)
-
----
-
-### [Man suffered fractured skull and brain bleed in 'unprovoked and senseless' attack - North Wales Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVlFFNnBCQTVFNUVTa0tDVExvdXZoN0l5YmYyUXN0VnNjM0JzZ2ZuVDFaTVRLMjFJWEdwT1BTckhES0hldDRLaWQyLWNvVG5rYUsxXy1GSXB1ZmFRRnBPQmFJMlR3eEE0amV4bG5YX1NvbGlmVWJoUVA3YTJGaE1JdFc1SGlYdDExVXNveS1feENWNk5Wa0ZldA?oc=5)
-
-2026-12-04
-
-Source: [North Wales Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVlFFNnBCQTVFNUVTa0tDVExvdXZoN0l5YmYyUXN0VnNjM0JzZ2ZuVDFaTVRLMjFJWEdwT1BTckhES0hldDRLaWQyLWNvVG5rYUsxXy1GSXB1ZmFRRnBPQmFJMlR3eEE0amV4bG5YX1NvbGlmVWJoUVA3YTJGaE1JdFc1SGlYdDExVXNveS1feENWNk5Wa0ZldA?oc=5)
-
----
-
-### [A Conditional Green Light for Brain Bleed Embolisation - Distilled Post](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUGtlSzNSRnpScjNfUFVWS0pab2E5cVFJeWtrWWViYVdRZFc0VHo3RXhYa0oxSmhESGtSZC1RNGYzb3lzY2lrUDVaU09jZjNaTndrWFFQN0JpUmp3anU0TU1ZdnFEOHJDd3dBcWRpNkFVTXFyQWxPaVc3MS1neFVGOUxRWDVOd01aNEw2WUVpNG55NWc?oc=5)
-
-2026-12-04
-
-Source: [Distilled Post](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUGtlSzNSRnpScjNfUFVWS0pab2E5cVFJeWtrWWViYVdRZFc0VHo3RXhYa0oxSmhESGtSZC1RNGYzb3lzY2lrUDVaU09jZjNaTndrWFFQN0JpUmp3anU0TU1ZdnFEOHJDd3dBcWRpNkFVTXFyQWxPaVc3MS1neFVGOUxRWDVOd01aNEw2WUVpNG55NWc?oc=5)
-
----
-
-### [90 Day Fiance: Kenny and Armando Say Daughter Hannah Still Has No Diagnosis Months After Her Brain Bleed - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMigwJBVV95cUxPZUVjWVRCUnVNTld3TFZncE4xT2toR3VlV01LbVQ0QWJ2OGlyOFVLcE9FQ3k5VkRMVHJKR1RvUWZRVGpCdGZkbTlReFVDNDJIbWt4Z3k5cW5vV1RUNTFUMHFmRWR6Vi1hN2tUYmVDeklhWXk3YzFtRHdsc1I0VXRPRGNjeUt2TlJFWE1TR2E0aHEyalZoamo3QzQ2X1NRMUd0YzYtb3RfaVU0NFpuaC1GVHZCNnZuTUdxZjdDck9JQW8xaFYxaGUwUnh5alpMNjR0bXBZNXoyRDVidzlrWS1YLTd4bVFxb0tlRW8yXzNTYzR3eDR4MlBWMWFjZl81NWJDblYw?oc=5)
-
-2026-12-03
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMigwJBVV95cUxPZUVjWVRCUnVNTld3TFZncE4xT2toR3VlV01LbVQ0QWJ2OGlyOFVLcE9FQ3k5VkRMVHJKR1RvUWZRVGpCdGZkbTlReFVDNDJIbWt4Z3k5cW5vV1RUNTFUMHFmRWR6Vi1hN2tUYmVDeklhWXk3YzFtRHdsc1I0VXRPRGNjeUt2TlJFWE1TR2E0aHEyalZoamo3QzQ2X1NRMUd0YzYtb3RfaVU0NFpuaC1GVHZCNnZuTUdxZjdDck9JQW8xaFYxaGUwUnh5alpMNjR0bXBZNXoyRDVidzlrWS1YLTd4bVFxb0tlRW8yXzNTYzR3eDR4MlBWMWFjZl81NWJDblYw?oc=5)
-
----
-
-### [Clinical and Radiological Factors Associated With Hematoma Expansion in Spontaneous Intracerebral Hemorrhage](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc1FMLWRZa3dRQjk4c3prVUJFMThBYlpadW9GZkVoY2g3TTY5RGN5NVQzRER1NXFYdU5YVFFxdEJ3cmNKUHVWMU54RDBzZDFpQUptaTYxejJadHgxc2Q2MmVtRTdEUUJCT29RenlsU3U5R01pMU5EY01CbWdJYXBBQzJTNVZNdldJbzkxZmJ3UDItZ0VyWlZISHNjVUJMdzRsWHdrTnAzd0FqczRHT0Q3NGVOaGwzMElFT0QtajZITjNZdEZ2RHlZNXlZSnF0YVo0cG4tRTlDM3pxeXRiZXJITA?oc=5)
-
-2026-12-03
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc1FMLWRZa3dRQjk4c3prVUJFMThBYlpadW9GZkVoY2g3TTY5RGN5NVQzRER1NXFYdU5YVFFxdEJ3cmNKUHVWMU54RDBzZDFpQUptaTYxejJadHgxc2Q2MmVtRTdEUUJCT29RenlsU3U5R01pMU5EY01CbWdJYXBBQzJTNVZNdldJbzkxZmJ3UDItZ0VyWlZISHNjVUJMdzRsWHdrTnAzd0FqczRHT0Q3NGVOaGwzMElFT0QtajZITjNZdEZ2RHlZNXlZSnF0YVo0cG4tRTlDM3pxeXRiZXJITA?oc=5)
-
----
-
-### [New AI-driven solution gains EU MDR certification for brain haemorrhage detection - NeuroNews International](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb0tXeFBxS0IzSDdILXZLaFpmZ2lYc0RXV0tPWkZoekFWY09iREV2czIwd01qMG10SmJFQVQzN2dsODMwQ3pSZ2MwVmg5WUNUZThBYjRkNHE0YjVxVTlUZ1hnRG9rcU11bjh2bFM2UEJtQ3NPdzJrUy1XS09LWE5aRU4tN0oyVFFFdEJkT2U0N1pCSUlablBBekJseGptMll1ekFkQmREWlFJZWpfT3lUeGxqbmh6aFlj?oc=5)
-
-2026-12-01
-
-Source: [NeuroNews International](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb0tXeFBxS0IzSDdILXZLaFpmZ2lYc0RXV0tPWkZoekFWY09iREV2czIwd01qMG10SmJFQVQzN2dsODMwQ3pSZ2MwVmg5WUNUZThBYjRkNHE0YjVxVTlUZ1hnRG9rcU11bjh2bFM2UEJtQ3NPdzJrUy1XS09LWE5aRU4tN0oyVFFFdEJkT2U0N1pCSUlablBBekJseGptMll1ekFkQmREWlFJZWpfT3lUeGxqbmh6aFlj?oc=5)
 
 ---
 

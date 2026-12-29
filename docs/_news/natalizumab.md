@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Natalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Natalizumab?">
-<strong>Natalizumab</strong> currently has <strong>32 news articles</strong>, with 5 predicted indications.
+<strong>Natalizumab</strong> currently has <strong>33 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
 
 ### [Beyond Skin Clearance: Addressing Residual Inflammation in Psoriasis - Physicians Weekly](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaU8xZloyZFluRFNiemNLSEk2ZFV5YlJUR3BOUDlzVTFXSUV1Vzg0NnltOTk2UlM4b0xLdFh6a0dXbWktUUF3NWhxaHVybVpfUW50MWdBc2g3TmZLekNRUjNxSXg1NUR4ZlZhY19QRVRtY082WXRCeWVwTU1lcy0wUlZzVWdwOGhm?oc=5)
 
@@ -56,6 +56,16 @@ Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMiiAFBVV95cUx
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
 
 Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iV2JkMmNGejlOcXJsbS1Mb0p4RXZINmcteXVtdl9ndGhVZGViN2N1YzBKZ0ZwWFJYczh2UHlnWkJXRGV1LUw2Q1ZmUUNEY0JuS21pUG41azZTdmRxdEl6enVOVnpnOVlj?oc=5)
+
+---
+
+### [Anti-Jo-1-Positive Antisynthetase Syndrome Coexisting With Palmoplantar Psoriasis: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVGF1QVhTejljWWUxMmkySngxN3FKUG04ZktGaWJlSWs5WUJSUEJacUNlVzMtTjlLQjM1YWJnLWtLdXVvZWtITE5kRHFrVzVzNFhwOHBBM0lfZUZ3OFh0Zm5QX1Q4aC0wWDlyVFRhZlJ3RVpSamc4OGdmekhKTTdGcXpZZVNyb1lRTG91V09lZ1lwMUhiUHB1SW1CbmxRZVhkc2JTWGFHQ2tvVmdacGIzZDZYR2VfSEV2Zkhwb0g4LXFPZnZvNUdpTjRSanJBVnFOa0Uxa2lnM0k1Y0U?oc=5)
+
+2026-12-28 <span class="news-indication-tag">psoriasis</span> <span class="news-indication-tag">antisynthetase syndrome</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVGF1QVhTejljWWUxMmkySngxN3FKUG04ZktGaWJlSWs5WUJSUEJacUNlVzMtTjlLQjM1YWJnLWtLdXVvZWtITE5kRHFrVzVzNFhwOHBBM0lfZUZ3OFh0Zm5QX1Q4aC0wWDlyVFRhZlJ3RVpSamc4OGdmekhKTTdGcXpZZVNyb1lRTG91V09lZ1lwMUhiUHB1SW1CbmxRZVhkc2JTWGFHQ2tvVmdacGIzZDZYR2VfSEV2Zkhwb0g4LXFPZnZvNUdpTjRSanJBVnFOa0Uxa2lnM0k1Y0U?oc=5)
 
 ---
 

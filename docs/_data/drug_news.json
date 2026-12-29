@@ -41,12 +41,12 @@
     {
       "url": "/news/adalimumab/",
       "title": "Adalimumab News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/arthritis/",
       "title": "artritis (arthritis) News",
-      "count": 40
+      "count": 42
     }
   ],
   "/drugs/aflibercept/": [
@@ -89,12 +89,12 @@
     {
       "url": "/news/aliskiren/",
       "title": "Aliskiren News",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 50
+      "count": 49
     }
   ],
   "/drugs/alpelisib/": [
@@ -151,13 +151,13 @@
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
-      "title": "brain haemorrhage (intracerebral hemorrhage) News",
+      "title": "brain bleed (intracerebral hemorrhage) News",
       "count": 50
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/mri-defined-brain-infarct/",
@@ -179,12 +179,12 @@
     {
       "url": "/news/anakinra/",
       "title": "Anakinra News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/arthritis/",
       "title": "artritis (arthritis) News",
-      "count": 40
+      "count": 42
     }
   ],
   "/drugs/apixaban/": [
@@ -379,12 +379,12 @@
     {
       "url": "/news/baricitinib/",
       "title": "Baricitinib News",
-      "count": 41
+      "count": 43
     },
     {
       "url": "/news/arthritis/",
       "title": "artritis (arthritis) News",
-      "count": 40
+      "count": 42
     }
   ],
   "/drugs/bedaquiline/": [
@@ -408,12 +408,12 @@
     {
       "url": "/news/benralizumab/",
       "title": "Benralizumab News",
-      "count": 37
+      "count": 40
     },
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 37
+      "count": 40
     }
   ],
   "/drugs/bevacizumab/": [
@@ -459,7 +459,7 @@
     {
       "url": "/news/genetic-alopecia/",
       "title": "male pattern baldness (genetic alopecia) News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/bosentan/": [
@@ -471,7 +471,7 @@
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/gout/",
@@ -512,7 +512,7 @@
     {
       "url": "/news/psoriasis/",
       "title": "Schuppenflechte (psoriasis) News",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/vitamin-deficiency-disorder/",
@@ -546,12 +546,12 @@
     {
       "url": "/news/budesonide/",
       "title": "Budesonide News",
-      "count": 34
+      "count": 37
     },
     {
       "url": "/news/atopic-eczema/",
       "title": "atopic dermatitis (atopic eczema) News",
-      "count": 29
+      "count": 32
     },
     {
       "url": "/news/bronchitis/",
@@ -573,12 +573,12 @@
     {
       "url": "/news/buprenorphine/",
       "title": "Buprenorphine News",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/extrapyramidal-and-movement-disease/",
       "title": "movement disorder (extrapyramidal and movement disease) News",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/acute-intermittent-porphyria/",
@@ -668,12 +668,12 @@
     {
       "url": "/news/caffeine/",
       "title": "Caffeine News",
-      "count": 42
+      "count": 44
     },
     {
       "url": "/news/thrombotic-disease/",
       "title": "blood clots (thrombotic disease) News",
-      "count": 34
+      "count": 36
     },
     {
       "url": "/news/neuralgia/",
@@ -815,7 +815,7 @@
     {
       "url": "/news/cetuximab/",
       "title": "Cetuximab News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/odontogenic-cyst/",
@@ -939,7 +939,7 @@
     {
       "url": "/news/brain-aneurysm/",
       "title": "cerebral aneurysm (brain aneurysm) News",
-      "count": 35
+      "count": 36
     },
     {
       "url": "/news/eye-disease/",
@@ -1123,12 +1123,12 @@
     {
       "url": "/news/dexrazoxane/",
       "title": "Dexrazoxane News",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/cystitis/",
-      "title": "cystitis News",
-      "count": 4
+      "title": "bladder infection (cystitis) News",
+      "count": 7
     },
     {
       "url": "/news/bronchitis/",
@@ -1284,17 +1284,17 @@
     {
       "url": "/news/dupilumab/",
       "title": "Dupilumab News",
-      "count": 40
+      "count": 43
     },
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 37
+      "count": 40
     },
     {
       "url": "/news/atopic-eczema/",
       "title": "atopic dermatitis (atopic eczema) News",
-      "count": 29
+      "count": 32
     },
     {
       "url": "/news/bronchitis/",
@@ -1410,16 +1410,11 @@
     {
       "url": "/news/entacapone/",
       "title": "Entacapone News",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/lewy-body-dementia/",
       "title": "lewy body dementia News",
-      "count": 1
-    },
-    {
-      "url": "/news/myelitis/",
-      "title": "myelitis News",
       "count": 1
     }
   ],
@@ -1524,12 +1519,12 @@
     {
       "url": "/news/etanercept/",
       "title": "Etanercept News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/arthritis/",
       "title": "artritis (arthritis) News",
-      "count": 40
+      "count": 42
     }
   ],
   "/drugs/etelcalcetide/": [
@@ -1603,12 +1598,12 @@
     {
       "url": "/news/fidaxomicin/",
       "title": "Fidaxomicin News",
-      "count": 43
+      "count": 50
     },
     {
       "url": "/news/toxin-mediated-infectious-botulism/",
       "title": "botulism (toxin-mediated infectious botulism) News",
-      "count": 41
+      "count": 49
     },
     {
       "url": "/news/vulvovaginal-candidiasis/",
@@ -1804,12 +1799,12 @@
     {
       "url": "/news/golimumab/",
       "title": "Golimumab News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/arthritis/",
       "title": "artritis (arthritis) News",
-      "count": 40
+      "count": 42
     }
   ],
   "/drugs/granisetron/": [
@@ -1926,12 +1921,12 @@
     {
       "url": "/news/hydrocortisone/",
       "title": "Hydrocortisone News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/ibuprofen/": [
@@ -1945,24 +1940,34 @@
     {
       "url": "/news/icatibant/",
       "title": "Icatibant News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/immune-mediated-necrotizing-myopathy/",
       "title": "IMNM (immune-mediated necrotizing myopathy) News",
       "count": 3
+    },
+    {
+      "url": "/news/antisynthetase-syndrome/",
+      "title": "antisynthetase syndrome News",
+      "count": 1
     }
   ],
   "/drugs/idebenone/": [
     {
       "url": "/news/idebenone/",
       "title": "Idebenone News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/immune-mediated-necrotizing-myopathy/",
       "title": "IMNM (immune-mediated necrotizing myopathy) News",
       "count": 3
+    },
+    {
+      "url": "/news/antisynthetase-syndrome/",
+      "title": "antisynthetase syndrome News",
+      "count": 1
     }
   ],
   "/drugs/idelalisib/": [
@@ -2086,7 +2091,7 @@
     {
       "url": "/news/indacaterol/",
       "title": "Indacaterol News",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/anaphylaxis/",
@@ -2096,7 +2101,7 @@
     {
       "url": "/news/myositis/",
       "title": "myositis News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
@@ -2118,7 +2123,7 @@
     {
       "url": "/news/appendicitis/",
       "title": "ruptured appendix (appendicitis) News",
-      "count": 14
+      "count": 17
     },
     {
       "url": "/news/acute-intermittent-porphyria/",
@@ -2147,12 +2152,12 @@
     {
       "url": "/news/irbesartan/",
       "title": "Irbesartan News",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 50
+      "count": 49
     }
   ],
   "/drugs/ketorolac/": [
@@ -2215,7 +2220,7 @@
     {
       "url": "/news/lanadelumab/",
       "title": "Lanadelumab News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/pancreatitis/",
@@ -2226,6 +2231,11 @@
       "url": "/news/immune-mediated-necrotizing-myopathy/",
       "title": "IMNM (immune-mediated necrotizing myopathy) News",
       "count": 3
+    },
+    {
+      "url": "/news/antisynthetase-syndrome/",
+      "title": "antisynthetase syndrome News",
+      "count": 1
     }
   ],
   "/drugs/laronidase/": [
@@ -2595,7 +2605,7 @@
     {
       "url": "/news/methotrexate/",
       "title": "Methotrexate News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -2709,12 +2719,12 @@
     {
       "url": "/news/natalizumab/",
       "title": "Natalizumab News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/psoriasis/",
       "title": "Schuppenflechte (psoriasis) News",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/bronchitis/",
@@ -2781,7 +2791,7 @@
     {
       "url": "/news/obinutuzumab/",
       "title": "Obinutuzumab News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ocrelizumab/": [
@@ -2839,16 +2849,16 @@
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 37
-    },
-    {
-      "url": "/news/asthma/",
-      "title": "asma (asthma) News",
-      "count": 29
+      "count": 40
     },
     {
       "url": "/news/atopic-eczema/",
       "title": "atopic dermatitis (atopic eczema) News",
+      "count": 32
+    },
+    {
+      "url": "/news/asthma/",
+      "title": "asma (asthma) News",
       "count": 29
     },
     {
@@ -2916,12 +2926,12 @@
     {
       "url": "/news/palbociclib/",
       "title": "Palbociclib News",
-      "count": 36
+      "count": 38
     },
     {
       "url": "/news/thrombotic-disease/",
       "title": "blood clots (thrombotic disease) News",
-      "count": 34
+      "count": 36
     }
   ],
   "/drugs/paliperidone/": [
@@ -3311,7 +3321,7 @@
     {
       "url": "/news/atopic-eczema/",
       "title": "atopic dermatitis (atopic eczema) News",
-      "count": 29
+      "count": 32
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3380,18 +3390,6 @@
     {
       "url": "/news/hemorrhagic-disease-of-newborn/",
       "title": "vitamin K deficiency bleeding (hemorrhagic disease of newborn) News",
-      "count": 1
-    }
-  ],
-  "/drugs/rasagiline/": [
-    {
-      "url": "/news/rasagiline/",
-      "title": "Rasagiline News",
-      "count": 1
-    },
-    {
-      "url": "/news/myelitis/",
-      "title": "myelitis News",
       "count": 1
     }
   ],
@@ -3506,12 +3504,12 @@
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 37
+      "count": 40
     },
     {
       "url": "/news/psoriasis/",
       "title": "Schuppenflechte (psoriasis) News",
-      "count": 28
+      "count": 29
     }
   ],
   "/drugs/risperidone/": [
@@ -3654,28 +3652,16 @@
       "count": 5
     }
   ],
-  "/drugs/safinamide/": [
-    {
-      "url": "/news/safinamide/",
-      "title": "Safinamide News",
-      "count": 1
-    },
-    {
-      "url": "/news/myelitis/",
-      "title": "myelitis News",
-      "count": 1
-    }
-  ],
   "/drugs/salmeterol/": [
     {
       "url": "/news/salmeterol/",
       "title": "Salmeterol News",
-      "count": 29
+      "count": 32
     },
     {
       "url": "/news/atopic-eczema/",
       "title": "atopic dermatitis (atopic eczema) News",
-      "count": 29
+      "count": 32
     }
   ],
   "/drugs/selpercatinib/": [
@@ -3711,12 +3697,12 @@
     {
       "url": "/news/serine/",
       "title": "Serine News",
-      "count": 16
+      "count": 24
     },
     {
       "url": "/news/intestinal-obstruction/",
       "title": "bowel obstruction (intestinal obstruction) News",
-      "count": 16
+      "count": 24
     }
   ],
   "/drugs/siltuximab/": [
@@ -3931,13 +3917,13 @@
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
-      "title": "brain haemorrhage (intracerebral hemorrhage) News",
+      "title": "brain bleed (intracerebral hemorrhage) News",
       "count": 50
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/prinzmetal-angina/",
@@ -4036,12 +4022,12 @@
     {
       "url": "/news/tildrakizumab/",
       "title": "Tildrakizumab News",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/psoriasis/",
       "title": "Schuppenflechte (psoriasis) News",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/diabetic-retinopathy/",
@@ -4094,16 +4080,11 @@
     {
       "url": "/news/tolcapone/",
       "title": "Tolcapone News",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/lewy-body-dementia/",
       "title": "lewy body dementia News",
-      "count": 1
-    },
-    {
-      "url": "/news/myelitis/",
-      "title": "myelitis News",
       "count": 1
     }
   ],
@@ -4239,12 +4220,12 @@
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 37
+      "count": 40
     },
     {
       "url": "/news/psoriasis/",
       "title": "Schuppenflechte (psoriasis) News",
-      "count": 28
+      "count": 29
     }
   ],
   "/drugs/valsartan/": [
@@ -4263,12 +4244,12 @@
     {
       "url": "/news/vandetanib/",
       "title": "Vandetanib News",
-      "count": 31
+      "count": 29
     },
     {
       "url": "/news/renal-carcinoma/",
       "title": "kidney cancer (renal carcinoma) News",
-      "count": 20
+      "count": 18
     },
     {
       "url": "/news/clear-cell-renal-carcinoma/",

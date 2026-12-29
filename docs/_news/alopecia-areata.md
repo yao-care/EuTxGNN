@@ -3,9 +3,9 @@ layout: default
 title: "alopecia areata News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about alopecia areata. 11 articles, 1 related drugs."
+description: "Health news about alopecia areata. 12 articles, 1 related drugs."
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-29
 ---
 
 # alopecia areata News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about alopecia areata?">
-<strong>alopecia areata</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>alopecia areata</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “alopecia areata” and
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [What’s Next for Alopecia Areata Care Beyond the Severe Adult Consensus - HCP Live](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQmd5QzJmdlpucEZqd2RlRzhZTjRSUkU4c3F1Q0dRQlNqRkRtS291MlVQMzMtNUhEa0ZfN3otVzh6X1pFT1d1WUFlVWtURm5jZV9HUk1rWVlLWVFhZDhxcEJxajNYSVZ0SzhrUy1zY1JyaF9icE40TzE0eXVGZVk1X3dVMFBNSXVJQlZvWjI2YkRra0xSWjFCVzlKLWdBalFi?oc=5)
+
+2026-12-29
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQmd5QzJmdlpucEZqd2RlRzhZTjRSUkU4c3F1Q0dRQlNqRkRtS291MlVQMzMtNUhEa0ZfN3otVzh6X1pFT1d1WUFlVWtURm5jZV9HUk1rWVlLWVFhZDhxcEJxajNYSVZ0SzhrUy1zY1JyaF9icE40TzE0eXVGZVk1X3dVMFBNSXVJQlZvWjI2YkRra0xSWjFCVzlKLWdBalFi?oc=5)
+
+---
 
 ### [Baseline SALT Score Predicts Response in Pediatric Alopecia Areata - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
 

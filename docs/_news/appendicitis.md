@@ -3,9 +3,9 @@ layout: default
 title: "ruptured appendix (appendicitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about ruptured appendix (appendicitis). 14 articles, 1 related drugs."
+description: "Health news about ruptured appendix (appendicitis). 17 articles, 1 related drugs."
 permalink: /news/appendicitis/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # ruptured appendix (appendicitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about ruptured appendix (appendicitis)?">
-<strong>ruptured appendix (appendicitis)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>ruptured appendix (appendicitis)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “ruptured appendix” a
 </ul>
 </div>
 
-## Related News (14)
+## Related News (17)
+
+### [Simone Inzaghi has emergency appendicitis surgery; wife says he will return to Saudi Arabia in four days](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHZTZ6VnE4X2xla25na3ZpMG5SVW52bXlyNXNvSEk5R3FkaTV4X1JZQWNLcWRGYUlnZW9KRkM3cjZ6V1kxd0tTX2xQQXI3dEE?oc=5)
+
+2026-12-27
+
+Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHZTZ6VnE4X2xla25na3ZpMG5SVW52bXlyNXNvSEk5R3FkaTV4X1JZQWNLcWRGYUlnZW9KRkM3cjZ6V1kxd0tTX2xQQXI3dEE?oc=5)
+
+---
+
+### [Simone Inzaghi has emergency appendicitis surgery and targets Friday's Al-Nassr clash](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTMGxnUHlWWlVzZ1dxT0ZLTnlCeWJyX0NLc0dqSWYxcFo0WjM2V1Q1cGNRUnNVRU95NWlpRVFXanJvR3B4MWxoVjI2TTNqbDA?oc=5)
+
+2026-12-27
+
+Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTMGxnUHlWWlVzZ1dxT0ZLTnlCeWJyX0NLc0dqSWYxcFo0WjM2V1Q1cGNRUnNVRU95NWlpRVFXanJvR3B4MWxoVjI2TTNqbDA?oc=5)
+
+---
+
+### [Wife Gives the All-Clear: Star Coach Inzaghi Is Suffering from Appendicitis - blue News](https://news.google.com/rss/articles/CBMixAFBVV95cUxQNkFXcWt6ZXNyUEZKQl80Szc0VkNhcG9hd0JEUkFZd0ozLVZTY1JYdGJQQlVRdTFzZjhqTG5fUVZMM2xIV1pPWGVWNXVpcFRtbzVScG0wQkpjNDhXc180LUtzeVhaYUh6YXBERkZrWGs1VGtCZ0VTRy14V0ZoSUptODlDVUtBaHU1TWJSYld1Nm1QMkhVWF9xVGdmc1Zxa3VsUnE5V2Fxc3pQMmFweTk1eWtNdE03ZXYzWnF6NWYxMW82bWFV?oc=5)
+
+2026-12-27
+
+Source: [blue News](https://news.google.com/rss/articles/CBMixAFBVV95cUxQNkFXcWt6ZXNyUEZKQl80Szc0VkNhcG9hd0JEUkFZd0ozLVZTY1JYdGJQQlVRdTFzZjhqTG5fUVZMM2xIV1pPWGVWNXVpcFRtbzVScG0wQkpjNDhXc180LUtzeVhaYUh6YXBERkZrWGs1VGtCZ0VTRy14V0ZoSUptODlDVUtBaHU1TWJSYld1Nm1QMkhVWF9xVGdmc1Zxa3VsUnE5V2Fxc3pQMmFweTk1eWtNdE03ZXYzWnF6NWYxMW82bWFV?oc=5)
+
+---
 
 ### [Appendicitis-Like Right Iliac Fossa Pain With a Left-Sided Appendix After Gastroschisis Repair](https://news.google.com/rss/articles/CBMizgFBVV95cUxQVW1zaTNtT3RfWFZmZWdaZTZXMmFiNk5yYWhXSW9qWlUtNUd2Rm1sQk5jQ3ZLano0RGpMMWw1Sl9oT2R1WWxiRm9feFd1WWh2Sjc5Ykp3clkxRl9lVE9BOG01R2ZMQzZzemNnWFZrS0tJcGxIaDdTXy1nVTRYanF3aTQ1RWJvczc2UEY4b2RNcTZ5WHVWOE5VSTVhaTQ3X0xlSklQdTdUaHZ6WFVianhWWU5ZcTduak55Q2NuU1lDYnFWV0RGUWJGTjBGaWh4QQ?oc=5)
 

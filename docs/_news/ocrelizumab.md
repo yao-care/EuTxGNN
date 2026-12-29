@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Ocrelizumab News
@@ -38,6 +38,26 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [La Princesa impulsa un programa para pacientes con esclerosis múltiple: salud cerebral, hábitos saludables y más participación](https://news.google.com/rss/articles/CBMigwJBVV95cUxONGp4MjZzNU9nUDBCQW5UU3lweW9IekdSUEx6ek1FdEYxa1NRbmU5NjZ5blVmNDlsRmFQSENyWE9SaTFONl81Rl9Dc1pQMEUtb1BrVzFia0pqaURvU1FMb2JrZTBwTTBKaVBibEh4STdPNWo3SHVhSE5qVFpwUlM2QlhxVmZGVnlxQS0wUFQyRktBWGxyMjBGRm9hUmV1U2xfQmxfUlZMN080Qk4yaV9nd3p2aTFyOVo1Uk9KaDNocnFnN3JBa0trcThZM0FYcWxBTS1QcmJYMXljMUlrVUNRY3JEcGxGd2VtckJGQTFEMU9SUGI3OGRnVEJGczIzbWNpdWR3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">esclerosis múltiple</span>
+
+<span class="news-basis">Link: “esclerosis múltiple” → original (approved) indication</span>
+
+Source: [ConSalud](https://news.google.com/rss/articles/CBMigwJBVV95cUxONGp4MjZzNU9nUDBCQW5UU3lweW9IekdSUEx6ek1FdEYxa1NRbmU5NjZ5blVmNDlsRmFQSENyWE9SaTFONl81Rl9Dc1pQMEUtb1BrVzFia0pqaURvU1FMb2JrZTBwTTBKaVBibEh4STdPNWo3SHVhSE5qVFpwUlM2QlhxVmZGVnlxQS0wUFQyRktBWGxyMjBGRm9hUmV1U2xfQmxfUlZMN080Qk4yaV9nd3p2aTFyOVo1Uk9KaDNocnFnN3JBa0trcThZM0FYcWxBTS1QcmJYMXljMUlrVUNRY3JEcGxGd2VtckJGQTFEMU9SUGI3OGRnVEJGczIzbWNpdWR3?oc=5)
+
+---
+
+### [Atteinte de sclérose en plaques après une vaccination, elle réclame plus de 735 000 euros à l'État et au CHU de Toulouse](https://news.google.com/rss/articles/CBMihAJBVV95cUxPRkZ5eEJpVUt4SC1kdDkyLVBKYjdTSHBFbDdfRXJwV1EwNzcxTjNRODU2NmE3OTY2bFljLXJEODZqWTlTMmRMbFFVRElYLWRvUmU4MXFpNGcwQVh6MjhWUkoxakdyLVo4ZlZUSnZrbnk0eTFmVkwyMlhOSXpoYWlmYW1wYTRXck9Nam9XY04xT3JZV2RHZDBwRWptTkJOMGJ6aDRJekZHN25rd0k2c2M2ZWp2Z0x4YWE1NkMyQUVDT2pKZFZ5MVAxQUJEYXdNWEdaV29KZ0gwckdTdlNSVVlFSzBBTWdUc2tDUHRMSE5GMjZXbjNPZkJHU2N1VUU1cnRrWndjNg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">sclérose en plaques</span>
+
+<span class="news-basis">Link: “sclérose en plaques” → original (approved) indication</span>
+
+Source: [Actu.fr](https://news.google.com/rss/articles/CBMihAJBVV95cUxPRkZ5eEJpVUt4SC1kdDkyLVBKYjdTSHBFbDdfRXJwV1EwNzcxTjNRODU2NmE3OTY2bFljLXJEODZqWTlTMmRMbFFVRElYLWRvUmU4MXFpNGcwQVh6MjhWUkoxakdyLVo4ZlZUSnZrbnk0eTFmVkwyMlhOSXpoYWlmYW1wYTRXck9Nam9XY04xT3JZV2RHZDBwRWptTkJOMGJ6aDRJekZHN25rd0k2c2M2ZWp2Z0x4YWE1NkMyQUVDT2pKZFZ5MVAxQUJEYXdNWEdaV29KZ0gwckdTdlNSVVlFSzBBTWdUc2tDUHRMSE5GMjZXbjNPZkJHU2N1VUU1cnRrWndjNg?oc=5)
+
+---
 
 ### [Las células Jekyll y Hyde que podrían cambiar el tratamiento de la esclerosis múltiple - La Razón](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVzcyaDJnMkF2RXQ1TFp3cDdwRUU1dGZHVzNMa2oyQmpJOS0zckdfYjlIMFFyeGtFTHBpcE9CVjNxMVh0VVRCclZ5NUlxTXNnT0toZXdfclh2cHA0X0U1QjVSX2ZOMkRTcGdxYUVHYVg5Q09ZZXRMMGVmX2gzTHVyWnJJTUZGY3BBUlhqazZxMEtDazFVaFNzRWhsbGJJMVlVbW1LSFFuYUhSV3NHU2lTYkg3bDg1TTE0bzkwUkJITC1YamQ2cmhheWE2MF9uemVaMnR6Q1BHMUjSAewBQVVfeXFMUHVJVGNZRXRFbUF6WUJiR2lKeXEwTnFiN3U0WW85bnZuRHVUVUMxZ0hSSHMyc1RELXhjc01EOWhNRHVnWEV5M3l5cjA5RDlJRHZHNWF2cVduNkc0VTJFZnB5YUlsd2VFWHVVaU9lN3JMeExSQmZ5MVdsaVBiTUxmQThfaWltVV9Lak9oc0ppU1JhcjZmTHJyTVBMMDBfNWNaZFNKLWxhaENMZGdNUWZ1Xy12LTVTeGVzZzhFY1RjSEYwNm5ucDJzb1lJVmRWZHBKdm9UMzlJdXJpX3JTaHNQMzFJTVlZQnhXcEFBTmk?oc=5)
 
@@ -516,26 +536,6 @@ Source: [British Heritage Travel](https://news.google.com/rss/articles/CBMidkFVX
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE95QWJZZXFIbmdBTlpKcFBNa3RuWDlWclpQZkx4ZWdtbzFwNmUzZHZmYVA3cXRNVWs0Wk9kb2FHN0QyVlMwMnpFNEJiMDdQUXZyWWMtM0lqWEdPNVVpbEVrbm92X1I3U3NMNmFPMWltYw?oc=5)
-
----
-
-### [Off-label drug equally effective in MS with 6-month or 1-year dosing - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbTE5ajJqWVJRMDFNZEc2dGpHMlo3SWp4RHF4bDlUNnJHd1hyczZvMkxPLWpGZWx0Mkl6NkIwRVFhRnhUZnUycHhDRWVwVVBUQ05YOXdhUU9wQ24tWlc0X2pLYjh6NzJTX01qT2c0NFJyQ1dBY3NxRXdRanRfMFFkbmhWS29sYXRSYURGZGF3Sy1aLWp6NlQwb3dLRXRVZFF1Rko2REN5WUE2SGZ4LWVucHp1cHFoRVdraUNSY3d0bjR3UnVRN3lDZzVaLVc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbTE5ajJqWVJRMDFNZEc2dGpHMlo3SWp4RHF4bDlUNnJHd1hyczZvMkxPLWpGZWx0Mkl6NkIwRVFhRnhUZnUycHhDRWVwVVBUQ05YOXdhUU9wQ24tWlc0X2pLYjh6NzJTX01qT2c0NFJyQ1dBY3NxRXdRanRfMFFkbmhWS29sYXRSYURGZGF3Sy1aLWp6NlQwb3dLRXRVZFF1Rko2REN5WUE2SGZ4LWVucHp1cHFoRVdraUNSY3d0bjR3UnVRN3lDZzVaLVc?oc=5)
-
----
-
-### [Actor Bagnato: "With Aism to defeat multiple sclerosis" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxPbS1wN2R0SGhXNjJac01lVUotM1NHZzBORUxDcG9kREpVWm9RVm10d1Y4SnhNa2p1eFVKbi1uRWEwT09HUHF1ZXFxUC1WRlA1OG45bEFJUFBOWUtsbzN1ZzFJN05pcDlBcnZSUjJZNTRGc2dJN1M5cjdDRlhhMVZxeERHSVE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxPbS1wN2R0SGhXNjJac01lVUotM1NHZzBORUxDcG9kREpVWm9RVm10d1Y4SnhNa2p1eFVKbi1uRWEwT09HUHF1ZXFxUC1WRlA1OG45bEFJUFBOWUtsbzN1ZzFJN05pcDlBcnZSUjJZNTRGc2dJN1M5cjdDRlhhMVZxeERHSVE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dexrazoxane. 10 predicted indications."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Dexrazoxane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Dexrazoxane?">
-<strong>Dexrazoxane</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Dexrazoxane</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (16)
+
+### [83-year-old woman with dizziness and bladder infection, Quincy IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ0plQlJaZl9MNzBNbFVvbHI2bmhROUhXOWcxS21tMGdJQjlFOVVyd1NST05pT0NEREp1UERqT0s0R08wbklIUDZpUVdBSnBpWlB4SEViUkk5SzhEOFVyM2M5ajV6OGE1a1VSbXRmc2lrQnVBb2hEcllVbzUxS2lXRTJwSWVBY1dpc1hKRy1hSUp3cXFBSF9KSkxORjAzM3c3QW5VSDc3Qk1xOFBSbV9NSGdzV3RFbTkydklqNHhn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">bladder infection</span>
+
+<span class="news-basis">Link: “bladder infection” → predicted indication “cystitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ0plQlJaZl9MNzBNbFVvbHI2bmhROUhXOWcxS21tMGdJQjlFOVVyd1NST05pT0NEREp1UERqT0s0R08wbklIUDZpUVdBSnBpWlB4SEViUkk5SzhEOFVyM2M5ajV6OGE1a1VSbXRmc2lrQnVBb2hEcllVbzUxS2lXRTJwSWVBY1dpc1hKRy1hSUp3cXFBSF9KSkxORjAzM3c3QW5VSDc3Qk1xOFBSbV9NSGdzV3RFbTkydklqNHhn?oc=5)
+
+---
 
 ### [70-year-old woman with laryngitis at North Cole St, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNTVlVdXJ4bTRjUHVtZGhaN3JELXN4Qmp2SXB1QTlYZXJLS3RiQUlrb2VHVDQ4X0tpZE8tLVBTbzNhcUNFaTR6YldUTjFJSk9EbWVzWnZBZHZHNWpnUGxrUzEyRDZQc2xYZGJmU3VPcVR6dGIxdUtKUFNocTEwcDFvRndNNE93d0RTTlN0eW5rREc0OUxmd20wdEVQZGFIRVNNWUozaURHaFhhLTZNOU1LaWY0TDhNN1FWenlTVw?oc=5)
 
@@ -61,6 +71,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “peritonitis” → predicted indication “peritonitis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjVyMTJ3YUZSdjBHclpVODhsVGlsMUVDVm5BcENQd3BleEQ0LS1uRzdxVDRSeHJfRnVVOVJCdE1tX25pYkxocXJKVTlySU84MmFJSU5kSWxfY25ianJ5cjl6RXU2XzQxalJGOTlUV0p6bk5BekpqQXZBU3otQ0F5TTBpdm5jOGVHdjV2NnV4WV9BcGlhbG9SMVFtTkt3WUlOaEZsb1FES2hoOE1uaHRiclhyODFzbVhRdnZoeDdpRERIVlZUQVM3eHNVU2FnWXM?oc=5)
+
+---
+
+### [Female patient with bladder infection transported to hospital, Cedar Falls IA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPLUdfS3BvWTNkUW52OVliYjhOR2w5NDlCUGlYYmVQMzhsRzN4bUVtOUNQa3BHUlhQSjluTFFLZ2h2NG9FMXE4MnhUWlFCMEh3bjV0VVI2bFliOXhSdjdzdGE1T2FWQXhnTmZHZUJSdHk2ZkJVNGZBX2hDeXBtbWVacEgxRDVZd3B1RktGMEVZa0NYaTF0dnNpc0dPUnprZ2lkM20xU3Byc1dNVko0MzdKejRtSTQzRk14TlA0NFRNVjNJWGpHMkVzSGFYWUYxQUU?oc=5)
+
+2026-12-27 <span class="news-indication-tag">bladder infection</span>
+
+<span class="news-basis">Link: “bladder infection” → predicted indication “cystitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPLUdfS3BvWTNkUW52OVliYjhOR2w5NDlCUGlYYmVQMzhsRzN4bUVtOUNQa3BHUlhQSjluTFFLZ2h2NG9FMXE4MnhUWlFCMEh3bjV0VVI2bFliOXhSdjdzdGE1T2FWQXhnTmZHZUJSdHk2ZkJVNGZBX2hDeXBtbWVacEgxRDVZd3B1RktGMEVZa0NYaTF0dnNpc0dPUnprZ2lkM20xU3Byc1dNVko0MzdKejRtSTQzRk14TlA0NFRNVjNJWGpHMkVzSGFYWUYxQUU?oc=5)
 
 ---
 
@@ -83,6 +103,16 @@ Another procedure on June 2 changed everything, with his mum saying it was like 
 <span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
 
 Source: [Facebook](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZml6RVc2b1BfSGxROFlnS3licXlpZ3pVcjZuLTAtY3hGcU51QnhSYkxraTV4QUtjdW81dGY4TWttaVdBZlY0d0lBVjl5QnhlajRkNk03MG0zM1AyY0RrNHNObTNJZGUwMVV5X3RtdVpXSnRrRE9OT0loQi0yNDJHYUJWc2g1Tm81SEdpcXM5Qy0zTEJYQlNPUHNwNGZqUE1lUnZtdGRyaXJCVTFKQjBOQXQ1VW1mVHNDdm55UXo4ZGZfMWlfN1p0UW9ad2h3OXpTcXFvSzFuWDd1bVF0MkhPUUN4ZnhpeHc?oc=5)
+
+---
+
+### [Can Bladder Infection Cause Erectile Dysfunction? - View pI6kpiLPI](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYXJDU2t6RTh5eThQLVpDYk5uMFhiM0VWMTdlYjczeDJQa1pVV2UtTEREQnU3SURxSEhyVlBjOGFRNUNzV3ZuaF8tLVgwak9QMDR6S2dmbXl5OEp2ZFdLSmhQYlllMkRTRDlKRDR0UUdSaXl6VEZIUVo2YkhmWjdiN1UzTDNtUnZFV3lEd3Npanl4VlkzWE5F?oc=5)
+
+2026-12-25 <span class="news-indication-tag">bladder infection</span>
+
+<span class="news-basis">Link: “bladder infection” → predicted indication “cystitis” (L5)</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYXJDU2t6RTh5eThQLVpDYk5uMFhiM0VWMTdlYjczeDJQa1pVV2UtTEREQnU3SURxSEhyVlBjOGFRNUNzV3ZuaF8tLVgwak9QMDR6S2dmbXl5OEp2ZFdLSmhQYlllMkRTRDlKRDR0UUdSaXl6VEZIUVo2YkhmWjdiN1UzTDNtUnZFV3lEd3Npanl4VlkzWE5F?oc=5)
 
 ---
 

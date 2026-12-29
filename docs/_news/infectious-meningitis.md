@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about meningitis (infectious meningitis). 50 articles, 1 related drugs."
 permalink: /news/infectious-meningitis/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # meningitis (infectious meningitis) News
@@ -32,7 +32,7 @@ This page brings together the latest health news about “meningitis” and list
 
 ## Related News (50)
 
-### [Uni students urged to get meningitis vaccine before deadline](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xZ0NvTVlnLVZJWTdQYzJZSkhLM1h1cnVQQTlGZ0d6VEgyV0FVWVhlVTJMMldaQmRSWlVxaEZTQ1Nwc3ZIeUtUNFpVMmxPVGtwT3FBMjRPWEJwNUE?oc=5)
+### [Meningitis vaccine: Uni students urged to get jab before deadline](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xZ0NvTVlnLVZJWTdQYzJZSkhLM1h1cnVQQTlGZ0d6VEgyV0FVWVhlVTJMMldaQmRSWlVxaEZTQ1Nwc3ZIeUtUNFpVMmxPVGtwT3FBMjRPWEJwNUE?oc=5)
 
 2026-12-28
 

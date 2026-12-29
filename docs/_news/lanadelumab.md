@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Lanadelumab?">
-<strong>Lanadelumab</strong> currently has <strong>15 news articles</strong>, with 9 predicted indications.
+<strong>Lanadelumab</strong> currently has <strong>16 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Lanadelumab with the latest 
 <li>primary release disorder of platelets</li>
 <li class="indication-matched">immune-mediated necrotizing myopathy<span class="indication-tag">📰 IMNM</span></li>
 <li>Glanzmann thrombasthenia</li>
-<li>antisynthetase syndrome</li>
+<li class="indication-matched">antisynthetase syndrome<span class="indication-tag">📰 antisynthetase syndrome</span></li>
 <li>focal myositis</li>
 <li>Scott syndrome</li>
 </ul></li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Lanadelumab with the latest 
 <p><a href="{{ '/drugs/lanadelumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Anti-Jo-1-Positive Antisynthetase Syndrome Coexisting With Palmoplantar Psoriasis: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVGF1QVhTejljWWUxMmkySngxN3FKUG04ZktGaWJlSWs5WUJSUEJacUNlVzMtTjlLQjM1YWJnLWtLdXVvZWtITE5kRHFrVzVzNFhwOHBBM0lfZUZ3OFh0Zm5QX1Q4aC0wWDlyVFRhZlJ3RVpSamc4OGdmekhKTTdGcXpZZVNyb1lRTG91V09lZ1lwMUhiUHB1SW1CbmxRZVhkc2JTWGFHQ2tvVmdacGIzZDZYR2VfSEV2Zkhwb0g4LXFPZnZvNUdpTjRSanJBVnFOa0Uxa2lnM0k1Y0U?oc=5)
+
+2026-12-28 <span class="news-indication-tag">psoriasis</span> <span class="news-indication-tag">antisynthetase syndrome</span>
+
+<span class="news-basis">Link: “antisynthetase syndrome” → predicted indication “antisynthetase syndrome” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVGF1QVhTejljWWUxMmkySngxN3FKUG04ZktGaWJlSWs5WUJSUEJacUNlVzMtTjlLQjM1YWJnLWtLdXVvZWtITE5kRHFrVzVzNFhwOHBBM0lfZUZ3OFh0Zm5QX1Q4aC0wWDlyVFRhZlJ3RVpSamc4OGdmekhKTTdGcXpZZVNyb1lRTG91V09lZ1lwMUhiUHB1SW1CbmxRZVhkc2JTWGFHQ2tvVmdacGIzZDZYR2VfSEV2Zkhwb0g4LXFPZnZvNUdpTjRSanJBVnFOa0Uxa2lnM0k1Y0U?oc=5)
+
+---
 
 ### ['Healthy' dad had stomach pain - 17 days later he was dead - The Mirror](https://news.google.com/rss/articles/CBMifkFVX3lxTFBvdWNreklLM3BfWjVhTThnSWZ4dGVzUUVHT2c1bTl4SnZ0Y21rR3EwZWJlM1dJRjhHbVFEaFJHQ0thM3lRMFpmbVB6c0l5c2UxekN2SDRkZlhfLUtmc0JwM1VGbGpCVnoyZ05ySEt6VHh1OERHT19Ed1Q3M0pjUdIBgwFBVV95cUxPY3pfVXdnek50NVdsRFZ3OGJqRmstZ0pTR0MyZFRQUG13WW1POUJieEV0NjgyREg5V2pzczNRbzlRblc1UlY4NVR6Rk9NYmR0b0kzTUdWc21uYXR1YjlkelB3cXJUUFlyZVNfN2psS2ZIdVJzV3paWW5UcFBZRG9uWWlUOA?oc=5)
 

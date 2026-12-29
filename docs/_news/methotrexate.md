@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Methotrexate. 7 predicted indications."
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-29
 ---
 
 # Methotrexate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Methotrexate?">
-<strong>Methotrexate</strong> currently has <strong>5 news articles</strong>, with 7 predicted indications.
+<strong>Methotrexate</strong> currently has <strong>6 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Methotrexate with the latest
 <p><a href="{{ '/drugs/methotrexate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Dupilumab Outperforms Methotrexate and Cyclosporine in Children With Atopic Dermatitis Across Skin... - Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMUFPTnh0bnh0UHoxLUdmdGIzeW5VcFpobzhpMjdLSW9hQlg0M210Q3g4T0VULXp4ODR0LUZpRjN1UW5sLVJtRDhwRWMyYzZtSTB1eFNKeDd0VFlldTMyTzQxbl8zQkRLOFh1V3VrNzUwR2NHbDhKTGlhNl9ReVE5WFhhcldvUkxQR0l0SDJZUkY3ZTJiX3lFcnZOc21mLUZTeE1aWF9xQ2t2V0t2eG9tREVJWE9kQzhXdWc0enljamJCWW1Vc1QxMmc4NHhnQ3gydW5od0hpNDgxRVJxN0xDNGJsM21NdVhKb0RHcm1Sc09tNDdrVUHSAfsBQVVfeXFMTU1MeElSeEYwd3A3UHY0Ui0waEFKZGc2RWwwQ3dqS1J0a0hyeGNvVXRNTnB1T0hPaTRqcmpJd2k0Ulh6Z21YX203dTR1WV9TYU5sZWRfRDJYbXRZN3BpNmd6aXJpVVV6Q05SdlZLd1pVemNKRDJrdlpuWERreGtPOWktYXV6R2piU1hsQl9qNkdUcXNQb0ppUTZ6dWlzQTUxUmdzNjcxdkNBZ1Fja2RSOU81ZDB5UGlNMlFqQ3NNSEFkeUxCeG0tX3E2WFR6QkRQTjZISk1VbnQwVkx4NG54RGM4QVpFdkRodTBlTG9uMjZDZ085al9ZN2F3b00?oc=5)
+
+2026-12-27 <span class="news-drug-tag">Cyclosporine</span> <span class="news-drug-tag">Dupilumab</span> <span class="news-drug-tag">Methotrexate</span> <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “methotrexate” → the news mentions this drug</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMUFPTnh0bnh0UHoxLUdmdGIzeW5VcFpobzhpMjdLSW9hQlg0M210Q3g4T0VULXp4ODR0LUZpRjN1UW5sLVJtRDhwRWMyYzZtSTB1eFNKeDd0VFlldTMyTzQxbl8zQkRLOFh1V3VrNzUwR2NHbDhKTGlhNl9ReVE5WFhhcldvUkxQR0l0SDJZUkY3ZTJiX3lFcnZOc21mLUZTeE1aWF9xQ2t2V0t2eG9tREVJWE9kQzhXdWc0enljamJCWW1Vc1QxMmc4NHhnQ3gydW5od0hpNDgxRVJxN0xDNGJsM21NdVhKb0RHcm1Sc09tNDdrVUHSAfsBQVVfeXFMTU1MeElSeEYwd3A3UHY0Ui0waEFKZGc2RWwwQ3dqS1J0a0hyeGNvVXRNTnB1T0hPaTRqcmpJd2k0Ulh6Z21YX203dTR1WV9TYU5sZWRfRDJYbXRZN3BpNmd6aXJpVVV6Q05SdlZLd1pVemNKRDJrdlpuWERreGtPOWktYXV6R2piU1hsQl9qNkdUcXNQb0ppUTZ6dWlzQTUxUmdzNjcxdkNBZ1Fja2RSOU81ZDB5UGlNMlFqQ3NNSEFkeUxCeG0tX3E2WFR6QkRQTjZISk1VbnQwVkx4NG54RGM4QVpFdkRodTBlTG9uMjZDZ085al9ZN2F3b00?oc=5)
+
+---
 
 ### [Now Enrolling: EA4241/TARGET-HL for Patients With Hodgkin Lymphoma - ECOG-ACRIN Cancer Research Group](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbS15YnZWQU95SVczUFRMdEc4MWxrbmREM3RTa3lvZzVadlNnZjRTSmtTMl9ad2p1R1dyOVBHNEVRZHNfMDdpZWpwYWd2WTdDTU9ZTGszSDUzRThFWDVhTkZneGJjdlR1OFpoeWFiUGxld2hlQ29tWmVzNjBVVl9wQmhpVXFtblJLclFfR3ZpLUFMV0Vvb2drRkpR?oc=5)
 

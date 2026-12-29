@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Budesonide. 10 predicted indications."
 permalink: /news/budesonide/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Budesonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Budesonide?">
-<strong>Budesonide</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
+<strong>Budesonide</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (37)
+
+### [What Happened to OX40 Inhibitors in Atopic Dermatitis in 2026? - HCP Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxQeWhOemc1N1NFSVBkU0o3TFdtSHU1ZW9TbjVYZjRWU2NDb0syYWxTcWJ1bThWcWJkUlEzWVB3SzFnV2k2cGFUN1M3dXltVDdMVWtUV1BnS1JxeEdPRkpDSUgyMzhaMFFvWE45OC1CQVh2bFc3STVhSFlYQnFFemxPY3pfR0NPNnhBd2c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxQeWhOemc1N1NFSVBkU0o3TFdtSHU1ZW9TbjVYZjRWU2NDb0syYWxTcWJ1bThWcWJkUlEzWVB3SzFnV2k2cGFUN1M3dXltVDdMVWtUV1BnS1JxeEdPRkpDSUgyMzhaMFFvWE45OC1CQVh2bFc3STVhSFlYQnFFemxPY3pfR0NPNnhBd2c?oc=5)
+
+---
+
+### [Korean biotech Shaperon gets Japan patent decision for oral atopic dermatitis candidate](https://news.google.com/rss/articles/CBMif0FVX3lxTE4zWVhwSTRpRXRJVVFnMGRUME9BdXVpd1ZFX0NoWnhGYWo5bWh2UE5sdWtFSklDaldCWTdTRnFqREVlTDZNWEdXa0ZETy1pOEx3emg3UzlZVFhRUldaTk13eUJWc1pGZzNxRVJaSk93anhCeF9jSUh6YWl4WGkzX1E?oc=5)
+
+2026-12-29 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [더파마뉴스](https://news.google.com/rss/articles/CBMif0FVX3lxTE4zWVhwSTRpRXRJVVFnMGRUME9BdXVpd1ZFX0NoWnhGYWo5bWh2UE5sdWtFSklDaldCWTdTRnFqREVlTDZNWEdXa0ZETy1pOEx3emg3UzlZVFhRUldaTk13eUJWc1pGZzNxRVJaSk93anhCeF9jSUh6YWl4WGkzX1E?oc=5)
+
+---
+
+### [Dupilumab Outperforms Methotrexate and Cyclosporine in Children With Atopic Dermatitis Across Skin... - Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMUFPTnh0bnh0UHoxLUdmdGIzeW5VcFpobzhpMjdLSW9hQlg0M210Q3g4T0VULXp4ODR0LUZpRjN1UW5sLVJtRDhwRWMyYzZtSTB1eFNKeDd0VFlldTMyTzQxbl8zQkRLOFh1V3VrNzUwR2NHbDhKTGlhNl9ReVE5WFhhcldvUkxQR0l0SDJZUkY3ZTJiX3lFcnZOc21mLUZTeE1aWF9xQ2t2V0t2eG9tREVJWE9kQzhXdWc0enljamJCWW1Vc1QxMmc4NHhnQ3gydW5od0hpNDgxRVJxN0xDNGJsM21NdVhKb0RHcm1Sc09tNDdrVUHSAfsBQVVfeXFMTU1MeElSeEYwd3A3UHY0Ui0waEFKZGc2RWwwQ3dqS1J0a0hyeGNvVXRNTnB1T0hPaTRqcmpJd2k0Ulh6Z21YX203dTR1WV9TYU5sZWRfRDJYbXRZN3BpNmd6aXJpVVV6Q05SdlZLd1pVemNKRDJrdlpuWERreGtPOWktYXV6R2piU1hsQl9qNkdUcXNQb0ppUTZ6dWlzQTUxUmdzNjcxdkNBZ1Fja2RSOU81ZDB5UGlNMlFqQ3NNSEFkeUxCeG0tX3E2WFR6QkRQTjZISk1VbnQwVkx4NG54RGM4QVpFdkRodTBlTG9uMjZDZ085al9ZN2F3b00?oc=5)
+
+2026-12-27 <span class="news-drug-tag">Cyclosporine</span> <span class="news-drug-tag">Dupilumab</span> <span class="news-drug-tag">Methotrexate</span> <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMUFPTnh0bnh0UHoxLUdmdGIzeW5VcFpobzhpMjdLSW9hQlg0M210Q3g4T0VULXp4ODR0LUZpRjN1UW5sLVJtRDhwRWMyYzZtSTB1eFNKeDd0VFlldTMyTzQxbl8zQkRLOFh1V3VrNzUwR2NHbDhKTGlhNl9ReVE5WFhhcldvUkxQR0l0SDJZUkY3ZTJiX3lFcnZOc21mLUZTeE1aWF9xQ2t2V0t2eG9tREVJWE9kQzhXdWc0enljamJCWW1Vc1QxMmc4NHhnQ3gydW5od0hpNDgxRVJxN0xDNGJsM21NdVhKb0RHcm1Sc09tNDdrVUHSAfsBQVVfeXFMTU1MeElSeEYwd3A3UHY0Ui0waEFKZGc2RWwwQ3dqS1J0a0hyeGNvVXRNTnB1T0hPaTRqcmpJd2k0Ulh6Z21YX203dTR1WV9TYU5sZWRfRDJYbXRZN3BpNmd6aXJpVVV6Q05SdlZLd1pVemNKRDJrdlpuWERreGtPOWktYXV6R2piU1hsQl9qNkdUcXNQb0ppUTZ6dWlzQTUxUmdzNjcxdkNBZ1Fja2RSOU81ZDB5UGlNMlFqQ3NNSEFkeUxCeG0tX3E2WFR6QkRQTjZISk1VbnQwVkx4NG54RGM4QVpFdkRodTBlTG9uMjZDZ085al9ZN2F3b00?oc=5)
+
+---
 
 ### [Meet baby Caleb. His parents were told he would not survive before they even met him—now they just want to watch a film together in matching Christmas pyjamas ❤️‍🩹
 

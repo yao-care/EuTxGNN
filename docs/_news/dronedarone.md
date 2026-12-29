@@ -43,6 +43,46 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 
 ## Related News (50)
 
+### [Lab Study Suggests Erythritol May Disrupt Brain Blood Vessel Defenses Against Stroke](https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1BXMlExRU1zS213V0RPUHhsaDc4cFFUZVY4bnhBTzk3Smd2SEtuanJBUVp6VEY0X0RIYklBTGVnbWlXYlJybG5CTjlaRVBhclJDV2MyWTlUOE9pWjVKZmtUaEI2dUNfamdBZTEzSVNHa3JfZGlPTmhFdjdqRy1IX3NRSjRVT09HY3huaEk0YU5EY3YzTERXUXc3T1ZJMG1pMzNET0c5V3VRYzZFWE44MA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1BXMlExRU1zS213V0RPUHhsaDc4cFFUZVY4bnhBTzk3Smd2SEtuanJBUVp6VEY0X0RIYklBTGVnbWlXYlJybG5CTjlaRVBhclJDV2MyWTlUOE9pWjVKZmtUaEI2dUNfamdBZTEzSVNHa3JfZGlPTmhFdjdqRy1IX3NRSjRVT09HY3huaEk0YU5EY3YzTERXUXc3T1ZJMG1pMzNET0c5V3VRYzZFWE44MA?oc=5)
+
+---
+
+### [Popular sugar substitute linked to brain cell damage and increased stroke risk - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5YV2ZYMlQyU3hoYjJQdTNsUE9HWUhaU09RTS1LNEh3ZHNGOVBkVC1NNTJvcENtSDE5ZTZOMXJ4YkJrX2ZpbEJrWUpHcUJZM2dYMC1KT1ZjblRSM0JQSlRNS1JtWFFmd290Q2FDTlYzVQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5YV2ZYMlQyU3hoYjJQdTNsUE9HWUhaU09RTS1LNEh3ZHNGOVBkVC1NNTJvcENtSDE5ZTZOMXJ4YkJrX2ZpbEJrWUpHcUJZM2dYMC1KT1ZjblRSM0JQSlRNS1JtWFFmd290Q2FDTlYzVQ?oc=5)
+
+---
+
+### [Ictus dopo il vaccino anti-Covid, ministero condannato a indennizzo a vita: 1800 ogni due mesi a una 52enne a Livorno](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSGRUbTJOLXNrNTFCWmFGaGxNYlN6WmNaOGYwSkhZZXhMbk8yT3ZIbDM0ZmpRcUdrMVl0TnJoQ01wenBsaGxRbE15UU83RVdRdXhveGRfTXNHUUpxeWdXRnhrdUI3ZGVaaUpjaURkdDBlZzVLNk96TU5tVWhIMFg0ZjV4WW1SVThZRTdEaW5HOS1UamFJRngtZUY2NHpkd0dNZWNNOTJvSmw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Adnkronos](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSGRUbTJOLXNrNTFCWmFGaGxNYlN6WmNaOGYwSkhZZXhMbk8yT3ZIbDM0ZmpRcUdrMVl0TnJoQ01wenBsaGxRbE15UU83RVdRdXhveGRfTXNHUUpxeWdXRnhrdUI3ZGVaaUpjaURkdDBlZzVLNk96TU5tVWhIMFg0ZjV4WW1SVThZRTdEaW5HOS1UamFJRngtZUY2NHpkd0dNZWNNOTJvSmw?oc=5)
+
+---
+
+### [One Diabetes Drug Seems to Also Protect Against Heart Attack And Stroke. Here's Why. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMib0FVX3lxTE15RlZEal9yUG83YTNzN2ZOSTN3b0w4amktanQxN1lQT3lrYzlHeWxZb0g1ZVZzMXMxY2pVd3VjSF8zZkhVNWp4bWhuNDAwNHhDbk5oTnZEdkpiNkhxaXN6RFFUc0o2QXJza3I0YWFDMA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMib0FVX3lxTE15RlZEal9yUG83YTNzN2ZOSTN3b0w4amktanQxN1lQT3lrYzlHeWxZb0g1ZVZzMXMxY2pVd3VjSF8zZkhVNWp4bWhuNDAwNHhDbk5oTnZEdkpiNkhxaXN6RFFUc0o2QXJza3I0YWFDMA?oc=5)
+
+---
+
 ### [Why Factor XIa Inhibition Could Uncouple Stroke Prevention From Bleeding - HCP Live](https://news.google.com/rss/articles/CBMiowFBVV95cUxOdkFZU3VuNjZlX2cyd0o0dXdQYVdORWtjd21DaFNZMTE5bXVyN00zSm1zQ2NuQnFFN1Z1WUhHRzBrNFkxZ1d5c3drVGhaeko3WXU2cGl0YTBieXlDWDNkcjc1cmdQNDlGdXBBX1JPZDY4SXFjQXpXUG16dTZRRG0xbHJEZnVIRGhIc1FaVkVUaGJWbGFNX0FHamlkM2ZBNEN3T1Z3?oc=5)
 
 2026-12-28 <span class="news-indication-tag">stroke</span>
@@ -200,6 +240,16 @@ Source: [The Irish News](https://news.google.com/rss/articles/CBMi2AJBVV95cUxOYn
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [PR Newswire](https://news.google.com/rss/articles/CBMikAJBVV95cUxNYm1tdmNfNmJJTkVmOFlnSXZuclcwU2FTVGJqeWR1TDBoQV9sbWJwY085c0lIRDhYcFlXaEs3eXdPNlpvVUVMNGlnY2hXRl83WElVQk42dkJYTjl6aFI0N0NPQzYzYlUwbHlHVXR5cEpZT2txZmpfdEFHNTR4cjJXSWNCamN0UEVPRERJeE15cEI2TUxMVTZQc1hNUkMtZUZ3QkRCSm9MVDFaVVYzc2h5dmFUenctZExyQ3loWmR1eWEyUnF6VTExRDRXOG9QaGJsakNpSmRCRFpuYnVQZVNRbTV4ZkNJdGlxV3gzQ1otMHI2RGNMSkstZU51WmJkRVdrb0l2R01XNXNhWVA4RDZMcw?oc=5)
+
+---
+
+### [I thought I'd had an allergic reaction to an éclair - but common daily medication had triggered a stroke at 21](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWEg3VmJoUFFVRW02QzZVTzdTc3ZhRVdGYjJKMnFzbEFNY1JfbF8tcUZJUWFvU2M5R3oyLVJZdDlWel9NbEsxczM4Z0FJbW15VWg3aFctc3IxOUk1dHQxcmVjWDVrZG5NU2FuUnBXSGJ4dkQyUkJxTXNyaDZxdWdRcVBnRTBFZjV4?oc=5)
+
+2026-12-23 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [www.the-sun.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWEg3VmJoUFFVRW02QzZVTzdTc3ZhRVdGYjJKMnFzbEFNY1JfbF8tcUZJUWFvU2M5R3oyLVJZdDlWel9NbEsxczM4Z0FJbW15VWg3aFctc3IxOUk1dHQxcmVjWDVrZG5NU2FuUnBXSGJ4dkQyUkJxTXNyaDZxdWdRcVBnRTBFZjV4?oc=5)
 
 ---
 
@@ -490,56 +540,6 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMizAFBVV95cUxPblZY
 <span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Libertad Digital](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTmVST2hPaFRZYTNHU3dCTnFHRlA3Q1dpeUdrWExTNXlCMGE5WlZ0c2NvWWR2QUF2d3g4V2ZoWEJTOTl1VlJUVnp4eEJlQjI0dVUxTnV5dUx5dkpocnRSLTVqeDIwaWlaMWJ5Wk5ORHVSZ1l3NmFZNkRyUnI5MnB0NTBsc1psNEVXZDV3ZnlPWjZ0ZFRjY2JmSGQwa0dpekFKRW5VaVI2ZzJIaHRVV2xvd1VqZkZVLW5NMHRnVy1hNUVIcFN0ZTF0RWl2cXpvdm9XSmp0TktVQ25TUEY2LTA1VU5SWkZ1cXlHQ2oxMlRDcmdBbG1BNWfSAYACQVVfeXFMTTlCWDhFTDNuUmIxaWZxOXJuSUVmZUZRTHlQYXZ2NDBUd3hQb2ppc2RaNEZrOTJ2dWNGNlU2SkJRYUx5VTdUQWUxTkZZWHpGT3BYSHJPbE1LT2p1X1Y2QTZsM0NiQkVJSHR5QUNXZVNTdS1CaWZkNGEzdWV3WV9kU1h4NnJVVFp5NWdNYTg3Mm1NWlRPQVRPN1NxajVQaVUyVXFPNHJFb3BHb1ZXS0d3SGVnTk50YmtJbVNGZDVqb1ZheWwydlZpRXdfc2E1bkVDeEtPa3B6bGh5VHhtRmVBNUhnS3RwU1Q4bi1CTmVTZFVReDRTNGstcE1lUTZwc0JMdg?oc=5)
-
----
-
-### [Ictus, formaggi, muesli e frutta essiccata: cosa rivela lo studio genetico su 32 abitudini alimentari](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQR21CRkFOWGtGWnAzdGI5emRVa1dnODJUcC1kVDlqTExVbTJ4VzNnbHBYUVUyOEwySmtkZGplRjF4YVdRd2RPOXBfUG5PN3J0Wlg3U0hOd2RtZ1lLQ2tHZW1YNjZLSVZWUk9jUUxRMVdrWVZxTE5zbFVVZldRLTZDdzZVMTlrWGdCaGhWZkNyYXJGWXpLOVJ6aHVmMTVNZkltaXQxazR5SUxFYUltYkNxLUgwU01KMW0wVzF0cjhBU3RraGhPVEhxMzRnR3l2MXM1aXhnVWlXamNCcXhOQXdRd3lubGdwZUVJOHZWMkRiWQ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Mondosanità](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQR21CRkFOWGtGWnAzdGI5emRVa1dnODJUcC1kVDlqTExVbTJ4VzNnbHBYUVUyOEwySmtkZGplRjF4YVdRd2RPOXBfUG5PN3J0Wlg3U0hOd2RtZ1lLQ2tHZW1YNjZLSVZWUk9jUUxRMVdrWVZxTE5zbFVVZldRLTZDdzZVMTlrWGdCaGhWZkNyYXJGWXpLOVJ6aHVmMTVNZkltaXQxazR5SUxFYUltYkNxLUgwU01KMW0wVzF0cjhBU3RraGhPVEhxMzRnR3l2MXM1aXhnVWlXamNCcXhOQXdRd3lubGdwZUVJOHZWMkRiWQ?oc=5)
-
----
-
-### [Los médicos advierten: la gripe puede multiplicar por diez el riesgo de infarto o ictus - El Debate](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ2U3VzVjUkFIREVDZUhVWU5Bd01zaHZrU2NKN0lQQlJRcXoxLTlZR1A0RkVnLTFwa3dwMjl6Q3Y4ZThjal9MOTlyYkRmY0RycEhzYXlBd1JxS0x6QUc3MzQ0akNSYTFvYkVEX0ZXeWFkQnUwX1JqZDJzUkhtb05nZFNUcE5xUWJOaHVIaEt0XzFhS2xYdXFldE9lTjZ5cmZyNk5uWVcySGZ1bDF3S0k3UkVWM3hPVk1BRFdySVI1ZHpMRFNjWldRZGtNa004bTZrUVh30gHYAUFVX3lxTE1OS0VPQ0dIb05BcmF5ekV2ek1HWDlRdjZGdXBJTU5LX3MxdXNWWjhUVDFVS0pGQXRNczVJb1BMZjZOeEtDYUlqclVyOTBWY1FKS0lDaTVWQnFxUlg1Y2hDQ3ZrRWxEeDV0VWRXanpNN05qYm1yWWNlMmE2bkY3S0loVFp5LVhjZDBxNjlGcHZvOVFXUDhUNlZOSlN0cWdPTlRBLXJJZEt6cmRibHdTMDRzNFB4bXFqSmdMT3Q3Wks3Ni15cHVQbURvWFRHZHE5Y21FWTZQUVZVTw?oc=5)
-
-2026-12-19 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [El Debate](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ2U3VzVjUkFIREVDZUhVWU5Bd01zaHZrU2NKN0lQQlJRcXoxLTlZR1A0RkVnLTFwa3dwMjl6Q3Y4ZThjal9MOTlyYkRmY0RycEhzYXlBd1JxS0x6QUc3MzQ0akNSYTFvYkVEX0ZXeWFkQnUwX1JqZDJzUkhtb05nZFNUcE5xUWJOaHVIaEt0XzFhS2xYdXFldE9lTjZ5cmZyNk5uWVcySGZ1bDF3S0k3UkVWM3hPVk1BRFdySVI1ZHpMRFNjWldRZGtNa004bTZrUVh30gHYAUFVX3lxTE1OS0VPQ0dIb05BcmF5ekV2ek1HWDlRdjZGdXBJTU5LX3MxdXNWWjhUVDFVS0pGQXRNczVJb1BMZjZOeEtDYUlqclVyOTBWY1FKS0lDaTVWQnFxUlg1Y2hDQ3ZrRWxEeDV0VWRXanpNN05qYm1yWWNlMmE2bkY3S0loVFp5LVhjZDBxNjlGcHZvOVFXUDhUNlZOSlN0cWdPTlRBLXJJZEt6cmRibHdTMDRzNFB4bXFqSmdMT3Q3Wks3Ni15cHVQbURvWFRHZHE5Y21FWTZQUVZVTw?oc=5)
-
----
-
-### [A Neck Bone Pinching Her Carotid Caused a 40-Year-Old's Stroke, and a Stent Wasn't the Fix - Medical Daily](https://news.google.com/rss/articles/CBMihwFBVV95cUxPRDFVZ2F4VkVUUGR1UFQ4UVpYeUxxdklDb2FSQzZrWk1KeHRfMEZ2UGtST01DOU9ZMk9lVUFEM01lbVVydDVSYU9kZGpielNxZ0NVV09JN1NDVTd1WWx6ZVRpblRienpQeDhpNXNCUmFheGdmQ2pVNnlJNDQ4MEp1b0JITjRsR00?oc=5)
-
-2026-12-18 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMihwFBVV95cUxPRDFVZ2F4VkVUUGR1UFQ4UVpYeUxxdklDb2FSQzZrWk1KeHRfMEZ2UGtST01DOU9ZMk9lVUFEM01lbVVydDVSYU9kZGpielNxZ0NVV09JN1NDVTd1WWx6ZVRpblRienpQeDhpNXNCUmFheGdmQ2pVNnlJNDQ4MEp1b0JITjRsR00?oc=5)
-
----
-
-### [Person with stroke symptoms at Arden Court, King Of Prussia PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMUpmN0RmWEdBdXgyWEU4Z3BpU19RUmp1OTZEeDV0aUFLOEtEdV9NUFJpMEl5T1hPd3NYYlRUQWRjM0NIcjcyZ0hZMkNOajFZdVB2QnlVR2VHNnRoSjNnZWJZU3p6T3VZZl9vbHMxR3YyU3pZZXRWdmlLdGh2MWx4Y2VWTUNDeFpEazZ1SFpwelQ3UmJTNVkzUUZRSmRacU5sRDFQZkduNDZYcVBUWVJuQzBtVUlRaG80bzhj?oc=5)
-
-2026-12-18 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMUpmN0RmWEdBdXgyWEU4Z3BpU19RUmp1OTZEeDV0aUFLOEtEdV9NUFJpMEl5T1hPd3NYYlRUQWRjM0NIcjcyZ0hZMkNOajFZdVB2QnlVR2VHNnRoSjNnZWJZU3p6T3VZZl9vbHMxR3YyU3pZZXRWdmlLdGh2MWx4Y2VWTUNDeFpEazZ1SFpwelQ3UmJTNVkzUUZRSmRacU5sRDFQZkduNDZYcVBUWVJuQzBtVUlRaG80bzhj?oc=5)
-
----
-
-### [7 días en 7 noticias: lo imperdible del 11 al 17 de diciembre de 2026](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMkFwOE9UblZmZ1daQmRxdGZmOFJia0hvRTFzWWhSdXNPQ3lWUlVudm1EdFVSR3l0M3d4OGtHV2tnZFV6NXhXdjZ1em1VMzZ4cFItUXlDQ212c2hjcjFibEk4OHEwa0dwVTJreUltdHNfQmdDVFIwamI5cHFybkh5ZnJjRTZIQ3FxTFNmQUlvYXBUdzVIbGZ5QWtxZXN4ZElXSTRONkVZNlJjd25BNnJncXRR?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Link: “ictus” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMkFwOE9UblZmZ1daQmRxdGZmOFJia0hvRTFzWWhSdXNPQ3lWUlVudm1EdFVSR3l0M3d4OGtHV2tnZFV6NXhXdjZ1em1VMzZ4cFItUXlDQ212c2hjcjFibEk4OHEwa0dwVTJreUltdHNfQmdDVFIwamI5cHFybkh5ZnJjRTZIQ3FxTFNmQUlvYXBUdzVIbGZ5QWtxZXN4ZElXSTRONkVZNlJjd25BNnJncXRR?oc=5)
 
 ---
 

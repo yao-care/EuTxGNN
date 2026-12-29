@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Inotersen. 10 predicted indications."
 permalink: /news/inotersen/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Inotersen News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Inotersen with the latest he
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li class="indication-matched">acute intermittent porphyria<span class="indication-tag">📰 porphyria</span></li>
-<li class="indication-matched">appendicitis<span class="indication-tag">📰 appendicitis</span></li>
+<li class="indication-matched">appendicitis<span class="indication-tag">📰 ruptured appendix</span></li>
 <li>IgG4-related pachymeningitis</li>
 <li>IgG4-related retroperitoneal fibrosis</li>
 <li>non-infectious meningitis</li>
@@ -44,7 +44,7 @@ This page combines the AI-predicted indications for Inotersen with the latest he
 
 ## Related News (50)
 
-### [Uni students urged to get meningitis vaccine before deadline](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xZ0NvTVlnLVZJWTdQYzJZSkhLM1h1cnVQQTlGZ0d6VEgyV0FVWVhlVTJMMldaQmRSWlVxaEZTQ1Nwc3ZIeUtUNFpVMmxPVGtwT3FBMjRPWEJwNUE?oc=5)
+### [Meningitis vaccine: Uni students urged to get jab before deadline](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xZ0NvTVlnLVZJWTdQYzJZSkhLM1h1cnVQQTlGZ0d6VEgyV0FVWVhlVTJMMldaQmRSWlVxaEZTQ1Nwc3ZIeUtUNFpVMmxPVGtwT3FBMjRPWEJwNUE?oc=5)
 
 2026-12-28 <span class="news-indication-tag">meningitis</span>
 
@@ -61,6 +61,16 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xZ0NvTVlnLVZJW
 <span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OdTdTdXlrdnF0UU94RVEtaDF6T0p2RGdxSHB4TnVJQlFvSHE3R29lQWd6QS1aaVpESkpkVUNpYnBOY1pBOWpBSnhrQU9zZEpGUzlzYUVoVlBja2dsSmc?oc=5)
+
+---
+
+### [Simone Inzaghi has emergency appendicitis surgery; wife says he will return to Saudi Arabia in four days](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHZTZ6VnE4X2xla25na3ZpMG5SVW52bXlyNXNvSEk5R3FkaTV4X1JZQWNLcWRGYUlnZW9KRkM3cjZ6V1kxd0tTX2xQQXI3dEE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">appendicitis</span>
+
+<span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
+
+Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHZTZ6VnE4X2xla25na3ZpMG5SVW52bXlyNXNvSEk5R3FkaTV4X1JZQWNLcWRGYUlnZW9KRkM3cjZ6V1kxd0tTX2xQQXI3dEE?oc=5)
 
 ---
 
@@ -81,6 +91,26 @@ Source: [Cambrian News](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYzh
 <span class="news-basis">Link: “peritonitis” → predicted indication “peritonitis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjVyMTJ3YUZSdjBHclpVODhsVGlsMUVDVm5BcENQd3BleEQ0LS1uRzdxVDRSeHJfRnVVOVJCdE1tX25pYkxocXJKVTlySU84MmFJSU5kSWxfY25ianJ5cjl6RXU2XzQxalJGOTlUV0p6bk5BekpqQXZBU3otQ0F5TTBpdm5jOGVHdjV2NnV4WV9BcGlhbG9SMVFtTkt3WUlOaEZsb1FES2hoOE1uaHRiclhyODFzbVhRdnZoeDdpRERIVlZUQVM3eHNVU2FnWXM?oc=5)
+
+---
+
+### [Simone Inzaghi has emergency appendicitis surgery and targets Friday's Al-Nassr clash](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTMGxnUHlWWlVzZ1dxT0ZLTnlCeWJyX0NLc0dqSWYxcFo0WjM2V1Q1cGNRUnNVRU95NWlpRVFXanJvR3B4MWxoVjI2TTNqbDA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">appendicitis</span>
+
+<span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
+
+Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTMGxnUHlWWlVzZ1dxT0ZLTnlCeWJyX0NLc0dqSWYxcFo0WjM2V1Q1cGNRUnNVRU95NWlpRVFXanJvR3B4MWxoVjI2TTNqbDA?oc=5)
+
+---
+
+### [Wife Gives the All-Clear: Star Coach Inzaghi Is Suffering from Appendicitis - blue News](https://news.google.com/rss/articles/CBMixAFBVV95cUxQNkFXcWt6ZXNyUEZKQl80Szc0VkNhcG9hd0JEUkFZd0ozLVZTY1JYdGJQQlVRdTFzZjhqTG5fUVZMM2xIV1pPWGVWNXVpcFRtbzVScG0wQkpjNDhXc180LUtzeVhaYUh6YXBERkZrWGs1VGtCZ0VTRy14V0ZoSUptODlDVUtBaHU1TWJSYld1Nm1QMkhVWF9xVGdmc1Zxa3VsUnE5V2Fxc3pQMmFweTk1eWtNdE03ZXYzWnF6NWYxMW82bWFV?oc=5)
+
+2026-12-27 <span class="news-indication-tag">appendicitis</span>
+
+<span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
+
+Source: [blue News](https://news.google.com/rss/articles/CBMixAFBVV95cUxQNkFXcWt6ZXNyUEZKQl80Szc0VkNhcG9hd0JEUkFZd0ozLVZTY1JYdGJQQlVRdTFzZjhqTG5fUVZMM2xIV1pPWGVWNXVpcFRtbzVScG0wQkpjNDhXc180LUtzeVhaYUh6YXBERkZrWGs1VGtCZ0VTRy14V0ZoSUptODlDVUtBaHU1TWJSYld1Nm1QMkhVWF9xVGdmc1Zxa3VsUnE5V2Fxc3pQMmFweTk1eWtNdE03ZXYzWnF6NWYxMW82bWFV?oc=5)
 
 ---
 
@@ -521,36 +551,6 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE40MzdWcEJaRU82Z
 <span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QY2VneUVqdldoTXRPaUUxNjlDV3k5dUxaV2M0bXJVUFBHb0RQY1lGNV9kdzIyaHM2RTVwdjRVTVMyM3QtUUJzQmJaaWdzODV0MTRDa1JaMTNZLVU?oc=5)
-
----
-
-### [Genetic testing reveals rare brain disorder linked to porphyria - Porphyria News](https://news.google.com/rss/articles/CBMilwFBVV95cUxQYUtEWDduZmJZdFZKVkxLeXp1MDZ6UFZEZmZVZlRta0pILXRyX1JJdkp6Y0RGTFkxbFF5bjZkcjlIcThoSTFXT09QVWFYMGVJM3dKcy0wMzhqSU90bmNtVUJnZFIxdHJwbm5SNXdQS3pIZ1ZOZWJEV05UN0NBVjNPOXUxeFZoNWd5T3pXV1F0eVh5b1BMemVJ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">porphyria</span>
-
-<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
-
-Source: [Porphyria News](https://news.google.com/rss/articles/CBMilwFBVV95cUxQYUtEWDduZmJZdFZKVkxLeXp1MDZ6UFZEZmZVZlRta0pILXRyX1JJdkp6Y0RGTFkxbFF5bjZkcjlIcThoSTFXT09QVWFYMGVJM3dKcy0wMzhqSU90bmNtVUJnZFIxdHJwbm5SNXdQS3pIZ1ZOZWJEV05UN0NBVjNPOXUxeFZoNWd5T3pXV1F0eVh5b1BMemVJ?oc=5)
-
----
-
-### [Student's jab plea after meningitis left her deaf in one ear](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iMVh4RHZGRWNXblJmclFOREp4MzNWSVZ0Z2tlQm1vMG5oT1pDRm5SaXdYUUZoQVpqamFOVEVuM1Exa1VPVmVUY3dxLXB4cS04TVB4LXlnX2tTMjQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">meningitis</span>
-
-<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iMVh4RHZGRWNXblJmclFOREp4MzNWSVZ0Z2tlQm1vMG5oT1pDRm5SaXdYUUZoQVpqamFOVEVuM1Exa1VPVmVUY3dxLXB4cS04TVB4LXlnX2tTMjQ?oc=5)
-
----
-
-### [Interpretable machine learning for preoperative risk stratification of complicated appendicitis in children: a retrospective multicenter development and validation study](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMXNUb3RKeWx0eF96MUZpdDI0QkhfWHhra2Jra2tLQm1XSzdVb2N3bVZDVnE5bmJnNFpjT2tMSzd5XzA4Q05zYmkyZEY5Ql9iYl9MeUdKaVI1ZVJVQUtwODVSa2swcHVTSXJyc244T2dUYkJuZlAwMUhpTGJKZ21zMURtMEktVnJMV2lISUFQdWx1aXBabm1ZWDEtZE1HVmE2cjZBTUhWQ1pyQQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">appendicitis</span>
-
-<span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
-
-Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMXNUb3RKeWx0eF96MUZpdDI0QkhfWHhra2Jra2tLQm1XSzdVb2N3bVZDVnE5bmJnNFpjT2tMSzd5XzA4Q05zYmkyZEY5Ql9iYl9MeUdKaVI1ZVJVQUtwODVSa2swcHVTSXJyc244T2dUYkJuZlAwMUhpTGJKZ21zMURtMEktVnJMV2lISUFQdWx1aXBabm1ZWDEtZE1HVmE2cjZBTUhWQ1pyQQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "kidney cancer (renal carcinoma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about kidney cancer (renal carcinoma). 20 articles, 1 related drugs."
+description: "Health news about kidney cancer (renal carcinoma). 18 articles, 1 related drugs."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # kidney cancer (renal carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about kidney cancer (renal carcinoma)?">
-<strong>kidney cancer (renal carcinoma)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
+<strong>kidney cancer (renal carcinoma)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “kidney cancer” and l
 </ul>
 </div>
 
-## Related News (20)
+## Related News (18)
 
 ### [SHMT2 Expression Linked to Clear Cell Kidney Cancer Risk](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2hWN2YzMnJRWkEyYlc2RmRwcDd4Vm9fc3hqMFp1ZXYtenBELVJ6NXlpVHd2TXNYRWFiNlVzS0c0ckpRMDE1ajRMTXpGV05QTlVDcUpiRnV1NkRVS240dXlEM1Z4LWNHZlZMTlU3bWNNaU1YdHVpRTgyY0tGRUQ5czdyYjk2WUZ0?oc=5)
 
@@ -173,22 +173,6 @@ Source: [AllSci](https://news.google.com/rss/articles/CBMiigFBVV95cUxOc1I2ZFAwVX
 2026-11-29
 
 Source: [Liverpool Echo](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdGxCQWpSdS0yOXpnZjNMVzJsUmFZaDQtY2IzLVBoVFJXZzZmQmdwVW9XdDFTVTVyZGNBN3JoNXlqc3hpSllDSk5KX19SQ0N2ZWtodXlPN041VVppczE0ZTFUZU8wUERtdFFIZHc1SVJ4RllFRFdUZGVDcklvdnllazl1eElRWHpUbkI5dWZZRVM0azDSAZgBQVVfeXFMTWxSVy14WDR0QkJZbmV1UTFLQm5uVzNXLXZqZXRGSENIa0FPWl9wRTUzQWkzMXk3U2NPZkxqckNGNXZKblNSOURfd3JNaEs0ZlVmQnE1b0p1cVRfTjYtM3d4SXJvamliZTdGYUE1ellpbjNTeV94OUthRGVKQ2lKLUVOUWp0UXZGaFQ1RDc0a3BYWFlzTEV0eW0?oc=5)
-
----
-
-### [Dad, 41, dies after 'sore arm' fitting kitchen leads to tragic diagnosis - North Wales Live](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmU2Wk10ZXFqczdnbDRBUkFCZ1U4dmpFUXBTZTFDeFVNWnMwU3JwYmt4NmM5dHZaZUVucExjS2tYOTlNdnBsVXlqbWRPcjZOeXoyQXZlZXhRX3ppN0JBQTlkUkZpaVAxY0VxYmlqckl5dzIyV3RYU1NMd1h1bFU4TVBaZXd5WEFx?oc=5)
-
-2026-11-29
-
-Source: [North Wales Live](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmU2Wk10ZXFqczdnbDRBUkFCZ1U4dmpFUXBTZTFDeFVNWnMwU3JwYmt4NmM5dHZaZUVucExjS2tYOTlNdnBsVXlqbWRPcjZOeXoyQXZlZXhRX3ppN0JBQTlkUkZpaVAxY0VxYmlqckl5dzIyV3RYU1NMd1h1bFU4TVBaZXd5WEFx?oc=5)
-
----
-
-### [Dad, 41, who reported 'sore arm' during kitchen renovation dies of 'silent killer' - Bristol Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxOM2hkM213cDk4YU1jY3hyVXlaVTJaSG9SbVlJUkdCVVZvell5WWIyTEhmU3d4MWxsZ19BUkpaazV1LTdUZE5KT0EyeGhHbjZjWE43ZDJFN2dnSTFhY2RWcFhRVjdkVng0RVBJQk45QmRzWl9ieTd3YzBldXRRb1N1ZmRRMzFUZDVHNUE?oc=5)
-
-2026-11-29
-
-Source: [Bristol Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxOM2hkM213cDk4YU1jY3hyVXlaVTJaSG9SbVlJUkdCVVZvell5WWIyTEhmU3d4MWxsZ19BUkpaazV1LTdUZE5KT0EyeGhHbjZjWE43ZDJFN2dnSTFhY2RWcFhRVjdkVng0RVBJQk45QmRzWl9ieTd3YzBldXRRb1N1ZmRRMzFUZDVHNUE?oc=5)
 
 ---
 

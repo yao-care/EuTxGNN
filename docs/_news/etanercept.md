@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Etanercept. 3 predicted indications."
 permalink: /news/etanercept/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Etanercept News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Etanercept?">
-<strong>Etanercept</strong> currently has <strong>40 news articles</strong>, with 3 predicted indications.
+<strong>Etanercept</strong> currently has <strong>42 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ This page combines the AI-predicted indications for Etanercept with the latest h
 <p><a href="{{ '/drugs/etanercept/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (42)
+
+### [Identifican factores predictivos de respuesta inadecuada al metotrexato en artritis reumatoide - IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOTEzcHJ0emRoYzBqUHA5b3dxa3RQUWFmd2VDRVJ0ZUd3LU9LeEFlUnE1Ui02NjNqMzRKMFhZaW5WWDZPeGFWZFlDcEdmRXRoaC12YzR1anB5bnFYZnVsaVBJdXpYeUZkZXg4V3Rkc3hnN3pwVEc0YlN1anpWMXF5YVZ1aTdqNG1MVGx1V0tDN0xLMlNfXzZXMHhMdkV2cmdzSFBwczNZbzBkUFN2dHl0ODdfRU9hT3dVc1BWSVIwNUN0aVXSAb4BQVVfeXFMTjFISjhXVmRNLTVIdEJiRE1WSTlVNXdmYVNTUHhzbF9tUWxNZElrZTU3aGxjR2VDOVRqWXJnSW0yVGdzVkUxekl1NnppUDd1a3pLb1paQjlHYXIyY0ZZV0JEek05NnpJeGlBVHdRUDY1UkFCc2Q2RmZ6Rk5ybWdnZjQ5aHpvbWd6NzRHNFNNeVpvd0hIOGlmcnZFZFlvVzhWR1FSYWVnX01kc01VYXNnZlFHWG5JSUFYS0ptT0tGdw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">artritis</span>
+
+<span class="news-basis">Link: “artritis” → original (approved) indication</span>
+
+Source: [IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOTEzcHJ0emRoYzBqUHA5b3dxa3RQUWFmd2VDRVJ0ZUd3LU9LeEFlUnE1Ui02NjNqMzRKMFhZaW5WWDZPeGFWZFlDcEdmRXRoaC12YzR1anB5bnFYZnVsaVBJdXpYeUZkZXg4V3Rkc3hnN3pwVEc0YlN1anpWMXF5YVZ1aTdqNG1MVGx1V0tDN0xLMlNfXzZXMHhMdkV2cmdzSFBwczNZbzBkUFN2dHl0ODdfRU9hT3dVc1BWSVIwNUN0aVXSAb4BQVVfeXFMTjFISjhXVmRNLTVIdEJiRE1WSTlVNXdmYVNTUHhzbF9tUWxNZElrZTU3aGxjR2VDOVRqWXJnSW0yVGdzVkUxekl1NnppUDd1a3pLb1paQjlHYXIyY0ZZV0JEek05NnpJeGlBVHdRUDY1UkFCc2Q2RmZ6Rk5ybWdnZjQ5aHpvbWd6NzRHNFNNeVpvd0hIOGlmcnZFZFlvVzhWR1FSYWVnX01kc01VYXNnZlFHWG5JSUFYS0ptT0tGdw?oc=5)
+
+---
+
+### [‘Long hours exacerbated his flares’: SpaceX faces lawsuit over allegedly forcing arthritis-stricken technician to work 80-hour weeks before his death by suicide - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgJBVV95cUxQdXRQOHlFQnBabXJsMlA3QURzRTdVZEpPTWxOeGFjZHVhampGUDlXVmhUcHBrQWdkNmRJd1Y1cGkyS2RuT3h1WnhYWF8zdGhyQ0pFU3pwcWtyMDVFLWFrMll3M2RveVp1U21rWThzYngxWE90NnBfekt3U1JKSFM2bVJlMFF3TTNicnlDRzQtUW5RSGtnckN1T2RGOWQ1ZWxWSi0yaG9BRENjY3hYdUNkdEVJN01TclRFNnZKUTYtby1XU3dEYVV0dHpTeDF4bWUxOGQwR2lrT0VobEFSMWxnUkhRMG0tTTROdW9YbTNJckVKVy1KZk45dGlNQ2pwdXRqLXRwYWJ4dGVwNFpUcUFQUkxMcU9tZlZqU19yXy1HLXBxd3ZKcGd2X0ZGRXpQU043N3FldlVR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgJBVV95cUxQdXRQOHlFQnBabXJsMlA3QURzRTdVZEpPTWxOeGFjZHVhampGUDlXVmhUcHBrQWdkNmRJd1Y1cGkyS2RuT3h1WnhYWF8zdGhyQ0pFU3pwcWtyMDVFLWFrMll3M2RveVp1U21rWThzYngxWE90NnBfekt3U1JKSFM2bVJlMFF3TTNicnlDRzQtUW5RSGtnckN1T2RGOWQ1ZWxWSi0yaG9BRENjY3hYdUNkdEVJN01TclRFNnZKUTYtby1XU3dEYVV0dHpTeDF4bWUxOGQwR2lrT0VobEFSMWxnUkhRMG0tTTROdW9YbTNJckVKVy1KZk45dGlNQ2pwdXRqLXRwYWJ4dGVwNFpUcUFQUkxMcU9tZlZqU19yXy1HLXBxd3ZKcGd2X0ZGRXpQU043N3FldlVR?oc=5)
+
+---
 
 ### [Experiencias adversas en la infancia pueden desencadenar artritis en la edad adulta - IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYVd5ODlwM21DZk9JT0VvcE9VQVZPRGpUa3lCNmxwZU9tZFg3My1NamhpRzNiMWdBV19HblV0ZXU4a3ZKYzVLWm9ZeURRZXZ3OEgyMHhXOVBzOW44aDR3Z2FDQjRLd00yWWdaUy1UaDNmbFk0NDdwR2VhZGxZTFBfMVhNd0s1dXc5OWZ4QXc3Y2I5SnI3eno1TlNVT1JJVTIyckY3U21Mb2N5ZElYX2V0WDdibHp1QU1wYk1LbVl6dDFOdmvSAb4BQVVfeXFMUFRlQk1sZ0t5b2prU1RtR2hGUk5zVXMwUXpyTGF3M2RZbTg4bmVWUzZmNkJzTFlVWXVSZlpIYjE2T3ZBUWZBSE5CYTVGSUE1TkE0LWdXYWk3dlVmb05KT2xVdmY2Y2xXMGpuNWEwckthbVozMDlQbzZpNE9PdER1TmRBTVpTbXVGM3A2NE5kaUVwazZ5TWtCdUFTRDFITVV6WW84M1NzWDlFVE5ZSzNGNkxyd0dwQzBsSzZaVjNxZw?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cetuximab. 10 predicted indications."
 permalink: /news/cetuximab/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-29
 ---
 
 # Cetuximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Cetuximab?">
-<strong>Cetuximab</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Cetuximab</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 <p><a href="{{ '/drugs/cetuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Exploran el impacto de una terapia celular más cetuximab en cáncer colorrectal - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWEdkUC1jVjNjeXE4UjhDcVRwM0xqbWl4cDNfd0dSOV9Nc0U1SVo2LWtQNi0xZmg5NU9FVzhzMnFDa2lfeW1WRGV6WVZtY2NmdVdHUHJlYVRQVTBaSUpXWld0U0kwRXNNQ0Q3R1ZRYW9FTmQ3Y2RmYWRoQS1fdzk2V2pZTEIzZmo0U0E3ZXl3aDV3Z2ZoYjlNWHRfeUZfWnVZUl9BVjluanZPOXV3VFU5R3R4TkFXLVBRaDB4OUJHX0rSAbsBQVVfeXFMTjhBX093UlpGeEtibFNMcjV5YmtKRlRGUXlYMDNWcjNzekJ6ZFkzeDJMcVBBWUNUX1J1azQ3TF9CRHRIZEdnSUFISTNQQjd4RXdELUxJRWZMNHpBXzVrRzRyVkU0TTlhVmpfeFNMTTdhb0VxNWRHNXQ5eElualFhSks2SGJDV1JONkZfY0c0RjdVWXFYajUzbTZmbGsxTFFsVXpFX0U0VWFmZENWeFhsZG43VDdzTFFsZC1Law?oc=5)
+
+2026-12-29 <span class="news-drug-tag">Cetuximab</span>
+
+<span class="news-basis">Link: “cetuximab” → the news mentions this drug</span>
+
+Source: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWEdkUC1jVjNjeXE4UjhDcVRwM0xqbWl4cDNfd0dSOV9Nc0U1SVo2LWtQNi0xZmg5NU9FVzhzMnFDa2lfeW1WRGV6WVZtY2NmdVdHUHJlYVRQVTBaSUpXWld0U0kwRXNNQ0Q3R1ZRYW9FTmQ3Y2RmYWRoQS1fdzk2V2pZTEIzZmo0U0E3ZXl3aDV3Z2ZoYjlNWHRfeUZfWnVZUl9BVjluanZPOXV3VFU5R3R4TkFXLVBRaDB4OUJHX0rSAbsBQVVfeXFMTjhBX093UlpGeEtibFNMcjV5YmtKRlRGUXlYMDNWcjNzekJ6ZFkzeDJMcVBBWUNUX1J1azQ3TF9CRHRIZEdnSUFISTNQQjd4RXdELUxJRWZMNHpBXzVrRzRyVkU0TTlhVmpfeFNMTTdhb0VxNWRHNXQ5eElualFhSks2SGJDV1JONkZfY0c0RjdVWXFYajUzbTZmbGsxTFFsVXpFX0U0VWFmZENWeFhsZG43VDdzTFFsZC1Law?oc=5)
+
+---
 
 ### [Peripheral calcifying odontogenic cyst: rare gingival finding in an older adult and brief review of the literature](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RMVRDN25JMlpESVlxU3ZtX2tYbjJibUYybTBFOGhqLW5JY3BBaENsc2pLVU9CLV96SE9vc0dNdzhhYmNHUFhuVzVwemZHbWRZckE2ZXRhaWdrRG12Wmc?oc=5)
 
