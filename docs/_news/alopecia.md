@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about hair loss (alopecia). 50 articles, 4 related drugs."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # hair loss (alopecia) News
@@ -33,6 +33,46 @@ This page brings together the latest health news about “hair loss” and lists
 </div>
 
 ## Related News (50)
+
+### [Lizzo opens up about hair transplant after struggling with traction alopecia](https://news.google.com/rss/articles/CBMie0FVX3lxTE5RZmp5LThRN09EWlVaUFowZDE0Zm5ZR3pmM21nUWdLZU9HM0F2YW9ZSDJnVWZIRllMRzVLOTg3WkluOU1EN1o4YVFPNWlCY00ydUlIaC1RZGRjTm5zN1ZiY3BZZFBWRnlsOVY3S0ttZ1h6SzhPV0ZvaVN2bw?oc=5)
+
+2026-12-29
+
+Source: [TheGrio](https://news.google.com/rss/articles/CBMie0FVX3lxTE5RZmp5LThRN09EWlVaUFowZDE0Zm5ZR3pmM21nUWdLZU9HM0F2YW9ZSDJnVWZIRllMRzVLOTg3WkluOU1EN1o4YVFPNWlCY00ydUlIaC1RZGRjTm5zN1ZiY3BZZFBWRnlsOVY3S0ttZ1h6SzhPV0ZvaVN2bw?oc=5)
+
+---
+
+### [Mikayla Nogueira Breaks Down in Tears While Opening Up About Being ‘Insecure’ About Her Hair Loss](https://news.google.com/rss/articles/CBMid0FVX3lxTE1zWWFCSXh3Y0NJYUQ4cUVkMlNpNjd6c2ZMS0RZY0RhRXEwQnh0ejE2SnRVOHBXVlZkdzlsN2xWN1hSdVZYaVBEQ2tHNHdmRklwMFQxMDNTZGtQLUFQNU9yeGJrSmlBLXJrYTRXXzNyU3lqSTZUdVRn?oc=5)
+
+2026-12-28
+
+Source: [People.com](https://news.google.com/rss/articles/CBMid0FVX3lxTE1zWWFCSXh3Y0NJYUQ4cUVkMlNpNjd6c2ZMS0RZY0RhRXEwQnh0ejE2SnRVOHBXVlZkdzlsN2xWN1hSdVZYaVBEQ2tHNHdmRklwMFQxMDNTZGtQLUFQNU9yeGJrSmlBLXJrYTRXXzNyU3lqSTZUdVRn?oc=5) · [AOL.co.uk](https://news.google.com/rss/articles/CBMihwFBVV95cUxPUThZNHZIeGxCQWluMC1kZzNxNEd6ZF9VeDk4bTc3d2JicHM3Ulp4a2dZcGZncDJlX3BkVU11M1F6MzJVdS1OdWtnbExOMWdHeVJ1UzU2VXFqYkFfS2xDd3J4WlJKVzNIMnltYlBaV3dXc1MxeXZndExqVGNqb2ZSUDJQc2hFQWM?oc=5)
+
+---
+
+### [‘Hair Loss Is A Medical Concern, Not Just A Cosmetic Issue’ – Expert - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMijwFBVV95cUxQSHYxS3VtNXNnV3ctQWZ1MTg2X1B6SHBBNllXSmozZDVOZkcyMXVkdGpNeVpfMmhCUnk0M1F4TFo0cmg0WVM1MUt0YTB2VEViQ0ktVWVWa3FNZTdmUmJoM3RHRUpQRTVJei03OEgzNFFJSVhBLUMyQmNNY3VlZi1FNHRIRmtUSTRxV2lrOXgyOA?oc=5)
+
+2026-12-28
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMijwFBVV95cUxQSHYxS3VtNXNnV3ctQWZ1MTg2X1B6SHBBNllXSmozZDVOZkcyMXVkdGpNeVpfMmhCUnk0M1F4TFo0cmg0WVM1MUt0YTB2VEViQ0ktVWVWa3FNZTdmUmJoM3RHRUpQRTVJei03OEgzNFFJSVhBLUMyQmNNY3VlZi1FNHRIRmtUSTRxV2lrOXgyOA?oc=5)
+
+---
+
+### [This viral wellness trend targets hair loss, aging skin, and inflammation in 10 minutes a day](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWWRJT2ZsWGtVbmZNWnRLRFNWVXFGN0wxem16YUJFQmNxM0VmcHlRZmh3SXBHQ2F4NnE5dzJabDVuNjV5VVZ5X0p4bU0xWFowemNYTEZwaEtGODROU3BqZlI3N0pxRFJHOGEwREVDWFpERWRFMVhIcjR2eFZRaEtSR0xSX3doclhkZkh5YXZmeEx1NVRRMkozNnVFSlJjNGxrYzFfRFNRaGJ5dzdaclp3Rl94YzdHR0Z0S25ka2hDblZ3N1M0cXF0V3o4NEZvRGRW?oc=5)
+
+2026-12-28
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWWRJT2ZsWGtVbmZNWnRLRFNWVXFGN0wxem16YUJFQmNxM0VmcHlRZmh3SXBHQ2F4NnE5dzJabDVuNjV5VVZ5X0p4bU0xWFowemNYTEZwaEtGODROU3BqZlI3N0pxRFJHOGEwREVDWFpERWRFMVhIcjR2eFZRaEtSR0xSX3doclhkZkh5YXZmeEx1NVRRMkozNnVFSlJjNGxrYzFfRFNRaGJ5dzdaclp3Rl94YzdHR0Z0S25ka2hDblZ3N1M0cXF0V3o4NEZvRGRW?oc=5)
+
+---
+
+### [The Hair Loss Prescription Worth Mentioning Before a PSA Test](https://news.google.com/rss/articles/CBMijgFBVV95cUxOTTBZLWU4aXRfU3BfUG8ycGx1ZVdhSV82QnQ3dWhPbWVYSmNOZjYwV2pvRFVKMVl0b093SzY3b1k4RnB5eldXaWZFWFdEX3d1RHE0aktJTVhsQjU0UjVtbUdYRmNkcmtrYXlibjU3WnplMmtBMUFOQkZYLTJFVEhVZkZLb21uVjRYMWp0cnVR?oc=5)
+
+2026-12-28
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMijgFBVV95cUxOTTBZLWU4aXRfU3BfUG8ycGx1ZVdhSV82QnQ3dWhPbWVYSmNOZjYwV2pvRFVKMVl0b093SzY3b1k4RnB5eldXaWZFWFdEX3d1RHE0aktJTVhsQjU0UjVtbUdYRmNkcmtrYXlibjU3WnplMmtBMUFOQkZYLTJFVEhVZkZLb21uVjRYMWp0cnVR?oc=5)
+
+---
 
 ### [Obesity pills, layoffs, hair loss and FDA top BioSpace’s stories of 2026](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
 
@@ -391,46 +431,6 @@ Source: [RamaOnHealthcare](https://news.google.com/rss/articles/CBMiqAFBVV95cUxP
 2026-12-11
 
 Source: [DocWireNews](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUtqbmxhVlY0ZC12T1BPN2NlSXNwNDMyM1ZXSjhNRG9CbXZwT0NkV2hyUUJvRG8wcVNPLU92LW03VFpzRGVVTTVrRkdoYkZUN2lxZEw0SHBZalp0WFNmN25hbE1RTFE4MmVTQnppc2pBTzhMQzhTQ3NnSFZXVFJKMUhweDk3ZWNhWXlSWkRiMXM1YzJzNm9melJ5d25vMVd6RlZRZUUwa2haQ28?oc=5)
-
----
-
-### [Baricitinib Sustains Scalp Regrowth Through 4 Years in Severe Alopecia Areata - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDNVUHRpOXVmNXRybEFLTXJnVEVqNnFrcnM3aHdaQ3RkRzdEaDJJNHI0X09yWVk4MVdjY3YwX0FnODktdGJZLVJzZGVJVW1CRXdDYW1LWEJZZjd6VzBOOTNYRS1icm5xRm1sX0tmdUNwTkdJYlh2NWRaTmx5WkVkMnpRRjVfOWNWVFBzckZiSGxzVTJ5Q0l5MFc3NWtXWjE4TkZ1ajhn?oc=5)
-
-2026-12-11
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDNVUHRpOXVmNXRybEFLTXJnVEVqNnFrcnM3aHdaQ3RkRzdEaDJJNHI0X09yWVk4MVdjY3YwX0FnODktdGJZLVJzZGVJVW1CRXdDYW1LWEJZZjd6VzBOOTNYRS1icm5xRm1sX0tmdUNwTkdJYlh2NWRaTmx5WkVkMnpRRjVfOWNWVFBzckZiSGxzVTJ5Q0l5MFc3NWtXWjE4TkZ1ajhn?oc=5)
-
----
-
-### [‘I’m just going to do me’: Wrestler on showing her alopecia](https://news.google.com/rss/articles/CBMijAFBVV95cUxQcC1wczB1bnBtVUZHMXZqMG9ocTBCY3hBZjBsU3F6Rk1peWQzUk5BTl9GaDNkN1BHWGxYandCMlk5Z1RGQXhhTl93bU5PblJGVHRQSExHZzJWeHRuM0RFaVVtZThwTVdpbmJ2ZGFpTUducm1ZaVp3VjBJcFdaY3Z4MUxpek5yYlVsOG00Y9IBoAFBVV95cUxQSEhNVDNwTVV5WHlVWGZHOUJSejl4emhXVWhRM1NPZnR5YUx5eDFTT2tKWjVUZ3hneWdKSDV5N0pORk9GUHptbkJxU1drYkpCYlNienlnQ294X2JtdlhET0lNZVRDZlc3UlVKVmx0MGZmYzlUUUNFOFdGRXNjMEE1b2VTNXFFV2c4YXBfZkk0ZjJSa0NyWnhRQ1VGTGNsQUpj?oc=5)
-
-2026-12-10
-
-Source: [WVIR](https://news.google.com/rss/articles/CBMijAFBVV95cUxQcC1wczB1bnBtVUZHMXZqMG9ocTBCY3hBZjBsU3F6Rk1peWQzUk5BTl9GaDNkN1BHWGxYandCMlk5Z1RGQXhhTl93bU5PblJGVHRQSExHZzJWeHRuM0RFaVVtZThwTVdpbmJ2ZGFpTUducm1ZaVp3VjBJcFdaY3Z4MUxpek5yYlVsOG00Y9IBoAFBVV95cUxQSEhNVDNwTVV5WHlVWGZHOUJSejl4emhXVWhRM1NPZnR5YUx5eDFTT2tKWjVUZ3hneWdKSDV5N0pORk9GUHptbkJxU1drYkpCYlNienlnQ294X2JtdlhET0lNZVRDZlc3UlVKVmx0MGZmYzlUUUNFOFdGRXNjMEE1b2VTNXFFV2c4YXBfZkk0ZjJSa0NyWnhRQ1VGTGNsQUpj?oc=5)
-
----
-
-### [Alopecia Areata Treatment Goals, Early Escalation, and Shared Decision-Making - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDZLNHZEOFFoVFA0b0pHLVF3MkdKX2dNakxpcDZDQjgwdXhnenRkV3laYWxnMlE1TUt6M0JoSFZzTkk0dVAycHJBaDFaMjZhM1g1MVktQ3NLb3EzbHI0YWM5Q2E3azhWVmYxYXA4QWI2OXF6ZTlfNlpPU3drSWMxSG5SU05jbWNLbTh2R0pMY0hzeE9aX3B2bW9MZW1ZbDZ1MWlJ?oc=5)
-
-2026-12-10
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDZLNHZEOFFoVFA0b0pHLVF3MkdKX2dNakxpcDZDQjgwdXhnenRkV3laYWxnMlE1TUt6M0JoSFZzTkk0dVAycHJBaDFaMjZhM1g1MVktQ3NLb3EzbHI0YWM5Q2E3azhWVmYxYXA4QWI2OXF6ZTlfNlpPU3drSWMxSG5SU05jbWNLbTh2R0pMY0hzeE9aX3B2bW9MZW1ZbDZ1MWlJ?oc=5)
-
----
-
-### [New Alopecia Areata Severity Scale and SALT 50 Coverage Thresholds - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUFkazc4bVJnVTJ2YklhVS1UR0xNd3F3OGJXQkxzRy1EZ0MwTFlfT3ZvSExQVW1lSmFLVFJwcnZMcGFzSU1mOUFzbGRPWUVzdUl2WTg5SnplTURYd29rdFNWZVJMWlZxTTZVRFlMNDBxTm9mSVFPVm9pdEhMWDlNeWVJZlo4NnNPUDRoeG9XZjluTlBmSkpn?oc=5)
-
-2026-12-10
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUFkazc4bVJnVTJ2YklhVS1UR0xNd3F3OGJXQkxzRy1EZ0MwTFlfT3ZvSExQVW1lSmFLVFJwcnZMcGFzSU1mOUFzbGRPWUVzdUl2WTg5SnplTURYd29rdFNWZVJMWlZxTTZVRFlMNDBxTm9mSVFPVm9pdEhMWDlNeWVJZlo4NnNPUDRoeG9XZjluTlBmSkpn?oc=5)
-
----
-
-### [Top 10 Hair Transplant Clinics in Turkey 2027 for Advanced Hair Loss - The State](https://news.google.com/rss/articles/CBMiekFVX3lxTE1Cel9qc0I0T3N2QXBJRHFTbVpvYngtNlRsLTExVmlfWjRmVG1FeUE1ekpXQ1h4RWM2QUtldDVzYWU4bFI5d2txc1V6c0cwQjBkb2g4WmRCakR5UmU3SW9oLVE0NEpUYVpvSUo2YWJTc09MOGYwZTdfbmdn?oc=5)
-
-2026-12-10
-
-Source: [The State](https://news.google.com/rss/articles/CBMiekFVX3lxTE1Cel9qc0I0T3N2QXBJRHFTbVpvYngtNlRsLTExVmlfWjRmVG1FeUE1ekpXQ1h4RWM2QUtldDVzYWU4bFI5d2txc1V6c0cwQjBkb2g4WmRCakR5UmU3SW9oLVE0NEpUYVpvSUo2YWJTc09MOGYwZTdfbmdn?oc=5)
 
 ---
 

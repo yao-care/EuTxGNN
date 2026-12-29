@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Bosentan. 8 predicted indications."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Bosentan News
@@ -41,6 +41,86 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Rinehart, Hird, Gout Gout: The 2026 sport dramas that broke the internet - CODE Sports](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUFdSRTNQN3FaRHAtZ1VZUWp1bWZVX1I1Q1RfLVlvQnFPV0s2d085b1FqUE1MOGNSbFYteWd0cjduTmFaUDhRVE9NZGRSOWlQVEZjRDhHb041UnJJdEpYaXZuZDVhc1VMQ0xtdklnNGVqMWlnMkxEaGdQRlJNOUE4R25SWktfSnEzRzVtb3h0cmdMc09ZaWdMNkMtUVo0NlZ0Rmk1djJxRmVKNWI2UmJnM3VBXzZ6QTBmVGFOdXoybUNWTnRzaTlRUHVNU25PdkhRZFg3aTVWd2MwcHNMd2hCbXlZbFN1VUN6MWdsS0pTSW4?oc=5)
+
+2026-12-28 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [CODE Sports](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUFdSRTNQN3FaRHAtZ1VZUWp1bWZVX1I1Q1RfLVlvQnFPV0s2d085b1FqUE1MOGNSbFYteWd0cjduTmFaUDhRVE9NZGRSOWlQVEZjRDhHb041UnJJdEpYaXZuZDVhc1VMQ0xtdklnNGVqMWlnMkxEaGdQRlJNOUE4R25SWktfSnEzRzVtb3h0cmdMc09ZaWdMNkMtUVo0NlZ0Rmk1djJxRmVKNWI2UmJnM3VBXzZ6QTBmVGFOdXoybUNWTnRzaTlRUHVNU25PdkhRZFg3aTVWd2MwcHNMd2hCbXlZbFN1VUN6MWdsS0pTSW4?oc=5)
+
+---
+
+### [Trade GOUT/USDT spot | Buy and sell GOUT (GOUT)](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RbGRxbkJBRHNTcG80TlV4NFhFSXlDZ0QtWl9lb083NExhZWVBZDhiMVVvUE9KNFQ1S05ucEZxTktPYldqdkkwZUF4dTRDXzloNUdYRmptejJEMVZ6?oc=5)
+
+2026-12-28 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [WEEX](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RbGRxbkJBRHNTcG80TlV4NFhFSXlDZ0QtWl9lb083NExhZWVBZDhiMVVvUE9KNFQ1S05ucEZxTktPYldqdkkwZUF4dTRDXzloNUdYRmptejJEMVZ6?oc=5)
+
+---
+
+### [Thinking his gout had relapsed, the man was shocked to discover he had leukemia.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXE2bWlWVGFrMWdwWmRNUEFRYkJyeWh0anlXZlFlOUdNMkJwamx4ZUtlNVFHMGRzamE4ZHB5N0Jtbi1nSGVlWlhfb21OVGQ2TzRfczBqbTV1X1QxeVV0MjZPOFhONTVnZEJMRWJKY0lXa1dzWHVOQ0lkYm5XcS1xZUREZjVZVWI2M3g3VlZMMnFWOHdhWVJrQTlGOVdZWDg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXE2bWlWVGFrMWdwWmRNUEFRYkJyeWh0anlXZlFlOUdNMkJwamx4ZUtlNVFHMGRzamE4ZHB5N0Jtbi1nSGVlWlhfb21OVGQ2TzRfczBqbTV1X1QxeVV0MjZPOFhONTVnZEJMRWJKY0lXa1dzWHVOQ0lkYm5XcS1xZUREZjVZVWI2M3g3VlZMMnFWOHdhWVJrQTlGOVdZWDg?oc=5)
+
+---
+
+### [Moments of 2026 – Gout’s record and time at home - Ipswich West Moreton Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTHBWRmZrREwxVFphdVl2c1JWRlNGaEZIRDhkR3cxUVd2NzZsV2xGRG1Ub2xHM3E5eWVHd3NJdUsyYWRzRTVEdy1ib1FSUWFpemIzaWlhMW5wQUVmTkdwVHRHaXQ4RzlkSzYyLUlISjBxemF2M2pJXzFLNWZ5ZnVxM0hkZExCblROU1dNOHp3U2kxcmxtUFFiUHhERQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Ipswich West Moreton Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTHBWRmZrREwxVFphdVl2c1JWRlNGaEZIRDhkR3cxUVd2NzZsV2xGRG1Ub2xHM3E5eWVHd3NJdUsyYWRzRTVEdy1ib1FSUWFpemIzaWlhMW5wQUVmTkdwVHRHaXQ4RzlkSzYyLUlISjBxemF2M2pJXzFLNWZ5ZnVxM0hkZExCblROU1dNOHp3U2kxcmxtUFFiUHhERQ?oc=5)
+
+---
+
+### [Chicken eggs in the diet of people with gout](https://news.google.com/rss/articles/CBMikwFBVV95cUxOM0JOQW9MVFJBaFBSbHVVLVNqbVJTMHVIbUg4c0RwNFQ3OUpLVDMtQVFWVFQ3cGk1d1BOdm5WaG40NVJXcnVNUFk5V09oaU04dWxsSjRhOWxmOTV4aVF6WnVoR2RjZVg2ZWhuVm5lOW9fYXBvTHpUeVBqRlFsRjgxT2JGaEFjMENkUnBvQXl5TFJRTTQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOM0JOQW9MVFJBaFBSbHVVLVNqbVJTMHVIbUg4c0RwNFQ3OUpLVDMtQVFWVFQ3cGk1d1BOdm5WaG40NVJXcnVNUFk5V09oaU04dWxsSjRhOWxmOTV4aVF6WnVoR2RjZVg2ZWhuVm5lOW9fYXBvTHpUeVBqRlFsRjgxT2JGaEFjMENkUnBvQXl5TFJRTTQ?oc=5)
+
+---
+
+### [Man transported for gout pain and swelling, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcm1YWUxpa0xNTi1oejZyZXB1ajlyU2tFUm5jUURIZUEwMktHYlgyd0VkY0t0bFhveUp5M2J1V1ZVVlBPU1dTODEtWnIyMmNIdm5fUVkxOHRWQlptcDdVV3Nib25KWnd2V0FnRnNNTXA1aThlWnRVVXhFOFluT2VhWTV2YUdJY1p6LV95N2VIWmxRMDJZVzdSY2d5U0pBbVJ3SFF4OGhZTEptQjR4U2dIZDdHZzVNTVp3dm0w?oc=5)
+
+2026-12-26 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcm1YWUxpa0xNTi1oejZyZXB1ajlyU2tFUm5jUURIZUEwMktHYlgyd0VkY0t0bFhveUp5M2J1V1ZVVlBPU1dTODEtWnIyMmNIdm5fUVkxOHRWQlptcDdVV3Nib25KWnd2V0FnRnNNTXA1aThlWnRVVXhFOFluT2VhWTV2YUdJY1p6LV95N2VIWmxRMDJZVzdSY2d5U0pBbVJ3SFF4OGhZTEptQjR4U2dIZDdHZzVNTVp3dm0w?oc=5)
+
+---
+
+### [The drinking session caused the 40-year-old man to suffer an acute gout attack and impaired kidney function.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaWFZdmpaOXpiTi1jeE1LaS1iXzBNV0Jua0lFQUFzblFLMENjSVpXSkl6emVZYnVsYXMtN0JZY1Z1WFRDUlo1OHFxNm1MM3diRVR6bW1OR1Z3NUIxZUl1a2hXaGwySEt6NDJ0X2Vhc0FDb3RKZ1VsVFNaMDBvVGwxYldUMmFsaS1vZ2pYVThuYVdlUGVWdTdrcFd2bzJubWs?oc=5)
+
+2026-12-25 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaWFZdmpaOXpiTi1jeE1LaS1iXzBNV0Jua0lFQUFzblFLMENjSVpXSkl6emVZYnVsYXMtN0JZY1Z1WFRDUlo1OHFxNm1MM3diRVR6bW1OR1Z3NUIxZUl1a2hXaGwySEt6NDJ0X2Vhc0FDb3RKZ1VsVFNaMDBvVGwxYldUMmFsaS1vZ2pYVThuYVdlUGVWdTdrcFd2bzJubWs?oc=5)
+
+---
+
+### [Gout Gout](https://news.google.com/rss/articles/CBMiWkFVX3lxTE94emlXdllFUXV0emFBV0JxNWZ6bW54aUhCTG9RYkdxNDdieThFcngzaWZPSmJOdmZUUE1yanBGUXBQVnBETGRKcGdoaG5BYjhtcGFDSGxrY24tdw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiWkFVX3lxTE94emlXdllFUXV0emFBV0JxNWZ6bW54aUhCTG9RYkdxNDdieThFcngzaWZPSmJOdmZUUE1yanBGUXBQVnBETGRKcGdoaG5BYjhtcGFDSGxrY24tdw?oc=5)
+
+---
 
 ### [Pregnant woman with abdominal pain and high blood pressure, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQLWJDaUxKaW9Eblk3V3RKNnkwd085dHpySVVJYVE3YU1DaGtfTXAyT1F1RzB1SEpBNmhGb3YzalpjamI3N0s5Q3ktQTMxcEg5MXA1WW1lMzVBZzlYM1dBbjRJMjhXSEllSm5NZHg4Mm5yMENsdjZhdUEwUUhVbk8zXzRwLUdoMTE4c1VETnBOOE9ZbG9fcGlFSUZjWlZ0anFlS2dzVDhGWE9salBDUm94em1Lb09sTTFmWDZmYjc2WUVWTngwa0RsZzMtWjNtVjg?oc=5)
 
@@ -459,86 +539,6 @@ Source: [20 Minutos](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV1N2UF
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Jean-Marc Morandini](https://news.google.com/rss/articles/CBMi5AJBVV95cUxQbVg5bmgtS1NZYVpzTHVnaThPT3pIWGloWGx4TkRxcmpYZXh2b3paUEVRWXZRUFYza3dLTG92Q2RyZU1mMkFMUEFxdUZsUTVsUlZnTWRFZEppaVlIYndNeDRYU2d6UUFnazR0OFNyQzgyc0xweUVuZDU2NkZIOXZzQ1JNZm42N0szQTNMMFI1VGJLVmZqLUtpWXNwRHNvQlk2VXVpZ1g5T1I0XzB4RWtnS3NHT21zMVh2ZVhTaWo2ZnNUNDVPX1R0TkJzcXpvREhxc1RBMVhkZWo1Z29JTWN3b0dEMDk0aUVYSFU5cU9OeV9uRjc0bk5oamVfanBXMVNPZmROeEl1eFlsTzk2bmlqVi1oQmUtX0VMQ3BtUVB3MGY4YlROV1lBREI3TWh2a3hzalViRUlfU1p2OWw1OFA4NF92R1QyWEVoQkEwMWFndDJlTHpyQzZxT2Z3dzB1THB4M3F2bw?oc=5)
-
----
-
-### [Chronic hypertension and leptomeningeal collateral circulation in acute ischemic stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
-
----
-
-### [Ces colorants et contaminants alimentaires soupçonnés de favoriser l’hypertension et les maladies cardiovasculaires - Le Figaro Santé](https://news.google.com/rss/articles/CBMijAJBVV95cUxQRHZIcVA2Uk5fRE1nNld4QmRhQ21xZWZaMkZzOXV1UWFZMTBiZWpxbTdwaUNGUlR5blZkbm9CTHhUMk9tVkRfWHBtOUoxaDFxdlVnLURvS0c2NUR3OVhOWUFUZ0lQMkF1NW1fYVk2SkZ4U1dkMlUwR3haODJzendfNWtvQS00TlZzQldsRmhJcXdhTVpkRXpDMzlKVndpdnBLUTliN0ZTeGZqbzVMR3ZyVVpCRi0tTjdPOVBhSGV2NTBxTFRpQ1ZMbVN4Q3g1MDdrRmRLWmNLUXQ5UjVCaDMxNnJ2RXNtRWdEbXpJbTlYc1c2RjZVeHNRYXdWUllnNXZkVnlPdTgyRXpjMFpC?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Le Figaro Santé](https://news.google.com/rss/articles/CBMijAJBVV95cUxQRHZIcVA2Uk5fRE1nNld4QmRhQ21xZWZaMkZzOXV1UWFZMTBiZWpxbTdwaUNGUlR5blZkbm9CTHhUMk9tVkRfWHBtOUoxaDFxdlVnLURvS0c2NUR3OVhOWUFUZ0lQMkF1NW1fYVk2SkZ4U1dkMlUwR3haODJzendfNWtvQS00TlZzQldsRmhJcXdhTVpkRXpDMzlKVndpdnBLUTliN0ZTeGZqbzVMR3ZyVVpCRi0tTjdPOVBhSGV2NTBxTFRpQ1ZMbVN4Q3g1MDdrRmRLWmNLUXQ5UjVCaDMxNnJ2RXNtRWdEbXpJbTlYc1c2RjZVeHNRYXdWUllnNXZkVnlPdTgyRXpjMFpC?oc=5)
-
----
-
-### [Chemicals in everyday foods linked to cardiovascular disease](https://news.google.com/rss/articles/CBMixAFBVV95cUxPS29DYmFTNV9XZVpqWTh1RUM5WnpuTHJqUF9JZ1AySEFuTzVaZXB4R1RUbFgzYTd3S2FHRi10X3A3OG5KYnJIZVhIcGZiUmtneHN1Tmw3RnJnVlNYb3Vua2t2Ylh6RnFrSUgtTW5oc2ZVYTJSR0dSMi1JMHBRSmdGWXdXVVpWY0xCT1R0b1Bja1hUVU85OVNlVG5Bdzh4S1REbnlyamhfNU5zRHJTUkVfU1MtVlVhdVZGSll1cm4tdGM1aHFP?oc=5)
-
-2026-12-08 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Euronews.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxPS29DYmFTNV9XZVpqWTh1RUM5WnpuTHJqUF9JZ1AySEFuTzVaZXB4R1RUbFgzYTd3S2FHRi10X3A3OG5KYnJIZVhIcGZiUmtneHN1Tmw3RnJnVlNYb3Vua2t2Ylh6RnFrSUgtTW5oc2ZVYTJSR0dSMi1JMHBRSmdGWXdXVVpWY0xCT1R0b1Bja1hUVU85OVNlVG5Bdzh4S1REbnlyamhfNU5zRHJTUkVfU1MtVlVhdVZGSll1cm4tdGM1aHFP?oc=5)
-
----
-
-### [Contaminantes de envases y alimentos, asociados a la hipertensión](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcHRLWkRMMmRzQ1MxVFdGZkRRSkxVSS11dnBWLTlUQlk0YnNJeGZFSjhaZEIwLWw1TGtoOGRudVM0YmVFVWRvbEZfT0x6YTYzR2t1V1dwMWVzUFN2NmwzOGg2R3lMNlo1VjhJNTdLMDdwdllHYXRGcU9sdU5qSkVPelR2SjFQZHg4Wk52WUZNazhmNXh2ZG5nQTQtNWlKT3NTSVZzUVVFRnJyU1czOS00V09CNkhKVHphQ2dBZUlsRElHQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensión</span>
-
-<span class="news-basis">Link: “hipertensión” → original (approved) indication</span>
-
-Source: [Euronews.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcHRLWkRMMmRzQ1MxVFdGZkRRSkxVSS11dnBWLTlUQlk0YnNJeGZFSjhaZEIwLWw1TGtoOGRudVM0YmVFVWRvbEZfT0x6YTYzR2t1V1dwMWVzUFN2NmwzOGg2R3lMNlo1VjhJNTdLMDdwdllHYXRGcU9sdU5qSkVPelR2SjFQZHg4Wk52WUZNazhmNXh2ZG5nQTQtNWlKT3NTSVZzUVVFRnJyU1czOS00V09CNkhKVHphQ2dBZUlsRElHQQ?oc=5)
-
----
-
-### [Studie: Alltagslebensmittel mit Schadstoffen stehen im Zusammenhang mit Bluthochdruck, Diabetes](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdEZvbERvMFR1OVN0c3pJTFhZMmhhM2Q4NXVyQ29LUV9YZlBEQzJuNjRMcFVpbng2cDFOVnJ3MnNZV0R6TUc3TG82Y3JUeVhEZEJvOWJTSS11VWlWRnhyRE9HYTlzenBoLVZTYnhZcWtsU0hNUnlySnhHS0lTbGxQdlU0d0lFcUVpZVY2anFUczM1SWhfTklubU1USWhGaFp6S19lVEdQUnNSZlhVVVJsd0VnbHV1THQwc2xzODREMWdqX28?oc=5)
-
-2026-12-08 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">Bluthochdruck</span>
-
-<span class="news-basis">Link: “Bluthochdruck” → original (approved) indication</span>
-
-Source: [Euronews.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdEZvbERvMFR1OVN0c3pJTFhZMmhhM2Q4NXVyQ29LUV9YZlBEQzJuNjRMcFVpbng2cDFOVnJ3MnNZV0R6TUc3TG82Y3JUeVhEZEJvOWJTSS11VWlWRnhyRE9HYTlzenBoLVZTYnhZcWtsU0hNUnlySnhHS0lTbGxQdlU0d0lFcUVpZVY2anFUczM1SWhfTklubU1USWhGaFp6S19lVEdQUnNSZlhVVVJsd0VnbHV1THQwc2xzODREMWdqX28?oc=5)
-
----
-
-### [Ipertensione arteriosa polmonare, il cardiologo: «Non considerate normale una mancanza di fiato inspiegabile» - Vanity Fair Italia](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOS19tMUdSeHR2bHdYdmVpMUlXN0EwVy1TR1dJTlhfV3h2ZDU2X2pzQkR6cHlZT2R3MGlvZGotWTh2REdiZ3loT0FNY29GamlXbHg3R0liNnB1MDBMNVN2UlkyQWRYZHhqMGFhdXV4aE5WZjc2Y1pNS2Y5MGpNeWpXTjhXTURhRTM0bHloclFZRzAzc19Id09hQzJtWlRuNUFLclVmai15YnlKcWs0VGhlU041ZldYNHl4VG9kSjloVDFwU1labmpVSnlsVFFYVkJhRjBwUFp3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">ipertensione</span>
-
-<span class="news-basis">Link: “ipertensione” → original (approved) indication</span>
-
-Source: [Vanity Fair Italia](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOS19tMUdSeHR2bHdYdmVpMUlXN0EwVy1TR1dJTlhfV3h2ZDU2X2pzQkR6cHlZT2R3MGlvZGotWTh2REdiZ3loT0FNY29GamlXbHg3R0liNnB1MDBMNVN2UlkyQWRYZHhqMGFhdXV4aE5WZjc2Y1pNS2Y5MGpNeWpXTjhXTURhRTM0bHloclFZRzAzc19Id09hQzJtWlRuNUFLclVmai15YnlKcWs0VGhlU041ZldYNHl4VG9kSjloVDFwU1labmpVSnlsVFFYVkJhRjBwUFp3?oc=5)
-
----
-
-### [Participants sought for Phase 2 trial of experimental oral PAH treatment - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5)
-
-2026-12-07 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5)
-
----
-
-### [Singapore study highlights role of potassium in managing hypertension](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFd3VC1EYzMxRjVwa0FRbTY2X3hpSnZfbV81MUZyN1NfMVZqSUVxUGg3OVdoQmEtYlUtbkgyd1NHQnRJMmxBaWh0MnJvYkVVNS1abllmVWQ4RUxKY0lRYzBHbEtsYlNObDg2ZWttNXI4d0FxRVpjWUxycEVIajM5NEoxUmRPRXpWVjJwSVFnaU9pZk9lSnl2eW9VdlBEQmFwNmxiM1g1WGZwMl9qTjBDdlNxUE5yRzFa?oc=5)
-
-2026-12-07 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFd3VC1EYzMxRjVwa0FRbTY2X3hpSnZfbV81MUZyN1NfMVZqSUVxUGg3OVdoQmEtYlUtbkgyd1NHQnRJMmxBaWh0MnJvYkVVNS1abllmVWQ4RUxKY0lRYzBHbEtsYlNObDg2ZWttNXI4d0FxRVpjWUxycEVIajM5NEoxUmRPRXpWVjJwSVFnaU9pZk9lSnl2eW9VdlBEQmFwNmxiM1g1WGZwMl9qTjBDdlNxUE5yRzFa?oc=5)
 
 ---
 

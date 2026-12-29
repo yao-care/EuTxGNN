@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ribociclib. 4 predicted indications."
 permalink: /news/ribociclib/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Ribociclib News
@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 </div>
 
 ## Related News (50)
+
+### [El Hospital Universitario de Badajoz desarrolla una vacuna personalizada contra el cáncer de pulmón para un paciente extremeño - Onda Cero](https://news.google.com/rss/articles/CBMilgJBVV95cUxNR2NQc2hRTWpnVnVKTDFlR01KTVR2RXZMYTNsTTBOR0pYTUdGMHMyZUpjb05iMkxjUzZFTTZLZm8zeGxkalZ4bVNMSzdzVVFiTW14dkFNUGMwd09fcnljQXFJQWlISnJCeVpOZEVDOWJ5OVM2S1lVNE56NFdpcll6X0YzNDhkMVVCYTkwNm5CQnFMSmpiZFgwYXFHQVYxdUVDbS1taENpelhoLUdsS0ZvUUtoWVJsTS1lYTAxWUNoWlZTYnNRMEJFalZ1eGJKLWFPR0NxZ0cyRnRYUXhqYnRyMXo2RlN5MTRqbEd4YXBkRDRSckhwYkc2VUkzWlV2Mm9NOFVSb2J1c3ZmdnhKQk5NV0RueS1nQdIBlgJBVV95cUxQcHIwaFByZHZkMlZxOGwwZWgyRExGWjdpbWlva2VlWDM1TVR0SEY0QlMyQmJRaE5STjB2UVJIVHhoVEpybVZzR2VHcGNBU0w3TWRtb2phZ252MHp6SWhHdG9qaFBJZGZJTDhMbUpCb3lxRmgxZnZTQzlkaGhFcU9Qemg2c0RrNWtoTXIxQmVEazFMa3hDaGZnNWN1WUFxRVo0T0YyYU1EelU3WFpqa1VkYmFwNVYtaGsxcERHWVFURGpYaENfa2lRaDZyRFNSOERxTXEwSXAtS1BBQTJ3TjZaUVpGSHlMV3BHYlVhd1lsRjNrWjhhUHppQmJUQmQ1eUluV0w2X0t2ZTlBWldoLTdNTy1LWFN3UQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [Onda Cero](https://news.google.com/rss/articles/CBMilgJBVV95cUxNR2NQc2hRTWpnVnVKTDFlR01KTVR2RXZMYTNsTTBOR0pYTUdGMHMyZUpjb05iMkxjUzZFTTZLZm8zeGxkalZ4bVNMSzdzVVFiTW14dkFNUGMwd09fcnljQXFJQWlISnJCeVpOZEVDOWJ5OVM2S1lVNE56NFdpcll6X0YzNDhkMVVCYTkwNm5CQnFMSmpiZFgwYXFHQVYxdUVDbS1taENpelhoLUdsS0ZvUUtoWVJsTS1lYTAxWUNoWlZTYnNRMEJFalZ1eGJKLWFPR0NxZ0cyRnRYUXhqYnRyMXo2RlN5MTRqbEd4YXBkRDRSckhwYkc2VUkzWlV2Mm9NOFVSb2J1c3ZmdnhKQk5NV0RueS1nQdIBlgJBVV95cUxQcHIwaFByZHZkMlZxOGwwZWgyRExGWjdpbWlva2VlWDM1TVR0SEY0QlMyQmJRaE5STjB2UVJIVHhoVEpybVZzR2VHcGNBU0w3TWRtb2phZ252MHp6SWhHdG9qaFBJZGZJTDhMbUpCb3lxRmgxZnZTQzlkaGhFcU9Qemg2c0RrNWtoTXIxQmVEazFMa3hDaGZnNWN1WUFxRVo0T0YyYU1EelU3WFpqa1VkYmFwNVYtaGsxcERHWVFURGpYaENfa2lRaDZyRFNSOERxTXEwSXAtS1BBQTJ3TjZaUVpGSHlMV3BHYlVhd1lsRjNrWjhhUHppQmJUQmQ1eUluV0w2X0t2ZTlBWldoLTdNTy1LWFN3UQ?oc=5)
+
+---
 
 ### [How advances in medical technology are changing the brain cancer treatment landscape - Hawaii Tribune](https://news.google.com/rss/articles/CBMizAFBVV95cUxQV2ZCVzZ0MEdRc0hXSnJBUzBTdk12NjVCZWhEb1pfM2k4TlFBZm9IeE9acUJad0FBUkFNbDBZTV9KZWdRWC16cjBCZ1Y4TU5tSjEzTUp0TnhBZV9GdFJQMlEyUnp6NzFiQk9jU1RZMWxBUVItcElndnNtZ1FEbGp6akg3MTBjZUJFRGJUY0N4emlTUC1nVC1id3psTmc3Z1hRZmV6a2lhWVhUMGdDMGdpTFhvX1dacTdGLUtMS3ZNRTVFLTZYTUl6NURjZFk?oc=5)
 
@@ -525,16 +535,6 @@ Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxQS1p0
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4); “breast cancer” → original (approved) indication</span>
 
 Source: [Daily Mail](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSnp0Tzd1NjNiZnhlTTFVWGpoaGlpRjJyT0JvdE8zQnVtdmxmRUh0QXJBbEFoamtmYlh4U2VXRU92cWxqbTNvRFF1YjZqeDJnalhWM0NYbEUzbFhmVTVaTk1ZNWNtd01aUEtUSDJuTTVXSXBjVnA2TnFiRVktdW1BOGdhdzRKaHFwVE5FeW9iS2Z6MzlubnY4cVJhaXdYVk43MXY3RDVCcWkwTW9scWRFckJudDc5Z1Y5Wk1FcHJLWXpqbG8ydFpudmRwejdGS09GY2dmbkNsa1k3VkVnY3JKQnk3UQ?oc=5)
-
----
-
-### [Heart doctor settles debate on safe amount of alcohol to drink - Daily Express](https://news.google.com/rss/articles/CBMirAFBVV95cUxNaWRyR1h3ck4ybktmcjJ6YjhXWHYzQ3FOTlNLTkYwNU4zNkdiZGc5bV80dHhXb05oLUNGY3lkRHo0RkREOEx1UWFFNWw3YUNWbXUxQjQ4MXAzQWxFa3JTQlMzMXR1U3VwQmxxZlpYb2JFVDM0RGRNWTg0UFkyaFZlbGJVZ1pnV3V6Zk5vQ0V5LXNWRWUtaWVTMGVOS25mZHVHcTR6a3JrNmNocnJ40gGyAUFVX3lxTE5lRVRXUGlqNVp2dU1PVFdMbmo4SHU0OVhzM254dTNUYmticzItOTFTRGVfeW1GNy14cmtWdmlYX2ZTdHNidThjNDlPUExYVHNaOWlURFE5UWRZUUxveXFnblRWa2sxdUNTRDhzOWIteXVpUXJuTEJMNzVLcWVJM1F4QmJmWF8tOVRtNTNuOGpPWm5UNlNLSklIRXROUmN1aXMxb2VlTmFLWkxzTXU2ZGdZVnc?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Daily Express](https://news.google.com/rss/articles/CBMirAFBVV95cUxNaWRyR1h3ck4ybktmcjJ6YjhXWHYzQ3FOTlNLTkYwNU4zNkdiZGc5bV80dHhXb05oLUNGY3lkRHo0RkREOEx1UWFFNWw3YUNWbXUxQjQ4MXAzQWxFa3JTQlMzMXR1U3VwQmxxZlpYb2JFVDM0RGRNWTg0UFkyaFZlbGJVZ1pnV3V6Zk5vQ0V5LXNWRWUtaWVTMGVOS25mZHVHcTR6a3JrNmNocnJ40gGyAUFVX3lxTE5lRVRXUGlqNVp2dU1PVFdMbmo4SHU0OVhzM254dTNUYmticzItOTFTRGVfeW1GNy14cmtWdmlYX2ZTdHNidThjNDlPUExYVHNaOWlURFE5UWRZUUxveXFnblRWa2sxdUNTRDhzOWIteXVpUXJuTEJMNzVLcWVJM1F4QmJmWF8tOVRtNTNuOGpPWm5UNlNLSklIRXROUmN1aXMxb2VlTmFLWkxzTXU2ZGdZVnc?oc=5)
 
 ---
 

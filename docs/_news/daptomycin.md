@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Daptomycin. 9 predicted indications."
 permalink: /news/daptomycin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-29
 ---
 
 # Daptomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Daptomycin?">
-<strong>Daptomycin</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
+<strong>Daptomycin</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,87 @@ This page combines the AI-predicted indications for Daptomycin with the latest h
 <p><a href="{{ '/drugs/daptomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (21)
+
+### [Rinehart, Hird, Gout Gout: The 2026 sport dramas that broke the internet - CODE Sports](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUFdSRTNQN3FaRHAtZ1VZUWp1bWZVX1I1Q1RfLVlvQnFPV0s2d085b1FqUE1MOGNSbFYteWd0cjduTmFaUDhRVE9NZGRSOWlQVEZjRDhHb041UnJJdEpYaXZuZDVhc1VMQ0xtdklnNGVqMWlnMkxEaGdQRlJNOUE4R25SWktfSnEzRzVtb3h0cmdMc09ZaWdMNkMtUVo0NlZ0Rmk1djJxRmVKNWI2UmJnM3VBXzZ6QTBmVGFOdXoybUNWTnRzaTlRUHVNU25PdkhRZFg3aTVWd2MwcHNMd2hCbXlZbFN1VUN6MWdsS0pTSW4?oc=5)
+
+2026-12-28 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [CODE Sports](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUFdSRTNQN3FaRHAtZ1VZUWp1bWZVX1I1Q1RfLVlvQnFPV0s2d085b1FqUE1MOGNSbFYteWd0cjduTmFaUDhRVE9NZGRSOWlQVEZjRDhHb041UnJJdEpYaXZuZDVhc1VMQ0xtdklnNGVqMWlnMkxEaGdQRlJNOUE4R25SWktfSnEzRzVtb3h0cmdMc09ZaWdMNkMtUVo0NlZ0Rmk1djJxRmVKNWI2UmJnM3VBXzZ6QTBmVGFOdXoybUNWTnRzaTlRUHVNU25PdkhRZFg3aTVWd2MwcHNMd2hCbXlZbFN1VUN6MWdsS0pTSW4?oc=5)
+
+---
+
+### [Trade GOUT/USDT spot | Buy and sell GOUT (GOUT)](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RbGRxbkJBRHNTcG80TlV4NFhFSXlDZ0QtWl9lb083NExhZWVBZDhiMVVvUE9KNFQ1S05ucEZxTktPYldqdkkwZUF4dTRDXzloNUdYRmptejJEMVZ6?oc=5)
+
+2026-12-28 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [WEEX](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RbGRxbkJBRHNTcG80TlV4NFhFSXlDZ0QtWl9lb083NExhZWVBZDhiMVVvUE9KNFQ1S05ucEZxTktPYldqdkkwZUF4dTRDXzloNUdYRmptejJEMVZ6?oc=5)
+
+---
+
+### [Thinking his gout had relapsed, the man was shocked to discover he had leukemia.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXE2bWlWVGFrMWdwWmRNUEFRYkJyeWh0anlXZlFlOUdNMkJwamx4ZUtlNVFHMGRzamE4ZHB5N0Jtbi1nSGVlWlhfb21OVGQ2TzRfczBqbTV1X1QxeVV0MjZPOFhONTVnZEJMRWJKY0lXa1dzWHVOQ0lkYm5XcS1xZUREZjVZVWI2M3g3VlZMMnFWOHdhWVJrQTlGOVdZWDg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXE2bWlWVGFrMWdwWmRNUEFRYkJyeWh0anlXZlFlOUdNMkJwamx4ZUtlNVFHMGRzamE4ZHB5N0Jtbi1nSGVlWlhfb21OVGQ2TzRfczBqbTV1X1QxeVV0MjZPOFhONTVnZEJMRWJKY0lXa1dzWHVOQ0lkYm5XcS1xZUREZjVZVWI2M3g3VlZMMnFWOHdhWVJrQTlGOVdZWDg?oc=5)
+
+---
+
+### [Moments of 2026 – Gout’s record and time at home - Ipswich West Moreton Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTHBWRmZrREwxVFphdVl2c1JWRlNGaEZIRDhkR3cxUVd2NzZsV2xGRG1Ub2xHM3E5eWVHd3NJdUsyYWRzRTVEdy1ib1FSUWFpemIzaWlhMW5wQUVmTkdwVHRHaXQ4RzlkSzYyLUlISjBxemF2M2pJXzFLNWZ5ZnVxM0hkZExCblROU1dNOHp3U2kxcmxtUFFiUHhERQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Ipswich West Moreton Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTHBWRmZrREwxVFphdVl2c1JWRlNGaEZIRDhkR3cxUVd2NzZsV2xGRG1Ub2xHM3E5eWVHd3NJdUsyYWRzRTVEdy1ib1FSUWFpemIzaWlhMW5wQUVmTkdwVHRHaXQ4RzlkSzYyLUlISjBxemF2M2pJXzFLNWZ5ZnVxM0hkZExCblROU1dNOHp3U2kxcmxtUFFiUHhERQ?oc=5)
+
+---
+
+### [Chicken eggs in the diet of people with gout](https://news.google.com/rss/articles/CBMikwFBVV95cUxOM0JOQW9MVFJBaFBSbHVVLVNqbVJTMHVIbUg4c0RwNFQ3OUpLVDMtQVFWVFQ3cGk1d1BOdm5WaG40NVJXcnVNUFk5V09oaU04dWxsSjRhOWxmOTV4aVF6WnVoR2RjZVg2ZWhuVm5lOW9fYXBvTHpUeVBqRlFsRjgxT2JGaEFjMENkUnBvQXl5TFJRTTQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOM0JOQW9MVFJBaFBSbHVVLVNqbVJTMHVIbUg4c0RwNFQ3OUpLVDMtQVFWVFQ3cGk1d1BOdm5WaG40NVJXcnVNUFk5V09oaU04dWxsSjRhOWxmOTV4aVF6WnVoR2RjZVg2ZWhuVm5lOW9fYXBvTHpUeVBqRlFsRjgxT2JGaEFjMENkUnBvQXl5TFJRTTQ?oc=5)
+
+---
+
+### [Man transported for gout pain and swelling, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcm1YWUxpa0xNTi1oejZyZXB1ajlyU2tFUm5jUURIZUEwMktHYlgyd0VkY0t0bFhveUp5M2J1V1ZVVlBPU1dTODEtWnIyMmNIdm5fUVkxOHRWQlptcDdVV3Nib25KWnd2V0FnRnNNTXA1aThlWnRVVXhFOFluT2VhWTV2YUdJY1p6LV95N2VIWmxRMDJZVzdSY2d5U0pBbVJ3SFF4OGhZTEptQjR4U2dIZDdHZzVNTVp3dm0w?oc=5)
+
+2026-12-26 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcm1YWUxpa0xNTi1oejZyZXB1ajlyU2tFUm5jUURIZUEwMktHYlgyd0VkY0t0bFhveUp5M2J1V1ZVVlBPU1dTODEtWnIyMmNIdm5fUVkxOHRWQlptcDdVV3Nib25KWnd2V0FnRnNNTXA1aThlWnRVVXhFOFluT2VhWTV2YUdJY1p6LV95N2VIWmxRMDJZVzdSY2d5U0pBbVJ3SFF4OGhZTEptQjR4U2dIZDdHZzVNTVp3dm0w?oc=5)
+
+---
+
+### [The drinking session caused the 40-year-old man to suffer an acute gout attack and impaired kidney function.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaWFZdmpaOXpiTi1jeE1LaS1iXzBNV0Jua0lFQUFzblFLMENjSVpXSkl6emVZYnVsYXMtN0JZY1Z1WFRDUlo1OHFxNm1MM3diRVR6bW1OR1Z3NUIxZUl1a2hXaGwySEt6NDJ0X2Vhc0FDb3RKZ1VsVFNaMDBvVGwxYldUMmFsaS1vZ2pYVThuYVdlUGVWdTdrcFd2bzJubWs?oc=5)
+
+2026-12-25 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaWFZdmpaOXpiTi1jeE1LaS1iXzBNV0Jua0lFQUFzblFLMENjSVpXSkl6emVZYnVsYXMtN0JZY1Z1WFRDUlo1OHFxNm1MM3diRVR6bW1OR1Z3NUIxZUl1a2hXaGwySEt6NDJ0X2Vhc0FDb3RKZ1VsVFNaMDBvVGwxYldUMmFsaS1vZ2pYVThuYVdlUGVWdTdrcFd2bzJubWs?oc=5)
+
+---
+
+### [Gout Gout](https://news.google.com/rss/articles/CBMiWkFVX3lxTE94emlXdllFUXV0emFBV0JxNWZ6bW54aUhCTG9RYkdxNDdieThFcngzaWZPSmJOdmZUUE1yanBGUXBQVnBETGRKcGdoaG5BYjhtcGFDSGxrY24tdw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiWkFVX3lxTE94emlXdllFUXV0emFBV0JxNWZ6bW54aUhCTG9RYkdxNDdieThFcngzaWZPSmJOdmZUUE1yanBGUXBQVnBETGRKcGdoaG5BYjhtcGFDSGxrY24tdw?oc=5)
+
+---
 
 ### [Proteinmaxxing Could Raise Your Risk of Gout - Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ01kOHZkX1BqWkdqVkpvSFdLWE42dVlWQTVSSTUxVnBGNEZhcXJRbVFEX0xKenBZU2tBV1h6MmkyNWlPTkFKRGJ3bzdVYWllanNSRFVwZGxUYS1lQy1rRERBSXdYVUxfTFQ3b1A2T2xpM0wtTS1fcllqdWFyeUxaem0yOHl5dTRJNmFuNGdXMkVlU2tTX3NtTjVfelBKYUl0WWZn?oc=5)
 

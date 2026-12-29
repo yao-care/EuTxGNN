@@ -113,12 +113,12 @@
     {
       "url": "/news/amifampridine/",
       "title": "Amifampridine News",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 35
+      "count": 38
     },
     {
       "url": "/news/acute-intermittent-porphyria/",
@@ -150,13 +150,13 @@
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "high blood pressure (hypertension) News",
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "brain haemorrhage (intracerebral hemorrhage) News",
       "count": 50
     },
     {
-      "url": "/news/intracerebral-hemorrhage/",
-      "title": "brain haemorrhage (intracerebral hemorrhage) News",
+      "url": "/news/hypertension/",
+      "title": "high blood pressure (hypertension) News",
       "count": 50
     },
     {
@@ -302,16 +302,11 @@
     {
       "url": "/news/avelumab/",
       "title": "Avelumab News",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/human-herpesvirus-8-related-tumor/",
       "title": "Kaposi sarcoma (human herpesvirus 8-related tumor) News",
-      "count": 1
-    },
-    {
-      "url": "/news/adenosine-deaminase-deficiency/",
-      "title": "bubble boy disease (adenosine deaminase deficiency) News",
       "count": 1
     }
   ],
@@ -367,17 +362,17 @@
     {
       "url": "/news/aztreonam/",
       "title": "Aztreonam News",
-      "count": 5
+      "count": 6
+    },
+    {
+      "url": "/news/gonococcal-urethritis/",
+      "title": "gonorrhoea (gonococcal urethritis) News",
+      "count": 3
     },
     {
       "url": "/news/monoclonal-gammopathy/",
       "title": "MGUS (monoclonal gammopathy) News",
       "count": 3
-    },
-    {
-      "url": "/news/gonococcal-urethritis/",
-      "title": "gonorrhoea (gonococcal urethritis) News",
-      "count": 2
     }
   ],
   "/drugs/baricitinib/": [
@@ -481,7 +476,7 @@
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 12
+      "count": 20
     }
   ],
   "/drugs/bosutinib/": [
@@ -673,7 +668,7 @@
     {
       "url": "/news/caffeine/",
       "title": "Caffeine News",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -731,12 +726,12 @@
     {
       "url": "/news/caplacizumab/",
       "title": "Caplacizumab News",
-      "count": 22
+      "count": 28
     },
     {
       "url": "/news/hemophilia/",
       "title": "hemophilia News",
-      "count": 21
+      "count": 27
     }
   ],
   "/drugs/carfilzomib/": [
@@ -779,12 +774,12 @@
     {
       "url": "/news/ceftolozane/",
       "title": "Ceftolozane News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/gonococcal-urethritis/",
       "title": "gonorrhoea (gonococcal urethritis) News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/urogenital-tuberculosis/",
@@ -978,12 +973,12 @@
     {
       "url": "/news/dalbavancin/",
       "title": "Dalbavancin News",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/infectious-mononucleosis/",
-      "title": "mono (infectious mononucleosis) News",
-      "count": 41
+      "title": "glandular fever (infectious mononucleosis) News",
+      "count": 42
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
@@ -1005,12 +1000,12 @@
     {
       "url": "/news/daptomycin/",
       "title": "Daptomycin News",
-      "count": 13
+      "count": 21
     },
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 12
+      "count": 20
     },
     {
       "url": "/news/osteoarthritis/",
@@ -1630,12 +1625,12 @@
     {
       "url": "/news/filgrastim/",
       "title": "Filgrastim News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/c1-inhibitor-deficiency/",
       "title": "hereditary angioedema (c1 inhibitor deficiency) News",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/formoterol/": [
@@ -1693,12 +1688,12 @@
     {
       "url": "/news/fremanezumab/",
       "title": "Fremanezumab News",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/migraine/",
       "title": "migraña (migraine) News",
-      "count": 16
+      "count": 18
     }
   ],
   "/drugs/fulvestrant/": [
@@ -1821,16 +1816,16 @@
     {
       "url": "/news/granisetron/",
       "title": "Granisetron News",
-      "count": 39
-    },
-    {
-      "url": "/news/tourette-syndrome/",
-      "title": "Tourette's (tourette syndrome) News",
-      "count": 11
+      "count": 40
     },
     {
       "url": "/news/angioedema/",
       "title": "angioedema News",
+      "count": 12
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Tourette's (tourette syndrome) News",
       "count": 11
     },
     {
@@ -2220,12 +2215,12 @@
     {
       "url": "/news/lanadelumab/",
       "title": "Lanadelumab News",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/pancreatitis/",
       "title": "pancreatitis News",
-      "count": 13
+      "count": 12
     },
     {
       "url": "/news/immune-mediated-necrotizing-myopathy/",
@@ -2556,12 +2551,12 @@
     {
       "url": "/news/meropenem/",
       "title": "Meropenem News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/gonococcal-urethritis/",
       "title": "gonorrhoea (gonococcal urethritis) News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/laryngitis/",
@@ -2774,12 +2769,12 @@
     {
       "url": "/news/nitisinone/",
       "title": "Nitisinone News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/c1-inhibitor-deficiency/",
       "title": "hereditary angioedema (c1 inhibitor deficiency) News",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/obinutuzumab/": [
@@ -3562,19 +3557,19 @@
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 12
+      "count": 20
     }
   ],
   "/drugs/rivastigmine/": [
     {
       "url": "/news/rivastigmine/",
       "title": "Rivastigmine News",
-      "count": 35
+      "count": 38
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 35
+      "count": 38
     }
   ],
   "/drugs/roflumilast/": [
@@ -3935,13 +3930,13 @@
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "high blood pressure (hypertension) News",
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "brain haemorrhage (intracerebral hemorrhage) News",
       "count": 50
     },
     {
-      "url": "/news/intracerebral-hemorrhage/",
-      "title": "brain haemorrhage (intracerebral hemorrhage) News",
+      "url": "/news/hypertension/",
+      "title": "high blood pressure (hypertension) News",
       "count": 50
     },
     {

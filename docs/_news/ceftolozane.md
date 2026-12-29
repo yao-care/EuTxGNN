@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ceftolozane. 10 predicted indications."
 permalink: /news/ceftolozane/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-29
 ---
 
 # Ceftolozane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Ceftolozane?">
-<strong>Ceftolozane</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Ceftolozane</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Ceftolozane with the latest 
 <p><a href="{{ '/drugs/ceftolozane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Gastro, gonorrhoea and the bugs that made NSW sick in 2026](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHlmOVczRW5mQjRKNERnazJSZWRWUW5YZk0tbFhQbExsS0QtT3h4Qnl3N3FXend3bEhfZkdvc1JjMjZCYjJGTWhGR0h3RUkxcGFuQWQtNUpoeFFXVDAyV0EyUEJUUktGVUZyZnA3OWxGeXY2VEpDODYtM01WLTNGaDc1SkQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">gonorrhoea</span>
+
+<span class="news-basis">Link: “gonorrhoea” → predicted indication “gonococcal urethritis” (L5)</span>
+
+Source: [HMRI](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHlmOVczRW5mQjRKNERnazJSZWRWUW5YZk0tbFhQbExsS0QtT3h4Qnl3N3FXend3bEhfZkdvc1JjMjZCYjJGTWhGR0h3RUkxcGFuQWQtNUpoeFFXVDAyV0EyUEJUUktGVUZyZnA3OWxGeXY2VEpDODYtM01WLTNGaDc1SkQ?oc=5)
+
+---
 
 ### [England records five more ceftriaxone-resistant gonorrhoea cases in latest update - London Daily News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2NyNUFwbHJyOS03cnRkdXAzYWQtcEhpdURjSXNiWVM5VWM0T3ZYNE56Q2lfVkdNX3N1Tm9sTVhFZHd4ZHNkU0VEV1JZS1dIVUd5aFhaMlRpQTI2b2F0Q2xRVWZQYUN6al91YkFlWXR6eGp6U08xX2JSX2xibWpERzNXOTJJZ2Faek1fM3dKQ0RJZzcybnBseW01ZVB5bTRnTzRxazktOEVZcy1RQWVmcQ?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "mono (infectious mononucleosis) News"
+title: "glandular fever (infectious mononucleosis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about mono (infectious mononucleosis). 41 articles, 1 related drugs."
+description: "Health news about glandular fever (infectious mononucleosis). 42 articles, 1 related drugs."
 permalink: /news/infectious-mononucleosis/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
-# mono (infectious mononucleosis) News
+# glandular fever (infectious mononucleosis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about mono (infectious mononucleosis)?">
-<strong>mono (infectious mononucleosis)</strong> currently has <strong>41 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about glandular fever (infectious mononucleosis)?">
+<strong>glandular fever (infectious mononucleosis)</strong> currently has <strong>42 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “mono” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “glandular fever” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “mono” and lists the 
 </ul>
 </div>
 
-## Related News (41)
+## Related News (42)
+
+### [More Than a Kiss: The Hidden Risk Behind Glandular Fever - POLITIS - To the point](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdW5XSWFoSEtBbE5hTXoxUDBRSC15Q0xQZ0hwU0pPQTdZcFVleFJKbkVhbVN5eVI3cmlFWGZoUzdORGhVTEZjeElFV0Z2VFFLd2syWGt6d2ZFMkZwSFBCcVd2U0NMeC02b0xuaTAwRFMtWGRJWWVVdEN2XzFLT2xfRWx1Rm1BRm1oNUdsZ2Zrb1ZCS0FhaVRKV2Nn?oc=5)
+
+2026-12-27
+
+Source: [POLITIS - To the point](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdW5XSWFoSEtBbE5hTXoxUDBRSC15Q0xQZ0hwU0pPQTdZcFVleFJKbkVhbVN5eVI3cmlFWGZoUzdORGhVTEZjeElFV0Z2VFFLd2syWGt6d2ZFMkZwSFBCcVd2U0NMeC02b0xuaTAwRFMtWGRJWWVVdEN2XzFLT2xfRWx1Rm1BRm1oNUdsZ2Zrb1ZCS0FhaVRKV2Nn?oc=5)
+
+---
 
 ### [Carnaval de Brasil se enfrenta a la amenaza de la viruela del simio y el poco acceso a las vacunas - Bloomberg Línea](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNXJWVTdWbGJ2dkItaU0yVVZXS2x4UThlNi1xRUF2OFBEOHpMQjJUdUdlZDZ4ZUppalNEZjYwS2dnQ2VKclFPeW94cU9ZQkMtbDFrNlBPNUhKVy1jTlc2Q1FjNWd3R2VRUEduR3VkSHVDaXE3UlQ5WXRyeFYwelFGLTJzeGtIaGUyNXFoeEltVlVud0hQd19wWm8tcURYRFI2WGN5d0RmQmxDQy1QRWZzdUs0WDRCS1pGY0hoMDVxQVk5YjhDZFpZTkFYdy12Qlo1SG9GbWIwRXNkTW9CcnNSbFUxWEpzUdIB-gFBVV95cUxPQ3UtMlFUN0tneVJoemZMcDMybVFjdEpsaGpqcWI3a3c2ZS04X1NRQmtBWTdaZENPLTFPX0RVS25DNjc1Y045aldhMVJibkhzTktRRVFNMjl6M3hZSV82aWtMSWJTdDRrVk1zN1hub2lHcl8tN2hLWXNBV25remVVLU53SEh1b1ItNVNMU3J5YXNaSk5EbkRDbU5JUmp3MTBGWmpXUTJ0MGk2NnBxcXZHM25QRkNPdUNmOXpGQTY1dHJYMXNpZmQtQkhUM2lGZ2ZERlNsU09kMkxXb1RTem1ZY1RfR0J0bHZPclQzVWtzYkpHUmZ3MkIzNEJR?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Lanadelumab. 9 predicted indications."
 permalink: /news/lanadelumab/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Lanadelumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Lanadelumab?">
-<strong>Lanadelumab</strong> currently has <strong>16 news articles</strong>, with 9 predicted indications.
+<strong>Lanadelumab</strong> currently has <strong>15 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Lanadelumab with the latest 
 <p><a href="{{ '/drugs/lanadelumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (15)
 
 ### ['Healthy' dad had stomach pain - 17 days later he was dead - The Mirror](https://news.google.com/rss/articles/CBMifkFVX3lxTFBvdWNreklLM3BfWjVhTThnSWZ4dGVzUUVHT2c1bTl4SnZ0Y21rR3EwZWJlM1dJRjhHbVFEaFJHQ0thM3lRMFpmbVB6c0l5c2UxekN2SDRkZlhfLUtmc0JwM1VGbGpCVnoyZ05ySEt6VHh1OERHT19Ed1Q3M0pjUdIBgwFBVV95cUxPY3pfVXdnek50NVdsRFZ3OGJqRmstZ0pTR0MyZFRQUG13WW1POUJieEV0NjgyREg5V2pzczNRbzlRblc1UlY4NVR6Rk9NYmR0b0kzTUdWc21uYXR1YjlkelB3cXJUUFlyZVNfN2psS2ZIdVJzV3paWW5UcFBZRG9uWWlUOA?oc=5)
 
@@ -190,16 +190,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxPdmItRE
 <span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivgFBVV95cUxPTFE3bW5CRXdLbUVQeG5RRjROeklqTHhZWHN1T25jQm5zTnM3c3NIQlFSUE95OHk0NmZFTVRFbzlpcWd4aktWUWRydktZQ0ctQ2hkQWJuTTNKRVdnUzNGNjhrc2U2aEVRQmZhOXIyMl9OenA5RHFpTGFXZUtnSE9Mb2NObVVjd3JEN0pBNUFqSnA4UnZQYmZKY1BrSnVwMGJ6SWZSdHR4aFJ4NHFDYnp6bFFkRWZzeGtXUTNMZHpR?oc=5)
-
----
-
-### ['My dad died after stomach pains - I want to warn others about pancreatitis'](https://news.google.com/rss/articles/CBMiXkFVX3lxTE81ZVEzWmFnQXdZam9VM3Fza0lOMm95NlBBZ3o4QWpVd1J3bHI1US1QUVE2YWlfbFg3a003MmIyQVVZU1hzLW03c2c0YldBQ0tpUVRMZENTdGJoRTdRbFE?oc=5)
-
-2026-11-29 <span class="news-indication-tag">pancreatitis</span>
-
-<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE81ZVEzWmFnQXdZam9VM3Fza0lOMm95NlBBZ3o4QWpVd1J3bHI1US1QUVE2YWlfbFg3a003MmIyQVVZU1hzLW03c2c0YldBQ0tpUVRMZENTdGJoRTdRbFE?oc=5)
 
 ---
 

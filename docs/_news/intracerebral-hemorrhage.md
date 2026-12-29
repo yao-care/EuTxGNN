@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about brain haemorrhage (intracerebral hemorrhage). 50 articles, 2 related drugs."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # brain haemorrhage (intracerebral hemorrhage) News
@@ -46,6 +46,14 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMizAFBVV95cU
 2026-12-26
 
 Source: [Ahmedabad Mirror](https://news.google.com/rss/articles/CBMixwFBVV95cUxNLTVSUXc5Z3hkeGpZV2pZaE5FS0NPWlBsYVlyMTdPc0t4RmZkRkhsX0dINl9qODYxT3Y5S2tjZVFxaXRFSk5MYVFXZ2lEeXU0andaNWlUUGljaUlQZDc2OWlGTVZPTjFxenJJbW42aFY4VnRZNFlsaGVnVXA5VGFSaTg3MkxsZWVOaFY4UzZwLXo3V2VvQk1fTkZvVmpWVGp2eVBxYzFCNUNheGJLeTgtUmI4dVZFY1ktX1hRMzMzckp2UmduSzFJ?oc=5)
+
+---
+
+### [Eliquis Brain Bleed Caused Husband’s Death, Lawsuit Says - Top Class Actions](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVUsyM19TTUxuNFFEN2hjMWpfUkdwMjBkWFU4X29LdDJpV0pRTl9jU29SamxaSkFieDNQMlFxYzhMNHdYekZMNlVfaFJLNlNDTXc4Q3Y1WV9kM25FTjZoMXFvcTc0R0hoWkRMZlBCcVduSnMwV2l1Z3pTekU3MTRmLUpCa1FrT2YtSjFadE5yZ3RvZ093R1FpeFNZT0hBVnR6TE1xdGc1ZWp3dDc3LTFUTS1lOWdBcWc?oc=5)
+
+2026-12-26
+
+Source: [Top Class Actions](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVUsyM19TTUxuNFFEN2hjMWpfUkdwMjBkWFU4X29LdDJpV0pRTl9jU29SamxaSkFieDNQMlFxYzhMNHdYekZMNlVfaFJLNlNDTXc4Q3Y1WV9kM25FTjZoMXFvcTc0R0hoWkRMZlBCcVduSnMwV2l1Z3pTekU3MTRmLUpCa1FrT2YtSjFadE5yZ3RvZ093R1FpeFNZT0hBVnR6TE1xdGc1ZWp3dDc3LTFUTS1lOWdBcWc?oc=5)
 
 ---
 
@@ -436,14 +444,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc1FMLWRZa3
 2026-12-01
 
 Source: [NeuroNews International](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb0tXeFBxS0IzSDdILXZLaFpmZ2lYc0RXV0tPWkZoekFWY09iREV2czIwd01qMG10SmJFQVQzN2dsODMwQ3pSZ2MwVmg5WUNUZThBYjRkNHE0YjVxVTlUZ1hnRG9rcU11bjh2bFM2UEJtQ3NPdzJrUy1XS09LWE5aRU4tN0oyVFFFdEJkT2U0N1pCSUlablBBekJseGptMll1ekFkQmREWlFJZWpfT3lUeGxqbmh6aFlj?oc=5)
-
----
-
-### [Daily Compression Stocking Duration Linked to Reduced Clot Risk After Brain Bleed](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNGNfRzZQQ0ZfR0JzdEdKa1BYV0N5RUVwUFMxRkxTWk5lVXhIcEFtdTM1VlRLUFdqVURsS0E1QzduWWlCaHRCb0h6dW9iTGUtSlY3OE1MTDQ3a1ZKc1ZpcVlsSmxIbmRYOXNvRERLdy1YTld5b1k4NlkxeGtMa2RxX0pCT0RyUjN0ZjBZRVBRdGpkVFlLR3lHRVA2cE5hbXZvMEtYY3JzLWtoZw?oc=5)
-
-2026-11-30
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNGNfRzZQQ0ZfR0JzdEdKa1BYV0N5RUVwUFMxRkxTWk5lVXhIcEFtdTM1VlRLUFdqVURsS0E1QzduWWlCaHRCb0h6dW9iTGUtSlY3OE1MTDQ3a1ZKc1ZpcVlsSmxIbmRYOXNvRERLdy1YTld5b1k4NlkxeGtMa2RxX0pCT0RyUjN0ZjBZRVBRdGpkVFlLR3lHRVA2cE5hbXZvMEtYY3JzLWtoZw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Amlodipine News
@@ -35,13 +35,23 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <li>Braddock syndrome</li>
 <li>MRI defined brain infarct</li>
 <li>ABri amyloidosis</li>
-<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 brain bleed</span></li>
+<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 brain haemorrhage</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [NHS blood pressure medicine alert issued to anyone on amlodipine and ramipril](https://news.google.com/rss/articles/CBMihgFBVV95cUxPeUhzcWs5SmRxeXhXX3hmSHN3a1VycDVSU20xWWVNRVh2eGpuajVZRXNxLTVXTHFJWGdBX2tWUE9RYkZqck42VURzY0QyWEpSbTBXbnBVWXpOOXVmbVh0NGQ3TlBkbjV2YUNuZXp3Qm5pdy1mdXBHQ1NDSzV0LUxIbWlrVEstdw?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Amlodipine</span>
+
+<span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMihgFBVV95cUxPeUhzcWs5SmRxeXhXX3hmSHN3a1VycDVSU20xWWVNRVh2eGpuajVZRXNxLTVXTHFJWGdBX2tWUE9RYkZqck42VURzY0QyWEpSbTBXbnBVWXpOOXVmbVh0NGQ3TlBkbjV2YUNuZXp3Qm5pdy1mdXBHQ1NDSzV0LUxIbWlrVEstdw?oc=5)
+
+---
 
 ### [NHS blood pressure medicine alert issued to anyone on amlodipine and ramipril - Daily Express](https://news.google.com/rss/articles/CBMioAFBVV95cUxNOTZ3V21ncFE3cHlRa19xVWpfeVFrSjVGbzFITDBBaFNrTG9KdVVzbElmdEtIOXJqY0o0OEZjR1V1U0dKbEh2Y0N4RDlaTnRzdGMydE94S3lIdjcxOTRJMzBhN29oRVhfU1FhWVJlZVhHeFN2WGtQQ09ka0VVUkRfQXZ6Nk5vNHBXQU5jQzJnU21tSzQxT3Q3WVhFZGF6b3hr0gGmAUFVX3lxTE9idDR0UjlsU1dUUGJPRUNUUzFOa3pvZjdiTEtzb0RXVjJ5Z21Qb0pvSVJMYWRyQ0FCRlNwcWRmZVJPSWxHZGdWem9hZGp1QUZEMHZVZU5nWFpSYlFfWnRVSm5EWm1Dc1lvMG9hSHRXTTFXVUo0T056WGFEa05Sclk2dGdqbkJ5VGRWNEN0bzdraXZGd1dJYjdSUVFKY1l2SXF0Rk5GaUE?oc=5)
 
@@ -90,6 +100,16 @@ Source: [Ahmedabad Mirror](https://news.google.com/rss/articles/CBMixwFBVV95cUxN
 <span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
 
 Source: [Wales Online](https://news.google.com/rss/articles/CBMiigFBVV95cUxOTUYxTFI2eVRmQXQza0FZUUFUR3JENDFnM2NDejFnNDI0OWR5Ri1sR1Vrem5tR0pOdzByWXpCd25TRHpqZkdNNTk2ZkRuNHI0dEFiRWh4d0hkNDZZUTc0XzZ6eFhIeHo2U1BDVG16Q0djY1daeWVnRWdyaDk5UzdVTEIwc1Z4RnZad0HSAY8BQVVfeXFMT3FsX3pwOHlaV3g5WGh5S2RIc3VvQnluczlHVUpUOVlNOWJUbUMtb1RaREpaOVkzSGpfb3ZmMW5hYTIzeWFDME10YkdUbXBOMG9nX3NBektKdHhtb1dUSHVfSUhBWUVLSzRiRkZ1czlHZHljdUFqNDU3S2RLV0tCT3UyRnZSdjVNdU8xU08ydzQ?oc=5)
+
+---
+
+### [Eliquis Brain Bleed Caused Husband’s Death, Lawsuit Says - Top Class Actions](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVUsyM19TTUxuNFFEN2hjMWpfUkdwMjBkWFU4X29LdDJpV0pRTl9jU29SamxaSkFieDNQMlFxYzhMNHdYekZMNlVfaFJLNlNDTXc4Q3Y1WV9kM25FTjZoMXFvcTc0R0hoWkRMZlBCcVduSnMwV2l1Z3pTekU3MTRmLUpCa1FrT2YtSjFadE5yZ3RvZ093R1FpeFNZT0hBVnR6TE1xdGc1ZWp3dDc3LTFUTS1lOWdBcWc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Top Class Actions](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVUsyM19TTUxuNFFEN2hjMWpfUkdwMjBkWFU4X29LdDJpV0pRTl9jU29SamxaSkFieDNQMlFxYzhMNHdYekZMNlVfaFJLNlNDTXc4Q3Y1WV9kM25FTjZoMXFvcTc0R0hoWkRMZlBCcVduSnMwV2l1Z3pTekU3MTRmLUpCa1FrT2YtSjFadE5yZ3RvZ093R1FpeFNZT0hBVnR6TE1xdGc1ZWp3dDc3LTFUTS1lOWdBcWc?oc=5)
 
 ---
 
@@ -534,26 +554,6 @@ Source: [Moneycontrol.com](https://news.google.com/rss/articles/CBMipAJBVV95cUxN
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [La République des Pyrénées](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNT3FlZFFGdS1Ld3FfVFNNd25FSTY5MGRLU25SMFBUMVdfNnNqU0JvMS1lSEtyal9uX3ZNeGpzbG9TQkVzWUxaLWY3aGZod2lLRGZ5TzVjR19rcUxlZmc2N3lVNUR5dUU1QTBtRTJPWmcwel9oaHU3LVFWWDdyd3pPc3pteG5XV0Nad2g0X2NRU29BY1lDeHZjVXJfMWFrSUVHS3d0YllfOVk3MDk1ekhPdFRpLVFjSEpoM2VsLTNicHVYejZmaEJGNm15eVJ5cW1sUV9pTWNjWTA5WjJPWmJNbDVFZ1J4SzdfZ0hhSlNyX3dVX2F5c25TTVZCVEI3dw?oc=5)
-
----
-
-### [Springfield man accused of stomping on victim, causing brain bleed, broken nose - Alaska's News Source](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaHJJZWJ2V3JsTUdod2M1bFVVRjV6UkVBY2xya3ZFZlNNSl9KVEVQaWw0S19EOGQ3RWpMX2NmYmd3UFR5YzU0WklSVWFNZHJvbVowTG8xbi1jMjRuZ3ZMOEp1ZVZLQW5KS2Z1RDZZN3otRWltSF9MVEtRWEZiOFk3dWpLV2d6bDRjVEVCaTdtd3pTQkhjUWZVSWdkV2JYS3Mtel9KQ1VpOHBWREp3UlVUWTZDTWp6dXBTdjB3bjFKaUg?oc=5)
-
-2026-12-13 <span class="news-indication-tag">brain bleed</span>
-
-<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [Alaska's News Source](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaHJJZWJ2V3JsTUdod2M1bFVVRjV6UkVBY2xya3ZFZlNNSl9KVEVQaWw0S19EOGQ3RWpMX2NmYmd3UFR5YzU0WklSVWFNZHJvbVowTG8xbi1jMjRuZ3ZMOEp1ZVZLQW5KS2Z1RDZZN3otRWltSF9MVEtRWEZiOFk3dWpLV2d6bDRjVEVCaTdtd3pTQkhjUWZVSWdkV2JYS3Mtel9KQ1VpOHBWREp3UlVUWTZDTWp6dXBTdjB3bjFKaUg?oc=5) · [KLTV.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTkxrekNQTWM2Y1RCMFZIMTZTR18xN29nM2RTRkhWeGVJQldkV1MteVNOdk9zT2JFVFZQVzZUblJlbzhzWl9kZFNSWEhfZUY0LTlhS3BSVERWRFR1RGJjMVVZdnZ1SC14azZvSWw1aGx0RkdvLWhoSlR3NHNlSHJ0QVR2X18xTGJNcVlaNlhSaS1BWDBSTXZId1ZGZU5sTE5LaVBETWc0ejNUZ2RUcC1V?oc=5) · [fox8live.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxNTEUzRTVTYzdfU3Fhd3RMLWdXMzRHMWdTNW03NUJrQ3F3ZndzMS16eTBoMkwtU3pscFJ0MUVIYm50Um9yV0hQc3d0cno3ejlCTVJYMnZ2ZEppNG9fVkZ5bUdzWkhYLU9Sakc2eDFxaVZsWGZnUDFKUV9UVG5PejVPQ3BqSnRzTHBrQjhUMjMtenNDNWpKbDFaVnNMa1QwbmRsRlRnRHNiendQNjBsVUo5dkFSSzU?oc=5) · [KCRG](https://news.google.com/rss/articles/CBMirwFBVV95cUxPV3RhNjlNTWxYRTNNZ3FTbnlfZUtpTXJkSWUzcVkwR0JOdVhWVTdSRTk2M2ItdXNhVHZNVTRLN2htOVZfSVVTUGhZYmFOZTY3cU5DcVA1STlDNnBCOW9iN08yRXo2cE9DYlJ3YTVITUdmVDVyTnZQdlp1M0xicGY0eFM3SFN5Nk1OMGtOcnA4ZGpMSy03UnAyNkYybS1DRG82b0dVdEFfZkx5cEM1MzFV?oc=5) · [WLFI](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdlVvb0pnM1dUNTFUeXVTQk9YN0tJa09hRTdpR3czaGdUMmIzU0dsbFluM2RLWUhlenhyeGd5VUtPWlRWbmVTc0I2UWlPbVM1OVdzajFNMnVmby12RE1qc3ZSaXpJanh5R0JKNm9lT21kV3R3RDUycW1DQWtFSFB1ci1RUllpYXNKZTlMWGxXWEhUX1JFMlk3cTFmX2NSZzEtdE1ENWdNNDBXVWtNUi1B?oc=5) · [KY3](https://news.google.com/rss/articles/CBMirgFBVV95cUxNaG9PVEU3T0ZMdTRNdV95TnZ0UUZMbnljTXk0V2Z3UkZleUQxNUpkUUp4bEw2NlNhcThxTU9PRnZ6RW4tdU9nLUVRUU1GSmgwZndTMG5ILUZjVG5FZURzSlBLcHR3VTc1clhGVG9KNUtWTFRzMVgtQmNzRHRyZW1nT2RMQnJaVlFid3dkZ2h3RzBjODhiZDZJamM1Rk1wMkRLQk9WbDlzR2RhUzRyM1E?oc=5)
-
----
-
-### [Hypertension : 5 idées de recettes festives pour se faire plaisir pendant les fêtes](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNEJzV3ZFSjJhNGt1NnRIZWVFMEkyUjNSQmZLc3k0TXZMSUhKb3BmWDB4eFFXc1VTLUVsWFg0dldneG1Yckx3R1FGTXQtY2tWNDZhRFY2QkxkRnBDSWMwMXF4MmszZlJpa0xKbWFfMDhKeWFsQk9pYzdJeXZKS3JfWFMyQjRmekJHZXZsTFpoaGg2T29FQWFubl9vUk43enJSZlFkRHB4ZkZlU21jQ0N6cm1wY0JicE1NZ2dj?oc=5)
-
-2026-12-13 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [CNews](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNEJzV3ZFSjJhNGt1NnRIZWVFMEkyUjNSQmZLc3k0TXZMSUhKb3BmWDB4eFFXc1VTLUVsWFg0dldneG1Yckx3R1FGTXQtY2tWNDZhRFY2QkxkRnBDSWMwMXF4MmszZlJpa0xKbWFfMDhKeWFsQk9pYzdJeXZKS3JfWFMyQjRmekJHZXZsTFpoaGg2T29FQWFubl9vUk43enJSZlFkRHB4ZkZlU21jQ0N6cm1wY0JicE1NZ2dj?oc=5)
 
 ---
 

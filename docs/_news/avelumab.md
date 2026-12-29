@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Avelumab. 9 predicted indications."
 permalink: /news/avelumab/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-29
 ---
 
 # Avelumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Avelumab?">
-<strong>Avelumab</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Avelumab</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Avelumab with the latest hea
 <li>middle ear neuroendocrine tumor</li>
 <li>malignant cutaneous granular cell skin tumor</li>
 <li>ectomesenchymoma</li>
-<li class="indication-matched">adenosine deaminase deficiency<span class="indication-tag">📰 bubble boy disease</span></li>
+<li>adenosine deaminase deficiency</li>
 <li>reticular dysgenesis</li>
 <li>Immunoerythromyeloid hypoplasia</li>
 <li>non-severe combined immunodeficiency</li>
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Avelumab with the latest hea
 <p><a href="{{ '/drugs/avelumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (1)
 
 ### [Airway-Threatening Multifocal Kaposi Sarcoma of the Tonsil, Epiglottis, and Supraglottis as the First Presentation of Undiagnosed HIV Infection: A Case Report](https://news.google.com/rss/articles/CBMinwJBVV95cUxQeW16dmJIMzBzME9obTl6WVNaVFBFWTkzemNZYjh1YjdPRDZNX3FzSTdVYWpQUWwxX1kxdFppUmVnbDV0MThDZjljVnk3bU1WdFNaMms1ampsUG13SjVzY0E5X0RINW1nVXlSUWM2Wm5JVmZEYWprdjlxdnhEdWs2dGYybmZOY3hGZlJ6dDd5RUx4VTdmdjlCMklzczlGNEEtUDgtNkRRRHkzNlpaNnhJQnphckRCdTBuNHZFeFk2T21acnRibUlvUTE3WUFJVF96X04tZm50NXEyWTlscTZyR0tHdi14czdSeUt2b09qSlRISUE0MklpWEg3aGJlcXl4TmNxR3U1QXVWMUJBaGRucmtqTWVCb3NaaFNsMG1zOA?oc=5)
 
@@ -50,16 +50,6 @@ This page combines the AI-predicted indications for Avelumab with the latest hea
 <span class="news-basis">Link: “Kaposi sarcoma” → predicted indication “human herpesvirus 8-related tumor” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQeW16dmJIMzBzME9obTl6WVNaVFBFWTkzemNZYjh1YjdPRDZNX3FzSTdVYWpQUWwxX1kxdFppUmVnbDV0MThDZjljVnk3bU1WdFNaMms1ampsUG13SjVzY0E5X0RINW1nVXlSUWM2Wm5JVmZEYWprdjlxdnhEdWs2dGYybmZOY3hGZlJ6dDd5RUx4VTdmdjlCMklzczlGNEEtUDgtNkRRRHkzNlpaNnhJQnphckRCdTBuNHZFeFk2T21acnRibUlvUTE3WUFJVF96X04tZm50NXEyWTlscTZyR0tHdi14czdSeUt2b09qSlRISUE0MklpWEg3aGJlcXl4TmNxR3U1QXVWMUJBaGRucmtqTWVCb3NaaFNsMG1zOA?oc=5)
-
----
-
-### [Bubble Boy Disease Gene Therapy: DNA Insulators Shield Nearby Genes, Insertion Direction Adds Risk - Tech Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYVR2T2tWRldRSVBiM3pUbnRIMzIxb094aTNaN2hXV2VZQ2piNlRSakM2cmlXd2NOUWc3SVZod05RQ054UVgycy1BTG42cWhXYnJpS08wbzVDQ3prWkpfa1BXcm1CTTl3blNyMU92aElsSkgxSmRBWUZPbkRoMmhpSFJqWHpUR0U1bThiWVRsbWp5cmRxZ1BzSEhoVFNXckxYTEZwU1Q1b29CVDVMSXViSGpEU3gwMUJzMTVGZ21obW43VG5pUzVJc21RdUVtcTdLY1gxWTdUN040dnVnTC1YdjhRUWRQUQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">bubble boy disease</span>
-
-<span class="news-basis">Link: “bubble boy disease” → predicted indication “adenosine deaminase deficiency” (L5)</span>
-
-Source: [Tech Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYVR2T2tWRldRSVBiM3pUbnRIMzIxb094aTNaN2hXV2VZQ2piNlRSakM2cmlXd2NOUWc3SVZod05RQ054UVgycy1BTG42cWhXYnJpS08wbzVDQ3prWkpfa1BXcm1CTTl3blNyMU92aElsSkgxSmRBWUZPbkRoMmhpSFJqWHpUR0U1bThiWVRsbWp5cmRxZ1BzSEhoVFNXckxYTEZwU1Q1b29CVDVMSXViSGpEU3gwMUJzMTVGZ21obW43VG5pUzVJc21RdUVtcTdLY1gxWTdUN040dnVnTC1YdjhRUWRQUQ?oc=5)
 
 ---
 

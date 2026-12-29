@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Caplacizumab. 9 predicted indications."
 permalink: /news/caplacizumab/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Caplacizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Caplacizumab?">
-<strong>Caplacizumab</strong> currently has <strong>22 news articles</strong>, with 9 predicted indications.
+<strong>Caplacizumab</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ This page combines the AI-predicted indications for Caplacizumab with the latest
 <p><a href="{{ '/drugs/caplacizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (28)
+
+### [Two Treatment Centers, One Country: The Long Journey to Hemophilia Treatment in Cambodia - CamboJA News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEYxbTdPYnhrd2NvcnM0dF80S0R5RXh4RHNuc2JHZm9rbG43NGYwdUdhcUtLWkVvdGliSXZsUEJiRFU3MnpEbDNlVmNvQVJ0MjRXc3g5SzRzTFhpeXp6bFNaUGRLUTFmUThNZWx0T2dqNDE1MnVDaEpNcjcyVDViNVg2ZExlTE93Q3puc2RvMWhXWFVCR2F5VHhkdllCeUNkcWVfdVI4QkdkU2k3RXR3RQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hemophilia</span>
+
+<span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
+
+Source: [CamboJA News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEYxbTdPYnhrd2NvcnM0dF80S0R5RXh4RHNuc2JHZm9rbG43NGYwdUdhcUtLWkVvdGliSXZsUEJiRFU3MnpEbDNlVmNvQVJ0MjRXc3g5SzRzTFhpeXp6bFNaUGRLUTFmUThNZWx0T2dqNDE1MnVDaEpNcjcyVDViNVg2ZExlTE93Q3puc2RvMWhXWFVCR2F5VHhkdllCeUNkcWVfdVI4QkdkU2k3RXR3RQ?oc=5)
+
+---
+
+### [Karnataka Hemophilia Society Releases 2027 Calendar in Bengaluru](https://news.google.com/rss/articles/CBMigwFBVV95cUxOTjFmT1JDbDBKUm80b1lfZW9MaXhNR200aDItNlBEckR3YXdMaTlzX1FMS2FaYi01QngyTFBBQWp1WUh3TGZhSFVKUVpKZW9uRVBBZW01SFFlSDZKRDlrcllPS3Z5LXBiMHktYkNLWURlSEhNX0dicUJaaU5ZWG83TFU4QQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hemophilia</span>
+
+<span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
+
+Source: [PanAsiaBiz](https://news.google.com/rss/articles/CBMigwFBVV95cUxOTjFmT1JDbDBKUm80b1lfZW9MaXhNR200aDItNlBEckR3YXdMaTlzX1FMS2FaYi01QngyTFBBQWp1WUh3TGZhSFVKUVpKZW9uRVBBZW01SFFlSDZKRDlrcllPS3Z5LXBiMHktYkNLWURlSEhNX0dicUJaaU5ZWG83TFU4QQ?oc=5)
+
+---
+
+### [Hemophilia Patients in Afghanistan Report Shortages of Clotting Factors](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UdTJXenN5X3hsZ2tLalJlc3RQeWRLek1wdWJEWlczVzZVTWFlcmJlcnZ5azduczR4dWhCQzNlN21hYk9fNFlSWFpDYm9XYWs?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hemophilia</span>
+
+<span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
+
+Source: [TOLOnews](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UdTJXenN5X3hsZ2tLalJlc3RQeWRLek1wdWJEWlczVzZVTWFlcmJlcnZ5azduczR4dWhCQzNlN21hYk9fNFlSWFpDYm9XYWs?oc=5)
+
+---
+
+### [Things I’ve learned from the ‘chronic illness tax’ - Hemophilia News Today](https://news.google.com/rss/articles/CBMie0FVX3lxTE9XNVRWRGlDUzNmckJFRXJkb1kwTUdsc2l3N29rMDFoLWdEZUd3UkJ6dk0wVHRteEtJcS1BQ3FrZ3VZdjhoWW9KYjNuaEEzNFluUm51VlhWVjREb0h4aTVmVGUyb0hMQS1CQ1I2MHRiX2xFWldyV21udHdvUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hemophilia</span>
+
+<span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
+
+Source: [Hemophilia News Today](https://news.google.com/rss/articles/CBMie0FVX3lxTE9XNVRWRGlDUzNmckJFRXJkb1kwTUdsc2l3N29rMDFoLWdEZUd3UkJ6dk0wVHRteEtJcS1BQ3FrZ3VZdjhoWW9KYjNuaEEzNFluUm51VlhWVjREb0h4aTVmVGUyb0hMQS1CQ1I2MHRiX2xFWldyV21udHdvUQ?oc=5)
+
+---
+
+### [Metagenomi to Host Virtual R&D Day Event Highlighting MGX-001: an Investigational, One-Time Genome Editing Treatment for Hemophilia A Advancing into the Clinic - The Manila Times](https://news.google.com/rss/articles/CBMizwJBVV95cUxNa1NDOEd5YldJdUJJVTlkM0haTHhhZWFIYmZkc25GazlsMmVxSzRiY1Y3c1VmT2NiX3pEdEFmdVhSUk9sd2NFSFFxS3k5OU83QVhIWjQ5bjV2RXZNdzBvQms1RE1kQ3pNbDJROEtmMFVrYnU4a01oRjVQTnNqLUZqaWZENG10YTdrOG9tV0ZpdFBXZ3RscHREaTdGbzI4NGxialltTHJScnhZd1l4ZzNUTU9MSXNveGtaamM0aHR3cUZJdTVuUkpqaUt0VDE2bTlPMWhnZ1huRlR4d21RTjJQUU4zUlFaNVdpMnEtYm1ka2wzSkhRTXY1UE5MTFpVQ1BHZ3ZPamdRTFlWaEM2TVA2WGlXTGJHZ1VvbEJnSWMwN2lVNjNsOVhfY3BRdFJ2eGlkeXh5NGxNU0dLbTk5cXk3b3RWdVF5a05hNk1GZ2U4VdIB1AJBVV95cUxPUlRHU182TTJFTTJtcVlVVjY3UXJDUUdzd1FmTnk4VTJtMVM3bm54Znh2ZFFhTkl6MVRPSVU4Z0ZfbVlHOW5nVW5tUFNaNmwzN2RQUTdYTmI5UWlJNWpNYzZmTTFSRnZGZUFGSnJyUlNTMjNiVTRDeURUX2FTd20wdWRQY25TVDJaOVFnN2d2ZnowVGRzY3N0SDJTTEExRGtKSTh4Z2Y2ZS1fcmNPT0hRcXVlM0dmZ2MtUGVfRTFaZ0VyaXFXajNYVkR3MmFjbmVQWVVqWVZQVm93bUFheXdqS2w4MEFjOFpLWVk2cFRncERRXzZkc2lISF9xZVFKYjFLdzRUTk1ua0JDMzc5SE1NZDgzV3Uzd1E4dVlwcWtrb0h3bEFQRTJBV0RKS3pZLUw5MHoxU1Z0U2gtSEJkal95RGxDUjNUVXdGQWhlN2VNN1Exb1lZ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hemophilia</span>
+
+<span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMizwJBVV95cUxNa1NDOEd5YldJdUJJVTlkM0haTHhhZWFIYmZkc25GazlsMmVxSzRiY1Y3c1VmT2NiX3pEdEFmdVhSUk9sd2NFSFFxS3k5OU83QVhIWjQ5bjV2RXZNdzBvQms1RE1kQ3pNbDJROEtmMFVrYnU4a01oRjVQTnNqLUZqaWZENG10YTdrOG9tV0ZpdFBXZ3RscHREaTdGbzI4NGxialltTHJScnhZd1l4ZzNUTU9MSXNveGtaamM0aHR3cUZJdTVuUkpqaUt0VDE2bTlPMWhnZ1huRlR4d21RTjJQUU4zUlFaNVdpMnEtYm1ka2wzSkhRTXY1UE5MTFpVQ1BHZ3ZPamdRTFlWaEM2TVA2WGlXTGJHZ1VvbEJnSWMwN2lVNjNsOVhfY3BRdFJ2eGlkeXh5NGxNU0dLbTk5cXk3b3RWdVF5a05hNk1GZ2U4VdIB1AJBVV95cUxPUlRHU182TTJFTTJtcVlVVjY3UXJDUUdzd1FmTnk4VTJtMVM3bm54Znh2ZFFhTkl6MVRPSVU4Z0ZfbVlHOW5nVW5tUFNaNmwzN2RQUTdYTmI5UWlJNWpNYzZmTTFSRnZGZUFGSnJyUlNTMjNiVTRDeURUX2FTd20wdWRQY25TVDJaOVFnN2d2ZnowVGRzY3N0SDJTTEExRGtKSTh4Z2Y2ZS1fcmNPT0hRcXVlM0dmZ2MtUGVfRTFaZ0VyaXFXajNYVkR3MmFjbmVQWVVqWVZQVm93bUFheXdqS2w4MEFjOFpLWVk2cFRncERRXzZkc2lISF9xZVFKYjFLdzRUTk1ua0JDMzc5SE1NZDgzV3Uzd1E4dVlwcWtrb0h3bEFQRTJBV0RKS3pZLUw5MHoxU1Z0U2gtSEJkal95RGxDUjNUVXdGQWhlN2VNN1Exb1lZ?oc=5)
+
+---
 
 ### [FDA Expands Caplacizumab Use in aTTP Without Plasma Exchange - Pharmacy Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRmNFOWcySVRnSHNacDdNMUpmbXphVEZ5ZmhPdHpMUmd6aVNMVWtMRjZVN1ZCOVhPQmJ0X1YzS243TWw1TEJsMmdnWlVLcXc1QnA3TXllcnFuWWUtejZ2bmNGNVdYOUI3U2NBcW5BU3kyNEY2cUY5TVY0ZFZTN0pUQ1dpTnlUNVBDbXBkaGdIcG9iSzVGUEJ5anB1NA?oc=5)
 
@@ -50,6 +100,16 @@ This page combines the AI-predicted indications for Caplacizumab with the latest
 <span class="news-basis">Link: “caplacizumab” → the news mentions this drug</span>
 
 Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRmNFOWcySVRnSHNacDdNMUpmbXphVEZ5ZmhPdHpMUmd6aVNMVWtMRjZVN1ZCOVhPQmJ0X1YzS243TWw1TEJsMmdnWlVLcXc1QnA3TXllcnFuWWUtejZ2bmNGNVdYOUI3U2NBcW5BU3kyNEY2cUY5TVY0ZFZTN0pUQ1dpTnlUNVBDbXBkaGdIcG9iSzVGUEJ5anB1NA?oc=5)
+
+---
+
+### [Hemophilia A genetic testing may help assess bleeding risk in females - Hemophilia News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxPeURTM3lkOHNPUVdDQURCeXdtNGxVMnNWTEk2NWt2MVJRcUJrNWZPY0txUVJJc1JSOGQ2MFhQSjUyTHI3VjRLVTdVXzdfVUNQN0RqeVFzV0JxakVubkNTT3Vjc1E2RXF4UzQwQmxKQWh6Y0RYS2xScHp4N0xjV0l6YlBmVFdldGlNV1c3dlpTelcwX1RWUXR0WEZvTXFKaVU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hemophilia</span>
+
+<span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
+
+Source: [Hemophilia News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxPeURTM3lkOHNPUVdDQURCeXdtNGxVMnNWTEk2NWt2MVJRcUJrNWZPY0txUVJJc1JSOGQ2MFhQSjUyTHI3VjRLVTdVXzdfVUNQN0RqeVFzV0JxakVubkNTT3Vjc1E2RXF4UzQwQmxKQWh6Y0RYS2xScHp4N0xjV0l6YlBmVFdldGlNV1c3dlpTelcwX1RWUXR0WEZvTXFKaVU?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Esketamine. 2 predicted indications."
 permalink: /news/esketamine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Esketamine News
@@ -53,6 +53,16 @@ Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMitwFBVV95cUxNaUpLV
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
+
+---
+
+### [‘Felt like a benevolent sun’: the best Sad therapy lamps in the UK to beat the winter blues – tested - The Guardian](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2RhSE9yZnZLT1VEZlp3UzIwbnpQaVNaS01XUC1CMjZwYzgzSy1FOG4wZkVvMVg5d2xPQzBjN25WWG9FcTdCemhybEpTMmVTSF92YlFUeFhkdm1Ea3BOWFdhZDFkc1pKVjYtOUdPak5kUWdEQ2VuSEhyaDVxMVhBRjlaSzdnU2k5NXlUaENpTV8tVEp4cVZj?oc=5)
+
+2026-12-23 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2RhSE9yZnZLT1VEZlp3UzIwbnpQaVNaS01XUC1CMjZwYzgzSy1FOG4wZkVvMVg5d2xPQzBjN25WWG9FcTdCemhybEpTMmVTSF92YlFUeFhkdm1Ea3BOWFdhZDFkc1pKVjYtOUdPak5kUWdEQ2VuSEhyaDVxMVhBRjlaSzdnU2k5NXlUaENpTV8tVEp4cVZj?oc=5)
 
 ---
 
@@ -363,16 +373,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHdTktd2MxdE
 <span class="news-basis">Link: “depresión” → original (approved) indication</span>
 
 Source: [Interempresas Media](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNlBxRWlCckpyLVlHZ1VUdjBRbUJkOUlkWGlaemFKcE5UQmtjNW51NGFTY3NubzJKTm9PWjljOXdPcV84cHBPZHd6WmhQTVFjT2h2Z21jRHpXVHRBRDk0TXVSWHVucWYtSTZnZm1qYkJ0VTRaWk80UEQyRGM1Y1NUVGNrcUVnMHhaWVF1eHo2ZXF0c25rUmpqQVEyNmowcmp5TmR6NkxEUzlNU21XRkRwU3p3T2tTTFFRRGN6VEpYVko?oc=5)
-
----
-
-### [Serotonina, scoperto un nuovo meccanismo che ne regola il rilascio: perché interessa la ricerca sulla depressione](https://news.google.com/rss/articles/CBMigAJBVV95cUxQSEJSRmpiSU5XZFBJSXAtc0JGdDcxZW1TaWlpM1ZxVU9NaFozaTJtWXVkTW50SnlwQWUwV2FhTTJ1VzN1dHNzaXA3ZXdvb0doR0dOOG9UR0MwN0Fhdm1mNkF6eWJ2WmcyV3gyU1llSHZsMWRUR2NldlBQbngzSk9Ubi1sSEszYnpjdlpEQWZ6bHMtT01hMVhPZ3lLc0RieW04MUVqUVFnQkoyeFdBMWNQX0h5N0tQb0tfZmt2RjFPWWd2enJScVVwblRXME9hT2FIQTdET1pRVXlkVm10SExtRHJhcDBKcHNiUGxIa3Z5U3lLVVN4VlotcVdkUGFmelJj?oc=5)
-
-2026-11-29 <span class="news-indication-tag">depressione</span>
-
-<span class="news-basis">Link: “depressione” → original (approved) indication</span>
-
-Source: [Mondosanità](https://news.google.com/rss/articles/CBMigAJBVV95cUxQSEJSRmpiSU5XZFBJSXAtc0JGdDcxZW1TaWlpM1ZxVU9NaFozaTJtWXVkTW50SnlwQWUwV2FhTTJ1VzN1dHNzaXA3ZXdvb0doR0dOOG9UR0MwN0Fhdm1mNkF6eWJ2WmcyV3gyU1llSHZsMWRUR2NldlBQbngzSk9Ubi1sSEszYnpjdlpEQWZ6bHMtT01hMVhPZ3lLc0RieW04MUVqUVFnQkoyeFdBMWNQX0h5N0tQb0tfZmt2RjFPWWd2enJScVVwblRXME9hT2FIQTdET1pRVXlkVm10SExtRHJhcDBKcHNiUGxIa3Z5U3lLVVN4VlotcVdkUGFmelJj?oc=5)
 
 ---
 

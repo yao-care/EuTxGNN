@@ -3,9 +3,9 @@ layout: default
 title: "hemophilia News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about hemophilia. 21 articles, 3 related drugs."
+description: "Health news about hemophilia. 27 articles, 3 related drugs."
 permalink: /news/hemophilia/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # hemophilia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about hemophilia?">
-<strong>hemophilia</strong> currently has <strong>21 news articles</strong> and 3 related drugs.
+<strong>hemophilia</strong> currently has <strong>27 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,55 @@ This page brings together the latest health news about “hemophilia” and list
 </ul>
 </div>
 
-## Related News (21)
+## Related News (27)
+
+### [Two Treatment Centers, One Country: The Long Journey to Hemophilia Treatment in Cambodia - CamboJA News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEYxbTdPYnhrd2NvcnM0dF80S0R5RXh4RHNuc2JHZm9rbG43NGYwdUdhcUtLWkVvdGliSXZsUEJiRFU3MnpEbDNlVmNvQVJ0MjRXc3g5SzRzTFhpeXp6bFNaUGRLUTFmUThNZWx0T2dqNDE1MnVDaEpNcjcyVDViNVg2ZExlTE93Q3puc2RvMWhXWFVCR2F5VHhkdllCeUNkcWVfdVI4QkdkU2k3RXR3RQ?oc=5)
+
+2026-12-29
+
+Source: [CamboJA News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEYxbTdPYnhrd2NvcnM0dF80S0R5RXh4RHNuc2JHZm9rbG43NGYwdUdhcUtLWkVvdGliSXZsUEJiRFU3MnpEbDNlVmNvQVJ0MjRXc3g5SzRzTFhpeXp6bFNaUGRLUTFmUThNZWx0T2dqNDE1MnVDaEpNcjcyVDViNVg2ZExlTE93Q3puc2RvMWhXWFVCR2F5VHhkdllCeUNkcWVfdVI4QkdkU2k3RXR3RQ?oc=5)
+
+---
+
+### [Karnataka Hemophilia Society Releases 2027 Calendar in Bengaluru](https://news.google.com/rss/articles/CBMigwFBVV95cUxOTjFmT1JDbDBKUm80b1lfZW9MaXhNR200aDItNlBEckR3YXdMaTlzX1FMS2FaYi01QngyTFBBQWp1WUh3TGZhSFVKUVpKZW9uRVBBZW01SFFlSDZKRDlrcllPS3Z5LXBiMHktYkNLWURlSEhNX0dicUJaaU5ZWG83TFU4QQ?oc=5)
+
+2026-12-25
+
+Source: [PanAsiaBiz](https://news.google.com/rss/articles/CBMigwFBVV95cUxOTjFmT1JDbDBKUm80b1lfZW9MaXhNR200aDItNlBEckR3YXdMaTlzX1FMS2FaYi01QngyTFBBQWp1WUh3TGZhSFVKUVpKZW9uRVBBZW01SFFlSDZKRDlrcllPS3Z5LXBiMHktYkNLWURlSEhNX0dicUJaaU5ZWG83TFU4QQ?oc=5)
+
+---
+
+### [Hemophilia Patients in Afghanistan Report Shortages of Clotting Factors](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UdTJXenN5X3hsZ2tLalJlc3RQeWRLek1wdWJEWlczVzZVTWFlcmJlcnZ5azduczR4dWhCQzNlN21hYk9fNFlSWFpDYm9XYWs?oc=5)
+
+2026-12-24
+
+Source: [TOLOnews](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UdTJXenN5X3hsZ2tLalJlc3RQeWRLek1wdWJEWlczVzZVTWFlcmJlcnZ5azduczR4dWhCQzNlN21hYk9fNFlSWFpDYm9XYWs?oc=5)
+
+---
+
+### [Things I’ve learned from the ‘chronic illness tax’ - Hemophilia News Today](https://news.google.com/rss/articles/CBMie0FVX3lxTE9XNVRWRGlDUzNmckJFRXJkb1kwTUdsc2l3N29rMDFoLWdEZUd3UkJ6dk0wVHRteEtJcS1BQ3FrZ3VZdjhoWW9KYjNuaEEzNFluUm51VlhWVjREb0h4aTVmVGUyb0hMQS1CQ1I2MHRiX2xFWldyV21udHdvUQ?oc=5)
+
+2026-12-23
+
+Source: [Hemophilia News Today](https://news.google.com/rss/articles/CBMie0FVX3lxTE9XNVRWRGlDUzNmckJFRXJkb1kwTUdsc2l3N29rMDFoLWdEZUd3UkJ6dk0wVHRteEtJcS1BQ3FrZ3VZdjhoWW9KYjNuaEEzNFluUm51VlhWVjREb0h4aTVmVGUyb0hMQS1CQ1I2MHRiX2xFWldyV21udHdvUQ?oc=5)
+
+---
+
+### [Metagenomi to Host Virtual R&D Day Event Highlighting MGX-001: an Investigational, One-Time Genome Editing Treatment for Hemophilia A Advancing into the Clinic - The Manila Times](https://news.google.com/rss/articles/CBMizwJBVV95cUxNa1NDOEd5YldJdUJJVTlkM0haTHhhZWFIYmZkc25GazlsMmVxSzRiY1Y3c1VmT2NiX3pEdEFmdVhSUk9sd2NFSFFxS3k5OU83QVhIWjQ5bjV2RXZNdzBvQms1RE1kQ3pNbDJROEtmMFVrYnU4a01oRjVQTnNqLUZqaWZENG10YTdrOG9tV0ZpdFBXZ3RscHREaTdGbzI4NGxialltTHJScnhZd1l4ZzNUTU9MSXNveGtaamM0aHR3cUZJdTVuUkpqaUt0VDE2bTlPMWhnZ1huRlR4d21RTjJQUU4zUlFaNVdpMnEtYm1ka2wzSkhRTXY1UE5MTFpVQ1BHZ3ZPamdRTFlWaEM2TVA2WGlXTGJHZ1VvbEJnSWMwN2lVNjNsOVhfY3BRdFJ2eGlkeXh5NGxNU0dLbTk5cXk3b3RWdVF5a05hNk1GZ2U4VdIB1AJBVV95cUxPUlRHU182TTJFTTJtcVlVVjY3UXJDUUdzd1FmTnk4VTJtMVM3bm54Znh2ZFFhTkl6MVRPSVU4Z0ZfbVlHOW5nVW5tUFNaNmwzN2RQUTdYTmI5UWlJNWpNYzZmTTFSRnZGZUFGSnJyUlNTMjNiVTRDeURUX2FTd20wdWRQY25TVDJaOVFnN2d2ZnowVGRzY3N0SDJTTEExRGtKSTh4Z2Y2ZS1fcmNPT0hRcXVlM0dmZ2MtUGVfRTFaZ0VyaXFXajNYVkR3MmFjbmVQWVVqWVZQVm93bUFheXdqS2w4MEFjOFpLWVk2cFRncERRXzZkc2lISF9xZVFKYjFLdzRUTk1ua0JDMzc5SE1NZDgzV3Uzd1E4dVlwcWtrb0h3bEFQRTJBV0RKS3pZLUw5MHoxU1Z0U2gtSEJkal95RGxDUjNUVXdGQWhlN2VNN1Exb1lZ?oc=5)
+
+2026-12-22
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMizwJBVV95cUxNa1NDOEd5YldJdUJJVTlkM0haTHhhZWFIYmZkc25GazlsMmVxSzRiY1Y3c1VmT2NiX3pEdEFmdVhSUk9sd2NFSFFxS3k5OU83QVhIWjQ5bjV2RXZNdzBvQms1RE1kQ3pNbDJROEtmMFVrYnU4a01oRjVQTnNqLUZqaWZENG10YTdrOG9tV0ZpdFBXZ3RscHREaTdGbzI4NGxialltTHJScnhZd1l4ZzNUTU9MSXNveGtaamM0aHR3cUZJdTVuUkpqaUt0VDE2bTlPMWhnZ1huRlR4d21RTjJQUU4zUlFaNVdpMnEtYm1ka2wzSkhRTXY1UE5MTFpVQ1BHZ3ZPamdRTFlWaEM2TVA2WGlXTGJHZ1VvbEJnSWMwN2lVNjNsOVhfY3BRdFJ2eGlkeXh5NGxNU0dLbTk5cXk3b3RWdVF5a05hNk1GZ2U4VdIB1AJBVV95cUxPUlRHU182TTJFTTJtcVlVVjY3UXJDUUdzd1FmTnk4VTJtMVM3bm54Znh2ZFFhTkl6MVRPSVU4Z0ZfbVlHOW5nVW5tUFNaNmwzN2RQUTdYTmI5UWlJNWpNYzZmTTFSRnZGZUFGSnJyUlNTMjNiVTRDeURUX2FTd20wdWRQY25TVDJaOVFnN2d2ZnowVGRzY3N0SDJTTEExRGtKSTh4Z2Y2ZS1fcmNPT0hRcXVlM0dmZ2MtUGVfRTFaZ0VyaXFXajNYVkR3MmFjbmVQWVVqWVZQVm93bUFheXdqS2w4MEFjOFpLWVk2cFRncERRXzZkc2lISF9xZVFKYjFLdzRUTk1ua0JDMzc5SE1NZDgzV3Uzd1E4dVlwcWtrb0h3bEFQRTJBV0RKS3pZLUw5MHoxU1Z0U2gtSEJkal95RGxDUjNUVXdGQWhlN2VNN1Exb1lZ?oc=5)
+
+---
+
+### [Hemophilia A genetic testing may help assess bleeding risk in females - Hemophilia News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxPeURTM3lkOHNPUVdDQURCeXdtNGxVMnNWTEk2NWt2MVJRcUJrNWZPY0txUVJJc1JSOGQ2MFhQSjUyTHI3VjRLVTdVXzdfVUNQN0RqeVFzV0JxakVubkNTT3Vjc1E2RXF4UzQwQmxKQWh6Y0RYS2xScHp4N0xjV0l6YlBmVFdldGlNV1c3dlpTelcwX1RWUXR0WEZvTXFKaVU?oc=5)
+
+2026-12-22
+
+Source: [Hemophilia News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxPeURTM3lkOHNPUVdDQURCeXdtNGxVMnNWTEk2NWt2MVJRcUJrNWZPY0txUVJJc1JSOGQ2MFhQSjUyTHI3VjRLVTdVXzdfVUNQN0RqeVFzV0JxakVubkNTT3Vjc1E2RXF4UzQwQmxKQWh6Y0RYS2xScHp4N0xjV0l6YlBmVFdldGlNV1c3dlpTelcwX1RWUXR0WEZvTXFKaVU?oc=5)
+
+---
 
 ### [Acquired Coagulation Factor Autoantibodies in Pediatric Renal Diseases: Two Rare Cases of Anti-factor X Antibodies and Acquired Hemophilia A](https://news.google.com/rss/articles/CBMiigJBVV95cUxOcTBEcFp1N21SczVFZXpLYng0aFphTWs4NEozc2piRUozY1JPUE9iSjZSbTVGdnRHUHZPZlhlTUoxbXdnRGFQOHpiZ0xiQkc0aE54SGc5MU11VHpmcFFrVEVwMmFVRUpQejNid1J6Y04tbXZaYTZpN1p6eW1RdkptaUhibFlSLTZyc0xXNlVZVXJaMlprRE9tUWZDbFpVVmRsSkhqY2x2UlZ0VG56Qm9RcFlCUWZsdUtwR1JHZWk4UmU3NnQ0QS1zcnF0WVdHbGJjRWxDblVEYVF2d1doWGhDMG16LURuYkliV0RZZG5WRVVNVGFTYU1VTjl4cHp2N2F3dlJSdmdQaFNsUQ?oc=5)
 

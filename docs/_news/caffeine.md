@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>41 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>42 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (42)
+
+### [Alpecin Erectile Dysfunction: Exploring the Caffeine Connection and What Actually Matters - View KzbCxeiBu](https://news.google.com/rss/articles/CBMilwFBVV95cUxOekZSNnYzcXFzSEI4YkZ5NkJLQnlmalhBLURBWVVQWXpKel9YWDlVNkVRSmhFcE9ZTTR6NDlTUDRrNmRpQ2g1NnlOZVNpcWhQVmJhRzBtQm1qb3VUQmFuVFdWZ0NyZmk3cHkzNFF1ZHZndmx6YV9VeDdRdEtUNEFLN3FvS2Q0ZUM0OEZ6d0tndzZvSDNhWnhZ?oc=5)
+
+2026-12-27 <span class="news-drug-tag">Caffeine</span>
+
+<span class="news-basis">Link: “caffeine” → the news mentions this drug</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxOekZSNnYzcXFzSEI4YkZ5NkJLQnlmalhBLURBWVVQWXpKel9YWDlVNkVRSmhFcE9ZTTR6NDlTUDRrNmRpQ2g1NnlOZVNpcWhQVmJhRzBtQm1qb3VUQmFuVFdWZ0NyZmk3cHkzNFF1ZHZndmx6YV9VeDdRdEtUNEFLN3FvS2Q0ZUM0OEZ6d0tndzZvSDNhWnhZ?oc=5)
+
+---
 
 ### [Smaller surgery helps MU Health Care doctors treat back, nerve pain with fewer side effect](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWtMSFhMaXRHV0NGV0xsTzhQSzZqcW01TXhfaHlpUW9DZWg5YjRWTm1raVRXNmNiQVBTei1TQWt4TXotbnlzLTRDd2c0a2p2TVIzNUxjaExIRGdUOGZGVVVMa1NQZUtfVWFnU0xjVnVNbU56c2NtNS1iSld0dE05dVZZSldXdnBZZUdxSXBmMXBld1VXN1JNVmtkV014Vk9JbTFMMWV3SzBpdmdYMUY0cjBFRXdQcGYwM2NuWlZCR0daaXVDUndaa0lxRU01UGREVEZOTw?oc=5)
 
