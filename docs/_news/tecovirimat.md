@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (30)
+
+### [Masks mandatory in areas of Greek hospitals due to coronavirus, flu](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQTFoNkNNWXNJNGt4dDR4T3dwZWtubVZvbTBDdlNobmd2UW9FcS1aRnV2RXNXRUNBTUVBOE5qSUo5bmdiSzU3Skp1Yk1qNmluTEw0RlpjZDJ5MzllUTBObUJESHdhT1ZnYmxyVF9FOHdxTC04TU9Db21uUDdYQWlDcEtXSFhQZm16WnUxWE4xSlBvc051RnhsNkhSYTNBaWZkYnVnNTVWYk5lRDNqY0l6UU5zeG9YSFhi?oc=5)
+
+2026-12-29 <span class="news-indication-tag">co-infection</span>
+
+<span class="news-basis">Link: “co-infection” → predicted indication “coinfection” (L5)</span>
+
+Source: [Euronews.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQTFoNkNNWXNJNGt4dDR4T3dwZWtubVZvbTBDdlNobmd2UW9FcS1aRnV2RXNXRUNBTUVBOE5qSUo5bmdiSzU3Skp1Yk1qNmluTEw0RlpjZDJ5MzllUTBObUJESHdhT1ZnYmxyVF9FOHdxTC04TU9Db21uUDdYQWlDcEtXSFhQZm16WnUxWE4xSlBvc051RnhsNkhSYTNBaWZkYnVnNTVWYk5lRDNqY0l6UU5zeG9YSFhi?oc=5)
+
+---
 
 ### [Kugwemeni ukubofela noma yini ngamaholidi: Ungoti](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZmY1emtvNVZ1SjM2QndNbUtqR1RHbC1NQkE4MmVlVEp2TEhmWFJBWXJpUlpnVW80QnV6dEZiVkd0X3pRWVlaLXVPWXoxMzNVT0dBUnpiOFhxcHRWcEZOUjFXVzIyRlIzVGxRXzNBN3YwcVVaQ2NvOERELTdoZWxXbXh2MEpTMVE0akRJUzBkWFFxdy1PSmNTOTh6ZEhRcDVjOGdVOUpXUElTNDQ?oc=5)
 

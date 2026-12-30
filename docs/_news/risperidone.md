@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Risperidone. 4 predicted indications."
 permalink: /news/risperidone/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Risperidone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Risperidone?">
-<strong>Risperidone</strong> currently has <strong>20 news articles</strong>, with 4 predicted indications.
+<strong>Risperidone</strong> currently has <strong>19 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Risperidone with the latest 
 <p><a href="{{ '/drugs/risperidone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (19)
 
 ### [Gene therapy shows promise for Phelan-McDermid syndrome](https://news.google.com/rss/articles/CBMiigFBVV95cUxONDBWeWlZUkl3U1BQZFF3SjVWbzR6YkRHdmFaSDJ5VW5UMVBuc080dGI1QUdheGEwSjQxNjlwVFlXaDlFaGc0Zjd2Rm8zOVFFMjZCemVkSlBIbUY5VUhqalFHbnpVVnk2SGp4M011LVlDT1lEUm1kbHVZMWNiX0lGNDhSdVlzTXQ0Rnc?oc=5)
 
@@ -225,16 +225,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZ
 <span class="news-basis">Link: “trichotillomania” → predicted indication “trichotillomania” (L5)</span>
 
 Source: [Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5)
-
----
-
-### [Complex Psychiatric and Behavioral Management in a Patient With Schizophrenia, Intellectual Delay, Attention-Deficit/Hyperactivity Disorder, Trauma, and Cultural Factors](https://news.google.com/rss/articles/CBMiqwJBVV95cUxOemt4bF80TWNKemRRVDBkODFyaTNmN2R0N253QmhwV05LNlNxZWZ6cDRNYWFRWThfTnhyYnRwRGZQRlVCc2paQ0NVazFMbS1RME1WUzBnVjdaM1NKM2xONEU1WG56dXlYRG5lLWJXVmRnc19BRVBCdkZUMGRSYmpoYzNqWC1qczhXZldrVl9UT19rei1FZGRmcGVOTVBNaWlKSGVCNXZ0VDItTnV2MWt2ajJUdlYxajZTaE8tbWJwY1dVYzhobVRuUzlzdlF1QVRjU0c2dUhnRmtXRVZNcEVHVk1HS0pnWlY5SFpnRGhpbVk2TEE5Yjk5LUROTXN5VUVVTHh2Ukg5b3hHbFZhb296VTlNcW5RMHplZ0E4RkFVbElLdVJ5dWJjbmhSUQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxOemt4bF80TWNKemRRVDBkODFyaTNmN2R0N253QmhwV05LNlNxZWZ6cDRNYWFRWThfTnhyYnRwRGZQRlVCc2paQ0NVazFMbS1RME1WUzBnVjdaM1NKM2xONEU1WG56dXlYRG5lLWJXVmRnc19BRVBCdkZUMGRSYmpoYzNqWC1qczhXZldrVl9UT19rei1FZGRmcGVOTVBNaWlKSGVCNXZ0VDItTnV2MWt2ajJUdlYxajZTaE8tbWJwY1dVYzhobVRuUzlzdlF1QVRjU0c2dUhnRmtXRVZNcEVHVk1HS0pnWlY5SFpnRGhpbVk2TEE5Yjk5LUROTXN5VUVVTHh2Ukg5b3hHbFZhb296VTlNcW5RMHplZ0E4RkFVbElLdVJ5dWJjbmhSUQ?oc=5)
 
 ---
 

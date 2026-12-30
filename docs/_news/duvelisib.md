@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Duvelisib. 7 predicted indications."
 permalink: /news/duvelisib/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Duvelisib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Duvelisib?">
-<strong>Duvelisib</strong> currently has <strong>43 news articles</strong>, with 7 predicted indications.
+<strong>Duvelisib</strong> currently has <strong>41 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Duvelisib with the latest he
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li>Hodgkins lymphoma</li>
-<li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 myeloid leukaemia</span></li>
+<li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 myeloid leukemia</span></li>
 <li>chronic myelogenous leukemia, BCR-ABL1 positive</li>
 <li>Ewing sarcoma</li>
 <li class="indication-matched">mantle cell lymphoma<span class="indication-tag">📰 mantle cell lymphoma</span></li>
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Duvelisib with the latest he
 <p><a href="{{ '/drugs/duvelisib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (41)
 
 ### [Study links chemotherapy plus radiation to longer survival in early mantle cell lymphoma—but cannot prove radiation caused the benefit - Medical Daily](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnVuUUVNN2pRbmtyRWx1clRTU3E1enF3dHFGemhfQWx0VEF0S3pGQjRWa2o5ekl3WXBiTnk4RFdjYUpQelN0NjhmV2NLMmlzcF9rVG1IQ2RSejRabWN3VXlfa21ZMktubXljSUhkRmJ0Nlg5ZUtBcWgyNWNmLUE5cDVxZFpWb1c1bVhqbVRlTFc4WlFDYm9pT3J3?oc=5)
 
@@ -448,26 +448,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xdTZ5anRYOF
 <span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5); “chronic myeloid leukemia” → predicted indication “chronic myelogenous leukemia, BCR-ABL1 positive” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQWS13U2FWSEduREpjV3RVSEFnb3VLczlFYXVyQl9INmV5Nld3TWVpQXZYekI5OVU3OHhocU44bl9NazdsTnozb0lXOVBqNFdQNEJSMXpTNVVsbWpybnQ1YTJRNnowRmpyTHFMS3VFOXJBc05JSWpJLThRT0FXdzhxVFhiTHBHR2U0SXRpUkpqRGhOcFk3a0VsYlhQVnVwVEU?oc=5)
-
----
-
-### [‘It feels like a second chance’: Delta Goodrem on surviving Hodgkin's lymphoma – and the 7 symptoms to know - Women's Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSklyWGpHVWpJWlNjd0Njdi1aZEg3V3U2MUtkMDl5VFlmaF9mWmxEYnU0R3RMeGUyZGRSVGNVU08teXNZOXp3SHBDcWFtMWNQZDhOekUxaUMxMmxBU1FwTEszSFVodlhfX3hZRm5Wd0tOYmVxOElxLTJsellsRC1VOUt5YmpvOGJxWWx2S21GZXNCWUhXVnBSZjY5OA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Hodgkin's lymphoma</span>
-
-<span class="news-basis">Link: “Hodgkin's lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
-
-Source: [Women's Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSklyWGpHVWpJWlNjd0Njdi1aZEg3V3U2MUtkMDl5VFlmaF9mWmxEYnU0R3RMeGUyZGRSVGNVU08teXNZOXp3SHBDcWFtMWNQZDhOekUxaUMxMmxBU1FwTEszSFVodlhfX3hZRm5Wd0tOYmVxOElxLTJsellsRC1VOUt5YmpvOGJxWWx2S21GZXNCWUhXVnBSZjY5OA?oc=5)
-
----
-
-### [Optimising Frontline Tyrosine Kinase Inhibitor Selection in Chronic Myeloid Leukaemia in Chronic Phase: An Expert Panel Consensus Using Patient Profile-Based Voting Methodology](https://news.google.com/rss/articles/CBMiugJBVV95cUxPbzA5a1FFalBjZkt6anE3RlFCeXNGZ0g4Y2doRU1CaFdyaHgtMHhKUk5JOUFadHd6UU05RmtEakhyb1JqNTAybFlJYWFmYmsxSmNEQXFYY2xKVTU4azdrM1c3VlZoWWJXTnJMbk1oSG9vOEEwYzlCbVlBd1RfckNrQ2lObmhmLWFqLUQzT19LSGZZTE5kQi1OVlp5Sl9reF9ITnNXLWNyYmx4V0oxVUNFZVRsQXV0b3p5REVBbE8yV2FWd3Z3Mk1VZTFqSGtFc2puS3NiZzU5VkJqN1lMdWF6ODhJUTNiSFo5RTd0RGtrMHFOSnlTa2IyZXpqZG10YXo4amVIQ043ZVNHSEdRaTdVemN6MndKYTY4d1h5aDZOUm1NbVQtQkxMMkFqbTBuLURRcmwxZE5jZnhmdw?oc=5)
-
-2026-11-30 <span class="news-drug-tag">Tyrosine</span> <span class="news-indication-tag">myeloid leukaemia</span>
-
-<span class="news-basis">Link: “myeloid leukaemia” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiugJBVV95cUxPbzA5a1FFalBjZkt6anE3RlFCeXNGZ0g4Y2doRU1CaFdyaHgtMHhKUk5JOUFadHd6UU05RmtEakhyb1JqNTAybFlJYWFmYmsxSmNEQXFYY2xKVTU4azdrM1c3VlZoWWJXTnJMbk1oSG9vOEEwYzlCbVlBd1RfckNrQ2lObmhmLWFqLUQzT19LSGZZTE5kQi1OVlp5Sl9reF9ITnNXLWNyYmx4V0oxVUNFZVRsQXV0b3p5REVBbE8yV2FWd3Z3Mk1VZTFqSGtFc2puS3NiZzU5VkJqN1lMdWF6ODhJUTNiSFo5RTd0RGtrMHFOSnlTa2IyZXpqZG10YXo4amVIQ043ZVNHSEdRaTdVemN6MndKYTY4d1h5aDZOUm1NbVQtQkxMMkFqbTBuLURRcmwxZE5jZnhmdw?oc=5)
 
 ---
 

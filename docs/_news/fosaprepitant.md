@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Fosaprepitant. 10 predicted indications."
 permalink: /news/fosaprepitant/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Fosaprepitant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Fosaprepitant?">
-<strong>Fosaprepitant</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Fosaprepitant</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Fosaprepitant with the lates
 <p><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Children With Hydatid Disease in Western Algeria: A 216-Patient Study](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTk12Uy12LXViQktGZGlSVVBOSlFnaXRmNFR4dk04cHBmcy0xbzBseDZTbU1fM2FNYkdvMF9pUktVX19LVDFYblJ5bF9mLUFYRm5vakJrWElXNEY1WlVBVjhnQjhTZjJobVFBYTE0cVk3Qzhia2cyclIxOHMtMW9ZNnY4NUZTY2JEZjdMQ0xyYi1xMU9mcUV6Ug?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hydatid disease</span>
+
+<span class="news-basis">Link: “hydatid disease” → predicted indication “echinococcus granulosus infectious disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTk12Uy12LXViQktGZGlSVVBOSlFnaXRmNFR4dk04cHBmcy0xbzBseDZTbU1fM2FNYkdvMF9pUktVX19LVDFYblJ5bF9mLUFYRm5vakJrWElXNEY1WlVBVjhnQjhTZjJobVFBYTE0cVk3Qzhia2cyclIxOHMtMW9ZNnY4NUZTY2JEZjdMQ0xyYi1xMU9mcUV6Ug?oc=5)
+
+---
 
 ### [Leprosy Village - A place where memories linger.](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTb0dwcU5aZ2w5aTZCbjBjQUgzX3F5aDNod3o1czhBU1h3cmRDOGxjN1kwQi1FcWl1MFJnXzU5N3ktWnB4TlI1clJLYkJmTlZJRnA5bmRkbnFkbmh4NlJxcDNLcjFzUGR5?oc=5)
 

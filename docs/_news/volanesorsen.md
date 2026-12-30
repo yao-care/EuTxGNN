@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Volanesorsen. 10 predicted indications."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # Volanesorsen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Volanesorsen?">
-<strong>Volanesorsen</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Volanesorsen</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,14 @@ This page combines the AI-predicted indications for Volanesorsen with the latest
 <li>sickle cell-hemoglobin E disease syndrome</li>
 <li>sickle cell-hemoglobin d disease syndrome</li>
 <li>sickle cell-beta-thalassemia disease syndrome</li>
-<li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningococcal infection</span></li>
+<li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningococcal disease</span></li>
 <li>paroxysmal nocturnal hemoglobinuria</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (29)
 
 ### [Vaccinations, Tafuri: "Teens Are at Risk from Meningococcal Disease—It's Essential to Get Them Vaccinated" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUZCRFpTZmd0dV9uS1hTdHZtS282eDktc1FWdURZeGV2T1B3eWRkVms4SVNwbl8yMnpaS0ZHUlA4dmtZZHp2TGpXNVRGcVhLeUQzVk5TYUk1TGtFZWtfanZKZGZrdURnZWUtelduMlE0TlNvZWxSX1N3NXpDX0Z4UUU2Nl8?oc=5)
 
@@ -331,16 +331,6 @@ Source: [Tech Times](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQR2xLY2
 <span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [Inside Halton](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNVl0UDVQTDd1WXRsRFhUUHhXZXY1Y0xEVmFab2dkVnVqd1VXSlJ2TWpnMzJHaV9STUtkQUFiS0dacVZSYUFZdnM5Smo2TGVUZ1Q5bGJJMHNZdTNHOTdPMXBiNEE1WkdtRnp1d0RPeHpNaE9lNUE3QWlYMURxWks4X2RiTVF3LWp0djlDS25CaFpzeEhUMkE2S2tYdXF4X0RXeEhMeWQ5T0c1dkVJRnduem1LVzFKSVFY?oc=5)
-
----
-
-### [High school student diagnosed with meningococcal infection - Guelph News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY2VDZXlydi1JcTkxU0R2RFdfVGk3dUJBN3FEbU9BWFFGb2Q5NHh3S0E2T0pYX3Uwd3ZZbDd1Vm1xNjZfNmY4cjhOb1JiQ1d2Y0NHQmp4bzFqckRET3JJX3hTcjlZMHFGUEsxRmctVkhPTVNicXgyTi1aSklXZVZyX2M4Z3NHQnZuVHM0eGFoRkhBc2R2MEpkSkR1NGJoUUtmU2cxRTdfbzJMQQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">meningococcal infection</span>
-
-<span class="news-basis">Link: “meningococcal infection” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [Guelph News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY2VDZXlydi1JcTkxU0R2RFdfVGk3dUJBN3FEbU9BWFFGb2Q5NHh3S0E2T0pYX3Uwd3ZZbDd1Vm1xNjZfNmY4cjhOb1JiQ1d2Y0NHQmp4bzFqckRET3JJX3hTcjlZMHFGUEsxRmctVkhPTVNicXgyTi1aSklXZVZyX2M4Z3NHQnZuVHM0eGFoRkhBc2R2MEpkSkR1NGJoUUtmU2cxRTdfbzJMQQ?oc=5)
 
 ---
 

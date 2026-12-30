@@ -3,9 +3,9 @@ layout: default
 title: "meningococcal disease (meningococcal infection) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about meningococcal disease (meningococcal infection). 17 articles, 1 related drugs."
+description: "Health news about meningococcal disease (meningococcal infection). 16 articles, 1 related drugs."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # meningococcal disease (meningococcal infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about meningococcal disease (meningococcal infection)?">
-<strong>meningococcal disease (meningococcal infection)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
+<strong>meningococcal disease (meningococcal infection)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “meningococcal disease�
 </ul>
 </div>
 
-## Related News (17)
+## Related News (16)
 
 ### [Vaccinations, Tafuri: "Teens Are at Risk from Meningococcal Disease—It's Essential to Get Them Vaccinated" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUZCRFpTZmd0dV9uS1hTdHZtS282eDktc1FWdURZeGV2T1B3eWRkVms4SVNwbl8yMnpaS0ZHUlA4dmtZZHp2TGpXNVRGcVhLeUQzVk5TYUk1TGtFZWtfanZKZGZrdURnZWUtelduMlE0TlNvZWxSX1N3NXpDX0Z4UUU2Nl8?oc=5)
 
@@ -157,14 +157,6 @@ Source: [Tech Times](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQR2xLY2
 2026-12-02
 
 Source: [Inside Halton](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNVl0UDVQTDd1WXRsRFhUUHhXZXY1Y0xEVmFab2dkVnVqd1VXSlJ2TWpnMzJHaV9STUtkQUFiS0dacVZSYUFZdnM5Smo2TGVUZ1Q5bGJJMHNZdTNHOTdPMXBiNEE1WkdtRnp1d0RPeHpNaE9lNUE3QWlYMURxWks4X2RiTVF3LWp0djlDS25CaFpzeEhUMkE2S2tYdXF4X0RXeEhMeWQ5T0c1dkVJRnduem1LVzFKSVFY?oc=5)
-
----
-
-### [High school student diagnosed with meningococcal infection - Guelph News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY2VDZXlydi1JcTkxU0R2RFdfVGk3dUJBN3FEbU9BWFFGb2Q5NHh3S0E2T0pYX3Uwd3ZZbDd1Vm1xNjZfNmY4cjhOb1JiQ1d2Y0NHQmp4bzFqckRET3JJX3hTcjlZMHFGUEsxRmctVkhPTVNicXgyTi1aSklXZVZyX2M4Z3NHQnZuVHM0eGFoRkhBc2R2MEpkSkR1NGJoUUtmU2cxRTdfbzJMQQ?oc=5)
-
-2026-11-30
-
-Source: [Guelph News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY2VDZXlydi1JcTkxU0R2RFdfVGk3dUJBN3FEbU9BWFFGb2Q5NHh3S0E2T0pYX3Uwd3ZZbDd1Vm1xNjZfNmY4cjhOb1JiQ1d2Y0NHQmp4bzFqckRET3JJX3hTcjlZMHFGUEsxRmctVkhPTVNicXgyTi1aSklXZVZyX2M4Z3NHQnZuVHM0eGFoRkhBc2R2MEpkSkR1NGJoUUtmU2cxRTdfbzJMQQ?oc=5)
 
 ---
 

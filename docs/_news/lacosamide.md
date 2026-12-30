@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Lacosamide. 10 predicted indications."
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Lacosamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Lacosamide?">
-<strong>Lacosamide</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
+<strong>Lacosamide</strong> currently has <strong>35 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Lacosamide with the latest h
 <p><a href="{{ '/drugs/lacosamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (35)
 
 ### [Culcheth mum launches petition for tics and Tourette's national NHS care pathway - Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
 
@@ -391,16 +391,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZ
 <span class="news-basis">Link: “trichotillomania” → predicted indication “trichotillomania” (L5)</span>
 
 Source: [Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5)
-
----
-
-### [‘Doctors said it was MIGRAINES but it was TWO STROKES’](https://news.google.com/rss/articles/CBMidEFVX3lxTE16cndWaXJ3OXA0eHlOSUdBeEJXREd0a3V6YkFGQ1RMZVlWNEpPLXBiejQ1WmhqMGN2WTFZYmJ4ZGEtVDd4QUhzX2pFbXU3eDFUMHNZelZwbVVhTE9xS1kzX0RDSzhqT2VFQXc4LUNuaGNKeEdV?oc=5)
-
-2026-11-30 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [NeedToKnow.co.uk](https://news.google.com/rss/articles/CBMidEFVX3lxTE16cndWaXJ3OXA0eHlOSUdBeEJXREd0a3V6YkFGQ1RMZVlWNEpPLXBiejQ1WmhqMGN2WTFZYmJ4ZGEtVDd4QUhzX2pFbXU3eDFUMHNZelZwbVVhTE9xS1kzX0RDSzhqT2VFQXc4LUNuaGNKeEdV?oc=5)
 
 ---
 

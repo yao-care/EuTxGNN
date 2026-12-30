@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 
 ## Related News (50)
 
+### [Aprobado en Europa orforgliprón, el primer oral GLP-1 no peptídico indicado para el control del peso y la diabetes](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR2pQY0RaZmFYMjJ3TTEydnZZNjFPMnRxWmtyVTZKSkZ5TjhvVEl1MFN0dmZROHAtMkFoUTlIR0JNYkJNREVNNS1UMUFmNVZNNXd0STdwd2luNldhNnUydGNpanlqazNKaTQtTU1ZWExsR3dvMk9IVGtIU2d3ZVJFb1lLVE4xeGNhdEZYS2RCRDlfTlRBT2tsc1JLWEdBWWtKbFlhOXdLTzlBMWFfRDkySVd6QmU3RFFDZWxCOG8zYzcxd0hUdUpaNWMxVDhDalQ0WkZGeUlB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Farmacosalud](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR2pQY0RaZmFYMjJ3TTEydnZZNjFPMnRxWmtyVTZKSkZ5TjhvVEl1MFN0dmZROHAtMkFoUTlIR0JNYkJNREVNNS1UMUFmNVZNNXd0STdwd2luNldhNnUydGNpanlqazNKaTQtTU1ZWExsR3dvMk9IVGtIU2d3ZVJFb1lLVE4xeGNhdEZYS2RCRDlfTlRBT2tsc1JLWEdBWWtKbFlhOXdLTzlBMWFfRDkySVd6QmU3RFFDZWxCOG8zYzcxd0hUdUpaNWMxVDhDalQ0WkZGeUlB?oc=5)
+
+---
+
 ### [One Diabetes Drug Seems to Also Protect Against Heart Attack And Stroke. Here's Why. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMib0FVX3lxTE15RlZEal9yUG83YTNzN2ZOSTN3b0w4amktanQxN1lQT3lrYzlHeWxZb0g1ZVZzMXMxY2pVd3VjSF8zZkhVNWp4bWhuNDAwNHhDbk5oTnZEdkpiNkhxaXN6RFFUc0o2QXJza3I0YWFDMA?oc=5)
 
 2026-12-28 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">stroke</span>
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMib0FVX3lxTE15RlZEal9yUG83YTNzN2ZOSTN3b0w4amktanQxN1lQT3lrYzlHeWxZb0g1ZVZzMXMxY2pVd3VjSF8zZkhVNWp4bWhuNDAwNHhDbk5oTnZEdkpiNkhxaXN6RFFUc0o2QXJza3I0YWFDMA?oc=5)
+
+---
+
+### [E se la chirurgia riuscisse a guarire dal diabete 2? - la Repubblica](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTElTX192MXhSRlhzaWNYZ2Q1VGZsRXoybjZsUWZvNGV2LUZ6dlh2dXF2d04xd3ZyZ0g2REtod1AwYlVEejMyY3JiUnNiSWkycEtWcGlZTVl3WkRjOGRIVWt0dE90Qk9IY2pRRFBEMVRjd3ItTUlibVF1Y0s1ejdhQmdUOGhvOXp6ZU5PQjNUTGw3bktwR3RZeWFXZUhWT2JKMTAzVUVhaEVhdw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Link: “diabete” → original (approved) indication</span>
+
+Source: [la Repubblica](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTElTX192MXhSRlhzaWNYZ2Q1VGZsRXoybjZsUWZvNGV2LUZ6dlh2dXF2d04xd3ZyZ0g2REtod1AwYlVEejMyY3JiUnNiSWkycEtWcGlZTVl3WkRjOGRIVWt0dE90Qk9IY2pRRFBEMVRjd3ItTUlibVF1Y0s1ejdhQmdUOGhvOXp6ZU5PQjNUTGw3bktwR3RZeWFXZUhWT2JKMTAzVUVhaEVhdw?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [خبرگزاری آنا](https://news.google.com/rss/articles/CBMikgFBV
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [Mondosanità](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcktVMTUwUmh1Zk9pQXdFUG5sVE1QQzBYeUFDRzhsXzNXWU8za19PNU5GbHlfRUhnVHU3QVJxTnBxT3o4WmlDa0FBNWJfaWJxdElRemtTdWRZbjhnWDN1dkZqVFBjNXl2LVpqMkd5Y0M2ZFB3eGhiMEc4YkRUMHFsUE03bzY5ZFFkOWVYRHRod1RzUWRwZjJlWk5qRWpYUWtYc3F5SUk3U3ZaY19oaWdWSVNJU25ULWRfV2VRUS1NRy1yR2tNb2VOUWF6WHZYZDRwbFVnY1ZtM0ZJdm5qV3NFRXdlWnNHTDJoWV9vTnNieXZqQVk?oc=5)
-
----
-
-### [Comer pescado se asocia con un 17% menos de riesgo de depresión - 65 y más](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZENnT3VZUWR6V0xrNmhDVkZ4REpILU9OcXYwQkVjUFB2clNFVzdGbDhFak5CMHQ4eDU5WWMzdS1hN0FFLVJnNC1hTXRmVnNfTGdXRTFYRFNMYXlOOFNodFhzN0M3UERlZUszcS1WS3lBdjRaZzZ6elRUQ0F0TktZR2JiY1dOSXg1SmFDODVZcmQzTGc5WTZOQlV5a2lhMVc4dmZISGhQaw?oc=5)
-
-2026-12-19 <span class="news-indication-tag">depresión</span>
-
-<span class="news-basis">Link: “depresión” → original (approved) indication</span>
-
-Source: [65 y más](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZENnT3VZUWR6V0xrNmhDVkZ4REpILU9OcXYwQkVjUFB2clNFVzdGbDhFak5CMHQ4eDU5WWMzdS1hN0FFLVJnNC1hTXRmVnNfTGdXRTFYRFNMYXlOOFNodFhzN0M3UERlZUszcS1WS3lBdjRaZzZ6elRUQ0F0TktZR2JiY1dOSXg1SmFDODVZcmQzTGc5WTZOQlV5a2lhMVc4dmZISGhQaw?oc=5)
-
----
-
-### [FDA approves Foundayo, new pill for treatment of type 2 diabetes](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbVhyT0p1dUlsb2ZtSGRiTlFIOXg4eVlyX1c3enRzeFVPTWVHdW5JNU1OOFJlTU1haU1wNTJMcG9QdTdaRk1rSmNrMkJSaHQySG1pNU9oYzZVaHJhaTVQN21YZlkwSGFCclJQUjZLX2pWN0tmZTRuUmhGMGs4VnRIdURqY19vVTIybnZrYWo0bF9LUy1EZ185d01QSTBwY0hwLWVjOG1sX0hubWxJbEw3UkJibVV3cGxOR0E?oc=5)
-
-2026-12-18 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [voz.us](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbVhyT0p1dUlsb2ZtSGRiTlFIOXg4eVlyX1c3enRzeFVPTWVHdW5JNU1OOFJlTU1haU1wNTJMcG9QdTdaRk1rSmNrMkJSaHQySG1pNU9oYzZVaHJhaTVQN21YZlkwSGFCclJQUjZLX2pWN0tmZTRuUmhGMGs4VnRIdURqY19vVTIybnZrYWo0bF9LUy1EZ185d01QSTBwY0hwLWVjOG1sX0hubWxJbEw3UkJibVV3cGxOR0E?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Parecoxib?">
-<strong>Parecoxib</strong> currently has <strong>17 news articles</strong>, with 3 predicted indications.
+<strong>Parecoxib</strong> currently has <strong>16 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Parecoxib with the latest he
 <p><a href="{{ '/drugs/parecoxib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (16)
 
 ### [Pulmonary hypertension: Why it can be hard to diagnose - WHP Harrisburg](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdndaOVJtbVZDSThCTFFMc0hPenQtY2RXUjBkU0RKam8xOHZZN29aVlNHQ1RXTGRLQk05ZVhraUJDV0VIaV9PbkVIRXFfYVlGQmZhNzJhVXBzY3k0V0IxWjRNYkd2NEJHZlVEMU9KVnN2dUNnWlJrc3NEQ0tTbGNkekpZM1V1SUVESW9JX09DUkhfcFNDZ0xsVFJrazFOejhBTlZNMg?oc=5)
 
@@ -194,16 +194,6 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3anZha2NM
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L3)</span>
 
 Source: [India Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFNtUzlqS1RpZ3JlQlBoZnhVVnlJZEEzWnN3eUVjMGZRZE1fNTk4VnZfWVRtcU9TVnd4S2d4dkR5eDQwTXhEbHYzSlRIUzZlUUNvSzI2ekQtWkw4MmRMR2ZvV2xCV3UwOUVNVHV5cGZIWnlpSWZ6eThEdTdxMGVTeXR3WG8yTUxYUDNZaXRWYVZnWmlFbnlGSVRWWjc3NzNnSXRSQW9vXzJIRldJYnhZN05ieFpEbjNrZmVIRnphaHpDQVFNRXluUtIBzgFBVV95cUxQbGZXSl9FS0dHLXF6YTVScF9RTWEySDFMRUt5Rnd5RG02MXp6ZTFYTGNDNW1oT1Z2S0dFc0NTc3pKb3Zibl91ZGZ2V2xIQmZiR3NBRDdIWjVRNEk1TnRKSENhUmNlVFVqbktnUjNRSE93ZDFOV0phT1FWWjRrdk0wb1JQNUY5REZDSW1XTHI2ekZORDVBR2dkNWIxLTJPN3diNzR6dlpjdlgwY195UHBDRDVhWFBDME05dllXVHU5ZjVYeFdGeFM0RlRvb1lUQQ?oc=5)
-
----
-
-### [‘Doctors said it was MIGRAINES but it was TWO STROKES’](https://news.google.com/rss/articles/CBMidEFVX3lxTE16cndWaXJ3OXA0eHlOSUdBeEJXREd0a3V6YkFGQ1RMZVlWNEpPLXBiejQ1WmhqMGN2WTFZYmJ4ZGEtVDd4QUhzX2pFbXU3eDFUMHNZelZwbVVhTE9xS1kzX0RDSzhqT2VFQXc4LUNuaGNKeEdV?oc=5)
-
-2026-11-30 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L3)</span>
-
-Source: [NeedToKnow.co.uk](https://news.google.com/rss/articles/CBMidEFVX3lxTE16cndWaXJ3OXA0eHlOSUdBeEJXREd0a3V6YkFGQ1RMZVlWNEpPLXBiejQ1WmhqMGN2WTFZYmJ4ZGEtVDd4QUhzX2pFbXU3eDFUMHNZelZwbVVhTE9xS1kzX0RDSzhqT2VFQXc4LUNuaGNKeEdV?oc=5)
 
 ---
 

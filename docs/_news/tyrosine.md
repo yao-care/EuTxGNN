@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tyrosine. 10 predicted indications."
 permalink: /news/tyrosine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-30
 ---
 
 # Tyrosine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Tyrosine?">
-<strong>Tyrosine</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
+<strong>Tyrosine</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Tyrosine with the latest hea
 <p><a href="{{ '/drugs/tyrosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (17)
 
 ### [POTS Abdominal Pain Study Finds No Biochemical Evidence of AHP](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHFJbmJDZ3VXOUpKVEp6RTZkR3BZSFpwclc4c25RUGZMOG1oQ1VGVVBmRGxKWFBuay1EbnhqN0w5RlJWSTBTNUtKU1IxU1lDQUg5NHZDYTNIcE5hMFJyZXliN1U3MC1OM0R6MXNkSGkxS210bFdMQTBHVUJpbnhvZ2hLMWEwbWVWNURMeXFPYWk?oc=5)
 
@@ -211,16 +211,6 @@ Source: [CBS Sports](https://news.google.com/rss/articles/CBMihwFBVV95cUxPMnN1bH
 <span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
 
 Source: [Pensions Age](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVGpGWXY3TzctVGdlOGo0LWp2anlSUnNCbWJCNldsQTBTMXM0SlRKdmFQd2d3RVoyR3FFbXJYdDExMlcyeWFsZ0lZV0VlcWdyTzYxTVBVLW5YRGFuNm8xTHhqU0lBYmxfWU55bjZvbEdZVDl2RFJFNVlxN0JRMnFRblpDQUNlazY3dURXWEF2STlfTEs2bzRFYg?oc=5)
-
----
-
-### [Optimising Frontline Tyrosine Kinase Inhibitor Selection in Chronic Myeloid Leukaemia in Chronic Phase: An Expert Panel Consensus Using Patient Profile-Based Voting Methodology](https://news.google.com/rss/articles/CBMiugJBVV95cUxPbzA5a1FFalBjZkt6anE3RlFCeXNGZ0g4Y2doRU1CaFdyaHgtMHhKUk5JOUFadHd6UU05RmtEakhyb1JqNTAybFlJYWFmYmsxSmNEQXFYY2xKVTU4azdrM1c3VlZoWWJXTnJMbk1oSG9vOEEwYzlCbVlBd1RfckNrQ2lObmhmLWFqLUQzT19LSGZZTE5kQi1OVlp5Sl9reF9ITnNXLWNyYmx4V0oxVUNFZVRsQXV0b3p5REVBbE8yV2FWd3Z3Mk1VZTFqSGtFc2puS3NiZzU5VkJqN1lMdWF6ODhJUTNiSFo5RTd0RGtrMHFOSnlTa2IyZXpqZG10YXo4amVIQ043ZVNHSEdRaTdVemN6MndKYTY4d1h5aDZOUm1NbVQtQkxMMkFqbTBuLURRcmwxZE5jZnhmdw?oc=5)
-
-2026-11-30 <span class="news-drug-tag">Tyrosine</span> <span class="news-indication-tag">myeloid leukaemia</span>
-
-<span class="news-basis">Link: “tyrosine” → the news mentions this drug</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiugJBVV95cUxPbzA5a1FFalBjZkt6anE3RlFCeXNGZ0g4Y2doRU1CaFdyaHgtMHhKUk5JOUFadHd6UU05RmtEakhyb1JqNTAybFlJYWFmYmsxSmNEQXFYY2xKVTU4azdrM1c3VlZoWWJXTnJMbk1oSG9vOEEwYzlCbVlBd1RfckNrQ2lObmhmLWFqLUQzT19LSGZZTE5kQi1OVlp5Sl9reF9ITnNXLWNyYmx4V0oxVUNFZVRsQXV0b3p5REVBbE8yV2FWd3Z3Mk1VZTFqSGtFc2puS3NiZzU5VkJqN1lMdWF6ODhJUTNiSFo5RTd0RGtrMHFOSnlTa2IyZXpqZG10YXo4amVIQ043ZVNHSEdRaTdVemN6MndKYTY4d1h5aDZOUm1NbVQtQkxMMkFqbTBuLURRcmwxZE5jZnhmdw?oc=5)
 
 ---
 

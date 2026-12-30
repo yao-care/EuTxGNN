@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Emicizumab. 10 predicted indications."
 permalink: /news/emicizumab/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-30
 ---
 
 # Emicizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Emicizumab?">
-<strong>Emicizumab</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Emicizumab</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Emicizumab with the latest h
 <p><a href="{{ '/drugs/emicizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [State to offer free Emicizumab injections to hemophilia patients](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYU9MNWt6LVc4SVN6R25Za1paRHVyMldkWXhBd2J4QWlrazBWVHd5Z2I3VGUzWG04NVB2YzFLcEhHOW1fcnpseE5rQk11MW1nWFhzNjhaQ0V0dlg2WGI3VXBrSWYyYmpfbEJiOTNidjZ4Y0VWRGpsS18yRGtOUElDT3N2cE1fY3VoTGlOb0xWTWVkdmhYaUhiU085aDlZeUNZbkUtbUdXSzBnVTBr0gGyAUFVX3lxTE80MzE2MDl6aXdOMXNfcDNLbWVtSURLUkRvT0VKNlhhbkphY2kzcC11eXN5dHFqb0Y0VEhNbE93TFJGNEE0bDdWZWNlckd3a0ZBdFRsT0l3SEphUkgtNFpEOFRHYXlNVWtKRUtZc0wwWnZQbnI1NFpxeEYxQ1pVM3IybThlaWNzVndSQTNFS2RWU2pPcWM3Y1FsYXlZNnJpZF9kbDhVcG9KcVpsVVdKaGxLcEE?oc=5)
+
+2026-12-30 <span class="news-drug-tag">Emicizumab</span> <span class="news-indication-tag">hemophilia</span>
+
+<span class="news-basis">Link: “emicizumab” → the news mentions this drug</span>
+
+Source: [MillenniumPost](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYU9MNWt6LVc4SVN6R25Za1paRHVyMldkWXhBd2J4QWlrazBWVHd5Z2I3VGUzWG04NVB2YzFLcEhHOW1fcnpseE5rQk11MW1nWFhzNjhaQ0V0dlg2WGI3VXBrSWYyYmpfbEJiOTNidjZ4Y0VWRGpsS18yRGtOUElDT3N2cE1fY3VoTGlOb0xWTWVkdmhYaUhiU085aDlZeUNZbkUtbUdXSzBnVTBr0gGyAUFVX3lxTE80MzE2MDl6aXdOMXNfcDNLbWVtSURLUkRvT0VKNlhhbkphY2kzcC11eXN5dHFqb0Y0VEhNbE93TFJGNEE0bDdWZWNlckd3a0ZBdFRsT0l3SEphUkgtNFpEOFRHYXlNVWtKRUtZc0wwWnZQbnI1NFpxeEYxQ1pVM3IybThlaWNzVndSQTNFS2RWU2pPcWM3Y1FsYXlZNnJpZF9kbDhVcG9KcVpsVVdKaGxLcEE?oc=5)
+
+---
 
 ### [Bleed Rates Stay Low After Direct Switch from Emicizumab to Denecimig](https://news.google.com/rss/articles/CBMipAFBVV95cUxOY004eHFraUFDbzBJaTYwUG00Y1RZOEpsNjlsX3JFVG9fLS1yc2VvVGZOTmN1RnVYWVlXVW1Gc0ZnRHIzcWpBVEpwUDNhcDg3cUpYQ2xsMXpXN3hoYTBfbkl2cEEwWVBvbE5SZ2JuVVZXMTFrQVpONUZWbUdnWWVaVUJjenlFQXJpcjZpNkhGYUFyVHcwb09WVEhHVi11d1lUc3hocg?oc=5)
 

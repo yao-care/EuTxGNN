@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Crizotinib. 9 predicted indications."
 permalink: /news/crizotinib/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-30
 ---
 
 # Crizotinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Crizotinib?">
-<strong>Crizotinib</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Crizotinib</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Crizotinib with the latest h
 <p><a href="{{ '/drugs/crizotinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [A Mom Says Her 4-Year-Old, Born With Butterfly Skin and Told Many Kids Don’t Survive Past 1, Asked Only for a Community Parade for His Make-A-Wish](https://news.google.com/rss/articles/CBMib0FVX3lxTE01Z2FLTmJ6UjBMVWZ5ekR1S3k2a0pQZ1hIUFotaWljTmJ0RmZWZktDMjlwQnAyOHY5d3o0SEd0NHF6ZzlXMTRTd1lwLW1jUzZidV9Ua3BwbnVNemU1RFJXOVlSNmd3WHJCQWEzM1A1Yw?oc=5)
 
@@ -70,16 +70,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “butterfly skin” → predicted indication “junctional epidermolysis bullosa” (L5)</span>
 
 Source: [KSHB 41 Kansas City](https://news.google.com/rss/articles/CBMixwFBVV95cUxPX3dSdm9VQ2l6UTI5UkYxdTBVa2d2TS1fdWcxMUV0TXhydFk2cy11elVBenRxZ0JmdlQ2aTZHNjZ2T0VzT3puaE1RLVBOdVl0VDdXX2RibWVuVTVlNms4RVBEWDRqQm95TXBGVGJzZHlQSUlpbmc1STJ5WEYxSGhGUTMxbzhvUmxnSnVjTGJYSE90SFMzczNUS0twS1FodUpNaEdvaU52VUl3SDR6aFd1RDhNMlJqcnNLU25rRzdGa3RSajVfSmhV?oc=5)
-
----
-
-### [Health authorities approve financing Vyjuvek to treat patients with butterfly skin](https://news.google.com/rss/articles/CBMivwFBVV95cUxOeE90UGFZakl5aVA0X08zblNLUS1Pa0ZUMl9JU1BZRF8wZXFqZVNaWHN4MmtwZXBsa0RvS2NZRnNYSXlNVENmMy0wa3ByX1ZXSXFOZmp2ekRSZjhEQk5OWnY2ZXFDUTFFb3lYUU41OHQwQUlnQWEwUlhzUl80NjA2VVdCWGtYUmFqSncwNFhMRjk1aks3X3l0eW5oVWV3eFMyYUxGelV3LTNSX201S25nR3dEdUZiXzB4cEFiQ2ptWdIBvwFBVV95cUxOeE90UGFZakl5aVA0X08zblNLUS1Pa0ZUMl9JU1BZRF8wZXFqZVNaWHN4MmtwZXBsa0RvS2NZRnNYSXlNVENmMy0wa3ByX1ZXSXFOZmp2ekRSZjhEQk5OWnY2ZXFDUTFFb3lYUU41OHQwQUlnQWEwUlhzUl80NjA2VVdCWGtYUmFqSncwNFhMRjk1aks3X3l0eW5oVWV3eFMyYUxGelV3LTNSX201S25nR3dEdUZiXzB4cEFiQ2ptWQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">butterfly skin</span>
-
-<span class="news-basis">Link: “butterfly skin” → predicted indication “junctional epidermolysis bullosa” (L5)</span>
-
-Source: [Demócrata](https://news.google.com/rss/articles/CBMivwFBVV95cUxOeE90UGFZakl5aVA0X08zblNLUS1Pa0ZUMl9JU1BZRF8wZXFqZVNaWHN4MmtwZXBsa0RvS2NZRnNYSXlNVENmMy0wa3ByX1ZXSXFOZmp2ekRSZjhEQk5OWnY2ZXFDUTFFb3lYUU41OHQwQUlnQWEwUlhzUl80NjA2VVdCWGtYUmFqSncwNFhMRjk1aks3X3l0eW5oVWV3eFMyYUxGelV3LTNSX201S25nR3dEdUZiXzB4cEFiQ2ptWdIBvwFBVV95cUxOeE90UGFZakl5aVA0X08zblNLUS1Pa0ZUMl9JU1BZRF8wZXFqZVNaWHN4MmtwZXBsa0RvS2NZRnNYSXlNVENmMy0wa3ByX1ZXSXFOZmp2ekRSZjhEQk5OWnY2ZXFDUTFFb3lYUU41OHQwQUlnQWEwUlhzUl80NjA2VVdCWGtYUmFqSncwNFhMRjk1aks3X3l0eW5oVWV3eFMyYUxGelV3LTNSX201S25nR3dEdUZiXzB4cEFiQ2ptWQ?oc=5)
 
 ---
 

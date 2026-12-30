@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Palonosetron. 4 predicted indications."
 permalink: /news/palonosetron/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # Palonosetron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Palonosetron?">
-<strong>Palonosetron</strong> currently has <strong>14 news articles</strong>, with 4 predicted indications.
+<strong>Palonosetron</strong> currently has <strong>13 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Palonosetron with the latest
 <p><a href="{{ '/drugs/palonosetron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (13)
 
 ### [Elderly woman suffers migraines at airport pole 1, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPRDFaa0h1YXdGeE94T0J1cDJ0dGRJUGxycTYtbHpyQnpnTnUzMUU5YVlFTkI4SzZGa3RnR0VDUEthWE9abjdYX24yMl8wQkVMWmUxZ1NDazZwZHBBbXdwZXpYNVNYYUJ6MTk5SWxITktUSGs0UDV0RUtFT3dBWGJ2U01pUzIyd0hEekpZYWNmUkFBenBJa1lOMXpOVWw3aUpmSFRROXVVSWxBS1VTT3VMSjludktTNkQydWxfR3BVUjlUMzVHZGs3WG13?oc=5)
 
@@ -165,16 +165,6 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3anZha2NM
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L4)</span>
 
 Source: [India Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFNtUzlqS1RpZ3JlQlBoZnhVVnlJZEEzWnN3eUVjMGZRZE1fNTk4VnZfWVRtcU9TVnd4S2d4dkR5eDQwTXhEbHYzSlRIUzZlUUNvSzI2ekQtWkw4MmRMR2ZvV2xCV3UwOUVNVHV5cGZIWnlpSWZ6eThEdTdxMGVTeXR3WG8yTUxYUDNZaXRWYVZnWmlFbnlGSVRWWjc3NzNnSXRSQW9vXzJIRldJYnhZN05ieFpEbjNrZmVIRnphaHpDQVFNRXluUtIBzgFBVV95cUxQbGZXSl9FS0dHLXF6YTVScF9RTWEySDFMRUt5Rnd5RG02MXp6ZTFYTGNDNW1oT1Z2S0dFc0NTc3pKb3Zibl91ZGZ2V2xIQmZiR3NBRDdIWjVRNEk1TnRKSENhUmNlVFVqbktnUjNRSE93ZDFOV0phT1FWWjRrdk0wb1JQNUY5REZDSW1XTHI2ekZORDVBR2dkNWIxLTJPN3diNzR6dlpjdlgwY195UHBDRDVhWFBDME05dllXVHU5ZjVYeFdGeFM0RlRvb1lUQQ?oc=5)
-
----
-
-### [‘Doctors said it was MIGRAINES but it was TWO STROKES’](https://news.google.com/rss/articles/CBMidEFVX3lxTE16cndWaXJ3OXA0eHlOSUdBeEJXREd0a3V6YkFGQ1RMZVlWNEpPLXBiejQ1WmhqMGN2WTFZYmJ4ZGEtVDd4QUhzX2pFbXU3eDFUMHNZelZwbVVhTE9xS1kzX0RDSzhqT2VFQXc4LUNuaGNKeEdV?oc=5)
-
-2026-11-30 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L4)</span>
-
-Source: [NeedToKnow.co.uk](https://news.google.com/rss/articles/CBMidEFVX3lxTE16cndWaXJ3OXA0eHlOSUdBeEJXREd0a3V6YkFGQ1RMZVlWNEpPLXBiejQ1WmhqMGN2WTFZYmJ4ZGEtVDd4QUhzX2pFbXU3eDFUMHNZelZwbVVhTE9xS1kzX0RDSzhqT2VFQXc4LUNuaGNKeEdV?oc=5)
 
 ---
 

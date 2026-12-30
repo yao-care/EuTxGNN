@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Sorafenib. 6 predicted indications."
 permalink: /news/sorafenib/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Sorafenib News
@@ -39,6 +39,36 @@ This page combines the AI-predicted indications for Sorafenib with the latest he
 </div>
 
 ## Related News (50)
+
+### [Review Maps MicroRNA Links to CDK4/6 Inhibitor Resistance in Breast Cancer](https://news.google.com/rss/articles/CBMioAFBVV95cUxQN1BUM0lndGVsMm9jbk94RWRYVmZKUmJrMGtOWGJQN3R4NGp3eWhBNVU5MFdGSzZLNGF1d0JTenYxZnBWLU55VXZMcnA3NnZSNTZ3X3BqMHYxWnNiLWw3ZUEwRmE5Q2tfdS00elNZXzFETG1fblN0NjdxRzIxenJmajVJUTBOU3pwcWxlS21QcUlfZFRoVWtNcE1feUFVQzU1?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQN1BUM0lndGVsMm9jbk94RWRYVmZKUmJrMGtOWGJQN3R4NGp3eWhBNVU5MFdGSzZLNGF1d0JTenYxZnBWLU55VXZMcnA3NnZSNTZ3X3BqMHYxWnNiLWw3ZUEwRmE5Q2tfdS00elNZXzFETG1fblN0NjdxRzIxenJmajVJUTBOU3pwcWxlS21QcUlfZFRoVWtNcE1feUFVQzU1?oc=5)
+
+---
+
+### ['Bachelorette' Star Katie Thurston, 35, Closes Out 2026 by Reclaiming the Hawaii Trip Breast Cancer Took From Her](https://news.google.com/rss/articles/CBMiogFBVV95cUxPMThxWXlyWERoU3h6aURYQzA5QW9oZ1RQeU5DMXgwaW5qZ0xQYWZ6YXVUalpXSFU4UkV3N2p1aFJLekltUzZDLWZOVllMbDNsOU4welBqMDg3d0hBbnMtenVheFpWdDZzX3dVWUdlSzJ5ZlNkQ1JCQkJLS1ZlT3R0RWIyOTZKSmh3X2hMMmtxQzFtQ0FEQ2ZOYnMtTGF5MWVsSUE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [SurvivorNet](https://news.google.com/rss/articles/CBMiogFBVV95cUxPMThxWXlyWERoU3h6aURYQzA5QW9oZ1RQeU5DMXgwaW5qZ0xQYWZ6YXVUalpXSFU4UkV3N2p1aFJLekltUzZDLWZOVllMbDNsOU4welBqMDg3d0hBbnMtenVheFpWdDZzX3dVWUdlSzJ5ZlNkQ1JCQkJLS1ZlT3R0RWIyOTZKSmh3X2hMMmtxQzFtQ0FEQ2ZOYnMtTGF5MWVsSUE?oc=5)
+
+---
+
+### [Researchers Discover a Potential New Way to Fight Treatment-Resistant Breast Cancer](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVVROQ2QxZHZ0cDMxQkFmR3pCNzB1YXNQZ2FYRDNiTV81Q2FDUlBvYXhnTVFSRTV1UUViTkJoZmFGNDU2c1R6TTlnSDlNTjQtYUphMlRFZkkyb1ZGZzR5MDVsT2R3OUVMZUw1MDVYYW9haGRGeldqMDBRRmphNUNHX2pvZnFLeGt0M05kUkZnbjVrTnpwcWxvSHVfRnY4QXk0NkFFenkzdVNVOWdHT1N6WFBsQUtNRGNSZ0FFOE5tVE91UQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [GreaterGood](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVVROQ2QxZHZ0cDMxQkFmR3pCNzB1YXNQZ2FYRDNiTV81Q2FDUlBvYXhnTVFSRTV1UUViTkJoZmFGNDU2c1R6TTlnSDlNTjQtYUphMlRFZkkyb1ZGZzR5MDVsT2R3OUVMZUw1MDVYYW9haGRGeldqMDBRRmphNUNHX2pvZnFLeGt0M05kUkZnbjVrTnpwcWxvSHVfRnY4QXk0NkFFenkzdVNVOWdHT1N6WFBsQUtNRGNSZ0FFOE5tVE91UQ?oc=5)
+
+---
 
 ### [Signs you could have breast cancer that DOESN'T cause lumps - Daily Mail](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSnp0Tzd1NjNiZnhlTTFVWGpoaGlpRjJyT0JvdE8zQnVtdmxmRUh0QXJBbEFoamtmYlh4U2VXRU92cWxqbTNvRFF1YjZqeDJnalhWM0NYbEUzbFhmVTVaTk1ZNWNtd01aUEtUSDJuTTVXSXBjVnA2TnFiRVktdW1BOGdhdzRKaHFwVE5FeW9iS2Z6MzlubnY4cVJhaXdYVk43MXY3RDVCcWkwTW9scWRFckJudDc5Z1Y5Wk1FcHJLWXpqbG8ydFpudmRwejdGS09GY2dmbkNsa1k3VkVnY3JKQnk3UQ?oc=5)
 
@@ -150,6 +180,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EVl9zTzB
 
 ---
 
+### [Scientists discover a hidden weakness in one of the deadliest forms of breast cancer - Medical Dialogues](https://news.google.com/rss/articles/CBMizgFBVV95cUxOOXI4bVUtS3QzMXRtUl93d3NRanFMaE1qMzkyaGdKSUk3eTVMSkh6UV93RnByNWxybEtTaEFlcFk0SWVGS01WeEdfUm9LdS0yX0ZROVhldkMzUHhwdFo0Q0FHc2hkQlhPZ3JMMndyU3JrNXc1S1RRanhsVnNud1R5cG0wQ2htUndhYWt1dFdfSVl6bXNSUm1wRFAtaGtXWjljeGdFU3B4cVJWUGlQSlk4VGxkSk03VGlYNmhQNkFZNk81cG12SmRRWExZTDFoZ9IB0wFBVV95cUxPT0JqbzJ1UWt5Nk5wcDVLdVVFWmR3djdOMUQwM21ucWZvZkRkUWlqbGQwT3g2TS1sNklYcGtOaU5CMTdUcFdudXAyTEZuTnY4cEpQeVkxRG1yUEFheE1POE1iWWt6Z3JxOXFhWl9FODY5cU12REdDby1VMnE5c2t3UUxuX3ZKWExZVDlGUENzSHdvUm40Wko1WVlwc0lMS2N6OEp2QlpRSjhNMF9jcHVPczVyY2ZxQzFOUzdsUlUtcGNncTZmSnBMOVJOYmVZMW5ZM3ow?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMizgFBVV95cUxOOXI4bVUtS3QzMXRtUl93d3NRanFMaE1qMzkyaGdKSUk3eTVMSkh6UV93RnByNWxybEtTaEFlcFk0SWVGS01WeEdfUm9LdS0yX0ZROVhldkMzUHhwdFo0Q0FHc2hkQlhPZ3JMMndyU3JrNXc1S1RRanhsVnNud1R5cG0wQ2htUndhYWt1dFdfSVl6bXNSUm1wRFAtaGtXWjljeGdFU3B4cVJWUGlQSlk4VGxkSk03VGlYNmhQNkFZNk81cG12SmRRWExZTDFoZ9IB0wFBVV95cUxPT0JqbzJ1UWt5Nk5wcDVLdVVFWmR3djdOMUQwM21ucWZvZkRkUWlqbGQwT3g2TS1sNklYcGtOaU5CMTdUcFdudXAyTEZuTnY4cEpQeVkxRG1yUEFheE1POE1iWWt6Z3JxOXFhWl9FODY5cU12REdDby1VMnE5c2t3UUxuX3ZKWExZVDlGUENzSHdvUm40Wko1WVlwc0lMS2N6OEp2QlpRSjhNMF9jcHVPczVyY2ZxQzFOUzdsUlUtcGNncTZmSnBMOVJOYmVZMW5ZM3ow?oc=5)
+
+---
+
 ### [When Imaging Guides Complex Visceral Surgery in a Giant Dedifferentiated Retroperitoneal Liposarcoma: A Case Report](https://news.google.com/rss/articles/CBMi6AFBVV95cUxORGVSRmtxN1Izby1ibGN3NW9iWjFWdmNLZnRQX0FlUEVMdF9scXBSa2JqMlU5UTVQeFkzNHAtazBSVlBQV3Q5WTh3WUZ3cUp3VUNUblhrODFRcFRtOHZIdEFLdGpNUTRXZDVrS2UtcWk5Vkd6SWFmbGh2YTNFZ1ZxdnBDRUNLaG52UExBWnMtam0zSmxscUJpOWdVRmNUbVg5ZVhLeXQyMTJwanFSclphQUZjbmxUNHkxOWxGM0JUd1RVd003SmpreVFwWnVEM0RBSU5KdWpjQ285WHdINDFCemdXVFdmR1df?oc=5)
 
 2026-12-24 <span class="news-indication-tag">liposarcoma</span>
@@ -157,6 +197,26 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EVl9zTzB
 <span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi6AFBVV95cUxORGVSRmtxN1Izby1ibGN3NW9iWjFWdmNLZnRQX0FlUEVMdF9scXBSa2JqMlU5UTVQeFkzNHAtazBSVlBQV3Q5WTh3WUZ3cUp3VUNUblhrODFRcFRtOHZIdEFLdGpNUTRXZDVrS2UtcWk5Vkd6SWFmbGh2YTNFZ1ZxdnBDRUNLaG52UExBWnMtam0zSmxscUJpOWdVRmNUbVg5ZVhLeXQyMTJwanFSclphQUZjbmxUNHkxOWxGM0JUd1RVd003SmpreVFwWnVEM0RBSU5KdWpjQ285WHdINDFCemdXVFdmR1df?oc=5)
+
+---
+
+### [Breast Cancer Review Finds Vascular Links to Endocrine Resistance Unproven](https://news.google.com/rss/articles/CBMioAFBVV95cUxPOTNHcXdnTWdtOVcyZ0U3NHBzd3ZXV3JsVVQwLWw2M21pZ3c2c3MxRXFLRENrazducmxSTDNmSTFRMUZsLWM4a1lVbDRIMUgzUi1uc084cm9iX2tUa1h3YjA0SnRtRXZJMHdTSnBkb0xnMlYzNTJXSDBJWWJvRkFwalhfd3VNQ1JkMGlhOFFEcFBYYzExUGFDRzk4OXJoVmdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPOTNHcXdnTWdtOVcyZ0U3NHBzd3ZXV3JsVVQwLWw2M21pZ3c2c3MxRXFLRENrazducmxSTDNmSTFRMUZsLWM4a1lVbDRIMUgzUi1uc084cm9iX2tUa1h3YjA0SnRtRXZJMHdTSnBkb0xnMlYzNTJXSDBJWWJvRkFwalhfd3VNQ1JkMGlhOFFEcFBYYzExUGFDRzk4OXJoVmdw?oc=5)
+
+---
+
+### [Breast Cancer Research Highlights From ESMO 2026 - Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5)
 
 ---
 
@@ -477,66 +537,6 @@ Source: [Deadline News](https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ1V
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcmdsSkR6dGdfOGFJTXRWSTMwcnRya056bUdQY3daNGlZZ2dKbVpuQkZYQWgtSE0wcGFHRXFIWmp6SjlJVGxEMk5SRUltNV9RbzJEOXlRWVhKS25NeHljTFJBdjhCbnJrdTFSV2xHUGhSNHhIRnBpZHZzR2daSWpadk9QWFV2MEZndWt3Y212aHV6NWVMTGV5cHRyMUJsU1VjMjd6ckNnS04zVmhqM2psRUFPR3drOXY3UUJhUlc5YjFMdnJhQm5ya3pSeUFFcVpUWFA1WVpub3N4SEN1UDQwU3VHSHhhVVpkUGVGOFZBMzJWeWJuMndKbg?oc=5)
-
----
-
-### [How a Patient Has Lived Nearly 40 Years With HER2-Positive Breast Cancer - Cure Today](https://news.google.com/rss/articles/CBMipgFBVV95cUxPaFRfQkRyd2xjdUpESGZlX1BmcFJlV2Nqb0lKVF9TMjBaTGo5UDRhbEdjVUtiYURrZm5UWXBqZEd2WldlVmNndDdYbzA4UmtZSDlVeGk0a3ZoVUh3SkI3UGhXNUNKU0NLaEJXMW9ObGRZN3g1bEswTGR3MVNodEZaNEk1dFlWWE4yWXhpQ3FtRDVac3M5MUE4MUZLeWplZkNYMmR2eXBR?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Cure Today](https://news.google.com/rss/articles/CBMipgFBVV95cUxPaFRfQkRyd2xjdUpESGZlX1BmcFJlV2Nqb0lKVF9TMjBaTGo5UDRhbEdjVUtiYURrZm5UWXBqZEd2WldlVmNndDdYbzA4UmtZSDlVeGk0a3ZoVUh3SkI3UGhXNUNKU0NLaEJXMW9ObGRZN3g1bEswTGR3MVNodEZaNEk1dFlWWE4yWXhpQ3FtRDVac3M5MUE4MUZLeWplZkNYMmR2eXBR?oc=5)
-
----
-
-### [AI model flags chemotherapy benefit in intermediate-risk breast cancer](https://news.google.com/rss/articles/CBMimwFBVV95cUxONXdhZGNSdXNsbGVlTTAtdXUyWmwwMFE3NGdFaVZMeGpBd21OWEROeVZKWkI2YjY1bWtRRjQ4cVZiSWJWVnMwWFI2TUl6S1RBN2ZKVW1GbEdXdk51a0FaenYwS2FzUEdIazVNXzRHbUY3NEZqdE5RVzZ0YkZEVTJ0Q19sbnI4RkVxbU5FOGJMODUwNFF6cHlrM2w5OA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxONXdhZGNSdXNsbGVlTTAtdXUyWmwwMFE3NGdFaVZMeGpBd21OWEROeVZKWkI2YjY1bWtRRjQ4cVZiSWJWVnMwWFI2TUl6S1RBN2ZKVW1GbEdXdk51a0FaenYwS2FzUEdIazVNXzRHbUY3NEZqdE5RVzZ0YkZEVTJ0Q19sbnI4RkVxbU5FOGJMODUwNFF6cHlrM2w5OA?oc=5)
-
----
-
-### [Dr Tarantino on AI-Based Patient Selection for Chemotherapy De-escalation in PHERGain and PHERGain-2 in HER2+ Early Breast Cancer](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWkJ3NGFacUVibERFV2tGUzJlRnZRcEg1Vnd0cW5PWC0xeWkxTXN0TWIzTHJuUDJQWVV6NzNBY21rcW82ZDRoVUVVdE43UHJrQ3FYeFlwZlNkZ3k3MTg0VHF2SHliQmd6QUJudVV0OWN1TkN0U0RNTWNXRWQ4UFpFTlBBTmRBOEEtUDViclM0bDVtYnV0RThTNXZ1cnhoZWlPVndvRFdiZUJHSnd1Y293WWozQTVRYS1XWHBJLS02SmhLdDhHYkRfZ0dWSDRIeTRuVTZGdkZjNUFZOUpLa2hvem85NlIxaFBqWThUQ3Fn?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWkJ3NGFacUVibERFV2tGUzJlRnZRcEg1Vnd0cW5PWC0xeWkxTXN0TWIzTHJuUDJQWVV6NzNBY21rcW82ZDRoVUVVdE43UHJrQ3FYeFlwZlNkZ3k3MTg0VHF2SHliQmd6QUJudVV0OWN1TkN0U0RNTWNXRWQ4UFpFTlBBTmRBOEEtUDViclM0bDVtYnV0RThTNXZ1cnhoZWlPVndvRFdiZUJHSnd1Y293WWozQTVRYS1XWHBJLS02SmhLdDhHYkRfZ0dWSDRIeTRuVTZGdkZjNUFZOUpLa2hvem85NlIxaFBqWThUQ3Fn?oc=5)
-
----
-
-### [GLP-1 Receptor Agonist Use Linked to Lower Mortality After Breast Cancer Diagnosis - Pharmacy Times](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSmJtTzNIdVplVmdFclYtTUt6VU9TNXQwSHlTY3Q5bFhqdlhjQ0hpcUt1UGFPQ2JhLUZ3eHNOZVp2UXZFUlNHSWR6MjBMUXdaYTJfY3d3dFAtek13NnJpWWNwa0R6dkFXdGhSRmZhaEVjUVI5c09abHBJMVBUeUhpRHJpNlh2Ni02Y2M0RC1RWl9OTHhFR1o1RnpIM1dGd3ZYSUNfcnBGcmxCVXFocWE0d0wtOU91bDla?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSmJtTzNIdVplVmdFclYtTUt6VU9TNXQwSHlTY3Q5bFhqdlhjQ0hpcUt1UGFPQ2JhLUZ3eHNOZVp2UXZFUlNHSWR6MjBMUXdaYTJfY3d3dFAtek13NnJpWWNwa0R6dkFXdGhSRmZhaEVjUVI5c09abHBJMVBUeUhpRHJpNlh2Ni02Y2M0RC1RWl9OTHhFR1o1RnpIM1dGd3ZYSUNfcnBGcmxCVXFocWE0d0wtOU91bDla?oc=5)
-
----
-
-### [Surgery Omission Feasible for Certain Patients with HER2-Positive Early Breast Cancer - Inside Precision Medicine](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNXNZQ3hBUi1EVTNuc1V5R0dodjMzS0UyVDhVdzM5Z2J5VUFHNnpubWhYbC1yc1VuaGdUMlNVQ0JDWjZPLXJkUnp4bE1UWHNINUtQRG0weXFrSDFrTUZLd0xXVkJ5cWgyOE82a3VXMUNYRWh0eDVtcEtDbVc2WldaUThqc3doTUQ2alhuN21wOU1EdTM2WEFzZ1RoZGE5V3Zwc2lUMldyWk1TY0trYXYwTGRBQWtlNXE3SEY5VGxiSkFVRUhKa1pJaWN2OVhPcTJzUkxTSERQeDhNQQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNXNZQ3hBUi1EVTNuc1V5R0dodjMzS0UyVDhVdzM5Z2J5VUFHNnpubWhYbC1yc1VuaGdUMlNVQ0JDWjZPLXJkUnp4bE1UWHNINUtQRG0weXFrSDFrTUZLd0xXVkJ5cWgyOE82a3VXMUNYRWh0eDVtcEtDbVc2WldaUThqc3doTUQ2alhuN21wOU1EdTM2WEFzZ1RoZGE5V3Zwc2lUMldyWk1TY0trYXYwTGRBQWtlNXE3SEY5VGxiSkFVRUhKa1pJaWN2OVhPcTJzUkxTSERQeDhNQQ?oc=5)
-
----
-
-### [Self-Organization of Invasive Breast Cancer Driven by the Interplay of Active and Passive Nematic Dynamics - APS Journals](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0bXRyeThTVkdEdjNkUHJyTzR4bkcwRzg0ZXZheWpBMEtQcWI4c21CMEFERkpuUVJyNG51ZHZiUWJXMHhKTmxVMkFGQnpYdkNnZFo3M3N2SDZXVEhELWlNbzJYMmZEUQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [APS Journals](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0bXRyeThTVkdEdjNkUHJyTzR4bkcwRzg0ZXZheWpBMEtQcWI4c21CMEFERkpuUVJyNG51ZHZiUWJXMHhKTmxVMkFGQnpYdkNnZFo3M3N2SDZXVEhELWlNbzJYMmZEUQ?oc=5)
 
 ---
 

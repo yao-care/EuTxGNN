@@ -3,9 +3,9 @@ layout: default
 title: "Hodgkin lymphoma (hodgkins lymphoma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Hodgkin lymphoma (hodgkins lymphoma). 5 articles, 7 related drugs."
+description: "Health news about Hodgkin lymphoma (hodgkins lymphoma). 4 articles, 7 related drugs."
 permalink: /news/hodgkins-lymphoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-30
 ---
 
 # Hodgkin lymphoma (hodgkins lymphoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Hodgkin lymphoma (hodgkins lymphoma)?">
-<strong>Hodgkin lymphoma (hodgkins lymphoma)</strong> currently has <strong>5 news articles</strong> and 7 related drugs.
+<strong>Hodgkin lymphoma (hodgkins lymphoma)</strong> currently has <strong>4 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page brings together the latest health news about “Hodgkin lymphoma” an
 </ul>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Now Enrolling: EA4241/TARGET-HL for Patients With Hodgkin Lymphoma - ECOG-ACRIN Cancer Research Group](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbS15YnZWQU95SVczUFRMdEc4MWxrbmREM3RTa3lvZzVadlNnZjRTSmtTMl9ad2p1R1dyOVBHNEVRZHNfMDdpZWpwYWd2WTdDTU9ZTGszSDUzRThFWDVhTkZneGJjdlR1OFpoeWFiUGxld2hlQ29tWmVzNjBVVl9wQmhpVXFtblJLclFfR3ZpLUFMV0Vvb2drRkpR?oc=5)
 
@@ -66,14 +66,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxNb2JrSk
 2026-12-04
 
 Source: [InForum](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaHhfT080cU1nQVlod3ExMFYxVzJIN3VKSjlzVXRWdGR0S2tOcDlPc1pBVS1DVGd6TFphckpyVG9TMVdfRTRwcjJOR1FKQUR2dkI1NzBHQVpIZ09nQWZGRlVienR6SWhwMDZ5M0d0dWNKVUhYTUI2cE9sN0tmcEdtNC1kNG1DLTBQMWJ2cFdaS3Z5RGdlZlk5UTFGTk13TS1iMXJDUW9KMTRVVWNwYmd3UEZtbmIwTnBVbXpxNGZjTHNiTV9mRU05WkpnSVQzNW9RSldacDdR?oc=5)
-
----
-
-### [‘It feels like a second chance’: Delta Goodrem on surviving Hodgkin's lymphoma – and the 7 symptoms to know - Women's Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSklyWGpHVWpJWlNjd0Njdi1aZEg3V3U2MUtkMDl5VFlmaF9mWmxEYnU0R3RMeGUyZGRSVGNVU08teXNZOXp3SHBDcWFtMWNQZDhOekUxaUMxMmxBU1FwTEszSFVodlhfX3hZRm5Wd0tOYmVxOElxLTJsellsRC1VOUt5YmpvOGJxWWx2S21GZXNCWUhXVnBSZjY5OA?oc=5)
-
-2026-11-30
-
-Source: [Women's Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSklyWGpHVWpJWlNjd0Njdi1aZEg3V3U2MUtkMDl5VFlmaF9mWmxEYnU0R3RMeGUyZGRSVGNVU08teXNZOXp3SHBDcWFtMWNQZDhOekUxaUMxMmxBU1FwTEszSFVodlhfX3hZRm5Wd0tOYmVxOElxLTJsellsRC1VOUt5YmpvOGJxWWx2S21GZXNCWUhXVnBSZjY5OA?oc=5)
 
 ---
 

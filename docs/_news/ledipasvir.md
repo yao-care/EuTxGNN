@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ledipasvir. 10 predicted indications."
 permalink: /news/ledipasvir/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Ledipasvir News
@@ -43,6 +43,36 @@ This page combines the AI-predicted indications for Ledipasvir with the latest h
 </div>
 
 ## Related News (50)
+
+### [2026 Hepatitis Highlights: Top 10 Most-Read Stories on Contagion - Contagion Live](https://news.google.com/rss/articles/CBMijgFBVV95cUxPeU4xODdYOHE4bS1IMExWZGxyTnNCeFpOSjBuZURGaHByZi1VQ1pqT3hqa0Y2X25HTXZqUFlzaGoxSjBMQ01rcHR3aW5PWFl6ZlhjZU5TVHd3aUR1bHFIRHd6YTRHdENoVnF4dUw2eW1uZ2hCM1UwZFZTYUVZRTlLRTBOUXk4TmtjUjRLd0Vn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Contagion Live](https://news.google.com/rss/articles/CBMijgFBVV95cUxPeU4xODdYOHE4bS1IMExWZGxyTnNCeFpOSjBuZURGaHByZi1VQ1pqT3hqa0Y2X25HTXZqUFlzaGoxSjBMQ01rcHR3aW5PWFl6ZlhjZU5TVHd3aUR1bHFIRHd6YTRHdENoVnF4dUw2eW1uZ2hCM1UwZFZTYUVZRTlLRTBOUXk4TmtjUjRLd0Vn?oc=5)
+
+---
+
+### [State refused to fast track compensation for dying Hepatitis C victim Brigid McCole - The Irish Times](https://news.google.com/rss/articles/CBMiygFBVV95cUxPTFE3SGltTko5RHpsa0RUNm5pNmhnbkZUZHRMTlFFWm9YS1RjUWduS0dSUHBLcER5WVltMk01NVhXNk1vUkFlMWlRS3l1UWQ0bkRWREEyVkM3enI1RmxPaE9mMkthQzA3cmVTc2pvTnk1aTJyVlYxV1Rka3JNTDR2RkVWdXdkVEphb0twM0xna1V5TFZxX2cxMGlldS0ycFE4ejZmYkZkbmdrLUFqT1Y3Z014ZG10aHZwZGJ3VXlXLU93cnMyTlNpempB?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [The Irish Times](https://news.google.com/rss/articles/CBMiygFBVV95cUxPTFE3SGltTko5RHpsa0RUNm5pNmhnbkZUZHRMTlFFWm9YS1RjUWduS0dSUHBLcER5WVltMk01NVhXNk1vUkFlMWlRS3l1UWQ0bkRWREEyVkM3enI1RmxPaE9mMkthQzA3cmVTc2pvTnk1aTJyVlYxV1Rka3JNTDR2RkVWdXdkVEphb0twM0xna1V5TFZxX2cxMGlldS0ycFE4ejZmYkZkbmdrLUFqT1Y3Z014ZG10aHZwZGJ3VXlXLU93cnMyTlNpempB?oc=5)
+
+---
+
+### [A 22-Year-Old Woman Drank About 10 Cans of an Energy Drink a Day for 2 Weeks and Was Admitted With Acute Hepatitis - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMijAJBVV95cUxOdFFNSy1rd3ZwcGxYbmoxXzJyTnliZWFRSUFaNnd6b2NSU3pjbVdUUGg3V2JUV0tLWVMzVGtROFZxSGFETlNUU2pGdklQUTV5T3dWUDk5QzV1YlREbWFpZXhJVWladmc2d29yVlR5c2huc3ZfVEh6T2x5V216Z0hKcjZWT1NKTldlelZtelZwWU1hVG1CZ18wYVJMOVVCcmlMeXVxRktSeEZFQzdCY2hqbVJBN3pPZGZDMlFCMng5MFpad05NUTNLZllrNTJuRFR6TTRhODRITUVybE5ZWk5pZzVEb3M1SkhTXzdEQmxwbGh1ek1FYXpxcXRFS1VCUWdkYndMVjJVZnkwMDFn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMijAJBVV95cUxOdFFNSy1rd3ZwcGxYbmoxXzJyTnliZWFRSUFaNnd6b2NSU3pjbVdUUGg3V2JUV0tLWVMzVGtROFZxSGFETlNUU2pGdklQUTV5T3dWUDk5QzV1YlREbWFpZXhJVWladmc2d29yVlR5c2huc3ZfVEh6T2x5V216Z0hKcjZWT1NKTldlelZtelZwWU1hVG1CZ18wYVJMOVVCcmlMeXVxRktSeEZFQzdCY2hqbVJBN3pPZGZDMlFCMng5MFpad05NUTNLZllrNTJuRFR6TTRhODRITUVybE5ZWk5pZzVEb3M1SkhTXzdEQmxwbGh1ek1FYXpxcXRFS1VCUWdkYndMVjJVZnkwMDFn?oc=5)
+
+---
 
 ### [OMS, de la hepatitis a la malaria, muchos países eliminaron enfermedades - ANSA Latina](https://news.google.com/rss/articles/CBMiigJBVV95cUxOTHN5OXhkaGJycnBhZjVrcHNKcktIcERFelJ1Tm5RaGNsSG1yWUVSS0dFUnhmMmd4Z0hocmZjZ1F5RW9TRWQ5TjlCQlduaWFibG4xM1A0cllDZldVbDdrT3lSdEVVTzFybjdyU0kwM2hLSElISUpmckFiVzMzamFUZnp3elgwSmxGOWI0TXNCcC1ET1Z1Z1Ffb0E2RDNEMG4tcV9GX1BXQmx2MV9zaWVDdnNSU3VVaEJrbnN3TTBKdEl2Zk5FZTBpbk83M1lvWEhzd2kxVmZfQ1B3d0Q2UVRObWZXdUJlbHo2akUzdFBZZmpLUEhOcHNGZDJLOWQ1cEJKOUtFaEJQdXVEUdIBjwJBVV95cUxQX09IZFlLXzRRUlltZFU3Y1J3ZExWSVNSRXVIZTV1eklPa3J3UWc4Y3kzWVYtRW4waEFqY0JySFNRb1pCMzBFVlhLOEVqS2p4UElTM3JUMnNMdXJienRHZld6LTRVQnQ2RENiR3lCb2xfTTBLdUlyQVVnWHlXbC1aZk1HTDdCbUpBaENQdzdDVGt3ZnIyMHFhWkIwUF9ROTQ3SVpEemUxLVZha05uM3k4Znh2Q2dJLU81STJwVXFndjFMYmdQS2hEbmp4Q1RULXFueEhBRnRLZmNlRF8yMnlxdmx4QlNJYkhWdTdpRWZfM3NRTk5TbS16c1psS19EeW5maTV1azVGU2wwb2hRRjdR?oc=5)
 
@@ -511,36 +541,6 @@ Source: [mypanhandle.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOS
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [amfAR | The Foundation for AIDS Research](https://news.google.com/rss/articles/CBMiekFVX3lxTE5FSDVpR2xwM19EdWF6Qzl3NHpXcHZsVjdVOEQ2bTl2TTdXc1A1V2NIaHkwMkc4bHpjM29HLTQ3Y3daNUJpOHdHdDV3NmFCMHRMLVpKeXd0d0gtNnVBS2gyVDNDSEFXbkdTbG8xRXZna282bWpERWtnS09n?oc=5)
-
----
-
-### [Ten years without HIV action plan, four left to end AIDS - EU Perspectives](https://news.google.com/rss/articles/CBMiekFVX3lxTE1fYVJ0eDMxTnFIc29sYUtYZjAyalpCZDYyYU53dFo4eUFSZXBqUExZQ2l4aGhPV1ZUTmRIZUpBSjJKTFdtRFNub21ZcXl0VlVxQ2owWU1ZN3NTaDhmbHQwTHNxLW1CWU9wUmRlV1FGUmsyaFZRb1hZR0dn?oc=5)
-
-2026-12-17 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [EU Perspectives](https://news.google.com/rss/articles/CBMiekFVX3lxTE1fYVJ0eDMxTnFIc29sYUtYZjAyalpCZDYyYU53dFo4eUFSZXBqUExZQ2l4aGhPV1ZUTmRIZUpBSjJKTFdtRFNub21ZcXl0VlVxQ2owWU1ZN3NTaDhmbHQwTHNxLW1CWU9wUmRlV1FGUmsyaFZRb1hZR0dn?oc=5)
-
----
-
-### [China approves first targeted hepatitis B fibrosis drug - BioWorld News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNd0NwOENCMXU2a2RFVVR3Y2w2MmpQRHlnQ2RVZ3RKek11TUsyY0RIbGFDWU1iZkR5ZTVVUl9ZcmNnanRsaDJHSkkxQnE5QXVlY0pBSW1CUy01ajc4bko0UW9rUlRsYTcwTUN1enNibzFYMVoyMlBsQUtFRTZwSnpDR3pwbVdjVTVSMk53VVF4WkVJbmFJd2g0bU03NXg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [BioWorld News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNd0NwOENCMXU2a2RFVVR3Y2w2MmpQRHlnQ2RVZ3RKek11TUsyY0RIbGFDWU1iZkR5ZTVVUl9ZcmNnanRsaDJHSkkxQnE5QXVlY0pBSW1CUy01ajc4bko0UW9rUlRsYTcwTUN1enNibzFYMVoyMlBsQUtFRTZwSnpDR3pwbVdjVTVSMk53VVF4WkVJbmFJd2g0bU03NXg?oc=5)
-
----
-
-### [We tested these clip-on hearing aids to see how they compare to their in-ear cousins](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYXhudjFwNUdUU3VLVmgwUUlMd0VUbG81NWlaSGtMeV9xWFdNRERfZE9XLW8tRVlpNDVlQmxxbVJxNWdrWGt0c1pMd2JCcktoZlhPQ29nY2lQenAtancteEtqeE5UV3ZVWnpFVDNIZDRXS1JQVTdTSGxsOVdMeXFmTUJ5N3NjTUF5aEtGd2k4SHZBMHlkcnc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Reviewed](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYXhudjFwNUdUU3VLVmgwUUlMd0VUbG81NWlaSGtMeV9xWFdNRERfZE9XLW8tRVlpNDVlQmxxbVJxNWdrWGt0c1pMd2JCcktoZlhPQ29nY2lQenAtancteEtqeE5UV3ZVWnpFVDNIZDRXS1JQVTdTSGxsOVdMeXFmTUJ5N3NjTUF5aEtGd2k4SHZBMHlkcnc?oc=5)
 
 ---
 

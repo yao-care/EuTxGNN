@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Omalizumab with the latest h
 
 ## Related News (50)
 
+### [El humo del tabaco puede aumentar el riesgo de alergias y asma infantil al penetrar en la piel](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQWlscjc5dW4yOU85WFZmRDA5M3F5c1FTTlB1UDk1R0FXa0hiQnpLR1JrN0hMVTB5aC0tVVNnQW1nZUJFcmt5TXZBOUNrNXMtcjdNSGhuam9qeXBUWmNfNUJ2ekZSX1dzZG5EcU4tX3VSLXNYbWMxS3RxTlhQVnFxc3V1WEhWNWpQbmFWQUJSQVhIY1dWQlRveEVRRkJxNy1LRnRsN3pKMUF4VVJYN3FYLUsyQmdhbk9tYmlYazFmZFRFRVQxYnU4blVEa1UxcUhUX1HSAewBQVVfeXFMT1VQVFFEQlIzSFFWNUozRUNobTJSRGc0TjBmOGYybzc1Yk1wSmZNdDF1R3lnTzN1NnNrT3E3SjFJOVRSLXpFVmc4cWIxSmwzYTA2dzB1d2VjbjliSjRKekxvdkRfMmp3OFhyYTJucHZjLWYtWW1ETmI4c0VaYlphMjQ5UDVTTUxtenJOelB4dzdZT1NQU1VmTGhDeVAwNTEwcTdzTXpxSWt5OXJMMWdLczg0RDJTd2FtZHJCUUtDazRtS1YzVG5PbnRVaXJieWZXSFNUNGdHdEhIR1NTQjlfVDIwM3dOOTg1czNxcGM?oc=5)
+
+2026-12-29 <span class="news-indication-tag">asma</span>
+
+<span class="news-basis">Link: “asma” → original (approved) indication</span>
+
+Source: [Infobae](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQWlscjc5dW4yOU85WFZmRDA5M3F5c1FTTlB1UDk1R0FXa0hiQnpLR1JrN0hMVTB5aC0tVVNnQW1nZUJFcmt5TXZBOUNrNXMtcjdNSGhuam9qeXBUWmNfNUJ2ekZSX1dzZG5EcU4tX3VSLXNYbWMxS3RxTlhQVnFxc3V1WEhWNWpQbmFWQUJSQVhIY1dWQlRveEVRRkJxNy1LRnRsN3pKMUF4VVJYN3FYLUsyQmdhbk9tYmlYazFmZFRFRVQxYnU4blVEa1UxcUhUX1HSAewBQVVfeXFMT1VQVFFEQlIzSFFWNUozRUNobTJSRGc0TjBmOGYybzc1Yk1wSmZNdDF1R3lnTzN1NnNrT3E3SjFJOVRSLXpFVmc4cWIxSmwzYTA2dzB1d2VjbjliSjRKekxvdkRfMmp3OFhyYTJucHZjLWYtWW1ETmI4c0VaYlphMjQ5UDVTTUxtenJOelB4dzdZT1NQU1VmTGhDeVAwNTEwcTdzTXpxSWt5OXJMMWdLczg0RDJTd2FtZHJCUUtDazRtS1YzVG5PbnRVaXJieWZXSFNUNGdHdEhIR1NTQjlfVDIwM3dOOTg1czNxcGM?oc=5)
+
+---
+
 ### [What Happened to OX40 Inhibitors in Atopic Dermatitis in 2026? - HCP Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxQeWhOemc1N1NFSVBkU0o3TFdtSHU1ZW9TbjVYZjRWU2NDb0syYWxTcWJ1bThWcWJkUlEzWVB3SzFnV2k2cGFUN1M3dXltVDdMVWtUV1BnS1JxeEdPRkpDSUgyMzhaMFFvWE45OC1CQVh2bFc3STVhSFlYQnFFemxPY3pfR0NPNnhBd2c?oc=5)
 
 2026-12-29 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
@@ -542,16 +552,6 @@ Source: [ERS - European Respiratory Society](https://news.google.com/rss/article
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
 
 Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1lINnFaU2d4VER3cU5zYVZLT2JYUkk2bC1FUU5xUFRFQlFEd20wVkVvajJXaWVBVzlFNmw1OHZoTE54MkJXbkFEVnREVkdrTUpLNWsxcHJiRl85RThjRTlxVnlIeE1Ld1JoMUp2blFCSm5jRnU2MkR3LVVXN29Vem55Uk96WkFJVEtla0dzNlRucjRNSTJ0NVN2bi0xc29ZSU1tNDgwQW5VOGkzNmNsOGpWQQ?oc=5)
-
----
-
-### [Child Still Itching Despite Medication... Consider ‘This Condition’ Instead of Atopic Dermatitis](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ictus (stroke) News"
+title: "Schlaganfall (stroke) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about ictus (stroke). 50 articles, 1 related drugs."
+description: "Health news about Schlaganfall (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
 last_modified_at: 2026-12-30
 ---
 
-# ictus (stroke) News
+# Schlaganfall (stroke) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about ictus (stroke)?">
-<strong>ictus (stroke)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about Schlaganfall (stroke)?">
+<strong>Schlaganfall (stroke)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “ictus” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Schlaganfall” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ This page brings together the latest health news about “ictus” and lists the
 </div>
 
 ## Related News (50)
+
+### [Herzinfarkt und Schlaganfall kündigen sich oft Jahrzehnte vorher an – News - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOV0VZVmlJNWpzY2JUNmc1RHViU2tvMnV2N056aTdyY0JVS1dUOXpZS3FTQWtlQzJFNnM1TEdmeGRMOE1JU2ZFT01Ud1czczMwMlpxMWNyLTU1Y0RTLUZVZlZfd19KMUF5MExDck9MTHRhMUcxRFRYRnE0WF9Qdm1vSGI0OENRZW1KenAtdU5Gc0lfcUxFWDZ5VkpaRjZLdHpiaC1VZDM3ZEwzV1pLOE5uLWxVUTNoLVprRm5vMmR1VnQ4Rkdaa1d4MGRub1VVaTdBRVE?oc=5)
+
+2026-12-30
+
+Source: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOV0VZVmlJNWpzY2JUNmc1RHViU2tvMnV2N056aTdyY0JVS1dUOXpZS3FTQWtlQzJFNnM1TEdmeGRMOE1JU2ZFT01Ud1czczMwMlpxMWNyLTU1Y0RTLUZVZlZfd19KMUF5MExDck9MTHRhMUcxRFRYRnE0WF9Qdm1vSGI0OENRZW1KenAtdU5Gc0lfcUxFWDZ5VkpaRjZLdHpiaC1VZDM3ZEwzV1pLOE5uLWxVUTNoLVprRm5vMmR1VnQ4Rkdaa1d4MGRub1VVaTdBRVE?oc=5)
+
+---
 
 ### [Lab Study Suggests Erythritol May Disrupt Brain Blood Vessel Defenses Against Stroke](https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1BXMlExRU1zS213V0RPUHhsaDc4cFFUZVY4bnhBTzk3Smd2SEtuanJBUVp6VEY0X0RIYklBTGVnbWlXYlJybG5CTjlaRVBhclJDV2MyWTlUOE9pWjVKZmtUaEI2dUNfamdBZTEzSVNHa3JfZGlPTmhFdjdqRy1IX3NRSjRVT09HY3huaEk0YU5EY3YzTERXUXc3T1ZJMG1pMzNET0c5V3VRYzZFWE44MA?oc=5)
 
@@ -165,6 +173,14 @@ Source: [Newswav](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ1ZCS3dVU
 2026-12-25
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUHBMU2pFWTl5WEJjUEh5SUhOcmh2WTU1TmVlT0NIdnVSNmR4OHEyYjhVRWpheFpxLUNyOUVyS3pDMk43VHNaZ0dYZW5tWkxZRms5bXFwOGpaMWE2MWpOYnRHR2h0cW9nd0MxNXR0VXBWWENHUUNxLWxIVWVHUnJmLVA1SFFNMVc2cW9rN05VeHJjS3gtVEZF?oc=5)
+
+---
+
+### [Early warning signs of stroke](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51ZFVwSldVUkoxNURReWs2ZkIwWm03OFl2T0c1Vk1JeXAxVk9GcFJMYXY2RXZDT3k4ai1fVndCM0lkald1SVZoZDJTWS03R2E4ek1LdzdqM3lfVHk2UjhxN3NOY2Yzckk?oc=5)
+
+2026-12-24
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51ZFVwSldVUkoxNURReWs2ZkIwWm03OFl2T0c1Vk1JeXAxVk9GcFJMYXY2RXZDT3k4ai1fVndCM0lkald1SVZoZDJTWS03R2E4ek1LdzdqM3lfVHk2UjhxN3NOY2Yzckk?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ Source: [EFE Salud](https://news.google.com/rss/articles/CBMiakFVX3lxTFBnMTlRejR
 2026-12-19
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZjE0U2tFSDlsc0NkVWc0aExKbnM1S1Vldm5qR1dLNDRGUTdoXzNRbEI2V3IyS09UQXoxekhvb1JqemthNWJMYi1DekdmVkVUVDN4NTVfczBLZGNBWHN6cG8xaHdXZm0wRjZtX283WlA0TTVOcGQtU2RuRVhoZlFBWnlEQmR1dkVYVWRkR2t5alR1dnNuTFBxdmt0T2tYQ21vY1BOdEV6b2xYanJyQUVNWVN0d0ZxTHM?oc=5)
-
----
-
-### [A medical prior-guided multimodal fusion framework for predicting early neurological deterioration after acute ischemic stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oTmVubGxNYjZvaURpTks5YUI5RHQ4TlRGMG1ubDlENlhBNks0bi1aSTNTN1hCZUFaYVd2NHpJS0hxVEliQk9mNUp0ZFhlNEg4NnZiVjVBX1FwU01XQ2dZ?oc=5)
-
-2026-12-19
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oTmVubGxNYjZvaURpTks5YUI5RHQ4TlRGMG1ubDlENlhBNks0bi1aSTNTN1hCZUFaYVd2NHpJS0hxVEliQk9mNUp0ZFhlNEg4NnZiVjVBX1FwU01XQ2dZ?oc=5)
-
----
-
-### [Ictus, il dato dei reni che ha pesato più di glicemia e grassi nel sangue](https://news.google.com/rss/articles/CBMizAFBVV95cUxPblZYcldEYjJPWWI3MTVKOEdITGY3dkE2M00zLVZvMVFRb2hWQ3E1bWRpRzY3YWJoYUkyb01WeFNMeExUa05acEhVTUljMHhHeG9odUhjZ1U0MU11X283RGNVR0xZeHhxOG5LRmlsMmlWa1Q3OFAzTEd3Y29GNDhEd000SG9SR1VWbWhlTDhJSHM1Tnl2QVlZUGw4dEhVOVlTZloyYndGYjI4UFFjc3NFRk1YckdyRVNOTjlzQTRfWVVieFpnVFNxaEREZVI?oc=5)
-
-2026-12-19
-
-Source: [Mondosanità](https://news.google.com/rss/articles/CBMizAFBVV95cUxPblZYcldEYjJPWWI3MTVKOEdITGY3dkE2M00zLVZvMVFRb2hWQ3E1bWRpRzY3YWJoYUkyb01WeFNMeExUa05acEhVTUljMHhHeG9odUhjZ1U0MU11X283RGNVR0xZeHhxOG5LRmlsMmlWa1Q3OFAzTEd3Y29GNDhEd000SG9SR1VWbWhlTDhJSHM1Tnl2QVlZUGw4dEhVOVlTZloyYndGYjI4UFFjc3NFRk1YckdyRVNOTjlzQTRfWVVieFpnVFNxaEREZVI?oc=5)
 
 ---
 

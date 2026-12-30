@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about breast cancer (female breast carcinoma). 50 articles, 11 related drugs."
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # breast cancer (female breast carcinoma) News
@@ -48,6 +48,30 @@ This page brings together the latest health news about “breast cancer” and l
 </div>
 
 ## Related News (50)
+
+### [Review Maps MicroRNA Links to CDK4/6 Inhibitor Resistance in Breast Cancer](https://news.google.com/rss/articles/CBMioAFBVV95cUxQN1BUM0lndGVsMm9jbk94RWRYVmZKUmJrMGtOWGJQN3R4NGp3eWhBNVU5MFdGSzZLNGF1d0JTenYxZnBWLU55VXZMcnA3NnZSNTZ3X3BqMHYxWnNiLWw3ZUEwRmE5Q2tfdS00elNZXzFETG1fblN0NjdxRzIxenJmajVJUTBOU3pwcWxlS21QcUlfZFRoVWtNcE1feUFVQzU1?oc=5)
+
+2026-12-30
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQN1BUM0lndGVsMm9jbk94RWRYVmZKUmJrMGtOWGJQN3R4NGp3eWhBNVU5MFdGSzZLNGF1d0JTenYxZnBWLU55VXZMcnA3NnZSNTZ3X3BqMHYxWnNiLWw3ZUEwRmE5Q2tfdS00elNZXzFETG1fblN0NjdxRzIxenJmajVJUTBOU3pwcWxlS21QcUlfZFRoVWtNcE1feUFVQzU1?oc=5)
+
+---
+
+### ['Bachelorette' Star Katie Thurston, 35, Closes Out 2026 by Reclaiming the Hawaii Trip Breast Cancer Took From Her](https://news.google.com/rss/articles/CBMiogFBVV95cUxPMThxWXlyWERoU3h6aURYQzA5QW9oZ1RQeU5DMXgwaW5qZ0xQYWZ6YXVUalpXSFU4UkV3N2p1aFJLekltUzZDLWZOVllMbDNsOU4welBqMDg3d0hBbnMtenVheFpWdDZzX3dVWUdlSzJ5ZlNkQ1JCQkJLS1ZlT3R0RWIyOTZKSmh3X2hMMmtxQzFtQ0FEQ2ZOYnMtTGF5MWVsSUE?oc=5)
+
+2026-12-30
+
+Source: [SurvivorNet](https://news.google.com/rss/articles/CBMiogFBVV95cUxPMThxWXlyWERoU3h6aURYQzA5QW9oZ1RQeU5DMXgwaW5qZ0xQYWZ6YXVUalpXSFU4UkV3N2p1aFJLekltUzZDLWZOVllMbDNsOU4welBqMDg3d0hBbnMtenVheFpWdDZzX3dVWUdlSzJ5ZlNkQ1JCQkJLS1ZlT3R0RWIyOTZKSmh3X2hMMmtxQzFtQ0FEQ2ZOYnMtTGF5MWVsSUE?oc=5)
+
+---
+
+### [Researchers Discover a Potential New Way to Fight Treatment-Resistant Breast Cancer](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVVROQ2QxZHZ0cDMxQkFmR3pCNzB1YXNQZ2FYRDNiTV81Q2FDUlBvYXhnTVFSRTV1UUViTkJoZmFGNDU2c1R6TTlnSDlNTjQtYUphMlRFZkkyb1ZGZzR5MDVsT2R3OUVMZUw1MDVYYW9haGRGeldqMDBRRmphNUNHX2pvZnFLeGt0M05kUkZnbjVrTnpwcWxvSHVfRnY4QXk0NkFFenkzdVNVOWdHT1N6WFBsQUtNRGNSZ0FFOE5tVE91UQ?oc=5)
+
+2026-12-29
+
+Source: [GreaterGood](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVVROQ2QxZHZ0cDMxQkFmR3pCNzB1YXNQZ2FYRDNiTV81Q2FDUlBvYXhnTVFSRTV1UUViTkJoZmFGNDU2c1R6TTlnSDlNTjQtYUphMlRFZkkyb1ZGZzR5MDVsT2R3OUVMZUw1MDVYYW9haGRGeldqMDBRRmphNUNHX2pvZnFLeGt0M05kUkZnbjVrTnpwcWxvSHVfRnY4QXk0NkFFenkzdVNVOWdHT1N6WFBsQUtNRGNSZ0FFOE5tVE91UQ?oc=5)
+
+---
 
 ### [Signs you could have breast cancer that DOESN'T cause lumps - Daily Mail](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSnp0Tzd1NjNiZnhlTTFVWGpoaGlpRjJyT0JvdE8zQnVtdmxmRUh0QXJBbEFoamtmYlh4U2VXRU92cWxqbTNvRFF1YjZqeDJnalhWM0NYbEUzbFhmVTVaTk1ZNWNtd01aUEtUSDJuTTVXSXBjVnA2TnFiRVktdW1BOGdhdzRKaHFwVE5FeW9iS2Z6MzlubnY4cVJhaXdYVk43MXY3RDVCcWkwTW9scWRFckJudDc5Z1Y5Wk1FcHJLWXpqbG8ydFpudmRwejdGS09GY2dmbkNsa1k3VkVnY3JKQnk3UQ?oc=5)
 
@@ -134,6 +158,30 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMickFVX3lxTE5oUUFwcjN
 2026-12-25
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EVl9zTzBmelFpUWNEQlJyUzN3Y05DNXhBNVdXUzdhZmdYdGZ4NU5JUDhfMEszWTYtZ0JONU9CWHB4bDVyQ0tiS0VMVGNmYW9hWm5VUzBNNW1RakQ2VW4tNTlEb3dWdm8?oc=5)
+
+---
+
+### [Scientists discover a hidden weakness in one of the deadliest forms of breast cancer - Medical Dialogues](https://news.google.com/rss/articles/CBMizgFBVV95cUxOOXI4bVUtS3QzMXRtUl93d3NRanFMaE1qMzkyaGdKSUk3eTVMSkh6UV93RnByNWxybEtTaEFlcFk0SWVGS01WeEdfUm9LdS0yX0ZROVhldkMzUHhwdFo0Q0FHc2hkQlhPZ3JMMndyU3JrNXc1S1RRanhsVnNud1R5cG0wQ2htUndhYWt1dFdfSVl6bXNSUm1wRFAtaGtXWjljeGdFU3B4cVJWUGlQSlk4VGxkSk03VGlYNmhQNkFZNk81cG12SmRRWExZTDFoZ9IB0wFBVV95cUxPT0JqbzJ1UWt5Nk5wcDVLdVVFWmR3djdOMUQwM21ucWZvZkRkUWlqbGQwT3g2TS1sNklYcGtOaU5CMTdUcFdudXAyTEZuTnY4cEpQeVkxRG1yUEFheE1POE1iWWt6Z3JxOXFhWl9FODY5cU12REdDby1VMnE5c2t3UUxuX3ZKWExZVDlGUENzSHdvUm40Wko1WVlwc0lMS2N6OEp2QlpRSjhNMF9jcHVPczVyY2ZxQzFOUzdsUlUtcGNncTZmSnBMOVJOYmVZMW5ZM3ow?oc=5)
+
+2026-12-25
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMizgFBVV95cUxOOXI4bVUtS3QzMXRtUl93d3NRanFMaE1qMzkyaGdKSUk3eTVMSkh6UV93RnByNWxybEtTaEFlcFk0SWVGS01WeEdfUm9LdS0yX0ZROVhldkMzUHhwdFo0Q0FHc2hkQlhPZ3JMMndyU3JrNXc1S1RRanhsVnNud1R5cG0wQ2htUndhYWt1dFdfSVl6bXNSUm1wRFAtaGtXWjljeGdFU3B4cVJWUGlQSlk4VGxkSk03VGlYNmhQNkFZNk81cG12SmRRWExZTDFoZ9IB0wFBVV95cUxPT0JqbzJ1UWt5Nk5wcDVLdVVFWmR3djdOMUQwM21ucWZvZkRkUWlqbGQwT3g2TS1sNklYcGtOaU5CMTdUcFdudXAyTEZuTnY4cEpQeVkxRG1yUEFheE1POE1iWWt6Z3JxOXFhWl9FODY5cU12REdDby1VMnE5c2t3UUxuX3ZKWExZVDlGUENzSHdvUm40Wko1WVlwc0lMS2N6OEp2QlpRSjhNMF9jcHVPczVyY2ZxQzFOUzdsUlUtcGNncTZmSnBMOVJOYmVZMW5ZM3ow?oc=5)
+
+---
+
+### [Breast Cancer Review Finds Vascular Links to Endocrine Resistance Unproven](https://news.google.com/rss/articles/CBMioAFBVV95cUxPOTNHcXdnTWdtOVcyZ0U3NHBzd3ZXV3JsVVQwLWw2M21pZ3c2c3MxRXFLRENrazducmxSTDNmSTFRMUZsLWM4a1lVbDRIMUgzUi1uc084cm9iX2tUa1h3YjA0SnRtRXZJMHdTSnBkb0xnMlYzNTJXSDBJWWJvRkFwalhfd3VNQ1JkMGlhOFFEcFBYYzExUGFDRzk4OXJoVmdw?oc=5)
+
+2026-12-24
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPOTNHcXdnTWdtOVcyZ0U3NHBzd3ZXV3JsVVQwLWw2M21pZ3c2c3MxRXFLRENrazducmxSTDNmSTFRMUZsLWM4a1lVbDRIMUgzUi1uc084cm9iX2tUa1h3YjA0SnRtRXZJMHdTSnBkb0xnMlYzNTJXSDBJWWJvRkFwalhfd3VNQ1JkMGlhOFFEcFBYYzExUGFDRzk4OXJoVmdw?oc=5)
+
+---
+
+### [Breast Cancer Research Highlights From ESMO 2026 - Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5)
+
+2026-12-24
+
+Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5)
 
 ---
 
@@ -398,54 +446,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxON
 2026-12-17
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWkJ3NGFacUVibERFV2tGUzJlRnZRcEg1Vnd0cW5PWC0xeWkxTXN0TWIzTHJuUDJQWVV6NzNBY21rcW82ZDRoVUVVdE43UHJrQ3FYeFlwZlNkZ3k3MTg0VHF2SHliQmd6QUJudVV0OWN1TkN0U0RNTWNXRWQ4UFpFTlBBTmRBOEEtUDViclM0bDVtYnV0RThTNXZ1cnhoZWlPVndvRFdiZUJHSnd1Y293WWozQTVRYS1XWHBJLS02SmhLdDhHYkRfZ0dWSDRIeTRuVTZGdkZjNUFZOUpLa2hvem85NlIxaFBqWThUQ3Fn?oc=5)
-
----
-
-### [GLP-1 Receptor Agonist Use Linked to Lower Mortality After Breast Cancer Diagnosis - Pharmacy Times](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSmJtTzNIdVplVmdFclYtTUt6VU9TNXQwSHlTY3Q5bFhqdlhjQ0hpcUt1UGFPQ2JhLUZ3eHNOZVp2UXZFUlNHSWR6MjBMUXdaYTJfY3d3dFAtek13NnJpWWNwa0R6dkFXdGhSRmZhaEVjUVI5c09abHBJMVBUeUhpRHJpNlh2Ni02Y2M0RC1RWl9OTHhFR1o1RnpIM1dGd3ZYSUNfcnBGcmxCVXFocWE0d0wtOU91bDla?oc=5)
-
-2026-12-16
-
-Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSmJtTzNIdVplVmdFclYtTUt6VU9TNXQwSHlTY3Q5bFhqdlhjQ0hpcUt1UGFPQ2JhLUZ3eHNOZVp2UXZFUlNHSWR6MjBMUXdaYTJfY3d3dFAtek13NnJpWWNwa0R6dkFXdGhSRmZhaEVjUVI5c09abHBJMVBUeUhpRHJpNlh2Ni02Y2M0RC1RWl9OTHhFR1o1RnpIM1dGd3ZYSUNfcnBGcmxCVXFocWE0d0wtOU91bDla?oc=5)
-
----
-
-### [Surgery Omission Feasible for Certain Patients with HER2-Positive Early Breast Cancer - Inside Precision Medicine](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNXNZQ3hBUi1EVTNuc1V5R0dodjMzS0UyVDhVdzM5Z2J5VUFHNnpubWhYbC1yc1VuaGdUMlNVQ0JDWjZPLXJkUnp4bE1UWHNINUtQRG0weXFrSDFrTUZLd0xXVkJ5cWgyOE82a3VXMUNYRWh0eDVtcEtDbVc2WldaUThqc3doTUQ2alhuN21wOU1EdTM2WEFzZ1RoZGE5V3Zwc2lUMldyWk1TY0trYXYwTGRBQWtlNXE3SEY5VGxiSkFVRUhKa1pJaWN2OVhPcTJzUkxTSERQeDhNQQ?oc=5)
-
-2026-12-16
-
-Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNXNZQ3hBUi1EVTNuc1V5R0dodjMzS0UyVDhVdzM5Z2J5VUFHNnpubWhYbC1yc1VuaGdUMlNVQ0JDWjZPLXJkUnp4bE1UWHNINUtQRG0weXFrSDFrTUZLd0xXVkJ5cWgyOE82a3VXMUNYRWh0eDVtcEtDbVc2WldaUThqc3doTUQ2alhuN21wOU1EdTM2WEFzZ1RoZGE5V3Zwc2lUMldyWk1TY0trYXYwTGRBQWtlNXE3SEY5VGxiSkFVRUhKa1pJaWN2OVhPcTJzUkxTSERQeDhNQQ?oc=5)
-
----
-
-### [Self-Organization of Invasive Breast Cancer Driven by the Interplay of Active and Passive Nematic Dynamics - APS Journals](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0bXRyeThTVkdEdjNkUHJyTzR4bkcwRzg0ZXZheWpBMEtQcWI4c21CMEFERkpuUVJyNG51ZHZiUWJXMHhKTmxVMkFGQnpYdkNnZFo3M3N2SDZXVEhELWlNbzJYMmZEUQ?oc=5)
-
-2026-12-16
-
-Source: [APS Journals](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0bXRyeThTVkdEdjNkUHJyTzR4bkcwRzg0ZXZheWpBMEtQcWI4c21CMEFERkpuUVJyNG51ZHZiUWJXMHhKTmxVMkFGQnpYdkNnZFo3M3N2SDZXVEhELWlNbzJYMmZEUQ?oc=5)
-
----
-
-### [After Breast Cancer, Life Is the Greatest Gift Under the Tree - Cure Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSnktd25RamNhYXVhUW1xTGpDdzhsclNLVF8xSGFGdjQyNE9GcHVVT3NCdlNqcEZaXzlpc05GVnBDTjJyS2ttbGZxa00wMWpXUWFpYVAtdDd0YWlSUnJqZHM5Vl96b3pxV3lwZ2VIak9uWEFsU3VmQ194NEpQTEtoMV9RR09Bdk5oVEI2d1RDNDJCUUJuTEE?oc=5)
-
-2026-12-16
-
-Source: [Cure Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSnktd25RamNhYXVhUW1xTGpDdzhsclNLVF8xSGFGdjQyNE9GcHVVT3NCdlNqcEZaXzlpc05GVnBDTjJyS2ttbGZxa00wMWpXUWFpYVAtdDd0YWlSUnJqZHM5Vl96b3pxV3lwZ2VIak9uWEFsU3VmQ194NEpQTEtoMV9RR09Bdk5oVEI2d1RDNDJCUUJuTEE?oc=5)
-
----
-
-### [GPR89 emerges as potential new target in breast cancer - BioWorld News](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaW1OX2Job1R0TGZIdWI0c2xaazBvd1dlUDFDREw3eWs3LVB6d0dkV0sxVXpGSWZsazFHY1ZGVVJHMk1MYzJGZ2FhLXNlN0lJNkpBV2V4Ry0wR1RXR016SV96bTRydHV3aHFFYlNyUXBJMkhwSjJycUN4VXlISDRJVXROaGdvNVRnVkEzUlp2QVhiUE5HOC1LM1lhQQ?oc=5)
-
-2026-12-16
-
-Source: [BioWorld News](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaW1OX2Job1R0TGZIdWI0c2xaazBvd1dlUDFDREw3eWs3LVB6d0dkV0sxVXpGSWZsazFHY1ZGVVJHMk1MYzJGZ2FhLXNlN0lJNkpBV2V4Ry0wR1RXR016SV96bTRydHV3aHFFYlNyUXBJMkhwSjJycUN4VXlISDRJVXROaGdvNVRnVkEzUlp2QVhiUE5HOC1LM1lhQQ?oc=5)
-
----
-
-### [GLP-1 Use Tied to Lower Breast Cancer Incidence, but Not Yet for Prevention - Oncology Nursing News](https://news.google.com/rss/articles/CBMirwFBVV95cUxOSWk5cFhzaTFjYkdsdzNkdDNFLTlNak1IY1pxTGxTM0hFcFM2X0o4QmlBOEUzMUVpVDEzUXQwU2IyRENMOFhrX1hQQU43MVBZTmlha1dNLUtBNVhFU2xlRXV0VnlMUDNQS0tGRjdhVFV3TDEtZUdQY0gxY2VMVkoxVU1ZVzZraEVLWWRHWlFDYTcyQk5FLUlid1JURWdUR3JkU2ppei1TRHhtREQxd1F3?oc=5)
-
-2026-12-16
-
-Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMirwFBVV95cUxOSWk5cFhzaTFjYkdsdzNkdDNFLTlNak1IY1pxTGxTM0hFcFM2X0o4QmlBOEUzMUVpVDEzUXQwU2IyRENMOFhrX1hQQU43MVBZTmlha1dNLUtBNVhFU2xlRXV0VnlMUDNQS0tGRjdhVFV3TDEtZUdQY0gxY2VMVkoxVU1ZVzZraEVLWWRHWlFDYTcyQk5FLUlid1JURWdUR3JkU2ppei1TRHhtREQxd1F3?oc=5)
 
 ---
 

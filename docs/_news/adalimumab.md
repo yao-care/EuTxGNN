@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Adalimumab. 3 predicted indications."
 permalink: /news/adalimumab/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Adalimumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Adalimumab?">
-<strong>Adalimumab</strong> currently has <strong>42 news articles</strong>, with 3 predicted indications.
+<strong>Adalimumab</strong> currently has <strong>41 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Adalimumab with the latest h
 <p><a href="{{ '/drugs/adalimumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (41)
 
 ### [Identifican factores predictivos de respuesta inadecuada al metotrexato en artritis reumatoide - IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOTEzcHJ0emRoYzBqUHA5b3dxa3RQUWFmd2VDRVJ0ZUd3LU9LeEFlUnE1Ui02NjNqMzRKMFhZaW5WWDZPeGFWZFlDcEdmRXRoaC12YzR1anB5bnFYZnVsaVBJdXpYeUZkZXg4V3Rkc3hnN3pwVEc0YlN1anpWMXF5YVZ1aTdqNG1MVGx1V0tDN0xLMlNfXzZXMHhMdkV2cmdzSFBwczNZbzBkUFN2dHl0ODdfRU9hT3dVc1BWSVIwNUN0aVXSAb4BQVVfeXFMTjFISjhXVmRNLTVIdEJiRE1WSTlVNXdmYVNTUHhzbF9tUWxNZElrZTU3aGxjR2VDOVRqWXJnSW0yVGdzVkUxekl1NnppUDd1a3pLb1paQjlHYXIyY0ZZV0JEek05NnpJeGlBVHdRUDY1UkFCc2Q2RmZ6Rk5ybWdnZjQ5aHpvbWd6NzRHNFNNeVpvd0hIOGlmcnZFZFlvVzhWR1FSYWVnX01kc01VYXNnZlFHWG5JSUFYS0ptT0tGdw?oc=5)
 
@@ -444,16 +444,6 @@ Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX
 <span class="news-basis">Link: “artritis” → original (approved) indication</span>
 
 Source: [iSanidad](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNnJEVHlfZDMyY3JlTnVrS0RqYm9fUm00OFVrc0I4WnI1ZkNWMlM0Wm9xUVBnMVFZWVJHVUJtYk1KVzZLUEVQNWd2S3gxUWpkR2NHWUZxS3FnZWdkdGxBQUlmeDFJckEtNFZJdzZ2UkR0Nk91bXl1VW9JQ3plclRmdzk0bDRqY0pacFJsc2FIMVQtSlRoX0J6NmNTcUc2RGcyZDFSdDhsNk9CTWhVQ3VkeXEtWERfRW9mTmZHTmVJQUhETW1aQi1vUw?oc=5)
-
----
-
-### [A single injection could help stop osteoarthritis in its tracks - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ob2lMQW1KX1R0ZzczQW11Z2s5Y0drMTBlOC1rQU9Xa2Z0X2FSY3BSU1d3TjZ3bmhBb3JMZnlNMXdFQ1RZV3ZvX3BTUlBwaGZNR0NjUURveEhISWRnbURub3ZxalNpdlF2Ul9aTU5YZw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ob2lMQW1KX1R0ZzczQW11Z2s5Y0drMTBlOC1rQU9Xa2Z0X2FSY3BSU1d3TjZ3bmhBb3JMZnlNMXdFQ1RZV3ZvX3BTUlBwaGZNR0NjUURveEhISWRnbURub3ZxalNpdlF2Ul9aTU5YZw?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Vandetanib?">
-<strong>Vandetanib</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
+<strong>Vandetanib</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Vandetanib with the latest h
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (27)
 
 ### [Andrea Necchi: Rethinking First-Line Treatment Strategies in Advanced ccRCC](https://news.google.com/rss/articles/CBMibkFVX3lxTFBUUmhpNE5vcVNmeFBBWUJwbjJXbHZZYWwyQThRUGNoU3JXMFE4bTc4bVl3Q0FBZzVzVjk1bnF1WlpjWmlaODQ0dVFzaWZrNFJWMERvMHM0bEhNUjZOTWU0VGhaaWFIRzJwVHd0bmRB?oc=5)
 
@@ -311,16 +311,6 @@ Source: [TradingView](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYjZnW
 <span class="news-basis">Link: “ccRCC” → predicted indication “clear cell renal carcinoma” (L5)</span>
 
 Source: [Pharmacy Practice News](https://news.google.com/rss/articles/CBMiywFBVV95cUxOOUR0a2pjUHZjanJPZ2RoYVAyQU01aDN1MjdOY3BpNWRfZlVsU0hHUV82ZzNTZm5zempwZFc0eEVlNHB4eHUtaFhfQmNHSmU3U0JocFVzU21rRF9CNWQxYTVUdWpmT24td01rMG9jRkEyeWFVX282bEZmODJQUWd3Ri1scVhCOVVsSW9vSXAyMWV4Zjh1dVo3NnJKazdzYkdiZU1fM1hUZHpOZFJUNC02UkZmVERlZ2M0cUdicFFadVpkN3ozSEo4YmduVQ?oc=5)
-
----
-
-### [NiKang’s HIF-2α inhibitor shows durable responses in kidney cancer study](https://news.google.com/rss/articles/CBMiigFBVV95cUxOc1I2ZFAwVXNFalNXakV1MGNfSnAzR0xPNkp0Y3J6UGZXdGVrOHUyVndqQzlZYUdvSGpZZElRSDljMnlaYWJEUmd3M2VPMVlqYlBWYm5BNldMYkgzc2VSXzlhYmE2RHlJd0R1NlMyc3ZHVy1ESU5ZQjhRcDd2a0J4Rk4za2Rkdm9UM3c?oc=5)
-
-2026-11-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
-
-<span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
-
-Source: [AllSci](https://news.google.com/rss/articles/CBMiigFBVV95cUxOc1I2ZFAwVXNFalNXakV1MGNfSnAzR0xPNkp0Y3J6UGZXdGVrOHUyVndqQzlZYUdvSGpZZElRSDljMnlaYWJEUmd3M2VPMVlqYlBWYm5BNldMYkgzc2VSXzlhYmE2RHlJd0R1NlMyc3ZHVy1ESU5ZQjhRcDd2a0J4Rk4za2Rkdm9UM3c?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "coinfection News"
+title: "co-infection (coinfection) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about coinfection. 1 articles, 1 related drugs."
+description: "Health news about co-infection (coinfection). 2 articles, 1 related drugs."
 permalink: /news/coinfection/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-30
 ---
 
-# coinfection News
+# co-infection (coinfection) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about coinfection?">
-<strong>coinfection</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about co-infection (coinfection)?">
+<strong>co-infection (coinfection)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “coinfection” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “co-infection” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “coinfection” and lis
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Masks mandatory in areas of Greek hospitals due to coronavirus, flu](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQTFoNkNNWXNJNGt4dDR4T3dwZWtubVZvbTBDdlNobmd2UW9FcS1aRnV2RXNXRUNBTUVBOE5qSUo5bmdiSzU3Skp1Yk1qNmluTEw0RlpjZDJ5MzllUTBObUJESHdhT1ZnYmxyVF9FOHdxTC04TU9Db21uUDdYQWlDcEtXSFhQZm16WnUxWE4xSlBvc051RnhsNkhSYTNBaWZkYnVnNTVWYk5lRDNqY0l6UU5zeG9YSFhi?oc=5)
+
+2026-12-29
+
+Source: [Euronews.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQTFoNkNNWXNJNGt4dDR4T3dwZWtubVZvbTBDdlNobmd2UW9FcS1aRnV2RXNXRUNBTUVBOE5qSUo5bmdiSzU3Skp1Yk1qNmluTEw0RlpjZDJ5MzllUTBObUJESHdhT1ZnYmxyVF9FOHdxTC04TU9Db21uUDdYQWlDcEtXSFhQZm16WnUxWE4xSlBvc051RnhsNkhSYTNBaWZkYnVnNTVWYk5lRDNqY0l6UU5zeG9YSFhi?oc=5)
+
+---
 
 ### [HBV and Liver Fluke Coinfection Linked to Higher Liver Cancer Odds](https://news.google.com/rss/articles/CBMilgFBVV95cUxQLXFyQ3pKUFM0VmxScHhzUldlNVdVNTFFOVVOV1BNbjVZeVc5anl1T2NxNGV5cHBaamdnR3drSnBST0doUF9VdVpLcnA2MWZGOExNSGxzSWJVZ2llbXNvcjFTZXZBcF81NkVhQU5vd2U0eUZGUHlBTVR3QnQtYW9VQjRSRGhtZ0tCaWx0ZzRJUHJQS0VoLXc?oc=5)
 

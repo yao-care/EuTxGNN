@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about diabetes (diabetes mellitus). 50 articles, 10 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # diabetes (diabetes mellitus) News
@@ -36,11 +36,27 @@ This page brings together the latest health news about “diabetes” and lists 
 
 ## Related News (50)
 
+### [Aprobado en Europa orforgliprón, el primer oral GLP-1 no peptídico indicado para el control del peso y la diabetes](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR2pQY0RaZmFYMjJ3TTEydnZZNjFPMnRxWmtyVTZKSkZ5TjhvVEl1MFN0dmZROHAtMkFoUTlIR0JNYkJNREVNNS1UMUFmNVZNNXd0STdwd2luNldhNnUydGNpanlqazNKaTQtTU1ZWExsR3dvMk9IVGtIU2d3ZVJFb1lLVE4xeGNhdEZYS2RCRDlfTlRBT2tsc1JLWEdBWWtKbFlhOXdLTzlBMWFfRDkySVd6QmU3RFFDZWxCOG8zYzcxd0hUdUpaNWMxVDhDalQ0WkZGeUlB?oc=5)
+
+2026-12-29
+
+Source: [Farmacosalud](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR2pQY0RaZmFYMjJ3TTEydnZZNjFPMnRxWmtyVTZKSkZ5TjhvVEl1MFN0dmZROHAtMkFoUTlIR0JNYkJNREVNNS1UMUFmNVZNNXd0STdwd2luNldhNnUydGNpanlqazNKaTQtTU1ZWExsR3dvMk9IVGtIU2d3ZVJFb1lLVE4xeGNhdEZYS2RCRDlfTlRBT2tsc1JLWEdBWWtKbFlhOXdLTzlBMWFfRDkySVd6QmU3RFFDZWxCOG8zYzcxd0hUdUpaNWMxVDhDalQ0WkZGeUlB?oc=5)
+
+---
+
 ### [One Diabetes Drug Seems to Also Protect Against Heart Attack And Stroke. Here's Why. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMib0FVX3lxTE15RlZEal9yUG83YTNzN2ZOSTN3b0w4amktanQxN1lQT3lrYzlHeWxZb0g1ZVZzMXMxY2pVd3VjSF8zZkhVNWp4bWhuNDAwNHhDbk5oTnZEdkpiNkhxaXN6RFFUc0o2QXJza3I0YWFDMA?oc=5)
 
 2026-12-28
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMib0FVX3lxTE15RlZEal9yUG83YTNzN2ZOSTN3b0w4amktanQxN1lQT3lrYzlHeWxZb0g1ZVZzMXMxY2pVd3VjSF8zZkhVNWp4bWhuNDAwNHhDbk5oTnZEdkpiNkhxaXN6RFFUc0o2QXJza3I0YWFDMA?oc=5)
+
+---
+
+### [E se la chirurgia riuscisse a guarire dal diabete 2? - la Repubblica](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTElTX192MXhSRlhzaWNYZ2Q1VGZsRXoybjZsUWZvNGV2LUZ6dlh2dXF2d04xd3ZyZ0g2REtod1AwYlVEejMyY3JiUnNiSWkycEtWcGlZTVl3WkRjOGRIVWt0dE90Qk9IY2pRRFBEMVRjd3ItTUlibVF1Y0s1ejdhQmdUOGhvOXp6ZU5PQjNUTGw3bktwR3RZeWFXZUhWT2JKMTAzVUVhaEVhdw?oc=5)
+
+2026-12-28
+
+Source: [la Repubblica](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTElTX192MXhSRlhzaWNYZ2Q1VGZsRXoybjZsUWZvNGV2LUZ6dlh2dXF2d04xd3ZyZ0g2REtod1AwYlVEejMyY3JiUnNiSWkycEtWcGlZTVl3WkRjOGRIVWt0dE90Qk9IY2pRRFBEMVRjd3ItTUlibVF1Y0s1ejdhQmdUOGhvOXp6ZU5PQjNUTGw3bktwR3RZeWFXZUhWT2JKMTAzVUVhaEVhdw?oc=5)
 
 ---
 
@@ -417,22 +433,6 @@ Source: [Boursorama](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNa3NHV0
 2026-12-17
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcWZyR3I1VFU3dGRlalhaM000Vl8wcVdmZW56N1E5bVVXT3lJLXprcjJyRXA0LW8wbmtKUEtfYzBGZXFXbXBmeEJXYzRTOFhWX0t6Q0xNZjJ4VUtlYU1HMGFtaEs3TFo2U3puMW5hVWpNVlFGa1ExYmV4b21sTUZyU2x5SFlxd1NRVDVFRmU4YWVvdXVVX3hkdHV5UVk3azZjSkxTSEs5YUtESmkyLXU3ME5YUnVRYmJ1OXFSeGhFVXI3YnVkT2Utc3dIM08yNWI0T1liRW9UNjA?oc=5)
-
----
-
-### [Diabetes im Alltag: Neue DDG-Patientenleitlinien veröffentlicht - mgo medizin](https://news.google.com/rss/articles/CBMiogFBVV95cUxPZEYxb0JHQ1FzeTRzMzlmRWotbTFSS24zLXFyVklqYkxFMkVzMnhVREo2bDhKV0JpZW9tT1huZGpiUWFzVl9KRU43WEhFUnRwM2FtWEFYYTg3SGVxZ2pXeHpwcHBQVThOdE5GcDAwWXpkRHg4YWlJS2RaQWRhVTVBMHFHUXJ0c255bXpyYjV0cGpCZTMxa2Q4Ulk0bWtiaVV0bXc?oc=5)
-
-2026-12-17
-
-Source: [mgo medizin](https://news.google.com/rss/articles/CBMiogFBVV95cUxPZEYxb0JHQ1FzeTRzMzlmRWotbTFSS24zLXFyVklqYkxFMkVzMnhVREo2bDhKV0JpZW9tT1huZGpiUWFzVl9KRU43WEhFUnRwM2FtWEFYYTg3SGVxZ2pXeHpwcHBQVThOdE5GcDAwWXpkRHg4YWlJS2RaQWRhVTVBMHFHUXJ0c255bXpyYjV0cGpCZTMxa2Q4Ulk0bWtiaVV0bXc?oc=5)
-
----
-
-### [Obesità e diabete, arriva una pillola per combatterli: cosa cambia per i pazienti - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitwFBVV95cUxOczhhUzUtQUU4YWwyd0padkJmYXREamJQY1lMcUJXLXJaQjQ2eHJGeE5oZVNhZS0zMHNtT1N2eHQzaHNKUjQ1a0ExTF81WmRaZGZLR1pWLUI0QjRvZkJEM0xNUDQ4QVNLeHVITGxONUdxeFBNUjdSaDUtb0hNWHo5ZnR4OWJYMUl5U3lVd2Nka3FDYVM1YUNwdXVVSEI1dkVyckhrLW9xaHlpS05fSXpUQU5kRDYtYTA?oc=5)
-
-2026-12-17
-
-Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitwFBVV95cUxOczhhUzUtQUU4YWwyd0padkJmYXREamJQY1lMcUJXLXJaQjQ2eHJGeE5oZVNhZS0zMHNtT1N2eHQzaHNKUjQ1a0ExTF81WmRaZGZLR1pWLUI0QjRvZkJEM0xNUDQ4QVNLeHVITGxONUdxeFBNUjdSaDUtb0hNWHo5ZnR4OWJYMUl5U3lVd2Nka3FDYVM1YUNwdXVVSEI1dkVyckhrLW9xaHlpS05fSXpUQU5kRDYtYTA?oc=5)
 
 ---
 

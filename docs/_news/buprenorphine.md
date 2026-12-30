@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Buprenorphine. 6 predicted indications."
 permalink: /news/buprenorphine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Buprenorphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Buprenorphine?">
-<strong>Buprenorphine</strong> currently has <strong>14 news articles</strong>, with 6 predicted indications.
+<strong>Buprenorphine</strong> currently has <strong>13 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Buprenorphine with the lates
 <p><a href="{{ '/drugs/buprenorphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (13)
 
 ### [A Review Tracks Seven Decades of Tardive Movement Disorder Research](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ3hTNjk1RVZpM1FxSFEtb0Iwa1o0ZTFWcTdYVWFCRkQ1V2VUU0x1bUhBaDJHbjJJOUE5UkZrc3BPb3dhbzVyVW80aDh2Y0lQUThlazJnZUpVWkctcmF6QlY4elN6VF9UUGdoa0V3ck1Zazk1Rnp5WWJYWEdBN253X3hDekF4Nk0tamZqSG9MUU4tOGVTd1pN?oc=5)
 
@@ -167,16 +167,6 @@ Source: [UCL | University College London](https://news.google.com/rss/articles/C
 <span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
 
 Source: [Specialty Pharmacy Continuum](https://news.google.com/rss/articles/CBMizwFBVV95cUxPQjFsTVJQNTlXVGNkakVNa0MyVHRKZHo0Q0lWUHVKZmVOUVc5X09TR2ZTSkdZQmFTMzhSRng3TWUzakZIbUZwOVV1S2djaVh4S3JvbEY2d0Z2VHRVUG5vT0NRdUUxUkVwWDVOOGYzV1BiUFBoM0FZU0VobWx1T0tYbjItdVd2ZzNyaEZZaWRUWXU5bGJsT01uc1ozQlZEeDRzbmJwV0ZNLUJIYTVWVnIyWkJKMkhWem9EUFJQZkE5MkRYVlM4bDZlUzkzb2thSVE?oc=5)
-
----
-
-### [Parkinson’s and Movement Disorders Increasingly Affect Younger People, Warns Neurologist - The Indian Practitioner](https://news.google.com/rss/articles/CBMivgFBVV95cUxPTUFqemh1S2hINkx3VF9PdDZCeTlGekg3Y1FiYmVyeFdZOVJxbGdaOHBjZnBpWk00Zll4OUhXZld6WnJJS3BhXzB1RG9IcEkxSGI4cjFVWkMwUlZFWTZBWG9xWXJJSnNaYTZCbjU4eUhDMXNHRUdScU10LU5oX1hkcUl5anBCTm9raHBPTHdsbzhkVGtKZElTdFkxd1pWaDhVZm05bDFNbWphNGRiNDI3TzhabVJ1Uk9KcEJlMlpR?oc=5)
-
-2026-11-30 <span class="news-indication-tag">movement disorders</span>
-
-<span class="news-basis">Link: “movement disorders” → predicted indication “extrapyramidal and movement disease” (L5)</span>
-
-Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMivgFBVV95cUxPTUFqemh1S2hINkx3VF9PdDZCeTlGekg3Y1FiYmVyeFdZOVJxbGdaOHBjZnBpWk00Zll4OUhXZld6WnJJS3BhXzB1RG9IcEkxSGI4cjFVWkMwUlZFWTZBWG9xWXJJSnNaYTZCbjU4eUhDMXNHRUdScU10LU5oX1hkcUl5anBCTm9raHBPTHdsbzhkVGtKZElTdFkxd1pWaDhVZm05bDFNbWphNGRiNDI3TzhabVJ1Uk9KcEJlMlpR?oc=5)
 
 ---
 

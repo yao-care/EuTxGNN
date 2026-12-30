@@ -3,7 +3,7 @@ layout: default
 title: "kidney cancer (renal carcinoma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about kidney cancer (renal carcinoma). 17 articles, 1 related drugs."
+description: "Health news about kidney cancer (renal carcinoma). 16 articles, 1 related drugs."
 permalink: /news/renal-carcinoma/
 last_modified_at: 2026-12-30
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about kidney cancer (renal carcinoma)?">
-<strong>kidney cancer (renal carcinoma)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
+<strong>kidney cancer (renal carcinoma)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “kidney cancer” and l
 </ul>
 </div>
 
-## Related News (17)
+## Related News (16)
 
 ### [SHMT2 Expression Linked to Clear Cell Kidney Cancer Risk](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2hWN2YzMnJRWkEyYlc2RmRwcDd4Vm9fc3hqMFp1ZXYtenBELVJ6NXlpVHd2TXNYRWFiNlVzS0c0ckpRMDE1ajRMTXpGV05QTlVDcUpiRnV1NkRVS240dXlEM1Z4LWNHZlZMTlU3bWNNaU1YdHVpRTgyY0tGRUQ5czdyYjk2WUZ0?oc=5)
 
@@ -157,14 +157,6 @@ Source: [scanx.trade](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdmVZU
 2026-12-04
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMWjdMMUYzTHJXMmNhMlo3V2tRN3ZuSHFRTEE4Vnh5YW9KUjVWQlFjMnhjRFQ1RjFrc2FkWjFUbDl3b0lQUXRzdTdBMTB2a0RDVXJkRjhUa2ZpaUk?oc=5)
-
----
-
-### [NiKang’s HIF-2α inhibitor shows durable responses in kidney cancer study](https://news.google.com/rss/articles/CBMiigFBVV95cUxOc1I2ZFAwVXNFalNXakV1MGNfSnAzR0xPNkp0Y3J6UGZXdGVrOHUyVndqQzlZYUdvSGpZZElRSDljMnlaYWJEUmd3M2VPMVlqYlBWYm5BNldMYkgzc2VSXzlhYmE2RHlJd0R1NlMyc3ZHVy1ESU5ZQjhRcDd2a0J4Rk4za2Rkdm9UM3c?oc=5)
-
-2026-11-30
-
-Source: [AllSci](https://news.google.com/rss/articles/CBMiigFBVV95cUxOc1I2ZFAwVXNFalNXakV1MGNfSnAzR0xPNkp0Y3J6UGZXdGVrOHUyVndqQzlZYUdvSGpZZElRSDljMnlaYWJEUmd3M2VPMVlqYlBWYm5BNldMYkgzc2VSXzlhYmE2RHlJd0R1NlMyc3ZHVy1ESU5ZQjhRcDd2a0J4Rk4za2Rkdm9UM3c?oc=5)
 
 ---
 

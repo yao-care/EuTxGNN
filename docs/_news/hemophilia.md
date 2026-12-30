@@ -3,9 +3,9 @@ layout: default
 title: "hemophilia News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about hemophilia. 27 articles, 3 related drugs."
+description: "Health news about hemophilia. 28 articles, 3 related drugs."
 permalink: /news/hemophilia/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # hemophilia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about hemophilia?">
-<strong>hemophilia</strong> currently has <strong>27 news articles</strong> and 3 related drugs.
+<strong>hemophilia</strong> currently has <strong>28 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “hemophilia” and list
 </ul>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [State to offer free Emicizumab injections to hemophilia patients](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYU9MNWt6LVc4SVN6R25Za1paRHVyMldkWXhBd2J4QWlrazBWVHd5Z2I3VGUzWG04NVB2YzFLcEhHOW1fcnpseE5rQk11MW1nWFhzNjhaQ0V0dlg2WGI3VXBrSWYyYmpfbEJiOTNidjZ4Y0VWRGpsS18yRGtOUElDT3N2cE1fY3VoTGlOb0xWTWVkdmhYaUhiU085aDlZeUNZbkUtbUdXSzBnVTBr0gGyAUFVX3lxTE80MzE2MDl6aXdOMXNfcDNLbWVtSURLUkRvT0VKNlhhbkphY2kzcC11eXN5dHFqb0Y0VEhNbE93TFJGNEE0bDdWZWNlckd3a0ZBdFRsT0l3SEphUkgtNFpEOFRHYXlNVWtKRUtZc0wwWnZQbnI1NFpxeEYxQ1pVM3IybThlaWNzVndSQTNFS2RWU2pPcWM3Y1FsYXlZNnJpZF9kbDhVcG9KcVpsVVdKaGxLcEE?oc=5)
+
+2026-12-30
+
+Source: [MillenniumPost](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYU9MNWt6LVc4SVN6R25Za1paRHVyMldkWXhBd2J4QWlrazBWVHd5Z2I3VGUzWG04NVB2YzFLcEhHOW1fcnpseE5rQk11MW1nWFhzNjhaQ0V0dlg2WGI3VXBrSWYyYmpfbEJiOTNidjZ4Y0VWRGpsS18yRGtOUElDT3N2cE1fY3VoTGlOb0xWTWVkdmhYaUhiU085aDlZeUNZbkUtbUdXSzBnVTBr0gGyAUFVX3lxTE80MzE2MDl6aXdOMXNfcDNLbWVtSURLUkRvT0VKNlhhbkphY2kzcC11eXN5dHFqb0Y0VEhNbE93TFJGNEE0bDdWZWNlckd3a0ZBdFRsT0l3SEphUkgtNFpEOFRHYXlNVWtKRUtZc0wwWnZQbnI1NFpxeEYxQ1pVM3IybThlaWNzVndSQTNFS2RWU2pPcWM3Y1FsYXlZNnJpZF9kbDhVcG9KcVpsVVdKaGxLcEE?oc=5)
+
+---
 
 ### [Two Treatment Centers, One Country: The Long Journey to Hemophilia Treatment in Cambodia - CamboJA News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEYxbTdPYnhrd2NvcnM0dF80S0R5RXh4RHNuc2JHZm9rbG43NGYwdUdhcUtLWkVvdGliSXZsUEJiRFU3MnpEbDNlVmNvQVJ0MjRXc3g5SzRzTFhpeXp6bFNaUGRLUTFmUThNZWx0T2dqNDE1MnVDaEpNcjcyVDViNVg2ZExlTE93Q3puc2RvMWhXWFVCR2F5VHhkdllCeUNkcWVfdVI4QkdkU2k3RXR3RQ?oc=5)
 
@@ -40,19 +48,19 @@ Source: [CamboJA News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEYx
 
 ---
 
+### [Hemophilia Patients in Afghanistan Report Shortages of Clotting Factors](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UdTJXenN5X3hsZ2tLalJlc3RQeWRLek1wdWJEWlczVzZVTWFlcmJlcnZ5azduczR4dWhCQzNlN21hYk9fNFlSWFpDYm9XYWs?oc=5)
+
+2026-12-28
+
+Source: [TOLOnews](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UdTJXenN5X3hsZ2tLalJlc3RQeWRLek1wdWJEWlczVzZVTWFlcmJlcnZ5azduczR4dWhCQzNlN21hYk9fNFlSWFpDYm9XYWs?oc=5)
+
+---
+
 ### [Karnataka Hemophilia Society Releases 2027 Calendar in Bengaluru](https://news.google.com/rss/articles/CBMigwFBVV95cUxOTjFmT1JDbDBKUm80b1lfZW9MaXhNR200aDItNlBEckR3YXdMaTlzX1FMS2FaYi01QngyTFBBQWp1WUh3TGZhSFVKUVpKZW9uRVBBZW01SFFlSDZKRDlrcllPS3Z5LXBiMHktYkNLWURlSEhNX0dicUJaaU5ZWG83TFU4QQ?oc=5)
 
 2026-12-25
 
 Source: [PanAsiaBiz](https://news.google.com/rss/articles/CBMigwFBVV95cUxOTjFmT1JDbDBKUm80b1lfZW9MaXhNR200aDItNlBEckR3YXdMaTlzX1FMS2FaYi01QngyTFBBQWp1WUh3TGZhSFVKUVpKZW9uRVBBZW01SFFlSDZKRDlrcllPS3Z5LXBiMHktYkNLWURlSEhNX0dicUJaaU5ZWG83TFU4QQ?oc=5)
-
----
-
-### [Hemophilia Patients in Afghanistan Report Shortages of Clotting Factors](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UdTJXenN5X3hsZ2tLalJlc3RQeWRLek1wdWJEWlczVzZVTWFlcmJlcnZ5azduczR4dWhCQzNlN21hYk9fNFlSWFpDYm9XYWs?oc=5)
-
-2026-12-24
-
-Source: [TOLOnews](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UdTJXenN5X3hsZ2tLalJlc3RQeWRLek1wdWJEWlczVzZVTWFlcmJlcnZ5azduczR4dWhCQzNlN21hYk9fNFlSWFpDYm9XYWs?oc=5)
 
 ---
 

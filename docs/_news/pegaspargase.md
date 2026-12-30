@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pegaspargase. 7 predicted indications."
 permalink: /news/pegaspargase/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-30
 ---
 
 # Pegaspargase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Pegaspargase?">
-<strong>Pegaspargase</strong> currently has <strong>7 news articles</strong>, with 7 predicted indications.
+<strong>Pegaspargase</strong> currently has <strong>5 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Pegaspargase with the latest
 <p><a href="{{ '/drugs/pegaspargase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (5)
 
 ### [Now Enrolling: EA4241/TARGET-HL for Patients With Hodgkin Lymphoma - ECOG-ACRIN Cancer Research Group](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbS15YnZWQU95SVczUFRMdEc4MWxrbmREM3RTa3lvZzVadlNnZjRTSmtTMl9ad2p1R1dyOVBHNEVRZHNfMDdpZWpwYWd2WTdDTU9ZTGszSDUzRThFWDVhTkZneGJjdlR1OFpoeWFiUGxld2hlQ29tWmVzNjBVVl9wQmhpVXFtblJLclFfR3ZpLUFMV0Vvb2drRkpR?oc=5)
 
@@ -88,26 +88,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxNb2JrSk
 <span class="news-basis">Link: “Hodgkin's lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
 
 Source: [InForum](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaHhfT080cU1nQVlod3ExMFYxVzJIN3VKSjlzVXRWdGR0S2tOcDlPc1pBVS1DVGd6TFphckpyVG9TMVdfRTRwcjJOR1FKQUR2dkI1NzBHQVpIZ09nQWZGRlVienR6SWhwMDZ5M0d0dWNKVUhYTUI2cE9sN0tmcEdtNC1kNG1DLTBQMWJ2cFdaS3Z5RGdlZlk5UTFGTk13TS1iMXJDUW9KMTRVVWNwYmd3UEZtbmIwTnBVbXpxNGZjTHNiTV9mRU05WkpnSVQzNW9RSldacDdR?oc=5)
-
----
-
-### [‘It feels like a second chance’: Delta Goodrem on surviving Hodgkin's lymphoma – and the 7 symptoms to know - Women's Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSklyWGpHVWpJWlNjd0Njdi1aZEg3V3U2MUtkMDl5VFlmaF9mWmxEYnU0R3RMeGUyZGRSVGNVU08teXNZOXp3SHBDcWFtMWNQZDhOekUxaUMxMmxBU1FwTEszSFVodlhfX3hZRm5Wd0tOYmVxOElxLTJsellsRC1VOUt5YmpvOGJxWWx2S21GZXNCWUhXVnBSZjY5OA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Hodgkin's lymphoma</span>
-
-<span class="news-basis">Link: “Hodgkin's lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
-
-Source: [Women's Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSklyWGpHVWpJWlNjd0Njdi1aZEg3V3U2MUtkMDl5VFlmaF9mWmxEYnU0R3RMeGUyZGRSVGNVU08teXNZOXp3SHBDcWFtMWNQZDhOekUxaUMxMmxBU1FwTEszSFVodlhfX3hZRm5Wd0tOYmVxOElxLTJsellsRC1VOUt5YmpvOGJxWWx2S21GZXNCWUhXVnBSZjY5OA?oc=5)
-
----
-
-### [Denmark Recommends Filspari for IgAN, Tryngolza for FCS, Inaqovi for AML and Tepkinly Regimen for Follicular Lymphoma in November - NAVLIN DAILY](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQV0czYlZxLTFfMU1UQ01OOE9IdlhiMUVnOGFnWDdOUW1mYTBBOS1DZXotRWRRYXFIOEdvam53QVBnQU9iX3dtMW9EZjFfSDlhdERURmQ1Z0FESjF6Smw3OUVTdlFjeGY5Mk1BMWdTMV9MVjBRQVBVdWJTc1dFSGRMYjZ5Q3UwaDUtMElTLUE0Z0NqOGdrc3hFYUtEemJDUFkxbVJXNTVlTTZpdEM1U2N3dU9xOXRjUGFlc1h0VEJWdllsSlpkSFBwZTl5bjBIcUdHZWx3Z0IxVWdPN3dVbXN5TC1udjdqaFdwVTU4Mjk5eGNpMV91YkdpdTdMQ25QZw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">follicular lymphoma</span>
-
-<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
-
-Source: [NAVLIN DAILY](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQV0czYlZxLTFfMU1UQ01OOE9IdlhiMUVnOGFnWDdOUW1mYTBBOS1DZXotRWRRYXFIOEdvam53QVBnQU9iX3dtMW9EZjFfSDlhdERURmQ1Z0FESjF6Smw3OUVTdlFjeGY5Mk1BMWdTMV9MVjBRQVBVdWJTc1dFSGRMYjZ5Q3UwaDUtMElTLUE0Z0NqOGdrc3hFYUtEemJDUFkxbVJXNTVlTTZpdEM1U2N3dU9xOXRjUGFlc1h0VEJWdllsSlpkSFBwZTl5bjBIcUdHZWx3Z0IxVWdPN3dVbXN5TC1udjdqaFdwVTU4Mjk5eGNpMV91YkdpdTdMQ25QZw?oc=5)
 
 ---
 

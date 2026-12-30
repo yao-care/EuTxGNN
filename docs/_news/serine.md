@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Serine. 8 predicted indications."
 permalink: /news/serine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Serine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Serine?">
-<strong>Serine</strong> currently has <strong>24 news articles</strong>, with 8 predicted indications.
+<strong>Serine</strong> currently has <strong>23 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Serine with the latest healt
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (8)</strong>:<ul>
 <li>familial visceral myopathy</li>
-<li class="indication-matched">intestinal obstruction<span class="indication-tag">📰 bowel obstruction</span></li>
+<li class="indication-matched">intestinal obstruction<span class="indication-tag">📰 intestinal obstruction</span></li>
 <li>myopathic intestinal pseudoobstruction</li>
 <li>unclassified intestinal pseudoobstruction</li>
 <li>neuronal intestinal dysplasia, type B</li>
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Serine with the latest healt
 <p><a href="{{ '/drugs/serine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (23)
 
 ### [Transport of elderly woman with possible bowel obstruction, Oconomowoc WI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNb2UzOUxFbHB5X0ZsYVRTQm1uZUlWNEVXQlJKN1Eydm5wN21LV2FQM3ZlX2RaYnlab09fcmRPQkNINkM5X2FxYTlBYzdhbENCYWdneG9tX2tGV0NOVW92QkRUYkpDNkRsb0ZUNHJJcEd0WjFZUWdHOFQxR2paZ2ItelV0a1BaNTR3ODdWMkExOURWbHliUVBnN2R1TDc4VFZlWUtzOFVIbDRfVFNKUUJDbk9kWU5kdm1LdzNlMkJ0MVk0eFJNY0lDYTRn?oc=5)
 
@@ -269,16 +269,6 @@ Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia
 <span class="news-basis">Link: “intestinal obstruction” → predicted indication “intestinal obstruction” (L5)</span>
 
 Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9SbmkzMk53TWphTzdJQm9Fc3lGbmJuVW91OGFPbndBQW5GSFJiMFd5cjgtOFVQYkk5V2JzYXJBSnJmdw?oc=5)
-
----
-
-### [Malignant Bowel Obstruction Classification Guides Palliative Surgery Strategies and Predicts Patient Survival](https://news.google.com/rss/articles/CBMizwFBVV95cUxPTl9QNHU5eU14MVFLQzVHQWVRb2xYNHBKU3pKVUFfQW4zOUcwSWpyMW42YUt0WnRsanZXUjBxSzJ2Tml3NUxCby1ISm1lX0VDbFJTaDA4a0thSk02MXMzTUR6QmQzX2tOdFNia1RBTmM0TTJLYVBLSDZTaHhGeGZTbU9BSlh2SUxNT3FtcFpmSzFwNUVSNDREY1ZfRnRGRHNMMFRaNThMR19ranRRd2F3TEM1YlRrUUtrcGZqT2R1SngwemlvUG5MeW1WNW1Ra1E?oc=5)
-
-2026-11-30 <span class="news-indication-tag">bowel obstruction</span>
-
-<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMizwFBVV95cUxPTl9QNHU5eU14MVFLQzVHQWVRb2xYNHBKU3pKVUFfQW4zOUcwSWpyMW42YUt0WnRsanZXUjBxSzJ2Tml3NUxCby1ISm1lX0VDbFJTaDA4a0thSk02MXMzTUR6QmQzX2tOdFNia1RBTmM0TTJLYVBLSDZTaHhGeGZTbU9BSlh2SUxNT3FtcFpmSzFwNUVSNDREY1ZfRnRGRHNMMFRaNThMR19ranRRd2F3TEM1YlRrUUtrcGZqT2R1SngwemlvUG5MeW1WNW1Ra1E?oc=5)
 
 ---
 

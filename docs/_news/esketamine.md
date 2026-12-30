@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Esketamine?">
-<strong>Esketamine</strong> currently has <strong>35 news articles</strong>, with 2 predicted indications.
+<strong>Esketamine</strong> currently has <strong>31 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Esketamine with the latest h
 <p><a href="{{ '/drugs/esketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (31)
 
 ### [Common medications could quietly trigger a stroke-causing heart condition, experts warn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZnU1TjNkRjRNd0htdFJ6SXJYNE5sY0Y2aDhmbWY0M0RxUDVpV1dBWmtGWmUxc3gxYTdLSTNxM1ItSE5nTFRnTlVBNEYzM1pTNXZneFRQUTFza0dQQTdmWTJfMFIyNEMxczdpTkxkVTVnQlR4WmdxQUtKTW5oeUZ2bHhJQW9IYnVQX2lrLQ?oc=5)
 
@@ -343,46 +343,6 @@ Source: [PMFarma](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaXJrTTZJd
 <span class="news-basis">Link: “depresión” → original (approved) indication</span>
 
 Source: [Redacción Médica](https://news.google.com/rss/articles/CBMijAJBVV95cUxNOTB0M2VEckNSM2M1eWYwZXNfRkd0aWhkN2hVVkpXYjhtdi1JakdyQWFlaHNHdjNZVk9BNjhxSXBUUDdON3ZoQ2wtV19aM0tDc1NRRUZWek9rV3NLanc0emVSa2RaclZEYnFXbEFkY3c5Nml2WUZNWGxNTWdPaGFlYXZKVWZXbU0tbmgzdjNMdlJaZXh0LVRmcHFnVjE1Z1ZjV0phVE5mb2FxeVJWM1VJY0t1S0pXaE9zaVZmM1BpZjRTVFhyclpQZnlMM3ZlSDkwZnh1Q0JVcmlkMnYtWHR5SFMwcmtZdFQyZEsyR21uY2xpMGs5M2plTnJkS1E5YktQX0Y4TEhfeWNmM3Fq0gGSAkFVX3lxTE1ScDBYWFlmOE9lbHZ2UWNmOWdjcTRQMDRnSi1hZEhRTk9SVWpTSzJVX0dfTUQtX0poSzFNaUx0d0RTZjZFdHRwOHVHelNXcDliNG5VZmxqSURrM2NnbnFnU09uMzhodTdtNzlXZW52WjR5eG9SSktNUmk0Y2NyNzVBT2s1U0ZfdVJuTU44dmZGZ2VSWkJoRDF6bXZjSDFzTlJSODlleDFuLVE5UnZfUHdfdEQ1Tk9NYW1PdHhvbmI4QjhwTlZkdktnQ2xLQ1NWR3BRLTRzVFE3S2NaNVltdl9ZbEo3c3RnN2QxLUxMaHFuX21pbEk0MUJGMHNRaU45OUdqLTVseUczdEdvQnp6cW1hU3c?oc=5)
-
----
-
-### [Relacionan un fármaco contra el VIH con cambios en la microbiota intestinal y la depresión](https://news.google.com/rss/articles/CBMitAFBVV95cUxOWFNrcXdtYmNJOXIwRmJmNTZpVXBRZDUyTEZiTXpwbU05V0diN2NLcDJJam1rUTl1ZVl2X3VIOVY0dHg5NVVGb1RyMFlKVzNsQ3BkcHFEWjRGVnNfSlBsSWRrRXRPT2dSWjdZb0U5aGd6VEUyeHhWV05pNzJleGRQSGs2a3p3cklSc1VIdTFzRnVDS3QwOEFIRHNwZG1SRm9uS2x2S1h0Y2hLNVFiS2lqUmxoR3Y?oc=5)
-
-2026-11-30 <span class="news-drug-tag">Efavirenz</span> <span class="news-indication-tag">depresión</span>
-
-<span class="news-basis">Link: “depresión” → original (approved) indication</span>
-
-Source: [Novaciencia](https://news.google.com/rss/articles/CBMitAFBVV95cUxOWFNrcXdtYmNJOXIwRmJmNTZpVXBRZDUyTEZiTXpwbU05V0diN2NLcDJJam1rUTl1ZVl2X3VIOVY0dHg5NVVGb1RyMFlKVzNsQ3BkcHFEWjRGVnNfSlBsSWRrRXRPT2dSWjdZb0U5aGd6VEUyeHhWV05pNzJleGRQSGs2a3p3cklSc1VIdTFzRnVDS3QwOEFIRHNwZG1SRm9uS2x2S1h0Y2hLNVFiS2lqUmxoR3Y?oc=5)
-
----
-
-### [La exposición al frío podría ayudar a aliviar los síntomas de la depresión como complemento a los antidepresivos - Science Media Centre España](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNDRwdFI0UHhXMnFaS0loWFZvT05zTDQ4VVd3YTVlWi01OG1pcS14R0dxSUFkU29NTXRIYkdQRHNMX3VET05VN2QzcjVHT1VYZzRUQ2M5Mkg2cTFDMWtQY2dQSVZWZ1FFZklvRUl5bG1Id1hXcnRlbmQ1WlRHZ2FZbHlkby10Q2U2UFQxX0F3dGJ0VFJGbzJ4UXJkUE9fRDZfYTdpeDhiMEdNU1R2MkZFV21NNVZqUTQxSFFiRHpZYTlKdnMzME5Xbw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">depresión</span>
-
-<span class="news-basis">Link: “depresión” → original (approved) indication</span>
-
-Source: [Science Media Centre España](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNDRwdFI0UHhXMnFaS0loWFZvT05zTDQ4VVd3YTVlWi01OG1pcS14R0dxSUFkU29NTXRIYkdQRHNMX3VET05VN2QzcjVHT1VYZzRUQ2M5Mkg2cTFDMWtQY2dQSVZWZ1FFZklvRUl5bG1Id1hXcnRlbmQ1WlRHZ2FZbHlkby10Q2U2UFQxX0F3dGJ0VFJGbzJ4UXJkUE9fRDZfYTdpeDhiMEdNU1R2MkZFV21NNVZqUTQxSFFiRHpZYTlKdnMzME5Xbw?oc=5)
-
----
-
-### [Multi-ancestry genome-wide association study of adolescent-onset depression](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHdTktd2MxdEdNejdXY1RZSGdjWTNSMzBKYVhKNmxRVGdHM3ltcE1Ba3hUV1Y4RnJQcDNjZ0pyZnFnWkg2dmpKZ3NibVVKNmJyMUlQVi00YU1nbWdWVkFV?oc=5)
-
-2026-11-30 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHdTktd2MxdEdNejdXY1RZSGdjWTNSMzBKYVhKNmxRVGdHM3ltcE1Ba3hUV1Y4RnJQcDNjZ0pyZnFnWkg2dmpKZ3NibVVKNmJyMUlQVi00YU1nbWdWVkFV?oc=5)
-
----
-
-### [Un estudio de la UMA relaciona un fármaco contra el VIH con la depresión - Interempresas Media](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNlBxRWlCckpyLVlHZ1VUdjBRbUJkOUlkWGlaemFKcE5UQmtjNW51NGFTY3NubzJKTm9PWjljOXdPcV84cHBPZHd6WmhQTVFjT2h2Z21jRHpXVHRBRDk0TXVSWHVucWYtSTZnZm1qYkJ0VTRaWk80UEQyRGM1Y1NUVGNrcUVnMHhaWVF1eHo2ZXF0c25rUmpqQVEyNmowcmp5TmR6NkxEUzlNU21XRkRwU3p3T2tTTFFRRGN6VEpYVko?oc=5)
-
-2026-11-30 <span class="news-drug-tag">Efavirenz</span> <span class="news-indication-tag">depresión</span>
-
-<span class="news-basis">Link: “depresión” → original (approved) indication</span>
-
-Source: [Interempresas Media](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNlBxRWlCckpyLVlHZ1VUdjBRbUJkOUlkWGlaemFKcE5UQmtjNW51NGFTY3NubzJKTm9PWjljOXdPcV84cHBPZHd6WmhQTVFjT2h2Z21jRHpXVHRBRDk0TXVSWHVucWYtSTZnZm1qYkJ0VTRaWk80UEQyRGM1Y1NUVGNrcUVnMHhaWVF1eHo2ZXF0c25rUmpqQVEyNmowcmp5TmR6NkxEUzlNU21XRkRwU3p3T2tTTFFRRGN6VEpYVko?oc=5)
 
 ---
 

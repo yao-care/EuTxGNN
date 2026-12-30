@@ -3,9 +3,9 @@ layout: default
 title: "maladie de Parkinson (parkinson disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about maladie de Parkinson (parkinson disease). 30 articles, 1 related drugs."
+description: "Health news about maladie de Parkinson (parkinson disease). 29 articles, 1 related drugs."
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # maladie de Parkinson (parkinson disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about maladie de Parkinson (parkinson disease)?">
-<strong>maladie de Parkinson (parkinson disease)</strong> currently has <strong>30 news articles</strong> and 1 related drugs.
+<strong>maladie de Parkinson (parkinson disease)</strong> currently has <strong>29 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “maladie de Parkinson�
 </ul>
 </div>
 
-## Related News (30)
+## Related News (29)
 
 ### [Pourquoi la maladie de Parkinson touche-t-elle plus les hommes que les femmes ? - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRHZvckpiMHhsODItR2pmaGhUUll4dUF4RmMtUXJndklnSGlDc0tKa214NTFmMmtrNFBIUGZQdkpKYk9QWEdQWXFKTG1BeDIwXzJWd2xYMmxCS21sT1NxZDNDRUhxWGI4ZmJ1ZmFfZDVJU20tV2pzcVd5S1Z4ZWJsY3NtTnNnY0JEQkZsdXZfVmoxWkNHQnlHUUxGdUtfTThZLV9XYlRZdWc5b0E3TzJZek8wc1BzVzlNdklSblF0NXlfdw?oc=5)
 
@@ -261,14 +261,6 @@ Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMirwFBVV
 2026-12-02
 
 Source: [Mid-Day](https://news.google.com/rss/articles/CBMipgJBVV95cUxNSEhVWlpna1ZiZlVnWXUxYWtCU0xKcFlkWUtHaDRJbldsNFhRUHNlMUZBQUJvSnVURFN0WmkyZlYycElMbmZJbUFVQ0tVVzdtQlpFaXlGOUpDSU1fdUh1aUdILU1VdC1JcHB5ZDg3dHd0NnUxSkxWdXBvU3pGRTRYcnhKTmNOSE56TDY1UGhDT2trVjN5MnVwaUh3enU4bUtibklHQkg0S1Rkckt3WmtJWWVjUmFVS281T0pFclMxQktHN3NqcHFxekxSazFrWGVtOHpTcXU2dUsxaGt5bTV4SjA2MU1LbktRTmhSY1dka0g3OXh4dHp4a2liY3loams2T3BGU0czMktsMnpaSVgtdDl2TTUyamZ2S3kwQ2xZajZxWF9tVWc?oc=5)
-
----
-
-### [European Expert Panel Outlines Clinical Guidance for Opicapone in Parkinson Disease](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYmxzNTJnUG52Z0tnN1E5TnJnVlkyVHBlbjVKOXBYbEpmdEt0STBhRUp6Smg5Z3U4STFkMElqMG5TcDFFeHB4YjU0dWlRN3B1RFZhMXB1cTV4RzVISE1qV2cwUmJFVE1FSjhORGtHWUJSZm11VU1nbkZMMFRmVWVRVG9RT245WWZKZllEVnBhUHgzNkFxbDEwUjZKRE5uS193eG9EbjZkSFc1eVUy?oc=5)
-
-2026-11-30
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYmxzNTJnUG52Z0tnN1E5TnJnVlkyVHBlbjVKOXBYbEpmdEt0STBhRUp6Smg5Z3U4STFkMElqMG5TcDFFeHB4YjU0dWlRN3B1RFZhMXB1cTV4RzVISE1qV2cwUmJFVE1FSjhORGtHWUJSZm11VU1nbkZMMFRmVWVRVG9RT245WWZKZllEVnBhUHgzNkFxbDEwUjZKRE5uS193eG9EbjZkSFc1eVUy?oc=5)
 
 ---
 
