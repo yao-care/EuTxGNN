@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Omalizumab. 9 predicted indications."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Omalizumab News
@@ -70,6 +70,16 @@ Source: [더파마뉴스](https://news.google.com/rss/articles/CBMif0FVX3lxTE4zW
 <span class="news-basis">Link: “asma” → original (approved) indication</span>
 
 Source: [Diario de Sevilla](https://news.google.com/rss/articles/CBMinwFBVV95cUxORDFoQ0lPaDAxbDh2cDJUOUk3em5Rd0ZqSWdRVUN5UnlqT2tEV1B5UlBaajY5LVNPQ081bTdmS0t1NE1VNVE5TGlpQzU1N25WemxaOWQwWG1MTHJPWDVGZDdXQVZHVTZaT2MySmZpX3NiMmY2RlJyMUVVSlptbTdwRlRxd096cE1SRGliWi1DTDhfeVQ2VXJEdURtVmdHc0HSAaQBQVVfeXFMTVdnaE1pLUwwN1I3WFhudC1ydnExSzBlWmRnbUlCT3JmR2xGcjZQQjg3ZDhESEdDbDZyRDBGanhSSVAxR3phUnpKeVlBbkF3bHE3aGJ6MEpPTk9lOFFzcjlHN3VCU1hzcE1JcVNJeVhZblVTYlJRamI1N1JXZnJUZVVST2NfRHUwX3lmbjRocE5RRGExVk1nUnlFVThsT3NUTFl5TTY?oc=5)
+
+---
+
+### [Common medications could quietly trigger a stroke-causing heart condition, experts warn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZnU1TjNkRjRNd0htdFJ6SXJYNE5sY0Y2aDhmbWY0M0RxUDVpV1dBWmtGWmUxc3gxYTdLSTNxM1ItSE5nTFRnTlVBNEYzM1pTNXZneFRQUTFza0dQQTdmWTJfMFIyNEMxczdpTkxkVTVnQlR4WmdxQUtKTW5oeUZ2bHhJQW9IYnVQX2lrLQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">depression</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZnU1TjNkRjRNd0htdFJ6SXJYNE5sY0Y2aDhmbWY0M0RxUDVpV1dBWmtGWmUxc3gxYTdLSTNxM1ItSE5nTFRnTlVBNEYzM1pTNXZneFRQUTFza0dQQTdmWTJfMFIyNEMxczdpTkxkVTVnQlR4WmdxQUtKTW5oeUZ2bHhJQW9IYnVQX2lrLQ?oc=5)
 
 ---
 
@@ -542,16 +552,6 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1lI
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
 
 Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
-
----
-
-### [Refractory Adult Atopic Dermatitis: Diagnostic Workup Guidelines | Derm Immuno Today](https://news.google.com/rss/articles/CBMisgFBVV95cUxPQnZ3MWJ6MC1BdmZnWG1GRlliYnk1WV9fWmFualFoM2N5WS13Q000bFE4b3pvQkpuNmJpNVJjWkgtRTBlSmdaZ2s0SDVrdlhuUjN1b29WR3d5OXVBa2xzMzhGbWphRWF1X013Z25ibDN4WjBjNkZUYUc0X0dwYnoweWwzWjUwRlQybTJIRy1EZFJGOW1fODROdzJsV3g2SXB5QklNZ1B5b3oyVEZqaFZBbVV3?oc=5)
-
-2026-12-11 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [DocWireNews](https://news.google.com/rss/articles/CBMisgFBVV95cUxPQnZ3MWJ6MC1BdmZnWG1GRlliYnk1WV9fWmFualFoM2N5WS13Q000bFE4b3pvQkpuNmJpNVJjWkgtRTBlSmdaZ2s0SDVrdlhuUjN1b29WR3d5OXVBa2xzMzhGbWphRWF1X013Z25ibDN4WjBjNkZUYUc0X0dwYnoweWwzWjUwRlQybTJIRy1EZFJGOW1fODROdzJsV3g2SXB5QklNZ1B5b3oyVEZqaFZBbVV3?oc=5)
 
 ---
 

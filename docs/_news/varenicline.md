@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Varenicline. 10 predicted indications."
 permalink: /news/varenicline/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Varenicline News
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Varenicline with the latest 
 <li class="indication-matched">open-angle glaucoma<span class="indication-tag">📰 open-angle glaucoma</span></li>
 <li>primary hereditary glaucoma</li>
 <li>headache disorder</li>
-<li>pulmonary hypertension</li>
+<li class="indication-matched">pulmonary hypertension<span class="indication-tag">📰 pulmonary hypertension</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/varenicline/' | relative_url }}">View full drug report →</a></p>
@@ -61,6 +61,16 @@ Source: [HCP Live](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQmd5QzJm
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRk1Wd01ZZEh0YklYWDl1VDhQU3I0VlFWcU1WbUVvZzh4Z25PNVNlQzZRaWRodVNiNms5ekYyNnJKbXEwTEJickdIN2xwenUtcGJyMVhmbkVaVWN4cnFLcVM3cFU3UFFDZW1ydFNMa1R1SHhxSUdjZ2R1andhUk92WVM0akxhUQ?oc=5)
+
+---
+
+### [Pulmonary hypertension: Why it can be hard to diagnose - WHP Harrisburg](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdndaOVJtbVZDSThCTFFMc0hPenQtY2RXUjBkU0RKam8xOHZZN29aVlNHQ1RXTGRLQk05ZVhraUJDV0VIaV9PbkVIRXFfYVlGQmZhNzJhVXBzY3k0V0IxWjRNYkd2NEJHZlVEMU9KVnN2dUNnWlJrc3NEQ0tTbGNkekpZM1V1SUVESW9JX09DUkhfcFNDZ0xsVFJrazFOejhBTlZNMg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [WHP Harrisburg](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdndaOVJtbVZDSThCTFFMc0hPenQtY2RXUjBkU0RKam8xOHZZN29aVlNHQ1RXTGRLQk05ZVhraUJDV0VIaV9PbkVIRXFfYVlGQmZhNzJhVXBzY3k0V0IxWjRNYkd2NEJHZlVEMU9KVnN2dUNnWlJrc3NEQ0tTbGNkekpZM1V1SUVESW9JX09DUkhfcFNDZ0xsVFJrazFOejhBTlZNMg?oc=5)
 
 ---
 
@@ -101,6 +111,16 @@ Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMijwFBVV9
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [AOL.com](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWWRJT2ZsWGtVbmZNWnRLRFNWVXFGN0wxem16YUJFQmNxM0VmcHlRZmh3SXBHQ2F4NnE5dzJabDVuNjV5VVZ5X0p4bU0xWFowemNYTEZwaEtGODROU3BqZlI3N0pxRFJHOGEwREVDWFpERWRFMVhIcjR2eFZRaEtSR0xSX3doclhkZkh5YXZmeEx1NVRRMkozNnVFSlJjNGxrYzFfRFNRaGJ5dzdaclp3Rl94YzdHR0Z0S25ka2hDblZ3N1M0cXF0V3o4NEZvRGRW?oc=5)
+
+---
+
+### [Inhaled Treprostinil Shows Modest Hemodynamic Benefits in Pulmonary Hypertension Associated with ILD:... - Medical Dialogues](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcjEzaGF3YnVQWnptMEwxLWxfZ04wbG01NFdGN2JOVEJHdE50dTQzaFByLUstZ0J2a3hubGl2S2RrRWJpdHFEQnJ1RW5NNkdJdkV3djNKekZJTjMySTJQUnc5NzRjRExlcmpzMm5HaVRiMTkzRmwtdW5xZVhLNzFzc0VodXJFZ1dRdXRWRmNsNTNIa1dpWEFMSHp1bkxraXNlWGxtc1lKVVZqWlg4NnRoTjNrZWFRU28tcDFyQlU2OXhYVlUxSnpZQU1pSDNoMWx4RFZSNFIxR2ZOZjNwZDVBZVFCM1lqSHF2MndpZ0ZtSdIB9AFBVV95cUxQTTNjcHhsSmJaMXdJcFVsaER5TTV1dEpVc3JtV0kxSHFxVkZfV1ZxTGktMnBsMzJ1QVZVMVoyWE9pLXE1Q3BEZzJsZkVGNThkb1N1dE56ajVONW8yN0M2azB2RXJaR3owREs5Ri1sM3ptc3VKdWNWSTZMTHcyTnd1WllKOUFFTnRhRE9lTGU5elk4MmtmQlZ4d08wUG9ZV3IxcVRxeWVGdmpuVnNRUWlDUmxhT0VBU0ZwNmxWQ0hvNC1NMzlSU0hfektCSGQ4MGl1NW9YbWh1SzNabWVfczZ0ajNxM09vMHphM1VLNDJsOXhhSXRI?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Treprostinil</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcjEzaGF3YnVQWnptMEwxLWxfZ04wbG01NFdGN2JOVEJHdE50dTQzaFByLUstZ0J2a3hubGl2S2RrRWJpdHFEQnJ1RW5NNkdJdkV3djNKekZJTjMySTJQUnc5NzRjRExlcmpzMm5HaVRiMTkzRmwtdW5xZVhLNzFzc0VodXJFZ1dRdXRWRmNsNTNIa1dpWEFMSHp1bkxraXNlWGxtc1lKVVZqWlg4NnRoTjNrZWFRU28tcDFyQlU2OXhYVlUxSnpZQU1pSDNoMWx4RFZSNFIxR2ZOZjNwZDVBZVFCM1lqSHF2MndpZ0ZtSdIB9AFBVV95cUxQTTNjcHhsSmJaMXdJcFVsaER5TTV1dEpVc3JtV0kxSHFxVkZfV1ZxTGktMnBsMzJ1QVZVMVoyWE9pLXE1Q3BEZzJsZkVGNThkb1N1dE56ajVONW8yN0M2azB2RXJaR3owREs5Ri1sM3ptc3VKdWNWSTZMTHcyTnd1WllKOUFFTnRhRE9lTGU5elk4MmtmQlZ4d08wUG9ZV3IxcVRxeWVGdmpuVnNRUWlDUmxhT0VBU0ZwNmxWQ0hvNC1NMzlSU0hfektCSGQ4MGl1NW9YbWh1SzNabWVfczZ0ajNxM09vMHphM1VLNDJsOXhhSXRI?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/article
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSlVvZHlocnd4bi1SRHE1TzdJVmxwQXdXT2daTTVNdV9pUHVoUkR0T3JtQzcxekJqX0RHMHg3dS03SW1iTVR5MDUzQlptWjRHWDk0dDZ2NXNpOEV0XzFCNXRzWmlKSDVPSVZCa0s4QmQyRy1VYzM1ZXJ3aWV0akRCeHBoSHBmckVo?oc=5)
-
----
-
-### [Handok launches roll-on minoxidil treatment for male pattern hair loss - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE10WU8tOTVRaVdMN3BXd2lIR1k0Ylh1cXhvYkxGUEdYVVZ3eGJvdmRMM0s0Vk5DRFlILWY4Z3g0OEpYbFYxSkY0U2FVZkh1QU8yVERXTERzbjRqVVJ5NzFjTEhRWFI5dGRKNHhlbl9B0gFyQVVfeXFMTUY4MXFpa0NVSGxYX0RrdkRzS0ZuUmRjbnI0eWFmd3B6NXFCNjZCWWxSTjVvYzc2N3ExNjVpdUV6d3VIeTllWFBnc2tyS0xYa3cxOVcxdjZEQk1oNWdEcG1sQkx0bnBBSFB5Y05TUTVienVB?oc=5)
-
-2026-12-14 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE10WU8tOTVRaVdMN3BXd2lIR1k0Ylh1cXhvYkxGUEdYVVZ3eGJvdmRMM0s0Vk5DRFlILWY4Z3g0OEpYbFYxSkY0U2FVZkh1QU8yVERXTERzbjRqVVJ5NzFjTEhRWFI5dGRKNHhlbl9B0gFyQVVfeXFMTUY4MXFpa0NVSGxYX0RrdkRzS0ZuUmRjbnI0eWFmd3B6NXFCNjZCWWxSTjVvYzc2N3ExNjVpdUV6d3VIeTllWFBnc2tyS0xYa3cxOVcxdjZEQk1oNWdEcG1sQkx0bnBBSFB5Y05TUTVienVB?oc=5)
-
----
-
-### [Review Finds Limited Evidence for Mometasone in Patchy Alopecia Areata](https://news.google.com/rss/articles/CBMimwFBVV95cUxNLWdfNXc5aUtsVzRrbFNVa1ZMTlItaGZkNjZzWG5NTDRwRktOV2M0bmFVeGJSRUcwU1Ztbnp0N1dWemtVYWg5aWhrZ2o2WTZjQmxjVGx4MjQ5ZFJMaV9kMTFtMmRTTkYxVFhTNl84Ni05bnZNWDNRWHczTHJ0VF9XUWxaeXNBREY4SDVFMnJHWmY4N1EyYVg3Vm9Odw?oc=5)
-
-2026-12-14 <span class="news-drug-tag">Mometasone</span> <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNLWdfNXc5aUtsVzRrbFNVa1ZMTlItaGZkNjZzWG5NTDRwRktOV2M0bmFVeGJSRUcwU1Ztbnp0N1dWemtVYWg5aWhrZ2o2WTZjQmxjVGx4MjQ5ZFJMaV9kMTFtMmRTTkYxVFhTNl84Ni05bnZNWDNRWHczTHJ0VF9XUWxaeXNBREY4SDVFMnJHWmY4N1EyYVg3Vm9Odw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Obinutuzumab. 0 predicted indications."
 permalink: /news/obinutuzumab/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Obinutuzumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Obinutuzumab?">
-<strong>Obinutuzumab</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
+<strong>Obinutuzumab</strong> currently has <strong>3 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Obinutuzumab with the latest
 <p><a href="{{ '/drugs/obinutuzumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [La Comisión Europea aprueba obinutuzumab para tratar el lupus eritematoso sistémico](https://news.google.com/rss/articles/CBMisgFBVV95cUxQWF9MMy1pOUZ6MFIwQWlzSDFia1lqYXI1di1xdURpaUNnVUtaVGNERTNOT3NNYnRSNWlkcndDNUZROWRzTUxocWpCNFNhUGhvLXo2OWVGd0tXSmZ4aGdITkRMbWt5N2NmWDkxRVNTbHd6aE1taHctUDBvYTBOTXBZd1YyaUx1TmVLZHVTcXlyVnV0aFlEdktDdTR1ZG5Udzk5aElsbXhJb0tSLXdCdk1FVDB3?oc=5)
+
+2026-12-29 <span class="news-drug-tag">Obinutuzumab</span>
+
+<span class="news-basis">Link: “obinutuzumab” → the news mentions this drug</span>
+
+Source: [iSanidad](https://news.google.com/rss/articles/CBMisgFBVV95cUxQWF9MMy1pOUZ6MFIwQWlzSDFia1lqYXI1di1xdURpaUNnVUtaVGNERTNOT3NNYnRSNWlkcndDNUZROWRzTUxocWpCNFNhUGhvLXo2OWVGd0tXSmZ4aGdITkRMbWt5N2NmWDkxRVNTbHd6aE1taHctUDBvYTBOTXBZd1YyaUx1TmVLZHVTcXlyVnV0aFlEdktDdTR1ZG5Udzk5aElsbXhJb0tSLXdCdk1FVDB3?oc=5)
+
+---
 
 ### [La Comisión Europea aprueba 'Gazyvaro' (Roche) para lupus eritematoso sistémico](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNd0lIY2RDYWp3T0RqRllNNXJTWUNaRUJqcFBjMWRPS25PcnBSMEk2Y0ROdGxUbWpGMWp2WG05MFFHQjdLejVBWEgyZXJGZnNaSlk2STl3Mi04ZWlPd0p4b0JZSkF2bzFKalZwLXVRNHZ4TzZXV0g1Q0VBMUdxU1Jza1dYQ3NTYlVEV1RzeURrd2E2ejVmSUxxdDVuUE9YNmhWMGpVbHc0UjdTdzFUeXVLMU1wc21ockZIRUZHbkpMY0hrbFBXTlNYam9lQ3RRbkowQ2pJUWpR?oc=5)
 

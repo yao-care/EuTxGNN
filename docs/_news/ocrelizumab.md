@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Ocrelizumab News
@@ -59,6 +59,26 @@ Source: [Actu.fr](https://news.google.com/rss/articles/CBMihAJBVV95cUxPRkZ5eEJpV
 
 ---
 
+### [Efficacy and Safety Profiles of Disease-Modifying Therapies in Pediatric-Onset Multiple Sclerosis: A Narrative Review](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMm9nNmRBNWlWa0VMOUtBNXlrdjhWYk1ncnhmSTRTdWpQbVpfbjlSVWR4c1BCZG5zTWdOY0NtN3ZkN1Z2REt4VVJlRXFQSFVwN2hCM1JOcURKblhLWHhwWXBJUGhSdElEb2pEeG11Yy03WDAzWXlSblFrZ2VyS0czUWZyRWJ3Q0toUWVhM3paZDI5OGw3WnVMYjZkaDlHamVRMUZvMFQyTnZqWUViSXFYYmVkZUNoU0xPemRJNW54VzBDNDQtdU9MM3BicUp6d0tYbTQwd2J6LTBzZng2c3o0NWZ5Y2RGOTAtc040?oc=5)
+
+2026-12-28 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMm9nNmRBNWlWa0VMOUtBNXlrdjhWYk1ncnhmSTRTdWpQbVpfbjlSVWR4c1BCZG5zTWdOY0NtN3ZkN1Z2REt4VVJlRXFQSFVwN2hCM1JOcURKblhLWHhwWXBJUGhSdElEb2pEeG11Yy03WDAzWXlSblFrZ2VyS0czUWZyRWJ3Q0toUWVhM3paZDI5OGw3WnVMYjZkaDlHamVRMUZvMFQyTnZqWUViSXFYYmVkZUNoU0xPemRJNW54VzBDNDQtdU9MM3BicUp6d0tYbTQwd2J6LTBzZng2c3o0NWZ5Y2RGOTAtc040?oc=5)
+
+---
+
+### [Full text: Cell lineage-specific changes and cortical neuron vulnerability revealed by single-nucleus RNA sequencing in multiple sclerosis, Arshad Mehmood - Folia Neuropathologica 1/2026](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSWZXdEUtUkZ1eDhad3BpRm5yY3hwWkw0azIzNWhJaFBGZmJRMURORXJ2RXpHOHY2bWlNZzBfWDNuay1fVzktTTFGWHlYMHBoVjIxLUNxV3Y4Z1BZQ3NhMElZTWhMOGIzNExqOVhwNjVfLTBTNzVhWjlFdW56Smd0OV8tR0pRYXMzMnFOWWVUZ3RvRFhMTHVON09rM0ZYX2VMb0MyNUJuUHRueHJvcHdhWFRhRnFod0t0bzIwNF95NFUtTFYtZENxSktrMVItT0oyRUFzcXdUMFFDa3Q1eUpka2Y5eFQ4NkpEd1NRemU3V1RCal8xWkpQSkNvaVZvZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Termedia](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSWZXdEUtUkZ1eDhad3BpRm5yY3hwWkw0azIzNWhJaFBGZmJRMURORXJ2RXpHOHY2bWlNZzBfWDNuay1fVzktTTFGWHlYMHBoVjIxLUNxV3Y4Z1BZQ3NhMElZTWhMOGIzNExqOVhwNjVfLTBTNzVhWjlFdW56Smd0OV8tR0pRYXMzMnFOWWVUZ3RvRFhMTHVON09rM0ZYX2VMb0MyNUJuUHRueHJvcHdhWFRhRnFod0t0bzIwNF95NFUtTFYtZENxSktrMVItT0oyRUFzcXdUMFFDa3Q1eUpka2Y5eFQ4NkpEd1NRemU3V1RCal8xWkpQSkNvaVZvZw?oc=5)
+
+---
+
 ### [Las células Jekyll y Hyde que podrían cambiar el tratamiento de la esclerosis múltiple - La Razón](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVzcyaDJnMkF2RXQ1TFp3cDdwRUU1dGZHVzNMa2oyQmpJOS0zckdfYjlIMFFyeGtFTHBpcE9CVjNxMVh0VVRCclZ5NUlxTXNnT0toZXdfclh2cHA0X0U1QjVSX2ZOMkRTcGdxYUVHYVg5Q09ZZXRMMGVmX2gzTHVyWnJJTUZGY3BBUlhqazZxMEtDazFVaFNzRWhsbGJJMVlVbW1LSFFuYUhSV3NHU2lTYkg3bDg1TTE0bzkwUkJITC1YamQ2cmhheWE2MF9uemVaMnR6Q1BHMUjSAewBQVVfeXFMUHVJVGNZRXRFbUF6WUJiR2lKeXEwTnFiN3U0WW85bnZuRHVUVUMxZ0hSSHMyc1RELXhjc01EOWhNRHVnWEV5M3l5cjA5RDlJRHZHNWF2cVduNkc0VTJFZnB5YUlsd2VFWHVVaU9lN3JMeExSQmZ5MVdsaVBiTUxmQThfaWltVV9Lak9oc0ppU1JhcjZmTHJyTVBMMDBfNWNaZFNKLWxhaENMZGdNUWZ1Xy12LTVTeGVzZzhFY1RjSEYwNm5ucDJzb1lJVmRWZHBKdm9UMzlJdXJpX3JTaHNQMzFJTVlZQnhXcEFBTmk?oc=5)
 
 2026-12-27 <span class="news-indication-tag">esclerosis múltiple</span>
@@ -76,6 +96,16 @@ Source: [La Razón](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVzcyaDJ
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [UC Berkeley Haas News](https://news.google.com/rss/articles/CBMiowFBVV95cUxORWJEeW9xYkE2Szc3eVFUQUhGdnRhSTBrVERYLWVzWGtuUWZ3X2E0WW5fSFp2NFl5anNNZ3ZKclpBalRzWU1WMWhYRUg2dmFVTVZCR1ltRHVvWFNyUkZmUXlja3B4eGkzdzR2cGotZlhVcmhqQVA5cXdQZkl5a3g3RllpMzhOV0xveVNXczRHejRMdnlBQjQ0bTN6N1dCSjFLUzZr?oc=5)
+
+---
+
+### [New Research Identifies Potential Multiple Sclerosis Treatment Target For Myelin Repair - Blavity News](https://news.google.com/rss/articles/CBMihwFBVV95cUxONTlpZ1NUVkhPcEMya0xqN0lFdUEtQXVzY3N5YnJVcDNXNWpTcGtvclVPOHNXRnlnU2VjLTh2eWdaNkhpbHhnZkExUGxwcTY5MWlHR2NidHV5c1pLRVhRNFlSOWNyaVZYdElJVUp4UWZLVlpvdVhDZ2lPekNxWFJNYUR1LTJwTWM?oc=5)
+
+2026-12-23 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Blavity News](https://news.google.com/rss/articles/CBMihwFBVV95cUxONTlpZ1NUVkhPcEMya0xqN0lFdUEtQXVzY3N5YnJVcDNXNWpTcGtvclVPOHNXRnlnU2VjLTh2eWdaNkhpbHhnZkExUGxwcTY5MWlHR2NidHV5c1pLRVhRNFlSOWNyaVZYdElJVUp4UWZLVlpvdVhDZ2lPekNxWFJNYUR1LTJwTWM?oc=5)
 
 ---
 
@@ -506,36 +536,6 @@ Source: [Cambridge University Press & Assessment](https://news.google.com/rss/ar
 <span class="news-basis">Link: “sclerosi multipla” → original (approved) indication</span>
 
 Source: [NovaraToday](https://news.google.com/rss/articles/CBMitwFBVV95cUxOSVVLU0lQc3hXYlBzM3duRnViaHdiMjZkYmhMdmhoQmszRFZEMTgzcHExNUdRS0tycDFOYWl4M3pfUk9LYjhCdkJqbHlhMC0zYnp0MXNHU0dIZHk2Z014ekhQd3dBdFdFMGhjblQ0WVVwYnpLVTZRblBsUWdkdkc2dGEtVGtocnZrZ3h3QThZSXRoR2NKRzZleWRkS05ReENCS2dSYzhNdEZ5c3g4bzZrRnFjbVRIbWs?oc=5)
-
----
-
-### [Infection Risk Varies Across Multiple Sclerosis Therapies](https://news.google.com/rss/articles/CBMiogFBVV95cUxOUWlPQkRtSFFfSFY2Zld5TEZjNW9Gbl9qNjNPWEJVME9JY1BlUDFGZUd2RWlSa3ppY1lYRkdyUG80Z1R0aGJuMUdFWHRSMTByaUFXUzhzRjI4bGxxZTFTeWRObmpObHozZUt0TkZPWGozV0I0R0lOckcxVjJFazN1OVg0ci1GeFl1aXJjU1ZtRTJvaS1ySHlqemFwcGtUWGhVd3c?oc=5)
-
-2026-12-06 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiogFBVV95cUxOUWlPQkRtSFFfSFY2Zld5TEZjNW9Gbl9qNjNPWEJVME9JY1BlUDFGZUd2RWlSa3ppY1lYRkdyUG80Z1R0aGJuMUdFWHRSMTByaUFXUzhzRjI4bGxxZTFTeWRObmpObHozZUt0TkZPWGozV0I0R0lOckcxVjJFazN1OVg0ci1GeFl1aXJjU1ZtRTJvaS1ySHlqemFwcGtUWGhVd3c?oc=5)
-
----
-
-### [In 2010, J.K. Rowling donated £10 million to launch a multiple sclerosis research clinic in Edinburgh; 16 years later, the Anne Rowling Clinic remains a hub for neurology patients - British Heritage Travel](https://news.google.com/rss/articles/CBMidkFVX3lxTE10QTVJQkxhU2N6dzNaMFVOMUJnNE56UjhocXVfdHRTMnpXT0dwazUwX3lpWWVUaHJpU0RkVnZLM05La081WkhVNDhiZGdkNU53eEdPSWlEdldiVHBJbDRVQi1GallfcVQ4a2g4UkRqRnJHZ0NfY1E?oc=5)
-
-2026-12-06 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [British Heritage Travel](https://news.google.com/rss/articles/CBMidkFVX3lxTE10QTVJQkxhU2N6dzNaMFVOMUJnNE56UjhocXVfdHRTMnpXT0dwazUwX3lpWWVUaHJpU0RkVnZLM05La081WkhVNDhiZGdkNU53eEdPSWlEdldiVHBJbDRVQi1GallfcVQ4a2g4UkRqRnJHZ0NfY1E?oc=5)
-
----
-
-### [Scientists uncover new clues to repairing nerve damage in multiple sclerosis - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE95QWJZZXFIbmdBTlpKcFBNa3RuWDlWclpQZkx4ZWdtbzFwNmUzZHZmYVA3cXRNVWs0Wk9kb2FHN0QyVlMwMnpFNEJiMDdQUXZyWWMtM0lqWEdPNVVpbEVrbm92X1I3U3NMNmFPMWltYw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE95QWJZZXFIbmdBTlpKcFBNa3RuWDlWclpQZkx4ZWdtbzFwNmUzZHZmYVA3cXRNVWs0Wk9kb2FHN0QyVlMwMnpFNEJiMDdQUXZyWWMtM0lqWEdPNVVpbEVrbm92X1I3U3NMNmFPMWltYw?oc=5)
 
 ---
 

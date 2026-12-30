@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Travoprost News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Travoprost?">
-<strong>Travoprost</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Travoprost</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (18)
 
 ### [Viagra and Vascular Disease: What the Science Actually Says About Penile Health and Heart Risk - View GIpwr6DJY](https://news.google.com/rss/articles/CBMilwFBVV95cUxQV3NUTjd5N0JhUnUyTW5RRy1VNVZ4alVjU01vNDVOakpOeTllc0lmWUg4a0xUTFRTNkdQSHFRY1ZJb2FCUXp2R29IYVdkQkxlcVlWckRPNGNLN05YNVQxSWFFMTlHNWdSUGdOb2UyQ2pQQ25adWhGQ1dPSHA3OHBqRmE4eDRSdURxb0NDckRVMlRIZnNMdDVF?oc=5)
 
@@ -221,16 +221,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ0ZHUE
 <span class="news-basis">Link: “vascular disease” → predicted indication “vascular disease” (L5)</span>
 
 Source: [The Well News](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeS1oWXFQeXVtaXdncFY0eENFV2NHNENscm9pcE54cXBnRkNnR0hjZlNZYmlYTHh4Ym1JeFF5RVVfeDNJUHoyZXVvS0JQOXVSSDIyRFNqR0g0NEcxcTY3OC1JdWxJQ0NEYUNTcGFXM01pWS1jOVduekxEMGFVbDJqaUI4WW5yWDROYTZhX1lHdHJaSFZEVmdtc05jTjNnMHAtaWpxQw?oc=5)
-
----
-
-### [The number of cups of tea you should drink each day to boost your heart, bones and brain - The Telegraph](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjBVZTBqSC1VY1JVSlJpT1Jkenk2czdRdmxBMHN1S1kwT0E4Z2JTazRtSEVwWGZlNE9VOWZXR2k2cmcwc08xTzMyUTU2ODdLQ19ac3VYQjlXa2psUTVGSGV3WThBNFJnc1ozUktTcUhGSHNvSi1vQ0dWUVBBVy15b3M1X1hQYWhRbFl1N2lJcHZLWlNiTGJjYkp5RjN1WXRKVS1mOHBGVkg?oc=5)
-
-2026-11-30 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">vascular disease</span>
-
-<span class="news-basis">Link: “vascular disease” → predicted indication “vascular disease” (L5)</span>
-
-Source: [The Telegraph](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjBVZTBqSC1VY1JVSlJpT1Jkenk2czdRdmxBMHN1S1kwT0E4Z2JTazRtSEVwWGZlNE9VOWZXR2k2cmcwc08xTzMyUTU2ODdLQ19ac3VYQjlXa2psUTVGSGV3WThBNFJnc1ozUktTcUhGSHNvSi1vQ0dWUVBBVy15b3M1X1hQYWhRbFl1N2lJcHZLWlNiTGJjYkp5RjN1WXRKVS1mOHBGVkg?oc=5)
 
 ---
 

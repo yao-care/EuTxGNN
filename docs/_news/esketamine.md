@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Esketamine. 2 predicted indications."
 permalink: /news/esketamine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Esketamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Esketamine?">
-<strong>Esketamine</strong> currently has <strong>34 news articles</strong>, with 2 predicted indications.
+<strong>Esketamine</strong> currently has <strong>35 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Esketamine with the latest h
 <p><a href="{{ '/drugs/esketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (35)
+
+### [Common medications could quietly trigger a stroke-causing heart condition, experts warn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZnU1TjNkRjRNd0htdFJ6SXJYNE5sY0Y2aDhmbWY0M0RxUDVpV1dBWmtGWmUxc3gxYTdLSTNxM1ItSE5nTFRnTlVBNEYzM1pTNXZneFRQUTFza0dQQTdmWTJfMFIyNEMxczdpTkxkVTVnQlR4WmdxQUtKTW5oeUZ2bHhJQW9IYnVQX2lrLQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">depression</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZnU1TjNkRjRNd0htdFJ6SXJYNE5sY0Y2aDhmbWY0M0RxUDVpV1dBWmtGWmUxc3gxYTdLSTNxM1ItSE5nTFRnTlVBNEYzM1pTNXZneFRQUTFza0dQQTdmWTJfMFIyNEMxczdpTkxkVTVnQlR4WmdxQUtKTW5oeUZ2bHhJQW9IYnVQX2lrLQ?oc=5)
+
+---
 
 ### [Hirnalter bei Depression: Ab 55 Jahren beträgt die Lücke 4,3 Jahre - AD HOC NEWS](https://news.google.com/rss/articles/CBMitwFBVV95cUxNaUpLVGFaQmFycnFFdXlsbjJHS1hwWDB1QkdvOHl6MXRzWE1DS01CMXhtQVExNVIwcjR0aUtXWlJpYXNHdF9TSDVodUhGYjgxVGZGVG4wTVE5S0NrcVVIeEIxNVcwVU1YYzBxZnlITmFTem0tWkJuTm9uZl8xSS1BdkVqUWxhUkZBVDFNZGloeE5nMXNlNHRXVnptWGVlZW1zazhlUW50MDJvSDBJN21qZnhqYm53OW8?oc=5)
 

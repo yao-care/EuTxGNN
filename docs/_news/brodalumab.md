@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Brodalumab. 10 predicted indications."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Brodalumab News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 </div>
 
 ## Related News (50)
+
+### [Baseline BMI and Psoriasis Severity Differed by Deucravacitinib Response](https://news.google.com/rss/articles/CBMingFBVV95cUxNcVBnX2hxMzJKRVNSWkl5aXYyS3JmU0pUUXNCcUw1b0hpckdUZnFRd3BXMi1Vb05LMTQ0bkpOMmJtMjFoYWRGWWYyVmlnc05vQUhJM3VCaG1JTV8tcnFBcXBrM3MyZ05URjczT3J4MGJHdWh1NzVqa2lhVXJlU2tTVjBNbVZQQjl0ZTkwWjBmbXpUR3lCOWd6WmJGNUhZZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNcVBnX2hxMzJKRVNSWkl5aXYyS3JmU0pUUXNCcUw1b0hpckdUZnFRd3BXMi1Vb05LMTQ0bkpOMmJtMjFoYWRGWWYyVmlnc05vQUhJM3VCaG1JTV8tcnFBcXBrM3MyZ05URjczT3J4MGJHdWh1NzVqa2lhVXJlU2tTVjBNbVZQQjl0ZTkwWjBmbXpUR3lCOWd6WmJGNUhZZw?oc=5)
+
+---
+
+### [Eczema and Psoriasis Itch Eased in Mice When a Nerve Sensor Tied to Dietary Fat Was Shut Off](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ3YydlV0WjExMmhVSEdJaWw1dDhJSGpqeUVhOVVjUGcxOEVNNmFMY0NiZmEtSW5iR2JBSWNucnNkRzBPWV91YWZDMDU5RW9KN0lieWNLem9Wd3RoQThBVmE4VlJKNG5BRmxhckNSRWd2ZjlvekdiQkNCX09oUVAtYlZ0UXIwQVZicHVGNUk5a1B4dVhYRnR4RVNyRm5LNWx3YlVpVU9YdUpYQ3hmM0lfb21NSXNaZmhPWHc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ3YydlV0WjExMmhVSEdJaWw1dDhJSGpqeUVhOVVjUGcxOEVNNmFMY0NiZmEtSW5iR2JBSWNucnNkRzBPWV91YWZDMDU5RW9KN0lieWNLem9Wd3RoQThBVmE4VlJKNG5BRmxhckNSRWd2ZjlvekdiQkNCX09oUVAtYlZ0UXIwQVZicHVGNUk5a1B4dVhYRnR4RVNyRm5LNWx3YlVpVU9YdUpYQ3hmM0lfb21NSXNaZmhPWHc?oc=5)
+
+---
 
 ### [Beyond Skin Clearance: Addressing Residual Inflammation in Psoriasis - Physicians Weekly](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaU8xZloyZFluRFNiemNLSEk2ZFV5YlJUR3BOUDlzVTFXSUV1Vzg0NnltOTk2UlM4b0xLdFh6a0dXbWktUUF3NWhxaHVybVpfUW50MWdBc2g3TmZLekNRUjNxSXg1NUR4ZlZhY19QRVRtY082WXRCeWVwTU1lcy0wUlZzVWdwOGhm?oc=5)
 
@@ -521,26 +541,6 @@ Source: [DVM360](https://news.google.com/rss/articles/CBMixgFBVV95cUxQam10MThYdm
 <span class="news-basis">Link: “Schuppenflechte” → original (approved) indication</span>
 
 Source: [WELT](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlgydXJrYU9jOG56Q3pNNVc3YzVoNnpJM3ctQURmSkZxTzF0WERSa2JLOG0yTmhtQ0JmUVh4ZzZFeWZ6QjA2TF9oejZRUmwxaFJvbkUtdHZ6LWlCNHpPNl9OUnkwQlRiMEc3ZDQ4RW13V3laQTlYT3QzMTJlZWRMSzBOTExmaHhWTjFJbHBuVzh4TkNsQ045TmRGYlNieDUybnB0SldBeV9JLTVKWFBheUVzRU9idDkyMFNNSU9BWHpaYkhyUFltaV93N0ZTSHVieC1BeXQtMzVaVGc0YnViS3ozQ0tjc1hVZG1v?oc=5)
-
----
-
-### [‘Remarkable’ map of human skin raises hope of new treatments for eczema and psoriasis | Science - The Guardian](https://news.google.com/rss/articles/CBMitgFBVV95cUxOT0NqWXY5SS1DQko3ejhPZnV6SldNM0pqZW1nWDRmc0NCVmQ2RHRkNjNtX282Zm1RdEwwbEJ5b2piWFpVQU5EWnZjMGNmYU83UkVyWWxKT2RCTklWdmJnVmY4RTdUT000UU5jSmU2TTd6N1l5clVYTmZfbnR4aTFweXZqUGZiSWJwRDlzd19HOUJWVzU5S3lQWmhPZkV1ZmVpZTBjRGdWRVAxN0NsVWNjSGhOc3JWUQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [The Guardian](https://news.google.com/rss/articles/CBMitgFBVV95cUxOT0NqWXY5SS1DQko3ejhPZnV6SldNM0pqZW1nWDRmc0NCVmQ2RHRkNjNtX282Zm1RdEwwbEJ5b2piWFpVQU5EWnZjMGNmYU83UkVyWWxKT2RCTklWdmJnVmY4RTdUT000UU5jSmU2TTd6N1l5clVYTmZfbnR4aTFweXZqUGZiSWJwRDlzd19HOUJWVzU5S3lQWmhPZkV1ZmVpZTBjRGdWRVAxN0NsVWNjSGhOc3JWUQ?oc=5)
-
----
-
-### [Scientists discover hidden skin structures causing recurring eczema flare-ups](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRHNNNVowVDNWV2wwb2dYLUZfTUpndXljMHNDdmpKVmxGLXVTUTJpZDlLYXc5dVV3TVNkdFdOUHNDTTY3LWtJQ2N6dEJFc0xRTWpWNWRFcnE1YzRCQm9WVXVlRWVzLU91Ri1iWHBNXzF0YTZXSUU1VzdGNElINkQ5bGtPLThuY0JMb3FqdWhBQm5qNG9vX2oySE96Y3JVanRkM0RkU010MzZWaUZYYk04emh0MlFyazVZdWc4LS13cjhIOVk?oc=5)
-
-2026-12-10 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRHNNNVowVDNWV2wwb2dYLUZfTUpndXljMHNDdmpKVmxGLXVTUTJpZDlLYXc5dVV3TVNkdFdOUHNDTTY3LWtJQ2N6dEJFc0xRTWpWNWRFcnE1YzRCQm9WVXVlRWVzLU91Ri1iWHBNXzF0YTZXSUU1VzdGNElINkQ5bGtPLThuY0JMb3FqdWhBQm5qNG9vX2oySE96Y3JVanRkM0RkU010MzZWaUZYYk04emh0MlFyazVZdWc4LS13cjhIOVk?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "pre-eclampsia (preeclampsia) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about pre-eclampsia (preeclampsia). 15 articles, 1 related drugs."
+description: "Health news about pre-eclampsia (preeclampsia). 18 articles, 1 related drugs."
 permalink: /news/preeclampsia/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # pre-eclampsia (preeclampsia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about pre-eclampsia (preeclampsia)?">
-<strong>pre-eclampsia (preeclampsia)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
+<strong>pre-eclampsia (preeclampsia)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “pre-eclampsia” and l
 </ul>
 </div>
 
-## Related News (15)
+## Related News (18)
+
+### [CBS News Texas' Dawn White shares her near-death experience with postpartum preeclampsia - CBS News](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeklrVWZlUk9qNWVONjAwY1ZvZV9DcjZfNDNwcHd0WkNKcjc4Q0xJOEx0NlpRLTRQU1lFTVN3YXRoUy1UV2c2Z21SSDBSUlJfOGZoTjVJRUNiTUhnV3V6OGVtbXpBcjhQR3JkSlk0dVBOd1ExNzdfdG11RlMwS3luWEFaUnJaTl95S3ZiUFc2dkNHbXY1NEU0ZndPRW9lSXRJOXBpeF9BT0hFbktCZTVhdTdEdFMybnRtTVJJck4xcFd2QQ?oc=5)
+
+2026-12-30
+
+Source: [CBS News](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeklrVWZlUk9qNWVONjAwY1ZvZV9DcjZfNDNwcHd0WkNKcjc4Q0xJOEx0NlpRLTRQU1lFTVN3YXRoUy1UV2c2Z21SSDBSUlJfOGZoTjVJRUNiTUhnV3V6OGVtbXpBcjhQR3JkSlk0dVBOd1ExNzdfdG11RlMwS3luWEFaUnJaTl95S3ZiUFc2dkNHbXY1NEU0ZndPRW9lSXRJOXBpeF9BT0hFbktCZTVhdTdEdFMybnRtTVJJck4xcFd2QQ?oc=5)
+
+---
+
+### [CBS News Texas reporter Dawn White shares her deeply personal story of almost dying from postpartum preeclampsia - CBS News](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcTl2U1g5LWxpLTYwRXFOUkJmcEUtSFRCb1ZFeVZSaDc1UFNrYnFfeWRQUXVYVzlfTUxPQkVMNEg3WTEzcEFjdlJoZXhLMUx1OFo5V2RFTEpaeXJhMnp1dC1qV1Q1NVA5NlpRZnoza2xHb3JoTXN4Z3FqbmI5S05uQjFKWk51V1hFOEtoM21kaTI0Mm1B?oc=5)
+
+2026-12-30
+
+Source: [CBS News](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcTl2U1g5LWxpLTYwRXFOUkJmcEUtSFRCb1ZFeVZSaDc1UFNrYnFfeWRQUXVYVzlfTUxPQkVMNEg3WTEzcEFjdlJoZXhLMUx1OFo5V2RFTEpaeXJhMnp1dC1qV1Q1NVA5NlpRZnoza2xHb3JoTXN4Z3FqbmI5S05uQjFKWk51V1hFOEtoM21kaTI0Mm1B?oc=5)
+
+---
+
+### [Woman's Doctor: Blood test can flag severe preeclampsia risk](https://news.google.com/rss/articles/CBMiigFBVV95cUxPcVJKVnUydm5XQTV3ZEJ0Q0FDcGxjLVFJd2FYQlJTMlBvcDlqMkNmSWtmcHpWYUhlQ0NxanBhdnRSbUFESHBKOTR4b0hLeHBVWlNZN0lQMThfWnJOb1RoZF9uM3VST0RZQUdicjNfdjhIZ3AyN09NaGxVaGd1VWctb0lTN2tLYkZ0eGc?oc=5)
+
+2026-12-28
+
+Source: [WBAL-TV](https://news.google.com/rss/articles/CBMiigFBVV95cUxPcVJKVnUydm5XQTV3ZEJ0Q0FDcGxjLVFJd2FYQlJTMlBvcDlqMkNmSWtmcHpWYUhlQ0NxanBhdnRSbUFESHBKOTR4b0hLeHBVWlNZN0lQMThfWnJOb1RoZF9uM3VST0RZQUdicjNfdjhIZ3AyN09NaGxVaGd1VWctb0lTN2tLYkZ0eGc?oc=5)
+
+---
 
 ### [Woman with preeclampsia not alert at rehab center, Orlando FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMUtFeFE5RjRYWnl1MVE4MkQ5cVBuUjRaYVYtZUhVeUdQd0drOHVEbmpfWHBiak02UnVxS2F3WmNvUzdqMmt2dkFnN1JQM084TEV5RXlVOHRzWjdjTGVKdVlTUWVCcXJEMmxveGtLRG9LWDNFRzV5MGVzcW56Rkh4VEw0WF80M3BNdm4yRHNtaGFsNzBSNExnRTAtOWFkMER5N3JJbVBGcEo3UzBjN2Z2MkVCZV9hQ29pS2I5Z1lR?oc=5)
 

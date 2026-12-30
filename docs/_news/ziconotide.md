@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ziconotide. 9 predicted indications."
 permalink: /news/ziconotide/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Ziconotide News
@@ -42,6 +42,36 @@ This page combines the AI-predicted indications for Ziconotide with the latest h
 </div>
 
 ## Related News (50)
+
+### [CBS News Texas' Dawn White shares her near-death experience with postpartum preeclampsia - CBS News](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeklrVWZlUk9qNWVONjAwY1ZvZV9DcjZfNDNwcHd0WkNKcjc4Q0xJOEx0NlpRLTRQU1lFTVN3YXRoUy1UV2c2Z21SSDBSUlJfOGZoTjVJRUNiTUhnV3V6OGVtbXpBcjhQR3JkSlk0dVBOd1ExNzdfdG11RlMwS3luWEFaUnJaTl95S3ZiUFc2dkNHbXY1NEU0ZndPRW9lSXRJOXBpeF9BT0hFbktCZTVhdTdEdFMybnRtTVJJck4xcFd2QQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [CBS News](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeklrVWZlUk9qNWVONjAwY1ZvZV9DcjZfNDNwcHd0WkNKcjc4Q0xJOEx0NlpRLTRQU1lFTVN3YXRoUy1UV2c2Z21SSDBSUlJfOGZoTjVJRUNiTUhnV3V6OGVtbXpBcjhQR3JkSlk0dVBOd1ExNzdfdG11RlMwS3luWEFaUnJaTl95S3ZiUFc2dkNHbXY1NEU0ZndPRW9lSXRJOXBpeF9BT0hFbktCZTVhdTdEdFMybnRtTVJJck4xcFd2QQ?oc=5)
+
+---
+
+### [CBS News Texas reporter Dawn White shares her deeply personal story of almost dying from postpartum preeclampsia - CBS News](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcTl2U1g5LWxpLTYwRXFOUkJmcEUtSFRCb1ZFeVZSaDc1UFNrYnFfeWRQUXVYVzlfTUxPQkVMNEg3WTEzcEFjdlJoZXhLMUx1OFo5V2RFTEpaeXJhMnp1dC1qV1Q1NVA5NlpRZnoza2xHb3JoTXN4Z3FqbmI5S05uQjFKWk51V1hFOEtoM21kaTI0Mm1B?oc=5)
+
+2026-12-30 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [CBS News](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcTl2U1g5LWxpLTYwRXFOUkJmcEUtSFRCb1ZFeVZSaDc1UFNrYnFfeWRQUXVYVzlfTUxPQkVMNEg3WTEzcEFjdlJoZXhLMUx1OFo5V2RFTEpaeXJhMnp1dC1qV1Q1NVA5NlpRZnoza2xHb3JoTXN4Z3FqbmI5S05uQjFKWk51V1hFOEtoM21kaTI0Mm1B?oc=5)
+
+---
+
+### [Woman's Doctor: Blood test can flag severe preeclampsia risk](https://news.google.com/rss/articles/CBMiigFBVV95cUxPcVJKVnUydm5XQTV3ZEJ0Q0FDcGxjLVFJd2FYQlJTMlBvcDlqMkNmSWtmcHpWYUhlQ0NxanBhdnRSbUFESHBKOTR4b0hLeHBVWlNZN0lQMThfWnJOb1RoZF9uM3VST0RZQUdicjNfdjhIZ3AyN09NaGxVaGd1VWctb0lTN2tLYkZ0eGc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [WBAL-TV](https://news.google.com/rss/articles/CBMiigFBVV95cUxPcVJKVnUydm5XQTV3ZEJ0Q0FDcGxjLVFJd2FYQlJTMlBvcDlqMkNmSWtmcHpWYUhlQ0NxanBhdnRSbUFESHBKOTR4b0hLeHBVWlNZN0lQMThfWnJOb1RoZF9uM3VST0RZQUdicjNfdjhIZ3AyN09NaGxVaGd1VWctb0lTN2tLYkZ0eGc?oc=5)
+
+---
 
 ### [Obesity crisis fuelled by food firms’ ‘addictive’ products, UK’s top children’s doctor says - The Guardian](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZzBaTkVnVnV2YVhlTUplUlZuQlhuS2tUMFlCcWdIcVVxSmZvT3ItckxfMWNqQ1B0WEhCZC1GNWlNc1hEdXlmMUlEU2cwNzVUUTNiZkwxdzdoT0RaZEF6cUF4THQ5bUpSX2NlaDU5dHpBZTFyb3JvbkYwY2ZTSU9uQ1JBejdhVGVLQzBGNkpqbEI4b3A3cnctNTVDSGM4QlloazRJVGJ1SU9nQQ?oc=5)
 
@@ -510,36 +540,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQy1Ecy1f
 <span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMEZHMHBtR0k2VkRuVHJpMUd0Um9ReWxYMldHa05aM1JjWC13NWlNNkM2dnozb1BkS2NFUFI5RUpTZ05uamxiOHZxNWNfLUwzZ2JQcG5uSnF1SElFSnN4Ml9GdzYteWdId2hySUtCcHk4WFc2RXJXaWhZLWJ5bU5jbUtWOHRUNmE1Z1JTMEdCX09iY084eFdHblZzWVBUTmU0bFRvQWl2VkxlTjlUZkpfSlRKeUtuRkNlU1ozVTg5Rmo1V1dzVm9zb2xaOFVYQWxNVjY3cEpRZlBzVGt0ZWZkX0hxNThCTU5sbmR1VF9XaVp6VWt6djNybUFNWkPSAYICQVVfeXFMTWF3Rm96ZmdfMjVmTklfa3FwbUdvUTQyWTRVY3VwT3ZyaWQyc2FjTjEyU05qZnROajNQcGlPb242b3JLYTdBcnRLVEFlSE83X0NYT0FjVVg2U0otSzhuWV94bWtZTU1qSGhfOVpPYmlnT202TmszSTFDV2R6TE1MdmxwYzRlcURaMDFTUGN6ekwzazZjSmtVUEN6cmZZYUE2akxsNHdZX1J6S1ZwOEpfeVRISEFRT2R6NHpXV0tDeWRiTmx3d3dzYnc0Q0VJdkhRS2tjYVJpUGdBSDQwQzFBMzBPZ2dUX2xFUnhCb1d2dzc4QjNCQ0t4di0weGxtb0pKQzFn?oc=5)
-
----
-
-### [Can Preeclampsia Biomarker Testing Help Reduce Neonatal Morbidity and Mortality? - Clinical Lab Products](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSzJ4NnVPdGdyXzhJT3M3QmQyVTZ5b2hZM3V6cXZrcjYwWW9xNFBpVXVpaTk2RURJOWx2S3A5TF9KUDdZc09tU1VDalNSdzV3a1RkM0VETXN1anlGRDkwNHRqcWx0R1lZbDRJWXktb0tPeU5fU2tQQkdZWUlxUE1RUjZRWUxrR2phTF9UZlo2SlN1aUh3U3JjSU5VbDY5N2o2azhmU3pzODhhZk1sdG5VYWJMczhwVXBVNVZ0Q3Z0clhDMlNacTBnLXRfSHE?oc=5)
-
-2026-12-17 <span class="news-indication-tag">preeclampsia</span>
-
-<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
-
-Source: [Clinical Lab Products](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSzJ4NnVPdGdyXzhJT3M3QmQyVTZ5b2hZM3V6cXZrcjYwWW9xNFBpVXVpaTk2RURJOWx2S3A5TF9KUDdZc09tU1VDalNSdzV3a1RkM0VETXN1anlGRDkwNHRqcWx0R1lZbDRJWXktb0tPeU5fU2tQQkdZWUlxUE1RUjZRWUxrR2phTF9UZlo2SlN1aUh3U3JjSU5VbDY5N2o2azhmU3pzODhhZk1sdG5VYWJMczhwVXBVNVZ0Q3Z0clhDMlNacTBnLXRfSHE?oc=5)
-
----
-
-### [Ozempic is less effective than surgery for weight loss, study finds - Daily Mail](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGF1aTR1OERjZGdabWVXd0xkWWpiNGlLTHNodTFGTlJ2QWhvTVJBOWV2c3NMX2UydVZ6bTFwOVFBQ25xVUVVeHNMcXotU3BiOHZxWmJWZ3FtTzU0SC1aSnRpUUxmSS12OXhFWU9oN2dsRmlWRy13Nldsa3hUOWMzUnNTZkJzdFBGUlB4YjRVYlFoYm8?oc=5)
-
-2026-12-17 <span class="news-drug-tag">Tirzepatide</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [Daily Mail](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGF1aTR1OERjZGdabWVXd0xkWWpiNGlLTHNodTFGTlJ2QWhvTVJBOWV2c3NMX2UydVZ6bTFwOVFBQ25xVUVVeHNMcXotU3BiOHZxWmJWZ3FtTzU0SC1aSnRpUUxmSS12OXhFWU9oN2dsRmlWRy13Nldsa3hUOWMzUnNTZkJzdFBGUlB4YjRVYlFoYm8?oc=5)
-
----
-
-### [Some Women Say Pregnancy Erased Allergies, Migraines, and More. The Science Is Now Catching Up. - Women's Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMlYtNGxkWHhkUDN3c0J2eGR5alZ5NXp6Mk0zQlNmaWU4WUduemJxNERBODh2MGtMYnhtTVRhdXhMZXBPaEM3cmhROV9WSnlYWklqUUxhQUN1eHl4ckhoYk5EMXcyemY5dDlsRDRiQlU2LXNsS2UtVXJMMnYtMWFadWdKVXVZRW5td0E?oc=5)
-
-2026-12-17 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L4)</span>
-
-Source: [Women's Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMlYtNGxkWHhkUDN3c0J2eGR5alZ5NXp6Mk0zQlNmaWU4WUduemJxNERBODh2MGtMYnhtTVRhdXhMZXBPaEM3cmhROV9WSnlYWklqUUxhQUN1eHl4ckhoYk5EMXcyemY5dDlsRDRiQlU2LXNsS2UtVXJMMnYtMWFadWdKVXVZRW5td0E?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pitolisant. 3 predicted indications."
 permalink: /news/pitolisant/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Pitolisant News
@@ -74,6 +74,16 @@ Source: [The Better India](https://news.google.com/rss/articles/CBMiygFBVV95cUxQ
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Хабр](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kd1lwenFzQmZHSnVyaGxJR0NGTmdwNmpKT0pYUEpXd2NKYUl5RFF6SVJTSXpVRUV5WV9EQVVoVWxoSzV3VzBFV2hmSnhMQdIBWEFVX3lxTFB2UGFacExweDNWVld4V1ZiellJTHlEaHhzZ29YTWNfTmFvbVN0VUhoMjVlTUZGd0o4SEluZVRzeHNQTDZJcjFLZ3RpcHFTa2dHVmpPSzFFMm8?oc=5)
+
+---
+
+### [Lower levels of a placental protein late in pregnancy linked to children’s ADHD diagnosis](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0l5bXZObHR4ZDBfVEMxVlpmbk5RX0d6Qmc4ZW1MWTJ4M1N5SDBQRzY0UkNPRlpVcDA2eV9RcjcxeEM3WFhIWVBDRTVmRXVneGVPdHhMbUpfYU5YVGpFUVBJaDhHeXgzc3l0WTVHLU44OXJWOVk2QTNnbVFNbGRyNFRCMDdNS1BOdEFHQmwxWE5VYmhtaXFqWjI1YVFnT1k2cnBxM3JtamdheFlQSEtxSEl4aw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0l5bXZObHR4ZDBfVEMxVlpmbk5RX0d6Qmc4ZW1MWTJ4M1N5SDBQRzY0UkNPRlpVcDA2eV9RcjcxeEM3WFhIWVBDRTVmRXVneGVPdHhMbUpfYU5YVGpFUVBJaDhHeXgzc3l0WTVHLU44OXJWOVk2QTNnbVFNbGRyNFRCMDdNS1BOdEFHQmwxWE5VYmhtaXFqWjI1YVFnT1k2cnBxM3JtamdheFlQSEtxSEl4aw?oc=5)
 
 ---
 
@@ -524,16 +534,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNz
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CZm5zVzlDOHVRSlhqeWNBUHREemtCQ1hvbHhzWlBQclRmODdaMzJIeTBGS3dGNW1RZ2NabWo4N1R4SXRZMV9kQ3NPSGhsWTk0eTdQMkxGMWlscmtu?oc=5)
-
----
-
-### [Nicky Hilton Says She Was ‘Reevaluated’ for ADHD 30 Years After Initial Diagnosis After Noticing Many Symptoms ‘Coming Back’](https://news.google.com/rss/articles/CBMihgFBVV95cUxNaV94czlmdENnTElSRG0xYXhHclNheXNKWDIwaERCMGlNVmV3SGF2ZVd3STBYcFFDdzhRYzV3S2dwWmtqaHE3UmtkYTNMczBIMEVnSkdGV0lJajZVR3p5VmlWY1I5SEFTVGlHUmIyZ2p3MENMYkZMTmZQMDRMbWpvY3RCQzA4QQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMihgFBVV95cUxNaV94czlmdENnTElSRG0xYXhHclNheXNKWDIwaERCMGlNVmV3SGF2ZVd3STBYcFFDdzhRYzV3S2dwWmtqaHE3UmtkYTNMczBIMEVnSkdGV0lJajZVR3p5VmlWY1I5SEFTVGlHUmIyZ2p3MENMYkZMTmZQMDRMbWpvY3RCQzA4QQ?oc=5)
 
 ---
 

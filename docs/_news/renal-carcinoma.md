@@ -3,9 +3,9 @@ layout: default
 title: "kidney cancer (renal carcinoma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about kidney cancer (renal carcinoma). 18 articles, 1 related drugs."
+description: "Health news about kidney cancer (renal carcinoma). 17 articles, 1 related drugs."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # kidney cancer (renal carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about kidney cancer (renal carcinoma)?">
-<strong>kidney cancer (renal carcinoma)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
+<strong>kidney cancer (renal carcinoma)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “kidney cancer” and l
 </ul>
 </div>
 
-## Related News (18)
+## Related News (17)
 
 ### [SHMT2 Expression Linked to Clear Cell Kidney Cancer Risk](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2hWN2YzMnJRWkEyYlc2RmRwcDd4Vm9fc3hqMFp1ZXYtenBELVJ6NXlpVHd2TXNYRWFiNlVzS0c0ckpRMDE1ajRMTXpGV05QTlVDcUpiRnV1NkRVS240dXlEM1Z4LWNHZlZMTlU3bWNNaU1YdHVpRTgyY0tGRUQ5czdyYjk2WUZ0?oc=5)
 
@@ -165,14 +165,6 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMWjdMMUYzTHJXM
 2026-11-30
 
 Source: [AllSci](https://news.google.com/rss/articles/CBMiigFBVV95cUxOc1I2ZFAwVXNFalNXakV1MGNfSnAzR0xPNkp0Y3J6UGZXdGVrOHUyVndqQzlZYUdvSGpZZElRSDljMnlaYWJEUmd3M2VPMVlqYlBWYm5BNldMYkgzc2VSXzlhYmE2RHlJd0R1NlMyc3ZHVy1ESU5ZQjhRcDd2a0J4Rk4za2Rkdm9UM3c?oc=5)
-
----
-
-### [Tributes to Huyton dad who died after noticing something was wrong when he had sore arm - Liverpool Echo](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdGxCQWpSdS0yOXpnZjNMVzJsUmFZaDQtY2IzLVBoVFJXZzZmQmdwVW9XdDFTVTVyZGNBN3JoNXlqc3hpSllDSk5KX19SQ0N2ZWtodXlPN041VVppczE0ZTFUZU8wUERtdFFIZHc1SVJ4RllFRFdUZGVDcklvdnllazl1eElRWHpUbkI5dWZZRVM0azDSAZgBQVVfeXFMTWxSVy14WDR0QkJZbmV1UTFLQm5uVzNXLXZqZXRGSENIa0FPWl9wRTUzQWkzMXk3U2NPZkxqckNGNXZKblNSOURfd3JNaEs0ZlVmQnE1b0p1cVRfTjYtM3d4SXJvamliZTdGYUE1ellpbjNTeV94OUthRGVKQ2lKLUVOUWp0UXZGaFQ1RDc0a3BYWFlzTEV0eW0?oc=5)
-
-2026-11-29
-
-Source: [Liverpool Echo](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdGxCQWpSdS0yOXpnZjNMVzJsUmFZaDQtY2IzLVBoVFJXZzZmQmdwVW9XdDFTVTVyZGNBN3JoNXlqc3hpSllDSk5KX19SQ0N2ZWtodXlPN041VVppczE0ZTFUZU8wUERtdFFIZHc1SVJ4RllFRFdUZGVDcklvdnllazl1eElRWHpUbkI5dWZZRVM0azDSAZgBQVVfeXFMTWxSVy14WDR0QkJZbmV1UTFLQm5uVzNXLXZqZXRGSENIa0FPWl9wRTUzQWkzMXk3U2NPZkxqckNGNXZKblNSOURfd3JNaEs0ZlVmQnE1b0p1cVRfTjYtM3d4SXJvamliZTdGYUE1ellpbjNTeV94OUthRGVKQ2lKLUVOUWp0UXZGaFQ1RDc0a3BYWFlzTEV0eW0?oc=5)
 
 ---
 

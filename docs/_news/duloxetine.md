@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Duloxetine News
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMib0FVX3lxTE15RlZEal9yUG83YTNzN2ZOSTN3b0w4amktanQxN1lQT3lrYzlHeWxZb0g1ZVZzMXMxY2pVd3VjSF8zZkhVNWp4bWhuNDAwNHhDbk5oTnZEdkpiNkhxaXN6RFFUc0o2QXJza3I0YWFDMA?oc=5)
+
+---
+
+### [Common medications could quietly trigger a stroke-causing heart condition, experts warn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZnU1TjNkRjRNd0htdFJ6SXJYNE5sY0Y2aDhmbWY0M0RxUDVpV1dBWmtGWmUxc3gxYTdLSTNxM1ItSE5nTFRnTlVBNEYzM1pTNXZneFRQUTFza0dQQTdmWTJfMFIyNEMxczdpTkxkVTVnQlR4WmdxQUtKTW5oeUZ2bHhJQW9IYnVQX2lrLQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">depression</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZnU1TjNkRjRNd0htdFJ6SXJYNE5sY0Y2aDhmbWY0M0RxUDVpV1dBWmtGWmUxc3gxYTdLSTNxM1ItSE5nTFRnTlVBNEYzM1pTNXZneFRQUTFza0dQQTdmWTJfMFIyNEMxczdpTkxkVTVnQlR4WmdxQUtKTW5oeUZ2bHhJQW9IYnVQX2lrLQ?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [65 y más](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZENnT3V
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [voz.us](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbVhyT0p1dUlsb2ZtSGRiTlFIOXg4eVlyX1c3enRzeFVPTWVHdW5JNU1OOFJlTU1haU1wNTJMcG9QdTdaRk1rSmNrMkJSaHQySG1pNU9oYzZVaHJhaTVQN21YZlkwSGFCclJQUjZLX2pWN0tmZTRuUmhGMGs4VnRIdURqY19vVTIybnZrYWo0bF9LUy1EZ185d01QSTBwY0hwLWVjOG1sX0hubWxJbEw3UkJibVV3cGxOR0E?oc=5)
-
----
-
-### [Abnehmen ohne Spritze: Diese Lebensmittel können deinen Appetit zügeln (B+)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2dQQnBMSnpsM1o2RUoyS2d0MkE0Wk5tbXRQdEt4Z1BnYlFmRGJpcmkzek1SeUNNRWExaG83M3ZaeDZqWnpYamF3Z0ktWWtDNTkyTXZ2UndIemJkWnBSME5MUnhzNEtfdkxUaUEzWEVSSmUyUnNEb0txNHZDbEZmS283T0FCNDF5Vzl2cjdxZlV5NU5GSlRhT1pHTzQ0X1cwbkhQV0hlYkppSEtIVlF5YTYxTXNZWTN3?oc=5)
-
-2026-12-18 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Blick](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2dQQnBMSnpsM1o2RUoyS2d0MkE0Wk5tbXRQdEt4Z1BnYlFmRGJpcmkzek1SeUNNRWExaG83M3ZaeDZqWnpYamF3Z0ktWWtDNTkyTXZ2UndIemJkWnBSME5MUnhzNEtfdkxUaUEzWEVSSmUyUnNEb0txNHZDbEZmS283T0FCNDF5Vzl2cjdxZlV5NU5GSlRhT1pHTzQ0X1cwbkhQV0hlYkppSEtIVlF5YTYxTXNZWTN3?oc=5)
 
 ---
 

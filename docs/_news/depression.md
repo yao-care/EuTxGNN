@@ -3,9 +3,9 @@ layout: default
 title: "depresión (depression) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about depresión (depression). 27 articles, 2 related drugs."
+description: "Health news about depresión (depression). 28 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # depresión (depression) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about depresión (depression)?">
-<strong>depresión (depression)</strong> currently has <strong>27 news articles</strong> and 2 related drugs.
+<strong>depresión (depression)</strong> currently has <strong>28 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “depresión” and list
 </ul>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [Common medications could quietly trigger a stroke-causing heart condition, experts warn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZnU1TjNkRjRNd0htdFJ6SXJYNE5sY0Y2aDhmbWY0M0RxUDVpV1dBWmtGWmUxc3gxYTdLSTNxM1ItSE5nTFRnTlVBNEYzM1pTNXZneFRQUTFza0dQQTdmWTJfMFIyNEMxczdpTkxkVTVnQlR4WmdxQUtKTW5oeUZ2bHhJQW9IYnVQX2lrLQ?oc=5)
+
+2026-12-27
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZnU1TjNkRjRNd0htdFJ6SXJYNE5sY0Y2aDhmbWY0M0RxUDVpV1dBWmtGWmUxc3gxYTdLSTNxM1ItSE5nTFRnTlVBNEYzM1pTNXZneFRQUTFza0dQQTdmWTJfMFIyNEMxczdpTkxkVTVnQlR4WmdxQUtKTW5oeUZ2bHhJQW9IYnVQX2lrLQ?oc=5)
+
+---
 
 ### [Hirnalter bei Depression: Ab 55 Jahren beträgt die Lücke 4,3 Jahre - AD HOC NEWS](https://news.google.com/rss/articles/CBMitwFBVV95cUxNaUpLVGFaQmFycnFFdXlsbjJHS1hwWDB1QkdvOHl6MXRzWE1DS01CMXhtQVExNVIwcjR0aUtXWlJpYXNHdF9TSDVodUhGYjgxVGZGVG4wTVE5S0NrcVVIeEIxNVcwVU1YYzBxZnlITmFTem0tWkJuTm9uZl8xSS1BdkVqUWxhUkZBVDFNZGloeE5nMXNlNHRXVnptWGVlZW1zazhlUW50MDJvSDBJN21qZnhqYm53OW8?oc=5)
 

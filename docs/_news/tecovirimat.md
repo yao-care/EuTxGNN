@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 10 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Tecovirimat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (29)
 
 ### [Kugwemeni ukubofela noma yini ngamaholidi: Ungoti](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZmY1emtvNVZ1SjM2QndNbUtqR1RHbC1NQkE4MmVlVEp2TEhmWFJBWXJpUlpnVW80QnV6dEZiVkd0X3pRWVlaLXVPWXoxMzNVT0dBUnpiOFhxcHRWcEZOUjFXVzIyRlIzVGxRXzNBN3YwcVVaQ2NvOERELTdoZWxXbXh2MEpTMVE0akRJUzBkWFFxdy1PSmNTOTh6ZEhRcDVjOGdVOUpXUElTNDQ?oc=5)
 
@@ -331,26 +331,6 @@ Source: [County of San Luis Obispo (.gov)](https://news.google.com/rss/articles/
 <span class="news-basis">Link: “mumps” → predicted indication “mumps infectious disease” (L5)</span>
 
 Source: [Politico](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZWdNV1MzUXhvaGFubGhxNlNac1lfTDJIRXc2Y2N2YnZSektrSHJkQUpjaUtMRktsMENhZGFLMm1ReEJEanJTOTEwMmotOXBvUW1EaW9qTXJYOG9vVEtpVzE0UFdiTFJtQmxjZlIyRWhoeDFvXzhWMnIwX2V0eVhxTFpUSC1XOUpIUFNVb2w0Njl0OHo2ZTVOZ2RhZHY4OWs0YmpESElaS2o2R2I3S0hlN1RFMFdrdk1PbXpuZFRyQ0hrWkpvUi0wTjhCNmRDN1hqRnRmSllUT3RudmM?oc=5)
-
----
-
-### [Sokoto Government Clarifies Noma Hospital Statistics Refute Surge Claims - Head Topics](https://news.google.com/rss/articles/CBMioAFBVV95cUxNTFo1cWJVZkJERVd5N0NHc2RzVm5xXy1DWkI2WTBpN3ZxaDFKZ0xmZUJOcXR5Y2lESTVFVUM3Y0ZIeWNVSGFWLVNfMng1eF80d21BcDZSODhVWHB2LVpPaHV1SzlJUUhfLTlvZ2FKSHVhU0NTMFlSeWpOZlpBMHlaWThnOTRrSXRldE5HanpCZzZud21WbWJ3SVRjYVJHRXdY?oc=5)
-
-2026-11-30 <span class="news-indication-tag">noma</span>
-
-<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
-
-Source: [Head Topics](https://news.google.com/rss/articles/CBMioAFBVV95cUxNTFo1cWJVZkJERVd5N0NHc2RzVm5xXy1DWkI2WTBpN3ZxaDFKZ0xmZUJOcXR5Y2lESTVFVUM3Y0ZIeWNVSGFWLVNfMng1eF80d21BcDZSODhVWHB2LVpPaHV1SzlJUUhfLTlvZ2FKSHVhU0NTMFlSeWpOZlpBMHlaWThnOTRrSXRldE5HanpCZzZud21WbWJ3SVRjYVJHRXdY?oc=5)
-
----
-
-### [Sokoto denies noma surge, cites 12-year figures - Punch Newspapers](https://news.google.com/rss/articles/CBMieEFVX3lxTE42TW9RcnlhNnNENG5fRk9wZ29zX0RhMXVBQ2hLMWc4cnpqN3UtWUlIOVZkaTZEZTkzNGtDN0pST2hKT3AyU1FGQnNQS2g3Q3ozRFVCN2t1aHNld1pES2NYUUdKX3hQZ1FKRnI2ejZRVGl0ODBlcG0wVA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">noma</span>
-
-<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
-
-Source: [Punch Newspapers](https://news.google.com/rss/articles/CBMieEFVX3lxTE42TW9RcnlhNnNENG5fRk9wZ29zX0RhMXVBQ2hLMWc4cnpqN3UtWUlIOVZkaTZEZTkzNGtDN0pST2hKT3AyU1FGQnNQS2g3Q3ozRFVCN2t1aHNld1pES2NYUUdKX3hQZ1FKRnI2ejZRVGl0ODBlcG0wVA?oc=5)
 
 ---
 

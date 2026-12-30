@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Doxorubicin. 8 predicted indications."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Doxorubicin News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Doxorubicin with the latest 
 
 ## Related News (50)
 
+### [Cancer du sein : l'arrêté concernant la prise en charge de la dermopigmentation réparatrice paru au Journal officiel](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMmk1VTJ1WUtYbmFTeWV0U3dzQ1Q5WkNIWUczS2l1Z05NT1dDLTdXa0trbjJDYnZfcUJCTmloV1BLMWppNGhQa2psdk5iOHRha1BzZ1dwdWxJUl9POHBncnN0LWJmR0J0blFRWVZGMEk5bjVCT0ZTTUxzekJBa2s5a2x1MEdwOGktS0FKUjZETzAyemxTaDY2YmlkTXNfV1FRTzZTOGc5LUt2bHplaWNSZzhvTC1sRGpWd29QQURhQ1A3WWFVY1ByNGNPemQ5V25DUGJaLXFmd1YySkhRQXI3LVlZZ0FVWi1maEFXWUM3dGVlT1U1RHZXenFR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1)</span>
+
+Source: [Franceinfo](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMmk1VTJ1WUtYbmFTeWV0U3dzQ1Q5WkNIWUczS2l1Z05NT1dDLTdXa0trbjJDYnZfcUJCTmloV1BLMWppNGhQa2psdk5iOHRha1BzZ1dwdWxJUl9POHBncnN0LWJmR0J0blFRWVZGMEk5bjVCT0ZTTUxzekJBa2s5a2x1MEdwOGktS0FKUjZETzAyemxTaDY2YmlkTXNfV1FRTzZTOGc5LUt2bHplaWNSZzhvTC1sRGpWd29QQURhQ1A3WWFVY1ByNGNPemQ5V25DUGJaLXFmd1YySkhRQXI3LVlZZ0FVWi1maEFXWUM3dGVlT1U1RHZXenFR?oc=5)
+
+---
+
+### [GP didn’t tell patient he was at risk of cancer, lied, and has now been cleared to practise again - Manchester Evening News](https://news.google.com/rss/articles/CBMikAFBVV95cUxPcE5sWE9wR29pQjFnNFIzVW9CN3NHcmNjSDdiek0zeDZ2dzNqcDdQYWx3QVFmcmROZkNlV0VuM3JwTC02bGR4YWFVYnRtQk1OaEdSa2FlMG5vanhRRGpqaW9UTk5RVWNpWWxheTdraF9rNmItVHQ5aGdXVHdkcEhpRTdmY3VMMmlqY2p0dHAyYUI?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1)</span>
+
+Source: [Manchester Evening News](https://news.google.com/rss/articles/CBMikAFBVV95cUxPcE5sWE9wR29pQjFnNFIzVW9CN3NHcmNjSDdiek0zeDZ2dzNqcDdQYWx3QVFmcmROZkNlV0VuM3JwTC02bGR4YWFVYnRtQk1OaEdSa2FlMG5vanhRRGpqaW9UTk5RVWNpWWxheTdraF9rNmItVHQ5aGdXVHdkcEhpRTdmY3VMMmlqY2p0dHAyYUI?oc=5)
+
+---
+
 ### [El IBSAL estudiará los próximos tres años nuevos tratamientos frente al cáncer de recto - Europa Press](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQTh5RlIzSkxhTGdNMGdpeHFzOEE5dFpkQUF6NVZtc21MWDhlSFNmWkxjVjJxbk5NUm1Fb0NjYmwwX3k3UVZEQUhfTXJ5Ty1kUkpMaHpMMVBTR2ZadnB0aEVsWEdoYkItSjJGb2hOc0xTLW9hbkh0Q19hT1BVLTRLV1JNclduWVU2WFU2TFZuVTVMa2J2QVY5NG1sdXV3TUt6cHB6VWJzWEZLQnMzMW56MlhjblNHeXQyZGRmN0d0YXZCY2tBaFFUVlJ4SlcxMmRnN0FEWmNaYXJOVUlEYUE?oc=5)
 
 2026-12-29 <span class="news-indication-tag">tumor</span>
@@ -62,6 +82,16 @@ Source: [Chemie.de](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWC01RGd
 
 ---
 
+### [The truth about fasting from fat loss to cancer prevention & who shouldn't do it - The Sun](https://news.google.com/rss/articles/CBMie0FVX3lxTE9aTlkxR2t2bDJveW12aFVrWUJKcWVtUTBkSVlQc0hoSlk4WWlhblE2SlM5ckk5cW9BSDlvbmxad2xzc2hTMFN4YnFyLVBQdU9LRFBvVy1CYWFxc0lrT0EzRkhXdjFRVkNCZVhhVkhucURfOTdNRFhfaDBYTQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMie0FVX3lxTE9aTlkxR2t2bDJveW12aFVrWUJKcWVtUTBkSVlQc0hoSlk4WWlhblE2SlM5ckk5cW9BSDlvbmxad2xzc2hTMFN4YnFyLVBQdU9LRFBvVy1CYWFxc0lrT0EzRkhXdjFRVkNCZVhhVkhucURfOTdNRFhfaDBYTQ?oc=5)
+
+---
+
 ### [On le croyait chaotique : ce cancer du cerveau suit en fait des trajectoires prévisibles, montrent des chercheurs - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVzc5TC0yX3Y5WWltaGJjaWQ2QTdpYU40NXh2R2diY0x2VW5KNmpMRS10MGgzRnpsZTRKaEhMWVVyYTNNcjVwZElvekVESGxlM2tucGNSNzgtclhLZ0tPNFVUTDNuUV9vdTFwaGcwbmpYNEZabGlfV1dTSV9xSTJTSUhVODB4VE01WlZqQlc2Szd6WUlSTS1BZ0U0YUVhOW5BcmtXUVJLay1RSTlaVVB1M0tPRXZYXzJucjJZcGdUMVdkV3Q2OVlJNVZkTVl4SXR1U0ktakpZNEpPcFdMVjNQN3RLclpRd1BETDZTLTdQUkRudmR0UDhkUDBkcDd0WUU?oc=5)
 
 2026-12-29 <span class="news-indication-tag">cancer</span>
@@ -79,6 +109,16 @@ Source: [Futura, le média qui explore le monde](https://news.google.com/rss/art
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1)</span>
 
 Source: [Franceinfo](https://news.google.com/rss/articles/CBMiggJBVV95cUxOMjhSa3VYNzVWWFNYVkwxZXljNWsyQ2k1aEJ4X3ZELWZ2QzBRZlp0S0k5M3Z5a1hIVDFEWk9PMnBDeFNwODZmX0xjYnhycV96Mmh5cWlCTjN3c3RkT0dXdjNUNTdHenZvNzNoaXhUQjgwRUVWUEl4MGYyVi0wcHg3S3pjcDhvZkVvWDRBaG81c1dTMENkcDJVN2dKbmZaOG4ybDdEOFlhaVJrNlRTY0xtelEybGR6d2pzeXNFNkNFbUpSQmRDbzFJX3VMZ1phYTlabEYyQXJXZDJOd3lfWnloZzJJcWtpNzRXTWhMVWVWd05SVzRJWkhaOFZ4eXNMRXNOeHc?oc=5)
+
+---
+
+### [Cancer patients waiting up to 18 months for NHS mental health support - The Telegraph](https://news.google.com/rss/articles/CBMipwFBVV95cUxQT1BQdXU3Z1dpRGJ6eUhKR3BXWkhmVGRETHpNbXVZYXA4R0JhVUdiTk1SdXdUODlicTMwSzJpcnhPWHRtcWNrbkExc3Z0LTB6dGlEcUtXNW83RjM3Z1NuVm95dDh0bEtKSkNNMU4xb001OE5zVTA4TTl0NERXV0RNM1hBRkhMem0zZ01YcEZKZ09nMDRYSXJxN0hDT2VwT3hlaGhBZUhEQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1)</span>
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMipwFBVV95cUxQT1BQdXU3Z1dpRGJ6eUhKR3BXWkhmVGRETHpNbXVZYXA4R0JhVUdiTk1SdXdUODlicTMwSzJpcnhPWHRtcWNrbkExc3Z0LTB6dGlEcUtXNW83RjM3Z1NuVm95dDh0bEtKSkNNMU4xb001OE5zVTA4TTl0NERXV0RNM1hBRkhMem0zZ01YcEZKZ09nMDRYSXJxN0hDT2VwT3hlaGhBZUhEQQ?oc=5)
 
 ---
 
@@ -239,6 +279,16 @@ Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMitwFBV
 <span class="news-basis">Link: “tumor” → predicted indication “Ewing sarcoma” (L1)</span>
 
 Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxOZFpjenY3b1ZlU0lZcnY4ODBua2tOZkJaMWt3b2xITi1ZVmdnLS13bU44XzhqRmdyOXVhNDFOaXpxY0hRbnE3d2JfYjJrSlpCZ2M3U2lBZTJSTVQ5OGo3Q1JhSnVDeDMxZlF3bHU2Y1k3WDdaUWNQTHFRVzBMTW1Oa3BLaw?oc=5)
+
+---
+
+### [Krebs-Risiko im Kühlschrank? Diese 5 Lebensmittel sollten Sie besser meiden - Yahoo Nachrichten](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeVdHWUFXbTF0S1V0emppV0ZKZE9FZzNTOHB2dGplZi0zZWNZc1NVUjgxUlJPU256YnpqRDB5dUdyV0MxeXlZeklaOWstcFphamJlcV95TTlIUmtyQ1dyNGx2R2oyZjVuR05fRm9CM1h4QVQtdUpFdU1jdTVnTDFxSURDYWtibmxDX1pVbVFR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Link: “Krebs” → predicted indication “Ewing sarcoma” (L1)</span>
+
+Source: [Yahoo Nachrichten](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeVdHWUFXbTF0S1V0emppV0ZKZE9FZzNTOHB2dGplZi0zZWNZc1NVUjgxUlJPU256YnpqRDB5dUdyV0MxeXlZeklaOWstcFphamJlcV95TTlIUmtyQ1dyNGx2R2oyZjVuR05fRm9CM1h4QVQtdUpFdU1jdTVnTDFxSURDYWtibmxDX1pVbVFR?oc=5)
 
 ---
 
@@ -489,56 +539,6 @@ Source: [France 3 Régions](https://news.google.com/rss/articles/CBMitAJBVV95cUx
 <span class="news-basis">Link: “tumor” → predicted indication “Ewing sarcoma” (L1)</span>
 
 Source: [iSanidad](https://news.google.com/rss/articles/CBMiugFBVV95cUxNcXQwcFZlczlfbHBhbmJQajViM0gzNlo2bTZ0Y0o4WGZpRXRrUmRPNExhd1FHa2w0aUxsSTJ3c1kydEU2eWtJc2N3dm0tOWhvMzh3ZmI3RlZQa0VVZ1NBaTVnT2N1cW1YYkJwR04zMlhvM21XZHMyWTZjTVJvQndhRTk4Z0RJUTFSRmxzcXd6SmZHbXVCLWJwck5PcUt0SS1ILVhtS01MMHVzSDNDcGVNVWhFdnhOeXRGZFE?oc=5)
-
----
-
-### [Glioblastoma Review Maps Immune Niches Across Shifting Tumor Cell States](https://news.google.com/rss/articles/CBMingFBVV95cUxNcnZnNWRrbG9jTmZpZmNFaWtSNVdpcDJBamF3enpJQl9YYV9NX3FvUDJGdnVtMXpoUVZNNmowcmRHTUdoYWlJeDZPc3ZPa0dOOHRoMkNra3RucjNtWmRaOE1BXzlfVXY2OXFvQTFVeEdTSTZ2YXpqaTV4UnpGYmwtaVRQWklXNEM2UDJYNVJnY21EYzJFQjVsRjZLd3JmZw?oc=5)
-
-2026-12-27 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “Ewing sarcoma” (L1)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNcnZnNWRrbG9jTmZpZmNFaWtSNVdpcDJBamF3enpJQl9YYV9NX3FvUDJGdnVtMXpoUVZNNmowcmRHTUdoYWlJeDZPc3ZPa0dOOHRoMkNra3RucjNtWmRaOE1BXzlfVXY2OXFvQTFVeEdTSTZ2YXpqaTV4UnpGYmwtaVRQWklXNEM2UDJYNVJnY21EYzJFQjVsRjZLd3JmZw?oc=5)
-
----
-
-### [Minute-by-minute breakdown of EXACTLY what alcohol does to your body - The Sun](https://news.google.com/rss/articles/CBMihgFBVV95cUxOVHVkbGREemQ1ZzdjWkxRUVVsME50aWxqQXBxaVBsakVFaGphejNmMEx6aGpReFhYTnRHNlV0OUFFUVFDTVBXSFhKNjRxSnA1V0J1ZkdXRTJKQ1N0Ul9Ic2wyUkpBb2xsQTJ5dzBzbVZGUGZONEV1VHE1S1piaDV5a2dSS1dJdw?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1)</span>
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMihgFBVV95cUxOVHVkbGREemQ1ZzdjWkxRUVVsME50aWxqQXBxaVBsakVFaGphejNmMEx6aGpReFhYTnRHNlV0OUFFUVFDTVBXSFhKNjRxSnA1V0J1ZkdXRTJKQ1N0Ul9Ic2wyUkpBb2xsQTJ5dzBzbVZGUGZONEV1VHE1S1piaDV5a2dSS1dJdw?oc=5)
-
----
-
-### [Umstrittener Fall: Forscher melden DNA-Fragment aus mRNA-Impfstoff bei Krebspatientin - Trends der Zukunft](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGJvcFd5aXFLczhZTnFTaXh2V2dZNVFtV3Vlejlub0RvMGk1V1UzQ1VsY1FOWGtZSUFLdFNCU0FPeElsN2xfYWZKaGpFZHRLSzJNZUdOWkpoaWQySEFRQnpFeFJjU0JERE40OEkxX21iZUtGQ1hsQVFmTWpqbFdtRDNYR3J5b05OMjhPWTk4dUNFOTkwTmhLTlowSUdRM0ZLbng0Y1RIdFdTQm55b0d0aU5mbmVrSWZS?oc=5)
-
-2026-12-27 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Link: “Krebs” → predicted indication “Ewing sarcoma” (L1)</span>
-
-Source: [Trends der Zukunft](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGJvcFd5aXFLczhZTnFTaXh2V2dZNVFtV3Vlejlub0RvMGk1V1UzQ1VsY1FOWGtZSUFLdFNCU0FPeElsN2xfYWZKaGpFZHRLSzJNZUdOWkpoaWQySEFRQnpFeFJjU0JERE40OEkxX21iZUtGQ1hsQVFmTWpqbFdtRDNYR3J5b05OMjhPWTk4dUNFOTkwTmhLTlowSUdRM0ZLbng0Y1RIdFdTQm55b0d0aU5mbmVrSWZS?oc=5)
-
----
-
-### [Cancer : prise chaque jour, la vitamine D réduirait de 12 % le risque d'en mourir, mais pas en dose mensuelle - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQ2NVTE5JSlEyRkcxVXV2X1V2XzlTak0yXzcxU2tneWU0czRTdXh0c0gtRFAyS2dvNTZJcnlEbzZwSDQ1VTBVdG4tWlZzWXVla2FqTjQ4M0tIcEVyaHhORXA3UDBSQ0U1VExPVk5rNzNNaXVCcGczbGp2dmRsNFgwdWdDZ2ttYUxyUFRIVEQ2Y1JXQ1hHdWVOdzFsZVhjOUZIbU03VERBZW1uc2FEYzNPVDNzZ3hFazQxNllOd1dJeDE0Mi1pa3g1Rk0tNGxmbXJOd0Zfdmw0ZlU1VTZkVHhNek1scFZ5RkF5Qlp6OHdUVQ?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L1)</span>
-
-Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQ2NVTE5JSlEyRkcxVXV2X1V2XzlTak0yXzcxU2tneWU0czRTdXh0c0gtRFAyS2dvNTZJcnlEbzZwSDQ1VTBVdG4tWlZzWXVla2FqTjQ4M0tIcEVyaHhORXA3UDBSQ0U1VExPVk5rNzNNaXVCcGczbGp2dmRsNFgwdWdDZ2ttYUxyUFRIVEQ2Y1JXQ1hHdWVOdzFsZVhjOUZIbU03VERBZW1uc2FEYzNPVDNzZ3hFazQxNllOd1dJeDE0Mi1pa3g1Rk0tNGxmbXJOd0Zfdmw0ZlU1VTZkVHhNek1scFZ5RkF5Qlp6OHdUVQ?oc=5)
-
----
-
-### [Forscher melden ersten Einbau eines mRNA-Impfstoffs ins Erbgut - Forschung und Wissen](https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2ZWdG15dGdvV0E1dTU4VF9RQ21ZUU5ZcG8ybHI5cWRoWHFoSU1lMFNLUzQtS1ZLVHRac090VXhqZFR4QUJfTXhqd2dHYzR6RjZiRkt6UTR6ZUVQYk9qWnRFVElhbVlZNmkzdl8xV0wtcWw5bUdJMUhtNmZCLWlBdnhMOUJ1ejlob20tRjVyY2Q4aXlFM1lSeFRWZnVkbWc3YVhSMWItM3k2ejV2UE9PR3ZQVEtxa3JHUHhJdjJGTUV1OHN5MUxj?oc=5)
-
-2026-12-27 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Link: “Krebs” → predicted indication “Ewing sarcoma” (L1)</span>
-
-Source: [Forschung und Wissen](https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2ZWdG15dGdvV0E1dTU4VF9RQ21ZUU5ZcG8ybHI5cWRoWHFoSU1lMFNLUzQtS1ZLVHRac090VXhqZFR4QUJfTXhqd2dHYzR6RjZiRkt6UTR6ZUVQYk9qWnRFVElhbVlZNmkzdl8xV0wtcWw5bUdJMUhtNmZCLWlBdnhMOUJ1ejlob20tRjVyY2Q4aXlFM1lSeFRWZnVkbWc3YVhSMWItM3k2ejV2UE9PR3ZQVEtxa3JHUHhJdjJGTUV1OHN5MUxj?oc=5)
 
 ---
 

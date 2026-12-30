@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Vandetanib. 10 predicted indications."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Vandetanib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Vandetanib?">
-<strong>Vandetanib</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
+<strong>Vandetanib</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Vandetanib with the latest h
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (28)
 
 ### [Andrea Necchi: Rethinking First-Line Treatment Strategies in Advanced ccRCC](https://news.google.com/rss/articles/CBMibkFVX3lxTFBUUmhpNE5vcVNmeFBBWUJwbjJXbHZZYWwyQThRUGNoU3JXMFE4bTc4bVl3Q0FBZzVzVjk1bnF1WlpjWmlaODQ0dVFzaWZrNFJWMERvMHM0bEhNUjZOTWU0VGhaaWFIRzJwVHd0bmRB?oc=5)
 
@@ -321,16 +321,6 @@ Source: [Pharmacy Practice News](https://news.google.com/rss/articles/CBMiywFBVV
 <span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
 
 Source: [AllSci](https://news.google.com/rss/articles/CBMiigFBVV95cUxOc1I2ZFAwVXNFalNXakV1MGNfSnAzR0xPNkp0Y3J6UGZXdGVrOHUyVndqQzlZYUdvSGpZZElRSDljMnlaYWJEUmd3M2VPMVlqYlBWYm5BNldMYkgzc2VSXzlhYmE2RHlJd0R1NlMyc3ZHVy1ESU5ZQjhRcDd2a0J4Rk4za2Rkdm9UM3c?oc=5)
-
----
-
-### [Tributes to Huyton dad who died after noticing something was wrong when he had sore arm - Liverpool Echo](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdGxCQWpSdS0yOXpnZjNMVzJsUmFZaDQtY2IzLVBoVFJXZzZmQmdwVW9XdDFTVTVyZGNBN3JoNXlqc3hpSllDSk5KX19SQ0N2ZWtodXlPN041VVppczE0ZTFUZU8wUERtdFFIZHc1SVJ4RllFRFdUZGVDcklvdnllazl1eElRWHpUbkI5dWZZRVM0azDSAZgBQVVfeXFMTWxSVy14WDR0QkJZbmV1UTFLQm5uVzNXLXZqZXRGSENIa0FPWl9wRTUzQWkzMXk3U2NPZkxqckNGNXZKblNSOURfd3JNaEs0ZlVmQnE1b0p1cVRfTjYtM3d4SXJvamliZTdGYUE1ellpbjNTeV94OUthRGVKQ2lKLUVOUWp0UXZGaFQ1RDc0a3BYWFlzTEV0eW0?oc=5)
-
-2026-11-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
-
-<span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
-
-Source: [Liverpool Echo](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdGxCQWpSdS0yOXpnZjNMVzJsUmFZaDQtY2IzLVBoVFJXZzZmQmdwVW9XdDFTVTVyZGNBN3JoNXlqc3hpSllDSk5KX19SQ0N2ZWtodXlPN041VVppczE0ZTFUZU8wUERtdFFIZHc1SVJ4RllFRFdUZGVDcklvdnllazl1eElRWHpUbkI5dWZZRVM0azDSAZgBQVVfeXFMTWxSVy14WDR0QkJZbmV1UTFLQm5uVzNXLXZqZXRGSENIa0FPWl9wRTUzQWkzMXk3U2NPZkxqckNGNXZKblNSOURfd3JNaEs0ZlVmQnE1b0p1cVRfTjYtM3d4SXJvamliZTdGYUE1ellpbjNTeV94OUthRGVKQ2lKLUVOUWp0UXZGaFQ1RDc0a3BYWFlzTEV0eW0?oc=5)
 
 ---
 
