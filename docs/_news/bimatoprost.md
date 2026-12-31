@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
 <li class="indication-matched">genetic alopecia<span class="indication-tag">📰 male pattern baldness</span></li>
 <li>pulmonary arteriovenous malformation (disease)</li>
 </ul></li>
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPemtRX213LWh4Ny10SktvTloyaWdIOXd1SXB5WUlmYUxvOFF5T1IyclBqTXV1UndDNjExQ05jVW5VX2NCRUo3M2U1Mzh2aXVDVXZsQ1ZWRWpudUN6WW5rS1pGSjk5TFMxYmhKTmphTEFmb1JLTjFiMnFYdG9RTWJwYmd2Z1RnTTUxMS1kRHJUeHdERDZJcFpsdGlRMHFSeXF4NFhHdElhUmIzMHRQUTFZRm9HZS1MMVZHN3JmaFNuRVZvV2hhdEhUT2hIMkxxVElTSndQZDB2WXNub0lfZENTV3l5LW5fQ1U?oc=5)
+
+---
+
+### [Alopecia areata, quando il primo farmaco non basta: che cosa accade cambiando terapia](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc2dRU1YyemVHbHh1aDlaM0VQVGhKXzBJbU90d2pPREVvZmtTc2E1QmtETUxBREZBdXQzX01ReWd5blhxYzJNSDdjc3pacVZSWG9kcHBkN2lmbWpfTjBodHdrQXBWWUtnc1Q3QlY1UUtfMGdFSWVwWDRDV3N6M2syLTQ4QTFVOXpCWE4xSkhFN1ZZdkZoaWxuSUZIbXBJNE9nMkdZSU00MXpRa3BIQ3RrZWUwZm9SSmFjNUlsbnFSSWVRY0I4NHItc201cHc4a3VsU2lSV3NxTTJ4eFk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc2dRU1YyemVHbHh1aDlaM0VQVGhKXzBJbU90d2pPREVvZmtTc2E1QmtETUxBREZBdXQzX01ReWd5blhxYzJNSDdjc3pacVZSWG9kcHBkN2lmbWpfTjBodHdrQXBWWUtnc1Q3QlY1UUtfMGdFSWVwWDRDV3N6M2syLTQ4QTFVOXpCWE4xSkhFN1ZZdkZoaWxuSUZIbXBJNE9nMkdZSU00MXpRa3BIQ3RrZWUwZm9SSmFjNUlsbnFSSWVRY0I4NHItc201cHc4a3VsU2lSV3NxTTJ4eFk?oc=5)
 
 ---
 
@@ -191,6 +201,16 @@ Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMijgFBVV95cUxOTTBZLWU
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5); “male pattern baldness” → predicted indication “genetic alopecia” (L5)</span>
 
 Source: [ATV Today](https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bk55MjU1YlBBOXpVY1F5ZVU5RzVfY0Q5M1lSZWZRWkljWW0xV2VwMENZQVVWQXNYRUNTcFVJQ3FiWGxPMnlHMjQzY3ktT1pXNVltT1lFNWt1UQ?oc=5)
+
+---
+
+### [The free K-beauty way to stop hair loss - Vogue Australia](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQmFPcHVzQ3BfNGIyZ09GTlhqWDlXNjBjNENJYWdkRmRQUGw5dzY1UF9uV09sWExEVmtZVVFrcEctbHMtVmF2Rl9TSFVNeXFqNXJLSWdEb2t3QkF2Z3piUU8xRi1mOHBkZ0Vrak1ZSjVQQldOSGROb0ZjYVE3bGRIbHRBX2tQN1RxOTBsUnRmWGg2ZjdWajN1NDg4enRfRlJCaHZNd3hDWnc3WWI0VEt6a2NjcHcwNVpnRDNn0gHAAUFVX3lxTE5IT05TZjNENlNSV0tMVXU0VHh4RUV3TjNmaFo5OHRMdnZjUVI1SXhCWjBRRFdGSmdDWjBwdVljX0FjNWhRdFdMdkVIN3dTM1FDY1NJbS1lYlhhenFVUFNTbTdLOEVrZEYydURVZUtJRzhrTXFmTE1kREoyNFlUY3owalI5T0k5RGRZdWFjdF9oQ2M0eGtkbUZxVS1YU29WTVo0NXc4QTI0THVoVkJvdnFwT2dKTTVzLVIxMXVnVDItaw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Vogue Australia](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQmFPcHVzQ3BfNGIyZ09GTlhqWDlXNjBjNENJYWdkRmRQUGw5dzY1UF9uV09sWExEVmtZVVFrcEctbHMtVmF2Rl9TSFVNeXFqNXJLSWdEb2t3QkF2Z3piUU8xRi1mOHBkZ0Vrak1ZSjVQQldOSGROb0ZjYVE3bGRIbHRBX2tQN1RxOTBsUnRmWGg2ZjdWajN1NDg4enRfRlJCaHZNd3hDWnc3WWI0VEt6a2NjcHcwNVpnRDNn0gHAAUFVX3lxTE5IT05TZjNENlNSV0tMVXU0VHh4RUV3TjNmaFo5OHRMdnZjUVI1SXhCWjBRRFdGSmdDWjBwdVljX0FjNWhRdFdMdkVIN3dTM1FDY1NJbS1lYlhhenFVUFNTbTdLOEVrZEYydURVZUtJRzhrTXFmTE1kREoyNFlUY3owalI5T0k5RGRZdWFjdF9oQ2M0eGtkbUZxVS1YU29WTVo0NXc4QTI0THVoVkJvdnFwT2dKTTVzLVIxMXVnVDItaw?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Investing.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN3U
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
-
----
-
-### [WWE NXT Star Thea Hail Opens Up About Alopecia Struggle - Yahoo Sports](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSlVvZHlocnd4bi1SRHE1TzdJVmxwQXdXT2daTTVNdV9pUHVoUkR0T3JtQzcxekJqX0RHMHg3dS03SW1iTVR5MDUzQlptWjRHWDk0dDZ2NXNpOEV0XzFCNXRzWmlKSDVPSVZCa0s4QmQyRy1VYzM1ZXJ3aWV0akRCeHBoSHBmckVo?oc=5)
-
-2026-12-14 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSlVvZHlocnd4bi1SRHE1TzdJVmxwQXdXT2daTTVNdV9pUHVoUkR0T3JtQzcxekJqX0RHMHg3dS03SW1iTVR5MDUzQlptWjRHWDk0dDZ2NXNpOEV0XzFCNXRzWmlKSDVPSVZCa0s4QmQyRy1VYzM1ZXJ3aWV0akRCeHBoSHBmckVo?oc=5)
-
----
-
-### [Handok launches roll-on minoxidil treatment for male pattern hair loss - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE10WU8tOTVRaVdMN3BXd2lIR1k0Ylh1cXhvYkxGUEdYVVZ3eGJvdmRMM0s0Vk5DRFlILWY4Z3g0OEpYbFYxSkY0U2FVZkh1QU8yVERXTERzbjRqVVJ5NzFjTEhRWFI5dGRKNHhlbl9B0gFyQVVfeXFMTUY4MXFpa0NVSGxYX0RrdkRzS0ZuUmRjbnI0eWFmd3B6NXFCNjZCWWxSTjVvYzc2N3ExNjVpdUV6d3VIeTllWFBnc2tyS0xYa3cxOVcxdjZEQk1oNWdEcG1sQkx0bnBBSFB5Y05TUTVienVB?oc=5)
-
-2026-12-14 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE10WU8tOTVRaVdMN3BXd2lIR1k0Ylh1cXhvYkxGUEdYVVZ3eGJvdmRMM0s0Vk5DRFlILWY4Z3g0OEpYbFYxSkY0U2FVZkh1QU8yVERXTERzbjRqVVJ5NzFjTEhRWFI5dGRKNHhlbl9B0gFyQVVfeXFMTUY4MXFpa0NVSGxYX0RrdkRzS0ZuUmRjbnI0eWFmd3B6NXFCNjZCWWxSTjVvYzc2N3ExNjVpdUV6d3VIeTllWFBnc2tyS0xYa3cxOVcxdjZEQk1oNWdEcG1sQkx0bnBBSFB5Y05TUTVienVB?oc=5)
 
 ---
 

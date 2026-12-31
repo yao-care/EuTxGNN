@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Esketamine?">
-<strong>Esketamine</strong> currently has <strong>32 news articles</strong>, with 2 predicted indications.
+<strong>Esketamine</strong> currently has <strong>35 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,37 @@ This page combines the AI-predicted indications for Esketamine with the latest h
 <p><a href="{{ '/drugs/esketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (35)
+
+### ["Les symptômes se ressemblent, c'est ce qui est derrière qui va déclencher les choses" : cette psychologue explique la différence entre un burn-out et une dépression - TF1 Info](https://news.google.com/rss/articles/CBMiqgJBVV95cUxOUklXUUxTLWhQVE4xclBSVFpvYWZUMG1OcTcwSWphZTlFN2F1bkRkQ3NfTTU3ZGJfQjliU1JCWkhLS1dueTJHU3NZSTBHSnJZQ1pTdnRmeDdyUlRVSTg0RV8tWWhZcDQzR19IS0lFRTZsWWNYeURSd2VTU2VGcUhucWVLdmxIQklmbFN2WWx6ZWlQZXpldkMzYU1MaVVWcG1sQjJTQXhGTTZ3Nmk3dmdwNUd1eEIxRWFvS2pPeWd5MFhZdHpUWHI5aWdYQ2ZZa1lHVkE5amMzME5KZ3BSS2pOUG52cjNGeXpSSUdkcXVyaGlNa3BweTBoSGlBQTVhT0JkUS11RmxJMzNtSmJJSnd1Sk0tRXY3alN6SzZfcHFxZU1idk9OdkFGblJ3?oc=5)
+
+2026-12-31 <span class="news-indication-tag">dépression</span>
+
+<span class="news-basis">Link: “dépression” → original (approved) indication</span>
+
+Source: [TF1 Info](https://news.google.com/rss/articles/CBMiqgJBVV95cUxOUklXUUxTLWhQVE4xclBSVFpvYWZUMG1OcTcwSWphZTlFN2F1bkRkQ3NfTTU3ZGJfQjliU1JCWkhLS1dueTJHU3NZSTBHSnJZQ1pTdnRmeDdyUlRVSTg0RV8tWWhZcDQzR19IS0lFRTZsWWNYeURSd2VTU2VGcUhucWVLdmxIQklmbFN2WWx6ZWlQZXpldkMzYU1MaVVWcG1sQjJTQXhGTTZ3Nmk3dmdwNUd1eEIxRWFvS2pPeWd5MFhZdHpUWHI5aWdYQ2ZZa1lHVkE5amMzME5KZ3BSS2pOUG52cjNGeXpSSUdkcXVyaGlNa3BweTBoSGlBQTVhT0JkUS11RmxJMzNtSmJJSnd1Sk0tRXY3alN6SzZfcHFxZU1idk9OdkFGblJ3?oc=5)
+
+---
+
+### [Lee Ha-neul Advises Subscriber Approaching 34 to Take Depression Medication](https://news.google.com/rss/articles/CBMijgFBVV95cUxQY09IR2c1OHhxczhva0hjNDZyRnduVHhBVXEzOTNXdkl2WmtaMFV1c0FZTlY3dVRKT2Y5UU44NE41T21jYTNZTFUzd1dIcHFQc3l6V3Q0Y1BxZ3ZMOUdjNmg0RjlxTTJ4TVlGb01ZMnotWldnblN4WlIwZTA0QmI3R3o3TmJrUGVQRE1IVEJ3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxQY09IR2c1OHhxczhva0hjNDZyRnduVHhBVXEzOTNXdkl2WmtaMFV1c0FZTlY3dVRKT2Y5UU44NE41T21jYTNZTFUzd1dIcHFQc3l6V3Q0Y1BxZ3ZMOUdjNmg0RjlxTTJ4TVlGb01ZMnotWldnblN4WlIwZTA0QmI3R3o3TmJrUGVQRE1IVEJ3?oc=5)
+
+---
+
+### [Lee Ha-neul urges subscriber with depression to seek treatment and find small joys](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVczbEVEQ1VKOGpFRHJWaDhFazh0TkJ1aURHeVI1SllrR0hQbkN4TEFHRVE2UHdOZmg1VHBLS1B5ZWVseFhpV3VpRmRTV1hWSVk3VlNmMEZEYk9TLTdBZlAtUTlDRFVWYXZvdF9OeTJzal9TX1R3WUpWajJOMDVpUDZRRWROU1Az0gGcAUFVX3lxTE42NnFCZm5BTXdRR0ZWNS1xU2ttMVNzTjR2d0JDSkdFRVhkc3hMRUpxa0IyQmg4c0N5V3FPeVpHNTZfN2ZqUlhGTTAxS0V0VHNoV1c0WG5GUjZQdS1HTncyNXlnVkgycjhQRDRLVU02UndmQnQ4bjhnbHpQLV9OVVM1OGhqLTd4WG1qOVN6MkU0Ympydl9JNmUySnlBdA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVczbEVEQ1VKOGpFRHJWaDhFazh0TkJ1aURHeVI1SllrR0hQbkN4TEFHRVE2UHdOZmg1VHBLS1B5ZWVseFhpV3VpRmRTV1hWSVk3VlNmMEZEYk9TLTdBZlAtUTlDRFVWYXZvdF9OeTJzal9TX1R3WUpWajJOMDVpUDZRRWROU1Az0gGcAUFVX3lxTE42NnFCZm5BTXdRR0ZWNS1xU2ttMVNzTjR2d0JDSkdFRVhkc3hMRUpxa0IyQmg4c0N5V3FPeVpHNTZfN2ZqUlhGTTAxS0V0VHNoV1c0WG5GUjZQdS1HTncyNXlnVkgycjhQRDRLVU02UndmQnQ4bjhnbHpQLV9OVVM1OGhqLTd4WG1qOVN6MkU0Ympydl9JNmUySnlBdA?oc=5)
+
+---
 
 ### [Agoraphobia: Learning to leave the house by drumming to my own beat](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzYUc3UFI5Y25CVENfcDZUUWVYTFhrWnBmb0p0eDJ5OG1TVTA2bXRjN0tmcmpZa3dkVUFPa3FUeVZ5ZTAtN0EtXzZVRmg3TlRNX00?oc=5)
 

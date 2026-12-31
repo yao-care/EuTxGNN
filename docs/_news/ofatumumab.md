@@ -38,6 +38,66 @@ This page combines the AI-predicted indications for Ofatumumab with the latest h
 
 ## Related News (50)
 
+### [Ovarian Tumor Case Showed Small-Cell Features After Treatment](https://news.google.com/rss/articles/CBMijwFBVV95cUxNY2lOai1UcEhfRDlreVYtMXhqZXRfQTJwX2FNRDAwNm1leWwwU1FjVUw5Y0ljX1l4YncxMGYwaGxQTWdjR0tVcGZkMldUUTZMYTRGYUlha2VVd290UnBuSVYwOElYb0ZCdTg2YVY2VEFVT09ScUxPVGZBQUtHWE1LR25BdmJTdWdpd0U4YXB1aw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxNY2lOai1UcEhfRDlreVYtMXhqZXRfQTJwX2FNRDAwNm1leWwwU1FjVUw5Y0ljX1l4YncxMGYwaGxQTWdjR0tVcGZkMldUUTZMYTRGYUlha2VVd290UnBuSVYwOElYb0ZCdTg2YVY2VEFVT09ScUxPVGZBQUtHWE1LR25BdmJTdWdpd0U4YXB1aw?oc=5)
+
+---
+
+### [miR-199a-5p Overexpression Alters Lung Cancer Cell Growth and Signaling](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSFRseXc4aXFSRnloU1NNYWRjT2YxMFVGdVV1SWV1dUJFaEFpMzdMVWJQeGU5QWhMenVacC1rQTF2LXl6NmlpVlpUSG0wRW5DdS1McF9WT1c3TlhPVV92LTMxbHhqLUdhRE5RTXIyOHhMaEtTOXozY3ZxNFMwSzB6enNIZmcycDBpdmwtNkhrakgwRm9BS2JESWJuVEc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSFRseXc4aXFSRnloU1NNYWRjT2YxMFVGdVV1SWV1dUJFaEFpMzdMVWJQeGU5QWhMenVacC1rQTF2LXl6NmlpVlpUSG0wRW5DdS1McF9WT1c3TlhPVV92LTMxbHhqLUdhRE5RTXIyOHhMaEtTOXozY3ZxNFMwSzB6enNIZmcycDBpdmwtNkhrakgwRm9BS2JESWJuVEc?oc=5)
+
+---
+
+### [Risk factors for distant metastasis in patients with oral squamous cell carcinoma treated with intra-arterial chemoradiotherapy using proton beam therapy: a retrospective study | Tominaga | Reports of Practical Oncology and Radiotherapy - Via Medica Journals](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBocGdTRVFjbl92dTJZZ1NTNXBiMFZ3MGVRMWtVallJTmNmbnk2a0ZxNUxEX0F3U2taQjRXamVtcmZIbV9OcmxPSF8zdW9wR2hzZzF4WnJSUE9aaGtNanVPaEFUa1k?oc=5)
+
+2026-12-31 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">squamous cell carcinoma</span>
+
+<span class="news-basis">Link: “carcinoma” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBocGdTRVFjbl92dTJZZ1NTNXBiMFZ3MGVRMWtVallJTmNmbnk2a0ZxNUxEX0F3U2taQjRXamVtcmZIbV9OcmxPSF8zdW9wR2hzZzF4WnJSUE9aaGtNanVPaEFUa1k?oc=5)
+
+---
+
+### [Pope Leo's doctors say no further treatment is necessary after lung cancer surgery - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZGVNdm5pMWlYVnJnb1M5dmM5c0cza2VsWVRubHNXVzJzMnVQQ0tMa3EwXzlZSktFbFVfWEx4cjRjVFQxZHRITThRZ1loeTNpM0otUzk1SnlYQzlRTjZUaXJ0dEVETjFtVVRrUlFjWk9SQkpFTmduT1hRMVVUOXQ3RXBVdl9KWUlaME5iUHh6Y2d5aS1zX2l0NmNjQ20zWDZLbFRTRElpY215d9IBrwFBVV95cUxQeWViT2NlTHFfYkliOVhzMk1RUEs2OU9famRKVGc0bzZMcUpOM1dqSWgtQTlRLXhRRWNTMkdqOEJjSmVzZGRrb002eUc5dGZfcFFmcmIzUzg2RDA4N0hDYm9NZzYtbFFHWnZMRTdHclFpV3k2dGZMNXVjMGdIVzRFVVZpVlBkNmsxdGhhcUNuNG9ZQjRMeFRnSUo1bEVtcGY1UXFrQlZIazRVejlOT0Vr?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZGVNdm5pMWlYVnJnb1M5dmM5c0cza2VsWVRubHNXVzJzMnVQQ0tMa3EwXzlZSktFbFVfWEx4cjRjVFQxZHRITThRZ1loeTNpM0otUzk1SnlYQzlRTjZUaXJ0dEVETjFtVVRrUlFjWk9SQkpFTmduT1hRMVVUOXQ3RXBVdl9KWUlaME5iUHh6Y2d5aS1zX2l0NmNjQ20zWDZLbFRTRElpY215d9IBrwFBVV95cUxQeWViT2NlTHFfYkliOVhzMk1RUEs2OU9famRKVGc0bzZMcUpOM1dqSWgtQTlRLXhRRWNTMkdqOEJjSmVzZGRrb002eUc5dGZfcFFmcmIzUzg2RDA4N0hDYm9NZzYtbFFHWnZMRTdHclFpV3k2dGZMNXVjMGdIVzRFVVZpVlBkNmsxdGhhcUNuNG9ZQjRMeFRnSUo1bEVtcGY1UXFrQlZIazRVejlOT0Vr?oc=5)
+
+---
+
+### [Trial Finds Better Local Control With Chemoradiotherapy for T4b Esophageal Cancer](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWTlpQkZYTWt6dFBDZUlRaVE5bDFKY0VOc19lM1dqSTNYZ1ZCZlAtTkhKUzFnTFZyN28tcFpJZjBkRnR1LXV6cEZZZXZjR0pEc2U1VG5NUkxSRmhla3VHaUk1ajJrRzBjM212anU2dXZDUU12aXlvS1NoUDdQdGFuVzhOYzVRVEFJNUd6VGNfbi12elN2QzdBOUx2VkdoVFN3eG9uTVpoOTFqUQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWTlpQkZYTWt6dFBDZUlRaVE5bDFKY0VOc19lM1dqSTNYZ1ZCZlAtTkhKUzFnTFZyN28tcFpJZjBkRnR1LXV6cEZZZXZjR0pEc2U1VG5NUkxSRmhla3VHaUk1ajJrRzBjM212anU2dXZDUU12aXlvS1NoUDdQdGFuVzhOYzVRVEFJNUd6VGNfbi12elN2QzdBOUx2VkdoVFN3eG9uTVpoOTFqUQ?oc=5)
+
+---
+
+### [Predicting Gene Mutations in Non-Small Cell Lung Cancer From Incomplete Whole Slide Images: A Retrospective Study Using Differentiable Prototype Clustering and Gated Fusion](https://news.google.com/rss/articles/CBMitAJBVV95cUxNc01IVGQ0M3Z6T3NvRi0zdjNFZHpXUUVfQnJzVlNEUHhxYThNbGJLd1ItdUZCNFlzRUVNTjc3Y0FIOXMxREczXzV0a1VCWV9SNGdZcTlxZ0x4RTl5Rkp6c3ZRZmc3SDhMUWRiaHdqYVlLT0hYWGNOYVczSWNGODFCbGNoRW5xZ2xmZWlTM2laRGJCSGhnR05VdDk3SnVrS0hJR1lOLU9oX3hPMDdTV2w2RWxxNS1oeGxTR0FGUW9LN1ZQeTMxeFpPaXdPSXVFZm1YOHlXMWlyQ3RjQVlfWmtxejhmT1JabFFZRXhHSjN1dnc1X2p0Y2tkWWZueXpITHdtbjBfdElsMVQyUkV3VXV6dzFxLXFBRWFvT1FWNEtudWRLUk55aWxONkllXzJtZEc3SXdodA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitAJBVV95cUxNc01IVGQ0M3Z6T3NvRi0zdjNFZHpXUUVfQnJzVlNEUHhxYThNbGJLd1ItdUZCNFlzRUVNTjc3Y0FIOXMxREczXzV0a1VCWV9SNGdZcTlxZ0x4RTl5Rkp6c3ZRZmc3SDhMUWRiaHdqYVlLT0hYWGNOYVczSWNGODFCbGNoRW5xZ2xmZWlTM2laRGJCSGhnR05VdDk3SnVrS0hJR1lOLU9oX3hPMDdTV2w2RWxxNS1oeGxTR0FGUW9LN1ZQeTMxeFpPaXdPSXVFZm1YOHlXMWlyQ3RjQVlfWmtxejhmT1JabFFZRXhHSjN1dnc1X2p0Y2tkWWZueXpITHdtbjBfdElsMVQyUkV3VXV6dzFxLXFBRWFvT1FWNEtudWRLUk55aWxONkllXzJtZEc3SXdodA?oc=5)
+
+---
+
 ### [Vendée : il subit quatre séances de chimiothérapie avant d’apprendre qu’il n’a jamais eu de cancer - Le Figaro](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU3IxS19UQTgxOWNqNVZycXhVZ3hvSzVSWVlOaG5GUU5qaDlNcGswdEY4eTVaOG1VVDkzTmFCNlAzMi1RUlJMb1UwVDdCaXFwU0xVbEtDNjdBYzhBQnpEeURHM0M2NVh6T0dCTHdCWUx6cjRnMERTOVlDV01ndVZDTnh6SDd6UDhkTllMVGJpSU9mWE84Q3ZXTlNEMmw4U0U0c291N2lDTDVoOEE3WW0tcmZwS0NtLWs1bHhFQ3gwV2FHTTU2TlNUcndJVGl6V2pTakE?oc=5)
 
 2026-12-31 <span class="news-indication-tag">cancer</span>
@@ -45,6 +105,56 @@ This page combines the AI-predicted indications for Ofatumumab with the latest h
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
 
 Source: [Le Figaro](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU3IxS19UQTgxOWNqNVZycXhVZ3hvSzVSWVlOaG5GUU5qaDlNcGswdEY4eTVaOG1VVDkzTmFCNlAzMi1RUlJMb1UwVDdCaXFwU0xVbEtDNjdBYzhBQnpEeURHM0M2NVh6T0dCTHdCWUx6cjRnMERTOVlDV01ndVZDTnh6SDd6UDhkTllMVGJpSU9mWE84Q3ZXTlNEMmw4U0U0c291N2lDTDVoOEE3WW0tcmZwS0NtLWs1bHhFQ3gwV2FHTTU2TlNUcndJVGl6V2pTakE?oc=5)
+
+---
+
+### [Changing Fat Ratio Linked to Complications After Oesophageal Cancer Surgery](https://news.google.com/rss/articles/CBMiogFBVV95cUxNUVEtekJhUHlDczFsYkJ6dnM3bFlHZklrX2JSanZJV3p3MGRMTzdwOXJrUUFiSlpsdDFtbllhN0h0ajhJN2VnQlVCSnF6bUtJWklIUm9vLTNaenNYZGNuNnBmNU5xZHgyQnZ6R1V6ZUxRRHBHTWRiYUtZZVo4bFVIa3BHZWRkT1hOeTFQSFBYblB3c0UwVDBjOXc0ZUs3NHZRWnc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNUVEtekJhUHlDczFsYkJ6dnM3bFlHZklrX2JSanZJV3p3MGRMTzdwOXJrUUFiSlpsdDFtbllhN0h0ajhJN2VnQlVCSnF6bUtJWklIUm9vLTNaenNYZGNuNnBmNU5xZHgyQnZ6R1V6ZUxRRHBHTWRiYUtZZVo4bFVIa3BHZWRkT1hOeTFQSFBYblB3c0UwVDBjOXc0ZUs3NHZRWnc?oc=5)
+
+---
+
+### ['Make every moment count' as mum-of-four faces terminal cancer - Lancashire Telegraph](https://news.google.com/rss/articles/CBMirAFBVV95cUxQamhTc2VfcFZsX0hheDgxQXJMUzF0MUF4cHVKa0RzOVgzbHpYRVpzUVZlTVdxcU5ENGNpWnBkR1VHRG5yMnJEb1RKV3BGbzVMcFFSci1SM1BWczh0SVpOZHFncmcxMGI1QmdOZ1E2cjAxYmxEbzBHV0N4Q1dydTNmVV9hZEVpOUx1aUNWTlE5N3ZLTVlLMng5MGVzeU5JZVcyb1d1Y2xlTWQ0QzVo?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [Lancashire Telegraph](https://news.google.com/rss/articles/CBMirAFBVV95cUxQamhTc2VfcFZsX0hheDgxQXJMUzF0MUF4cHVKa0RzOVgzbHpYRVpzUVZlTVdxcU5ENGNpWnBkR1VHRG5yMnJEb1RKV3BGbzVMcFFSci1SM1BWczh0SVpOZHFncmcxMGI1QmdOZ1E2cjAxYmxEbzBHV0N4Q1dydTNmVV9hZEVpOUx1aUNWTlE5N3ZLTVlLMng5MGVzeU5JZVcyb1d1Y2xlTWQ0QzVo?oc=5)
+
+---
+
+### [Do We Need to Start Screening Nonsmokers for Lung Cancer? - Everyday Health](https://news.google.com/rss/articles/CBMigAFBVV95cUxOMlctLTZDVmZzMGFoQ0NNWnNvQ0lpUHVmWlpyWmFIV0lNVUNva2tvQzJGRVlqS3NQR2szWVZLRU96OG1iWHprR2d5U0hxbXpPLTllTlNJX3g3dUZfTTA4N3loeDB3YVlLUE5sUGEwWllxUW5vWFh1dXJ3MWMtODN5cw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMigAFBVV95cUxOMlctLTZDVmZzMGFoQ0NNWnNvQ0lpUHVmWlpyWmFIV0lNVUNva2tvQzJGRVlqS3NQR2szWVZLRU96OG1iWHprR2d5U0hxbXpPLTllTlNJX3g3dUZfTTA4N3loeDB3YVlLUE5sUGEwWllxUW5vWFh1dXJ3MWMtODN5cw?oc=5)
+
+---
+
+### [Ecliptasaponin D Targets Src in Preclinical Lung Cancer Models](https://news.google.com/rss/articles/CBMikAFBVV95cUxOSWZVUUJvNkVJbGxKVXQ5TlpmS3I0Y3ctY0ZqSy1JTnBIOGxMQVc0OGV3djFiVlJFTlpjSHhaeWtLenpadVFLUFpYODJ1S3ZKLTBkbmlxVFhaOWE1YzEyVXJVZFFJMmViMTcxb3hpM3hsZ3FRSFBMQ1Q5ZGdaTkJiV0M3UG1raUZvWF8wWnc3SXE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOSWZVUUJvNkVJbGxKVXQ5TlpmS3I0Y3ctY0ZqSy1JTnBIOGxMQVc0OGV3djFiVlJFTlpjSHhaeWtLenpadVFLUFpYODJ1S3ZKLTBkbmlxVFhaOWE1YzEyVXJVZFFJMmViMTcxb3hpM3hsZ3FRSFBMQ1Q5ZGdaTkJiV0M3UG1raUZvWF8wWnc3SXE?oc=5)
+
+---
+
+### [FAP Imaging and Radioligand Therapy Studied in Squamous Cell Cancer](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSXlSaGp5NDk5bGxqRkFTLTh4V0FmTkllZ1oyQVo4enVYMW1wRlE2NHpfb3NJNzF6MjVZcTNWd2FFZG1aUEJ6UFBib3lrckc5bnFtaHptaGVnYWp6ZzVHZXd6UHhyNldkakZISVZhSndISV9PMndxLXkxd2lCWmtjSXlrMDJ3bXRpeXN5cTBkTlZHMm9td1ZN?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">squamous cell cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSXlSaGp5NDk5bGxqRkFTLTh4V0FmTkllZ1oyQVo4enVYMW1wRlE2NHpfb3NJNzF6MjVZcTNWd2FFZG1aUEJ6UFBib3lrckc5bnFtaHptaGVnYWp6ZzVHZXd6UHhyNldkakZISVZhSndISV9PMndxLXkxd2lCWmtjSXlrMDJ3bXRpeXN5cTBkTlZHMm9td1ZN?oc=5)
 
 ---
 
@@ -68,16 +178,6 @@ Source: [franceinfo](https://news.google.com/rss/articles/CBMisAJBVV95cUxQb1ZMeH
 
 ---
 
-### [Phase-III-Studien: Positive Signale für therapeutische Krebsimpfstoffe - Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnphSmZJZmFzT2dOVUxYZ0FHZjFSM213bGJPY2NiYVJaMUJpSlRzOE1TclY3TGRQa1VGS0E3VDYzVmZFM1UtY2tLTmxONi12eHJBZjNRQVFuRUlHYTBlZFVoOWp4UXpQLUYyWjE1Z3VMc2xraS16d3QtWVRWSlFMa1ZQM1lQc0hoN2dLdFVHV2F0Y2hKanB0Z1lIZEVrRFY0?oc=5)
-
-2026-12-30 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Link: “Krebs” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnphSmZJZmFzT2dOVUxYZ0FHZjFSM213bGJPY2NiYVJaMUJpSlRzOE1TclY3TGRQa1VGS0E3VDYzVmZFM1UtY2tLTmxONi12eHJBZjNRQVFuRUlHYTBlZFVoOWp4UXpQLUYyWjE1Z3VMc2xraS16d3QtWVRWSlFMa1ZQM1lQc0hoN2dLdFVHV2F0Y2hKanB0Z1lIZEVrRFY0?oc=5)
-
----
-
 ### [Cancer du sein : les femmes les plus exposées à ce polluant ont presque deux fois plus de cancers du sein agressifs - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUWFsc1JackY3ekF3dk9vWFpJV2JoM0dGS3ZUdUFXeHlhNU5NUml6SUVTdnpfZmoyWDAzSVVfMFZxTnVsZXlPYnFQc284MTRtbXRDZGxXa1I0b2tJbzRfM2tkZ0ZMc2tHclluamRwR0toQmdUUHpuY2tScmZrd25oeFdQVVdvNEhBSFNpT3lheDdJUkNISlV4eDV2dTJjYXNya3JFSWVkS0FSZnpXNkVCYnZCdlhnTERxMzY3S29tMU5sQkEtZEVtVzE3NWVfSnRCR1FiUFZGWVZBb01CTmx4NFVWRzF4OTVvRi1xYUZvY3d5bWVGQ3A4ZnpIOHA?oc=5)
 
 2026-12-30 <span class="news-indication-tag">cancer</span>
@@ -95,6 +195,16 @@ Source: [Futura, le média qui explore le monde](https://news.google.com/rss/art
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
 
 Source: [20 Minutes](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMTd5NFludWJRYVdRWS1lZDRXaW02a2lCTzJoc1lKMVozU0NmdVc3aEItdDV4eUlrNHBPY0doZUFTN0Z2aVVvMlVMUmNMdTlaMHF1eVoxUXlVak9vZGxOTWVpUmg4a3JEbDhLb250ekZaZDB5WUxiZ1B0b05rczlTcG9NQVBYdjNvOExNWDZRTXp6WDZUQXlkeWpBTXFvdHh0OVczYkZzc0Z4WWl4WGxpcVhZb05NdzlETXF0ejZ2SDc1QQ?oc=5)
+
+---
+
+### [97% vs 8%: Cancer Survival Rates Depend on Detection Stage](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb1YzTmMwZ2kybl9pSUdfNjNvSzdCUVQ1WmpmMnpJRVRxMU02cl8yNnhEQXhiWjNFRFhwQUsyclhuYnJ4YjRUaUE5Z2RpQzBoQy1NM0l1RzRQVWVMemhpZ2pBcXpnODNQSzVISjJpb2NfUnNKN05ZTUhuSzRxMVdmYTlLWlc4dXNSNWJlRA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb1YzTmMwZ2kybl9pSUdfNjNvSzdCUVQ1WmpmMnpJRVRxMU02cl8yNnhEQXhiWjNFRFhwQUsyclhuYnJ4YjRUaUE5Z2RpQzBoQy1NM0l1RzRQVWVMemhpZ2pBcXpnODNQSzVISjJpb2NfUnNKN05ZTUhuSzRxMVdmYTlLWlc4dXNSNWJlRA?oc=5)
 
 ---
 
@@ -118,6 +228,16 @@ Source: [Le Monde.fr](https://news.google.com/rss/articles/CBMilAJBVV95cUxNR3ViR
 
 ---
 
+### [Review Proposes How Hypoxic Tumor Niches Could Preserve Stemness](https://news.google.com/rss/articles/CBMikwFBVV95cUxQS3JiT1QzemV6ZWNwTWlFV2wtblp1LUtxbl90bDFvTE10cHVGMDEwb3Q0b3hSdEViS1p3MGFCTlA4RWFGajhqbklRbzdveV9FZHVfSU1uMFRBZ3d3djBSZnhRZkxaS2I1bElxWjV4TXY2QnVsY19IRnVQR2gyOWZxbW1lWFpBOXh2S09xd2sxcWg0OTA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxQS3JiT1QzemV6ZWNwTWlFV2wtblp1LUtxbl90bDFvTE10cHVGMDEwb3Q0b3hSdEViS1p3MGFCTlA4RWFGajhqbklRbzdveV9FZHVfSU1uMFRBZ3d3djBSZnhRZkxaS2I1bElxWjV4TXY2QnVsY19IRnVQR2gyOWZxbW1lWFpBOXh2S09xd2sxcWg0OTA?oc=5)
+
+---
+
 ### [Elle est désormais remboursée par l’Assurance maladie : quatre questions sur la dermopigmentation après un cancer du sein](https://news.google.com/rss/articles/CBMinAJBVV95cUxOSzcwa1Ywa0dmcXI2a0ZXcnV2OS1LVmYzOU01bmJrSTRWblpqaS1rNDEtekpNWF83Uk9WSl9hWWpzZ24yZWlWV2QzdjFoaklBTWtRVHdGOVNwTjZSNHlxSm1QNG1UaFdfdHJ1Q28wN3VSZjRvMWxrYUxUTTVPZ0c3WkJyQ01BM1ZzVlNsSXN0UERzNEoyU25qUm44cVJxUk1SNkhsNjRjbjNNZFVnZzR6aXVTd3B4dlNGZ3lZdjFlWERla2FYVFF3TFlhMlR4bmthTG1odzViM0hiQnktbGdqUUpzMXpXYzgta3RSdzFiZTZPdGQ2SU1nS1dpOGcwaUU0SVd5X056YkZEaU9VaThlZnl1VVZVOU94TnRYdw?oc=5)
 
 2026-12-30 <span class="news-indication-tag">cancer</span>
@@ -135,6 +255,16 @@ Source: [Ouest-France](https://news.google.com/rss/articles/CBMinAJBVV95cUxOSzcw
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQN1BUM0lndGVsMm9jbk94RWRYVmZKUmJrMGtOWGJQN3R4NGp3eWhBNVU5MFdGSzZLNGF1d0JTenYxZnBWLU55VXZMcnA3NnZSNTZ3X3BqMHYxWnNiLWw3ZUEwRmE5Q2tfdS00elNZXzFETG1fblN0NjdxRzIxenJmajVJUTBOU3pwcWxlS21QcUlfZFRoVWtNcE1feUFVQzU1?oc=5)
+
+---
+
+### [Reviews Find Oral Microbiome Differences in Cancer, but Not Causation](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRElXaEI0T2RFSXJZb3B0VVd0bHBkbEdNbzVIZ3BfSnBqOXp0a2Nid3lWbmVKdFhlS1FNV1ZWRm4zRXFkbjRCQ1ZRVXU5aVBSUDVEdjlHcFNjOUJNVGItTV9UTFdwZ1JLY056SENOUHhfU3M0TFFJaTdmdVNrNHV2M1JYUGpKRGdsZnZIT3V0QmV4MEoxQ2dGVw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRElXaEI0T2RFSXJZb3B0VVd0bHBkbEdNbzVIZ3BfSnBqOXp0a2Nid3lWbmVKdFhlS1FNV1ZWRm4zRXFkbjRCQ1ZRVXU5aVBSUDVEdjlHcFNjOUJNVGItTV9UTFdwZ1JLY056SENOUHhfU3M0TFFJaTdmdVNrNHV2M1JYUGpKRGdsZnZIT3V0QmV4MEoxQ2dGVw?oc=5)
 
 ---
 
@@ -175,6 +305,26 @@ Source: [SurvivorNet](https://news.google.com/rss/articles/CBMiogFBVV95cUxPMThxW
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
 
 Source: [Franceinfo](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMmk1VTJ1WUtYbmFTeWV0U3dzQ1Q5WkNIWUczS2l1Z05NT1dDLTdXa0trbjJDYnZfcUJCTmloV1BLMWppNGhQa2psdk5iOHRha1BzZ1dwdWxJUl9POHBncnN0LWJmR0J0blFRWVZGMEk5bjVCT0ZTTUxzekJBa2s5a2x1MEdwOGktS0FKUjZETzAyemxTaDY2YmlkTXNfV1FRTzZTOGc5LUt2bHplaWNSZzhvTC1sRGpWd29QQURhQ1A3WWFVY1ByNGNPemQ5V25DUGJaLXFmd1YySkhRQXI3LVlZZ0FVWi1maEFXWUM3dGVlT1U1RHZXenFR?oc=5)
+
+---
+
+### [Hyaluronic Acid Altered Cisplatin Response in Oral Cancer Cell Models](https://news.google.com/rss/articles/CBMimgFBVV95cUxPT2wtVm9PNXV3VGhONGdDUTlNQVRXaHVlZmI2dFN3c2dGTVRROEZ2SnU2aVRyVWVhZlp0eDVKSWNrZWtvZDJ1QnNYeFBUMUdCZGluTWRRZm0taGNSQjktTHRkWEJDMlhFXzFNVkx1czh2eEJIM0R6N3JQTnBPd1ZOYjZ3WlVPMVVMdnV5b25ZTWVmSXNxaWVrUEp3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPT2wtVm9PNXV3VGhONGdDUTlNQVRXaHVlZmI2dFN3c2dGTVRROEZ2SnU2aVRyVWVhZlp0eDVKSWNrZWtvZDJ1QnNYeFBUMUdCZGluTWRRZm0taGNSQjktTHRkWEJDMlhFXzFNVkx1czh2eEJIM0R6N3JQTnBPd1ZOYjZ3WlVPMVVMdnV5b25ZTWVmSXNxaWVrUEp3?oc=5)
+
+---
+
+### [Kalea's Cancer Expenses](https://news.google.com/rss/articles/CBMiXkFVX3lxTE42enRDQm1NYlhWeE1uYVg1OXVvWm03WmVtc2h1ZWo3UVZfWE5fN0lsSGN4VXpvYVR3UVZMRmxTaVhZZld0eDc0T0c3TXZWaXVoNUl5aHA4anlaWlNHN1E?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [GiveSendGo](https://news.google.com/rss/articles/CBMiXkFVX3lxTE42enRDQm1NYlhWeE1uYVg1OXVvWm03WmVtc2h1ZWo3UVZfWE5fN0lsSGN4VXpvYVR3UVZMRmxTaVhZZld0eDc0T0c3TXZWaXVoNUl5aHA4anlaWlNHN1E?oc=5)
 
 ---
 
@@ -288,6 +438,16 @@ Source: [Onda Cero](https://news.google.com/rss/articles/CBMilgJBVV95cUxNR2NQc2h
 
 ---
 
+### [What is bile duct cancer, the illness behind Nora Muchanic's death? Symptoms and why it's found late](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWHpPVUk3RGJYVjFnZTVGOWxCbm9zdGh5VE4waUNSb21oengxaHcyR2hwcXZsNTllRC1HVThVV0hWTXpuVXU1Tk1vZDlZM2ZXMzc4US1fQWxEOWd6QXpZam9zNVItc3VuWHlJZ3p6V1M5ZUotRU9fa2p4ZXNjNUVXYlk2akFfZXNMSlRkX1ZKZTgwOG85VDVXdEdpLVI3bHJMekRlYnpFOA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWHpPVUk3RGJYVjFnZTVGOWxCbm9zdGh5VE4waUNSb21oengxaHcyR2hwcXZsNTllRC1HVThVV0hWTXpuVXU1Tk1vZDlZM2ZXMzc4US1fQWxEOWd6QXpZam9zNVItc3VuWHlJZ3p6V1M5ZUotRU9fa2p4ZXNjNUVXYlk2akFfZXNMSlRkX1ZKZTgwOG85VDVXdEdpLVI3bHJMekRlYnpFOA?oc=5)
+
+---
+
 ### [UK gains 20 million years of life as lung cancer deaths fall - The Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdmVJbllwczVKZmJ2NUE0RDRBeFpJQ3RhOEh6ejJ2bTYyNExxQzN1YUFDMW94Z0F3Y2FVcUMxaFdDdElvNHJiZUJrU0VJVVEyZ3NYLW9MbWVLTFFnNGQ4eDFlRlJBdkVpbUJ5UkxxVDNQUHhJZ1F1R3FvRXRZUXNxLW9sdnFMQzlDQV9Rd2FSam1nYU9oNWtIag?oc=5)
 
 2026-12-29 <span class="news-indication-tag">cancer</span>
@@ -348,16 +508,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxPeU
 
 ---
 
-### [Soutiens-gorge remboursables : les tarifs sont connus - Le Moniteur des pharmacies](https://news.google.com/rss/articles/CBMivwFBVV95cUxQSXQ0RFFha3VVMTk0VmVXXzdSd2ZRZ0x5RWhKSi01QUR3MG9xT3pXS2x2aFVTYWEyRlhyUko5MHhfcTZnMjZRSFpmNDBBVzh5eV91b1RaQnh2Z1d2UFk5bFNBUzFaX25YaHdUSFY2UG95Y3UwOU5oa1NLMHowbUxRenZBVGFWRDRENG9MSjZhWVZBMGR3NmpqbVI5OEJsZ2ZXZWk1LU1ITFVnOHRMR0NTSm1GUkZkVHdkbFQ1VDZPSQ?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [Le Moniteur des pharmacies](https://news.google.com/rss/articles/CBMivwFBVV95cUxQSXQ0RFFha3VVMTk0VmVXXzdSd2ZRZ0x5RWhKSi01QUR3MG9xT3pXS2x2aFVTYWEyRlhyUko5MHhfcTZnMjZRSFpmNDBBVzh5eV91b1RaQnh2Z1d2UFk5bFNBUzFaX25YaHdUSFY2UG95Y3UwOU5oa1NLMHowbUxRenZBVGFWRDRENG9MSjZhWVZBMGR3NmpqbVI5OEJsZ2ZXZWk1LU1ITFVnOHRMR0NTSm1GUkZkVHdkbFQ1VDZPSQ?oc=5)
-
----
-
 ### [Heart diseases top Maharashtra deaths; cancer, respiratory cases surge - The New Indian Express](https://news.google.com/rss/articles/CBMizAFBVV95cUxNWm11b2dlSWhpV0NRaHJiRldCR19OcF9fZTlOaVNFT1FLUnVkRG9ndFRhdlBJOWNSSm5XSW5lbVZEdm5NR0MzdXBOLVFIRDlaOWJUaW1aSndYNVViOUw4SzhPNFNRSGZQUlNYZ3pLZVlxaWUzd0dnSFROUEtWQ2w0Q1QwQ2V5LUR0OTFaY3VPc01wZlpLZWk3MnRPVUw1bm1OblhNZFFqZU4zcEpLejdya2FfNEFKRkRydWt4VXhhM01vMnYyMWtlQWdVWlrSAdoBQVVfeXFMTlE4MXA2VUJQeUNReFh4UVp0TFVMQWFkVXc4VFVBR2tOVGt2M1diYU90aEhSNnlIeFRCZVV5RkFubGZKR2ZJVTZycjVBU1BFeXJITUxGU3FxXzBrMFd1VjdwcXozWVJ0QnlkZjRfRGh1X1dwMUtVWjI3TTBIb2pUTDZiZ1JTMUo2ZVliM2NOd2plM0ZUclJSb1dJc3ljc2R6SkYxU3l0dFdUVlo1cFlRTFF4ZnhFQ2YxZWFIU0pVRy1IWHo3VDBtZ2t3S09ha1ctbkxzcXgtcmxKYXc?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cancer</span>
@@ -385,156 +535,6 @@ Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE9YV1l
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
 
 Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMiigFBVV95cUxNN0ZfOGN3UGpJQU5Hc09WOEJ6U3ZFY0FQanZIdTJ3azAyMlhHUUNGZWNIQWZfVWlXbTNiQkdoX3NvOWNGTlZIZnNYQ041aE9URjctZEJ1Qk9JS3QtOF9hWG9nakJzbV9iMUdjRVhjUjhqZ1JyeWk4eEloeUs1U2w4NkxFcUlnQVM0QWc?oc=5)
-
----
-
-### [Moderna-Merck Cancer Vaccine Shows Potential Beyond Melanoma, Bladder Cancer, Piper Sandler Says - Yahoo Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxOa3djcTdyRXBVb1lCUjR1T0ZvZjZCMXVmYThGdHl1b1ptUzY0WUFFMFJTUkw2d295UXVhd0RTd0Y1TDhLUF9xZVY5NFNhXy1qOURHalVyYjNXR0dQYmRvX2NrZzJEaEM5eG14QnJxeG9FNlgzM0MtMUs4VjdCLW5naUtfSVNXc0hOekEyYTFYNndtTnVCMVg2YndMdw?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxOa3djcTdyRXBVb1lCUjR1T0ZvZjZCMXVmYThGdHl1b1ptUzY0WUFFMFJTUkw2d295UXVhd0RTd0Y1TDhLUF9xZVY5NFNhXy1qOURHalVyYjNXR0dQYmRvX2NrZzJEaEM5eG14QnJxeG9FNlgzM0MtMUs4VjdCLW5naUtfSVNXc0hOekEyYTFYNndtTnVCMVg2YndMdw?oc=5) · [Stocktwits](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYTlpbnIzaXRrblVMWGh3UHVDOXFGZkpHSWpWTEFSeUlmOXlkZUhvUHA3RkRaNFliOUNfXzJyU3dieFBYZTNtRGJhOGhfYTB3MGFsOVRXVUJSZWxwZWg5Rm9mSmVnM2kzakZXRWR4NHhEcGZzNV8xbUFtMzR0alRRT3JBQXczaXFsQWZZNFFVbDNpY3BHV09ULVhKMWJWRV9PdGxVSUh0aDZ5d2Y1QTB5dkF2MVdLUGtMRE5EY3NPWkxHQ2FHLUs3ZnlYeG9wUjh0VF9UTDRRYzVTc295RVRwazltLVRnT0hZb0tBT1R4cw?oc=5)
-
----
-
-### [Throat tumour the size of a golf ball: Arnold undergoes surgery at Sant’Orsola using the Da Vinci robot - la Repubblica](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQLWxkSkRkS0puNkk1UE5uVHA3Y2FMamcwR1lOdDBqaFJWR0NTcE1QdGV3UjBBakRxMVJUTnNtLTQzQVZKeVpmVHFUV1Z2aEEtekJYNHdIUGV1d0pmeFhOR2l0dzRGWHpBd3JSR2VZRjJOMFE1cnR0R1hJQ1BPSTVhWDF3SGkwaHZWYzczZnh4cDRxSExOdGpER1NhelhVbUJ2RnpZbVhHUkNpUzdzcW1sX25FOFZTLXJ5N1NYZEhQQnVRMVJBQnMtVEQ3RW9qd2M2NG1qb0laRjhTV3dtMTNXY2dSRXRNSHhwQ0F3NG9QRDhOQzBqY2FyWV9ZQQ?oc=5)
-
-2026-12-28 <span class="news-indication-tag">tumour</span>
-
-<span class="news-basis">Link: “tumour” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [la Repubblica](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQLWxkSkRkS0puNkk1UE5uVHA3Y2FMamcwR1lOdDBqaFJWR0NTcE1QdGV3UjBBakRxMVJUTnNtLTQzQVZKeVpmVHFUV1Z2aEEtekJYNHdIUGV1d0pmeFhOR2l0dzRGWHpBd3JSR2VZRjJOMFE1cnR0R1hJQ1BPSTVhWDF3SGkwaHZWYzczZnh4cDRxSExOdGpER1NhelhVbUJ2RnpZbVhHUkNpUzdzcW1sX25FOFZTLXJ5N1NYZEhQQnVRMVJBQnMtVEQ3RW9qd2M2NG1qb0laRjhTV3dtMTNXY2dSRXRNSHhwQ0F3NG9QRDhOQzBqY2FyWV9ZQQ?oc=5)
-
----
-
-### [T-Cell Fitness, Tumor Burden, and Second Primary Malignancies](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRW5UdzY5WmRxVkRKS3Q3U1VUWW9WaHVqX0Itakh3ek1SVmJadUxkcEduMU5paGdTTml6SU5vTl9tZVV2U0E0ODIxdUpESU1qVjNiejJYMVVXVXJGVUViMXdGZldYMjFjUUt3Y0lKbE85RlMwSExiV0JPRE9ZT013VXRCTmNvX21wOUU3ZG9PS1pLaVMwRWs0UFZR?oc=5)
-
-2026-12-28 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [CancerNetwork](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRW5UdzY5WmRxVkRKS3Q3U1VUWW9WaHVqX0Itakh3ek1SVmJadUxkcEduMU5paGdTTml6SU5vTl9tZVV2U0E0ODIxdUpESU1qVjNiejJYMVVXVXJGVUViMXdGZldYMjFjUUt3Y0lKbE85RlMwSExiV0JPRE9ZT013VXRCTmNvX21wOUU3ZG9PS1pLaVMwRWs0UFZR?oc=5)
-
----
-
-### [Robotic Platform Tests Cancer Drugs on Patient-Derived Tumours in Just Three Days - The Indian Practitioner](https://news.google.com/rss/articles/CBMitwFBVV95cUxOcVBYUjJBTFczWExHdmRsZE1JMTcwSklMbHB2bjJHakwySTJBdll2SFBRTHp5RjFhdmM3XzdLTVhrVTJJRFJta1JocUlGZnNPUGpMZUFXOVNmamtJQS0yTks4dHRaMURTbTZZWDhzMjhkUTVKeTRkNzNHel9YRzlDdlNmOURvTklEYWZjZktmUVNHTkk1dFdVLXM4X1I5Qy0xeUJUdEdESVp4QTktTnAxNkJYYTVXcE0?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMitwFBVV95cUxOcVBYUjJBTFczWExHdmRsZE1JMTcwSklMbHB2bjJHakwySTJBdll2SFBRTHp5RjFhdmM3XzdLTVhrVTJJRFJta1JocUlGZnNPUGpMZUFXOVNmamtJQS0yTks4dHRaMURTbTZZWDhzMjhkUTVKeTRkNzNHel9YRzlDdlNmOURvTklEYWZjZktmUVNHTkk1dFdVLXM4X1I5Qy0xeUJUdEdESVp4QTktTnAxNkJYYTVXcE0?oc=5)
-
----
-
-### [Actor Kim In-kwon Recalls Feeling at Ease When Mother With Brain Tumor Died](https://news.google.com/rss/articles/CBMigwFBVV95cUxOZFpjenY3b1ZlU0lZcnY4ODBua2tOZkJaMWt3b2xITi1ZVmdnLS13bU44XzhqRmdyOXVhNDFOaXpxY0hRbnE3d2JfYjJrSlpCZ2M3U2lBZTJSTVQ5OGo3Q1JhSnVDeDMxZlF3bHU2Y1k3WDdaUWNQTHFRVzBMTW1Oa3BLaw?oc=5)
-
-2026-12-28 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxOZFpjenY3b1ZlU0lZcnY4ODBua2tOZkJaMWt3b2xITi1ZVmdnLS13bU44XzhqRmdyOXVhNDFOaXpxY0hRbnE3d2JfYjJrSlpCZ2M3U2lBZTJSTVQ5OGo3Q1JhSnVDeDMxZlF3bHU2Y1k3WDdaUWNQTHFRVzBMTW1Oa3BLaw?oc=5)
-
----
-
-### [Krebs-Risiko im Kühlschrank? Diese 5 Lebensmittel sollten Sie besser meiden](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOS1JjT1NwVHRiNHFZVGw3N1hzYlU2RkViZ0NkSDdJQ3RwUm1HQkJaSmh6a0dpd2VySFFtbVdMRnNjUGY2OG5pZkpzS1pLSlFxeTAwWi1iX2RScXQxc0Y5Q2syMzdJV1BHYzhYRWl6cEVwN0Fqd2pCLXkyR1FBUWZJUzJZZUM1YVp3d3dBeHNZMFg5elJqMmVsZjNzTUZiQmV5TlhpakVoWTlPTkZHYXJnaEhLaTg5UGlwM3ZZQWplYXdDT0JoenExWlZMV19idWZhVmVhcERNN1FqaXEtaURjc2xDbnZDNzlvOUV5SUZfSmR0Nlk?oc=5)
-
-2026-12-28 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Link: “Krebs” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [CHIP](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOS1JjT1NwVHRiNHFZVGw3N1hzYlU2RkViZ0NkSDdJQ3RwUm1HQkJaSmh6a0dpd2VySFFtbVdMRnNjUGY2OG5pZkpzS1pLSlFxeTAwWi1iX2RScXQxc0Y5Q2syMzdJV1BHYzhYRWl6cEVwN0Fqd2pCLXkyR1FBUWZJUzJZZUM1YVp3d3dBeHNZMFg5elJqMmVsZjNzTUZiQmV5TlhpakVoWTlPTkZHYXJnaEhLaTg5UGlwM3ZZQWplYXdDT0JoenExWlZMV19idWZhVmVhcERNN1FqaXEtaURjc2xDbnZDNzlvOUV5SUZfSmR0Nlk?oc=5)
-
----
-
-### [Krebs-Risiko im Kühlschrank? Diese 5 Lebensmittel sollten Sie besser meiden - Yahoo Nachrichten](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeVdHWUFXbTF0S1V0emppV0ZKZE9FZzNTOHB2dGplZi0zZWNZc1NVUjgxUlJPU256YnpqRDB5dUdyV0MxeXlZeklaOWstcFphamJlcV95TTlIUmtyQ1dyNGx2R2oyZjVuR05fRm9CM1h4QVQtdUpFdU1jdTVnTDFxSURDYWtibmxDX1pVbVFR?oc=5)
-
-2026-12-28 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Link: “Krebs” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [Yahoo Nachrichten](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeVdHWUFXbTF0S1V0emppV0ZKZE9FZzNTOHB2dGplZi0zZWNZc1NVUjgxUlJPU256YnpqRDB5dUdyV0MxeXlZeklaOWstcFphamJlcV95TTlIUmtyQ1dyNGx2R2oyZjVuR05fRm9CM1h4QVQtdUpFdU1jdTVnTDFxSURDYWtibmxDX1pVbVFR?oc=5)
-
----
-
-### [Circulating Tumour Cells Flag Higher Risk in AL Amyloidosis](https://news.google.com/rss/articles/CBMirwFBVV95cUxOcjNuOFlURkl5bGpqMUpHMFdETTFJOU1waDJvdHJuOWV5UjF5Vkt2VS1hT2JjZUhYR05Rb2VCM3BCUVQ3LUtXUDF3M3RoTEpiTlhQMlBLSGo2RUI0R3E1c294bEJlMF9TeUdwX1pCaTEwM2p1VDNtenJrUVgtbTlhMnh0Z2VkMnNka0hqcjZoa291ektORmk5OXFDeFFZYVlVbW8yY1BOSFducDI1aXl3?oc=5)
-
-2026-12-28 <span class="news-indication-tag">tumour</span>
-
-<span class="news-basis">Link: “tumour” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMirwFBVV95cUxOcjNuOFlURkl5bGpqMUpHMFdETTFJOU1waDJvdHJuOWV5UjF5Vkt2VS1hT2JjZUhYR05Rb2VCM3BCUVQ3LUtXUDF3M3RoTEpiTlhQMlBLSGo2RUI0R3E1c294bEJlMF9TeUdwX1pCaTEwM2p1VDNtenJrUVgtbTlhMnh0Z2VkMnNka0hqcjZoa291ektORmk5OXFDeFFZYVlVbW8yY1BOSFducDI1aXl3?oc=5)
-
----
-
-### [Tumor Along Prior Surgical Route Raises Question of Prolactinoma Spread](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUWVSS1RrdzRZS2Q0X2FFSUxBc2JlaWZIQld6LXJ1ZWtWa3loZFdTUHRvQTJHX05sZVh2WlhxcS1CYXNXM0VPY3NBMy16RDVrUWFBaFhQYU9ZcC1WanVBTTg5dmVwY0U2Z2xuckItYm5kc2RBcWQxSVg1Y0lIU0dPMkM3bW5ERnVrOTVqLTd1b2dJcndGUUJISEN0YTA?oc=5)
-
-2026-12-28 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUWVSS1RrdzRZS2Q0X2FFSUxBc2JlaWZIQld6LXJ1ZWtWa3loZFdTUHRvQTJHX05sZVh2WlhxcS1CYXNXM0VPY3NBMy16RDVrUWFBaFhQYU9ZcC1WanVBTTg5dmVwY0U2Z2xuckItYm5kc2RBcWQxSVg1Y0lIU0dPMkM3bW5ERnVrOTVqLTd1b2dJcndGUUJISEN0YTA?oc=5)
-
----
-
-### [Kokomo teen shares life with a rare tumor - Kokomo Tribune](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ0YwS0NRYTI4Z0lxbUNTWDg3VjZZUWVpNXFuc0JTNjY0NTZ3M0o0dHBzRWwxdzh4YmtJZEZvZ3lxX3E1RDhNQUpQNEIxckZ4UXBNdGpsb1dNY1hYOC1zdEh6ZlNDbVNPRmtWNm53MFVnSzlmaEk3V0d1aUZjU0dhOWxMN1o5WUZnUUFZNC1DWGhYY3ExR3pfUWZEbnZnNWJOVTJIREhQTS1wbVAtaGNSZldLVGhSanZ3LXF5dzRaUzZod3poYm9fRktZSTh0UW1fUGc?oc=5)
-
-2026-12-28 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [Kokomo Tribune](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ0YwS0NRYTI4Z0lxbUNTWDg3VjZZUWVpNXFuc0JTNjY0NTZ3M0o0dHBzRWwxdzh4YmtJZEZvZ3lxX3E1RDhNQUpQNEIxckZ4UXBNdGpsb1dNY1hYOC1zdEh6ZlNDbVNPRmtWNm53MFVnSzlmaEk3V0d1aUZjU0dhOWxMN1o5WUZnUUFZNC1DWGhYY3ExR3pfUWZEbnZnNWJOVTJIREhQTS1wbVAtaGNSZldLVGhSanZ3LXF5dzRaUzZod3poYm9fRktZSTh0UW1fUGc?oc=5)
-
----
-
-### [A headache during Fiji trip changed his life: 17-year-old Australian boy battles brain cancer - CNBC TV18](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQ0lnWW5sX3BZOGlVZGVpWGkzN0pkZ2xSTzQtNGNkTThSUExaaXhxOGkwWGE3bHhELXN4T1hnM1Q2VWFmdDJQanYyVkMwM3BqMFhLTnRUUGl1RmFPdzRhUld6dF9iWXlvdjRWN3FwTEtPR2hDY0t4OFc1c05hVU9LSEVDRVByTkhzeDU2Y3NVZzVQX0JmMGZoTDBjcWh4TmY2QWRjU0JaVUVheHRmWVRQUWZab2UwOFJSR1JrbW9RRGZCRjlhMXc2bjA2SjUtZVVsUGhVYThJTUN4OXNOcm0yUUhzOFpXQdIB6wFBVV95cUxNTGZkYTF6Uk44ZktPLUlqX3NjMEVYTF9wTzJvVmxmazFDbXlSbUlKT081YWhLZVI3QjJ0d1YzYnhud3ZjMDVwX19veFZKNDV0aUNZMVVHVlNYNG5LQkFkcGh3a1ZQbE1Od1cwQTk3NUtWUGlfU001dng1RDZKZmY0M0xINE1uNFJRMzRYUUZJbENyelVSV2xVRXE5LWVEMVVGQkRlR0NBcEpaRzlGcXNocDRJekhESkVTYWloTEVPbkpaRFJPcGNJRmc2aWR4cUZKSVBibG5uVndXNWhKOUxUdmZyR3FnT1BYeEw0?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [CNBC TV18](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQ0lnWW5sX3BZOGlVZGVpWGkzN0pkZ2xSTzQtNGNkTThSUExaaXhxOGkwWGE3bHhELXN4T1hnM1Q2VWFmdDJQanYyVkMwM3BqMFhLTnRUUGl1RmFPdzRhUld6dF9iWXlvdjRWN3FwTEtPR2hDY0t4OFc1c05hVU9LSEVDRVByTkhzeDU2Y3NVZzVQX0JmMGZoTDBjcWh4TmY2QWRjU0JaVUVheHRmWVRQUWZab2UwOFJSR1JrbW9RRGZCRjlhMXc2bjA2SjUtZVVsUGhVYThJTUN4OXNOcm0yUUhzOFpXQdIB6wFBVV95cUxNTGZkYTF6Uk44ZktPLUlqX3NjMEVYTF9wTzJvVmxmazFDbXlSbUlKT081YWhLZVI3QjJ0d1YzYnhud3ZjMDVwX19veFZKNDV0aUNZMVVHVlNYNG5LQkFkcGh3a1ZQbE1Od1cwQTk3NUtWUGlfU001dng1RDZKZmY0M0xINE1uNFJRMzRYUUZJbENyelVSV2xVRXE5LWVEMVVGQkRlR0NBcEpaRzlGcXNocDRJekhESkVTYWloTEVPbkpaRFJPcGNJRmc2aWR4cUZKSVBibG5uVndXNWhKOUxUdmZyR3FnT1BYeEw0?oc=5)
-
----
-
-### [Sucre et santé mentale : pourquoi il faut revoir les recommandations](https://news.google.com/rss/articles/CBMitwFBVV95cUxQaW5fRW9pZUlHcjB6U2FZeUpLRWsydC1OT1U2VHc0RzdVOEZWekltWDBVYWx5Z3RvM2d3VmhGd2xLU2VjUVVKMExxMjBLb1pBakppNWwwVlAxaDZKd0d5YVdoOGVQakhIXy1fQnBtZ3phR0ZVMVFYdHZLMDRhSlFNYTliOWFna3B2bUZaSS1hOWJKLTJubnhGMVpmSk1ZNUF0dUNycG5CVFRnYjc2UXNQeG81Y2dHRWc?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [RFI](https://news.google.com/rss/articles/CBMitwFBVV95cUxQaW5fRW9pZUlHcjB6U2FZeUpLRWsydC1OT1U2VHc0RzdVOEZWekltWDBVYWx5Z3RvM2d3VmhGd2xLU2VjUVVKMExxMjBLb1pBakppNWwwVlAxaDZKd0d5YVdoOGVQakhIXy1fQnBtZ3phR0ZVMVFYdHZLMDRhSlFNYTliOWFna3B2bUZaSS1hOWJKLTJubnhGMVpmSk1ZNUF0dUNycG5CVFRnYjc2UXNQeG81Y2dHRWc?oc=5)
-
----
-
-### [Mum-of-four could have just months to live after ‘anxiety’ turned out to be cancer - The Star](https://news.google.com/rss/articles/CBMiywFBVV95cUxPV01BS0paeDdGQUhWYTFPeDlmclRINVpDWFFlQXFXN25GMVdBaFNSMC1EdDB1T0xvQzFTWFBhVDRBTWpjVFZRZjk2YzZlUTY1NC1PT0FTb25rb3VCcEFXR2MtTVJJLVZtRjAzcjZVTnpldHEwLXpXZmtjekdfdi1wNXN0NUkycVo3Y1ZmU0IzdTh6TFhkYWR2OTFKQ2ZLaEJYRzEyWmV1elhUa0hZWUJZOEFlbjl2RUtvWmtQbjQtRDhJTkdFR285MHBaQQ?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [The Star](https://news.google.com/rss/articles/CBMiywFBVV95cUxPV01BS0paeDdGQUhWYTFPeDlmclRINVpDWFFlQXFXN25GMVdBaFNSMC1EdDB1T0xvQzFTWFBhVDRBTWpjVFZRZjk2YzZlUTY1NC1PT0FTb25rb3VCcEFXR2MtTVJJLVZtRjAzcjZVTnpldHEwLXpXZmtjekdfdi1wNXN0NUkycVo3Y1ZmU0IzdTh6TFhkYWR2OTFKQ2ZLaEJYRzEyWmV1elhUa0hZWUJZOEFlbjl2RUtvWmtQbjQtRDhJTkdFR285MHBaQQ?oc=5)
-
----
-
-### [The five innovations to watch out for in 2027: from the cancer vaccine to gene therapy - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSmRfR05WQlJGVjd0cGR0aEE1ejdUOFVhMk9mWEw4WGRyaGFPd0xnazlJdkE0b0NWeHhiYzhqR0pCQktSYkt6UU41QlVaWi00Zl9LbHdEdlR0STFRTWNRdzFoSUh1TDVVWm4xczNDTk5EaXhDTVRTTF9iODdpbkhrMWFHUm5udkRCanM2d3pLc3Q4RmtCN2hsZFN2YkdJWno4akQ4NGlSY3RON2s?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSmRfR05WQlJGVjd0cGR0aEE1ejdUOFVhMk9mWEw4WGRyaGFPd0xnazlJdkE0b0NWeHhiYzhqR0pCQktSYkt6UU41QlVaWi00Zl9LbHdEdlR0STFRTWNRdzFoSUh1TDVVWm4xczNDTk5EaXhDTVRTTF9iODdpbkhrMWFHUm5udkRCanM2d3pLc3Q4RmtCN2hsZFN2YkdJWno4akQ4NGlSY3RON2s?oc=5)
-
----
-
-### [Liver Tumor Shrunk After Ablation of a Separate Metastasis in One Case](https://news.google.com/rss/articles/CBMimwFBVV95cUxPeGl6QlhvUjV6U2tXRUg4VDVDSVIyMnR3cVF6RjF2QmZIV0s4ZFJPYktlLVp4RjZSSlZrSmI5bk82WEFGaHF5cjU3VTRDMHR0UGN2cEViVktqakRVemxSTlFZN0ViVXZMX2VhMTVPX2NqNFI4bWdsNnRrd1VXX1NvMWR2RkNZRWUxbmVJT2NMRDlSa19zdEFBaWxsZw?oc=5)
-
-2026-12-28 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPeGl6QlhvUjV6U2tXRUg4VDVDSVIyMnR3cVF6RjF2QmZIV0s4ZFJPYktlLVp4RjZSSlZrSmI5bk82WEFGaHF5cjU3VTRDMHR0UGN2cEViVktqakRVemxSTlFZN0ViVXZMX2VhMTVPX2NqNFI4bWdsNnRrd1VXX1NvMWR2RkNZRWUxbmVJT2NMRDlSa19zdEFBaWxsZw?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "squamous cell carcinoma News"
+title: "squamous cell cancer (squamous cell carcinoma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about squamous cell carcinoma. 11 articles, 2 related drugs."
+description: "Health news about squamous cell cancer (squamous cell carcinoma). 13 articles, 2 related drugs."
 permalink: /news/squamous-cell-carcinoma/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-31
 ---
 
-# squamous cell carcinoma News
+# squamous cell cancer (squamous cell carcinoma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about squamous cell carcinoma?">
-<strong>squamous cell carcinoma</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about squamous cell cancer (squamous cell carcinoma)?">
+<strong>squamous cell cancer (squamous cell carcinoma)</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “squamous cell carcinoma” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “squamous cell cancer” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -38,7 +38,23 @@ This page brings together the latest health news about “squamous cell carcinom
 </ul>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [Risk factors for distant metastasis in patients with oral squamous cell carcinoma treated with intra-arterial chemoradiotherapy using proton beam therapy: a retrospective study | Tominaga | Reports of Practical Oncology and Radiotherapy - Via Medica Journals](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBocGdTRVFjbl92dTJZZ1NTNXBiMFZ3MGVRMWtVallJTmNmbnk2a0ZxNUxEX0F3U2taQjRXamVtcmZIbV9OcmxPSF8zdW9wR2hzZzF4WnJSUE9aaGtNanVPaEFUa1k?oc=5)
+
+2026-12-31
+
+Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBocGdTRVFjbl92dTJZZ1NTNXBiMFZ3MGVRMWtVallJTmNmbnk2a0ZxNUxEX0F3U2taQjRXamVtcmZIbV9OcmxPSF8zdW9wR2hzZzF4WnJSUE9aaGtNanVPaEFUa1k?oc=5)
+
+---
+
+### [FAP Imaging and Radioligand Therapy Studied in Squamous Cell Cancer](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSXlSaGp5NDk5bGxqRkFTLTh4V0FmTkllZ1oyQVo4enVYMW1wRlE2NHpfb3NJNzF6MjVZcTNWd2FFZG1aUEJ6UFBib3lrckc5bnFtaHptaGVnYWp6ZzVHZXd6UHhyNldkakZISVZhSndISV9PMndxLXkxd2lCWmtjSXlrMDJ3bXRpeXN5cTBkTlZHMm9td1ZN?oc=5)
+
+2026-12-30
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSXlSaGp5NDk5bGxqRkFTLTh4V0FmTkllZ1oyQVo4enVYMW1wRlE2NHpfb3NJNzF6MjVZcTNWd2FFZG1aUEJ6UFBib3lrckc5bnFtaHptaGVnYWp6ZzVHZXd6UHhyNldkakZISVZhSndISV9PMndxLXkxd2lCWmtjSXlrMDJ3bXRpeXN5cTBkTlZHMm9td1ZN?oc=5)
+
+---
 
 ### [Oral Squamous Cell Carcinoma During Pregnancy: A Case Report and Liter | IMCRJ - Dove Medical Press](https://news.google.com/rss/articles/CBMizgFBVV95cUxOeGNGN2dTZGYyNDVHdml6X1NHWTZMVk5CaE9pa2ZTbUh6Z015eWRHbTFfTVRha2NLZjNVT09jMHhDNHF4R3ZhQ01mOXFGNG9DOVd6WDFBS2JlLUszU3JUQ21zRDRpX1NmOHRHdjhTakJTN2NzVWwwdkxFUm1KSi1XZFR1SW8yYTJOZmZLM2VpV0NsX01xbTFTTTZuaG4tM0dKOFVSNkp6STRaRll3dS1vVDU5SFUxNWJaX00yVWdMN2UyRnZsbzlMSFdfUGFjUQ?oc=5)
 

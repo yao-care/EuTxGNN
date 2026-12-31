@@ -3,9 +3,9 @@ layout: default
 title: "high blood pressure (hypertension) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about high blood pressure (hypertension). 50 articles, 6 related drugs."
+description: "Health news about high blood pressure (hypertension). 48 articles, 6 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # high blood pressure (hypertension) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about high blood pressure (hypertension)?">
-<strong>high blood pressure (hypertension)</strong> currently has <strong>50 news articles</strong> and 6 related drugs.
+<strong>high blood pressure (hypertension)</strong> currently has <strong>48 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page brings together the latest health news about “high blood pressure”
 </ul>
 </div>
 
-## Related News (50)
+## Related News (48)
 
 ### [Pulmonary hypertension: Why it can be hard to diagnose - WHP Harrisburg](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdndaOVJtbVZDSThCTFFMc0hPenQtY2RXUjBkU0RKam8xOHZZN29aVlNHQ1RXTGRLQk05ZVhraUJDV0VIaV9PbkVIRXFfYVlGQmZhNzJhVXBzY3k0V0IxWjRNYkd2NEJHZlVEMU9KVnN2dUNnWlJrc3NEQ0tTbGNkekpZM1V1SUVESW9JX09DUkhfcFNDZ0xsVFJrazFOejhBTlZNMg?oc=5)
 
@@ -417,22 +417,6 @@ Source: [Infosalus](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNenZyWVl
 2026-12-02
 
 Source: [The Guardian](https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlRVcmd6aTUtd2RhMlBCOU5OenRQYnZfM1B4ZThVWks0MjRGd2RTSGl1SzRxdGxDeGw4Q3BFZlpZQXE2Q05FUU1HWUlaTXRWS09QbFFIY3dpWUstb2tiSmVlcnFqUV9tZEdpQ1g0ZWtQVU9kTXZkdlJSYWUxWlhxb3d3X01sSUthRlZST3VRZGZJV1diQnVRQTM3cTRfOFlKTU9YbkRrVklQdDNfZUJrclg2aw?oc=5)
-
----
-
-### [L’incontinenza urinaria, ipertensione, fragilità ossea](https://news.google.com/rss/articles/CBMingFBVV95cUxQb2FRTG9VanZSWDY2czZ5NTY2NnNCeGp6NWJ4VTM5bVBZSHBwY2NRNkFQSllGLXkyWjZRd19IRDV0TTV0bE1NX2EtTW1VYkNkejR3SWZOZzFDakpjTG1TcW9fVDhJd1ZVSER5M0dZV0h6WjczNFNVZFluOTZGVnIxdkU2amJNLV9BYkwwYk1XVkFySW1pWG1lbGRyZ1FHdw?oc=5)
-
-2026-12-01
-
-Source: [Tv2000](https://news.google.com/rss/articles/CBMingFBVV95cUxQb2FRTG9VanZSWDY2czZ5NTY2NnNCeGp6NWJ4VTM5bVBZSHBwY2NRNkFQSllGLXkyWjZRd19IRDV0TTV0bE1NX2EtTW1VYkNkejR3SWZOZzFDakpjTG1TcW9fVDhJd1ZVSER5M0dZV0h6WjczNFNVZFluOTZGVnIxdkU2amJNLV9BYkwwYk1XVkFySW1pWG1lbGRyZ1FHdw?oc=5)
-
----
-
-### [Typ-2-Diabetes: Intensive Blutdrucksenkung ohne signifikanten kardiovaskulären Zusatznutzen - Biermann Medizin](https://news.google.com/rss/articles/CBMivAFBVV95cUxQajlSMHg5OVVscXI0aWlEQWdoUjVjZXVVQmVDWkRHaHBPYTlsYnRZcXE2SXhWTjdndDVTNXUwRVpIOElwQXZUX1diTGt5ODhFN2VLQWZmbVFZYTNaWlIxYVRRcXd0d21LLUNtRm50alI0S0kyRGJfNEpxRDlpOUhaRWlFM0NrS1ZXNDBpazU3c0c5MXp0Q0E2dFQ5SnNqNzlGUGFRZ2JYQ0hyN2tPQThuUTRfRll5MU9FMEc3Zg?oc=5)
-
-2026-12-01
-
-Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMivAFBVV95cUxQajlSMHg5OVVscXI0aWlEQWdoUjVjZXVVQmVDWkRHaHBPYTlsYnRZcXE2SXhWTjdndDVTNXUwRVpIOElwQXZUX1diTGt5ODhFN2VLQWZmbVFZYTNaWlIxYVRRcXd0d21LLUNtRm50alI0S0kyRGJfNEpxRDlpOUhaRWlFM0NrS1ZXNDBpazU3c0c5MXp0Q0E2dFQ5SnNqNzlGUGFRZ2JYQ0hyN2tPQThuUTRfRll5MU9FMEc3Zg?oc=5)
 
 ---
 

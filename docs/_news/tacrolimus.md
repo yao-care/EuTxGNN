@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tacrolimus. 2 predicted indications."
 permalink: /news/tacrolimus/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # Tacrolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Tacrolimus?">
-<strong>Tacrolimus</strong> currently has <strong>15 news articles</strong>, with 2 predicted indications.
+<strong>Tacrolimus</strong> currently has <strong>16 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Tacrolimus with the latest h
 <p><a href="{{ '/drugs/tacrolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Why does dandruff increase in winter?: Home remedies to avoid and scalp hygiene tips to control flakes and ... - Bhaskar English](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTlZ4V1NWUHdUSXZlcjJ5SHloOTZvZVF0ZTRvRDMwUElFUXVVd3lDY1VJWjBPS0tCNDA2X1o3aDhpcDVLNl9XRVdMMFZZM05BYk9nUHR1ODJGZGI3NkhFVm92ei1PQzZKY2ZCcDZ2bVB0Y0RiNDVQQWxoX0Y3WkFUMVM5U1oybEpaOXdzdmFBcmVYYkJsZ3NqMHJhZHo2V3Q0aEJvQW9mcXEzdnFHaXhkZXNfNko3azdaZkRYREhWY1bSAcYBQVVfeXFMTWgtSkxTcFR6TGUwNnRYUEFLcjN0NjNBLTJIM2w5WWdDcENSQ2xkU3FyZF9aSzFTZ3JIazVwTlU0VWlGTkRuNnN4VlljaTlfYTF5Q2ZfNHZoTlFmQTRBWnFicFBFWnpZSGItS2d1NU9KTHdHSEN4LVh3WGpVRzdsUDU2VlB2Smpza3R4al9qdERfNkY3aU5qQWdEZjllSk00R1lEYTd4NjN3bVVpb2FnWGtqSDNpNWl6RTZxZGQzVFdCUzhsenBn?oc=5)
+
+2026-12-27 <span class="news-indication-tag">dandruff</span>
+
+<span class="news-basis">Link: “dandruff” → predicted indication “seborrheic dermatitis” (L1)</span>
+
+Source: [Bhaskar English](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTlZ4V1NWUHdUSXZlcjJ5SHloOTZvZVF0ZTRvRDMwUElFUXVVd3lDY1VJWjBPS0tCNDA2X1o3aDhpcDVLNl9XRVdMMFZZM05BYk9nUHR1ODJGZGI3NkhFVm92ei1PQzZKY2ZCcDZ2bVB0Y0RiNDVQQWxoX0Y3WkFUMVM5U1oybEpaOXdzdmFBcmVYYkJsZ3NqMHJhZHo2V3Q0aEJvQW9mcXEzdnFHaXhkZXNfNko3azdaZkRYREhWY1bSAcYBQVVfeXFMTWgtSkxTcFR6TGUwNnRYUEFLcjN0NjNBLTJIM2w5WWdDcENSQ2xkU3FyZF9aSzFTZ3JIazVwTlU0VWlGTkRuNnN4VlljaTlfYTF5Q2ZfNHZoTlFmQTRBWnFicFBFWnpZSGItS2d1NU9KTHdHSEN4LVh3WGpVRzdsUDU2VlB2Smpza3R4al9qdERfNkY3aU5qQWdEZjllSk00R1lEYTd4NjN3bVVpb2FnWGtqSDNpNWl6RTZxZGQzVFdCUzhsenBn?oc=5)
+
+---
 
 ### [Reasons why you still have dandruff even though you shower regularly.](https://news.google.com/rss/articles/CBMic0FVX3lxTE1pWW4xUGg4ME1ieUZnbGU2R1FlMzVYd09PeVNOQUpGckxXQjFUY1RqS1kxY0tDckNENHFScDdQSzl2dU1GaE1FQW05SUFWQnVMYktlYk1oaXMxblpibXRfY0FFQ1V1Tkl2QjVWaktEMFZNaDQ?oc=5)
 

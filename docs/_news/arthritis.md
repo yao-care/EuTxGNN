@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "artritis (arthritis) News"
+title: "osteoarthritis (arthritis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about artritis (arthritis). 41 articles, 6 related drugs."
+description: "Health news about osteoarthritis (arthritis). 43 articles, 6 related drugs."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
-# artritis (arthritis) News
+# osteoarthritis (arthritis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about artritis (arthritis)?">
-<strong>artritis (arthritis)</strong> currently has <strong>41 news articles</strong> and 6 related drugs.
+<p class="key-answer" data-question="What news is there about osteoarthritis (arthritis)?">
+<strong>osteoarthritis (arthritis)</strong> currently has <strong>43 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “artritis” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “osteoarthritis” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “artritis” and lists 
 </ul>
 </div>
 
-## Related News (41)
+## Related News (43)
+
+### [Microbial and Immunological Signatures in Synovial Fluid: Next-Generation Sequencing Perspectives in Osteoarthritis](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU3o4eDVnZF9RWGQtSkt2MXRBeW00WFF3ZGJJdWpNVXBYUHhqWkJ2ZF84blZGY05JUGw0dkV2LWY2WGFjaWo3QjNMX2tKMEs4b3cxOHY2Uk9iRFpMZjlrZ1FaWmxwaFBpaExsUEx6SnFiX0JIUUdRZ0tQYzJuQk45N3JZMFhuUDhMT2dYX1VyeWxXa0xfeE9STnJQeWlHRWozZlgyN2ZvRVRsYWtVaHNoN1d2QVhvdncxYzlDclZWVWpoRmU5ZmRHLTRmbDJhNlE5cWlUdkE5ZmlhNHlCMTFRb04xck9ObWFF?oc=5)
+
+2026-12-30
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU3o4eDVnZF9RWGQtSkt2MXRBeW00WFF3ZGJJdWpNVXBYUHhqWkJ2ZF84blZGY05JUGw0dkV2LWY2WGFjaWo3QjNMX2tKMEs4b3cxOHY2Uk9iRFpMZjlrZ1FaWmxwaFBpaExsUEx6SnFiX0JIUUdRZ0tQYzJuQk45N3JZMFhuUDhMT2dYX1VyeWxXa0xfeE9STnJQeWlHRWozZlgyN2ZvRVRsYWtVaHNoN1d2QVhvdncxYzlDclZWVWpoRmU5ZmRHLTRmbDJhNlE5cWlUdkE5ZmlhNHlCMTFRb04xck9ObWFF?oc=5)
+
+---
 
 ### [Identifican factores predictivos de respuesta inadecuada al metotrexato en artritis reumatoide - IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOTEzcHJ0emRoYzBqUHA5b3dxa3RQUWFmd2VDRVJ0ZUd3LU9LeEFlUnE1Ui02NjNqMzRKMFhZaW5WWDZPeGFWZFlDcEdmRXRoaC12YzR1anB5bnFYZnVsaVBJdXpYeUZkZXg4V3Rkc3hnN3pwVEc0YlN1anpWMXF5YVZ1aTdqNG1MVGx1V0tDN0xLMlNfXzZXMHhMdkV2cmdzSFBwczNZbzBkUFN2dHl0ODdfRU9hT3dVc1BWSVIwNUN0aVXSAb4BQVVfeXFMTjFISjhXVmRNLTVIdEJiRE1WSTlVNXdmYVNTUHhzbF9tUWxNZElrZTU3aGxjR2VDOVRqWXJnSW0yVGdzVkUxekl1NnppUDd1a3pLb1paQjlHYXIyY0ZZV0JEek05NnpJeGlBVHdRUDY1UkFCc2Q2RmZ6Rk5ybWdnZjQ5aHpvbWd6NzRHNFNNeVpvd0hIOGlmcnZFZFlvVzhWR1FSYWVnX01kc01VYXNnZlFHWG5JSUFYS0ptT0tGdw?oc=5)
 
@@ -49,6 +57,14 @@ Source: [IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOTEzcH
 2026-12-28
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgJBVV95cUxQdXRQOHlFQnBabXJsMlA3QURzRTdVZEpPTWxOeGFjZHVhampGUDlXVmhUcHBrQWdkNmRJd1Y1cGkyS2RuT3h1WnhYWF8zdGhyQ0pFU3pwcWtyMDVFLWFrMll3M2RveVp1U21rWThzYngxWE90NnBfekt3U1JKSFM2bVJlMFF3TTNicnlDRzQtUW5RSGtnckN1T2RGOWQ1ZWxWSi0yaG9BRENjY3hYdUNkdEVJN01TclRFNnZKUTYtby1XU3dEYVV0dHpTeDF4bWUxOGQwR2lrT0VobEFSMWxnUkhRMG0tTTROdW9YbTNJckVKVy1KZk45dGlNQ2pwdXRqLXRwYWJ4dGVwNFpUcUFQUkxMcU9tZlZqU19yXy1HLXBxd3ZKcGd2X0ZGRXpQU043N3FldlVR?oc=5)
+
+---
+
+### [Continuous Local Antibiotic Perfusion for Mycobacterium abscessus Complex Patellar Osteomyelitis and Septic Arthritis: A Case Report](https://news.google.com/rss/articles/CBMi_wFBVV95cUxORTdSLTJsTHdwT3FOdDdSN0pCb3d1RlhKcV9QNWFDbTd6bFJ6N0RPejZ3dW5YUlllbldfZldWNGpNcFRjc1Y4bjlJQzFnUGVNdVlwTGtzVmQ4NmpvdHNMWDBNQ203bTQ3dkNlRm5vbmhOZFlsZjdKOHFqMnNXMEdERU9YNHVjcFN6V2xNUW00X1QyUmZtRjFwSUlGUHhJbk5qQ2ZwT0t1X1MxYXplZmhPNTdiSl9QMnNFVmlUOFEzUmFaM2tKU2dycnZYREFVRGF1dERBZHJLdzREZW1KaE5wMlpXNnh1VkRMNW02dzh6c0JRUHd1aEFmOUM1X2R2dTQ?oc=5)
+
+2026-12-26
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxORTdSLTJsTHdwT3FOdDdSN0pCb3d1RlhKcV9QNWFDbTd6bFJ6N0RPejZ3dW5YUlllbldfZldWNGpNcFRjc1Y4bjlJQzFnUGVNdVlwTGtzVmQ4NmpvdHNMWDBNQ203bTQ3dkNlRm5vbmhOZFlsZjdKOHFqMnNXMEdERU9YNHVjcFN6V2xNUW00X1QyUmZtRjFwSUlGUHhJbk5qQ2ZwT0t1X1MxYXplZmhPNTdiSl9QMnNFVmlUOFEzUmFaM2tKU2dycnZYREFVRGF1dERBZHJLdzREZW1KaE5wMlpXNnh1VkRMNW02dzh6c0JRUHd1aEFmOUM1X2R2dTQ?oc=5)
 
 ---
 

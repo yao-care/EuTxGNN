@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Ziconotide with the latest h
 
 ## Related News (50)
 
+### [The food industry needs its own tobacco moment | Letters - The Guardian](https://news.google.com/rss/articles/CBMimwFBVV95cUxQbks2SHBoeFVWdWlQOWRyNUxmeks0VGs2T1RicHhhbFJxanF6VWUzaVZBV0hVYTlFV3drcjdnem1jaExfOGZPRnpkRXpqa0tJZzNldURNamx3RzhyZDFCU2F6WHJndlZnZWV5cy1qM21oQTg2YkJoMEN4QUZWNzlrNVFhYTh4eXVIaEVPQ0t2UXFJNjQ2NzJxTGJKWQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMimwFBVV95cUxQbks2SHBoeFVWdWlQOWRyNUxmeks0VGs2T1RicHhhbFJxanF6VWUzaVZBV0hVYTlFV3drcjdnem1jaExfOGZPRnpkRXpqa0tJZzNldURNamx3RzhyZDFCU2F6WHJndlZnZWV5cy1qM21oQTg2YkJoMEN4QUZWNzlrNVFhYTh4eXVIaEVPQ0t2UXFJNjQ2NzJxTGJKWQ?oc=5)
+
+---
+
 ### [Adult obesity has risen in past decade - survey](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CZUtUNEY1WmpuODdPWi1IRmhHSVR0X3NScWZjdnZ5MnZLUGpkdm5LUjBTWWFFNE8wM0FPVnBiRFhvc3hqcEpmbFpsSHRiTWdFbDk5NEFldGVNWDg?oc=5)
 
 2026-12-30 <span class="news-indication-tag">obesity</span>
@@ -530,16 +540,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeFltV1
 <span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
 
 Source: [OC Academy](https://news.google.com/rss/articles/CBMiggFBVV95cUxNNVotV0twZkc4QW9YVHJnZV9oYndMS3R4WFUwbVFxcElsZThtLVB6eDdXcERhM2hGRU90RVNWZktkcFhoQ3NadVJ1VVFDbXQ5allBYXh3bVpWQmF0LWh4OUlyOTl5M0JvVC0wRHNUT0hwRDN6ZmRsaFBCYnNWUHZYU0lR?oc=5)
-
----
-
-### [FDA Approves Glemway, First Amylin/GLP-1 Combo for Obesity](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQy1Ecy1fSUlrbjJ4UXRubmZ1M1p1VEczTUFpLUduV0gxZW5yTWNzNTdJVUpEYWpUaHQ0bXdjZlJZZURVVllYVmZERU05aTJBdUtOcnZUWlJIUF9yYURvNk5kZUx1SG9EUzk0eW9JaWRuT2ZVakczV2U2ck9KZlBpTXZJdnBXTnBXX1hTNWlFdUFRVDA4d3VZVW4xcEFWOVNqY2o3NGZn?oc=5)
-
-2026-12-18 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQy1Ecy1fSUlrbjJ4UXRubmZ1M1p1VEczTUFpLUduV0gxZW5yTWNzNTdJVUpEYWpUaHQ0bXdjZlJZZURVVllYVmZERU05aTJBdUtOcnZUWlJIUF9yYURvNk5kZUx1SG9EUzk0eW9JaWRuT2ZVakczV2U2ck9KZlBpTXZJdnBXTnBXX1hTNWlFdUFRVDA4d3VZVW4xcEFWOVNqY2o3NGZn?oc=5)
 
 ---
 

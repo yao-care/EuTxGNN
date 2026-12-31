@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "sinusitis News"
+title: "sinus infection (sinusitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about sinusitis. 3 articles, 2 related drugs."
+description: "Health news about sinus infection (sinusitis). 8 articles, 2 related drugs."
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
-# sinusitis News
+# sinus infection (sinusitis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about sinusitis?">
-<strong>sinusitis</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about sinus infection (sinusitis)?">
+<strong>sinus infection (sinusitis)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “sinusitis” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “sinus infection” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,47 @@ This page brings together the latest health news about “sinusitis” and lists
 </ul>
 </div>
 
-## Related News (3)
+## Related News (8)
+
+### [Asa Tribe reveals terrifying eye surgery scare after sinus infection during South Africa tour - Sports Tiger](https://news.google.com/rss/articles/CBMiygFBVV95cUxPUFRHWUpRLWJOOXdUZnYwUl9wQy16ZGtZVEFWd1AtZkhSdFdvd2VlU0ZNT05HQWZVaklvMFp3dUxUb2UzZjFmdlpfdnplZDBuUjIyakswZkJ2bWdVV1AzQzhHY0hVSzJ5Ql9jRU1qRUlINXlnZ1VzZmxaRkV1OE5hQWZwdDZJR3AtRnRqRHFDZnBmeGh1bWlWVnB1cTJQN1dvLVFoSHpKOEEyRTlWWTlXdjRLU0dkNGJISE9CNy1YUXFtU2VyOEV2eVBR?oc=5)
+
+2026-12-31
+
+Source: [Sports Tiger](https://news.google.com/rss/articles/CBMiygFBVV95cUxPUFRHWUpRLWJOOXdUZnYwUl9wQy16ZGtZVEFWd1AtZkhSdFdvd2VlU0ZNT05HQWZVaklvMFp3dUxUb2UzZjFmdlpfdnplZDBuUjIyakswZkJ2bWdVV1AzQzhHY0hVSzJ5Ql9jRU1qRUlINXlnZ1VzZmxaRkV1OE5hQWZwdDZJR3AtRnRqRHFDZnBmeGh1bWlWVnB1cTJQN1dvLVFoSHpKOEEyRTlWWTlXdjRLU0dkNGJISE9CNy1YUXFtU2VyOEV2eVBR?oc=5)
+
+---
+
+### [Warning of drug shortage for catch-all bronchitis, pneumonia, & sinusitis remedy - The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+2026-12-29
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+---
+
+### [Orbital abscess due to complications of sinusitis.](https://news.google.com/rss/articles/CBMib0FVX3lxTFAyVEVOeGZBZERZdGdvMVdxNlNVYVZGTWdMbG4wNWVmeks4ZWp2QlN2cnJVOExsQWgteEJRY2hmb1ZlT2M4ZlYybnRKSUpuTi1GMEhTNS1pYmtudzc2UGNNb3k5Z1lYVmFDS19ZbmlOZw?oc=5)
+
+2026-12-29
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMib0FVX3lxTFAyVEVOeGZBZERZdGdvMVdxNlNVYVZGTWdMbG4wNWVmeks4ZWp2QlN2cnJVOExsQWgteEJRY2hmb1ZlT2M4ZlYybnRKSUpuTi1GMEhTNS1pYmtudzc2UGNNb3k5Z1lYVmFDS19ZbmlOZw?oc=5)
+
+---
+
+### [Endoscopic skull base surgery for invasive fungal sinusitis: A clinical case report](https://news.google.com/rss/articles/CBMiXEFVX3lxTE51ZEd0SldpdmQ2dFlBYUxWb0h5VUk5d0xBQ192RjR4Rlc5ZlExdmR1cm9CempHS1hGc0tDakQtcWp2MzFRZDFxSXk3ZGpsVXBBY3ZXYnhiTGpTdXJS?oc=5)
+
+2026-12-28
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE51ZEd0SldpdmQ2dFlBYUxWb0h5VUk5d0xBQ192RjR4Rlc5ZlExdmR1cm9CempHS1hGc0tDakQtcWp2MzFRZDFxSXk3ZGpsVXBBY3ZXYnhiTGpTdXJS?oc=5)
+
+---
+
+### [Long-Standing Chronic Cough in a Patient With Odontogenic Maxillary Sinusitis: A Case Report](https://news.google.com/rss/articles/CBMiygFBVV95cUxNM3UxR1o0S1o4cHFtcjNoVGlfTi01dVdMV01pTUk5MzZHMUNPWEg0bk03TjB0QVF4UURYNC1nYTRzOTliVHpGdzNmb0lacldtdllnelRpOVJJd19SLXRiM2Z2bTdBb0NKa0V2ZXI2MUFrR0VBVndRNjdZMFNCYlUyRE92SVVmeXFVazdGcXRxRnhZX2dNdTd3TmdITG1UcG9Iak1xd2x5N215SUF3cWFPcENTNnc5MEdVOHBXVnNLZFI5blQ4Z3N6YnJn?oc=5)
+
+2026-12-26
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiygFBVV95cUxNM3UxR1o0S1o4cHFtcjNoVGlfTi01dVdMV01pTUk5MzZHMUNPWEg0bk03TjB0QVF4UURYNC1nYTRzOTliVHpGdzNmb0lacldtdllnelRpOVJJd19SLXRiM2Z2bTdBb0NKa0V2ZXI2MUFrR0VBVndRNjdZMFNCYlUyRE92SVVmeXFVazdGcXRxRnhZX2dNdTd3TmdITG1UcG9Iak1xd2x5N215SUF3cWFPcENTNnc5MEdVOHBXVnNLZFI5blQ4Z3N6YnJn?oc=5)
+
+---
 
 ### [Doctors warn of the risk of antibiotic abuse when treating sinusitis](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmhfVUN1MnZfWjBJVkh1OEdiSDE1UktoN2VkT3YwUllvN2NXZkg2UndOUllsOUpPRjBpc3Zfbjl5Vm9kWUstWGwtM2Y2YzdjdDZHWkFoUXMwUkFULWFlV1BHdzBqcjdIRDdVeTFYVHNtQW82UVo4bVR2Z3pUbHI1aEp1UUoxOHF6TlNaVGRvVndYUmRJR0dtUmlRYlZLR21nSEc3cUJrWHVySmxLWUdwdmZGNTdXMkU?oc=5)
 

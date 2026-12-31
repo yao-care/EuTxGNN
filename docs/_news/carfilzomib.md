@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Carfilzomib. 5 predicted indications."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Carfilzomib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>46 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>47 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (47)
+
+### [Is Replimune (NASDAQ:REPL) Able to Keep Rising While Its First Approved Melanoma Medicine Reaches Patients?](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbG9ISkZHQnlCOUF5X0RUVWdxd0xPaDNJR3JuZGMxdlZiWGc3MUxZeTN3VUl2QV9xTkJIMlJYR0l1Rm1YcVZZcVA5c3FvTVlGNlZqZk1HblJuckZZY25CV2Q4SlFwRFJFWjQxVG1PM1V4d0NQMGhzZldXdHh0bmVSSm1CZ0NpSnV4Tmx5VUZteWJsbjVWdnQ0RndHalB0YmZxUDhaRmF4dUdNQXdXOF80eWRNYW1jamg2YUFHRUJXMTdPUjBvSmNLNGk5N2ZmaXRSbkFxVGZoT0l4dw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbG9ISkZHQnlCOUF5X0RUVWdxd0xPaDNJR3JuZGMxdlZiWGc3MUxZeTN3VUl2QV9xTkJIMlJYR0l1Rm1YcVZZcVA5c3FvTVlGNlZqZk1HblJuckZZY25CV2Q4SlFwRFJFWjQxVG1PM1V4d0NQMGhzZldXdHh0bmVSSm1CZ0NpSnV4Tmx5VUZteWJsbjVWdnQ0RndHalB0YmZxUDhaRmF4dUdNQXdXOF80eWRNYW1jamg2YUFHRUJXMTdPUjBvSmNLNGk5N2ZmaXRSbkFxVGZoT0l4dw?oc=5)
+
+---
 
 ### [Moderna-Merck Cancer Vaccine Shows Potential Beyond Melanoma, Bladder Cancer, Piper Sandler Says - Yahoo Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxOa3djcTdyRXBVb1lCUjR1T0ZvZjZCMXVmYThGdHl1b1ptUzY0WUFFMFJTUkw2d295UXVhd0RTd0Y1TDhLUF9xZVY5NFNhXy1qOURHalVyYjNXR0dQYmRvX2NrZzJEaEM5eG14QnJxeG9FNlgzM0MtMUs4VjdCLW5naUtfSVNXc0hOekEyYTFYNndtTnVCMVg2YndMdw?oc=5)
 
@@ -46,6 +56,16 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
 
 Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxOa3djcTdyRXBVb1lCUjR1T0ZvZjZCMXVmYThGdHl1b1ptUzY0WUFFMFJTUkw2d295UXVhd0RTd0Y1TDhLUF9xZVY5NFNhXy1qOURHalVyYjNXR0dQYmRvX2NrZzJEaEM5eG14QnJxeG9FNlgzM0MtMUs4VjdCLW5naUtfSVNXc0hOekEyYTFYNndtTnVCMVg2YndMdw?oc=5) · [Stocktwits](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYTlpbnIzaXRrblVMWGh3UHVDOXFGZkpHSWpWTEFSeUlmOXlkZUhvUHA3RkRaNFliOUNfXzJyU3dieFBYZTNtRGJhOGhfYTB3MGFsOVRXVUJSZWxwZWg5Rm9mSmVnM2kzakZXRWR4NHhEcGZzNV8xbUFtMzR0alRRT3JBQXczaXFsQWZZNFFVbDNpY3BHV09ULVhKMWJWRV9PdGxVSUh0aDZ5d2Y1QTB5dkF2MVdLUGtMRE5EY3NPWkxHQ2FHLUs3ZnlYeG9wUjh0VF9UTDRRYzVTc295RVRwazltLVRnT0hZb0tBT1R4cw?oc=5)
+
+---
+
+### [Una vacuna contra el melanoma y el osteosarcoma canino podría ayudar a las personas con cáncer - Diario Veterinario](https://news.google.com/rss/articles/CBMitwFBVV95cUxOVzFRbGZ6VDFQaS1heTNpX3Z2WV9HSWI5Y2g2X3VsQjdNbjFReTkxcWZvd1N1VHphNVZvSDZ0TzB3dHpkWksyeGcwLVoxbzRqMGYxVHVEeVZpOUVZeGlSZ0s3TkdqcThROG9EMkxYMS1VRGJpVG5vN0NQR2ItWjdsTTVVS2tvdDBwbXlnRlNOMUF6SV9PMTJuY21rLVFrNFl2RnpNYmpGZElIalRSSWE3c3BCVmpfR0E?oc=5)
+
+2026-12-28 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Diario Veterinario](https://news.google.com/rss/articles/CBMitwFBVV95cUxOVzFRbGZ6VDFQaS1heTNpX3Z2WV9HSWI5Y2g2X3VsQjdNbjFReTkxcWZvd1N1VHphNVZvSDZ0TzB3dHpkWksyeGcwLVoxbzRqMGYxVHVEeVZpOUVZeGlSZ0s3TkdqcThROG9EMkxYMS1VRGJpVG5vN0NQR2ItWjdsTTVVS2tvdDBwbXlnRlNOMUF6SV9PMTJuY21rLVFrNFl2RnpNYmpGZElIalRSSWE3c3BCVmpfR0E?oc=5)
 
 ---
 
@@ -486,16 +506,6 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRV9H
 <span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
 
 Source: [Tgcom24](https://news.google.com/rss/articles/CBMilwFBVV95cUxONnMyVG13QWNKMXVpektWdHNMVjZaa3h1d1VycGMtQ3BqSjVmU1hydjdJejgzeGVWOHYwM2ZlSG5TTnR1VzZVWWxxTVVESGVUZUk2eWlqYWNNeUpENHpxMzlrd1VPbzBtQ193dHl4eDdySjB0WGVxdmFPS3RETHhqcklSVGUyNVBwdzJ3T0VaU25xZmxfazdN0gFoQVVfeXFMUHp2ZUp1cVluY09NZVlyOXJfQ2lFT2pPR0luS2tMQ3E5MkdiUktUNFBxU002cmd3U2RnZWZCWkF6ZnlMU2ZVZm9JUVFkSHBWX0tOcXh4NXAyVm9RU0ZaMVViLTZWdnBTeU0?oc=5)
-
----
-
-### [Melanoma, una nuova molecola per frenare il tumore quando l’immunoterapia fallisce - la Repubblica](https://news.google.com/rss/articles/CBMinwFBVV95cUxOLUc0VE1nUUtkZUk1Y094LWRxdmFxT1JZSWNmQlZyaW56S1FDSVVJTktUVUgwNGdLektrU3dJOTRjWFcyamZDbm40WmR2eHNtU2NpZ2hOLUZrNnRXNHNCU29hUXlfS2h1VWFfSlZNZnh4UGJFbkI3REZNZXd1bHJFTS01Rm43VUVTSVNkeGpRTksxbnhJOXVqQV83Mi0wSVE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
-
-Source: [la Repubblica](https://news.google.com/rss/articles/CBMinwFBVV95cUxOLUc0VE1nUUtkZUk1Y094LWRxdmFxT1JZSWNmQlZyaW56S1FDSVVJTktUVUgwNGdLektrU3dJOTRjWFcyamZDbm40WmR2eHNtU2NpZ2hOLUZrNnRXNHNCU29hUXlfS2h1VWFfSlZNZnh4UGJFbkI3REZNZXd1bHJFTS01Rm43VUVTSVNkeGpRTksxbnhJOXVqQV83Mi0wSVE?oc=5)
 
 ---
 

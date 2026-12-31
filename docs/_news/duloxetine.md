@@ -44,6 +44,56 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 
 ## Related News (50)
 
+### ["Les symptômes se ressemblent, c'est ce qui est derrière qui va déclencher les choses" : cette psychologue explique la différence entre un burn-out et une dépression - TF1 Info](https://news.google.com/rss/articles/CBMiqgJBVV95cUxOUklXUUxTLWhQVE4xclBSVFpvYWZUMG1OcTcwSWphZTlFN2F1bkRkQ3NfTTU3ZGJfQjliU1JCWkhLS1dueTJHU3NZSTBHSnJZQ1pTdnRmeDdyUlRVSTg0RV8tWWhZcDQzR19IS0lFRTZsWWNYeURSd2VTU2VGcUhucWVLdmxIQklmbFN2WWx6ZWlQZXpldkMzYU1MaVVWcG1sQjJTQXhGTTZ3Nmk3dmdwNUd1eEIxRWFvS2pPeWd5MFhZdHpUWHI5aWdYQ2ZZa1lHVkE5amMzME5KZ3BSS2pOUG52cjNGeXpSSUdkcXVyaGlNa3BweTBoSGlBQTVhT0JkUS11RmxJMzNtSmJJSnd1Sk0tRXY3alN6SzZfcHFxZU1idk9OdkFGblJ3?oc=5)
+
+2026-12-31 <span class="news-indication-tag">dépression</span>
+
+<span class="news-basis">Link: “dépression” → original (approved) indication</span>
+
+Source: [TF1 Info](https://news.google.com/rss/articles/CBMiqgJBVV95cUxOUklXUUxTLWhQVE4xclBSVFpvYWZUMG1OcTcwSWphZTlFN2F1bkRkQ3NfTTU3ZGJfQjliU1JCWkhLS1dueTJHU3NZSTBHSnJZQ1pTdnRmeDdyUlRVSTg0RV8tWWhZcDQzR19IS0lFRTZsWWNYeURSd2VTU2VGcUhucWVLdmxIQklmbFN2WWx6ZWlQZXpldkMzYU1MaVVWcG1sQjJTQXhGTTZ3Nmk3dmdwNUd1eEIxRWFvS2pPeWd5MFhZdHpUWHI5aWdYQ2ZZa1lHVkE5amMzME5KZ3BSS2pOUG52cjNGeXpSSUdkcXVyaGlNa3BweTBoSGlBQTVhT0JkUS11RmxJMzNtSmJJSnd1Sk0tRXY3alN6SzZfcHFxZU1idk9OdkFGblJ3?oc=5)
+
+---
+
+### [Typ-2-Diabetes: Was bringt Low Carb zusätzlich zu Bewegung?](https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXEwSnBVUjBiVDRJaEoyamFyYnZjWWpyV19obGdYUkI1YzhoMmt0RjVPSzQySkJBOVR4VTdIT0tmcWpnd1pvSHBSLUpZZGhVTzlwNFRtaGNnTXRwcnQwYnA2MlpfbENacFRBRTFjaDh3RjlFNGFPLTRSNDFnQjdCVV9OOHA4dXFlTGhpNWZRTDFoaVFYNUZiNmdKbw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [food-monitor](https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXEwSnBVUjBiVDRJaEoyamFyYnZjWWpyV19obGdYUkI1YzhoMmt0RjVPSzQySkJBOVR4VTdIT0tmcWpnd1pvSHBSLUpZZGhVTzlwNFRtaGNnTXRwcnQwYnA2MlpfbENacFRBRTFjaDh3RjlFNGFPLTRSNDFnQjdCVV9OOHA4dXFlTGhpNWZRTDFoaVFYNUZiNmdKbw?oc=5)
+
+---
+
+### [Lee Ha-neul Advises Subscriber Approaching 34 to Take Depression Medication](https://news.google.com/rss/articles/CBMijgFBVV95cUxQY09IR2c1OHhxczhva0hjNDZyRnduVHhBVXEzOTNXdkl2WmtaMFV1c0FZTlY3dVRKT2Y5UU44NE41T21jYTNZTFUzd1dIcHFQc3l6V3Q0Y1BxZ3ZMOUdjNmg0RjlxTTJ4TVlGb01ZMnotWldnblN4WlIwZTA0QmI3R3o3TmJrUGVQRE1IVEJ3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxQY09IR2c1OHhxczhva0hjNDZyRnduVHhBVXEzOTNXdkl2WmtaMFV1c0FZTlY3dVRKT2Y5UU44NE41T21jYTNZTFUzd1dIcHFQc3l6V3Q0Y1BxZ3ZMOUdjNmg0RjlxTTJ4TVlGb01ZMnotWldnblN4WlIwZTA0QmI3R3o3TmJrUGVQRE1IVEJ3?oc=5)
+
+---
+
+### [Lee Ha-neul urges subscriber with depression to seek treatment and find small joys](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVczbEVEQ1VKOGpFRHJWaDhFazh0TkJ1aURHeVI1SllrR0hQbkN4TEFHRVE2UHdOZmg1VHBLS1B5ZWVseFhpV3VpRmRTV1hWSVk3VlNmMEZEYk9TLTdBZlAtUTlDRFVWYXZvdF9OeTJzal9TX1R3WUpWajJOMDVpUDZRRWROU1Az0gGcAUFVX3lxTE42NnFCZm5BTXdRR0ZWNS1xU2ttMVNzTjR2d0JDSkdFRVhkc3hMRUpxa0IyQmg4c0N5V3FPeVpHNTZfN2ZqUlhGTTAxS0V0VHNoV1c0WG5GUjZQdS1HTncyNXlnVkgycjhQRDRLVU02UndmQnQ4bjhnbHpQLV9OVVM1OGhqLTd4WG1qOVN6MkU0Ympydl9JNmUySnlBdA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVczbEVEQ1VKOGpFRHJWaDhFazh0TkJ1aURHeVI1SllrR0hQbkN4TEFHRVE2UHdOZmg1VHBLS1B5ZWVseFhpV3VpRmRTV1hWSVk3VlNmMEZEYk9TLTdBZlAtUTlDRFVWYXZvdF9OeTJzal9TX1R3WUpWajJOMDVpUDZRRWROU1Az0gGcAUFVX3lxTE42NnFCZm5BTXdRR0ZWNS1xU2ttMVNzTjR2d0JDSkdFRVhkc3hMRUpxa0IyQmg4c0N5V3FPeVpHNTZfN2ZqUlhGTTAxS0V0VHNoV1c0WG5GUjZQdS1HTncyNXlnVkgycjhQRDRLVU02UndmQnQ4bjhnbHpQLV9OVVM1OGhqLTd4WG1qOVN6MkU0Ympydl9JNmUySnlBdA?oc=5)
+
+---
+
+### [Los quesos curados pueden formar parte de una dieta saludable para el corazón - FEDELECHE F.G.](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOU2xIOU94U0EtQmsxc1NZVjRvR0R2UkVMTVZaVUtNVXBBWkthLUZVVW1fM3ktVFdEaHJEZ2tmUW5sbjJPQkJYSFY4RlpPT0REYzVsMV9sWC1VQ01IcUJ5NjllZmpnb3F6X084MVFTakxTOVJWelI3YThxVXZUX0FhZWpGb0JFQlJsY3BXa2ZIb0RTdnFjOF9UbEZWYjZIZXo1ZVdWX0tiTE5ILUJJSk9CVmNjTkpLUThGTVlQVGVnY1I4M295QldlY0hEQ0w1dk1YQVR3djM1TEw3QmN6cGVnUW5MTGF1X21VUkE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [FEDELECHE F.G.](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOU2xIOU94U0EtQmsxc1NZVjRvR0R2UkVMTVZaVUtNVXBBWkthLUZVVW1fM3ktVFdEaHJEZ2tmUW5sbjJPQkJYSFY4RlpPT0REYzVsMV9sWC1VQ01IcUJ5NjllZmpnb3F6X084MVFTakxTOVJWelI3YThxVXZUX0FhZWpGb0JFQlJsY3BXa2ZIb0RTdnFjOF9UbEZWYjZIZXo1ZVdWX0tiTE5ILUJJSk9CVmNjTkpLUThGTVlQVGVnY1I4M295QldlY0hEQ0w1dk1YQVR3djM1TEw3QmN6cGVnUW5MTGF1X21VUkE?oc=5)
+
+---
+
 ### [Aprobado en Europa orforgliprón, el primer oral GLP-1 no peptídico indicado para el control del peso y la diabetes](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR2pQY0RaZmFYMjJ3TTEydnZZNjFPMnRxWmtyVTZKSkZ5TjhvVEl1MFN0dmZROHAtMkFoUTlIR0JNYkJNREVNNS1UMUFmNVZNNXd0STdwd2luNldhNnUydGNpanlqazNKaTQtTU1ZWExsR3dvMk9IVGtIU2d3ZVJFb1lLVE4xeGNhdEZYS2RCRDlfTlRBT2tsc1JLWEdBWWtKbFlhOXdLTzlBMWFfRDkySVd6QmU3RFFDZWxCOG8zYzcxd0hUdUpaNWMxVDhDalQ0WkZGeUlB?oc=5)
 
 2026-12-29 <span class="news-indication-tag">diabetes</span>
@@ -491,56 +541,6 @@ Source: [Good News Network](https://news.google.com/rss/articles/CBMijwFBVV95cUx
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [Mondosanità](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQnRmTkt4TVROYVNyYXF2SEZ4S1RnTEdZMzRzbE1NZUU3anlTeW5hdnZ1cjZEZGRzVnhRQXA4T0lpWElPRWNhaU4xUmgxalM5Q1ZMc1FtWWtNMGhOSWt1TzJaV3FXTDJWSkRwYVFwTjdteEtLV2JsM1ZGQzFMTTlSRjNRcFlWTHRoNjJiMkZqc2FUdDUwMU5LNDdjdFoyWE84bENoMGo2QmdlS0hVa0o3SWhZUGpnWVd4LTc1UWlZWk12UlpSRkYxZ19fLXVhbDV4SEc0d3pCdTZnQ2I3ZVhsMnAxV1hYaW8?oc=5)
-
----
-
-### [Fegato grasso, se il girovita cambia e gli esami no: cosa raccontano i due numeri sul rischio per cuore e diabete](https://news.google.com/rss/articles/CBMigAJBVV95cUxOMklNVEMyZXFuTFkwUXozcXd0Z0JZb1NLeTBjX3U2bDRUQnlvVmp2U1ZFZUxKTW9sc2xkQzUyOG1FWGdjb25QNVlTY25CLWwxN3BudV9odzlKell2VWd4Y2s2RlppX1JVdENjeUNTa0x4S2pRaE80NkFScU5NLU9scGczWGRFU2FSX0pUWnRXTDVMeXQ5UlZuZ2U2R2VuTVU1YU04NE8tZVZXallYcENBWGE1RTY3RG1qcG5jbFFSVWlHUXUxX3MwcGVEU2ViWkVaOURUMFFnX1hOdFMwdUZKMlJIRjlJcVdGWDJfMFRlN0x2R2tKbnhfYnBCNllyY1Yy?oc=5)
-
-2026-12-20 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [Mondosanità](https://news.google.com/rss/articles/CBMigAJBVV95cUxOMklNVEMyZXFuTFkwUXozcXd0Z0JZb1NLeTBjX3U2bDRUQnlvVmp2U1ZFZUxKTW9sc2xkQzUyOG1FWGdjb25QNVlTY25CLWwxN3BudV9odzlKell2VWd4Y2s2RlppX1JVdENjeUNTa0x4S2pRaE80NkFScU5NLU9scGczWGRFU2FSX0pUWnRXTDVMeXQ5UlZuZ2U2R2VuTVU1YU04NE8tZVZXallYcENBWGE1RTY3RG1qcG5jbFFSVWlHUXUxX3MwcGVEU2ViWkVaOURUMFFnX1hOdFMwdUZKMlJIRjlJcVdGWDJfMFRlN0x2R2tKbnhfYnBCNllyY1Yy?oc=5)
-
----
-
-### [Diabete e fondo oculare, la fotografia ad ampissimo campo (che di solito non si fa) rivela prima la sofferenza delle arterie](https://news.google.com/rss/articles/CBMijgJBVV95cUxNaVhXLTVNUkl3Q3V1UUFMNUxfamdGNXFxdmpBQzg5X3RJS0Z0YTg1Y3FUUlhBY1BwUTdnV1kyZkpZaEdDWlNJWV9MZTBTNi1tSFI2WE1GdTFkZXRXMHdBTjBTblh3WkM0TXRrdHZFeW41WUJrU3pnOUoyTUNacXYzcF9hYVFVSGc5X1o3WFdkamJBcHl3alVDRE01Tks4M250NGxJaFprWWdDeWVDbDRYdWJhT2wxQWtnZWlvMVd3dWttS3Q5WmZVYjc0NkZKQWdFMmJ5cC1YSHJPMV9oOUtGQ3A5b2EtVzlfUFE5aHVOZjM5YjNlMGc1RWZyN01UdWtJRjdCMGQteXAtWUh0WEE?oc=5)
-
-2026-12-20 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [Mondosanità](https://news.google.com/rss/articles/CBMijgJBVV95cUxNaVhXLTVNUkl3Q3V1UUFMNUxfamdGNXFxdmpBQzg5X3RJS0Z0YTg1Y3FUUlhBY1BwUTdnV1kyZkpZaEdDWlNJWV9MZTBTNi1tSFI2WE1GdTFkZXRXMHdBTjBTblh3WkM0TXRrdHZFeW41WUJrU3pnOUoyTUNacXYzcF9hYVFVSGc5X1o3WFdkamJBcHl3alVDRE01Tks4M250NGxJaFprWWdDeWVDbDRYdWJhT2wxQWtnZWlvMVd3dWttS3Q5WmZVYjc0NkZKQWdFMmJ5cC1YSHJPMV9oOUtGQ3A5b2EtVzlfUFE5aHVOZjM5YjNlMGc1RWZyN01UdWtJRjdCMGQteXAtWUh0WEE?oc=5)
-
----
-
-### [Experts warn of blood sugar’s hidden toll on the brain - Punch Newspapers](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qWkgxMEE0VFE3cTN2MEFjcWtVTEpYTTlldmo3YkRjdnVINlhjZzVLZEkxblNhQUFZdG4yMVRRUXpwdWxuWWhBZFp4cFdKU1hSdUxzVFZyVk1SdUFGU1RjYjR3cjY0Mm9jaE5SblBOY3dCbzFtYWR2ZG9lV1NpWEk?oc=5)
-
-2026-12-20 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Punch Newspapers](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qWkgxMEE0VFE3cTN2MEFjcWtVTEpYTTlldmo3YkRjdnVINlhjZzVLZEkxblNhQUFZdG4yMVRRUXpwdWxuWWhBZFp4cFdKU1hSdUxzVFZyVk1SdUFGU1RjYjR3cjY0Mm9jaE5SblBOY3dCbzFtYWR2ZG9lV1NpWEk?oc=5)
-
----
-
-### [Pescado, pollo o carne roja: qué revela la ciencia sobre su vínculo con la salud mental](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeG5IamhpaTExZklobkZualE5ODZFdEhGbVNZdzlPMnoyUEVhTi01YWxYSjd4Z3dMVkFsYWxwSDVkVG4wWlQ1N1RYT3hxRy1BNVRqWkpFbEVQRVQtZHUzWnA4NUpBTXVrRXpPVTg4NmpXWkRIQy0xclNyZlBFVjZOdVpoMjBQM1NvTG9feUwzY1llQTZfZW8xYkYtZFdQS0FFM2RBWHZ1azZnNkwwbTBwdzFwOTBlb3d1ZUdiRTFQV042eVZCWms4N3pEVEVOeWNn0gHrAUFVX3lxTE1RUkwyTEZpY25ySlQ5RDF3bHNjcVFXYUNNMUhTcGxWMV9qTGNjcHMxRUc0eHdZd01SOFpVWlkycVo1eHJCUHRYNENuVkhqNEsxVTM1amJlZE9uX2M0MWJNNDlGUW0xVUlhWnNJdEQ0bUo4TlJjQ05jOVJaM09QRE9PbHhkT2RLdWRTU2VKeWlwNmpZSkdKUVlIN0lSakNCZ0doRXRlSEtXTFdlZ1VvNzRsMVFXc2JiOVIwMDJCdWZZSEZXQmt0enhoTnRIbkx2TF91MHJoMnBRVlEwYWNYOXg5MVQtMVJock1XOTg?oc=5)
-
-2026-12-19 <span class="news-indication-tag">depresión</span>
-
-<span class="news-basis">Link: “depresión” → original (approved) indication</span>
-
-Source: [Infobae](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeG5IamhpaTExZklobkZualE5ODZFdEhGbVNZdzlPMnoyUEVhTi01YWxYSjd4Z3dMVkFsYWxwSDVkVG4wWlQ1N1RYT3hxRy1BNVRqWkpFbEVQRVQtZHUzWnA4NUpBTXVrRXpPVTg4NmpXWkRIQy0xclNyZlBFVjZOdVpoMjBQM1NvTG9feUwzY1llQTZfZW8xYkYtZFdQS0FFM2RBWHZ1azZnNkwwbTBwdzFwOTBlb3d1ZUdiRTFQV042eVZCWms4N3pEVEVOeWNn0gHrAUFVX3lxTE1RUkwyTEZpY25ySlQ5RDF3bHNjcVFXYUNNMUhTcGxWMV9qTGNjcHMxRUc0eHdZd01SOFpVWlkycVo1eHJCUHRYNENuVkhqNEsxVTM1amJlZE9uX2M0MWJNNDlGUW0xVUlhWnNJdEQ0bUo4TlJjQ05jOVJaM09QRE9PbHhkT2RLdWRTU2VKeWlwNmpZSkdKUVlIN0lSakNCZ0doRXRlSEtXTFdlZ1VvNzRsMVFXc2JiOVIwMDJCdWZZSEZXQmt0enhoTnRIbkx2TF91MHJoMnBRVlEwYWNYOXg5MVQtMVJock1XOTg?oc=5)
-
----
-
-### ['Severe agoraphobia left me unable to open my front door - now I run my own business’ - Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">agoraphobia</span>
-
-<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
-
-Source: [Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
 
 ---
 

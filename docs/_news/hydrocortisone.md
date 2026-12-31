@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Hydrocortisone?">
-<strong>Hydrocortisone</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
+<strong>Hydrocortisone</strong> currently has <strong>14 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Hydrocortisone with the late
 <p><a href="{{ '/drugs/hydrocortisone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
 
 ### [Substantial Hair Regrowth in Severe Alopecia Areata With Siddha Medicine: A Case Report on Integrative Dermatology](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPemtRX213LWh4Ny10SktvTloyaWdIOXd1SXB5WUlmYUxvOFF5T1IyclBqTXV1UndDNjExQ05jVW5VX2NCRUo3M2U1Mzh2aXVDVXZsQ1ZWRWpudUN6WW5rS1pGSjk5TFMxYmhKTmphTEFmb1JLTjFiMnFYdG9RTWJwYmd2Z1RnTTUxMS1kRHJUeHdERDZJcFpsdGlRMHFSeXF4NFhHdElhUmIzMHRQUTFZRm9HZS1MMVZHN3JmaFNuRVZvV2hhdEhUT2hIMkxxVElTSndQZDB2WXNub0lfZENTV3l5LW5fQ1U?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Hydrocortisone with the late
 <span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPemtRX213LWh4Ny10SktvTloyaWdIOXd1SXB5WUlmYUxvOFF5T1IyclBqTXV1UndDNjExQ05jVW5VX2NCRUo3M2U1Mzh2aXVDVXZsQ1ZWRWpudUN6WW5rS1pGSjk5TFMxYmhKTmphTEFmb1JLTjFiMnFYdG9RTWJwYmd2Z1RnTTUxMS1kRHJUeHdERDZJcFpsdGlRMHFSeXF4NFhHdElhUmIzMHRQUTFZRm9HZS1MMVZHN3JmaFNuRVZvV2hhdEhUT2hIMkxxVElTSndQZDB2WXNub0lfZENTV3l5LW5fQ1U?oc=5)
+
+---
+
+### [Alopecia areata, quando il primo farmaco non basta: che cosa accade cambiando terapia](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc2dRU1YyemVHbHh1aDlaM0VQVGhKXzBJbU90d2pPREVvZmtTc2E1QmtETUxBREZBdXQzX01ReWd5blhxYzJNSDdjc3pacVZSWG9kcHBkN2lmbWpfTjBodHdrQXBWWUtnc1Q3QlY1UUtfMGdFSWVwWDRDV3N6M2syLTQ4QTFVOXpCWE4xSkhFN1ZZdkZoaWxuSUZIbXBJNE9nMkdZSU00MXpRa3BIQ3RrZWUwZm9SSmFjNUlsbnFSSWVRY0I4NHItc201cHc4a3VsU2lSV3NxTTJ4eFk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc2dRU1YyemVHbHh1aDlaM0VQVGhKXzBJbU90d2pPREVvZmtTc2E1QmtETUxBREZBdXQzX01ReWd5blhxYzJNSDdjc3pacVZSWG9kcHBkN2lmbWpfTjBodHdrQXBWWUtnc1Q3QlY1UUtfMGdFSWVwWDRDV3N6M2syLTQ4QTFVOXpCWE4xSkhFN1ZZdkZoaWxuSUZIbXBJNE9nMkdZSU00MXpRa3BIQ3RrZWUwZm9SSmFjNUlsbnFSSWVRY0I4NHItc201cHc4a3VsU2lSV3NxTTJ4eFk?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "dandruff (seborrheic dermatitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about dandruff (seborrheic dermatitis). 14 articles, 1 related drugs."
+description: "Health news about dandruff (seborrheic dermatitis). 15 articles, 1 related drugs."
 permalink: /news/seborrheic-dermatitis/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # dandruff (seborrheic dermatitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about dandruff (seborrheic dermatitis)?">
-<strong>dandruff (seborrheic dermatitis)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>dandruff (seborrheic dermatitis)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “dandruff” and lists 
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Why does dandruff increase in winter?: Home remedies to avoid and scalp hygiene tips to control flakes and ... - Bhaskar English](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTlZ4V1NWUHdUSXZlcjJ5SHloOTZvZVF0ZTRvRDMwUElFUXVVd3lDY1VJWjBPS0tCNDA2X1o3aDhpcDVLNl9XRVdMMFZZM05BYk9nUHR1ODJGZGI3NkhFVm92ei1PQzZKY2ZCcDZ2bVB0Y0RiNDVQQWxoX0Y3WkFUMVM5U1oybEpaOXdzdmFBcmVYYkJsZ3NqMHJhZHo2V3Q0aEJvQW9mcXEzdnFHaXhkZXNfNko3azdaZkRYREhWY1bSAcYBQVVfeXFMTWgtSkxTcFR6TGUwNnRYUEFLcjN0NjNBLTJIM2w5WWdDcENSQ2xkU3FyZF9aSzFTZ3JIazVwTlU0VWlGTkRuNnN4VlljaTlfYTF5Q2ZfNHZoTlFmQTRBWnFicFBFWnpZSGItS2d1NU9KTHdHSEN4LVh3WGpVRzdsUDU2VlB2Smpza3R4al9qdERfNkY3aU5qQWdEZjllSk00R1lEYTd4NjN3bVVpb2FnWGtqSDNpNWl6RTZxZGQzVFdCUzhsenBn?oc=5)
+
+2026-12-27
+
+Source: [Bhaskar English](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTlZ4V1NWUHdUSXZlcjJ5SHloOTZvZVF0ZTRvRDMwUElFUXVVd3lDY1VJWjBPS0tCNDA2X1o3aDhpcDVLNl9XRVdMMFZZM05BYk9nUHR1ODJGZGI3NkhFVm92ei1PQzZKY2ZCcDZ2bVB0Y0RiNDVQQWxoX0Y3WkFUMVM5U1oybEpaOXdzdmFBcmVYYkJsZ3NqMHJhZHo2V3Q0aEJvQW9mcXEzdnFHaXhkZXNfNko3azdaZkRYREhWY1bSAcYBQVVfeXFMTWgtSkxTcFR6TGUwNnRYUEFLcjN0NjNBLTJIM2w5WWdDcENSQ2xkU3FyZF9aSzFTZ3JIazVwTlU0VWlGTkRuNnN4VlljaTlfYTF5Q2ZfNHZoTlFmQTRBWnFicFBFWnpZSGItS2d1NU9KTHdHSEN4LVh3WGpVRzdsUDU2VlB2Smpza3R4al9qdERfNkY3aU5qQWdEZjllSk00R1lEYTd4NjN3bVVpb2FnWGtqSDNpNWl6RTZxZGQzVFdCUzhsenBn?oc=5)
+
+---
 
 ### [Reasons why you still have dandruff even though you shower regularly.](https://news.google.com/rss/articles/CBMic0FVX3lxTE1pWW4xUGg4ME1ieUZnbGU2R1FlMzVYd09PeVNOQUpGckxXQjFUY1RqS1kxY0tDckNENHFScDdQSzl2dU1GaE1FQW05SUFWQnVMYktlYk1oaXMxblpibXRfY0FFQ1V1Tkl2QjVWaktEMFZNaDQ?oc=5)
 

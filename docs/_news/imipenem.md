@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Imipenem. 9 predicted indications."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Imipenem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Imipenem?">
-<strong>Imipenem</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
+<strong>Imipenem</strong> currently has <strong>33 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ This page combines the AI-predicted indications for Imipenem with the latest hea
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (33)
+
+### [Asa Tribe reveals terrifying eye surgery scare after sinus infection during South Africa tour - Sports Tiger](https://news.google.com/rss/articles/CBMiygFBVV95cUxPUFRHWUpRLWJOOXdUZnYwUl9wQy16ZGtZVEFWd1AtZkhSdFdvd2VlU0ZNT05HQWZVaklvMFp3dUxUb2UzZjFmdlpfdnplZDBuUjIyakswZkJ2bWdVV1AzQzhHY0hVSzJ5Ql9jRU1qRUlINXlnZ1VzZmxaRkV1OE5hQWZwdDZJR3AtRnRqRHFDZnBmeGh1bWlWVnB1cTJQN1dvLVFoSHpKOEEyRTlWWTlXdjRLU0dkNGJISE9CNy1YUXFtU2VyOEV2eVBR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">sinus infection</span>
+
+<span class="news-basis">Link: “sinus infection” → predicted indication “sinusitis” (L5)</span>
+
+Source: [Sports Tiger](https://news.google.com/rss/articles/CBMiygFBVV95cUxPUFRHWUpRLWJOOXdUZnYwUl9wQy16ZGtZVEFWd1AtZkhSdFdvd2VlU0ZNT05HQWZVaklvMFp3dUxUb2UzZjFmdlpfdnplZDBuUjIyakswZkJ2bWdVV1AzQzhHY0hVSzJ5Ql9jRU1qRUlINXlnZ1VzZmxaRkV1OE5hQWZwdDZJR3AtRnRqRHFDZnBmeGh1bWlWVnB1cTJQN1dvLVFoSHpKOEEyRTlWWTlXdjRLU0dkNGJISE9CNy1YUXFtU2VyOEV2eVBR?oc=5)
+
+---
+
+### [Warning of drug shortage for catch-all bronchitis, pneumonia, & sinusitis remedy - The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">bronchitis</span> <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+---
+
+### [Orbital abscess due to complications of sinusitis.](https://news.google.com/rss/articles/CBMib0FVX3lxTFAyVEVOeGZBZERZdGdvMVdxNlNVYVZGTWdMbG4wNWVmeks4ZWp2QlN2cnJVOExsQWgteEJRY2hmb1ZlT2M4ZlYybnRKSUpuTi1GMEhTNS1pYmtudzc2UGNNb3k5Z1lYVmFDS19ZbmlOZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMib0FVX3lxTFAyVEVOeGZBZERZdGdvMVdxNlNVYVZGTWdMbG4wNWVmeks4ZWp2QlN2cnJVOExsQWgteEJRY2hmb1ZlT2M4ZlYybnRKSUpuTi1GMEhTNS1pYmtudzc2UGNNb3k5Z1lYVmFDS19ZbmlOZw?oc=5)
+
+---
+
+### [Endoscopic skull base surgery for invasive fungal sinusitis: A clinical case report](https://news.google.com/rss/articles/CBMiXEFVX3lxTE51ZEd0SldpdmQ2dFlBYUxWb0h5VUk5d0xBQ192RjR4Rlc5ZlExdmR1cm9CempHS1hGc0tDakQtcWp2MzFRZDFxSXk3ZGpsVXBBY3ZXYnhiTGpTdXJS?oc=5)
+
+2026-12-28 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE51ZEd0SldpdmQ2dFlBYUxWb0h5VUk5d0xBQ192RjR4Rlc5ZlExdmR1cm9CempHS1hGc0tDakQtcWp2MzFRZDFxSXk3ZGpsVXBBY3ZXYnhiTGpTdXJS?oc=5)
+
+---
 
 ### [Five crore children to get typhoid vaccine - New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxQLXQzM1dpaDVhWFNqUmVSeXBJMGVlYmlhQXBKaHNJbDNuekNPZzdSMkFqT0c3Q2QyOFQ1YVd0c3Jia1hKYnB6ZE95aldlMWktZllFMk5sckVMekhCdXZjbEU4X3MtTUV4X0VIOWN4a1QxZ0Y3Q1RMZFlTQk91ejRwM0RHV2J2YUZ1RmpqZ095Q1QzNnc?oc=5)
 
@@ -60,6 +100,16 @@ Source: [New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxQLXQzM1
 <span class="news-basis">Link: “enteric fever” → predicted indication “typhoid fever” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNXlnbGZMbWNfMnZIVXYyTi1fTEpKZHRYWjU5U1d4aENMeWNycEY2VlY0U1hKNzZsMzZ6OE9hNFY3cXBWTVNjaXNvbHhrQUJkSjFLV2d4UlU2OEZjSnlTUy1zNlVZeFh0bEhiMDBuZTU5X2QxX3B2R1poNWhTUWZ1YzhJcmFta2l2RFYwVmpjZFJSTzJmMmY0RW5Tb0h6SkNCUG0xc0NwdzZfV2YzbzlWc3AtTmFlZ2tDa2ZMdUsySjdWQUNvelBlbW5QS2t3OVBjUVE?oc=5)
+
+---
+
+### [Long-Standing Chronic Cough in a Patient With Odontogenic Maxillary Sinusitis: A Case Report](https://news.google.com/rss/articles/CBMiygFBVV95cUxNM3UxR1o0S1o4cHFtcjNoVGlfTi01dVdMV01pTUk5MzZHMUNPWEg0bk03TjB0QVF4UURYNC1nYTRzOTliVHpGdzNmb0lacldtdllnelRpOVJJd19SLXRiM2Z2bTdBb0NKa0V2ZXI2MUFrR0VBVndRNjdZMFNCYlUyRE92SVVmeXFVazdGcXRxRnhZX2dNdTd3TmdITG1UcG9Iak1xd2x5N215SUF3cWFPcENTNnc5MEdVOHBXVnNLZFI5blQ4Z3N6YnJn?oc=5)
+
+2026-12-26 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiygFBVV95cUxNM3UxR1o0S1o4cHFtcjNoVGlfTi01dVdMV01pTUk5MzZHMUNPWEg0bk03TjB0QVF4UURYNC1nYTRzOTliVHpGdzNmb0lacldtdllnelRpOVJJd19SLXRiM2Z2bTdBb0NKa0V2ZXI2MUFrR0VBVndRNjdZMFNCYlUyRE92SVVmeXFVazdGcXRxRnhZX2dNdTd3TmdITG1UcG9Iak1xd2x5N215SUF3cWFPcENTNnc5MEdVOHBXVnNLZFI5blQ4Z3N6YnJn?oc=5)
 
 ---
 

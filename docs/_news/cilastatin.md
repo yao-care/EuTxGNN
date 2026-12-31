@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cilastatin. 9 predicted indications."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Cilastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Cilastatin?">
-<strong>Cilastatin</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
+<strong>Cilastatin</strong> currently has <strong>23 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (23)
+
+### [Asa Tribe reveals terrifying eye surgery scare after sinus infection during South Africa tour - Sports Tiger](https://news.google.com/rss/articles/CBMiygFBVV95cUxPUFRHWUpRLWJOOXdUZnYwUl9wQy16ZGtZVEFWd1AtZkhSdFdvd2VlU0ZNT05HQWZVaklvMFp3dUxUb2UzZjFmdlpfdnplZDBuUjIyakswZkJ2bWdVV1AzQzhHY0hVSzJ5Ql9jRU1qRUlINXlnZ1VzZmxaRkV1OE5hQWZwdDZJR3AtRnRqRHFDZnBmeGh1bWlWVnB1cTJQN1dvLVFoSHpKOEEyRTlWWTlXdjRLU0dkNGJISE9CNy1YUXFtU2VyOEV2eVBR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">sinus infection</span>
+
+<span class="news-basis">Link: “sinus infection” → predicted indication “sinusitis” (L5)</span>
+
+Source: [Sports Tiger](https://news.google.com/rss/articles/CBMiygFBVV95cUxPUFRHWUpRLWJOOXdUZnYwUl9wQy16ZGtZVEFWd1AtZkhSdFdvd2VlU0ZNT05HQWZVaklvMFp3dUxUb2UzZjFmdlpfdnplZDBuUjIyakswZkJ2bWdVV1AzQzhHY0hVSzJ5Ql9jRU1qRUlINXlnZ1VzZmxaRkV1OE5hQWZwdDZJR3AtRnRqRHFDZnBmeGh1bWlWVnB1cTJQN1dvLVFoSHpKOEEyRTlWWTlXdjRLU0dkNGJISE9CNy1YUXFtU2VyOEV2eVBR?oc=5)
+
+---
+
+### [Warning of drug shortage for catch-all bronchitis, pneumonia, & sinusitis remedy - The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">bronchitis</span> <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5); “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+---
+
+### [Orbital abscess due to complications of sinusitis.](https://news.google.com/rss/articles/CBMib0FVX3lxTFAyVEVOeGZBZERZdGdvMVdxNlNVYVZGTWdMbG4wNWVmeks4ZWp2QlN2cnJVOExsQWgteEJRY2hmb1ZlT2M4ZlYybnRKSUpuTi1GMEhTNS1pYmtudzc2UGNNb3k5Z1lYVmFDS19ZbmlOZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMib0FVX3lxTFAyVEVOeGZBZERZdGdvMVdxNlNVYVZGTWdMbG4wNWVmeks4ZWp2QlN2cnJVOExsQWgteEJRY2hmb1ZlT2M4ZlYybnRKSUpuTi1GMEhTNS1pYmtudzc2UGNNb3k5Z1lYVmFDS19ZbmlOZw?oc=5)
+
+---
+
+### [Endoscopic skull base surgery for invasive fungal sinusitis: A clinical case report](https://news.google.com/rss/articles/CBMiXEFVX3lxTE51ZEd0SldpdmQ2dFlBYUxWb0h5VUk5d0xBQ192RjR4Rlc5ZlExdmR1cm9CempHS1hGc0tDakQtcWp2MzFRZDFxSXk3ZGpsVXBBY3ZXYnhiTGpTdXJS?oc=5)
+
+2026-12-28 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE51ZEd0SldpdmQ2dFlBYUxWb0h5VUk5d0xBQ192RjR4Rlc5ZlExdmR1cm9CempHS1hGc0tDakQtcWp2MzFRZDFxSXk3ZGpsVXBBY3ZXYnhiTGpTdXJS?oc=5)
+
+---
+
+### [Long-Standing Chronic Cough in a Patient With Odontogenic Maxillary Sinusitis: A Case Report](https://news.google.com/rss/articles/CBMiygFBVV95cUxNM3UxR1o0S1o4cHFtcjNoVGlfTi01dVdMV01pTUk5MzZHMUNPWEg0bk03TjB0QVF4UURYNC1nYTRzOTliVHpGdzNmb0lacldtdllnelRpOVJJd19SLXRiM2Z2bTdBb0NKa0V2ZXI2MUFrR0VBVndRNjdZMFNCYlUyRE92SVVmeXFVazdGcXRxRnhZX2dNdTd3TmdITG1UcG9Iak1xd2x5N215SUF3cWFPcENTNnc5MEdVOHBXVnNLZFI5blQ4Z3N6YnJn?oc=5)
+
+2026-12-26 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiygFBVV95cUxNM3UxR1o0S1o4cHFtcjNoVGlfTi01dVdMV01pTUk5MzZHMUNPWEg0bk03TjB0QVF4UURYNC1nYTRzOTliVHpGdzNmb0lacldtdllnelRpOVJJd19SLXRiM2Z2bTdBb0NKa0V2ZXI2MUFrR0VBVndRNjdZMFNCYlUyRE92SVVmeXFVazdGcXRxRnhZX2dNdTd3TmdITG1UcG9Iak1xd2x5N215SUF3cWFPcENTNnc5MEdVOHBXVnNLZFI5blQ4Z3N6YnJn?oc=5)
+
+---
 
 ### [Meet baby Caleb. His parents were told he would not survive before they even met him—now they just want to watch a film together in matching Christmas pyjamas ❤️‍🩹
 

@@ -3,9 +3,9 @@ layout: default
 title: "stomach ulcer (peptic ulcer disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about stomach ulcer (peptic ulcer disease). 4 articles, 2 related drugs."
+description: "Health news about stomach ulcer (peptic ulcer disease). 5 articles, 2 related drugs."
 permalink: /news/peptic-ulcer-disease/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-31
 ---
 
 # stomach ulcer (peptic ulcer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about stomach ulcer (peptic ulcer disease)?">
-<strong>stomach ulcer (peptic ulcer disease)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
+<strong>stomach ulcer (peptic ulcer disease)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “stomach ulcer” and l
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Female inmate with ruptured stomach ulcer at jail, Adamsville AL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmFjcFNyUWxNa21lVVYwZFE4NlBBbU5rVF9uLThFakhubFRhbmxjdUpzN3Q0eGlCNDA4VTBQOG9qTDEyY3JaZVdQTjBDSFFFUXZjSWlLWE9XWTVsWWVfbFR6dlIybUl2ZWZzRnFadW1sOUV4d1FzUzNiRnJTVzRYUHVqTGhoRmQxRzFzTTlpMGsxM2U3YURvUWw5ZFRKaXQyMGFuaFk5VUlBVVFodWxSMy01Z0ltMzBmSVZYLTdZMUM2QkU?oc=5)
+
+2026-12-26
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmFjcFNyUWxNa21lVVYwZFE4NlBBbU5rVF9uLThFakhubFRhbmxjdUpzN3Q0eGlCNDA4VTBQOG9qTDEyY3JaZVdQTjBDSFFFUXZjSWlLWE9XWTVsWWVfbFR6dlIybUl2ZWZzRnFadW1sOUV4d1FzUzNiRnJTVzRYUHVqTGhoRmQxRzFzTTlpMGsxM2U3YURvUWw5ZFRKaXQyMGFuaFk5VUlBVVFodWxSMy01Z0ltMzBmSVZYLTdZMUM2QkU?oc=5)
+
+---
 
 ### [A man with diabetes and a stomach ulcer was mobilized the day after the medical commission – the court recognized the fitness conclusion as illegal - Судово-юридична газета](https://news.google.com/rss/articles/CBMijwJBVV95cUxPX09vcFd4a0N4RC01V2NKSDFwc2I4Qjk0WDhNYkJtYXo3N3JMZ3hQQXdKX3lRaXRNdUpoRVY2emlwdEJzQjdScEpScEtZbldfRnBCSzJzQ1FOUFBWendtSV9XaDRVN3pNWXBsS2tfZkJ5SXlVU2RWUnZxUjVOWmdjNjkySkNuRHZONXV4MzFkeVBsV1JNZGpHYjNTRE5WWFRmSWpRN3Q4N2dkZzctZUc2SWlmNENiSWlBdWFBcHlYRzY5ZEdYaXA1RlZoeHByRDlIZW5GMmcwSHdGdHluZFRPeGNCVFdTcVpUd2pjTk1xWlQwaVhWQ1YxdFY3V1hCTXRJQk9QR1pJMlQ2ZU9TbUY0?oc=5)
 

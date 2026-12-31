@@ -37,6 +37,26 @@ This page combines the AI-predicted indications for Empagliflozin with the lates
 
 ## Related News (50)
 
+### [Typ-2-Diabetes: Was bringt Low Carb zusätzlich zu Bewegung?](https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXEwSnBVUjBiVDRJaEoyamFyYnZjWWpyV19obGdYUkI1YzhoMmt0RjVPSzQySkJBOVR4VTdIT0tmcWpnd1pvSHBSLUpZZGhVTzlwNFRtaGNnTXRwcnQwYnA2MlpfbENacFRBRTFjaDh3RjlFNGFPLTRSNDFnQjdCVV9OOHA4dXFlTGhpNWZRTDFoaVFYNUZiNmdKbw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [food-monitor](https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXEwSnBVUjBiVDRJaEoyamFyYnZjWWpyV19obGdYUkI1YzhoMmt0RjVPSzQySkJBOVR4VTdIT0tmcWpnd1pvSHBSLUpZZGhVTzlwNFRtaGNnTXRwcnQwYnA2MlpfbENacFRBRTFjaDh3RjlFNGFPLTRSNDFnQjdCVV9OOHA4dXFlTGhpNWZRTDFoaVFYNUZiNmdKbw?oc=5)
+
+---
+
+### [Los quesos curados pueden formar parte de una dieta saludable para el corazón - FEDELECHE F.G.](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOU2xIOU94U0EtQmsxc1NZVjRvR0R2UkVMTVZaVUtNVXBBWkthLUZVVW1fM3ktVFdEaHJEZ2tmUW5sbjJPQkJYSFY4RlpPT0REYzVsMV9sWC1VQ01IcUJ5NjllZmpnb3F6X084MVFTakxTOVJWelI3YThxVXZUX0FhZWpGb0JFQlJsY3BXa2ZIb0RTdnFjOF9UbEZWYjZIZXo1ZVdWX0tiTE5ILUJJSk9CVmNjTkpLUThGTVlQVGVnY1I4M295QldlY0hEQ0w1dk1YQVR3djM1TEw3QmN6cGVnUW5MTGF1X21VUkE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [FEDELECHE F.G.](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOU2xIOU94U0EtQmsxc1NZVjRvR0R2UkVMTVZaVUtNVXBBWkthLUZVVW1fM3ktVFdEaHJEZ2tmUW5sbjJPQkJYSFY4RlpPT0REYzVsMV9sWC1VQ01IcUJ5NjllZmpnb3F6X084MVFTakxTOVJWelI3YThxVXZUX0FhZWpGb0JFQlJsY3BXa2ZIb0RTdnFjOF9UbEZWYjZIZXo1ZVdWX0tiTE5ILUJJSk9CVmNjTkpLUThGTVlQVGVnY1I4M295QldlY0hEQ0w1dk1YQVR3djM1TEw3QmN6cGVnUW5MTGF1X21VUkE?oc=5)
+
+---
+
 ### [Aprobado en Europa orforgliprón, el primer oral GLP-1 no peptídico indicado para el control del peso y la diabetes](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR2pQY0RaZmFYMjJ3TTEydnZZNjFPMnRxWmtyVTZKSkZ5TjhvVEl1MFN0dmZROHAtMkFoUTlIR0JNYkJNREVNNS1UMUFmNVZNNXd0STdwd2luNldhNnUydGNpanlqazNKaTQtTU1ZWExsR3dvMk9IVGtIU2d3ZVJFb1lLVE4xeGNhdEZYS2RCRDlfTlRBT2tsc1JLWEdBWWtKbFlhOXdLTzlBMWFfRDkySVd6QmU3RFFDZWxCOG8zYzcxd0hUdUpaNWMxVDhDalQ0WkZGeUlB?oc=5)
 
 2026-12-29 <span class="news-indication-tag">diabetes</span>
@@ -514,26 +534,6 @@ Source: [ANSA](https://news.google.com/rss/articles/CBMikAJBVV95cUxPTEtCN2xJa2tp
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEFPbHNsWnIzLVY2YURhek9ZM2pyd2FNcDBkbDNmVEt3N051TWVJWUpfNFRUTG93VEliMHdzWC1qQ0VzekU0WDVwR1NEbWJ5RWlQUGlUcEI4YXpQWUpLRmh4WUs5dlU1XzBZSmwzekhlS05hS29EblFRbGVZZHNTTl83SWZtLXgyQzBOR2tMMmQxd0tqaUl1ajVBdEVYRWZ6Yll4WEc2ei1lejBSLVE?oc=5)
-
----
-
-### [Autofahren mit Diabetes: Bei diesem Blutzuckerwert sollten Sie nicht losfahren](https://news.google.com/rss/articles/CBMixwFBVV95cUxNaEJEajFJOU1FRWY4X0g5d3gzTk12U3pEdzNCQlRRTEd2QklhX28tWnc1eXUtRmZVQTBlSElkOU5vZy1OMF8xLXVvMU1XQ2JBVUluMHVXNm5TM0FqTUgwS3VuUFBLZ2tESnp4OFZ0MkU4NDc0ZHRfQ3NlN2hNM3M5U21aNGxqSDJlOC1UcFNsUUliQmxxeEdURGtFUVBIZzVhOHBDRnJWT2RFYmtXVTA2WC1Vd0JQSzF1QXdGbEEzS2t0Vjh0alZZ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [T-Online](https://news.google.com/rss/articles/CBMixwFBVV95cUxNaEJEajFJOU1FRWY4X0g5d3gzTk12U3pEdzNCQlRRTEd2QklhX28tWnc1eXUtRmZVQTBlSElkOU5vZy1OMF8xLXVvMU1XQ2JBVUluMHVXNm5TM0FqTUgwS3VuUFBLZ2tESnp4OFZ0MkU4NDc0ZHRfQ3NlN2hNM3M5U21aNGxqSDJlOC1UcFNsUUliQmxxeEdURGtFUVBIZzVhOHBDRnJWT2RFYmtXVTA2WC1Vd0JQSzF1QXdGbEEzS2t0Vjh0alZZ?oc=5)
-
----
-
-### [Menschen mit Diabetes benötigen Blut- und Urintests.](https://news.google.com/rss/articles/CBMifEFVX3lxTE43SUxtY0lLVjV3elR6WTl1bWpkM0xTSkZldFZqcHJmS3dSblVOYWdGb3FpMDFIQjZxQ2lkY0RLMml5ZG1Uczk2UVpRRFR6Z0ZNRGFKV000aklyTUZDYmNUQURhUnhHci1IZjJBcmhzS1YxZVpuQS1iWDhib2g?oc=5)
-
-2026-12-18 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE43SUxtY0lLVjV3elR6WTl1bWpkM0xTSkZldFZqcHJmS3dSblVOYWdGb3FpMDFIQjZxQ2lkY0RLMml5ZG1Uczk2UVpRRFR6Z0ZNRGFKV000aklyTUZDYmNUQURhUnhHci1IZjJBcmhzS1YxZVpuQS1iWDhib2g?oc=5)
 
 ---
 

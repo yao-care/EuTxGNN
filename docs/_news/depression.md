@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "depresión (depression) News"
+title: "dépression (depression) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about depresión (depression). 24 articles, 2 related drugs."
+description: "Health news about dépression (depression). 27 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
-# depresión (depression) News
+# dépression (depression) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about depresión (depression)?">
-<strong>depresión (depression)</strong> currently has <strong>24 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about dépression (depression)?">
+<strong>dépression (depression)</strong> currently has <strong>27 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “depresión” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “dépression” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,31 @@ This page brings together the latest health news about “depresión” and list
 </ul>
 </div>
 
-## Related News (24)
+## Related News (27)
+
+### ["Les symptômes se ressemblent, c'est ce qui est derrière qui va déclencher les choses" : cette psychologue explique la différence entre un burn-out et une dépression - TF1 Info](https://news.google.com/rss/articles/CBMiqgJBVV95cUxOUklXUUxTLWhQVE4xclBSVFpvYWZUMG1OcTcwSWphZTlFN2F1bkRkQ3NfTTU3ZGJfQjliU1JCWkhLS1dueTJHU3NZSTBHSnJZQ1pTdnRmeDdyUlRVSTg0RV8tWWhZcDQzR19IS0lFRTZsWWNYeURSd2VTU2VGcUhucWVLdmxIQklmbFN2WWx6ZWlQZXpldkMzYU1MaVVWcG1sQjJTQXhGTTZ3Nmk3dmdwNUd1eEIxRWFvS2pPeWd5MFhZdHpUWHI5aWdYQ2ZZa1lHVkE5amMzME5KZ3BSS2pOUG52cjNGeXpSSUdkcXVyaGlNa3BweTBoSGlBQTVhT0JkUS11RmxJMzNtSmJJSnd1Sk0tRXY3alN6SzZfcHFxZU1idk9OdkFGblJ3?oc=5)
+
+2026-12-31
+
+Source: [TF1 Info](https://news.google.com/rss/articles/CBMiqgJBVV95cUxOUklXUUxTLWhQVE4xclBSVFpvYWZUMG1OcTcwSWphZTlFN2F1bkRkQ3NfTTU3ZGJfQjliU1JCWkhLS1dueTJHU3NZSTBHSnJZQ1pTdnRmeDdyUlRVSTg0RV8tWWhZcDQzR19IS0lFRTZsWWNYeURSd2VTU2VGcUhucWVLdmxIQklmbFN2WWx6ZWlQZXpldkMzYU1MaVVWcG1sQjJTQXhGTTZ3Nmk3dmdwNUd1eEIxRWFvS2pPeWd5MFhZdHpUWHI5aWdYQ2ZZa1lHVkE5amMzME5KZ3BSS2pOUG52cjNGeXpSSUdkcXVyaGlNa3BweTBoSGlBQTVhT0JkUS11RmxJMzNtSmJJSnd1Sk0tRXY3alN6SzZfcHFxZU1idk9OdkFGblJ3?oc=5)
+
+---
+
+### [Lee Ha-neul Advises Subscriber Approaching 34 to Take Depression Medication](https://news.google.com/rss/articles/CBMijgFBVV95cUxQY09IR2c1OHhxczhva0hjNDZyRnduVHhBVXEzOTNXdkl2WmtaMFV1c0FZTlY3dVRKT2Y5UU44NE41T21jYTNZTFUzd1dIcHFQc3l6V3Q0Y1BxZ3ZMOUdjNmg0RjlxTTJ4TVlGb01ZMnotWldnblN4WlIwZTA0QmI3R3o3TmJrUGVQRE1IVEJ3?oc=5)
+
+2026-12-30
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxQY09IR2c1OHhxczhva0hjNDZyRnduVHhBVXEzOTNXdkl2WmtaMFV1c0FZTlY3dVRKT2Y5UU44NE41T21jYTNZTFUzd1dIcHFQc3l6V3Q0Y1BxZ3ZMOUdjNmg0RjlxTTJ4TVlGb01ZMnotWldnblN4WlIwZTA0QmI3R3o3TmJrUGVQRE1IVEJ3?oc=5)
+
+---
+
+### [Lee Ha-neul urges subscriber with depression to seek treatment and find small joys](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVczbEVEQ1VKOGpFRHJWaDhFazh0TkJ1aURHeVI1SllrR0hQbkN4TEFHRVE2UHdOZmg1VHBLS1B5ZWVseFhpV3VpRmRTV1hWSVk3VlNmMEZEYk9TLTdBZlAtUTlDRFVWYXZvdF9OeTJzal9TX1R3WUpWajJOMDVpUDZRRWROU1Az0gGcAUFVX3lxTE42NnFCZm5BTXdRR0ZWNS1xU2ttMVNzTjR2d0JDSkdFRVhkc3hMRUpxa0IyQmg4c0N5V3FPeVpHNTZfN2ZqUlhGTTAxS0V0VHNoV1c0WG5GUjZQdS1HTncyNXlnVkgycjhQRDRLVU02UndmQnQ4bjhnbHpQLV9OVVM1OGhqLTd4WG1qOVN6MkU0Ympydl9JNmUySnlBdA?oc=5)
+
+2026-12-30
+
+Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVczbEVEQ1VKOGpFRHJWaDhFazh0TkJ1aURHeVI1SllrR0hQbkN4TEFHRVE2UHdOZmg1VHBLS1B5ZWVseFhpV3VpRmRTV1hWSVk3VlNmMEZEYk9TLTdBZlAtUTlDRFVWYXZvdF9OeTJzal9TX1R3WUpWajJOMDVpUDZRRWROU1Az0gGcAUFVX3lxTE42NnFCZm5BTXdRR0ZWNS1xU2ttMVNzTjR2d0JDSkdFRVhkc3hMRUpxa0IyQmg4c0N5V3FPeVpHNTZfN2ZqUlhGTTAxS0V0VHNoV1c0WG5GUjZQdS1HTncyNXlnVkgycjhQRDRLVU02UndmQnQ4bjhnbHpQLV9OVVM1OGhqLTd4WG1qOVN6MkU0Ympydl9JNmUySnlBdA?oc=5)
+
+---
 
 ### [Common medications could quietly trigger a stroke-causing heart condition, experts warn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZnU1TjNkRjRNd0htdFJ6SXJYNE5sY0Y2aDhmbWY0M0RxUDVpV1dBWmtGWmUxc3gxYTdLSTNxM1ItSE5nTFRnTlVBNEYzM1pTNXZneFRQUTFza0dQQTdmWTJfMFIyNEMxczdpTkxkVTVnQlR4WmdxQUtKTW5oeUZ2bHhJQW9IYnVQX2lrLQ?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Vandetanib?">
-<strong>Vandetanib</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
+<strong>Vandetanib</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Vandetanib with the latest h
 <li>renal cell carcinoma associated with neuroblastoma</li>
 <li>renal cell carcinoma associated with Xp11.2 translocations/TFE3 gene fusions</li>
 <li>renal pelvis carcinoma</li>
-<li class="indication-matched">clear cell renal carcinoma<span class="indication-tag">📰 ccRCC</span></li>
+<li class="indication-matched">clear cell renal carcinoma<span class="indication-tag">📰 clear cell renal cell carcinoma</span></li>
 <li>childhood kidney cell carcinoma</li>
 <li class="indication-matched">renal carcinoma<span class="indication-tag">📰 kidney cancer</span></li>
 <li>angiolipoma</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Vandetanib with the latest h
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (25)
 
 ### [Andrea Necchi: Rethinking First-Line Treatment Strategies in Advanced ccRCC](https://news.google.com/rss/articles/CBMibkFVX3lxTFBUUmhpNE5vcVNmeFBBWUJwbjJXbHZZYWwyQThRUGNoU3JXMFE4bTc4bVl3Q0FBZzVzVjk1bnF1WlpjWmlaODQ0dVFzaWZrNFJWMERvMHM0bEhNUjZOTWU0VGhaaWFIRzJwVHd0bmRB?oc=5)
 
@@ -291,16 +291,6 @@ Source: [scanx.trade](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdmVZU
 <span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMWjdMMUYzTHJXMmNhMlo3V2tRN3ZuSHFRTEE4Vnh5YW9KUjVWQlFjMnhjRFQ1RjFrc2FkWjFUbDl3b0lQUXRzdTdBMTB2a0RDVXJkRjhUa2ZpaUk?oc=5)
-
----
-
-### [RCUS: Casdatifan’s cross-line ccRCC program advances with OS data and Phase 3 trials](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYjZnWTEwa3JnVUlqWlhKOEtSTnlWbjQ0ZjIzcFlXckE4YS1Cd0d0bW80VjlaR2Q1Z2toNnFWRmt2SE5hVEtmOUVWZmg1bGctWG14UF9XQ1BzVFBaaE1hODRXM2xVQ1hsd0JjaE9wOUJOZk5DbHR1X1d2czVWRXBRbnpmcDNxN2djbi0tM1cxM1NBaGo0dExNb3VMUTJaZUpJUGN0RWZsVHVjc2VaTlFyUG1YanZjdHd1c1NzVGw5SVR3cmMwLVNsMl8zek1uNnMwc2UxdnhMbmt2NG55TEpQbEZ3TFN6T0t3VTVCZUZ2aVZiaGVVU1hpazln?oc=5)
-
-2026-12-01 <span class="news-indication-tag">ccRCC</span>
-
-<span class="news-basis">Link: “ccRCC” → predicted indication “clear cell renal carcinoma” (L5)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYjZnWTEwa3JnVUlqWlhKOEtSTnlWbjQ0ZjIzcFlXckE4YS1Cd0d0bW80VjlaR2Q1Z2toNnFWRmt2SE5hVEtmOUVWZmg1bGctWG14UF9XQ1BzVFBaaE1hODRXM2xVQ1hsd0JjaE9wOUJOZk5DbHR1X1d2czVWRXBRbnpmcDNxN2djbi0tM1cxM1NBaGo0dExNb3VMUTJaZUpJUGN0RWZsVHVjc2VaTlFyUG1YanZjdHd1c1NzVGw5SVR3cmMwLVNsMl8zek1uNnMwc2UxdnhMbmt2NG55TEpQbEZ3TFN6T0t3VTVCZUZ2aVZiaGVVU1hpazln?oc=5)
 
 ---
 

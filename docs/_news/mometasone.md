@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Mometasone?">
-<strong>Mometasone</strong> currently has <strong>33 news articles</strong>, with 1 predicted indications.
+<strong>Mometasone</strong> currently has <strong>34 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Mometasone with the latest h
 <p><a href="{{ '/drugs/mometasone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
+
+### [Humo del tabaco también podría penetrar la piel de los niños y aumentar el riesgo de alergias](https://news.google.com/rss/articles/CBMikAFBVV95cUxPbzVfTV9abkptMEtVQ3VfU1B6eEZMWVRUNUdlOTNteVZhWFRIdGltN2tlLVI5ZDIzRnhhZXgwYzBZMHdpemJnSXZKSEpOLVV6OVA0QjBReHFjQm9QT000WUVTSjFGbXMzQm5Bc29wSnc1T1hLbkFqdFpHdVJwNGw2OVh2M0JOS1Z6dmhiQmttSXTSAYQBQVVfeXFMTVFzZE9ieDhSOGdqMTBNT0t2bmtaLXUwbU9ScjJ2RlpVN1BrSmtWLXNLbDAzc3hVeEVJZHdFNFdSX0Y0OWRWNm12MDRrNkE5Q2VTX004SEtMOGZHeDdNakNRY2F4MmJvOWxSeWVacTJ2ZTcyRlo3c3BWbXdXN1VsQkVUdkEw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">asma</span>
+
+<span class="news-basis">Link: “asma” → original (approved) indication</span>
+
+Source: [eltiempomx.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxPbzVfTV9abkptMEtVQ3VfU1B6eEZMWVRUNUdlOTNteVZhWFRIdGltN2tlLVI5ZDIzRnhhZXgwYzBZMHdpemJnSXZKSEpOLVV6OVA0QjBReHFjQm9QT000WUVTSjFGbXMzQm5Bc29wSnc1T1hLbkFqdFpHdVJwNGw2OVh2M0JOS1Z6dmhiQmttSXTSAYQBQVVfeXFMTVFzZE9ieDhSOGdqMTBNT0t2bmtaLXUwbU9ScjJ2RlpVN1BrSmtWLXNLbDAzc3hVeEVJZHdFNFdSX0Y0OWRWNm12MDRrNkE5Q2VTX004SEtMOGZHeDdNakNRY2F4MmJvOWxSeWVacTJ2ZTcyRlo3c3BWbXdXN1VsQkVUdkEw?oc=5)
+
+---
 
 ### [El humo del tabaco puede aumentar el riesgo de alergias y asma infantil al penetrar en la piel](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQWlscjc5dW4yOU85WFZmRDA5M3F5c1FTTlB1UDk1R0FXa0hiQnpLR1JrN0hMVTB5aC0tVVNnQW1nZUJFcmt5TXZBOUNrNXMtcjdNSGhuam9qeXBUWmNfNUJ2ekZSX1dzZG5EcU4tX3VSLXNYbWMxS3RxTlhQVnFxc3V1WEhWNWpQbmFWQUJSQVhIY1dWQlRveEVRRkJxNy1LRnRsN3pKMUF4VVJYN3FYLUsyQmdhbk9tYmlYazFmZFRFRVQxYnU4blVEa1UxcUhUX1HSAewBQVVfeXFMT1VQVFFEQlIzSFFWNUozRUNobTJSRGc0TjBmOGYybzc1Yk1wSmZNdDF1R3lnTzN1NnNrT3E3SjFJOVRSLXpFVmc4cWIxSmwzYTA2dzB1d2VjbjliSjRKekxvdkRfMmp3OFhyYTJucHZjLWYtWW1ETmI4c0VaYlphMjQ5UDVTTUxtenJOelB4dzdZT1NQU1VmTGhDeVAwNTEwcTdzTXpxSWt5OXJMMWdLczg0RDJTd2FtZHJCUUtDazRtS1YzVG5PbnRVaXJieWZXSFNUNGdHdEhIR1NTQjlfVDIwM3dOOTg1czNxcGM?oc=5)
 

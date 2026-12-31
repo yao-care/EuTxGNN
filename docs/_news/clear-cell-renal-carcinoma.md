@@ -3,7 +3,7 @@ layout: default
 title: "ccRCC (clear cell renal carcinoma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about ccRCC (clear cell renal carcinoma). 12 articles, 2 related drugs."
+description: "Health news about ccRCC (clear cell renal carcinoma). 11 articles, 2 related drugs."
 permalink: /news/clear-cell-renal-carcinoma/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about ccRCC (clear cell renal carcinoma)?">
-<strong>ccRCC (clear cell renal carcinoma)</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
+<strong>ccRCC (clear cell renal carcinoma)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “ccRCC” and lists the
 </ul>
 </div>
 
-## Related News (12)
+## Related News (11)
 
 ### [Andrea Necchi: Rethinking First-Line Treatment Strategies in Advanced ccRCC](https://news.google.com/rss/articles/CBMibkFVX3lxTFBUUmhpNE5vcVNmeFBBWUJwbjJXbHZZYWwyQThRUGNoU3JXMFE4bTc4bVl3Q0FBZzVzVjk1bnF1WlpjWmlaODQ0dVFzaWZrNFJWMERvMHM0bEhNUjZOTWU0VGhaaWFIRzJwVHd0bmRB?oc=5)
 
@@ -118,14 +118,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE94ZEJOLXdSQm
 2026-12-09
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43X25oQm0yc2JseGVrQVI2M1g0dC1VNzdQcjJWU19XRHVsazRpX0dxWHplenoyWUVjOVhnNVJZMWRCT0F5VklsYXN6SV9oOUg4TWVKenhuaVU3ZUxVamNN?oc=5)
-
----
-
-### [RCUS: Casdatifan’s cross-line ccRCC program advances with OS data and Phase 3 trials](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYjZnWTEwa3JnVUlqWlhKOEtSTnlWbjQ0ZjIzcFlXckE4YS1Cd0d0bW80VjlaR2Q1Z2toNnFWRmt2SE5hVEtmOUVWZmg1bGctWG14UF9XQ1BzVFBaaE1hODRXM2xVQ1hsd0JjaE9wOUJOZk5DbHR1X1d2czVWRXBRbnpmcDNxN2djbi0tM1cxM1NBaGo0dExNb3VMUTJaZUpJUGN0RWZsVHVjc2VaTlFyUG1YanZjdHd1c1NzVGw5SVR3cmMwLVNsMl8zek1uNnMwc2UxdnhMbmt2NG55TEpQbEZ3TFN6T0t3VTVCZUZ2aVZiaGVVU1hpazln?oc=5)
-
-2026-12-01
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYjZnWTEwa3JnVUlqWlhKOEtSTnlWbjQ0ZjIzcFlXckE4YS1Cd0d0bW80VjlaR2Q1Z2toNnFWRmt2SE5hVEtmOUVWZmg1bGctWG14UF9XQ1BzVFBaaE1hODRXM2xVQ1hsd0JjaE9wOUJOZk5DbHR1X1d2czVWRXBRbnpmcDNxN2djbi0tM1cxM1NBaGo0dExNb3VMUTJaZUpJUGN0RWZsVHVjc2VaTlFyUG1YanZjdHd1c1NzVGw5SVR3cmMwLVNsMl8zek1uNnMwc2UxdnhMbmt2NG55TEpQbEZ3TFN6T0t3VTVCZUZ2aVZiaGVVU1hpazln?oc=5)
 
 ---
 

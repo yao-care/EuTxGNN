@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Roxadustat?">
-<strong>Roxadustat</strong> currently has <strong>23 news articles</strong>, with 4 predicted indications.
+<strong>Roxadustat</strong> currently has <strong>25 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ This page combines the AI-predicted indications for Roxadustat with the latest h
 <p><a href="{{ '/drugs/roxadustat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (25)
+
+### [Risk factors for distant metastasis in patients with oral squamous cell carcinoma treated with intra-arterial chemoradiotherapy using proton beam therapy: a retrospective study | Tominaga | Reports of Practical Oncology and Radiotherapy - Via Medica Journals](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBocGdTRVFjbl92dTJZZ1NTNXBiMFZ3MGVRMWtVallJTmNmbnk2a0ZxNUxEX0F3U2taQjRXamVtcmZIbV9OcmxPSF8zdW9wR2hzZzF4WnJSUE9aaGtNanVPaEFUa1k?oc=5)
+
+2026-12-31 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">squamous cell carcinoma</span>
+
+<span class="news-basis">Link: “squamous cell carcinoma” → predicted indication “squamous cell carcinoma” (L5)</span>
+
+Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBocGdTRVFjbl92dTJZZ1NTNXBiMFZ3MGVRMWtVallJTmNmbnk2a0ZxNUxEX0F3U2taQjRXamVtcmZIbV9OcmxPSF8zdW9wR2hzZzF4WnJSUE9aaGtNanVPaEFUa1k?oc=5)
+
+---
+
+### [FAP Imaging and Radioligand Therapy Studied in Squamous Cell Cancer](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSXlSaGp5NDk5bGxqRkFTLTh4V0FmTkllZ1oyQVo4enVYMW1wRlE2NHpfb3NJNzF6MjVZcTNWd2FFZG1aUEJ6UFBib3lrckc5bnFtaHptaGVnYWp6ZzVHZXd6UHhyNldkakZISVZhSndISV9PMndxLXkxd2lCWmtjSXlrMDJ3bXRpeXN5cTBkTlZHMm9td1ZN?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">squamous cell cancer</span>
+
+<span class="news-basis">Link: “squamous cell cancer” → predicted indication “squamous cell carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSXlSaGp5NDk5bGxqRkFTLTh4V0FmTkllZ1oyQVo4enVYMW1wRlE2NHpfb3NJNzF6MjVZcTNWd2FFZG1aUEJ6UFBib3lrckc5bnFtaHptaGVnYWp6ZzVHZXd6UHhyNldkakZISVZhSndISV9PMndxLXkxd2lCWmtjSXlrMDJ3bXRpeXN5cTBkTlZHMm9td1ZN?oc=5)
+
+---
 
 ### [Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
 

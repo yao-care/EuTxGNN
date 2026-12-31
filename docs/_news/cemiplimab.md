@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cemiplimab. 5 predicted indications."
 permalink: /news/cemiplimab/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-31
 ---
 
 # Cemiplimab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Cemiplimab?">
-<strong>Cemiplimab</strong> currently has <strong>12 news articles</strong>, with 5 predicted indications.
+<strong>Cemiplimab</strong> currently has <strong>14 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Cemiplimab with the latest h
 <p><a href="{{ '/drugs/cemiplimab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (14)
+
+### [Risk factors for distant metastasis in patients with oral squamous cell carcinoma treated with intra-arterial chemoradiotherapy using proton beam therapy: a retrospective study | Tominaga | Reports of Practical Oncology and Radiotherapy - Via Medica Journals](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBocGdTRVFjbl92dTJZZ1NTNXBiMFZ3MGVRMWtVallJTmNmbnk2a0ZxNUxEX0F3U2taQjRXamVtcmZIbV9OcmxPSF8zdW9wR2hzZzF4WnJSUE9aaGtNanVPaEFUa1k?oc=5)
+
+2026-12-31 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">squamous cell carcinoma</span>
+
+<span class="news-basis">Link: “squamous cell carcinoma” → original (approved) indication</span>
+
+Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBocGdTRVFjbl92dTJZZ1NTNXBiMFZ3MGVRMWtVallJTmNmbnk2a0ZxNUxEX0F3U2taQjRXamVtcmZIbV9OcmxPSF8zdW9wR2hzZzF4WnJSUE9aaGtNanVPaEFUa1k?oc=5)
+
+---
+
+### [FAP Imaging and Radioligand Therapy Studied in Squamous Cell Cancer](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSXlSaGp5NDk5bGxqRkFTLTh4V0FmTkllZ1oyQVo4enVYMW1wRlE2NHpfb3NJNzF6MjVZcTNWd2FFZG1aUEJ6UFBib3lrckc5bnFtaHptaGVnYWp6ZzVHZXd6UHhyNldkakZISVZhSndISV9PMndxLXkxd2lCWmtjSXlrMDJ3bXRpeXN5cTBkTlZHMm9td1ZN?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">squamous cell cancer</span>
+
+<span class="news-basis">Link: “squamous cell cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSXlSaGp5NDk5bGxqRkFTLTh4V0FmTkllZ1oyQVo4enVYMW1wRlE2NHpfb3NJNzF6MjVZcTNWd2FFZG1aUEJ6UFBib3lrckc5bnFtaHptaGVnYWp6ZzVHZXd6UHhyNldkakZISVZhSndISV9PMndxLXkxd2lCWmtjSXlrMDJ3bXRpeXN5cTBkTlZHMm9td1ZN?oc=5)
+
+---
 
 ### [Oral Squamous Cell Carcinoma During Pregnancy: A Case Report and Liter | IMCRJ - Dove Medical Press](https://news.google.com/rss/articles/CBMizgFBVV95cUxOeGNGN2dTZGYyNDVHdml6X1NHWTZMVk5CaE9pa2ZTbUh6Z015eWRHbTFfTVRha2NLZjNVT09jMHhDNHF4R3ZhQ01mOXFGNG9DOVd6WDFBS2JlLUszU3JUQ21zRDRpX1NmOHRHdjhTakJTN2NzVWwwdkxFUm1KSi1XZFR1SW8yYTJOZmZLM2VpV0NsX01xbTFTTTZuaG4tM0dKOFVSNkp6STRaRll3dS1vVDU5SFUxNWJaX00yVWdMN2UyRnZsbzlMSFdfUGFjUQ?oc=5)
 

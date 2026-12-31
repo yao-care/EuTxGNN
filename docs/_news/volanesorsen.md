@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Volanesorsen. 10 predicted indications."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Volanesorsen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Volanesorsen?">
-<strong>Volanesorsen</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
+<strong>Volanesorsen</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Volanesorsen with the latest
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (32)
+
+### [Two Vall d’Hebron studies help shed light on the variability of sickle cell disease - Vall d'Hebron Barcelona Hospital Campus](https://news.google.com/rss/articles/CBMisgFBVV95cUxQS2hBb1ZDSGdFRU8zWWh3akY5QUVMVzRDVU5WSmdiT1FPNzhTYUhzd29PYk9jYkQyMDdRUjBTUjlOdHlTQ1hnaUZJWHZaWUFmSlQxTlZWemp2TkpEcU85RWJadjRMNkVLVHk1am83MzRrVlUxYXJzSXU2eVNZclJqeHhrVTRCTlp0MXBFNkhoNWVROS1nNVdib0I1eFNsX1F6dGNNMzRDZzJicUc0RlFfQ3N3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">sickle cell disease</span>
+
+<span class="news-basis">Link: “sickle cell disease” → predicted indication “sickle cell disease and related diseases” (L5)</span>
+
+Source: [Vall d'Hebron Barcelona Hospital Campus](https://news.google.com/rss/articles/CBMisgFBVV95cUxQS2hBb1ZDSGdFRU8zWWh3akY5QUVMVzRDVU5WSmdiT1FPNzhTYUhzd29PYk9jYkQyMDdRUjBTUjlOdHlTQ1hnaUZJWHZaWUFmSlQxTlZWemp2TkpEcU85RWJadjRMNkVLVHk1am83MzRrVlUxYXJzSXU2eVNZclJqeHhrVTRCTlp0MXBFNkhoNWVROS1nNVdib0I1eFNsX1F6dGNNMzRDZzJicUc0RlFfQ3N3?oc=5)
+
+---
+
+### [Sickle Cell Disease: Chhattisgarh Screens 1.8 Crore People - Medical Dialogues](https://news.google.com/rss/articles/CBMirgFBVV95cUxOeUoxRWNENHY3eWF0SEdKT3I1Wm92RU1uMWFqZ0R0S2NwUER4OTlEaENhbHlNYTNyd0g1aTRQYTFvM1lnTFVubVUtY3hsQzdwN3NZZWNmNUdTb2xZSi0yR1dUWGNLZU5PbjFiZjEwTGxzczgzTXBDYlVlMEU4VkVfdm9uazlja2ljX1JFRkJscEZwNlY5UnpoWmwxQS1hZTZwZEljTXRiT2ZwczdVVXfSAbMBQVVfeXFMTTdMRm5US1pJcENPS0FrWmtvRmdXUWtCdkhneFg1cFVzVElZTUgyOVVvQWxzT0hWTk94SVhVZG1UWmZYamh3NGxPUlhwSVFFbXJQYmNtT2NGT1hTZnpmaTBjanBRcXFub2RrWkItUENPNUJSSGI0eDlXRjNTNExjVXlNTlBjZlpibHVXQmlKMkZFVDY1YjJEWWhMbmZxZTNjYkdoUkdKT1BFT3JHNWpRV25KWUk?oc=5)
+
+2026-12-26 <span class="news-indication-tag">sickle cell disease</span>
+
+<span class="news-basis">Link: “sickle cell disease” → predicted indication “sickle cell disease and related diseases” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMirgFBVV95cUxOeUoxRWNENHY3eWF0SEdKT3I1Wm92RU1uMWFqZ0R0S2NwUER4OTlEaENhbHlNYTNyd0g1aTRQYTFvM1lnTFVubVUtY3hsQzdwN3NZZWNmNUdTb2xZSi0yR1dUWGNLZU5PbjFiZjEwTGxzczgzTXBDYlVlMEU4VkVfdm9uazlja2ljX1JFRkJscEZwNlY5UnpoWmwxQS1hZTZwZEljTXRiT2ZwczdVVXfSAbMBQVVfeXFMTTdMRm5US1pJcENPS0FrWmtvRmdXUWtCdkhneFg1cFVzVElZTUgyOVVvQWxzT0hWTk94SVhVZG1UWmZYamh3NGxPUlhwSVFFbXJQYmNtT2NGT1hTZnpmaTBjanBRcXFub2RrWkItUENPNUJSSGI0eDlXRjNTNExjVXlNTlBjZlpibHVXQmlKMkZFVDY1YjJEWWhMbmZxZTNjYkdoUkdKT1BFT3JHNWpRV25KWUk?oc=5)
+
+---
+
+### [Chhattisgarh screens 1.8 crore people for sickle cell disease, 3,488 facilities get NQAS certification:... - Medical Dialogues](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWHBMRjh6aTRfU3hsLUJ0SEFaZnFOUXVRVXZ0eWdmdmx4OGtjdGtDbEk5dldHVkdjWlNueHlvMW1pQVBaLTltX1ZzZWF1ZlBnamxaZmZZSmZ1Tk4zb0drX0NkTXpjSmlxZHFrTXo0VUFjaVZEYUdGQ2hRUkI3LXJlemdySDhvdHBIM2Exd3BTNkNGbUw0aW9pMC0ybGV2YmxZNUZYNUdtSldSWHJXbG1rSWVMQUtQa3g1QlRwamZIVHgzRFNPQV9RY1pmcldRcVFHcF8wakZlTW1wYjFwOFVBajhtOGxKMjlz0gHuAUFVX3lxTFAwNEdHY2lGT2NIaUdYMXBvN09YbjlXd21jRzk0Y3pJNmRaejhDcmp0UExLNGlrT2dxV09OY1hLbGZtaWhpN1hZYkl6QjV0NnFGNGRWMGg1ZG1EWXNlaEVjSU9wam9CZTVfUHQ5aVZfcS1nckpSc2k5TEVUeGNQNXJuUzhTdlNFa0FTSTI1eXcxV1RGSDNTZ2YtSlFWOVBKUTZRbkZYdjNaalA4cUQ0UTZCUmI2NXV0Qnhwb3lPUGxnUDkxcC1kOTQtOVg2NnNCVFZ5RW53ZFhXUW16SW9aRTRYZVN6NHNTc2NfSlN1d3c?oc=5)
+
+2026-12-26 <span class="news-indication-tag">sickle cell disease</span>
+
+<span class="news-basis">Link: “sickle cell disease” → predicted indication “sickle cell disease and related diseases” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWHBMRjh6aTRfU3hsLUJ0SEFaZnFOUXVRVXZ0eWdmdmx4OGtjdGtDbEk5dldHVkdjWlNueHlvMW1pQVBaLTltX1ZzZWF1ZlBnamxaZmZZSmZ1Tk4zb0drX0NkTXpjSmlxZHFrTXo0VUFjaVZEYUdGQ2hRUkI3LXJlemdySDhvdHBIM2Exd3BTNkNGbUw0aW9pMC0ybGV2YmxZNUZYNUdtSldSWHJXbG1rSWVMQUtQa3g1QlRwamZIVHgzRFNPQV9RY1pmcldRcVFHcF8wakZlTW1wYjFwOFVBajhtOGxKMjlz0gHuAUFVX3lxTFAwNEdHY2lGT2NIaUdYMXBvN09YbjlXd21jRzk0Y3pJNmRaejhDcmp0UExLNGlrT2dxV09OY1hLbGZtaWhpN1hZYkl6QjV0NnFGNGRWMGg1ZG1EWXNlaEVjSU9wam9CZTVfUHQ5aVZfcS1nckpSc2k5TEVUeGNQNXJuUzhTdlNFa0FTSTI1eXcxV1RGSDNTZ2YtSlFWOVBKUTZRbkZYdjNaalA4cUQ0UTZCUmI2NXV0Qnhwb3lPUGxnUDkxcC1kOTQtOVg2NnNCVFZ5RW53ZFhXUW16SW9aRTRYZVN6NHNTc2NfSlN1d3c?oc=5)
+
+---
 
 ### [Vaccinations, Tafuri: "Teens Are at Risk from Meningococcal Disease—It's Essential to Get Them Vaccinated" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUZCRFpTZmd0dV9uS1hTdHZtS282eDktc1FWdURZeGV2T1B3eWRkVms4SVNwbl8yMnpaS0ZHUlA4dmtZZHp2TGpXNVRGcVhLeUQzVk5TYUk1TGtFZWtfanZKZGZrdURnZWUtelduMlE0TlNvZWxSX1N3NXpDX0Z4UUU2Nl8?oc=5)
 

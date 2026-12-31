@@ -3,9 +3,9 @@ layout: default
 title: "sickle cell disease (sickle cell disease and related diseases) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about sickle cell disease (sickle cell disease and related diseases). 12 articles, 1 related drugs."
+description: "Health news about sickle cell disease (sickle cell disease and related diseases). 15 articles, 1 related drugs."
 permalink: /news/sickle-cell-disease-and-related-diseases/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-31
 ---
 
 # sickle cell disease (sickle cell disease and related diseases) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about sickle cell disease (sickle cell disease and related diseases)?">
-<strong>sickle cell disease (sickle cell disease and related diseases)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>sickle cell disease (sickle cell disease and related diseases)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “sickle cell disease”
 </ul>
 </div>
 
-## Related News (12)
+## Related News (15)
+
+### [Two Vall d’Hebron studies help shed light on the variability of sickle cell disease - Vall d'Hebron Barcelona Hospital Campus](https://news.google.com/rss/articles/CBMisgFBVV95cUxQS2hBb1ZDSGdFRU8zWWh3akY5QUVMVzRDVU5WSmdiT1FPNzhTYUhzd29PYk9jYkQyMDdRUjBTUjlOdHlTQ1hnaUZJWHZaWUFmSlQxTlZWemp2TkpEcU85RWJadjRMNkVLVHk1am83MzRrVlUxYXJzSXU2eVNZclJqeHhrVTRCTlp0MXBFNkhoNWVROS1nNVdib0I1eFNsX1F6dGNNMzRDZzJicUc0RlFfQ3N3?oc=5)
+
+2026-12-29
+
+Source: [Vall d'Hebron Barcelona Hospital Campus](https://news.google.com/rss/articles/CBMisgFBVV95cUxQS2hBb1ZDSGdFRU8zWWh3akY5QUVMVzRDVU5WSmdiT1FPNzhTYUhzd29PYk9jYkQyMDdRUjBTUjlOdHlTQ1hnaUZJWHZaWUFmSlQxTlZWemp2TkpEcU85RWJadjRMNkVLVHk1am83MzRrVlUxYXJzSXU2eVNZclJqeHhrVTRCTlp0MXBFNkhoNWVROS1nNVdib0I1eFNsX1F6dGNNMzRDZzJicUc0RlFfQ3N3?oc=5)
+
+---
+
+### [Sickle Cell Disease: Chhattisgarh Screens 1.8 Crore People - Medical Dialogues](https://news.google.com/rss/articles/CBMirgFBVV95cUxOeUoxRWNENHY3eWF0SEdKT3I1Wm92RU1uMWFqZ0R0S2NwUER4OTlEaENhbHlNYTNyd0g1aTRQYTFvM1lnTFVubVUtY3hsQzdwN3NZZWNmNUdTb2xZSi0yR1dUWGNLZU5PbjFiZjEwTGxzczgzTXBDYlVlMEU4VkVfdm9uazlja2ljX1JFRkJscEZwNlY5UnpoWmwxQS1hZTZwZEljTXRiT2ZwczdVVXfSAbMBQVVfeXFMTTdMRm5US1pJcENPS0FrWmtvRmdXUWtCdkhneFg1cFVzVElZTUgyOVVvQWxzT0hWTk94SVhVZG1UWmZYamh3NGxPUlhwSVFFbXJQYmNtT2NGT1hTZnpmaTBjanBRcXFub2RrWkItUENPNUJSSGI0eDlXRjNTNExjVXlNTlBjZlpibHVXQmlKMkZFVDY1YjJEWWhMbmZxZTNjYkdoUkdKT1BFT3JHNWpRV25KWUk?oc=5)
+
+2026-12-26
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMirgFBVV95cUxOeUoxRWNENHY3eWF0SEdKT3I1Wm92RU1uMWFqZ0R0S2NwUER4OTlEaENhbHlNYTNyd0g1aTRQYTFvM1lnTFVubVUtY3hsQzdwN3NZZWNmNUdTb2xZSi0yR1dUWGNLZU5PbjFiZjEwTGxzczgzTXBDYlVlMEU4VkVfdm9uazlja2ljX1JFRkJscEZwNlY5UnpoWmwxQS1hZTZwZEljTXRiT2ZwczdVVXfSAbMBQVVfeXFMTTdMRm5US1pJcENPS0FrWmtvRmdXUWtCdkhneFg1cFVzVElZTUgyOVVvQWxzT0hWTk94SVhVZG1UWmZYamh3NGxPUlhwSVFFbXJQYmNtT2NGT1hTZnpmaTBjanBRcXFub2RrWkItUENPNUJSSGI0eDlXRjNTNExjVXlNTlBjZlpibHVXQmlKMkZFVDY1YjJEWWhMbmZxZTNjYkdoUkdKT1BFT3JHNWpRV25KWUk?oc=5)
+
+---
+
+### [Chhattisgarh screens 1.8 crore people for sickle cell disease, 3,488 facilities get NQAS certification:... - Medical Dialogues](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWHBMRjh6aTRfU3hsLUJ0SEFaZnFOUXVRVXZ0eWdmdmx4OGtjdGtDbEk5dldHVkdjWlNueHlvMW1pQVBaLTltX1ZzZWF1ZlBnamxaZmZZSmZ1Tk4zb0drX0NkTXpjSmlxZHFrTXo0VUFjaVZEYUdGQ2hRUkI3LXJlemdySDhvdHBIM2Exd3BTNkNGbUw0aW9pMC0ybGV2YmxZNUZYNUdtSldSWHJXbG1rSWVMQUtQa3g1QlRwamZIVHgzRFNPQV9RY1pmcldRcVFHcF8wakZlTW1wYjFwOFVBajhtOGxKMjlz0gHuAUFVX3lxTFAwNEdHY2lGT2NIaUdYMXBvN09YbjlXd21jRzk0Y3pJNmRaejhDcmp0UExLNGlrT2dxV09OY1hLbGZtaWhpN1hZYkl6QjV0NnFGNGRWMGg1ZG1EWXNlaEVjSU9wam9CZTVfUHQ5aVZfcS1nckpSc2k5TEVUeGNQNXJuUzhTdlNFa0FTSTI1eXcxV1RGSDNTZ2YtSlFWOVBKUTZRbkZYdjNaalA4cUQ0UTZCUmI2NXV0Qnhwb3lPUGxnUDkxcC1kOTQtOVg2NnNCVFZ5RW53ZFhXUW16SW9aRTRYZVN6NHNTc2NfSlN1d3c?oc=5)
+
+2026-12-26
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWHBMRjh6aTRfU3hsLUJ0SEFaZnFOUXVRVXZ0eWdmdmx4OGtjdGtDbEk5dldHVkdjWlNueHlvMW1pQVBaLTltX1ZzZWF1ZlBnamxaZmZZSmZ1Tk4zb0drX0NkTXpjSmlxZHFrTXo0VUFjaVZEYUdGQ2hRUkI3LXJlemdySDhvdHBIM2Exd3BTNkNGbUw0aW9pMC0ybGV2YmxZNUZYNUdtSldSWHJXbG1rSWVMQUtQa3g1QlRwamZIVHgzRFNPQV9RY1pmcldRcVFHcF8wakZlTW1wYjFwOFVBajhtOGxKMjlz0gHuAUFVX3lxTFAwNEdHY2lGT2NIaUdYMXBvN09YbjlXd21jRzk0Y3pJNmRaejhDcmp0UExLNGlrT2dxV09OY1hLbGZtaWhpN1hZYkl6QjV0NnFGNGRWMGg1ZG1EWXNlaEVjSU9wam9CZTVfUHQ5aVZfcS1nckpSc2k5TEVUeGNQNXJuUzhTdlNFa0FTSTI1eXcxV1RGSDNTZ2YtSlFWOVBKUTZRbkZYdjNaalA4cUQ0UTZCUmI2NXV0Qnhwb3lPUGxnUDkxcC1kOTQtOVg2NnNCVFZ5RW53ZFhXUW16SW9aRTRYZVN6NHNTc2NfSlN1d3c?oc=5)
+
+---
 
 ### [Canadian approval sought for oral therapy for sickle cell disease - Sickle Cell Disease News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNcVkwdTJsTnZtREhCWDUxcFUzc0Utd3pGUG9md05JVERkNGJIUGxiSHY0WW1tZF9EX1ItQkM3THUwVW1xZXo4cnN6c1hqZWdPQk1xb2kyMG1EdHRxSFk3M2ZRZlZxOU5zdy1UT25ENm9TSjZOVUl3MXdROU81dTRId3dvNHRSQ3FBbXVLMmpHT0lmNUota2x4bzlXeXk?oc=5)
 

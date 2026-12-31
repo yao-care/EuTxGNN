@@ -83,6 +83,26 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxQa
 
 ---
 
+### [Humo del tabaco también podría penetrar la piel de los niños y aumentar el riesgo de alergias](https://news.google.com/rss/articles/CBMikAFBVV95cUxPbzVfTV9abkptMEtVQ3VfU1B6eEZMWVRUNUdlOTNteVZhWFRIdGltN2tlLVI5ZDIzRnhhZXgwYzBZMHdpemJnSXZKSEpOLVV6OVA0QjBReHFjQm9QT000WUVTSjFGbXMzQm5Bc29wSnc1T1hLbkFqdFpHdVJwNGw2OVh2M0JOS1Z6dmhiQmttSXTSAYQBQVVfeXFMTVFzZE9ieDhSOGdqMTBNT0t2bmtaLXUwbU9ScjJ2RlpVN1BrSmtWLXNLbDAzc3hVeEVJZHdFNFdSX0Y0OWRWNm12MDRrNkE5Q2VTX004SEtMOGZHeDdNakNRY2F4MmJvOWxSeWVacTJ2ZTcyRlo3c3BWbXdXN1VsQkVUdkEw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">asma</span>
+
+<span class="news-basis">Link: “asma” → original (approved) indication</span>
+
+Source: [eltiempomx.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxPbzVfTV9abkptMEtVQ3VfU1B6eEZMWVRUNUdlOTNteVZhWFRIdGltN2tlLVI5ZDIzRnhhZXgwYzBZMHdpemJnSXZKSEpOLVV6OVA0QjBReHFjQm9QT000WUVTSjFGbXMzQm5Bc29wSnc1T1hLbkFqdFpHdVJwNGw2OVh2M0JOS1Z6dmhiQmttSXTSAYQBQVVfeXFMTVFzZE9ieDhSOGdqMTBNT0t2bmtaLXUwbU9ScjJ2RlpVN1BrSmtWLXNLbDAzc3hVeEVJZHdFNFdSX0Y0OWRWNm12MDRrNkE5Q2VTX004SEtMOGZHeDdNakNRY2F4MmJvOWxSeWVacTJ2ZTcyRlo3c3BWbXdXN1VsQkVUdkEw?oc=5)
+
+---
+
+### [Warning of drug shortage for catch-all bronchitis, pneumonia, & sinusitis remedy - The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">bronchitis</span> <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+---
+
 ### [El humo del tabaco puede aumentar el riesgo de alergias y asma infantil al penetrar en la piel](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQWlscjc5dW4yOU85WFZmRDA5M3F5c1FTTlB1UDk1R0FXa0hiQnpLR1JrN0hMVTB5aC0tVVNnQW1nZUJFcmt5TXZBOUNrNXMtcjdNSGhuam9qeXBUWmNfNUJ2ekZSX1dzZG5EcU4tX3VSLXNYbWMxS3RxTlhQVnFxc3V1WEhWNWpQbmFWQUJSQVhIY1dWQlRveEVRRkJxNy1LRnRsN3pKMUF4VVJYN3FYLUsyQmdhbk9tYmlYazFmZFRFRVQxYnU4blVEa1UxcUhUX1HSAewBQVVfeXFMT1VQVFFEQlIzSFFWNUozRUNobTJSRGc0TjBmOGYybzc1Yk1wSmZNdDF1R3lnTzN1NnNrT3E3SjFJOVRSLXpFVmc4cWIxSmwzYTA2dzB1d2VjbjliSjRKekxvdkRfMmp3OFhyYTJucHZjLWYtWW1ETmI4c0VaYlphMjQ5UDVTTUxtenJOelB4dzdZT1NQU1VmTGhDeVAwNTEwcTdzTXpxSWt5OXJMMWdLczg0RDJTd2FtZHJCUUtDazRtS1YzVG5PbnRVaXJieWZXSFNUNGdHdEhIR1NTQjlfVDIwM3dOOTg1czNxcGM?oc=5)
 
 2026-12-29 <span class="news-indication-tag">asma</span>
@@ -532,26 +552,6 @@ Source: [WPR](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnJqbjBzeTVNb
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcElfeXlSdTB3UnlxaURQQUJYaVhwZWtXc2NYcXMwckkyM0thMkFSMng2cFlSSjNsQUhpNFJmZk5Qekl2ZnI2ZENnOTlyekEzaTBrRmdEWDFua3ZlbGE2eUhSYV9LMzlWRkpwMmhEZ1RMcDVYbE9yY0xFT1d3cXdYeHgwM09qVWppSmRj?oc=5)
-
----
-
-### [Asthma and COPD medication pulled from use over seizure risk - The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxOTWZ0TnluQjdSREJLdlNjZG1EV2VqWE5IWF9CWW5UOFp3SEd4aDhzaDdjblBuOEtHQXZ0UTh4dFU5ZU4zZkc4SHY0Q2RXbmpqU3VROURZOWRWNzF3QjE0aTlwTzF0enVjSkZyODZOSmN6ZHBjX1MzSDZVdS1jMThlQW9GR2pTd9IBiwFBVV95cUxQVzU1VHhsUVJJZ3daMUdDU1BBaExLSWQ1bkJMQWxuTlZUclRwWU5WbkswUllMZW9YYWJFNjhWMldjd09oMGROaGRYbkFmS19rVk9IQm5xR211VjRFQ0szSEt3YW80UmhESFR6bE05WGlvQmhIWTVaYXFWdTBYVXg4SllrSlRlb0NpUlBZ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">asthma</span>
-
-<span class="news-basis">Link: “asthma” → original (approved) indication</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxOTWZ0TnluQjdSREJLdlNjZG1EV2VqWE5IWF9CWW5UOFp3SEd4aDhzaDdjblBuOEtHQXZ0UTh4dFU5ZU4zZkc4SHY0Q2RXbmpqU3VROURZOWRWNzF3QjE0aTlwTzF0enVjSkZyODZOSmN6ZHBjX1MzSDZVdS1jMThlQW9GR2pTd9IBiwFBVV95cUxQVzU1VHhsUVJJZ3daMUdDU1BBaExLSWQ1bkJMQWxuTlZUclRwWU5WbkswUllMZW9YYWJFNjhWMldjd09oMGROaGRYbkFmS19rVk9IQm5xR211VjRFQ0szSEt3YW80UmhESFR6bE05WGlvQmhIWTVaYXFWdTBYVXg4SllrSlRlb0NpUlBZ?oc=5)
-
----
-
-### [Santiago Quirce calls for more efficient treatments for severe asthma and rhinosinusitis](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM2dqTnh6djYtRU82bDZ5ZlZHV2FHNi1fV2xURlBsR0RlUzFJeFZ3M0d1MUdMSHk4cUR4cjlLOF9QQnlNUmNJOG5fX0VKbF9jdlRaeXVuWmRTN1dEQjg0SURiZUhJREhTeTQ2MV9fWjUxSDFDNXpvd3FpdUNubmtwZEhjYTY5b083aXFmaFhkTGlRRi1OSWt1NkUwS0pzTW1sRUdsS0llSWNlWHpQLWpFU0R4c1hvOTA1ck5sWkh4cUhHZ9IBxwFBVV95cUxQcEQ1MXJ5VC1kczlRXy1KUGplS3V2RUY1X2ZOamNYTllsLW8wSEdRV0JYSU80blVaSXNPYnFyd1piOVhNS2Fud1pyTlU2WXZlQ3pBdk9zRG1xMVFDMy1UUnRUaFlRMXdGUHYwZVluYkZoSVAtOXJlUlIwcUswSDBTYkpFb29pZ3JySmF3Szh5cUZ2NENhVmNfN3RuMWU1bld4Y0ZlbFR1dWp4ZUFTOXFydEFoVmVuRHpndzVSWU5mRnhuVkUwZERj?oc=5)
-
-2026-12-14 <span class="news-indication-tag">asthma</span>
-
-<span class="news-basis">Link: “asthma” → original (approved) indication</span>
-
-Source: [Demócrata](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM2dqTnh6djYtRU82bDZ5ZlZHV2FHNi1fV2xURlBsR0RlUzFJeFZ3M0d1MUdMSHk4cUR4cjlLOF9QQnlNUmNJOG5fX0VKbF9jdlRaeXVuWmRTN1dEQjg0SURiZUhJREhTeTQ2MV9fWjUxSDFDNXpvd3FpdUNubmtwZEhjYTY5b083aXFmaFhkTGlRRi1OSWt1NkUwS0pzTW1sRUdsS0llSWNlWHpQLWpFU0R4c1hvOTA1ck5sWkh4cUhHZ9IBxwFBVV95cUxQcEQ1MXJ5VC1kczlRXy1KUGplS3V2RUY1X2ZOamNYTllsLW8wSEdRV0JYSU80blVaSXNPYnFyd1piOVhNS2Fud1pyTlU2WXZlQ3pBdk9zRG1xMVFDMy1UUnRUaFlRMXdGUHYwZVluYkZoSVAtOXJlUlIwcUswSDBTYkpFb29pZ3JySmF3Szh5cUZ2NENhVmNfN3RuMWU1bld4Y0ZlbFR1dWp4ZUFTOXFydEFoVmVuRHpndzVSWU5mRnhuVkUwZERj?oc=5)
 
 ---
 

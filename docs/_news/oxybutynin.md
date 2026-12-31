@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Oxybutynin. 3 predicted indications."
 permalink: /news/oxybutynin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-31
 ---
 
 # Oxybutynin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Oxybutynin?">
-<strong>Oxybutynin</strong> currently has <strong>6 news articles</strong>, with 3 predicted indications.
+<strong>Oxybutynin</strong> currently has <strong>7 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Oxybutynin with the latest h
 <p><a href="{{ '/drugs/oxybutynin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Female inmate with ruptured stomach ulcer at jail, Adamsville AL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmFjcFNyUWxNa21lVVYwZFE4NlBBbU5rVF9uLThFakhubFRhbmxjdUpzN3Q0eGlCNDA4VTBQOG9qTDEyY3JaZVdQTjBDSFFFUXZjSWlLWE9XWTVsWWVfbFR6dlIybUl2ZWZzRnFadW1sOUV4d1FzUzNiRnJTVzRYUHVqTGhoRmQxRzFzTTlpMGsxM2U3YURvUWw5ZFRKaXQyMGFuaFk5VUlBVVFodWxSMy01Z0ltMzBmSVZYLTdZMUM2QkU?oc=5)
+
+2026-12-26 <span class="news-indication-tag">stomach ulcer</span>
+
+<span class="news-basis">Link: “stomach ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmFjcFNyUWxNa21lVVYwZFE4NlBBbU5rVF9uLThFakhubFRhbmxjdUpzN3Q0eGlCNDA4VTBQOG9qTDEyY3JaZVdQTjBDSFFFUXZjSWlLWE9XWTVsWWVfbFR6dlIybUl2ZWZzRnFadW1sOUV4d1FzUzNiRnJTVzRYUHVqTGhoRmQxRzFzTTlpMGsxM2U3YURvUWw5ZFRKaXQyMGFuaFk5VUlBVVFodWxSMy01Z0ltMzBmSVZYLTdZMUM2QkU?oc=5)
+
+---
 
 ### [Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCaGZzSmZTLVZockFrM3hpR1lVa2FtQXl4NlZnUGZjV3c3ejFyd0hsQ0tDSkhmbzBkOENxN3lvaXFpWUh4TU8xY0UtZlgyWHJ3T2xCTF8xdVA?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ceritinib. 9 predicted indications."
 permalink: /news/ceritinib/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Ceritinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Ceritinib?">
-<strong>Ceritinib</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+<strong>Ceritinib</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ceritinib with the latest he
 <p><a href="{{ '/drugs/ceritinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Predicting Gene Mutations in Non-Small Cell Lung Cancer From Incomplete Whole Slide Images: A Retrospective Study Using Differentiable Prototype Clustering and Gated Fusion](https://news.google.com/rss/articles/CBMitAJBVV95cUxNc01IVGQ0M3Z6T3NvRi0zdjNFZHpXUUVfQnJzVlNEUHhxYThNbGJLd1ItdUZCNFlzRUVNTjc3Y0FIOXMxREczXzV0a1VCWV9SNGdZcTlxZ0x4RTl5Rkp6c3ZRZmc3SDhMUWRiaHdqYVlLT0hYWGNOYVczSWNGODFCbGNoRW5xZ2xmZWlTM2laRGJCSGhnR05VdDk3SnVrS0hJR1lOLU9oX3hPMDdTV2w2RWxxNS1oeGxTR0FGUW9LN1ZQeTMxeFpPaXdPSXVFZm1YOHlXMWlyQ3RjQVlfWmtxejhmT1JabFFZRXhHSjN1dnc1X2p0Y2tkWWZueXpITHdtbjBfdElsMVQyUkV3VXV6dzFxLXFBRWFvT1FWNEtudWRLUk55aWxONkllXzJtZEc3SXdodA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitAJBVV95cUxNc01IVGQ0M3Z6T3NvRi0zdjNFZHpXUUVfQnJzVlNEUHhxYThNbGJLd1ItdUZCNFlzRUVNTjc3Y0FIOXMxREczXzV0a1VCWV9SNGdZcTlxZ0x4RTl5Rkp6c3ZRZmc3SDhMUWRiaHdqYVlLT0hYWGNOYVczSWNGODFCbGNoRW5xZ2xmZWlTM2laRGJCSGhnR05VdDk3SnVrS0hJR1lOLU9oX3hPMDdTV2w2RWxxNS1oeGxTR0FGUW9LN1ZQeTMxeFpPaXdPSXVFZm1YOHlXMWlyQ3RjQVlfWmtxejhmT1JabFFZRXhHSjN1dnc1X2p0Y2tkWWZueXpITHdtbjBfdElsMVQyUkV3VXV6dzFxLXFBRWFvT1FWNEtudWRLUk55aWxONkllXzJtZEc3SXdodA?oc=5)
+
+---
 
 ### [A Mom Says Her 4-Year-Old, Born With Butterfly Skin and Told Many Kids Don’t Survive Past 1, Asked Only for a Community Parade for His Make-A-Wish](https://news.google.com/rss/articles/CBMib0FVX3lxTE01Z2FLTmJ6UjBMVWZ5ekR1S3k2a0pQZ1hIUFotaWljTmJ0RmZWZktDMjlwQnAyOHY5d3o0SEd0NHF6ZzlXMTRTd1lwLW1jUzZidV9Ua3BwbnVNemU1RFJXOVlSNmd3WHJCQWEzM1A1Yw?oc=5)
 

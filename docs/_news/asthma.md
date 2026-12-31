@@ -3,7 +3,7 @@ layout: default
 title: "asma (asthma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about asma (asthma). 31 articles, 3 related drugs."
+description: "Health news about asma (asthma). 32 articles, 3 related drugs."
 permalink: /news/asthma/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about asma (asthma)?">
-<strong>asma (asthma)</strong> currently has <strong>31 news articles</strong> and 3 related drugs.
+<strong>asma (asthma)</strong> currently has <strong>32 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “asma” and lists the 
 </ul>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [Humo del tabaco también podría penetrar la piel de los niños y aumentar el riesgo de alergias](https://news.google.com/rss/articles/CBMikAFBVV95cUxPbzVfTV9abkptMEtVQ3VfU1B6eEZMWVRUNUdlOTNteVZhWFRIdGltN2tlLVI5ZDIzRnhhZXgwYzBZMHdpemJnSXZKSEpOLVV6OVA0QjBReHFjQm9QT000WUVTSjFGbXMzQm5Bc29wSnc1T1hLbkFqdFpHdVJwNGw2OVh2M0JOS1Z6dmhiQmttSXTSAYQBQVVfeXFMTVFzZE9ieDhSOGdqMTBNT0t2bmtaLXUwbU9ScjJ2RlpVN1BrSmtWLXNLbDAzc3hVeEVJZHdFNFdSX0Y0OWRWNm12MDRrNkE5Q2VTX004SEtMOGZHeDdNakNRY2F4MmJvOWxSeWVacTJ2ZTcyRlo3c3BWbXdXN1VsQkVUdkEw?oc=5)
+
+2026-12-30
+
+Source: [eltiempomx.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxPbzVfTV9abkptMEtVQ3VfU1B6eEZMWVRUNUdlOTNteVZhWFRIdGltN2tlLVI5ZDIzRnhhZXgwYzBZMHdpemJnSXZKSEpOLVV6OVA0QjBReHFjQm9QT000WUVTSjFGbXMzQm5Bc29wSnc1T1hLbkFqdFpHdVJwNGw2OVh2M0JOS1Z6dmhiQmttSXTSAYQBQVVfeXFMTVFzZE9ieDhSOGdqMTBNT0t2bmtaLXUwbU9ScjJ2RlpVN1BrSmtWLXNLbDAzc3hVeEVJZHdFNFdSX0Y0OWRWNm12MDRrNkE5Q2VTX004SEtMOGZHeDdNakNRY2F4MmJvOWxSeWVacTJ2ZTcyRlo3c3BWbXdXN1VsQkVUdkEw?oc=5)
+
+---
 
 ### [El humo del tabaco puede aumentar el riesgo de alergias y asma infantil al penetrar en la piel](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQWlscjc5dW4yOU85WFZmRDA5M3F5c1FTTlB1UDk1R0FXa0hiQnpLR1JrN0hMVTB5aC0tVVNnQW1nZUJFcmt5TXZBOUNrNXMtcjdNSGhuam9qeXBUWmNfNUJ2ekZSX1dzZG5EcU4tX3VSLXNYbWMxS3RxTlhQVnFxc3V1WEhWNWpQbmFWQUJSQVhIY1dWQlRveEVRRkJxNy1LRnRsN3pKMUF4VVJYN3FYLUsyQmdhbk9tYmlYazFmZFRFRVQxYnU4blVEa1UxcUhUX1HSAewBQVVfeXFMT1VQVFFEQlIzSFFWNUozRUNobTJSRGc0TjBmOGYybzc1Yk1wSmZNdDF1R3lnTzN1NnNrT3E3SjFJOVRSLXpFVmc4cWIxSmwzYTA2dzB1d2VjbjliSjRKekxvdkRfMmp3OFhyYTJucHZjLWYtWW1ETmI4c0VaYlphMjQ5UDVTTUxtenJOelB4dzdZT1NQU1VmTGhDeVAwNTEwcTdzTXpxSWt5OXJMMWdLczg0RDJTd2FtZHJCUUtDazRtS1YzVG5PbnRVaXJieWZXSFNUNGdHdEhIR1NTQjlfVDIwM3dOOTg1czNxcGM?oc=5)
 

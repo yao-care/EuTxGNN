@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Topotecan. 2 predicted indications."
 permalink: /news/topotecan/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Topotecan News
@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Topotecan with the latest he
 </div>
 
 ## Related News (50)
+
+### [Predicting Gene Mutations in Non-Small Cell Lung Cancer From Incomplete Whole Slide Images: A Retrospective Study Using Differentiable Prototype Clustering and Gated Fusion](https://news.google.com/rss/articles/CBMitAJBVV95cUxNc01IVGQ0M3Z6T3NvRi0zdjNFZHpXUUVfQnJzVlNEUHhxYThNbGJLd1ItdUZCNFlzRUVNTjc3Y0FIOXMxREczXzV0a1VCWV9SNGdZcTlxZ0x4RTl5Rkp6c3ZRZmc3SDhMUWRiaHdqYVlLT0hYWGNOYVczSWNGODFCbGNoRW5xZ2xmZWlTM2laRGJCSGhnR05VdDk3SnVrS0hJR1lOLU9oX3hPMDdTV2w2RWxxNS1oeGxTR0FGUW9LN1ZQeTMxeFpPaXdPSXVFZm1YOHlXMWlyQ3RjQVlfWmtxejhmT1JabFFZRXhHSjN1dnc1X2p0Y2tkWWZueXpITHdtbjBfdElsMVQyUkV3VXV6dzFxLXFBRWFvT1FWNEtudWRLUk55aWxONkllXzJtZEc3SXdodA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitAJBVV95cUxNc01IVGQ0M3Z6T3NvRi0zdjNFZHpXUUVfQnJzVlNEUHhxYThNbGJLd1ItdUZCNFlzRUVNTjc3Y0FIOXMxREczXzV0a1VCWV9SNGdZcTlxZ0x4RTl5Rkp6c3ZRZmc3SDhMUWRiaHdqYVlLT0hYWGNOYVczSWNGODFCbGNoRW5xZ2xmZWlTM2laRGJCSGhnR05VdDk3SnVrS0hJR1lOLU9oX3hPMDdTV2w2RWxxNS1oeGxTR0FGUW9LN1ZQeTMxeFpPaXdPSXVFZm1YOHlXMWlyQ3RjQVlfWmtxejhmT1JabFFZRXhHSjN1dnc1X2p0Y2tkWWZueXpITHdtbjBfdElsMVQyUkV3VXV6dzFxLXFBRWFvT1FWNEtudWRLUk55aWxONkllXzJtZEc3SXdodA?oc=5)
+
+---
 
 ### [Review Maps MicroRNA Links to CDK4/6 Inhibitor Resistance in Breast Cancer](https://news.google.com/rss/articles/CBMioAFBVV95cUxQN1BUM0lndGVsMm9jbk94RWRYVmZKUmJrMGtOWGJQN3R4NGp3eWhBNVU5MFdGSzZLNGF1d0JTenYxZnBWLU55VXZMcnA3NnZSNTZ3X3BqMHYxWnNiLWw3ZUEwRmE5Q2tfdS00elNZXzFETG1fblN0NjdxRzIxenJmajVJUTBOU3pwcWxlS21QcUlfZFRoVWtNcE1feUFVQzU1?oc=5)
 
@@ -523,16 +533,6 @@ Source: [Cure Today](https://news.google.com/rss/articles/CBMipgFBVV95cUxPaFRfQk
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxONXdhZGNSdXNsbGVlTTAtdXUyWmwwMFE3NGdFaVZMeGpBd21OWEROeVZKWkI2YjY1bWtRRjQ4cVZiSWJWVnMwWFI2TUl6S1RBN2ZKVW1GbEdXdk51a0FaenYwS2FzUEdIazVNXzRHbUY3NEZqdE5RVzZ0YkZEVTJ0Q19sbnI4RkVxbU5FOGJMODUwNFF6cHlrM2w5OA?oc=5)
-
----
-
-### [Dr Tarantino on AI-Based Patient Selection for Chemotherapy De-escalation in PHERGain and PHERGain-2 in HER2+ Early Breast Cancer](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWkJ3NGFacUVibERFV2tGUzJlRnZRcEg1Vnd0cW5PWC0xeWkxTXN0TWIzTHJuUDJQWVV6NzNBY21rcW82ZDRoVUVVdE43UHJrQ3FYeFlwZlNkZ3k3MTg0VHF2SHliQmd6QUJudVV0OWN1TkN0U0RNTWNXRWQ4UFpFTlBBTmRBOEEtUDViclM0bDVtYnV0RThTNXZ1cnhoZWlPVndvRFdiZUJHSnd1Y293WWozQTVRYS1XWHBJLS02SmhLdDhHYkRfZ0dWSDRIeTRuVTZGdkZjNUFZOUpLa2hvem85NlIxaFBqWThUQ3Fn?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWkJ3NGFacUVibERFV2tGUzJlRnZRcEg1Vnd0cW5PWC0xeWkxTXN0TWIzTHJuUDJQWVV6NzNBY21rcW82ZDRoVUVVdE43UHJrQ3FYeFlwZlNkZ3k3MTg0VHF2SHliQmd6QUJudVV0OWN1TkN0U0RNTWNXRWQ4UFpFTlBBTmRBOEEtUDViclM0bDVtYnV0RThTNXZ1cnhoZWlPVndvRFdiZUJHSnd1Y293WWozQTVRYS1XWHBJLS02SmhLdDhHYkRfZ0dWSDRIeTRuVTZGdkZjNUFZOUpLa2hvem85NlIxaFBqWThUQ3Fn?oc=5)
 
 ---
 

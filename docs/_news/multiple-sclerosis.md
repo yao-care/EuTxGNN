@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about esclerosis múltiple (multiple sclerosis). 50 articles, 2 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # esclerosis múltiple (multiple sclerosis) News
@@ -45,6 +45,14 @@ Source: [ConSalud](https://news.google.com/rss/articles/CBMigwJBVV95cUxONGp4MjZz
 2026-12-29
 
 Source: [Actu.fr](https://news.google.com/rss/articles/CBMihAJBVV95cUxPRkZ5eEJpVUt4SC1kdDkyLVBKYjdTSHBFbDdfRXJwV1EwNzcxTjNRODU2NmE3OTY2bFljLXJEODZqWTlTMmRMbFFVRElYLWRvUmU4MXFpNGcwQVh6MjhWUkoxakdyLVo4ZlZUSnZrbnk0eTFmVkwyMlhOSXpoYWlmYW1wYTRXck9Nam9XY04xT3JZV2RHZDBwRWptTkJOMGJ6aDRJekZHN25rd0k2c2M2ZWp2Z0x4YWE1NkMyQUVDT2pKZFZ5MVAxQUJEYXdNWEdaV29KZ0gwckdTdlNSVVlFSzBBTWdUc2tDUHRMSE5GMjZXbjNPZkJHU2N1VUU1cnRrWndjNg?oc=5)
+
+---
+
+### [La Princesa activa un programa para la esclerosis múltiple - Madrid Actual](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObDJxblhQYVlTbmNjREFyMW05OHMzV1RHUGtMekFReVE4MndLRHZoSHQ0UmpQQjdzZlhLNEZuSGk2anNqYVpKRzRmdmUxV2hoUGR2Smd4NThjNUNhaG1qZzF6bElMRXZ6MnhtT19nMXJJdFh1WWZMNGpYVnhPYUlhbHlIMXdEV084UW5Ib0lwdG1XRXZBSlpJZ2dmUUZuTUlCRGxlcktIOUNqX0ZZdkZDVVREOThTSUdocm5LWWljbkVkMmcyQlhzMA?oc=5)
+
+2026-12-29
+
+Source: [Madrid Actual](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObDJxblhQYVlTbmNjREFyMW05OHMzV1RHUGtMekFReVE4MndLRHZoSHQ0UmpQQjdzZlhLNEZuSGk2anNqYVpKRzRmdmUxV2hoUGR2Smd4NThjNUNhaG1qZzF6bElMRXZ6MnhtT19nMXJJdFh1WWZMNGpYVnhPYUlhbHlIMXdEV084UW5Ib0lwdG1XRXZBSlpJZ2dmUUZuTUlCRGxlcktIOUNqX0ZZdkZDVVREOThTSUdocm5LWWljbkVkMmcyQlhzMA?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ
 2026-12-06
 
 Source: [Cambridge University Press & Assessment](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMk5XaTk2M3U2TzFuQlB0dktEanFkWXU0Tk9EV2hSY0JFRUNBbFdaeDdfUXhySFlmT25nSWhDQml4eTZiZk93c0N2LTBIcFhFVjVYVUJ5ZjZLMjNaeFpzNzNQSUF2dEVNay01dTJmVng1a3owUmdPUGRjYndXRWw3MXZDOTg0UHVybmdIT0tJeXkxWmdST0FqQ2pTMF92THM0cElCckVET1o2dWwtQ1lpekxEbnBudGwzam9MT2ljZWtRLWtqbXprNHA2bDJMajFHa3FPbEtZVnlJYmdIMVZxX1QtTER1VzRidnE3dWJxR2szbGVhTUpMQ2dtODdyaUk?oc=5)
-
----
-
-### [Sclerosi multipla nei più giovani, la ricerca dell'Università del Piemonte Orientale svela il ruolo decisivo dell'intestino](https://news.google.com/rss/articles/CBMitwFBVV95cUxOSVVLU0lQc3hXYlBzM3duRnViaHdiMjZkYmhMdmhoQmszRFZEMTgzcHExNUdRS0tycDFOYWl4M3pfUk9LYjhCdkJqbHlhMC0zYnp0MXNHU0dIZHk2Z014ekhQd3dBdFdFMGhjblQ0WVVwYnpLVTZRblBsUWdkdkc2dGEtVGtocnZrZ3h3QThZSXRoR2NKRzZleWRkS05ReENCS2dSYzhNdEZ5c3g4bzZrRnFjbVRIbWs?oc=5)
-
-2026-12-06
-
-Source: [NovaraToday](https://news.google.com/rss/articles/CBMitwFBVV95cUxOSVVLU0lQc3hXYlBzM3duRnViaHdiMjZkYmhMdmhoQmszRFZEMTgzcHExNUdRS0tycDFOYWl4M3pfUk9LYjhCdkJqbHlhMC0zYnp0MXNHU0dIZHk2Z014ekhQd3dBdFdFMGhjblQ0WVVwYnpLVTZRblBsUWdkdkc2dGEtVGtocnZrZ3h3QThZSXRoR2NKRzZleWRkS05ReENCS2dSYzhNdEZ5c3g4bzZrRnFjbVRIbWs?oc=5)
 
 ---
 

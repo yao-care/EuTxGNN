@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pembrolizumab. 9 predicted indications."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Pembrolizumab News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Pembrolizumab with the lates
 
 ## Related News (50)
 
+### [Is Replimune (NASDAQ:REPL) Able to Keep Rising While Its First Approved Melanoma Medicine Reaches Patients?](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbG9ISkZHQnlCOUF5X0RUVWdxd0xPaDNJR3JuZGMxdlZiWGc3MUxZeTN3VUl2QV9xTkJIMlJYR0l1Rm1YcVZZcVA5c3FvTVlGNlZqZk1HblJuckZZY25CV2Q4SlFwRFJFWjQxVG1PM1V4d0NQMGhzZldXdHh0bmVSSm1CZ0NpSnV4Tmx5VUZteWJsbjVWdnQ0RndHalB0YmZxUDhaRmF4dUdNQXdXOF80eWRNYW1jamg2YUFHRUJXMTdPUjBvSmNLNGk5N2ZmaXRSbkFxVGZoT0l4dw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbG9ISkZHQnlCOUF5X0RUVWdxd0xPaDNJR3JuZGMxdlZiWGc3MUxZeTN3VUl2QV9xTkJIMlJYR0l1Rm1YcVZZcVA5c3FvTVlGNlZqZk1HblJuckZZY25CV2Q4SlFwRFJFWjQxVG1PM1V4d0NQMGhzZldXdHh0bmVSSm1CZ0NpSnV4Tmx5VUZteWJsbjVWdnQ0RndHalB0YmZxUDhaRmF4dUdNQXdXOF80eWRNYW1jamg2YUFHRUJXMTdPUjBvSmNLNGk5N2ZmaXRSbkFxVGZoT0l4dw?oc=5)
+
+---
+
 ### [Moderna-Merck Cancer Vaccine Shows Potential Beyond Melanoma, Bladder Cancer, Piper Sandler Says - Yahoo Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxOa3djcTdyRXBVb1lCUjR1T0ZvZjZCMXVmYThGdHl1b1ptUzY0WUFFMFJTUkw2d295UXVhd0RTd0Y1TDhLUF9xZVY5NFNhXy1qOURHalVyYjNXR0dQYmRvX2NrZzJEaEM5eG14QnJxeG9FNlgzM0MtMUs4VjdCLW5naUtfSVNXc0hOekEyYTFYNndtTnVCMVg2YndMdw?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
@@ -50,6 +60,16 @@ This page combines the AI-predicted indications for Pembrolizumab with the lates
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxOa3djcTdyRXBVb1lCUjR1T0ZvZjZCMXVmYThGdHl1b1ptUzY0WUFFMFJTUkw2d295UXVhd0RTd0Y1TDhLUF9xZVY5NFNhXy1qOURHalVyYjNXR0dQYmRvX2NrZzJEaEM5eG14QnJxeG9FNlgzM0MtMUs4VjdCLW5naUtfSVNXc0hOekEyYTFYNndtTnVCMVg2YndMdw?oc=5) · [Stocktwits](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYTlpbnIzaXRrblVMWGh3UHVDOXFGZkpHSWpWTEFSeUlmOXlkZUhvUHA3RkRaNFliOUNfXzJyU3dieFBYZTNtRGJhOGhfYTB3MGFsOVRXVUJSZWxwZWg5Rm9mSmVnM2kzakZXRWR4NHhEcGZzNV8xbUFtMzR0alRRT3JBQXczaXFsQWZZNFFVbDNpY3BHV09ULVhKMWJWRV9PdGxVSUh0aDZ5d2Y1QTB5dkF2MVdLUGtMRE5EY3NPWkxHQ2FHLUs3ZnlYeG9wUjh0VF9UTDRRYzVTc295RVRwazltLVRnT0hZb0tBT1R4cw?oc=5)
+
+---
+
+### [Una vacuna contra el melanoma y el osteosarcoma canino podría ayudar a las personas con cáncer - Diario Veterinario](https://news.google.com/rss/articles/CBMitwFBVV95cUxOVzFRbGZ6VDFQaS1heTNpX3Z2WV9HSWI5Y2g2X3VsQjdNbjFReTkxcWZvd1N1VHphNVZvSDZ0TzB3dHpkWksyeGcwLVoxbzRqMGYxVHVEeVZpOUVZeGlSZ0s3TkdqcThROG9EMkxYMS1VRGJpVG5vN0NQR2ItWjdsTTVVS2tvdDBwbXlnRlNOMUF6SV9PMTJuY21rLVFrNFl2RnpNYmpGZElIalRSSWE3c3BCVmpfR0E?oc=5)
+
+2026-12-28 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Diario Veterinario](https://news.google.com/rss/articles/CBMitwFBVV95cUxOVzFRbGZ6VDFQaS1heTNpX3Z2WV9HSWI5Y2g2X3VsQjdNbjFReTkxcWZvd1N1VHphNVZvSDZ0TzB3dHpkWksyeGcwLVoxbzRqMGYxVHVEeVZpOUVZeGlSZ0s3TkdqcThROG9EMkxYMS1VRGJpVG5vN0NQR2ItWjdsTTVVS2tvdDBwbXlnRlNOMUF6SV9PMTJuY21rLVFrNFl2RnpNYmpGZElIalRSSWE3c3BCVmpfR0E?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BYXVwQzQ5Tz
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxNV2lqS1pITU16bUFxdjdjYk85X1h4YXVRWXhPLTYweDJGLVhKSWFxZHNhVGloVHcyckRPT082ejFCT01FeWtSWmNUWmxPcjdRRnRRNmROLVQ1S0xFYVVPQU5UWEktYXBuT2VHZ0JTa213M0xnS3VGVHFNbG44NElPZm1xMEp2Y0g2b25ENHJ6QnFkcTdCRjBYeHJBQ3ZmeVZ0c3R4MVhYX0JoaTRod3k5Ukpkdw?oc=5)
-
----
-
-### [Melanoma Research Foundation Pilot Translational Awards 2027](https://news.google.com/rss/articles/CBMicEFVX3lxTE52YnpnUWgwYXhtZWVxejNjM3JkNFRQZmNuc19PdzllR1Zfd1RYazktcVJVUkNuMW56TDBiVExyVlAzclVfVU94WXhGelk4WDJ2bDRhbU1PRHJpWlYtYUJWYlYwSWE1cHBNRGstbmhEcm4?oc=5)
-
-2026-12-06 <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTE52YnpnUWgwYXhtZWVxejNjM3JkNFRQZmNuc19PdzllR1Zfd1RYazktcVJVUkNuMW56TDBiVExyVlAzclVfVU94WXhGelk4WDJ2bDRhbU1PRHJpWlYtYUJWYlYwSWE1cHBNRGstbmhEcm4?oc=5)
-
----
-
-### [Automated nanopore workflow matches Sanger variant detection in uveal melanoma samples](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdk1fMjRoUmVIMTN6bHRnamlEb2hlaC1ZcGxzNWxwWHFVUUh1bGRRdGYyY1pFYTRHMEVFcFN2WkwxTWlIcmtET0c0Z1ZOTmdBMFlNV2hLeHlNSC1rSl9EcUdBbjBWU0d2d3lVaTFGV2U2TFhWVGZlbk5FN1NSYUFXNTVYTkVMMTE5em9hOURfXzhmbjVZZWRLUHQ4TFVQc1BNUWNiUDRGNWlYWS1sSFV4cA?oc=5)
-
-2026-12-06 <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdk1fMjRoUmVIMTN6bHRnamlEb2hlaC1ZcGxzNWxwWHFVUUh1bGRRdGYyY1pFYTRHMEVFcFN2WkwxTWlIcmtET0c0Z1ZOTmdBMFlNV2hLeHlNSC1rSl9EcUdBbjBWU0d2d3lVaTFGV2U2TFhWVGZlbk5FN1NSYUFXNTVYTkVMMTE5em9hOURfXzhmbjVZZWRLUHQ4TFVQc1BNUWNiUDRGNWlYWS1sSFV4cA?oc=5)
 
 ---
 
