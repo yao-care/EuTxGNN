@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Givosiran. 9 predicted indications."
 permalink: /news/givosiran/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-31
 ---
 
 # Givosiran News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Givosiran?">
-<strong>Givosiran</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
+<strong>Givosiran</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Givosiran with the latest he
 <p><a href="{{ '/drugs/givosiran/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (8)
 
 ### [Why must people with phenylketonuria avoid the sweetener aspartame?](https://news.google.com/rss/articles/CBMiowFBVV95cUxNS3FqZW81Zi1fUUdxUmNjNGdzbkQxRHRlMGU4TWw0N0FVZ3EzdE93Vm9mZWt6SV9lbEN5NGdRUldFTVVqYWphRE5zYk9wVHFHbDR4dFY3eDNxYVpyVVhSMVpFU3pUMUFqN0RBU0U1M1pYT194TmdaZ1h0NFhmaUpqTmVob1BIa0NPaFdhakxsV0ZPMS1iUUEySDNkR0Z5bFdwVGJF?oc=5)
 
@@ -120,16 +120,6 @@ Source: [Porphyria News](https://news.google.com/rss/articles/CBMilwFBVV95cUxQYU
 <span class="news-basis">Link: “chronic hepatitis B” → predicted indication “chronic hepatitis B virus infection” (L5)</span>
 
 Source: [Briefs Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0JJRUhhTV9mamlaWUtNU0N6TTlIWUFPWkpsS1lUaFNVcjdhMmZEUlZGMkpHZ28wa2JYVkJaSHl4enpUTWdsdzV5b0FaUlZ1SmI5MGFMR3d3c2pTcUM3ZDJmS3NHZURqbmhGcEE5Ni01WENjOWtpbS1Lb3g2T2M4YnRIQ2ZId3RHVlFYWjRXLTk?oc=5) · [Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVXZIRVFleERlMUJteGtQcDNpbGZzZjFZT19BVThacGRpeDVTMnVRYnlnQ0RPY3NfaHIyTFA1czE3eGpWNU5LdTVyQnctTHBzOUhLMWxlUUlpQ2xtNFpvLTdGUWk0UXZQTXdkOHVwQ0JFWVhaVy1EbEpsR011REtDUzhmZF9oRXRERUd6eUItVm1pZw?oc=5)
-
----
-
-### [Serum hepatitis B virus markers reflect intrahepatic covalently closed circular DNA and transcriptional activity across chronic hepatitis B phases - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE16MllzVDd1NXMyQjMzQkcwWXpsREJYTnJLTnhXQWVnbE45MjZiejVramZvVzVzYW55NFBaaWxKUWd1azRlcHFFWFY0eU5saHpqS2lLZ3d2NXpUbzN3Z2VlemtidklzUU83ekE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">chronic hepatitis B</span>
-
-<span class="news-basis">Link: “chronic hepatitis B” → predicted indication “chronic hepatitis B virus infection” (L5)</span>
-
-Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE16MllzVDd1NXMyQjMzQkcwWXpsREJYTnJLTnhXQWVnbE45MjZiejVramZvVzVzYW55NFBaaWxKUWd1azRlcHFFWFY0eU5saHpqS2lLZ3d2NXpUbzN3Z2VlemtidklzUU83ekE?oc=5)
 
 ---
 

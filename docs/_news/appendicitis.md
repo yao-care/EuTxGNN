@@ -3,9 +3,9 @@ layout: default
 title: "ruptured appendix (appendicitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about ruptured appendix (appendicitis). 17 articles, 1 related drugs."
+description: "Health news about ruptured appendix (appendicitis). 20 articles, 1 related drugs."
 permalink: /news/appendicitis/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # ruptured appendix (appendicitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about ruptured appendix (appendicitis)?">
-<strong>ruptured appendix (appendicitis)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
+<strong>ruptured appendix (appendicitis)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “ruptured appendix” a
 </ul>
 </div>
 
-## Related News (17)
+## Related News (20)
+
+### [Fábio Jesus: "Não me preparei" for São Silvestre five months after appendicitis surgery](https://news.google.com/rss/articles/CBMiT0FVX3lxTE45T3N4T29kS1E3eGtDb19mWGxLaWcxUnBCWXpUVUxmS3Q2dUJKUkxCSWlyM3kteThhQnRld0E3MHBqTmx5dmdXQ0w5djI2SkU?oc=5)
+
+2026-12-30
+
+Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE45T3N4T29kS1E3eGtDb19mWGxLaWcxUnBCWXpUVUxmS3Q2dUJKUkxCSWlyM3kteThhQnRld0E3MHBqTmx5dmdXQ0w5djI2SkU?oc=5)
+
+---
+
+### [Patient with appendicitis en route to hospital, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOYjhiZFE1SFN0cGlaYXk4Mmc1b2Q1a3lpeUNiWEpIU184MDM1bngycFo2VXJPTTU5dzZ5dTFZYTBjTlJJaXBERU9zLTh3OHV6YlJJc0duRUpYLU42Vi1Ua0NBYTFueDRLRTNpaURnQUp0eUdpdXc5NFF4V0VMRGZLbzlzMHotSFZWeTVsX2NmRmNjWTlFTUdFdWNvc0FId09CSzVLTTlJRTBWeUNJaG9sal9rZV9XcHhFdFBvWDJ3cGdFRF84cWc?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOYjhiZFE1SFN0cGlaYXk4Mmc1b2Q1a3lpeUNiWEpIU184MDM1bngycFo2VXJPTTU5dzZ5dTFZYTBjTlJJaXBERU9zLTh3OHV6YlJJc0duRUpYLU42Vi1Ua0NBYTFueDRLRTNpaURnQUp0eUdpdXc5NFF4V0VMRGZLbzlzMHotSFZWeTVsX2NmRmNjWTlFTUdFdWNvc0FId09CSzVLTTlJRTBWeUNJaG9sal9rZV9XcHhFdFBvWDJ3cGdFRF84cWc?oc=5)
+
+---
+
+### [64-year-old man with possible appendicitis flare, Lugoff SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZEpfYWhIcE5wZFhYMXp6bkNyaHhYNXd0dmN6UjExMzZZYVFPVzJ1TlRwQXlKb0hMWTVBdEZYalE2S1AxZlFYS0xDUkNMSkFMREZEMC1RQ2JfdWNqUDNsb0lMOXVSM2V6N25jQ3VGazliV0lOTDk4cXlicFhPWVo4TmRscDAwNHBjTFN3S1ZGcmFGcU5PcU12U0ZkX1dpNHZfNTJwa3BacmNZU3FUTVdIVGNoenFEN28?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZEpfYWhIcE5wZFhYMXp6bkNyaHhYNXd0dmN6UjExMzZZYVFPVzJ1TlRwQXlKb0hMWTVBdEZYalE2S1AxZlFYS0xDUkNMSkFMREZEMC1RQ2JfdWNqUDNsb0lMOXVSM2V6N25jQ3VGazliV0lOTDk4cXlicFhPWVo4TmRscDAwNHBjTFN3S1ZGcmFGcU5PcU12U0ZkX1dpNHZfNTJwa3BacmNZU3FUTVdIVGNoenFEN28?oc=5)
+
+---
 
 ### [Simone Inzaghi has emergency appendicitis surgery; wife says he will return to Saudi Arabia in four days](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHZTZ6VnE4X2xla25na3ZpMG5SVW52bXlyNXNvSEk5R3FkaTV4X1JZQWNLcWRGYUlnZW9KRkM3cjZ6V1kxd0tTX2xQQXI3dEE?oc=5)
 

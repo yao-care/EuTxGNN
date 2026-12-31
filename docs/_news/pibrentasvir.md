@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pibrentasvir. 10 predicted indications."
 permalink: /news/pibrentasvir/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Pibrentasvir News
@@ -161,6 +161,16 @@ Source: [University of Arizona News](https://news.google.com/rss/articles/CBMikA
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Israel National News](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WTEhxRmoyaGdDaGZ1ZEpERU1VeFdqbFpWMGZDTHE5cVpnWDNyMC1uOFdtdnM5UDQtRVFGa1FQS0FrZnZETE54bC0xWUtpTk5TTUhiX0I0Wi1QZw?oc=5)
+
+---
+
+### [La OMS identifica 12 avances que marcaron la salud mundial en 2026 - Edición Médica](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUXZlN0MyZmRPWXNwRjB0Q1MwUGVTQkhLM2NUTVpFVFI3TFJKbm1ZMXNMVGFkNjlhUVRUSnlNZXZhTVhSQ0VSSUVuYjNiWnFPV3gxOG1kXy05VW9pY3JDUXI1MWI5S0VTVHJMbzFjcklham9qTzU0WW1hSi1kdVUxOHMtVWtDQ3hTSmJ1bXpWTzUzaGp1dEo4bG9kSU1Zd1FJRFRBUmFNZEFiTndwclU4cnJXcFk1bXFIRlVhd3hxLTJoQ1kzU3VVNjlQLTcwVFYtTEh6NGZHNDlEc2x3Q1hxSXNxMGNQNkU1UFE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Edición Médica](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUXZlN0MyZmRPWXNwRjB0Q1MwUGVTQkhLM2NUTVpFVFI3TFJKbm1ZMXNMVGFkNjlhUVRUSnlNZXZhTVhSQ0VSSUVuYjNiWnFPV3gxOG1kXy05VW9pY3JDUXI1MWI5S0VTVHJMbzFjcklham9qTzU0WW1hSi1kdVUxOHMtVWtDQ3hTSmJ1bXpWTzUzaGp1dEo4bG9kSU1Zd1FJRFRBUmFNZEFiTndwclU4cnJXcFk1bXFIRlVhd3hxLTJoQ1kzU3VVNjlQLTcwVFYtTEh6NGZHNDlEc2x3Q1hxSXNxMGNQNkU1UFE?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [The Ontario Federation of Labour](https://news.google.com/rss/articles/
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [mypanhandle.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOSlZZTHZuOF9MSU1aLXBMZXRta2xHdXY2TldJNmN4ck1jTjdMZE5GZ0xHQzU4QV8xQjBSS1FZTDFkSkg5UmlMXzcxWFNmcGtkVG1fRUNCeVNMNFRGaW5nU2RldkpNRlMwZHE2VHpEWk1tck40OUZaUUNlV294MDFySTg3dnZ6SlNrUzNBcGZ6UHRNM0pKNWtmN9IBngFBVV95cUxOa3VBQUNJRnVLUWR6al9sMlRmZkRMRzNqM25EZ3VDYzhjemJnM2FpTmJxMjI3NlNja19pR2d1bUFnamd4cnhKWWN2dG1McUFqOFpxa29ldXhjXzU2ay1FSzZFZExza2d6N1Q1TkZWTHE5WW5MTWE4UEVzZEJ3RGZzSGhGWF85SWRRR2pwanAtME5sZFdBVUE3NWI1UzUyQQ?oc=5)
-
----
-
-### [Finding a Cure for HIV with the Help of AI - amfAR | The Foundation for AIDS Research](https://news.google.com/rss/articles/CBMiekFVX3lxTE5FSDVpR2xwM19EdWF6Qzl3NHpXcHZsVjdVOEQ2bTl2TTdXc1A1V2NIaHkwMkc4bHpjM29HLTQ3Y3daNUJpOHdHdDV3NmFCMHRMLVpKeXd0d0gtNnVBS2gyVDNDSEFXbkdTbG8xRXZna282bWpERWtnS09n?oc=5)
-
-2026-12-17 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [amfAR | The Foundation for AIDS Research](https://news.google.com/rss/articles/CBMiekFVX3lxTE5FSDVpR2xwM19EdWF6Qzl3NHpXcHZsVjdVOEQ2bTl2TTdXc1A1V2NIaHkwMkc4bHpjM29HLTQ3Y3daNUJpOHdHdDV3NmFCMHRMLVpKeXd0d0gtNnVBS2gyVDNDSEFXbkdTbG8xRXZna282bWpERWtnS09n?oc=5)
 
 ---
 

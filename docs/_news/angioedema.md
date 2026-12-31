@@ -3,9 +3,9 @@ layout: default
 title: "angioedema News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about angioedema. 12 articles, 1 related drugs."
+description: "Health news about angioedema. 13 articles, 1 related drugs."
 permalink: /news/angioedema/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # angioedema News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about angioedema?">
-<strong>angioedema</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>angioedema</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “angioedema” and list
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Top 10 Angioedema stories of 2026 - Angioedema News](https://news.google.com/rss/articles/CBMicEFVX3lxTE42Qklxb1ZCU2dEazlNVWpTaC1Od0x5czlVVWR0UzVCOWtxNUh0d0lWcGxGWm0zLUxvVWowSFpTeTQtdW9aUFh5X1JNRm95T2NZZ3BmWkF1Q0FMWmN5Yk5wZWNNRURwN2FuWTlBUXRBREs?oc=5)
+
+2026-12-28
+
+Source: [Angioedema News](https://news.google.com/rss/articles/CBMicEFVX3lxTE42Qklxb1ZCU2dEazlNVWpTaC1Od0x5czlVVWR0UzVCOWtxNUh0d0lWcGxGWm0zLUxvVWowSFpTeTQtdW9aUFh5X1JNRm95T2NZZ3BmWkF1Q0FMWmN5Yk5wZWNNRURwN2FuWTlBUXRBREs?oc=5)
+
+---
 
 ### [Hereditary Angioedema: Trial Supports New Oral Rescue Treatment - Medical Dialogues](https://news.google.com/rss/articles/CBMisAFBVV95cUxOM21jWmxsOVE2TG1HbUpnc2FtU2FJb3puUkVWby1OdjlfaXN3ZW01eTBsTVBCLWxEQk1ydW1xWHlHX3ZCQXBEelJPUUxrUmNBNmU0V05seTQ4QURtbUZKSnhiLXlLZGd0bGx6LTVXczk2WnFBYWpXTWxIRzBaZ0ZvbFZOSzVnMDdRY01wV2QzNXpwOThxeW5OUWVSX0VHQTZDVE1UUjZwd3VTSTBlVFV1QtIBtgFBVV95cUxPd216RXc0RHRLVE5pbWQ2bUlpc2dESHRFTTBCVzRHV0VPb0VENEx4dkFJOWZtTU9FVENpVllaZU9OWTZ5ZVExX29oNm5qNk9vZTAzTWk5NUdISWNqd1ZpWXFfcmRvYXdOVHdIT0E5NmFpaGJDSTNSMHJfQ1ZvaDFfMlhZQXo4M3RrTlMxNWdUQXRGUWxsLUhUT2RYSTZIMjlYWlUwekk5dkIyUFJWQ2JzUHhEdGVHUQ?oc=5)
 

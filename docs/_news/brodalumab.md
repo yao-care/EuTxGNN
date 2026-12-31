@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Brodalumab. 10 predicted indications."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Brodalumab News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 </div>
 
 ## Related News (50)
+
+### [Balancing Psoriasis Control and Third-Trimester Biologic Use in Pregnancy - Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0Qwa1VsbS1Cd1RrRlQyc25TWEVfVjF3WnF4NWZabWg0ZVJKQkJhLUNzeVNpbV9TamxsRzZnM3N0WHE0OWp4RjVYc2lEVVFFZzZSenlwaWRMTnlhTUdVcjVydFRuZTBPUUJIa1ByWDJmVlkxVmhwcWlSNjBYSlJJUmlCT2hPTzVRR3lEVXUwOVYzVWtOdFpYSWZGenJDSnV6cWM2RGRRR0FRc2JBbV9IbQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0Qwa1VsbS1Cd1RrRlQyc25TWEVfVjF3WnF4NWZabWg0ZVJKQkJhLUNzeVNpbV9TamxsRzZnM3N0WHE0OWp4RjVYc2lEVVFFZzZSenlwaWRMTnlhTUdVcjVydFRuZTBPUUJIa1ByWDJmVlkxVmhwcWlSNjBYSlJJUmlCT2hPTzVRR3lEVXUwOVYzVWtOdFpYSWZGenJDSnV6cWM2RGRRR0FRc2JBbV9IbQ?oc=5)
+
+---
 
 ### [Baseline BMI and Psoriasis Severity Differed by Deucravacitinib Response](https://news.google.com/rss/articles/CBMingFBVV95cUxNcVBnX2hxMzJKRVNSWkl5aXYyS3JmU0pUUXNCcUw1b0hpckdUZnFRd3BXMi1Vb05LMTQ0bkpOMmJtMjFoYWRGWWYyVmlnc05vQUhJM3VCaG1JTV8tcnFBcXBrM3MyZ05URjczT3J4MGJHdWh1NzVqa2lhVXJlU2tTVjBNbVZQQjl0ZTkwWjBmbXpUR3lCOWd6WmJGNUhZZw?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Wales Online](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOU5x
 <span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
 
 Source: [DVM360](https://news.google.com/rss/articles/CBMixgFBVV95cUxQam10MThYdmhhcmMyYXY2NC0teTRlRWppQ0lIQkoyV1J2SXJvdUc3eEItb3Z5bnFGbVFMb2R6bVI2U0pQNkxzSkZCb3haSjcycFVOVmpyT2JKYk0yeGNCV0lRR3ZlZHZFaDdDRXhtd1ZTXzFoSzllOHlzRkRoNEt2QkdHRHFFUEs5NU5GSnZaUHNZSmpIZkQxVnZYQngyNkJKZ20yc0xvUU52eHVRUm1qSmdFVHZtMGJ3SnJQTVZPYXBYU3Q3R1E?oc=5)
-
----
-
-### [Die Haut vergisst nicht – warum Neurodermitis und Schuppenflechte immer wieder aufflammen](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlgydXJrYU9jOG56Q3pNNVc3YzVoNnpJM3ctQURmSkZxTzF0WERSa2JLOG0yTmhtQ0JmUVh4ZzZFeWZ6QjA2TF9oejZRUmwxaFJvbkUtdHZ6LWlCNHpPNl9OUnkwQlRiMEc3ZDQ4RW13V3laQTlYT3QzMTJlZWRMSzBOTExmaHhWTjFJbHBuVzh4TkNsQ045TmRGYlNieDUybnB0SldBeV9JLTVKWFBheUVzRU9idDkyMFNNSU9BWHpaYkhyUFltaV93N0ZTSHVieC1BeXQtMzVaVGc0YnViS3ozQ0tjc1hVZG1v?oc=5)
-
-2026-12-11 <span class="news-indication-tag">Schuppenflechte</span>
-
-<span class="news-basis">Link: “Schuppenflechte” → original (approved) indication</span>
-
-Source: [WELT](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlgydXJrYU9jOG56Q3pNNVc3YzVoNnpJM3ctQURmSkZxTzF0WERSa2JLOG0yTmhtQ0JmUVh4ZzZFeWZ6QjA2TF9oejZRUmwxaFJvbkUtdHZ6LWlCNHpPNl9OUnkwQlRiMEc3ZDQ4RW13V3laQTlYT3QzMTJlZWRMSzBOTExmaHhWTjFJbHBuVzh4TkNsQ045TmRGYlNieDUybnB0SldBeV9JLTVKWFBheUVzRU9idDkyMFNNSU9BWHpaYkhyUFltaV93N0ZTSHVieC1BeXQtMzVaVGc0YnViS3ozQ0tjc1hVZG1v?oc=5)
 
 ---
 

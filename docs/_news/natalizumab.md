@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Natalizumab News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 </div>
 
 ## Related News (35)
+
+### [Balancing Psoriasis Control and Third-Trimester Biologic Use in Pregnancy - Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0Qwa1VsbS1Cd1RrRlQyc25TWEVfVjF3WnF4NWZabWg0ZVJKQkJhLUNzeVNpbV9TamxsRzZnM3N0WHE0OWp4RjVYc2lEVVFFZzZSenlwaWRMTnlhTUdVcjVydFRuZTBPUUJIa1ByWDJmVlkxVmhwcWlSNjBYSlJJUmlCT2hPTzVRR3lEVXUwOVYzVWtOdFpYSWZGenJDSnV6cWM2RGRRR0FRc2JBbV9IbQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0Qwa1VsbS1Cd1RrRlQyc25TWEVfVjF3WnF4NWZabWg0ZVJKQkJhLUNzeVNpbV9TamxsRzZnM3N0WHE0OWp4RjVYc2lEVVFFZzZSenlwaWRMTnlhTUdVcjVydFRuZTBPUUJIa1ByWDJmVlkxVmhwcWlSNjBYSlJJUmlCT2hPTzVRR3lEVXUwOVYzVWtOdFpYSWZGenJDSnV6cWM2RGRRR0FRc2JBbV9IbQ?oc=5)
+
+---
 
 ### [Baseline BMI and Psoriasis Severity Differed by Deucravacitinib Response](https://news.google.com/rss/articles/CBMingFBVV95cUxNcVBnX2hxMzJKRVNSWkl5aXYyS3JmU0pUUXNCcUw1b0hpckdUZnFRd3BXMi1Vb05LMTQ0bkpOMmJtMjFoYWRGWWYyVmlnc05vQUhJM3VCaG1JTV8tcnFBcXBrM3MyZ05URjczT3J4MGJHdWh1NzVqa2lhVXJlU2tTVjBNbVZQQjl0ZTkwWjBmbXpUR3lCOWd6WmJGNUhZZw?oc=5)
 
@@ -388,16 +398,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOe
 <span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxNME9JMmJRZjUwXzlkdzZkcHlaWnFRV2hEa2gyaHA0dTNoQUxzSUhMVktTNWhUTmJoVklRNmhvYW03LUdxUlhVV0lsWmJIY3pMTmhJMHY3bFJBX1hPYzJaUnVCZ3VqWU5WeElGckJkT0VEdGJRX0RfcXhsN1ZJb0tKbmc5MVVNX2ROQVNCVVZNZnYzb3A3NUhxN1RYN0pPSVRJWkE?oc=5)
-
----
-
-### [Pantethin bremst Immunzellen bei Psoriasis - Biermann Medizin](https://news.google.com/rss/articles/CBMie0FVX3lxTE9UM01BVVRkck5MQXoxSmx2dDg1b2diWkpMZFpWMGx2ZldtaGw1Szg1NXRmcmZmUktfTjV1TWRmNE1FU3VvRWc4YU5ZV0hYS0poOVo2eUU1bDVjNk10SHFka0pCdlR6azJPMTNVcXBMV0hkREpaRXcyeTltQQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
-
-Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMie0FVX3lxTE9UM01BVVRkck5MQXoxSmx2dDg1b2diWkpMZFpWMGx2ZldtaGw1Szg1NXRmcmZmUktfTjV1TWRmNE1FU3VvRWc4YU5ZV0hYS0poOVo2eUU1bDVjNk10SHFka0pCdlR6azJPMTNVcXBMV0hkREpaRXcyeTltQQ?oc=5)
 
 ---
 

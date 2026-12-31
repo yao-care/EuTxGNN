@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Omalizumab. 9 predicted indications."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Omalizumab News
@@ -43,6 +43,46 @@ This page combines the AI-predicted indications for Omalizumab with the latest h
 
 ## Related News (50)
 
+### [Preserving Bone Health in Pediatric Atopic Dermatitis](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2NqLUdrWHF0a0w4dDU1d3pGY3Q0Z08ySExyNHVacjFCTmYwX0FqS3NLWkRmQjdhOHlTMzBlM0ZrWHc5VHduVnUyM0ZPR0FYRFp5S0NiZVBLWENiRTJfVS1zRGxKazdkTDlseDRnRF9pVlRDTXpzV0J5RzlWYXFncG5zM3puSm5CRk0zT2tRUm1Idw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2NqLUdrWHF0a0w4dDU1d3pGY3Q0Z08ySExyNHVacjFCTmYwX0FqS3NLWkRmQjdhOHlTMzBlM0ZrWHc5VHduVnUyM0ZPR0FYRFp5S0NiZVBLWENiRTJfVS1zRGxKazdkTDlseDRnRF9pVlRDTXpzV0J5RzlWYXFncG5zM3puSm5CRk0zT2tRUm1Idw?oc=5)
+
+---
+
+### [Late-Stage Atopic Dermatitis Program and Third Quarter Results: Nektar (NASDAQ:NKTR) Stock Trades on Heavy Volume](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTlNNVUVONUUtNDgxckxKWFlfVjFCMm9fN05XdTc0ck0zLWNrTks3SW94eDRXTXVoOGdDaVRJNlo0aVZwc3JEM1BVdjFhVUpzblhZZXk4Z2p1RFpCcUc1bklzRFF1cFVsaWZwTDc4Mi0xTFpUanlEQnRCQl9ZdVhuVi03WXUwRk1yTGFGRWphbVpCTk5NTV9PLV9NQnNTMlJCaXE2REVPNzNVMjdBYk9ITWZNN0JTdl9GZE1hR2VTM1ZXRGpUWllQMUl2bHFqQnp1Q3JxeTRyRXlOZTVqdHc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [kalkine.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTlNNVUVONUUtNDgxckxKWFlfVjFCMm9fN05XdTc0ck0zLWNrTks3SW94eDRXTXVoOGdDaVRJNlo0aVZwc3JEM1BVdjFhVUpzblhZZXk4Z2p1RFpCcUc1bklzRFF1cFVsaWZwTDc4Mi0xTFpUanlEQnRCQl9ZdVhuVi03WXUwRk1yTGFGRWphbVpCTk5NTV9PLV9NQnNTMlJCaXE2REVPNzNVMjdBYk9ITWZNN0JTdl9GZE1hR2VTM1ZXRGpUWllQMUl2bHFqQnp1Q3JxeTRyRXlOZTVqdHc?oc=5)
+
+---
+
+### [When Topicals Fall Short: Signs Atopic Dermatitis Needs Escalation - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxNamFDU1pMbU1KRkZGTmc1ZlN2TDhncURFNmVtdTBuQTAzU041Rm9uelItemlwSUdnUDVtUldqODk3ejVNekJTMkpEQmZndkFCZjZDeFdCUUd2U0pwZ2R2cGI1NlRrRFJHV2ljckZlQnpUc2dKTDYwS1poMzdqZHR3Q2ExeVVHRnJtbTczcU9XaHBYb1A2Ul9mNg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxNamFDU1pMbU1KRkZGTmc1ZlN2TDhncURFNmVtdTBuQTAzU041Rm9uelItemlwSUdnUDVtUldqODk3ejVNekJTMkpEQmZndkFCZjZDeFdCUUd2U0pwZ2R2cGI1NlRrRFJHV2ljckZlQnpUc2dKTDYwS1poMzdqZHR3Q2ExeVVHRnJtbTczcU9XaHBYb1A2Ul9mNg?oc=5)
+
+---
+
+### [Lower Omentin-Eosinophil Ratios Associated With Atopic Dermatitis Severity in Children](https://news.google.com/rss/articles/CBMisAFBVV95cUxQakIwQ1lka2VyNXBkVVJPRm44ZmlZOXZNNE9XdURNY3kzZGZIcG9nU3ZsZ0hWT2ppUGZMSXVSdUNhbV9YaE1QcklZSWRrTlZHWWdSdzNFQ2ZrNUFIUmVDMGhYRVVLaXUyTzg4LTRNdHBJQm1RV1EyZDVvSDhVaFRHNWE3WjNwZURMR3hZRWlpbWJqbDQ3NFE4SWw2ODBvcF8xcWdoNGNCTVZJb3VPMDN5WQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxQakIwQ1lka2VyNXBkVVJPRm44ZmlZOXZNNE9XdURNY3kzZGZIcG9nU3ZsZ0hWT2ppUGZMSXVSdUNhbV9YaE1QcklZSWRrTlZHWWdSdzNFQ2ZrNUFIUmVDMGhYRVVLaXUyTzg4LTRNdHBJQm1RV1EyZDVvSDhVaFRHNWE3WjNwZURMR3hZRWlpbWJqbDQ3NFE4SWw2ODBvcF8xcWdoNGNCTVZJb3VPMDN5WQ?oc=5)
+
+---
+
 ### [El humo del tabaco puede aumentar el riesgo de alergias y asma infantil al penetrar en la piel](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQWlscjc5dW4yOU85WFZmRDA5M3F5c1FTTlB1UDk1R0FXa0hiQnpLR1JrN0hMVTB5aC0tVVNnQW1nZUJFcmt5TXZBOUNrNXMtcjdNSGhuam9qeXBUWmNfNUJ2ekZSX1dzZG5EcU4tX3VSLXNYbWMxS3RxTlhQVnFxc3V1WEhWNWpQbmFWQUJSQVhIY1dWQlRveEVRRkJxNy1LRnRsN3pKMUF4VVJYN3FYLUsyQmdhbk9tYmlYazFmZFRFRVQxYnU4blVEa1UxcUhUX1HSAewBQVVfeXFMT1VQVFFEQlIzSFFWNUozRUNobTJSRGc0TjBmOGYybzc1Yk1wSmZNdDF1R3lnTzN1NnNrT3E3SjFJOVRSLXpFVmc4cWIxSmwzYTA2dzB1d2VjbjliSjRKekxvdkRfMmp3OFhyYTJucHZjLWYtWW1ETmI4c0VaYlphMjQ5UDVTTUxtenJOelB4dzdZT1NQU1VmTGhDeVAwNTEwcTdzTXpxSWt5OXJMMWdLczg0RDJTd2FtZHJCUUtDazRtS1YzVG5PbnRVaXJieWZXSFNUNGdHdEhIR1NTQjlfVDIwM3dOOTg1czNxcGM?oc=5)
 
 2026-12-29 <span class="news-indication-tag">asma</span>
@@ -60,6 +100,16 @@ Source: [Infobae](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQWlscjc5d
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
 
 Source: [HCP Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxQeWhOemc1N1NFSVBkU0o3TFdtSHU1ZW9TbjVYZjRWU2NDb0syYWxTcWJ1bThWcWJkUlEzWVB3SzFnV2k2cGFUN1M3dXltVDdMVWtUV1BnS1JxeEdPRkpDSUgyMzhaMFFvWE45OC1CQVh2bFc3STVhSFlYQnFFemxPY3pfR0NPNnhBd2c?oc=5)
+
+---
+
+### [Amgen and AstraZeneca advance new TSLP antibody into first-in-human asthma trial](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSXluei1NWHdnNkFFWVI4WVlLS1RhY055c2ppXzljM3BzZ1RZNWY4RGJTZWVYQWxnNGthekxwUmhYUTNCWkg0MmFUVmtWQVl1THFnMUVjOVo3cUtmRjlpd0hJelNQN1ZRTlQzYk9vLVFqT2t1LVY3bVhXNVhyLUFPeDFrMC05ZEF3TDNEY1VabURzcFQtRkJzNjBR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [AllSci](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSXluei1NWHdnNkFFWVI4WVlLS1RhY055c2ppXzljM3BzZ1RZNWY4RGJTZWVYQWxnNGthekxwUmhYUTNCWkg0MmFUVmtWQVl1THFnMUVjOVo3cUtmRjlpd0hJelNQN1ZRTlQzYk9vLVFqT2t1LVY3bVhXNVhyLUFPeDFrMC05ZEF3TDNEY1VabURzcFQtRkJzNjBR?oc=5)
 
 ---
 
@@ -100,6 +150,16 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZnU1TjNkR
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMUFPTnh0bnh0UHoxLUdmdGIzeW5VcFpobzhpMjdLSW9hQlg0M210Q3g4T0VULXp4ODR0LUZpRjN1UW5sLVJtRDhwRWMyYzZtSTB1eFNKeDd0VFlldTMyTzQxbl8zQkRLOFh1V3VrNzUwR2NHbDhKTGlhNl9ReVE5WFhhcldvUkxQR0l0SDJZUkY3ZTJiX3lFcnZOc21mLUZTeE1aWF9xQ2t2V0t2eG9tREVJWE9kQzhXdWc0enljamJCWW1Vc1QxMmc4NHhnQ3gydW5od0hpNDgxRVJxN0xDNGJsM21NdVhKb0RHcm1Sc09tNDdrVUHSAfsBQVVfeXFMTU1MeElSeEYwd3A3UHY0Ui0waEFKZGc2RWwwQ3dqS1J0a0hyeGNvVXRNTnB1T0hPaTRqcmpJd2k0Ulh6Z21YX203dTR1WV9TYU5sZWRfRDJYbXRZN3BpNmd6aXJpVVV6Q05SdlZLd1pVemNKRDJrdlpuWERreGtPOWktYXV6R2piU1hsQl9qNkdUcXNQb0ppUTZ6dWlzQTUxUmdzNjcxdkNBZ1Fja2RSOU81ZDB5UGlNMlFqQ3NNSEFkeUxCeG0tX3E2WFR6QkRQTjZISk1VbnQwVkx4NG54RGM4QVpFdkRodTBlTG9uMjZDZ085al9ZN2F3b00?oc=5)
+
+---
+
+### [Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
 
 ---
 
@@ -492,66 +552,6 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxOTWZ0Tn
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [Demócrata](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM2dqTnh6djYtRU82bDZ5ZlZHV2FHNi1fV2xURlBsR0RlUzFJeFZ3M0d1MUdMSHk4cUR4cjlLOF9QQnlNUmNJOG5fX0VKbF9jdlRaeXVuWmRTN1dEQjg0SURiZUhJREhTeTQ2MV9fWjUxSDFDNXpvd3FpdUNubmtwZEhjYTY5b083aXFmaFhkTGlRRi1OSWt1NkUwS0pzTW1sRUdsS0llSWNlWHpQLWpFU0R4c1hvOTA1ck5sWkh4cUhHZ9IBxwFBVV95cUxQcEQ1MXJ5VC1kczlRXy1KUGplS3V2RUY1X2ZOamNYTllsLW8wSEdRV0JYSU80blVaSXNPYnFyd1piOVhNS2Fud1pyTlU2WXZlQ3pBdk9zRG1xMVFDMy1UUnRUaFlRMXdGUHYwZVluYkZoSVAtOXJlUlIwcUswSDBTYkpFb29pZ3JySmF3Szh5cUZ2NENhVmNfN3RuMWU1bld4Y0ZlbFR1dWp4ZUFTOXFydEFoVmVuRHpndzVSWU5mRnhuVkUwZERj?oc=5)
-
----
-
-### [Asthma Drugs Market: Introduction of Indacaterol Plus Mometasone Drives Product Innovation as a Major Industry Trend](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQW5Mb2o4T0dacFBjVVBzWFFYRFI3MHNxOUJKc1J2T295cjdGSDJNX1ZiQmZuQjlldzJTWllfRXJoR0lFYlhJMXNWSWZHSFZTekV4RjVKT0tjU0xUUWQzMV9MQUpIaUhoQjBGTkVkSVQzbGRVVnNuRHkzdGRIaWJsX0dHT3hXR215djVraVVKblZvUQ?oc=5)
-
-2026-12-14 <span class="news-drug-tag">Indacaterol</span> <span class="news-drug-tag">Mometasone</span> <span class="news-indication-tag">asthma</span>
-
-<span class="news-basis">Link: “asthma” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQW5Mb2o4T0dacFBjVVBzWFFYRFI3MHNxOUJKc1J2T295cjdGSDJNX1ZiQmZuQjlldzJTWllfRXJoR0lFYlhJMXNWSWZHSFZTekV4RjVKT0tjU0xUUWQzMV9MQUpIaUhoQjBGTkVkSVQzbGRVVnNuRHkzdGRIaWJsX0dHT3hXR215djVraVVKblZvUQ?oc=5)
-
----
-
-### [Growth in the Asthma Disease Market Fueled by Shifts in Industry Demand](https://news.google.com/rss/articles/CBMiogFBVV95cUxQd1d3dEFiMDFSN2pVbmlwbWdDQ0RqMWxselppWEdrTHp2a2FDVzNzRGk1aExBd0lJZWhQMnFhZjBaR1NTU1oxMWxVZ0MtcVM2UENlVmhzNGFmdEo2WkxIZWhLVUE1WDhCaGhlekU1VFYtM1BKQU9uaHU1Z2JBRVU4VldSblpuV29BQ2xKXzRHVlVoTGNUYUFTdmtzTHJLZ0lySkE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">asthma</span>
-
-<span class="news-basis">Link: “asthma” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxQd1d3dEFiMDFSN2pVbmlwbWdDQ0RqMWxselppWEdrTHp2a2FDVzNzRGk1aExBd0lJZWhQMnFhZjBaR1NTU1oxMWxVZ0MtcVM2UENlVmhzNGFmdEo2WkxIZWhLVUE1WDhCaGhlekU1VFYtM1BKQU9uaHU1Z2JBRVU4VldSblpuV29BQ2xKXzRHVlVoTGNUYUFTdmtzTHJLZ0lySkE?oc=5)
-
----
-
-### [Omalizumab | Description, Development, Mechanism of Action, Approval History, & Side Effects](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5Q2w3a3dkemJXTWNDNFdMOWhWbEVldG9heDQ5dWxYeE8tMWI2WUdkQmloWmY4SU9OenVBMW43QmRFZ1JsZ2thVWlDZWVPbDctbmRIME14MHU?oc=5)
-
-2026-12-14 <span class="news-drug-tag">Omalizumab</span>
-
-<span class="news-basis">Link: “omalizumab” → the news mentions this drug</span>
-
-Source: [Britannica](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5Q2w3a3dkemJXTWNDNFdMOWhWbEVldG9heDQ5dWxYeE8tMWI2WUdkQmloWmY4SU9OenVBMW43QmRFZ1JsZ2thVWlDZWVPbDctbmRIME14MHU?oc=5)
-
----
-
-### [Quando l’asma grave somiglia a una vasculite, un indizio può arrivare dai capillari delle dita](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPS3FPaDd5TmNybWpxbjd5SGRTS2RoMTFMVm9VUGRHM2FYNUFVYXppeWJ6ajNtb0d2NVYtR0FDalBZcmRHellOQ1E2MHVwRHRka1gyMy01elBDQXhfMkoya2NMRGJUczh3OWJCcm5GR09vM1lUdzVENi1vMTNvdW8zS0thcFBqQWpnWk1uU1pwbU5Da0JGbDZZdVVvRFdWRVNXOFZpSUoyejhVT19wWWlvYVViREY3Skd4dXA1OEtDVzBMR0dZTUJFWmJnQmZCMmN1ZExfMlZ4UndCQ0FYVlpPS2hWdDdUMW8?oc=5)
-
-2026-12-13 <span class="news-indication-tag">asma</span>
-
-<span class="news-basis">Link: “asma” → original (approved) indication</span>
-
-Source: [Mondosanità](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPS3FPaDd5TmNybWpxbjd5SGRTS2RoMTFMVm9VUGRHM2FYNUFVYXppeWJ6ajNtb0d2NVYtR0FDalBZcmRHellOQ1E2MHVwRHRka1gyMy01elBDQXhfMkoya2NMRGJUczh3OWJCcm5GR09vM1lUdzVENi1vMTNvdW8zS0thcFBqQWpnWk1uU1pwbU5Da0JGbDZZdVVvRFdWRVNXOFZpSUoyejhVT19wWWlvYVViREY3Skd4dXA1OEtDVzBMR0dZTUJFWmJnQmZCMmN1ZExfMlZ4UndCQ0FYVlpPS2hWdDdUMW8?oc=5)
-
----
-
-### [Omalizumab add-on therapy reduces exacerbations among responders: A pooled NNT analysis from 5 phase 3 studies - ERS - European Respiratory Society](https://news.google.com/rss/articles/CBMigwFBVV95cUxNY0xqZHUyMWZUU3BNSUUxMlMxemQ0NzNIV1psMHlpUDRFQnUtc2dPTjRzMlE3SDhfYXAwTzhCZGNib0dpZF9NQlBoektPOXBhaHprMU4wWjBIZDA4cjRCbmlBR01sQWxyN3piVWNLMFVBVVVFUzlaZ3dvUVpPbjlzOUw5UQ?oc=5)
-
-2026-12-12 <span class="news-drug-tag">Omalizumab</span>
-
-<span class="news-basis">Link: “omalizumab” → the news mentions this drug</span>
-
-Source: [ERS - European Respiratory Society](https://news.google.com/rss/articles/CBMigwFBVV95cUxNY0xqZHUyMWZUU3BNSUUxMlMxemQ0NzNIV1psMHlpUDRFQnUtc2dPTjRzMlE3SDhfYXAwTzhCZGNib0dpZF9NQlBoektPOXBhaHprMU4wWjBIZDA4cjRCbmlBR01sQWxyN3piVWNLMFVBVVVFUzlaZ3dvUVpPbjlzOUw5UQ?oc=5)
-
----
-
-### [Is It Okay to Use Self-Tanners if You Have Atopic Dermatitis? - Yahoo Health](https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1lINnFaU2d4VER3cU5zYVZLT2JYUkk2bC1FUU5xUFRFQlFEd20wVkVvajJXaWVBVzlFNmw1OHZoTE54MkJXbkFEVnREVkdrTUpLNWsxcHJiRl85RThjRTlxVnlIeE1Ld1JoMUp2blFCSm5jRnU2MkR3LVVXN29Vem55Uk96WkFJVEtla0dzNlRucjRNSTJ0NVN2bi0xc29ZSU1tNDgwQW5VOGkzNmNsOGpWQQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5); “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
-
-Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1lINnFaU2d4VER3cU5zYVZLT2JYUkk2bC1FUU5xUFRFQlFEd20wVkVvajJXaWVBVzlFNmw1OHZoTE54MkJXbkFEVnREVkdrTUpLNWsxcHJiRl85RThjRTlxVnlIeE1Ld1JoMUp2blFCSm5jRnU2MkR3LVVXN29Vem55Uk96WkFJVEtla0dzNlRucjRNSTJ0NVN2bi0xc29ZSU1tNDgwQW5VOGkzNmNsOGpWQQ?oc=5)
 
 ---
 

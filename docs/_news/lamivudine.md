@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Lamivudine. 5 predicted indications."
 permalink: /news/lamivudine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Lamivudine News
@@ -136,6 +136,16 @@ Source: [The Borgen Project](https://news.google.com/rss/articles/CBMiU0FVX3lxTE
 <span class="news-basis">Link: “epatite” → original (approved) indication</span>
 
 Source: [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMingFBVV95cUxPOFBaTjZCYkh5SGF6WndjTmltd3h4ZHpxT0J2alhCbjJtTElLaHQ1YzVKSUtKWjA1MDZRQzJzZm92MDgyX1lpX0lWOE9sN3pybDg1OGo0VmpkdFhDejk3a0ZTdHBLZFR2TEt2X0hXV2M3c0hoMWlhYWxVcWVEbFhMWF9QQXh6YlVsQVczaGNORW5rTzJkSnJoNXptVWpTQQ?oc=5)
+
+---
+
+### [La OMS identifica 12 avances que marcaron la salud mundial en 2026 - Edición Médica](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUXZlN0MyZmRPWXNwRjB0Q1MwUGVTQkhLM2NUTVpFVFI3TFJKbm1ZMXNMVGFkNjlhUVRUSnlNZXZhTVhSQ0VSSUVuYjNiWnFPV3gxOG1kXy05VW9pY3JDUXI1MWI5S0VTVHJMbzFjcklham9qTzU0WW1hSi1kdVUxOHMtVWtDQ3hTSmJ1bXpWTzUzaGp1dEo4bG9kSU1Zd1FJRFRBUmFNZEFiTndwclU4cnJXcFk1bXFIRlVhd3hxLTJoQ1kzU3VVNjlQLTcwVFYtTEh6NGZHNDlEc2x3Q1hxSXNxMGNQNkU1UFE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Edición Médica](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUXZlN0MyZmRPWXNwRjB0Q1MwUGVTQkhLM2NUTVpFVFI3TFJKbm1ZMXNMVGFkNjlhUVRUSnlNZXZhTVhSQ0VSSUVuYjNiWnFPV3gxOG1kXy05VW9pY3JDUXI1MWI5S0VTVHJMbzFjcklham9qTzU0WW1hSi1kdVUxOHMtVWtDQ3hTSmJ1bXpWTzUzaGp1dEo4bG9kSU1Zd1FJRFRBUmFNZEFiTndwclU4cnJXcFk1bXFIRlVhd3hxLTJoQ1kzU3VVNjlQLTcwVFYtTEh6NGZHNDlEc2x3Q1hxSXNxMGNQNkU1UFE?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Source: [New Age BD](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNWZjcj
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMWRaLVo4UTZxcVdRTk9RUmgzb1AyRVpTR3FHX3c0ckxwSDg2WnFDLU5hdlNCQWY2YUZSVDRjbjBPM0NQSm5RRG5zWnJuamVnd2VNajU2TVlSckt0SVJadDYtNDdRUGctQ2N3Wk5pNkExWU04QWIwOGd6VGpLdHN0VUk1VkpPWGE2QzZTVnFJemdoUkFKcWdFM0ttY3ROU3hGVzA5WTJFcjhocjVMTC1Hb2kxbmh4NVlvN1EwalhZWWNwTkc2Sm51VG1DWDNRZ0UxT3J4cDlKV1XSAd4BQVVfeXFMTklWTEJYS1ptYnVHaGowNld5Y3dxc0tVSkJ0LURyUFFzRGIybUF2cWkxVmpuRG5qc0ZKSnNGamx3QVRVcms2VGpMMmtaUkdzMUJqRFVqMC1LeUxBTUYzaVd3cDJSM1Y4T1Zyb0NaVEdHWUowQWlINnN1aFBZc09QMzIzWXQtMXFyVjZYQTFEcHFXMW5adGw1SHVCXzR4ei0zUVpOVERjWGRyTHJJanhmQmU1S3p5UWlWYWNpRU1tTHI2VU9rSDRISllMUlZyT1VCdlFrTnpQMjBwdHlvTXl3?oc=5)
-
----
-
-### [Hepatitis E virus found in 2.37% of blood donors tested in MP, 23% pigs test positive for antibodies - The Times of India](https://news.google.com/rss/articles/CBMigAJBVV95cUxQMTVIbnZwRzZXWENjVmZVdzVnd0xUNVBmUEFORW9HektnODJnSEdIYmFSQnFPYTczR29RN0s1UXpEWjBVMmk1N0o3Vk8tcklyU1J5T25fUzRnYVR0bFl2S1ViY2V2V0Q4bWVlUktjcVZlQjRjXzVSbmtfeFdPWDNCd1RGalY1ellpdEQxVTNsYkMtQ3o1NEx4YTJVdEVIOGoyUE9uTjBHSm5XekdFZkVteXlSRnY3M191VUV3VlVhU1NNMk0xQUJfRGg5MUQxSFF5YTBTREwwV1JmTjZjY3pCQUc1U1g0OUZrNlFXTmhOREI2WmRranRMQm16dlNuRFJQ0gGGAkFVX3lxTE9qcnZwQW1fbmt4dDdrdlo1SHdaUGd2T296SHpWQWVadXpvQ3FHQ19NMWVuOURoYk1OTFpORjhaZmpJREhkbFd6OWYtY2tkS0QxYTM0NmFvWHpwQ1YyeGduRjd1TktkUmREbFRFVEhTLWs2eGNONTU0dGVlZUtFWXBtUjR1dkJPQUM2TURLV2x5a3VtMnk5Y3pCbnpnYXZsc0RyY2c0TlNmZ3FKSUNmYkFVZWhyZkdtWFFsaDFIUDlNQUJWWUhKNlBJSUNoSXRJOEt5aGp2YlZYZTVEZWk5MmJOeTlQZ0V0UnJMemFhODI0WE1IYmVLbGEycGFZSEpHRUlVR0pidkE?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMigAJBVV95cUxQMTVIbnZwRzZXWENjVmZVdzVnd0xUNVBmUEFORW9HektnODJnSEdIYmFSQnFPYTczR29RN0s1UXpEWjBVMmk1N0o3Vk8tcklyU1J5T25fUzRnYVR0bFl2S1ViY2V2V0Q4bWVlUktjcVZlQjRjXzVSbmtfeFdPWDNCd1RGalY1ellpdEQxVTNsYkMtQ3o1NEx4YTJVdEVIOGoyUE9uTjBHSm5XekdFZkVteXlSRnY3M191VUV3VlVhU1NNMk0xQUJfRGg5MUQxSFF5YTBTREwwV1JmTjZjY3pCQUc1U1g0OUZrNlFXTmhOREI2WmRranRMQm16dlNuRFJQ0gGGAkFVX3lxTE9qcnZwQW1fbmt4dDdrdlo1SHdaUGd2T296SHpWQWVadXpvQ3FHQ19NMWVuOURoYk1OTFpORjhaZmpJREhkbFd6OWYtY2tkS0QxYTM0NmFvWHpwQ1YyeGduRjd1TktkUmREbFRFVEhTLWs2eGNONTU0dGVlZUtFWXBtUjR1dkJPQUM2TURLV2x5a3VtMnk5Y3pCbnpnYXZsc0RyY2c0TlNmZ3FKSUNmYkFVZWhyZkdtWFFsaDFIUDlNQUJWWUhKNlBJSUNoSXRJOEt5aGp2YlZYZTVEZWk5MmJOeTlQZ0V0UnJMemFhODI0WE1IYmVLbGEycGFZSEpHRUlVR0pidkE?oc=5)
 
 ---
 

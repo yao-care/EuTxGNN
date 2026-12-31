@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about Schlaganfall (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Schlaganfall (stroke) News
@@ -80,6 +80,14 @@ Source: [HCP Live](https://news.google.com/rss/articles/CBMiowFBVV95cUxOdkFZU3Vu
 
 ---
 
+### [Person reported with possible stroke at Pelham Manor, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxObi1ON3o5WU12emxKbGxsYXM1anZCY2NibHl6R09ISjZPa3NkVDlraEd5d3AyUmlaSThhUDFOVV9MR1BpQ3pMUFR2aGZqTXpHeGlheXNXa2s0SmVCOFZDdmNsTEZCNFQwN00xRjJKbU5sNG1CdG9CYmdOUG5CZDd6OWlpem5renVBaUgwZUczLW5ZTnpDTVFadThoaHdDLVN2NG5LMlpPblAwR3BDQW13RXZWcklabkQwWFU5cA?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxObi1ON3o5WU12emxKbGxsYXM1anZCY2NibHl6R09ISjZPa3NkVDlraEd5d3AyUmlaSThhUDFOVV9MR1BpQ3pMUFR2aGZqTXpHeGlheXNXa2s0SmVCOFZDdmNsTEZCNFQwN00xRjJKbU5sNG1CdG9CYmdOUG5CZDd6OWlpem5renVBaUgwZUczLW5ZTnpDTVFadThoaHdDLVN2NG5LMlpPblAwR3BDQW13RXZWcklabkQwWFU5cA?oc=5)
+
+---
+
 ### [Common medications could quietly trigger a stroke-causing heart condition, experts warn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZnU1TjNkRjRNd0htdFJ6SXJYNE5sY0Y2aDhmbWY0M0RxUDVpV1dBWmtGWmUxc3gxYTdLSTNxM1ItSE5nTFRnTlVBNEYzM1pTNXZneFRQUTFza0dQQTdmWTJfMFIyNEMxczdpTkxkVTVnQlR4WmdxQUtKTW5oeUZ2bHhJQW9IYnVQX2lrLQ?oc=5)
 
 2026-12-27
@@ -117,6 +125,14 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYjJj
 2026-12-26
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxOTnY1Z2huUTAyMkdEZGVabFBFWFlJTElWX2tPbEZEVndYOFdVRWFwaHZLNmhuWHBSVUVBUGllLUxNdkJoSDdUWUNURGlRbnJ2SDN3NFdKYWVUWmxlMW1lQmlaM3F2cElBSXlCNnllYkNmZi1aSnJMVEtac1gxak9xS1BqMmQxSkdmZU5MSURicmVKRUVlb0N2VGVUT04xWVByTlZWdQ?oc=5)
+
+---
+
+### [Person having a possible stroke at Life Revitalization Center, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQVzNJbzdxLVh6RWNIRGtYY0lieGRSeEZvOGlJZTlxU3Z6ckZjSm11NkF0OFh6MUt4TV81WXROVTEwUTZaTzlmWjhfdUFEZzBjMS04M0NndFh0UFVaejdHaE5TZGFJVW8yLXZ0eWFldU5NcXRMSTBIQTUwbE1PUW56cTU2VzluZWozOXZZOTBIWUpCeDJyMmhWU21tYkVWblFaLVl6bVNpaVpnSE9yNWpZcS1VOU9uZHl1bzFWYm16VlBMWXp4UURyNVl6XzlZbFU?oc=5)
+
+2026-12-26
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQVzNJbzdxLVh6RWNIRGtYY0lieGRSeEZvOGlJZTlxU3Z6ckZjSm11NkF0OFh6MUt4TV81WXROVTEwUTZaTzlmWjhfdUFEZzBjMS04M0NndFh0UFVaejdHaE5TZGFJVW8yLXZ0eWFldU5NcXRMSTBIQTUwbE1PUW56cTU2VzluZWozOXZZOTBIWUpCeDJyMmhWU21tYkVWblFaLVl6bVNpaVpnSE9yNWpZcS1VOU9uZHl1bzFWYm16VlBMWXp4UURyNVl6XzlZbFU?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQe
 2026-12-20
 
 Source: [Daily Express](https://news.google.com/rss/articles/CBMilwFBVV95cUxOeVF1Ui1RRGh0aHktR0l2cEd6SldGYnZkRDhNN3R6Mk1XTXhicHNjdE55RDhOOTVhWklSTDNoUGZnMm53RXdyb3hmcGFtYzBpMlRwS0cxbFNSbXJVbTRGbFVIc1lSRC12R1FzLUlhZW1FQUdxVFpfT0NJZUVodHJ6NWZuR3dhaTh3M0J4Ump6cUdGTF9kT2ww0gGcAUFVX3lxTE9sWGtNVHU0SnEtZDZvQXRNc1p0bHFEeGl1TjNsN0M0VjJGbGpWU3htdnp6UE45M3dXMEVRMFBtaUl3WGdiczhlMXRiMzRNZWU3VUNQQzZvYTNUMmRJaFhZQ2EyNU54VE5lZXVSOFdZNk9COGdhdkE4ZXN1NjRmRlJITGhpRVozQmFsd21Gbkt6R2lqNGhrU3dWbW5XaA?oc=5)
-
----
-
-### [Ocho de cada diez ciudadanos desconocen que la gripe aumenta el riesgo de infarto o ictus - EFE Salud](https://news.google.com/rss/articles/CBMiakFVX3lxTFBnMTlRejRDQTI2Qk5QZWdkWEJtclZ3UGlWb0xQNXpNMTZLaTc5R3UxZjJRNFprRmxLUURPUzFNcWlXLVEwbEFaMFBZaFZqb2VUVHZLdXJOMFVmSEJNRkF2WnJvYlZnVFFBNVE?oc=5)
-
-2026-12-20
-
-Source: [EFE Salud](https://news.google.com/rss/articles/CBMiakFVX3lxTFBnMTlRejRDQTI2Qk5QZWdkWEJtclZ3UGlWb0xQNXpNMTZLaTc5R3UxZjJRNFprRmxLUURPUzFNcWlXLVEwbEFaMFBZaFZqb2VUVHZLdXJOMFVmSEJNRkF2WnJvYlZnVFFBNVE?oc=5)
-
----
-
-### [79-year-old man with stroke symptoms in Ardmore, Ardmore PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZjE0U2tFSDlsc0NkVWc0aExKbnM1S1Vldm5qR1dLNDRGUTdoXzNRbEI2V3IyS09UQXoxekhvb1JqemthNWJMYi1DekdmVkVUVDN4NTVfczBLZGNBWHN6cG8xaHdXZm0wRjZtX283WlA0TTVOcGQtU2RuRVhoZlFBWnlEQmR1dkVYVWRkR2t5alR1dnNuTFBxdmt0T2tYQ21vY1BOdEV6b2xYanJyQUVNWVN0d0ZxTHM?oc=5)
-
-2026-12-19
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZjE0U2tFSDlsc0NkVWc0aExKbnM1S1Vldm5qR1dLNDRGUTdoXzNRbEI2V3IyS09UQXoxekhvb1JqemthNWJMYi1DekdmVkVUVDN4NTVfczBLZGNBWHN6cG8xaHdXZm0wRjZtX283WlA0TTVOcGQtU2RuRVhoZlFBWnlEQmR1dkVYVWRkR2t5alR1dnNuTFBxdmt0T2tYQ21vY1BOdEV6b2xYanJyQUVNWVN0d0ZxTHM?oc=5)
 
 ---
 

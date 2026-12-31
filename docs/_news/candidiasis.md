@@ -3,9 +3,9 @@ layout: default
 title: "thrush (candidiasis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about thrush (candidiasis). 8 articles, 6 related drugs."
+description: "Health news about thrush (candidiasis). 7 articles, 6 related drugs."
 permalink: /news/candidiasis/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # thrush (candidiasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about thrush (candidiasis)?">
-<strong>thrush (candidiasis)</strong> currently has <strong>8 news articles</strong> and 6 related drugs.
+<strong>thrush (candidiasis)</strong> currently has <strong>7 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page brings together the latest health news about “thrush” and lists th
 </ul>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [Person found unconscious near Thrush Avenue, Fairfield OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQi1fSm5KNlRFckF6T1lQR3cwbng5ekdMclVtTDdmaHJyRXNDWk1PdEtfcXp6emlQc1FUR1NjZmdtS3BCZVZ3NDh4NUZPa2EyMDB3VjZHaExBUnA2XzlJeGJfaGJodmlzb2RPZXZqbktmUmJqOHZlOHRLbG1EMHRyaW1rUTEzX3NTeFI1UUlBdmdMNlNuTmRBRmtJV00yeWc2Vklwbm1VZHdJaUdaYVdpdGhkTmZjcHpzcHc?oc=5)
 
@@ -95,14 +95,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGFUNE
 2026-12-08
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjZSUm8zSkl0MGpOZm0zUlFmVWZhcEpNdUJWNTlTdFVJVjE0Y0dvRl9KQ3ZLMVA1VGhPdjBlMnZHSUhxcE42Vy1LblVFaE5zRUdFcXVtYzAzQ1c1bjdwclpUenlraWUteGZvWmJYcjF3M0xuTnEwZmtwVDVhaGlCLVBfVllpTzRTdnNLTHFRYzc?oc=5)
-
----
-
-### [Safety and efficacy of amphotericin B cholesteryl sulfate complex in Chinese patients with invasive candidiasis and invasive aspergillosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
-
-2026-12-01
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
 
 ---
 

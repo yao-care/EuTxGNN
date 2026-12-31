@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Sacubitril. 5 predicted indications."
 permalink: /news/sacubitril/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # Sacubitril News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Sacubitril?">
-<strong>Sacubitril</strong> currently has <strong>5 news articles</strong>, with 5 predicted indications.
+<strong>Sacubitril</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Sacubitril with the latest h
 <p><a href="{{ '/drugs/sacubitril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Diabetic Kidney Disease Pipeline Analysis 2026: Phase III](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0xHU3YtTGdwNTJCSVhmRWhlMXEyVFZvXzJ1S05ybjBod2V5WWo2c2J6TzZYcE43QUloLUtucHRyZExIZHY5ak1WVnpEUFlzQVZTdk9EQ1FTZE1KVFJzNmhFNXB0TjMzYkx3cEhHWGE5MzJiTXR6c3dhaFQtTWpIQkhRUmhwOTVfV25hZldLNkg5X3FlUTFJ?oc=5)
 
@@ -76,16 +76,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM
 <span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
 
 Source: [Canadian Healthcare Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZmhDRGNyUlhqdGVjWjU2cW9hRlJtSXNoanZERm1acGdpdjE4TkNkMUdRV3E2NDUwdHpWbVMzQ1BTVEdYLVdKS2lITVBUbXdoaXhTeXpTeEpla05lMEI1c3d3VzVHQ1BtSWFMeVRHMlVJOXZEZnR4TTY5MDF6YTZCM1p5UjZGV3l4Mk1qTVM5SnRMYlhyTkJ3bDgwbkNjWWFYc05KUzZfWGVpSk0?oc=5)
-
----
-
-### [Higher CTI Associated With Incident Diabetic Kidney Disease in Longitudinal Study](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYzlIQmprbTlVMlYtQ0YwWEtiOEJlRWlnOHZyMTdOc0ZaMG5KYklzU1J6VnNTRVI4bjE1YTRYMkpyMWM3MmtaLTRlZ1FhazdGcWhlNEFVdTJOMjBaWktFMmlhUncwZjBvUWRPZWRhVFMzSGMxSkVJRVc3dGgzTHpBUWZHUVY5aVUtRUJGSm9wWUNieFVRVzgwNVZuTXhJb3U3Z2pFUnAtLTk0Zw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic kidney disease</span>
-
-<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYzlIQmprbTlVMlYtQ0YwWEtiOEJlRWlnOHZyMTdOc0ZaMG5KYklzU1J6VnNTRVI4bjE1YTRYMkpyMWM3MmtaLTRlZ1FhazdGcWhlNEFVdTJOMjBaWktFMmlhUncwZjBvUWRPZWRhVFMzSGMxSkVJRVc3dGgzTHpBUWZHUVY5aVUtRUJGSm9wWUNieFVRVzgwNVZuTXhJb3U3Z2pFUnAtLTk0Zw?oc=5)
 
 ---
 

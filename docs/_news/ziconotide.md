@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ziconotide. 9 predicted indications."
 permalink: /news/ziconotide/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Ziconotide News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Ziconotide with the latest h
 </div>
 
 ## Related News (50)
+
+### [Adult obesity has risen in past decade - survey](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CZUtUNEY1WmpuODdPWi1IRmhHSVR0X3NScWZjdnZ5MnZLUGpkdm5LUjBTWWFFNE8wM0FPVnBiRFhvc3hqcEpmbFpsSHRiTWdFbDk5NEFldGVNWDg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CZUtUNEY1WmpuODdPWi1IRmhHSVR0X3NScWZjdnZ5MnZLUGpkdm5LUjBTWWFFNE8wM0FPVnBiRFhvc3hqcEpmbFpsSHRiTWdFbDk5NEFldGVNWDg?oc=5)
+
+---
 
 ### [CBS News Texas' Dawn White shares her near-death experience with postpartum preeclampsia - CBS News](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeklrVWZlUk9qNWVONjAwY1ZvZV9DcjZfNDNwcHd0WkNKcjc4Q0xJOEx0NlpRLTRQU1lFTVN3YXRoUy1UV2c2Z21SSDBSUlJfOGZoTjVJRUNiTUhnV3V6OGVtbXpBcjhQR3JkSlk0dVBOd1ExNzdfdG11RlMwS3luWEFaUnJaTl95S3ZiUFc2dkNHbXY1NEU0ZndPRW9lSXRJOXBpeF9BT0hFbktCZTVhdTdEdFMybnRtTVJJck4xcFd2QQ?oc=5)
 
@@ -530,16 +540,6 @@ Source: [OC Academy](https://news.google.com/rss/articles/CBMiggFBVV95cUxNNVotV0
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQy1Ecy1fSUlrbjJ4UXRubmZ1M1p1VEczTUFpLUduV0gxZW5yTWNzNTdJVUpEYWpUaHQ0bXdjZlJZZURVVllYVmZERU05aTJBdUtOcnZUWlJIUF9yYURvNk5kZUx1SG9EUzk0eW9JaWRuT2ZVakczV2U2ck9KZlBpTXZJdnBXTnBXX1hTNWlFdUFRVDA4d3VZVW4xcEFWOVNqY2o3NGZn?oc=5)
-
----
-
-### [Early Immune Mediator Profiles in the First Trimester: Research finds New Evidence about Preeclampsia... - Medical Dialogues](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMEZHMHBtR0k2VkRuVHJpMUd0Um9ReWxYMldHa05aM1JjWC13NWlNNkM2dnozb1BkS2NFUFI5RUpTZ05uamxiOHZxNWNfLUwzZ2JQcG5uSnF1SElFSnN4Ml9GdzYteWdId2hySUtCcHk4WFc2RXJXaWhZLWJ5bU5jbUtWOHRUNmE1Z1JTMEdCX09iY084eFdHblZzWVBUTmU0bFRvQWl2VkxlTjlUZkpfSlRKeUtuRkNlU1ozVTg5Rmo1V1dzVm9zb2xaOFVYQWxNVjY3cEpRZlBzVGt0ZWZkX0hxNThCTU5sbmR1VF9XaVp6VWt6djNybUFNWkPSAYICQVVfeXFMTWF3Rm96ZmdfMjVmTklfa3FwbUdvUTQyWTRVY3VwT3ZyaWQyc2FjTjEyU05qZnROajNQcGlPb242b3JLYTdBcnRLVEFlSE83X0NYT0FjVVg2U0otSzhuWV94bWtZTU1qSGhfOVpPYmlnT202TmszSTFDV2R6TE1MdmxwYzRlcURaMDFTUGN6ekwzazZjSmtVUEN6cmZZYUE2akxsNHdZX1J6S1ZwOEpfeVRISEFRT2R6NHpXV0tDeWRiTmx3d3dzYnc0Q0VJdkhRS2tjYVJpUGdBSDQwQzFBMzBPZ2dUX2xFUnhCb1d2dzc4QjNCQ0t4di0weGxtb0pKQzFn?oc=5)
-
-2026-12-18 <span class="news-indication-tag">preeclampsia</span>
-
-<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMEZHMHBtR0k2VkRuVHJpMUd0Um9ReWxYMldHa05aM1JjWC13NWlNNkM2dnozb1BkS2NFUFI5RUpTZ05uamxiOHZxNWNfLUwzZ2JQcG5uSnF1SElFSnN4Ml9GdzYteWdId2hySUtCcHk4WFc2RXJXaWhZLWJ5bU5jbUtWOHRUNmE1Z1JTMEdCX09iY084eFdHblZzWVBUTmU0bFRvQWl2VkxlTjlUZkpfSlRKeUtuRkNlU1ozVTg5Rmo1V1dzVm9zb2xaOFVYQWxNVjY3cEpRZlBzVGt0ZWZkX0hxNThCTU5sbmR1VF9XaVp6VWt6djNybUFNWkPSAYICQVVfeXFMTWF3Rm96ZmdfMjVmTklfa3FwbUdvUTQyWTRVY3VwT3ZyaWQyc2FjTjEyU05qZnROajNQcGlPb242b3JLYTdBcnRLVEFlSE83X0NYT0FjVVg2U0otSzhuWV94bWtZTU1qSGhfOVpPYmlnT202TmszSTFDV2R6TE1MdmxwYzRlcURaMDFTUGN6ekwzazZjSmtVUEN6cmZZYUE2akxsNHdZX1J6S1ZwOEpfeVRISEFRT2R6NHpXV0tDeWRiTmx3d3dzYnc0Q0VJdkhRS2tjYVJpUGdBSDQwQzFBMzBPZ2dUX2xFUnhCb1d2dzc4QjNCQ0t4di0weGxtb0pKQzFn?oc=5)
 
 ---
 

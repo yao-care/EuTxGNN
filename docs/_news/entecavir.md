@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Entecavir. 9 predicted indications."
 permalink: /news/entecavir/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Entecavir News
@@ -160,6 +160,16 @@ Source: [University of Arizona News](https://news.google.com/rss/articles/CBMikA
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Israel National News](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WTEhxRmoyaGdDaGZ1ZEpERU1VeFdqbFpWMGZDTHE5cVpnWDNyMC1uOFdtdnM5UDQtRVFGa1FQS0FrZnZETE54bC0xWUtpTk5TTUhiX0I0Wi1QZw?oc=5)
+
+---
+
+### [La OMS identifica 12 avances que marcaron la salud mundial en 2026 - Edición Médica](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUXZlN0MyZmRPWXNwRjB0Q1MwUGVTQkhLM2NUTVpFVFI3TFJKbm1ZMXNMVGFkNjlhUVRUSnlNZXZhTVhSQ0VSSUVuYjNiWnFPV3gxOG1kXy05VW9pY3JDUXI1MWI5S0VTVHJMbzFjcklham9qTzU0WW1hSi1kdVUxOHMtVWtDQ3hTSmJ1bXpWTzUzaGp1dEo4bG9kSU1Zd1FJRFRBUmFNZEFiTndwclU4cnJXcFk1bXFIRlVhd3hxLTJoQ1kzU3VVNjlQLTcwVFYtTEh6NGZHNDlEc2x3Q1hxSXNxMGNQNkU1UFE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Edición Médica](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUXZlN0MyZmRPWXNwRjB0Q1MwUGVTQkhLM2NUTVpFVFI3TFJKbm1ZMXNMVGFkNjlhUVRUSnlNZXZhTVhSQ0VSSUVuYjNiWnFPV3gxOG1kXy05VW9pY3JDUXI1MWI5S0VTVHJMbzFjcklham9qTzU0WW1hSi1kdVUxOHMtVWtDQ3hTSmJ1bXpWTzUzaGp1dEo4bG9kSU1Zd1FJRFRBUmFNZEFiTndwclU4cnJXcFk1bXFIRlVhd3hxLTJoQ1kzU3VVNjlQLTcwVFYtTEh6NGZHNDlEc2x3Q1hxSXNxMGNQNkU1UFE?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [amfAR | The Foundation for AIDS Research](https://news.google.com/rss/a
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [EU Perspectives](https://news.google.com/rss/articles/CBMiekFVX3lxTE1fYVJ0eDMxTnFIc29sYUtYZjAyalpCZDYyYU53dFo4eUFSZXBqUExZQ2l4aGhPV1ZUTmRIZUpBSjJKTFdtRFNub21ZcXl0VlVxQ2owWU1ZN3NTaDhmbHQwTHNxLW1CWU9wUmRlV1FGUmsyaFZRb1hZR0dn?oc=5)
-
----
-
-### [China approves first targeted hepatitis B fibrosis drug - BioWorld News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNd0NwOENCMXU2a2RFVVR3Y2w2MmpQRHlnQ2RVZ3RKek11TUsyY0RIbGFDWU1iZkR5ZTVVUl9ZcmNnanRsaDJHSkkxQnE5QXVlY0pBSW1CUy01ajc4bko0UW9rUlRsYTcwTUN1enNibzFYMVoyMlBsQUtFRTZwSnpDR3pwbVdjVTVSMk53VVF4WkVJbmFJd2g0bU03NXg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [BioWorld News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNd0NwOENCMXU2a2RFVVR3Y2w2MmpQRHlnQ2RVZ3RKek11TUsyY0RIbGFDWU1iZkR5ZTVVUl9ZcmNnanRsaDJHSkkxQnE5QXVlY0pBSW1CUy01ajc4bko0UW9rUlRsYTcwTUN1enNibzFYMVoyMlBsQUtFRTZwSnpDR3pwbVdjVTVSMk53VVF4WkVJbmFJd2g0bU03NXg?oc=5)
 
 ---
 

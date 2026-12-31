@@ -3,9 +3,9 @@ layout: default
 title: "atopic dermatitis (atopic eczema) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about atopic dermatitis (atopic eczema). 32 articles, 6 related drugs."
+description: "Health news about atopic dermatitis (atopic eczema). 36 articles, 6 related drugs."
 permalink: /news/atopic-eczema/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # atopic dermatitis (atopic eczema) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about atopic dermatitis (atopic eczema)?">
-<strong>atopic dermatitis (atopic eczema)</strong> currently has <strong>32 news articles</strong> and 6 related drugs.
+<strong>atopic dermatitis (atopic eczema)</strong> currently has <strong>36 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,39 @@ This page brings together the latest health news about “atopic dermatitis” a
 </ul>
 </div>
 
-## Related News (32)
+## Related News (36)
+
+### [Preserving Bone Health in Pediatric Atopic Dermatitis](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2NqLUdrWHF0a0w4dDU1d3pGY3Q0Z08ySExyNHVacjFCTmYwX0FqS3NLWkRmQjdhOHlTMzBlM0ZrWHc5VHduVnUyM0ZPR0FYRFp5S0NiZVBLWENiRTJfVS1zRGxKazdkTDlseDRnRF9pVlRDTXpzV0J5RzlWYXFncG5zM3puSm5CRk0zT2tRUm1Idw?oc=5)
+
+2026-12-30
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2NqLUdrWHF0a0w4dDU1d3pGY3Q0Z08ySExyNHVacjFCTmYwX0FqS3NLWkRmQjdhOHlTMzBlM0ZrWHc5VHduVnUyM0ZPR0FYRFp5S0NiZVBLWENiRTJfVS1zRGxKazdkTDlseDRnRF9pVlRDTXpzV0J5RzlWYXFncG5zM3puSm5CRk0zT2tRUm1Idw?oc=5)
+
+---
+
+### [Late-Stage Atopic Dermatitis Program and Third Quarter Results: Nektar (NASDAQ:NKTR) Stock Trades on Heavy Volume](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTlNNVUVONUUtNDgxckxKWFlfVjFCMm9fN05XdTc0ck0zLWNrTks3SW94eDRXTXVoOGdDaVRJNlo0aVZwc3JEM1BVdjFhVUpzblhZZXk4Z2p1RFpCcUc1bklzRFF1cFVsaWZwTDc4Mi0xTFpUanlEQnRCQl9ZdVhuVi03WXUwRk1yTGFGRWphbVpCTk5NTV9PLV9NQnNTMlJCaXE2REVPNzNVMjdBYk9ITWZNN0JTdl9GZE1hR2VTM1ZXRGpUWllQMUl2bHFqQnp1Q3JxeTRyRXlOZTVqdHc?oc=5)
+
+2026-12-30
+
+Source: [kalkine.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTlNNVUVONUUtNDgxckxKWFlfVjFCMm9fN05XdTc0ck0zLWNrTks3SW94eDRXTXVoOGdDaVRJNlo0aVZwc3JEM1BVdjFhVUpzblhZZXk4Z2p1RFpCcUc1bklzRFF1cFVsaWZwTDc4Mi0xTFpUanlEQnRCQl9ZdVhuVi03WXUwRk1yTGFGRWphbVpCTk5NTV9PLV9NQnNTMlJCaXE2REVPNzNVMjdBYk9ITWZNN0JTdl9GZE1hR2VTM1ZXRGpUWllQMUl2bHFqQnp1Q3JxeTRyRXlOZTVqdHc?oc=5)
+
+---
+
+### [When Topicals Fall Short: Signs Atopic Dermatitis Needs Escalation - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxNamFDU1pMbU1KRkZGTmc1ZlN2TDhncURFNmVtdTBuQTAzU041Rm9uelItemlwSUdnUDVtUldqODk3ejVNekJTMkpEQmZndkFCZjZDeFdCUUd2U0pwZ2R2cGI1NlRrRFJHV2ljckZlQnpUc2dKTDYwS1poMzdqZHR3Q2ExeVVHRnJtbTczcU9XaHBYb1A2Ul9mNg?oc=5)
+
+2026-12-30
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxNamFDU1pMbU1KRkZGTmc1ZlN2TDhncURFNmVtdTBuQTAzU041Rm9uelItemlwSUdnUDVtUldqODk3ejVNekJTMkpEQmZndkFCZjZDeFdCUUd2U0pwZ2R2cGI1NlRrRFJHV2ljckZlQnpUc2dKTDYwS1poMzdqZHR3Q2ExeVVHRnJtbTczcU9XaHBYb1A2Ul9mNg?oc=5)
+
+---
+
+### [Lower Omentin-Eosinophil Ratios Associated With Atopic Dermatitis Severity in Children](https://news.google.com/rss/articles/CBMisAFBVV95cUxQakIwQ1lka2VyNXBkVVJPRm44ZmlZOXZNNE9XdURNY3kzZGZIcG9nU3ZsZ0hWT2ppUGZMSXVSdUNhbV9YaE1QcklZSWRrTlZHWWdSdzNFQ2ZrNUFIUmVDMGhYRVVLaXUyTzg4LTRNdHBJQm1RV1EyZDVvSDhVaFRHNWE3WjNwZURMR3hZRWlpbWJqbDQ3NFE4SWw2ODBvcF8xcWdoNGNCTVZJb3VPMDN5WQ?oc=5)
+
+2026-12-30
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxQakIwQ1lka2VyNXBkVVJPRm44ZmlZOXZNNE9XdURNY3kzZGZIcG9nU3ZsZ0hWT2ppUGZMSXVSdUNhbV9YaE1QcklZSWRrTlZHWWdSdzNFQ2ZrNUFIUmVDMGhYRVVLaXUyTzg4LTRNdHBJQm1RV1EyZDVvSDhVaFRHNWE3WjNwZURMR3hZRWlpbWJqbDQ3NFE4SWw2ODBvcF8xcWdoNGNCTVZJb3VPMDN5WQ?oc=5)
+
+---
 
 ### [What Happened to OX40 Inhibitors in Atopic Dermatitis in 2026? - HCP Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxQeWhOemc1N1NFSVBkU0o3TFdtSHU1ZW9TbjVYZjRWU2NDb0syYWxTcWJ1bThWcWJkUlEzWVB3SzFnV2k2cGFUN1M3dXltVDdMVWtUV1BnS1JxeEdPRkpDSUgyMzhaMFFvWE45OC1CQVh2bFc3STVhSFlYQnFFemxPY3pfR0NPNnhBd2c?oc=5)
 

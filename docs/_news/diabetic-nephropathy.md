@@ -3,9 +3,9 @@ layout: default
 title: "diabetic kidney disease (diabetic nephropathy) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about diabetic kidney disease (diabetic nephropathy). 5 articles, 1 related drugs."
+description: "Health news about diabetic kidney disease (diabetic nephropathy). 4 articles, 1 related drugs."
 permalink: /news/diabetic-nephropathy/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # diabetic kidney disease (diabetic nephropathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about diabetic kidney disease (diabetic nephropathy)?">
-<strong>diabetic kidney disease (diabetic nephropathy)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>diabetic kidney disease (diabetic nephropathy)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “diabetic kidney diseas
 </ul>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Diabetic Kidney Disease Pipeline Analysis 2026: Phase III](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0xHU3YtTGdwNTJCSVhmRWhlMXEyVFZvXzJ1S05ybjBod2V5WWo2c2J6TzZYcE43QUloLUtucHRyZExIZHY5ak1WVnpEUFlzQVZTdk9EQ1FTZE1KVFJzNmhFNXB0TjMzYkx3cEhHWGE5MzJiTXR6c3dhaFQtTWpIQkhRUmhwOTVfV25hZldLNkg5X3FlUTFJ?oc=5)
 
@@ -61,14 +61,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM
 2026-12-05
 
 Source: [Canadian Healthcare Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZmhDRGNyUlhqdGVjWjU2cW9hRlJtSXNoanZERm1acGdpdjE4TkNkMUdRV3E2NDUwdHpWbVMzQ1BTVEdYLVdKS2lITVBUbXdoaXhTeXpTeEpla05lMEI1c3d3VzVHQ1BtSWFMeVRHMlVJOXZEZnR4TTY5MDF6YTZCM1p5UjZGV3l4Mk1qTVM5SnRMYlhyTkJ3bDgwbkNjWWFYc05KUzZfWGVpSk0?oc=5)
-
----
-
-### [Higher CTI Associated With Incident Diabetic Kidney Disease in Longitudinal Study](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYzlIQmprbTlVMlYtQ0YwWEtiOEJlRWlnOHZyMTdOc0ZaMG5KYklzU1J6VnNTRVI4bjE1YTRYMkpyMWM3MmtaLTRlZ1FhazdGcWhlNEFVdTJOMjBaWktFMmlhUncwZjBvUWRPZWRhVFMzSGMxSkVJRVc3dGgzTHpBUWZHUVY5aVUtRUJGSm9wWUNieFVRVzgwNVZuTXhJb3U3Z2pFUnAtLTk0Zw?oc=5)
-
-2026-11-30
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYzlIQmprbTlVMlYtQ0YwWEtiOEJlRWlnOHZyMTdOc0ZaMG5KYklzU1J6VnNTRVI4bjE1YTRYMkpyMWM3MmtaLTRlZ1FhazdGcWhlNEFVdTJOMjBaWktFMmlhUncwZjBvUWRPZWRhVFMzSGMxSkVJRVc3dGgzTHpBUWZHUVY5aVUtRUJGSm9wWUNieFVRVzgwNVZuTXhJb3U3Z2pFUnAtLTk0Zw?oc=5)
 
 ---
 

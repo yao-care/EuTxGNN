@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "anaphylactic reaction (anaphylaxis) News"
+title: "anaphylactic shock (anaphylaxis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about anaphylactic reaction (anaphylaxis). 21 articles, 2 related drugs."
+description: "Health news about anaphylactic shock (anaphylaxis). 28 articles, 2 related drugs."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
-# anaphylactic reaction (anaphylaxis) News
+# anaphylactic shock (anaphylaxis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about anaphylactic reaction (anaphylaxis)?">
-<strong>anaphylactic reaction (anaphylaxis)</strong> currently has <strong>21 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about anaphylactic shock (anaphylaxis)?">
+<strong>anaphylactic shock (anaphylaxis)</strong> currently has <strong>28 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “anaphylactic reaction” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “anaphylactic shock” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,13 +31,69 @@ This page brings together the latest health news about “anaphylactic reaction�
 </ul>
 </div>
 
-## Related News (21)
+## Related News (28)
+
+### [Person suffering anaphylactic shock at Pelham Manor Apartments, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxORUNhdkdwN1VqRzNzX2JvR1REYjBIUHVWd3ZiWFU1dlI4cFIyWENTU0RWNXVKM3p6bnF6QzJMQmNCanVpMlhJWVRuVmV1bFRmb0RlMEw1Nm8tSEFmVVoyNXJwdjc3TzBjbEY4UWd6WlJYWTVSUWN1V3M4eG9yOXRKdnI3WFpFbDNmU190N2g2R2JGMV9VSVlxNWZ6OUlfY0NZSUVBWVVvQWtFVEJoSnN3bnN3OEhKeVUyUUpBeFVvUnhGdFpOZGFkVDYtQzlVYVR4?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxORUNhdkdwN1VqRzNzX2JvR1REYjBIUHVWd3ZiWFU1dlI4cFIyWENTU0RWNXVKM3p6bnF6QzJMQmNCanVpMlhJWVRuVmV1bFRmb0RlMEw1Nm8tSEFmVVoyNXJwdjc3TzBjbEY4UWd6WlJYWTVSUWN1V3M4eG9yOXRKdnI3WFpFbDNmU190N2g2R2JGMV9VSVlxNWZ6OUlfY0NZSUVBWVVvQWtFVEJoSnN3bnN3OEhKeVUyUUpBeFVvUnhGdFpOZGFkVDYtQzlVYVR4?oc=5)
+
+---
+
+### [Person has anaphylactic reaction at Cherry Street Mission, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ0Y2Zy1ETEVNM2NuZFZQb1lnM0dDblQ3NWlIS3JPZlgzQ1pWSzZuazhQVnhvLUlnb2JuOS1ZZzhlY29EVUc4NUh1TEZISVc3cmJUeFphRWNZNmVFazkzUkI3aTNiWTlHRE1RSVZ4bm5JNnVYLXdsY0t5NWNEU1cyT3oxSllPa0hUeURBU0dSWTYzVURweHBaQlo1dTFFZVVEQ0N4UlhkWllSY29kaG1USUNhR2NSWlUwQTlTMlRRRGZxWElWWEowc3d3?oc=5)
+
+2026-12-29
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ0Y2Zy1ETEVNM2NuZFZQb1lnM0dDblQ3NWlIS3JPZlgzQ1pWSzZuazhQVnhvLUlnb2JuOS1ZZzhlY29EVUc4NUh1TEZISVc3cmJUeFphRWNZNmVFazkzUkI3aTNiWTlHRE1RSVZ4bm5JNnVYLXdsY0t5NWNEU1cyT3oxSllPa0hUeURBU0dSWTYzVURweHBaQlo1dTFFZVVEQ0N4UlhkWllSY29kaG1USUNhR2NSWlUwQTlTMlRRRGZxWElWWEowc3d3?oc=5)
+
+---
+
+### [Anaphylaxis emergency near Mayberry Street, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgFBVV95cUxONGtYQlZBcUxiZkVLbllYblFPTGtVbGVFM2NveFBobWxiMWhjVVFmOWdrc1VWU01vT2pyQnJpV3FuSHBrLWxuWEdZVlpwUXBraXV3aktyUWl5QVVJX1ZfSFM3LVl5RmdOUVY4YzZKdjc3dGZ2SzBBclRpdUpRUnB3STFiQW5Gam52YnpHeEVzWWVuSGFpOGY5aG5ZRHNXZTdOWGE5V0k1c2owcHVudjZ5ZXBRUFJTZw?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgFBVV95cUxONGtYQlZBcUxiZkVLbllYblFPTGtVbGVFM2NveFBobWxiMWhjVVFmOWdrc1VWU01vT2pyQnJpV3FuSHBrLWxuWEdZVlpwUXBraXV3aktyUWl5QVVJX1ZfSFM3LVl5RmdOUVY4YzZKdjc3dGZ2SzBBclRpdUpRUnB3STFiQW5Gam52YnpHeEVzWWVuSGFpOGY5aG5ZRHNXZTdOWGE5V0k1c2owcHVudjZ5ZXBRUFJTZw?oc=5)
+
+---
+
+### [Woman with anaphylaxis transported to hospital, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWEUwS2NkWDR2emdfc1loNTl2VmZPbWVtZ0N0MFRvNjF6MDEtc2ZpSGVrNnpaaHdJRjlVbUlDRlItd2pqdUc3M2ZwTWxfTWpuQVVsN2JWOGt0T3pjWFdjb3RRandmSU41Y2lucVlRWDd4ZnptWDgydk9WR093ZVQxTXF2NWpNNkpiMnpXcC1UalFKNlhTOWVjeUd3Q1ExdHU3QmJFRlRGSFNNVXZtT0pxaWh1RUt2NUkwU3YyT0lOMA?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWEUwS2NkWDR2emdfc1loNTl2VmZPbWVtZ0N0MFRvNjF6MDEtc2ZpSGVrNnpaaHdJRjlVbUlDRlItd2pqdUc3M2ZwTWxfTWpuQVVsN2JWOGt0T3pjWFdjb3RRandmSU41Y2lucVlRWDd4ZnptWDgydk9WR093ZVQxTXF2NWpNNkpiMnpXcC1UalFKNlhTOWVjeUd3Q1ExdHU3QmJFRlRGSFNNVXZtT0pxaWh1RUt2NUkwU3YyT0lOMA?oc=5)
+
+---
+
+### [Patient with labored breathing and possible anaphylaxis en route to hospital Wilkes Barre PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRGM5Y0VNbVZuVFFwV0RIQVNmV1dOSkF4alFlR3JrU181bTM5eDdXVWdJMGI3SS1MMVduaGt3SDhyVjFLS0JmbkNvWHloSDdWb3pZQm52Nk9fbWhLZ29NcTB6ZU1mVjBRNTREWFJPY0E3S2tPZGFwLWRoOGZncFNIVXQ5WmhnTmJXMW9NZHRGb2Q2MnktNUE5VWttV1lmdkhITkFfWTBpOV9BTXpaTmJybWVYSDFPOFZFZ3I0MlhlUnB2bURCX3lhazVDZVQtWEY5NVpuaW9rb2ZJYzhvUi1JeUp0T1RweWJqblU4?oc=5)
+
+2026-12-27
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRGM5Y0VNbVZuVFFwV0RIQVNmV1dOSkF4alFlR3JrU181bTM5eDdXVWdJMGI3SS1MMVduaGt3SDhyVjFLS0JmbkNvWHloSDdWb3pZQm52Nk9fbWhLZ29NcTB6ZU1mVjBRNTREWFJPY0E3S2tPZGFwLWRoOGZncFNIVXQ5WmhnTmJXMW9NZHRGb2Q2MnktNUE5VWttV1lmdkhITkFfWTBpOV9BTXpaTmJybWVYSDFPOFZFZ3I0MlhlUnB2bURCX3lhazVDZVQtWEY5NVpuaW9rb2ZJYzhvUi1JeUp0T1RweWJqblU4?oc=5)
+
+---
+
+### [Anaphylactic reaction reported near South Street, Fitchburg MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxORkxvZ2x4LU5DZGhrUmZsOWZzenNhOG5WQUxrVkFoYjdCZTF4b0VETEdvQVNpX0owY0NWTVdOa3lfUmZwRlVSWHllQnNTbmROaFI3XzlYYXdMVkhwdmQ2UWtIMklya0s0aW9pSzNDSE90UmZDZFVYVHB0UXhhbVNodE5SMExscG1RU3d2VXpEckpQbzgzNTVpNFhRY2FyaXpzTTVaZnlfTGV6VVpDSWR6Y3FwU1dreXpVaXpMM1M5TmRTZw?oc=5)
+
+2026-12-26
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxORkxvZ2x4LU5DZGhrUmZsOWZzenNhOG5WQUxrVkFoYjdCZTF4b0VETEdvQVNpX0owY0NWTVdOa3lfUmZwRlVSWHllQnNTbmROaFI3XzlYYXdMVkhwdmQ2UWtIMklya0s0aW9pSzNDSE90UmZDZFVYVHB0UXhhbVNodE5SMExscG1RU3d2VXpEckpQbzgzNTVpNFhRY2FyaXpzTTVaZnlfTGV6VVpDSWR6Y3FwU1dreXpVaXpMM1M5TmRTZw?oc=5)
+
+---
 
 ### [Taking a cold shower can trigger an anaphylactic reaction in people with cold urticaria.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
 
 2026-12-25
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
+
+---
+
+### [Bee sting during a combat mission caused anaphylactic shock: military serviceman's parents sue for 15 million after being granted 2 million - Судово-юридична газета](https://news.google.com/rss/articles/CBMijwJBVV95cUxPME1QYVhwSmIyby1KckJXamtIWGNsaDdBaEpldi1KTXExaUZsYjJiR1k4V3RHNkc5RFB2NTF3QTIxamFuQXVMaExUY1pwOHFoQUNCN1hCSHNjbENDeF9xXzNWUWhaX1VBNDZ3UkNwZ1RkcHM5V0dZdjJSeTVHdnZPbm9BQTV0ek11N0hNczA2NnZSbEtVRzUyMUVDOFJWeHU1OEczZ1pVTTJLVWQ3M1czTURCSG44dHEtbHc4LXZGckxjOXZ1bWxpVm9uNnRXRl9USVFYY1dWRjZ2ZEFuY2I1SVZiTDlEM1U5aVB4bHpmY1MyaGdrb05CRDVJeW5CYzhoNDJNN1pvUUFmVTNzbV9R?oc=5)
+
+2026-12-24
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMijwJBVV95cUxPME1QYVhwSmIyby1KckJXamtIWGNsaDdBaEpldi1KTXExaUZsYjJiR1k4V3RHNkc5RFB2NTF3QTIxamFuQXVMaExUY1pwOHFoQUNCN1hCSHNjbENDeF9xXzNWUWhaX1VBNDZ3UkNwZ1RkcHM5V0dZdjJSeTVHdnZPbm9BQTV0ek11N0hNczA2NnZSbEtVRzUyMUVDOFJWeHU1OEczZ1pVTTJLVWQ3M1czTURCSG44dHEtbHc4LXZGckxjOXZ1bWxpVm9uNnRXRl9USVFYY1dWRjZ2ZEFuY2I1SVZiTDlEM1U5aVB4bHpmY1MyaGdrb05CRDVJeW5CYzhoNDJNN1pvUUFmVTNzbV9R?oc=5)
 
 ---
 

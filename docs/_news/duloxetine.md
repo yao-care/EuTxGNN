@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Duloxetine News
@@ -54,6 +54,16 @@ Source: [Farmacosalud](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR2pQ
 
 ---
 
+### [Las pruebas de detección de la diabetes deben comenzar a los 35 años, y el tratamiento no debe esperar hasta que los niveles de azúcar en sangre sean altos.](https://news.google.com/rss/articles/CBMiogFBVV95cUxOb2V0MFZ5VS1Ka1EzLXJpTHBhOTAzOFU5QXVRczctMFNESFhGUWhfWnhnWXhsMDhZRGlGTlJpSk9KbHFUUWNSX0FXb25QR2NJZ2ZHa0dOMnQxQTFIaWpLM2lmUXprXzI2SjJZeG82ZTNpWi11RnhzbDFPLXctSUozVWFaSFhUTU85akpNVmplQUhmaGhHVERQanFRY1RtNHI0X1E?oc=5)
+
+2026-12-29 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOb2V0MFZ5VS1Ka1EzLXJpTHBhOTAzOFU5QXVRczctMFNESFhGUWhfWnhnWXhsMDhZRGlGTlJpSk9KbHFUUWNSX0FXb25QR2NJZ2ZHa0dOMnQxQTFIaWpLM2lmUXprXzI2SjJZeG82ZTNpWi11RnhzbDFPLXctSUozVWFaSFhUTU85akpNVmplQUhmaGhHVERQanFRY1RtNHI0X1E?oc=5)
+
+---
+
 ### [One Diabetes Drug Seems to Also Protect Against Heart Attack And Stroke. Here's Why. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMib0FVX3lxTE15RlZEal9yUG83YTNzN2ZOSTN3b0w4amktanQxN1lQT3lrYzlHeWxZb0g1ZVZzMXMxY2pVd3VjSF8zZkhVNWp4bWhuNDAwNHhDbk5oTnZEdkpiNkhxaXN6RFFUc0o2QXJza3I0YWFDMA?oc=5)
 
 2026-12-28 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">stroke</span>
@@ -61,6 +71,16 @@ Source: [Farmacosalud](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR2pQ
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMib0FVX3lxTE15RlZEal9yUG83YTNzN2ZOSTN3b0w4amktanQxN1lQT3lrYzlHeWxZb0g1ZVZzMXMxY2pVd3VjSF8zZkhVNWp4bWhuNDAwNHhDbk5oTnZEdkpiNkhxaXN6RFFUc0o2QXJza3I0YWFDMA?oc=5)
+
+---
+
+### [Agoraphobia: Learning to leave the house by drumming to my own beat](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzYUc3UFI5Y25CVENfcDZUUWVYTFhrWnBmb0p0eDJ5OG1TVTA2bXRjN0tmcmpZa3dkVUFPa3FUeVZ5ZTAtN0EtXzZVRmg3TlRNX00?oc=5)
+
+2026-12-28 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzYUc3UFI5Y25CVENfcDZUUWVYTFhrWnBmb0p0eDJ5OG1TVTA2bXRjN0tmcmpZa3dkVUFPa3FUeVZ5ZTAtN0EtXzZVRmg3TlRNX00?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Infobae](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeG5Iamhpa
 <span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
 
 Source: [Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
-
----
-
-### [Diabetes Drug Offers New Hope for Cardiovascular Protection - خبرگزاری آنا](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbTR2R2NZaHNMVlZtbUJEVTFCZUpkZGNES19uZzdlYkhuby16U3BFcl93TTJhZVZYMTlpZHlITEc0N3pCaEFOeDVNTGFiRnlzSXQtdS1wOFN6YnJaNnhVdEx3NWZ4N0dzNldRZjlTVU42Vm9xZU01VVR6MzROOXo1MmIxUXFENmVEQnBCSGJYSjkxQQ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [خبرگزاری آنا](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbTR2R2NZaHNMVlZtbUJEVTFCZUpkZGNES19uZzdlYkhuby16U3BFcl93TTJhZVZYMTlpZHlITEc0N3pCaEFOeDVNTGFiRnlzSXQtdS1wOFN6YnJaNnhVdEx3NWZ4N0dzNldRZjlTVU42Vm9xZU01VVR6MzROOXo1MmIxUXFENmVEQnBCSGJYSjkxQQ?oc=5)
-
----
-
-### [Noci, il nuovo studio su colesterolo e intestino: dopo tre settimane cambiano anche i segnali dell'infiammazione](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcktVMTUwUmh1Zk9pQXdFUG5sVE1QQzBYeUFDRzhsXzNXWU8za19PNU5GbHlfRUhnVHU3QVJxTnBxT3o4WmlDa0FBNWJfaWJxdElRemtTdWRZbjhnWDN1dkZqVFBjNXl2LVpqMkd5Y0M2ZFB3eGhiMEc4YkRUMHFsUE03bzY5ZFFkOWVYRHRod1RzUWRwZjJlWk5qRWpYUWtYc3F5SUk3U3ZaY19oaWdWSVNJU25ULWRfV2VRUS1NRy1yR2tNb2VOUWF6WHZYZDRwbFVnY1ZtM0ZJdm5qV3NFRXdlWnNHTDJoWV9vTnNieXZqQVk?oc=5)
-
-2026-12-19 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [Mondosanità](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcktVMTUwUmh1Zk9pQXdFUG5sVE1QQzBYeUFDRzhsXzNXWU8za19PNU5GbHlfRUhnVHU3QVJxTnBxT3o4WmlDa0FBNWJfaWJxdElRemtTdWRZbjhnWDN1dkZqVFBjNXl2LVpqMkd5Y0M2ZFB3eGhiMEc4YkRUMHFsUE03bzY5ZFFkOWVYRHRod1RzUWRwZjJlWk5qRWpYUWtYc3F5SUk3U3ZaY19oaWdWSVNJU25ULWRfV2VRUS1NRy1yR2tNb2VOUWF6WHZYZDRwbFVnY1ZtM0ZJdm5qV3NFRXdlWnNHTDJoWV9vTnNieXZqQVk?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Formoterol. 2 predicted indications."
 permalink: /news/formoterol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Formoterol News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Formoterol with the latest h
 <span class="news-basis">Link: “asma” → original (approved) indication</span>
 
 Source: [Infobae](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQWlscjc5dW4yOU85WFZmRDA5M3F5c1FTTlB1UDk1R0FXa0hiQnpLR1JrN0hMVTB5aC0tVVNnQW1nZUJFcmt5TXZBOUNrNXMtcjdNSGhuam9qeXBUWmNfNUJ2ekZSX1dzZG5EcU4tX3VSLXNYbWMxS3RxTlhQVnFxc3V1WEhWNWpQbmFWQUJSQVhIY1dWQlRveEVRRkJxNy1LRnRsN3pKMUF4VVJYN3FYLUsyQmdhbk9tYmlYazFmZFRFRVQxYnU4blVEa1UxcUhUX1HSAewBQVVfeXFMT1VQVFFEQlIzSFFWNUozRUNobTJSRGc0TjBmOGYybzc1Yk1wSmZNdDF1R3lnTzN1NnNrT3E3SjFJOVRSLXpFVmc4cWIxSmwzYTA2dzB1d2VjbjliSjRKekxvdkRfMmp3OFhyYTJucHZjLWYtWW1ETmI4c0VaYlphMjQ5UDVTTUxtenJOelB4dzdZT1NQU1VmTGhDeVAwNTEwcTdzTXpxSWt5OXJMMWdLczg0RDJTd2FtZHJCUUtDazRtS1YzVG5PbnRVaXJieWZXSFNUNGdHdEhIR1NTQjlfVDIwM3dOOTg1czNxcGM?oc=5)
+
+---
+
+### [Amgen and AstraZeneca advance new TSLP antibody into first-in-human asthma trial](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSXluei1NWHdnNkFFWVI4WVlLS1RhY055c2ppXzljM3BzZ1RZNWY4RGJTZWVYQWxnNGthekxwUmhYUTNCWkg0MmFUVmtWQVl1THFnMUVjOVo3cUtmRjlpd0hJelNQN1ZRTlQzYk9vLVFqT2t1LVY3bVhXNVhyLUFPeDFrMC05ZEF3TDNEY1VabURzcFQtRkJzNjBR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [AllSci](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSXluei1NWHdnNkFFWVI4WVlLS1RhY055c2ppXzljM3BzZ1RZNWY4RGJTZWVYQWxnNGthekxwUmhYUTNCWkg0MmFUVmtWQVl1THFnMUVjOVo3cUtmRjlpd0hJelNQN1ZRTlQzYk9vLVFqT2t1LVY3bVhXNVhyLUFPeDFrMC05ZEF3TDNEY1VabURzcFQtRkJzNjBR?oc=5)
 
 ---
 
@@ -333,16 +343,6 @@ Source: [Muy Interesante](https://news.google.com/rss/articles/CBMijgFBVV95cUxQN
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [Наша Ніва](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVaExHZkphNElJa1VkYlhXR2hoVS1qcjZuUnpZcHV4dTVxcVIyXzVVcGJEYU5Qa1BuOV9rc1hvZkRwdGhFdVHSAUtBVV95cUxOSVZ1b2w3NVNxWjliTkNWem5wMTluZGJqb1Fad0hra2p4X0dicUwzMHpKMm5QMU5aWUl4Q2g0cnBGTlFLYVFBdF8yZHc?oc=5)
-
----
-
-### [Asma e Bpco: uno spray a RNA inalatorio prova a spegnere l’infiammazione direttamente nei polmoni](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdGt0emtRMzRWN0FISjU3eC1va01saVpmZnVrVVEtTnhKdUpWVG91RS1YMTlqSklKb1plQ3ZSM3c2N1E1SXpINDh4RGc3N1lRVS1ab1Z4bmRBMEVPME1CS3lRZ1NXbXhqS2pBUzhSamkxcGR1OU1kcnl1UFM3OFhDUDhLdXc2cU5wbHMzSVAydGM5Q1FueWpUWTg1eFVUby10bzJiVHk5N25EUGExdGtMUHN4VERXYzBQS0pjdjNINmV6cWZMUldTX1BGS0RxUm43UUk5d05rSC1UR28xRGJodTF6a2JSakhs?oc=5)
-
-2026-11-30 <span class="news-indication-tag">asma</span>
-
-<span class="news-basis">Link: “asma” → original (approved) indication</span>
-
-Source: [Mondosanità](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdGt0emtRMzRWN0FISjU3eC1va01saVpmZnVrVVEtTnhKdUpWVG91RS1YMTlqSklKb1plQ3ZSM3c2N1E1SXpINDh4RGc3N1lRVS1ab1Z4bmRBMEVPME1CS3lRZ1NXbXhqS2pBUzhSamkxcGR1OU1kcnl1UFM3OFhDUDhLdXc2cU5wbHMzSVAydGM5Q1FueWpUWTg1eFVUby10bzJiVHk5N25EUGExdGtMUHN4VERXYzBQS0pjdjNINmV6cWZMUldTX1BGS0RxUm43UUk5d05rSC1UR28xRGJodTF6a2JSakhs?oc=5)
 
 ---
 

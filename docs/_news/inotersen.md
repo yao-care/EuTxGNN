@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Inotersen. 10 predicted indications."
 permalink: /news/inotersen/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Inotersen News
@@ -43,6 +43,36 @@ This page combines the AI-predicted indications for Inotersen with the latest he
 </div>
 
 ## Related News (50)
+
+### [Fábio Jesus: "Não me preparei" for São Silvestre five months after appendicitis surgery](https://news.google.com/rss/articles/CBMiT0FVX3lxTE45T3N4T29kS1E3eGtDb19mWGxLaWcxUnBCWXpUVUxmS3Q2dUJKUkxCSWlyM3kteThhQnRld0E3MHBqTmx5dmdXQ0w5djI2SkU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">appendicitis</span>
+
+<span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
+
+Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE45T3N4T29kS1E3eGtDb19mWGxLaWcxUnBCWXpUVUxmS3Q2dUJKUkxCSWlyM3kteThhQnRld0E3MHBqTmx5dmdXQ0w5djI2SkU?oc=5)
+
+---
+
+### [Patient with appendicitis en route to hospital, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOYjhiZFE1SFN0cGlaYXk4Mmc1b2Q1a3lpeUNiWEpIU184MDM1bngycFo2VXJPTTU5dzZ5dTFZYTBjTlJJaXBERU9zLTh3OHV6YlJJc0duRUpYLU42Vi1Ua0NBYTFueDRLRTNpaURnQUp0eUdpdXc5NFF4V0VMRGZLbzlzMHotSFZWeTVsX2NmRmNjWTlFTUdFdWNvc0FId09CSzVLTTlJRTBWeUNJaG9sal9rZV9XcHhFdFBvWDJ3cGdFRF84cWc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">appendicitis</span>
+
+<span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOYjhiZFE1SFN0cGlaYXk4Mmc1b2Q1a3lpeUNiWEpIU184MDM1bngycFo2VXJPTTU5dzZ5dTFZYTBjTlJJaXBERU9zLTh3OHV6YlJJc0duRUpYLU42Vi1Ua0NBYTFueDRLRTNpaURnQUp0eUdpdXc5NFF4V0VMRGZLbzlzMHotSFZWeTVsX2NmRmNjWTlFTUdFdWNvc0FId09CSzVLTTlJRTBWeUNJaG9sal9rZV9XcHhFdFBvWDJ3cGdFRF84cWc?oc=5)
+
+---
+
+### [64-year-old man with possible appendicitis flare, Lugoff SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZEpfYWhIcE5wZFhYMXp6bkNyaHhYNXd0dmN6UjExMzZZYVFPVzJ1TlRwQXlKb0hMWTVBdEZYalE2S1AxZlFYS0xDUkNMSkFMREZEMC1RQ2JfdWNqUDNsb0lMOXVSM2V6N25jQ3VGazliV0lOTDk4cXlicFhPWVo4TmRscDAwNHBjTFN3S1ZGcmFGcU5PcU12U0ZkX1dpNHZfNTJwa3BacmNZU3FUTVdIVGNoenFEN28?oc=5)
+
+2026-12-28 <span class="news-indication-tag">appendicitis</span>
+
+<span class="news-basis">Link: “appendicitis” → predicted indication “appendicitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZEpfYWhIcE5wZFhYMXp6bkNyaHhYNXd0dmN6UjExMzZZYVFPVzJ1TlRwQXlKb0hMWTVBdEZYalE2S1AxZlFYS0xDUkNMSkFMREZEMC1RQ2JfdWNqUDNsb0lMOXVSM2V6N25jQ3VGazliV0lOTDk4cXlicFhPWVo4TmRscDAwNHBjTFN3S1ZGcmFGcU5PcU12U0ZkX1dpNHZfNTJwa3BacmNZU3FUTVdIVGNoenFEN28?oc=5)
+
+---
 
 ### [Meningitis vaccine: Uni students urged to get jab before deadline](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xZ0NvTVlnLVZJWTdQYzJZSkhLM1h1cnVQQTlGZ0d6VEgyV0FVWVhlVTJMMldaQmRSWlVxaEZTQ1Nwc3ZIeUtUNFpVMmxPVGtwT3FBMjRPWEJwNUE?oc=5)
 
@@ -521,36 +551,6 @@ Rory said they expected him to pass away within hours or a couple of days, yet F
 <span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
 
 Source: [Facebook](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaXFUbFNxRExzQWM3S0RfOGhKaU1FcHZ1R2hkcGIyMFRhYUZhY1U2U044d1BkT0ZRVU1xYVZjZUpfVFRncWgzaHhxVjZabGF1UkY5WUcxbnhrU296dFV0VGJKSmJ0T0hoNmRnTnZxV2pfbV9WbjNpUXdvUENsMHFpNmxHWWVVbmhRMWoyekVnMUYtRE9Xak9iSDBqSFlMWGdyN0luR2drcmFSRjdGRmJUOF9JZERIUVJCQUx1c0E5RUVrbldhRXprTXRBOUlzc2oxVW5QNEdTSVh3eTJyQml3akotUjJFQjg?oc=5)
-
----
-
-### [Meningitis case confirmed at college as safety measures put in place - South Wales Argus](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMDJVLUNQbl90LU9qUFhlZmV3aUhLTURDTUpfRll3dU9xTVY5ZW1jTUp6MEV4Yk1OUDFvMFJLMkFrSFBJYUVWeVpIYzctb19KTzNYWkV0aWlIYjYwaEJyVjlkR3Y5R3o1cUM3Rng3MmJnQmE2NWQxTE9ZUVNvZmpqRnJBS3pNVkdaa2xrdlZxLTF5TGhlYVAxNEVJNVNFYmZNSlFtZTNB?oc=5)
-
-2026-12-11 <span class="news-indication-tag">meningitis</span>
-
-<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
-
-Source: [South Wales Argus](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMDJVLUNQbl90LU9qUFhlZmV3aUhLTURDTUpfRll3dU9xTVY5ZW1jTUp6MEV4Yk1OUDFvMFJLMkFrSFBJYUVWeVpIYzctb19KTzNYWkV0aWlIYjYwaEJyVjlkR3Y5R3o1cUM3Rng3MmJnQmE2NWQxTE9ZUVNvZmpqRnJBS3pNVkdaa2xrdlZxLTF5TGhlYVAxNEVJNVNFYmZNSlFtZTNB?oc=5)
-
----
-
-### ['Effects of meningitis cost me dream navy career'](https://news.google.com/rss/articles/CBMiXkFVX3lxTE40MzdWcEJaRU82ZlV4WTZuUTZNMXk4VXNrRzhlVFZmNkpyOURycUszQk83U1RBUEpIUmY0ckFCLTZNa0NXYU1zWFU4Y0s2RkdFbEx5aW5iYWlMMklaZ3c?oc=5)
-
-2026-12-10 <span class="news-indication-tag">meningitis</span>
-
-<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE40MzdWcEJaRU82ZlV4WTZuUTZNMXk4VXNrRzhlVFZmNkpyOURycUszQk83U1RBUEpIUmY0ckFCLTZNa0NXYU1zWFU4Y0s2RkdFbEx5aW5iYWlMMklaZ3c?oc=5)
-
----
-
-### ['Effects of meningitis cost me dream navy career'](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QY2VneUVqdldoTXRPaUUxNjlDV3k5dUxaV2M0bXJVUFBHb0RQY1lGNV9kdzIyaHM2RTVwdjRVTVMyM3QtUUJzQmJaaWdzODV0MTRDa1JaMTNZLVU?oc=5)
-
-2026-12-10 <span class="news-indication-tag">meningitis</span>
-
-<span class="news-basis">Link: “meningitis” → predicted indication “infectious meningitis” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QY2VneUVqdldoTXRPaUUxNjlDV3k5dUxaV2M0bXJVUFBHb0RQY1lGNV9kdzIyaHM2RTVwdjRVTVMyM3QtUUJzQmJaaWdzODV0MTRDa1JaMTNZLVU?oc=5)
 
 ---
 

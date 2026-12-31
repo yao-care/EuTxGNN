@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Axitinib. 4 predicted indications."
 permalink: /news/axitinib/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Axitinib News
@@ -37,6 +37,36 @@ This page combines the AI-predicted indications for Axitinib with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Vendée : il subit quatre séances de chimiothérapie avant d’apprendre qu’il n’a jamais eu de cancer - Le Figaro](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU3IxS19UQTgxOWNqNVZycXhVZ3hvSzVSWVlOaG5GUU5qaDlNcGswdEY4eTVaOG1VVDkzTmFCNlAzMi1RUlJMb1UwVDdCaXFwU0xVbEtDNjdBYzhBQnpEeURHM0M2NVh6T0dCTHdCWUx6cjRnMERTOVlDV01ndVZDTnh6SDd6UDhkTllMVGJpSU9mWE84Q3ZXTlNEMmw4U0U0c291N2lDTDVoOEE3WW0tcmZwS0NtLWs1bHhFQ3gwV2FHTTU2TlNUcndJVGl6V2pTakE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
+
+Source: [Le Figaro](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU3IxS19UQTgxOWNqNVZycXhVZ3hvSzVSWVlOaG5GUU5qaDlNcGswdEY4eTVaOG1VVDkzTmFCNlAzMi1RUlJMb1UwVDdCaXFwU0xVbEtDNjdBYzhBQnpEeURHM0M2NVh6T0dCTHdCWUx6cjRnMERTOVlDV01ndVZDTnh6SDd6UDhkTllMVGJpSU9mWE84Q3ZXTlNEMmw4U0U0c291N2lDTDVoOEE3WW0tcmZwS0NtLWs1bHhFQ3gwV2FHTTU2TlNUcndJVGl6V2pTakE?oc=5)
+
+---
+
+### [Pancreatic cancer is often detected too late: new guidelines explain who should be screened and when](https://news.google.com/rss/articles/CBMiakFVX3lxTFBmOExneldONlp1VktIVjhqN296X3hwc09TRmJOaTQtTFRsZmZnQTlRQ0VfS3RrMmlUS2ZEdGdEY0JicTVac1k1d2JhelM3dW81ano4YjAyb1NDbUVQZGxXRUtJdGFKRl84OVE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
+
+Source: [Ynetnews](https://news.google.com/rss/articles/CBMiakFVX3lxTFBmOExneldONlp1VktIVjhqN296X3hwc09TRmJOaTQtTFRsZmZnQTlRQ0VfS3RrMmlUS2ZEdGdEY0JicTVac1k1d2JhelM3dW81ano4YjAyb1NDbUVQZGxXRUtJdGFKRl84OVE?oc=5)
+
+---
+
+### [Le remboursement du Rasonque, médicament contre le cancer du pancréas, est "une nouvelle très importante dans notre discipline", salue l'oncologue Pascal Hammel](https://news.google.com/rss/articles/CBMisAJBVV95cUxQb1ZMeHBKcW54Y3dWdnRWZ2hHLWR0VGRacG1iZFFLZFZPWXZfbHh3THBNQkdiWlN4emw2b3FKRE9CV1FHR0tZOHNvVXBsaGtxWnVXUGYyUlA5bFA5X0kwX045eFkwOUlXX3FUY3JBZDZoWUM5RUlCSzJpa2JkWGFUTHFCd0RQTVhvSTdOOVNSRGc2V1lYS283c1A2cVBCSjVqVGY0eDY4LXhtZzlCLXRIMGNnVnNOdV9oN1VmejRTR2toelBKamFpMTR6SDJqbVZIMVAwX3gxMWgzcHZxb3BZbDdpcWxnb2hmTTNLNk5FRVMtcHlNOEltdzNwUDZkRVFtbnN3eWNweXlRaFFzYWJYT0tzQmMwZ1BUNUd1YVJJMnhETnJIMjIyekJvdHg4MTVo?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
+
+Source: [franceinfo](https://news.google.com/rss/articles/CBMisAJBVV95cUxQb1ZMeHBKcW54Y3dWdnRWZ2hHLWR0VGRacG1iZFFLZFZPWXZfbHh3THBNQkdiWlN4emw2b3FKRE9CV1FHR0tZOHNvVXBsaGtxWnVXUGYyUlA5bFA5X0kwX045eFkwOUlXX3FUY3JBZDZoWUM5RUlCSzJpa2JkWGFUTHFCd0RQTVhvSTdOOVNSRGc2V1lYS283c1A2cVBCSjVqVGY0eDY4LXhtZzlCLXRIMGNnVnNOdV9oN1VmejRTR2toelBKamFpMTR6SDJqbVZIMVAwX3gxMWgzcHZxb3BZbDdpcWxnb2hmTTNLNk5FRVMtcHlNOEltdzNwUDZkRVFtbnN3eWNweXlRaFFzYWJYT0tzQmMwZ1BUNUd1YVJJMnhETnJIMjIyekJvdHg4MTVo?oc=5)
+
+---
 
 ### [Phase-III-Studien: Positive Signale für therapeutische Krebsimpfstoffe - Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnphSmZJZmFzT2dOVUxYZ0FHZjFSM213bGJPY2NiYVJaMUJpSlRzOE1TclY3TGRQa1VGS0E3VDYzVmZFM1UtY2tLTmxONi12eHJBZjNRQVFuRUlHYTBlZFVoOWp4UXpQLUYyWjE1Z3VMc2xraS16d3QtWVRWSlFMa1ZQM1lQc0hoN2dLdFVHV2F0Y2hKanB0Z1lIZEVrRFY0?oc=5)
 
@@ -85,6 +115,16 @@ Source: [Forschung und Wissen](https://news.google.com/rss/articles/CBMiwwFBVV95
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
 
 Source: [Le Monde.fr](https://news.google.com/rss/articles/CBMilAJBVV95cUxNR3ViRzUtLV96c2dLU0ZLV0w2My03RjhoTUx5R2tqdEkzYUN6YXBsellNMmxGT2tQNUlYa25Qam9hNk1vNDNrbzZweG10Mm11alNvUlJoZV82MVdKek5JSW9rSl9SZ2hwaUZHZU80MHlXRjhIcGdTOG54ZC1MUmJXWHVYdFpmQTF1bjhNT2t4VzR1c0UwVFk0RmwwUmRJX041TklQWjRkMUxBOF9hYlo4Snhzb0R4bEYyR2xzaWUtTGdQUXpOQ1pSMkMzVDlvLVotYV8xelBtNWNwNE01RmVPTmplNXhjXzV4Uk44NzdsQlMzQUh1VVhkMHdaMmlwc3Zqajk4ZDJFV1hMaGw5Z1FxdmdIXy0?oc=5)
+
+---
+
+### [Elle est désormais remboursée par l’Assurance maladie : quatre questions sur la dermopigmentation après un cancer du sein](https://news.google.com/rss/articles/CBMinAJBVV95cUxOSzcwa1Ywa0dmcXI2a0ZXcnV2OS1LVmYzOU01bmJrSTRWblpqaS1rNDEtekpNWF83Uk9WSl9hWWpzZ24yZWlWV2QzdjFoaklBTWtRVHdGOVNwTjZSNHlxSm1QNG1UaFdfdHJ1Q28wN3VSZjRvMWxrYUxUTTVPZ0c3WkJyQ01BM1ZzVlNsSXN0UERzNEoyU25qUm44cVJxUk1SNkhsNjRjbjNNZFVnZzR6aXVTd3B4dlNGZ3lZdjFlWERla2FYVFF3TFlhMlR4bmthTG1odzViM0hiQnktbGdqUUpzMXpXYzgta3RSdzFiZTZPdGQ2SU1nS1dpOGcwaUU0SVd5X056YkZEaU9VaThlZnl1VVZVOU94TnRYdw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
+
+Source: [Ouest-France](https://news.google.com/rss/articles/CBMinAJBVV95cUxOSzcwa1Ywa0dmcXI2a0ZXcnV2OS1LVmYzOU01bmJrSTRWblpqaS1rNDEtekpNWF83Uk9WSl9hWWpzZ24yZWlWV2QzdjFoaklBTWtRVHdGOVNwTjZSNHlxSm1QNG1UaFdfdHJ1Q28wN3VSZjRvMWxrYUxUTTVPZ0c3WkJyQ01BM1ZzVlNsSXN0UERzNEoyU25qUm44cVJxUk1SNkhsNjRjbjNNZFVnZzR6aXVTd3B4dlNGZ3lZdjFlWERla2FYVFF3TFlhMlR4bmthTG1odzViM0hiQnktbGdqUUpzMXpXYzgta3RSdzFiZTZPdGQ2SU1nS1dpOGcwaUU0SVd5X056YkZEaU9VaThlZnl1VVZVOU94TnRYdw?oc=5)
 
 ---
 
@@ -185,6 +225,16 @@ Source: [Journal du Geek](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM
 <span class="news-basis">Link: “Krebs” → predicted indication “liposarcoma” (L4)</span>
 
 Source: [Chemie.de](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWC01RGdMdlNpRFJkQWtYcW4tNzNybjQyWlRNUXdkcUN6eGJhZ1hxVkw4RjVPNmtGQVZhTVYzTGd5YjE1cFA0dkZCTmN1U1MzVW5kY045RXFwd3g1Tk01Q25SWkZNZnhWazFHWGxpaEl5VVYxbFlyV29QQ1BwSmxmUFR6dlAyQW5zdGxyUV9fd1B1aVZsZklrazhROEdWa056SkFMQ2ZGZE0?oc=5)
+
+---
+
+### [El Hospital de Badajoz prepara una vacuna personalizada contra el cáncer de pulmón para un paciente extremeño](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUXJ5TTJPMnE2NDl1RmV2emk0M1Y3Ynh1M2VTemJKaXRraTJBdExqbkN2amM0c1hpNWZCMEQ2UnRFOV81LU9Cc0FPRTBrZ1llcFQ3Ukp3a2xEb0IyanZOaUNiY2QyVnJQclpIZmp1V1BaX3ZNTmJVX0JNUGZ2SlVYVW9mNFlZUDlKVW9fdmRZV25rTlF0akpEa3NzNnY5TkpERkstXzlZSUozZGMzblHSAbMBQVVfeXFMUG8ydDNZSEhhM2pROG1CbmVWbk9ISjg1eHdyckNWRDBOd2dOQkdzN09wQWNVNXdHeHUxQmlXa2hQTjJtQ05GeEMtdmp2TjV6dXBWMGktbVNpeGk3ZjdpbHhFeklJM2ZROTBqWHVRYVNlWkRISVdzRnk1V1VMcU9uRS04NUlCWVViUW9hUE5nVmdtLTA2bWViS2dxOG9JT0wzZjJWMFhlVzQ4TVpVRURaWXRlbzA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “liposarcoma” (L4)</span>
+
+Source: [Hoy](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUXJ5TTJPMnE2NDl1RmV2emk0M1Y3Ynh1M2VTemJKaXRraTJBdExqbkN2amM0c1hpNWZCMEQ2UnRFOV81LU9Cc0FPRTBrZ1llcFQ3Ukp3a2xEb0IyanZOaUNiY2QyVnJQclpIZmp1V1BaX3ZNTmJVX0JNUGZ2SlVYVW9mNFlZUDlKVW9fdmRZV25rTlF0akpEa3NzNnY5TkpERkstXzlZSUozZGMzblHSAbMBQVVfeXFMUG8ydDNZSEhhM2pROG1CbmVWbk9ISjg1eHdyckNWRDBOd2dOQkdzN09wQWNVNXdHeHUxQmlXa2hQTjJtQ05GeEMtdmp2TjV6dXBWMGktbVNpeGk3ZjdpbHhFeklJM2ZROTBqWHVRYVNlWkRISVdzRnk1V1VMcU9uRS04NUlCWVViUW9hUE5nVmdtLTA2bWViS2dxOG9JT0wzZjJWMFhlVzQ4TVpVRURaWXRlbzA?oc=5)
 
 ---
 
@@ -485,56 +535,6 @@ Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSm
 <span class="news-basis">Link: “tumor” → predicted indication “liposarcoma” (L4)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPeGl6QlhvUjV6U2tXRUg4VDVDSVIyMnR3cVF6RjF2QmZIV0s4ZFJPYktlLVp4RjZSSlZrSmI5bk82WEFGaHF5cjU3VTRDMHR0UGN2cEViVktqakRVemxSTlFZN0ViVXZMX2VhMTVPX2NqNFI4bWdsNnRrd1VXX1NvMWR2RkNZRWUxbmVJT2NMRDlSa19zdEFBaWxsZw?oc=5)
-
----
-
-### [Gesundheits-Tech 2026: Spiegel, Implantate und OP-Roboter verändern die Medizin](https://news.google.com/rss/articles/CBMisgFBVV95cUxOSVlpcWZWVmFPa1VpLUZabExGNVFJbHpaWW9aTW5LbDBjY1g2Vm1WdmF3ajJwa0haRWI4enJNRWJVMkhhUHdid2R2cWxuU3c1MFN0V3pXd3NyLThZbjVxWkQ4ak0xVGJBN2xCX0stUy1QeDF5OU5mWnQxRUc5TjJBTzNuR0ZFZzRtM3BkalNTcVcwTGtMbTdoZGwzUmxkb0szdWlxdFE0MUxOblBqdlFobTNR?oc=5)
-
-2026-12-28 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Link: “Krebs” → predicted indication “liposarcoma” (L4)</span>
-
-Source: [Euronews.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxOSVlpcWZWVmFPa1VpLUZabExGNVFJbHpaWW9aTW5LbDBjY1g2Vm1WdmF3ajJwa0haRWI4enJNRWJVMkhhUHdid2R2cWxuU3c1MFN0V3pXd3NyLThZbjVxWkQ4ak0xVGJBN2xCX0stUy1QeDF5OU5mWnQxRUc5TjJBTzNuR0ZFZzRtM3BkalNTcVcwTGtMbTdoZGwzUmxkb0szdWlxdFE0MUxOblBqdlFobTNR?oc=5)
-
----
-
-### [Teenager Diagnosed With 'Extremely Rare' Brain Cancer After Fiji Trip Headache](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSFFEcU1iRkgtdGdWZ05Kb1Ata2xTZzFEaW9pSFRic1hFUm5aSmotbU90QUw2SUhRWXBjcjNIbC1rbUxpZmZqRF9Na2kxc2hpd1JUOGhVa3AtNC1aVjg1ZlhTVnNoV3pWOTdOdnhncU1qcENZa3RxU3FWUFZ5d2FUNjZvTExmWk03VF9RQS1MclNWTlNpZmFta2RCZlBoWFpGTUFzOHp6NWs2dnJvTktlbklUVDVFdGIx0gHAAUFVX3lxTE1URkgxcGo0aERkRlpYb2J5ZHBReTNuc1JPY2s0bThwNTFEajNzTGhXMVpsWlViSHdQYXZybDNzTTZ6VldfYWxiVVZzZVZhSmpMVWtyQWdqUk1pVmpJNVNJNjRfWGlVenItRy0zV2s5MUpCRlZwVWRRMHZWWURjSTdWaTlNSmtaWWhSbkZVXzdQYU82bFljczY5Sml0RE9SWU9BQTVnTzlyT0M4d2RMYWNQdTczbXhwVnowdHJLbFoxYg?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
-
-Source: [NDTV](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSFFEcU1iRkgtdGdWZ05Kb1Ata2xTZzFEaW9pSFRic1hFUm5aSmotbU90QUw2SUhRWXBjcjNIbC1rbUxpZmZqRF9Na2kxc2hpd1JUOGhVa3AtNC1aVjg1ZlhTVnNoV3pWOTdOdnhncU1qcENZa3RxU3FWUFZ5d2FUNjZvTExmWk03VF9RQS1MclNWTlNpZmFta2RCZlBoWFpGTUFzOHp6NWs2dnJvTktlbklUVDVFdGIx0gHAAUFVX3lxTE1URkgxcGo0aERkRlpYb2J5ZHBReTNuc1JPY2s0bThwNTFEajNzTGhXMVpsWlViSHdQYXZybDNzTTZ6VldfYWxiVVZzZVZhSmpMVWtyQWdqUk1pVmpJNVNJNjRfWGlVenItRy0zV2s5MUpCRlZwVWRRMHZWWURjSTdWaTlNSmtaWWhSbkZVXzdQYU82bFljczY5Sml0RE9SWU9BQTVnTzlyT0M4d2RMYWNQdTczbXhwVnowdHJLbFoxYg?oc=5)
-
----
-
-### [Actor Kim In-kwon Recalls Pressing Mother's Oxygen Device After Failed Brain Tumor Surgery](https://news.google.com/rss/articles/CBMigwFBVV95cUxObm13bUVBLWMtVWVCZmpNdU9EYTl0SGFMSXhDSjNvQzd5SThXTnZVNE5JNkhtRW5FajdSdnRjUW5qMEppUkxPM2hzMFEzT1preUhuUXdkQmVETVZobVlSQkx1RWJnVkdxRzJSaHMzdG96ZlhWV2Z5RWpkZ1ZLYWVLZjBjZw?oc=5)
-
-2026-12-28 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “liposarcoma” (L4)</span>
-
-Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxObm13bUVBLWMtVWVCZmpNdU9EYTl0SGFMSXhDSjNvQzd5SThXTnZVNE5JNkhtRW5FajdSdnRjUW5qMEppUkxPM2hzMFEzT1preUhuUXdkQmVETVZobVlSQkx1RWJnVkdxRzJSaHMzdG96ZlhWV2Z5RWpkZ1ZLYWVLZjBjZw?oc=5)
-
----
-
-### [Posterolateral Epidural Lumbar Disk Migration Mimicking an Extradural Spinal Tumor: A Case Report](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd2ZTZ1AzVWJsdTlDa3E4Q3FHN09fVHV6UGRtakxWTV9kVE1NSjJpYVh2Wk9vT2FCbnF5SkY4UmJoTEVGZlVUN2txYXpMVWx6M3YzdTRBLUIzLXZSQnkwcURORGFhOUFXQV9JQmVibGxTSDNJMzFTeUVlSW9Jbm5RWjNUakZNOUxnU1U4UjYxU2FsNGJWTklJMGR4MC12RFNPQWxFRFhWLWk4d29LM093TS1xVjNEYlhFR1Jwbkx5M081UDVnVVhhSWhtNS1rZW5F?oc=5)
-
-2026-12-27 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “liposarcoma” (L4)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd2ZTZ1AzVWJsdTlDa3E4Q3FHN09fVHV6UGRtakxWTV9kVE1NSjJpYVh2Wk9vT2FCbnF5SkY4UmJoTEVGZlVUN2txYXpMVWx6M3YzdTRBLUIzLXZSQnkwcURORGFhOUFXQV9JQmVibGxTSDNJMzFTeUVlSW9Jbm5RWjNUakZNOUxnU1U4UjYxU2FsNGJWTklJMGR4MC12RFNPQWxFRFhWLWk4d29LM093TS1xVjNEYlhFR1Jwbkx5M081UDVnVVhhSWhtNS1rZW5F?oc=5)
-
----
-
-### [Vaccin sur mesure, tumeur qui disparaît sans chirurgie… Les progrès réalisés en 2026 pourraient marquer un tournant dans notre manière de combattre le cancer - Yahoo Life France](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ1QwaDFDZDF4cFpXVTkwMDRUOGdodm5OdTgtVl9oYW9LM2V2NUdjZ3FEaWNYU2UxMGlIMkJod1E3cjVLZEdFRUQwZW50UHNkZFFOODNhc1FiUFNoMGdrcWtyNEJlTUhYcl9EbHNPSWdlWTkwX01tRWx0UXNveUpoX2F3WHN6Q2pWcnc?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
-
-Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ1QwaDFDZDF4cFpXVTkwMDRUOGdodm5OdTgtVl9oYW9LM2V2NUdjZ3FEaWNYU2UxMGlIMkJod1E3cjVLZEdFRUQwZW50UHNkZFFOODNhc1FiUFNoMGdrcWtyNEJlTUhYcl9EbHNPSWdlWTkwX01tRWx0UXNveUpoX2F3WHN6Q2pWcnc?oc=5)
 
 ---
 

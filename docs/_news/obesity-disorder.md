@@ -3,9 +3,9 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 47 articles, 1 related drugs."
+description: "Health news about obesity (obesity disorder). 48 articles, 1 related drugs."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # obesity (obesity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>47 news articles</strong> and 1 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>48 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (47)
+## Related News (48)
+
+### [Adult obesity has risen in past decade - survey](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CZUtUNEY1WmpuODdPWi1IRmhHSVR0X3NScWZjdnZ5MnZLUGpkdm5LUjBTWWFFNE8wM0FPVnBiRFhvc3hqcEpmbFpsSHRiTWdFbDk5NEFldGVNWDg?oc=5)
+
+2026-12-30
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CZUtUNEY1WmpuODdPWi1IRmhHSVR0X3NScWZjdnZ5MnZLUGpkdm5LUjBTWWFFNE8wM0FPVnBiRFhvc3hqcEpmbFpsSHRiTWdFbDk5NEFldGVNWDg?oc=5)
+
+---
 
 ### [Obesity crisis fuelled by food firms’ ‘addictive’ products, UK’s top children’s doctor says - The Guardian](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZzBaTkVnVnV2YVhlTUplUlZuQlhuS2tUMFlCcWdIcVVxSmZvT3ItckxfMWNqQ1B0WEhCZC1GNWlNc1hEdXlmMUlEU2cwNzVUUTNiZkwxdzdoT0RaZEF6cUF4THQ5bUpSX2NlaDU5dHpBZTFyb3JvbkYwY2ZTSU9uQ1JBejdhVGVLQzBGNkpqbEI4b3A3cnctNTVDSGM4QlloazRJVGJ1SU9nQQ?oc=5)
 

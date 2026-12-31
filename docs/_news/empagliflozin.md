@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Empagliflozin. 3 predicted indications."
 permalink: /news/empagliflozin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Empagliflozin News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Empagliflozin with the lates
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Farmacosalud](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR2pQY0RaZmFYMjJ3TTEydnZZNjFPMnRxWmtyVTZKSkZ5TjhvVEl1MFN0dmZROHAtMkFoUTlIR0JNYkJNREVNNS1UMUFmNVZNNXd0STdwd2luNldhNnUydGNpanlqazNKaTQtTU1ZWExsR3dvMk9IVGtIU2d3ZVJFb1lLVE4xeGNhdEZYS2RCRDlfTlRBT2tsc1JLWEdBWWtKbFlhOXdLTzlBMWFfRDkySVd6QmU3RFFDZWxCOG8zYzcxd0hUdUpaNWMxVDhDalQ0WkZGeUlB?oc=5)
+
+---
+
+### [Las pruebas de detección de la diabetes deben comenzar a los 35 años, y el tratamiento no debe esperar hasta que los niveles de azúcar en sangre sean altos.](https://news.google.com/rss/articles/CBMiogFBVV95cUxOb2V0MFZ5VS1Ka1EzLXJpTHBhOTAzOFU5QXVRczctMFNESFhGUWhfWnhnWXhsMDhZRGlGTlJpSk9KbHFUUWNSX0FXb25QR2NJZ2ZHa0dOMnQxQTFIaWpLM2lmUXprXzI2SjJZeG82ZTNpWi11RnhzbDFPLXctSUozVWFaSFhUTU85akpNVmplQUhmaGhHVERQanFRY1RtNHI0X1E?oc=5)
+
+2026-12-29 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOb2V0MFZ5VS1Ka1EzLXJpTHBhOTAzOFU5QXVRczctMFNESFhGUWhfWnhnWXhsMDhZRGlGTlJpSk9KbHFUUWNSX0FXb25QR2NJZ2ZHa0dOMnQxQTFIaWpLM2lmUXprXzI2SjJZeG82ZTNpWi11RnhzbDFPLXctSUozVWFaSFhUTU85akpNVmplQUhmaGhHVERQanFRY1RtNHI0X1E?oc=5)
 
 ---
 
@@ -524,16 +534,6 @@ Source: [T-Online](https://news.google.com/rss/articles/CBMixwFBVV95cUxNaEJEajFJ
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE43SUxtY0lLVjV3elR6WTl1bWpkM0xTSkZldFZqcHJmS3dSblVOYWdGb3FpMDFIQjZxQ2lkY0RLMml5ZG1Uczk2UVpRRFR6Z0ZNRGFKV000aklyTUZDYmNUQURhUnhHci1IZjJBcmhzS1YxZVpuQS1iWDhib2g?oc=5)
-
----
-
-### [Kyverna Shares Jump 25% as FDA Grants Priority Review to First CAR T-Cell Candidate for Stiff Person Syndrome - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE90cWZNblJoSFNtdmxxSGlmX1pMSGtnVi1uN0hCcE9XakxmaEdxLTktNENQZnlYMkd0Y3oyWXNKUmR5X09lNXBaS1otWVFVeklZWXFyR2xZQlRqc0JfaUk3Z3ZrRi1RaTBTMTJfQllOblRRYTVmeHc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">stiff person syndrome</span>
-
-<span class="news-basis">Link: “stiff person syndrome” → predicted indication “classic stiff person syndrome” (L5)</span>
-
-Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE90cWZNblJoSFNtdmxxSGlmX1pMSGtnVi1uN0hCcE9XakxmaEdxLTktNENQZnlYMkd0Y3oyWXNKUmR5X09lNXBaS1otWVFVeklZWXFyR2xZQlRqc0JfaUk3Z3ZrRi1RaTBTMTJfQllOblRRYTVmeHc?oc=5)
 
 ---
 
