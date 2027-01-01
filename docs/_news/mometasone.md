@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Mometasone. 1 predicted indications."
 permalink: /news/mometasone/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Mometasone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Mometasone?">
-<strong>Mometasone</strong> currently has <strong>34 news articles</strong>, with 1 predicted indications.
+<strong>Mometasone</strong> currently has <strong>35 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Mometasone with the latest h
 <p><a href="{{ '/drugs/mometasone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (35)
+
+### [Equine asthma: from the first signs to treatment](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEgxU0lTOGdrUWJXLW5iZFJQY1o5bGV5N05kN1pHcVVnS0VHcXU3bXJSdUw3QUpNZnNhWDhSUGJSclJ3OGFHRmRhT3l5OGpVeFlzY3V6TjNTTi1GMXhSQ29wV1dkTlBPSlJlbmotUmU2Vy1ESVpMOWQzejJaVTNtVEM4OU92cXhkN2dHOHlLaXU4alFycXN0WkRicnR4QjhYSjZMLWRnc1RTZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Hooforia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEgxU0lTOGdrUWJXLW5iZFJQY1o5bGV5N05kN1pHcVVnS0VHcXU3bXJSdUw3QUpNZnNhWDhSUGJSclJ3OGFHRmRhT3l5OGpVeFlzY3V6TjNTTi1GMXhSQ29wV1dkTlBPSlJlbmotUmU2Vy1ESVpMOWQzejJaVTNtVEM4OU92cXhkN2dHOHlLaXU4alFycXN0WkRicnR4QjhYSjZMLWRnc1RTZw?oc=5)
+
+---
 
 ### [Humo del tabaco también podría penetrar la piel de los niños y aumentar el riesgo de alergias](https://news.google.com/rss/articles/CBMikAFBVV95cUxPbzVfTV9abkptMEtVQ3VfU1B6eEZMWVRUNUdlOTNteVZhWFRIdGltN2tlLVI5ZDIzRnhhZXgwYzBZMHdpemJnSXZKSEpOLVV6OVA0QjBReHFjQm9QT000WUVTSjFGbXMzQm5Bc29wSnc1T1hLbkFqdFpHdVJwNGw2OVh2M0JOS1Z6dmhiQmttSXTSAYQBQVVfeXFMTVFzZE9ieDhSOGdqMTBNT0t2bmtaLXUwbU9ScjJ2RlpVN1BrSmtWLXNLbDAzc3hVeEVJZHdFNFdSX0Y0OWRWNm12MDRrNkE5Q2VTX004SEtMOGZHeDdNakNRY2F4MmJvOWxSeWVacTJ2ZTcyRlo3c3BWbXdXN1VsQkVUdkEw?oc=5)
 

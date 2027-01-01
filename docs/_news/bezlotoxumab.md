@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Bezlotoxumab?">
-<strong>Bezlotoxumab</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Bezlotoxumab</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Bezlotoxumab with the latest
 <p><a href="{{ '/drugs/bezlotoxumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [Anti-abortion center listed on federal website accused of missing ectopic pregnancy - News From The States](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdmhiZnQzWnpXSXdJLW1rbWlQcFY0NFd2N3FxbHZTMGRIVEI0X0lxbm80eUFSQWhodGRTZEREdzU1Zlc5S3Ftd0U4emc5ZTh1UmpySHNWUUxLTm9QTDdycEtmNFJ3blh3Y3ZQejBuemdQQ1czVG4xdkNBQTNNTEVLU2VoRFNVSnBSUVVLeG5TZ3pDWV9qT1JpRVFpZVp5cUZwSndOT1hqZElGeG5DYXI5NktXcVpNZDUtSGpj?oc=5)
 
@@ -127,16 +127,6 @@ Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMizgFBVV95cU
 <span class="news-basis">Link: “ectopic pregnancy” → predicted indication “tubal pregnancy” (L5)</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXlqSUdhSEc0SUdWQ1ZEZThWOHVHVTZFOVphYkFfU0FkUTNSelZocEVOdmNTaDNOSDdqVThXVXJsUE1nM0JGeHR0eHZreTRSa1FVR3MwVGpYSlVvUVJWNVFicjU0Mkl5T3dsUmctb3c3aFNmN0tkcU5vdnRQcnY1V1Y5MUhKUU40RnJtWlNEUG9XZml1cVE?oc=5)
-
----
-
-### [After living with a tumor for 9 years due to fear of surgery, the woman unexpectedly discovered she had an ectopic pregnancy.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmw2ZE03b2taZjY4U1lRMm55N055QUR5TWlKN3lZRkxKQUxBN2hnYy03c2dDaUNwRW51YXRWbTlLRnhFb3hwZk5yMVBySjZVd3pvM0JqQUI3eFd2OVlkZ3dDbDFlV2VxUnVRMVpWWVp6ZUdIY3EtSTluVXRucWlXSTEyYWM3ejRJWGdnNFV0b1VmRmZXNzdOYm9iNXVpVGdjdEcxMnU3THI?oc=5)
-
-2026-12-02 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">ectopic pregnancy</span>
-
-<span class="news-basis">Link: “ectopic pregnancy” → predicted indication “tubal pregnancy” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmw2ZE03b2taZjY4U1lRMm55N055QUR5TWlKN3lZRkxKQUxBN2hnYy03c2dDaUNwRW51YXRWbTlLRnhFb3hwZk5yMVBySjZVd3pvM0JqQUI3eFd2OVlkZ3dDbDFlV2VxUnVRMVpWWVp6ZUdIY3EtSTluVXRucWlXSTEyYWM3ejRJWGdnNFV0b1VmRmZXNzdOYm9iNXVpVGdjdEcxMnU3THI?oc=5)
 
 ---
 

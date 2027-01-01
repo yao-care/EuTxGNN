@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "blocked arteries (coronary artery disease) News"
+title: "clogged arteries (coronary artery disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about blocked arteries (coronary artery disease). 12 articles, 1 related drugs."
+description: "Health news about clogged arteries (coronary artery disease). 15 articles, 1 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
-# blocked arteries (coronary artery disease) News
+# clogged arteries (coronary artery disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about blocked arteries (coronary artery disease)?">
-<strong>blocked arteries (coronary artery disease)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about clogged arteries (coronary artery disease)?">
+<strong>clogged arteries (coronary artery disease)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “blocked arteries” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “clogged arteries” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “blocked arteries” an
 </ul>
 </div>
 
-## Related News (12)
+## Related News (15)
+
+### [Five clogged arteries warning signs that could mean a heart attack is coming - Cork Beo](https://news.google.com/rss/articles/CBMifEFVX3lxTFBDdjRVMW1VY3U0VUdfenFBdGNRUXVMRFBKbHp6eHVFVDg0UzVhZWUyUU9KUFRRRW52dVdrVmdZcGhBT3hGY3ZrWE5fUEVtN1hWOVA3c0kxa0FDUXBZSmhhVWVabFJyYzVhVmVIQTNLYTc5UUFyaHlVVDA2X1rSAYIBQVVfeXFMTmtFQ2pDYW9rR1dzdkctN0ZlQXV1SGRuZ2dZdHlqbktpSnRTd2hFT2kxSENRVDNXM2oxWl9Ic0JqSGNCX2g2Ym1ZSy0xbGpsZ1dUNnh1R2JzaWdPRERmV2c4eHRwWW9GMnJsOFVzYjBOZ2xSOEtvd2lkcGQxN293MVVLQQ?oc=5)
+
+2026-12-30
+
+Source: [Cork Beo](https://news.google.com/rss/articles/CBMifEFVX3lxTFBDdjRVMW1VY3U0VUdfenFBdGNRUXVMRFBKbHp6eHVFVDg0UzVhZWUyUU9KUFRRRW52dVdrVmdZcGhBT3hGY3ZrWE5fUEVtN1hWOVA3c0kxa0FDUXBZSmhhVWVabFJyYzVhVmVIQTNLYTc5UUFyaHlVVDA2X1rSAYIBQVVfeXFMTmtFQ2pDYW9rR1dzdkctN0ZlQXV1SGRuZ2dZdHlqbktpSnRTd2hFT2kxSENRVDNXM2oxWl9Ic0JqSGNCX2g2Ym1ZSy0xbGpsZ1dUNnh1R2JzaWdPRERmV2c4eHRwWW9GMnJsOFVzYjBOZ2xSOEtvd2lkcGQxN293MVVLQQ?oc=5)
+
+---
+
+### [GP issues warning with five early signs of clogged arteries - The News International](https://news.google.com/rss/articles/CBMiowFBVV95cUxQYW5wTlMyNU1JclpPczlMYk5PUHllMm9sNHNKSVQ0UXNNS0cwMVlzTXM4VEFlN2R2cUhQdU41dUZIcmg4aWluYTM0c3lXUDZPMDN1bzJnNHI1TXJjU2MwcTVWdWtXOFRGR3M4VEZnRU5SZlJoR2I3dDcwZElNOGtiVlNwejBMQ2VBUlNMc1RJRHdiSl9VcVc0bTRMM3FoTEEwU3RF0gGfAUFVX3lxTE9hclJQVXpVYVphMnFvSVZOV002dnlnMXpsWFZwWU9WM0NrNmVYT3h5N0ZjbjJydjdJejBlTjdTMVNabUE3ZkRvS1BxOHZkdkp2T29qUEk1R0RNSzBwZjMxN3J4TUdyZmFkNi1NSXEtajUzTUVjVFhESVFzUlowNlZqbW1WS3Y2MWNRRDFsRE5HZlk3dmRkMDR3TDIzV1VaMA?oc=5)
+
+2026-12-30
+
+Source: [The News International](https://news.google.com/rss/articles/CBMiowFBVV95cUxQYW5wTlMyNU1JclpPczlMYk5PUHllMm9sNHNKSVQ0UXNNS0cwMVlzTXM4VEFlN2R2cUhQdU41dUZIcmg4aWluYTM0c3lXUDZPMDN1bzJnNHI1TXJjU2MwcTVWdWtXOFRGR3M4VEZnRU5SZlJoR2I3dDcwZElNOGtiVlNwejBMQ2VBUlNMc1RJRHdiSl9VcVc0bTRMM3FoTEEwU3RF0gGfAUFVX3lxTE9hclJQVXpVYVphMnFvSVZOV002dnlnMXpsWFZwWU9WM0NrNmVYT3h5N0ZjbjJydjdJejBlTjdTMVNabUE3ZkRvS1BxOHZkdkp2T29qUEk1R0RNSzBwZjMxN3J4TUdyZmFkNi1NSXEtajUzTUVjVFhESVFzUlowNlZqbW1WS3Y2MWNRRDFsRE5HZlk3dmRkMDR3TDIzV1VaMA?oc=5)
+
+---
+
+### [Five silent warning signs of clogged arteries you should never ignore before heart attack - Irish Mirror](https://news.google.com/rss/articles/CBMingFBVV95cUxOWTZTZzVyV3dNLTlxRlRXRm9DT0RadG9tWjAzYnQxU25WeDB3NDJPQ01NQ1ctZDNLY1V0clByUUw0ZDlqRFJvemZoVWdUYzh6aHVucnhCb0JMcF9sU0t5N0lkeWpIbFVQbjZLcnBQREdwV29PMkRDTTJyTExSbGtpQllDbzMzZl9BV19qNmc4dDZISjNvOTBtSVZqa1Zad9IBowFBVV95cUxNY3RFbHlmb1AzQ3ZjMmthSDBCZUNjNGFHWnJiNDVRT0M5VlBsODdOSGN4WWFtZFNxaUs2LVlwajA3ZHdqTlNfVjd6NGZBWU9KZGtSVWF2M0VYRnl5WnJUb1hGekpFc1RPNDFLX3pHdUwwa3otNjM2VjNrTUNZdDVKZ0xvU2VzV3lCN0NYcGdCSXZnQm84YUFPeHE3SFFpYWJ1Y1FV?oc=5)
+
+2026-12-30
+
+Source: [Irish Mirror](https://news.google.com/rss/articles/CBMingFBVV95cUxOWTZTZzVyV3dNLTlxRlRXRm9DT0RadG9tWjAzYnQxU25WeDB3NDJPQ01NQ1ctZDNLY1V0clByUUw0ZDlqRFJvemZoVWdUYzh6aHVucnhCb0JMcF9sU0t5N0lkeWpIbFVQbjZLcnBQREdwV29PMkRDTTJyTExSbGtpQllDbzMzZl9BV19qNmc4dDZISjNvOTBtSVZqa1Zad9IBowFBVV95cUxNY3RFbHlmb1AzQ3ZjMmthSDBCZUNjNGFHWnJiNDVRT0M5VlBsODdOSGN4WWFtZFNxaUs2LVlwajA3ZHdqTlNfVjd6NGZBWU9KZGtSVWF2M0VYRnl5WnJUb1hGekpFc1RPNDFLX3pHdUwwa3otNjM2VjNrTUNZdDVKZ0xvU2VzV3lCN0NYcGdCSXZnQm84YUFPeHE3SFFpYWJ1Y1FV?oc=5)
+
+---
 
 ### [Genetic risk shapes heart failure progression in coronary artery disease patients](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQajluU0VHamhLQk9xUXRnN0dzRFQ2STd1d2QtQXkwOGFaMEs0dUNjV29fTDJubWNJTVMtMjdZVkRsN0NGT1pqczVjLS1MQkhyLW05ZGR5RlpjUkVHejRNYUlWRVZ4akVvQ3l1UDFzTU1wMXItWjBxRWpEZHFvT0tjV3Z4WkpnblAxYlFDUEZ2NjBUaENCengwV2NlLUsycF9DR09zaFIzaHJTdUUzc2J1OGRWMXplVlI0OF9NdW9fY2YwbUE1VG43Mw?oc=5)
 

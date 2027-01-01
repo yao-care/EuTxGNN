@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about Schlaganfall (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Schlaganfall (stroke) News
@@ -31,6 +31,22 @@ This page brings together the latest health news about “Schlaganfall” and li
 </div>
 
 ## Related News (50)
+
+### [Ein 71-Jähriger zeigt Schlaganfall-Symptome – die Ursache ist eine Infektion aus dem Zahnbereich - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWFRuQTNHaHpHV3J2ZU03ci15eHRCdUNqcUduMUNGWUZmV2xxRmxDa1N2Q2ZGRnhPeHBFVHFmRlg0aXRnZkFvX0ZRYmlQYVFBblV6ekM5QTVhQWItOC0wUUZYVVNBZE16UHNNYk82ZmlUbWNKMjhBaHNBYXFIWGMyRlRscG1fUEhla0Z5dDl0WklfV1I0LVB0VEZRZkdBc0t3MHQtQ2J5WFllSUlvYjlkTHJtVXpCQXlCWUhhSWlCR1RfM2xyaU42Qm1NaUR3b3lxSGVF?oc=5)
+
+2027-01-01
+
+Source: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWFRuQTNHaHpHV3J2ZU03ci15eHRCdUNqcUduMUNGWUZmV2xxRmxDa1N2Q2ZGRnhPeHBFVHFmRlg0aXRnZkFvX0ZRYmlQYVFBblV6ekM5QTVhQWItOC0wUUZYVVNBZE16UHNNYk82ZmlUbWNKMjhBaHNBYXFIWGMyRlRscG1fUEhla0Z5dDl0WklfV1I0LVB0VEZRZkdBc0t3MHQtQ2J5WFllSUlvYjlkTHJtVXpCQXlCWUhhSWlCR1RfM2xyaU42Qm1NaUR3b3lxSGVF?oc=5)
+
+---
+
+### [Person suffering cerebrovascular accident in Scottsdale, Scottsdale AZ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPWk5iSG5QX0gzSk5VSVRYTGFiRElwUlh1VzktVU56QnVHNXBnekdoREtMVldRcXM0ZXJndEEzQWY4bXdXaERrUnptWXVVQ1I1ZUF0M2NzNGVlQmVkVUc4UzZ3XzBEUDlXbThpMWZIbjNLSEluTFdJbUx6TFQxemxQcDBpVWFza1pLRWZKSkxIZG1MMk5BRmlvSFpabEpYT2NHWm5QaWgxZ2pjOHNyWXlqZG1OazZDS0htWWV1VFVLX3B6ZnlhOFQxZkRVVQ?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPWk5iSG5QX0gzSk5VSVRYTGFiRElwUlh1VzktVU56QnVHNXBnekdoREtMVldRcXM0ZXJndEEzQWY4bXdXaERrUnptWXVVQ1I1ZUF0M2NzNGVlQmVkVUc4UzZ3XzBEUDlXbThpMWZIbjNLSEluTFdJbUx6TFQxemxQcDBpVWFza1pLRWZKSkxIZG1MMk5BRmlvSFpabEpYT2NHWm5QaWgxZ2pjOHNyWXlqZG1OazZDS0htWWV1VFVLX3B6ZnlhOFQxZkRVVQ?oc=5)
+
+---
 
 ### [Susan Boyle makes surprising genre jump with first record after stroke - The Independent](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUhNZHRrdnV1Z3JNS3pXYWpzRl94MmlJdk1heHBPYVgzVkxIWnhUZWVxRm92TkU2RFZzemY4NTR1dml3QUdlRy02Wl8zbXJ6LXpzRU0zZmdrVDY3SUEteW03OHdtVG04S2dvdU91V0c2VkdSY3l5d21pMTZzUURXdGdXTms1V1l3?oc=5)
 
@@ -160,6 +176,22 @@ Source: [HCP Live](https://news.google.com/rss/articles/CBMiowFBVV95cUxOdkFZU3Vu
 
 ---
 
+### [Brain Cooling in Stroke: Promising, but Is It Ready?](https://news.google.com/rss/articles/CBMikwFBVV95cUxNOHprUk04SGNLS09PZEs0WXBNVkh2cHRRZWJUQWFUNlBlYmRiZWtpX3JqdV9rLXFoZTZkTktwREJJYmpkRDBsUldMaEgwandmQkk4VHlodlpFOXlTUFBMeVVqcmdKQ3RWdnpHczlxWDZVQWlXVG9ibHNtZHJVMkhiNU9TS0NpaXBYa2VTQk5KWnNIaEU?oc=5)
+
+2026-12-28
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMikwFBVV95cUxNOHprUk04SGNLS09PZEs0WXBNVkh2cHRRZWJUQWFUNlBlYmRiZWtpX3JqdV9rLXFoZTZkTktwREJJYmpkRDBsUldMaEgwandmQkk4VHlodlpFOXlTUFBMeVVqcmdKQ3RWdnpHczlxWDZVQWlXVG9ibHNtZHJVMkhiNU9TS0NpaXBYa2VTQk5KWnNIaEU?oc=5)
+
+---
+
+### [Increase in stroke cases during periods of intense cold.](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMGpNcVdnQXp2c3c4enl6SnRSeTRJakVlekgxbVkwWVh2RmFSTkk1d1otOUJfYVdfWFdqcWJMUDJjX1p3M2ZsRmhVaXdQOTY0TTlXT3FUMTBaZ2FzQzAtMlNJTFdFd2ZUdDViTzhpWWt0eUNZNDRWMU1ETWtzeEcwSmRWMA?oc=5)
+
+2026-12-28
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMGpNcVdnQXp2c3c4enl6SnRSeTRJakVlekgxbVkwWVh2RmFSTkk1d1otOUJfYVdfWFdqcWJMUDJjX1p3M2ZsRmhVaXdQOTY0TTlXT3FUMTBaZ2FzQzAtMlNJTFdFd2ZUdDViTzhpWWt0eUNZNDRWMU1ETWtzeEcwSmRWMA?oc=5)
+
+---
+
 ### [Person reported with possible stroke at Pelham Manor, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxObi1ON3o5WU12emxKbGxsYXM1anZCY2NibHl6R09ISjZPa3NkVDlraEd5d3AyUmlaSThhUDFOVV9MR1BpQ3pMUFR2aGZqTXpHeGlheXNXa2s0SmVCOFZDdmNsTEZCNFQwN00xRjJKbU5sNG1CdG9CYmdOUG5CZDd6OWlpem5renVBaUgwZUczLW5ZTnpDTVFadThoaHdDLVN2NG5LMlpPblAwR3BDQW13RXZWcklabkQwWFU5cA?oc=5)
 
 2026-12-28
@@ -213,6 +245,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxOT
 2026-12-26
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQVzNJbzdxLVh6RWNIRGtYY0lieGRSeEZvOGlJZTlxU3Z6ckZjSm11NkF0OFh6MUt4TV81WXROVTEwUTZaTzlmWjhfdUFEZzBjMS04M0NndFh0UFVaejdHaE5TZGFJVW8yLXZ0eWFldU5NcXRMSTBIQTUwbE1PUW56cTU2VzluZWozOXZZOTBIWUpCeDJyMmhWU21tYkVWblFaLVl6bVNpaVpnSE9yNWpZcS1VOU9uZHl1bzFWYm16VlBMWXp4UURyNVl6XzlZbFU?oc=5)
+
+---
+
+### [Ocho de cada diez españoles desconocen que la gripe puede desencadenar un infarto - 20 Minutos](https://news.google.com/rss/articles/CBMivgFBVV95cUxOOExMN0YxYlZjTmJpY2hHcnU3UEQ1TGwta3VEeFNpbllhSEJHN0JBRlRnVVpRa3FyenA1TW5VbzZ5TlAyZXdBNkRHVFZsM3VONFNwQzVUV1ZVbWl0U0Nsaml5Sk80WURTTGtES0RQRm1PVG13SC1FenZLOHBJWnNQS2xWeWxhcVN6MldDUEpNaFhlVkplLVl1WW9FeVdFWUVYZ1dJb2lLUkVkdTZJRWFhT1Q2VzJxWEgwX1h1U0d3?oc=5)
+
+2026-12-26
+
+Source: [20 Minutos](https://news.google.com/rss/articles/CBMivgFBVV95cUxOOExMN0YxYlZjTmJpY2hHcnU3UEQ1TGwta3VEeFNpbllhSEJHN0JBRlRnVVpRa3FyenA1TW5VbzZ5TlAyZXdBNkRHVFZsM3VONFNwQzVUV1ZVbWl0U0Nsaml5Sk80WURTTGtES0RQRm1PVG13SC1FenZLOHBJWnNQS2xWeWxhcVN6MldDUEpNaFhlVkplLVl1WW9FeVdFWUVYZ1dJb2lLUkVkdTZJRWFhT1Q2VzJxWEgwX1h1U0d3?oc=5)
 
 ---
 
@@ -389,46 +429,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVkw0R1d5Q3
 2026-12-22
 
 Source: [Mirage News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUGtOSHNhU1JNRFBkUWVoZTBWZWIyMENpOU1pQWFhSy1NbUZseGVWS3IyQ1NEc3lQbGpiQjlOdzlSNlkyd1NlMmhOY05nd3MwYmNaQTRDWkRTZDg1SEVkVmtyOVUydjB4cXVvODI5bExlLThEXzRJQkJKR3J4MmpJY2xxVDVDSHZG?oc=5)
-
----
-
-### [Turning Recovery into Acts of Kindness: Recovery after a stroke is a journey made easier through connection and support. Through South Texas Health System’s Stroke Survivors Support Group, survivors, caregivers and loved ones come together to share ex](https://news.google.com/rss/articles/CBMiUkFVX3lxTE54VU92bDZfc3BGcDFwYmxRWEdLc0FoZ2RSSzgtcU5WeFlfaXR6Vzd3NkhVLXRnbmxMM01CeG9wNERPaUlsRDhBSF9pN01XQThfcmc?oc=5)
-
-2026-12-22
-
-Source: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE54VU92bDZfc3BGcDFwYmxRWEdLc0FoZ2RSSzgtcU5WeFlfaXR6Vzd3NkhVLXRnbmxMM01CeG9wNERPaUlsRDhBSF9pN01XQThfcmc?oc=5)
-
----
-
-### [Chonnam National University Researchers Explore Combined Exercise and miRNA Therapy for Stroke Recovery - PR Newswire](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMkZiSWQyTzhFcHRxamgyY2lOMEVUcXdvbE5YeVM1TGRlN2dQSmRFZ0FhYmFrNHpfNkpxdEdpOE0zbzZ0TTUzSzJBY0FiTXNlc3MtN0VHSHdXLXc1RG1qMVVjWW9vVUF4NnU5QWV6MThydHhqVEZ0cWVYTUt1MG1vV0dBdmQyNl90WTZsM2JfVElwTlBYaFlibE5fOU8wTUVVX25ndkVCV28wblE5Y1NpcV81dHgzRE9Kb2NURWVlM3l1Q2k0Q0R2VDlWQzdRM2JDTlk5TzQ0U0FQYloycTlyT3lFMHJ6R2JsVXJ0VWtqaXI?oc=5)
-
-2026-12-22
-
-Source: [PR Newswire](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMkZiSWQyTzhFcHRxamgyY2lOMEVUcXdvbE5YeVM1TGRlN2dQSmRFZ0FhYmFrNHpfNkpxdEdpOE0zbzZ0TTUzSzJBY0FiTXNlc3MtN0VHSHdXLXc1RG1qMVVjWW9vVUF4NnU5QWV6MThydHhqVEZ0cWVYTUt1MG1vV0dBdmQyNl90WTZsM2JfVElwTlBYaFlibE5fOU8wTUVVX25ndkVCV28wblE5Y1NpcV81dHgzRE9Kb2NURWVlM3l1Q2k0Q0R2VDlWQzdRM2JDTlk5TzQ0U0FQYloycTlyT3lFMHJ6R2JsVXJ0VWtqaXI?oc=5)
-
----
-
-### [Questions remain over adjunctive intra-arterial cooling therapy for acute ischemic stroke](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNXAyeXVFRDRoUGd2S0o3VGNWalNfRGgxVUtBaVM0Q0VWYmVqQkxwbGEzeXBxUUdmUEw1ZmxYMVc3SWJGUzU5LWJwelE5SVUxZDZmSk03a0xqVE5raTg2UDB6VUh4cjRjRFBZQUxaaFV5Y0NMeG5rX3JrTUgzUHVCQTJreUMxSVEzNWc5YU0zQTVWR3d0YWp0OVBXTDdWbWE4TEw0b0dRakp6LUZfQkJOb2tzdXBkcV9lVl92SExUdzdvakpVRzRfV1I5dTN0ZWdPRUZabDR2dzA?oc=5)
-
-2026-12-22
-
-Source: [springermedicine.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNXAyeXVFRDRoUGd2S0o3VGNWalNfRGgxVUtBaVM0Q0VWYmVqQkxwbGEzeXBxUUdmUEw1ZmxYMVc3SWJGUzU5LWJwelE5SVUxZDZmSk03a0xqVE5raTg2UDB6VUh4cjRjRFBZQUxaaFV5Y0NMeG5rX3JrTUgzUHVCQTJreUMxSVEzNWc5YU0zQTVWR3d0YWp0OVBXTDdWbWE4TEw0b0dRakp6LUZfQkJOb2tzdXBkcV9lVl92SExUdzdvakpVRzRfV1I5dTN0ZWdPRUZabDR2dzA?oc=5)
-
----
-
-### [Microglial Myo19 Drives Mitochondrial Fragment Transfer in Stroke Model](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHZTRklLOEdqR2pVMzNzc3hZNk9EbHUyd2hvdE5HOUxnUm1veENNb0o5YVY3Q2ZaanlJVHppaGpNbm9vVHBBQ2dXS0xxSk1hQWpRTHZBLUFhbFJ4QzBKd0NvRVQ0djNRNmYzRG1qZjFseVBsUHBLWU1FaTQ1SnVHUERYMllQSWdRdFdKNUVSbFFXeDRiWld1Q2xDUlE?oc=5)
-
-2026-12-22
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHZTRklLOEdqR2pVMzNzc3hZNk9EbHUyd2hvdE5HOUxnUm1veENNb0o5YVY3Q2ZaanlJVHppaGpNbm9vVHBBQ2dXS0xxSk1hQWpRTHZBLUFhbFJ4QzBKd0NvRVQ0djNRNmYzRG1qZjFseVBsUHBLWU1FaTQ1SnVHUERYMllQSWdRdFdKNUVSbFFXeDRiWld1Q2xDUlE?oc=5)
-
----
-
-### [Neil Andrews Makes Encouraging Progress Following Stroke](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IU1RTYW1UVzRQOUhnMWdudVFCZWJrbmhFR0FqT3dnY0Zpc21GOUxCbDlNcktvOXI2ZUwySTR4MUhKMUlpTHMyOVpJZ0ZDejFNbHdaTUt6bDQ5UXc4Z1pwYQ?oc=5)
-
-2026-12-22
-
-Source: [SAHorseracing.COM](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IU1RTYW1UVzRQOUhnMWdudVFCZWJrbmhFR0FqT3dnY0Zpc21GOUxCbDlNcktvOXI2ZUwySTR4MUhKMUlpTHMyOVpJZ0ZDejFNbHdaTUt6bDQ5UXc4Z1pwYQ?oc=5)
 
 ---
 

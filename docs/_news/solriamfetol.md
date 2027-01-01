@@ -64,16 +64,6 @@ Source: [Onmanorama](https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3Fzen
 
 ---
 
-### [Can the food we eat boost our mood?](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kemJFMFRvbVhobDQwYzhFcGt5N2JLamFiUkNOTzRTNVdTTHRYdVJUTUM0d190Sy1BOU9UazM2bVFJb290aGVqR0VKQ2NXTDNvdWVUWFBwOG9tRjQ?oc=5)
-
-2026-12-31 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kemJFMFRvbVhobDQwYzhFcGt5N2JLamFiUkNOTzRTNVdTTHRYdVJUTUM0d190Sy1BOU9UazM2bVFJb290aGVqR0VKQ2NXTDNvdWVUWFBwOG9tRjQ?oc=5)
-
----
-
 ### [Make ADHD education mandatory in schools, say campaigners as 30,000 sign petition - Yahoo News UK](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVp4SUduSHNqYVFZTjJieXVhaDFld2oyS1NqTlI0SWVxcTZGVGREVXE3RlRjYnBZX1VFMG9xMXhXcnpCNzJxS3kxbTZQb2JrYUpXVW0yVUVVLVlUcldlMnF5QWpXcE9kV0dvM09QSjBTVzBsd2cxcW1pU0xnZldNMk8tWDRKb09u?oc=5)
 
 2026-12-30 <span class="news-indication-tag">ADHD</span>
@@ -541,6 +531,16 @@ Source: [International Business Times](https://news.google.com/rss/articles/CBMi
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ1AzOUs5WWNhZk9yZ1RoWUMtNExuWXIwbXB4ZnpXLU91UExsUUpTVkE2STNSd1ZaOGpVRXVfeHlqYkFKUFhLLW9DOTQ5aHNKZkNtcVdaTERkODE2VmFjVVJLdTFxZTR5WWZneFcyZFFpb2F6MlNsRUk2QkYwcW85OXpMRGpRWWVPOV9EWUpJWQ?oc=5)
+
+---
+
+### ['Finding the right support can make all the difference': AutismCare and ADHD Now open Cork city clinic - echo live](https://news.google.com/rss/articles/CBMiYEFVX3lxTE12MUhtYjBqZnVyamF4aThIVWdxcnhQUWZtRE9xRGZkNTJMTzREemtESFJYUUZLUTBDdXZUZ3hNLUd1ZjV1Rk1tZ2dILWFxU21IRGtYWnpqeGRzV1AtMFE1bw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [echo live](https://news.google.com/rss/articles/CBMiYEFVX3lxTE12MUhtYjBqZnVyamF4aThIVWdxcnhQUWZtRE9xRGZkNTJMTzREemtESFJYUUZLUTBDdXZUZ3hNLUd1ZjV1Rk1tZ2dILWFxU21IRGtYWnpqeGRzV1AtMFE1bw?oc=5)
 
 ---
 

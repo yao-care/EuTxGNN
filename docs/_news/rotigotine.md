@@ -64,16 +64,6 @@ Source: [Onmanorama](https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3Fzen
 
 ---
 
-### [Can the food we eat boost our mood?](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kemJFMFRvbVhobDQwYzhFcGt5N2JLamFiUkNOTzRTNVdTTHRYdVJUTUM0d190Sy1BOU9UazM2bVFJb290aGVqR0VKQ2NXTDNvdWVUWFBwOG9tRjQ?oc=5)
-
-2026-12-31 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kemJFMFRvbVhobDQwYzhFcGt5N2JLamFiUkNOTzRTNVdTTHRYdVJUTUM0d190Sy1BOU9UazM2bVFJb290aGVqR0VKQ2NXTDNvdWVUWFBwOG9tRjQ?oc=5)
-
----
-
 ### [Make ADHD education mandatory in schools, say campaigners as 30,000 sign petition - Yahoo News UK](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVp4SUduSHNqYVFZTjJieXVhaDFld2oyS1NqTlI0SWVxcTZGVGREVXE3RlRjYnBZX1VFMG9xMXhXcnpCNzJxS3kxbTZQb2JrYUpXVW0yVUVVLVlUcldlMnF5QWpXcE9kV0dvM09QSjBTVzBsd2cxcW1pU0xnZldNMk8tWDRKb09u?oc=5)
 
 2026-12-30 <span class="news-indication-tag">ADHD</span>
@@ -541,6 +531,16 @@ Source: [The Telegraph](https://news.google.com/rss/articles/CBMipAFBVV95cUxQbWF
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [PsyPost](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVW4tUU5VaGVFU2xZa0xwMWFOUEJYZFBpTDJiNlJGbFZQTkRXREdXT2tBWDhBZTQ2QnNpaTdfSTlTSU5jaFltT2JuaUt2bm5pZ3RTYTRwb09ja1B0VmVKbEhqdy1vWVVlV1FNcWlFcE9lY054RTM5d0JlV0JsczBKM2lNaFQ3SWxNYjZ5VVJzYnRIOUtodWZmTw?oc=5)
+
+---
+
+### [Os Mutantes Co-Founder Sérgio Dias Retires From Music Following Atypical Parkinsonism Diagnosis - Rolling Stone](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWwwZGluNWRhWmFUTXQycHlIbV9hcnkxYjFCdFdNRF9JMUtvcnRLVk5TSEVNeXgyUWdUZU14SEJtcVhON2hRcE1kRi0yYnpTaWZwWDEtTkwtMVRlOEpLdEcyMjRmV1RtdU9HLWlrcXMwckMzNlBMRTFjc1NQT3RFWllTTzVGZjRWanhTd05ySFlLWHhtQ3VFb085MlNOUnhGRlJmSmtRaFp3MUVWcXloUEhPY1o?oc=5)
+
+2026-12-21 <span class="news-indication-tag">parkinsonism</span>
+
+<span class="news-basis">Link: “parkinsonism” → original (approved) indication</span>
+
+Source: [Rolling Stone](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWwwZGluNWRhWmFUTXQycHlIbV9hcnkxYjFCdFdNRF9JMUtvcnRLVk5TSEVNeXgyUWdUZU14SEJtcVhON2hRcE1kRi0yYnpTaWZwWDEtTkwtMVRlOEpLdEcyMjRmV1RtdU9HLWlrcXMwckMzNlBMRTFjc1NQT3RFWllTTzVGZjRWanhTd05ySFlLWHhtQ3VFb085MlNOUnhGRlJmSmtRaFp3MUVWcXloUEhPY1o?oc=5)
 
 ---
 

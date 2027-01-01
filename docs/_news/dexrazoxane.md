@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dexrazoxane. 10 predicted indications."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Dexrazoxane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Dexrazoxane?">
-<strong>Dexrazoxane</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
+<strong>Dexrazoxane</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (16)
 
 ### [Warning of drug shortage for catch-all bronchitis, pneumonia, & sinusitis remedy - The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
 
@@ -213,16 +213,6 @@ Source: [Termedia](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb1FROHgy
 <span class="news-basis">Link: “cystitis” → predicted indication “cystitis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxObzd1V2c4TndHUDU1dndieUJoXzBvV1dWTWdwak94T05WTVEtWnpGVFd4b2dlZWJPVk1xN24yQ2ViQl9GZHJlcEwxcUYxdy1MYmFwU0ZqTy1QRGk5LUhrcW1kRDFOVDlfWklUbUYzcFQ0R045MVBNOE1nNWhIZDNBbjRpRUo1XzBVcGpWdV9mUTlVcTA?oc=5)
-
----
-
-### [Bronchitis Treatment Market Expected to Grow at a 7.4% CAGR Until 2030](https://news.google.com/rss/articles/CBMiogFBVV95cUxNME9JMmJRZjUwXzlkdzZkcHlaWnFRV2hEa2gyaHA0dTNoQUxzSUhMVktTNWhUTmJoVklRNmhvYW03LUdxUlhVV0lsWmJIY3pMTmhJMHY3bFJBX1hPYzJaUnVCZ3VqWU5WeElGckJkT0VEdGJRX0RfcXhsN1ZJb0tKbmc5MVVNX2ROQVNCVVZNZnYzb3A3NUhxN1RYN0pPSVRJWkE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">bronchitis</span>
-
-<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxNME9JMmJRZjUwXzlkdzZkcHlaWnFRV2hEa2gyaHA0dTNoQUxzSUhMVktTNWhUTmJoVklRNmhvYW03LUdxUlhVV0lsWmJIY3pMTmhJMHY3bFJBX1hPYzJaUnVCZ3VqWU5WeElGckJkT0VEdGJRX0RfcXhsN1ZJb0tKbmc5MVVNX2ROQVNCVVZNZnYzb3A3NUhxN1RYN0pPSVRJWkE?oc=5)
 
 ---
 

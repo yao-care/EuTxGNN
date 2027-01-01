@@ -3,9 +3,9 @@ layout: default
 title: "asma (asthma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about asma (asthma). 32 articles, 3 related drugs."
+description: "Health news about asma (asthma). 33 articles, 3 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # asma (asthma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about asma (asthma)?">
-<strong>asma (asthma)</strong> currently has <strong>32 news articles</strong> and 3 related drugs.
+<strong>asma (asthma)</strong> currently has <strong>33 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “asma” and lists the 
 </ul>
 </div>
 
-## Related News (32)
+## Related News (33)
+
+### [Equine asthma: from the first signs to treatment](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEgxU0lTOGdrUWJXLW5iZFJQY1o5bGV5N05kN1pHcVVnS0VHcXU3bXJSdUw3QUpNZnNhWDhSUGJSclJ3OGFHRmRhT3l5OGpVeFlzY3V6TjNTTi1GMXhSQ29wV1dkTlBPSlJlbmotUmU2Vy1ESVpMOWQzejJaVTNtVEM4OU92cXhkN2dHOHlLaXU4alFycXN0WkRicnR4QjhYSjZMLWRnc1RTZw?oc=5)
+
+2026-12-31
+
+Source: [Hooforia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEgxU0lTOGdrUWJXLW5iZFJQY1o5bGV5N05kN1pHcVVnS0VHcXU3bXJSdUw3QUpNZnNhWDhSUGJSclJ3OGFHRmRhT3l5OGpVeFlzY3V6TjNTTi1GMXhSQ29wV1dkTlBPSlJlbmotUmU2Vy1ESVpMOWQzejJaVTNtVEM4OU92cXhkN2dHOHlLaXU4alFycXN0WkRicnR4QjhYSjZMLWRnc1RTZw?oc=5)
+
+---
 
 ### [Humo del tabaco también podría penetrar la piel de los niños y aumentar el riesgo de alergias](https://news.google.com/rss/articles/CBMikAFBVV95cUxPbzVfTV9abkptMEtVQ3VfU1B6eEZMWVRUNUdlOTNteVZhWFRIdGltN2tlLVI5ZDIzRnhhZXgwYzBZMHdpemJnSXZKSEpOLVV6OVA0QjBReHFjQm9QT000WUVTSjFGbXMzQm5Bc29wSnc1T1hLbkFqdFpHdVJwNGw2OVh2M0JOS1Z6dmhiQmttSXTSAYQBQVVfeXFMTVFzZE9ieDhSOGdqMTBNT0t2bmtaLXUwbU9ScjJ2RlpVN1BrSmtWLXNLbDAzc3hVeEVJZHdFNFdSX0Y0OWRWNm12MDRrNkE5Q2VTX004SEtMOGZHeDdNakNRY2F4MmJvOWxSeWVacTJ2ZTcyRlo3c3BWbXdXN1VsQkVUdkEw?oc=5)
 

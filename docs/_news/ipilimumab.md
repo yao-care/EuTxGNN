@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ipilimumab. 1 predicted indications."
 permalink: /news/ipilimumab/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Ipilimumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Ipilimumab?">
-<strong>Ipilimumab</strong> currently has <strong>47 news articles</strong>, with 1 predicted indications.
+<strong>Ipilimumab</strong> currently has <strong>48 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Ipilimumab with the latest h
 <p><a href="{{ '/drugs/ipilimumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (48)
+
+### [Pancreatic cancer, melanoma and hepatitis B mark the health advances of 2026](https://news.google.com/rss/articles/CBMisAFBVV95cUxNbXhSN0NrTGNaUzRjSHVlS3ZpTHVueEJuZnVidEFMSTJEcGsxdldVdFVjWC13QndmWFRuVnVyTVV2cjFUTm1rY21kajRRSDgtc2RMQ3N6ZDQxR1hZMllWUUlsUTNYbnZ1OWZNakZJRjROWVZFX0Y3VHR1cmU3dktyal96LXNjSWNtZHQzemg4S0VuXzFEelE2Mng0aVBCbHRUV0NCTFdNUmExa05wTGE1adIBtgFBVV95cUxPejJ5anNmUWlTZ3laUVlXZkVuU01pYnBIVzNSQnNCNVRuaW0zNnl0QTh5VVo3ejVtSXBJRDVSWl9jTlVkV2xmbHR2SFdPVzhiUl84cFNuQ041T2xKY3dDeXJBRXk5aUNCZG56X1Q5bGhVU01jTS1pMWl5VDJtNWUxVVd3YnVSQUJwM3gwWmotWGpJb21udDAtR2xhS2dQbEhxZFg0MFg3RTk3Mi1Hb0xIenoyWkprUQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMisAFBVV95cUxNbXhSN0NrTGNaUzRjSHVlS3ZpTHVueEJuZnVidEFMSTJEcGsxdldVdFVjWC13QndmWFRuVnVyTVV2cjFUTm1rY21kajRRSDgtc2RMQ3N6ZDQxR1hZMllWUUlsUTNYbnZ1OWZNakZJRjROWVZFX0Y3VHR1cmU3dktyal96LXNjSWNtZHQzemg4S0VuXzFEelE2Mng0aVBCbHRUV0NCTFdNUmExa05wTGE1adIBtgFBVV95cUxPejJ5anNmUWlTZ3laUVlXZkVuU01pYnBIVzNSQnNCNVRuaW0zNnl0QTh5VVo3ejVtSXBJRDVSWl9jTlVkV2xmbHR2SFdPVzhiUl84cFNuQ041T2xKY3dDeXJBRXk5aUNCZG56X1Q5bGhVU01jTS1pMWl5VDJtNWUxVVd3YnVSQUJwM3gwWmotWGpJb21udDAtR2xhS2dQbEhxZFg0MFg3RTk3Mi1Hb0xIenoyWkprUQ?oc=5)
+
+---
 
 ### [Is Replimune (NASDAQ:REPL) Able to Keep Rising While Its First Approved Melanoma Medicine Reaches Patients?](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbG9ISkZHQnlCOUF5X0RUVWdxd0xPaDNJR3JuZGMxdlZiWGc3MUxZeTN3VUl2QV9xTkJIMlJYR0l1Rm1YcVZZcVA5c3FvTVlGNlZqZk1HblJuckZZY25CV2Q4SlFwRFJFWjQxVG1PM1V4d0NQMGhzZldXdHh0bmVSSm1CZ0NpSnV4Tmx5VUZteWJsbjVWdnQ0RndHalB0YmZxUDhaRmF4dUdNQXdXOF80eWRNYW1jamg2YUFHRUJXMTdPUjBvSmNLNGk5N2ZmaXRSbkFxVGZoT0l4dw?oc=5)
 

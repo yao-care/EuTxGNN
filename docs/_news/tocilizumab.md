@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tocilizumab. 5 predicted indications."
 permalink: /news/tocilizumab/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 ---
 
 # Tocilizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Tocilizumab?">
-<strong>Tocilizumab</strong> currently has <strong>5 news articles</strong>, with 5 predicted indications.
+<strong>Tocilizumab</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Tocilizumab with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (5)</strong>:<ul>
-<li class="indication-matched">ankylosing spondylitis<span class="indication-tag">📰 axial spondyloarthritis</span></li>
+<li class="indication-matched">ankylosing spondylitis<span class="indication-tag">📰 ankylosing spondylitis</span></li>
 <li>hypermobility of coccyx</li>
 <li>inflammatory spondylopathy</li>
 <li>Kummell disease</li>
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Tocilizumab with the latest 
 <p><a href="{{ '/drugs/tocilizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Digital Exercises Tailored to Axial Spondyloarthritis Shows Promise](https://news.google.com/rss/articles/CBMiswFBVV95cUxONkdOWEJnTXVyVERFSEw1c3c5a2NLRHNweUl5MVU3dGgzY0Y3aGZ4RmVIZDBJaXlvSnJDVE96TnlUUjVaLTM2SXR3cC1HeFZVQXU2bGRuMUtCdERkcmp2M1gxV1hEdm9NX0N3UzRGMllWTHZzRldod0xWYXJsb2daUTJIZjdwdUdLRmtnNE85bGFOaXRPSV9IQzB4Vi1uejBQNXZpZG4tUXJRNWFhNzJvSnEzVQ?oc=5)
 
@@ -76,16 +76,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxQamZuRW
 <span class="news-basis">Link: “ankylosing spondylitis” → predicted indication “ankylosing spondylitis” (L5)</span>
 
 Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16NDBoYWxnbU1LTDdHVnA2VzA2QXlSb1lmRWNkdmptMGVCdFpLelJneFV0X3FRSFFDbFB6NnBZSHoyNWVzUFBhTi1OWnNfSHhiZ0g4NEpoa1RXZ01kV2lmRURYYTRIdmpxMmdzX0ln0gFyQVVfeXFMTW1JSndBYkhEVExCMEpENHVEMVdZeEhHWmpPam0ycWc5elIwaTJOazd1RjVvYk5zUlQzYnk4Y3plSG9VdXJCbnJrUHpCZjZ2MHV3VE1BVUVRNUdLbVFKMzJnLUlqMko4Zi1BUEFIYU9penV3?oc=5)
-
----
-
-### [What’s Changing in Axial Spondyloarthritis Management - Physicians Weekly](https://news.google.com/rss/articles/CBMilwFBVV95cUxQUFlhQXFicXZRMnpiSjA0Uk1hWDlaR2RIVDYzS2ViamtCeTZpVTc5ZW5yQVdfeDJuMkU1eUFPck4yNE9IZUwzSXpiOXNCX0tuT3pUQUpMQUR3djBMMk1RS1RBX0lKVjFXVkZ3b0lpRDluRy1xU2tWcFJYU2xoOTQyRk9zcXk5c1BJMm85TndZR0R0OG4tRzZR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">axial spondyloarthritis</span>
-
-<span class="news-basis">Link: “axial spondyloarthritis” → predicted indication “ankylosing spondylitis” (L5)</span>
-
-Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMilwFBVV95cUxQUFlhQXFicXZRMnpiSjA0Uk1hWDlaR2RIVDYzS2ViamtCeTZpVTc5ZW5yQVdfeDJuMkU1eUFPck4yNE9IZUwzSXpiOXNCX0tuT3pUQUpMQUR3djBMMk1RS1RBX0lKVjFXVkZ3b0lpRDluRy1xU2tWcFJYU2xoOTQyRk9zcXk5c1BJMm85TndZR0R0OG4tRzZR?oc=5)
 
 ---
 

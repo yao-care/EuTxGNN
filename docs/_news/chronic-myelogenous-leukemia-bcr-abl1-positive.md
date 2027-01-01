@@ -3,9 +3,9 @@ layout: default
 title: "chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive). 6 articles, 3 related drugs."
+description: "Health news about chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive). 7 articles, 3 related drugs."
 permalink: /news/chronic-myelogenous-leukemia-bcr-abl1-positive/
-last_modified_at: 2026-12-23
+last_modified_at: 2027-01-01
 ---
 
 # chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive)?">
-<strong>chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive)</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
+<strong>chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive)</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ This page brings together the latest health news about “chronic myeloid leukem
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Enliven Therapeutics Announces First Patient Dosed in the ENABLE-2 Pivotal Phase 3 Trial of Relcobatinib (ELVN-001) in Patients with Previously Treated Chronic Myeloid Leukemia - PR Newswire](https://news.google.com/rss/articles/CBMizwJBVV95cUxPamFieGR4Qkx0NUd4WVdsMGRuMzBRbkExV3lybktrSDY3MEk5Z3M5X09nczlCS1otcVZmX0g5NDl2cTQzSFo3UVBvc2xYNlNTc2tmbnlvZ2wydVJmNEpjRnBwUUR5STAzbjJFWmNwblBSVnRQZDNSSmp3S1JMb2FvTUZ1WjB4V2MybFpHeEdqcl9MaU1rdDNUV1RFcmdRRktzMnZIRWFyT0JSd2w2NUlrWl9seExYSlRzVTF5dnhLbGJxREFzX1FUWXpmZ25GcnJoMEpyWkRUZV9mNG1kejZvUnFQajBVc0c5MWxnNnBJamRXa2FQRGNHb0dGNzJLV2ZCcEJMaC1NMFdkSzhLaEE3ckE1N19oY21NTXVTYWo1T2hVMWNKX0hMQ1E5X3kxMVZEMWVGY3QxYXE0N0F2N19oNjdBanBPa0ROd1Q4dlYyTQ?oc=5)
+
+2026-12-30
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMizwJBVV95cUxPamFieGR4Qkx0NUd4WVdsMGRuMzBRbkExV3lybktrSDY3MEk5Z3M5X09nczlCS1otcVZmX0g5NDl2cTQzSFo3UVBvc2xYNlNTc2tmbnlvZ2wydVJmNEpjRnBwUUR5STAzbjJFWmNwblBSVnRQZDNSSmp3S1JMb2FvTUZ1WjB4V2MybFpHeEdqcl9MaU1rdDNUV1RFcmdRRktzMnZIRWFyT0JSd2w2NUlrWl9seExYSlRzVTF5dnhLbGJxREFzX1FUWXpmZ25GcnJoMEpyWkRUZV9mNG1kejZvUnFQajBVc0c5MWxnNnBJamRXa2FQRGNHb0dGNzJLV2ZCcEJMaC1NMFdkSzhLaEE3ckE1N19oY21NTXVTYWo1T2hVMWNKX0hMQ1E5X3kxMVZEMWVGY3QxYXE0N0F2N19oNjdBanBPa0ROd1Q4dlYyTQ?oc=5)
+
+---
+
+### [Emre Eşkazan: Understanding TKI-Related Toxicities in Chronic Myeloid Leukemia](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zVGFCYjJ0VlZPQUc2Vkc2S09xSUlSUzJ1LWRldnpQN1BuZ2VadnNDTzNqZ19XTVZMZXB3M2pwRFpmaVlLM3dUamhud3FnRlc3R285VktEZjQ2UVRQTnc?oc=5)
+
+2026-12-27
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zVGFCYjJ0VlZPQUc2Vkc2S09xSUlSUzJ1LWRldnpQN1BuZ2VadnNDTzNqZ19XTVZMZXB3M2pwRFpmaVlLM3dUamhud3FnRlc3R285VktEZjQ2UVRQTnc?oc=5)
+
+---
 
 ### [Longitudinal transcriptomic signatures associated with nilotinib treatment reveal pathway-level changes linked to cardiovascular toxicity in chronic myeloid leukemia](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0bFZoYzVBX3N0UmZNX294aGl5ZERJU09EM1NYTE02bkFNN2VJYzktaUdPWkx2Z0RQaHNOWlVVcV9pMjQ2WEF1QkRTaFZqanpDdzJfYjNEdHpUWVJSalRr?oc=5)
 
@@ -71,14 +87,6 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTB
 2026-12-04
 
 Source: [Demócrata](https://news.google.com/rss/articles/CBMitwFBVV95cUxOR1N2VWNCaEkybGNqOTllZUNoc2FSbV9FYXpkbXF2OWpUeFFtUkNHOE52THFEclVXbnp5djhhczdoSFVnYnU1ZGREN1llSl9HelVNek52enoxOWtZdUFiRjFLd1RNYWJLbWFiZ0piZGxmQjFISWdzLUlzaDZhRTdXUFp1NTg3T2trMWdvRHhHSmVVMlFxdVpRZVRzcUtSQThQMjZaRmtFVG9qeDVOd0NQZFBSYnVNLVXSAbwBQVVfeXFMUFRvYmllSVN2elR1ZEhGX3hGQWtVZ0JJWTk4VkhWN3VFVklOZVBSckl2V0lTOE5jREY1VGtKUmFKc1RyMHBqM3YzU1pHQ0Uxb2ZhM05kREJXbHRGV0pKTE5sd2lWU2pXSThfVWF3NUJ2aDY2UC1lZlY0TDdSdVhRTFQzN09UQW1aLXNxb3U5dmV6UVBsOGtnRUlpUXRHS2ZrN0FzSFlGdlJEU2c5dDRMY2JTbGxRdGtYSXk2Q2o?oc=5)
-
----
-
-### [Technological Advancements Drive Growth in the Chronic Myeloid Leukemia (CML) Treatment Market](https://news.google.com/rss/articles/CBMinwFBVV95cUxQWS13U2FWSEduREpjV3RVSEFnb3VLczlFYXVyQl9INmV5Nld3TWVpQXZYekI5OVU3OHhocU44bl9NazdsTnozb0lXOVBqNFdQNEJSMXpTNVVsbWpybnQ1YTJRNnowRmpyTHFMS3VFOXJBc05JSWpJLThRT0FXdzhxVFhiTHBHR2U0SXRpUkpqRGhOcFk3a0VsYlhQVnVwVEU?oc=5)
-
-2026-12-02
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQWS13U2FWSEduREpjV3RVSEFnb3VLczlFYXVyQl9INmV5Nld3TWVpQXZYekI5OVU3OHhocU44bl9NazdsTnozb0lXOVBqNFdQNEJSMXpTNVVsbWpybnQ1YTJRNnowRmpyTHFMS3VFOXJBc05JSWpJLThRT0FXdzhxVFhiTHBHR2U0SXRpUkpqRGhOcFk3a0VsYlhQVnVwVEU?oc=5)
 
 ---
 

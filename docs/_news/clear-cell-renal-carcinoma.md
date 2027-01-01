@@ -3,9 +3,9 @@ layout: default
 title: "ccRCC (clear cell renal carcinoma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about ccRCC (clear cell renal carcinoma). 11 articles, 2 related drugs."
+description: "Health news about ccRCC (clear cell renal carcinoma). 12 articles, 2 related drugs."
 permalink: /news/clear-cell-renal-carcinoma/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # ccRCC (clear cell renal carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about ccRCC (clear cell renal carcinoma)?">
-<strong>ccRCC (clear cell renal carcinoma)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
+<strong>ccRCC (clear cell renal carcinoma)</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “ccRCC” and lists the
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Higher GBP5 Linked to Aggressive Features and PD-L1 in ccRCC](https://news.google.com/rss/articles/CBMijgFBVV95cUxPUDFVQk5VM0p1Q3RZVzU2c3NKdk9zR2NBV3IzZkxuR1dPOVZsaElORjlYeU9mQmpITXFyWnlyMTB5dE5iaWJ4ZFdFMzVuakVscUJ1V3ZTMDdWNjBnNTNCMlg1ZGFjbW1ockJMQUtxQXRxTVZ0bDBuRkdmYnZVWk0zUFFHZzZLVU9mdUJtYWdn?oc=5)
+
+2026-12-31
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxPUDFVQk5VM0p1Q3RZVzU2c3NKdk9zR2NBV3IzZkxuR1dPOVZsaElORjlYeU9mQmpITXFyWnlyMTB5dE5iaWJ4ZFdFMzVuakVscUJ1V3ZTMDdWNjBnNTNCMlg1ZGFjbW1ockJMQUtxQXRxTVZ0bDBuRkdmYnZVWk0zUFFHZzZLVU9mdUJtYWdn?oc=5)
+
+---
 
 ### [Andrea Necchi: Rethinking First-Line Treatment Strategies in Advanced ccRCC](https://news.google.com/rss/articles/CBMibkFVX3lxTFBUUmhpNE5vcVNmeFBBWUJwbjJXbHZZYWwyQThRUGNoU3JXMFE4bTc4bVl3Q0FBZzVzVjk1bnF1WlpjWmlaODQ0dVFzaWZrNFJWMERvMHM0bEhNUjZOTWU0VGhaaWFIRzJwVHd0bmRB?oc=5)
 

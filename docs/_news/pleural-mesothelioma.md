@@ -3,7 +3,7 @@ layout: default
 title: "mesothelioma (pleural mesothelioma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about mesothelioma (pleural mesothelioma). 31 articles, 3 related drugs."
+description: "Health news about mesothelioma (pleural mesothelioma). 30 articles, 3 related drugs."
 permalink: /news/pleural-mesothelioma/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about mesothelioma (pleural mesothelioma)?">
-<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>31 news articles</strong> and 3 related drugs.
+<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>30 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “mesothelioma” and li
 </ul>
 </div>
 
-## Related News (31)
+## Related News (30)
 
 ### [Ex BT manager with mesothelioma seeks answers over Cambridge asbestos exposure - Ely Standard](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQlp1UjJRUzFnbF9sV0xDX1d4Ujh0Z05YcndDT2x6YnctSFdQeFlFaERoRDNIQzBIWGUybnEydUFCeDA0eXEyRm5jbkJCak12WFJ5SEgwTm1uMVA2VDhiZWFUODc0U19fUGFJWE9JYnY3emhCdks4SklqN2hac054VFlaekhnTTVRdXFjZEM5ZjZaOWRCOHRRNEVkd2tOenU5?oc=5)
 
@@ -277,14 +277,6 @@ Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMinwFBVV95cUxO
 2026-12-03
 
 Source: [Mesothelioma.com](https://news.google.com/rss/articles/CBMibEFVX3lxTFBlbzVVdE0xb0pzbDVTN21JdWNWaFlEeW5vSkVSU3RMeEdLUkgwSm9MWk43RDRYVkhyU3pvQjBoT19jV0kwcUJCdXZJdm5nSWwwb2QyYjltTGRjSFhzYm0xQkpZbVdvdXVHaW1NRg?oc=5)
-
----
-
-### [Appeals Court Dismisses Chrysotile Asbestos Ban Challenge - Mesothelioma Guide](https://news.google.com/rss/articles/CBMihAFBVV95cUxNT25aZzlINjRQYWJXaE84N2x0NUtUdjZ6aU14b1dsUTdlRUpiRlZLU1JSQmdnM1I5VWJucy1CVWJrb1lkYUx2NUJlamZxVzNySTd2VVlZS0cxNlVtY1FIVE5qY3p1VzIyQXE5SDliZ2FHbTRuOXVzOWpfV0Y2cTVXck5PYWY?oc=5)
-
-2026-12-02
-
-Source: [Mesothelioma Guide](https://news.google.com/rss/articles/CBMihAFBVV95cUxNT25aZzlINjRQYWJXaE84N2x0NUtUdjZ6aU14b1dsUTdlRUpiRlZLU1JSQmdnM1I5VWJucy1CVWJrb1lkYUx2NUJlamZxVzNySTd2VVlZS0cxNlVtY1FIVE5qY3p1VzIyQXE5SDliZ2FHbTRuOXVzOWpfV0Y2cTVXck5PYWY?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Deferasirox. 5 predicted indications."
 permalink: /news/deferasirox/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
 # Deferasirox News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Deferasirox with the latest 
 </div>
 
 ## Related News (50)
+
+### [A man with chronic hepatitis C was taken from his own yard to the Territorial Recruitment and Social Support Center and mobilized despite caring for his seriously ill mother — what the court decided - Судово-юридична газета](https://news.google.com/rss/articles/CBMingJBVV95cUxOb1NTRlBycU16VzZrRWp5akdFSi1IRWJzLUlRMzhyWUU1aGgxOEZBTHo3TDhiTWQtRWNZd3BwSXhMT21uNktvMnl6TlZsNUlUVl9IdFNRS1k1dU5tb2x6X3g2TnhRRU5oOHZDWHhsNnlFdldCTmlKTkpoQ1J4enFTWFpoUE9nZEZCNUphUzFGSFNxTzVFa0J6S1lXdF9kYzhFZGI5YWtaS0xrQW5Qd2FicW5tLWNrYzJ0MVo3aGpsQnZrRURQV0tROHRuZ3hRSERib3Z1SURWSkhOM0dLMDI2N2d2eGJtWjluTTd0TG5zVzNQaDRHaDctVnZfMy1hMVVZTFRSdFNCNXgtN2Q2XzZCYUtGU1JCMW1ic0dNR3RR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">chronic hepatitis C</span>
+
+<span class="news-basis">Link: “chronic hepatitis C” → predicted indication “chronic hepatitis C virus infection” (L5)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMingJBVV95cUxOb1NTRlBycU16VzZrRWp5akdFSi1IRWJzLUlRMzhyWUU1aGgxOEZBTHo3TDhiTWQtRWNZd3BwSXhMT21uNktvMnl6TlZsNUlUVl9IdFNRS1k1dU5tb2x6X3g2TnhRRU5oOHZDWHhsNnlFdldCTmlKTkpoQ1J4enFTWFpoUE9nZEZCNUphUzFGSFNxTzVFa0J6S1lXdF9kYzhFZGI5YWtaS0xrQW5Qd2FicW5tLWNrYzJ0MVo3aGpsQnZrRURQV0tROHRuZ3hRSERib3Z1SURWSkhOM0dLMDI2N2d2eGJtWjluTTd0TG5zVzNQaDRHaDctVnZfMy1hMVVZTFRSdFNCNXgtN2Q2XzZCYUtGU1JCMW1ic0dNR3RR?oc=5)
+
+---
 
 ### [NASA's OSIRIS-APEX aids scientists in search for habitable worlds - University of Arizona News](https://news.google.com/rss/articles/CBMikAFBVV95cUxOMDA1dFk2bmZsZkFLakk4ME9wU3dWVFNJYUhHWFdsTldnNVVPNXFJbUFLczd5ZnM3c0dIRU45eklLOS1yMTBmNXBxM01BOGhJVzVsd1RiRlZIMG5kRHpLS2JFcUR6NmwwNFJaWEE4X2NNeDNiNjB6WktyMTNiVnpGV0hxMU5fVHNCbTJucW9TdzI?oc=5)
 
@@ -526,16 +536,6 @@ Source: [attitude.co.uk](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUl
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L4)</span>
 
 Source: [France 24](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZmJUaEs0T2FxdUg4S3ZiZUlDWnZWdEZYVFlBWlJyelU0bDFfWDloMXlneXNfUjIwU2wwV1V4ZHlUQUs0X3Jka2NkdkxMRDBPdVJ6MGRRRDVlTWRIQ0dZS2ZWTG04N3V3bnpJc0ROQ2wxYlRxWlNGdjc0UURGdWpXMVEzc3FzanNueEpOVG0tZGI4bWMyYXYyc21yMDdiNG41aHFuZGVnRklOOV90U0xiYlVWYzV0UkdXeGowZkprZ2k?oc=5)
-
----
-
-### [Brighton vigil remembers pioneering gay referee who died of Aids - The Argus](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTlZXb2lpVUVrVkR0N1JnUk82X2NKZVV1S0F5UUZPaHR0VUVhb1NmWUlWVDAxY3RxcFhLanZUWFVxU0lNZ3RCWGVRajdranVSM2dld0YtRHozZm5CRllhTnlVaEhlRC15aHB5SXBQcVlXd0Z1akxMakEtdmZqUlZiVWg4RXRnNk1Hbl9kZUp1am1JVmZrQzc5aW40R0pkZTQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L4)</span>
-
-Source: [The Argus](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTlZXb2lpVUVrVkR0N1JnUk82X2NKZVV1S0F5UUZPaHR0VUVhb1NmWUlWVDAxY3RxcFhLanZUWFVxU0lNZ3RCWGVRajdranVSM2dld0YtRHozZm5CRllhTnlVaEhlRC15aHB5SXBQcVlXd0Z1akxMakEtdmZqUlZiVWg4RXRnNk1Hbl9kZUp1am1JVmZrQzc5aW40R0pkZTQ?oc=5)
 
 ---
 

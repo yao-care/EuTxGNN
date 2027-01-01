@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Trastuzumab with the latest 
 
 ## Related News (50)
 
+### [Three women's breast cancer journeys at different ages](https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1eGdrak1HaU0tS1VQdE5JM0w1OTBDczVuZjU0ejVtUkY1VkpwNDZFVGJBM3AyeVR0Q1ZEMGpmcEd5OENhUHFJTHpXcVV3WkdfMF9nLWp1RW16TTA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1eGdrak1HaU0tS1VQdE5JM0w1OTBDczVuZjU0ejVtUkY1VkpwNDZFVGJBM3AyeVR0Q1ZEMGpmcEd5OENhUHFJTHpXcVV3WkdfMF9nLWp1RW16TTA?oc=5) · [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9adl94SlhsRUgtcU9ORFE3LXlDOXd0Nmg0QkFZSlJNQ0pPMXd1OTRya3d4SlkwOW5nQld3R0VLcE1Fd2R3SXY4UXZmUUdNT1BfWG9UUlVOVnRzM2I4b3c?oc=5)
+
+---
+
 ### [Hormonal changes could increase risk of breast cancer - The Citizen](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYURhbUNjYUEtYVdLd2F1TE1NMUhWaWt4WmdleWdUVW92Mk50dElFTkhOTU5rYUV3MjVvM1Z2MDhCUFNhVjRxTjB4eHZlcGdqamZfS3JJenhzblFKZURjcGxJc0lfR2thVkhSb1ZLNzNBeEp6OTRlMHVuNFN0eHA5Y3JuRFU0b3gtY2NRcTJWbmVmMGpkd1Bkel9ZUkJGcWRpSHhmRTV6ejVPRGI0Qnc?oc=5)
 
 2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -527,16 +537,6 @@ Source: [Targeted Onc](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDdE
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQdUNJX0RLb2lWR2xHa0d5ZDBoT1pHckEzUzNUVmpRZzRjeXJzcFJITlJwSDRndnRjQTZLWGdqRnd5bjNlZm1yVDQzWUh3d0h4UXRqdE53OGFYX1ZrS1NUdkgwc1dMTGxzUENtSUkzUzVCcnFRVEd4Z3JMZFQtTDhTWTNnQlFhS0tKc0lBVG1HNHFjOWwwRFMyQkJCTUhPZw?oc=5)
-
----
-
-### [SABCS 2026: Key Metastatic and Adjuvant Updates in HR+/HER2- Breast Cancer](https://news.google.com/rss/articles/CBMirAFBVV95cUxOR3JNc3h2c05JdmZMOWozMmp5VjB3YUYyNEFhdG5XTGJXcTlPX0lRdFYxWDZ3a256YUdBWmw4dUFWS1NrS3NCLUVKU3hvZkVZQ1pQSmxOZVVQUDhuVzN1MEFLOGZldkdJOUNrOGxFMlBrQmo3dHlTZC1HSnI2TjBxWEcwcmI1cEVNd3hoX3I1NnpnQzBWcUZscjNOaUp5WjBEVnhPeFRIakFkMTZQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxOR3JNc3h2c05JdmZMOWozMmp5VjB3YUYyNEFhdG5XTGJXcTlPX0lRdFYxWDZ3a256YUdBWmw4dUFWS1NrS3NCLUVKU3hvZkVZQ1pQSmxOZVVQUDhuVzN1MEFLOGZldkdJOUNrOGxFMlBrQmo3dHlTZC1HSnI2TjBxWEcwcmI1cEVNd3hoX3I1NnpnQzBWcUZscjNOaUp5WjBEVnhPeFRIakFkMTZQ?oc=5)
 
 ---
 

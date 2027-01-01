@@ -3,9 +3,9 @@ layout: default
 title: "myeloid leukemia News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about myeloid leukemia. 15 articles, 10 related drugs."
+description: "Health news about myeloid leukemia. 16 articles, 10 related drugs."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # myeloid leukemia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about myeloid leukemia?">
-<strong>myeloid leukemia</strong> currently has <strong>15 news articles</strong> and 10 related drugs.
+<strong>myeloid leukemia</strong> currently has <strong>16 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ This page brings together the latest health news about “myeloid leukemia” an
 </ul>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Enliven Therapeutics Announces First Patient Dosed in the ENABLE-2 Pivotal Phase 3 Trial of Relcobatinib (ELVN-001) in Patients with Previously Treated Chronic Myeloid Leukemia - PR Newswire](https://news.google.com/rss/articles/CBMizwJBVV95cUxPamFieGR4Qkx0NUd4WVdsMGRuMzBRbkExV3lybktrSDY3MEk5Z3M5X09nczlCS1otcVZmX0g5NDl2cTQzSFo3UVBvc2xYNlNTc2tmbnlvZ2wydVJmNEpjRnBwUUR5STAzbjJFWmNwblBSVnRQZDNSSmp3S1JMb2FvTUZ1WjB4V2MybFpHeEdqcl9MaU1rdDNUV1RFcmdRRktzMnZIRWFyT0JSd2w2NUlrWl9seExYSlRzVTF5dnhLbGJxREFzX1FUWXpmZ25GcnJoMEpyWkRUZV9mNG1kejZvUnFQajBVc0c5MWxnNnBJamRXa2FQRGNHb0dGNzJLV2ZCcEJMaC1NMFdkSzhLaEE3ckE1N19oY21NTXVTYWo1T2hVMWNKX0hMQ1E5X3kxMVZEMWVGY3QxYXE0N0F2N19oNjdBanBPa0ROd1Q4dlYyTQ?oc=5)
+
+2026-12-30
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMizwJBVV95cUxPamFieGR4Qkx0NUd4WVdsMGRuMzBRbkExV3lybktrSDY3MEk5Z3M5X09nczlCS1otcVZmX0g5NDl2cTQzSFo3UVBvc2xYNlNTc2tmbnlvZ2wydVJmNEpjRnBwUUR5STAzbjJFWmNwblBSVnRQZDNSSmp3S1JMb2FvTUZ1WjB4V2MybFpHeEdqcl9MaU1rdDNUV1RFcmdRRktzMnZIRWFyT0JSd2w2NUlrWl9seExYSlRzVTF5dnhLbGJxREFzX1FUWXpmZ25GcnJoMEpyWkRUZV9mNG1kejZvUnFQajBVc0c5MWxnNnBJamRXa2FQRGNHb0dGNzJLV2ZCcEJMaC1NMFdkSzhLaEE3ckE1N19oY21NTXVTYWo1T2hVMWNKX0hMQ1E5X3kxMVZEMWVGY3QxYXE0N0F2N19oNjdBanBPa0ROd1Q4dlYyTQ?oc=5)
+
+---
+
+### [Emre Eşkazan: Understanding TKI-Related Toxicities in Chronic Myeloid Leukemia](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zVGFCYjJ0VlZPQUc2Vkc2S09xSUlSUzJ1LWRldnpQN1BuZ2VadnNDTzNqZ19XTVZMZXB3M2pwRFpmaVlLM3dUamhud3FnRlc3R285VktEZjQ2UVRQTnc?oc=5)
+
+2026-12-27
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zVGFCYjJ0VlZPQUc2Vkc2S09xSUlSUzJ1LWRldnpQN1BuZ2VadnNDTzNqZ19XTVZMZXB3M2pwRFpmaVlLM3dUamhud3FnRlc3R285VktEZjQ2UVRQTnc?oc=5)
+
+---
 
 ### [Severe Fatigue and Night Sweats Mistaken for Menopause Revealed as Acute Myeloid Leukemia](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFBTVDFaQkhpVXlkUVFzRThJdXp6Q3pxZEFxZ2FXYTB6TTJwOVpzMVoyNnA2WFFYVU85Z3g0SnJyYk1tcm9RbWhwaGVCdGVsU0NITHRJcEJFUjdWc3o2TlAyZlI3aHNxNG8tX2tCRE13TUEyQTRkVndmdGEwTkRaR1BKV0cyRExRcEE?oc=5)
 
@@ -149,14 +165,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6RnRGaEd
 2026-12-03
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xdTZ5anRYOFBOR09oZ3AwTVJCU2hKNGpIUWR4dHBVQjNMMGxpZGFwa2ZuY1RGTHF6cjMtYWNjWWoxczZMZnN0aGJ0dnRLLVhkRnBXQmlXTE1PZFN6Wm1j?oc=5)
-
----
-
-### [Technological Advancements Drive Growth in the Chronic Myeloid Leukemia (CML) Treatment Market](https://news.google.com/rss/articles/CBMinwFBVV95cUxQWS13U2FWSEduREpjV3RVSEFnb3VLczlFYXVyQl9INmV5Nld3TWVpQXZYekI5OVU3OHhocU44bl9NazdsTnozb0lXOVBqNFdQNEJSMXpTNVVsbWpybnQ1YTJRNnowRmpyTHFMS3VFOXJBc05JSWpJLThRT0FXdzhxVFhiTHBHR2U0SXRpUkpqRGhOcFk3a0VsYlhQVnVwVEU?oc=5)
-
-2026-12-02
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQWS13U2FWSEduREpjV3RVSEFnb3VLczlFYXVyQl9INmV5Nld3TWVpQXZYekI5OVU3OHhocU44bl9NazdsTnozb0lXOVBqNFdQNEJSMXpTNVVsbWpybnQ1YTJRNnowRmpyTHFMS3VFOXJBc05JSWpJLThRT0FXdzhxVFhiTHBHR2U0SXRpUkpqRGhOcFk3a0VsYlhQVnVwVEU?oc=5)
 
 ---
 

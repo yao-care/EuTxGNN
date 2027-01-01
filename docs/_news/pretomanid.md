@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pretomanid. 5 predicted indications."
 permalink: /news/pretomanid/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Pretomanid News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Pretomanid?">
-<strong>Pretomanid</strong> currently has <strong>28 news articles</strong>, with 5 predicted indications.
+<strong>Pretomanid</strong> currently has <strong>31 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,37 @@ This page combines the AI-predicted indications for Pretomanid with the latest h
 <p><a href="{{ '/drugs/pretomanid/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (31)
+
+### [Five clogged arteries warning signs that could mean a heart attack is coming - Cork Beo](https://news.google.com/rss/articles/CBMifEFVX3lxTFBDdjRVMW1VY3U0VUdfenFBdGNRUXVMRFBKbHp6eHVFVDg0UzVhZWUyUU9KUFRRRW52dVdrVmdZcGhBT3hGY3ZrWE5fUEVtN1hWOVA3c0kxa0FDUXBZSmhhVWVabFJyYzVhVmVIQTNLYTc5UUFyaHlVVDA2X1rSAYIBQVVfeXFMTmtFQ2pDYW9rR1dzdkctN0ZlQXV1SGRuZ2dZdHlqbktpSnRTd2hFT2kxSENRVDNXM2oxWl9Ic0JqSGNCX2g2Ym1ZSy0xbGpsZ1dUNnh1R2JzaWdPRERmV2c4eHRwWW9GMnJsOFVzYjBOZ2xSOEtvd2lkcGQxN293MVVLQQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">clogged arteries</span>
+
+<span class="news-basis">Link: “clogged arteries” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Cork Beo](https://news.google.com/rss/articles/CBMifEFVX3lxTFBDdjRVMW1VY3U0VUdfenFBdGNRUXVMRFBKbHp6eHVFVDg0UzVhZWUyUU9KUFRRRW52dVdrVmdZcGhBT3hGY3ZrWE5fUEVtN1hWOVA3c0kxa0FDUXBZSmhhVWVabFJyYzVhVmVIQTNLYTc5UUFyaHlVVDA2X1rSAYIBQVVfeXFMTmtFQ2pDYW9rR1dzdkctN0ZlQXV1SGRuZ2dZdHlqbktpSnRTd2hFT2kxSENRVDNXM2oxWl9Ic0JqSGNCX2g2Ym1ZSy0xbGpsZ1dUNnh1R2JzaWdPRERmV2c4eHRwWW9GMnJsOFVzYjBOZ2xSOEtvd2lkcGQxN293MVVLQQ?oc=5)
+
+---
+
+### [GP issues warning with five early signs of clogged arteries - The News International](https://news.google.com/rss/articles/CBMiowFBVV95cUxQYW5wTlMyNU1JclpPczlMYk5PUHllMm9sNHNKSVQ0UXNNS0cwMVlzTXM4VEFlN2R2cUhQdU41dUZIcmg4aWluYTM0c3lXUDZPMDN1bzJnNHI1TXJjU2MwcTVWdWtXOFRGR3M4VEZnRU5SZlJoR2I3dDcwZElNOGtiVlNwejBMQ2VBUlNMc1RJRHdiSl9VcVc0bTRMM3FoTEEwU3RF0gGfAUFVX3lxTE9hclJQVXpVYVphMnFvSVZOV002dnlnMXpsWFZwWU9WM0NrNmVYT3h5N0ZjbjJydjdJejBlTjdTMVNabUE3ZkRvS1BxOHZkdkp2T29qUEk1R0RNSzBwZjMxN3J4TUdyZmFkNi1NSXEtajUzTUVjVFhESVFzUlowNlZqbW1WS3Y2MWNRRDFsRE5HZlk3dmRkMDR3TDIzV1VaMA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">clogged arteries</span>
+
+<span class="news-basis">Link: “clogged arteries” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [The News International](https://news.google.com/rss/articles/CBMiowFBVV95cUxQYW5wTlMyNU1JclpPczlMYk5PUHllMm9sNHNKSVQ0UXNNS0cwMVlzTXM4VEFlN2R2cUhQdU41dUZIcmg4aWluYTM0c3lXUDZPMDN1bzJnNHI1TXJjU2MwcTVWdWtXOFRGR3M4VEZnRU5SZlJoR2I3dDcwZElNOGtiVlNwejBMQ2VBUlNMc1RJRHdiSl9VcVc0bTRMM3FoTEEwU3RF0gGfAUFVX3lxTE9hclJQVXpVYVphMnFvSVZOV002dnlnMXpsWFZwWU9WM0NrNmVYT3h5N0ZjbjJydjdJejBlTjdTMVNabUE3ZkRvS1BxOHZkdkp2T29qUEk1R0RNSzBwZjMxN3J4TUdyZmFkNi1NSXEtajUzTUVjVFhESVFzUlowNlZqbW1WS3Y2MWNRRDFsRE5HZlk3dmRkMDR3TDIzV1VaMA?oc=5)
+
+---
+
+### [Five silent warning signs of clogged arteries you should never ignore before heart attack - Irish Mirror](https://news.google.com/rss/articles/CBMingFBVV95cUxOWTZTZzVyV3dNLTlxRlRXRm9DT0RadG9tWjAzYnQxU25WeDB3NDJPQ01NQ1ctZDNLY1V0clByUUw0ZDlqRFJvemZoVWdUYzh6aHVucnhCb0JMcF9sU0t5N0lkeWpIbFVQbjZLcnBQREdwV29PMkRDTTJyTExSbGtpQllDbzMzZl9BV19qNmc4dDZISjNvOTBtSVZqa1Zad9IBowFBVV95cUxNY3RFbHlmb1AzQ3ZjMmthSDBCZUNjNGFHWnJiNDVRT0M5VlBsODdOSGN4WWFtZFNxaUs2LVlwajA3ZHdqTlNfVjd6NGZBWU9KZGtSVWF2M0VYRnl5WnJUb1hGekpFc1RPNDFLX3pHdUwwa3otNjM2VjNrTUNZdDVKZ0xvU2VzV3lCN0NYcGdCSXZnQm84YUFPeHE3SFFpYWJ1Y1FV?oc=5)
+
+2026-12-30 <span class="news-indication-tag">clogged arteries</span>
+
+<span class="news-basis">Link: “clogged arteries” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Irish Mirror](https://news.google.com/rss/articles/CBMingFBVV95cUxOWTZTZzVyV3dNLTlxRlRXRm9DT0RadG9tWjAzYnQxU25WeDB3NDJPQ01NQ1ctZDNLY1V0clByUUw0ZDlqRFJvemZoVWdUYzh6aHVucnhCb0JMcF9sU0t5N0lkeWpIbFVQbjZLcnBQREdwV29PMkRDTTJyTExSbGtpQllDbzMzZl9BV19qNmc4dDZISjNvOTBtSVZqa1Zad9IBowFBVV95cUxNY3RFbHlmb1AzQ3ZjMmthSDBCZUNjNGFHWnJiNDVRT0M5VlBsODdOSGN4WWFtZFNxaUs2LVlwajA3ZHdqTlNfVjd6NGZBWU9KZGtSVWF2M0VYRnl5WnJUb1hGekpFc1RPNDFLX3pHdUwwa3otNjM2VjNrTUNZdDVKZ0xvU2VzV3lCN0NYcGdCSXZnQm84YUFPeHE3SFFpYWJ1Y1FV?oc=5)
+
+---
 
 ### [Leprosy Village - A place where memories linger.](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTb0dwcU5aZ2w5aTZCbjBjQUgzX3F5aDNod3o1czhBU1h3cmRDOGxjN1kwQi1FcWl1MFJnXzU5N3ktWnB4TlI1clJLYkJmTlZJRnA5bmRkbnFkbmh4NlJxcDNLcjFzUGR5?oc=5)
 

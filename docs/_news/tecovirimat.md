@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 10 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Tecovirimat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (32)
+
+### [Severe Hypokalemia in Pediatric Diabetic Ketoacidosis Concomitant With Influenza A and B Co-infection: A Case Report](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbjlnMlI5ZVhRTGRjZV9yb3Z1N2lhWWlnY3h2QURZVjQ0MWRUaEFCSEZxUHNUckRxcUx4WjJfTU1hSXlaRHc0Ynd2THZTdzl0R0YyWWNoR2ZQR0pyZ2s3VF9ETXZBUFdMaF9LWkFGZWt5RXlMY2lGc0dHV3ZhaHhZM3pKbGU4STZlUFR5cm1FbG1SZjVQQW1RMm9TZGRiUkZ0cWdkX0NCeDdxMjRybklSZEJSY0J1WDJxZzFuZFFBUkNBSS1hbjNaRGpTN3F1d1BGVGZ1b3dmRkJ2MFNzZnlLVzhreEtKTDV1ZVE?oc=5)
+
+2027-01-01 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">co-infection</span>
+
+<span class="news-basis">Link: “co-infection” → predicted indication “coinfection” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbjlnMlI5ZVhRTGRjZV9yb3Z1N2lhWWlnY3h2QURZVjQ0MWRUaEFCSEZxUHNUckRxcUx4WjJfTU1hSXlaRHc0Ynd2THZTdzl0R0YyWWNoR2ZQR0pyZ2s3VF9ETXZBUFdMaF9LWkFGZWt5RXlMY2lGc0dHV3ZhaHhZM3pKbGU4STZlUFR5cm1FbG1SZjVQQW1RMm9TZGRiUkZ0cWdkX0NCeDdxMjRybklSZEJSY0J1WDJxZzFuZFFBUkNBSS1hbjNaRGpTN3F1d1BGVGZ1b3dmRkJ2MFNzZnlLVzhreEtKTDV1ZVE?oc=5)
+
+---
+
+### [Flu-Covid Co-Infection Needs Dual Treatment For High-Risk Groups](https://news.google.com/rss/articles/CBMinAFBVV95cUxQOWJpZk9EY2pyS0FhTWYwZWljMTdiZ1lHYlBTMnRVMnAtLTVYbjRHZmRUVHdJSnNfZGFXcld2aDlOd0tyaG9JOHBLeHhNdGJrVUFkc0dSNDVLUHhhc0d4eUdHXzJ5cWYtSkpueTNpa1hHVFJMSzl3Q1hQUEVKWGxUdzZoaDI2azZiOHROdkZpYkwzaFZGc0pBcVVsaHY?oc=5)
+
+2026-12-31 <span class="news-indication-tag">co-infection</span>
+
+<span class="news-basis">Link: “co-infection” → predicted indication “coinfection” (L5)</span>
+
+Source: [tovima.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQOWJpZk9EY2pyS0FhTWYwZWljMTdiZ1lHYlBTMnRVMnAtLTVYbjRHZmRUVHdJSnNfZGFXcld2aDlOd0tyaG9JOHBLeHhNdGJrVUFkc0dSNDVLUHhhc0d4eUdHXzJ5cWYtSkpueTNpa1hHVFJMSzl3Q1hQUEVKWGxUdzZoaDI2azZiOHROdkZpYkwzaFZGc0pBcVVsaHY?oc=5)
+
+---
 
 ### [Masks mandatory in areas of Greek hospitals due to coronavirus, flu](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQTFoNkNNWXNJNGt4dDR4T3dwZWtubVZvbTBDdlNobmd2UW9FcS1aRnV2RXNXRUNBTUVBOE5qSUo5bmdiSzU3Skp1Yk1qNmluTEw0RlpjZDJ5MzllUTBObUJESHdhT1ZnYmxyVF9FOHdxTC04TU9Db21uUDdYQWlDcEtXSFhQZm16WnUxWE4xSlBvc051RnhsNkhSYTNBaWZkYnVnNTVWYk5lRDNqY0l6UU5zeG9YSFhi?oc=5)
 

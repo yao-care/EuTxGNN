@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ustekinumab. 10 predicted indications."
 permalink: /news/ustekinumab/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Ustekinumab News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Ustekinumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [Die wichtigsten Online-Events im Januar 2027 bei Schuppenflechte oder Psoriasis arthritis](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaGRsOXNFT2praG13dEVndFAwNmJ6R0FFMUhwTHdsV3ZKU3RDLXhweVhSdnBlNTcyYzBGVkhOZXFrNGpJTm04eE9Xa3E3d21RSElhblR1eV9YYjNIQmZHVVhOdXM5OFMxM2R2ZDdxS1A1NEtFRmRUZHg5anZDemtGZWNiNjdWLUlWM1IzajMwcy03cmh2MXpVRS1vWEFpLVkzZE0tQUR6eEZBRDg5aVBQVm42NTdNTFpPSlVSLS1TTmxLQ2VRSWFNWGJVR3l6TFhyVU1LYVBhZUY?oc=5)
+
+2027-01-01 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Psoriasis-Netz](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaGRsOXNFT2praG13dEVndFAwNmJ6R0FFMUhwTHdsV3ZKU3RDLXhweVhSdnBlNTcyYzBGVkhOZXFrNGpJTm04eE9Xa3E3d21RSElhblR1eV9YYjNIQmZHVVhOdXM5OFMxM2R2ZDdxS1A1NEtFRmRUZHg5anZDemtGZWNiNjdWLUlWM1IzajMwcy03cmh2MXpVRS1vWEFpLVkzZE0tQUR6eEZBRDg5aVBQVm42NTdNTFpPSlVSLS1TTmxLQ2VRSWFNWGJVR3l6TFhyVU1LYVBhZUY?oc=5)
+
+---
 
 ### [Preserving Bone Health in Pediatric Atopic Dermatitis](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2NqLUdrWHF0a0w4dDU1d3pGY3Q0Z08ySExyNHVacjFCTmYwX0FqS3NLWkRmQjdhOHlTMzBlM0ZrWHc5VHduVnUyM0ZPR0FYRFp5S0NiZVBLWENiRTJfVS1zRGxKazdkTDlseDRnRF9pVlRDTXpzV0J5RzlWYXFncG5zM3puSm5CRk0zT2tRUm1Idw?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Dealroom](https://news.google.com/rss/articles/CBMipAFBVV95cUxPd3JTaG93
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
 Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmWnNuSy1OTnIxU3JqWHB4UE5pWG5WY0VzOG9GNElBZW43NFFyVVRXRWs5bnBnSWJSeFlNMl9CelZZbDRTckgzdVM0d1dubzVtZmNZ?oc=5)
-
----
-
-### [Die Ernährungs-Docs (64) 14.12.2026 21:00](https://news.google.com/rss/articles/CBMid0FVX3lxTE82eWx5dnhmUUlSSVJIaTdEUjJyb3cxUHpGNmlDNWU0blEwbk9RQV9PTHdyekt3VV9fTVF2NGtjeWhTVXNHSk13UE5uR1VicWhFcE4yRTVaWW15b2I2b0ZMdkN1Njh1bHQtalFxbkh1bVU2UU9SZ1pV?oc=5)
-
-2026-12-14 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [rbb24.de](https://news.google.com/rss/articles/CBMid0FVX3lxTE82eWx5dnhmUUlSSVJIaTdEUjJyb3cxUHpGNmlDNWU0blEwbk9RQV9PTHdyekt3VV9fTVF2NGtjeWhTVXNHSk13UE5uR1VicWhFcE4yRTVaWW15b2I2b0ZMdkN1Njh1bHQtalFxbkh1bVU2UU9SZ1pV?oc=5)
 
 ---
 

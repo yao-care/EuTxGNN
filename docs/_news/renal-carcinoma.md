@@ -3,9 +3,9 @@ layout: default
 title: "kidney cancer (renal carcinoma) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about kidney cancer (renal carcinoma). 16 articles, 1 related drugs."
+description: "Health news about kidney cancer (renal carcinoma). 21 articles, 1 related drugs."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # kidney cancer (renal carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about kidney cancer (renal carcinoma)?">
-<strong>kidney cancer (renal carcinoma)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
+<strong>kidney cancer (renal carcinoma)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “kidney cancer” and l
 </ul>
 </div>
 
-## Related News (16)
+## Related News (21)
+
+### [Kidney Cancer in 2026: Keytruda After Surgery Cut Death Risk 30% as Two Welireg Combinations Won Approval - Medical Daily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNTdtOTJvZzdnT2hZX0N4ZWxoYUFYeERSYmw0em9ZV1AwQjhmY2FSMlFWVzNOWkltSGY3TlhDTmZBSFFadkwyOGlwNDJYSldMNzV0dHFmS0RkLXNFWm1zd0ZWTTNiQXhQTEVUNXpmY1RSN21MUzFzaDVhSXdfbkExTUd0OWk2VUty?oc=5)
+
+2026-12-30
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNTdtOTJvZzdnT2hZX0N4ZWxoYUFYeERSYmw0em9ZV1AwQjhmY2FSMlFWVzNOWkltSGY3TlhDTmZBSFFadkwyOGlwNDJYSldMNzV0dHFmS0RkLXNFWm1zd0ZWTTNiQXhQTEVUNXpmY1RSN21MUzFzaDVhSXdfbkExTUd0OWk2VUty?oc=5)
+
+---
+
+### [Top 5 Kidney Cancer Articles of 2026 - Cure Today](https://news.google.com/rss/articles/CBMidkFVX3lxTE0xc1dUcF9JaV9fZVhQdl83alZUU3dyOHRnaHRxaktwc0NuX2ltRFNaVWZtdkJ3NkZmTGhXSjVoQWpjVEJ2SkpwVlNSSFdsVjFiOE1Wb3QwWXo3Ykw4bzJ6enlDdFhiN2FYZWR6cXRoN0dFcUtMLUE?oc=5)
+
+2026-12-29
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMidkFVX3lxTE0xc1dUcF9JaV9fZVhQdl83alZUU3dyOHRnaHRxaktwc0NuX2ltRFNaVWZtdkJ3NkZmTGhXSjVoQWpjVEJ2SkpwVlNSSFdsVjFiOE1Wb3QwWXo3Ykw4bzJ6enlDdFhiN2FYZWR6cXRoN0dFcUtMLUE?oc=5)
+
+---
+
+### [Telix (ASX:TLX) Returns to FDA With Kidney Cancer Imaging Drug - Kalkine Media](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN1RJVUd0Zm5vZWQzVkc1QzZ0ejBBa1NqcHVwMDRMMDJTaEdVTzRTMHo4c3g5Y1ZmV1V2VUJPTlRaa3dVSm1DX2FWaGFjX09HY0ZBTmNnSVdrOEFMTEtVU2ZQbUJIWnY1MnFpaTZ0ODFpS29jUDN1LThuZFV3Ymw0ZlFIaWttVGlqWTMyOHdKTk5TdFczS3NZeEdaWHhCZzdsRExVWVlkRFI?oc=5)
+
+2026-12-29
+
+Source: [Kalkine Media](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN1RJVUd0Zm5vZWQzVkc1QzZ0ejBBa1NqcHVwMDRMMDJTaEdVTzRTMHo4c3g5Y1ZmV1V2VUJPTlRaa3dVSm1DX2FWaGFjX09HY0ZBTmNnSVdrOEFMTEtVU2ZQbUJIWnY1MnFpaTZ0ODFpS29jUDN1LThuZFV3Ymw0ZlFIaWttVGlqWTMyOHdKTk5TdFczS3NZeEdaWHhCZzdsRExVWVlkRFI?oc=5)
+
+---
+
+### [2026 kidney cancer highlights: Top 10 most-read stories - Urology Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZzFJeGN5SE1YbFhGckViMUg3bWs3ZVJSSm1Zb2staVRaUWhUSGhTbVlRclFSYnhCT0tpT2ZOOE82UTdrNWlFWE4wSTFmVkRIWXBQRVI2OVNYblFkTHU1eVRKd21VZXlzU3JGUEE2S2VQb29PeVNGcTZfZzIxVzhOdTR2aGZ6UmUyMnNya0w4SExBZw?oc=5)
+
+2026-12-28
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZzFJeGN5SE1YbFhGckViMUg3bWs3ZVJSSm1Zb2staVRaUWhUSGhTbVlRclFSYnhCT0tpT2ZOOE82UTdrNWlFWE4wSTFmVkRIWXBQRVI2OVNYblFkTHU1eVRKd21VZXlzU3JGUEE2S2VQb29PeVNGcTZfZzIxVzhOdTR2aGZ6UmUyMnNya0w4SExBZw?oc=5)
+
+---
+
+### [How Telix (ASX:TLX) Approaches Kidney Cancer Imaging - Kalkine Media](https://news.google.com/rss/articles/CBMimwFBVV95cUxNd2ROUW1IUzQ0cktuNXZuRHlOQW9GQlE1S25BOUw0Wnl5VUZNVDVMZF9QVHFIV24zQlF4bk5YZU9SV25VRzVfcDhqcW1QUVpLTXV6ZkZKYUdYb2ljT3AzM2xRMl9oRVMtVThnQWJtSzZoOEpBNG0wSjRJQ3VjTWhyX016R2t2T1NJY3ZkeTJJY3NwZjNFZ1pXbG1vWQ?oc=5)
+
+2026-12-28
+
+Source: [Kalkine Media](https://news.google.com/rss/articles/CBMimwFBVV95cUxNd2ROUW1IUzQ0cktuNXZuRHlOQW9GQlE1S25BOUw0Wnl5VUZNVDVMZF9QVHFIV24zQlF4bk5YZU9SV25VRzVfcDhqcW1QUVpLTXV6ZkZKYUdYb2ljT3AzM2xRMl9oRVMtVThnQWJtSzZoOEpBNG0wSjRJQ3VjTWhyX016R2t2T1NJY3ZkeTJJY3NwZjNFZ1pXbG1vWQ?oc=5)
+
+---
 
 ### [SHMT2 Expression Linked to Clear Cell Kidney Cancer Risk](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2hWN2YzMnJRWkEyYlc2RmRwcDd4Vm9fc3hqMFp1ZXYtenBELVJ6NXlpVHd2TXNYRWFiNlVzS0c0ckpRMDE1ajRMTXpGV05QTlVDcUpiRnV1NkRVS240dXlEM1Z4LWNHZlZMTlU3bWNNaU1YdHVpRTgyY0tGRUQ5czdyYjk2WUZ0?oc=5)
 

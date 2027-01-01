@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Lanadelumab?">
-<strong>Lanadelumab</strong> currently has <strong>16 news articles</strong>, with 9 predicted indications.
+<strong>Lanadelumab</strong> currently has <strong>15 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Lanadelumab with the latest 
 <p><a href="{{ '/drugs/lanadelumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (15)
 
 ### [Anti-Jo-1-Positive Antisynthetase Syndrome Coexisting With Palmoplantar Psoriasis: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVGF1QVhTejljWWUxMmkySngxN3FKUG04ZktGaWJlSWs5WUJSUEJacUNlVzMtTjlLQjM1YWJnLWtLdXVvZWtITE5kRHFrVzVzNFhwOHBBM0lfZUZ3OFh0Zm5QX1Q4aC0wWDlyVFRhZlJ3RVpSamc4OGdmekhKTTdGcXpZZVNyb1lRTG91V09lZ1lwMUhiUHB1SW1CbmxRZVhkc2JTWGFHQ2tvVmdacGIzZDZYR2VfSEV2Zkhwb0g4LXFPZnZvNUdpTjRSanJBVnFOa0Uxa2lnM0k1Y0U?oc=5)
 
@@ -190,16 +190,6 @@ Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV9
 <span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
 
 Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUmJ6NVEtd3JkamVQeklGcENJamhhdjBQQlVIN0VCbUYwNEdvLTJSalZnQWpCQXJxMWRYYURvUzRwWTFFYnVNU3U0dHhhSUJZZjlDR2U5M1ZqMmlKS0JGSVZodHZjWll1Tkgyc3pqbG00WE9Ra3ZNcG5haGs0dlhSQ2VVcFM3Nnp2cUVWNE93RVFrMTF6dTVUWFNxdkJQUXhidWJXd3N5eURnQlM4N1ZBd2ZVaWhnOTFPd0hnOE5zWWI5cjJtVFZKM2dzemdqSnlQa1lrWGxheGxTbE1YR3hzRw?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSC1pVE42dl93LTl1MTRsTnVMLXNtN0tIRlkxV3BPTGJnU1lTNE1QYXFMSEE1RlZfYnkwMmFreGZhSHBiQTNjUTZmVU1qVkk4dHB6S3FtN2plQ3ZkcnliX1VaX2EzeHJEbkpJM3V3ZGwtMGFsTHRwOGhiZzVMTF8tQVZGTjVNSWxmR2pUUUlwRmh4YndDSXBWNGVPMTNwbW9md21fdHFwck83ZEgzcll2dTNLUmZIZFJGQ182VTViNjI5SzlrTU5ERWFuTGdvcWlaVno2eGFkX3FDWlJTQmNncw?oc=5)
-
----
-
-### [The Chronic Pancreatitis (CP) Market is Projected to Reach $7.05 Billion by 2030 with Positive Industry Prospects](https://news.google.com/rss/articles/CBMingFBVV95cUxPdmItREk0blRuTG9YdUxnM3ZGck5RaTZHUkxkbHRLY295SGhQWnBBOWszRzB6SlpJVV9CdWE4VV9MY2JjX01ocTVNWjVmMG5DWHNBdzlJYVk0MkFGX3gydGNFV2JIWnpnN2RNR2pQcjFQZ2xLNEJVeG1WWUsxdnp2V0tyY2lWUlh0WUp6dTVESGFlWjlBUUgxeHA4TlQyZw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">pancreatitis</span>
-
-<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxPdmItREk0blRuTG9YdUxnM3ZGck5RaTZHUkxkbHRLY295SGhQWnBBOWszRzB6SlpJVV9CdWE4VV9MY2JjX01ocTVNWjVmMG5DWHNBdzlJYVk0MkFGX3gydGNFV2JIWnpnN2RNR2pQcjFQZ2xLNEJVeG1WWUsxdnp2V0tyY2lWUlh0WUp6dTVESGFlWjlBUUgxeHA4TlQyZw?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "melanoma News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about melanoma. 47 articles, 3 related drugs."
+description: "Health news about melanoma. 48 articles, 3 related drugs."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # melanoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about melanoma?">
-<strong>melanoma</strong> currently has <strong>47 news articles</strong> and 3 related drugs.
+<strong>melanoma</strong> currently has <strong>48 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “melanoma” and lists 
 </ul>
 </div>
 
-## Related News (47)
+## Related News (48)
+
+### [Pancreatic cancer, melanoma and hepatitis B mark the health advances of 2026](https://news.google.com/rss/articles/CBMisAFBVV95cUxNbXhSN0NrTGNaUzRjSHVlS3ZpTHVueEJuZnVidEFMSTJEcGsxdldVdFVjWC13QndmWFRuVnVyTVV2cjFUTm1rY21kajRRSDgtc2RMQ3N6ZDQxR1hZMllWUUlsUTNYbnZ1OWZNakZJRjROWVZFX0Y3VHR1cmU3dktyal96LXNjSWNtZHQzemg4S0VuXzFEelE2Mng0aVBCbHRUV0NCTFdNUmExa05wTGE1adIBtgFBVV95cUxPejJ5anNmUWlTZ3laUVlXZkVuU01pYnBIVzNSQnNCNVRuaW0zNnl0QTh5VVo3ejVtSXBJRDVSWl9jTlVkV2xmbHR2SFdPVzhiUl84cFNuQ041T2xKY3dDeXJBRXk5aUNCZG56X1Q5bGhVU01jTS1pMWl5VDJtNWUxVVd3YnVSQUJwM3gwWmotWGpJb21udDAtR2xhS2dQbEhxZFg0MFg3RTk3Mi1Hb0xIenoyWkprUQ?oc=5)
+
+2026-12-30
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMisAFBVV95cUxNbXhSN0NrTGNaUzRjSHVlS3ZpTHVueEJuZnVidEFMSTJEcGsxdldVdFVjWC13QndmWFRuVnVyTVV2cjFUTm1rY21kajRRSDgtc2RMQ3N6ZDQxR1hZMllWUUlsUTNYbnZ1OWZNakZJRjROWVZFX0Y3VHR1cmU3dktyal96LXNjSWNtZHQzemg4S0VuXzFEelE2Mng0aVBCbHRUV0NCTFdNUmExa05wTGE1adIBtgFBVV95cUxPejJ5anNmUWlTZ3laUVlXZkVuU01pYnBIVzNSQnNCNVRuaW0zNnl0QTh5VVo3ejVtSXBJRDVSWl9jTlVkV2xmbHR2SFdPVzhiUl84cFNuQ041T2xKY3dDeXJBRXk5aUNCZG56X1Q5bGhVU01jTS1pMWl5VDJtNWUxVVd3YnVSQUJwM3gwWmotWGpJb21udDAtR2xhS2dQbEhxZFg0MFg3RTk3Mi1Hb0xIenoyWkprUQ?oc=5)
+
+---
 
 ### [Is Replimune (NASDAQ:REPL) Able to Keep Rising While Its First Approved Melanoma Medicine Reaches Patients?](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbG9ISkZHQnlCOUF5X0RUVWdxd0xPaDNJR3JuZGMxdlZiWGc3MUxZeTN3VUl2QV9xTkJIMlJYR0l1Rm1YcVZZcVA5c3FvTVlGNlZqZk1HblJuckZZY25CV2Q4SlFwRFJFWjQxVG1PM1V4d0NQMGhzZldXdHh0bmVSSm1CZ0NpSnV4Tmx5VUZteWJsbjVWdnQ0RndHalB0YmZxUDhaRmF4dUdNQXdXOF80eWRNYW1jamg2YUFHRUJXMTdPUjBvSmNLNGk5N2ZmaXRSbkFxVGZoT0l4dw?oc=5)
 

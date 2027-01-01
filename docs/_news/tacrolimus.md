@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tacrolimus. 2 predicted indications."
 permalink: /news/tacrolimus/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Tacrolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Tacrolimus?">
-<strong>Tacrolimus</strong> currently has <strong>16 news articles</strong>, with 2 predicted indications.
+<strong>Tacrolimus</strong> currently has <strong>15 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Tacrolimus with the latest h
 <p><a href="{{ '/drugs/tacrolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (15)
 
 ### [Why does dandruff increase in winter?: Home remedies to avoid and scalp hygiene tips to control flakes and ... - Bhaskar English](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTlZ4V1NWUHdUSXZlcjJ5SHloOTZvZVF0ZTRvRDMwUElFUXVVd3lDY1VJWjBPS0tCNDA2X1o3aDhpcDVLNl9XRVdMMFZZM05BYk9nUHR1ODJGZGI3NkhFVm92ei1PQzZKY2ZCcDZ2bVB0Y0RiNDVQQWxoX0Y3WkFUMVM5U1oybEpaOXdzdmFBcmVYYkJsZ3NqMHJhZHo2V3Q0aEJvQW9mcXEzdnFHaXhkZXNfNko3azdaZkRYREhWY1bSAcYBQVVfeXFMTWgtSkxTcFR6TGUwNnRYUEFLcjN0NjNBLTJIM2w5WWdDcENSQ2xkU3FyZF9aSzFTZ3JIazVwTlU0VWlGTkRuNnN4VlljaTlfYTF5Q2ZfNHZoTlFmQTRBWnFicFBFWnpZSGItS2d1NU9KTHdHSEN4LVh3WGpVRzdsUDU2VlB2Smpza3R4al9qdERfNkY3aU5qQWdEZjllSk00R1lEYTd4NjN3bVVpb2FnWGtqSDNpNWl6RTZxZGQzVFdCUzhsenBn?oc=5)
 
@@ -183,16 +183,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQS
 <span class="news-basis">Link: “dandruff” → predicted indication “seborrheic dermatitis” (L1)</span>
 
 Source: [Magzter](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT2V4bWNESHU3c2l5NGdVbDFlSnRjSjl0cVZhb2FGTTdRVWMzWHlSeTBZaE9ENWlfdVZLZVZTUW11UExINXBuSVpmTFZvUElxeGlNa3p6NXRWSDlwNUpibzQtVUlxNGhOUEJYZDZvdUYtTVc4U2steWNmOWU3LWNmR1hGYUN1cUxsd0puNFh0amdvU2RQRmQ0el9ySl9OMlg3N2pYZUt6RElmNWNQR1BoMXNiaENzeHZHeFMyY0VndzBMblp4NjJ3aDEteXUxMVMtRWd3?oc=5)
-
----
-
-### [Houston Pediatrician Takes on Winter Flare-Ups with Facial Fortress Beard Dandruff Shampoo - PR Newswire](https://news.google.com/rss/articles/CBMi3wFBVV95cUxObktlVUZHZE9hRXppc29FRHBpZVhEc21DVHhSd24tNVdBalNUc1dQWkdaeXI2OXpfOVFfQmtSZlo3VERfNURCLW10RFVIcnNOV0pGaDhyRkFmX1NOS3N4NkFkNDV2ZnlyX0ZxaG9UQ2M5a1VkZXdHaFNFZmg4ME0xbm1DRlFYUlpTQU52elZMVW1NM21aOXpUU2pHWk9zcktpLVVHUUI1ZUxoUDJ4TEUzRlVlMldlTzZQWWY5U2hKTGFmeUtWbl9WTmV6T3hXcjYxTmlYVHMtSTVUNk0tWmQ4?oc=5)
-
-2026-12-02 <span class="news-indication-tag">dandruff</span>
-
-<span class="news-basis">Link: “dandruff” → predicted indication “seborrheic dermatitis” (L1)</span>
-
-Source: [PR Newswire](https://news.google.com/rss/articles/CBMi3wFBVV95cUxObktlVUZHZE9hRXppc29FRHBpZVhEc21DVHhSd24tNVdBalNUc1dQWkdaeXI2OXpfOVFfQmtSZlo3VERfNURCLW10RFVIcnNOV0pGaDhyRkFmX1NOS3N4NkFkNDV2ZnlyX0ZxaG9UQ2M5a1VkZXdHaFNFZmg4ME0xbm1DRlFYUlpTQU52elZMVW1NM21aOXpUU2pHWk9zcktpLVVHUUI1ZUxoUDJ4TEUzRlVlMldlTzZQWWY5U2hKTGFmeUtWbl9WTmV6T3hXcjYxTmlYVHMtSTVUNk0tWmQ4?oc=5)
 
 ---
 

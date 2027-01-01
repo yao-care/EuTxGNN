@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "osteoarthritis (arthritis) News"
+title: "artrite (arthritis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about osteoarthritis (arthritis). 43 articles, 6 related drugs."
+description: "Health news about artrite (arthritis). 44 articles, 6 related drugs."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
-# osteoarthritis (arthritis) News
+# artrite (arthritis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about osteoarthritis (arthritis)?">
-<strong>osteoarthritis (arthritis)</strong> currently has <strong>43 news articles</strong> and 6 related drugs.
+<p class="key-answer" data-question="What news is there about artrite (arthritis)?">
+<strong>artrite (arthritis)</strong> currently has <strong>44 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “osteoarthritis” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “artrite” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -34,7 +34,23 @@ This page brings together the latest health news about “osteoarthritis” and 
 </ul>
 </div>
 
-## Related News (43)
+## Related News (44)
+
+### [Die wichtigsten Online-Events im Januar 2027 bei Schuppenflechte oder Psoriasis arthritis](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaGRsOXNFT2praG13dEVndFAwNmJ6R0FFMUhwTHdsV3ZKU3RDLXhweVhSdnBlNTcyYzBGVkhOZXFrNGpJTm04eE9Xa3E3d21RSElhblR1eV9YYjNIQmZHVVhOdXM5OFMxM2R2ZDdxS1A1NEtFRmRUZHg5anZDemtGZWNiNjdWLUlWM1IzajMwcy03cmh2MXpVRS1vWEFpLVkzZE0tQUR6eEZBRDg5aVBQVm42NTdNTFpPSlVSLS1TTmxLQ2VRSWFNWGJVR3l6TFhyVU1LYVBhZUY?oc=5)
+
+2027-01-01
+
+Source: [Psoriasis-Netz](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaGRsOXNFT2praG13dEVndFAwNmJ6R0FFMUhwTHdsV3ZKU3RDLXhweVhSdnBlNTcyYzBGVkhOZXFrNGpJTm04eE9Xa3E3d21RSElhblR1eV9YYjNIQmZHVVhOdXM5OFMxM2R2ZDdxS1A1NEtFRmRUZHg5anZDemtGZWNiNjdWLUlWM1IzajMwcy03cmh2MXpVRS1vWEFpLVkzZE0tQUR6eEZBRDg5aVBQVm42NTdNTFpPSlVSLS1TTmxLQ2VRSWFNWGJVR3l6TFhyVU1LYVBhZUY?oc=5)
+
+---
+
+### [Pesce e artrite reumatoide, la sorpresa arriva dalla quantità che mangiamo ogni settimana](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSXFrY2RLOUsyX2N0VGZRc0ZBaUwtZE56RFlOUTJza2dsSklhbGVyTzhkTEsyNFh6RVFCdTYydzgzSEIyQzNLQWFkQ2Y0c09yaG1xbWRhM3prcDhZay1RVXdxSjRidno1am1EX01xcmxlbHM5UXE4aXIteEJSejU1ajM3M1FER05heUxlZ0N0QU9sT1RRNEtmTHJoN1J4YXhJYTdLOG1wZEVnR3RGU0VobVRBNWl1ZW5SQWhwTHpWMHhJV3JSR044ZnlBWjZza05vNjRWYlo0RG10blhCdWo4TzdR?oc=5)
+
+2026-12-31
+
+Source: [Mondosanità](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSXFrY2RLOUsyX2N0VGZRc0ZBaUwtZE56RFlOUTJza2dsSklhbGVyTzhkTEsyNFh6RVFCdTYydzgzSEIyQzNLQWFkQ2Y0c09yaG1xbWRhM3prcDhZay1RVXdxSjRidno1am1EX01xcmxlbHM5UXE4aXIteEJSejU1ajM3M1FER05heUxlZ0N0QU9sT1RRNEtmTHJoN1J4YXhJYTdLOG1wZEVnR3RGU0VobVRBNWl1ZW5SQWhwTHpWMHhJV3JSR044ZnlBWjZza05vNjRWYlo0RG10blhCdWo4TzdR?oc=5)
+
+---
 
 ### [Microbial and Immunological Signatures in Synovial Fluid: Next-Generation Sequencing Perspectives in Osteoarthritis](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU3o4eDVnZF9RWGQtSkt2MXRBeW00WFF3ZGJJdWpNVXBYUHhqWkJ2ZF84blZGY05JUGw0dkV2LWY2WGFjaWo3QjNMX2tKMEs4b3cxOHY2Uk9iRFpMZjlrZ1FaWmxwaFBpaExsUEx6SnFiX0JIUUdRZ0tQYzJuQk45N3JZMFhuUDhMT2dYX1VyeWxXa0xfeE9STnJQeWlHRWozZlgyN2ZvRVRsYWtVaHNoN1d2QVhvdncxYzlDclZWVWpoRmU5ZmRHLTRmbDJhNlE5cWlUdkE5ZmlhNHlCMTFRb04xck9ObWFF?oc=5)
 
@@ -369,14 +385,6 @@ Source: [El Correo Gallego](https://news.google.com/rss/articles/CBMiwwFBVV95cUx
 2026-12-03
 
 Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16NDBoYWxnbU1LTDdHVnA2VzA2QXlSb1lmRWNkdmptMGVCdFpLelJneFV0X3FRSFFDbFB6NnBZSHoyNWVzUFBhTi1OWnNfSHhiZ0g4NEpoa1RXZ01kV2lmRURYYTRIdmpxMmdzX0ln0gFyQVVfeXFMTW1JSndBYkhEVExCMEpENHVEMVdZeEhHWmpPam0ycWc5elIwaTJOazd1RjVvYk5zUlQzYnk4Y3plSG9VdXJCbnJrUHpCZjZ2MHV3VE1BVUVRNUdLbVFKMzJnLUlqMko4Zi1BUEFIYU9penV3?oc=5)
-
----
-
-### [Guselkumab demuestra mejoras en el dolor y la inflamación axial en pacientes con artritis psoriásica](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNnJEVHlfZDMyY3JlTnVrS0RqYm9fUm00OFVrc0I4WnI1ZkNWMlM0Wm9xUVBnMVFZWVJHVUJtYk1KVzZLUEVQNWd2S3gxUWpkR2NHWUZxS3FnZWdkdGxBQUlmeDFJckEtNFZJdzZ2UkR0Nk91bXl1VW9JQ3plclRmdzk0bDRqY0pacFJsc2FIMVQtSlRoX0J6NmNTcUc2RGcyZDFSdDhsNk9CTWhVQ3VkeXEtWERfRW9mTmZHTmVJQUhETW1aQi1vUw?oc=5)
-
-2026-12-02
-
-Source: [iSanidad](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNnJEVHlfZDMyY3JlTnVrS0RqYm9fUm00OFVrc0I4WnI1ZkNWMlM0Wm9xUVBnMVFZWVJHVUJtYk1KVzZLUEVQNWd2S3gxUWpkR2NHWUZxS3FnZWdkdGxBQUlmeDFJckEtNFZJdzZ2UkR0Nk91bXl1VW9JQ3plclRmdzk0bDRqY0pacFJsc2FIMVQtSlRoX0J6NmNTcUc2RGcyZDFSdDhsNk9CTWhVQ3VkeXEtWERfRW9mTmZHTmVJQUhETW1aQi1vUw?oc=5)
 
 ---
 

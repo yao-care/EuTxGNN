@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Omalizumab. 9 predicted indications."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Omalizumab News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Omalizumab with the latest h
 </div>
 
 ## Related News (50)
+
+### [Equine asthma: from the first signs to treatment](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEgxU0lTOGdrUWJXLW5iZFJQY1o5bGV5N05kN1pHcVVnS0VHcXU3bXJSdUw3QUpNZnNhWDhSUGJSclJ3OGFHRmRhT3l5OGpVeFlzY3V6TjNTTi1GMXhSQ29wV1dkTlBPSlJlbmotUmU2Vy1ESVpMOWQzejJaVTNtVEM4OU92cXhkN2dHOHlLaXU4alFycXN0WkRicnR4QjhYSjZMLWRnc1RTZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Hooforia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEgxU0lTOGdrUWJXLW5iZFJQY1o5bGV5N05kN1pHcVVnS0VHcXU3bXJSdUw3QUpNZnNhWDhSUGJSclJ3OGFHRmRhT3l5OGpVeFlzY3V6TjNTTi1GMXhSQ29wV1dkTlBPSlJlbmotUmU2Vy1ESVpMOWQzejJaVTNtVEM4OU92cXhkN2dHOHlLaXU4alFycXN0WkRicnR4QjhYSjZMLWRnc1RTZw?oc=5)
+
+---
 
 ### [Preserving Bone Health in Pediatric Atopic Dermatitis](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2NqLUdrWHF0a0w4dDU1d3pGY3Q0Z08ySExyNHVacjFCTmYwX0FqS3NLWkRmQjdhOHlTMzBlM0ZrWHc5VHduVnUyM0ZPR0FYRFp5S0NiZVBLWENiRTJfVS1zRGxKazdkTDlseDRnRF9pVlRDTXpzV0J5RzlWYXFncG5zM3puSm5CRk0zT2tRUm1Idw?oc=5)
 
@@ -542,16 +552,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUxLODg2
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [WPR](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnJqbjBzeTVNb20yMVJmdWxfQ0dpXzdZWXVGTVJNU1dYTFlROEFYWGxib0g1NTBnNVdScnRXRlFlU3ZBWV9pWVBCZTlWdVpGV3UyVWVkSW9PM1NsREhyR2VtbUx1dVlJMmdHUm9HV3h6Sm9wYWlVSDk4ZXBOd2ZOZkhBNjJIT1NHNVhUdG14RURNcDNTb3c?oc=5)
-
----
-
-### [Asthma medication is urgently pulled from UK shelves due to ‘seizure and vomiting risk’ - The Sun](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcElfeXlSdTB3UnlxaURQQUJYaVhwZWtXc2NYcXMwckkyM0thMkFSMng2cFlSSjNsQUhpNFJmZk5Qekl2ZnI2ZENnOTlyekEzaTBrRmdEWDFua3ZlbGE2eUhSYV9LMzlWRkpwMmhEZ1RMcDVYbE9yY0xFT1d3cXdYeHgwM09qVWppSmRj?oc=5)
-
-2026-12-15 <span class="news-indication-tag">asthma</span>
-
-<span class="news-basis">Link: “asthma” → original (approved) indication</span>
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcElfeXlSdTB3UnlxaURQQUJYaVhwZWtXc2NYcXMwckkyM0thMkFSMng2cFlSSjNsQUhpNFJmZk5Qekl2ZnI2ZENnOTlyekEzaTBrRmdEWDFua3ZlbGE2eUhSYV9LMzlWRkpwMmhEZ1RMcDVYbE9yY0xFT1d3cXdYeHgwM09qVWppSmRj?oc=5)
 
 ---
 

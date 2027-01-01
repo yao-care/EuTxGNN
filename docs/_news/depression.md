@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about dépression (depression). 27 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # dépression (depression) News
@@ -32,6 +32,14 @@ This page brings together the latest health news about “dépression” and lis
 </div>
 
 ## Related News (27)
+
+### [Caregiver develops cerebral infarction and depression while looking after husband](https://news.google.com/rss/articles/CBMickFVX3lxTE5uNS1OazRlVm5OeVJESGxMaGl1dGpfR0pzcFByU052dWFWM0N1RGRwNVVpOXpsdV9nQ3M4QXlVaUpYNUJzOVBVQUswaUp0YUQtb0xLZlI0X3VDZHY1dGU2YXI3dGotZ2YzNDNsMjdZd0pVUQ?oc=5)
+
+2027-01-01
+
+Source: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE5uNS1OazRlVm5OeVJESGxMaGl1dGpfR0pzcFByU052dWFWM0N1RGRwNVVpOXpsdV9nQ3M4QXlVaUpYNUJzOVBVQUswaUp0YUQtb0xLZlI0X3VDZHY1dGU2YXI3dGotZ2YzNDNsMjdZd0pVUQ?oc=5)
+
+---
 
 ### ["Les symptômes se ressemblent, c'est ce qui est derrière qui va déclencher les choses" : cette psychologue explique la différence entre un burn-out et une dépression - TF1 Info](https://news.google.com/rss/articles/CBMiqgJBVV95cUxOUklXUUxTLWhQVE4xclBSVFpvYWZUMG1OcTcwSWphZTlFN2F1bkRkQ3NfTTU3ZGJfQjliU1JCWkhLS1dueTJHU3NZSTBHSnJZQ1pTdnRmeDdyUlRVSTg0RV8tWWhZcDQzR19IS0lFRTZsWWNYeURSd2VTU2VGcUhucWVLdmxIQklmbFN2WWx6ZWlQZXpldkMzYU1MaVVWcG1sQjJTQXhGTTZ3Nmk3dmdwNUd1eEIxRWFvS2pPeWd5MFhZdHpUWHI5aWdYQ2ZZa1lHVkE5amMzME5KZ3BSS2pOUG52cjNGeXpSSUdkcXVyaGlNa3BweTBoSGlBQTVhT0JkUS11RmxJMzNtSmJJSnd1Sk0tRXY3alN6SzZfcHFxZU1idk9OdkFGblJ3?oc=5)
 
@@ -238,14 +246,6 @@ Source: [RaiNews](https://news.google.com/rss/articles/CBMihgJBVV95cUxOdmc3UmxqZ
 2026-12-03
 
 Source: [PMFarma](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaXJrTTZJdTBkdkhQLWZSVm1qbWtvUGdRV0kzdzE3V19yRWdwcXFhQl9DWE9HRmtHeC1wYXpwS05qR2Job01oLThMMmVmZ1RhMExHQ2ZBSFQwNjQ3Y1Juck5STFI3SWZSclduNzh1emJQX180ZWd5b0FFNHVfbkJnUG5EVmtZcV91T20teDhBZVQzVHZaY3BxWnRCeWhVZmRuVk9ZQVBmOEN2UVJlZzRpaDlMTGMxdmFRZFlHLTFITm94cEwzWWU0Zi1yVjYzVmRqZ1ZFSVZlemF5UmNfMFlF?oc=5)
-
----
-
-### [La IA 'marca España' que revoluciona el hallazgo de fármacos: "Encontramos candidatos contra la depresión en dos meses" - Redacción Médica](https://news.google.com/rss/articles/CBMijAJBVV95cUxNOTB0M2VEckNSM2M1eWYwZXNfRkd0aWhkN2hVVkpXYjhtdi1JakdyQWFlaHNHdjNZVk9BNjhxSXBUUDdON3ZoQ2wtV19aM0tDc1NRRUZWek9rV3NLanc0emVSa2RaclZEYnFXbEFkY3c5Nml2WUZNWGxNTWdPaGFlYXZKVWZXbU0tbmgzdjNMdlJaZXh0LVRmcHFnVjE1Z1ZjV0phVE5mb2FxeVJWM1VJY0t1S0pXaE9zaVZmM1BpZjRTVFhyclpQZnlMM3ZlSDkwZnh1Q0JVcmlkMnYtWHR5SFMwcmtZdFQyZEsyR21uY2xpMGs5M2plTnJkS1E5YktQX0Y4TEhfeWNmM3Fq0gGSAkFVX3lxTE1ScDBYWFlmOE9lbHZ2UWNmOWdjcTRQMDRnSi1hZEhRTk9SVWpTSzJVX0dfTUQtX0poSzFNaUx0d0RTZjZFdHRwOHVHelNXcDliNG5VZmxqSURrM2NnbnFnU09uMzhodTdtNzlXZW52WjR5eG9SSktNUmk0Y2NyNzVBT2s1U0ZfdVJuTU44dmZGZ2VSWkJoRDF6bXZjSDFzTlJSODlleDFuLVE5UnZfUHdfdEQ1Tk9NYW1PdHhvbmI4QjhwTlZkdktnQ2xLQ1NWR3BRLTRzVFE3S2NaNVltdl9ZbEo3c3RnN2QxLUxMaHFuX21pbEk0MUJGMHNRaU45OUdqLTVseUczdEdvQnp6cW1hU3c?oc=5)
-
-2026-12-02
-
-Source: [Redacción Médica](https://news.google.com/rss/articles/CBMijAJBVV95cUxNOTB0M2VEckNSM2M1eWYwZXNfRkd0aWhkN2hVVkpXYjhtdi1JakdyQWFlaHNHdjNZVk9BNjhxSXBUUDdON3ZoQ2wtV19aM0tDc1NRRUZWek9rV3NLanc0emVSa2RaclZEYnFXbEFkY3c5Nml2WUZNWGxNTWdPaGFlYXZKVWZXbU0tbmgzdjNMdlJaZXh0LVRmcHFnVjE1Z1ZjV0phVE5mb2FxeVJWM1VJY0t1S0pXaE9zaVZmM1BpZjRTVFhyclpQZnlMM3ZlSDkwZnh1Q0JVcmlkMnYtWHR5SFMwcmtZdFQyZEsyR21uY2xpMGs5M2plTnJkS1E5YktQX0Y4TEhfeWNmM3Fq0gGSAkFVX3lxTE1ScDBYWFlmOE9lbHZ2UWNmOWdjcTRQMDRnSi1hZEhRTk9SVWpTSzJVX0dfTUQtX0poSzFNaUx0d0RTZjZFdHRwOHVHelNXcDliNG5VZmxqSURrM2NnbnFnU09uMzhodTdtNzlXZW52WjR5eG9SSktNUmk0Y2NyNzVBT2s1U0ZfdVJuTU44dmZGZ2VSWkJoRDF6bXZjSDFzTlJSODlleDFuLVE5UnZfUHdfdEQ1Tk9NYW1PdHhvbmI4QjhwTlZkdktnQ2xLQ1NWR3BRLTRzVFE3S2NaNVltdl9ZbEo3c3RnN2QxLUxMaHFuX21pbEk0MUJGMHNRaU45OUdqLTVseUczdEdvQnp6cW1hU3c?oc=5)
 
 ---
 

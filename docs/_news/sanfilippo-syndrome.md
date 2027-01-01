@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Sanfilippo (sanfilippo syndrome) News"
+title: "childhood dementia (sanfilippo syndrome) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Sanfilippo (sanfilippo syndrome). 27 articles, 2 related drugs."
+description: "Health news about childhood dementia (sanfilippo syndrome). 26 articles, 2 related drugs."
 permalink: /news/sanfilippo-syndrome/
 last_modified_at: 2027-01-01
 ---
 
-# Sanfilippo (sanfilippo syndrome) News
+# childhood dementia (sanfilippo syndrome) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Sanfilippo (sanfilippo syndrome)?">
-<strong>Sanfilippo (sanfilippo syndrome)</strong> currently has <strong>27 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about childhood dementia (sanfilippo syndrome)?">
+<strong>childhood dementia (sanfilippo syndrome)</strong> currently has <strong>26 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Sanfilippo” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “childhood dementia” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “Sanfilippo” and list
 </ul>
 </div>
 
-## Related News (27)
+## Related News (26)
+
+### [Monash Clinic Flags Childhood Dementia in Kids Losing Early Skills](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbHBJU3RGQ083ZTA1UTJtNDV4MEhUc2puWVRzN0NneEhNVEs5NG96MHNZWXhJa0ppd2Zvek9JcTk5TE1HRWF1RTk2SVMya084VHh3S3N0YVNOVjN1M2J6dU5XSnRLX3B1ajJZdXZRMExmclREQVFOQlppaV9QWDNZMkN1U0YzOVRVclk0aUYxeGFxTmc?oc=5)
+
+2027-01-01
+
+Source: [JournalArta](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbHBJU3RGQ083ZTA1UTJtNDV4MEhUc2puWVRzN0NneEhNVEs5NG96MHNZWXhJa0ppd2Zvek9JcTk5TE1HRWF1RTk2SVMya084VHh3S3N0YVNOVjN1M2J6dU5XSnRLX3B1ajJZdXZRMExmclREQVFOQlppaV9QWDNZMkN1U0YzOVRVclk0aUYxeGFxTmc?oc=5)
+
+---
 
 ### [Scott Sanfilippo records U.S. war ship from MS Volendam cruise ship near Cuba - WPLG Local 10](https://news.google.com/rss/articles/CBMivwFBVV95cUxOekpJYnJCWHpKNUhseUdFV2tHSGtLRncwVm9LREdZRG9ackRlXzIzZmlZb3l4aTZtNlRUZ3dVUUs0Q25TQkZLSXdULVRyTEROdFRTUjlBWmpTSEJWdW1NUjJvcjJTWHFrLVhZQUFwVlhSemxCOU1PSVBpZ3Y1ZmFpRGhTVFBodC10RTFJVzUwajgyV1hhTUNkWFY2SWd0NkxCdFNkLWlDcFdFWjZNeHhaT2RTRGlFRzJlM0t5TmhQZw?oc=5)
 
@@ -229,22 +237,6 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMidkFVX3lxTFA4SGpXdzBnZ
 2026-12-03
 
 Source: [LADbible](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlUYjZ5MkFKSjd6SEVZZ3BET0tJRXhlSEdKYlo0M2pUVDhPXzhuQnNzY3NYZnd0cXczSEJlakZwVTZpdEEzSVdycW9YWDV5LTljR0dTY3Z6cEp4dS0yeEZxUjNoRFdpdWRqZnRtZWl3RC15dU81LWxHZ1djekNNOEFEQUhudkZIR3Q4X0FkcU0wQl8yQWNPVjVMU3dQV0RxcHpBY1lHSFA5YTB3YXl4MjFQdw?oc=5)
-
----
-
-### [‘I raised £500k for my daughter, 3, who has rare childhood dementia - but time is running out to find a cure’ - The Mirror](https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUJhdERXZ1ZIZTZXMFVLaGxxRVRVZktpaE0xd3d5ZVQ2X2xCczV3dkRWc0RVY0VxdTcwYXpBb1JHeVlvVC1WaEtob3N2QnVhWHVZdTRpR0pEOTRPTlBIUDZIUXcweGMzRjRvNEgwa3dnc2VfRnBJXzNhUEtXbjJ5UGdfYkdpdy1kY1FUT3JMQjlBSktMWlNkM1hRaFnSAZwBQVVfeXFMUHlCYXREV2dWSGU2VzBVS2hscUVUVWZLaWhNMXd3eWVUNl9sQnM1d3ZEVnNEVWNFcXU3MGF6QW9SR3lZb1QtVmhLaG9zdkJ1YVh1WXU0aUdKRDk0T05QSFA2SFF3MHhjM0Y0bzRIMGt3Z3NlX0ZwSV8zYVBLV24yeVBnX2JHaXctZGNRVE9yTEI5QUpLTFpTZDNYUWhZ?oc=5)
-
-2026-12-02
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUJhdERXZ1ZIZTZXMFVLaGxxRVRVZktpaE0xd3d5ZVQ2X2xCczV3dkRWc0RVY0VxdTcwYXpBb1JHeVlvVC1WaEtob3N2QnVhWHVZdTRpR0pEOTRPTlBIUDZIUXcweGMzRjRvNEgwa3dnc2VfRnBJXzNhUEtXbjJ5UGdfYkdpdy1kY1FUT3JMQjlBSktMWlNkM1hRaFnSAZwBQVVfeXFMUHlCYXREV2dWSGU2VzBVS2hscUVUVWZLaWhNMXd3eWVUNl9sQnM1d3ZEVnNEVWNFcXU3MGF6QW9SR3lZb1QtVmhLaG9zdkJ1YVh1WXU0aUdKRDk0T05QSFA2SFF3MHhjM0Y0bzRIMGt3Z3NlX0ZwSV8zYVBLV24yeVBnX2JHaXctZGNRVE9yTEI5QUpLTFpTZDNYUWhZ?oc=5)
-
----
-
-### [The early warning signs of my daughter's 'childhood dementia' at age 8 - Daily Mail](https://news.google.com/rss/articles/CBMioAFBVV95cUxQaHo0NGV4R19KSGpjeUNhSUN1czlWYTFXZ1J4dnZnaFFBOFpzMzVEazVuOTdaNFdtbEV3bEpGaVFBRHI1ZVdqS1hRRi1KdVRtejdyTWVqYkNaTU93aWRiWFU0dnJSdnBUNVI0bGZ1VHFuZm56RnhHMnphcXJ3MUNPZnlXMzZPUkFzVExEbWxxeDdkQURGOUNRelczQ3ZVNlpK?oc=5)
-
-2026-12-02
-
-Source: [Daily Mail](https://news.google.com/rss/articles/CBMioAFBVV95cUxQaHo0NGV4R19KSGpjeUNhSUN1czlWYTFXZ1J4dnZnaFFBOFpzMzVEazVuOTdaNFdtbEV3bEpGaVFBRHI1ZVdqS1hRRi1KdVRtejdyTWVqYkNaTU93aWRiWFU0dnJSdnBUNVI0bGZ1VHFuZm56RnhHMnphcXJ3MUNPZnlXMzZPUkFzVExEbWxxeDdkQURGOUNRelczQ3ZVNlpK?oc=5)
 
 ---
 

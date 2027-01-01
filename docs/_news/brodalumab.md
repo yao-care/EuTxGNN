@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Brodalumab. 10 predicted indications."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Brodalumab News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li class="indication-matched">strongyloidiasis<span class="indication-tag">📰 Strongyloides</span></li>
-<li class="indication-matched">eye disease<span class="indication-tag">📰 eye disease</span></li>
+<li class="indication-matched">eye disease<span class="indication-tag">📰 eye conditions</span></li>
 <li class="indication-matched">vitamin deficiency disorder<span class="indication-tag">📰 vitamin deficiency</span></li>
 <li>von Hippel anomaly</li>
 <li>optic perineuritis</li>
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 </div>
 
 ## Related News (50)
+
+### [Die wichtigsten Online-Events im Januar 2027 bei Schuppenflechte oder Psoriasis arthritis](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaGRsOXNFT2praG13dEVndFAwNmJ6R0FFMUhwTHdsV3ZKU3RDLXhweVhSdnBlNTcyYzBGVkhOZXFrNGpJTm04eE9Xa3E3d21RSElhblR1eV9YYjNIQmZHVVhOdXM5OFMxM2R2ZDdxS1A1NEtFRmRUZHg5anZDemtGZWNiNjdWLUlWM1IzajMwcy03cmh2MXpVRS1vWEFpLVkzZE0tQUR6eEZBRDg5aVBQVm42NTdNTFpPSlVSLS1TTmxLQ2VRSWFNWGJVR3l6TFhyVU1LYVBhZUY?oc=5)
+
+2027-01-01 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Psoriasis-Netz](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaGRsOXNFT2praG13dEVndFAwNmJ6R0FFMUhwTHdsV3ZKU3RDLXhweVhSdnBlNTcyYzBGVkhOZXFrNGpJTm04eE9Xa3E3d21RSElhblR1eV9YYjNIQmZHVVhOdXM5OFMxM2R2ZDdxS1A1NEtFRmRUZHg5anZDemtGZWNiNjdWLUlWM1IzajMwcy03cmh2MXpVRS1vWEFpLVkzZE0tQUR6eEZBRDg5aVBQVm42NTdNTFpPSlVSLS1TTmxLQ2VRSWFNWGJVR3l6TFhyVU1LYVBhZUY?oc=5)
+
+---
 
 ### [Balancing Psoriasis Control and Third-Trimester Biologic Use in Pregnancy - Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0Qwa1VsbS1Cd1RrRlQyc25TWEVfVjF3WnF4NWZabWg0ZVJKQkJhLUNzeVNpbV9TamxsRzZnM3N0WHE0OWp4RjVYc2lEVVFFZzZSenlwaWRMTnlhTUdVcjVydFRuZTBPUUJIa1ByWDJmVlkxVmhwcWlSNjBYSlJJUmlCT2hPTzVRR3lEVXUwOVYzVWtOdFpYSWZGenJDSnV6cWM2RGRRR0FRc2JBbV9IbQ?oc=5)
 
@@ -531,16 +541,6 @@ Source: [rbb24.de](https://news.google.com/rss/articles/CBMid0FVX3lxTE82eWx5dnhm
 <span class="news-basis">Link: “eye conditions” → predicted indication “eye disease” (L5)</span>
 
 Source: [Wales Online](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOU5xM1RhWktKYndYTmRMWng5RE9sTnpwLThhT2x3ZkpGOEp6akdROWFLRjVJUmVxaUF6Wk1jX3JTMUdlVjdhQmVuRHZEQnJrME0ycDkyQWZINm5udGMxTXJLZ19sQkktTDVQSlhmRFVzejBORVFWcEJ1X3JYZ3JjcWlSeUVPVWZmTXdoS2N30gGTAUFVX3lxTE9WUnYxVnUyYzU4TkliV0VkMmp4ZXlkR2g3VUNCdXhSYVdUSkNxUEhvajhtUzV2cFhheUtUN1lVbWVVUlUySC1QWlBCTGduMW9PcG5xT2tuZG15N0RXbGJkMWtTSlFoeUswTmt0NTMxbDBSTks0b0JCRFRUM2dqdmtfTFNJV0ZMN0ZVWVBtT21TOXZ6SQ?oc=5)
-
----
-
-### [Q&A: Veterinary ophthalmologist debunks common myths about eye disease and discusses diagnostic tips](https://news.google.com/rss/articles/CBMixgFBVV95cUxQam10MThYdmhhcmMyYXY2NC0teTRlRWppQ0lIQkoyV1J2SXJvdUc3eEItb3Z5bnFGbVFMb2R6bVI2U0pQNkxzSkZCb3haSjcycFVOVmpyT2JKYk0yeGNCV0lRR3ZlZHZFaDdDRXhtd1ZTXzFoSzllOHlzRkRoNEt2QkdHRHFFUEs5NU5GSnZaUHNZSmpIZkQxVnZYQngyNkJKZ20yc0xvUU52eHVRUm1qSmdFVHZtMGJ3SnJQTVZPYXBYU3Q3R1E?oc=5)
-
-2026-12-11 <span class="news-indication-tag">eye disease</span>
-
-<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
-
-Source: [DVM360](https://news.google.com/rss/articles/CBMixgFBVV95cUxQam10MThYdmhhcmMyYXY2NC0teTRlRWppQ0lIQkoyV1J2SXJvdUc3eEItb3Z5bnFGbVFMb2R6bVI2U0pQNkxzSkZCb3haSjcycFVOVmpyT2JKYk0yeGNCV0lRR3ZlZHZFaDdDRXhtd1ZTXzFoSzllOHlzRkRoNEt2QkdHRHFFUEs5NU5GSnZaUHNZSmpIZkQxVnZYQngyNkJKZ20yc0xvUU52eHVRUm1qSmdFVHZtMGJ3SnJQTVZPYXBYU3Q3R1E?oc=5)
 
 ---
 

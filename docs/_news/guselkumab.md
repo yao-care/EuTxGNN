@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Guselkumab. 8 predicted indications."
 permalink: /news/guselkumab/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
 # Guselkumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Guselkumab?">
-<strong>Guselkumab</strong> currently has <strong>7 news articles</strong>, with 8 predicted indications.
+<strong>Guselkumab</strong> currently has <strong>6 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Guselkumab with the latest h
 <p><a href="{{ '/drugs/guselkumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (6)
 
 ### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
 
@@ -99,16 +99,6 @@ Source: [The Medical University of South Carolina](https://news.google.com/rss/a
 <span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
 
 Source: [سانا](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BNWNBS1FOUDJBUms4bG81Sk9sUG4yVXNVSEQtT1RPSDhZZ3FCS3MyRWZtSkhkdjhlVGRpRGJ5V0xmcmg1NFdvTQ?oc=5)
-
----
-
-### [Guselkumab demuestra mejoras en el dolor y la inflamación axial en pacientes con artritis psoriásica](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNnJEVHlfZDMyY3JlTnVrS0RqYm9fUm00OFVrc0I4WnI1ZkNWMlM0Wm9xUVBnMVFZWVJHVUJtYk1KVzZLUEVQNWd2S3gxUWpkR2NHWUZxS3FnZWdkdGxBQUlmeDFJckEtNFZJdzZ2UkR0Nk91bXl1VW9JQ3plclRmdzk0bDRqY0pacFJsc2FIMVQtSlRoX0J6NmNTcUc2RGcyZDFSdDhsNk9CTWhVQ3VkeXEtWERfRW9mTmZHTmVJQUhETW1aQi1vUw?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Guselkumab</span> <span class="news-indication-tag">artritis</span>
-
-<span class="news-basis">Link: “guselkumab” → the news mentions this drug</span>
-
-Source: [iSanidad](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNnJEVHlfZDMyY3JlTnVrS0RqYm9fUm00OFVrc0I4WnI1ZkNWMlM0Wm9xUVBnMVFZWVJHVUJtYk1KVzZLUEVQNWd2S3gxUWpkR2NHWUZxS3FnZWdkdGxBQUlmeDFJckEtNFZJdzZ2UkR0Nk91bXl1VW9JQ3plclRmdzk0bDRqY0pacFJsc2FIMVQtSlRoX0J6NmNTcUc2RGcyZDFSdDhsNk9CTWhVQ3VkeXEtWERfRW9mTmZHTmVJQUhETW1aQi1vUw?oc=5)
 
 ---
 

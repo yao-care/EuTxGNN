@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "diabetes (diabetes mellitus) News"
+title: "diabetic (diabetes mellitus) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 50 articles, 10 related drugs."
+description: "Health news about diabetic (diabetes mellitus). 50 articles, 10 related drugs."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2027-01-01
 ---
 
-# diabetes (diabetes mellitus) News
+# diabetic (diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 10 related drugs.
+<p class="key-answer" data-question="What news is there about diabetic (diabetes mellitus)?">
+<strong>diabetic (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “diabetes” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “diabetic” and lists the drugs in the EuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -35,6 +35,14 @@ This page brings together the latest health news about “diabetes” and lists 
 </div>
 
 ## Related News (50)
+
+### [Severe Hypokalemia in Pediatric Diabetic Ketoacidosis Concomitant With Influenza A and B Co-infection: A Case Report](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbjlnMlI5ZVhRTGRjZV9yb3Z1N2lhWWlnY3h2QURZVjQ0MWRUaEFCSEZxUHNUckRxcUx4WjJfTU1hSXlaRHc0Ynd2THZTdzl0R0YyWWNoR2ZQR0pyZ2s3VF9ETXZBUFdMaF9LWkFGZWt5RXlMY2lGc0dHV3ZhaHhZM3pKbGU4STZlUFR5cm1FbG1SZjVQQW1RMm9TZGRiUkZ0cWdkX0NCeDdxMjRybklSZEJSY0J1WDJxZzFuZFFBUkNBSS1hbjNaRGpTN3F1d1BGVGZ1b3dmRkJ2MFNzZnlLVzhreEtKTDV1ZVE?oc=5)
+
+2027-01-01
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbjlnMlI5ZVhRTGRjZV9yb3Z1N2lhWWlnY3h2QURZVjQ0MWRUaEFCSEZxUHNUckRxcUx4WjJfTU1hSXlaRHc0Ynd2THZTdzl0R0YyWWNoR2ZQR0pyZ2s3VF9ETXZBUFdMaF9LWkFGZWt5RXlMY2lGc0dHV3ZhaHhZM3pKbGU4STZlUFR5cm1FbG1SZjVQQW1RMm9TZGRiUkZ0cWdkX0NCeDdxMjRybklSZEJSY0J1WDJxZzFuZFFBUkNBSS1hbjNaRGpTN3F1d1BGVGZ1b3dmRkJ2MFNzZnlLVzhreEtKTDV1ZVE?oc=5)
+
+---
 
 ### [Typ-2-Diabetes: Was bringt Low Carb zusätzlich zu Bewegung?](https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXEwSnBVUjBiVDRJaEoyamFyYnZjWWpyV19obGdYUkI1YzhoMmt0RjVPSzQySkJBOVR4VTdIT0tmcWpnd1pvSHBSLUpZZGhVTzlwNFRtaGNnTXRwcnQwYnA2MlpfbENacFRBRTFjaDh3RjlFNGFPLTRSNDFnQjdCVV9OOHA4dXFlTGhpNWZRTDFoaVFYNUZiNmdKbw?oc=5)
 
@@ -89,6 +97,22 @@ Source: [la Repubblica](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTEl
 2026-12-27
 
 Source: [CatalunyaPress](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT1VYTkh4dVhxMklxRlZlRjA0eEs1bEFTYmdFeEY0S0RCZlB4YXZBQnBPV1ZGRXN4TTNLLXA5RVBpVEhqbVVOZ0FFc3hONmpTb3pnbE9oRlBLLTRGcWZRbUhwbktZWjQxZFhWN2xEOGR1NE1YdXoyUHlsWGF5VTZpRThWQW9vQ0FRcWR5QVJHMkZ2alB2c0hRR0NPNHcxNktLbFlkQXZJd2N2cmVydGMtbzVfM1V6Q0xjc1N4Z3BoTnY?oc=5)
+
+---
+
+### [5 einfache, kostengünstige Gewohnheiten, die Ihnen helfen, Ihren Blutzucker besser zu kontrollieren.](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZE90UFRrbjU2TVNMaFNGeVZoa1VRdXNVbFA1a0tCYlYxZmtCNVZSTGNyTWpTZVUzRHM3WnpqdmRwaV9uMzlnUE90ZHB2TWpfaW45aVFGenFOUXpXT1huazEyMk9KUXJ2WHZSV3hjQ0xCOVU2WXptejByc2FNMmxISngzbmpnbkxvbDVTV21JblN0cG1Gb0E?oc=5)
+
+2026-12-27
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZE90UFRrbjU2TVNMaFNGeVZoa1VRdXNVbFA1a0tCYlYxZmtCNVZSTGNyTWpTZVUzRHM3WnpqdmRwaV9uMzlnUE90ZHB2TWpfaW45aVFGenFOUXpXT1huazEyMk9KUXJ2WHZSV3hjQ0xCOVU2WXptejByc2FNMmxISngzbmpnbkxvbDVTV21JblN0cG1Gb0E?oc=5)
+
+---
+
+### [Diabetóloga recomienda realizar pruebas de detección de diabetes a partir de los 35 años - Diario de Salud](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdHljdUxSUWktbDZMWVl1VHVhVHFVYXBXU0w1Z19iLXk0ZzRQMWhqV21SdWhrUkdqZzltdXFvcEMzOWpXQTd6ejJzSkpoVkVoeUJhUFVKdEN6T0dsQ2JtZTdzS1pFYUhkSkZ3TWNjRXRwX3c3dGFvMUUwMUVUTVJqOWk3UklyUFFTaUFkQWE1anVGSGticVRHOUtFa3dlbE5NaGVYNnhOQ0ZQTlNSRC1DdHNXRXA0VWZhcFoxejRfb0g1SmhZLXBiVlRsZGFiYWFm?oc=5)
+
+2026-12-27
+
+Source: [Diario de Salud](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdHljdUxSUWktbDZMWVl1VHVhVHFVYXBXU0w1Z19iLXk0ZzRQMWhqV21SdWhrUkdqZzltdXFvcEMzOWpXQTd6ejJzSkpoVkVoeUJhUFVKdEN6T0dsQ2JtZTdzS1pFYUhkSkZ3TWNjRXRwX3c3dGFvMUUwMUVUTVJqOWk3UklyUFFTaUFkQWE1anVGSGticVRHOUtFa3dlbE5NaGVYNnhOQ0ZQTlNSRC1DdHNXRXA0VWZhcFoxejRfb0g1SmhZLXBiVlRsZGFiYWFm?oc=5)
 
 ---
 
@@ -409,30 +433,6 @@ Source: [voz.us](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbVhyT0p1dU
 2026-12-18
 
 Source: [Blick](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2dQQnBMSnpsM1o2RUoyS2d0MkE0Wk5tbXRQdEt4Z1BnYlFmRGJpcmkzek1SeUNNRWExaG83M3ZaeDZqWnpYamF3Z0ktWWtDNTkyTXZ2UndIemJkWnBSME5MUnhzNEtfdkxUaUEzWEVSSmUyUnNEb0txNHZDbEZmS283T0FCNDF5Vzl2cjdxZlV5NU5GSlRhT1pHTzQ0X1cwbkhQV0hlYkppSEtIVlF5YTYxTXNZWTN3?oc=5)
-
----
-
-### [8 Skin Changes That Can Signal Diabetes, From Dark Patches to Slow-Healing Sores](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGdhWVJKVUxRVzcyTzhYaTA3Tmdna21nZnY3TEw0YnY1NnladjNhMmd0R1o2WnZKMjh0dnpSWTBUdDlpNW1lX2o3RnFQckx6dzhqcGdKR0NjXzJSc2dKU1RlT2d3eVZXaGNqWjBEbXZkN0hHNUZUVGsxOUpPWXJDc1k4LVhRcFFnTGd5a0Y2ZFdNUlVjN0dhNldKS0xxUUxPZmV4ejY5ZlZ6Zm51MmxsUnFjU0FxZUdHNjRMRw?oc=5)
-
-2026-12-18
-
-Source: [GreaterGood](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGdhWVJKVUxRVzcyTzhYaTA3Tmdna21nZnY3TEw0YnY1NnladjNhMmd0R1o2WnZKMjh0dnpSWTBUdDlpNW1lX2o3RnFQckx6dzhqcGdKR0NjXzJSc2dKU1RlT2d3eVZXaGNqWjBEbXZkN0hHNUZUVGsxOUpPWXJDc1k4LVhRcFFnTGd5a0Y2ZFdNUlVjN0dhNldKS0xxUUxPZmV4ejY5ZlZ6Zm51MmxsUnFjU0FxZUdHNjRMRw?oc=5)
-
----
-
-### [Diabete, un ANSA Incontra su come le cure innovative migliorano la vita dei pazienti](https://news.google.com/rss/articles/CBMikAJBVV95cUxPTEtCN2xJa2tpcHhHaUlPcllnd2gxUjFHMkFBUlNHNnF5LU5ia0Vwa2RVR3dRQnhUeHU1RTBUMFhrY0o2ekNLcFNWeWdCUFRMSWR4Q1dFdW05MEJoNi1GdWhaYmlqZV9FeDl1d0E5YzRZXzliWTBaNGVMWk51aG5mSzJ2OHQ3SnpreFUxVGJFR1paakY2SkV5eDdxdDdfSWUyOWZuLXZ5NG9EUjVkM3kyWDBqVzh0QlM2Qkx0dFoxbkJfTFlsZ1BEQWU4R0JxeXEtbDJPU3BKTlBhZElCUlR0cmVQS3g3M0tuV3pHcTdUejcxdDZXb0x6ZExwMnZIbFdhZERlWkZPYlVRb01LRGJUUA?oc=5)
-
-2026-12-18
-
-Source: [ANSA](https://news.google.com/rss/articles/CBMikAJBVV95cUxPTEtCN2xJa2tpcHhHaUlPcllnd2gxUjFHMkFBUlNHNnF5LU5ia0Vwa2RVR3dRQnhUeHU1RTBUMFhrY0o2ekNLcFNWeWdCUFRMSWR4Q1dFdW05MEJoNi1GdWhaYmlqZV9FeDl1d0E5YzRZXzliWTBaNGVMWk51aG5mSzJ2OHQ3SnpreFUxVGJFR1paakY2SkV5eDdxdDdfSWUyOWZuLXZ5NG9EUjVkM3kyWDBqVzh0QlM2Qkx0dFoxbkJfTFlsZ1BEQWU4R0JxeXEtbDJPU3BKTlBhZElCUlR0cmVQS3g3M0tuV3pHcTdUejcxdDZXb0x6ZExwMnZIbFdhZERlWkZPYlVRb01LRGJUUA?oc=5)
-
----
-
-### [Healthy Plant-Based Diets Tied to Better Long-Term Outcomes](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEFPbHNsWnIzLVY2YURhek9ZM2pyd2FNcDBkbDNmVEt3N051TWVJWUpfNFRUTG93VEliMHdzWC1qQ0VzekU0WDVwR1NEbWJ5RWlQUGlUcEI4YXpQWUpLRmh4WUs5dlU1XzBZSmwzekhlS05hS29EblFRbGVZZHNTTl83SWZtLXgyQzBOR2tMMmQxd0tqaUl1ajVBdEVYRWZ6Yll4WEc2ei1lejBSLVE?oc=5)
-
-2026-12-18
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEFPbHNsWnIzLVY2YURhek9ZM2pyd2FNcDBkbDNmVEt3N051TWVJWUpfNFRUTG93VEliMHdzWC1qQ0VzekU0WDVwR1NEbWJ5RWlQUGlUcEI4YXpQWUpLRmh4WUs5dlU1XzBZSmwzekhlS05hS29EblFRbGVZZHNTTl83SWZtLXgyQzBOR2tMMmQxd0tqaUl1ajVBdEVYRWZ6Yll4WEc2ei1lejBSLVE?oc=5)
 
 ---
 

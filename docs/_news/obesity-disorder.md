@@ -40,6 +40,14 @@ Source: [Sky News](https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHpJS0Nw
 
 ---
 
+### [Obese toddlers getting hospital care at highest level in a decade - Sky News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbXJhQUFtZU14S0FDa0FlVzlZUFprSWV0eFhMUlEweFROZWdTSmlkM1FpNG1QU0YtQ0tZemtJRk1KUHJSdzBzbGk5WHQ1VzdPTjh4MFpKd3RNdGVSOVNpa0h1dmdCejY3RjBLc21ROTh6R3hnOXRrUVRLUlUzMWwzNml3UXVPT1RzUjNYbFFpNEJXV2dWUmQtRVBVbjctVGo3MW0w?oc=5)
+
+2027-01-01
+
+Source: [Sky News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbXJhQUFtZU14S0FDa0FlVzlZUFprSWV0eFhMUlEweFROZWdTSmlkM1FpNG1QU0YtQ0tZemtJRk1KUHJSdzBzbGk5WHQ1VzdPTjh4MFpKd3RNdGVSOVNpa0h1dmdCejY3RjBLc21ROTh6R3hnOXRrUVRLUlUzMWwzNml3UXVPT1RzUjNYbFFpNEJXV2dWUmQtRVBVbjctVGo3MW0w?oc=5)
+
+---
+
 ### [The food industry needs its own tobacco moment | Letters - The Guardian](https://news.google.com/rss/articles/CBMimwFBVV95cUxQbks2SHBoeFVWdWlQOWRyNUxmeks0VGs2T1RicHhhbFJxanF6VWUzaVZBV0hVYTlFV3drcjdnem1jaExfOGZPRnpkRXpqa0tJZzNldURNamx3RzhyZDFCU2F6WHJndlZnZWV5cy1qM21oQTg2YkJoMEN4QUZWNzlrNVFhYTh4eXVIaEVPQ0t2UXFJNjQ2NzJxTGJKWQ?oc=5)
 
 2026-12-31
@@ -421,14 +429,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEEx
 2026-12-03
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxPelozQUxFVnh5NHVFYzZINElla1d4NEo2S0dkSExQNWhHOWxNSExMVVhtNUZCUGNxelFIRTdJcG1wRWNxdjMteHJUMkpETk93NmdmNUoyS0cxYXBDWldzTDVFcDU2RXNaeVZMOFdCN2I4NnVxVnB4amZkTDhld2hHb2g0VFNqOG5fMW11WTNOQ2hub2ZBVDlXdU1OMVE?oc=5)
-
----
-
-### [Biological sex and hormones shape the obesity paradox in cancer immunotherapy](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQXZZYzVJeHVtMHVvazY4QXNoZ2RmUGMzSlgtZ0FhdGFQZ2hFdjA2V19LWHp4M2psVlJGN0w4UG9FS0NLNkx1bHZMckU1OG14djJITjBkdGRvM1JIUVNlMEc3dmhXeVRza1VrZHEwODhTWFNrMzlacTBwb04zZ0VIa0hnN3VvSFhoTm5Db0hhanlmSGNiQm9TRVlEcXZoZF9iLUo5d0g2Vjlha0s2OHU4MEpmbDF5dzY2TVZUMnVsR25jdlU?oc=5)
-
-2026-12-02
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQXZZYzVJeHVtMHVvazY4QXNoZ2RmUGMzSlgtZ0FhdGFQZ2hFdjA2V19LWHp4M2psVlJGN0w4UG9FS0NLNkx1bHZMckU1OG14djJITjBkdGRvM1JIUVNlMEc3dmhXeVRza1VrZHEwODhTWFNrMzlacTBwb04zZ0VIa0hnN3VvSFhoTm5Db0hhanlmSGNiQm9TRVlEcXZoZF9iLUo5d0g2Vjlha0s2OHU4MEpmbDF5dzY2TVZUMnVsR25jdlU?oc=5)
 
 ---
 

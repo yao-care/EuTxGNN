@@ -53,6 +53,16 @@ Source: [Sky News](https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHpJS0Nw
 
 ---
 
+### [Obese toddlers getting hospital care at highest level in a decade - Sky News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbXJhQUFtZU14S0FDa0FlVzlZUFprSWV0eFhMUlEweFROZWdTSmlkM1FpNG1QU0YtQ0tZemtJRk1KUHJSdzBzbGk5WHQ1VzdPTjh4MFpKd3RNdGVSOVNpa0h1dmdCejY3RjBLc21ROTh6R3hnOXRrUVRLUlUzMWwzNml3UXVPT1RzUjNYbFFpNEJXV2dWUmQtRVBVbjctVGo3MW0w?oc=5)
+
+2027-01-01 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Sky News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbXJhQUFtZU14S0FDa0FlVzlZUFprSWV0eFhMUlEweFROZWdTSmlkM1FpNG1QU0YtQ0tZemtJRk1KUHJSdzBzbGk5WHQ1VzdPTjh4MFpKd3RNdGVSOVNpa0h1dmdCejY3RjBLc21ROTh6R3hnOXRrUVRLUlUzMWwzNml3UXVPT1RzUjNYbFFpNEJXV2dWUmQtRVBVbjctVGo3MW0w?oc=5)
+
+---
+
 ### [The food industry needs its own tobacco moment | Letters - The Guardian](https://news.google.com/rss/articles/CBMimwFBVV95cUxQbks2SHBoeFVWdWlQOWRyNUxmeks0VGs2T1RicHhhbFJxanF6VWUzaVZBV0hVYTlFV3drcjdnem1jaExfOGZPRnpkRXpqa0tJZzNldURNamx3RzhyZDFCU2F6WHJndlZnZWV5cy1qM21oQTg2YkJoMEN4QUZWNzlrNVFhYTh4eXVIaEVPQ0t2UXFJNjQ2NzJxTGJKWQ?oc=5)
 
 2026-12-31 <span class="news-indication-tag">obesity</span>
@@ -530,16 +540,6 @@ Source: [BioPharma Dive](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZl
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hVnAwWkNId0tZRVA0RHRRNTJiVDVxY3lwamF6TVdfT1pRYlhWMDVUSUo5a3RUeFlFU3YtWHVZMVRfX1A3N25CM19WWEROYndaM0N0ZnRLSW9BM2x3UEJpaWdtYnlNeWlJ?oc=5)
-
----
-
-### [Preeclampsia Drugs Market: Prominent Companies in](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeFltV1JrZWo0RlBBek9DOWdDYXJQZlR5OVlkTTBaXzhKb3owVlZ0Y1IwMjRieUgxUFNrd3hjNUJMUDcwSGJHeGhEbmlqd0N4ZHp1MGp0MEVJcG1kSzhmTnVfWXJ1S0RYUHp0aVpiY3N0NEFnaW80V0I3T1hfaEZsMnpOM2IyUFVGU2tyaw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">preeclampsia</span>
-
-<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeFltV1JrZWo0RlBBek9DOWdDYXJQZlR5OVlkTTBaXzhKb3owVlZ0Y1IwMjRieUgxUFNrd3hjNUJMUDcwSGJHeGhEbmlqd0N4ZHp1MGp0MEVJcG1kSzhmTnVfWXJ1S0RYUHp0aVpiY3N0NEFnaW80V0I3T1hfaEZsMnpOM2IyUFVGU2tyaw?oc=5)
 
 ---
 

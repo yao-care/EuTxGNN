@@ -3,9 +3,9 @@ layout: default
 title: "varicose veins (varicose disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about varicose veins (varicose disease). 5 articles, 2 related drugs."
+description: "Health news about varicose veins (varicose disease). 4 articles, 2 related drugs."
 permalink: /news/varicose-disease/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # varicose veins (varicose disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about varicose veins (varicose disease)?">
-<strong>varicose veins (varicose disease)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>varicose veins (varicose disease)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “varicose veins” and 
 </ul>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Leg pain and swelling in the elderly: Beware of varicose veins.](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSTl0Z0xidU9WZXRoMUVnMUR0MzFXVVJranZQR21SaVRxZXgxOE05VTF0ZzJ4T3ZPT1J4T1FNaURXdjBjRkgwb1RWb0NEb3g4NTZyU0pJOW5ZOUlreTRqUW1ua3MyRG12UzBNbVhqVEp6ZlZFeU9hdkRlRS10OEZGbnJGQlVjSE1BajEzQg?oc=5)
 
@@ -62,14 +62,6 @@ Source: [The Arab Tribune](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQ
 2026-12-03
 
 Source: [The Paducah Sun](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVHRISzNqVWs4eGVWU1lNRzROaHduRk52TFU1TEZUNDdIeGRWTHYtblpsYjZiNmpWSDM2alFvckI1eUt4WFkyTXhHRzFhTlBjSG5XRlZCTFFERTlCaENkNmhGa3RMVzM0akZYSmR0OTFRRTNOMEZqaFFQOXRsT1MtRW5YUHhkbktOUkIyRUdFNFhVakUxNkRQODhBRUdOM1lDT09SN2cwaHgwVzdhcVRpLVBvTENXcldQem02ZWQtMG5DVnFFdWdSdmF4R0VCR181VXJuazYzRGZJOTZ0bzhuWFlsR0lIWkJnT3JkNmt3NVl5eS1yaXc?oc=5) · [WPSD Local 6](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTmNxNFNSNkhNMjhrb0FBVTRYUnNwNFpaMkFGTlVqcUpfZnBYZ0U1U0p2VE1yTEdKZGVEWHdORk1GQ0xFZGl3aFFmZS1SMFQwM2c4QWdQRjNxTEIyYUpTOGFoQmtlUVdBT2JaTjQteVFDa2k2TC1yREx5X094bEJIank2aVF6ODNBOW1GS29UeC1EQmRJbHBVOXlHZ0lQUGhUUzZuOWpKMDR0VW9jUlNyeE1LRXJ1ekx3WWg3bXd5MXJzb1dXeFRrWlU3V0lHT21kNEJNRjJjWkFWOVEzcVZMMVd3RkxWVGRIc0Rubm03NXUtWGs1c3c?oc=5)
-
----
-
-### [Sanford patient talks experience with varicose veins - KX News](https://news.google.com/rss/articles/CBMilgFBVV95cUxPOUlfTXVhUkpzOFFjb3hVY0ZNZjkzNGdCUU9pc0J0Y3FSVENSdC1FUFV3VXY2cUQyRGNuZmtGUUVXYUJIUDR1YVE0UmJrMHBXTktPOExuT21NNkw0WkloempJRUlmNTg3QWRlUHlTa1ZpM2ZmQWpENEtXUUtNU29jaGh0ZUZPblhpXzJjLWtOaVc1RHBLaUHSAZsBQVVfeXFMUENTeDNLelBoTVN5TjltcllXZlZLZ0NYVFE5R09TOWt5MlNRT3BTVjFDS0Z1T0RLR0hRWFdXeEJ1YkRXUTJZSnd1WFFmemx0eTA4MlhSdFU2ek9fakd3YWljRlhxTXhnczNhUUVoS2R1bkJiS2ZSRGx2ME5vbWxLZTB2M2pVNEtOdUxLbllDSHJIM3ZyeG5wY2dqSVE?oc=5)
-
-2026-12-02
-
-Source: [KX News](https://news.google.com/rss/articles/CBMilgFBVV95cUxPOUlfTXVhUkpzOFFjb3hVY0ZNZjkzNGdCUU9pc0J0Y3FSVENSdC1FUFV3VXY2cUQyRGNuZmtGUUVXYUJIUDR1YVE0UmJrMHBXTktPOExuT21NNkw0WkloempJRUlmNTg3QWRlUHlTa1ZpM2ZmQWpENEtXUUtNU29jaGh0ZUZPblhpXzJjLWtOaVc1RHBLaUHSAZsBQVVfeXFMUENTeDNLelBoTVN5TjltcllXZlZLZ0NYVFE5R09TOWt5MlNRT3BTVjFDS0Z1T0RLR0hRWFdXeEJ1YkRXUTJZSnd1WFFmemx0eTA4MlhSdFU2ek9fakd3YWljRlhxTXhnczNhUUVoS2R1bkJiS2ZSRGx2ME5vbWxLZTB2M2pVNEtOdUxLbllDSHJIM3ZyeG5wY2dqSVE?oc=5)
 
 ---
 

@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Empagliflozin with the lates
 
 ## Related News (50)
 
+### [Severe Hypokalemia in Pediatric Diabetic Ketoacidosis Concomitant With Influenza A and B Co-infection: A Case Report](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbjlnMlI5ZVhRTGRjZV9yb3Z1N2lhWWlnY3h2QURZVjQ0MWRUaEFCSEZxUHNUckRxcUx4WjJfTU1hSXlaRHc0Ynd2THZTdzl0R0YyWWNoR2ZQR0pyZ2s3VF9ETXZBUFdMaF9LWkFGZWt5RXlMY2lGc0dHV3ZhaHhZM3pKbGU4STZlUFR5cm1FbG1SZjVQQW1RMm9TZGRiUkZ0cWdkX0NCeDdxMjRybklSZEJSY0J1WDJxZzFuZFFBUkNBSS1hbjNaRGpTN3F1d1BGVGZ1b3dmRkJ2MFNzZnlLVzhreEtKTDV1ZVE?oc=5)
+
+2027-01-01 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">co-infection</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbjlnMlI5ZVhRTGRjZV9yb3Z1N2lhWWlnY3h2QURZVjQ0MWRUaEFCSEZxUHNUckRxcUx4WjJfTU1hSXlaRHc0Ynd2THZTdzl0R0YyWWNoR2ZQR0pyZ2s3VF9ETXZBUFdMaF9LWkFGZWt5RXlMY2lGc0dHV3ZhaHhZM3pKbGU4STZlUFR5cm1FbG1SZjVQQW1RMm9TZGRiUkZ0cWdkX0NCeDdxMjRybklSZEJSY0J1WDJxZzFuZFFBUkNBSS1hbjNaRGpTN3F1d1BGVGZ1b3dmRkJ2MFNzZnlLVzhreEtKTDV1ZVE?oc=5)
+
+---
+
 ### [Typ-2-Diabetes: Was bringt Low Carb zusätzlich zu Bewegung?](https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXEwSnBVUjBiVDRJaEoyamFyYnZjWWpyV19obGdYUkI1YzhoMmt0RjVPSzQySkJBOVR4VTdIT0tmcWpnd1pvSHBSLUpZZGhVTzlwNFRtaGNnTXRwcnQwYnA2MlpfbENacFRBRTFjaDh3RjlFNGFPLTRSNDFnQjdCVV9OOHA4dXFlTGhpNWZRTDFoaVFYNUZiNmdKbw?oc=5)
 
 2026-12-31 <span class="news-indication-tag">diabetes</span>
@@ -104,6 +114,26 @@ Source: [la Repubblica](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTEl
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [CatalunyaPress](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT1VYTkh4dVhxMklxRlZlRjA0eEs1bEFTYmdFeEY0S0RCZlB4YXZBQnBPV1ZGRXN4TTNLLXA5RVBpVEhqbVVOZ0FFc3hONmpTb3pnbE9oRlBLLTRGcWZRbUhwbktZWjQxZFhWN2xEOGR1NE1YdXoyUHlsWGF5VTZpRThWQW9vQ0FRcWR5QVJHMkZ2alB2c0hRR0NPNHcxNktLbFlkQXZJd2N2cmVydGMtbzVfM1V6Q0xjc1N4Z3BoTnY?oc=5)
+
+---
+
+### [5 einfache, kostengünstige Gewohnheiten, die Ihnen helfen, Ihren Blutzucker besser zu kontrollieren.](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZE90UFRrbjU2TVNMaFNGeVZoa1VRdXNVbFA1a0tCYlYxZmtCNVZSTGNyTWpTZVUzRHM3WnpqdmRwaV9uMzlnUE90ZHB2TWpfaW45aVFGenFOUXpXT1huazEyMk9KUXJ2WHZSV3hjQ0xCOVU2WXptejByc2FNMmxISngzbmpnbkxvbDVTV21JblN0cG1Gb0E?oc=5)
+
+2026-12-27 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZE90UFRrbjU2TVNMaFNGeVZoa1VRdXNVbFA1a0tCYlYxZmtCNVZSTGNyTWpTZVUzRHM3WnpqdmRwaV9uMzlnUE90ZHB2TWpfaW45aVFGenFOUXpXT1huazEyMk9KUXJ2WHZSV3hjQ0xCOVU2WXptejByc2FNMmxISngzbmpnbkxvbDVTV21JblN0cG1Gb0E?oc=5)
+
+---
+
+### [Diabetóloga recomienda realizar pruebas de detección de diabetes a partir de los 35 años - Diario de Salud](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdHljdUxSUWktbDZMWVl1VHVhVHFVYXBXU0w1Z19iLXk0ZzRQMWhqV21SdWhrUkdqZzltdXFvcEMzOWpXQTd6ejJzSkpoVkVoeUJhUFVKdEN6T0dsQ2JtZTdzS1pFYUhkSkZ3TWNjRXRwX3c3dGFvMUUwMUVUTVJqOWk3UklyUFFTaUFkQWE1anVGSGticVRHOUtFa3dlbE5NaGVYNnhOQ0ZQTlNSRC1DdHNXRXA0VWZhcFoxejRfb0g1SmhZLXBiVlRsZGFiYWFm?oc=5)
+
+2026-12-27 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Diario de Salud](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdHljdUxSUWktbDZMWVl1VHVhVHFVYXBXU0w1Z19iLXk0ZzRQMWhqV21SdWhrUkdqZzltdXFvcEMzOWpXQTd6ejJzSkpoVkVoeUJhUFVKdEN6T0dsQ2JtZTdzS1pFYUhkSkZ3TWNjRXRwX3c3dGFvMUUwMUVUTVJqOWk3UklyUFFTaUFkQWE1anVGSGticVRHOUtFa3dlbE5NaGVYNnhOQ0ZQTlNSRC1DdHNXRXA0VWZhcFoxejRfb0g1SmhZLXBiVlRsZGFiYWFm?oc=5)
 
 ---
 
@@ -504,36 +534,6 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcktV
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [voz.us](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbVhyT0p1dUlsb2ZtSGRiTlFIOXg4eVlyX1c3enRzeFVPTWVHdW5JNU1OOFJlTU1haU1wNTJMcG9QdTdaRk1rSmNrMkJSaHQySG1pNU9oYzZVaHJhaTVQN21YZlkwSGFCclJQUjZLX2pWN0tmZTRuUmhGMGs4VnRIdURqY19vVTIybnZrYWo0bF9LUy1EZ185d01QSTBwY0hwLWVjOG1sX0hubWxJbEw3UkJibVV3cGxOR0E?oc=5)
-
----
-
-### [Abnehmen ohne Spritze: Diese Lebensmittel können deinen Appetit zügeln (B+)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2dQQnBMSnpsM1o2RUoyS2d0MkE0Wk5tbXRQdEt4Z1BnYlFmRGJpcmkzek1SeUNNRWExaG83M3ZaeDZqWnpYamF3Z0ktWWtDNTkyTXZ2UndIemJkWnBSME5MUnhzNEtfdkxUaUEzWEVSSmUyUnNEb0txNHZDbEZmS283T0FCNDF5Vzl2cjdxZlV5NU5GSlRhT1pHTzQ0X1cwbkhQV0hlYkppSEtIVlF5YTYxTXNZWTN3?oc=5)
-
-2026-12-18 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Blick](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2dQQnBMSnpsM1o2RUoyS2d0MkE0Wk5tbXRQdEt4Z1BnYlFmRGJpcmkzek1SeUNNRWExaG83M3ZaeDZqWnpYamF3Z0ktWWtDNTkyTXZ2UndIemJkWnBSME5MUnhzNEtfdkxUaUEzWEVSSmUyUnNEb0txNHZDbEZmS283T0FCNDF5Vzl2cjdxZlV5NU5GSlRhT1pHTzQ0X1cwbkhQV0hlYkppSEtIVlF5YTYxTXNZWTN3?oc=5)
-
----
-
-### [8 Skin Changes That Can Signal Diabetes, From Dark Patches to Slow-Healing Sores](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGdhWVJKVUxRVzcyTzhYaTA3Tmdna21nZnY3TEw0YnY1NnladjNhMmd0R1o2WnZKMjh0dnpSWTBUdDlpNW1lX2o3RnFQckx6dzhqcGdKR0NjXzJSc2dKU1RlT2d3eVZXaGNqWjBEbXZkN0hHNUZUVGsxOUpPWXJDc1k4LVhRcFFnTGd5a0Y2ZFdNUlVjN0dhNldKS0xxUUxPZmV4ejY5ZlZ6Zm51MmxsUnFjU0FxZUdHNjRMRw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [GreaterGood](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGdhWVJKVUxRVzcyTzhYaTA3Tmdna21nZnY3TEw0YnY1NnladjNhMmd0R1o2WnZKMjh0dnpSWTBUdDlpNW1lX2o3RnFQckx6dzhqcGdKR0NjXzJSc2dKU1RlT2d3eVZXaGNqWjBEbXZkN0hHNUZUVGsxOUpPWXJDc1k4LVhRcFFnTGd5a0Y2ZFdNUlVjN0dhNldKS0xxUUxPZmV4ejY5ZlZ6Zm51MmxsUnFjU0FxZUdHNjRMRw?oc=5)
-
----
-
-### [Diabete, un ANSA Incontra su come le cure innovative migliorano la vita dei pazienti](https://news.google.com/rss/articles/CBMikAJBVV95cUxPTEtCN2xJa2tpcHhHaUlPcllnd2gxUjFHMkFBUlNHNnF5LU5ia0Vwa2RVR3dRQnhUeHU1RTBUMFhrY0o2ekNLcFNWeWdCUFRMSWR4Q1dFdW05MEJoNi1GdWhaYmlqZV9FeDl1d0E5YzRZXzliWTBaNGVMWk51aG5mSzJ2OHQ3SnpreFUxVGJFR1paakY2SkV5eDdxdDdfSWUyOWZuLXZ5NG9EUjVkM3kyWDBqVzh0QlM2Qkx0dFoxbkJfTFlsZ1BEQWU4R0JxeXEtbDJPU3BKTlBhZElCUlR0cmVQS3g3M0tuV3pHcTdUejcxdDZXb0x6ZExwMnZIbFdhZERlWkZPYlVRb01LRGJUUA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [ANSA](https://news.google.com/rss/articles/CBMikAJBVV95cUxPTEtCN2xJa2tpcHhHaUlPcllnd2gxUjFHMkFBUlNHNnF5LU5ia0Vwa2RVR3dRQnhUeHU1RTBUMFhrY0o2ekNLcFNWeWdCUFRMSWR4Q1dFdW05MEJoNi1GdWhaYmlqZV9FeDl1d0E5YzRZXzliWTBaNGVMWk51aG5mSzJ2OHQ3SnpreFUxVGJFR1paakY2SkV5eDdxdDdfSWUyOWZuLXZ5NG9EUjVkM3kyWDBqVzh0QlM2Qkx0dFoxbkJfTFlsZ1BEQWU4R0JxeXEtbDJPU3BKTlBhZElCUlR0cmVQS3g3M0tuV3pHcTdUejcxdDZXb0x6ZExwMnZIbFdhZERlWkZPYlVRb01LRGJUUA?oc=5)
 
 ---
 

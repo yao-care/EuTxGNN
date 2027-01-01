@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 <li>benign paroxysmal torticollis of infancy</li>
 <li class="indication-matched">agoraphobia<span class="indication-tag">📰 agoraphobia</span></li>
 <li>obsessive-compulsive disorder</li>
-<li class="indication-matched">schizoid personality disorder<span class="indication-tag">📰 schizoid</span></li>
+<li>schizoid personality disorder</li>
 <li>paranoid personality disorder</li>
 <li>schizotypal personality disorder</li>
 <li>histrionic personality disorder (disease)</li>
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Severe Hypokalemia in Pediatric Diabetic Ketoacidosis Concomitant With Influenza A and B Co-infection: A Case Report](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbjlnMlI5ZVhRTGRjZV9yb3Z1N2lhWWlnY3h2QURZVjQ0MWRUaEFCSEZxUHNUckRxcUx4WjJfTU1hSXlaRHc0Ynd2THZTdzl0R0YyWWNoR2ZQR0pyZ2s3VF9ETXZBUFdMaF9LWkFGZWt5RXlMY2lGc0dHV3ZhaHhZM3pKbGU4STZlUFR5cm1FbG1SZjVQQW1RMm9TZGRiUkZ0cWdkX0NCeDdxMjRybklSZEJSY0J1WDJxZzFuZFFBUkNBSS1hbjNaRGpTN3F1d1BGVGZ1b3dmRkJ2MFNzZnlLVzhreEtKTDV1ZVE?oc=5)
+
+2027-01-01 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">co-infection</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbjlnMlI5ZVhRTGRjZV9yb3Z1N2lhWWlnY3h2QURZVjQ0MWRUaEFCSEZxUHNUckRxcUx4WjJfTU1hSXlaRHc0Ynd2THZTdzl0R0YyWWNoR2ZQR0pyZ2s3VF9ETXZBUFdMaF9LWkFGZWt5RXlMY2lGc0dHV3ZhaHhZM3pKbGU4STZlUFR5cm1FbG1SZjVQQW1RMm9TZGRiUkZ0cWdkX0NCeDdxMjRybklSZEJSY0J1WDJxZzFuZFFBUkNBSS1hbjNaRGpTN3F1d1BGVGZ1b3dmRkJ2MFNzZnlLVzhreEtKTDV1ZVE?oc=5)
+
+---
+
+### [Caregiver develops cerebral infarction and depression while looking after husband](https://news.google.com/rss/articles/CBMickFVX3lxTE5uNS1OazRlVm5OeVJESGxMaGl1dGpfR0pzcFByU052dWFWM0N1RGRwNVVpOXpsdV9nQ3M4QXlVaUpYNUJzOVBVQUswaUp0YUQtb0xLZlI0X3VDZHY1dGU2YXI3dGotZ2YzNDNsMjdZd0pVUQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE5uNS1OazRlVm5OeVJESGxMaGl1dGpfR0pzcFByU052dWFWM0N1RGRwNVVpOXpsdV9nQ3M4QXlVaUpYNUJzOVBVQUswaUp0YUQtb0xLZlI0X3VDZHY1dGU2YXI3dGotZ2YzNDNsMjdZd0pVUQ?oc=5)
+
+---
 
 ### ["Les symptômes se ressemblent, c'est ce qui est derrière qui va déclencher les choses" : cette psychologue explique la différence entre un burn-out et une dépression - TF1 Info](https://news.google.com/rss/articles/CBMiqgJBVV95cUxOUklXUUxTLWhQVE4xclBSVFpvYWZUMG1OcTcwSWphZTlFN2F1bkRkQ3NfTTU3ZGJfQjliU1JCWkhLS1dueTJHU3NZSTBHSnJZQ1pTdnRmeDdyUlRVSTg0RV8tWWhZcDQzR19IS0lFRTZsWWNYeURSd2VTU2VGcUhucWVLdmxIQklmbFN2WWx6ZWlQZXpldkMzYU1MaVVWcG1sQjJTQXhGTTZ3Nmk3dmdwNUd1eEIxRWFvS2pPeWd5MFhZdHpUWHI5aWdYQ2ZZa1lHVkE5amMzME5KZ3BSS2pOUG52cjNGeXpSSUdkcXVyaGlNa3BweTBoSGlBQTVhT0JkUS11RmxJMzNtSmJJSnd1Sk0tRXY3alN6SzZfcHFxZU1idk9OdkFGblJ3?oc=5)
 
@@ -154,6 +174,16 @@ Source: [CatalunyaPress](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT1
 
 ---
 
+### [5 einfache, kostengünstige Gewohnheiten, die Ihnen helfen, Ihren Blutzucker besser zu kontrollieren.](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZE90UFRrbjU2TVNMaFNGeVZoa1VRdXNVbFA1a0tCYlYxZmtCNVZSTGNyTWpTZVUzRHM3WnpqdmRwaV9uMzlnUE90ZHB2TWpfaW45aVFGenFOUXpXT1huazEyMk9KUXJ2WHZSV3hjQ0xCOVU2WXptejByc2FNMmxISngzbmpnbkxvbDVTV21JblN0cG1Gb0E?oc=5)
+
+2026-12-27 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZE90UFRrbjU2TVNMaFNGeVZoa1VRdXNVbFA1a0tCYlYxZmtCNVZSTGNyTWpTZVUzRHM3WnpqdmRwaV9uMzlnUE90ZHB2TWpfaW45aVFGenFOUXpXT1huazEyMk9KUXJ2WHZSV3hjQ0xCOVU2WXptejByc2FNMmxISngzbmpnbkxvbDVTV21JblN0cG1Gb0E?oc=5)
+
+---
+
 ### [Common medications could quietly trigger a stroke-causing heart condition, experts warn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZnU1TjNkRjRNd0htdFJ6SXJYNE5sY0Y2aDhmbWY0M0RxUDVpV1dBWmtGWmUxc3gxYTdLSTNxM1ItSE5nTFRnTlVBNEYzM1pTNXZneFRQUTFza0dQQTdmWTJfMFIyNEMxczdpTkxkVTVnQlR4WmdxQUtKTW5oeUZ2bHhJQW9IYnVQX2lrLQ?oc=5)
 
 2026-12-27 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">depression</span> <span class="news-indication-tag">stroke</span>
@@ -161,6 +191,16 @@ Source: [CatalunyaPress](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT1
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [AOL.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZnU1TjNkRjRNd0htdFJ6SXJYNE5sY0Y2aDhmbWY0M0RxUDVpV1dBWmtGWmUxc3gxYTdLSTNxM1ItSE5nTFRnTlVBNEYzM1pTNXZneFRQUTFza0dQQTdmWTJfMFIyNEMxczdpTkxkVTVnQlR4WmdxQUtKTW5oeUZ2bHhJQW9IYnVQX2lrLQ?oc=5)
+
+---
+
+### [Diabetóloga recomienda realizar pruebas de detección de diabetes a partir de los 35 años - Diario de Salud](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdHljdUxSUWktbDZMWVl1VHVhVHFVYXBXU0w1Z19iLXk0ZzRQMWhqV21SdWhrUkdqZzltdXFvcEMzOWpXQTd6ejJzSkpoVkVoeUJhUFVKdEN6T0dsQ2JtZTdzS1pFYUhkSkZ3TWNjRXRwX3c3dGFvMUUwMUVUTVJqOWk3UklyUFFTaUFkQWE1anVGSGticVRHOUtFa3dlbE5NaGVYNnhOQ0ZQTlNSRC1DdHNXRXA0VWZhcFoxejRfb0g1SmhZLXBiVlRsZGFiYWFm?oc=5)
+
+2026-12-27 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Diario de Salud](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdHljdUxSUWktbDZMWVl1VHVhVHFVYXBXU0w1Z19iLXk0ZzRQMWhqV21SdWhrUkdqZzltdXFvcEMzOWpXQTd6ejJzSkpoVkVoeUJhUFVKdEN6T0dsQ2JtZTdzS1pFYUhkSkZ3TWNjRXRwX3c3dGFvMUUwMUVUTVJqOWk3UklyUFFTaUFkQWE1anVGSGticVRHOUtFa3dlbE5NaGVYNnhOQ0ZQTlNSRC1DdHNXRXA0VWZhcFoxejRfb0g1SmhZLXBiVlRsZGFiYWFm?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [Grazia](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVU01R2dhYT
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmVBTHhydDJqbmF1TUNxQllJdUd5Z0hMMGxpWS1qaGdYODQ0cXBUaV9nOFdSamc2ODNULXJYd3lWT25Xa0Z1d1oydXNYeUpwOWNSc2hINU9tVHRJY2lTLVBSZWdKVjNzN3lpeWF1YmZEYkNqVzI5MzcyRVUwR3dmSnBMUXNuVW15ZnMzanJyTVBnRmZT?oc=5)
-
----
-
-### [Schizoid (1980)](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
-
-2026-12-21 <span class="news-indication-tag">schizoid</span>
-
-<span class="news-basis">Link: “schizoid” → predicted indication “schizoid personality disorder” (L5)</span>
-
-Source: [IMDb](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
-
----
-
-### [Metformin Downgraded In New US Guidelines For Type 2 Diabetes](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQWJHVWRLX1dNbzRucGRZZGxkLXFydnVCbl9zRUw2RjBNdjIxMDg3TV9ZYUNnTmwyT0oyQWY0WTQ4ZjdIWW5QQkIxVkl1UHhJb3V5dm9rUEZCWTVYSjY4QTlwVzNSSGR6VFVRMmRKSURsMFg5bERyUGFhZlFoMURJN3Bhd2M0cnRUcHhlMTdWQXk2QTVoWDNjcFFudEhxcVQ5bWppZkpn?oc=5)
-
-2026-12-21 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [CodeBlue](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQWJHVWRLX1dNbzRucGRZZGxkLXFydnVCbl9zRUw2RjBNdjIxMDg3TV9ZYUNnTmwyT0oyQWY0WTQ4ZjdIWW5QQkIxVkl1UHhJb3V5dm9rUEZCWTVYSjY4QTlwVzNSSGR6VFVRMmRKSURsMFg5bERyUGFhZlFoMURJN3Bhd2M0cnRUcHhlMTdWQXk2QTVoWDNjcFFudEhxcVQ5bWppZkpn?oc=5)
-
----
-
-### [On the Depression Epidemic](https://news.google.com/rss/articles/CBMifEFVX3lxTFAybncweFh3TkVsWUhOZjBQWllFdTI0dFBpWS01dTl0TDRVa0k0cm85WVM2bXFGcmNhWTlJc3FPMkZha29ZdE8wOGp3TGJKY1FST0pMM2dzN1U3NzdsYW1wQnVzbmZ6NkwxV1JoQjVHTlQxcUdlSFBjREJKUXg?oc=5)
-
-2026-12-20 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Quadrant](https://news.google.com/rss/articles/CBMifEFVX3lxTFAybncweFh3TkVsWUhOZjBQWllFdTI0dFBpWS01dTl0TDRVa0k0cm85WVM2bXFGcmNhWTlJc3FPMkZha29ZdE8wOGp3TGJKY1FST0pMM2dzN1U3NzdsYW1wQnVzbmZ6NkwxV1JoQjVHTlQxcUdlSFBjREJKUXg?oc=5)
-
----
-
-### [Eating Walnuts Can Lower Cholesterol, Alzheimer’s Risk, Heart Stress – And Now Diabetes - Good News Network](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQW1lVzhYYlNiSTFwRTVrV2JVV0hWc3FzQ05NWUVFMmhIWVJxYVo4VTJEYmg0MGo4M0N3YlJPUW9EQ2N3d19FTkRCamY3RDZ6STFZVFZYTkF1alRaWTJMWVJxSlp5SDZYZmZPQUNadzZFR0tnUVZRLTdRUTMzV1EzRE1aRldhNE43eUdDWEUzWQ?oc=5)
-
-2026-12-20 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Good News Network](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQW1lVzhYYlNiSTFwRTVrV2JVV0hWc3FzQ05NWUVFMmhIWVJxYVo4VTJEYmg0MGo4M0N3YlJPUW9EQ2N3d19FTkRCamY3RDZ6STFZVFZYTkF1alRaWTJMWVJxSlp5SDZYZmZPQUNadzZFR0tnUVZRLTdRUTMzV1EzRE1aRldhNE43eUdDWEUzWQ?oc=5)
 
 ---
 

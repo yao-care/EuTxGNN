@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Pembrolizumab. 9 predicted indications."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Pembrolizumab News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Pembrolizumab with the lates
 </div>
 
 ## Related News (50)
+
+### [Pancreatic cancer, melanoma and hepatitis B mark the health advances of 2026](https://news.google.com/rss/articles/CBMisAFBVV95cUxNbXhSN0NrTGNaUzRjSHVlS3ZpTHVueEJuZnVidEFMSTJEcGsxdldVdFVjWC13QndmWFRuVnVyTVV2cjFUTm1rY21kajRRSDgtc2RMQ3N6ZDQxR1hZMllWUUlsUTNYbnZ1OWZNakZJRjROWVZFX0Y3VHR1cmU3dktyal96LXNjSWNtZHQzemg4S0VuXzFEelE2Mng0aVBCbHRUV0NCTFdNUmExa05wTGE1adIBtgFBVV95cUxPejJ5anNmUWlTZ3laUVlXZkVuU01pYnBIVzNSQnNCNVRuaW0zNnl0QTh5VVo3ejVtSXBJRDVSWl9jTlVkV2xmbHR2SFdPVzhiUl84cFNuQ041T2xKY3dDeXJBRXk5aUNCZG56X1Q5bGhVU01jTS1pMWl5VDJtNWUxVVd3YnVSQUJwM3gwWmotWGpJb21udDAtR2xhS2dQbEhxZFg0MFg3RTk3Mi1Hb0xIenoyWkprUQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMisAFBVV95cUxNbXhSN0NrTGNaUzRjSHVlS3ZpTHVueEJuZnVidEFMSTJEcGsxdldVdFVjWC13QndmWFRuVnVyTVV2cjFUTm1rY21kajRRSDgtc2RMQ3N6ZDQxR1hZMllWUUlsUTNYbnZ1OWZNakZJRjROWVZFX0Y3VHR1cmU3dktyal96LXNjSWNtZHQzemg4S0VuXzFEelE2Mng0aVBCbHRUV0NCTFdNUmExa05wTGE1adIBtgFBVV95cUxPejJ5anNmUWlTZ3laUVlXZkVuU01pYnBIVzNSQnNCNVRuaW0zNnl0QTh5VVo3ejVtSXBJRDVSWl9jTlVkV2xmbHR2SFdPVzhiUl84cFNuQ041T2xKY3dDeXJBRXk5aUNCZG56X1Q5bGhVU01jTS1pMWl5VDJtNWUxVVd3YnVSQUJwM3gwWmotWGpJb21udDAtR2xhS2dQbEhxZFg0MFg3RTk3Mi1Hb0xIenoyWkprUQ?oc=5)
+
+---
 
 ### [Is Replimune (NASDAQ:REPL) Able to Keep Rising While Its First Approved Melanoma Medicine Reaches Patients?](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbG9ISkZHQnlCOUF5X0RUVWdxd0xPaDNJR3JuZGMxdlZiWGc3MUxZeTN3VUl2QV9xTkJIMlJYR0l1Rm1YcVZZcVA5c3FvTVlGNlZqZk1HblJuckZZY25CV2Q4SlFwRFJFWjQxVG1PM1V4d0NQMGhzZldXdHh0bmVSSm1CZ0NpSnV4Tmx5VUZteWJsbjVWdnQ0RndHalB0YmZxUDhaRmF4dUdNQXdXOF80eWRNYW1jamg2YUFHRUJXMTdPUjBvSmNLNGk5N2ZmaXRSbkFxVGZoT0l4dw?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxNY0h
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BYXVwQzQ5TzFLV2w4alA1WnBzaUdwS3lzT0Z1T0x2MDk3SGMyMnB1V0xLOGhCZ3A2MGZZRUtaZ25NMEZqU0d5dUlIbGpHUklhX2lwN0dHdm0tMjBGajdqNVdJR3A?oc=5)
-
----
-
-### [Probabilistic model XenoComm maps non-VEGF tumor-stroma signaling in melanoma xenografts](https://news.google.com/rss/articles/CBMiswFBVV95cUxNV2lqS1pITU16bUFxdjdjYk85X1h4YXVRWXhPLTYweDJGLVhKSWFxZHNhVGloVHcyckRPT082ejFCT01FeWtSWmNUWmxPcjdRRnRRNmROLVQ1S0xFYVVPQU5UWEktYXBuT2VHZ0JTa213M0xnS3VGVHFNbG44NElPZm1xMEp2Y0g2b25ENHJ6QnFkcTdCRjBYeHJBQ3ZmeVZ0c3R4MVhYX0JoaTRod3k5Ukpkdw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxNV2lqS1pITU16bUFxdjdjYk85X1h4YXVRWXhPLTYweDJGLVhKSWFxZHNhVGloVHcyckRPT082ejFCT01FeWtSWmNUWmxPcjdRRnRRNmROLVQ1S0xFYVVPQU5UWEktYXBuT2VHZ0JTa213M0xnS3VGVHFNbG44NElPZm1xMEp2Y0g2b25ENHJ6QnFkcTdCRjBYeHJBQ3ZmeVZ0c3R4MVhYX0JoaTRod3k5Ukpkdw?oc=5)
 
 ---
 

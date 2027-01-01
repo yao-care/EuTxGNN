@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Vandetanib. 10 predicted indications."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Vandetanib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Vandetanib?">
-<strong>Vandetanib</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
+<strong>Vandetanib</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ This page combines the AI-predicted indications for Vandetanib with the latest h
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (31)
+
+### [Higher GBP5 Linked to Aggressive Features and PD-L1 in ccRCC](https://news.google.com/rss/articles/CBMijgFBVV95cUxPUDFVQk5VM0p1Q3RZVzU2c3NKdk9zR2NBV3IzZkxuR1dPOVZsaElORjlYeU9mQmpITXFyWnlyMTB5dE5iaWJ4ZFdFMzVuakVscUJ1V3ZTMDdWNjBnNTNCMlg1ZGFjbW1ockJMQUtxQXRxTVZ0bDBuRkdmYnZVWk0zUFFHZzZLVU9mdUJtYWdn?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ccRCC</span>
+
+<span class="news-basis">Link: “ccRCC” → predicted indication “clear cell renal carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxPUDFVQk5VM0p1Q3RZVzU2c3NKdk9zR2NBV3IzZkxuR1dPOVZsaElORjlYeU9mQmpITXFyWnlyMTB5dE5iaWJ4ZFdFMzVuakVscUJ1V3ZTMDdWNjBnNTNCMlg1ZGFjbW1ockJMQUtxQXRxTVZ0bDBuRkdmYnZVWk0zUFFHZzZLVU9mdUJtYWdn?oc=5)
+
+---
+
+### [Kidney Cancer in 2026: Keytruda After Surgery Cut Death Risk 30% as Two Welireg Combinations Won Approval - Medical Daily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNTdtOTJvZzdnT2hZX0N4ZWxoYUFYeERSYmw0em9ZV1AwQjhmY2FSMlFWVzNOWkltSGY3TlhDTmZBSFFadkwyOGlwNDJYSldMNzV0dHFmS0RkLXNFWm1zd0ZWTTNiQXhQTEVUNXpmY1RSN21MUzFzaDVhSXdfbkExTUd0OWk2VUty?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNTdtOTJvZzdnT2hZX0N4ZWxoYUFYeERSYmw0em9ZV1AwQjhmY2FSMlFWVzNOWkltSGY3TlhDTmZBSFFadkwyOGlwNDJYSldMNzV0dHFmS0RkLXNFWm1zd0ZWTTNiQXhQTEVUNXpmY1RSN21MUzFzaDVhSXdfbkExTUd0OWk2VUty?oc=5)
+
+---
+
+### [Top 5 Kidney Cancer Articles of 2026 - Cure Today](https://news.google.com/rss/articles/CBMidkFVX3lxTE0xc1dUcF9JaV9fZVhQdl83alZUU3dyOHRnaHRxaktwc0NuX2ltRFNaVWZtdkJ3NkZmTGhXSjVoQWpjVEJ2SkpwVlNSSFdsVjFiOE1Wb3QwWXo3Ykw4bzJ6enlDdFhiN2FYZWR6cXRoN0dFcUtMLUE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMidkFVX3lxTE0xc1dUcF9JaV9fZVhQdl83alZUU3dyOHRnaHRxaktwc0NuX2ltRFNaVWZtdkJ3NkZmTGhXSjVoQWpjVEJ2SkpwVlNSSFdsVjFiOE1Wb3QwWXo3Ykw4bzJ6enlDdFhiN2FYZWR6cXRoN0dFcUtMLUE?oc=5)
+
+---
+
+### [Telix (ASX:TLX) Returns to FDA With Kidney Cancer Imaging Drug - Kalkine Media](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN1RJVUd0Zm5vZWQzVkc1QzZ0ejBBa1NqcHVwMDRMMDJTaEdVTzRTMHo4c3g5Y1ZmV1V2VUJPTlRaa3dVSm1DX2FWaGFjX09HY0ZBTmNnSVdrOEFMTEtVU2ZQbUJIWnY1MnFpaTZ0ODFpS29jUDN1LThuZFV3Ymw0ZlFIaWttVGlqWTMyOHdKTk5TdFczS3NZeEdaWHhCZzdsRExVWVlkRFI?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
+
+Source: [Kalkine Media](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN1RJVUd0Zm5vZWQzVkc1QzZ0ejBBa1NqcHVwMDRMMDJTaEdVTzRTMHo4c3g5Y1ZmV1V2VUJPTlRaa3dVSm1DX2FWaGFjX09HY0ZBTmNnSVdrOEFMTEtVU2ZQbUJIWnY1MnFpaTZ0ODFpS29jUDN1LThuZFV3Ymw0ZlFIaWttVGlqWTMyOHdKTk5TdFczS3NZeEdaWHhCZzdsRExVWVlkRFI?oc=5)
+
+---
+
+### [2026 kidney cancer highlights: Top 10 most-read stories - Urology Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZzFJeGN5SE1YbFhGckViMUg3bWs3ZVJSSm1Zb2staVRaUWhUSGhTbVlRclFSYnhCT0tpT2ZOOE82UTdrNWlFWE4wSTFmVkRIWXBQRVI2OVNYblFkTHU1eVRKd21VZXlzU3JGUEE2S2VQb29PeVNGcTZfZzIxVzhOdTR2aGZ6UmUyMnNya0w4SExBZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZzFJeGN5SE1YbFhGckViMUg3bWs3ZVJSSm1Zb2staVRaUWhUSGhTbVlRclFSYnhCT0tpT2ZOOE82UTdrNWlFWE4wSTFmVkRIWXBQRVI2OVNYblFkTHU1eVRKd21VZXlzU3JGUEE2S2VQb29PeVNGcTZfZzIxVzhOdTR2aGZ6UmUyMnNya0w4SExBZw?oc=5)
+
+---
+
+### [How Telix (ASX:TLX) Approaches Kidney Cancer Imaging - Kalkine Media](https://news.google.com/rss/articles/CBMimwFBVV95cUxNd2ROUW1IUzQ0cktuNXZuRHlOQW9GQlE1S25BOUw0Wnl5VUZNVDVMZF9QVHFIV24zQlF4bk5YZU9SV25VRzVfcDhqcW1QUVpLTXV6ZkZKYUdYb2ljT3AzM2xRMl9oRVMtVThnQWJtSzZoOEpBNG0wSjRJQ3VjTWhyX016R2t2T1NJY3ZkeTJJY3NwZjNFZ1pXbG1vWQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
+
+Source: [Kalkine Media](https://news.google.com/rss/articles/CBMimwFBVV95cUxNd2ROUW1IUzQ0cktuNXZuRHlOQW9GQlE1S25BOUw0Wnl5VUZNVDVMZF9QVHFIV24zQlF4bk5YZU9SV25VRzVfcDhqcW1QUVpLTXV6ZkZKYUdYb2ljT3AzM2xRMl9oRVMtVThnQWJtSzZoOEpBNG0wSjRJQ3VjTWhyX016R2t2T1NJY3ZkeTJJY3NwZjNFZ1pXbG1vWQ?oc=5)
+
+---
 
 ### [Andrea Necchi: Rethinking First-Line Treatment Strategies in Advanced ccRCC](https://news.google.com/rss/articles/CBMibkFVX3lxTFBUUmhpNE5vcVNmeFBBWUJwbjJXbHZZYWwyQThRUGNoU3JXMFE4bTc4bVl3Q0FBZzVzVjk1bnF1WlpjWmlaODQ0dVFzaWZrNFJWMERvMHM0bEhNUjZOTWU0VGhaaWFIRzJwVHd0bmRB?oc=5)
 
