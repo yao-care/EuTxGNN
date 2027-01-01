@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Eribulin. 9 predicted indications."
 permalink: /news/eribulin/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Eribulin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Eribulin?">
-<strong>Eribulin</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
+<strong>Eribulin</strong> currently has <strong>31 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Eribulin with the latest hea
 <p><a href="{{ '/drugs/eribulin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (31)
 
 ### [Ex BT manager with mesothelioma seeks answers over Cambridge asbestos exposure - Ely Standard](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQlp1UjJRUzFnbF9sV0xDX1d4Ujh0Z05YcndDT2x6YnctSFdQeFlFaERoRDNIQzBIWGUybnEydUFCeDA0eXEyRm5jbkJCak12WFJ5SEgwTm1uMVA2VDhiZWFUODc0U19fUGFJWE9JYnY3emhCdks4SklqN2hac054VFlaekhnTTVRdXFjZEM5ZjZaOWRCOHRRNEVkd2tOenU5?oc=5)
 
@@ -350,36 +350,6 @@ Source: [Mesothelioma.com](https://news.google.com/rss/articles/CBMibEFVX3lxTFBl
 <span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
 
 Source: [Mesothelioma Guide](https://news.google.com/rss/articles/CBMihAFBVV95cUxNT25aZzlINjRQYWJXaE84N2x0NUtUdjZ6aU14b1dsUTdlRUpiRlZLU1JSQmdnM1I5VWJucy1CVWJrb1lkYUx2NUJlamZxVzNySTd2VVlZS0cxNlVtY1FIVE5qY3p1VzIyQXE5SDliZ2FHbTRuOXVzOWpfV0Y2cTVXck5PYWY?oc=5)
-
----
-
-### [What Does a New Tax Finding Mean for AdAlta (ASX:1AD) and Its Mesothelioma CAR-T Program?](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVU9DZ0QxcWFtYVozd2I5WTlQM3VENk5PSks2Y2xfdjB2NndnUVBzdGNYb1dWcUZzUlpDQTcwaWpSN2pBWDdKM1U1T1RtQzFhTDdvaVZVeW1HMVhveXhla2FWczdxRUJMUnB1c0p0Q0xMOTZmWUhOZHRjUkZreW55SVRKb0s4RkE5QU5jS1F6ajZQTDYyamtQY29tMVVhdTJsdjNKTkZKWkVDSUd1dzJtNFJsUkx2NnB2NG1PczJHX1ZHb1lf?oc=5)
-
-2026-12-02 <span class="news-indication-tag">mesothelioma</span>
-
-<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVU9DZ0QxcWFtYVozd2I5WTlQM3VENk5PSks2Y2xfdjB2NndnUVBzdGNYb1dWcUZzUlpDQTcwaWpSN2pBWDdKM1U1T1RtQzFhTDdvaVZVeW1HMVhveXhla2FWczdxRUJMUnB1c0p0Q0xMOTZmWUhOZHRjUkZreW55SVRKb0s4RkE5QU5jS1F6ajZQTDYyamtQY29tMVVhdTJsdjNKTkZKWkVDSUd1dzJtNFJsUkx2NnB2NG1PczJHX1ZHb1lf?oc=5)
-
----
-
-### [Talcum Powder Mesothelioma Lawsuit - Sokolove Law](https://news.google.com/rss/articles/CBMifkFVX3lxTFBXUlFJdjR0UzhZZnVCZzBOTUxPSzM5SlFVMjZacmNrbS1HZnZ0Z2k3RHNIeWxub3FybzQ4Nng0d09PUkNJM21Za2lyTWZabUtsNFRrcnIwLVBMeFlGbzZ3aC1UUnJwWk5EdXZzclg4cWlCOEE2ZnZVNndSRVBmQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">mesothelioma</span>
-
-<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
-
-Source: [Sokolove Law](https://news.google.com/rss/articles/CBMifkFVX3lxTFBXUlFJdjR0UzhZZnVCZzBOTUxPSzM5SlFVMjZacmNrbS1HZnZ0Z2k3RHNIeWxub3FybzQ4Nng0d09PUkNJM21Za2lyTWZabUtsNFRrcnIwLVBMeFlGbzZ3aC1UUnJwWk5EdXZzclg4cWlCOEE2ZnZVNndSRVBmQQ?oc=5)
-
----
-
-### [He Settles His Mesothelioma Case for $250,000 at 76. Before He Sees His Share, Medicare Will Take Back About $48,000 for the Cancer Care It Paid For - 24/7 Wall St.](https://news.google.com/rss/articles/CBMingJBVV95cUxOY0ZUZjd2MldPSzdJWkhOVzV3XzhDbFBxcWsxSzROWlI5RkdPT1RMNUdBNVQ3eUhNXzk1dWxfckk4V1c1WkpSX1JFTVYyYUQ4LTRWb2dVTDRFWDhiRGVHMm9MTllydlBldlN6UlRYTGJtTnRiVTA0eTNlSXhSOTE4Z0VLc3dqUF9IbkZNUTRqUktvX3Z2VDFjc3U3bURzUGhFSTZlU0RLeGI3ZzlLYXdqR2xWa3lnVDE1ODFQbjV4TGJhZ1BiWllmRl9yZnhTMmJGUTVFRmN3MHk1aEdVOGVjTHcwTU13ejRGZ0hCVnJaQUdyVjl6VC10dEhHZVpfZzNiSF84MkF5QlFRNHJYdWJfWUF4NHFIeUdMYmY2emZn?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">mesothelioma</span>
-
-<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
-
-Source: [24/7 Wall St.](https://news.google.com/rss/articles/CBMingJBVV95cUxOY0ZUZjd2MldPSzdJWkhOVzV3XzhDbFBxcWsxSzROWlI5RkdPT1RMNUdBNVQ3eUhNXzk1dWxfckk4V1c1WkpSX1JFTVYyYUQ4LTRWb2dVTDRFWDhiRGVHMm9MTllydlBldlN6UlRYTGJtTnRiVTA0eTNlSXhSOTE4Z0VLc3dqUF9IbkZNUTRqUktvX3Z2VDFjc3U3bURzUGhFSTZlU0RLeGI3ZzlLYXdqR2xWa3lnVDE1ODFQbjV4TGJhZ1BiWllmRl9yZnhTMmJGUTVFRmN3MHk1aEdVOGVjTHcwTU13ejRGZ0hCVnJaQUdyVjl6VC10dEhHZVpfZzNiSF84MkF5QlFRNHJYdWJfWUF4NHFIeUdMYmY2emZn?oc=5)
 
 ---
 

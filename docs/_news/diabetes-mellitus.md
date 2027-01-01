@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about diabetes (diabetes mellitus). 50 articles, 10 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # diabetes (diabetes mellitus) News
@@ -81,6 +81,14 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 2026-12-28
 
 Source: [la Repubblica](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTElTX192MXhSRlhzaWNYZ2Q1VGZsRXoybjZsUWZvNGV2LUZ6dlh2dXF2d04xd3ZyZ0g2REtod1AwYlVEejMyY3JiUnNiSWkycEtWcGlZTVl3WkRjOGRIVWt0dE90Qk9IY2pRRFBEMVRjd3ItTUlibVF1Y0s1ejdhQmdUOGhvOXp6ZU5PQjNUTGw3bktwR3RZeWFXZUhWT2JKMTAzVUVhaEVhdw?oc=5)
+
+---
+
+### [Los quesos curados pueden ser buenos para el corazón si se consumen con moderación](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT1VYTkh4dVhxMklxRlZlRjA0eEs1bEFTYmdFeEY0S0RCZlB4YXZBQnBPV1ZGRXN4TTNLLXA5RVBpVEhqbVVOZ0FFc3hONmpTb3pnbE9oRlBLLTRGcWZRbUhwbktZWjQxZFhWN2xEOGR1NE1YdXoyUHlsWGF5VTZpRThWQW9vQ0FRcWR5QVJHMkZ2alB2c0hRR0NPNHcxNktLbFlkQXZJd2N2cmVydGMtbzVfM1V6Q0xjc1N4Z3BoTnY?oc=5)
+
+2026-12-27
+
+Source: [CatalunyaPress](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT1VYTkh4dVhxMklxRlZlRjA0eEs1bEFTYmdFeEY0S0RCZlB4YXZBQnBPV1ZGRXN4TTNLLXA5RVBpVEhqbVVOZ0FFc3hONmpTb3pnbE9oRlBLLTRGcWZRbUhwbktZWjQxZFhWN2xEOGR1NE1YdXoyUHlsWGF5VTZpRThWQW9vQ0FRcWR5QVJHMkZ2alB2c0hRR0NPNHcxNktLbFlkQXZJd2N2cmVydGMtbzVfM1V6Q0xjc1N4Z3BoTnY?oc=5)
 
 ---
 
@@ -425,14 +433,6 @@ Source: [ANSA](https://news.google.com/rss/articles/CBMikAJBVV95cUxPTEtCN2xJa2tp
 2026-12-18
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEFPbHNsWnIzLVY2YURhek9ZM2pyd2FNcDBkbDNmVEt3N051TWVJWUpfNFRUTG93VEliMHdzWC1qQ0VzekU0WDVwR1NEbWJ5RWlQUGlUcEI4YXpQWUpLRmh4WUs5dlU1XzBZSmwzekhlS05hS29EblFRbGVZZHNTTl83SWZtLXgyQzBOR2tMMmQxd0tqaUl1ajVBdEVYRWZ6Yll4WEc2ei1lejBSLVE?oc=5)
-
----
-
-### [Autofahren mit Diabetes: Bei diesem Blutzuckerwert sollten Sie nicht losfahren](https://news.google.com/rss/articles/CBMixwFBVV95cUxNaEJEajFJOU1FRWY4X0g5d3gzTk12U3pEdzNCQlRRTEd2QklhX28tWnc1eXUtRmZVQTBlSElkOU5vZy1OMF8xLXVvMU1XQ2JBVUluMHVXNm5TM0FqTUgwS3VuUFBLZ2tESnp4OFZ0MkU4NDc0ZHRfQ3NlN2hNM3M5U21aNGxqSDJlOC1UcFNsUUliQmxxeEdURGtFUVBIZzVhOHBDRnJWT2RFYmtXVTA2WC1Vd0JQSzF1QXdGbEEzS2t0Vjh0alZZ?oc=5)
-
-2026-12-18
-
-Source: [T-Online](https://news.google.com/rss/articles/CBMixwFBVV95cUxNaEJEajFJOU1FRWY4X0g5d3gzTk12U3pEdzNCQlRRTEd2QklhX28tWnc1eXUtRmZVQTBlSElkOU5vZy1OMF8xLXVvMU1XQ2JBVUluMHVXNm5TM0FqTUgwS3VuUFBLZ2tESnp4OFZ0MkU4NDc0ZHRfQ3NlN2hNM3M5U21aNGxqSDJlOC1UcFNsUUliQmxxeEdURGtFUVBIZzVhOHBDRnJWT2RFYmtXVTA2WC1Vd0JQSzF1QXdGbEEzS2t0Vjh0alZZ?oc=5)
 
 ---
 

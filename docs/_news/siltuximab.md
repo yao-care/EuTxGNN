@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Siltuximab. 8 predicted indications."
 permalink: /news/siltuximab/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # Siltuximab News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Siltuximab with the latest h
 </div>
 
 ## Related News (50)
+
+### [Neutrophil extracellular traps contribute to endothelial dysfunction and glycocalyx degradation in brain arteriovenous malformat](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNekVVd3dzR1k5SmI0MUY0c2RtNXhBWVBMRXFNb2lKSUdLUjJoUzlZQUNReUtRQ202eGctMHY5ZHBLeDhfZmdhVng1R0Q0enJlM0I3a0RuZ013MDUtS2FLWnFkeWFuMnNSb0pWRV84Y2lEU2JKYXg3cENZX19YSWlNX3pXd1dCV3ZtS1BJY0p6VkluUGhrOFExRmMtN3B1dkEtZWdvS2lXT0Z6MGgyblhmbFowYlBkU0QzVzBBR2NFTzZucHRaUXJjdF8xME5JckhFRnJDTUVaS1JyZ2NuM1ZPLVZNWVZYdGFfanJsQXln?oc=5)
+
+2026-12-29 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNekVVd3dzR1k5SmI0MUY0c2RtNXhBWVBMRXFNb2lKSUdLUjJoUzlZQUNReUtRQ202eGctMHY5ZHBLeDhfZmdhVng1R0Q0enJlM0I3a0RuZ013MDUtS2FLWnFkeWFuMnNSb0pWRV84Y2lEU2JKYXg3cENZX19YSWlNX3pXd1dCV3ZtS1BJY0p6VkluUGhrOFExRmMtN3B1dkEtZWdvS2lXT0Z6MGgyblhmbFowYlBkU0QzVzBBR2NFTzZucHRaUXJjdF8xME5JckhFRnJDTUVaS1JyZ2NuM1ZPLVZNWVZYdGFfanJsQXln?oc=5)
+
+---
 
 ### [The elephant in the room: Hidden traps, locked doors, and who guards the guards in banking | Daily FT - newspaper](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUk5FRlctSU52dTFIQU5TZWlEQmVFbUhFRHZ4UnpWbW1EVUdEdjROZm1PV253eFlnd1ZxWlFpbnFqZUpkRTlhM2hFY2JXY1V3Njl0aE5vUUs4ZVdCU0JFWmpXNHdnbEQ4ZEthNV9qYWNjNHlUQ0RMYTA3UE5JT0xBNlBSQVdMcVFxaXJkNFV5V1RiaWdzc1N0akc0Nml4Y1pVNTNRVmNQa09LUnNRQ0xYY2VmMHRSSDJ4RjdUc1Rna0dBS3NwLXp2akFVamlENzM4OEZHRA?oc=5)
 
@@ -529,16 +539,6 @@ Source: [The Mercury News](https://news.google.com/rss/articles/CBMinwFBVV95cUxO
 <span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
 
 Source: [ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU0VDMFdxaGxTendtVHhNSWxQYzBHcUgtNk5HaGFpVnYycFNSRnEyZk5sU1hKZmxMS3F3clJvcTBSVUNkZG1RVG1DZXgyS0tEZ0lFUF9nd2ozZEE3QjgxalFHaF9rMnJEd3Zvb29lT0hpWWtwUW91VTVpRTg1RXBzTmRTMHF4bjVaNFgtWDJubHp4TGxqRjNydkV6VW0za1ZJMWlneldDVkRJdw?oc=5)
-
----
-
-### [See Stonington's spectacular Christmas tree made of lobster traps - The Providence Journal](https://news.google.com/rss/articles/CBMigAJBVV95cUxQMmVROEVrZVhrcGtuVXl1cE4xWjA5NGZ6bWdCaG9jQnYyVEpEby1GdWVNX09iQ0RQWkg3cGdDVFZTWTF4enMwLWhoQmpUY0VKU0pmYm42eXg5YXVsZ0pvRXJRZHg1UFNGc1FNd0liZTR5OUxYY2kzQTJhTGYtOHRNRWJvbUtYQi1mZmtkX0hoS0hEdVJxLXk3Y09MVkNLdWRmLVI1VUUtNEQtM19rcDJwbkY3V3R3NktWVEswcGNNbXE0RnVTU3N4LWFBdGZWX3cyb1Z5LTdMc2M1QVJ2TUZoSzl1UmprdzRmVXQxNFBPWG9YRXRxQnlDWDFPOUdLdk82?oc=5)
-
-2026-12-09 <span class="news-indication-tag">TRAPS</span>
-
-<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
-
-Source: [The Providence Journal](https://news.google.com/rss/articles/CBMigAJBVV95cUxQMmVROEVrZVhrcGtuVXl1cE4xWjA5NGZ6bWdCaG9jQnYyVEpEby1GdWVNX09iQ0RQWkg3cGdDVFZTWTF4enMwLWhoQmpUY0VKU0pmYm42eXg5YXVsZ0pvRXJRZHg1UFNGc1FNd0liZTR5OUxYY2kzQTJhTGYtOHRNRWJvbUtYQi1mZmtkX0hoS0hEdVJxLXk3Y09MVkNLdWRmLVI1VUUtNEQtM19rcDJwbkY3V3R3NktWVEswcGNNbXE0RnVTU3N4LWFBdGZWX3cyb1Z5LTdMc2M1QVJ2TUZoSzl1UmprdzRmVXQxNFBPWG9YRXRxQnlDWDFPOUdLdk82?oc=5)
 
 ---
 

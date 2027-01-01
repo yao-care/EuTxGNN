@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Glimepiride. 9 predicted indications."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Glimepiride News
@@ -100,6 +100,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [la Repubblica](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTElTX192MXhSRlhzaWNYZ2Q1VGZsRXoybjZsUWZvNGV2LUZ6dlh2dXF2d04xd3ZyZ0g2REtod1AwYlVEejMyY3JiUnNiSWkycEtWcGlZTVl3WkRjOGRIVWt0dE90Qk9IY2pRRFBEMVRjd3ItTUlibVF1Y0s1ejdhQmdUOGhvOXp6ZU5PQjNUTGw3bktwR3RZeWFXZUhWT2JKMTAzVUVhaEVhdw?oc=5)
+
+---
+
+### [Los quesos curados pueden ser buenos para el corazón si se consumen con moderación](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT1VYTkh4dVhxMklxRlZlRjA0eEs1bEFTYmdFeEY0S0RCZlB4YXZBQnBPV1ZGRXN4TTNLLXA5RVBpVEhqbVVOZ0FFc3hONmpTb3pnbE9oRlBLLTRGcWZRbUhwbktZWjQxZFhWN2xEOGR1NE1YdXoyUHlsWGF5VTZpRThWQW9vQ0FRcWR5QVJHMkZ2alB2c0hRR0NPNHcxNktLbFlkQXZJd2N2cmVydGMtbzVfM1V6Q0xjc1N4Z3BoTnY?oc=5)
+
+2026-12-27 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [CatalunyaPress](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT1VYTkh4dVhxMklxRlZlRjA0eEs1bEFTYmdFeEY0S0RCZlB4YXZBQnBPV1ZGRXN4TTNLLXA5RVBpVEhqbVVOZ0FFc3hONmpTb3pnbE9oRlBLLTRGcWZRbUhwbktZWjQxZFhWN2xEOGR1NE1YdXoyUHlsWGF5VTZpRThWQW9vQ0FRcWR5QVJHMkZ2alB2c0hRR0NPNHcxNktLbFlkQXZJd2N2cmVydGMtbzVfM1V6Q0xjc1N4Z3BoTnY?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [GreaterGood](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGdhW
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [ANSA](https://news.google.com/rss/articles/CBMikAJBVV95cUxPTEtCN2xJa2tpcHhHaUlPcllnd2gxUjFHMkFBUlNHNnF5LU5ia0Vwa2RVR3dRQnhUeHU1RTBUMFhrY0o2ekNLcFNWeWdCUFRMSWR4Q1dFdW05MEJoNi1GdWhaYmlqZV9FeDl1d0E5YzRZXzliWTBaNGVMWk51aG5mSzJ2OHQ3SnpreFUxVGJFR1paakY2SkV5eDdxdDdfSWUyOWZuLXZ5NG9EUjVkM3kyWDBqVzh0QlM2Qkx0dFoxbkJfTFlsZ1BEQWU4R0JxeXEtbDJPU3BKTlBhZElCUlR0cmVQS3g3M0tuV3pHcTdUejcxdDZXb0x6ZExwMnZIbFdhZERlWkZPYlVRb01LRGJUUA?oc=5)
-
----
-
-### [Healthy Plant-Based Diets Tied to Better Long-Term Outcomes](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEFPbHNsWnIzLVY2YURhek9ZM2pyd2FNcDBkbDNmVEt3N051TWVJWUpfNFRUTG93VEliMHdzWC1qQ0VzekU0WDVwR1NEbWJ5RWlQUGlUcEI4YXpQWUpLRmh4WUs5dlU1XzBZSmwzekhlS05hS29EblFRbGVZZHNTTl83SWZtLXgyQzBOR2tMMmQxd0tqaUl1ajVBdEVYRWZ6Yll4WEc2ei1lejBSLVE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEFPbHNsWnIzLVY2YURhek9ZM2pyd2FNcDBkbDNmVEt3N051TWVJWUpfNFRUTG93VEliMHdzWC1qQ0VzekU0WDVwR1NEbWJ5RWlQUGlUcEI4YXpQWUpLRmh4WUs5dlU1XzBZSmwzekhlS05hS29EblFRbGVZZHNTTl83SWZtLXgyQzBOR2tMMmQxd0tqaUl1ajVBdEVYRWZ6Yll4WEc2ei1lejBSLVE?oc=5)
 
 ---
 

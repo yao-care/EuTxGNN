@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about brain bleed (intracerebral hemorrhage). 50 articles, 2 related drugs."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # brain bleed (intracerebral hemorrhage) News
@@ -32,6 +32,14 @@ This page brings together the latest health news about “brain bleed” and lis
 </div>
 
 ## Related News (50)
+
+### [Recombinant activated factor VII associated with less hematoma expansion after intracerebral hemorrhage, particularly among patients taking antiplatelets - 2 Minute Medicine](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQaEh1TVpJRjVKM2ZOYkxTYzhGbV9HTlE0ZXRRYmg5QndwUml3Y1BiSGtZT2l2TUFHc3FCNzJpN0RLempkN2pWOWw5Z05lVHN6VmtCTTBTRVc1NzJaRllVTUxYTHZhcHVQM3BNMy1HVUttb3ExVnlIejBnUDVfYm5kOURwSllWZ2d6cGpianl2a3lXM2R6TDZfb21wclA4UkZFSWRMdEZuczNhU1NmRWFBNVBybEhHZGtWRWt0VHJOaENPeEQyTHJlRElZaDN4aTY1OGFnZVY0WFhuVkp4ZDZPN1kzNWVHczRtR0dDdVB5bDVGQ2NlOHdTREpGcGRZOHhzblZ5eVNYemYwWXRrTFYyYy1OZ3RpMW5pUjJjN1RkN20tUlV2WEhEUENGWm1qaWpEdmZ1UkVQY2JLc2hCY3JJZ3dn?oc=5)
+
+2026-12-31
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQaEh1TVpJRjVKM2ZOYkxTYzhGbV9HTlE0ZXRRYmg5QndwUml3Y1BiSGtZT2l2TUFHc3FCNzJpN0RLempkN2pWOWw5Z05lVHN6VmtCTTBTRVc1NzJaRllVTUxYTHZhcHVQM3BNMy1HVUttb3ExVnlIejBnUDVfYm5kOURwSllWZ2d6cGpianl2a3lXM2R6TDZfb21wclA4UkZFSWRMdEZuczNhU1NmRWFBNVBybEhHZGtWRWt0VHJOaENPeEQyTHJlRElZaDN4aTY1OGFnZVY0WFhuVkp4ZDZPN1kzNWVHczRtR0dDdVB5bDVGQ2NlOHdTREpGcGRZOHhzblZ5eVNYemYwWXRrTFYyYy1OZ3RpMW5pUjJjN1RkN20tUlV2WEhEUENGWm1qaWpEdmZ1UkVQY2JLc2hCY3JJZ3dn?oc=5)
+
+---
 
 ### [Anderson man charged with neglect after infant suffers skull fracture, brain bleed](https://news.google.com/rss/articles/CBMitAFBVV95cUxQdHZFc0RIOVBTUkZFNDF2MHhHY1JQLW9GS3RpUXVvUEM2LW8zNHJwajJPTnJkVzk1ZFQxS2FJWklWWUNJaW1mV0M1YU5qQ3g2dzYyTWRTYTFxVWZOUmtiZFNleDVpVUY0TGVSRWliRWFpSFJpNERTMWxYVGE4Y01Fd0lKcTBIRnFlMmRLRWJQYi1jZzdGNVRPQk9qN1ZSUVRpQ2xKZDgtb2ZHZk5LbmljeThXeTA?oc=5)
 
@@ -436,14 +444,6 @@ Source: [The National Scot](https://news.google.com/rss/articles/CBMilwFBVV95cUx
 2026-12-07
 
 Source: [Greenock Telegraph](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcENOS19LQkt4TEtRR1JjWXVTeXEtWjVaOGlzcl9Nemp4TDl4Q09mdE9tOHVJSHNBcGtVWEpMemxpYTM0TDB1dWR3TmdQZlFTNUpMS1lUd05ZRHllUW1yWTZWbzEycjF4aXphdUdUWXFtSy1LSXFNcXVOY1kxaHRQMWplVG95Tm0tNkwyLWY3cWc0YmsyZ09pcXpGY3JaUzZM?oc=5)
-
----
-
-### [Red Bank officer suffers brain bleed after charity boxing match: Family seeks help](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc1o2MllZcDdaazBHakMwaS0yMlg4eHNBOFl0TU5PQzQ1VDlHdXBoTVhPb0FYbW50OWxTZFZ3ZzVDYk5MSVd3UzFmZS14YmNxOU5EQURnY1pNSk53QkthVGktTFVWdkMzSEhOVjZ3ZDZ0SWVUTm5Zdk1RNGh5RXozV1FfNHRGdXVEOEdNQWlWNDRZMVcyX2JIcU81UHoxX3JTTEJKNFVFa2hRTEJmb19OVi1XTTBrTFNUbzZrbjVlZ3I2RWV0MVZ1S3FvVXNfNVBoMWc?oc=5)
-
-2026-12-04
-
-Source: [WTVC](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc1o2MllZcDdaazBHakMwaS0yMlg4eHNBOFl0TU5PQzQ1VDlHdXBoTVhPb0FYbW50OWxTZFZ3ZzVDYk5MSVd3UzFmZS14YmNxOU5EQURnY1pNSk53QkthVGktTFVWdkMzSEhOVjZ3ZDZ0SWVUTm5Zdk1RNGh5RXozV1FfNHRGdXVEOEdNQWlWNDRZMVcyX2JIcU81UHoxX3JTTEJKNFVFa2hRTEJmb19OVi1XTTBrTFNUbzZrbjVlZ3I2RWV0MVZ1S3FvVXNfNVBoMWc?oc=5)
 
 ---
 

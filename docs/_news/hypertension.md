@@ -3,9 +3,9 @@ layout: default
 title: "high blood pressure (hypertension) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about high blood pressure (hypertension). 48 articles, 6 related drugs."
+description: "Health news about high blood pressure (hypertension). 46 articles, 6 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # high blood pressure (hypertension) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about high blood pressure (hypertension)?">
-<strong>high blood pressure (hypertension)</strong> currently has <strong>48 news articles</strong> and 6 related drugs.
+<strong>high blood pressure (hypertension)</strong> currently has <strong>46 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page brings together the latest health news about “high blood pressure”
 </ul>
 </div>
 
-## Related News (48)
+## Related News (46)
 
 ### [Pulmonary hypertension: Why it can be hard to diagnose - WHP Harrisburg](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdndaOVJtbVZDSThCTFFMc0hPenQtY2RXUjBkU0RKam8xOHZZN29aVlNHQ1RXTGRLQk05ZVhraUJDV0VIaV9PbkVIRXFfYVlGQmZhNzJhVXBzY3k0V0IxWjRNYkd2NEJHZlVEMU9KVnN2dUNnWlJrc3NEQ0tTbGNkekpZM1V1SUVESW9JX09DUkhfcFNDZ0xsVFJrazFOejhBTlZNMg?oc=5)
 
@@ -401,22 +401,6 @@ Source: [Infosalus](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcUxUeEQ
 2026-12-02
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGlxbnExQ1lNTjJJV3I4TUZ0bFFEZ0toYXhESW5ENTZjSXcyeThySFZOSHhDc2R1OHFQRXh2SFFaVHJMMl9NZmRWblRJSmxkWUh6YThaU2VwdDdDQ1JYUzRNVVY0Qk1FVjFJenltYVVBYlp4aXA0bjA4X1pRM3ZRdnRMbjBJblhzLVRwQWdEOUtZMS03MHJyVzJZdFk?oc=5)
-
----
-
-### [Preeclampsia e hipertensión gestacional: el riesgo para el corazón que puede aparecer años después del parto](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNenZyWVlHSUc1V3JSUUtHTml0Ym1sWjFDR2kxclNGdDZQOWsxNDJyM0NMZ3RyLW1iMmwyTmdQQjRNUVRMUGw3R1FMRDFOY05jMUljel9zbTlSY1A4SlZ5eU54dXpuekIxeXViMFZCbGJIeVR6NEU5dWVqOFFPRkN0YmxlUFJ5YnlSSEM1SWlqRmlFcFo1ZFNrTlk5bWdlRmxCME5RSG9Fbkt3M0NEclVEYVo2NUJvUW1UcWFWNnFrVHhSLUJRNEJFRllHeTgzd1Z6V3locFNhUVdJRllINlNj?oc=5)
-
-2026-12-02
-
-Source: [Infosalus](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNenZyWVlHSUc1V3JSUUtHTml0Ym1sWjFDR2kxclNGdDZQOWsxNDJyM0NMZ3RyLW1iMmwyTmdQQjRNUVRMUGw3R1FMRDFOY05jMUljel9zbTlSY1A4SlZ5eU54dXpuekIxeXViMFZCbGJIeVR6NEU5dWVqOFFPRkN0YmxlUFJ5YnlSSEM1SWlqRmlFcFo1ZFNrTlk5bWdlRmxCME5RSG9Fbkt3M0NEclVEYVo2NUJvUW1UcWFWNnFrVHhSLUJRNEJFRllHeTgzd1Z6V3locFNhUVdJRllINlNj?oc=5)
-
----
-
-### [Pre-eclampsia in pregnancy doubles risk of later-life heart attack – study - The Guardian](https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlRVcmd6aTUtd2RhMlBCOU5OenRQYnZfM1B4ZThVWks0MjRGd2RTSGl1SzRxdGxDeGw4Q3BFZlpZQXE2Q05FUU1HWUlaTXRWS09QbFFIY3dpWUstb2tiSmVlcnFqUV9tZEdpQ1g0ZWtQVU9kTXZkdlJSYWUxWlhxb3d3X01sSUthRlZST3VRZGZJV1diQnVRQTM3cTRfOFlKTU9YbkRrVklQdDNfZUJrclg2aw?oc=5)
-
-2026-12-02
-
-Source: [The Guardian](https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlRVcmd6aTUtd2RhMlBCOU5OenRQYnZfM1B4ZThVWks0MjRGd2RTSGl1SzRxdGxDeGw4Q3BFZlpZQXE2Q05FUU1HWUlaTXRWS09QbFFIY3dpWUstb2tiSmVlcnFqUV9tZEdpQ1g0ZWtQVU9kTXZkdlJSYWUxWlhxb3d3X01sSUthRlZST3VRZGZJV1diQnVRQTM3cTRfOFlKTU9YbkRrVklQdDNfZUJrclg2aw?oc=5)
 
 ---
 

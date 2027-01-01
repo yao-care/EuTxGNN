@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Amlodipine News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Recombinant activated factor VII associated with less hematoma expansion after intracerebral hemorrhage, particularly among patients taking antiplatelets - 2 Minute Medicine](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQaEh1TVpJRjVKM2ZOYkxTYzhGbV9HTlE0ZXRRYmg5QndwUml3Y1BiSGtZT2l2TUFHc3FCNzJpN0RLempkN2pWOWw5Z05lVHN6VmtCTTBTRVc1NzJaRllVTUxYTHZhcHVQM3BNMy1HVUttb3ExVnlIejBnUDVfYm5kOURwSllWZ2d6cGpianl2a3lXM2R6TDZfb21wclA4UkZFSWRMdEZuczNhU1NmRWFBNVBybEhHZGtWRWt0VHJOaENPeEQyTHJlRElZaDN4aTY1OGFnZVY0WFhuVkp4ZDZPN1kzNWVHczRtR0dDdVB5bDVGQ2NlOHdTREpGcGRZOHhzblZ5eVNYemYwWXRrTFYyYy1OZ3RpMW5pUjJjN1RkN20tUlV2WEhEUENGWm1qaWpEdmZ1UkVQY2JLc2hCY3JJZ3dn?oc=5)
+
+2026-12-31 <span class="news-indication-tag">intracerebral hemorrhage</span>
+
+<span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQaEh1TVpJRjVKM2ZOYkxTYzhGbV9HTlE0ZXRRYmg5QndwUml3Y1BiSGtZT2l2TUFHc3FCNzJpN0RLempkN2pWOWw5Z05lVHN6VmtCTTBTRVc1NzJaRllVTUxYTHZhcHVQM3BNMy1HVUttb3ExVnlIejBnUDVfYm5kOURwSllWZ2d6cGpianl2a3lXM2R6TDZfb21wclA4UkZFSWRMdEZuczNhU1NmRWFBNVBybEhHZGtWRWt0VHJOaENPeEQyTHJlRElZaDN4aTY1OGFnZVY0WFhuVkp4ZDZPN1kzNWVHczRtR0dDdVB5bDVGQ2NlOHdTREpGcGRZOHhzblZ5eVNYemYwWXRrTFYyYy1OZ3RpMW5pUjJjN1RkN20tUlV2WEhEUENGWm1qaWpEdmZ1UkVQY2JLc2hCY3JJZ3dn?oc=5)
+
+---
 
 ### [Pulmonary hypertension: Why it can be hard to diagnose - WHP Harrisburg](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdndaOVJtbVZDSThCTFFMc0hPenQtY2RXUjBkU0RKam8xOHZZN29aVlNHQ1RXTGRLQk05ZVhraUJDV0VIaV9PbkVIRXFfYVlGQmZhNzJhVXBzY3k0V0IxWjRNYkd2NEJHZlVEMU9KVnN2dUNnWlJrc3NEQ0tTbGNkekpZM1V1SUVESW9JX09DUkhfcFNDZ0xsVFJrazFOejhBTlZNMg?oc=5)
 
@@ -530,16 +540,6 @@ Source: [The Sporting Base](https://news.google.com/rss/articles/CBMieEFVX3lxTE9
 <span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMisgFBVV95cUxQQm1SNHJvNWhuRFk0RldvNDZkVEVYeEYydmJOU3RCdFhYWEQ4RmtEYnJ1VTVUU1dGT0xjd0toTjBRQjl3U044UzBBZnVUclpsY1pjNWkwTHVpWWNrdU1RM3Bac05hOFVRamdJUDhITU5fRnpfalg2WEVoUllneUFKWHV3WFRnaE5yU0NRZEU2a2s3bzk0OEViS3pBQVl0YzlrR012MVp5WFRTX1cydWZ5N3RR?oc=5)
-
----
-
-### [Man charged with assault in Crawford County after victim suffers brain bleed, broken jaw](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa3dqUGRXam0xN2pQRTZENHFjNXVpdFJnd0dlLTNWNXpmVnZxcktESXV3U21SZ0ZVM2xCRDhNT19MUFhRLTg3TjhOREZDOE5aSGh3LWVUUF9ZdHRCS2I3Ty1lbFNGRWhldUIzMHFCNFBCdWRHYlVhLUJ6ejdKWVBRWl9Nel9uSy01c1k4Mkc5VTZJRjA0cW9kVVdqd2FWNElLOU5OMURDcW4tY3ZWb2c3aEpubXdYdkpD?oc=5)
-
-2026-12-15 <span class="news-indication-tag">brain bleed</span>
-
-<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [KRCG](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa3dqUGRXam0xN2pQRTZENHFjNXVpdFJnd0dlLTNWNXpmVnZxcktESXV3U21SZ0ZVM2xCRDhNT19MUFhRLTg3TjhOREZDOE5aSGh3LWVUUF9ZdHRCS2I3Ty1lbFNGRWhldUIzMHFCNFBCdWRHYlVhLUJ6ejdKWVBRWl9Nel9uSy01c1k4Mkc5VTZJRjA0cW9kVVdqd2FWNElLOU5OMURDcW4tY3ZWb2c3aEpubXdYdkpD?oc=5)
 
 ---
 

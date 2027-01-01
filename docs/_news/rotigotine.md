@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Rotigotine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Eating a colourful diet may help ADHD, say scientists - The Telegraph](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTVgxUG95Y2N0Q2JNUEgzdHo2cFBuQVhQcDBZVnZZaEd0X1BpYnlyTzFRRXhfeXdtWmZ6ZmNzd3g0MFZpZjRmWnQ0QS1NVDJ5eU90Q1cyYVBLOUdqV2tNdlBHRzFGSVRCNHZPM2s0NGdOcUdQa1JobWd2aVItSjFLOFRKMU16emtFbDZRX2ZHWEpFMEV1Y1BUYnhhUVZFVXVBTzNZ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTVgxUG95Y2N0Q2JNUEgzdHo2cFBuQVhQcDBZVnZZaEd0X1BpYnlyTzFRRXhfeXdtWmZ6ZmNzd3g0MFZpZjRmWnQ0QS1NVDJ5eU90Q1cyYVBLOUdqV2tNdlBHRzFGSVRCNHZPM2s0NGdOcUdQa1JobWd2aVItSjFLOFRKMU16emtFbDZRX2ZHWEpFMEV1Y1BUYnhhUVZFVXVBTzNZ?oc=5)
+
+---
 
 ### [Jewel Mary confirms she has been diagnosed with ADHD](https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3FzenFZOUYwV1pRbXo5bHczVUZ1MmV2N0tlV0hwOHZFYXhmTm5RcklFSEtFSndidVpPc3hUTGdyclNIZ2Z4TVZsSUNtUXpkdkJKRlhEZDlpWnZjdnc0aTZsbFdwYlFHNUpMUFE2dkRXdGkwbS1fNHJLUHVSTHpjZDFyNjlzMDdORkl4Tzd0b29rSXh3N19uSjJUeWVKNWdCX3d1UzJzQTdqQzQ0ZkRn?oc=5)
 
@@ -531,16 +541,6 @@ Source: [The Telegraph](https://news.google.com/rss/articles/CBMipAFBVV95cUxQbWF
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [PsyPost](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVW4tUU5VaGVFU2xZa0xwMWFOUEJYZFBpTDJiNlJGbFZQTkRXREdXT2tBWDhBZTQ2QnNpaTdfSTlTSU5jaFltT2JuaUt2bm5pZ3RTYTRwb09ja1B0VmVKbEhqdy1vWVVlV1FNcWlFcE9lY054RTM5d0JlV0JsczBKM2lNaFQ3SWxNYjZ5VVJzYnRIOUtodWZmTw?oc=5)
-
----
-
-### [Os Mutantes Co-Founder Sérgio Dias Retires From Music Following Atypical Parkinsonism Diagnosis - Rolling Stone](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWwwZGluNWRhWmFUTXQycHlIbV9hcnkxYjFCdFdNRF9JMUtvcnRLVk5TSEVNeXgyUWdUZU14SEJtcVhON2hRcE1kRi0yYnpTaWZwWDEtTkwtMVRlOEpLdEcyMjRmV1RtdU9HLWlrcXMwckMzNlBMRTFjc1NQT3RFWllTTzVGZjRWanhTd05ySFlLWHhtQ3VFb085MlNOUnhGRlJmSmtRaFp3MUVWcXloUEhPY1o?oc=5)
-
-2026-12-21 <span class="news-indication-tag">parkinsonism</span>
-
-<span class="news-basis">Link: “parkinsonism” → original (approved) indication</span>
-
-Source: [Rolling Stone](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWwwZGluNWRhWmFUTXQycHlIbV9hcnkxYjFCdFdNRF9JMUtvcnRLVk5TSEVNeXgyUWdUZU14SEJtcVhON2hRcE1kRi0yYnpTaWZwWDEtTkwtMVRlOEpLdEcyMjRmV1RtdU9HLWlrcXMwckMzNlBMRTFjc1NQT3RFWllTTzVGZjRWanhTd05ySFlLWHhtQ3VFb085MlNOUnhGRlJmSmtRaFp3MUVWcXloUEhPY1o?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about esclerosis múltiple (multiple sclerosis). 50 articles, 2 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # esclerosis múltiple (multiple sclerosis) News
@@ -31,6 +31,14 @@ This page brings together the latest health news about “esclerosis múltiple�
 </div>
 
 ## Related News (50)
+
+### [Yale Researchers Link Epstein-Barr Virus to Root Cause of Multiple Sclerosis](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ3VFaVhWTkRqOHhNLWxPQUN6SU1jRlVXRU50dGx3NDNCZWZiTjZHVzVxZTcxNmxaUXRzZGRxZTB3bnpkalNKTHNEeDV3S1BSS1N3R1VPQ3RfcW9VVmlPbUE3MFJKaUowWXdNSWxFVl9ULTYxWTRfdXpfeE12VFNDQm1KVklZQzRjZzNkNGZlWjduR29qaGtadkROcWgydjlHcFp0WW96bTkxVnAzRHg5bVc3MHlYN0s20gG-AUFVX3lxTE1UVVczdmxJZzZlemFZbjViQUF1cFY0dG9Fd0hVWGxVNXl1cFNTZ3hKNjNOcDN0MDF2UGpIdUlubnVlakR5NFFqRW05WjQ0dDRsaVQzdGxjamxsU1NxSjRlU1BOcTBzQnRORlNpaWNsVXdkODkyNDA1b21qd0RlZVBSbWtNMFNOVnhaa0pucmNnMHN5RWZFUFhxUEJVYTVpN0htSHFlZ01RU1p5X0pKamlXWVJtS2pORlJwLXpfOUE?oc=5)
+
+2026-12-31
+
+Source: [Inkorr](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ3VFaVhWTkRqOHhNLWxPQUN6SU1jRlVXRU50dGx3NDNCZWZiTjZHVzVxZTcxNmxaUXRzZGRxZTB3bnpkalNKTHNEeDV3S1BSS1N3R1VPQ3RfcW9VVmlPbUE3MFJKaUowWXdNSWxFVl9ULTYxWTRfdXpfeE12VFNDQm1KVklZQzRjZzNkNGZlWjduR29qaGtadkROcWgydjlHcFp0WW96bTkxVnAzRHg5bVc3MHlYN0s20gG-AUFVX3lxTE1UVVczdmxJZzZlemFZbjViQUF1cFY0dG9Fd0hVWGxVNXl1cFNTZ3hKNjNOcDN0MDF2UGpIdUlubnVlakR5NFFqRW05WjQ0dDRsaVQzdGxjamxsU1NxSjRlU1BOcTBzQnRORlNpaWNsVXdkODkyNDA1b21qd0RlZVBSbWtNMFNOVnhaa0pucmNnMHN5RWZFUFhxUEJVYTVpN0htSHFlZ01RU1p5X0pKamlXWVJtS2pORlJwLXpfOUE?oc=5)
+
+---
 
 ### [La Princesa impulsa un programa para pacientes con esclerosis múltiple: salud cerebral, hábitos saludables y más participación](https://news.google.com/rss/articles/CBMigwJBVV95cUxONGp4MjZzNU9nUDBCQW5UU3lweW9IekdSUEx6ek1FdEYxa1NRbmU5NjZ5blVmNDlsRmFQSENyWE9SaTFONl81Rl9Dc1pQMEUtb1BrVzFia0pqaURvU1FMb2JrZTBwTTBKaVBibEh4STdPNWo3SHVhSE5qVFpwUlM2QlhxVmZGVnlxQS0wUFQyRktBWGxyMjBGRm9hUmV1U2xfQmxfUlZMN080Qk4yaV9nd3p2aTFyOVo1Uk9KaDNocnFnN3JBa0trcThZM0FYcWxBTS1QcmJYMXljMUlrVUNRY3JEcGxGd2VtckJGQTFEMU9SUGI3OGRnVEJGczIzbWNpdWR3?oc=5)
 
@@ -421,14 +429,6 @@ Source: [France 3 Régions](https://news.google.com/rss/articles/CBMitgJBVV95cUx
 2026-12-06
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZHJ6M3RpUWw4b3dKMEVBa3hzaTh5WFRDamwtRnVlN1VQeWVzd2ZVeTkwRVN0U0M3N2hIRDNCQ25DVGg3ZHptTlBNNndrMWU3eldURmZHZlhxRzZ5SUxtNDNaOHIyWjdhS3E3c3Bia1piLS1HNHZtUjZrc3BuQlpWOWFzZi01SGJZSFdrTmdKVkkyU1NCOU9DdEdpaVZCMTk5ZjhaalVUQQ?oc=5)
-
----
-
-### [Multiple Sclerosis and Secondary Psychosis: Case Report and Literature Review - Cambridge University Press & Assessment](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMk5XaTk2M3U2TzFuQlB0dktEanFkWXU0Tk9EV2hSY0JFRUNBbFdaeDdfUXhySFlmT25nSWhDQml4eTZiZk93c0N2LTBIcFhFVjVYVUJ5ZjZLMjNaeFpzNzNQSUF2dEVNay01dTJmVng1a3owUmdPUGRjYndXRWw3MXZDOTg0UHVybmdIT0tJeXkxWmdST0FqQ2pTMF92THM0cElCckVET1o2dWwtQ1lpekxEbnBudGwzam9MT2ljZWtRLWtqbXprNHA2bDJMajFHa3FPbEtZVnlJYmdIMVZxX1QtTER1VzRidnE3dWJxR2szbGVhTUpMQ2dtODdyaUk?oc=5)
-
-2026-12-06
-
-Source: [Cambridge University Press & Assessment](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMk5XaTk2M3U2TzFuQlB0dktEanFkWXU0Tk9EV2hSY0JFRUNBbFdaeDdfUXhySFlmT25nSWhDQml4eTZiZk93c0N2LTBIcFhFVjVYVUJ5ZjZLMjNaeFpzNzNQSUF2dEVNay01dTJmVng1a3owUmdPUGRjYndXRWw3MXZDOTg0UHVybmdIT0tJeXkxWmdST0FqQ2pTMF92THM0cElCckVET1o2dWwtQ1lpekxEbnBudGwzam9MT2ljZWtRLWtqbXprNHA2bDJMajFHa3FPbEtZVnlJYmdIMVZxX1QtTER1VzRidnE3dWJxR2szbGVhTUpMQ2dtODdyaUk?oc=5)
 
 ---
 

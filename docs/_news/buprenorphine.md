@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Buprenorphine. 6 predicted indications."
 permalink: /news/buprenorphine/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Buprenorphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Buprenorphine?">
-<strong>Buprenorphine</strong> currently has <strong>13 news articles</strong>, with 6 predicted indications.
+<strong>Buprenorphine</strong> currently has <strong>12 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Buprenorphine with the lates
 <p><a href="{{ '/drugs/buprenorphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (12)
 
 ### [A Review Tracks Seven Decades of Tardive Movement Disorder Research](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ3hTNjk1RVZpM1FxSFEtb0Iwa1o0ZTFWcTdYVWFCRkQ1V2VUU0x1bUhBaDJHbjJJOUE5UkZrc3BPb3dhbzVyVW80aDh2Y0lQUThlazJnZUpVWkctcmF6QlY4elN6VF9UUGdoa0V3ck1Zazk1Rnp5WWJYWEdBN253X3hDekF4Nk0tamZqSG9MUU4tOGVTd1pN?oc=5)
 
@@ -157,16 +157,6 @@ Source: [Porphyria News](https://news.google.com/rss/articles/CBMilwFBVV95cUxQYU
 <span class="news-basis">Link: “movement disorders” → predicted indication “extrapyramidal and movement disease” (L5)</span>
 
 Source: [UCL | University College London](https://news.google.com/rss/articles/CBMiywFBVV95cUxNTF9DS1BXTy10NzhKakk5MUJCdWEwM2VvM0VyMDV3dlJGckNoekVBZXEtN2hOc01OcDU1OTNXMlVqRTZLYkNWbGlwcWxLa01leWhzcmlCd29yclcwZDRMNVpLNnVtN0djdWxrRGQ1Qm9TdmdpZlpMX2NCVUI2OWtNdmNBNEVZTnk5NWZFbDVjWHdkdFUweWtnTmdGZjRwNWdIb19qVkZkOUF3N05BYWVRUXdKM1NOb0VLdXFxcG9raFJ5NkFKU1Y2QTFtUQ?oc=5)
-
----
-
-### [AIMS Tardive Dyskinesia Screening Increased by Pharmacists - Specialty Pharmacy Continuum](https://news.google.com/rss/articles/CBMizwFBVV95cUxPQjFsTVJQNTlXVGNkakVNa0MyVHRKZHo0Q0lWUHVKZmVOUVc5X09TR2ZTSkdZQmFTMzhSRng3TWUzakZIbUZwOVV1S2djaVh4S3JvbEY2d0Z2VHRVUG5vT0NRdUUxUkVwWDVOOGYzV1BiUFBoM0FZU0VobWx1T0tYbjItdVd2ZzNyaEZZaWRUWXU5bGJsT01uc1ozQlZEeDRzbmJwV0ZNLUJIYTVWVnIyWkJKMkhWem9EUFJQZkE5MkRYVlM4bDZlUzkzb2thSVE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">tardive dyskinesia</span>
-
-<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
-
-Source: [Specialty Pharmacy Continuum](https://news.google.com/rss/articles/CBMizwFBVV95cUxPQjFsTVJQNTlXVGNkakVNa0MyVHRKZHo0Q0lWUHVKZmVOUVc5X09TR2ZTSkdZQmFTMzhSRng3TWUzakZIbUZwOVV1S2djaVh4S3JvbEY2d0Z2VHRVUG5vT0NRdUUxUkVwWDVOOGYzV1BiUFBoM0FZU0VobWx1T0tYbjItdVd2ZzNyaEZZaWRUWXU5bGJsT01uc1ozQlZEeDRzbmJwV0ZNLUJIYTVWVnIyWkJKMkhWem9EUFJQZkE5MkRYVlM4bDZlUzkzb2thSVE?oc=5)
 
 ---
 

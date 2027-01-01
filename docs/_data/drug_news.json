@@ -89,12 +89,12 @@
     {
       "url": "/news/aliskiren/",
       "title": "Aliskiren News",
-      "count": 48
+      "count": 46
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 48
+      "count": 46
     }
   ],
   "/drugs/alpelisib/": [
@@ -157,7 +157,7 @@
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 48
+      "count": 46
     },
     {
       "url": "/news/mri-defined-brain-infarct/",
@@ -427,12 +427,12 @@
     {
       "url": "/news/bezlotoxumab/",
       "title": "Bezlotoxumab News",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/tubal-pregnancy/",
       "title": "ectopic pregnancy (tubal pregnancy) News",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/abdominal-ectopic-pregnancy/",
@@ -466,7 +466,7 @@
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 48
+      "count": 46
     },
     {
       "url": "/news/gout/",
@@ -500,7 +500,7 @@
     {
       "url": "/news/eye-disease/",
       "title": "eye condition (eye disease) News",
-      "count": 30
+      "count": 29
     },
     {
       "url": "/news/vitamin-deficiency-disorder/",
@@ -561,7 +561,7 @@
     {
       "url": "/news/buprenorphine/",
       "title": "Buprenorphine News",
-      "count": 13
+      "count": 12
     },
     {
       "url": "/news/extrapyramidal-and-movement-disease/",
@@ -576,7 +576,7 @@
     {
       "url": "/news/lingual-facial-buccal-dyskinesia/",
       "title": "tardive dyskinesia (lingual-facial-buccal dyskinesia) News",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/busulfan/": [
@@ -832,12 +832,12 @@
     {
       "url": "/news/cilastatin/",
       "title": "Cilastatin News",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/sinusitis/",
       "title": "sinus infection (sinusitis) News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/staphylococcus-aureus-infection/",
@@ -932,12 +932,12 @@
     {
       "url": "/news/brain-aneurysm/",
       "title": "cerebral aneurysm (brain aneurysm) News",
-      "count": 36
+      "count": 35
     },
     {
       "url": "/news/eye-disease/",
       "title": "eye condition (eye disease) News",
-      "count": 30
+      "count": 29
     },
     {
       "url": "/news/dry-eye-syndrome/",
@@ -971,12 +971,12 @@
     {
       "url": "/news/dalbavancin/",
       "title": "Dalbavancin News",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/infectious-mononucleosis/",
-      "title": "glandular fever (infectious mononucleosis) News",
-      "count": 42
+      "title": "mononucleosis (infectious mononucleosis) News",
+      "count": 43
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
@@ -1483,12 +1483,12 @@
     {
       "url": "/news/eribulin/",
       "title": "Eribulin News",
-      "count": 34
+      "count": 31
     },
     {
       "url": "/news/pleural-mesothelioma/",
       "title": "mesothelioma (pleural mesothelioma) News",
-      "count": 34
+      "count": 31
     },
     {
       "url": "/news/malignant-peritoneal-mesothelioma/",
@@ -1786,13 +1786,6 @@
       "count": 3
     }
   ],
-  "/drugs/glucagon/": [
-    {
-      "url": "/news/glucagon/",
-      "title": "Glucagon News",
-      "count": 1
-    }
-  ],
   "/drugs/glucarpidase/": [
     {
       "url": "/news/glucarpidase/",
@@ -2033,19 +2026,19 @@
     {
       "url": "/news/imiglucerase/",
       "title": "Imiglucerase News",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/cholesteryl-ester-storage-disease/",
       "title": "lysosomal acid lipase deficiency (cholesteryl ester storage disease) News",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/imipenem/": [
     {
       "url": "/news/imipenem/",
       "title": "Imipenem News",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/typhoid-fever/",
@@ -2055,7 +2048,7 @@
     {
       "url": "/news/sinusitis/",
       "title": "sinus infection (sinusitis) News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
@@ -2162,12 +2155,12 @@
     {
       "url": "/news/irbesartan/",
       "title": "Irbesartan News",
-      "count": 48
+      "count": 46
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 48
+      "count": 46
     }
   ],
   "/drugs/ketorolac/": [
@@ -2230,12 +2223,12 @@
     {
       "url": "/news/lanadelumab/",
       "title": "Lanadelumab News",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/pancreatitis/",
       "title": "pancreatitis News",
-      "count": 13
+      "count": 12
     },
     {
       "url": "/news/immune-mediated-necrotizing-myopathy/",
@@ -2252,12 +2245,12 @@
     {
       "url": "/news/laronidase/",
       "title": "Laronidase News",
-      "count": 28
+      "count": 27
     },
     {
       "url": "/news/sanfilippo-syndrome/",
       "title": "Sanfilippo (sanfilippo syndrome) News",
-      "count": 28
+      "count": 27
     }
   ],
   "/drugs/latanoprost/": [
@@ -2685,16 +2678,16 @@
     {
       "url": "/news/miglustat/",
       "title": "Miglustat News",
-      "count": 5
-    },
-    {
-      "url": "/news/cholesteryl-ester-storage-disease/",
-      "title": "lysosomal acid lipase deficiency (cholesteryl ester storage disease) News",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/metachromatic-leukodystrophy/",
       "title": "metachromatic leukodystrophy News",
+      "count": 1
+    },
+    {
+      "url": "/news/cholesteryl-ester-storage-disease/",
+      "title": "lysosomal acid lipase deficiency (cholesteryl ester storage disease) News",
       "count": 1
     },
     {
@@ -2742,6 +2735,13 @@
       "count": 1
     }
   ],
+  "/drugs/naltrexone/": [
+    {
+      "url": "/news/naltrexone/",
+      "title": "Naltrexone News",
+      "count": 1
+    }
+  ],
   "/drugs/natalizumab/": [
     {
       "url": "/news/natalizumab/",
@@ -2775,12 +2775,12 @@
     {
       "url": "/news/nepafenac/",
       "title": "Nepafenac News",
-      "count": 30
+      "count": 29
     },
     {
       "url": "/news/eye-disease/",
       "title": "eye condition (eye disease) News",
-      "count": 30
+      "count": 29
     }
   ],
   "/drugs/nilotinib/": [
@@ -3091,12 +3091,12 @@
     {
       "url": "/news/pemetrexed/",
       "title": "Pemetrexed News",
-      "count": 34
+      "count": 31
     },
     {
       "url": "/news/pleural-mesothelioma/",
       "title": "mesothelioma (pleural mesothelioma) News",
-      "count": 34
+      "count": 31
     },
     {
       "url": "/news/pericardium-cancer/",
@@ -3476,18 +3476,6 @@
       "count": 2
     }
   ],
-  "/drugs/reteplase/": [
-    {
-      "url": "/news/reteplase/",
-      "title": "Reteplase News",
-      "count": 1
-    },
-    {
-      "url": "/news/coronary-stenosis/",
-      "title": "coronary stenosis News",
-      "count": 1
-    }
-  ],
   "/drugs/ribociclib/": [
     {
       "url": "/news/ribociclib/",
@@ -3623,7 +3611,7 @@
     {
       "url": "/news/parkinson-disease/",
       "title": "maladie de Parkinson (parkinson disease) News",
-      "count": 29
+      "count": 28
     },
     {
       "url": "/news/schizophrenia/",
@@ -3938,7 +3926,7 @@
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 48
+      "count": 46
     },
     {
       "url": "/news/prinzmetal-angina/",
@@ -3973,18 +3961,6 @@
       "url": "/news/liposarcoma/",
       "title": "liposarcoma News",
       "count": 3
-    }
-  ],
-  "/drugs/tenecteplase/": [
-    {
-      "url": "/news/tenecteplase/",
-      "title": "Tenecteplase News",
-      "count": 1
-    },
-    {
-      "url": "/news/coronary-stenosis/",
-      "title": "coronary stenosis News",
-      "count": 1
     }
   ],
   "/drugs/teprotumumab/": [
@@ -4498,12 +4474,12 @@
     {
       "url": "/news/obesity-disorder/",
       "title": "obesity (obesity disorder) News",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/preeclampsia/",
       "title": "pre-eclampsia (preeclampsia) News",
-      "count": 18
+      "count": 16
     },
     {
       "url": "/news/migraine-disorder/",

@@ -3,9 +3,9 @@ layout: default
 title: "Sanfilippo (sanfilippo syndrome) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about Sanfilippo (sanfilippo syndrome). 28 articles, 2 related drugs."
+description: "Health news about Sanfilippo (sanfilippo syndrome). 27 articles, 2 related drugs."
 permalink: /news/sanfilippo-syndrome/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # Sanfilippo (sanfilippo syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Sanfilippo (sanfilippo syndrome)?">
-<strong>Sanfilippo (sanfilippo syndrome)</strong> currently has <strong>28 news articles</strong> and 2 related drugs.
+<strong>Sanfilippo (sanfilippo syndrome)</strong> currently has <strong>27 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “Sanfilippo” and list
 </ul>
 </div>
 
-## Related News (28)
+## Related News (27)
 
 ### [Scott Sanfilippo records U.S. war ship from MS Volendam cruise ship near Cuba - WPLG Local 10](https://news.google.com/rss/articles/CBMivwFBVV95cUxOekpJYnJCWHpKNUhseUdFV2tHSGtLRncwVm9LREdZRG9ackRlXzIzZmlZb3l4aTZtNlRUZ3dVUUs0Q25TQkZLSXdULVRyTEROdFRTUjlBWmpTSEJWdW1NUjJvcjJTWHFrLVhZQUFwVlhSemxCOU1PSVBpZ3Y1ZmFpRGhTVFBodC10RTFJVzUwajgyV1hhTUNkWFY2SWd0NkxCdFNkLWlDcFdFWjZNeHhaT2RTRGlFRzJlM0t5TmhQZw?oc=5)
 
@@ -245,14 +245,6 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUJhdE
 2026-12-02
 
 Source: [Daily Mail](https://news.google.com/rss/articles/CBMioAFBVV95cUxQaHo0NGV4R19KSGpjeUNhSUN1czlWYTFXZ1J4dnZnaFFBOFpzMzVEazVuOTdaNFdtbEV3bEpGaVFBRHI1ZVdqS1hRRi1KdVRtejdyTWVqYkNaTU93aWRiWFU0dnJSdnBUNVI0bGZ1VHFuZm56RnhHMnphcXJ3MUNPZnlXMzZPUkFzVExEbWxxeDdkQURGOUNRelczQ3ZVNlpK?oc=5)
-
----
-
-### [What is childhood dementia? New treatments are giving families hope - USA Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVUtubWxZQnJLODVWRzNvazlBb2laeWRVdDVFUG5yMWxZeTM3Q1hHbVZHVW53VkRIMVJ0LWRyRlRPZVdGUmRpZ3ZZNHZXck9jcjVvSTBIS1dNUGVSVHdlU0Y4anNXTFJhTWpJUnNwTnFXdlQ1bTIyd1h3YjNCTE9PTWpnU21HYlZuNkpWNHptSm92Mnd5a0RjVWdfLS1tWGRqMEp2Q0NCS3Z0a3NCYXQxYWItdm9URmRiYjU4R25YMXo?oc=5)
-
-2026-12-01
-
-Source: [USA Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVUtubWxZQnJLODVWRzNvazlBb2laeWRVdDVFUG5yMWxZeTM3Q1hHbVZHVW53VkRIMVJ0LWRyRlRPZVdGUmRpZ3ZZNHZXck9jcjVvSTBIS1dNUGVSVHdlU0Y4anNXTFJhTWpJUnNwTnFXdlQ1bTIyd1h3YjNCTE9PTWpnU21HYlZuNkpWNHptSm92Mnd5a0RjVWdfLS1tWGRqMEp2Q0NCS3Z0a3NCYXQxYWItdm9URmRiYjU4R25YMXo?oc=5)
 
 ---
 

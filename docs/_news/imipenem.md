@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Imipenem. 9 predicted indications."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Imipenem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Imipenem?">
-<strong>Imipenem</strong> currently has <strong>33 news articles</strong>, with 9 predicted indications.
+<strong>Imipenem</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Imipenem with the latest hea
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
 
 ### [Asa Tribe reveals terrifying eye surgery scare after sinus infection during South Africa tour - Sports Tiger](https://news.google.com/rss/articles/CBMiygFBVV95cUxPUFRHWUpRLWJOOXdUZnYwUl9wQy16ZGtZVEFWd1AtZkhSdFdvd2VlU0ZNT05HQWZVaklvMFp3dUxUb2UzZjFmdlpfdnplZDBuUjIyakswZkJ2bWdVV1AzQzhHY0hVSzJ5Ql9jRU1qRUlINXlnZ1VzZmxaRkV1OE5hQWZwdDZJR3AtRnRqRHFDZnBmeGh1bWlWVnB1cTJQN1dvLVFoSHpKOEEyRTlWWTlXdjRLU0dkNGJISE9CNy1YUXFtU2VyOEV2eVBR?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Imipenem with the latest hea
 <span class="news-basis">Link: “sinus infection” → predicted indication “sinusitis” (L5)</span>
 
 Source: [Sports Tiger](https://news.google.com/rss/articles/CBMiygFBVV95cUxPUFRHWUpRLWJOOXdUZnYwUl9wQy16ZGtZVEFWd1AtZkhSdFdvd2VlU0ZNT05HQWZVaklvMFp3dUxUb2UzZjFmdlpfdnplZDBuUjIyakswZkJ2bWdVV1AzQzhHY0hVSzJ5Ql9jRU1qRUlINXlnZ1VzZmxaRkV1OE5hQWZwdDZJR3AtRnRqRHFDZnBmeGh1bWlWVnB1cTJQN1dvLVFoSHpKOEEyRTlWWTlXdjRLU0dkNGJISE9CNy1YUXFtU2VyOEV2eVBR?oc=5)
+
+---
+
+### [Orbital abscess caused by sinusitis: 14-year-old boy undergoes emergency surgery.](https://news.google.com/rss/articles/CBMilgFBVV95cUxObURfWElLV2o2Vl8zaTRuYVZXN2M3RGplZmJINDVHRXY1NjR5NDhLVFpIWTN6MEZFbi1aNHE3SjdrZFdLcmhvcC1mM2ZiWTZLcTl0RzVPaG1OS0pzMUFaYlhUZHZubU1TcUgxQWxscEYzc2FmSjhmQ1EwMkN4TWxTeU1ObGxaNWtkLVRYRW42TWhLT3F1cnc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxObURfWElLV2o2Vl8zaTRuYVZXN2M3RGplZmJINDVHRXY1NjR5NDhLVFpIWTN6MEZFbi1aNHE3SjdrZFdLcmhvcC1mM2ZiWTZLcTl0RzVPaG1OS0pzMUFaYlhUZHZubU1TcUgxQWxscEYzc2FmSjhmQ1EwMkN4TWxTeU1ObGxaNWtkLVRYRW42TWhLT3F1cnc?oc=5)
 
 ---
 

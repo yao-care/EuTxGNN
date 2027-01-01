@@ -3,9 +3,9 @@ layout: default
 title: "ectopic pregnancy (tubal pregnancy) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about ectopic pregnancy (tubal pregnancy). 9 articles, 1 related drugs."
+description: "Health news about ectopic pregnancy (tubal pregnancy). 8 articles, 1 related drugs."
 permalink: /news/tubal-pregnancy/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # ectopic pregnancy (tubal pregnancy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about ectopic pregnancy (tubal pregnancy)?">
-<strong>ectopic pregnancy (tubal pregnancy)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>ectopic pregnancy (tubal pregnancy)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “ectopic pregnancy” a
 </ul>
 </div>
 
-## Related News (9)
+## Related News (8)
 
 ### [Anti-abortion center listed on federal website accused of missing ectopic pregnancy - News From The States](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdmhiZnQzWnpXSXdJLW1rbWlQcFY0NFd2N3FxbHZTMGRIVEI0X0lxbm80eUFSQWhodGRTZEREdzU1Zlc5S3Ftd0U4emc5ZTh1UmpySHNWUUxLTm9QTDdycEtmNFJ3blh3Y3ZQejBuemdQQ1czVG4xdkNBQTNNTEVLU2VoRFNVSnBSUVVLeG5TZ3pDWV9qT1JpRVFpZVp5cUZwSndOT1hqZElGeG5DYXI5NktXcVpNZDUtSGpj?oc=5)
 
@@ -109,14 +109,6 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXlqSUdhSEc
 2026-12-02
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmw2ZE03b2taZjY4U1lRMm55N055QUR5TWlKN3lZRkxKQUxBN2hnYy03c2dDaUNwRW51YXRWbTlLRnhFb3hwZk5yMVBySjZVd3pvM0JqQUI3eFd2OVlkZ3dDbDFlV2VxUnVRMVpWWVp6ZUdIY3EtSTluVXRucWlXSTEyYWM3ejRJWGdnNFV0b1VmRmZXNzdOYm9iNXVpVGdjdEcxMnU3THI?oc=5)
-
----
-
-### [Texas doctor keeps his license after facility where he works missed near-death ectopic pregnancy - Daily Mail](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLWtEUXRtODhTbGdYNndablQ5UzZ2QmlBSG5qMmlIM0RBclZWRGx1ajQxZEhNWDRaakg0SFBzbXg0NlJLR3c5OUhHN0UtSkp4T1owUmVsbzZ5c01DUm9qTVpJRVJKLVV4MEtVM056OGttOFZOcllxSjZyWDh2ZjhGOHc1M2FpaDg1UnlDT0ZYSS1vbl9lVHdWc01OWDAxMkl2dldJb3ZPYlA3dlJLR1RuYU5OM3hEYloyWllvVERBY05jaVEzeXV3WkxFSFoyUmVX0gHWAUFVX3lxTE1Hd1A0dU5WQzh0QzR5RDJXWXhhemRUc21VcHFSSVNlNDBldWJwRU9NT2NVWHdoMDRWVExEcUJuaWU0RUk4VEkxQzhjNjE5cWN3bWF6dmFJVGlBS3FQYVB2alVwWlZoMmExTk1uQS1LMF96cHYxLTFhRU92YXJlbFFvRjJUZ1FIa3ZwQTVzMlVER3UzWjRBTUZrUTZYRXU2TXNHNWtBcnQ5M1dKNzFzTklHMmhTeHJZeElEUUJ3bzZiSGUyN2p1clIwbjVxU0FCdjk3aDBJNkE?oc=5)
-
-2026-12-01
-
-Source: [Daily Mail](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLWtEUXRtODhTbGdYNndablQ5UzZ2QmlBSG5qMmlIM0RBclZWRGx1ajQxZEhNWDRaakg0SFBzbXg0NlJLR3c5OUhHN0UtSkp4T1owUmVsbzZ5c01DUm9qTVpJRVJKLVV4MEtVM056OGttOFZOcllxSjZyWDh2ZjhGOHc1M2FpaDg1UnlDT0ZYSS1vbl9lVHdWc01OWDAxMkl2dldJb3ZPYlA3dlJLR1RuYU5OM3hEYloyWllvVERBY05jaVEzeXV3WkxFSFoyUmVX0gHWAUFVX3lxTE1Hd1A0dU5WQzh0QzR5RDJXWXhhemRUc21VcHFSSVNlNDBldWJwRU9NT2NVWHdoMDRWVExEcUJuaWU0RUk4VEkxQzhjNjE5cWN3bWF6dmFJVGlBS3FQYVB2alVwWlZoMmExTk1uQS1LMF96cHYxLTFhRU92YXJlbFFvRjJUZ1FIa3ZwQTVzMlVER3UzWjRBTUZrUTZYRXU2TXNHNWtBcnQ5M1dKNzFzTklHMmhTeHJZeElEUUJ3bzZiSGUyN2p1clIwbjVxU0FCdjk3aDBJNkE?oc=5)
 
 ---
 

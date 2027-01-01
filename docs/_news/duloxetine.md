@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Duloxetine News
@@ -141,6 +141,16 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzY
 <span class="news-basis">Link: “diabete” → original (approved) indication</span>
 
 Source: [la Repubblica](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTElTX192MXhSRlhzaWNYZ2Q1VGZsRXoybjZsUWZvNGV2LUZ6dlh2dXF2d04xd3ZyZ0g2REtod1AwYlVEejMyY3JiUnNiSWkycEtWcGlZTVl3WkRjOGRIVWt0dE90Qk9IY2pRRFBEMVRjd3ItTUlibVF1Y0s1ejdhQmdUOGhvOXp6ZU5PQjNUTGw3bktwR3RZeWFXZUhWT2JKMTAzVUVhaEVhdw?oc=5)
+
+---
+
+### [Los quesos curados pueden ser buenos para el corazón si se consumen con moderación](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT1VYTkh4dVhxMklxRlZlRjA0eEs1bEFTYmdFeEY0S0RCZlB4YXZBQnBPV1ZGRXN4TTNLLXA5RVBpVEhqbVVOZ0FFc3hONmpTb3pnbE9oRlBLLTRGcWZRbUhwbktZWjQxZFhWN2xEOGR1NE1YdXoyUHlsWGF5VTZpRThWQW9vQ0FRcWR5QVJHMkZ2alB2c0hRR0NPNHcxNktLbFlkQXZJd2N2cmVydGMtbzVfM1V6Q0xjc1N4Z3BoTnY?oc=5)
+
+2026-12-27 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [CatalunyaPress](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT1VYTkh4dVhxMklxRlZlRjA0eEs1bEFTYmdFeEY0S0RCZlB4YXZBQnBPV1ZGRXN4TTNLLXA5RVBpVEhqbVVOZ0FFc3hONmpTb3pnbE9oRlBLLTRGcWZRbUhwbktZWjQxZFhWN2xEOGR1NE1YdXoyUHlsWGF5VTZpRThWQW9vQ0FRcWR5QVJHMkZ2alB2c0hRR0NPNHcxNktLbFlkQXZJd2N2cmVydGMtbzVfM1V6Q0xjc1N4Z3BoTnY?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Quadrant](https://news.google.com/rss/articles/CBMifEFVX3lxTFAybncweFh3
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Good News Network](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQW1lVzhYYlNiSTFwRTVrV2JVV0hWc3FzQ05NWUVFMmhIWVJxYVo4VTJEYmg0MGo4M0N3YlJPUW9EQ2N3d19FTkRCamY3RDZ6STFZVFZYTkF1alRaWTJMWVJxSlp5SDZYZmZPQUNadzZFR0tnUVZRLTdRUTMzV1EzRE1aRldhNE43eUdDWEUzWQ?oc=5)
-
----
-
-### [Diabete e proteine: se stimolano l’insulina senza alzare la glicemia, conviene mangiarne di più?](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQnRmTkt4TVROYVNyYXF2SEZ4S1RnTEdZMzRzbE1NZUU3anlTeW5hdnZ1cjZEZGRzVnhRQXA4T0lpWElPRWNhaU4xUmgxalM5Q1ZMc1FtWWtNMGhOSWt1TzJaV3FXTDJWSkRwYVFwTjdteEtLV2JsM1ZGQzFMTTlSRjNRcFlWTHRoNjJiMkZqc2FUdDUwMU5LNDdjdFoyWE84bENoMGo2QmdlS0hVa0o3SWhZUGpnWVd4LTc1UWlZWk12UlpSRkYxZ19fLXVhbDV4SEc0d3pCdTZnQ2I3ZVhsMnAxV1hYaW8?oc=5)
-
-2026-12-20 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [Mondosanità](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQnRmTkt4TVROYVNyYXF2SEZ4S1RnTEdZMzRzbE1NZUU3anlTeW5hdnZ1cjZEZGRzVnhRQXA4T0lpWElPRWNhaU4xUmgxalM5Q1ZMc1FtWWtNMGhOSWt1TzJaV3FXTDJWSkRwYVFwTjdteEtLV2JsM1ZGQzFMTTlSRjNRcFlWTHRoNjJiMkZqc2FUdDUwMU5LNDdjdFoyWE84bENoMGo2QmdlS0hVa0o3SWhZUGpnWVd4LTc1UWlZWk12UlpSRkYxZ19fLXVhbDV4SEc0d3pCdTZnQ2I3ZVhsMnAxV1hYaW8?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Cyclosporine News
@@ -51,6 +51,16 @@ Source: [Atlanta Black Star](https://news.google.com/rss/articles/CBMimgFBVV95cU
 
 ---
 
+### [Woman with ruptured brain aneurysm transported by air, Athens OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNa1E5VFFsRllUTVlZWFFOekZkOE56ZWppV21USFBTc1BjT0thLWJVWk9DSlV4N1FxZFFUakRfblhqNDBjOWpWQnh0TUJsREdpeUw5ZTdzaFlnX2V3aDhhT0ZGVTlSZzRQaEVIX0JtaWk0WDZaaTYya3pvVUZRLU1LUGFuaFJKUFFyMllWQVNfV2R3Z181b2VrMklqdFMyMDNRejRRdmFPTnN4UnItRDRlQUFwMV9JR0pVeEdBd1plbDFUa2xy?oc=5)
+
+2026-12-28 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNa1E5VFFsRllUTVlZWFFOekZkOE56ZWppV21USFBTc1BjT0thLWJVWk9DSlV4N1FxZFFUakRfblhqNDBjOWpWQnh0TUJsREdpeUw5ZTdzaFlnX2V3aDhhT0ZGVTlSZzRQaEVIX0JtaWk0WDZaaTYya3pvVUZRLU1LUGFuaFJKUFFyMllWQVNfV2R3Z181b2VrMklqdFMyMDNRejRRdmFPTnN4UnItRDRlQUFwMV9JR0pVeEdBd1plbDFUa2xy?oc=5)
+
+---
+
 ### [Dupilumab Outperforms Methotrexate and Cyclosporine in Children With Atopic Dermatitis Across Skin... - Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMUFPTnh0bnh0UHoxLUdmdGIzeW5VcFpobzhpMjdLSW9hQlg0M210Q3g4T0VULXp4ODR0LUZpRjN1UW5sLVJtRDhwRWMyYzZtSTB1eFNKeDd0VFlldTMyTzQxbl8zQkRLOFh1V3VrNzUwR2NHbDhKTGlhNl9ReVE5WFhhcldvUkxQR0l0SDJZUkY3ZTJiX3lFcnZOc21mLUZTeE1aWF9xQ2t2V0t2eG9tREVJWE9kQzhXdWc0enljamJCWW1Vc1QxMmc4NHhnQ3gydW5od0hpNDgxRVJxN0xDNGJsM21NdVhKb0RHcm1Sc09tNDdrVUHSAfsBQVVfeXFMTU1MeElSeEYwd3A3UHY0Ui0waEFKZGc2RWwwQ3dqS1J0a0hyeGNvVXRNTnB1T0hPaTRqcmpJd2k0Ulh6Z21YX203dTR1WV9TYU5sZWRfRDJYbXRZN3BpNmd6aXJpVVV6Q05SdlZLd1pVemNKRDJrdlpuWERreGtPOWktYXV6R2piU1hsQl9qNkdUcXNQb0ppUTZ6dWlzQTUxUmdzNjcxdkNBZ1Fja2RSOU81ZDB5UGlNMlFqQ3NNSEFkeUxCeG0tX3E2WFR6QkRQTjZISk1VbnQwVkx4NG54RGM4QVpFdkRodTBlTG9uMjZDZ085al9ZN2F3b00?oc=5)
 
 2026-12-27 <span class="news-drug-tag">Cyclosporine</span> <span class="news-drug-tag">Dupilumab</span> <span class="news-drug-tag">Methotrexate</span> <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">atopic dermatitis</span>
@@ -58,6 +68,16 @@ Source: [Atlanta Black Star](https://news.google.com/rss/articles/CBMimgFBVV95cU
 <span class="news-basis">Link: “cyclosporine” → the news mentions this drug</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMUFPTnh0bnh0UHoxLUdmdGIzeW5VcFpobzhpMjdLSW9hQlg0M210Q3g4T0VULXp4ODR0LUZpRjN1UW5sLVJtRDhwRWMyYzZtSTB1eFNKeDd0VFlldTMyTzQxbl8zQkRLOFh1V3VrNzUwR2NHbDhKTGlhNl9ReVE5WFhhcldvUkxQR0l0SDJZUkY3ZTJiX3lFcnZOc21mLUZTeE1aWF9xQ2t2V0t2eG9tREVJWE9kQzhXdWc0enljamJCWW1Vc1QxMmc4NHhnQ3gydW5od0hpNDgxRVJxN0xDNGJsM21NdVhKb0RHcm1Sc09tNDdrVUHSAfsBQVVfeXFMTU1MeElSeEYwd3A3UHY0Ui0waEFKZGc2RWwwQ3dqS1J0a0hyeGNvVXRNTnB1T0hPaTRqcmpJd2k0Ulh6Z21YX203dTR1WV9TYU5sZWRfRDJYbXRZN3BpNmd6aXJpVVV6Q05SdlZLd1pVemNKRDJrdlpuWERreGtPOWktYXV6R2piU1hsQl9qNkdUcXNQb0ppUTZ6dWlzQTUxUmdzNjcxdkNBZ1Fja2RSOU81ZDB5UGlNMlFqQ3NNSEFkeUxCeG0tX3E2WFR6QkRQTjZISk1VbnQwVkx4NG54RGM4QVpFdkRodTBlTG9uMjZDZ085al9ZN2F3b00?oc=5)
+
+---
+
+### [Clinical Case Presentation Showing That Coital Cephalgia Warrants Additional Attention and May Suggest an Intracranial Process Such as a Cerebral Aneurysm](https://news.google.com/rss/articles/CBMingJBVV95cUxNUGMtNmdHeWdESWRHOGZrSFYxTnA5aVE4RG5WQmRlQzJwTEtDOEloSUFRc2EzOFd3U0lZa3RSUHVJUmY1TnYzTnVSX1NzWkxRNDRyb0E5eEs0X1E3MzNEdl9FTldjc3ZrSzlYQTNKT01JRXpfR3A1ajBIbHFqdVQ4UmE1Q2RSUkVzcEN4ZEptR2J3cDg0NmxuZy1qRWJta2piRWlLQzUxVVZHT2lQNGJxSl8xcVFsUFFvaWlvU2ZwQTA0UFZncFdTeE94R0lpaE4xU3hTR3p0TzRUS2ZvMVgwc1c0TkN0NUgtejRPcHBVcjB1Y0ZKczBXalh4b0o3U3cwYnhFSnJpZ09GRFRDQUI4YmZNNk5BTlJaZmxFUTln?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cerebral aneurysm</span>
+
+<span class="news-basis">Link: “cerebral aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxNUGMtNmdHeWdESWRHOGZrSFYxTnA5aVE4RG5WQmRlQzJwTEtDOEloSUFRc2EzOFd3U0lZa3RSUHVJUmY1TnYzTnVSX1NzWkxRNDRyb0E5eEs0X1E3MzNEdl9FTldjc3ZrSzlYQTNKT01JRXpfR3A1ajBIbHFqdVQ4UmE1Q2RSUkVzcEN4ZEptR2J3cDg0NmxuZy1qRWJta2piRWlLQzUxVVZHT2lQNGJxSl8xcVFsUFFvaWlvU2ZwQTA0UFZncFdTeE94R0lpaE4xU3hTR3p0TzRUS2ZvMVgwc1c0TkN0NUgtejRPcHBVcjB1Y0ZKczBXalh4b0o3U3cwYnhFSnJpZ09GRFRDQUI4YmZNNk5BTlJaZmxFUTln?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ Source: [DVM360](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZG
 <span class="news-basis">Link: “eye conditions” → original (approved) indication</span>
 
 Source: [Liverpool Echo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNcXotal9DNzFoYzVkUm91NElnVF8zNkpQbjhaeHM2WXpDSk9FdHdMZkd3d3RLVHJaWmlWZmFZOU8zSFJ3UV93TGR2OW9HX0R1Qnp6V3RHZXRZcl9ReXEtLTFBd0w4c2QtZkFzVXpnRWJzMWc3b0RJUmcxUlVQbzhKSlozWGNPZ05oZlRLbE1Ia9IBlAFBVV95cUxOemZSdFpFT0JmZWxOWnA4cGctY3VFaHpGUnZRd2pJbnBkZ2lNSGs2MDFrWVJrNUdlSk5ueGVVYzZONWNad0k1ZmVlQ281RGhSRDVfeFhCLTIzbG93UTVyVDdVT1BTTjJlck4xUnRjYXBTV3JWVzJxcWJBaDZTcHkwNXVQZkZWUGE1NTBJMVNEYUoyTjgy?oc=5)
-
----
-
-### [Bruno Mars Lost His Mom to a Brain Aneurysm in 2013. After Losing His Dad 13 Years Later, He Had One Last Request: ‘Kiss Mom Up There for Me’](https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ3J1ZXR4SjNCZFpxazZMS2lJSHltX0pIOWE2dExHX1BTQmlfeTYtNlJmR1lRWUtPaWliakE0YVJFb2ZWYzFZcVpqNlNVVXYxZElDQTkzX2xHWVNiVFU5UnlsRDVMbHJfWWx1N2xWaVlVc2puT2VJZXVhRS1pQzN6eDhhbzFLRGRRVUpacERaQ1RjTFpJdDdOWW4zdHJNUzE5QVFQTW1QU3J6Z0RjTTJkVG9QZw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">brain aneurysm</span>
-
-<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ3J1ZXR4SjNCZFpxazZMS2lJSHltX0pIOWE2dExHX1BTQmlfeTYtNlJmR1lRWUtPaWliakE0YVJFb2ZWYzFZcVpqNlNVVXYxZElDQTkzX2xHWVNiVFU5UnlsRDVMbHJfWWx1N2xWaVlVc2puT2VJZXVhRS1pQzN6eDhhbzFLRGRRVUpacERaQ1RjTFpJdDdOWW4zdHJNUzE5QVFQTW1QU3J6Z0RjTTJkVG9QZw?oc=5)
-
----
-
-### [Dubai-it: She survived a brain aneurysm and built a business in Dubai – the second life of Sylvana Sari - Emirates 24|7](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdldzWmd4NFdmYzFIV1F5MWo5NXpmbmtVbXFoYlFpZFdfVnNIOVlJdHZFMEZVSUlrMzIzY0hjbW1WdkYwRGVFa3lIRV8wcmpEOHY1aGFLZldScnUtTlZZMHl3OG96OEd4ZkFwWFotNGlMNFNqUVpnVDZ4WEpZOFZlTlN6SjdYRWRBYkpYM2QyT0syUUhsZUNvMjNXWVIyNjFWV2EydzlVbXFCYldmUFQ3MEt5b0JONUZUbmlKZUpkWkQ2a2ZKakxzQlRyRWxLWlNHU3M3Q3M2a3B1QdIB9AFBVV95cUxPWG1vV1Fzd2VqNDRkejZHMEJwcnNFcExSb2ROXzA3Yl9YY2FIeGQ4ZFlrM1hKS1dZTFFLZHRCWndWZFFzVFAxbXdJa1VnTVM1R3ZQR282NVl5djNPeTZCRUtoeGs0djJXMmZwU1YxNEdWWWJXRWxBTnNSak5RaWJleXQ2RlM3WjJiVDIyLTI5RkJfRUw1Q3ZqbXNpZmRxY1MyRlcza3JPZEtuSGhvenk4RGdQdFhUNW1taGhIMmczSi1aTE1JLW5LRWI5ZlJaZ2tFSUZzbXZBX0hOLWlXZ2dxMzZ4TnF0YUFCODFkUWJmeERBVGNk?oc=5)
-
-2026-12-09 <span class="news-indication-tag">brain aneurysm</span>
-
-<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
-
-Source: [Emirates 24|7](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdldzWmd4NFdmYzFIV1F5MWo5NXpmbmtVbXFoYlFpZFdfVnNIOVlJdHZFMEZVSUlrMzIzY0hjbW1WdkYwRGVFa3lIRV8wcmpEOHY1aGFLZldScnUtTlZZMHl3OG96OEd4ZkFwWFotNGlMNFNqUVpnVDZ4WEpZOFZlTlN6SjdYRWRBYkpYM2QyT0syUUhsZUNvMjNXWVIyNjFWV2EydzlVbXFCYldmUFQ3MEt5b0JONUZUbmlKZUpkWkQ2a2ZKakxzQlRyRWxLWlNHU3M3Q3M2a3B1QdIB9AFBVV95cUxPWG1vV1Fzd2VqNDRkejZHMEJwcnNFcExSb2ROXzA3Yl9YY2FIeGQ4ZFlrM1hKS1dZTFFLZHRCWndWZFFzVFAxbXdJa1VnTVM1R3ZQR282NVl5djNPeTZCRUtoeGs0djJXMmZwU1YxNEdWWWJXRWxBTnNSak5RaWJleXQ2RlM3WjJiVDIyLTI5RkJfRUw1Q3ZqbXNpZmRxY1MyRlcza3JPZEtuSGhvenk4RGdQdFhUNW1taGhIMmczSi1aTE1JLW5LRWI5ZlJaZ2tFSUZzbXZBX0hOLWlXZ2dxMzZ4TnF0YUFCODFkUWJmeERBVGNk?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dalbavancin. 10 predicted indications."
 permalink: /news/dalbavancin/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Dalbavancin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Dalbavancin?">
-<strong>Dalbavancin</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
+<strong>Dalbavancin</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dalbavancin with the latest 
 <p><a href="{{ '/drugs/dalbavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (49)
+
+### [Elastography Tracks Liver and Lymph Node Changes in Children With EBV Mononucleosis](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ25DZjJBVjRNT0NuZ2VJdjc1cFZwalpqY1FXeERGemNxY0hDbVhtTmVueWJnd0ZxWWREdXA2ZTc1X3dZRE05TUo1LWMwZERqVldZR0p1ZnlQcGhPMXg2bVUyMjNLbnJXc2Uxb21XTGc3ZlV5eHFuWTRQUXpNYTRHNmlaR2t1bWNxMm1XM1UxUl9iRGlVcTBON3VSdXZVeldQdFRreFAyanhKNENW?oc=5)
+
+2026-12-31 <span class="news-indication-tag">mononucleosis</span>
+
+<span class="news-basis">Link: “mononucleosis” → predicted indication “infectious mononucleosis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ25DZjJBVjRNT0NuZ2VJdjc1cFZwalpqY1FXeERGemNxY0hDbVhtTmVueWJnd0ZxWWREdXA2ZTc1X3dZRE05TUo1LWMwZERqVldZR0p1ZnlQcGhPMXg2bVUyMjNLbnJXc2Uxb21XTGc3ZlV5eHFuWTRQUXpNYTRHNmlaR2t1bWNxMm1XM1UxUl9iRGlVcTBON3VSdXZVeldQdFRreFAyanhKNENW?oc=5)
+
+---
 
 ### [More Than a Kiss: The Hidden Risk Behind Glandular Fever - POLITIS - To the point](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdW5XSWFoSEtBbE5hTXoxUDBRSC15Q0xQZ0hwU0pPQTdZcFVleFJKbkVhbVN5eVI3cmlFWGZoUzdORGhVTEZjeElFV0Z2VFFLd2syWGt6d2ZFMkZwSFBCcVd2U0NMeC02b0xuaTAwRFMtWGRJWWVVdEN2XzFLT2xfRWx1Rm1BRm1oNUdsZ2Zrb1ZCS0FhaVRKV2Nn?oc=5)
 
@@ -71,6 +81,16 @@ Source: [Bloomberg Línea](https://news.google.com/rss/articles/CBMi5gFBVV95cUxP
 <span class="news-basis">Link: “mono” → predicted indication “infectious mononucleosis” (L5)</span>
 
 Source: [Bloomberg Línea](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNXJWVTdWbGJ2dkItaU0yVVZXS2x4UThlNi1xRUF2OFBEOHpMQjJUdUdlZDZ4ZUppalNEZjYwS2dnQ2VKclFPeW94cU9ZQkMtbDFrNlBPNUhKVy1jTlc2Q1FjNWd3R2VRUEduR3VkSHVDaXE3UlQ5WXRyeFYwelFGLTJzeGtIaGUyNXFoeEltVlVud0hQd19wWm8tcURYRFI2WGN5d0RmQmxDQy1QRWZzdUs0WDRCS1pGY0hoMDVxQVk5YjhDZFpZTkFYdy12Qlo1SG9GbWIwRXNkTW9CcnNSbFUxWEpzUQ?oc=5)
+
+---
+
+### [What do we know about infectious mononucleosis and COVID-19 vaccines - Κουρδιστό Πορτοκάλι](https://news.google.com/rss/articles/CBMirwFBVV95cUxNb1dJaXlCU2FGd1EzdUF3WXdwOUxoQmlaRllKRkpRaG1mTG1aMDlaRTVaQTRIUzh3TlJRdnQ1VEVfX1U4RVp4Wnlqbkt2aVhTa2ZLZGVnWGVPMVBoeVlPUlM0TXVpYXZpemloYUNXdGZ5Y2ZJaElBa193UWF2WEZELXZzNUVSOW9tYlhQZ0NaME1oNm91UUhOS1l1aHo5LXJGMVZ6SktlSUVpMFdmNUxz?oc=5)
+
+2026-12-26 <span class="news-indication-tag">infectious mononucleosis</span>
+
+<span class="news-basis">Link: “infectious mononucleosis” → predicted indication “infectious mononucleosis” (L5)</span>
+
+Source: [Κουρδιστό Πορτοκάλι](https://news.google.com/rss/articles/CBMirwFBVV95cUxNb1dJaXlCU2FGd1EzdUF3WXdwOUxoQmlaRllKRkpRaG1mTG1aMDlaRTVaQTRIUzh3TlJRdnQ1VEVfX1U4RVp4Wnlqbkt2aVhTa2ZLZGVnWGVPMVBoeVlPUlM0TXVpYXZpemloYUNXdGZ5Y2ZJaElBa193UWF2WEZELXZzNUVSOW9tYlhQZ0NaME1oNm91UUhOS1l1aHo5LXJGMVZ6SktlSUVpMFdmNUxz?oc=5)
 
 ---
 
@@ -511,16 +531,6 @@ Source: [Yahoo Finance Australia](https://news.google.com/rss/articles/CBMiaEFVX
 <span class="news-basis">Link: “mono” → predicted indication “infectious mononucleosis” (L5)</span>
 
 Source: [Adafruit](https://news.google.com/rss/articles/CBMifEFVX3lxTE1HRGY0U25uVGtIQ0NzNDllQ3lvM3hzNXQtNVh6Q1A0OVNWNEhpZ3FFNlNxYkhnRWRweERBWmdCeGE0VEI3aTdDUFpsWndBVVBud0NoRGRjUjljN3dnTXRfdkVKVWRVcHZYR3hBRWtQem5tblQya1JJNHJweWI?oc=5)
-
----
-
-### [Osakidetza considera «altamente probable» que el fallecido por viruela del mono en el Hospital Donostia se contagiara por su compañero de habitación - El Diario Vasco](https://news.google.com/rss/articles/CBMitwFBVV95cUxQUUV1RjZ4M1VxVFlvb2NaS3RiTWcyRmYzSVAtMzQ3UmI2cnBSdG1ncWp6TjcyOWVEd3dQMlBQbnp6SlBKVUlHRlJ5MGk2T2s5Ykg2Rjd4SFlUNGdsdkFsUklya28zYUtvTHlFVVpNQnNYY0VkSDFnNV9oM2Fyd1owRmNhLUdUOG5UZTB2cnNzZkVKa0ZfWC1xdDBjS0tybkhjVUxWbTZTb2F2aE56N3lNbTJyTEhrSG_SAbwBQVVfeXFMT0JEb2pyaUFfZVVtejZ3S0VVNjJ0Tml1djlvOGZYSkVkamhpZHAwRFFjUUh5Ql9uLUxwc19pQ3RLTW5kejZhME5HWHFoNmZvcWtBZ2lTM09lVlhlQk9lelpSVG8tcFZCN2xvZUw0WjdfUDc3Q1Y3dTc0TnE4TVdOU1UzYnZTaDhhRmk5TzJNUzhDLVZTdTljOF90OVBUMTBKUGhJeHdHYzVIQVZqbmZ1RDV2X2lEcGVsREhSZkI?oc=5)
-
-2026-12-02 <span class="news-indication-tag">mono</span>
-
-<span class="news-basis">Link: “mono” → predicted indication “infectious mononucleosis” (L5)</span>
-
-Source: [El Diario Vasco](https://news.google.com/rss/articles/CBMitwFBVV95cUxQUUV1RjZ4M1VxVFlvb2NaS3RiTWcyRmYzSVAtMzQ3UmI2cnBSdG1ncWp6TjcyOWVEd3dQMlBQbnp6SlBKVUlHRlJ5MGk2T2s5Ykg2Rjd4SFlUNGdsdkFsUklya28zYUtvTHlFVVpNQnNYY0VkSDFnNV9oM2Fyd1owRmNhLUdUOG5UZTB2cnNzZkVKa0ZfWC1xdDBjS0tybkhjVUxWbTZTb2F2aE56N3lNbTJyTEhrSG_SAbwBQVVfeXFMT0JEb2pyaUFfZVVtejZ3S0VVNjJ0Tml1djlvOGZYSkVkamhpZHAwRFFjUUh5Ql9uLUxwc19pQ3RLTW5kejZhME5HWHFoNmZvcWtBZ2lTM09lVlhlQk9lelpSVG8tcFZCN2xvZUw0WjdfUDc3Q1Y3dTc0TnE4TVdOU1UzYnZTaDhhRmk5TzJNUzhDLVZTdTljOF90OVBUMTBKUGhJeHdHYzVIQVZqbmZ1RDV2X2lEcGVsREhSZkI?oc=5)
 
 ---
 

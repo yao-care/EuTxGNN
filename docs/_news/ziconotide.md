@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ziconotide. 9 predicted indications."
 permalink: /news/ziconotide/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Ziconotide News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Ziconotide with the latest h
 </div>
 
 ## Related News (50)
+
+### [Obese toddlers getting hospital care at highest level this decade - Sky News](https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHpJS0NwSFBmbGg5azZwZjNwNHZwS1JHOTJma0ptR1VkbmFQdnVBbUdGTjFjaFFVR1I5VWlJSDBIVnBSRl85RmpIZHU0TmRmQVhUcFlwZFBTazFhQTFkV3NBQkVyeWduN092c1NxMjB6QUJQTXdJbjBfRTJXWXlueE51ZUw2empEUkpTU2NuNkhxRDE1eHlEVTN3eUVwQms5TVZN?oc=5)
+
+2027-01-01 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Sky News](https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHpJS0NwSFBmbGg5azZwZjNwNHZwS1JHOTJma0ptR1VkbmFQdnVBbUdGTjFjaFFVR1I5VWlJSDBIVnBSRl85RmpIZHU0TmRmQVhUcFlwZFBTazFhQTFkV3NBQkVyeWduN092c1NxMjB6QUJQTXdJbjBfRTJXWXlueE51ZUw2empEUkpTU2NuNkhxRDE1eHlEVTN3eUVwQms5TVZN?oc=5)
+
+---
 
 ### [The food industry needs its own tobacco moment | Letters - The Guardian](https://news.google.com/rss/articles/CBMimwFBVV95cUxQbks2SHBoeFVWdWlQOWRyNUxmeks0VGs2T1RicHhhbFJxanF6VWUzaVZBV0hVYTlFV3drcjdnem1jaExfOGZPRnpkRXpqa0tJZzNldURNamx3RzhyZDFCU2F6WHJndlZnZWV5cy1qM21oQTg2YkJoMEN4QUZWNzlrNVFhYTh4eXVIaEVPQ0t2UXFJNjQ2NzJxTGJKWQ?oc=5)
 
@@ -530,16 +540,6 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hVnA
 <span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeFltV1JrZWo0RlBBek9DOWdDYXJQZlR5OVlkTTBaXzhKb3owVlZ0Y1IwMjRieUgxUFNrd3hjNUJMUDcwSGJHeGhEbmlqd0N4ZHp1MGp0MEVJcG1kSzhmTnVfWXJ1S0RYUHp0aVpiY3N0NEFnaW80V0I3T1hfaEZsMnpOM2IyUFVGU2tyaw?oc=5)
-
----
-
-### [Four Plasma Biomarkers Predict Twin Preeclampsia Early - OC Academy](https://news.google.com/rss/articles/CBMiggFBVV95cUxNNVotV0twZkc4QW9YVHJnZV9oYndMS3R4WFUwbVFxcElsZThtLVB6eDdXcERhM2hGRU90RVNWZktkcFhoQ3NadVJ1VVFDbXQ5allBYXh3bVpWQmF0LWh4OUlyOTl5M0JvVC0wRHNUT0hwRDN6ZmRsaFBCYnNWUHZYU0lR?oc=5)
-
-2026-12-18 <span class="news-indication-tag">preeclampsia</span>
-
-<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
-
-Source: [OC Academy](https://news.google.com/rss/articles/CBMiggFBVV95cUxNNVotV0twZkc4QW9YVHJnZV9oYndMS3R4WFUwbVFxcElsZThtLVB6eDdXcERhM2hGRU90RVNWZktkcFhoQ3NadVJ1VVFDbXQ5allBYXh3bVpWQmF0LWh4OUlyOTl5M0JvVC0wRHNUT0hwRDN6ZmRsaFBCYnNWUHZYU0lR?oc=5)
 
 ---
 

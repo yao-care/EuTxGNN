@@ -3,9 +3,9 @@ layout: default
 title: "sinus infection (sinusitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about sinus infection (sinusitis). 8 articles, 2 related drugs."
+description: "Health news about sinus infection (sinusitis). 9 articles, 2 related drugs."
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # sinus infection (sinusitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about sinus infection (sinusitis)?">
-<strong>sinus infection (sinusitis)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
+<strong>sinus infection (sinusitis)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “sinus infection” and
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [Asa Tribe reveals terrifying eye surgery scare after sinus infection during South Africa tour - Sports Tiger](https://news.google.com/rss/articles/CBMiygFBVV95cUxPUFRHWUpRLWJOOXdUZnYwUl9wQy16ZGtZVEFWd1AtZkhSdFdvd2VlU0ZNT05HQWZVaklvMFp3dUxUb2UzZjFmdlpfdnplZDBuUjIyakswZkJ2bWdVV1AzQzhHY0hVSzJ5Ql9jRU1qRUlINXlnZ1VzZmxaRkV1OE5hQWZwdDZJR3AtRnRqRHFDZnBmeGh1bWlWVnB1cTJQN1dvLVFoSHpKOEEyRTlWWTlXdjRLU0dkNGJISE9CNy1YUXFtU2VyOEV2eVBR?oc=5)
 
 2026-12-31
 
 Source: [Sports Tiger](https://news.google.com/rss/articles/CBMiygFBVV95cUxPUFRHWUpRLWJOOXdUZnYwUl9wQy16ZGtZVEFWd1AtZkhSdFdvd2VlU0ZNT05HQWZVaklvMFp3dUxUb2UzZjFmdlpfdnplZDBuUjIyakswZkJ2bWdVV1AzQzhHY0hVSzJ5Ql9jRU1qRUlINXlnZ1VzZmxaRkV1OE5hQWZwdDZJR3AtRnRqRHFDZnBmeGh1bWlWVnB1cTJQN1dvLVFoSHpKOEEyRTlWWTlXdjRLU0dkNGJISE9CNy1YUXFtU2VyOEV2eVBR?oc=5)
+
+---
+
+### [Orbital abscess caused by sinusitis: 14-year-old boy undergoes emergency surgery.](https://news.google.com/rss/articles/CBMilgFBVV95cUxObURfWElLV2o2Vl8zaTRuYVZXN2M3RGplZmJINDVHRXY1NjR5NDhLVFpIWTN6MEZFbi1aNHE3SjdrZFdLcmhvcC1mM2ZiWTZLcTl0RzVPaG1OS0pzMUFaYlhUZHZubU1TcUgxQWxscEYzc2FmSjhmQ1EwMkN4TWxTeU1ObGxaNWtkLVRYRW42TWhLT3F1cnc?oc=5)
+
+2026-12-30
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxObURfWElLV2o2Vl8zaTRuYVZXN2M3RGplZmJINDVHRXY1NjR5NDhLVFpIWTN6MEZFbi1aNHE3SjdrZFdLcmhvcC1mM2ZiWTZLcTl0RzVPaG1OS0pzMUFaYlhUZHZubU1TcUgxQWxscEYzc2FmSjhmQ1EwMkN4TWxTeU1ObGxaNWtkLVRYRW42TWhLT3F1cnc?oc=5)
 
 ---
 
