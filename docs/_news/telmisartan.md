@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Telmisartan. 9 predicted indications."
 permalink: /news/telmisartan/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Telmisartan News
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 <li>pulmonary hypertension owing to lung disease and/or hypoxia</li>
 <li>pulmonary hypertension with unclear multifactorial mechanism</li>
 <li>malignant hypertensive renal disease</li>
-<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 brain haemorrhage</span></li>
+<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 brain bleed</span></li>
 <li>Braddock syndrome</li>
 </ul></li>
 </ul>
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 
 ## Related News (50)
 
+### [Blood test may help predict pulmonary hypertension risk - Medical Dialogues](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWpTTVEyTjI5TlRPWW8wM0o0U05PaG5DWW1pdHpzbktJeEJzYU03el9CSXJGTDNaLTYwSHNvY3h1cDRTVThqTTREeHRjR01fN3BRb2VZTUZrbGRvcWFSNW9pT2gxX1ZvczRhMnBDczRRVWI0SGo1MHFwZHItcHN3akRYUVBXd0pRNTdxXzdUbW5Ec1lRWHBaQUJXSkw1V1JjV29KUUlyWU5OX0HSAbABQVVfeXFMTlR4T2dyQVJwYlUyakhEVjlWRmd4UTdpTW5PVERhenpVdExuOXF6VUtJRlJfVUZ5ajdIQkhOaFlyUDZhUzkyMjdwTm8yTUFLaGgzN2RoY3AzU1l4U1JjeHJQank2dnpSd3dTbjlVakpfUEhRdjdBUWR4d2xQWUNlNVM5NTNsOXJBU04yRkVsUWdWU2ItdDhnREM3eWlsbjhjSWE5dG1hOVhVTk1Uc0lKRUs?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWpTTVEyTjI5TlRPWW8wM0o0U05PaG5DWW1pdHpzbktJeEJzYU03el9CSXJGTDNaLTYwSHNvY3h1cDRTVThqTTREeHRjR01fN3BRb2VZTUZrbGRvcWFSNW9pT2gxX1ZvczRhMnBDczRRVWI0SGo1MHFwZHItcHN3akRYUVBXd0pRNTdxXzdUbW5Ec1lRWHBaQUJXSkw1V1JjV29KUUlyWU5OX0HSAbABQVVfeXFMTlR4T2dyQVJwYlUyakhEVjlWRmd4UTdpTW5PVERhenpVdExuOXF6VUtJRlJfVUZ5ajdIQkhOaFlyUDZhUzkyMjdwTm8yTUFLaGgzN2RoY3AzU1l4U1JjeHJQank2dnpSd3dTbjlVakpfUEhRdjdBUWR4d2xQWUNlNVM5NTNsOXJBU04yRkVsUWdWU2ItdDhnREM3eWlsbjhjSWE5dG1hOVhVTk1Uc0lKRUs?oc=5)
+
+---
+
 ### [Recombinant activated factor VII associated with less hematoma expansion after intracerebral hemorrhage, particularly among patients taking antiplatelets - 2 Minute Medicine](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQaEh1TVpJRjVKM2ZOYkxTYzhGbV9HTlE0ZXRRYmg5QndwUml3Y1BiSGtZT2l2TUFHc3FCNzJpN0RLempkN2pWOWw5Z05lVHN6VmtCTTBTRVc1NzJaRllVTUxYTHZhcHVQM3BNMy1HVUttb3ExVnlIejBnUDVfYm5kOURwSllWZ2d6cGpianl2a3lXM2R6TDZfb21wclA4UkZFSWRMdEZuczNhU1NmRWFBNVBybEhHZGtWRWt0VHJOaENPeEQyTHJlRElZaDN4aTY1OGFnZVY0WFhuVkp4ZDZPN1kzNWVHczRtR0dDdVB5bDVGQ2NlOHdTREpGcGRZOHhzblZ5eVNYemYwWXRrTFYyYy1OZ3RpMW5pUjJjN1RkN20tUlV2WEhEUENGWm1qaWpEdmZ1UkVQY2JLc2hCY3JJZ3dn?oc=5)
 
 2026-12-31 <span class="news-indication-tag">intracerebral hemorrhage</span>
@@ -50,6 +60,16 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 <span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQaEh1TVpJRjVKM2ZOYkxTYzhGbV9HTlE0ZXRRYmg5QndwUml3Y1BiSGtZT2l2TUFHc3FCNzJpN0RLempkN2pWOWw5Z05lVHN6VmtCTTBTRVc1NzJaRllVTUxYTHZhcHVQM3BNMy1HVUttb3ExVnlIejBnUDVfYm5kOURwSllWZ2d6cGpianl2a3lXM2R6TDZfb21wclA4UkZFSWRMdEZuczNhU1NmRWFBNVBybEhHZGtWRWt0VHJOaENPeEQyTHJlRElZaDN4aTY1OGFnZVY0WFhuVkp4ZDZPN1kzNWVHczRtR0dDdVB5bDVGQ2NlOHdTREpGcGRZOHhzblZ5eVNYemYwWXRrTFYyYy1OZ3RpMW5pUjJjN1RkN20tUlV2WEhEUENGWm1qaWpEdmZ1UkVQY2JLc2hCY3JJZ3dn?oc=5)
+
+---
+
+### [Woman with asthma and pulmonary hypertension has breathing trouble, Gettysburg PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjl0bEFhZmVyWVhFWHVvQzBlelVPUkpwdVJ2RlF0c3dndzdlSHUycHVFcnNIYUFic2U4Rkw4SmpKUzE4bTJ5SGlyX28yRG1wQ2w2Vm9sYzdxMWVCNEVqdENjZmxBSmZmXzhXVjhjcEZJWTlnVjdPTWNfY0Z5QUhzVDJ4Ti1KeTFvSFFkX29DLXBud2w3UDBkeldRQmxQT21XWV9HeG1oNTZ1b0NiZnhUX2hWSDF6Ti1WczBmNHJCdG5STjhLTG5NakZLM1F0NFNrTkFSMWlRc1pBZms?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjl0bEFhZmVyWVhFWHVvQzBlelVPUkpwdVJ2RlF0c3dndzdlSHUycHVFcnNIYUFic2U4Rkw4SmpKUzE4bTJ5SGlyX28yRG1wQ2w2Vm9sYzdxMWVCNEVqdENjZmxBSmZmXzhXVjhjcEZJWTlnVjdPTWNfY0Z5QUhzVDJ4Ti1KeTFvSFFkX29DLXBud2w3UDBkeldRQmxQT21XWV9HeG1oNTZ1b0NiZnhUX2hWSDF6Ti1WczBmNHJCdG5STjhLTG5NakZLM1F0NFNrTkFSMWlRc1pBZms?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPd0tIZGlCc3RPYUVpOVp1Y2UzSXR2M3lNUDU1R1dqbzRQQmF5SEt0Q2xQT1JDLXVmRVZ0eTRhZHM5NXppQzNyOG50SzZPRnZ4TFFaR2dsaks2eVhmdVNXUUk5Q3Z2V1o5UExqY1hlNXA2TlVINWhXaWxxc2JmeEZueW9wWG5KZll1aEpWaHEzSzJZZ0V0bEdEWEM3YmJ6LXQwRTUxUm5fWDlTcW9pcDMyeUFrYW1KdXpJeTZtRU1OUkZWcHQyN25F?oc=5)
-
----
-
-### [Hypertensive Schwangerschaftserkrankungen erhöhen langfristig das kardiovaskuläre Risiko - Biermann Medizin](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVzAydG9sampqVHdiLXYyN0YwTnhZVXQ3dTJDTk1IaWVhUTBMbkZKYV9EMFFya0I3OFpYN3JnMlJqQ0EzazJ1SG5GbXd5bnRIUGdvRkJMd3dqeHhJXzVQMDFFS0dVbGl0ZmJxcndTT3VVYWFZWVJ0RUR1dlN5bVhQSlh4STEyWVBaWGNBMllPcnBUYzNUZGdiRExxZ2tEbXN1VmpEVW9remduclp0T2YwcTFYRlp4QVdaRFU0?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Bluthochdruck</span>
-
-<span class="news-basis">Link: “Bluthochdruck” → original (approved) indication</span>
-
-Source: [Biermann Medizin](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVzAydG9sampqVHdiLXYyN0YwTnhZVXQ3dTJDTk1IaWVhUTBMbkZKYV9EMFFya0I3OFpYN3JnMlJqQ0EzazJ1SG5GbXd5bnRIUGdvRkJMd3dqeHhJXzVQMDFFS0dVbGl0ZmJxcndTT3VVYWFZWVJ0RUR1dlN5bVhQSlh4STEyWVBaWGNBMllPcnBUYzNUZGdiRExxZ2tEbXN1VmpEVW9remduclp0T2YwcTFYRlp4QVdaRFU0?oc=5)
-
----
-
-### [Man, 19, suffers brain haemorrhage after Newcastle city centre assault - Chronicle Live](https://news.google.com/rss/articles/CBMimgFBVV95cUxNclFwNDl1YWtDckVNeTlVR1hwbHRLd2hYcWM4VVNFLWFSVEJlMm1nYkVzbWxGanozR1ltampzdmhfVkh4YTl2eWdzSk1malktMzA1N1RodDBOdE5xSDJTaDdzdTJWYk9qTms5a1hiR3d6a2hMZEhwdUF4eERNNF85R2o5SUxJSjM3VE8zbjdnRmk2NE03MDNpaDhn0gGfAUFVX3lxTE1LVG9icmhBTHJEZk5sUzlmQ0JLVVB4a3RKdDBHWndhdFNXLV9FLWpCdjYwU21OV0d3WFZQUlQ2STlSc0hCRHNnVWpBWm1XVDJ5Z0xxRm1yNnFwckRQUVFpaFpGc3NBc0o2UU4zbm5rdERUeHkzeGVoWXhuYUU4UW40TGNZXzNVY2F4N25Vc2pNcF9WTEh6NGIwZDFoQ0JzOA?oc=5)
-
-2026-12-14 <span class="news-indication-tag">brain haemorrhage</span>
-
-<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [Chronicle Live](https://news.google.com/rss/articles/CBMimgFBVV95cUxNclFwNDl1YWtDckVNeTlVR1hwbHRLd2hYcWM4VVNFLWFSVEJlMm1nYkVzbWxGanozR1ltampzdmhfVkh4YTl2eWdzSk1malktMzA1N1RodDBOdE5xSDJTaDdzdTJWYk9qTms5a1hiR3d6a2hMZEhwdUF4eERNNF85R2o5SUxJSjM3VE8zbjdnRmk2NE03MDNpaDhn0gGfAUFVX3lxTE1LVG9icmhBTHJEZk5sUzlmQ0JLVVB4a3RKdDBHWndhdFNXLV9FLWpCdjYwU21OV0d3WFZQUlQ2STlSc0hCRHNnVWpBWm1XVDJ5Z0xxRm1yNnFwckRQUVFpaFpGc3NBc0o2UU4zbm5rdERUeHkzeGVoWXhuYUU4UW40TGNZXzNVY2F4N25Vc2pNcF9WTEh6NGIwZDFoQ0JzOA?oc=5)
 
 ---
 

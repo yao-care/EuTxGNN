@@ -3,9 +3,9 @@ layout: default
 title: "maladie de Parkinson (parkinson disease) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about maladie de Parkinson (parkinson disease). 27 articles, 1 related drugs."
+description: "Health news about maladie de Parkinson (parkinson disease). 25 articles, 1 related drugs."
 permalink: /news/parkinson-disease/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # maladie de Parkinson (parkinson disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about maladie de Parkinson (parkinson disease)?">
-<strong>maladie de Parkinson (parkinson disease)</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
+<strong>maladie de Parkinson (parkinson disease)</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “maladie de Parkinson�
 </ul>
 </div>
 
-## Related News (27)
+## Related News (25)
 
 ### [Pourquoi la maladie de Parkinson touche-t-elle plus les hommes que les femmes ? - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRHZvckpiMHhsODItR2pmaGhUUll4dUF4RmMtUXJndklnSGlDc0tKa214NTFmMmtrNFBIUGZQdkpKYk9QWEdQWXFKTG1BeDIwXzJWd2xYMmxCS21sT1NxZDNDRUhxWGI4ZmJ1ZmFfZDVJU20tV2pzcVd5S1Z4ZWJsY3NtTnNnY0JEQkZsdXZfVmoxWkNHQnlHUUxGdUtfTThZLV9XYlRZdWc5b0E3TzJZek8wc1BzVzlNdklSblF0NXlfdw?oc=5)
 
@@ -229,22 +229,6 @@ Source: [Kalkine Media](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQzR
 2026-12-03
 
 Source: [Investing News Network](https://news.google.com/rss/articles/CBMivgFBVV95cUxPblFxSWhWN01zdjVtUkJEY2dOY2JiNUtETGtESTIwMXdsM044ZkZjVTk1MXFnQlJNWlhNeGpHeTVHNEh4ZERtZFBwN3BSbHNRRVdfTUVUVXZudUxGd01WUUZPY3dnZVFZeTVhRjlFQTNuSmw2VHlTSEdOSmZRSkVPX2lpalZtLTRMendtd2JUQzNFWEZqQzBkTUdFU04yTGxpcE1XaDFZbnJLQXQtUy1NSW5JNXFnTi16ODVreDFB?oc=5)
-
----
-
-### [How Dopamine Modulates Body Movement in Mice May Provide Insights into Parkinson's - Genetic Engineering and Biotechnology News](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcmdFdTVrUGdISEt1VFI0Q1MzS25xUnlmVllVTTNYZ2l5Yk13SjB2VWZ6ZDltVEJhal9jTnR0Tjh2RjV5Ul9QSzIwMHJ5U1hNLS1FNE52YWh0TDd0a0REOUw3cUE5WjNOVW5nMU1FdFJhZTU3b19ZdElTRVZyclFsbWl4T190ZzViV2w4bk5OQ1dxeFJEdDBDUEZ5dU1kY1RSWlpfN1ZDaHRNcHZOWURPYktSUjZYcmRnMTRUcHpRc1RrVWdkbTBxbWJ4a3JVdWZmcEdyV0hB?oc=5)
-
-2026-12-02
-
-Source: [Genetic Engineering and Biotechnology News](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcmdFdTVrUGdISEt1VFI0Q1MzS25xUnlmVllVTTNYZ2l5Yk13SjB2VWZ6ZDltVEJhal9jTnR0Tjh2RjV5Ul9QSzIwMHJ5U1hNLS1FNE52YWh0TDd0a0REOUw3cUE5WjNOVW5nMU1FdFJhZTU3b19ZdElTRVZyclFsbWl4T190ZzViV2w4bk5OQ1dxeFJEdDBDUEZ5dU1kY1RSWlpfN1ZDaHRNcHZOWURPYktSUjZYcmRnMTRUcHpRc1RrVWdkbTBxbWJ4a3JVdWZmcEdyV0hB?oc=5)
-
----
-
-### [San Roque University Hospitals in Las Palmas de Gran Canaria successfully perform their first personalized treatment for Parkinson's disease using new high-precision electrodes - Maspalomas 24h](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNTZOb2xOSjZSYkhfc2MxU2YyU3ctN2NzXzhBZUtQOEpocTZNLVBMSElBTHA3cXBWLUprakJwVlRPUC01QzlfZFRucnVnT2phR1BTdmhzVHluYmJYbU15eHhmRjN2NGY4a2ZSTlV4VW0yOEJEUE91emZGTzdOaUhaWWtkTXBQYjVSeDhDOTB3UllVVktCNE9JQnU5Y3UwaXN0ZVNIWTV5M0xpOFZLcnRKbHNpZUZVdnUzcjdaaUo2dUo0NEltSmhvcEpFbFNLel9TaEh4YzFjdUNKV2tGVHdjS01R?oc=5)
-
-2026-12-02
-
-Source: [Maspalomas 24h](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNTZOb2xOSjZSYkhfc2MxU2YyU3ctN2NzXzhBZUtQOEpocTZNLVBMSElBTHA3cXBWLUprakJwVlRPUC01QzlfZFRucnVnT2phR1BTdmhzVHluYmJYbU15eHhmRjN2NGY4a2ZSTlV4VW0yOEJEUE91emZGTzdOaUhaWWtkTXBQYjVSeDhDOTB3UllVVktCNE9JQnU5Y3UwaXN0ZVNIWTV5M0xpOFZLcnRKbHNpZUZVdnUzcjdaaUo2dUo0NEltSmhvcEpFbFNLel9TaEh4YzFjdUNKV2tGVHdjS01R?oc=5)
 
 ---
 

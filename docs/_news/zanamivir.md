@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Zanamivir. 2 predicted indications."
 permalink: /news/zanamivir/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-02
 ---
 
 # Zanamivir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Zanamivir?">
-<strong>Zanamivir</strong> currently has <strong>1 news articles</strong>, with 2 predicted indications.
+<strong>Zanamivir</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Zanamivir with the latest he
 <p><a href="{{ '/drugs/zanamivir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [72-year-old male transferred with pyelonephritis, Overland Park KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQTzU3LVV5ZWVtMHdaeFN4YzkwcDVNb296a1hmUy1GOHdSbkx3MlJvdW5LWm5qVnNmQmhxdFJVX1dvQlJEWUczbUpFRUhLd3QyLVpIa2JjOU96ZXNCcjEzbnY4Q2hCTHVXMUxzUWlpSy05ZnBTUDNOa29PMjI4bFJOd1Vmd1hGdjdzRWxoN2tlVmh1OTcwMDV1OERTdkYta3pVbmQwRVFSNnNXS3hwTFJRcGREdFJmbTZYcUlfQ3FiSXU0TURHaGlZ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">pyelonephritis</span>
+
+<span class="news-basis">Link: “pyelonephritis” → predicted indication “pyelonephritis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQTzU3LVV5ZWVtMHdaeFN4YzkwcDVNb296a1hmUy1GOHdSbkx3MlJvdW5LWm5qVnNmQmhxdFJVX1dvQlJEWUczbUpFRUhLd3QyLVpIa2JjOU96ZXNCcjEzbnY4Q2hCTHVXMUxzUWlpSy05ZnBTUDNOa29PMjI4bFJOd1Vmd1hGdjdzRWxoN2tlVmh1OTcwMDV1OERTdkYta3pVbmQwRVFSNnNXS3hwTFJRcGREdFJmbTZYcUlfQ3FiSXU0TURHaGlZ?oc=5)
+
+---
 
 ### [When a UTI could be a kidney infection - Free Malaysia Today](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSV9QRTNLSlFlTnhlYWVrZVd0ZlZRdlBXR2JITjhMcFBzZnpqaXIwVjJ1ejJYc1FmdTd2QnZiR3JjQnlpZlJrZFJRbUNzRzlMdDlVZEx6TlBkLUM4b2Ffcno5WlhQOHF1aE5ndXE1VldmNENTZDVRNG54cHhWbmtzelJhNktiaFNrUEhfNE5oUDRSUHIyWHlVcFdrcHFBWVVMNGc?oc=5)
 

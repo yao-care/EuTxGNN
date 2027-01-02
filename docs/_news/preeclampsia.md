@@ -3,9 +3,9 @@ layout: default
 title: "pre-eclampsia (preeclampsia) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about pre-eclampsia (preeclampsia). 16 articles, 1 related drugs."
+description: "Health news about pre-eclampsia (preeclampsia). 20 articles, 1 related drugs."
 permalink: /news/preeclampsia/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # pre-eclampsia (preeclampsia) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about pre-eclampsia (preeclampsia)?">
-<strong>pre-eclampsia (preeclampsia)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
+<strong>pre-eclampsia (preeclampsia)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “pre-eclampsia” and l
 </ul>
 </div>
 
-## Related News (16)
+## Related News (20)
+
+### [A Texas TV Reporter Gave Birth After 40 Minutes of Labor. 4 Days Later, Her Blood Pressure Hit Almost 200/110, and Doctors Found Postpartum Preeclampsia - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugJBVV95cUxQeVdPek15QXZob1EwV1AwODc2eU9tcUdnTGFwV0plWm1tbGwyWkF4V0hrVzBXQkhvekJsSEpoTnVUVmdtMnVzeUJWNHgxeFlYRHpFNTE2NFVkR1dpM1dUbDRVMmE4SnFzemdpclZZbTFJcDdmR3JkQkhpSjlObldVVXo0RlBpeFNyUE1Ndzg1aTJMVVp0XzlEV3kxRVJOaTIzc0RyUENoYUtrSEVDQTdXV3czNUg0R3hycmFZWjJnUGp0cTNzQkRaaHREcnpKbTRFc25PQmkwTlpfZ3g2eDhNbVhZbnd4bEtSS2FKSVNpZldCdE5tNDlhc0I3RFBhUGJQSEp6dER1NFN6SU5PN015TXhnZjg4SHJyRWQwSXNYYWFKWnY3OGVIdDJZQ1lrcE91SWdmaFI0UW5Ndw?oc=5)
+
+2027-01-01
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugJBVV95cUxQeVdPek15QXZob1EwV1AwODc2eU9tcUdnTGFwV0plWm1tbGwyWkF4V0hrVzBXQkhvekJsSEpoTnVUVmdtMnVzeUJWNHgxeFlYRHpFNTE2NFVkR1dpM1dUbDRVMmE4SnFzemdpclZZbTFJcDdmR3JkQkhpSjlObldVVXo0RlBpeFNyUE1Ndzg1aTJMVVp0XzlEV3kxRVJOaTIzc0RyUENoYUtrSEVDQTdXV3czNUg0R3hycmFZWjJnUGp0cTNzQkRaaHREcnpKbTRFc25PQmkwTlpfZ3g2eDhNbVhZbnd4bEtSS2FKSVNpZldCdE5tNDlhc0I3RFBhUGJQSEp6dER1NFN6SU5PN015TXhnZjg4SHJyRWQwSXNYYWFKWnY3OGVIdDJZQ1lrcE91SWdmaFI0UW5Ndw?oc=5)
+
+---
+
+### [Newborn Screening Metabolites Flagged Growth-Restricted Babies and Severe Preeclampsia - 2 Minute Medicine](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaFhJdDVETGpDcWtOQ0UzbkhOYzEzOE9MbS1fY1RsTVRDTnlFSWszclFtVnNxdkg5SXlJLXFuYVpTNXZtX3RmZVJKazZjakpfTDBxeW0zM3lsUjBXbHFhdUhzRlo0RU8taDdkODBwbmVXRG1DYTY0ZzVOSUtrQWcxSUNuSGttOFJlWGdmNTg1QnBoejg5WFVHaFc2LTVOU0Mwb0hHVnBscVlLMUZZZDBkUWhDMnY1TnhTc0Vj?oc=5)
+
+2026-12-31
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaFhJdDVETGpDcWtOQ0UzbkhOYzEzOE9MbS1fY1RsTVRDTnlFSWszclFtVnNxdkg5SXlJLXFuYVpTNXZtX3RmZVJKazZjakpfTDBxeW0zM3lsUjBXbHFhdUhzRlo0RU8taDdkODBwbmVXRG1DYTY0ZzVOSUtrQWcxSUNuSGttOFJlWGdmNTg1QnBoejg5WFVHaFc2LTVOU0Mwb0hHVnBscVlLMUZZZDBkUWhDMnY1TnhTc0Vj?oc=5)
+
+---
+
+### [DFW TV reporter talks about battle with postpartum preeclampsia](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUWw0WFlRbmtReUtubkdpdEEteGFwOC1lZ3RybXBGc21ZMlhBQllpeXVJTzItclNiMUR1WmozODlFSndCLV9kT2lLU0g3XzB0VzhNd0tnczBDQlJJeExxTVEtSWxDaWNEWWZPS0Iwa3I0bDNQY0JQTjQ5VzBHUGVVeFZxbTMxdzlKVnpCdg?oc=5)
+
+2026-12-31
+
+Source: [mikemcguff.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUWw0WFlRbmtReUtubkdpdEEteGFwOC1lZ3RybXBGc21ZMlhBQllpeXVJTzItclNiMUR1WmozODlFSndCLV9kT2lLU0g3XzB0VzhNd0tnczBDQlJJeExxTVEtSWxDaWNEWWZPS0Iwa3I0bDNQY0JQTjQ5VzBHUGVVeFZxbTMxdzlKVnpCdg?oc=5)
+
+---
+
+### [CBS News Texas' Dawn White shares her near-death experience with postpartum preeclampsia - CBS News](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRnd1eHd6OGd5VW5TMWdLeHhOcWxGaklhYjJ1QVRGUWppVVh3Ynhia29RcjJDaE02ZW9rekJvMThSMWVmQXZXcWF4Q3lDOFA0ZUJ1WVdKajdzTjFtbjcxVmxQUGZfNXJXZ3ZLUkQwNlpQRzcyMVhDWi1CeWpkbUljbDV0U0hnWGVvM0RVajZaRXRzRU1MQUQyb19MWjloWWV2MU5vX3pmQVdnc05WaUJOQU9ha2RyVUtmQVBSTFBoQVZzbFk4?oc=5)
+
+2026-12-30
+
+Source: [CBS News](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRnd1eHd6OGd5VW5TMWdLeHhOcWxGaklhYjJ1QVRGUWppVVh3Ynhia29RcjJDaE02ZW9rekJvMThSMWVmQXZXcWF4Q3lDOFA0ZUJ1WVdKajdzTjFtbjcxVmxQUGZfNXJXZ3ZLUkQwNlpQRzcyMVhDWi1CeWpkbUljbDV0U0hnWGVvM0RVajZaRXRzRU1MQUQyb19MWjloWWV2MU5vX3pmQVdnc05WaUJOQU9ha2RyVUtmQVBSTFBoQVZzbFk4?oc=5)
+
+---
 
 ### [CBS News Texas' Dawn White shares her near-death experience with postpartum preeclampsia - CBS News](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeklrVWZlUk9qNWVONjAwY1ZvZV9DcjZfNDNwcHd0WkNKcjc4Q0xJOEx0NlpRLTRQU1lFTVN3YXRoUy1UV2c2Z21SSDBSUlJfOGZoTjVJRUNiTUhnV3V6OGVtbXpBcjhQR3JkSlk0dVBOd1ExNzdfdG11RlMwS3luWEFaUnJaTl95S3ZiUFc2dkNHbXY1NEU0ZndPRW9lSXRJOXBpeF9BT0hFbktCZTVhdTdEdFMybnRtTVJJck4xcFd2QQ?oc=5)
 

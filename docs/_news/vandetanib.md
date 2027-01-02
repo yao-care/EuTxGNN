@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Vandetanib. 10 predicted indications."
 permalink: /news/vandetanib/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Vandetanib News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Vandetanib?">
-<strong>Vandetanib</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
+<strong>Vandetanib</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Vandetanib with the latest h
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
 
 ### [Higher GBP5 Linked to Aggressive Features and PD-L1 in ccRCC](https://news.google.com/rss/articles/CBMijgFBVV95cUxPUDFVQk5VM0p1Q3RZVzU2c3NKdk9zR2NBV3IzZkxuR1dPOVZsaElORjlYeU9mQmpITXFyWnlyMTB5dE5iaWJ4ZFdFMzVuakVscUJ1V3ZTMDdWNjBnNTNCMlg1ZGFjbW1ockJMQUtxQXRxTVZ0bDBuRkdmYnZVWk0zUFFHZzZLVU9mdUJtYWdn?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Vandetanib with the latest h
 <span class="news-basis">Link: “ccRCC” → predicted indication “clear cell renal carcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxPUDFVQk5VM0p1Q3RZVzU2c3NKdk9zR2NBV3IzZkxuR1dPOVZsaElORjlYeU9mQmpITXFyWnlyMTB5dE5iaWJ4ZFdFMzVuakVscUJ1V3ZTMDdWNjBnNTNCMlg1ZGFjbW1ockJMQUtxQXRxTVZ0bDBuRkdmYnZVWk0zUFFHZzZLVU9mdUJtYWdn?oc=5)
+
+---
+
+### [Periodontal Disease Not Significantly Associated With Kidney Cancer Risk: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUzNHX29hS1BJTmd1SC1LMG1HZEQ4OEFNUVFyRTRaUU1WY3dRMUMxZGJaTDY3TUdkTkQ5dHNKV0hMZERNQjdueWZVNktoc0tvMTVHY2wwTk5vdmJFS0dpMWJYb1dGcUpsMXBuYmhuTXR4WXhDenRueW9PTnBVNFZyd3l0QTVxZkpncFk2aVVXMnpoWjBZMVdsam9rWU1DZjFWa0wyV3lpeGhPaVpXMkxjanBiS3g1cHktTFN2cnZWRnotZ3NvQ01hedIBzgFBVV95cUxPaXFjcXRXSXFvTVZxMTNKaUJ6RGlrRHB6QUpPY21yTHhoYjR3OEI4R3FBRnFHbk1qYlF2SVl0OFBERTdzRUpvQi1pTmR3TDF1QkZSTC1PdFAtWTdpbElzbnAzU0xOaktXM0NoSzhheDFFb2p1MWZQUWp3ZjhVblllNFRuMkVBVEI0U2wtUUNsbFU3VUtLX3ktOTRwVmdkNnZ2X0ZyLTF1N09aM3lEdDFFdTFhTDJIemluRmo3NHVnRFpxZjFGYTBkUE1ENjhIdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUzNHX29hS1BJTmd1SC1LMG1HZEQ4OEFNUVFyRTRaUU1WY3dRMUMxZGJaTDY3TUdkTkQ5dHNKV0hMZERNQjdueWZVNktoc0tvMTVHY2wwTk5vdmJFS0dpMWJYb1dGcUpsMXBuYmhuTXR4WXhDenRueW9PTnBVNFZyd3l0QTVxZkpncFk2aVVXMnpoWjBZMVdsam9rWU1DZjFWa0wyV3lpeGhPaVpXMkxjanBiS3g1cHktTFN2cnZWRnotZ3NvQ01hedIBzgFBVV95cUxPaXFjcXRXSXFvTVZxMTNKaUJ6RGlrRHB6QUpPY21yTHhoYjR3OEI4R3FBRnFHbk1qYlF2SVl0OFBERTdzRUpvQi1pTmR3TDF1QkZSTC1PdFAtWTdpbElzbnAzU0xOaktXM0NoSzhheDFFb2p1MWZQUWp3ZjhVblllNFRuMkVBVEI0U2wtUUNsbFU3VUtLX3ktOTRwVmdkNnZ2X0ZyLTF1N09aM3lEdDFFdTFhTDJIemluRmo3NHVnRFpxZjFGYTBkUE1ENjhIdw?oc=5)
 
 ---
 

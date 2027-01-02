@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Baricitinib. 2 predicted indications."
 permalink: /news/baricitinib/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Baricitinib News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Baricitinib?">
-<strong>Baricitinib</strong> currently has <strong>45 news articles</strong>, with 2 predicted indications.
+<strong>Baricitinib</strong> currently has <strong>44 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Baricitinib with the latest 
 <p><a href="{{ '/drugs/baricitinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (44)
 
 ### [Die wichtigsten Online-Events im Januar 2027 bei Schuppenflechte oder Psoriasis arthritis](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaGRsOXNFT2praG13dEVndFAwNmJ6R0FFMUhwTHdsV3ZKU3RDLXhweVhSdnBlNTcyYzBGVkhOZXFrNGpJTm04eE9Xa3E3d21RSElhblR1eV9YYjNIQmZHVVhOdXM5OFMxM2R2ZDdxS1A1NEtFRmRUZHg5anZDemtGZWNiNjdWLUlWM1IzajMwcy03cmh2MXpVRS1vWEFpLVkzZE0tQUR6eEZBRDg5aVBQVm42NTdNTFpPSlVSLS1TTmxLQ2VRSWFNWGJVR3l6TFhyVU1LYVBhZUY?oc=5)
 
@@ -473,16 +473,6 @@ Source: [La Nueva España](https://news.google.com/rss/articles/CBMiswFBVV95cUxQ
 <span class="news-basis">Link: “artritis” → original (approved) indication</span>
 
 Source: [El Correo Gallego](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMWhjaFhFNE5zQnJteVR5djg0VDZGRDludVJvWlFLMzhsWXdXU1VUR2ZrTlRLRllldWhmVU1DbWNWNTZ6dnoxOUVnd0hUa2swRXN4RDd4bjZfdHNlYWw0V0tULVNzb3VGMklMekExVVFmcVRiUDVaTU9HVllBTldXbDFtdm9UNFJ4R3RrUjV1N1VvYzlHRTlSeWNlT0ttUUNTZXpBLTN1ancyd3pUdHdUYlVob1dqRkMtajFsc19Ncmwxb3fSAcgBQVVfeXFMTWo0VFpFeG10aURvSTRGemcweEt3a2VpaFY5Um9MOHdUMTBJSEFOOUJjYmVkVGVUZTFWMG9mZHQ2OXNuVzUtSm1NZGVvc1ZmTS1wUk85SGZsek43SVhmYThaclRnLVh5V1BUdWh3Uldwdl9sUXhLb0prLWx4V25SQTk1WWU4eUxNUlphN1QwZ0ZuODU1TEVjcm1lOU5oMHNiV2pmbkhDMjBhalNsNGpobFRpLTN0ZVVrZlhnZndKRTdfLWFnZ2dCNnc?oc=5)
-
----
-
-### [Korea expands coverage of UCB’s Bimzelx to treat psoriatic arthritis and ankylosing spondylitis - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16NDBoYWxnbU1LTDdHVnA2VzA2QXlSb1lmRWNkdmptMGVCdFpLelJneFV0X3FRSFFDbFB6NnBZSHoyNWVzUFBhTi1OWnNfSHhiZ0g4NEpoa1RXZ01kV2lmRURYYTRIdmpxMmdzX0ln0gFyQVVfeXFMTW1JSndBYkhEVExCMEpENHVEMVdZeEhHWmpPam0ycWc5elIwaTJOazd1RjVvYk5zUlQzYnk4Y3plSG9VdXJCbnJrUHpCZjZ2MHV3VE1BVUVRNUdLbVFKMzJnLUlqMko4Zi1BUEFIYU9penV3?oc=5)
-
-2026-12-03 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">ankylosing spondylitis</span>
-
-<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
-
-Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16NDBoYWxnbU1LTDdHVnA2VzA2QXlSb1lmRWNkdmptMGVCdFpLelJneFV0X3FRSFFDbFB6NnBZSHoyNWVzUFBhTi1OWnNfSHhiZ0g4NEpoa1RXZ01kV2lmRURYYTRIdmpxMmdzX0ln0gFyQVVfeXFMTW1JSndBYkhEVExCMEpENHVEMVdZeEhHWmpPam0ycWc5elIwaTJOazd1RjVvYk5zUlQzYnk4Y3plSG9VdXJCbnJrUHpCZjZ2MHV3VE1BVUVRNUdLbVFKMzJnLUlqMko4Zi1BUEFIYU9penV3?oc=5)
 
 ---
 

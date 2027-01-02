@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Varenicline. 10 predicted indications."
 permalink: /news/varenicline/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Varenicline News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Varenicline with the latest 
 
 ## Related News (50)
 
+### [Blood test may help predict pulmonary hypertension risk - Medical Dialogues](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWpTTVEyTjI5TlRPWW8wM0o0U05PaG5DWW1pdHpzbktJeEJzYU03el9CSXJGTDNaLTYwSHNvY3h1cDRTVThqTTREeHRjR01fN3BRb2VZTUZrbGRvcWFSNW9pT2gxX1ZvczRhMnBDczRRVWI0SGo1MHFwZHItcHN3akRYUVBXd0pRNTdxXzdUbW5Ec1lRWHBaQUJXSkw1V1JjV29KUUlyWU5OX0HSAbABQVVfeXFMTlR4T2dyQVJwYlUyakhEVjlWRmd4UTdpTW5PVERhenpVdExuOXF6VUtJRlJfVUZ5ajdIQkhOaFlyUDZhUzkyMjdwTm8yTUFLaGgzN2RoY3AzU1l4U1JjeHJQank2dnpSd3dTbjlVakpfUEhRdjdBUWR4d2xQWUNlNVM5NTNsOXJBU04yRkVsUWdWU2ItdDhnREM3eWlsbjhjSWE5dG1hOVhVTk1Uc0lKRUs?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWpTTVEyTjI5TlRPWW8wM0o0U05PaG5DWW1pdHpzbktJeEJzYU03el9CSXJGTDNaLTYwSHNvY3h1cDRTVThqTTREeHRjR01fN3BRb2VZTUZrbGRvcWFSNW9pT2gxX1ZvczRhMnBDczRRVWI0SGo1MHFwZHItcHN3akRYUVBXd0pRNTdxXzdUbW5Ec1lRWHBaQUJXSkw1V1JjV29KUUlyWU5OX0HSAbABQVVfeXFMTlR4T2dyQVJwYlUyakhEVjlWRmd4UTdpTW5PVERhenpVdExuOXF6VUtJRlJfVUZ5ajdIQkhOaFlyUDZhUzkyMjdwTm8yTUFLaGgzN2RoY3AzU1l4U1JjeHJQank2dnpSd3dTbjlVakpfUEhRdjdBUWR4d2xQWUNlNVM5NTNsOXJBU04yRkVsUWdWU2ItdDhnREM3eWlsbjhjSWE5dG1hOVhVTk1Uc0lKRUs?oc=5)
+
+---
+
 ### [Substantial Hair Regrowth in Severe Alopecia Areata With Siddha Medicine: A Case Report on Integrative Dermatology](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPemtRX213LWh4Ny10SktvTloyaWdIOXd1SXB5WUlmYUxvOFF5T1IyclBqTXV1UndDNjExQ05jVW5VX2NCRUo3M2U1Mzh2aXVDVXZsQ1ZWRWpudUN6WW5rS1pGSjk5TFMxYmhKTmphTEFmb1JLTjFiMnFYdG9RTWJwYmd2Z1RnTTUxMS1kRHJUeHdERDZJcFpsdGlRMHFSeXF4NFhHdElhUmIzMHRQUTFZRm9HZS1MMVZHN3JmaFNuRVZvV2hhdEhUT2hIMkxxVElTSndQZDB2WXNub0lfZENTV3l5LW5fQ1U?oc=5)
 
 2026-12-31 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
@@ -71,6 +81,16 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc2dR
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [The Star Democrat](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQXdKd3VXakdzZ0R3bTFiNzNidlVZNXJKQWt0Wm5yQlMxbHl4aXZGejVqS2dWdzJPbGRiYU56cUlKTGVNVFNkMEVQQmlEQzRyaFdtZTM5cDVUaEFRdUx4d3M2WDYyc09RWW5fbGh0MWxrOWZhX0lVQmVrRlNTMWVZSE9kbzdxTERVcE9FWWlERWE4elVwU1U2eVBJS1ZrTDk5OTlmaDdwa29ZRzZPT2pSVmlqWXhBZDZWZ3RFaGdHWHh5Sjd1eWFFdGZqN2VFS0h0ZTRvaEUxRDZKdFk2R29F?oc=5)
+
+---
+
+### [Woman with asthma and pulmonary hypertension has breathing trouble, Gettysburg PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjl0bEFhZmVyWVhFWHVvQzBlelVPUkpwdVJ2RlF0c3dndzdlSHUycHVFcnNIYUFic2U4Rkw4SmpKUzE4bTJ5SGlyX28yRG1wQ2w2Vm9sYzdxMWVCNEVqdENjZmxBSmZmXzhXVjhjcEZJWTlnVjdPTWNfY0Z5QUhzVDJ4Ti1KeTFvSFFkX29DLXBud2w3UDBkeldRQmxQT21XWV9HeG1oNTZ1b0NiZnhUX2hWSDF6Ti1WczBmNHJCdG5STjhLTG5NakZLM1F0NFNrTkFSMWlRc1pBZms?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjl0bEFhZmVyWVhFWHVvQzBlelVPUkpwdVJ2RlF0c3dndzdlSHUycHVFcnNIYUFic2U4Rkw4SmpKUzE4bTJ5SGlyX28yRG1wQ2w2Vm9sYzdxMWVCNEVqdENjZmxBSmZmXzhXVjhjcEZJWTlnVjdPTWNfY0Z5QUhzVDJ4Ti1KeTFvSFFkX29DLXBud2w3UDBkeldRQmxQT21XWV9HeG1oNTZ1b0NiZnhUX2hWSDF6Ti1WczBmNHJCdG5STjhLTG5NakZLM1F0NFNrTkFSMWlRc1pBZms?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOemtlUn
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNjVJUndxOGJxdVQyVTdPazJMRkY4bWlRZThYX3FFNVIySnc4Wks2ZWtGYUp3Sl9maUptdzF4R3RVRU94Q09Gd3JacnFlZjd2VjllMl9MNlg3MFB4SGJneFF4Nms4LVlWdk9nWDI4S1VJQXJmQUtMeEZFY1cwU1I4dGZJMnN5Tk1sZ0dPMGNEMlRQX29KZkZ1bHVaZG5wcGZyZ25peF8xcUxyTl9JQnNzMUhjVQ?oc=5)
-
----
-
-### [Hims Headstart: A Low-Dose Chew to Prevent Hair Loss - Men's Journal](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSGVRaHJLQ29EOU11cENWWFRzMFBBd1cyckpfWTBmZl9tUWd0d3NqNjJDX05KanRKQ1JpckpjNEVuMzNlb0RkdlE1TjFJNk96NVYwc1NiNjNhV2k0LWt4VWthM21ZZVlRZDhRdFBXOFQxb1BLWEpzcjhXQWpfSUxtRS0xYnFuSmdEZWtv?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Men's Journal](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSGVRaHJLQ29EOU11cENWWFRzMFBBd1cyckpfWTBmZl9tUWd0d3NqNjJDX05KanRKQ1JpckpjNEVuMzNlb0RkdlE1TjFJNk96NVYwc1NiNjNhV2k0LWt4VWthM21ZZVlRZDhRdFBXOFQxb1BLWEpzcjhXQWpfSUxtRS0xYnFuSmdEZWtv?oc=5)
-
----
-
-### [Absci Reports Positive Interim Phase 1/2a Data For ABS-201 In Pattern Hair Loss; Stock Plunges](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZVRYVXBkUlFpVkdEOHgzaS1kNUhCdE5SQUZwRHlTeU5QWU94YVlMT2ZNVnhRVHotcGtiVGZBQjh6MUNDUGFOYzNlWG13c3Nsd2U2eF9VMXdwNTd4R3c1NE9zWFg2QWpIUmhpRFlaM1BHMngtQ2JzRVBOeG1YbXVYOW9rczZGQ2F4cVI0ell3VlczamcwTkpZU1BWUHBBMGJJTEcwblRzbTg5MGVxYllsUlU0TWR3Q2VKbmc?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Nasdaq](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZVRYVXBkUlFpVkdEOHgzaS1kNUhCdE5SQUZwRHlTeU5QWU94YVlMT2ZNVnhRVHotcGtiVGZBQjh6MUNDUGFOYzNlWG13c3Nsd2U2eF9VMXdwNTd4R3c1NE9zWFg2QWpIUmhpRFlaM1BHMngtQ2JzRVBOeG1YbXVYOW9rczZGQ2F4cVI0ell3VlczamcwTkpZU1BWUHBBMGJJTEcwblRzbTg5MGVxYllsUlU0TWR3Q2VKbmc?oc=5)
 
 ---
 

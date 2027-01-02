@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Bosentan. 8 predicted indications."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Bosentan News
@@ -41,6 +41,26 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Blood test may help predict pulmonary hypertension risk - Medical Dialogues](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWpTTVEyTjI5TlRPWW8wM0o0U05PaG5DWW1pdHpzbktJeEJzYU03el9CSXJGTDNaLTYwSHNvY3h1cDRTVThqTTREeHRjR01fN3BRb2VZTUZrbGRvcWFSNW9pT2gxX1ZvczRhMnBDczRRVWI0SGo1MHFwZHItcHN3akRYUVBXd0pRNTdxXzdUbW5Ec1lRWHBaQUJXSkw1V1JjV29KUUlyWU5OX0HSAbABQVVfeXFMTlR4T2dyQVJwYlUyakhEVjlWRmd4UTdpTW5PVERhenpVdExuOXF6VUtJRlJfVUZ5ajdIQkhOaFlyUDZhUzkyMjdwTm8yTUFLaGgzN2RoY3AzU1l4U1JjeHJQank2dnpSd3dTbjlVakpfUEhRdjdBUWR4d2xQWUNlNVM5NTNsOXJBU04yRkVsUWdWU2ItdDhnREM3eWlsbjhjSWE5dG1hOVhVTk1Uc0lKRUs?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWpTTVEyTjI5TlRPWW8wM0o0U05PaG5DWW1pdHpzbktJeEJzYU03el9CSXJGTDNaLTYwSHNvY3h1cDRTVThqTTREeHRjR01fN3BRb2VZTUZrbGRvcWFSNW9pT2gxX1ZvczRhMnBDczRRVWI0SGo1MHFwZHItcHN3akRYUVBXd0pRNTdxXzdUbW5Ec1lRWHBaQUJXSkw1V1JjV29KUUlyWU5OX0HSAbABQVVfeXFMTlR4T2dyQVJwYlUyakhEVjlWRmd4UTdpTW5PVERhenpVdExuOXF6VUtJRlJfVUZ5ajdIQkhOaFlyUDZhUzkyMjdwTm8yTUFLaGgzN2RoY3AzU1l4U1JjeHJQank2dnpSd3dTbjlVakpfUEhRdjdBUWR4d2xQWUNlNVM5NTNsOXJBU04yRkVsUWdWU2ItdDhnREM3eWlsbjhjSWE5dG1hOVhVTk1Uc0lKRUs?oc=5)
+
+---
+
+### [Woman with asthma and pulmonary hypertension has breathing trouble, Gettysburg PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjl0bEFhZmVyWVhFWHVvQzBlelVPUkpwdVJ2RlF0c3dndzdlSHUycHVFcnNIYUFic2U4Rkw4SmpKUzE4bTJ5SGlyX28yRG1wQ2w2Vm9sYzdxMWVCNEVqdENjZmxBSmZmXzhXVjhjcEZJWTlnVjdPTWNfY0Z5QUhzVDJ4Ti1KeTFvSFFkX29DLXBud2w3UDBkeldRQmxQT21XWV9HeG1oNTZ1b0NiZnhUX2hWSDF6Ti1WczBmNHJCdG5STjhLTG5NakZLM1F0NFNrTkFSMWlRc1pBZms?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjl0bEFhZmVyWVhFWHVvQzBlelVPUkpwdVJ2RlF0c3dndzdlSHUycHVFcnNIYUFic2U4Rkw4SmpKUzE4bTJ5SGlyX28yRG1wQ2w2Vm9sYzdxMWVCNEVqdENjZmxBSmZmXzhXVjhjcEZJWTlnVjdPTWNfY0Z5QUhzVDJ4Ti1KeTFvSFFkX29DLXBud2w3UDBkeldRQmxQT21XWV9HeG1oNTZ1b0NiZnhUX2hWSDF6Ti1WczBmNHJCdG5STjhLTG5NakZLM1F0NFNrTkFSMWlRc1pBZms?oc=5)
+
+---
 
 ### [Pulmonary hypertension: Why it can be hard to diagnose - WHP Harrisburg](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdndaOVJtbVZDSThCTFFMc0hPenQtY2RXUjBkU0RKam8xOHZZN29aVlNHQ1RXTGRLQk05ZVhraUJDV0VIaV9PbkVIRXFfYVlGQmZhNzJhVXBzY3k0V0IxWjRNYkd2NEJHZlVEMU9KVnN2dUNnWlJrc3NEQ0tTbGNkekpZM1V1SUVESW9JX09DUkhfcFNDZ0xsVFJrazFOejhBTlZNMg?oc=5)
 
@@ -519,26 +539,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtC
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZbHI1NjUzSkl1WkZueHNiNUJYSC1EVUJuR2dodzVBak5qbE5uMkl4VzZBcU5fbFhPXzIzTVUtRmRqekl0UTVQWm1VeDU1NUZrNzdEaC1vbXFvUmRiNkVN?oc=5)
-
----
-
-### [Bluthochdruck erkennen, messen und behandeln: Bielefelder Ärztin gibt Tipps - Neue Westfälische](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmhldkEyN0d5M0RZNzRxTWJGU2FSVGtHandHV3MtdWxPb3dCMGdoRWNRUVFNZGVaQW5OaE0wUGpWLU5ZbDZ1RXdUMWN1aDZmM2c5WGYwUVcxVk5PMndERGlFYVZvS0NfZWZwRE9INmdDZTdNaDlHb3JCQVJiakF2SjJvY2pxMjIxazNRZmZxRlNsem5relllcHlHdURBMFN1YVc1YjVOUEN2ZWJHUG9Hbjdpcldfd1dk?oc=5)
-
-2026-12-09 <span class="news-indication-tag">Bluthochdruck</span>
-
-<span class="news-basis">Link: “Bluthochdruck” → original (approved) indication</span>
-
-Source: [Neue Westfälische](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmhldkEyN0d5M0RZNzRxTWJGU2FSVGtHandHV3MtdWxPb3dCMGdoRWNRUVFNZGVaQW5OaE0wUGpWLU5ZbDZ1RXdUMWN1aDZmM2c5WGYwUVcxVk5PMndERGlFYVZvS0NfZWZwRE9INmdDZTdNaDlHb3JCQVJiakF2SjJvY2pxMjIxazNRZmZxRlNsem5relllcHlHdURBMFN1YVc1YjVOUEN2ZWJHUG9Hbjdpcldfd1dk?oc=5)
-
----
-
-### [Caramel E150a, curcumine, carmin : les colorants vont de pair avec un risque d'hypertension 39 % plus élevé, selon l'Inserm](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVDVWel9wRDNROW8wVFRHMW5xcUtFeEh4b0pjVFkxVDFEWk80X0V6aFdVMEo1WlgyZ050enVOejZ3ZGdHX1lXTUV1MF81SHpWN3VTS0NtMHVEdnpsM2c2RWJ1UF9TbW9ERjA0UWgzQk8xQWpObmkwelZORV9QVHR0S1J1d29Zb1E2N21kZnZla0VNYlZHUC05X1NCeWYwS1c2REIwc1BNR3hacWpOcW92aXN2SU5Mc0ZkMzVaZFBLLXYzSnFkR3ZrdXBabUczLXNlZWxuRjcxUQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">diabète</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [JeChange](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVDVWel9wRDNROW8wVFRHMW5xcUtFeEh4b0pjVFkxVDFEWk80X0V6aFdVMEo1WlgyZ050enVOejZ3ZGdHX1lXTUV1MF81SHpWN3VTS0NtMHVEdnpsM2c2RWJ1UF9TbW9ERjA0UWgzQk8xQWpObmkwelZORV9QVHR0S1J1d29Zb1E2N21kZnZla0VNYlZHUC05X1NCeWYwS1c2REIwc1BNR3hacWpOcW92aXN2SU5Mc0ZkMzVaZFBLLXYzSnFkR3ZrdXBabUczLXNlZWxuRjcxUQ?oc=5)
 
 ---
 

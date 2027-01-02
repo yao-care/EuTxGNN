@@ -3,9 +3,9 @@ layout: default
 title: "high blood pressure (hypertension) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about high blood pressure (hypertension). 45 articles, 6 related drugs."
+description: "Health news about high blood pressure (hypertension). 47 articles, 6 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # high blood pressure (hypertension) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about high blood pressure (hypertension)?">
-<strong>high blood pressure (hypertension)</strong> currently has <strong>45 news articles</strong> and 6 related drugs.
+<strong>high blood pressure (hypertension)</strong> currently has <strong>47 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,23 @@ This page brings together the latest health news about “high blood pressure”
 </ul>
 </div>
 
-## Related News (45)
+## Related News (47)
+
+### [Blood test may help predict pulmonary hypertension risk - Medical Dialogues](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWpTTVEyTjI5TlRPWW8wM0o0U05PaG5DWW1pdHpzbktJeEJzYU03el9CSXJGTDNaLTYwSHNvY3h1cDRTVThqTTREeHRjR01fN3BRb2VZTUZrbGRvcWFSNW9pT2gxX1ZvczRhMnBDczRRVWI0SGo1MHFwZHItcHN3akRYUVBXd0pRNTdxXzdUbW5Ec1lRWHBaQUJXSkw1V1JjV29KUUlyWU5OX0HSAbABQVVfeXFMTlR4T2dyQVJwYlUyakhEVjlWRmd4UTdpTW5PVERhenpVdExuOXF6VUtJRlJfVUZ5ajdIQkhOaFlyUDZhUzkyMjdwTm8yTUFLaGgzN2RoY3AzU1l4U1JjeHJQank2dnpSd3dTbjlVakpfUEhRdjdBUWR4d2xQWUNlNVM5NTNsOXJBU04yRkVsUWdWU2ItdDhnREM3eWlsbjhjSWE5dG1hOVhVTk1Uc0lKRUs?oc=5)
+
+2027-01-01
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWpTTVEyTjI5TlRPWW8wM0o0U05PaG5DWW1pdHpzbktJeEJzYU03el9CSXJGTDNaLTYwSHNvY3h1cDRTVThqTTREeHRjR01fN3BRb2VZTUZrbGRvcWFSNW9pT2gxX1ZvczRhMnBDczRRVWI0SGo1MHFwZHItcHN3akRYUVBXd0pRNTdxXzdUbW5Ec1lRWHBaQUJXSkw1V1JjV29KUUlyWU5OX0HSAbABQVVfeXFMTlR4T2dyQVJwYlUyakhEVjlWRmd4UTdpTW5PVERhenpVdExuOXF6VUtJRlJfVUZ5ajdIQkhOaFlyUDZhUzkyMjdwTm8yTUFLaGgzN2RoY3AzU1l4U1JjeHJQank2dnpSd3dTbjlVakpfUEhRdjdBUWR4d2xQWUNlNVM5NTNsOXJBU04yRkVsUWdWU2ItdDhnREM3eWlsbjhjSWE5dG1hOVhVTk1Uc0lKRUs?oc=5)
+
+---
+
+### [Woman with asthma and pulmonary hypertension has breathing trouble, Gettysburg PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjl0bEFhZmVyWVhFWHVvQzBlelVPUkpwdVJ2RlF0c3dndzdlSHUycHVFcnNIYUFic2U4Rkw4SmpKUzE4bTJ5SGlyX28yRG1wQ2w2Vm9sYzdxMWVCNEVqdENjZmxBSmZmXzhXVjhjcEZJWTlnVjdPTWNfY0Z5QUhzVDJ4Ti1KeTFvSFFkX29DLXBud2w3UDBkeldRQmxQT21XWV9HeG1oNTZ1b0NiZnhUX2hWSDF6Ti1WczBmNHJCdG5STjhLTG5NakZLM1F0NFNrTkFSMWlRc1pBZms?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjl0bEFhZmVyWVhFWHVvQzBlelVPUkpwdVJ2RlF0c3dndzdlSHUycHVFcnNIYUFic2U4Rkw4SmpKUzE4bTJ5SGlyX28yRG1wQ2w2Vm9sYzdxMWVCNEVqdENjZmxBSmZmXzhXVjhjcEZJWTlnVjdPTWNfY0Z5QUhzVDJ4Ti1KeTFvSFFkX29DLXBud2w3UDBkeldRQmxQT21XWV9HeG1oNTZ1b0NiZnhUX2hWSDF6Ti1WczBmNHJCdG5STjhLTG5NakZLM1F0NFNrTkFSMWlRc1pBZms?oc=5)
+
+---
 
 ### [Pulmonary hypertension: Why it can be hard to diagnose - WHP Harrisburg](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdndaOVJtbVZDSThCTFFMc0hPenQtY2RXUjBkU0RKam8xOHZZN29aVlNHQ1RXTGRLQk05ZVhraUJDV0VIaV9PbkVIRXFfYVlGQmZhNzJhVXBzY3k0V0IxWjRNYkd2NEJHZlVEMU9KVnN2dUNnWlJrc3NEQ0tTbGNkekpZM1V1SUVESW9JX09DUkhfcFNDZ0xsVFJrazFOejhBTlZNMg?oc=5)
 

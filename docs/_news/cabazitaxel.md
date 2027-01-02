@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Cabazitaxel. 10 predicted indications."
 permalink: /news/cabazitaxel/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Cabazitaxel News
@@ -50,7 +50,7 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1eGdrak1HaU0tS1VQdE5JM0w1OTBDczVuZjU0ejVtUkY1VkpwNDZFVGJBM3AyeVR0Q1ZEMGpmcEd5OENhUHFJTHpXcVV3WkdfMF9nLWp1RW16TTA?oc=5) · [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9adl94SlhsRUgtcU9ORFE3LXlDOXd0Nmg0QkFZSlJNQ0pPMXd1OTRya3d4SlkwOW5nQld3R0VLcE1Fd2R3SXY4UXZmUUdNT1BfWG9UUlVOVnRzM2I4b3c?oc=5)
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1eGdrak1HaU0tS1VQdE5JM0w1OTBDczVuZjU0ejVtUkY1VkpwNDZFVGJBM3AyeVR0Q1ZEMGpmcEd5OENhUHFJTHpXcVV3WkdfMF9nLWp1RW16TTA?oc=5)
 
 ---
 

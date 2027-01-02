@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dexrazoxane. 10 predicted indications."
 permalink: /news/dexrazoxane/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Dexrazoxane News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Dexrazoxane?">
-<strong>Dexrazoxane</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Dexrazoxane</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [72-year-old male transferred with pyelonephritis, Overland Park KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQTzU3LVV5ZWVtMHdaeFN4YzkwcDVNb296a1hmUy1GOHdSbkx3MlJvdW5LWm5qVnNmQmhxdFJVX1dvQlJEWUczbUpFRUhLd3QyLVpIa2JjOU96ZXNCcjEzbnY4Q2hCTHVXMUxzUWlpSy05ZnBTUDNOa29PMjI4bFJOd1Vmd1hGdjdzRWxoN2tlVmh1OTcwMDV1OERTdkYta3pVbmQwRVFSNnNXS3hwTFJRcGREdFJmbTZYcUlfQ3FiSXU0TURHaGlZ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">pyelonephritis</span>
+
+<span class="news-basis">Link: “pyelonephritis” → predicted indication “pyelonephritis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQTzU3LVV5ZWVtMHdaeFN4YzkwcDVNb296a1hmUy1GOHdSbkx3MlJvdW5LWm5qVnNmQmhxdFJVX1dvQlJEWUczbUpFRUhLd3QyLVpIa2JjOU96ZXNCcjEzbnY4Q2hCTHVXMUxzUWlpSy05ZnBTUDNOa29PMjI4bFJOd1Vmd1hGdjdzRWxoN2tlVmh1OTcwMDV1OERTdkYta3pVbmQwRVFSNnNXS3hwTFJRcGREdFJmbTZYcUlfQ3FiSXU0TURHaGlZ?oc=5)
+
+---
 
 ### [Warning of drug shortage for catch-all bronchitis, pneumonia, & sinusitis remedy - The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Duloxetine News
@@ -134,6 +134,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOb2V0MF
 
 ---
 
+### [El cáncer gana importancia como complicación a largo plazo de la diabetes tipo 2](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSUkxQzJfU2lmbVJieWcxa01jNUJuQXQtc3R2TE5JTVVvZUhNcUVfRjVma3FYYTZmSkplQ0RXNUFGQzZjX2FzX1ljbmV5eFc0UkF1MlRzOFFWYk4zejIydEx1Y1lYV1dyYkpsT0s1Qm5yckdnTnJ3VVBQTlFEMDc4YnhpWmswLVpuVFBuRTRIeHhySlRzOERlNTJmREFtcjROSVZPV0swUjZvci11R3hJVUNyTldBbHJuVW1IR3o4OTZpTmZlemRnN0N1VmxpMmF5MWc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Infosalus](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSUkxQzJfU2lmbVJieWcxa01jNUJuQXQtc3R2TE5JTVVvZUhNcUVfRjVma3FYYTZmSkplQ0RXNUFGQzZjX2FzX1ljbmV5eFc0UkF1MlRzOFFWYk4zejIydEx1Y1lYV1dyYkpsT0s1Qm5yckdnTnJ3VVBQTlFEMDc4YnhpWmswLVpuVFBuRTRIeHhySlRzOERlNTJmREFtcjROSVZPV0swUjZvci11R3hJVUNyTldBbHJuVW1IR3o4OTZpTmZlemRnN0N1VmxpMmF5MWc?oc=5)
+
+---
+
 ### [One Diabetes Drug Seems to Also Protect Against Heart Attack And Stroke. Here's Why. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMib0FVX3lxTE15RlZEal9yUG83YTNzN2ZOSTN3b0w4amktanQxN1lQT3lrYzlHeWxZb0g1ZVZzMXMxY2pVd3VjSF8zZkhVNWp4bWhuNDAwNHhDbk5oTnZEdkpiNkhxaXN6RFFUc0o2QXJza3I0YWFDMA?oc=5)
 
 2026-12-28 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">stroke</span>
@@ -141,6 +151,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOb2V0MF
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMib0FVX3lxTE15RlZEal9yUG83YTNzN2ZOSTN3b0w4amktanQxN1lQT3lrYzlHeWxZb0g1ZVZzMXMxY2pVd3VjSF8zZkhVNWp4bWhuNDAwNHhDbk5oTnZEdkpiNkhxaXN6RFFUc0o2QXJza3I0YWFDMA?oc=5)
+
+---
+
+### [Cómo cuidar la vista en Navidad, según los expertos: de vigilar la diabetes a cómo afecta el sedentarismo](https://news.google.com/rss/articles/CBMiywFBVV95cUxNWjZ3bG9GVENvQUl1T2UzblRfVHhiVXFiWER5MFYyNTRFU01mR0ljSXc3UDFENGxveHZTeHN4SFNuSnNxWTI3dkRUQzgyVG9CSV80MGU5VU1HNnBuejJTYzcySVdxM1c2eGFnTm9fd01QU0tRV2dHZEV3WFI5b0tMenJHWllMZXhQbGVGVXFxSEp1VVJwd2xMc0tibmJzT2ZJTHV3bEE3MVA0eWxuRm1Fc3BMYnFUTl9RZWM2V1R5ZnpWV2NLZGVzSGRmOA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Telecinco](https://news.google.com/rss/articles/CBMiywFBVV95cUxNWjZ3bG9GVENvQUl1T2UzblRfVHhiVXFiWER5MFYyNTRFU01mR0ljSXc3UDFENGxveHZTeHN4SFNuSnNxWTI3dkRUQzgyVG9CSV80MGU5VU1HNnBuejJTYzcySVdxM1c2eGFnTm9fd01QU0tRV2dHZEV3WFI5b0tMenJHWllMZXhQbGVGVXFxSEp1VVJwd2xMc0tibmJzT2ZJTHV3bEE3MVA0eWxuRm1Fc3BMYnFUTl9RZWM2V1R5ZnpWV2NLZGVzSGRmOA?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNGEw
 <span class="news-basis">Link: “diabetic” → original (approved) indication</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0xHU3YtTGdwNTJCSVhmRWhlMXEyVFZvXzJ1S05ybjBod2V5WWo2c2J6TzZYcE43QUloLUtucHRyZExIZHY5ak1WVnpEUFlzQVZTdk9EQ1FTZE1KVFJzNmhFNXB0TjMzYkx3cEhHWGE5MzJiTXR6c3dhaFQtTWpIQkhRUmhwOTVfV25hZldLNkg5X3FlUTFJ?oc=5)
-
----
-
-### [Natale e diabete: i consigli degli esperti per evitare i picchi di glicemia senza rinunciare a panettone e pandoro](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVU01R2dhYTVUS1p5S29JOFlCMXNmVHY0SnZuc0gxUHUtUTQ2bjc5M1pXb1RCQTRtQlAyX0dNN3U5cDV3S0tkazdQY0VOaU5TemVRMHFQZVVzWTN1YnIzZXgzVVhBeFRITXRMSnVKTHFVR2RxYlNiQXFyOE5HdExMOVhIZGlsLUJqTnJBYUhBRTVfeXExUzlubTJUalpMdzFwSURPb2o3WWFjcmpwMk9DTXZ5cC1od3VfVjRZbDZ5cjdUMEp3VktWZHNjRWJ0SzZoaUxXUmJZMXU1c29tT1NOZDZRRVRteFVOay1EMlNwXzRCLW5XWUZtQWRB?oc=5)
-
-2026-12-21 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Link: “diabete” → original (approved) indication</span>
-
-Source: [Grazia](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVU01R2dhYTVUS1p5S29JOFlCMXNmVHY0SnZuc0gxUHUtUTQ2bjc5M1pXb1RCQTRtQlAyX0dNN3U5cDV3S0tkazdQY0VOaU5TemVRMHFQZVVzWTN1YnIzZXgzVVhBeFRITXRMSnVKTHFVR2RxYlNiQXFyOE5HdExMOVhIZGlsLUJqTnJBYUhBRTVfeXExUzlubTJUalpMdzFwSURPb2o3WWFjcmpwMk9DTXZ5cC1od3VfVjRZbDZ5cjdUMEp3VktWZHNjRWJ0SzZoaUxXUmJZMXU1c29tT1NOZDZRRVRteFVOay1EMlNwXzRCLW5XWUZtQWRB?oc=5)
-
----
-
-### [Healthy Diets Cut Heart, Diabetes Risks Regardless of Processing](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmVBTHhydDJqbmF1TUNxQllJdUd5Z0hMMGxpWS1qaGdYODQ0cXBUaV9nOFdSamc2ODNULXJYd3lWT25Xa0Z1d1oydXNYeUpwOWNSc2hINU9tVHRJY2lTLVBSZWdKVjNzN3lpeWF1YmZEYkNqVzI5MzcyRVUwR3dmSnBMUXNuVW15ZnMzanJyTVBnRmZT?oc=5)
-
-2026-12-21 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmVBTHhydDJqbmF1TUNxQllJdUd5Z0hMMGxpWS1qaGdYODQ0cXBUaV9nOFdSamc2ODNULXJYd3lWT25Xa0Z1d1oydXNYeUpwOWNSc2hINU9tVHRJY2lTLVBSZWdKVjNzN3lpeWF1YmZEYkNqVzI5MzcyRVUwR3dmSnBMUXNuVW15ZnMzanJyTVBnRmZT?oc=5)
 
 ---
 

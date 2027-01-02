@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about diabetic (diabetes mellitus). 50 articles, 10 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # diabetic (diabetes mellitus) News
@@ -76,11 +76,27 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOb2V0MF
 
 ---
 
+### [El cáncer gana importancia como complicación a largo plazo de la diabetes tipo 2](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSUkxQzJfU2lmbVJieWcxa01jNUJuQXQtc3R2TE5JTVVvZUhNcUVfRjVma3FYYTZmSkplQ0RXNUFGQzZjX2FzX1ljbmV5eFc0UkF1MlRzOFFWYk4zejIydEx1Y1lYV1dyYkpsT0s1Qm5yckdnTnJ3VVBQTlFEMDc4YnhpWmswLVpuVFBuRTRIeHhySlRzOERlNTJmREFtcjROSVZPV0swUjZvci11R3hJVUNyTldBbHJuVW1IR3o4OTZpTmZlemRnN0N1VmxpMmF5MWc?oc=5)
+
+2026-12-29
+
+Source: [Infosalus](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSUkxQzJfU2lmbVJieWcxa01jNUJuQXQtc3R2TE5JTVVvZUhNcUVfRjVma3FYYTZmSkplQ0RXNUFGQzZjX2FzX1ljbmV5eFc0UkF1MlRzOFFWYk4zejIydEx1Y1lYV1dyYkpsT0s1Qm5yckdnTnJ3VVBQTlFEMDc4YnhpWmswLVpuVFBuRTRIeHhySlRzOERlNTJmREFtcjROSVZPV0swUjZvci11R3hJVUNyTldBbHJuVW1IR3o4OTZpTmZlemRnN0N1VmxpMmF5MWc?oc=5)
+
+---
+
 ### [One Diabetes Drug Seems to Also Protect Against Heart Attack And Stroke. Here's Why. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMib0FVX3lxTE15RlZEal9yUG83YTNzN2ZOSTN3b0w4amktanQxN1lQT3lrYzlHeWxZb0g1ZVZzMXMxY2pVd3VjSF8zZkhVNWp4bWhuNDAwNHhDbk5oTnZEdkpiNkhxaXN6RFFUc0o2QXJza3I0YWFDMA?oc=5)
 
 2026-12-28
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMib0FVX3lxTE15RlZEal9yUG83YTNzN2ZOSTN3b0w4amktanQxN1lQT3lrYzlHeWxZb0g1ZVZzMXMxY2pVd3VjSF8zZkhVNWp4bWhuNDAwNHhDbk5oTnZEdkpiNkhxaXN6RFFUc0o2QXJza3I0YWFDMA?oc=5)
+
+---
+
+### [Cómo cuidar la vista en Navidad, según los expertos: de vigilar la diabetes a cómo afecta el sedentarismo](https://news.google.com/rss/articles/CBMiywFBVV95cUxNWjZ3bG9GVENvQUl1T2UzblRfVHhiVXFiWER5MFYyNTRFU01mR0ljSXc3UDFENGxveHZTeHN4SFNuSnNxWTI3dkRUQzgyVG9CSV80MGU5VU1HNnBuejJTYzcySVdxM1c2eGFnTm9fd01QU0tRV2dHZEV3WFI5b0tMenJHWllMZXhQbGVGVXFxSEp1VVJwd2xMc0tibmJzT2ZJTHV3bEE3MVA0eWxuRm1Fc3BMYnFUTl9RZWM2V1R5ZnpWV2NLZGVzSGRmOA?oc=5)
+
+2026-12-28
+
+Source: [Telecinco](https://news.google.com/rss/articles/CBMiywFBVV95cUxNWjZ3bG9GVENvQUl1T2UzblRfVHhiVXFiWER5MFYyNTRFU01mR0ljSXc3UDFENGxveHZTeHN4SFNuSnNxWTI3dkRUQzgyVG9CSV80MGU5VU1HNnBuejJTYzcySVdxM1c2eGFnTm9fd01QU0tRV2dHZEV3WFI5b0tMenJHWllMZXhQbGVGVXFxSEp1VVJwd2xMc0tibmJzT2ZJTHV3bEE3MVA0eWxuRm1Fc3BMYnFUTl9RZWM2V1R5ZnpWV2NLZGVzSGRmOA?oc=5)
 
 ---
 
@@ -417,22 +433,6 @@ Source: [خبرگزاری آنا](https://news.google.com/rss/articles/CBMikgFBV
 2026-12-19
 
 Source: [Mondosanità](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcktVMTUwUmh1Zk9pQXdFUG5sVE1QQzBYeUFDRzhsXzNXWU8za19PNU5GbHlfRUhnVHU3QVJxTnBxT3o4WmlDa0FBNWJfaWJxdElRemtTdWRZbjhnWDN1dkZqVFBjNXl2LVpqMkd5Y0M2ZFB3eGhiMEc4YkRUMHFsUE03bzY5ZFFkOWVYRHRod1RzUWRwZjJlWk5qRWpYUWtYc3F5SUk3U3ZaY19oaWdWSVNJU25ULWRfV2VRUS1NRy1yR2tNb2VOUWF6WHZYZDRwbFVnY1ZtM0ZJdm5qV3NFRXdlWnNHTDJoWV9vTnNieXZqQVk?oc=5)
-
----
-
-### [FDA approves Foundayo, new pill for treatment of type 2 diabetes](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbVhyT0p1dUlsb2ZtSGRiTlFIOXg4eVlyX1c3enRzeFVPTWVHdW5JNU1OOFJlTU1haU1wNTJMcG9QdTdaRk1rSmNrMkJSaHQySG1pNU9oYzZVaHJhaTVQN21YZlkwSGFCclJQUjZLX2pWN0tmZTRuUmhGMGs4VnRIdURqY19vVTIybnZrYWo0bF9LUy1EZ185d01QSTBwY0hwLWVjOG1sX0hubWxJbEw3UkJibVV3cGxOR0E?oc=5)
-
-2026-12-18
-
-Source: [voz.us](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbVhyT0p1dUlsb2ZtSGRiTlFIOXg4eVlyX1c3enRzeFVPTWVHdW5JNU1OOFJlTU1haU1wNTJMcG9QdTdaRk1rSmNrMkJSaHQySG1pNU9oYzZVaHJhaTVQN21YZlkwSGFCclJQUjZLX2pWN0tmZTRuUmhGMGs4VnRIdURqY19vVTIybnZrYWo0bF9LUy1EZ185d01QSTBwY0hwLWVjOG1sX0hubWxJbEw3UkJibVV3cGxOR0E?oc=5)
-
----
-
-### [Abnehmen ohne Spritze: Diese Lebensmittel können deinen Appetit zügeln (B+)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2dQQnBMSnpsM1o2RUoyS2d0MkE0Wk5tbXRQdEt4Z1BnYlFmRGJpcmkzek1SeUNNRWExaG83M3ZaeDZqWnpYamF3Z0ktWWtDNTkyTXZ2UndIemJkWnBSME5MUnhzNEtfdkxUaUEzWEVSSmUyUnNEb0txNHZDbEZmS283T0FCNDF5Vzl2cjdxZlV5NU5GSlRhT1pHTzQ0X1cwbkhQV0hlYkppSEtIVlF5YTYxTXNZWTN3?oc=5)
-
-2026-12-18
-
-Source: [Blick](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2dQQnBMSnpsM1o2RUoyS2d0MkE0Wk5tbXRQdEt4Z1BnYlFmRGJpcmkzek1SeUNNRWExaG83M3ZaeDZqWnpYamF3Z0ktWWtDNTkyTXZ2UndIemJkWnBSME5MUnhzNEtfdkxUaUEzWEVSSmUyUnNEb0txNHZDbEZmS283T0FCNDF5Vzl2cjdxZlV5NU5GSlRhT1pHTzQ0X1cwbkhQV0hlYkppSEtIVlF5YTYxTXNZWTN3?oc=5)
 
 ---
 

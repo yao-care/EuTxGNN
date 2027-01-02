@@ -3,9 +3,9 @@ layout: default
 title: "dépression (depression) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about dépression (depression). 27 articles, 2 related drugs."
+description: "Health news about dépression (depression). 25 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # dépression (depression) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about dépression (depression)?">
-<strong>dépression (depression)</strong> currently has <strong>27 news articles</strong> and 2 related drugs.
+<strong>dépression (depression)</strong> currently has <strong>25 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “dépression” and lis
 </ul>
 </div>
 
-## Related News (27)
+## Related News (25)
 
 ### [Caregiver develops cerebral infarction and depression while looking after husband](https://news.google.com/rss/articles/CBMickFVX3lxTE5uNS1OazRlVm5OeVJESGxMaGl1dGpfR0pzcFByU052dWFWM0N1RGRwNVVpOXpsdV9nQ3M4QXlVaUpYNUJzOVBVQUswaUp0YUQtb0xLZlI0X3VDZHY1dGU2YXI3dGotZ2YzNDNsMjdZd0pVUQ?oc=5)
 
@@ -230,22 +230,6 @@ Source: [El Mostrador](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZ0d0
 2026-12-05
 
 Source: [Gizmodo en Español](https://news.google.com/rss/articles/CBMiygFBVV95cUxOem1jdjJOYzdvS2luT0J2aE5SUmh6ZUM0WjZHTVVVMXBINzFDTml1N2JuRDdqbVJCRnVhY1I1enNfWHlhM29XbDF3ZUxCVGFOZFdaVUQ2ckd4SjByanQ2cTVCWHFFRHZjaVcxZlRnTXkxVHg0ZXh3RlNISzhSNjNaMEsxelhlTHpjVk1rZ1pXeTJ3cWR6WEVuazM3UG93cnZaSEZDRGphN3BaVlNlZ29IYmxOVDl5VFRHUklVYlFIdHo3LTk1UkNiTF93?oc=5)
-
----
-
-### [Depressione adolescenti, identificati 56 geni associati: legami con le psicosi da adulti](https://news.google.com/rss/articles/CBMihgJBVV95cUxOdmc3UmxqZy1nWW42NmxidGNmb2JGeXYyRHhCQ1ZGWUtfS1NzU3BtSTRmSFc4cGlQVnljUnpucklvR3FVYzVOSWQ2c2hPOTJOZ1ZuSExQUDhOb2FaeUhmUmRRSURHbDNQX0U3Qy05MFh5SXd1OGpIV1IwZzdCcHhCNC1keGFaejVoMVNwbjZ2WXpmYUdFY3BqQ1ppZlBEVG9VWGhRNmhrT0FOa0N4anU5cGZHQ0FtbkpSbVNVeHZZNXNmQXRhcnlGZlFEaXBVdXNnREFmcDJWMUsxZE5seVRTQzFRaXR2Ymd0QzZycndBZG1TYjhObVVwNnZuVmVPU3NqN0Nsdl9R0gGLAkFVX3lxTE1aQU02SzMtLXh3YzBmQjB0WE5neW1HUWd3aGYybWlzUm54VnJSMXdjT1doS0lsU0V6T2RFREhaVjB1RU1MVUFHZmVRT1lNdHA5TFRBUkJmb29BUEZDSWZ1WnJOTFpvUDNRWEZZSXJuczhOZUNYY2dqWEw5ZEtTOFFJZVBwamgxaUFlOThXQVZGRUlJd2pfNDhNQTVybXp3NTdPd3pKQlBwUmlCQUVIOWs4c0VTSlRJSGx5TzJBSG5FWlpCYmZQX2QzOHplR2NGSUx3dGZ2S09LVXNrazFibU5iZkJzWFYtRXVDeVNaampFYkRHbnUzNElCNkttd096X3NJTFQ3WkQ5VE1yYw?oc=5)
-
-2026-12-03
-
-Source: [RaiNews](https://news.google.com/rss/articles/CBMihgJBVV95cUxOdmc3UmxqZy1nWW42NmxidGNmb2JGeXYyRHhCQ1ZGWUtfS1NzU3BtSTRmSFc4cGlQVnljUnpucklvR3FVYzVOSWQ2c2hPOTJOZ1ZuSExQUDhOb2FaeUhmUmRRSURHbDNQX0U3Qy05MFh5SXd1OGpIV1IwZzdCcHhCNC1keGFaejVoMVNwbjZ2WXpmYUdFY3BqQ1ppZlBEVG9VWGhRNmhrT0FOa0N4anU5cGZHQ0FtbkpSbVNVeHZZNXNmQXRhcnlGZlFEaXBVdXNnREFmcDJWMUsxZE5seVRTQzFRaXR2Ymd0QzZycndBZG1TYjhObVVwNnZuVmVPU3NqN0Nsdl9R0gGLAkFVX3lxTE1aQU02SzMtLXh3YzBmQjB0WE5neW1HUWd3aGYybWlzUm54VnJSMXdjT1doS0lsU0V6T2RFREhaVjB1RU1MVUFHZmVRT1lNdHA5TFRBUkJmb29BUEZDSWZ1WnJOTFpvUDNRWEZZSXJuczhOZUNYY2dqWEw5ZEtTOFFJZVBwamgxaUFlOThXQVZGRUlJd2pfNDhNQTVybXp3NTdPd3pKQlBwUmlCQUVIOWs4c0VTSlRJSGx5TzJBSG5FWlpCYmZQX2QzOHplR2NGSUx3dGZ2S09LVXNrazFibU5iZkJzWFYtRXVDeVNaampFYkRHbnUzNElCNkttd096X3NJTFQ3WkQ5VE1yYw?oc=5)
-
----
-
-### [ConfAI Discovery, la spin-off del Hospital del Mar Research Institute para desarrollar nuevos fármacos](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaXJrTTZJdTBkdkhQLWZSVm1qbWtvUGdRV0kzdzE3V19yRWdwcXFhQl9DWE9HRmtHeC1wYXpwS05qR2Job01oLThMMmVmZ1RhMExHQ2ZBSFQwNjQ3Y1Juck5STFI3SWZSclduNzh1emJQX180ZWd5b0FFNHVfbkJnUG5EVmtZcV91T20teDhBZVQzVHZaY3BxWnRCeWhVZmRuVk9ZQVBmOEN2UVJlZzRpaDlMTGMxdmFRZFlHLTFITm94cEwzWWU0Zi1yVjYzVmRqZ1ZFSVZlemF5UmNfMFlF?oc=5)
-
-2026-12-03
-
-Source: [PMFarma](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaXJrTTZJdTBkdkhQLWZSVm1qbWtvUGdRV0kzdzE3V19yRWdwcXFhQl9DWE9HRmtHeC1wYXpwS05qR2Job01oLThMMmVmZ1RhMExHQ2ZBSFQwNjQ3Y1Juck5STFI3SWZSclduNzh1emJQX180ZWd5b0FFNHVfbkJnUG5EVmtZcV91T20teDhBZVQzVHZaY3BxWnRCeWhVZmRuVk9ZQVBmOEN2UVJlZzRpaDlMTGMxdmFRZFlHLTFITm94cEwzWWU0Zi1yVjYzVmRqZ1ZFSVZlemF5UmNfMFlF?oc=5)
 
 ---
 

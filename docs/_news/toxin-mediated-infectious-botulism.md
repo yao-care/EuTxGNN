@@ -3,9 +3,9 @@ layout: default
 title: "botulism (toxin-mediated infectious botulism) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about botulism (toxin-mediated infectious botulism). 49 articles, 1 related drugs."
+description: "Health news about botulism (toxin-mediated infectious botulism). 47 articles, 1 related drugs."
 permalink: /news/toxin-mediated-infectious-botulism/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
 # botulism (toxin-mediated infectious botulism) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about botulism (toxin-mediated infectious botulism)?">
-<strong>botulism (toxin-mediated infectious botulism)</strong> currently has <strong>49 news articles</strong> and 1 related drugs.
+<strong>botulism (toxin-mediated infectious botulism)</strong> currently has <strong>47 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “botulism” and lists 
 </ul>
 </div>
 
-## Related News (49)
+## Related News (47)
 
 ### [Hannah Neeleman’s Ballerina Farm voluntarily recalls 2 products over potential botulism risk](https://news.google.com/rss/articles/CBMixgFBVV95cUxPNUdxMTBLa0NLWXJHbDUtUHBsRENJY0RNODlsRlUxV2lIN2pnWDFFTnF1R3VaeTRQRW9pX1F2N2d0MHg5TGlVcTR5R01POXgwTTVqV1hFaHk5dHQ1bkoxbEtPX2hBWjFyT1BaM2F4TDk0dHpldXhMQVlmbFFmRWpyNUZvV0N3a09FbW5EU1ItUlNyWUpwaGNWTUJKT2dRSzdjSGFhOFdsSlRCSDVXMVgyd0RHb3ZRYzNMTGJZeHhOS2NSbHR5QkHSAcsBQVVfeXFMUDhneWlqVGpIV0xmSmZGR0xfdTZBUTBFeC10cnNQMjZKZkhXU3d5bGR3RFNXSHpRbUwtYUFwQ3lETFJOTHFqU0R0MG1tUkM0bHFBdWxiblNqRHRENXlJVWY4ZVlCSURodzJJRDl0cnNYbnFjWDBEVWJWdmVkR1M5dWo1S25IVzI0YTZyWU43ejJiYkR6ZTNRSTBWbC1tdGZYZ0l0bm1ZTVFGMWhCMFJhakxpYUFKWk5VV0k5MTNIYm5OVzZfdkVJbDVWM0E?oc=5)
 
@@ -405,22 +405,6 @@ Source: [KSN.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxOb2NaVXlfR
 2026-12-04
 
 Source: [The Good Men Project](https://news.google.com/rss/articles/CBMivwFBVV95cUxQOFAzdUN4TzlaVnQ1dzhuVEpMcXNrRnNWX1o2YW1rM0RFRDhyWmdoa2ZJeTAzU1VIeVEwZnczbVFCT01BR0pzRWo3TnpOZnpTMVBoV002SGxnSkY2ZjJlcFdpa2s4alpxNFZmMXZCYlRVNC1Ka2RVR21rOEV5UkpWTXhwTmtBVmVraGhzOTdZMTc1X1hvcFdhUHhxVjJrWWp5TGhGc2FFcFBzWTlCVk9qNkEycmFuX1VWUFZRNC1KVQ?oc=5)
-
----
-
-### [Dried Croaker Fish Recalled Over Botulism Risk](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcnNjYW9Wb1dPcWxuQ2dhcXF0R3ZNRGV3QURpbUFOSmFEQmpnOVhtNVJxZEpUU0M3Y2x2dFJvMUNFYzBKM0lfb2tZMXFQUHBGM3B0RWxfLWNta283cHBOZEM5eUI4bzI3N050OUdoNEExRUlyd1BLWWdoUW1NOWpPZ1BBVG1PZDBG?oc=5)
-
-2026-12-03
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcnNjYW9Wb1dPcWxuQ2dhcXF0R3ZNRGV3QURpbUFOSmFEQmpnOVhtNVJxZEpUU0M3Y2x2dFJvMUNFYzBKM0lfb2tZMXFQUHBGM3B0RWxfLWNta283cHBOZEM5eUI4bzI3N050OUdoNEExRUlyd1BLWWdoUW1NOWpPZ1BBVG1PZDBG?oc=5)
-
----
-
-### [Dried fish recalled because of botulism risk - Food Safety News](https://news.google.com/rss/articles/CBMijAFBVV95cUxNTnZQeXNvd3dtWDhmUTNWdEdGMU14bjJ1Tzk5S28yUjJTVkFaNXVyaWVVSWlteE5ZMGZ1aGdDR0c5OXpsNk9wTlY3dGlEZFRBRFZvbVZmUnplNXFpUktUZWN3aEhSZjBJWTExZFVsWHptMy1qcncwbXk4U0duUEpIN3RpVFdIQ01jdnkxLQ?oc=5)
-
-2026-12-03
-
-Source: [Food Safety News](https://news.google.com/rss/articles/CBMijAFBVV95cUxNTnZQeXNvd3dtWDhmUTNWdEdGMU14bjJ1Tzk5S28yUjJTVkFaNXVyaWVVSWlteE5ZMGZ1aGdDR0c5OXpsNk9wTlY3dGlEZFRBRFZvbVZmUnplNXFpUktUZWN3aEhSZjBJWTExZFVsWHptMy1qcncwbXk4U0duUEpIN3RpVFdIQ01jdnkxLQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Tacrolimus. 2 predicted indications."
 permalink: /news/tacrolimus/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Tacrolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Tacrolimus?">
-<strong>Tacrolimus</strong> currently has <strong>15 news articles</strong>, with 2 predicted indications.
+<strong>Tacrolimus</strong> currently has <strong>14 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Tacrolimus with the latest h
 <p><a href="{{ '/drugs/tacrolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (14)
 
 ### [Why does dandruff increase in winter?: Home remedies to avoid and scalp hygiene tips to control flakes and ... - Bhaskar English](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTlZ4V1NWUHdUSXZlcjJ5SHloOTZvZVF0ZTRvRDMwUElFUXVVd3lDY1VJWjBPS0tCNDA2X1o3aDhpcDVLNl9XRVdMMFZZM05BYk9nUHR1ODJGZGI3NkhFVm92ei1PQzZKY2ZCcDZ2bVB0Y0RiNDVQQWxoX0Y3WkFUMVM5U1oybEpaOXdzdmFBcmVYYkJsZ3NqMHJhZHo2V3Q0aEJvQW9mcXEzdnFHaXhkZXNfNko3azdaZkRYREhWY1bSAcYBQVVfeXFMTWgtSkxTcFR6TGUwNnRYUEFLcjN0NjNBLTJIM2w5WWdDcENSQ2xkU3FyZF9aSzFTZ3JIazVwTlU0VWlGTkRuNnN4VlljaTlfYTF5Q2ZfNHZoTlFmQTRBWnFicFBFWnpZSGItS2d1NU9KTHdHSEN4LVh3WGpVRzdsUDU2VlB2Smpza3R4al9qdERfNkY3aU5qQWdEZjllSk00R1lEYTd4NjN3bVVpb2FnWGtqSDNpNWl6RTZxZGQzVFdCUzhsenBn?oc=5)
 
@@ -173,16 +173,6 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipAFBVV95cUx
 <span class="news-basis">Link: “dandruff” → predicted indication “seborrheic dermatitis” (L1)</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSUJMa1NmS2dqWTdsd1A1ZExTNWN4MEpTalRtYXhkY0dhbjhVbWxoSlMtTk9MRE04dkw2c1N1TlUtYWp2dWhXT1dVQWhyMTBCT1FOaWJmQkNUNXRvb0tIWXZWT1Q2dThlcmk2ZEMwZk1BZkxIV3V3X3VhYzJ1QjJfcWE4X3JmY1htMlhxU1hDbmxCbGVCOWVFQURKQlRwWHZiSlo4NVpHbHRTMDNrWWRTdDZmUEItSU5FOFJuaG1RRy1sNmdqeDdFWHFIWGVqOHl0cndGWmxTeVo2T005aG9VVFVaZUdIeWlnMkxvV014NXpfTXhNWUF1UU4yY9IB-wFBVV95cUxQSUJMa1NmS2dqWTdsd1A1ZExTNWN4MEpTalRtYXhkY0dhbjhVbWxoSlMtTk9MRE04dkw2c1N1TlUtYWp2dWhXT1dVQWhyMTBCT1FOaWJmQkNUNXRvb0tIWXZWT1Q2dThlcmk2ZEMwZk1BZkxIV3V3X3VhYzJ1QjJfcWE4X3JmY1htMlhxU1hDbmxCbGVCOWVFQURKQlRwWHZiSlo4NVpHbHRTMDNrWWRTdDZmUEItSU5FOFJuaG1RRy1sNmdqeDdFWHFIWGVqOHl0cndGWmxTeVo2T005aG9VVFVaZUdIeWlnMkxvV014NXpfTXhNWUF1UU4yYw?oc=5)
-
----
-
-### [Winter hair woes: Five mistakes that could be worsening hair fall, dandruff | The Business Guardian - newspaper](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT2V4bWNESHU3c2l5NGdVbDFlSnRjSjl0cVZhb2FGTTdRVWMzWHlSeTBZaE9ENWlfdVZLZVZTUW11UExINXBuSVpmTFZvUElxeGlNa3p6NXRWSDlwNUpibzQtVUlxNGhOUEJYZDZvdUYtTVc4U2steWNmOWU3LWNmR1hGYUN1cUxsd0puNFh0amdvU2RQRmQ0el9ySl9OMlg3N2pYZUt6RElmNWNQR1BoMXNiaENzeHZHeFMyY0VndzBMblp4NjJ3aDEteXUxMVMtRWd3?oc=5)
-
-2026-12-03 <span class="news-indication-tag">dandruff</span>
-
-<span class="news-basis">Link: “dandruff” → predicted indication “seborrheic dermatitis” (L1)</span>
-
-Source: [Magzter](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT2V4bWNESHU3c2l5NGdVbDFlSnRjSjl0cVZhb2FGTTdRVWMzWHlSeTBZaE9ENWlfdVZLZVZTUW11UExINXBuSVpmTFZvUElxeGlNa3p6NXRWSDlwNUpibzQtVUlxNGhOUEJYZDZvdUYtTVc4U2steWNmOWU3LWNmR1hGYUN1cUxsd0puNFh0amdvU2RQRmQ0el9ySl9OMlg3N2pYZUt6RElmNWNQR1BoMXNiaENzeHZHeFMyY0VndzBMblp4NjJ3aDEteXUxMVMtRWd3?oc=5)
 
 ---
 

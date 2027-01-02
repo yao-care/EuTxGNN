@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Ziconotide. 9 predicted indications."
 permalink: /news/ziconotide/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Ziconotide News
@@ -63,6 +63,16 @@ Source: [Sky News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbXJhQUFt
 
 ---
 
+### [A Texas TV Reporter Gave Birth After 40 Minutes of Labor. 4 Days Later, Her Blood Pressure Hit Almost 200/110, and Doctors Found Postpartum Preeclampsia - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugJBVV95cUxQeVdPek15QXZob1EwV1AwODc2eU9tcUdnTGFwV0plWm1tbGwyWkF4V0hrVzBXQkhvekJsSEpoTnVUVmdtMnVzeUJWNHgxeFlYRHpFNTE2NFVkR1dpM1dUbDRVMmE4SnFzemdpclZZbTFJcDdmR3JkQkhpSjlObldVVXo0RlBpeFNyUE1Ndzg1aTJMVVp0XzlEV3kxRVJOaTIzc0RyUENoYUtrSEVDQTdXV3czNUg0R3hycmFZWjJnUGp0cTNzQkRaaHREcnpKbTRFc25PQmkwTlpfZ3g2eDhNbVhZbnd4bEtSS2FKSVNpZldCdE5tNDlhc0I3RFBhUGJQSEp6dER1NFN6SU5PN015TXhnZjg4SHJyRWQwSXNYYWFKWnY3OGVIdDJZQ1lrcE91SWdmaFI0UW5Ndw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugJBVV95cUxQeVdPek15QXZob1EwV1AwODc2eU9tcUdnTGFwV0plWm1tbGwyWkF4V0hrVzBXQkhvekJsSEpoTnVUVmdtMnVzeUJWNHgxeFlYRHpFNTE2NFVkR1dpM1dUbDRVMmE4SnFzemdpclZZbTFJcDdmR3JkQkhpSjlObldVVXo0RlBpeFNyUE1Ndzg1aTJMVVp0XzlEV3kxRVJOaTIzc0RyUENoYUtrSEVDQTdXV3czNUg0R3hycmFZWjJnUGp0cTNzQkRaaHREcnpKbTRFc25PQmkwTlpfZ3g2eDhNbVhZbnd4bEtSS2FKSVNpZldCdE5tNDlhc0I3RFBhUGJQSEp6dER1NFN6SU5PN015TXhnZjg4SHJyRWQwSXNYYWFKWnY3OGVIdDJZQ1lrcE91SWdmaFI0UW5Ndw?oc=5)
+
+---
+
 ### [The food industry needs its own tobacco moment | Letters - The Guardian](https://news.google.com/rss/articles/CBMimwFBVV95cUxQbks2SHBoeFVWdWlQOWRyNUxmeks0VGs2T1RicHhhbFJxanF6VWUzaVZBV0hVYTlFV3drcjdnem1jaExfOGZPRnpkRXpqa0tJZzNldURNamx3RzhyZDFCU2F6WHJndlZnZWV5cy1qM21oQTg2YkJoMEN4QUZWNzlrNVFhYTh4eXVIaEVPQ0t2UXFJNjQ2NzJxTGJKWQ?oc=5)
 
 2026-12-31 <span class="news-indication-tag">obesity</span>
@@ -70,6 +80,36 @@ Source: [Sky News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbXJhQUFt
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [The Guardian](https://news.google.com/rss/articles/CBMimwFBVV95cUxQbks2SHBoeFVWdWlQOWRyNUxmeks0VGs2T1RicHhhbFJxanF6VWUzaVZBV0hVYTlFV3drcjdnem1jaExfOGZPRnpkRXpqa0tJZzNldURNamx3RzhyZDFCU2F6WHJndlZnZWV5cy1qM21oQTg2YkJoMEN4QUZWNzlrNVFhYTh4eXVIaEVPQ0t2UXFJNjQ2NzJxTGJKWQ?oc=5)
+
+---
+
+### [Newborn Screening Metabolites Flagged Growth-Restricted Babies and Severe Preeclampsia - 2 Minute Medicine](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaFhJdDVETGpDcWtOQ0UzbkhOYzEzOE9MbS1fY1RsTVRDTnlFSWszclFtVnNxdkg5SXlJLXFuYVpTNXZtX3RmZVJKazZjakpfTDBxeW0zM3lsUjBXbHFhdUhzRlo0RU8taDdkODBwbmVXRG1DYTY0ZzVOSUtrQWcxSUNuSGttOFJlWGdmNTg1QnBoejg5WFVHaFc2LTVOU0Mwb0hHVnBscVlLMUZZZDBkUWhDMnY1TnhTc0Vj?oc=5)
+
+2026-12-31 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaFhJdDVETGpDcWtOQ0UzbkhOYzEzOE9MbS1fY1RsTVRDTnlFSWszclFtVnNxdkg5SXlJLXFuYVpTNXZtX3RmZVJKazZjakpfTDBxeW0zM3lsUjBXbHFhdUhzRlo0RU8taDdkODBwbmVXRG1DYTY0ZzVOSUtrQWcxSUNuSGttOFJlWGdmNTg1QnBoejg5WFVHaFc2LTVOU0Mwb0hHVnBscVlLMUZZZDBkUWhDMnY1TnhTc0Vj?oc=5)
+
+---
+
+### [DFW TV reporter talks about battle with postpartum preeclampsia](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUWw0WFlRbmtReUtubkdpdEEteGFwOC1lZ3RybXBGc21ZMlhBQllpeXVJTzItclNiMUR1WmozODlFSndCLV9kT2lLU0g3XzB0VzhNd0tnczBDQlJJeExxTVEtSWxDaWNEWWZPS0Iwa3I0bDNQY0JQTjQ5VzBHUGVVeFZxbTMxdzlKVnpCdg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [mikemcguff.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUWw0WFlRbmtReUtubkdpdEEteGFwOC1lZ3RybXBGc21ZMlhBQllpeXVJTzItclNiMUR1WmozODlFSndCLV9kT2lLU0g3XzB0VzhNd0tnczBDQlJJeExxTVEtSWxDaWNEWWZPS0Iwa3I0bDNQY0JQTjQ5VzBHUGVVeFZxbTMxdzlKVnpCdg?oc=5)
+
+---
+
+### [CBS News Texas' Dawn White shares her near-death experience with postpartum preeclampsia - CBS News](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRnd1eHd6OGd5VW5TMWdLeHhOcWxGaklhYjJ1QVRGUWppVVh3Ynhia29RcjJDaE02ZW9rekJvMThSMWVmQXZXcWF4Q3lDOFA0ZUJ1WVdKajdzTjFtbjcxVmxQUGZfNXJXZ3ZLUkQwNlpQRzcyMVhDWi1CeWpkbUljbDV0U0hnWGVvM0RVajZaRXRzRU1MQUQyb19MWjloWWV2MU5vX3pmQVdnc05WaUJOQU9ha2RyVUtmQVBSTFBoQVZzbFk4?oc=5)
+
+2026-12-30 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [CBS News](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRnd1eHd6OGd5VW5TMWdLeHhOcWxGaklhYjJ1QVRGUWppVVh3Ynhia29RcjJDaE02ZW9rekJvMThSMWVmQXZXcWF4Q3lDOFA0ZUJ1WVdKajdzTjFtbjcxVmxQUGZfNXJXZ3ZLUkQwNlpQRzcyMVhDWi1CeWpkbUljbDV0U0hnWGVvM0RVajZaRXRzRU1MQUQyb19MWjloWWV2MU5vX3pmQVdnc05WaUJOQU9ha2RyVUtmQVBSTFBoQVZzbFk4?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Source: [Pink Sheet](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTkxaMX
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1oxQmowS2FuRkRhNzZMSGV3MUZWcEtCWERVSzZubEhoak1WMEFULXlSU25LV2hyQVE0c0Rpa3dDbC1URUszRFQ4Z29MUzlkaEszZjFQbmstLXgwaGYxdl9mV2pENlN3YUl2OTA1ZkZaR1h6X1FGT2ludWJ2T3VfcjVrZHZScVRhZDc1dlphZkJaWEluVEJIU3pfeVRVdHQ2NWduOHBUT1h3eE5fVUsw?oc=5)
-
----
-
-### [Chromatin and transcriptomic landscape of POMC neurons in obesity uncover Hdac11 as key regulator of insulin sensitivity and secretion](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Famx2OUZjSnNsSGJlZEhiMWtlRHlPeVVCQzNqS25jZ0djWU02ZkpLUmtDMlBPRGlIM1lyQWhaLWNNQ3c5NDlPbkl0ZU1udWZzdXNuLWZsZDFnWjVNZjZr?oc=5)
-
-2026-12-18 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Famx2OUZjSnNsSGJlZEhiMWtlRHlPeVVCQzNqS25jZ0djWU02ZkpLUmtDMlBPRGlIM1lyQWhaLWNNQ3c5NDlPbkl0ZU1udWZzdXNuLWZsZDFnWjVNZjZr?oc=5)
-
----
-
-### [Rare genetic variants may help improve prediction of obesity risk, study finds - Medical Xpress](https://news.google.com/rss/articles/CBMifkFVX3lxTE03ZmswaXZpYWhkVGNscWNGTEswVVNJUVdoZ2kwblY0S1lXQ0c5eFNKTWxhek5IQ0J5U2p3SEpUTmxyX1BrN01FWEVfcG8zUVY2YUVRd2syVHFvaU4xQ0FpdXBFWWdKQ3hSTDE0bDE1UllFd3BNMmE4enFQQUpWdw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMifkFVX3lxTE03ZmswaXZpYWhkVGNscWNGTEswVVNJUVdoZ2kwblY0S1lXQ0c5eFNKTWxhek5IQ0J5U2p3SEpUTmxyX1BrN01FWEVfcG8zUVY2YUVRd2syVHFvaU4xQ0FpdXBFWWdKQ3hSTDE0bDE1UllFd3BNMmE4enFQQUpWdw?oc=5)
-
----
-
-### [Novo to undercut Lilly on price with new obesity drug - BioPharma Dive](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZlRLTldCSVplMkZGT0hEZVdGRnE4X3FCbEg3clZ6NUUycHhKVTN0R3liQ3E0dDQ3c284TWFzNTVGNl9HekxRZzNkaDllU19ILWdZbWZmNUtuWXpDX3JJYWZwSnNaM1pSREpmZXFINlptY0lZX2NXajNFbmxKc0RTM0hLclFHNjJIT3JxTWpxX29ReEpS?oc=5)
-
-2026-12-18 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [BioPharma Dive](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZlRLTldCSVplMkZGT0hEZVdGRnE4X3FCbEg3clZ6NUUycHhKVTN0R3liQ3E0dDQ3c284TWFzNTVGNl9HekxRZzNkaDllU19ILWdZbWZmNUtuWXpDX3JJYWZwSnNaM1pSREpmZXFINlptY0lZX2NXajNFbmxKc0RTM0hLclFHNjJIT3JxTWpxX29ReEpS?oc=5)
-
----
-
-### [FDA Approves New Class of Obesity Drug - MedPage Today](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hVnAwWkNId0tZRVA0RHRRNTJiVDVxY3lwamF6TVdfT1pRYlhWMDVUSUo5a3RUeFlFU3YtWHVZMVRfX1A3N25CM19WWEROYndaM0N0ZnRLSW9BM2x3UEJpaWdtYnlNeWlJ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hVnAwWkNId0tZRVA0RHRRNTJiVDVxY3lwamF6TVdfT1pRYlhWMDVUSUo5a3RUeFlFU3YtWHVZMVRfX1A3N25CM19WWEROYndaM0N0ZnRLSW9BM2x3UEJpaWdtYnlNeWlJ?oc=5)
 
 ---
 

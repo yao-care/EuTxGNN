@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Roxadustat. 4 predicted indications."
 permalink: /news/roxadustat/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Roxadustat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Roxadustat?">
-<strong>Roxadustat</strong> currently has <strong>25 news articles</strong>, with 4 predicted indications.
+<strong>Roxadustat</strong> currently has <strong>22 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Roxadustat with the latest h
 <p><a href="{{ '/drugs/roxadustat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (22)
 
 ### [Risk factors for distant metastasis in patients with oral squamous cell carcinoma treated with intra-arterial chemoradiotherapy using proton beam therapy: a retrospective study | Tominaga | Reports of Practical Oncology and Radiotherapy - Via Medica Journals](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBocGdTRVFjbl92dTJZZ1NTNXBiMFZ3MGVRMWtVallJTmNmbnk2a0ZxNUxEX0F3U2taQjRXamVtcmZIbV9OcmxPSF8zdW9wR2hzZzF4WnJSUE9aaGtNanVPaEFUa1k?oc=5)
 
@@ -255,36 +255,6 @@ Source: [KY3](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVJtWUdCenhPZ
 <span class="news-basis">Link: “dry eye syndrome” → predicted indication “dry eye syndrome” (L5)</span>
 
 Source: [EIN News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQi1LbFNjSGd1Z1kxTGJLY2ZaT1hnX0hXSVNWdVBYN3REb1hCZGE0dUxsUlI3T3FMRUM2UjA3RWNYNElmTGRFUUh3V2lWakRMQXBFYmlEZTRfMzhic1N0emVSUnk3RlkzSXlXYk5VZG5kcnNIZ0NBT3pubFNfQmNjS3BlbGthVkxUeGJNY1F4YnI3WXVHVkk1M0c1WFREeDJSNVpudUtJalBfdEt1V0RESnloR2JNNW1FdXozU0pHeXNKdnhBUjAxWlgwN3NGMkpqU3Zib3huZlhacEZhVWVmcGVpdw?oc=5)
-
----
-
-### [Expression of Programmed Death-Ligand 1 (PD-L1) in Patients With Locally Advanced Oral Squamous Cell Carcinoma: A Prospective Observational Study](https://news.google.com/rss/articles/CBMijgJBVV95cUxPVTY0YXVNZGRqZEpQSGdzaUVpdFZiXzZod0ZRMFBiMDBCU3VUd0lBRVV4dTVLVTcwdHdvWk9lWE9FVlRhX3ZqN3JMN3hKdk91MGRJQ2ZNbVRhQUFtRjlVc3J3ajhteV9xZnM3NjZLS1ByNHJsRERGQzdFeFpqcVdLZjRraUhyUzhPZVNSbGUzSFNJcFVWeVBHX1Ryby1BeDZBeDlJYlNCcjQ4bWZ5VWgzcWRCZGVrNFZGcDg5TEVSOHBJa0RjX0x6R3ZBanBtVjlkWGYzWGNsUTgwcDJYSHZZNEJGRTJ6cnhkc0VtUHJyV0l2elkyV0kzSnpHZmxaUGpnRVUyWXQxSl9za2JYMXc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">squamous cell carcinoma</span>
-
-<span class="news-basis">Link: “squamous cell carcinoma” → predicted indication “squamous cell carcinoma” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxPVTY0YXVNZGRqZEpQSGdzaUVpdFZiXzZod0ZRMFBiMDBCU3VUd0lBRVV4dTVLVTcwdHdvWk9lWE9FVlRhX3ZqN3JMN3hKdk91MGRJQ2ZNbVRhQUFtRjlVc3J3ajhteV9xZnM3NjZLS1ByNHJsRERGQzdFeFpqcVdLZjRraUhyUzhPZVNSbGUzSFNJcFVWeVBHX1Ryby1BeDZBeDlJYlNCcjQ4bWZ5VWgzcWRCZGVrNFZGcDg5TEVSOHBJa0RjX0x6R3ZBanBtVjlkWGYzWGNsUTgwcDJYSHZZNEJGRTJ6cnhkc0VtUHJyV0l2elkyV0kzSnpHZmxaUGpnRVUyWXQxSl9za2JYMXc?oc=5)
-
----
-
-### [Prognostic value of triglyceride-glucose index in advanced esophageal squamous cell carcinoma treated with camrelizumab plus nab-paclitaxel and/or cisplatin - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE91V3VWZzc2aW5VNU1JTHlCVVItNUxxbTZYemd6azBpSFNKZHcxbk9CNnc3Zm1PN3NsMGVxR0Vwa2ZEQ2NkZkRxeThIbWhtcUlvWVZna3ZyMjA2dWJXZHhpTmFIMzhWNzVZU2c?oc=5)
-
-2026-12-03 <span class="news-drug-tag">Paclitaxel</span> <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">squamous cell carcinoma</span>
-
-<span class="news-basis">Link: “squamous cell carcinoma” → predicted indication “squamous cell carcinoma” (L5)</span>
-
-Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE91V3VWZzc2aW5VNU1JTHlCVVItNUxxbTZYemd6azBpSFNKZHcxbk9CNnc3Zm1PN3NsMGVxR0Vwa2ZEQ2NkZkRxeThIbWhtcUlvWVZna3ZyMjA2dWJXZHhpTmFIMzhWNzVZU2c?oc=5)
-
----
-
-### [Five-gene tumor signature linked to survival in cervical squamous cell carcinoma](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWEpjTmZnYm9RQ1VsRVdrZ2ppZlkwdmc5Yk9kRnNQWURNMkVWWTJNN09SU0NlSEkxYzNVZ29lTUJOWXB1RDgzMDRYRTJXRF9kazRCMklHSTRsaVktbFBqem42emZFMFY1OXRQR3pDRmxqcktJWTF0UXctUGpLa08yek1fQ2FTWDJTLUpqX09xZmt6YjFnaDNNOHE2OTFnY3N4Mm0xa1VQWDg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">squamous cell carcinoma</span>
-
-<span class="news-basis">Link: “squamous cell carcinoma” → predicted indication “squamous cell carcinoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWEpjTmZnYm9RQ1VsRVdrZ2ppZlkwdmc5Yk9kRnNQWURNMkVWWTJNN09SU0NlSEkxYzNVZ29lTUJOWXB1RDgzMDRYRTJXRF9kazRCMklHSTRsaVktbFBqem42emZFMFY1OXRQR3pDRmxqcktJWTF0UXctUGpLa08yek1fQ2FTWDJTLUpqX09xZmt6YjFnaDNNOHE2OTFnY3N4Mm0xa1VQWDg?oc=5)
 
 ---
 

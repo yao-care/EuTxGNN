@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Volanesorsen. 10 predicted indications."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Volanesorsen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Volanesorsen?">
-<strong>Volanesorsen</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
+<strong>Volanesorsen</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Volanesorsen with the latest
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (31)
 
 ### [Two Vall d’Hebron studies help shed light on the variability of sickle cell disease - Vall d'Hebron Barcelona Hospital Campus](https://news.google.com/rss/articles/CBMisgFBVV95cUxQS2hBb1ZDSGdFRU8zWWh3akY5QUVMVzRDVU5WSmdiT1FPNzhTYUhzd29PYk9jYkQyMDdRUjBTUjlOdHlTQ1hnaUZJWHZaWUFmSlQxTlZWemp2TkpEcU85RWJadjRMNkVLVHk1am83MzRrVlUxYXJzSXU2eVNZclJqeHhrVTRCTlp0MXBFNkhoNWVROS1nNVdib0I1eFNsX1F6dGNNMzRDZzJicUc0RlFfQ3N3?oc=5)
 
@@ -351,16 +351,6 @@ Source: [Mustang News](https://news.google.com/rss/articles/CBMid0FVX3lxTE02T0x1
 <span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [Tech Times](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQR2xLY2Rpbk5JOVFJVEZHVjMyVHVxcFVnSC1wbmoyOExlSTBlV2ZpbjhBMGV5TTlDNGxRUGJHdzF5c3A4emxuWGlKaW1fZl85V3dCUk84V2plR0dBQnJRSFF1dnJteWs2bzc2ZXlFSVF2MEJib05pS3JNMy1pMnN4TXk1TXhDQzcyZF9oUEJvTDBlSXlEM3RSZFNmanl4Yzgyeml2bVB1RkNOYTdCRW91LXlBdXpmc3dpUm04MklSdzZWT2dUNU54d2UwZE5yYlZkSTZqQ1pDd1ozR0pBRzZ2SlZDZk9mMXRidkE?oc=5)
-
----
-
-### [Rare meningococcal disease case confirmed at Ontario school — Here’s what you need to know - Inside Halton](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNVl0UDVQTDd1WXRsRFhUUHhXZXY1Y0xEVmFab2dkVnVqd1VXSlJ2TWpnMzJHaV9STUtkQUFiS0dacVZSYUFZdnM5Smo2TGVUZ1Q5bGJJMHNZdTNHOTdPMXBiNEE1WkdtRnp1d0RPeHpNaE9lNUE3QWlYMURxWks4X2RiTVF3LWp0djlDS25CaFpzeEhUMkE2S2tYdXF4X0RXeEhMeWQ5T0c1dkVJRnduem1LVzFKSVFY?oc=5)
-
-2026-12-02 <span class="news-indication-tag">meningococcal disease</span>
-
-<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [Inside Halton](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNVl0UDVQTDd1WXRsRFhUUHhXZXY1Y0xEVmFab2dkVnVqd1VXSlJ2TWpnMzJHaV9STUtkQUFiS0dacVZSYUFZdnM5Smo2TGVUZ1Q5bGJJMHNZdTNHOTdPMXBiNEE1WkdtRnp1d0RPeHpNaE9lNUE3QWlYMURxWks4X2RiTVF3LWp0djlDS25CaFpzeEhUMkE2S2tYdXF4X0RXeEhMeWQ5T0c1dkVJRnduem1LVzFKSVFY?oc=5)
 
 ---
 

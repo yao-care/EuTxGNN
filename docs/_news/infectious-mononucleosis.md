@@ -3,9 +3,9 @@ layout: default
 title: "mononucleosis (infectious mononucleosis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about mononucleosis (infectious mononucleosis). 43 articles, 1 related drugs."
+description: "Health news about mononucleosis (infectious mononucleosis). 42 articles, 1 related drugs."
 permalink: /news/infectious-mononucleosis/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # mononucleosis (infectious mononucleosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about mononucleosis (infectious mononucleosis)?">
-<strong>mononucleosis (infectious mononucleosis)</strong> currently has <strong>43 news articles</strong> and 1 related drugs.
+<strong>mononucleosis (infectious mononucleosis)</strong> currently has <strong>42 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “mononucleosis” and l
 </ul>
 </div>
 
-## Related News (43)
+## Related News (42)
 
 ### [Elastography Tracks Liver and Lymph Node Changes in Children With EBV Mononucleosis](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ25DZjJBVjRNT0NuZ2VJdjc1cFZwalpqY1FXeERGemNxY0hDbVhtTmVueWJnd0ZxWWREdXA2ZTc1X3dZRE05TUo1LWMwZERqVldZR0p1ZnlQcGhPMXg2bVUyMjNLbnJXc2Uxb21XTGc3ZlV5eHFuWTRQUXpNYTRHNmlaR2t1bWNxMm1XM1UxUl9iRGlVcTBON3VSdXZVeldQdFRreFAyanhKNENW?oc=5)
 
@@ -365,14 +365,6 @@ Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiekFVX3lxTE5B
 2026-12-03
 
 Source: [Yahoo Finance Australia](https://news.google.com/rss/articles/CBMiaEFVX3lxTE14czRfdW1UVGZ1RW9wTTBJWnQwdDBsYWplQTg2TWNCUV9vOTJ6anhFcW9qOHNpWjZ1cXZJTUxGSTZqT0lrZkl0M2ZHdEJERC04UVk4bDZCalhpTy1MSm1pamUtMGhkSFpN?oc=5)
-
----
-
-### [OpenMono: the open-source mono font](https://news.google.com/rss/articles/CBMifEFVX3lxTE1HRGY0U25uVGtIQ0NzNDllQ3lvM3hzNXQtNVh6Q1A0OVNWNEhpZ3FFNlNxYkhnRWRweERBWmdCeGE0VEI3aTdDUFpsWndBVVBud0NoRGRjUjljN3dnTXRfdkVKVWRVcHZYR3hBRWtQem5tblQya1JJNHJweWI?oc=5)
-
-2026-12-02
-
-Source: [Adafruit](https://news.google.com/rss/articles/CBMifEFVX3lxTE1HRGY0U25uVGtIQ0NzNDllQ3lvM3hzNXQtNVh6Q1A0OVNWNEhpZ3FFNlNxYkhnRWRweERBWmdCeGE0VEI3aTdDUFpsWndBVVBud0NoRGRjUjljN3dnTXRfdkVKVWRVcHZYR3hBRWtQem5tblQya1JJNHJweWI?oc=5)
 
 ---
 

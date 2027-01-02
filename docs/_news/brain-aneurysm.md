@@ -3,9 +3,9 @@ layout: default
 title: "cerebral aneurysm (brain aneurysm) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about cerebral aneurysm (brain aneurysm). 32 articles, 1 related drugs."
+description: "Health news about cerebral aneurysm (brain aneurysm). 31 articles, 1 related drugs."
 permalink: /news/brain-aneurysm/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # cerebral aneurysm (brain aneurysm) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about cerebral aneurysm (brain aneurysm)?">
-<strong>cerebral aneurysm (brain aneurysm)</strong> currently has <strong>32 news articles</strong> and 1 related drugs.
+<strong>cerebral aneurysm (brain aneurysm)</strong> currently has <strong>31 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “cerebral aneurysm” a
 </ul>
 </div>
 
-## Related News (32)
+## Related News (31)
 
 ### [Trump's Hunt for Dirt on Ilhan Omar Goes Off the Rails as Feds Hound Woman With a Brain Aneurysm, Then Come Back for More - Atlanta Black Star](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSEMxUnBhTHhUNmRkTFRPV2RldEp3aTZlcWtaOXZwT3p5aUxHbHBpdS1aQVVwX1UzWjBQMnFnOUNpLXc2QkctaFR0SUZfTGFFVVYtMENqc0p4T2ZKWjhvZHFadVVQWlRqRjlPel9Jek1OYVdlMFcxdFN0dWVYQ3FjRG1XTUd2a2tlZmdVaGJmZEpkNlRMNEx4S1NR?oc=5)
 
@@ -277,14 +277,6 @@ Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiiAFBVV95cUx
 2026-12-03
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxOREh1LTdULUlfOTcxTlBzUzl4V0czeFc0cFQ2RlhEVGpBX0xBSnVsZ2JVdW41S2FXU1lNQUpBSzRuN1BBcU5OS3MtSkQzbVVzNjRHQzI5aXZzTWhvX05EQmJDb3FjQWVfTE9DREtkS3QxaklKSHlldzNXYmtxR0FybmE4ams1TjlPaXo4dVBGR2ZDYjRVRjl2ZUZHbDdNLWc?oc=5)
-
----
-
-### [Matt Damon recalls wife Luciana Barroso's 'scary' brain aneurysm](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUGN3bjBfYTZuSThtWmprZlZ4MWhsSUFtQXZiMTZ5S0I1MktaRkdUUTZaWk90TTRzaTl1aEtaNG1pSlNmZ0pYZVUxSHE0Ty1hQ2VNeUtYekJHSUF3Tjd1TkUxaXFrZGpMYmhSc2VSTjFDQTh0dl9DNnc0YkxqeGNsR1BQaw?oc=5)
-
-2026-12-02
-
-Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUGN3bjBfYTZuSThtWmprZlZ4MWhsSUFtQXZiMTZ5S0I1MktaRkdUUTZaWk90TTRzaTl1aEtaNG1pSlNmZ0pYZVUxSHE0Ty1hQ2VNeUtYekJHSUF3Tjd1TkUxaXFrZGpMYmhSc2VSTjFDQTh0dl9DNnc0YkxqeGNsR1BQaw?oc=5)
 
 ---
 

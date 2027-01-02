@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Fidaxomicin. 9 predicted indications."
 permalink: /news/fidaxomicin/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
 # Fidaxomicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Fidaxomicin?">
-<strong>Fidaxomicin</strong> currently has <strong>50 news articles</strong>, with 9 predicted indications.
+<strong>Fidaxomicin</strong> currently has <strong>49 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Fidaxomicin with the latest 
 <p><a href="{{ '/drugs/fidaxomicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (50)
+## Related News (49)
 
 ### [Hannah Neeleman’s Ballerina Farm voluntarily recalls 2 products over potential botulism risk](https://news.google.com/rss/articles/CBMixgFBVV95cUxPNUdxMTBLa0NLWXJHbDUtUHBsRENJY0RNODlsRlUxV2lIN2pnWDFFTnF1R3VaeTRQRW9pX1F2N2d0MHg5TGlVcTR5R01POXgwTTVqV1hFaHk5dHQ1bkoxbEtPX2hBWjFyT1BaM2F4TDk0dHpldXhMQVlmbFFmRWpyNUZvV0N3a09FbW5EU1ItUlNyWUpwaGNWTUJKT2dRSzdjSGFhOFdsSlRCSDVXMVgyd0RHb3ZRYzNMTGJZeHhOS2NSbHR5QkHSAcsBQVVfeXFMUDhneWlqVGpIV0xmSmZGR0xfdTZBUTBFeC10cnNQMjZKZkhXU3d5bGR3RFNXSHpRbUwtYUFwQ3lETFJOTHFqU0R0MG1tUkM0bHFBdWxiblNqRHRENXlJVWY4ZVlCSURodzJJRDl0cnNYbnFjWDBEVWJWdmVkR1M5dWo1S25IVzI0YTZyWU43ejJiYkR6ZTNRSTBWbC1tdGZYZ0l0bm1ZTVFGMWhCMFJhakxpYUFKWk5VV0k5MTNIYm5OVzZfdkVJbDVWM0E?oc=5)
 
@@ -530,16 +530,6 @@ Source: [The Good Men Project](https://news.google.com/rss/articles/CBMivwFBVV95
 <span class="news-basis">Link: “impetigo” → predicted indication “impetigo” (L5)</span>
 
 Source: [WOAI](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcUc1NnpTREY5d2lNYXFDQmNXWko2N1FKREVOMEhRM0dqU1VLNHF3TDZwaF9HYnBYQXZHazVpWXF5V1dzcWhwZDBYM0lmdm1VRXc5Uks5dmJRUnl6OHZ2YWJPZlZhZkVDd1BtVk5tY2FqeEFzUUdaRkJMSXUwLVE5djA2M2E4T2hhWGVnUDRCRHZkWDF0NHN6MVpyeWpFeWJZVC1mLWNsQWhmUm5IeU5FZkxYZ29BMURITVNFY3hQb25tc1ZWOTRKbXpaTlJtSzhrYkNPYlZKNXl1Zw?oc=5)
-
----
-
-### [Dried Croaker Fish Recalled Over Botulism Risk](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcnNjYW9Wb1dPcWxuQ2dhcXF0R3ZNRGV3QURpbUFOSmFEQmpnOVhtNVJxZEpUU0M3Y2x2dFJvMUNFYzBKM0lfb2tZMXFQUHBGM3B0RWxfLWNta283cHBOZEM5eUI4bzI3N050OUdoNEExRUlyd1BLWWdoUW1NOWpPZ1BBVG1PZDBG?oc=5)
-
-2026-12-03 <span class="news-indication-tag">botulism</span>
-
-<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcnNjYW9Wb1dPcWxuQ2dhcXF0R3ZNRGV3QURpbUFOSmFEQmpnOVhtNVJxZEpUU0M3Y2x2dFJvMUNFYzBKM0lfb2tZMXFQUHBGM3B0RWxfLWNta283cHBOZEM5eUI4bzI3N050OUdoNEExRUlyd1BLWWdoUW1NOWpPZ1BBVG1PZDBG?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Meropenem. 7 predicted indications."
 permalink: /news/meropenem/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Meropenem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Meropenem?">
-<strong>Meropenem</strong> currently has <strong>7 news articles</strong>, with 7 predicted indications.
+<strong>Meropenem</strong> currently has <strong>8 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Meropenem with the latest he
 <p><a href="{{ '/drugs/meropenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Cefepime-Zidebactam Noninferior to Meropenem for Complicated UTI, Finds Study - Medical Dialogues](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdWNBYWhvLTctX0ktZ2VkR3RfRHl1Y2Z0U3RfYXNJa2F4b2dFeU9DSzZiZm9seWNfVVluWmhYR0l0Nl8yQ3RoUEhjWXJKWm5kdzQ1dDhkcVozMlQyVGpNUHg4b0FQQ3dUZjRDMWlNWE1qa29lejViQVRWeG5yS2JDbGNfdkJhSE9ZRld6NUUxUnJBOE1zNVpfSWNrSVE3WUhOd1cxb1dkUWtMREI2bHBZUWo1TDdJTXFGa2plZVlTZldKS0k1RlHSAcsBQVVfeXFMT3R0d2tORC1aVVQ2b3Zrbm9SUUo2ZDFieFVBZVFnV1psNHVMMVBSbGVXZUZJV3JDak1NM2hjVkd6SmVyb2JPX1ZOQ0tqVTBZYXJNeVc5SDFXbFYtMlBkS3dQVHB2dVQxbjNpZWZuS3FlT3VKejZuUkJqTi1qanZJZDJOYzlZRk55RWN1bjN0VTRsVFRibTVVUk5obmVqa3VlcVZEdnZkS0hKVTdVb3RlUmt2amVVXy1zS0JLV25wRTdYMEdkVlFYT05SX1U?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Meropenem</span>
+
+<span class="news-basis">Link: “meropenem” → the news mentions this drug</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdWNBYWhvLTctX0ktZ2VkR3RfRHl1Y2Z0U3RfYXNJa2F4b2dFeU9DSzZiZm9seWNfVVluWmhYR0l0Nl8yQ3RoUEhjWXJKWm5kdzQ1dDhkcVozMlQyVGpNUHg4b0FQQ3dUZjRDMWlNWE1qa29lejViQVRWeG5yS2JDbGNfdkJhSE9ZRld6NUUxUnJBOE1zNVpfSWNrSVE3WUhOd1cxb1dkUWtMREI2bHBZUWo1TDdJTXFGa2plZVlTZldKS0k1RlHSAcsBQVVfeXFMT3R0d2tORC1aVVQ2b3Zrbm9SUUo2ZDFieFVBZVFnV1psNHVMMVBSbGVXZUZJV3JDak1NM2hjVkd6SmVyb2JPX1ZOQ0tqVTBZYXJNeVc5SDFXbFYtMlBkS3dQVHB2dVQxbjNpZWZuS3FlT3VKejZuUkJqTi1qanZJZDJOYzlZRk55RWN1bjN0VTRsVFRibTVVUk5obmVqa3VlcVZEdnZkS0hKVTdVb3RlUmt2amVVXy1zS0JLV25wRTdYMEdkVlFYT05SX1U?oc=5)
+
+---
 
 ### [70-year-old woman with laryngitis at North Cole St, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNTVlVdXJ4bTRjUHVtZGhaN3JELXN4Qmp2SXB1QTlYZXJLS3RiQUlrb2VHVDQ4X0tpZE8tLVBTbzNhcUNFaTR6YldUTjFJSk9EbWVzWnZBZHZHNWpnUGxrUzEyRDZQc2xYZGJmU3VPcVR6dGIxdUtKUFNocTEwcDFvRndNNE93d0RTTlN0eW5rREc0OUxmd20wdEVQZGFIRVNNWUozaURHaFhhLTZNOU1LaWY0TDhNN1FWenlTVw?oc=5)
 

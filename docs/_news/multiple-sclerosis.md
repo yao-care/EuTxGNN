@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news about esclerosis múltiple (multiple sclerosis). 50 articles, 2 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # esclerosis múltiple (multiple sclerosis) News
@@ -31,6 +31,30 @@ This page brings together the latest health news about “esclerosis múltiple�
 </div>
 
 ## Related News (50)
+
+### [CSF sCD40L Falls After Stem Cell Transplant in Multiple Sclerosis](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcmFJRFdFVG9ZYlhnY0dKV3F3aUo0dDBFdkpRVFZWX2tlQ3RWN3IxN1pEMW9qeF85aGhkU053OUU3SXJ1TWtFQUw3U2IxTmVVcThWUzRhb25zMnBxcXprNkM2ekticFVackhpQlBERWJjcUJRdUxwUy1iemRRaGFkaC1xR3oyTG5XTUsxbklfeGt0alNE?oc=5)
+
+2027-01-01
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcmFJRFdFVG9ZYlhnY0dKV3F3aUo0dDBFdkpRVFZWX2tlQ3RWN3IxN1pEMW9qeF85aGhkU053OUU3SXJ1TWtFQUw3U2IxTmVVcThWUzRhb25zMnBxcXprNkM2ekticFVackhpQlBERWJjcUJRdUxwUy1iemRRaGFkaC1xR3oyTG5XTUsxbklfeGt0alNE?oc=5)
+
+---
+
+### [Neurogenic Intermittent Claudication Without Pain as a Clue to the Diagnosis of Multiple Sclerosis: A Case Report](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQY1BDZkRNU01WbVl1NU9ZMjg4Sk9Fc3NTRExMNXp1V1g1ZEhhTEttSnBkSDF6Um1FSmxOMXhjU0JBel81TUhKNUIwRk11QkxCS3RmY1NzNGw3M0d6dFBsRkhzdVdOazNVTjVZbzRIbVZidk8wYWp6OE9RLWdoMzM0aG50aktKdXhtWU9jeGI5VnJ4bnJfb3R6MEg3RFVIWlpQOXhHZzBRYVhTLTE1ZGtGN0VGakZMMS1yalFIbF9Pb1pTRERLOGpOYkFwZks1dEdlb1lLemJncWJoNDVsM3B4TkI0MDQ2dw?oc=5)
+
+2027-01-01
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQY1BDZkRNU01WbVl1NU9ZMjg4Sk9Fc3NTRExMNXp1V1g1ZEhhTEttSnBkSDF6Um1FSmxOMXhjU0JBel81TUhKNUIwRk11QkxCS3RmY1NzNGw3M0d6dFBsRkhzdVdOazNVTjVZbzRIbVZidk8wYWp6OE9RLWdoMzM0aG50aktKdXhtWU9jeGI5VnJ4bnJfb3R6MEg3RFVIWlpQOXhHZzBRYVhTLTE1ZGtGN0VGakZMMS1yalFIbF9Pb1pTRERLOGpOYkFwZks1dEdlb1lLemJncWJoNDVsM3B4TkI0MDQ2dw?oc=5)
+
+---
+
+### [Top 10 multiple sclerosis stories of 2026 - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMilwFBVV95cUxPYXRNRjNVUjlnYWY5bVZzbGp6dHY4MUJiWkNfc2dzVEE0TjRGQ2hWVUJhNEI2SWhGVzBMdHYtMExqaVFXUkk2WHFEcnBXSmV2Vm5PU2hhSXNhNmxQYTQ3MnJDRzdTa3NxeklRMkpxRzdmS2lGUWdOUmViSy1XU2xfdU5lWWdTZTA2c0JuVE4ydnczbHdXOHg4?oc=5)
+
+2027-01-01
+
+Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMilwFBVV95cUxPYXRNRjNVUjlnYWY5bVZzbGp6dHY4MUJiWkNfc2dzVEE0TjRGQ2hWVUJhNEI2SWhGVzBMdHYtMExqaVFXUkk2WHFEcnBXSmV2Vm5PU2hhSXNhNmxQYTQ3MnJDRzdTa3NxeklRMkpxRzdmS2lGUWdOUmViSy1XU2xfdU5lWWdTZTA2c0JuVE4ydnczbHdXOHg4?oc=5)
+
+---
 
 ### [Yale Researchers Link Epstein-Barr Virus to Root Cause of Multiple Sclerosis](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ3VFaVhWTkRqOHhNLWxPQUN6SU1jRlVXRU50dGx3NDNCZWZiTjZHVzVxZTcxNmxaUXRzZGRxZTB3bnpkalNKTHNEeDV3S1BSS1N3R1VPQ3RfcW9VVmlPbUE3MFJKaUowWXdNSWxFVl9ULTYxWTRfdXpfeE12VFNDQm1KVklZQzRjZzNkNGZlWjduR29qaGtadkROcWgydjlHcFp0WW96bTkxVnAzRHg5bVc3MHlYN0s20gG-AUFVX3lxTE1UVVczdmxJZzZlemFZbjViQUF1cFY0dG9Fd0hVWGxVNXl1cFNTZ3hKNjNOcDN0MDF2UGpIdUlubnVlakR5NFFqRW05WjQ0dDRsaVQzdGxjamxsU1NxSjRlU1BOcTBzQnRORlNpaWNsVXdkODkyNDA1b21qd0RlZVBSbWtNMFNOVnhaa0pucmNnMHN5RWZFUFhxUEJVYTVpN0htSHFlZ01RU1p5X0pKamlXWVJtS2pORlJwLXpfOUE?oc=5)
 
@@ -405,30 +429,6 @@ Source: [Mondosanità](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQVJH
 2026-12-08
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMikAJBVV95cUxOMGpzUnZPVWhZczd0NGl6ZHZjVkhDUGR0TXRGQVJPa3FUd0FyOEMwcVJjVDJiVnBfRkhxVHVWSGhqLV9LRUFhUjJKZWp4bno1S0dWbjV1bVRFdS0tWFBzOWxucEY0dTU4NzNXZDhhYXJoM19WZlhEcUNtZEVka3d6OFRNTkVtc3RSaWdPSWlkRjF4S0RPbmNUQTFORmtIM2JOUjYweHFMS0hqWnlGY1NyWXVoOU0yMDRXSHpWVkV6dkJ6bGdJc1NaMDFmTjJaa3EzZ3dhdFNQQ29ZZHhKbDMxRVRuWkFGQ0tFckw2MU9PMXlHLWlOVVlUOXBwOXZ6OVEtLW0ydW80YWFxaHJkNS1haQ?oc=5)
-
----
-
-### [A Woman With Multiple Sclerosis Faces a Diagnostic Challenge](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMUs5Zm81ZHdUcjlkXzh4eGxscEJMMHpNTlIxcTRnTnM0T2pocDh6REhtQ0FKLTI2VjhWWjd2ZXJLaUl0RkZESG1mVUo3czhVdzNtUUJCTC1kalpBbUtIV3lyU2RpUTFXRWdtelJfS3llZDJnM3BZWWdwSDlZNTZkQUtMNWw4QXpTNDUtM3RROTJtSVdGeVVVb1JyNGZ2aTBmMmhJ?oc=5)
-
-2026-12-07
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMUs5Zm81ZHdUcjlkXzh4eGxscEJMMHpNTlIxcTRnTnM0T2pocDh6REhtQ0FKLTI2VjhWWjd2ZXJLaUl0RkZESG1mVUo3czhVdzNtUUJCTC1kalpBbUtIV3lyU2RpUTFXRWdtelJfS3llZDJnM3BZWWdwSDlZNTZkQUtMNWw4QXpTNDUtM3RROTJtSVdGeVVVb1JyNGZ2aTBmMmhJ?oc=5)
-
----
-
-### ["J'ai tout perdu" : atteinte de sclérose en plaques, une Toulousaine met en cause un vaccin contre la fièvre jaune devant la justice - France 3 Régions](https://news.google.com/rss/articles/CBMitgJBVV95cUxQS1JEc2U5TkZLeV9ydWlra2FjN0FXaWZvUGFhakdYZWxpd1RvQkV3M2dkRWo2djJsTE1DWXlFRGVUU1d5TFNmWm1ickxITEtHTDd1TzVYTnJxYkJxMTNoRXNjVDBfX3dLbFE5RDJHQnpqNk1FdmFCZElVcVcwTU0wSzA3TDZGSjFIRjA4dG9sM01ndkFYVWt1ZG5yNXZscXNBTG0tcnhSZUxmSHZodEVPdVlQOEZESnFrN25mMlJQb05hM0pZRG42cmRfUG9tcU1pM01HMUZkOEp5d3NZT0dLdDhGTl9hTDlqS2dUaUhsTjhYc3M0MUFPeFpwV19uX0c2YVZIYkhHcmxnSzBkUFFNaHVhVUFrMVB2dUVYUXVEMnh4MWxWX3p1M1NRUGUxc0ItVndZam53?oc=5)
-
-2026-12-07
-
-Source: [France 3 Régions](https://news.google.com/rss/articles/CBMitgJBVV95cUxQS1JEc2U5TkZLeV9ydWlra2FjN0FXaWZvUGFhakdYZWxpd1RvQkV3M2dkRWo2djJsTE1DWXlFRGVUU1d5TFNmWm1ickxITEtHTDd1TzVYTnJxYkJxMTNoRXNjVDBfX3dLbFE5RDJHQnpqNk1FdmFCZElVcVcwTU0wSzA3TDZGSjFIRjA4dG9sM01ndkFYVWt1ZG5yNXZscXNBTG0tcnhSZUxmSHZodEVPdVlQOEZESnFrN25mMlJQb05hM0pZRG42cmRfUG9tcU1pM01HMUZkOEp5d3NZT0dLdDhGTl9hTDlqS2dUaUhsTjhYc3M0MUFPeFpwV19uX0c2YVZIYkhHcmxnSzBkUFFNaHVhVUFrMVB2dUVYUXVEMnh4MWxWX3p1M1NRUGUxc0ItVndZam53?oc=5)
-
----
-
-### [Northern Spain multiple sclerosis cohort shows nearly triple expected mortality](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZHJ6M3RpUWw4b3dKMEVBa3hzaTh5WFRDamwtRnVlN1VQeWVzd2ZVeTkwRVN0U0M3N2hIRDNCQ25DVGg3ZHptTlBNNndrMWU3eldURmZHZlhxRzZ5SUxtNDNaOHIyWjdhS3E3c3Bia1piLS1HNHZtUjZrc3BuQlpWOWFzZi01SGJZSFdrTmdKVkkyU1NCOU9DdEdpaVZCMTk5ZjhaalVUQQ?oc=5)
-
-2026-12-06
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZHJ6M3RpUWw4b3dKMEVBa3hzaTh5WFRDamwtRnVlN1VQeWVzd2ZVeTkwRVN0U0M3N2hIRDNCQ25DVGg3ZHptTlBNNndrMWU3eldURmZHZlhxRzZ5SUxtNDNaOHIyWjdhS3E3c3Bia1piLS1HNHZtUjZrc3BuQlpWOWFzZi01SGJZSFdrTmdKVkkyU1NCOU9DdEdpaVZCMTk5ZjhaalVUQQ?oc=5)
 
 ---
 

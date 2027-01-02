@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dopamine. 0 predicted indications."
 permalink: /news/dopamine/
-last_modified_at: 2026-12-18
+last_modified_at: 2027-01-02
 ---
 
 # Dopamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Dopamine?">
-<strong>Dopamine</strong> currently has <strong>4 news articles</strong>, with 0 predicted indications.
+<strong>Dopamine</strong> currently has <strong>3 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Dopamine with the latest hea
 <p><a href="{{ '/drugs/dopamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [When Dopamine Is a Drug: The Link Between ADHD and Behavioral Addictions](https://news.google.com/rss/articles/CBMieEFVX3lxTE5VaGk5TjJPdy16bTlNREZMaDlCUXZYbW1rMUUwczg1eFY1QVF2REpfSnJJZ1RPeHVRaDR2TFFNOVJ3S25NOEtKaURuWGZUMXFCaGllQ1dwM2hXeDVGZEJsYzNtS3FkTFhBeHJFemRCN3dxVmJTa1NKcw?oc=5)
 
@@ -59,16 +59,6 @@ Source: [The Detroit News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxP
 <span class="news-basis">Link: “dopamine” → the news mentions this drug</span>
 
 Source: [Hackaday](https://news.google.com/rss/articles/CBMinwFBVV95cUxPN0UyQmZfb1ktT1RINnE5b1NwS0ZXTGZ2aFBqYllleXdfbFlXN0lHbDZuNGd6cmZ5VzlWejFJSmRPUDRFZmtRRTZKSkRvSHJDTXFkU2JnTnd6NjVLUzM4LVFlUnZKalkybFlqUDZQX3JkRjhBNHEybDN5b2s0b2NCajlhZXBiM1BQTmNnS3h2dUI4anVhZ1U3SHotR2lqLTg?oc=5)
-
----
-
-### [How Dopamine Modulates Body Movement in Mice May Provide Insights into Parkinson's - Genetic Engineering and Biotechnology News](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcmdFdTVrUGdISEt1VFI0Q1MzS25xUnlmVllVTTNYZ2l5Yk13SjB2VWZ6ZDltVEJhal9jTnR0Tjh2RjV5Ul9QSzIwMHJ5U1hNLS1FNE52YWh0TDd0a0REOUw3cUE5WjNOVW5nMU1FdFJhZTU3b19ZdElTRVZyclFsbWl4T190ZzViV2w4bk5OQ1dxeFJEdDBDUEZ5dU1kY1RSWlpfN1ZDaHRNcHZOWURPYktSUjZYcmRnMTRUcHpRc1RrVWdkbTBxbWJ4a3JVdWZmcEdyV0hB?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Dopamine</span> <span class="news-indication-tag">Parkinson's</span>
-
-<span class="news-basis">Link: “dopamine” → the news mentions this drug</span>
-
-Source: [Genetic Engineering and Biotechnology News](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcmdFdTVrUGdISEt1VFI0Q1MzS25xUnlmVllVTTNYZ2l5Yk13SjB2VWZ6ZDltVEJhal9jTnR0Tjh2RjV5Ul9QSzIwMHJ5U1hNLS1FNE52YWh0TDd0a0REOUw3cUE5WjNOVW5nMU1FdFJhZTU3b19ZdElTRVZyclFsbWl4T190ZzViV2w4bk5OQ1dxeFJEdDBDUEZ5dU1kY1RSWlpfN1ZDaHRNcHZOWURPYktSUjZYcmRnMTRUcHpRc1RrVWdkbTBxbWJ4a3JVdWZmcEdyV0hB?oc=5)
 
 ---
 

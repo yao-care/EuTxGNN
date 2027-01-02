@@ -3,9 +3,9 @@ layout: default
 title: "dandruff (seborrheic dermatitis) News"
 parent: 📰 Health News
 nav_exclude: true
-description: "Health news about dandruff (seborrheic dermatitis). 14 articles, 1 related drugs."
+description: "Health news about dandruff (seborrheic dermatitis). 13 articles, 1 related drugs."
 permalink: /news/seborrheic-dermatitis/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # dandruff (seborrheic dermatitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about dandruff (seborrheic dermatitis)?">
-<strong>dandruff (seborrheic dermatitis)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>dandruff (seborrheic dermatitis)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “dandruff” and lists 
 </ul>
 </div>
 
-## Related News (14)
+## Related News (13)
 
 ### [Why does dandruff increase in winter?: Home remedies to avoid and scalp hygiene tips to control flakes and ... - Bhaskar English](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTlZ4V1NWUHdUSXZlcjJ5SHloOTZvZVF0ZTRvRDMwUElFUXVVd3lDY1VJWjBPS0tCNDA2X1o3aDhpcDVLNl9XRVdMMFZZM05BYk9nUHR1ODJGZGI3NkhFVm92ei1PQzZKY2ZCcDZ2bVB0Y0RiNDVQQWxoX0Y3WkFUMVM5U1oybEpaOXdzdmFBcmVYYkJsZ3NqMHJhZHo2V3Q0aEJvQW9mcXEzdnFHaXhkZXNfNko3azdaZkRYREhWY1bSAcYBQVVfeXFMTWgtSkxTcFR6TGUwNnRYUEFLcjN0NjNBLTJIM2w5WWdDcENSQ2xkU3FyZF9aSzFTZ3JIazVwTlU0VWlGTkRuNnN4VlljaTlfYTF5Q2ZfNHZoTlFmQTRBWnFicFBFWnpZSGItS2d1NU9KTHdHSEN4LVh3WGpVRzdsUDU2VlB2Smpza3R4al9qdERfNkY3aU5qQWdEZjllSk00R1lEYTd4NjN3bVVpb2FnWGtqSDNpNWl6RTZxZGQzVFdCUzhsenBn?oc=5)
 
@@ -133,14 +133,6 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipAFBVV95cUx
 2026-12-04
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSUJMa1NmS2dqWTdsd1A1ZExTNWN4MEpTalRtYXhkY0dhbjhVbWxoSlMtTk9MRE04dkw2c1N1TlUtYWp2dWhXT1dVQWhyMTBCT1FOaWJmQkNUNXRvb0tIWXZWT1Q2dThlcmk2ZEMwZk1BZkxIV3V3X3VhYzJ1QjJfcWE4X3JmY1htMlhxU1hDbmxCbGVCOWVFQURKQlRwWHZiSlo4NVpHbHRTMDNrWWRTdDZmUEItSU5FOFJuaG1RRy1sNmdqeDdFWHFIWGVqOHl0cndGWmxTeVo2T005aG9VVFVaZUdIeWlnMkxvV014NXpfTXhNWUF1UU4yY9IB-wFBVV95cUxQSUJMa1NmS2dqWTdsd1A1ZExTNWN4MEpTalRtYXhkY0dhbjhVbWxoSlMtTk9MRE04dkw2c1N1TlUtYWp2dWhXT1dVQWhyMTBCT1FOaWJmQkNUNXRvb0tIWXZWT1Q2dThlcmk2ZEMwZk1BZkxIV3V3X3VhYzJ1QjJfcWE4X3JmY1htMlhxU1hDbmxCbGVCOWVFQURKQlRwWHZiSlo4NVpHbHRTMDNrWWRTdDZmUEItSU5FOFJuaG1RRy1sNmdqeDdFWHFIWGVqOHl0cndGWmxTeVo2T005aG9VVFVaZUdIeWlnMkxvV014NXpfTXhNWUF1UU4yYw?oc=5)
-
----
-
-### [Winter hair woes: Five mistakes that could be worsening hair fall, dandruff | The Business Guardian - newspaper](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT2V4bWNESHU3c2l5NGdVbDFlSnRjSjl0cVZhb2FGTTdRVWMzWHlSeTBZaE9ENWlfdVZLZVZTUW11UExINXBuSVpmTFZvUElxeGlNa3p6NXRWSDlwNUpibzQtVUlxNGhOUEJYZDZvdUYtTVc4U2steWNmOWU3LWNmR1hGYUN1cUxsd0puNFh0amdvU2RQRmQ0el9ySl9OMlg3N2pYZUt6RElmNWNQR1BoMXNiaENzeHZHeFMyY0VndzBMblp4NjJ3aDEteXUxMVMtRWd3?oc=5)
-
-2026-12-03
-
-Source: [Magzter](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT2V4bWNESHU3c2l5NGdVbDFlSnRjSjl0cVZhb2FGTTdRVWMzWHlSeTBZaE9ENWlfdVZLZVZTUW11UExINXBuSVpmTFZvUElxeGlNa3p6NXRWSDlwNUpibzQtVUlxNGhOUEJYZDZvdUYtTVc4U2steWNmOWU3LWNmR1hGYUN1cUxsd0puNFh0amdvU2RQRmQ0el9ySl9OMlg3N2pYZUt6RElmNWNQR1BoMXNiaENzeHZHeFMyY0VndzBMblp4NjJ3aDEteXUxMVMtRWd3?oc=5)
 
 ---
 

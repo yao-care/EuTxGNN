@@ -5,7 +5,7 @@ parent: 📰 Health News
 nav_exclude: true
 description: "Health news related to Dalbavancin. 10 predicted indications."
 permalink: /news/dalbavancin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Dalbavancin News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Dalbavancin?">
-<strong>Dalbavancin</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
+<strong>Dalbavancin</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Dalbavancin with the latest 
 <p><a href="{{ '/drugs/dalbavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (48)
 
 ### [Elastography Tracks Liver and Lymph Node Changes in Children With EBV Mononucleosis](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ25DZjJBVjRNT0NuZ2VJdjc1cFZwalpqY1FXeERGemNxY0hDbVhtTmVueWJnd0ZxWWREdXA2ZTc1X3dZRE05TUo1LWMwZERqVldZR0p1ZnlQcGhPMXg2bVUyMjNLbnJXc2Uxb21XTGc3ZlV5eHFuWTRQUXpNYTRHNmlaR2t1bWNxMm1XM1UxUl9iRGlVcTBON3VSdXZVeldQdFRreFAyanhKNENW?oc=5)
 
@@ -521,16 +521,6 @@ Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiekFVX3lxTE5B
 <span class="news-basis">Link: “mono” → predicted indication “infectious mononucleosis” (L5)</span>
 
 Source: [Yahoo Finance Australia](https://news.google.com/rss/articles/CBMiaEFVX3lxTE14czRfdW1UVGZ1RW9wTTBJWnQwdDBsYWplQTg2TWNCUV9vOTJ6anhFcW9qOHNpWjZ1cXZJTUxGSTZqT0lrZkl0M2ZHdEJERC04UVk4bDZCalhpTy1MSm1pamUtMGhkSFpN?oc=5)
-
----
-
-### [OpenMono: the open-source mono font](https://news.google.com/rss/articles/CBMifEFVX3lxTE1HRGY0U25uVGtIQ0NzNDllQ3lvM3hzNXQtNVh6Q1A0OVNWNEhpZ3FFNlNxYkhnRWRweERBWmdCeGE0VEI3aTdDUFpsWndBVVBud0NoRGRjUjljN3dnTXRfdkVKVWRVcHZYR3hBRWtQem5tblQya1JJNHJweWI?oc=5)
-
-2026-12-02 <span class="news-indication-tag">mono</span>
-
-<span class="news-basis">Link: “mono” → predicted indication “infectious mononucleosis” (L5)</span>
-
-Source: [Adafruit](https://news.google.com/rss/articles/CBMifEFVX3lxTE1HRGY0U25uVGtIQ0NzNDllQ3lvM3hzNXQtNVh6Q1A0OVNWNEhpZ3FFNlNxYkhnRWRweERBWmdCeGE0VEI3aTdDUFpsWndBVVBud0NoRGRjUjljN3dnTXRfdkVKVWRVcHZYR3hBRWtQem5tblQya1JJNHJweWI?oc=5)
 
 ---
 
